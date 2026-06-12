@@ -7,7 +7,7 @@ from unittest.mock import patch
 
 import pytest
 
-from process import is_stale, main
+from lib.pipeline_runner import is_stale, main
 
 
 # --- is_stale unit tests ---
@@ -51,13 +51,12 @@ def test_is_stale_prev_missing(tmp_path):
 # --- orchestrator integration tests ---
 
 def _make_pipeline(tmp_path, steps):
-    """Build a minimal pipeline dir with pipeline.json and stub step dirs."""
-    pipeline_dir = tmp_path / "foi_pipeline"
-    (pipeline_dir).mkdir()
+    """Build a minimal pipeline at pipelines/<name>/ depth (matches prod layout)."""
+    pipeline_dir = tmp_path / "pipelines" / "foi_pipeline"
+    pipeline_dir.mkdir(parents=True)
     (pipeline_dir / "pipeline.json").write_text(json.dumps({"steps": steps}))
     for step in steps:
-        step_dir = pipeline_dir / "steps" / step
-        step_dir.mkdir(parents=True)
+        (pipeline_dir / "steps" / step).mkdir(parents=True)
     return pipeline_dir
 
 
@@ -66,7 +65,7 @@ def test_orchestrator_skips_up_to_date_step(tmp_path, capsys):
     output = pipeline_dir / "steps" / "find_public_bodies" / "output.json"
     output.write_text("[]")
 
-    with patch("process.subprocess.run") as mock_run:
+    with patch("lib.pipeline_runner.subprocess.run") as mock_run:
         sys.argv = ["process.py", str(pipeline_dir)]
         main()
         mock_run.assert_not_called()
@@ -77,9 +76,8 @@ def test_orchestrator_skips_up_to_date_step(tmp_path, capsys):
 
 def test_orchestrator_runs_stale_step(tmp_path):
     pipeline_dir = _make_pipeline(tmp_path, ["find_public_bodies"])
-    # No output.json → stale
 
-    with patch("process.subprocess.run") as mock_run:
+    with patch("lib.pipeline_runner.subprocess.run") as mock_run:
         mock_run.return_value.returncode = 0
         sys.argv = ["process.py", str(pipeline_dir)]
         main()
@@ -94,7 +92,7 @@ def test_orchestrator_force_reruns(tmp_path):
     output = pipeline_dir / "steps" / "find_public_bodies" / "output.json"
     output.write_text("[]")
 
-    with patch("process.subprocess.run") as mock_run:
+    with patch("lib.pipeline_runner.subprocess.run") as mock_run:
         mock_run.return_value.returncode = 0
         sys.argv = ["process.py", str(pipeline_dir), "--force"]
         main()
@@ -106,7 +104,7 @@ def test_orchestrator_force_reruns(tmp_path):
 def test_orchestrator_stop_on_error(tmp_path):
     pipeline_dir = _make_pipeline(tmp_path, ["step_a", "step_b"])
 
-    with patch("process.subprocess.run") as mock_run:
+    with patch("lib.pipeline_runner.subprocess.run") as mock_run:
         mock_run.return_value.returncode = 1
         with pytest.raises(SystemExit) as exc:
             sys.argv = ["process.py", str(pipeline_dir), "--stop-on-error"]
@@ -118,25 +116,26 @@ def test_orchestrator_stop_on_error(tmp_path):
 def test_orchestrator_from_flag_skips_earlier_steps(tmp_path):
     pipeline_dir = _make_pipeline(tmp_path, ["step_a", "step_b"])
 
-    with patch("process.subprocess.run") as mock_run:
+    with patch("lib.pipeline_runner.subprocess.run") as mock_run:
         mock_run.return_value.returncode = 0
         sys.argv = ["process.py", str(pipeline_dir), "--from", "step_b"]
         main()
-        # Only step_b should run
         assert mock_run.call_count == 1
         cmd = mock_run.call_args[0][0]
         assert "step_b" in cmd[1]
 
 
 def test_orchestrator_sets_pythonpath(tmp_path):
+    """Step subprocesses must receive <repo_root>/src as PYTHONPATH."""
     pipeline_dir = _make_pipeline(tmp_path, ["find_public_bodies"])
 
-    with patch("process.subprocess.run") as mock_run:
+    with patch("lib.pipeline_runner.subprocess.run") as mock_run:
         mock_run.return_value.returncode = 0
         sys.argv = ["process.py", str(pipeline_dir)]
         main()
         env = mock_run.call_args[1]["env"]
-        assert str(pipeline_dir) in env["PYTHONPATH"]
+        expected = str(pipeline_dir.parent.parent / "src")
+        assert expected in env["PYTHONPATH"]
 
 
 from lib.file_utils import write_json as _write_json
@@ -153,11 +152,10 @@ def test_orchestrator_public_body_passthrough(tmp_path):
     pipeline_dir = _make_pipeline(tmp_path, ["find_public_bodies", "validate_websites"])
     _seed_bodies(pipeline_dir, [1001])
 
-    with patch("process.subprocess.run") as mock_run:
+    with patch("lib.pipeline_runner.subprocess.run") as mock_run:
         mock_run.return_value.returncode = 0
         sys.argv = ["process.py", str(pipeline_dir), "--public-body", "1001"]
         main()
-        # every invoked step must carry the flag, and never --force
         for call in mock_run.call_args_list:
             cmd = call[0][0]
             assert "--public-body" in cmd
@@ -169,7 +167,7 @@ def test_orchestrator_public_body_not_found_exits_1(tmp_path):
     pipeline_dir = _make_pipeline(tmp_path, ["find_public_bodies"])
     _seed_bodies(pipeline_dir, [1001])
 
-    with patch("process.subprocess.run"):
+    with patch("lib.pipeline_runner.subprocess.run"):
         with pytest.raises(SystemExit) as exc:
             sys.argv = ["process.py", str(pipeline_dir), "--public-body", "9999"]
             main()
@@ -178,9 +176,8 @@ def test_orchestrator_public_body_not_found_exits_1(tmp_path):
 
 def test_orchestrator_public_body_missing_bodies_file_exits_1(tmp_path):
     pipeline_dir = _make_pipeline(tmp_path, ["find_public_bodies"])
-    # no find_public_bodies/output.json seeded
 
-    with patch("process.subprocess.run"):
+    with patch("lib.pipeline_runner.subprocess.run"):
         with pytest.raises(SystemExit) as exc:
             sys.argv = ["process.py", str(pipeline_dir), "--public-body", "1001"]
             main()
