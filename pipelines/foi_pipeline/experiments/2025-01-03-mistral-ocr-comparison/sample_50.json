@@ -1,0 +1,458 @@
+{
+  "sample_date": "2025-01-03",
+  "sample_size": 50,
+  "seed": 42,
+  "known_bad_count": 50,
+  "files": [
+    {
+      "file_url": "https://www.hse.gov.uk/foi/disclosure-pdfs/ecp14.pdf",
+      "body_id": 1394,
+      "body_name": "Health Service Executive",
+      "source_url": "https://www.hse.gov.uk/foi/releases/index.htm",
+      "file_type": "pdf",
+      "sha256": "14d21de4767078d14a3159bb5c9cae97fbe63ede67158bac71170569b2b67ee4",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.taxappeals.ie/_fileupload/Freedom%20of%20Information/2018/FOI%20Disclosure%20Log%20Q4%202018.pdf",
+      "body_id": 1773,
+      "body_name": "Tax Appeals Commission",
+      "source_url": "https://www.taxappeals.ie/en/foi-decisions",
+      "file_type": "pdf",
+      "sha256": "6083697cc447c9fc756e85dffb3648d582bcb616063ed8ca46ae965ceec39d15",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.taxappeals.ie/_fileupload/Freedom%20of%20Information/2024/2024%20Q1%20-%20Disclosure%20Log.pdf",
+      "body_id": 1773,
+      "body_name": "Tax Appeals Commission",
+      "source_url": "https://www.taxappeals.ie/en/foi-decisions",
+      "file_type": "pdf",
+      "sha256": "090583dceea7aaf840bb5a9b4dbf8c33ea561a056f5c18e15b73bcde6a68579f",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "http://www.longfordcoco.ie/your-council/access-to-information/freedom-of-information/disclosure-log/foi-disclosure-log-2023.pdf",
+      "body_id": 1497,
+      "body_name": "Longford County Council",
+      "source_url": "http://www.longfordcoco.ie/your-council/access-to-information/freedom-of-information/disclosure-log/",
+      "file_type": "pdf",
+      "sha256": "92c90ee1a9a6e58edfde96c1c69d29a1c096786779ab569dd4061d80127b2210",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.fiscalcouncil.ie/wp-content/uploads/2021/03/FOI-Disclosure-Log-2016.pdf",
+      "body_id": 1437,
+      "body_name": "Irish Fiscal Advisory Council",
+      "source_url": "https://www.fiscalcouncil.ie/?p=1920",
+      "file_type": "pdf",
+      "sha256": "e4cad0b565dd22f1d8f2d467edd1e130f4237a71f92e0002c4c6ab4b626ea2ad",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/FOI_Disclosure_Log__Q4_October_to_December_2024.pdf",
+      "body_id": 1207,
+      "body_name": "Department of Housing, Local Government and Heritage",
+      "source_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/collections/foi-logs/",
+      "file_type": "pdf",
+      "sha256": "8405571ac5bf7e31e95f423c53febc49efe93307c7552c31e070269f6be20d03",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.ihrec.ie/downloads/Freedom-of-Information-Disclosure-Log-Q3-2025.pdf",
+      "body_id": 1438,
+      "body_name": "Irish Human Rights and Equality Commission",
+      "source_url": "https://www.ihrec.ie/publications?keyword=&publicationType=51137&year=&page=1&sort=",
+      "file_type": "pdf",
+      "sha256": "a831786e1f35b8136142622949e6343b7a67a23363c22955f169f3ce0874def9",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.ntma.ie/uploads/general/Disclosure-Log-Q3-2021.pdf",
+      "body_id": 1571,
+      "body_name": "National Treasury Management Agency (NTMA)",
+      "source_url": "https://www.ntma.ie/information-pages/freedom-of-information/disclosure-log",
+      "file_type": "pdf",
+      "sha256": "9af587c9695a2f6296cc86b54bbf8561ebd8e6b8726727baae966fe88ff9ccc6",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.tipperarycoco.ie/sites/default/files/2022-07/FOI%20Disclosure%20Log%20May%202022.pdf",
+      "body_id": 1817,
+      "body_name": "Tipperary County Council",
+      "source_url": "https://www.tipperarycoco.ie/governance-and-administration/freedom-information-disclosure-log-publication",
+      "file_type": "pdf",
+      "sha256": "466b9bd9f13f835cea6e680044c4912b01c4c161a57869792ac56cb6214d5857",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/non-personal-foi-requests-2017.pdf",
+      "body_id": 1594,
+      "body_name": "Office of Public Works",
+      "source_url": "https://www.gov.ie/en/office-of-public-works/collections/foiaie-disclosure-log-and-other-information/",
+      "file_type": "pdf",
+      "sha256": "94ef18dd9e2a4fdf777f5962f026a762d1f6f8f7446906a9db89bf9def374927",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://d3um5efa40r3lo.cloudfront.net/uploads/documents/FOI-Disclosure-Log-2017.pdf",
+      "body_id": 1544,
+      "body_name": "National Asset Management Agency Group",
+      "source_url": "https://www.nama.ie/freedom-of-information/disclosure-log",
+      "file_type": "pdf",
+      "sha256": "e8ea455024918606ec35d2b4adfec3a5688b57a137e78ad8aeadd59bba3768e6",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.nui.ie/app/uploads/2026/03/FOI-Disclosure-Log.pdf",
+      "body_id": 1573,
+      "body_name": "National University of Ireland",
+      "source_url": "https://www.nui.ie/who-we-are/governance/freedom-of-information/foi-disclosure-log-and-other-information-to-be-published-routinely/",
+      "file_type": "pdf",
+      "sha256": "c2707c66245ab21fbbe982dbc7b9f28b73e75d90a36cf6380df516ebf71a4f6d",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.ntma.ie/uploads/general/Q4-Disclosure-log-2023.pdf",
+      "body_id": 1571,
+      "body_name": "National Treasury Management Agency (NTMA)",
+      "source_url": "https://www.ntma.ie/information-pages/freedom-of-information/disclosure-log",
+      "file_type": "pdf",
+      "sha256": "2ade5df839e808e8d8b123e553f45f4b4fb5a762ccad950fbd3422fb7df37794",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "http://www.galway.ie/sites/default/files/2025-06/FOI%20Disclosure%20log%202016.pdf",
+      "body_id": 1342,
+      "body_name": "Galway County Council",
+      "source_url": "http://www.galway.ie/en/your-council/governance/freedom-information/disclosure-logs",
+      "file_type": "pdf",
+      "sha256": "e3299ca79a54c75c978f58a537a955208b8b6489e69800ffc44d5806f4b189d4",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.taxappeals.ie/_fileupload/Freedom%20of%20Information/2023/FOI%20Disclosure%20Log%20Q1%202023.pdf",
+      "body_id": 1773,
+      "body_name": "Tax Appeals Commission",
+      "source_url": "https://www.taxappeals.ie/en/foi-decisions",
+      "file_type": "pdf",
+      "sha256": "89090654a2206f9ca9eeae1059f5aab44876d607930435f07e8dd65121725284",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.longfordcoco.ie/your-council/access-to-information/freedom-of-information/disclosure-log/foi-disclosure-log-2025.pdf",
+      "body_id": 1497,
+      "body_name": "Longford County Council",
+      "source_url": "https://www.longfordcoco.ie/your-council/access-to-information/freedom-of-information/disclosure-log/",
+      "file_type": "pdf",
+      "sha256": "1dec5f8d353b3969faa9c5533fddc6b643be75235680237cb9bc8fd95e561c4e",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/non-personal-foi-requests-q1-2024.pdf",
+      "body_id": 1594,
+      "body_name": "Office of Public Works",
+      "source_url": "https://www.gov.ie/en/office-of-public-works/collections/foiaie-disclosure-log-and-other-information/",
+      "file_type": "pdf",
+      "sha256": "bd770cbe31d52209fb22fa7be5be42c82b9c0f5d7c13a2170fcafe63c202c2ac",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/foi-disclosure-log-2024-q1.pdf",
+      "body_id": 1211,
+      "body_name": "Department of Social Protection",
+      "source_url": "https://www.gov.ie/en/department-of-social-protection/collections/foi-disclosure-log/",
+      "file_type": "pdf",
+      "sha256": "c58a3ec8584dcb71739ef06241bf2a1bef9963037e2a89682398999968b98cd9",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/foi-disclosure-log-2021-q4.pdf",
+      "body_id": 1211,
+      "body_name": "Department of Social Protection",
+      "source_url": "https://www.gov.ie/en/department-of-social-protection/collections/foi-disclosure-log/",
+      "file_type": "pdf",
+      "sha256": "2abe3a728c1c9509003ac6faf03adecb40a35e65a15b43e3384eaee548b232a4",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.galwaycity.ie/sites/default/files/2025-04/Tuairisc%20Nochta%20-%20Disclosure%20Log%202023.pdf",
+      "body_id": 1340,
+      "body_name": "Galway City Council",
+      "source_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
+      "file_type": "pdf",
+      "sha256": "a40dcddad172a31935161748bea67545940e623f2b09a09123a4858ad4c5edce",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.taxappeals.ie/_fileupload/Freedom%20of%20Information/2019/FOI%20Disclosure%20Log%20Q3%202019.pdf",
+      "body_id": 1773,
+      "body_name": "Tax Appeals Commission",
+      "source_url": "https://www.taxappeals.ie/en/foi-decisions",
+      "file_type": "pdf",
+      "sha256": "92d17146e1cc90756765db7a90f7cd872e99628386bf88ea6d24bd0a7b6d4555",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.tipperarycoco.ie/sites/default/files/2022-07/FOI%20Disclosure%20Log%20April%202019.pdf",
+      "body_id": 1817,
+      "body_name": "Tipperary County Council",
+      "source_url": "https://www.tipperarycoco.ie/governance-and-administration/freedom-information-disclosure-log-publication",
+      "file_type": "pdf",
+      "sha256": "8884417a2a834f40205bab7c42782a5eaaf47e65f2e063f8a2787ef5e8494105",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/q3-2019-foi-disclosure-log.pdf",
+      "body_id": 1213,
+      "body_name": "Department of Transport",
+      "source_url": "https://www.gov.ie/en/department-of-transport/collections/foi-disclosure-logs/",
+      "file_type": "pdf",
+      "sha256": "9e46fe34fcb6ca1e7f49ee05d5804135a5adeb264f6f6913e71bf861ef4f5295",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.tipperarycoco.ie/sites/default/files/2022-07/FOI%20Disclosure%20Log%20July%202018.pdf",
+      "body_id": 1817,
+      "body_name": "Tipperary County Council",
+      "source_url": "https://www.tipperarycoco.ie/governance-and-administration/freedom-information-disclosure-log-publication",
+      "file_type": "pdf",
+      "sha256": "ac8a283fa40e262193c2f14c6dd6e6401a4b0686bef0abf1698dadd1262e799b",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.mayo.ie/getmedia/5bd554a5-67ff-4c94-b0ad-8f9b325e4534/FOI-Disclosure-Log-Q4-2024.pdf",
+      "body_id": 1508,
+      "body_name": "Mayo County Council",
+      "source_url": "https://www.mayo.ie/foidisclosurelogs",
+      "file_type": "pdf",
+      "sha256": "c4c56ba5e6ad10f194b5cbdb6effa99d795d18aa6f42bec7484d7465dd272f77",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/foi-disclosure-log-2020-cc0ddded-c4aa-4714-bc1f-bcd8e8daf7eb.pdf",
+      "body_id": 1211,
+      "body_name": "Department of Social Protection",
+      "source_url": "https://www.gov.ie/en/department-of-social-protection/collections/foi-disclosure-log/",
+      "file_type": "pdf",
+      "sha256": "9af22c243d7e962a276dec446ac6a8838dcd311af7c18c16b8bffdb892015944",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/7a390c4b/Final_Approved_Qtr_1_2025_FOI_Disclosure_Log.pdf",
+      "body_id": 1207,
+      "body_name": "Department of Housing, Local Government and Heritage",
+      "source_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/collections/foi-logs/",
+      "file_type": "pdf",
+      "sha256": "11fe3e1a6684ced757fe4a1334b2f0bc5a567dd58e21b6eedd4f920fd9e224a8",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/non-personal-foi-requests-q2-2024.pdf",
+      "body_id": 1594,
+      "body_name": "Office of Public Works",
+      "source_url": "https://www.gov.ie/en/office-of-public-works/collections/foiaie-disclosure-log-and-other-information/",
+      "file_type": "pdf",
+      "sha256": "63a10971af852eb2070e113bb83169bf676c94be760a8febbeb280fbf57ca00a",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.nationaltransport.ie/wp-content/uploads/2022/11/2022-Q2-FOI-Disclosure-Log.pdf",
+      "body_id": 1570,
+      "body_name": "National Transport Authority (NTA)",
+      "source_url": "https://www.nationaltransport.ie/further-information/freedom-of-information/",
+      "file_type": "pdf",
+      "sha256": "da0d8e56000eb445b9dbdbb5c07e38713f69e5efb9d9b2f9ba4f0248f208854f",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.taxappeals.ie/_fileupload/Freedom%20of%20Information/2022/FOI%20Disclosure%20Log%20Q3%202022.pdf",
+      "body_id": 1773,
+      "body_name": "Tax Appeals Commission",
+      "source_url": "https://www.taxappeals.ie/en/foi-decisions",
+      "file_type": "pdf",
+      "sha256": "11c30152d0c96ace539352080590c78a4db7fb25a121c78a22252739fb732f61",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/foi-requests-log-july-to-september-2017.pdf",
+      "body_id": 1207,
+      "body_name": "Department of Housing, Local Government and Heritage",
+      "source_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/collections/foi-logs/",
+      "file_type": "pdf",
+      "sha256": "034e6ec108b69f766d42ecc06f502d78ae534c1a02d2cade158202d2af8e2beb",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.longfordcoco.ie/your-council/access-to-information/freedom-of-information/disclosure-log/foi-disclosure-log-2022.pdf",
+      "body_id": 1497,
+      "body_name": "Longford County Council",
+      "source_url": "https://www.longfordcoco.ie/your-council/access-to-information/freedom-of-information/disclosure-log/",
+      "file_type": "pdf",
+      "sha256": "94d7d42c7c866187aa54e53e3e03c27e411c2b75f47c7e7f780a8dedb4db7f35",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/foi-disclosure-log-q1-2024-08fb9edc-9110-46da-b4a1-443ca951859d.pdf",
+      "body_id": 1209,
+      "body_name": "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "source_url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/collections/foi-disclosure-log/",
+      "file_type": "pdf",
+      "sha256": "5ab72761edbf768ba8ebe0ff9fff2e68c969ba4ce6ac34c7d23bf067a84de52b",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.pleanala.ie/getmedia/98cbba13-e425-4309-97d9-4f469d4a8820/FOI-Disclosure-log-2023-Q4.pdf",
+      "body_id": 1010,
+      "body_name": "An Coimisi\u00fan Plean\u00e1la",
+      "source_url": "https://www.pleanala.ie/en-ie/freedom-of-information-(foi)/freedom-of-information-(foi)-disclosure-log",
+      "file_type": "pdf",
+      "sha256": "6b22bd4c70c48e29b60d759907637c4bf1913b94ed3e5f4903a33e7780228aa3",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.tipperarycoco.ie/sites/default/files/2022-07/FOI%20Disclosure%20Log%20January%202018.pdf",
+      "body_id": 1817,
+      "body_name": "Tipperary County Council",
+      "source_url": "https://www.tipperarycoco.ie/governance-and-administration/freedom-information-disclosure-log-publication",
+      "file_type": "pdf",
+      "sha256": "5e21353e2b4c23cf314a1aa955229fe2a4c555544eb10ff9fa47570907155650",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.tipperarycoco.ie/sites/default/files/2026-05/April.pdf",
+      "body_id": 1817,
+      "body_name": "Tipperary County Council",
+      "source_url": "https://www.tipperarycoco.ie/governance-and-administration/freedom-information-disclosure-log-publication",
+      "file_type": "pdf",
+      "sha256": "9248ff5ba41eeebf1e71e6ba293b581c8f58e02c82697fec3bdff5e046e39de0",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.taxappeals.ie/_fileupload/Freedom%20of%20Information/2022/FOI%20Disclosure%20Log%20Q2%202022.pdf",
+      "body_id": 1773,
+      "body_name": "Tax Appeals Commission",
+      "source_url": "https://www.taxappeals.ie/en/foi-decisions",
+      "file_type": "pdf",
+      "sha256": "f65184baa6ff7a78199dffedf86a0b08f6d1ee6f57a8001a1cb580d2ecb63213",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/disclosure-log-2021-q1.pdf",
+      "body_id": 1213,
+      "body_name": "Department of Transport",
+      "source_url": "https://www.gov.ie/en/department-of-transport/collections/foi-disclosure-logs/",
+      "file_type": "pdf",
+      "sha256": "e39b94964d47662c10ebd82a79bf8c9f8abb2106f84ff6996d725fbdfa3ebd47",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.donegalcoco.ie/media/kl0fv4qo/foi-disclsoure-log-compiled-2025.pdf",
+      "body_id": 1227,
+      "body_name": "Donegal County Council",
+      "source_url": "https://www.donegalcoco.ie/en/services/corporate/freedom-of-information",
+      "file_type": "pdf",
+      "sha256": "69bcae6948b822aeb2da2f73147573701654fdb886cd4f658f9805b0ca76d1a4",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Freedom-of-Information-Requests/Disclosure-Log-Q4-2022.pdf",
+      "body_id": 1475,
+      "body_name": "Leitrim County Council",
+      "source_url": "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Disclosure-Log/",
+      "file_type": "pdf",
+      "sha256": "df7141be4891cf1ebdf1622820d5f6a0f8a0997dc3ea1a05a8b1127c787b8783",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Freedom-of-Information-Requests/Disclosure-Log-Q1-2021.pdf",
+      "body_id": 1475,
+      "body_name": "Leitrim County Council",
+      "source_url": "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Disclosure-Log/",
+      "file_type": "pdf",
+      "sha256": "6d785df3e169b814076481839c85e3debdb470e553df551e899764565ab0a05f",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.tipperarycoco.ie/sites/default/files/2022-07/FOI%20Disclosure%20Log%20September%202021.pdf",
+      "body_id": 1817,
+      "body_name": "Tipperary County Council",
+      "source_url": "https://www.tipperarycoco.ie/governance-and-administration/freedom-information-disclosure-log-publication",
+      "file_type": "pdf",
+      "sha256": "6e9bf45da87108c8b045f7d29d11c279834f1c38e215591e81044d4cbd032b9c",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.hri.ie/HRI/media/HRI/Comms/Documents/HRI-FOI-Disclosure-Log-2025_.pdf",
+      "body_id": 1404,
+      "body_name": "Horse Racing Ireland",
+      "source_url": "https://www.hri.ie/corporate/about-us/our-responsibilities/freedom-of-information",
+      "file_type": "pdf",
+      "sha256": "d1506f7d61e855345899f71472946ff173963fa94155748e756e2e9b8ad1da15",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/DFHERIS_FOI_Logs_-_April_to_June_2025.pdf",
+      "body_id": 1205,
+      "body_name": "Department of Further and Higher Education, Research, Innovation and Science",
+      "source_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/organisation-information/freedom-of-information-disclosure-logs/",
+      "file_type": "pdf",
+      "sha256": "6d3cd7eda6a817530cd32394cd705d2e6597d43c9e8967d85231a58bcc636274",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.ntma.ie/uploads/general/Disclosure-Log-Q1-2017.pdf",
+      "body_id": 1571,
+      "body_name": "National Treasury Management Agency (NTMA)",
+      "source_url": "https://www.ntma.ie/information-pages/freedom-of-information/disclosure-log",
+      "file_type": "pdf",
+      "sha256": "cb71ea34d8b095e25775c79e50585729b69783e90e1408835070957f3d3b477e",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "http://www.westmeathcoco.ie/en/media/DisclosureLogTemplate2023.pdf",
+      "body_id": 1870,
+      "body_name": "Westmeath County Council",
+      "source_url": "http://www.westmeathcoco.ie/en/ourservices/yourcouncil/datatransparencyfreedomofinformation/freedomofinformationfoiresponses/",
+      "file_type": "pdf",
+      "sha256": "26a3873048ac4ae8371aabf08cb65ca5b35747aa3687c213df24015f8b7efb85",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/foi-disclosure-log-q4-2023-ff87c7b4-72dd-4844-8620-87008f2696b2.pdf",
+      "body_id": 1200,
+      "body_name": "Department of Defence",
+      "source_url": "https://www.gov.ie/en/department-of-defence/collections/foi-disclosure-log/",
+      "file_type": "pdf",
+      "sha256": "1af9563f3e47c83fad6e22e6a70671e7f915c0b65db41a7863d8751610155970",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/department-of-justice-non-personal-foi-requests-disclosure-log-2018.pdf",
+      "body_id": 1208,
+      "body_name": "Department of Justice, Home Affairs and Migration",
+      "source_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/collections/foi-disclosure-logs/",
+      "file_type": "pdf",
+      "sha256": "82ff3f3997152d635a44ee7008e813ab5012fefe00f28378eef6747a1d944427",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://www.tipperarycoco.ie/sites/default/files/2022-07/FOI%20Disclosure%20Log%20May%202021.pdf",
+      "body_id": 1817,
+      "body_name": "Tipperary County Council",
+      "source_url": "https://www.tipperarycoco.ie/governance-and-administration/freedom-information-disclosure-log-publication",
+      "file_type": "pdf",
+      "sha256": "89cc8474a23cb05d8e3ecc99e577a202182b25befdd5d4a338e49671d9f68232",
+      "is_known_bad": true
+    },
+    {
+      "file_url": "https://assets.gov.ie/static/documents/disclosure-log-may-066f7fe5-5fe7-4fc2-96ff-562b4e8424bc.pdf",
+      "body_id": 1196,
+      "body_name": "Department of Agriculture, Food and the Marine",
+      "source_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/collections/freedom-of-information-disclosure-logs/",
+      "file_type": "pdf",
+      "sha256": "0af69fd79edb863178d2f10c59355dff0ecf5b9f0d92a5d5740a1f5e29028646",
+      "is_known_bad": true
+    }
+  ]
+}
