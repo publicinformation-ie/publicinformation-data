@@ -81,6 +81,10 @@ A null `to_action_id` means the target plan is not in the corpus. A null `to_act
 
 23 of the 2022-2025 plan's 91 baselines are `interpreted` — derived by a latest-milestone rule from a multi-milestone timeline cell — rather than transcribed as a single stated date. This is disclosed, not hidden: consult `original_timeline_raw` to audit any `interpreted` baseline against the source text directly, without re-fetching the PDF.
 
+## Known limitations
+
+`action-status-observations.csv` includes status observations only from the Year One progress report. The Year Two, Year Three and Final progress reports use a table format that the shared PDF table-header detection (`extract_pages`) does not yet parse, so `extract_action_status` correctly skips them (`UnknownReportFormat`) rather than fabricating observations. This is tracked as a follow-up; a fix to `extract_pages`'s table-header detection will let a future release add their observations without any change to this dataset's shape.
+
 ## Text quality (spec §16.1)
 
 The source PDFs contain ligature-reordering artifacts introduced by PDF text extraction — real examples from this corpus are `"staf.f"` (for "staff") and `"Please ofef r me a seat"` (for "Please offer me a seat"). `action_text` and `progress_text` are published as extracted, with no attempt to silently repair this class of error. This is disclosed rather than implying a cleanliness the data does not have.
