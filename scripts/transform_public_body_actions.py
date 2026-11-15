@@ -36,6 +36,7 @@ sys.path.insert(0, str(REPO_ROOT / "src"))
 
 from src.lib.body_refs import BASE_URI, slugify
 from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed
+from src.lib.public_links import absolutize_readme
 from src.lib.action_dataset import (
     ACTION_FIELDS,
     ACTIONS_CSV,
@@ -78,6 +79,8 @@ PUBLISHED_REGISTER_GLOB = "public/documents/*/action-register.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
 STATUS_VOCABULARY_PATH = "public/vocabularies/action-status.csv"
 RELATIONSHIP_VOCABULARY_PATH = "public/vocabularies/action-relationship.csv"
+
+PUBLIC_DIR = REPO_ROOT / "public"
 
 CONFIDENCES = ("stated", "interpreted")
 OPEN_ENDED_PRECISIONS = ("annual", "ongoing")
@@ -516,8 +519,11 @@ def copy_to_latest():
     Not a symlink: Static hosts and various git checkout paths don't
     reliably serve or preserve them. This also sweeps the committed
     csv-metadata.json and README.md into latest/ alongside the payloads.
+    Data links in the copied README are made absolute so they resolve on
+    GitHub, where the data files are LFS pointers.
     """
     shutil.copytree(OUTPUT_DIR, LATEST_DIR, dirs_exist_ok=True)
+    absolutize_readme(Path(LATEST_DIR) / "README.md", PUBLIC_DIR)
 
 
 def check_register_against_release(register_path, *, actions, observations,

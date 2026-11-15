@@ -30,10 +30,12 @@ if str(REPO_ROOT) not in sys.path:
 
 from src.lib.body_refs import BASE_URI, build_body_slug_lookup, body_uri, slugify
 from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed, stamp_modified
+from src.lib.public_links import absolutize_readme
 
 EXPORT_MOTIONS_PATH = "pipelines/minutes_pipeline/steps/export_motions/output.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
 SLUG_SEED_PATH = "pipelines/foi_pipeline/steps/db_upload/slug_seed.json"
+PUBLIC_DIR = REPO_ROOT / "public"
 OUTPUT_DIR = "public/v3.1.0/motions"
 LATEST_DIR = "public/latest/motions"
 JSONLD_OUTPUT_PATH = f"{OUTPUT_DIR}/motions.jsonld"
@@ -237,8 +239,11 @@ def copy_to_latest():
     Not a symlink: Static hosts and various git checkout paths don't
     reliably serve/preserve symlinks. This also sweeps the committed
     csv-metadata.json and README.md into latest/ alongside the payloads.
+    Data links in the copied README are made absolute so they resolve on
+    GitHub, where the data files are LFS pointers.
     """
     shutil.copytree(OUTPUT_DIR, LATEST_DIR, dirs_exist_ok=True)
+    absolutize_readme(Path(LATEST_DIR) / "README.md", PUBLIC_DIR)
 
 
 def publish(

@@ -7,6 +7,8 @@ from pathlib import Path
 import pytest
 from jsonschema import Draft202012Validator
 
+from src.lib.public_links import absolutize_data_links
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "pipelines" / "document_pipeline"))
 sys.path.insert(0, str(REPO_ROOT / "src"))
@@ -89,9 +91,17 @@ def test_doc_slugs_exist_in_documents_yml():
     assert {s for r in _rows() for s in _record(r)["doc_slugs"]} == transport_docs
 
 
-def test_latest_is_an_exact_copy_of_v1():
-    for name in ("transport-policies.csv", "transport-policies.csv-metadata.json", "README.md"):
+def test_latest_is_v1_with_absolute_readme_links():
+    """latest/ is the v1.0.0 release, byte for byte, except the README's links.
+
+    The README's data links are absolute so they resolve on GitHub, where the
+    data files themselves are Git LFS pointers (see src/lib/public_links.py).
+    """
+    for name in ("transport-policies.csv", "transport-policies.csv-metadata.json"):
         assert (LATEST / name).read_bytes() == (V1 / name).read_bytes(), name
+    assert (LATEST / "README.md").read_text(encoding="utf-8") == absolutize_data_links(
+        (V1 / "README.md").read_text(encoding="utf-8"), "latest/transport-policies"
+    )
 
 
 def test_ttl_has_the_stampable_modified_line_and_the_csv_distribution():

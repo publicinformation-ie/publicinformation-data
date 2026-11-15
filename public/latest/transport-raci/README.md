@@ -89,20 +89,20 @@ COFOG. The official class above them is unchanged.
 
 ## Files
 
-- [assignments.csv](assignments.csv) — one line per assessed assignment.
-- [assignment-roles.csv](assignment-roles.csv) — one line per role, with the
+- [assignments.csv](https://data.publicinformation.ie/latest/transport-raci/assignments.csv) — one line per assessed assignment.
+- [assignment-roles.csv](https://data.publicinformation.ie/latest/transport-raci/assignment-roles.csv) — one line per role, with the
   party URI and the evidence for that role.
-- [assignment-sources.csv](assignment-sources.csv) — the sources for each line.
-- [rows.csv](rows.csv) — every activity × stage row with its grouping, COFOG class and level 4 term, and its coverage state.
-- [raci-wide.csv](raci-wide.csv) — a generated reading view, one line per
+- [assignment-sources.csv](https://data.publicinformation.ie/latest/transport-raci/assignment-sources.csv) — the sources for each line.
+- [rows.csv](https://data.publicinformation.ie/latest/transport-raci/rows.csv) — every activity × stage row with its grouping, COFOG class and level 4 term, and its coverage state.
+- [raci-wide.csv](https://data.publicinformation.ie/latest/transport-raci/raci-wide.csv) — a generated reading view, one line per
   assignment with its grouping, COFOG class and level 4 term, readable party
   names and evidence. It is never edited.
-- [transport-raci.json](transport-raci.json) — the same data nested by
+- [transport-raci.json](https://data.publicinformation.ie/latest/transport-raci/transport-raci.json) — the same data nested by
   activity → stage → assignments, for programs and LLMs.
-- [sources.csv](sources.csv), [variants.csv](variants.csv) and
-  [boundary-rules.csv](boundary-rules.csv) — the cited sources, the variant
+- [sources.csv](https://data.publicinformation.ie/latest/transport-raci/sources.csv), [variants.csv](https://data.publicinformation.ie/latest/transport-raci/variants.csv) and
+  [boundary-rules.csv](https://data.publicinformation.ie/latest/transport-raci/boundary-rules.csv) — the cited sources, the variant
   labels and the boundary rules.
-- [transport-raci.schema.json](../../schemas/transport-raci.schema.json) — the
+- [transport-raci.schema.json](https://data.publicinformation.ie/schemas/transport-raci.schema.json) — the
   JSON Schema for `transport-raci.json`.
 - [METHODOLOGY.md](METHODOLOGY.md) — how the model was built and what it means.
 

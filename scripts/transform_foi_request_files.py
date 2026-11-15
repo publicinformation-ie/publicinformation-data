@@ -11,6 +11,9 @@ from pathlib import Path
 
 from src.lib.body_refs import BASE_URI, build_body_slug_lookup, body_uri
 from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed
+from src.lib.public_links import absolutize_readme
+
+PUBLIC_DIR = Path(__file__).resolve().parents[1] / "public"
 
 DISCLOSURE_FILES_PATH = "public/disclosure-files.json"
 PIPELINE_DATA_PATH = "public/pipeline-data.json"
@@ -85,9 +88,12 @@ def copy_to_latest():
     """Copy the versioned output directory to latest/ as a build-time snapshot.
 
     Not a symlink: Static hosts and various git checkout paths don't
-    reliably serve/preserve symlinks.
+    reliably serve/preserve symlinks. Data links in the copied README are
+    made absolute so they resolve on GitHub, where the data files are LFS
+    pointers.
     """
     shutil.copytree(OUTPUT_DIR, LATEST_DIR, dirs_exist_ok=True)
+    absolutize_readme(Path(LATEST_DIR) / "README.md", PUBLIC_DIR)
 
 
 def publish(

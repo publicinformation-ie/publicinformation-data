@@ -25,10 +25,13 @@ if str(REPO_ROOT) not in sys.path:
 from scripts.active_travel_splits import build_splits, write_splits
 from src.lib.body_refs import BASE_URI, build_body_slug_lookup, body_uri
 from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed
+from src.lib.public_links import write_absolutized_readme
 
 EXPORT_ALLOCATIONS_PATH = "pipelines/activetravel_pipeline/steps/export_allocations/output.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
 SLUG_SEED_PATH = "pipelines/foi_pipeline/steps/db_upload/slug_seed.json"
+PUBLIC_DIR = REPO_ROOT / "public"
+
 OUTPUT_DIR = "public/v1.0.0/active-travel-allocations"
 LATEST_DIR = "public/latest/active-travel-allocations"
 JSONLD_OUTPUT_PATH = f"{OUTPUT_DIR}/active-travel-allocations.jsonld"
@@ -128,18 +131,25 @@ def mirror_to_latest() -> bool:
 
     Not a symlink: static hosts and various git checkout paths do not reliably
     serve or preserve symlinks. An unchanged run therefore writes nothing.
+    The README is published through absolutize_data_links, so its links to
+    LFS-stored data files resolve on GitHub as well as on the site.
     """
     latest = Path(LATEST_DIR)
     latest.mkdir(parents=True, exist_ok=True)
     written = False
     for source in sorted(Path(OUTPUT_DIR).iterdir()):
+        if source.name == "README.md":
+            continue  # published below with absolute data links
         data = source.read_bytes()
         target = latest / source.name
         if target.exists() and target.read_bytes() == data:
             continue
         target.write_bytes(data)
         written = True
-    return written
+    readme_written = write_absolutized_readme(
+        Path(OUTPUT_DIR) / "README.md", latest / "README.md", PUBLIC_DIR
+    )
+    return written or readme_written
 
 
 def publish(jsonld_data, fieldnames, rows,

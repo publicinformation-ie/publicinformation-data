@@ -26,7 +26,7 @@
   spreadsheet program is needed.
 </p>
 
-<h2><a href="latest/public-bodies/public-bodies.csv">Public bodies</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/public-bodies/public-bodies.csv">Public bodies</a></h2>
 <p>Every public body in Ireland: its name, whether it handles Freedom of Information (FOI) requests, and its FOI contact email.</p>
 <table>
   <tr><th>Column</th><th>What it means</th></tr>
@@ -35,32 +35,32 @@
   <tr><td><code>foi_email_email</code></td><td>Their FOI contact email address</td></tr>
 </table>
 
-<h2><a href="latest/foi-disclosures/foi-disclosures.csv">FOI disclosures</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/foi-disclosures/foi-disclosures.csv">FOI disclosures</a></h2>
 <p>Records of information already released under FOI: what was asked, who asked (e.g. journalist, member of the public), when, and the outcome.</p>
-<p>For one public body at a time, use the per-body files listed in the <a href="latest/foi-disclosures/bodies/manifest.json">manifest</a>. Cloning the repository? The combined files are built, not committed: run <code>python scripts/build_foi_combined.py</code> first. Dated, immutable copies with checksums: <code>https://releases.publicinformation.ie/foi-disclosures/</code>.</p>
+<p>For one public body at a time, use the per-body files listed in the <a href="https://data.publicinformation.ie/latest/foi-disclosures/bodies/manifest.json">manifest</a>. Cloning the repository? The combined files are built, not committed: run <code>python scripts/build_foi_combined.py</code> first. Dated, immutable copies with checksums: <code>https://releases.publicinformation.ie/foi-disclosures/</code>.</p>
 
-<h2><a href="latest/foi-request-files/foi-request-files.csv">FOI request files</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/foi-request-files/foi-request-files.csv">FOI request files</a></h2>
 <p>The original source documents each disclosure record came from.</p>
 
-<h2><a href="latest/who-does-what/who-does-what.csv">Who does what</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/who-does-what/who-does-what.csv">Who does what</a></h2>
 <p>Links from each public body to its page on the Government's "Who Does What" directory.</p>
 
-<h2><a href="latest/data-gov-ie-links/data-gov-ie-links.csv">data.gov.ie links</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/data-gov-ie-links/data-gov-ie-links.csv">data.gov.ie links</a></h2>
 <p>Links from each public body to its organisation page on data.gov.ie, Ireland's open data portal.</p>
 
-<h2><a href="latest/datacatalogue-gov-ie-links/datacatalogue-gov-ie-links.csv">datacatalogue.gov.ie links</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/datacatalogue-gov-ie-links/datacatalogue-gov-ie-links.csv">datacatalogue.gov.ie links</a></h2>
 <p>Links from each public body to its organisation page on datacatalogue.gov.ie, the Public Service Data Catalogue where public sector bodies list the data they hold, including "protected data" holdings under the EU Data Governance Act. A different catalogue from data.gov.ie, and a separate dataset.</p>
 
-<h2><a href="latest/lobbying-ie-links/lobbying-ie-links.csv">lobbying.ie links</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/lobbying-ie-links/lobbying-ie-links.csv">lobbying.ie links</a></h2>
 <p>Links from each public body to its page on lobbying.ie, Ireland's Register of Lobbying, with a point-in-time count of lobbying returns filed against it.</p>
 
-<h2><a href="latest/consultation-feeds/consultation-feeds.csv">Consultation feeds</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/consultation-feeds/consultation-feeds.csv">Consultation feeds</a></h2>
 <p>Links from each local authority to its RSS feed of open and upcoming public consultations, where it publishes one: subscribe to a single council with its <code>feed_url</code>, or import the <a href="latest/consultation-feeds/consultation-feeds.opml">OPML file</a> into a feed reader to follow all 26 at once. Five councils (Clare, Cork County, Dún Laoghaire-Rathdown, Leitrim and Wicklow) do not publish a usable feed and are not listed yet.</p>
 
-<h2><a href="latest/staff-numbers/staff-numbers.csv">Staff numbers</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/staff-numbers/staff-numbers.csv">Staff numbers</a></h2>
 <p>Full-time-equivalent (FTE) staff numbers for the latest reported quarter, from the Department of Public Expenditure's public service numbers file. Each row is linked to a public body where its name could be matched; aggregates such as Second Level Education are kept as unmatched rows so the totals still add up.</p>
 
-<h2><a href="latest/public-body-actions/actions.csv">Public body actions</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/public-body-actions/actions.csv">Public body actions</a></h2>
 <p>The published commitments ("actions") of public bodies, taken from their strategy and action-plan documents, together with how each action's reported status changed in later progress reports.</p>
 <table>
   <tr><th>Column</th><th>What it means</th></tr>
@@ -69,35 +69,35 @@
   <tr><td><code>original_deadline_start</code></td><td>The plan's deadline, as a normalised date</td></tr>
   <tr><td><code>lead</code></td><td>The organisation leading the action</td></tr>
 </table>
-<p>This dataset has four tables: <a href="latest/public-body-actions/actions.csv">actions</a> (one row per published action), <a href="latest/public-body-actions/action-status-observations.csv">status observations</a> (one row per progress report's update on an action), and <a href="latest/public-body-actions/action-relationships.csv">relationships</a> (how actions relate to one another), and <a href="latest/public-body-actions/action-milestones.csv">milestones</a> (one row per dated interim milestone of an action).</p>
+<p>This dataset has four tables: <a href="https://data.publicinformation.ie/latest/public-body-actions/actions.csv">actions</a> (one row per published action), <a href="https://data.publicinformation.ie/latest/public-body-actions/action-status-observations.csv">status observations</a> (one row per progress report's update on an action), and <a href="https://data.publicinformation.ie/latest/public-body-actions/action-relationships.csv">relationships</a> (how actions relate to one another), and <a href="https://data.publicinformation.ie/latest/public-body-actions/action-milestones.csv">milestones</a> (one row per dated interim milestone of an action).</p>
 
-<h2><a href="latest/motions/motions.csv">Motions</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/motions/motions.csv">Motions</a></h2>
 <p>Motions moved at meetings of Irish local authorities, from the authorities' published meeting minutes: who proposed and seconded each motion, the meeting date and type, and the outcome.</p>
 
-<h2><a href="latest/spc-meetings/meetings.csv">SPC meetings</a></h2>
-<p>Strategic Policy Committee meetings of three county councils, February 2025 to May 2026: Meath County Council (Transportation and Urban Regeneration), Kildare County Council (Transport, Mobility and Open Spaces) and Westmeath County Council (Planning, Regeneration &amp; Transportation): who attended, their attendance, agenda items with COFOG 1999 topics, official decisions as verbatim quotes, and the minutes themselves rendered verbatim as Markdown. Five tables — <a href="latest/spc-meetings/meetings.csv">meetings</a>, <a href="latest/spc-meetings/people.csv">people</a>, <a href="latest/spc-meetings/attendance.csv">attendance</a>, <a href="latest/spc-meetings/items.csv">items</a> and <a href="latest/spc-meetings/decisions.csv">decisions</a> — join on <code>meeting_id</code> and <code>person_id</code>. Topic codes come from the <a href="vocabularies/cofog-1999.md">COFOG 1999 vocabulary</a> (JSON, CSV and SKOS Turtle), and transport items carry <a href="vocabularies/transport-activity.md">transport-activity</a> groupings. The earlier <code>transport-subdomain</code> tags are retired and are mapped to those coarser groupings.</p>
+<h2><a href="https://data.publicinformation.ie/latest/spc-meetings/meetings.csv">SPC meetings</a></h2>
+<p>Strategic Policy Committee meetings of three county councils, February 2025 to May 2026: Meath County Council (Transportation and Urban Regeneration), Kildare County Council (Transport, Mobility and Open Spaces) and Westmeath County Council (Planning, Regeneration &amp; Transportation): who attended, their attendance, agenda items with COFOG 1999 topics, official decisions as verbatim quotes, and the minutes themselves rendered verbatim as Markdown. Five tables — <a href="https://data.publicinformation.ie/latest/spc-meetings/meetings.csv">meetings</a>, <a href="https://data.publicinformation.ie/latest/spc-meetings/people.csv">people</a>, <a href="https://data.publicinformation.ie/latest/spc-meetings/attendance.csv">attendance</a>, <a href="https://data.publicinformation.ie/latest/spc-meetings/items.csv">items</a> and <a href="https://data.publicinformation.ie/latest/spc-meetings/decisions.csv">decisions</a> — join on <code>meeting_id</code> and <code>person_id</code>. Topic codes come from the <a href="vocabularies/cofog-1999.md">COFOG 1999 vocabulary</a> (JSON, CSV and SKOS Turtle), and transport items carry <a href="vocabularies/transport-activity.md">transport-activity</a> groupings. The earlier <code>transport-subdomain</code> tags are retired and are mapped to those coarser groupings.</p>
 
-<h2><a href="latest/active-travel-allocations/active-travel-allocations.csv">Active Travel allocations</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/active-travel-allocations/active-travel-allocations.csv">Active Travel allocations</a></h2>
 <p>Every project the National Transport Authority gave Active Travel Investment Grant money to between 2022 and 2026: which local authority received it, the project's code and name, how much was allocated, and which page of which PDF it came from. Each row is one grant allocation for one project in one year, so the same project appears once for every year it was funded — filter the <code>project_code</code> column to follow a scheme across the five years.</p>
 
-<h2><a href="latest/transport-raci/assignments.csv">Transport RACI</a></h2>
+<h2><a href="https://data.publicinformation.ie/latest/transport-raci/assignments.csv">Transport RACI</a></h2>
 <p>Who is Responsible, Accountable, Consulted and Informed for local transport activities and lifecycle stages. This is analysis compiled by PublicInformation.ie, not official data: the assignments have been analysed for Meath County Council only. Each row is one activity × lifecycle stage.</p>
 <table>
   <tr><th>File</th><th>What it holds</th></tr>
-  <tr><td><a href="latest/transport-raci/assignments.csv">assignments.csv</a></td><td>One line per assessed assignment, with activity, stage, evidence and public note.</td></tr>
-  <tr><td><a href="latest/transport-raci/assignment-roles.csv">assignment-roles.csv</a></td><td>One line per role (R, A, C or I) and party.</td></tr>
-  <tr><td><a href="latest/transport-raci/assignment-sources.csv">assignment-sources.csv</a></td><td>The source IDs behind each assignment.</td></tr>
-  <tr><td><a href="latest/transport-raci/rows.csv">rows.csv</a></td><td>Every activity × stage row and whether it has been assessed.</td></tr>
-  <tr><td><a href="latest/transport-raci/raci-wide.csv">raci-wide.csv</a></td><td>The readable view: one line per assignment with party names and evidence in plain words.</td></tr>
-  <tr><td><a href="latest/transport-raci/variants.csv">variants.csv</a></td><td>The variant labels used on assignments.</td></tr>
-  <tr><td><a href="latest/transport-raci/sources.csv">sources.csv</a></td><td>The citation and URL for every source.</td></tr>
-  <tr><td><a href="latest/transport-raci/boundary-rules.csv">boundary-rules.csv</a></td><td>The rules that decide which stage a decision belongs to.</td></tr>
+  <tr><td><a href="https://data.publicinformation.ie/latest/transport-raci/assignments.csv">assignments.csv</a></td><td>One line per assessed assignment, with activity, stage, evidence and public note.</td></tr>
+  <tr><td><a href="https://data.publicinformation.ie/latest/transport-raci/assignment-roles.csv">assignment-roles.csv</a></td><td>One line per role (R, A, C or I) and party.</td></tr>
+  <tr><td><a href="https://data.publicinformation.ie/latest/transport-raci/assignment-sources.csv">assignment-sources.csv</a></td><td>The source IDs behind each assignment.</td></tr>
+  <tr><td><a href="https://data.publicinformation.ie/latest/transport-raci/rows.csv">rows.csv</a></td><td>Every activity × stage row and whether it has been assessed.</td></tr>
+  <tr><td><a href="https://data.publicinformation.ie/latest/transport-raci/raci-wide.csv">raci-wide.csv</a></td><td>The readable view: one line per assignment with party names and evidence in plain words.</td></tr>
+  <tr><td><a href="https://data.publicinformation.ie/latest/transport-raci/variants.csv">variants.csv</a></td><td>The variant labels used on assignments.</td></tr>
+  <tr><td><a href="https://data.publicinformation.ie/latest/transport-raci/sources.csv">sources.csv</a></td><td>The citation and URL for every source.</td></tr>
+  <tr><td><a href="https://data.publicinformation.ie/latest/transport-raci/boundary-rules.csv">boundary-rules.csv</a></td><td>The rules that decide which stage a decision belongs to.</td></tr>
 </table>
-<p>Read the <a href="latest/transport-raci/README.md">README</a> for how to read a RACI line and which roles are still awaiting review, or take the <a href="latest/transport-raci/transport-raci.json">nested JSON</a>.</p>
+<p>Read the <a href="latest/transport-raci/README.md">README</a> for how to read a RACI line and which roles are still awaiting review, or take the <a href="https://data.publicinformation.ie/latest/transport-raci/transport-raci.json">nested JSON</a>.</p>
 
 <h2>Worked example: find a body's FOI contact email</h2>
 <ol>
-  <li>Open <a href="latest/public-bodies/public-bodies.csv">public-bodies.csv</a> in a spreadsheet program.</li>
+  <li>Open <a href="https://data.publicinformation.ie/latest/public-bodies/public-bodies.csv">public-bodies.csv</a> in a spreadsheet program.</li>
   <li>Search or filter the <code>name</code> column for the body you're interested in.</li>
   <li>Read the <code>foi_email_email</code> column on that row — that's their FOI contact address.</li>
 </ol>

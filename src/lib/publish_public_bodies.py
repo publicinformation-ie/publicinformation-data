@@ -19,6 +19,7 @@ from pathlib import Path
 
 from .body_refs import BASE_URI, build_body_slug_lookup, body_uri
 from .dataset_publish import render_csv, render_jsonld, stamp_if_changed
+from .public_links import absolutize_readme
 
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
 INCLUSIONS_PATH = "pipelines/foi_pipeline/steps/find_public_bodies_subject_to_foi/inclusions.json"
@@ -307,13 +308,16 @@ def transform_to_csv_rows(records):
     return fieldnames, rows
 
 
-def copy_to_latest(versioned_dir, latest_dir):
+def copy_to_latest(versioned_dir, latest_dir, public_dir):
     """Copy the versioned output directory to latest/ as a build-time snapshot.
 
     Not a symlink: Static hosts and various git checkout paths don't
-    reliably serve/preserve symlinks.
+    reliably serve/preserve symlinks. Data links in the copied README are
+    made absolute so they resolve on GitHub, where the data files are LFS
+    pointers.
     """
     shutil.copytree(versioned_dir, latest_dir, dirs_exist_ok=True)
+    absolutize_readme(Path(latest_dir) / "README.md", public_dir)
 
 
 def publish(
@@ -380,7 +384,7 @@ def publish_public_bodies(repo_root, merged_bodies):
         ttl_path=repo_root / TTL_PATH,
     )
     if changed:
-        copy_to_latest(output_dir, repo_root / LATEST_DIR)
+        copy_to_latest(output_dir, repo_root / LATEST_DIR, repo_root / "public")
         print(f"Transformed {len(records)} public bodies to JSON-LD and CSV (content changed, dct:modified updated)")
     else:
         print(f"Transformed {len(records)} public bodies to JSON-LD and CSV (no content change, dct:modified untouched)")
