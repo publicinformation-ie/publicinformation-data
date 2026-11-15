@@ -18,7 +18,7 @@ Each FOI request file record contains:
 |----------|------|--------------|----------|
 | `@id` | URI | Persistent Cool URI for the file, derived from a hash of `document_url` | Yes |
 | `@type` | String | Entity type (`foi:FoiRequestFile`) | Yes |
-| `public_body` | URI | The `@id` of the public body this file belongs to, from the [Public Bodies dataset](../public-bodies/public-bodies.jsonld) | Yes |
+| `public_body` | URI | The `@id` of the public body this file belongs to, from the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld) | Yes |
 | `document_url` | URI | Direct URL to the source PDF/Excel file | Yes |
 | `source_page_url` | URI | URL of the page the file link was found on | Yes |
 | `file_type` | String | `pdf`, `xlsx`, or `xls` | Yes |
@@ -27,15 +27,15 @@ Fields intentionally **not** published in this Slice: `date_added` — not popul
 
 ## Files
 
-- **[foi-request-files.jsonld](foi-request-files.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
-- **[foi-request-files.csv](foi-request-files.csv)** — CSV, one row per file
-- **[foi-request-files.csv-metadata.json](foi-request-files.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
-- **[../../schemas/foi-request-files.schema.json](../../schemas/foi-request-files.schema.json)** — JSON Schema
+- **[foi-request-files.jsonld](https://data.publicinformation.ie/latest/foi-request-files/foi-request-files.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
+- **[foi-request-files.csv](https://data.publicinformation.ie/latest/foi-request-files/foi-request-files.csv)** — CSV, one row per file
+- **[foi-request-files.csv-metadata.json](https://data.publicinformation.ie/latest/foi-request-files/foi-request-files.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
+- **[../../schemas/foi-request-files.schema.json](https://data.publicinformation.ie/schemas/foi-request-files.schema.json)** — JSON Schema
 - **[../../catalog/dataset-foi-request-files.ttl](../../catalog/dataset-foi-request-files.ttl)** — DCAT-AP 3.0 dataset metadata (RDF/Turtle), related to the Public Bodies dataset via `dct:relation`
 
 ## Relationship to Public Bodies
 
-Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](../public-bodies/public-bodies.jsonld). To join the two datasets, match `foi-request-files[].public_body` against `public-bodies[].@id`.
+Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld). To join the two datasets, match `foi-request-files[].public_body` against `public-bodies[].@id`.
 
 ## Provenance
 

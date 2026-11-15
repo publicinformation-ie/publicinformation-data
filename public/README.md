@@ -26,7 +26,7 @@ there exactly as it does when browsed here on GitHub.
 | [Transport Policies](latest/transport-policies/README.md) | The 31 transport policies, strategies and codes of practice that define the transport document corpus, with links to their curated PDFs (see the Documents dataset's `index.json` for which are published). |
 | [Transport RACI](latest/transport-raci/README.md) | Who is Responsible, Accountable, Consulted and Informed for local transport activities and lifecycle stages, analysed for Meath County Council. Includes the [transport stage](vocabularies/transport-stage.md), [transport activity](vocabularies/transport-activity.md), [party](vocabularies/transport-raci-party.md) and [evidence level](vocabularies/raci-evidence-level.md) vocabularies. |
 | [Active Travel Allocations](latest/active-travel-allocations/README.md) | Every project the National Transport Authority allocated Active Travel Investment Grant money to between 2022 and 2026: the recipient, the project's code and name, and the amount in euro. |
-| [Documents](documents/index.json) | HTML bundles for the curated policy PDFs that convert fully; documents that do not, or are held back, are listed under `failed` in `index.json`. Each document is linked to its policy by `policy_id` and `policy_role`. |
+| [Documents](https://data.publicinformation.ie/documents/index.json) | HTML bundles for the curated policy PDFs that convert fully; documents that do not, or are held back, are listed under `failed` in `index.json`. Each document is linked to its policy by `policy_id` and `policy_role`. |
 
 ## Guides
 
@@ -39,10 +39,10 @@ there exactly as it does when browsed here on GitHub.
 Machine-readable dumps of the pipeline's working state, for debugging and
 provenance rather than everyday use:
 
-- [pipeline-data.json](pipeline-data.json) — per-body processing status.
-- [foi-disclosures.json](foi-disclosures.json) — disclosure records (built from the per-body files under `latest/foi-disclosures/bodies/`, not committed; see the [dataset README](latest/foi-disclosures/README.md)).
-- [disclosure-files.json](disclosure-files.json) — source documents discovered and processed.
-- [topics.json](topics.json) — generated disclosure topics.
+- [pipeline-data.json](https://data.publicinformation.ie/pipeline-data.json) — per-body processing status.
+- [foi-disclosures.json](https://data.publicinformation.ie/foi-disclosures.json) — disclosure records (built from the per-body files under `latest/foi-disclosures/bodies/`, not committed; see the [dataset README](latest/foi-disclosures/README.md)).
+- [disclosure-files.json](https://data.publicinformation.ie/disclosure-files.json) — source documents discovered and processed.
+- [topics.json](https://data.publicinformation.ie/topics.json) — generated disclosure topics.
 
 ## Technical reference
 

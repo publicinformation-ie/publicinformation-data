@@ -20,7 +20,7 @@ Each consultation-feed record contains:
 |----------|------|--------------|----------|
 | `@id` | URI | Persistent Cool URI for the record, under `/consultation-feeds/`; the path segment is the council's permanent slug from the Public Bodies dataset | Yes |
 | `@type` | String | Entity type (`cf:ConsultationFeed`) | Yes |
-| `public_body` | URI | The `@id` of the council this feed belongs to, from the [Public Bodies dataset](../public-bodies/public-bodies.jsonld) | Yes |
+| `public_body` | URI | The `@id` of the council this feed belongs to, from the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld) | Yes |
 | `consultation_url` | URI | The council's consultation page, for people reading in a browser | Yes |
 | `feed_url` | URI | The council's RSS feed of open and upcoming consultations | Yes |
 | `platform` | String | Platform publishing the feed: `civiq` or `wordpress` | Yes |
@@ -28,16 +28,16 @@ Each consultation-feed record contains:
 
 ## Files
 
-- **[consultation-feeds.jsonld](consultation-feeds.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
-- **[consultation-feeds.csv](consultation-feeds.csv)** — CSV, one row per council
-- **[consultation-feeds.csv-metadata.json](consultation-feeds.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
+- **[consultation-feeds.jsonld](https://data.publicinformation.ie/latest/consultation-feeds/consultation-feeds.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
+- **[consultation-feeds.csv](https://data.publicinformation.ie/latest/consultation-feeds/consultation-feeds.csv)** — CSV, one row per council
+- **[consultation-feeds.csv-metadata.json](https://data.publicinformation.ie/latest/consultation-feeds/consultation-feeds.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
 - **[consultation-feeds.opml](consultation-feeds.opml)** — OPML 2.0 subscription list of all 26 feeds, titled by council name, for importing into a feed reader
-- **[../../schemas/consultation-feeds.schema.json](../../schemas/consultation-feeds.schema.json)** — JSON Schema
+- **[../../schemas/consultation-feeds.schema.json](https://data.publicinformation.ie/schemas/consultation-feeds.schema.json)** — JSON Schema
 - **[../../catalog/dataset-consultation-feeds.ttl](../../catalog/dataset-consultation-feeds.ttl)** — DCAT-AP 3.0 dataset metadata (RDF/Turtle), related to the Public Bodies dataset via `dct:relation`
 
 ## Relationship to Public Bodies
 
-Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](../public-bodies/public-bodies.jsonld). To join the two datasets, match `consultation-feeds[].public_body` against `public-bodies[].@id`.
+Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld). To join the two datasets, match `consultation-feeds[].public_body` against `public-bodies[].@id`.
 
 ## Provenance
 

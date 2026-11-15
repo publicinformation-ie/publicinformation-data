@@ -23,6 +23,7 @@ Before writing a new one-off analysis snippet, check whether one of these alread
 | Publish the semantics layer (local SKOS vocabularies, bindings, metrics, registry, glossary) from `reference/semantics/` | `build_semantics.py` — run it after any `transform_*` refresh and after any scheme, bindings or metrics edit; refuses sources with no review record; `--check` compares without writing (a stale metric example fails it). |
 | Publish the transport RACI vocabularies and dataset | `build_transport_raci.py` — single writer of `public/vocabularies/transport-*`, `raci-evidence-level.*`, `public/ns/<vocabulary>/`, `public/latest/transport-raci/`, `public/v0.1.0/transport-raci/` and the DCAT record; validates and leak-checks fail closed. `--check` compares without writing. |
 | Rebuild the transport RACI master from the L4 handoff | `migrate_transport_raci_handoff.py` — exact mapping only, logs every unmappable value, applies human rulings, public-text rewrites, corrections and added sources as data. One-off; the committed master is the source of truth after it runs. |
+| Fix (or check) data-file links in the published docs | `absolutize_public_links.py` — rewrites relative `.csv`/`.json`/`.jsonld`/`.ndjson`/`.xlsx` links in the mutable docs under `public/` as absolute `data.publicinformation.ie` URLs; a relative link serves a Git LFS pointer on GitHub. `--check` verifies without writing. |
 
 ## Prefer extending over duplicating
 

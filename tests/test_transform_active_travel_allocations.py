@@ -162,6 +162,8 @@ def test_latest_mirrors_the_versioned_directory_byte_for_byte(tmp_path, monkeypa
     (versioned / "README.md").write_text("# readme")
     monkeypatch.setattr(transform, "OUTPUT_DIR", str(versioned))
     monkeypatch.setattr(transform, "LATEST_DIR", str(latest))
+    # The README is published with absolute data links, resolved against public/.
+    monkeypatch.setattr(transform, "PUBLIC_DIR", tmp_path)
 
     assert mirror_to_latest() is True
     for name in ("a.jsonld", "README.md"):

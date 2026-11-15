@@ -18,22 +18,22 @@ Each data.gov.ie link record contains:
 |----------|------|--------------|----------|
 | `@id` | URI | Persistent Cool URI for the link record, under `/data-gov-ie-links/` (not the public body's own `@id` — this is an annotation record) | Yes |
 | `@type` | String | Entity type (`dgi:DataGovIeLink`) | Yes |
-| `public_body` | URI | The `@id` of the public body this link belongs to, from the [Public Bodies dataset](../public-bodies/public-bodies.jsonld) | Yes |
+| `public_body` | URI | The `@id` of the public body this link belongs to, from the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld) | Yes |
 | `datagovie_slug` | String | CKAN's own URL slug for the organisation (the path segment in `datagovie_url`) | Yes |
 | `datagovie_url` | URI | Link to the organisation's page on data.gov.ie | Yes |
 | `datagovie_package_count` | Integer | Number of datasets the organisation has published on data.gov.ie, as of the pipeline run that produced this record | Yes |
 
 ## Files
 
-- **[data-gov-ie-links.jsonld](data-gov-ie-links.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
-- **[data-gov-ie-links.csv](data-gov-ie-links.csv)** — CSV, one row per link
-- **[data-gov-ie-links.csv-metadata.json](data-gov-ie-links.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
-- **[../../schemas/data-gov-ie-links.schema.json](../../schemas/data-gov-ie-links.schema.json)** — JSON Schema
+- **[data-gov-ie-links.jsonld](https://data.publicinformation.ie/latest/data-gov-ie-links/data-gov-ie-links.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
+- **[data-gov-ie-links.csv](https://data.publicinformation.ie/latest/data-gov-ie-links/data-gov-ie-links.csv)** — CSV, one row per link
+- **[data-gov-ie-links.csv-metadata.json](https://data.publicinformation.ie/latest/data-gov-ie-links/data-gov-ie-links.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
+- **[../../schemas/data-gov-ie-links.schema.json](https://data.publicinformation.ie/schemas/data-gov-ie-links.schema.json)** — JSON Schema
 - **[../../catalog/dataset-data-gov-ie-links.ttl](../../catalog/dataset-data-gov-ie-links.ttl)** — DCAT-AP 3.0 dataset metadata (RDF/Turtle), related to the Public Bodies dataset via `dct:relation`
 
 ## Relationship to Public Bodies
 
-Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](../public-bodies/public-bodies.jsonld). To join the two datasets, match `data-gov-ie-links[].public_body` against `public-bodies[].@id`.
+Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld). To join the two datasets, match `data-gov-ie-links[].public_body` against `public-bodies[].@id`.
 
 ## Provenance
 

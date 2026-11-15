@@ -18,21 +18,21 @@ Each Who Does What link record contains:
 |----------|------|--------------|----------|
 | `@id` | URI | Persistent Cool URI for the link record, under `/who-does-what/` (not the public body's own `@id` — this is an annotation record, leaving room for future WDW-derived fields without touching `public-bodies`) | Yes |
 | `@type` | String | Entity type (`wdw:WhoDoesWhatLink`) | Yes |
-| `public_body` | URI | The `@id` of the public body this link belongs to, from the [Public Bodies dataset](../public-bodies/public-bodies.jsonld) | Yes |
+| `public_body` | URI | The `@id` of the public body this link belongs to, from the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld) | Yes |
 | `wdw_slug` | String | gov.ie's own URL slug for the body (e.g. `publicjobs`), preserved as an alias — not used to rename our canonical slug | Yes |
 | `wdw_url` | URI | Link to the body's "Who Does What" page on gov.ie | Yes |
 
 ## Files
 
-- **[who-does-what.jsonld](who-does-what.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
-- **[who-does-what.csv](who-does-what.csv)** — CSV, one row per link
-- **[who-does-what.csv-metadata.json](who-does-what.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
-- **[../../schemas/who-does-what.schema.json](../../schemas/who-does-what.schema.json)** — JSON Schema
+- **[who-does-what.jsonld](https://data.publicinformation.ie/latest/who-does-what/who-does-what.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
+- **[who-does-what.csv](https://data.publicinformation.ie/latest/who-does-what/who-does-what.csv)** — CSV, one row per link
+- **[who-does-what.csv-metadata.json](https://data.publicinformation.ie/latest/who-does-what/who-does-what.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
+- **[../../schemas/who-does-what.schema.json](https://data.publicinformation.ie/schemas/who-does-what.schema.json)** — JSON Schema
 - **[../../catalog/dataset-who-does-what.ttl](../../catalog/dataset-who-does-what.ttl)** — DCAT-AP 3.0 dataset metadata (RDF/Turtle), related to the Public Bodies dataset via `dct:relation`
 
 ## Relationship to Public Bodies
 
-Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](../public-bodies/public-bodies.jsonld). To join the two datasets, match `who-does-what[].public_body` against `public-bodies[].@id`.
+Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld). To join the two datasets, match `who-does-what[].public_body` against `public-bodies[].@id`.
 
 ## Provenance
 

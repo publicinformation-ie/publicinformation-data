@@ -34,7 +34,7 @@ Each motion record contains:
 |----------|------|--------------|----------|
 | `@id` | URI | Persistent Cool URI for the motion, `https://data.publicinformation.ie/motion/{motion_id}` | Yes |
 | `@type` | String | Entity type (`mot:Motion`) | Yes |
-| `public_body` | URI | The `@id` of the public body (local authority) whose meeting this motion was moved at, from the [Public Bodies dataset](../public-bodies/public-bodies.jsonld) | Yes |
+| `public_body` | URI | The `@id` of the public body (local authority) whose meeting this motion was moved at, from the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld) | Yes |
 | `public_body_id` | Integer | The body's internal `public_body_id`, retained as a join key | Yes |
 | `motion_id` | String | Canonical motion identifier, `<body slug>/[<district or committee slug>/]<meeting date>/m<NNN>`; the second segment is the district slug for a municipal district meeting and the committee slug for a committee meeting | Yes |
 | `municipal_district` | String | Municipal district the motion was moved in; absent for full-council and committee meetings | No |
@@ -47,24 +47,24 @@ Each motion record contains:
 | `proposer_councillor_id` | String | Canonical identifier (`<authority-slug>/<name-slug>`) of the proposer as a current-term councillor; present only for linked occurrences dated on/after 2024-06-07. Derived from councillor names matched to contactyourtd.ie, an unofficial, independently maintained aggregator; treat as a lead to confirm, not proof | No |
 | `seconder` | String | Councillor who seconded the motion; may be absent if not recorded | No |
 | `seconder_councillor_id` | String | Canonical identifier (`<authority-slug>/<name-slug>`) of the seconder as a current-term councillor; present only for linked occurrences dated on/after 2024-06-07. Derived from councillor names matched to contactyourtd.ie, an unofficial, independently maintained aggregator; treat as a lead to confirm, not proof | No |
-| `status` | String | Outcome of the motion, one of the [motion-status vocabulary](../../vocabularies/motion-status.csv) terms | Yes |
+| `status` | String | Outcome of the motion, one of the [motion-status vocabulary](https://data.publicinformation.ie/vocabularies/motion-status.csv) terms | Yes |
 
 ## Files
 
-- **[motions.jsonld](motions.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
-- **[motions.csv](motions.csv)** — CSV, one row per motion
-- **[motions.csv-metadata.json](motions.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
-- **[../../schemas/motions.schema.json](../../schemas/motions.schema.json)** — JSON Schema
-- **[../../vocabularies/motion-status.csv](../../vocabularies/motion-status.csv)** — the closed `status` vocabulary
+- **[motions.jsonld](https://data.publicinformation.ie/latest/motions/motions.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
+- **[motions.csv](https://data.publicinformation.ie/latest/motions/motions.csv)** — CSV, one row per motion
+- **[motions.csv-metadata.json](https://data.publicinformation.ie/latest/motions/motions.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
+- **[../../schemas/motions.schema.json](https://data.publicinformation.ie/schemas/motions.schema.json)** — JSON Schema
+- **[../../vocabularies/motion-status.csv](https://data.publicinformation.ie/vocabularies/motion-status.csv)** — the closed `status` vocabulary
 - **[../../catalog/dataset-motions.ttl](../../catalog/dataset-motions.ttl)** — DCAT-AP 3.0 dataset metadata (RDF/Turtle), related to the Public Bodies dataset via `dct:relation`
 
 ## Relationship to Public Bodies
 
-Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](../public-bodies/public-bodies.jsonld). The link is resolved through the same permanent slug machinery as public-bodies (seeded in `slug_seed.json`), never through the minutes pipeline's own body slug — so even if that slug drifts, the published URI always matches public-bodies. A motion whose `public_body_id` does not resolve to a known body fails publication rather than being guessed or dropped. To join the two datasets, match `motions[].public_body` against `public-bodies[].@id`, or use the retained `public_body_id`.
+Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld). The link is resolved through the same permanent slug machinery as public-bodies (seeded in `slug_seed.json`), never through the minutes pipeline's own body slug — so even if that slug drifts, the published URI always matches public-bodies. A motion whose `public_body_id` does not resolve to a known body fails publication rather than being guessed or dropped. To join the two datasets, match `motions[].public_body` against `public-bodies[].@id`, or use the retained `public_body_id`.
 
 ## Status Vocabulary
 
-`status` is a closed set of six terms, published at [../../vocabularies/motion-status.csv](../../vocabularies/motion-status.csv) and mirrored by the JSON Schema's `status` enum:
+`status` is a closed set of six terms, published at [../../vocabularies/motion-status.csv](https://data.publicinformation.ie/vocabularies/motion-status.csv) and mirrored by the JSON Schema's `status` enum:
 
 | Notation | Meaning |
 |----------|---------|

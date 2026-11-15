@@ -6,6 +6,8 @@ from pathlib import Path
 import jsonschema
 from jsonschema.validators import validator_for
 
+from src.lib.public_links import absolutize_data_links
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = REPO_ROOT / "public/schemas/active-travel-allocations.schema.json"
 VERSIONED = REPO_ROOT / "public/v1.0.0/active-travel-allocations"
@@ -97,11 +99,21 @@ def test_the_csv_row_count_matches_the_jsonld_graph():
     assert len(rows) == len(records())
 
 
-def test_latest_mirrors_the_versioned_release_byte_for_byte():
+def test_latest_mirrors_the_versioned_release():
+    """latest/ mirrors v1.0.0 byte for byte, except the README's data links.
+
+    Those are absolute so they resolve on GitHub, where the data files
+    themselves are Git LFS pointers (see src/lib/public_links.py).
+    """
     for path in sorted(VERSIONED.iterdir()):
         mirror = LATEST / path.name
         assert mirror.exists(), path.name
-        assert mirror.read_bytes() == path.read_bytes(), path.name
+        if path.name == "README.md":
+            assert mirror.read_text(encoding="utf-8") == absolutize_data_links(
+                path.read_text(encoding="utf-8"), "latest/active-travel-allocations"
+            )
+        else:
+            assert mirror.read_bytes() == path.read_bytes(), path.name
 
 
 def test_the_catalogue_entry_parses_and_versions_with_the_directory():
