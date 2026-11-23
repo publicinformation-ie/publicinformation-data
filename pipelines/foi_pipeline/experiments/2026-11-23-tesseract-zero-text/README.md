@@ -143,22 +143,48 @@ Of the 14 excluded files (financial statements and non-log scans), `tesseract_ru
 
 Two are worth flagging separately. Body 1208's `non-personal-foi-requests-{february,march}-2015.pdf` are genuine FOI logs that sit outside the pipeline (verification did not accept them). Tesseract reads them cleanly, but they are **borderless** tables: no rules to detect, so the reconstruction falls back to a single column. That is a borderless-table extraction problem plus a verification-triage question — neither is solved by OCR.
 
-### 6. Cost
+### 6. What Mistral actually costs, and what Tesseract could displace
 
-Free and local. Roughly 2 seconds per page at 300 dpi including orientation detection on this machine (17 files, ~390 pages, one pass). No API key, no network, deterministic for a given Tesseract version.
+Measured by `mistral_cost.py` from `transform_disclosure_files/ocr_cache/` (one entry = one successful paid OCR call, cached forever) and the PDF cache:
+
+| | Files | Pages |
+|---|---:|---:|
+| Paid Mistral OCR calls ever made | 1,266 | 10,553 |
+| … still present in the current `verify_disclosure_files` output | 910 | 7,276 |
+| … on PDFs with a text layer | 1,262 | — |
+| … on PDFs with no pymupdf text | 4 | 19 |
+| … **image-only under both extractors** | **2** | **8** |
+| Files where Mistral currently wins selection | 91 | 570 |
+
+The 356 calls outside the current verify output are superseded URLs (a re-fetched file gets a new URL and therefore a new cache key); their pages were paid for once and are counted as history.
+
+Two of the four no-pymupdf-text files need no OCR at all: `pdfplumber` reads 8.8k and 33k characters from bodies 1010 and 1129, which is why they are not in the zero-text population. The genuinely image-only paid files are 1200 (7 pages) and 1470 (1 page).
+
+At current list prices (`mistral-ocr-latest`; $4 per 1,000 pages on OCR 4.1, $2 on OCR 3) lifetime spend is roughly **$21–42** for 10,553 pages, and the image-only subset — everything Tesseract could displace — is **8 pages, 1.6–3.2 cents**.
+
+The important row is the third. **1,262 of the 1,266 paid calls were on PDFs that already have a text layer.** Mistral is used primarily as a better *table-structure* model, not as an OCR engine, so Tesseract is the wrong substitute there: rasterising an exact text layer to OCR can only lose fidelity. "Tesseract is free" does not make it a cheaper replacement for most of the Mistral bill.
+
+Tesseract's own cost: free, local, ~2 s/page at 300 dpi including orientation detection (17 files, ~390 pages, one pass). No key, no network, deterministic per Tesseract version.
 
 ## Conclusion
 
-**The experiment does not justify a Tesseract step in the pipeline today.** It does establish what such a step would look like and where its limits are.
+Revised after costing Mistral properly. The first draft argued from coverage alone — "one broken file is not worth a new extractor" — and under-weighted that the alternative to a free candidate is a paid one. The cost check cuts both ways: it makes a free candidate easier to justify, and it shows the saving would be negligible.
 
-- **Character recognition is a solved part.** Tesseract read 97–99% of the tokens Mistral read. Any remaining gap is layout.
-- **A table model is mandatory.** Without rule detection, Tesseract output is a single column and produces nothing. With it, output passes the structure gate on 2 of 3 files. The middle-ground heuristics (whitespace gutters, one-cell-per-line) are not viable.
-- **It matches the paid model on clean or rotated tables, and loses on photographed ones.** On 1200 it is at parity with Mistral at zero cost; on 1470 it fails outright. That suggests a sensible shape if one is ever built: try Tesseract first, keep Mistral as the fallback when the structure score fails.
-- **The prize today is one file, and half of its remaining gap is vocabulary.** 1335 is the only zero-text file that both reaches transform and fails: 0 cells today, 43 partial records with Tesseract. Of its three missing fields, one is an OCR miss (a dropped header word) and two are missing header mappings in `lib.column_map` — which affect text-layer PDFs too.
+**Tesseract is worth adding, but only as a free, structure-gated candidate for zero-text PDFs.** It is not a general Mistral replacement, and the money saved is small; the case rests on coverage and bounded risk.
 
-So the ordering of work implied by the data is: fix the vocabulary and header-detection gaps first (they affect far more than 17 files), and treat OCR as a fallback for the shrinking set of genuinely image-only documents. Building a Tesseract step now would add a fifth extractor, a new paid-step boundary question, and a rule detector to maintain, to recover most of one file.
+- **The paid footprint it can address is tiny.** Only **2 of 1,266** paid OCR calls were on genuinely image-only PDFs — 8 pages, about 2–3 cents of lifetime spend. Two more were pymupdf-empty but readable by `pdfplumber`. The other 1,262 calls were text-layer PDFs where Tesseract would be a downgrade. This is not a cost-cutting change; anyone expecting the Mistral bill to fall should look at the 91 text-layer files where Mistral wins, not at OCR.
+- **The one file that actually fails was never paid for.** 1335 is zero under both extractors and has no `ocr_cache` entry: production logs `TableStructureUnreliable` and spends nothing. Tesseract would add coverage there, not remove spend — the change is worth doing for the records, not the bill.
+- **But it is free and the downside is bounded.** `transform_disclosure_files` already ranks candidates by `lib.table_structure` score, so a Tesseract candidate can only win when it scores better, and a bad result (1470) is discarded by the same gate that empties unreliable rows today. About 100 lines reusing `src/lib/ocr.py` plus the rule detector in `run_tesseract.py`.
+- **It converts the image-only case from "pay or fail" to "free".** On 1200 it matched Mistral (58 vs 59 records, 5.81 vs 6.00 fields). On 1335 — the only zero-text file that reaches transform and fails — it produces 43 records where production produces zero.
+- **New scans keep arriving.** The 8-page stock understates the flow: each new image-only PDF currently either costs a paid call or becomes another logged `TableStructureUnreliable` error.
 
-If a zero-text fallback is wanted later, `run_tesseract.py`'s `tesseract_ruled` variant is the design to port: 300 dpi, `lib.ocr.ocr_words`, OSD rotation, raster rule detection, one document-wide column set, `_merge_page_splits`, then gate on `lib.table_structure.passes` before accepting the rows.
+Caveats that stay true:
+
+- It fails on skewed photographs (1470, structure 0.615). Mistral must remain the fallback; skipping it because Tesseract passed would quietly reduce quality.
+- 1335's remaining gaps are not OCR: `FOI Request Number` and `Date request response issued` are missing from `lib.column_map`, and `extract_disclosures_detect_header_row` takes a caption row as the header. Fix those separately — they affect text-layer PDFs too.
+- A Tesseract candidate will not reduce spend unless the pipeline is willing to skip Mistral when the free candidate passes. At these amounts that trade is not worth the quality risk, so budget for Tesseract as added coverage, not as a saving.
+
+If the candidate is built, `run_tesseract.py`'s `tesseract_ruled` variant is the design to port: 300 dpi, `lib.ocr.ocr_words`, OSD rotation, raster rule detection, one document-wide column set, `_merge_page_splits`, then `lib.table_structure.passes` before the rows are offered to selection.
 
 ## Reproduce
 
@@ -175,6 +201,10 @@ uv run --with pymupdf --with pytesseract --with pillow --with numpy python \
 
 uv run --with pymupdf --with pytesseract --with pillow --with numpy python \
   experiments/2026-11-23-tesseract-zero-text/report.py --steps-dir "$STEPS"
+
+# what Mistral has cost, and how much of it is image-only (updates findings.json)
+uv run --with pymupdf --with pdfplumber python \
+  experiments/2026-11-23-tesseract-zero-text/mistral_cost.py --steps-dir "$STEPS"
 ```
 
 `--steps-dir` is required in a fresh worktree: the PDF cache and the step outputs are generated artifacts (gitignored or produced by the pipeline), so a worktree checks out without them. Point it at the checkout that has run the pipeline.

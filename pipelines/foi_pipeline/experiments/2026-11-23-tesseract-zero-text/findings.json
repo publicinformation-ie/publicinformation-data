@@ -3750,5 +3750,73 @@
         }
       }
     }
+  },
+  "mistral_cost": {
+    "measured_at": "2026-11-23T10:01:39.750688+00:00",
+    "paid_ocr_calls_ever": 1266,
+    "paid_pages_total": 10553,
+    "page_counted": 1266,
+    "page_count_unknown": 0,
+    "paid_calls_in_current_output": 910,
+    "paid_pages_in_current_output": 7276,
+    "paid_calls_text_layer": 1262,
+    "paid_calls_no_pymupdf_text": 4,
+    "paid_pages_no_pymupdf_text": 19,
+    "paid_calls_image_only": 2,
+    "paid_pages_image_only": 8,
+    "image_only_paid_files": [
+      {
+        "public_body_id": 1470,
+        "pages": 1,
+        "file_url": "https://laois.ie/sites/default/files/2024-06/FOI-Disclosure-Log-2023.pdf",
+        "pdfplumber_chars": 0
+      },
+      {
+        "public_body_id": 1200,
+        "pages": 7,
+        "file_url": "https://assets.gov.ie/static/documents/foi-disclosure-log-2017-efec4c68-3b79-4410-9af4-bc13c05f3d86.pdf",
+        "pdfplumber_chars": 0
+      }
+    ],
+    "zero_text_paid_files": [
+      {
+        "public_body_id": 1470,
+        "pages": 1,
+        "file_url": "https://laois.ie/sites/default/files/2024-06/FOI-Disclosure-Log-2023.pdf",
+        "pdfplumber_chars": 0
+      },
+      {
+        "public_body_id": 1129,
+        "pages": 9,
+        "file_url": "https://www.clarecoco.ie/sites/default/files/2025-01/foi-disclosure-log-january-to-december-2022-48238.pdf",
+        "pdfplumber_chars": 32956
+      },
+      {
+        "public_body_id": 1200,
+        "pages": 7,
+        "file_url": "https://assets.gov.ie/static/documents/foi-disclosure-log-2017-efec4c68-3b79-4410-9af4-bc13c05f3d86.pdf",
+        "pdfplumber_chars": 0
+      },
+      {
+        "public_body_id": 1010,
+        "pages": 2,
+        "file_url": "https://www.pleanala.ie/getmedia/173c9e15-2d5d-4a99-901e-1c59ffb8af8d/Disclosure-log-2023-Q2.pdf",
+        "pdfplumber_chars": 8837
+      }
+    ],
+    "files_selecting_mistral": 91,
+    "pages_selecting_mistral": 570,
+    "estimated_spend": {
+      "OCR 4.1 (list)": 42.21,
+      "OCR 3 (list)": 21.11
+    },
+    "estimated_spend_zero_pymupdf": {
+      "OCR 4.1 (list)": 0.076,
+      "OCR 3 (list)": 0.038
+    },
+    "estimated_spend_image_only": {
+      "OCR 4.1 (list)": 0.032,
+      "OCR 3 (list)": 0.016
+    }
   }
 }
