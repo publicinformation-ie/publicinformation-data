@@ -11,6 +11,7 @@ Experiments live in dated subdirectories (`YYYY-MM-DD-<slug>/`). Each has its ow
 | 2026-11-14 | [pdf-extractor-bakeoff](2026-11-14-pdf-extractor-bakeoff/) | Cached Mistral replay: 74 clean vs 78 current of 208 cached error PDFs; no gain |
 | 2026-11-15 | [gating-round-01-1594-non-personal](2026-11-15-gating-round-01-1594-non-personal/) | Gate fault (DD-Mon-YY dates misread as references): `gate-dd-mon-yy` passes 4/4 files, +568 records, 0 controls worse; NOT shipped (user: no, current is wrong on 3 controls) |
 | 2026-11-17 | [gating-triage-source-files](2026-11-17-gating-triage-source-files/) | Triage of 74 source files (kind S): 19 non-FOI files (forms, guides) excluded upstream in verify_disclosure_files, 40 hard_table, 15 small_log; assess errors 126 -> 107, no change to any other file's records; no URL pattern added |
+| 2026-11-23 | [tesseract-zero-text](2026-11-23-tesseract-zero-text/) | 17 zero-text PDFs, only 3 reach transform. Tesseract reads 97–99% of Mistral's tokens, but columns need raster rule detection — whitespace/line heuristics give 1 column and 0 records. At parity with Mistral on a rotated scan (58 vs 59 records), fails on a skewed photo. Only real gain: Fáilte Ireland 2024 log 0 → 43 partial records, and 2 of its 3 missing fields are `column_map` gaps, not OCR. Not adopted. |
 
 ## Gating rounds
 
@@ -66,6 +67,13 @@ pdfplumber parameter sweeps hit a ceiling because many PDF quality issues are st
 - Pruning all-None columns (`_prune_null_columns`, implemented 2026-06-04)
 
 Header detection issues (`null_first_row`) are better addressed in `extract_disclosures_detect_header_row`.
+
+### Tesseract on image-only PDFs (2026-11-23)
+
+- Character recognition is not the bottleneck. On image-only disclosure logs Tesseract read 97–99% of the tokens Mistral read, at 74–95 mean confidence. Every remaining failure was layout.
+- Tesseract gives word boxes, not a table. Column recovery needs a structure model: projection-profile gutters found no document-wide gaps on any of the sampled tables and collapsed to one column. Detecting the table's raster rules (horizontal/vertical ink runs) is what works, and only when the scan is not skewed.
+- Two OCR-adjacent fixes pay off regardless of OCR: `lib.column_map` does not recognise `FOI Request Number` or `Date request response issued` (while it does recognise `FOI Reference Number` and `Date of Decision`), and `extract_disclosures_detect_header_row` takes a title row with two cells as the header, so logs with a caption row map nothing. Both affect text-layer PDFs too.
+- Zero-text is rare: 17 of 1,788 PDFs have no text layer under both pymupdf and pdfplumber, and only 3 of those reach transform. "pymupdf returns no text" over-counts by 2 files (19 vs 17), because pdfplumber still reads some of those files.
 
 ## Adding a new experiment
 
