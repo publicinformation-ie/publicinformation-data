@@ -75,21 +75,6 @@ RT-35.S8,RT-35,Construct and improve regional and local roads,S8,Land and rights
 RT-36.S15,RT-36,Control works on public roads by others,S15,"Monitoring, close-out and reporting",not assessed,0,1,false
 RT-39.S1,RT-39,Provide winter and emergency road maintenance,S1,Policy and strategy,not assessed,0,2,false
 RT-39.S15,RT-39,Provide winter and emergency road maintenance,S15,"Monitoring, close-out and reporting",not assessed,0,2,false
-WT-01.S1,WT-01,Plan and develop commercial port infrastructure,S1,Policy and strategy,not assessed,0,15,true
-WT-01.S2,WT-01,Plan and develop commercial port infrastructure,S2,Network and investment planning,not assessed,0,15,true
-WT-01.S3,WT-01,Plan and develop commercial port infrastructure,S3,Allocation to project,not assessed,0,15,true
-WT-01.S4,WT-01,Plan and develop commercial port infrastructure,S4,Sponsorship and funding application,not assessed,0,15,true
-WT-01.S5,WT-01,Plan and develop commercial port infrastructure,S5,Appraisal and design,not assessed,0,15,true
-WT-01.S5G,WT-01,Plan and develop commercial port infrastructure,S5G,Gateway and acceptance decision,not assessed,0,15,true
-WT-01.S6,WT-01,Plan and develop commercial port infrastructure,S6,"Environmental assessment, screening and exemption check",not assessed,0,15,true
-WT-01.S7a,WT-01,Plan and develop commercial port infrastructure,S7a,Statutory consent: LA development,not assessed,0,15,true
-WT-01.S7c,WT-01,Plan and develop commercial port infrastructure,S7c,Statutory consent: application or appeal to ACP,not assessed,0,15,true
-WT-01.S8,WT-01,Plan and develop commercial port infrastructure,S8,Land and rights acquisition,not assessed,0,15,true
-WT-01.S9,WT-01,Plan and develop commercial port infrastructure,S9,Procurement and contract award,not assessed,0,15,true
-WT-01.S10,WT-01,Plan and develop commercial port infrastructure,S10,Construction and implementation,not assessed,0,15,true
-WT-01.S11,WT-01,Plan and develop commercial port infrastructure,S11,Operation and service management,not assessed,0,15,true
-WT-01.S12,WT-01,Plan and develop commercial port infrastructure,S12,Maintenance and renewal,not assessed,0,15,true
-WT-01.S15,WT-01,Plan and develop commercial port infrastructure,S15,"Monitoring, close-out and reporting",not assessed,0,15,true
 WT-02.S1,WT-02,"Own, operate and maintain local authority piers and harbours",S1,Policy and strategy,not assessed,0,15,true
 WT-02.S2,WT-02,"Own, operate and maintain local authority piers and harbours",S2,Network and investment planning,not assessed,0,15,true
 WT-02.S3,WT-02,"Own, operate and maintain local authority piers and harbours",S3,Allocation to project,not assessed,0,15,true
@@ -120,83 +105,15 @@ WT-03.S10,WT-03,Provide and maintain local water transport facilities,S10,Constr
 WT-03.S11,WT-03,Provide and maintain local water transport facilities,S11,Operation and service management,not assessed,0,15,true
 WT-03.S12,WT-03,Provide and maintain local water transport facilities,S12,Maintenance and renewal,not assessed,0,15,true
 WT-03.S15,WT-03,Provide and maintain local water transport facilities,S15,"Monitoring, close-out and reporting",not assessed,0,15,true
-WT-04.S1,WT-04,Plan or support local water passenger and freight services,S1,Policy and strategy,not assessed,0,6,true
-WT-04.S2,WT-04,Plan or support local water passenger and freight services,S2,Network and investment planning,not assessed,0,6,true
-WT-04.S3,WT-04,Plan or support local water passenger and freight services,S3,Allocation to project,not assessed,0,6,true
-WT-04.S9,WT-04,Plan or support local water passenger and freight services,S9,Procurement and contract award,not assessed,0,6,true
-WT-04.S11,WT-04,Plan or support local water passenger and freight services,S11,Operation and service management,not assessed,0,6,true
-WT-04.S15,WT-04,Plan or support local water passenger and freight services,S15,"Monitoring, close-out and reporting",not assessed,0,6,true
+WT-04.S3,WT-04,Plan or support local water passenger and freight services,S3,Allocation to project,not assessed,0,1,false
 WT-05.S11,WT-05,Administer local harbour and marine asset arrangements,S11,Operation and service management,not assessed,0,4,true
 WT-05.S13a,WT-05,Administer local harbour and marine asset arrangements,S13a,Rules and bye-laws,not assessed,0,4,true
 WT-05.S14,WT-05,Administer local harbour and marine asset arrangements,S14,Enforcement,not assessed,0,4,true
 WT-05.S15,WT-05,Administer local harbour and marine asset arrangements,S15,"Monitoring, close-out and reporting",not assessed,0,4,true
-RL-01.S1,RL-01,"Plan, construct and maintain heavy railway infrastructure",S1,Policy and strategy,not assessed,0,15,true
-RL-01.S2,RL-01,"Plan, construct and maintain heavy railway infrastructure",S2,Network and investment planning,not assessed,0,15,true
-RL-01.S3,RL-01,"Plan, construct and maintain heavy railway infrastructure",S3,Allocation to project,not assessed,0,15,true
-RL-01.S4,RL-01,"Plan, construct and maintain heavy railway infrastructure",S4,Sponsorship and funding application,not assessed,0,15,true
-RL-01.S5,RL-01,"Plan, construct and maintain heavy railway infrastructure",S5,Appraisal and design,not assessed,0,15,true
-RL-01.S5G,RL-01,"Plan, construct and maintain heavy railway infrastructure",S5G,Gateway and acceptance decision,not assessed,0,15,true
-RL-01.S6,RL-01,"Plan, construct and maintain heavy railway infrastructure",S6,"Environmental assessment, screening and exemption check",not assessed,0,15,true
-RL-01.S7a,RL-01,"Plan, construct and maintain heavy railway infrastructure",S7a,Statutory consent: LA development,not assessed,0,15,true
-RL-01.S7c,RL-01,"Plan, construct and maintain heavy railway infrastructure",S7c,Statutory consent: application or appeal to ACP,not assessed,0,15,true
-RL-01.S8,RL-01,"Plan, construct and maintain heavy railway infrastructure",S8,Land and rights acquisition,not assessed,0,15,true
-RL-01.S9,RL-01,"Plan, construct and maintain heavy railway infrastructure",S9,Procurement and contract award,not assessed,0,15,true
-RL-01.S10,RL-01,"Plan, construct and maintain heavy railway infrastructure",S10,Construction and implementation,not assessed,0,15,true
-RL-01.S11,RL-01,"Plan, construct and maintain heavy railway infrastructure",S11,Operation and service management,not assessed,0,15,true
-RL-01.S12,RL-01,"Plan, construct and maintain heavy railway infrastructure",S12,Maintenance and renewal,not assessed,0,15,true
-RL-01.S15,RL-01,"Plan, construct and maintain heavy railway infrastructure",S15,"Monitoring, close-out and reporting",not assessed,0,15,true
 RL-02.S7a,RL-02,"Plan, construct and maintain urban rapid transit infrastructure",S7a,Statutory consent: LA development,not assessed,0,1,false
-RL-03.S1,RL-03,Plan and provide railway passenger and freight services,S1,Policy and strategy,not assessed,0,6,true
-RL-03.S2,RL-03,Plan and provide railway passenger and freight services,S2,Network and investment planning,not assessed,0,6,true
-RL-03.S3,RL-03,Plan and provide railway passenger and freight services,S3,Allocation to project,not assessed,0,6,true
-RL-03.S9,RL-03,Plan and provide railway passenger and freight services,S9,Procurement and contract award,not assessed,0,6,true
-RL-03.S11,RL-03,Plan and provide railway passenger and freight services,S11,Operation and service management,not assessed,0,6,true
-RL-03.S15,RL-03,Plan and provide railway passenger and freight services,S15,"Monitoring, close-out and reporting",not assessed,0,6,true
-RL-04.S1,RL-04,Provide and manage railway freight interchange facilities,S1,Policy and strategy,not assessed,0,15,true
-RL-04.S2,RL-04,Provide and manage railway freight interchange facilities,S2,Network and investment planning,not assessed,0,15,true
-RL-04.S3,RL-04,Provide and manage railway freight interchange facilities,S3,Allocation to project,not assessed,0,15,true
-RL-04.S4,RL-04,Provide and manage railway freight interchange facilities,S4,Sponsorship and funding application,not assessed,0,15,true
-RL-04.S5,RL-04,Provide and manage railway freight interchange facilities,S5,Appraisal and design,not assessed,0,15,true
-RL-04.S5G,RL-04,Provide and manage railway freight interchange facilities,S5G,Gateway and acceptance decision,not assessed,0,15,true
-RL-04.S6,RL-04,Provide and manage railway freight interchange facilities,S6,"Environmental assessment, screening and exemption check",not assessed,0,15,true
-RL-04.S7a,RL-04,Provide and manage railway freight interchange facilities,S7a,Statutory consent: LA development,not assessed,0,15,true
-RL-04.S7c,RL-04,Provide and manage railway freight interchange facilities,S7c,Statutory consent: application or appeal to ACP,not assessed,0,15,true
-RL-04.S8,RL-04,Provide and manage railway freight interchange facilities,S8,Land and rights acquisition,not assessed,0,15,true
-RL-04.S9,RL-04,Provide and manage railway freight interchange facilities,S9,Procurement and contract award,not assessed,0,15,true
-RL-04.S10,RL-04,Provide and manage railway freight interchange facilities,S10,Construction and implementation,not assessed,0,15,true
-RL-04.S11,RL-04,Provide and manage railway freight interchange facilities,S11,Operation and service management,not assessed,0,15,true
-RL-04.S12,RL-04,Provide and manage railway freight interchange facilities,S12,Maintenance and renewal,not assessed,0,15,true
-RL-04.S15,RL-04,Provide and manage railway freight interchange facilities,S15,"Monitoring, close-out and reporting",not assessed,0,15,true
-RL-05.S13b,RL-05,Regulate railway safety and certify railway operations,S13b,"Licences, permits and orders",not assessed,0,3,true
-RL-05.S14,RL-05,Regulate railway safety and certify railway operations,S14,Enforcement,not assessed,0,3,true
-RL-05.S15,RL-05,Regulate railway safety and certify railway operations,S15,"Monitoring, close-out and reporting",not assessed,0,3,true
-AT-01.S1,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S1,Policy and strategy,not assessed,0,15,true
-AT-01.S2,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S2,Network and investment planning,not assessed,0,15,true
-AT-01.S3,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S3,Allocation to project,not assessed,0,15,true
-AT-01.S4,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S4,Sponsorship and funding application,not assessed,0,15,true
-AT-01.S5,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S5,Appraisal and design,not assessed,0,15,true
-AT-01.S5G,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S5G,Gateway and acceptance decision,not assessed,0,15,true
-AT-01.S6,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S6,"Environmental assessment, screening and exemption check",not assessed,0,15,true
-AT-01.S7a,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S7a,Statutory consent: LA development,not assessed,0,15,true
-AT-01.S7c,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S7c,Statutory consent: application or appeal to ACP,not assessed,0,15,true
-AT-01.S8,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S8,Land and rights acquisition,not assessed,0,15,true
-AT-01.S9,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S9,Procurement and contract award,not assessed,0,15,true
-AT-01.S10,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S10,Construction and implementation,not assessed,0,15,true
-AT-01.S11,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S11,Operation and service management,not assessed,0,15,true
-AT-01.S12,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S12,Maintenance and renewal,not assessed,0,15,true
-AT-01.S15,AT-01,"Plan, develop and maintain airport and airfield infrastructure",S15,"Monitoring, close-out and reporting",not assessed,0,15,true
 AT-02.S1,AT-02,Plan and coordinate airport surface access,S1,Policy and strategy,not assessed,0,3,true
 AT-02.S2,AT-02,Plan and coordinate airport surface access,S2,Network and investment planning,not assessed,0,3,true
 AT-02.S15,AT-02,Plan and coordinate airport surface access,S15,"Monitoring, close-out and reporting",not assessed,0,3,true
-AT-03.S1,AT-03,Plan or support regional air passenger and freight services,S1,Policy and strategy,not assessed,0,6,true
-AT-03.S2,AT-03,Plan or support regional air passenger and freight services,S2,Network and investment planning,not assessed,0,6,true
-AT-03.S3,AT-03,Plan or support regional air passenger and freight services,S3,Allocation to project,not assessed,0,6,true
-AT-03.S9,AT-03,Plan or support regional air passenger and freight services,S9,Procurement and contract award,not assessed,0,6,true
-AT-03.S11,AT-03,Plan or support regional air passenger and freight services,S11,Operation and service management,not assessed,0,6,true
-AT-03.S15,AT-03,Plan or support regional air passenger and freight services,S15,"Monitoring, close-out and reporting",not assessed,0,6,true
-AT-04.S11,AT-04,Administer local airport and airfield arrangements,S11,Operation and service management,not assessed,0,3,true
-AT-04.S13a,AT-04,Administer local airport and airfield arrangements,S13a,Rules and bye-laws,not assessed,0,3,true
-AT-04.S15,AT-04,Administer local airport and airfield arrangements,S15,"Monitoring, close-out and reporting",not assessed,0,3,true
 X-02.S1,X-02,Enforce road traffic and parking regulations,S1,Policy and strategy,not assessed,0,1,false
 X-03.S1,X-03,Provide school crossing patrols,S1,Policy and strategy,not assessed,0,3,false
 X-03.S3,X-03,Provide school crossing patrols,S3,Allocation to project,not assessed,0,3,false

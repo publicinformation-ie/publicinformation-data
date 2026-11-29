@@ -4,6 +4,17 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.2.0] - 2026-11-29
+
+### Added
+- Four parties from the published public-bodies dataset, each linked by `skos:exactMatch`: `IE` (Iarnród Éireann), `CRR` (Commission for Railway Regulation), `IAA` (Irish Aviation Authority) and `DAA` (daa plc). The party vocabulary grows from 21 to 25 terms.
+- 83 rows now assessed: 16 with a council role (consulted at strategy, planning or consent) and 67 recorded as `NO_ROLE` with the accountable body named. They cover heavy railway infrastructure, railway passenger and freight services, railway freight interchanges, railway safety regulation, airport and airfield infrastructure, regional air services, local aerodrome administration, commercial port infrastructure and local water services. Assessed rows rise from 368 to 451 of 613; published lines from 411 to 494.
+- The public notes on the airport, port and water rows say when the named body is representative rather than the owner, because Meath has no airport, commercial port or local water service.
+
+### Changed
+- Published at `public/v0.2.0/transport-raci/`; the catalogue download links and `owl:versionInfo` move to `0.2.0`. `v0.1.0/` stays in place unchanged.
+- The party table is hand-extended after the handoff migration when a ruled line needs a body the handoff did not supply; the migration test asserts the handoff's parties survive rather than byte-comparing the table.
+
 ## [spc-meetings 2.0.0] - 2026-11-28
 
 ### Changed
