@@ -24,7 +24,7 @@ NOT_WRITTEN = {"public_text.csv", "added_sources.csv", "migration_notes.md",
                "coverage_resolutions.csv", "coverage_wave0_triage.md",
                "coverage_research_wave1.md", "coverage_research_wave1_review.md",
                "coverage_research_wave1_redraft.md", "coverage_research_wave2.md", "coverage_research_wave3.md", "coverage_research_reopen.md", "coverage_open_items.md",
-               "provision_index.csv"}
+               "provision_index.csv", "coverage_research_external_bodies.md"}
 
 FIXTURE = Path(__file__).parent / "fixtures" / "transport_raci" / "handoff"
 REGISTER = FIXTURE / "register.md"
@@ -308,12 +308,21 @@ def test_rerun_reproduces_the_committed_master(tmp_path: Path) -> None:
                     "assignment_sources.csv", "variants.csv"}:
             with (MASTER / name).open(newline="") as f:
                 committed_rows = [row for row in csv.DictReader(f)
-                                  if (row.get("source_id", "").startswith(("W0-", "W1S-", "W2S-", "W3S-", "REO-"))
+                                  if (row.get("source_id", "").startswith(("W0-", "W1S-", "W2S-", "W3S-", "W6S-", "REO-"))
                                       or row.get("variant_id") in {"passenger-operators", "haulage-operators"}
                                       or row.get("assignment_id", "").split("~")[0] in coverage_ids) is False]
             with (out / name).open(newline="") as f:
                 written_rows = list(csv.DictReader(f))
             assert committed_rows == written_rows, name
+        elif name == "parties.csv":
+            # The party table is hand-extended after the migration when a ruled
+            # line needs a body the handoff did not supply. Every party the
+            # handoff supplies must still be present.
+            with (out / name).open(newline="") as f:
+                migrated_parties = {row["party_id"] for row in csv.DictReader(f)}
+            with (MASTER / name).open(newline="") as f:
+                committed_parties = {row["party_id"] for row in csv.DictReader(f)}
+            assert migrated_parties <= committed_parties, name
         else:
             assert (out / name).read_bytes() == (MASTER / name).read_bytes(), name
 

@@ -6,8 +6,8 @@
     a skos:ConceptScheme ;
     dct:title "Transport RACI parties"@en ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.1.0" ;
-    skos:hasTopConcept <https://data.publicinformation.ie/ns/transport-raci-party#DoT>, <https://data.publicinformation.ie/ns/transport-raci-party#NTA>, <https://data.publicinformation.ie/ns/transport-raci-party#TII>, <https://data.publicinformation.ie/ns/transport-raci-party#DHLGH>, <https://data.publicinformation.ie/ns/transport-raci-party#DoE>, <https://data.publicinformation.ie/ns/transport-raci-party#DRCD>, <https://data.publicinformation.ie/ns/transport-raci-party#ACP>, <https://data.publicinformation.ie/ns/transport-raci-party#LA-M>, <https://data.publicinformation.ie/ns/transport-raci-party#LA-CE>, <https://data.publicinformation.ie/ns/transport-raci-party#RMO>, <https://data.publicinformation.ie/ns/transport-raci-party#WI>, <https://data.publicinformation.ie/ns/transport-raci-party#OPS>, <https://data.publicinformation.ie/ns/transport-raci-party#DA>, <https://data.publicinformation.ie/ns/transport-raci-party#AT>, <https://data.publicinformation.ie/ns/transport-raci-party#SCH>, <https://data.publicinformation.ie/ns/transport-raci-party#PP>, <https://data.publicinformation.ie/ns/transport-raci-party#TP>, <https://data.publicinformation.ie/ns/transport-raci-party#AGS>, <https://data.publicinformation.ie/ns/transport-raci-party#RSA>, <https://data.publicinformation.ie/ns/transport-raci-party#HSE>, <https://data.publicinformation.ie/ns/transport-raci-party#prescribed-bodies> .
+    owl:versionInfo "0.2.0" ;
+    skos:hasTopConcept <https://data.publicinformation.ie/ns/transport-raci-party#DoT>, <https://data.publicinformation.ie/ns/transport-raci-party#NTA>, <https://data.publicinformation.ie/ns/transport-raci-party#TII>, <https://data.publicinformation.ie/ns/transport-raci-party#DHLGH>, <https://data.publicinformation.ie/ns/transport-raci-party#DoE>, <https://data.publicinformation.ie/ns/transport-raci-party#DRCD>, <https://data.publicinformation.ie/ns/transport-raci-party#ACP>, <https://data.publicinformation.ie/ns/transport-raci-party#LA-M>, <https://data.publicinformation.ie/ns/transport-raci-party#LA-CE>, <https://data.publicinformation.ie/ns/transport-raci-party#RMO>, <https://data.publicinformation.ie/ns/transport-raci-party#WI>, <https://data.publicinformation.ie/ns/transport-raci-party#OPS>, <https://data.publicinformation.ie/ns/transport-raci-party#DA>, <https://data.publicinformation.ie/ns/transport-raci-party#AT>, <https://data.publicinformation.ie/ns/transport-raci-party#SCH>, <https://data.publicinformation.ie/ns/transport-raci-party#PP>, <https://data.publicinformation.ie/ns/transport-raci-party#TP>, <https://data.publicinformation.ie/ns/transport-raci-party#AGS>, <https://data.publicinformation.ie/ns/transport-raci-party#RSA>, <https://data.publicinformation.ie/ns/transport-raci-party#HSE>, <https://data.publicinformation.ie/ns/transport-raci-party#prescribed-bodies>, <https://data.publicinformation.ie/ns/transport-raci-party#IE>, <https://data.publicinformation.ie/ns/transport-raci-party#CRR>, <https://data.publicinformation.ie/ns/transport-raci-party#IAA>, <https://data.publicinformation.ie/ns/transport-raci-party#DAA> .
 
 <https://data.publicinformation.ie/ns/transport-raci-party#DoT>
     a skos:Concept ;
@@ -207,4 +207,44 @@
     skos:definition "Statutory consultees under the Part 8 regulations."@en ;
     skos:altLabel "prescribed bodies"@en ;
     skos:scopeNote "Kind: category"@en ;
+    skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
+
+<https://data.publicinformation.ie/ns/transport-raci-party#IE>
+    a skos:Concept ;
+    skos:notation "IE" ;
+    skos:prefLabel "Iarnród Éireann (Irish Rail)"@en ;
+    skos:definition "Infrastructure manager and operator of the heavy railway network; provides rail passenger and freight services."@en ;
+    skos:exactMatch <https://data.publicinformation.ie/body/irish-rail-iarnrod-eireann> ;
+    skos:altLabel "Iarnród Éireann"@en ;
+    skos:scopeNote "Kind: body"@en ;
+    skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
+
+<https://data.publicinformation.ie/ns/transport-raci-party#CRR>
+    a skos:Concept ;
+    skos:notation "CRR" ;
+    skos:prefLabel "Commission for Railway Regulation"@en ;
+    skos:definition "Independent regulator of railway safety and certification for railways and urban rail systems."@en ;
+    skos:exactMatch <https://data.publicinformation.ie/body/commission-for-railway-regulation> ;
+    skos:altLabel "the Commission for Railway Regulation"@en ;
+    skos:scopeNote "Kind: body"@en ;
+    skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
+
+<https://data.publicinformation.ie/ns/transport-raci-party#IAA>
+    a skos:Concept ;
+    skos:notation "IAA" ;
+    skos:prefLabel "Irish Aviation Authority"@en ;
+    skos:definition "Safety regulator for civil aviation; licenses aerodromes and air carriers."@en ;
+    skos:exactMatch <https://data.publicinformation.ie/body/irish-aviation-authority> ;
+    skos:altLabel "the Irish Aviation Authority"@en ;
+    skos:scopeNote "Kind: body"@en ;
+    skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
+
+<https://data.publicinformation.ie/ns/transport-raci-party#DAA>
+    a skos:Concept ;
+    skos:notation "DAA" ;
+    skos:prefLabel "daa plc"@en ;
+    skos:definition "Operates the State airports (Dublin and Cork) and develops airport infrastructure."@en ;
+    skos:exactMatch <https://data.publicinformation.ie/body/daa-plc> ;
+    skos:altLabel "daa"@en ;
+    skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
