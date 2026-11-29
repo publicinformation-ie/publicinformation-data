@@ -16,4 +16,4 @@
 
 - [x] 3.1 Bump `VERSION` to `0.2.0` and `VERSION_DIR` to `public/v0.2.0/transport-raci/`; list both releases in the generated README, point the catalogue download URLs at `0.2.0`, and add a `public/CHANGELOG.md` entry describing the party additions.
 - [x] 3.2 Rebuild both folders; confirm `latest/` and `v0.2.0/` are identical, `v0.1.0/` is unchanged, and the dataset and vocabulary tests pass.
-- [ ] 3.3 Review the published diff against the branch point, then merge to `main` and archive the change.
+- [x] 3.3 Review the published diff against the branch point, then merge to `main` and archive the change.
