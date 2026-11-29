@@ -4,6 +4,20 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.7.0] - 2026-11-29
+
+### Added
+- Five compulsory purchase rows (`RT-03.S8`, `RT-06.S8`, `RT-09.S8`, `RT-35.S8`, `X-13.S8`). Making a compulsory purchase order is an executive function: section 149(4) of the Local Government Act 2001 makes every function that is not reserved executive, Schedule 14 does not list compulsory purchase, and confirmation of the order stays with An Coimisiún Pleanála. The evidence level is "Default (s.149(4))", not "Statute", because the Act supplies the default rather than naming the function.
+- Ten rows of `X-11` (bicycle parking on school and campus property). School cycle parking is delivered by Green-Schools under the Safe Routes to School Programme, funded by the Department of Transport with the National Transport Authority and local authorities as partners; the school is the site owner and maintains the parking. The deliverer is Accountable as a third party under the new `green-schools-delivery` variant, which also records that Part 8 is not engaged because the works are not the council's own development.
+- Nine rows of `X-04` (low-emission zones and congestion charging) record no council role. A congestion charge is introduced, set and reviewed by the Minister for Transport under S.I. No. 601 of 2024, and a vehicle low-emission zone needs legislation; Moving Together (2026) recommends a review of powers.
+- Five rows of `X-05` (transport-related air pollution and noise). The air quality management plan is a reserved function (Air Pollution Act 1987 s.46(5)); the council is the action planning authority for major roads and the noise-mapping body for major non-national roads (S.I. No. 549 of 2018), monitors air quality (s.54) and delivers low-noise surfacing through its roadworks programme.
+- A party, the Environmental Protection Agency, the national authority for environmental noise and the competent authority for ambient air quality.
+- Seven sources: Local Government Act 2001 s.149(4), the Air Pollution Act 1987, S.I. No. 549 of 2018, S.I. No. 180 of 2011, S.I. No. 601 of 2024, Moving Together (2026), and the Meath noise action plan with the council's Annual Report 2024.
+
+### Changed
+- Assessed rows move from 522 to 551 of 613; published lines from 568 to 597.
+- Published at `public/v0.7.0/transport-raci/`; the catalogue download links and `owl:versionInfo` move to `0.7.0`. Earlier version folders stay in place unchanged.
+
 ## [transport-raci 0.6.0] - 2026-11-29
 
 ### Added
