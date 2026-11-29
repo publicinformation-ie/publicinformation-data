@@ -14,6 +14,13 @@ Date: 2026-11-29. Repo: `publicinformation-data`, branch `main`. Release `transp
 - `reference/transport-raci/coverage_research_funder.md`: original draft. Its tiering is superseded.
 - `reports/Transport raci funder research.md` and `research_notes/Transport raci funder research/`: the deep-research report and notes (untracked). The report overstates ("largely resolved") and miscounts (says twelve activities and twelve S15 rows; real: 17 activities, 13 S15 rows).
 
+## Update 2026-11-29 (0.7.0, compulsory purchase, school cycle parking, air and noise)
+- Compulsory purchase (5 rows, RT-03/06/09/35 and X-13 `.S8`): making the order is executive. Schedule 14 has eight items and none is a compulsory purchase order, so s.149(4) LGA 2001 applies. Evidence `default-s149-4`, not `statute`. Confirmation stays at An Coimisiún Pleanála; a reserved decision on the scheme itself does not make the order reserved.
+- X-11 school cycle parking (10 rows): Green-Schools (An Taisce) delivers, the Department of Transport funds, the NTA and councils are partners, the school owns and maintains. Delivery rows use A=TP under B14, with the new `green-schools-delivery` variant recording that Part 8 is not engaged. The school is not the provider; the literal school-provides shape was offered and not taken.
+- X-04 (9 rows, NO_ROLE): the congestion-charging power is the Minister's (S.I. No. 601 of 2024 reg 11); a vehicle low-emission zone has no operative power and Moving Together (Recommendation 17) proposes a legislative review. A special control area order (Air Pollution Act 1987 s.40) reaches premises and fuels, not vehicle classes. Provision FR-11.
+- X-05 (5 rows): the council does have statutory air and noise functions, contrary to the earlier "no power located" note. S1 is reserved to the members (air quality management plan, s.46(5)); the rest is executive by default. Provision FR-12.
+- New party EPA. New sources W8S-16 to W8S-21. Released as 0.7.0: 551 assessed, 62 open, 597 lines.
+
 ## Update 2026-11-29 (0.6.0, interchange and roadside information)
 RT-15 and RT-16 ruled by Dave: 16 rows assessed, 1 left open (RT-15.S2). Interchanges: NTA funds and approves, council delivers under Part 8 (P8/17004 Navan town centre). Passenger information: NTA allocates BSEP and sets standards, council approves stop locations (s.16 RTA 2002) and builds under s.38 RTA 1994. RT-16.S7a recorded as not engaged in the `s38-route` variant (bus poles exempt under Class 30A, shelters are s.38 works). RSA consultation on RT-20 S11 and S15 was considered and rejected: no evidence, enforcement sits in RT-28.
 
