@@ -4,6 +4,20 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.6.0] - 2026-11-29
+
+### Added
+- Fourteen rows of `RT-20` (road freight and logistics facilities) now assessed, from research showing that freight facilities in Meath are provided by the private sector. The council's roles are policy and planning: `S1` and `S2` carry two variants each (national freight policy led by the Department of Transport and the NTA; the county development plan, made by the elected members with the executive preparing it), `S5G` records the council agreeing planning conditions, and `S7c` records appeals to An Coimisiún Pleanála. Ten rows (`S3`, `S4`, `S5`, `S7a`, `S8` to `S12`, `S15`) record no council role, with a third party Accountable as provider under a planning permission. `S6` stays not assessed.
+- A party, "Freight and logistics operators", a category used as Responsible or Consulted only.
+- Two variants, `national-freight-policy` and `development-plan`, and five sources: the Meath County Development Plan section on freight, Ireland's Road Haulage Strategy 2022-2031, TII's Service Area Policy 2023, TII's 2022 submission on the strategy and the NTA's Greater Dublin Area Transport Strategy chapter on freight.
+
+- Sixteen rows of `RT-15` (road transport interchanges) and `RT-16` (passenger information infrastructure). Interchanges: the NTA funds and approves the Navan town centre scheme, and the council designs, screens, consents under Part 8, acquires land and delivers. Passenger information: the NTA allocates the Bus Stop Enhancement Programme funding, and the council designs, approves stop locations, screens and builds under section 38 of the Road Traffic Act 1994. `RT-16.S7a` records that Part 8 is not the route, because bus poles are exempted development and shelters are section 38 works.
+- Four sources: the Meath Part 8 register, the NTA bus stops page, S.I. 269/2023 with circular PL 05/2023, and section 38 determination reports from Leitrim and Clare.
+
+### Changed
+- Assessed rows move from 492 to 522 of 613; published lines from 536 to 568.
+- Published at `public/v0.6.0/transport-raci/`; the catalogue download links and `owl:versionInfo` move to `0.6.0`. Earlier version folders stay in place unchanged.
+
 ## [transport-raci 0.5.0] - 2026-11-29
 
 ### Added

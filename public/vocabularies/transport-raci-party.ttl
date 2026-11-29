@@ -6,8 +6,8 @@
     a skos:ConceptScheme ;
     dct:title "Transport RACI parties"@en ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.5.0" ;
-    skos:hasTopConcept <https://data.publicinformation.ie/ns/transport-raci-party#DoT>, <https://data.publicinformation.ie/ns/transport-raci-party#NTA>, <https://data.publicinformation.ie/ns/transport-raci-party#TII>, <https://data.publicinformation.ie/ns/transport-raci-party#DHLGH>, <https://data.publicinformation.ie/ns/transport-raci-party#DoE>, <https://data.publicinformation.ie/ns/transport-raci-party#DRCD>, <https://data.publicinformation.ie/ns/transport-raci-party#ACP>, <https://data.publicinformation.ie/ns/transport-raci-party#LA-M>, <https://data.publicinformation.ie/ns/transport-raci-party#LA-CE>, <https://data.publicinformation.ie/ns/transport-raci-party#RMO>, <https://data.publicinformation.ie/ns/transport-raci-party#WI>, <https://data.publicinformation.ie/ns/transport-raci-party#OPS>, <https://data.publicinformation.ie/ns/transport-raci-party#DA>, <https://data.publicinformation.ie/ns/transport-raci-party#AT>, <https://data.publicinformation.ie/ns/transport-raci-party#SCH>, <https://data.publicinformation.ie/ns/transport-raci-party#PP>, <https://data.publicinformation.ie/ns/transport-raci-party#TP>, <https://data.publicinformation.ie/ns/transport-raci-party#AGS>, <https://data.publicinformation.ie/ns/transport-raci-party#RSA>, <https://data.publicinformation.ie/ns/transport-raci-party#HSE>, <https://data.publicinformation.ie/ns/transport-raci-party#prescribed-bodies>, <https://data.publicinformation.ie/ns/transport-raci-party#IE>, <https://data.publicinformation.ie/ns/transport-raci-party#CRR>, <https://data.publicinformation.ie/ns/transport-raci-party#IAA>, <https://data.publicinformation.ie/ns/transport-raci-party#DAA>, <https://data.publicinformation.ie/ns/transport-raci-party#DPC>, <https://data.publicinformation.ie/ns/transport-raci-party#MARA> .
+    owl:versionInfo "0.6.0" ;
+    skos:hasTopConcept <https://data.publicinformation.ie/ns/transport-raci-party#DoT>, <https://data.publicinformation.ie/ns/transport-raci-party#NTA>, <https://data.publicinformation.ie/ns/transport-raci-party#TII>, <https://data.publicinformation.ie/ns/transport-raci-party#DHLGH>, <https://data.publicinformation.ie/ns/transport-raci-party#DoE>, <https://data.publicinformation.ie/ns/transport-raci-party#DRCD>, <https://data.publicinformation.ie/ns/transport-raci-party#ACP>, <https://data.publicinformation.ie/ns/transport-raci-party#LA-M>, <https://data.publicinformation.ie/ns/transport-raci-party#LA-CE>, <https://data.publicinformation.ie/ns/transport-raci-party#RMO>, <https://data.publicinformation.ie/ns/transport-raci-party#WI>, <https://data.publicinformation.ie/ns/transport-raci-party#OPS>, <https://data.publicinformation.ie/ns/transport-raci-party#DA>, <https://data.publicinformation.ie/ns/transport-raci-party#AT>, <https://data.publicinformation.ie/ns/transport-raci-party#SCH>, <https://data.publicinformation.ie/ns/transport-raci-party#PP>, <https://data.publicinformation.ie/ns/transport-raci-party#TP>, <https://data.publicinformation.ie/ns/transport-raci-party#AGS>, <https://data.publicinformation.ie/ns/transport-raci-party#RSA>, <https://data.publicinformation.ie/ns/transport-raci-party#HSE>, <https://data.publicinformation.ie/ns/transport-raci-party#prescribed-bodies>, <https://data.publicinformation.ie/ns/transport-raci-party#IE>, <https://data.publicinformation.ie/ns/transport-raci-party#CRR>, <https://data.publicinformation.ie/ns/transport-raci-party#IAA>, <https://data.publicinformation.ie/ns/transport-raci-party#DAA>, <https://data.publicinformation.ie/ns/transport-raci-party#DPC>, <https://data.publicinformation.ie/ns/transport-raci-party#MARA>, <https://data.publicinformation.ie/ns/transport-raci-party#FOP> .
 
 <https://data.publicinformation.ie/ns/transport-raci-party#DoT>
     a skos:Concept ;
@@ -267,4 +267,13 @@
     skos:exactMatch <https://data.publicinformation.ie/body/maritime-area-regulatory-authority> ;
     skos:altLabel "the Maritime Area Regulatory Authority"@en ;
     skos:scopeNote "Kind: body"@en ;
+    skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
+
+<https://data.publicinformation.ie/ns/transport-raci-party#FOP>
+    a skos:Concept ;
+    skos:notation "FOP" ;
+    skos:prefLabel "Freight and logistics operators"@en ;
+    skos:definition "Private hauliers, logistics firms and operators of freight and HGV facilities (truck stops, freight hubs, logistics parks). Responsible or Consulted only; Accountable is a third party under B14."@en ;
+    skos:altLabel "freight and logistics operators"@en ;
+    skos:scopeNote "Kind: category"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
