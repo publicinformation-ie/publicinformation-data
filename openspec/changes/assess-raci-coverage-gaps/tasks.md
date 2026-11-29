@@ -20,9 +20,9 @@
 
 ## 4. Wave 2 — consent and statutory stages
 
-- [ ] 4.1 Research S5, S5G, S6, S7a, S7b, S7c and S8 statute-first, reusing registered sources, and verify each row group cites a provision or is marked `UNVERIFIED`.
-- [ ] 4.2 Update `provision_index.csv` and draft the Wave 2 research log, verifying that no indexed row has ceased to be a gap.
-- [ ] 4.3 Obtain the rulings, apply them, regenerate, restate the pinned counts and verify the RACI test suite passes.
+- [x] 4.1 Research S5, S5G, S6, S7a, S7b, S7c and S8 statute-first, reusing registered sources, and verify each row group cites a provision or is marked `UNVERIFIED`.
+- [x] 4.2 Update `provision_index.csv` and draft the Wave 2 research log, verifying that no indexed row has ceased to be a gap.
+- [x] 4.3 Obtain the rulings, apply them, regenerate, restate the pinned counts and verify the RACI test suite passes.
 
 ## 5. Wave 3 — residual rows
 
