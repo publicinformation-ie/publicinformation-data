@@ -1,18 +1,95 @@
-# Handoff: transport RACI "Funder unknown" follow-up
+# Handoff: transport RACI coverage research
 
-Date: 2026-11-29. Repo: `publicinformation-data`, branch `main`. Release `transport-raci 0.4.0`.
+Last updated 2026-11-29. Repo `publicinformation-data`, branch `main`. Published
+release `transport-raci 0.8.0`, committed as `3d6aa381` (not pushed).
 
-## State
-- 613 rows: 491 assessed, 122 UNVERIFIED (not assessed). "Funder unknown" is 17 rows.
-- This session ruled five rows (Dave, 2026-11-29): RT-35.S5G (A=DoT), RT-01.S15 (A=TII), RT-39.S15 (DoT Inspectorate verification variant, A=DoT), RT-36.S15 (R=TP, A=LA-CE, I=RMO), RT-25.S15 (other national roads variant, A=LA-CE).
-- Added sources W8S-01..03 (DoT RLR stage-gate deck, DoT Annual Report 2025 p.29, DoT Speed Limit Guidelines ch.4). Added `W8S-` to the migration test prefix list. Pinned test counts are now 491 / 122 / 534.
-- Verified: `uv run python scripts/build_transport_raci.py --check` matches; `uv run pytest tests/ -q` gives 757 passed.
+## Start here
 
-## Read first
-- `reference/transport-raci/coverage_open_items.md`: the open-items register, with a per-row table for the 17 funder rows and the rulings still to take.
-- `reference/transport-raci/coverage_research_funder_review.md`: independent Opus review with exact proposed lines and rationale text. Its "RULE NOW" rows are done; the rest are recommendations only.
-- `reference/transport-raci/coverage_research_funder.md`: original draft. Its tiering is superseded.
-- `reports/Transport raci funder research.md` and `research_notes/Transport raci funder research/`: the deep-research report and notes (untracked). The report overstates ("largely resolved") and miscounts (says twelve activities and twelve S15 rows; real: 17 activities, 13 S15 rows).
+- 613 activity x stage rows for Meath County Council: **562 assessed, 51 not
+  assessed**. Published lines: **608**. Over the original 429 gap rows:
+  262 ASSIGNED, 116 NO_ROLE, 51 UNVERIFIED.
+- `coverage_open_items.md` is the open register and is exact: the 51 UNVERIFIED
+  rows in `coverage_resolutions.csv` are the 51 rows it lists.
+- Build and verify:
+  ```bash
+  uv run python scripts/build_transport_raci.py
+  uv run python scripts/build_transport_raci.py --check
+  uv run pytest tests/ -q          # 757 pass
+  ```
+- Rulings are hand edits to the CSVs in this directory. A release bumps
+  `VERSION`, `VERSION_DIR` and the README version link in
+  `scripts/build_transport_raci.py`, and the pinned counts in
+  `tests/test_transport_raci_master.py`, `test_transport_raci_dataset.py` and
+  `test_transport_raci_vocabularies.py`.
+
+## What is left (51 rows)
+
+| Theme | Rows | Rows |
+|---|---:|---|
+| Funder unknown | 18 | RT-03.S5G, RT-17.S3, RT-26.S15, RT-33.S15, RT-34.S15, AT-02.S15, X-03.S15, X-07.S5G, X-07.S15, X-09.S3, X-09.S5G, X-09.S15, X-12.S15, X-13.S3, X-13.S4, X-13.S5G, X-13.S15, X-16.S15 |
+| Sibling line or route not evidenced | 14 | RT-10.S2, RT-11.S2, RT-13.S2, RT-13.S7a, RT-13.S7b, RT-17.S2, RT-21.S2, RT-21.S13a, RT-21.S14, RT-25.S2, AT-02.S2, X-07.S6, X-07.S8, X-09.S2 |
+| Accountable body between competing candidates | 14 | RT-01.S6, RT-12.S5, RT-12.S5G, RT-14b.S5, RT-14b.S5G, RT-14b.S6, RT-14b.S7a, RT-14b.S7b, RT-14b.S7c, RT-28.S13a, RT-28.S14, RT-34.S5, X-15.S13a, X-15.S14 |
+| Policy owner unknown | 3 | RT-12.S1, AT-02.S1, X-03.S1 |
+| Interchange and roadside information: sibling line only | 1 | RT-15.S2 |
+| Freight facilities: EIA and AA competent authority | 1 | RT-20.S6 |
+
+Suggested order for the next session:
+
+1. **Sibling line or route (14).** Settle from documents already reachable where
+   possible: RT-21.S13a/S14 (loading and kerbside instruments), RT-13.S7a/S7b
+   (bus-route consents), RT-10/11/17/25 `.S2` network-planning siblings, X-07.S6/S8
+   and X-09.S2. Leave a row open rather than infer a sibling from a neighbouring
+   activity.
+2. **RT-14b (6 of the competing-accountable rows).** One block: the NTA shelter
+   contract decides S5 to S7c together.
+3. **Remaining competing-accountable rows (8)** and the **3 policy-owner rows**.
+4. **Singles:** RT-15.S2 and RT-20.S6.
+
+Six funder rows are blocked on documents that could not be reached on
+2026-11-29 (Memorandum RW 01/2024 and letter RW 03/2026 on monaghan.ie, which
+returns 403; Circular RW 10/2021; ZEVI pilot terms and the TII notice of the
+March 2026 transition). The rest of the funder theme is retagging, not funding.
+
+## Known stale items
+
+- RT-02.S3 own-resources: the note has a typo ("local territary roads") and its
+  A line comes from the handoff, so the migration test ties it to the handoff
+  tokens. Fix both together or not at all.
+- The W2-27 rationale says no DoT gate was evidenced although S72 is registered.
+- `public/v0.4.0` to `public/v0.7.0` are published snapshots: never edit them.
+
+## Working rules that bite
+
+- Evidence levels: `statute` set by law; `source` guidance or observed practice;
+  `default-s149-4` executive because no reserved-function entry applies;
+  `unverified` open. A reserved function never goes to LA-CE under s.149(4).
+- A category party cannot be Accountable (B14); use a third party or the organ.
+- `public_note` must equal `note` when the note cites no internal reference.
+  Never put F-numbers, Decision/Scenario numbers or version markers in a note.
+- The migration test compares only rows the coverage research does not own, and
+  it admits source prefixes W0-, W1S-, W2S-, W3S-, W6S-, W7S-, W8S- and REO-.
+  Adding a variant to its allow-list pulls legacy rows in: only add a variant
+  that never existed in legacy data.
+- `docs/handoff-l4-raci/` is gitignored; no test may depend on it.
+- Do not push unless asked. Leave the two untracked docling paths
+  (`pipelines/foi_pipeline/experiments/gating/populate_docling_cache.py` and
+  `pipelines/foi_pipeline/steps/transform_disclosure_files/docling_cache/`) out
+  of RACI commits.
+- `public/` changes publish on merge to `main`, so review the generated diff
+  before merging.
+
+## Files
+
+- `coverage_open_items.md`: the open register (read first).
+- `coverage_resolutions.csv`: every ruling; key is the row id, or
+  `row|variant|role|party` for splits.
+- `assignments.csv`, `assignment_roles.csv`, `assignment_sources.csv`: the
+  master tables a ruling writes to.
+- `sources.csv`, `provision_index.csv`, `variants.csv`, `parties.csv`: research
+  registers. `assignments.csv` notes are the published prose.
+- `coverage_research_wave*.md`, `coverage_research_*.md`: research logs per
+  theme; the redrafts are recommendations, not rulings.
+- `scripts/build_transport_raci.py`: single generator for every published file.
 
 ## Update 2026-11-29 (0.8.0, local plans and plan-level assessment)
 - Six policy rows were anchored in the county development plan and are reserved to the members (PDA 2000 s.12(7)): RT-21.S1 (MOV POL 35-36, MOV OBJ 65-66), RT-22.S1 (MOV OBJ 43, 46), RT-32.S1 (MOV OBJ 1, Local Transport Plans), RT-33.S1 (MOV OBJ 42, 48), X-02.S1 (MOV OBJ 43, 46; parking bye-laws reserved under RTA 1994 s.36(5)) and X-13.S1 (MOV OBJ 42, 48).
