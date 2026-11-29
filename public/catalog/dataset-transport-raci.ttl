@@ -258,6 +258,10 @@
     prov:wasDerivedFrom <https://assets.gov.ie/static/documents/9687eb59/Moving_Together_Accessible_Version.docx> ;
     prov:wasDerivedFrom <https://www.irishstatutebook.ie/eli/2006/act/28/section/2/enacted/en/html> ;
     prov:wasDerivedFrom <https://irishstatutebook.ie/eli/2015/act/14/enacted/en/print> ;
+    prov:wasDerivedFrom <https://revisedacts.lawreform.ie/eli/1993/act/14/revised/en/html> ;
+    prov:wasDerivedFrom <https://revisedacts.lawreform.ie/eli/2000/act/30/revised/en/html> ;
+    prov:wasDerivedFrom <https://www.pleanala.ie/en-ie/appropriate-assessments-applications/aa-applications-section-177ae-general> ;
+    prov:wasDerivedFrom <https://revisedacts.lawreform.ie/eli/2001/act/55/revised/en/html> ;
     dcat:distribution [
         a dcat:Distribution ;
         dct:title "assignments.csv"@en ;
