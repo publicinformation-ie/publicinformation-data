@@ -287,6 +287,9 @@ pipelines/
   foigovie_pipeline/   # foi.gov.ie body matching
   lobbying_pipeline/   # Lobbying Register body matching
 scripts/               # Helper/admin tools — which script for which question: scripts/AGENTS.md
+reference/             # Hand-authored registers; reference/transport-raci/ is the transport RACI master and its coverage research
+reports/               # Deep-research reports (agent-written syntheses). Inputs to rulings, not evidence
+research_notes/        # Per-topic notes behind each report, one folder per report. Same status as reports/
 src/lib/               # Shared library: pipeline_runner.py, dataset_publish.py, apify_search.py, ...
 tests/                 # Root tests for scripts/ transform_*.py
 public/                # Published output, deployed to GitHub Pages from `public/` by `deploy-pages.yml`
@@ -382,5 +385,7 @@ Documentation owner: repository maintainers. Last reviewed: 2026-08-14. Re-run `
 | Running / triaging document_pipeline | [pipelines/document_pipeline/README.md](pipelines/document_pipeline/README.md) |
 | Which script answers a data-quality question | [scripts/AGENTS.md](scripts/AGENTS.md) — check before writing a new one-off script |
 | Which body plans, funds, consents, operates or enforces a local transport matter | [.claude/skills/transport-governance/SKILL.md](.claude/skills/transport-governance/SKILL.md) |
+| Continuing transport RACI coverage research | [reference/transport-raci/handoff_funder_followup.md](reference/transport-raci/handoff_funder_followup.md), then [coverage_open_items.md](reference/transport-raci/coverage_open_items.md) |
+| Background research behind a RACI or other ruling | [reports/](reports/) (synthesis) and [research_notes/](research_notes/) (per-topic notes, one folder per report). Drafts only: verify against the primary source before ruling |
 | Data model evolution | [pipelines/foi_pipeline/AGENTS.md#key-concepts](pipelines/foi_pipeline/AGENTS.md#key-concepts) |
 | Troubleshooting data issues | [pipelines/foi_pipeline/AGENTS.md#troubleshooting](pipelines/foi_pipeline/AGENTS.md#troubleshooting) |

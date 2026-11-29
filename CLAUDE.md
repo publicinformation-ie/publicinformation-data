@@ -1,5 +1,7 @@
 Refer to AGENTS.md for all context and instructions
 
+Research material: `reports/` holds deep-research syntheses and `research_notes/` the per-topic notes behind them. They are agent-written drafts and inputs to human rulings, not evidence: check any claim against the primary source before relying on it. For the transport RACI, start at `reference/transport-raci/handoff_funder_followup.md`.
+
 ## Cost rule: `extract_motions` needs explicit permission
 
 The `extract_motions` step (minutes_pipeline) makes a paid model call per file, so it incurs a real cost. **Never run it without explicit permission from the user, given for that run.** This covers every way of triggering it:
