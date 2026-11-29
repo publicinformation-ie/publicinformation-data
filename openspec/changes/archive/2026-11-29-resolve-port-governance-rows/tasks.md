@@ -18,4 +18,4 @@
 - [x] 3.1 Bump `VERSION` to `0.3.0` and `VERSION_DIR` to `public/v0.3.0/transport-raci/`, list both earlier releases in the generated README, and point the catalogue download URLs at `0.3.0`.
 - [x] 3.2 Add a `public/CHANGELOG.md` entry describing the two parties, the 35 closed rows and the re-lined commercial-port rows.
 - [x] 3.3 Rebuild; confirm `latest/` and `v0.3.0/` are identical, `v0.2.0/` and `v0.1.0/` are unchanged, and the dataset, master, migration and vocabulary tests pass.
-- [ ] 3.4 Review the published diff against the branch point, then merge to `main` and archive the change.
+- [x] 3.4 Review the published diff against the branch point, then merge to `main` and archive the change.
