@@ -54,8 +54,8 @@ def test_every_assignment_is_scoped_to_meath() -> None:
 def test_coverage_totals_and_a_not_assessed_row() -> None:
     rows = read_csv(LATEST / "rows.csv")
     assert len(rows) == 613
-    assert sum(1 for row in rows if row["coverage"] == "assessed") == 184
-    assert sum(1 for row in rows if row["coverage"] == "not assessed") == 429
+    assert sum(1 for row in rows if row["coverage"] == "assessed") == 368
+    assert sum(1 for row in rows if row["coverage"] == "not assessed") == 245
     rail = next(row for row in rows if row["row_id"] == "RL-03.S2")
     assert rail["coverage"] == "not assessed"
     assert rail["assessed_lines"] == "0"
@@ -63,7 +63,7 @@ def test_coverage_totals_and_a_not_assessed_row() -> None:
 
 def test_wide_view_reads_the_expected_line() -> None:
     wide = read_csv(LATEST / "raci-wide.csv")
-    assert len(wide) == 224
+    assert len(wide) == 411
     line = next(row for row in wide if row["row_id"] == "RT-09.S12")
     assert line["A"] == (
         "the Chief Executive and executive of Meath County Council")
