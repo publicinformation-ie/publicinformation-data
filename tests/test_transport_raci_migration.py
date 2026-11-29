@@ -18,7 +18,13 @@ HANDOFF = REPO / "docs" / "handoff-l4-raci"
 MASTER = REPO / "reference" / "transport-raci"
 # Committed inputs and hand-written notes that the migration does not write.
 NOT_WRITTEN = {"public_text.csv", "added_sources.csv", "migration_notes.md",
-               "skill_mismatches.md", "benchmark.md", "gs_research.md"}
+               "skill_mismatches.md", "benchmark.md", "gs_research.md",
+               # Coverage research is hand-authored and lives beside the master.
+               "coverage_gaps.csv", "coverage_research_README.md",
+               "coverage_resolutions.csv", "coverage_wave0_triage.md",
+               "coverage_research_wave1.md", "coverage_research_wave1_review.md",
+               "coverage_research_wave1_redraft.md", "coverage_research_wave2.md", "coverage_research_wave3.md", "coverage_research_reopen.md", "coverage_open_items.md",
+               "provision_index.csv"}
 
 FIXTURE = Path(__file__).parent / "fixtures" / "transport_raci" / "handoff"
 REGISTER = FIXTURE / "register.md"
@@ -290,8 +296,26 @@ def test_rerun_reproduces_the_committed_master(tmp_path: Path) -> None:
     written = {path.name for path in out.iterdir()}
     committed = {path.name for path in MASTER.iterdir() if path.is_file()}
     assert committed - NOT_WRITTEN == written
+    # Coverage research adds sources and assignment lines after the one-off
+    # migration. Compare only the rows the migration owns.
+    with (MASTER / "coverage_resolutions.csv").open(newline="") as f:
+        coverage_ids = {
+            row["error_key"].split("|")[0] for row in csv.DictReader(f)
+            if "." in row["error_key"]
+            and row["ruling"] in {"ASSIGNED", "NO_ROLE"}}
     for name in sorted(written):
-        assert (out / name).read_bytes() == (MASTER / name).read_bytes(), name
+        if name in {"sources.csv", "assignments.csv", "assignment_roles.csv",
+                    "assignment_sources.csv", "variants.csv"}:
+            with (MASTER / name).open(newline="") as f:
+                committed_rows = [row for row in csv.DictReader(f)
+                                  if (row.get("source_id", "").startswith(("W0-", "W1S-", "W2S-", "W3S-", "REO-"))
+                                      or row.get("variant_id") in {"passenger-operators", "haulage-operators"}
+                                      or row.get("assignment_id", "").split("~")[0] in coverage_ids) is False]
+            with (out / name).open(newline="") as f:
+                written_rows = list(csv.DictReader(f))
+            assert committed_rows == written_rows, name
+        else:
+            assert (out / name).read_bytes() == (MASTER / name).read_bytes(), name
 
 
 def test_correction_is_applied_and_written_back(tmp_path: Path) -> None:

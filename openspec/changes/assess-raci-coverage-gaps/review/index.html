@@ -1,0 +1,1030 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wave 0 triage review</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --ink: #1c2430;
+    --muted: #5b6675;
+    --border: #d9dee5;
+    --accent: #1c5d99;
+    --ok-bg: #e6f4ea;
+    --ok-ink: #1b6b35;
+    --mixed-bg: #fff2d6;
+    --mixed-ink: #8a5b00;
+    --none-bg: #eceff3;
+    --none-ink: #4a5563;
+    --warn-bg: #fdecec;
+    --warn-ink: #9b2226;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 980px; margin: 0 auto; padding: 24px 20px 80px; }
+  h1 { font-size: 1.55rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  h2 { font-size: 1rem; margin: 0 0 10px; }
+  .lede { color: var(--muted); margin: 0 0 18px; }
+  .notice {
+    background: var(--warn-bg); color: var(--warn-ink);
+    border: 1px solid #f3c9c9; border-radius: 8px;
+    padding: 10px 14px; margin: 0 0 18px; font-size: 0.92rem;
+  }
+  .panel {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 10px; padding: 16px; margin-bottom: 16px;
+  }
+  .fields { display: flex; flex-wrap: wrap; gap: 14px; }
+  label { display: block; font-size: 0.82rem; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
+  input[type=text], input[type=date], input[type=search], textarea {
+    width: 100%; padding: 8px 10px; font: inherit; color: var(--ink);
+    background: #fff; border: 1px solid var(--border); border-radius: 6px;
+  }
+  input:focus, textarea:focus { outline: 2px solid #a9c8e5; outline-offset: 1px; border-color: var(--accent); }
+  .field { flex: 1 1 220px; }
+  .controls { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+  .controls .search { flex: 1 1 260px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    border: 1px solid var(--border); background: #fff; color: var(--muted);
+    border-radius: 999px; padding: 6px 12px; cursor: pointer; font: inherit; font-size: 0.85rem;
+  }
+  .chip[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .summary { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; margin: 4px 0 14px; color: var(--muted); }
+  .summary strong { color: var(--ink); }
+  .list { display: grid; gap: 10px; }
+  .item {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px 16px;
+  }
+  .item.flagged { border-color: #e6b4b4; background: #fffafa; }
+  .top { display: flex; align-items: flex-start; gap: 14px; }
+  .approve { flex: 0 0 auto; display: flex; align-items: center; gap: 7px; margin-top: 2px; }
+  .approve input { width: 17px; height: 17px; accent-color: var(--accent); cursor: pointer; }
+  .approve label { margin: 0; color: var(--ink); font-weight: 600; font-size: 0.85rem; cursor: pointer; }
+  .body { flex: 1 1 auto; min-width: 0; }
+  .title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+  .aid { font: 600 0.85rem/1 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--accent); }
+  .aname { font-weight: 600; }
+  .meta { color: var(--muted); font-size: 0.85rem; margin: 4px 0 8px; }
+  .badge { display: inline-block; border-radius: 999px; padding: 2px 9px; font-size: 0.76rem; font-weight: 700; }
+  .in-scope { background: var(--ok-bg); color: var(--ok-ink); }
+  .mixed { background: var(--mixed-bg); color: var(--mixed-ink); }
+  .no-council-role { background: var(--none-bg); color: var(--none-ink); }
+  .detail { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 6px 16px; font-size: 0.85rem; }
+  .detail div { min-width: 0; overflow-wrap: anywhere; }
+  .detail span { color: var(--muted); }
+  .note-wrap { margin-top: 12px; }
+  .note-wrap textarea { min-height: 74px; resize: vertical; }
+  .note-wrap label { color: var(--warn-ink); }
+  .empty { padding: 24px; text-align: center; color: var(--muted); }
+  .footer { position: sticky; bottom: 0; background: rgba(245,246,248,0.96); border-top: 1px solid var(--border); padding: 12px 0 0; margin-top: 20px; }
+  .footer-inner { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+  button.primary {
+    background: var(--accent); color: #fff; border: 0; border-radius: 7px;
+    padding: 11px 20px; font: inherit; font-weight: 700; cursor: pointer;
+  }
+  button.primary:hover { filter: brightness(1.07); }
+  .error { color: var(--warn-ink); font-size: 0.9rem; font-weight: 600; }
+  @media (max-width: 560px) {
+    main { padding: 16px 12px 90px; }
+    .top { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Wave 0 triage review</h1>
+  <p class="lede">66 gap-bearing activities. Approve each proposed class, or clear the tick and say what should change.</p>
+  <p class="notice">Draft review only. This page writes nothing to disk. Use the downloaded file as the ruling handoff.</p>
+
+  <section class="panel">
+    <h2>Ruling identity</h2>
+    <div class="fields">
+      <div class="field">
+        <label for="ruler">Ruler (identity to record)</label>
+        <input type="text" id="ruler" autocomplete="off" placeholder="Name of the reviewer">
+      </div>
+      <div class="field">
+        <label for="rdate">Ruling date</label>
+        <input type="date" id="rdate">
+      </div>
+    </div>
+  </section>
+
+  <section class="panel controls">
+    <div class="search">
+      <label for="search">Find an activity</label>
+      <input type="search" id="search" placeholder="ID, name, provision or source ID">
+    </div>
+    <div>
+      <label>Class</label>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div>
+      <label>View</label>
+      <div class="chips">
+        <button class="chip" id="flagged-only" aria-pressed="false">Flagged only</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="summary" id="summary"></div>
+  <section class="list" id="list"></section>
+
+  <div class="footer">
+    <div class="footer-inner">
+      <div class="error" id="error" role="alert"></div>
+      <button class="primary" id="download">Download rulings file</button>
+    </div>
+  </div>
+</main>
+
+<script type="application/json" id="review-data">{
+  "items": [
+    {
+      "activity": "X-14",
+      "name": "Administer commercial road transport licensing",
+      "gap_rows": 5,
+      "class": "no-council-role",
+      "provision": "Road Safety Authority Act 2006 (operator licensing)",
+      "sources": "W0-11",
+      "confidence": "statute",
+      "note": "Commercial road transport licensing is national."
+    },
+    {
+      "activity": "X-15",
+      "name": "Administer driver and vehicle standards",
+      "gap_rows": 5,
+      "class": "no-council-role",
+      "provision": "S.I. 477/2006 (RSA driver licensing and vehicle standards)",
+      "sources": "W0-11",
+      "confidence": "statute",
+      "note": "Driver and vehicle standards are RSA functions."
+    },
+    {
+      "activity": "RT-18",
+      "name": "Administer fares and passenger service arrangements",
+      "gap_rows": 2,
+      "class": "mixed",
+      "provision": "Dublin Transport Authority Act 2008 s.44 (NTA)",
+      "sources": "W0-08",
+      "confidence": "statute",
+      "note": "Council assessed at S13a only; fares and services are NTA-led."
+    },
+    {
+      "activity": "AT-04",
+      "name": "Administer local airport and airfield arrangements",
+      "gap_rows": 3,
+      "class": "no-council-role",
+      "provision": "IAA Act 1993 s.60 (aerodrome licensing)",
+      "sources": "W0-06",
+      "confidence": "statute",
+      "note": "Aerodrome licensing is the IAA function."
+    },
+    {
+      "activity": "WT-05",
+      "name": "Administer local harbour and marine asset arrangements",
+      "gap_rows": 4,
+      "class": "mixed",
+      "provision": "Harbours Act 1946 (harbour and marine assets)",
+      "sources": "W0-09",
+      "confidence": "statute",
+      "note": "Depends on whether the council is the harbour authority for the asset."
+    },
+    {
+      "activity": "RT-34",
+      "name": "Audit accessibility of transport infrastructure",
+      "gap_rows": 2,
+      "class": "mixed",
+      "provision": "NTA accessibility guidance alongside Roads Act 1993 s.13(8)(a)",
+      "sources": "W0-08; S18",
+      "confidence": "guidance",
+      "note": "Council audits its own infrastructure; wider standards are NTA-led."
+    },
+    {
+      "activity": "RT-35",
+      "name": "Construct and improve regional and local roads",
+      "gap_rows": 14,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(2)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Regional and local road construction is the council function."
+    },
+    {
+      "activity": "RT-06",
+      "name": "Construct and maintain footpaths and pedestrian routes",
+      "gap_rows": 2,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(7A), s.13(8)(a)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Already assessed at 12 stages."
+    },
+    {
+      "activity": "RT-01",
+      "name": "Construct, improve and renew national roads",
+      "gap_rows": 15,
+      "class": "mixed",
+      "provision": "Roads Act 1993 s.13(1) (council road authority, subject to Part III); TII national-road function",
+      "sources": "S18; S36",
+      "confidence": "statute",
+      "note": "Council is a road authority for national roads but TII leads on national schemes."
+    },
+    {
+      "activity": "RT-36",
+      "name": "Control works on public roads by others",
+      "gap_rows": 1,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(10); road-opening licence sources",
+      "sources": "P2; S92; S93",
+      "confidence": "statute",
+      "note": "Council licenses works on roads."
+    },
+    {
+      "activity": "RT-23",
+      "name": "Designate and provide taxi ranks",
+      "gap_rows": 4,
+      "class": "in-scope",
+      "provision": "Taxi Regulation Act 2013 s.25 (appointed stands by bye-laws)",
+      "sources": "W0-02",
+      "confidence": "statute",
+      "note": "Local authorities may make bye-laws for taxi stands."
+    },
+    {
+      "activity": "RT-12",
+      "name": "Develop and apply walking and cycling design standards",
+      "gap_rows": 4,
+      "class": "mixed",
+      "provision": "NTA/TII design standards against Roads Act 1993 s.13(8)(a) application",
+      "sources": "S18; S7; W0-08",
+      "confidence": "guidance",
+      "note": "Council applies standards but standard-setting sits with NTA/TII."
+    },
+    {
+      "activity": "X-12",
+      "name": "Develop and implement road safety plans and campaigns",
+      "gap_rows": 4,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(1); RSA road-safety role",
+      "sources": "S18; W0-11",
+      "confidence": "source",
+      "note": "Council has a local road-safety function alongside the RSA."
+    },
+    {
+      "activity": "RT-10",
+      "name": "Develop and maintain greenways",
+      "gap_rows": 2,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(8)(a); registered greenway sources",
+      "sources": "S18; S40; S83",
+      "confidence": "source",
+      "note": "Already assessed at 15 stages."
+    },
+    {
+      "activity": "X-02",
+      "name": "Enforce road traffic and parking regulations",
+      "gap_rows": 3,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(10) and local bye-laws",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Council enforces parking and road-traffic bye-laws."
+    },
+    {
+      "activity": "X-04",
+      "name": "Implement low-emission zones and congestion charging",
+      "gap_rows": 9,
+      "class": "no-council-role",
+      "provision": "No operative LEZ/congestion-charging power; Moving Together action 18",
+      "sources": "W0-12",
+      "confidence": "guidance",
+      "note": "UNVERIFIED: policy states Ireland does not operate LEZs; check for commenced powers."
+    },
+    {
+      "activity": "X-08",
+      "name": "Integrate transport and land-use planning",
+      "gap_rows": 3,
+      "class": "in-scope",
+      "provision": "Planning and Development Act 2024 (development plans)",
+      "sources": "S18; W0-08",
+      "confidence": "statute",
+      "note": "The council is the planning authority for its area."
+    },
+    {
+      "activity": "X-18",
+      "name": "License outdoor events (transport interface)",
+      "gap_rows": 2,
+      "class": "in-scope",
+      "provision": "Planning and Development Act 2024 s.479; event licence sources",
+      "sources": "P11; S152; S154",
+      "confidence": "statute",
+      "note": "Council licenses events on public roads."
+    },
+    {
+      "activity": "RT-21",
+      "name": "Manage local freight access and delivery arrangements",
+      "gap_rows": 5,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(1)-(2), s.13(7A)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Local freight access is a road-authority function."
+    },
+    {
+      "activity": "RT-03",
+      "name": "Manage road bridges, structures and drainage",
+      "gap_rows": 14,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(1)-(2) and s.13(9)(b)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Council duty for roads in the county; railway structures expressly excluded."
+    },
+    {
+      "activity": "RT-29",
+      "name": "Manage road traffic calming and physical public-realm reallocation",
+      "gap_rows": 1,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(7A)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Traffic calming is a road-authority power."
+    },
+    {
+      "activity": "RT-33",
+      "name": "Manage road transport infrastructure assets",
+      "gap_rows": 2,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(1)-(2)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Asset management is a road-authority function."
+    },
+    {
+      "activity": "X-05",
+      "name": "Monitor and mitigate transport-related air pollution and noise",
+      "gap_rows": 5,
+      "class": "mixed",
+      "provision": "Clean Air Strategy; no transport-specific statutory power located",
+      "sources": "W0-12",
+      "confidence": "unverified",
+      "note": "UNVERIFIED: missing evidence is the statutory basis for a council transport-air/noise role."
+    },
+    {
+      "activity": "X-01",
+      "name": "Operate and control traffic signals",
+      "gap_rows": 2,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(8)(a)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Traffic signals are infrastructure on a road."
+    },
+    {
+      "activity": "WT-02",
+      "name": "Own, operate and maintain local authority piers and harbours",
+      "gap_rows": 15,
+      "class": "mixed",
+      "provision": "Harbours Act 1946 Sch.1 (county councils can be harbour authorities)",
+      "sources": "W0-09",
+      "confidence": "statute",
+      "note": "UNVERIFIED: no Meath harbour authority identified in Schedule 1; class held as mixed."
+    },
+    {
+      "activity": "AT-02",
+      "name": "Plan and coordinate airport surface access",
+      "gap_rows": 3,
+      "class": "mixed",
+      "provision": "Roads Act 1993 s.13(1) (county roads) alongside IAA airport functions",
+      "sources": "S18; W0-06",
+      "confidence": "statute",
+      "note": "Surface-access roads are a council function; airport-side operations are not."
+    },
+    {
+      "activity": "WT-01",
+      "name": "Plan and develop commercial port infrastructure",
+      "gap_rows": 15,
+      "class": "no-council-role",
+      "provision": "Harbours Act 1946 / Harbours Act 1996 (commercial port companies)",
+      "sources": "W0-09",
+      "confidence": "statute",
+      "note": "Commercial ports are port-company assets."
+    },
+    {
+      "activity": "RT-32",
+      "name": "Plan and integrate local transport networks",
+      "gap_rows": 3,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(1)-(2)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Local network integration is a council function."
+    },
+    {
+      "activity": "RT-05",
+      "name": "Plan and manage pedestrian networks",
+      "gap_rows": 1,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(1)-(2)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Already assessed at S1 and S2."
+    },
+    {
+      "activity": "RT-22",
+      "name": "Plan and manage public parking and kerbside space",
+      "gap_rows": 4,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(7A), s.13(8)(a)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Kerbside and parking are road-authority matters."
+    },
+    {
+      "activity": "X-07",
+      "name": "Plan and provide public EV charging infrastructure",
+      "gap_rows": 15,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(8)(e)(i) (EV charging infrastructure)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Road authorities may provide EV charging infrastructure on roads."
+    },
+    {
+      "activity": "RL-03",
+      "name": "Plan and provide railway passenger and freight services",
+      "gap_rows": 6,
+      "class": "no-council-role",
+      "provision": "Railway Safety Act 2005; transport undertakings operate services",
+      "sources": "W0-05",
+      "confidence": "statute",
+      "note": "Rail passenger and freight services are operator functions."
+    },
+    {
+      "activity": "RT-20",
+      "name": "Plan and provide road freight and logistics facilities",
+      "gap_rows": 15,
+      "class": "no-council-role",
+      "provision": "Road Safety Authority Act 2006 (operator licensing); facilities are operator assets",
+      "sources": "W0-11",
+      "confidence": "inferred",
+      "note": "UNVERIFIED: no provision located that assigns freight facilities to a council."
+    },
+    {
+      "activity": "WT-04",
+      "name": "Plan or support local water passenger and freight services",
+      "gap_rows": 6,
+      "class": "no-council-role",
+      "provision": "Harbours Act 1946 (services are operator/port functions)",
+      "sources": "W0-09",
+      "confidence": "inferred",
+      "note": "UNVERIFIED: no council function located for water passenger/freight services."
+    },
+    {
+      "activity": "AT-03",
+      "name": "Plan or support regional air passenger and freight services",
+      "gap_rows": 6,
+      "class": "no-council-role",
+      "provision": "IAA Act 1993 (air carrier and travel-trade licensing)",
+      "sources": "W0-06",
+      "confidence": "statute",
+      "note": "No local authority function in air services."
+    },
+    {
+      "activity": "RT-17",
+      "name": "Plan road passenger transport networks and services",
+      "gap_rows": 3,
+      "class": "mixed",
+      "provision": "Dublin Transport Authority Act 2008 s.44 (NTA)",
+      "sources": "W0-08",
+      "confidence": "statute",
+      "note": "Council assessed at S1 only; network planning is NTA-led."
+    },
+    {
+      "activity": "RL-01",
+      "name": "Plan, construct and maintain heavy railway infrastructure",
+      "gap_rows": 15,
+      "class": "no-council-role",
+      "provision": "Roads Act 1993 s.13(9)(b); Railway Safety Act 2005 (CRR)",
+      "sources": "S18; W0-05",
+      "confidence": "statute",
+      "note": "s.13(9)(b) expressly excludes railway structures from the road authority duty."
+    },
+    {
+      "activity": "RL-02",
+      "name": "Plan, construct and maintain urban rapid transit infrastructure",
+      "gap_rows": 15,
+      "class": "no-council-role",
+      "provision": "Transport (Railway Infrastructure) Act 2001 s.11 (RPA light rail/metro)",
+      "sources": "W0-07",
+      "confidence": "statute",
+      "note": "No Meath council function in rapid transit delivery; planning interface noted."
+    },
+    {
+      "activity": "AT-01",
+      "name": "Plan, develop and maintain airport and airfield infrastructure",
+      "gap_rows": 15,
+      "class": "no-council-role",
+      "provision": "IAA Act 1993 s.60; IAA statutory safety regulation of civil aviation",
+      "sources": "W0-06",
+      "confidence": "statute",
+      "note": "Planning interface remains with the council but no airport-infrastructure function is located."
+    },
+    {
+      "activity": "RT-08",
+      "name": "Provide accessible pedestrian infrastructure",
+      "gap_rows": 13,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(8)(a) (amenities and structures on roads)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Pedestrian infrastructure falls within the road authority function."
+    },
+    {
+      "activity": "X-11",
+      "name": "Provide and maintain bicycle parking on school or campus property",
+      "gap_rows": 12,
+      "class": "mixed",
+      "provision": "Roads Act 1993 s.13(8)(a); NTA bike-parking programme",
+      "sources": "S18; S6",
+      "confidence": "source",
+      "note": "School/campus property is not necessarily a council road."
+    },
+    {
+      "activity": "RT-14a",
+      "name": "Provide and maintain bus stop civil works",
+      "gap_rows": 1,
+      "class": "in-scope",
+      "provision": "Road Traffic Act 2002 s.16 and S.I. 12/2013",
+      "sources": "S60",
+      "confidence": "statute",
+      "note": "Road authority approves bus-stop points since 1 Feb 2013."
+    },
+    {
+      "activity": "RT-14b",
+      "name": "Provide and maintain bus stop furniture and shelters",
+      "gap_rows": 12,
+      "class": "in-scope",
+      "provision": "Road Traffic Act 2002 s.16; registered bus-stop sources",
+      "sources": "S60; S57",
+      "confidence": "statute",
+      "note": "Shelter/furniture works sit with the road authority."
+    },
+    {
+      "activity": "RT-11",
+      "name": "Provide and maintain cycle parking in the public realm",
+      "gap_rows": 12,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(8)(a); NTA cycle-facility function",
+      "sources": "S18; W0-08",
+      "confidence": "statute",
+      "note": "Public-realm parking is a road-authority amenity."
+    },
+    {
+      "activity": "WT-03",
+      "name": "Provide and maintain local water transport facilities",
+      "gap_rows": 15,
+      "class": "mixed",
+      "provision": "Harbours Act 1946 and Roads Act 1993 s.13 (land interface)",
+      "sources": "W0-09; S18",
+      "confidence": "inferred",
+      "note": "Council role possible at the land/road interface only."
+    },
+    {
+      "activity": "X-13",
+      "name": "Provide and maintain port access roads",
+      "gap_rows": 15,
+      "class": "mixed",
+      "provision": "Roads Act 1993 s.13(1); Harbours Act 1946 (port side)",
+      "sources": "S18; W0-09",
+      "confidence": "statute",
+      "note": "Council owns the road; the port authority owns the port side."
+    },
+    {
+      "activity": "RT-04",
+      "name": "Provide and maintain road signs and markings",
+      "gap_rows": 1,
+      "class": "in-scope",
+      "provision": "Road Traffic Act 1961 s.95; Roads Act 1993 s.13(8)(a)",
+      "sources": "P1; S18",
+      "confidence": "statute",
+      "note": "Already assessed at 12 stages."
+    },
+    {
+      "activity": "X-09",
+      "name": "Provide and maintain street lighting",
+      "gap_rows": 12,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(8)(a)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Street lighting is a road-authority amenity."
+    },
+    {
+      "activity": "RT-42",
+      "name": "Provide and maintain traffic signal and ITS assets",
+      "gap_rows": 2,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(8)(a)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Signals and ITS are road-authority assets."
+    },
+    {
+      "activity": "RL-04",
+      "name": "Provide and manage railway freight interchange facilities",
+      "gap_rows": 15,
+      "class": "no-council-role",
+      "provision": "Railway Safety Act 2005; Iarnród Éireann infrastructure function",
+      "sources": "W0-05",
+      "confidence": "statute",
+      "note": "Freight interchange is a railway undertaking function."
+    },
+    {
+      "activity": "RT-13",
+      "name": "Provide bus priority infrastructure",
+      "gap_rows": 5,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(7A), s.13(8)(a)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Bus-priority works are road works."
+    },
+    {
+      "activity": "RT-16",
+      "name": "Provide passenger information infrastructure for road transport",
+      "gap_rows": 14,
+      "class": "mixed",
+      "provision": "Roads Act 1993 s.13(8)(e)(ii) (information to road users); NTA passenger information",
+      "sources": "S18; W0-08",
+      "confidence": "statute",
+      "note": "Council has a roadside information power; public-transport information is NTA-led."
+    },
+    {
+      "activity": "RT-07",
+      "name": "Provide pedestrian crossings and crossing infrastructure",
+      "gap_rows": 1,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(8)(a)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Already assessed at 12 stages."
+    },
+    {
+      "activity": "RT-15",
+      "name": "Provide road-based public transport interchange facilities",
+      "gap_rows": 14,
+      "class": "mixed",
+      "provision": "NTA public-transport infrastructure function; council road function",
+      "sources": "W0-08; S18; S129",
+      "confidence": "guidance",
+      "note": "NTA leads interchanges; the council has a road/land interface."
+    },
+    {
+      "activity": "X-03",
+      "name": "Provide school crossing patrols",
+      "gap_rows": 4,
+      "class": "in-scope",
+      "provision": "Road Traffic Act 1961 s.96 (school wardens)",
+      "sources": "W0-04",
+      "confidence": "statute",
+      "note": "Councils may make patrolling arrangements with Garda consent."
+    },
+    {
+      "activity": "X-10",
+      "name": "Provide school travel education and behaviour-change programmes",
+      "gap_rows": 5,
+      "class": "in-scope",
+      "provision": "NTA Safe Routes to School programme sources",
+      "sources": "S2; S3; S5",
+      "confidence": "source",
+      "note": "Council delivery is evidenced in the registered sources."
+    },
+    {
+      "activity": "RT-39",
+      "name": "Provide winter and emergency road maintenance",
+      "gap_rows": 2,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(1)-(2); winter service sources",
+      "sources": "S18; S86",
+      "confidence": "source",
+      "note": "Winter maintenance is a council road function."
+    },
+    {
+      "activity": "RT-09",
+      "name": "Provide, maintain and renew local and regional cycle networks",
+      "gap_rows": 2,
+      "class": "in-scope",
+      "provision": "Roads Act 1993 s.13(8)(a)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "Already assessed at 12 stages."
+    },
+    {
+      "activity": "RL-05",
+      "name": "Regulate railway safety and certify railway operations",
+      "gap_rows": 3,
+      "class": "no-council-role",
+      "provision": "Railway Safety Act 2005 s.10A (CRR functions)",
+      "sources": "W0-05",
+      "confidence": "statute",
+      "note": "Safety regulation and certification are the CRR function."
+    },
+    {
+      "activity": "RT-28",
+      "name": "Regulate road passenger and freight operators",
+      "gap_rows": 5,
+      "class": "no-council-role",
+      "provision": "Taxi Regulation Act 2013; Road Safety Authority Act 2006 (operator licensing)",
+      "sources": "W0-03; W0-11",
+      "confidence": "statute",
+      "note": "Operator regulation is national, not a council function."
+    },
+    {
+      "activity": "RT-26",
+      "name": "Regulate shared micromobility services",
+      "gap_rows": 1,
+      "class": "in-scope",
+      "provision": "Local Government Act 2001 s.199 (bye-laws)",
+      "sources": "S170",
+      "confidence": "statute",
+      "note": "Council can make bye-laws for shared micromobility."
+    },
+    {
+      "activity": "RT-27",
+      "name": "Regulate taxi and small public service vehicle services",
+      "gap_rows": 5,
+      "class": "no-council-role",
+      "provision": "Taxi Regulation Act 2013 (NTA regulates the taxi industry)",
+      "sources": "W0-03",
+      "confidence": "statute",
+      "note": "Licensing and regulation are NTA functions."
+    },
+    {
+      "activity": "X-16",
+      "name": "Secure transport infrastructure through development management",
+      "gap_rows": 1,
+      "class": "in-scope",
+      "provision": "Planning and Development Act 2024 (development management)",
+      "sources": "S18",
+      "confidence": "statute",
+      "note": "The council secures infrastructure through planning conditions."
+    },
+    {
+      "activity": "X-06",
+      "name": "Set and monitor transport-related climate objectives",
+      "gap_rows": 4,
+      "class": "in-scope",
+      "provision": "Climate Action and Low Carbon Development Act 2015 s.14B",
+      "sources": "W0-10",
+      "confidence": "statute",
+      "note": "Local authorities must make climate action plans."
+    },
+    {
+      "activity": "RT-40",
+      "name": "Set national default speed limits",
+      "gap_rows": 1,
+      "class": "no-council-role",
+      "provision": "Ministerial direction on default speed limits",
+      "sources": "S138",
+      "confidence": "source",
+      "note": "National default limits are set by the Minister, not the council."
+    },
+    {
+      "activity": "RT-25",
+      "name": "Set or amend speed limits on national roads",
+      "gap_rows": 2,
+      "class": "mixed",
+      "provision": "Roads Act 1993 s.13; NRA/TII consent on national roads",
+      "sources": "S18; S145; S143",
+      "confidence": "source",
+      "note": "Council bye-laws apply to local roads; national roads need TII consent."
+    }
+  ]
+}</script>
+<script>
+(function () {
+  "use strict";
+  var data = JSON.parse(document.getElementById("review-data").textContent);
+  var items = data.items;
+  var state = {};
+  items.forEach(function (item) { state[item.activity] = { approved: true, note: "" }; });
+
+  var activeClass = "all";
+  var flaggedOnly = false;
+  var query = "";
+
+  var listEl = document.getElementById("list");
+  var summaryEl = document.getElementById("summary");
+  var chipsEl = document.getElementById("chips");
+  var errorEl = document.getElementById("error");
+  var flaggedBtn = document.getElementById("flagged-only");
+  var rulerEl = document.getElementById("ruler");
+  var dateEl = document.getElementById("rdate");
+
+  var classes = ["all", "in-scope", "mixed", "no-council-role"];
+  classes.forEach(function (cls) {
+    var b = document.createElement("button");
+    b.className = "chip";
+    b.setAttribute("aria-pressed", String(cls === "all"));
+    b.textContent = cls === "all" ? "All" : cls;
+    b.addEventListener("click", function () {
+      activeClass = cls;
+      Array.prototype.forEach.call(chipsEl.children, function (child) {
+        child.setAttribute("aria-pressed", String(child === b));
+      });
+      render();
+    });
+    chipsEl.appendChild(b);
+  });
+
+  function visible(item) {
+    if (activeClass !== "all" && item.class !== activeClass) return false;
+    if (flaggedOnly && state[item.activity].approved) return false;
+    if (!query) return true;
+    var hay = [item.activity, item.name, item.provision, item.sources, item.note, item.confidence]
+      .join(" ").toLowerCase();
+    return hay.indexOf(query) !== -1;
+  }
+
+  function updateSummary() {
+    var flagged = items.filter(function (i) { return !state[i.activity].approved; }).length;
+    summaryEl.textContent = "";
+    var parts = [
+      [items.length, "activities"],
+      [items.length - flagged, "approved"],
+      [flagged, "flagged"]
+    ];
+    parts.forEach(function (p, idx) {
+      var span = document.createElement("span");
+      var strong = document.createElement("strong");
+      strong.textContent = String(p[0]);
+      span.appendChild(strong);
+      span.appendChild(document.createTextNode(" " + p[1]));
+      summaryEl.appendChild(span);
+    });
+  }
+
+  function makeItem(item) {
+    var st = state[item.activity];
+    var card = document.createElement("article");
+    card.className = "item" + (st.approved ? "" : " flagged");
+
+    var top = document.createElement("div");
+    top.className = "top";
+
+    var approve = document.createElement("div");
+    approve.className = "approve";
+    var cb = document.createElement("input");
+    cb.type = "checkbox";
+    cb.checked = st.approved;
+    cb.id = "ap-" + item.activity;
+    var cbLabel = document.createElement("label");
+    cbLabel.htmlFor = cb.id;
+    cbLabel.textContent = "Approve";
+    approve.appendChild(cb);
+    approve.appendChild(cbLabel);
+
+    var body = document.createElement("div");
+    body.className = "body";
+
+    var title = document.createElement("div");
+    title.className = "title";
+    var aid = document.createElement("span");
+    aid.className = "aid";
+    aid.textContent = item.activity;
+    var aname = document.createElement("span");
+    aname.className = "aname";
+    aname.textContent = item.name;
+    var badge = document.createElement("span");
+    badge.className = "badge " + item.class;
+    badge.textContent = item.class;
+    title.appendChild(aid); title.appendChild(aname); title.appendChild(badge);
+
+    var meta = document.createElement("div");
+    meta.className = "meta";
+    meta.textContent = item.gap_rows + " gap rows · " + item.confidence + " confidence";
+
+    var detail = document.createElement("div");
+    detail.className = "detail";
+    [["Provision", item.provision], ["Source IDs", item.sources], ["Note", item.note]].forEach(function (pair) {
+      var d = document.createElement("div");
+      var s = document.createElement("span");
+      s.textContent = pair[0] + ": ";
+      d.appendChild(s);
+      d.appendChild(document.createTextNode(pair[1]));
+      detail.appendChild(d);
+    });
+
+    body.appendChild(title); body.appendChild(meta); body.appendChild(detail);
+
+    var noteWrap = document.createElement("div");
+    noteWrap.className = "note-wrap";
+    noteWrap.hidden = st.approved;
+    var nLabel = document.createElement("label");
+    nLabel.htmlFor = "nt-" + item.activity;
+    nLabel.textContent = "What should change? (required)";
+    var ta = document.createElement("textarea");
+    ta.id = "nt-" + item.activity;
+    ta.value = st.note;
+    ta.placeholder = "Say what is wrong and what the class should be instead.";
+    ta.addEventListener("input", function () { st.note = ta.value; });
+    noteWrap.appendChild(nLabel); noteWrap.appendChild(ta);
+
+    cb.addEventListener("change", function () {
+      st.approved = cb.checked;
+      card.classList.toggle("flagged", !st.approved);
+      noteWrap.hidden = st.approved;
+      if (!st.approved) ta.focus();
+      updateSummary();
+      if (flaggedOnly) render();
+    });
+
+    body.appendChild(noteWrap);
+    top.appendChild(approve); top.appendChild(body);
+    card.appendChild(top);
+    return card;
+  }
+
+  function render() {
+    errorEl.textContent = "";
+    listEl.textContent = "";
+    var shown = items.filter(visible);
+    if (!shown.length) {
+      var empty = document.createElement("div");
+      empty.className = "empty";
+      empty.textContent = "No activities match these filters.";
+      listEl.appendChild(empty);
+    } else {
+      shown.forEach(function (item) { listEl.appendChild(makeItem(item)); });
+    }
+    updateSummary();
+  }
+
+  document.getElementById("search").addEventListener("input", function (e) {
+    query = e.target.value.trim().toLowerCase();
+    render();
+  });
+  flaggedBtn.addEventListener("click", function () {
+    flaggedOnly = !flaggedOnly;
+    flaggedBtn.setAttribute("aria-pressed", String(flaggedOnly));
+    render();
+  });
+
+  document.getElementById("download").addEventListener("click", function () {
+    var problems = [];
+    var ruler = rulerEl.value.trim();
+    var date = dateEl.value;
+    if (!ruler) problems.push("enter the ruler identity");
+    if (!date) problems.push("enter the ruling date");
+    items.forEach(function (item) {
+      var st = state[item.activity];
+      if (!st.approved && !st.note.trim()) problems.push("add a note for " + item.activity);
+    });
+    if (problems.length) {
+      errorEl.textContent = "Before downloading: " + problems.slice(0, 4).join(", ") +
+        (problems.length > 4 ? " (+" + (problems.length - 4) + " more)" : "") + ".";
+      return;
+    }
+    var payload = {
+      schema: "raci-wave0-review/v1",
+      source: "coverage_wave0_triage.md",
+      ruler: ruler,
+      date: date,
+      exported_at: new Date().toISOString(),
+      decisions: items.map(function (item) {
+        return {
+          activity: item.activity,
+          proposed_class: item.class,
+          approved: state[item.activity].approved,
+          note: state[item.activity].note.trim()
+        };
+      })
+    };
+    var blob = new Blob([JSON.stringify(payload, null, 2) + "\n"], { type: "application/json" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = "raci-wave0-rulings-" + date + ".json";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    errorEl.textContent = "File downloaded. Bring it back to the session to apply the rulings.";
+    errorEl.style.color = "#1b6b35";
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
