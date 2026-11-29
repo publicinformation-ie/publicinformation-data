@@ -1,6 +1,6 @@
 # Coverage open items: UNVERIFIED and ERROR rows
 
-Updated 2026-11-29 after the port rulings (`coverage_research_ports.md`). Generated from
+Updated 2026-11-29 after the port rulings (`coverage_research_ports.md`) and the funder rulings (`coverage_research_funder.md`). Generated from
 `coverage_resolutions.csv` against the original gap list (`public/latest/transport-raci/rows.csv`
 at commit 89a45a94). Nothing here is applied by this file; it is a prioritisation list for Dave.
 
@@ -8,17 +8,17 @@ at commit 89a45a94). Nothing here is applied by this file; it is a prioritisatio
 
 - All 429 original `not assessed` rows have a row-level (or variant-level) outcome in
   `coverage_resolutions.csv`. Activity-level Wave 0 keys were not counted. Missing: 0.
-- Published `rows.csv` coverage equals the master: 486 assessed and 127 not assessed of 613. The
-  127 not-assessed rows are exactly the 127 UNVERIFIED rows below.
+- Published `rows.csv` coverage equals the master: 491 assessed and 122 not assessed of 613. The
+  122 not-assessed rows are exactly the 122 UNVERIFIED rows below.
 - No ERROR outcome exists; every researched row ended ASSIGNED, NO_ROLE or UNVERIFIED.
 
 ## Outcomes over the original 429 rows
 
 | Outcome | Rows |
 |---|---:|
-| ASSIGNED | 192 |
+| ASSIGNED | 197 |
 | NO_ROLE | 110 |
-| UNVERIFIED | 127 |
+| UNVERIFIED | 122 |
 | ERROR | 0 |
 | Total | 429 |
 
@@ -34,7 +34,7 @@ RT-28.S1, S13b and S15 are each ruled through four variant keys and count once.
 
 | Theme | Rows |
 |---|---:|
-| Funder unknown | 22 |
+| Funder unknown | 17 |
 | Interchange and roadside-information delivery body unsettled | 16 |
 | Freight facilities have no assigned body | 15 |
 | Sibling line or route not evidenced | 15 |
@@ -45,15 +45,43 @@ RT-28.S1, S13b and S15 are each ruled through four variant keys and count once.
 | CPO reserved or executive | 5 |
 | Policy owner unknown | 3 |
 | STAGE NOT ENGAGED | 2 |
-| Total | 127 |
+| Total | 122 |
 
-### Funder unknown (22 rows)
+### Funder unknown (17 rows)
 
 Evidence that would resolve it: The programme or grant that funds the activity (a funding circular, scheme terms, PQ or annual allocation letter) naming the funding body and approving body.
 
-Activities: AT-02 (1), RT-01 (1), RT-03 (1), RT-17 (1), RT-25 (1), RT-26 (1), RT-33 (1), RT-34 (1), RT-35 (1), RT-36 (1), RT-39 (1), X-03 (2), X-07 (2), X-09 (1), X-12 (1), X-13 (4), X-16 (1)
+Activities: AT-02 (1), RT-03 (1), RT-17 (1), RT-26 (1), RT-33 (1), RT-34 (1), X-03 (2), X-07 (2), X-09 (1), X-12 (1), X-13 (4), X-16 (1)
 
-Rows: RT-01.S15, RT-03.S5G, RT-17.S3, RT-25.S15, RT-26.S15, RT-33.S15, RT-34.S15, RT-35.S5G, RT-36.S15, RT-39.S15, AT-02.S15, X-03.S3, X-03.S15, X-07.S5G, X-07.S15, X-09.S5G, X-12.S15, X-13.S3, X-13.S4, X-13.S5G, X-13.S15, X-16.S15
+Rows: RT-03.S5G, RT-17.S3, RT-26.S15, RT-33.S15, RT-34.S15, AT-02.S15, X-03.S3, X-03.S15, X-07.S5G, X-07.S15, X-09.S5G, X-12.S15, X-13.S3, X-13.S4, X-13.S5G, X-13.S15, X-16.S15
+
+Ruled 2026-11-29 (`coverage_research_funder.md`, `coverage_research_funder_review.md`): RT-35.S5G, RT-01.S15, RT-39.S15 (DoT Inspectorate verification variant), RT-36.S15 and RT-25.S15 (other national roads variant; the national managed roads variant is not assessed).
+
+Per-row status after the funder research (detail in `coverage_research_funder.md` and the independent review `coverage_research_funder_review.md`; Opus recommendations are not rulings):
+
+| Row | State | What is needed |
+|---|---|---|
+| RT-03.S5G | Hold | Text of DoT circular RW 10/2021 naming the technical acceptance authority by structure category and cost band. Expect variants. |
+| RT-17.S3 | Hold | An NTA or DoT allocation to a Meath network or service planning study. |
+| RT-26.S15 | Hold, retag | Meath micromobility bye-laws or an operator reporting clause. Not a funder question. |
+| RT-34.S15 | Hold, retag | Same question as RT-34.S5: does the row mean setting the accessibility standard or the council applying it? |
+| RT-33.S15 | Hold, retag | Not grant verification (that is RT-02.S15). Means road-condition reporting (PSCI, MapRoad); needs the Memorandum RW01/2024. |
+| AT-02.S15 | Hold, retag | AT-02 is strategic planning with no Meath airport. Who monitors an airport surface-access strategy; consider the AT-01 NO_ROLE pattern. |
+| X-03.S3 | Decision needed | Funder now evidenced (Meath Budget 2026 B0801 School Wardens EUR 224,326, own resources). Needs the own-resource S3 shape (recommended A=LA-M through budget adoption; register Local Government Act 2001 s.103 first). Settles RT-02.S3 own-resources too. |
+| X-03.S15 | Hold, retag | Who reviews warden provision. |
+| X-09.S5G | Hold | A sourced capital lighting programme. Revenue lighting is own-resourced (Budget 2026 B05: EUR 4.59m spend, EUR 23 income). |
+| X-12.S15 | Hold | The Meath road safety plan and its monitoring. Do not split a grant variant; RT-35 already covers safety works. |
+| X-13.S3, S4, S5G, S15 | Hold, retag | A port-access road scheme in Meath and its funding programme. Do not copy RT-35. |
+| X-07.S5G, X-07.S15 | Hold | ZEVI pilot funding terms, and whether TII took over pilot approval in March 2026. |
+| X-16.S15 | Hold | A source for annual reporting of development contributions and who is Accountable. |
+
+Rulings still to take (see `reference/transport-raci/handoff_funder_followup.md`):
+
+- STAGE NOT ENGAGED: keep it to stages a statute makes inapplicable, using the existing S7a pattern (RL-01.S7a, WT-01.S7a). Rule RL-02.S7a like RL-01.S7a and split RT-01.S7a into a TII-works variant and a council Part 8 variant. Recommended by the review; not yet ruled. It does not apply to RT-25/26/34/36 S15, which are monitoring rows.
+- Reopen X-09.S3 and X-09.S15 to UNVERIFIED (own-resource evidence contradicts A=DoT). Recommended; not yet ruled.
+- Dated note on X-07.S3 and X-07.S4 (ZEVI functions moved to TII in March 2026). Do not re-rule yet.
+- Correct the W2-27 rationale text, which says no DoT gate was evidenced although S72 was registered.
+- RT-25.S15 national managed roads variant and RT-39.S15 own-resource and national-road winter work are not assessed.
 
 ### Interchange and roadside-information delivery body unsettled (16 rows)
 

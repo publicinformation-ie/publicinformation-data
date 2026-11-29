@@ -4,6 +4,15 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.4.0] - 2026-11-29
+
+### Added
+- Five rows now assessed from the "funder unknown" research. `RT-35.S5G`: the Department of Transport is the Approving Authority for regional and local road projects, with business cases and tenders approved by Department inspectors for Specific and Strategic grant schemes. `RT-01.S15`: TII receives the completion and ex-post reports for national road projects. `RT-39.S15` (DoT Inspectorate verification variant): the Department verifies grant-funded winter and severe-weather works. `RT-36.S15`: licence close-out after the guarantee period for works by others on public roads. `RT-25.S15` (other national roads variant): the council reviews speed limits, with TII informed. Assessed rows rise from 486 to 491 of 613; published lines from 529 to 534.
+- Three sources: the Department's regional and local roads stage-gate presentation, the Department's Annual Report 2025 and its speed limit guidelines (chapter 4).
+
+### Changed
+- Published at `public/v0.4.0/transport-raci/`; the catalogue download links and `owl:versionInfo` move to `0.4.0`. `v0.3.0/`, `v0.2.0/` and `v0.1.0/` stay in place unchanged.
+
 ## [transport-raci 0.3.0] - 2026-11-29
 
 ### Added
