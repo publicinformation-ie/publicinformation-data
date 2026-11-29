@@ -4,6 +4,24 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.11.0] - 2026-11-29
+
+### Added
+- Eleven rows completing the competing-accountable and policy-owner themes, on the evidence in `reference/transport-raci/coverage_research_competing.md`.
+  - `RT-01.S6` splits by proposer. Under section 50(1)(c) of the Roads Act 1993 and regulation 42 of the Habitats Regulations, the body that proposes the development is the competent authority for environmental assessment: Transport Infrastructure Ireland for `tii-works`, the council for `part-8-route`.
+  - `RT-12.S1`, `RT-12.S5` and `RT-12.S5G`: the Department of Transport owns the policy and accepts the Cycle Design Manual, and the National Transport Authority prepares it. The Authority states that it has no statutory power to set standards.
+  - `RT-34.S5`: the council audits the accessibility of the transport infrastructure it owns, using the National Transport Authority's Infrastructure Equality Guidance.
+  - `RT-28.S13a` and `RT-28.S14` split by operator type. Passenger operator rules and prosecutions are the Authority's (Public Transport Regulation Act 2009); haulage rules are the Minister's (Road Traffic and Transport Act 2006 s.2(6)) and haulage enforcement the Road Safety Authority's.
+  - `X-15.S13a`: the Minister makes the driver and vehicle regulations (Road Traffic Act 1961 ss.11 and 42), with the Road Safety Authority developing the standards. `X-15.S14`: the Authority enforces them.
+  - `AT-02.S1`: the 2015 National Aviation Policy puts airport surface-access policy with the Department of Transport.
+  - `X-03.S1`: the school warden arrangements are a reserved function, so the elected members set the local policy.
+- Sources W11S-01 to W11S-06. No new variant.
+- Provisions FR-29 to FR-35.
+
+### Changed
+- Assessed rows move from 581 to 592 of 613; published lines from 628 to 642; open rows from 32 to 21.
+- Published at `public/v0.11.0/transport-raci/`; the catalogue download links and `owl:versionInfo` move to `0.11.0`. Earlier version folders stay in place unchanged.
+
 ## [transport-raci 0.10.0] - 2026-11-29
 
 ### Added
