@@ -33,7 +33,7 @@ without adding evidence.
 | `reference/transport-raci/coverage_wave0_triage.md` | Wave 0, as a draft classification of every gap-bearing activity. |
 | `reference/transport-raci/coverage_resolutions.csv` | After a human ruling, never before. One row per ruled key. |
 | `reference/transport-raci/provision_index.csv` | Each wave, after research and before the ruling gate. |
-| `reference/transport-raci/coverage_research_wave1.md`, `wave2.md`, `wave3.md`, `wave1_redraft.md`, `wave1_review.md`, `coverage_research_reopen.md`, `coverage_research_external_bodies.md`, `coverage_research_ports.md`, `coverage_research_siblings.md` | One research log per wave or theme, with the draft recommendations and the rulings. |
+| `reference/transport-raci/coverage_research_wave1.md`, `wave2.md`, `wave3.md`, `wave1_redraft.md`, `wave1_review.md`, `coverage_research_reopen.md`, `coverage_research_external_bodies.md`, `coverage_research_ports.md`, `coverage_research_siblings.md`, `coverage_research_bus_stops.md` | One research log per wave or theme, with the draft recommendations and the rulings. |
 
 The master tables under `reference/transport-raci/` and everything under
 `public/` are regenerated from the master by `scripts/build_transport_raci.py`

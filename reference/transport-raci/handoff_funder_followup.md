@@ -1,15 +1,15 @@
 # Handoff: transport RACI coverage research
 
 Last updated 2026-11-29. Repo `publicinformation-data`, branch `main`. Published
-release `transport-raci 0.9.0`, built from this working tree (not pushed).
+release `transport-raci 0.10.0`, built from this working tree (not pushed).
 
 ## Start here
 
-- 613 activity x stage rows for Meath County Council: **575 assessed, 38 not
-  assessed**. Published lines: **622**. Over the original 429 gap rows:
-  275 ASSIGNED, 116 NO_ROLE, 38 UNVERIFIED.
-- `coverage_open_items.md` is the open register and is exact: the 38 UNVERIFIED
-  rows in `coverage_resolutions.csv` are the 38 rows it lists.
+- 613 activity x stage rows for Meath County Council: **581 assessed, 32 not
+  assessed**. Published lines: **628**. Over the original 429 gap rows:
+  281 ASSIGNED, 116 NO_ROLE, 32 UNVERIFIED.
+- `coverage_open_items.md` is the open register and is exact: the 32 UNVERIFIED
+  rows in `coverage_resolutions.csv` are the 32 rows it lists.
 - Build and verify:
   ```bash
   uv run python scripts/build_transport_raci.py
@@ -22,12 +22,12 @@ release `transport-raci 0.9.0`, built from this working tree (not pushed).
   `tests/test_transport_raci_master.py`, `test_transport_raci_dataset.py` and
   `test_transport_raci_vocabularies.py`.
 
-## What is left (38 rows)
+## What is left (32 rows)
 
 | Theme | Rows | Rows |
 |---|---:|---|
 | Funder unknown | 18 | RT-03.S5G, RT-17.S3, RT-26.S15, RT-33.S15, RT-34.S15, AT-02.S15, X-03.S15, X-07.S5G, X-07.S15, X-09.S3, X-09.S5G, X-09.S15, X-12.S15, X-13.S3, X-13.S4, X-13.S5G, X-13.S15, X-16.S15 |
-| Accountable body between competing candidates | 14 | RT-01.S6, RT-12.S5, RT-12.S5G, RT-14b.S5, RT-14b.S5G, RT-14b.S6, RT-14b.S7a, RT-14b.S7b, RT-14b.S7c, RT-28.S13a, RT-28.S14, RT-34.S5, X-15.S13a, X-15.S14 |
+| Accountable body between competing candidates | 8 | RT-01.S6, RT-12.S5, RT-12.S5G, RT-28.S13a, RT-28.S14, RT-34.S5, X-15.S13a, X-15.S14 |
 | Policy owner unknown | 3 | RT-12.S1, AT-02.S1, X-03.S1 |
 | EV charging land and rights route | 1 | X-07.S8 |
 | Interchange and roadside information: sibling line only | 1 | RT-15.S2 |
@@ -35,10 +35,8 @@ release `transport-raci 0.9.0`, built from this working tree (not pushed).
 
 Suggested order for the next session:
 
-1. **RT-14b (6 of the competing-accountable rows).** One block: the NTA shelter
-   contract decides S5 to S7c together.
-2. **Remaining competing-accountable rows (8)** and the **3 policy-owner rows**.
-3. **Singles:** X-07.S8 (acquisition or wayleave route), RT-15.S2 and RT-20.S6.
+1. **Remaining competing-accountable rows (8)** and the **3 policy-owner rows**.
+2. **Singles:** X-07.S8 (acquisition or wayleave route), RT-15.S2 and RT-20.S6.
 
 Six funder rows are blocked on documents that could not be reached on
 2026-11-29 (Memorandum RW 01/2024 and letter RW 03/2026 on monaghan.ie, which
@@ -86,6 +84,25 @@ March 2026 transition). The rest of the funder theme is retagging, not funding.
 - `coverage_research_wave*.md`, `coverage_research_*.md`: research logs per
   theme; the redrafts are recommendations, not rulings.
 - `scripts/build_transport_raci.py`: single generator for every published file.
+
+## Update 2026-11-29 (0.10.0, bus stop furniture)
+
+- The six RT-14b rows are ruled. Detail in `coverage_research_bus_stops.md`;
+  new source W10S-01 and provision FR-28, no new variant.
+- S5: the council designs the site works to NTA standards; A=LA-CE, C=NTA.
+- S5G: the NTA accepts the stop into the programme and specifies the shelter it
+  supplies; the shelters are NTA-managed assets. A=NTA, R=LA-CE.
+- S6: the council records the exemption basis and screens the works for EIA and
+  AA; A=LA-CE.
+- S7a (`s38-route`): not engaged. Local authority development is exempt, and a
+  single shelter below the EUR 126,000 threshold in article 80(1)(k) of the 2001
+  Regulations is not Part 8 development. Above the threshold it would be Part 8
+  with A=LA-M.
+- S7b: shelters are section 38 traffic calming measures, so the works decision
+  is the council's executive function; A=LA-CE, C=AGS and TP.
+- S7c: where EIA or AA is required the council applies to An Coimisiún Pleanála;
+  A=ACP.
+- Counts: 581 assessed, 32 open, 628 lines.
 
 ## Update 2026-11-29 (0.9.0, sibling lines)
 
