@@ -63,8 +63,8 @@ guidance or observed practice)".
 ## Coverage
 
 - 613 activity × stage rows.
-- 575 rows assessed; 38 not assessed.
-- 622 assessed lines.
+- 581 rows assessed; 32 not assessed.
+- 628 assessed lines.
 - 5 roles awaiting review.
 - 41 roles with evidence of their own.
 

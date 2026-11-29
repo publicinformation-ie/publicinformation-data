@@ -1,6 +1,6 @@
 # Coverage open items: UNVERIFIED and ERROR rows
 
-Updated 2026-11-29 after the port rulings, the funder rulings, the freight and interchange rulings, the compulsory purchase research, the school cycle parking research, the demand-management and air/noise research, the local-plan research, and the sibling-line research. Generated from
+Updated 2026-11-29 after the port rulings, the funder rulings, the freight and interchange rulings, the compulsory purchase research, the school cycle parking research, the demand-management and air/noise research, the local-plan research, the sibling-line research, and the bus stop furniture research. Generated from
 `coverage_resolutions.csv` against the original gap list (`public/latest/transport-raci/rows.csv`
 at commit 89a45a94). Nothing here is applied by this file; it is a prioritisation list for Dave.
 
@@ -8,17 +8,17 @@ at commit 89a45a94). Nothing here is applied by this file; it is a prioritisatio
 
 - All 429 original `not assessed` rows have a row-level (or variant-level) outcome in
   `coverage_resolutions.csv`. Activity-level Wave 0 keys were not counted. Missing: 0.
-- Published `rows.csv` coverage equals the master: 575 assessed and 38 not assessed of 613. The
-  38 not-assessed rows are exactly the 38 UNVERIFIED rows below.
+- Published `rows.csv` coverage equals the master: 581 assessed and 32 not assessed of 613. The
+  32 not-assessed rows are exactly the 32 UNVERIFIED rows below.
 - No ERROR outcome exists; every researched row ended ASSIGNED, NO_ROLE or UNVERIFIED.
 
 ## Outcomes over the original 429 rows
 
 | Outcome | Rows |
 |---|---:|
-| ASSIGNED | 275 |
+| ASSIGNED | 281 |
 | NO_ROLE | 116 |
-| UNVERIFIED | 38 |
+| UNVERIFIED | 32 |
 | ERROR | 0 |
 | Total | 429 |
 
@@ -33,6 +33,7 @@ RT-28.S1, S13b and S15 are each ruled through four variant keys and count once.
 | CPO reserved or executive | 5 | Compulsory purchase research, 2026-11-29: s.149(4) Local Government Act 2001 makes every function that is not reserved executive, and Schedule 14 does not list the making of a compulsory purchase order. The council's executive makes the order. Provision W2R-18. |
 | No operative statutory power (air quality, noise, LEZ, congestion) | 14 | Demand-management and air/noise research, 2026-11-29. Low-emission zones and congestion charging give the council no role: the congestion-charging power is the Minister's under S.I. No. 601 of 2024, and a vehicle low-emission zone needs legislation (Moving Together, Recommendation 17). Air and noise monitoring are the council's: the air quality management plan is reserved (Air Pollution Act 1987 s.46(5)), and the council is the action planning authority and noise-mapping body for major roads (S.I. No. 549 of 2018). Provisions FR-11 and FR-12. |
 | Sibling line or route not evidenced | 13 | Sibling-line research, 2026-11-29. TII's greenway programme role (RT-10.S2); the NTA's integrated implementation plan (RT-13.S2, RT-17.S2); the Navan 2030 Part 8 bus gate and the s.38 route (RT-13.S7a, RT-13.S7b); Meath's loading-bay bye-laws and traffic-warden enforcement (RT-21.S13a, RT-21.S14); the local freight planning step (RT-21.S2); the council's speed-limit review and TII's national-managed bye-laws (RT-25.S2); the airport surface-access representative line (AT-02.S2); the EV charging exemption (X-07.S6); and the public lighting budget (X-09.S2). X-07.S8 stays open for the acquisition or wayleave route. Provisions FR-17 to FR-27. |
+| Bus stop shelter design and consent route | 6 | Bus stop research, 2026-11-29: the NTA supplies and maintains shelters through its contractor and accepts the shelter design; the council designs the site works, records the exemption basis and screens the works, and makes the s.38 traffic works determination; a single shelter below the EUR 126,000 Part 8 threshold does not need a members' resolution. `coverage_research_bus_stops.md`. Provision FR-28. |
 | Local plan not cited, reserved/executive status unknown | 11 | Local plan research, 2026-11-29. The county development plan sets local freight, parking, local transport network, road asset and port-access road policy, and the members make it by resolution (PDA 2000 s.12(7)); the Road Safety Plan 2025-2027 is adopted by the plenary; the winter service plan is the executive's, with the SPC briefed. The SEA and AA of a plan are carried out by the council as the authority that prepares the plan, with the members adopting the plan. Provisions FR-13 to FR-16. |
 
 ## Open rows by missing-evidence theme (largest first)
@@ -40,12 +41,12 @@ RT-28.S1, S13b and S15 are each ruled through four variant keys and count once.
 | Theme | Rows |
 |---|---:|
 | Funder unknown | 18 |
-| Accountable body between competing candidates | 14 |
+| Accountable body between competing candidates | 8 |
 | Policy owner unknown | 3 |
 | EV charging land and rights route not evidenced | 1 |
 | Interchange and roadside-information: sibling line only | 1 |
 | Freight facilities: EIA and AA competent authority not evidenced | 1 |
-| Total | 38 |
+| Total | 32 |
 
 ### Funder unknown (18 rows)
 
@@ -113,13 +114,13 @@ Activities: X-07 (1)
 
 Rows: X-07.S8
 
-### Accountable body between competing candidates (14 rows)
+### Accountable body between competing candidates (8 rows)
 
 Evidence that would resolve it: A single provision or published sibling naming which one body (TII or council, NTA or DoT, Gardaí or RSA, NTA or council) is Accountable for the stage.
 
-Activities: RT-01 (1), RT-12 (2), RT-14b (6), RT-28 (2), RT-34 (1), X-15 (2)
+Activities: RT-01 (1), RT-12 (2), RT-28 (2), RT-34 (1), X-15 (2)
 
-Rows: RT-01.S6, RT-12.S5, RT-12.S5G, RT-14b.S5, RT-14b.S5G, RT-14b.S6, RT-14b.S7a, RT-14b.S7b, RT-14b.S7c, RT-28.S13a, RT-28.S14, RT-34.S5, X-15.S13a, X-15.S14
+Rows: RT-01.S6, RT-12.S5, RT-12.S5G, RT-28.S13a, RT-28.S14, RT-34.S5, X-15.S13a, X-15.S14
 
 ### Policy owner unknown (3 rows)
 

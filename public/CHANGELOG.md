@@ -4,6 +4,23 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.10.0] - 2026-11-29
+
+### Added
+- Six rows for bus stop furniture and shelters, on the evidence in `reference/transport-raci/coverage_research_bus_stops.md`.
+  - `RT-14b.S5`: the council designs the stop works to the National Transport Authority's standards and prepares the site; the Authority supplies the shelter. The council is Accountable and the Authority is consulted.
+  - `RT-14b.S5G`: the Authority accepts the stop into the Bus Stop Enhancement Programme and specifies the shelter it supplies through its contractor. The shelters are NTA-managed assets, so the Authority is Accountable for the acceptance.
+  - `RT-14b.S6`: the council records the exemption basis for the shelter and carries out environmental impact assessment and appropriate assessment screening for the traffic works.
+  - `RT-14b.S7a` (`s38-route`): not engaged. Local authority development in its functional area is exempted development, and a bus shelter installation below the EUR 126,000 threshold prescribed for Part 8 (article 80(1)(k) of the 2001 Regulations) is not Part 8 development. The section 38 determination is the consent route; a scheme above the threshold would need a members' resolution.
+  - `RT-14b.S7b`: bus shelters are traffic calming measures under section 38 of the Road Traffic Act 1994, so the council makes the traffic works determination as an executive function, with Garda consultation.
+  - `RT-14b.S7c`: where the works require an environmental impact assessment or an appropriate assessment, the council applies to An Coimisiún Pleanála.
+- One source, W10S-01 (article 80 of the Planning and Development Regulations 2001). No new variant.
+- One provision, FR-28.
+
+### Changed
+- Assessed rows move from 575 to 581 of 613; published lines from 622 to 628; open rows from 38 to 32.
+- Published at `public/v0.10.0/transport-raci/`; the catalogue download links and `owl:versionInfo` move to `0.10.0`. Earlier version folders stay in place unchanged.
+
 ## [transport-raci 0.9.0] - 2026-11-29
 
 ### Added
