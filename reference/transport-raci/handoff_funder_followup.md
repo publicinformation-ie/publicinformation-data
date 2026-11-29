@@ -1,15 +1,15 @@
 # Handoff: transport RACI coverage research
 
 Last updated 2026-11-29. Repo `publicinformation-data`, branch `main`. Published
-release `transport-raci 0.10.0`, built from this working tree (not pushed).
+release `transport-raci 0.11.0`, built from this working tree (not pushed).
 
 ## Start here
 
-- 613 activity x stage rows for Meath County Council: **581 assessed, 32 not
-  assessed**. Published lines: **628**. Over the original 429 gap rows:
-  281 ASSIGNED, 116 NO_ROLE, 32 UNVERIFIED.
-- `coverage_open_items.md` is the open register and is exact: the 32 UNVERIFIED
-  rows in `coverage_resolutions.csv` are the 32 rows it lists.
+- 613 activity x stage rows for Meath County Council: **592 assessed, 21 not
+  assessed**. Published lines: **642**. Over the original 429 gap rows:
+  292 ASSIGNED, 116 NO_ROLE, 21 UNVERIFIED.
+- `coverage_open_items.md` is the open register and is exact: the 21 UNVERIFIED
+  rows in `coverage_resolutions.csv` are the 21 rows it lists.
 - Build and verify:
   ```bash
   uv run python scripts/build_transport_raci.py
@@ -22,21 +22,19 @@ release `transport-raci 0.10.0`, built from this working tree (not pushed).
   `tests/test_transport_raci_master.py`, `test_transport_raci_dataset.py` and
   `test_transport_raci_vocabularies.py`.
 
-## What is left (32 rows)
+## What is left (21 rows)
 
 | Theme | Rows | Rows |
 |---|---:|---|
 | Funder unknown | 18 | RT-03.S5G, RT-17.S3, RT-26.S15, RT-33.S15, RT-34.S15, AT-02.S15, X-03.S15, X-07.S5G, X-07.S15, X-09.S3, X-09.S5G, X-09.S15, X-12.S15, X-13.S3, X-13.S4, X-13.S5G, X-13.S15, X-16.S15 |
-| Accountable body between competing candidates | 8 | RT-01.S6, RT-12.S5, RT-12.S5G, RT-28.S13a, RT-28.S14, RT-34.S5, X-15.S13a, X-15.S14 |
-| Policy owner unknown | 3 | RT-12.S1, AT-02.S1, X-03.S1 |
 | EV charging land and rights route | 1 | X-07.S8 |
 | Interchange and roadside information: sibling line only | 1 | RT-15.S2 |
 | Freight facilities: EIA and AA competent authority | 1 | RT-20.S6 |
 
 Suggested order for the next session:
 
-1. **Remaining competing-accountable rows (8)** and the **3 policy-owner rows**.
-2. **Singles:** X-07.S8 (acquisition or wayleave route), RT-15.S2 and RT-20.S6.
+1. **Singles:** X-07.S8 (acquisition or wayleave route), RT-15.S2 and RT-20.S6.
+2. **Funder rows:** 18 remain, mostly retagging; six are blocked on documents.
 
 Six funder rows are blocked on documents that could not be reached on
 2026-11-29 (Memorandum RW 01/2024 and letter RW 03/2026 on monaghan.ie, which
@@ -61,7 +59,8 @@ March 2026 transition). The rest of the funder theme is retagging, not funding.
 - `public_note` must equal `note` when the note cites no internal reference.
   Never put F-numbers, Decision/Scenario numbers or version markers in a note.
 - The migration test compares only rows the coverage research does not own, and
-  it admits source prefixes W0-, W1S-, W2S-, W3S-, W6S-, W7S-, W8S- and REO-.
+  it admits source prefixes W0-, W1S-, W2S-, W3S-, W6S-, W7S-, W8S-, W9S-,
+  W10S-, W11S- and REO-.
   Adding a variant to its allow-list pulls legacy rows in: only add a variant
   that never existed in legacy data.
 - `docs/handoff-l4-raci/` is gitignored; no test may depend on it.
@@ -84,6 +83,28 @@ March 2026 transition). The rest of the funder theme is retagging, not funding.
 - `coverage_research_wave*.md`, `coverage_research_*.md`: research logs per
   theme; the redrafts are recommendations, not rulings.
 - `scripts/build_transport_raci.py`: single generator for every published file.
+
+## Update 2026-11-29 (0.11.0, competing-accountable and policy rows)
+
+- All 11 remaining competing-accountable and policy-owner rows are ruled.
+  Detail in `coverage_research_competing.md`; new sources W11S-01 to W11S-06 and
+  provisions FR-29 to FR-35. No new variant.
+- RT-01.S6 splits by proposer under Roads Act 1993 s.50(1)(c) and regulation 42
+  of the Habitats Regulations: `tii-works` A=TII, `part-8-route` A=LA-CE.
+- RT-12: the Department owns the policy and accepts the Cycle Design Manual
+  (S1 and S5G, A=DoT); the NTA prepares it (S5, A=NTA). The NTA states it has no
+  statutory power to set standards.
+- RT-34.S5: the council audits the infrastructure it owns; A=LA-CE, C=NTA.
+- RT-28.S13a/S14 split by operator type: passenger rules and prosecutions are
+  the NTA's (PTRA 2009 ss.7, 23, 24); haulage rules are the Minister's (RTTA
+  2006 s.2(6)) and haulage enforcement the RSA's (S.I. 477/2006 art. 4).
+- X-15.S13a: the Minister makes driver and vehicle regulations (RTA 1961 ss.11,
+  42), with the RSA developing the standards. X-15.S14: the RSA enforces them.
+- AT-02.S1: the 2015 National Aviation Policy puts airport surface-access
+  policy with the Department; A=DoT.
+- X-03.S1: the school warden arrangements are a reserved function, so the
+  members set the local policy; A=LA-M, C=AGS.
+- Counts: 592 assessed, 21 open, 642 lines.
 
 ## Update 2026-11-29 (0.10.0, bus stop furniture)
 
