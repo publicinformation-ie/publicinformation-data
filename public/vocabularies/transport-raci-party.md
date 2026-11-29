@@ -1,6 +1,6 @@
 # Transport RACI parties
 
-This vocabulary holds 25 terms. It is generated from the transport RACI master and is not edited by hand.
+This vocabulary holds 27 terms. It is generated from the transport RACI master and is not edited by hand.
 
 - Namespace: `https://data.publicinformation.ie/ns/transport-raci-party#`
 - JSON: [transport-raci-party.json](transport-raci-party.json)
@@ -37,3 +37,5 @@ A term URI has the form `https://data.publicinformation.ie/ns/transport-raci-par
 | `CRR` | Commission for Railway Regulation |
 | `IAA` | Irish Aviation Authority |
 | `DAA` | daa plc |
+| `DPC` | Drogheda Port Company |
+| `MARA` | Maritime Area Regulatory Authority |

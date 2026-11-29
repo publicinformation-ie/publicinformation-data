@@ -153,15 +153,15 @@ def test_check_detects_a_hand_edit(tmp_path: Path, monkeypatch) -> None:
     shutil.copytree(REPO / "public" / "ns", tmp_path / "ns")
     shutil.copytree(REPO / "public" / "latest" / "transport-raci",
                     tmp_path / "latest" / "transport-raci")
-    shutil.copytree(REPO / "public" / "v0.2.0" / "transport-raci",
-                    tmp_path / "v0.2.0" / "transport-raci")
+    shutil.copytree(REPO / "public" / "v0.3.0" / "transport-raci",
+                    tmp_path / "v0.3.0" / "transport-raci")
     shutil.copytree(REPO / "public" / "catalog", tmp_path / "catalog")
     for name, value in {
         "REPO": tmp_path,
         "VOCAB_DIR": tmp_path / "vocabularies",
         "NS_DIR": tmp_path / "ns",
         "LATEST_DIR": tmp_path / "latest" / "transport-raci",
-        "VERSION_DIR": tmp_path / "v0.2.0" / "transport-raci",
+        "VERSION_DIR": tmp_path / "v0.3.0" / "transport-raci",
         "CATALOG": tmp_path / "catalog" / "dataset-transport-raci.ttl",
     }.items():
         monkeypatch.setattr(generator, name, value)
