@@ -13,7 +13,7 @@ One generator writes every published output from the committed master under
     public/vocabularies/transport-raci-party.{json,csv,csv-metadata.json,ttl,md}
     public/vocabularies/raci-evidence-level.{json,csv,csv-metadata.json,ttl,md}
     public/ns/<vocabulary>/index.html
-    public/latest/transport-raci/ and public/v0.7.0/transport-raci/
+    public/latest/transport-raci/ and public/v0.8.0/transport-raci/
     public/catalog/dataset-transport-raci.ttl
 
 Validation is fail closed: the generator validates the master, checks the leak
@@ -48,7 +48,7 @@ from src.lib.transport_raci.model import (  # noqa: E402
     Party,
 )
 
-VERSION = "0.7.0"
+VERSION = "0.8.0"
 BASE = "https://data.publicinformation.ie"
 NS = f"{BASE}/ns"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
@@ -56,7 +56,7 @@ DATASET_ID = f"{BASE}/dataset/transport-raci"
 VOCAB_DIR = REPO / "public" / "vocabularies"
 NS_DIR = REPO / "public" / "ns"
 LATEST_DIR = REPO / "public" / "latest" / "transport-raci"
-VERSION_DIR = REPO / "public" / "v0.7.0" / "transport-raci"
+VERSION_DIR = REPO / "public" / "v0.8.0" / "transport-raci"
 CATALOG = REPO / "public" / "catalog" / "dataset-transport-raci.ttl"
 MASTER = MASTER_DIR
 MEATH_URI = f"{BASE}/body/meath-county-council"
@@ -1056,6 +1056,7 @@ def build_llms(master: Master) -> str:
 - [Wide reading view]({BASE}/latest/transport-raci/raci-wide.csv)
 - [Coverage rows]({BASE}/latest/transport-raci/rows.csv)
 - [Assignments]({BASE}/latest/transport-raci/assignments.csv)
+- [Version 0.8.0]({BASE}/v0.8.0/transport-raci/README.md)
 - [Version 0.7.0]({BASE}/v0.7.0/transport-raci/README.md)
 - [Version 0.6.0]({BASE}/v0.6.0/transport-raci/README.md)
 - [Version 0.5.0]({BASE}/v0.5.0/transport-raci/README.md)

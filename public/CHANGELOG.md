@@ -4,6 +4,21 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.8.0] - 2026-11-29
+
+### Added
+- Eleven rows that depended on a local plan or on the assessment of one.
+  - Six policy rows now cite the county development plan: `RT-21.S1` (freight access and delivery), `RT-22.S1` (parking and kerbside), `RT-32.S1` (Local Transport Plans), `RT-33.S1` (road asset policy), `X-02.S1` (parking control) and `X-13.S1` (port access roads). The plan is made by the elected members by resolution (Planning and Development Act 2000 s.12(7)), so the members are Accountable and the executive prepares and implements it.
+  - `X-12.S1` cites the Meath Road Safety Plan 2025-2027, prepared by the Road Safety Officer with the Road Safety Working Together Group and approved by the full plenary in December 2025.
+  - `RT-39.S1` records the winter service plan as an executive function: no enactment reserves it to the members, who are consulted through the Transportation SPC.
+  - `RT-32.S6`, `X-06.S6` and `X-08.S6` record the strategic environmental assessment and appropriate assessment screening of a local plan. The council is the authority that prepares the plan, so it carries out the assessment; the work is executive and the members adopt the plan. The EPA and the Department are consulted as environmental authorities.
+- Eight sources: the development plan movement strategy, Planning and Development Act 2000 s.12, the Meath Road Safety Plan and its adoption, the winter service plan, S.I. No. 435 of 2004, S.I. No. 436 of 2004, S.I. No. 477 of 2011 reg 42, and the Meath plan-level environmental assessments.
+- Four provisions: FR-13 (development plan policies), FR-14 (road safety plan), FR-15 (winter service plan) and FR-16 (SEA and AA of local plans).
+
+### Changed
+- Assessed rows move from 551 to 562 of 613; published lines from 597 to 608; open rows from 62 to 51.
+- Published at `public/v0.8.0/transport-raci/`; the catalogue download links and `owl:versionInfo` move to `0.8.0`. Earlier version folders stay in place unchanged.
+
 ## [transport-raci 0.7.0] - 2026-11-29
 
 ### Added

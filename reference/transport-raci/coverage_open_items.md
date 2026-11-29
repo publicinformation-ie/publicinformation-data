@@ -1,6 +1,6 @@
 # Coverage open items: UNVERIFIED and ERROR rows
 
-Updated 2026-11-29 after the port rulings, the funder rulings, the freight and interchange rulings, the compulsory purchase research, the school cycle parking research, and the demand-management and air/noise research. Generated from
+Updated 2026-11-29 after the port rulings, the funder rulings, the freight and interchange rulings, the compulsory purchase research, the school cycle parking research, the demand-management and air/noise research, and the local-plan research. Generated from
 `coverage_resolutions.csv` against the original gap list (`public/latest/transport-raci/rows.csv`
 at commit 89a45a94). Nothing here is applied by this file; it is a prioritisation list for Dave.
 
@@ -8,17 +8,17 @@ at commit 89a45a94). Nothing here is applied by this file; it is a prioritisatio
 
 - All 429 original `not assessed` rows have a row-level (or variant-level) outcome in
   `coverage_resolutions.csv`. Activity-level Wave 0 keys were not counted. Missing: 0.
-- Published `rows.csv` coverage equals the master: 551 assessed and 62 not assessed of 613. The
-  62 not-assessed rows are exactly the 62 UNVERIFIED rows below.
+- Published `rows.csv` coverage equals the master: 562 assessed and 51 not assessed of 613. The
+  51 not-assessed rows are exactly the 51 UNVERIFIED rows below.
 - No ERROR outcome exists; every researched row ended ASSIGNED, NO_ROLE or UNVERIFIED.
 
 ## Outcomes over the original 429 rows
 
 | Outcome | Rows |
 |---|---:|
-| ASSIGNED | 251 |
+| ASSIGNED | 262 |
 | NO_ROLE | 116 |
-| UNVERIFIED | 62 |
+| UNVERIFIED | 51 |
 | ERROR | 0 |
 | Total | 429 |
 
@@ -32,6 +32,7 @@ RT-28.S1, S13b and S15 are each ruled through four variant keys and count once.
 | Category party cannot be Accountable (B14) | 10 | Safe Routes to School research, 2026-11-29: school cycle parking is delivered by Green-Schools, funded by the Department of Transport with the NTA and the local authorities as partners. The school is the site owner, and the third party delivering the works is Accountable under B14. Provision FR-10. |
 | CPO reserved or executive | 5 | Compulsory purchase research, 2026-11-29: s.149(4) Local Government Act 2001 makes every function that is not reserved executive, and Schedule 14 does not list the making of a compulsory purchase order. The council's executive makes the order. Provision W2R-18. |
 | No operative statutory power (air quality, noise, LEZ, congestion) | 14 | Demand-management and air/noise research, 2026-11-29. Low-emission zones and congestion charging give the council no role: the congestion-charging power is the Minister's under S.I. No. 601 of 2024, and a vehicle low-emission zone needs legislation (Moving Together, Recommendation 17). Air and noise monitoring are the council's: the air quality management plan is reserved (Air Pollution Act 1987 s.46(5)), and the council is the action planning authority and noise-mapping body for major roads (S.I. No. 549 of 2018). Provisions FR-11 and FR-12. |
+| Local plan not cited, reserved/executive status unknown | 11 | Local plan research, 2026-11-29. The county development plan sets local freight, parking, local transport network, road asset and port-access road policy, and the members make it by resolution (PDA 2000 s.12(7)); the Road Safety Plan 2025-2027 is adopted by the plenary; the winter service plan is the executive's, with the SPC briefed. The SEA and AA of a plan are carried out by the council as the authority that prepares the plan, with the members adopting the plan. Provisions FR-13 to FR-16. |
 
 ## Open rows by missing-evidence theme (largest first)
 
@@ -42,9 +43,8 @@ RT-28.S1, S13b and S15 are each ruled through four variant keys and count once.
 | Freight facilities: EIA and AA competent authority not evidenced | 1 |
 | Sibling line or route not evidenced | 14 |
 | Accountable body between competing candidates | 14 |
-| Local plan not cited, reserved/executive status unknown | 11 |
 | Policy owner unknown | 3 |
-| Total | 62 |
+| Total | 51 |
 
 ### Funder unknown (18 rows)
 
@@ -117,14 +117,6 @@ Evidence that would resolve it: A single provision or published sibling naming w
 Activities: RT-01 (1), RT-12 (2), RT-14b (6), RT-28 (2), RT-34 (1), X-15 (2)
 
 Rows: RT-01.S6, RT-12.S5, RT-12.S5G, RT-14b.S5, RT-14b.S5G, RT-14b.S6, RT-14b.S7a, RT-14b.S7b, RT-14b.S7c, RT-28.S13a, RT-28.S14, RT-34.S5, X-15.S13a, X-15.S14
-
-### Local plan not cited, reserved/executive status unknown (11 rows)
-
-Evidence that would resolve it: The cited Meath plan or policy (e.g. Road Safety Plan, Local Transport Plan, Development Plan chapter) and a ruling on whether its adoption is a reserved (members) or executive function.
-
-Activities: RT-21 (1), RT-22 (1), RT-32 (2), RT-33 (1), RT-39 (1), X-02 (1), X-06 (1), X-08 (1), X-12 (1), X-13 (1)
-
-Rows: RT-21.S1, RT-22.S1, RT-32.S1, RT-32.S6, RT-33.S1, RT-39.S1, X-02.S1, X-06.S6, X-08.S6, X-12.S1, X-13.S1
 
 ### Policy owner unknown (3 rows)
 
