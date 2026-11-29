@@ -15,7 +15,7 @@
     dct:publisher <https://www.publicinformation.ie/> ;
     dct:creator <https://www.publicinformation.ie/> ;
     dct:issued "2026-11-28"^^xsd:date ;
-    dct:modified "2026-11-28"^^xsd:date ;
+    dct:modified "2026-11-29"^^xsd:date ;
     owl:versionInfo "0.1.0" ;
     dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -245,6 +245,19 @@
     prov:wasDerivedFrom <https://www.irishstatutebook.ie/eli/2024/act/34/section/479/enacted/en/html> ;
     prov:wasDerivedFrom <https://www.irishstatutebook.ie/eli/2026/si/468/made/en/print> ;
     prov:wasDerivedFrom <https://www.irishstatutebook.ie/eli/2026/si/466/made/en/print> ;
+    prov:wasDerivedFrom <https://irishstatutebook.ie/eli/2013/act/37/section/25/enacted/en/html> ;
+    prov:wasDerivedFrom <https://www.irishstatutebook.ie/eli/2013/act/37/enacted/en/html> ;
+    prov:wasDerivedFrom <https://revisedacts.lawreform.ie/eli/1961/act/24/section/96/revised/en/html> ;
+    prov:wasDerivedFrom <https://www.crr.ie/about/legislation1/> ;
+    prov:wasDerivedFrom <https://www.iaa.ie/about-us/about-the-irish-aviation-authority> ;
+    prov:wasDerivedFrom <https://revisedacts.lawreform.ie/eli/2001/act/55/section/11/revised/en/html> ;
+    prov:wasDerivedFrom <https://revisedacts.lawreform.ie/eli/2008/act/15/revised/en/html> ;
+    prov:wasDerivedFrom <https://irishstatutebook.ie/eli/1946/act/9/schedule/1/enacted/en/html> ;
+    prov:wasDerivedFrom <https://revisedacts.lawreform.ie/eli/2015/act/46/section/14B/revised/en/html> ;
+    prov:wasDerivedFrom <https://irishstatutebook.ie/eli/2006/si/477/made/en/print> ;
+    prov:wasDerivedFrom <https://assets.gov.ie/static/documents/9687eb59/Moving_Together_Accessible_Version.docx> ;
+    prov:wasDerivedFrom <https://www.irishstatutebook.ie/eli/2006/act/28/section/2/enacted/en/html> ;
+    prov:wasDerivedFrom <https://irishstatutebook.ie/eli/2015/act/14/enacted/en/print> ;
     dcat:distribution [
         a dcat:Distribution ;
         dct:title "assignments.csv"@en ;
