@@ -285,6 +285,7 @@
     prov:wasDerivedFrom <https://www.irishstatutebook.ie/eli/2026/si/466/made/en/html> ;
     prov:wasDerivedFrom <https://assets.gov.ie/static/documents/cd80a7a6/PDA_2024_Commencement_Circular_No_2026_02_Event_Licensing.pdf> ;
     prov:wasDerivedFrom <https://www.nationaltransport.ie/wp-content/uploads/2026/07/Capital-Investment-Programme-2025_27.07.26_AA_WEB.pdf> ;
+    prov:wasDerivedFrom <https://revisedacts.lawreform.ie/eli/2008/act/15/section/12/revised/en/html> ;
     dcat:distribution [
         a dcat:Distribution ;
         dct:title "assignments.csv"@en ;

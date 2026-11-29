@@ -32,7 +32,7 @@
 
 ## 6. Integration review
 
-- [ ] 6.1 Verify all 429 original gap rows have a recorded outcome and that published coverage equals the master count, then list every `ERROR` and `UNVERIFIED` row for human review.
+- [x] 6.1 Verify all 429 original gap rows have a recorded outcome and that published coverage equals the master count, then list every `ERROR` and `UNVERIFIED` row for human review.
 - [ ] 6.2 Review the regenerated `public/` diff and error counts and verify no generated file was edited by hand.
 
 ## Workflow follow-up
