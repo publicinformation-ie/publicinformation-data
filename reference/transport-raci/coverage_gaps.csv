@@ -145,9 +145,7 @@ RL-01.S10,RL-01,"Plan, construct and maintain heavy railway infrastructure",S10,
 RL-01.S11,RL-01,"Plan, construct and maintain heavy railway infrastructure",S11,Operation and service management,not assessed,0,15,true
 RL-01.S12,RL-01,"Plan, construct and maintain heavy railway infrastructure",S12,Maintenance and renewal,not assessed,0,15,true
 RL-01.S15,RL-01,"Plan, construct and maintain heavy railway infrastructure",S15,"Monitoring, close-out and reporting",not assessed,0,15,true
-RL-02.S1,RL-02,"Plan, construct and maintain urban rapid transit infrastructure",S1,Policy and strategy,not assessed,0,3,false
-RL-02.S7a,RL-02,"Plan, construct and maintain urban rapid transit infrastructure",S7a,Statutory consent: LA development,not assessed,0,3,false
-RL-02.S15,RL-02,"Plan, construct and maintain urban rapid transit infrastructure",S15,"Monitoring, close-out and reporting",not assessed,0,3,false
+RL-02.S7a,RL-02,"Plan, construct and maintain urban rapid transit infrastructure",S7a,Statutory consent: LA development,not assessed,0,1,false
 RL-03.S1,RL-03,Plan and provide railway passenger and freight services,S1,Policy and strategy,not assessed,0,6,true
 RL-03.S2,RL-03,Plan and provide railway passenger and freight services,S2,Network and investment planning,not assessed,0,6,true
 RL-03.S3,RL-03,Plan and provide railway passenger and freight services,S3,Allocation to project,not assessed,0,6,true
@@ -218,11 +216,10 @@ X-05.S10,X-05,Monitor and mitigate transport-related air pollution and noise,S10
 X-05.S11,X-05,Monitor and mitigate transport-related air pollution and noise,S11,Operation and service management,not assessed,0,5,true
 X-05.S15,X-05,Monitor and mitigate transport-related air pollution and noise,S15,"Monitoring, close-out and reporting",not assessed,0,5,true
 X-06.S6,X-06,Set and monitor transport-related climate objectives,S6,"Environmental assessment, screening and exemption check",not assessed,0,1,false
-X-07.S1,X-07,Plan and provide public EV charging infrastructure,S1,Policy and strategy,not assessed,0,5,false
-X-07.S5G,X-07,Plan and provide public EV charging infrastructure,S5G,Gateway and acceptance decision,not assessed,0,5,false
-X-07.S6,X-07,Plan and provide public EV charging infrastructure,S6,"Environmental assessment, screening and exemption check",not assessed,0,5,false
-X-07.S8,X-07,Plan and provide public EV charging infrastructure,S8,Land and rights acquisition,not assessed,0,5,false
-X-07.S15,X-07,Plan and provide public EV charging infrastructure,S15,"Monitoring, close-out and reporting",not assessed,0,5,false
+X-07.S5G,X-07,Plan and provide public EV charging infrastructure,S5G,Gateway and acceptance decision,not assessed,0,4,false
+X-07.S6,X-07,Plan and provide public EV charging infrastructure,S6,"Environmental assessment, screening and exemption check",not assessed,0,4,false
+X-07.S8,X-07,Plan and provide public EV charging infrastructure,S8,Land and rights acquisition,not assessed,0,4,false
+X-07.S15,X-07,Plan and provide public EV charging infrastructure,S15,"Monitoring, close-out and reporting",not assessed,0,4,false
 X-08.S6,X-08,Integrate transport and land-use planning,S6,"Environmental assessment, screening and exemption check",not assessed,0,1,false
 X-09.S2,X-09,Provide and maintain street lighting,S2,Network and investment planning,not assessed,0,2,false
 X-09.S5G,X-09,Provide and maintain street lighting,S5G,Gateway and acceptance decision,not assessed,0,2,false
