@@ -4,6 +4,17 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.3.0] - 2026-11-29
+
+### Added
+- Two parties from the published public-bodies dataset, each linked by `skos:exactMatch`: `DPC` (Drogheda Port Company) and `MARA` (Maritime Area Regulatory Authority). The party vocabulary grows from 25 to 27 terms.
+- 35 rows now assessed, closing the whole "council as harbour authority or pier owner" theme. `WT-02` (own, operate and maintain local authority piers and harbours) and `WT-03` (provide and maintain local water transport facilities) are recorded as no-role findings naming Drogheda Port Company, because the statutory harbour limits under the Harbours Act 1996 run to the southern limit of Bettystown and the Mornington high water mark. `WT-05` (administer local harbour and marine asset arrangements) now names the council: the elected members make the Foreshore Bye-Laws and the executive enforces them. `WT-04.S3` is assigned to Waterways Ireland, matching its sibling rows. Assessed rows rise from 451 to 486 of 613; published lines from 494 to 529.
+- Seven sources for the port research, including S.I. No. 424/2017, the substituted Drogheda harbour limits, the Meath Foreshore Bye-Laws and MARA application MUL240011.
+
+### Changed
+- The commercial-port rows (`WT-01`) are re-lined. They previously named the Department of Transport as a representative Accountable body and said "Meath has no commercial port and no port company". Drogheda Port Company is now Accountable for planning, design, construction, operation, maintenance and monitoring; its registered office and its statutory harbour limits are in County Meath, and the proposed Bremore port is in the county. The Department of Transport keeps the policy stage.
+- Published at `public/v0.3.0/transport-raci/`; the catalogue download links and `owl:versionInfo` move to `0.3.0`. `v0.2.0/` and `v0.1.0/` stay in place unchanged.
+
 ## [transport-raci 0.2.0] - 2026-11-29
 
 ### Added
