@@ -1,6 +1,6 @@
 # Transport RACI parties
 
-This vocabulary holds 27 terms. It is generated from the transport RACI master and is not edited by hand.
+This vocabulary holds 28 terms. It is generated from the transport RACI master and is not edited by hand.
 
 - Namespace: `https://data.publicinformation.ie/ns/transport-raci-party#`
 - JSON: [transport-raci-party.json](transport-raci-party.json)
@@ -39,3 +39,4 @@ A term URI has the form `https://data.publicinformation.ie/ns/transport-raci-par
 | `DAA` | daa plc |
 | `DPC` | Drogheda Port Company |
 | `MARA` | Maritime Area Regulatory Authority |
+| `FOP` | Freight and logistics operators |

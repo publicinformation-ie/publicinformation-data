@@ -14,6 +14,12 @@ Date: 2026-11-29. Repo: `publicinformation-data`, branch `main`. Release `transp
 - `reference/transport-raci/coverage_research_funder.md`: original draft. Its tiering is superseded.
 - `reports/Transport raci funder research.md` and `research_notes/Transport raci funder research/`: the deep-research report and notes (untracked). The report overstates ("largely resolved") and miscounts (says twelve activities and twelve S15 rows; real: 17 activities, 13 S15 rows).
 
+## Update 2026-11-29 (0.6.0, interchange and roadside information)
+RT-15 and RT-16 ruled by Dave: 16 rows assessed, 1 left open (RT-15.S2). Interchanges: NTA funds and approves, council delivers under Part 8 (P8/17004 Navan town centre). Passenger information: NTA allocates BSEP and sets standards, council approves stop locations (s.16 RTA 2002) and builds under s.38 RTA 1994. RT-16.S7a recorded as not engaged in the `s38-route` variant (bus poles exempt under Class 30A, shelters are s.38 works). RSA consultation on RT-20 S11 and S15 was considered and rejected: no evidence, enforcement sits in RT-28.
+
+## Update 2026-11-29 (0.6.0, freight)
+RT-20 ruled by Dave: 14 of 15 rows assessed (S1 and S2 with `national-freight-policy` and `development-plan` variants, S5G discharge of conditions, S7c, ten NO_ROLE rows). New category party `FOP` (Responsible or Consulted only; Accountable is TP under B14, as the validator forbids other category parties being A). RT-20.S6 stays open. Released as 0.6.0: 506 assessed, 107 open, 552 lines. Enfield M4 service area is in Kildare per motorwayservices.ie (the Applegreen listing says Meath): not treated as a Meath TII facility.
+
 ## Update 2026-11-29 (0.5.0)
 Dave ruled decisions 1-4 below: done and released as 0.5.0 (492 assessed, 121 open, 536 lines). Added sources W8S-04, W8S-05 and variant `tii-works` (allow-listed in the migration test). RT-02.S3 own-resources was not changed because the migration test ties its roles to the handoff tokens. Decision 5 treated as agreed. Remaining: sources to obtain by hand, below.
 

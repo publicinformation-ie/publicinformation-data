@@ -8,8 +8,8 @@ at commit 89a45a94). Nothing here is applied by this file; it is a prioritisatio
 
 - All 429 original `not assessed` rows have a row-level (or variant-level) outcome in
   `coverage_resolutions.csv`. Activity-level Wave 0 keys were not counted. Missing: 0.
-- Published `rows.csv` coverage equals the master: 491 assessed and 122 not assessed of 613. The
-  122 not-assessed rows are exactly the 122 UNVERIFIED rows below.
+- Published `rows.csv` coverage equals the master: 522 assessed and 91 not assessed of 613. The
+  91 not-assessed rows are exactly the 91 UNVERIFIED rows below.
 - No ERROR outcome exists; every researched row ended ASSIGNED, NO_ROLE or UNVERIFIED.
 
 ## Outcomes over the original 429 rows
@@ -18,7 +18,7 @@ at commit 89a45a94). Nothing here is applied by this file; it is a prioritisatio
 |---|---:|
 | ASSIGNED | 197 |
 | NO_ROLE | 110 |
-| UNVERIFIED | 122 |
+| UNVERIFIED | 91 |
 | ERROR | 0 |
 | Total | 429 |
 
@@ -35,8 +35,8 @@ RT-28.S1, S13b and S15 are each ruled through four variant keys and count once.
 | Theme | Rows |
 |---|---:|
 | Funder unknown | 17 |
-| Interchange and roadside-information delivery body unsettled | 16 |
-| Freight facilities have no assigned body | 15 |
+| Interchange and roadside-information: sibling line only | 1 |
+| Freight facilities: EIA and AA competent authority not evidenced | 1 |
 | Sibling line or route not evidenced | 15 |
 | No operative statutory power (air quality, noise, LEZ, congestion) | 14 |
 | Accountable body between competing candidates | 14 |
@@ -45,7 +45,7 @@ RT-28.S1, S13b and S15 are each ruled through four variant keys and count once.
 | CPO reserved or executive | 5 |
 | Policy owner unknown | 3 |
 | STAGE NOT ENGAGED | 2 |
-| Total | 122 |
+| Total | 91 |
 
 ### Funder unknown (17 rows)
 
@@ -83,21 +83,25 @@ Rulings still to take (see `reference/transport-raci/handoff_funder_followup.md`
 - Correct the W2-27 rationale text, which says no DoT gate was evidenced although S72 was registered.
 - RT-25.S15 national managed roads variant and RT-39.S15 own-resource and national-road winter work are not assessed.
 
-### Interchange and roadside-information delivery body unsettled (16 rows)
+### Interchange and roadside-information: sibling line only (1 row)
 
-Evidence that would resolve it: A source naming who delivers interchange facilities in Meath (NTA under DTA Act 2008 s.44 or the council as road authority) and separating roadside-information assets (council, Roads Act 1993 s.13(8)(e)(ii)) from public-transport information (NTA).
+Ruled 2026-11-29 (release 0.6.0): 15 of the 16 rows, on the evidence that the NTA funds and approves and the council delivers under Part 8 (interchanges) or s.38 (bus stop works). RT-15.S2 stays open.
 
-Activities: RT-15 (8), RT-16 (8)
+Evidence that would resolve it: a published network and investment planning line for interchanges, or a source showing how the Navan interchange entered the NTA's programme.
 
-Rows: RT-15.S3, RT-15.S4, RT-15.S5, RT-15.S5G, RT-15.S6, RT-15.S7a, RT-15.S7c, RT-15.S8, RT-16.S3, RT-16.S4, RT-16.S5, RT-16.S5G, RT-16.S6, RT-16.S7a, RT-16.S7b, RT-16.S7c
+Activities: RT-15 (1)
 
-### Freight facilities have no assigned body (15 rows)
+Rows: RT-15.S2
 
-Evidence that would resolve it: A provision or policy document assigning road freight and logistics facilities to the council or to a named vocabulary body.
+### Freight facilities: EIA and AA competent authority not evidenced (1 row)
 
-Activities: RT-20 (15)
+Ruled 2026-11-29 (release 0.6.0): 14 of the 15 RT-20 rows, on the finding that freight facilities are privately provided. RT-20.S6 stays open.
 
-Rows: RT-20.S1, RT-20.S2, RT-20.S3, RT-20.S4, RT-20.S5, RT-20.S5G, RT-20.S6, RT-20.S7a, RT-20.S7c, RT-20.S8, RT-20.S9, RT-20.S10, RT-20.S11, RT-20.S12, RT-20.S15
+Evidence that would resolve it: the provision naming the competent authority for EIA and AA screening of a private freight application. Planning and Development Act 2024 provisions apply from 26 Nov 2026 and were not checked.
+
+Activities: RT-20 (1)
+
+Rows: RT-20.S6
 
 ### Sibling line or route not evidenced (15 rows)
 
