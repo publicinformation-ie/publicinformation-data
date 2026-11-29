@@ -1,15 +1,15 @@
 # Handoff: transport RACI coverage research
 
 Last updated 2026-11-29. Repo `publicinformation-data`, branch `main`. Published
-release `transport-raci 0.8.0`, committed as `3d6aa381` (not pushed).
+release `transport-raci 0.9.0`, built from this working tree (not pushed).
 
 ## Start here
 
-- 613 activity x stage rows for Meath County Council: **562 assessed, 51 not
-  assessed**. Published lines: **608**. Over the original 429 gap rows:
-  262 ASSIGNED, 116 NO_ROLE, 51 UNVERIFIED.
-- `coverage_open_items.md` is the open register and is exact: the 51 UNVERIFIED
-  rows in `coverage_resolutions.csv` are the 51 rows it lists.
+- 613 activity x stage rows for Meath County Council: **575 assessed, 38 not
+  assessed**. Published lines: **622**. Over the original 429 gap rows:
+  275 ASSIGNED, 116 NO_ROLE, 38 UNVERIFIED.
+- `coverage_open_items.md` is the open register and is exact: the 38 UNVERIFIED
+  rows in `coverage_resolutions.csv` are the 38 rows it lists.
 - Build and verify:
   ```bash
   uv run python scripts/build_transport_raci.py
@@ -22,28 +22,23 @@ release `transport-raci 0.8.0`, committed as `3d6aa381` (not pushed).
   `tests/test_transport_raci_master.py`, `test_transport_raci_dataset.py` and
   `test_transport_raci_vocabularies.py`.
 
-## What is left (51 rows)
+## What is left (38 rows)
 
 | Theme | Rows | Rows |
 |---|---:|---|
 | Funder unknown | 18 | RT-03.S5G, RT-17.S3, RT-26.S15, RT-33.S15, RT-34.S15, AT-02.S15, X-03.S15, X-07.S5G, X-07.S15, X-09.S3, X-09.S5G, X-09.S15, X-12.S15, X-13.S3, X-13.S4, X-13.S5G, X-13.S15, X-16.S15 |
-| Sibling line or route not evidenced | 14 | RT-10.S2, RT-11.S2, RT-13.S2, RT-13.S7a, RT-13.S7b, RT-17.S2, RT-21.S2, RT-21.S13a, RT-21.S14, RT-25.S2, AT-02.S2, X-07.S6, X-07.S8, X-09.S2 |
 | Accountable body between competing candidates | 14 | RT-01.S6, RT-12.S5, RT-12.S5G, RT-14b.S5, RT-14b.S5G, RT-14b.S6, RT-14b.S7a, RT-14b.S7b, RT-14b.S7c, RT-28.S13a, RT-28.S14, RT-34.S5, X-15.S13a, X-15.S14 |
 | Policy owner unknown | 3 | RT-12.S1, AT-02.S1, X-03.S1 |
+| EV charging land and rights route | 1 | X-07.S8 |
 | Interchange and roadside information: sibling line only | 1 | RT-15.S2 |
 | Freight facilities: EIA and AA competent authority | 1 | RT-20.S6 |
 
 Suggested order for the next session:
 
-1. **Sibling line or route (14).** Settle from documents already reachable where
-   possible: RT-21.S13a/S14 (loading and kerbside instruments), RT-13.S7a/S7b
-   (bus-route consents), RT-10/11/17/25 `.S2` network-planning siblings, X-07.S6/S8
-   and X-09.S2. Leave a row open rather than infer a sibling from a neighbouring
-   activity.
-2. **RT-14b (6 of the competing-accountable rows).** One block: the NTA shelter
+1. **RT-14b (6 of the competing-accountable rows).** One block: the NTA shelter
    contract decides S5 to S7c together.
-3. **Remaining competing-accountable rows (8)** and the **3 policy-owner rows**.
-4. **Singles:** RT-15.S2 and RT-20.S6.
+2. **Remaining competing-accountable rows (8)** and the **3 policy-owner rows**.
+3. **Singles:** X-07.S8 (acquisition or wayleave route), RT-15.S2 and RT-20.S6.
 
 Six funder rows are blocked on documents that could not be reached on
 2026-11-29 (Memorandum RW 01/2024 and letter RW 03/2026 on monaghan.ie, which
@@ -56,7 +51,8 @@ March 2026 transition). The rest of the funder theme is retagging, not funding.
   A line comes from the handoff, so the migration test ties it to the handoff
   tokens. Fix both together or not at all.
 - The W2-27 rationale says no DoT gate was evidenced although S72 is registered.
-- `public/v0.4.0` to `public/v0.7.0` are published snapshots: never edit them.
+- Every `public/v0.x.0` folder is a published snapshot: never edit one. The
+  build writes `public/latest/` and the current `VERSION_DIR` only.
 
 ## Working rules that bite
 
@@ -90,6 +86,38 @@ March 2026 transition). The rest of the funder theme is retagging, not funding.
 - `coverage_research_wave*.md`, `coverage_research_*.md`: research logs per
   theme; the redrafts are recommendations, not rulings.
 - `scripts/build_transport_raci.py`: single generator for every published file.
+
+## Update 2026-11-29 (0.9.0, sibling lines)
+
+- The 14 sibling-line rows are ruled except X-07.S8. Detail in
+  `coverage_research_siblings.md`; new sources W9S-01 to W9S-05 and variant
+  `la-delivered-bus-priority`.
+- RT-10.S2: TII manages the greenway programme as Approving Authority and
+  allocates funding; councils propose, design and deliver as Sponsoring
+  Agencies. A=TII.
+- RT-11.S2: the council's Active Travel Office plans cycle parking under the
+  NTA's 2026 active travel allocation. A=LA-CE, I=NTA.
+- RT-13.S2, RT-17.S2: the NTA's integrated implementation plan (DTA Act 2008
+  s.13) is the S2 line; A=NTA, C=LA-CE and DoT.
+- RT-13.S7a/S7b: the Navan 2030 Part 8 application (P817004) included a bus
+  gate, giving the LA-delivered variant. S7a A=LA-M; S7b A=LA-CE on the s.38
+  traffic works route.
+- RT-21.S2/S13a/S14: the council plans local freight access (executive); loading
+  bays are parking bye-laws, reserved under RTA 1994 s.36(5); traffic wardens
+  enforce them under the 1975 Act. HGV weight restrictions under S.I. 182/1997
+  art. 17 are a separate executive instrument and are not this line.
+- RT-25.S2: two variants. National managed roads: TII bye-laws under s.9A RTA
+  2004. Other national roads: the council reviews and makes bye-laws with TII
+  consent.
+- AT-02.S2: representative-body line copying AT-01.S2 (daa plans surface access;
+  no airport in Meath).
+- X-07.S6: EV charging points and small hubs are exempted development under
+  Classes 29A/29B (S.I. 115/2021); the planning authority screens the exemption.
+- X-09.S2: public lighting is own-resource revenue; the annual budget is adopted
+  by resolution, so A=LA-M (same shape as X-03.S3).
+- X-07.S8 stays open: no instrument says whether the council or the charge point
+  operator acquires the land or rights.
+- Counts: 575 assessed, 38 open, 622 lines. Provisions FR-17 to FR-27.
 
 ## Update 2026-11-29 (0.8.0, local plans and plan-level assessment)
 - Six policy rows were anchored in the county development plan and are reserved to the members (PDA 2000 s.12(7)): RT-21.S1 (MOV POL 35-36, MOV OBJ 65-66), RT-22.S1 (MOV OBJ 43, 46), RT-32.S1 (MOV OBJ 1, Local Transport Plans), RT-33.S1 (MOV OBJ 42, 48), X-02.S1 (MOV OBJ 43, 46; parking bye-laws reserved under RTA 1994 s.36(5)) and X-13.S1 (MOV OBJ 42, 48).
@@ -125,7 +153,7 @@ Dave ruled decisions 1-4 below: done and released as 0.5.0 (492 assessed, 121 op
 - Memorandum on Grants for Regional and Local Roads (RW01/2024) and the RW 03/2026 allocation letter. The monaghan.ie host returns 403. Try other council hosts, gov.ie, lasntg.ie, roadguidelines.ie, rmo.ie. Moves RT-33.S15, X-12.S15, X-09.S5G.
 - Circular RW 10/2021 (technical approval of structures). Moves RT-03.S5G.
 - ZEVI Local Authority EV Charging Pilot funding terms, and the TII notice of the March 2026 ZEVI transition. Moves X-07.S5G, X-07.S15 and a dated note on X-07.S3 and S4.
-- Meath budget lines for school wardens (B0801, EUR 224,326) and public lighting are in the Meath County Council Annual Budget 2026 (not yet registered as sources).
+- The Meath Annual Budget 2026 lines for school wardens (B0801) and public lighting (B05) are now W8S-04.
 
 ## Mechanics learned (how to apply a ruling)
 - No script applies rulings. Edit by hand: `assignments.csv`, `assignment_roles.csv`, `assignment_sources.csv`, replace the UNVERIFIED row in `coverage_resolutions.csv` (key is the row id; keep the old rationale after "| Previously UNVERIFIED:"), add `provision_index.csv` rows, register sources in `reference/transport-raci/sources.csv` (not `added_sources.csv`).

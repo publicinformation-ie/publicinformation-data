@@ -1,6 +1,6 @@
 # Coverage open items: UNVERIFIED and ERROR rows
 
-Updated 2026-11-29 after the port rulings, the funder rulings, the freight and interchange rulings, the compulsory purchase research, the school cycle parking research, the demand-management and air/noise research, and the local-plan research. Generated from
+Updated 2026-11-29 after the port rulings, the funder rulings, the freight and interchange rulings, the compulsory purchase research, the school cycle parking research, the demand-management and air/noise research, the local-plan research, and the sibling-line research. Generated from
 `coverage_resolutions.csv` against the original gap list (`public/latest/transport-raci/rows.csv`
 at commit 89a45a94). Nothing here is applied by this file; it is a prioritisation list for Dave.
 
@@ -8,17 +8,17 @@ at commit 89a45a94). Nothing here is applied by this file; it is a prioritisatio
 
 - All 429 original `not assessed` rows have a row-level (or variant-level) outcome in
   `coverage_resolutions.csv`. Activity-level Wave 0 keys were not counted. Missing: 0.
-- Published `rows.csv` coverage equals the master: 562 assessed and 51 not assessed of 613. The
-  51 not-assessed rows are exactly the 51 UNVERIFIED rows below.
+- Published `rows.csv` coverage equals the master: 575 assessed and 38 not assessed of 613. The
+  38 not-assessed rows are exactly the 38 UNVERIFIED rows below.
 - No ERROR outcome exists; every researched row ended ASSIGNED, NO_ROLE or UNVERIFIED.
 
 ## Outcomes over the original 429 rows
 
 | Outcome | Rows |
 |---|---:|
-| ASSIGNED | 262 |
+| ASSIGNED | 275 |
 | NO_ROLE | 116 |
-| UNVERIFIED | 51 |
+| UNVERIFIED | 38 |
 | ERROR | 0 |
 | Total | 429 |
 
@@ -32,6 +32,7 @@ RT-28.S1, S13b and S15 are each ruled through four variant keys and count once.
 | Category party cannot be Accountable (B14) | 10 | Safe Routes to School research, 2026-11-29: school cycle parking is delivered by Green-Schools, funded by the Department of Transport with the NTA and the local authorities as partners. The school is the site owner, and the third party delivering the works is Accountable under B14. Provision FR-10. |
 | CPO reserved or executive | 5 | Compulsory purchase research, 2026-11-29: s.149(4) Local Government Act 2001 makes every function that is not reserved executive, and Schedule 14 does not list the making of a compulsory purchase order. The council's executive makes the order. Provision W2R-18. |
 | No operative statutory power (air quality, noise, LEZ, congestion) | 14 | Demand-management and air/noise research, 2026-11-29. Low-emission zones and congestion charging give the council no role: the congestion-charging power is the Minister's under S.I. No. 601 of 2024, and a vehicle low-emission zone needs legislation (Moving Together, Recommendation 17). Air and noise monitoring are the council's: the air quality management plan is reserved (Air Pollution Act 1987 s.46(5)), and the council is the action planning authority and noise-mapping body for major roads (S.I. No. 549 of 2018). Provisions FR-11 and FR-12. |
+| Sibling line or route not evidenced | 13 | Sibling-line research, 2026-11-29. TII's greenway programme role (RT-10.S2); the NTA's integrated implementation plan (RT-13.S2, RT-17.S2); the Navan 2030 Part 8 bus gate and the s.38 route (RT-13.S7a, RT-13.S7b); Meath's loading-bay bye-laws and traffic-warden enforcement (RT-21.S13a, RT-21.S14); the local freight planning step (RT-21.S2); the council's speed-limit review and TII's national-managed bye-laws (RT-25.S2); the airport surface-access representative line (AT-02.S2); the EV charging exemption (X-07.S6); and the public lighting budget (X-09.S2). X-07.S8 stays open for the acquisition or wayleave route. Provisions FR-17 to FR-27. |
 | Local plan not cited, reserved/executive status unknown | 11 | Local plan research, 2026-11-29. The county development plan sets local freight, parking, local transport network, road asset and port-access road policy, and the members make it by resolution (PDA 2000 s.12(7)); the Road Safety Plan 2025-2027 is adopted by the plenary; the winter service plan is the executive's, with the SPC briefed. The SEA and AA of a plan are carried out by the council as the authority that prepares the plan, with the members adopting the plan. Provisions FR-13 to FR-16. |
 
 ## Open rows by missing-evidence theme (largest first)
@@ -39,12 +40,12 @@ RT-28.S1, S13b and S15 are each ruled through four variant keys and count once.
 | Theme | Rows |
 |---|---:|
 | Funder unknown | 18 |
-| Interchange and roadside-information: sibling line only | 1 |
-| Freight facilities: EIA and AA competent authority not evidenced | 1 |
-| Sibling line or route not evidenced | 14 |
 | Accountable body between competing candidates | 14 |
 | Policy owner unknown | 3 |
-| Total | 51 |
+| EV charging land and rights route not evidenced | 1 |
+| Interchange and roadside-information: sibling line only | 1 |
+| Freight facilities: EIA and AA competent authority not evidenced | 1 |
+| Total | 38 |
 
 ### Funder unknown (18 rows)
 
@@ -102,13 +103,15 @@ Activities: RT-20 (1)
 
 Rows: RT-20.S6
 
-### Sibling line or route not evidenced (14 rows)
+### EV charging land and rights route not evidenced (1 row)
 
-Evidence that would resolve it: A published sibling line, route or instrument for this activity (e.g. an S2 funding line, an LA-delivered bus-priority variant, a loading-bay instrument, an acquisition or wayleave route, a source that PDA 2000 s.4(1) covers charge points).
+Ruled 2026-11-29 (release 0.9.0): 13 of the 14 sibling-line rows, on the evidence listed in `coverage_research_siblings.md`. X-07.S8 stays open.
 
-Activities: AT-02 (1), RT-10 (1), RT-11 (1), RT-13 (3), RT-17 (1), RT-21 (3), RT-25 (1), X-07 (2), X-09 (1)
+Evidence that would resolve it: whether the council acquires land or rights for a charging hub (its own land, a lease or a wayleave) or the charge point operator obtains the site interest. The Regional and Local EV Charging Network Plan treats the council as a site owner and the operator as the asset owner, but no instrument allocates the acquisition stage.
 
-Rows: RT-10.S2, RT-11.S2, RT-13.S2, RT-13.S7a, RT-13.S7b, RT-17.S2, RT-21.S2, RT-21.S13a, RT-21.S14, RT-25.S2, AT-02.S2, X-07.S6, X-07.S8, X-09.S2
+Activities: X-07 (1)
+
+Rows: X-07.S8
 
 ### Accountable body between competing candidates (14 rows)
 
