@@ -4,6 +4,30 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.9.0] - 2026-11-29
+
+### Added
+- Thirteen rows that depended on a sibling line, route or instrument, on the evidence in `reference/transport-raci/coverage_research_siblings.md`.
+  - `RT-10.S2`: TII manages the greenway programme and is its Approving Authority; local authorities propose, design and deliver as Sponsoring Agencies.
+  - `RT-11.S2`: the council's Active Travel Office plans cycle parking under the NTA's active travel allocation.
+  - `RT-13.S2` and `RT-17.S2`: the NTA's integrated implementation plan under section 13 of the Dublin Transport Authority Act 2008 is the network and investment planning line.
+  - `RT-13.S7a` and `RT-13.S7b`: a council-delivered bus priority variant, evidenced by the Navan 2030 Part 8 application that included a bus gate. Part 8 is reserved to the members; the s.38 traffic works route is executive.
+  - `RT-21.S2`, `RT-21.S13a` and `RT-21.S14`: local freight access planning is executive; Meath's loading bays are parking bye-laws, a reserved function under section 36(5) of the Road Traffic Act 1994; traffic wardens enforce them under the Local Authorities (Traffic Wardens) Act 1975. HGV weight restrictions are a separate executive instrument.
+  - `RT-25.S2`: two variants. TII makes bye-laws for national managed roads (section 9A of the Road Traffic Act 2004); the council reviews and makes bye-laws for other national roads with TII's consent.
+  - `AT-02.S2`: airport surface access is planned by the airport operator; there is no airport in Meath, so this is a representative-body line.
+  - `X-07.S6`: electric vehicle charging points and small hubs are exempted development under Classes 29A and 29B of the Planning and Development Regulations 2001 (S.I. No. 115 of 2021).
+  - `X-09.S2`: public lighting is own-resource revenue; the annual budget is adopted by resolution, so the members are Accountable.
+- Five sources: the Meath active travel programme, the Navan 2030 Part 8 notice, Meath's loading bays and parking bye-laws, the Local Authorities (Traffic Wardens) Act 1975, and S.I. No. 115 of 2021.
+- A variant, `la-delivered-bus-priority`.
+- Eleven provisions, FR-17 to FR-27.
+
+### Changed
+- Assessed rows move from 562 to 575 of 613; published lines from 608 to 622; open rows from 51 to 38.
+- Published at `public/v0.9.0/transport-raci/`; the catalogue download links and `owl:versionInfo` move to `0.9.0`. Earlier version folders stay in place unchanged.
+
+### Left open
+- `X-07.S8` (land and rights acquisition for a charging hub) stays unassessed: no instrument says whether the council acquires the land or rights, or the charge point operator obtains the site interest.
+
 ## [transport-raci 0.8.0] - 2026-11-29
 
 ### Added
