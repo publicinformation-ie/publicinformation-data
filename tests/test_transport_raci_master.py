@@ -49,13 +49,13 @@ def test_committed_master_validates() -> None:
 def test_row_counts_are_pinned() -> None:
     rows = generate_rows(load_master(MASTER))
     assert len(rows) == 613
-    assert sum(1 for row in rows if row.coverage == "assessed") == 491
+    assert sum(1 for row in rows if row.coverage == "assessed") == 492
     assert rows[0].row_id == "RT-01.S1"
 
 
 def test_assessed_line_count_is_pinned() -> None:
     master = load_master(MASTER)
-    assert len(master.assignments) == 534 - EXCLUDED_ASSESSED_LINES
+    assert len(master.assignments) == 536 - EXCLUDED_ASSESSED_LINES
 
 
 def published_roles() -> dict[tuple[str, str], list[str]]:

@@ -4,6 +4,16 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.5.0] - 2026-11-29
+
+### Added
+- Four rows now assessed. `RL-02.S7a`: no local-authority role; metro and light rail works under a railway order are exempted development, with Transport Infrastructure Ireland Accountable. `RT-01.S7a`, split into two variants: works by or on behalf of TII are not engaged (s.19(6) Roads Act 1993), and council works on a national road follow the Part 8 members' resolution route. `X-03.S3`: school wardens are funded from the council's own budget, with the elected members Accountable through budget adoption (Local Government Act 2001 ss.103 and 131).
+- Two sources: the Meath County Council Annual Budget 2026 and Local Government Act 2001 ss.103 and 131.
+
+### Changed
+- `X-09.S3` and `X-09.S15` (public lighting) reopened to not assessed. The 2026 council budget shows lighting funded from own resources (EUR 4.59m spend against EUR 23 income), which contradicts the Department of Transport grant lines. Assessed rows move from 491 to 492 of 613; published lines from 534 to 536.
+- Published at `public/v0.5.0/transport-raci/`; the catalogue download links and `owl:versionInfo` move to `0.5.0`. Earlier version folders stay in place unchanged.
+
 ## [transport-raci 0.4.0] - 2026-11-29
 
 ### Added

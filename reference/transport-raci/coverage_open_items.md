@@ -77,8 +77,8 @@ Per-row status after the funder research (detail in `coverage_research_funder.md
 
 Rulings still to take (see `reference/transport-raci/handoff_funder_followup.md`):
 
-- STAGE NOT ENGAGED: keep it to stages a statute makes inapplicable, using the existing S7a pattern (RL-01.S7a, WT-01.S7a). Rule RL-02.S7a like RL-01.S7a and split RT-01.S7a into a TII-works variant and a council Part 8 variant. Recommended by the review; not yet ruled. It does not apply to RT-25/26/34/36 S15, which are monitoring rows.
-- Reopen X-09.S3 and X-09.S15 to UNVERIFIED (own-resource evidence contradicts A=DoT). Recommended; not yet ruled.
+- Ruled 2026-11-29 (0.5.0): STAGE NOT ENGAGED kept to statute-excluded stages (RL-02.S7a assigned; RT-01.S7a split into TII-works and Part 8 variants); X-03.S3 assigned (R=LA-CE, A=LA-M via budget adoption, LGA 2001 ss.103(7), 131(2)(c)); X-09.S3 and X-09.S15 reopened to UNVERIFIED; B7 boundary for RT-36.S15 confirmed.
+- RT-02.S3 own-resources variant is not changed: its roles come from the handoff, so the A line there still needs a handoff-level correction.
 - Dated note on X-07.S3 and X-07.S4 (ZEVI functions moved to TII in March 2026). Do not re-rule yet.
 - Correct the W2-27 rationale text, which says no DoT gate was evidenced although S72 was registered.
 - RT-25.S15 national managed roads variant and RT-39.S15 own-resource and national-road winter work are not assessed.

@@ -612,7 +612,6 @@ RT-32.S15,S7
 RT-35.S15~dot-inspectorate-verification,S72
 X-01.S15,S7
 X-02.S15,S138
-X-09.S15~dot-inspectorate-verification,S72
 RT-15.S1,W0-08
 RT-15.S1,S60
 RT-18.S1,W0-08
@@ -797,10 +796,6 @@ RT-35.S3,W3S-01
 RT-35.S3,S65
 RT-35.S3,S80
 RT-35.S3,W3S-03
-X-09.S3,W3S-01
-X-09.S3,S65
-X-09.S3,S80
-X-09.S3,W3S-03
 RT-08.S3,S4
 RT-08.S3,S7
 RT-11.S3,S4
@@ -1067,3 +1062,11 @@ RT-39.S15~dot-inspectorate-verification,W8S-02
 RT-36.S15,S91
 RT-25.S15~other-national-roads,W8S-03
 RT-25.S15~other-national-roads,S135
+RL-02.S7a,W2S-05
+RT-01.S7a~tii-works,W2S-01
+RT-01.S7a~part-8-route,S12
+RT-01.S7a~part-8-route,S15
+RT-01.S7a~part-8-route,S25
+X-03.S3,W0-04
+X-03.S3,W8S-04
+X-03.S3,W8S-05
