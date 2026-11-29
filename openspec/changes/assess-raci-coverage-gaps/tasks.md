@@ -26,9 +26,9 @@
 
 ## 5. Wave 3 — residual rows
 
-- [ ] 5.1 Research the remaining gaps in S3, S4, S13a, S13b and S14 plus one-off rows, and verify every remaining gap has an outcome of `ASSIGNED`, `NO_ROLE`, `UNVERIFIED` or `ERROR`.
-- [ ] 5.2 Add any new sources to `sources.csv` and draft the final research log, verifying each new source has a citation and URL and is referenced by at least one row group.
-- [ ] 5.3 Obtain the rulings, apply them, regenerate, and verify the RACI test suite and `build_transport_raci.py --check` both pass.
+- [x] 5.1 Research the remaining gaps in S3, S4, S13a, S13b and S14 plus one-off rows, and verify every remaining gap has an outcome of `ASSIGNED`, `NO_ROLE`, `UNVERIFIED` or `ERROR`.
+- [x] 5.2 Add any new sources to `sources.csv` and draft the final research log, verifying each new source has a citation and URL and is referenced by at least one row group. (Drafted as W3S-01 to W3S-16 in `coverage_research_wave3.md`; the `sources.csv` write happens at the ruling, task 5.3.)
+- [x] 5.3 Obtain the rulings, apply them, regenerate, and verify the RACI test suite and `build_transport_raci.py --check` both pass.
 
 ## 6. Integration review
 
