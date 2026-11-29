@@ -20,7 +20,7 @@ An earlier version folder SHALL remain published and unchanged once superseded; 
 
 #### Scenario: The released-version list names every release
 
-- **WHEN** a reader opens the dataset README
+- **WHEN** a reader opens the dataset's LLM entry point
 - **THEN** it links the current version and the earlier `0.2.0` and `0.1.0` releases
 
 ### Requirement: Coverage is published for every row

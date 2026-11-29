@@ -129,6 +129,16 @@ When a body is added to the vocabulary, every row that was recorded `unverified`
 - **WHEN** the Commission for Railway Regulation is added as a party
 - **THEN** the railway-safety-regulation rows ruled `unverified` for the missing body are re-ruled with a no-role finding naming that body
 
+#### Scenario: A body holding the function is named, not represented
+
+- **WHEN** Drogheda Port Company is added as a party
+- **THEN** the commercial-port rows name it as Accountable for the development and operation stages, and the representative-body treatment is withdrawn
+
+#### Scenario: A no-role finding rests on the jurisdiction, not on absence
+
+- **WHEN** the pier and harbour rows are re-ruled
+- **THEN** the note states whose statutory harbour limits cover the coast, and the council's own coastal role is published in the harbour-administration activity rather than dropped
+
 ### Requirement: References resolve and combinations are unique
 
 Every foreign key in the sparse matrix SHALL resolve to its axis table. Each assignment's (activity, stage) SHALL be an activity–stage link. The pair (activity, stage, variant, jurisdiction) SHALL be unique.
@@ -241,7 +251,7 @@ A logged ambiguity that is not a role (a proposed variant merge, an ambiguous gr
 
 ### Requirement: The master is pinned in tests
 
-Tests SHALL pin the generated row count (613), the count of assessed rows (184) and the count of assessed lines (224 less the lines excluded by recorded rulings), without reading the gitignored handoff.
+Tests SHALL pin the generated row count (613), the count of assessed rows (486) and the count of assessed lines (529 less the lines excluded by recorded rulings), without reading the gitignored handoff.
 
 #### Scenario: Hand edit changes counts
 
