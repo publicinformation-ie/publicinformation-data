@@ -25,7 +25,9 @@ NOT_WRITTEN = {"public_text.csv", "added_sources.csv", "migration_notes.md",
                "coverage_research_wave1.md", "coverage_research_wave1_review.md",
                "coverage_research_wave1_redraft.md", "coverage_research_wave2.md", "coverage_research_wave3.md", "coverage_research_reopen.md", "coverage_open_items.md",
                "provision_index.csv", "coverage_research_external_bodies.md",
-               "coverage_research_ports.md"}
+               "coverage_research_ports.md",
+               "coverage_research_funder.md", "coverage_research_funder_review.md",
+               "handoff_funder_followup.md"}
 
 FIXTURE = Path(__file__).parent / "fixtures" / "transport_raci" / "handoff"
 REGISTER = FIXTURE / "register.md"
@@ -309,7 +311,7 @@ def test_rerun_reproduces_the_committed_master(tmp_path: Path) -> None:
                     "assignment_sources.csv", "variants.csv"}:
             with (MASTER / name).open(newline="") as f:
                 committed_rows = [row for row in csv.DictReader(f)
-                                  if (row.get("source_id", "").startswith(("W0-", "W1S-", "W2S-", "W3S-", "W6S-", "W7S-", "REO-"))
+                                  if (row.get("source_id", "").startswith(("W0-", "W1S-", "W2S-", "W3S-", "W6S-", "W7S-", "W8S-", "REO-"))
                                       or row.get("variant_id") in {"passenger-operators", "haulage-operators"}
                                       or row.get("assignment_id", "").split("~")[0] in coverage_ids) is False]
             with (out / name).open(newline="") as f:

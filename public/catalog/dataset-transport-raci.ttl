@@ -16,7 +16,7 @@
     dct:creator <https://www.publicinformation.ie/> ;
     dct:issued "2026-11-28"^^xsd:date ;
     dct:modified "2026-11-29"^^xsd:date ;
-    owl:versionInfo "0.3.0" ;
+    owl:versionInfo "0.4.0" ;
     dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:spatial <https://data.publicinformation.ie/body/meath-county-council> ;
@@ -297,15 +297,18 @@
     prov:wasDerivedFrom <https://bremoreirelandport.ie/about/> ;
     prov:wasDerivedFrom <https://www.maritimeregulator.ie/application/mul240011/> ;
     prov:wasDerivedFrom <https://assets.gov.ie/11557/277d22d364fe4c13be390493282c0557.PDF> ;
+    prov:wasDerivedFrom <https://lasntg.ie/wp-content/uploads/2025/05/The-Transport-Appraisal-Framework-and-Implications-on-RLR-Projects.pdf> ;
+    prov:wasDerivedFrom <https://assets.gov.ie/static/documents/efe36655/DoT_Annual_Report_2025.pdf> ;
+    prov:wasDerivedFrom <https://assets.gov.ie/static/documents/9ada0ebf/Chapter_4-Bye-Laws.pdf> ;
     dcat:distribution [
         a dcat:Distribution ;
         dct:title "assignments.csv"@en ;
         dct:description "One line per assessed activity × stage assignment."@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/transport-raci/assignments.csv> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v0.3.0/transport-raci/assignments.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v0.4.0/transport-raci/assignments.csv> ;
         dct:conformsTo <http://www.w3.org/ns/csvw> ;
-        dct:conformsTo <https://data.publicinformation.ie/v0.3.0/transport-raci/assignments.csv-metadata.json> ;
+        dct:conformsTo <https://data.publicinformation.ie/v0.4.0/transport-raci/assignments.csv-metadata.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "text/csv" ;
     ] ;
@@ -315,9 +318,9 @@
         dct:description "One line per role (R, A, C or I) and party, with the evidence for that role."@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/transport-raci/assignment-roles.csv> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v0.3.0/transport-raci/assignment-roles.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v0.4.0/transport-raci/assignment-roles.csv> ;
         dct:conformsTo <http://www.w3.org/ns/csvw> ;
-        dct:conformsTo <https://data.publicinformation.ie/v0.3.0/transport-raci/assignment-roles.csv-metadata.json> ;
+        dct:conformsTo <https://data.publicinformation.ie/v0.4.0/transport-raci/assignment-roles.csv-metadata.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "text/csv" ;
     ] ;
@@ -327,9 +330,9 @@
         dct:description "The source IDs cited by each assignment."@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/transport-raci/assignment-sources.csv> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v0.3.0/transport-raci/assignment-sources.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v0.4.0/transport-raci/assignment-sources.csv> ;
         dct:conformsTo <http://www.w3.org/ns/csvw> ;
-        dct:conformsTo <https://data.publicinformation.ie/v0.3.0/transport-raci/assignment-sources.csv-metadata.json> ;
+        dct:conformsTo <https://data.publicinformation.ie/v0.4.0/transport-raci/assignment-sources.csv-metadata.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "text/csv" ;
     ] ;
@@ -339,9 +342,9 @@
         dct:description "The variant labels used on assignments."@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/transport-raci/variants.csv> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v0.3.0/transport-raci/variants.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v0.4.0/transport-raci/variants.csv> ;
         dct:conformsTo <http://www.w3.org/ns/csvw> ;
-        dct:conformsTo <https://data.publicinformation.ie/v0.3.0/transport-raci/variants.csv-metadata.json> ;
+        dct:conformsTo <https://data.publicinformation.ie/v0.4.0/transport-raci/variants.csv-metadata.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "text/csv" ;
     ] ;
@@ -351,9 +354,9 @@
         dct:description "Citations and URLs for every source cited."@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/transport-raci/sources.csv> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v0.3.0/transport-raci/sources.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v0.4.0/transport-raci/sources.csv> ;
         dct:conformsTo <http://www.w3.org/ns/csvw> ;
-        dct:conformsTo <https://data.publicinformation.ie/v0.3.0/transport-raci/sources.csv-metadata.json> ;
+        dct:conformsTo <https://data.publicinformation.ie/v0.4.0/transport-raci/sources.csv-metadata.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "text/csv" ;
     ] ;
@@ -363,9 +366,9 @@
         dct:description "The boundary rules used to allocate decisions to stages."@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/transport-raci/boundary-rules.csv> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v0.3.0/transport-raci/boundary-rules.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v0.4.0/transport-raci/boundary-rules.csv> ;
         dct:conformsTo <http://www.w3.org/ns/csvw> ;
-        dct:conformsTo <https://data.publicinformation.ie/v0.3.0/transport-raci/boundary-rules.csv-metadata.json> ;
+        dct:conformsTo <https://data.publicinformation.ie/v0.4.0/transport-raci/boundary-rules.csv-metadata.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "text/csv" ;
     ] ;
@@ -375,9 +378,9 @@
         dct:description "Every activity × stage row with its coverage state."@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/transport-raci/rows.csv> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v0.3.0/transport-raci/rows.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v0.4.0/transport-raci/rows.csv> ;
         dct:conformsTo <http://www.w3.org/ns/csvw> ;
-        dct:conformsTo <https://data.publicinformation.ie/v0.3.0/transport-raci/rows.csv-metadata.json> ;
+        dct:conformsTo <https://data.publicinformation.ie/v0.4.0/transport-raci/rows.csv-metadata.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "text/csv" ;
     ] ;
@@ -387,9 +390,9 @@
         dct:description "A generated reading view, one line per assignment."@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/transport-raci/raci-wide.csv> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v0.3.0/transport-raci/raci-wide.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v0.4.0/transport-raci/raci-wide.csv> ;
         dct:conformsTo <http://www.w3.org/ns/csvw> ;
-        dct:conformsTo <https://data.publicinformation.ie/v0.3.0/transport-raci/raci-wide.csv-metadata.json> ;
+        dct:conformsTo <https://data.publicinformation.ie/v0.4.0/transport-raci/raci-wide.csv-metadata.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "text/csv" ;
     ] ;
@@ -399,7 +402,7 @@
         dct:description "The same data nested by activity, stage and assignment, for programs and LLMs."@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/transport-raci/transport-raci.json> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v0.3.0/transport-raci/transport-raci.json> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v0.4.0/transport-raci/transport-raci.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "application/json" ;
     ] .
