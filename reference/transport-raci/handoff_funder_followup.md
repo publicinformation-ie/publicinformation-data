@@ -14,7 +14,10 @@ Date: 2026-11-29. Repo: `publicinformation-data`, branch `main`. Release `transp
 - `reference/transport-raci/coverage_research_funder.md`: original draft. Its tiering is superseded.
 - `reports/Transport raci funder research.md` and `research_notes/Transport raci funder research/`: the deep-research report and notes (untracked). The report overstates ("largely resolved") and miscounts (says twelve activities and twelve S15 rows; real: 17 activities, 13 S15 rows).
 
-## Decisions waiting for Dave
+## Update 2026-11-29 (0.5.0)
+Dave ruled decisions 1-4 below: done and released as 0.5.0 (492 assessed, 121 open, 536 lines). Added sources W8S-04, W8S-05 and variant `tii-works` (allow-listed in the migration test). RT-02.S3 own-resources was not changed because the migration test ties its roles to the handoff tokens. Decision 5 treated as agreed. Remaining: sources to obtain by hand, below.
+
+## Decisions (now ruled; kept for the record)
 1. STAGE NOT ENGAGED: recommended to keep it to statute-excluded stages and use the S7a pattern. Rule RL-02.S7a like RL-01.S7a; split RT-01.S7a into a TII-works variant (not engaged, s.19(6)) and a council Part 8 variant. RT-25/26/34/36 S15 are monitoring rows, not "not engaged".
 2. Own-resource S3 shape: recommended A=LA-M through budget adoption. Register Local Government Act 2001 s.103 first and check it makes the function reserved. Unlocks X-03.S3 and RT-02.S3 own-resources, and an own-resources lighting line.
 3. Reopen X-09.S3 and X-09.S15 to UNVERIFIED: Meath Budget 2026 shows lighting spend EUR 4.59m against EUR 23 income, and the DoT IGEES paper (unofficial, 2023) says replacing lighting is not DoT-grant funded.
