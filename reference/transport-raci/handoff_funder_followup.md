@@ -1,7 +1,8 @@
 # Handoff: transport RACI coverage research
 
 Last updated 2026-11-30. Repo `publicinformation-data`, branch `main`. Published
-release `transport-raci 0.13.0`, built from this working tree (not pushed).
+release `transport-raci 0.13.0`, built from this working tree and committed as
+`329c8642` (not pushed).
 
 ## Start here
 
