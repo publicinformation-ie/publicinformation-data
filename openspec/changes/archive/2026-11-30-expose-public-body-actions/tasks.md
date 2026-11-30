@@ -15,5 +15,5 @@
 
 ## 3. Publish and verify
 
-- [ ] 3.1 Review the generated `public/` diff, then let the post-commit hook (or `scripts/publish_pages.sh`) rebuild the `pages` branch
-- [ ] 3.2 Spot-check the live pages: dataset listed on data.publicinformation.ie (`get-the-data.html`, `index.html`) and actions visible on publicinformation.ie body pages
+- [x] 3.1 Review the generated `public/` diff, then let the post-commit hook (or `scripts/publish_pages.sh`) rebuild the `pages` branch — superseded 2026-10-06 by `341326fe` (README hub replaced the HTML mini-site; no `pages` branch). Discovery now lives in `public/GET_THE_DATA.md` and the `public/README.md` hub, both on main and live; the open-data-discovery spec was updated to match
+- [x] 3.2 Spot-check the live pages: dataset listed on data.publicinformation.ie (`get-the-data.html`, `index.html`) and actions visible on publicinformation.ie body pages — verified 2026-11-30: live get-the-data and hub list it; `/bodies/department-of-transport/public-body-actions/` and DCEE render actions with plan, status and as-of, linked from the body profiles; `/api/data/public-body-actions.{json,csv}` return 200
