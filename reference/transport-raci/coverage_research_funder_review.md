@@ -1,6 +1,8 @@
 # Review: "Funder unknown" draft (`coverage_research_funder.md`)
 
-Status: **independent review, 2026-11-29.** Written read-only. Dave then ruled the five rows under "RULE NOW"
+Status: **Reviewed 2026-11-29; retags ruled 2026-11-30.** Ten of the 22 rows are ruled in release 0.13.0; eight remain open. `coverage_open_items.md` is the current register. The recommendations below are the original review.
+
+Earlier status: **independent review, 2026-11-29.** Written read-only. Dave then ruled the five rows under "RULE NOW"
 (decisions 1, 2 and 4); RT-35.S5G, RT-01.S15, RT-39.S15, RT-36.S15 and RT-25.S15 are applied in release 0.4.0.
 Everything else below is still a recommendation, not a ruling.
 

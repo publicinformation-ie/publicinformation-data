@@ -27,6 +27,7 @@ NOT_WRITTEN = {"public_text.csv", "added_sources.csv", "migration_notes.md",
                "provision_index.csv", "coverage_research_external_bodies.md",
                "coverage_research_ports.md",
                "coverage_research_funder.md", "coverage_research_funder_review.md",
+               "coverage_research_funder_retags.md",
                "coverage_research_siblings.md", "coverage_research_bus_stops.md",
                "coverage_research_competing.md",
                "handoff_funder_followup.md"}

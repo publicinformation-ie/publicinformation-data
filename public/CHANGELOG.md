@@ -4,6 +4,26 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.13.0] - 2026-11-30
+
+### Added
+- Ten rows completing the funder retags and the ZEVI transition.
+  - `RT-26.S15`: the council monitors shared micromobility performance and operator data, as the Department's advice note for local authorities recommends. R=LA-CE; A=LA-CE; C=TP; I=LA-M.
+  - `RT-34.S15`: the council completes an accessibility audit report and monitors the scheme after implementation, using the National Transport Authority's Infrastructure Equality Guidance. R=LA-CE; A=LA-CE; C=NTA; I=LA-M.
+  - `AT-02.S15`: the Department reviews airport surface access under the 2015 National Aviation Policy; there is no airport in Meath. R=DAA; A=DoT; C=LA-CE; I=IAA.
+  - `X-03.S15`: the executive reviews school warden provision; a change to the arrangements is reserved under section 96 of the Road Traffic Act 1961. R=LA-CE; A=LA-CE; C=AGS; I=LA-M.
+  - `X-09.S3` and `X-09.S15`: public lighting is funded from the council's own resources. The elected members are Accountable for the budget line; the executive monitors the service and the Road Management Office supports the Public Lighting Energy Efficiency Project reporting. The project is a separate regional capital programme.
+  - `X-12.S15`: the Road Safety Plan 2025-2027 provides for an annual review by the Road Safety Working Together Group and a report to the Transportation Strategic Policy Committee. R=LA-CE; A=LA-CE; C=RSA; AGS; I=LA-M.
+  - `X-16.S15`: the annual report under section 50 of the Local Government Act 1991 must report development contributions paid or owing and how they were spent. The executive prepares it and the members adopt it, a reserved function.
+  - `X-07.S5G` and `X-07.S15`: on 30 March 2026 the infrastructure functions of Zero Emission Vehicles Ireland moved to Transport Infrastructure Ireland, and the Department allocates funding to the Authority as the Approving Authority for local-authority EV schemes. R=LA-CE; A=TII; I=DoT.
+- Sources W12S-05 to W12S-09. No new variant.
+- Provisions FR-39 to FR-46.
+
+### Changed
+- Assessed rows move from 595 to 605 of 613; published lines from 645 to 655; open rows from 18 to 8.
+- The notes on `X-07.S1`, `X-07.S3` and `X-07.S4` record the March 2026 transition; `X-07.S3` remains with the Department because it retains the budget.
+- Published at `public/v0.13.0/transport-raci/`; the catalogue download links and `owl:versionInfo` move to `0.13.0`. Earlier version folders stay in place unchanged.
+
 ## [transport-raci 0.12.0] - 2026-11-30
 
 ### Added

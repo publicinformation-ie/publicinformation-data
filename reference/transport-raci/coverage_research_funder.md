@@ -1,6 +1,8 @@
 # Coverage research: "Funder unknown" (22 rows)
 
-Status: **Partly ruled 2026-11-29.** The tiering below was superseded by `coverage_research_funder_review.md`; RT-35.S5G, RT-01.S15, RT-39.S15, RT-36.S15 and RT-25.S15 (other national roads) were ruled and applied in release 0.4.0. RT-33.S15 was NOT ruled (the draft's Tier 1 line double-counts RT-02.S15). The rest of this file is the original draft and is not current. A row leaves UNVERIFIED only when Dave rules it (ruler, date, rationale), then
+Status: **Funder retags ruled 2026-11-30.** The ten retag rows in the original 22 are ruled in release 0.13.0; eight rows remain open (RT-03.S5G, RT-17.S3, RT-33.S15, X-09.S5G and the four X-13 rows). `coverage_open_items.md` is the current register. The tiering below is the original draft.
+
+Earlier status: **Partly ruled 2026-11-29.** The tiering below was superseded by `coverage_research_funder_review.md`; RT-35.S5G, RT-01.S15, RT-39.S15, RT-36.S15 and RT-25.S15 (other national roads) were ruled and applied in release 0.4.0. RT-33.S15 was NOT ruled (the draft's Tier 1 line double-counts RT-02.S15). The rest of this file is the original draft and is not current. A row leaves UNVERIFIED only when Dave rules it (ruler, date, rationale), then
 `scripts/build_transport_raci.py`, the RACI tests and `--check` are run.
 
 Inputs: `reports/Transport raci funder research.md`, the three notes under
