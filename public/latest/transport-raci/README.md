@@ -82,6 +82,8 @@ guidance or observed practice)".
 - [sources.csv](sources.csv), [variants.csv](variants.csv) and
   [boundary-rules.csv](boundary-rules.csv) — the cited sources, the variant
   labels and the boundary rules.
+- [transport-raci.schema.json](../../schemas/transport-raci.schema.json) — the
+  JSON Schema for `transport-raci.json`.
 - [METHODOLOGY.md](METHODOLOGY.md) — how the model was built and what it means.
 
 ## Roles awaiting review

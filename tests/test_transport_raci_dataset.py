@@ -16,7 +16,7 @@ from src.lib.transport_raci.model import INTERNAL_REF, LEAK_REF
 REPO = Path(__file__).resolve().parent.parent
 PUBLIC = REPO / "public"
 LATEST = PUBLIC / "latest" / "transport-raci"
-VERSIONED = PUBLIC / "v0.13.0" / "transport-raci"
+VERSIONED = PUBLIC / "v0.13.1" / "transport-raci"
 SCOPE = (
     "The assignments have been analysed for Meath County Council only. They "
     "may differ for other councils. Meath is in the Greater Dublin Area.")
@@ -174,7 +174,7 @@ def test_catalogue_download_urls_are_versioned() -> None:
     assert len(downloads) == 9
     for url in downloads:
         assert url.startswith(
-            "https://data.publicinformation.ie/v0.13.0/transport-raci/"), url
+            "https://data.publicinformation.ie/v0.13.1/transport-raci/"), url
         relative = url.removeprefix("https://data.publicinformation.ie/")
         assert (PUBLIC / relative).exists(), url
     for url in access:
@@ -207,6 +207,18 @@ def test_llms_links_resolve_in_the_tree() -> None:
     for link in links:
         relative = link.removeprefix("https://data.publicinformation.ie/")
         assert (PUBLIC / relative).exists(), link
+
+
+def test_llms_links_every_version_readme_on_disk() -> None:
+    text = (LATEST / "llms.txt").read_text(encoding="utf-8")
+    readmes = sorted(PUBLIC.glob("v*/transport-raci/README.md"))
+    assert readmes
+    for readme in readmes:
+        version_dir = readme.parent.parent.name
+        link = (f"https://data.publicinformation.ie/{version_dir}"
+                "/transport-raci/README.md")
+        assert f"({link})" in text, link
+    assert "[Version 0.12.0]" in text and "[Version 0.11.0]" in text
 
 
 def test_methodology_is_hand_written_and_leak_safe() -> None:
@@ -282,7 +294,7 @@ def test_catalogue_parses_with_provenance() -> None:
     assert list(graph.objects(dataset, DCTERMS.license)) == [
         rdflib.URIRef("https://creativecommons.org/licenses/by/4.0/")]
     assert [str(value) for value in graph.objects(dataset, OWL.versionInfo)] == [
-        "0.13.0"]
+        "0.13.1"]
     assert list(graph.objects(
         dataset, rdflib.URIRef("http://www.w3.org/ns/adms#status")))
     derived = {str(value) for value in graph.objects(
@@ -297,3 +309,248 @@ def test_catalogue_parses_with_provenance() -> None:
                for value in graph.objects(dataset, DCTERMS.relation))
     assert any("cofog" in str(value)
                for value in graph.objects(dataset, DCTERMS.relation))
+
+
+# ---------------------------------------------------------------------------
+# CSVW metadata: descriptions, types, separators, foreign keys
+
+
+def metadata_files(directory: Path) -> dict[str, dict]:
+    return {path.name.removesuffix("-metadata.json"):
+            json.loads(path.read_text(encoding="utf-8"))
+            for path in sorted(directory.glob("*.csv-metadata.json"))}
+
+
+def check_foreign_keys(directory: Path) -> list[str]:
+    """Return one message per foreign-key value that does not resolve."""
+    problems: list[str] = []
+    for csv_name, metadata in metadata_files(directory).items():
+        schema = metadata["tableSchema"]
+        columns = {column["name"]: column for column in schema["columns"]}
+        rows = read_csv(directory / csv_name)
+        for key in schema.get("foreignKeys", []):
+            local = key["columnReference"]
+            reference = key["reference"]
+            targets = {row[reference["columnReference"]]
+                       for row in read_csv(directory / reference["resource"])}
+            separator = columns[local].get("separator")
+            for row in rows:
+                cell = row[local]
+                values = ([part.strip() for part in cell.split(separator)]
+                          if separator else [cell.strip()])
+                for value in values:
+                    if value and value not in targets:
+                        problems.append(
+                            f"{csv_name}.{local}={value!r} not in "
+                            f"{reference['resource']}")
+    return problems
+
+
+def test_csvw_tables_and_columns_are_described_and_typed() -> None:
+    files = metadata_files(LATEST)
+    assert sorted(files) == sorted(f"{n}.csv" for n in generator.DATASET_TABLES)
+    for csv_name, metadata in files.items():
+        assert metadata["dc:description"].strip(), csv_name
+        header = next(csv.reader(
+            (LATEST / csv_name).open(encoding="utf-8", newline="")))
+        names = [column["name"] for column in metadata["tableSchema"]["columns"]]
+        assert names == header, csv_name
+        for column in metadata["tableSchema"]["columns"]:
+            assert column["dc:description"].strip(), (csv_name, column["name"])
+            assert column["datatype"], (csv_name, column["name"])
+
+
+def test_csvw_assessed_lines_is_integer_and_flag_is_boolean() -> None:
+    for csv_name in ("rows.csv", "raci-wide.csv"):
+        metadata = metadata_files(LATEST)[csv_name]
+        columns = {c["name"]: c for c in metadata["tableSchema"]["columns"]}
+        if csv_name == "rows.csv":
+            assert columns["assessed_lines"]["datatype"] == "integer"
+        else:
+            flag = columns["no_local_authority_role"]
+            assert flag["datatype"] == "boolean"
+            assert flag["null"] == "unknown"
+
+
+def test_csvw_declares_multi_value_separators() -> None:
+    files = metadata_files(LATEST)
+    for csv_name, column in (("sources.csv", "urls"),
+                             ("raci-wide.csv", "sources")):
+        columns = {c["name"]: c for c in files[csv_name]["tableSchema"]["columns"]}
+        assert columns[column]["separator"] == ";"
+
+
+def test_csvw_declares_the_expected_foreign_keys() -> None:
+    declared = {
+        (csv_name, key["columnReference"], key["reference"]["resource"],
+         key["reference"]["columnReference"])
+        for csv_name, metadata in metadata_files(LATEST).items()
+        for key in metadata["tableSchema"].get("foreignKeys", [])}
+    assert declared == {
+        ("assignment-roles.csv", "assignment_id", "assignments.csv", "assignment_id"),
+        ("assignment-sources.csv", "assignment_id", "assignments.csv", "assignment_id"),
+        ("assignment-sources.csv", "source_id", "sources.csv", "source_id"),
+        ("assignments.csv", "variant", "variants.csv", "variant_id"),
+        ("raci-wide.csv", "assignment_id", "assignments.csv", "assignment_id"),
+        ("raci-wide.csv", "row_id", "rows.csv", "row_id"),
+    }
+
+
+def test_csvw_foreign_keys_resolve() -> None:
+    assert check_foreign_keys(LATEST) == []
+
+
+def test_csvw_foreign_key_check_fails_when_a_target_is_removed(
+        tmp_path: Path) -> None:
+    copy = tmp_path / "transport-raci"
+    copy.mkdir()
+    for path in LATEST.glob("*.csv*"):
+        (copy / path.name).write_bytes(path.read_bytes())
+    assert check_foreign_keys(copy) == []
+    target = read_csv(copy / "sources.csv")[0]["source_id"]
+    rows = [row for row in read_csv(copy / "sources.csv")
+            if row["source_id"] != target]
+    with (copy / "sources.csv").open("w", encoding="utf-8", newline="") as h:
+        writer = csv.DictWriter(h, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+    problems = check_foreign_keys(copy)
+    assert problems
+    assert any(repr(target) in problem for problem in problems)
+
+
+def test_csvw_required_columns_have_no_empty_cells() -> None:
+    seen = 0
+    for csv_name, metadata in metadata_files(LATEST).items():
+        rows = read_csv(LATEST / csv_name)
+        for column in metadata["tableSchema"]["columns"]:
+            if column.get("required"):
+                seen += 1
+                assert all(row[column["name"]].strip() for row in rows), (
+                    csv_name, column["name"])
+    assert seen
+
+
+def test_metadata_bytes_rejects_an_undocumented_column() -> None:
+    with pytest.raises(ValueError, match="undocumented_column"):
+        generator.metadata_bytes(
+            "rows.csv", ["row_id", "undocumented_column"], ["row_id"],
+            set(), table="rows")
+
+
+SCHEMA_URL = "https://data.publicinformation.ie/schemas/transport-raci.schema.json"
+SCHEMA_PATH = PUBLIC / "schemas" / "transport-raci.schema.json"
+
+
+def load_schema() -> dict:
+    return json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+
+
+def load_published_json() -> dict:
+    return json.loads(
+        (LATEST / "transport-raci.json").read_text(encoding="utf-8"))
+
+
+def first_assignment(data: dict) -> dict:
+    for activity in data["activities"]:
+        for stage in activity["stages"]:
+            if stage["assignments"]:
+                return stage["assignments"][0]
+    raise AssertionError("no assignments")
+
+
+def test_schema_is_valid_draft_2020_12() -> None:
+    from jsonschema import Draft202012Validator
+
+    schema = load_schema()
+    Draft202012Validator.check_schema(schema)
+    assert schema["$id"] == SCHEMA_URL
+    assert schema["$schema"] == "https://json-schema.org/draft/2020-12/schema"
+
+
+def test_schema_file_matches_generator() -> None:
+    assert SCHEMA_PATH.read_bytes() == generator.json_bytes(
+        generator.json_schema(load_master()))
+
+
+def test_published_json_validates_against_schema() -> None:
+    from jsonschema import Draft202012Validator
+
+    Draft202012Validator(load_schema()).validate(load_published_json())
+
+
+def test_schema_rejects_an_extra_assignment_property() -> None:
+    import copy
+
+    from jsonschema import Draft202012Validator
+
+    data = copy.deepcopy(load_published_json())
+    first_assignment(data)["unexpected"] = True
+    assert list(Draft202012Validator(load_schema()).iter_errors(data))
+
+
+def test_schema_allows_an_empty_roles_array() -> None:
+    import copy
+
+    from jsonschema import Draft202012Validator
+
+    data = copy.deepcopy(load_published_json())
+    first_assignment(data)["roles"] = []
+    Draft202012Validator(load_schema()).validate(data)
+
+
+def test_schema_enums_and_descriptions() -> None:
+    schema = load_schema()
+    defs = schema["$defs"]
+    assert defs["role"]["properties"]["role"]["enum"] == ["R", "A", "C", "I"]
+    assert defs["stage"]["properties"]["coverage"]["enum"] == [
+        "assessed", "not assessed"]
+    assert set(defs["activity"]["properties"]["status"]["enum"]) == {
+        "active", "retired", "placeholder"}
+    assert set(defs["cofog"]["properties"]["status"]["enum"]) == {
+        "confirmed", "candidate"}
+    assert defs["evidenceId"]["enum"] == [
+        level.evidence_id for level in load_master().evidence_levels]
+    assert defs["assignment"]["properties"][
+        "no_local_authority_role"]["type"] == ["boolean", "null"]
+
+    def walk(node: dict, where: str) -> None:
+        if node.get("type") == "object":
+            assert node["additionalProperties"] is False, where
+            assert node["required"] == list(node["properties"]), where
+            assert node["description"], where
+            for name, prop in node["properties"].items():
+                if "$ref" not in prop:
+                    assert prop.get("description"), f"{where}.{name}"
+                walk(prop, f"{where}.{name}")
+        if node.get("type") == "array":
+            walk(node["items"], where + "[]")
+
+    for name, definition in defs.items():
+        walk(definition, name)
+    walk(schema, "envelope")
+
+
+def test_catalogue_json_distribution_conforms_to_schema() -> None:
+    rdflib = pytest.importorskip("rdflib")
+    from rdflib.namespace import DCAT, DCTERMS
+
+    graph = rdflib.Graph()
+    graph.parse(PUBLIC / "catalog" / "dataset-transport-raci.ttl",
+                format="turtle")
+    json_dists = [
+        dist for dist in graph.subjects(rdflib.RDF.type, DCAT.Distribution)
+        if str(next(graph.objects(dist, DCAT.mediaType), "")) ==
+        "application/json"]
+    assert len(json_dists) == 1
+    assert rdflib.URIRef(SCHEMA_URL) in set(
+        graph.objects(json_dists[0], DCTERMS.conformsTo))
+
+
+def test_readme_and_llms_link_the_schema() -> None:
+    readme = (LATEST / "README.md").read_text(encoding="utf-8")
+    llms = (LATEST / "llms.txt").read_text(encoding="utf-8")
+    assert "(../../schemas/transport-raci.schema.json)" in readme
+    assert (LATEST / "../../schemas/transport-raci.schema.json").resolve(
+        ).exists()
+    assert f"({SCHEMA_URL})" in llms

@@ -4,6 +4,19 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.13.1] - 2026-11-30
+
+### Added
+- A JSON Schema for `transport-raci.json`, published at <https://data.publicinformation.ie/schemas/transport-raci.schema.json> and linked from the catalogue, the README and `llms.txt`.
+
+### Changed
+- The CSVW metadata files are enriched with column descriptions, datatypes, required flags, list separators and foreign keys.
+- `assessed_lines` is now typed integer for CSVW readers.
+- In the `raci-wide` CSVW metadata, `activity`, `stage` and `evidence` are now typed string rather than uri, because they hold labels.
+- The version list in `llms.txt` is fixed; 0.11.0 and 0.12.0 were missing.
+- No data change. Every CSV is identical to 0.13.0, and `transport-raci.json` differs only in its `version` field.
+- Published at `public/v0.13.1/transport-raci/`. Earlier version folders stay in place unchanged.
+
 ## [transport-raci 0.13.0] - 2026-11-30
 
 ### Added
