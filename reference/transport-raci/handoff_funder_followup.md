@@ -1,7 +1,8 @@
 # Handoff: transport RACI coverage research
 
-Last updated 2026-11-29. Repo `publicinformation-data`, branch `main`. Published
-release `transport-raci 0.11.0`, built from this working tree (not pushed).
+Last updated 2026-11-30. Repo `publicinformation-data`, branch `main`. Published
+release `transport-raci 0.11.0`, built from this working tree and committed as
+`71bb75e0` (not pushed).
 
 ## Start here
 
@@ -21,10 +22,13 @@ release `transport-raci 0.11.0`, built from this working tree (not pushed).
   `scripts/build_transport_raci.py`, and the pinned counts in
   `tests/test_transport_raci_master.py`, `test_transport_raci_dataset.py` and
   `test_transport_raci_vocabularies.py`.
+- Release state: `0.11.0` is built, `--check` is clean and the full suite passes
+  (757). `public/latest/` and `public/v0.11.0/` match the committed master. A
+  new session does not need to rebuild unless it changes the master.
 
 ## What is left (21 rows)
 
-| Theme | Rows | Rows |
+| Theme | Rows | Row IDs |
 |---|---:|---|
 | Funder unknown | 18 | RT-03.S5G, RT-17.S3, RT-26.S15, RT-33.S15, RT-34.S15, AT-02.S15, X-03.S15, X-07.S5G, X-07.S15, X-09.S3, X-09.S5G, X-09.S15, X-12.S15, X-13.S3, X-13.S4, X-13.S5G, X-13.S15, X-16.S15 |
 | EV charging land and rights route | 1 | X-07.S8 |
@@ -33,13 +37,19 @@ release `transport-raci 0.11.0`, built from this working tree (not pushed).
 
 Suggested order for the next session:
 
-1. **Singles:** X-07.S8 (acquisition or wayleave route), RT-15.S2 and RT-20.S6.
-2. **Funder rows:** 18 remain, mostly retagging; six are blocked on documents.
+1. **Singles (3):**
 
-Six funder rows are blocked on documents that could not be reached on
-2026-11-29 (Memorandum RW 01/2024 and letter RW 03/2026 on monaghan.ie, which
-returns 403; Circular RW 10/2021; ZEVI pilot terms and the TII notice of the
-March 2026 transition). The rest of the funder theme is retagging, not funding.
+   | Row | What is needed |
+   |---|---|
+   | X-07.S8 | A source allocating the acquisition or wayleave stage between the council and the charge point operator. The Regional and Local EV Charging Network Plan treats the council as site owner and the operator as asset owner, but does not allocate the stage. |
+   | RT-15.S2 | A published network and investment planning line for interchanges, or a source showing how the Navan interchange entered the NTA's programme. |
+   | RT-20.S6 | The competent authority for EIA and AA screening of a private freight application. The Planning and Development Act 2024 provisions were not checked; they now apply (from 26 November 2026). |
+
+2. **Funder rows (18):** mostly retagging, not funding. Six are blocked on
+   documents that could not be reached (Memorandum RW 01/2024 and letter RW
+   03/2026 on monaghan.ie, which returns 403; Circular RW 10/2021; ZEVI pilot
+   terms and the TII notice of the March 2026 transition). Per-row state is in
+   `coverage_open_items.md`.
 
 ## Known stale items
 
