@@ -1,16 +1,15 @@
 # Handoff: transport RACI coverage research
 
 Last updated 2026-11-30. Repo `publicinformation-data`, branch `main`. Published
-release `transport-raci 0.12.0`, built from this working tree and committed as
-`084b705e` (not pushed).
+release `transport-raci 0.13.0`, built from this working tree (not pushed).
 
 ## Start here
 
-- 613 activity x stage rows for Meath County Council: **595 assessed, 18 not
-  assessed**. Published lines: **645**. Over the original 429 gap rows:
-  295 ASSIGNED, 116 NO_ROLE, 18 UNVERIFIED.
-- `coverage_open_items.md` is the open register and is exact: the 18 UNVERIFIED
-  rows in `coverage_resolutions.csv` are the 18 rows it lists.
+- 613 activity x stage rows for Meath County Council: **605 assessed, 8 not
+  assessed**. Published lines: **655**. Over the original 429 gap rows:
+  305 ASSIGNED, 116 NO_ROLE, 8 UNVERIFIED.
+- `coverage_open_items.md` is the open register and is exact: the 8 UNVERIFIED
+  rows in `coverage_resolutions.csv` are the 8 rows it lists.
 - Build and verify:
   ```bash
   uv run python scripts/build_transport_raci.py
@@ -22,30 +21,35 @@ release `transport-raci 0.12.0`, built from this working tree and committed as
   `scripts/build_transport_raci.py`, and the pinned counts in
   `tests/test_transport_raci_master.py`, `test_transport_raci_dataset.py` and
   `test_transport_raci_vocabularies.py`.
-- Release state: `0.12.0` is built, `--check` is clean and the full suite passes
-  (757). `public/latest/` and `public/v0.12.0/` match the committed master. A
+- Release state: `0.13.0` is built, `--check` is clean and the full suite passes
+  (757). `public/latest/` and `public/v0.13.0/` match the committed master. A
   new session does not need to rebuild unless it changes the master.
 
-## What is left (18 rows)
+## What is left (8 rows)
 
 | Theme | Rows | Row IDs |
 |---|---:|---|
-| Funder unknown | 18 | RT-03.S5G, RT-17.S3, RT-26.S15, RT-33.S15, RT-34.S15, AT-02.S15, X-03.S15, X-07.S5G, X-07.S15, X-09.S3, X-09.S5G, X-09.S15, X-12.S15, X-13.S3, X-13.S4, X-13.S5G, X-13.S15, X-16.S15 |
+| Port access scheme and funding not sourced | 4 | X-13.S3, X-13.S4, X-13.S5G, X-13.S15 |
+| Gateway or allocation source not evidenced | 3 | RT-03.S5G, RT-17.S3, X-09.S5G |
+| Road-condition reporting source not obtained | 1 | RT-33.S15 |
 
 Suggested order for the next session:
 
-1. **Funder rows (18):** mostly retagging, not funding. Six are blocked on
-   documents that could not be reached (Memorandum RW 01/2024 and letter RW
-   03/2026 on monaghan.ie, which returns 403; Circular RW 10/2021; ZEVI pilot
-   terms and the TII notice of the March 2026 transition). Per-row state is in
-   `coverage_open_items.md`.
-2. Rule the retags that do not need a document first. `RT-26.S15`, `RT-34.S15`,
-   `AT-02.S15`, `X-03.S15` and `X-13.S3/S4/S5G/S15` are monitoring or reporting
-   questions, not funder questions, and can be ruled on the activity they sit
-   under. `X-09.S3`, `X-09.S15` and `X-09.S5G` turn on whether public lighting is
-   own-resourced (the 0.5.0 own-resource shape) or grant-funded. `X-16.S15` needs
-   the development-contribution reporting source.
-3. Release as `0.13.0` when the theme is done: bump `VERSION`, `VERSION_DIR`, the
+1. **Obtain documents by hand (4 rows).**
+   - Circular RW 10/2021 (structures technical acceptance) decides `RT-03.S5G`.
+   - Memorandum RW01/2024 (PSCI road-condition reporting) decides `RT-33.S15`.
+   - The Public Lighting Energy Efficiency Project approval route decides
+     `X-09.S5G`; the programme itself is now sourced (W12S-09), but no
+     Meath-specific gateway is evidenced.
+   - An NTA or DoT allocation to a Meath network or service planning study
+     decides `RT-17.S3`; the Navan Local Transport Plan is a council plan under
+     the NTA's Area Based Transport Assessment process, not a funded NTA
+     project on the evidence found.
+2. **Port access (4 rows):** `X-13.S3`, `S4`, `S5G` and `S15` need a port-access
+   road scheme in Meath and its funding programme. The Drogheda Port Access
+   Northern Cross Route is Louth's; do not copy RT-35 into X-13 without a Meath
+   scheme.
+3. Release as `0.14.0` when the theme is done: bump `VERSION`, `VERSION_DIR`, the
    README version link, the pinned counts, the changelog and this handoff.
 
 ## Known stale items
@@ -67,7 +71,7 @@ Suggested order for the next session:
   Never put F-numbers, Decision/Scenario numbers or version markers in a note.
 - The migration test compares only rows the coverage research does not own, and
   it admits source prefixes W0-, W1S-, W2S-, W3S-, W6S-, W7S-, W8S-, W9S-,
-  W10S-, W11S- and REO-.
+  W10S-, W11S-, W12S- and REO-.
   Adding a variant to its allow-list pulls legacy rows in: only add a variant
   that never existed in legacy data.
 - `docs/handoff-l4-raci/` is gitignored; no test may depend on it.
@@ -90,6 +94,38 @@ Suggested order for the next session:
 - `coverage_research_wave*.md`, `coverage_research_*.md`: research logs per
   theme; the redrafts are recommendations, not rulings.
 - `scripts/build_transport_raci.py`: single generator for every published file.
+
+## Update 2026-11-30 (0.13.0, funder retags and the ZEVI transition)
+
+- Ten rows ruled; the open register falls from 18 to 8.
+- `RT-26.S15`: the Department's shared micromobility advice note requires
+  operator performance monitoring and data reporting to the council. R=LA-CE;
+  A=LA-CE; C=TP; I=LA-M.
+- `RT-34.S15`: the NTA Infrastructure Equality Guidance provides for an audit
+  report and post-implementation monitoring. R=LA-CE; A=LA-CE; C=NTA; I=LA-M.
+- `AT-02.S15`: the 2015 National Aviation Policy commits the Department to
+  review airport surface access; there is no airport in Meath. R=DAA; A=DoT;
+  C=LA-CE; I=IAA.
+- `X-03.S15`: the executive reviews warden provision; a change to the
+  arrangements is reserved under s.96 RTA 1961. R=LA-CE; A=LA-CE; C=AGS;
+  I=LA-M.
+- `X-09.S3` and `X-09.S15`: public lighting is own-resourced. S3 is A=LA-M
+  through budget adoption; S15 is R=A=LA-CE, C=RMO, I=LA-M. PLEEP is a separate
+  regional capital programme.
+- `X-12.S15`: the Road Safety Plan 2025-2027 provides for an annual review by the
+  Road Safety Working Together Group and a report to the Transportation SPC.
+  R=LA-CE; A=LA-CE; C=RSA; AGS; I=LA-M.
+- `X-16.S15`: the annual report under s.50 LGA 1991 must report development
+  contributions paid or owing and how they were spent (PDA 2024 s.584(12)(b));
+  the report is prepared by the executive and adopted by the members, a reserved
+  function. R=LA-CE; A=LA-M; I=TP.
+- `X-07.S5G` and `X-07.S15`: on 30 March 2026 the infrastructure functions of
+  ZEVI moved to TII, and the Department allocates funding to TII as the
+  Approving Authority for local-authority EV schemes. R=LA-CE; A=TII; I=DoT.
+  The notes on X-07.S1, S3 and S4 are updated for the transition; S3 stays
+  A=DoT because the Department retains the budget.
+- New sources W12S-05 to W12S-09; provisions FR-39 to FR-46; no new variant.
+- Counts: 605 assessed, 8 open, 655 lines.
 
 ## Update 2026-11-30 (0.12.0, the three remaining singles)
 
@@ -218,9 +254,9 @@ Dave ruled decisions 1-4 below: done and released as 0.5.0 (492 assessed, 121 op
 5. Do not copy RT-35 into X-13; reject the X-12.S15 grant-variant split; do not rule RT-33.S15 as drafted. Opus and I agree.
 
 ## Sources still to obtain (by hand)
-- Memorandum on Grants for Regional and Local Roads (RW01/2024) and the RW 03/2026 allocation letter. The monaghan.ie host returns 403. Try other council hosts, gov.ie, lasntg.ie, roadguidelines.ie, rmo.ie. Moves RT-33.S15, X-12.S15, X-09.S5G.
+- Memorandum on Grants for Regional and Local Roads (RW01/2024). RW 03/2026 is indexed but the monaghan.ie host returns 403; try other council hosts, gov.ie, lasntg.ie, roadguidelines.ie, rmo.ie. Moves RT-33.S15.
 - Circular RW 10/2021 (technical approval of structures). Moves RT-03.S5G.
-- ZEVI Local Authority EV Charging Pilot funding terms, and the TII notice of the March 2026 ZEVI transition. Moves X-07.S5G, X-07.S15 and a dated note on X-07.S3 and S4.
+- ZEVI Local Authority EV Charging Pilot funding terms. The TII notice of the March 2026 transition is now W12S-05, and X-07.S5G and S15 are ruled; the pilot terms would only refine the close-out line.
 - The Meath Annual Budget 2026 lines for school wardens (B0801) and public lighting (B05) are now W8S-04.
 
 ## Mechanics learned (how to apply a ruling)

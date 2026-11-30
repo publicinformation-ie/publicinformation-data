@@ -1,6 +1,6 @@
 # Coverage open items: UNVERIFIED and ERROR rows
 
-Updated 2026-11-30 after the port rulings, the funder rulings, the freight and interchange rulings, the compulsory purchase research, the school cycle parking research, the demand-management and air/noise research, the local-plan research, the sibling-line research, the bus stop furniture research, the competing-accountable and policy-owner research, and the three remaining singles. Generated from
+Updated 2026-11-30 after the port rulings, the funder rulings, the freight and interchange rulings, the compulsory purchase research, the school cycle parking research, the demand-management and air/noise research, the local-plan research, the sibling-line research, the bus stop furniture research, the competing-accountable and policy-owner research, the three remaining singles, and the funder retags. Generated from
 `coverage_resolutions.csv` against the original gap list (`public/latest/transport-raci/rows.csv`
 at commit 89a45a94). Nothing here is applied by this file; it is a prioritisation list for Dave.
 
@@ -8,17 +8,17 @@ at commit 89a45a94). Nothing here is applied by this file; it is a prioritisatio
 
 - All 429 original `not assessed` rows have a row-level (or variant-level) outcome in
   `coverage_resolutions.csv`. Activity-level Wave 0 keys were not counted. Missing: 0.
-- Published `rows.csv` coverage equals the master: 595 assessed and 18 not assessed of 613. The
-  18 not-assessed rows are exactly the 18 UNVERIFIED rows below.
+- Published `rows.csv` coverage equals the master: 605 assessed and 8 not assessed of 613. The
+  8 not-assessed rows are exactly the 8 UNVERIFIED rows below.
 - No ERROR outcome exists; every researched row ended ASSIGNED, NO_ROLE or UNVERIFIED.
 
 ## Outcomes over the original 429 rows
 
 | Outcome | Rows |
 |---|---:|
-| ASSIGNED | 295 |
+| ASSIGNED | 305 |
 | NO_ROLE | 116 |
-| UNVERIFIED | 18 |
+| UNVERIFIED | 8 |
 | ERROR | 0 |
 | Total | 429 |
 
@@ -37,47 +37,42 @@ RT-28.S1, S13a, S13b, S14 and S15 are each ruled through their variant keys and 
 | Policy owner unknown | 3 | Competing-accountable and policy research, 2026-11-29. The Department sets walking and cycling design policy and oversees the Cycle Design Manual (RT-12.S1); the 2015 National Aviation Policy puts airport surface-access policy with the Department (AT-02.S1); the making of school warden arrangements is a reserved function, so the members set the local policy (X-03.S1). `coverage_research_competing.md`. Provisions FR-30, FR-34 and FR-35. |
 | Bus stop shelter design and consent route | 6 | Bus stop research, 2026-11-29: the NTA supplies and maintains shelters through its contractor and accepts the shelter design; the council designs the site works, records the exemption basis and screens the works, and makes the s.38 traffic works determination; a single shelter below the EUR 126,000 Part 8 threshold does not need a members' resolution. `coverage_research_bus_stops.md`. Provision FR-28. |
 | Three remaining singles: EV charging land, interchange planning, freight environmental assessment | 3 | Gap-filling research, 2026-11-30. A public charging hub on council land is delivered under the ZEVI lease model, so the council leases its site to the charge point operator; a lease over one year is a section 183 disposal and the members may resolve on it (`X-07.S8`, `W12S-01`, `W12S-02`). The NTA's GDA Transport Strategy measures INT5 and INT6 are the interchange network and investment planning line, and the Navan interchange was funded by the NTA through Project 2040 (`RT-15.S2`, `W12S-04`). For a private freight application the planning authority is the competent authority for EIA and AA at first instance, with the Commission on appeal (`RT-20.S6`, `W12S-03`). Provisions FR-36 to FR-38. |
+| Funder retags and the ZEVI transition | 10 | Funder follow-up, 2026-11-30. Micromobility monitoring (`RT-26.S15`), accessibility audit reporting (`RT-34.S15`), airport surface-access review (`AT-02.S15`), school warden review (`X-03.S15`), development-contribution annual reporting (`X-16.S15`) and road safety plan review (`X-12.S15`) are monitoring or reporting questions, not funder questions. Public lighting is own-resourced (`X-09.S3`, `X-09.S15`), with the Public Lighting Energy Efficiency Project as a separate capital programme. After 30 March 2026 TII is the Approving Authority for local-authority EV schemes and the Department retains the budget (`X-07.S5G`, `X-07.S15`). Provisions FR-39 to FR-46. |
 | Local plan not cited, reserved/executive status unknown | 11 | Local plan research, 2026-11-29. The county development plan sets local freight, parking, local transport network, road asset and port-access road policy, and the members make it by resolution (PDA 2000 s.12(7)); the Road Safety Plan 2025-2027 is adopted by the plenary; the winter service plan is the executive's, with the SPC briefed. The SEA and AA of a plan are carried out by the council as the authority that prepares the plan, with the members adopting the plan. Provisions FR-13 to FR-16. |
 
-## Open rows by missing-evidence theme (largest first)
+## Open rows by missing-evidence theme
 
 | Theme | Rows |
 |---|---:|
-| Funder unknown | 18 |
-| Total | 18 |
+| Port access scheme and funding not sourced | 4 |
+| Gateway or allocation source not evidenced | 3 |
+| Road-condition reporting source not obtained | 1 |
+| Total | 8 |
 
-### Funder unknown (18 rows)
+### Port access scheme and funding not sourced (4 rows)
 
-Evidence that would resolve it: The programme or grant that funds the activity (a funding circular, scheme terms, PQ or annual allocation letter) naming the funding body and approving body.
+Evidence that would resolve it: a port-access road scheme in County Meath and its funding programme. The Drogheda Port Access Northern Cross Route is in Louth and is Louth County Council's scheme; do not copy the RT-35 regional-road grant lines into X-13 without a Meath scheme.
 
-Activities: AT-02 (1), RT-03 (1), RT-17 (1), RT-26 (1), RT-33 (1), RT-34 (1), X-03 (1), X-07 (2), X-09 (3), X-12 (1), X-13 (4), X-16 (1)
+Rows: X-13.S3, X-13.S4, X-13.S5G, X-13.S15
 
-Rows: RT-03.S5G, RT-17.S3, RT-26.S15, RT-33.S15, RT-34.S15, AT-02.S15, X-03.S15, X-07.S5G, X-07.S15, X-09.S3, X-09.S5G, X-09.S15, X-12.S15, X-13.S3, X-13.S4, X-13.S5G, X-13.S15, X-16.S15
-
-Ruled 2026-11-29 (`coverage_research_funder.md`, `coverage_research_funder_review.md`): RT-35.S5G, RT-01.S15, RT-39.S15 (DoT Inspectorate verification variant), RT-36.S15 and RT-25.S15 (other national roads variant; the national managed roads variant is not assessed). The three singles outside this theme were ruled on 2026-11-30; see the closed-theme table above.
-
-Per-row status after the funder research (detail in `coverage_research_funder.md` and the independent review `coverage_research_funder_review.md`; Opus recommendations are not rulings):
+### Gateway or allocation source not evidenced (3 rows)
 
 | Row | State | What is needed |
 |---|---|---|
-| RT-03.S5G | Hold | Text of DoT circular RW 10/2021 naming the technical acceptance authority by structure category and cost band. Expect variants. |
-| RT-17.S3 | Hold | An NTA or DoT allocation to a Meath network or service planning study. |
-| RT-26.S15 | Hold, retag | Meath micromobility bye-laws or an operator reporting clause. Not a funder question. |
-| RT-34.S15 | Hold, retag | Now that S5 is ruled (the council audits its own infrastructure), the row means who reviews and reports the audit findings. Not a funder question. |
-| RT-33.S15 | Hold, retag | Not grant verification (that is RT-02.S15). Means road-condition reporting (PSCI, MapRoad); needs the Memorandum RW01/2024. |
-| AT-02.S15 | Hold, retag | AT-02 is strategic planning with no Meath airport. Who monitors an airport surface-access strategy; consider the AT-01 NO_ROLE pattern. |
-| X-03.S15 | Hold, retag | Who reviews warden provision. |
-| X-09.S3, X-09.S15 | Hold | A funder for public lighting; revenue lighting is own-resourced, so consider the own-resource shape used for X-03.S3. |
-| X-09.S5G | Hold | A sourced capital lighting programme. Revenue lighting is own-resourced (Budget 2026 B05: EUR 4.59m spend, EUR 23 income). |
-| X-12.S15 | Hold | The Meath road safety plan and its monitoring. Do not split a grant variant; RT-35 already covers safety works. |
-| X-13.S3, S4, S5G, S15 | Hold, retag | A port-access road scheme in Meath and its funding programme. Do not copy RT-35. |
-| X-07.S5G, X-07.S15 | Hold | ZEVI pilot funding terms, and whether TII took over pilot approval in March 2026. |
-| X-16.S15 | Hold | A source for annual reporting of development contributions and who is Accountable. |
+| RT-03.S5G | Hold | Text of DoT circular RW 10/2021 naming the technical acceptance authority by structure category and cost band. The TII Rural Cycleway Design lists the circular, and the DoT regional and local roads deck confirms that the approval route varies by cost, category and design-and-build, but neither names the accepting body. |
+| RT-17.S3 | Hold | An NTA or DoT allocation to a Meath network or service planning study. The Navan Local Transport Plan is being prepared under the NTA's Area Based Transport Assessment process, but no source shows who funds the plan itself. |
+| X-09.S5G | Hold | The approval route for a capital lighting programme. The Public Lighting Energy Efficiency Project is now sourced: Climate Action Fund support, TII and local-authority borrowing, the Eastern Region led by Kilkenny County Council, and Road Management Office reporting support (W12S-09). No Meath-specific gateway decision or approval authority is evidenced. |
 
-Rulings still to take (see `reference/transport-raci/handoff_funder_followup.md`):
+### Road-condition reporting source not obtained (1 row)
 
-- Ruled 2026-11-29 (0.5.0): STAGE NOT ENGAGED kept to statute-excluded stages (RL-02.S7a assigned; RT-01.S7a split into TII-works and Part 8 variants); X-03.S3 assigned (R=LA-CE, A=LA-M via budget adoption, LGA 2001 ss.103(7), 131(2)(c)); X-09.S3 and X-09.S15 reopened to UNVERIFIED; B7 boundary for RT-36.S15 confirmed.
+| Row | State | What is needed |
+|---|---|---|
+| RT-33.S15 | Hold | The Memorandum on Grants for Regional and Local Roads (RW01/2024) for the PSCI road-condition reporting requirement. DoT verification through MapRoad and the 5% compliance examination is otherwise sourced (S72; W8S-03). |
+
+Rulings taken (see `reference/transport-raci/handoff_funder_followup.md`):
+
+- Ruled 2026-11-30 (0.13.0): the ten funder retags. `RT-26.S15` (operator monitoring and data reporting), `RT-34.S15` (accessibility audit report), `AT-02.S15` (airport surface-access review), `X-03.S15` (warden review), `X-12.S15` (road safety plan review) and `X-16.S15` (development-contribution annual report) are monitoring or reporting lines. `X-09.S3` and `X-09.S15` are own-resource lighting lines. `X-07.S5G` and `X-07.S15` follow the March 2026 transfer of ZEVI infrastructure functions to TII.
+- Ruled 2026-11-29 (0.5.0): STAGE NOT ENGAGED kept to statute-excluded stages (RL-02.S7a assigned; RT-01.S7a split into TII-works and Part 8 variants); X-03.S3 assigned (R=LA-CE, A=LA-M via budget adoption, LGA 2001 ss.103(7), 131(2)(c)); B7 boundary for RT-36.S15 confirmed.
 - RT-02.S3 own-resources variant is not changed: its roles come from the handoff, so the A line there still needs a handoff-level correction.
-- Dated note on X-07.S3 and X-07.S4 (ZEVI functions moved to TII in March 2026). Do not re-rule yet.
 - Correct the W2-27 rationale text, which says no DoT gate was evidenced although S72 was registered.
 - RT-25.S15 national managed roads variant and RT-39.S15 own-resource and national-road winter work are not assessed.

@@ -48,7 +48,7 @@ from src.lib.transport_raci.model import (  # noqa: E402
     Party,
 )
 
-VERSION = "0.12.0"
+VERSION = "0.13.0"
 BASE = "https://data.publicinformation.ie"
 NS = f"{BASE}/ns"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
@@ -56,7 +56,7 @@ DATASET_ID = f"{BASE}/dataset/transport-raci"
 VOCAB_DIR = REPO / "public" / "vocabularies"
 NS_DIR = REPO / "public" / "ns"
 LATEST_DIR = REPO / "public" / "latest" / "transport-raci"
-VERSION_DIR = REPO / "public" / "v0.12.0" / "transport-raci"
+VERSION_DIR = REPO / "public" / "v0.13.0" / "transport-raci"
 CATALOG = REPO / "public" / "catalog" / "dataset-transport-raci.ttl"
 MASTER = MASTER_DIR
 MEATH_URI = f"{BASE}/body/meath-county-council"
@@ -1056,7 +1056,7 @@ def build_llms(master: Master) -> str:
 - [Wide reading view]({BASE}/latest/transport-raci/raci-wide.csv)
 - [Coverage rows]({BASE}/latest/transport-raci/rows.csv)
 - [Assignments]({BASE}/latest/transport-raci/assignments.csv)
-- [Version 0.12.0]({BASE}/v0.12.0/transport-raci/README.md)
+- [Version 0.13.0]({BASE}/v0.13.0/transport-raci/README.md)
 - [Version 0.10.0]({BASE}/v0.10.0/transport-raci/README.md)
 - [Version 0.9.0]({BASE}/v0.9.0/transport-raci/README.md)
 - [Version 0.8.0]({BASE}/v0.8.0/transport-raci/README.md)
