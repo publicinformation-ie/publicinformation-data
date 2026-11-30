@@ -16,7 +16,7 @@ from src.lib.transport_raci.model import INTERNAL_REF, LEAK_REF
 REPO = Path(__file__).resolve().parent.parent
 PUBLIC = REPO / "public"
 LATEST = PUBLIC / "latest" / "transport-raci"
-VERSIONED = PUBLIC / "v0.13.1" / "transport-raci"
+VERSIONED = PUBLIC / "v0.14.0" / "transport-raci"
 SCOPE = (
     "The assignments have been analysed for Meath County Council only. They "
     "may differ for other councils. Meath is in the Greater Dublin Area.")
@@ -54,10 +54,10 @@ def test_every_assignment_is_scoped_to_meath() -> None:
 def test_coverage_totals_and_a_not_assessed_row() -> None:
     rows = read_csv(LATEST / "rows.csv")
     assert len(rows) == 613
-    assert sum(1 for row in rows if row["coverage"] == "assessed") == 605
-    assert sum(1 for row in rows if row["coverage"] == "not assessed") == 8
+    assert sum(1 for row in rows if row["coverage"] == "Assessed") == 605
+    assert sum(1 for row in rows if row["coverage"] == "Not assessed") == 8
     gap = next(row for row in rows if row["row_id"] == "RT-17.S3")
-    assert gap["coverage"] == "not assessed"
+    assert gap["coverage"] == "Not assessed"
     assert gap["assessed_lines"] == "0"
 
 
@@ -66,8 +66,80 @@ def test_wide_view_reads_the_expected_line() -> None:
     assert len(wide) == 655
     line = next(row for row in wide if row["row_id"] == "RT-09.S12")
     assert line["A"] == (
-        "the Chief Executive and executive of Meath County Council")
-    assert line["evidence"] == "set by law"
+        "Chief Executive and executive of Meath County Council")
+    assert line["evidence"] == "Set by law"
+
+
+def test_rows_and_wide_view_carry_the_primary_grouping_cofog_class() -> None:
+    row = next(row for row in read_csv(LATEST / "rows.csv")
+               if row["row_id"] == "RT-02.S2")
+    expected = ("RT1", "04.5.1", "Road transport")
+    assert (row["grouping_id"], row["cofog_code"], row["cofog_label"]) == expected
+    line = next(row for row in read_csv(LATEST / "raci-wide.csv")
+                if row["assignment_id"] == "RT-02.S2")
+    assert (line["grouping_id"], line["cofog_code"], line["cofog_label"]) == expected
+
+
+def test_a_grouping_without_a_cofog_class_leaves_the_cells_empty() -> None:
+    # X7 has no COFOG class in the master; the build must not invent one.
+    lines = [row for row in read_csv(LATEST / "raci-wide.csv")
+             if row["grouping_id"] == "X7"]
+    assert lines
+    assert {(row["cofog_code"], row["cofog_label"]) for row in lines} == {("", "")}
+
+
+def test_wide_view_puts_row_id_first_and_keeps_assignment_id_unique() -> None:
+    with (LATEST / "raci-wide.csv").open(encoding="utf-8", newline="") as handle:
+        header = next(csv.reader(handle))
+    assert header[:2] == ["row_id", "assignment_id"]
+    wide = read_csv(LATEST / "raci-wide.csv")
+    assert len({row["assignment_id"] for row in wide}) == len(wide)
+    assert any(row["row_id"] != row["assignment_id"] for row in wide)
+
+
+PROPER_NAMES_IN_LOWER_CASE = {"daa", "daa plc"}
+# A label may open with a legal section reference ("s.38 route"); the
+# citation keeps its own form.
+SECTION_REFERENCE = re.compile(r"^ss?\.\d")
+
+
+def _starts_with_capital(value: str) -> bool:
+    return (value in PROPER_NAMES_IN_LOWER_CASE
+            or bool(SECTION_REFERENCE.match(value))
+            or value[:1].isupper() or value[:1].isdigit())
+
+
+def test_human_readable_labels_start_with_a_capital() -> None:
+    wide = read_csv(LATEST / "raci-wide.csv")
+    values = [(column, row[column]) for row in wide
+              for column in ("activity", "cofog_label", "stage", "variant",
+                             "evidence", "jurisdiction") if row[column]]
+    for row in wide:
+        for role in ("R", "A", "C", "I"):
+            values += [(role, party) for party in row[role].split("; ") if party]
+    for row in read_csv(LATEST / "rows.csv"):
+        values += [("coverage", row["coverage"])]
+        if row["cofog_label"]:
+            values.append(("cofog_label", row["cofog_label"]))
+    values += [("variants.label", row["label"])
+               for row in read_csv(LATEST / "variants.csv")]
+    for name in ("transport-raci-party", "raci-evidence-level"):
+        concepts = json.loads((PUBLIC / "vocabularies" / f"{name}.json")
+                              .read_text(encoding="utf-8"))["concepts"]
+        for concept in concepts:
+            for field in ("name", "plain_label"):
+                values.append((f"{name}.{field}", concept[field]))
+    bad = sorted({(column, value) for column, value in values
+                  if not _starts_with_capital(value)})
+    assert bad == []
+
+
+def test_no_party_cell_starts_with_an_article() -> None:
+    for row in read_csv(LATEST / "raci-wide.csv"):
+        for role in ("R", "A", "C", "I"):
+            for party in filter(None, row[role].split("; ")):
+                assert not party.lower().startswith("the "), (
+                    row["assignment_id"], role, party)
 
 
 def test_json_and_csv_tables_agree() -> None:
@@ -154,13 +226,13 @@ def test_organ_labels_name_the_council_from_the_jurisdiction() -> None:
                          .read_text(encoding="utf-8"))
     labels = {concept["notation"]: concept["plain_label"]
               for concept in parties["concepts"]}
-    assert labels["LA-M"] == "the elected members of the council"
-    assert labels["LA-CE"] == "the Chief Executive and executive of the council"
+    assert labels["LA-M"] == "Elected members of the council"
+    assert labels["LA-CE"] == "Chief Executive and executive of the council"
     for concept in parties["concepts"]:
         assert "Meath" not in concept["plain_label"]
     wide = {row["assignment_id"]: row
             for row in read_csv(LATEST / "raci-wide.csv")}
-    assert wide["RT-24.S13a"]["A"] == "the elected members of Meath County Council"
+    assert wide["RT-24.S13a"]["A"] == "Elected members of Meath County Council"
 
 
 def test_catalogue_download_urls_are_versioned() -> None:
@@ -174,7 +246,7 @@ def test_catalogue_download_urls_are_versioned() -> None:
     assert len(downloads) == 9
     for url in downloads:
         assert url.startswith(
-            "https://data.publicinformation.ie/v0.13.1/transport-raci/"), url
+            "https://data.publicinformation.ie/v0.14.0/transport-raci/"), url
         relative = url.removeprefix("https://data.publicinformation.ie/")
         assert (PUBLIC / relative).exists(), url
     for url in access:
@@ -294,7 +366,7 @@ def test_catalogue_parses_with_provenance() -> None:
     assert list(graph.objects(dataset, DCTERMS.license)) == [
         rdflib.URIRef("https://creativecommons.org/licenses/by/4.0/")]
     assert [str(value) for value in graph.objects(dataset, OWL.versionInfo)] == [
-        "0.13.1"]
+        "0.14.0"]
     assert list(graph.objects(
         dataset, rdflib.URIRef("http://www.w3.org/ns/adms#status")))
     derived = {str(value) for value in graph.objects(

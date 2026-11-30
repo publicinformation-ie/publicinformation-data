@@ -6,7 +6,7 @@
     a skos:ConceptScheme ;
     dct:title "Transport RACI parties"@en ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.13.1" ;
+    owl:versionInfo "0.14.0" ;
     skos:hasTopConcept <https://data.publicinformation.ie/ns/transport-raci-party#DoT>, <https://data.publicinformation.ie/ns/transport-raci-party#NTA>, <https://data.publicinformation.ie/ns/transport-raci-party#TII>, <https://data.publicinformation.ie/ns/transport-raci-party#DHLGH>, <https://data.publicinformation.ie/ns/transport-raci-party#DoE>, <https://data.publicinformation.ie/ns/transport-raci-party#DRCD>, <https://data.publicinformation.ie/ns/transport-raci-party#ACP>, <https://data.publicinformation.ie/ns/transport-raci-party#LA-M>, <https://data.publicinformation.ie/ns/transport-raci-party#LA-CE>, <https://data.publicinformation.ie/ns/transport-raci-party#RMO>, <https://data.publicinformation.ie/ns/transport-raci-party#WI>, <https://data.publicinformation.ie/ns/transport-raci-party#OPS>, <https://data.publicinformation.ie/ns/transport-raci-party#DA>, <https://data.publicinformation.ie/ns/transport-raci-party#AT>, <https://data.publicinformation.ie/ns/transport-raci-party#SCH>, <https://data.publicinformation.ie/ns/transport-raci-party#PP>, <https://data.publicinformation.ie/ns/transport-raci-party#TP>, <https://data.publicinformation.ie/ns/transport-raci-party#AGS>, <https://data.publicinformation.ie/ns/transport-raci-party#RSA>, <https://data.publicinformation.ie/ns/transport-raci-party#HSE>, <https://data.publicinformation.ie/ns/transport-raci-party#prescribed-bodies>, <https://data.publicinformation.ie/ns/transport-raci-party#IE>, <https://data.publicinformation.ie/ns/transport-raci-party#CRR>, <https://data.publicinformation.ie/ns/transport-raci-party#IAA>, <https://data.publicinformation.ie/ns/transport-raci-party#DAA>, <https://data.publicinformation.ie/ns/transport-raci-party#DPC>, <https://data.publicinformation.ie/ns/transport-raci-party#MARA>, <https://data.publicinformation.ie/ns/transport-raci-party#EPA>, <https://data.publicinformation.ie/ns/transport-raci-party#FOP> .
 
 <https://data.publicinformation.ie/ns/transport-raci-party#DoT>
@@ -15,7 +15,7 @@
     skos:prefLabel "Department of Transport"@en ;
     skos:definition "Policy; Exchequer funding; national default speed limits and their commencement."@en ;
     skos:exactMatch <https://data.publicinformation.ie/body/department-of-transport> ;
-    skos:altLabel "the Department of Transport"@en ;
+    skos:altLabel "Department of Transport"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -25,7 +25,7 @@
     skos:prefLabel "National Transport Authority"@en ;
     skos:definition "Approving Authority for NTA-funded projects; allocates active travel funding; responsible for TFI Local Link and TFI Bikes; applicant and delivery body for BusConnects."@en ;
     skos:exactMatch <https://data.publicinformation.ie/body/national-transport-authority-nta> ;
-    skos:altLabel "the National Transport Authority"@en ;
+    skos:altLabel "National Transport Authority"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -45,7 +45,7 @@
     skos:prefLabel "Department of Housing, Local Government and Heritage"@en ;
     skos:definition "Planning legislation, Part 8 / s.159 procedure, other capital funds."@en ;
     skos:exactMatch <https://data.publicinformation.ie/body/department-of-housing-local-government-and-heritage> ;
-    skos:altLabel "the Department of Housing, Local Government and Heritage"@en ;
+    skos:altLabel "Department of Housing, Local Government and Heritage"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -55,7 +55,7 @@
     skos:prefLabel "Department of Education"@en ;
     skos:definition "Safe Routes to School co-sponsor."@en ;
     skos:exactMatch <https://data.publicinformation.ie/body/department-of-education-and-youth> ;
-    skos:altLabel "the Department of Education"@en ;
+    skos:altLabel "Department of Education"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -65,7 +65,7 @@
     skos:prefLabel "Department of Rural and Community Development"@en ;
     skos:definition "Non-transport funding of transport assets (RRDF, ORIS)."@en ;
     skos:exactMatch <https://data.publicinformation.ie/body/department-of-rural-and-community-development-and-the-gaeltacht> ;
-    skos:altLabel "the Department of Rural and Community Development"@en ;
+    skos:altLabel "Department of Rural and Community Development"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -84,7 +84,7 @@
     skos:notation "LA-M" ;
     skos:prefLabel "LA – elected members (plenary or Municipal District)"@en ;
     skos:definition "Reserved functions: Part 8 resolutions, bye-laws, special speed limits, taking-in-charge orders, Schedule of MD Works, development contribution schemes."@en ;
-    skos:altLabel "the elected members of the council"@en ;
+    skos:altLabel "Elected members of the council"@en ;
     skos:scopeNote "Kind: organ"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -93,7 +93,7 @@
     skos:notation "LA-CE" ;
     skos:prefLabel "LA – Chief Executive and executive"@en ;
     skos:definition "Executive functions: s.38 schemes, road opening licences, closure orders, road works speed limit orders, planning decisions, procurement, maintenance."@en ;
-    skos:altLabel "the Chief Executive and executive of the council"@en ;
+    skos:altLabel "Chief Executive and executive of the council"@en ;
     skos:scopeNote "Kind: organ"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -102,7 +102,7 @@
     skos:notation "RMO" ;
     skos:prefLabel "Road Management Office / CCMA shared service"@en ;
     skos:definition "Runs MapRoad and MapRoad Roadworks Licensing; national licence fees."@en ;
-    skos:altLabel "the Road Management Office"@en ;
+    skos:altLabel "Road Management Office"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -121,7 +121,7 @@
     skos:notation "OPS" ;
     skos:prefLabel "Public transport operators"@en ;
     skos:definition "Bus and Local Link operators; consulted on stops, priority and routes."@en ;
-    skos:altLabel "public transport operators"@en ;
+    skos:altLabel "Public transport operators"@en ;
     skos:scopeNote "Kind: category"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -130,7 +130,7 @@
     skos:notation "DA" ;
     skos:prefLabel "Delivery agents"@en ;
     skos:definition "Consultants, contractors, service operators under contract (Responsible only); Regional Design Offices; TFI Local Link Transport Co-ordination Units."@en ;
-    skos:altLabel "delivery agents"@en ;
+    skos:altLabel "Delivery agents"@en ;
     skos:scopeNote "Kind: category"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -148,7 +148,7 @@
     skos:notation "SCH" ;
     skos:prefLabel "Schools / Boards of Management"@en ;
     skos:definition "SRTS applicants and partners; owners of school grounds."@en ;
-    skos:altLabel "schools and boards of management"@en ;
+    skos:altLabel "Schools and boards of management"@en ;
     skos:scopeNote "Kind: category"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -157,7 +157,7 @@
     skos:notation "PP" ;
     skos:prefLabel "Programme partners"@en ;
     skos:definition "Other partners, e.g. Fáilte Ireland."@en ;
-    skos:altLabel "programme partners"@en ;
+    skos:altLabel "Programme partners"@en ;
     skos:scopeNote "Kind: category"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -166,7 +166,7 @@
     skos:notation "TP" ;
     skos:prefLabel "Third parties"@en ;
     skos:definition "Utilities, developers, event organisers, landowners and the public. Accountable only under B14."@en ;
-    skos:altLabel "third parties"@en ;
+    skos:altLabel "Third parties"@en ;
     skos:scopeNote "Kind: category"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -176,7 +176,7 @@
     skos:prefLabel "An Garda Síochána"@en ;
     skos:definition "The national police service."@en ;
     skos:exactMatch <https://data.publicinformation.ie/body/an-garda-siochana> ;
-    skos:altLabel "the Gardaí"@en ;
+    skos:altLabel "Gardaí"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -186,7 +186,7 @@
     skos:prefLabel "Road Safety Authority"@en ;
     skos:definition "The national road safety body."@en ;
     skos:exactMatch <https://data.publicinformation.ie/body/road-safety-authority> ;
-    skos:altLabel "the Road Safety Authority"@en ;
+    skos:altLabel "Road Safety Authority"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -196,7 +196,7 @@
     skos:prefLabel "Health Service Executive"@en ;
     skos:definition "The national public health service."@en ;
     skos:exactMatch <https://data.publicinformation.ie/body/health-service-executive> ;
-    skos:altLabel "the Health Service Executive"@en ;
+    skos:altLabel "Health Service Executive"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -205,7 +205,7 @@
     skos:notation "prescribed-bodies" ;
     skos:prefLabel "Prescribed bodies"@en ;
     skos:definition "Statutory consultees under the Part 8 regulations."@en ;
-    skos:altLabel "prescribed bodies"@en ;
+    skos:altLabel "Prescribed bodies"@en ;
     skos:scopeNote "Kind: category"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -225,7 +225,7 @@
     skos:prefLabel "Commission for Railway Regulation"@en ;
     skos:definition "Independent regulator of railway safety and certification for railways and urban rail systems."@en ;
     skos:exactMatch <https://data.publicinformation.ie/body/commission-for-railway-regulation> ;
-    skos:altLabel "the Commission for Railway Regulation"@en ;
+    skos:altLabel "Commission for Railway Regulation"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -235,7 +235,7 @@
     skos:prefLabel "Irish Aviation Authority"@en ;
     skos:definition "Safety regulator for civil aviation; licenses aerodromes and air carriers."@en ;
     skos:exactMatch <https://data.publicinformation.ie/body/irish-aviation-authority> ;
-    skos:altLabel "the Irish Aviation Authority"@en ;
+    skos:altLabel "Irish Aviation Authority"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -265,7 +265,7 @@
     skos:prefLabel "Maritime Area Regulatory Authority"@en ;
     skos:definition "Marine regulator: grants maritime area consents and maritime usage licences under the Maritime Area Planning Act 2021."@en ;
     skos:exactMatch <https://data.publicinformation.ie/body/maritime-area-regulatory-authority> ;
-    skos:altLabel "the Maritime Area Regulatory Authority"@en ;
+    skos:altLabel "Maritime Area Regulatory Authority"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -275,7 +275,7 @@
     skos:prefLabel "Environmental Protection Agency"@en ;
     skos:definition "National authority for environmental noise and competent authority for ambient air quality."@en ;
     skos:exactMatch <https://data.publicinformation.ie/body/environmental-protection-agency-epa> ;
-    skos:altLabel "the Environmental Protection Agency"@en ;
+    skos:altLabel "Environmental Protection Agency"@en ;
     skos:scopeNote "Kind: body"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .
 
@@ -284,6 +284,6 @@
     skos:notation "FOP" ;
     skos:prefLabel "Freight and logistics operators"@en ;
     skos:definition "Private hauliers, logistics firms and operators of freight and HGV facilities (truck stops, freight hubs, logistics parks). Responsible or Consulted only; Accountable is a third party under B14."@en ;
-    skos:altLabel "freight and logistics operators"@en ;
+    skos:altLabel "Freight and logistics operators"@en ;
     skos:scopeNote "Kind: category"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-raci-party> .

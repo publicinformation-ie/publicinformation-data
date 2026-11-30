@@ -47,6 +47,7 @@ from src.lib.transport_raci import (  # noqa: E402
 )
 from src.lib.transport_raci.validate import (  # noqa: E402
     ACTIVITY_STATUSES,
+    COFOG_PATH,
     COFOG_STATUSES,
     ROLES,
 )
@@ -59,7 +60,7 @@ from src.lib.transport_raci.model import (  # noqa: E402
     Party,
 )
 
-VERSION = "0.13.1"
+VERSION = "0.14.0"
 BASE = "https://data.publicinformation.ie"
 NS = f"{BASE}/ns"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
@@ -123,6 +124,14 @@ NO_LOCAL_AUTHORITY_ROLE_DOC = (
 ROLE_EVIDENCE_DOC = (
     "Evidence for this role. It is the evidence of the assignment line "
     "unless a ruling set a different evidence for this role.")
+
+
+GROUPING_ID_DOC = "ID of the primary grouping of the transport activity."
+COFOG_CODE_DOC = ("COFOG 1999 class of the primary grouping, as in the "
+                  "cofog-1999 vocabulary. Empty when the grouping has no "
+                  "COFOG class.")
+COFOG_LABEL_DOC = ("Label of the COFOG 1999 class, from the cofog-1999 "
+                   "vocabulary. Empty when the grouping has no COFOG class.")
 
 
 def _doc(description: str, datatype: str = "string", required: bool = False,
@@ -206,8 +215,11 @@ COLUMN_DOCS: dict[str, dict[str, dict[str, Any]]] = {
         "stage": _doc(
             "URI of the lifecycle stage in the transport-stage vocabulary.",
             "uri", True),
+        "grouping_id": _doc(GROUPING_ID_DOC, required=True),
+        "cofog_code": _doc(COFOG_CODE_DOC),
+        "cofog_label": _doc(COFOG_LABEL_DOC),
         "coverage": _doc(
-            "Whether the row has been assessed: assessed or not assessed.",
+            "Whether the row has been assessed: Assessed or Not assessed.",
             required=True),
         "assessed_lines": _doc(
             "Number of assessed lines on the row. Zero where the row is not "
@@ -221,6 +233,9 @@ COLUMN_DOCS: dict[str, dict[str, dict[str, Any]]] = {
         "activity_id": _doc("ID of the transport activity.", required=True),
         "activity": _doc("Plain name of the transport activity.",
                          required=True),
+        "grouping_id": _doc(GROUPING_ID_DOC, required=True),
+        "cofog_code": _doc(COFOG_CODE_DOC),
+        "cofog_label": _doc(COFOG_LABEL_DOC),
         "stage_id": _doc("ID of the lifecycle stage.", required=True),
         "stage": _doc("Plain name of the lifecycle stage.", required=True),
         "variant": _doc(
@@ -440,7 +455,7 @@ def terms_for(master: Master) -> dict[str, list[dict[str, Any]]]:
         "description": (
             "A generated coverage state: the activity x stage row has no "
             "assessment. It is never stored on an assignment."),
-        "plain_label": "not yet assessed",
+        "plain_label": "Not yet assessed",
         "coverage_state": True,
     })
 
@@ -711,6 +726,16 @@ def party_label(party: Party | None, party_id: str, council: str) -> str:
     return party.plain_label.replace(COUNCIL_PLACEHOLDER, council)
 
 
+def load_cofog_labels(path: Path = COFOG_PATH) -> dict[str, str]:
+    """COFOG code to label, read from the published vocabulary at build time.
+
+    The master stores COFOG codes only; labels are joined here so the
+    generated CSVs can carry them without the master copying COFOG.
+    """
+    payload = json.loads(Path(path).read_text(encoding="utf-8"))
+    return {concept["code"]: concept["label"] for concept in payload["concepts"]}
+
+
 def dataset_tables(master: Master) -> dict[str, tuple[list[str], list[list[object]]]]:
     groupings = {grouping.grouping_id: grouping
                  for grouping in master.groupings}
@@ -720,6 +745,16 @@ def dataset_tables(master: Master) -> dict[str, tuple[list[str], list[list[objec
     jurisdictions = {jurisdiction.public_body_uri: jurisdiction
                      for jurisdiction in master.jurisdictions}
     sources = master.sources_by_id()
+    cofog_labels = load_cofog_labels()
+    primary_grouping = {link.activity_id: groupings[link.grouping_id]
+                        for link in master.activity_groupings
+                        if link.is_primary}
+
+    def cofog_cells(activity_id: str) -> list[str]:
+        grouping = primary_grouping[activity_id]
+        code = grouping.cofog_class
+        return [grouping.grouping_id, code, cofog_labels[code] if code else ""]
+
     roles_by_assignment: dict[str, list] = {}
     for role in master.assignment_roles:
         roles_by_assignment.setdefault(role.assignment_id, []).append(role)
@@ -778,9 +813,11 @@ def dataset_tables(master: Master) -> dict[str, tuple[list[str], list[list[objec
 
     rows = generate_rows(master)
     tables["rows"] = (
-        ["row_id", "activity", "stage", "coverage", "assessed_lines"],
+        ["row_id", "activity", "grouping_id", "cofog_code", "cofog_label",
+         "stage", "coverage", "assessed_lines"],
         [[row.row_id, f"{NS}/transport-activity#{row.activity_id}",
-          f"{NS}/transport-stage#{row.stage_id}", row.coverage,
+          *cofog_cells(row.activity_id),
+          f"{NS}/transport-stage#{row.stage_id}", row.coverage.capitalize(),
           row.assessed_lines]
          for row in rows],
     )
@@ -816,9 +853,10 @@ def dataset_tables(master: Master) -> dict[str, tuple[list[str], list[list[objec
         jurisdiction = jurisdictions[assignment.applies_to]
         cited = source_links.get(assignment.assignment_id, [])
         wide_rows.append([
-            assignment.assignment_id,
             f"{assignment.activity_id}.{assignment.stage_id}",
+            assignment.assignment_id,
             assignment.activity_id, activity.public_name,
+            *cofog_cells(assignment.activity_id),
             assignment.stage_id, stage.public_name,
             variant.label if variant else "",
             level.plain_label,
@@ -829,8 +867,8 @@ def dataset_tables(master: Master) -> dict[str, tuple[list[str], list[list[objec
             flag_cell(derived_flag(master, assignment.assignment_id)),
         ])
     tables["raci-wide"] = (
-        ["assignment_id", "row_id", "activity_id", "activity", "stage_id",
-         "stage", "variant", "evidence", "jurisdiction", "R", "A", "C", "I",
+        ["row_id", "assignment_id", "activity_id", "activity", "grouping_id",
+         "cofog_code", "cofog_label", "stage_id", "stage", "variant", "evidence", "jurisdiction", "R", "A", "C", "I",
          "sources", "public_note", "no_local_authority_role"],
         wide_rows,
     )
@@ -1415,8 +1453,9 @@ def build_llms(master: Master) -> str:
 
 1. Read the activity from the JSON (nested activity → stage → assignment) or
    filter `raci-wide.csv` by activity and stage.
-2. Check the row's `coverage`. `not assessed` means the model has not assessed
-   it; say so and do not invent a role.
+2. Check the row's `coverage`. `Not assessed` in `rows.csv` (`not assessed`
+   in the JSON) means the model has not assessed it; say so and do not invent
+   a role.
 3. Read the roles from `A`, `R`, `C` and `I`. A is the Accountable party.
 4. State the evidence in plain words from the `evidence` column.
 5. Read `no_local_authority_role` (`true` / `false` / `null` in the JSON;

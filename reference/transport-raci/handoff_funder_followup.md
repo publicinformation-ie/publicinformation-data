@@ -1,8 +1,10 @@
 # Handoff: transport RACI coverage research
 
-Last updated 2026-11-30. Repo `publicinformation-data`, branch `main`. Published
-release `transport-raci 0.13.0`, built from this working tree, committed as
-`329c8642` and pushed to `origin/main`.
+Last updated 2026-11-30. Repo `publicinformation-data`. Release
+`transport-raci 0.14.0` (reader feedback: COFOG columns, `row_id` first,
+labels without "the" and capitalised, plain-English notes) is built and
+committed on branch `raci-reader-feedback`, not yet merged or pushed. The last
+published release is `0.13.1` on `main`.
 
 ## Start here
 
@@ -15,15 +17,20 @@ release `transport-raci 0.13.0`, built from this working tree, committed as
   ```bash
   uv run python scripts/build_transport_raci.py
   uv run python scripts/build_transport_raci.py --check
-  uv run pytest tests/ -q          # 757 pass
+  uv run pytest tests/ -q          # 786 pass
+  uv run python scripts/check_transport_raci_public_notes.py   # 0 problems
   ```
+- Notes are plain English since 0.14.0. A note the migration owns is
+  rewritten through `plain_notes.csv` (`assignment_id,original,note`), not by
+  editing `assignments.csv`; a note added by coverage research is edited in
+  place. Keep `note` and `public_note` equal unless `public_text.csv` covers it.
 - Rulings are hand edits to the CSVs in this directory. A release bumps
   `VERSION`, `VERSION_DIR` and the README version link in
   `scripts/build_transport_raci.py`, and the pinned counts in
   `tests/test_transport_raci_master.py`, `test_transport_raci_dataset.py` and
   `test_transport_raci_vocabularies.py`.
-- Release state: `0.13.0` is built, `--check` is clean and the full suite passes
-  (757). `public/latest/` and `public/v0.13.0/` match the committed master. A
+- Release state: `0.14.0` is built, `--check` is clean and the full suite passes
+  (786). `public/latest/` and `public/v0.14.0/` match the committed master. A
   new session does not need to rebuild unless it changes the master.
 
 ## What is left (8 rows)

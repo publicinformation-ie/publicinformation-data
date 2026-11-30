@@ -17,12 +17,13 @@ internal reference is published only through a reviewed entry in
 ``public_text.csv``; the original text stays in the master. Re-running with
 both committed inputs reproduces every output byte for byte.
 
-Five committed human inputs sit beside the master and are read, never
+Six committed human inputs sit beside the master and are read, never
 written (except the two that are master tables and are written back
 unchanged): ``migration_resolutions.csv`` (rulings on logged role errors, each
 optionally with its own evidence and sources), ``public_text.csv`` (reviewed
 public copies of prose), ``corrections.csv`` (corrections to handoff facts that
-are not role errors), ``added_sources.csv`` (sources the handoff lacks) and the
+are not role errors), ``plain_notes.csv`` (plain-English rewrites of
+assignment notes), ``added_sources.csv`` (sources the handoff lacks) and the
 ``EXTRA_PARTIES`` below. A correction or ruling that no longer matches the
 handoff fails the run.
 
@@ -98,19 +99,19 @@ def find_cofog_code(value: str) -> str:
 
 EVIDENCE_LEVELS = [
     EvidenceLevel(
-        "statute", "Statute", "set by law",
+        "statute", "Statute", "Set by law",
         "The role is set by statute."),
     EvidenceLevel(
-        "source", "Source", "stated in official guidance or observed practice",
+        "source", "Source", "Stated in official guidance or observed practice",
         "The role is stated in official guidance or observed in practice."),
     EvidenceLevel(
         "default-s149-4", "Default (s.149(4))",
-        "assumed by default (an executive function because it is not reserved "
+        "Assumed by default (an executive function because it is not reserved "
         "to elected members)",
         "The role is assumed from the s.149(4) Local Government Act 2001 "
         "default for executive functions."),
     EvidenceLevel(
-        "unverified", "UNVERIFIED", "not yet confirmed",
+        "unverified", "Unverified", "Not yet confirmed",
         "The role is recorded but has not been confirmed."),
 ]
 
@@ -123,50 +124,50 @@ EVIDENCE_MAP = {
 
 # kind, plain label, public-bodies URI, parent party
 PARTY_META: dict[str, tuple[str, str, str, str]] = {
-    "DoT": ("body", "the Department of Transport",
+    "DoT": ("body", "Department of Transport",
             "https://data.publicinformation.ie/body/department-of-transport", ""),
-    "NTA": ("body", "the National Transport Authority",
+    "NTA": ("body", "National Transport Authority",
             "https://data.publicinformation.ie/body/national-transport-authority-nta", ""),
     "TII": ("body", "Transport Infrastructure Ireland",
             "https://data.publicinformation.ie/body/transport-infrastructure-ireland", ""),
-    "DHLGH": ("body", "the Department of Housing, Local Government and Heritage",
+    "DHLGH": ("body", "Department of Housing, Local Government and Heritage",
               "https://data.publicinformation.ie/body/"
               "department-of-housing-local-government-and-heritage", ""),
-    "DoE": ("body", "the Department of Education",
+    "DoE": ("body", "Department of Education",
             "https://data.publicinformation.ie/body/department-of-education-and-youth", ""),
-    "DRCD": ("body", "the Department of Rural and Community Development",
+    "DRCD": ("body", "Department of Rural and Community Development",
              "https://data.publicinformation.ie/body/"
              "department-of-rural-and-community-development-and-the-gaeltacht", ""),
     "ACP": ("body", "An Coimisiún Pleanála, the national planning body",
             "https://data.publicinformation.ie/body/an-coimisiun-pleanala", ""),
     # Organ labels name "the council"; the generator substitutes the council
     # named by each assignment's jurisdiction.
-    "LA-M": ("organ", "the elected members of the council", "", ""),
+    "LA-M": ("organ", "Elected members of the council", "", ""),
     "LA-CE": ("organ",
-              "the Chief Executive and executive of the council", "", ""),
-    "RMO": ("body", "the Road Management Office", "", ""),
+              "Chief Executive and executive of the council", "", ""),
+    "RMO": ("body", "Road Management Office", "", ""),
     "WI": ("body", "Waterways Ireland",
            "https://data.publicinformation.ie/body/waterways-ireland", ""),
-    "OPS": ("category", "public transport operators", "", ""),
-    "DA": ("category", "delivery agents", "", ""),
+    "OPS": ("category", "Public transport operators", "", ""),
+    "DA": ("category", "Delivery agents", "", ""),
     "AT": ("category", "An Taisce", "", ""),
-    "SCH": ("category", "schools and boards of management", "", ""),
-    "PP": ("category", "programme partners", "", ""),
-    "TP": ("category", "third parties", "", ""),
+    "SCH": ("category", "Schools and boards of management", "", ""),
+    "PP": ("category", "Programme partners", "", ""),
+    "TP": ("category", "Third parties", "", ""),
 }
 
 # Public copies are filled in by ``apply_public_text``.
 EXTRA_PARTIES = [
-    Party("AGS", "An Garda Síochána", "the Gardaí",
+    Party("AGS", "An Garda Síochána", "Gardaí",
           "body", "https://data.publicinformation.ie/body/an-garda-siochana",
           "", "The national police service.", "", ""),
-    Party("RSA", "Road Safety Authority", "the Road Safety Authority",
+    Party("RSA", "Road Safety Authority", "Road Safety Authority",
           "body", "https://data.publicinformation.ie/body/road-safety-authority",
           "", "The national road safety body.", "", ""),
-    Party("HSE", "Health Service Executive", "the Health Service Executive",
+    Party("HSE", "Health Service Executive", "Health Service Executive",
           "body", "https://data.publicinformation.ie/body/health-service-executive",
           "", "The national public health service.", "", ""),
-    Party("prescribed-bodies", "Prescribed bodies", "prescribed bodies",
+    Party("prescribed-bodies", "Prescribed bodies", "Prescribed bodies",
           "category", "", "",
           "Statutory consultees under the Part 8 regulations.", "", ""),
 ]
@@ -499,6 +500,49 @@ def read_added_sources(path: Path) -> list[Source]:
             read_input_csv(path, TABLE_FIELDS["sources"])]
 
 
+PLAIN_NOTES_FILE = "plain_notes.csv"
+PLAIN_NOTES_HEADER = ["assignment_id", "original", "note"]
+
+
+class PlainNotes:
+    """Apply plain-English rewrites of assignment notes (transport-raci 0.14.0).
+
+    A rewrite changes wording only, never a fact, so it is not a correction.
+    It names the exact ``original`` it replaces (the note after corrections)
+    and, like a correction, is stale when that note has changed and unused
+    when its assignment is not migrated. A rewrite may not cite an internal
+    reference: it becomes the note and, unflagged, the public note too.
+    Assignments added after the migration are rewritten in the master itself.
+    """
+
+    def __init__(self, path: Path):
+        self.by_id: dict[str, dict[str, str]] = {}
+        for row in read_input_csv(path, PLAIN_NOTES_HEADER):
+            if row["assignment_id"] in self.by_id:
+                raise ValueError(
+                    f"{path.name}: duplicate rewrite {row['assignment_id']!r}")
+            if INTERNAL_REF.search(row["note"]):
+                raise ValueError(
+                    f"{path.name}: rewrite of {row['assignment_id']!r} cites "
+                    "an internal reference")
+            self.by_id[row["assignment_id"]] = row
+        self.used: set[str] = set()
+        self.stale: list[str] = []
+
+    def apply(self, assignment_id: str, note: str) -> str:
+        row = self.by_id.get(assignment_id)
+        if row is None:
+            return note
+        self.used.add(assignment_id)
+        if note != row["original"]:
+            self.stale.append(assignment_id)
+            return note
+        return row["note"]
+
+    def unused(self) -> list[str]:
+        return sorted(set(self.by_id) - self.used)
+
+
 class Corrector:
     """Apply reviewed corrections to handoff facts, tracking what is used.
 
@@ -701,6 +745,9 @@ def run(args: argparse.Namespace) -> int:
         else args.out / CORRECTIONS_FILE)
     corrections = read_corrections(corrections_path)
     corrector = Corrector(corrections)
+    plain_notes = PlainNotes(
+        args.plain_notes if args.plain_notes is not None
+        else args.out / PLAIN_NOTES_FILE)
     stages = corrector.apply_records("stages", "stage_id", stages)
     activities = corrector.apply_records(
         "activities", "activity_id", activities)
@@ -769,6 +816,7 @@ def run(args: argparse.Namespace) -> int:
             continue
         note = corrector.apply(
             "assignments", assignment_id, "note", row["Note"].strip())
+        note = plain_notes.apply(assignment_id, note)
         needs_before = len(public_text.needs)
         public_note = public_text.resolve(
             "assignments", assignment_id, "note", note)
@@ -862,10 +910,14 @@ def run(args: argparse.Namespace) -> int:
     stale = sorted(set(resolutions) - encountered)
     stale_text = public_text.stale + public_text.unused()
     stale_corrections = corrector.stale + corrector.unused()
+    stale_plain = plain_notes.stale + plain_notes.unused()
     stale_sources = sorted(
         item.source_id for item in added_sources
         if item.source_id not in cited_by_inputs)
-    if stale or stale_text or stale_corrections or stale_sources:
+    if (stale or stale_text or stale_corrections or stale_plain
+            or stale_sources):
+        for item in stale_plain:
+            print(f"stale plain note: {item}", file=sys.stderr)
         for key in stale:
             print(f"stale ruling: {key}", file=sys.stderr)
         for item in stale_text:
@@ -1056,6 +1108,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--corrections", type=Path, default=None,
         help="corrections CSV (default: <out>/corrections.csv)")
+    parser.add_argument(
+        "--plain-notes", type=Path, default=None,
+        help="plain-English note rewrites (default: <out>/plain_notes.csv)")
     parser.add_argument(
         "--review-decisions", type=Path, default=None,
         help="decisions on logged ambiguities (default: "

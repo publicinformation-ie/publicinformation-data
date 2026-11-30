@@ -15,5 +15,5 @@ A term URI has the form `https://data.publicinformation.ie/ns/raci-evidence-leve
 | `statute` | Statute |
 | `source` | Source |
 | `default-s149-4` | Default (s.149(4)) |
-| `unverified` | UNVERIFIED |
+| `unverified` | Unverified |
 | `not-assessed` | Not assessed |

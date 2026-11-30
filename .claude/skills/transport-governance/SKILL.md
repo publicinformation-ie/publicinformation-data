@@ -61,10 +61,10 @@ must change the answer without editing the skill.
 names the dataset publishes, not internal IDs. A party label reading "the council" means
 the jurisdiction named on the line.
 
-**Evidence.** Every line carries an evidence level, and every answer states it: `set by law`
-(statute), `stated in official guidance or observed practice` (source), `assumed by default
+**Evidence.** Every line carries an evidence level, and every answer states it: `Set by law`
+(statute), `Stated in official guidance or observed practice` (source), `Assumed by default
 (an executive function because it is not reserved to elected members)` (default-s149-4), or
-`not yet confirmed` (unverified). Never describe a guidance-backed or default-backed role as
+`Not yet confirmed` (unverified). Never describe a guidance-backed or default-backed role as
 a statutory duty.
 
 **Roles awaiting review.** The README lists lines whose `R`, `C` or `I` is recorded but not
@@ -97,7 +97,7 @@ Question: "Who approves a footpath scheme on a housing estate road?"
 - Stage `S7a` *Statutory consent: LA development*, variant `Part 8 route`.
 - Answer: the elected members of Meath County Council are Accountable; the Chief Executive
   and executive carry out the work; prescribed bodies and third parties are consulted.
-  Evidence: set by law.
+  Evidence: Set by law.
 
 The same works consented under s.38 sit on stage `S7b`, variant `s.38 route`, where the
 Chief Executive is Accountable. Naming the consent route is part of the answer.

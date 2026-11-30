@@ -4,6 +4,21 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.14.0] - 2026-11-30
+
+Changes from the first public review of the published CSVs.
+
+### Added
+- `rows.csv` and `raci-wide.csv` have three new columns: `grouping_id`, `cofog_code` and `cofog_label`. They give the activity's primary grouping and the COFOG 1999 class of that grouping. The label comes from the COFOG vocabulary when the files are built. Grouping `X7` has no COFOG class, so its COFOG cells are empty.
+
+### Changed
+- **Breaking.** `raci-wide.csv` columns are now in this order: `row_id`, `assignment_id`, `activity_id`, `activity`, `grouping_id`, `cofog_code`, `cofog_label`, `stage_id`, `stage`, `variant`, `evidence`, `jurisdiction`, `R`, `A`, `C`, `I`, `sources`, `public_note`, `no_local_authority_role`. `assignment_id` is still the unique key: it differs from `row_id` when a row has variants.
+- **Breaking.** `rows.csv` columns are now `row_id`, `activity`, `grouping_id`, `cofog_code`, `cofog_label`, `stage`, `coverage`, `assessed_lines`.
+- **Breaking.** Party plain labels no longer start with "the", and each starts with a capital letter, so the R, A, C and I cells sort by name. For example, "the Department of Transport" is now "Department of Transport", and "the elected members of Meath County Council" is now "Elected members of Meath County Council". Proper names keep their own form (`daa`).
+- **Breaking.** Every human-readable label starts with a capital letter. Evidence plain labels are now "Set by law", "Stated in official guidance or observed practice", "Assumed by default (…)", "Not yet confirmed" and "Not yet assessed". The evidence label `UNVERIFIED` is now "Unverified". Coverage in `rows.csv` is now `Assessed` or `Not assessed`. IDs and URIs do not change, and the coverage codes in `transport-raci.json` stay `assessed` and `not assessed`.
+- The public notes are rewritten in plain English. Every legal citation, number, date, source ID and row ID from the 0.13.1 note is kept exactly.
+- Published at `public/v0.14.0/transport-raci/`. Earlier version folders stay in place unchanged.
+
 ## [transport-raci 0.13.1] - 2026-11-30
 
 ### Added
