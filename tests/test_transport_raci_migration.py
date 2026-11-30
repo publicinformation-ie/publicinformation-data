@@ -313,7 +313,7 @@ def test_rerun_reproduces_the_committed_master(tmp_path: Path) -> None:
                     "assignment_sources.csv", "variants.csv"}:
             with (MASTER / name).open(newline="") as f:
                 committed_rows = [row for row in csv.DictReader(f)
-                                  if (row.get("source_id", "").startswith(("W0-", "W1S-", "W2S-", "W3S-", "W6S-", "W7S-", "W8S-", "W9S-", "W10S-", "W11S-", "REO-"))
+                                  if (row.get("source_id", "").startswith(("W0-", "W1S-", "W2S-", "W3S-", "W6S-", "W7S-", "W8S-", "W9S-", "W10S-", "W11S-", "W12S-", "REO-"))
                                       or row.get("variant_id") in {"passenger-operators", "haulage-operators", "tii-works", "national-freight-policy", "development-plan", "green-schools-delivery", "la-delivered-bus-priority"}
                                       or row.get("assignment_id", "").split("~")[0] in coverage_ids) is False]
             with (out / name).open(newline="") as f:

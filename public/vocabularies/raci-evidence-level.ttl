@@ -6,7 +6,7 @@
     a skos:ConceptScheme ;
     dct:title "RACI evidence levels"@en ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.11.0" ;
+    owl:versionInfo "0.12.0" ;
     skos:hasTopConcept <https://data.publicinformation.ie/ns/raci-evidence-level#statute>, <https://data.publicinformation.ie/ns/raci-evidence-level#source>, <https://data.publicinformation.ie/ns/raci-evidence-level#default-s149-4>, <https://data.publicinformation.ie/ns/raci-evidence-level#unverified>, <https://data.publicinformation.ie/ns/raci-evidence-level#not-assessed> .
 
 <https://data.publicinformation.ie/ns/raci-evidence-level#statute>

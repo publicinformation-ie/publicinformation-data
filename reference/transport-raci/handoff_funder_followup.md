@@ -1,16 +1,15 @@
 # Handoff: transport RACI coverage research
 
 Last updated 2026-11-30. Repo `publicinformation-data`, branch `main`. Published
-release `transport-raci 0.11.0`, built from this working tree and committed as
-`71bb75e0` (not pushed).
+release `transport-raci 0.12.0`, built from this working tree (not pushed).
 
 ## Start here
 
-- 613 activity x stage rows for Meath County Council: **592 assessed, 21 not
-  assessed**. Published lines: **642**. Over the original 429 gap rows:
-  292 ASSIGNED, 116 NO_ROLE, 21 UNVERIFIED.
-- `coverage_open_items.md` is the open register and is exact: the 21 UNVERIFIED
-  rows in `coverage_resolutions.csv` are the 21 rows it lists.
+- 613 activity x stage rows for Meath County Council: **595 assessed, 18 not
+  assessed**. Published lines: **645**. Over the original 429 gap rows:
+  295 ASSIGNED, 116 NO_ROLE, 18 UNVERIFIED.
+- `coverage_open_items.md` is the open register and is exact: the 18 UNVERIFIED
+  rows in `coverage_resolutions.csv` are the 18 rows it lists.
 - Build and verify:
   ```bash
   uv run python scripts/build_transport_raci.py
@@ -22,34 +21,31 @@ release `transport-raci 0.11.0`, built from this working tree and committed as
   `scripts/build_transport_raci.py`, and the pinned counts in
   `tests/test_transport_raci_master.py`, `test_transport_raci_dataset.py` and
   `test_transport_raci_vocabularies.py`.
-- Release state: `0.11.0` is built, `--check` is clean and the full suite passes
-  (757). `public/latest/` and `public/v0.11.0/` match the committed master. A
+- Release state: `0.12.0` is built, `--check` is clean and the full suite passes
+  (757). `public/latest/` and `public/v0.12.0/` match the committed master. A
   new session does not need to rebuild unless it changes the master.
 
-## What is left (21 rows)
+## What is left (18 rows)
 
 | Theme | Rows | Row IDs |
 |---|---:|---|
 | Funder unknown | 18 | RT-03.S5G, RT-17.S3, RT-26.S15, RT-33.S15, RT-34.S15, AT-02.S15, X-03.S15, X-07.S5G, X-07.S15, X-09.S3, X-09.S5G, X-09.S15, X-12.S15, X-13.S3, X-13.S4, X-13.S5G, X-13.S15, X-16.S15 |
-| EV charging land and rights route | 1 | X-07.S8 |
-| Interchange and roadside information: sibling line only | 1 | RT-15.S2 |
-| Freight facilities: EIA and AA competent authority | 1 | RT-20.S6 |
 
 Suggested order for the next session:
 
-1. **Singles (3):**
-
-   | Row | What is needed |
-   |---|---|
-   | X-07.S8 | A source allocating the acquisition or wayleave stage between the council and the charge point operator. The Regional and Local EV Charging Network Plan treats the council as site owner and the operator as asset owner, but does not allocate the stage. |
-   | RT-15.S2 | A published network and investment planning line for interchanges, or a source showing how the Navan interchange entered the NTA's programme. |
-   | RT-20.S6 | The competent authority for EIA and AA screening of a private freight application. The Planning and Development Act 2024 provisions were not checked; they now apply (from 26 November 2026). |
-
-2. **Funder rows (18):** mostly retagging, not funding. Six are blocked on
+1. **Funder rows (18):** mostly retagging, not funding. Six are blocked on
    documents that could not be reached (Memorandum RW 01/2024 and letter RW
    03/2026 on monaghan.ie, which returns 403; Circular RW 10/2021; ZEVI pilot
    terms and the TII notice of the March 2026 transition). Per-row state is in
    `coverage_open_items.md`.
+2. Rule the retags that do not need a document first. `RT-26.S15`, `RT-34.S15`,
+   `AT-02.S15`, `X-03.S15` and `X-13.S3/S4/S5G/S15` are monitoring or reporting
+   questions, not funder questions, and can be ruled on the activity they sit
+   under. `X-09.S3`, `X-09.S15` and `X-09.S5G` turn on whether public lighting is
+   own-resourced (the 0.5.0 own-resource shape) or grant-funded. `X-16.S15` needs
+   the development-contribution reporting source.
+3. Release as `0.13.0` when the theme is done: bump `VERSION`, `VERSION_DIR`, the
+   README version link, the pinned counts, the changelog and this handoff.
 
 ## Known stale items
 
@@ -93,6 +89,29 @@ Suggested order for the next session:
 - `coverage_research_wave*.md`, `coverage_research_*.md`: research logs per
   theme; the redrafts are recommendations, not rulings.
 - `scripts/build_transport_raci.py`: single generator for every published file.
+
+## Update 2026-11-30 (0.12.0, the three remaining singles)
+
+- `X-07.S8`: the council does not acquire land for a public charging hub. Under
+  the lease model in the Regional and Local EV Charging Network Plan it leases
+  its own site to the charge point operator, which takes the site interest. A
+  lease over one year is a disposal of local-authority land under section 183
+  of the Local Government Act 2001: the members are notified and may resolve
+  that it not proceed or proceed on specified terms (Schedule 14), so A=LA-M.
+  R=LA-CE and TP (charge point operator); I=DoT. Sources W12S-01 and W12S-02.
+- `RT-15.S2`: the NTA's Greater Dublin Area Transport Strategy 2022-2042 is the
+  network and investment planning line for interchanges (measures INT5 and
+  INT6). The Navan town centre interchange was funded by the NTA through
+  Project 2040 and aligned with the strategy. R=A=NTA; C=LA-CE and DoT; I=TP.
+  Sources W12S-04, S129 and REO-01.
+- `RT-20.S6`: for a private freight application the planning authority is the
+  competent authority for EIA and AA at first instance (PDA 2024 ss.208, 212,
+  217, 223, 229 and 236). The Commission is the competent authority on appeal
+  or for Chapter 4 of Part 4 development. R=FOP and LA-CE; A=LA-CE; I=ACP. The
+  provisions commenced on 26 November 2026 (S.I. 589/2026). Sources W12S-03 and
+  W8S-28.
+- New sources W12S-01 to W12S-04; provisions FR-36 to FR-38; no new variant.
+- Counts: 595 assessed, 18 open, 645 lines.
 
 ## Update 2026-11-29 (0.11.0, competing-accountable and policy rows)
 
