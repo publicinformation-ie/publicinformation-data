@@ -17,7 +17,8 @@ REPO = Path(__file__).resolve().parent.parent
 HANDOFF = REPO / "docs" / "handoff-l4-raci"
 MASTER = REPO / "reference" / "transport-raci"
 # Committed inputs and hand-written notes that the migration does not write.
-NOT_WRITTEN = {"public_text.csv", "added_sources.csv", "migration_notes.md",
+NOT_WRITTEN = {"public_text.csv", "added_sources.csv", "plain_notes.csv",
+               "migration_notes.md",
                "skill_mismatches.md", "benchmark.md", "gs_research.md",
                # Coverage research is hand-authored and lives beside the master.
                "coverage_gaps.csv", "coverage_research_README.md",
@@ -296,6 +297,7 @@ def test_rerun_reproduces_the_committed_master(tmp_path: Path) -> None:
         "--resolutions", str(MASTER / "migration_resolutions.csv"),
         "--public-text", str(MASTER / "public_text.csv"),
         "--corrections", str(MASTER / "corrections.csv"),
+        "--plain-notes", str(MASTER / "plain_notes.csv"),
         "--added-sources", str(MASTER / "added_sources.csv"),
         "--review-decisions", str(MASTER / "review_decisions.csv"),
     ]) == 0

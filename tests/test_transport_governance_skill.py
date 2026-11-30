@@ -45,10 +45,10 @@ def test_every_expected_assignment_in_checks_exists_in_the_dataset():
     for token in tokens:
         base = token.split("~", 1)[0]
         assert base in coverage, token
-        if coverage[base] == "assessed":
+        if coverage[base] == "Assessed":
             assert token in assignments, token
         else:
-            assert coverage[base] == "not assessed", token
+            assert coverage[base] == "Not assessed", token
             assert "~" not in token, token
 
 

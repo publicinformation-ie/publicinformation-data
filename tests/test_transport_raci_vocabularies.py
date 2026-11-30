@@ -132,8 +132,8 @@ def test_party_exact_match_and_evidence_labels() -> None:
     evidence = json.loads(
         (VOCAB / "raci-evidence-level.json").read_text(encoding="utf-8"))
     levels = {concept["notation"]: concept for concept in evidence["concepts"]}
-    assert levels["statute"]["plain_label"] == "set by law"
-    assert levels["not-assessed"]["plain_label"] == "not yet assessed"
+    assert levels["statute"]["plain_label"] == "Set by law"
+    assert levels["not-assessed"]["plain_label"] == "Not yet assessed"
     assert levels["not-assessed"]["coverage_state"] is True
 
 
@@ -153,8 +153,8 @@ def test_check_detects_a_hand_edit(tmp_path: Path, monkeypatch) -> None:
     shutil.copytree(REPO / "public" / "ns", tmp_path / "ns")
     shutil.copytree(REPO / "public" / "latest" / "transport-raci",
                     tmp_path / "latest" / "transport-raci")
-    shutil.copytree(REPO / "public" / "v0.13.1" / "transport-raci",
-                    tmp_path / "v0.13.1" / "transport-raci")
+    shutil.copytree(REPO / "public" / "v0.14.0" / "transport-raci",
+                    tmp_path / "v0.14.0" / "transport-raci")
     shutil.copytree(REPO / "public" / "catalog", tmp_path / "catalog")
     shutil.copytree(REPO / "public" / "schemas", tmp_path / "schemas")
     versions = generator.released_versions()
@@ -164,7 +164,7 @@ def test_check_detects_a_hand_edit(tmp_path: Path, monkeypatch) -> None:
         "VOCAB_DIR": tmp_path / "vocabularies",
         "NS_DIR": tmp_path / "ns",
         "LATEST_DIR": tmp_path / "latest" / "transport-raci",
-        "VERSION_DIR": tmp_path / "v0.13.1" / "transport-raci",
+        "VERSION_DIR": tmp_path / "v0.14.0" / "transport-raci",
         "CATALOG": tmp_path / "catalog" / "dataset-transport-raci.ttl",
         "SCHEMA_PATH": tmp_path / "schemas" / "transport-raci.schema.json",
     }.items():

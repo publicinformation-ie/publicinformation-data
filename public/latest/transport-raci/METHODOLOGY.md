@@ -27,9 +27,13 @@ lighting, electricity supply and education are therefore cross-cutting
 groupings that link to the relevant COFOG class rather than being forced into
 transport.
 
-The dataset never copies COFOG labels or hierarchy. It references a class by
+The model never stores COFOG labels or hierarchy. It references a class by
 its published URI, with a status of `confirmed` or `candidate`. A candidate
-link is shown with `skos:related`, not `skos:broader`.
+link is shown with `skos:related`, not `skos:broader`. For reading,
+`rows.csv` and `raci-wide.csv` show the COFOG code and label of each
+activity's primary grouping. The build reads the label from the COFOG
+vocabulary. Grouping `X7` (climate policy and cross-cutting administration)
+has no COFOG class, so its COFOG cells are empty.
 
 ## Activity × stage
 
@@ -105,10 +109,10 @@ Each assessed line says how confident the role is:
 
 | Evidence | Plain meaning |
 |---|---|
-| `statute` | set by law |
-| `source` | stated in official guidance or observed practice |
-| `default-s149-4` | assumed by default (an executive function because it is not reserved to elected members) |
-| `unverified` | not yet confirmed |
+| `statute` | Set by law |
+| `source` | Stated in official guidance or observed practice |
+| `default-s149-4` | Assumed by default (an executive function because it is not reserved to elected members) |
+| `unverified` | Not yet confirmed |
 
 The evidence level belongs to the line, not to the dataset. A single row can
 mix a statutory role with an unverified one.

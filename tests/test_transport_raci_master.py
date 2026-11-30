@@ -178,7 +178,7 @@ def test_ruled_roles_carry_their_own_evidence() -> None:
     wide = next(
         row for row in read_csv(LATEST / "raci-wide.csv")
         if row["assignment_id"] == "RT-04.S7b~s38-route")
-    assert "(stated in official guidance or observed practice)" in wide["C"]
+    assert "(Stated in official guidance or observed practice)" in wide["C"]
 
 
 def test_role_correction_is_published() -> None:

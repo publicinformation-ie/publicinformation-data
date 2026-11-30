@@ -46,10 +46,10 @@ metadata declares the column as boolean with `unknown` as its null value.
 
 | Evidence | Plain meaning |
 |---|---|
-| `statute` | set by law |
-| `source` | stated in official guidance or observed practice |
-| `default-s149-4` | assumed by default (an executive function because it is not reserved to elected members) |
-| `unverified` | not yet confirmed |
+| `statute` | Set by law |
+| `source` | Stated in official guidance or observed practice |
+| `default-s149-4` | Assumed by default (an executive function because it is not reserved to elected members) |
+| `unverified` | Not yet confirmed |
 
 Evidence is recorded per line. Where a ruling gives a role its own evidence, the
 role carries that instead. This happens when the role rests on different
@@ -115,10 +115,10 @@ recorded in `review_decisions.csv`.
 These facts were corrected after the original analysis was compiled. Each one
 is listed with its reason and its evidence.
 
-- activity `X-18`, definition. Part XVI of the Planning and Development Act 2000, including s.230, was repealed on 9 September 2026 and event licences are now granted under s.479 of the 2024 Act and S.I. 468 of 2026. Evidence: set by law; sources P11, P12, P13.
-- assignment `X-18.S13b`, note. Part XVI of the Planning and Development Act 2000, including s.230, was repealed on 9 September 2026 and event licences are now granted under s.479 of the 2024 Act and S.I. 468 of 2026. Evidence: set by law; sources P11, P12, P13.
-- source `S153`, citation. The Meath page cites s.230 of the 2000 Act, which S.I. 466 of 2026 repealed with effect from 9 September 2026. Evidence: set by law; sources P13.
-- assignment `RT-37.S14~offences`, party `LA-CE`: role changed from C to R. Section 81(3)(a) of the Roads Act 1993 says a summary offence under the Act "may be prosecuted by the road authority concerned" and the s.75(2) offences are summary offences, so the council executive carries out the enforcement. Evidence: set by law; sources P10.
+- activity `X-18`, definition. Part XVI of the Planning and Development Act 2000, including s.230, was repealed on 9 September 2026 and event licences are now granted under s.479 of the 2024 Act and S.I. 468 of 2026. Evidence: Set by law; sources P11, P12, P13.
+- assignment `X-18.S13b`, note. Part XVI of the Planning and Development Act 2000, including s.230, was repealed on 9 September 2026 and event licences are now granted under s.479 of the 2024 Act and S.I. 468 of 2026. Evidence: Set by law; sources P11, P12, P13.
+- source `S153`, citation. The Meath page cites s.230 of the 2000 Act, which S.I. 466 of 2026 repealed with effect from 9 September 2026. Evidence: Set by law; sources P13.
+- assignment `RT-37.S14~offences`, party `LA-CE`: role changed from C to R. Section 81(3)(a) of the Roads Act 1993 says a summary offence under the Act "may be prosecuted by the road authority concerned" and the s.75(2) offences are summary offences, so the council executive carries out the enforcement. Evidence: Set by law; sources P10.
 
 ## Corrections
 

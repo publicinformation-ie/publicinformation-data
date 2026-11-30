@@ -43,7 +43,7 @@ def test_loader_reads_every_table() -> None:
         "A-01", "A-02"]
     assert master.activity_groupings[0].is_primary is True
     assert master.parties_by_id()["NTA"].kind == "body"
-    assert master.evidence_by_id()["unverified"].plain_label == "not yet confirmed"
+    assert master.evidence_by_id()["unverified"].plain_label == "Not yet confirmed"
     assert len(master.assignments) == 3
     assert len(master.assignment_roles) == 6
 
