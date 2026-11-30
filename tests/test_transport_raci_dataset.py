@@ -16,7 +16,7 @@ from src.lib.transport_raci.model import INTERNAL_REF, LEAK_REF
 REPO = Path(__file__).resolve().parent.parent
 PUBLIC = REPO / "public"
 LATEST = PUBLIC / "latest" / "transport-raci"
-VERSIONED = PUBLIC / "v0.11.0" / "transport-raci"
+VERSIONED = PUBLIC / "v0.12.0" / "transport-raci"
 SCOPE = (
     "The assignments have been analysed for Meath County Council only. They "
     "may differ for other councils. Meath is in the Greater Dublin Area.")
@@ -54,8 +54,8 @@ def test_every_assignment_is_scoped_to_meath() -> None:
 def test_coverage_totals_and_a_not_assessed_row() -> None:
     rows = read_csv(LATEST / "rows.csv")
     assert len(rows) == 613
-    assert sum(1 for row in rows if row["coverage"] == "assessed") == 592
-    assert sum(1 for row in rows if row["coverage"] == "not assessed") == 21
+    assert sum(1 for row in rows if row["coverage"] == "assessed") == 595
+    assert sum(1 for row in rows if row["coverage"] == "not assessed") == 18
     gap = next(row for row in rows if row["row_id"] == "RT-17.S3")
     assert gap["coverage"] == "not assessed"
     assert gap["assessed_lines"] == "0"
@@ -63,7 +63,7 @@ def test_coverage_totals_and_a_not_assessed_row() -> None:
 
 def test_wide_view_reads_the_expected_line() -> None:
     wide = read_csv(LATEST / "raci-wide.csv")
-    assert len(wide) == 642
+    assert len(wide) == 645
     line = next(row for row in wide if row["row_id"] == "RT-09.S12")
     assert line["A"] == (
         "the Chief Executive and executive of Meath County Council")
@@ -174,7 +174,7 @@ def test_catalogue_download_urls_are_versioned() -> None:
     assert len(downloads) == 9
     for url in downloads:
         assert url.startswith(
-            "https://data.publicinformation.ie/v0.11.0/transport-raci/"), url
+            "https://data.publicinformation.ie/v0.12.0/transport-raci/"), url
         relative = url.removeprefix("https://data.publicinformation.ie/")
         assert (PUBLIC / relative).exists(), url
     for url in access:
@@ -247,7 +247,7 @@ def test_version_pattern_spares_dataset_urls() -> None:
     assert INTERNAL_REF.search("Retired in v0.3.")
     assert not LEAK_REF.search(
         "https://data.publicinformation.ie/v0.2.0/transport-raci/README.md")
-    assert not LEAK_REF.search("owl:versionInfo \"0.11.0\"")
+    assert not LEAK_REF.search("owl:versionInfo \"0.12.0\"")
 
 
 def test_published_files_carry_no_version_marker() -> None:
@@ -282,7 +282,7 @@ def test_catalogue_parses_with_provenance() -> None:
     assert list(graph.objects(dataset, DCTERMS.license)) == [
         rdflib.URIRef("https://creativecommons.org/licenses/by/4.0/")]
     assert [str(value) for value in graph.objects(dataset, OWL.versionInfo)] == [
-        "0.11.0"]
+        "0.12.0"]
     assert list(graph.objects(
         dataset, rdflib.URIRef("http://www.w3.org/ns/adms#status")))
     derived = {str(value) for value in graph.objects(

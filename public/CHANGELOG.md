@@ -4,6 +4,20 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.12.0] - 2026-11-30
+
+### Added
+- The three remaining single rows, completing the gap list.
+  - `X-07.S8`: the council does not acquire land for a public charging hub. Under the lease model in the Regional and Local EV Charging Network Plan it leases its own site to the charge point operator, which takes the site interest. A lease for more than one year is a disposal of local-authority land under section 183 of the Local Government Act 2001, so the elected members may resolve that it not proceed or proceed on specified terms. The executive prepares and executes the lease.
+  - `RT-15.S2`: the National Transport Authority's Greater Dublin Area Transport Strategy 2022-2042 is the network and investment planning line for interchanges (measures INT5 and INT6). The Navan town centre interchange was funded by the Authority through Project 2040 and aligned with the strategy. The Authority is Accountable; the council and the Department of Transport are consulted.
+  - `RT-20.S6`: for a private freight application the planning authority is the competent authority for environmental impact assessment and appropriate assessment at first instance under the Planning and Development Act 2024 (sections 208, 212, 217, 223, 229 and 236). The Commission is the competent authority on appeal or for development under Chapter 4 of Part 4. The provisions commenced on 26 November 2026.
+- Sources W12S-01 to W12S-04. No new variant.
+- Provisions FR-36 to FR-38.
+
+### Changed
+- Assessed rows move from 592 to 595 of 613; published lines from 642 to 645; open rows from 21 to 18.
+- Published at `public/v0.12.0/transport-raci/`; the catalogue download links and `owl:versionInfo` move to `0.12.0`. Earlier version folders stay in place unchanged.
+
 ## [transport-raci 0.11.0] - 2026-11-29
 
 ### Added
