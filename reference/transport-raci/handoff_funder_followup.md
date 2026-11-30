@@ -2,10 +2,9 @@
 
 Last updated 2026-11-30. Repo `publicinformation-data`. Release
 `transport-raci 0.14.0` (reader feedback: COFOG columns, `row_id` first,
-labels without "the" and capitalised, plain-English notes) is built and
-committed as `f7012134` on branch `raci-reader-feedback` (change archived in
-`c2a39edd`), not yet merged or pushed. The last
-published release is `0.13.1` on `main`.
+labels without "the" and capitalised, plain-English notes) is built,
+committed as `f7012134` (change archived in `c2a39edd`), fast-forwarded onto
+branch `main` and pushed to `origin/main`.
 
 ## Start here
 
