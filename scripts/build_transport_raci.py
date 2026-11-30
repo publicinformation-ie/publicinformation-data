@@ -38,7 +38,18 @@ if str(REPO) not in sys.path:
     sys.path.insert(0, str(REPO))
 
 from src.lib.dataset_publish import stamp_if_changed  # noqa: E402
-from src.lib.transport_raci import generate_rows, load_master, validate  # noqa: E402
+from src.lib.transport_raci import (  # noqa: E402
+    ASSESSED,
+    NOT_ASSESSED,
+    generate_rows,
+    load_master,
+    validate,
+)
+from src.lib.transport_raci.validate import (  # noqa: E402
+    ACTIVITY_STATUSES,
+    COFOG_STATUSES,
+    ROLES,
+)
 from src.lib.transport_raci.model import (  # noqa: E402
     INTERNAL_REF,
     LEAK_REF,
@@ -48,7 +59,7 @@ from src.lib.transport_raci.model import (  # noqa: E402
     Party,
 )
 
-VERSION = "0.13.0"
+VERSION = "0.13.1"
 BASE = "https://data.publicinformation.ie"
 NS = f"{BASE}/ns"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
@@ -56,7 +67,7 @@ DATASET_ID = f"{BASE}/dataset/transport-raci"
 VOCAB_DIR = REPO / "public" / "vocabularies"
 NS_DIR = REPO / "public" / "ns"
 LATEST_DIR = REPO / "public" / "latest" / "transport-raci"
-VERSION_DIR = REPO / "public" / "v0.13.0" / "transport-raci"
+VERSION_DIR = REPO / "public" / f"v{VERSION}" / "transport-raci"
 CATALOG = REPO / "public" / "catalog" / "dataset-transport-raci.ttl"
 MASTER = MASTER_DIR
 MEATH_URI = f"{BASE}/body/meath-county-council"
@@ -92,10 +103,162 @@ VOCABULARIES = {
     "raci-evidence-level": "RACI evidence levels",
 }
 
-ROLE_EVIDENCE_DESCRIPTIONS = {
-    "evidence": (
-        "Evidence for this role. It is the evidence of the assignment line "
-        "unless a ruling set a different evidence for this role."),
+TABLE_DOCS = {
+    "assignments": "One line per assessed activity × stage assignment.",
+    "assignment-roles": "One line per role (R, A, C or I) and party, with the evidence for that role.",
+    "assignment-sources": "The source IDs cited by each assignment.",
+    "variants": "The variant labels used on assignments.",
+    "sources": "Citations and URLs for every source cited.",
+    "boundary-rules": "The boundary rules used to allocate decisions to stages.",
+    "rows": "Every activity × stage row with its coverage state.",
+    "raci-wide": "A generated reading view, one line per assignment.",
+}
+
+NO_LOCAL_AUTHORITY_ROLE_DOC = (
+    "Derived. false: a council organ holds a role. true: the "
+    "line has an Accountable party and no council organ holds "
+    "any role. unknown (null): it is not established who is "
+    "Accountable on the line; it does not mean the council has "
+    "no role.")
+ROLE_EVIDENCE_DOC = (
+    "Evidence for this role. It is the evidence of the assignment line "
+    "unless a ruling set a different evidence for this role.")
+
+
+def _doc(description: str, datatype: str = "string", required: bool = False,
+         **extra: Any) -> dict[str, Any]:
+    return {"description": description, "datatype": datatype,
+            "required": required, **extra}
+
+
+COLUMN_DOCS: dict[str, dict[str, dict[str, Any]]] = {
+    "assignments": {
+        "assignment_id": _doc(
+            "Identifier of the assessed line: the activity ID and stage ID "
+            "joined by a full stop, with a variant suffix where there is one.",
+            required=True),
+        "activity": _doc(
+            "URI of the transport activity in the transport-activity "
+            "vocabulary.", "uri", True),
+        "stage": _doc(
+            "URI of the lifecycle stage in the transport-stage vocabulary.",
+            "uri", True),
+        "variant": _doc(
+            "ID of the variant this line records, as listed in variants.csv. "
+            "Empty when the line is not a variant."),
+        "applies_to": _doc(
+            "URI of the public body the line was assessed for.", "uri", True),
+        "evidence": _doc(
+            "URI of the evidence level of the line, in the "
+            "raci-evidence-level vocabulary.", "uri", True),
+        "public_note": _doc(
+            "Short public note on the line. Empty when there is none."),
+    },
+    "assignment-roles": {
+        "assignment_id": _doc(
+            "ID of the assessed line this role belongs to, as in "
+            "assignments.csv.", required=True),
+        "role": _doc(
+            "RACI role: R (Responsible), A (Accountable), C (Consulted) "
+            "or I (Informed).", required=True),
+        "party": _doc(
+            "URI of the party holding the role, in the transport-raci-party "
+            "vocabulary.", "uri", True),
+        "qualifier": _doc(
+            "Optional wording that narrows the role. Empty when there is "
+            "none."),
+        "evidence": _doc(ROLE_EVIDENCE_DOC, "uri", True),
+    },
+    "assignment-sources": {
+        "assignment_id": _doc(
+            "ID of the assessed line, as in assignments.csv.", required=True),
+        "source_id": _doc(
+            "ID of a source cited by the line, as in sources.csv.",
+            required=True),
+    },
+    "variants": {
+        "variant_id": _doc(
+            "Identifier of the variant, used in assignments.csv.",
+            required=True),
+        "label": _doc("Plain label of the variant.", required=True),
+        "description": _doc("Description of the variant.", required=True),
+    },
+    "sources": {
+        "source_id": _doc("Identifier of the source.", required=True),
+        "citation": _doc("Citation of the source.", required=True),
+        "urls": _doc(
+            "One or more URLs for the source, separated by a semicolon.",
+            required=True, separator=";"),
+    },
+    "boundary-rules": {
+        "rule_id": _doc("Identifier of the boundary rule.", required=True),
+        "rule": _doc(
+            "Text of the rule used to allocate decisions to stages.",
+            required=True),
+    },
+    "rows": {
+        "row_id": _doc(
+            "Identifier of the row: the activity ID and stage ID joined by "
+            "a full stop.", required=True),
+        "activity": _doc(
+            "URI of the transport activity in the transport-activity "
+            "vocabulary.", "uri", True),
+        "stage": _doc(
+            "URI of the lifecycle stage in the transport-stage vocabulary.",
+            "uri", True),
+        "coverage": _doc(
+            "Whether the row has been assessed: assessed or not assessed.",
+            required=True),
+        "assessed_lines": _doc(
+            "Number of assessed lines on the row. Zero where the row is not "
+            "assessed.", "integer", True),
+    },
+    "raci-wide": {
+        "assignment_id": _doc(
+            "ID of the assessed line, as in assignments.csv.", required=True),
+        "row_id": _doc(
+            "ID of the activity × stage row, as in rows.csv.", required=True),
+        "activity_id": _doc("ID of the transport activity.", required=True),
+        "activity": _doc("Plain name of the transport activity.",
+                         required=True),
+        "stage_id": _doc("ID of the lifecycle stage.", required=True),
+        "stage": _doc("Plain name of the lifecycle stage.", required=True),
+        "variant": _doc(
+            "Label of the variant the line records. Empty when the line is "
+            "not a variant."),
+        "evidence": _doc(
+            "Plain-language label of the evidence level of the line.",
+            required=True),
+        "jurisdiction": _doc(
+            "Name of the public body the line was assessed for.",
+            required=True),
+        "R": _doc("Parties that are Responsible, separated by a semicolon. "
+                  "Empty when none is published."),
+        "A": _doc("Parties that are Accountable, separated by a semicolon. "
+                  "Empty when none is published."),
+        "C": _doc("Parties that are Consulted, separated by a semicolon. "
+                  "Empty when none is published."),
+        "I": _doc("Parties that are Informed, separated by a semicolon. "
+                  "Empty when none is published."),
+        "sources": _doc(
+            "IDs of the sources cited by the line, separated by a semicolon, "
+            "as in sources.csv. Empty when none is cited.", separator=";"),
+        "public_note": _doc(
+            "Short public note on the line. Empty when there is none."),
+        "no_local_authority_role": _doc(
+            NO_LOCAL_AUTHORITY_ROLE_DOC, "boolean", null="unknown"),
+    },
+}
+
+FOREIGN_KEYS = {
+    "assignments": [("variant", "variants.csv", "variant_id")],
+    "assignment-roles": [("assignment_id", "assignments.csv", "assignment_id")],
+    "assignment-sources": [
+        ("assignment_id", "assignments.csv", "assignment_id"),
+        ("source_id", "sources.csv", "source_id")],
+    "raci-wide": [
+        ("assignment_id", "assignments.csv", "assignment_id"),
+        ("row_id", "rows.csv", "row_id")],
 }
 
 DATASET_TABLES = [
@@ -121,36 +284,51 @@ def json_bytes(payload: Any) -> bytes:
 
 
 def metadata_bytes(name: str, fields: list[str], primary_key: list[str],
-                   uri_fields: set[str],
-                   descriptions: dict[str, str] | None = None) -> bytes:
+                   uri_fields: set[str], table: str | None = None) -> bytes:
+    """CSVW metadata. With ``table`` it is documented from TABLE_DOCS and
+    COLUMN_DOCS, and a column with no entry is an error."""
+    docs = COLUMN_DOCS.get(table, {}) if table else {}
+    if table and table not in TABLE_DOCS:
+        raise ValueError(f"table {table!r} has no TABLE_DOCS entry")
     columns: list[dict[str, Any]] = []
     for field in fields:
         column: dict[str, Any] = {
             "name": field,
             "titles": field.replace("_", " ").title(),
-            "datatype": "uri" if field in uri_fields else "string",
         }
-        if descriptions and field in descriptions:
-            column["dc:description"] = descriptions[field]
-        if field == "no_local_authority_role":
-            column["datatype"] = "boolean"
-            column["null"] = "unknown"
-            column["dc:description"] = (
-                "Derived. false: a council organ holds a role. true: the "
-                "line has an Accountable party and no council organ holds "
-                "any role. unknown (null): it is not established who is "
-                "Accountable on the line; it does not mean the council has "
-                "no role.")
+        if table:
+            if field not in docs:
+                raise ValueError(
+                    f"column {table}.{field} has no COLUMN_DOCS entry")
+            doc = docs[field]
+            column["datatype"] = doc["datatype"]
+            column["dc:description"] = doc["description"]
+            if doc.get("required"):
+                column["required"] = True
+            if "null" in doc:
+                column["null"] = doc["null"]
+            if "separator" in doc:
+                column["separator"] = doc["separator"]
+        else:
+            column["datatype"] = "uri" if field in uri_fields else "string"
         columns.append(column)
     payload: dict[str, Any] = {
         "@context": "http://www.w3.org/ns/csvw",
         "url": name,
-        "tableSchema": {
-            "columns": columns,
-            "primaryKey": primary_key if len(primary_key) > 1
-            else primary_key[0],
-        },
     }
+    if table:
+        payload["dc:description"] = TABLE_DOCS[table]
+    payload["tableSchema"] = {
+        "columns": columns,
+        "primaryKey": primary_key if len(primary_key) > 1
+        else primary_key[0],
+    }
+    if table and table in FOREIGN_KEYS:
+        payload["tableSchema"]["foreignKeys"] = [
+            {"columnReference": column,
+             "reference": {"resource": resource,
+                           "columnReference": target}}
+            for column, resource, target in FOREIGN_KEYS[table]]
     if primary_key == ["uri"]:
         payload["tableSchema"]["aboutUrl"] = "{uri}"
     return json_bytes(payload)
@@ -663,18 +841,12 @@ def build_dataset_tables(master: Master) -> dict[str, bytes]:
     outputs: dict[str, bytes] = {}
     for name, (fields, rows) in dataset_tables(master).items():
         outputs[f"{name}.csv"] = csv_bytes(fields, rows)
-        uri_fields = {
-            field for field in fields
-            if field in {"activity", "stage", "applies_to", "evidence", "party"}
-        }
         key = {
             "assignment-roles": ["assignment_id", "role", "party"],
             "assignment-sources": ["assignment_id", "source_id"],
         }.get(name, [fields[0]])
-        descriptions = ROLE_EVIDENCE_DESCRIPTIONS if name == "assignment-roles" \
-            else None
         outputs[f"{name}.csv-metadata.json"] = metadata_bytes(
-            f"{name}.csv", fields, key, uri_fields, descriptions)
+            f"{name}.csv", fields, key, set(), table=name)
     outputs["transport-raci.json"] = json_bytes(nested_json(master))
     return outputs
 
@@ -808,6 +980,198 @@ def nested_json(master: Master) -> dict[str, Any]:
         "scope": MEATH_SCOPE,
         "activities": activities,
     }
+
+
+SCHEMA_PATH = REPO / "public" / "schemas" / "transport-raci.schema.json"
+SCHEMA_ID = f"{BASE}/schemas/transport-raci.schema.json"
+
+
+def json_schema(master: Master) -> dict[str, Any]:
+    """JSON Schema (draft 2020-12) for transport-raci.json.
+
+    Closed sets come from the master data and the validation module; open ID
+    sets get patterns so a new party or source is not a schema change.
+    """
+    def text(description: str, **extra: Any) -> dict[str, Any]:
+        return {"type": "string", "description": description, **extra}
+
+    def uri(description: str, prefix: str | None = None) -> dict[str, Any]:
+        out = text(description, format="uri")
+        if prefix:
+            out["pattern"] = f"^{re.escape(prefix)}"
+        return out
+
+    def obj(description: str, props: dict[str, Any]) -> dict[str, Any]:
+        return {"type": "object", "description": description,
+                "properties": props, "required": list(props),
+                "additionalProperties": False}
+
+    def ref(name: str) -> dict[str, Any]:
+        return {"$ref": f"#/$defs/{name}"}
+
+    activity_id = r"[A-Z]{1,2}-[0-9]+[a-z]?"
+    stage_id = r"S[0-9]+[A-Za-z]*"
+    row_id = f"{activity_id}\\.{stage_id}"
+    evidence_ids = [level.evidence_id for level in master.evidence_levels]
+    roles = list(ROLES)
+    coverage = [ASSESSED, NOT_ASSESSED]
+    activity_docs = COLUMN_DOCS["assignments"]
+    role_docs = COLUMN_DOCS["assignment-roles"]
+    row_docs = COLUMN_DOCS["rows"]
+
+    defs = {
+        "evidenceId": text(
+            "ID of an evidence level, as in the raci-evidence-level "
+            "vocabulary.", enum=evidence_ids),
+        "role": obj(
+            "One party holding one RACI role on an assessed line.", {
+                "role": text(role_docs["role"]["description"], enum=roles),
+                "party_id": text(
+                    "ID of the party, as in the transport-raci-party "
+                    "vocabulary.", pattern=r"^[A-Za-z]+(-[A-Za-z]+)*$"),
+                "party_uri": uri(role_docs["party"]["description"],
+                                 f"{NS}/transport-raci-party#"),
+                "plain_label": text(
+                    "Plain-language name of the party. Council organs name "
+                    "the council the line was assessed for."),
+                "qualifier": text(role_docs["qualifier"]["description"]),
+                "evidence_id": ref("evidenceId"),
+                "evidence_label": text("Label of the evidence level of the "
+                                       "role."),
+                "evidence_plain_label": text(
+                    "Plain-language label of the evidence level of the "
+                    "role."),
+                "evidence_differs_from_line": {
+                    "type": "boolean",
+                    "description": (
+                        "True when the evidence of the role differs from the "
+                        "evidence of its assessed line.")},
+            }),
+        "assignment": obj(
+            "One assessed line: the roles for an activity at a stage, "
+            "optionally for a variant.", {
+                "assignment_id": text(
+                    activity_docs["assignment_id"]["description"],
+                    pattern=f"^{row_id}(~[a-z0-9]+(-[a-z0-9]+)*)?$"),
+                "variant_id": text(
+                    "ID of the variant this line records, as in "
+                    "variants.csv. Empty when the line is not a variant.",
+                    pattern=r"^([a-z0-9]+(-[a-z0-9]+)*)?$"),
+                "variant_label": text(
+                    "Label of the variant. Empty when the line is not a "
+                    "variant."),
+                "evidence_id": ref("evidenceId"),
+                "evidence_label": text("Label of the evidence level of the "
+                                       "line."),
+                "evidence_plain_label": text(
+                    "Plain-language label of the evidence level of the "
+                    "line."),
+                "sources": {
+                    "type": "array",
+                    "description": ("IDs of the sources cited by the line, "
+                                    "as in sources.csv."),
+                    "items": text(
+                        "ID of a source.",
+                        pattern=r"^[A-Za-z0-9]+(-[A-Za-z0-9]+)*$")},
+                "public_note": text(activity_docs["public_note"]["description"]),
+                "no_local_authority_role": {
+                    "type": ["boolean", "null"],
+                    "description": NO_LOCAL_AUTHORITY_ROLE_DOC},
+                "roles": {
+                    "type": "array",
+                    "description": (
+                        "The roles published for the line. Empty when the "
+                        "roles are not yet published."),
+                    "items": ref("role")},
+            }),
+        "stage": obj(
+            "One lifecycle stage of an activity, with its coverage state "
+            "and assessed lines.", {
+                "stage_id": text(
+                    "ID of the lifecycle stage.", pattern=f"^{stage_id}$"),
+                "stage_name": text("Plain name of the lifecycle stage."),
+                "row_id": text(row_docs["row_id"]["description"],
+                               pattern=f"^{row_id}$"),
+                "coverage": text(row_docs["coverage"]["description"],
+                                 enum=coverage),
+                "assessed_lines": {
+                    "type": "integer", "minimum": 0,
+                    "description": row_docs["assessed_lines"]["description"]},
+                "assignments": {
+                    "type": "array",
+                    "description": "The assessed lines on the row.",
+                    "items": ref("assignment")},
+            }),
+        "grouping": obj(
+            "A grouping the activity belongs to.", {
+                "grouping_id": text("ID of the grouping.",
+                                    pattern=r"^[A-Z]{1,2}[0-9]+$"),
+                "name": text("Name of the grouping."),
+                "primary": {
+                    "type": "boolean",
+                    "description": ("True when this is the primary grouping "
+                                    "of the activity.")},
+            }),
+        "cofog": obj(
+            "A COFOG class linked to the activity.", {
+                "code": text("COFOG code of the class.",
+                             pattern=r"^[0-9]{2}(\.[0-9](\.[0-9])?)?$"),
+                "status": text(
+                    "Whether the link to the class is confirmed or a "
+                    "candidate.", enum=sorted(COFOG_STATUSES)),
+                "uri": uri("URI of the class in the COFOG vocabulary.",
+                           f"{NS}/cofog#"),
+            }),
+        "coverage": obj(
+            "Counts of the activity's rows and assessed lines.", {
+                "rows": {"type": "integer", "minimum": 0,
+                         "description": "Number of rows for the activity."},
+                "assessed": {"type": "integer", "minimum": 0,
+                             "description": "Number of rows assessed."},
+                "not_assessed": {"type": "integer", "minimum": 0,
+                                 "description": "Number of rows not assessed."},
+                "assessed_lines": {
+                    "type": "integer", "minimum": 0,
+                    "description": "Number of assessed lines on the activity."},
+            }),
+        "activity": obj(
+            "A transport activity with its definition, groupings, COFOG "
+            "links, coverage counts and stages.", {
+                "activity_id": text("ID of the transport activity.",
+                                    pattern=f"^{activity_id}$"),
+                "name": text("Plain name of the activity."),
+                "definition": text("Plain definition of the activity."),
+                "status": text("Status of the activity in the model.",
+                               enum=sorted(ACTIVITY_STATUSES)),
+                "groupings": {"type": "array",
+                              "description": "Groupings the activity belongs to.",
+                              "items": ref("grouping")},
+                "cofog": {"type": "array",
+                          "description": "COFOG classes linked to the activity.",
+                          "items": ref("cofog")},
+                "coverage": ref("coverage"),
+                "stages": {"type": "array",
+                           "description": "The lifecycle stages of the activity.",
+                           "items": ref("stage")},
+            }),
+    }
+    envelope = obj(
+        "Transport RACI: who is Responsible, Accountable, Consulted and "
+        "Informed for local transport activities, nested by activity, "
+        "stage and assignment.", {
+            "dataset": {"const": "transport-raci",
+                        "description": "Identifier of the dataset."},
+            "version": text("Version of the dataset.",
+                            pattern=r"^[0-9]+\.[0-9]+\.[0-9]+$"),
+            "scope": text("Statement of the council the assignments were "
+                          "analysed for."),
+            "activities": {"type": "array",
+                           "description": "The transport activities.",
+                           "items": ref("activity")},
+        })
+    return {"$schema": "https://json-schema.org/draft/2020-12/schema",
+            "$id": SCHEMA_ID, "title": "Transport RACI", **envelope,
+            "$defs": defs}
 
 
 # ---------------------------------------------------------------------------
@@ -986,6 +1350,8 @@ guidance or observed practice)".
 - [sources.csv](sources.csv), [variants.csv](variants.csv) and
   [boundary-rules.csv](boundary-rules.csv) — the cited sources, the variant
   labels and the boundary rules.
+- [transport-raci.schema.json](../../schemas/transport-raci.schema.json) — the
+  JSON Schema for `transport-raci.json`.
 - [METHODOLOGY.md](METHODOLOGY.md) — how the model was built and what it means.
 
 ## Roles awaiting review
@@ -1024,7 +1390,19 @@ Licence: [CC BY 4.0]({LICENSE}).
 """
 
 
+def released_versions() -> list[str]:
+    """Versions on disk under public/v*/transport-raci/ plus VERSION, newest first."""
+    found = {VERSION}
+    for d in (REPO / "public").glob("v*/transport-raci"):
+        found.add(d.parent.name[1:])
+    return sorted(found, key=lambda v: tuple(int(x) for x in v.split(".")), reverse=True)
+
+
 def build_llms(master: Master) -> str:
+    version_links = "\n".join(
+        f"- [Version {v}]({BASE}/v{v}/transport-raci/README.md)"
+        for v in released_versions()
+    )
     return f"""# Transport RACI
 
 > Who is Responsible, Accountable, Consulted and Informed for local transport
@@ -1053,20 +1431,11 @@ def build_llms(master: Master) -> str:
 - [README]({BASE}/latest/transport-raci/README.md)
 - [Methodology]({BASE}/latest/transport-raci/METHODOLOGY.md)
 - [Nested JSON]({BASE}/latest/transport-raci/transport-raci.json)
+- [JSON Schema]({SCHEMA_ID})
 - [Wide reading view]({BASE}/latest/transport-raci/raci-wide.csv)
 - [Coverage rows]({BASE}/latest/transport-raci/rows.csv)
 - [Assignments]({BASE}/latest/transport-raci/assignments.csv)
-- [Version 0.13.0]({BASE}/v0.13.0/transport-raci/README.md)
-- [Version 0.10.0]({BASE}/v0.10.0/transport-raci/README.md)
-- [Version 0.9.0]({BASE}/v0.9.0/transport-raci/README.md)
-- [Version 0.8.0]({BASE}/v0.8.0/transport-raci/README.md)
-- [Version 0.7.0]({BASE}/v0.7.0/transport-raci/README.md)
-- [Version 0.6.0]({BASE}/v0.6.0/transport-raci/README.md)
-- [Version 0.5.0]({BASE}/v0.5.0/transport-raci/README.md)
-- [Version 0.4.0]({BASE}/v0.4.0/transport-raci/README.md)
-- [Version 0.3.0]({BASE}/v0.3.0/transport-raci/README.md)
-- [Version 0.2.0]({BASE}/v0.2.0/transport-raci/README.md)
-- [Version 0.1.0]({BASE}/v0.1.0/transport-raci/README.md)
+{version_links}
 """
 
 
@@ -1074,7 +1443,7 @@ def build_llms(master: Master) -> str:
 # Catalogue
 
 
-def build_catalogue(master: Master, modified: str) -> bytes:
+def build_catalogue(master: Master, modified: str) -> str:
     urls: list[str] = []
     for source in master.sources:
         for url in source.urls.split(";"):
@@ -1082,21 +1451,11 @@ def build_catalogue(master: Master, modified: str) -> bytes:
             if url and url not in urls:
                 urls.append(url)
     distributions = []
-    descriptions = {
-        "assignments": "One line per assessed activity × stage assignment.",
-        "assignment-roles": "One line per role (R, A, C or I) and party, with the evidence for that role.",
-        "assignment-sources": "The source IDs cited by each assignment.",
-        "variants": "The variant labels used on assignments.",
-        "sources": "Citations and URLs for every source cited.",
-        "boundary-rules": "The boundary rules used to allocate decisions to stages.",
-        "rows": "Every activity × stage row with its coverage state.",
-        "raci-wide": "A generated reading view, one line per assignment.",
-    }
     for name in DATASET_TABLES:
         distributions.append(f"""    dcat:distribution [
         a dcat:Distribution ;
         dct:title "{name}.csv"@en ;
-        dct:description "{turtle_string(descriptions[name])}"@en ;
+        dct:description "{turtle_string(TABLE_DOCS[name])}"@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
         dcat:accessURL <{BASE}/latest/transport-raci/{name}.csv> ;
         dcat:downloadURL <{BASE}/v{VERSION}/transport-raci/{name}.csv> ;
@@ -1112,6 +1471,7 @@ def build_catalogue(master: Master, modified: str) -> bytes:
         dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
         dcat:accessURL <{BASE}/latest/transport-raci/transport-raci.json> ;
         dcat:downloadURL <{BASE}/v{VERSION}/transport-raci/transport-raci.json> ;
+        dct:conformsTo <{SCHEMA_ID}> ;
         dct:license <{LICENSE}> ;
         dcat:mediaType "application/json" ;
     ]""")
@@ -1193,6 +1553,7 @@ def build_all(master: Master) -> dict[Path, bytes]:
                           CATALOG.read_text(encoding="utf-8"))
         if found:
             modified = found.group(1)
+    outputs[SCHEMA_PATH] = json_bytes(json_schema(master))
     outputs[CATALOG] = build_catalogue(master, modified).encode("utf-8")
     return outputs
 
@@ -1224,7 +1585,7 @@ def check(master: Master, outputs: dict[Path, bytes]) -> list[Path]:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser = argparse.ArgumentParser(description=(__doc__ or "").splitlines()[0])
     parser.add_argument("--check", action="store_true",
                         help="compare the committed files with what this "
                              "script would write, without writing")
