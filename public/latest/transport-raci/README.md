@@ -68,15 +68,35 @@ guidance or observed practice)".
 - 5 roles awaiting review.
 - 41 roles with evidence of their own.
 
+## Classification columns
+
+Every row and every wide-view line names its classification three ways, from
+coarsest to finest:
+
+- `grouping_id` — the transport RACI grouping, for example `RT1`. It joins to
+  the [transport-activity](../../vocabularies/transport-activity.md)
+  vocabulary.
+- `cofog_code` and `cofog_label` — the official COFOG 1999 class the grouping
+  hangs from, for example `04.5.1` "Road transport".
+- `l4_code` and `l4_label` — the project-defined level 4 term, for example
+  `04.5.1.1` "Road network infrastructure", published in the
+  [cofog-1999-x-transport](../../vocabularies/cofog-1999-x-transport.md)
+  vocabulary. `x-none` means the grouping has no COFOG anchor; it is not a
+  COFOG code.
+
+The level 4 terms are analysis compiled by PublicInformation.ie, not official
+COFOG. The official class above them is unchanged.
+
 ## Files
 
 - [assignments.csv](assignments.csv) — one line per assessed assignment.
 - [assignment-roles.csv](assignment-roles.csv) — one line per role, with the
   party URI and the evidence for that role.
 - [assignment-sources.csv](assignment-sources.csv) — the sources for each line.
-- [rows.csv](rows.csv) — every activity × stage row with its coverage state.
+- [rows.csv](rows.csv) — every activity × stage row with its grouping, COFOG class and level 4 term, and its coverage state.
 - [raci-wide.csv](raci-wide.csv) — a generated reading view, one line per
-  assignment with readable party names and evidence. It is never edited.
+  assignment with its grouping, COFOG class and level 4 term, readable party
+  names and evidence. It is never edited.
 - [transport-raci.json](transport-raci.json) — the same data nested by
   activity → stage → assignments, for programs and LLMs.
 - [sources.csv](sources.csv), [variants.csv](variants.csv) and

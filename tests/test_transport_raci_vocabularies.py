@@ -191,8 +191,8 @@ def test_check_detects_a_hand_edit(tmp_path: Path, monkeypatch) -> None:
     shutil.copytree(REPO / "public" / "ns", tmp_path / "ns")
     shutil.copytree(REPO / "public" / "latest" / "transport-raci",
                     tmp_path / "latest" / "transport-raci")
-    shutil.copytree(REPO / "public" / "v0.15.0" / "transport-raci",
-                    tmp_path / "v0.15.0" / "transport-raci")
+    shutil.copytree(REPO / "public" / "v0.16.0" / "transport-raci",
+                    tmp_path / "v0.16.0" / "transport-raci")
     shutil.copytree(REPO / "public" / "catalog", tmp_path / "catalog")
     shutil.copytree(REPO / "public" / "schemas", tmp_path / "schemas")
     versions = generator.released_versions()
@@ -202,7 +202,7 @@ def test_check_detects_a_hand_edit(tmp_path: Path, monkeypatch) -> None:
         "VOCAB_DIR": tmp_path / "vocabularies",
         "NS_DIR": tmp_path / "ns",
         "LATEST_DIR": tmp_path / "latest" / "transport-raci",
-        "VERSION_DIR": tmp_path / "v0.15.0" / "transport-raci",
+        "VERSION_DIR": tmp_path / "v0.16.0" / "transport-raci",
         "CATALOG": tmp_path / "catalog" / "dataset-transport-raci.ttl",
         "SCHEMA_PATH": tmp_path / "schemas" / "transport-raci.schema.json",
     }.items():
