@@ -21,6 +21,18 @@ division (for example 04 Economic affairs), group (04.5 Transport) and class
 (04.5.1 Road transport). The fourth level is project-defined and is not an
 official COFOG level.
 
+It is published separately as the `cofog-1999-x-transport` vocabulary, so the
+official vocabulary keeps its terms and their meanings. Each level 4 term is
+anchored on the class it extends: for example `04.5.1.1` "Road network
+infrastructure" sits beneath `04.5.1` "Road transport". A term whose anchor is
+still a candidate is linked with `skos:related` rather than `skos:broader`.
+
+The published rows name their classification three ways, from coarsest to
+finest: `grouping_id` (`RT1`, the transport grouping), the official class
+(`cofog_code` and `cofog_label`, `04.5.1`) and the level 4 term (`l4_code` and
+`l4_label`, `04.5.1.1`). The reserved `l4_code` value `x-none` marks a grouping
+with no COFOG anchor; it is not a COFOG code.
+
 Transport activities outside 04.5 stay under their own COFOG function. Traffic
 control and enforcement, pollution abatement, land-use planning, street
 lighting, electricity supply and education are therefore cross-cutting
