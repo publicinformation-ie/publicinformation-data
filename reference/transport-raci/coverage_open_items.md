@@ -24,6 +24,12 @@ at commit 89a45a94). Nothing here is applied by this file; it is a prioritisatio
 
 RT-28.S1, S13a, S13b, S14 and S15 are each ruled through their variant keys and count once.
 
+## Classification anchors closed
+
+| Item | Ruling | Source |
+|---|---|---|
+| `X6 Education and school-facility functions` anchored at COFOG division `09` | Re-anchored at class `09.6.0 Subsidiary services to education`, placement stays `candidate`. Recorded as a correction (`groupings`, `X6`, `cofog_class`). | [UNSD COFOG 1999, 09.6.0](https://unstats.un.org/unsd/classifications/Econ/Structure/Detail/EN/4/09_6_0) (`P14`): the class covers the operation or support of transportation chiefly for students. |
+
 ## Themes closed since the last review
 
 | Theme | Rows | Closed by |

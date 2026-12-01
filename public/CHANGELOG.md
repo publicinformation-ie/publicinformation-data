@@ -4,6 +4,30 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [cofog-1999-x-transport 0.1.0] - 2026-12-01
+
+The first COFOG 1999 level 4 extension: the transport RACI's groupings, published as terms beneath the official classes.
+
+### Added
+- `cofog-1999-x-transport.json`, `cofog-1999-x-transport.csv`, `cofog-1999-x-transport.csv-metadata.json` and `cofog-1999-x-transport.ttl`: 31 project-defined terms, such as `04.5.1.1` "Road network infrastructure", anchored on eleven COFOG 1999 classes.
+- The resolver page [`/ns/cofog-1999-x-transport/`](https://data.publicinformation.ie/ns/cofog-1999-x-transport/), a vocabulary README, and a DCAT record at `public/catalog/dataset-cofog-1999-x-transport.ttl`.
+- Each term is `skos:exactMatch` its transport activity vocabulary grouping, and the grouping matches back.
+- A link from the `cofog-1999` README, resolver page and catalogue record to the extension.
+
+### Changed
+- No change to `cofog-1999.json`, `.csv`, `.csv-metadata.json` or `.ttl`: the official vocabulary still has 188 terms, the same notation set and the same URIs, and `https://data.publicinformation.ie/ns/cofog#<code>` still means the COFOG 1999 concept.
+- No published SPC record changes, and the SPC meetings schema's COFOG enum still holds 188 codes.
+
+## [transport-raci 0.15.0] - 2026-12-01
+
+### Added
+- Each grouping in `transport-activity.ttl` is `skos:exactMatch` its term in the new COFOG 1999 level 4 extension, for example `RT1` matches `cofog-1999-x-transport#04.5.1.1`. Grouping URIs do not change.
+
+### Changed
+- **Breaking (data).** Grouping `X6` "Education and school-facility functions" moves from COFOG division `09` to class `09.6.0` "Subsidiary services to education", whose UNSD note covers the operation or support of transportation for students. The placement stays `candidate`, so the link stays `skos:related`. `rows.csv` and `raci-wide.csv` show `09.6.0` for `X-10` and `X-11`, whose primary grouping is `X6`, and the activity-level COFOG links for `X-10`, `X-11` and `X-12` follow it.
+- `groupings.csv` gains a stable `l4_code` column: the four-segment level 4 notation of each grouping, or `x-none` for the one grouping with no COFOG anchor.
+- Published at `public/v0.15.0/transport-raci/`. Earlier version folders stay in place unchanged.
+
 ## [transport-raci 0.14.0] - 2026-11-30
 
 Changes from the first public review of the published CSVs.

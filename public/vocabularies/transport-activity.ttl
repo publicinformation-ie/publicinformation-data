@@ -6,7 +6,7 @@
     a skos:ConceptScheme ;
     dct:title "Transport activities and L4 groupings"@en ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.14.0" ;
+    owl:versionInfo "0.15.0" ;
     skos:hasTopConcept <https://data.publicinformation.ie/ns/transport-activity#RT1>, <https://data.publicinformation.ie/ns/transport-activity#RT2>, <https://data.publicinformation.ie/ns/transport-activity#RT3>, <https://data.publicinformation.ie/ns/transport-activity#RT4>, <https://data.publicinformation.ie/ns/transport-activity#RT5>, <https://data.publicinformation.ie/ns/transport-activity#RT6>, <https://data.publicinformation.ie/ns/transport-activity#RT7>, <https://data.publicinformation.ie/ns/transport-activity#RT8>, <https://data.publicinformation.ie/ns/transport-activity#RT9>, <https://data.publicinformation.ie/ns/transport-activity#WT1>, <https://data.publicinformation.ie/ns/transport-activity#WT2>, <https://data.publicinformation.ie/ns/transport-activity#WT3>, <https://data.publicinformation.ie/ns/transport-activity#WT4>, <https://data.publicinformation.ie/ns/transport-activity#RL1>, <https://data.publicinformation.ie/ns/transport-activity#RL2>, <https://data.publicinformation.ie/ns/transport-activity#RL3>, <https://data.publicinformation.ie/ns/transport-activity#RL4>, <https://data.publicinformation.ie/ns/transport-activity#RL5>, <https://data.publicinformation.ie/ns/transport-activity#AT1>, <https://data.publicinformation.ie/ns/transport-activity#AT2>, <https://data.publicinformation.ie/ns/transport-activity#AT3>, <https://data.publicinformation.ie/ns/transport-activity#AT4>, <https://data.publicinformation.ie/ns/transport-activity#OT1>, <https://data.publicinformation.ie/ns/transport-activity#OT2>, <https://data.publicinformation.ie/ns/transport-activity#X1>, <https://data.publicinformation.ie/ns/transport-activity#X2>, <https://data.publicinformation.ie/ns/transport-activity#X3>, <https://data.publicinformation.ie/ns/transport-activity#X4>, <https://data.publicinformation.ie/ns/transport-activity#X5>, <https://data.publicinformation.ie/ns/transport-activity#X6>, <https://data.publicinformation.ie/ns/transport-activity#X7> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RT1>
@@ -16,6 +16,7 @@
     skos:definition "Road network infrastructure. COFOG class 04.5.1 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.1> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RT2>
@@ -25,6 +26,7 @@
     skos:definition "Walking infrastructure. COFOG class 04.5.1 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.2> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RT3>
@@ -34,6 +36,7 @@
     skos:definition "Cycling infrastructure. COFOG class 04.5.1 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.3> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RT4>
@@ -43,6 +46,7 @@
     skos:definition "Road passenger transport infrastructure. COFOG class 04.5.1 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.4> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RT5>
@@ -52,6 +56,7 @@
     skos:definition "Road passenger transport services. COFOG class 04.5.1 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.5> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RT6>
@@ -61,6 +66,7 @@
     skos:definition "Road freight and logistics. COFOG class 04.5.1 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.6> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RT7>
@@ -70,6 +76,7 @@
     skos:definition "Parking and kerbside management. COFOG class 04.5.1 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.7> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RT8>
@@ -79,6 +86,7 @@
     skos:definition "Road transport regulation. COFOG class 04.5.1 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.8> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RT9>
@@ -88,6 +96,7 @@
     skos:definition "Road transport funding and administration. COFOG class 04.5.1 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.9> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#WT1>
@@ -97,6 +106,7 @@
     skos:definition "Port and harbour infrastructure. COFOG class 04.5.2 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.2> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.2.1> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#WT2>
@@ -106,6 +116,7 @@
     skos:definition "Water transport infrastructure. COFOG class 04.5.2 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.2> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.2.2> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#WT3>
@@ -115,6 +126,7 @@
     skos:definition "Water passenger and freight services. COFOG class 04.5.2 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.2> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.2.3> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#WT4>
@@ -124,6 +136,7 @@
     skos:definition "Water transport regulation and administration. COFOG class 04.5.2 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.2> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.2.4> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RL1>
@@ -133,6 +146,7 @@
     skos:definition "Railway infrastructure. COFOG class 04.5.3 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.3> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.3.1> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RL2>
@@ -142,6 +156,7 @@
     skos:definition "Urban rapid transit infrastructure. COFOG class 04.5.3 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.3> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.3.2> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RL3>
@@ -151,6 +166,7 @@
     skos:definition "Railway passenger and freight services. COFOG class 04.5.3 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.3> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.3.3> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RL4>
@@ -160,6 +176,7 @@
     skos:definition "Railway regulation and safety. COFOG class 04.5.3 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.3> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.3.4> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RL5>
@@ -169,6 +186,7 @@
     skos:definition "Rail funding and administration. COFOG class 04.5.3 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.3> ;
     skos:note "Status: retired"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.3.5> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#AT1>
@@ -178,6 +196,7 @@
     skos:definition "Airport and airfield infrastructure. COFOG class 04.5.4 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.4> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.4.1> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#AT2>
@@ -187,6 +206,7 @@
     skos:definition "Air passenger and freight services. COFOG class 04.5.4 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.4> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.4.2> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#AT3>
@@ -196,6 +216,7 @@
     skos:definition "Aviation regulation and administration. COFOG class 04.5.4 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.4> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.4.3> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#AT4>
@@ -205,6 +226,7 @@
     skos:definition "Aviation funding and investment. COFOG class 04.5.4 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.4> ;
     skos:note "Status: retired"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.4.4> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#OT1>
@@ -214,6 +236,7 @@
     skos:definition "Pipeline transport. COFOG class 04.5.5 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.5> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.5.1> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#OT2>
@@ -223,6 +246,7 @@
     skos:definition "Other transport systems. COFOG class 04.5.5 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.5> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.5.2> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#X1>
@@ -232,6 +256,7 @@
     skos:definition "Traffic control, policing and enforcement. COFOG class 03.1.0 (candidate)."@en ;
     skos:related <https://data.publicinformation.ie/ns/cofog#03.1.0> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#03.1.0.1> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#X2>
@@ -241,6 +266,7 @@
     skos:definition "Transport-related pollution abatement. COFOG class 05.3.0 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#05.3.0> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#05.3.0.1> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#X3>
@@ -250,6 +276,7 @@
     skos:definition "Land-use and spatial planning, including the event-licensing interface. COFOG class 06.2.0 (candidate)."@en ;
     skos:related <https://data.publicinformation.ie/ns/cofog#06.2.0> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#06.2.0.1> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#X4>
@@ -259,6 +286,7 @@
     skos:definition "Street lighting. COFOG class 06.4.0 (confirmed)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/cofog#06.4.0> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#06.4.0.1> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#X5>
@@ -268,15 +296,17 @@
     skos:definition "Electricity supply infrastructure. COFOG class 04.3.5 (candidate)."@en ;
     skos:related <https://data.publicinformation.ie/ns/cofog#04.3.5> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.3.5.1> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#X6>
     a skos:Concept ;
     skos:notation "X6" ;
     skos:prefLabel "Education and school-facility functions"@en ;
-    skos:definition "Education and school-facility functions. COFOG class 09 (candidate)."@en ;
-    skos:related <https://data.publicinformation.ie/ns/cofog#09> ;
+    skos:definition "Education and school-facility functions. COFOG class 09.6.0 (candidate)."@en ;
+    skos:related <https://data.publicinformation.ie/ns/cofog#09.6.0> ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#09.6.0.1> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#X7>
@@ -285,6 +315,7 @@
     skos:prefLabel "Climate policy and cross-cutting administration, including transport funding programmes"@en ;
     skos:definition "Climate policy and cross-cutting administration, including transport funding programmes. A cross-cutting grouping with no single COFOG class."@en ;
     skos:note "Status: active"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/cofog-1999-x-transport#x-none> ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
 
 <https://data.publicinformation.ie/ns/transport-activity#RT-01>
@@ -1008,8 +1039,8 @@
     skos:prefLabel "Provide school travel education and behaviour-change programmes"@en ;
     skos:definition "Educational programmes delivered through schools, distinguished from public-road infrastructure and traffic enforcement."@en ;
     skos:broader <https://data.publicinformation.ie/ns/transport-activity#X6> ;
-    skos:related <https://data.publicinformation.ie/ns/cofog#09> ;
-    skos:scopeNote "COFOG 09: candidate"@en ;
+    skos:related <https://data.publicinformation.ie/ns/cofog#09.6.0> ;
+    skos:scopeNote "COFOG 09.6.0: candidate"@en ;
     skos:note "Status: active"@en ;
     skos:note "Stages: S1, S3, S9, S11, S15"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
@@ -1020,8 +1051,8 @@
     skos:prefLabel "Provide and maintain bicycle parking on school or campus property"@en ;
     skos:definition "Facilities on school, university or other educational property, subject to the property owner's responsibilities and relevant agreements. Consent route depends on the property owner (UNVERIFIED)."@en ;
     skos:broader <https://data.publicinformation.ie/ns/transport-activity#X6> ;
-    skos:related <https://data.publicinformation.ie/ns/cofog#09> ;
-    skos:scopeNote "COFOG 09: candidate"@en ;
+    skos:related <https://data.publicinformation.ie/ns/cofog#09.6.0> ;
+    skos:scopeNote "COFOG 09.6.0: candidate"@en ;
     skos:note "Status: active"@en ;
     skos:note "Stages: S2, S3, S4, S5, S5G, S6, S7a, S7c, S9, S10, S12, S15"@en ;
     skos:inScheme <https://data.publicinformation.ie/ns/transport-activity> .
@@ -1036,8 +1067,8 @@
     skos:related <https://data.publicinformation.ie/ns/transport-activity#RT9> ;
     skos:related <https://data.publicinformation.ie/ns/cofog#03.1.0> ;
     skos:scopeNote "COFOG 03.1.0: candidate"@en ;
-    skos:related <https://data.publicinformation.ie/ns/cofog#09> ;
-    skos:scopeNote "COFOG 09: candidate"@en ;
+    skos:related <https://data.publicinformation.ie/ns/cofog#09.6.0> ;
+    skos:scopeNote "COFOG 09.6.0: candidate"@en ;
     skos:related <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
     skos:scopeNote "COFOG 04.5.1: confirmed"@en ;
     skos:note "Status: active"@en ;

@@ -61,7 +61,8 @@ TABLE_FILES = {
 TABLE_FIELDS: dict[str, list[str]] = {
     "stages": ["stage_id", "name", "definition", "sort_order", "public_name",
                "public_definition"],
-    "groupings": ["grouping_id", "name", "cofog_class", "cofog_status", "status"],
+    "groupings": ["grouping_id", "name", "cofog_class", "cofog_status", "status",
+                  "l4_code"],
     "activities": ["activity_id", "name", "definition", "status", "register_note",
                    "public_name", "public_definition"],
     "activity_groupings": ["activity_id", "grouping_id", "is_primary"],
@@ -98,6 +99,7 @@ TABLE_FIELDS: dict[str, list[str]] = {
 CORRECTABLE_FIELDS: dict[str, tuple[str, ...]] = {
     "activities": ("name", "definition"),
     "stages": ("name", "definition"),
+    "groupings": ("cofog_class",),
     "parties": ("name", "description"),
     "sources": ("citation", "urls"),
     "assignments": ("note",),
@@ -163,6 +165,7 @@ class Grouping:
     cofog_class: str
     cofog_status: str
     status: str
+    l4_code: str
 
 
 @dataclass(frozen=True)

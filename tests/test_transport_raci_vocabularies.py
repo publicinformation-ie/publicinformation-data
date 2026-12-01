@@ -98,6 +98,44 @@ def test_candidate_grouping_is_related_only() -> None:
     assert cofog_broader == []
 
 
+def test_grouping_matches_its_level_4_term() -> None:
+    rdflib = pytest.importorskip("rdflib")
+    from rdflib.namespace import SKOS
+
+    graph = rdflib.Graph()
+    graph.parse(VOCAB / "transport-activity.ttl", format="turtle")
+    assert (rdflib.URIRef(f"{BASE}/transport-activity#RT1"), SKOS.exactMatch,
+            rdflib.URIRef(
+                f"{BASE}/cofog-1999-x-transport#04.5.1.1")) in graph
+
+
+def test_reanchored_grouping_matches_and_relates_to_the_class() -> None:
+    rdflib = pytest.importorskip("rdflib")
+    from rdflib.namespace import SKOS
+
+    graph = rdflib.Graph()
+    graph.parse(VOCAB / "transport-activity.ttl", format="turtle")
+    subject = rdflib.URIRef(f"{BASE}/transport-activity#X6")
+    assert (subject, SKOS.exactMatch,
+            rdflib.URIRef(
+                f"{BASE}/cofog-1999-x-transport#09.6.0.1")) in graph
+    assert (subject, SKOS.related,
+            rdflib.URIRef(f"{BASE}/cofog#09.6.0")) in graph
+    assert not list(graph.objects(subject, SKOS.broader))
+
+
+def test_retired_grouping_still_matches_its_level_4_term() -> None:
+    rdflib = pytest.importorskip("rdflib")
+    from rdflib.namespace import SKOS
+
+    graph = rdflib.Graph()
+    graph.parse(VOCAB / "transport-activity.ttl", format="turtle")
+    subject = rdflib.URIRef(f"{BASE}/transport-activity#RL5")
+    assert (subject, SKOS.exactMatch,
+            rdflib.URIRef(
+                f"{BASE}/cofog-1999-x-transport#04.5.3.5")) in graph
+
+
 def test_no_cofog_concept_is_declared() -> None:
     rdflib = pytest.importorskip("rdflib")
 
@@ -153,8 +191,8 @@ def test_check_detects_a_hand_edit(tmp_path: Path, monkeypatch) -> None:
     shutil.copytree(REPO / "public" / "ns", tmp_path / "ns")
     shutil.copytree(REPO / "public" / "latest" / "transport-raci",
                     tmp_path / "latest" / "transport-raci")
-    shutil.copytree(REPO / "public" / "v0.14.0" / "transport-raci",
-                    tmp_path / "v0.14.0" / "transport-raci")
+    shutil.copytree(REPO / "public" / "v0.15.0" / "transport-raci",
+                    tmp_path / "v0.15.0" / "transport-raci")
     shutil.copytree(REPO / "public" / "catalog", tmp_path / "catalog")
     shutil.copytree(REPO / "public" / "schemas", tmp_path / "schemas")
     versions = generator.released_versions()
@@ -164,7 +202,7 @@ def test_check_detects_a_hand_edit(tmp_path: Path, monkeypatch) -> None:
         "VOCAB_DIR": tmp_path / "vocabularies",
         "NS_DIR": tmp_path / "ns",
         "LATEST_DIR": tmp_path / "latest" / "transport-raci",
-        "VERSION_DIR": tmp_path / "v0.14.0" / "transport-raci",
+        "VERSION_DIR": tmp_path / "v0.15.0" / "transport-raci",
         "CATALOG": tmp_path / "catalog" / "dataset-transport-raci.ttl",
         "SCHEMA_PATH": tmp_path / "schemas" / "transport-raci.schema.json",
     }.items():
