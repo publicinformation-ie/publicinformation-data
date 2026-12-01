@@ -6,7 +6,7 @@
     a skos:ConceptScheme ;
     dct:title "Transport lifecycle stages"@en ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.15.0" ;
+    owl:versionInfo "0.16.0" ;
     skos:hasTopConcept <https://data.publicinformation.ie/ns/transport-stage#S1>, <https://data.publicinformation.ie/ns/transport-stage#S2>, <https://data.publicinformation.ie/ns/transport-stage#S3>, <https://data.publicinformation.ie/ns/transport-stage#S4>, <https://data.publicinformation.ie/ns/transport-stage#S5>, <https://data.publicinformation.ie/ns/transport-stage#S5G>, <https://data.publicinformation.ie/ns/transport-stage#S6>, <https://data.publicinformation.ie/ns/transport-stage#S7a>, <https://data.publicinformation.ie/ns/transport-stage#S7b>, <https://data.publicinformation.ie/ns/transport-stage#S7c>, <https://data.publicinformation.ie/ns/transport-stage#S7D>, <https://data.publicinformation.ie/ns/transport-stage#S8>, <https://data.publicinformation.ie/ns/transport-stage#S9>, <https://data.publicinformation.ie/ns/transport-stage#S10>, <https://data.publicinformation.ie/ns/transport-stage#S11>, <https://data.publicinformation.ie/ns/transport-stage#S12>, <https://data.publicinformation.ie/ns/transport-stage#S13a>, <https://data.publicinformation.ie/ns/transport-stage#S13b>, <https://data.publicinformation.ie/ns/transport-stage#S14>, <https://data.publicinformation.ie/ns/transport-stage#S15> .
 
 <https://data.publicinformation.ie/ns/transport-stage#S1>

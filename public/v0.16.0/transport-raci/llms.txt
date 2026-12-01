@@ -1,0 +1,56 @@
+# Transport RACI
+
+> Who is Responsible, Accountable, Consulted and Informed for local transport
+> activities and lifecycle stages. Compiled by PublicInformation.ie as
+> analysis, not official data and not legal advice.
+
+The assignments have been analysed for Meath County Council only. They may differ for other councils. Meath is in the Greater Dublin Area.
+
+## How to answer a question
+
+1. Read the activity from the JSON (nested activity → stage → assignment) or
+   filter `raci-wide.csv` by activity and stage.
+2. Check the row's `coverage`. `Not assessed` in `rows.csv` (`not assessed`
+   in the JSON) means the model has not assessed it; say so and do not invent
+   a role.
+3. Read the roles from `A`, `R`, `C` and `I`. A is the Accountable party.
+4. State the evidence in plain words from the `evidence` column.
+5. Read `no_local_authority_role` (`true` / `false` / `null` in the JSON;
+   `true` / `false` / `unknown` in the CSV): `true` means no council organ
+   holds a role on the assessed line; `false` means one does; unknown means it
+   is not established who is Accountable — not that the council has no role.
+   Do not say the council has no role.
+6. Cite the row ID (for example `RT-09.S12`) and the dataset version.
+7. When you need the classification, the rows and the wide view carry it three
+   ways: `grouping_id` (for example `RT1`), the official COFOG class
+   (`cofog_code`, `cofog_label`, for example `04.5.1`) and the project-defined
+   level 4 term (`l4_code`, `l4_label`, for example `04.5.1.1`). `x-none` means
+   the grouping has no COFOG anchor, not a missing value. The level 4 terms are
+   published in [cofog-1999-x-transport](https://data.publicinformation.ie/vocabularies/cofog-1999-x-transport.md).
+
+## Files
+
+- [README](https://data.publicinformation.ie/latest/transport-raci/README.md)
+- [Methodology](https://data.publicinformation.ie/latest/transport-raci/METHODOLOGY.md)
+- [Nested JSON](https://data.publicinformation.ie/latest/transport-raci/transport-raci.json)
+- [JSON Schema](https://data.publicinformation.ie/schemas/transport-raci.schema.json)
+- [Wide reading view](https://data.publicinformation.ie/latest/transport-raci/raci-wide.csv)
+- [Coverage rows](https://data.publicinformation.ie/latest/transport-raci/rows.csv)
+- [Assignments](https://data.publicinformation.ie/latest/transport-raci/assignments.csv)
+- [Version 0.16.0](https://data.publicinformation.ie/v0.16.0/transport-raci/README.md)
+- [Version 0.15.0](https://data.publicinformation.ie/v0.15.0/transport-raci/README.md)
+- [Version 0.14.0](https://data.publicinformation.ie/v0.14.0/transport-raci/README.md)
+- [Version 0.13.1](https://data.publicinformation.ie/v0.13.1/transport-raci/README.md)
+- [Version 0.13.0](https://data.publicinformation.ie/v0.13.0/transport-raci/README.md)
+- [Version 0.12.0](https://data.publicinformation.ie/v0.12.0/transport-raci/README.md)
+- [Version 0.11.0](https://data.publicinformation.ie/v0.11.0/transport-raci/README.md)
+- [Version 0.10.0](https://data.publicinformation.ie/v0.10.0/transport-raci/README.md)
+- [Version 0.9.0](https://data.publicinformation.ie/v0.9.0/transport-raci/README.md)
+- [Version 0.8.0](https://data.publicinformation.ie/v0.8.0/transport-raci/README.md)
+- [Version 0.7.0](https://data.publicinformation.ie/v0.7.0/transport-raci/README.md)
+- [Version 0.6.0](https://data.publicinformation.ie/v0.6.0/transport-raci/README.md)
+- [Version 0.5.0](https://data.publicinformation.ie/v0.5.0/transport-raci/README.md)
+- [Version 0.4.0](https://data.publicinformation.ie/v0.4.0/transport-raci/README.md)
+- [Version 0.3.0](https://data.publicinformation.ie/v0.3.0/transport-raci/README.md)
+- [Version 0.2.0](https://data.publicinformation.ie/v0.2.0/transport-raci/README.md)
+- [Version 0.1.0](https://data.publicinformation.ie/v0.1.0/transport-raci/README.md)
