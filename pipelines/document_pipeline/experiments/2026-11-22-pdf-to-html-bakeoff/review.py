@@ -374,9 +374,14 @@ class Handler(http.server.BaseHTTPRequestHandler):
         self._send(404, "not found")
 
     def _static(self, rel):
+        if ".." in rel.split("/"):
+            return self._send(404, "not found")
         target = (RESULTS / rel).resolve()
-        top = rel.split("/")[0]
-        if top not in SERVED_TOP or RESULTS.resolve() not in target.parents or not target.is_file():
+        try:   # allowlist the top-level dir of the RESOLVED path, not of the raw string
+            top = target.relative_to(RESULTS.resolve()).parts[0]
+        except (ValueError, IndexError):
+            return self._send(404, "not found")
+        if top not in SERVED_TOP or not target.is_file():
             return self._send(404, "not found")
         ctype = mimetypes.guess_type(str(target))[0] or "application/octet-stream"
         if ctype.startswith("text/") or ctype in ("application/json",):
@@ -386,6 +391,12 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def do_POST(self):
         if urlparse(self.path).path != "/answer":
             return self._send(404, "not found")
+        # CSRF guard: the page sends JSON (which a cross-site form cannot), and any Origin must be this server.
+        if self.headers.get("Content-Type", "").split(";")[0].strip() != "application/json":
+            return self._send(415, "application/json required")
+        origin = self.headers.get("Origin")
+        if origin and urlparse(origin).netloc != self.headers.get("Host"):
+            return self._send(403, "cross-origin write refused")
         try:
             n = int(self.headers.get("Content-Length", "0"))
             e = json.loads(self.rfile.read(n))
