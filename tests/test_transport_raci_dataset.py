@@ -16,7 +16,7 @@ from src.lib.transport_raci.model import INTERNAL_REF, LEAK_REF
 REPO = Path(__file__).resolve().parent.parent
 PUBLIC = REPO / "public"
 LATEST = PUBLIC / "latest" / "transport-raci"
-VERSIONED = PUBLIC / "v0.14.0" / "transport-raci"
+VERSIONED = PUBLIC / "v0.15.0" / "transport-raci"
 SCOPE = (
     "The assignments have been analysed for Meath County Council only. They "
     "may differ for other councils. Meath is in the Greater Dublin Area.")
@@ -246,7 +246,7 @@ def test_catalogue_download_urls_are_versioned() -> None:
     assert len(downloads) == 9
     for url in downloads:
         assert url.startswith(
-            "https://data.publicinformation.ie/v0.14.0/transport-raci/"), url
+            "https://data.publicinformation.ie/v0.15.0/transport-raci/"), url
         relative = url.removeprefix("https://data.publicinformation.ie/")
         assert (PUBLIC / relative).exists(), url
     for url in access:
@@ -366,7 +366,7 @@ def test_catalogue_parses_with_provenance() -> None:
     assert list(graph.objects(dataset, DCTERMS.license)) == [
         rdflib.URIRef("https://creativecommons.org/licenses/by/4.0/")]
     assert [str(value) for value in graph.objects(dataset, OWL.versionInfo)] == [
-        "0.14.0"]
+        "0.15.0"]
     assert list(graph.objects(
         dataset, rdflib.URIRef("http://www.w3.org/ns/adms#status")))
     derived = {str(value) for value in graph.objects(

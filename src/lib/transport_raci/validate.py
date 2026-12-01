@@ -36,6 +36,8 @@ KINDS = {"body", "organ", "category"}
 ACTIVITY_STATUSES = {"active", "retired", "placeholder"}
 GROUPING_STATUSES = {"active", "retired"}
 COFOG_STATUSES = {"confirmed", "candidate"}
+# The reserved level 4 code for a grouping with no COFOG anchor.
+NO_L4_ANCHOR = "x-none"
 
 
 @dataclass(frozen=True)
@@ -68,6 +70,12 @@ def load_cofog_codes(path: Path | str = COFOG_PATH) -> set[str]:
     return {concept["code"] for concept in payload["concepts"]}
 
 
+def load_cofog_levels(path: Path | str = COFOG_PATH) -> dict[str, str]:
+    """COFOG code to its level: division, group or class."""
+    payload = json.loads(Path(path).read_text(encoding="utf-8"))
+    return {concept["code"]: concept["level"] for concept in payload["concepts"]}
+
+
 def load_body_uris(path: Path | str = PUBLIC_BODIES_PATH) -> set[str]:
     with Path(path).open(encoding="utf-8", newline="") as handle:
         return {row["id"] for row in csv.DictReader(handle)}
@@ -82,12 +90,15 @@ def validate(
     *,
     cofog_codes: set[str] | None = None,
     body_uris: set[str] | None = None,
+    cofog_levels: dict[str, str] | None = None,
 ) -> list[ValidationError]:
     """Return every validation error; an empty list means the master is sound."""
     if cofog_codes is None:
         cofog_codes = load_cofog_codes()
     if body_uris is None:
         body_uris = load_body_uris()
+    if cofog_levels is None:
+        cofog_levels = load_cofog_levels()
     errors = _Errors()
 
     # Unique keys.
@@ -126,6 +137,7 @@ def validate(
         (_key(c.table, c.key, c.field), c) for c in master.corrections])
 
     # Value vocabularies.
+    codes_seen: dict[str, str] = {}
     for grouping in master.groupings:
         if grouping.status not in GROUPING_STATUSES:
             errors.add("groupings", grouping.grouping_id,
@@ -136,6 +148,28 @@ def validate(
         if not grouping.cofog_class and grouping.cofog_status:
             errors.add("groupings", grouping.grouping_id,
                        "carries a COFOG status without a COFOG code")
+        if not grouping.l4_code:
+            errors.add("groupings", grouping.grouping_id,
+                       "has no level 4 code")
+            continue
+        if grouping.l4_code in codes_seen:
+            errors.add("groupings", grouping.grouping_id,
+                       f"level 4 code {grouping.l4_code!r} is also used by "
+                       f"{codes_seen[grouping.l4_code]}")
+        codes_seen[grouping.l4_code] = grouping.grouping_id
+        if grouping.cofog_class:
+            if not grouping.l4_code.startswith(f"{grouping.cofog_class}."):
+                errors.add("groupings", grouping.grouping_id,
+                           f"level 4 code {grouping.l4_code!r} does not begin "
+                           f"with its anchor {grouping.cofog_class!r}")
+            if grouping.l4_code.count(".") != 3:
+                errors.add("groupings", grouping.grouping_id,
+                           f"level 4 code {grouping.l4_code!r} is not a "
+                           "four-segment notation")
+        elif grouping.l4_code != NO_L4_ANCHOR:
+            errors.add("groupings", grouping.grouping_id,
+                       f"grouping with no COFOG anchor must carry "
+                       f"{NO_L4_ANCHOR!r}")
     for activity in master.activities:
         if activity.status not in ACTIVITY_STATUSES:
             errors.add("activities", activity.activity_id,
@@ -189,6 +223,12 @@ def validate(
             errors.add("groupings", grouping.grouping_id,
                        f"COFOG code {grouping.cofog_class!r} is not in the "
                        "published COFOG vocabulary")
+        elif (grouping.cofog_class
+              and cofog_levels.get(grouping.cofog_class) != "class"):
+            errors.add("groupings", grouping.grouping_id,
+                       f"COFOG anchor {grouping.cofog_class!r} is a "
+                       f"{cofog_levels.get(grouping.cofog_class, 'unknown')}, "
+                       "not a class")
     for link in master.activity_cofog:
         if link.cofog_code not in cofog_codes:
             errors.add("activity_cofog",
@@ -411,6 +451,7 @@ def _validate_evidence_inputs(
     by_table: dict[str, dict[str, object]] = {
         "activities": {a.activity_id: a for a in master.activities},
         "stages": {s.stage_id: s for s in master.stages},
+        "groupings": {g.grouping_id: g for g in master.groupings},
         "parties": {p.party_id: p for p in master.parties},
         "sources": {s.source_id: s for s in master.sources},
         "assignments": {a.assignment_id: a for a in master.assignments},

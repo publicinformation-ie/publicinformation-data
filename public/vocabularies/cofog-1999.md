@@ -23,6 +23,18 @@ type.
 This publication carries labels and hierarchy only. The authoritative
 definitions are the UNSD explanatory notes, which are not reproduced here.
 
+## Level 4 extensions
+
+COFOG stops at class level. Project-defined terms beneath it are published
+separately, so this vocabulary keeps its official terms and meanings:
+
+- [COFOG 1999 level 4 extension: transport](cofog-1999-x-transport.md) — 31
+  terms such as `04.5.1.1` "Road network infrastructure", anchored on eleven
+  official classes, compiled by PublicInformation.ie for the transport RACI.
+
+An extension is not part of this vocabulary, and publishing one does not change
+any term, URI or count here.
+
 ## Term URIs
 
 Every term has the URI
