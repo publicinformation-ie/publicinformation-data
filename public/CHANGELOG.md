@@ -4,6 +4,20 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.16.0] - 2026-12-01
+
+The level 4 COFOG notation is now readable in the dataset itself, not only in the separate extension vocabulary.
+
+### Added
+- `rows.csv` and `raci-wide.csv` have two new columns directly after `cofog_label`: `l4_code`, the level 4 notation of the primary grouping (for example `04.5.1.1`), and `l4_label`, its name. `l4_code` is `x-none` for the one grouping with no COFOG anchor; that means "no anchor", not a missing value.
+- `transport-raci.json` grouping nodes carry `l4_code` and `l4_uri`, the term's URI in the `cofog-1999-x-transport` vocabulary. The JSON Schema declares both as required.
+
+### Changed
+- **Breaking.** `rows.csv` columns are now `row_id`, `activity`, `grouping_id`, `cofog_code`, `cofog_label`, `l4_code`, `l4_label`, `stage`, `coverage`, `assessed_lines`.
+- **Breaking.** `raci-wide.csv` columns are now `row_id`, `assignment_id`, `activity_id`, `activity`, `grouping_id`, `cofog_code`, `cofog_label`, `l4_code`, `l4_label`, `stage_id`, `stage`, `variant`, `evidence`, `jurisdiction`, `R`, `A`, `C`, `I`, `sources`, `public_note`, `no_local_authority_role`.
+- `grouping_id`, `cofog_code` and `cofog_label` are unchanged: the grouping ID stays the join key to the `transport-activity` vocabulary and the COFOG code stays the official class the level 4 term extends.
+- Published at `public/v0.16.0/transport-raci/`. Earlier version folders stay in place unchanged.
+
 ## [cofog-1999-x-transport 0.1.0] - 2026-12-01
 
 The first COFOG 1999 level 4 extension: the transport RACI's groupings, published as terms beneath the official classes.
