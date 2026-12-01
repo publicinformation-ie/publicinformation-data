@@ -38,6 +38,7 @@ if str(REPO) not in sys.path:
     sys.path.insert(0, str(REPO))
 
 from src.lib.dataset_publish import stamp_if_changed  # noqa: E402
+from src.lib.cofog_l4 import TRANSPORT_SUBJECT, term_uri  # noqa: E402
 from src.lib.transport_raci import (  # noqa: E402
     ASSESSED,
     NOT_ASSESSED,
@@ -56,11 +57,12 @@ from src.lib.transport_raci.model import (  # noqa: E402
     LEAK_REF,
     MASTER_DIR,
     AssignmentRole,
+    Grouping,
     Master,
     Party,
 )
 
-VERSION = "0.14.0"
+VERSION = "0.15.0"
 BASE = "https://data.publicinformation.ie"
 NS = f"{BASE}/ns"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
@@ -76,6 +78,15 @@ MEATH_URI = f"{BASE}/body/meath-county-council"
 CONTACT_EMAIL = "dave@publicinformation.ie"
 PUBLIC_BODIES_DATASET = f"{BASE}/dataset/public-bodies"
 COFOG_DATASET = f"{BASE}/dataset/cofog-1999"
+
+
+def l4_uri(grouping: Grouping) -> str:
+    """The level 4 extension term for a grouping.
+
+    The extension vocabulary is generated from the same master, so this URI is
+    computed from the pattern module rather than read from its published files.
+    """
+    return term_uri(TRANSPORT_SUBJECT, grouping.l4_code)
 MEATH_SCOPE = (
     "The assignments have been analysed for Meath County Council only. They "
     "may differ for other councils. Meath is in the Greater Dublin Area.")
@@ -391,6 +402,7 @@ def terms_for(master: Master) -> dict[str, list[dict[str, Any]]]:
             "status": grouping.status,
             "cofog_class": grouping.cofog_class,
             "cofog_status": grouping.cofog_status,
+            "l4_uri": l4_uri(grouping),
         }
         for grouping in groupings
     ]
@@ -539,6 +551,8 @@ def build_turtle(name: str, title: str, concepts: list[dict[str, Any]]) -> str:
                         f'    {predicate} <{NS}/cofog#{code}>')
                 predicates.append(
                     f'    skos:note "Status: {concept["status"]}"@en')
+                predicates.append(
+                    f'    skos:exactMatch <{concept["l4_uri"]}>')
             else:
                 primary = concept.get("primary_grouping")
                 if primary:

@@ -115,6 +115,56 @@ def test_unknown_cofog_code_fails(tmp_path: Path) -> None:
     assert any(e.table == "groupings" and e.key == "RT1" for e in errors)
 
 
+def _check_groupings_error(tmp_path: Path, change, *, needle: str,
+                           codes: set[str] | None = None) -> None:
+    root = _mutate(tmp_path, "groupings.csv", change)
+    errors = validate(load_master(root),
+                      cofog_codes=codes or COFOG, body_uris=BODIES)
+    assert any(e.table == "groupings" and needle in e.message for e in errors), \
+        [str(error) for error in errors]
+
+
+def test_grouping_anchor_must_be_a_class(tmp_path: Path) -> None:
+    def change(rows):
+        return [{**row, "cofog_class": "04.5"}
+                if row["grouping_id"] == "RT1" else row for row in rows]
+
+    _check_groupings_error(tmp_path, change, needle="not a class",
+                           codes=COFOG | {"04.5"})
+
+
+def test_duplicate_level_4_code_fails(tmp_path: Path) -> None:
+    def change(rows):
+        return [{**row, "l4_code": "04.5.1.1"}
+                if row["grouping_id"] == "RT9" else row for row in rows]
+
+    _check_groupings_error(tmp_path, change, needle="also used by RT1")
+
+
+def test_missing_level_4_code_fails(tmp_path: Path) -> None:
+    def change(rows):
+        return [{**row, "l4_code": ""}
+                if row["grouping_id"] == "RT1" else row for row in rows]
+
+    _check_groupings_error(tmp_path, change, needle="has no level 4 code")
+
+
+def test_level_4_code_must_follow_its_anchor(tmp_path: Path) -> None:
+    def change(rows):
+        return [{**row, "l4_code": "04.5.2.1"}
+                if row["grouping_id"] == "RT1" else row for row in rows]
+
+    _check_groupings_error(tmp_path, change, needle="does not begin with its anchor")
+
+
+def test_unanchored_grouping_must_carry_x_none(tmp_path: Path) -> None:
+    def change(rows):
+        return [{**row, "cofog_class": "", "cofog_status": ""}
+                if row["grouping_id"] == "RT1" else row for row in rows]
+
+    _check_groupings_error(tmp_path, change, needle="must carry 'x-none'")
+
+
 def test_unknown_body_uri_fails(tmp_path: Path) -> None:
     def change(rows):
         return [{**row, "public_body_uri": "https://example.org/body/unknown"}

@@ -119,6 +119,14 @@ The classification is published as a vocabulary: [cofog-1999.json](public/vocabu
 
 > Source: United Nations Statistics Division, Classification of the Functions of Government (COFOG) 1999.
 
+### Level 4 extension: transport
+
+The project-defined fourth level beneath COFOG classes is published as its own vocabulary: [cofog-1999-x-transport.json](public/vocabularies/cofog-1999-x-transport.json), [cofog-1999-x-transport.csv](public/vocabularies/cofog-1999-x-transport.csv) and [cofog-1999-x-transport.ttl](public/vocabularies/cofog-1999-x-transport.ttl), with term URIs under `https://data.publicinformation.ie/ns/cofog-1999-x-transport#<notation>` (see the [extension README](public/vocabularies/cofog-1999-x-transport.md)).
+
+**Status:** these terms are analysis compiled by PublicInformation.ie, **not** official COFOG. They are derived from the committed transport RACI master, [`reference/transport-raci/groupings.csv`](reference/transport-raci/groupings.csv), and each term states the official class it extends. The official vocabulary above is unchanged by them.
+
+**Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ---
 
 ## PublicInformation.ie — transport RACI analysis

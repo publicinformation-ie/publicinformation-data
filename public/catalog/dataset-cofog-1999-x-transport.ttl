@@ -1,0 +1,81 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://data.publicinformation.ie/dataset/cofog-1999-x-transport>
+    a dcat:Dataset ;
+    dct:title "COFOG 1999 level 4 extension: transport"@en ;
+    dct:description "Project-defined fourth-level terms beneath COFOG 1999 classes, compiled by PublicInformation.ie for the transport RACI: 31 terms such as 04.5.1.1 Road network infrastructure, anchored on eleven official classes. This is analysis compiled by PublicInformation.ie, not official COFOG and not republished source data. The official classification stops at class level and is published separately, unchanged, as the cofog-1999 vocabulary."@en ;
+    dct:publisher <https://www.publicinformation.ie/> ;
+    dct:creator <https://www.publicinformation.ie/> ;
+    dct:issued "2026-12-01"^^xsd:date ;
+    dct:modified "2026-12-01"^^xsd:date ;
+    owl:versionInfo "0.1.0" ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source <https://github.com/publicinformation-ie/publicinformation-data/blob/main/reference/transport-raci/groupings.csv> ;
+    dct:relation <https://data.publicinformation.ie/dataset/cofog-1999> ;
+    dct:relation <https://data.publicinformation.ie/dataset/transport-raci> ;
+    dcat:keyword "COFOG", "classification", "vocabulary", "SKOS", "transport", "level 4", "open data"@en ;
+    dcat:theme <http://data.europa.eu/m8g/TRANSPORT> ;
+    adms:status <http://purl.org/adms/status/UnderDevelopment> ;
+    dct:provenance [
+        a dct:ProvenanceStatement ;
+        rdfs:label "Level 4 terms compiled by PublicInformation.ie from the transport RACI master; anchors are COFOG 1999 classes published in the cofog-1999 vocabulary."@en ;
+        dct:source <https://data.publicinformation.ie/latest/transport-raci/METHODOLOGY.md> ;
+    ] ;
+    dcat:contactPoint [
+        a vcard:Organization ;
+        vcard:fn "PublicInformation.ie" ;
+        vcard:hasEmail <mailto:dave@publicinformation.ie> ;
+    ] ;
+
+    dcat:distribution [
+        a dcat:Distribution ;
+        dct:title "COFOG 1999 level 4 extension: transport (JSON)"@en ;
+        dct:description "The scheme and every term with its anchor, anchor level, placement status, term status and match."@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+        dcat:accessURL <https://data.publicinformation.ie/vocabularies/cofog-1999-x-transport.json> ;
+        dcat:downloadURL <https://data.publicinformation.ie/vocabularies/cofog-1999-x-transport.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "application/json" ;
+    ] , [
+        a dcat:Distribution ;
+        dct:title "COFOG 1999 level 4 extension: transport (CSV)"@en ;
+        dct:description "The same terms in the site's four-column vocabulary shape, one row per term."@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+        dcat:accessURL <https://data.publicinformation.ie/vocabularies/cofog-1999-x-transport.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/vocabularies/cofog-1999-x-transport.csv> ;
+        dct:conformsTo <http://www.w3.org/ns/csvw> ;
+        dct:conformsTo <https://data.publicinformation.ie/vocabularies/cofog-1999-x-transport.csv-metadata.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/csv" ;
+    ] , [
+        a dcat:Distribution ;
+        dct:title "COFOG 1999 level 4 extension: transport (Turtle)"@en ;
+        dct:description "SKOS: one concept scheme and one concept per term, with broader or related links to the official class."@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/TTL> ;
+        dcat:accessURL <https://data.publicinformation.ie/vocabularies/cofog-1999-x-transport.ttl> ;
+        dcat:downloadURL <https://data.publicinformation.ie/vocabularies/cofog-1999-x-transport.ttl> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/turtle" ;
+        dct:conformsTo <http://www.w3.org/2004/02/skos/core#> ;
+    ] .
+
+<https://data.publicinformation.ie/dataset/cofog-1999-x-transport>
+    prov:wasGeneratedBy [
+        a prov:Activity ;
+        prov:startedAtTime "2026-12-01T00:00:00Z"^^xsd:dateTime ;
+        prov:wasAssociatedWith [
+            a prov:Agent ;
+            prov:actedOnBehalfOf <https://www.publicinformation.ie/> ;
+            foaf:name "PublicInformation.ie build_cofog_l4_vocabulary.py" ;
+            foaf:homepage <https://github.com/publicinformation-ie/publicinformation-data> ;
+        ] ;
+    ] .
