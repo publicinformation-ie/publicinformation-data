@@ -19,6 +19,7 @@
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:source <https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COFOG_english_structure.txt> ;
     dct:relation <https://data.publicinformation.ie/dataset/spc-meetings> ;
+    dct:relation <https://data.publicinformation.ie/dataset/cofog-1999-x-transport> ;
     dcat:keyword "COFOG", "classification", "vocabulary", "SKOS", "government functions", "open data"@en ;
     dcat:theme <http://data.europa.eu/m8g/GOVERNMENT> ;
     dcat:contactPoint [
