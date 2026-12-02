@@ -109,6 +109,31 @@ def test_always_run_step_does_not_refresh_data_as_of(tmp_path):
     assert build_status(tmp_path, NOW)["datasets"][0]["data_as_of"] == "2026-11-12T00:00:00+00:00"
 
 
+def test_step_without_status_file_falls_back_to_output_mtime(tmp_path):
+    p = make_pipeline(tmp_path, "x_pipeline", {"steps": ["a"], "refresh_target_days": 7})
+    write_output(tmp_path, step_dir(p, "a"), 1_764_000_000)  # 2025-11-24T16:00:00Z
+    add_file(tmp_path, "latest/ds/ds.csv")
+    write_spec(tmp_path, SINGLE)
+    d = build_status(tmp_path, NOW)["datasets"][0]
+    assert d["data_as_of"] == "2025-11-24T16:00:00+00:00"
+
+
+def test_as_of_step_overrides_last_step(tmp_path):
+    p = make_pipeline(tmp_path, "x_pipeline", {"steps": ["a", "b"], "refresh_target_days": 7})
+    write_output(tmp_path, step_dir(p, "a"), T0)
+    write_output(tmp_path, step_dir(p, "b"), T0 + 10)
+    write_status(step_dir(p, "a"), 1, "2026-11-12T00:00:00+00:00")
+    write_status(step_dir(p, "b"), 1, "2026-11-05T00:00:00+00:00")
+    add_file(tmp_path, "latest/ds/ds.csv")
+    write_spec(tmp_path, SINGLE + "    as_of_step: a\n")
+    assert build_status(tmp_path, NOW)["datasets"][0]["data_as_of"] == "2026-11-12T00:00:00+00:00"
+
+
+def test_newest_record_date_ignores_dates_after_data_as_of(tmp_repo):
+    add_file(tmp_repo, "latest/ds/ds.csv", "id,d\n1,2026-11-07\n2,2026-11-30\n")
+    assert build_status(tmp_repo, NOW)["datasets"][0]["newest_record_date"] == "2026-11-07"
+
+
 def test_curated_dataset_nulls(tmp_path):
     add_file(tmp_path, "latest/ds/ds.csv")
     write_spec(tmp_path, SINGLE.replace("[x_pipeline]", "[]"))
@@ -146,3 +171,12 @@ def test_write_status_writes_file(tmp_repo):
     path = bs.write_status(tmp_repo, NOW)
     assert path == tmp_repo / "public/status.json"
     assert path.read_text().endswith("}\n") and json.loads(path.read_text())["schema_version"] == 1
+
+
+def test_refresh_status_warns_instead_of_raising(tmp_path, capsys, monkeypatch):
+    make_pipeline(tmp_path, "x_pipeline", {"steps": ["a"]})
+    add_file(tmp_path, "latest/ds/ds.csv")
+    write_spec(tmp_path, SINGLE)
+    monkeypatch.setattr(bs, "REPO_ROOT", tmp_path)
+    bs.refresh_status()
+    assert "WARNING" in capsys.readouterr().err

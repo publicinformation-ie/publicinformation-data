@@ -99,3 +99,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+    from scripts.build_status import refresh_status
+
+    refresh_status()

@@ -25,6 +25,7 @@ class DatasetSpec:
     records: str | None
     date_field: str | None
     body_field: str | None
+    as_of_step: str | None = None  # step whose completion is data_as_of; default: last regular step
 
 
 @dataclass(frozen=True)
@@ -56,6 +57,7 @@ def load_specs(path: Path) -> list[DatasetSpec]:
                 records=entry.get("records"),
                 date_field=entry.get("date_field"),
                 body_field=entry.get("body_field"),
+                as_of_step=entry.get("as_of_step"),
             )
         )
     return specs
