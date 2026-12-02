@@ -16,6 +16,19 @@ uv run python scripts/pipeline_status.py --json               # machine-readable
 
 Paid steps are declared in each `pipeline.json` under `paid_steps` (kinds: `llm`, `apify`).
 
+## build_status.py
+
+Writes `public/status.json`, the published per-dataset report of data age, refresh target, size, pipeline state and error counts (served at `https://data.publicinformation.ie/status.json`). It reads each pipeline via `pipeline_status.build_report` and the dataset-to-pipeline mapping in `status_datasets.yml`. It never runs a pipeline. If a mapped pipeline has no outputs on this machine it exits 1 and writes nothing.
+
+Every `transform_*.py` calls it when it finishes (a failure only warns). CI cannot regenerate it, because step outputs are untracked, so `tests/test_status_json.py` verifies that the committed file still matches the dataset files in `public/`.
+
+```bash
+uv run python scripts/build_status.py          # write public/status.json
+uv run python scripts/build_status.py --check  # exit 1 if it no longer matches public/
+```
+
+Targets live in each `pipeline.json` as `refresh_target_days`. Add a new dataset to `status_datasets.yml`; `pipelines: []` marks a curated dataset.
+
 ## file_issues.py
 
 Triage view of all FOI disclosure pipeline files, grouped by issue type (errors + dropped-file detection), sourced from each step's `output.json`/`errors.json`. Runs entirely against local pipeline artifacts — no database needed.

@@ -435,3 +435,15 @@ def test_does_not_open_output_json(tmp_path):
     (step_dir(p, "a") / "output.json").write_text("{{{")
     os.utime(step_dir(p, "a") / "output.json", (T0, T0))
     assert main([], repo_root=tmp_path) == 0
+
+
+@pytest.mark.parametrize("value", [0, -1, 7.5, "7", True])
+def test_load_config_rejects_bad_refresh_target(tmp_path, value):
+    p = make_pipeline(tmp_path, "x_pipeline", {"steps": ["a"], "refresh_target_days": value})
+    with pytest.raises(PipelineDataError, match="refresh_target_days"):
+        load_config(p)
+
+
+def test_load_config_accepts_refresh_target(tmp_path):
+    p = make_pipeline(tmp_path, "x_pipeline", {"steps": ["a"], "refresh_target_days": 7})
+    assert load_config(p)["refresh_target_days"] == 7

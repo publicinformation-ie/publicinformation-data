@@ -99,6 +99,10 @@ The [README](latest/transport-raci/README.md) explains how to read a RACI line, 
 
 In Google Sheets, use `=IMPORTDATA("https://data.publicinformation.ie/latest/active-travel-allocations/by-recipient/carlow-county-council.csv")` (`IMPORTRANGE` only reads other Google Sheets, so `IMPORTDATA` is the one for these files). Sheets refreshes the data on its own schedule, roughly hourly.
 
+## Data status
+
+[status.json](https://data.publicinformation.ie/status.json) reports, for each dataset, how current it is. `data_as_of` is when the pipeline that produces it last completed. `newest_record_date` is the newest date in the records themselves. `refresh_target_days` is the intended maximum age, and `null` means it is refreshed on demand. The file states dates only; whether a dataset is overdue is for the reader to work out. `pipeline_state` and `errors` (counts by step) describe the last run.
+
 ## Worked example: find a body's FOI contact email
 
 1. Open [public-bodies.csv](latest/public-bodies/public-bodies.csv) in a spreadsheet program.
