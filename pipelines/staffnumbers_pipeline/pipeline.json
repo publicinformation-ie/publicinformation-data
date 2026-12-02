@@ -1,4 +1,5 @@
 {
+  "refresh_target_days": 30,
   "steps": [
     "fetch_staff_numbers",
     "match_public_bodies",
