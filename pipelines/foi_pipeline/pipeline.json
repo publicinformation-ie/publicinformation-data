@@ -1,4 +1,5 @@
 {
+  "refresh_target_days": 7,
   "steps": [
     "/pipelines/cso_pipeline/steps/resolve_website_urls",
     "find_public_bodies",
