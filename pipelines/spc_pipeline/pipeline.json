@@ -1,4 +1,5 @@
 {
+  "refresh_target_days": 7,
   "steps": [
     "/pipelines/minutes_pipeline/steps/find_local_authorities",
     "find_spc_minutes_files",

@@ -53,6 +53,9 @@ def load_config(pipeline_dir: Path) -> dict:
                 raise PipelineDataError(
                     f"{name}: paid_steps['{key}'] has unknown cost kind '{kind}' (allowed: {', '.join(COST_KINDS)})"
                 )
+    target = config.get("refresh_target_days")
+    if target is not None and (isinstance(target, bool) or not isinstance(target, int) or target <= 0):
+        raise PipelineDataError(f"{name}: 'refresh_target_days' must be a positive integer")
     return config
 
 
