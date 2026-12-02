@@ -1,0 +1,132 @@
+# Published datasets described by public/status.json (see scripts/build_status.py).
+# files/records are globs relative to public/. pipelines: [] marks a curated dataset.
+# FOI lists only tracked per-body files: the combined forms are built at deploy time.
+datasets:
+  - id: foi-disclosures
+    title: "FOI disclosure logs"
+    page_url: "https://www.publicinformation.ie/data/foi/"
+    pipelines: ["foi_pipeline"]
+    files:
+      - "latest/foi-disclosures/bodies/*.ndjson"
+      - "latest/foi-disclosures/README.md"
+      - "latest/foi-disclosures/foi-disclosures.csv-metadata.json"
+    records: "latest/foi-disclosures/bodies/*.ndjson"
+    date_field: date_received
+    body_field: public_body_id
+  - id: foi-request-files
+    title: "FOI request files"
+    page_url: null
+    pipelines: ["foi_pipeline"]
+    files:
+      - "latest/foi-request-files/*"
+    records: "latest/foi-request-files/foi-request-files.csv"
+    date_field: null
+    body_field: null
+  - id: motions
+    title: "Council motions"
+    page_url: "https://www.publicinformation.ie/data/motions/"
+    pipelines: ["minutes_pipeline"]
+    files:
+      - "latest/motions/*"
+    records: "latest/motions/motions.csv"
+    date_field: meeting_date
+    body_field: public_body_id
+  - id: spc-meetings
+    title: "SPC meetings"
+    page_url: "https://www.publicinformation.ie/data/spc-meetings/"
+    pipelines: ["spc_pipeline"]
+    files:
+      - "latest/spc-meetings/**/*"
+    records: "latest/spc-meetings/meetings.csv"
+    date_field: meeting_date
+    body_field: public_body_id
+  - id: active-travel-allocations
+    title: "Active travel allocations"
+    page_url: "https://www.publicinformation.ie/data/active-travel-allocations/"
+    pipelines: ["activetravel_pipeline"]
+    files:
+      - "latest/active-travel-allocations/**/*"
+    records: "latest/active-travel-allocations/active-travel-allocations.csv"
+    date_field: null
+    body_field: public_body_id
+  - id: public-body-actions
+    title: "Public body actions"
+    page_url: null
+    pipelines: ["actions_pipeline", "document_pipeline"]
+    files:
+      - "latest/public-body-actions/*"
+    records: "latest/public-body-actions/actions.csv"
+    date_field: null
+    body_field: null
+  - id: data-gov-ie-links
+    title: "data.gov.ie links"
+    page_url: null
+    pipelines: ["datagovie_pipeline"]
+    files:
+      - "latest/data-gov-ie-links/*"
+    records: "latest/data-gov-ie-links/data-gov-ie-links.csv"
+    date_field: null
+    body_field: null
+  - id: datacatalogue-gov-ie-links
+    title: "datacatalogue.gov.ie links"
+    page_url: null
+    pipelines: ["datacatalogue_pipeline"]
+    files:
+      - "latest/datacatalogue-gov-ie-links/*"
+    records: "latest/datacatalogue-gov-ie-links/datacatalogue-gov-ie-links.csv"
+    date_field: null
+    body_field: null
+  - id: lobbying-ie-links
+    title: "lobbying.ie links"
+    page_url: null
+    pipelines: ["lobbying_pipeline"]
+    files:
+      - "latest/lobbying-ie-links/*"
+    records: "latest/lobbying-ie-links/lobbying-ie-links.csv"
+    date_field: null
+    body_field: null
+  - id: staff-numbers
+    title: "Staff numbers"
+    page_url: null
+    pipelines: ["staffnumbers_pipeline"]
+    files:
+      - "latest/staff-numbers/*"
+    records: "latest/staff-numbers/staff-numbers.csv"
+    date_field: null
+    body_field: null
+  - id: who-does-what
+    title: "Who does what"
+    page_url: null
+    pipelines: ["wdw_pipeline"]
+    files:
+      - "latest/who-does-what/*"
+    records: "latest/who-does-what/who-does-what.csv"
+    date_field: null
+    body_field: null
+  - id: public-bodies
+    title: "Public bodies"
+    page_url: null
+    pipelines: []
+    files:
+      - "latest/public-bodies/*"
+    records: "latest/public-bodies/public-bodies.csv"
+    date_field: null
+    body_field: null
+  - id: transport-policies
+    title: "Transport policies"
+    page_url: null
+    pipelines: []
+    files:
+      - "latest/transport-policies/*"
+    records: "latest/transport-policies/transport-policies.csv"
+    date_field: null
+    body_field: null
+  - id: transport-raci
+    title: "Transport RACI"
+    page_url: null
+    pipelines: []
+    files:
+      - "latest/transport-raci/**/*"
+    records: "latest/transport-raci/assignments.csv"
+    date_field: null
+    body_field: null
