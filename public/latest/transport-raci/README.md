@@ -68,15 +68,35 @@ guidance or observed practice)".
 - 5 roles awaiting review.
 - 41 roles with evidence of their own.
 
+## Classification columns
+
+Every row and every wide-view line names its classification three ways, from
+coarsest to finest:
+
+- `grouping_id` — the transport RACI grouping, for example `RT1`. It joins to
+  the [transport-activity](../../vocabularies/transport-activity.md)
+  vocabulary.
+- `cofog_code` and `cofog_label` — the official COFOG 1999 class the grouping
+  hangs from, for example `04.5.1` "Road transport".
+- `l4_code` and `l4_label` — the project-defined level 4 term, for example
+  `04.5.1.1` "Road network infrastructure", published in the
+  [cofog-1999-x-transport](../../vocabularies/cofog-1999-x-transport.md)
+  vocabulary. `x-none` means the grouping has no COFOG anchor; it is not a
+  COFOG code.
+
+The level 4 terms are analysis compiled by PublicInformation.ie, not official
+COFOG. The official class above them is unchanged.
+
 ## Files
 
 - [assignments.csv](assignments.csv) — one line per assessed assignment.
 - [assignment-roles.csv](assignment-roles.csv) — one line per role, with the
   party URI and the evidence for that role.
 - [assignment-sources.csv](assignment-sources.csv) — the sources for each line.
-- [rows.csv](rows.csv) — every activity × stage row with its coverage state.
+- [rows.csv](rows.csv) — every activity × stage row with its grouping, COFOG class and level 4 term, and its coverage state.
 - [raci-wide.csv](raci-wide.csv) — a generated reading view, one line per
-  assignment with readable party names and evidence. It is never edited.
+  assignment with its grouping, COFOG class and level 4 term, readable party
+  names and evidence. It is never edited.
 - [transport-raci.json](transport-raci.json) — the same data nested by
   activity → stage → assignments, for programs and LLMs.
 - [sources.csv](sources.csv), [variants.csv](variants.csv) and
@@ -119,6 +139,7 @@ is listed with its reason and its evidence.
 - assignment `X-18.S13b`, note. Part XVI of the Planning and Development Act 2000, including s.230, was repealed on 9 September 2026 and event licences are now granted under s.479 of the 2024 Act and S.I. 468 of 2026. Evidence: Set by law; sources P11, P12, P13.
 - source `S153`, citation. The Meath page cites s.230 of the 2000 Act, which S.I. 466 of 2026 repealed with effect from 9 September 2026. Evidence: Set by law; sources P13.
 - assignment `RT-37.S14~offences`, party `LA-CE`: role changed from C to R. Section 81(3)(a) of the Roads Act 1993 says a summary offence under the Act "may be prosecuted by the road authority concerned" and the s.75(2) offences are summary offences, so the council executive carries out the enforcement. Evidence: Set by law; sources P10.
+- groupings `X6`, cofog_class. The handoff placed X6 at division 09, which cannot carry a level 4 code. Class 09.6.0 covers the operation or support of transportation for students, which is the class the grouping's student-facility activities belong to. The placement stays candidate because X-10 is education about travel rather than transportation itself. Evidence: Stated in official guidance or observed practice; sources P14.
 
 ## Corrections
 

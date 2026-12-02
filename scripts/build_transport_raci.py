@@ -38,6 +38,7 @@ if str(REPO) not in sys.path:
     sys.path.insert(0, str(REPO))
 
 from src.lib.dataset_publish import stamp_if_changed  # noqa: E402
+from src.lib.cofog_l4 import TRANSPORT_SUBJECT, term_uri  # noqa: E402
 from src.lib.transport_raci import (  # noqa: E402
     ASSESSED,
     NOT_ASSESSED,
@@ -56,11 +57,12 @@ from src.lib.transport_raci.model import (  # noqa: E402
     LEAK_REF,
     MASTER_DIR,
     AssignmentRole,
+    Grouping,
     Master,
     Party,
 )
 
-VERSION = "0.14.0"
+VERSION = "0.16.0"
 BASE = "https://data.publicinformation.ie"
 NS = f"{BASE}/ns"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
@@ -76,6 +78,15 @@ MEATH_URI = f"{BASE}/body/meath-county-council"
 CONTACT_EMAIL = "dave@publicinformation.ie"
 PUBLIC_BODIES_DATASET = f"{BASE}/dataset/public-bodies"
 COFOG_DATASET = f"{BASE}/dataset/cofog-1999"
+
+
+def l4_uri(grouping: Grouping) -> str:
+    """The level 4 extension term for a grouping.
+
+    The extension vocabulary is generated from the same master, so this URI is
+    computed from the pattern module rather than read from its published files.
+    """
+    return term_uri(TRANSPORT_SUBJECT, grouping.l4_code)
 MEATH_SCOPE = (
     "The assignments have been analysed for Meath County Council only. They "
     "may differ for other councils. Meath is in the Greater Dublin Area.")
@@ -127,6 +138,13 @@ ROLE_EVIDENCE_DOC = (
 
 
 GROUPING_ID_DOC = "ID of the primary grouping of the transport activity."
+L4_CODE_DOC = (
+    "Level 4 notation of the primary grouping: a four-segment code such as "
+    "04.5.1.1 in the cofog-1999-x-transport vocabulary. The reserved value "
+    "x-none means the grouping has no COFOG anchor; it is not a COFOG code.")
+L4_LABEL_DOC = (
+    "Name of the level 4 term of the primary grouping, from the "
+    "cofog-1999-x-transport vocabulary.")
 COFOG_CODE_DOC = ("COFOG 1999 class of the primary grouping, as in the "
                   "cofog-1999 vocabulary. Empty when the grouping has no "
                   "COFOG class.")
@@ -218,6 +236,8 @@ COLUMN_DOCS: dict[str, dict[str, dict[str, Any]]] = {
         "grouping_id": _doc(GROUPING_ID_DOC, required=True),
         "cofog_code": _doc(COFOG_CODE_DOC),
         "cofog_label": _doc(COFOG_LABEL_DOC),
+        "l4_code": _doc(L4_CODE_DOC, required=True),
+        "l4_label": _doc(L4_LABEL_DOC, required=True),
         "coverage": _doc(
             "Whether the row has been assessed: Assessed or Not assessed.",
             required=True),
@@ -236,6 +256,8 @@ COLUMN_DOCS: dict[str, dict[str, dict[str, Any]]] = {
         "grouping_id": _doc(GROUPING_ID_DOC, required=True),
         "cofog_code": _doc(COFOG_CODE_DOC),
         "cofog_label": _doc(COFOG_LABEL_DOC),
+        "l4_code": _doc(L4_CODE_DOC, required=True),
+        "l4_label": _doc(L4_LABEL_DOC, required=True),
         "stage_id": _doc("ID of the lifecycle stage.", required=True),
         "stage": _doc("Plain name of the lifecycle stage.", required=True),
         "variant": _doc(
@@ -391,6 +413,7 @@ def terms_for(master: Master) -> dict[str, list[dict[str, Any]]]:
             "status": grouping.status,
             "cofog_class": grouping.cofog_class,
             "cofog_status": grouping.cofog_status,
+            "l4_uri": l4_uri(grouping),
         }
         for grouping in groupings
     ]
@@ -539,6 +562,8 @@ def build_turtle(name: str, title: str, concepts: list[dict[str, Any]]) -> str:
                         f'    {predicate} <{NS}/cofog#{code}>')
                 predicates.append(
                     f'    skos:note "Status: {concept["status"]}"@en')
+                predicates.append(
+                    f'    skos:exactMatch <{concept["l4_uri"]}>')
             else:
                 primary = concept.get("primary_grouping")
                 if primary:
@@ -750,10 +775,11 @@ def dataset_tables(master: Master) -> dict[str, tuple[list[str], list[list[objec
                         for link in master.activity_groupings
                         if link.is_primary}
 
-    def cofog_cells(activity_id: str) -> list[str]:
+    def classification_cells(activity_id: str) -> list[str]:
         grouping = primary_grouping[activity_id]
         code = grouping.cofog_class
-        return [grouping.grouping_id, code, cofog_labels[code] if code else ""]
+        return [grouping.grouping_id, code, cofog_labels[code] if code else "",
+                grouping.l4_code, grouping.name]
 
     roles_by_assignment: dict[str, list] = {}
     for role in master.assignment_roles:
@@ -814,9 +840,9 @@ def dataset_tables(master: Master) -> dict[str, tuple[list[str], list[list[objec
     rows = generate_rows(master)
     tables["rows"] = (
         ["row_id", "activity", "grouping_id", "cofog_code", "cofog_label",
-         "stage", "coverage", "assessed_lines"],
+         "l4_code", "l4_label", "stage", "coverage", "assessed_lines"],
         [[row.row_id, f"{NS}/transport-activity#{row.activity_id}",
-          *cofog_cells(row.activity_id),
+          *classification_cells(row.activity_id),
           f"{NS}/transport-stage#{row.stage_id}", row.coverage.capitalize(),
           row.assessed_lines]
          for row in rows],
@@ -856,7 +882,7 @@ def dataset_tables(master: Master) -> dict[str, tuple[list[str], list[list[objec
             f"{assignment.activity_id}.{assignment.stage_id}",
             assignment.assignment_id,
             assignment.activity_id, activity.public_name,
-            *cofog_cells(assignment.activity_id),
+            *classification_cells(assignment.activity_id),
             assignment.stage_id, stage.public_name,
             variant.label if variant else "",
             level.plain_label,
@@ -868,7 +894,8 @@ def dataset_tables(master: Master) -> dict[str, tuple[list[str], list[list[objec
         ])
     tables["raci-wide"] = (
         ["row_id", "assignment_id", "activity_id", "activity", "grouping_id",
-         "cofog_code", "cofog_label", "stage_id", "stage", "variant", "evidence", "jurisdiction", "R", "A", "C", "I",
+         "cofog_code", "cofog_label", "l4_code", "l4_label", "stage_id", "stage",
+         "variant", "evidence", "jurisdiction", "R", "A", "C", "I",
          "sources", "public_note", "no_local_authority_role"],
         wide_rows,
     )
@@ -997,7 +1024,10 @@ def nested_json(master: Master) -> dict[str, Any]:
             "groupings": [
                 {"grouping_id": link.grouping_id,
                  "name": grouping_by_id[link.grouping_id].name,
-                 "primary": link.is_primary}
+                 "primary": link.is_primary,
+                 "l4_code": grouping_by_id[link.grouping_id].l4_code,
+                 "l4_uri": term_uri(TRANSPORT_SUBJECT,
+                                    grouping_by_id[link.grouping_id].l4_code)}
                 for link in links
             ],
             "cofog": cofog,
@@ -1149,6 +1179,15 @@ def json_schema(master: Master) -> dict[str, Any]:
                     "type": "boolean",
                     "description": ("True when this is the primary grouping "
                                     "of the activity.")},
+                "l4_code": text(
+                    "Level 4 notation of the grouping in the "
+                    "cofog-1999-x-transport vocabulary, or x-none when the "
+                    "grouping has no COFOG anchor.",
+                    pattern=r"^([0-9]{2}(\.[0-9]+){3}|x-none)$"),
+                "l4_uri": uri(
+                    "URI of the grouping's level 4 term in the "
+                    "cofog-1999-x-transport vocabulary.",
+                    f"{NS}/cofog-1999-x-transport#"),
             }),
         "cofog": obj(
             "A COFOG class linked to the activity.", {
@@ -1374,15 +1413,35 @@ guidance or observed practice)".
 - {len(unresolved)} roles awaiting review.
 - {own_evidence} roles with evidence of their own.
 
+## Classification columns
+
+Every row and every wide-view line names its classification three ways, from
+coarsest to finest:
+
+- `grouping_id` — the transport RACI grouping, for example `RT1`. It joins to
+  the [transport-activity](../../vocabularies/transport-activity.md)
+  vocabulary.
+- `cofog_code` and `cofog_label` — the official COFOG 1999 class the grouping
+  hangs from, for example `04.5.1` "Road transport".
+- `l4_code` and `l4_label` — the project-defined level 4 term, for example
+  `04.5.1.1` "Road network infrastructure", published in the
+  [cofog-1999-x-transport](../../vocabularies/cofog-1999-x-transport.md)
+  vocabulary. `x-none` means the grouping has no COFOG anchor; it is not a
+  COFOG code.
+
+The level 4 terms are analysis compiled by PublicInformation.ie, not official
+COFOG. The official class above them is unchanged.
+
 ## Files
 
 - [assignments.csv](assignments.csv) — one line per assessed assignment.
 - [assignment-roles.csv](assignment-roles.csv) — one line per role, with the
   party URI and the evidence for that role.
 - [assignment-sources.csv](assignment-sources.csv) — the sources for each line.
-- [rows.csv](rows.csv) — every activity × stage row with its coverage state.
+- [rows.csv](rows.csv) — every activity × stage row with its grouping, COFOG class and level 4 term, and its coverage state.
 - [raci-wide.csv](raci-wide.csv) — a generated reading view, one line per
-  assignment with readable party names and evidence. It is never edited.
+  assignment with its grouping, COFOG class and level 4 term, readable party
+  names and evidence. It is never edited.
 - [transport-raci.json](transport-raci.json) — the same data nested by
   activity → stage → assignments, for programs and LLMs.
 - [sources.csv](sources.csv), [variants.csv](variants.csv) and
@@ -1464,6 +1523,12 @@ def build_llms(master: Master) -> str:
    is not established who is Accountable — not that the council has no role.
    Do not say the council has no role.
 6. Cite the row ID (for example `RT-09.S12`) and the dataset version.
+7. When you need the classification, the rows and the wide view carry it three
+   ways: `grouping_id` (for example `RT1`), the official COFOG class
+   (`cofog_code`, `cofog_label`, for example `04.5.1`) and the project-defined
+   level 4 term (`l4_code`, `l4_label`, for example `04.5.1.1`). `x-none` means
+   the grouping has no COFOG anchor, not a missing value. The level 4 terms are
+   published in [cofog-1999-x-transport]({BASE}/vocabularies/cofog-1999-x-transport.md).
 
 ## Files
 

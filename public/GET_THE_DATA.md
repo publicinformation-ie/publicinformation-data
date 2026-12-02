@@ -90,7 +90,7 @@ Each row is one activity × lifecycle stage. The main tables are:
 - [sources.csv](latest/transport-raci/sources.csv) — the citation and URL for every source.
 - [boundary-rules.csv](latest/transport-raci/boundary-rules.csv) — the rules used to decide which stage a decision belongs to.
 
-The [README](latest/transport-raci/README.md) explains how to read a RACI line, what the evidence levels mean and which roles are still awaiting review. The activity, stage, party and evidence-level terms are published as [vocabularies](vocabularies/transport-activity.md), and the full nested data is in [transport-raci.json](latest/transport-raci/transport-raci.json).
+The [README](latest/transport-raci/README.md) explains how to read a RACI line, what the evidence levels mean and which roles are still awaiting review. The activity, stage, party and evidence-level terms are published as [vocabularies](vocabularies/transport-activity.md), and the full nested data is in [transport-raci.json](latest/transport-raci/transport-raci.json). The level 4 groupings are also published as a [COFOG 1999 level 4 extension](vocabularies/cofog-1999-x-transport.md), so the classification the RACI hangs from can be traversed from the official COFOG class down.
 
 **Smaller files for Google Sheets.** Rather than the whole 4,875-row file, pull in just the part you need:
 

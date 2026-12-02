@@ -1,0 +1,258 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport>
+    a skos:ConceptScheme ;
+    dct:title "COFOG 1999 level 4 extension: transport"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:relation <https://data.publicinformation.ie/dataset/cofog-1999> ;
+    dct:description "Project-defined level 4 terms compiled by PublicInformation.ie. These are not official COFOG terms; the official classes they extend are published in the COFOG 1999 vocabulary."@en ;
+    owl:versionInfo "0.1.0" .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#03.1.0.1>
+    a skos:Concept ;
+    skos:notation "03.1.0.1" ;
+    skos:prefLabel "Traffic control, policing and enforcement"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#X1> ;
+    skos:related <https://data.publicinformation.ie/ns/cofog#03.1.0> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.3.5.1>
+    a skos:Concept ;
+    skos:notation "04.3.5.1" ;
+    skos:prefLabel "Electricity supply infrastructure"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#X5> ;
+    skos:related <https://data.publicinformation.ie/ns/cofog#04.3.5> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.1>
+    a skos:Concept ;
+    skos:notation "04.5.1.1" ;
+    skos:prefLabel "Road network infrastructure"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RT1> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.2>
+    a skos:Concept ;
+    skos:notation "04.5.1.2" ;
+    skos:prefLabel "Walking infrastructure"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RT2> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.3>
+    a skos:Concept ;
+    skos:notation "04.5.1.3" ;
+    skos:prefLabel "Cycling infrastructure"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RT3> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.4>
+    a skos:Concept ;
+    skos:notation "04.5.1.4" ;
+    skos:prefLabel "Road passenger transport infrastructure"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RT4> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.5>
+    a skos:Concept ;
+    skos:notation "04.5.1.5" ;
+    skos:prefLabel "Road passenger transport services"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RT5> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.6>
+    a skos:Concept ;
+    skos:notation "04.5.1.6" ;
+    skos:prefLabel "Road freight and logistics"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RT6> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.7>
+    a skos:Concept ;
+    skos:notation "04.5.1.7" ;
+    skos:prefLabel "Parking and kerbside management"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RT7> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.8>
+    a skos:Concept ;
+    skos:notation "04.5.1.8" ;
+    skos:prefLabel "Road transport regulation"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RT8> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.9>
+    a skos:Concept ;
+    skos:notation "04.5.1.9" ;
+    skos:prefLabel "Road transport funding and administration"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RT9> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.2.1>
+    a skos:Concept ;
+    skos:notation "04.5.2.1" ;
+    skos:prefLabel "Port and harbour infrastructure"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#WT1> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.2> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.2.2>
+    a skos:Concept ;
+    skos:notation "04.5.2.2" ;
+    skos:prefLabel "Water transport infrastructure"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#WT2> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.2> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.2.3>
+    a skos:Concept ;
+    skos:notation "04.5.2.3" ;
+    skos:prefLabel "Water passenger and freight services"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#WT3> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.2> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.2.4>
+    a skos:Concept ;
+    skos:notation "04.5.2.4" ;
+    skos:prefLabel "Water transport regulation and administration"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#WT4> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.2> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.3.1>
+    a skos:Concept ;
+    skos:notation "04.5.3.1" ;
+    skos:prefLabel "Railway infrastructure"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RL1> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.3> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.3.2>
+    a skos:Concept ;
+    skos:notation "04.5.3.2" ;
+    skos:prefLabel "Urban rapid transit infrastructure"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RL2> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.3> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.3.3>
+    a skos:Concept ;
+    skos:notation "04.5.3.3" ;
+    skos:prefLabel "Railway passenger and freight services"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RL3> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.3> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.3.4>
+    a skos:Concept ;
+    skos:notation "04.5.3.4" ;
+    skos:prefLabel "Railway regulation and safety"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RL4> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.3> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.3.5>
+    a skos:Concept ;
+    skos:notation "04.5.3.5" ;
+    skos:prefLabel "Rail funding and administration"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#RL5> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.3> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.4.1>
+    a skos:Concept ;
+    skos:notation "04.5.4.1" ;
+    skos:prefLabel "Airport and airfield infrastructure"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#AT1> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.4> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.4.2>
+    a skos:Concept ;
+    skos:notation "04.5.4.2" ;
+    skos:prefLabel "Air passenger and freight services"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#AT2> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.4> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.4.3>
+    a skos:Concept ;
+    skos:notation "04.5.4.3" ;
+    skos:prefLabel "Aviation regulation and administration"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#AT3> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.4> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.4.4>
+    a skos:Concept ;
+    skos:notation "04.5.4.4" ;
+    skos:prefLabel "Aviation funding and investment"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#AT4> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.4> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.5.1>
+    a skos:Concept ;
+    skos:notation "04.5.5.1" ;
+    skos:prefLabel "Pipeline transport"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#OT1> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.5> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.5.2>
+    a skos:Concept ;
+    skos:notation "04.5.5.2" ;
+    skos:prefLabel "Other transport systems"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#OT2> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#04.5.5> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#05.3.0.1>
+    a skos:Concept ;
+    skos:notation "05.3.0.1" ;
+    skos:prefLabel "Transport-related pollution abatement"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#X2> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#05.3.0> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#06.2.0.1>
+    a skos:Concept ;
+    skos:notation "06.2.0.1" ;
+    skos:prefLabel "Land-use and spatial planning, including the event-licensing interface"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#X3> ;
+    skos:related <https://data.publicinformation.ie/ns/cofog#06.2.0> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#06.4.0.1>
+    a skos:Concept ;
+    skos:notation "06.4.0.1" ;
+    skos:prefLabel "Street lighting"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#X4> ;
+    skos:broader <https://data.publicinformation.ie/ns/cofog#06.4.0> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#09.6.0.1>
+    a skos:Concept ;
+    skos:notation "09.6.0.1" ;
+    skos:prefLabel "Education and school-facility functions"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#X6> ;
+    skos:related <https://data.publicinformation.ie/ns/cofog#09.6.0> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .
+
+<https://data.publicinformation.ie/ns/cofog-1999-x-transport#x-none>
+    a skos:Concept ;
+    skos:notation "x-none" ;
+    skos:prefLabel "Climate policy and cross-cutting administration, including transport funding programmes"@en ;
+    skos:exactMatch <https://data.publicinformation.ie/ns/transport-activity#X7> ;
+    skos:inScheme <https://data.publicinformation.ie/ns/cofog-1999-x-transport> .

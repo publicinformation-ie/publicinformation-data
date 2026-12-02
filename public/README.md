@@ -49,6 +49,7 @@ provenance rather than everyday use:
 - [schemas/](schemas/) — JSON schemas for the datasets.
 - [vocabularies/](vocabularies/) — controlled vocabularies and term URIs:
   - [COFOG 1999](vocabularies/cofog-1999.md) — the UN's Classification of the Functions of Government (1999 edition), used for SPC agenda-item topics. Published as JSON, CSV and SKOS Turtle, with terms resolvable under `https://data.publicinformation.ie/ns/cofog#<code>`.
+  - [COFOG 1999 level 4 extension: transport](vocabularies/cofog-1999-x-transport.md) — project-defined terms beneath COFOG classes, carrying the transport RACI's level 4 groupings. Not official COFOG; the official vocabulary above is unchanged.
 - [CHANGELOG.md](CHANGELOG.md) — release history.
 - [LICENSE](LICENSE) — licence terms.
 

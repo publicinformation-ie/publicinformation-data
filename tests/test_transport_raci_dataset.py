@@ -16,7 +16,7 @@ from src.lib.transport_raci.model import INTERNAL_REF, LEAK_REF
 REPO = Path(__file__).resolve().parent.parent
 PUBLIC = REPO / "public"
 LATEST = PUBLIC / "latest" / "transport-raci"
-VERSIONED = PUBLIC / "v0.14.0" / "transport-raci"
+VERSIONED = PUBLIC / "v0.16.0" / "transport-raci"
 SCOPE = (
     "The assignments have been analysed for Meath County Council only. They "
     "may differ for other councils. Meath is in the Greater Dublin Area.")
@@ -86,6 +86,48 @@ def test_a_grouping_without_a_cofog_class_leaves_the_cells_empty() -> None:
              if row["grouping_id"] == "X7"]
     assert lines
     assert {(row["cofog_code"], row["cofog_label"]) for row in lines} == {("", "")}
+
+
+def test_the_level_4_notation_follows_the_cofog_columns() -> None:
+    with (LATEST / "rows.csv").open(encoding="utf-8", newline="") as handle:
+        assert next(csv.reader(handle))[:7] == [
+            "row_id", "activity", "grouping_id", "cofog_code", "cofog_label",
+            "l4_code", "l4_label"]
+    with (LATEST / "raci-wide.csv").open(encoding="utf-8", newline="") as handle:
+        assert next(csv.reader(handle))[:9] == [
+            "row_id", "assignment_id", "activity_id", "activity", "grouping_id",
+            "cofog_code", "cofog_label", "l4_code", "l4_label"]
+    row = next(row for row in read_csv(LATEST / "rows.csv")
+               if row["row_id"] == "RT-02.S2")
+    assert (row["l4_code"], row["l4_label"]) == (
+        "04.5.1.1", "Road network infrastructure")
+    line = next(row for row in read_csv(LATEST / "raci-wide.csv")
+                if row["assignment_id"] == "RT-02.S2")
+    assert (line["l4_code"], line["l4_label"]) == (
+        "04.5.1.1", "Road network infrastructure")
+
+
+def test_an_unanchored_grouping_reads_x_none() -> None:
+    for activity_id in ("X-06", "X-17"):
+        line = next(row for row in read_csv(LATEST / "raci-wide.csv")
+                    if row["activity_id"] == activity_id)
+        assert line["l4_code"] == "x-none"
+        assert (line["cofog_code"], line["cofog_label"]) == ("", "")
+
+
+def test_json_groupings_carry_the_level_4_term() -> None:
+    payload = json.loads(
+        (LATEST / "transport-raci.json").read_text(encoding="utf-8"))
+    groupings = [grouping for activity in payload["activities"]
+                 for grouping in activity["groupings"]]
+    rt1 = next(grouping for grouping in groupings
+               if grouping["grouping_id"] == "RT1")
+    assert rt1["l4_code"] == "04.5.1.1"
+    assert rt1["l4_uri"] == (
+        "https://data.publicinformation.ie/ns/cofog-1999-x-transport#04.5.1.1")
+    x7 = next(grouping for grouping in groupings
+              if grouping["grouping_id"] == "X7")
+    assert x7["l4_code"] == "x-none"
 
 
 def test_wide_view_puts_row_id_first_and_keeps_assignment_id_unique() -> None:
@@ -246,7 +288,7 @@ def test_catalogue_download_urls_are_versioned() -> None:
     assert len(downloads) == 9
     for url in downloads:
         assert url.startswith(
-            "https://data.publicinformation.ie/v0.14.0/transport-raci/"), url
+            "https://data.publicinformation.ie/v0.16.0/transport-raci/"), url
         relative = url.removeprefix("https://data.publicinformation.ie/")
         assert (PUBLIC / relative).exists(), url
     for url in access:
@@ -366,7 +408,7 @@ def test_catalogue_parses_with_provenance() -> None:
     assert list(graph.objects(dataset, DCTERMS.license)) == [
         rdflib.URIRef("https://creativecommons.org/licenses/by/4.0/")]
     assert [str(value) for value in graph.objects(dataset, OWL.versionInfo)] == [
-        "0.14.0"]
+        "0.16.0"]
     assert list(graph.objects(
         dataset, rdflib.URIRef("http://www.w3.org/ns/adms#status")))
     derived = {str(value) for value in graph.objects(
@@ -569,6 +611,22 @@ def test_schema_allows_an_empty_roles_array() -> None:
     data = copy.deepcopy(load_published_json())
     first_assignment(data)["roles"] = []
     Draft202012Validator(load_schema()).validate(data)
+
+
+def test_schema_requires_the_level_4_fields_on_a_grouping() -> None:
+    import copy
+
+    from jsonschema import Draft202012Validator
+
+    schema = load_schema()
+    grouping = schema["$defs"]["grouping"]
+    assert grouping["required"] == list(grouping["properties"])
+    assert {"l4_code", "l4_uri"} <= set(grouping["properties"])
+    assert grouping["properties"]["l4_uri"]["format"] == "uri"
+
+    data = copy.deepcopy(load_published_json())
+    del data["activities"][0]["groupings"][0]["l4_code"]
+    assert list(Draft202012Validator(schema).iter_errors(data))
 
 
 def test_schema_enums_and_descriptions() -> None:
