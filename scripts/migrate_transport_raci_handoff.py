@@ -261,8 +261,47 @@ def parse_groupings(text: str) -> list[Grouping]:
                 cofog_status = "confirmed" if cofog_class else ""
             status = "retired" if "retired" in annotation.lower() else "active"
             groupings.append(Grouping(
-                grouping_id, rest, cofog_class, cofog_status, status))
+                grouping_id, rest, cofog_class, cofog_status, status, ""))
     return groupings
+
+
+def assign_l4_codes(groupings: list[Grouping]) -> list[Grouping]:
+    """Give every grouping its level 4 notation, by the documented rule.
+
+    A grouping anchored at a COFOG class takes ``<anchor>.<n>``, where ``n``
+    counts its position among the groupings sharing that anchor in natural
+    ``grouping_id`` order. A grouping with no anchor takes ``x-none``. An
+    anchor above class level fails the run rather than being given a code that
+    would collide with an official one.
+    """
+    by_anchor: dict[str, list[Grouping]] = {}
+    for grouping in groupings:
+        if grouping.cofog_class:
+            if grouping.cofog_class.count(".") != 2:
+                raise ValueError(
+                    f"grouping {grouping.grouping_id!r} is anchored at "
+                    f"{grouping.cofog_class!r}, which is not a COFOG class")
+            by_anchor.setdefault(grouping.cofog_class, []).append(grouping)
+    codes: dict[str, str] = {}
+    for anchor, members in by_anchor.items():
+        ordered = sorted(members, key=lambda item: _natural_key(item.grouping_id))
+        for index, member in enumerate(ordered, start=1):
+            codes[member.grouping_id] = f"{anchor}.{index}"
+    unanchored = [g for g in groupings if not g.cofog_class]
+    if len(unanchored) > 1:
+        raise ValueError(
+            "more than one grouping has no COFOG anchor: "
+            + ", ".join(grouping.grouping_id for grouping in unanchored))
+    result = []
+    for grouping in groupings:
+        code = codes.get(grouping.grouping_id, "x-none")
+        result.append(replace(grouping, l4_code=code))
+    return result
+
+
+def _natural_key(value: str) -> list[object]:
+    return [int(part) if part.isdigit() else part
+            for part in re.split(r"(\d+)", value)]
 
 
 def parse_stages(text: str) -> list[Stage]:
@@ -718,7 +757,14 @@ def near_duplicate_variants(variants: list[Variant]) -> list[tuple[str, str]]:
 
 def run(args: argparse.Namespace) -> int:
     register = args.register.read_text(encoding="utf-8")
+    corrections_path = (
+        args.corrections if args.corrections is not None
+        else args.out / CORRECTIONS_FILE)
+    corrections = read_corrections(corrections_path)
+    corrector = Corrector(corrections)
     groupings = parse_groupings(register)
+    groupings = corrector.apply_records("groupings", "grouping_id", groupings)
+    groupings = assign_l4_codes(groupings)
     stages = parse_stages(register)
     activities, activity_groupings, activity_stages, grouping_notes = \
         parse_activities(register)
@@ -740,11 +786,6 @@ def run(args: argparse.Namespace) -> int:
     sources = sources + added_sources
     source_ids = {source.source_id for source in sources}
 
-    corrections_path = (
-        args.corrections if args.corrections is not None
-        else args.out / CORRECTIONS_FILE)
-    corrections = read_corrections(corrections_path)
-    corrector = Corrector(corrections)
     plain_notes = PlainNotes(
         args.plain_notes if args.plain_notes is not None
         else args.out / PLAIN_NOTES_FILE)
@@ -1032,7 +1073,7 @@ def write_master(out: Path, master: Master) -> None:
         for stage in master.stages])
     write_table(out / TABLE_FILES["groupings"], TABLE_FIELDS["groupings"], [
         [grouping.grouping_id, grouping.name, grouping.cofog_class,
-         grouping.cofog_status, grouping.status]
+         grouping.cofog_status, grouping.status, grouping.l4_code]
         for grouping in master.groupings])
     write_table(out / TABLE_FILES["activities"], TABLE_FIELDS["activities"], [
         [activity.activity_id, activity.name, activity.definition,

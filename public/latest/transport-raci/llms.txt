@@ -21,6 +21,12 @@ The assignments have been analysed for Meath County Council only. They may diffe
    is not established who is Accountable — not that the council has no role.
    Do not say the council has no role.
 6. Cite the row ID (for example `RT-09.S12`) and the dataset version.
+7. When you need the classification, the rows and the wide view carry it three
+   ways: `grouping_id` (for example `RT1`), the official COFOG class
+   (`cofog_code`, `cofog_label`, for example `04.5.1`) and the project-defined
+   level 4 term (`l4_code`, `l4_label`, for example `04.5.1.1`). `x-none` means
+   the grouping has no COFOG anchor, not a missing value. The level 4 terms are
+   published in [cofog-1999-x-transport](https://data.publicinformation.ie/vocabularies/cofog-1999-x-transport.md).
 
 ## Files
 
@@ -31,6 +37,8 @@ The assignments have been analysed for Meath County Council only. They may diffe
 - [Wide reading view](https://data.publicinformation.ie/latest/transport-raci/raci-wide.csv)
 - [Coverage rows](https://data.publicinformation.ie/latest/transport-raci/rows.csv)
 - [Assignments](https://data.publicinformation.ie/latest/transport-raci/assignments.csv)
+- [Version 0.16.0](https://data.publicinformation.ie/v0.16.0/transport-raci/README.md)
+- [Version 0.15.0](https://data.publicinformation.ie/v0.15.0/transport-raci/README.md)
 - [Version 0.14.0](https://data.publicinformation.ie/v0.14.0/transport-raci/README.md)
 - [Version 0.13.1](https://data.publicinformation.ie/v0.13.1/transport-raci/README.md)
 - [Version 0.13.0](https://data.publicinformation.ie/v0.13.0/transport-raci/README.md)

@@ -7,11 +7,51 @@ from pathlib import Path
 
 import pytest
 
-from scripts.migrate_transport_raci_handoff import main, near_duplicate_variants
+from scripts.migrate_transport_raci_handoff import (
+    assign_l4_codes,
+    main,
+    near_duplicate_variants,
+)
 from src.lib.transport_raci import Variant, load_master, validate
-from src.lib.transport_raci.model import PUBLIC_TEXT_HEADER, TABLE_FIELDS
+from src.lib.transport_raci.model import Grouping, PUBLIC_TEXT_HEADER, TABLE_FIELDS
 
 RESOLUTION_HEADER = TABLE_FIELDS["migration_resolutions"]
+
+# The level 4 notation of every grouping in the committed master. A new or
+# re-anchored grouping is a reviewed edit to this map.
+L4_CODES = {
+    "RT1": "04.5.1.1",
+    "RT2": "04.5.1.2",
+    "RT3": "04.5.1.3",
+    "RT4": "04.5.1.4",
+    "RT5": "04.5.1.5",
+    "RT6": "04.5.1.6",
+    "RT7": "04.5.1.7",
+    "RT8": "04.5.1.8",
+    "RT9": "04.5.1.9",
+    "WT1": "04.5.2.1",
+    "WT2": "04.5.2.2",
+    "WT3": "04.5.2.3",
+    "WT4": "04.5.2.4",
+    "RL1": "04.5.3.1",
+    "RL2": "04.5.3.2",
+    "RL3": "04.5.3.3",
+    "RL4": "04.5.3.4",
+    "RL5": "04.5.3.5",
+    "AT1": "04.5.4.1",
+    "AT2": "04.5.4.2",
+    "AT3": "04.5.4.3",
+    "AT4": "04.5.4.4",
+    "OT1": "04.5.5.1",
+    "OT2": "04.5.5.2",
+    "X1": "03.1.0.1",
+    "X2": "05.3.0.1",
+    "X3": "06.2.0.1",
+    "X4": "06.4.0.1",
+    "X5": "04.3.5.1",
+    "X6": "09.6.0.1",
+    "X7": "x-none",
+}
 
 REPO = Path(__file__).resolve().parent.parent
 HANDOFF = REPO / "docs" / "handoff-l4-raci"
@@ -304,6 +344,10 @@ def test_rerun_reproduces_the_committed_master(tmp_path: Path) -> None:
     written = {path.name for path in out.iterdir()}
     committed = {path.name for path in MASTER.iterdir() if path.is_file()}
     assert committed - NOT_WRITTEN == written
+    with (out / "groupings.csv").open(newline="") as handle:
+        migrated_codes = {row["grouping_id"]: row["l4_code"]
+                          for row in csv.DictReader(handle)}
+    assert migrated_codes == L4_CODES
     # Coverage research adds sources and assignment lines after the one-off
     # migration. Compare only the rows the migration owns.
     with (MASTER / "coverage_resolutions.csv").open(newline="") as f:
@@ -443,3 +487,30 @@ def test_version_marker_needs_public_text(tmp_path: Path) -> None:
     errors = json.loads((out / "migration_errors.json").read_text())
     assert any(error["row_id"] == "DoE" and error["column"] == "parties.name"
                and "needs_public_text" in error["reason"] for error in errors)
+
+
+# --- Level 4 notation -------------------------------------------------------
+
+
+def test_level_4_codes_follow_the_anchor_in_natural_order() -> None:
+    groupings = [
+        Grouping("RT10", "Ten", "04.5.1", "confirmed", "active", ""),
+        Grouping("RT2", "Two", "04.5.1", "confirmed", "active", ""),
+        Grouping("X7", "None", "", "", "active", ""),
+    ]
+    codes = {g.grouping_id: g.l4_code for g in assign_l4_codes(groupings)}
+    assert codes == {"RT2": "04.5.1.1", "RT10": "04.5.1.2", "X7": "x-none"}
+
+
+def test_a_division_anchor_fails_the_migration() -> None:
+    with pytest.raises(ValueError, match="not a COFOG class"):
+        assign_l4_codes(
+            [Grouping("X6", "Education", "09", "candidate", "active", "")])
+
+
+def test_two_unanchored_groupings_fail_the_migration() -> None:
+    with pytest.raises(ValueError, match="more than one grouping"):
+        assign_l4_codes([
+            Grouping("X6", "A", "", "", "active", ""),
+            Grouping("X7", "B", "", "", "active", ""),
+        ])
