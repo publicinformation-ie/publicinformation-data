@@ -1,0 +1,65 @@
+{
+  "doc_slug": "national-investment-framework-for-transport-in-ireland",
+  "pdf_sha256": "5ca6791279edf91ef3cf3f393171a8438c767a89d0dc3f91f36e5d5e4748a447",
+  "toc_pdf_pages": [
+    3,
+    4,
+    5
+  ],
+  "annotator": "Dave Anderson",
+  "annotated_on": "2026-12-03",
+  "reviewed": true,
+  "notes": "Contents listing: PDF pages 3-5 ('Table of Contents'). The printed-to-PDF offset is a constant 2. 'Section N:' is the chapter's label/number and is dropped from the title (R3). 'N.n' and 'N.n.n' lines are sections (R2, numbering depth; most share the chapters' left edge, but the 'Section N' rows are also shaded). 'List of Figures' and 'List of Tables' (printed page 4, PDF 6) are secondary listings and are excluded (R1). Foreword, Executive Summary, List of Abbreviations and References are printed at the top level and are chapters (R1, R6). The six numbered chapters open with full-page artwork dividers (large digit plus title), which are recorded as the chapter start (R4); they print no folio matching the document's numbering. All ten titles were found on their pdf_page in the text layer and on the rendered page image.",
+  "chapters": [
+    {
+      "title": "Foreword",
+      "printed_page": "5",
+      "pdf_page": 7
+    },
+    {
+      "title": "Executive Summary",
+      "printed_page": "6",
+      "pdf_page": 8
+    },
+    {
+      "title": "Overview",
+      "printed_page": "10",
+      "pdf_page": 12
+    },
+    {
+      "title": "The Purpose of NIFTI",
+      "printed_page": "18",
+      "pdf_page": 20
+    },
+    {
+      "title": "Identifying the Challenges",
+      "printed_page": "26",
+      "pdf_page": 28
+    },
+    {
+      "title": "Investment Priorities",
+      "printed_page": "42",
+      "pdf_page": 44
+    },
+    {
+      "title": "Implementation",
+      "printed_page": "52",
+      "pdf_page": 54
+    },
+    {
+      "title": "Assessing Environmental Impact",
+      "printed_page": "60",
+      "pdf_page": 62
+    },
+    {
+      "title": "List of Abbreviations",
+      "printed_page": "68",
+      "pdf_page": 70
+    },
+    {
+      "title": "References",
+      "printed_page": "69",
+      "pdf_page": 71
+    }
+  ]
+}

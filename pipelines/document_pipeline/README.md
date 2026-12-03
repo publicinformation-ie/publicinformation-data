@@ -185,7 +185,7 @@ The HTML-conversion steps add these. Each step's README has the full table.
 | `rasterise_graphic_pages` | `SourcePdfMissing`, `GraphicPageRenderFailed`, `DocumentRasterisationFailed` | Yes (no record, retried) | Run `fetch_pdfs`; check the page against the PDF; re-fetch a bad PDF |
 | `assemble_html` | `CoverageGap`, `TextLoss`, `UndeclaredOcrPage`, `PageCountMismatch`, `ImageMissing`, `AssembleHtmlFailed` | Yes (`publishable: false`) | Review the page; `override.json` (`furniture_pages`, `accepted_text_loss`) or `ocr_pages` in `documents.yml` |
 | `assemble_html` | `ConversionMissing`, `StructureMissing`, `StructureUnpublishable`, `GraphicPagesUnpublishable`, `GraphicPagesMissing` | Yes (upstream; retried each run) | Fix the named upstream step |
-| `assemble_html` | `BoundaryUnmatched`, `EmptySection`, `StaleFurnitureOverride`, `StaleAcceptedTextLoss`, `DeclaredOcrPageNotOcred`, `OcrPageNotScanned` | No | Informational; see [`steps/assemble_html/README.md`](steps/assemble_html/README.md) |
+| `assemble_html` | `BoundaryUnmatched`, `EmptySection`, `HeadingOnlySection`, `StaleFurnitureOverride`, `StaleAcceptedTextLoss`, `DeclaredOcrPageNotOcred`, `OcrPageNotScanned` | No | Informational; see [`steps/assemble_html/README.md`](steps/assemble_html/README.md) |
 
 ## Measuring chapter-split accuracy
 

@@ -217,7 +217,8 @@ Unchanged from 1.x: `slug`, `title`, `order`, `source_pages`, `word_count`, the
 A section file is an **HTML fragment** (no `<html>`, `<head>`, `<body>`, no
 frontmatter, no title element). The section's own title is *not* repeated in the
 body — a converter heading that matches the section title at its start is dropped
-and the title lives in `meta.json`. The web repo should write its renderer against
+and the title lives in `meta.json`. The one exception: a section with nothing
+under its heading keeps that heading as its only content. The web repo should write its renderer against
 exactly this subset; everything else has been removed by an allowlist sanitiser
 before writing.
 
@@ -266,7 +267,8 @@ in a section file.
 **Cutting blocks along the tree.** Each converter block is assigned by position
 to the last section whose start (page, y) is at or before the block's top edge.
 Where a section's title matches a converter heading near its start, the cut is at
-that heading and that heading block is dropped (the title lives in `meta.json`).
+that heading and that heading block is dropped (the title lives in `meta.json`),
+unless nothing else falls in the section, in which case it is kept.
 A section whose title matches no converter heading within tolerance is cut by
 position alone and logs `BoundaryUnmatched` on the data side; the document is not
 published until that is reviewed.

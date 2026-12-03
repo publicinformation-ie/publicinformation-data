@@ -2,37 +2,38 @@
 
 > Department of Transport — 12 chapters, 18 sections, 162 source pages.
 > Source: https://assets.gov.ie/static/documents/final-report-of-the-all-island-strategic-rail-review.pdf
-> Full text: full.md
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
 
 ## Chapters
 
-- [Front Matter](sections/front-matter/) — pages 1–6
-  - [Front Matter](sections/front-matter/front-matter.md) — pages 1–6
-- [Executive Summary](sections/executive-summary/) — pages 7–16
-  - [Executive Summary](sections/executive-summary/overview.md) — pages 7–16
-- [Chapter 1 | Purpose](sections/chapter-1-purpose/) — pages 17–20
-  - [Chapter 1 | Purpose](sections/chapter-1-purpose/overview.md) — pages 17–20
-- [Chapter 2 | The Railway Today](sections/chapter-2-the-railway-today/) — pages 21–32
-  - [Chapter 2 | The Railway Today](sections/chapter-2-the-railway-today/overview.md) — pages 21–32
-- [Chapter 3 | The Case for Change](sections/chapter-3-the-case-for-change/) — pages 33–42
-  - [Chapter 3 | The Case for Change](sections/chapter-3-the-case-for-change/overview.md) — pages 33–42
-- [Chapter 4 | Recommendations](sections/chapter-4-recommendations/) — pages 43–88
-  - [Chapter 4 | Recommendations](sections/chapter-4-recommendations/overview.md) — pages 43–48
-  - [Decarbonisation](sections/chapter-4-recommendations/decarbonisation.md) — pages 49–52
-  - [Intercity Spine](sections/chapter-4-recommendations/intercity-spine.md) — pages 53–58
-  - [Regional and Rural](sections/chapter-4-recommendations/regional-and-rural.md) — pages 59–70
-  - [Sustainable Cities](sections/chapter-4-recommendations/sustainable-cities.md) — pages 71–76
-  - [Freight](sections/chapter-4-recommendations/freight.md) — pages 77–82
-  - [Customer Experience](sections/chapter-4-recommendations/customer-experience.md) — pages 83–88
-- [Chapter 5 | Benefits and Costs](sections/chapter-5-benefits-and-costs/) — pages 89–100
-  - [Chapter 5 | Benefits and Costs](sections/chapter-5-benefits-and-costs/overview.md) — pages 89–100
-- [Chapter 6 | Roadmap for Delivery](sections/chapter-6-roadmap-for-delivery/) — pages 101–106
-  - [Chapter 6 | Roadmap for Delivery](sections/chapter-6-roadmap-for-delivery/overview.md) — pages 101–106
-- [Appendix A | Public Consultation](sections/appendix-a-public-consultation/) — pages 107–116
-  - [Appendix A | Public Consultation](sections/appendix-a-public-consultation/overview.md) — pages 107–116
-- [Appendix B | Review Methodology](sections/appendix-b-review-methodology/) — pages 117–138
-  - [Appendix B | Review Methodology](sections/appendix-b-review-methodology/overview.md) — pages 117–138
-- [Appendix C | Mitigation and Monitoring Measures](sections/appendix-c-mitigation-and-monitoring-measures/) — pages 139–156
-  - [Appendix C | Mitigation and Monitoring Measures](sections/appendix-c-mitigation-and-monitoring-measures/overview.md) — pages 139–156
-- [Appendix D | Inflation](sections/appendix-d-inflation/) — pages 157–162
-  - [Appendix D | Inflation](sections/appendix-d-inflation/overview.md) — pages 157–162
+- [Front Matter](sections/front-matter/) — pages 1–7
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–7
+- [Executive Summary](sections/executive-summary/) — pages 8–17
+  - [Executive Summary](sections/executive-summary/overview.html) — pages 8–17
+- [Chapter 1 | Purpose](sections/chapter-1-purpose/) — pages 18–21
+  - [Chapter 1 | Purpose](sections/chapter-1-purpose/overview.html) — pages 18–21
+- [Chapter 2 | The Railway Today](sections/chapter-2-the-railway-today/) — pages 22–33
+  - [Chapter 2 | The Railway Today](sections/chapter-2-the-railway-today/overview.html) — pages 22–33
+- [Chapter 3 | The Case for Change](sections/chapter-3-the-case-for-change/) — pages 34–43
+  - [Chapter 3 | The Case for Change](sections/chapter-3-the-case-for-change/overview.html) — pages 34–43
+- [Chapter 4 | Recommendations](sections/chapter-4-recommendations/) — pages 44–89
+  - [Chapter 4 | Recommendations](sections/chapter-4-recommendations/overview.html) — pages 44–48
+  - [Decarbonisation](sections/chapter-4-recommendations/decarbonisation.html) — pages 49–52
+  - [Intercity Spine](sections/chapter-4-recommendations/intercity-spine.html) — pages 53–59
+  - [Regional and Rural](sections/chapter-4-recommendations/regional-and-rural.html) — pages 59–71
+  - [Sustainable Cities](sections/chapter-4-recommendations/sustainable-cities.html) — pages 71–76
+  - [Freight](sections/chapter-4-recommendations/freight.html) — pages 77–82
+  - [Customer Experience](sections/chapter-4-recommendations/customer-experience.html) — pages 83–89
+- [Chapter 5 | Benefits and Costs](sections/chapter-5-benefits-and-costs/) — pages 90–101
+  - [Chapter 5 | Benefits and Costs](sections/chapter-5-benefits-and-costs/overview.html) — pages 90–101
+- [Chapter 6 | Roadmap for Delivery](sections/chapter-6-roadmap-for-delivery/) — pages 102–107
+  - [Chapter 6 | Roadmap for Delivery](sections/chapter-6-roadmap-for-delivery/overview.html) — pages 102–107
+- [Appendix A | Public Consultation](sections/appendix-a-public-consultation/) — pages 108–117
+  - [Appendix A | Public Consultation](sections/appendix-a-public-consultation/overview.html) — pages 108–117
+- [Appendix B | Review Methodology](sections/appendix-b-review-methodology/) — pages 118–139
+  - [Appendix B | Review Methodology](sections/appendix-b-review-methodology/overview.html) — pages 118–139
+- [Appendix C | Mitigation and Monitoring Measures](sections/appendix-c-mitigation-and-monitoring-measures/) — pages 140–157
+  - [Appendix C | Mitigation and Monitoring Measures](sections/appendix-c-mitigation-and-monitoring-measures/overview.html) — pages 140–157
+- [Appendix D | Inflation](sections/appendix-d-inflation/) — pages 158–162
+  - [Appendix D | Inflation](sections/appendix-d-inflation/overview.html) — pages 158–162

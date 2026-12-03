@@ -1,49 +1,56 @@
 # Statement of Strategy 2026-2030
 
-> National Transport Authority — 12 chapters, 29 sections, 28 source pages.
+> National Transport Authority — 14 chapters, 33 sections, 28 source pages.
 > Source: https://www.nationaltransport.ie/wp-content/uploads/2026/02/NTA-Statement-of-Strategy-2026-2030-English.pdf
-> Full text: full.md
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
 
 ## Chapters
 
-- [Front Matter](sections/front-matter/) — pages 1–2
-  - [Front Matter](sections/front-matter/front-matter.md) — pages 1–2
+- [Front Matter](sections/front-matter/) — pages 1–3
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–3
+- [Introduction](sections/introduction/) — pages 4–4
+  - [Introduction](sections/introduction/overview.html) — pages 4–4
 - [Chairperson’s Statement](sections/chairperson-s-statement/) — pages 4–5
-  - [Chairperson’s Statement](sections/chairperson-s-statement/overview.md) — pages 4–5
+  - [Chairperson’s Statement](sections/chairperson-s-statement/overview.html) — pages 4–5
 - [Chief Executive’s Introduction](sections/chief-executive-s-introduction/) — pages 6–7
-  - [Chief Executive’s Introduction](sections/chief-executive-s-introduction/overview.md) — pages 6–7
+  - [Chief Executive’s Introduction](sections/chief-executive-s-introduction/overview.html) — pages 6–7
 - [Who is the National Transport Authority](sections/who-is-the-national-transport-authority/) — pages 8–8
-  - [Purpose and Function](sections/who-is-the-national-transport-authority/purpose-and-function.md) — pages 8–8
-  - [Enabling Legislation](sections/who-is-the-national-transport-authority/enabling-legislation.md) — pages 8–8
+  - [Who is the National Transport Authority](sections/who-is-the-national-transport-authority/overview.html) — pages 8–8
+  - [Purpose and Function](sections/who-is-the-national-transport-authority/purpose-and-function.html) — pages 8–8
+  - [Enabling Legislation](sections/who-is-the-national-transport-authority/enabling-legislation.html) — pages 8–8
 - [NTA Responsibilities](sections/nta-responsibilities/) — pages 9–10
-  - [NTA Responsibilities](sections/nta-responsibilities/overview.md) — pages 9–10
+  - [NTA Responsibilities](sections/nta-responsibilities/overview.html) — pages 9–10
 - [Strategy Development](sections/strategy-development/) — pages 11–11
-  - [Strategy Development](sections/strategy-development/overview.md) — pages 11–11
+  - [Strategy Development](sections/strategy-development/overview.html) — pages 11–11
 - [Structured Approach](sections/structured-approach/) — pages 12–16
-  - [Structured Approach](sections/structured-approach/overview.md) — pages 12–12
-  - [Policy Backdrop](sections/structured-approach/policy-backdrop.md) — pages 12–13
-  - [Climate Change](sections/structured-approach/climate-change.md) — pages 13–13
-  - [Economic Outlook](sections/structured-approach/economic-outlook.md) — pages 14–14
-  - [Public Transport Security](sections/structured-approach/public-transport-security.md) — pages 14–14
-  - [International Transport Trends](sections/structured-approach/international-transport-trends.md) — pages 15–16
+  - [Structured Approach](sections/structured-approach/overview.html) — pages 12–12
+  - [Policy Backdrop](sections/structured-approach/policy-backdrop.html) — pages 12–12
+  - [Stakeholder Engagement](sections/structured-approach/stakeholder-engagement.html) — pages 13–13
+  - [Climate Change](sections/structured-approach/climate-change.html) — pages 13–13
+  - [Economic Outlook](sections/structured-approach/economic-outlook.html) — pages 14–14
+  - [Public Transport Security](sections/structured-approach/public-transport-security.html) — pages 14–14
+  - [International Transport Trends](sections/structured-approach/international-transport-trends.html) — pages 15–16
+- [Looking Forward Strategically](sections/looking-forward-strategically/) — pages 16–16
+  - [Looking Forward Strategically](sections/looking-forward-strategically/overview.html) — pages 16–16
 - [Mission, Vision & Values](sections/mission-vision-values/) — pages 17–17
-  - [Mission](sections/mission-vision-values/mission.md) — pages 17–17
-  - [Vision](sections/mission-vision-values/vision.md) — pages 17–17
-  - [Values](sections/mission-vision-values/values.md) — pages 17–17
+  - [Values](sections/mission-vision-values/3-values.html) — pages 17–17
+  - [Mission, Vision & Values](sections/mission-vision-values/overview.html) — pages 17–17
+  - [Mission](sections/mission-vision-values/mission.html) — pages 17–17
+  - [Vision](sections/mission-vision-values/vision.html) — pages 17–17
 - [Goals](sections/goals/) — pages 18–18
-  - [Goals](sections/goals/overview.md) — pages 18–18
+  - [Goals](sections/goals/overview.html) — pages 18–18
 - [Strategic Objectives](sections/strategic-objectives/) — pages 19–24
-  - [Strategic Objectives](sections/strategic-objectives/overview.md) — pages 19–19
-  - [Customer First](sections/strategic-objectives/customer-first.md) — pages 19–19
-  - [Climate & Environmental Action](sections/strategic-objectives/climate-environmental-action.md) — pages 20–20
-  - [Transport Planning](sections/strategic-objectives/transport-planning.md) — pages 20–20
-  - [Transport Infrastructure](sections/strategic-objectives/transport-infrastructure.md) — pages 21–21
-  - [Transport Services](sections/strategic-objectives/transport-services.md) — pages 21–22
-  - [Transport Safety & Regulation](sections/strategic-objectives/transport-safety-regulation.md) — pages 22–22
-  - [Stakeholder Engagement](sections/strategic-objectives/stakeholder-engagement.md) — pages 22–22
-  - [People & Organisation](sections/strategic-objectives/people-organisation.md) — pages 23–24
-- [Delivery Challenges & Key Risks](sections/delivery-challenges-key-risks/) — pages 25–26
-  - [Delivery Challenges & Key Risks](sections/delivery-challenges-key-risks/overview.md) — pages 25–25
-  - [Key Risks](sections/delivery-challenges-key-risks/key-risks.md) — pages 26–26
+  - [Transport Planning](sections/strategic-objectives/10-transport-planning.html) — pages 20–20
+  - [Transport Safety & Regulation](sections/strategic-objectives/10-transport-safety-regulation.html) — pages 22–22
+  - [Strategic Objectives](sections/strategic-objectives/overview.html) — pages 19–19
+  - [Customer First](sections/strategic-objectives/customer-first.html) — pages 19–19
+  - [Climate & Environmental Action](sections/strategic-objectives/climate-environmental-action.html) — pages 20–20
+  - [Transport Infrastructure](sections/strategic-objectives/transport-infrastructure.html) — pages 21–21
+  - [People & Organisation](sections/strategic-objectives/people-organisation.html) — pages 23–24
+  - [Transport Services](sections/strategic-objectives/13-transport-services.html) — pages 21–22
+- [Delivery Challenges & Key Risks](sections/delivery-challenges-key-risks/) — pages 24–26
+  - [Delivery Challenges & Key Risks](sections/delivery-challenges-key-risks/overview.html) — pages 24–25
+  - [Key Risks](sections/delivery-challenges-key-risks/key-risks.html) — pages 26–26
 - [Glossary](sections/glossary/) — pages 27–28
-  - [Glossary](sections/glossary/overview.md) — pages 27–28
+  - [Glossary](sections/glossary/overview.html) — pages 27–28
