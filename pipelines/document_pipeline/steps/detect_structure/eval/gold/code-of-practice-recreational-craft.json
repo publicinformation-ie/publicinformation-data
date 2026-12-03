@@ -12,9 +12,9 @@
     11,
     12
   ],
-  "annotator": "Claude (draft, Sonnet subagent)",
+  "annotator": "Dave Anderson",
   "annotated_on": "2026-12-03",
-  "reviewed": false,
+  "reviewed": true,
   "notes": "DRAFT. Contents: PDF pages 4-12 (printed ii-x). Constant offset pdf = printed + 12, matching the PDF page labels. Top level is the coloured or shaded contents rows plus Foreword (R2.3/R2.4). JUDGEMENT CALLS for the reviewer: (1) the shaded 'Part A' and 'Part B' rows are listed as chapters beside Chapters 1-11, which are printed at the same indent; labels dropped (R3). Reading R2.4 strictly (only shaded rows are top level) would instead hide Chapters 1-11; omitting the Parts is the other alternative. (2) 'Introduction and Application of Part B' (printed 56, PDF 68) is set in plain black like a section row, so it is not a chapter. (3) 'Appendices' is one chapter: its 'Appendix 1-11' rows have the same indent but smaller, plain black type (R2.3). If the same-indent rule is applied instead, they become eleven chapters on PDF pages 195, 208, 214, 224, 232, 239, 248, 254, 256, 257, 262. (4) The five 'Think and Prepare' rows under General Introduction are indented, so they are sections. Title wording is the contents wording; divider pages differ only in capitalisation (Part A). All start pages are divider pages except Foreword (heading page); each was checked by title on the page, not by footer number alone (dividers print no folio). The title Charter Boats/Bare Boat Hire wraps after the slash on its divider, so the text layer has a space there.",
   "chapters": [
     {

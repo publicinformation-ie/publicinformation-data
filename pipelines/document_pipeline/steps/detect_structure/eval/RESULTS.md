@@ -666,3 +666,26 @@ document's own gold is still unreviewed, so it is not scored yet.
 
 `expected.json` is unchanged by this rule (the comparison snapshot counts TOC
 material, which this does not touch).
+
+### Gold extended to 20 — scores after this change (2026-12-03)
+
+The three investigation drafts were reviewed and approved, so all 20 gold
+documents now score. Raw tree, current code:
+
+| Document | Gold | Pred | Exact F1 | P | R | Pages | Titles |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| ev-infrastructure-strategy | 8 | 11 | 0.63 | 0.55 | 0.75 | 63% | 100% |
+| code-of-practice-fishing-vessels-under-15m | 16 | 14 | 0.60 | 0.64 | 0.56 | 60% | 89% |
+| code-of-practice-recreational-craft | 16 | 18 | 0.59 | 0.56 | 0.62 | 51% | 100% |
+| national-investment-framework-for-transport-in-ireland | 10 | 6 | 0.50 | 0.67 | 0.40 | 18% | 100% |
+
+No metric dropped on any of the 17 documents that had gold before this change
+(`score.py` reports only the four new documents under "change from baseline").
+Corpus: 6 of 20 fully correct.
+
+These four scores are the honest baseline for the follow-up work recorded in
+`openspec/changes/fix-detect-structure-document-quirks/review.md`: NIF's six
+missing chapters are the `Section N:` label, cop-fishing's gap is the
+contents-loop swallow (rule A) and repeated-title binding, and cop-rec's is the
+empty heading-only sections plus two-column ordering. None is fixed by this
+change, by the maintainer's scope decision.
