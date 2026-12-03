@@ -18,8 +18,8 @@ Gates (all set `publishable: false`; none aborts the run):
                       override.json lists the page under `accepted_text_loss`;
   * UndeclaredOcrPage the converter OCR'd a page not listed under `ocr_pages`;
   * upstream failures (no conversion, structure, graphic pages not rendered).
-Informational: BoundaryUnmatched, EmptySection, StaleFurnitureOverride,
-StaleAcceptedTextLoss, DeclaredOcrPageNotOcred, OcrPageNotScanned.
+Informational: BoundaryUnmatched, EmptySection, HeadingOnlySection,
+StaleFurnitureOverride, StaleAcceptedTextLoss, DeclaredOcrPageNotOcred, OcrPageNotScanned.
 
 override.json: {"<doc_slug>": {"accepted_text_loss": [{"page": N, "reason": "..."}],
                                "furniture_pages": [N, ...]}}
@@ -236,11 +236,23 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
         heading = cut.heading_blocks.get(key)
         html = render_section(sblocks, asset_src=asset_src)
         pages = {int(b["page"]) for b in sblocks if not b.get("furniture")}
+        # A heading printed with nothing under it keeps its heading, so the
+        # section (and its route) still exists.
+        heading_only = False
         if heading is not None:
             pages.add(int(heading["page"]))
-            heading_text_by_page.setdefault(int(heading["page"]), []).append(
-                html_text(heading.get("html", "")))
+            if not html.strip():
+                html = render_section([heading], asset_src=asset_src)
+                heading_only = bool(html.strip())
+            if not heading_only:  # a written heading is already in `rendered`
+                heading_text_by_page.setdefault(int(heading["page"]), []).append(
+                    html_text(heading.get("html", "")))
         pages_by_section[key] = pages
+        if heading_only:
+            errors.append(_error(
+                "HeadingOnlySection",
+                "Section has no content under its heading. Informational: written "
+                "with the heading only.", {**ctx, "section": key}))
         if not html.strip():
             errors.append(_error(
                 "EmptySection", "Section has no rendered content. Informational: not written.",
