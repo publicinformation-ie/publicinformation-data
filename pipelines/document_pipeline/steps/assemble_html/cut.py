@@ -42,11 +42,20 @@ def html_text(html: str) -> str:
     return " ".join("".join(parser.parts).split())
 
 
+def _match_text(text: str) -> str:
+    """Comparison key for a heading, with a printed column pipe read as a space.
+
+    Some contents print headings as `1.1 | Introduction`, and the body prints
+    the same pipe; the TOC entry's title drops it, so comparing the two needs
+    the pipe treated as whitespace (`national-investment-framework-for-transport-in-ireland`)."""
+    return normalize_heading_text(str(text).replace("|", " "))
+
+
 def _titles(node: dict) -> set:
     title = str(node.get("title") or "")
-    wanted = {normalize_heading_text(title)}
+    wanted = {_match_text(title)}
     if node.get("number"):
-        wanted.add(normalize_heading_text(f"{node['number']} {title}"))
+        wanted.add(_match_text(f"{node['number']} {title}"))
     wanted.discard("")
     return wanted
 
@@ -133,7 +142,7 @@ def cut_blocks(blocks: list, tree, *, doc_slug: str = "",
         for i in sorted(set(candidates)):
             block = body[i][3]
             if (i not in dropped and is_heading(block)
-                    and normalize_heading_text(html_text(block.get("html", ""))) in wanted):
+                    and _match_text(html_text(block.get("html", ""))) in wanted):
                 match = i
                 break
         if match is None:
