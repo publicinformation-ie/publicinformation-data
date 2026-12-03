@@ -40,7 +40,7 @@
 
 ## 6. Hand-back
 
-- [ ] 6.1 Full suites green: document pipeline, root, `pyright`; verify `public/` is untouched (`git status --short public/` empty)
+- [x] 6.1 Full suites green: document pipeline, root, `pyright`; verify `public/` is untouched (`git status --short public/` empty)
 - [ ] 6.2 Re-run the cached downstream chain (no uncached `convert_pdfs`) to regenerate the candidate. Then re-run `route-parity.py` in the web repo's change folder and update its `validation.md` task 6.1. Verify that route-changes.md reflects the fixed candidate
 
 ## Workflow follow-up
