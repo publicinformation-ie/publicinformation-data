@@ -4,6 +4,23 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [documents 2.0.0] - 2026-12-03
+
+### Changed (breaking)
+- Document sections are HTML, not Markdown: `sections/<chapter>/<section>.html`, with no frontmatter (section metadata is only in `meta.json`). Content is a fixed, sanitised subset of HTML with `data-page` on every top-level element and `data-ocr` on machine-read blocks. The visible machine-read note of 1.x is gone. See `pipelines/document_pipeline/document-bundle-contract.md`.
+- Text is converted with a different converter (Marker). Tables with merged cells are HTML tables with `colspan`/`rowspan` instead of images, and rasterised graphic pages are assets of kind `g`.
+- `meta.json` records the converter and its configuration. `full.html` is new and `full.md` is derived from it.
+- Chapter and section addresses change in 13 of the 37 previously published documents. In 10 of them, 115 old section addresses no longer exist (91 now under a different chapter, 12 renamed or moved, 12 with no match). No redirects are provided.
+
+### Added
+- The Climate Action Plan 2025 Annex of Actions is now published: 38 documents and 1,332 sections (previously 37 and 1,258). The Climate Action Plan 2023 and its annex stay held.
+- A heading printed with nothing under it is published as a section containing that heading.
+
+### Known defects
+- In the Code of Practice for recreational craft, sections 1.2.3.2, 1.6.2, 3.1, 7.8, 10.9 and 11.6 show only their heading. Their text is in the PDF but is published under a neighbouring section.
+- The same appears to affect EV Charging Infrastructure Strategy section 5.3, and National Investment Framework for Transport sections 1.4, 4.2.3 and 6.3.1: they show only their heading, and the text that belongs to them appears under a neighbouring section. In Moving Together, "Guiding Principles in Developing and Implementing the Strategy" shows only its heading; whether text is misplaced there is not confirmed. The Framework and Moving Together sections were already like this in 1.x.
+- Some chapters are still not detected, for example the six "Section N:" chapters of the National Investment Framework for Transport.
+
 ## [transport-raci 0.16.0] - 2026-12-01
 
 The level 4 COFOG notation is now readable in the dataset itself, not only in the separate extension vocabulary.

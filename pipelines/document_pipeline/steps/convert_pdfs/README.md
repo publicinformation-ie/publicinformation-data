@@ -117,4 +117,12 @@ Facts as recorded in the design (D12) and the bake-off README; none of this is l
 
 ## Rollback
 
-To be written in task 9.3.
+To return the published library to 1.x, revert the publish commit and let Pages redeploy:
+
+1. `git revert <publish commit>`: the single commit that changed `public/documents`, the catalog entry and the changelog together. Revert that commit, not the branch merge, which would also remove code fixes. Merge the branch with a merge commit (not squash) so it stays separate. Run `git lfs pull` first so the restored files are present.
+2. Merge to `main`. The change under `public/**` deploys by itself.
+3. Rebuild the web site (`publicinformation-web`), which accepts both 1.x and 2.x.
+
+Do not run `publish_bundles` afterwards: it would publish 2.0.0 again. It reads only `assemble_html`, so it cannot regenerate 1.x Markdown bundles. `assemble_sections` is still present, but rebuilding 1.x from source also needs the old `publish_bundles` (before commit `1e5ec53c`).
+
+The per-document `converter: docling` rollback has not been exercised.

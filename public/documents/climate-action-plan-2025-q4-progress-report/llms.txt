@@ -2,21 +2,22 @@
 
 > Department of the Taoiseach — 7 chapters, 7 sections, 24 source pages.
 > Source: https://assets.gov.ie/static/documents/997e4afc/Climate_Action_Plan_2025_Q4_Progress_Report.pdf
-> Full text: full.md
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
 
 ## Chapters
 
 - [Front Matter](sections/front-matter/) — pages 1–2
-  - [Front Matter](sections/front-matter/front-matter.md) — pages 1–2
-- [1 Executive Summary](sections/1-executive-summary/) — pages 3–4
-  - [1 Executive Summary](sections/1-executive-summary/overview.md) — pages 3–4
-- [2 Agriculture](sections/2-agriculture/) — pages 5–7
-  - [2 Agriculture](sections/2-agriculture/overview.md) — pages 5–7
-- [3 Transport](sections/3-transport/) — pages 8–13
-  - [3 Transport](sections/3-transport/overview.md) — pages 8–13
-- [5 Buildings](sections/5-buildings/) — pages 14–16
-  - [5 Buildings](sections/5-buildings/overview.md) — pages 14–16
-- [6 Industry](sections/6-industry/) — pages 17–21
-  - [6 Industry](sections/6-industry/overview.md) — pages 17–21
-- [8 Cross-cutting actions](sections/8-cross-cutting-actions/) — pages 22–24
-  - [8 Cross-cutting actions](sections/8-cross-cutting-actions/overview.md) — pages 22–24
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–2
+- [Executive Summary](sections/1-executive-summary/) — pages 3–4
+  - [Executive Summary](sections/1-executive-summary/overview.html) — pages 3–4
+- [Agriculture](sections/2-agriculture/) — pages 5–7
+  - [Agriculture](sections/2-agriculture/overview.html) — pages 5–7
+- [Transport](sections/3-transport/) — pages 8–13
+  - [Transport](sections/3-transport/overview.html) — pages 8–13
+- [Buildings](sections/5-buildings/) — pages 14–16
+  - [Buildings](sections/5-buildings/overview.html) — pages 14–16
+- [Industry](sections/6-industry/) — pages 17–21
+  - [Industry](sections/6-industry/overview.html) — pages 17–21
+- [Cross-cutting actions](sections/8-cross-cutting-actions/) — pages 22–24
+  - [Cross-cutting actions](sections/8-cross-cutting-actions/overview.html) — pages 22–24
