@@ -447,3 +447,46 @@ def test_load_config_rejects_bad_refresh_target(tmp_path, value):
 def test_load_config_accepts_refresh_target(tmp_path):
     p = make_pipeline(tmp_path, "x_pipeline", {"steps": ["a"], "refresh_target_days": 7})
     assert load_config(p)["refresh_target_days"] == 7
+
+
+# ---------- slow_steps ----------
+
+STALE_ABCD = {"a": T0 + 20, "b": T0 + 10, "c": T0 + 30, "d": T0 + 40}
+
+
+def test_slow_step_bounded_command_first_and_label(tmp_path, capsys):
+    p = build(tmp_path, list("abcd"), STALE_ABCD, slow_steps={"c": "local-compute"})
+    r = build_report(tmp_path, p)
+    assert r.commands == [Command(BASE + " --to b", []), Command(BASE, [], ["c"])]
+    assert main(["--pipeline", "x"], repo_root=tmp_path) == 0
+    lines = [ln for ln in capsys.readouterr().out.splitlines() if "process.py" in ln]
+    assert lines[0].endswith("--to b")
+    assert "SLOW" not in lines[0]
+    assert lines[1].endswith("# SLOW: c (first run hours; cached thereafter)")
+
+
+def test_slow_step_first_in_window_has_single_labelled_command(tmp_path):
+    p = build(tmp_path, ["a"], {}, slow_steps={"a": "local-compute"})
+    assert build_report(tmp_path, p).commands == [Command(BASE, [], ["a"])]
+
+
+def test_paid_and_slow_both_labelled_bounded_before_earliest(tmp_path, capsys):
+    p = build(tmp_path, list("abcd"), STALE_ABCD, paid_steps={"d": ["llm"]}, slow_steps={"c": "local-compute"})
+    r = build_report(tmp_path, p)
+    assert r.commands == [Command(BASE + " --to b", []), Command(BASE, ["d"], ["c"])]
+    main(["--pipeline", "x"], repo_root=tmp_path)
+    out = capsys.readouterr().out
+    assert "# PAID: d (llm)" in out and "SLOW: c (first run hours; cached thereafter)" in out
+
+
+def test_no_slow_steps_unchanged(tmp_path):
+    p = build(tmp_path, list("abcd"), STALE_ABCD)
+    assert build_report(tmp_path, p).commands == [Command(BASE, [])]
+    assert all(s.slow is None for s in states(tmp_path, p))
+
+
+@pytest.mark.parametrize("slow", [[], {"zzz": "local-compute"}, {"/pipelines/y": "local-compute"}, {"a": "gpu"}])
+def test_load_config_rejects_bad_slow_steps(tmp_path, slow):
+    p = make_pipeline(tmp_path, "x_pipeline", {"steps": ["a"], "slow_steps": slow})
+    with pytest.raises(PipelineDataError):
+        load_config(p)

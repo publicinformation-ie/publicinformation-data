@@ -7,3 +7,12 @@
 pymupdf==1.28.0
 pillow==11.3.0
 pytesseract==0.3.13
+# Allowlist HTML sanitiser for assemble_html (section HTML subset).
+nh3==0.3.8
+# Pinned HTML-to-Markdown converter for publish_bundles' full.md (derived from
+# full.html). Output is part of bundle_sha256, so the version is exact, and so
+# are its two dependencies.
+markdownify==1.2.3
+beautifulsoup4==4.14.3
+six==1.17.0
+soupsieve==2.8.4

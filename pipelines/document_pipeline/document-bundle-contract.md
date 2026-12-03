@@ -1,0 +1,498 @@
+# Document Bundle Contract — publicinformation-data ↔ publicinformation-web
+
+**Date:** 2026-08-10
+**Status:** Authoritative. Both repos plan against this file. Current contract
+version: **2.0.0** (2026-12-01).
+**Producer:** `publicinformation-data`, `pipelines/document_pipeline/steps/publish_bundles/`
+**Consumer:** `publicinformation-web`, a new `scripts/seed/documents.ts` stage
+
+---
+
+## 1. What this is
+
+`publicinformation-data` gains a new pipeline that turns a large public-interest
+PDF (transport strategies, statutory reviews, policy reports) into per-section
+HTML plus extracted figures. `publicinformation-web` renders that HTML as a
+browsable static site with one crawlable URL per section. Since 2.0.0 the section
+format is a fixed, sanitised HTML subset (section 4); 1.x bundles carried
+Markdown. A derived `full.md` is still published for LLMs and crawlers.
+
+This document is the only thing the two sides need to agree on. Everything
+upstream of the bundle is the data repo's business; everything downstream of
+unpacking is the web repo's business.
+
+**Derived from:** `../pdf2site/docs/superpowers/specs/2026-08-10-pdf2site-design.md`
+(the original single-repo design), split across the two existing repos.
+
+---
+
+## 2. Transport
+
+Bundles are published to `data.publicinformation.ie` from `public/` by the
+GitHub Pages workflow (`.github/workflows/deploy-pages.yml`, triggered by changes
+under `public/**`). This is the same channel the CSV datasets already use, so the web repo's seed
+pipeline reaches documents exactly the way it reaches `foi-disclosures`.
+
+```
+https://data.publicinformation.ie/documents/index.json
+https://data.publicinformation.ie/documents/<doc-slug>/meta.json
+https://data.publicinformation.ie/documents/<doc-slug>/bundle.tar.gz
+https://data.publicinformation.ie/documents/<doc-slug>/llms.txt
+https://data.publicinformation.ie/documents/<doc-slug>/full.md
+https://data.publicinformation.ie/documents/<doc-slug>/full.html
+```
+
+`bundle.tar.gz` is a gzipped tar carrying all of a document's HTML sections and
+images. One archive per document, rather than thousands of loose files, because:
+
+- Static Pages hosting serves no LFS content, and committing a 400-page
+  document as ~1,100 individual objects under `public/` is hostile to both
+  the repository and the build. (Originally decided for the previous host;
+  the reasoning still holds.)
+- The web build fetches one object per document instead of one per asset.
+- `bundle_sha256` in `index.json` gives the seed a cheap skip-if-unchanged check.
+
+`llms.txt`, `full.md` and `full.html` are published **both** inside the bundle
+and as loose files at the URLs above, so an LLM or crawler can fetch them without
+unpacking. The `full.md` URL is unchanged from 1.x.
+
+---
+
+## 3. `index.json` — the library manifest
+
+Fetched first by the web seed. Always valid JSON, even when individual documents
+fail to build.
+
+```json
+{
+  "version": "2.0.0",
+  "generated_at": "2026-08-10T09:14:22Z",
+  "documents": [
+    {
+      "doc_slug": "gda-transport-strategy-2022-2042",
+      "title": "Greater Dublin Area Transport Strategy 2022–2042",
+      "publisher": "National Transport Authority",
+      "public_body_id": 1486,
+      "source_url": "https://www.nationaltransport.ie/.../gda-strategy.pdf",
+      "published_date": "2023-01-19",
+      "page_count": 412,
+      "chapter_count": 14,
+      "section_count": 187,
+      "figure_count": 96,
+      "detection_method": "outline",
+      "bundle": "gda-transport-strategy-2022-2042/bundle.tar.gz",
+      "bundle_sha256": "e3b0c44298fc1c149afbf4c8996fb924...",
+      "bundle_bytes": 18234112,
+      "source_sha256": "a1d0c6e83f027327d8461063f4ac58a6",
+      "built_at": "2026-08-10T09:12:07Z",
+      "policy_id": "greater-dublin-area-transport-strategy",
+      "policy_role": "primary"
+    }
+  ],
+  "failed": [
+    {
+      "doc_slug": "some-scanned-report",
+      "reason": "no_text_layer",
+      "message": "Document appears to be scanned and has no listed ocr_pages."
+    }
+  ]
+}
+```
+
+**Field notes**
+
+| Field | Guarantee |
+|---|---|
+| `doc_slug` | Stable forever. Matches `^[a-z0-9]+(-[a-z0-9]+)*$`. Primary key. |
+| `public_body_id` | Nullable. When set, it is a real id from the `public-bodies` dataset, so a document page can link to `/bodies/<slug>`. |
+| `published_date` | Nullable ISO-8601 date. Publication date of the source document, not of the build. |
+| `figure_count` | Counts `f` assets (figures) only. Rasterised graphic pages (`g`) and table images (`t`) are not figures and are not counted. |
+| `detection_method` | One of `outline`, `toc`, `numbering`, `font`, `flat`. `flat` means low-confidence structure — the web side may want to badge it. |
+| `bundle_sha256` | sha256 of the `.tar.gz` bytes. Changes iff content changed. |
+| `source_sha256` | sha256 of the original PDF. Lets the site prove provenance. |
+| `policy_id` | Optional, nullable string. Slug of the policy this document belongs to in the `transport-policies` dataset. |
+| `policy_role` | Optional, nullable. One of `primary`, `action-plan`, `progress-report`: the document's capacity within its policy. |
+| `failed` | Present but possibly empty. A document that fails is **omitted from `documents`**, never half-published. |
+
+The web seed must treat `documents` as the complete library for that build: a
+document that disappears from `index.json` should disappear from the site.
+
+---
+
+## 4. Bundle interior
+
+```
+meta.json
+llms.txt
+full.html
+full.md
+sections/<chapter-slug>/<section-slug>.html
+assets/<asset-id>.webp
+```
+
+A bundle contains these files and nothing else. In particular a 2.0.0 bundle has
+**no** `sections/**/*.md`; every section file listed in `meta.json` ends in
+`.html` and exists in the bundle.
+
+- Paths inside the tar are **relative, with no leading `./` and no parent
+  traversal**. The consumer must still reject any entry containing `..` or an
+  absolute path before extraction (untrusted-archive hygiene).
+- `<asset-id>` matches `^p\d{3,4}-[ftg]\d{2}$` — page number, then a kind letter,
+  then a two-digit counter: `f` for a figure, `t` for a rasterised complex table
+  image, `g` for a rasterised graphic page (`p012-g01`). Unique within a document.
+- Every file is UTF-8 except the WebP assets.
+
+### `meta.json`
+
+The per-document record from `index.json`, plus the navigation tree. This is what
+the web side builds chapter and document index pages from — it should never need
+to glob the `sections/` directory to discover structure. Section files carry no
+frontmatter and no title element, so `meta.json` is the only place a section's
+title, order and pages live.
+
+```json
+{
+  "doc_slug": "gda-transport-strategy-2022-2042",
+  "title": "Greater Dublin Area Transport Strategy 2022–2042",
+  "publisher": "National Transport Authority",
+  "public_body_id": 1486,
+  "source_url": "https://www.nationaltransport.ie/.../gda-strategy.pdf",
+  "published_date": "2023-01-19",
+  "page_count": 412,
+  "detection_method": "outline",
+  "source_sha256": "a1d0c6e83f027327d8461063f4ac58a6",
+  "built_at": "2026-12-01T09:12:07Z",
+  "converter": "marker",
+  "converter_version": "1.10.2",
+  "converter_config_sha256": "9f2c1a7e5b0d4c36...",
+  "chapters": [
+    {
+      "slug": "10-walking-accessibility-and-public-realm",
+      "title": "10 Walking, Accessibility and Public Realm",
+      "order": 1000,
+      "source_pages": [94, 118],
+      "sections": [
+        {
+          "slug": "10-1-introduction",
+          "title": "10.1 Introduction",
+          "order": 1001,
+          "file": "sections/10-walking-accessibility-and-public-realm/10-1-introduction.html",
+          "source_pages": [94, 96],
+          "word_count": 812,
+          "assets": ["p094-f01.webp"],
+          "ocr_pages": [95]
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "page_count": 412,
+    "gaps": [],
+    "overlaps": [],
+    "furniture_pages": [],
+    "accepted_text_loss": []
+  }
+}
+```
+
+`order` is `chapter_number * 100 + section_number`, giving a stable integer sort
+across the whole document without parsing slugs. Chapters use `* 100 + 0`.
+
+**New or changed in 2.0.0**
+
+| Field | Meaning |
+|---|---|
+| `converter`, `converter_version`, `converter_config_sha256` | Document level. Which PDF-to-HTML converter produced the content (`marker`; `docling` is a per-document alternative), its version, and the sha256 of its configuration. Published as provenance; the web side shows or ignores them. |
+| section `file` | Now ends in `.html`. |
+| section `assets` | Unchanged 1.x form: asset **file names including the extension**, `<asset-id>.webp` (`p094-f01.webp`), never bare ids. Every asset a section references appears here; the `<asset-id>` is the name without `.webp`. |
+| section `ocr_pages` | Present only when any of the section's pages were machine-read (OCR). Sorted 1-based page numbers. Omitted otherwise. |
+| `coverage.furniture_pages` | Pages whose only converter blocks were running headers or footers, listed by the assembly override as furniture. |
+| `coverage.accepted_text_loss` | Pages that failed the text recall guard, were reviewed, and were accepted by a curator in the assembly override. Empty for most documents. |
+
+Unchanged from 1.x: `slug`, `title`, `order`, `source_pages`, `word_count`, the
+`chapters` tree and `coverage.page_count`/`gaps`/`overlaps`.
+
+### Section HTML
+
+A section file is an **HTML fragment** (no `<html>`, `<head>`, `<body>`, no
+frontmatter, no title element). The section's own title is *not* repeated in the
+body — a converter heading that matches the section title at its start is dropped
+and the title lives in `meta.json`. The web repo should write its renderer against
+exactly this subset; everything else has been removed by an allowlist sanitiser
+before writing.
+
+```html
+<p data-page="94">Walking is the most accessible and equitable mode of transport…</p>
+
+<figure data-page="94">
+  <img src="assets/p094-f01.webp" alt="Figure 10.1 Modal share by trip purpose">
+  <figcaption>Figure 10.1 Modal share by trip purpose</figcaption>
+</figure>
+
+<table data-page="95">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Share</th></tr></thead>
+  <tbody><tr><td>Walk</td><td>25%</td></tr></tbody>
+</table>
+```
+
+**Allowed elements:** `h2`, `h3`, `h4`, `p`, `ul`, `ol`, `li`, `table`, `thead`,
+`tbody`, `tr`, `th`, `td`, `figure`, `img`, `figcaption`, `details`, `summary`,
+`em`, `strong`, `sub`, `sup`, `br`.
+
+**Allowed attributes — and only these:**
+
+| Attribute | On | Meaning |
+|---|---|---|
+| `colspan`, `rowspan`, `scope` | `th`, `td` (`scope` on `th`) | Table structure. |
+| `src`, `alt` | `img` | `src` is always bundle-relative `assets/<asset-id>.webp`. |
+| `data-page` | top-level block elements | 1-based source page of the block. |
+| `data-ocr` | block elements | Exactly one form, `data-ocr="true"` (no bare attribute), on blocks whose text was machine-read (OCR). |
+
+Anything else — `<script>`, `style` and `class` attributes, links (`<a>`),
+inline images with `data:` URIs, event handlers — is removed before writing, and
+the text content is preserved. Consumers need not sanitise against these, but a
+defensive renderer should still treat the files as untrusted input.
+
+**Source page.** Every top-level block element carries `data-page`, so a paragraph
+that originates on page 94 is `<p data-page="94">`. This is what lets a section
+page cite and link the original PDF page (section 6).
+
+**Headings.** Converter headings inside a section are rendered as `h2`–`h4`. The
+distinct converter levels used within one section are ranked and mapped to `h2`,
+`h3`, `h4` in order (a section using only converter levels 1 and 4 renders them
+as `h2` and `h3`); anything deeper than the third level is `h4`. There is no `h1`
+in a section file.
+
+**Cutting blocks along the tree.** Each converter block is assigned by position
+to the last section whose start (page, y) is at or before the block's top edge.
+Where a section's title matches a converter heading near its start, the cut is at
+that heading and that heading block is dropped (the title lives in `meta.json`).
+A section whose title matches no converter heading within tolerance is cut by
+position alone and logs `BoundaryUnmatched` on the data side; the document is not
+published until that is reviewed.
+
+**Structure comes only from the structure tree.** Chapter and section boundaries,
+titles, slugs and order come only from the pipeline's `detect_structure` tree
+(including curator overrides). Converter headings never create, remove or reorder
+chapters or sections. Slugs of a document republished from 1.x to 2.0.0 with an
+unchanged structure tree are identical.
+
+**Tables.** Tables are real HTML tables. A table with merged cells keeps them:
+a cell spanning two columns is `<td colspan="2">`. In 1.x such tables were demoted
+to a `kind: "table"` image; in 2.0.0 they are not images. `t` assets are used only
+where a table cannot be represented as a table.
+
+**Images.** `src` is bundle-relative `assets/<asset-id>.webp`. The `assets` list
+in `meta.json` is the authoritative index of what a section references; the web
+unpack step rewrites these paths to whatever public path it chooses, and never
+has to parse HTML to find images (but may, since the subset is fixed). A figure is
+`<figure data-page="N"><img src alt><figcaption>…</figcaption></figure>`.
+
+**Rasterised graphic pages.** Pages that no converter reads correctly
+(infographics, vector maps) are listed by a curator under `graphic_pages` and
+published as **one image of the whole page** that replaces every converter block
+on that page. The nesting is fixed:
+
+```html
+<figure data-page="12">
+  <img src="assets/p012-g01.webp" alt="Graphic from page 12">
+  <figcaption>Graphic from page 12</figcaption>
+  <details>
+    <summary>Text description of the graphic</summary>
+    <p>Words from the page's text layer, in reading order…</p>
+  </details>
+</figure>
+```
+
+- Exactly one `<figure>` for the page, carrying `data-page`.
+- Its children are, in order: `img`, `figcaption`, then `details`.
+- `figcaption` is the page's own title or caption when one is identifiable,
+  otherwise `Graphic from page N`.
+- `details` holds a `summary` followed by block content (`p`, `ul`, `ol`, …) and
+  is the image's long description: the page's text-layer words in reading order,
+  so the page stays searchable and accessible. It is present only when the page
+  has a text layer. Content inside `details` does not carry `data-page`; the
+  enclosing `figure` does.
+- Label lists (e.g. map place names) appear only in the long description, never
+  as body paragraphs.
+- A rasterised graphic page counts as covered by its section.
+
+**OCR.** Pages a curator lists under `ocr_pages` are machine-read by the
+converter's OCR, and the text is published. Blocks from those pages carry
+`data-ocr`, and the section's `ocr_pages` in `meta.json` lists them. The web side
+should label such text as machine-read. A page the converter OCR'd that is not
+listed does not publish: the document is withheld until a curator lists it. OCR
+that returns no text does not count as covered. OCR therefore **is in scope** for
+2.0.0, for curator-listed pages only (see section 7).
+
+**Layout models.** Layout detection, table recognition and OCR models are part of
+the converter, pinned by `converter_version` and `converter_config_sha256`. Same
+PDF, `documents.yml` entry, overrides, converter pin and configuration produce
+the same `bundle_sha256`.
+
+### `full.html` and `full.md`
+
+- `full.html` is the document's sections concatenated: an `<h1>` for the
+  document, an `<h2>` per chapter, then each section's title as an `<h3>`, with
+  the section's own headings shifted down by two levels (`h2`→`h4`, `h3`→`h5`,
+  `h4`→`h6`) so the heading hierarchy stays valid. Its allowed subset is the
+  section subset plus `h1`, `h5` and `h6`; section files stay `h2`–`h4`.
+- `full.md` keeps its 1.x URL. It is **derived** from `full.html` by a pinned
+  HTML-to-Markdown converter, not authored separately, and `llms.txt` says so.
+  Its structure follows 1.x conventions (ATX headings, pipe tables where
+  rectangular), but the HTML is the source of truth and a table that cannot be
+  expressed in Markdown may degrade there.
+- `llms.txt` links the section `.html` files and **credits the converter by name
+  and version** (e.g. "Converted with Marker 1.10.2"), as the converter's model
+  licence requires attribution. Producers must keep this line; consumers
+  that republish the text should carry it.
+
+---
+
+## 5. Slug rules
+
+The data side guarantees, and the web side may rely on:
+
+1. Character class `^[a-z0-9]+(-[a-z0-9]+)*$`. No unicode, no underscores.
+2. **Heading numbers are retained**, with `.` → `-`: `10.1 Introduction` becomes
+   `10-1-introduction`. This keeps sort order stable and keeps URLs valid when a
+   title is reworded.
+3. Unique within their scope (chapter slugs within a document, section slugs
+   within a chapter). Collisions get a `-2`, `-3` suffix.
+4. Stable across re-runs of the same source PDF. A slug that has been published
+   is never silently repointed.
+
+## 6. URL scheme
+
+Owned by the web repo, pinned here because the data side generates slugs to fit
+it and `llms.txt` hard-codes it.
+
+```
+/documents/                                              library index
+/documents/<doc-slug>/                                   document index
+/documents/<doc-slug>/<chapter-slug>/                    chapter index
+/documents/<doc-slug>/<chapter-slug>/<section-slug>/      section page
+```
+
+Each section page is expected to render a provenance line, since the whole point
+is that the extraction is auditable against the original:
+
+> Pages 94–96 · [View in original PDF](https://…/gda-strategy.pdf#page=94)
+
+---
+
+## 7. Guarantees and non-guarantees
+
+**The data side guarantees**
+
+- `index.json` is always valid and internally consistent.
+- Every page `1..page_count` of a document is covered by exactly one section
+  (`coverage.gaps` and `coverage.overlaps` both empty). A page is covered when it
+  contributes at least one non-furniture block or is a rasterised graphic page;
+  a page with only running headers and footers is recorded in
+  `coverage.furniture_pages`, not as covered. A document that fails this check is
+  not published.
+- Every page with a text layer (other than a rasterised graphic page) has passed
+  the text recall guard: the share of its text-layer words present in the
+  published blocks met the configured threshold, or the page is listed in
+  `coverage.accepted_text_loss` after curator review. A document with unreviewed
+  text loss is not published.
+- Every path in a section's `assets` list exists in the bundle, and every image
+  `src` in a section is `assets/<asset-id>.webp` for a file in that section's
+  `assets`.
+- Every `file` in `meta.json` exists in the bundle, every `.html` section in the
+  bundle is listed in `meta.json`, and the bundle contains no `.md` section.
+- Section HTML uses only the allowed elements and attributes of section 4, and
+  every top-level block carries `data-page`.
+- Chapter and section slugs, titles and order come only from the structure tree.
+- Machine-read (OCR) text is marked: `data-ocr` on its blocks and the pages in
+  the section's `ocr_pages`. OCR happens only for pages a curator listed.
+- `meta.json` records `converter`, `converter_version` and
+  `converter_config_sha256` for every document.
+- Bundles are reproducible: same PDF, `documents.yml` entry, overrides, converter
+  pin and configuration ⇒ same `bundle_sha256`.
+
+**The data side does not guarantee**
+
+- Faithful reproduction of the PDF's page design. Fidelity target is *readable
+  text plus figures*; graphic pages are the exception and are published as an
+  image of the page.
+- Perfect reading order in complex multi-column or magazine layouts.
+- That every figure has a real caption. The fallback is `Figure from page N`
+  (`Graphic from page N` for rasterised graphic pages).
+- Perfect OCR accuracy. OCR text is machine-read and marked as such; the
+  recall guard does not apply to OCR pages beyond the empty-page check.
+- That a heading in a section is the converter's own heading level; levels are
+  re-ranked per section.
+- Table cell content fidelity. Tables keep their structure including merged
+  cells, but cell text is only as good as the converter's recognition.
+
+**Explicitly out of scope on both sides:** OCR of documents or pages a curator
+has not listed (blanket OCR of scanned documents), LLM or vision-model
+involvement in the published text, and JSON-LD structured data (cheap to add
+later if crawler behaviour disappoints). The converter's own layout, table and
+OCR models are in scope: they are pinned and recorded in `meta.json` (section 4).
+
+---
+
+## 8. Versioning
+
+`index.json`'s `version` is SemVer over *this contract*, not over the content.
+
+- **MAJOR** — a removed or retyped field, a changed slug rule, a changed bundle
+  layout or section format. Requires coordinated releases.
+- **MINOR** — a new optional field, a new `detection_method` value.
+- Content freshness is signalled by `built_at` and `bundle_sha256`, never by
+  `version`.
+
+Version history:
+
+- 2.0.0 (2026-12-01) — **breaking.** Sections are HTML, not Markdown:
+  `sections/<chapter>/<section>.html` replaces `.md`; frontmatter is removed
+  (section metadata lives only in `meta.json`); section content is a fixed,
+  sanitised subset of HTML (section 4) with `data-page` on every top-level block
+  and `data-ocr` on machine-read blocks. Asset ids gain kind `g` (rasterised
+  graphic page): `^p\d{3,4}-[ftg]\d{2}$`. Tables with merged cells are published as HTML
+  tables with `colspan`/`rowspan` instead of being demoted to images.
+  `full.html` is new; `full.md` is now derived from it. `meta.json` gains
+  `converter`, `converter_version`, `converter_config_sha256`, per-section
+  `ocr_pages`, `coverage.furniture_pages` and `coverage.accepted_text_loss`.
+  Curator-listed OCR pages are in scope (previously out of scope). `index.json`
+  `version` is `"2.0.0"`. Chapter and section slugs are unchanged for an
+  unchanged structure tree. `llms.txt` credits the converter name and version.
+- 1.2.0 — added `detection_method` value `toc`
+- 1.1.0 — added `policy_id`, `policy_role`
+- 1.0.0 — initial contract
+
+The web seed should read `version`, and hard-fail its validate stage on an
+unexpected MAJOR rather than silently rendering a mangled site — the same posture
+`scripts/seed/validate.ts` already takes on the CSV datasets.
+
+**Corpus comparison before publishing.** Before a converter, contract or assembly
+change is published, the data side runs a read-only report comparing candidate
+bundles with the published ones for every `documents.yml` entry, held and failed
+documents included: publishability, coverage gaps, recall per page, section and
+word counts, figure and graphic-page counts, slug changes and errors by type.
+Documents whose slug set changed are listed separately. The report writes no step
+output, bundle or `public/` file.
+
+**Migration notes for consumers (1.x to 2.0.0)**
+
+- Section files are `.html` fragments with no frontmatter; take title, order,
+  pages and assets from `meta.json`.
+- Links (`<a>`) and any markup outside the allowed subset are stripped.
+- Images are no longer followed by an italic caption line; captions are
+  `<figcaption>`, and graphic pages add a `<details>` long description.
+- `full.md` is derived from `full.html` and may lose table fidelity.
+- OCR'd text now appears, marked `data-ocr="true"` and listed in `ocr_pages`.
+
+**Release order for 2.0.0** (a MAJOR change, so coordinated):
+
+1. `publicinformation-web` ships a seed that accepts **both 1.x and 2.x**
+   (Markdown sections for 1.x, HTML sections for 2.x).
+2. Only after that is confirmed, the data side publishes 2.0.0 bundles to
+   `public/documents`. Until then the published library stays at 1.x.
+3. The web side drops 1.x support later, once nothing published is 1.x.
+
+Rollback while the web accepts both majors is a revert of the data side's
+publish commit.

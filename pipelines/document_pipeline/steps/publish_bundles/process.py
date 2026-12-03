@@ -1,40 +1,34 @@
 #!/usr/bin/env python3
-"""Step: publish_bundles — pack each publishable document's sections and
+"""Step: publish_bundles — pack each publishable document's HTML sections and
 assets into a reproducible `.tar.gz` bundle, plus the `index.json` library
 manifest the web repo's seed fetches first.
 
-Ninth and final data-side step. Consumes `assemble_sections/output.json` and
-two further sibling fan-ins resolved by path, the way `assemble_sections`
-itself resolves its own upstreams: `extract_figures/` for the WebP assets a
-section's frontmatter references, and `fetch_pdfs/` for `publisher`,
-`published_date` and `source_sha256` — provenance fields the contract's
-`index.json` and `meta.json` both need but that exist nowhere downstream of
-the fetch (`assemble_sections` only carries `doc_title`, `source_url` and
-`public_body_id` forward, the frontmatter keys it needs for itself).
+Final data-side step. Consumes `assemble_html/output.json` and resolves two
+further fan-ins by path: `detect_structure/` (`detection_method`, and each
+chapter's `order`) and `fetch_pdfs/` (`title`, `url`, `public_body_id`,
+`publisher`, `published_date`, `source_sha256`, `fetched_at`, `hold`
+provenance that exists nowhere downstream of the fetch). The section HTML
+and the WebP assets are read from `assemble_html/<record.bundle_dir>/`.
 
-Output shape is fixed by `docs/superpowers/specs/2026-08-10-document-bundle-contract.md`
-§3 (`index.json`) and §4 (bundle interior: `meta.json`, `llms.txt`, `full.md`,
-`sections/`, `assets/`).
+Output shape is fixed by `pipelines/document_pipeline/document-bundle-contract.md`
+2.0.0 §3 (`index.json`) and §4 (bundle interior: `meta.json`, `llms.txt`,
+`full.html`, `full.md`, `sections/**/*.html`, `assets/*.webp`).
+
+`full.html` is built from the sections (h1 document, h2 chapter, h3 section
+title, section headings shifted down two levels). `full.md` is *derived* from
+`full.html` by the pinned `markdownify` converter, never authored separately.
 
 **Reproducibility (contract §7).** The web repo's skip-if-unchanged cache
-keys on `bundle_sha256`, so the same PDF plus the same overrides must produce
-byte-identical archives across runs. Two things would silently defeat that:
-a naive `tarfile.open(mode="w:gz")`, which embeds the current time in the
-gzip header, and any wall-clock timestamp inside the archive's own content.
-The first is avoided by building the tar in memory and gzip-compressing it
-explicitly with `mtime=0`; the second by deriving each document's `built_at`
-from `fetch_pdfs`'s `fetched_at` rather than `datetime.now()` — `fetched_at`
-only changes when the PDF is actually re-fetched, so an unrelated rerun
-reproduces the same bundle exactly.
+keys on `bundle_sha256`, so the same inputs must produce byte-identical
+archives: the gzip wrapper is written with `mtime=0`, every tar field is
+pinned, `meta.json` is written with sorted keys, and `built_at` is the PDF's
+`fetched_at`, never the wall clock.
 
-A document `assemble_sections` marked `publishable: false` is skipped here —
-that is the point at which a coverage gap or overlap actually withholds a
-document, per the contract's "never half-published" guarantee — and listed
-under `index.json`'s `failed` with a reason and message instead.
-
-A document whose `documents.yml` entry sets `hold` is listed under `failed`
-with `reason: "held"` and the hold string as `message`, no bundle written —
-regardless of `publishable`. Hold takes precedence over `not_publishable`.
+A document `assemble_html` marked `publishable: false` is skipped and listed
+under `index.json`'s `failed` (`reason: "not_publishable"`, the blocking error
+types in `message`). A document whose `documents.yml` entry sets `hold` is
+listed under `failed` with `reason: "held"` and the hold string as `message`,
+no bundle written — regardless of `publishable`. Hold takes precedence.
 """
 from __future__ import annotations
 
@@ -50,86 +44,110 @@ import tarfile
 from datetime import datetime, timezone
 from pathlib import Path
 
+from markdownify import MarkdownConverter
+
 from lib.cli_utils import add_doc_arg
 from lib.file_utils import IncrementalWriter, append_error, read_json, write_json, write_status
 
 STEP_NAME = "publish_bundles"
 
-# SemVer over the bundle contract (docs/superpowers/specs/2026-08-10-document-bundle-contract.md
+# SemVer over the bundle contract (pipelines/document_pipeline/document-bundle-contract.md
 # §8), not over content. Bump MAJOR on a removed/retyped field, a changed slug
 # rule or a changed bundle layout; MINOR on a new optional field or
 # `detection_method` value. Coordinate with the web repo on any bump.
-CONTRACT_VERSION = "1.2.0"
+CONTRACT_VERSION = "2.0.0"
 
 _UNSAFE_ARCNAME = re.compile(r"(^/|(^|/)\.\.(/|$))")
-_FRONTMATTER_RE = re.compile(r"\A---\n.*?\n---\n", re.DOTALL)
+_FIGURE_ASSET_RE = re.compile(r"^p\d{3,4}-f\d{2}\.webp$")
+_HEADING_RE = re.compile(r"<(/?)h([1-6])(?=[\s>])")
+_CONVERTER_NAMES = {"marker": "Marker", "docling": "Docling"}
 
 
 # --------------------------------------------------------------------------
 # Pure builders: no disk I/O, so they're testable against hand-written
-# fixtures the same way assemble_sections' build() is.
+# fixtures the same way assemble_html's build is.
 # --------------------------------------------------------------------------
 
-def _bundle_relative_file(file_path: str, doc_slug: str) -> str:
-    """`sections/<doc_slug>/<chapter>/<section>.md` (assemble_sections, a
-    multi-document step directory) -> `sections/<chapter>/<section>.md`
-    (a single-document bundle interior, contract §4)."""
-    prefix = f"sections/{doc_slug}/"
-    if not file_path.startswith(prefix):
-        raise ValueError(f"unexpected section file path {file_path!r} for doc {doc_slug!r}")
-    return "sections/" + file_path[len(prefix):]
+def _page_span(pages) -> list:
+    """Contract `source_pages` is `[first, last]`; assemble_html records the
+    sorted list of every page a section draws on (one page, or gaps, possible)."""
+    pages = [int(p) for p in pages]
+    return [min(pages), max(pages)] if pages else [0, 0]
 
 
-def contract_meta(record: dict, fetch_record: dict) -> dict:
-    """The bundle's `meta.json` (contract §4): the per-document record plus
-    the navigation tree, with section `file` paths rewritten bundle-relative."""
-    doc_slug = record["doc_slug"]
+def _chapters(record: dict, nodes_by_slug: dict) -> list:
+    """Group assemble_html's flat, ordered section list into the chapter
+    tree. A chapter's `order` is its detect_structure node's (as in 1.x),
+    falling back to its first section's; `source_pages` spans its sections."""
+    order: list = []
+    members: dict = {}
+    for section in record["sections"]:
+        if section["chapter"] not in members:
+            order.append(section["chapter"])
+            members[section["chapter"]] = []
+        members[section["chapter"]].append(section)
     chapters = []
-    for chapter in record["chapters"]:
-        sections = []
-        for section in chapter["sections"]:
-            sections.append({
-                "slug": section["slug"],
-                "title": section["title"],
-                "order": section["order"],
-                "file": _bundle_relative_file(section["file"], doc_slug),
-                "source_pages": section["source_pages"],
-                "word_count": section["word_count"],
-                "assets": list(section["assets"]),
-                # Only sections with machine-read (OCR) text carry the key, so
-                # every other document's meta.json stays byte-identical.
-                **({"ocr_pages": list(section["ocr_pages"])}
-                   if section.get("ocr_pages") else {}),
-            })
+    for slug in order:
+        secs = members[slug]
+        node = nodes_by_slug.get(slug)
+        pages = [p for s in secs for p in s["source_pages"]]
         chapters.append({
-            "slug": chapter["slug"],
-            "title": chapter["title"],
-            "order": chapter["order"],
-            "source_pages": chapter["source_pages"],
-            "sections": sections,
+            "slug": slug,
+            "title": secs[0]["chapter_title"],
+            "order": int(node["order"]) if node and "order" in node else secs[0]["order"],
+            "source_pages": [min(pages), max(pages)] if pages else [0, 0],
+            "sections": [{
+                "slug": s["slug"], "title": s["title"], "order": s["order"],
+                "file": s["file"], "source_pages": _page_span(s["source_pages"]),
+                "word_count": s["word_count"], "assets": list(s["assets"]),
+                # Only sections with machine-read (OCR) text carry the key.
+                **({"ocr_pages": list(s["ocr_pages"])} if s.get("ocr_pages") else {}),
+            } for s in secs],
         })
+    chapters.sort(key=lambda c: c["order"])
+    return chapters
+
+
+def contract_meta(record: dict, fetch_record: dict, structure_record: dict | None = None) -> dict:
+    """The bundle's `meta.json` (contract §4): the per-document record plus
+    the navigation tree. Section `file` paths are already bundle-relative."""
+    structure_record = structure_record or {}
+    nodes = {n["slug"]: n for n in structure_record.get("nodes") or []}
     coverage = record["coverage"]
     return {
-        "doc_slug": doc_slug,
-        "title": record["doc_title"],
+        "doc_slug": record["doc_slug"],
+        "title": fetch_record.get("title") or record["doc_slug"],
         "publisher": fetch_record.get("publisher"),
-        "public_body_id": record["public_body_id"],
-        "source_url": record["source_url"],
+        "public_body_id": fetch_record.get("public_body_id"),
+        "source_url": fetch_record.get("url") or "",
         "published_date": fetch_record.get("published_date"),
         "page_count": record["page_count"],
-        "detection_method": record["detection_method"],
+        "detection_method": structure_record.get("detection_method"),
         "source_sha256": fetch_record.get("source_sha256"),
-        # Pinned to the PDF fetch, not to this run — see the module docstring
-        # on reproducibility.
+        # Pinned to the PDF fetch, not to this run — see the module docstring.
         "built_at": fetch_record.get("fetched_at"),
-        "chapters": chapters,
-        "coverage": {"page_count": coverage["page_count"], "gaps": coverage["gaps"],
-                     "overlaps": coverage["overlaps"]},
+        "converter": record.get("converter"),
+        "converter_version": record.get("converter_version"),
+        "converter_config_sha256": record.get("converter_config_sha256"),
+        "chapters": _chapters(record, nodes),
+        "coverage": {
+            "page_count": record["page_count"],
+            "gaps": list(coverage["gaps"]),
+            "overlaps": list(coverage["overlaps"]),
+            "furniture_pages": list(record.get("furniture_pages") or []),
+            "accepted_text_loss": list(coverage.get("accepted_text_loss") or []),
+        },
     }
 
 
-def index_entry(record: dict, fetch_record: dict, meta: dict, figures_record: dict,
-                bundle_rel_path: str, bundle_sha256: str, bundle_bytes: int) -> dict:
+def figure_count(meta: dict) -> int:
+    """Distinct `f` assets (figures) only; `t` and `g` assets are not figures."""
+    return len({a for c in meta["chapters"] for s in c["sections"]
+                for a in s["assets"] if _FIGURE_ASSET_RE.match(a)})
+
+
+def index_entry(fetch_record: dict, meta: dict, bundle_rel_path: str,
+                bundle_sha256: str, bundle_bytes: int) -> dict:
     """One `index.json` `documents[]` entry (contract §3)."""
     section_count = sum(len(c["sections"]) for c in meta["chapters"])
     return {
@@ -142,40 +160,78 @@ def index_entry(record: dict, fetch_record: dict, meta: dict, figures_record: di
         "page_count": meta["page_count"],
         "chapter_count": len(meta["chapters"]),
         "section_count": section_count,
-        "figure_count": len((figures_record or {}).get("figures", [])),
+        "figure_count": figure_count(meta),
         "detection_method": meta["detection_method"],
         "bundle": bundle_rel_path,
         "bundle_sha256": bundle_sha256,
         "bundle_bytes": bundle_bytes,
         "source_sha256": meta["source_sha256"],
         "built_at": meta["built_at"],
-        # Which transport policy this document belongs to, and in what capacity;
-        # sourced from the fetch record because nothing between fetch_pdfs and
-        # here carries it. .get(): a record fetched before these fields existed
+        # Which transport policy this document belongs to, and in what
+        # capacity; .get(): a record fetched before these fields existed
         # publishes null rather than failing the whole index.
         "policy_id": fetch_record.get("policy_id"),
         "policy_role": fetch_record.get("policy_role"),
     }
 
 
-def build_full_md(meta: dict, section_bodies: dict[str, str]) -> str:
-    """The whole document as one Markdown file, so a model can ingest it in
-    one fetch instead of walking every section URL. Each section's YAML
-    frontmatter is stripped — headings carry that information here instead."""
-    parts = [f"# {meta['title']}\n", f"Source: {meta['source_url']}\n"]
+def _shift_headings(html: str, by: int = 2) -> str:
+    """h2->h4, h3->h5, h4->h6 (section files only use h2-h4)."""
+    return _HEADING_RE.sub(lambda m: f"<{m.group(1)}h{min(int(m.group(2)) + by, 6)}", html)
+
+
+def build_full_html(meta: dict, section_bodies: dict[str, str]) -> str:
+    """The whole document as one HTML fragment: h1 document title, h2 per
+    chapter, h3 per section title, section-internal headings shifted down
+    two levels so the hierarchy stays valid (contract §4)."""
+    parts = [f"<h1>{escape(meta['title'])}</h1>\n",
+             f"<p>Source: {escape(meta['source_url'])}</p>\n"]
     for chapter in meta["chapters"]:
-        parts.append(f"## {chapter['title']}\n")
+        parts.append(f"<h2>{escape(chapter['title'])}</h2>\n")
         for section in chapter["sections"]:
             pages = section["source_pages"]
-            body = _FRONTMATTER_RE.sub("", section_bodies[section["file"]]).strip()
-            parts.append(f"### {section['title']}\n\n*Pages {pages[0]}–{pages[1]}*\n\n{body}\n")
+            body = _shift_headings(section_bodies[section["file"]]).strip()
+            parts.append(f"<h3>{escape(section['title'])}</h3>\n"
+                         f"<p><em>Pages {pages[0]}–{pages[1]}</em></p>\n{body}\n")
     return "\n".join(parts)
 
 
+class _DocMarkdown(MarkdownConverter):
+    """Pipe-table cells must not contain a raw `|`."""
+
+    def convert_td(self, el, text, parent_tags=None):
+        return super().convert_td(el, text.replace("|", "\\|"), parent_tags)  # pyright: ignore[reportAttributeAccessIssue]
+
+    def convert_th(self, el, text, parent_tags=None):
+        return super().convert_th(el, text.replace("|", "\\|"), parent_tags)  # pyright: ignore[reportAttributeAccessIssue]
+
+
+def html_to_markdown(html: str) -> str:
+    """Pinned HTML-to-Markdown conversion (markdownify): ATX headings, `-`
+    bullets, pipe tables. A cell with `colspan=N` keeps its text in the first
+    column and is padded with N-1 empty cells; `rowspan` is not expressed.
+    `data-*` attributes and `<details>` structure are dropped (text kept)."""
+    out = _DocMarkdown(heading_style="ATX", bullets="-").convert(html)
+    return re.sub(r"\n{3,}", "\n\n", out).strip() + "\n"
+
+
+def build_full_md(full_html: str) -> str:
+    return html_to_markdown(full_html)
+
+
+def converter_credit(meta: dict) -> str | None:
+    name = meta.get("converter")
+    if not name:
+        return None
+    label = _CONVERTER_NAMES.get(name, name)
+    version = meta.get("converter_version")
+    return f"Converted with {label} {version}" if version else f"Converted with {label}"
+
+
 def build_llms_txt(meta: dict) -> str:
-    """A per-document `llms.txt` (contract §4 lists it inside every bundle,
-    unlike the source design's single library-wide file — each bundle now
-    ships standalone, so its own index travels with it)."""
+    """A per-document `llms.txt` (contract §4). Links the section `.html`
+    files and credits the converter by name and version (the converter's
+    model licence requires attribution)."""
     section_count = sum(len(c["sections"]) for c in meta["chapters"])
     lines = [
         f"# {meta['title']}",
@@ -184,11 +240,12 @@ def build_llms_txt(meta: dict) -> str:
         f"{len(meta['chapters'])} chapters, {section_count} sections, "
         f"{meta['page_count']} source pages.",
         f"> Source: {meta['source_url']}",
-        "> Full text: full.md",
-        "",
-        "## Chapters",
-        "",
+        "> Full text: full.md (derived from full.html)",
     ]
+    credit = converter_credit(meta)
+    if credit:
+        lines.append(f"> {credit}. Keep this credit if you republish the text.")
+    lines += ["", "## Chapters", ""]
     for chapter in meta["chapters"]:
         pages = chapter["source_pages"]
         lines.append(f"- [{chapter['title']}](sections/{chapter['slug']}/) "
@@ -198,7 +255,6 @@ def build_llms_txt(meta: dict) -> str:
             lines.append(f"  - [{section['title']}]({section['file']}) "
                          f"— pages {spages[0]}–{spages[1]}")
     return "\n".join(lines) + "\n"
-
 
 def build_index_html(documents: list[dict]) -> str:
     """The `public/documents/index.html` page: one row per published document
@@ -245,7 +301,7 @@ def build_index_html(documents: list[dict]) -> str:
         "<body>\n"
         "<h1>Strategies and Plans</h1>\n"
         '<p class="lead">Large public-interest strategy and plan documents from Irish public '
-        "bodies, split into per-section Markdown with extracted figures. Download a document as a "
+        "bodies, split into per-section HTML (plus a Markdown rendering of the whole text) with extracted figures. Download a document as a "
         "reproducible bundle, or read its machine-readable LLMS.txt index.</p>\n"
         "<table>\n"
         "  <tr><th>Public Body Name</th><th>Document Title</th><th>Resources</th><th>Source PDF</th></tr>\n"
@@ -256,12 +312,18 @@ def build_index_html(documents: list[dict]) -> str:
     )
 
 
+def meta_json_text(meta: dict) -> str:
+    """Deterministic `meta.json`: sorted keys, fixed indent, trailing newline."""
+    return json.dumps(meta, indent=2, ensure_ascii=False, sort_keys=True) + "\n"
+
+
 def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict[str, bytes],
-                   llms_txt: str, full_md: str) -> list[tuple[str, bytes]]:
+                   llms_txt: str, full_html: str, full_md: str) -> list[tuple[str, bytes]]:
     """The bundle's file list, sorted by path (contract §7: reproducibility)."""
     entries = {
-        "meta.json": json.dumps(meta, indent=2, ensure_ascii=False).encode("utf-8"),
+        "meta.json": meta_json_text(meta).encode("utf-8"),
         "llms.txt": llms_txt.encode("utf-8"),
+        "full.html": full_html.encode("utf-8"),
         "full.md": full_md.encode("utf-8"),
     }
     for path, body in section_bodies.items():
@@ -317,35 +379,36 @@ def _error_dict(error_type: str, message: str, context: dict) -> dict:
     return {"error_type": error_type, "message": message, "context": context}
 
 
-def _write_document(record: dict, fetch_record: dict, figures_record: dict,
-                    assemble_dir: Path, figures_dir: Path, public_root: Path) -> dict:
+def _write_document(record: dict, fetch_record: dict, structure_record: dict | None,
+                    assemble_dir: Path, public_root: Path) -> dict:
     """Build and write one document's bundle + loose files. Returns the
     index.json entry. Raises on any problem — the caller isolates failures
     per document."""
     doc_slug = record["doc_slug"]
     if re.search(r"(^\.\.$|/|\\)", doc_slug) or doc_slug in (".", ".."):
         raise ValueError(f"unsafe doc_slug: {doc_slug!r}")
+    bundle_root = (assemble_dir / record["bundle_dir"]).resolve()
+    if not bundle_root.is_relative_to(assemble_dir.resolve()):
+        raise ValueError(f"bundle_dir escapes the assemble_html step: {record['bundle_dir']!r}")
 
-    meta = contract_meta(record, fetch_record)
+    meta = contract_meta(record, fetch_record, structure_record)
 
     section_bodies = {}
     for chapter in meta["chapters"]:
         for section in chapter["sections"]:
-            # assemble_dir stores files under sections/<doc_slug>/..., meta's
-            # path has already dropped the doc_slug segment (contract §4).
-            source = assemble_dir / "sections" / doc_slug / section["file"][len("sections/"):]
-            section_bodies[section["file"]] = source.read_text(encoding="utf-8")
+            if not section["file"].endswith(".html"):
+                raise ValueError(f"section file is not .html: {section['file']!r}")
+            section_bodies[section["file"]] = (
+                bundle_root / section["file"]).read_text(encoding="utf-8")
 
     wanted_assets = sorted({asset for chapter in meta["chapters"]
                             for section in chapter["sections"] for asset in section["assets"]})
-    asset_bytes = {}
-    for name in wanted_assets:
-        source = figures_dir / "assets" / doc_slug / name
-        asset_bytes[name] = source.read_bytes()
+    asset_bytes = {name: (bundle_root / "assets" / name).read_bytes() for name in wanted_assets}
 
     llms_txt = build_llms_txt(meta)
-    full_md = build_full_md(meta, section_bodies)
-    entries = bundle_entries(meta, section_bodies, asset_bytes, llms_txt, full_md)
+    full_html = build_full_html(meta, section_bodies)
+    full_md = build_full_md(full_html)
+    entries = bundle_entries(meta, section_bodies, asset_bytes, llms_txt, full_html, full_md)
     bundle = build_bundle_bytes(entries)
     bundle_sha256 = hashlib.sha256(bundle).hexdigest()
 
@@ -354,12 +417,12 @@ def _write_document(record: dict, fetch_record: dict, figures_record: dict,
         raise ValueError(f"computed document path escapes public_root: {doc_root}")
     doc_root.mkdir(parents=True, exist_ok=True)
     (doc_root / "bundle.tar.gz").write_bytes(bundle)
-    (doc_root / "meta.json").write_text(
-        json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (doc_root / "meta.json").write_text(meta_json_text(meta), encoding="utf-8")
     (doc_root / "llms.txt").write_text(llms_txt, encoding="utf-8")
+    (doc_root / "full.html").write_text(full_html, encoding="utf-8")
     (doc_root / "full.md").write_text(full_md, encoding="utf-8")
 
-    return index_entry(record, fetch_record, meta, figures_record,
+    return index_entry(fetch_record, meta,
                        bundle_rel_path=f"{doc_slug}/bundle.tar.gz",
                        bundle_sha256=bundle_sha256, bundle_bytes=len(bundle))
 
@@ -408,13 +471,23 @@ def _prune_orphaned_doc_dirs(public_root: Path, valid_slugs: set, step_dir: Path
                 "PublishBundlesStaleDirRemovalFailed", str(e), {"doc_slug": child.name}))
 
 
-def process(records, figures_by_doc, fetched_by_doc, assemble_dir, figures_dir,
+def _blocking_message(record: dict) -> str:
+    blocking = record.get("blocking_errors") or []
+    kinds = sorted({e.get("error_type", "?") for e in blocking})
+    detail = ", ".join(
+        f"{e['error_type']}" + (f" p{e['page']}" if "page" in e else "")
+        for e in blocking[:20])
+    more = f" (+{len(blocking) - 20} more)" if len(blocking) > 20 else ""
+    return (f"assemble_html marked this document not publishable "
+            f"({', '.join(kinds) or 'no blocking errors recorded'}): {detail}{more}")
+
+
+def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
            step_dir, public_root, writer, doc_slug=None, verbose=False):
     """Pack every publishable document into a bundle and (re)write
     `public/documents/index.json` from the full accumulated result set."""
     step_dir = Path(step_dir)
     assemble_dir = Path(assemble_dir)
-    figures_dir = Path(figures_dir)
     public_root = Path(public_root)
     write_json(step_dir / "errors.json", [])
 
@@ -447,15 +520,13 @@ def process(records, figures_by_doc, fetched_by_doc, assemble_dir, figures_dir,
             continue
 
         if not record.get("publishable"):
-            coverage = record["coverage"]
             writer.append([{
                 "doc_slug": slug, "status": "failed", "reason": "not_publishable",
-                "message": f"assemble_sections marked this document not publishable "
-                          f"(gaps={coverage['gaps']}, overlaps={coverage['overlaps']})",
+                "message": _blocking_message(record),
             }])
             # A document that published successfully on a prior run and now
             # regresses to not-publishable must not leave its old bundle
-            # live at its old URL — see module docstring / contract §3.
+            # live at its old URL — see contract §3.
             try:
                 _remove_stale_doc_dir(public_root, slug)
             except Exception as e:
@@ -466,7 +537,6 @@ def process(records, figures_by_doc, fetched_by_doc, assemble_dir, figures_dir,
             continue
 
         fetch_record = fetched_by_doc.get(slug)
-        figures_record = figures_by_doc.get(slug) or {"figures": []}
         if fetch_record is None:
             append_error(step_dir, _error_dict(
                 "PublishBundlesFailed", "no fetch_pdfs record for this document",
@@ -477,13 +547,12 @@ def process(records, figures_by_doc, fetched_by_doc, assemble_dir, figures_dir,
             continue
 
         try:
-            entry = _write_document(record, fetch_record, figures_record,
-                                    assemble_dir, figures_dir, public_root)
+            entry = _write_document(record, fetch_record, structures_by_doc.get(slug),
+                                    assemble_dir, public_root)
         except Exception as e:
             # One document's bundle failing to build (a missing asset file, a
-            # stale sibling record) must not abort the batch — same isolation
-            # assemble_sections applies. Not marked processed, so a later run
-            # retries it.
+            # stale sibling record) must not abort the batch. Not marked
+            # processed, so a later run retries it.
             append_error(step_dir, _error_dict(
                 "PublishBundlesFailed", str(e), {"doc_slug": slug}))
             writer.append([])
@@ -498,9 +567,7 @@ def process(records, figures_by_doc, fetched_by_doc, assemble_dir, figures_dir,
     _write_index_json(writer.results, public_root)
 
     # General orphan-prune (contract §3, "never half-published"): remove any
-    # public_root subdirectory that isn't a slug in the index we just wrote —
-    # catches a doc_slug dropped from documents.yml entirely or renamed, on
-    # top of the not-publishable regression handled above.
+    # public_root subdirectory that isn't a slug in the index we just wrote.
     valid_slugs = {r["doc_slug"] for r in writer.results
                   if r.get("status") in ("published", "failed")}
     _prune_orphaned_doc_dirs(public_root, valid_slugs, step_dir)
@@ -527,7 +594,7 @@ def main():
     parser = argparse.ArgumentParser(
         description="Pack each publishable document into a reproducible bundle "
                     "and write public/documents/index.json")
-    parser.add_argument("--input", required=True, help="Path to assemble_sections/output.json")
+    parser.add_argument("--input", required=True, help="Path to assemble_html/output.json")
     parser.add_argument("--output", default=None, help="Path to write output.json")
     parser.add_argument("--force", action="store_true", help="Re-publish every document")
     parser.add_argument("--verbose", action="store_true", help="Print progress")
@@ -542,10 +609,10 @@ def main():
     input_path = Path(args.input)
     records = read_json(input_path).get("results", [])
 
-    # Fan-in, resolved the way assemble_sections resolves its own siblings.
+    # Fan-in, resolved by path: the shared runner passes exactly one --input.
     assemble_dir = input_path.resolve().parent
     steps_dir = assemble_dir.parent
-    figures_by_doc = _index_by_doc(steps_dir / "extract_figures" / "output.json")
+    structures_by_doc = _index_by_doc(steps_dir / "detect_structure" / "output.json")
     fetched_by_doc = _index_by_doc(steps_dir / "fetch_pdfs" / "output.json")
 
     public_root = args.public_root or (step_dir.parents[3] / "public" / "documents")
@@ -555,9 +622,8 @@ def main():
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 
-    process(records, figures_by_doc, fetched_by_doc, assemble_dir,
-           steps_dir / "extract_figures", step_dir, public_root, writer,
-           doc_slug=args.doc, verbose=args.verbose)
+    process(records, fetched_by_doc, structures_by_doc, assemble_dir,
+            step_dir, public_root, writer, doc_slug=args.doc, verbose=args.verbose)
 
     count = writer.finalize()
     write_status(step_dir, count)
