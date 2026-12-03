@@ -1,0 +1,10 @@
+{
+  "tolerance_pt": 8.0,
+  "window_pt": 40.0,
+  "window_blocks": 3,
+  "recall_threshold": 0.95,
+  "recall_min_words": 5,
+  "recall_missing_words": 30,
+  "ocr_declaration_min_words": 50,
+  "furniture_margin_pt": 3.0
+}
