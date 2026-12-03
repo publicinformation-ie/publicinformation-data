@@ -571,3 +571,42 @@ The two absent gold chapters, both left as recorded residuals rather than fixed 
 **Documents without gold:** production `InvalidStructure` 11 → 10 (this document). `compare.py` (expected.json regenerated): the annex goes `numbering 4 nodes, 1 issue` → `toc 19 nodes, 0 issues, match rate 95%`. No other document changes method, node count or slugs; no override orphaned.
 
 **Notes:** FOLLOWUPS §2 said "its contents page uses spaced dot leaders that `DOT_LEADER_RE` does not see … start there" — that was a misdiagnosis: the spaced leaders are readable once the page's coordinates are in the displayed space (`_split_toc_suffix` splits on spaces and dots alike; the rotation, not the leaders, was the blocker). The bundle rebuilds `publishable: true`: 20 chapters in reading order (front matter, Annex of Actions Guide, Glossary, then the sectors), coverage gaps none with p. 102 declared furniture (zero raw blocks, zero figures). The two missing chapters' content sits inside their neighbours (EL's pp. 40–44 inside Carbon Pricing, RE's pp. 12–19 inside Policy to Date) — the same artwork/divider family as CAP 2023's `Ensuring a Just Transition` and the 2025 annex's Marine divider, all recorded in FOLLOWUPS §3. The document stays held pending the human hold-lift review.
+
+### fix-detect-structure-document-quirks — before (2026-12-03)
+
+Gold was extended from 14 to 17 documents before this change started. The new
+gold files (`ev-infrastructure-strategy` 8 chapters, `moving-together-strategy`
+18, `climate-action-plan-2024` 27) were drafted from the printed contents and
+body pages with no reference to detector output, and approved by the
+maintainer on the page review server. `ev-infrastructure-strategy` was removed
+from `no_toc.json` at the same time: the earlier ruling (2026-11-22) said its
+contents could not be transcribed, but every top-level entry could be tied to a
+start page.
+
+Scores against the committed detection snapshot (this is the "before" row for
+the change; source: `score.py` without `--live`, which reads the same trees as
+`eval/input.json`):
+
+| Summary (raw tree) | Documents | Fully correct | Exact F1 (macro) | Page attribution (macro) | Title accuracy (macro) |
+|---|---:|---:|---:|---:|---:|
+| all | 17 | 6 | 0.83 | 0.75 | 0.97 |
+| tuning | 13 | 5 | 0.83 | 0.72 | 0.96 |
+| held out | 4 | 1 | — | — | — |
+
+Documents this change targets:
+
+| Document | Gold | Pred | Exact F1 | Method | Note |
+|---|---:|---:|---:|---|---|
+| `ev-infrastructure-strategy` | 8 | 10 | 0.56 (P 0.50, R 0.62) | toc | the bogus `Infrastructure` chapter plus two other wrong boundaries |
+
+The three other documents the continuation-page probe flagged are already fully
+correct and do **not** use the TOC strategy, so this change cannot reach them:
+`moving-together-strategy` (outline, exact F1 1.00),
+`national-roads-2040-final-report` (outline, 1.00) and
+`climate-action-plan-2024` (outline, 0.94; its 3 missing chapters are an
+outline/artwork question, not a TOC one). They stay in scope as evidence for
+the rule, not as targets. A change in `detection_method` for any document is
+therefore a regression signal to investigate.
+
+`code-of-practice-recreational-craft` has no gold; its one candidate join
+(2.1.9 `… personal / watercraft`) is measured by the fixture test only.
