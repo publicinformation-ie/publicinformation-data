@@ -610,3 +610,46 @@ therefore a regression signal to investigate.
 
 `code-of-practice-recreational-craft` has no gold; its one candidate join
 (2.1.9 `… personal / watercraft`) is measured by the fixture test only.
+
+### fix-detect-structure-document-quirks — after (2026-12-03)
+
+Both fixes landed: the continuation page is accepted when its numbers carry on
+from the TOC page, and a wrapped title whose page number sits on its first line
+joins the hanging-indented second line. Corpus effect: **one document changed**
+(`ev-infrastructure-strategy`, 35 → 62 nodes); no other document changed tree,
+method or slug, and no override is orphaned. `expected.json` was refreshed for
+the three documents whose fuller TOC lifts their diagnostic counts:
+`ev-infrastructure-strategy` 35 → 62 TOC nodes, `moving-together-strategy`
+33 → 98 (match rate 0.971 → 0.980), `climate-action-plan-2024` 31 → 49
+(0.966 → 0.978). Only ev-infra's published tree changes; the other two keep
+their outline tree.
+
+| Document | Gold | Pred | Exact F1 | P | R | Pages | Titles | Note |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| ev-infrastructure-strategy | 8 | 11 | 0.63 | 0.55 | 0.75 | 63% | 100% | before: 0.56 / 0.50 / 0.62, 51% |
+
+Corpus summary unchanged outside ev-infra: raw tree 6/17 fully correct, exact F1
+macro 0.83; published tree 8/17, 0.85.
+
+**What changed in the ev-infra tree.** The bogus `Infrastructure` chapter that
+swallowed pp. 45–92 is gone. Six chapters are placed on their gold pages:
+Policy and Context (16), Fundamental Principles (21), Electricity Network Demand
+(27), Existing & Future Technologies (34), Delivering Infrastructure (45) and
+Implementation (58). Recall 0.62 → 0.75, page attribution 51% → 63%, and the
+`TocEntryUnmatched` count fell from 12 phantoms to 3 real residuals.
+
+**Residuals (not caused by these fixes, recorded, not fixed):**
+
+- The two appendices are not placed: the divider prints `APPENDIX` (32pt), the
+  letter (`A`, 119pt) and the title (`Personas & Journeys`, 37pt) as separate
+  lines, so the TOC entry `Appendix A Personas & Journeys` has no single body
+  line to match (`TocEntryUnmatched`). Same divider family as CAP 2023's
+  `RE`/`EL` and the 2025 annex's Marine divider (FOLLOWUPS §3).
+- The five front-matter rows the contents prints at chapter indent (Acronyms,
+  Foreword, Introduction, User Needs, Strategy Structure) are detected as
+  chapters, as the detector has no shading information (the page's one fill
+  rectangle covers the shaded rows, but spans carry no fill). Gold follows
+  R2.4 and excludes them, so they are precision errors until an override groups
+  them. Grouping front matter is a curation decision, not a parser rule.
+- Three unmatched entries remain (`Climate Action Plan` below the score floor;
+  `Principle 2` and `Principle 5` title text not printed on their pages).

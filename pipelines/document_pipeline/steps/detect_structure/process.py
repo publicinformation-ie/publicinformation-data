@@ -748,6 +748,11 @@ _BARE_ROMAN_RE = re.compile(r"[ivxlc]{1,6}")
 # A wrapped TOC title line sits right under its first line: the gap between the
 # first line's bottom and the next line's top is well under one line height.
 TOC_WRAP_MAX_GAP = 0.6
+# A wrapped title's second line can sit so tight under the first that the line
+# boxes overlap by a fraction of the type size (ev-infrastructure-strategy: 0.5
+# points on 10-point type).
+TOC_WRAP_OVERLAP = 0.2
+TOC_HANGING_INDENT = 2.0
 # ...and in the type size of its first line (a heading line above a body-size
 # entry is two entries, not one wrapped title).
 TOC_WRAP_SIZE_TOLERANCE = 0.5
@@ -805,6 +810,24 @@ def _join_wrapped_rows(rows: list) -> list:
     pageless contents list, or in a side panel of prose, every line is an entry.
     """
     paged_columns = _paged_columns(rows)
+
+    def _wraps(previous, row) -> bool:
+        """The row is the hanging-indented second line of a paged, numbered
+        entry above it: the page number was printed level with the first line,
+        so the predecessor already has one."""
+        # Only the entry's column has to print page numbers: the hanging indent
+        # puts the continuation in a column of continuation lines, which prints
+        # none of its own (ev-infrastructure-strategy p5, Case Study 4).
+        if (previous is None or previous["printed_page"] is None or row["printed_page"] is not None
+                or previous["number"] is None or row["number"] is not None
+                or row.get("label") or _ENTRY_LABEL_RE.match(row["title"])
+                or _column(previous) not in paged_columns
+                or abs(row["size"] - previous["size"]) > TOC_WRAP_SIZE_TOLERANCE
+                or row["x0"] <= previous["x0"] + TOC_HANGING_INDENT):
+            return False
+        gap = row["top"] - previous["bottom"]
+        return -TOC_WRAP_OVERLAP * row["size"] <= gap <= TOC_WRAP_MAX_GAP * row["size"]
+
     joined = []
     for row in rows:
         previous = joined[-1] if joined else None
@@ -819,6 +842,10 @@ def _join_wrapped_rows(rows: list) -> list:
             joined[-1] = {**previous, "title": f"{previous['title']} {row['title']}",
                           "printed_page": row["printed_page"], "bottom": row["bottom"],
                           "top": previous["top"]}
+            continue
+        if _wraps(previous, row):
+            joined[-1] = {**previous, "title": f"{previous['title']} {row['title']}",
+                          "bottom": row["bottom"], "top": previous["top"]}
             continue
         joined.append(row)
     return joined
@@ -1074,14 +1101,43 @@ def _shares_contents_header(toc_page: dict, candidate: dict, running: set, runni
     return not shared or any(_names_contents(l) for l in shared)
 
 
+TOC_FOOTER_BAND = 0.9   # below this fraction of the height, a number is the page's own footer
+
+
+def _right_column_numbers(page: dict) -> list:
+    """The bare arabic page numbers printed in a page's right column, in page
+    order, excluding the page's own footer number (it says nothing about the
+    contents' numbering)."""
+    width = float(page.get("width") or 595.0)
+    height = float(page.get("height") or 842.0)
+    return [int(line.text.strip()) for line in reading_order_lines(page)
+            if re.fullmatch(r"\d{1,3}", line.text.strip())
+            and line.bbox[0] > width * RIGHT_COLUMN_MIN_X_FRACTION
+            and line.y0 < height * TOC_FOOTER_BAND]
+
+
+def _numbers_continue(previous: dict, candidate: dict) -> bool:
+    """Whether a candidate page's page numbers carry on from the page before it.
+
+    True when the candidate's first right-column number is at least the last one
+    printed on the page before. Both sides must print arabic numbers: a page
+    whose numbers are roman or absent shows no continuity, and stays out."""
+    before = _right_column_numbers(previous)
+    after = _right_column_numbers(candidate)
+    return bool(before and after and after[0] >= before[-1])
+
+
 def _continuation_pages(pages: list, toc_pages: list, body: float,
                         running: set, running_leads: set) -> list:
     """Pages that continue the main TOC: each directly follows the last TOC page,
     has no title of its own or only repeats the contents title, is not a
     `list-of-` page, shows at least three entries' page numbers (right-column
-    numbers, or lines of dot leaders and a page number), and (when it shares a
-    running header with the TOC page) that header names the contents. A page after a gap is never added, so a
-    later part-TOC stays unparsed."""
+    numbers, or lines of dot leaders and a page number), and is either not
+    excluded by the running-header test or whose page numbers carry on from the
+    page before (`_numbers_continue`): a document whose running header names the
+    document rather than the contents still continues its contents on the next
+    page, while a body page under the same header does not. A page after a gap
+    is never added, so a later part-TOC stays unparsed."""
     by_number = {p["number"]: p for p in pages}
     added = []
     last = toc_pages[-1] if toc_pages else None
@@ -1090,9 +1146,10 @@ def _continuation_pages(pages: list, toc_pages: list, body: float,
         if page is None:
             break
         _title_heading, _title_any, _dots, right_nums = _page_toc_signals(page, body)
+        header_ok = _shares_contents_header(by_number[last], page, running, running_leads)
         if (right_nums + _leader_page_lines(page) < 3
                 or _opens_with_list_of_title(page, running, running_leads)
-                or not _shares_contents_header(by_number[last], page, running, running_leads)):
+                or not (header_ok or _numbers_continue(by_number[last], page))):
             break
         added.append(page["number"])
         last += 1

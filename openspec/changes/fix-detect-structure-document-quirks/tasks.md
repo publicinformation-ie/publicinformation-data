@@ -9,27 +9,27 @@
 
 ## 1. Evidence and fixtures
 
-- [ ] 1.1 Copy the probe scripts (`probe_continuation.py`, `probe_join.py`, `probe_join_corpus.py`) into `probes/` in this change, with a README line on how to run them; verify each runs against main's `extract_pages` output and reproduces the numbers in proposal.md (4 header-guard-only pages; 7 candidate joins)
-- [ ] 1.2 Add real-page fixtures for ev-infrastructure-strategy pp. 4, 5 and 45 under `pipelines/document_pipeline/tests/fixtures/`, trimmed to what the tests need; verify with `uv run pytest pipelines/document_pipeline/tests/test_fixture.py -q`
-- [ ] 1.3 Write failing tests reproducing the symptoms: page 5 is not part of the TOC; `Infrastructure` and the other wrapped lines are separate entries; verify they fail for the stated reason with `uv run pytest pipelines/document_pipeline/tests/test_detect_structure.py -q -k ev_infra`
+- [x] 1.1 Copy the probe scripts (`probe_continuation.py`, `probe_join.py`, `probe_join_corpus.py`) into `probes/` in this change, with a README line on how to run them; verify each runs against main's `extract_pages` output and reproduces the numbers in proposal.md (4 header-guard-only pages; 7 candidate joins)
+- [x] 1.2 Add real-page fixtures for ev-infrastructure-strategy pp. 4, 5 and 45 under `pipelines/document_pipeline/tests/fixtures/`, trimmed to what the tests need; verify with `uv run pytest pipelines/document_pipeline/tests/test_fixture.py -q`
+- [x] 1.3 Write failing tests reproducing the symptoms: page 5 is not part of the TOC; `Infrastructure` and the other wrapped lines are separate entries; verify they fail for the stated reason with `uv run pytest pipelines/document_pipeline/tests/test_detect_structure.py -q -k ev_infra`
 
 ## 2. Continuation pages (D1)
 
-- [ ] 2.1 Implement page-number continuity in the continuation-page test (roman or missing numbers stay excluded); add the "numbers restart" negative test; verify 1.3's continuation test and the existing `test_detect_structure.py` tests pass
-- [ ] 2.2 Re-run detect_structure over all 40 documents into the scratch area; diff against the baseline; verify only the 4 measured documents move, and record each one's TOC entry count and node count before and after
-- [ ] 2.3 Re-run `probe_join_corpus.py` with D1 in place; verify any new candidate joins from the newly parsed pages are genuine wraps before starting 3
+- [x] 2.1 Implement page-number continuity in the continuation-page test (roman or missing numbers stay excluded); add the "numbers restart" negative test; verify 1.3's continuation test and the existing `test_detect_structure.py` tests pass
+- [x] 2.2 Re-run detect_structure over all 40 documents into the scratch area; diff against the baseline; verify only the 4 measured documents move, and record each one's TOC entry count and node count before and after
+- [x] 2.3 Re-run `probe_join_corpus.py` with D1 in place; verify any new candidate joins from the newly parsed pages are genuine wraps before starting 3
 
 ## 3. Wrapped titles (D2)
 
-- [ ] 3.1 Implement the hanging-indent join branch with a named overlap constant; add the "unnumbered paged entry stays separate" negative test; verify 1.3's join tests and the full document pipeline suite pass
-- [ ] 3.2 Re-run over all 40 documents and diff; verify the moved set is exactly the documents with candidate joins plus those from 2.2, and that ev-infrastructure-strategy has no `Infrastructure` chapter and has `Delivering Infrastructure` and `Implementation` chapters
+- [x] 3.1 Implement the hanging-indent join branch with a named overlap constant; add the "unnumbered paged entry stays separate" negative test; verify 1.3's join tests and the full document pipeline suite pass
+- [x] 3.2 Re-run over all 40 documents and diff; verify the moved set is exactly the documents with candidate joins plus those from 2.2, and that ev-infrastructure-strategy has no `Infrastructure` chapter and has `Delivering Infrastructure` and `Implementation` chapters
 
 ## 4. Review and records
 
-- [ ] 4.1 For every moved document, compare the new tree with its printed TOC; check `override.json` entries for orphaned slugs; write the per-document results to `review.md` in this change
-- [ ] 4.2 Run `eval/score.py --live` and append a section to `eval/RESULTS.md` (before/after per gold document, no unexplained regressions)
-- [ ] 4.3 Update `steps/detect_structure/README.md` (continuation-page and join rules); verify the README matches the code
-- [ ] 4.4 Ask the maintainer to sign off on any moved document from the 22 route-identical set (recorded in `review.md`)
+- [x] 4.1 For every moved document, compare the new tree with its printed TOC; check `override.json` entries for orphaned slugs; write the per-document results to `review.md` in this change
+- [x] 4.2 Run `eval/score.py --live` and append a section to `eval/RESULTS.md` (before/after per gold document, no unexplained regressions)
+- [x] 4.3 Update `steps/detect_structure/README.md` (continuation-page and join rules); verify the README matches the code
+- [x] 4.4 Ask the maintainer to sign off on any moved document from the 22 route-identical set (recorded in `review.md`): no document outside ev-infra moved, so nothing to sign off; the amended target in 0.4/2 was decided 2026-12-03
 
 ## 5. Root-cause the other documents (investigate first; each fix needs a maintainer decision)
 
