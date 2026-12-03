@@ -2,10 +2,10 @@
 
 ## 0. Gold first (the measure of "good", fixed before any detector change)
 
-- [ ] 0.1 Draft gold chapter lists per `eval/gold/GUIDELINE.md` for `ev-infrastructure-strategy` (TOC pp. 4–5), `moving-together-strategy` (pp. 3–4) and `climate-action-plan-2024` (pp. 3–4), transcribed from the printed contents pages and body pages only (never from detector output), with `reviewed: false`, `annotator` naming the drafter, and `notes` citing the rules applied; verify `gold.py` validation passes and that `score.py` excludes them as unreviewed
-- [ ] 0.2 Maintainer reviews each draft against the PDF and sets `reviewed: true` (or corrects it); verify `score.py --live` now scores 17 documents
-- [ ] 0.3 Record the pre-change scores of all 17 gold documents in `eval/RESULTS.md` as this change's "before" row. `national-roads-2040-final-report` gold already lists TOC pp. 3–4, so its before score already measures D1
-- [ ] 0.4 Define acceptance in `review.md` before any fix: (a) no metric drops on any of the 14 existing gold documents; (b) each new gold document and national-roads improve, with "fully correct" as the target and any shortfall explained; (c) no non-gold document moves unless the fix explains it. Wrapped section-level titles (2.1, 3.3, …) are below what gold scores, so the fixture tests in 1.3 cover them
+- [x] 0.1 Draft gold chapter lists per `eval/gold/GUIDELINE.md` for `ev-infrastructure-strategy` (TOC pp. 4–5), `moving-together-strategy` (pp. 3–4) and `climate-action-plan-2024` (pp. 3–4), transcribed from the printed contents pages and body pages only (never from detector output), with `reviewed: false`, `annotator` naming the drafter, and `notes` citing the rules applied; verify `gold.py` validation passes and that `score.py` excludes them as unreviewed
+- [x] 0.2 Maintainer reviews each draft against the PDF and sets `reviewed: true` (or corrects it); verify `score.py --live` now scores 17 documents
+- [x] 0.3 Record the pre-change scores of all 17 gold documents in `eval/RESULTS.md` as this change's "before" row. `national-roads-2040-final-report` gold already lists TOC pp. 3–4, so its before score already measures D1
+- [x] 0.4 Define acceptance in `review.md` before any fix: (a) no metric drops on any of the 14 existing gold documents; (b) each new gold document and national-roads improve, with "fully correct" as the target and any shortfall explained; (c) no non-gold document moves unless the fix explains it. Wrapped section-level titles (2.1, 3.3, …) are below what gold scores, so the fixture tests in 1.3 cover them
 
 ## 1. Evidence and fixtures
 
