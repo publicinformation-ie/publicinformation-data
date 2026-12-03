@@ -1788,3 +1788,106 @@ def test_an_occurrence_score_tie_takes_the_earlier_page_in_document_order():
     assert nodes is not None
     assert [n.title for n in nodes] == ["Industry"]
     assert nodes[0].start_page == 2
+
+
+# --- real pages: ev-infrastructure-strategy pp. 4-5 and the p. 45 divider -------
+# The contents runs over two pages under one running header that does not name
+# the contents, and long titles wrap with the page number level with the first
+# line and a hanging indent on the second. Both shapes used to lose entries.
+
+def _ev_infra_pages():
+    return load_pages("pages_ev_infra_quirks.json")
+
+
+def _ev_infra_entries():
+    """The two contents pages parsed with no running-header set.
+
+    Running headers are inferred from repetition across the whole document, and
+    this fixture holds three pages of a 92-page document, so inference is not
+    meaningful here (it would treat the word `Infrastructure` as a header). The
+    header rules are covered by the synthetic continuation tests above."""
+    entries = []
+    for page in _ev_infra_pages()[:2]:
+        page_entries, _flags = _parse_toc_page(page)
+        entries += page_entries
+    return entries
+
+
+def _entry_titles(entries):
+    return [entry["title"] for entry in entries]
+
+
+def test_ev_infra_contents_page_under_a_document_title_header_is_parsed():
+    _entries, toc_pages, _signal, _flags = parse_toc(_ev_infra_pages(), 10.0)
+
+    assert toc_pages == [4, 5]
+
+
+def test_ev_infra_second_contents_page_entries_are_read():
+    entries = _ev_infra_entries()
+
+    titles = _entry_titles(entries)
+    for title in ("Delivering Infrastructure", "Implementation",
+                  "Appendix A Personas & Journeys", "Appendix B EV Basics"):
+        assert title in titles, f"{title!r} missing from {titles}"
+
+
+def test_ev_infra_wrapped_title_joins_and_keeps_the_first_lines_page():
+    entries = _ev_infra_entries()
+
+    by_title = {entry["title"]: entry for entry in entries}
+    joined = [t for t in by_title
+              if t.startswith("Grid Development and Resilience for Delivery of Higher-Speed")]
+    assert joined == ["Grid Development and Resilience for Delivery of "
+                      "Higher-Speed Charging Infrastructure"], by_title.keys()
+    assert by_title[joined[0]]["printed_page"] == 31
+
+
+def test_ev_infra_wrapped_lines_do_not_become_entries():
+    entries = _ev_infra_entries()
+
+    titles = _entry_titles(entries)
+    for phantom in ("Infrastructure", "network", "Needs",
+                    "age, health, income, or other needs",
+                    "interoperable and as simple as possible to use", "solution"):
+        assert phantom not in titles, f"{phantom!r} is not an entry of its own"
+
+
+def test_a_continuation_page_whose_numbers_restart_is_still_not_parsed():
+    # A body page can share the running header and carry a numeric column; if
+    # its numbers do not continue the contents' numbering it stays out.
+    first = page(_header_spans("Annual Report")
+                 + [span("Table of contents", size=20.0, y0=60.0, block=1)], number=4)
+    _toc_row(first["spans"], "Alpha", 120.0, number_page=30, block=10)
+    _toc_row(first["spans"], "Bravo", 136.0, number_page=31, block=11)
+    _toc_row(first["spans"], "Charlie", 152.0, number_page=32, block=12)
+    second = page(_header_spans("Annual Report"), number=5)
+    for index, name in enumerate(_NAMES):
+        _toc_row(second["spans"], name, 120.0 + 16.0 * index, number_page=1 + index,
+                 block=10 + index)
+    pages = [_body(1), _body(2), _body(3), first, second, _body(6)]
+
+    _entries, toc_pages, _signal, _flags = parse_toc(pages, 10.0)
+
+    assert toc_pages == [4]
+
+
+def test_an_indented_line_under_an_unnumbered_paged_entry_stays_separate():
+    spans = [span("Contents", size=20.0, y0=60.0, block=0)]
+    _toc_row(spans, "Alpha", 120.0, number_page=5)
+    _toc_row(spans, "a line that is not a wrapped title", 133.0, x0=90.0, block=6)
+    _toc_row(spans, "Bravo", 160.0, number_page=9, block=7)
+    entries, _flags = _parse_toc_page(page(spans))
+
+    assert [entry["title"] for entry in entries] == [
+        "Alpha", "a line that is not a wrapped title", "Bravo"]
+
+
+def test_a_line_aligned_with_a_numbered_paged_entry_is_not_joined():
+    spans = [span("Contents", size=20.0, y0=60.0, block=0)]
+    _toc_row(spans, "1 Alpha", 120.0, number_page=5)
+    _toc_row(spans, "Beta", 133.0, block=6)
+    _toc_row(spans, "2 Gamma", 160.0, number_page=9, block=7)
+    entries, _flags = _parse_toc_page(page(spans))
+
+    assert [entry["title"] for entry in entries] == ["Alpha", "Beta", "Gamma"]

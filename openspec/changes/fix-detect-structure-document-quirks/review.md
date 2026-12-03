@@ -17,9 +17,14 @@
    accuracy, on the raw tree and post-override. Small movements of a
    fully-correct document below 1.00 are a regression, not noise.
 2. **The target improves.** `ev-infrastructure-strategy` exact F1 0.56 must
-   rise; "fully correct" (8/8 chapters on their gold pages) is the target. The
-   bogus `Infrastructure` chapter must not exist, and `Delivering
-   Infrastructure` (p45) and `Implementation` (p58) must.
+   rise. The bogus `Infrastructure` chapter must not exist, and `Delivering
+   Infrastructure` (p45) and `Implementation` (p58) must. **Amended 2026-12-03,
+   maintainer decision:** 8/8 is not the bar, because the two residuals below
+   are outside this change's scope. The bar is: bogus chapter gone, the six
+   numbered chapters on their gold pages, F1 up, and every residual recorded.
+   The appendix dividers and the front-matter grouping are named follow-ups.
+   Gold stays at the 8 shaded rows (R2.4) rather than counting the front
+   matter, so the raw score shows that gap honestly.
 3. **Unexplained movement is a regression.** Any document whose tree changes
    and is not the target, or a document whose `detection_method` changes, must
    be explained in this file or reverted.
@@ -40,6 +45,37 @@ The last three were flagged by the continuation-page probe but are already
 fully correct and do not use the TOC strategy. Any change to them, or to any
 other document, needs an explanation here before it is kept.
 
-## Per-document tree review
+## Per-document tree review (2026-12-03)
 
-(pending)
+Detection over all 40 documents, diffed against the pre-change baseline. **One
+document changed**: `ev-infrastructure-strategy` (35 → 62 nodes, `toc`).
+`moving-together-strategy`, `national-roads-2040-final-report`,
+`climate-action-plan-2024` and every other document are byte-identical to the
+baseline (the first two keep their outline trees; CAP 2024 keeps its outline
+tree). No `detection_method` changed. No override refers to a changed slug
+(ev-infra has none).
+
+Diagnostic counts moved for the three documents whose TOC now reads its second
+page (`expected.json` refreshed): ev-infra 35 → 62 TOC nodes, moving-together
+33 → 98 (match rate 0.971 → 0.980), CAP 2024 31 → 49 (0.966 → 0.978).
+
+### `ev-infrastructure-strategy` (target)
+
+Against gold (8 chapters): exact F1 0.56 → **0.63**, precision 0.50 → 0.55,
+recall 0.62 → **0.75**, page attribution 51% → 63%, titles 80% → 100%.
+Six chapters now sit on their gold pages; the bogus `Infrastructure` chapter is
+gone; `TocEntryUnmatched` dropped from 12 to 3.
+
+Residuals, none caused by this change and none fixed by it:
+1. The two appendices are missing: their divider sets `APPENDIX`, the letter
+   and the title as separate huge lines, so the TOC entry matches no single
+   body line. This is the artwork-divider family already recorded for CAP 2023
+   (`RE`, `EL`) and the 2025 annex (Marine).
+2. The five front-matter rows printed at chapter indent are detected as
+   chapters. The detector sees no shading (spans carry no fill), so it cannot
+   apply R2.4. Gold excludes them by the maintainer's decision, so they remain
+   precision errors until an override groups them.
+
+The audit for `ev-infrastructure-strategy` produced these errors: `Climate
+Action Plan` (matched only below the score floor), `Principle 2` and
+`Principle 5` (titles not printed on their pages), and the two appendices.
