@@ -1,0 +1,5 @@
+{"page_count": 3, "nodes": [
+ {"level": 1, "number": "1", "title": "Introduction", "slug": "1-introduction", "start_page": 1, "start_y": 100.0, "parent": null, "order": 1},
+ {"level": 2, "number": "1.1", "title": "Scope", "slug": "1-1-scope", "start_page": 2, "start_y": 300.0, "parent": "1-introduction", "order": 2},
+ {"level": 1, "number": null, "title": "Annex", "slug": "annex", "start_page": 3, "start_y": 50.0, "parent": null, "order": 3}
+]}

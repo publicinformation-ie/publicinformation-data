@@ -1,0 +1,179 @@
+{
+  "climate-action-plan-2025-q4-progress-report": {
+    "accepted_ocr_pages": [
+      {
+        "page": 2,
+        "reason": "Contents page with a legitimately short text layer (45 words). The converter OCR'd it; the page is not a scan, so it is not declared under ocr_pages. Reviewed by the maintainer 2026-12-02."
+      }
+    ]
+  },
+  "climate-action-plan-2026-q1-q2-legacy-progress-report": {
+    "accepted_ocr_pages": [
+      {
+        "page": 2,
+        "reason": "Contents page with a legitimately short text layer (45 words). The converter OCR'd it; the page is not a scan, so it is not declared under ocr_pages. Reviewed by the maintainer 2026-12-02."
+      }
+    ]
+  },
+  "sustainable-mobility-policy-action-plan-2026-2030": {
+    "furniture_pages": [
+      41
+    ]
+  },
+  "climate-action-plan-2024": {
+    "furniture_pages": [
+      {
+        "page": 363,
+        "reason": "Blank page: the text layer holds only the running header 'Climate Action Plan 2024' and the page number. Checked 2026-12-02; maintainer approved as furniture."
+      },
+      {
+        "page": 401,
+        "reason": "Blank page: the text layer holds only the running header 'Climate Action Plan 2024' and the page number. Checked 2026-12-02; maintainer approved as furniture."
+      }
+    ],
+    "accepted_text_loss": [
+      {
+        "page": 64,
+        "reason": "Near-miss review 2026-12-02: recall 0.940 after the figure-text rule. Missing words include: 4, 14, 3, 23, 42, 46, 13, 45, 15, 73\u2026. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
+      },
+      {
+        "page": 365,
+        "reason": "Near-miss review 2026-12-02: recall 0.931 after the figure-text rule. Missing words include: 2030, kpi, abatement, vs, 2018, mtco2eq. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
+      },
+      {
+        "page": 413,
+        "reason": "Near-miss review 2026-12-02: recall 0.909 after the figure-text rule. Missing words include: epa, with, additional, ay. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
+      }
+    ]
+  },
+  "climate-action-plan-2024-annex-of-actions": {
+    "furniture_pages": [
+      {
+        "page": 15,
+        "reason": "Chapter-divider page: a theme label ('JT | Ensuring a Just Transition'), the running header and the page number, with no body text. Checked 2026-12-02; maintainer approved as furniture."
+      },
+      {
+        "page": 38,
+        "reason": "Chapter-divider page: a theme label ('BE | Built Environment'), the running header and the page number, with no body text. Checked 2026-12-02; maintainer approved as furniture."
+      }
+    ],
+    "accepted_text_loss": [
+      {
+        "page": 1,
+        "reason": "Cover subtitle 'Annex of Actions' is absent from the converter's cover blocks; the title 'Climate Action Plan 2024' is published and the bundle/section title names the annex. Maintainer accepted 2026-12-02."
+      }
+    ]
+  },
+  "gda-transport-strategy-2022-2042": {
+    "furniture_pages": [
+      {
+        "page": 5,
+        "reason": "Section-divider page: only the section label, the running header and the page number, with no body text. Checked 2026-12-02; maintainer approved as furniture."
+      }
+    ]
+  },
+  "national-ports-policy": {
+    "furniture_pages": [
+      {
+        "page": 8,
+        "reason": "Blank page: the text layer holds only the printed page number. Checked 2026-12-02; maintainer approved as furniture."
+      },
+      {
+        "page": 14,
+        "reason": "Blank page: the text layer holds only the printed page number. Checked 2026-12-02; maintainer approved as furniture."
+      },
+      {
+        "page": 56,
+        "reason": "Blank page: the text layer holds only the printed page number. Checked 2026-12-02; maintainer approved as furniture."
+      },
+      {
+        "page": 57,
+        "reason": "Blank page: the text layer holds only the printed page number. Checked 2026-12-02; maintainer approved as furniture."
+      },
+      {
+        "page": 58,
+        "reason": "Blank page: the text layer holds only the printed page number. Checked 2026-12-02; maintainer approved as furniture."
+      }
+    ]
+  },
+  "ndp-sectoral-investment-plan-for-transport": {
+    "furniture_pages": [
+      {
+        "page": 39,
+        "reason": "Blank page: the text layer holds only the running header and the printed page number. Checked 2026-12-02; maintainer approved as furniture."
+      }
+    ]
+  },
+  "climate-action-plan-2023-annex-of-actions": {
+    "accepted_text_loss": [
+      {
+        "page": 4,
+        "reason": "Near-miss review 2026-12-02: recall 0.928 after the figure-text rule. Missing words include: iii, annex, of, actions, guide, 2023, high, level, action, supporting\u2026. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
+      }
+    ]
+  },
+  "climate-action-plan-2025-annex-of-actions": {
+    "accepted_text_loss": [
+      {
+        "page": 4,
+        "reason": "Near-miss review 2026-12-02: recall 0.940 after the figure-text rule. Missing words include: for, co2, co2eq, department, the, dfe, economy, northern, ireland. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
+      }
+    ]
+  },
+  "code-of-practice-recreational-craft": {
+    "accepted_text_loss": [
+      {
+        "page": 28,
+        "reason": "Near-miss review 2026-12-02: recall 0.918 after the figure-text rule. Missing words include: general, introduction, and, safety, checklists. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
+      },
+      {
+        "page": 31,
+        "reason": "Near-miss review 2026-12-02: recall 0.914 after the figure-text rule. Missing words include: general, introduction, and, safety, checklists. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
+      },
+      {
+        "page": 242,
+        "reason": "Near-miss review 2026-12-02: recall 0.937 after the figure-text rule. Missing words include: 710, 812, 1219, 1116, 1318, 2028, 1721, 1924, 2938, 2227\u2026. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
+      }
+    ]
+  },
+  "cycleconnects-summary-report": {
+    "accepted_text_loss": [
+      {
+        "page": 2,
+        "reason": "Near-miss review 2026-12-02: recall 0.933 after the figure-text rule. Missing words include: engagement, 11. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
+      }
+    ]
+  },
+  "national-cycle-network-plan": {
+    "accepted_text_loss": [
+      {
+        "page": 535,
+        "reason": "Near-miss review 2026-12-02: recall 0.933 after the figure-text rule. Missing words include: prepared, for, transport, infrastructure, ireland, aecom. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
+      },
+      {
+        "page": 1099,
+        "reason": "Near-miss review 2026-12-02: recall 0.938 after the figure-text rule. Missing words include: functionallylinked. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
+      },
+      {
+        "page": 290,
+        "reason": "Only the 'Prepared for: Transport Infrastructure Ireland' credit is absent; the appendix heading 'Appendix A: Summary of Scoping Submissions' is published. Maintainer accepted 2026-12-02."
+      }
+    ]
+  },
+  "sustainable-mobility-policy": {
+    "accepted_text_loss": [
+      {
+        "page": 64,
+        "reason": "Near-miss review 2026-12-02: recall 0.941 after the figure-text rule. Missing words include: goal, promote, smart, and, integrated, mobility, through, innovative, technologies, development\u2026. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
+      }
+    ]
+  },
+  "moving-together-strategy": {
+    "accepted_text_loss": [
+      {
+        "page": 27,
+        "reason": "Only the printed page number '27' is absent; the running head on the same page is furniture. Maintainer accepted 2026-12-02."
+      }
+    ]
+  }
+}

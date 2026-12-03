@@ -2,7 +2,7 @@
 
 Cuts each document's cleaned blocks into per-section Markdown, interleaves the extracted figures at their recorded positions, renders tables, and asserts that no content vanished on the way. Sixth step in `document_pipeline`. Reads only JSON — it never opens a PDF — which is what lets every function above the step shim be pure and tested against hand-written fixtures in milliseconds.
 
-The Markdown files and the `chapters` tree this step writes are what `publish_bundles` packs, and their shape is fixed by **`docs/superpowers/specs/2026-08-10-document-bundle-contract.md` §4**, the producer/consumer contract with `publicinformation-web`. The web repo writes a strict content-collection schema against exactly the frontmatter keys below: adding, renaming or dropping one is a MAJOR contract change (contract §8), not a tweak.
+The Markdown files and the `chapters` tree this step writes are what `publish_bundles` packs, and their shape is fixed by **`pipelines/document_pipeline/document-bundle-contract.md` §4**, the producer/consumer contract with `publicinformation-web`. The web repo writes a strict content-collection schema against exactly the frontmatter keys below: adding, renaming or dropping one is a MAJOR contract change (contract §8), not a tweak.
 
 ## The ownership rule
 

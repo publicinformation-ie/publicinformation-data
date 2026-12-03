@@ -35,7 +35,7 @@ pages. `publish_bundles` is what actually withholds it — the contract's
 guarantee is that a document is never *half* published, not that a failure
 stops the batch.
 
-Output shape is fixed by `docs/superpowers/specs/2026-08-10-document-bundle-contract.md`
+Output shape is fixed by `pipelines/document_pipeline/document-bundle-contract.md`
 §4: the eleven frontmatter keys in `FRONTMATTER_KEYS`, bundle-relative
 `assets/<figure-id>.webp` image paths, and a Markdown subset of ATX `##`–`####`
 headings, paragraphs, `-`/`1.` lists, GFM pipe tables and images each followed

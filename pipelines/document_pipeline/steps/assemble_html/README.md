@@ -1,0 +1,142 @@
+# assemble_html
+
+Cuts each document's converter blocks into per-section sanitised HTML along the `detect_structure` tree, and gates publication on page coverage, text recall and OCR labelling. It is the HTML counterpart of `assemble_sections`, which it runs alongside. `publish_bundles` packs the files this step writes. Their shape is fixed by the document-bundles spec and `document-bundle-contract.md`.
+
+This step is local, fast and costs nothing: it reads cached conversions and never starts a converter.
+
+## Inputs
+
+- `convert_pdfs/output.json` (`--input`): one provenance record per document. The step reads the blocks from `<store>/<cache_dir>/blocks.json.gz` and converter images from the `images/` directory beside it.
+- `detect_structure/output.json`: the section tree (`start_page`, `start_y`, titles). A document with no record, or with `publishable: false`, is not assembled.
+- `extract_pages/output.json` and its page files: the PDF text layer, used as the reference for the recall guard, and `page_count`.
+- `detect_graphic_pages/output.json` and `rasterise_graphic_pages/output.json` (plus its `assets/` directory): declared graphic pages. Each one replaces all of that page's blocks with a single image.
+- `documents.yml` (via `load_documents()`): `ocr_pages` and `graphic_pages` per document.
+- `config.json` and `override.json` (below).
+
+## What it does
+
+For each document, in order:
+
+1. Checks upstream: a missing conversion, a missing or unpublishable structure, or graphic pages that are unpublishable or not rasterised each produce a blocking error and an unpublishable record. Nothing is cut.
+2. Checks that the converter's `page_count` equals `extract_pages`'s (`PageCountMismatch`, meaning a stale conversion).
+3. Labels OCR pages: a page the converter OCR'd whose text layer holds fewer than `ocr_declaration_min_words` words, and which is not listed under `ocr_pages`, is `UndeclaredOcrPage`. Declared pages are cross-checked the other way. OCR on a page that already has a real text layer is expected converter behaviour (Marker runs its recogniser on many typeset pages), is not an error, and is still recorded in the document's `ocr_pages`. A document whose `documents.yml` entry sets `converter_options: {force_ocr: true}` is OCR'd on every page by declaration: every page is treated as an OCR page, the per-page declarations and their cross-checks are skipped, and the document is exempt from the text-recall guard (its text layer is not the text that is published).
+4. Cuts blocks into sections. Blocks are ordered by (page, top y). Each goes to the last structure node whose start is at or before it, within `tolerance_pt`. Near each node start the first heading block whose normalised text matches the node title becomes the cut and is dropped. With no match the cut is positional and `BoundaryUnmatched` is logged. Page headers and footers are furniture and are excluded. Content before the first boundary becomes a synthetic `front-matter` section.
+5. Renders each section through the `nh3` allowlist, adding `data-page` and `data-ocr`. Image ids are `p{page:03d}-f{n:02d}` in reading order; graphic pages use `-g01`.
+6. Checks coverage: every page must contribute a non-furniture block, a matched heading or a graphic page to some section.
+7. Checks text recall per page: the share of text-layer words (minus furniture bands and repeated running heads/footers, minus text inside a figure the converter kept as an image, and excluding graphic and OCR pages) found in the published HTML, compared as a multiset after casefold, ligature repair and de-hyphenation. A running head or footer counts as furniture when its line sits wholly in the top or bottom 15% of the page and its text (digits removed) repeats on at least three pages at the same height, so a converter that drops one without flagging it does not create false text loss on every page. Words inside an image-bearing block are in the published figure even though they are not selectable; excluding them stops every labelled chart from reading as text loss.
+8. Replaces `bundles/<doc_slug>/` entirely (never leaves stale files), writing section HTML and WebP assets.
+
+Every blocking error sets `publishable: false` and `publish_bundles` skips that document. No error aborts the run. An unexpected exception in one document becomes `AssembleHtmlFailed` and does not stop the others.
+
+Supports incremental resumption via `IncrementalWriter` (`key_field="doc_slug"`), `--doc` scoping and `--force`. Records produced by an upstream failure or by `AssembleHtmlFailed` (`upstream_failed: true`) are retried on every run without `--force`.
+
+## Output
+
+Bundle files go under `steps/assemble_html/bundles/<doc_slug>/`, which is **gitignored** (`pipelines/document_pipeline/steps/*/bundles/`):
+
+```
+bundles/<doc_slug>/
+    sections/<chapter>/<section>.html
+    assets/<asset-id>.webp
+```
+
+`output.json` is keyed by `doc_slug`:
+
+```json
+{
+  "doc_slug": "gda-transport-strategy-2022-2042",
+  "converter": "marker",
+  "converter_version": "1.10.2",
+  "converter_config_sha256": "<64 hex>",
+  "source_sha256": "<64 hex>",
+  "page_count": 244,
+  "bundle_dir": "bundles/gda-transport-strategy-2022-2042",
+  "sections": [
+    {"key": "ch1/overview", "chapter": "ch1", "chapter_title": "Introduction",
+     "slug": "overview", "title": "Overview", "order": 1,
+     "file": "sections/ch1/overview.html",
+     "source_pages": [5, 6], "word_count": 812,
+     "assets": ["p005-f01.webp"], "ocr_pages": [6]}
+  ],
+  "furniture_pages": [3],
+  "coverage": {"covered": [1, 2, 4], "gaps": [], "overlaps": [],
+               "accepted_text_loss": [{"page": 88, "reason": "...", "recall": 0.91}]},
+  "graphic_pages": [40],
+  "ocr_pages": [6],
+  "recall": {"5": 0.99, "6": 1.0},
+  "recall_threshold": 0.95,
+  "upstream_failed": false,
+  "publishable": true,
+  "blocking_errors": []
+}
+```
+
+`ocr_pages` on a section entry appears only when the section has OCR'd pages. `blocking_errors` lists `{error_type, page?}` for each blocking error (a `TextLoss` accepted in `override.json` is not blocking). A document that fails upstream gets a minimal record (`sections: []`, `publishable: false`, `upstream_failed: true`).
+
+## Config
+
+`config.json`:
+
+| Key | Default | Meaning |
+|---|---|---|
+| `tolerance_pt` | 8.0 | How far above a node's `start_y` a block may sit and still belong to that node |
+| `window_pt` | 40.0 | Vertical window (same page) searched for the matching heading block |
+| `window_blocks` | 3 | Number of following blocks also searched for the heading |
+| `recall_threshold` | 0.95 | Per-page word recall below this is `TextLoss` |
+| `recall_min_words` | 5 | Pages whose reference has fewer words are not scored |
+| `recall_missing_words` | 30 | Cap on missing words listed in a `TextLoss` context |
+| `ocr_declaration_min_words` | 50 | An OCR'd page whose text layer holds fewer words than this needs an `ocr_pages` declaration; at or above it, OCR on the page is expected converter behaviour |
+| `furniture_margin_pt` | 3.0 | Margin around furniture boxes when removing their text from the reference |
+
+## override.json
+
+Hand-authored, never written by automation. It holds reviewed exceptions only; every entry is flagged if it goes stale. Shipped empty (`{}`).
+
+```json
+{
+  "gda-transport-strategy-2022-2042": {
+    "furniture_pages": [
+      {"page": 3, "reason": "Blank page: only the running header and page number."},
+      {"page": 117, "reason": "Back cover: a full-bleed solid colour, no text."}
+    ],
+    "accepted_text_loss": [
+      {"page": 88, "reason": "Decorative map labels in the text layer; reviewed against the PDF, nothing readable is missing"}
+    ]
+  }
+}
+```
+
+- `furniture_pages`: pages a human has confirmed carry only furniture (a blank page, a chapter-divider design page, a back cover). Entries are `{"page": N, "reason": "..."}`; a bare page number is also accepted. A coverage gap on a listed page is moved to `furniture_pages` and stops blocking. If the page is in fact covered, `StaleFurnitureOverride` is logged.
+- `accepted_text_loss`: pages whose recall is below threshold after review. Each needs a `reason`. The `TextLoss` entry stays in `errors.json` with `accepted: true` and no longer blocks; the page, reason and recall are published in the record's `coverage.accepted_text_loss`. If the page has no loss now, `StaleAcceptedTextLoss` is logged.
+- `accepted_ocr_pages`: pages the converter OCR'd although their text layer is legitimately sparse (a short contents page, for example), reviewed and accepted without an `ocr_pages` declaration. Each needs a `reason`; the page stops blocking and is published in `coverage.accepted_ocr_pages`. If the page is now declared, not OCR'd, or has a usable text layer, `StaleAcceptedOcrPage` is logged.
+
+Image-only pages are not fixed here: list them under `ocr_pages` (or `graphic_pages`) in `documents.yml`.
+
+## Errors
+
+Logged to `errors.json`. Entries for documents this run does not touch are kept; entries for re-assembled documents are replaced.
+
+| Type | Blocking? | Meaning | Action |
+|---|---|---|---|
+| `CoverageGap` | Yes | A page contributes no content to any section (furniture only, no blocks at all, or a declared OCR page that returned no text). Context carries `ocr_declared` for the last case. | Check the page against the PDF. If it really is furniture, list it under `furniture_pages`. If content was lost, fix `detect_structure` or the conversion. An empty OCR page may need a different `ocr_pages` declaration. |
+| `TextLoss` | Yes, unless `context.accepted` | Word recall on a page is below `recall_threshold`. Context has `recall`, `threshold` and `missing_words`. | Compare the page with the PDF. If text is genuinely missing, fix the conversion. If the loss is harmless, add the page to `accepted_text_loss` with a reason. |
+| `UndeclaredOcrPage` | Yes | The converter OCR'd a page whose text layer holds fewer than `ocr_declaration_min_words` words and that is neither listed under `ocr_pages` nor accepted under `accepted_ocr_pages`. | Review the page, then list it under `ocr_pages` in `documents.yml`, or accept it under `accepted_ocr_pages` if the sparse text layer is legitimate. |
+| `PageCountMismatch` | Yes | The converter's page count differs from `extract_pages`'s; the conversion is stale or from another PDF. | Re-run `convert_pdfs` for the document (the cache key is the source sha256, so check the PDF is current). |
+| `ConversionMissing` | Yes (upstream) | `convert_pdfs` has no record for the document. | Check `convert_pdfs/errors.json`, fix, and re-run. Retried automatically. |
+| `StructureMissing` | Yes (upstream) | No `detect_structure` record, so sections cannot be cut. | Run `detect_structure`. Retried automatically. |
+| `StructureUnpublishable` | Yes (upstream) | `detect_structure` marked the document unpublishable. | Fix the structure (see its errors and `override.json`). Retried automatically. |
+| `GraphicPagesUnpublishable` | Yes (upstream) | `detect_graphic_pages` marked the document unpublishable, for example a declared page beyond `page_count`. | Fix `graphic_pages` in `documents.yml`. Retried automatically. |
+| `GraphicPagesMissing` | Yes (upstream) | Declared graphic pages have no `rasterise_graphic_pages` record. Context lists `pages`. | Run `rasterise_graphic_pages`. Retried automatically. |
+| `ImageMissing` | Yes | A converter image referenced by a section is not in the cache's `images/` directory. Context has `section` and `image`. | The cache entry is incomplete. Delete it and re-convert (needs permission, see CLAUDE.md compute rule). |
+| `AssembleHtmlFailed` | Yes | An unexpected exception while assembling one document; the message gives the exception. The bundle is removed. | Read the message, fix the cause, re-run. Retried automatically. |
+| `BoundaryUnmatched` | No | No converter heading matched a structure node near its start, so the cut is positional. `context.graphic_page: true` when the start page is a rasterised graphic page, which has no heading blocks (expected). | If a section starts in the wrong place, adjust `tolerance_pt`/`window_*` or the node. Count these across the corpus when calibrating. |
+| `EmptySection` | No | A section rendered no content and was not written. | Usually a boundary with nothing under it. Check the structure if content is expected. |
+| `StaleFurnitureOverride` | No | `override.json` lists a furniture page that is covered or out of range. | Remove the entry. |
+| `StaleAcceptedTextLoss` | No | `override.json` accepts a text loss on a page that has none now. | Remove the entry. |
+| `DeclaredOcrPageNotOcred` | No | `ocr_pages` lists a page the converter did not OCR. | Review the declaration; the page may have a text layer. |
+| `StaleAcceptedOcrPage` | No | `accepted_ocr_pages` names a page that is declared, not OCR'd, or now has a usable text layer. | Remove the entry. |
+| `OcrPageNotScanned` | No | `ocr_pages` lists a page that does not exist, or one the converter did not OCR that has a real text layer. | Fix or remove the declaration in `documents.yml`. |
+
+## Flags
+
+`--input` (required, `convert_pdfs/output.json`), `--output`, `--doc SLUG`, `--force`, `--verbose`.
