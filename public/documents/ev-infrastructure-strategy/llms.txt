@@ -1,55 +1,83 @@
 # Electric Vehicle Charging Infrastructure Strategy 2022-2025
 
-> Department of Transport — 11 chapters, 36 sections, 92 source pages.
+> Department of Transport — 12 chapters, 62 sections, 92 source pages.
 > Source: https://assets.gov.ie/static/documents/ev-infrastructure-strategy.pdf
-> Full text: full.md
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
 
 ## Chapters
 
 - [Front Matter](sections/front-matter/) — pages 1–5
-  - [Front Matter](sections/front-matter/front-matter.md) — pages 1–5
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–5
 - [Acronyms and Definitions](sections/acronyms-and-definitions/) — pages 6–9
-  - [Acronyms and Definitions](sections/acronyms-and-definitions/overview.md) — pages 6–9
-- [1 Policy and Context](sections/1-policy-and-context/) — pages 16–21
-  - [1 Policy and Context](sections/1-policy-and-context/overview.md) — pages 16–17
-  - [1.1 National and international policy context](sections/1-policy-and-context/1-1-national-and-international-policy-context.md) — pages 17–17
-  - [1.1.1 Climate Action Plan](sections/1-policy-and-context/1-1-1-climate-action-plan.md) — pages 17–18
-  - [1.1.3 Alternative Fuels Infrastructure Regulation](sections/1-policy-and-context/1-1-3-alternative-fuels-infrastructure-regulation.md) — pages 18–18
-  - [1.1.2 EU ‘Fit for 55’](sections/1-policy-and-context/1-1-2-eu-fit-for-55.md) — pages 18–19
-  - [1.1.6 National Sustainable Mobility Policy](sections/1-policy-and-context/1-1-6-national-sustainable-mobility-policy.md) — pages 19–19
-  - [1.1.4 Renewable Energy Directive](sections/1-policy-and-context/1-1-4-renewable-energy-directive.md) — pages 19–19
-  - [1.1.5 National Development Plan](sections/1-policy-and-context/1-1-5-national-development-plan.md) — pages 19–19
-  - [1.1.7 Public Sector Leadership](sections/1-policy-and-context/1-1-7-public-sector-leadership.md) — pages 20–20
-  - [1.1.8 Shared Island](sections/1-policy-and-context/1-1-8-shared-island.md) — pages 20–21
+  - [Acronyms and Definitions](sections/acronyms-and-definitions/overview.html) — pages 6–9
+- [Policy and Context](sections/1-policy-and-context/) — pages 17–21
+  - [Policy and Context](sections/1-policy-and-context/overview.html) — pages 17–17
+  - [National and international policy context](sections/1-policy-and-context/1-1-national-and-international-policy-context.html) — pages 17–17
+  - [Climate Action Plan](sections/1-policy-and-context/1-1-1-climate-action-plan.html) — pages 17–18
+  - [Alternative Fuels Infrastructure Regulation](sections/1-policy-and-context/1-1-3-alternative-fuels-infrastructure-regulation.html) — pages 18–18
+  - [EU ‘Fit for 55’](sections/1-policy-and-context/1-1-2-eu-fit-for-55.html) — pages 18–19
+  - [National Sustainable Mobility Policy](sections/1-policy-and-context/1-1-6-national-sustainable-mobility-policy.html) — pages 19–19
+  - [Renewable Energy Directive](sections/1-policy-and-context/1-1-4-renewable-energy-directive.html) — pages 19–19
+  - [National Development Plan](sections/1-policy-and-context/1-1-5-national-development-plan.html) — pages 19–20
+  - [Public Sector Leadership](sections/1-policy-and-context/1-1-7-public-sector-leadership.html) — pages 20–20
+  - [Shared Island](sections/1-policy-and-context/1-1-8-shared-island.html) — pages 20–21
 - [Minister’s Foreword](sections/minister-s-foreword/) — pages 10–10
-  - [Minister’s Foreword](sections/minister-s-foreword/overview.md) — pages 10–10
-- [2 Fundamental Principles](sections/2-fundamental-principles/) — pages 21–27
-  - [2 Fundamental Principles](sections/2-fundamental-principles/overview.md) — pages 21–22
-  - [2.1 Principle 1: EV infrastructure will form part of a wider](sections/2-fundamental-principles/2-1-principle-1-ev-infrastructure-will-form-part-of-a-wider.md) — pages 22–23
-  - [2.3 Principle 3: For the majority of EV users, home charging will](sections/2-fundamental-principles/2-3-principle-3-for-the-majority-of-ev-users-home-charging-will.md) — pages 23–24
-  - [2.4 Principle 4: Options will be provided for those who cannot charge at home](sections/2-fundamental-principles/2-4-principle-4-options-will-be-provided-for-those-who-cannot-charge-at-home.md) — pages 24–25
-  - [2.5 Principle 5: Across the EV charging network, EV charging](sections/2-fundamental-principles/2-5-principle-5-across-the-ev-charging-network-ev-charging.md) — pages 25–27
+  - [Minister’s Foreword](sections/minister-s-foreword/overview.html) — pages 10–10
+- [Fundamental Principles](sections/2-fundamental-principles/) — pages 21–27
+  - [Fundamental Principles](sections/2-fundamental-principles/overview.html) — pages 21–22
+  - [Principle 1: EV infrastructure will form part of a wider sustainable transport network](sections/2-fundamental-principles/2-1-principle-1-ev-infrastructure-will-form-part-of-a-wider-sustainable-transport-network.html) — pages 22–23
+  - [Principle 3: For the majority of EV users, home charging will remain the main solution](sections/2-fundamental-principles/2-3-principle-3-for-the-majority-of-ev-users-home-charging-will-remain-the-main-solution.html) — pages 23–24
+  - [Principle 4: Options will be provided for those who cannot charge at home](sections/2-fundamental-principles/2-4-principle-4-options-will-be-provided-for-those-who-cannot-charge-at-home.html) — pages 24–25
+  - [Principle 5: Across the EV charging network, EV charging](sections/2-fundamental-principles/2-5-principle-5-across-the-ev-charging-network-ev-charging.html) — pages 25–27
 - [Introduction](sections/introduction/) — pages 11–12
-  - [Introduction](sections/introduction/overview.md) — pages 11–12
-- [3 Electricity Network Demand](sections/3-electricity-network-demand/) — pages 27–34
-  - [3 Electricity Network Demand](sections/3-electricity-network-demand/overview.md) — pages 27–27
-  - [3.1 Demand on the system and expansion of EV charging](sections/3-electricity-network-demand/3-1-demand-on-the-system-and-expansion-of-ev-charging.md) — pages 28–31
-  - [3.2 Managing energy demand and grid capacity](sections/3-electricity-network-demand/3-2-managing-energy-demand-and-grid-capacity.md) — pages 32–32
-  - [3.3 Grid development and resilience for delivery of higher-speed charging infrastructure](sections/3-electricity-network-demand/3-3-grid-development-and-resilience-for-delivery-of-higher-speed-charging-infrastructure.md) — pages 33–34
+  - [Introduction](sections/introduction/overview.html) — pages 11–12
+  - [What will be delivered](sections/introduction/what-will-be-delivered.html) — pages 12–12
+- [Electricity Network Demand](sections/3-electricity-network-demand/) — pages 28–34
+  - [Demand on the system and expansion of EV charging](sections/3-electricity-network-demand/3-1-demand-on-the-system-and-expansion-of-ev-charging.html) — pages 28–31
+  - [Managing energy demand and grid capacity](sections/3-electricity-network-demand/3-2-managing-energy-demand-and-grid-capacity.html) — pages 32–32
+  - [Grid development and resilience for delivery of higher-speed charging infrastructure](sections/3-electricity-network-demand/3-3-grid-development-and-resilience-for-delivery-of-higher-speed-charging-infrastructure.html) — pages 33–33
+  - [Destination Charging](sections/3-electricity-network-demand/destination-charging.html) — pages 33–34
 - [User Needs](sections/user-needs/) — pages 13–14
-  - [User Needs](sections/user-needs/overview.md) — pages 13–14
-- [4 Existing & Future Technologies](sections/4-existing-future-technologies/) — pages 34–45
-  - [4 Existing & Future Technologies](sections/4-existing-future-technologies/overview.md) — pages 34–35
-  - [4.1 Innovating for the future: EV charging for local conditions and](sections/4-existing-future-technologies/4-1-innovating-for-the-future-ev-charging-for-local-conditions-and.md) — pages 35–35
-  - [4.2 Case studies](sections/4-existing-future-technologies/4-2-case-studies.md) — pages 35–37
-  - [4.2.1 Case Study 1: On-Street Kerbside Charge Points in European Cities](sections/4-existing-future-technologies/4-2-1-case-study-1-on-street-kerbside-charge-points-in-european-cities.md) — pages 37–39
-  - [4.2.2 Case Study 2: Vehicle-to-Grid Charging System in Oslo Car Park](sections/4-existing-future-technologies/4-2-2-case-study-2-vehicle-to-grid-charging-system-in-oslo-car-park.md) — pages 39–39
-  - [4.2.3 Case Study 3: Wireless Charging in Rotterdam](sections/4-existing-future-technologies/4-2-3-case-study-3-wireless-charging-in-rotterdam.md) — pages 40–41
-  - [4.2.4 Case Study 4: Planning for Dublin’s EV Needs: The Dublin Local Authority EV Infrastructure Strategy](sections/4-existing-future-technologies/4-2-4-case-study-4-planning-for-dublin-s-ev-needs-the-dublin-local-authority-ev-infrastructure-strategy.md) — pages 41–42
-  - [4.2.5 Case Study 5: Rural EV Infrastructure and Innovation: The Dingle Project](sections/4-existing-future-technologies/4-2-5-case-study-5-rural-ev-infrastructure-and-innovation-the-dingle-project.md) — pages 42–43
-  - [4.2.6 Case Study 6: Fingal County Council 'e-Mobility Hubs'](sections/4-existing-future-technologies/4-2-6-case-study-6-fingal-county-council-e-mobility-hubs.md) — pages 43–44
-  - [4.2.7 Case Study 7: En-Route High-Power Charging & Charging Pools in Ireland](sections/4-existing-future-technologies/4-2-7-case-study-7-en-route-high-power-charging-charging-pools-in-ireland.md) — pages 44–45
+  - [User Needs](sections/user-needs/overview.html) — pages 13–14
+- [Existing & Future Technologies](sections/4-existing-future-technologies/) — pages 34–45
+  - [Existing & Future Technologies](sections/4-existing-future-technologies/overview.html) — pages 34–35
+  - [Innovating for the future: EV charging for local conditions and diverse user needs](sections/4-existing-future-technologies/4-1-innovating-for-the-future-ev-charging-for-local-conditions-and-diverse-user-needs.html) — pages 35–35
+  - [Case studies](sections/4-existing-future-technologies/4-2-case-studies.html) — pages 35–37
+  - [Case Study 1: On-Street Kerbside Charge Points in European Cities](sections/4-existing-future-technologies/4-2-1-case-study-1-on-street-kerbside-charge-points-in-european-cities.html) — pages 37–39
+  - [Case Study 2: Vehicle-to-Grid Charging System in Oslo Car Park](sections/4-existing-future-technologies/4-2-2-case-study-2-vehicle-to-grid-charging-system-in-oslo-car-park.html) — pages 39–40
+  - [Case Study 3: Wireless Charging in Rotterdam](sections/4-existing-future-technologies/4-2-3-case-study-3-wireless-charging-in-rotterdam.html) — pages 40–41
+  - [Case Study 4: Planning for Dublin’s EV Needs: The Dublin Local Authority EV Infrastructure Strategy](sections/4-existing-future-technologies/4-2-4-case-study-4-planning-for-dublin-s-ev-needs-the-dublin-local-authority-ev-infrastructure-strategy.html) — pages 41–42
+  - [Case Study 5: Rural EV Infrastructure and Innovation: The Dingle Project](sections/4-existing-future-technologies/4-2-5-case-study-5-rural-ev-infrastructure-and-innovation-the-dingle-project.html) — pages 42–43
+  - [Case Study 6: Fingal County Council 'e-Mobility Hubs'](sections/4-existing-future-technologies/4-2-6-case-study-6-fingal-county-council-e-mobility-hubs.html) — pages 43–44
+  - [Case Study 7: En-Route High-Power Charging & Charging Pools in Ireland](sections/4-existing-future-technologies/4-2-7-case-study-7-en-route-high-power-charging-charging-pools-in-ireland.html) — pages 44–45
 - [Strategy structure](sections/strategy-structure/) — pages 15–16
-  - [Strategy structure](sections/strategy-structure/overview.md) — pages 15–16
-- [Infrastructure](sections/infrastructure/) — pages 46–92
-  - [Infrastructure](sections/infrastructure/overview.md) — pages 46–92
+  - [Strategy structure](sections/strategy-structure/overview.html) — pages 15–16
+- [Delivering Infrastructure](sections/5-delivering-infrastructure/) — pages 46–58
+  - [Delivering Infrastructure](sections/5-delivering-infrastructure/overview.html) — pages 46–46
+  - [Infrastructure Designed for Users](sections/5-delivering-infrastructure/5-1-infrastructure-designed-for-users.html) — pages 46–46
+  - [Risks and Dependencies](sections/5-delivering-infrastructure/5-3-risks-and-dependencies.html) — pages 46–46
+  - [What will be delivered](sections/5-delivering-infrastructure/5-2-what-will-be-delivered.html) — pages 46–47
+  - [EV Infrastructure Standards](sections/5-delivering-infrastructure/5-4-ev-infrastructure-standards.html) — pages 48–49
+  - [National Publicly-Accessible Infrastructure Targets](sections/5-delivering-infrastructure/5-5-national-publicly-accessible-infrastructure-targets.html) — pages 49–49
+  - [Existing Exchequer supports for charging infrastructure](sections/5-delivering-infrastructure/5-6-existing-exchequer-supports-for-charging-infrastructure.html) — pages 50–50
+  - [Home charging](sections/5-delivering-infrastructure/5-6-1-home-charging.html) — pages 50–50
+  - [Residential/Neighbourhood Charging](sections/5-delivering-infrastructure/5-6-2-residential-neighbourhood-charging.html) — pages 50–52
+  - [New Infrastructure Supports to deliver for User needs:](sections/5-delivering-infrastructure/5-7-new-infrastructure-supports-to-deliver-for-user-needs.html) — pages 52–52
+  - [Home Charging/Shared Charging](sections/5-delivering-infrastructure/5-7-1-home-charging-shared-charging.html) — pages 52–52
+  - [Top-up charging (Destination and En-route)](sections/5-delivering-infrastructure/5-6-3-top-up-charging-destination-and-en-route.html) — pages 52–52
+  - [Residential Charging](sections/5-delivering-infrastructure/5-7-2-residential-charging.html) — pages 53–53
+  - [Destination Charging](sections/5-delivering-infrastructure/5-7-3-destination-charging.html) — pages 53–54
+  - [En-route charging network](sections/5-delivering-infrastructure/5-8-en-route-charging-network.html) — pages 54–56
+  - [Heavy-duty vehicle charging hubs](sections/5-delivering-infrastructure/5-9-heavy-duty-vehicle-charging-hubs.html) — pages 56–58
+- [Implementation](sections/6-implementation/) — pages 58–92
+  - [Residential Charging](sections/6-implementation/residential-charging.html) — pages 67–68
+  - [Implementation](sections/6-implementation/overview.html) — pages 58–59
+  - [Governmental and Collaborative Structures](sections/6-implementation/6-1-governmental-and-collaborative-structures.html) — pages 59–59
+  - [Zero Emission Vehicles Ireland (ZEVI)](sections/6-implementation/6-2-zero-emission-vehicles-ireland-zevi.html) — pages 59–61
+  - [Public Sector Energy Delivery Group](sections/6-implementation/6-2-1-public-sector-energy-delivery-group.html) — pages 61–61
+  - [Public-Private Infrastructure Stakeholder Group](sections/6-implementation/6-2-3-public-private-infrastructure-stakeholder-group.html) — pages 61–61
+  - [Public Sector EV Infrastructure Delivery Group](sections/6-implementation/6-2-2-public-sector-ev-infrastructure-delivery-group.html) — pages 61–63
+  - [Public-Private Vehicles Stakeholder Group](sections/6-implementation/6-2-4-public-private-vehicles-stakeholder-group.html) — pages 63–63
+  - [What’s Been Achieved Since Publication of the Draft Strategy](sections/6-implementation/6-3-what-s-been-achieved-since-publication-of-the-draft-strategy.html) — pages 64–66
+  - [Overview of Implementation Plan](sections/6-implementation/6-4-overview-of-implementation-plan.html) — pages 68–92

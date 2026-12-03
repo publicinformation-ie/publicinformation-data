@@ -1,0 +1,44 @@
+# Climate Action Plan 2025 - Annex of Actions
+
+> Department of Climate, Energy and the Environment — 17 chapters, 18 sections, 96 source pages.
+> Source: https://assets.gov.ie/static/documents/c18d3b09/DECC_Climate_Action_Plan_2025_Annex_of_Actions__-_Final_Web.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–8
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–8
+- [Research and Innovation](sections/re-research-and-innovation/) — pages 9–10
+  - [Research and Innovation](sections/re-research-and-innovation/overview.html) — pages 9–9
+  - [Action Number](sections/re-research-and-innovation/action-number.html) — pages 10–10
+- [Ensuring a Just Transition to a Climate Neutral Ireland](sections/jt-ensuring-a-just-transition-to-a-climate-neutral-ireland/) — pages 11–13
+  - [Ensuring a Just Transition to a Climate Neutral Ireland](sections/jt-ensuring-a-just-transition-to-a-climate-neutral-ireland/overview.html) — pages 11–13
+- [Delivering a Just Transition in the Midlands Region](sections/jm-delivering-a-just-transition-in-the-midlands-region/) — pages 14–17
+  - [Delivering a Just Transition in the Midlands Region](sections/jm-delivering-a-just-transition-in-the-midlands-region/overview.html) — pages 14–17
+- [Built Environment](sections/be-built-environment/) — pages 18–21
+  - [Built Environment](sections/be-built-environment/overview.html) — pages 18–21
+- [Carbon Pricing and Cross-cutting Policy](sections/cp-carbon-pricing-and-cross-cutting-policy/) — pages 22–23
+  - [Carbon Pricing and Cross-cutting Policy](sections/cp-carbon-pricing-and-cross-cutting-policy/overview.html) — pages 22–23
+- [Electricity](sections/el-electricity/) — pages 24–27
+  - [Electricity](sections/el-electricity/overview.html) — pages 24–27
+- [Industry](sections/in-industry/) — pages 28–31
+  - [Industry](sections/in-industry/overview.html) — pages 28–31
+- [Transport](sections/tr-transport/) — pages 32–46
+  - [Transport](sections/tr-transport/overview.html) — pages 32–46
+- [Agriculture](sections/ag-agriculture/) — pages 47–51
+  - [Agriculture](sections/ag-agriculture/overview.html) — pages 47–51
+- [Land Use, Land Use Change & Forestry](sections/lu-land-use-land-use-change-forestry/) — pages 52–55
+  - [Land Use, Land Use Change & Forestry](sections/lu-land-use-land-use-change-forestry/overview.html) — pages 52–55
+- [The Marine Environment](sections/the-marine-environment/) — pages 56–57
+  - [The Marine Environment](sections/the-marine-environment/overview.html) — pages 56–57
+- [Local Government](sections/lg-local-government/) — pages 58–59
+  - [Local Government](sections/lg-local-government/overview.html) — pages 58–59
+- [The Circular Economy and Other Emissions](sections/ce-the-circular-economy-and-other-emissions/) — pages 60–61
+  - [The Circular Economy and Other Emissions](sections/ce-the-circular-economy-and-other-emissions/overview.html) — pages 60–61
+- [Adaptation](sections/ad-adaptation/) — pages 62–66
+  - [Adaptation](sections/ad-adaptation/overview.html) — pages 62–66
+- [CAP24 Legacy Actions](sections/cap24-legacy-actions/) — pages 67–87
+  - [CAP24 Legacy Actions](sections/cap24-legacy-actions/overview.html) — pages 67–87
+- [CAP23 Legacy Actions](sections/cap23-legacy-actions/) — pages 88–96
+  - [CAP23 Legacy Actions](sections/cap23-legacy-actions/overview.html) — pages 88–96
