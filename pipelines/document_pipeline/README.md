@@ -1,6 +1,6 @@
 # document_pipeline
 
-Turns a curated list of large public-interest PDFs (transport strategies, statutory reviews, policy reports) into per-section Markdown plus extracted figures, packaged as one reproducible bundle per document and published to `public/documents/`. The full data contract both this pipeline and the web repo build against is [`docs/superpowers/specs/2026-08-10-document-bundle-contract.md`](../../docs/superpowers/specs/2026-08-10-document-bundle-contract.md) — read that first for the frontmatter keys, slug rules, `index.json` shape and bundle layout; this file is about running and triaging the pipeline, not the shape of its output.
+Turns a curated list of large public-interest PDFs (transport strategies, statutory reviews, policy reports) into per-section Markdown plus extracted figures, packaged as one reproducible bundle per document and published to `public/documents/`. The full data contract both this pipeline and the web repo build against is [`pipelines/document_pipeline/document-bundle-contract.md`](../../pipelines/document_pipeline/document-bundle-contract.md) — read that first for the frontmatter keys, slug rules, `index.json` shape and bundle layout; this file is about running and triaging the pipeline, not the shape of its output.
 
 The authoritative step order is defined in [`pipeline.json`](pipeline.json). Steps run sequentially; each writes its output to `steps/<step>/output.json`.
 
@@ -54,6 +54,34 @@ documents:
     public_body_id: 1570                          # optional — verify by lookup, never type from memory
     published_date: "2023-01-19"                  # optional, YYYY-MM-DD
 ```
+
+Converter and graphic-page fields, shown with the top-level default (this block is validated by `tests/test_documents.py`):
+
+<!-- converter-example -->
+```yaml
+converter_default: marker                         # required, top level: marker or docling
+documents:
+  - doc_slug: example-plan-2026
+    title: "Example Plan 2026"
+    url: "https://example.org/example-plan-2026.pdf"
+    policy_id: greater-dublin-area-transport-strategy
+    policy_role: primary
+    converter: docling                            # optional — overrides converter_default for this document
+    graphic_pages: [12, 31]                       # optional — 1-based pages to rasterise as images
+```
+
+A document may also override individual options of its own converter's
+`config.json`. The committed corpus uses this for two PDFs whose text layer is
+unusable, where the only recoverable text is OCR of the page image:
+
+```yaml
+  - doc_slug: example-scanned-plan-2026
+    # ... required fields ...
+    converter_options:                            # optional — per-document converter config
+      force_ocr: true                             # Marker: OCR every page instead of reading the text layer
+```
+
+`converter_default` is required (`marker` in the committed file); a document may override it with `converter: marker` or `converter: docling`. Any other value, or a missing default, is process-fatal. `converter_options` sets individual options from that converter's `config.json` for one document only — for example `force_ocr: true` on a PDF whose text layer is obfuscated or whose text extraction scrambles the columns. An unknown option, or one the pipeline manages (`output_format`, `page_range`), is process-fatal. The merged configuration is part of the cache key, but only for the document that sets it: every other document keeps its existing conversion. A document that declares `force_ocr` is treated as fully OCR'd — every page is recorded as an OCR page and exempt from the per-page `ocr_pages` declaration and the text-recall guard. There is no automatic failover: if the chosen converter fails on a document, that document fails. `graphic_pages` is opt-in: a non-empty list of unique positive page numbers, and only pages listed there are rasterised. The classifier's candidate list is a prompt for review, so confirm each page against the candidates before listing it. A page number beyond the PDF's page count is a runtime error in the rasterise step, not a validation error.
 
 `doc_slug` must match `^[a-z0-9]+(-[a-z0-9]+)*$` and is a permanent public identifier — once a document is published, the web repo's URLs and any external links are built from it, so it is never changed. `documents.yml` is the pipeline's only hand-authored input and is validated strictly: a malformed entry is the one condition in this pipeline that is process-fatal (see `documents.py`), because every downstream step is keyed on `doc_slug`.
 
@@ -142,6 +170,22 @@ Every step writes `errors.json` (truncated to `[]` at the start of each run) wit
 | `UnreadablePdf` | PyMuPDF cannot open the downloaded file at all (corrupt download, malformed PDF) | Re-download manually and compare; if the source file is genuinely broken, this document cannot be processed |
 
 A document skipped by any of the four is **not** marked processed, so the next run retries it automatically once `documents.yml` or the source URL is fixed — no `--force` needed for that one document.
+
+The HTML-conversion steps add these. Each step's README has the full table.
+
+| Step | `error_type` | Blocking? | Typical fix |
+|---|---|---|---|
+| `convert_pdfs` | `ConversionFailed` | Yes (no blocks, retried) | Read the message; run `setup_env.py` if the environment is missing; raise `timeout_seconds` for timeouts |
+| `convert_pdfs` | `ConversionUnpositioned` | Yes (nothing cached) | Inspect the named page; a rotated or cropped page may need another converter |
+| `convert_pdfs` | `ConverterVersionMismatch` | Yes (converter skipped) | Re-run `setup_env.py` for that converter |
+| `convert_pdfs` | `InsufficientDiskSpace` | Yes (run stops) | Free space or move `DOCUMENT_PIPELINE_STORE` |
+| `detect_graphic_pages` | `GraphicPageOutOfRange` | Yes | Fix `graphic_pages` in `documents.yml` |
+| `detect_graphic_pages` | `GraphicDetectionFailed` | Yes (no record) | Fix the upstream page data and re-run |
+| `detect_graphic_pages` | `UndeclaredGraphicPage`, `GraphicPageNotCandidate` | No | Add or review the `graphic_pages` declaration |
+| `rasterise_graphic_pages` | `SourcePdfMissing`, `GraphicPageRenderFailed`, `DocumentRasterisationFailed` | Yes (no record, retried) | Run `fetch_pdfs`; check the page against the PDF; re-fetch a bad PDF |
+| `assemble_html` | `CoverageGap`, `TextLoss`, `UndeclaredOcrPage`, `PageCountMismatch`, `ImageMissing`, `AssembleHtmlFailed` | Yes (`publishable: false`) | Review the page; `override.json` (`furniture_pages`, `accepted_text_loss`) or `ocr_pages` in `documents.yml` |
+| `assemble_html` | `ConversionMissing`, `StructureMissing`, `StructureUnpublishable`, `GraphicPagesUnpublishable`, `GraphicPagesMissing` | Yes (upstream; retried each run) | Fix the named upstream step |
+| `assemble_html` | `BoundaryUnmatched`, `EmptySection`, `StaleFurnitureOverride`, `StaleAcceptedTextLoss`, `DeclaredOcrPageNotOcred`, `OcrPageNotScanned` | No | Informational; see [`steps/assemble_html/README.md`](steps/assemble_html/README.md) |
 
 ## Measuring chapter-split accuracy
 
