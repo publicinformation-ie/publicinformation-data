@@ -1891,3 +1891,23 @@ def test_a_line_aligned_with_a_numbered_paged_entry_is_not_joined():
     entries, _flags = _parse_toc_page(page(spans))
 
     assert [entry["title"] for entry in entries] == ["Alpha", "Beta", "Gamma"]
+
+
+# --- a chapter number glued to an all-caps title -------------------------------
+# code-of-practice-fishing-vessels-under-15m prints `2CONSTRUCTION…`,
+# `4MACHINERY…`, `10NAVIGATION…`; without the split the chapter has no alias
+# to match and disappears.
+
+def test_a_number_glued_to_an_all_caps_title_splits():
+    from steps.detect_structure.process import _split_number
+
+    assert _split_number("2CONSTRUCTION, STRUCTURAL STRENGTH") == (
+        "2", "CONSTRUCTION, STRUCTURAL STRENGTH")
+    assert _split_number("10NAVIGATION EQUIPMENT") == ("10", "NAVIGATION EQUIPMENT")
+
+
+def test_a_number_glued_to_a_short_capital_run_is_not_split():
+    from steps.detect_structure.process import _split_number
+
+    assert _split_number("3D Printing") == (None, "3D Printing")
+    assert _split_number("2A Approval") == (None, "2A Approval")

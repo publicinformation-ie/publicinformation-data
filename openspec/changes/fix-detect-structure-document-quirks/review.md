@@ -79,3 +79,32 @@ Residuals, none caused by this change and none fixed by it:
 The audit for `ev-infrastructure-strategy` produced these errors: `Climate
 Action Plan` (matched only below the score floor), `Principle 2` and
 `Principle 5` (titles not printed on their pages), and the two appendices.
+
+## Findings and decisions (2026-12-03)
+
+### In this change
+
+**A heading printed with a column pipe** (`assemble_html/cut.py`). NIF prints
+`1.1 | Introduction`; the cut matcher now reads the pipe as a space on both
+sides. 51 of its 57 `BoundaryUnmatched` sections were this shape. No other
+document's tree changes; a unit test covers it.
+
+**A chapter number glued to an all-caps title** (`NUMBER_PREFIX_RE`). cop-fishing
+prints `2CONSTRUCTION…`, `10NAVIGATION…`; without the split the chapter has no
+number alias and vanishes. Corpus effect: only cop-fishing (135 → 140 nodes:
+chapters 2, 4, 5 and 6 appear; chapter 3 stops binding to `3.2.1 Stability`).
+No gold metric changes. The `(?=[A-Z]{4})` guard keeps `3D` and `2A` out.
+
+### Measured but left out (each needs its own change)
+
+| Finding | Where | Effect | Why out |
+|---|---|---|---|
+| Contents title loop swallows the row below (rule A) | `_parse_toc_page` separate-number loop | cop-fishing would gain chapters 10, 11 and 5 annexes (140 → 158); CAP 2023 TOC entries 129 → 246 | CAP 2023 gold drops 0.96 → 0.94 (recall −0.04): the fuller TOC exposes duplicate titles (`Adaptation` is a section in ch 15 and chapter 22), and the number-aware match (D1) does not restore it |
+| Number-aware occurrence match (D1) | `from_toc` | measured on 6 documents; does not fix CAP 2023 | not worth the surface without A |
+| `Section N:` chapter label (NIF) | `_CHAPTER_LABEL_RE` | NIF's 6 missing chapters return; every NIF section route changes | changes all NIF routes; needs its own diff and parity run |
+| Repeated titles bind by title only | `from_toc` | 15 silent drops in cop-fishing (`General`, `Part A` 4.1/5.1) | needs D1, which is out |
+| Side-by-side headings silently skipped | `from_toc` `if key in used: continue` | 3 NIF sections dropped with no error | at minimum should log; changes error counts only |
+| Two-column ordering by page+y, not column | `assemble_html/cut.py:92,101` | 6 cop-rec bodies in the wrong section; divider pictures leak | moves text in any multi-column document; needs corpus measurement |
+| Empty heading-only sections not written | `assemble_html/process.py:244` | 12 cop-rec + 9 cop-fishing section routes | **publish blocker for 9.2**; its own change, decided separately |
+| Wrong-page outline bookmarks | `resolve_outline_positions` (previous page only) | 3 cop-rec entries (2.4 is 2 pages early, ~2,000 words) | document-specific `override.json` entries are the low-risk route |
+| Missing bookmarks (14 numbered entries) | outline | cop-rec pages 1–38 front-matter lump, appendices inside 11.11 | larger outline work; separate |

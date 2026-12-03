@@ -61,7 +61,10 @@ OVERRIDE_FILENAME = "override.json"
 HEADING_RE = re.compile(r"^(\d{1,2})(?:\.(\d{1,2}))?(?:\.(\d{1,2}))?\s+(\S.*)$")
 # Up to four levels (1.2.3.4). The lookahead stops a deeper number being split
 # mid-number into a digit-led title (`11.7.2` + `1 Craft…`).
-NUMBER_PREFIX_RE = re.compile(r"^(\d{1,2}(?:\.\d{1,2}){0,3})(?!\.?\d)(?:[.\s]+|(?=[A-Z][a-z]))(\S.*)$")
+# An all-caps title can have its number glued straight on (`2CONSTRUCTION`,
+# `10NAVIGATION`); four capitals keep `3D` and `2A` out of the split.
+NUMBER_PREFIX_RE = re.compile(
+    r"^(\d{1,2}(?:\.\d{1,2}){0,3})(?!\.?\d)(?:[.\s]+|(?=[A-Z][a-z])|(?=[A-Z]{4}))(\S.*)$")
 _BOLD_RE = re.compile(r"bold|black|heavy|semib|\bhebo\b|\bcobo\b|\btibo\b", re.IGNORECASE)
 _NON_SLUG_RE = re.compile(r"[^a-z0-9]+")
 

@@ -33,10 +33,10 @@
 
 ## 5. Root-cause the other documents (investigate first; each fix needs a maintainer decision)
 
-- [ ] 5.0 Before proposing any fix in 5.1–5.3, draft gold for that document (same rules as 0.1/0.2: from the printed TOC, `reviewed: false` until the maintainer reviews it), so the proposed fix is judged against it
-- [ ] 5.1 `code-of-practice-recreational-craft` (outline, 161→149, BoundaryUnmatched 24): find which sections dropped and why; write the finding and a proposed fix (or "accept") into `review.md`, and ask before implementing
-- [ ] 5.2 `code-of-practice-fishing-vessels-under-15m` (toc, chapter reshuffle): same deliverable as 5.1
-- [ ] 5.3 `national-investment-framework-for-transport-in-ireland` (BoundaryUnmatched 57): same deliverable as 5.1
+- [x] 5.0 Before proposing any fix in 5.1–5.3, draft gold for that document (same rules as 0.1/0.2: from the printed TOC, `reviewed: false` until the maintainer reviews it), so the proposed fix is judged against it
+- [x] 5.1 `code-of-practice-recreational-craft` (outline, 161→149, BoundaryUnmatched 24): find which sections dropped and why; write the finding and a proposed fix (or "accept") into `review.md`, and ask before implementing
+- [x] 5.2 `code-of-practice-fishing-vessels-under-15m` (toc, chapter reshuffle): same deliverable as 5.1
+- [x] 5.3 `national-investment-framework-for-transport-in-ireland` (BoundaryUnmatched 57): same deliverable as 5.1
 
 ## 6. Hand-back
 

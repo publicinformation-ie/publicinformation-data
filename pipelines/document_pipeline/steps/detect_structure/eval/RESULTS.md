@@ -653,3 +653,16 @@ Implementation (58). Recall 0.62 → 0.75, page attribution 51% → 63%, and the
   them. Grouping front matter is a curation decision, not a parser rule.
 - Three unmatched entries remain (`Climate Action Plan` below the score floor;
   `Principle 2` and `Principle 5` title text not printed on their pages).
+
+### Number glued to an all-caps chapter title — after (2026-12-03)
+
+`NUMBER_PREFIX_RE` now reads a number printed straight against an all-caps
+title as the heading number (`2CONSTRUCTION…`, `10NAVIGATION…`); a short capital
+run (`3D`, `2A`) is left alone. Corpus effect: **one document changed**,
+`code-of-practice-fishing-vessels-under-15m` 135 → 140 nodes — chapters 2, 4, 5
+and 6 appear as chapters and chapter 3 stops binding to `3.2.1 Stability`
+(`3 STABILITY` on p23, `STABILITY` on p24). No gold metric changed; the
+document's own gold is still unreviewed, so it is not scored yet.
+
+`expected.json` is unchanged by this rule (the comparison snapshot counts TOC
+material, which this does not touch).
