@@ -7,7 +7,7 @@
 - [x] 2.2 Rebuild the candidate from cached conversions; account for every new and missing section
 - [x] 2.3 Gold scores unchanged
 - [x] 2.4 Re-seed the web repo, build, re-run route parity; update web validation.md and tasks.md 6.1
-- [ ] 2.5 Ask the maintainer before any publish
+- [x] 2.5 Ask the maintainer before any publish
 
 ## Results (2026-12-03)
 - Tests: document pipeline 848 passed, 4 skipped; root 882 passed, 9 skipped, 1 xfailed; pyright 0.
@@ -20,4 +20,4 @@
 ## Publish (2026-12-03, local, on this branch)
 - Final review run; maintainer decided to list five further heading-only stubs as known defects and publish.
 - Bounded publish: `assemble_html` then `publish_bundles --force` (not the full pipeline): 38 published, 2 held, 1,332 sections, no publish errors.
-- Awaiting maintainer review of the `public/documents` diff before push and merge.
+- Reviewed, merged (PR #41) and live 2026-12-03.
