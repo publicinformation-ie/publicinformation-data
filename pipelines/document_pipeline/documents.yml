@@ -3,8 +3,14 @@
 # permanent public identifier: once a document has been published, never
 # change its slug — the web repo's URLs
 # and any external links are built from it.
+# PDF-to-HTML converter for every document unless it sets its own `converter`
+# (marker or docling). No automatic failover. See README "Adding a document".
+converter_default: marker
+
 documents:
   - doc_slug: gda-transport-strategy-2022-2042
+    ocr_pages: [97, 243]
+    graphic_pages: [146]
     title: "Greater Dublin Area Transport Strategy 2022–2042"
     url: "https://www.nationaltransport.ie/wp-content/uploads/2023/01/Greater-Dublin-Area-Transport-Strategy-2022-42-1.pdf"
     policy_id: greater-dublin-area-transport-strategy
@@ -14,6 +20,7 @@ documents:
     published_date: "2023-01-19"
 
   - doc_slug: sustainable-mobility-policy-action-plan-2026-2030
+    ocr_pages: [2]
     title: "Sustainable Mobility Policy Action Plan 2026-2030"
     url: "https://assets.gov.ie/static/documents/7da21a41/Sustainable_Mobility_Policy_Action_Plan_2026-2030.pdf"
     policy_id: national-sustainable-mobility-policy-nsmp
@@ -23,6 +30,8 @@ documents:
     published_date: "2026-02-26"
 
   - doc_slug: sustainable-mobility-policy-action-plan-2022-2025
+    ocr_pages: [2, 23]
+    graphic_pages: [22]
     title: "Sustainable Mobility Policy Action Plan 2022-2025"
     url: "https://assets.gov.ie/static/documents/sustainable-mobility-policy-action-plan-2022-2025.pdf"
     policy_id: national-sustainable-mobility-policy-nsmp
@@ -56,6 +65,7 @@ documents:
     reports_on: sustainable-mobility-policy-action-plan-2022-2025
 
   - doc_slug: sustainable-mobility-policy-year-three-progress-report
+    ocr_pages: [2]
     title: "National Sustainable Mobility Policy Year Three Progress Report"
     url: "https://assets.gov.ie/static/documents/076637ab/Year_3_Progress_Report_-_FINAL_DRAFT_-_AMENDED_Clean.pdf"
     policy_id: national-sustainable-mobility-policy-nsmp
@@ -67,6 +77,7 @@ documents:
     reports_on: sustainable-mobility-policy-action-plan-2022-2025
 
   - doc_slug: sustainable-mobility-policy-action-plan-2022-2025-final-progress-report
+    ocr_pages: [2, 49]
     title: "National Sustainable Mobility Policy Action Plan 2022-2025 Final Progress Report"
     url: "https://assets.gov.ie/static/documents/87a674c0/National_Sustainable_Mobility_Policy_Action_Plan_2022_-_2025_Final_Progress_Report.pdf"
     policy_id: national-sustainable-mobility-policy-nsmp
@@ -85,6 +96,7 @@ documents:
 
 
   - doc_slug: national-investment-framework-for-transport-in-ireland
+    ocr_pages: [2, 27]
     title: "National Investment Framework for Transport in Ireland"
     url: "https://assets.gov.ie/static/documents/national-investment-framework-for-transport-in-ireland-e0da00c5-441f-44bd-955c-a4bcdac.pdf"
     policy_id: national-investment-framework-for-transport-in-ireland-nifti
@@ -93,6 +105,7 @@ documents:
     public_body_id: 1213
 
   - doc_slug: sustainable-mobility-policy
+    ocr_pages: [2, 71]
     title: "National Sustainable Mobility Policy"
     url: "https://assets.gov.ie/static/documents/sustainable-mobility-policy.pdf"
     policy_id: national-sustainable-mobility-policy-nsmp
@@ -109,6 +122,8 @@ documents:
     public_body_id: 1213
 
   - doc_slug: moving-together-strategy
+    ocr_pages: [176]
+    graphic_pages: [172]
     title: "Moving Together: A Collaborative Approach to Systems Change in Transport 2026–2030"
     url: "https://assets.gov.ie/static/documents/543adefe/The_Moving_Together_Strategy.pdf"
     policy_id: national-demand-management-strategy-moving-together
@@ -126,6 +141,7 @@ documents:
     published_date: "2024-07-31"
 
   - doc_slug: national-roads-2040-final-report
+    graphic_pages: [3]
     title: "National Roads 2040 Final Report"
     url: "https://www.tii.ie/media/zvypdolo/tii-nr2040-final-report-en-april-2023.pdf"
     policy_id: national-roads-2040-nr2040
@@ -134,6 +150,8 @@ documents:
     public_body_id: 1827
 
   - doc_slug: national-cycle-network-plan
+    ocr_pages: [228, 234, 237, 244, 247, 255]
+    graphic_pages: [744, 1055]
     title: "National Cycle Network Plan Report 2023"
     url: "https://assets.gov.ie/static/documents/national-cycle-network-plan-report.pdf"
     policy_id: national-cycle-network-ncn-plan
@@ -142,6 +160,8 @@ documents:
     public_body_id: 1213
 
   - doc_slug: ev-infrastructure-strategy
+    ocr_pages: [2, 91]
+    graphic_pages: [79]
     title: "Electric Vehicle Charging Infrastructure Strategy 2022-2025"
     url: "https://assets.gov.ie/static/documents/ev-infrastructure-strategy.pdf"
     policy_id: electric-vehicle-charging-infrastructure-strategy
@@ -158,6 +178,7 @@ documents:
     public_body_id: 1570
 
   - doc_slug: tii-sustainability-implementation-plan-2026
+    ocr_pages: [11, 12, 44]
     title: "Sustainability Implementation Plan 2026"
     url: "https://www.tii.ie/media/rpkjdxbq/tii-sustainability-implementation-plan-2026.pdf"
     policy_id: tii-sustainability-implementation-plan-sip
@@ -166,6 +187,9 @@ documents:
     public_body_id: 1827
 
   - doc_slug: connecting-ireland-rural-mobility-plan
+    ocr_pages: [1, 2, 23, 48, 96, 112, 120]
+    converter_options:
+      force_ocr: true
     title: "Connecting Ireland Rural Mobility Plan Summary Report"
     url: "https://www.nationaltransport.ie/wp-content/uploads/2021/10/NTA-Connecting-Ireland-Report.pdf"
     policy_id: connecting-ireland-rural-mobility-plan
@@ -174,6 +198,7 @@ documents:
     public_body_id: 1570
 
   - doc_slug: cycleconnects-summary-report
+    ocr_pages: [1]
     title: "CycleConnects: Summary Report"
     url: "https://consult.nationaltransport.ie/sites/default/files/uploads/consultation/3961/CycleConnects%20-%20Summary%20Report.pdf"
     policy_id: cycleconnects-plan
@@ -190,6 +215,8 @@ documents:
     public_body_id: 1570
 
   - doc_slug: emra-regional-spatial-and-economic-strategy
+    converter_options:
+      force_ocr: true
     title: "Regional Spatial & Economic Strategy 2019-2031"
     url: "https://www.emra.ie/rses-download/EMRA-RSES.pdf"
     policy_id: regional-spatial-economic-strategies-rses
@@ -198,6 +225,7 @@ documents:
     public_body_id: 1247
 
   - doc_slug: national-ports-policy
+    ocr_pages: [1, 16, 53, 59]
     title: "National Ports Policy"
     url: "https://assets.gov.ie/static/documents/national-ports-policy.PDF"
     policy_id: national-ports-policy
@@ -212,8 +240,11 @@ documents:
     policy_role: primary
     publisher: "Department of Transport"
     public_body_id: 1213
+    ocr_pages: [72]
 
   - doc_slug: code-of-practice-recreational-craft
+    ocr_pages: [103, 151, 267, 268]
+    graphic_pages: [168]
     title: "Code of Practice: The Safe Operation of Recreational Craft"
     url: "https://assets.gov.ie/static/documents/code-of-practice-for-the-safe-operation-of-recreational-craft-75c0ed13-84cb-40af-a689-.pdf"
     policy_id: code-of-practice-for-safe-operation-of-recreational-craft
@@ -234,6 +265,7 @@ documents:
   # override [2, 283] under this slug in steps/assemble_sections/override.json,
   # then remove `hold`. Adding the override alone does NOT publish it.
   - doc_slug: climate-action-plan-2023
+    ocr_pages: [2, 67, 146, 283]
     title: "Climate Action Plan 2023"
     url: "https://assets.gov.ie/static/documents/climate-action-plan-2023-8b7dba92-f397-4163-8293-3aea656f6b5f.pdf"
     policy_id: climate-action-plan
@@ -241,9 +273,10 @@ documents:
     publisher: "Department of Climate, Energy and the Environment"
     public_body_id: 1198
     published_date: "2022-12-21"
-    hold: "Structure detection collapses it to two chapters; republish once detect_structure handles it."
+    hold: "detect_structure finds all 25 chapters but assigns inconsistent order values, so the published chapter order does not match the printed contents (Glossary and Executive Summary appear after Chapter 1); 61 boundaries are positional. The structure fix is the named detect_structure follow-up."
 
   - doc_slug: climate-action-plan-2024
+    ocr_pages: [414, 415, 416]
     title: "Climate Action Plan 2024"
     url: "https://assets.gov.ie/static/documents/climate-action-plan-2024-8ccbde73-e288-4241-8b26-6b4922389f25.pdf"
     policy_id: climate-action-plan
@@ -253,6 +286,7 @@ documents:
     published_date: "2023-12-20"
 
   - doc_slug: climate-action-plan-2025
+    ocr_pages: [164, 188]
     title: "Climate Action Plan 2025"
     url: "https://assets.gov.ie/static/documents/c491032e/DECC_Climate_Action_Plan_2025_Main_Report_-_Final_Web.pdf"
     policy_id: climate-action-plan
@@ -278,6 +312,7 @@ documents:
   # its 102 rows are exactly the Q4 2023 annex's Delayed rows and no report dates it.
 
   - doc_slug: climate-action-plan-2023-q1-progress-report
+    ocr_pages: [10, 13, 16, 19, 23, 26]
     title: "Climate Action Plan 2023 Progress Report Q1 2023"
     url: "https://assets.gov.ie/static/documents/climate-action-plan-2023-first-progress-report-q1-2023.pdf"
     policy_id: climate-action-plan
@@ -297,6 +332,7 @@ documents:
       Delayed: 9
 
   - doc_slug: climate-action-plan-2023-q2-progress-report
+    ocr_pages: [1, 11, 14, 17, 21, 24, 27]
     title: "Climate Action Plan Progress Report Q2 2023"
     url: "https://assets.gov.ie/static/documents/climate-action-plan-2023-second-progress-report-q2-2023-299c641b-c5ca-4044-ab0c-9d7901.pdf"
     policy_id: climate-action-plan
@@ -316,6 +352,7 @@ documents:
       Delayed: 24
 
   - doc_slug: climate-action-plan-2023-q3-progress-report
+    ocr_pages: [1, 11, 14, 17, 21, 25]
     title: "Climate Action Plan Progress Report Q3 2023"
     url: "https://assets.gov.ie/static/documents/climate-action-plan-2023-third-progress-report-q3-2023.pdf"
     policy_id: climate-action-plan
@@ -335,6 +372,7 @@ documents:
       Delayed: 42
 
   - doc_slug: climate-action-plan-2023-q4-progress-report
+    ocr_pages: [17, 24]
     title: "Climate Action Plan Progress Report Q4 2023"
     url: "https://assets.gov.ie/static/documents/climate-action-plan-2023-fourth-progress-report-q4-2023.pdf"
     policy_id: climate-action-plan
@@ -354,6 +392,7 @@ documents:
       Delayed: 102
 
   - doc_slug: climate-action-plan-2024-q1-q2-progress-report
+    ocr_pages: [1, 13, 16, 19, 22, 25, 28, 31]
     title: "Climate Action Plan Progress Report Q1 and Q2 2024"
     url: "https://assets.gov.ie/static/documents/climate-action-plan-2024-q1-and-q2-progress-report.pdf"
     policy_id: climate-action-plan
@@ -382,6 +421,7 @@ documents:
     public_body_id: 1212
     published_date: "2025-04-16"
     role: report
+    ocr_pages: [1, 14, 17, 20, 23, 26, 29, 32, 37]
     reports_on: [climate-action-plan-2024-annex-of-actions, climate-action-plan-2023-annex-of-actions]
     status_source: annex
     status_annex:
@@ -412,9 +452,10 @@ documents:
       Delayed: 56
     # Pages that are full-page images with no text layer; extract_pages OCRs exactly these.
     # Other image pages already covered by a figure are deliberately left out (chart OCR is noise).
-    ocr_pages: [1, 20, 24]
+    ocr_pages: [1, 2, 8, 11, 14, 17, 20, 22, 24, 25]
 
   - doc_slug: climate-action-plan-2025-q2-q3-progress-report
+    ocr_pages: [29]
     title: "Climate Action Plan 2025 Q2 & Q3 Progress Report"
     url: "https://assets.gov.ie/static/documents/7fcc6188/Climate_Action_Plan_2025_Q2_and_Q3_Progress_Report_.pdf"
     policy_id: climate-action-plan
@@ -445,7 +486,7 @@ documents:
       sha256: "34f8838c6060acc6c49ea5c8dffdce9c8e3e9692d3e877d431886a6eb01033b9"
     # Pages that are full-page images with no text layer; extract_pages OCRs exactly these.
     # Other image pages already covered by a figure are deliberately left out (chart OCR is noise).
-    ocr_pages: [1, 4, 6, 7, 9, 10, 11, 12, 13, 15, 16, 18, 19, 20, 21, 23]
+    ocr_pages: [1, 4, 6, 7, 9, 10, 11, 12, 13, 15, 16, 18, 19, 20, 21, 23, 24]
 
   # Legacy-actions report: 74 actions carried over from CAP23, CAP24 and CAP25
   # (10 complete, 64 delayed). It lists all three annexes because its workbook
@@ -453,6 +494,7 @@ documents:
   # text layer except page 27, a decorative back cover whose only content is the
   # department/gov.ie logo baked into an image; the cover (page 1) has live text.
   - doc_slug: climate-action-plan-2026-q1-q2-legacy-progress-report
+    ocr_pages: [27]
     title: "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions"
     url: "https://assets.gov.ie/static/documents/e23ebb44/Climate_Action_Plan_Q1__Q2_2026_Progress_Report_on_Legacy_Actions.pdf"
     policy_id: climate-action-plan
@@ -472,6 +514,8 @@ documents:
       Delayed: 64
 
   - doc_slug: climate-action-plan-2023-annex-of-actions
+    ocr_pages: [22, 44, 102]
+    graphic_pages: [3, 5, 6, 7, 77]
     title: "Climate Action Plan 2023 - Annex of Actions"
     url: "https://assets.gov.ie/static/documents/climate-action-plan-2023-annex-of-actions-d0711ef4-d42d-4997-98bb-facab5bdfd60.pdf"
     policy_id: climate-action-plan
@@ -488,9 +532,11 @@ documents:
         corrected: BE/23/38
         text_starts: "Publish a review of relevant sources"
         evidence: "The Q4 2023 XLSX annex lists BE/23/38 with this row's text (Publish a review of relevant sources ...); the PDF repeats the BE/23/36 printed on the row above."
-    hold: "Structure detection finds no level-1 chapter (InvalidStructure); republish the bundle once detect_structure handles it."
+    hold: "detect_structure follows the printed contents and finds 19 of 21 chapters in order, but Research (RE) and Electricity (EL) are missing; 19 boundaries are positional. The structure fix is the named detect_structure follow-up."
 
   - doc_slug: climate-action-plan-2024-annex-of-actions
+    ocr_pages: [92]
+    graphic_pages: [6]
     title: "Climate Action Plan 2024 - Annex of Actions"
     url: "https://assets.gov.ie/static/documents/climate-action-plan-2024-annex-of-actions-e61eb692-dbcb-489a-a9aa-7b7d6155b4c2.pdf"
     policy_id: climate-action-plan
@@ -503,6 +549,7 @@ documents:
     action_table_layout: [action_number_header, carry_header]
 
   - doc_slug: climate-action-plan-2025-annex-of-actions
+    ocr_pages: [95, 96]
     title: "Climate Action Plan 2025 - Annex of Actions"
     url: "https://assets.gov.ie/static/documents/c18d3b09/DECC_Climate_Action_Plan_2025_Annex_of_Actions__-_Final_Web.pdf"
     policy_id: climate-action-plan
@@ -513,4 +560,3 @@ documents:
     role: plan
     expected_action_count: 82
     action_table_layout: [action_number_header, carry_header]
-    hold: "Structure detection finds no level-1 chapter (InvalidStructure); republish the bundle once detect_structure handles it."
