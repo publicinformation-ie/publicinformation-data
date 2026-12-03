@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "long_block_words": 8,
+  "label_max_words": 3,
+  "area_grid": 60,
+  "text_gate": {
+    "max_text_blocks": 4,
+    "max_body_share": 0.3
+  },
+  "vector": {
+    "min_drawings": 300,
+    "min_area_share": 0.3,
+    "min_labels": 10
+  }
+}
