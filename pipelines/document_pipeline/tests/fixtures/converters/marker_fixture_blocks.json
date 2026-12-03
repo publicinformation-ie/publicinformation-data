@@ -1,0 +1,386 @@
+{
+ "converter": "marker",
+ "converter_version": "fixture",
+ "config_sha256": "fixture",
+ "page_count": 4,
+ "pages": [
+  {
+   "page": 1,
+   "width": 595.0,
+   "height": 842.0,
+   "ocr": false
+  },
+  {
+   "page": 2,
+   "width": 595.0,
+   "height": 842.0,
+   "ocr": false
+  },
+  {
+   "page": 3,
+   "width": 595.0,
+   "height": 842.0,
+   "ocr": false
+  },
+  {
+   "page": 4,
+   "width": 595.0,
+   "height": 842.0,
+   "ocr": false
+  }
+ ],
+ "blocks": [
+  {
+   "id": "/page/0/SectionHeader/0",
+   "page": 1,
+   "bbox": [
+    72.0,
+    94.32,
+    373.39,
+    127.37
+   ],
+   "type": "SectionHeader",
+   "html": "<h2>Fixture Transport Strategy</h2>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/0/Text/1",
+   "page": 1,
+   "bbox": [
+    72.0,
+    147.1,
+    229.39,
+    163.59
+   ],
+   "type": "Text",
+   "html": "<p>A deterministic test document</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/1/PageHeader/0",
+   "page": 2,
+   "bbox": [
+    72.0,
+    31.4,
+    164.92,
+    42.39
+   ],
+   "type": "PageHeader",
+   "html": "<p>Fixture Transport Strategy</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": true,
+   "level": null
+  },
+  {
+   "id": "/page/1/PageFooter/1",
+   "page": 2,
+   "bbox": [
+    72.0,
+    791.4,
+    76.45,
+    802.39
+   ],
+   "type": "PageFooter",
+   "html": "<p>2</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": true,
+   "level": null
+  },
+  {
+   "id": "/page/1/SectionHeader/2",
+   "page": 2,
+   "bbox": [
+    72.0,
+    70.74,
+    199.03,
+    95.53
+   ],
+   "type": "SectionHeader",
+   "html": "<h2>1 First Chapter</h2>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/1/SectionHeader/3",
+   "page": 2,
+   "bbox": [
+    72.0,
+    115.02,
+    177.01,
+    134.3
+   ],
+   "type": "SectionHeader",
+   "html": "<h2>1.1 Introduction</h2>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/1/Text/4",
+   "page": 2,
+   "bbox": [
+    72.0,
+    159.25,
+    364.88,
+    200.99
+   ],
+   "type": "Text",
+   "html": "<p>Walking is the most universally available mode of transport, and improving the pedestrian environment therefore improves accessi- bility for every other mode as well.</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/1/Text/5",
+   "page": 2,
+   "bbox": [
+    72.0,
+    219.25,
+    229.84,
+    232.99
+   ],
+   "type": "Text",
+   "html": "<p>2.4 million trips are made each day.</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/1/Text/6",
+   "page": 2,
+   "bbox": [
+    84.0,
+    249.25,
+    159.75,
+    290.99
+   ],
+   "type": "Text",
+   "html": "<p>• Walking • Cycling • Public transport</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/2/PageHeader/0",
+   "page": 3,
+   "bbox": [
+    72.0,
+    31.4,
+    164.92,
+    42.39
+   ],
+   "type": "PageHeader",
+   "html": "<p>Fixture Transport Strategy</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": true,
+   "level": null
+  },
+  {
+   "id": "/page/2/PageFooter/1",
+   "page": 3,
+   "bbox": [
+    72.0,
+    791.4,
+    76.45,
+    802.39
+   ],
+   "type": "PageFooter",
+   "html": "<p>3</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": true,
+   "level": null
+  },
+  {
+   "id": "/page/2/SectionHeader/2",
+   "page": 3,
+   "bbox": [
+    72.0,
+    75.02,
+    122.57,
+    94.3
+   ],
+   "type": "SectionHeader",
+   "html": "<h2>Figures</h2>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/2/Text/3",
+   "page": 3,
+   "bbox": [
+    72.0,
+    305.33,
+    183.04,
+    317.69
+   ],
+   "type": "Text",
+   "html": "<p>Figure 1.1 A vector diagram</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/2/Text/5",
+   "page": 3,
+   "bbox": [
+    72.0,
+    485.33,
+    173.54,
+    497.69
+   ],
+   "type": "Text",
+   "html": "<p>Figure 1.2 A raster image</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/3/PageHeader/0",
+   "page": 4,
+   "bbox": [
+    72.0,
+    31.4,
+    164.92,
+    42.39
+   ],
+   "type": "PageHeader",
+   "html": "<p>Fixture Transport Strategy</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": true,
+   "level": null
+  },
+  {
+   "id": "/page/3/PageFooter/1",
+   "page": 4,
+   "bbox": [
+    72.0,
+    791.4,
+    76.45,
+    802.39
+   ],
+   "type": "PageFooter",
+   "html": "<p>4</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": true,
+   "level": null
+  },
+  {
+   "id": "/page/3/SectionHeader/2",
+   "page": 4,
+   "bbox": [
+    72.0,
+    70.74,
+    225.04,
+    95.53
+   ],
+   "type": "SectionHeader",
+   "html": "<h2>2 Second Chapter</h2>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/3/SectionHeader/3",
+   "page": 4,
+   "bbox": [
+    72.0,
+    115.02,
+    152.91,
+    134.3
+   ],
+   "type": "SectionHeader",
+   "html": "<h2>2.1 Methods</h2>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/3/Text/4",
+   "page": 4,
+   "bbox": [
+    80.0,
+    169.25,
+    270.68,
+    182.99
+   ],
+   "type": "Text",
+   "html": "<p>Mode Share</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/3/Text/5",
+   "page": 4,
+   "bbox": [
+    80.0,
+    199.25,
+    264.01,
+    212.99
+   ],
+   "type": "Text",
+   "html": "<p>Walk 25%</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/3/Text/6",
+   "page": 4,
+   "bbox": [
+    80.0,
+    229.25,
+    264.01,
+    242.99
+   ],
+   "type": "Text",
+   "html": "<p>Cycle 10%</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  },
+  {
+   "id": "/page/3/Text/7",
+   "page": 4,
+   "bbox": [
+    72.0,
+    260.33,
+    159.54,
+    272.69
+   ],
+   "type": "Text",
+   "html": "<p>Table 2.1 Mode share</p>",
+   "images": [],
+   "ocr": false,
+   "furniture": false,
+   "level": null
+  }
+ ]
+}

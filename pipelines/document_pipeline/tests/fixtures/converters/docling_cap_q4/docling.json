@@ -1,0 +1,7866 @@
+{
+ "schema_name": "DoclingDocument",
+ "version": "1.12.0",
+ "name": "climate-action-plan-2025-q4-progress-report",
+ "origin": {
+  "mimetype": "application/pdf",
+  "binary_hash": 16629677031359624073,
+  "filename": "climate-action-plan-2025-q4-progress-report.pdf"
+ },
+ "furniture": {
+  "self_ref": "#/furniture",
+  "children": [],
+  "content_layer": "furniture",
+  "name": "_root_",
+  "label": "unspecified"
+ },
+ "body": {
+  "self_ref": "#/body",
+  "children": [
+   {
+    "$ref": "#/texts/0"
+   },
+   {
+    "$ref": "#/tables/0"
+   },
+   {
+    "$ref": "#/texts/1"
+   },
+   {
+    "$ref": "#/tables/1"
+   },
+   {
+    "$ref": "#/texts/2"
+   },
+   {
+    "$ref": "#/tables/2"
+   },
+   {
+    "$ref": "#/texts/3"
+   },
+   {
+    "$ref": "#/texts/4"
+   },
+   {
+    "$ref": "#/texts/5"
+   },
+   {
+    "$ref": "#/pictures/0"
+   },
+   {
+    "$ref": "#/pictures/1"
+   },
+   {
+    "$ref": "#/texts/36"
+   },
+   {
+    "$ref": "#/texts/37"
+   },
+   {
+    "$ref": "#/pictures/2"
+   },
+   {
+    "$ref": "#/texts/39"
+   },
+   {
+    "$ref": "#/texts/40"
+   },
+   {
+    "$ref": "#/texts/41"
+   },
+   {
+    "$ref": "#/pictures/3"
+   },
+   {
+    "$ref": "#/pictures/4"
+   },
+   {
+    "$ref": "#/texts/66"
+   },
+   {
+    "$ref": "#/groups/0"
+   },
+   {
+    "$ref": "#/pictures/5"
+   },
+   {
+    "$ref": "#/pictures/6"
+   },
+   {
+    "$ref": "#/texts/77"
+   },
+   {
+    "$ref": "#/pictures/7"
+   },
+   {
+    "$ref": "#/groups/1"
+   },
+   {
+    "$ref": "#/texts/79"
+   },
+   {
+    "$ref": "#/groups/2"
+   },
+   {
+    "$ref": "#/texts/81"
+   },
+   {
+    "$ref": "#/texts/82"
+   },
+   {
+    "$ref": "#/groups/3"
+   },
+   {
+    "$ref": "#/pictures/8"
+   },
+   {
+    "$ref": "#/pictures/9"
+   },
+   {
+    "$ref": "#/pictures/10"
+   },
+   {
+    "$ref": "#/texts/84"
+   },
+   {
+    "$ref": "#/groups/4"
+   },
+   {
+    "$ref": "#/texts/86"
+   },
+   {
+    "$ref": "#/groups/5"
+   },
+   {
+    "$ref": "#/pictures/11"
+   },
+   {
+    "$ref": "#/pictures/12"
+   },
+   {
+    "$ref": "#/pictures/13"
+   },
+   {
+    "$ref": "#/pictures/14"
+   },
+   {
+    "$ref": "#/texts/119"
+   },
+   {
+    "$ref": "#/texts/120"
+   },
+   {
+    "$ref": "#/pictures/15"
+   },
+   {
+    "$ref": "#/pictures/16"
+   },
+   {
+    "$ref": "#/pictures/17"
+   },
+   {
+    "$ref": "#/texts/121"
+   },
+   {
+    "$ref": "#/texts/122"
+   },
+   {
+    "$ref": "#/groups/7"
+   },
+   {
+    "$ref": "#/texts/124"
+   },
+   {
+    "$ref": "#/groups/8"
+   }
+  ],
+  "content_layer": "body",
+  "name": "_root_",
+  "label": "unspecified"
+ },
+ "key_value_items": [],
+ "form_items": [],
+ "texts": [
+  {
+   "self_ref": "#/texts/0",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 106.33333333333333,
+      "t": 744.92,
+      "r": 334.66666666666663,
+      "b": 732.92,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      53
+     ]
+    }
+   ],
+   "orig": "Table 1 Delivery by Department on new Q4 2025 actions",
+   "text": "Table 1 Delivery by Department on new Q4 2025 actions"
+  },
+  {
+   "self_ref": "#/texts/1",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 106.33333333333333,
+      "t": 499.2533333333333,
+      "r": 472.3333333333333,
+      "b": 487.58666666666664,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      85
+     ]
+    }
+   ],
+   "orig": "Table 2 Delivery by Department on delayed Q1, Q2 & Q3 CAP 2025 actions due in Q4 2025",
+   "text": "Table 2 Delivery by Department on delayed Q1, Q2 & Q3 CAP 2025 actions due in Q4 2025"
+  },
+  {
+   "self_ref": "#/texts/2",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 106.33333333333333,
+      "t": 320.91999999999996,
+      "r": 420.6666666666667,
+      "b": 308.91999999999996,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      77
+     ]
+    }
+   ],
+   "orig": "Table 3 Delivery by Department on legacy actions due for reporting in Q4 2025",
+   "text": "Table 3 Delivery by Department on legacy actions due for reporting in Q4 2025"
+  },
+  {
+   "self_ref": "#/texts/3",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "furniture",
+   "label": "page_footer",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 515.3333333333334,
+      "t": 61.25333333333333,
+      "r": 525.3333333333334,
+      "b": 47.25333333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      1
+     ]
+    }
+   ],
+   "orig": "4",
+   "text": "4"
+  },
+  {
+   "self_ref": "#/texts/4",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "section_header",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 79.104,
+      "t": 781.5659999999999,
+      "r": 190.23199999999997,
+      "b": 759.966,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      13
+     ]
+    }
+   ],
+   "orig": "2 Agriculture",
+   "text": "2 Agriculture",
+   "level": 1
+  },
+  {
+   "self_ref": "#/texts/5",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 72.024,
+      "t": 743.104,
+      "r": 523.468,
+      "b": 599.1039999999999,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      574
+     ]
+    }
+   ],
+   "orig": "Agriculture was responsible for 36.2% of national emissions in 2024, making it the largest GHG emitting sector in Ireland. There are additional agriculture-related emissions from grasslands used for farming, which are accounted for within LULUCF emissions. In 2024, agricultural emissions were 20.45 MtCO2eq, a decrease of 1.3% on 2023 levels. This decrease was driven in large by reductions in overall cattle numbers. In 2024, methane (CH4) emissions contributed 71.2% to the Agriculture sector, originating from enteric fermentation, manure management and fuel combustion.",
+   "text": "Agriculture was responsible for 36.2% of national emissions in 2024, making it the largest GHG emitting sector in Ireland. There are additional agriculture-related emissions from grasslands used for farming, which are accounted for within LULUCF emissions. In 2024, agricultural emissions were 20.45 MtCO2eq, a decrease of 1.3% on 2023 levels. This decrease was driven in large by reductions in overall cattle numbers. In 2024, methane (CH4) emissions contributed 71.2% to the Agriculture sector, originating from enteric fermentation, manure management and fuel combustion."
+  },
+  {
+   "self_ref": "#/texts/6",
+   "parent": {
+    "$ref": "#/pictures/0"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "caption",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 65.904,
+      "t": 382.133,
+      "r": 268.19000000000005,
+      "b": 371.333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      52
+     ]
+    }
+   ],
+   "orig": "Figure 1: Agriculture sector emissions share in 2024",
+   "text": "Figure 1: Agriculture sector emissions share in 2024"
+  },
+  {
+   "self_ref": "#/texts/7",
+   "parent": {
+    "$ref": "#/pictures/0"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 141.66666666666669,
+      "t": 514.5866666666666,
+      "r": 206.0,
+      "b": 498.91999999999996,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      11
+     ]
+    }
+   ],
+   "orig": "Agriculture",
+   "text": "Agriculture"
+  },
+  {
+   "self_ref": "#/texts/8",
+   "parent": {
+    "$ref": "#/pictures/0"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 159.66666666666669,
+      "t": 498.58666666666664,
+      "r": 188.33333333333331,
+      "b": 483.91999999999996,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      3
+     ]
+    }
+   ],
+   "orig": "36%",
+   "text": "36%"
+  },
+  {
+   "self_ref": "#/texts/9",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 391.0,
+      "t": 582.92,
+      "r": 488.33333333333337,
+      "b": 562.2533333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      13
+     ]
+    }
+   ],
+   "orig": "Gap to Target",
+   "text": "Gap to Target"
+  },
+  {
+   "self_ref": "#/texts/10",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 365.6666666666667,
+      "t": 550.2533333333333,
+      "r": 375.6666666666667,
+      "b": 538.5866666666666,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      2
+     ]
+    }
+   ],
+   "orig": "22",
+   "text": "22"
+  },
+  {
+   "self_ref": "#/texts/11",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 365.6666666666667,
+      "t": 536.92,
+      "r": 375.6666666666667,
+      "b": 523.92,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      1
+     ]
+    }
+   ],
+   "orig": "2",
+   "text": "2"
+  },
+  {
+   "self_ref": "#/texts/12",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 429.6666666666667,
+      "t": 537.5866666666666,
+      "r": 451.0,
+      "b": 528.92,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      5
+     ]
+    }
+   ],
+   "orig": "21.15",
+   "text": "21.15"
+  },
+  {
+   "self_ref": "#/texts/13",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 479.33333333333337,
+      "t": 528.2533333333333,
+      "r": 504.33333333333337,
+      "b": 519.2533333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      5
+     ]
+    }
+   ],
+   "orig": "21.63",
+   "text": "21.63"
+  },
+  {
+   "self_ref": "#/texts/14",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 366.6666666666667,
+      "t": 518.5866666666666,
+      "r": 376.6666666666667,
+      "b": 509.2533333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      1
+     ]
+    }
+   ],
+   "orig": "2",
+   "text": "2"
+  },
+  {
+   "self_ref": "#/texts/15",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 374.6666666666667,
+      "t": 518.2533333333333,
+      "r": 399.6666666666667,
+      "b": 508.58666666666664,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      4
+     ]
+    }
+   ],
+   "orig": "20.4",
+   "text": "20.4"
+  },
+  {
+   "self_ref": "#/texts/16",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 444.3333333333333,
+      "t": 511.91999999999996,
+      "r": 465.6666666666667,
+      "b": 502.91999999999996,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      5
+     ]
+    }
+   ],
+   "orig": "20.19",
+   "text": "20.19"
+  },
+  {
+   "self_ref": "#/texts/17",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 366.3333333333333,
+      "t": 504.58666666666664,
+      "r": 375.0,
+      "b": 493.58666666666664,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      2
+     ]
+    }
+   ],
+   "orig": "20",
+   "text": "20"
+  },
+  {
+   "self_ref": "#/texts/18",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 385.6666666666667,
+      "t": 506.2533333333333,
+      "r": 403.0,
+      "b": 496.91999999999996,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      4
+     ]
+    }
+   ],
+   "orig": "20.4",
+   "text": "20.4"
+  },
+  {
+   "self_ref": "#/texts/19",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 480.33333333333337,
+      "t": 499.58666666666664,
+      "r": 501.0,
+      "b": 491.2533333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      5
+     ]
+    }
+   ],
+   "orig": "18.03",
+   "text": "18.03"
+  },
+  {
+   "self_ref": "#/texts/20",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 366.3333333333333,
+      "t": 489.2533333333333,
+      "r": 375.0,
+      "b": 478.2533333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      2
+     ]
+    }
+   ],
+   "orig": "18",
+   "text": "18"
+  },
+  {
+   "self_ref": "#/texts/21",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 365.0,
+      "t": 474.58666666666664,
+      "r": 376.3333333333333,
+      "b": 430.5866666666666,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      8
+     ]
+    }
+   ],
+   "orig": "12 14 16",
+   "text": "12 14 16"
+  },
+  {
+   "self_ref": "#/texts/22",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 385.6666666666667,
+      "t": 439.91999999999996,
+      "r": 417.6666666666667,
+      "b": 424.25333333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      4
+     ]
+    }
+   ],
+   "orig": "20.4",
+   "text": "20.4"
+  },
+  {
+   "self_ref": "#/texts/23",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 431.3333333333333,
+      "t": 439.5866666666666,
+      "r": 452.6666666666667,
+      "b": 424.5866666666666,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      2
+     ]
+    }
+   ],
+   "orig": "20",
+   "text": "20"
+  },
+  {
+   "self_ref": "#/texts/24",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 467.0,
+      "t": 439.5866666666666,
+      "r": 499.33333333333337,
+      "b": 424.25333333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      5
+     ]
+    }
+   ],
+   "orig": "17.25",
+   "text": "17.25"
+  },
+  {
+   "self_ref": "#/texts/25",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 366.3333333333333,
+      "t": 426.91999999999996,
+      "r": 375.0,
+      "b": 416.25333333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      2
+     ]
+    }
+   ],
+   "orig": "10",
+   "text": "10"
+  },
+  {
+   "self_ref": "#/texts/26",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 386.6666666666667,
+      "t": 426.25333333333333,
+      "r": 416.0,
+      "b": 418.25333333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "MtCO2Eq",
+   "text": "MtCO2Eq"
+  },
+  {
+   "self_ref": "#/texts/27",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 427.6666666666667,
+      "t": 426.25333333333333,
+      "r": 456.6666666666667,
+      "b": 418.25333333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "MtCO2Eq",
+   "text": "MtCO2Eq"
+  },
+  {
+   "self_ref": "#/texts/28",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 468.3333333333333,
+      "t": 426.25333333333333,
+      "r": 497.33333333333337,
+      "b": 418.25333333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "MtCO2Eq",
+   "text": "MtCO2Eq"
+  },
+  {
+   "self_ref": "#/texts/29",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 435.3333333333333,
+      "t": 399.91999999999996,
+      "r": 455.3333333333333,
+      "b": 390.5866666666666,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      4
+     ]
+    }
+   ],
+   "orig": "2025",
+   "text": "2025"
+  },
+  {
+   "self_ref": "#/texts/30",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 487.0,
+      "t": 399.91999999999996,
+      "r": 507.33333333333337,
+      "b": 390.5866666666666,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      4
+     ]
+    }
+   ],
+   "orig": "2030",
+   "text": "2030"
+  },
+  {
+   "self_ref": "#/texts/31",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 391.3333333333333,
+      "t": 396.5866666666666,
+      "r": 411.3333333333333,
+      "b": 387.25333333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      4
+     ]
+    }
+   ],
+   "orig": "2024",
+   "text": "2024"
+  },
+  {
+   "self_ref": "#/texts/32",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 435.3333333333333,
+      "t": 391.5866666666666,
+      "r": 463.6666666666667,
+      "b": 384.25333333333333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      10
+     ]
+    }
+   ],
+   "orig": "Indicative",
+   "text": "Indicative"
+  },
+  {
+   "self_ref": "#/texts/33",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 487.33333333333337,
+      "t": 391.5866666666666,
+      "r": 507.33333333333337,
+      "b": 383.5866666666666,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      6
+     ]
+    }
+   ],
+   "orig": "Target",
+   "text": "Target"
+  },
+  {
+   "self_ref": "#/texts/34",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 391.6666666666667,
+      "t": 378.91999999999996,
+      "r": 467.6666666666667,
+      "b": 369.5866666666666,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      21
+     ]
+    }
+   ],
+   "orig": "EPA Projections (WAM)",
+   "text": "EPA Projections (WAM)"
+  },
+  {
+   "self_ref": "#/texts/35",
+   "parent": {
+    "$ref": "#/pictures/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 392.3333333333333,
+      "t": 368.5866666666666,
+      "r": 467.3333333333333,
+      "b": 359.91999999999996,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      21
+     ]
+    }
+   ],
+   "orig": "EPA Projections (WEM)",
+   "text": "EPA Projections (WEM)"
+  },
+  {
+   "self_ref": "#/texts/36",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 72.024,
+      "t": 352.58648,
+      "r": 280.11850208,
+      "b": 260.13847999999996,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      187
+     ]
+    }
+   ],
+   "orig": "At the end of Q4, one CAP25 Agriculture Action remains outstanding in relation to the challenge of securing access to, and cost of, feed in the organic livestock sector' (see case study).",
+   "text": "At the end of Q4, one CAP25 Agriculture Action remains outstanding in relation to the challenge of securing access to, and cost of, feed in the organic livestock sector' (see case study)."
+  },
+  {
+   "self_ref": "#/texts/37",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 72.024,
+      "t": 241.58648000000005,
+      "r": 280.11850208,
+      "b": 109.50847999999996,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      253
+     ]
+    }
+   ],
+   "orig": "CAP25 Q2 Action AG/25/4, Publish Action Plan on Reducing Age of Slaughter, has been completed. Minister Heydon launched the 'Improved Liveweight Performance Action Plan,' to enhance economic and environmental sustainability across Ireland's beef sector.",
+   "text": "CAP25 Q2 Action AG/25/4, Publish Action Plan on Reducing Age of Slaughter, has been completed. Minister Heydon launched the 'Improved Liveweight Performance Action Plan,' to enhance economic and environmental sustainability across Ireland's beef sector."
+  },
+  {
+   "self_ref": "#/texts/38",
+   "parent": {
+    "$ref": "#/pictures/2"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "caption",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 362.11,
+      "t": 349.853,
+      "r": 506.0019999999999,
+      "b": 339.05300000000005,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      37
+     ]
+    }
+   ],
+   "orig": "Figure 2: Gap to Target - Agriculture",
+   "text": "Figure 2: Gap to Target - Agriculture"
+  },
+  {
+   "self_ref": "#/texts/39",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 315.43,
+      "t": 325.58648000000005,
+      "r": 523.5265379200001,
+      "b": 213.33848,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      249
+     ]
+    }
+   ],
+   "orig": "One Agricultural Action from CAP24 has yet to be completed: Development of ecosystem services through the creation of a carbon farming framework. While delayed, significant work has been done in this area, and its publication is expected in Q2 2026.",
+   "text": "One Agricultural Action from CAP24 has yet to be completed: Development of ecosystem services through the creation of a carbon farming framework. While delayed, significant work has been done in this area, and its publication is expected in Q2 2026."
+  },
+  {
+   "self_ref": "#/texts/40",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 315.43,
+      "t": 200.78647999999998,
+      "r": 523.552,
+      "b": 108.30848000000003,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      210
+     ]
+    }
+   ],
+   "orig": "As in Q3, the total tillage crop area remains at 335,266 hectares, 24,734 hectares short of the 2025 target of 360,000 hectares. Organic farming also remained at 248,000 hectares, with a 2025 target of 250,000.",
+   "text": "As in Q3, the total tillage crop area remains at 335,266 hectares, 24,734 hectares short of the 2025 target of 360,000 hectares. Organic farming also remained at 248,000 hectares, with a 2025 target of 250,000."
+  },
+  {
+   "self_ref": "#/texts/41",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "furniture",
+   "label": "page_footer",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 517.3,
+      "t": 57.98112000000003,
+      "r": 523.43824,
+      "b": 48.079032928176844,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      1
+     ]
+    }
+   ],
+   "orig": "5",
+   "text": "5"
+  },
+  {
+   "self_ref": "#/texts/42",
+   "parent": {
+    "$ref": "#/pictures/3"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "section_header",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 130.33793131510419,
+      "t": 823.5049196624756,
+      "r": 389.3342692057292,
+      "b": 760.7317358398437,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      36
+     ]
+    }
+   ],
+   "orig": "Making Family Farms More Sustainable",
+   "text": "Making Family Farms More Sustainable",
+   "level": 1
+  },
+  {
+   "self_ref": "#/texts/43",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "section_header",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 196.21219889322916,
+      "t": 741.038183186849,
+      "r": 381.1511637369792,
+      "b": 720.5240738932291,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      29
+     ]
+    }
+   ],
+   "orig": "2025 and 2030 Tillage Targets",
+   "text": "2025 and 2030 Tillage Targets",
+   "level": 1
+  },
+  {
+   "self_ref": "#/texts/44",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 91.468017578125,
+      "t": 719.2932287597656,
+      "r": 129.11046346028644,
+      "b": 704.9333451334635,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "500,000",
+   "text": "500,000"
+  },
+  {
+   "self_ref": "#/texts/45",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 91.87717692057292,
+      "t": 696.3174190266927,
+      "r": 128.70130411783856,
+      "b": 681.5472570800781,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "400,000",
+   "text": "400,000"
+  },
+  {
+   "self_ref": "#/texts/46",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 463.3916829427083,
+      "t": 695.0865738932291,
+      "r": 501.0341389973958,
+      "b": 681.9575455729166,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "400,000",
+   "text": "400,000"
+  },
+  {
+   "self_ref": "#/texts/47",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 462.1642252604167,
+      "t": 685.2398026529947,
+      "r": 500.6249593098958,
+      "b": 672.1107641601562,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "360,000",
+   "text": "360,000"
+  },
+  {
+   "self_ref": "#/texts/48",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 79.6024678548177,
+      "t": 677.8547216796875,
+      "r": 92.28633117675781,
+      "b": 630.2619685872396,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      8
+     ]
+    }
+   ],
+   "orig": "Hectares",
+   "text": "Hectares"
+  },
+  {
+   "self_ref": "#/texts/49",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 91.468017578125,
+      "t": 673.3416194661459,
+      "r": 128.70130411783856,
+      "b": 658.9817358398437,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "300,000",
+   "text": "300,000"
+  },
+  {
+   "self_ref": "#/texts/50",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 223.216552734375,
+      "t": 673.3416194661459,
+      "r": 264.13226318359375,
+      "b": 658.9817358398437,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "350,759",
+   "text": "350,759"
+  },
+  {
+   "self_ref": "#/texts/51",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 296.0465087890625,
+      "t": 672.9313309733072,
+      "r": 336.9621988932292,
+      "b": 658.5714575195312,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "348,719",
+   "text": "348,719"
+  },
+  {
+   "self_ref": "#/texts/52",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 368.05810546875,
+      "t": 672.5210526529947,
+      "r": 409.3829752604167,
+      "b": 656.9303238932291,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "345,761",
+   "text": "345,761"
+  },
+  {
+   "self_ref": "#/texts/53",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 440.8880615234375,
+      "t": 670.4696407063802,
+      "r": 483.0312093098958,
+      "b": 654.8789119466146,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "335,266",
+   "text": "335,266"
+  },
+  {
+   "self_ref": "#/texts/54",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 150.3866170247396,
+      "t": 664.3154048665365,
+      "r": 191.30232747395834,
+      "b": 649.9555314127604,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "312,333",
+   "text": "312,333"
+  },
+  {
+   "self_ref": "#/texts/55",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 91.05886332194011,
+      "t": 649.5452530924479,
+      "r": 128.70130411783856,
+      "b": 635.1853694661459,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "200,000",
+   "text": "200,000"
+  },
+  {
+   "self_ref": "#/texts/56",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 92.28633117675781,
+      "t": 626.569443359375,
+      "r": 128.70130411783856,
+      "b": 612.2095597330729,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "100,000",
+   "text": "100,000"
+  },
+  {
+   "self_ref": "#/texts/57",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 120.51816813151042,
+      "t": 601.131943359375,
+      "r": 127.06467692057292,
+      "b": 591.2851619466146,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      1
+     ]
+    }
+   ],
+   "orig": "0",
+   "text": "0"
+  },
+  {
+   "self_ref": "#/texts/58",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 141.38517252604166,
+      "t": 589.6440283203125,
+      "r": 201.1220906575521,
+      "b": 577.3355769856771,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      13
+     ]
+    }
+   ],
+   "orig": "2018 Baseline",
+   "text": "2018 Baseline"
+  },
+  {
+   "self_ref": "#/texts/59",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 230.99053955078125,
+      "t": 590.4646053059896,
+      "r": 256.7674357096354,
+      "b": 576.515,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      4
+     ]
+    }
+   ],
+   "orig": "2022",
+   "text": "2022"
+  },
+  {
+   "self_ref": "#/texts/60",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 303.8204752604167,
+      "t": 590.4646053059896,
+      "r": 329.18821207682294,
+      "b": 576.515,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      4
+     ]
+    }
+   ],
+   "orig": "2023",
+   "text": "2023"
+  },
+  {
+   "self_ref": "#/texts/61",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 376.2412516276042,
+      "t": 590.4646053059896,
+      "r": 401.6090087890625,
+      "b": 576.9252783203125,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      4
+     ]
+    }
+   ],
+   "orig": "2024",
+   "text": "2024"
+  },
+  {
+   "self_ref": "#/texts/62",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 443.343017578125,
+      "t": 590.054306640625,
+      "r": 480.9854329427083,
+      "b": 576.9252783203125,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "Q4 2025",
+   "text": "Q4 2025"
+  },
+  {
+   "self_ref": "#/texts/63",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 199.0762939453125,
+      "t": 573.2327530924479,
+      "r": 257.17659505208337,
+      "b": 558.0522924804687,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      11
+     ]
+    }
+   ],
+   "orig": "2025 Target",
+   "text": "2025 Target"
+  },
+  {
+   "self_ref": "#/texts/64",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 271.90622965494794,
+      "t": 571.5916194661459,
+      "r": 334.0981038411458,
+      "b": 558.8728694661459,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      11
+     ]
+    }
+   ],
+   "orig": "2030 Target",
+   "text": "2030 Target"
+  },
+  {
+   "self_ref": "#/texts/65",
+   "parent": {
+    "$ref": "#/pictures/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 330.00653076171875,
+      "t": 571.1813411458334,
+      "r": 388.5159912109375,
+      "b": 558.4625911458334,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      8
+     ]
+    }
+   ],
+   "orig": "Progress",
+   "text": "Progress"
+  },
+  {
+   "self_ref": "#/texts/66",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "section_header",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 84.10319519042969,
+      "t": 530.1531022135416,
+      "r": 167.57121785481772,
+      "b": 516.2035172526041,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      14
+     ]
+    }
+   ],
+   "orig": "Legacy Actions",
+   "text": "Legacy Actions",
+   "level": 1
+  },
+  {
+   "self_ref": "#/texts/67",
+   "parent": {
+    "$ref": "#/groups/0"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 55.05304972330729,
+      "t": 490.3557389322917,
+      "r": 216.6700439453125,
+      "b": 453.4303238932292,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      98
+     ]
+    }
+   ],
+   "orig": "Establish group and finalise an implementation report for a just climate transition in agriculture",
+   "text": "Establish group and finalise an implementation report for a just climate transition in agriculture",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/68",
+   "parent": {
+    "$ref": "#/groups/0"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 55.05304972330729,
+      "t": 447.2761083984375,
+      "r": 188.029052734375,
+      "b": 434.96763671875,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      30
+     ]
+    }
+   ],
+   "orig": "Review maximum nitrogen limits",
+   "text": "Review maximum nitrogen limits",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/69",
+   "parent": {
+    "$ref": "#/groups/0"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 54.6438954671224,
+      "t": 429.2236588541667,
+      "r": 218.7158406575521,
+      "b": 417.3255061848958,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      38
+     ]
+    }
+   ],
+   "orig": "Publish draft carbon farming framework",
+   "text": "Publish draft carbon farming framework",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/70",
+   "parent": {
+    "$ref": "#/groups/0"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 54.23473612467448,
+      "t": 411.5815283203125,
+      "r": 226.48980712890625,
+      "b": 386.554306640625,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      78
+     ]
+    }
+   ],
+   "orig": "New/updated measures from the Teagasc MACC included in the Climate Action Plan",
+   "text": "New/updated measures from the Teagasc MACC included in the Climate Action Plan",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/71",
+   "parent": {
+    "$ref": "#/groups/0"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 55.05304972330729,
+      "t": 379.9898128255208,
+      "r": 227.3081258138021,
+      "b": 355.3728694661458,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      71
+     ]
+    }
+   ],
+   "orig": "Industry agreement for tracking the use of methane reducing ingredients",
+   "text": "Industry agreement for tracking the use of methane reducing ingredients",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/72",
+   "parent": {
+    "$ref": "#/groups/0"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 54.6438954671224,
+      "t": 350.0392106119792,
+      "r": 149.97746785481772,
+      "b": 336.9101822916667,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      20
+     ]
+    }
+   ],
+   "orig": "Cow reduction scheme",
+   "text": "Cow reduction scheme",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/73",
+   "parent": {
+    "$ref": "#/pictures/5"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 67.3277587890625,
+      "t": 254.85370442708336,
+      "r": 145.88589477539062,
+      "b": 244.18638671875,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      17
+     ]
+    }
+   ],
+   "orig": "Completed on Time",
+   "text": "Completed on Time"
+  },
+  {
+   "self_ref": "#/texts/74",
+   "parent": {
+    "$ref": "#/pictures/5"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 67.73691813151041,
+      "t": 235.16018229166662,
+      "r": 165.11627197265625,
+      "b": 224.08254557291662,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      22
+     ]
+    }
+   ],
+   "orig": "Completed subsequently",
+   "text": "Completed subsequently"
+  },
+  {
+   "self_ref": "#/texts/75",
+   "parent": {
+    "$ref": "#/pictures/5"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 66.10028584798178,
+      "t": 216.69745442708336,
+      "r": 102.10609944661458,
+      "b": 203.56842610677086,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "Delayed",
+   "text": "Delayed"
+  },
+  {
+   "self_ref": "#/texts/76",
+   "parent": {
+    "$ref": "#/pictures/5"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 66.91859944661459,
+      "t": 195.3627783203125,
+      "r": 121.3364766438802,
+      "b": 184.28518229166662,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      12
+     ]
+    }
+   ],
+   "orig": "Discontinued",
+   "text": "Discontinued"
+  },
+  {
+   "self_ref": "#/texts/77",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 255.9491170247396,
+      "t": 535.0765030924479,
+      "r": 295.2281901041667,
+      "b": 507.5875911458333,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      2
+     ]
+    }
+   ],
+   "orig": "Q1",
+   "text": "Q1"
+  },
+  {
+   "self_ref": "#/texts/78",
+   "parent": {
+    "$ref": "#/groups/1"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 292.7732340494792,
+      "t": 403.3758805338542,
+      "r": 505.9440104166667,
+      "b": 392.7085628255208,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      51
+     ]
+    }
+   ],
+   "orig": "Develop an Action Plan on Reducing Age of Slaughter",
+   "text": "Develop an Action Plan on Reducing Age of Slaughter",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/79",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 259.22237141927087,
+      "t": 344.2952327473958,
+      "r": 299.31976318359375,
+      "b": 315.1651871744791,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      2
+     ]
+    }
+   ],
+   "orig": "Q3",
+   "text": "Q3"
+  },
+  {
+   "self_ref": "#/texts/80",
+   "parent": {
+    "$ref": "#/groups/2"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 323.46002197265625,
+      "t": 501.43335530598955,
+      "r": 519.4462076822917,
+      "b": 462.866806640625,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      99
+     ]
+    }
+   ],
+   "orig": "Launch a 60% grant-aided Nutrient Storage Scheme to support reduced reliance on chemical fertiliser",
+   "text": "Launch a 60% grant-aided Nutrient Storage Scheme to support reduced reliance on chemical fertiliser",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/81",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 509.6264241536458,
+      "t": 453.4303238932292,
+      "r": 549.3146565755209,
+      "b": 424.3002783203125,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      2
+     ]
+    }
+   ],
+   "orig": "Q2",
+   "text": "Q2"
+  },
+  {
+   "self_ref": "#/texts/82",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 311.185302734375,
+      "t": 295.06138671875,
+      "r": 480.9854329427083,
+      "b": 270.0341650390625,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      63
+     ]
+    },
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 495.715087890625,
+      "t": 219.9797216796875,
+      "r": 564.8626302083334,
+      "b": 174.43838053385412,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      64,
+      66
+     ]
+    }
+   ],
+   "orig": "No new high impact reportable actions for delivery this quarter Q4",
+   "text": "No new high impact reportable actions for delivery this quarter Q4"
+  },
+  {
+   "self_ref": "#/texts/83",
+   "parent": {
+    "$ref": "#/groups/3"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 234.6729532877604,
+      "t": 155.15513671875,
+      "r": 516.5821126302083,
+      "b": 130.12787434895836,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      133
+     ]
+    }
+   ],
+   "orig": "Implementation of the Lisheen Bioeconomy Scaleup Initiative and the Circular Bioeconomy Aquaculture Demonstration Initiative projects",
+   "text": "Implementation of the Lisheen Bioeconomy Scaleup Initiative and the Circular Bioeconomy Aquaculture Demonstration Initiative projects",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/84",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "section_header",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 84.2092997233073,
+      "t": 527.5885880533854,
+      "r": 167.593017578125,
+      "b": 513.3648128255209,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      14
+     ]
+    }
+   ],
+   "orig": "Legacy Actions",
+   "text": "Legacy Actions",
+   "level": 1
+  },
+  {
+   "self_ref": "#/texts/85",
+   "parent": {
+    "$ref": "#/groups/4"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 53.66279093424479,
+      "t": 488.6823583984375,
+      "r": 215.47674560546875,
+      "b": 461.9081477864583,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      43
+     ]
+    }
+   ],
+   "orig": "Publish National Demand Management Strategy",
+   "text": "Publish National Demand Management Strategy",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/86",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 510.6221110026042,
+      "t": 491.6107845052083,
+      "r": 549.8371988932291,
+      "b": 463.163193359375,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      2
+     ]
+    }
+   ],
+   "orig": "Q2",
+   "text": "Q2"
+  },
+  {
+   "self_ref": "#/texts/87",
+   "parent": {
+    "$ref": "#/groups/5"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 53.25,
+      "t": 458.1430517578125,
+      "r": 204.74418131510416,
+      "b": 431.7871761067708,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      41
+     ]
+    }
+   ],
+   "orig": "Publish Policy Statement on Mobility Hubs",
+   "text": "Publish Policy Statement on Mobility Hubs",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/88",
+   "parent": {
+    "$ref": "#/groups/5"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 53.66279093424479,
+      "t": 426.7670345052083,
+      "r": 219.19185384114584,
+      "b": 400.8295345052083,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      52
+     ]
+    }
+   ],
+   "orig": "Restore Shannon-Foynes to Limerick rail freight line",
+   "text": "Restore Shannon-Foynes to Limerick rail freight line",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/89",
+   "parent": {
+    "$ref": "#/groups/5"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 54.075581868489586,
+      "t": 395.3910172526042,
+      "r": 215.8895263671875,
+      "b": 370.2902278645833,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      75
+     ]
+    }
+   ],
+   "orig": "Delivery of c.150 charging points under the Destination Charge Point Scheme",
+   "text": "Delivery of c.150 charging points under the Destination Charge Point Scheme",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/90",
+   "parent": {
+    "$ref": "#/groups/5"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 54.075581868489586,
+      "t": 364.4333756510417,
+      "r": 197.3139444986979,
+      "b": 352.3012955729167,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      35
+     ]
+    }
+   ],
+   "orig": "Progress renewable fuel legislation",
+   "text": "Progress renewable fuel legislation",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/91",
+   "parent": {
+    "$ref": "#/groups/6"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 82.14535013834636,
+      "t": 269.8869889322916,
+      "r": 163.05232747395834,
+      "b": 258.59161946614586,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      17
+     ]
+    }
+   ],
+   "orig": "Completed on Time",
+   "text": "Completed on Time",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/92",
+   "parent": {
+    "$ref": "#/pictures/11"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 81.73255920410156,
+      "t": 251.4797216796875,
+      "r": 182.4534912109375,
+      "b": 240.60272786458336,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      22
+     ]
+    }
+   ],
+   "orig": "Completed subsequently",
+   "text": "Completed subsequently"
+  },
+  {
+   "self_ref": "#/texts/93",
+   "parent": {
+    "$ref": "#/pictures/11"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 80.90697733561198,
+      "t": 234.74587565104162,
+      "r": 118.05813598632812,
+      "b": 221.77712565104162,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "Delayed",
+   "text": "Delayed"
+  },
+  {
+   "self_ref": "#/texts/94",
+   "parent": {
+    "$ref": "#/groups/5"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 161.40116373697916,
+      "t": 116.77208007812499,
+      "r": 254.2790730794271,
+      "b": 69.08051106770836,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      111
+     ]
+    }
+   ],
+   "orig": "* Based on Fuel Excise Clearances data which provide a proxy for sales and the associated level of consumption.",
+   "text": "Based on Fuel Excise Clearances data which provide a proxy for sales and the associated level of consumption.",
+   "enumerated": false,
+   "marker": "*"
+  },
+  {
+   "self_ref": "#/texts/95",
+   "parent": {
+    "$ref": "#/pictures/13"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "section_header",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 132.093017578125,
+      "t": 823.3597583516439,
+      "r": 318.26161702473956,
+      "b": 760.1893977864584,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      26
+     ]
+    }
+   ],
+   "orig": "Transforming How We Travel",
+   "text": "Transforming How We Travel",
+   "level": 1
+  },
+  {
+   "self_ref": "#/texts/96",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "section_header",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 211.7616170247396,
+      "t": 748.8940334065755,
+      "r": 378.9418538411458,
+      "b": 732.5785070800781,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      24
+     ]
+    }
+   ],
+   "orig": "2025 and 2030 EV Targets",
+   "text": "2025 and 2030 EV Targets",
+   "level": 1
+  },
+  {
+   "self_ref": "#/texts/97",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 94.52907307942708,
+      "t": 729.6500809733072,
+      "r": 139.52325439453125,
+      "b": 718.773066813151,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      9
+     ]
+    }
+   ],
+   "orig": "1,000,000",
+   "text": "1,000,000"
+  },
+  {
+   "self_ref": "#/texts/98",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 461.9128011067708,
+      "t": 723.3748836263021,
+      "r": 499.8895263671875,
+      "b": 711.6611690266927,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "936,000",
+   "text": "936,000"
+  },
+  {
+   "self_ref": "#/texts/99",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 80.90697733561198,
+      "t": 707.8960526529947,
+      "r": 94.52907307942708,
+      "b": 640.1238663736979,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      13
+     ]
+    }
+   ],
+   "orig": "Number of EVs",
+   "text": "Number of EVs"
+  },
+  {
+   "self_ref": "#/texts/100",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 101.9592997233073,
+      "t": 709.9877884928385,
+      "r": 139.52325439453125,
+      "b": 698.2740738932291,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "800,000",
+   "text": "800,000"
+  },
+  {
+   "self_ref": "#/texts/101",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 101.5465087890625,
+      "t": 690.7438309733072,
+      "r": 139.93604532877603,
+      "b": 677.7750809733072,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "600,000",
+   "text": "600,000"
+  },
+  {
+   "self_ref": "#/texts/102",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 101.9592997233073,
+      "t": 670.2448380533854,
+      "r": 139.52325439453125,
+      "b": 658.5311336263021,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "400,000",
+   "text": "400,000"
+  },
+  {
+   "self_ref": "#/texts/103",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 430.5406901041667,
+      "t": 660.2045141601562,
+      "r": 472.6453450520833,
+      "b": 647.2357641601562,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "204,874",
+   "text": "204,874"
+  },
+  {
+   "self_ref": "#/texts/104",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 101.9592997233073,
+      "t": 650.1641902669271,
+      "r": 139.52325439453125,
+      "b": 638.4504858398437,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "200,000",
+   "text": "200,000"
+  },
+  {
+   "self_ref": "#/texts/105",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 462.3255615234375,
+      "t": 647.2357641601562,
+      "r": 499.8895263671875,
+      "b": 635.9404150390625,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "180,000",
+   "text": "180,000"
+  },
+  {
+   "self_ref": "#/texts/106",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 165.5290730794271,
+      "t": 638.8688411458334,
+      "r": 196.90116373697916,
+      "b": 624.6450455729166,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      5
+     ]
+    }
+   ],
+   "orig": "4,058",
+   "text": "4,058"
+  },
+  {
+   "self_ref": "#/texts/107",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 231.5755818684896,
+      "t": 642.2156022135416,
+      "r": 266.25,
+      "b": 630.5018977864584,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      6
+     ]
+    }
+   ],
+   "orig": "73,584",
+   "text": "73,584"
+  },
+  {
+   "self_ref": "#/texts/108",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 300.51161702473956,
+      "t": 635.1037247721354,
+      "r": 341.7906901041667,
+      "b": 622.1349747721354,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "110,342",
+   "text": "110,342"
+  },
+  {
+   "self_ref": "#/texts/109",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 366.970947265625,
+      "t": 639.2871761067709,
+      "r": 408.25,
+      "b": 625.0634008789062,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "148,963",
+   "text": "148,963"
+  },
+  {
+   "self_ref": "#/texts/110",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 131.26744588216147,
+      "t": 628.4101619466146,
+      "r": 138.69767252604166,
+      "b": 620.0432389322916,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      1
+     ]
+    }
+   ],
+   "orig": "0",
+   "text": "0"
+  },
+  {
+   "self_ref": "#/texts/111",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 149.843017578125,
+      "t": 618.3698380533854,
+      "r": 211.34883626302084,
+      "b": 608.3295141601562,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      13
+     ]
+    }
+   ],
+   "orig": "2018 Baseline",
+   "text": "2018 Baseline"
+  },
+  {
+   "self_ref": "#/texts/112",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 235.29069010416666,
+      "t": 619.2065283203125,
+      "r": 260.88372802734375,
+      "b": 607.0744889322916,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      4
+     ]
+    }
+   ],
+   "orig": "2022",
+   "text": "2022"
+  },
+  {
+   "self_ref": "#/texts/113",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 303.4011637369792,
+      "t": 619.2065283203125,
+      "r": 328.9941813151042,
+      "b": 607.0744889322916,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      4
+     ]
+    }
+   ],
+   "orig": "2023",
+   "text": "2023"
+  },
+  {
+   "self_ref": "#/texts/114",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 371.0988362630208,
+      "t": 620.0432389322916,
+      "r": 397.5174560546875,
+      "b": 606.6561336263021,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      4
+     ]
+    }
+   ],
+   "orig": "2024",
+   "text": "2024"
+  },
+  {
+   "self_ref": "#/texts/115",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 433.0174560546875,
+      "t": 619.2065283203125,
+      "r": 471.8197835286458,
+      "b": 607.4928238932291,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      7
+     ]
+    }
+   ],
+   "orig": "Q4 2025",
+   "text": "Q4 2025"
+  },
+  {
+   "self_ref": "#/texts/116",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 192.3604736328125,
+      "t": 604.9827530924479,
+      "r": 262.12209065755206,
+      "b": 591.1773128255209,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      12
+     ]
+    }
+   ],
+   "orig": "\u20142025 Target",
+   "text": "\u20142025 Target"
+  },
+  {
+   "self_ref": "#/texts/117",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 277.8081461588542,
+      "t": 604.1460628255209,
+      "r": 339.72674560546875,
+      "b": 591.5956477864584,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      11
+     ]
+    }
+   ],
+   "orig": "2030 Target",
+   "text": "2030 Target"
+  },
+  {
+   "self_ref": "#/texts/118",
+   "parent": {
+    "$ref": "#/pictures/14"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 341.7906901041667,
+      "t": 604.1460628255209,
+      "r": 399.9941813151042,
+      "b": 591.1773128255209,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      9
+     ]
+    }
+   ],
+   "orig": "\u2014Progress",
+   "text": "\u2014Progress"
+  },
+  {
+   "self_ref": "#/texts/119",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 260.47092692057294,
+      "t": 577.7902075195312,
+      "r": 300.0988362630208,
+      "b": 550.1793269856771,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      2
+     ]
+    }
+   ],
+   "orig": "Q1",
+   "text": "Q1"
+  },
+  {
+   "self_ref": "#/texts/120",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 269.1395263671875,
+      "t": 376.98375,
+      "r": 308.76743570963544,
+      "b": 347.2811539713542,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      2
+     ]
+    }
+   ],
+   "orig": "Q3",
+   "text": "Q3"
+  },
+  {
+   "self_ref": "#/texts/121",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 327.7558186848958,
+      "t": 534.2821508789062,
+      "r": 497.4128011067708,
+      "b": 509.5996761067708,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      63
+     ]
+    }
+   ],
+   "orig": "No new high impact reportable actions for delivery this quarter",
+   "text": "No new high impact reportable actions for delivery this quarter"
+  },
+  {
+   "self_ref": "#/texts/122",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 316.1976725260417,
+      "t": 443.0825455729167,
+      "r": 485.8546549479167,
+      "b": 417.9817561848958,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      63
+     ]
+    }
+   ],
+   "orig": "No new high impact reportable actions for delivery this quarter",
+   "text": "No new high impact reportable actions for delivery this quarter"
+  },
+  {
+   "self_ref": "#/texts/123",
+   "parent": {
+    "$ref": "#/groups/7"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 314.5465087890625,
+      "t": 307.538193359375,
+      "r": 489.5697835286458,
+      "b": 295.8244889322916,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      44
+     ]
+    }
+   ],
+   "orig": "Publication of revised National Ports Policy",
+   "text": "Publication of revised National Ports Policy",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/124",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 492.4593098958333,
+      "t": 246.8779150390625,
+      "r": 562.220947265625,
+      "b": 202.11481282552086,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      2
+     ]
+    }
+   ],
+   "orig": "Q4",
+   "text": "Q4"
+  },
+  {
+   "self_ref": "#/texts/125",
+   "parent": {
+    "$ref": "#/groups/8"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 298.03489176432294,
+      "t": 187.47268229166662,
+      "r": 507.7325439453125,
+      "b": 175.34064290364586,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      51
+     ]
+    }
+   ],
+   "orig": "Deliver 200km of walking and cycling infrastructure",
+   "text": "Deliver 200km of walking and cycling infrastructure",
+   "enumerated": false,
+   "marker": ""
+  },
+  {
+   "self_ref": "#/texts/126",
+   "parent": {
+    "$ref": "#/groups/8"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "list_item",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 298.4476725260417,
+      "t": 160.28013671875,
+      "r": 508.1453450520833,
+      "b": 136.01605794270836,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      79
+     ]
+    }
+   ],
+   "orig": "Local Authority EV Strategies published with rollout of charging infrastructure",
+   "text": "Local Authority EV Strategies published with rollout of charging infrastructure",
+   "enumerated": false,
+   "marker": ""
+  }
+ ],
+ "tables": [
+  {
+   "self_ref": "#/tables/0",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "table",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 108.60170426643936,
+      "t": 728.0854721163571,
+      "r": 486.1470945463245,
+      "b": 534.7031898219454,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "data": {
+    "table_cells": [
+     {
+      "bbox": {
+       "l": 113.33333333333333,
+       "t": 119.66666666666667,
+       "r": 177.0,
+       "b": 133.33333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "Department",
+      "column_header": true,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 212.66666666666669,
+       "t": 119.66666666666667,
+       "r": 326.33333333333337,
+       "b": 133.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "Completed Q4 actions",
+      "column_header": true,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 362.6666666666667,
+       "t": 118.66666666666667,
+       "r": 474.0,
+       "b": 132.66666666666666,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "Total new actions due",
+      "column_header": true,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.33333333333333,
+       "t": 143.66666666666666,
+       "r": 145.66666666666666,
+       "b": 157.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DCEE",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.66666666666663,
+       "t": 146.0,
+       "r": 273.66666666666663,
+       "b": 156.66666666666669,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "3",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 409.3333333333333,
+       "t": 144.33333333333334,
+       "r": 427.0,
+       "b": 158.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "13",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.33333333333333,
+       "t": 162.33333333333331,
+       "r": 149.66666666666666,
+       "b": 175.33333333333331,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DAFM",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.66666666666663,
+       "t": 164.0,
+       "r": 273.66666666666663,
+       "b": 175.33333333333331,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "3",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 413.3333333333333,
+       "t": 164.0,
+       "r": 422.3333333333333,
+       "b": 175.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "5",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.33333333333333,
+       "t": 180.66666666666669,
+       "r": 179.0,
+       "b": 195.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "D/Transport",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.66666666666663,
+       "t": 182.66666666666669,
+       "r": 273.66666666666663,
+       "b": 193.66666666666669,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "5",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 409.3333333333333,
+       "t": 181.0,
+       "r": 427.0,
+       "b": 195.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "12",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.66666666666667,
+       "t": 199.66666666666669,
+       "r": 155.33333333333334,
+       "b": 212.33333333333331,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DHLGH",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.66666666666663,
+       "t": 201.66666666666669,
+       "r": 274.0,
+       "b": 212.66666666666669,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "0",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 413.0,
+       "t": 201.0,
+       "r": 423.0,
+       "b": 213.66666666666669,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "1",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.33333333333333,
+       "t": 218.33333333333334,
+       "r": 145.0,
+       "b": 231.66666666666666,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DETE",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.66666666666663,
+       "t": 220.0,
+       "r": 273.66666666666663,
+       "b": 231.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "3",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 413.3333333333333,
+       "t": 220.0,
+       "r": 422.3333333333333,
+       "b": 231.33333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "3",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.66666666666667,
+       "t": 237.66666666666666,
+       "r": 162.33333333333334,
+       "b": 249.33333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DFHERIS",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.66666666666663,
+       "t": 238.66666666666666,
+       "r": 274.0,
+       "b": 249.66666666666666,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "0",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 413.3333333333333,
+       "t": 238.0,
+       "r": 423.0,
+       "b": 250.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "1",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.33333333333333,
+       "t": 255.33333333333334,
+       "r": 146.0,
+       "b": 268.66666666666663,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DPER",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.0,
+       "t": 256.33333333333337,
+       "r": 274.33333333333337,
+       "b": 269.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "1",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 412.3333333333333,
+       "t": 256.33333333333337,
+       "r": 423.3333333333333,
+       "b": 268.66666666666663,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "1",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.0,
+       "t": 274.33333333333337,
+       "r": 143.66666666666666,
+       "b": 287.66666666666663,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DFIN",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 263.66666666666663,
+       "t": 275.33333333333337,
+       "r": 274.33333333333337,
+       "b": 288.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "1",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 413.0,
+       "t": 275.33333333333337,
+       "r": 423.0,
+       "b": 288.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "1",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.66666666666667,
+       "t": 293.0,
+       "r": 152.0,
+       "b": 306.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 9,
+      "end_row_offset_idx": 10,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "TOTAL",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 260.33333333333337,
+       "t": 292.0,
+       "r": 278.66666666666663,
+       "b": 307.33333333333337,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 9,
+      "end_row_offset_idx": 10,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "16",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 408.6666666666667,
+       "t": 291.66666666666663,
+       "r": 426.6666666666667,
+       "b": 307.66666666666663,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 9,
+      "end_row_offset_idx": 10,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "37",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     }
+    ],
+    "num_rows": 10,
+    "num_cols": 3,
+    "orientation": "rot_0",
+    "grid": [
+     [
+      {
+       "bbox": {
+        "l": 113.33333333333333,
+        "t": 119.66666666666667,
+        "r": 177.0,
+        "b": 133.33333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 0,
+       "end_row_offset_idx": 1,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "Department",
+       "column_header": true,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 212.66666666666669,
+        "t": 119.66666666666667,
+        "r": 326.33333333333337,
+        "b": 133.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 0,
+       "end_row_offset_idx": 1,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "Completed Q4 actions",
+       "column_header": true,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 362.6666666666667,
+        "t": 118.66666666666667,
+        "r": 474.0,
+        "b": 132.66666666666666,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 0,
+       "end_row_offset_idx": 1,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "Total new actions due",
+       "column_header": true,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.33333333333333,
+        "t": 143.66666666666666,
+        "r": 145.66666666666666,
+        "b": 157.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 1,
+       "end_row_offset_idx": 2,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DCEE",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.66666666666663,
+        "t": 146.0,
+        "r": 273.66666666666663,
+        "b": 156.66666666666669,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 1,
+       "end_row_offset_idx": 2,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "3",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 409.3333333333333,
+        "t": 144.33333333333334,
+        "r": 427.0,
+        "b": 158.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 1,
+       "end_row_offset_idx": 2,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "13",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.33333333333333,
+        "t": 162.33333333333331,
+        "r": 149.66666666666666,
+        "b": 175.33333333333331,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 2,
+       "end_row_offset_idx": 3,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DAFM",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.66666666666663,
+        "t": 164.0,
+        "r": 273.66666666666663,
+        "b": 175.33333333333331,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 2,
+       "end_row_offset_idx": 3,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "3",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 413.3333333333333,
+        "t": 164.0,
+        "r": 422.3333333333333,
+        "b": 175.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 2,
+       "end_row_offset_idx": 3,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "5",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.33333333333333,
+        "t": 180.66666666666669,
+        "r": 179.0,
+        "b": 195.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 3,
+       "end_row_offset_idx": 4,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "D/Transport",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.66666666666663,
+        "t": 182.66666666666669,
+        "r": 273.66666666666663,
+        "b": 193.66666666666669,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 3,
+       "end_row_offset_idx": 4,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "5",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 409.3333333333333,
+        "t": 181.0,
+        "r": 427.0,
+        "b": 195.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 3,
+       "end_row_offset_idx": 4,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "12",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.66666666666667,
+        "t": 199.66666666666669,
+        "r": 155.33333333333334,
+        "b": 212.33333333333331,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 4,
+       "end_row_offset_idx": 5,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DHLGH",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.66666666666663,
+        "t": 201.66666666666669,
+        "r": 274.0,
+        "b": 212.66666666666669,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 4,
+       "end_row_offset_idx": 5,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "0",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 413.0,
+        "t": 201.0,
+        "r": 423.0,
+        "b": 213.66666666666669,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 4,
+       "end_row_offset_idx": 5,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "1",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.33333333333333,
+        "t": 218.33333333333334,
+        "r": 145.0,
+        "b": 231.66666666666666,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 5,
+       "end_row_offset_idx": 6,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DETE",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.66666666666663,
+        "t": 220.0,
+        "r": 273.66666666666663,
+        "b": 231.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 5,
+       "end_row_offset_idx": 6,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "3",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 413.3333333333333,
+        "t": 220.0,
+        "r": 422.3333333333333,
+        "b": 231.33333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 5,
+       "end_row_offset_idx": 6,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "3",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.66666666666667,
+        "t": 237.66666666666666,
+        "r": 162.33333333333334,
+        "b": 249.33333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 6,
+       "end_row_offset_idx": 7,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DFHERIS",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.66666666666663,
+        "t": 238.66666666666666,
+        "r": 274.0,
+        "b": 249.66666666666666,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 6,
+       "end_row_offset_idx": 7,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "0",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 413.3333333333333,
+        "t": 238.0,
+        "r": 423.0,
+        "b": 250.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 6,
+       "end_row_offset_idx": 7,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "1",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.33333333333333,
+        "t": 255.33333333333334,
+        "r": 146.0,
+        "b": 268.66666666666663,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 7,
+       "end_row_offset_idx": 8,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DPER",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.0,
+        "t": 256.33333333333337,
+        "r": 274.33333333333337,
+        "b": 269.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 7,
+       "end_row_offset_idx": 8,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "1",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 412.3333333333333,
+        "t": 256.33333333333337,
+        "r": 423.3333333333333,
+        "b": 268.66666666666663,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 7,
+       "end_row_offset_idx": 8,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "1",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.0,
+        "t": 274.33333333333337,
+        "r": 143.66666666666666,
+        "b": 287.66666666666663,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 8,
+       "end_row_offset_idx": 9,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DFIN",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 263.66666666666663,
+        "t": 275.33333333333337,
+        "r": 274.33333333333337,
+        "b": 288.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 8,
+       "end_row_offset_idx": 9,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "1",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 413.0,
+        "t": 275.33333333333337,
+        "r": 423.0,
+        "b": 288.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 8,
+       "end_row_offset_idx": 9,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "1",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.66666666666667,
+        "t": 293.0,
+        "r": 152.0,
+        "b": 306.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 9,
+       "end_row_offset_idx": 10,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "TOTAL",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 260.33333333333337,
+        "t": 292.0,
+        "r": 278.66666666666663,
+        "b": 307.33333333333337,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 9,
+       "end_row_offset_idx": 10,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "16",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 408.6666666666667,
+        "t": 291.66666666666663,
+        "r": 426.6666666666667,
+        "b": 307.66666666666663,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 9,
+       "end_row_offset_idx": 10,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "37",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ]
+    ]
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/tables/1",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "table",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 111.3619943380676,
+      "t": 482.2649657623218,
+      "r": 482.719643560832,
+      "b": 356.3839522365833,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "data": {
+    "table_cells": [
+     {
+      "bbox": {
+       "l": 117.33333333333333,
+       "t": 365.6666666666667,
+       "r": 180.33333333333331,
+       "b": 379.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "Department",
+      "column_header": true,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 205.33333333333331,
+       "t": 365.0,
+       "r": 340.66666666666663,
+       "b": 391.6666666666667,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "Completed CAP25 delayed actions",
+      "column_header": true,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 352.0,
+       "t": 364.3333333333333,
+       "r": 476.6666666666667,
+       "b": 391.3333333333333,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "Total CAP25 Q1, Q2, Q3 actions overdue",
+      "column_header": true,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 117.33333333333333,
+       "t": 397.3333333333333,
+       "r": 148.66666666666666,
+       "b": 410.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DCEE",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 268.0,
+       "t": 398.3333333333333,
+       "r": 277.66666666666663,
+       "b": 410.3333333333333,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "0",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 410.6666666666667,
+       "t": 399.0,
+       "r": 418.6666666666667,
+       "b": 409.3333333333333,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "9",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 117.33333333333333,
+       "t": 415.6666666666667,
+       "r": 152.33333333333334,
+       "b": 428.3333333333333,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DAFM",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 268.0,
+       "t": 416.6666666666667,
+       "r": 277.66666666666663,
+       "b": 429.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "1",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 409.3333333333333,
+       "t": 417.0,
+       "r": 419.6666666666667,
+       "b": 428.3333333333333,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "1",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 117.66666666666667,
+       "t": 435.0,
+       "r": 182.0,
+       "b": 447.3333333333333,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "D/Transport",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 268.33333333333337,
+       "t": 435.6666666666667,
+       "r": 277.66666666666663,
+       "b": 447.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "1",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 410.3333333333333,
+       "t": 435.6666666666667,
+       "r": 419.0,
+       "b": 447.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "5",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 117.66666666666667,
+       "t": 453.0,
+       "r": 158.66666666666666,
+       "b": 465.33333333333337,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DHLGH",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 268.0,
+       "t": 453.6666666666667,
+       "r": 277.66666666666663,
+       "b": 466.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "0",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 409.3333333333333,
+       "t": 453.3333333333333,
+       "r": 420.3333333333333,
+       "b": 466.33333333333337,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "2",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 117.33333333333333,
+       "t": 472.0,
+       "r": 156.0,
+       "b": 484.33333333333337,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "TOTAL",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 267.33333333333337,
+       "t": 471.33333333333337,
+       "r": 278.33333333333337,
+       "b": 485.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "2",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 406.6666666666667,
+       "t": 471.33333333333337,
+       "r": 423.0,
+       "b": 485.33333333333337,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "17",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     }
+    ],
+    "num_rows": 6,
+    "num_cols": 3,
+    "orientation": "rot_0",
+    "grid": [
+     [
+      {
+       "bbox": {
+        "l": 117.33333333333333,
+        "t": 365.6666666666667,
+        "r": 180.33333333333331,
+        "b": 379.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 0,
+       "end_row_offset_idx": 1,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "Department",
+       "column_header": true,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 205.33333333333331,
+        "t": 365.0,
+        "r": 340.66666666666663,
+        "b": 391.6666666666667,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 0,
+       "end_row_offset_idx": 1,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "Completed CAP25 delayed actions",
+       "column_header": true,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 352.0,
+        "t": 364.3333333333333,
+        "r": 476.6666666666667,
+        "b": 391.3333333333333,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 0,
+       "end_row_offset_idx": 1,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "Total CAP25 Q1, Q2, Q3 actions overdue",
+       "column_header": true,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 117.33333333333333,
+        "t": 397.3333333333333,
+        "r": 148.66666666666666,
+        "b": 410.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 1,
+       "end_row_offset_idx": 2,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DCEE",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 268.0,
+        "t": 398.3333333333333,
+        "r": 277.66666666666663,
+        "b": 410.3333333333333,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 1,
+       "end_row_offset_idx": 2,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "0",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 410.6666666666667,
+        "t": 399.0,
+        "r": 418.6666666666667,
+        "b": 409.3333333333333,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 1,
+       "end_row_offset_idx": 2,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "9",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 117.33333333333333,
+        "t": 415.6666666666667,
+        "r": 152.33333333333334,
+        "b": 428.3333333333333,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 2,
+       "end_row_offset_idx": 3,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DAFM",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 268.0,
+        "t": 416.6666666666667,
+        "r": 277.66666666666663,
+        "b": 429.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 2,
+       "end_row_offset_idx": 3,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "1",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 409.3333333333333,
+        "t": 417.0,
+        "r": 419.6666666666667,
+        "b": 428.3333333333333,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 2,
+       "end_row_offset_idx": 3,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "1",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 117.66666666666667,
+        "t": 435.0,
+        "r": 182.0,
+        "b": 447.3333333333333,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 3,
+       "end_row_offset_idx": 4,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "D/Transport",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 268.33333333333337,
+        "t": 435.6666666666667,
+        "r": 277.66666666666663,
+        "b": 447.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 3,
+       "end_row_offset_idx": 4,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "1",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 410.3333333333333,
+        "t": 435.6666666666667,
+        "r": 419.0,
+        "b": 447.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 3,
+       "end_row_offset_idx": 4,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "5",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 117.66666666666667,
+        "t": 453.0,
+        "r": 158.66666666666666,
+        "b": 465.33333333333337,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 4,
+       "end_row_offset_idx": 5,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DHLGH",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 268.0,
+        "t": 453.6666666666667,
+        "r": 277.66666666666663,
+        "b": 466.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 4,
+       "end_row_offset_idx": 5,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "0",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 409.3333333333333,
+        "t": 453.3333333333333,
+        "r": 420.3333333333333,
+        "b": 466.33333333333337,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 4,
+       "end_row_offset_idx": 5,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "2",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 117.33333333333333,
+        "t": 472.0,
+        "r": 156.0,
+        "b": 484.33333333333337,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 5,
+       "end_row_offset_idx": 6,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "TOTAL",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 267.33333333333337,
+        "t": 471.33333333333337,
+        "r": 278.33333333333337,
+        "b": 485.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 5,
+       "end_row_offset_idx": 6,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "2",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 406.6666666666667,
+        "t": 471.33333333333337,
+        "r": 423.0,
+        "b": 485.33333333333337,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 5,
+       "end_row_offset_idx": 6,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "17",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ]
+    ]
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/tables/2",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "table",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 108.43199150341471,
+      "t": 304.18398678741096,
+      "r": 486.15474571893685,
+      "b": 148.0126080713702,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "data": {
+    "table_cells": [
+     {
+      "bbox": {
+       "l": 113.66666666666667,
+       "t": 543.6666666666666,
+       "r": 177.0,
+       "b": 557.3333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "Department",
+      "column_header": true,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 204.33333333333331,
+       "t": 544.0,
+       "r": 334.0,
+       "b": 557.3333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "Legacy actions completed",
+      "column_header": true,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 357.6666666666667,
+       "t": 543.6666666666666,
+       "r": 479.0,
+       "b": 557.3333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "Total legacy actions due",
+      "column_header": true,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.33333333333333,
+       "t": 568.6666666666666,
+       "r": 145.66666666666666,
+       "b": 581.6666666666666,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DCEE",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.0,
+       "t": 569.6666666666666,
+       "r": 274.0,
+       "b": 581.3333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "1",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 409.3333333333333,
+       "t": 569.0,
+       "r": 427.3333333333333,
+       "b": 582.3333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "24",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.66666666666667,
+       "t": 587.3333333333334,
+       "r": 149.33333333333334,
+       "b": 600.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DAFM",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.0,
+       "t": 588.3333333333334,
+       "r": 274.0,
+       "b": 600.3333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "3",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 413.6666666666667,
+       "t": 589.0,
+       "r": 422.3333333333333,
+       "b": 599.6666666666666,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "5",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 114.0,
+       "t": 606.0,
+       "r": 178.66666666666669,
+       "b": 619.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "D/Transport",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.33333333333337,
+       "t": 606.6666666666666,
+       "r": 274.33333333333337,
+       "b": 618.6666666666666,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "0",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 414.0,
+       "t": 606.0,
+       "r": 421.3333333333333,
+       "b": 618.6666666666666,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "7",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.66666666666667,
+       "t": 624.3333333333334,
+       "r": 155.66666666666666,
+       "b": 637.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DHLGH",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.33333333333337,
+       "t": 625.3333333333334,
+       "r": 274.0,
+       "b": 637.3333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "1",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 413.0,
+       "t": 625.3333333333334,
+       "r": 423.0,
+       "b": 637.3333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "2",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.0,
+       "t": 642.0,
+       "r": 145.66666666666666,
+       "b": 655.6666666666666,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DPER",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.33333333333337,
+       "t": 644.0,
+       "r": 274.33333333333337,
+       "b": 655.3333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "0",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 413.0,
+       "t": 643.6666666666666,
+       "r": 423.0,
+       "b": 655.6666666666666,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "3",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.33333333333333,
+       "t": 661.3333333333334,
+       "r": 145.33333333333334,
+       "b": 675.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "DETE",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.33333333333337,
+       "t": 662.6666666666666,
+       "r": 274.33333333333337,
+       "b": 674.6666666666666,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "0",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 412.6666666666667,
+       "t": 662.6666666666666,
+       "r": 423.3333333333333,
+       "b": 675.3333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "2",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 113.66666666666667,
+       "t": 679.6666666666666,
+       "r": 152.0,
+       "b": 693.3333333333334,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "text": "TOTAL",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 264.66666666666663,
+       "t": 680.6666666666666,
+       "r": 274.0,
+       "b": 692.6666666666666,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "text": "5",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     },
+     {
+      "bbox": {
+       "l": 409.0,
+       "t": 679.3333333333334,
+       "r": 427.3333333333333,
+       "b": 694.0,
+       "coord_origin": "TOPLEFT"
+      },
+      "row_span": 1,
+      "col_span": 1,
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "text": "43",
+      "column_header": false,
+      "row_header": false,
+      "row_section": false,
+      "fillable": false
+     }
+    ],
+    "num_rows": 8,
+    "num_cols": 3,
+    "orientation": "rot_0",
+    "grid": [
+     [
+      {
+       "bbox": {
+        "l": 113.66666666666667,
+        "t": 543.6666666666666,
+        "r": 177.0,
+        "b": 557.3333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 0,
+       "end_row_offset_idx": 1,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "Department",
+       "column_header": true,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 204.33333333333331,
+        "t": 544.0,
+        "r": 334.0,
+        "b": 557.3333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 0,
+       "end_row_offset_idx": 1,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "Legacy actions completed",
+       "column_header": true,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 357.6666666666667,
+        "t": 543.6666666666666,
+        "r": 479.0,
+        "b": 557.3333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 0,
+       "end_row_offset_idx": 1,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "Total legacy actions due",
+       "column_header": true,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.33333333333333,
+        "t": 568.6666666666666,
+        "r": 145.66666666666666,
+        "b": 581.6666666666666,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 1,
+       "end_row_offset_idx": 2,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DCEE",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.0,
+        "t": 569.6666666666666,
+        "r": 274.0,
+        "b": 581.3333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 1,
+       "end_row_offset_idx": 2,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "1",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 409.3333333333333,
+        "t": 569.0,
+        "r": 427.3333333333333,
+        "b": 582.3333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 1,
+       "end_row_offset_idx": 2,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "24",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.66666666666667,
+        "t": 587.3333333333334,
+        "r": 149.33333333333334,
+        "b": 600.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 2,
+       "end_row_offset_idx": 3,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DAFM",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.0,
+        "t": 588.3333333333334,
+        "r": 274.0,
+        "b": 600.3333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 2,
+       "end_row_offset_idx": 3,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "3",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 413.6666666666667,
+        "t": 589.0,
+        "r": 422.3333333333333,
+        "b": 599.6666666666666,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 2,
+       "end_row_offset_idx": 3,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "5",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 114.0,
+        "t": 606.0,
+        "r": 178.66666666666669,
+        "b": 619.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 3,
+       "end_row_offset_idx": 4,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "D/Transport",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.33333333333337,
+        "t": 606.6666666666666,
+        "r": 274.33333333333337,
+        "b": 618.6666666666666,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 3,
+       "end_row_offset_idx": 4,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "0",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 414.0,
+        "t": 606.0,
+        "r": 421.3333333333333,
+        "b": 618.6666666666666,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 3,
+       "end_row_offset_idx": 4,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "7",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.66666666666667,
+        "t": 624.3333333333334,
+        "r": 155.66666666666666,
+        "b": 637.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 4,
+       "end_row_offset_idx": 5,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DHLGH",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.33333333333337,
+        "t": 625.3333333333334,
+        "r": 274.0,
+        "b": 637.3333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 4,
+       "end_row_offset_idx": 5,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "1",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 413.0,
+        "t": 625.3333333333334,
+        "r": 423.0,
+        "b": 637.3333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 4,
+       "end_row_offset_idx": 5,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "2",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.0,
+        "t": 642.0,
+        "r": 145.66666666666666,
+        "b": 655.6666666666666,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 5,
+       "end_row_offset_idx": 6,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DPER",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.33333333333337,
+        "t": 644.0,
+        "r": 274.33333333333337,
+        "b": 655.3333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 5,
+       "end_row_offset_idx": 6,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "0",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 413.0,
+        "t": 643.6666666666666,
+        "r": 423.0,
+        "b": 655.6666666666666,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 5,
+       "end_row_offset_idx": 6,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "3",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.33333333333333,
+        "t": 661.3333333333334,
+        "r": 145.33333333333334,
+        "b": 675.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 6,
+       "end_row_offset_idx": 7,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "DETE",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.33333333333337,
+        "t": 662.6666666666666,
+        "r": 274.33333333333337,
+        "b": 674.6666666666666,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 6,
+       "end_row_offset_idx": 7,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "0",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 412.6666666666667,
+        "t": 662.6666666666666,
+        "r": 423.3333333333333,
+        "b": 675.3333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 6,
+       "end_row_offset_idx": 7,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "2",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "l": 113.66666666666667,
+        "t": 679.6666666666666,
+        "r": 152.0,
+        "b": 693.3333333333334,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 7,
+       "end_row_offset_idx": 8,
+       "start_col_offset_idx": 0,
+       "end_col_offset_idx": 1,
+       "text": "TOTAL",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 264.66666666666663,
+        "t": 680.6666666666666,
+        "r": 274.0,
+        "b": 692.6666666666666,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 7,
+       "end_row_offset_idx": 8,
+       "start_col_offset_idx": 1,
+       "end_col_offset_idx": 2,
+       "text": "5",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      },
+      {
+       "bbox": {
+        "l": 409.0,
+        "t": 679.3333333333334,
+        "r": 427.3333333333333,
+        "b": 694.0,
+        "coord_origin": "TOPLEFT"
+       },
+       "row_span": 1,
+       "col_span": 1,
+       "start_row_offset_idx": 7,
+       "end_row_offset_idx": 8,
+       "start_col_offset_idx": 2,
+       "end_col_offset_idx": 3,
+       "text": "43",
+       "column_header": false,
+       "row_header": false,
+       "row_section": false,
+       "fillable": false
+      }
+     ]
+    ]
+   },
+   "annotations": []
+  }
+ ],
+ "pictures": [
+  {
+   "self_ref": "#/pictures/0",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/6"
+    },
+    {
+     "$ref": "#/texts/7"
+    },
+    {
+     "$ref": "#/texts/8"
+    }
+   ],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 72.05654890431654,
+      "t": 586.0617130089258,
+      "r": 267.49438321721635,
+      "b": 392.2914899768965,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "$ref": "#/texts/6"
+    }
+   ],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 391.0,
+     "height": 387.0
+    },
+    "uri": "artifacts/image_000001.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/1",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/9"
+    },
+    {
+     "$ref": "#/texts/10"
+    },
+    {
+     "$ref": "#/texts/11"
+    },
+    {
+     "$ref": "#/texts/12"
+    },
+    {
+     "$ref": "#/texts/13"
+    },
+    {
+     "$ref": "#/texts/14"
+    },
+    {
+     "$ref": "#/texts/15"
+    },
+    {
+     "$ref": "#/texts/16"
+    },
+    {
+     "$ref": "#/texts/17"
+    },
+    {
+     "$ref": "#/texts/18"
+    },
+    {
+     "$ref": "#/texts/19"
+    },
+    {
+     "$ref": "#/texts/20"
+    },
+    {
+     "$ref": "#/texts/21"
+    },
+    {
+     "$ref": "#/texts/22"
+    },
+    {
+     "$ref": "#/texts/23"
+    },
+    {
+     "$ref": "#/texts/24"
+    },
+    {
+     "$ref": "#/texts/25"
+    },
+    {
+     "$ref": "#/texts/26"
+    },
+    {
+     "$ref": "#/texts/27"
+    },
+    {
+     "$ref": "#/texts/28"
+    },
+    {
+     "$ref": "#/texts/29"
+    },
+    {
+     "$ref": "#/texts/30"
+    },
+    {
+     "$ref": "#/texts/31"
+    },
+    {
+     "$ref": "#/texts/32"
+    },
+    {
+     "$ref": "#/texts/33"
+    },
+    {
+     "$ref": "#/texts/34"
+    },
+    {
+     "$ref": "#/texts/35"
+    }
+   ],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 356.9506436075301,
+      "t": 584.8818934758202,
+      "r": 513.2863220091955,
+      "b": 353.4372412689281,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 313.0,
+     "height": 463.0
+    },
+    "uri": "artifacts/image_000002.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/2",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/38"
+    }
+   ],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 0.0,
+      "t": 61.55201260020783,
+      "r": 310.74551702921826,
+      "b": 0.43282020115793784,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "$ref": "#/texts/38"
+    }
+   ],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 621.0,
+     "height": 122.0
+    },
+    "uri": "artifacts/image_000003.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/3",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/42"
+    }
+   ],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 66.5664313467653,
+      "t": 821.2936043306202,
+      "r": 384.1332646459797,
+      "b": 761.017944848158,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 635.0,
+     "height": 121.0
+    },
+    "uri": "artifacts/image_000004.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/4",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/43"
+    },
+    {
+     "$ref": "#/texts/44"
+    },
+    {
+     "$ref": "#/texts/45"
+    },
+    {
+     "$ref": "#/texts/46"
+    },
+    {
+     "$ref": "#/texts/47"
+    },
+    {
+     "$ref": "#/texts/48"
+    },
+    {
+     "$ref": "#/texts/49"
+    },
+    {
+     "$ref": "#/texts/50"
+    },
+    {
+     "$ref": "#/texts/51"
+    },
+    {
+     "$ref": "#/texts/52"
+    },
+    {
+     "$ref": "#/texts/53"
+    },
+    {
+     "$ref": "#/texts/54"
+    },
+    {
+     "$ref": "#/texts/55"
+    },
+    {
+     "$ref": "#/texts/56"
+    },
+    {
+     "$ref": "#/texts/57"
+    },
+    {
+     "$ref": "#/texts/58"
+    },
+    {
+     "$ref": "#/texts/59"
+    },
+    {
+     "$ref": "#/texts/60"
+    },
+    {
+     "$ref": "#/texts/61"
+    },
+    {
+     "$ref": "#/texts/62"
+    },
+    {
+     "$ref": "#/texts/63"
+    },
+    {
+     "$ref": "#/texts/64"
+    },
+    {
+     "$ref": "#/texts/65"
+    }
+   ],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 76.99151894045836,
+      "t": 749.1091919888567,
+      "r": 500.2268079498086,
+      "b": 548.113900672387,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 846.0,
+     "height": 402.0
+    },
+    "uri": "artifacts/image_000005.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/5",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/73"
+    },
+    {
+     "$ref": "#/texts/74"
+    },
+    {
+     "$ref": "#/texts/75"
+    },
+    {
+     "$ref": "#/texts/76"
+    }
+   ],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 21.658150546963583,
+      "t": 278.23543575404653,
+      "r": 185.01877722229412,
+      "b": 160.05532033816087,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 327.0,
+     "height": 237.0
+    },
+    "uri": "artifacts/image_000006.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/6",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 25.960300672543926,
+      "t": 139.91940146040747,
+      "r": 168.98542122675747,
+      "b": 37.79486647073554,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 286.0,
+     "height": 204.0
+    },
+    "uri": "artifacts/image_000007.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/7",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 300.4867995730406,
+      "t": 495.97978225708005,
+      "r": 317.59959222350665,
+      "b": 478.9096249212052,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 34.0,
+     "height": 34.0
+    },
+    "uri": "artifacts/image_000008.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/8",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 33.44406130584614,
+      "t": 422.3584505747163,
+      "r": 50.50637442759059,
+      "b": 405.1050591232771,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 34.0,
+     "height": 35.0
+    },
+    "uri": "artifacts/image_000009.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/9",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 33.57728778941519,
+      "t": 392.64382718047733,
+      "r": 50.21424163378005,
+      "b": 375.16442155851604,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 33.0,
+     "height": 35.0
+    },
+    "uri": "artifacts/image_000010.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/10",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 33.90534186006072,
+      "t": 365.0319258741075,
+      "r": 50.593922062201784,
+      "b": 348.3350413002141,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 33.0,
+     "height": 33.0
+    },
+    "uri": "artifacts/image_000011.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/11",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/groups/6"
+    },
+    {
+     "$ref": "#/texts/92"
+    },
+    {
+     "$ref": "#/texts/93"
+    }
+   ],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 42.41439433867179,
+      "t": 290.6413465558775,
+      "r": 202.79695932826098,
+      "b": 200.2914571918841,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 321.0,
+     "height": 181.0
+    },
+    "uri": "artifacts/image_000012.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/12",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 60.81017246604765,
+      "t": 123.61922408658927,
+      "r": 131.57855498857944,
+      "b": 30.643335058071784,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 141.0,
+     "height": 185.0
+    },
+    "uri": "artifacts/image_000013.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/13",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/95"
+    }
+   ],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 66.86565085832224,
+      "t": 821.3859880423829,
+      "r": 314.79599524151075,
+      "b": 762.3145512535114,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 496.0,
+     "height": 118.0
+    },
+    "uri": "artifacts/image_000014.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/14",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/96"
+    },
+    {
+     "$ref": "#/texts/97"
+    },
+    {
+     "$ref": "#/texts/98"
+    },
+    {
+     "$ref": "#/texts/99"
+    },
+    {
+     "$ref": "#/texts/100"
+    },
+    {
+     "$ref": "#/texts/101"
+    },
+    {
+     "$ref": "#/texts/102"
+    },
+    {
+     "$ref": "#/texts/103"
+    },
+    {
+     "$ref": "#/texts/104"
+    },
+    {
+     "$ref": "#/texts/105"
+    },
+    {
+     "$ref": "#/texts/106"
+    },
+    {
+     "$ref": "#/texts/107"
+    },
+    {
+     "$ref": "#/texts/108"
+    },
+    {
+     "$ref": "#/texts/109"
+    },
+    {
+     "$ref": "#/texts/110"
+    },
+    {
+     "$ref": "#/texts/111"
+    },
+    {
+     "$ref": "#/texts/112"
+    },
+    {
+     "$ref": "#/texts/113"
+    },
+    {
+     "$ref": "#/texts/114"
+    },
+    {
+     "$ref": "#/texts/115"
+    },
+    {
+     "$ref": "#/texts/116"
+    },
+    {
+     "$ref": "#/texts/117"
+    },
+    {
+     "$ref": "#/texts/118"
+    }
+   ],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 77.25949593291826,
+      "t": 752.0919413056906,
+      "r": 509.56112776030466,
+      "b": 589.5190894915655,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 864.0,
+     "height": 325.0
+    },
+    "uri": "artifacts/image_000015.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/15",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 294.9760154509064,
+      "t": 309.72479064361494,
+      "r": 311.747517870807,
+      "b": 293.24189788528406,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 33.0,
+     "height": 33.0
+    },
+    "uri": "artifacts/image_000016.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/16",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 277.35154653889697,
+      "t": 187.3262932892933,
+      "r": 293.8895073184839,
+      "b": 170.9195624547673,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 33.0,
+     "height": 33.0
+    },
+    "uri": "artifacts/image_000017.png"
+   },
+   "annotations": []
+  },
+  {
+   "self_ref": "#/pictures/17",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [],
+   "content_layer": "body",
+   "label": "picture",
+   "prov": [
+    {
+     "page_no": 9,
+     "bbox": {
+      "l": 277.4494194450634,
+      "t": 158.51957128964239,
+      "r": 294.16227737058085,
+      "b": 142.06096734996083,
+      "coord_origin": "BOTTOMLEFT"
+     },
+     "charspan": [
+      0,
+      0
+     ]
+    }
+   ],
+   "captions": [],
+   "references": [],
+   "footnotes": [],
+   "image": {
+    "mimetype": "image/png",
+    "dpi": 144,
+    "size": {
+     "width": 33.0,
+     "height": 33.0
+    },
+    "uri": "artifacts/image_000018.png"
+   },
+   "annotations": []
+  }
+ ],
+ "groups": [
+  {
+   "self_ref": "#/groups/0",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/67"
+    },
+    {
+     "$ref": "#/texts/68"
+    },
+    {
+     "$ref": "#/texts/69"
+    },
+    {
+     "$ref": "#/texts/70"
+    },
+    {
+     "$ref": "#/texts/71"
+    },
+    {
+     "$ref": "#/texts/72"
+    }
+   ],
+   "content_layer": "body",
+   "name": "list",
+   "label": "list"
+  },
+  {
+   "self_ref": "#/groups/1",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/78"
+    }
+   ],
+   "content_layer": "body",
+   "name": "list",
+   "label": "list"
+  },
+  {
+   "self_ref": "#/groups/2",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/80"
+    }
+   ],
+   "content_layer": "body",
+   "name": "list",
+   "label": "list"
+  },
+  {
+   "self_ref": "#/groups/3",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/83"
+    }
+   ],
+   "content_layer": "body",
+   "name": "list",
+   "label": "list"
+  },
+  {
+   "self_ref": "#/groups/4",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/85"
+    }
+   ],
+   "content_layer": "body",
+   "name": "list",
+   "label": "list"
+  },
+  {
+   "self_ref": "#/groups/5",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/87"
+    },
+    {
+     "$ref": "#/texts/88"
+    },
+    {
+     "$ref": "#/texts/89"
+    },
+    {
+     "$ref": "#/texts/90"
+    },
+    {
+     "$ref": "#/texts/94"
+    }
+   ],
+   "content_layer": "body",
+   "name": "list",
+   "label": "list"
+  },
+  {
+   "self_ref": "#/groups/6",
+   "parent": {
+    "$ref": "#/pictures/11"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/91"
+    }
+   ],
+   "content_layer": "body",
+   "name": "group",
+   "label": "list"
+  },
+  {
+   "self_ref": "#/groups/7",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/123"
+    }
+   ],
+   "content_layer": "body",
+   "name": "list",
+   "label": "list"
+  },
+  {
+   "self_ref": "#/groups/8",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "children": [
+    {
+     "$ref": "#/texts/125"
+    },
+    {
+     "$ref": "#/texts/126"
+    }
+   ],
+   "content_layer": "body",
+   "name": "list",
+   "label": "list"
+  }
+ ],
+ "pages": {
+  "4": {
+   "size": {
+    "width": 595.32,
+    "height": 841.92
+   },
+   "page_no": 4
+  },
+  "5": {
+   "size": {
+    "width": 595.32,
+    "height": 841.92
+   },
+   "page_no": 5
+  },
+  "6": {
+   "size": {
+    "width": 595.276,
+    "height": 841.89
+   },
+   "page_no": 6
+  },
+  "9": {
+   "size": {
+    "width": 595.276,
+    "height": 841.89
+   },
+   "page_no": 9
+  }
+ }
+}

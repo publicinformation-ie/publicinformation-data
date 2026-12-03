@@ -10,7 +10,11 @@
     "extract_action_status",
     "fetch_status_annexes",
     "extract_annex_status",
+    "convert_pdfs",
+    "detect_graphic_pages",
+    "rasterise_graphic_pages",
     "assemble_sections",
+    "assemble_html",
     "publish_bundles"
   ],
   "input_steps": {
@@ -20,7 +24,15 @@
     "extract_action_status": "clean_text",
     "assemble_sections": "clean_text",
     "fetch_status_annexes": "fetch_pdfs",
-    "extract_annex_status": "fetch_status_annexes"
+    "extract_annex_status": "fetch_status_annexes",
+    "convert_pdfs": "fetch_pdfs",
+    "detect_graphic_pages": "extract_pages",
+    "rasterise_graphic_pages": "detect_graphic_pages",
+    "assemble_html": "convert_pdfs",
+    "publish_bundles": "assemble_html"
+  },
+  "slow_steps": {
+    "convert_pdfs": "local-compute"
   },
   "always_run": [
     "fetch_status_annexes"
