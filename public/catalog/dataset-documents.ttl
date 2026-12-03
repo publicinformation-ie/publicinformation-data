@@ -8,16 +8,16 @@
 
 <https://data.publicinformation.ie/dataset/documents>
     a dcat:Dataset ;
-    dct:title "Transport Policy Documents (Markdown bundles)"@en ;
-    dct:description "Reproducible per-document bundles (Markdown sections, figures, llms.txt) of the curated transport-policy PDFs that convert fully; documents that do not (coverage gaps) are listed under `failed` in `index.json`. Each published document is linked to its `policy_id` and `policy_role`."@en ;
+    dct:title "Transport Policy Documents (HTML bundles)"@en ;
+    dct:description "Reproducible per-document bundles (HTML sections, figures, full text as HTML and Markdown, llms.txt) of the curated transport-policy PDFs that convert fully; documents that do not, or are held back, are listed under `failed` in `index.json`. Each published document is linked to its `policy_id` and `policy_role`."@en ;
     dct:publisher <https://www.publicinformation.ie/> ;
     dct:creator <https://www.publicinformation.ie/> ;
     dct:issued "2026-10-13"^^xsd:date ;
-    dct:modified "2026-11-08"^^xsd:date ;
-    owl:versionInfo "1.0.0" ;
+    dct:modified "2026-12-03"^^xsd:date ;
+    owl:versionInfo "2.0.0" ;
     dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcat:keyword "transport", "documents", "Markdown", "Ireland", "open data"@en ;
+    dcat:keyword "transport", "documents", "HTML", "Ireland", "open data"@en ;
     dcat:theme <http://data.europa.eu/m8g/GOVERNMENT> ;
     dcat:contactPoint [
         a vcard:Organization ;

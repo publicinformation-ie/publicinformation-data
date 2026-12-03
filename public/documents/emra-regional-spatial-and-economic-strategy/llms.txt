@@ -1,70 +1,93 @@
 # Regional Spatial & Economic Strategy 2019-2031
 
-> Eastern and Midland Regional Assembly — 11 chapters, 51 sections, 244 source pages.
+> Eastern and Midland Regional Assembly — 14 chapters, 70 sections, 244 source pages.
 > Source: https://www.emra.ie/rses-download/EMRA-RSES.pdf
-> Full text: full.md
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
 
 ## Chapters
 
-- [Front Matter](sections/front-matter/) — pages 1–5
-  - [Front Matter](sections/front-matter/front-matter.md) — pages 1–5
+- [Front Matter](sections/front-matter/) — pages 1–4
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–4
 - [Cathaoirleach’s Message](sections/cathaoirleach-s-message/) — pages 5–5
-  - [Cathaoirleach’s Message](sections/cathaoirleach-s-message/overview.md) — pages 5–5
-- [1 Introduction](sections/1-introduction/) — pages 6–20
-  - [1.1 Vision and Eastern and Midland Regional Assembly](sections/1-introduction/1-2-eastern-and-midland-regional-assembly.md) — pages 6–8
-  - [1.3 What is a Regional Spatial and Economic Strategy (RSES)?](sections/1-introduction/1-3-what-is-a-regional-spatial-and-economic-strategy-rses.md) — pages 8–10
-  - [1.4 Spatial and Economic Policy Background](sections/1-introduction/1-4-spatial-and-economic-policy-background.md) — pages 10–13
-  - [1.5 The RSES Process](sections/1-introduction/1-5-the-rses-process.md) — pages 13–14
-  - [1.6 Regional Proﬁle](sections/1-introduction/1-6-regional-pro-le.md) — pages 14–20
+  - [Cathaoirleach’s Message](sections/cathaoirleach-s-message/overview.html) — pages 5–5
+- [Introduction](sections/1-introduction/) — pages 6–20
+  - [Vision](sections/1-introduction/1-1-vision.html) — pages 6–7
+  - [What is a Regional Spatial and Economic Strategy (RSES)?](sections/1-introduction/1-3-what-is-a-regional-spatial-and-economic-strategy-rses.html) — pages 8–9
+  - [Spatial and Economic Policy Background](sections/1-introduction/1-4-spatial-and-economic-policy-background.html) — pages 10–12
+  - [The RSES Process](sections/1-introduction/1-5-the-rses-process.html) — pages 13–13
+  - [Regional Proﬁle](sections/1-introduction/1-6-regional-pro-le.html) — pages 14–20
 - [Members of the Eastern and Midland Regional Assembly](sections/members-of-the-eastern-and-midland-regional-assembly/) — pages 5–6
-  - [Members of the Eastern and Midland Regional Assembly](sections/members-of-the-eastern-and-midland-regional-assembly/overview.md) — pages 5–6
-- [2 Strategic Vision](sections/2-strategic-vision/) — pages 20–26
-  - [2.1 Our Shared Goals](sections/2-strategic-vision/2-1-our-shared-goals.md) — pages 20–23
-  - [2.2 Vision and Key Principles](sections/2-strategic-vision/2-2-vision-and-key-principles.md) — pages 23–24
-  - [2.3 Regional Strategic Outcomes](sections/2-strategic-vision/2-3-regional-strategic-outcomes.md) — pages 24–26
-- [3 Growth Strategy](sections/3-growth-strategy/) — pages 26–103
-  - [Settlement Strategy](sections/3-growth-strategy/settlement-strategy.md) — pages 45–46
-  - [3 Growth Strategy](sections/3-growth-strategy/overview.md) — pages 26–27
-  - [3.1 Developing a Growth Strategy for the Region](sections/3-growth-strategy/3-1-developing-a-growth-strategy-for-the-region.md) — pages 27–33
-  - [3.2 Growth Enablers for the Region](sections/3-growth-strategy/3-2-growth-enablers-for-the-region.md) — pages 33–45
-  - [4.3 Deﬁning a Settlement Typology](sections/3-growth-strategy/4-3-de-ning-a-settlement-typology.md) — pages 46–52
-  - [4.4 Dublin City and Suburbs](sections/3-growth-strategy/4-4-dublin-city-and-suburbs.md) — pages 52–53
-  - [4.5 Regional Growth Centres](sections/3-growth-strategy/4-5-regional-growth-centres.md) — pages 53–71
-  - [4.6 Key Towns](sections/3-growth-strategy/4-6-key-towns.md) — pages 71–93
-  - [4.7 Self-Sustaining Growth Towns and Self-Sustaining Towns](sections/3-growth-strategy/4-7-self-sustaining-growth-towns-and-self-sustaining-towns.md) — pages 93–98
-  - [5.1 Introduction and Context](sections/3-growth-strategy/5-1-introduction-and-context.md) — pages 98–100
-  - [5.2 Vision](sections/3-growth-strategy/5-2-vision.md) — pages 100–101
-  - [5.3 Guiding Principles for the growth of the Dublin Metropolitan Area](sections/3-growth-strategy/5-3-guiding-principles-for-the-growth-of-the-dublin-metropolitan-area.md) — pages 101–102
-  - [5.4 Metropolitan Area Strategy](sections/3-growth-strategy/5-4-metropolitan-area-strategy.md) — pages 102–103
-- [Dublin Metropolitan Area Strategic Plan](sections/dublin-metropolitan-area-strategic-plan/) — pages 103–218
-  - [Dublin Metropolitan Area Strategic Plan](sections/dublin-metropolitan-area-strategic-plan/overview.md) — pages 103–106
-  - [Rural Places: Towns, Villages and the Countryside](sections/dublin-metropolitan-area-strategic-plan/rural-places-towns-villages-and-the-countryside.md) — pages 133–136
-  - [5.5 Enabling Infrastructure](sections/dublin-metropolitan-area-strategic-plan/5-5-enabling-infrastructure.md) — pages 106–107
-  - [5.6 Integrated Land use and Transportation](sections/dublin-metropolitan-area-strategic-plan/5-6-integrated-land-use-and-transportation.md) — pages 107–112
-  - [5.7 Housing Delivery](sections/dublin-metropolitan-area-strategic-plan/5-7-housing-delivery.md) — pages 112–114
-  - [5.8 Employment Generation](sections/dublin-metropolitan-area-strategic-plan/5-8-employment-generation.md) — pages 114–116
-  - [5.9 Green Infrastructure and Amenities](sections/dublin-metropolitan-area-strategic-plan/5-9-green-infrastructure-and-amenities.md) — pages 116–122
-  - [6.2 Proﬁle](sections/dublin-metropolitan-area-strategic-plan/6-2-pro-le.md) — pages 122–124
-  - [6.3 Economic Strategy](sections/dublin-metropolitan-area-strategic-plan/6-3-economic-strategy.md) — pages 124–132
-  - [6.4 The Region’s Economic Engines and their Sectoral Opportunities](sections/dublin-metropolitan-area-strategic-plan/6-4-the-region-s-economic-engines-and-their-sectoral-opportunities.md) — pages 132–133
-  - [6.5 Speciﬁc Sectors: Retail, Tourism, Marine, Low Carbon Economy and Agriculture](sections/dublin-metropolitan-area-strategic-plan/6-5-speci-c-sectors-retail-tourism-marine-low-carbon-economy-and-agriculture.md) — pages 136–142
-  - [6.6 Drivers for Resilient, Sustainable and Inclusive Economic Growth](sections/dublin-metropolitan-area-strategic-plan/6-6-drivers-for-resilient-sustainable-and-inclusive-economic-growth.md) — pages 142–218
-- [4 People and Place](sections/4-people-and-place/) — pages 243–244
-  - [4 People and Place](sections/4-people-and-place/overview.md) — pages 243–244
-- [6 Economy and Employment](sections/6-economy-and-employment/) — pages 243–243
-  - [6 Economy and Employment](sections/6-economy-and-employment/overview.md) — pages 243–243
-- [10 Infrastructure](sections/10-infrastructure/) — pages 218–228
-  - [10 Infrastructure](sections/10-infrastructure/overview.md) — pages 218–218
-  - [10.1 Introduction](sections/10-infrastructure/10-1-introduction.md) — pages 218–219
-  - [10.2 Sustainable Management of Water](sections/10-infrastructure/10-2-sustainable-management-of-water.md) — pages 219–224
-  - [10.3 Energy](sections/10-infrastructure/10-3-energy.md) — pages 224–227
-  - [10.4 Waste Management](sections/10-infrastructure/10-4-waste-management.md) — pages 227–228
-- [11 All Island Cohesion](sections/11-all-island-cohesion/) — pages 228–243
-  - [11.1 Introduction](sections/11-all-island-cohesion/11-1-introduction.md) — pages 228–229
-  - [11.2 Collaboration with Northern Ireland in Support of an All Island Approach](sections/11-all-island-cohesion/11-2-collaboration-with-northern-ireland-in-support-of-an-all-island-approach.md) — pages 229–232
-  - [11.3 Collaboration with the Southern Region and Northern and Western Region](sections/11-all-island-cohesion/11-3-collaboration-with-the-southern-region-and-northern-and-western-region.md) — pages 232–234
-  - [12 Implementation](sections/11-all-island-cohesion/12-implementation.md) — pages 234–234
-  - [12.1 Introduction](sections/11-all-island-cohesion/12-1-introduction.md) — pages 234–235
-  - [12.2 Legislative Background](sections/11-all-island-cohesion/12-2-legislative-background.md) — pages 235–237
-  - [12.3 Implementation](sections/11-all-island-cohesion/12-3-implementation.md) — pages 237–241
-  - [12.4 Monitoring and Reporting](sections/11-all-island-cohesion/12-4-monitoring-and-reporting.md) — pages 241–243
+  - [Members of the Eastern and Midland Regional Assembly](sections/members-of-the-eastern-and-midland-regional-assembly/overview.html) — pages 5–6
+- [Strategic Vision](sections/2-strategic-vision/) — pages 20–26
+  - [Our Shared Goals](sections/2-strategic-vision/2-1-our-shared-goals.html) — pages 20–22
+  - [Vision and Key Principles](sections/2-strategic-vision/2-2-vision-and-key-principles.html) — pages 23–23
+  - [Regional Strategic Outcomes](sections/2-strategic-vision/2-3-regional-strategic-outcomes.html) — pages 24–26
+- [Growth Strategy](sections/3-growth-strategy/) — pages 26–103
+  - [Settlement Strategy](sections/3-growth-strategy/settlement-strategy.html) — pages 45–45
+  - [Growth Strategy](sections/3-growth-strategy/overview.html) — pages 26–27
+  - [Developing a Growth Strategy for the Region](sections/3-growth-strategy/3-1-developing-a-growth-strategy-for-the-region.html) — pages 27–32
+  - [Growth Enablers for the Region](sections/3-growth-strategy/3-2-growth-enablers-for-the-region.html) — pages 33–42
+  - [Introduction and context](sections/3-growth-strategy/4-1-introduction-and-context.html) — pages 42–45
+  - [Deﬁning a Settlement Typology](sections/3-growth-strategy/4-3-de-ning-a-settlement-typology.html) — pages 46–51
+  - [Dublin City and Suburbs](sections/3-growth-strategy/4-4-dublin-city-and-suburbs.html) — pages 52–52
+  - [Regional Growth Centres](sections/3-growth-strategy/4-5-regional-growth-centres.html) — pages 53–70
+  - [Key Towns](sections/3-growth-strategy/4-6-key-towns.html) — pages 71–92
+  - [Self-Sustaining Growth Towns and Self-Sustaining Towns](sections/3-growth-strategy/4-7-self-sustaining-growth-towns-and-self-sustaining-towns.html) — pages 93–100
+  - [Guiding Principles for the growth of the Dublin Metropolitan Area](sections/3-growth-strategy/5-3-guiding-principles-for-the-growth-of-the-dublin-metropolitan-area.html) — pages 101–101
+  - [Metropolitan Area Strategy](sections/3-growth-strategy/5-4-metropolitan-area-strategy.html) — pages 102–103
+- [Dublin Metropolitan Area Strategic Plan](sections/dublin-metropolitan-area-strategic-plan/) — pages 104–150
+  - [Dublin Metropolitan Area Strategic Plan](sections/dublin-metropolitan-area-strategic-plan/overview.html) — pages 104–105
+  - [Rural Places: Towns, Villages and the Countryside](sections/dublin-metropolitan-area-strategic-plan/rural-places-towns-villages-and-the-countryside.html) — pages 133–135
+  - [Enabling Infrastructure](sections/dublin-metropolitan-area-strategic-plan/5-5-enabling-infrastructure.html) — pages 106–106
+  - [Integrated Land use and Transportation](sections/dublin-metropolitan-area-strategic-plan/5-6-integrated-land-use-and-transportation.html) — pages 107–111
+  - [Housing Delivery](sections/dublin-metropolitan-area-strategic-plan/5-7-housing-delivery.html) — pages 112–113
+  - [Employment Generation](sections/dublin-metropolitan-area-strategic-plan/5-8-employment-generation.html) — pages 114–115
+  - [Green Infrastructure and Amenities](sections/dublin-metropolitan-area-strategic-plan/5-9-green-infrastructure-and-amenities.html) — pages 116–121
+  - [Proﬁle](sections/dublin-metropolitan-area-strategic-plan/6-2-pro-le.html) — pages 122–123
+  - [Economic Strategy](sections/dublin-metropolitan-area-strategic-plan/6-3-economic-strategy.html) — pages 124–131
+  - [The Region’s Economic Engines and their Sectoral Opportunities](sections/dublin-metropolitan-area-strategic-plan/6-4-the-region-s-economic-engines-and-their-sectoral-opportunities.html) — pages 132–133
+  - [Speciﬁc Sectors: Retail, Tourism, Marine, Low Carbon Economy and Agriculture](sections/dublin-metropolitan-area-strategic-plan/6-5-speci-c-sectors-retail-tourism-marine-low-carbon-economy-and-agriculture.html) — pages 136–141
+  - [Drivers for Resilient, Sustainable and Inclusive Economic Growth](sections/dublin-metropolitan-area-strategic-plan/6-6-drivers-for-resilient-sustainable-and-inclusive-economic-growth.html) — pages 142–150
+- [People and Place](sections/4-people-and-place/) — pages 243–244
+  - [People and Place](sections/4-people-and-place/overview.html) — pages 243–244
+- [Economy and Employment](sections/6-economy-and-employment/) — pages 243–243
+  - [Economy and Employment](sections/6-economy-and-employment/overview.html) — pages 243–243
+- [Environment and Climate](sections/7-environment-and-climate/) — pages 150–182
+  - [Introduction](sections/7-environment-and-climate/7-1-introduction.html) — pages 150–151
+  - [Integrated Land and Marine Planning](sections/7-environment-and-climate/7-2-integrated-land-and-marine-planning.html) — pages 152–154
+  - [A Clean and Healthy Environment](sections/7-environment-and-climate/7-3-a-clean-and-healthy-environment.html) — pages 155–157
+  - [Flood Risk Management](sections/7-environment-and-climate/7-4-flood-risk-management.html) — pages 158–159
+  - [Biodiversity and Natural Heritage](sections/7-environment-and-climate/7-5-biodiversity-and-natural-heritage.html) — pages 160–162
+  - [Ecosystem Services](sections/7-environment-and-climate/7-6-ecosystem-services.html) — pages 163–163
+  - [Green Infrastructure](sections/7-environment-and-climate/7-7-green-infrastructure.html) — pages 164–168
+  - [Landscape](sections/7-environment-and-climate/7-8-landscape.html) — pages 169–171
+  - [Climate Change](sections/7-environment-and-climate/7-9-climate-change.html) — pages 172–182
+- [Connectivity](sections/8-connectivity/) — pages 182–198
+  - [Introduction](sections/8-connectivity/8-1-introduction.html) — pages 182–183
+  - [Transport Strategy](sections/8-connectivity/8-2-transport-strategy.html) — pages 183–184
+  - [Framework for the Integration of Transport planning with Spatial Planning Policies](sections/8-connectivity/8-3-framework-for-the-integration-of-transport-planning-with-spatial-planning-policies.html) — pages 185–189
+  - [Transport Investment Priorities](sections/8-connectivity/8-4-transport-investment-priorities.html) — pages 190–193
+  - [International Connectivity](sections/8-connectivity/8-5-international-connectivity.html) — pages 194–196
+  - [Communications Network and Digital Infrastructure](sections/8-connectivity/8-6-communications-network-and-digital-infrastructure.html) — pages 197–198
+- [Quality of Life](sections/9-quality-of-life/) — pages 198–218
+  - [Healthy Placemaking](sections/9-quality-of-life/healthy-placemaking.html) — pages 205–207
+  - [Introduction](sections/9-quality-of-life/9-1-introduction.html) — pages 198–199
+  - [Diverse and Inclusive Region](sections/9-quality-of-life/9-2-diverse-and-inclusive-region.html) — pages 199–200
+  - [Housing and Regeneration](sections/9-quality-of-life/9-3-housing-and-regeneration.html) — pages 201–205
+  - [Social and Economic Opportunity](sections/9-quality-of-life/9-5-social-and-economic-opportunity.html) — pages 208–210
+  - [Access to Childcare, Education and Health Services](sections/9-quality-of-life/9-6-access-to-childcare-education-and-health-services.html) — pages 211–213
+  - [Access to Arts, Culture, Language and Heritage](sections/9-quality-of-life/9-7-access-to-arts-culture-language-and-heritage.html) — pages 214–218
+- [Infrastructure](sections/10-infrastructure/) — pages 218–228
+  - [Introduction](sections/10-infrastructure/10-1-introduction.html) — pages 218–219
+  - [Sustainable Management of Water](sections/10-infrastructure/10-2-sustainable-management-of-water.html) — pages 219–223
+  - [Energy](sections/10-infrastructure/10-3-energy.html) — pages 224–226
+  - [Waste Management](sections/10-infrastructure/10-4-waste-management.html) — pages 227–228
+- [All Island Cohesion](sections/11-all-island-cohesion/) — pages 228–242
+  - [Introduction](sections/11-all-island-cohesion/11-1-introduction.html) — pages 228–229
+  - [Collaboration with Northern Ireland in Support of an All Island Approach](sections/11-all-island-cohesion/11-2-collaboration-with-northern-ireland-in-support-of-an-all-island-approach.html) — pages 229–231
+  - [Collaboration with the Southern Region and Northern and Western Region](sections/11-all-island-cohesion/11-3-collaboration-with-the-southern-region-and-northern-and-western-region.html) — pages 232–234
+  - [Introduction](sections/11-all-island-cohesion/12-1-introduction.html) — pages 234–235
+  - [Legislative Background](sections/11-all-island-cohesion/12-2-legislative-background.html) — pages 235–236
+  - [Implementation](sections/11-all-island-cohesion/12-3-implementation.html) — pages 237–240
+  - [Monitoring and Reporting](sections/11-all-island-cohesion/12-4-monitoring-and-reporting.html) — pages 241–242

@@ -16,3 +16,8 @@
 - cop-rec 149 -> 161 (route-identical to 1.x). cop-fishing 131 -> 141 (the handoff expected 140; it has 10 matched empties).
 - Route parity: 26/37 identical, 11 changed; 12 dropped (was 33).
 - NIF's five restored headings show the printed pipe (`4.3 | Investment Hierarchies`).
+
+## Publish (2026-12-03, local, on this branch)
+- Final review run; maintainer decided to list five further heading-only stubs as known defects and publish.
+- Bounded publish: `assemble_html` then `publish_bundles --force` (not the full pipeline): 38 published, 2 held, 1,332 sections, no publish errors.
+- Awaiting maintainer review of the `public/documents` diff before push and merge.
