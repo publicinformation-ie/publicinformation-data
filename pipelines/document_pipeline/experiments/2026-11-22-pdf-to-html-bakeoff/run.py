@@ -42,13 +42,27 @@ STAGE1_DOCS = [
 ]
 ALL_DOCS = HELD + STAGE1_DOCS
 TOOLS = ["docling", "mineru", "ours"]
-TOOLS1 = ["docling", "mineru", "marker", "marker1", "pymupdf4llm", "pdf2htmlex", "ours"]
+TOOLS1_BASE = ["docling", "mineru", "marker", "marker1", "pymupdf4llm", "pdf2htmlex", "ours"]  # what a bare run converts
+TOOLS1 = TOOLS1_BASE + ["docling_vlm_500m", "docling_vlm_500m_bt", "docling_vlm_2b", "docling_vlm_500m_tf"]
+# compare-granite-docling-v2: Granite Docling V2 rows. They share one environment and run page-scoped.
+VLM_ROWS = {
+    "docling_vlm_500m": {"preset": "granite_docling_v2_500m", "engine": "mlx", "backend_text": False},
+    "docling_vlm_500m_bt": {"preset": "granite_docling_v2_500m", "engine": "mlx", "backend_text": True},
+    "docling_vlm_2b": {"preset": "granite_docling_v2_2b", "engine": "mlx", "backend_text": False},
+    "docling_vlm_500m_tf": {"preset": "granite_docling_v2_500m", "engine": "transformers", "backend_text": False},
+}
+ENV_OF = {t: "docling_vlm" for t in VLM_ROWS}
+MODELS_DIR = RESULTS / "docling_models"
 DETERMINISM_DOC = "gda-cycle-network-plan-2022"
 PINS = {
     "marker1": "marker-pdf==1.10.2 six==1.17.0",
     "marker": "marker-pdf==2.2.0",
     "pymupdf4llm": "pymupdf4llm==2.1",
     "docling": "docling==2.151.1",
+    "docling_vlm_500m": "docling[vlm]==2.155.0 mlx-vlm>=0.8.1 transformers>=5.23.0 pymupdf (hash-locked)",
+    "docling_vlm_500m_bt": "docling[vlm]==2.155.0 mlx-vlm>=0.8.1 transformers>=5.23.0 pymupdf (hash-locked)",
+    "docling_vlm_2b": "docling[vlm]==2.155.0 mlx-vlm>=0.8.1 transformers>=5.23.0 pymupdf (hash-locked)",
+    "docling_vlm_500m_tf": "docling[vlm]==2.155.0 mlx-vlm>=0.8.1 transformers>=5.23.0 pymupdf (hash-locked)",
     "mineru": "mineru[core]==3.4.5 six==1.17.0",
 }
 MD_CONVERTER = "markdown-it-py==4.3.0 (commonmark + table, html enabled)"
@@ -219,12 +233,18 @@ def pdf_pages(pdf):
 
 
 def tool_env_python(tool):
-    return RESULTS / "envs" / tool / "bin" / "python"
+    return RESULTS / "envs" / ENV_OF.get(tool, tool) / "bin" / "python"
 
 
 def ensure_env(tool):
     py = tool_env_python(tool)
     if py.exists():
+        return
+    if tool in VLM_ROWS:
+        env_dir = RESULTS / "envs" / ENV_OF[tool]
+        subprocess.run(["uv", "venv", "--python", "3.12", "--allow-existing", str(env_dir)], check=True)
+        subprocess.run(["uv", "pip", "install", "--python", str(py), "--require-hashes", "-r",
+                        str(env_dir / "requirements.lock")], check=True)
         return
     subprocess.run(["uv", "venv", "--python", "3.12", str(RESULTS / "envs" / tool)], check=True)
     subprocess.run(["uv", "pip", "install", "--python", str(py), *PINS[tool].split()], check=True)
@@ -253,7 +273,7 @@ def marker_device(tool="marker"):
     return r.stdout.strip() or f"unknown ({r.stderr[-200:]})"
 
 
-def run_tool(tool, doc, pdf, out_dir, smoke, log_tag=""):
+def run_tool(tool, doc, pdf, out_dir, smoke, log_tag="", page_set=None):
     if tool == "pdf2htmlex":
         shutil.rmtree(out_dir, ignore_errors=True)
         out_dir.mkdir(parents=True)
@@ -267,6 +287,9 @@ def run_tool(tool, doc, pdf, out_dir, smoke, log_tag=""):
         return False
     n_pages = pdf_pages(pdf)
     pages = SMOKE_PAGES if smoke else n_pages
+    if tool in VLM_ROWS:
+        import vlm_lib
+        pages = len(vlm_lib.parse_page_set(page_set)) if page_set else n_pages
     shutil.rmtree(out_dir, ignore_errors=True)
     out_dir.mkdir(parents=True)
     env = dict(os.environ)
@@ -280,6 +303,18 @@ def run_tool(tool, doc, pdf, out_dir, smoke, log_tag=""):
             cmd = [str(tool_env_python("docling")), str(HERE / "worker_docling.py"), str(pdf), str(out_dir)]
             if smoke:
                 cmd += ["--pages", str(SMOKE_PAGES)]
+        elif tool in VLM_ROWS:
+            row = VLM_ROWS[tool]
+            cmd = [str(tool_env_python(tool)), str(HERE / "worker_docling_vlm.py"), str(pdf), str(out_dir),
+                   "--preset", row["preset"], "--engine", row["engine"], "--tool", tool, "--doc-slug", doc]
+            if page_set:
+                cmd += ["--page-set", page_set]
+            if row["backend_text"]:
+                cmd += ["--backend-text"]
+            env["DOCLING_ARTIFACTS_PATH"] = str(MODELS_DIR)
+            env["HF_HOME"] = str(RESULTS / "hf_home")
+            if os.environ.get("BAKEOFF_CROP_PICTURES") == "1":
+                cmd += ["--crop-pictures"]
         elif tool == "pymupdf4llm":
             cmd = [str(tool_env_python("pymupdf4llm")), str(HERE / "worker_pymupdf4llm.py"), str(pdf), str(out_dir)]
             if smoke:
@@ -308,6 +343,20 @@ def run_tool(tool, doc, pdf, out_dir, smoke, log_tag=""):
             write_json(out_dir / "headings.json", html_headings(html_path))
             meta["html"] = "docling.html"
             meta["html_route"] = "native export_to_html()"
+        elif tool in VLM_ROWS:
+            w = json.loads((out_dir / "worker.json").read_text())
+            html_name = "docling.html" if (out_dir / "docling.html").exists() else None
+            meta.update(device=w["device"], device_detail=w, convert_s=w["convert_s"], page_set=page_set or "all",
+                        s_per_page_convert_only=round(w["convert_s"] / pages, 2),
+                        html_route="VLM pipeline, export_to_html(page_no=N) per page" +
+                                   ("; full document export_to_html()" if html_name else ""),
+                        truncated_pages=[r["page"] for r in w["per_page"] if r["truncated"]],
+                        errored_pages=[r["page"] for r in w["per_page"] if r["errors"]])
+            if html_name:
+                meta["html"] = html_name
+            if w.get("images"):
+                meta["images"] = w["images"]
+            stage = "headings"
         elif tool == "pymupdf4llm":
             stage = "html"
             w = json.loads((out_dir / "worker.json").read_text())
@@ -407,6 +456,13 @@ def write_versions(tools, args, sizes_log):
     for t in tools:
         if t == "ours":
             continue
+        if t in VLM_ROWS:
+            if (RESULTS / t).exists():
+                row = VLM_ROWS[t]
+                lines += [f"## {t}", f"- pin: `{PINS[t]}`", "- venv: `results/envs/docling_vlm` (Python 3.12, lock: `results/envs/docling_vlm/requirements.lock`)",
+                          f"- config: preset `{row['preset']}`, engine `{row['engine']}`, `VlmPipelineOptions(generate_picture_images=True, images_scale=2.0, "
+                          f"force_backend_text={row['backend_text']})`, `doclang.tasks=None`, `batch_size=1`; page-scoped, see each `run.json`", ""]
+            continue
         if t == "pdf2htmlex":
             lines += [f"## {t}"]
         else:
@@ -450,6 +506,9 @@ def write_versions(tools, args, sizes_log):
             lines += [""]
     lines += ["## Model/cache sizes (bytes, per cache dir; caches are shared)", "", "```",
               json.dumps(sizes_log, indent=1), "```", ""]
+    notes = RESULTS / "versions.vlm.md"  # hand-written VLM notes survive regeneration
+    if notes.exists():
+        lines += ["", notes.read_text(encoding="utf-8")]
     (RESULTS / "versions.md").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -461,7 +520,11 @@ def main1(args):
     import stage1 as s1
     steps = Path(args.steps_dir)
     docs = [args.doc] if args.doc else ALL_DOCS
-    tools = [args.tool] if args.tool else TOOLS1
+    tools = [args.tool] if args.tool else TOOLS1_BASE
+    if args.tool in VLM_ROWS and not args.doc:
+        sys.exit(f"{args.tool} needs --doc (VLM rows are page-scoped and never run over the whole corpus)")
+    if args.page_set and args.tool not in VLM_ROWS:
+        sys.exit("--page-set applies to the docling_vlm_* rows only")
     RESULTS.mkdir(exist_ok=True)
     (RESULTS / "logs").mkdir(exist_ok=True)
 
@@ -488,7 +551,7 @@ def main1(args):
                 if tool == "ours":
                     run_ours(doc, steps, out, False)
                 else:
-                    ok &= run_tool(tool, doc, pdf, out, False)
+                    ok &= run_tool(tool, doc, pdf, out, False, page_set=args.page_set if tool in VLM_ROWS else None)
             sizes_log[f"after {tool}"] = cache_sizes()
 
         # independent text reference
@@ -567,13 +630,21 @@ def build_fragments(steps, s1):
                            stdout=open(res / "logs" / f"{mt}-jsonpass-{doc}.log", "wb"), stderr=subprocess.STDOUT)
     for pm in pages_meta:
         doc, page = pm["doc_slug"], pm["page"]
-        for tool in ["docling", "mineru", "marker", "marker1", "pymupdf4llm", "pdf2htmlex", "ours"]:
+        for tool in ["docling", "mineru", "marker", "marker1", "pymupdf4llm", "pdf2htmlex", "ours",
+                     *[t for t in VLM_ROWS if (res / t / doc / "run.json").exists()]]:
             rec = {"doc_slug": doc, "page": page, "tool": tool}
             path = res / "fragments" / tool / doc / f"p{page:03d}.html"
             try:
                 if (res / tool / doc / "error.json").exists():
                     raise RuntimeError("tool output for this document failed (see error.json)")
-                if tool == "docling":
+                if tool in VLM_ROWS:
+                    src = res / tool / doc / "fragments" / f"p{page:03d}.html"
+                    if not src.exists():
+                        rec.update(not_converted=True, error="not converted (page outside this row's page set)")
+                        frags.append(rec)
+                        continue
+                    body, iso, note = src.read_text(encoding="utf-8"), True, f"export_to_html(page_no={page}); {tool}"
+                elif tool == "docling":
                     src = res / "docling" / doc / "fragments" / f"p{page:03d}.html"
                     if not src.exists():
                         raise RuntimeError("docling page export missing")
@@ -610,6 +681,9 @@ def main():
     ap.add_argument("--phase", choices=["all", "convert", "fragments", "determinism"], default="all")
     ap.add_argument("--force", action="store_true", help="stage 1: redo cells that already have run.json/error.json")
     ap.add_argument("--smoke", action="store_true")
+    ap.add_argument("--page-set", default=None,
+                    help="docling_vlm_* rows only: pages to convert, e.g. 1-5 or 3,4,188 (1-based PDF pages). "
+                         "Not the same as the workers' --pages N, which means the first N pages.")
     ap.add_argument("--no-contents", action="store_true")
     args = ap.parse_args()
     if args.stage == 1:

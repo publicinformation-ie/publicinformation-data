@@ -31,9 +31,11 @@ STAGE1_DOCS = ["gda-transport-strategy-2022-2042", "gda-cycle-network-plan-2022"
                "all-island-strategic-rail-review-final-report"]
 ALL_DOCS = HELD + STAGE1_DOCS
 TOOLS = ["docling", "mineru", "ours"]
-TOOLS1 = ["docling", "docling_img", "mineru", "marker", "marker1", "pymupdf4llm", "pdf2htmlex", "ours"]
+VLM_TOOLS = ["docling_vlm_500m", "docling_vlm_500m_bt", "docling_vlm_2b", "docling_vlm_500m_tf"]  # page-scoped rows
+TOOLS1 = ["docling", "docling_img", "mineru", "marker", "marker1", "pymupdf4llm", "pdf2htmlex", "ours"] + VLM_TOOLS
 ALL_TOOLS = TOOLS1
-SERVED_TOP = {"review", "docling", "docling_img", "mineru", "ours", "marker", "marker1", "pymupdf4llm", "pdf2htmlex", "fragments"}  # never envs/, logs/, manifest
+SERVED_TOP = {"review", "docling", "docling_img", "mineru", "ours", "marker", "marker1", "pymupdf4llm", "pdf2htmlex", "fragments",
+              *VLM_TOOLS}  # never envs/, logs/, manifest
 VERDICTS = {"yes", "no", "unsure"}
 VERDICTS1 = {"pass", "fail", "n/a"}
 RULES1 = [(1, "Reading order correct"), (2, "Table cells match the printed page"),
@@ -208,7 +210,7 @@ def missing_hint(doc, page, frag_path):
 
 def status_table():
     rows = []
-    for t in ALL_TOOLS:
+    for t in visible_tools():
         cells = []
         for d in ALL_DOCS:
             p = RESULTS / t / d
@@ -218,7 +220,8 @@ def status_table():
             elif run:
                 dev = str(run.get("device", ""))
                 dev = "mps" if dev.startswith("mps") else ("cpu" if dev.startswith("cpu") else ("onnx/coreml-avail" if "onnx" in dev else dev[:12]))
-                cells.append(f"<td class=ok>{run.get('s_per_page')}<br><small>{html.escape(dev)} · {run.get('heading_count', '')}h</small></td>")
+                scope = f" · pp {html.escape(str(run['page_set']))}" if run.get("page_set") else ""
+                cells.append(f"<td class=ok>{run.get('s_per_page')}<br><small>{html.escape(dev)} · {run.get('heading_count', '')}h{scope}</small></td>")
             else:
                 cells.append("<td class=muted>—</td>")
         rows.append(f"<tr><th>{t}</th>{''.join(cells)}</tr>")
@@ -244,6 +247,11 @@ def determinism_html():
             f"<th>word diff</th><th>s/page run1/run2</th></tr>{rows}</table>")
 
 
+def visible_tools():
+    """Base rows always show. A VLM row shows once it has output for any document."""
+    return [t for t in TOOLS1 if t not in VLM_TOOLS or (RESULTS / t).exists()]
+
+
 def build_index1():
     rp = load_json(RESULTS / "review_pages.json", {"pages": [], "fragments": []})
     frags = {(f["doc_slug"], f["page"], f["tool"]): f for f in rp["fragments"]}
@@ -251,8 +259,12 @@ def build_index1():
     for pm in rp["pages"]:
         doc, page = pm["doc_slug"], pm["page"]
         cols = ""
-        for t in TOOLS1:
+        for t in visible_tools():
             f = frags.get((doc, page, t), {"error": "no fragment record"})
+            if t in VLM_TOOLS and (f.get("not_converted") or (f.get("error") == "no fragment record")):
+                cols += (f"<div class=col data-doc='{doc}' data-page={page} data-tool='{t}'><h3>{t}</h3>"
+                         f"<p class=muted>not converted (page outside this row's page set)</p></div>")
+                continue
             if f.get("error"):
                 body = f"<p class=bad>no fragment: {html.escape(f['error'])}</p>"
                 hint = ""
@@ -266,6 +278,11 @@ def build_index1():
                 hint = (f"<details><summary>HINT (not a verdict): {html.escape(msg)}</summary>"
                         f"<ul class=hint>{items}</ul></details>")
                 src = f"<a target=_blank href='/view/{t}/{doc}'>full output ↗</a>"
+                if t in VLM_TOOLS:
+                    words = (load_json(RESULTS / t / doc / "invented_words.json", {}) or {}).get(str(page))
+                    if words is not None:
+                        src += (f"<details><summary>Item 4 evidence (not a verdict): {len(words)} output words not in the PDF text layer"
+                                f"</summary><p class=hint>{html.escape(', '.join(words[:120]))}</p></details>")
             ctl = ""
             if not f.get("error") or True:
                 for r, label in RULES1:

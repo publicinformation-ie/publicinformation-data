@@ -125,6 +125,16 @@ exact version, config and model-download size are recorded in
 | `pdf2htmlex` | pdf2htmlEX | community Docker image (amd64 under emulation on Apple Silicon), single-file HTML | GPL-3.0 |
 | `pymupdf4llm` | PyMuPDF4LLM | Markdown → the shared fixed md→html converter | AGPL-3.0 |
 | `ours` | our chain | `assemble_sections` Markdown → the same md→html converter | — |
+| `docling_vlm_500m` | Docling 2.155.0, Granite Docling V2 500M | `VlmPipelineOptions`, preset `granite_docling_v2_500m`, explicit MLX engine, full-page `<doclang>` prompt, native picture crops, page-scoped (`--page-set`) | Apache-2.0 (both code and weights); VLM path only |
+| `docling_vlm_500m_bt` | same | same, plus `force_backend_text=True` on born-digital pages only | as above |
+| `docling_vlm_2b` | Docling 2.155.0, Granite Docling V2 2B | preset `granite_docling_v2_2b`; added only if the 500M screening passes | Apache-2.0 |
+| `docling_vlm_500m_tf` | same as 500M | Transformers engine on MPS; added only if MLX refuses the 500M checkpoint | Apache-2.0 |
+
+The `docling_vlm_*` rows run in `results/envs/docling_vlm` (hash-locked from
+`requirements-docling-vlm.in`) and never replace the 2.151.1 `docling` and
+`docling_img` rows. They are page-scoped: any verdict about them covers the
+pages that were converted, and rule 1 stays `not judged — subset scope` until
+the full-document check. Added by the openspec change `compare-granite-docling-v2`.
 
 **Hardware:** Apple M4, 24 GB unified memory, no CUDA. Model-based tools run
 on MPS or CPU, whichever they support; the device used is recorded per run.
@@ -395,6 +405,203 @@ the plan, and why.
   €2M) and deferring any licence problem. Deviations from the frozen rule are
   listed in the Conclusion. Experiment closed; results and limitations written
   up in Results and Conclusion.
+- **2026-12-01 (Rule 1 for Marker on the held documents; coordinator reading, maintainer verdicts recorded 2026-12-01)**:
+  This is a coordinator-prepared reading of `results/marker1/<doc>/headings.json`
+  against the printed contents page (PNG in `results/review/assets/`), not a
+  verdict. Task 1.2 of the OpenSpec change `adopt-marker-html-conversion`; the
+  maintainer rules on each document below and the verdict is recorded on the
+  `Maintainer verdict` line. Notes on method and gaps:
+  - `headings.json` has `level` and `text` only. The "Marker page" column is the page of the
+    last picture (`_page_N_*.jpeg`) that precedes the heading in Marker's raw HTML, plus one
+    (a lower bound, shown as `≥N`). It matches the printed page wherever a chapter opens with a
+    picture and is stale where it does not (flagged).
+  - Printed page numbers are the numbers printed on the contents page. The CAP 2025 annex
+    prints the same number as the PDF page; the CAP 2023 annex is offset by +7 (printed 1 is PDF 8);
+    CAP 2023 body pages are PDF = printed + 7 (not checked per entry).
+  - `contents_pages.json` stops CAP 2023 at p. 6, but the contents continue on p. 7 (chapters 21 and 22,
+    read with `pdftotext`, no conversion). The PNG for p. 7 was not rendered, so those two rows
+    come from the text layer.
+
+  **`climate-action-plan-2025-annex-of-actions`** (printed contents p. 2: 16 entries, no sections)
+
+  | Printed title | Printed p. | Marker heading matched | Marker level | Marker page |
+  |---|---|---|---|---|
+  | RE \| Research and Innovation | 8 | RE \| Research and Innovation | 1 | ≥8 |
+  | JT \| Ensuring a Just Transition to a Climate Neutral Ireland | 10 | same | 1 | ≥10 |
+  | JM \| Delivering a Just Transition in the Midlands Region | 13 | same | 1 | ≥13 |
+  | BE \| Built Environment | 17 | same | 1 | ≥17 |
+  | CP \| Carbon Pricing and Cross-cutting Policy | 21 | CP \| Carbon Pricing and Cross-cutting Policies (title differs) | 1 | ≥21 |
+  | EL \| Electricity | 23 | same | 1 | ≥23 |
+  | IN \| Industry | 27 | — missing (only a level-3 "2025 KPI:" at ≥27) | — | — |
+  | TR \| Transport | 31 | same | 1 | ≥31 |
+  | AG \| Agriculture | 46 | — missing | — | — |
+  | LU \| Land Use, Land Use Change & Forestry | 51 | same | 1 | ≥51 |
+  | MA \| The Marine Environment | 55 | MA \| Marine (title differs) | 1 | ≥55 |
+  | LG \| Local Government | 57 | same | 1 | ≥57 |
+  | CE \| The Circular Economy and Other Emissions | 59 | same | 1 | ≥59 |
+  | AD \| Adaptation | 61 | same | 1 | ≥61 |
+  | CAP24 Legacy Actions | 66 | — missing | — | — |
+  | CAP23 Legacy Actions | 87 | — missing (last heading is a level-4 "Climate Action Plan 2025", ≥87) | — | — |
+
+  Marker uses levels 1 (38 headings), 3 (7) and 4 (11) in total.
+  Provisional reading: **no.** Twelve of 16 chapters are found, all at level 1, but level 1 also carries "Theme:", "2025 KPI:",
+  "2025 Abatement Potential:", "Measures:" and the front-matter headings, so chapters cannot be told from sub-headings by level. IN, AG
+  and both legacy chapters are missing (the legacy chapters cover pp. 66 to 95, where design D10 expects the coverage gap).
+  **Maintainer verdict (2026-12-01):** **no.** Chapters cannot be told from sub-headings by level and four chapters are missing; the hybrid structure (design D1) is required for this document.
+
+  **`climate-action-plan-2023-annex-of-actions`** (printed contents p. 2 = PDF p. 2: 21 entries, no sections)
+
+  | Printed title | Printed p. | Marker heading matched | Marker level | Marker page (PDF) |
+  |---|---|---|---|---|
+  | Annex of Actions Guide | ii | Annex of Actions Guide | 2 | ≥1 |
+  | Glossary of Acronyms | iv | — missing | — | — |
+  | CN \| The Critical Nature of the Challenge | 1 | CN \| Critical Nature of the Challenge (title differs) | 2 | ≥8 |
+  | PD \| Policy to Date and Expected Impact of Planned Policies | 3 | same | 2 | ≥10 |
+  | RE \| Research | 5 | RE \| Research and Innovation (title differs) | 2 | ≥12 |
+  | GV \| Governance of the Challenge | 12 | same | 2 | ≥19 |
+  | JT \| Ensuring a Just Transition to a Climate Neutral Ireland | 15 | same | 2 | ≥22 |
+  | JM \| Delivering a Just Transition in the Midlands Region | 17 | JM \| A Just Transition Implementation Plan for the Midlands Region (title differs) | 2 | ≥24 |
+  | CZ \| Citizen Engagement | 19 | same | 2 | ≥26 |
+  | PS \| Public Sector Leading by Example | 24 | same | 2 | ≥31 |
+  | CP \| Carbon Pricing and Cross-cutting Policies | 29 | same | 2 | ≥36 |
+  | EL \| Electricity | 33 | same (repeated twice) | 2 | ≥40 |
+  | EN \| Industry | 37 | same (repeated three times) | 2 | ≥44 |
+  | BE \| Built Environment | 41 | BE \| Built Environment (Residential), then (Commercial) (title differs, split in two) | 2 | ≥48 |
+  | TR \| Transport | 51 | same (repeated four times) | 2 | ≥58 |
+  | AG \| Agriculture | 67 | same | 2 | ≥74 |
+  | LU \| Land Use, Land Use Change, Forestry | 72 | LULUCF (title differs) | 2 | ≥79 |
+  | MA \| The Marine Environment | 78 | MA \| Marine (title differs; a second one at level 3) | 2 | ≥85 |
+  | CE \| The Circular Economy | 82 | same | 2 | ≥89 |
+  | IC \| International Climate Action | 85 | same | 2 | ≥92 |
+  | AD \| Adaptation | 87 | same | 2 | ≥94 |
+
+  Marker uses levels 2 (42 headings), 3 (14), 4 (12) and 1 (1: "Theme: Climate Literacy", which is a sub-heading).
+  Provisional reading: **mostly yes.** 20 of 21 printed entries are found, all at level 2, in the
+  printed order; the Glossary is missing. But level 2 also carries "Colour Coding", "Measure:" and "Theme:" headings, so it
+  is the chapter level only by position, and several chapters repeat (running headers or per-page headings), which would produce duplicate chapters.
+  **Maintainer verdict (2026-12-01):** **partial.** Chapters are present and in order but usable only after filtering non-chapter level-2 headings and de-duplicating repeats; not usable as Marker emits it.
+
+  **`climate-action-plan-2023`** (printed contents pp. 3 to 7: 3 front-matter entries, 22 chapters, about 230 sections; the
+  table lists front matter and chapters, section coverage is summarised below it)
+
+  | Printed title | Printed p. | Marker heading matched | Marker level | Marker page |
+  |---|---|---|---|---|
+  | Foreword | 08 | Foreword | 1 | ≥1 |
+  | Glossary of Acronyms | 09 | Glossary of Acronyms | 1 | ≥8 |
+  | Executive Summary | 15 | Executive Summary | 1 | ≥8 |
+  | 1. The Critical Nature of the Challenge | 21 | 1. The Critical Nature of the Challenge | 1 | ≥21 |
+  | 2. Where We Stand | 28 | 2. Where We Stand | 1 | ≥28 |
+  | 3. Policy to Date and Expected Impact of Planned Policies | 32 | 3. Policy to Date and Expected Impact of Planned Policies | 1 | ≥32 |
+  | 4. Research | 39 | 4. Research and Innovation (title differs) | 1 | ≥39 |
+  | 5. Choosing the Pathways | 50 | 5. Choosing the Pathways | 1 | ≥50 |
+  | 6. Governance of the Challenge | 59 | 6. Governance of the Challenge | 1 | ≥59 |
+  | 7. Ensuring a Just Transition to a Climate Neutral Ireland | 67 | 7. Ensuring a Just Transition to a Climate Neutral Ireland | 1 | ≥67 |
+  | 8. Delivering a Just Transition in the Midlands Region | 79 | 8. Delivering a Just Transition in the Midlands Region | 1 | ≥79 |
+  | 9. Citizen Engagement | 90 | 9. Citizen Engagement | 1 | ≥87 (anchor stale) |
+  | 10. Public Sector Leading by Example | 102 | 10. Public Sector Leading by Example | 1 | ≥102 |
+  | 11. Carbon Pricing and Cross-cutting Policies | 116 | 11. Carbon Pricing and Cross-cutting Policies | 1 | ≥116 |
+  | 12. Electricity | 128 | 12. Electricity | 1 | ≥128 |
+  | 13. Industry | 146 | 13. Industry | 1 | ≥146 |
+  | 14. Built Environment | 160 | 14. Built Environment | 1 | ≥160 |
+  | 15. Transport | 183 | 15. Transport | 1 | ≥160 (anchor stale) |
+  | 16. Agriculture | 213 | 16. Agriculture | 1 | ≥213 |
+  | 17. Land Use, Land Use Change, Forestry | 226 | 17. Land Use, Land Use Change and Forestry | 1 | ≥226 |
+  | 18. The Marine Environment | 240 | 18. The Marine Environment | 1 | ≥240 |
+  | 19. The Circular Economy | 249 | 19. The Circular Economy and Other Emissions | 1 | ≥249 |
+  | 20. International Climate Action | 260 | 20. International Climate Action | 1 | ≥260 |
+  | 21. Sustainable Development Goals | 268 | 21. Sustainable Development Goals | 1 | ≥260 (anchor stale) |
+  | 22. Adaptation | 273 | 22. Adaptation | 1 | ≥273 |
+
+  Marker uses only levels 1 (181 headings) and 4 (346 of 527 headings).
+  Section level (counted by number prefix over all 209 sections printed for chapters 1 to 20, plus 13 on p. 7 for chapters 21 and 22): all
+  are found in the headings, in print order, none duplicated, but split across two levels: 85 at level 1 and 124 at level 4 for chapters 1 to 20.
+  Sections of the same depth do not share a level (for example "1.3 Paris Agreement" is level 1 but "1.1 Introduction" is level 4). Level 1 also holds
+  22 "Key Messages" headings, other unnumbered headings ("State of Play", "Trends in the Sector", "Box 10.1 ...") and a mis-numbered "8. 3 Actions"
+  that looks like a chapter. Marker also emits a spurious level-1 "CITIZEN ENGAGEMENT" before chapter 1 and a level-1 "Transport" before chapter 15.
+  Provisional reading: **chapters yes, hierarchy no.** All 22 chapters (plus the three front-matter entries) are present at level 1 and
+  in order, so a chapter list could be read from level-1 headings that start with "N. ". That needs a numbering rule and
+  there is no sub-chapter nesting: Marker's levels do not encode the printed hierarchy.
+  **Maintainer verdict (2026-12-01):** **chapters yes, hierarchy no.** A chapter list could be read with a numbering rule, but Marker's levels do not encode the section hierarchy.
+
+- **2026-12-01 — Granite Docling V2 rows added (compare-granite-docling-v2, harness only).** New rows `docling_vlm_500m`, `docling_vlm_500m_bt`,
+  `docling_vlm_2b` and `docling_vlm_500m_tf`, page-scoped through a new `--page-set` option. Locked environment `results/envs/docling_vlm`
+  (docling 2.155.0, docling-core 2.109.0, mlx-vlm 0.8.1, transformers 5.24.1). 500M weights (1.1 GB, Apache-2.0) downloaded to `results/docling_models`.
+  `results/` moved from the `eager-walrus` worktree into this checkout, with identical `rubric.json`, `versions.md` and `determinism.json` hashes, and
+  `rubric.before-vlm.json` saved as a snapshot. No conversion has run yet. No row has a verdict.
+
+- **2026-12-01 — Granite Docling V2 500M screening verdict (subset-scoped, maintainer rulings).** All statements cover only the pages converted:
+  the seven review pages plus the 96-page CAP 2025 annex. Rule 1 on the full document is `not judged — subset scope`. Rules 2–3: `docling_vlm_500m` and
+  `docling_vlm_500m_bt` both fail rule 2 on gda-cycle-network-plan-2022 p. 3 (the table under the image became plain text), and `docling_vlm_500m` fails rule 3 on
+  climate-action-plan-2025-q4-progress-report p. 12 (figures; the maintainer is still deciding whether that page is an infographic and so neutral). Rule 4 (text) passes on every page ruled, with
+  one note on `_bt` (transport strategy p. 218: page header prefixed to the body). Rule 1 on the two infographic pages (Q4 report pp. 12 and 20) is `n/a`, neutral, because no model succeeds on an infographic.
+  Backend-text variant: no ruling differs between `docling_vlm_500m` and `_bt` except the one header note, so backend text gives no measured benefit on these four pages.
+  CAP 2025 annex structure (96 pages): all 16 contents entries appear as headings, but all 157 headings are level 1, chapter headings repeat on every page they span
+  and fragments such as "Actions" and "Measures:" appear. Maintainer ruling: usable with cleanup. Action IDs: 146 found, the same in every row, against `expected_action_count: 82` (cause not established).
+  Truncation: none. Speed: 3.7–9.0 s/page, 96 pages in about 6 minutes, peak memory 3.2 GB. Weights Apache-2.0, VLM path only.
+- **2026-12-01 — Gate decision (recommendation, not yet confirmed by the maintainer).** The spec's criterion is no rule 2–3 fail plus a usable annex structure. Rule 2 fails on cycle plan p. 3 for both rows
+  and rule 3 fails on Q4 p. 12, so the criterion is not met. **Confirmed by the maintainer 2026-12-01: close the 500M rows, and the 2B row is ruled out too.** The annex structure alone would pass (usable with cleanup). Reopen this
+  if the maintainer rules the Q4 p. 12 rule 3 fail neutral, because the cycle plan rule 2 fail would still stand.
+
+- **2026-12-01 — Granite Docling V2 2B screening and decision (subset-scoped, maintainer rulings).** `docling_vlm_2b` ran the seven review pages and the 96-page CAP 2025 annex
+  with no truncation or errors. Annex: 17.8 s/page (28.6 min), peak memory 6.5 GB, against 3.7 s/page and 3.2 GB for 500M. 148 headings (145 at level 1), 16/16 contents entries,
+  146 action IDs, repeated headings as in 500M. Rulings: the same as 500M on structure, with two extra fails on the cycle plan (p. 3 rule 3, the map image is missing, and p. 4 rule 2,
+  table not kept). Q4 report pp. 12 and 20 are infographics and are ignored (neutral). The maintainer judged the 2B output no better than 500M and, given the
+  speed and memory cost, **ruled the 2B row out**. Group 5.2 (the full rule 1 check on CAP 2023 and its annex) was not run, because no row was approved for it.
+- **2026-12-01 — Cleanup.** The Granite Docling V2 weights (`results/docling_models`, 6.1 GB) and the Hugging Face cache (`results/hf_home`) were deleted. The conversion outputs, `rubric.json` and the locked environment `results/envs/docling_vlm` were kept. Re-download with `docling-tools models download granite_docling_v2_500m` (or `_2b`) to reproduce.
+
+- **2026-12-01 (Granite Docling V2 considered and rejected)**: Docling 2.155.0 added
+  VLM presets for IBM's Granite Docling V2 (`granite_docling_v2_500m`, `_2b`; weights
+  Apache-2.0), which would have been a new row testing the fallback on the VLM path
+  rather than the 2.151.1 layout pipeline. **Maintainer verdict: no improvement**, so
+  no row was added, no environment was built and nothing under `results/` changed. The
+  option, its costs and the licence finding are recorded in the archived change
+  `compare-granite-docling-v2`. Marker stays primary and Docling 2.151.1 the fallback;
+  the Conclusion's Docling weights-licence item still refers to the 2.151.1 layout,
+  table and OCR weights, not to the V2 weights.
+
+- **2026-12-02 — Rule 1 verdicts on the hybrid structure (task 8.4, maintainer rulings).**
+  The question is now the *published* tree: `detect_structure` gives the chapter list
+  and Marker fills the sections (design D1/D10). `extract_pages` was refreshed first,
+  because its output predated the rotated-page fix (`972b9192`, CAP 2023 annex); that
+  fix changed the annex's live detection from 4 chart-axis nodes to 19 real chapters.
+  Scored with `steps/detect_structure/eval/score.py --live` against the committed gold
+  contents lists. Boundary evidence is `assemble_html`'s `BoundaryUnmatched` (a
+  positional cut, i.e. no heading block matched at the section start).
+
+  | Document | Chapters vs gold | Exact / tolerant | Page accuracy | Boundaries | Verdict |
+  |---|---|---:|---:|---:|---|---|
+  | `climate-action-plan-2023` | 25 / 25 | 24 / 25 | 0.958 | 61 positional | **no** |
+  | `climate-action-plan-2023-annex-of-actions` | 19 / 21 | 19 / 19 | 0.893 | 19 positional | **no** |
+  | `climate-action-plan-2025-annex-of-actions` | 16 / 16 (post-override) | 16 / 16 | 1.000 | 17 positional | **yes, with a recorded exception** |
+
+  **`climate-action-plan-2023`: no.** Every printed chapter is found, but
+  `detect_structure` assigns inconsistent `order` values (Foreword 100, Glossary 200,
+  Executive Summary 300, then Chapter 1 at 101; Just Transition 701 under Governance
+  800). The bundle sorts by `order`, so the published chapters run *Foreword, The
+  Critical Nature of the Challenge, Glossary of Acronyms, Executive Summary…*. Wrong
+  order is a rule-1 failure even though the set is complete. 61 boundaries are
+  positional. The structure fix is the named follow-up change; the hold text is
+  rewritten to name this, not the old "collapses it to two chapters".
+
+  **`climate-action-plan-2023-annex-of-actions`: no.** The refreshed detector follows
+  the printed contents and finds 19 of 21 chapters, in order, with titles matching the
+  printed wording. Research (RE) and Electricity (EL) are missing; 19 boundaries are
+  positional. Hold text rewritten to name the two missing chapters.
+
+  **`climate-action-plan-2025-annex-of-actions`: yes.** All 16 contents entries are
+  published as level-1 chapters in printed order, the `The Marine Environment`
+  override included, at page accuracy 1.0. **Exception recorded by the maintainer:**
+  the 17 `BoundaryUnmatched` entries are one per chapter and each sits on that
+  chapter's printed start page (8, 10, 13, 17, 21, 23, 27, 31, 46, 51, 55, 57, 59,
+  61, 66, 87). The chapter titles are printed into the theme-divider artwork, so no
+  text block exists to match; the cut is positional and correct. This satisfies
+  criterion (b) for this document; the document is un-held.
+
+  Criterion (c), checked on the refreshed chain (`--from clean_text --to
+  extract_annex_status`): action counts did not move (2023 annex 445, 2024 annex 126,
+  2025 annex 146) and status counts did not move. Two status totals were already
+  short of `expected_status_counts` before this work (`2023-q2` Complete 36 vs 35;
+  `2023-q3` 24 vs 23); unrelated to the hybrid, recorded as a separate finding.
 
 ## Results
 
@@ -432,14 +639,23 @@ Per page, items 1–5 in order; P pass, F fail, n n/a, `-` not judged, `.` item 
 |---|---|---|---|---|---|---|
 | CAP Q4 p. 4 (scan) | PPnPP | PPnPP | PPPPP | PPnPP | PFnFP | PFnFF |
 | CAP Q4 p. 12 (infographic) | FFFFF | - | FFFFF | FFFFF | FFFFF | FFFFF |
+| CAP Q4 p. 20 (infographic) | FFFFF | - | - | - | FFFFF | FFFFF |
 | Cycle plan p. 3 (map) | nnPPP | nnFFn | nnFFn | nnPPP | nnPFF | - |
-| Cycle plan p. 4 (dense map) | - | - | nnFFF | - | - | - |
+| Cycle plan p. 4 (dense map) | nnPPP | - | nnFFF | - | - | - |
 | Transport strategy p. 188 | PnPPP | PnFPP | PnPPP | PnPPP | PnPFF | FnFFF |
 | Transport strategy p. 218 | PPPPP | PPFPP | PPPFP | PPFF. | FPPPP | PFPF. |
 
-Totals excluding the infographic (p. 12, which all tools failed and which is
-not treated as a differentiator): marker1 **16 pass / 0 fail**; MinerU 13 / 2;
+Totals excluding the infographics (pp. 12 and 20, which every judged tool failed
+and which are not treated as a differentiator): marker1 **19 pass / 0 fail**; MinerU 13 / 2;
 docling_img 13 / 6; docling 11 / 4; PyMuPDF4LLM 9 / 7; ours 3 / 9.
+
+Cycle plan p. 4 and CAP Q4 p. 20 were judged on 2026-12-01 (task 1.3 of
+`adopt-marker-html-conversion`). Maintainer note on p. 20: "this is an
+infographic". pdf2htmlEX was also judged on both pages (FFFFF each) but has no
+column in this table. Consequence: CAP Q4 p. 20, like p. 12, is a
+curator-declared graphic page (`graphic_pages`, task 8.3), not a converter
+defect; the vector-only classifier does not flag it (task 4.3 found no
+candidates in this document), so declaring it logs `GraphicPageNotCandidate`.
 
 Observations:
 - **Marker**: no failure on any judged page except the infographic. It also
@@ -460,6 +676,11 @@ Observations:
 - **Ours** is the weakest on these pages (garbled start and `webp` references
   on p. 218, table and semantics failures on p. 188), but is the baseline, not a
   candidate.
+
+### Granite Docling V2 500M screening (subset-scoped; see the Log entry of 2026-12-01)
+
+Seven review pages and the 96-page CAP 2025 annex only, for `docling_vlm_500m`, `docling_vlm_500m_bt` and `docling_vlm_2b` (2B ruled out, see the Log). The rules 2–5 rulings are in `results/rubric.json` under the rows `docling_vlm_500m` and `docling_vlm_500m_bt`.
+The structure table is `results/structure_cap2025_annex.md`. Rule 1 on the full documents is `not judged — subset scope`.
 
 ## Conclusion
 
@@ -513,7 +734,10 @@ This is a **deviation from the frozen decision rule**, recorded as such:
   share-alike clause is **not stated** by the licence and is the main open
   legal question.
 - **Docling fallback:** code MIT; the licences of its layout, table and OCR
-  model weights are **not yet checked**.
+  model weights are **not yet checked**. The Granite Docling V2 weights (500M
+  and 2B, ibm-granite) are Apache-2.0, but that covers the VLM path only. The
+  2.151.1 classic pipeline weights stay unchecked, so this does not close the
+  licence gap for the classic pipeline.
 
 ### Known limitations
 
@@ -567,6 +791,11 @@ $H python run.py --stage 1 --steps-dir <path-to>/pipelines/document_pipeline/ste
 $H python run.py --stage 1 --phase fragments    # per-page review fragments (idempotent; marker JSON pass is cached)
 $H python run.py --stage 1 --phase determinism  # cycle plan twice per model-based tool -> results/determinism.json
 #   per-tool/per-doc: --tool docling|mineru|marker1|pymupdf4llm|ours  --doc <doc_slug>
+# Granite Docling V2 rows (page-scoped; never run by a bare command; need --tool and --doc):
+$H python run.py --stage 1 --tool docling_vlm_500m --doc climate-action-plan-2023-annex-of-actions --page-set 1-5 --force
+#   one page at a time with the CLI, for reference (same preset, same page range):
+#   results/envs/docling_vlm/bin/docling --pipeline vlm --vlm-model granite_docling_v2_500m --page-range 1-5 <pdf>
+#   weights: HF_HOME=results/hf_home results/envs/docling_vlm/bin/docling-tools models download granite_docling_v2_500m -o results/docling_models
 python3 review.py --stage 0 --port 8765    # stdlib only; prints the LAN URL; no auth
 python3 review.py --stage 1 --port 8766    # stage-1 rubric pages (8765 is often taken by another session)
 ```
@@ -577,3 +806,5 @@ Outputs: `results/{docling,mineru,marker,marker1,pymupdf4llm,pdf2htmlex,ours}/<d
 `results/manifest.json` + `manifest_check*.json`, `results/versions.md`,
 `results/contents_pages.json`, `results/determinism.json`, `results/review/`,
 `results/rubric.json` (written by the review server).
+`results/docling_vlm_*/<doc_slug>/` also hold `fragments/pNNN.html`, `worker.json`, `invented_words.json` and per-page errors and truncation flags in `run.json`.
+The tests for the VLM rows run with `python3 -m unittest test_run_vlm test_review_vlm` and `results/envs/docling_vlm/bin/python -m unittest test_vlm_lib`.
