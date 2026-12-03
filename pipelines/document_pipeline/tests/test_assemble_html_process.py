@@ -476,3 +476,13 @@ def test_written_heading_counts_once_in_the_recall_guard(tmp_path):
     e.add_doc("doc-a", blocks=blocks, text={**TEXT, 2: [f"Scope {words}", f"Scope {words}"]})
     records, _ = e.run(structures={"doc-a": tree})
     assert records["doc-a"]["recall"]["2"] == 0.5
+
+
+def test_heading_only_section_records_its_ocr_page(tmp_path):
+    blocks = _without("c")
+    next(b for b in blocks if b["id"] == "h2")["ocr"] = True
+    e = Env(tmp_path)
+    e.add_doc("doc-a", blocks=blocks, text={**TEXT, 2: ["Scope"]})
+    records, _ = e.run()
+    section = {s["key"]: s for s in records["doc-a"]["sections"]}["1-introduction/1-1-scope"]
+    assert section["ocr_pages"] == [2]

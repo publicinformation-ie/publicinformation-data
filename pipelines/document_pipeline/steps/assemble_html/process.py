@@ -278,7 +278,8 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                         {**ctx, "section": key, "image": rel}))
                 else:
                     figure_assets[asset_id] = src
-        ocr_in_section = sorted({int(b["page"]) for b in sblocks
+        published_blocks = [heading] if heading_only else sblocks
+        ocr_in_section = sorted({int(b["page"]) for b in published_blocks
                                  if b.get("ocr") and not b.get("furniture")})
         entry = {"key": key, "chapter": chapter, "chapter_title": chapter_title,
                  "slug": section, "title": title, "order": order,
