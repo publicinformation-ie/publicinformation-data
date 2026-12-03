@@ -1,0 +1,5 @@
+{
+  "min_free_gib": 20,
+  "timeout_seconds": 10800,
+  "workers": 1
+}

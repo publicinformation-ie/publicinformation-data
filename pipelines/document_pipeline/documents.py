@@ -5,6 +5,7 @@ loudly: a malformed entry here is the one condition in this pipeline that is
 process-fatal, because every downstream step is keyed on doc_slug and a bad
 slug would corrupt published URLs.
 """
+import json
 import re
 from pathlib import Path
 
@@ -13,6 +14,7 @@ import yaml
 from policies import load_policies
 
 DOCUMENTS_PATH = Path(__file__).parent / "documents.yml"
+CONVERTERS_PATH = Path(__file__).parent / "converters"
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -21,7 +23,8 @@ _REQUIRED = ("doc_slug", "title", "url", "policy_id", "policy_role")
 _OPTIONAL = ("publisher", "public_body_id", "published_date", "role",
              "reports_on", "expected_action_count", "expected_status_counts",
              "status_source", "hold", "ocr_pages", "action_table_layout",
-             "reference_corrections", "status_annex")
+             "reference_corrections", "status_annex", "graphic_pages",
+             "converter_options")
 
 VALID_ROLES = ("plan", "report")
 # Where a report's machine-readable status detail lives, when not in its PDF.
@@ -33,6 +36,12 @@ VALID_STATUS_ANNEX_FORMATS = ("xlsx",)
 # default (see extract_actions). Never auto-detected: undeclared documents are
 # read exactly as before.
 VALID_ACTION_TABLE_LAYOUTS = ("action_number_header", "carry_header")
+# PDF-to-HTML converters. Chosen explicitly: `converter_default` (top level,
+# required) and an optional per-document `converter` override. There is no
+# automatic failover between them.
+VALID_CONVERTERS = ("marker", "docling")
+# Converter options the pipeline sets itself; a document may not override them.
+MANAGED_CONVERTER_OPTIONS = ("output_format", "page_range")
 VALID_POLICY_ROLES = ("primary", "action-plan", "progress-report")
 
 
@@ -59,6 +68,20 @@ def reports_on_slugs(reports_on) -> list:
     return list(reports_on)
 
 
+def converter_option_keys(converter: str) -> set:
+    """The option names in `converters/<converter>/config.json`.
+
+    Read at load time so an unknown per-document option is process-fatal here
+    rather than a worker failure in the middle of a conversion run.
+    """
+    path = CONVERTERS_PATH / converter / "config.json"
+    try:
+        config = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        raise ValueError(f"{path} is unreadable: {exc}") from exc
+    return set(config)
+
+
 def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
     """Parse and validate documents.yml. Raises ValueError on any violation."""
     path = Path(path)
@@ -68,6 +91,14 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
         raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
     except yaml.YAMLError as e:
         raise ValueError(f"{path} is not valid YAML: {e}") from e
+
+    if not isinstance(raw, dict):
+        raise ValueError(f"{path} must be a mapping with a 'documents' list")
+    converter_default = raw.get("converter_default")
+    if converter_default not in VALID_CONVERTERS:
+        raise ValueError(
+            f"{path} has converter_default {converter_default!r}; a top-level "
+            f"converter_default is required and must be one of {VALID_CONVERTERS}")
 
     entries = raw.get("documents")
     if not isinstance(entries, list) or not entries:
@@ -195,6 +226,41 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
                     f"unique 1-based page numbers (positive integers)")
             entry["ocr_pages"] = sorted(pages)
 
+        if "converter" in entry and entry["converter"] not in VALID_CONVERTERS:
+            raise ValueError(
+                f"{where} has converter {entry['converter']!r}; must be one of "
+                f"{VALID_CONVERTERS}")
+
+        effective_converter = entry.get("converter") or converter_default
+        if "converter_options" in entry:
+            options = entry["converter_options"]
+            name = f"{where} ({entry.get('doc_slug')}) has converter_options"
+            if not isinstance(options, dict) or not options:
+                raise ValueError(f"{name} {options!r}; must be a non-empty mapping")
+            valid = converter_option_keys(effective_converter) \
+                - set(MANAGED_CONVERTER_OPTIONS)
+            for key, value in options.items():
+                if not isinstance(key, str) or key not in valid:
+                    raise ValueError(
+                        f"{name} key {key!r}; {effective_converter} has no such "
+                        f"option. Valid: {sorted(valid)}")
+                if not (value is None or isinstance(value, (bool, int, float, str))):
+                    raise ValueError(
+                        f"{name} {key}={value!r}; must be null, a boolean, a number "
+                        f"or a string")
+            entry["converter_options"] = dict(sorted(options.items()))
+
+        if "graphic_pages" in entry:
+            gpages = entry["graphic_pages"]
+            if (not isinstance(gpages, list) or not gpages
+                    or any(isinstance(p, bool) or not isinstance(p, int) or p < 1
+                           for p in gpages)
+                    or len(set(gpages)) != len(gpages)):
+                raise ValueError(
+                    f"{where} has graphic_pages {gpages!r}; must be a non-empty list of "
+                    f"unique 1-based page numbers (positive integers)")
+            entry["graphic_pages"] = sorted(gpages)
+
         if "action_table_layout" in entry:
             layout = entry["action_table_layout"]
             if (not isinstance(layout, list) or not layout
@@ -258,6 +324,8 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
         record.update({field: entry.get(field) for field in _OPTIONAL})
         record["published_date"] = None if published is None else str(published)
         record["role"] = role
+        # Effective converter: the document's own, else the file's default.
+        record["converter"] = entry.get("converter") or converter_default
         records.append(record)
 
     by_slug = {record["doc_slug"]: record for record in records}

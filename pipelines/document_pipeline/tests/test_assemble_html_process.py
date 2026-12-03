@@ -1,0 +1,433 @@
+"""assemble_html process: coverage, recall guard, OCR labelling, errors, --doc (task 5.4).
+
+Synthetic fixtures only: no conversion, no PDFs. Blocks are fed through the
+`read_blocks` hook, the text layer through `extracts`/`pages_base_dir`."""
+import json
+from pathlib import Path
+
+import pytest
+from lib.file_utils import IncrementalWriter, read_json
+
+from steps.assemble_html import process as P
+
+TREE = json.loads((Path(__file__).parent / "fixtures/assemble_html/tree.json").read_text())
+CONFIG = P.load_config()
+
+TEXT = {
+    1: ["Welcome to the national plan for action", "1 Introduction",
+        "This introduction explains the aims of the strategy"],
+    2: ["Scope", "The scope covers every public body in the county area"],
+    3: ["Annex", "The annex lists all the measures and their delivery dates"],
+}
+RUNNING = "Running header text"
+
+
+def blk(id, page, y, html, type="Text", **kw):
+    return {"id": id, "page": page, "bbox": [50, y, 500, y + 10], "type": type, "html": html,
+            "images": [], "ocr": False, "furniture": False, "level": None, **kw}
+
+
+def good_blocks():
+    return [
+        blk("f1", 1, 5, f"<p>{RUNNING}</p>", "PageHeader", furniture=True),
+        blk("a", 1, 20, "<p>Welcome to the national plan for action</p>"),
+        blk("h1", 1, 100, "<h2>1 Introduction</h2>", "SectionHeader"),
+        blk("b", 1, 130, "<p>This introduction explains the aims of the strategy</p>"),
+        blk("h2", 2, 300, "<h2>Scope</h2>", "SectionHeader"),
+        blk("c", 2, 330, "<p>The scope covers every public body in the county area</p>"),
+        blk("h3", 3, 50, "<h2>Annex</h2>", "SectionHeader"),
+        blk("d", 3, 80, "<p>The annex lists all the measures and their delivery dates</p>"),
+    ]
+
+
+class Env:
+    def __init__(self, tmp: Path):
+        self.tmp = tmp
+        self.step_dir = tmp / "step"
+        self.step_dir.mkdir(parents=True, exist_ok=True)
+        self.pages_dir = tmp / "extract_pages"
+        self.slugs = []
+        self.blocks = {}
+        self.text = {}
+
+    def add_doc(self, slug, blocks=None, text=None, page_count=3, with_furniture_span=True):
+        self.slugs.append(slug)
+        self.blocks[slug] = {"pages": [], "page_count": page_count,
+                             "blocks": blocks if blocks is not None else good_blocks()}
+        self.text[slug] = dict(text if text is not None else TEXT)
+        self.page_count = page_count
+
+    def _extract(self, slug):
+        pages = []
+        for n, lines in sorted(self.text[slug].items()):
+            spans = [{"text": t, "bbox": [50, 20 + 30 * i, 400, 30 + 30 * i],
+                      "block": i, "line": 0, "span": 0} for i, t in enumerate(lines)]
+            if n == 1:
+                spans.append({"text": RUNNING, "bbox": [50, 5, 300, 15], "block": 99,
+                              "line": 0, "span": 0})
+            rel = f"pages/{slug}/{n:03d}.json"
+            (self.pages_dir / rel).parent.mkdir(parents=True, exist_ok=True)
+            (self.pages_dir / rel).write_text(json.dumps({"number": n, "spans": spans}))
+            pages.append({"number": n, "file": rel})
+        return {"doc_slug": slug, "page_count": self.blocks[slug]["page_count"], "pages": pages}
+
+    def run(self, *, doc=None, force=True, override=None, declared_ocr=None, config=None,
+            slugs=None, structures=None, detect=None, rasterised=None, declared_graphic=None,
+            read_blocks=None, force_ocr=None):
+        extracts = {s: self._extract(s) for s in self.slugs}
+        converts = {s: {"converter": "marker", "converter_version": "1.0",
+                        "converter_config_sha256": "c" * 8, "source_sha256": "s" * 8,
+                        "cache_dir": s} for s in self.slugs}
+        writer = IncrementalWriter(self.step_dir / "output.json", P.STEP_NAME,
+                                   key_field="doc_slug", force=force, target_key=doc,
+                                   record_completed_at=False)
+        P.process(
+            slugs if slugs is not None else sorted(self.slugs), converts=converts,
+            structures=structures if structures is not None else {s: TREE for s in self.slugs},
+            extracts=extracts, detect=detect or {}, rasterised=rasterised or {},
+            declared_ocr=declared_ocr or {}, declared_graphic=declared_graphic or {},
+            override=override or {}, config=config or CONFIG, store_root=self.tmp,
+            pages_base_dir=self.pages_dir, rasterise_root=self.tmp / "ras",
+            step_dir=self.step_dir, writer=writer, doc_slug=doc, force_ocr=force_ocr,
+            read_blocks=read_blocks or (
+                lambda root, rec: (self.blocks[rec["cache_dir"]], self.tmp / "img")))
+        writer.finalize()
+        return self.records(), self.errors()
+
+    def records(self):
+        return {r["doc_slug"]: r for r in read_json(self.step_dir / "output.json")["results"]}
+
+    def errors(self):
+        return read_json(self.step_dir / "errors.json")
+
+
+@pytest.fixture
+def env(tmp_path):
+    e = Env(tmp_path)
+    e.add_doc("doc-a")
+    return e
+
+
+def types(errors, slug="doc-a"):
+    return sorted(e["error_type"] for e in errors if e["context"].get("doc_slug") == slug)
+
+
+def test_clean_document_is_publishable(env):
+    records, errors = env.run()
+    r = records["doc-a"]
+    assert r["publishable"] and r["blocking_errors"] == []
+    assert r["converter"] == "marker" and r["converter_version"] == "1.0"
+    assert [s["key"] for s in r["sections"]] == [
+        "front-matter/front-matter", "1-introduction/overview", "1-introduction/1-1-scope",
+        "annex/overview"]
+    assert r["coverage"]["covered"] == [1, 2, 3] and r["coverage"]["gaps"] == []
+    assert all(v == 1.0 for v in r["recall"].values()) and set(r["recall"]) == {"1", "2", "3"}
+    html = (env.step_dir / "bundles/doc-a/sections/1-introduction/1-1-scope.html").read_text()
+    assert 'data-page="2"' in html and "Scope" not in html
+    assert not [e for e in errors if e["error_type"] in P.BLOCKING]
+    assert {e["step"] for e in errors} <= {"assemble_html"}
+
+
+def test_converter_images_resolve_against_the_real_cache_layout(tmp_path):
+    """Regression (task 7.3 smoke run): normalisers write image paths relative to the
+    conversion dir ("images/<name>"), so read_conversion must return that dir, not
+    its images/ subdir. Uses the real read_conversion over a gzipped cache entry."""
+    import gzip
+    from PIL import Image
+    blocks = good_blocks() + [blk("pic", 2, 400, "<p>Map of the county</p>", "Figure",
+                                  images=["images/page_1_Figure_0.jpg"])]
+    e = Env(tmp_path)
+    e.add_doc("doc-a", blocks=blocks)
+    cache = tmp_path / "doc-a"                    # store_root / cache_dir
+    (cache / "images").mkdir(parents=True)
+    Image.new("RGB", (8, 8), "white").save(cache / "images/page_1_Figure_0.jpg")
+    with gzip.open(cache / "blocks.json.gz", "wt", encoding="utf-8") as fh:
+        json.dump(e.blocks["doc-a"], fh)
+    records, errors = e.run(read_blocks=P.read_conversion)
+    assert "ImageMissing" not in types(errors)
+    assert records["doc-a"]["publishable"]
+    html = (e.step_dir / "bundles/doc-a/sections/1-introduction/1-1-scope.html").read_text()
+    assert "<img" in html and ".webp" in html
+
+
+def test_injected_gap_blocks(env):
+    blocks = [b for b in good_blocks() if b["page"] != 2]
+    env.add_doc("doc-a", blocks=blocks)
+    # second doc replaces nothing: re-add resets slugs list
+    env.slugs = ["doc-a"]
+    records, errors = env.run()
+    r = records["doc-a"]
+    assert not r["publishable"]
+    assert {"error_type": "CoverageGap", "page": 2} in r["blocking_errors"]
+    assert r["coverage"]["gaps"] == [2] and 2 not in r["coverage"]["covered"]
+    gap = next(e for e in errors if e["error_type"] == "CoverageGap")
+    assert gap["context"]["page"] == 2 and gap["step"] == "assemble_html" and gap["timestamp"]
+
+
+def test_furniture_only_page_gap_unless_overridden(tmp_path):
+    e = Env(tmp_path)
+    blocks = [b for b in good_blocks() if b["page"] != 3] + [
+        blk("pf", 3, 5, "<p>Page 3</p>", "PageFooter", furniture=True)]
+    e.add_doc("doc-a", blocks=blocks, text={1: TEXT[1], 2: TEXT[2]})
+    r, errors = e.run()
+    assert not r["doc-a"]["publishable"] and r["doc-a"]["furniture_pages"] == [3]
+    assert r["doc-a"]["coverage"]["gaps"] == [3]
+    r, errors = e.run(override={"doc-a": {"furniture_pages": [3]}})
+    assert r["doc-a"]["publishable"] and r["doc-a"]["furniture_pages"] == [3]
+    assert r["doc-a"]["coverage"]["gaps"] == []
+
+
+def test_blank_page_gap_and_stale_override(tmp_path):
+    e = Env(tmp_path)
+    blocks = [b for b in good_blocks() if b["page"] != 3]
+    e.add_doc("doc-a", blocks=blocks, text={1: TEXT[1], 2: TEXT[2]})
+    r, _ = e.run()
+    assert not r["doc-a"]["publishable"] and r["doc-a"]["furniture_pages"] == []
+    r, errors = e.run(override={"doc-a": {"furniture_pages": [3, 1]}})
+    assert r["doc-a"]["publishable"] and r["doc-a"]["furniture_pages"] == [3]
+    stale = [x for x in errors if x["error_type"] == "StaleFurnitureOverride"]
+    assert [x["context"]["page"] for x in stale] == [1]
+
+
+def test_furniture_override_accepts_reason_objects(tmp_path):
+    e = Env(tmp_path)
+    blocks = [b for b in good_blocks() if b["page"] != 3]
+    e.add_doc("doc-a", blocks=blocks, text={1: TEXT[1], 2: TEXT[2]})
+    r, errors = e.run(override={"doc-a": {"furniture_pages": [
+        {"page": 3, "reason": "Blank page: only the running header."}]}})
+    assert r["doc-a"]["publishable"] and r["doc-a"]["furniture_pages"] == [3]
+    assert "StaleFurnitureOverride" not in types(errors)
+
+
+def test_text_inside_a_kept_figure_is_not_loss(tmp_path):
+    """A labelled chart is published as an image: its text-layer words are in the
+    page, so they must not be scored as loss. Text outside the image still counts."""
+    from PIL import Image
+
+    def run(figure_bbox):
+        e = Env(tmp_path / str(figure_bbox[1]))
+        blocks = good_blocks()
+        blocks.append(blk("fig", 2, 40, "", "Figure",
+                          images=["images/page_1_Figure_0.jpg"], bbox=figure_bbox))
+        text = dict(TEXT)
+        text[2] = ["Scope", "Chart labels inside the picture area",
+                   "The scope covers every public body in the county area"]
+        e.add_doc("doc-a", blocks=blocks, text=text)
+        img_dir = e.tmp / "img" / "images"
+        img_dir.mkdir(parents=True, exist_ok=True)
+        Image.new("RGB", (8, 8), "white").save(img_dir / "page_1_Figure_0.jpg")
+        return e.run()
+
+    records, errors = run([40, 45, 520, 70])          # covers the chart-label span only
+    r = records["doc-a"]
+    assert r["publishable"] and "TextLoss" not in types(errors)
+    assert r["recall"]["2"] == 1.0
+
+    records, errors = run([40, 200, 520, 260])        # image nowhere near the text
+    assert not records["doc-a"]["publishable"]
+    assert {"error_type": "TextLoss", "page": 2} in records["doc-a"]["blocking_errors"]
+
+
+def test_dropped_paragraph_is_text_loss(env):
+    env.add_doc("doc-a", blocks=[b for b in good_blocks() if b["id"] != "c"])
+    records, errors = env.run()
+    r = records["doc-a"]
+    assert not r["publishable"]
+    assert {"error_type": "TextLoss", "page": 2} in r["blocking_errors"]
+    loss = next(e for e in errors if e["error_type"] == "TextLoss")
+    ctx = loss["context"]
+    assert ctx["page"] == 2 and ctx["recall"] < CONFIG["recall_threshold"]
+    assert "county" in ctx["missing_words"] and len(ctx["missing_words"]) <= 30
+    assert r["recall"]["2"] == ctx["recall"]
+    assert r["recall"]["1"] == 1.0
+
+
+def test_accepted_loss_publishes_and_is_listed(env):
+    env.add_doc("doc-a", blocks=[b for b in good_blocks() if b["id"] != "c"])
+    # page 2 would be a CoverageGap-free page (heading present), only text lost
+    records, errors = env.run(override={"doc-a": {"accepted_text_loss": [
+        {"page": 2, "reason": "Reviewed: map legend dropped by design"}]}})
+    r = records["doc-a"]
+    assert r["publishable"] and r["blocking_errors"] == []
+    accepted = r["coverage"]["accepted_text_loss"]
+    assert [a["page"] for a in accepted] == [2] and "map legend" in accepted[0]["reason"]
+    loss = next(e for e in errors if e["error_type"] == "TextLoss")
+    assert loss["context"]["accepted"] is True
+
+
+def test_stale_accepted_loss_is_informational(env):
+    records, errors = env.run(override={"doc-a": {"accepted_text_loss": [
+        {"page": 2, "reason": "old"}]}})
+    assert records["doc-a"]["publishable"]
+    assert "StaleAcceptedTextLoss" in types(errors)
+
+
+def test_ligature_hyphenation_and_punctuation_do_not_cost_recall(env):
+    text = dict(TEXT)
+    text[2] = ["Scope", "The oﬃce of the trans-", "port authority, co-ordinates “work”"]
+    blocks = [b for b in good_blocks() if b["id"] != "c"]
+    blocks.append(blk("c", 2, 330, "<p>The office of the transport authority, co-ordinates "
+                                    "“work”</p>"))
+    env.add_doc("doc-a", blocks=blocks, text=text)
+    records, _ = env.run()
+    assert records["doc-a"]["publishable"] and records["doc-a"]["recall"]["2"] == 1.0
+
+
+def test_short_pages_skipped(env):
+    env.add_doc("doc-a", text={**TEXT, 3: ["Annex", "Ok"]})
+    records, _ = env.run()
+    assert "3" not in records["doc-a"]["recall"]       # 3 reference words < recall_min_words
+
+
+def test_undeclared_ocr_page_blocks_and_declared_is_labelled(env):
+    blocks = [dict(b, ocr=True) if b["id"] in ("c",) else b for b in good_blocks()]
+    env.add_doc("doc-a", blocks=blocks)
+    records, errors = env.run()
+    r = records["doc-a"]
+    assert not r["publishable"] and {"error_type": "UndeclaredOcrPage", "page": 2} in r["blocking_errors"]
+    records, errors = env.run(declared_ocr={"doc-a": [2]})
+    r = records["doc-a"]
+    assert r["publishable"] and r["ocr_pages"] == [2]
+    scope = next(s for s in r["sections"] if s["key"] == "1-introduction/1-1-scope")
+    assert scope["ocr_pages"] == [2]
+    html = (env.step_dir / "bundles/doc-a/sections/1-introduction/1-1-scope.html").read_text()
+    assert 'data-ocr="true"' in html
+    assert "2" not in r["recall"]       # OCR pages have no reference text layer
+
+
+def test_ocr_on_page_with_text_layer_needs_no_declaration(env):
+    """Marker OCRs many typeset pages; that is converter behaviour, not a declaration."""
+    blocks = [dict(b, ocr=True) if b["id"] == "c" else b for b in good_blocks()]
+    rich = " ".join(f"word{i}" for i in range(60))
+    env.add_doc("doc-a", blocks=blocks, text={1: TEXT[1], 2: ["Scope", rich], 3: TEXT[3]})
+    records, errors = env.run()
+    r = records["doc-a"]
+    assert r["publishable"], r["blocking_errors"]
+    assert "UndeclaredOcrPage" not in types(errors)
+    assert r["ocr_pages"] == [2]
+
+
+def test_accepted_ocr_page_with_sparse_text_layer_is_publishable(env):
+    """A reviewed contents page the converter OCR'd need not be declared as OCR."""
+    blocks = [dict(b, ocr=True) if b["id"] == "c" else b for b in good_blocks()]
+    env.add_doc("doc-a", blocks=blocks)
+    records, errors = env.run(
+        override={"doc-a": {"accepted_ocr_pages": [{"page": 2, "reason": "contents page"}]}})
+    r = records["doc-a"]
+    assert r["publishable"], r["blocking_errors"]
+    assert "UndeclaredOcrPage" not in types(errors)
+    assert r["ocr_pages"] == [2]
+    assert r["coverage"]["accepted_ocr_pages"] == [{"page": 2, "reason": "contents page"}]
+
+
+def test_stale_accepted_ocr_page_is_informational(env):
+    records, errors = env.run(
+        override={"doc-a": {"accepted_ocr_pages": [{"page": 2, "reason": "contents page"}]}})
+    assert records["doc-a"]["publishable"]
+    assert "StaleAcceptedOcrPage" in types(errors)
+
+
+def test_declared_ocr_page_not_ocred_is_informational(env):
+    records, errors = env.run(declared_ocr={"doc-a": [2]})
+    assert records["doc-a"]["publishable"]
+    assert "DeclaredOcrPageNotOcred" in types(errors)
+    assert "2" not in records["doc-a"]["recall"]
+
+
+def test_boundary_unmatched_on_graphic_page_is_nonblocking(env):
+    graphic = {"doc_id": "doc-a", "page": 2, "asset_id": "p002-g01",
+               "caption": "Map", "long_description": "Scope text"}
+    ras = env.tmp / "ras" / "doc-a"
+    ras.mkdir(parents=True)
+    (ras / "p002-g01.webp").write_bytes(b"RIFFfakewebp")
+    records, errors = env.run(
+        detect={"doc-a": {"rasterise_pages": [2], "publishable": True}},
+        rasterised={"doc-a": {"doc_id": "doc-a", "pages": [graphic]}})
+    r = records["doc-a"]
+    assert r["publishable"] and r["graphic_pages"] == [2]
+    un = [e for e in errors if e["error_type"] == "BoundaryUnmatched"
+          and e["context"]["page"] == 2]
+    assert un and un[0]["context"]["graphic_page"] is True
+    assert "BoundaryUnmatched" not in {b["error_type"] for b in r["blocking_errors"]}
+    assert (env.step_dir / "bundles/doc-a/assets/p002-g01.webp").read_bytes() == b"RIFFfakewebp"
+    assert "2" not in r["recall"]
+
+
+def test_upstream_failures_isolate_documents(tmp_path):
+    e = Env(tmp_path)
+    e.add_doc("doc-a")
+    e.add_doc("doc-b")
+    e.slugs = ["doc-a", "doc-b"]
+    records, errors = e.run(structures={"doc-a": TREE})
+    assert records["doc-a"]["publishable"]
+    b = records["doc-b"]
+    assert not b["publishable"] and b["upstream_failed"] and b["sections"] == []
+    assert "StructureMissing" in types(errors, "doc-b")
+    assert not (e.step_dir / "bundles/doc-b").exists()
+    # failed graphic page declared but not rasterised
+    records, errors = e.run(detect={"doc-a": {"rasterise_pages": [2], "publishable": True}},
+                            structures={"doc-a": TREE, "doc-b": TREE})
+    assert "GraphicPagesMissing" in types(errors, "doc-a") and records["doc-b"]["publishable"]
+
+
+def test_doc_flag_limits_processing_and_keeps_other_records(tmp_path):
+    e = Env(tmp_path)
+    e.add_doc("doc-a")
+    e.add_doc("doc-b", blocks=[b for b in good_blocks() if b["id"] != "c"])
+    e.slugs = ["doc-a", "doc-b"]
+    first, errors = e.run()
+    assert first["doc-a"]["publishable"] and not first["doc-b"]["publishable"]
+    before_a = json.dumps(first["doc-a"], sort_keys=True)
+    bundle_a = (e.step_dir / "bundles/doc-a/sections/annex/overview.html").read_bytes()
+    # fix doc-b only
+    e.blocks["doc-b"]["blocks"] = good_blocks()
+    second, errors = e.run(doc="doc-b", force=False)
+    assert second["doc-b"]["publishable"]
+    assert json.dumps(second["doc-a"], sort_keys=True) == before_a
+    assert (e.step_dir / "bundles/doc-a/sections/annex/overview.html").read_bytes() == bundle_a
+    assert not [x for x in errors if x["error_type"] == "TextLoss"]
+    # the other doc's errors survive a scoped run
+    e.blocks["doc-b"]["blocks"] = [b for b in good_blocks() if b["id"] != "c"]
+    e.blocks["doc-a"]["blocks"] = [b for b in good_blocks() if b["id"] != "d"]
+    third, errors = e.run(doc="doc-b", force=False)
+    assert not third["doc-b"]["publishable"] and third["doc-a"]["publishable"]
+    assert [x["context"]["doc_slug"] for x in errors if x["error_type"] == "TextLoss"] == ["doc-b"]
+
+
+def test_deterministic_output(tmp_path):
+    def snapshot(base):
+        e = Env(base)
+        e.add_doc("doc-a", blocks=[b for b in good_blocks() if b["id"] != "c"])
+        e.run(override={"doc-a": {"accepted_text_loss": [{"page": 2, "reason": "r"}]}})
+        out = {str(p.relative_to(e.step_dir)): p.read_bytes()
+               for p in sorted(e.step_dir.rglob("*")) if p.is_file()
+               and p.name not in ("errors.json", "pipeline-status.json")}
+        return out
+    a = snapshot(tmp_path / "one")
+    (tmp_path / "two").mkdir()
+    b = snapshot(tmp_path / "two")
+    assert a == b and "output.json" in a and any(k.endswith(".html") for k in a)
+
+
+def test_force_ocr_document_publishes_where_the_text_layer_is_garbled(tmp_path):
+    """A document whose converter OCRs every page: the published text is the
+    recogniser's, so it cannot match an obfuscated text layer. The declaration on
+    the document replaces per-page ocr_pages, and recall is not applied."""
+    e = Env(tmp_path)
+    garbled = {1: ["/DFN RI ZHHNHQG HYHQLQJ"], 2: ["ZLWK WKH H[LVWLQJ QHWZRUN"],
+               3: ["WUDQVSRUW VHUYLFHV"]}
+    e.add_doc("doc-a", text=garbled)
+    r, errors = e.run(force_ocr={"doc-a": True})
+    assert r["doc-a"]["publishable"] and r["doc-a"]["blocking_errors"] == []
+    assert types(errors) == []
+    assert r["doc-a"]["ocr_pages"] == [1, 2, 3]
+
+
+def test_without_force_ocr_the_same_pages_are_text_loss(tmp_path):
+    e = Env(tmp_path)
+    garbled = {1: ["/DFN RI ZHHNHQG HYHQLQJ"], 2: ["ZLWK WKH H[LVWLQJ QHWZRUN"],
+               3: ["WUDQVSRUW VHUYLFHV"]}
+    e.add_doc("doc-a", text=garbled)
+    r, _ = e.run()
+    assert not r["doc-a"]["publishable"]
+    assert {b["error_type"] for b in r["doc-a"]["blocking_errors"]} == {"TextLoss"}

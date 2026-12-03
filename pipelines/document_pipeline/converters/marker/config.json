@@ -1,0 +1,12 @@
+{
+  "output_format": "json",
+  "torch_device": null,
+  "layout_batch_size": null,
+  "detection_batch_size": null,
+  "recognition_batch_size": null,
+  "table_rec_batch_size": null,
+  "page_range": null,
+  "force_ocr": false,
+  "paginate_output": false,
+  "disable_image_extraction": false
+}

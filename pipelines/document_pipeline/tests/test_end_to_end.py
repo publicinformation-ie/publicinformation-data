@@ -2,7 +2,7 @@
 subprocesses against a `tmp_path` copy of the pipeline, using
 `--local-pdf` to substitute the committed fixture PDF for a network
 fetch, and asserts the published bundle matches
-`docs/superpowers/specs/2026-08-10-document-bundle-contract.md`.
+`pipelines/document_pipeline/document-bundle-contract.md`.
 
 Two things this file deliberately does *not* do:
 
@@ -40,11 +40,19 @@ PIPELINE_SRC = REPO_ROOT / "pipelines" / "document_pipeline"
 FIXTURE_PDF = PIPELINE_SRC / "tests" / "fixtures" / "fixture.pdf"
 
 STEPS = ("fetch_pdfs", "extract_pages", "ocr_pages", "detect_structure", "extract_figures",
-         "clean_text", "extract_actions", "assemble_sections", "publish_bundles")
+         "clean_text", "extract_actions", "assemble_sections",
+         "convert_pdfs", "detect_graphic_pages", "rasterise_graphic_pages", "assemble_html",
+         "publish_bundles")
+# convert_pdfs would run a local layout-model converter. This chain never does:
+# `_seed_conversion_cache` pre-writes the cache entry convert_pdfs looks up (keyed by
+# the fixture PDF's sha256 and the pinned converter version and config hash), so
+# convert_pdfs takes its cache-hit path and needs no converter environment.
+FIXTURE_BLOCKS = PIPELINE_SRC / "tests" / "fixtures" / "converters" / "marker_fixture_blocks.json"
 
 DOC_SLUG = "fixture-doc"
 
 DOCUMENTS_YML = f"""\
+converter_default: marker
 documents:
   - doc_slug: {DOC_SLUG}
     title: "Fixture Transport Strategy"
@@ -60,7 +68,7 @@ documents:
 # may have left behind in the copied step directories. Deleted before the
 # fixture run so this test never inherits another document's leftovers.
 _GENERATED_FILES = ("output.json", "errors.json", "pipeline-status.json", "dirty_ids.json")
-_GENERATED_DIRS = ("pdfs", "pages", "sections", "assets", "contact-sheets")
+_GENERATED_DIRS = ("pdfs", "pages", "sections", "assets", "contact-sheets", "bundles")
 
 
 def _clean_step_dir(step_dir: Path) -> None:
@@ -69,6 +77,29 @@ def _clean_step_dir(step_dir: Path) -> None:
     for name in _GENERATED_DIRS:
         shutil.rmtree(step_dir / name, ignore_errors=True)
     shutil.rmtree(step_dir / "__pycache__", ignore_errors=True)
+
+
+def _seed_conversion_cache(store: Path) -> None:
+    """Write the convert_pdfs cache entry for the fixture PDF, exactly as it would
+    write it after a real conversion (same key, same files)."""
+    sys.path.insert(0, str(PIPELINE_SRC / "converters"))
+    sys.path.insert(0, str(PIPELINE_SRC))
+    try:
+        import common  # pyright: ignore[reportMissingImports]
+        from steps.convert_pdfs import process as cp
+    finally:
+        del sys.path[:2]
+    version = common.pinned_version("marker")
+    config_hash = common.config_sha256(cp.converter_config_path("marker"))
+    source_sha = cp.file_sha256(FIXTURE_PDF)
+    entry = cp.cache_dir_for(store, source_sha, "marker", version, config_hash)
+    (entry / "images").mkdir(parents=True)
+    doc = json.loads(FIXTURE_BLOCKS.read_text(encoding="utf-8"))
+    cp.write_gzip_json(entry / "blocks.json.gz", doc)
+    (entry / "meta.json").write_text(json.dumps({
+        "converter": "marker", "converter_version": version,
+        "converter_config_sha256": config_hash, "source_sha256": source_sha,
+        "page_count": doc["page_count"], "seconds": 0.0, "peak_rss_bytes": 0}), encoding="utf-8")
 
 
 @pytest.fixture(scope="session")
@@ -86,8 +117,10 @@ def fixture_run(tmp_path_factory):
     """
     tmp_root = tmp_path_factory.mktemp("document_pipeline_e2e")
     pipeline_copy = tmp_root / "document_pipeline"
+    # experiments/ is never imported by a step, and the PDF-to-HTML bake-off
+    # keeps multi-GB converter venvs under it; copying it made each run ~8 GB.
     shutil.copytree(PIPELINE_SRC, pipeline_copy,
-                    ignore=shutil.ignore_patterns("__pycache__"))
+                    ignore=shutil.ignore_patterns("__pycache__", "experiments"))
 
     (pipeline_copy / "documents.yml").write_text(DOCUMENTS_YML, encoding="utf-8")
 
@@ -97,13 +130,19 @@ def fixture_run(tmp_path_factory):
 
     public_root = tmp_root / "public" / "documents"
 
-    env = {**os.environ,
+    store = tmp_root / "store"
+    _seed_conversion_cache(store)
+
+    env = {**os.environ, "DOCUMENT_PIPELINE_STORE": str(store),
            "PYTHONPATH": f"{pipeline_copy}{os.pathsep}{REPO_ROOT / 'src'}"}
 
     prev_out = None
     input_steps = {"detect_structure": "extract_pages", "extract_figures": "extract_pages",
                    "clean_text": "ocr_pages",
-                   "assemble_sections": "clean_text"}
+                   "assemble_sections": "clean_text", "convert_pdfs": "fetch_pdfs",
+                   "detect_graphic_pages": "extract_pages",
+                   "rasterise_graphic_pages": "detect_graphic_pages",
+                   "assemble_html": "convert_pdfs", "publish_bundles": "assemble_html"}
     for step in STEPS:
         step_dir = steps_dir / step
         out = step_dir / "output.json"
@@ -146,7 +185,7 @@ def _read_bundle(public_root: Path, doc_slug: str = DOC_SLUG) -> dict[str, bytes
 
 # --- the real end-to-end assertions --------------------------------------
 
-def test_all_nine_steps_exit_zero(fixture_run):
+def test_all_chain_steps_exit_zero(fixture_run):
     # fixture_run's construction already asserts each step's exit code is 0
     # (see the fixture body); reaching this point is the proof.
     assert fixture_run.exists()
@@ -155,6 +194,7 @@ def test_all_nine_steps_exit_zero(fixture_run):
 def test_index_json_lists_the_fixture_document_with_its_page_count(fixture_run):
     public_root = _public_root(fixture_run)
     index = json.loads((public_root / "index.json").read_text(encoding="utf-8"))
+    assert index["version"] == "2.0.0"
     assert index["failed"] == []
     (entry,) = [d for d in index["documents"] if d["doc_slug"] == DOC_SLUG]
     assert entry["page_count"] == 4

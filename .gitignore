@@ -54,6 +54,7 @@ pipelines/document_pipeline/steps/*/pdfs/
 pipelines/document_pipeline/steps/*/pages/
 pipelines/document_pipeline/steps/*/assets/
 pipelines/document_pipeline/steps/*/sections/
+pipelines/document_pipeline/steps/*/bundles/
 pipelines/document_pipeline/steps/*/contact-sheets/
 pipelines/minutes_pipeline/steps/*/pdf_cache/
 
@@ -85,3 +86,12 @@ pipelines/spc_pipeline/cache/
 
 # Detection-gold annotation scratch (rendered pages, drafts)
 .scratch/
+
+# Document pipeline store: converter venvs, models, conversion cache
+.cache/document_pipeline/
+# one-off determinism-check scratch (conversion pairs)
+.cache/determinism/
+# scoped-run candidate stores under the pipeline dir
+pipelines/document_pipeline/.cache/
+# pytest tmp_path root (set by the root conftest.py)
+.cache/pytest-tmp/

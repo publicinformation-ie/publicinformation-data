@@ -1,8 +1,8 @@
 # publish_bundles
 
-Packs each publishable document's sections and assets into a reproducible `.tar.gz` bundle, and (re)writes `public/documents/index.json` — the library manifest the web repo's seed fetches first. Ninth and final step in `document_pipeline`.
+Packs each publishable document's sections and assets into a reproducible `.tar.gz` bundle, and (re)writes `public/documents/index.json` — the library manifest the web repo's seed fetches first. Final step in `document_pipeline`.
 
-Shapes are fixed by **`docs/superpowers/specs/2026-08-10-document-bundle-contract.md`** §3 (`index.json`) and §4 (bundle interior). The web repo builds its content pipeline against this contract, not against this step's code.
+Shapes are fixed by **`pipelines/document_pipeline/document-bundle-contract.md`** §3 (`index.json`) and §4 (bundle interior). The web repo builds its content pipeline against this contract, not against this step's code.
 
 ## Reproducibility is the point
 
@@ -15,15 +15,16 @@ Every tar entry also gets fixed `mtime`, `uid`, `gid`, `uname`, `gname` and `mod
 
 ## Input
 
-A **three-way fan-in**, all resolved by path the way `assemble_sections` resolves its own upstreams — the shared runner passes exactly one `--input`:
+A **three-way fan-in**, resolved by path — the shared runner passes exactly one `--input`:
 
 | Source | Resolved via | Used for |
 |---|---|---|
-| `assemble_sections/output.json` | `--input` (required) | Chapters/sections tree, `publishable`, `coverage` |
-| `extract_figures/output.json` | sibling: `Path(--input).parents[1] / "extract_figures"` | `figure_count`, and the WebP bytes copied into each bundle |
-| `fetch_pdfs/output.json` | sibling | `publisher`, `published_date`, `source_sha256`, `built_at` — provenance the contract needs that `assemble_sections` does not carry (it only forwards `doc_title`, `source_url`, `public_body_id`, the frontmatter keys *it* needs) |
+| `assemble_html/output.json` | `--input` (required) | Sections tree, `publishable`, `blocking_errors`, `coverage`, converter provenance, `bundle_dir` |
+| `assemble_html/bundles/<slug>/` | `record.bundle_dir` | Section `.html` files and `assets/*.webp` copied into the bundle |
+| `detect_structure/output.json` | sibling | `detection_method`, chapter `order` |
+| `fetch_pdfs/output.json` | sibling | `title`, `url`, `public_body_id`, `publisher`, `published_date`, `source_sha256`, `built_at` (`fetched_at`), `hold`, policy fields |
 
-A document `assemble_sections` marked `publishable: false` is skipped here and listed under `index.json`'s `failed` — this is the point at which a coverage gap or overlap actually withholds a document. Nothing else here is process-fatal: a missing asset, a stale sibling record, or any other per-document build failure logs a `PublishBundlesFailed` error and skips just that document, the same isolation `assemble_sections` applies.
+A document `assemble_html` marked `publishable: false` is skipped and listed under `index.json`'s `failed` (`reason: "not_publishable"`, the blocking error types and pages in `message`). A `hold` in `documents.yml` wins over it (`reason: "held"`). Any other per-document build failure (a missing asset, a `bundle_dir` outside `assemble_html/`) logs `PublishBundlesFailed` and skips just that document.
 
 ## Output
 
@@ -45,23 +46,27 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 | `bundle.tar.gz` | — |
 | `meta.json` | yes |
 | `llms.txt` | yes |
+| `full.html` | yes |
 | `full.md` | yes |
 
-### Bundle interior (contract §4)
+### Bundle interior (contract 2.0.0 §4)
 
 ```
 meta.json
 llms.txt
+full.html
 full.md
-sections/<chapter-slug>/<section-slug>.md
-assets/<figure-id>.webp
+sections/<chapter-slug>/<section-slug>.html
+assets/<asset-id>.webp
 ```
 
-- `meta.json` is `assemble_sections`'s per-document record, with each section's `file` rewritten bundle-relative (`sections/<doc_slug>/<chapter>/<section>.md` → `sections/<chapter>/<section>.md` — a bundle is already scoped to one document) and `coverage` trimmed to `{page_count, gaps, overlaps}`.
-- `llms.txt` is generated **per document**, not as a single library-wide file the way the source design's `emit_site` step produced it — each bundle now ships standalone (contract §4 lists it inside every bundle), so its own machine-readable index of chapters and sections travels with it.
-- `full.md` concatenates every section's body, in chapter/section order, with each section's YAML frontmatter stripped — the concatenated headings carry that information instead. `sections/*.md` inside the bundle keep their frontmatter; `full.md` does not repeat it.
-- Only assets actually referenced by some section's `assets` list are copied into the bundle — an unused figure `extract_figures` produced is not.
-- Both the tar-entry names (`build_bundle_bytes`) and every computed output path (`doc_slug` in `_write_document`) are validated against `..` and leading `/` before use, even though the inputs are already contract-constrained slugs — defence in depth per the plan's delta 5.
+- `meta.json` is written with sorted keys. Document-level `converter`, `converter_version`, `converter_config_sha256` come from `assemble_html`; `coverage` is `{page_count, gaps, overlaps, furniture_pages, accepted_text_loss}`. Section files carry no frontmatter.
+- `full.html` is the sections concatenated: `h1` document, `h2` chapter, `h3` section title, section headings shifted down two levels (`h2`->`h4`, `h3`->`h5`, `h4`->`h6`).
+- `full.md` is **derived** from `full.html` by the pinned `markdownify` (`requirements.txt`; its output is part of `bundle_sha256`, so bumping it changes every bundle). ATX headings, `-` bullets, pipe tables; a `colspan=N` cell keeps its text in the first column and is padded with N-1 empty cells, `rowspan` is not expressed, a literal `|` in a cell is escaped.
+- `llms.txt` links the section `.html` files and credits the converter by name and version ("Converted with Marker 1.10.2").
+- `figure_count` counts distinct `f` assets only. Only assets referenced by some section's `assets` list are copied.
+- `full.html`, `full.md`, `llms.txt` and `meta.json` are also written loose beside `bundle.tar.gz`.
+- Tar-entry names and `doc_slug` are validated against `..` and leading `/` before use.
 
 ## Notable files
 

@@ -16,6 +16,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 COST_KINDS: tuple[str, ...] = ("llm", "apify")
+SLOW_KINDS: dict[str, str] = {"local-compute": "first run hours; cached thereafter"}
 
 
 # ---------------------------------------------------------------------------
@@ -56,6 +57,17 @@ def load_config(pipeline_dir: Path) -> dict:
     target = config.get("refresh_target_days")
     if target is not None and (isinstance(target, bool) or not isinstance(target, int) or target <= 0):
         raise PipelineDataError(f"{name}: 'refresh_target_days' must be a positive integer")
+
+    slow = config.get("slow_steps", {})
+    if not isinstance(slow, dict):
+        raise PipelineDataError(f"{name}: 'slow_steps' must be an object")
+    for key, kind in slow.items():
+        if key.startswith("/") or key not in steps:
+            raise PipelineDataError(f"{name}: slow_steps key '{key}' is not a step of this pipeline")
+        if kind not in SLOW_KINDS:
+            raise PipelineDataError(
+                f"{name}: slow_steps['{key}'] has unknown kind '{kind}' (allowed: {', '.join(SLOW_KINDS)})"
+            )
     return config
 
 
@@ -82,6 +94,7 @@ class StepInfo:
     paid: list[str]
     input: str | None
     output: Path
+    slow: str | None = None
 
 
 def _read_json(path: Path):
@@ -118,6 +131,7 @@ def read_steps(repo_root: Path, pipeline_dir: Path, config: dict) -> list[StepIn
     input_steps: dict[str, str] = config.get("input_steps", {})
     always_run = set(config.get("always_run", []))
     paid = config.get("paid_steps", {})
+    slow = config.get("slow_steps", {})
     infos: list[StepInfo] = []
     for i, name in enumerate(steps):
         out = entry_output(repo_root, pipeline_dir, name)
@@ -149,6 +163,7 @@ def read_steps(repo_root: Path, pipeline_dir: Path, config: dict) -> list[StepIn
                 paid=[] if upstream else list(paid.get(name, [])),
                 input=inp,
                 output=out,
+                slow=None if upstream else slow.get(name),
             )
         )
     return infos
@@ -189,6 +204,11 @@ def format_paid(summary: dict[str, int]) -> str:
 class Command:
     command: str
     paid_steps: list[str]
+    slow_steps: list[str] = field(default_factory=list)
+
+
+def slow_label(name: str, kind: str) -> str:
+    return f"SLOW: {name} ({SLOW_KINDS[kind]})"
 
 
 def suggest_commands(
@@ -199,13 +219,15 @@ def suggest_commands(
         base += f" --from {from_step}"
     in_window = set(window)
     paid_in = [s.name for s in steps if s.name in in_window and s.paid]
-    if not paid_in:
+    slow_in = [s.name for s in steps if s.name in in_window and s.slow]
+    gated = [s.name for s in steps if s.name in in_window and (s.paid or s.slow)]
+    if not gated:
         return [Command(base, [])]
     names = [s.name for s in steps]
-    if paid_in[0] == window[0]:
-        return [Command(base, paid_in)]
-    before = names[names.index(paid_in[0]) - 1]
-    return [Command(f"{base} --to {before}", []), Command(base, paid_in)]
+    if gated[0] == window[0]:
+        return [Command(base, paid_in, slow_in)]
+    before = names[names.index(gated[0]) - 1]
+    return [Command(f"{base} --to {before}", []), Command(base, paid_in, slow_in)]
 
 
 @dataclass
@@ -341,7 +363,7 @@ def _volume_cell(r: PipelineReport) -> str:
 
 def _needs_run_cell(r: PipelineReport) -> str:
     if r.status == "blocked":
-        cell = f"blocked: run {r.blocked_by.removesuffix('_pipeline')} first"
+        cell = f"blocked: run {(r.blocked_by or '?').removesuffix('_pipeline')} first"
     else:
         cell = (r.run_start if r.status == "needs_run" else None) or "—"
     if r.code_changed_from:
@@ -352,10 +374,13 @@ def _needs_run_cell(r: PipelineReport) -> str:
 def _command_lines(r: PipelineReport, indent: str = "  ") -> list[str]:
     lines = []
     kinds = {s.name: s.paid for s in r.steps}
+    slow = {s.name: s.slow for s in r.steps if s.slow}
     for c in r.commands:
         line = indent + c.command
         if c.paid_steps:
             line += "  # PAID: " + ", ".join(f"{n} ({', '.join(kinds[n])})" for n in c.paid_steps)
+        if c.slow_steps:
+            line += "  # " + "; ".join(slow_label(n, slow[n]) for n in c.slow_steps)
         lines.append(line)
     return lines
 
@@ -418,11 +443,14 @@ def report_to_json(r: PipelineReport) -> dict:
         "paid_in_window": r.paid_in_window,
         "error_total": r.error_total,
         "top_error_steps": [[n, c] for n, c in r.top_error_steps],
-        "suggested_commands": [{"command": c.command, "paid_steps": c.paid_steps} for c in r.commands],
+        "suggested_commands": [
+            {"command": c.command, "paid_steps": c.paid_steps, **({"slow_steps": c.slow_steps} if c.slow_steps else {})}
+            for c in r.commands
+        ],
         "note": r.note,
         "steps": [
             {"name": s.name, "state": s.state, "completed_at": s.completed_at,
-             "record_count": s.record_count, "errors": s.errors, "paid": s.paid}
+             "record_count": s.record_count, "errors": s.errors, "paid": s.paid, **({"slow": s.slow} if s.slow else {})}
             for s in r.steps
         ],
     }

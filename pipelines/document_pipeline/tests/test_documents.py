@@ -22,9 +22,14 @@ documents:
 """
 
 
+def _with_default(text):
+    # converter_default is required; fixtures that do not exercise it get one.
+    return text if "converter_default" in text else "converter_default: marker\n" + text
+
+
 def _write(tmp_path, text):
     path = tmp_path / "documents.yml"
-    path.write_text(text, encoding="utf-8")
+    path.write_text(_with_default(text), encoding="utf-8")
     return path
 
 
@@ -49,6 +54,9 @@ def test_load_documents_returns_one_normalised_record(tmp_path):
         "action_table_layout": None,
         "reference_corrections": None,
         "status_annex": None,
+        "graphic_pages": None,
+        "converter_options": None,
+        "converter": "marker",
     }]
 
 
@@ -99,7 +107,7 @@ def test_load_documents_rejects_a_missing_required_field(tmp_path):
 
 def write_yaml(tmp_path, body):
     path = tmp_path / "documents.yml"
-    path.write_text(body, encoding="utf-8")
+    path.write_text(_with_default(body), encoding="utf-8")
     return path
 
 
@@ -536,3 +544,111 @@ def test_bad_status_annex_is_rejected(tmp_path, annex):
     extra = "    status_source: annex\n    status_annex:\n" + annex
     with pytest.raises(ValueError, match="status_annex"):
         _load(write_yaml(tmp_path, _report("reports_on: a-plan", extra)))
+
+
+# --- converter_default / converter / graphic_pages -----------------------
+
+def test_converter_defaults_and_per_document_override(tmp_path):
+    two = PLAN + "    converter: docling\n    graphic_pages: [9, 2]\n"
+    path = write_yaml(tmp_path, "converter_default: marker\n" + two)
+    (record,) = _load(path)
+    assert record["converter"] == "docling"
+    assert record["graphic_pages"] == [2, 9]
+    (record,) = _load(write_yaml(tmp_path, PLAN))
+    assert record["converter"] == "marker"
+    assert record["graphic_pages"] is None
+
+
+@pytest.mark.parametrize("default", ["docling", "marker"])
+def test_converter_default_applies_to_documents_without_override(tmp_path, default):
+    path = write_yaml(tmp_path, f"converter_default: {default}\n" + PLAN)
+    assert _load(path)[0]["converter"] == default
+
+
+def test_missing_converter_default_is_fatal(tmp_path):
+    path = tmp_path / "documents.yml"
+    path.write_text(PLAN, encoding="utf-8")
+    with pytest.raises(ValueError, match="converter_default"):
+        _load(path)
+
+
+@pytest.mark.parametrize("bad", ["mineru", '""', "null", "[marker]", "Marker"])
+def test_converter_default_must_be_a_known_converter(tmp_path, bad):
+    path = write_yaml(tmp_path, f"converter_default: {bad}\n" + PLAN)
+    with pytest.raises(ValueError, match="converter_default"):
+        _load(path)
+
+
+@pytest.mark.parametrize("bad", ["mineru", '""', "null", "[docling]"])
+def test_document_converter_must_be_a_known_converter(tmp_path, bad):
+    path = write_yaml(tmp_path, PLAN + f"    converter: {bad}\n")
+    with pytest.raises(ValueError, match="converter"):
+        _load(path)
+
+
+@pytest.mark.parametrize("bad", ["[]", "3", '"1,2"', "[0]", "[-1]", "[1, 1]",
+                                 "[true]", '["2"]', "[1.5]"])
+def test_graphic_pages_must_be_a_non_empty_list_of_unique_positive_ints(tmp_path, bad):
+    path = write_yaml(tmp_path, PLAN + f"    graphic_pages: {bad}\n")
+    with pytest.raises(ValueError, match="graphic_pages"):
+        _load(path)
+
+
+def test_committed_documents_yml_declares_marker_default():
+    from documents import DOCUMENTS_PATH
+    records = load_documents(DOCUMENTS_PATH)
+    assert {r["converter"] for r in records} == {"marker"}
+
+
+def test_readme_converter_example_passes_validation(tmp_path):
+    from pathlib import Path
+    import re
+    readme = (Path(__file__).parent.parent / "README.md").read_text(encoding="utf-8")
+    m = re.search(r"<!-- converter-example -->\n```yaml\n(.*?)```", readme, re.S)
+    assert m, "README converter example block not found"
+    (record,) = _load(_write(tmp_path, m.group(1)))
+    assert record["converter"] == "docling"
+    assert record["graphic_pages"] == [12, 31]
+
+
+# --- converter_options ----------------------------------------------------
+
+def test_converter_options_are_normalised_and_sorted(tmp_path):
+    body = PLAN + ("    converter_options:\n"
+                   "      paginate_output: false\n"
+                   "      force_ocr: true\n")
+    (record,) = _load(write_yaml(tmp_path, body))
+    assert record["converter_options"] == {"force_ocr": True, "paginate_output": False}
+
+
+def test_converter_options_absent_is_none(tmp_path):
+    (record,) = _load(write_yaml(tmp_path, PLAN))
+    assert record["converter_options"] is None
+
+
+@pytest.mark.parametrize("bad", ["[]", "3", '"force_ocr"', "{}", "null"])
+def test_converter_options_must_be_a_non_empty_mapping(tmp_path, bad):
+    path = write_yaml(tmp_path, PLAN + f"    converter_options: {bad}\n")
+    with pytest.raises(ValueError, match="converter_options"):
+        _load(path)
+
+
+@pytest.mark.parametrize("key", ["force_ocrr", "page", "Output_Format"])
+def test_converter_options_reject_an_unknown_option(tmp_path, key):
+    body = PLAN + f"    converter_options:\n      {key}: true\n"
+    with pytest.raises(ValueError, match="no such option"):
+        _load(write_yaml(tmp_path, body))
+
+
+@pytest.mark.parametrize("key", ["output_format", "page_range"])
+def test_converter_options_reject_pipeline_managed_options(tmp_path, key):
+    body = PLAN + f"    converter_options:\n      {key}: true\n"
+    with pytest.raises(ValueError, match="no such option"):
+        _load(write_yaml(tmp_path, body))
+
+
+@pytest.mark.parametrize("bad", ["[true]", "{a: 1}", "[1, 2]"])
+def test_converter_options_values_must_be_json_scalars(tmp_path, bad):
+    body = PLAN + f"    converter_options:\n      force_ocr: {bad}\n"
+    with pytest.raises(ValueError, match="must be null, a boolean"):
+        _load(write_yaml(tmp_path, body))

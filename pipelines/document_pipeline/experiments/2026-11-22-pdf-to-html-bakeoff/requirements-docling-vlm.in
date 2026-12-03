@@ -1,0 +1,7 @@
+# Row environment for docling_vlm_* rows (compare-granite-docling-v2).
+# The docling[vlm] extra allows mlx-vlm>=0.7.0 and transformers>=4.42, but the
+# Granite Docling V2 presets need the floors below.
+docling[vlm]==2.155.0
+mlx-vlm>=0.8.1
+transformers>=5.23.0
+pymupdf
