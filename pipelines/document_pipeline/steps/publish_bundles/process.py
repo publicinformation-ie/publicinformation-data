@@ -44,6 +44,7 @@ import sys
 import tarfile
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import NoReturn
 
 from markdownify import MarkdownConverter
 
@@ -420,7 +421,38 @@ def preflight_errors(records: list[dict], fetched_by_doc: dict, structures_by_do
     return errors
 
 
-def _exit_refused(errors: list[dict]) -> None:
+def index_errors(results: list[dict], record_slugs: set[str], public_root: Path) -> list[dict]:
+    """Every reason the accumulated results can't be indexed as they stand;
+    empty means safe to write index.json and prune. A resumed run skips
+    documents on the strength of output.json alone, so check them here."""
+    errors = []
+    for result in results:
+        if result.get("status") not in ("published", "failed"):
+            continue
+        context = {"doc_slug": result["doc_slug"]}
+        if result["doc_slug"] not in record_slugs:
+            errors.append(_error_dict(
+                "PublishBundlesStaleResult",
+                "result from an earlier run for a document not in assemble_html output; "
+                "rerun with --force", context))
+        if result["status"] != "published":
+            continue
+        bundle = Path(public_root) / result["bundle"]
+        if not bundle.is_file():
+            errors.append(_error_dict(
+                "PublishBundlesIndexMismatch",
+                "bundle not found under public_root; rerun with --force", context))
+            continue
+        data = bundle.read_bytes()
+        if (len(data) != result["bundle_bytes"]
+                or hashlib.sha256(data).hexdigest() != result["bundle_sha256"]):
+            errors.append(_error_dict(
+                "PublishBundlesIndexMismatch",
+                "bundle on disk does not match its result; rerun with --force", context))
+    return errors
+
+
+def _exit_refused(errors: list[dict]) -> NoReturn:
     for error in errors:
         slug = error["context"].get("doc_slug")
         prefix = f"{slug}: " if slug else ""
@@ -612,6 +644,15 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
         writer.append([{**entry, "status": "published"}])
         if verbose:
             print("published", flush=True)
+
+    # Against the unfiltered records: --doc must not make other documents stale.
+    errors = index_errors(writer.results, {r["doc_slug"] for r in records}, public_root)
+    if errors:
+        for error in errors:
+            # append_error keeps `error_message`, not `message`.
+            append_error(step_dir, {**error, "step": STEP_NAME,
+                                    "error_message": error["message"]})
+        raise PublishGuardError(errors)
 
     _write_index_json(writer.results, public_root)
 
