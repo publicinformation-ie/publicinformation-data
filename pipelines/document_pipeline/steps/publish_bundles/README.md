@@ -68,13 +68,26 @@ assets/<asset-id>.webp
 - `full.html`, `full.md`, `llms.txt` and `meta.json` are also written loose beside `bundle.tar.gz`.
 - Tar-entry names and `doc_slug` are validated against `..` and leading `/` before use.
 
+## Guards
+
+The step refuses to run, with exit code 1 and the reasons on stderr, when carrying on could damage what is already published. Nothing under `public/documents/` and not `output.json` is touched. Fix the input (usually by rerunning the upstream step), then rerun with `--force`.
+
+The input preflight runs before any document is processed and collects every problem into `errors.json`:
+
+| `error_type` | Refuses when |
+|---|---|
+| `PublishBundlesInputMissing` | `assemble_html` output has no results, or `fetch_pdfs/output.json` or `detect_structure/output.json` is missing or has no results |
+| `PublishBundlesInputMismatch` | A document in scope has no `fetch_pdfs` record; or a publishable, un-held one has no `detect_structure` record or its `bundle_dir` is not a directory |
+
+With `--doc`, only that document is checked per record; the whole-input checks still apply.
+
 ## Notable files
 
 - `errors.json` — truncated to `[]` at the start of every run.
 
   | `error_type` | Scope | Cause |
   |---|---|---|
-  | `PublishBundlesFailed` | document | Missing `fetch_pdfs` record, missing referenced asset, or any other per-document build failure. The document is skipped and the rest of the batch still runs; not marked processed, so a later run retries it |
+  | `PublishBundlesFailed` | document | Missing referenced asset, or any other per-document build failure. The document is skipped and the rest of the batch still runs; not marked processed, so a later run retries it |
 
 - `public/documents/` — generated, gitignored, local-only (not published).
 

@@ -11,13 +11,16 @@ import hashlib
 import io
 import json
 import re
+import sys
 import tarfile
 
 import pytest
 
 from lib.file_utils import IncrementalWriter
+from steps.publish_bundles import process as publish_module
 from steps.publish_bundles.process import (
     CONTRACT_VERSION,
+    PublishGuardError,
     build_bundle_bytes,
     build_full_html,
     build_full_md,
@@ -27,6 +30,7 @@ from steps.publish_bundles.process import (
     contract_meta,
     html_to_markdown,
     index_entry,
+    preflight_errors,
     process,
 )
 
@@ -554,3 +558,141 @@ def test_section_source_pages_collapse_to_first_last(record, fetch_record, struc
     _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
     meta = json.loads(_read_bundle(public_root)["meta.json"])
     assert [s["source_pages"] for c in meta["chapters"] for s in c["sections"]] == [[2, 5], [4, 4]]
+
+
+# --- input preflight ----------------------------------------------------
+
+def test_preflight_passes_on_consistent_inputs(record, fetch_record, structure_record, assemble_dir):
+    assert preflight_errors([record], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir) == []
+
+
+def test_preflight_refuses_empty_assemble_output(fetch_record, structure_record, assemble_dir):
+    errs = preflight_errors([], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir)
+    assert [e["error_type"] for e in errs] == ["PublishBundlesInputMissing"]
+
+
+def test_preflight_missing_fetch_output_is_one_error(record, structure_record, assemble_dir):
+    errs = preflight_errors([record, {**record, "doc_slug": "other"}], {},
+                            {DOC: structure_record, "other": structure_record}, assemble_dir)
+    assert [e["error_type"] for e in errs] == ["PublishBundlesInputMissing"]
+    assert "fetch_pdfs" in errs[0]["message"]
+
+
+def test_preflight_missing_structure_output(record, fetch_record, assemble_dir):
+    errs = preflight_errors([record], {DOC: fetch_record}, {}, assemble_dir)
+    assert [e["error_type"] for e in errs] == ["PublishBundlesInputMissing"]
+
+
+def test_preflight_record_without_fetch_record(record, fetch_record, structure_record, assemble_dir):
+    other = {**record, "doc_slug": "other"}
+    errs = preflight_errors([record, other], {DOC: fetch_record},
+                            {DOC: structure_record, "other": structure_record}, assemble_dir)
+    assert [(e["error_type"], e["context"]["doc_slug"]) for e in errs] == [
+        ("PublishBundlesInputMismatch", "other")]
+
+
+def test_preflight_record_without_structure_record(record, fetch_record, structure_record, assemble_dir):
+    other = {**record, "doc_slug": "other"}
+    errs = preflight_errors([record, other], {DOC: fetch_record, "other": fetch_record},
+                            {DOC: structure_record}, assemble_dir)
+    assert [(e["error_type"], e["context"]["doc_slug"]) for e in errs] == [
+        ("PublishBundlesInputMismatch", "other")]
+
+
+def test_preflight_missing_bundle_dir(record, fetch_record, structure_record, assemble_dir):
+    errs = preflight_errors([{**record, "bundle_dir": "bundles/nope"}], {DOC: fetch_record},
+                            {DOC: structure_record}, assemble_dir)
+    assert errs[0]["error_type"] == "PublishBundlesInputMismatch" and "bundles/nope" in errs[0]["message"]
+
+
+def test_preflight_held_document_needs_no_structure_or_bundle(
+        record, fetch_record, structure_record, assemble_dir):
+    held = {**record, "doc_slug": "held", "bundle_dir": "bundles/nope"}
+    errs = preflight_errors([record, held],
+                            {DOC: fetch_record, "held": {**fetch_record, "hold": "reason"}},
+                            {DOC: structure_record}, assemble_dir)
+    assert errs == []
+
+
+def test_preflight_not_publishable_needs_no_structure_or_bundle(
+        record, not_publishable_record, fetch_record, structure_record, assemble_dir):
+    bad = {**not_publishable_record, "bundle_dir": "bundles/nope"}
+    errs = preflight_errors([record, bad], {DOC: fetch_record, "broken-doc": fetch_record},
+                            {DOC: structure_record}, assemble_dir)
+    assert errs == []
+
+
+def test_preflight_scoped_to_doc_ignores_other_documents(
+        record, fetch_record, structure_record, assemble_dir):
+    other = {**record, "doc_slug": "other"}
+    assert preflight_errors([record, other], {DOC: fetch_record}, {DOC: structure_record},
+                            assemble_dir, doc_slug=DOC) == []
+
+
+def _main_fixture(tmp_path, monkeypatch, record, structure_record, fetch_record=None):
+    """A temp steps/ tree plus an already-published public root, with `main()`
+    pointed at them. `fetch_record=None` leaves fetch_pdfs/output.json absent."""
+    steps = tmp_path / "steps"
+    assemble = steps / "assemble_html"
+    _write_bundle_dir(assemble, DOC, record)
+    outputs = {"assemble_html": record, "detect_structure": structure_record,
+               "fetch_pdfs": fetch_record}
+    for name, rec in outputs.items():
+        if rec is not None:
+            (steps / name).mkdir(parents=True, exist_ok=True)
+            (steps / name / "output.json").write_text(json.dumps({"results": [rec]}))
+
+    public_root = tmp_path / "public_root"
+    (public_root / "existing-doc").mkdir(parents=True)
+    (public_root / "existing-doc" / "bundle.tar.gz").write_bytes(b"sentinel")
+    (public_root / "index.json").write_bytes(b'{"old": true}')
+
+    step_dir = tmp_path / "step"
+    step_dir.mkdir()
+    monkeypatch.setattr(publish_module, "STEP_DIR", step_dir)
+    out = tmp_path / "out.json"
+    monkeypatch.setattr(sys, "argv", [
+        "process.py", "--input", str(assemble / "output.json"),
+        "--public-root", str(public_root), "--output", str(out), "--force"])
+    return step_dir, public_root, out
+
+
+def _assert_untouched(public_root, out):
+    assert (public_root / "existing-doc" / "bundle.tar.gz").read_bytes() == b"sentinel"
+    assert (public_root / "index.json").read_bytes() == b'{"old": true}'
+    assert not out.exists()
+
+
+def test_main_refuses_missing_fetch_output_and_leaves_published_files(
+        record, structure_record, tmp_path, monkeypatch, capsys):
+    step_dir, public_root, out = _main_fixture(tmp_path, monkeypatch, record, structure_record)
+
+    with pytest.raises(SystemExit) as exc:
+        publish_module.main()
+
+    assert exc.value.code == 1
+    _assert_untouched(public_root, out)
+    errors = json.loads((step_dir / "errors.json").read_text())
+    assert [e["error_type"] for e in errors] == ["PublishBundlesInputMissing"]
+    assert "fetch_pdfs" in capsys.readouterr().err
+
+
+def test_main_exits_on_guard_error_from_process_without_finalizing(
+        record, structure_record, fetch_record, tmp_path, monkeypatch, capsys):
+    step_dir, public_root, out = _main_fixture(
+        tmp_path, monkeypatch, record, structure_record, fetch_record)
+    error = {"error_type": "SomeGuard", "message": "refused by guard", "context": {}}
+
+    def refusing_process(*args, **kwargs):
+        (step_dir / "errors.json").write_text(json.dumps([error]))
+        raise PublishGuardError([error])
+
+    monkeypatch.setattr(publish_module, "process", refusing_process)
+
+    with pytest.raises(SystemExit) as exc:
+        publish_module.main()
+
+    assert exc.value.code == 1
+    _assert_untouched(public_root, out)
+    assert json.loads((step_dir / "errors.json").read_text()) == [error]
+    assert "refused by guard" in capsys.readouterr().err

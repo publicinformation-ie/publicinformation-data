@@ -40,6 +40,7 @@ from html import escape
 import json
 import re
 import shutil
+import sys
 import tarfile
 from datetime import datetime, timezone
 from pathlib import Path
@@ -50,6 +51,7 @@ from lib.cli_utils import add_doc_arg
 from lib.file_utils import IncrementalWriter, append_error, read_json, write_json, write_status
 
 STEP_NAME = "publish_bundles"
+STEP_DIR = Path(__file__).parent
 
 # SemVer over the bundle contract (pipelines/document_pipeline/document-bundle-contract.md
 # §8), not over content. Bump MAJOR on a removed/retyped field, a changed slug
@@ -379,6 +381,53 @@ def _error_dict(error_type: str, message: str, context: dict) -> dict:
     return {"error_type": error_type, "message": message, "context": context}
 
 
+class PublishGuardError(Exception):
+    """The run is refused: carrying on could damage what is already published."""
+
+    def __init__(self, errors: list[dict]):
+        super().__init__("; ".join(e["message"] for e in errors))
+        self.errors = errors
+
+
+def preflight_errors(records: list[dict], fetched_by_doc: dict, structures_by_doc: dict,
+                     assemble_dir: Path, doc_slug: str | None = None) -> list[dict]:
+    """Every reason the inputs are missing or inconsistent; empty means safe to
+    run. A wholly missing input is reported once, not once per document."""
+    errors = []
+    for missing, message in (
+            (not records, "assemble_html output has no results"),
+            (not fetched_by_doc, "fetch_pdfs/output.json is missing or has no results"),
+            (not structures_by_doc, "detect_structure/output.json is missing or has no results")):
+        if missing:
+            errors.append(_error_dict("PublishBundlesInputMissing", message, {}))
+
+    def mismatch(slug, message):
+        errors.append(_error_dict("PublishBundlesInputMismatch", message, {"doc_slug": slug}))
+
+    for record in records:
+        slug = record["doc_slug"]
+        if doc_slug is not None and slug != doc_slug:
+            continue
+        if fetched_by_doc and slug not in fetched_by_doc:
+            mismatch(slug, "no fetch_pdfs record")
+        # Held and non-publishable documents are never built, so need no more.
+        if (fetched_by_doc.get(slug) or {}).get("hold") or not record.get("publishable"):
+            continue
+        if structures_by_doc and slug not in structures_by_doc:
+            mismatch(slug, "no detect_structure record")
+        if not (Path(assemble_dir) / record["bundle_dir"]).is_dir():
+            mismatch(slug, f"assemble_html bundle_dir not found: {record['bundle_dir']}")
+    return errors
+
+
+def _exit_refused(errors: list[dict]) -> None:
+    for error in errors:
+        slug = error["context"].get("doc_slug")
+        prefix = f"{slug}: " if slug else ""
+        print(f"{error['error_type']}: {prefix}{error['message']}", file=sys.stderr)
+    sys.exit(1)
+
+
 def _write_document(record: dict, fetch_record: dict, structure_record: dict | None,
                     assemble_dir: Path, public_root: Path) -> dict:
     """Build and write one document's bundle + loose files. Returns the
@@ -603,7 +652,7 @@ def main():
     add_doc_arg(parser)
     args = parser.parse_args()
 
-    step_dir = Path(__file__).parent
+    step_dir = STEP_DIR
     output_path = Path(args.output) if args.output else step_dir / "output.json"
 
     input_path = Path(args.input)
@@ -617,13 +666,25 @@ def main():
 
     public_root = args.public_root or (step_dir.parents[3] / "public" / "documents")
 
+    # Refuse before anything is written: with an input missing, process() would
+    # empty index.json and prune every published document.
+    errors = preflight_errors(records, fetched_by_doc, structures_by_doc,
+                              assemble_dir, doc_slug=args.doc)
+    if errors:
+        write_json(step_dir / "errors.json", errors)
+        _exit_refused(errors)
+
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",
                                force=args.force, target_key=args.doc)
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 
-    process(records, fetched_by_doc, structures_by_doc, assemble_dir,
-            step_dir, public_root, writer, doc_slug=args.doc, verbose=args.verbose)
+    try:
+        process(records, fetched_by_doc, structures_by_doc, assemble_dir,
+                step_dir, public_root, writer, doc_slug=args.doc, verbose=args.verbose)
+    except PublishGuardError as e:
+        # process() has already appended these to errors.json.
+        _exit_refused(e.errors)
 
     count = writer.finalize()
     write_status(step_dir, count)
