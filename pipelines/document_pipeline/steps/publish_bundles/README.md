@@ -30,7 +30,7 @@ A document `assemble_html` marked `publishable: false` is skipped and listed und
 
 ### `public/documents/index.json`
 
-The library manifest, contract §3. Rewritten in full on every run from this step's *entire* accumulated `output.json` (not just documents touched this run), so a document evicted by `--doc` scoping or gone from `documents.yml` disappears from `index.json` too.
+The library manifest, contract §3. Rewritten in full on every run from this step's *entire* accumulated `output.json` (not just documents touched this run), so `--doc` scoping keeps the other documents listed. A resumed run does not silently drop a document that has gone from `documents.yml`: it refuses with `PublishBundlesStaleResult` (see Guards). Clean up with `--force` and without `--doc`.
 
 | Field | Source |
 |---|---|
@@ -81,14 +81,14 @@ The input preflight runs before any document is processed and collects every pro
 
 With `--doc`, only that document is checked per record; the whole-input checks still apply.
 
-The index check runs after the documents are processed and before `index.json` is written. It covers every result in `output.json`, including those a resumed run skipped, and adds each problem to `errors.json`:
+The index check covers every result carried in from `output.json`, including those a resumed run would skip. It runs before any document is processed, and again before `index.json` is written. It adds each problem to `errors.json`:
 
 | `error_type` | Refuses when |
 |---|---|
 | `PublishBundlesStaleResult` | A `published` or `failed` result is for a document that is no longer in the `assemble_html` output |
-| `PublishBundlesIndexMismatch` | A `published` result's bundle is missing under `public_root`, or its size or sha256 differs from `bundle_bytes` / `bundle_sha256` |
+| `PublishBundlesIndexMismatch` | A `published` result's bundle is missing under `public_root`, or its size or sha256 differs from `bundle_bytes` / `bundle_sha256`, or the result lacks one of those fields |
 
-On refusal, `index.json` and `index.html` are not rewritten and orphaned directories are not pruned. Documents processed earlier in the same run have already been written (or withdrawn) and recorded in `output.json`. Rerun with `--force` and without `--doc`, which rebuilds the results from scratch. `--doc` does not narrow this check.
+A refusal by the first run of the check changes neither `public/documents/` nor `output.json`. The second run is a backstop for bundles written by this run: if it refuses, those documents have already been written (or withdrawn) and recorded in `output.json`, but `index.json` and `index.html` are not rewritten and orphaned directories are not pruned. In both cases, rerun with `--force` and without `--doc`, which rebuilds the results from scratch. `--doc` does not narrow this check.
 
 ## Notable files
 

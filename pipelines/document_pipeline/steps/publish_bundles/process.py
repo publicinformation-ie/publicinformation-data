@@ -49,7 +49,8 @@ from typing import NoReturn
 from markdownify import MarkdownConverter
 
 from lib.cli_utils import add_doc_arg
-from lib.file_utils import IncrementalWriter, append_error, read_json, write_json, write_status
+from lib.file_utils import (IncrementalWriter, append_error, append_errors, read_json,
+                            write_json, write_status)
 
 STEP_NAME = "publish_bundles"
 STEP_DIR = Path(__file__).parent
@@ -379,14 +380,16 @@ def _index_by_doc(path: Path) -> dict:
 
 
 def _error_dict(error_type: str, message: str, context: dict) -> dict:
-    return {"error_type": error_type, "message": message, "context": context}
+    # The keys lib.file_utils.append_error keeps; any others are dropped.
+    return {"step": STEP_NAME, "error_type": error_type, "error_message": message,
+            "context": context}
 
 
 class PublishGuardError(Exception):
     """The run is refused: carrying on could damage what is already published."""
 
     def __init__(self, errors: list[dict]):
-        super().__init__("; ".join(e["message"] for e in errors))
+        super().__init__("; ".join(e["error_message"] for e in errors))
         self.errors = errors
 
 
@@ -423,8 +426,8 @@ def preflight_errors(records: list[dict], fetched_by_doc: dict, structures_by_do
 
 def index_errors(results: list[dict], record_slugs: set[str], public_root: Path) -> list[dict]:
     """Every reason the accumulated results can't be indexed as they stand;
-    empty means safe to write index.json and prune. A resumed run skips
-    documents on the strength of output.json alone, so check them here."""
+    empty means safe to carry on. A resumed run skips documents on the
+    strength of output.json alone, so check them here."""
     errors = []
     for result in results:
         if result.get("status") not in ("published", "failed"):
@@ -434,21 +437,27 @@ def index_errors(results: list[dict], record_slugs: set[str], public_root: Path)
             errors.append(_error_dict(
                 "PublishBundlesStaleResult",
                 "result from an earlier run for a document not in assemble_html output; "
-                "rerun with --force", context))
+                "rerun with --force and without --doc", context))
         if result["status"] != "published":
             continue
-        bundle = Path(public_root) / result["bundle"]
+        name, size, sha256 = (result.get(k)
+                              for k in ("bundle", "bundle_bytes", "bundle_sha256"))
+        if name is None or size is None or sha256 is None:
+            errors.append(_error_dict(
+                "PublishBundlesIndexMismatch",
+                "result lacks bundle fields; rerun with --force and without --doc", context))
+            continue
+        bundle = Path(public_root) / name
         if not bundle.is_file():
             errors.append(_error_dict(
                 "PublishBundlesIndexMismatch",
-                "bundle not found under public_root; rerun with --force", context))
+                "bundle not found under public_root; rerun with --force and without --doc", context))
             continue
         data = bundle.read_bytes()
-        if (len(data) != result["bundle_bytes"]
-                or hashlib.sha256(data).hexdigest() != result["bundle_sha256"]):
+        if len(data) != size or hashlib.sha256(data).hexdigest() != sha256:
             errors.append(_error_dict(
                 "PublishBundlesIndexMismatch",
-                "bundle on disk does not match its result; rerun with --force", context))
+                "bundle on disk does not match its result; rerun with --force and without --doc", context))
     return errors
 
 
@@ -456,7 +465,7 @@ def _exit_refused(errors: list[dict]) -> NoReturn:
     for error in errors:
         slug = error["context"].get("doc_slug")
         prefix = f"{slug}: " if slug else ""
-        print(f"{error['error_type']}: {prefix}{error['message']}", file=sys.stderr)
+        print(f"{error['error_type']}: {prefix}{error['error_message']}", file=sys.stderr)
     sys.exit(1)
 
 
@@ -572,6 +581,16 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     public_root = Path(public_root)
     write_json(step_dir / "errors.json", [])
 
+    def verify_index():
+        # Against the unfiltered records: --doc must not make other documents stale.
+        errors = index_errors(writer.results, {r["doc_slug"] for r in records}, public_root)
+        if errors:
+            append_errors(step_dir, errors)
+            raise PublishGuardError(errors)
+
+    # Resumed results first, so a refusal leaves everything published as it was.
+    verify_index()
+
     documents = records
     if doc_slug is not None:
         documents = [r for r in documents if r["doc_slug"] == doc_slug]
@@ -645,14 +664,8 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
         if verbose:
             print("published", flush=True)
 
-    # Against the unfiltered records: --doc must not make other documents stale.
-    errors = index_errors(writer.results, {r["doc_slug"] for r in records}, public_root)
-    if errors:
-        for error in errors:
-            # append_error keeps `error_message`, not `message`.
-            append_error(step_dir, {**error, "step": STEP_NAME,
-                                    "error_message": error["message"]})
-        raise PublishGuardError(errors)
+    # Backstop for what this run wrote.
+    verify_index()
 
     _write_index_json(writer.results, public_root)
 
@@ -712,7 +725,8 @@ def main():
     errors = preflight_errors(records, fetched_by_doc, structures_by_doc,
                               assemble_dir, doc_slug=args.doc)
     if errors:
-        write_json(step_dir / "errors.json", errors)
+        write_json(step_dir / "errors.json", [])
+        append_errors(step_dir, errors)
         _exit_refused(errors)
 
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",
