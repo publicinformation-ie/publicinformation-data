@@ -30,7 +30,7 @@ A document `assemble_html` marked `publishable: false` is skipped and listed und
 
 ### `public/documents/index.json`
 
-The library manifest, contract §3. Rewritten in full on every run from this step's *entire* accumulated `output.json` (not just documents touched this run), so a document evicted by `--doc` scoping or gone from `documents.yml` disappears from `index.json` too.
+The library manifest, contract §3. Rewritten in full on every run from this step's *entire* accumulated `output.json` (not just documents touched this run), so `--doc` scoping keeps the other documents listed. A resumed run does not silently drop a document that has gone from `documents.yml`: it refuses with `PublishBundlesStaleResult` (see Guards). Clean up with `--force` and without `--doc`.
 
 | Field | Source |
 |---|---|
@@ -68,13 +68,35 @@ assets/<asset-id>.webp
 - `full.html`, `full.md`, `llms.txt` and `meta.json` are also written loose beside `bundle.tar.gz`.
 - Tar-entry names and `doc_slug` are validated against `..` and leading `/` before use.
 
+## Guards
+
+The step refuses, with exit code 1 and the reasons on stderr, when carrying on could damage what is already published. There are two checks.
+
+The input preflight runs before any document is processed and collects every problem into `errors.json`. Neither `public/documents/` nor `output.json` is touched. Fix the input (usually by rerunning the upstream step), then rerun with `--force`.
+
+| `error_type` | Refuses when |
+|---|---|
+| `PublishBundlesInputMissing` | `assemble_html` output has no results, or `fetch_pdfs/output.json` or `detect_structure/output.json` is missing or has no results |
+| `PublishBundlesInputMismatch` | A document in scope has no `fetch_pdfs` record; or a publishable, un-held one has no `detect_structure` record or its `bundle_dir` is not a directory |
+
+With `--doc`, only that document is checked per record; the whole-input checks still apply.
+
+The index check covers every result carried in from `output.json`, including those a resumed run would skip. It runs before any document is processed, and again before `index.json` is written. It adds each problem to `errors.json`:
+
+| `error_type` | Refuses when |
+|---|---|
+| `PublishBundlesStaleResult` | A `published` or `failed` result is for a document that is no longer in the `assemble_html` output |
+| `PublishBundlesIndexMismatch` | A `published` result's bundle is missing under `public_root`, or its size or sha256 differs from `bundle_bytes` / `bundle_sha256`, or the result lacks one of those fields |
+
+A refusal by the first run of the check changes neither `public/documents/` nor `output.json`. The second run is a backstop for bundles written by this run: if it refuses, those documents have already been written (or withdrawn) and recorded in `output.json`, but `index.json` and `index.html` are not rewritten and orphaned directories are not pruned. In both cases, rerun with `--force` and without `--doc`, which rebuilds the results from scratch. `--doc` does not narrow this check.
+
 ## Notable files
 
 - `errors.json` — truncated to `[]` at the start of every run.
 
   | `error_type` | Scope | Cause |
   |---|---|---|
-  | `PublishBundlesFailed` | document | Missing `fetch_pdfs` record, missing referenced asset, or any other per-document build failure. The document is skipped and the rest of the batch still runs; not marked processed, so a later run retries it |
+  | `PublishBundlesFailed` | document | Missing referenced asset, or any other per-document build failure. The document is skipped and the rest of the batch still runs; not marked processed, so a later run retries it |
 
 - `public/documents/` — generated, gitignored, local-only (not published).
 
