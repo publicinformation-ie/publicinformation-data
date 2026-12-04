@@ -30,6 +30,7 @@ from steps.publish_bundles.process import (
     contract_meta,
     html_to_markdown,
     index_entry,
+    index_errors,
     preflight_errors,
     process,
 )
@@ -696,3 +697,58 @@ def test_main_exits_on_guard_error_from_process_without_finalizing(
     _assert_untouched(public_root, out)
     assert json.loads((step_dir / "errors.json").read_text()) == [error]
     assert "refused by guard" in capsys.readouterr().err
+
+
+# --- index verification --------------------------------------------------
+
+def test_index_errors_none_after_a_clean_publish(record, fetch_record, structure_record, assemble_dir, tmp_path):
+    step_dir, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    results = json.loads((step_dir / "output.json").read_text())["results"]
+    assert index_errors(results, {DOC}, public_root) == []
+
+
+def test_resume_into_a_different_public_root_stops_before_writing_the_index(record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    other_root = tmp_path / "other" / "documents"
+    with pytest.raises(PublishGuardError):
+        run_process(tmp_path, [record], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir, force=False, public_root=other_root)
+    assert not (other_root / "index.json").exists()
+    logged = json.loads((tmp_path / "publish_bundles" / "errors.json").read_text())
+    assert [(e["error_type"], e["error_message"], e["context"]) for e in logged] == [
+        ("PublishBundlesIndexMismatch", "bundle not found under public_root; rerun with --force",
+         {"doc_slug": DOC})]
+
+
+def test_stale_result_for_removed_document_stops(record, fetch_record, structure_record, assemble_dir, tmp_path):
+    step_dir, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    before = (public_root / "index.json").read_bytes()
+    other = {**record, "doc_slug": "other"}   # DOC itself is no longer in the run
+    with pytest.raises(PublishGuardError) as e:
+        run_process(tmp_path, [other], {"other": fetch_record}, {"other": structure_record}, assemble_dir, force=False, public_root=public_root, doc_slug="other")
+    assert "PublishBundlesStaleResult" in {x["error_type"] for x in e.value.errors}
+    assert (public_root / "index.json").read_bytes() == before
+    assert (public_root / DOC / "bundle.tar.gz").exists()
+
+
+def test_changed_bundle_bytes_stop(record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    (public_root / DOC / "bundle.tar.gz").write_bytes(b"tampered")
+    with pytest.raises(PublishGuardError):
+        run_process(tmp_path, [record], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir, force=False, public_root=public_root)
+
+
+def test_same_size_bundle_with_a_different_sha256_is_a_mismatch(record, fetch_record, structure_record, assemble_dir, tmp_path):
+    step_dir, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    results = json.loads((step_dir / "output.json").read_text())["results"]
+    bundle = public_root / DOC / "bundle.tar.gz"
+    bundle.write_bytes(b"x" * bundle.stat().st_size)
+    assert [(e["error_type"], e["message"]) for e in index_errors(results, {DOC}, public_root)] == [
+        ("PublishBundlesIndexMismatch", "bundle on disk does not match its result; rerun with --force")]
+
+
+def test_failed_result_for_removed_document_is_stale(tmp_path):
+    results = [{"doc_slug": "gone", "status": "failed", "reason": "held", "message": "x"}]
+    assert index_errors(results, {DOC}, tmp_path) == [{
+        "error_type": "PublishBundlesStaleResult",
+        "message": "result from an earlier run for a document not in assemble_html output; rerun with --force",
+        "context": {"doc_slug": "gone"}}]

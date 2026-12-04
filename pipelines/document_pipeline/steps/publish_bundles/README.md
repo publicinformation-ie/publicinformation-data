@@ -70,9 +70,9 @@ assets/<asset-id>.webp
 
 ## Guards
 
-The step refuses to run, with exit code 1 and the reasons on stderr, when carrying on could damage what is already published. Nothing under `public/documents/` and not `output.json` is touched. Fix the input (usually by rerunning the upstream step), then rerun with `--force`.
+The step refuses, with exit code 1 and the reasons on stderr, when carrying on could damage what is already published. There are two checks.
 
-The input preflight runs before any document is processed and collects every problem into `errors.json`:
+The input preflight runs before any document is processed and collects every problem into `errors.json`. Neither `public/documents/` nor `output.json` is touched. Fix the input (usually by rerunning the upstream step), then rerun with `--force`.
 
 | `error_type` | Refuses when |
 |---|---|
@@ -80,6 +80,15 @@ The input preflight runs before any document is processed and collects every pro
 | `PublishBundlesInputMismatch` | A document in scope has no `fetch_pdfs` record; or a publishable, un-held one has no `detect_structure` record or its `bundle_dir` is not a directory |
 
 With `--doc`, only that document is checked per record; the whole-input checks still apply.
+
+The index check runs after the documents are processed and before `index.json` is written. It covers every result in `output.json`, including those a resumed run skipped, and adds each problem to `errors.json`:
+
+| `error_type` | Refuses when |
+|---|---|
+| `PublishBundlesStaleResult` | A `published` or `failed` result is for a document that is no longer in the `assemble_html` output |
+| `PublishBundlesIndexMismatch` | A `published` result's bundle is missing under `public_root`, or its size or sha256 differs from `bundle_bytes` / `bundle_sha256` |
+
+On refusal, `index.json` and `index.html` are not rewritten and orphaned directories are not pruned. Documents processed earlier in the same run have already been written (or withdrawn) and recorded in `output.json`. Rerun with `--force` and without `--doc`, which rebuilds the results from scratch. `--doc` does not narrow this check.
 
 ## Notable files
 
