@@ -25,6 +25,7 @@ The following table synthesises the authoritative landscape of active transport 
 | **Maritime Safety Strategy** | DoT / IMA | Current | Maritime Operational Safety, Fishing & Leisure Craft Governance | Merchant Shipping Acts, SOLAS, MARPOL38 |
 | **Code of Practice for Small Fishing Vessels (\<15m)** | Department of Transport (DoT) | 2022 (Rev 3\) | Mandatory Safety, Construction & Stability Standards | Maritime Safety Strategy, Merchant Shipping Acts38 |
 | **Code of Practice for Safe Operation of Recreational Craft** | Department of Transport (DoT) | Current | Operational & Safety Standards for Recreational Watercraft | Maritime Safety Act 2005, Merchant Shipping Acts40 |
+| **Cycle Design Manual** | National Transport Authority (NTA) | 2026 (Version 1.1) | National Design Standards & Guidance for Cycling Infrastructure | NSMP, National Cycle Network Plan, GDA Cycle Network Plan |
 
 ## National policies and strategies
 
@@ -91,6 +92,12 @@ Gov.ie
 +2
 
 
+
+## Active travel design guidance
+
+| #  | Policy / strategy                                          | Official URL                                                                                                             |
+| -- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| 22 | Cycle Design Manual                                         | [NTA Cycle Design Manual](https://www.nationaltransport.ie/publications/cycle-design-manual/)                              |
 
 ## Items requiring further verification
 
