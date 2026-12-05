@@ -481,5 +481,82 @@
         "reason": "Only unmatched words are the running header 'Cycle Design Manual'; the page's real text is present. Reviewed against the PDF 2026-12-05."
       }
     ]
+  },
+  "permeability-best-practice-guide-2015": {
+    "accepted_ocr_pages": [
+      {
+        "page": 2,
+        "reason": "Blank colour-divider page: no text layer and no content; the converter reported OCR, but there is nothing to read. Reviewed against the PDF 2026-12-05."
+      },
+      {
+        "page": 67,
+        "reason": "Blank colour-divider page: no text layer and no content; the converter reported OCR, but there is nothing to read. Reviewed against the PDF 2026-12-05."
+      }
+    ],
+    "accepted_text_loss": [
+      {
+        "page": 68,
+        "reason": "Back cover: the unmatched words are the address block ('National Transport Authority', 'D\u00fan Sc\u00e9ine'), which is published; the PDF encodes it with control characters. Reviewed against the PDF 2026-12-05."
+      }
+    ]
+  },
+  "guidance-on-bus-stop-locations-in-rural-areas-2016": {
+    "accepted_ocr_pages": [
+      {
+        "page": 1,
+        "reason": "Cover page with a legitimately short text layer (title and publisher only); the converter OCR'd it; the page is not a scan. Reviewed against the PDF 2026-12-05."
+      },
+      {
+        "page": 2,
+        "reason": "Blank colour-divider page: no text layer and no content; the converter reported OCR, but there is nothing to read. Reviewed against the PDF 2026-12-05."
+      },
+      {
+        "page": 23,
+        "reason": "Blank colour-divider page: no text layer and no content; the converter reported OCR, but there is nothing to read. Reviewed against the PDF 2026-12-05."
+      },
+      {
+        "page": 24,
+        "reason": "Blank colour-divider page: no text layer and no content; the converter reported OCR, but there is nothing to read. Reviewed against the PDF 2026-12-05."
+      }
+    ]
+  },
+  "rural-cycleway-design-offline-greenway-2022": {
+    "accepted_ocr_pages": [
+      {
+        "page": 96,
+        "reason": "Back cover: a full-bleed design/address block with a one-word text layer; the converter OCR'd it. Reviewed against the PDF 2026-12-05."
+      }
+    ],
+    "accepted_text_loss": [
+      {
+        "page": 3,
+        "reason": "Contents page: the PDF's two-column contents table is converted as one cell per entry, merging the title and its page number (e.g. 'General1'), so the word comparison reports a loss. The entries are present and published. Reviewed against the PDF 2026-12-05."
+      },
+      {
+        "page": 5,
+        "reason": "Contents page: the PDF's two-column contents table is converted as one cell per entry, merging the title and its page number (e.g. 'General1'), so the word comparison reports a loss. The entries are present and published. Reviewed against the PDF 2026-12-05."
+      },
+      {
+        "page": 7,
+        "reason": "Contents page: the PDF's two-column contents table is converted as one cell per entry, merging the title and its page number (e.g. 'General1'), so the word comparison reports a loss. The entries are present and published. Reviewed against the PDF 2026-12-05."
+      }
+    ],
+    "furniture_pages": [
+      95
+    ]
+  },
+  "rapid-build-active-travel-facilities-2023": {
+    "accepted_ocr_pages": [
+      {
+        "page": 39,
+        "reason": "Back cover: a full-bleed design/address block with a one-word text layer; the converter OCR'd it. Reviewed against the PDF 2026-12-05."
+      }
+    ],
+    "accepted_text_loss": [
+      {
+        "page": 1,
+        "reason": "Cover: the only unmatched word is the printed page number; the title and date are present. Reviewed against the PDF 2026-12-05."
+      }
+    ]
   }
 }

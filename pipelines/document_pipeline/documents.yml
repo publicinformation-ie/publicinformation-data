@@ -224,6 +224,40 @@ documents:
     public_body_id: 1570
     published_date: "2026-08-20"
 
+  - doc_slug: permeability-best-practice-guide-2015
+    title: "Permeability Best Practice Guide"
+    url: "https://www.nationaltransport.ie/wp-content/uploads/2015/07/NTA_Permeability_Report_-_Web.08.2015.pdf"
+    policy_id: permeability-best-practice-guide
+    policy_role: primary
+    publisher: "National Transport Authority"
+    public_body_id: 1570
+
+  - doc_slug: guidance-on-bus-stop-locations-in-rural-areas-2016
+    title: "Guidance on Bus Stop Locations in Rural Areas"
+    url: "https://www.nationaltransport.ie/wp-content/uploads/2016/11/Guidance_on_Bus_Stop_Locations_in_Rural_Areas.pdf"
+    policy_id: guidance-on-bus-stop-locations-in-rural-areas
+    policy_role: primary
+    publisher: "National Transport Authority"
+    public_body_id: 1570
+    published_date: "2016-10-21"
+
+  - doc_slug: rural-cycleway-design-offline-greenway-2022
+    title: "Rural Cycleway Design (Offline & Greenway)"
+    url: "https://www.tii.ie/media/2lalnbms/dn-geo-03047-03.pdf"
+    policy_id: rural-cycleway-design-offline-greenway
+    policy_role: primary
+    publisher: "Transport Infrastructure Ireland"
+    public_body_id: 1827
+    published_date: "2022-08-29"
+
+  - doc_slug: rapid-build-active-travel-facilities-2023
+    title: "Rapid Build Active Travel Facilities"
+    url: "https://www.nationaltransport.ie/wp-content/uploads/2023/07/Rapid-Build-Active-Travel-Facilities-NTA-Advice-Note.pdf"
+    policy_id: rapid-build-active-travel-facilities
+    policy_role: primary
+    publisher: "National Transport Authority"
+    public_body_id: 1570
+
   - doc_slug: emra-regional-spatial-and-economic-strategy
     converter_options:
       force_ocr: true
