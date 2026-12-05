@@ -408,6 +408,10 @@ def preflight_errors(records: list[dict], fetched_by_doc: dict, structures_by_do
     def mismatch(slug, message):
         errors.append(_error_dict("PublishBundlesInputMismatch", message, {"doc_slug": slug}))
 
+    # Without a record, process() would index without it and prune its directory.
+    if records and doc_slug is not None and all(r["doc_slug"] != doc_slug for r in records):
+        mismatch(doc_slug, "--doc names a document not in assemble_html output")
+
     for record in records:
         slug = record["doc_slug"]
         if doc_slug is not None and slug != doc_slug:
