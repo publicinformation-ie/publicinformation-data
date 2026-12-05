@@ -214,6 +214,16 @@ documents:
     publisher: "National Transport Authority"
     public_body_id: 1570
 
+  - doc_slug: cycle-design-manual-2026
+    graphic_pages: [40, 44, 57, 83, 105, 111, 117, 132, 140, 155, 170, 193, 199]
+    title: "Cycle Design Manual"
+    url: "https://www.nationaltransport.ie/wp-content/uploads/2026/08/Cycle-Design-Manual_v1.1_August-2026.pdf"
+    policy_id: cycle-design-manual
+    policy_role: primary
+    publisher: "National Transport Authority"
+    public_body_id: 1570
+    published_date: "2026-08-20"
+
   - doc_slug: emra-regional-spatial-and-economic-strategy
     converter_options:
       force_ocr: true
