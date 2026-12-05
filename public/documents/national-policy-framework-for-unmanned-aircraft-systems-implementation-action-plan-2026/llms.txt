@@ -1,0 +1,17 @@
+# National Policy Framework for Unmanned Aircraft Systems: Implementation Action Plan 2026
+
+> Department of Transport — 1 chapters, 7 sections, 12 source pages.
+> Source: https://assets.gov.ie/static/documents/90a72c5c/20260326_National_Policy_Framework_for_Unmanned_Aircraft_Systems_Implementation_Action_Plan_2026.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [National Policy Framework for Unmanned Aircraft Systems](sections/national-policy-framework-for-unmanned-aircraft-systems/) — pages 1–12
+  - [National Policy Framework for Unmanned Aircraft Systems](sections/national-policy-framework-for-unmanned-aircraft-systems/overview.html) — pages 1–1
+  - [Implementation Action Plan 2026](sections/national-policy-framework-for-unmanned-aircraft-systems/implementation-action-plan-2026.html) — pages 1–1
+  - [Introduction](sections/national-policy-framework-for-unmanned-aircraft-systems/introduction.html) — pages 2–2
+  - [Actions](sections/national-policy-framework-for-unmanned-aircraft-systems/actions.html) — pages 3–4
+  - [Supporting Implementation](sections/national-policy-framework-for-unmanned-aircraft-systems/supporting-implementation.html) — pages 5–6
+  - [Actions, Tasks and Timelines for 2026](sections/national-policy-framework-for-unmanned-aircraft-systems/actions-tasks-and-timelines-for-2026.html) — pages 7–11
+  - [Reporting on Implementation](sections/national-policy-framework-for-unmanned-aircraft-systems/reporting-on-implementation.html) — pages 12–12

@@ -67,7 +67,7 @@ Strategic Policy Committee meetings of three county councils, February 2025 to M
 
 ## [Transport policies](latest/transport-policies/transport-policies.csv)
 
-The 21 transport policies, strategies and codes of practice that define the transport document corpus: who issued each, the period it covers, its scope, and links to its official pages and its curated PDFs (curated in the documents pipeline; see [documents/index.json](documents/index.json) for whether each is published or listed under `failed`).
+The 30 transport policies, strategies and codes of practice that define the transport document corpus: who issued each, the period it covers, its scope, and links to its official pages and its curated PDFs (curated in the documents pipeline; see [documents/index.json](documents/index.json) for whether each is published or listed under `failed`).
 
 ## [Active Travel allocations](latest/active-travel-allocations/active-travel-allocations.csv)
 

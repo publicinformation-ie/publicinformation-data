@@ -1,0 +1,75 @@
+# Ireland's Road Haulage Strategy 2022–2031
+
+> Department of Transport — 20 chapters, 46 sections, 96 source pages.
+> Source: https://assets.gov.ie/static/documents/irelands-road-haulage-strategy-20222031-9750150b-53f9-4ce5-a5c0-592ea8a9f1ec.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–3
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–3
+- [Foreword](sections/foreword/) — pages 4–5
+  - [Foreword](sections/foreword/overview.html) — pages 4–5
+- [Acronyms](sections/2-acronyms/) — pages 6–9
+  - [Acronyms](sections/2-acronyms/overview.html) — pages 6–9
+- [Annex 2 Road Haulage Strategy Actions](sections/annex-2-road-haulage-strategy-actions/) — pages 88–91
+  - [Annex 2 Road Haulage Strategy Actions](sections/annex-2-road-haulage-strategy-actions/overview.html) — pages 88–91
+- [Executive Summary](sections/3-executive-summary/) — pages 10–15
+  - [Executive Summary](sections/3-executive-summary/overview.html) — pages 10–15
+- [Annex 2 Stakeholders & Strategy Development Process](sections/annex-2-stakeholders-strategy-development-process/) — pages 92–96
+  - [Annex 2 Stakeholders & Strategy Development Process](sections/annex-2-stakeholders-strategy-development-process/overview.html) — pages 92–96
+- [The Haulage Sector in Numbers](sections/4-the-haulage-sector-in-numbers/) — pages 16–18
+  - [The Haulage Sector in Numbers](sections/4-the-haulage-sector-in-numbers/overview.html) — pages 16–18
+- [Introduction](sections/5-introduction/) — pages 19–19
+  - [Introduction](sections/5-introduction/overview.html) — pages 19–19
+- [What will this Strategy Do?](sections/5-1-what-will-this-strategy-do/) — pages 19–20
+  - [What will this Strategy Do?](sections/5-1-what-will-this-strategy-do/overview.html) — pages 19–20
+- [Strategy Structure](sections/5-2-strategy-structure/) — pages 21–22
+  - [Strategy Structure](sections/5-2-strategy-structure/overview.html) — pages 21–22
+- [Public Consultation](sections/5-4-public-consultation/) — pages 22–24
+  - [Public Consultation](sections/5-4-public-consultation/overview.html) — pages 22–24
+- [The 7 Policy Themes](sections/6-the-7-policy-themes/) — pages 25–25
+  - [The 7 Policy Themes](sections/6-the-7-policy-themes/overview.html) — pages 25–25
+- [Brexit, COVID-19 & Crisis management](sections/6-1-brexit-covid-19-crisis-management/) — pages 25–33
+  - [Context and Background](sections/6-1-brexit-covid-19-crisis-management/context-and-background.html) — pages 25–26
+  - [What has already been achieved?](sections/6-1-brexit-covid-19-crisis-management/what-has-already-been-achieved.html) — pages 26–29
+  - [Short-Term Priorities](sections/6-1-brexit-covid-19-crisis-management/short-term-priorities.html) — pages 30–31
+  - [Enablers for Long-Term Progress](sections/6-1-brexit-covid-19-crisis-management/enablers-for-long-term-progress.html) — pages 32–33
+  - [Brexit, COVID-19 & Crisis management](sections/6-1-brexit-covid-19-crisis-management/overview.html) — pages 25–25
+- [Sustainability & Decarbonisation](sections/6-2-sustainability-decarbonisation/) — pages 33–56
+  - [Context and Background](sections/6-2-sustainability-decarbonisation/context-and-background-2.html) — pages 33–39
+  - [What has already been achieved?](sections/6-2-sustainability-decarbonisation/what-has-already-been-achieved-2.html) — pages 39–46
+  - [Short-Term Priorities](sections/6-2-sustainability-decarbonisation/short-term-priorities-2.html) — pages 47–50
+  - [Enablers for Medium to Long-Term Progress](sections/6-2-sustainability-decarbonisation/enablers-for-medium-to-long-term-progress.html) — pages 50–56
+  - [Sustainability & Decarbonisation](sections/6-2-sustainability-decarbonisation/overview.html) — pages 33–33
+- [Road Infrastructure & Usage Charging](sections/6-3-road-infrastructure-usage-charging/) — pages 56–63
+  - [Context and Background](sections/6-3-road-infrastructure-usage-charging/context-and-background-3.html) — pages 56–58
+  - [What has already been achieved?](sections/6-3-road-infrastructure-usage-charging/what-has-already-been-achieved-3.html) — pages 59–60
+  - [Short-term Priorities](sections/6-3-road-infrastructure-usage-charging/short-term-priorities-3.html) — pages 60–61
+  - [Enablers for Long-Term Progress](sections/6-3-road-infrastructure-usage-charging/enablers-for-long-term-progress-2.html) — pages 62–63
+  - [Road Infrastructure & Usage Charging](sections/6-3-road-infrastructure-usage-charging/overview.html) — pages 56–56
+- [Integrated Transport Planning & Intermodal Transport](sections/6-4-integrated-transport-planning-intermodal-transport/) — pages 63–69
+  - [Context and Background](sections/6-4-integrated-transport-planning-intermodal-transport/context-and-background-4.html) — pages 63–63
+  - [What has already been achieved?](sections/6-4-integrated-transport-planning-intermodal-transport/what-has-already-been-achieved-4.html) — pages 64–65
+  - [Short-term Priorities](sections/6-4-integrated-transport-planning-intermodal-transport/short-term-priorities-4.html) — pages 66–68
+  - [Enablers for Long-term Progress](sections/6-4-integrated-transport-planning-intermodal-transport/enablers-for-long-term-progress-3.html) — pages 68–69
+  - [Integrated Transport Planning & Intermodal Transport](sections/6-4-integrated-transport-planning-intermodal-transport/overview.html) — pages 63–63
+- [Road Safety & Enforcement](sections/6-5-road-safety-enforcement/) — pages 69–74
+  - [Context and Background](sections/6-5-road-safety-enforcement/context-and-background-5.html) — pages 69–70
+  - [What has already been achieved?](sections/6-5-road-safety-enforcement/what-has-already-been-achieved-5.html) — pages 70–71
+  - [Short-term Priorities](sections/6-5-road-safety-enforcement/short-term-priorities-5.html) — pages 72–74
+- [The EU Mobility Package & Road Transport Operator Licensing](sections/6-6-the-eu-mobility-package-road-transport-operator-licensing/) — pages 75–80
+  - [Context and Background](sections/6-6-the-eu-mobility-package-road-transport-operator-licensing/context-and-background-6.html) — pages 75–75
+  - [What has already been achieved?](sections/6-6-the-eu-mobility-package-road-transport-operator-licensing/what-has-already-been-achieved-6.html) — pages 75–77
+  - [Short-Term Priorities](sections/6-6-the-eu-mobility-package-road-transport-operator-licensing/short-term-priorities-6.html) — pages 77–79
+  - [Enablers for Medium to Long-Term Progress](sections/6-6-the-eu-mobility-package-road-transport-operator-licensing/enablers-for-medium-to-long-term-progress-2.html) — pages 79–80
+  - [The EU Mobility Package & Road Transport Operator Licensing](sections/6-6-the-eu-mobility-package-road-transport-operator-licensing/overview.html) — pages 75–75
+- [Labour Market & Skills](sections/6-7-labour-market-skills/) — pages 81–86
+  - [Context and Background](sections/6-7-labour-market-skills/context-and-background-7.html) — pages 81–82
+  - [What has already been achieved?](sections/6-7-labour-market-skills/what-has-already-been-achieved-7.html) — pages 83–84
+  - [Short-Term Priorities](sections/6-7-labour-market-skills/short-term-priorities-7.html) — pages 84–85
+  - [Enablers for Medium to Long-Term Progress](sections/6-7-labour-market-skills/enablers-for-medium-to-long-term-progress-3.html) — pages 85–86
+  - [Labour Market & Skills](sections/6-7-labour-market-skills/overview.html) — pages 81–81
+- [Delivering the Haulage Strategy](sections/7-delivering-the-haulage-strategy/) — pages 87–87
+  - [Delivering the Haulage Strategy](sections/7-delivering-the-haulage-strategy/overview.html) — pages 87–87

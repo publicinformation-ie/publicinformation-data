@@ -2,7 +2,7 @@
 
 **Dataset URI:** `https://data.publicinformation.ie/dataset/transport-policies`
 
-The 21 transport policies, strategies and codes of practice that define the scope of the PublicInformation.ie transport document corpus: who issued each one, the period it covers, its scope, its statutory linkages, its official source pages, and the PDF documents curated for it. Part of the PublicInformation.ie Open Data Publishing initiative.
+The 30 transport policies, strategies and codes of practice that define the scope of the PublicInformation.ie transport document corpus: who issued each one, the period it covers, its scope, its statutory linkages, its official source pages, and the PDF documents curated for it. Part of the PublicInformation.ie Open Data Publishing initiative.
 
 **Base URI:** `https://data.publicinformation.ie/`
 
