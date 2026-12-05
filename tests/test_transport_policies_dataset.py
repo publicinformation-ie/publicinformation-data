@@ -123,6 +123,7 @@ PINNED_POLICY_IDS = [
     "maritime-safety-strategy",
     "code-of-practice-for-small-fishing-vessels-15m",
     "code-of-practice-for-safe-operation-of-recreational-craft",
+    "cycle-design-manual",
 ]
 
 
