@@ -1,0 +1,38 @@
+# Permeability Best Practice Guide
+
+> National Transport Authority — 3 chapters, 26 sections, 68 source pages.
+> Source: https://www.nationaltransport.ie/wp-content/uploads/2015/07/NTA_Permeability_Report_-_Web.08.2015.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–7
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–7
+- [What is Permeability](sections/what-is-permeability/) — pages 7–38
+  - [What is Permeability](sections/what-is-permeability/overview.html) — pages 7–7
+  - [Features of Permeability](sections/what-is-permeability/features-of-permeability.html) — pages 7–9
+  - [Importance of Permeability](sections/what-is-permeability/importance-of-permeability.html) — pages 9–14
+  - [Urban Form](sections/what-is-permeability/urban-form.html) — pages 14–22
+  - [Design of Links](sections/what-is-permeability/design-of-links.html) — pages 23–23
+  - [Priority for Pedestrians and Cyclists](sections/what-is-permeability/priority-for-pedestrians-and-cyclists.html) — pages 23–24
+  - [Junction Design](sections/what-is-permeability/junction-design.html) — pages 25–27
+  - [Context](sections/what-is-permeability/context.html) — pages 27–27
+  - [Hidden Costs of Link Closures](sections/what-is-permeability/hidden-costs-of-link-closures.html) — pages 27–32
+  - [Identifying suitable schemes](sections/what-is-permeability/identifying-suitable-schemes.html) — pages 32–35
+  - [Creating Outline Designs](sections/what-is-permeability/creating-outline-designs.html) — pages 35–38
+- [Scheme Assessment](sections/scheme-assessment/) — pages 38–68
+  - [Scheme Assessment](sections/scheme-assessment/overview.html) — pages 38–38
+  - [Cost Benefit Analysis](sections/scheme-assessment/cost-benefit-analysis.html) — pages 40–40
+  - [Why Prioritise?](sections/scheme-assessment/why-prioritise.html) — pages 40–40
+  - [Prioritisation Metrics](sections/scheme-assessment/prioritisation-metrics.html) — pages 40–41
+  - [Why consult](sections/scheme-assessment/why-consult.html) — pages 41–41
+  - [Who to consult](sections/scheme-assessment/who-to-consult.html) — pages 41–42
+  - [When to consult](sections/scheme-assessment/when-to-consult.html) — pages 42–44
+  - [Choosing the Right Consultation](sections/scheme-assessment/choosing-the-right-consultation.html) — pages 44–50
+  - [Why evaluate?](sections/scheme-assessment/why-evaluate.html) — pages 50–50
+  - [Evaluation Methods and Techniques](sections/scheme-assessment/evaluation-methods-and-techniques.html) — pages 50–50
+  - [Post Implementation Actions](sections/scheme-assessment/post-implementation-actions.html) — pages 51–53
+  - [Updating the best practice guidelines](sections/scheme-assessment/updating-the-best-practice-guidelines.html) — pages 53–68
+  - [The Assessment Process](sections/scheme-assessment/7-1-the-assessment-process.html) — pages 38–38
+  - [Overall Assessment](sections/scheme-assessment/7-5-overall-assessment.html) — pages 38–40

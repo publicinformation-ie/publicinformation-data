@@ -26,6 +26,10 @@ The following table synthesises the authoritative landscape of active transport 
 | **Code of Practice for Small Fishing Vessels (\<15m)** | Department of Transport (DoT) | 2022 (Rev 3\) | Mandatory Safety, Construction & Stability Standards | Maritime Safety Strategy, Merchant Shipping Acts38 |
 | **Code of Practice for Safe Operation of Recreational Craft** | Department of Transport (DoT) | Current | Operational & Safety Standards for Recreational Watercraft | Maritime Safety Act 2005, Merchant Shipping Acts40 |
 | **Cycle Design Manual** | National Transport Authority (NTA) | 2026 (Version 1.1) | National Design Standards & Guidance for Cycling Infrastructure | NSMP, National Cycle Network Plan, GDA Cycle Network Plan |
+| **Permeability Best Practice Guide** | National Transport Authority (NTA) | 2015 | Permeability of Walking & Cycling Routes in New Developments | NSMP, Local Transport Plans |
+| **Guidance on Bus Stop Locations in Rural Areas** | National Transport Authority (NTA) | 2016 (Version 1) | Rural Bus Stop Siting & Design Guidance | Connecting Ireland Rural Mobility Plan, NSMP |
+| **Rural Cycleway Design (Offline & Greenway)** | Transport Infrastructure Ireland (TII) | 2022 (DN-GEO-03047) | Design Standards for Rural Offline Cycleways & Greenways | National Cycle Network Plan, NSMP |
+| **Rapid Build Active Travel Facilities** | National Transport Authority (NTA) | 2023 (ATAN-2023-01) | Interim Delivery Guidance for Active Travel Measures | NSMP, National Cycle Network Plan |
 
 ## National policies and strategies
 
@@ -98,6 +102,10 @@ Gov.ie
 | #  | Policy / strategy                                          | Official URL                                                                                                             |
 | -- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 | 22 | Cycle Design Manual                                         | [NTA Cycle Design Manual](https://www.nationaltransport.ie/publications/cycle-design-manual/)                              |
+| 23 | Permeability Best Practice Guide                            | [NTA Permeability Best Practice Guide](https://www.nationaltransport.ie/publications/permeability-best-practice-guide/)   |
+| 24 | Guidance on Bus Stop Locations in Rural Areas               | [NTA Guidance on Bus Stop Locations in Rural Areas](https://www.nationaltransport.ie/publications/guidance-on-bus-stop-locations-in-rural-areas/) |
+| 25 | Rural Cycleway Design (Offline & Greenway)                  | [TII DN-GEO-03047](https://www.tii.ie/technical-services/trans-r-and-d-programme/design-standards/)                          |
+| 26 | Rapid Build Active Travel Facilities                        | [NTA Rapid Build Active Travel Facilities](https://www.nationaltransport.ie/publications/rapid-build-active-travel-facilities/) |
 
 ## Items requiring further verification
 

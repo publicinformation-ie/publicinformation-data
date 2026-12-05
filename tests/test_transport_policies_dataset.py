@@ -124,6 +124,10 @@ PINNED_POLICY_IDS = [
     "code-of-practice-for-small-fishing-vessels-15m",
     "code-of-practice-for-safe-operation-of-recreational-craft",
     "cycle-design-manual",
+    "permeability-best-practice-guide",
+    "guidance-on-bus-stop-locations-in-rural-areas",
+    "rural-cycleway-design-offline-greenway",
+    "rapid-build-active-travel-facilities",
 ]
 
 
