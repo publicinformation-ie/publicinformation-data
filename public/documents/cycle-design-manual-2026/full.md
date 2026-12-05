@@ -919,6 +919,12 @@ Table 4.6: Desirable minimum 'Y' Distances where two cycle facilities intersect.
 
 Where a cycle facility is required to cross two adjacent facilities, the visibility splay may have to be measured at both interaction points. In such situations, visibility has to be provided from the edge of the first facility encountered, using appropriate X and Y dimensions.
 
+### Horizontal Alignment
+
+*Pages 37–37*
+
+#### 4.1.4 Horizontal Alignment
+
 ### Vertical Alignment
 
 *Pages 37–38*
@@ -2338,6 +2344,12 @@ Cycle Design Manual Version 1.1
 
 number of stops will also enhance the comfort and attractiveness of cycle facilities.
 
+### Introduction
+
+*Pages 106–106*
+
+#### 4.3.1 Introduction
+
 ### Cycle tracks at priority junctions
 
 *Pages 106–106*
@@ -3126,6 +3138,12 @@ Table 4.29: Crossing Suitability Guide
 
 \*\*\* Refuge island recommended
 
+### Uncontrolled crossing (TL601, TL602)
+
+*Pages 144–144*
+
+#### 4.5.3 Uncontrolled crossing (TL601, TL602)
+
 ### Cycle priority crossing (TL603)
 
 *Pages 144–145*
@@ -3631,6 +3649,18 @@ For cycle lanes at carriageway level through junctions, the red colour should be
 
 **»** **Legibility** – the more that a consistent surface colour is applied, the greater the level of understanding and appreciation will be for its purposes from all user groups.
 
+### Laying Materials
+
+*Pages 167–167*
+
+#### 5.2.5 Laying Materials
+
+### Edges and Verges
+
+*Pages 167–167*
+
+#### 5.2.6 Edges and Verges
+
 ### Drainage
 
 *Pages 167–169*
@@ -3781,6 +3811,12 @@ The nature and potential hazard of the reported defects from inspections and use
 
 Local Authorities should consider joint inspections with cyclists who are familiar with the routes and who can point out flaws that may not be immediately obvious, relevant or urgent to the inspector.
 
+### Fault Reporting
+
+*Pages 173–173*
+
+#### 5.3.5 Fault Reporting
+
 ### Inspections
 
 *Pages 173–173*
@@ -3910,6 +3946,12 @@ The regulatory signs (and accompanying road markings) form part of the cycle rou
 *Pages 177–177*
 
 Legible and coherent design can help minimise the need for signs. However, some signs are required to help enforce traffic laws, and directional signs are needed to ensure people can understand and follow the route. Signs must be designed and positioned carefully to ensure the signs themselves do not create confusion or undue street clutter.
+
+### Direction signs
+
+*Pages 177–177*
+
+#### 5.5.5 Direction signs
 
 ### Road markings
 

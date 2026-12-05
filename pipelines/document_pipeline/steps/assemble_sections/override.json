@@ -1,177 +1,35 @@
 {
-  "gda-transport-strategy-2022-2042": [
-    2,
-    5,
-    15,
-    21,
-    53,
-    64,
-    71,
-    81,
-    93,
-    119,
-    179,
-    183,
-    233,
-    243
-  ],
-  "sustainable-mobility-policy-action-plan-2026-2030": [
-    2,
-    41
-  ],
-  "department-of-agriculture-food-and-the-marine-food-vision-2030": [
-    2,
-    4,
-    295
-  ],
-  "department-of-health-healthy-ireland-strategic-action-plan": [
-    2,
-    66
-  ],
-  "department-of-social-protection-pathways-to-work-strategy": [
-    2,
-    4,
-    40
-  ],
-  "department-of-education-stem-education-implementation-plan": [
-    51,
-    70,
-    85,
-    127,
-    129,
-    173,
-    203,
-    285,
-    307,
-    347
-  ],
-  "department-of-enterprise-trade-and-employment-national-trade-and-investment-strategy": [
-    13
-  ],
-  "department-of-further-and-higher-education-research-innovation-and-science-impact-2030-ireland-s-research-and-innovation-strategy": [
-    39,
-    40
-  ],
-  "department-of-health-national-cancer-strategy": [
-    2,
-    118
-  ],
-  "department-of-health-sharing-the-vision-a-mental-health-policy-for-everyone": [
-    1
-  ],
-  "department-of-justice-youth-justice-strategy": [
-    30,
-    49
-  ],
-  "department-of-justice-zero-tolerance-national-strategy-on-domestic-sexual-and-gender-based-violence": [
-    30,
-    49
-  ],
-  "department-of-social-protection-roadmap-for-social-inclusion": [
-    1
-  ],
-  "department-of-tourism-culture-arts-gaeltacht-sport-and-media-20-year-strategy-for-the-irish-language": [
-    51,
-    70,
-    85,
-    127,
-    129,
-    173,
-    203,
-    285,
-    307,
-    347
-  ],
-  "sustainable-mobility-policy-year-three-progress-report": [
-    2
-  ],
-  "sustainable-mobility-policy-action-plan-2022-2025-final-progress-report": [
-    2,
-    49
-  ],
-  "regional-and-local-ev-charging-network-plan-2025-2030": [
-    2,
-    60
-  ],
-  "sustainable-mobility-policy-action-plan-2022-2025": [
-    2,
-    23
-  ],
-  "national-investment-framework-for-transport-in-ireland": [
-    2,
-    27
-  ],
-  "sustainable-mobility-policy": [
-    2,
-    71
-  ],
-  "ndp-sectoral-investment-plan-for-transport": [
-    39
-  ],
-  "moving-together-strategy": [
-    41,
-    52,
-    80,
-    87,
-    95,
-    106,
-    115,
-    120
-  ],
-  "national-roads-2040-final-report": [
-    87
-  ],
-  "ev-infrastructure-strategy": [
-    2,
-    91
-  ],
-  "connecting-ireland-rural-mobility-plan": [
-    2
-  ],
-  "national-ports-policy": [
-    8,
-    14,
-    56,
-    57,
-    58,
-    59
-  ],
-  "code-of-practice-fishing-vessels-under-15m": [
-    72
-  ],
-  "code-of-practice-recreational-craft": [
-    267
-  ],
-  "climate-action-plan-2024": [
-    363,
-    401,
-    414,
-    415
-  ],
-  "climate-action-plan-2023": [
-    2,
-    283
-  ],
-  "climate-action-plan-2025-annex-of-actions": [
-    94,
-    95
-  ],
-  "climate-action-plan-2023-annex-of-actions": [
-    102
-  ],
-  "cycle-design-manual-2026": [
-    40,
-    44,
-    57,
-    83,
-    105,
-    111,
-    117,
-    132,
-    140,
-    155,
-    170,
-    193,
-    199
-  ]
+  "gda-transport-strategy-2022-2042": [2, 5, 15, 21, 53, 64, 71, 81, 93, 119, 179, 183, 233, 243],
+  "sustainable-mobility-policy-action-plan-2026-2030": [2, 41],
+  "department-of-agriculture-food-and-the-marine-food-vision-2030": [2, 4, 295],
+  "department-of-health-healthy-ireland-strategic-action-plan": [2, 66],
+  "department-of-social-protection-pathways-to-work-strategy": [2, 4, 40],
+  "department-of-education-stem-education-implementation-plan": [51, 70, 85, 127, 129, 173, 203, 285, 307, 347],
+  "department-of-enterprise-trade-and-employment-national-trade-and-investment-strategy": [13],
+  "department-of-further-and-higher-education-research-innovation-and-science-impact-2030-ireland-s-research-and-innovation-strategy": [39, 40],
+  "department-of-health-national-cancer-strategy": [2, 118],
+  "department-of-health-sharing-the-vision-a-mental-health-policy-for-everyone": [1],
+  "department-of-justice-youth-justice-strategy": [30, 49],
+  "department-of-justice-zero-tolerance-national-strategy-on-domestic-sexual-and-gender-based-violence": [30, 49],
+  "department-of-social-protection-roadmap-for-social-inclusion": [1],
+  "department-of-tourism-culture-arts-gaeltacht-sport-and-media-20-year-strategy-for-the-irish-language": [51, 70, 85, 127, 129, 173, 203, 285, 307, 347],
+  "sustainable-mobility-policy-year-three-progress-report": [2],
+  "sustainable-mobility-policy-action-plan-2022-2025-final-progress-report": [2, 49],
+  "regional-and-local-ev-charging-network-plan-2025-2030": [2, 60],
+  "sustainable-mobility-policy-action-plan-2022-2025": [2, 23],
+  "national-investment-framework-for-transport-in-ireland": [2, 27],
+  "sustainable-mobility-policy": [2, 71],
+  "ndp-sectoral-investment-plan-for-transport": [39],
+  "moving-together-strategy": [41, 52, 80, 87, 95, 106, 115, 120],
+  "national-roads-2040-final-report": [87],
+  "ev-infrastructure-strategy": [2, 91],
+  "connecting-ireland-rural-mobility-plan": [2],
+  "national-ports-policy": [8, 14, 56, 57, 58, 59],
+  "code-of-practice-fishing-vessels-under-15m": [72],
+  "code-of-practice-recreational-craft": [267],
+  "climate-action-plan-2024": [363, 401, 414, 415],
+  "climate-action-plan-2023": [2, 283],
+  "climate-action-plan-2025-annex-of-actions": [94, 95],
+  "climate-action-plan-2023-annex-of-actions": [102],
+  "cycle-design-manual-2026": [40, 44, 57, 83, 105, 111, 117, 132, 140, 155, 170, 193, 199]
 }
