@@ -79,7 +79,7 @@ The input preflight runs before any document is processed and collects every pro
 | `PublishBundlesInputMissing` | `assemble_html` output has no results, or `fetch_pdfs/output.json` or `detect_structure/output.json` is missing or has no results |
 | `PublishBundlesInputMismatch` | A document in scope has no `fetch_pdfs` record; or a publishable, un-held one has no `detect_structure` record or its `bundle_dir` is not a directory |
 
-With `--doc`, only that document is checked per record; the whole-input checks still apply.
+With `--doc`, only that document is checked per record; the whole-input checks still apply. A `--doc` slug with no `assemble_html` record is refused (`PublishBundlesInputMismatch`).
 
 The index check covers every result carried in from `output.json`, including those a resumed run would skip. It runs before any document is processed, and again before `index.json` is written. It adds each problem to `errors.json`:
 

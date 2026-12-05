@@ -633,6 +633,14 @@ def test_preflight_scoped_to_doc_ignores_other_documents(
                             assemble_dir, doc_slug=DOC) == []
 
 
+def test_preflight_refuses_doc_not_in_records(
+        record, fetch_record, structure_record, assemble_dir):
+    errs = preflight_errors([record], {DOC: fetch_record}, {DOC: structure_record},
+                            assemble_dir, doc_slug="gone")
+    assert [e["error_type"] for e in errs] == ["PublishBundlesInputMismatch"]
+    assert errs[0]["context"]["doc_slug"] == "gone"
+
+
 def _main_fixture(tmp_path, monkeypatch, record, structure_record, fetch_record=None):
     """A temp steps/ tree plus an already-published public root, with `main()`
     pointed at them. `fetch_record=None` leaves fetch_pdfs/output.json absent."""
@@ -702,6 +710,29 @@ def test_main_exits_on_guard_error_from_process_without_finalizing(
     _assert_untouched(public_root, out)
     assert json.loads((step_dir / "errors.json").read_text()) == [error]
     assert "refused by guard" in capsys.readouterr().err
+
+
+@pytest.mark.parametrize("force", [False, True])
+def test_main_refuses_doc_not_in_assemble_output(
+        force, record, structure_record, fetch_record, tmp_path, monkeypatch, capsys):
+    step_dir, public_root, out = _main_fixture(
+        tmp_path, monkeypatch, record, structure_record, fetch_record)
+    publish_module.main()
+    published = [public_root / DOC / "bundle.tar.gz", public_root / "index.json", out]
+    before = [p.read_bytes() for p in published]
+    argv = [a for a in sys.argv if a != "--force"] + ["--doc", "gone"]
+    monkeypatch.setattr(sys, "argv", argv + (["--force"] if force else []))
+
+    with pytest.raises(SystemExit) as exc:
+        publish_module.main()
+
+    assert exc.value.code == 1
+    assert [p.read_bytes() for p in published] == before
+    errors = json.loads((step_dir / "errors.json").read_text())
+    assert [(e["error_type"], e["error_message"], e["context"]) for e in errors] == [
+        ("PublishBundlesInputMismatch", "--doc names a document not in assemble_html output",
+         {"doc_slug": "gone"})]
+    assert "gone" in capsys.readouterr().err
 
 
 # --- index verification --------------------------------------------------
