@@ -1,0 +1,25 @@
+# National Safety Camera Strategy
+
+> Department of Transport — 8 chapters, 8 sections, 34 source pages.
+> Source: https://assets.gov.ie/static/documents/e7c1c875/National_Safety_Camera_Strategy_for_publication.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–4
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–4
+- [Introduction](sections/1-introduction/) — pages 5–8
+  - [Introduction](sections/1-introduction/overview.html) — pages 5–8
+- [Current Position and Key Definitions](sections/2-current-position-and-key-definitions/) — pages 9–11
+  - [Current Position and Key Definitions](sections/2-current-position-and-key-definitions/overview.html) — pages 9–11
+- [Strategy Principles and Requirements](sections/3-strategy-principles-and-requirements/) — pages 12–13
+  - [Strategy Principles and Requirements](sections/3-strategy-principles-and-requirements/overview.html) — pages 12–13
+- [Understanding and Managing Downstream Impacts](sections/4-understanding-and-managing-downstream-impacts/) — pages 14–16
+  - [Understanding and Managing Downstream Impacts](sections/4-understanding-and-managing-downstream-impacts/overview.html) — pages 14–16
+- [Options for Delivering the Safety Camera System Going Forward](sections/5-options-for-delivering-the-safety-camera-system-going-forward/) — pages 17–29
+  - [Options for Delivering the Safety Camera System Going Forward](sections/5-options-for-delivering-the-safety-camera-system-going-forward/overview.html) — pages 17–29
+- [Lessons Learned from Cameras in Ireland](sections/6-lessons-learned-from-cameras-in-ireland/) — pages 30–31
+  - [Lessons Learned from Cameras in Ireland](sections/6-lessons-learned-from-cameras-in-ireland/overview.html) — pages 30–31
+- [Legislative and Other Key Considerations](sections/7-legislative-and-other-key-considerations/) — pages 32–34
+  - [Legislative and Other Key Considerations](sections/7-legislative-and-other-key-considerations/overview.html) — pages 32–34

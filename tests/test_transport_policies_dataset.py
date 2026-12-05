@@ -128,6 +128,10 @@ PINNED_POLICY_IDS = [
     "guidance-on-bus-stop-locations-in-rural-areas",
     "rural-cycleway-design-offline-greenway",
     "rapid-build-active-travel-facilities",
+    "national-safety-camera-strategy",
+    "irelands-road-haulage-strategy-20222031",
+    "national-policy-framework-for-unmanned-aircraft-systems-implementation-action-plan-2026",
+    "road-safety-strategy-2021-2030",
 ]
 
 

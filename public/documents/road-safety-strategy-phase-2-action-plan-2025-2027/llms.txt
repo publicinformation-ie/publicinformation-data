@@ -1,0 +1,27 @@
+# Road Safety Strategy 2021-2030: Phase 2 Action Plan 2025-2027
+
+> Department of Transport — 9 chapters, 9 sections, 37 source pages.
+> Source: https://assets.gov.ie/static/documents/20250716_RSS_Phase_2_Action_Plan.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–2
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–2
+- [Foreword](sections/foreword/) — pages 3–5
+  - [Foreword](sections/foreword/overview.html) — pages 3–5
+- [Introduction](sections/introduction/) — pages 6–6
+  - [Introduction](sections/introduction/overview.html) — pages 6–6
+- [Safe System Approach to Road Safety](sections/safe-system-approach-to-road-safety/) — pages 7–8
+  - [Safe System Approach to Road Safety](sections/safe-system-approach-to-road-safety/overview.html) — pages 7–8
+- [Ireland’s Path to Vision Zero](sections/ireland-s-path-to-vision-zero/) — pages 9–9
+  - [Ireland’s Path to Vision Zero](sections/ireland-s-path-to-vision-zero/overview.html) — pages 9–9
+- [Measuring Performance](sections/measuring-performance/) — pages 10–11
+  - [Measuring Performance](sections/measuring-performance/overview.html) — pages 10–11
+- [Phase 2 Action Plan Overview](sections/phase-2-action-plan-overview/) — pages 12–12
+  - [Phase 2 Action Plan Overview](sections/phase-2-action-plan-overview/overview.html) — pages 12–12
+- [Phase 2 Action Plan – Primary Actions](sections/phase-2-action-plan-primary-actions/) — pages 13–19
+  - [Phase 2 Action Plan – Primary Actions](sections/phase-2-action-plan-primary-actions/overview.html) — pages 13–19
+- [Phase 2 Action Plan – Supporting Actions](sections/phase-2-action-plan-supporting-actions/) — pages 20–37
+  - [Phase 2 Action Plan – Supporting Actions](sections/phase-2-action-plan-supporting-actions/overview.html) — pages 20–37
