@@ -1,0 +1,51 @@
+# Guidance on Bus Stop Locations in Rural Areas
+
+> National Transport Authority — 12 chapters, 30 sections, 24 source pages.
+> Source: https://www.nationaltransport.ie/wp-content/uploads/2016/11/Guidance_on_Bus_Stop_Locations_in_Rural_Areas.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–3
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–3
+- [Purpose of this Document](sections/1-1-purpose-of-this-document/) — pages 3–4
+  - [Purpose of this Document](sections/1-1-purpose-of-this-document/overview.html) — pages 3–4
+- [Meaning](sections/1-2-meaning/) — pages 4–4
+  - [Meaning](sections/1-2-meaning/overview.html) — pages 4–4
+- [Legislation](sections/1-3-legislation/) — pages 4–7
+  - [Legislation](sections/1-3-legislation/overview.html) — pages 4–4
+  - [Licensing Authority](sections/1-3-legislation/1-3-1-licensing-authority.html) — pages 4–4
+  - [Direction by Road Authority](sections/1-3-legislation/1-3-2-direction-by-road-authority.html) — pages 4–6
+  - [Amending or Revoking a Bus Stop](sections/1-3-legislation/1-3-3-amending-or-revoking-a-bus-stop.html) — pages 6–7
+- [Typical Bus Stop Activity](sections/2-1-typical-bus-stop-activity/) — pages 7–7
+  - [Typical Bus Stop Activity](sections/2-1-typical-bus-stop-activity/overview.html) — pages 7–7
+- [Objectives](sections/2-2-objectives/) — pages 7–8
+  - [Objectives](sections/2-2-objectives/overview.html) — pages 7–8
+- [Overview](sections/3-1-overview/) — pages 8–10
+  - [Overview](sections/3-1-overview/overview.html) — pages 8–8
+  - [Close to Passenger Origin/Destination](sections/3-1-overview/3-1-1-close-to-passenger-origin-destination.html) — pages 8–8
+  - [Accessible Location—Junctions](sections/3-1-overview/3-1-2-accessible-location-junctions.html) — pages 8–9
+  - [Bi-directional Suitability—Locating Bus Stop Pairs](sections/3-1-overview/3-1-3-bi-directional-suitability-locating-bus-stop-pairs.html) — pages 9–10
+- [Principles](sections/4-1-principles/) — pages 10–10
+  - [Principles](sections/4-1-principles/overview.html) — pages 10–10
+- [Overall Approach to Management of Safety](sections/4-2-overall-approach-to-management-of-safety/) — pages 10–12
+  - [Overall Approach to Management of Safety](sections/4-2-overall-approach-to-management-of-safety/overview.html) — pages 10–11
+  - [Duration of Bus Stop Activity](sections/4-2-overall-approach-to-management-of-safety/4-2-1-duration-of-bus-stop-activity.html) — pages 11–11
+  - [Bus-to-Bus Transfers/Interchange](sections/4-2-overall-approach-to-management-of-safety/4-2-2-bus-to-bus-transfers-interchange.html) — pages 11–11
+  - [Use of Mitigation Measures](sections/4-2-overall-approach-to-management-of-safety/4-2-3-use-of-mitigation-measures.html) — pages 11–12
+- [Safety Record](sections/4-3-safety-record/) — pages 12–13
+  - [Safety Record](sections/4-3-safety-record/overview.html) — pages 12–12
+  - [Consultations Regarding Safety](sections/4-3-safety-record/4-3-1-consultations-regarding-safety.html) — pages 12–13
+- [Key Safety Factors](sections/4-4-key-safety-factors/) — pages 13–19
+  - [Key Safety Factors](sections/4-4-key-safety-factors/overview.html) — pages 13–13
+  - [Type of Road](sections/4-4-key-safety-factors/4-4-1-type-of-road.html) — pages 13–14
+  - [Driver Frustration](sections/4-4-key-safety-factors/4-4-2-driver-frustration.html) — pages 14–15
+  - [Accident History](sections/4-4-key-safety-factors/4-4-3-accident-history.html) — pages 15–15
+  - [Visibility](sections/4-4-key-safety-factors/4-4-4-visibility.html) — pages 15–17
+  - [Strategic Routes and Review of Road User Activity](sections/4-4-key-safety-factors/4-4-5-strategic-routes-and-review-of-road-user-activity.html) — pages 17–19
+- [Additional Signage (only if required)](sections/5-1-additional-signage-only-if-required/) — pages 19–24
+  - [Additional Signage (only if required)](sections/5-1-additional-signage-only-if-required/overview.html) — pages 19–20
+  - [Additional Road Markings (only if required)](sections/5-1-additional-signage-only-if-required/5-1-2-additional-road-markings-only-if-required.html) — pages 20–21
+  - [Lighting](sections/5-1-additional-signage-only-if-required/5-1-3-lighting.html) — pages 21–21
+  - [Bus Stop Relocation (Amend)](sections/5-1-additional-signage-only-if-required/5-1-4-bus-stop-relocation-amend.html) — pages 21–24

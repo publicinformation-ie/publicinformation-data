@@ -431,3 +431,58 @@ def test_without_force_ocr_the_same_pages_are_text_loss(tmp_path):
     r, _ = e.run()
     assert not r["doc-a"]["publishable"]
     assert {b["error_type"] for b in r["doc-a"]["blocking_errors"]} == {"TextLoss"}
+
+
+# --- heading-only sections -------------------------------------------------
+
+def _without(*ids):
+    return [b for b in good_blocks() if b["id"] not in ids]
+
+
+def test_heading_only_section_is_written_with_its_heading(tmp_path):
+    e = Env(tmp_path)
+    blocks = _without("c")
+    next(b for b in blocks if b["id"] == "h2")["level"] = 2
+    e.add_doc("doc-a", blocks=blocks, text={**TEXT, 2: ["Scope"]})
+    records, errors = e.run()
+    section = {s["key"]: s for s in records["doc-a"]["sections"]}["1-introduction/1-1-scope"]
+    assert section["word_count"] == 1 and section["source_pages"] == [2]
+    html = (e.step_dir / "bundles/doc-a" / section["file"]).read_text()
+    assert html == '<h2 data-page="2">Scope</h2>\n'
+    assert "HeadingOnlySection" in types(errors) and "EmptySection" not in types(errors)
+    assert records["doc-a"]["publishable"]
+
+
+def test_empty_section_without_a_matched_heading_is_not_written(tmp_path):
+    e = Env(tmp_path)
+    e.add_doc("doc-a", blocks=_without("h2", "c"))
+    records, errors = e.run()
+    assert "1-introduction/1-1-scope" not in [s["key"] for s in records["doc-a"]["sections"]]
+    assert "EmptySection" in types(errors) and "HeadingOnlySection" not in types(errors)
+
+
+def test_written_heading_counts_once_in_the_recall_guard(tmp_path):
+    # The text layer prints the heading's words twice; the converter kept them once.
+    words = "alpha bravo charlie delta echo foxtrot golf hotel india juliet"
+    blocks = _without("c")
+    for b in blocks:
+        if b["id"] == "h2":
+            b["html"] = f"<h2>Scope {words}</h2>"
+    tree = json.loads(json.dumps(TREE))
+    for node in tree["nodes"]:
+        if node["slug"] == "1-1-scope":
+            node["title"] = f"Scope {words}"
+    e = Env(tmp_path)
+    e.add_doc("doc-a", blocks=blocks, text={**TEXT, 2: [f"Scope {words}", f"Scope {words}"]})
+    records, _ = e.run(structures={"doc-a": tree})
+    assert records["doc-a"]["recall"]["2"] == 0.5
+
+
+def test_heading_only_section_records_its_ocr_page(tmp_path):
+    blocks = _without("c")
+    next(b for b in blocks if b["id"] == "h2")["ocr"] = True
+    e = Env(tmp_path)
+    e.add_doc("doc-a", blocks=blocks, text={**TEXT, 2: ["Scope"]})
+    records, _ = e.run()
+    section = {s["key"]: s for s in records["doc-a"]["sections"]}["1-introduction/1-1-scope"]
+    assert section["ocr_pages"] == [2]

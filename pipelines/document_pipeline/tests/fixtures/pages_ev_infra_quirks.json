@@ -1,0 +1,2665 @@
+[
+ {
+  "number": 4,
+  "width": 595.28,
+  "height": 841.89,
+  "rotation": 0,
+  "spans": [
+   {
+    "text": "Electric Vehicle Charging Infrastructure Strategy",
+    "font": "Lato-Regular",
+    "size": 8.0,
+    "bbox": [
+     42.52,
+     21.13,
+     210.31,
+     31.91
+    ],
+    "block": 0,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": " 2022-2025",
+    "font": "Lato-Regular",
+    "size": 8.0,
+    "bbox": [
+     210.11,
+     21.13,
+     252.25,
+     31.91
+    ],
+    "block": 0,
+    "line": 0,
+    "span": 1
+   },
+   {
+    "text": "2",
+    "font": "Lato-Regular",
+    "size": 10.5,
+    "bbox": [
+     42.52,
+     791.23,
+     48.61,
+     805.37
+    ],
+    "block": 1,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "Table of Contents",
+    "font": "Lato-Light",
+    "size": 20.0,
+    "bbox": [
+     76.54,
+     120.39,
+     234.79,
+     146.77
+    ],
+    "block": 2,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "Acronyms and Definitions",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     170.08,
+     193.69,
+     183.55
+    ],
+    "block": 3,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "4",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     534.46,
+     170.08,
+     540.26,
+     183.55
+    ],
+    "block": 3,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "Minister’s Foreword",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     187.77,
+     167.79,
+     201.24
+    ],
+    "block": 4,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "8",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     534.46,
+     187.77,
+     540.26,
+     201.24
+    ],
+    "block": 4,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "Introduction",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     205.46,
+     134.81,
+     218.93
+    ],
+    "block": 5,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "9",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     534.46,
+     205.46,
+     540.26,
+     218.93
+    ],
+    "block": 5,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "User Needs",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     223.15,
+     131.22,
+     236.62
+    ],
+    "block": 6,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "12",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     223.15,
+     540.26,
+     236.62
+    ],
+    "block": 6,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "Strategy Structure  ",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     240.84,
+     165.07,
+     254.31
+    ],
+    "block": 7,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "13",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     240.84,
+     540.26,
+     254.31
+    ],
+    "block": 7,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "Policy and Context",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     258.53,
+     162.76,
+     272.0
+    ],
+    "block": 8,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "14",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     258.53,
+     540.26,
+     272.0
+    ],
+    "block": 8,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "1.1 National and International Policy Context",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     276.22,
+     277.46,
+     289.69
+    ],
+    "block": 9,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "15",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     276.22,
+     540.26,
+     289.69
+    ],
+    "block": 9,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "1.1.1 Climate Action Plan",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     99.22,
+     293.91,
+     209.79,
+     307.38
+    ],
+    "block": 10,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "15",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     293.91,
+     540.26,
+     307.38
+    ],
+    "block": 10,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "1.1.2 Eu ‘Fit For 55’",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     99.22,
+     311.6,
+     184.52,
+     325.07
+    ],
+    "block": 11,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "16",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     311.6,
+     540.26,
+     325.07
+    ],
+    "block": 11,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "1.1.3 Alternative Fuels Infrastructure Regulation",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     99.22,
+     329.29,
+     309.31,
+     342.76
+    ],
+    "block": 12,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "16",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     329.29,
+     540.26,
+     342.76
+    ],
+    "block": 12,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "1.1.4 Renewable Energy Directive",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     99.22,
+     346.98,
+     247.03,
+     360.45
+    ],
+    "block": 13,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "17",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     346.98,
+     540.26,
+     360.45
+    ],
+    "block": 13,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "1.1.5 National Development Plan",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     99.22,
+     364.67,
+     244.27,
+     378.14
+    ],
+    "block": 14,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "17",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     364.67,
+     540.26,
+     378.14
+    ],
+    "block": 14,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "1.1.6 National Sustainable Mobility Policy",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     99.22,
+     382.36,
+     280.82,
+     395.83
+    ],
+    "block": 15,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "17",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     382.36,
+     540.26,
+     395.83
+    ],
+    "block": 15,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "1.1.7 Public Sector Leadership",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     99.22,
+     400.05,
+     231.21,
+     413.52
+    ],
+    "block": 16,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "18",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     400.05,
+     540.26,
+     413.52
+    ],
+    "block": 16,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "1.1.8 Shared Island",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     99.22,
+     417.74,
+     182.15,
+     431.21
+    ],
+    "block": 17,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "18",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     417.74,
+     540.26,
+     431.21
+    ],
+    "block": 17,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "Fundamental Principles",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     99.22,
+     435.43,
+     200.98,
+     448.9
+    ],
+    "block": 18,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "19",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     435.43,
+     540.26,
+     448.9
+    ],
+    "block": 18,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "2.1 \u0007Principle 1: EV infrastructure will form part of a wider sustainable transport ",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     453.12,
+     427.07,
+     466.59
+    ],
+    "block": 19,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "network",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     97.06,
+     466.12,
+     133.64,
+     479.59
+    ],
+    "block": 19,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "20",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     453.12,
+     540.26,
+     466.59
+    ],
+    "block": 20,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "2.2. \u0007Principle 2: EV charging infrastructure will work for everyone, regardless of ",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     483.81,
+     428.17,
+     497.28
+    ],
+    "block": 21,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "age, health, income, or other needs",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     99.42,
+     496.81,
+     252.21,
+     510.28
+    ],
+    "block": 21,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "20",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     483.81,
+     540.26,
+     497.28
+    ],
+    "block": 22,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "2.3 \u0007Principle 3: For the majority of EV users, home charging will remain the main ",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     514.5,
+     432.42,
+     527.97
+    ],
+    "block": 23,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "solution",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     97.06,
+     527.5,
+     132.4,
+     540.97
+    ],
+    "block": 23,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "21",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     514.5,
+     540.26,
+     527.97
+    ],
+    "block": 24,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "2.4 \u0007Principle 4: Options will be provided for those who cannot charge at home",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     545.19,
+     421.81,
+     558.66
+    ],
+    "block": 25,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "22",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     545.19,
+     540.26,
+     558.66
+    ],
+    "block": 25,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "2.5 \u0007Principle 5: Across the EV charging network, EV charging systems will be ",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     562.88,
+     415.67,
+     576.35
+    ],
+    "block": 26,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "interoperable and as simple as possible to use",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     97.06,
+     575.88,
+     296.42,
+     589.35
+    ],
+    "block": 26,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "23",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     562.88,
+     540.26,
+     576.35
+    ],
+    "block": 27,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "Electricity Network Demand",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     593.57,
+     204.76,
+     607.04
+    ],
+    "block": 28,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "25",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     593.57,
+     540.26,
+     607.04
+    ],
+    "block": 28,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "3.1 Demand on the System and Expansion of EV Charging",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     611.26,
+     333.28,
+     624.73
+    ],
+    "block": 29,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "26",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     611.26,
+     540.26,
+     624.73
+    ],
+    "block": 29,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "3.2 Managing Energy Demand and Grid Capacity",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     628.95,
+     293.34,
+     642.42
+    ],
+    "block": 30,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "30",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     628.95,
+     540.26,
+     642.42
+    ],
+    "block": 30,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "3.3 \u0007Grid Development and Resilience for Delivery of Higher-Speed Charging ",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.54,
+     646.64,
+     415.02,
+     660.11
+    ],
+    "block": 31,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "Infrastructure",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     97.07,
+     659.64,
+     157.11,
+     673.11
+    ],
+    "block": 31,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "31",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.67,
+     646.64,
+     540.27,
+     660.11
+    ],
+    "block": 32,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "Existing & Future Technologies",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.55,
+     677.33,
+     214.98,
+     690.8
+    ],
+    "block": 33,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "32",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.67,
+     677.33,
+     540.27,
+     690.8
+    ],
+    "block": 33,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "4.1 \u0007Innovating for the Future: EV Charging for Local Conditions and Diverse User ",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.55,
+     695.02,
+     435.8,
+     708.49
+    ],
+    "block": 34,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "Needs",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     97.05,
+     708.02,
+     125.02,
+     721.49
+    ],
+    "block": 34,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "33",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.65,
+     695.02,
+     540.25,
+     708.49
+    ],
+    "block": 35,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "4.2 \u0007Case Studies",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     80.53,
+     725.71,
+     152.84,
+     739.18
+    ],
+    "block": 36,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "33",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     725.71,
+     540.26,
+     739.18
+    ],
+    "block": 36,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "4.2.1 \u0007Case Study 1: On-Street Kerbside Charge Points in European Cities",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     99.22,
+     743.4,
+     416.16,
+     756.87
+    ],
+    "block": 37,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "35",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     743.4,
+     540.26,
+     756.87
+    ],
+    "block": 37,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "4.2.2 \u0007Case Study 2: Vehicle-to-Grid Charging System in Oslo Car Park",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     99.22,
+     761.09,
+     401.86,
+     774.56
+    ],
+    "block": 38,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "37",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     528.66,
+     761.09,
+     540.26,
+     774.56
+    ],
+    "block": 38,
+    "line": 1,
+    "span": 0
+   }
+  ],
+  "drawings": [
+   {
+    "bbox": [
+     76.54,
+     256.44,
+     544.25,
+     692.88
+    ],
+    "fill": true,
+    "width": 0.0
+   }
+  ],
+  "images": [],
+  "tables": [
+   {
+    "bbox": [
+     76.54,
+     223.15,
+     544.25,
+     692.88
+    ],
+    "rows": 22,
+    "cols": 2,
+    "cells": [
+     [
+      76.54,
+      256.44,
+      445.04,
+      274.12
+     ],
+     [
+      76.54,
+      274.12,
+      544.25,
+      291.81
+     ],
+     [
+      76.54,
+      291.81,
+      544.25,
+      309.5
+     ],
+     [
+      76.54,
+      309.5,
+      544.25,
+      327.19
+     ],
+     [
+      76.54,
+      327.19,
+      544.25,
+      344.87
+     ],
+     [
+      76.54,
+      344.87,
+      544.25,
+      362.56
+     ],
+     [
+      76.54,
+      362.56,
+      544.25,
+      380.25
+     ],
+     [
+      76.54,
+      380.25,
+      544.25,
+      397.94
+     ],
+     [
+      76.54,
+      397.94,
+      544.25,
+      415.62
+     ],
+     [
+      76.54,
+      415.62,
+      544.25,
+      433.31
+     ],
+     [
+      76.54,
+      433.31,
+      445.04,
+      451.0
+     ],
+     [
+      76.54,
+      451.0,
+      544.25,
+      481.69
+     ],
+     [
+      76.54,
+      481.69,
+      544.25,
+      512.38
+     ],
+     [
+      76.54,
+      512.38,
+      544.25,
+      543.06
+     ],
+     [
+      76.54,
+      543.06,
+      544.25,
+      560.75
+     ],
+     [
+      76.54,
+      560.75,
+      544.25,
+      591.44
+     ],
+     [
+      76.54,
+      591.44,
+      445.04,
+      609.13
+     ],
+     [
+      76.54,
+      609.13,
+      544.25,
+      626.81
+     ],
+     [
+      76.54,
+      626.81,
+      544.25,
+      644.5
+     ],
+     [
+      76.54,
+      644.5,
+      544.25,
+      675.19
+     ],
+     [
+      76.54,
+      675.19,
+      445.04,
+      692.88
+     ],
+     [
+      445.04,
+      256.44,
+      544.25,
+      274.12
+     ],
+     [
+      445.04,
+      433.31,
+      544.25,
+      451.0
+     ],
+     [
+      445.04,
+      591.44,
+      544.25,
+      609.13
+     ],
+     [
+      445.04,
+      675.19,
+      544.25,
+      692.88
+     ]
+    ],
+    "text": [
+     [
+      "User Needs Strategy Structure",
+      "12 13",
+      ""
+     ],
+     [
+      "Policy and Context",
+      "14"
+     ],
+     [
+      "1.1 National and International Policy Context 15",
+      ""
+     ],
+     [
+      "1.1.1 Climate Action Plan 15",
+      ""
+     ],
+     [
+      "1.1.2 Eu ‘Fit For 55’ 16",
+      ""
+     ],
+     [
+      "1.1.3 Alternative Fuels Infrastructure Regulation 16",
+      ""
+     ],
+     [
+      "1.1.4 Renewable Energy Directive 17",
+      ""
+     ],
+     [
+      "1.1.5 National Development Plan 17",
+      ""
+     ],
+     [
+      "1.1.6 National Sustainable Mobility Policy 17",
+      ""
+     ],
+     [
+      "1.1.7 Public Sector Leadership 18",
+      ""
+     ],
+     [
+      "1.1.8 Shared Island 18",
+      ""
+     ],
+     [
+      "Fundamental Principles",
+      "19"
+     ],
+     [
+      "2.1 P\u0007 rinciple 1: EV infrastructure will form part of a wider sustainable transport 20\nnetwork",
+      ""
+     ],
+     [
+      "2.2. P\u0007 rinciple 2: EV charging infrastructure will work for everyone, regardless of 20\nage, health, income, or other needs",
+      ""
+     ],
+     [
+      "2.3 P\u0007 rinciple 3: For the majority of EV users, home charging will remain the main 21\nsolution",
+      ""
+     ],
+     [
+      "2.4 P\u0007 rinciple 4: Options will be provided for those who cannot charge at home 22",
+      ""
+     ],
+     [
+      "2.5 P\u0007 rinciple 5: Across the EV charging network, EV charging systems will be 23\ninteroperable and as simple as possible to use",
+      ""
+     ],
+     [
+      "Electricity Network Demand",
+      "25"
+     ],
+     [
+      "3.1 Demand on the System and Expansion of EV Charging 26",
+      ""
+     ],
+     [
+      "3.2 Managing Energy Demand and Grid Capacity 30",
+      ""
+     ],
+     [
+      "3.3 G\u0007 rid Development and Resilience for Delivery of Higher-Speed Charging 31\nInfrastructure",
+      ""
+     ],
+     [
+      "Existing & Future Technologies",
+      "32"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "number": 5,
+  "width": 595.28,
+  "height": 841.89,
+  "rotation": 0,
+  "spans": [
+   {
+    "text": "Electric Vehicle Charging Infrastructure Strategy",
+    "font": "Lato-Regular",
+    "size": 8.0,
+    "bbox": [
+     342.39,
+     21.13,
+     510.18,
+     31.91
+    ],
+    "block": 0,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": " 2022-2025",
+    "font": "Lato-Regular",
+    "size": 8.0,
+    "bbox": [
+     509.98,
+     21.13,
+     552.12,
+     31.91
+    ],
+    "block": 0,
+    "line": 0,
+    "span": 1
+   },
+   {
+    "text": "3",
+    "font": "Lato-Regular",
+    "size": 10.5,
+    "bbox": [
+     546.67,
+     791.23,
+     552.76,
+     805.37
+    ],
+    "block": 1,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "4.2.3 \u0007Case Study 3: Wireless Charging in Rotterdam",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     170.08,
+     298.24,
+     183.55
+    ],
+    "block": 2,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "38",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     170.08,
+     514.25,
+     183.55
+    ],
+    "block": 2,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "4.2.4 \u0007Case Study 4: Planning for Dublin’s EV Needs: The Dublin Local ",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     187.77,
+     376.3,
+     201.24
+    ],
+    "block": 3,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "Authority EV Infrastructure Strategy",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     97.89,
+     200.77,
+     255.83,
+     214.24
+    ],
+    "block": 3,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "39",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     187.77,
+     514.25,
+     201.24
+    ],
+    "block": 4,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "4.2.5 Case Study 5: Rural EV Infrastructure and Innovation: The Dingle Project",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     218.46,
+     413.85,
+     231.93
+    ],
+    "block": 5,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "40",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     218.46,
+     514.25,
+     231.93
+    ],
+    "block": 5,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "4.2.6 \u0007Case Study 6: Fingal County ‘e-Mobility Hubs’",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     236.15,
+     297.67,
+     249.62
+    ],
+    "block": 6,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "41",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     236.15,
+     514.25,
+     249.62
+    ],
+    "block": 6,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "4.2.7 \u0007Case Study 7: En-Route High-Power Charging and Charging Pools in ",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     253.84,
+     397.33,
+     267.31
+    ],
+    "block": 7,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "Ireland",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     97.89,
+     266.84,
+     127.84,
+     280.31
+    ],
+    "block": 7,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "42",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     253.84,
+     514.25,
+     267.31
+    ],
+    "block": 8,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "Delivering Infrastructure",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     284.53,
+     161.83,
+     298.0
+    ],
+    "block": 9,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "43",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     284.53,
+     514.25,
+     298.0
+    ],
+    "block": 9,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.1 Infrastructure Designed for Users",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     302.22,
+     217.08,
+     315.69
+    ],
+    "block": 10,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "44",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     302.22,
+     514.25,
+     315.69
+    ],
+    "block": 10,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.2 What Will Be Delivered",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     319.91,
+     174.14,
+     333.38
+    ],
+    "block": 11,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "44",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     319.91,
+     514.25,
+     333.38
+    ],
+    "block": 11,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.3 Risks and Dependencies",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     337.6,
+     177.17,
+     351.07
+    ],
+    "block": 12,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "44",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     337.6,
+     514.25,
+     351.07
+    ],
+    "block": 12,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.4. EV Infrastructure Standards",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     355.29,
+     194.04,
+     368.76
+    ],
+    "block": 13,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "46",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     355.29,
+     514.25,
+     368.76
+    ],
+    "block": 13,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.5 National Publicly-Accessible Infrastructure Targets",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     372.98,
+     290.62,
+     386.45
+    ],
+    "block": 14,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "47",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     372.98,
+     514.25,
+     386.45
+    ],
+    "block": 14,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.6 Existing Exchequer Supports for Charging Infrastructure",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     390.67,
+     315.27,
+     404.14
+    ],
+    "block": 15,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "48",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     390.67,
+     514.25,
+     404.14
+    ],
+    "block": 15,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.6.1 Home Charging",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     408.36,
+     166.24,
+     421.83
+    ],
+    "block": 16,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "48",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     408.36,
+     514.25,
+     421.83
+    ],
+    "block": 16,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.6.2 Residential/Neighbourhood Charging",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     426.05,
+     260.88,
+     439.52
+    ],
+    "block": 17,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "48",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     426.05,
+     514.25,
+     439.52
+    ],
+    "block": 17,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.6.3 Top-Up Charging (Destination and En-Route)",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     443.74,
+     292.86,
+     457.21
+    ],
+    "block": 18,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "50",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     443.74,
+     514.25,
+     457.21
+    ],
+    "block": 18,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.7 New Infrastructure Supports to Deliver for User Needs:",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     461.43,
+     312.3,
+     474.9
+    ],
+    "block": 19,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "50",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     461.43,
+     514.25,
+     474.9
+    ],
+    "block": 19,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.7.1 Home Charging/Shared Charging",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     479.12,
+     242.66,
+     492.59
+    ],
+    "block": 20,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "50",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     479.12,
+     514.25,
+     492.59
+    ],
+    "block": 20,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.7.2 Residential Charging",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     496.81,
+     187.42,
+     510.28
+    ],
+    "block": 21,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "51",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     496.81,
+     514.25,
+     510.28
+    ],
+    "block": 21,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.7.3 Destination Charging",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     516.61,
+     190.79,
+     530.08
+    ],
+    "block": 22,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "51",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     516.61,
+     514.25,
+     530.08
+    ],
+    "block": 22,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.8 En-Route Charging Network",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     536.41,
+     194.75,
+     549.88
+    ],
+    "block": 23,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "52",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     536.41,
+     514.25,
+     549.88
+    ],
+    "block": 23,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "5.9 Heavy-Duty Vehicle Charging Hubs",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     554.1,
+     225.49,
+     567.57
+    ],
+    "block": 24,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "54",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     554.1,
+     514.25,
+     567.57
+    ],
+    "block": 24,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "Implementation",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     571.79,
+     123.64,
+     585.26
+    ],
+    "block": 25,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "56",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     571.79,
+     514.25,
+     585.26
+    ],
+    "block": 25,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "6.1 Governmental and Collaborative Structures",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     589.48,
+     260.22,
+     602.95
+    ],
+    "block": 26,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "57",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     589.48,
+     514.25,
+     602.95
+    ],
+    "block": 26,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "6.2 Zero Emission Vehicles Ireland (ZEVI)",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     607.17,
+     232.34,
+     620.64
+    ],
+    "block": 27,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "57",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     607.17,
+     514.25,
+     620.64
+    ],
+    "block": 27,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "6.2.1 Public Sector Energy Delivery Group",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     624.86,
+     256.97,
+     638.33
+    ],
+    "block": 28,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "58",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     624.86,
+     514.25,
+     638.33
+    ],
+    "block": 28,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "6.2.2 Public Sector EV Infrastructure Delivery Group",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     642.55,
+     301.62,
+     656.02
+    ],
+    "block": 29,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "58",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     642.55,
+     514.25,
+     656.02
+    ],
+    "block": 29,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "6.2.3 Public-Private Infrastructure Stakeholder Group",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     660.24,
+     305.91,
+     673.71
+    ],
+    "block": 30,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "58",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     660.24,
+     514.25,
+     673.71
+    ],
+    "block": 30,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "6.2.4 Public-Private Vehicles Stakeholder Group",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     73.21,
+     677.93,
+     281.54,
+     691.4
+    ],
+    "block": 31,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "60",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     677.93,
+     514.25,
+     691.4
+    ],
+    "block": 31,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "6.3 What’s Been Achieved Since Publication of the Draft Strategy",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     695.62,
+     339.54,
+     709.09
+    ],
+    "block": 32,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "62",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     695.62,
+     514.25,
+     709.09
+    ],
+    "block": 32,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "6.4 Overview of Implementation Plan",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     713.31,
+     217.97,
+     726.78
+    ],
+    "block": 33,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "66",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     713.31,
+     514.25,
+     726.78
+    ],
+    "block": 33,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "Appendix A Personas & Journeys",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     731.0,
+     198.07,
+     744.47
+    ],
+    "block": 34,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "67",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     731.0,
+     514.25,
+     744.47
+    ],
+    "block": 34,
+    "line": 1,
+    "span": 0
+   },
+   {
+    "text": "Appendix B EV Basics",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     54.53,
+     748.69,
+     149.85,
+     762.16
+    ],
+    "block": 35,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "82",
+    "font": "Lato-Regular",
+    "size": 10.0,
+    "bbox": [
+     502.65,
+     748.69,
+     514.25,
+     762.16
+    ],
+    "block": 35,
+    "line": 1,
+    "span": 0
+   }
+  ],
+  "drawings": [
+   {
+    "bbox": [
+     50.53,
+     282.44,
+     518.25,
+     764.23
+    ],
+    "fill": true,
+    "width": 0.0
+   }
+  ],
+  "images": [],
+  "tables": [
+   {
+    "bbox": [
+     50.53,
+     282.44,
+     518.25,
+     764.23
+    ],
+    "rows": 27,
+    "cols": 2,
+    "cells": [
+     [
+      50.53,
+      282.44,
+      419.04,
+      300.12
+     ],
+     [
+      50.53,
+      300.12,
+      518.25,
+      317.81
+     ],
+     [
+      50.53,
+      317.81,
+      518.25,
+      335.5
+     ],
+     [
+      50.53,
+      335.5,
+      518.25,
+      353.19
+     ],
+     [
+      50.53,
+      353.19,
+      518.25,
+      370.87
+     ],
+     [
+      50.53,
+      370.87,
+      518.25,
+      388.56
+     ],
+     [
+      50.53,
+      388.56,
+      518.25,
+      406.25
+     ],
+     [
+      50.53,
+      406.25,
+      518.25,
+      423.94
+     ],
+     [
+      50.53,
+      423.94,
+      518.25,
+      441.62
+     ],
+     [
+      50.53,
+      441.62,
+      518.25,
+      459.31
+     ],
+     [
+      50.53,
+      459.31,
+      518.25,
+      477.0
+     ],
+     [
+      50.53,
+      477.0,
+      518.25,
+      494.69
+     ],
+     [
+      50.53,
+      494.69,
+      518.25,
+      514.49
+     ],
+     [
+      50.53,
+      514.49,
+      518.25,
+      534.29
+     ],
+     [
+      50.53,
+      534.29,
+      518.25,
+      551.98
+     ],
+     [
+      50.53,
+      551.98,
+      518.25,
+      569.66
+     ],
+     [
+      50.53,
+      569.66,
+      419.04,
+      587.35
+     ],
+     [
+      50.53,
+      587.35,
+      518.25,
+      605.04
+     ],
+     [
+      50.53,
+      605.04,
+      518.25,
+      622.73
+     ],
+     [
+      50.53,
+      622.73,
+      518.25,
+      640.41
+     ],
+     [
+      50.53,
+      640.41,
+      518.25,
+      658.1
+     ],
+     [
+      50.53,
+      658.1,
+      518.25,
+      675.79
+     ],
+     [
+      50.53,
+      675.79,
+      518.25,
+      693.48
+     ],
+     [
+      50.53,
+      693.48,
+      518.25,
+      711.17
+     ],
+     [
+      50.53,
+      711.17,
+      518.25,
+      728.85
+     ],
+     [
+      50.53,
+      728.85,
+      419.04,
+      746.54
+     ],
+     [
+      50.53,
+      746.54,
+      419.04,
+      764.23
+     ],
+     [
+      419.04,
+      282.44,
+      518.25,
+      300.12
+     ],
+     [
+      419.04,
+      569.66,
+      518.25,
+      587.35
+     ],
+     [
+      419.04,
+      728.85,
+      518.25,
+      746.54
+     ],
+     [
+      419.04,
+      746.54,
+      518.25,
+      764.23
+     ]
+    ],
+    "text": [
+     [
+      "Delivering Infrastructure",
+      "43"
+     ],
+     [
+      "5.1 Infrastructure Designed for Users 44",
+      ""
+     ],
+     [
+      "5.2 What Will Be Delivered 44",
+      ""
+     ],
+     [
+      "5.3 Risks and Dependencies 44",
+      ""
+     ],
+     [
+      "5.4. EV Infrastructure Standards 46",
+      ""
+     ],
+     [
+      "5.5 National Publicly-Accessible Infrastructure Targets 47",
+      ""
+     ],
+     [
+      "5.6 Existing Exchequer Supports for Charging Infrastructure 48",
+      ""
+     ],
+     [
+      "5.6.1 Home Charging 48",
+      ""
+     ],
+     [
+      "5.6.2 Residential/Neighbourhood Charging 48",
+      ""
+     ],
+     [
+      "5.6.3 Top-Up Charging (Destination and En-Route) 50",
+      ""
+     ],
+     [
+      "5.7 New Infrastructure Supports to Deliver for User Needs: 50",
+      ""
+     ],
+     [
+      "5.7.1 Home Charging/Shared Charging 50",
+      ""
+     ],
+     [
+      "5.7.2 Residential Charging 51",
+      ""
+     ],
+     [
+      "5.7.3 Destination Charging 51",
+      ""
+     ],
+     [
+      "5.8 En-Route Charging Network 52",
+      ""
+     ],
+     [
+      "5.9 Heavy-Duty Vehicle Charging Hubs 54",
+      ""
+     ],
+     [
+      "Implementation",
+      "56"
+     ],
+     [
+      "6.1 Governmental and Collaborative Structures 57",
+      ""
+     ],
+     [
+      "6.2 Zero Emission Vehicles Ireland (ZEVI) 57",
+      ""
+     ],
+     [
+      "6.2.1 Public Sector Energy Delivery Group 58",
+      ""
+     ],
+     [
+      "6.2.2 Public Sector EV Infrastructure Delivery Group 58",
+      ""
+     ],
+     [
+      "6.2.3 Public-Private Infrastructure Stakeholder Group 58",
+      ""
+     ],
+     [
+      "6.2.4 Public-Private Vehicles Stakeholder Group 60",
+      ""
+     ],
+     [
+      "6.3 What’s Been Achieved Since Publication of the Draft Strategy 62",
+      ""
+     ],
+     [
+      "6.4 Overview of Implementation Plan 66",
+      ""
+     ],
+     [
+      "Appendix A Personas & Journeys",
+      "67"
+     ],
+     [
+      "Appendix B EV Basics",
+      "82"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "number": 45,
+  "width": 595.28,
+  "height": 841.89,
+  "rotation": 0,
+  "spans": [
+   {
+    "text": "5",
+    "font": "Lato-Black",
+    "size": 119.41,
+    "bbox": [
+     395.94,
+     428.14,
+     461.65,
+     606.38
+    ],
+    "block": 3,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "CHAPTER",
+    "font": "Lato-Regular",
+    "size": 32.27,
+    "bbox": [
+     359.52,
+     423.71,
+     497.33,
+     469.53
+    ],
+    "block": 4,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "Delivering ",
+    "font": "Lato-Bold",
+    "size": 37.0,
+    "bbox": [
+     361.2,
+     700.06,
+     538.75,
+     751.31
+    ],
+    "block": 5,
+    "line": 0,
+    "span": 0
+   },
+   {
+    "text": "Infrastructure",
+    "font": "Lato-Bold",
+    "size": 37.0,
+    "bbox": [
+     302.74,
+     740.06,
+     529.75,
+     791.3
+    ],
+    "block": 5,
+    "line": 1,
+    "span": 0
+   }
+  ],
+  "drawings": [
+   {
+    "bbox": [
+     0.0,
+     0.0,
+     595.28,
+     753.54
+    ],
+    "fill": true,
+    "width": 0.0
+   },
+   {
+    "bbox": [
+     0.0,
+     -15.03,
+     607.4,
+     662.4
+    ],
+    "fill": true,
+    "width": 0.0
+   },
+   {
+    "bbox": [
+     0.0,
+     -8.5,
+     603.78,
+     587.59
+    ],
+    "fill": true,
+    "width": 0.0
+   }
+  ],
+  "images": [
+   {
+    "xref": 181,
+    "bbox": [
+     -1.04,
+     -1.05,
+     596.31,
+     538.58
+    ],
+    "width": 1245,
+    "height": 1125
+   }
+  ],
+  "tables": []
+ }
+]

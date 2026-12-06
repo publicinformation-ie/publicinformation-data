@@ -126,13 +126,22 @@ EXPECTED_IDS = [
     "maritime-safety-strategy",
     "code-of-practice-for-small-fishing-vessels-15m",
     "code-of-practice-for-safe-operation-of-recreational-craft",
+    "cycle-design-manual",
+    "permeability-best-practice-guide",
+    "guidance-on-bus-stop-locations-in-rural-areas",
+    "rural-cycleway-design-offline-greenway",
+    "rapid-build-active-travel-facilities",
+    "national-safety-camera-strategy",
+    "irelands-road-haulage-strategy-20222031",
+    "national-policy-framework-for-unmanned-aircraft-systems-implementation-action-plan-2026",
+    "road-safety-strategy-2021-2030",
 ]
 
 
-def test_the_real_inventory_has_the_21_permanent_policy_ids_in_order():
+def test_the_real_inventory_has_the_30_permanent_policy_ids_in_order():
     policies = load_policies(POLICIES_PATH)
     assert [p["policy_id"] for p in policies] == EXPECTED_IDS     # permanent: never edit casually
-    assert [p["number"] for p in policies] == list(range(1, 22))
+    assert [p["number"] for p in policies] == list(range(1, 31))
 
 
 def test_the_real_inventory_kinds_and_footnotes():
@@ -219,7 +228,7 @@ def test_the_real_merged_inventory_keeps_transport_numbers_and_adds_climate():
     merged = load_policies()
     transport = [p for p in merged if p["domain"] == "transport"]
     assert [p["policy_id"] for p in transport] == EXPECTED_IDS
-    assert [p["number"] for p in transport] == list(range(1, 22))
+    assert [p["number"] for p in transport] == list(range(1, 31))
     climate = [p for p in merged if p["domain"] == "climate"]
     assert [p["policy_id"] for p in climate] == ["climate-action-plan"]    # permanent id
     assert climate[0]["number"] == 1

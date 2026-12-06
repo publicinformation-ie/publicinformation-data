@@ -1,0 +1,152 @@
+{
+  "doc_slug": "climate-action-plan-2024",
+  "pdf_sha256": "dbad1e00146655296fff9451996a652ef284fb3fe546543daf5bb84c13c70735",
+  "toc_pdf_pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "annotator": "Dave Anderson",
+  "annotated_on": "2026-12-03",
+  "reviewed": true,
+  "notes": "Contents: PDF pages 3-7 (the drafting brief said 3-4, but the listing continues to page 7: chapters 10-23 and Appendix 1). Top level is the heavy-weight entries at the left margin (the margin differs between odd and even pages); X.Y entries are excluded (R2). Foreword, Glossary of Acronyms and Executive Summary are at the top level, so they are chapters (R1, R6). Appendix 1 is at the same level, so it is a chapter, with its label removed (R3). The printed-to-PDF offset is a constant 0. Every start page was checked for its title in the text layer. Chapters 1-23 start on full-page dividers that print no footer number (R4).",
+  "chapters": [
+    {
+      "title": "Foreword",
+      "printed_page": "8",
+      "pdf_page": 8
+    },
+    {
+      "title": "Glossary of Acronyms",
+      "printed_page": "10",
+      "pdf_page": 10
+    },
+    {
+      "title": "Executive Summary",
+      "printed_page": "17",
+      "pdf_page": 17
+    },
+    {
+      "title": "The Critical Nature of the Challenge",
+      "printed_page": "23",
+      "pdf_page": 23
+    },
+    {
+      "title": "Where We Stand",
+      "printed_page": "32",
+      "pdf_page": 32
+    },
+    {
+      "title": "Policy to Date and Expected Impact of Planned Policies",
+      "printed_page": "42",
+      "pdf_page": 42
+    },
+    {
+      "title": "Research and Innovation",
+      "printed_page": "49",
+      "pdf_page": 49
+    },
+    {
+      "title": "Choosing the Pathways",
+      "printed_page": "61",
+      "pdf_page": 61
+    },
+    {
+      "title": "Governance",
+      "printed_page": "74",
+      "pdf_page": 74
+    },
+    {
+      "title": "Ensuring a Just Transition to a Climate Neutral Ireland",
+      "printed_page": "87",
+      "pdf_page": 87
+    },
+    {
+      "title": "Delivering a Just Transition in the Midlands Region",
+      "printed_page": "98",
+      "pdf_page": 98
+    },
+    {
+      "title": "Citizen Engagement",
+      "printed_page": "108",
+      "pdf_page": 108
+    },
+    {
+      "title": "Public Sector Leading by Example",
+      "printed_page": "123",
+      "pdf_page": 123
+    },
+    {
+      "title": "Carbon Pricing and Cross-Cutting Policies",
+      "printed_page": "140",
+      "pdf_page": 140
+    },
+    {
+      "title": "Electricity",
+      "printed_page": "153",
+      "pdf_page": 153
+    },
+    {
+      "title": "Industry",
+      "printed_page": "178",
+      "pdf_page": 178
+    },
+    {
+      "title": "Built Environment",
+      "printed_page": "199",
+      "pdf_page": 199
+    },
+    {
+      "title": "Transport",
+      "printed_page": "231",
+      "pdf_page": 231
+    },
+    {
+      "title": "Agriculture",
+      "printed_page": "273",
+      "pdf_page": 273
+    },
+    {
+      "title": "Land Use, Land Use Change, and Forestry",
+      "printed_page": "298",
+      "pdf_page": 298
+    },
+    {
+      "title": "The Marine Environment",
+      "printed_page": "327",
+      "pdf_page": 327
+    },
+    {
+      "title": "Local Government",
+      "printed_page": "340",
+      "pdf_page": 340
+    },
+    {
+      "title": "The Circular Economy and Other Emissions",
+      "printed_page": "355",
+      "pdf_page": 355
+    },
+    {
+      "title": "International Climate Action",
+      "printed_page": "369",
+      "pdf_page": 369
+    },
+    {
+      "title": "Sustainable Development Goals",
+      "printed_page": "380",
+      "pdf_page": 380
+    },
+    {
+      "title": "Adaptation",
+      "printed_page": "386",
+      "pdf_page": 386
+    },
+    {
+      "title": "Appendix 1: Sectoral Emissions Graphics",
+      "printed_page": "402",
+      "pdf_page": 402
+    }
+  ]
+}

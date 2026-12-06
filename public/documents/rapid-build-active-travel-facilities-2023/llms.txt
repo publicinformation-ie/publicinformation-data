@@ -1,0 +1,42 @@
+# Rapid Build Active Travel Facilities
+
+> National Transport Authority — 8 chapters, 25 sections, 39 source pages.
+> Source: https://www.nationaltransport.ie/wp-content/uploads/2023/07/Rapid-Build-Active-Travel-Facilities-NTA-Advice-Note.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–3
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–3
+- [Introduction](sections/introduction/) — pages 4–4
+  - [Introduction](sections/introduction/overview.html) — pages 4–4
+- [What is meant by Rapid Build Active Travel Facilities?](sections/what-is-meant-by-rapid-build-active-travel-facilities/) — pages 4–4
+  - [What is meant by Rapid Build Active Travel Facilities?](sections/what-is-meant-by-rapid-build-active-travel-facilities/overview.html) — pages 4–4
+- [Why are Rapid Build Active Travel Facilities needed?](sections/why-are-rapid-build-active-travel-facilities-needed/) — pages 4–5
+  - [Why are Rapid Build Active Travel Facilities needed?](sections/why-are-rapid-build-active-travel-facilities-needed/overview.html) — pages 4–5
+- [Key Design Principles for Rapid Build infrastructure](sections/key-design-principles-for-rapid-build-infrastructure/) — pages 5–6
+  - [Key Design Principles for Rapid Build infrastructure](sections/key-design-principles-for-rapid-build-infrastructure/overview.html) — pages 5–6
+- [Typical Costs of Walking and Cycling Infrastructure](sections/typical-costs-of-walking-and-cycling-infrastructure/) — pages 6–6
+  - [Typical Costs of Walking and Cycling Infrastructure](sections/typical-costs-of-walking-and-cycling-infrastructure/overview.html) — pages 6–6
+- [NTA Funding Prioritisation of Rapid Build Infrastructure](sections/nta-funding-prioritisation-of-rapid-build-infrastructure/) — pages 6–9
+  - [NTA Funding Prioritisation of Rapid Build Infrastructure](sections/nta-funding-prioritisation-of-rapid-build-infrastructure/overview.html) — pages 6–7
+  - [Rapid Build Options Report](sections/nta-funding-prioritisation-of-rapid-build-infrastructure/rapid-build-options-report.html) — pages 7–7
+  - [Length of Options Report](sections/nta-funding-prioritisation-of-rapid-build-infrastructure/length-of-options-report.html) — pages 8–8
+  - [Options Assessment](sections/nta-funding-prioritisation-of-rapid-build-infrastructure/options-assessment.html) — pages 8–9
+  - [Rapid Build Materials](sections/nta-funding-prioritisation-of-rapid-build-infrastructure/rapid-build-materials.html) — pages 9–9
+- [Irish Case Study Examples](sections/irish-case-study-examples/) — pages 9–39
+  - [Irish Case Study Examples](sections/irish-case-study-examples/overview.html) — pages 9–9
+  - [Narrowing Wide Carriageways](sections/irish-case-study-examples/narrowing-wide-carriageways.html) — pages 9–16
+  - [Reducing the Number of Traffic Lanes including Turning Lanes](sections/irish-case-study-examples/reducing-the-number-of-traffic-lanes-including-turning-lanes.html) — pages 17–17
+  - [Re-orientating/Removing Parking spaces](sections/irish-case-study-examples/re-orientating-removing-parking-spaces.html) — pages 18–20
+  - [Widening Footpaths and Narrow Footpaths](sections/irish-case-study-examples/widening-footpaths-and-narrow-footpaths.html) — pages 20–21
+  - [One-Way streets/ Restricted Entry/ Shuttle Systems](sections/irish-case-study-examples/one-way-streets-restricted-entry-shuttle-systems.html) — pages 22–24
+  - [Traffic Calming](sections/irish-case-study-examples/traffic-calming.html) — pages 25–26
+  - [Shuttle Systems on Bridges](sections/irish-case-study-examples/shuttle-systems-on-bridges.html) — pages 27–27
+  - [Converting Hard Shoulders](sections/irish-case-study-examples/converting-hard-shoulders.html) — pages 28–28
+  - [Rapid Build Pedestrian/ Cycle Only links](sections/irish-case-study-examples/rapid-build-pedestrian-cycle-only-links.html) — pages 29–31
+  - [Rapid Build Junction Improvements](sections/irish-case-study-examples/rapid-build-junction-improvements.html) — pages 32–33
+  - [Side Road Junction Tightening](sections/irish-case-study-examples/side-road-junction-tightening.html) — pages 34–35
+  - [Rapid Build Safe Routes to School Elements](sections/irish-case-study-examples/rapid-build-safe-routes-to-school-elements.html) — pages 36–36
+  - [Placemaking and Greening](sections/irish-case-study-examples/placemaking-and-greening.html) — pages 37–39

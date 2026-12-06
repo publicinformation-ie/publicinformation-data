@@ -571,3 +571,121 @@ The two absent gold chapters, both left as recorded residuals rather than fixed 
 **Documents without gold:** production `InvalidStructure` 11 → 10 (this document). `compare.py` (expected.json regenerated): the annex goes `numbering 4 nodes, 1 issue` → `toc 19 nodes, 0 issues, match rate 95%`. No other document changes method, node count or slugs; no override orphaned.
 
 **Notes:** FOLLOWUPS §2 said "its contents page uses spaced dot leaders that `DOT_LEADER_RE` does not see … start there" — that was a misdiagnosis: the spaced leaders are readable once the page's coordinates are in the displayed space (`_split_toc_suffix` splits on spaces and dots alike; the rotation, not the leaders, was the blocker). The bundle rebuilds `publishable: true`: 20 chapters in reading order (front matter, Annex of Actions Guide, Glossary, then the sectors), coverage gaps none with p. 102 declared furniture (zero raw blocks, zero figures). The two missing chapters' content sits inside their neighbours (EL's pp. 40–44 inside Carbon Pricing, RE's pp. 12–19 inside Policy to Date) — the same artwork/divider family as CAP 2023's `Ensuring a Just Transition` and the 2025 annex's Marine divider, all recorded in FOLLOWUPS §3. The document stays held pending the human hold-lift review.
+
+### fix-detect-structure-document-quirks — before (2026-12-03)
+
+Gold was extended from 14 to 17 documents before this change started. The new
+gold files (`ev-infrastructure-strategy` 8 chapters, `moving-together-strategy`
+18, `climate-action-plan-2024` 27) were drafted from the printed contents and
+body pages with no reference to detector output, and approved by the
+maintainer on the page review server. `ev-infrastructure-strategy` was removed
+from `no_toc.json` at the same time: the earlier ruling (2026-11-22) said its
+contents could not be transcribed, but every top-level entry could be tied to a
+start page.
+
+Scores against the committed detection snapshot (this is the "before" row for
+the change; source: `score.py` without `--live`, which reads the same trees as
+`eval/input.json`):
+
+| Summary (raw tree) | Documents | Fully correct | Exact F1 (macro) | Page attribution (macro) | Title accuracy (macro) |
+|---|---:|---:|---:|---:|---:|
+| all | 17 | 6 | 0.83 | 0.75 | 0.97 |
+| tuning | 13 | 5 | 0.83 | 0.72 | 0.96 |
+| held out | 4 | 1 | — | — | — |
+
+Documents this change targets:
+
+| Document | Gold | Pred | Exact F1 | Method | Note |
+|---|---:|---:|---:|---|---|
+| `ev-infrastructure-strategy` | 8 | 10 | 0.56 (P 0.50, R 0.62) | toc | the bogus `Infrastructure` chapter plus two other wrong boundaries |
+
+The three other documents the continuation-page probe flagged are already fully
+correct and do **not** use the TOC strategy, so this change cannot reach them:
+`moving-together-strategy` (outline, exact F1 1.00),
+`national-roads-2040-final-report` (outline, 1.00) and
+`climate-action-plan-2024` (outline, 0.94; its 3 missing chapters are an
+outline/artwork question, not a TOC one). They stay in scope as evidence for
+the rule, not as targets. A change in `detection_method` for any document is
+therefore a regression signal to investigate.
+
+`code-of-practice-recreational-craft` has no gold; its one candidate join
+(2.1.9 `… personal / watercraft`) is measured by the fixture test only.
+
+### fix-detect-structure-document-quirks — after (2026-12-03)
+
+Both fixes landed: the continuation page is accepted when its numbers carry on
+from the TOC page, and a wrapped title whose page number sits on its first line
+joins the hanging-indented second line. Corpus effect: **one document changed**
+(`ev-infrastructure-strategy`, 35 → 62 nodes); no other document changed tree,
+method or slug, and no override is orphaned. `expected.json` was refreshed for
+the three documents whose fuller TOC lifts their diagnostic counts:
+`ev-infrastructure-strategy` 35 → 62 TOC nodes, `moving-together-strategy`
+33 → 98 (match rate 0.971 → 0.980), `climate-action-plan-2024` 31 → 49
+(0.966 → 0.978). Only ev-infra's published tree changes; the other two keep
+their outline tree.
+
+| Document | Gold | Pred | Exact F1 | P | R | Pages | Titles | Note |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| ev-infrastructure-strategy | 8 | 11 | 0.63 | 0.55 | 0.75 | 63% | 100% | before: 0.56 / 0.50 / 0.62, 51% |
+
+Corpus summary unchanged outside ev-infra: raw tree 6/17 fully correct, exact F1
+macro 0.83; published tree 8/17, 0.85.
+
+**What changed in the ev-infra tree.** The bogus `Infrastructure` chapter that
+swallowed pp. 45–92 is gone. Six chapters are placed on their gold pages:
+Policy and Context (16), Fundamental Principles (21), Electricity Network Demand
+(27), Existing & Future Technologies (34), Delivering Infrastructure (45) and
+Implementation (58). Recall 0.62 → 0.75, page attribution 51% → 63%, and the
+`TocEntryUnmatched` count fell from 12 phantoms to 3 real residuals.
+
+**Residuals (not caused by these fixes, recorded, not fixed):**
+
+- The two appendices are not placed: the divider prints `APPENDIX` (32pt), the
+  letter (`A`, 119pt) and the title (`Personas & Journeys`, 37pt) as separate
+  lines, so the TOC entry `Appendix A Personas & Journeys` has no single body
+  line to match (`TocEntryUnmatched`). Same divider family as CAP 2023's
+  `RE`/`EL` and the 2025 annex's Marine divider (FOLLOWUPS §3).
+- The five front-matter rows the contents prints at chapter indent (Acronyms,
+  Foreword, Introduction, User Needs, Strategy Structure) are detected as
+  chapters, as the detector has no shading information (the page's one fill
+  rectangle covers the shaded rows, but spans carry no fill). Gold follows
+  R2.4 and excludes them, so they are precision errors until an override groups
+  them. Grouping front matter is a curation decision, not a parser rule.
+- Three unmatched entries remain (`Climate Action Plan` below the score floor;
+  `Principle 2` and `Principle 5` title text not printed on their pages).
+
+### Number glued to an all-caps chapter title — after (2026-12-03)
+
+`NUMBER_PREFIX_RE` now reads a number printed straight against an all-caps
+title as the heading number (`2CONSTRUCTION…`, `10NAVIGATION…`); a short capital
+run (`3D`, `2A`) is left alone. Corpus effect: **one document changed**,
+`code-of-practice-fishing-vessels-under-15m` 135 → 140 nodes — chapters 2, 4, 5
+and 6 appear as chapters and chapter 3 stops binding to `3.2.1 Stability`
+(`3 STABILITY` on p23, `STABILITY` on p24). No gold metric changed; the
+document's own gold is still unreviewed, so it is not scored yet.
+
+`expected.json` is unchanged by this rule (the comparison snapshot counts TOC
+material, which this does not touch).
+
+### Gold extended to 20 — scores after this change (2026-12-03)
+
+The three investigation drafts were reviewed and approved, so all 20 gold
+documents now score. Raw tree, current code:
+
+| Document | Gold | Pred | Exact F1 | P | R | Pages | Titles |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| ev-infrastructure-strategy | 8 | 11 | 0.63 | 0.55 | 0.75 | 63% | 100% |
+| code-of-practice-fishing-vessels-under-15m | 16 | 14 | 0.60 | 0.64 | 0.56 | 60% | 89% |
+| code-of-practice-recreational-craft | 16 | 18 | 0.59 | 0.56 | 0.62 | 51% | 100% |
+| national-investment-framework-for-transport-in-ireland | 10 | 6 | 0.50 | 0.67 | 0.40 | 18% | 100% |
+
+No metric dropped on any of the 17 documents that had gold before this change
+(`score.py` reports only the four new documents under "change from baseline").
+Corpus: 6 of 20 fully correct.
+
+These four scores are the honest baseline for the follow-up work recorded in
+`openspec/changes/fix-detect-structure-document-quirks/review.md`: NIF's six
+missing chapters are the `Section N:` label, cop-fishing's gap is the
+contents-loop swallow (rule A) and repeated-title binding, and cop-rec's is the
+empty heading-only sections plus two-column ordering. None is fixed by this
+change, by the maintainer's scope decision.

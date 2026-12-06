@@ -1,0 +1,54 @@
+{
+  "doc_slug": "ev-infrastructure-strategy",
+  "pdf_sha256": "a1e17d163fb94d414576a6cbf18806f33d69fe824dc17d6349a2d9b1561eabb2",
+  "toc_pdf_pages": [
+    4,
+    5
+  ],
+  "annotator": "Dave Anderson",
+  "annotated_on": "2026-12-03",
+  "reviewed": true,
+  "notes": "Contents: PDF pages 4-5. The printed-to-PDF offset is 2. The contents shades eight rows: the six body chapters and the two appendices. Acronyms and Definitions, Minister's Foreword, Introduction, User Needs and Strategy Structure sit at the same indent and weight but are not shaded, so by R2 item 4 they are not top level and are front matter (R6). Maintainer decision 2026-12-03. Fundamental Principles is indented in the contents like a third-level entry, but it is a shaded row and opens with a 'Chapter 2' divider, so it is a chapter. The X.Y entries are excluded by numbering depth. Chapter titles carry no number in the contents. The Appendix A and Appendix B labels are removed (R3). Every start page was checked for its title in the text layer. Removed from no_toc.json on 2026-12-03 (maintainer): this list shows every top-level entry can be tied to a start page.",
+  "chapters": [
+    {
+      "title": "Policy and Context",
+      "printed_page": "14",
+      "pdf_page": 16
+    },
+    {
+      "title": "Fundamental Principles",
+      "printed_page": "19",
+      "pdf_page": 21
+    },
+    {
+      "title": "Electricity Network Demand",
+      "printed_page": "25",
+      "pdf_page": 27
+    },
+    {
+      "title": "Existing & Future Technologies",
+      "printed_page": "32",
+      "pdf_page": 34
+    },
+    {
+      "title": "Delivering Infrastructure",
+      "printed_page": "43",
+      "pdf_page": 45
+    },
+    {
+      "title": "Implementation",
+      "printed_page": "56",
+      "pdf_page": 58
+    },
+    {
+      "title": "Appendix A: Personas & Journeys",
+      "printed_page": "67",
+      "pdf_page": 69
+    },
+    {
+      "title": "EV Basics",
+      "printed_page": "82",
+      "pdf_page": 84
+    }
+  ]
+}

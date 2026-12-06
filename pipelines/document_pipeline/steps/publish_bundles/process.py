@@ -40,16 +40,20 @@ from html import escape
 import json
 import re
 import shutil
+import sys
 import tarfile
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import NoReturn
 
 from markdownify import MarkdownConverter
 
 from lib.cli_utils import add_doc_arg
-from lib.file_utils import IncrementalWriter, append_error, read_json, write_json, write_status
+from lib.file_utils import (IncrementalWriter, append_error, append_errors, read_json,
+                            write_json, write_status)
 
 STEP_NAME = "publish_bundles"
+STEP_DIR = Path(__file__).parent
 
 # SemVer over the bundle contract (pipelines/document_pipeline/document-bundle-contract.md
 # §8), not over content. Bump MAJOR on a removed/retyped field, a changed slug
@@ -376,7 +380,97 @@ def _index_by_doc(path: Path) -> dict:
 
 
 def _error_dict(error_type: str, message: str, context: dict) -> dict:
-    return {"error_type": error_type, "message": message, "context": context}
+    # The keys lib.file_utils.append_error keeps; any others are dropped.
+    return {"step": STEP_NAME, "error_type": error_type, "error_message": message,
+            "context": context}
+
+
+class PublishGuardError(Exception):
+    """The run is refused: carrying on could damage what is already published."""
+
+    def __init__(self, errors: list[dict]):
+        super().__init__("; ".join(e["error_message"] for e in errors))
+        self.errors = errors
+
+
+def preflight_errors(records: list[dict], fetched_by_doc: dict, structures_by_doc: dict,
+                     assemble_dir: Path, doc_slug: str | None = None) -> list[dict]:
+    """Every reason the inputs are missing or inconsistent; empty means safe to
+    run. A wholly missing input is reported once, not once per document."""
+    errors = []
+    for missing, message in (
+            (not records, "assemble_html output has no results"),
+            (not fetched_by_doc, "fetch_pdfs/output.json is missing or has no results"),
+            (not structures_by_doc, "detect_structure/output.json is missing or has no results")):
+        if missing:
+            errors.append(_error_dict("PublishBundlesInputMissing", message, {}))
+
+    def mismatch(slug, message):
+        errors.append(_error_dict("PublishBundlesInputMismatch", message, {"doc_slug": slug}))
+
+    # Without a record, process() would index without it and prune its directory.
+    if records and doc_slug is not None and all(r["doc_slug"] != doc_slug for r in records):
+        mismatch(doc_slug, "--doc names a document not in assemble_html output")
+
+    for record in records:
+        slug = record["doc_slug"]
+        if doc_slug is not None and slug != doc_slug:
+            continue
+        if fetched_by_doc and slug not in fetched_by_doc:
+            mismatch(slug, "no fetch_pdfs record")
+        # Held and non-publishable documents are never built, so need no more.
+        if (fetched_by_doc.get(slug) or {}).get("hold") or not record.get("publishable"):
+            continue
+        if structures_by_doc and slug not in structures_by_doc:
+            mismatch(slug, "no detect_structure record")
+        if not (Path(assemble_dir) / record["bundle_dir"]).is_dir():
+            mismatch(slug, f"assemble_html bundle_dir not found: {record['bundle_dir']}")
+    return errors
+
+
+def index_errors(results: list[dict], record_slugs: set[str], public_root: Path) -> list[dict]:
+    """Every reason the accumulated results can't be indexed as they stand;
+    empty means safe to carry on. A resumed run skips documents on the
+    strength of output.json alone, so check them here."""
+    errors = []
+    for result in results:
+        if result.get("status") not in ("published", "failed"):
+            continue
+        context = {"doc_slug": result["doc_slug"]}
+        if result["doc_slug"] not in record_slugs:
+            errors.append(_error_dict(
+                "PublishBundlesStaleResult",
+                "result from an earlier run for a document not in assemble_html output; "
+                "rerun with --force and without --doc", context))
+        if result["status"] != "published":
+            continue
+        name, size, sha256 = (result.get(k)
+                              for k in ("bundle", "bundle_bytes", "bundle_sha256"))
+        if name is None or size is None or sha256 is None:
+            errors.append(_error_dict(
+                "PublishBundlesIndexMismatch",
+                "result lacks bundle fields; rerun with --force and without --doc", context))
+            continue
+        bundle = Path(public_root) / name
+        if not bundle.is_file():
+            errors.append(_error_dict(
+                "PublishBundlesIndexMismatch",
+                "bundle not found under public_root; rerun with --force and without --doc", context))
+            continue
+        data = bundle.read_bytes()
+        if len(data) != size or hashlib.sha256(data).hexdigest() != sha256:
+            errors.append(_error_dict(
+                "PublishBundlesIndexMismatch",
+                "bundle on disk does not match its result; rerun with --force and without --doc", context))
+    return errors
+
+
+def _exit_refused(errors: list[dict]) -> NoReturn:
+    for error in errors:
+        slug = error["context"].get("doc_slug")
+        prefix = f"{slug}: " if slug else ""
+        print(f"{error['error_type']}: {prefix}{error['error_message']}", file=sys.stderr)
+    sys.exit(1)
 
 
 def _write_document(record: dict, fetch_record: dict, structure_record: dict | None,
@@ -491,6 +585,16 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     public_root = Path(public_root)
     write_json(step_dir / "errors.json", [])
 
+    def verify_index():
+        # Against the unfiltered records: --doc must not make other documents stale.
+        errors = index_errors(writer.results, {r["doc_slug"] for r in records}, public_root)
+        if errors:
+            append_errors(step_dir, errors)
+            raise PublishGuardError(errors)
+
+    # Resumed results first, so a refusal leaves everything published as it was.
+    verify_index()
+
     documents = records
     if doc_slug is not None:
         documents = [r for r in documents if r["doc_slug"] == doc_slug]
@@ -564,6 +668,9 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
         if verbose:
             print("published", flush=True)
 
+    # Backstop for what this run wrote.
+    verify_index()
+
     _write_index_json(writer.results, public_root)
 
     # General orphan-prune (contract §3, "never half-published"): remove any
@@ -603,7 +710,7 @@ def main():
     add_doc_arg(parser)
     args = parser.parse_args()
 
-    step_dir = Path(__file__).parent
+    step_dir = STEP_DIR
     output_path = Path(args.output) if args.output else step_dir / "output.json"
 
     input_path = Path(args.input)
@@ -617,13 +724,26 @@ def main():
 
     public_root = args.public_root or (step_dir.parents[3] / "public" / "documents")
 
+    # Refuse before anything is written: with an input missing, process() would
+    # empty index.json and prune every published document.
+    errors = preflight_errors(records, fetched_by_doc, structures_by_doc,
+                              assemble_dir, doc_slug=args.doc)
+    if errors:
+        write_json(step_dir / "errors.json", [])
+        append_errors(step_dir, errors)
+        _exit_refused(errors)
+
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",
                                force=args.force, target_key=args.doc)
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 
-    process(records, fetched_by_doc, structures_by_doc, assemble_dir,
-            step_dir, public_root, writer, doc_slug=args.doc, verbose=args.verbose)
+    try:
+        process(records, fetched_by_doc, structures_by_doc, assemble_dir,
+                step_dir, public_root, writer, doc_slug=args.doc, verbose=args.verbose)
+    except PublishGuardError as e:
+        # process() has already appended these to errors.json.
+        _exit_refused(e.errors)
 
     count = writer.finalize()
     write_status(step_dir, count)
