@@ -462,6 +462,11 @@ documents:
     policy_role: progress-report
     publisher: "Department of the Taoiseach"
     public_body_id: 1212
+    # No stated publication day found. Taoiseach written answers of 2026-02-10 ("published
+    # last month") and 2026-02-17 ("published in January") place it in January 2026, so
+    # this is the END of that month: an upper bound, not a stated date. Replace with the
+    # exact day when evidence is found.
+    published_date: "2026-01-31"
     role: report
     reports_on: [climate-action-plan-2025-annex-of-actions, climate-action-plan-2024-annex-of-actions, climate-action-plan-2023-annex-of-actions]
     status_source: annex
@@ -477,6 +482,12 @@ documents:
     policy_role: progress-report
     publisher: "Department of the Taoiseach"
     public_body_id: 1212
+    # No stated publication day found, and the PDF carries no date metadata. A Taoiseach
+    # written answer of 2026-02-17 says the Q4 report was still being compiled; one of
+    # 2026-04-16 already cites its results. So this is the LATEST date by which it was
+    # public: an upper bound, not a stated date. Replace with the exact day when found.
+    # (The annex's file timestamps, 2026-05-22, post-date that answer and are not used.)
+    published_date: "2026-04-16"
     role: report
     reports_on: [climate-action-plan-2025-annex-of-actions, climate-action-plan-2024-annex-of-actions, climate-action-plan-2023-annex-of-actions]
     status_source: annex
