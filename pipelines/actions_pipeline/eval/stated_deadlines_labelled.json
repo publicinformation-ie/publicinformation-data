@@ -147,7 +147,11 @@
       "status": "Delayed",
       "action_text": "Re-evaluation of the policy framework for the decarbonisation of ports as part of the overall review of National Ports Policy",
       "progress_text_clean": "A Memo for Government on a draft text of the revision of the National Ports Policy is being prepared for consideration by the Cabinet in Q1 2026. Once approved, a public consultation on the draft text will take place in the first half of 2026. The final policy to be presented to Government for approval by end Q4 2026. New timeline for delayed actions and reason for delay: The draft revised National Ports Policy will go to Government for information prior to a 2nd public consultation on the draft document in the first half of 2026. The policy will be finalised along with the required SEA/AA and SFRA assessments in H2 2026.",
-      "expected": null
+      "expected": {
+        "start": "2026-10-01",
+        "end": "2026-12-31",
+        "precision": "quarter"
+      }
     },
     {
       "action_id": "climate-action-plan-2025-annex-of-actions#JM/25/4",
