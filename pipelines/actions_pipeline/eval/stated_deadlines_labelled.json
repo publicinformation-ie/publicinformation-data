@@ -1,0 +1,365 @@
+{
+  "model": "deepseek-v4-flash",
+  "rows": [
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#JT/25/2",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Develop a Just Transition Policy Toolkit to support the integration of just transition considerations in policymaking",
+      "progress_text_clean": "This project will be progressed under the Just Transition Strategy that the DCEE Committed to in the 2025-2028 Statement of Strategy. Just Transition Strategy to be completed in Q4 2026.",
+      "expected": {
+        "start": "2026-10-01",
+        "end": "2026-12-31",
+        "precision": "quarter"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#RE/25/1",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Publish SEAI’s Energy Research Strategy",
+      "progress_text_clean": "Research and Innovation Strategy development underway. Phase 1 (Preliminary research- desktop analysis and baseline survey) is advanced. Phase 2 (SEAI staff engagement on design and development) and R&I strategy to be launched by end of Q1 2026 to complement SEAI's organisational Statement of Strategy.",
+      "expected": {
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "precision": "quarter"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2023-annex-of-actions#TR/23/19",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Publish National Demand Management Strategy",
+      "progress_text_clean": "A draft strategy (called ‘Moving Together’) has been developed. The draft has been updated for the consideration of Government in early 2026. New timeline for delayed actions and reason for delay: Q1 2026",
+      "expected": {
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "precision": "quarter"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2024-annex-of-actions#EL/24/11",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Implement Hybrid Connection Roadmap",
+      "progress_text_clean": "CRU have summarized respondent feedback from the consultation paper and are engaging with the system operator. CRU are separately drafting decision papers and then will finalise the decision. Competing priorities have delayed this work in CRU. It is now expected by the end of Q4 2026 according to CRUs workplan for 2026.",
+      "expected": {
+        "start": "2026-10-01",
+        "end": "2026-12-31",
+        "precision": "quarter"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2024-annex-of-actions#BE/24/12",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Commence national level assessment of decarbonisation solutions",
+      "progress_text_clean": "While work commenced on development of a National Level Assessment in 2025, with an expected delivery of this key piece of work by Q4 of 2025, priority work on a pre-construction development fund and, more significantly, design of a grant funding scheme for district heating project construction has impacted SEAI's delivery of the NLA by the year's end. Work on the NLA is now expected to be concluded in Q2 2026, with publication expected shortly thereafter.",
+      "expected": {
+        "start": "2026-04-01",
+        "end": "2026-06-30",
+        "precision": "quarter"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#CP/25/1",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Prepare Social Climate Plan for Ireland in line with EU Social Climate Fund Regulation",
+      "progress_text_clean": "The Department of the Environment, Climate and Communications is preparing a draft Social Climate Plan in consultation with relevant Departmental stakeholders and with the European Commission. A broad public stakeholder consultation to inform the development of the Plan was launched by Minister O’Brien on 11 September 2025 for six weeks and concluded on 23 October 2025. Officials are currently reviewing the submissions which will inform the further development of the plan. A high level summary of the feedback received will be available in due course. The Inter-Departmental Working Group on the Social Climate Plan has been convened with representation at Principal Officer level from all relevant Departments. The European Commission has agreed to a revised timeframe of end March 2026 for the submission of the plan to the Commission for its final approval.",
+      "expected": {
+        "start": "2026-03-01",
+        "end": "2026-03-31",
+        "precision": "month"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#TR/25/17",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Submit Finalised Alternative Fuels Infrastructure Regulation National Policy Framework to EU Commission (incl. Strategic Environmental Assessment/Appropriate Assessment)",
+      "progress_text_clean": "Work on the final National Policy Framework for Alternative Fuels Infrastructure is ongoing. The Department continues to engage extensively with stakeholders as well as with Tetra Tech (previously RPS Consulting Ltd) to ensure the Strategic Environmental Assessment and Appropriate Assessment inform and shape the final National Policy Framework. New timeline for delayed actions and reason for delay: The finalisation of Ireland’s National Policy Framework for Alternative Fuels Infrastructure (NPF-AFI) under AFIR has been delayed due to a combination of external dependencies. These include an extended delay to provision of the EU Commission’s assessment report of Ireland’s draft NPF-AFI submitted in December 2024, as well as an ongoing delay in accessing other Member States’ NPF-AFIs. Ireland’s final NPF-AFI is expected to be submitted to the EU Commission and published in Q4, 2026 following review of the assessment report, further engagement with other EU Member States – Ireland will host the Alternative Fuels Infrastructure Government Support Group in 2026 and enhanced data analysis for examination of alternatives to electrification for decarbonisation of transport in Ireland.",
+      "expected": {
+        "start": "2026-10-01",
+        "end": "2026-12-31",
+        "precision": "quarter"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#AG/25/5",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Tackle the challenge of securing access to and cost of feed in the organic livestock sector, particularly in relation to organic milling",
+      "progress_text_clean": "Ireland’s Climate Action Plan set ambitious targets for expanding organic farming, improving biodiversity, and reducing reliance on chemical fertilisers. A major barrier to achieving these goals has been identified in a lack of domestic organic feed milling capacity, which limits growth in both organic livestock and tillage sectors. A 12-month PSSRC Project, Feasibility Assessment for Organic Feed Milling (FARM) has been agreed and a researcher appointed with work to begin December 2026. This research will address four core objectives to provide a framework to allow the sector to move forward, as follows: • Assess current and future farm-level production of organic feed crops in Ireland • Evaluate the technical and economic feasibility of organic feed processing options post–farm gate • Analyse environmental, social, and economic sustainability impacts across the value chain • Identify policy and support mechanisms to enable organic feed milling capacity • The findings will inform farmers, industry stakeholders, policymakers, and the wider agri-food sector.",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2023-annex-of-actions#MA/23/5",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Develop comprehensive legislation for the identification, designation, and management of Marine Protected Areas in Irish marine waters",
+      "progress_text_clean": "On 12 November 2025, Government approved the preparation of a General Scheme for the Maritime Area Planning (Marine Protected Areas) (Amendment) Bill which will amend the Maritime Area Planning Act 2021. The Bill will provide a legislative basis for the designation and effective management of marine protected areas (MPAs) in Irish waters. It will also provide for a number of other amendments to the Maritime Area Planning Act 2021, which have been identified through practical application of the Act so far. This will further support the regulatory system and ensure a streamlined, effective, and efficient delivery of maritime planning in Ireland. Work on the general scheme has commenced and it will be published at the earliest opportunity.",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2024-annex-of-actions#JM/24/5",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Support research, knowledge transfer and monitoring activities on rewetting measures for farmed peat soils through the Midlands Carbon Catchment Study",
+      "progress_text_clean": "Substantial work has been undertaken regarding the development of a mechanism to deliver reduced management intensity at scale in line with Climate Action Plan objectives. DAFM has been engaging with consultants and agencies to build a financial model to underpin this objective. This is a nascent and complex area. The complexities and interdependencies are multi-factorial, such as alignment with the Peatland Code, the CRCF, Nature Restoration Law and the requirement for exhaustive and robust scoping to minimise risk and build confidence in the market for both investors, government agencies and farmers. This work is ongoing and will proceed through project “gates”, ensuring due diligence, regulatory alignment and also a viable return on investment. This work will continue in CAP 2026 to deliver for Ireland’s long term national and EU climate targets. As such, this action as it stands is moot and has been incorporated into an overarching action.",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2024-annex-of-actions#CE/24/4",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Develop a Circular Economy Roadmap for the Construction Sector",
+      "progress_text_clean": "The public consultation for the Second Whole-of-Government Circular Economy Strategy concluded on 5 November 2025 and our Department received over 120 responses. These responses have been considered and the final steps in completing the Strategy are in progress, with a view to bringing it to Government in early 2026. This Roadmap will be published following the publication of the Second Whole-of Government Circular Economy Strategy.",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2024-annex-of-actions#TR/24/25",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Re-evaluation of the policy framework for the decarbonisation of ports as part of the overall review of National Ports Policy",
+      "progress_text_clean": "A Memo for Government on a draft text of the revision of the National Ports Policy is being prepared for consideration by the Cabinet in Q1 2026. Once approved, a public consultation on the draft text will take place in the first half of 2026. The final policy to be presented to Government for approval by end Q4 2026. New timeline for delayed actions and reason for delay: The draft revised National Ports Policy will go to Government for information prior to a 2nd public consultation on the draft document in the first half of 2026. The policy will be finalised along with the required SEA/AA and SFRA assessments in H2 2026.",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#JM/25/4",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Support the restoration and rehabilitation of degraded peatlands",
+      "progress_text_clean": "Ecological Reports including recommendations for action complete for 12 wetland sites (316.25Ha). 9 of these sites are undergoing hydrological assessment and plans for technically feasible restoration measures, due Q2 2026. New timeline for 500Ha, end 2026. Restoration plans in development for 19 fen sites. Due Q4 2026. Restoration works completed for one cutover raised bog site (13.5 Ha).",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#LU/25/7",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Review progress towards 2030 KPI of an additional 30,000 ha of peatland rehabilitation and explore potential to increase target",
+      "progress_text_clean": "A report from the stakeholder workshop is currently being finalised and a separate end-of-year report is currently being drafted in relation to the findings from the Working Group. This end-of-year report will collate potential input for the next edition of the Climate Action Plan (which has been delayed) and outline possible next steps of the Working Group generally. A further meeting of the Wetlands Working Group will also be held in January 2026.",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#CE/25/1",
+      "report_slug": "climate-action-plan-2025-q4-progress-report",
+      "report_title": "Climate Action Plan 2025 Q4 Progress Report",
+      "as_of": "2026-04-16",
+      "status": "Delayed",
+      "action_text": "Report on Historic Mine Waste as a source of Critical Raw Materials",
+      "progress_text_clean": "Delayed until resources in place. 1 Seconded staff from EPA in place. Seeking a Geologist from panel in Q1 2026",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#MA/25/2",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Improve integration of ocean climate data into aquaculture and fisheries sectors in the context of climate adaptation planning",
+      "progress_text_clean": "Simulation of climate projections has progressed for EC-Earth3-CC, CanESM5 and CNRM-ESM2-1 downscaling as expected. The simulation of climate scenario downscaling of the remaining models is currently running on our supercomputing resources and outputs are expected to be complete in early July 2026.",
+      "expected": {
+        "start": "2026-07-01",
+        "end": "2026-07-31",
+        "precision": "month"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#JM/25/6",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Support decarbonisation of public local bus routes",
+      "progress_text_clean": "Civil works to prepare for Electric Vehicle (EV) charging at the Longford Bus Éireann depot, the procurement for the Electric Buses and for an EV Charger are all ongoing. This action is expected to be fully completed during Q4 2026. The main reason for the delay with this action is due to a delay in the procurement of EV buses, the two buses required for this action form part of a larger National Transport Authority (NTA) EV procurement. EV buses previously purchased by the NTA were designed for urban routes and therefore cannot be used on this proposed rural route. The chassis design on urban buses does not support the installation of seatbelts, which are mandatory for all rural services.",
+      "expected": {
+        "start": "2026-10-01",
+        "end": "2026-12-31",
+        "precision": "quarter"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#TR/25/13",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Review of the National Ports Policy to set a policy framework to contribute to the decarbonisation of maritime transport and the wider logistics chain and to support the development of Offshore Renewable Energy (ORE)",
+      "progress_text_clean": "A consultation draft National Ports Policy (NPP) and related draft Memo to Government was approved by Cabinet on 16 June 2026. The Department will undertake a public consultation on the draft text in Q3 2026. The final policy to be presented to Government for approval by end Q4 2026.",
+      "expected": {
+        "start": "2026-10-01",
+        "end": "2026-12-31",
+        "precision": "quarter"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2023-annex-of-actions#BE/23/2",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Develop and publish a roadmap, under the auspices of the Heat and Built Environment Delivery Taskforce, to phase out fossil fuel heating systems in all buildings",
+      "progress_text_clean": "Initial work on the roadmap has been undertaken with further development required. Once completed, the draft will be shared with stakeholders for comments through a public consultation. Estimated completion date is Q4 2026.",
+      "expected": {
+        "start": "2026-10-01",
+        "end": "2026-12-31",
+        "precision": "quarter"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2024-annex-of-actions#BE/24/13",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Implement District Heating Steering Group recommendations, as approved by Government in July 2023",
+      "progress_text_clean": "Nine of the eleven recommendations have now been completed. One recommendation will be finalised before the end of 2026. The final recommendation will be ongoing for a number of years as the district heating sector in Ireland develops with the construction of projects.",
+      "expected": {
+        "start": "2026-01-01",
+        "end": "2026-12-31",
+        "precision": "year"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#BE/25/3",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Progress the implementation and governance of the public sector building stock decarbonisation roadmap to guide progress towards the 2030 targets",
+      "progress_text_clean": "An Initial Roadmap will be produced in Q3 2026. This was delayed to align with ongoing discussions on long term funding arrangements. The Roadmap will be updated in Q2/Q3 2027 and thereafter to reflect upcoming public sector requirements in the Energy Efficiency Directive and Energy Performance of Buildings Directive, which its expected will require additional funding and resourcing requirements.",
+      "expected": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "precision": "quarter"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#JT/25/2",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Develop a Just Transition Policy Toolkit to support the integration of just transition considerations in policymaking",
+      "progress_text_clean": "This project will be further considered in the context of the development of a Just Transition Strategy, which is a commitment in the DCEE Statement of Strategy. The JT Strategy is due for delivery in Q4 2026.",
+      "expected": {
+        "start": "2026-10-01",
+        "end": "2026-12-31",
+        "precision": "quarter"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2024-annex-of-actions#CE/24/4",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Develop a Circular Economy Roadmap for the Construction Sector",
+      "progress_text_clean": "The second Whole of Government Circular Economy Strategy provides for the development of a Circular Economy Roadmap for the Construction Sector in 2026. To transition to a more circular construction sector, the strategy recognises that the delivery of housing and essential infrastructure is a national priority and measures under the proposed Roadmap will support the timely sustainable delivery of both. The Roadmap will set the basis for circular construction considering all life-cycle phases. The focus will be to promote a long service life, flexibility of use, modular construction, reuse of components, ability to recycle the construction materials used and the use of the highest possible share of sustainable construction materials and recycled materials. Continued engagement with the Construction Sector will be central to agreeing the Roadmap’s actions and targets. As such, a new ‘Circularity for Construction Working Group’ which will include nominees from representative groups, will be established in Q3 2026, and the Roadmap will be published by Q4 2026.",
+      "expected": {
+        "start": "2026-10-01",
+        "end": "2026-12-31",
+        "precision": "quarter"
+      }
+    },
+    {
+      "action_id": "climate-action-plan-2024-annex-of-actions#AG/24/26",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Development of ecosystem services through the creation of a carbon farming framework",
+      "progress_text_clean": "The outcome of the public consultation was finalised and was published in in May 2026. The outcome of the public consultation has provided guidance from stakeholders which will inform the National Carbon Farming Framework which is also in draft, and it is expected it will be published later in the year.",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2024-annex-of-actions#BE/24/21",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Develop a programme for the retrofit of traditional and historic buildings as part of OPW Pathfinder programme",
+      "progress_text_clean": "The Office of Public Works (OPW) has paused this study as resources have been needed to progress higher prioritised projects. It is planned to seek external resources to complete this study. Feasibility studies will commence in Q3 2026 on two projects with a significant heritage component.",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#EL/25/4",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Develop Smart- flex standards roadmap",
+      "progress_text_clean": "Work has been completed on an analysis piece on smart and flexible ready standards as part of the Smart Energy Services Working Group (SESWG). This work is not yet published. It is hoped to reconvene the SESWG in Q3 to consider all such relevant matters including publication of the analysis.",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#RE/25/1",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Publish SEAI’s Energy Research Strategy",
+      "progress_text_clean": "The R&I Strategy document is at advanced draft stage. It is expected to progress to the SEAI Board for approval in Q3, and will be published sequentially after the publication of the overall new SEAI Strategy.",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#MA/25/1",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Prepare Ministerial Guidelines for Competent Authorities on Designated Maritime Area Plans (DMAPs)",
+      "progress_text_clean": "Preparation of Ministerial Guidelines for Designated Maritime Area Plans (DMAPs) will follow the publication of the National DMAP for ORE. On September 12th, 2025, Ministers O’Brien and Dooley announced the publication of the National Designated Maritime Area Plan (DMAP) for Offshore Renewable Energy Proposal and accompanying Public Participation Statement with a target date for completion by Q4 2027.",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#EL/25/1",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Manage the Renewable Electricity Support Scheme",
+      "progress_text_clean": "The fifth onshore Renewable Electricity Support Scheme (RESS 5) auction and the Offshore RESS Tonn Nua auction were both completed in 2025 as per the respective auction timetables. RESS auctions will continue to be held on an annual basis, subject to ongoing State Aid approval, in line with the Programme for Government commitment.",
+      "expected": null
+    },
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#TR/25/3",
+      "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "report_title": "Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions",
+      "as_of": "2026-07-29",
+      "status": "Delayed",
+      "action_text": "Memo for Government on Car Advertising Proposals",
+      "progress_text_clean": "The European Commission indicated in its Automotive Package of December 2025 its intention to proceed with the repeal of car labelling Directive 1999/94/EC to be replaced by a Regulation. The Department of Transport’s focus under the car advertising workstream has therefore pivoted towards engaging fully and proactively with the EU's updated regulation to repeal and replace Directive 1999/94/EC. Further amendment to the implementing regulations at a national level have been deferred until that process is complete. However, while no longer the main priority (pending developments at an EU level), a final review is under way of separate research into the potential impacts of specific regulations (targeting the advertisement of the most emitting vehicles).",
+      "expected": null
+    }
+  ]
+}
