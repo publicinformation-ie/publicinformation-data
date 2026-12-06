@@ -36,13 +36,14 @@ def test_the_2026_2030_plan_publishes_95_actions_and_no_observations(resolved):
 
 
 def test_climate_reports_contribute_annex_observations(resolved):
-    """Status annexes (3.1.0): 8 dated reports contribute; the two undated
-    2025 reports contribute none."""
+    """Status annexes: all 10 dated reports contribute. The 2025 Q2 & Q3 and Q4
+    reports carry upper-bound curated dates (2026-01-31 and 2026-04-16; no stated
+    publication day was found), so their annex rows publish with those as_of."""
     slugs = {o["report_slug"] for o in resolved["observations"]
              if o["report_slug"].startswith("climate-action-plan")}
-    assert len(slugs) == 8
-    assert "climate-action-plan-2025-q4-progress-report" not in slugs
-    assert "climate-action-plan-2025-q2-q3-progress-report" not in slugs
+    assert len(slugs) == 10
+    assert "climate-action-plan-2025-q4-progress-report" in slugs
+    assert "climate-action-plan-2025-q2-q3-progress-report" in slugs
 
 
 def test_all_four_reports_contribute_observations(resolved):

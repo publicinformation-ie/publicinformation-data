@@ -4,6 +4,19 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [public-body-actions 3.2.0 content refresh] - 2026-12-06
+
+Content refresh only: no field, vocabulary or `owl:versionInfo` change.
+
+### Added
+- 94 status observations from the Climate Action Plan 2025 Q2 & Q3 Progress Report annex (34 `Complete`, 60 `Delayed`), for example `AD/25/8` is `Complete`.
+- 97 status observations from the Climate Action Plan 2025 Q4 Progress Report annex (23 `Complete`, 74 `Delayed`).
+- `action-status-observations.csv` now has 1,189 rows (was 998).
+- Neither report states a publication day, so their `as_of` values are upper bounds, not stated dates. Q2 & Q3: `2026-01-31`; Taoiseach written answers of 10 and 17 February 2026 say it was published in January 2026. Q4: `2026-04-16`; the answer of 17 February says it was still being compiled, and one of 16 April cites its results. They will be replaced when exact dates are found.
+
+### Not published
+- Two `Discontinued` rows (`AG/23/10`, `JM/24/9`) remain excluded: the status is outside the closed vocabulary.
+
 ## [transport-raci 0.16.0] - 2026-12-01
 
 The level 4 COFOG notation is now readable in the dataset itself, not only in the separate extension vocabulary.
