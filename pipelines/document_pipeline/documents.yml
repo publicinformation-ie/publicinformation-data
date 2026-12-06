@@ -214,6 +214,88 @@ documents:
     publisher: "National Transport Authority"
     public_body_id: 1570
 
+  - doc_slug: cycle-design-manual-2026
+    graphic_pages: [40, 44, 57, 83, 105, 111, 117, 132, 140, 155, 170, 193, 199]
+    title: "Cycle Design Manual"
+    url: "https://www.nationaltransport.ie/wp-content/uploads/2026/08/Cycle-Design-Manual_v1.1_August-2026.pdf"
+    policy_id: cycle-design-manual
+    policy_role: primary
+    publisher: "National Transport Authority"
+    public_body_id: 1570
+    published_date: "2026-08-20"
+
+  - doc_slug: permeability-best-practice-guide-2015
+    title: "Permeability Best Practice Guide"
+    url: "https://www.nationaltransport.ie/wp-content/uploads/2015/07/NTA_Permeability_Report_-_Web.08.2015.pdf"
+    policy_id: permeability-best-practice-guide
+    policy_role: primary
+    publisher: "National Transport Authority"
+    public_body_id: 1570
+
+  - doc_slug: guidance-on-bus-stop-locations-in-rural-areas-2016
+    title: "Guidance on Bus Stop Locations in Rural Areas"
+    url: "https://www.nationaltransport.ie/wp-content/uploads/2016/11/Guidance_on_Bus_Stop_Locations_in_Rural_Areas.pdf"
+    policy_id: guidance-on-bus-stop-locations-in-rural-areas
+    policy_role: primary
+    publisher: "National Transport Authority"
+    public_body_id: 1570
+    published_date: "2016-10-21"
+
+  - doc_slug: rural-cycleway-design-offline-greenway-2022
+    title: "Rural Cycleway Design (Offline & Greenway)"
+    url: "https://www.tii.ie/media/2lalnbms/dn-geo-03047-03.pdf"
+    policy_id: rural-cycleway-design-offline-greenway
+    policy_role: primary
+    publisher: "Transport Infrastructure Ireland"
+    public_body_id: 1827
+    published_date: "2022-08-29"
+
+  - doc_slug: rapid-build-active-travel-facilities-2023
+    title: "Rapid Build Active Travel Facilities"
+    url: "https://www.nationaltransport.ie/wp-content/uploads/2023/07/Rapid-Build-Active-Travel-Facilities-NTA-Advice-Note.pdf"
+    policy_id: rapid-build-active-travel-facilities
+    policy_role: primary
+    publisher: "National Transport Authority"
+    public_body_id: 1570
+
+  - doc_slug: national-safety-camera-strategy-2026
+    title: "National Safety Camera Strategy"
+    url: "https://assets.gov.ie/static/documents/e7c1c875/National_Safety_Camera_Strategy_for_publication.pdf"
+    policy_id: national-safety-camera-strategy
+    policy_role: primary
+    publisher: "Department of Transport"
+    public_body_id: 1213
+    published_date: "2026-04-28"
+
+  - doc_slug: irelands-road-haulage-strategy-20222031
+    graphic_pages: [9, 17, 18, 23, 24, 53, 86, 91]
+    title: "Ireland's Road Haulage Strategy 2022–2031"
+    url: "https://assets.gov.ie/static/documents/irelands-road-haulage-strategy-20222031-9750150b-53f9-4ce5-a5c0-592ea8a9f1ec.pdf"
+    policy_id: irelands-road-haulage-strategy-20222031
+    policy_role: primary
+    publisher: "Department of Transport"
+    public_body_id: 1213
+    published_date: "2022-12-15"
+
+  - doc_slug: road-safety-strategy-phase-2-action-plan-2025-2027
+    title: "Road Safety Strategy 2021-2030: Phase 2 Action Plan 2025-2027"
+    url: "https://assets.gov.ie/static/documents/20250716_RSS_Phase_2_Action_Plan.pdf"
+    policy_id: road-safety-strategy-2021-2030
+    policy_role: action-plan
+    role: plan
+    publisher: "Department of Transport"
+    public_body_id: 1213
+    published_date: "2025-07-16"
+
+  - doc_slug: national-policy-framework-for-unmanned-aircraft-systems-implementation-action-plan-2026
+    title: "National Policy Framework for Unmanned Aircraft Systems: Implementation Action Plan 2026"
+    url: "https://assets.gov.ie/static/documents/90a72c5c/20260326_National_Policy_Framework_for_Unmanned_Aircraft_Systems_Implementation_Action_Plan_2026.pdf"
+    policy_id: national-policy-framework-for-unmanned-aircraft-systems-implementation-action-plan-2026
+    policy_role: primary
+    publisher: "Department of Transport"
+    public_body_id: 1213
+    published_date: "2026-03-26"
+
   - doc_slug: emra-regional-spatial-and-economic-strategy
     converter_options:
       force_ocr: true

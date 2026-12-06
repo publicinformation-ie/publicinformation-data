@@ -2,21 +2,22 @@
 
 > National Transport Authority — 7 chapters, 7 sections, 14 source pages.
 > Source: https://consult.nationaltransport.ie/sites/default/files/uploads/consultation/3961/CycleConnects%20-%20Summary%20Report.pdf
-> Full text: full.md
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
 
 ## Chapters
 
 - [Front Matter](sections/front-matter/) — pages 1–2
-  - [Front Matter](sections/front-matter/front-matter.md) — pages 1–2
-- [1 Executive Summary](sections/1-executive-summary/) — pages 3–3
-  - [1 Executive Summary](sections/1-executive-summary/overview.md) — pages 3–3
-- [2 Introduction](sections/2-introduction/) — pages 4–4
-  - [2 Introduction](sections/2-introduction/overview.md) — pages 4–4
-- [3 Route Development Methodology](sections/3-route-development-methodology/) — pages 5–8
-  - [3 Route Development Methodology](sections/3-route-development-methodology/overview.md) — pages 5–8
-- [4 Local Authority Engagement](sections/4-local-authority-engagement/) — pages 9–9
-  - [4 Local Authority Engagement](sections/4-local-authority-engagement/overview.md) — pages 9–9
-- [5 Proposed County Cycle Networks](sections/5-proposed-county-cycle-networks/) — pages 10–13
-  - [5 Proposed County Cycle Networks](sections/5-proposed-county-cycle-networks/overview.md) — pages 10–13
-- [6 Next Steps](sections/6-next-steps/) — pages 14–14
-  - [6 Next Steps](sections/6-next-steps/overview.md) — pages 14–14
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–2
+- [Executive Summary](sections/1-executive-summary/) — pages 3–3
+  - [Executive Summary](sections/1-executive-summary/overview.html) — pages 3–3
+- [Introduction](sections/2-introduction/) — pages 4–4
+  - [Introduction](sections/2-introduction/overview.html) — pages 4–4
+- [Route Development Methodology](sections/3-route-development-methodology/) — pages 5–8
+  - [Route Development Methodology](sections/3-route-development-methodology/overview.html) — pages 5–8
+- [Local Authority Engagement](sections/4-local-authority-engagement/) — pages 9–9
+  - [Local Authority Engagement](sections/4-local-authority-engagement/overview.html) — pages 9–9
+- [Proposed County Cycle Networks](sections/5-proposed-county-cycle-networks/) — pages 10–13
+  - [Proposed County Cycle Networks](sections/5-proposed-county-cycle-networks/overview.html) — pages 10–13
+- [Next Steps](sections/6-next-steps/) — pages 14–14
+  - [Next Steps](sections/6-next-steps/overview.html) — pages 14–14

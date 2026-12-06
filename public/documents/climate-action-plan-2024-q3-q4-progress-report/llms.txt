@@ -2,31 +2,32 @@
 
 > Department of the Taoiseach — 10 chapters, 14 sections, 37 source pages.
 > Source: https://assets.gov.ie/static/documents/Climate_Action_Plan_2024_Q3_and_Q4_Progress_Report.pdf
-> Full text: full.md
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
 
 ## Chapters
 
 - [Front Matter](sections/front-matter/) — pages 1–2
-  - [Front Matter](sections/front-matter/front-matter.md) — pages 1–2
-- [1 Introduction](sections/1-introduction/) — pages 3–12
-  - [1 Introduction](sections/1-introduction/overview.md) — pages 3–3
-  - [1.1 Climate change news and activity in Q3 and Q4 2024](sections/1-introduction/1-1-climate-change-news-and-activity-in-q3-and-q4-2024.md) — pages 4–7
-  - [1.2 Overview of delivery in Q3 and Q4 2024](sections/1-introduction/1-2-overview-of-delivery-in-q3-and-q4-2024.md) — pages 8–9
-  - [1.2.1 High impact actions in Q3 and Q4 2024](sections/1-introduction/1-2-1-high-impact-actions-in-q3-and-q4-2024.md) — pages 9–11
-  - [1.2.2 Overcoming delays to climate action delivery](sections/1-introduction/1-2-2-overcoming-delays-to-climate-action-delivery.md) — pages 11–12
-- [2 Agriculture](sections/2-agriculture/) — pages 13–15
-  - [2 Agriculture](sections/2-agriculture/overview.md) — pages 13–15
-- [3 Transport](sections/3-transport/) — pages 16–18
-  - [3 Transport](sections/3-transport/overview.md) — pages 16–18
-- [4 Electricity](sections/4-electricity/) — pages 19–21
-  - [4 Electricity](sections/4-electricity/overview.md) — pages 19–21
-- [5 Buildings](sections/5-buildings/) — pages 22–24
-  - [5 Buildings](sections/5-buildings/overview.md) — pages 22–24
-- [6 Industry](sections/6-industry/) — pages 25–27
-  - [6 Industry](sections/6-industry/overview.md) — pages 25–27
-- [7 Land Use, Land Use Change and Forestry](sections/7-land-use-land-use-change-and-forestry/) — pages 28–30
-  - [7 Land Use, Land Use Change and Forestry](sections/7-land-use-land-use-change-and-forestry/overview.md) — pages 28–30
-- [8 Cross-cutting actions](sections/8-cross-cutting-actions/) — pages 31–34
-  - [8 Cross-cutting actions](sections/8-cross-cutting-actions/overview.md) — pages 31–34
-- [9 Conclusion](sections/9-conclusion/) — pages 35–37
-  - [9 Conclusion](sections/9-conclusion/overview.md) — pages 35–37
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–2
+- [Introduction](sections/1-introduction/) — pages 3–12
+  - [Introduction](sections/1-introduction/overview.html) — pages 3–3
+  - [Climate change news and activity in Q3 and Q4 2024](sections/1-introduction/1-1-climate-change-news-and-activity-in-q3-and-q4-2024.html) — pages 4–7
+  - [Overview of delivery in Q3 and Q4 2024](sections/1-introduction/1-2-overview-of-delivery-in-q3-and-q4-2024.html) — pages 8–9
+  - [High impact actions in Q3 and Q4 2024](sections/1-introduction/1-2-1-high-impact-actions-in-q3-and-q4-2024.html) — pages 9–11
+  - [Overcoming delays to climate action delivery](sections/1-introduction/1-2-2-overcoming-delays-to-climate-action-delivery.html) — pages 11–12
+- [Agriculture](sections/2-agriculture/) — pages 13–15
+  - [Agriculture](sections/2-agriculture/overview.html) — pages 13–15
+- [Transport](sections/3-transport/) — pages 16–18
+  - [Transport](sections/3-transport/overview.html) — pages 16–18
+- [Electricity](sections/4-electricity/) — pages 19–21
+  - [Electricity](sections/4-electricity/overview.html) — pages 19–21
+- [Buildings](sections/5-buildings/) — pages 22–24
+  - [Buildings](sections/5-buildings/overview.html) — pages 22–24
+- [Industry](sections/6-industry/) — pages 25–27
+  - [Industry](sections/6-industry/overview.html) — pages 25–27
+- [Land Use, Land Use Change and Forestry](sections/7-land-use-land-use-change-and-forestry/) — pages 28–30
+  - [Land Use, Land Use Change and Forestry](sections/7-land-use-land-use-change-and-forestry/overview.html) — pages 28–30
+- [Cross-cutting actions](sections/8-cross-cutting-actions/) — pages 31–34
+  - [Cross-cutting actions](sections/8-cross-cutting-actions/overview.html) — pages 31–34
+- [Conclusion](sections/9-conclusion/) — pages 35–37
+  - [Conclusion](sections/9-conclusion/overview.html) — pages 35–37

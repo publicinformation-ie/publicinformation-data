@@ -1,0 +1,105 @@
+{
+  "doc_slug": "moving-together-strategy",
+  "pdf_sha256": "df8a609f43f808967aeceb484a10130d185620fdc1b3cf8be55c90e95be6a6d3",
+  "toc_pdf_pages": [
+    3,
+    4,
+    5
+  ],
+  "annotator": "Dave Anderson",
+  "annotated_on": "2026-12-03",
+  "reviewed": true,
+  "notes": "Contents: PDF pages 3-5 (the drafting brief said 3-4, but the listing continues on page 5 with chapters 9-12 and three appendices). Top level is the bold entries at the left margin; indented regular-weight entries are excluded (R2). Minister's Foreword, Acronyms and Executive Summary are at the top level, so they are chapters (R6). Appendix 1-3 are at the same level as the numbered chapters, so each is a chapter, with its label removed (R2, R3). The printed-to-PDF offset is a constant 0. Every start page was checked for its title in the text layer; numbered chapters start on their divider pages.",
+  "chapters": [
+    {
+      "title": "Minister’s Foreword",
+      "printed_page": "6",
+      "pdf_page": 6
+    },
+    {
+      "title": "Acronyms",
+      "printed_page": "7",
+      "pdf_page": 7
+    },
+    {
+      "title": "Executive Summary",
+      "printed_page": "13",
+      "pdf_page": 13
+    },
+    {
+      "title": "Introduction",
+      "printed_page": "16",
+      "pdf_page": 16
+    },
+    {
+      "title": "Understanding the Challenge",
+      "printed_page": "27",
+      "pdf_page": 27
+    },
+    {
+      "title": "International and European Policy Drivers",
+      "printed_page": "33",
+      "pdf_page": 33
+    },
+    {
+      "title": "National Climate and Transport Policy Drivers",
+      "printed_page": "36",
+      "pdf_page": 36
+    },
+    {
+      "title": "Leveraging Other Policies and Programmes",
+      "printed_page": "45",
+      "pdf_page": 45
+    },
+    {
+      "title": "Communications and Engagement",
+      "printed_page": "62",
+      "pdf_page": 62
+    },
+    {
+      "title": "Legislative Powers and Levers",
+      "printed_page": "66",
+      "pdf_page": 66
+    },
+    {
+      "title": "Research and Policy Analysis",
+      "printed_page": "68",
+      "pdf_page": 68
+    },
+    {
+      "title": "Six Key Areas of Focus",
+      "printed_page": "77",
+      "pdf_page": 77
+    },
+    {
+      "title": "Recommendations",
+      "printed_page": "123",
+      "pdf_page": 123
+    },
+    {
+      "title": "Delivery and Implementation",
+      "printed_page": "128",
+      "pdf_page": 128
+    },
+    {
+      "title": "Evaluation and Review",
+      "printed_page": "132",
+      "pdf_page": 132
+    },
+    {
+      "title": "Appendix 1: Case Studies",
+      "printed_page": "139",
+      "pdf_page": 139
+    },
+    {
+      "title": "Ensuring a Just Transition through Investment",
+      "printed_page": "153",
+      "pdf_page": 153
+    },
+    {
+      "title": "Implementation Plan",
+      "printed_page": "160",
+      "pdf_page": 160
+    }
+  ]
+}

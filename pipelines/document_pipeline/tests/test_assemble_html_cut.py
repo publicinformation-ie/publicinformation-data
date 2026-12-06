@@ -97,3 +97,16 @@ def test_html_text_and_heading_predicate():
     assert html_text("<h2>1  <b>Intro</b>&amp;co</h2>") == "1 Intro&co"
     assert is_heading({"type": "SectionHeader"}) and is_heading({"type": "section_header"})
     assert is_heading({"type": "title"}) and not is_heading({"type": "Text"})
+
+
+def test_a_printed_column_pipe_matches_the_toc_title():
+    # national-investment-framework-for-transport-in-ireland prints its section
+    # headings as `1.1 | Introduction`; the TOC entry's title is `Introduction`.
+    tree = {"page_count": 2, "nodes": [
+        {"level": 2, "number": "1.1", "title": "Introduction", "slug": "1-1-introduction",
+         "start_page": 1, "start_y": 100.0, "parent": "1-chapter", "order": 0}]}
+    blocks = [h("h1", 1, 100, "1.1 | Introduction"), blk("b", 1, 130)]
+    r = cut_blocks(blocks, tree, doc_slug="d")
+
+    assert r.errors == []
+    assert ids(r, "1-1-introduction/overview") == ["b"]

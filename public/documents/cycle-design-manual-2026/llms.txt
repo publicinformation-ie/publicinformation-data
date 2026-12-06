@@ -1,0 +1,275 @@
+# Cycle Design Manual
+
+> National Transport Authority — 83 chapters, 183 sections, 301 source pages.
+> Source: https://www.nationaltransport.ie/wp-content/uploads/2026/08/Cycle-Design-Manual_v1.1_August-2026.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–5
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–5
+- [Introduction](sections/introduction/) — pages 5–9
+  - [Introduction](sections/introduction/overview.html) — pages 5–5
+  - [Relationship with Other Design Standards and Guidelines](sections/introduction/1-3-relationship-with-other-design-standards-and-guidelines.html) — pages 6–6
+  - [Policy Context](sections/introduction/1-6-policy-context.html) — pages 7–9
+- [Main Requirements & Design Principles](sections/main-requirements-design-principles/) — pages 9–27
+  - [Main Requirements & Design Principles](sections/main-requirements-design-principles/overview.html) — pages 9–9
+  - [Five Main Requirements for Cycle-friendly Infrastructure](sections/main-requirements-design-principles/2-1-five-main-requirements-for-cycle-friendly-infrastructure.html) — pages 10–13
+  - [Key Design Principles](sections/main-requirements-design-principles/2-2-key-design-principles.html) — pages 14–15
+  - [Types of Cycle Vehicles](sections/main-requirements-design-principles/2-3-types-of-cycle-vehicles.html) — pages 16–16
+  - [Universal Design Vehicle](sections/main-requirements-design-principles/2-3-1-universal-design-vehicle.html) — pages 16–17
+  - [Types of Cycle Links](sections/main-requirements-design-principles/2-4-types-of-cycle-links.html) — pages 18–21
+  - [Choosing Appropriate Facilities](sections/main-requirements-design-principles/2-5-choosing-appropriate-facilities.html) — pages 22–23
+  - [Width Calculator](sections/main-requirements-design-principles/2-6-width-calculator.html) — pages 24–27
+- [Planning for Cycling](sections/planning-for-cycling/) — pages 27–33
+  - [Planning for Cycling](sections/planning-for-cycling/overview.html) — pages 27–27
+  - [Cycle Network Planning](sections/planning-for-cycling/3-1-cycle-network-planning.html) — pages 28–30
+  - [Planning for Cycling in Private Developments and Other Public Infrastructure Projects](sections/planning-for-cycling/3-2-planning-for-cycling-in-private-developments-and-other-public-infrastructure-projects.html) — pages 31–33
+- [Designing for Cycling](sections/designing-for-cycling/) — pages 33–163
+  - [Designing for Cycling](sections/designing-for-cycling/overview.html) — pages 33–33
+  - [Geometric Requirements](sections/designing-for-cycling/4-1-geometric-requirements.html) — pages 34–34
+  - [Design Speed](sections/designing-for-cycling/4-1-1-design-speed.html) — pages 34–34
+  - [Sight Distance](sections/designing-for-cycling/4-1-2-sight-distance.html) — pages 34–35
+  - [Visibility Splays](sections/designing-for-cycling/4-1-3-visibility-splays.html) — pages 35–37
+  - [Horizontal Alignment](sections/designing-for-cycling/4-1-4-horizontal-alignment.html) — pages 37–37
+  - [Vertical Alignment](sections/designing-for-cycling/4-1-5-vertical-alignment.html) — pages 37–38
+  - [Clearances](sections/designing-for-cycling/4-1-7-clearances.html) — pages 38–38
+  - [Surface Crossfall](sections/designing-for-cycling/4-1-6-surface-crossfall.html) — pages 38–39
+  - [Headroom](sections/designing-for-cycling/4-1-8-headroom.html) — pages 39–40
+  - [Cycle Links](sections/designing-for-cycling/4-2-cycle-links.html) — pages 41–41
+  - [Introduction](sections/designing-for-cycling/4-2-1-introduction.html) — pages 41–41
+  - [Segregated Cycle Facilities](sections/designing-for-cycling/4-2-2-segregated-cycle-facilities.html) — pages 41–45
+  - [Standard Cycle Tracks (TL101)](sections/designing-for-cycling/4-2-3-standard-cycle-tracks-tl101.html) — pages 45–49
+  - [Stepped Cycle Tracks (TL102)](sections/designing-for-cycling/4-2-4-stepped-cycle-tracks-tl102.html) — pages 49–50
+  - [Protected Cycle Lanes (TL103)](sections/designing-for-cycling/4-2-5-protected-cycle-lanes-tl103.html) — pages 50–55
+  - [Two-way Cycle Tracks (TL107)](sections/designing-for-cycling/4-2-6-two-way-cycle-tracks-tl107.html) — pages 55–58
+  - [Greenways and Shared Active Travel Facilities (TL106)](sections/designing-for-cycling/4-2-7-greenways-and-shared-active-travel-facilities-tl106.html) — pages 58–64
+  - [Cycle Lanes (TL104)](sections/designing-for-cycling/4-2-8-cycle-lanes-tl104.html) — pages 64–66
+  - [Cycling in Mixed Traffic (TL105)](sections/designing-for-cycling/4-2-9-cycling-in-mixed-traffic-tl105.html) — pages 66–75
+  - [Contraflow Cycling](sections/designing-for-cycling/4-2-10-contraflow-cycling.html) — pages 75–80
+  - [Parking and Loading on Links](sections/designing-for-cycling/4-2-11-parking-and-loading-on-links.html) — pages 80–84
+  - [Bus Stops](sections/designing-for-cycling/4-2-12-bus-stops.html) — pages 84–100
+  - [Transitions](sections/designing-for-cycling/4-2-13-transitions.html) — pages 100–103
+  - [Pedestrian Crossings of Cycle Tracks](sections/designing-for-cycling/4-2-14-pedestrian-crossings-of-cycle-tracks.html) — pages 103–105
+  - [Priority Junctions](sections/designing-for-cycling/4-3-priority-junctions.html) — pages 106–106
+  - [Introduction](sections/designing-for-cycling/4-3-1-introduction.html) — pages 106–106
+  - [Cycle tracks at priority junctions](sections/designing-for-cycling/4-3-3-cycle-tracks-at-priority-junctions.html) — pages 106–106
+  - [Key design considerations](sections/designing-for-cycling/4-3-2-key-design-considerations.html) — pages 106–114
+  - [Cycle lanes at priority junctions (TL411)](sections/designing-for-cycling/4-3-4-cycle-lanes-at-priority-junctions-tl411.html) — pages 114–114
+  - [Mixed Traffic Priority Junctions](sections/designing-for-cycling/4-3-5-mixed-traffic-priority-junctions.html) — pages 114–115
+  - [Entrances & Driveways](sections/designing-for-cycling/4-3-6-entrances-driveways.html) — pages 115–117
+  - [Signal-controlled Junctions](sections/designing-for-cycling/4-4-signal-controlled-junctions.html) — pages 118–118
+  - [Introduction](sections/designing-for-cycling/4-4-1-introduction.html) — pages 118–118
+  - [Main requirements for signal-controlled junctions](sections/designing-for-cycling/4-4-2-main-requirements-for-signal-controlled-junctions.html) — pages 118–119
+  - [Protected Junctions](sections/designing-for-cycling/4-4-3-protected-junctions.html) — pages 119–127
+  - [Other signal-controlled junction arrangements](sections/designing-for-cycling/4-4-4-other-signal-controlled-junction-arrangements.html) — pages 127–133
+  - [Traffic Signal Operations and Components](sections/designing-for-cycling/4-4-5-traffic-signal-operations-and-components.html) — pages 133–140
+  - [Crossings](sections/designing-for-cycling/4-5-crossings.html) — pages 141–141
+  - [Introduction](sections/designing-for-cycling/4-5-1-introduction.html) — pages 141–142
+  - [Crossing selection](sections/designing-for-cycling/4-5-2-crossing-selection.html) — pages 142–144
+  - [Uncontrolled crossing (TL601, TL602)](sections/designing-for-cycling/4-5-3-uncontrolled-crossing-tl601-tl602.html) — pages 144–144
+  - [Cycle priority crossing (TL603)](sections/designing-for-cycling/4-5-4-cycle-priority-crossing-tl603.html) — pages 144–145
+  - [Zebra crossings](sections/designing-for-cycling/4-5-5-zebra-crossings.html) — pages 145–147
+  - [Signal-controlled crossings](sections/designing-for-cycling/4-5-6-signal-controlled-crossings.html) — pages 147–149
+  - [Provision for right-turning cyclists](sections/designing-for-cycling/4-5-7-provision-for-right-turning-cyclists.html) — pages 149–151
+  - [Grade separated crossings](sections/designing-for-cycling/4-5-8-grade-separated-crossings.html) — pages 151–155
+  - [Roundabouts](sections/designing-for-cycling/4-6-roundabouts.html) — pages 156–156
+  - [Design Principles](sections/designing-for-cycling/4-6-3-design-principles.html) — pages 156–156
+  - [Introduction](sections/designing-for-cycling/4-6-1-introduction.html) — pages 156–156
+  - [Roundabout Types](sections/designing-for-cycling/4-6-2-roundabout-types.html) — pages 156–157
+  - [Improving Existing Roundabouts](sections/designing-for-cycling/4-6-4-improving-existing-roundabouts.html) — pages 157–158
+  - [Roundabouts with Protected Space for Cycling](sections/designing-for-cycling/4-6-5-roundabouts-with-protected-space-for-cycling.html) — pages 158–161
+  - [Signal-controlled roundabouts](sections/designing-for-cycling/4-6-6-signal-controlled-roundabouts.html) — pages 161–162
+  - [Roundabouts for cycling in mixed traffic (TL704)](sections/designing-for-cycling/4-6-7-roundabouts-for-cycling-in-mixed-traffic-tl704.html) — pages 162–163
+- [Implementation & Maintenance](sections/implementation-maintenance/) — pages 163–183
+  - [Implementation & Maintenance](sections/implementation-maintenance/overview.html) — pages 163–163
+  - [Construction Elements](sections/implementation-maintenance/5-2-construction-elements.html) — pages 164–164
+  - [Sub-grade (formation)](sections/implementation-maintenance/5-2-1-sub-grade-formation.html) — pages 164–165
+  - [Traffic Loading](sections/implementation-maintenance/5-2-2-traffic-loading.html) — pages 165–165
+  - [Pavement Type](sections/implementation-maintenance/5-2-3-pavement-type.html) — pages 165–166
+  - [Coloured Surfacing](sections/implementation-maintenance/5-2-4-coloured-surfacing.html) — pages 166–167
+  - [Laying Materials](sections/implementation-maintenance/5-2-5-laying-materials.html) — pages 167–167
+  - [Edges and Verges](sections/implementation-maintenance/5-2-6-edges-and-verges.html) — pages 167–167
+  - [Drainage](sections/implementation-maintenance/5-2-7-drainage.html) — pages 167–169
+  - [Sustainable Urban Drainage Systems](sections/implementation-maintenance/5-2-8-sustainable-urban-drainage-systems.html) — pages 169–170
+  - [Maintenance](sections/implementation-maintenance/5-3-maintenance.html) — pages 171–171
+  - [Design for Maintenance](sections/implementation-maintenance/5-3-1-design-for-maintenance.html) — pages 171–172
+  - [Maintenance Type](sections/implementation-maintenance/5-3-2-maintenance-type.html) — pages 172–173
+  - [Winter Maintenance](sections/implementation-maintenance/5-3-3-winter-maintenance.html) — pages 173–173
+  - [Fault Reporting](sections/implementation-maintenance/5-3-5-fault-reporting.html) — pages 173–173
+  - [Inspections](sections/implementation-maintenance/5-3-4-inspections.html) — pages 173–173
+  - [Public Lighting](sections/implementation-maintenance/5-4-public-lighting.html) — pages 174–174
+  - [Introduction](sections/implementation-maintenance/5-4-1-introduction.html) — pages 174–174
+  - [Key Issues to be Considered](sections/implementation-maintenance/5-4-3-key-issues-to-be-considered.html) — pages 174–174
+  - [Design Objectives](sections/implementation-maintenance/5-4-2-design-objectives.html) — pages 174–176
+  - [Design Guidelines](sections/implementation-maintenance/5-4-4-design-guidelines.html) — pages 176–176
+  - [Signage & Wayfinding](sections/implementation-maintenance/5-5-signage-wayfinding.html) — pages 177–177
+  - [Warning Signs](sections/implementation-maintenance/5-5-4-warning-signs.html) — pages 177–177
+  - [Introduction](sections/implementation-maintenance/5-5-1-introduction.html) — pages 177–177
+  - [Direction signs](sections/implementation-maintenance/5-5-5-direction-signs.html) — pages 177–177
+  - [Road markings](sections/implementation-maintenance/5-5-3-road-markings.html) — pages 177–177
+  - [Regulatory signs](sections/implementation-maintenance/5-5-2-regulatory-signs.html) — pages 177–178
+  - [Sign Positioning](sections/implementation-maintenance/5-5-6-sign-positioning.html) — pages 178–178
+  - [Wayfinding strategies](sections/implementation-maintenance/5-5-7-wayfinding-strategies.html) — pages 178–180
+  - [Signing roadworks and temporary diversions](sections/implementation-maintenance/5-5-8-signing-roadworks-and-temporary-diversions.html) — pages 180–181
+  - [Information totems](sections/implementation-maintenance/5-5-9-information-totems.html) — pages 181–182
+  - [Irish Language Signage Requirements](sections/implementation-maintenance/5-5-10-irish-language-signage-requirements.html) — pages 182–183
+- [Cycle Parking](sections/cycle-parking/) — pages 183–183
+  - [Cycle Parking](sections/cycle-parking/overview.html) — pages 183–183
+- [Design Principles](sections/6-2-design-principles/) — pages 184–184
+  - [Design Principles](sections/6-2-design-principles/overview.html) — pages 184–184
+- [Universal Access](sections/6-3-universal-access/) — pages 185–185
+  - [Universal Access](sections/6-3-universal-access/overview.html) — pages 185–185
+- [Locating On-Street Short Stay Parking](sections/6-4-locating-on-street-short-stay-parking/) — pages 186–186
+  - [Locating On-Street Short Stay Parking](sections/6-4-locating-on-street-short-stay-parking/overview.html) — pages 186–186
+- [Types of Equipment and Layout](sections/6-5-types-of-equipment-and-layout/) — pages 187–193
+  - [Types of Equipment and Layout](sections/6-5-types-of-equipment-and-layout/overview.html) — pages 187–189
+  - [Sheffield stand or hoop](sections/6-5-types-of-equipment-and-layout/6-5-1-sheffield-stand-or-hoop.html) — pages 189–190
+  - [Cycle Lockers](sections/6-5-types-of-equipment-and-layout/6-5-3-cycle-lockers.html) — pages 190–191
+  - [Cycle Hangars or Bunkers](sections/6-5-types-of-equipment-and-layout/6-5-4-cycle-hangars-or-bunkers.html) — pages 191–192
+  - [Summary of Parking Layout Dimensions](sections/6-5-types-of-equipment-and-layout/6-5-5-summary-of-parking-layout-dimensions.html) — pages 192–193
+- [Cycle Hubs](sections/6-7-cycle-hubs/) — pages 194–195
+  - [Cycle Hubs](sections/6-7-cycle-hubs/overview.html) — pages 194–195
+- [Quantity](sections/6-10-quantity/) — pages 196–196
+  - [Quantity](sections/6-10-quantity/overview.html) — pages 196–196
+- [Temporary Cycle Parking](sections/6-12-temporary-cycle-parking/) — pages 197–200
+  - [Temporary Cycle Parking](sections/6-12-temporary-cycle-parking/overview.html) — pages 197–200
+- [Appendix](sections/appendix/) — pages 200–202
+  - [Appendix](sections/appendix/overview.html) — pages 200–202
+- [TL101 Standard Cycle Track](sections/tl101-standard-cycle-track/) — pages 203–204
+  - [TL101 Standard Cycle Track](sections/tl101-standard-cycle-track/overview.html) — pages 203–204
+- [TL102 Stepped Cycle Track](sections/tl102-stepped-cycle-track/) — pages 204–205
+  - [TL102 Stepped Cycle Track](sections/tl102-stepped-cycle-track/overview.html) — pages 204–205
+- [TL103 Protected Cycle Lane](sections/tl103-protected-cycle-lane/) — pages 205–206
+  - [TL103 Protected Cycle Lane](sections/tl103-protected-cycle-lane/overview.html) — pages 205–206
+- [TL104 Mandatory Cycle Lane](sections/tl104-mandatory-cycle-lane/) — pages 206–207
+  - [TL104 Mandatory Cycle Lane](sections/tl104-mandatory-cycle-lane/overview.html) — pages 206–207
+- [TL105 Mixed Traffic](sections/tl105-mixed-traffic/) — pages 207–208
+  - [TL105 Mixed Traffic](sections/tl105-mixed-traffic/overview.html) — pages 207–208
+- [TL106 Shared Active Travel Facility / Greenway](sections/tl106-shared-active-travel-facility-greenway/) — pages 208–209
+  - [TL106 Shared Active Travel Facility / Greenway](sections/tl106-shared-active-travel-facility-greenway/overview.html) — pages 208–209
+- [TL107 Two-way Cycle Track](sections/tl107-two-way-cycle-track/) — pages 209–210
+  - [TL107 Two-way Cycle Track](sections/tl107-two-way-cycle-track/overview.html) — pages 209–210
+- [TL108 Contraflow Cycle Track](sections/tl108-contraflow-cycle-track/) — pages 210–211
+  - [TL108 Contraflow Cycle Track](sections/tl108-contraflow-cycle-track/overview.html) — pages 210–211
+- [TL109 Contraflow Cycle Lane](sections/tl109-contraflow-cycle-lane/) — pages 211–212
+  - [TL109 Contraflow Cycle Lane](sections/tl109-contraflow-cycle-lane/overview.html) — pages 211–212
+- [TL110 Contraflow cycling on shared streets](sections/tl110-contraflow-cycling-on-shared-streets/) — pages 212–213
+  - [TL110 Contraflow cycling on shared streets](sections/tl110-contraflow-cycling-on-shared-streets/overview.html) — pages 212–213
+- [TL111 Cycle Track Behind Parking/Loading Bay](sections/tl111-cycle-track-behind-parking-loading-bay/) — pages 213–214
+  - [TL111 Cycle Track Behind Parking/Loading Bay](sections/tl111-cycle-track-behind-parking-loading-bay/overview.html) — pages 213–214
+- [TL112 Cycle Track behind Loading Island](sections/tl112-cycle-track-behind-loading-island/) — pages 214–215
+  - [TL112 Cycle Track behind Loading Island](sections/tl112-cycle-track-behind-loading-island/overview.html) — pages 214–215
+- [TL113 Cycle Track behind in-line Loading Bay](sections/tl113-cycle-track-behind-in-line-loading-bay/) — pages 215–217
+  - [TL113 Cycle Track behind in-line Loading Bay](sections/tl113-cycle-track-behind-in-line-loading-bay/overview.html) — pages 215–217
+- [TL114 Cycle Lane behind Parking/Loading Bay](sections/tl114-cycle-lane-behind-parking-loading-bay/) — pages 217–219
+  - [TL114 Cycle Lane behind Parking/Loading Bay](sections/tl114-cycle-lane-behind-parking-loading-bay/overview.html) — pages 217–219
+- [TL201A Island Bus Stop – One-way cycle facility](sections/tl201a-island-bus-stop-one-way-cycle-facility/) — pages 220–220
+  - [TL201A Island Bus Stop – One-way cycle facility](sections/tl201a-island-bus-stop-one-way-cycle-facility/overview.html) — pages 220–220
+- [TL201B Island Bus Stop – Two-way cycle facility](sections/tl201b-island-bus-stop-two-way-cycle-facility/) — pages 221–221
+  - [TL201B Island Bus Stop – Two-way cycle facility](sections/tl201b-island-bus-stop-two-way-cycle-facility/overview.html) — pages 221–221
+- [TL202A Shared Bus Stop Landing Zone – One-way cycle facility](sections/tl202a-shared-bus-stop-landing-zone-one-way-cycle-facility/) — pages 222–222
+  - [TL202A Shared Bus Stop Landing Zone – One-way cycle facility](sections/tl202a-shared-bus-stop-landing-zone-one-way-cycle-facility/overview.html) — pages 222–222
+- [TL202B Shared Bus Stop Landing Zone – Two-way cycle facility](sections/tl202b-shared-bus-stop-landing-zone-two-way-cycle-facility/) — pages 223–223
+  - [TL202B Shared Bus Stop Landing Zone – Two-way cycle facility](sections/tl202b-shared-bus-stop-landing-zone-two-way-cycle-facility/overview.html) — pages 223–223
+- [TL203A Island Bus Stop with Bus Layby – One-way cycle facility](sections/tl203a-island-bus-stop-with-bus-layby-one-way-cycle-facility/) — pages 224–224
+  - [TL203A Island Bus Stop with Bus Layby – One-way cycle facility](sections/tl203a-island-bus-stop-with-bus-layby-one-way-cycle-facility/overview.html) — pages 224–224
+- [TL203B Island Bus Stop with Bus Layby – Two-way cycle facility](sections/tl203b-island-bus-stop-with-bus-layby-two-way-cycle-facility/) — pages 225–225
+  - [TL203B Island Bus Stop with Bus Layby – Two-way cycle facility](sections/tl203b-island-bus-stop-with-bus-layby-two-way-cycle-facility/overview.html) — pages 225–225
+- [TL204 Cycle Lane & In-lineBus Stop](sections/tl204-cycle-lane-in-linebus-stop/) — pages 226–226
+  - [TL204 Cycle Lane & In-lineBus Stop](sections/tl204-cycle-lane-in-linebus-stop/overview.html) — pages 226–226
+- [TL205A Reduced-width Island Bus Stop – One-way cycle facility](sections/tl205a-reduced-width-island-bus-stop-one-way-cycle-facility/) — pages 227–227
+  - [TL205A Reduced-width Island Bus Stop – One-way cycle facility](sections/tl205a-reduced-width-island-bus-stop-one-way-cycle-facility/overview.html) — pages 227–227
+- [TL205B Reduced-width Island Bus Stop – Two-way cycle facility](sections/tl205b-reduced-width-island-bus-stop-two-way-cycle-facility/) — pages 228–228
+  - [TL205B Reduced-width Island Bus Stop – Two-way cycle facility](sections/tl205b-reduced-width-island-bus-stop-two-way-cycle-facility/overview.html) — pages 228–228
+- [TL206 Combined Footway/Island Bus Stop](sections/tl206-combined-footway-island-bus-stop/) — pages 229–230
+  - [TL206 Combined Footway/Island Bus Stop](sections/tl206-combined-footway-island-bus-stop/overview.html) — pages 229–230
+- [TL207 Island Bus Stop adjacent to Shared Path](sections/tl207-island-bus-stop-adjacent-to-shared-path/) — pages 230–231
+  - [TL207 Island Bus Stop adjacent to Shared Path](sections/tl207-island-bus-stop-adjacent-to-shared-path/overview.html) — pages 230–231
+- [TL208 Reduced-width Island Bus Stop adjacent to Shared Path](sections/tl208-reduced-width-island-bus-stop-adjacent-to-shared-path/) — pages 231–232
+  - [TL208 Reduced-width Island Bus Stop adjacent to Shared Path](sections/tl208-reduced-width-island-bus-stop-adjacent-to-shared-path/overview.html) — pages 231–232
+- [TL209 Shared Bus Stop Landing Zone adjacent to Shared Path](sections/tl209-shared-bus-stop-landing-zone-adjacent-to-shared-path/) — pages 232–232
+  - [TL209 Shared Bus Stop Landing Zone adjacent to Shared Path](sections/tl209-shared-bus-stop-landing-zone-adjacent-to-shared-path/overview.html) — pages 232–232
+- [TL301 Shifting Bicycles to Right](sections/tl301-shifting-bicycles-to-right/) — pages 233–236
+  - [TL301 Shifting Bicycles to Right](sections/tl301-shifting-bicycles-to-right/overview.html) — pages 233–236
+- [TL302 Transition to Mixed Traffic](sections/tl302-transition-to-mixed-traffic/) — pages 236–236
+  - [TL302 Transition to Mixed Traffic](sections/tl302-transition-to-mixed-traffic/overview.html) — pages 236–236
+- [TL401 One-way Cycle Track Crossing Side Road with Priority - Full Set Back](sections/tl401-one-way-cycle-track-crossing-side-road-with-priority-full-set-back/) — pages 237–239
+  - [TL401 One-way Cycle Track Crossing Side Road with Priority - Full Set Back](sections/tl401-one-way-cycle-track-crossing-side-road-with-priority-full-set-back/overview.html) — pages 237–239
+- [TL402 One-way Cycle Track Crossing Side Road with Priority - Partial Set Back](sections/tl402-one-way-cycle-track-crossing-side-road-with-priority-partial-set-back/) — pages 239–240
+  - [TL402 One-way Cycle Track Crossing Side Road with Priority - Partial Set Back](sections/tl402-one-way-cycle-track-crossing-side-road-with-priority-partial-set-back/overview.html) — pages 239–240
+- [TL403 One-way Cycle Track Crossing Side Road with Priority - No Set Back](sections/tl403-one-way-cycle-track-crossing-side-road-with-priority-no-set-back/) — pages 240–241
+  - [TL403 One-way Cycle Track Crossing Side Road with Priority - No Set Back](sections/tl403-one-way-cycle-track-crossing-side-road-with-priority-no-set-back/overview.html) — pages 240–241
+- [TL404 One-way Cycle Track Crossing Side Road without Priority - Full Set Back](sections/tl404-one-way-cycle-track-crossing-side-road-without-priority-full-set-back/) — pages 241–242
+  - [TL404 One-way Cycle Track Crossing Side Road without Priority - Full Set Back](sections/tl404-one-way-cycle-track-crossing-side-road-without-priority-full-set-back/overview.html) — pages 241–242
+- [TL405 Stepped Cycle Track Crossing Side Road with Priority](sections/tl405-stepped-cycle-track-crossing-side-road-with-priority/) — pages 242–244
+  - [TL405 Stepped Cycle Track Crossing Side Road with Priority](sections/tl405-stepped-cycle-track-crossing-side-road-with-priority/overview.html) — pages 242–244
+- [TL406 Protected Priority Junction](sections/tl406-protected-priority-junction/) — pages 244–245
+  - [TL406 Protected Priority Junction](sections/tl406-protected-priority-junction/overview.html) — pages 244–245
+- [TL407 Two-way Cycle Track Crossing Side Road with Priority - Full Set Back](sections/tl407-two-way-cycle-track-crossing-side-road-with-priority-full-set-back/) — pages 245–246
+  - [TL407 Two-way Cycle Track Crossing Side Road with Priority - Full Set Back](sections/tl407-two-way-cycle-track-crossing-side-road-with-priority-full-set-back/overview.html) — pages 245–246
+- [TL408 Two-Way Cycle Track Crossing Side Road with Priority - Partial Set Back](sections/tl408-two-way-cycle-track-crossing-side-road-with-priority-partial-set-back/) — pages 246–247
+  - [TL408 Two-Way Cycle Track Crossing Side Road with Priority - Partial Set Back](sections/tl408-two-way-cycle-track-crossing-side-road-with-priority-partial-set-back/overview.html) — pages 246–247
+- [TL409 Two-Way Cycle Track Crossing Side Road with Priority - No Set Back](sections/tl409-two-way-cycle-track-crossing-side-road-with-priority-no-set-back/) — pages 247–248
+  - [TL409 Two-Way Cycle Track Crossing Side Road with Priority - No Set Back](sections/tl409-two-way-cycle-track-crossing-side-road-with-priority-no-set-back/overview.html) — pages 247–248
+- [TL410 Two-way cycle track crossing side road without priority - Full Set Back](sections/tl410-two-way-cycle-track-crossing-side-road-without-priority-full-set-back/) — pages 248–249
+  - [TL410 Two-way cycle track crossing side road without priority - Full Set Back](sections/tl410-two-way-cycle-track-crossing-side-road-without-priority-full-set-back/overview.html) — pages 248–249
+- [TL411 Cycle Lane crossing side road](sections/tl411-cycle-lane-crossing-side-road/) — pages 249–251
+  - [TL411 Cycle Lane crossing side road](sections/tl411-cycle-lane-crossing-side-road/overview.html) — pages 249–251
+- [TL412 One-way cycle track crossing side road without priority - partial set back](sections/tl412-one-way-cycle-track-crossing-side-road-without-priority-partial-set-back/) — pages 251–252
+  - [TL412 One-way cycle track crossing side road without priority - partial set back](sections/tl412-one-way-cycle-track-crossing-side-road-without-priority-partial-set-back/overview.html) — pages 251–252
+- [TL413 Two-way cycle track crossing side road without priority - Partial Set Back](sections/tl413-two-way-cycle-track-crossing-side-road-without-priority-partial-set-back/) — pages 252–253
+  - [TL413 Two-way cycle track crossing side road without priority - Partial Set Back](sections/tl413-two-way-cycle-track-crossing-side-road-without-priority-partial-set-back/overview.html) — pages 252–253
+- [TL414 Two-way Cycle Track crossing side road without priority - No Set Back](sections/tl414-two-way-cycle-track-crossing-side-road-without-priority-no-set-back/) — pages 253–253
+  - [TL414 Two-way Cycle Track crossing side road without priority - No Set Back](sections/tl414-two-way-cycle-track-crossing-side-road-without-priority-no-set-back/overview.html) — pages 253–253
+- [TL501A Protected Junction](sections/tl501a-protected-junction/) — pages 254–257
+  - [TL501A Protected Junction](sections/tl501a-protected-junction/overview.html) — pages 254–257
+- [TL501B Protected Junction - Constrained Layout](sections/tl501b-protected-junction-constrained-layout/) — pages 257–258
+  - [TL501B Protected Junction - Constrained Layout](sections/tl501b-protected-junction-constrained-layout/overview.html) — pages 257–258
+- [TL502 Protected Junction - CYCLOPS Layout](sections/tl502-protected-junction-cyclops-layout/) — pages 258–261
+  - [TL502 Protected Junction - CYCLOPS Layout](sections/tl502-protected-junction-cyclops-layout/overview.html) — pages 258–261
+- [TL503 Protected Junction - Full Signal Control](sections/tl503-protected-junction-full-signal-control/) — pages 261–264
+  - [TL503 Protected Junction - Full Signal Control](sections/tl503-protected-junction-full-signal-control/overview.html) — pages 261–264
+- [TL504A Protected T-Junction](sections/tl504a-protected-t-junction/) — pages 264–267
+  - [TL504A Protected T-Junction](sections/tl504a-protected-t-junction/overview.html) — pages 264–267
+- [TL504B Protected T-Junction - Constrained Layout](sections/tl504b-protected-t-junction-constrained-layout/) — pages 267–268
+  - [TL504B Protected T-Junction - Constrained Layout](sections/tl504b-protected-t-junction-constrained-layout/overview.html) — pages 267–268
+- [TL505 Protected T-Junction - Full Signal Control](sections/tl505-protected-t-junction-full-signal-control/) — pages 268–270
+  - [TL505 Protected T-Junction - Full Signal Control](sections/tl505-protected-t-junction-full-signal-control/overview.html) — pages 268–270
+- [TL506 Signal-Controlled Junction incorporating Toucan Crossings](sections/tl506-signal-controlled-junction-incorporating-toucan-crossings/) — pages 270–271
+  - [TL506 Signal-Controlled Junction incorporating Toucan Crossings](sections/tl506-signal-controlled-junction-incorporating-toucan-crossings/overview.html) — pages 270–271
+- [TL507 Two-Stage Right-Turn](sections/tl507-two-stage-right-turn/) — pages 271–272
+  - [TL507 Two-Stage Right-Turn](sections/tl507-two-stage-right-turn/overview.html) — pages 271–272
+- [TL508 Advanced Stop Lines (ASLs)](sections/tl508-advanced-stop-lines-asls/) — pages 272–273
+  - [TL508 Advanced Stop Lines (ASLs)](sections/tl508-advanced-stop-lines-asls/overview.html) — pages 272–273
+- [TL509 Cycle Streaming Lanes (legacy junctions only)](sections/tl509-cycle-streaming-lanes-legacy-junctions-only/) — pages 273–274
+  - [TL509 Cycle Streaming Lanes (legacy junctions only)](sections/tl509-cycle-streaming-lanes-legacy-junctions-only/overview.html) — pages 273–274
+- [TL601 Segregated Uncontrolled Crossing](sections/tl601-segregated-uncontrolled-crossing/) — pages 275–276
+  - [TL601 Segregated Uncontrolled Crossing](sections/tl601-segregated-uncontrolled-crossing/overview.html) — pages 275–276
+- [TL602 Shared Uncontrolled Crossing](sections/tl602-shared-uncontrolled-crossing/) — pages 276–279
+  - [TL602 Shared Uncontrolled Crossing](sections/tl602-shared-uncontrolled-crossing/overview.html) — pages 276–279
+- [TL603 Cycle Priority Crossing](sections/tl603-cycle-priority-crossing/) — pages 279–280
+  - [TL603 Cycle Priority Crossing](sections/tl603-cycle-priority-crossing/overview.html) — pages 279–280
+- [TL604 Parallel Zebra Crossing](sections/tl604-parallel-zebra-crossing/) — pages 280–281
+  - [TL604 Parallel Zebra Crossing](sections/tl604-parallel-zebra-crossing/overview.html) — pages 280–281
+- [TL605 Combined Zebra Crossing](sections/tl605-combined-zebra-crossing/) — pages 281–282
+  - [TL605 Combined Zebra Crossing](sections/tl605-combined-zebra-crossing/overview.html) — pages 281–282
+- [TL606 Signalised Parallel Crossing](sections/tl606-signalised-parallel-crossing/) — pages 282–285
+  - [TL606 Signalised Parallel Crossing](sections/tl606-signalised-parallel-crossing/overview.html) — pages 282–285
+- [TL607 Toucan Crossing](sections/tl607-toucan-crossing/) — pages 285–288
+  - [TL607 Toucan Crossing](sections/tl607-toucan-crossing/overview.html) — pages 285–288
+- [TL608 Signalised Cycle Crossing](sections/tl608-signalised-cycle-crossing/) — pages 288–288
+  - [TL608 Signalised Cycle Crossing](sections/tl608-signalised-cycle-crossing/overview.html) — pages 288–288
+- [TL701 Protected Roundabout with Cycle Priority](sections/tl701-protected-roundabout-with-cycle-priority/) — pages 289–292
+  - [TL701 Protected Roundabout with Cycle Priority](sections/tl701-protected-roundabout-with-cycle-priority/overview.html) — pages 289–292
+- [TL702 Protected Roundabout without Cycle Priority](sections/tl702-protected-roundabout-without-cycle-priority/) — pages 292–295
+  - [TL702 Protected Roundabout without Cycle Priority](sections/tl702-protected-roundabout-without-cycle-priority/overview.html) — pages 292–295
+- [TL703 Segregated Roundabout with Shared Active Travel Facilities](sections/tl703-segregated-roundabout-with-shared-active-travel-facilities/) — pages 295–296
+  - [TL703 Segregated Roundabout with Shared Active Travel Facilities](sections/tl703-segregated-roundabout-with-shared-active-travel-facilities/overview.html) — pages 295–296
+- [TL704 Compact Roundabout with Mixed Traffic](sections/tl704-compact-roundabout-with-mixed-traffic/) — pages 296–299
+  - [TL704 Compact Roundabout with Mixed Traffic](sections/tl704-compact-roundabout-with-mixed-traffic/overview.html) — pages 296–299
+- [TL705 Signal-Controlled Roundabout with Integrated Crossings](sections/tl705-signal-controlled-roundabout-with-integrated-crossings/) — pages 299–300
+  - [TL705 Signal-Controlled Roundabout with Integrated Crossings](sections/tl705-signal-controlled-roundabout-with-integrated-crossings/overview.html) — pages 299–300
+- [TL706 Signal-Controlled Roundabout with Hold the Left Arrangement](sections/tl706-signal-controlled-roundabout-with-hold-the-left-arrangement/) — pages 300–301
+  - [TL706 Signal-Controlled Roundabout with Hold the Left Arrangement](sections/tl706-signal-controlled-roundabout-with-hold-the-left-arrangement/overview.html) — pages 300–301
