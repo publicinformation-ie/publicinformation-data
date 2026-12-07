@@ -1,5 +1,5 @@
 {
-  "model": "deepseek-v4-flash",
+  "model": "deepseek-v4.1-flash",
   "rows": [
     {
       "action_id": "climate-action-plan-2025-annex-of-actions#JT/25/2",
@@ -161,7 +161,11 @@
       "status": "Delayed",
       "action_text": "Support the restoration and rehabilitation of degraded peatlands",
       "progress_text_clean": "Ecological Reports including recommendations for action complete for 12 wetland sites (316.25Ha). 9 of these sites are undergoing hydrological assessment and plans for technically feasible restoration measures, due Q2 2026. New timeline for 500Ha, end 2026. Restoration plans in development for 19 fen sites. Due Q4 2026. Restoration works completed for one cutover raised bog site (13.5 Ha).",
-      "expected": null
+      "expected": {
+        "start": "2026-01-01",
+        "end": "2026-12-31",
+        "precision": "year"
+      }
     },
     {
       "action_id": "climate-action-plan-2025-annex-of-actions#LU/25/7",
