@@ -202,6 +202,26 @@ def _gateway_row(cell, records):
             _money(sum(o["allowance"] for o in reported)), len(reported)]
 
 
+def _allowance_lines(by_key, files, cheaper_on_list):
+    """What each file drew from the Go plan, over the criterion 1 files."""
+    pairs = list(_ok_pairs(by_key, files, ("haiku", "new", 1), ("deepseek", "new", 1)))
+    means = []
+    for side in (1, 2):
+        draws = [sum((c["usage"].get("opencode") or {}).get("allowance", float("nan"))
+                     for c in pair[side]["calls"]) for pair in pairs]
+        means.append(_mean(draws))
+    haiku, deepseek = means
+    if haiku is None or haiku != haiku or deepseek != deepseek:
+        return []
+    lines = ["", f"**Drawn from the OpenCode Go plan** (`allowance`, mean per file, same "
+             f"files as criterion 1): Haiku {_money(haiku)}, deepseek {_money(deepseek)}."]
+    if (haiku < deepseek) != cheaper_on_list:
+        lines.append("This **contradicts criterion 1**, which compares list prices: "
+                     f"on the plan, Haiku is the {'cheaper' if haiku < deepseek else 'dearer'} "
+                     "model.")
+    return lines
+
+
 def _difference_table(by_key, files, comparisons):
     rows = []
     for title, side_a, side_b in comparisons:
@@ -265,6 +285,7 @@ def render(records: list[dict], files: list[dict], prices: dict,
     else:
         out.append(f"\nCriterion 3 on run 2 against run 2: "
                    f"{'holds' if decision['stable'] else 'does not hold'}.")
+    out += _allowance_lines(by_key, files, criteria[1]["passed"])
     out += ["", *_criterion_lines(criteria)]
 
     out += ["## Cells", "", "One column per model, prompt and run. Costs are at "

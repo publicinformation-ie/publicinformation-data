@@ -20,6 +20,10 @@ _PHRASES = {
     "resolved": _CARRIED, "noted": ("carried", "not_recorded"),
     "deferred": ("deferred",), "withdrawn": ("withdrawn",),
 }
+# "carried out/forward/over" is not a decision; "carried on" only with vote wording
+_NOT_A_DECISION = {"out", "forward", "over"}
+_CARRIED_ON = {("the", "proposal"), ("the", "casting"), ("a", "show"), ("a", "vote")}
+_NO_SECONDER = {"", "null", "none", "n a", "not recorded", "not stated", "unknown"}
 _NOT_CONSIDERED = {("not", "considered"), ("not", "moved"), ("not", "reached")}
 _VAGUE = re.compile(
     r"^(this|it|same|which|the (motion|matter|report|above))( was| is)?( unanimously)? "
@@ -100,6 +104,11 @@ def _supported_statuses(words: list[str]) -> list[tuple]:
     """For each decision phrase in `words`, the statuses it supports."""
     found = []
     for i, word in enumerate(words):
+        if word == "carried" and words[i + 1:i + 2]:
+            follows = words[i + 1]
+            if follows in _NOT_A_DECISION or (
+                    follows == "on" and tuple(words[i + 2:i + 4]) not in _CARRIED_ON):
+                continue
         if word == "carried" and i and words[i - 1] == "not":
             found.append(("not_carried",))
         elif word in _PHRASES:
@@ -145,7 +154,8 @@ def check_motions(motions: list[dict], text: str) -> list[dict]:
 def count_gap(motions: list[dict], text: str) -> int:
     """"seconded" in the minutes minus extracted motions that have a seconder."""
     body = _FORM_LINE.sub(" ", (text or "").lower())
-    with_seconder = sum(1 for m in motions if str(m.get("seconder") or "").strip())
+    with_seconder = sum(1 for m in motions
+                        if " ".join(tokens(m.get("seconder"))) not in _NO_SECONDER)
     return len(re.findall(r"\bseconded\b", body)) - with_seconder
 
 
