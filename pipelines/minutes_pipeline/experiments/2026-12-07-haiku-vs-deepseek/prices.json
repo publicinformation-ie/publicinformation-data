@@ -1,0 +1,102 @@
+{
+ "fetched_at": "2026-12-07T21:17:53.514048+00:00",
+ "models": {
+  "deepseek-v4.1-flash": {
+   "text": {
+    "input": {
+     "price": 0.15,
+     "cache": {
+      "read": 0.003
+     }
+    },
+    "output": {
+     "price": 0.6
+    }
+   },
+   "multipliers": [
+    {
+     "when": {
+      "utc_days": {
+       "in": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+       ]
+      },
+      "any": [
+       {
+        "all": [
+         {
+          "utc_hours": {
+           "gte": "01:00"
+          }
+         },
+         {
+          "utc_hours": {
+           "lt": "04:00"
+          }
+         }
+        ]
+       },
+       {
+        "all": [
+         {
+          "utc_hours": {
+           "gte": "06:00"
+          }
+         },
+         {
+          "utc_hours": {
+           "lt": "10:00"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "factor": 2
+    }
+   ]
+  },
+  "claude-haiku-5-5": {
+   "text": {
+    "input": {
+     "price": 0.1,
+     "cache": {
+      "read": 0.01,
+      "write": 0.125
+     },
+     "overrides": [
+      {
+       "when": {
+        "context": {
+         "gt": 100000
+        }
+       },
+       "price": 0.5,
+       "cache": {
+        "read": 0.05,
+        "write": 0.625
+       }
+      }
+     ]
+    },
+    "output": {
+     "price": 0.5,
+     "overrides": [
+      {
+       "when": {
+        "context": {
+         "gt": 100000
+        }
+       },
+       "price": 2.5
+      }
+     ]
+    }
+   }
+  }
+ }
+}
