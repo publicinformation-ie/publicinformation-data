@@ -158,3 +158,12 @@ def test_report_has_required_sections():
 def test_report_on_an_incomplete_run_says_no_decision():
     md = report.render(_records()[:7], FILES, PRICES)
     assert "No decision" in md and "7 of 180" in md
+
+
+def test_report_shows_the_gateway_list_cost_and_allowance():
+    def change(record):
+        record["calls"][0]["usage"]["opencode"] = {"list_cost": 0.001,
+                                                   "allowance": 0.004}
+    md = report.render(_records(change=change), FILES, PRICES)
+    assert "| haiku new/1 | $0.030000 | $0.120000 |" in md
+    assert "not returned" in report.render(_records(), FILES, PRICES)

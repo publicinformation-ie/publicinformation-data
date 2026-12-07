@@ -14,8 +14,8 @@ HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE)]
 
 from checks import check_motions, count_gap, differences, match  # noqa: E402
-from run_arms import (ARMS, MODELS, PRODUCTION_MODEL, call_cost,  # noqa: E402
-                      load_results, peak_factor)
+from run_arms import (ARMS, MODELS, PRODUCTION_MODEL, cached_tokens,  # noqa: E402
+                      call_cost, load_results, peak_factor, written_tokens)
 
 GROUPS = ("new_meath", "existing_meath", "other")
 CELLS = [(model, prompt, run) for model in MODELS for prompt, run in ARMS]
@@ -161,11 +161,6 @@ def _usage_total(records, read):
     return sum(read(c["usage"] or {}) or 0 for r in records for c in r["calls"])
 
 
-def _cached(usage):
-    cached = (usage.get("prompt_tokens_details") or {}).get("cached_tokens")
-    return usage.get("prompt_cache_hit_tokens") if cached is None else cached
-
-
 def _reasoning(usage):
     return (usage.get("completion_tokens_details") or {}).get("reasoning_tokens")
 
@@ -194,6 +189,17 @@ def _cell_stats(records, texts, prices) -> dict:
         "Mean absolute count gap": _number(gaps["mean_abs"]),
         "Files with gap of 2 or more": gaps["files_2_plus"],
     }
+
+
+def _gateway_row(cell, records):
+    reported = [c["usage"]["opencode"] for r in records
+                if (r["model_key"], r["prompt_key"], r["run"]) == cell
+                for c in r["calls"] if (c["usage"] or {}).get("opencode")]
+    if not reported:
+        return [_cell_name(*cell), "not returned", "not returned", 0]
+    return [_cell_name(*cell),
+            _money(sum(o["list_cost"] for o in reported)),
+            _money(sum(o["allowance"] for o in reported)), len(reported)]
 
 
 def _difference_table(by_key, files, comparisons):
@@ -301,21 +307,24 @@ def render(records: list[dict], files: list[dict], prices: dict,
         mine = [r for r in records
                 if (r["model_key"], r["prompt_key"], r["run"]) == cell]
         calls = [c for r in mine for c in r["calls"]]
-        gateway = [float(c["cost"]) for c in calls if c["cost"] is not None]
         rows.append([
             _cell_name(*cell), len(calls),
             _usage_total(mine, lambda u: u.get("prompt_tokens")),
-            _usage_total(mine, _cached),
-            _usage_total(mine, lambda u: u.get("cache_creation_input_tokens")),
+            _usage_total(mine, cached_tokens),
+            _usage_total(mine, written_tokens),
             _usage_total(mine, lambda u: u.get("completion_tokens")),
             _usage_total(mine, _reasoning),
             _money(sum(_cost(r, prices) for r in mine)),
             _money(sum(_cost(r, prices, peak=True) for r in mine)),
-            _money(sum(gateway)) if gateway else "not returned",
         ])
     out += _table(["Cell", "Calls", "Input", "of which cached", "Cache writes",
                    "Output", "of which reasoning", "Cost off-peak",
-                   "Cost with peak multiplier", "Gateway cost field"], rows)
+                   "Cost with peak multiplier"], rows)
+    out += ["What the gateway itself reported on each call (`usage.opencode`). "
+            "`list_cost` checks the figures above; `allowance` is what the call drew "
+            "from the OpenCode Go plan.", ""]
+    out += _table(["Cell", "Gateway list_cost", "Gateway allowance", "Calls reporting"],
+                  [_gateway_row(cell, records) for cell in CELLS])
     c1 = criteria[1]
     out += [f"Criterion 1 files: {c1['haiku']['files']}. Mean cost per file with the "
             f"peak multiplier applied by call time: Haiku "
