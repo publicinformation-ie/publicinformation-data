@@ -62,6 +62,12 @@ This dataset records what a plan or progress report *stated* — the action as p
 | `asi` | String | Avoid / Shift / Improve classification; published only by the Year One and Year Two reports, empty for the others | Yes |
 | `source_page` | Integer | Page number in the source PDF | Yes |
 | `source_ref` | String | Positional reference in the source PDF, for provenance only | Yes |
+| `stated_deadline_start` | Date | Start of the delivery target the latest report states in its Text Update for this action; empty when the report states none | No |
+| `stated_deadline_end` | Date | End of that stated delivery target | No |
+| `stated_deadline_precision` | String | `day`, `month`, `quarter`, `year` or `range`, from the shared deadline parser | No |
+| `stated_deadline_quote` | String | The report sentence the target was read from, verbatim — the evidence for the stated deadline | No |
+
+A stated deadline is read from the latest progress report's Text Update for the action (not from the original plan). It is populated only on that latest observation of an open action. The `stated_deadline_quote` is the exact sentence the target came from. Precision over recall: ambiguous text yields no date, and no date is published unless the quote is a verbatim substring of the update and the label parses through the shared deadline parser.
 
 A plan with zero observations is correct, not missing data — the 2026-2030 plan's first progress report does not exist yet.
 

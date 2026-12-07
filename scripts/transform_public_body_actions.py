@@ -40,11 +40,12 @@ from src.lib.date_parse import PRECISIONS
 RESOLVED_PATH = "pipelines/actions_pipeline/steps/resolve_action_identity/output.json"
 RELATIONSHIPS_PATH = "pipelines/actions_pipeline/steps/extract_relationships/output.json"
 MILESTONES_PATH = "pipelines/actions_pipeline/steps/extract_milestones/output.json"
+STATED_PATH = "pipelines/actions_pipeline/steps/extract_stated_deadlines/output.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
 STATUS_VOCABULARY_PATH = "public/vocabularies/action-status.csv"
 RELATIONSHIP_VOCABULARY_PATH = "public/vocabularies/action-relationship.csv"
 
-OUTPUT_DIR = "public/v3.2.0/public-body-actions"
+OUTPUT_DIR = "public/v3.3.0/public-body-actions"
 LATEST_DIR = "public/latest/public-body-actions"
 TTL_PATH = "public/catalog/dataset-public-body-actions.ttl"
 
@@ -67,11 +68,16 @@ ACTION_FIELDS = [
 # CSVW); JSON-LD keeps them as arrays.
 LIST_FIELDS = {"action_flags"}
 LIST_SEPARATOR = ";"
+STATED_FIELDS = [
+    "stated_deadline_start", "stated_deadline_end",
+    "stated_deadline_precision", "stated_deadline_quote",
+]
 OBSERVATION_FIELDS = [
     "action_id", "report_slug", "report_title", "as_of", "status",
     "reported_deadline_raw", "reported_deadline_start", "reported_deadline_end",
     "reported_deadline_precision", "progress_text", "asi", "source_page",
     "source_ref", "progress_text_clean",
+    *STATED_FIELDS,
 ]
 RELATIONSHIP_FIELDS = [
     "from_action_id", "to_action_id", "to_plan_hint", "to_action_number",
@@ -128,6 +134,24 @@ def build_relationship_rows(relationships):
 
 def build_milestone_rows(milestones):
     return _rows(milestones, MILESTONE_FIELDS)
+
+
+def merge_stated_deadlines(observations: list[dict], stated: list[dict]) -> list[dict]:
+    """Join stated deadlines onto observations by (action_id, report_slug).
+
+    Returns new dicts; stated-deadline fields are None when no match exists.
+    """
+    index = {
+        (record["action_id"], record["report_slug"]): record for record in stated
+    }
+    merged = []
+    for observation in observations:
+        row = dict(observation)
+        match = index.get((observation["action_id"], observation["report_slug"]))
+        for field in STATED_FIELDS:
+            row[field] = match.get(field) if match else None
+        merged.append(row)
+    return merged
 
 
 # --------------------------------------------------------------------------
@@ -303,6 +327,74 @@ def check_invariants(actions, observations, relationships, expectations,
                 f"milestone {mid}: due_start must be set if and only if "
                 f"due_precision is set")
 
+    # 11. Stated deadlines: only on the latest observation per action, at most
+    #     one, and only when the quote is a verbatim substring of the update.
+    dated_precisions = ("day", "month", "quarter", "year", "range")
+    stated_by_action = {}
+    latest_as_of = {}
+    for observation in observations:
+        action_id = observation["action_id"]
+        as_of = observation.get("as_of")
+        if as_of is not None:
+            current = latest_as_of.get(action_id)
+            if current is None or as_of > current:
+                latest_as_of[action_id] = as_of
+
+        precision = observation.get("stated_deadline_precision")
+        start = observation.get("stated_deadline_start")
+        end = observation.get("stated_deadline_end")
+        quote = observation.get("stated_deadline_quote")
+        has_any = any(value is not None for value in (precision, start, end, quote))
+
+        if precision is None:
+            if has_any:
+                violations.append(
+                    f"observation {action_id}/{observation.get('report_slug')}: "
+                    f"stated_deadline_precision is null but another stated_deadline "
+                    f"field is set")
+            continue
+
+        if precision not in dated_precisions:
+            violations.append(
+                f"observation {action_id}/{observation.get('report_slug')}: "
+                f"stated_deadline_precision {precision!r} is outside {dated_precisions}")
+            continue
+        if start is None or end is None:
+            violations.append(
+                f"observation {action_id}/{observation.get('report_slug')}: "
+                f"stated_deadline with precision {precision!r} must have both bounds")
+            continue
+        if start > end:
+            violations.append(
+                f"observation {action_id}/{observation.get('report_slug')}: "
+                f"stated_deadline_start {start!r} is after stated_deadline_end {end!r}")
+            continue
+        if not quote or not str(quote).strip():
+            violations.append(
+                f"observation {action_id}/{observation.get('report_slug')}: "
+                f"stated_deadline_quote must be non-empty when a stated deadline is present")
+            continue
+        haystack = observation.get("progress_text_clean") or observation.get("progress_text") or ""
+        norm_quote = " ".join(str(quote).split())
+        norm_haystack = " ".join(str(haystack).split())
+        if norm_quote not in norm_haystack:
+            violations.append(
+                f"observation {action_id}/{observation.get('report_slug')}: "
+                f"stated_deadline_quote is not a verbatim substring of the update text")
+            continue
+
+        stated_by_action.setdefault(action_id, []).append(observation)
+
+    for action_id, rows in stated_by_action.items():
+        if len(rows) > 1:
+            violations.append(
+                f"{action_id}: stated deadline appears on more than one observation")
+            continue
+        observation = rows[0]
+        if observation.get("as_of") != latest_as_of.get(action_id):
+            violations.append(
+                f"{action_id}: stated deadline must be on the latest observation")
+
     return violations
 
 
@@ -444,11 +536,14 @@ def main():
         relationships = json.load(f)["relationships"]
     with open(MILESTONES_PATH) as f:
         milestones = json.load(f)["milestones"]
+    with open(STATED_PATH) as f:
+        stated = json.load(f)
     with open(FIND_PUBLIC_BODIES_PATH) as f:
         public_bodies = json.load(f)["public_bodies"]
 
     actions = resolved["actions"]
-    observations = resolved["observations"]
+    observations = merge_stated_deadlines(resolved["observations"],
+                                          stated["stated_deadlines"])
     body_slug_lookup = {b["public_body_id"]: slugify(b["name"])
                         for b in public_bodies}
 

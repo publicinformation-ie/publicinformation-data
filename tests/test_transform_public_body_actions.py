@@ -259,7 +259,8 @@ def test_the_new_columns_are_appended_in_order():
         "action_text_clean", "original_deadline_label",
         "original_deadline_milestones",
         "action_reference_printed", "action_flags"]
-    assert transform.OBSERVATION_FIELDS[-1] == "progress_text_clean"
+    assert transform.OBSERVATION_FIELDS[-5] == "progress_text_clean"
+    assert transform.OBSERVATION_FIELDS[-4:] == transform.STATED_FIELDS
 
 
 # --- publication ------------------------------------------------------------
@@ -317,7 +318,7 @@ def test_an_observation_links_to_its_actions_uri():
 
 
 def test_output_lands_in_both_the_versioned_and_latest_directories():
-    assert transform.OUTPUT_DIR == "public/v3.2.0/public-body-actions"
+    assert transform.OUTPUT_DIR == "public/v3.3.0/public-body-actions"
     assert transform.LATEST_DIR == "public/latest/public-body-actions"
 
 
@@ -441,3 +442,67 @@ def test_the_jsonld_carries_milestones_linked_to_their_action():
 
 def test_existing_positional_callers_still_work_without_milestones():
     assert check([action(1)], [], []) == []
+
+# --- stated deadlines (v3.3.0) -----------------------------------------------
+
+def test_a_stated_deadline_requires_a_precision_and_ordered_bounds():
+    for overrides in ({"stated_deadline_start": "2026-04-01"},
+                      {"stated_deadline_end": "2026-06-30"},
+                      {"stated_deadline_precision": "quarter"},
+                      {"stated_deadline_precision": "quarter",
+                       "stated_deadline_start": "2026-06-30",
+                       "stated_deadline_end": "2026-04-01",
+                       "stated_deadline_quote": "by Q2 2026"}):
+        violations = check([action(1)], [observation(1, **overrides)], [])
+        assert any("stated_deadline" in v for v in violations)
+
+
+def test_a_stated_deadline_quote_must_come_from_the_update_text():
+    bad = observation(1, stated_deadline_precision="quarter",
+                      stated_deadline_start="2026-04-01",
+                      stated_deadline_end="2026-06-30",
+                      stated_deadline_quote="not in the text")
+    assert any("stated_deadline_quote" in v for v in check([action(1)], [bad], []))
+
+
+def test_a_stated_deadline_appears_on_at_most_one_observation_per_action():
+    first = observation(1, stated_deadline_precision="year",
+                        stated_deadline_start="2026-01-01",
+                        stated_deadline_end="2026-12-31",
+                        stated_deadline_quote="Underway")
+    second = observation(1, report="year-two", stated_deadline_precision="year",
+                         stated_deadline_start="2027-01-01",
+                         stated_deadline_end="2027-12-31",
+                         stated_deadline_quote="Underway")
+    assert any("more than one observation" in v
+               for v in check([action(1)], [first, second], []))
+
+
+def test_a_stated_deadline_must_be_on_the_latest_observation():
+    older = observation(1, as_of="2025-01-01", stated_deadline_precision="year",
+                        stated_deadline_start="2026-01-01",
+                        stated_deadline_end="2026-12-31",
+                        stated_deadline_quote="Underway")
+    newer = observation(1, report="year-two", as_of="2026-01-01")
+    assert any("latest observation" in v
+               for v in check([action(1)], [older, newer], []))
+
+
+def test_stated_deadline_columns_are_appended_to_the_observation_csv():
+    rows = transform.build_observation_rows([
+        observation(1, stated_deadline_precision="quarter",
+                    stated_deadline_start="2026-04-01",
+                    stated_deadline_end="2026-06-30",
+                    stated_deadline_quote="Underway")])
+    assert list(rows[0])[-4:] == transform.STATED_FIELDS
+    assert rows[0]["stated_deadline_quote"] == "Underway"
+
+
+def test_merge_stated_deadlines_joins_on_action_and_report():
+    merged = transform.merge_stated_deadlines(
+        [observation(1), observation(2)],
+        [{"action_id": f"{PLAN}#1", "report_slug": "year-one",
+          "stated_deadline_precision": "year", "stated_deadline_start": "2026-01-01",
+          "stated_deadline_end": "2026-12-31", "stated_deadline_quote": "Underway"}])
+    assert merged[0]["stated_deadline_precision"] == "year"
+    assert merged[1]["stated_deadline_start"] is None
