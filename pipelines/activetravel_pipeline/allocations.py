@@ -96,6 +96,70 @@ def normalise(value) -> str:
     return normalize_cell(str(value), file_type="pdf").strip()
 
 
+_PROJECT_CODE_RE = re.compile(r"^[A-Za-z0-9]{1,8}/\d{2}/[A-Za-z0-9]+$")
+
+
+def recover_dropped_cells(raw_rows: list[list], cell_boxes: list[list],
+                          extract_text) -> tuple[list[list], list[dict]]:
+    """Fill a project-row cell the table finder dropped, from the words printed there.
+
+    `pdfplumber` occasionally builds no cell at all for one column of a row (the
+    cell comes back `None`) although the text is printed on the page. Nothing is
+    inferred: the cell's column bounds are those of the same column in the
+    page's other rows, its row band is the row's own, and the text is whatever
+    `extract_text(bbox)` reads inside that box.
+
+    Only a row whose first cell is a project code (`PREFIX/YY/NUMBER`, a
+    placeholder such as `XXXX/25/XXXX` included) with exactly one dropped cell
+    is touched. Title, heading and total rows leave cells empty by design, and a
+    total's label is printed once across the first two columns, so reading the
+    "empty" column would copy it. A dropped code cell cannot be told from such a
+    row. All of these are left as extracted. An empty box recovers nothing.
+
+    One other shape is read: a total/subtotal row with no amount cell at all
+    (`['Total:', None, None]`). Only the last column is probed, and its text is
+    taken only when it parses as a euro amount.
+
+    `cell_boxes[i][j]` is the (x0, top, x1, bottom) box of row i, column j, or
+    None. Returns the (new) rows and one record per recovered cell.
+    """
+    rows = [list(row) for row in raw_rows]
+    recovered: list[dict] = []
+    if len(cell_boxes) != len(rows):
+        return rows, recovered
+
+    column_bounds: dict[int, tuple[float, float]] = {}
+    for boxes in cell_boxes:
+        for column, box in enumerate(boxes):
+            if box is not None:
+                column_bounds.setdefault(column, (box[0], box[2]))
+
+    for row_index, (row, boxes) in enumerate(zip(rows, cell_boxes)):
+        dropped = [column for column, box in enumerate(boxes) if box is None]
+        if not row:
+            continue
+        first = normalise(row[0])
+        is_total = (first.split(":")[0].strip().lower() in ANCHOR_LABELS
+                    and dropped == list(range(1, len(row))) and bool(dropped))
+        if is_total:
+            column = dropped[-1]
+        elif len(dropped) == 1 and _PROJECT_CODE_RE.match(first):
+            column = dropped[0]
+        else:
+            continue
+        if column == 0 or column >= len(row) or column not in column_bounds:
+            continue
+        present = [box for box in boxes if box is not None]
+        x0, x1 = column_bounds[column]
+        text = normalise(extract_text(
+            (x0, min(b[1] for b in present), x1, max(b[3] for b in present))))
+        if not text or (is_total and parse_amount(text)["error"] is not None):
+            continue
+        row[column] = text
+        recovered.append({"row_index": row_index, "column": column, "text": text})
+    return rows, recovered
+
+
 def alnum(text: str) -> str:
     """Lowercase letters and digits only — the matching key for header labels."""
     return re.sub(r"[^a-z0-9]", "", text.lower())
@@ -267,6 +331,24 @@ def load_row_repairs() -> list[dict]:
         for field in ("document_id", "page", "row_index", "reason"):
             if field not in entry:
                 raise ValueError(f"{path}: repair {entry!r} is missing {field}")
+    return data
+
+
+def load_reviewed_exceptions() -> list[dict]:
+    """Read the committed list of mismatched streams a human approved for publication."""
+    path = STEPS_DIR / "reconcile_sections" / "reviewed_exceptions.json"
+    if not path.exists():
+        return []
+    data = read_json(path)
+    if not isinstance(data, list):
+        raise ValueError(f"{path}: expected a JSON list of exceptions")
+    for entry in data:
+        if entry.get("source_method") != "manual" or entry.get("overridden") is not True:
+            raise ValueError(f"{path}: every exception needs source_method 'manual' and overridden true")
+        for field in ("document_id", "recipient", "funding_stream",
+                      "extracted_eur", "declared_eur", "reason"):
+            if field not in entry:
+                raise ValueError(f"{path}: exception {entry!r} is missing {field}")
     return data
 
 

@@ -2,7 +2,7 @@
 import pytest
 
 from allocations import classify_row, parse_amount
-from conftest import page_rows
+from conftest import make_row, page_rows
 from steps.classify_grant_rows.process import run as classify_run
 from steps.extract_grant_tables.process import gate_page, page_part
 from steps.normalize_grant_amounts.process import run as normalize_run
@@ -206,7 +206,7 @@ def test_unreadable_anchor_is_kept_so_the_block_can_still_be_bracketed():
     assert errors[0]["error_type"] == "UnreadableAmount"
 
 
-def test_a_committed_repair_replaces_the_printed_cell_and_is_reported():
+def test_a_committed_repair_replaces_the_printed_cell_and_is_recorded_not_errored():
     rows = [{"document_id": "doc", "year": 2022, "page": 76, "row_index": 16,
              "part": "project_table", "cells": ["NTA", "Costs", "c.) €200,000"],
              "kind": "project", "detail": {"code": "NTA", "name": "Costs",
@@ -216,8 +216,13 @@ def test_a_committed_repair_replaces_the_printed_cell_and_is_reported():
                 "source_method": "manual", "overridden": True}]
     output, errors = normalize_run({"rows": rows}, repairs=repairs)
     assert output["rows"][0]["amount_eur"] == 200000
-    assert [e["error_type"] for e in errors] == ["RowRepairApplied"]
-    assert errors[0]["context"]["value_used"] == 200000
+    assert errors == []   # a human-confirmed repair is not a problem to review
+    assert output["metadata"]["repairs_applied"] == 1
+    assert output["applied_repairs"] == [{
+        "document_id": "doc", "year": 2022, "page": 76, "row_index": 16,
+        "action": "set_amount", "raw_cell": "c.) €200,000", "value_used": 200000,
+        "reason": "name overflows into the amount column",
+    }]
 
 
 class _FakePage:
@@ -228,8 +233,20 @@ class _FakePage:
     def extract_text(self) -> str:
         return self._text
 
-    def extract_table(self) -> list[list[str]]:
-        return self._table
+    def find_tables(self):
+        if not self._table:
+            return []
+        rows = self._table
+
+        class _Table:
+            "A table with no cell geometry, so nothing can be recovered from it."
+            bbox = (0, 0, 1, 1)
+
+            def extract(self):
+                return rows
+            rows = []
+
+        return [_Table()]
 
 
 class _FakePdf:
@@ -282,3 +299,200 @@ def test_a_summary_page_keeps_its_rows_out_of_the_project_stream(monkeypatch):
     assert output["pages"][0]["part"] == "recipient_summary"
     assert [row["cells"][0] for row in output["summary_rows"]] == [
         "Agency", "Dublin City Council"]
+
+
+# --- cells the table finder drops --------------------------------------------
+
+from allocations import recover_dropped_cells  # noqa: E402
+
+_COLS = [(43.4, 156.0), (156.0, 455.1), (455.1, 568.4)]
+
+
+def _boxes(rows: list[list[int | None]], top: float = 100.0, height: float = 28.0):
+    """Cell boxes for rows given as lists of column indexes (None = dropped cell)."""
+    out = []
+    for i, row in enumerate(rows):
+        y0 = top + i * height
+        out.append([None if c is None else (_COLS[c][0], y0, _COLS[c][1], y0 + height)
+                    for c in row])
+    return out
+
+
+def test_recovers_a_dropped_name_from_the_words_in_its_column_and_row_band():
+    # The real 2022 page 59 case: the name cell of the last row has no box.
+    boxes = _boxes([[0, 1, 2], [0, None, 2]])
+    raw = [["SDCC/21/0010", "Templeville Road", "€1,000,000"],
+           ["SDCC/21/0011", None, "€300,000"]]
+    asked = []
+
+    def extract_text(box):
+        asked.append(box)
+        return "Castletymon Road - Light Segregation Scheme"
+
+    rows, recovered = recover_dropped_cells(raw, boxes, extract_text)
+
+    assert rows[1] == ["SDCC/21/0011", "Castletymon Road - Light Segregation Scheme", "€300,000"]
+    assert asked == [(156.0, 128.0, 455.1, 156.0)]   # column 1 bounds, row 1's band
+    assert recovered == [{"row_index": 1, "column": 1,
+                          "text": "Castletymon Road - Light Segregation Scheme"}]
+    assert raw[1][1] is None                          # the input is not mutated
+
+
+def test_recovers_a_dropped_amount_in_the_last_column():
+    boxes = _boxes([[0, 1, 2], [0, 1, None]])
+    raw = [["FCC/24/0001", "Scheme", "€ 100"], ["FCC/24/0002", "Scheme two", None]]
+    rows, recovered = recover_dropped_cells(raw, boxes, lambda box: "€ 500,000")
+    assert rows[1][2] == "€ 500,000"
+    assert recovered[0]["column"] == 2
+
+
+def test_a_dropped_cell_with_no_words_stays_dropped_and_is_not_reported():
+    boxes = _boxes([[0, 1, 2], [0, 1, None]])
+    raw = [["AAA/24/0001", "Scheme", "€ 100"], ["AAA/24/0002", "Scheme two", None]]
+    for text in ("", None, "   "):
+        rows, recovered = recover_dropped_cells(raw, boxes, lambda box, t=text: t)
+        assert rows[1][2] is None
+        assert recovered == []
+
+
+def test_a_merged_row_with_several_dropped_cells_is_left_alone():
+    # Titles and headings span columns: only the first cell has a box.
+    boxes = _boxes([[0, 1, 2], [0, None, None]])
+    raw = [["AAA/24/0001", "Scheme", "€ 100"], ["Fingal County Council", None, None]]
+    rows, recovered = recover_dropped_cells(
+        raw, boxes, lambda box: pytest.fail("a merged row must not be probed"))
+    assert rows == raw
+    assert recovered == []
+
+
+def test_a_row_whose_first_cell_is_dropped_is_left_alone():
+    boxes = _boxes([[0, 1, 2], [None, 1, 2]])
+    raw = [["AAA/24/0001", "Scheme", "€ 100"], [None, "Total:", "€ 100"]]
+    rows, recovered = recover_dropped_cells(
+        raw, boxes, lambda box: pytest.fail("the code cell must be present"))
+    assert rows == raw
+    assert recovered == []
+
+
+def test_a_row_with_no_text_in_its_first_cell_is_left_alone():
+    boxes = _boxes([[0, 1, 2], [0, None, 2]])
+    raw = [["AAA/24/0001", "Scheme", "€ 100"], ["", None, "€ 100"]]
+    rows, recovered = recover_dropped_cells(
+        raw, boxes, lambda box: pytest.fail("no code, so not a project row"))
+    assert recovered == []
+
+
+def test_a_column_with_no_box_anywhere_on_the_page_cannot_be_recovered():
+    boxes = _boxes([[0, None, 2], [0, None, 2]])
+    raw = [["AAA/24/0001", None, "€ 100"], ["AAA/24/0002", None, "€ 200"]]
+    rows, recovered = recover_dropped_cells(
+        raw, boxes, lambda box: pytest.fail("no column bounds to probe"))
+    assert rows == raw
+    assert recovered == []
+
+
+def test_a_page_with_no_dropped_cells_is_returned_unchanged():
+    boxes = _boxes([[0, 1, 2], [0, 1, 2]])
+    raw = [["AAA/24/0001", "Scheme", "€ 100"], ["AAA/24/0002", "Two", "€ 200"]]
+    rows, recovered = recover_dropped_cells(
+        raw, boxes, lambda box: pytest.fail("nothing to recover"))
+    assert rows == raw
+    assert recovered == []
+
+
+@pytest.mark.parametrize("label", ["Total:", "Total", "Subtotal:", "Totals:", "Fingal County Council"])
+def test_a_total_row_whose_label_overflows_its_column_is_not_a_project_row(label):
+    # Real 2023 shape: ['Total:', None, '€59,850,000']. The label is printed once;
+    # reading the empty-looking column would copy it into the name cell.
+    boxes = _boxes([[0, 1, 2], [0, None, 2]])
+    raw = [["AAA/24/0001", "Scheme", "€ 100"], [label, None, "€59,850,000"]]
+    rows, recovered = recover_dropped_cells(
+        raw, boxes, lambda box: pytest.fail("only a row with a project code is probed"))
+    assert rows == raw
+    assert recovered == []
+
+
+@pytest.mark.parametrize("code", ["SDCC/21/0011", "XXXX/25/XXXX", "CL/25/XXXX", "FCC/24/0001"])
+def test_a_printed_or_placeholder_project_code_marks_a_project_row(code):
+    boxes = _boxes([[0, 1, 2], [0, 1, None]])
+    raw = [["AAA/24/0001", "Scheme", "€ 100"], [code, "Scheme two", None]]
+    rows, recovered = recover_dropped_cells(raw, boxes, lambda box: "€ 5")
+    assert rows[1][2] == "€ 5"
+
+
+# --- every table on a page, totals, and "N/A*" -------------------------------
+
+def test_a_total_whose_amount_cell_was_dropped_is_read_from_the_amount_column():
+    # Real 2024 page 7: ['Total:', None, None] with "€ 2 1,500,000" printed.
+    boxes = _boxes([[0, 1, 2], [0, None, None]])
+    raw = [["AAA/24/0001", "Scheme", "€ 100"], ["Total:", None, None]]
+    asked = []
+
+    def extract_text(box):
+        asked.append(box)
+        return "€ 2 1,500,000"
+
+    rows, recovered = recover_dropped_cells(raw, boxes, extract_text)
+    assert rows[1] == ["Total:", None, "€ 2 1,500,000"]
+    assert asked == [(455.1, 128.0, 568.4, 156.0)]
+    assert recovered == [{"row_index": 1, "column": 2, "text": "€ 2 1,500,000"}]
+
+
+@pytest.mark.parametrize("text", ["", "Roscommon County Council"])
+def test_a_dropped_total_amount_is_only_taken_when_it_is_money(text):
+    boxes = _boxes([[0, 1, 2], [0, None, None]])
+    raw = [["AAA/24/0001", "Scheme", "€ 100"], ["Subtotal:", None, None]]
+    rows, recovered = recover_dropped_cells(raw, boxes, lambda box: text)
+    assert rows == raw
+    assert recovered == []
+
+
+class _Box:
+    def __init__(self, top, rows):
+        self.bbox = (0, top, 100, top + 10)
+        self._rows = rows
+        self.rows = []
+
+    def extract(self):
+        return self._rows
+
+
+class _TwoTablePage(_FakePage):
+    def __init__(self, tables):
+        super().__init__("some text", [])
+        self._tables = tables
+
+    def find_tables(self):
+        return self._tables
+
+
+def test_every_table_on_a_page_is_read_top_to_bottom(monkeypatch):
+    # Real 2025 page 30: the other-funding-streams block is a second table.
+    main = _Box(10, [["Project Code", "Project Name", "2025 Allocation"],
+                     ["KY/21/0010", "Rock Road", "€ 1"],
+                     ["Total:", "", "€ 1"]])
+    other = _Box(200, [["Allocations Through Other NTA Funding Streams", None, None],
+                       ["KY/23/0011", "Killarney LTP", "€ 2"]])
+    output, errors = _extract_with(monkeypatch, [_TwoTablePage([other, main])])
+    assert errors == []
+    assert [row["cells"][0] for row in output["rows"]] == [
+        "Project Code", "KY/21/0010", "Total:",
+        "Allocations Through Other NTA Funding Streams", "KY/23/0011"]
+    assert [row["row_index"] for row in output["rows"]] == [0, 1, 2, 3, 4]
+
+
+def test_not_applicable_is_withheld_and_recorded_but_is_not_an_error():
+    rows = [make_row(["KY/25/XXXX", "SRTS (R3) HSRR Coolick NS*", "N/A*"])]
+    output, errors = normalize_run({"rows": rows}, repairs=[])
+    assert output["rows"] == []
+    assert output["withheld_rows"][0]["withheld_reason"] == "NotApplicable"
+    assert output["withheld_rows"][0]["amount_eur"] is None
+    assert output["withheld_rows"][0]["amount_raw"] == "N/A*"
+    assert errors == []   # nothing to fix: the document prints no amount
+
+
+@pytest.mark.parametrize("cell", ["N/A", "€ -", "TBC", "N/A* € 5"])
+def test_only_the_footnoted_marker_counts_as_not_applicable(cell):
+    rows = [make_row(["KY/25/XXXX", "Scheme", cell])]
+    _, errors = normalize_run({"rows": rows}, repairs=[])
+    assert [e["error_type"] for e in errors] == ["UnreadableAmount"]
