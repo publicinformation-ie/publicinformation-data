@@ -52,7 +52,7 @@ def test_each_vocabulary_has_a_matching_csvw_descriptor():
             assert next(csv.reader(f)) == declared
 
 
-CSVW_PATH = REPO_ROOT / "public" / "v3.2.0" / "public-body-actions" / "public-body-actions.csv-metadata.json"
+CSVW_PATH = REPO_ROOT / "public" / "v3.3.0" / "public-body-actions" / "public-body-actions.csv-metadata.json"
 SCHEMA_PATH = REPO_ROOT / "public" / "schemas" / "public-body-actions.schema.json"
 TTL_PATH = REPO_ROOT / "public" / "catalog" / "dataset-public-body-actions.ttl"
 
@@ -103,11 +103,11 @@ def test_the_ttl_has_a_stampable_dct_modified():
     assert len(re.findall(r'(dct:modified\s+")[^"]*("\^\^xsd:date\s*;)', text)) == 1
 
 
-def test_the_ttl_declares_version_3_2_0_and_points_at_the_v3_2_0_files():
+def test_the_ttl_declares_version_3_3_0_and_points_at_the_v3_3_0_files():
     ttl = TTL_PATH.read_text()
-    assert 'owl:versionInfo "3.2.0"' in ttl
+    assert 'owl:versionInfo "3.3.0"' in ttl
     assert "v2.0.0/public-body-actions" not in ttl
-    assert "v3.2.0/public-body-actions/actions.csv" in ttl
+    assert "v3.3.0/public-body-actions/actions.csv" in ttl
 
 
 def test_the_schema_action_properties_include_the_display_columns():
@@ -131,3 +131,25 @@ def test_the_schema_declares_the_milestone_def_with_a_closed_precision():
     props = schema["$defs"]["ActionMilestone"]["properties"]
     assert props["due_precision"]["enum"] == ["quarter", "year", None]
     assert props["@type"]["const"] == "act:ActionMilestone"
+
+
+def test_the_observation_table_declares_the_stated_deadline_columns():
+    tables = {t["url"]: t for t in csvw()["tables"]}
+    names = [c["name"] for c in tables["action-status-observations.csv"]["tableSchema"]["columns"]]
+    assert names[-4:] == [
+        "stated_deadline_start",
+        "stated_deadline_end",
+        "stated_deadline_precision",
+        "stated_deadline_quote",
+    ]
+
+
+def test_the_schema_defines_the_stated_deadline_properties():
+    schema = json.loads(SCHEMA_PATH.read_text())
+    props = schema["$defs"]["ActionStatusObservation"]["properties"]
+    assert props["stated_deadline_start"]["type"] == ["string", "null"]
+    assert props["stated_deadline_start"]["format"] == "date"
+    assert props["stated_deadline_end"]["type"] == ["string", "null"]
+    assert props["stated_deadline_end"]["format"] == "date"
+    assert props["stated_deadline_precision"]["enum"] == ["day", "month", "quarter", "year", "range", None]
+    assert props["stated_deadline_quote"]["type"] == ["string", "null"]

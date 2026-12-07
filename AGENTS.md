@@ -36,7 +36,7 @@ cd pipelines/foi_pipeline && uv run python process.py --force --stop-on-error
 
 <!-- BEGIN GENERATED: pipeline-overviews -->
 
-### `actions_pipeline` (4 steps)
+### `actions_pipeline` (5 steps)
 
 | # | Step |
 |---:|---|
@@ -44,6 +44,9 @@ cd pipelines/foi_pipeline && uv run python process.py --force --stop-on-error
 | 2 | `resolve_action_identity` |
 | 3 | `extract_relationships` |
 | 4 | `extract_milestones` |
+| 5 | `extract_stated_deadlines` |
+
+Paid steps: `extract_stated_deadlines` (llm).
 
 ### `activetravel_pipeline` (10 steps)
 
