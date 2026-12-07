@@ -149,7 +149,11 @@ def _call_opencode_responses(base: str, key: str, system: str, user: str, model:
     return "".join(texts)
 
 
-def _call_opencode(system: str, user: str, model: str, effort: str | None = None) -> str:
+def _call_opencode(system: str, user: str, model: str, effort: str | None = None,
+                   usage_sink: list | None = None) -> str:
+    """Return the answer text. When ``usage_sink`` is given, a chat/completions
+    response also appends its billed usage, gateway cost and finish reason,
+    before the content is read, so a malformed answer is still metered."""
     import requests  # lazy import
     base = os.environ.get("MOTIONS_LLM_BASE_URL", _OPENCODE_DEFAULT_BASE).rstrip("/")
     key = _opencode_api_key()
@@ -193,7 +197,12 @@ def _call_opencode(system: str, user: str, model: str, effort: str | None = None
     )
     if not resp.ok:
         raise RuntimeError(f"Opencode HTTP {resp.status_code}: {resp.text[:200]}")
-    return resp.json()["choices"][0]["message"]["content"]
+    data = resp.json()
+    if usage_sink is not None:
+        choices = data.get("choices") or [{}]
+        usage_sink.append({"usage": data.get("usage"), "cost": data.get("cost"),
+                           "finish_reason": choices[0].get("finish_reason")})
+    return data["choices"][0]["message"]["content"]
 
 
 def _call_claude_cli(system: str, user: str, model: str) -> str:

@@ -289,3 +289,50 @@ def test_claude_cli_rejects_an_effort_it_cannot_send(monkeypatch):
     _fake_cli(monkeypatch)
     with pytest.raises(ValueError):
         extract_json("SYSTEM", "USER", effort="none")
+
+
+def _stub_chat_post(monkeypatch, payload):
+    bodies = []
+
+    class FakeResp:
+        ok = True
+        status_code = 200
+        text = "{}"
+
+        def json(self):
+            return payload
+
+    def fake_post(url, headers=None, json=None, timeout=None):
+        bodies.append(json)
+        return FakeResp()
+
+    monkeypatch.delenv("MOTIONS_LLM_BASE_URL", raising=False)
+    monkeypatch.setattr(llm_extract, "_opencode_api_key", lambda: "test-key")
+    monkeypatch.setattr("requests.post", fake_post)
+    return bodies
+
+
+def test_opencode_usage_sink_leaves_request_body_unchanged(monkeypatch):
+    usage = {"prompt_tokens": 10, "completion_tokens": 2}
+    bodies = _stub_chat_post(monkeypatch, {
+        "usage": usage,
+        "choices": [{"finish_reason": "stop", "message": {"content": "{}"}}]})
+    sink = []
+    assert llm_extract._call_opencode("sys", "usr", "claude-haiku-5-5") == "{}"
+    assert llm_extract._call_opencode("sys", "usr", "claude-haiku-5-5",
+                                      usage_sink=sink) == "{}"
+    assert bodies[0] == bodies[1] == {
+        "model": "claude-haiku-5-5", "temperature": 0.0,
+        "messages": [{"role": "system", "content": "sys"},
+                     {"role": "user", "content": "usr"}]}
+    assert sink == [{"usage": usage, "cost": None, "finish_reason": "stop"}]
+
+
+def test_opencode_usage_recorded_even_when_content_is_missing(monkeypatch):
+    usage = {"prompt_tokens": 10, "completion_tokens": 2}
+    _stub_chat_post(monkeypatch, {"usage": usage, "cost": "0.001",
+                                  "choices": [{"finish_reason": "length"}]})
+    sink = []
+    with pytest.raises(KeyError):
+        llm_extract._call_opencode("s", "u", "m", usage_sink=sink)
+    assert sink == [{"usage": usage, "cost": "0.001", "finish_reason": "length"}]
