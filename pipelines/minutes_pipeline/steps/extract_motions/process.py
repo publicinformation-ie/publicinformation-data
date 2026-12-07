@@ -28,6 +28,15 @@ _SYSTEM_PROMPT = (
     "'That the council…' or 'Proposed by…'). "
     "'meeting_date' is the ISO date (YYYY-MM-DD) when stated in the document "
     "(full calendar date only), otherwise null."
+    "\nCopy 'motion_text' word for word from the minutes: do not reword, summarise "
+    "or complete it, and do not use an agenda heading in place of the motion's own "
+    "wording. Where the motion is quoted, copy the quoted wording. If the motion is "
+    "not set out in its own words, copy the sentence that records the decision."
+    "\nDo not include: votes of sympathy or congratulations; a notice of motion that "
+    "the minutes show was not considered, not moved or not reached; or a suggestion, "
+    "request or discussion point that was neither seconded nor put to the meeting "
+    "for a decision. Do include a motion with no recorded seconder if the minutes "
+    "show the meeting decided on it."
 )
 
 
@@ -51,7 +60,7 @@ def _normalise_motion_text(motion) -> str:
     return " ".join((motion.get("motion_text") or "").split()).lower()
 
 
-def extract_one(record, api_fn=None, model=None, effort=None):
+def extract_one(record, api_fn=None, model=None, effort=None, system=_SYSTEM_PROMPT):
     """Extract motions, chunking documents over MAX_CHUNK_CHARS. One failed
     chunk fails the whole document (no partial motions). Two deterministic
     guards quarantine extreme CE schedules and procedural acceptance dumps."""
@@ -71,7 +80,7 @@ def extract_one(record, api_fn=None, model=None, effort=None):
     for index, chunk in enumerate(chunks, start=1):
         prompt = (build_user_prompt(record, index, total, text=chunk)
                   if total > 1 else build_user_prompt(record))
-        result = extract_json(_SYSTEM_PROMPT, prompt, api_fn=api_fn,
+        result = extract_json(system, prompt, api_fn=api_fn,
                               model=model, effort=effort)
         payload_motions = result.get("motions") if isinstance(result, dict) else None
         if not isinstance(payload_motions, list) or not all(
