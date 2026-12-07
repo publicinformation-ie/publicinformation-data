@@ -506,3 +506,20 @@ def test_merge_stated_deadlines_joins_on_action_and_report():
           "stated_deadline_end": "2026-12-31", "stated_deadline_quote": "Underway"}])
     assert merged[0]["stated_deadline_precision"] == "year"
     assert merged[1]["stated_deadline_start"] is None
+
+
+def test_merge_stated_deadlines_rejects_an_unmatched_stated_record():
+    with pytest.raises(ValueError, match="no matching observation"):
+        transform.merge_stated_deadlines(
+            [observation(1)],
+            [{"action_id": f"{PLAN}#99", "report_slug": "year-one",
+              "stated_deadline_precision": "year", "stated_deadline_start": "2026-01-01",
+              "stated_deadline_end": "2026-12-31", "stated_deadline_quote": "Underway"}])
+
+
+def test_merge_stated_deadlines_rejects_duplicate_stated_keys():
+    record = {"action_id": f"{PLAN}#1", "report_slug": "year-one",
+              "stated_deadline_precision": "year", "stated_deadline_start": "2026-01-01",
+              "stated_deadline_end": "2026-12-31", "stated_deadline_quote": "Underway"}
+    with pytest.raises(ValueError, match="duplicate stated-deadline key"):
+        transform.merge_stated_deadlines([observation(1)], [record, dict(record)])

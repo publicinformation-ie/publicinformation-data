@@ -140,10 +140,24 @@ def merge_stated_deadlines(observations: list[dict], stated: list[dict]) -> list
     """Join stated deadlines onto observations by (action_id, report_slug).
 
     Returns new dicts; stated-deadline fields are None when no match exists.
+    Raises ValueError on a duplicate stated key or a stated record with no
+    matching observation (fail closed, never silently drop).
     """
-    index = {
-        (record["action_id"], record["report_slug"]): record for record in stated
-    }
+    index = {}
+    for record in stated:
+        key = (record["action_id"], record["report_slug"])
+        if key in index:
+            raise ValueError(
+                f"duplicate stated-deadline key {key[0]!r}/{key[1]!r}")
+        index[key] = record
+
+    observation_keys = {(o["action_id"], o["report_slug"]) for o in observations}
+    unmatched = [key for key in index if key not in observation_keys]
+    if unmatched:
+        examples = ", ".join(f"{a!r}/{r!r}" for a, r in sorted(unmatched)[:5])
+        raise ValueError(
+            f"{len(unmatched)} stated-deadline record(s) have no matching observation: {examples}")
+
     merged = []
     for observation in observations:
         row = dict(observation)
@@ -554,9 +568,11 @@ def main():
         load_vocabulary(RELATIONSHIP_VOCABULARY_PATH),
         body_slug_lookup=body_slug_lookup, milestones=milestones)
 
+    stated_count = sum(1 for o in observations if o.get("stated_deadline_precision"))
     summary = (f"{len(actions)} action(s), {len(observations)} observation(s), "
                f"{len(relationships)} relationship(s), "
-               f"{len(milestones)} milestone(s)")
+               f"{len(milestones)} milestone(s), "
+               f"{stated_count} stated deadline(s)")
     if changed:
         copy_to_latest()
         print(f"Published {summary} (content changed, dct:modified updated)")
