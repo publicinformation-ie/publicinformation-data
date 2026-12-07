@@ -207,3 +207,9 @@ def test_unpriceable_usage_still_records_the_run_already_in_flight(tmp_path):
     with pytest.raises(ValueError):
         run.run_jobs(_jobs("u1"), path, PRICES, cap=3.0, workers=2, call=call)
     assert sorted(r["model_key"] for r in run.load_results(path)) == ["deepseek", "haiku"]
+
+
+def test_call_cost_reads_the_gateway_cache_write_field():
+    usage = {**USAGE, "prompt_tokens_details": {"cached_tokens": 0,
+                                                "cache_write_tokens": 4_000}}
+    assert run.call_cost(usage, HAIKU) == pytest.approx(0.0016)

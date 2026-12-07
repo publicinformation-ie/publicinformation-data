@@ -38,6 +38,18 @@ class AccountError(RuntimeError):
     """The account or quota failed, not the model."""
 
 
+def cached_tokens(usage: dict) -> int:
+    cached = (usage.get("prompt_tokens_details") or {}).get("cached_tokens")
+    if cached is None:
+        cached = usage.get("prompt_cache_hit_tokens")
+    return cached or 0
+
+
+def written_tokens(usage: dict) -> int:
+    return ((usage.get("prompt_tokens_details") or {}).get("cache_write_tokens")
+            or usage.get("cache_creation_input_tokens") or 0)
+
+
 def call_cost(usage: dict, price: dict, factor: float = 1.0) -> float:
     """Dollars for one call. Raises ValueError on anything it cannot price."""
     if not isinstance(usage, dict):
@@ -47,10 +59,8 @@ def call_cost(usage: dict, price: dict, factor: float = 1.0) -> float:
         raise ValueError(f"cannot price usage without prompt/completion tokens: {usage!r}")
     if prompt > TIER_LIMIT:
         raise ValueError(f"{prompt} prompt tokens is above the {TIER_LIMIT} price tier")
-    cached = (usage.get("prompt_tokens_details") or {}).get("cached_tokens")
-    if cached is None:
-        cached = usage.get("prompt_cache_hit_tokens") or 0
-    written = usage.get("cache_creation_input_tokens") or 0
+    cached = cached_tokens(usage)
+    written = written_tokens(usage)
     text_in = price["text"]["input"]
     dollars = (prompt - cached - written) * text_in["price"]
     if cached:
