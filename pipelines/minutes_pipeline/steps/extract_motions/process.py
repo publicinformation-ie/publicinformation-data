@@ -60,7 +60,7 @@ def _normalise_motion_text(motion) -> str:
     return " ".join((motion.get("motion_text") or "").split()).lower()
 
 
-def extract_one(record, api_fn=None, model=None, effort=None):
+def extract_one(record, api_fn=None, model=None, effort=None, system=_SYSTEM_PROMPT):
     """Extract motions, chunking documents over MAX_CHUNK_CHARS. One failed
     chunk fails the whole document (no partial motions). Two deterministic
     guards quarantine extreme CE schedules and procedural acceptance dumps."""
@@ -80,7 +80,7 @@ def extract_one(record, api_fn=None, model=None, effort=None):
     for index, chunk in enumerate(chunks, start=1):
         prompt = (build_user_prompt(record, index, total, text=chunk)
                   if total > 1 else build_user_prompt(record))
-        result = extract_json(_SYSTEM_PROMPT, prompt, api_fn=api_fn,
+        result = extract_json(system, prompt, api_fn=api_fn,
                               model=model, effort=effort)
         payload_motions = result.get("motions") if isinstance(result, dict) else None
         if not isinstance(payload_motions, list) or not all(
