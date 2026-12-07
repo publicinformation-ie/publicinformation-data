@@ -73,17 +73,27 @@ To join, match `active-travel-allocations[].public_body` against `public-bodies[
 
 Source: the `activetravel_pipeline` (`pipelines/activetravel_pipeline/`), which fetches the committed publication list, extracts the three-column tables, classifies every row, reads every printed amount as whole euro, attributes each row to a recipient and funding stream, and reconciles the result against the document's own arithmetic before `scripts/transform_active_travel_allocations.py` publishes it.
 
-**Anything published is complete for its recipient, year and stream, and adds up.** A recipient's stream is published only when its rows equal the total the document declares for it — a section total, a block subtotal, and (for 2025 and 2026) the per-recipient summary in the document's front matter. A stream that does not reconcile is withheld entirely and appears in the pipeline's run errors, naming the recipient, the stream, both sums and the difference. One euro is a difference.
+**Anything published is complete for its recipient, year and stream, and adds up, apart from the three one-euro exceptions listed below.** A recipient's stream is published only when its rows equal the total the document declares for it — a section total, a block subtotal, and (for 2025 and 2026) the per-recipient summary in the document's front matter. A stream that does not reconcile is withheld entirely and appears in the pipeline's run errors, unless a person has reviewed and approved it.
 
-So the dataset is smaller than the PDFs in places, on purpose:
+### Reviewed exceptions
+
+In these active-travel streams the printed rows differ from the printed total by one euro. Every row is published exactly as printed, so summing the records does not reproduce the document's total. There is no general tolerance: each exception is committed in `pipelines/activetravel_pipeline/steps/reconcile_sections/reviewed_exceptions.json` and is pinned to both figures.
+
+| Year | Recipient | Records add to (€) | Document prints (€) |
+|------|-----------|--------------------|---------------------|
+| 2022 | Wexford County Council | 4,440,001 | 4,440,000 |
+| 2024 | Campuses, Hospitals, Educational Institutions and Others | 8,630,172 | 8,630,171 |
+| 2026 | Waterford City and County Council | 8,499,999 | 8,500,000 |
+
+The dataset is still smaller than the PDFs in places, on purpose:
 
 | Year | Records | Allocations (€) | Withheld |
 |------|---------|-----------------|----------|
-| 2022 | 990 | 365,165,751 | South Dublin (a project row printed with no name), Wexford (rows one euro over the declared total) |
+| 2022 | 1,044 | 387,764,237 | — |
 | 2023 | 1,156 | 332,221,899 | — |
-| 2024 | 833 | 321,625,311 | Fingal (two rows with no printed amount, one printed `€ -`), the non-local-authority block (one euro over) |
-| 2025 | 913 | 337,188,134 | Kerry, Longford and Wexford other-NTA-streams blocks (the document declares money for rows it does not print) |
-| 2026 | 983 | 305,174,826 | Dublin City, Cork County, Wicklow other-NTA-streams blocks (same); Waterford active travel (one euro under) |
+| 2024 | 898 | 351,755,483 | Galway County (the table prints no total); one Sligo row printed `€ -` |
+| 2025 | 927 | 342,420,134 | Wicklow other-NTA-streams block (rows €50,000 over the printed subtotal); 31 rows printed `N/A*` |
+| 2026 | 1,035 | 326,380,999 | — |
 
 Project rows printed with `N/A*` (2025) are not published: the document states the scheme will be designed under a different project code and prints no allocation. Amounts are published as whole euro; a printed figure with non-zero cents would not be.
 
@@ -120,7 +130,7 @@ curl -L https://data.publicinformation.ie/latest/active-travel-allocations/activ
 ## Known Limitations
 
 - **One row per project per year, not one project.** The same project appears once for each year it was allocated funding; only a real project code joins the records across years.
-- **Provisional codes do not identify projects.** Roughly 1,369 records carry a placeholder code. They are real allocations, but the code cannot be used as a project key, and their identity is derived from the printed project name.
+- **Provisional codes do not identify projects.** Roughly 1,400 records carry a placeholder code. They are real allocations, but the code cannot be used as a project key, and their identity is derived from the printed project name.
 - **Withheld streams are absent, not zero.** Where a stream failed reconciliation it does not appear at all; check the pipeline's run errors for the figures involved.
 - **The 2022 Annex 1 is not used as a check.** It is a programme budget view (€289.0m across A3.1–A3.4 by GDA/regional/rural split) with no per-recipient counterpart in the project tables, so it is not comparable with them and is not published here.
 - **No sub-euro precision.** Allocations are published as whole euro, as printed.

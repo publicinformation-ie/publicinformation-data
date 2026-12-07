@@ -19,7 +19,8 @@ from pathlib import Path
 import pdfplumber
 from allocations import (
     PIPELINE_DIR, PROJECT_TABLE_HEADER, SUMMARY_TABLE_HEADER,
-    alnum, carried, classify_row, make_error, normalise, now_iso, scope,
+    alnum, carried, classify_row, make_error, normalise, now_iso, recover_dropped_cells,
+    scope,
 )
 from lib.cli_utils import add_common_args, add_doc_arg
 from lib.file_utils import append_errors, read_json, write_json, write_status
@@ -81,6 +82,26 @@ def page_part(raw_rows: list[list]) -> str | None:
     return None
 
 
+def read_page_tables(page) -> tuple[list[list], list[dict]]:
+    """Every table on the page, top to bottom, as one list of rows.
+
+    A page can hold more than one table: the other-funding-streams block and the
+    section total are often drawn separately from the project table above them.
+    """
+    rows: list[list] = []
+    recovered: list[dict] = []
+    for table in sorted(page.find_tables(), key=lambda t: (t.bbox[1], t.bbox[0])):
+        table_rows, table_recovered = recover_dropped_cells(
+            table.extract(),
+            [list(row.cells) for row in table.rows],
+            lambda box: page.within_bbox(box).extract_text(),
+        )
+        recovered.extend({**r, "row_index": r["row_index"] + len(rows)}
+                         for r in table_recovered)
+        rows.extend(table_rows)
+    return rows, recovered
+
+
 def extract_document(entry: dict) -> tuple[list[dict], list[dict], list[dict]]:
     """Return (page records, project-table rows, summary rows) for one document."""
     pages: list[dict] = []
@@ -100,7 +121,7 @@ def extract_document(entry: dict) -> tuple[list[dict], list[dict], list[dict]]:
                 })
                 continue
 
-            raw_rows = page.extract_table() or []
+            raw_rows, recovered = read_page_tables(page)
             gate = gate_page(raw_rows)
             declared_part = page_part(raw_rows)
             if declared_part is not None:
@@ -112,6 +133,7 @@ def extract_document(entry: dict) -> tuple[list[dict], list[dict], list[dict]]:
                 "accepted": gate["accepted"],
                 "failed_checks": gate["failed_checks"],
                 **gate["checks"],
+                "recovered_cells": recovered,
             })
             if not gate["accepted"]:
                 continue
@@ -178,6 +200,7 @@ def run(input_data: dict, document: str | None = None) -> tuple[dict, list[dict]
             "pages_accepted": sum(1 for p in pages if p["accepted"]),
             "rows": len(rows),
             "summary_rows": len(summary_rows),
+            "recovered_cells": sum(len(p.get("recovered_cells", [])) for p in pages),
         },
         **carried(input_data),
         "documents": input_data.get("documents", []),

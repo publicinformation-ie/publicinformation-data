@@ -37,9 +37,21 @@ be read has not confirmed anything.
 
 `row_repairs.json` entries with `action: "drop_row"` are applied here, for a row
 the source really prints twice (or prints as an exact duplicate of another),
-keyed by document, page and row index. Every applied repair is reported as
-`RowRepairApplied` with the reason. `set_amount` repairs are applied upstream by
+keyed by document, page and row index. Every applied repair is recorded, with
+its reason, in the output's `applied_repairs` (not in `errors.json`). `set_amount` repairs are applied upstream by
 `normalize_grant_amounts`.
+
+## Reviewed exceptions
+
+`reviewed_exceptions.json` lists streams whose printed rows disagree with the
+printed total and that a human approved for publication. Rows are published
+exactly as printed. An entry names the document, recipient, stream and **both
+sums**; if either figure changes it no longer applies, the stream is withheld
+again and `UnusedReviewedException` is reported. Applied entries are listed in
+the output's `applied_exceptions`, and the stream is marked
+`reconciled: false, accepted_exception: true`. `reconcile_summary` accepts the
+same stream only when the summary prints the approved total. There is no general
+tolerance: add an entry only after checking the source.
 
 ## Output
 
@@ -47,6 +59,7 @@ keyed by document, page and row index. Every applied repair is reported as
 - `sections` — each with `blocks`, `streams` (`extracted_eur`, `declared_eur`,
   `delta_eur`, `reconciled`, `reasons`), `withheld_streams` and `withheld`.
 - `withheld_rows` — every row kept out of publication, with its reason.
+- `applied_repairs` — each `drop_row` repair applied, with the dropped row's cells and the reason.
 
 ## Errors
 
@@ -54,4 +67,3 @@ keyed by document, page and row index. Every applied repair is reported as
 `context.extracted_eur`, `context.declared_eur`, `context.delta_eur`,
 `context.funding_stream`, the recipient and its first page. A section that could
 not be split at all is reported once, with `funding_stream: null`.
-`RowRepairApplied` — informational, for each applied `drop_row`.

@@ -21,6 +21,7 @@ from lib.cli_utils import add_common_args, add_doc_arg
 from lib.file_utils import append_errors, read_json, write_json, write_status
 
 STEP_NAME = "normalize_grant_amounts"
+NOT_APPLICABLE_MARKER = "N/A*"
 STEP_DIR = Path(__file__).parent
 
 
@@ -41,6 +42,7 @@ def run(input_data: dict, document: str | None = None,
     withheld: list[dict] = []
     errors: list[dict] = []
     repair_count = 0
+    applied_repairs: list[dict] = []
 
     for row in rows:
         kind = row["kind"]
@@ -60,15 +62,12 @@ def run(input_data: dict, document: str | None = None,
                 "error": None, "repair": None, "detail": "",
             }
             repair_count += 1
-            errors.append(make_error(
-                STEP_NAME, "RowRepairApplied",
-                f"{row['document_id']} page {row['page']} row {row['row_index']}: "
-                f"amount set to {repair['value']} from row_repairs.json",
-                document_id=row["document_id"], year=row["year"],
-                page=row["page"], row_index=row["row_index"],
-                raw_cell=parsed["raw"], value_used=repair["value"],
-                reason=repair["reason"],
-            ))
+            applied_repairs.append({
+                "document_id": row["document_id"], "year": row["year"],
+                "page": row["page"], "row_index": row["row_index"],
+                "action": "set_amount", "raw_cell": parsed["raw"],
+                "value_used": repair["value"], "reason": repair["reason"],
+            })
 
         row = {**row, "amount_eur": parsed["value"], "amount_raw": parsed["raw"]}
 
@@ -85,9 +84,16 @@ def run(input_data: dict, document: str | None = None,
             row["amount_unreadable"] = True
             kept.append(row)
         else:
-            row["withheld_reason"] = "UnreadableAmount"
+            # `N/A*` is read perfectly well: the document footnotes it as
+            # "Scheme to be designed by NTA consultants under different project
+            # code". There is nothing to fix, so the row is recorded in
+            # `withheld_rows` and not raised as an error.
+            not_applicable = parsed["raw"] == NOT_APPLICABLE_MARKER
+            row["withheld_reason"] = "NotApplicable" if not_applicable else "UnreadableAmount"
             row["amount_error"] = parsed["error"]
             withheld.append(row)
+            if not_applicable:
+                continue
         errors.append(make_error(
             STEP_NAME, "UnreadableAmount",
             f"{row['document_id']} page {row['page']} row {row['row_index']}: "
@@ -109,6 +115,7 @@ def run(input_data: dict, document: str | None = None,
         **carried(input_data),
         "rows": kept,
         "withheld_rows": withheld,
+        "applied_repairs": applied_repairs,
     }
     return output, errors
 
