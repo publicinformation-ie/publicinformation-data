@@ -7,7 +7,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import parse_qs, urldefrag, urljoin, urlparse
+from urllib.parse import parse_qs, unquote, urldefrag, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -33,7 +33,7 @@ _LISTING_TOKENS = {
     "district", "districts",
 }
 _NOT_MINUTES_TOKENS = {
-    "agenda", "agendas", "report", "reports", "scheme", "annual",
+    "agenda", "agendas", "report", "reports", "scheme",
     "published", "minutes-of-agenda", "notice", "notices", "publication",
     "publications",
     # Verbatim transcripts (Wicklow) duplicate the minutes of the same meeting.
@@ -122,11 +122,48 @@ def _looks_like_minutes(link_text, href):
     own_tokens = _tokens(link_text, file_name)
     if own_tokens & _NOT_MINUTES_TOKENS:
         return False
+    # "annual" means an annual report or plan, unless the file names itself
+    # minutes: those are the minutes of the Annual Meeting.
+    if "annual" in own_tokens and not own_tokens & {"minutes", "minute"}:
+        return False
     if _tokens(href) & _NOT_MINUTES_TOKENS:
         return bool(own_tokens & {"minutes", "minute"})
     if _tokens(link_text, href) & {"minutes", "meeting", "minute"}:
         return True
     return False
+
+
+def _may_be_minutes(link_text, href):
+    """True when a link `_looks_like_minutes` rejected still needs a human
+    look: it names itself minutes, or an Annual Meeting. Links that are plainly
+    something else (an agenda or notice by file name, an annual report, plan or
+    statement) are not worth a reviewer's time."""
+    file_tokens = _tokens(unquote(urlparse(href or "").path.rsplit("/", 1)[-1]))
+    own = _tokens(link_text) | file_tokens
+    minutes = {"minutes", "minute"}
+    if file_tokens & {"agenda", "notice"} and not file_tokens & minutes:
+        return False
+    if own & minutes:
+        return True
+    return {"annual", "meeting"} <= own and not own & {
+        "agenda", "agendas", "notice", "notices", "report", "reports",
+        "plan", "statement"}
+
+
+def _link_error(error_type, message, link_text, file_url, source):
+    return {
+        "step": STEP_NAME,
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "error_type": error_type,
+        "error_message": message,
+        "context": {
+            "file_url": file_url,
+            "link_text": link_text,
+            "minutes_page_url": source["minutes_page_url"],
+            "public_body_id": source["public_body_id"],
+            "municipal_district": source.get("municipal_district"),
+        },
+    }
 
 
 def _decode_b64(value):
@@ -207,6 +244,13 @@ def _collect_pdf_link(link, full, source, records, excluded_out,
     if seen is not None and full in seen:
         return True
     if not _looks_like_minutes(text, href):
+        if excluded_out is not None and _may_be_minutes(text, href):
+            if seen is not None:
+                seen.add(full)
+            excluded_out.append(_link_error(
+                "RejectedMinutesLink",
+                f"link may be minutes but was filtered out: {text!r} {full}",
+                text, full, source))
         return True
     if minutes_token_required and not _tokens(text, href) & {"minutes", "minute"}:
         return True
@@ -225,20 +269,7 @@ def _collect_pdf_link(link, full, source, records, excluded_out,
             "link_text": text,
         })
     else:
-        error_type, message = reason
-        excluded_out.append({
-            "step": STEP_NAME,
-            "timestamp": datetime.now(timezone.utc).isoformat(),
-            "error_type": error_type,
-            "error_message": message,
-            "context": {
-                "file_url": full,
-                "link_text": text,
-                "minutes_page_url": source["minutes_page_url"],
-                "public_body_id": source["public_body_id"],
-                "municipal_district": source.get("municipal_district"),
-            },
-        })
+        excluded_out.append(_link_error(*reason, text, full, source))
     return True
 
 

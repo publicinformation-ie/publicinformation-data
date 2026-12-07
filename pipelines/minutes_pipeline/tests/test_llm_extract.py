@@ -228,3 +228,64 @@ def test_opencode_go_responses_effort_none_maps_to_reasoning(monkeypatch):
     assert captured["url"] == "https://opencode.ai/zen/go/v1/responses"
     assert captured["payload"]["reasoning"] == {"effort": "none"}
     assert "thinking" not in captured["payload"]
+
+
+# --- claude-cli provider ------------------------------------------------------
+
+def _fake_cli(monkeypatch, stdout=None, returncode=0, **result):
+    """Stand in for the `claude` executable; returns what it was called with."""
+    import subprocess
+    captured = {}
+    body = {"is_error": False, "stop_reason": "end_turn", "result": '{"motions": []}', **result}
+
+    def run(cmd, **kwargs):
+        captured.update(kwargs, cmd=cmd)
+        return subprocess.CompletedProcess(
+            cmd, returncode, json.dumps(body) if stdout is None else stdout, "boom")
+
+    monkeypatch.setattr(subprocess, "run", run)
+    monkeypatch.setenv("MOTIONS_LLM_PROVIDER", "claude-cli")
+    monkeypatch.delenv("MOTIONS_LLM_MODEL", raising=False)
+    return captured
+
+
+def test_claude_cli_defaults_to_haiku_5_5(monkeypatch):
+    monkeypatch.setenv("MOTIONS_LLM_PROVIDER", "claude-cli")
+    monkeypatch.delenv("MOTIONS_LLM_MODEL", raising=False)
+    assert llm_extract.motions_model() == "claude-haiku-5-5"
+
+
+def test_claude_cli_runs_without_tools_or_local_config(monkeypatch):
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "must-not-be-used")
+    captured = _fake_cli(monkeypatch)
+
+    assert extract_json("SYSTEM", "USER") == {"motions": []}
+
+    cmd = captured["cmd"]
+    assert cmd[:2] == ["claude", "-p"]
+    assert cmd[cmd.index("--model") + 1] == "claude-haiku-5-5"
+    assert cmd[cmd.index("--system-prompt") + 1] == "SYSTEM"
+    assert cmd[cmd.index("--tools") + 1] == ""
+    assert {"--safe-mode", "--strict-mcp-config", "--no-session-persistence"} <= set(cmd)
+    assert captured["input"] == "USER"        # minutes text goes on stdin
+    assert "ANTHROPIC_API_KEY" not in captured["env"]
+    from pathlib import Path
+    assert Path(captured["cwd"]) != Path.cwd()
+    assert captured["timeout"]
+
+
+@pytest.mark.parametrize("failure", [
+    {"is_error": True},
+    {"stop_reason": "max_tokens"},   # a truncated answer must not be published
+    {"returncode": 1},
+    {"stdout": "not json"},
+])
+def test_claude_cli_failures_fail_closed(monkeypatch, failure):
+    _fake_cli(monkeypatch, **failure)
+    assert extract_json("SYSTEM", "USER") is None
+
+
+def test_claude_cli_rejects_an_effort_it_cannot_send(monkeypatch):
+    _fake_cli(monkeypatch)
+    with pytest.raises(ValueError):
+        extract_json("SYSTEM", "USER", effort="none")

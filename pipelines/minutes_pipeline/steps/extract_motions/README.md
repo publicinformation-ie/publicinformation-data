@@ -4,7 +4,7 @@ Extracts the motions from each minutes document via LLM structured extraction, u
 
 ## What it does
 
-1. For each transformed record (with `text`) from `transform_minutes_files`, sends one LLM request per chunk. Documents at or below 80,000 characters are one chunk and keep the original prompt. The request uses a fixed system prompt (motion definition + JSON contract + closed-set `status_label`) and a user prompt built from the record's district/date and chunk text.
+1. For each transformed record (with `text`) from `transform_minutes_files`, sends one LLM request per chunk. Documents at or below 80,000 characters are one chunk and keep the original prompt. The request uses a fixed system prompt (motion definition + JSON contract + closed-set `status_label`) and the prompt's rules: copy motion wording verbatim; leave out sympathies, notices of motion that were not considered, and suggestions neither seconded nor decided. It sends a user prompt built from the record's district/date and chunk text.
 2. Parses the returned JSON `{"meeting_date": <ISO date|null>, "motions": [{motion_text, proposer, seconder, status_label}, …]}`.
 3. **Resolves the meeting date**: a link-derived `meeting_date` is trusted as-is; otherwise the LLM's `meeting_date` is accepted only when it parses to a full calendar day (ISO or day-month-year). Month-only values are rejected — the date stays `null` and `canonicalize_motions` fails closed.
 4. Emits one record per document: all input fields plus a `motions` list — or `motions: null` when the LLM response is unparseable/empty, or when a document guard quarantines it.
@@ -97,4 +97,4 @@ re-attempt failed documents, re-run the step with `--force`.
 
 - `errors.json` — per-document extraction failures and guard skips.
 - `guards.py` — deterministic pre-LLM and post-extraction guard thresholds.
-- Uses `src/lib/llm_extract.py` (env-configurable provider/model/key; sends `x-opencode-session` for the `opencode` provider).
+- Uses `src/lib/llm_extract.py` (env-configurable provider/model/key; sends `x-opencode-session` for the `opencode` provider). `MOTIONS_LLM_PROVIDER=claude-cli` runs Claude Haiku 5.5 through the local `claude` command (no tools, logged-in account).

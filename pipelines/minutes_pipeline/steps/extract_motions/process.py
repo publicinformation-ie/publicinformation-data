@@ -28,6 +28,15 @@ _SYSTEM_PROMPT = (
     "'That the council…' or 'Proposed by…'). "
     "'meeting_date' is the ISO date (YYYY-MM-DD) when stated in the document "
     "(full calendar date only), otherwise null."
+    "\nCopy 'motion_text' word for word from the minutes: do not reword, summarise "
+    "or complete it, and do not use an agenda heading in place of the motion's own "
+    "wording. Where the motion is quoted, copy the quoted wording. If the motion is "
+    "not set out in its own words, copy the sentence that records the decision."
+    "\nDo not include: votes of sympathy or congratulations; a notice of motion that "
+    "the minutes show was not considered, not moved or not reached; or a suggestion, "
+    "request or discussion point that was neither seconded nor put to the meeting "
+    "for a decision. Do include a motion with no recorded seconder if the minutes "
+    "show the meeting decided on it."
 )
 
 
