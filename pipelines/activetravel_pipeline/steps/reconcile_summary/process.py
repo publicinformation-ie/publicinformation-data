@@ -124,6 +124,9 @@ def run(input_data: dict, document: str | None = None,
                 })
                 if extracted == item["amount_eur"]:
                     continue
+                if (active.get("accepted_exception")
+                        and active["declared_eur"] == item["amount_eur"]):
+                    continue  # the summary agrees with the total a reviewer accepted
                 reasons = [
                     f"summary declares {item['amount_eur']:,} for {recipient_name} "
                     f"but the extracted active-travel rows add up to {extracted:,}"

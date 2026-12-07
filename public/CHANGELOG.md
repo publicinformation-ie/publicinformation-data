@@ -4,6 +4,19 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [active-travel-allocations 1.0.0 content refresh] - 2026-12-07
+
+Content refresh only: no field, vocabulary or `owl:versionInfo` change.
+
+### Added
+- 185 records (now 5,060, was 4,875). No record was removed or altered.
+- Rows from tables the extractor had been discarding: it read only the largest table on each page, which lost other-funding-stream blocks and section totals.
+- Streams that now reconcile after cells the table finder dropped are read from the page, including South Dublin 2022 and Fingal 2024.
+- Three streams that differ from the printed total by one euro, approved as reviewed exceptions: Wexford 2022, Campuses, Hospitals, Educational Institutions and Others 2024, and Waterford 2026. The dataset README lists both figures for each.
+
+### Not published
+- Wicklow 2025 other-NTA-streams rows (€655,000 against a printed subtotal of €605,000), Galway County 2024 (no printed total), one row printed `€ -`, and 31 rows printed `N/A*`.
+
 ## [public-body-actions 3.3.0] - 2026-12-06
 
 ### Added

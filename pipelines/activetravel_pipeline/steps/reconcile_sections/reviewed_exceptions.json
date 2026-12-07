@@ -1,0 +1,32 @@
+[
+  {
+    "document_id": "nta-active-travel-2022",
+    "recipient": "Wexford County Council",
+    "funding_stream": "active_travel",
+    "extracted_eur": 4440001,
+    "declared_eur": 4440000,
+    "reason": "Reviewed 2026-12-07: all 23 printed rows read correctly and add to EUR 1 more than the printed total (pages 74-75). Presumed rounding in the source; no second figure confirms it. Rows published as printed.",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "document_id": "nta-active-travel-2024",
+    "recipient": "Campuses, Hospitals, Educational Institutions and Others",
+    "funding_stream": "active_travel",
+    "extracted_eur": 8630172,
+    "declared_eur": 8630171,
+    "reason": "Reviewed 2026-12-07: all 25 printed rows read correctly and add to EUR 1 more than the printed total (page 54). Presumed rounding in the source; no second figure confirms it. Rows published as printed.",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "document_id": "nta-active-travel-2026",
+    "recipient": "Waterford City and County Council",
+    "funding_stream": "active_travel",
+    "extracted_eur": 8499999,
+    "declared_eur": 8500000,
+    "reason": "Reviewed 2026-12-07: all 21 printed rows read correctly and add to EUR 1 less than the printed total (pages 38-39), which the 2026 summary also prints. Three rows of EUR 13,333 appear to be EUR 40,000 split three ways. Rows published as printed.",
+    "source_method": "manual",
+    "overridden": true
+  }
+]

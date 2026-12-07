@@ -38,8 +38,8 @@ being read as `60,000` when the real figure is unknown.
 
 ## What is withheld, and what is not
 
-- A **project row** whose amount cannot be read is withheld (`UnreadableAmount`)
-  and its row is kept in `withheld_rows` for review. Losing the row makes its
+- A **project row** whose amount cannot be read is withheld (`UnreadableAmount`;
+  see `NotApplicable` below) and its row is kept in `withheld_rows` for review. Losing the row makes its
   stream's sum fall short of the declared total, so the stream is withheld at
   reconciliation — which is the intended, visible outcome.
 - An **anchor row** whose amount cannot be read stays in the stream with
@@ -48,17 +48,27 @@ being read as `60,000` when the real figure is unknown.
   segmentation still bracket the block and lets reconciliation say that the
   declared figure is unknown.
 
+## `NotApplicable`
+
+A project row whose amount is exactly `N/A*` is withheld with the reason
+`NotApplicable` in `withheld_rows` and raises no error: the cell is read
+correctly and the document footnotes it as "Scheme to be designed by NTA consultants under different project code". Any
+other non-numeric cell is still `UnreadableAmount`.
+
 ## Committed repairs
 
 A `row_repairs.json` entry with `action: "set_amount"` is applied here, before
 the printed cell is read, keyed by document, page and row index. The correction
-is then reported as `RowRepairApplied` (raw cell, value used, reason), so it
-stays visible in the run. Nine such repairs exist, for the 2022 and 2026 cells
-where a project name overflows into the amount column; each is confirmed by the
+is recorded in the output's `applied_repairs` (raw cell, value used, reason),
+not in `errors.json`: the repair is a committed, human-confirmed correction, so
+it is an audit record rather than a problem to review. Nine such repairs exist,
+for the 2022 and 2026 cells where a project name overflows into the amount
+column; each is confirmed by the
 section's declared total.
 
 ## Output
 
 `rows` (amounts read, with `amount_repair` where one was needed),
-`withheld_rows` (project rows kept out of the stream), and metadata counts of
+`withheld_rows` (project rows kept out of the stream), `applied_repairs` (each
+committed repair used, with the raw cell and reason), and metadata counts of
 rows, withheld rows, applied repairs and whitespace repairs.
