@@ -23,7 +23,10 @@ missing key, or unparseable JSON the caller receives ``None`` and must log the
 document to ``errors.json`` — never guess a partial record.
 
 Configuration (env):
-    MOTIONS_LLM_PROVIDER    "opencode" (default) | "openai" | "anthropic" | "mistral"
+    MOTIONS_LLM_PROVIDER    "opencode" (default) | "claude-cli" | "openai" | "anthropic" |
+                            "mistral". "claude-cli" runs the local `claude` command with
+                            no tools, on its logged-in account (ANTHROPIC_* is ignored);
+                            it cannot set the temperature.
     MOTIONS_LLM_MODEL       model id (default "deepseek-v4-flash" for opencode)
     MOTIONS_LLM_BASE_URL    OpenAI-compatible base URL (default "https://opencode.ai/zen/go/v1").
                             Point it at "https://opencode.ai/zen/v1" for models that only
@@ -46,9 +49,10 @@ _DEFAULT_MODELS = {
     "anthropic": "claude-haiku-4-5-20251001",
     "openai": "gpt-4o-mini",
     "mistral": "mistral-small-latest",
+    "claude-cli": "claude-haiku-5-5",
 }
 
-MOTIONS_PROVIDERS = ("opencode", "openai", "anthropic", "mistral")
+MOTIONS_PROVIDERS = ("opencode", "claude-cli", "openai", "anthropic", "mistral")
 
 #: Models on the /zen/go/v1 gateway that only speak the Responses API:
 #: chat/completions rejects them with 400 ModelProtocolUnsupported. Verified
@@ -192,6 +196,34 @@ def _call_opencode(system: str, user: str, model: str, effort: str | None = None
     return resp.json()["choices"][0]["message"]["content"]
 
 
+def _call_claude_cli(system: str, user: str, model: str) -> str:
+    """One non-interactive `claude` call with no tools and no local config.
+
+    Runs in an empty directory with customisations off, so nothing from this
+    repository or the user's setup reaches the model, and on the logged-in
+    account rather than any API key. Anything but a complete answer raises.
+    """
+    import subprocess
+    import tempfile
+    env = {k: v for k, v in os.environ.items() if not k.startswith("ANTHROPIC_")}
+    with tempfile.TemporaryDirectory() as empty:
+        run = subprocess.run(
+            ["claude", "-p", "--model", model, "--system-prompt", system,
+             "--tools", "", "--safe-mode", "--strict-mcp-config",
+             "--no-session-persistence", "--output-format", "json"],
+            input=user, capture_output=True, text=True, cwd=empty, env=env, timeout=600)
+    if run.returncode != 0:
+        raise RuntimeError(f"claude exited {run.returncode}: {run.stderr[:200]}")
+    try:
+        data = json.loads(run.stdout)
+    except json.JSONDecodeError as exc:
+        # A ValueError would escape extract_json, which re-raises those.
+        raise RuntimeError(f"claude output was not JSON: {run.stdout[:200]!r}") from exc
+    if data.get("is_error") or data.get("stop_reason") != "end_turn":
+        raise RuntimeError(f"claude incomplete answer: stop_reason={data.get('stop_reason')!r}")
+    return data.get("result") or ""
+
+
 def _call_backend(system: str, user: str, model: str) -> str:
     return _call_backend_with_effort(system, user, model)
 
@@ -205,6 +237,8 @@ def _call_backend_with_effort(system: str, user: str, model: str,
         return _call_opencode(system, user, model, effort)
     if effort is not None:
         raise ValueError(f"effort={effort!r} is unverified on provider {provider!r}")
+    if provider == "claude-cli":
+        return _call_claude_cli(system, user, model)
     if provider == "openai":
         import openai  # pyright: ignore[reportMissingImports]  # optional EVAL_JUDGE_PROVIDER backend
         client = openai.OpenAI(

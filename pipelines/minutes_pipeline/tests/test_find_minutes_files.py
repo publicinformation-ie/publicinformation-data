@@ -4,9 +4,11 @@ from types import SimpleNamespace
 from unittest import mock
 
 import pytest
+from bs4 import BeautifulSoup
 
 from steps.find_minutes_files.process import (
     STEP_NAME,
+    _collect_pdf_link,
     _exclusion_reason,
     _looks_like_minutes,
     collect_minutes_links,
@@ -738,3 +740,71 @@ def test_postback_document_url_admits_docx_minutes_but_not_legacy_doc():
     assert [r["file_url"].rsplit("/", 1)[-1] for r in records] == [
         "0Minutes%2014th%20January%2C%202019%20(Monthly).docx"]
     assert records[0]["meeting_date"] == "2019-01-14"
+
+
+@pytest.mark.parametrize("text,href", [
+    ("Minutes - Navan Municipal District Annual Meeting June 2025",
+     "/files/06-2025%20Minutes%20Navan%20MD%20Annual%20Meeting.pdf"),
+    ("Minutes - Navan Municipal District Annual Meeting 2016",
+     "/files/06-2016%20Minutes%20June%20Navan%20Municipal%20District%20Annual.pdf"),
+])
+def test_looks_like_minutes_keeps_annual_meeting_minutes(text, href):
+    assert _looks_like_minutes(text, href)
+
+
+@pytest.mark.parametrize("text,href", [
+    ("Annual Report 2024", "/files/annual-report-2024.pdf"),
+    ("Annual Service Delivery Plan", "/meetings/annual-plan.pdf"),
+    ("Agenda - Annual Meeting June 2025", "/files/agenda.pdf"),
+])
+def test_looks_like_minutes_still_rejects_annual_non_minutes(text, href):
+    assert not _looks_like_minutes(text, href)
+
+
+def _collect_one(text, href):
+    soup = BeautifulSoup(f'<a href="{href}">{text}</a>', "html.parser")
+    records, excluded = [], []
+    source = {"public_body_id": 1511, "municipal_district": "Navan",
+              "minutes_page_url": "https://example.ie/md"}
+    _collect_pdf_link(soup.a, "https://example.ie" + href, source, records, excluded)
+    return records, excluded
+
+
+@pytest.mark.parametrize("text,href", [
+    ("Minutes and Agenda June 2025", "/files/june.pdf"),
+    ("Annual Meeting June 2025", "/files/june-annual-meeting.pdf"),
+])
+def test_a_rejected_link_that_may_be_minutes_is_logged(text, href):
+    records, excluded = _collect_one(text, href)
+    assert records == []
+    assert [e["error_type"] for e in excluded] == ["RejectedMinutesLink"]
+    assert excluded[0]["context"]["link_text"] == text
+    assert excluded[0]["context"]["public_body_id"] == 1511
+
+
+@pytest.mark.parametrize("text,href", [
+    ("Agenda - Annual Meeting June 2025", "/files/agenda.pdf"),
+    ("Public Notice - Meeting June 2025", "/files/notice.pdf"),
+    ("Annual Report 2024", "/files/annual-report-2024.pdf"),
+])
+def test_a_clear_non_minutes_link_is_not_logged(text, href):
+    assert _collect_one(text, href) == ([], [])
+
+
+@pytest.mark.parametrize("text,href", [
+    ("Public Notice - Kells Municipal District Minutes July 2014",
+     "/files/07-2014%20-%20July%20Kells%20Public%20Notice.pdf"),
+    ("Agenda - Kells Municipal District Minutes July 2014",
+     "/files/07-2014%20-%20July%20Kells%20Agenda.pdf"),
+    ("Annual Report 2023 - Meeting of Limerick Council", "/files/04-e-annual-report.pdf"),
+    ("Draft Annual Service Delivery Plan - Meeting of Council", "/files/plan.pdf"),
+    ("Annual Financial Statement 2022 - Meeting of Council", "/files/afs.pdf"),
+])
+def test_a_link_that_is_plainly_something_else_is_not_logged(text, href):
+    assert _collect_one(text, href) == ([], [])
+
+
+def test_an_agenda_label_on_a_minutes_file_is_logged_for_review():
+    records, excluded = _collect_one("Agenda", "/files/Minutes-April-2016.pdf")
+    assert records == []
+    assert [e["error_type"] for e in excluded] == ["RejectedMinutesLink"]
