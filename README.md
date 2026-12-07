@@ -42,7 +42,7 @@ Twelve datasets are published as versioned Linked Data under `public/latest/<dat
 | datacatalogue.gov.ie Links | v1.0.0 | 76 | [`public/latest/datacatalogue-gov-ie-links/README.md`](public/latest/datacatalogue-gov-ie-links/README.md) |
 | lobbying.ie Links | v1.0.0 | 121 | [`public/latest/lobbying-ie-links/README.md`](public/latest/lobbying-ie-links/README.md) |
 | Staff Numbers | v1.0.0 | 220 | [`public/latest/staff-numbers/README.md`](public/latest/staff-numbers/README.md) |
-| Public Body Actions | v3.2.0 | 839 | [`public/latest/public-body-actions/README.md`](public/latest/public-body-actions/README.md) |
+| Public Body Actions | v3.3.0 | 839 | [`public/latest/public-body-actions/README.md`](public/latest/public-body-actions/README.md) |
 | Motions | v1.0.0 | 3,959 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |
 | Active Travel Allocations | v1.0.0 | 4,875 | [`public/latest/active-travel-allocations/README.md`](public/latest/active-travel-allocations/README.md) |
 

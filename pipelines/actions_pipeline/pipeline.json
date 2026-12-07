@@ -3,10 +3,17 @@
     "/pipelines/document_pipeline/steps/extract_actions",
     "resolve_action_identity",
     "extract_relationships",
-    "extract_milestones"
+    "extract_milestones",
+    "extract_stated_deadlines"
   ],
   "input_steps": {
     "resolve_action_identity": "/pipelines/document_pipeline/steps/extract_actions",
-    "extract_milestones": "resolve_action_identity"
+    "extract_milestones": "resolve_action_identity",
+    "extract_stated_deadlines": "resolve_action_identity"
+  },
+  "paid_steps": {
+    "extract_stated_deadlines": [
+      "llm"
+    ]
   }
 }

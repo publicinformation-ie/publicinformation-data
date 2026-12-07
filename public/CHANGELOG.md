@@ -4,6 +4,16 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [public-body-actions 3.3.0] - 2026-12-06
+
+### Added
+- `action-status-observations.csv` gains `stated_deadline_start`, `stated_deadline_end`, `stated_deadline_precision` and `stated_deadline_quote`: the delivery target the latest progress report states in its free-text update, with the exact sentence it came from. Populated only on the latest observation of an open action.
+- `extract_stated_deadlines`, a guarded LLM step in `actions_pipeline`, with a committed response cache so reruns pay only for new text.
+
+### Notes
+- MINOR: additive columns. `actions.csv`, the relationships, the milestones and every value of `original_deadline_*` and `reported_deadline_*` are unchanged.
+- Precision over recall: ambiguous text yields no date; no date is published unless the quote is a verbatim substring of the update and the label parses through the shared deadline parser.
+
 ## [public-body-actions 3.2.0 content refresh] - 2026-12-06
 
 Content refresh only: no field, vocabulary or `owl:versionInfo` change.
