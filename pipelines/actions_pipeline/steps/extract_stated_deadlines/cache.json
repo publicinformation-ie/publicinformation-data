@@ -1,4 +1,14 @@
 {
+  "01554461fc44e5fe186c65213d7a82e6": {
+    "cached_at": "2026-12-07T09:54:38.882235+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
   "031d2582e1c17921d37d76a805ee8754": {
     "cached_at": "2026-12-07T08:59:53.684631+00:00",
     "model": "deepseek-v4.1-flash",
@@ -49,6 +59,26 @@
       "target": "Q1 2024"
     }
   },
+  "076e4eea51e3213f9c771187905400e4": {
+    "cached_at": "2026-12-07T10:27:37.338376+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "On 12 November 2025, Government approved the preparation of a General Scheme for the Maritime Area Planning (Marine Protected Areas) (Amendment) Bill which will amend the Maritime Area Planning Act 2021.",
+      "reason": "past_event",
+      "target": "12 November 2025"
+    }
+  },
+  "07cfc80b891c403cb33c761491b3aa11": {
+    "cached_at": "2026-12-07T10:17:44.116905+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "New timeline for 500Ha, is end 2026.",
+      "reason": "delivery_target",
+      "target": "end 2026"
+    }
+  },
   "0d893db76426e058925ea04273ffc45c": {
     "cached_at": "2026-12-07T09:02:46.215880+00:00",
     "model": "deepseek-v4.1-flash",
@@ -69,6 +99,26 @@
       "target": "Q4 2026"
     }
   },
+  "11721bb796e92571d3db7011739c6641": {
+    "cached_at": "2026-12-07T10:01:11.385268+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The award of LCIS contracts is targeted for Q1 2024.",
+      "reason": "delivery_target",
+      "target": "Q1 2024"
+    }
+  },
+  "11774bff53f2635d0f8ac5b584f3f618": {
+    "cached_at": "2026-12-07T10:29:15.359808+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "A further meeting of the Wetlands Working Group will also be held in January 2026.",
+      "reason": "past_event",
+      "target": "January 2026"
+    }
+  },
   "12065f8bece511d3c2b0a1a51b53a5c5": {
     "cached_at": "2026-12-07T09:05:21.613116+00:00",
     "model": "deepseek-v4.1-flash",
@@ -77,6 +127,16 @@
       "quote": "The 2023 review has been carried out by SEAI and, subject to the SEAI Management Board approval, will be submitted to the Minister for consideration, on a phased basis, in early 2024.",
       "reason": "delivery_target",
       "target": "early 2024"
+    }
+  },
+  "12baf517eba5bd89678dabaca84f483f": {
+    "cached_at": "2026-12-07T10:07:08.813896+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Report on public sector capacity is expected to be delivered in Q1 2024.",
+      "reason": "delivery_target",
+      "target": "Q1 2024"
     }
   },
   "15e964ce3bb2f49c087319ecafa6ac77": {
@@ -89,6 +149,36 @@
       "target": "December 2026"
     }
   },
+  "165ccdc0441dca5e8b8de7759ff19d74": {
+    "cached_at": "2026-12-07T10:18:53.167383+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "with a view to course delivery commencing in Q3 and Q4 2026",
+      "reason": "delivery_target",
+      "target": "Q3 and Q4 2026"
+    }
+  },
+  "16d04abe15711777d863eed43363e03f": {
+    "cached_at": "2026-12-07T10:09:15.755484+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "16d302b6b48c55dcfce65adcb6c88027": {
+    "cached_at": "2026-12-07T10:21:05.112416+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
   "17fde72c303df5969c458da9bd203c27": {
     "cached_at": "2026-12-07T09:07:22.622638+00:00",
     "model": "deepseek-v4.1-flash",
@@ -99,10 +189,50 @@
       "target": "this year"
     }
   },
+  "1810832dfaef09ae42db5a0579c8e1c2": {
+    "cached_at": "2026-12-07T10:17:41.329164+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The indicative timeline for publishing the vision document (and accompanying reports as required by the CAP action) is Q4 2026.",
+      "reason": "delivery_target",
+      "target": "Q4 2026"
+    }
+  },
   "18669555d7356c297d20c19b0f6fc931": {
     "cached_at": "2026-12-07T09:04:23.084160+00:00",
     "model": "deepseek-v4.1-flash",
     "prompt_version": 1,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "18e515f1a35392780434bc43412e3f7e": {
+    "cached_at": "2026-12-07T09:57:43.274552+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The overall construction plan will see the delivery of the project in 2025.",
+      "reason": "delivery_target",
+      "target": "2025"
+    }
+  },
+  "1c1f12a9543747c00f6e6aebe60140b4": {
+    "cached_at": "2026-12-07T10:14:52.404051+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "It is anticipated that the draft GMATS will go to public consultation in early 2027, with a finalised Strategy in place in 2027.",
+      "reason": "delivery_target",
+      "target": "2027"
+    }
+  },
+  "1c4dd77764412c8797acd39785c9b9d6": {
+    "cached_at": "2026-12-07T09:58:00.696035+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
     "response": {
       "quote": "",
       "reason": "no_date",
@@ -179,6 +309,26 @@
       "target": null
     }
   },
+  "21c1136dd05ce619e9650a1f23046e21": {
+    "cached_at": "2026-12-07T10:25:31.211079+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "New timeline for delayed actions and reason for delay: Q1 2026",
+      "reason": "delivery_target",
+      "target": "Q1 2026"
+    }
+  },
+  "21d7d718336508ea126ef7d430b2e070": {
+    "cached_at": "2026-12-07T09:59:26.269474+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "A webinar highlighting the insights was held on 26 October 2023 and published online.",
+      "reason": "past_event",
+      "target": "26 October 2023"
+    }
+  },
   "2283a662f607aa56c55b14b48f22873a": {
     "cached_at": "2026-12-07T09:02:03.618213+00:00",
     "model": "deepseek-v4.1-flash",
@@ -197,6 +347,36 @@
       "quote": "",
       "reason": "no_date",
       "target": null
+    }
+  },
+  "23064cf2a87f8a26409e51158edad596": {
+    "cached_at": "2026-12-07T10:07:46.201199+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Carbon cycle conference postponed to 2024 will link to the accreditation of first sites by ICOS.",
+      "reason": "past_event",
+      "target": "2024"
+    }
+  },
+  "2358b64ba738ce442bea733e4b963ffd": {
+    "cached_at": "2026-12-07T10:17:25.554690+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "236e4fee02b46b41f73407034d7c988d": {
+    "cached_at": "2026-12-07T10:06:25.862974+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Work on the general scheme is in its final stages and it is expected to be submitted to Government for approval in July 2026.",
+      "reason": "delivery_target",
+      "target": "July 2026"
     }
   },
   "252e6496e24178eca3ec0162b059b291": {
@@ -239,6 +419,16 @@
       "target": "2027"
     }
   },
+  "2a2b6e3d280cfb552b5e5aa1808f87f7": {
+    "cached_at": "2026-12-07T10:04:20.634789+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "In February 2023, the Department of Public Expenditure and Reform (DPENDR) and the Department of Climate, Energy and the Environment (DCEE) published a joint research paper",
+      "reason": "past_event",
+      "target": "February 2023"
+    }
+  },
   "2b614a2f9b1f0e5a15c6edcda79d8f34": {
     "cached_at": "2026-12-07T09:17:05.663182+00:00",
     "model": "deepseek-v4.1-flash",
@@ -249,6 +439,46 @@
       "target": "Q4 2025"
     }
   },
+  "2baf02f93d416a4a3927bfe2c335567a": {
+    "cached_at": "2026-12-07T10:28:49.566389+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "New timeline for 500Ha, end 2026.",
+      "reason": "delivery_target",
+      "target": "end 2026"
+    }
+  },
+  "2bd7075e783c8b9226f44a8cddfafb4a": {
+    "cached_at": "2026-12-07T10:03:47.608876+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Regarding public procurement of low carbon cement material, a draft Green Public Procurement Strategy and Action Plan, which was made available for public consultation on 29 September 2023, includes an action to implement construction related technical guidelines once established by the Cement and Construction Sector Decarbonisation Working Group.",
+      "reason": "past_event",
+      "target": "29 September 2023"
+    }
+  },
+  "2cdfdcf91f212a91dba65bb1cdad8ecf": {
+    "cached_at": "2026-12-07T09:53:59.661321+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "2eb40850df32c3e14b8f546def696db9": {
+    "cached_at": "2026-12-07T10:19:02.037284+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
   "302158eb20d8db20c29c8a570b4a7111": {
     "cached_at": "2026-12-07T09:09:01.322421+00:00",
     "model": "deepseek-v4.1-flash",
@@ -257,6 +487,26 @@
       "quote": "",
       "reason": "no_date",
       "target": null
+    }
+  },
+  "343c846a2ca142a3212e842096dd5ba9": {
+    "cached_at": "2026-12-07T10:08:49.937203+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The outcome of the public consultation was finalised and was published in in May 2026.",
+      "reason": "past_event",
+      "target": "May 2026"
+    }
+  },
+  "345ea80eda287accec2fd36ecb7c2742": {
+    "cached_at": "2026-12-07T09:58:27.836778+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The report is due to be published in February 2024.",
+      "reason": "delivery_target",
+      "target": "February 2024"
     }
   },
   "3528e6b850540412372a9751ccfedf7f": {
@@ -279,6 +529,36 @@
       "target": null
     }
   },
+  "355325dbbab1627f52f1fe6a6acc9b3b": {
+    "cached_at": "2026-12-07T10:20:11.129731+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The simulation of climate scenario downscaling of the remaining models is currently running on our supercomputing resources and outputs are expected to be complete in early July 2026.",
+      "reason": "delivery_target",
+      "target": "early July 2026"
+    }
+  },
+  "38db12a3f6e9653eeadd6f758e13b3c5": {
+    "cached_at": "2026-12-07T10:19:58.259853+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "3945d024cf6e2eda12263ebbfbcc8494": {
+    "cached_at": "2026-12-07T10:10:55.385113+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
   "3a731e7b645d8409a0d96cbbf2cd866a": {
     "cached_at": "2026-12-07T09:01:27.257527+00:00",
     "model": "deepseek-v4.1-flash",
@@ -287,6 +567,36 @@
       "quote": "Postponed until H2 2024 due to priority being given to processing a high demand for construction products certification.",
       "reason": "delivery_target",
       "target": "H2 2024"
+    }
+  },
+  "3b163c9e2d83c8491824a4fe3b598c44": {
+    "cached_at": "2026-12-07T10:12:31.611606+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "marked as complete for 2025",
+      "reason": "past_event",
+      "target": "2025"
+    }
+  },
+  "3b78666761315505dcc28dd4050570d8": {
+    "cached_at": "2026-12-07T09:55:53.300152+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Postponed until H2 2024 due to priority being given to processing a high demand for construction products certification.",
+      "reason": "delivery_target",
+      "target": "H2 2024"
+    }
+  },
+  "3cecee9a7990af82416643debece22df": {
+    "cached_at": "2026-12-07T10:20:38.532503+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Q4 2026 remains the anticipated completion date.",
+      "reason": "delivery_target",
+      "target": "Q4 2026"
     }
   },
   "3df8a0b5e8ba610ec4fa00e3dea67aa5": {
@@ -369,6 +679,26 @@
       "target": null
     }
   },
+  "4571f7d66348b8d4581a2e9916463c87": {
+    "cached_at": "2026-12-07T10:07:55.723117+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The draft Galway Metropolitan Area Transport Strategy (GMATS) is now intended to be published for consultation by the end of Q1 2024, inclusive of a feasibility study on a light rail system.",
+      "reason": "delivery_target",
+      "target": "end of Q1 2024"
+    }
+  },
+  "46ce0611e055120f5a15dbe7e788d4cf": {
+    "cached_at": "2026-12-07T10:10:56.979084+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
   "46daf85ba0f6c337bc799a8c6e36c955": {
     "cached_at": "2026-12-07T09:17:35.315826+00:00",
     "model": "deepseek-v4.1-flash",
@@ -409,6 +739,16 @@
       "target": "end 2026"
     }
   },
+  "484a1012080ea5c2e0a6f52b6fe1d385": {
+    "cached_at": "2026-12-07T10:21:02.792237+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Final publications anticipated in Q4 2026",
+      "reason": "delivery_target",
+      "target": "Q4 2026"
+    }
+  },
   "4cac16ea20ba9e8c201d3b220c1ba00a": {
     "cached_at": "2026-12-07T09:12:40.894472+00:00",
     "model": "deepseek-v4.1-flash",
@@ -417,6 +757,26 @@
       "quote": "by April 2028",
       "reason": "delivery_target",
       "target": "April 2028"
+    }
+  },
+  "4cd152aae53bbcea3931308b8779f94d": {
+    "cached_at": "2026-12-07T10:08:21.947049+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "These are currently being reviewed and will be resolved in early 2024.",
+      "reason": "range",
+      "target": "early 2024"
+    }
+  },
+  "4dc62284d169fb4bf98c76549f77ae82": {
+    "cached_at": "2026-12-07T10:28:20.831398+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The public consultation for the Second Whole-of-Government Circular Economy Strategy concluded on 5 November 2025",
+      "reason": "past_event",
+      "target": "5 November 2025"
     }
   },
   "4e120e06f3842fc91b63b39cc5549127": {
@@ -447,6 +807,56 @@
       "quote": "The CRU detailed consultation on Electricity Generation and System Services Connection Policy was published on 20 December 2023 with a target for decision in H1 2024.",
       "reason": "delivery_target",
       "target": "H1 2024"
+    }
+  },
+  "525b4772acbf2f4f82e6b2893be7363c": {
+    "cached_at": "2026-12-07T10:16:31.922878+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "52f65fe1e70fc1d4eef9d16110bc3632": {
+    "cached_at": "2026-12-07T10:09:17.539375+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "540f1cffa4afaf01dbde4a3a416bccb0": {
+    "cached_at": "2026-12-07T10:12:48.379186+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "A draft of the Framework document has been approved for publication and will be published in Q3 2026.",
+      "reason": "delivery_target",
+      "target": "Q3 2026"
+    }
+  },
+  "544ebac32d08bca4576721962ca97dc3": {
+    "cached_at": "2026-12-07T10:06:56.646408+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "571eb5af3027efdb2680d2925730544f": {
+    "cached_at": "2026-12-07T09:54:30.066660+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Report due for publication Q1 2024.",
+      "reason": "past_event",
+      "target": "Q1 2024"
     }
   },
   "57fdedf500314940d6f49d7172e1b190": {
@@ -489,10 +899,70 @@
       "target": "June 2025"
     }
   },
+  "634d0f0616715874face09fb2b713860": {
+    "cached_at": "2026-12-07T10:13:43.215348+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The final policy to be presented to Government for approval by end Q4 2026.",
+      "reason": "delivery_target",
+      "target": "end Q4 2026"
+    }
+  },
+  "637809da63f3fe4a2159c776abcf4dc0": {
+    "cached_at": "2026-12-07T09:54:37.517910+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "6516d54400116b75ba5645b45790da1d": {
+    "cached_at": "2026-12-07T10:06:34.466378+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "It is planned to complete this work in the first six months of 2024.",
+      "reason": "delivery_target",
+      "target": "first six months of 2024"
+    }
+  },
   "65aaa639328c345b35025aecd61f9609": {
     "cached_at": "2026-12-07T08:59:55.676180+00:00",
     "model": "deepseek-v4.1-flash",
     "prompt_version": 1,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "65c9baa88bb72b35d7165095021be43f": {
+    "cached_at": "2026-12-07T09:56:01.858782+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Estimated completion date is Q4 2026.",
+      "reason": "delivery_target",
+      "target": "Q4 2026"
+    }
+  },
+  "66035dc39132bcec1d48c0280b8dfd0f": {
+    "cached_at": "2026-12-07T10:13:35.009841+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Final publications anticipated in Q4 2026",
+      "reason": "delivery_target",
+      "target": "Q4 2026"
+    }
+  },
+  "663fcd6e5f87abf9179b62ee1f431606": {
+    "cached_at": "2026-12-07T10:07:51.071526+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
     "response": {
       "quote": "",
       "reason": "no_date",
@@ -529,6 +999,16 @@
       "target": "end of May 2026"
     }
   },
+  "68d6178cc9bcdbececc17ff33adb647d": {
+    "cached_at": "2026-12-07T10:01:06.539840+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
   "69e9a03ec34924a349292c3e81d8048f": {
     "cached_at": "2026-12-07T09:12:24.323723+00:00",
     "model": "deepseek-v4.1-flash",
@@ -539,6 +1019,16 @@
       "target": null
     }
   },
+  "6bece1b7ce5375e400fce4736c7ffc79": {
+    "cached_at": "2026-12-07T10:23:07.945494+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "CAP 26 Corrective Action Modelling Project",
+      "reason": "programme_name",
+      "target": "26"
+    }
+  },
   "6c0fdf6bb8ba10ce570769523b06f404": {
     "cached_at": "2026-12-07T09:18:09.014037+00:00",
     "model": "deepseek-v4.1-flash",
@@ -547,6 +1037,16 @@
       "quote": "This action is expected to be fully completed during Q4 2026.",
       "reason": "delivery_target",
       "target": "Q4 2026"
+    }
+  },
+  "6d369dc9dc31d9e12467bfbf37230fc3": {
+    "cached_at": "2026-12-07T10:16:35.217496+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "It is expected the Framework will be published in Q1 2027.",
+      "reason": "delivery_target",
+      "target": "Q1 2027"
     }
   },
   "6d7fc6b903cab8a8455a65c2a230772c": {
@@ -609,6 +1109,16 @@
       "target": "Q1 2026"
     }
   },
+  "72f362e58c34bdcd17f011d0ad58b31c": {
+    "cached_at": "2026-12-07T10:20:31.402441+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
   "7395bfe0ec78c907463e86f9f9d688a9": {
     "cached_at": "2026-12-07T09:15:07.075223+00:00",
     "model": "deepseek-v4.1-flash",
@@ -617,6 +1127,16 @@
       "quote": "final Evaluation Reports issued in Q4 2026",
       "reason": "delivery_target",
       "target": "Q4 2026"
+    }
+  },
+  "7510ab11a5fcf246308edc02d392d0a4": {
+    "cached_at": "2026-12-07T09:56:06.424937+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "will be sent to the Minister for consideration in Q3 2026.",
+      "reason": "delivery_target",
+      "target": "Q3 2026"
     }
   },
   "7658e2029ff0b1617da8ffe6347ef269": {
@@ -647,6 +1167,16 @@
       "quote": "outputs are expected to be complete in early July 2026",
       "reason": "delivery_target",
       "target": "early July 2026"
+    }
+  },
+  "79da1fd6f0d8f347e338378269341028": {
+    "cached_at": "2026-12-07T09:55:51.219253+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Research seminar took place in Grange on 29 November.",
+      "reason": "past_event",
+      "target": "29 November"
     }
   },
   "79ddcd05467f8bc0b6c7367e6d7a7737": {
@@ -689,6 +1219,26 @@
       "target": "Q1 2024"
     }
   },
+  "7cd57910076a9a653ab0bcfbca790337": {
+    "cached_at": "2026-12-07T10:08:54.519565+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "SEAI are in the final stages of developing the NLA with an expected publication of the NLA due in Q3 2026.",
+      "reason": "delivery_target",
+      "target": "Q3 2026"
+    }
+  },
+  "7d007bc37813960e28581c10953ad3af": {
+    "cached_at": "2026-12-07T09:57:10.251333+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The final report will be submitted to the Minister for the Environment, Climate and Communications for consideration in Q1 2024.",
+      "reason": "range",
+      "target": "Q1 2024"
+    }
+  },
   "7db839019447145ea275f2022a6dad47": {
     "cached_at": "2026-12-07T09:03:30.427712+00:00",
     "model": "deepseek-v4.1-flash",
@@ -699,6 +1249,56 @@
       "target": "February 2024"
     }
   },
+  "7eaf2e8e054e47d96a0f11e712f31a09": {
+    "cached_at": "2026-12-07T10:15:59.624340+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Once these areas are finalised, the plan will be submitted for Ministerial approval to submit it to the European Commission in Q3 2026.",
+      "reason": "delivery_target",
+      "target": "Q3 2026"
+    }
+  },
+  "7f4c17188b47fbba8b61c42b9610e507": {
+    "cached_at": "2026-12-07T10:04:16.651149+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The 2023 review has been carried out by SEAI and, subject to the SEAI Management Board approval, will be submitted to the Minister for consideration, on a phased basis, in early 2024.",
+      "reason": "delivery_target",
+      "target": "early 2024"
+    }
+  },
+  "80766f295437cb7ce6051dc78918059d": {
+    "cached_at": "2026-12-07T09:57:34.102873+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "80a1312be6c54b7539d59fe0213a2a43": {
+    "cached_at": "2026-12-07T10:18:41.335883+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The JT Strategy is due for delivery in Q4 2026.",
+      "reason": "programme_name",
+      "target": "Q4 2026"
+    }
+  },
+  "8466288f7ba6d2947c2c4021993a7389": {
+    "cached_at": "2026-12-07T10:12:17.520558+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "It is expected that there will be a public consultation on the LARES in Q3 2026.",
+      "reason": "no_date",
+      "target": "Q3 2026"
+    }
+  },
   "856eee8da787100aca5802ad4fbc0afa": {
     "cached_at": "2026-12-07T09:17:10.018676+00:00",
     "model": "deepseek-v4.1-flash",
@@ -707,6 +1307,16 @@
       "quote": "To facilitate this level of engagement, the Plan will be submitted to the Commission, for approval, in H2 2026.",
       "reason": "delivery_target",
       "target": "H2 2026"
+    }
+  },
+  "85e12e7eaa811d8e4daac9aee97e85df": {
+    "cached_at": "2026-12-07T09:55:21.198043+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "This final phase of consultation will close on 27 February 2024",
+      "reason": "past_event",
+      "target": "27 February 2024"
     }
   },
   "860ba80f1446762c62f28dad234523ae": {
@@ -759,6 +1369,26 @@
       "target": "Q1 2024"
     }
   },
+  "8a692744f8191ed4b9fc7989563c651f": {
+    "cached_at": "2026-12-07T10:20:29.974176+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "8beb04bd207ae6caceeea26565bedd6b": {
+    "cached_at": "2026-12-07T09:55:59.228503+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "SEAI headcount was at 229 at end December 2023.",
+      "reason": "past_event",
+      "target": "end December 2023"
+    }
+  },
   "8bebb7f8033ffece1ad5dd201bc49155": {
     "cached_at": "2026-12-07T09:02:52.810327+00:00",
     "model": "deepseek-v4.1-flash",
@@ -779,6 +1409,36 @@
       "target": "end of Q1 2026"
     }
   },
+  "8dcef39d966a60ef2f895bfaece2a827": {
+    "cached_at": "2026-12-07T10:05:26.191360+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "8e9baa1cfddeb26f44656285c1a42640": {
+    "cached_at": "2026-12-07T10:11:39.580844+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "8fb1c3d2fce3bc14355ba5a3cf3eeeae": {
+    "cached_at": "2026-12-07T10:15:22.709868+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "An Initial Roadmap will be produced in Q3 2026.",
+      "reason": "delivery_target",
+      "target": "Q3 2026"
+    }
+  },
   "8fc282f298e74b4ab3124b3cf7260f40": {
     "cached_at": "2026-12-07T09:10:35.525692+00:00",
     "model": "deepseek-v4.1-flash",
@@ -787,6 +1447,26 @@
       "quote": "",
       "reason": "no_date",
       "target": null
+    }
+  },
+  "8fc60e4ced045c99029182e488065802": {
+    "cached_at": "2026-12-07T09:57:53.696213+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "It is anticipated that the Platform will be commissioned in Q1 2024.",
+      "reason": "delivery_target",
+      "target": "Q1 2024"
+    }
+  },
+  "914f9b4a313ba74116b3d11bf8851d38": {
+    "cached_at": "2026-12-07T10:15:12.269720+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The FARM project commenced in February 2026",
+      "reason": "past_event",
+      "target": "February 2026"
     }
   },
   "915a6e7a42408bc913a8c0e3447ea08d": {
@@ -849,6 +1529,56 @@
       "target": "Q2 2024"
     }
   },
+  "9a8b48dd55ef50ef0d02e28c098a5ae6": {
+    "cached_at": "2026-12-07T10:16:12.049381+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "To facilitate this level of engagement, the Plan will be submitted to the Commission, for approval, in H2 2026.",
+      "reason": "delivery_target",
+      "target": "H2 2026"
+    }
+  },
+  "9ad7c78fccbc6e9b540c92760b14ded8": {
+    "cached_at": "2026-12-07T10:21:06.382171+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "9b7fa49379b0660d11c10f13cba5a95e": {
+    "cached_at": "2026-12-07T10:07:06.171954+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "No report will be published on the Local Authority (LA) Climate Action Plans (CAPs) in advance of their adoption and publication in Q1 2024.",
+      "reason": "delivery_target",
+      "target": "Q1 2024"
+    }
+  },
+  "9c50a2a7cf47fcea6b3c57c00329236b": {
+    "cached_at": "2026-12-07T10:05:57.260879+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "a number of research outputs will be produced in 2024",
+      "reason": "delivery_target",
+      "target": "2024"
+    }
+  },
+  "9d323874c7d343c0b31fdc68ba9a716f": {
+    "cached_at": "2026-12-07T09:54:13.738381+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The equivalent report from EirGrid had not been received by 15 December.",
+      "reason": "past_event",
+      "target": "15 December"
+    }
+  },
   "9d5a3103aa36f273a1f8f11f01d7b7c2": {
     "cached_at": "2026-12-07T09:00:14.493817+00:00",
     "model": "deepseek-v4.1-flash",
@@ -889,6 +1619,26 @@
       "target": null
     }
   },
+  "a3b9671d6564eed6c1688539905001ac": {
+    "cached_at": "2026-12-07T09:59:11.220696+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "A full report for National Dialogue on Climate Action (NDCA) 2023 will be published in Q1 2024 including outputs from National Climate Stakeholder Forum (NCSF) 4.",
+      "reason": "delivery_target",
+      "target": "Q1 2024"
+    }
+  },
+  "a4498c67a6148f832f44249f6e3c5378": {
+    "cached_at": "2026-12-07T10:00:36.724439+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Examples of best practice were captured through the 2023 Climate Conversations and National Climate Stakeholder Forums.",
+      "reason": "past_event",
+      "target": "2023"
+    }
+  },
   "a5d0e37b15cdb6f935161c99d71b21a1": {
     "cached_at": "2026-12-07T09:21:16.563475+00:00",
     "model": "deepseek-v4.1-flash",
@@ -897,6 +1647,16 @@
       "quote": "It is planned that the existing system will be replaced in Q2 2027 and to roll out to the expanded area over the subsequent 12 months.",
       "reason": "delivery_target",
       "target": "Q2 2027"
+    }
+  },
+  "a5f9a3ecceec229823ca3c4625bb7884": {
+    "cached_at": "2026-12-07T10:07:47.858779+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
     }
   },
   "a602c7c90391a095e5998ef117f4be64": {
@@ -919,6 +1679,16 @@
       "target": "early 2024"
     }
   },
+  "a62a9204304089aa6f5bc7c5a594c97a": {
+    "cached_at": "2026-12-07T10:11:34.957164+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "the Roadmap will be published by Q4 2026",
+      "reason": "delivery_target",
+      "target": "Q4 2026"
+    }
+  },
   "a76caed6d1734d53d14327dd2d5972cd": {
     "cached_at": "2026-12-07T09:19:09.336019+00:00",
     "model": "deepseek-v4.1-flash",
@@ -929,6 +1699,16 @@
       "target": null
     }
   },
+  "a77e316a4f1e0b0e68b7b65fa31658ac": {
+    "cached_at": "2026-12-07T10:26:52.733048+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Ireland’s final NPF-AFI is expected to be submitted to the EU Commission and published in Q4, 2026",
+      "reason": "delivery_target",
+      "target": "Q4, 2026"
+    }
+  },
   "a88ff51b1a41779759ff7c64978a9559": {
     "cached_at": "2026-12-07T09:20:27.893444+00:00",
     "model": "deepseek-v4.1-flash",
@@ -937,6 +1717,16 @@
       "quote": "Q4 2026 remains the anticipated completion date.",
       "reason": "delivery_target",
       "target": "Q4 2026"
+    }
+  },
+  "a8c6c56232717ef4a05232b222dfe0c5": {
+    "cached_at": "2026-12-07T10:06:49.942768+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "In 2025, 297 organisations were requested to prepare Climate Action Roadmaps.",
+      "reason": "past_event",
+      "target": "2025"
     }
   },
   "a913bc9f6f76bc79e8b2efa4f02c9d1a": {
@@ -959,10 +1749,60 @@
       "target": "Q4 2025"
     }
   },
+  "a9870da49dc99a396d117002485ea2c1": {
+    "cached_at": "2026-12-07T10:08:04.400073+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "the NTA remains on schedule to achieve 1,500 EV buses in the fleet by 2030.",
+      "reason": "delivery_target",
+      "target": "2030"
+    }
+  },
+  "aaab7abdb6ec24a5c32cd308b36e9e00": {
+    "cached_at": "2026-12-07T10:05:03.015974+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "This action will be reviewed as work on CAP26 progresses.",
+      "reason": "programme_name",
+      "target": "CAP26"
+    }
+  },
+  "ab58063cc95dd7e6074107b692f1a939": {
+    "cached_at": "2026-12-07T10:15:24.062011+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "aca165a517d982cae554b894409ae3ce": {
+    "cached_at": "2026-12-07T09:54:20.031968+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Process for the provision for climate change adaptation within the Minor Works Scheme has been developed, with approval pending of the revised Scheme. Expected in Q1 2024.",
+      "reason": "delivery_target",
+      "target": "Q1 2024"
+    }
+  },
   "ad23d463162b4c93343d11947256e7e3": {
     "cached_at": "2026-12-07T09:13:22.603760+00:00",
     "model": "deepseek-v4.1-flash",
     "prompt_version": 1,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "ad335145fb6ea768060974b7f226f36a": {
+    "cached_at": "2026-12-07T09:54:15.877109+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
     "response": {
       "quote": "",
       "reason": "no_date",
@@ -977,6 +1817,16 @@
       "quote": "with a target date for completion by Q4 2027",
       "reason": "delivery_target",
       "target": "Q4 2027"
+    }
+  },
+  "ae7aa32c3ca519a2e26af5a5a4b8c40f": {
+    "cached_at": "2026-12-07T09:57:58.516924+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Development of the revised scheme will take place over the course of 2024.",
+      "reason": "delivery_target",
+      "target": "2024"
     }
   },
   "af7c0999fff8942de40f72d39bd00077": {
@@ -999,6 +1849,36 @@
       "target": null
     }
   },
+  "b0967947841d04d25fc78f27558519ab": {
+    "cached_at": "2026-12-07T10:25:37.348363+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "It is now expected by the end of Q4 2026 according to CRUs workplan for 2026.",
+      "reason": "delivery_target",
+      "target": "end of Q4 2026"
+    }
+  },
+  "b0d4bd895fc1f392f4543c0b3556c979": {
+    "cached_at": "2026-12-07T10:25:13.857971+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "2025-2028 Statement of Strategy",
+      "reason": "programme_name",
+      "target": "2025-2028"
+    }
+  },
+  "b13418aaaa03eeff1a5d35409cd67d51": {
+    "cached_at": "2026-12-07T10:01:39.345541+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
   "b1c1b0caddccd9c1926a8d3d692262c5": {
     "cached_at": "2026-12-07T09:01:43.190172+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1007,6 +1887,36 @@
       "quote": "will be sent to the Minister for consideration in Q3 2026.",
       "reason": "delivery_target",
       "target": "Q3 2026"
+    }
+  },
+  "b2f09e7b47570f7508a100ebabd68247": {
+    "cached_at": "2026-12-07T09:58:04.916820+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "b383a07f3cd028eb563f75013a1c84f3": {
+    "cached_at": "2026-12-07T10:09:19.926884+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The Roadmap’s visual form was presented at the SEAI Public Sector conference in May 2025.",
+      "reason": "past_event",
+      "target": "May 2025"
+    }
+  },
+  "b387d66d6cfe528ee86c76cd205291cd": {
+    "cached_at": "2026-12-07T10:16:08.381902+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "a panel was created in Q4 2025",
+      "reason": "past_event",
+      "target": "Q4 2025"
     }
   },
   "b4e3aeb566bcd0bff3700dd04579d211": {
@@ -1039,6 +1949,16 @@
       "target": "Q3 2026"
     }
   },
+  "b68db638bf70c9b8dd1ec35d5e86d79e": {
+    "cached_at": "2026-12-07T09:54:47.962851+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The current expected delivery date of the biomethane upgrader is Q1 2024 with commissioning also occurring at this time.",
+      "reason": "delivery_target",
+      "target": "Q1 2024"
+    }
+  },
   "b6a0146de67e5d5367bfb9c8de08dd43": {
     "cached_at": "2026-12-07T09:12:54.598404+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1059,6 +1979,16 @@
       "target": "Q3 2026"
     }
   },
+  "bb4413bd90d6a27f31b987f06b7a1df2": {
+    "cached_at": "2026-12-07T10:08:12.619468+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The Safe Routes to School Programme (SRTS) is progressing with projects at 179 schools completed as of the end of May 2026.",
+      "reason": "past_event",
+      "target": "end of May 2026"
+    }
+  },
   "bd7e86e6fb787ba463589c4cca50d4be": {
     "cached_at": "2026-12-07T09:10:44.570822+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1067,6 +1997,36 @@
       "quote": "expected publication of the NLA due in Q3 2026",
       "reason": "delivery_target",
       "target": "Q3 2026"
+    }
+  },
+  "bded9e985460a93df7909f8d27ec7827": {
+    "cached_at": "2026-12-07T10:06:52.611443+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The documents will be finalised and published in early 2024.",
+      "reason": "delivery_target",
+      "target": "early 2024"
+    }
+  },
+  "be43b2792b706e30f98de2a195837f83": {
+    "cached_at": "2026-12-07T10:27:32.545816+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "work to begin December 2026",
+      "reason": "delivery_target",
+      "target": "December 2026"
+    }
+  },
+  "bfb4c421135134e45e9fd8b1d70ba1de": {
+    "cached_at": "2026-12-07T09:58:02.893192+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "DECC held a working session with stakeholders on 4 October 2023.",
+      "reason": "past_event",
+      "target": "4 October 2023"
     }
   },
   "c0da84d83ad9b81ab774f65f2ab9a425": {
@@ -1079,6 +2039,16 @@
       "target": null
     }
   },
+  "c34ac69ca23ad8f9a71bf1bb81ab0c84": {
+    "cached_at": "2026-12-07T10:25:21.695893+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Phase 2 (SEAI staff engagement on design and development) and R&I strategy to be launched by end of Q1 2026 to complement SEAI's organisational Statement of Strategy.",
+      "reason": "delivery_target",
+      "target": "end of Q1 2026"
+    }
+  },
   "c4ca9557ddb8b01ccd81c41aa193df31": {
     "cached_at": "2026-12-07T09:00:08.803493+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1089,6 +2059,26 @@
       "target": "Q1 2024"
     }
   },
+  "c5eda97ba742f82bb5224a34df4c4795": {
+    "cached_at": "2026-12-07T10:15:19.397201+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The NCCRA was published by the Environmental Protection Agency (EPA) in June 2025",
+      "reason": "past_event",
+      "target": "June 2025"
+    }
+  },
+  "c6266b90b91b81ff87f643823a287b12": {
+    "cached_at": "2026-12-07T10:04:17.991314+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
   "c63fa08eb1d3b0f4dbb45f08a433d661": {
     "cached_at": "2026-12-07T09:21:03.485580+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1097,6 +2087,16 @@
       "quote": "The European Commission indicated in its Automotive Package of December 2025 its intention to proceed with the repeal of car labelling Directive 1999/94/EC to be replaced by a Regulation.",
       "reason": "past_event",
       "target": "December 2025"
+    }
+  },
+  "c6b90aba0cc18420db59837e771c587d": {
+    "cached_at": "2026-12-07T10:05:29.681719+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The remaining two peats sites will be setup by the end of Q1 2024.",
+      "reason": "delivery_target",
+      "target": "Q1 2024"
     }
   },
   "ca2c94d85865e710b964075a8d40c981": {
@@ -1119,6 +2119,16 @@
       "target": null
     }
   },
+  "cdaf1e8b5601cea3c1bd9bb17cbe45e1": {
+    "cached_at": "2026-12-07T09:57:51.031127+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Project 2: Tom Johnson House final occupancy by DECC (client) expected Q2 2024",
+      "reason": "delivery_target",
+      "target": "Q2 2024"
+    }
+  },
   "ce551b7ca9b134e39bce4c4c2888d229": {
     "cached_at": "2026-12-07T09:01:30.121154+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1127,6 +2137,26 @@
       "quote": "Estimated completion date is Q4 2026.",
       "reason": "delivery_target",
       "target": "Q4 2026"
+    }
+  },
+  "ce731b51a30dd53b852e1ed7480ee059": {
+    "cached_at": "2026-12-07T10:01:57.862884+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The CRU detailed consultation on Electricity Generation and System Services Connection Policy was published on 20 December 2023 with a target for decision in H1 2024.",
+      "reason": "delivery_target",
+      "target": "H1 2024"
+    }
+  },
+  "ced2665d174841d49106c9c86e62c444": {
+    "cached_at": "2026-12-07T10:16:14.620117+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The fifth onshore Renewable Electricity Support Scheme (RESS 5) auction and the Offshore RESS Tonn Nua auction were both completed in 2025 as per the respective auction timetables.",
+      "reason": "past_event",
+      "target": "2025"
     }
   },
   "cf8a7f38f6f4aff4e1f1de73e7eaa5a1": {
@@ -1149,6 +2179,16 @@
       "target": "end of Q4 2026"
     }
   },
+  "d08fcc28fd77ae2c65d985f03bc61d0c": {
+    "cached_at": "2026-12-07T10:23:14.766162+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "It is planned that the existing system will be replaced in Q2 2027",
+      "reason": "delivery_target",
+      "target": "Q2 2027"
+    }
+  },
   "d1872539cb8a66e897d810292c54b4ca": {
     "cached_at": "2026-12-07T09:01:34.045687+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1159,6 +2199,16 @@
       "target": "end December 2023"
     }
   },
+  "d3eff744b00e86e053e47a66032ae840": {
+    "cached_at": "2026-12-07T10:06:07.077951+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The timeframe for publication of the marine planning guidelines is being extended to the end of 2027",
+      "reason": "delivery_target",
+      "target": "end of 2027"
+    }
+  },
   "d45c4138c1a84d153f17ce1bd515fc3b": {
     "cached_at": "2026-12-07T09:08:06.417984+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1167,6 +2217,16 @@
       "quote": "SEAI met with DECC in late 2023 to workshop the approach.",
       "reason": "past_event",
       "target": "late 2023"
+    }
+  },
+  "d49d59dc5964c9f30c8b630cac1b7c76": {
+    "cached_at": "2026-12-07T10:09:01.396172+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "One recommendation will be finalised before the end of 2026.",
+      "reason": "delivery_target",
+      "target": "end of 2026"
     }
   },
   "d4e5963a8c35ef9d282b27c27b64545d": {
@@ -1209,6 +2269,16 @@
       "target": "early 2024"
     }
   },
+  "dace5ec723c806ca2ec346c5d6ea3126": {
+    "cached_at": "2026-12-07T10:07:14.227971+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "A governance structure will be formed in early 2024 to support the participating cities in the EU Climate Neutral and Smart Cities Mission.",
+      "reason": "delivery_target",
+      "target": "early 2024"
+    }
+  },
   "dbf649b5f5ef01cc9aba7592feab652e": {
     "cached_at": "2026-12-07T09:05:59.340407+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1217,6 +2287,26 @@
       "quote": "The remaining two peats sites will be setup by the end of Q1 2024.",
       "reason": "delivery_target",
       "target": "end of Q1 2024"
+    }
+  },
+  "dc797a5887c8963543f45c46888631e0": {
+    "cached_at": "2026-12-07T10:14:47.416106+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "was rolled out in Q2 2026",
+      "reason": "past_event",
+      "target": "Q2 2026"
+    }
+  },
+  "dcb1760936dba814863d4dc6d131d00c": {
+    "cached_at": "2026-12-07T10:12:35.858591+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "ZEVI continues to work towards the target of 60-80 chargers to be installed at community facilities by end of 2026.",
+      "reason": "delivery_target",
+      "target": "end of 2026"
     }
   },
   "dd4d0a4df38c4d4baf403874e2a84d48": {
@@ -1229,6 +2319,16 @@
       "target": "2025"
     }
   },
+  "dd7db3fb4c0be50a4ba15cb298caf537": {
+    "cached_at": "2026-12-07T10:01:43.527467+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "However, the draft Guidelines could not be prepared by Q4 2023 as previously envisaged as the approach to publication of the Guidelines is now integrated with the Draft Revision to the National Planning Framework (NPF) and the Renewable Electricity Spatial Policy Framework (RESPF) White Paper.",
+      "reason": "past_event",
+      "target": "Q4 2023"
+    }
+  },
   "dd96e9b25b534cb9c6cb4f703bca1353": {
     "cached_at": "2026-12-07T09:03:06.909802+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1239,6 +2339,36 @@
       "target": null
     }
   },
+  "df68da519f1470c220d320df967c5625": {
+    "cached_at": "2026-12-07T10:26:48.155309+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The European Commission has agreed to a revised timeframe of end March 2026 for the submission of the plan to the Commission for its final approval.",
+      "reason": "delivery_target",
+      "target": "end March 2026"
+    }
+  },
+  "e0dece67c3e3de064c6942762116920a": {
+    "cached_at": "2026-12-07T10:11:36.646394+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "e29018c1f58ac9079156c170a944fcdd": {
+    "cached_at": "2026-12-07T09:55:56.153154+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Estimated completion date is Q4 2026.",
+      "reason": "delivery_target",
+      "target": "Q4 2026"
+    }
+  },
   "e2a0944c9dbe37472d0a94a2e3715720": {
     "cached_at": "2026-12-07T09:13:58.054972+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1247,6 +2377,36 @@
       "quote": "ZEVI continues to work towards the target of 60-80 chargers to be installed at community facilities by end of 2026.",
       "reason": "delivery_target",
       "target": "end of 2026"
+    }
+  },
+  "e37e9c7baeaf2d9dfe8c7b918100a68e": {
+    "cached_at": "2026-12-07T10:07:10.844243+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Work is ongoing with delivery expected in Q1 2024.",
+      "reason": "delivery_target",
+      "target": "Q1 2024"
+    }
+  },
+  "e45dc38a0492b6ba81209abcb4f47eed": {
+    "cached_at": "2026-12-07T10:10:01.384019+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "e58997e0c2131af3d039ed42c61c1b47": {
+    "cached_at": "2026-12-07T10:27:45.419424+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "This work will continue in CAP 2026 to deliver for Ireland’s long term national and EU climate targets.",
+      "reason": "programme_name",
+      "target": "2026"
     }
   },
   "e649de1805e874304c61b264f11b914f": {
@@ -1269,6 +2429,76 @@
       "target": "Q4 2026"
     }
   },
+  "e713dcad4a1175ab05adac500fba9562": {
+    "cached_at": "2026-12-07T10:08:45.172716+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "6-week public consultation closed on 14 June.",
+      "reason": "past_event",
+      "target": "14 June"
+    }
+  },
+  "e8343d528643ebb3a7fda73c3537ef72": {
+    "cached_at": "2026-12-07T10:07:34.290320+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "publication of the updated thematic assessment planned for Q2 2024",
+      "reason": "delivery_target",
+      "target": "Q2 2024"
+    }
+  },
+  "e85c24562a3ec0dcff3904376c085fc3": {
+    "cached_at": "2026-12-07T10:07:00.318831+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "SEAI met with DECC in late 2023 to workshop the approach.",
+      "reason": "past_event",
+      "target": "late 2023"
+    }
+  },
+  "e8ca80c3f7bf15ccf5c07154df845fd2": {
+    "cached_at": "2026-12-07T09:57:25.685246+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "A draft of the guideline document has been produced, with the final version due to be completed during Q2 2024.",
+      "reason": "delivery_target",
+      "target": "Q2 2024"
+    }
+  },
+  "e928e26bb94f689498e37c61a79c6d39": {
+    "cached_at": "2026-12-07T09:58:15.230838+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "eae38cf524ab46e327bacbfa211ee9d6": {
+    "cached_at": "2026-12-07T10:11:45.503107+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "EL/24/4 is expected to be complete by Q2 2027.",
+      "reason": "delivery_target",
+      "target": "Q2 2027"
+    }
+  },
+  "ebae73059598edc91cb4f9fdb36307c8": {
+    "cached_at": "2026-12-07T10:18:14.686062+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Preliminary work on Just Transition indicators was undertaken and published in 2025.",
+      "reason": "past_event",
+      "target": "2025"
+    }
+  },
   "ebbd2f364e285729abb2295646ffea28": {
     "cached_at": "2026-12-07T09:17:38.389028+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1277,6 +2507,36 @@
       "quote": "It is expected the Framework will be published in Q1 2027.",
       "reason": "delivery_target",
       "target": "Q1 2027"
+    }
+  },
+  "ec1baf8a5c246d21cae34966f362b995": {
+    "cached_at": "2026-12-07T10:21:08.982919+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "ec5ad9140f4edbb99f49670f94631d92": {
+    "cached_at": "2026-12-07T10:11:31.811551+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "National Policy Statement and Roadmap on Circular Textiles 2026-2028",
+      "reason": "programme_name",
+      "target": "2026-2028"
+    }
+  },
+  "ef5985f26e8bb5d46fed7b8633726d3c": {
+    "cached_at": "2026-12-07T10:06:27.670266+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "It is expected to be delivered in Q1 2024.",
+      "reason": "delivery_target",
+      "target": "Q1 2024"
     }
   },
   "f0714a6860c884855da45e754141ca54": {
@@ -1299,6 +2559,26 @@
       "target": null
     }
   },
+  "f143afc8db6def7da60df63ec154dba7": {
+    "cached_at": "2026-12-07T10:06:54.195799+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
+    }
+  },
+  "f1d5fc27af02e7a4f578b15680f920b6": {
+    "cached_at": "2026-12-07T10:29:39.550830+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Seeking a Geologist from panel in Q1 2026",
+      "reason": "no_date",
+      "target": "Q1 2026"
+    }
+  },
   "f235cc172e8eb366d84b17d34d643377": {
     "cached_at": "2026-12-07T09:08:59.048661+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1307,6 +2587,16 @@
       "quote": "Carbon cycle conference postponed to 2024",
       "reason": "past_event",
       "target": "2024"
+    }
+  },
+  "f3ee28874f7e308a586172959055690d": {
+    "cached_at": "2026-12-07T10:26:43.016645+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "Work on the NLA is now expected to be concluded in Q2 2026, with publication expected shortly thereafter.",
+      "reason": "delivery_target",
+      "target": "Q2 2026"
     }
   },
   "f571678341c2535c5db94c5c9cc49fcb": {
@@ -1319,6 +2609,26 @@
       "target": "Q3 2026"
     }
   },
+  "f6951ba3e3e9d498ab6632024fc5cfb8": {
+    "cached_at": "2026-12-07T10:28:27.679931+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The final policy to be presented to Government for approval by end Q4 2026.",
+      "reason": "delivery_target",
+      "target": "end Q4 2026"
+    }
+  },
+  "f7a6198c4cc44963b9a88af75196c551": {
+    "cached_at": "2026-12-07T10:17:46.207957+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "This action is expected to be fully completed during Q4 2026.",
+      "reason": "delivery_target",
+      "target": "Q4 2026"
+    }
+  },
   "f90367774533c10f0ebfb4baec384644": {
     "cached_at": "2026-12-07T09:24:06.591109+00:00",
     "model": "deepseek-v4.1-flash",
@@ -1327,6 +2637,36 @@
       "quote": "A further meeting of the Wetlands Working Group will also be held in January 2026.",
       "reason": "past_event",
       "target": "January 2026"
+    }
+  },
+  "fa63fa5d04dcf06e25c6d073ecdfee5d": {
+    "cached_at": "2026-12-07T10:20:36.297882+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The final policy to be presented to Government for approval by end Q4 2026.",
+      "reason": "delivery_target",
+      "target": "end Q4 2026"
+    }
+  },
+  "fcfccb1e33b0b3479060048c57b5831b": {
+    "cached_at": "2026-12-07T10:03:40.012529+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "The Report is expected to be circulated to the wider Working Group in Q1 2024 before being published.",
+      "reason": "no_date",
+      "target": "Q1 2024"
+    }
+  },
+  "fe6cd6e5ed4fe5add811ba30c78381e5": {
+    "cached_at": "2026-12-07T10:11:47.453312+00:00",
+    "model": "deepseek-v4.1-flash",
+    "prompt_version": 2,
+    "response": {
+      "quote": "",
+      "reason": "no_date",
+      "target": null
     }
   },
   "ffd5124bb9be5585b243131bcb65dd05": {
