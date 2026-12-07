@@ -8,6 +8,7 @@ here is published without a verbatim quote in the source text.
 import hashlib
 import json
 import os
+import re
 import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
@@ -15,7 +16,7 @@ from pathlib import Path
 from lib import llm_extract
 from lib.date_parse import parse_date
 
-PROMPT_VERSION: int = 1
+PROMPT_VERSION: int = 2
 TARGET_PRECISIONS = frozenset({"day", "month", "quarter", "year", "range"})
 REASONS = frozenset({"delivery_target", "past_event", "programme_name", "range", "no_date"})
 OVERDUE_STATUSES = frozenset({"Delayed", "Modified"})
@@ -28,7 +29,8 @@ Return exactly one JSON object and nothing else:
 
 Rules:
 - target is the date or period the update mentions, copied as printed: for example "Q2 2026", "2028", "March 2027", "Q1 2026 - Q4 2026". Copy it even when it is not a delivery target.
-- reason is "delivery_target" only when the sentence commits to delivering this action by that date. Otherwise classify why the date is not a target: "past_event" (something already done), "programme_name" (a programme or scheme name), "range" (a year range that is not a delivery date), or "no_date" when no date is mentioned.
+- reason is "delivery_target" only when the sentence commits to delivering this action by that date. "Due for delivery in Q4 2026" is a delivery target. The date must commit to delivering this action, not a different plan, report, scheme, or project named in the update.
+- Otherwise classify why the date is not a target: "past_event" (something already done), "programme_name" (the date is part of a programme or scheme name/title, not a delivery commitment), "range" (a year range that is not a delivery date), or "no_date" when no date is mentioned.
 - When no date is mentioned, target is null and reason is "no_date".
 - quote must be copied character-for-character from the update text, including the date expression; use "" only when target is null.
 - Do not infer a date. If it is ambiguous, return null with reason "no_date"."""
@@ -105,6 +107,27 @@ def _normalise(text: str) -> str:
     return " ".join(str(text).split())
 
 
+def _normalise_target(target: str) -> str:
+    """Normalize loose date labels to forms parse_date understands.
+
+    Strips hedges like "end of"/"early"/"late" and stray commas so the named
+    period is parsed without guessing a different date.
+    """
+    text = _normalise(target).replace(",", "")
+    text = re.sub(
+        r"^(?:by\s+)?(?:the\s+)?(?:end\s+of|end|early|late|beginning\s+of|beginning)\s+",
+        "", text, flags=re.I)
+    return text.strip()
+
+
+_COMMENCEMENT_RE = re.compile(
+    r"\b(?:begin|begins|began|commence|commences|commenced|commencement)\b", re.I)
+
+
+def _is_commencement(quote: str) -> bool:
+    return bool(_COMMENCEMENT_RE.search(quote))
+
+
 def extract_target(response: dict, observation: dict) -> tuple[dict | None, dict | None]:
     if not valid_response(response):
         return None, _error(observation, "StatedDeadlineInvalidResponse",
@@ -115,7 +138,10 @@ def extract_target(response: dict, observation: dict) -> tuple[dict | None, dict
     if quote not in _normalise(observation.get("progress_text_clean") or ""):
         return None, _error(observation, "StatedDeadlineQuoteNotInSource",
                             f"quote not found in update text: {response['quote']!r}")
-    parsed = parse_date(response["target"])
+    if _is_commencement(quote):
+        return None, _error(observation, "StatedDeadlineNotDeliveryTarget",
+                            f"quote signals commencement, not delivery: {response['quote']!r}")
+    parsed = parse_date(_normalise_target(response["target"]))
     if not parsed or parsed.get("precision") not in TARGET_PRECISIONS \
             or not parsed.get("start") or not parsed.get("end"):
         return None, _error(observation, "StatedDeadlineDateUnparseable",
