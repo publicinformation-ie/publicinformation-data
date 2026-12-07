@@ -6,13 +6,12 @@ Fifth step of `actions_pipeline`, reading `resolve_action_identity/output.json` 
 
 ## Scope
 
-- Climate Action Plan reports only (`report_slug` starting `climate-action-plan-`).
-- Only the latest observation of each action.
-- Observations with status `Complete` are skipped, as are those with empty update text.
+- Climate Action Plan actions only (`plan_slug` starting `climate-action-plan-`).
+- Only the latest observation of each selected action (by `as_of`). Observations with status `Complete` are skipped, as are those with empty update text.
 
 ## Model and cache
 
-The model is `STATED_DEADLINE_MODEL`, falling back to the motions model (`llm_extract.motions_model()`). The prompt version is `PROMPT_VERSION` in `stated_deadlines.py`. `cache.json` is keyed by sha256 of the update text, prompt version and model, so a re-run with unchanged inputs makes no model call. Only schema-valid responses are cached. `--force` does not bypass the cache; delete `cache.json` to redo the calls.
+The model is `STATED_DEADLINE_MODEL`, falling back to `MOTIONS_LLM_MODEL`, then `deepseek-v4.1-flash`. The prompt version is `PROMPT_VERSION` in `stated_deadlines.py`. `cache.json` is keyed by sha256 of the update text, prompt version and model, so a re-run with unchanged inputs makes no model call. Only schema-valid responses are cached. `--force` does not bypass the cache; delete `cache.json` to redo the calls.
 
 ## Output
 
@@ -28,4 +27,5 @@ The model is `STATED_DEADLINE_MODEL`, falling back to the motions model (`llm_ex
 | `StatedDeadlineInvalidResponse` | JSON does not match the response schema |
 | `StatedDeadlineDateUnparseable` | The target label does not parse to a dated precision |
 | `StatedDeadlineQuoteNotInSource` | The quote is not a substring of the update text |
+| `StatedDeadlineNotDeliveryTarget` | The quote signals commencement, not delivery |
 | `StatedDeadlineBeforeReport` | A delivery target ends before the report's `as_of` while the observation is neither `Delayed` nor `Modified` |
