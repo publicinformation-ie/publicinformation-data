@@ -228,3 +228,111 @@ def test_opencode_go_responses_effort_none_maps_to_reasoning(monkeypatch):
     assert captured["url"] == "https://opencode.ai/zen/go/v1/responses"
     assert captured["payload"]["reasoning"] == {"effort": "none"}
     assert "thinking" not in captured["payload"]
+
+
+# --- claude-cli provider ------------------------------------------------------
+
+def _fake_cli(monkeypatch, stdout=None, returncode=0, **result):
+    """Stand in for the `claude` executable; returns what it was called with."""
+    import subprocess
+    captured = {}
+    body = {"is_error": False, "stop_reason": "end_turn", "result": '{"motions": []}', **result}
+
+    def run(cmd, **kwargs):
+        captured.update(kwargs, cmd=cmd)
+        return subprocess.CompletedProcess(
+            cmd, returncode, json.dumps(body) if stdout is None else stdout, "boom")
+
+    monkeypatch.setattr(subprocess, "run", run)
+    monkeypatch.setenv("MOTIONS_LLM_PROVIDER", "claude-cli")
+    monkeypatch.delenv("MOTIONS_LLM_MODEL", raising=False)
+    return captured
+
+
+def test_claude_cli_defaults_to_haiku_5_5(monkeypatch):
+    monkeypatch.setenv("MOTIONS_LLM_PROVIDER", "claude-cli")
+    monkeypatch.delenv("MOTIONS_LLM_MODEL", raising=False)
+    assert llm_extract.motions_model() == "claude-haiku-5-5"
+
+
+def test_claude_cli_runs_without_tools_or_local_config(monkeypatch):
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "must-not-be-used")
+    captured = _fake_cli(monkeypatch)
+
+    assert extract_json("SYSTEM", "USER") == {"motions": []}
+
+    cmd = captured["cmd"]
+    assert cmd[:2] == ["claude", "-p"]
+    assert cmd[cmd.index("--model") + 1] == "claude-haiku-5-5"
+    assert cmd[cmd.index("--system-prompt") + 1] == "SYSTEM"
+    assert cmd[cmd.index("--tools") + 1] == ""
+    assert {"--safe-mode", "--strict-mcp-config", "--no-session-persistence"} <= set(cmd)
+    assert captured["input"] == "USER"        # minutes text goes on stdin
+    assert "ANTHROPIC_API_KEY" not in captured["env"]
+    from pathlib import Path
+    assert Path(captured["cwd"]) != Path.cwd()
+    assert captured["timeout"]
+
+
+@pytest.mark.parametrize("failure", [
+    {"is_error": True},
+    {"stop_reason": "max_tokens"},   # a truncated answer must not be published
+    {"returncode": 1},
+    {"stdout": "not json"},
+])
+def test_claude_cli_failures_fail_closed(monkeypatch, failure):
+    _fake_cli(monkeypatch, **failure)
+    assert extract_json("SYSTEM", "USER") is None
+
+
+def test_claude_cli_rejects_an_effort_it_cannot_send(monkeypatch):
+    _fake_cli(monkeypatch)
+    with pytest.raises(ValueError):
+        extract_json("SYSTEM", "USER", effort="none")
+
+
+def _stub_chat_post(monkeypatch, payload):
+    bodies = []
+
+    class FakeResp:
+        ok = True
+        status_code = 200
+        text = "{}"
+
+        def json(self):
+            return payload
+
+    def fake_post(url, headers=None, json=None, timeout=None):
+        bodies.append(json)
+        return FakeResp()
+
+    monkeypatch.delenv("MOTIONS_LLM_BASE_URL", raising=False)
+    monkeypatch.setattr(llm_extract, "_opencode_api_key", lambda: "test-key")
+    monkeypatch.setattr("requests.post", fake_post)
+    return bodies
+
+
+def test_opencode_usage_sink_leaves_request_body_unchanged(monkeypatch):
+    usage = {"prompt_tokens": 10, "completion_tokens": 2}
+    bodies = _stub_chat_post(monkeypatch, {
+        "usage": usage,
+        "choices": [{"finish_reason": "stop", "message": {"content": "{}"}}]})
+    sink = []
+    assert llm_extract._call_opencode("sys", "usr", "claude-haiku-5-5") == "{}"
+    assert llm_extract._call_opencode("sys", "usr", "claude-haiku-5-5",
+                                      usage_sink=sink) == "{}"
+    assert bodies[0] == bodies[1] == {
+        "model": "claude-haiku-5-5", "temperature": 0.0,
+        "messages": [{"role": "system", "content": "sys"},
+                     {"role": "user", "content": "usr"}]}
+    assert sink == [{"usage": usage, "cost": None, "finish_reason": "stop"}]
+
+
+def test_opencode_usage_recorded_even_when_content_is_missing(monkeypatch):
+    usage = {"prompt_tokens": 10, "completion_tokens": 2}
+    _stub_chat_post(monkeypatch, {"usage": usage, "cost": "0.001",
+                                  "choices": [{"finish_reason": "length"}]})
+    sink = []
+    with pytest.raises(KeyError):
+        llm_extract._call_opencode("s", "u", "m", usage_sink=sink)
+    assert sink == [{"usage": usage, "cost": "0.001", "finish_reason": "length"}]

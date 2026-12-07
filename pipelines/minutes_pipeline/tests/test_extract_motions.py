@@ -6,6 +6,7 @@ import pytest
 
 from steps.extract_motions.process import (
     STEP_NAME,
+    _SYSTEM_PROMPT,
     build_user_prompt,
     extract_one,
     process,
@@ -328,3 +329,23 @@ def test_process_logs_guard_skip_with_evidence(tmp_path, make_writer):
     out = read_json(tmp_path / "output.json")
     assert out["results"][0]["motions"] is None
     assert out["results"][0]["skip_reason"] == "ce_recommendation_schedule"
+
+
+def _systems_seen(record, **kwargs):
+    seen = []
+
+    def api_fn(system, user, session_id):
+        seen.append(system)
+        return '{"motions": []}'
+
+    extract_one(record, api_fn=api_fn, **kwargs)
+    return seen
+
+
+def test_extract_one_uses_production_prompt_by_default():
+    assert _systems_seen(_doc()) == [_SYSTEM_PROMPT]
+
+
+def test_extract_one_accepts_an_alternative_system_prompt():
+    long_doc = _doc(text="x " * (MAX_CHUNK_CHARS // 2 + 100))
+    assert _systems_seen(long_doc, system="OLD") == ["OLD", "OLD"]
