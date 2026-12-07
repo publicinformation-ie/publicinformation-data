@@ -137,3 +137,33 @@ def test_differences_label_supported_and_unclear():
     assert checks.differences([MOTION], [], TEXT) == (["supported"], [])
     wrong_status = {**MOTION, "status_label": "deferred"}
     assert checks.differences([], [wrong_status], TEXT) == ([], ["unclear"])
+
+
+REQUEST = "that repairs to the surface of Chapel Lane be done"
+
+
+@pytest.mark.parametrize("tail", [
+    "and be carried out as a matter of urgency",
+    "but these were not carried out",
+    "and the balance is carried forward to next year",
+    "from the sum carried over from 2016",
+    "where works are carried on a regular basis"])
+def test_carried_in_ordinary_prose_is_not_a_decision(tail):
+    c = _one(_motion(REQUEST), f"Cllr A asked {REQUEST} {tail}.")
+    assert not c["decision_present"]
+
+
+@pytest.mark.parametrize("tail", [
+    "The motion was carried on the proposal of Cllr B",
+    "Carried on the casting vote of the Cathaoirleach",
+    "The amended motion was carried on a show of hands",
+    "Carried on a vote of ten to six",
+    "Carried by ten votes to six"])
+def test_carried_by_a_vote_is_still_a_decision(tail):
+    c = _one(_motion(REQUEST), f"Cllr A moved {REQUEST}. {tail}.")
+    assert c["decision_present"] and not c["status_mismatch"]
+
+
+@pytest.mark.parametrize("placeholder", ["null", "None", "N/A", "not recorded", "-"])
+def test_placeholder_seconder_does_not_count(placeholder):
+    assert checks.count_gap([{**MOTION, "seconder": placeholder}], TEXT) == 1

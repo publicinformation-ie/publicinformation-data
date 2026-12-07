@@ -167,3 +167,25 @@ def test_report_shows_the_gateway_list_cost_and_allowance():
     md = report.render(_records(change=change), FILES, PRICES)
     assert "| haiku new/1 | $0.030000 | $0.120000 |" in md
     assert "not returned" in report.render(_records(), FILES, PRICES)
+
+
+def _decision_section(haiku_allowance, deepseek_allowance):
+    def change(record):
+        allowance = (haiku_allowance if record["model_key"] == "haiku"
+                     else deepseek_allowance)
+        record["calls"][0]["usage"]["opencode"] = {"list_cost": 0.001,
+                                                   "allowance": allowance}
+    md = report.render(_records(change=change), FILES, PRICES)
+    return md.split("## Decision")[1].split("## Cells")[0]
+
+
+def test_decision_warns_when_the_allowance_reverses_the_list_price():
+    section = _decision_section(0.004, 0.001)
+    assert "Haiku $0.004000, deepseek $0.001000" in section
+    assert "contradicts criterion 1" in section
+
+
+def test_decision_shows_allowance_without_a_warning_when_it_agrees():
+    section = _decision_section(0.001, 0.004)
+    assert "Haiku $0.001000, deepseek $0.004000" in section
+    assert "contradicts" not in section

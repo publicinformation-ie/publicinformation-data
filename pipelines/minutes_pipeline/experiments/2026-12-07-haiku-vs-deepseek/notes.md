@@ -1,0 +1,6 @@
+- One rule was corrected after the plan fixed it, before any result was read: "carried out", "carried forward", "carried over" and "carried on" (without vote wording) no longer count as a decision, and "null"-style seconders no longer count as a seconder.
+- Other ordinary prose ("agreed", "noted", "be adopted"), including inside a motion's own wording, still counts as decision evidence.
+- A loosely worded motion that shares a common five-word run with the minutes can be "located" in many places, which can clip another motion's evidence window in the same run.
+- The gateway lists Haiku as not supporting `temperature`. It accepted `0.0`, so it probably ignores it; some of Haiku's run-to-run variation may come from that.
+- OpenCode's Go documentation says the plan is meant for coding-agent traffic. This pipeline, in production as in this experiment, is a batch extraction script.
+- Data retention differs by the same documentation: 30 days for Haiku, 0 days for DeepSeek V4.1 Flash.
