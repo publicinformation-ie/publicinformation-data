@@ -150,3 +150,9 @@ def test_a_cached_response_is_not_called_again():
         actions, [observation(action_id="a#1")],
         model="deepseek-v4-flash", cache=cache, api_fn=boom)
     assert len(records) == 1 and stats["model_calls"] == 0 and stats["from_cache"] == 1
+
+
+def test_model_id_defaults_to_deepseek_v4_1_flash(monkeypatch):
+    monkeypatch.delenv("STATED_DEADLINE_MODEL", raising=False)
+    monkeypatch.delenv("MOTIONS_LLM_MODEL", raising=False)
+    assert stated_deadlines.model_id() == "deepseek-v4.1-flash"
