@@ -95,6 +95,12 @@ def test_a_malformed_response_is_an_error():
         assert record is None and error["error_type"] == "StatedDeadlineInvalidResponse"
 
 
+def test_a_whitespace_only_quote_is_rejected():
+    response = {"target": "Q2 2026", "quote": "   ", "reason": "delivery_target"}
+    record, error = stated_deadlines.extract_target(response, observation())
+    assert record is None and error["error_type"] == "StatedDeadlineInvalidResponse"
+
+
 def test_latest_observation_only_and_complete_actions_skipped():
     actions = [{"action_id": "a#1", "action_text": "A",
                 "plan_slug": "climate-action-plan-2025-annex-of-actions"},

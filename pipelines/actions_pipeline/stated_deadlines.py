@@ -89,7 +89,7 @@ def valid_response(response) -> bool:
         return False
     if target is None and reason == "delivery_target":
         return False
-    if target is not None and not quote:
+    if target is not None and not quote.strip():
         return False
     return True
 
@@ -135,6 +135,9 @@ def extract_target(response: dict, observation: dict) -> tuple[dict | None, dict
     if response["reason"] != "delivery_target":
         return None, None
     quote = _normalise(response["quote"])
+    if not quote:
+        return None, _error(observation, "StatedDeadlineInvalidResponse",
+                            f"response does not match the schema: {response!r}")
     if quote not in _normalise(observation.get("progress_text_clean") or ""):
         return None, _error(observation, "StatedDeadlineQuoteNotInSource",
                             f"quote not found in update text: {response['quote']!r}")
