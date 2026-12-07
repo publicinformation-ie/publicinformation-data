@@ -40,7 +40,9 @@ Update as at {as_of}:
 
 
 def model_id() -> str:
-    return os.environ.get("STATED_DEADLINE_MODEL") or llm_extract.motions_model()
+    return (os.environ.get("STATED_DEADLINE_MODEL")
+            or os.environ.get("MOTIONS_LLM_MODEL")
+            or "deepseek-v4.1-flash")
 
 
 def cache_key(source_text: str, model: str) -> str:
