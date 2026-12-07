@@ -1,7 +1,14 @@
 # extract_grant_tables
 
-Extracts every page's table and gates it structurally before any of its rows are
-used.
+Extracts every table on every page, top to bottom, and gates each page
+structurally before any of its rows are used. The other-funding-streams block
+and the section total are often a second table, so reading only the largest one
+loses them.
+
+A cell the table finder drops is re-read from the words printed in it, for two
+shapes only: a project row missing one cell, and a total row with no amount
+(taken only if it parses as money). Each is listed in the page's
+`recovered_cells`.
 
 ## The gate
 
@@ -10,7 +17,7 @@ A page contributes rows only when all of these hold:
 | Check | Passes when | Fails as |
 |---|---|---|
 | text layer | `page.extract_text()` is not blank | `PageHasNoText` |
-| table present | `extract_table()` returns at least one row | `TableStructureUnreliable` (`no_table`) |
+| table present | `find_tables()` yields at least one row | `TableStructureUnreliable` (`no_table`) |
 | column count | every row has 2 or 3 cells, at most 3 | `TableStructureUnreliable` (`column_count`) |
 | width uniformity | on pages of 2+ rows, `lib.table_structure`'s `width_uniformity` ≥ 0.4 | `TableStructureUnreliable` (`width_uniformity`) |
 
@@ -38,7 +45,7 @@ A `programme_summary` document is not extracted at all.
 
 ```json
 {
-  "metadata": {"pages": 358, "pages_accepted": 358, "rows": 6754, "summary_rows": 78},
+  "metadata": {"pages": 358, "pages_accepted": 358, "rows": 6857, "summary_rows": 78},
   "documents": [ … from fetch_grant_documents … ],
   "pages": [{"document_id": "…", "year": 2026, "page": 7, "part": "project_table",
              "accepted": true, "failed_checks": [],

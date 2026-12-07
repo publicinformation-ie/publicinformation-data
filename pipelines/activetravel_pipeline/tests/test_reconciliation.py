@@ -3,6 +3,7 @@ import copy
 
 import pytest
 
+from allocations import alias_key, load_reviewed_exceptions
 from conftest import rows_from_pages
 from steps.classify_grant_rows.process import run as classify_run
 from steps.normalize_grant_amounts.process import run as normalize_run
@@ -32,7 +33,7 @@ def withheld_streams(output: dict) -> set[tuple[str, str]]:
 def test_a_reconciling_stream_is_published_and_a_short_one_is_withheld(real_pages):
     "2026 Wicklow: active travel adds up to €7,000,000; the other-streams block prints only €115,974 of its €615,974 subtotal."
     document = prepared_document(real_pages, "nta-active-travel-2026", 2026, [21, 22, 23])
-    output, errors = reconcile_run(document, repairs=[])
+    output, errors = reconcile_run(document, repairs=[], exceptions=[])
 
     section = output["sections"][0]
     assert section["withheld_streams"] == ["other_nta_streams"]
@@ -72,7 +73,7 @@ def test_a_duplicated_block_sequence_does_not_reconcile():
     assert errors[0]["context"]["declared_eur"] == 1000
 
 
-def test_a_drop_repair_removes_the_row_and_reports_itself():
+def test_a_drop_repair_removes_the_row_and_is_recorded_not_errored():
     rows = [_project("AAAA/25/0001", "Scheme A", 1000, row_index=0),
             _project("AAAA/25/0001", "Scheme A", 1000, row_index=1)]
     section = _section(total=1000, rows=rows)
@@ -81,7 +82,13 @@ def test_a_drop_repair_removes_the_row_and_reports_itself():
                 "overridden": True}]
     output, errors = reconcile_run({"rows": rows, "sections": [section]}, repairs=repairs)
     assert len(output["rows"]) == 1
-    assert [e["error_type"] for e in errors] == ["RowRepairApplied"]
+    assert errors == []
+    assert output["metadata"]["drop_repairs_applied"] == 1
+    assert output["applied_repairs"] == [{
+        "document_id": "doc", "year": 2025, "page": 1, "row_index": 1,
+        "action": "drop_row", "cells": rows[1]["cells"],
+        "reason": "the row is printed twice",
+    }]
     assert output["sections"][0]["withheld_streams"] == []
 
 
@@ -207,3 +214,71 @@ def _section(total: int | None, rows: list[dict], *, stream: str = "active_trave
         "recipient_slug": "test-county-council", "public_body_id": 1000,
         "public_body": "https://data.publicinformation.ie/body/test-county-council",
     }
+
+
+# --- reviewed exceptions -----------------------------------------------------
+
+def _exception(**over) -> dict:
+    return {"document_id": "doc", "recipient": "Test County Council",
+            "funding_stream": "active_travel", "extracted_eur": 999, "declared_eur": 1000,
+            "reason": "three thirds", "source_method": "manual", "overridden": True, **over}
+
+
+def _off_by_one(exceptions):
+    rows = [_project("AAAA/25/0001", "Scheme A", 999, row_index=0)]
+    return reconcile_run({"rows": rows, "sections": [_section(total=1000, rows=rows)]},
+                         repairs=[], exceptions=exceptions)
+
+
+def test_a_reviewed_exception_publishes_the_rows_as_printed_and_records_itself():
+    output, errors = _off_by_one([_exception()])
+    assert errors == []
+    assert [r["amount_eur"] for r in output["rows"]] == [999]
+    stream = output["sections"][0]["streams"][0]
+    assert stream["reconciled"] is False          # it still does not add up
+    assert stream["accepted_exception"] is True
+    assert stream["declared_eur"] == 1000
+    assert output["sections"][0]["withheld_streams"] == []
+    assert output["applied_exceptions"] == [{
+        "document_id": "doc", "recipient": "Test County Council",
+        "funding_stream": "active_travel", "extracted_eur": 999, "declared_eur": 1000,
+        "reason": "three thirds"}]
+
+
+@pytest.mark.parametrize("over", [
+    {"extracted_eur": 998}, {"declared_eur": 1001},
+    {"funding_stream": "other_nta_streams"}, {"recipient": "Other Council"},
+])
+def test_an_exception_that_no_longer_matches_exactly_does_not_apply(over):
+    output, errors = _off_by_one([_exception(**over)])
+    assert output["rows"] == []
+    assert output["applied_exceptions"] == []
+    assert sorted(e["error_type"] for e in errors) == [
+        "SectionReconciliationMismatch", "UnusedReviewedException"]
+
+
+def test_an_exception_for_another_document_is_not_reported_as_unused():
+    _, errors = _off_by_one([_exception(), _exception(document_id="elsewhere")])
+    assert errors == []
+
+
+@pytest.mark.parametrize("summary,published", [("1,000", 1), ("1,001", 0)])
+def test_the_summary_check_honours_an_exception_only_for_the_approved_total(summary, published):
+    reconciled, _ = _off_by_one([_exception()])
+    aliases = {alias_key("Test County Council"): {
+        "canonical": "Test County Council", "kind": "local_authority"}}
+    output, errors = summary_run({
+        **reconciled,
+        "documents": [{"document_id": "doc", "year": 2025,
+                       "kinds": ["project_table", "recipient_summary"]}],
+        "summary_rows": [{"document_id": "doc", "page": 1,
+                          "cells": ["Test County Council", summary, ""]}],
+    }, aliases=aliases)
+    assert len(output["rows"]) == published
+    assert len(errors) == 1 - published
+
+
+def test_the_committed_exceptions_are_the_three_reviewed_one_euro_sections():
+    entries = load_reviewed_exceptions()
+    assert len(entries) == 3
+    assert all(abs(e["extracted_eur"] - e["declared_eur"]) == 1 for e in entries)

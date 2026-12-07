@@ -4,7 +4,8 @@ Turns the National Transport Authority's annual Active Travel Investment Grant
 allocation PDFs into a verified, project-level dataset published as
 `public/latest/active-travel-allocations/`.
 
-Every published record is arithmetically confirmed by the document it came from.
+Every published record is arithmetically confirmed by the document it came from,
+apart from three reviewed €1 exceptions.
 That is the whole design: the PDFs declare a total for each authority (and, from
 2025, a per-recipient summary in the front matter), so extraction can be checked
 against the source's own sums instead of trusted. **Anything published is
@@ -16,7 +17,7 @@ fails that test is withheld and reported with both sums and the difference.
 | # | Step | What it does |
 |---:|---|---|
 | 1 | `fetch_grant_documents` | Reads the committed publication list and caches each PDF; records its SHA-256 |
-| 2 | `extract_grant_tables` | `pdfplumber` per page, gated structurally; separates project tables from the front-matter summary |
+| 2 | `extract_grant_tables` | `pdfplumber`, every table on each page, gated structurally; separates project tables from the front-matter summary |
 | 3 | `classify_grant_rows` | Gives every row exactly one kind (title, header, heading, divider, project, anchor, footnote, blank) |
 | 4 | `normalize_grant_amounts` | Reads every printed amount as whole euro; applies committed repairs; withholds what it cannot read |
 | 5 | `segment_funding_streams` | Groups project rows into recipient sections and anchor-bounded blocks, and assigns each block a funding stream |
@@ -33,6 +34,7 @@ fails that test is withheld and reported with both sums and the difference.
 | `steps/fetch_grant_documents/publications.json` | The only ingestion source. Adding a year is an edit here, never a code change. |
 | `steps/resolve_recipients/recipient_aliases.json` | Canonical recipient names plus the spelling variants the documents print. A canonical local-authority name must match the public-bodies register. |
 | `steps/resolve_recipients/code_prefixes.json` | Project-code prefix → recipient(s). `LCC` is the only genuine collision (Limerick's prefix, also printed on Louth's provisional 2022 codes). |
+| `steps/reconcile_sections/reviewed_exceptions.json` | Streams that miss their printed total and were approved for publication, pinned to both sums. |
 | `steps/reconcile_sections/row_repairs.json` | Manually confirmed corrections, keyed by document, page and row. `set_amount` is applied by step 4, `drop_row` by step 7. |
 
 ## Running
@@ -83,12 +85,13 @@ which reads `steps/export_allocations/output.json`. Merging the resulting
 
 ## What is deliberately not published
 
-- **A stream that does not reconcile.** Later editions declare money for
-  other-NTA-funding-streams blocks whose project rows they do not print (Cork
-  County 2026, Dublin City 2026, Wicklow 2026, Kerry 2025, Longford 2025,
-  Wexford 2025). Those blocks are withheld; the authority's active-travel block
-  still publishes.
-- **Rows whose amount cannot be read.** A project row printed `N/A*`, `€ -`, with
+- **A stream that does not reconcile.** Wicklow 2025's other-NTA-funding-streams
+  rows exceed the printed subtotal by €50,000. No tolerance is applied; the only
+  publishable mismatches are the three €1 cases in `reviewed_exceptions.json`
+  (Wexford 2022, Campuses/Others 2024, Waterford 2026 active travel).
+- **Rows marked `N/A*`** (`NotApplicable`). The document footnotes these as
+  "Scheme to be designed by NTA consultants under different project code".
+- **Rows whose amount cannot be read.** A project row printed `€ -`, with
   a blank amount, or with a project name overflowing into the amount column is
   withheld. Nine 2022/2026 overflow cells are recovered by `row_repairs.json`,
   each confirmed by the section's declared total.

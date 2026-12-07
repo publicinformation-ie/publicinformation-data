@@ -23,7 +23,9 @@ import argparse
 import sys
 from pathlib import Path
 
-from allocations import carried, load_row_repairs, make_error, now_iso, scope
+from allocations import (
+    carried, load_reviewed_exceptions, load_row_repairs, make_error, now_iso, scope,
+)
 from lib.cli_utils import add_common_args, add_doc_arg
 from lib.file_utils import append_errors, read_json, write_json, write_status
 
@@ -135,8 +137,10 @@ def split_streams(section: dict, rows: list[dict]) -> dict:
 
 
 def run(input_data: dict, document: str | None = None,
-        repairs: list[dict] | None = None) -> tuple[dict, list[dict]]:
+        repairs: list[dict] | None = None,
+        exceptions: list[dict] | None = None) -> tuple[dict, list[dict]]:
     repairs = load_row_repairs() if repairs is None else repairs
+    exceptions = load_reviewed_exceptions() if exceptions is None else exceptions
     rows = scope(input_data.get("rows", []), document)
     sections = [s for s in input_data.get("sections", [])
                 if document is None or s["document_id"] == document]
@@ -144,19 +148,20 @@ def run(input_data: dict, document: str | None = None,
     errors: list[dict] = []
 
     rows, dropped, applied = _apply_drop_repairs(rows, sections, repairs)
-    for entry in applied:
-        row = entry["row"]
-        errors.append(make_error(
-            STEP_NAME, "RowRepairApplied",
-            f"{row['document_id']} page {row['page']} row {row['row_index']}: "
-            "row dropped from the allocation table per row_repairs.json",
-            document_id=row["document_id"], year=row["year"], page=row["page"],
-            row_index=row["row_index"], cells=row["cells"],
-            reason=entry["repair"]["reason"],
-        ))
+    applied_repairs = [{
+        "document_id": e["row"]["document_id"], "year": e["row"]["year"],
+        "page": e["row"]["page"], "row_index": e["row"]["row_index"],
+        "action": "drop_row", "cells": e["row"]["cells"],
+        "reason": e["repair"]["reason"],
+    } for e in applied]
 
     merged_sections: list[dict] = []
     withheld_streams: set[tuple[str, str]] = set()
+    # An exception names one stream *and both sums*, so a reissued document or an
+    # extraction change that moves either figure puts it back under review.
+    approved = {_exception_key(e): e for e in exceptions}
+    applied_exceptions: list[dict] = []
+    used: set[tuple] = set()
 
     for section in sections:
         section_rows = [r for r in rows if r.get("section_id") == section["section_id"]]
@@ -194,6 +199,19 @@ def run(input_data: dict, document: str | None = None,
                 ]
             elif stream["extracted_eur"] == stream["declared_eur"]:
                 continue
+            elif (key := _exception_key({
+                    "document_id": section["document_id"],
+                    "recipient": section.get("recipient_name") or section.get("heading"),
+                    **stream})) in approved:
+                used.add(key)
+                stream["reconciled"] = False
+                stream["accepted_exception"] = True
+                stream["reasons"] = [approved[key]["reason"]]
+                applied_exceptions.append({
+                    field: approved[key][field] for field in (
+                        "document_id", "recipient", "funding_stream",
+                        "extracted_eur", "declared_eur", "reason")})
+                continue
             else:
                 reasons = [
                     f"{stream['funding_stream']} rows add up to "
@@ -220,6 +238,18 @@ def run(input_data: dict, document: str | None = None,
                 delta_eur=stream["delta_eur"],
                 reasons=reasons,
                 first_page=section.get("first_page"),
+            ))
+
+    in_scope = {s["document_id"] for s in sections}
+    for key, entry in approved.items():
+        if entry["document_id"] in in_scope and key not in used:
+            errors.append(make_error(
+                STEP_NAME, "UnusedReviewedException",
+                f"{entry['document_id']} {entry['recipient']}: the reviewed exception for "
+                f"{entry['funding_stream']} no longer matches the extracted figures",
+                document_id=entry["document_id"], recipient=entry["recipient"],
+                funding_stream=entry["funding_stream"],
+                extracted_eur=entry["extracted_eur"], declared_eur=entry["declared_eur"],
             ))
 
     for section in merged_sections:
@@ -254,8 +284,15 @@ def run(input_data: dict, document: str | None = None,
         "rows": kept,
         "withheld_rows": withheld,
         "sections": merged_sections,
+        "applied_repairs": applied_repairs,
+        "applied_exceptions": applied_exceptions,
     }
     return output, errors
+
+
+def _exception_key(item: dict) -> tuple:
+    return tuple(item[field] for field in (
+        "document_id", "recipient", "funding_stream", "extracted_eur", "declared_eur"))
 
 
 def _apply_drop_repairs(rows: list[dict], sections: list[dict],
