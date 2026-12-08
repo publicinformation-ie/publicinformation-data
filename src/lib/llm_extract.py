@@ -193,7 +193,7 @@ def _call_opencode(system: str, user: str, model: str, effort: str | None = None
             "x-opencode-session": motions_session_id(),
         },
         json=body,
-        timeout=180,
+        timeout=600,  # reasoning on long minutes can take minutes
     )
     if not resp.ok:
         raise RuntimeError(f"Opencode HTTP {resp.status_code}: {resp.text[:200]}")
