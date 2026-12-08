@@ -336,3 +336,11 @@ def test_opencode_usage_recorded_even_when_content_is_missing(monkeypatch):
     with pytest.raises(KeyError):
         llm_extract._call_opencode("s", "u", "m", usage_sink=sink)
     assert sink == [{"usage": usage, "cost": "0.001", "finish_reason": "length"}]
+
+
+def test_opencode_defaults_to_deepseek_v4_1_flash(monkeypatch):
+    """The Go plan no longer includes deepseek-v4-flash (HTTP 400), so every
+    file failed on the old default."""
+    monkeypatch.delenv("MOTIONS_LLM_PROVIDER", raising=False)
+    monkeypatch.delenv("MOTIONS_LLM_MODEL", raising=False)
+    assert llm_extract.motions_model() == "deepseek-v4.1-flash"
