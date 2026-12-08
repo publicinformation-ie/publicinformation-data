@@ -8,7 +8,9 @@ Motions moved at meetings of Irish local authorities, extracted from the authori
 
 ## Versioning
 
-This directory (`v1.0.0/`) is an immutable, versioned release. `../../latest/motions/` always mirrors the newest version. Releases are also tagged in git (`motions-v1.0.0`). This dataset versions independently of the Public Bodies dataset. `dct:modified` in the catalogue metadata is updated automatically only when the published payload content actually changes; `owl:versionInfo` is bumped by hand only for breaking or additive schema changes.
+This directory (`v2.0.0/`) is an immutable, versioned release. `../../latest/motions/` always mirrors the newest version. Releases are also tagged in git (`motions-v2.0.0`). This dataset versions independently of the Public Bodies dataset. `dct:modified` in the catalogue metadata is updated automatically only when the published payload content actually changes; `owl:versionInfo` is bumped by hand only for breaking or additive schema changes.
+
+**2.0.0** changed the identifier of every municipal district motion: `motion_id` and `@id` now include the district, because districts meeting on the same day previously shared identifiers. Full-council identifiers are unchanged. `v1.0.0/` stays available as released.
 
 ## Data Model
 
@@ -20,7 +22,7 @@ Each motion record contains:
 | `@type` | String | Entity type (`mot:Motion`) | Yes |
 | `public_body` | URI | The `@id` of the public body (local authority) whose meeting this motion was moved at, from the [Public Bodies dataset](../public-bodies/public-bodies.jsonld) | Yes |
 | `public_body_id` | Integer | The body's internal `public_body_id`, retained as a join key | Yes |
-| `motion_id` | String | Canonical motion identifier, `<body slug>/<meeting date>/m<NNN>` | Yes |
+| `motion_id` | String | Canonical motion identifier, `<body slug>/[<district slug>/]<meeting date>/m<NNN>`; the district segment is present only for municipal district meetings | Yes |
 | `municipal_district` | String | Municipal district the motion was moved in; absent for full-council meetings | No |
 | `meeting_date` | Date | Date of the meeting at which the motion was moved (`YYYY-MM-DD`) | Yes |
 | `meeting_type` | String | `council` or `municipal_district` | Yes |
@@ -68,11 +70,11 @@ Source: the `minutes_pipeline` (`pipelines/minutes_pipeline/`), which discovers 
 
 ```json
 {
-  "@id": "https://data.publicinformation.ie/motion/meath/2026-05-20/m001",
+  "@id": "https://data.publicinformation.ie/motion/meath/navan/2026-05-20/m001",
   "@type": "mot:Motion",
   "public_body": "https://data.publicinformation.ie/body/meath-county-council",
   "public_body_id": 1511,
-  "motion_id": "meath/2026-05-20/m001",
+  "motion_id": "meath/navan/2026-05-20/m001",
   "municipal_district": "Navan",
   "meeting_date": "2026-05-20",
   "meeting_type": "municipal_district",
@@ -95,6 +97,7 @@ curl -L https://data.publicinformation.ie/latest/motions/motions.csv
 
 - **One authority so far.** The dataset currently covers the minutes ingested for Meath County Council. As more authorities' minutes are added to the `minutes_pipeline`, new motions flow into this dataset.
 - **As recorded, not as decided.** `motion_text` is the motion as recorded in the minutes; `status` reflects what the minutes record about the outcome. Where the minutes record no outcome, `status` is `not_recorded` — this is an absence in the source, not an implicit "carried".
+- **Doubtful meeting dates are held back.** A document whose date is in the future, or whose year matches neither its link text nor its file name, is not published until reviewed.
 - **`proposer`/`seconder` may be blank** when the minutes do not name them.
 - **No parliamentary detail.** A motion's eventual implementation, or debate around it, is out of scope for this dataset.
 
