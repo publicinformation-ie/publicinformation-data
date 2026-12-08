@@ -344,3 +344,21 @@ def test_opencode_defaults_to_deepseek_v4_1_flash(monkeypatch):
     monkeypatch.delenv("MOTIONS_LLM_PROVIDER", raising=False)
     monkeypatch.delenv("MOTIONS_LLM_MODEL", raising=False)
     assert llm_extract.motions_model() == "deepseek-v4.1-flash"
+
+
+def test_opencode_chat_waits_long_enough_for_a_reasoning_model(monkeypatch):
+    """deepseek-v4.1-flash spends minutes reasoning on long minutes; a 180s
+    limit failed 8 of 119 Meath files with ReadTimeout (2026-12-08)."""
+    import requests
+    seen = {}
+
+    def fake_post(url, **kwargs):
+        seen.update(kwargs)
+        raise RuntimeError("stop here")
+
+    monkeypatch.setattr(requests, "post", fake_post)
+    monkeypatch.setenv("MOTIONS_LLM_API_KEY", "k")
+    monkeypatch.delenv("MOTIONS_LLM_BASE_URL", raising=False)
+    with pytest.raises(RuntimeError, match="stop here"):
+        llm_extract._call_opencode("s", "u", "deepseek-v4.1-flash")
+    assert seen["timeout"] >= 600
