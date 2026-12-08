@@ -27,7 +27,7 @@ Configuration (env):
                             "mistral". "claude-cli" runs the local `claude` command with
                             no tools, on its logged-in account (ANTHROPIC_* is ignored);
                             it cannot set the temperature.
-    MOTIONS_LLM_MODEL       model id (default "deepseek-v4-flash" for opencode)
+    MOTIONS_LLM_MODEL       model id (default "deepseek-v4.1-flash" for opencode)
     MOTIONS_LLM_BASE_URL    OpenAI-compatible base URL (default "https://opencode.ai/zen/go/v1").
                             Point it at "https://opencode.ai/zen/v1" for models that only
                             speak the Responses API (e.g. "muse-spark-1.3-contributor-free").
@@ -42,7 +42,7 @@ from pathlib import Path
 MOTIONS_TEMPERATURE = 0.0
 
 _OPENCODE_DEFAULT_BASE = "https://opencode.ai/zen/go/v1"
-_OPENCODE_DEFAULT_MODEL = "deepseek-v4-flash"
+_OPENCODE_DEFAULT_MODEL = "deepseek-v4.1-flash"
 
 _DEFAULT_MODELS = {
     "opencode": _OPENCODE_DEFAULT_MODEL,
