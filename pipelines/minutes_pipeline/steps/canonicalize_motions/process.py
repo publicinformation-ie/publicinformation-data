@@ -4,6 +4,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from lib.body_refs import slugify
 from lib.cli_utils import add_common_args, filter_by_public_body, merge_replacing_body
 from lib.file_utils import read_json, write_json, write_status
 
@@ -96,7 +97,12 @@ def canonicalize_records(input_records, authorities, body_id=None, errors_out=No
             continue
         district = record.get("municipal_district")
         meeting_type = "council" if district is None else "municipal_district"
-        meeting_key = (bid, district, meeting_date)
+        # Districts meet on the same day, so the district is part of the id.
+        id_parts = [auth["slug"]]
+        if district is not None:
+            id_parts.append(slugify(district))
+        id_prefix = "/".join([*id_parts, meeting_date])
+        meeting_key = (bid, id_prefix)
         state = meeting_state.setdefault(meeting_key, {"seq": 0, "seen_texts": set()})
         for motion in motions:
             raw = motion.get("motion_text") or ""
@@ -113,7 +119,7 @@ def canonicalize_records(input_records, authorities, body_id=None, errors_out=No
                     "context": {"public_body_id": bid, "file_url": record.get("file_url")},
                 })
             canonical.append({
-                "motion_id": f"{auth['slug']}/{meeting_date}/m{state['seq']:03d}",
+                "motion_id": f"{id_prefix}/m{state['seq']:03d}",
                 "public_body_id": bid,
                 "public_body_slug": auth["slug"],
                 "public_body_name": auth["name"],
