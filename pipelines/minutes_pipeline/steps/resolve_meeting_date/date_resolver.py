@@ -8,9 +8,16 @@ Resolution order, fail-closed (never guess a year from the URL path):
      "<MonthName> <YYYY>" — but only when the two month names agree.
   4. Otherwise unresolved: return an UnresolvedMeetingDate error when the
      document carried motions (real loss), or nothing when it did not.
+
+A date from any of these is then checked, and held (not corrected) if it is in
+the future (FutureMeetingDate) or its year appears in neither the link text nor
+the file name (ContradictoryMeetingDate). Both must disagree because council
+link texts are sometimes mislabelled; the link text alone decides when the file
+name carries no year. The URL's upload folder is never read.
 """
 import re
 from datetime import date
+from urllib.parse import unquote
 
 from lib.date_parse import parse_date
 
@@ -24,6 +31,7 @@ _BODY_DAYMONTH_RE = re.compile(
     rf"\b(\d{{1,2}})(?:st|nd|rd|th)?\s+({_MONTH_ALT})\b(?:\s+((?:19|20)\d{{2}}))?",
     re.IGNORECASE,
 )
+_YEAR_RE = re.compile(r"(?<!\d)(?:19|20)\d{2}(?!\d)")
 _HEADER_LINES = 15
 
 
@@ -74,8 +82,46 @@ def _is_full_day(raw):
     return None
 
 
-def resolve(record):
+def _date_error(record, error_type, message):
+    return {
+        "error_type": error_type,
+        "error_message": message,
+        "context": {
+            "public_body_id": record.get("public_body_id"),
+            "file_url": record.get("file_url"),
+        },
+    }
+
+
+def _implausible(record, iso, today):
+    """(error_type, message) when a resolved date cannot be trusted, else None."""
+    if date.fromisoformat(iso) > today:
+        return "FutureMeetingDate", f"meeting date {iso} is in the future"
+    year = iso[:4]
+    link_years = _YEAR_RE.findall(record.get("link_text") or "")
+    name = unquote((record.get("file_url") or "").rsplit("/", 1)[-1])
+    name_years = _YEAR_RE.findall(name)
+    if link_years and year not in link_years and year not in name_years:
+        return "ContradictoryMeetingDate", (
+            f"meeting date {iso} disagrees with link text year(s) {link_years} "
+            f"and file name year(s) {name_years}")
+    return None
+
+
+def resolve(record, today=None):
     """(iso_date | None, error_dict | None). See module docstring."""
+    iso, error = _resolve_stated(record)
+    if iso is None:
+        return None, error
+    problem = _implausible(record, iso, today or date.today())
+    if problem is None:
+        return iso, None
+    if not record.get("motions"):
+        return None, None
+    return None, _date_error(record, *problem)
+
+
+def _resolve_stated(record):
     # 1. Deterministic upstream date.
     upstream = _is_full_day(record.get("meeting_date"))
     if upstream:
@@ -102,16 +148,8 @@ def resolve(record):
 
     # 4. Unresolved.
     if record.get("motions"):
-        return None, {
-            "error_type": "UnresolvedMeetingDate",
-            "error_message": (
-                f"no full meeting date: header day/month {header!r}, "
-                f"link-text {link_month} {link_year}, "
-                f"llm stated_date {record.get('stated_date')!r}"
-            ),
-            "context": {
-                "public_body_id": record.get("public_body_id"),
-                "file_url": record.get("file_url"),
-            },
-        }
+        return None, _date_error(record, "UnresolvedMeetingDate", (
+            f"no full meeting date: header day/month {header!r}, "
+            f"link-text {link_month} {link_year}, "
+            f"llm stated_date {record.get('stated_date')!r}"))
     return None, None

@@ -3,7 +3,7 @@
 
 Reads pipelines/minutes_pipeline/steps/export_motions/output.json (the flat,
 deterministic source of every canonical motion record) and the authoritative
-Public Bodies data, then writes JSON-LD + CSV to public/v1.0.0/motions/ (with
+Public Bodies data, then writes JSON-LD + CSV to public/v2.0.0/motions/ (with
 the committed CSVW metadata and README alongside), and mirrors the directory
 to public/latest/motions/ only when the payload content actually changes.
 
@@ -18,6 +18,7 @@ import json
 import os
 import shutil
 import sys
+from collections import Counter
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -30,7 +31,7 @@ from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed
 EXPORT_MOTIONS_PATH = "pipelines/minutes_pipeline/steps/export_motions/output.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
 SLUG_SEED_PATH = "pipelines/foi_pipeline/steps/db_upload/slug_seed.json"
-OUTPUT_DIR = "public/v1.0.0/motions"
+OUTPUT_DIR = "public/v2.0.0/motions"
 LATEST_DIR = "public/latest/motions"
 JSONLD_OUTPUT_PATH = f"{OUTPUT_DIR}/motions.jsonld"
 CSV_OUTPUT_PATH = f"{OUTPUT_DIR}/motions.csv"
@@ -75,6 +76,15 @@ def build_record(motion, body_slug_lookup):
         if value is not None:
             record[field] = value
     return record
+
+
+def check_unique_ids(records):
+    """Abort rather than publish two motions under one identifier."""
+    counts = Counter(r["@id"] for r in records)
+    repeated = sorted(i for i, n in counts.items() if n > 1)
+    if repeated:
+        raise ValueError(
+            f"{len(repeated)} motion @id(s) used more than once, e.g. {repeated[0]}")
 
 
 def transform_to_jsonld(records):
@@ -138,6 +148,7 @@ def main():
     body_slug_lookup = build_body_slug_lookup(public_bodies, slug_seed)
 
     records = [build_record(m, body_slug_lookup) for m in motions]
+    check_unique_ids(records)
 
     jsonld_data = transform_to_jsonld(records)
     fieldnames, rows = transform_to_csv_rows(records)
