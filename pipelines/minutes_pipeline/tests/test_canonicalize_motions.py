@@ -36,7 +36,7 @@ def test_canonicalize_assigns_composite_id_and_status():
     canonical, errors = canonicalize_records(records, authorities, "1511")
     assert len(canonical) == 1
     m = canonical[0]
-    assert m["motion_id"] == "meath/2024-07-08/m001"
+    assert m["motion_id"] == "meath/navan/2024-07-08/m001"
     assert m["public_body_id"] == 1511
     assert m["public_body_slug"] == "meath"
     assert m["public_body_name"] == "Meath County Council"
@@ -83,7 +83,7 @@ def test_canonicalize_deduplicates_adjacent_duplicate_text():
     canonical, errors = canonicalize_records(records, authorities, "1511")
     assert [m["motion_text"] for m in canonical] == [
         "That the council adopt A", "That the council adopt B"]
-    assert canonical[1]["motion_id"] == "meath/2024-07-08/m002"
+    assert canonical[1]["motion_id"] == "meath/navan/2024-07-08/m002"
 
 
 def test_canonicalize_sequences_ids_across_documents_same_meeting():
@@ -93,7 +93,7 @@ def test_canonicalize_sequences_ids_across_documents_same_meeting():
     b = _motion_record(text="Motion two")
     canonical, _ = canonicalize_records([a, b], authorities, "1511")
     assert [m["motion_id"] for m in canonical] == [
-        "meath/2024-07-08/m001", "meath/2024-07-08/m002"]
+        "meath/navan/2024-07-08/m001", "meath/navan/2024-07-08/m002"]
 
 
 def test_canonicalize_meeting_type_council_when_district_null():
@@ -113,3 +113,26 @@ def test_canonicalize_skipped_document_errors_with_reason():
     assert canonical == []
     assert [e["error_type"] for e in errors] == ["SkippedDocument"]
     assert errors[0]["context"]["skip_reason"] == "ce_recommendation_schedule"
+
+
+_MEATH = {"1511": {"slug": "meath", "name": "Meath County Council"}}
+
+
+def test_motion_ids_are_unique_across_districts_meeting_the_same_day():
+    records = [_motion_record(district="Navan", text="a"),
+               _motion_record(district="Laytown-Bettystown", text="b"),
+               _motion_record(district=None, text="c")]
+    canonical, _ = canonicalize_records(records, _MEATH)
+    assert [m["motion_id"] for m in canonical] == [
+        "meath/navan/2024-07-08/m001",
+        "meath/laytown-bettystown/2024-07-08/m001",
+        "meath/2024-07-08/m001",
+    ]
+
+
+def test_district_spellings_with_one_slug_share_a_sequence():
+    records = [_motion_record(district="Navan", text="a"),
+               _motion_record(district="navan", text="b")]
+    canonical, _ = canonicalize_records(records, _MEATH)
+    assert [m["motion_id"] for m in canonical] == [
+        "meath/navan/2024-07-08/m001", "meath/navan/2024-07-08/m002"]

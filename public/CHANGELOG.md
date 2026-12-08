@@ -4,6 +4,17 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions 2.0.0] - 2026-12-08
+
+### Changed
+- BREAKING: `motion_id` and `@id` for municipal district motions now include the district, `<body slug>/<district slug>/<meeting date>/m<NNN>`. Before, districts meeting on the same day shared identifiers (86 identifiers covered 176 records in 1.0.0). Full-council identifiers keep their form. `municipal_district` is unchanged.
+
+### Added
+- 1,213 Meath County Council motions (now 5,171, was 3,959) from minutes files not previously extracted, including annual meetings and meetings up to October 2026. New extraction uses `deepseek-v4.1-flash` and a prompt that copies motion wording from the minutes.
+
+### Removed
+- One record, from the Trim Municipal District January 2016 minutes, which was published under 2015-01-15. Documents whose meeting date is in the future, or disagrees with both the link text and the file name, are now held for review (seven documents).
+
 ## [active-travel-allocations 1.0.0 content refresh] - 2026-12-07
 
 Content refresh only: no field, vocabulary or `owl:versionInfo` change.

@@ -1,3 +1,5 @@
+from datetime import date
+
 from steps.resolve_meeting_date.date_resolver import (
     body_header_daymonth,
     link_text_year_month,
@@ -171,3 +173,49 @@ def test_run_resolves_and_collects_errors(tmp_path):
     errs = json.loads((tmp_path / "errors.json").read_text())
     assert [e["error_type"] for e in errs] == ["UnresolvedMeetingDate"]
     assert errs[0]["context"]["file_url"] == "https://meath.ie/b.pdf"
+
+
+# --- implausible dates are held for review ---------------------------------
+
+def _stated(date_, link, name):
+    return _rec(stated_date=date_, link_text=link,
+                file_url=f"https://meath.ie/2021-07/{name}")
+
+
+def test_resolve_holds_a_future_date():
+    iso, err = resolve(_stated("2102-05-08", "Special Planning Meeting 8th May 2012",
+                               "8th%20May%20Special%20Planning.pdf"),
+                       today=date(2026, 12, 8))
+    assert iso is None
+    assert err["error_type"] == "FutureMeetingDate"
+    assert "2102-05-08" in err["error_message"]
+
+
+def test_resolve_holds_a_year_that_contradicts_link_and_filename():
+    iso, err = resolve(_stated("2016-06-14", "Annual Meeting June 2017",
+                               "06-2017%20Minutes%20June.pdf"))
+    assert iso is None
+    assert err["error_type"] == "ContradictoryMeetingDate"
+    assert "2016-06-14" in err["error_message"]
+
+
+def test_resolve_accepts_a_wrong_link_year_the_filename_corrects():
+    iso, err = resolve(_stated("2026-06-17", "Annual Meeting June 2025",
+                               "06-2026%20Minutes%20Navan.pdf"))
+    assert (iso, err) == ("2026-06-17", None)
+
+
+def test_resolve_uses_link_year_alone_when_filename_has_none():
+    iso, err = resolve(_stated("2013-05-08", "Meeting 8th May 2012", "minutes.pdf"))
+    assert iso is None
+    assert err["error_type"] == "ContradictoryMeetingDate"
+
+
+def test_resolve_ignores_the_url_folder_year_when_checking():
+    iso, err = resolve(_stated("2020-06-14", "Meeting June 2020", "minutes.pdf"))
+    assert (iso, err) == ("2020-06-14", None)
+
+
+def test_resolve_holds_silently_when_there_are_no_motions():
+    record = _stated("2016-06-14", "Annual Meeting June 2017", "06-2017.pdf")
+    assert resolve({**record, "motions": []}) == (None, None)

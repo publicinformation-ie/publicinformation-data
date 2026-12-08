@@ -4,7 +4,7 @@ import json
 import jsonschema
 
 SCHEMA_PATH = "public/schemas/motions.schema.json"
-JSONLD_PATH = "public/v1.0.0/motions/motions.jsonld"
+JSONLD_PATH = "public/v2.0.0/motions/motions.jsonld"
 VOCABULARY_PATH = "public/vocabularies/motion-status.csv"
 
 REQUIRED = {
@@ -41,7 +41,7 @@ def test_every_published_record_validates_against_schema():
     schema = _schema()
     with open(JSONLD_PATH) as f:
         records = json.load(f)["@graph"]
-    assert len(records) == 3959
+    assert len(records) == 5171
     for record in records:
         jsonschema.validate(record, schema)
 
