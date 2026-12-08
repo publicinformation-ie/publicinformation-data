@@ -13,8 +13,8 @@
     dct:publisher <https://www.publicinformation.ie/> ;
     dct:creator <https://www.publicinformation.ie/> ;
     dct:issued "2026-09-10"^^xsd:date ;
-    dct:modified "2026-09-10"^^xsd:date ;
-    owl:versionInfo "1.0.0" ;
+    dct:modified "2026-12-08"^^xsd:date ;
+    owl:versionInfo "2.0.0" ;
     dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcat:keyword "motions", "local authorities", "council minutes", "Ireland", "open data"@en ;
@@ -31,7 +31,7 @@
         dct:title "Motions (JSON-LD, latest)"@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/motions/motions.jsonld> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v1.0.0/motions/motions.jsonld> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v2.0.0/motions/motions.jsonld> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "application/ld+json" ;
         dct:conformsTo <https://data.publicinformation.ie/schemas/motions.schema.json> ;
@@ -40,9 +40,9 @@
         dct:title "Motions (CSV, latest)"@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/motions/motions.csv> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v1.0.0/motions/motions.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v2.0.0/motions/motions.csv> ;
         dct:conformsTo <http://www.w3.org/ns/csvw> ;
-        dct:conformsTo <https://data.publicinformation.ie/v1.0.0/motions/motions.csv-metadata.json> ;
+        dct:conformsTo <https://data.publicinformation.ie/v2.0.0/motions/motions.csv-metadata.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "text/csv" ;
     ] .

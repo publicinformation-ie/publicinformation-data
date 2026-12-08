@@ -7,7 +7,7 @@ Fan-in that turns `extract_motions` output into a flat list of canonical motion 
 For each extracted record (each with a `motions` list or `null`):
 
 1. **Join** `public_body_id` to the authority's `slug`/`name` from `find_local_authorities` (a sibling step). An id with no matching authority is an error (`UnknownAuthority`).
-2. **Assign a composite id** `<slug>/<meeting_date>/m<NNN>`, with `NNN` a zero-padded 3-digit sequence numbered by order of appearance across all documents of one (authority/district, meeting_date) meeting.
+2. **Assign a composite id** `<slug>/[<district slug>/]<meeting_date>/m<NNN>` (the district segment is present only for municipal district meetings), with `NNN` a zero-padded 3-digit sequence numbered by order of appearance across all documents of one (authority/district, meeting_date) meeting.
 3. **Deduplicate** identical motion text within the same meeting.
 4. **Map the status** to the closed set via `map_status` (`CANONICAL_STATUSES`): `carried`, `carried_as_amended`, `not_carried`, `withdrawn`, `deferred`, `not_recorded`. Aliases (`defeated`/`lost` → `not_carried`, `amended` → `carried_as_amended`, …) are normalised.
 5. **Classify the meeting type**: `municipal_district` when a district is set, else `council`.

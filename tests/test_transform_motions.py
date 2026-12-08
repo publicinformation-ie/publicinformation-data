@@ -1,7 +1,10 @@
 from pathlib import Path
 
+import pytest
+
 from scripts.transform_motions import (
-    build_record, publish, transform_to_csv_rows, transform_to_jsonld,
+    build_record, check_unique_ids, publish, transform_to_csv_rows,
+    transform_to_jsonld,
 )
 from src.lib.body_refs import BASE_URI
 from src.lib.dataset_publish import render_csv, render_jsonld
@@ -149,3 +152,8 @@ def test_publish_is_noop_when_content_identical(tmp_path):
 
     assert changed is False
     assert '"2020-01-01"' in ttl_path.read_text()
+
+def test_duplicate_ids_abort_publication():
+    records = [{"@id": "u/1"}, {"@id": "u/2"}, {"@id": "u/1"}]
+    with pytest.raises(ValueError, match="u/1"):
+        check_unique_ids(records)
