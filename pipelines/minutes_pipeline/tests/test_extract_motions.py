@@ -63,6 +63,26 @@ def test_process_logs_error_with_full_file_url(tmp_path, make_writer):
     assert "url" not in ctx
 
 
+def test_process_calls_model_once_per_duplicate_file_url(tmp_path, make_writer):
+    # Upstream output can list one file under several pages (one Laois file
+    # appeared 21 times). Each duplicate would otherwise cost a model call
+    # and add a duplicate record.
+    first = _doc()
+    first["link_text"] = "June minutes"
+    second = _doc()
+    second["link_text"] = "Minutes (PDF)"
+    payload = {"motions": []}
+    with mock.patch("steps.extract_motions.process.extract_json",
+                    return_value=payload) as api:
+        writer = make_writer(STEP_NAME, key_field="file_url")
+        process({"results": [first, second]}, tmp_path, writer)
+        writer.finalize()
+    assert api.call_count == 1
+    results = read_json(writer.output_path)["results"]
+    assert len(results) == 1
+    assert results[0]["link_text"] == "June minutes"   # first occurrence wins
+
+
 def test_extract_one_passes_llm_date_through_as_stated_date():
     payload = {"meeting_date": "10th October", "motions": [
         {"motion_text": "That the council…", "proposer": "Cllr A",

@@ -121,8 +121,16 @@ def process(input_data, step_dir, writer, verbose=False, max_workers=2, api_fn=N
     errors_path = Path(step_dir) / "errors.json"
     write_json(errors_path, [])
 
-    pending = [item for item in input_data["results"]
-               if not writer.is_processed(item["file_url"])]
+    # One model call per file: upstream can list one file_url under several
+    # pages, and the writer marks a key processed only after its call returns.
+    pending = []
+    queued = set()
+    for item in input_data["results"]:
+        file_url = item["file_url"]
+        if writer.is_processed(file_url) or file_url in queued:
+            continue
+        queued.add(file_url)
+        pending.append(item)
 
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
         futures = {executor.submit(_process_one, item, api_fn): item for item in pending}
