@@ -79,6 +79,10 @@ A failed or unparseable LLM response produces `motions: null` **and** a per-docu
 processed (keyed on `file_url`), so a resumed run does *not* retry it. To
 re-attempt failed documents, re-run the step with `--force`.
 
+**Duplicate inputs:** the input can list one `file_url` more than once, for
+example when two minutes pages link to the same file. The step sends each
+`file_url` to the model once and keeps the first input record for it.
+
 ## Input
 
 - `ocr_minutes_files/output.json` (generated upstream)
