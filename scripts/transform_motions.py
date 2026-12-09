@@ -3,7 +3,7 @@
 
 Reads pipelines/minutes_pipeline/steps/export_motions/output.json (the flat,
 deterministic source of every canonical motion record) and the authoritative
-Public Bodies data, then writes JSON-LD + CSV to public/v2.0.0/motions/ (with
+Public Bodies data, then writes JSON-LD + CSV to public/v3.0.0/motions/ (with
 the committed CSVW metadata and README alongside), and mirrors the directory
 to public/latest/motions/ only when the payload content actually changes. The
 per-authority public/motions/<slug>.json files are rewritten from the same
@@ -34,7 +34,7 @@ from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed,
 EXPORT_MOTIONS_PATH = "pipelines/minutes_pipeline/steps/export_motions/output.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
 SLUG_SEED_PATH = "pipelines/foi_pipeline/steps/db_upload/slug_seed.json"
-OUTPUT_DIR = "public/v2.0.0/motions"
+OUTPUT_DIR = "public/v3.0.0/motions"
 LATEST_DIR = "public/latest/motions"
 JSONLD_OUTPUT_PATH = f"{OUTPUT_DIR}/motions.jsonld"
 CSV_OUTPUT_PATH = f"{OUTPUT_DIR}/motions.csv"
@@ -47,15 +47,16 @@ MANIFEST_NAME = "manifest.json"
 
 CSV_FIELDNAMES = [
     "id", "public_body", "public_body_id", "motion_id", "municipal_district",
-    "meeting_date", "meeting_type", "source_file_url", "motion_text",
+    "committee", "meeting_date", "meeting_type", "source_file_url", "motion_text",
     "proposer", "seconder", "status",
 ]
 
-# Retained verbatim from export_motions output; municipal_district, proposer
-# and seconder may be null (a full-council meeting has no district; a proposer
-# or seconder is sometimes not recorded).
+# Retained verbatim from export_motions output; municipal_district, committee,
+# proposer and seconder may be null (only a district meeting has a district and
+# only a committee meeting has a committee; a proposer or seconder is sometimes
+# not recorded).
 MOTION_FIELDS = [
-    "motion_id", "public_body_id", "municipal_district", "meeting_date",
+    "motion_id", "public_body_id", "municipal_district", "committee", "meeting_date",
     "meeting_type", "source_file_url", "motion_text", "proposer", "seconder",
     "status",
 ]

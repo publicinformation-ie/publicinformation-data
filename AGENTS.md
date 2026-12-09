@@ -168,7 +168,7 @@ Paid steps: `find_foi_pages_search` (apify), `find_disclosure_pages` (apify), `t
 | 2 | `match_public_bodies` |
 | 3 | `apply_overrides` |
 
-### `minutes_pipeline` (10 steps)
+### `minutes_pipeline` (12 steps)
 
 | # | Step |
 |---:|---|

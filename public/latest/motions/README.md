@@ -8,16 +8,18 @@ Motions moved at meetings of Irish local authorities, extracted from the authori
 
 ## Versioning
 
-This directory (`v2.0.0/`) is an immutable, versioned release. `../../latest/motions/` always mirrors the newest version. Releases are also tagged in git (`motions-v2.0.0`). This dataset versions independently of the Public Bodies dataset. `dct:modified` in the catalogue metadata is updated automatically only when the published payload content actually changes; `owl:versionInfo` is bumped by hand only for breaking or additive schema changes.
+This directory (`v3.0.0/`) is an immutable, versioned release. `../../latest/motions/` always mirrors the newest version. Releases are also tagged in git (`motions-v3.0.0`). This dataset versions independently of the Public Bodies dataset. `dct:modified` in the catalogue metadata is updated automatically only when the published payload content actually changes; `owl:versionInfo` is bumped by hand only for breaking or additive schema changes.
 
-**2.0.0** changed the identifier of every municipal district motion: `motion_id` and `@id` now include the district, because districts meeting on the same day previously shared identifiers. Full-council identifiers are unchanged. `v1.0.0/` stays available as released.
+**3.0.0** labels each motion from the minutes file it came from. District and committee minutes that a council publishes on its full-council page were labeled `council` before. They now get `meeting_type` `municipal_district` or `committee`. A new `committee` field names the committee. The identifier of such a motion includes the district or committee slug, so 65 identifiers from 2.0.0 changed: 63 Offaly motions (now `offaly/edenderry/...`) and 2 Mayo motions. Repeated copies of one minutes document are now published once.
+
+**2.0.0** changed the identifier of every municipal district motion: `motion_id` and `@id` now include the district, because districts meeting on the same day previously shared identifiers. Full-council identifiers are unchanged. `v1.0.0/` and `v2.0.0/` stay available as released.
 
 ## Per-body and per-municipal-district CSVs
 
 Smaller CSV extracts of the same records, with the same columns as `motions.csv`, for consumers that need one body or one district. They are served from `latest/` only.
 
 - `bodies/<body-slug>.csv`: every motion of one public body.
-- `districts/<body-slug>/<district-slug>.csv`: motions moved in one municipal district. Full-council motions have no district and appear only in the body file.
+- `districts/<body-slug>/<district-slug>.csv`: motions moved in one municipal district. Full-council and committee motions have no district and appear only in the body file.
 - `manifest.json`: lists every file with its `kind`, `public_body`, `municipal_district`, `path`, `url`, `row_count` and `sha256`, plus total counts.
 
 Rows are ordered by meeting date, then `motion_id`. `<body-slug>` is the last segment of the body's `@id`. `<district-slug>` is the lower-case, hyphenated district name.
@@ -32,10 +34,11 @@ Each motion record contains:
 | `@type` | String | Entity type (`mot:Motion`) | Yes |
 | `public_body` | URI | The `@id` of the public body (local authority) whose meeting this motion was moved at, from the [Public Bodies dataset](../public-bodies/public-bodies.jsonld) | Yes |
 | `public_body_id` | Integer | The body's internal `public_body_id`, retained as a join key | Yes |
-| `motion_id` | String | Canonical motion identifier, `<body slug>/[<district slug>/]<meeting date>/m<NNN>`; the district segment is present only for municipal district meetings | Yes |
-| `municipal_district` | String | Municipal district the motion was moved in; absent for full-council meetings | No |
+| `motion_id` | String | Canonical motion identifier, `<body slug>/[<district or committee slug>/]<meeting date>/m<NNN>`; the second segment is the district slug for a municipal district meeting and the committee slug for a committee meeting | Yes |
+| `municipal_district` | String | Municipal district the motion was moved in; absent for full-council and committee meetings | No |
+| `committee` | String | Committee the motion was moved at, for example `Environmental Protection and Agriculture Strategic Policy Committee`; absent for full-council and municipal district meetings | No |
 | `meeting_date` | Date | Date of the meeting at which the motion was moved (`YYYY-MM-DD`) | Yes |
-| `meeting_type` | String | `council` or `municipal_district` | Yes |
+| `meeting_type` | String | `council`, `municipal_district` or `committee` | Yes |
 | `source_file_url` | URI | URL of the source meeting minutes file the motion was extracted from | Yes |
 | `motion_text` | String | The motion as recorded in the minutes | Yes |
 | `proposer` | String | Councillor who proposed the motion; may be absent if not recorded | No |
@@ -68,7 +71,7 @@ Every record's `public_body` field is the exact same URI published as `@id` in t
 | `deferred` | The motion was deferred to a later meeting |
 | `not_recorded` | No outcome for the motion was recorded in the minutes |
 
-`meeting_type` is a two-value derived flag (`council` | `municipal_district`), not a controlled list, so it is constrained only by the schema.
+`meeting_type` is a three-value derived flag (`council` | `municipal_district` | `committee`), not a controlled list, so it is constrained only by the schema. The minutes pipeline sets it from the minutes file itself: its link text, its file name and the heading on its first page.
 
 ## Provenance
 
@@ -105,7 +108,7 @@ curl -L https://data.publicinformation.ie/latest/motions/motions.csv
 
 ## Known Limitations
 
-- **One authority so far.** The dataset currently covers the minutes ingested for Meath County Council. As more authorities' minutes are added to the `minutes_pipeline`, new motions flow into this dataset.
+- **Partial coverage.** The dataset covers the local authorities whose minutes the `minutes_pipeline` has ingested so far. As more authorities' minutes are added, new motions flow into this dataset.
 - **As recorded, not as decided.** `motion_text` is the motion as recorded in the minutes; `status` reflects what the minutes record about the outcome. Where the minutes record no outcome, `status` is `not_recorded` — this is an absence in the source, not an implicit "carried".
 - **Doubtful meeting dates are held back.** A document whose date is in the future, or whose year matches neither its link text nor its file name, is not published until reviewed.
 - **`proposer`/`seconder` may be blank** when the minutes do not name them.
