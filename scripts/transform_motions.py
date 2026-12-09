@@ -5,7 +5,9 @@ Reads pipelines/minutes_pipeline/steps/export_motions/output.json (the flat,
 deterministic source of every canonical motion record) and the authoritative
 Public Bodies data, then writes JSON-LD + CSV to public/v2.0.0/motions/ (with
 the committed CSVW metadata and README alongside), and mirrors the directory
-to public/latest/motions/ only when the payload content actually changes.
+to public/latest/motions/ only when the payload content actually changes. The
+per-authority public/motions/<slug>.json files are rewritten from the same
+records on every run.
 
 The public_body URI on every record is resolved through the same permanent
 slug machinery as the public-bodies dataset (body_refs.build_body_slug_lookup
@@ -112,6 +114,41 @@ def transform_to_csv_rows(records):
     return fieldnames, rows
 
 
+SPLIT_DIR = "public/motions"
+
+
+def build_split_payloads(motions):
+    """Group canonical motions into the per-authority files, keyed by slug.
+
+    Same records and order as the combined dataset, in the shape
+    {public_body_slug, public_body_name, public_body_id, motions}.
+    """
+    grouped = {}
+    for m in motions:
+        grouped.setdefault(m["public_body_slug"], []).append(m)
+    return {
+        slug: {
+            "public_body_slug": slug,
+            "public_body_name": ms[0]["public_body_name"],
+            "public_body_id": ms[0]["public_body_id"],
+            "motions": ms,
+        }
+        for slug, ms in sorted(grouped.items())
+    }
+
+
+def write_split_files(motions, out_dir=SPLIT_DIR):
+    """Rewrite public/motions/<slug>.json for every authority in `motions`.
+
+    Authorities absent from `motions` and index.json are left untouched.
+    """
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    for slug, payload in build_split_payloads(motions).items():
+        (out / f"{slug}.json").write_text(
+            json.dumps(payload, indent=2, ensure_ascii=False))
+
+
 def copy_to_latest():
     """Copy the versioned output directory to latest/ as a build-time snapshot.
 
@@ -153,6 +190,7 @@ def main():
     jsonld_data = transform_to_jsonld(records)
     fieldnames, rows = transform_to_csv_rows(records)
     changed = publish(jsonld_data, fieldnames, rows)
+    write_split_files(motions)  # same release, same records as the combined files
     if changed:
         copy_to_latest()
         print(f"Transformed {len(records)} motions to JSON-LD and CSV (content changed, dct:modified updated)")

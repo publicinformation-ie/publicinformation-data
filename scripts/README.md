@@ -217,7 +217,7 @@ uv run python scripts/migrate_transport_raci_handoff.py \
 
 Publishes the Motions dataset from the minutes pipeline's canonical output.
 
-Reads `pipelines/minutes_pipeline/steps/export_motions/output.json` and the authoritative Public Bodies data, then writes `motions.jsonld` + `motions.csv` (with the committed CSVW metadata and README) to `public/v2.0.0/motions/` and mirrors the directory to `public/latest/motions/` only when the payload content changes. Each motion's `public_body` URI is resolved through the same permanent slug machinery as the public-bodies dataset (`src/lib/body_refs.build_body_slug_lookup` + `slug_seed.json`) — never the motion's own `public_body_slug` — and an unresolvable `public_body_id` or a repeated `@id` aborts publication.
+Reads `pipelines/minutes_pipeline/steps/export_motions/output.json` and the authoritative Public Bodies data, then writes `motions.jsonld` + `motions.csv` (with the committed CSVW metadata and README) to `public/v2.0.0/motions/` and mirrors the directory to `public/latest/motions/` only when the payload content changes. Each motion's `public_body` URI is resolved through the same permanent slug machinery as the public-bodies dataset (`src/lib/body_refs.build_body_slug_lookup` + `slug_seed.json`) — never the motion's own `public_body_slug` — and an unresolvable `public_body_id` or a repeated `@id` aborts publication. It also rewrites the per-authority `public/motions/<slug>.json` files from the same records, so they never lag the combined files.
 
 ### Usage
 

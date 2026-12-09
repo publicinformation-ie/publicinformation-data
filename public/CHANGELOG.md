@@ -4,6 +4,13 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions per-authority files content refresh] - 2026-12-09
+
+Content refresh only: no field, vocabulary or `owl:versionInfo` change.
+
+### Changed
+- `motions/meath.json` now matches motions 2.0.0: 5,171 motions (was 3,959, the 1.0.0 content), with district-qualified `motion_id`s. Release publication now rewrites these files with the combined dataset.
+
 ## [motions 2.0.0] - 2026-12-08
 
 ### Changed

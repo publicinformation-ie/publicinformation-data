@@ -157,3 +157,51 @@ def test_duplicate_ids_abort_publication():
     records = [{"@id": "u/1"}, {"@id": "u/2"}, {"@id": "u/1"}]
     with pytest.raises(ValueError, match="u/1"):
         check_unique_ids(records)
+
+
+# --- per-authority files public/motions/<slug>.json --------------------------
+
+from scripts.transform_motions import build_split_payloads  # noqa: E402
+
+
+def _canonical(motion_id, body_id=1511):
+    return {"motion_id": motion_id, "public_body_id": body_id,
+            "public_body_slug": "meath", "public_body_name": "Meath County Council",
+            "municipal_district": None, "meeting_date": "2024-07-08",
+            "meeting_type": "council", "source_file_url": "u", "motion_text": "t",
+            "proposer": None, "seconder": None, "status": "not_recorded"}
+
+
+def test_split_payload_groups_by_authority_in_the_legacy_shape():
+    payloads = build_split_payloads([_canonical("meath/2024-07-08/m001"),
+                                     _canonical("meath/2024-07-08/m002")])
+    assert list(payloads) == ["meath"]
+    p = payloads["meath"]
+    assert (p["public_body_slug"], p["public_body_name"], p["public_body_id"]) == (
+        "meath", "Meath County Council", 1511)
+    assert [m["motion_id"] for m in p["motions"]] == [
+        "meath/2024-07-08/m001", "meath/2024-07-08/m002"]
+
+
+# Kildare's file predates the combined dataset and is not in it (reported, not fixed).
+_NOT_IN_COMBINED = {"kildare"}
+
+
+def test_committed_split_files_match_the_combined_dataset():
+    import json
+    combined = json.loads(Path("public/latest/motions/motions.jsonld").read_text())["@graph"]
+    by_body = {}
+    for r in combined:
+        by_body.setdefault(r["public_body_id"], []).append(r)
+    checked = 0
+    for path in sorted(Path("public/motions").glob("*.json")):
+        if path.stem in {"index"} | _NOT_IN_COMBINED:
+            continue
+        split = json.loads(path.read_text())
+        strip = lambda m: {k: v for k, v in m.items() if v is not None
+                           and k not in ("public_body_slug", "public_body_name")}
+        want = [{k: v for k, v in r.items() if k not in ("@id", "@type", "public_body")}
+                for r in by_body[split["public_body_id"]]]
+        assert [strip(m) for m in split["motions"]] == want, path.name
+        checked += 1
+    assert checked >= 1
