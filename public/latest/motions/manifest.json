@@ -1,8 +1,16 @@
 {
-  "total_motions": 5171,
-  "total_bodies": 1,
+  "total_motions": 6341,
+  "total_bodies": 2,
   "total_municipal_districts": 6,
   "files": [
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/kildare-county-council",
+      "path": "bodies/kildare-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/kildare-county-council.csv",
+      "row_count": 1170,
+      "sha256": "a4b1b96cb00be9bc9243395990730f08f7a4be7a5587c5ee682097fa580c5c8f"
+    },
     {
       "kind": "body",
       "public_body": "https://data.publicinformation.ie/body/meath-county-council",
