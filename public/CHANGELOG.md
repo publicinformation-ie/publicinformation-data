@@ -4,6 +4,29 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions ten more councils] - 2026-12-09
+
+Additive content change: no field, vocabulary or `owl:versionInfo` change.
+
+### Added
+- Motions from ten more county councils. The dataset now has 11,279 motions from 12 councils (was 6,341 from Meath and Kildare). Each council has its own CSV in `latest/motions/bodies/` and its own file in `motions/`.
+
+| Council | Motions | Meeting years | Minutes files extracted |
+|---|---|---|---|
+| Wicklow | 1,858 | 2019 to 2026 | 98 of 98 |
+| Mayo | 1,230 | 2022 to 2026 | 47 of 162 |
+| Kerry | 576 | 2022 to 2026 | 28 of 77 |
+| Monaghan | 443 | 2025 to 2026 | 23 of 23 |
+| Kilkenny | 373 | 2014 to 2026 | 28 of 105 |
+| Roscommon | 197 | 2025 to 2026 | 15 of 15 |
+| Donegal | 114 | 2024 to 2026 | 27 of 40 |
+| Cork County | 77 | 2026 | 6 of 10 |
+| Offaly | 63 | 2019 to 2026 | 26 of 71 |
+| Wexford | 7 | 2026 | 1 of 159 |
+
+- Coverage is partial where fewer files are extracted than found. More files will be added in later releases. Roscommon was extracted with `deepseek-v4.1-flash`, as Meath was. The other nine councils were extracted earlier with an older model and prompt.
+- None of these ten councils has municipal district values in its records, so they have no district CSVs. Meath stays the only council with district files.
+
 ## [motions Kildare and per-body and per-district CSVs] - 2026-12-09
 
 Additive content change: no field, vocabulary or `owl:versionInfo` change.
