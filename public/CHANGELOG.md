@@ -9,13 +9,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 Additive content change: no field, vocabulary or `owl:versionInfo` change.
 
 ### Added
-- Motions from Carlow and Galway County. The dataset now has 11,491 motions from 14 councils (was 11,279 from 12). Each council has its own CSV in `latest/motions/bodies/` and its own file in `motions/`.
+- Motions from Carlow and Galway County. The dataset now has 11,472 motions from 14 councils (was 11,279 from 12). Each council has its own CSV in `latest/motions/bodies/` and its own file in `motions/`.
 
 | Council | Motions | Meeting years | Minutes files extracted |
 |---|---|---|---|
-| Galway County | 116 | 2026 | 15 |
+| Galway County | 97 | 2026 | 15 |
 | Carlow | 96 | 2026 | 15 |
 
+- Galway County's 22.06.2026 minutes were uploaded twice (2026-07 and 2026-09). The 2026-09 upload is kept and the 2026-07 one (19 motions) is held back.
 - Neither council has municipal district values, so neither has district CSVs.
 - Dublin City was extracted but is not published: its source files are 2020-21 LTACC committee minutes, not full council minutes.
 

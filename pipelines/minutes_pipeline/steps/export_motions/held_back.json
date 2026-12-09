@@ -1,0 +1,13 @@
+{
+  "bodies": {
+    "1235": {
+      "name": "Dublin City",
+      "reason": "source files are 2020-21 LTACC committee minutes and one special meeting, not full council minutes; held back 2026-12-09"
+    }
+  },
+  "file_urls": {
+    "https://www.galway.ie/sites/default/files/2026-07/Minutes%2022.06.2026.pdf": {
+      "reason": "superseded by the 2026-09 re-upload of the same 22.06.2026 minutes; held back 2026-12-09"
+    }
+  }
+}
