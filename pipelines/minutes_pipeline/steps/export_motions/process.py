@@ -9,6 +9,26 @@ from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import read_json, write_json, write_status
 
 STEP_NAME = "export_motions"
+HELD_BACK_PATH = Path(__file__).parent / "held_back_bodies.json"
+
+
+def load_held_back(path=HELD_BACK_PATH):
+    """Public body ids (int) withheld from publication; missing file = none."""
+    path = Path(path)
+    if not path.exists():
+        return {}
+    return {int(k): v for k, v in read_json(path).items()}
+
+
+def drop_held_back(motions, held_back):
+    """Return (kept, dropped_counts_by_id)."""
+    kept, dropped = [], defaultdict(int)
+    for m in motions:
+        if m["public_body_id"] in held_back:
+            dropped[m["public_body_id"]] += 1
+        else:
+            kept.append(m)
+    return kept, dict(dropped)
 
 
 def group_by_authority(motions):
@@ -58,6 +78,11 @@ def main():
     input_data = filter_by_public_body(input_data, args.public_body)
 
     motions = input_data.get("results", [])
+    held_back = load_held_back()
+    motions, dropped = drop_held_back(motions, held_back)
+    for bid, n in sorted(dropped.items()):
+        print(f"Held back {held_back[bid].get('name', bid)} ({bid}): {n} records "
+              f"({held_back[bid].get('reason', '')})", file=sys.stderr)
     grouped = group_by_authority(motions)
 
     write_json(output_path, {
