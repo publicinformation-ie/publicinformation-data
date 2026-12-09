@@ -4,6 +4,14 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions Kildare and per-body and per-district CSVs] - 2026-12-09
+
+Additive content change: no field, vocabulary or `owl:versionInfo` change.
+
+### Added
+- 1,170 Kildare County Council motions, 2021 to 2025, in `motions.csv`, `motions.jsonld` and `motions/kildare.json` (the combined dataset had Meath only). Kildare holds full-council meetings only, so it has no municipal district files. The extraction predates the `deepseek-v4.1-flash` prompt used for Meath, and 38 of its 106 minutes files are not yet extracted.
+- Per-body and per-municipal-district CSV extracts under `latest/motions/`: `bodies/<body-slug>.csv`, `districts/<body-slug>/<district-slug>.csv` and `manifest.json`, with the same columns as `motions.csv`.
+
 ## [motions per-authority files content refresh] - 2026-12-09
 
 Content refresh only: no field, vocabulary or `owl:versionInfo` change.
