@@ -46,6 +46,20 @@ The dataset SHALL publish every motion as a node in a single JSON-LD `@context` 
 - **WHEN** the dataset contains N motions
 - **THEN** `motions.csv` contains N data rows, one per motion, with the documented columns
 
+### Requirement: Per-body and per-municipal-district CSV extracts
+
+The dataset SHALL also publish, under `public/latest/motions/` only, one CSV per public body at `bodies/<body-slug>.csv` and one CSV per municipal district at `districts/<body-slug>/<district-slug>.csv`, with the same columns as `motions.csv`, plus `manifest.json` listing each file's `kind`, `public_body`, `municipal_district`, `path`, `url`, `row_count` and `sha256`. The files SHALL be committed as ordinary git, not LFS, ordered by `(meeting_date, motion_id)`. A motion with no `municipal_district` SHALL appear only in its body file. Two district names that share a slug within one body SHALL fail publication. Files for a body or district that no longer exists SHALL be removed, and any added, changed or removed file SHALL count as a payload change for `dct:modified`.
+
+#### Scenario: Body and district files partition the motions
+
+- **WHEN** the dataset is published
+- **THEN** each body file holds all of that body's motions, each district file holds only motions of that district, and the manifest `row_count` and `sha256` match each file
+
+#### Scenario: Unchanged splits leave the date untouched
+
+- **WHEN** the publisher runs and every split file is byte-identical to disk
+- **THEN** `dct:modified` is not rewritten
+
 ### Requirement: Closed status vocabulary
 
 The `status` field SHALL be one of the terms in the published `motion-status` vocabulary: `carried`, `carried_as_amended`, `not_carried`, `withdrawn`, `deferred`, `not_recorded`. The JSON Schema SHALL constrain `status` to this set.

@@ -12,3 +12,9 @@ public/documents/**/*.tar.gz filter=lfs diff=lfs merge=lfs -text
 public/latest/foi-disclosures/bodies/** !filter !diff !merge text eol=lf
 public/disclosure-files.json !filter !diff !merge text eol=lf
 pipelines/foi_pipeline/steps/transform_disclosure_files/output.json !filter !diff !merge text eol=lf
+
+# Motions per-body and per-municipal-district CSV splits: ordinary git, like the FOI per-body files.
+# `-text`: the CSVs are written with CRLF, so no line-ending normalisation (bytes must round-trip).
+public/latest/motions/bodies/** !filter !diff !merge -text
+public/latest/motions/districts/** !filter !diff !merge -text
+public/latest/motions/manifest.json !filter !diff !merge text eol=lf
