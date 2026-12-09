@@ -41,7 +41,7 @@ def test_every_published_record_validates_against_schema():
     schema = _schema()
     with open(JSONLD_PATH) as f:
         records = json.load(f)["@graph"]
-    assert len(records) == 6341
+    assert len(records) == 11279
     for record in records:
         jsonschema.validate(record, schema)
 
