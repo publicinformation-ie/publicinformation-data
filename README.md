@@ -43,7 +43,7 @@ Twelve datasets are published as versioned Linked Data under `public/latest/<dat
 | lobbying.ie Links | v1.0.0 | 121 | [`public/latest/lobbying-ie-links/README.md`](public/latest/lobbying-ie-links/README.md) |
 | Staff Numbers | v1.0.0 | 220 | [`public/latest/staff-numbers/README.md`](public/latest/staff-numbers/README.md) |
 | Public Body Actions | v3.3.0 | 839 | [`public/latest/public-body-actions/README.md`](public/latest/public-body-actions/README.md) |
-| Motions | v2.0.0 | 11,472 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |
+| Motions | v2.0.0 | 11,420 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |
 | Active Travel Allocations | v1.0.0 | 5,060 | [`public/latest/active-travel-allocations/README.md`](public/latest/active-travel-allocations/README.md) |
 
 `public-bodies` is regenerated automatically by the FOI pipeline's `export_status` step on every full run (logic in `src/lib/publish_public_bodies.py`), so it always stays in lockstep with `pipeline-data.json`; the other datasets are produced by standalone `scripts/transform_*.py` — eleven such scripts as of this writing (`ls scripts/transform_*.py`).
