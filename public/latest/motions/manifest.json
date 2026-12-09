@@ -1,8 +1,32 @@
 {
-  "total_motions": 6341,
-  "total_bodies": 2,
+  "total_motions": 11279,
+  "total_bodies": 12,
   "total_municipal_districts": 6,
   "files": [
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/cork-county-council",
+      "path": "bodies/cork-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/cork-county-council.csv",
+      "row_count": 77,
+      "sha256": "a8e2d7bcf661bacb8f5df9e21435975ec351c81a4b2632f0e7514f2695e26419"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/donegal-county-council",
+      "path": "bodies/donegal-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/donegal-county-council.csv",
+      "row_count": 114,
+      "sha256": "e198a2945e7774966f0d53be98eb21b3e8ab5e0ecefda45434404f265434aa24"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/kerry-county-council",
+      "path": "bodies/kerry-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/kerry-county-council.csv",
+      "row_count": 576,
+      "sha256": "84d7ec33e61d8f6a6aef66679c5f0c78bbf3f1f3d17191c447ad1c9cbb45f157"
+    },
     {
       "kind": "body",
       "public_body": "https://data.publicinformation.ie/body/kildare-county-council",
@@ -13,11 +37,67 @@
     },
     {
       "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/kilkenny-county-council",
+      "path": "bodies/kilkenny-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/kilkenny-county-council.csv",
+      "row_count": 373,
+      "sha256": "326b05b9e032156a3f1f22bdf7de90528011413178da43ce11def90f9fa8fd4d"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/mayo-county-council",
+      "path": "bodies/mayo-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/mayo-county-council.csv",
+      "row_count": 1230,
+      "sha256": "350c92b7776f89c53f7dedf285fab75a8d8ee08744aa54af88f701b8c861dcfa"
+    },
+    {
+      "kind": "body",
       "public_body": "https://data.publicinformation.ie/body/meath-county-council",
       "path": "bodies/meath-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/meath-county-council.csv",
       "row_count": 5171,
       "sha256": "06e57dca9b5a8152f6b32edfa0f290b24ee7363da1ca718c182abbd7eeaae47b"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/monaghan-county-council",
+      "path": "bodies/monaghan-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/monaghan-county-council.csv",
+      "row_count": 443,
+      "sha256": "149bd4ca6c13b0f281e35d21f8e6806dfaef12fe6fd21001d12fe0112ab95bfb"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/offaly-county-council",
+      "path": "bodies/offaly-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/offaly-county-council.csv",
+      "row_count": 63,
+      "sha256": "dab9385fe81535f569f33538b60934fff18b07f8a70d6d9fca5271fe26b34251"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/roscommon-county-council",
+      "path": "bodies/roscommon-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/roscommon-county-council.csv",
+      "row_count": 197,
+      "sha256": "6762d6c8fdd48f2da061345aa3f73495625c154568de4e6922771d589e0fd504"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/wexford-county-council",
+      "path": "bodies/wexford-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/wexford-county-council.csv",
+      "row_count": 7,
+      "sha256": "4fa415a2cb98bc6ebf59f020fde1e7507906c20f0e2f475e54f760751dc0a4e3"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/wicklow-county-council",
+      "path": "bodies/wicklow-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/wicklow-county-council.csv",
+      "row_count": 1858,
+      "sha256": "d5cbca3b2fd772f5d9cc94b4bb5a32805ace05b86f2e3225b16f26bd6081a48b"
     },
     {
       "kind": "municipal_district",
