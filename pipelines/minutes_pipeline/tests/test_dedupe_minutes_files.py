@@ -96,3 +96,17 @@ def test_body_scope_filters_other_bodies():
     b = _rec("https://x.ie/b.pdf", body=2, text="other " * 100)
     kept, _ = dedupe_records([a, b], body_id=2)
     assert kept == [b]
+
+
+def test_run_writes_duplicates_to_metadata_not_errors(tmp_path):
+    import json
+    from steps.dedupe_minutes_files.process import run
+    src = tmp_path / "in.json"
+    src.write_text(json.dumps({"metadata": {}, "results": [
+        _rec("https://x.ie/m.pdf", motions=1), _rec("https://x.ie/m.pdf", motions=2)]}))
+    out = tmp_path / "out.json"
+    assert run(src, out, tmp_path) == (1, 1)
+    meta = json.loads(out.read_text())["metadata"]
+    assert meta["duplicates_dropped"] == 1
+    assert meta["duplicates"][0]["error_type"] == "DuplicateDocument"
+    assert json.loads((tmp_path / "errors.json").read_text()) == []

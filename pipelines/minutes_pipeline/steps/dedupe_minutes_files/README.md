@@ -27,8 +27,8 @@ Kept records keep their input order and are passed through unchanged.
 
 ## Output
 
-- `output.json`: `{ metadata, results }`. `metadata.duplicates_dropped` counts the dropped records.
-- `errors.json`: one `DuplicateDocument` note per dropped record, with `file_url`, `kept_file_url` and `motions_dropped`.
+- `output.json`: `{ metadata, results }`. `metadata.duplicates_dropped` counts the dropped records. `metadata.duplicates` has one `DuplicateDocument` note per dropped record, with `file_url`, `kept_file_url` and `motions_dropped`.
+- `errors.json`: always empty. A dropped duplicate is intended behavior, so the step does not report it as an error, and status reports do not count it.
 
 ## Scope
 

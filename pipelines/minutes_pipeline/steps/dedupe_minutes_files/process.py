@@ -115,7 +115,10 @@ def _link_body(records, idxs, uf):
 
 
 def dedupe_records(input_records, body_id=None):
-    """Return (kept_records, dropped_notes). Kept records keep input order."""
+    """Return (kept_records, dropped_notes). Kept records keep input order.
+
+    Each note has the errors.json shape (error_type DuplicateDocument) but is
+    written to output.json metadata, because a duplicate is not a fault."""
     records = [r for r in input_records
                if body_id is None or str(r.get("public_body_id")) == str(body_id)]
     uf = _UnionFind(len(records))
@@ -171,10 +174,13 @@ def run(input_path, output_path, step_dir, public_body=None, force=False):
             "completed_at": datetime.now(timezone.utc).isoformat(),
             "total_records_output": len(kept),
             "duplicates_dropped": len(dropped),
+            # Intended drops, not faults: kept out of errors.json so status
+            # reports do not count them as pipeline errors.
+            "duplicates": dropped,
         },
         "results": kept,
     })
-    write_json(Path(step_dir) / "errors.json", dropped)
+    write_json(Path(step_dir) / "errors.json", [])
     write_status(step_dir, len(kept))
     return len(kept), len(dropped)
 

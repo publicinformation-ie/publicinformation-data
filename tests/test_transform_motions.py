@@ -85,7 +85,7 @@ def test_transform_to_csv_rows_flattens_records():
     fieldnames, rows = transform_to_csv_rows(records)
     assert fieldnames == [
         "id", "public_body", "public_body_id", "motion_id", "municipal_district",
-        "meeting_date", "meeting_type", "source_file_url", "motion_text",
+        "committee", "meeting_date", "meeting_type", "source_file_url", "motion_text",
         "proposer", "seconder", "status",
     ]
     assert rows[0]["id"] == records[0]["@id"]

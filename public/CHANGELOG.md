@@ -4,6 +4,22 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions 3.0.0] - 2026-12-09
+
+### Changed
+- BREAKING: `meeting_type` has a third value, `committee`. The minutes pipeline now sets `meeting_type` from each minutes file (its link text, its file name and its first-page heading), not from the page the file was found on. District and committee minutes that a council publishes on its full-council page were labeled `council` before.
+- BREAKING: the `motion_id` and `@id` of a committee motion include the committee slug, and those of a district motion found on a council page include the district slug. 65 identifiers from 2.0.0 changed: 63 Offaly motions, now `offaly/edenderry/<meeting date>/m<NNN>`, and 2 Mayo motions, now under `mayo/tourism-recreation-food-community-engagement-strategic-policy-committee/`.
+
+### Added
+- A `committee` field (JSON-LD, CSV and CSVW): the committee a motion was moved at. It is absent for full-council and municipal district motions.
+- 52 motions from minutes held back in the previous release: Carlow municipal districts (29), Galway County Loughrea municipal district (17) and Galway County strategic policy committees (6).
+- 3 motions of the Galway County 22.06.2026 meeting. The held-back 2026-07 upload had hidden them from the kept 2026-09 upload.
+
+### Removed
+- 49 duplicate motions from repeated copies of one minutes document: Wicklow (42, the 17 May 2021 transcript was extracted twice), Mayo (3, the 12 June 2023 minutes at two URLs) and Meath (4, a Ratoath re-upload).
+
+The dataset now has 11,426 motions (was 11,420). Dublin City stays held back: its only source files are 2020-21 LTACC committee minutes from a stale page.
+
 ## [motions Carlow and Galway County] - 2026-12-09
 
 Additive content change: no field, vocabulary or `owl:versionInfo` change.
