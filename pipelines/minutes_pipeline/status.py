@@ -224,6 +224,8 @@ SHORT_LABELS = {
     "ocr_minutes_files": "ocr",
     "extract_motions": "extract",
     "resolve_meeting_date": "dates",
+    "dedupe_minutes_files": "dedupe",
+    "classify_meeting_scope": "scope",
     "canonicalize_motions": "canon",
     "export_motions": "export",
 }
