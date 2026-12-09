@@ -12,18 +12,21 @@ the caller is told to keep the candidate URL so CI without a key is never broken
 
 Configuration (env):
     VERIFY_PROVIDER   "opencode" (default) | "openai" | "anthropic" | "mistral"
-    VERIFY_MODEL      model id (default "deepseek-v4-flash" for opencode)
+    VERIFY_MODEL      model id (default "deepseek-v4.1-flash" for opencode)
     VERIFY_BASE_URL   OpenAI-compatible base URL (default "https://opencode.ai/zen/go/v1")
     VERIFY_API_KEY    API key (default: read from ~/.local/share/opencode/auth.json -> opencode-go)
 """
 import json
 import os
+import uuid
 from pathlib import Path
 
 VERIFY_TEMPERATURE = 0.0
 
 _OPENCODE_DEFAULT_BASE = "https://opencode.ai/zen/go/v1"
-_OPENCODE_DEFAULT_MODEL = "deepseek-v4-flash"
+_OPENCODE_DEFAULT_MODEL = "deepseek-v4.1-flash"
+# The gateway rejects requests without a session id (MissingSessionID).
+_SESSION_ID = str(uuid.uuid4())
 
 _DEFAULT_MODELS = {
     "opencode": _OPENCODE_DEFAULT_MODEL,
@@ -65,11 +68,14 @@ def _call_opencode(prompt: str, model: str) -> str:
         raise RuntimeError("no Opencode API key found")
     resp = requests.post(
         f"{base}/chat/completions",
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
+                 "x-opencode-session": _SESSION_ID},
         json={
             "model": model,
             "temperature": VERIFY_TEMPERATURE,
             "max_tokens": 40,
+            # Reasoning would use up max_tokens before the answer is written.
+            "thinking": {"type": "disabled"},
             "messages": [{"role": "user", "content": prompt}],
         },
         timeout=60,
