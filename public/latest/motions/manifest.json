@@ -1,8 +1,16 @@
 {
-  "total_motions": 11279,
-  "total_bodies": 12,
+  "total_motions": 11420,
+  "total_bodies": 14,
   "total_municipal_districts": 6,
   "files": [
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/carlow-county-council",
+      "path": "bodies/carlow-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/carlow-county-council.csv",
+      "row_count": 67,
+      "sha256": "47ddedb6c813e5dd224d07a6986f7292f428fd92cc4078af2dfd046504ff1f28"
+    },
     {
       "kind": "body",
       "public_body": "https://data.publicinformation.ie/body/cork-county-council",
@@ -18,6 +26,14 @@
       "url": "https://data.publicinformation.ie/latest/motions/bodies/donegal-county-council.csv",
       "row_count": 114,
       "sha256": "e198a2945e7774966f0d53be98eb21b3e8ab5e0ecefda45434404f265434aa24"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/galway-county-council",
+      "path": "bodies/galway-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/galway-county-council.csv",
+      "row_count": 74,
+      "sha256": "f2988ec67eb9d18b8ca0851bd33d6b71d0ff270e0b02de047c69e756535fae77"
     },
     {
       "kind": "body",
