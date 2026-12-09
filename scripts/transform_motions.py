@@ -16,6 +16,7 @@ unresolvable public_body_id aborts publication rather than emitting a motion
 with a missing or invented body link.
 Usage: uv run python scripts/transform_motions.py
 """
+import hashlib
 import json
 import os
 import shutil
@@ -27,8 +28,8 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from src.lib.body_refs import BASE_URI, build_body_slug_lookup, body_uri
-from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed
+from src.lib.body_refs import BASE_URI, build_body_slug_lookup, body_uri, slugify
+from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed, stamp_modified
 
 EXPORT_MOTIONS_PATH = "pipelines/minutes_pipeline/steps/export_motions/output.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
@@ -38,6 +39,11 @@ LATEST_DIR = "public/latest/motions"
 JSONLD_OUTPUT_PATH = f"{OUTPUT_DIR}/motions.jsonld"
 CSV_OUTPUT_PATH = f"{OUTPUT_DIR}/motions.csv"
 TTL_PATH = "public/catalog/dataset-motions.ttl"
+# Per-body and per-municipal-district CSV splits. Committed as ordinary git
+# (see .gitattributes), written to latest/ only, like the FOI per-body files.
+SPLIT_ROOT = Path(LATEST_DIR)
+SPLIT_DIRS = ("bodies", "districts")
+MANIFEST_NAME = "manifest.json"
 
 CSV_FIELDNAMES = [
     "id", "public_body", "public_body_id", "motion_id", "municipal_district",
@@ -148,6 +154,77 @@ def write_split_files(motions, out_dir=SPLIT_DIR):
         (out / f"{slug}.json").write_text(
             json.dumps(payload, indent=2, ensure_ascii=False))
 
+def build_split_files(rows, fieldnames=CSV_FIELDNAMES, root=SPLIT_ROOT):
+    """Split CSV rows into per-body and per-municipal-district CSV payloads.
+
+    Returns {path: bytes}, including `manifest.json`. Layout under `root`:
+      bodies/<body-slug>.csv                    every motion of the body
+      districts/<body-slug>/<district-slug>.csv motions with that municipal_district
+    The body slug is the last segment of the row's `public_body` URI. Rows are
+    ordered by (meeting_date, motion_id) so output is deterministic. Two district
+    names that slugify identically within one body raise rather than merge.
+    """
+    root = Path(root)
+    by_body, by_district, district_names = {}, {}, {}
+    for row in rows:
+        body = row["public_body"].rsplit("/", 1)[-1]
+        by_body.setdefault(body, []).append(row)
+        district = row.get("municipal_district")
+        if district:
+            key = (body, slugify(district))
+            if district_names.setdefault(key, district) != district:
+                raise ValueError(
+                    f"Municipal districts {district_names[key]!r} and {district!r} "
+                    f"of {body} share the slug {key[1]!r}")
+            by_district.setdefault(key, []).append(row)
+
+    def ordered(group):
+        return sorted(group, key=lambda r: (r["meeting_date"], r["motion_id"]))
+
+    generated, entries = {}, []
+
+    def add(kind, rel, group, body, district=None):
+        payload = render_csv(fieldnames, ordered(group))
+        generated[root / rel] = payload
+        entry = {
+            "kind": kind,
+            "public_body": body_uri(body),
+            "path": rel,
+            "url": f"{BASE_URI}/latest/motions/{rel}",
+            "row_count": len(group),
+            "sha256": hashlib.sha256(payload).hexdigest(),
+        }
+        if district:
+            entry["municipal_district"] = district
+        entries.append(entry)
+
+    for body in sorted(by_body):
+        add("body", f"bodies/{body}.csv", by_body[body], body)
+    for (body, dslug) in sorted(by_district):
+        add("municipal_district", f"districts/{body}/{dslug}.csv",
+            by_district[(body, dslug)], body, district_names[(body, dslug)])
+
+    manifest = {
+        "total_motions": len(rows),
+        "total_bodies": len(by_body),
+        "total_municipal_districts": len(by_district),
+        "files": entries,
+    }
+    generated[root / MANIFEST_NAME] = (
+        json.dumps(manifest, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    return generated
+
+
+def stale_split_files(generated, root=SPLIT_ROOT):
+    """Files under root/bodies and root/districts that the build no longer produces."""
+    root = Path(root)
+    stale = []
+    for sub in SPLIT_DIRS:
+        base = root / sub
+        if base.exists():
+            stale += [p for p in base.rglob("*.csv") if p not in generated]
+    return sorted(stale)
+
 
 def copy_to_latest():
     """Copy the versioned output directory to latest/ as a build-time snapshot.
@@ -162,14 +239,29 @@ def copy_to_latest():
 def publish(
     jsonld_data, fieldnames, rows,
     jsonld_path=Path(JSONLD_OUTPUT_PATH), csv_path=Path(CSV_OUTPUT_PATH),
-    ttl_path=Path(TTL_PATH),
+    ttl_path=Path(TTL_PATH), split_root=None,
 ):
-    """Write jsonld/csv and stamp dct:modified only if content changed. Returns True if written."""
+    """Write jsonld/csv (and the per-body/per-district splits when `split_root`
+    is given) and stamp dct:modified only if content changed. Returns True if written."""
     generated = {
         jsonld_path: render_jsonld(jsonld_data),
         csv_path: render_csv(fieldnames, rows),
     }
-    return stamp_if_changed(ttl_path, [jsonld_path, csv_path], generated)
+    stale = []
+    if split_root is not None:
+        splits = build_split_files(rows, fieldnames, split_root)
+        generated.update(splits)
+        stale = stale_split_files(splits, split_root)
+        for path in splits:
+            path.parent.mkdir(parents=True, exist_ok=True)
+    changed = stamp_if_changed(ttl_path, list(generated), generated)
+    if stale:
+        for path in stale:
+            path.unlink()
+        if not changed:
+            stamp_modified(ttl_path)
+        changed = True
+    return changed
 
 
 def main():
@@ -189,7 +281,7 @@ def main():
 
     jsonld_data = transform_to_jsonld(records)
     fieldnames, rows = transform_to_csv_rows(records)
-    changed = publish(jsonld_data, fieldnames, rows)
+    changed = publish(jsonld_data, fieldnames, rows, split_root=SPLIT_ROOT)
     write_split_files(motions)  # same release, same records as the combined files
     if changed:
         copy_to_latest()

@@ -205,3 +205,72 @@ def test_committed_split_files_match_the_combined_dataset():
         assert [strip(m) for m in split["motions"]] == want, path.name
         checked += 1
     assert checked >= 1
+
+
+def _split_rows():
+    base = "https://data.publicinformation.ie/body/"
+    def row(body, mid, district, date):
+        return {"id": f"x/{mid}", "public_body": base + body, "public_body_id": "1",
+                "motion_id": mid, "municipal_district": district, "meeting_date": date,
+                "meeting_type": "municipal_district" if district else "council",
+                "source_file_url": "u", "motion_text": "t", "proposer": "", "seconder": "",
+                "status": "carried"}
+    return [
+        row("a-council", "a/2026-02-01/m001", "Navan", "2026-02-01"),
+        row("a-council", "a/2026-01-01/m001", "Navan", "2026-01-01"),
+        row("a-council", "a/2026-03-01/m001", "", "2026-03-01"),
+        row("b-council", "b/2026-01-01/m001", "Bray-Greystones", "2026-01-01"),
+    ]
+
+
+def test_build_split_files_layout_counts_and_order(tmp_path):
+    import csv, io, json
+    from scripts.transform_motions import build_split_files
+    out = build_split_files(_split_rows(), root=tmp_path)
+    assert set(out) == {
+        tmp_path / "bodies/a-council.csv", tmp_path / "bodies/b-council.csv",
+        tmp_path / "districts/a-council/navan.csv",
+        tmp_path / "districts/b-council/bray-greystones.csv",
+        tmp_path / "manifest.json",
+    }
+    body = list(csv.DictReader(io.StringIO(out[tmp_path / "bodies/a-council.csv"].decode())))
+    assert [r["meeting_date"] for r in body] == ["2026-01-01", "2026-02-01", "2026-03-01"]
+    district = list(csv.DictReader(io.StringIO(out[tmp_path / "districts/a-council/navan.csv"].decode())))
+    assert len(district) == 2  # the full-council motion has no district
+    manifest = json.loads(out[tmp_path / "manifest.json"])
+    assert manifest["total_motions"] == 4
+    assert manifest["total_bodies"] == 2
+    assert manifest["total_municipal_districts"] == 2
+    counts = {f["path"]: f["row_count"] for f in manifest["files"]}
+    assert counts["bodies/a-council.csv"] == 3
+    assert counts["districts/a-council/navan.csv"] == 2
+
+
+def test_build_split_files_rejects_district_slug_collision(tmp_path):
+    import pytest
+    from scripts.transform_motions import build_split_files
+    rows = _split_rows()
+    rows[0]["municipal_district"] = "Bray Greystones"
+    rows[3]["public_body"] = rows[0]["public_body"]
+    rows[3]["municipal_district"] = "Bray-Greystones"
+    with pytest.raises(ValueError, match="share the slug"):
+        build_split_files(rows, root=tmp_path)
+
+
+def test_publish_writes_splits_and_removes_stale_files(tmp_path):
+    jsonld_path, csv_path = tmp_path / "motions.jsonld", tmp_path / "motions.csv"
+    ttl_path = tmp_path / "dataset-motions.ttl"
+    ttl_path.write_text(_ttl_text("2020-01-01"))
+    stale = tmp_path / "districts/gone-council/old.csv"
+    stale.parent.mkdir(parents=True)
+    stale.write_bytes(b"x")
+    fieldnames = ["id", "public_body", "motion_id", "municipal_district", "meeting_date"]
+    rows = [{"id": "1", "public_body": "https://data.publicinformation.ie/body/a-council",
+             "motion_id": "a/1", "municipal_district": "Navan", "meeting_date": "2026-01-01"}]
+    kwargs = dict(jsonld_path=jsonld_path, csv_path=csv_path, ttl_path=ttl_path, split_root=tmp_path)
+
+    assert publish({"@graph": []}, fieldnames, rows, **kwargs) is True
+    assert not stale.exists()
+    assert (tmp_path / "bodies/a-council.csv").exists()
+    assert (tmp_path / "districts/a-council/navan.csv").exists()
+    assert publish({"@graph": []}, fieldnames, rows, **kwargs) is False
