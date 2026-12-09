@@ -12,6 +12,16 @@ This directory (`v2.0.0/`) is an immutable, versioned release. `../../latest/mot
 
 **2.0.0** changed the identifier of every municipal district motion: `motion_id` and `@id` now include the district, because districts meeting on the same day previously shared identifiers. Full-council identifiers are unchanged. `v1.0.0/` stays available as released.
 
+## Per-body and per-municipal-district CSVs
+
+Smaller CSV extracts of the same records, with the same columns as `motions.csv`, for consumers that need one body or one district. They are served from `latest/` only.
+
+- `bodies/<body-slug>.csv`: every motion of one public body.
+- `districts/<body-slug>/<district-slug>.csv`: motions moved in one municipal district. Full-council motions have no district and appear only in the body file.
+- `manifest.json`: lists every file with its `kind`, `public_body`, `municipal_district`, `path`, `url`, `row_count` and `sha256`, plus total counts.
+
+Rows are ordered by meeting date, then `motion_id`. `<body-slug>` is the last segment of the body's `@id`. `<district-slug>` is the lower-case, hyphenated district name.
+
 ## Data Model
 
 Each motion record contains:

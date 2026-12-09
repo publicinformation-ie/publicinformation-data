@@ -1,0 +1,69 @@
+{
+  "total_motions": 5171,
+  "total_bodies": 1,
+  "total_municipal_districts": 6,
+  "files": [
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/meath-county-council",
+      "path": "bodies/meath-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/meath-county-council.csv",
+      "row_count": 5171,
+      "sha256": "06e57dca9b5a8152f6b32edfa0f290b24ee7363da1ca718c182abbd7eeaae47b"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/meath-county-council",
+      "path": "districts/meath-county-council/ashbourne.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/meath-county-council/ashbourne.csv",
+      "row_count": 503,
+      "sha256": "648600248d811e87263d785abceca0b53597d8f49227990b1824ec8f7646dba3",
+      "municipal_district": "Ashbourne"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/meath-county-council",
+      "path": "districts/meath-county-council/kells.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/meath-county-council/kells.csv",
+      "row_count": 400,
+      "sha256": "489803d16ecb5f1bfc469d4cde55dd5f375a384eb742e078785eaccda11bccd7",
+      "municipal_district": "Kells"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/meath-county-council",
+      "path": "districts/meath-county-council/laytown-bettystown.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/meath-county-council/laytown-bettystown.csv",
+      "row_count": 452,
+      "sha256": "5355213c16e0bc0ffa39364159ceff1ee250e5c7cef1024dc3c779234c026674",
+      "municipal_district": "Laytown-Bettystown"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/meath-county-council",
+      "path": "districts/meath-county-council/navan.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/meath-county-council/navan.csv",
+      "row_count": 865,
+      "sha256": "7c5ae38ac841047e4330f43089138d3147835401d65f05e0f398a58a558a5ada",
+      "municipal_district": "Navan"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/meath-county-council",
+      "path": "districts/meath-county-council/ratoath.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/meath-county-council/ratoath.csv",
+      "row_count": 399,
+      "sha256": "b1e9e86a156df54b2f1904a82d0540cef3aaba30dcdbbcd7ad196e2c0c392e04",
+      "municipal_district": "Ratoath"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/meath-county-council",
+      "path": "districts/meath-county-council/trim.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/meath-county-council/trim.csv",
+      "row_count": 281,
+      "sha256": "dc7fdd45ec93fb259e39791f5b10a09a77b6c996c4dc6a0052bd9d2b1b1bee07",
+      "municipal_district": "Trim"
+    }
+  ]
+}
