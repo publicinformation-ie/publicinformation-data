@@ -50,17 +50,22 @@ def test_build_index():
 
 def test_held_back_filter(tmp_path):
     f = tmp_path / "h.json"
-    f.write_text(json.dumps({"1235": {"name": "X", "reason": "r"}}))
+    u = "https://x.ie/old/Minutes.pdf"
+    f.write_text(json.dumps({"bodies": {"1235": {"name": "X", "reason": "r"}},
+                             "file_urls": {u: {"reason": "r"}}}))
     held = load_held_back(f)
-    assert set(held) == {1235}
-    motions = [_motion("a", 1235), _motion("b", 1002), _motion("a", 1235)]
+    assert set(held[0]) == {1235} and set(held[1]) == {u}
+    keep_same_name = dict(_motion("c", 1003), source_file_url="https://x.ie/new/Minutes.pdf")
+    motions = [_motion("a", 1235), _motion("b", 1002), _motion("a", 1235),
+               dict(_motion("c", 1003), source_file_url=u), keep_same_name]
     kept, dropped = drop_held_back(motions, held)
-    assert [m["public_body_id"] for m in kept] == [1002]
-    assert dropped == {1235: 2}
+    assert [m["public_body_id"] for m in kept] == [1002, 1003]
+    assert kept[1] is keep_same_name
+    assert dropped == {("body", 1235): 2, ("file_url", u): 1}
 
 
 def test_held_back_missing_file_means_no_filtering(tmp_path):
     held = load_held_back(tmp_path / "nope.json")
-    assert held == {}
+    assert held == ({}, {})
     motions = [_motion("a", 1235)]
     assert drop_held_back(motions, held) == (motions, {})

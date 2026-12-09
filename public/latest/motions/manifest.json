@@ -1,5 +1,5 @@
 {
-  "total_motions": 11491,
+  "total_motions": 11472,
   "total_bodies": 14,
   "total_municipal_districts": 6,
   "files": [
@@ -32,8 +32,8 @@
       "public_body": "https://data.publicinformation.ie/body/galway-county-council",
       "path": "bodies/galway-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/galway-county-council.csv",
-      "row_count": 116,
-      "sha256": "f0cad5f502279e04d5f0f37a5709081801db9a37ac5712e8985c450c88678601"
+      "row_count": 97,
+      "sha256": "3083ad3392551779143589ead81ff87bf50d3a42103f994b5af580ad92a772ae"
     },
     {
       "kind": "body",
