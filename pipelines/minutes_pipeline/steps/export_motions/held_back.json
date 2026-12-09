@@ -2,72 +2,8 @@
   "bodies": {
     "1235": {
       "name": "Dublin City",
-      "reason": "source files are 2020-21 LTACC committee minutes and one special meeting, not full council minutes; held back 2026-12-09"
+      "reason": "only source files are 2020-21 LTACC committee minutes left over from a stale search-found page; the pinned council page returns Cloudflare 403, so no current council minutes exist to publish alongside them; held back 2026-12-09, scope hold-backs replaced by dedupe_minutes_files and classify_meeting_scope"
     }
   },
-  "file_urls": {
-    "https://www.galway.ie/sites/default/files/2026-07/Minutes%2022.06.2026.pdf": {
-      "reason": "superseded by the 2026-09 re-upload of the same 22.06.2026 minutes; held back 2026-12-09"
-    },
-    "https://carlow.ie/sites/default/files/2026-09/Minutes%20Municipal%20District%20of%20Muinebheag%20July%202026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://carlow.ie/sites/default/files/2026-07/Minutes%20Muinebheag%20Municipal%20Distrct%20AGM%20June%202026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://carlow.ie/sites/default/files/2026-07/Minutes%20Muinebheag%20Municipal%20District%20June%202026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://carlow.ie/sites/default/files/2026-08/Minutes%20Municipal%20District%20of%20Tullow%20AGM%202026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://carlow.ie/sites/default/files/2026-08/Minutes%20Municipal%20District%20of%20Tullow%20June%202026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://carlow.ie/sites/default/files/2026-08/Minutes%20Municipal%20District%20of%20Carlow%20May%202026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://carlow.ie/sites/default/files/2026-06/Minutes%20Muinebheag%20Municipal%20District%20April%202026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://carlow.ie/sites/default/files/2026-08/Minutes%20Municipal%20District%20of%20Carlow%20April%202026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://carlow.ie/sites/default/files/2026-08/Minutes%20Municipal%20District%20of%20Tullow%20April%202026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://carlow.ie/sites/default/files/2026-10/Minutes%20Municipal%20District%20of%20Carlow%20July%202026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://www.galway.ie/sites/default/files/2026-06/Minutes%2023.04.2026.pdf": {
-      "reason": "strategic policy committee minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://www.galway.ie/sites/default/files/2026-05/Loughrea%20MD%20Minutes%2013.04.2026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://www.galway.ie/sites/default/files/2026-06/Loughrea%20MD%20Minutes%2009.02.2026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://www.galway.ie/sites/default/files/2026-05/Loughrea%20MD%20Special%20Meeting%20Minutes%2031.03.2026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://www.galway.ie/sites/default/files/2026-05/Loughrea%20MD%20Minutes%20%2009.03.2026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://www.galway.ie/sites/default/files/2026-06/Loughrea%20MD%20Minutes%2012.01.2026.pdf": {
-      "reason": "municipal district minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://www.galway.ie/sites/default/files/2026-09/Minutes%2017.06.2026_0.pdf": {
-      "reason": "strategic policy committee minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://www.galway.ie/sites/default/files/2026-09/Minutes%2015.06.2026.pdf": {
-      "reason": "strategic policy committee minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://www.galway.ie/sites/default/files/2026-06/Minutes%2026.03.2026.pdf": {
-      "reason": "strategic policy committee minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    },
-    "https://www.galway.ie/sites/default/files/2026-09/Minutes%2028.05.2026.pdf": {
-      "reason": "strategic policy committee minutes, not full council; temporary hold-back pending scope check (docs/handoff-minutes-scope-2026-12-09)"
-    }
-  }
+  "file_urls": {}
 }

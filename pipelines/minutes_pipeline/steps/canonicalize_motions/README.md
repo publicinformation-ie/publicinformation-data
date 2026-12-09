@@ -7,10 +7,10 @@ Fan-in that turns `extract_motions` output into a flat list of canonical motion 
 For each extracted record (each with a `motions` list or `null`):
 
 1. **Join** `public_body_id` to the authority's `slug`/`name` from `find_local_authorities` (a sibling step). An id with no matching authority is an error (`UnknownAuthority`).
-2. **Assign a composite id** `<slug>/[<district slug>/]<meeting_date>/m<NNN>` (the district segment is present only for municipal district meetings), with `NNN` a zero-padded 3-digit sequence numbered by order of appearance across all documents of one (authority/district, meeting_date) meeting.
+2. **Assign a composite id** `<slug>/[<district or committee slug>/]<meeting_date>/m<NNN>`. The second segment is the district slug for a municipal district meeting and the committee slug for a committee meeting (`municipal-district` or `committee` when `classify_meeting_scope` found no name). A council meeting has no second segment. `NNN` is a zero-padded 3-digit sequence numbered by order of appearance across all documents of one meeting.
 3. **Deduplicate** identical motion text within the same meeting.
 4. **Map the status** to the closed set via `map_status` (`CANONICAL_STATUSES`): `carried`, `carried_as_amended`, `not_carried`, `withdrawn`, `deferred`, `not_recorded`. Aliases (`defeated`/`lost` → `not_carried`, `amended` → `carried_as_amended`, …) are normalised.
-5. **Classify the meeting type**: `municipal_district` when a district is set, else `council`.
+5. **Set the meeting type** from `meeting_scope` (`council`, `municipal_district` or `committee`), written by `classify_meeting_scope`. A record without `meeting_scope` falls back to the earlier rule: `municipal_district` when a district is set, else `council`.
 
 ## Fail-closed policy
 
@@ -25,7 +25,7 @@ For each extracted record (each with a `motions` list or `null`):
 
 ## Output
 
-`output.json` — `{ metadata, results: [...] }`, a flat list of canonical motion records with `motion_id`, `public_body_id`, `public_body_slug`, `public_body_name`, `municipal_district`, `meeting_date`, `meeting_type`, `source_file_url`, `motion_text`, `proposer`, `seconder`, `status`.
+`output.json` — `{ metadata, results: [...] }`, a flat list of canonical motion records with `motion_id`, `public_body_id`, `public_body_slug`, `public_body_name`, `municipal_district`, `committee`, `meeting_date`, `meeting_type`, `source_file_url`, `motion_text`, `proposer`, `seconder`, `status`.
 
 ## Notable files
 

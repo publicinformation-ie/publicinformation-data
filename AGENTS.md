@@ -180,8 +180,10 @@ Paid steps: `find_foi_pages_search` (apify), `find_disclosure_pages` (apify), `t
 | 6 | `ocr_minutes_files` |
 | 7 | `extract_motions` |
 | 8 | `resolve_meeting_date` |
-| 9 | `canonicalize_motions` |
-| 10 | `export_motions` |
+| 9 | `dedupe_minutes_files` |
+| 10 | `classify_meeting_scope` |
+| 11 | `canonicalize_motions` |
+| 12 | `export_motions` |
 
 Paid steps: `find_meeting_minutes_pages_search` (apify), `extract_motions` (llm).
 
