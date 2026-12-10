@@ -40,6 +40,18 @@ uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline -
 uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline --public-body 1511 --force --stop-on-error
 ```
 
+Warning: if a run reaches `extract_motions`, do not scope it with `--public-body` when that body already has extracted records. You pay for every file again. A scoped run deletes all of the body's records in `extract_motions/output.json` and extracts them again, with or without `--force`. The new output also changes `motion_id` values, because motion numbers per meeting date follow the record order. To extract only the new files of some bodies, run the step directly and unscoped. Give it an input file with only those bodies' `ocr_minutes_files` records:
+
+```bash
+P=pipelines/minutes_pipeline
+# <scratch>/input.json: ocr_minutes_files/output.json with "results" filtered to the chosen bodies.
+# Keep it outside the steps folder, so that no dirty_ids.json sits next to it.
+PYTHONPATH=$P:src uv run python $P/steps/extract_motions/process.py \
+  --input <scratch>/input.json --output $P/steps/extract_motions/output.json
+```
+
+The step skips each `file_url` that already has a record, so it calls the model only for new files. A file whose extraction failed also has a record, so it is not retried.
+
 `find_meeting_minutes_pages`, `find_meeting_minutes_pages_search` (Apify credits), `find_minutes_files`, `transform_minutes_files` and `extract_motions` make live HTTP / LLM calls; `extract_motions` requires the `MOTIONS_LLM_*` env config (see `src/lib/llm_extract.py`). Run the test suite with `uv run pytest pipelines/minutes_pipeline/tests -q`.
 
 ## Status script
