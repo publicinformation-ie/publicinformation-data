@@ -51,6 +51,17 @@ def _authority_map(authorities_data):
     return out
 
 
+MEETING_TYPES = {"council", "municipal_district", "committee"}
+
+
+def meeting_type_of(record):
+    """meeting_scope from classify_meeting_scope; without it, the page district decides."""
+    scope = record.get("meeting_scope")
+    if scope in MEETING_TYPES:
+        return scope
+    return "council" if record.get("municipal_district") is None else "municipal_district"
+
+
 def canonicalize_records(input_records, authorities, body_id=None, errors_out=None):
     """Return (canonical_motions, errors). input_records are extract_motions
     records (each with a 'motions' list or None)."""
@@ -96,11 +107,15 @@ def canonicalize_records(input_records, authorities, body_id=None, errors_out=No
             })
             continue
         district = record.get("municipal_district")
-        meeting_type = "council" if district is None else "municipal_district"
-        # Districts meet on the same day, so the district is part of the id.
+        committee = record.get("committee")
+        meeting_type = meeting_type_of(record)
+        # Districts and committees meet on the same day as the council, so
+        # the district or committee is part of the id.
         id_parts = [auth["slug"]]
-        if district is not None:
-            id_parts.append(slugify(district))
+        if meeting_type == "municipal_district":
+            id_parts.append(slugify(district) if district else "municipal-district")
+        elif meeting_type == "committee":
+            id_parts.append(slugify(committee) if committee else "committee")
         id_prefix = "/".join([*id_parts, meeting_date])
         meeting_key = (bid, id_prefix)
         state = meeting_state.setdefault(meeting_key, {"seq": 0, "seen_texts": set()})
@@ -124,6 +139,7 @@ def canonicalize_records(input_records, authorities, body_id=None, errors_out=No
                 "public_body_slug": auth["slug"],
                 "public_body_name": auth["name"],
                 "municipal_district": district,
+                "committee": committee,
                 "meeting_date": meeting_date,
                 "meeting_type": meeting_type,
                 "source_file_url": record.get("file_url"),

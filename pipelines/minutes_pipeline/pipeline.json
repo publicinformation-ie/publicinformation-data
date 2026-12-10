@@ -9,6 +9,8 @@
     "ocr_minutes_files",
     "extract_motions",
     "resolve_meeting_date",
+    "dedupe_minutes_files",
+    "classify_meeting_scope",
     "canonicalize_motions",
     "export_motions"
   ],

@@ -6,12 +6,12 @@ Publishes the motions moved at Irish local-authority meetings as a curated, vers
 
 ### Requirement: Versioned and latest distributions
 
-The motions dataset SHALL publish a versioned distribution at `public/v2.0.0/motions/` and a mirror at `public/latest/motions/`. Each SHALL contain a JSON-LD file, a CSV file, a CSVW metadata file, and a `README.md`. The `latest/` copy SHALL always mirror the newest version.
+The motions dataset SHALL publish a versioned distribution at `public/v3.0.0/motions/` and a mirror at `public/latest/motions/`. Each SHALL contain a JSON-LD file, a CSV file, a CSVW metadata file, and a `README.md`. The `latest/` copy SHALL always mirror the newest version.
 
 #### Scenario: Both distributions are present and mirrored
 
 - **WHEN** the dataset is published at version 1.0.0
-- **THEN** `public/v2.0.0/motions/` and `public/latest/motions/` each contain `motions.jsonld`, `motions.csv`, `motions.csv-metadata.json`, and `README.md`, with identical file contents
+- **THEN** `public/v3.0.0/motions/` and `public/latest/motions/` each contain `motions.jsonld`, `motions.csv`, `motions.csv-metadata.json`, and `README.md`, with identical file contents
 
 ### Requirement: Stable record identity and body linkage
 

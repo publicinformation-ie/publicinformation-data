@@ -136,3 +136,42 @@ def test_district_spellings_with_one_slug_share_a_sequence():
     canonical, _ = canonicalize_records(records, _MEATH)
     assert [m["motion_id"] for m in canonical] == [
         "meath/navan/2024-07-08/m001", "meath/navan/2024-07-08/m002"]
+
+
+# --- meeting scope from classify_meeting_scope ---------------------------
+
+_AUTH = {"1511": {"slug": "meath", "name": "Meath County Council"}}
+
+
+def test_committee_scope_puts_the_committee_in_the_id():
+    r = _motion_record(district=None)
+    r.update(meeting_scope="committee",
+             committee="Environmental Protection and Agriculture Strategic Policy Committee")
+    [m], _ = canonicalize_records([r], _AUTH)
+    assert m["meeting_type"] == "committee"
+    assert m["committee"] == r["committee"]
+    assert m["motion_id"] == (
+        "meath/environmental-protection-and-agriculture-strategic-policy-committee/2024-07-08/m001")
+
+
+def test_district_scope_from_the_file():
+    r = _motion_record(district="Edenderry")
+    r.update(meeting_scope="municipal_district", committee=None)
+    [m], _ = canonicalize_records([r], _AUTH)
+    assert (m["meeting_type"], m["motion_id"]) == (
+        "municipal_district", "meath/edenderry/2024-07-08/m001")
+
+
+def test_unnamed_scope_gets_a_generic_id_segment():
+    r = _motion_record(district=None)
+    r.update(meeting_scope="committee", committee=None)
+    [m], _ = canonicalize_records([r], _AUTH)
+    assert m["motion_id"] == "meath/committee/2024-07-08/m001"
+
+
+def test_council_scope_has_no_id_segment_and_null_committee():
+    r = _motion_record(district=None)
+    r.update(meeting_scope="council", committee=None)
+    [m], _ = canonicalize_records([r], _AUTH)
+    assert (m["meeting_type"], m["committee"], m["motion_id"]) == (
+        "council", None, "meath/2024-07-08/m001")
