@@ -4,6 +4,23 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions Kildare, Kilkenny and Kerry] - 2026-12-10
+
+Additive content change: no field, vocabulary or `owl:versionInfo` change. No published motion changed or was removed.
+
+### Added
+- 3,312 motions from minutes files of Kildare, Kilkenny and Kerry that were not extracted before. The dataset now has 14,738 motions from 14 councils (was 11,426).
+
+| Council | Motions | Was | Meeting years | Minutes files with motions |
+|---|---|---|---|---|
+| Kerry | 2,545 | 576 | 2022-2026 | 75 (was 27) |
+| Kildare | 1,848 | 1,170 | 2019-2025 | 99 (was 65) |
+| Kilkenny | 1,038 | 373 | 2014-2026 | 99 (was 28) |
+
+- Kerry has 8 Corca Dhuibhne municipal district motions, so it now has a district CSV in `latest/motions/districts/kerry-county-council/`.
+- Kilkenny has 138 committee motions, labeled `committee`.
+- Kerry's July 2024 minutes are not included: the extraction failed, and the file is held for a manual review.
+
 ## [motions 3.0.0] - 2026-12-09
 
 ### Changed
