@@ -4,7 +4,7 @@ import json
 import jsonschema
 
 SCHEMA_PATH = "public/schemas/motions.schema.json"
-JSONLD_PATH = "public/v2.0.0/motions/motions.jsonld"
+JSONLD_PATH = "public/v3.0.0/motions/motions.jsonld"
 VOCABULARY_PATH = "public/vocabularies/motion-status.csv"
 
 REQUIRED = {
@@ -29,7 +29,7 @@ def test_schema_requires_core_fields():
 def test_schema_enums_are_closed():
     schema = _schema()
     assert set(schema["properties"]["meeting_type"]["enum"]) == {
-        "council", "municipal_district",
+        "council", "municipal_district", "committee",
     }
     assert set(schema["properties"]["status"]["enum"]) == {
         "carried", "carried_as_amended", "not_carried",
@@ -41,7 +41,7 @@ def test_every_published_record_validates_against_schema():
     schema = _schema()
     with open(JSONLD_PATH) as f:
         records = json.load(f)["@graph"]
-    assert len(records) == 11420
+    assert len(records) == 11426
     for record in records:
         jsonschema.validate(record, schema)
 
