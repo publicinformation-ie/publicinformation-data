@@ -1,7 +1,7 @@
 {
-  "total_motions": 11426,
+  "total_motions": 14738,
   "total_bodies": 14,
-  "total_municipal_districts": 11,
+  "total_municipal_districts": 12,
   "files": [
     {
       "kind": "body",
@@ -40,24 +40,24 @@
       "public_body": "https://data.publicinformation.ie/body/kerry-county-council",
       "path": "bodies/kerry-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/kerry-county-council.csv",
-      "row_count": 576,
-      "sha256": "948a962d4927555425bb69654eb862c80cc78b1849cc9d0be95c133d6090f872"
+      "row_count": 2545,
+      "sha256": "84648f569d2097bbb9003fd35c41c96038d0b3fda76d9f00d00355af20646d19"
     },
     {
       "kind": "body",
       "public_body": "https://data.publicinformation.ie/body/kildare-county-council",
       "path": "bodies/kildare-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/kildare-county-council.csv",
-      "row_count": 1170,
-      "sha256": "c7c7d70e5898c62bba79f4ecb9754d6b73a7202fcf7aee4bb69bf1dde26cb1aa"
+      "row_count": 1848,
+      "sha256": "87d30065e704ad8bc6f7ad224dcc3421fcae75f742364b45883516659777e8d3"
     },
     {
       "kind": "body",
       "public_body": "https://data.publicinformation.ie/body/kilkenny-county-council",
       "path": "bodies/kilkenny-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/kilkenny-county-council.csv",
-      "row_count": 373,
-      "sha256": "5b05269bd94e99e3704c53621eb81974af0d203530ee96a1c8b5843261c87988"
+      "row_count": 1038,
+      "sha256": "7e5f01ca1645445284924d834845e4ec8129be407703c2383eab192aa2fa3206"
     },
     {
       "kind": "body",
@@ -150,6 +150,15 @@
       "row_count": 17,
       "sha256": "9bda84d96efbbbf676871771f92771bda43df75a2437af92671b09aea582c424",
       "municipal_district": "Loughrea"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/kerry-county-council",
+      "path": "districts/kerry-county-council/corca-dhuibhne.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/kerry-county-council/corca-dhuibhne.csv",
+      "row_count": 8,
+      "sha256": "b142d4141be8918cae62144014c4453bcb2012e6f14048e6bae7dc93daaae704",
+      "municipal_district": "Corca Dhuibhne"
     },
     {
       "kind": "municipal_district",
