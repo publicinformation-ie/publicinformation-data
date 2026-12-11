@@ -56,6 +56,7 @@ def test_load_documents_returns_one_normalised_record(tmp_path):
         "status_annex": None,
         "graphic_pages": None,
         "converter_options": None,
+        "table_format": None,
         "converter": "marker",
     }]
 
@@ -652,3 +653,27 @@ def test_converter_options_values_must_be_json_scalars(tmp_path, bad):
     body = PLAN + f"    converter_options:\n      force_ocr: {bad}\n"
     with pytest.raises(ValueError, match="must be null, a boolean"):
         _load(write_yaml(tmp_path, body))
+
+
+_ACTION_PLAN = (
+    "documents:\n"
+    "  - doc_slug: a-plan\n"
+    '    title: "A Plan"\n'
+    '    url: "https://example.org/a.pdf"\n'
+    "    policy_id: greater-dublin-area-transport-strategy\n"
+    "    policy_role: {role}\n"
+    "    table_format: {fmt}\n"
+)
+
+
+def test_table_format_is_carried_on_an_action_plan(tmp_path):
+    (record,) = _load(_write(tmp_path, _ACTION_PLAN.format(
+        role="action-plan", fmt="rss-primary-actions")))
+    assert record["table_format"] == "rss-primary-actions"
+
+
+@pytest.mark.parametrize("role,fmt", [("action-plan", "made-up-format"),
+                                      ("primary", "rss-primary-actions")])
+def test_table_format_rejects_unknown_values_and_non_action_plans(tmp_path, role, fmt):
+    with pytest.raises(ValueError, match="table_format"):
+        _load(_write(tmp_path, _ACTION_PLAN.format(role=role, fmt=fmt)))

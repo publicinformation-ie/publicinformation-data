@@ -190,11 +190,13 @@ def edition_edges(actions) -> list:
     action by more than one edition. Both are published; the earlier links to
     the later. Plain ordinals are plan-local, so they are never linked.
     """
-    from action_references import edition_year
+    from action_references import edition_year, is_coded_reference
     by_number = {}
     for action in actions:
         number = str(action.get("action_number") or "")
-        if number.isdigit() or not number:
+        # Only CAP codes cross editions. Plain ordinals and lettered numbers
+        # ("7A", from a document-specific extractor) are plan-local.
+        if not is_coded_reference(number):
             continue
         by_number.setdefault(number, []).append(action)
 
