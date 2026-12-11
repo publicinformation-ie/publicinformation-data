@@ -380,13 +380,13 @@ Urban and rural areas can be interconnected to each other through many different
 
 The National Planning Framework identifies an urban structure for the Region based on commuting patterns, with reference to the EU/OECD definition of 'functional urban areas' (FUAs)¹ which is used to identify areas with different sub-regional interdependencies and influence in the region. The FUAs support and augment the Strategic Planning Areas (SPAs), which provide for a sub-regional planning remit, through recognising spatial, social and economic similarities and differences within each SPA. These FUAs are;
 
-While the influence of Dublin extends across much of the Region, it is important to recognise that the Region also contains an extensive network of large economically active towns, which provide key services and employment functions for their own hinterlands or 'Functional Urban Areas' (FUAs). The size of the FUA, relative to the urban core, shows the influence of these urban centres over their surrounding hinterlands. See Figure 1.9 which shows those large towns<sup>4</sup> in the Region that have an identifiable FUA.
+While the influence of Dublin extends across much of the Region, it is important to recognise that the Region also contains an extensive network of large economically active towns, which provide key services and employment functions for their own hinterlands or 'Functional Urban Areas' (FUAs). The size of the FUA, relative to the urban core, shows the influence of these urban centres over their surrounding hinterlands. See Figure 1.9 which shows those large towns4 in the Region that have an identifiable FUA.
 
 See also Appendix E for definition of Functional Urban Areas in the Region.
 
 - The Dublin Metropolitan Area (DMA), home to 1.4 million people in 2016, is the main international gateway to Ireland and includes the continuous built up city area and a number of highly urbanised surrounding settlements within a polycentric metropolitan area. The Metropolitan Area Strategic Plan (MASP) in Chapter 5 identifies a number of large-scale strategic residential and economic development areas, that will deliver significant development in an integrated and sustainable manner in the metropolitan area.
-- The Core Region; which is the peri-urban 'hinterlands'<sup>2</sup> within the commuter catchment around Dublin, which covers the Eastern counties and extends into the Midlands, north into Louth and south beyond the Region into Wexford. The Core Region is home to over 550,000 people with some of the youngest and fastest growing towns in the Region and the State.
-- The Gateway Region<sup>3</sup>; includes the Midlands and north east border areas, outside the Core Region, which are strategically located as inter-regional portals to the Northern and Western and Southern Regions, where over 400,000 people reside. The Gateway Region also includes the Regional Growth Centres of Athlone and Dundalk, a number of large county towns as well as smaller towns and villages which support the wider rural and agricultural area where the population is more dispersed.
+- The Core Region; which is the peri-urban 'hinterlands'2 within the commuter catchment around Dublin, which covers the Eastern counties and extends into the Midlands, north into Louth and south beyond the Region into Wexford. The Core Region is home to over 550,000 people with some of the youngest and fastest growing towns in the Region and the State.
+- The Gateway Region3; includes the Midlands and north east border areas, outside the Core Region, which are strategically located as inter-regional portals to the Northern and Western and Southern Regions, where over 400,000 people reside. The Gateway Region also includes the Regional Growth Centres of Athlone and Dundalk, a number of large county towns as well as smaller towns and villages which support the wider rural and agricultural area where the population is more dispersed.
 
 ![1 The standardised EU/OECD definition of a city region or urban 'hinterlands' is the commuter catchment from which are least 15% of the relevant 'urban core' workforce is drawn](assets/p018-f01.webp)
 
@@ -494,7 +494,7 @@ There is significant policy alignment between the UN SDGs and the National Plann
 ![](assets/p021-f18.webp)
 ![](assets/p021-f19.webp)
 
-Figure 2.2 UN Sustainable Development Goals<sup>5</sup>
+Figure 2.2 UN Sustainable Development Goals5
 
 5\ https://www.un.org/sustainabledevelopment/sustainable-development-goals/
 
@@ -861,7 +861,7 @@ The northeast includes County Louth and parts of Meath, which are strategically 
 
 The RSES identifies enablers for the Region, however it is recognised that to deliver on this strategy there is a need for collaboration and coordination, across boundaries, sectors and organisations. The Assembly will foster collaboration in the allocation of funds to maximise the value for money and delivery of RSES policy. Furthermore, the RSES will enable cross boundary collaboration between local and regional bodies in relation to enterprise and employment, transport, education, retail and service delivery.
 
-A key National Strategic Outcome (NSO 1) in the NPF and Regional Strategic Outcome (RSO 2) in the RSES is the need to achieve ambitious targets for compact growth in our urban areas. Urban regeneration and infill sites can contribute to sustainable compact growth and revitalisation of existing settlements of all scales. This will help to address National Policy Objective 3a, 3b and 3c of the NPF which targets the delivery of new homes within the footprint of existing settlements<sup>8</sup>.
+A key National Strategic Outcome (NSO 1) in the NPF and Regional Strategic Outcome (RSO 2) in the RSES is the need to achieve ambitious targets for compact growth in our urban areas. Urban regeneration and infill sites can contribute to sustainable compact growth and revitalisation of existing settlements of all scales. This will help to address National Policy Objective 3a, 3b and 3c of the NPF which targets the delivery of new homes within the footprint of existing settlements8.
 
 Cross boundary coordination is a significant element of the Strategy and will be even more so with the onset of Brexit which is likely to have a direct impact upon the border. This will affect movement of people and goods, will have direct economic impact upon the Region and will lead to environmental concerns. Post – Brexit consideration should be given to a process that can firmly establish protocols for environmental protection and trans-boundary communication. Further coordination will be fostered by the Assembly in the establishment of a relevant structure to address complex policy areas such as the preparation of a Maritime Spatial Plan for the Region.
 
@@ -888,7 +888,7 @@ Local authorities, in the preparation of the core strategies of their developmen
 RPO 3.2: Local authorities, in their core strategies shall set out measures to achieve compact urban development targets of at least 50% of all new homes within or contiguous to the built up area of Dublin city and suburbs and a target of at least 30% for other urban areas.
 
 - The establishment of a database of strategic brownfield and infill sites as part of the active land management process, that identifies the development capacity and any constraints on sites that are zoned for development including potential contamination and incorporating other relevant databases such as the Derelict Sites Register and the Vacant Sites Register. The database should be spatially referenced and searchable to allow for regular updating and monitoring and so that brownfield re-use can be managed and co-ordinated across multiple stakeholders.
-- Proposals for strategic brownfield and infill sites should be accompanied by a site brief and/or masterplan that sets out a phased programme for the regeneration of the site and demonstrates how the proposal will comply with National Guidelines that seek to achieve sustainable compact development and to integrate principles of good urban design and placemaking<sup>9</sup>.
+- Proposals for strategic brownfield and infill sites should be accompanied by a site brief and/or masterplan that sets out a phased programme for the regeneration of the site and demonstrates how the proposal will comply with National Guidelines that seek to achieve sustainable compact development and to integrate principles of good urban design and placemaking9.
 - Local authorities should liaise with the Regional Waste
   Management Office when considering proposals
   for the development of brownfield sites that require
@@ -1942,7 +1942,7 @@ In terms of population distribution within the Region, 94% of the EMRA's total p
 
 For some rural areas, urban and commuter generated development has undesirably affected the character and cohesion of these locations. Simultaneously, in less accessible rural locations, population levels have declined and it has been difficult to sustain basic services and community facilities at these locations.
 
-As part of Project Ireland 2040, the Government has committed to providing an additional €1 billion for a new Rural Regeneration and Development Fund<sup>10</sup> over the period 2019 to 2027. The Fund will provide investment to support rural renewal for suitable projects in towns and villages with a population of less than 10,000, and outlying areas. It will be administered by the Department of Rural and Community Development. This fund provides an opportunity to support the revitalisation of rural Ireland, to make a significant and sustainable impact on rural communities, and to address depopulation in small rural towns, villages and rural areas. It will be a key instrument to support the objectives of the NPF, and in particular to achieve Strengthened Rural Economies and Communities - one of the National Strategic Outcomes of the NPF. The RIAI's Toolkit for Towns and Villages offers useful advice for local authorities in relation to rural regeneration.
+As part of Project Ireland 2040, the Government has committed to providing an additional €1 billion for a new Rural Regeneration and Development Fund10 over the period 2019 to 2027. The Fund will provide investment to support rural renewal for suitable projects in towns and villages with a population of less than 10,000, and outlying areas. It will be administered by the Department of Rural and Community Development. This fund provides an opportunity to support the revitalisation of rural Ireland, to make a significant and sustainable impact on rural communities, and to address depopulation in small rural towns, villages and rural areas. It will be a key instrument to support the objectives of the NPF, and in particular to achieve Strengthened Rural Economies and Communities - one of the National Strategic Outcomes of the NPF. The RIAI's Toolkit for Towns and Villages offers useful advice for local authorities in relation to rural regeneration.
 
 The NPF and RSES make a distinction between areas under urban influence, i.e. within the commuter catchment of cities and large towns and centres of employment, and rural areas outside these catchments. In such areas a more flexible approach based primarily on siting and design will apply.
 
@@ -1962,7 +1962,7 @@ A key objective of the NPF is to enable all parts of the Country – both urban 
 
 The rejuvenation of rural towns and villages requires that appropriate job creation can be supported in rural areas. Traditional sectors such as agriculture, tourism, extractive industries and forestry are complemented by diversification in sectors such as food, renewable energy and opportunities provided from improved digital connectivity. The agri-food sector plays a significant role in Ireland's rural economy and this sector is supported through the implementation of Food Wise 2025. The forestry sector is another significant contributor to the economy as is tourism and the development of greenways, blueways and peatways to provide an alternative visitor experience. Energy production, including renewable energy in the form of wind, solar and biomass have to date largely been provided in rural areas and the location of future renewable energy production is likely to be met in rural areas. (For further details in relation to rural economy refer to Chapter 6 Economy and Employment and in relation to digital connectivity Chapter 8 Connectivity).
 
-Under the Rural Regeneration and Development Fund (RRDF) approximately €2.9m has been allocated to the Historic Granard Motte Project, to develop a major tourism and amenity attraction at the site of Granard Motte, a national monument at Granard, Co. Longford. The project will develop a heritage park on 15 acres of land and will recreate a living Norman Village and children's amenities. It will complement previous successful funding applications on the site that saw the development of a 'Knights and Conquests' Heritage Centre and an onsite café as part of the REDZ scheme and Town and Village Renewal scheme. The Knights and Conquests Centre<sup>11</sup> is an interpretative centre telling the story of the Norman Knights in Ireland, allowing visitors an opportunity to walk through time and learn about life in Norman Ireland.
+Under the Rural Regeneration and Development Fund (RRDF) approximately €2.9m has been allocated to the Historic Granard Motte Project, to develop a major tourism and amenity attraction at the site of Granard Motte, a national monument at Granard, Co. Longford. The project will develop a heritage park on 15 acres of land and will recreate a living Norman Village and children's amenities. It will complement previous successful funding applications on the site that saw the development of a 'Knights and Conquests' Heritage Centre and an onsite café as part of the REDZ scheme and Town and Village Renewal scheme. The Knights and Conquests Centre11 is an interpretative centre telling the story of the Norman Knights in Ireland, allowing visitors an opportunity to walk through time and learn about life in Norman Ireland.
 
 The RRDF funds will be used to bring additionality to the overall project, allowing for a tourism product of national and international scale to be opened on the site. This will be a living history village, which will result in an immersive visitor experience on Norman life 800 years ago, where visitors will be transported back to Norman Ireland through a series of innovative living history displays and activities, supported by audiovisual presentations, augmented reality, VR and print. It will link into the Granard Motte, bringing it back into playing a pivotal role in the development of the town.
 
@@ -2185,7 +2185,7 @@ Irish Rural Link (IRL), is a national network of organisations and individuals c
 
 While the RSES seeks to anticipate and plan for jobs growth and economic development, new and unexpected opportunities for enterprise development are likely to arise for particular locational reasons, such as local resources, skills, assets, innovation or quality of life.
 
-The network provides a structure through which rural groups and individuals, representing disadvantaged rural communities, can articulate their common needs and priorities, share their experiences and present their case to policy-makers at local, national and European Level. Projects include the Farm Safety Programme, National Rural Network and Local Public Banking and a number of EU funded projects.<sup>25</sup>
+The network provides a structure through which rural groups and individuals, representing disadvantaged rural communities, can articulate their common needs and priorities, share their experiences and present their case to policy-makers at local, national and European Level. Projects include the Farm Safety Programme, National Rural Network and Local Public Banking and a number of EU funded projects.25
 
 #### **CASE STUDY:**
 
@@ -2269,7 +2269,7 @@ RPO 5.1: Support continued collaboration between infrastructure providers, state
 
 #### **Energy**
 
-Development of the energy distribution and transmission network in the Region will enable distribution of more renewable sources of energy to facilitate future energy demand in strategic development areas along with the roll-out of the Smart Grids and Smart Cities Action Plan<sup>12</sup> enabling new connections, grid balancing, energy management and micro grid development, see also Chapter 10 Infrastructure for more information on Infrastructure and Energy.
+Development of the energy distribution and transmission network in the Region will enable distribution of more renewable sources of energy to facilitate future energy demand in strategic development areas along with the roll-out of the Smart Grids and Smart Cities Action Plan12 enabling new connections, grid balancing, energy management and micro grid development, see also Chapter 10 Infrastructure for more information on Infrastructure and Energy.
 
 ### Integrated Land use and Transportation
 
@@ -2363,7 +2363,7 @@ The NPF and Rebuilding Ireland identifies a target of at least 25,000 annual new
 
 #### **MASP Housing and Regeneration**
 
-RPO 5.4: Future development of strategic residential development areas within the Dublin Metropolitan area shall provide for higher densities and qualitative standards as set out in the 'Sustainable Residential Development in Urban Areas'<sup>13</sup>, 'Sustainable Urban Housing: Design Standards for New Apartments' Guidelines and 'Urban Development and Building Heights Guidelines for Planning Authorities'<sup>14</sup>.
+RPO 5.4: Future development of strategic residential development areas within the Dublin Metropolitan area shall provide for higher densities and qualitative standards as set out in the 'Sustainable Residential Development in Urban Areas'13, 'Sustainable Urban Housing: Design Standards for New Apartments' Guidelines and 'Urban Development and Building Heights Guidelines for Planning Authorities'14.
 
 The Strategy supports a sequential approach to development with a primary focus on the consolidation of sites within or contiguous to the existing built up and zoned area of Dublin City and suburbs, supported by selected metropolitan settlements that have the capacity to achieve higher residential densities in tandem with the provision of public transport, infrastructure and services.
 
@@ -2389,7 +2389,7 @@ It is important to note that the figures represented in Table 5.1 are a statemen
 
 The core strategies of the relevant local authorities should demonstrate consistency with the population targets expressed in the NPF and the Implementation Roadmap for the National Planning Framework July 2018. The NPF identifies a target population of 1.4 million people in Dublin City and Suburbs for 2031, an increase of some 220,000 people, and a target of 1.65m in the MASP, an increase of some 250,000 people.
 
-The further breakdown of population projections to county level are in Appendix B and shall be used by local authorities in the formulation of the core strategies of their development plans. There is a further allowance of transition population targets in NPO 68 by way of up to 20% of the targeted growth in the city being transferred to other settlements in the MASP<sup>15</sup>. This shall apply only to the three Metropolitan Key Towns in the MASP namely Bray, Maynooth and Swords, and only if they can demonstrate compact growth on high capacity planned or existing public transport corridors.
+The further breakdown of population projections to county level are in Appendix B and shall be used by local authorities in the formulation of the core strategies of their development plans. There is a further allowance of transition population targets in NPO 68 by way of up to 20% of the targeted growth in the city being transferred to other settlements in the MASP15. This shall apply only to the three Metropolitan Key Towns in the MASP namely Bray, Maynooth and Swords, and only if they can demonstrate compact growth on high capacity planned or existing public transport corridors.
 
 Furthermore, it is recognised that there would be significant additional capacity to deliver increased residential densities on other sites through the ongoing provision of infill, reduction in vacancy and re-use of underutilised lands and vacant buildings within the metropolitan area.
 
@@ -2459,7 +2459,7 @@ Metropolitan scale GI includes natural features such as rivers and canals, our c
 
 RPO 5.7: Co-ordinate across local authority boundaries to identify, manage, develop and protect regional Green Infrastructure, to enhance strategic connections and develop a Green Infrastructure policy in the Dublin Metropolitan Area.
 
-In the Dublin Metropolitan Area strategic assets include; Dublin Bay and the marine SAC from Rockabill to Dalkey; the east coast estuaries, islands and headlands, linked by the East Coast Way; the Dublin/Wicklow Mountains including the Wicklow National Park and the Wicklow Way; Special Amenity Areas at North Bull Island, Howth and Liffey Valley SAAOs; UNESCO designated sites of Dublin Bay Biosphere<sup>16</sup> (see case study) and the Historic city of Dublin (tentative); water corridors including the Rivers Liffey, Tolka, Santry, Mayne, Poddle, Camac, Griffeen, Dodder, Ward and Broadmeadow, the Grand and Royal Canals and regional parks including; Liffey Valley, Phoenix Park, Ward Valley Park, Tymon Park, Marlay Park, Killiney Hill, Father Collins Park and the proposed Dunsink and Swords Regional Parks.
+In the Dublin Metropolitan Area strategic assets include; Dublin Bay and the marine SAC from Rockabill to Dalkey; the east coast estuaries, islands and headlands, linked by the East Coast Way; the Dublin/Wicklow Mountains including the Wicklow National Park and the Wicklow Way; Special Amenity Areas at North Bull Island, Howth and Liffey Valley SAAOs; UNESCO designated sites of Dublin Bay Biosphere16 (see case study) and the Historic city of Dublin (tentative); water corridors including the Rivers Liffey, Tolka, Santry, Mayne, Poddle, Camac, Griffeen, Dodder, Ward and Broadmeadow, the Grand and Royal Canals and regional parks including; Liffey Valley, Phoenix Park, Ward Valley Park, Tymon Park, Marlay Park, Killiney Hill, Father Collins Park and the proposed Dunsink and Swords Regional Parks.
 
 RPO 5.8: Support the promotion and development of greenway infrastructure and facilities in the Dublin metropolitan area and to support the expansion and connections between key strategic cycle routes and greenways as set out in the NTA Greater Dublin Area Cycle Network Plan.
 
@@ -2479,7 +2479,7 @@ The Biosphere comprises three zones; the core zone of high natural value includi
 
 ##### **CASE STUDY:**
 
-The principles of GI recognise the importance of semi natural and managed lands as well as wild and natural areas. Green belt and rural /agriculture land use zonings form a natural greenbelt around the built-up area of Dublin City and suburbs and some metropolitan settlements, and provides a defined natural envelope for development. Land use zonings related to green infrastructure and rural/agricultural landuses<sup>17</sup> form a baseline for the metropolitan greenbelt including;
+The principles of GI recognise the importance of semi natural and managed lands as well as wild and natural areas. Green belt and rural /agriculture land use zonings form a natural greenbelt around the built-up area of Dublin City and suburbs and some metropolitan settlements, and provides a defined natural envelope for development. Land use zonings related to green infrastructure and rural/agricultural landuses17 form a baseline for the metropolitan greenbelt including;
 
 ##### **Enhancing Resilience of urban ecosystems** **through Green Infrastructure (EnRoute)**
 
@@ -2495,7 +2495,7 @@ En Route produced a common set of data and indicators (based on the MAES framewo
 - Ecosystem services including; recreation, pollination, coastal protection, microclimate regulation, air quality, noise reduction, carbon sequestration, flood protection and water quality.
 - Urban ecosystem condition including; habitat conversion and land degradation, climate change, pollution, introduction of alien species, environmental quality, urban greenspace and contaminated sites.
 
-The EMRA supports the further development of Green Infrastructure policies in the metropolitan area to support the compact development of Dublin and the metropolitan settlements. The identification and mapping of GI assets supports the development of policies for their management and for the further development of strategic connections. The EU funded En Route project applied an ecosystem services approach<sup>18</sup> to support the development of Green Infrastructure policy in the Dublin region, utilising NPWS National Ecosystem Services mapping pilot<sup>19</sup> and Myplan.ie General Zone Types (GZTs)<sup>20</sup> to identify areas of importance for conservation and nature based recreation, see case study below and Figure 5.5. Refer also to Chapter 7 Environment & Climate - Guiding Principles for Green Infrastructure.
+The EMRA supports the further development of Green Infrastructure policies in the metropolitan area to support the compact development of Dublin and the metropolitan settlements. The identification and mapping of GI assets supports the development of policies for their management and for the further development of strategic connections. The EU funded En Route project applied an ecosystem services approach18 to support the development of Green Infrastructure policy in the Dublin region, utilising NPWS National Ecosystem Services mapping pilot19 and Myplan.ie General Zone Types (GZTs)20 to identify areas of importance for conservation and nature based recreation, see case study below and Figure 5.5. Refer also to Chapter 7 Environment & Climate - Guiding Principles for Green Infrastructure.
 
 17 Myplan.ie General Zone Types (GZTs) including 'green' (G) recreation, conservation, corridor/belt, amenity and open space and 'primary' (P) rural/agricultural land uses
 
@@ -2541,7 +2541,7 @@ With employment levels nearly back to peak levels before the last economic crisi
 
 The Region has strong concentrations and/or large employers in Biopharma, ICT, Food and Engineering sectors. There is a cohort of internationally successful Irish owned enterprises involved in engineering, serving a range of markets such as automotive, medical devices, and agri-tech. From records of state enterprise development agencies, a number of sectors displaying high levels of productivity can be identified, such as ICT related (services, facilities and consultancy), Machinery and Equipment, Electrical Equipment and Chemicals. However, overall in the Region, Services are the dominant sector.
 
-The classification of economic activity into goods (manufacturing) and services facilitates provides an insight into the infrastructure requirements of these sectors for the RSES. Manufacturing has specific requirements for transportation infrastructure which is particularly relevant to the movement of physical goods to their markets. In the case of services, it is more about the type of infrastructure that enhances quality of life, and placemaking that attracts and retains the talent needed to operate these services. The following graph demonstrates the economic composition profile for each SPA, local authority and analytical areas<sup>21</sup>.
+The classification of economic activity into goods (manufacturing) and services facilitates provides an insight into the infrastructure requirements of these sectors for the RSES. Manufacturing has specific requirements for transportation infrastructure which is particularly relevant to the movement of physical goods to their markets. In the case of services, it is more about the type of infrastructure that enhances quality of life, and placemaking that attracts and retains the talent needed to operate these services. The following graph demonstrates the economic composition profile for each SPA, local authority and analytical areas21.
 
 ![Figure 6.1 Eastern & Midland Region Total Employment Source: DBEI](assets/p122-f01.webp)
 
@@ -2549,7 +2549,7 @@ The classification of economic activity into goods (manufacturing) and services 
 
 ![Figure 6.2 Percentage of Local Jobs by Industry](assets/p123-f01.webp)
 
-#### Strengths and Opportunities<sup>22</sup> for the EMR
+#### Strengths and Opportunities22 for the EMR
 
 The Dublin Strategic Planning Area (SPA) enjoys features that are very attractive to enterprises to locate and operate, such as its population size, a varied enterprise base, access and connectivity to national and international markets, available skills and talent pool, and sophisticated consumers as a testbed. Nevertheless, Dublin faces capacity constraints that undermine its functionality in areas such as housing and infrastructure.
 
@@ -2565,7 +2565,7 @@ The Eastern SPA is strong in manufacturing, hosting a number of foreign owned in
 
 The vision for the Region is a growth that is sustainable, competitive, inclusive and resilient. This requires the development of a strong economic base that is supported by enterprise, innovation and skills. The aim is for a vibrant and diversified enterprise base with strong and healthy clusters bringing disruptive technology innovations to national and global markets, with a responsive and efficient labour market.
 
-**Clustering:** These are initiatives that create, maintain, or upgrade an economic stronghold, by strengthening linkages or facilitating collective action to improve the cluster-specific business environment. Modern cluster policies aim to put in place a favourable business ecosystem for innovation and entrepreneurship in which new players can emerge and thus support the development of new industrial value chains and emerging industries. Clusters are more a reflection of cross-industry linkages and 'related diversification' than of narrow specialisation<sup>23</sup>. Clusters in the vast majority of cases are not 'created', rather they emerge, because different locations provide different types of opportunities for specific companies to invest, succeed and grow. Clusters are the result of a cumulative process, take a long time to develop and are inherently unpredictable. Nevertheless, the State can play a facilitative and supportive role. There is potential to further strengthen collaboration and clustering activities between foreign and Irish owned enterprises, and between enterprises, Higher Education Institutions (HEIs), and the research base.
+**Clustering:** These are initiatives that create, maintain, or upgrade an economic stronghold, by strengthening linkages or facilitating collective action to improve the cluster-specific business environment. Modern cluster policies aim to put in place a favourable business ecosystem for innovation and entrepreneurship in which new players can emerge and thus support the development of new industrial value chains and emerging industries. Clusters are more a reflection of cross-industry linkages and 'related diversification' than of narrow specialisation23. Clusters in the vast majority of cases are not 'created', rather they emerge, because different locations provide different types of opportunities for specific companies to invest, succeed and grow. Clusters are the result of a cumulative process, take a long time to develop and are inherently unpredictable. Nevertheless, the State can play a facilitative and supportive role. There is potential to further strengthen collaboration and clustering activities between foreign and Irish owned enterprises, and between enterprises, Higher Education Institutions (HEIs), and the research base.
 
 With immediate challenges emerging such as global issues and potential vulnerabilities within Ireland's enterprise base, this RSES adopts a threefold approach:
 
@@ -2626,7 +2626,7 @@ Guiding Principles for Investment Prioritisation in Placemaking for Enterprise D
 
 These considerations were used as principles to identify the locations for strategic employment development as set out in Chapter 4 People and Place and Chapter 5 for the MASP. Local authorities in development plans and through LECPs should apply the same principles.
 
-- Local authorities, REPs, and LECPs in their preparation of projects to bid for funds, shall give due regard to factors already identified as enablers of enterprise development<sup>24</sup>, that is availability of human capital, proximity to a third level institution, transport infrastructure; broadband infrastructure; and, a diverse local sectoral mix.
+- Local authorities, REPs, and LECPs in their preparation of projects to bid for funds, shall give due regard to factors already identified as enablers of enterprise development24, that is availability of human capital, proximity to a third level institution, transport infrastructure; broadband infrastructure; and, a diverse local sectoral mix.
 - Capacity of places needs to be considered, having regard to implications of commuting on quality of life.
 - Align to national strategy and approach for data centres – right location for use and energy demand.
 - There is opportunity for the health / wellbeing sector with new hospitals, for instance St James.
@@ -2922,15 +2922,15 @@ Economic growth is driven by productivity growth which in turn is underpinned by
 
 ##### Innovation
 
-It is people who innovate, who have ideas, who build networks to produce and grow our economy. The ability to develop, nurture, retain and attract talent is critical in today's dramatically changing world, therefore education and training institutions are needed to develop our people's skills and talent. However, it needs to be ensured that the skills are appropriate and relevant to the needs of the individual, the economy and society as a whole. The National Skills Council (NSC) advises on prioritisation and delivery of identified skills needs, and Regional Skills Fora managers<sup>26</sup> foster stronger links between employers and the education and training sector.
+It is people who innovate, who have ideas, who build networks to produce and grow our economy. The ability to develop, nurture, retain and attract talent is critical in today's dramatically changing world, therefore education and training institutions are needed to develop our people's skills and talent. However, it needs to be ensured that the skills are appropriate and relevant to the needs of the individual, the economy and society as a whole. The National Skills Council (NSC) advises on prioritisation and delivery of identified skills needs, and Regional Skills Fora managers26 foster stronger links between employers and the education and training sector.
 
 The collective capacity to innovate is one of the most important sources to improve productivity and maintain competitiveness for the Region. Innovation 2020 sets up the national strategy for research development, science and technology, it identifies the actions for supporting innovation in enterprise, education for innovation, and innovation for social progress in the economy.
 
 The DBEI Disruptive Technologies Innovation Fund (DTIF) aims to encourage collaboration in science, technology and innovation to increase our innovation capacity, and it draws from the Research Priority Areas 2018-2023, see Table 6.2.
 
-Although progress has been made with Apprenticeship and traineeship programmes<sup>27</sup>, there are still challenges on lifelong learning with the national rate below the European average. Particular shortfalls are amongst the employed, workers over the age of 35 and those who do not hold a third level qualification.
+Although progress has been made with Apprenticeship and traineeship programmes27, there are still challenges on lifelong learning with the national rate below the European average. Particular shortfalls are amongst the employed, workers over the age of 35 and those who do not hold a third level qualification.
 
-The Region is home to a wide range of organisations engaged in innovation, such as education institutions and research centres<sup>28</sup>, most of which are located in the Dublin Metropolitan Area, Athlone and Dundalk. This is a key strength of the Region that can be capitalised upon.
+The Region is home to a wide range of organisations engaged in innovation, such as education institutions and research centres28, most of which are located in the Dublin Metropolitan Area, Athlone and Dundalk. This is a key strength of the Region that can be capitalised upon.
 
 26 The Fora have been established to align with wider Government policy and initiatives on regional economic development, including the Regional Action Plans for Jobs, Education and Training Providers Enterprise agencies, local authorities, INTREO. Various Government departments and agencies, representatives of enterprise and employers in each region. The Fora main activities and outcomes: Engagements, Forum Specific Event Participation, Signoposting, Industry Involvement with Education Provision HE, Relationship building, Skills needs assessments, and Apprenticeship/Traineeship Development.
 
@@ -2982,7 +2982,7 @@ Social enterprises operate in what is known as the Third Sector or the social ec
 
 Technology and Innovation Poles - Anchors: Regional Scientific Centres
 
-RPO 6.29: Support the development of sites where high-tech and high potential start-ups (HPSU<sup>29</sup>) can thrive, in conjunction with IoTs and Universities, to create collaborative and innovative growth.
+RPO 6.29: Support the development of sites where high-tech and high potential start-ups (HPSU29) can thrive, in conjunction with IoTs and Universities, to create collaborative and innovative growth.
 
 ##### **REGIONAL POLICY OBJECTIVES:**
 
@@ -3000,7 +3000,7 @@ Although there is no single definition of a smart city, at its simplest, the con
 
 ##### 'Smart Dublin'
 
-Smart Dublin is an initiative of the Dublin local authorities, which aims to promote the Dublin region as a world leader in the development of smart city technologies, using open data, and with innovation districts such as Smart Docklands as a test bed. Smart Dublin is participating in the national innovation pre-commercial procurement initiative administered by Enterprise Ireland (Small Business Research Initiative), which provides an opportunity for local authorities to engage with smart technology providers, researchers and citizens to develop new technology solutions through a programme of competitive challenges<sup>32</sup>.
+Smart Dublin is an initiative of the Dublin local authorities, which aims to promote the Dublin region as a world leader in the development of smart city technologies, using open data, and with innovation districts such as Smart Docklands as a test bed. Smart Dublin is participating in the national innovation pre-commercial procurement initiative administered by Enterprise Ireland (Small Business Research Initiative), which provides an opportunity for local authorities to engage with smart technology providers, researchers and citizens to develop new technology solutions through a programme of competitive challenges32.
 
 ##### SMART CITY CONCEPTS
 
@@ -3008,15 +3008,15 @@ Smart Dublin is an initiative of the Dublin local authorities, which aims to pro
 
 The 'All Ireland Smart Cities Forum', supported by Maynooth University provides a platform for networked knowledge sharing between the cities of Cork, Dublin, Limerick, Galway, Waterford, Belfast, Derry and Newry and includes the two regional initiatives of Smart Dublin and Cork Smart Gateway.
 
-The **EU Action for Smart Villages**<sup>33</sup> initiative seeks to develop the potential offered by improved rural connectivity and digitisation and to build on local enterprise and infrastructure assets to drive innovations around energy, transport, agri-food, tourism, e-services, remote working etc.
+The **EU Action for Smart Villages**33 initiative seeks to develop the potential offered by improved rural connectivity and digitisation and to build on local enterprise and infrastructure assets to drive innovations around energy, transport, agri-food, tourism, e-services, remote working etc.
 
 Source: Frost & Sullivon
 
 Figure 6.7 Smart City Concepts
 
-The **Smart City**<sup>30</sup> is a concept and platform to solve complex challenges and achieve policy outcomes, such as the efficient use and deployment of infrastructure and local services, increasing public safety, increasing entrepreneurial activity through the intelligent usage of technology. It involves a systematic integration of ICT in the planning, design, operations and management of our cities, towns and villages for the benefit of the citizen. Smart cities boost the location's attractiveness for people and business, especially those who want to innovate<sup>31</sup>.
+The **Smart City**30 is a concept and platform to solve complex challenges and achieve policy outcomes, such as the efficient use and deployment of infrastructure and local services, increasing public safety, increasing entrepreneurial activity through the intelligent usage of technology. It involves a systematic integration of ICT in the planning, design, operations and management of our cities, towns and villages for the benefit of the citizen. Smart cities boost the location's attractiveness for people and business, especially those who want to innovate31.
 
-Local authorities can also support the development of 'smart communities' by allowing use of public assets to support increased local connectivity and by 'digital master planning' of new large-scale development areas. To leverage the Disruptive Technologies Innovation Fund, EMRA will support and identify flagship projects that would benefit from public-private partnerships involving experiments with emerging technologies and a focus on the citizen experience. This will demonstrate ambition and showcase Ireland as a technology-rich economy in an international context<sup>34</sup>.
+Local authorities can also support the development of 'smart communities' by allowing use of public assets to support increased local connectivity and by 'digital master planning' of new large-scale development areas. To leverage the Disruptive Technologies Innovation Fund, EMRA will support and identify flagship projects that would benefit from public-private partnerships involving experiments with emerging technologies and a focus on the citizen experience. This will demonstrate ambition and showcase Ireland as a technology-rich economy in an international context34.
 
 ##### **REGIONAL POLICY OBJECTIVES:**
 
@@ -3038,17 +3038,17 @@ RPO 6.30: Support existing smart city initiatives such as Smart Dublin and the A
 
 The survival and growth of new businesses are critical elements of any economy's growth and performance. New businesses are the source of new ideas, technologies, disruptive business models and new sectors. Entrepreneurs and start-ups thrive within a dynamic community of like-minded and supportive individuals, hence, it is an aim of the RSES to create a business environment that is conducive to business start-up, including SMEs, and sustaining growth throughout all phases of their lifecycle. EMRA will aid and support enterprise development agencies in the removal of obstacles to starting a business, and to seek ways in which risk can be minimised, to ensure that starting a business is considered to be a valid career option.
 
-In order to gain the maximum return on investment, a series of factors needs to be borne in mind that will maximise the likelihood of new business formation and continued success of existing businesses. The evidence<sup>35</sup> points to the availability of human capital<sup>36</sup>; proximity to a third level institution; transport infrastructure; broadband infrastructure<sup>37</sup>; and finally, a diverse local sectoral mix as being key factors in the development of start-ups. In addition, access to finance is required and investigations into the suitability of Local Public Banking Models are acknowledged, specifically through the inclusion of post offices and credit unions as part of invigorating local communities particularly in the area of SMEs and the agri sectors that allow commerce to thrive.
+In order to gain the maximum return on investment, a series of factors needs to be borne in mind that will maximise the likelihood of new business formation and continued success of existing businesses. The evidence35 points to the availability of human capital36; proximity to a third level institution; transport infrastructure; broadband infrastructure37; and finally, a diverse local sectoral mix as being key factors in the development of start-ups. In addition, access to finance is required and investigations into the suitability of Local Public Banking Models are acknowledged, specifically through the inclusion of post offices and credit unions as part of invigorating local communities particularly in the area of SMEs and the agri sectors that allow commerce to thrive.
 
 In addition, co-working spaces and business incubator hubs play an important part of the ecosystem as they represent the physical environment where entrepreneurs and start-ups operate. With this in mind, a network of co-working hubs hosting techworkers and distributed across the Region offers a platform to materialise and further develop the concept of Ireland's Edge. The network can be centrally directed but locally managed and driven by a whole range of stakeholders. It represents a hotbed of learning, creativity and innovation with the potential to become a significant experimental testbed for developing a practical, internationally comparable approach to development. Kells Technology Hub and MERITS Think Space in Naas are examples of these hubs.
 
 The Local Enterprise Offices (LEOs) network that operate throughout the Region play a key role as the first one-stop shop for small enterprises that trade locally. The LEOs act as catalysers, drivers and accelerators of entrepreneurship by means of training and increasing networking and connections in the innovation and entrepreneurship ecosystem.
 
-Finally, from a social perspective, the challenges posed by unemployment blackspots are recognised. An understanding of their nature and causes is required in order to identify policy responses and revert reinforcing negative patterns<sup>39</sup>.
+Finally, from a social perspective, the challenges posed by unemployment blackspots are recognised. An understanding of their nature and causes is required in order to identify policy responses and revert reinforcing negative patterns39.
 
 ##### **REGIONAL POLICY OBJECTIVES:**
 
-On one hand, LEOs reinforce the 'think small first' principle in terms of coordinating with relevant stakeholders to make it easier for businesses to start and to navigate their way through the first years of trading. On the other hand, El and IDA work on creating and strengthening linkages between Irish-owned enterprises and foreign-owned enterprises<sup>38</sup>. In the context of BREXIT and disruptions to supply chains, it is timely to accelerate activities in this regard, building on learnings to date, and further strengthening the capabilities and capacities of Irish owned enterprises to meet demand for innovative products and services. Altogether, enterprise development agencies and LEOs support existing Irish Entrepreneurs and set-up conditions to attract overseas entrepreneurs to the country.
+On one hand, LEOs reinforce the 'think small first' principle in terms of coordinating with relevant stakeholders to make it easier for businesses to start and to navigate their way through the first years of trading. On the other hand, El and IDA work on creating and strengthening linkages between Irish-owned enterprises and foreign-owned enterprises38. In the context of BREXIT and disruptions to supply chains, it is timely to accelerate activities in this regard, building on learnings to date, and further strengthening the capabilities and capacities of Irish owned enterprises to meet demand for innovative products and services. Altogether, enterprise development agencies and LEOs support existing Irish Entrepreneurs and set-up conditions to attract overseas entrepreneurs to the country.
 
 ##### **Innovation Capacity**
 
@@ -3128,7 +3128,7 @@ RPO 6.36: Design and implement a basic framework with the CSO to build a common,
 
 RPO 6.35: Design and implement a framework to provide technical support to local authorities, government agencies and regional stakeholders to develop and strengthen their bidding capacity, that is their capacity to identify infrastructure deficits and opportunities, to prepare strong business cases, to identify funding sources, to bid, and successfully attract competitive funding.
 
-Developing the RSES requires a thoughtful consideration of conditions that may affect the intended outcomes. This leads to the need to take actions to prepare and be ready to address emerging issues. For this purpose, a foresight exercise is considered appropriate. When planning and designing strategies, an assessment of whether or not assumptions or current conditions will maintain or change over the Strategy timeframe is extremely important. In this regard, the National Risk Assessment<sup>40</sup> continuously scans for potential risks.
+Developing the RSES requires a thoughtful consideration of conditions that may affect the intended outcomes. This leads to the need to take actions to prepare and be ready to address emerging issues. For this purpose, a foresight exercise is considered appropriate. When planning and designing strategies, an assessment of whether or not assumptions or current conditions will maintain or change over the Strategy timeframe is extremely important. In this regard, the National Risk Assessment40 continuously scans for potential risks.
 
 #### Common and Shared Evidence Base for REPs, LAPs, LECPs and CDPs
 
@@ -3262,7 +3262,7 @@ Effective Integrated Land and Marine Planning is about planning when and where h
 
 RPO 7.1: To ensure consistency and alignment between the upcoming National Maritime Spatial Plan (due in 2021) and regional approaches to marine spatial planning and to integrate the Marine Strategy Framework Directive and Marine Spatial Planning implementation into future land use plans in the Region in recognition of the opportunity to harness Ireland's ocean potential.
 
-More detailed regional maritime spatial plans may be required at a later date<sup>41</sup>, offering an opportunity for further stakeholder engagement and integration of marine and territorial plans over the lifetime of the RSES. As terrestrial and marine ecosystems are closely connected, the Regional Assemblies and the coastal local authorities have an important role in ensuring integration of land and marine planning within the Region and with Northern Ireland to ensure that management of coasts and marine waters is on an all-island basis.
+More detailed regional maritime spatial plans may be required at a later date41, offering an opportunity for further stakeholder engagement and integration of marine and territorial plans over the lifetime of the RSES. As terrestrial and marine ecosystems are closely connected, the Regional Assemblies and the coastal local authorities have an important role in ensuring integration of land and marine planning within the Region and with Northern Ireland to ensure that management of coasts and marine waters is on an all-island basis.
 
 RPO 7.2: To achieve and maintain 'Good Environmental Status' for marine waters and to ensure the sustainable use of shared marine resources in the Region, and to promote the development of a cross-boundary and cross-border strategic management and stakeholder engagement framework to protect the marine environment.
 
@@ -3272,7 +3272,7 @@ RPO 7.2: To achieve and maintain 'Good Environmental Status' for marine waters a
 
 #### **The Celtic Seas Partnership**
 
-The Celtic Seas Partnership has developed a strategic management framework and stakeholder engagement model for Dublin Bay as part of the Celtic Seas partnership. The project built partnerships between people and organisations to support local level implementation of the Marine Strategy Framework Directive, promote better understanding of marine resources, common goals and adoption of an ecosystem-based approach. To aid marine management and monitoring, EMRA worked in collaboration with Maynooth University to develop a data dashboard for Dublin Bay<sup>42</sup>.
+The Celtic Seas Partnership has developed a strategic management framework and stakeholder engagement model for Dublin Bay as part of the Celtic Seas partnership. The project built partnerships between people and organisations to support local level implementation of the Marine Strategy Framework Directive, promote better understanding of marine resources, common goals and adoption of an ecosystem-based approach. To aid marine management and monitoring, EMRA worked in collaboration with Maynooth University to develop a data dashboard for Dublin Bay42.
 
 42 http://www.celticseaspartnership.eu/Celtic-seas-partnership/dublin-bay/
 
@@ -3284,7 +3284,7 @@ Coastal erosion and flooding have the potential to seriously affect properties, 
 
 The Integrated Coastal Zone Management (ICZM) approach can assist in meeting obligations under the WFD, MSFD, and Nature Directives. ICZM involves coastal stakeholders coming together to enable more joined-up thinking and coherent policy for the sustainable management of all aspects of the coastal zone including; improved governance, stakeholder engagement and participation, data collection and monitoring. The National Adaptation Framework (NAF) and the National Mitigation Plan (NMP) set out the national strategy to adapt to and reduce climate vulnerability.
 
-The development of strategic coastal flood and erosion hazard maps for the national coastline<sup>43</sup>, can be used by local authorities to inform assessment of potential hazards associated with future proposed development, to guide decisions on local coastal planning and development, and to develop appropriate plans and strategies for the sustainable management of coastlines including the identification, prioritisation and, subject to the availability of resources, the implementation of coastal protection works both of a structural and non-structural nature.
+The development of strategic coastal flood and erosion hazard maps for the national coastline43, can be used by local authorities to inform assessment of potential hazards associated with future proposed development, to guide decisions on local coastal planning and development, and to develop appropriate plans and strategies for the sustainable management of coastlines including the identification, prioritisation and, subject to the availability of resources, the implementation of coastal protection works both of a structural and non-structural nature.
 
 The combination of river flooding during storms and marine surges can create severe flood events in coastal areas. These effects are likely to increase over the lifetime of the RSES due to a greater frequency of climate driven extreme weather events. Coastal flooding is covered by the 2009 Guidelines on the Planning System and Flood Risk Management. See also Section 7.4 Flooding.
 
@@ -3420,7 +3420,7 @@ Flood risk prevention aims to avoid or remove a flood risk. The National Climate
 
 Flooding can be positive for the environment, such as where many wetland habitats and species depend on periodic flooding for their conservation. However it can also pose a potential threat or flood hazard to people and property, cause damage to the environment, such as pollution of habitats, and to our cultural heritage, such as monuments and historic buildings. Sustainable land use management and natural flood risk mitigation measures can slow down the water flow in catchments and rivers, for example by protection and/or rewetting of peatlands and bogs and by planting hedgerows across hillsides. Such measures may not be able to solve severe flood problems on their own, but can form part of the solution and can also help to achieve environmental goals, including improving water quality, nature conservation/biodiversity and climate change mitigation and adaptation.
 
-The Guidelines on the Planning System and Flood Risk Management<sup>44</sup> provide a systematic framework for the consideration of flood risk at all stages in the planning and development management processes. The Guidelines adopt a sequential approach when integrating flood risk assessment into the process of policy and plan making, based on avoidance, reduction and mitigation of risk.
+The Guidelines on the Planning System and Flood Risk Management44 provide a systematic framework for the consideration of flood risk at all stages in the planning and development management processes. The Guidelines adopt a sequential approach when integrating flood risk assessment into the process of policy and plan making, based on avoidance, reduction and mitigation of risk.
 
 Sustainable Urban Drainage Systems (SuDS) and the development of permeable surfaces can play a role in reducing and managing run-off from new developments to surface water drainage systems, reducing flood risk downstream, improving water quality and contributing to local amenities. Green Infrastructure should be recognised and preserved where possible as natural defences against flood risk in both urban and rural areas (See Section 7.7 in relation to Green Infrastructure and Chapter 10 Infrastructure for more detail including Guiding Principles for incorporation of SuDS).
 
@@ -3440,7 +3440,7 @@ In 2011, the national Preliminary Flood Risk Assessment (PFRA) identified 300 co
 
 RPO 7.12: Future statutory land use plans shall include Strategic Flood Risk Assessment (SFRA) and seek to avoid inappropriate land use zonings and development in areas at risk of flooding and to integrate sustainable water management solutions (such as SuDS, nonporous surfacing and green roofs) to create safe places in accordance with the Planning System and Flood Risk Assessment Guidelines for Local Authorities.
 
-The OPW has published predictive fluvial and coastal flood maps prepared through the CFRAM programme for the AFAs, including Flood Zone maps developed in accordance with the definitions set out in the Flood Risk Management Guidelines. The predictive flood maps for the AFAs will inform the long term planning and development of the Eastern and Midland Region, as part of RSES<sup>45</sup>. See Appendix H for a list of new Flood Relief Schemes in the Region to be advanced in intial phase to detailed design and construction.
+The OPW has published predictive fluvial and coastal flood maps prepared through the CFRAM programme for the AFAs, including Flood Zone maps developed in accordance with the definitions set out in the Flood Risk Management Guidelines. The predictive flood maps for the AFAs will inform the long term planning and development of the Eastern and Midland Region, as part of RSES45. See Appendix H for a list of new Flood Relief Schemes in the Region to be advanced in intial phase to detailed design and construction.
 
 RPO 7.13: EMRA will work with local authorities, the OPW and other relevant departments and agencies to implement the recommendations of the CFRAM programme to ensure that flood risk management policies and infrastructure are progressively implemented.
 
@@ -3484,11 +3484,11 @@ Funded by the EU Life Nature and Biodiversity Fund, with assisstance from the De
 
 #### **National Parks**
 
-It is estimated there has been a 99% loss of the original area of actively growing raised bog in Ireland. What little remains is in need of restoration and conservation. Restoration work on these Natura 2000 sites will improve over 2,600 hectares of threatened raised bog habitat – the equivalent of 18% of the national high bog area. Sites in the Midlands region include Ardagullion, Clara, Ferbane, Garriskil, Mongan, Moyclare, Raheenmore and Sharavogue Bogs<sup>46</sup>.
+It is estimated there has been a 99% loss of the original area of actively growing raised bog in Ireland. What little remains is in need of restoration and conservation. Restoration work on these Natura 2000 sites will improve over 2,600 hectares of threatened raised bog habitat – the equivalent of 18% of the national high bog area. Sites in the Midlands region include Ardagullion, Clara, Ferbane, Garriskil, Mongan, Moyclare, Raheenmore and Sharavogue Bogs46.
 
 Heritage and nature based tourism is a large and growing component of international tourism. The 22,000 hectares of protected uplands in the Wicklow Mountains National Park is a key asset in the Region, located in close proximity to Dublin and it is estimated that at least 1.5 million people access the park each year. The Wicklow National Park Information Centre is located close to the upper lake, 2 km from the OPW Glendalough Visitor Centre.
 
-The 2018 National Parks Tourism Interpretive Masterplan sets out an investment framework<sup>47</sup> to promote an enhanced visitor experience in Ireland's Parks and Reserves. There is a significant opportunity for the sensitive design and development of a dedicated visitor centre, improved access to the park and to expand the informal trail network connecting to the waymarked Wicklow Way, which runs along the eastern margins of the park.
+The 2018 National Parks Tourism Interpretive Masterplan sets out an investment framework47 to promote an enhanced visitor experience in Ireland's Parks and Reserves. There is a significant opportunity for the sensitive design and development of a dedicated visitor centre, improved access to the park and to expand the informal trail network connecting to the waymarked Wicklow Way, which runs along the eastern margins of the park.
 
 There is also an opportunity to develop a National Park based on the raised bog peatlands of the Midlands in the emerging Lough Ree and Mid-Shannon Wilderness Park that could act as an economic driver in the area focusing on eco-tourism and addressing climate change adaptation and mitigation whilst also acting as an important nature reserve addressing conservation and biodiversity. This would need to be led by National Parks and Wildlife Service in association with local authorities, landowners and other key stakeholders.
 
@@ -3524,13 +3524,13 @@ RPO 7.20: Promote the development of improved visitor experiences, nature conser
 
 Ecosystem services are the direct and indirect contributions of ecosystems to human wellbeing, there are four main types; provisioning, regulating, supporting and cultural services.
 
-Provisioning services are the products obtained from ecosystems such as food, fresh water, wood, fibre, genetic resources and medicines. Regulating services are defined as the benefits obtained from the regulation of ecosystem processes such as climate regulation, natural hazard regulation, water purification and waste management, pollination or pest control. Support services highlight the importance of ecosystems to provide habitat for migratory species and to maintain the viability of gene-pools. Cultural services include non-material benefits that people obtain from ecosystems such as spiritual enrichment, intellectual development, recreation and aesthetic values<sup>48</sup>.
+Provisioning services are the products obtained from ecosystems such as food, fresh water, wood, fibre, genetic resources and medicines. Regulating services are defined as the benefits obtained from the regulation of ecosystem processes such as climate regulation, natural hazard regulation, water purification and waste management, pollination or pest control. Support services highlight the importance of ecosystems to provide habitat for migratory species and to maintain the viability of gene-pools. Cultural services include non-material benefits that people obtain from ecosystems such as spiritual enrichment, intellectual development, recreation and aesthetic values48.
 
 #### **REGIONAL POLICY OBJECTIVES:**
 
 #### **Ecosystem Services Approach**
 
-RPO 7.21: Local authorities shall promote an Ecosystem Services Approach<sup>49</sup> in the preparation of statutory land use plans.
+RPO 7.21: Local authorities shall promote an Ecosystem Services Approach49 in the preparation of statutory land use plans.
 
 The incorporation and consideration of an ecosystem services approach can lead to significant enhancements in relation to planning policy as well as at project stages and is recommended to be used by local authorities in the preparation of development plans and other statutory landuse plans.
 
@@ -3542,7 +3542,7 @@ The incorporation and consideration of an ecosystem services approach can lead t
 
 *Pages 164–168*
 
-Green Infrastructure (GI) can be broadly defined as a strategically planned network of high quality natural and semi-natural areas with other environmental features, which is designed and managed to deliver a wide range of ecosystem services and protect biodiversity in both rural and urban settings<sup>50</sup>.
+Green Infrastructure (GI) can be broadly defined as a strategically planned network of high quality natural and semi-natural areas with other environmental features, which is designed and managed to deliver a wide range of ecosystem services and protect biodiversity in both rural and urban settings50.
 
 ##### **Placemaking and Green Infrastructure**
 
@@ -3694,7 +3694,7 @@ The Lough Boora Discovery park in Co Offaly is a Bord na Móna cutaway bog, whic
 
 Peatland ecosystems are arguably the most effective carbon capture machines on the planet when fully functional. In Ireland we burn peat to create electricity or heating and we drain it for agriculture or forestry. Care Peat examines the potential of reducing Ireland's carbon emissions by up to 5% through re-wetting our peatland habitats, restoring biodiversity and capturing carbon.
 
-Care Peat aims to create new economic models that are advantageous to all stakeholders looking at the potentials of carbon credits and sphagnum farming for example to try and find a green solution that will also enhance income for landowners. The project will support collaboration between local authorities, the Bord na Móna Transition Team and relevant stakeholders. It will incorporate relevant policies such as the Bord na Móna Biodiversity Plan 2016-2021 and the national Climate Mitigation and Adaptation Plans<sup>52</sup>.
+Care Peat aims to create new economic models that are advantageous to all stakeholders looking at the potentials of carbon credits and sphagnum farming for example to try and find a green solution that will also enhance income for landowners. The project will support collaboration between local authorities, the Bord na Móna Transition Team and relevant stakeholders. It will incorporate relevant policies such as the Bord na Móna Biodiversity Plan 2016-2021 and the national Climate Mitigation and Adaptation Plans52.
 
 #### **GUIDING PRINCIPLES**
 
@@ -3734,7 +3734,7 @@ Climate policy at global, national, regional and local level will continue to be
 
 Urb-ADAPT is a partnership between EMRA and University College Cork, funded by the EPA, to aid climate change adaptation for urban areas in the Eastern and Midlands region.
 
-With Dublin city as a case study, the project aims to develop a regional approach to the assessment and management of current and future vulnerability to climate risks. The project will identify options and requirements and produce implementation guidelines for local authorities across our region in adapting to a changing climate<sup>53</sup>.
+With Dublin city as a case study, the project aims to develop a regional approach to the assessment and management of current and future vulnerability to climate risks. The project will identify options and requirements and produce implementation guidelines for local authorities across our region in adapting to a changing climate53.
 
 The National Adaptation Framework outlines the following summary of observed and projected climate changes and impacts for Ireland. For an overview of legislation and policy relating to climate change refer to Appendx D.
 
@@ -3751,7 +3751,7 @@ Figure 7.5 Observed and projected climate changes and impacts for Ireland Source
 
 ##### **Current Situation**
 
-The EPA's Greenhouse Gas Emissions Projections Report 2017-2035<sup>54</sup> provides an assessment of Ireland's total projected greenhouse gas emissions out to 2030, progress towards achieving its emission reduction targets set under the EU Effort Sharing Decision up to 2020 and a longer-term assessment based on current projections.
+The EPA's Greenhouse Gas Emissions Projections Report 2017-203554 provides an assessment of Ireland's total projected greenhouse gas emissions out to 2030, progress towards achieving its emission reduction targets set under the EU Effort Sharing Decision up to 2020 and a longer-term assessment based on current projections.
 
 The report indicates an overall increase in greenhouse gas emissions from most sectors. The projected growth in emissions is largely underpinned by projected strong economic growth and relatively low fuel prices leading to increasing energy demand over the period. The report finds that Ireland is not projected to meet 2020 emissions reduction targets with our non-Emissions Trading Scheme emissions projected to be between 0% and 1% below 2005 levels in 2020. This compares to the target of 20% below 2005 levels by 2020. Furthermore, Ireland is not on the right long-term trajectory to meet longer term EU and national emissions reduction commitments in the electricity generation, built environment and transport sectors.
 
@@ -3789,7 +3789,7 @@ A key element of the Strategy is the need to monitor progress towards achieving 
 
 The bioeconomy in Ireland has enormous potential which is yet to be unlocked. Development of the bioeconomy is also consistent with Ireland's low carbon transition objective. Favouring renewable biological resources over fossil fuelbased ones through the expansion of the bioeconomy, whilst keeping sustainability concerns to the fore, has the potential to contribute towards meeting Ireland's climate change targets. As the bioeconomy has the potential to grow rural and regional businesses and jobs, it is a useful instrument to embed pro-environmental actions. The bioeconomy extends from farming and the agri-food businesses, marinebased industries, forestry, waste management, energy suppliers, and pharma and bio-technology products. Ireland has flourishing firms in all of these sectors but much more can be done to unlock the bioeconomy's commercial potential and its environmental benefits.
 
-MapEIre provide emissions with a high spatial resolution of 1 km x 1 km. Emissions mainly occur from road transport, with elevated emissions in urban areas. Spatial emissions for 2016 are consistent with 2018 emission inventory reporting. Output from the national emission mapping model "MapEljoint re" is presented in maps and shapefiles can be downloaded directly from the website<sup>55</sup>.
+MapEIre provide emissions with a high spatial resolution of 1 km x 1 km. Emissions mainly occur from road transport, with elevated emissions in urban areas. Spatial emissions for 2016 are consistent with 2018 emission inventory reporting. Output from the national emission mapping model "MapEljoint re" is presented in maps and shapefiles can be downloaded directly from the website55.
 
 ##### **CASE STUDY:**
 
@@ -3805,7 +3805,7 @@ A sustainable bioeconomy is the renewable segment of the circular economy. It ca
 
 RPO 7.31: Within 1 year of carrying out a regional emissions assessment, EMRA shall compile and publish an emissions inventory and, in collaboration with the relevant departments and agencies, agree emissions reductions targets in accordance with agreed national sectoral plans and to support an aggregate 40% reduction in greenhouse gas emissions by 2030 in line with the EU 2030 Framework.
 
-EU and National Funds will support Research and Innovation outputs that address cross-cutting challenges and opportunities in the bioeconomy, including the teaming up of regions in bioeconomy-related Smart Specialisation partnerships. The Department of Agriculture, Food and the Marine and SEAI are also supporting a number of bioeconomy related projects including Agri Bio Circular Economy, led by UCD - ABC Economy, develops new sustainable value chains for the circular bioeconomy in Ireland by maximising value and minimising environmental impacts through cascading of biomass for production of biobased products and energy<sup>56</sup>.
+EU and National Funds will support Research and Innovation outputs that address cross-cutting challenges and opportunities in the bioeconomy, including the teaming up of regions in bioeconomy-related Smart Specialisation partnerships. The Department of Agriculture, Food and the Marine and SEAI are also supporting a number of bioeconomy related projects including Agri Bio Circular Economy, led by UCD - ABC Economy, develops new sustainable value chains for the circular bioeconomy in Ireland by maximising value and minimising environmental impacts through cascading of biomass for production of biobased products and energy56.
 
 RPO 7.32: With the assistance and support of the Climate Action Regional Offices, local authorities shall develop, adopt and implement local climate adaptation and mitigation strategies which shall address issues including local vulnerability to climate risks and identify and prioritise actions, in accordance with the Guiding Principles of the National Adaptation Framework, National Mitigation Plan.
 
@@ -3881,7 +3881,7 @@ The provision of infrastructure should be supported in order to facilitate a mor
 
 #### Decarbonising Transport, Sustainable Settlement Patterns and Compact Growth
 
-The design, construction and operation of new buildings has a significant role to play in reducing energy demand and increasing energy efficiency into the future. Careful consideration should also be given to the adaptability of buildings over time, to enable the building stock to be retrofitted or refurbished to meet higher energy efficiency standards into the future. The importance of wood as a low embodied energy material in the construction industry is recognised. The Strategy recognises the importance of the concrete industry in the sustainable long-term development of the construction industry. The 'whole-life performance' of concrete products is acknowledged as is the aggregates and concrete industry's continued strive to provide a net positive environmental impact throughout the lifetime of its products<sup>57</sup>.
+The design, construction and operation of new buildings has a significant role to play in reducing energy demand and increasing energy efficiency into the future. Careful consideration should also be given to the adaptability of buildings over time, to enable the building stock to be retrofitted or refurbished to meet higher energy efficiency standards into the future. The importance of wood as a low embodied energy material in the construction industry is recognised. The Strategy recognises the importance of the concrete industry in the sustainable long-term development of the construction industry. The 'whole-life performance' of concrete products is acknowledged as is the aggregates and concrete industry's continued strive to provide a net positive environmental impact throughout the lifetime of its products57.
 
 There is an increasing awareness and understanding of the ability of coherent transport planning to contribute towards lowering our national carbon emissions profile, as well as supporting the local economy, facilitating economic development and providing other social and economic benefits to local communities.
 
@@ -3951,7 +3951,7 @@ This chapter sets out proposals to help to achieve the National Strategic Outcom
 
 Transport demand is determined on the basis of the distribution of population, employment, education and all other socio-economic and cultural uses.
 
-Trends within the Region indicate that there is an overreliance on the private car for travel to work and education. Approximately 46% of Dublin's population commute by private car while approximately 65% and 69% of the populations of the Eastern and Midland SPAs respectively travel by this mode. In tandem with this a 2017 DTTAS paper<sup>58</sup> estimated that congestion in the Dublin area was costing the economy over €350m per year by 2012, in terms of lost time, and that this would grow to more than €2bn by 2033.
+Trends within the Region indicate that there is an overreliance on the private car for travel to work and education. Approximately 46% of Dublin's population commute by private car while approximately 65% and 69% of the populations of the Eastern and Midland SPAs respectively travel by this mode. In tandem with this a 2017 DTTAS paper58 estimated that congestion in the Dublin area was costing the economy over €350m per year by 2012, in terms of lost time, and that this would grow to more than €2bn by 2033.
 
 Transport can affect health and wellbeing both directly, for example through traffic accidents, commuter stress, or accessibility to employment and health services and indirectly, for example through higher rates of diseases and ill health as a result of pollution or sedentary lifestyles. Increasing traffic is a health hazard that predominantly effects the more socially disadvantaged and deprived. In contrast the provision of good public transport, greenways and cycleways can enhance areas, contributing to liveable places and creating opportunities to be physically active. There is a need to overcome barriers to better mobility be they political, economic or physical such as poverty, disability, affordability or gender.
 
@@ -3996,7 +3996,7 @@ Transport policies and objectives for the Midlands and County Louth, as well as 
 - Improvements to walking and cycling provision in towns and villages; and
 - Improvements to public transport provision in rural areas.
 
-At the most strategic level, the transport objectives underpinning the RSES are based on two complementary elements with the overarching goal of prioritising sustainable transport modes in order to achieve improvements in air quality, reduction in CO<sub>2</sub> emissions and noise reduction:
+At the most strategic level, the transport objectives underpinning the RSES are based on two complementary elements with the overarching goal of prioritising sustainable transport modes in order to achieve improvements in air quality, reduction in CO2 emissions and noise reduction:
 
 Table 8.1 sets out the hierarchy of policies and plans, against which transport policy in the EMRA area is formulated and implemented.
 
@@ -4323,7 +4323,7 @@ RPO 8.16: Support the improvement and protection of the TEN-T network to strengt
 
 #### **REGIONAL POLICY OBJECTIVES:**
 
-Dublin Airport accounted for 85% of all air passengers in the Country in 2016. The number of passengers has increased year on year to reach 29.5 million in 2017 and is forecast to increase again in 2018<sup>59</sup>. Dublin Airport is a key national asset to Ireland's economic success which is linked with its global connectivity to trade and tourism markets and requires support to ensure it continues as an economic driver. The National Aviation Strategy for the first time supports the growth of the Airport to a secondary hub airport; Dublin Airport has a number of features which make it an attractive option for airlines, including the availability of full US Preclearance.
+Dublin Airport accounted for 85% of all air passengers in the Country in 2016. The number of passengers has increased year on year to reach 29.5 million in 2017 and is forecast to increase again in 201859. Dublin Airport is a key national asset to Ireland's economic success which is linked with its global connectivity to trade and tourism markets and requires support to ensure it continues as an economic driver. The National Aviation Strategy for the first time supports the growth of the Airport to a secondary hub airport; Dublin Airport has a number of features which make it an attractive option for airlines, including the availability of full US Preclearance.
 
 #### **Dublin Airport**
 
@@ -4482,7 +4482,7 @@ The availability of, and access to, services is key to creating healthier places
 
 ![](assets/p199-f02.webp)
 
-The age profile of the Region is in general very similar to that of the country as a whole, with slightly higher rates in the young working ages (20 to 39 years), and it is expected to follow similar trends over the coming years, most notably an increasing ageing population. Figure 9.1 shows the largest increases in population are expected in the 15-24 year cohort (+54%), 45-64 year cohort (+33%) and 65 plus (+64%), over the lifetime of the RSES to 2031<sup>60</sup>.
+The age profile of the Region is in general very similar to that of the country as a whole, with slightly higher rates in the young working ages (20 to 39 years), and it is expected to follow similar trends over the coming years, most notably an increasing ageing population. Figure 9.1 shows the largest increases in population are expected in the 15-24 year cohort (+54%), 45-64 year cohort (+33%) and 65 plus (+64%), over the lifetime of the RSES to 203160.
 
 Changing household formation trends will require a range of housing typologies including student housing, smaller units, shared living schemes and flexible designs that are adaptive for people's full life cycle to meet their housing needs today and into the future.
 
@@ -4494,9 +4494,9 @@ There is an urgent need for responsive planning policy to avoid an ageing popula
 
 The Traveller community in Ireland represents c.1% of the population and, according to the ESRI's 2017 research paper A Social Portrait of Travellers in Ireland. experiences different social and economic conditions from the wider population. This includes different age profiles, rates of fertility, health profiles (including life expectancy) and levels of discrimination.
 
-The National Traveller and Roma Inclusion Strategy was produced by the Department of Justice and Equality in 2017<sup>62</sup> and attempts to deliver actions to aid in the social inclusion of the Traveller and Roma communities in Ireland. The actions address themes such as cultural identity, education, employment, health, equality and accommodation. Local authorities are required to develop and implement 5 year accommodation programmes for Travellers.
+The National Traveller and Roma Inclusion Strategy was produced by the Department of Justice and Equality in 201762 and attempts to deliver actions to aid in the social inclusion of the Traveller and Roma communities in Ireland. The actions address themes such as cultural identity, education, employment, health, equality and accommodation. Local authorities are required to develop and implement 5 year accommodation programmes for Travellers.
 
-This requires high quality healthcare and public services and, where appropriate, the choice of affordable care in the home or in the community for our older citizens. Quality placemaking should also integrate the principles of universal access in the design of buildings, housing, public realm, amenities and transport services to create places that are safe, easy to move around and accessible to all<sup>61</sup>.
+This requires high quality healthcare and public services and, where appropriate, the choice of affordable care in the home or in the community for our older citizens. Quality placemaking should also integrate the principles of universal access in the design of buildings, housing, public realm, amenities and transport services to create places that are safe, easy to move around and accessible to all61.
 
 #### **REGIONAL POLICY OBJECTIVES:**
 
@@ -4518,7 +4518,7 @@ The dispersed settlement patterns for in migration in Ireland are atypical in a 
 
 It is widely acknowledged that there is a need for a significant increase in the delivery of housing in the State. The NPF identifies a national target of at least 25,000 new homes, half of which are expected in our Region, being annually required in order to satisfy the State's housing needs up to 2040. Achieving this level of supply will require increased national output of 30,000 to 35,000 homes per annum in the years to 2027, to deal with a deficit that has built up since 2010, and will be subject to monitoring and review.
 
-The NPF requires a change in strategy in relation to meeting housing need from the traditional approach of developer led provision of housing, often on greenfield sites at a remove from an urban settlement, to a plan led strategy of consolidation with the provision of the majority of housing in cities and other defined settlements<sup>63</sup>. This will require a change in housing typologies and, given the changing economic and demographic patterns envisaged in the NPF, a change in tenure typologies as well.
+The NPF requires a change in strategy in relation to meeting housing need from the traditional approach of developer led provision of housing, often on greenfield sites at a remove from an urban settlement, to a plan led strategy of consolidation with the provision of the majority of housing in cities and other defined settlements63. This will require a change in housing typologies and, given the changing economic and demographic patterns envisaged in the NPF, a change in tenure typologies as well.
 
 #### Asset Test for the strategic location of new residential development;
 
@@ -4570,7 +4570,7 @@ In contrast, home ownership rates remain high in the Region with 1 in 3 people h
 
 ##### **REGIONAL POLICY OBJECTIVES:**
 
-The issue of homelessness is a critical challenge facing the Region into the future and is the first pillar of Rebuilding Ireland, the State's response to the need to accelerate housing supply in Ireland. The National **Statement on Housing Need and Demand<sup>64</sup> points** to the fact that the homelessness problem has been increasing. Although the EMRA does not have an active role in the delivery of housing or in the provision of support services for homeless persons and families, the RSES will set the context for overall housing provision in the Region in the most sustainable locations, within which local authorities and other agencies and bodies will deliver homeless services and accommodation.
+The issue of homelessness is a critical challenge facing the Region into the future and is the first pillar of Rebuilding Ireland, the State's response to the need to accelerate housing supply in Ireland. The National **Statement on Housing Need and Demand64 points** to the fact that the homelessness problem has been increasing. Although the EMRA does not have an active role in the delivery of housing or in the provision of support services for homeless persons and families, the RSES will set the context for overall housing provision in the Region in the most sustainable locations, within which local authorities and other agencies and bodies will deliver homeless services and accommodation.
 
 ##### Housing
 
@@ -4604,7 +4604,7 @@ to be supported, through the establishment of a coordination and monitoring unit
 
 The National Land Development Agency being established under the NPF will have the objective of maintaining and enhancing the capacity for co-ordinating and developing large, strategically located land banks in order to promote the delivery of housing and other development in order to provide, inter alia, more affordable homes.
 
-One of the key elements of the NPF relates to the need for compact growth, with development being focussed within and close to existing built-up areas<sup>66</sup>. A vital element of this approach is the regeneration of infill and brownfield sites. The importance of the role of regeneration in the delivery of Project Ireland 2040 is acknowledged by the provision of the Urban Regneration and Development Fund (URDF) and the Rural Regeneration and Development Fund (RRDF).
+One of the key elements of the NPF relates to the need for compact growth, with development being focussed within and close to existing built-up areas66. A vital element of this approach is the regeneration of infill and brownfield sites. The importance of the role of regeneration in the delivery of Project Ireland 2040 is acknowledged by the provision of the Urban Regneration and Development Fund (URDF) and the Rural Regeneration and Development Fund (RRDF).
 
 It is envisaged that the Agency will have CPO powers and will drive renewal of strategic areas not being utilised to their full potential (NPF National Policy Objectives 12 and 66^{67}). It is further envisaged that the Agency will access the Urban Regeneration and Development Fund in order to achieve these goals.
 
@@ -4652,7 +4652,7 @@ The creation of healthy and attractive places requires ongoing improvements to t
 
 ##### **GUIDING PRINCIPLES**
 
-Guiding Principles for the creation of healthy and attractive places<sup>68</sup>, to ensure that;
+Guiding Principles for the creation of healthy and attractive places68, to ensure that;
 
 - Good urban design principles are integrated into the layout and design of new development, as set out in Departmental Guidelines 'Sustainable Residential Development in Urban Areas' and the 'Design Manual for Urban Roads and Streets (DMURS)'
 - Future development prioritises the need for people to be physically active in their daily lives and to promote walking and cycling in the design of streets and public spaces
@@ -4678,7 +4678,7 @@ The Local Government Reform Act 2014, gave local authorities an expanded economi
 
 The first round of six year LECPs, launched in 2016, are overseen by Local Community Development Committees (LCDCs) and seek to facilitate collaboration between the public sector, agencies and business sector as well as the community and voluntary sector. LECPs highlight a number of local policy and actions to provide opportunities for participation by marginalised communities and social groups at risk of exclusion.
 
-There is a clear link between health and social class with self-reported rates of good health much lower in areas of social disadvantage. The Trutz Haase deprivation index identifies pockets of affluence and deprivation in the Region<sup>70</sup>. Figure 9.3 shows the Pobal HP Deprivation Index scores for the Region.
+There is a clear link between health and social class with self-reported rates of good health much lower in areas of social disadvantage. The Trutz Haase deprivation index identifies pockets of affluence and deprivation in the Region70. Figure 9.3 shows the Pobal HP Deprivation Index scores for the Region.
 
 Education and skills are closely related to employment opportunities. The level of third level educational attainment can be seen as an indicator of the economic potential of a place as the proximity of a suitably skilled labour force is a key determinant for the location of businesses. The total population with a third level education residing in the Region is nearly 37%, above the State average (33%), however there are clear regional differences between the Midland (26%) and Dublin counties (41%). EU 2020 sets targets of at least 40% of 30-34 year olds completing third level.
 
@@ -4690,7 +4690,7 @@ The Economic Strategy of the RSES seeks to promote the creation of quality jobs 
 
 #### **Social Enterprise**
 
-A Social Enterprise is an enterprise whose main objective is to achieve a social impact<sup>71</sup> and many social enterprises have emerged from the community and voluntary sector. Access to services is key to addressing social exclusion and inequality, and an increasing array of local support services are being developed in collaboration with Social Enterprise, such as homecare, employment activation, environmental services, and social housing.
+A Social Enterprise is an enterprise whose main objective is to achieve a social impact71 and many social enterprises have emerged from the community and voluntary sector. Access to services is key to addressing social exclusion and inequality, and an increasing array of local support services are being developed in collaboration with Social Enterprise, such as homecare, employment activation, environmental services, and social housing.
 
 Objectives to support social enterprises are set out in many local authorities' LECPs, with further supports and services provided by Local Enterprise Offices (LEOs), which act as a 'first stop shop' for those in business or starting a business, including social enterprises, subject to certain criteria. The Department of Rural and Community Development (DRCD) is preparing a national social enterprise policy for Ireland. Refer also to Chapter 6 Economy and Employment – Drivers for Resilient, Sustainable and Inclusive Economic Growth.
 
@@ -4708,7 +4708,7 @@ RPO 9.19: EMRA shall work collaboratively with stakeholders including the wide r
 
 Ava Housing, formerly the Abhaile project is a scheme for older homeowners to reconfigure their family-sized homes, creating a new rental unit within the house. This social enterprise provides project management and support services from the initial adaption works to managing and collecting of rent on behalf of the homeowner.
 
-The Ava Housing<sup>72</sup> model addresses two key housing needs; enabling older homeowners, some of which are at risk of social exclusion, to remain in their homes and communities by future-proofing the home and providing for a better standard of living; and generating new affordable single occupancy rental capacity from our existing housing stock which can provide access to jobs, transport and public services. The scheme was awarded a Social Enterprise Grant Scheme, drawn down under the Dublin City Local Enterprise Office (LEO), and won the Homes for Smart Ageing Universal Design Challenge under the Rebuliding Ireland Programme.
+The Ava Housing72 model addresses two key housing needs; enabling older homeowners, some of which are at risk of social exclusion, to remain in their homes and communities by future-proofing the home and providing for a better standard of living; and generating new affordable single occupancy rental capacity from our existing housing stock which can provide access to jobs, transport and public services. The scheme was awarded a Social Enterprise Grant Scheme, drawn down under the Dublin City Local Enterprise Office (LEO), and won the Homes for Smart Ageing Universal Design Challenge under the Rebuliding Ireland Programme.
 
 71 Social Enterprises are defined as enterprises that; trade for a social/societal purpose; earn at least part of their income from trading activity; are separate from government; re-invest surplus to pursue the social objective (Forfas, 2013.)
 
@@ -4730,7 +4730,7 @@ Social infrastructure should be easily accessible by walking, cycling and public
 
 #### **Childcare and Schools**
 
-Provision of quality affordable childcare places is critical, both developmentally for children and also as an effective labour market intervention. Affordability of childcare is a factor, particularly so for low-income families, and is deemed as a barrier to employment<sup>73</sup>.
+Provision of quality affordable childcare places is critical, both developmentally for children and also as an effective labour market intervention. Affordability of childcare is a factor, particularly so for low-income families, and is deemed as a barrier to employment73.
 
 The RSES aims to address mis-alignment in the Region across a range of factors including school provision, facilities and child-friendly amenities. School provision is a key part of social infrastructure to be provided in tandem with housing provision. The RSES will seek to prioritise the alignment of targeted and planned population and employment growth with educational investment, including the provision of new schools on well-located sites within or close to existing built-up areas that meet the diverse needs of local populations.
 
@@ -4805,7 +4805,7 @@ Local authorities provide a key link in the relationship between national polici
 
 #### South Eastern Creative Corridor
 
-The South Eastern Creative Corridor<sup>74</sup> is is an initiative of the Local Enterprise Offices (LEOs) in Wicklow and the South East which aims to support the development and growth of enterprises in the creative audio visual sector, including the animation and film industry, with the aim of job creation as well as the development of a sustainable creative industry cluster in the region.
+The South Eastern Creative Corridor74 is is an initiative of the Local Enterprise Offices (LEOs) in Wicklow and the South East which aims to support the development and growth of enterprises in the creative audio visual sector, including the animation and film industry, with the aim of job creation as well as the development of a sustainable creative industry cluster in the region.
 
 The year long business development programme was launched in Wicklow County Campus in 2016 and offered enterprise owners an intensive programme of training, mentoring, networking and access to finance in order to assist participating businesses to increase sales, improve profitability, explore new markets and take full advantage of the opportunities in the sector. Funding for the initiative, which was led by the Wicklow LEO, was provided by Enterprise Ireland under the Regional Action Plan for Jobs competitive fund.
 
@@ -4827,11 +4827,11 @@ There are two Gaeltacht districts within the Region, both in rural County Meath 
 
 #### **CASE STUDY:**
 
-These Gaeltacht districts are endowed with a unique linguistic and cultural heritage and demonstrate significant capacity and capability in terms of its highly developed forms of social capital and community resilience. These dynamic social and communal features represent at once an important socioeconomic and sociolinguistic differentiator and also act as a key regional development asset which can contribute to efforts in achieving effective regional development objectives<sup>75</sup>.
+These Gaeltacht districts are endowed with a unique linguistic and cultural heritage and demonstrate significant capacity and capability in terms of its highly developed forms of social capital and community resilience. These dynamic social and communal features represent at once an important socioeconomic and sociolinguistic differentiator and also act as a key regional development asset which can contribute to efforts in achieving effective regional development objectives75.
 
 #### CHERISH
 
-The CHERISH project<sup>76</sup> (Climate, Heritage and Environments of Reefs, Islands and Headlands), funded by the EU's Ireland-Wales Programme, will employ new technologies to analyse coastal and island archaeology and heritage sites most affected by climate change.
+The CHERISH project76 (Climate, Heritage and Environments of Reefs, Islands and Headlands), funded by the EU's Ireland-Wales Programme, will employ new technologies to analyse coastal and island archaeology and heritage sites most affected by climate change.
 
 The project aims to raise awareness and understanding of the past, present and near future impacts of climate change, storminess and extreme weather events on the rich cultural heritage of the regional seas and coast, with Skerries Islands as one of the case studies.
 
@@ -4985,7 +4985,7 @@ RPO 10.14: EMRA supports the servicing of rural villages housing in the countrys
 
 #### **GUIDING PRINCIPLES**
 
-Approaches to manage surface water that take account of water quantity (flooding), water quality (pollution), biodiversity (wildlife and plants) and amenity are collectively referred to as Sustainable Drainage Systems (SuDS). SuDS mimic nature and typically manage rainfall close to where it falls thereby reducing the risk of fluvial and pluvial flooding and can be regarded as a sequence of management practices, control structures and strategies designed to efficiently and sustainably drain surface water, while minimising pollution and managing the impact on water quality of local water bodies<sup>77</sup>. Flood mitigation measures also seek to mitigate adverse potential impacts of climate change such as sea level rise, more intense rainfall with wetter winters and warmer summers.
+Approaches to manage surface water that take account of water quantity (flooding), water quality (pollution), biodiversity (wildlife and plants) and amenity are collectively referred to as Sustainable Drainage Systems (SuDS). SuDS mimic nature and typically manage rainfall close to where it falls thereby reducing the risk of fluvial and pluvial flooding and can be regarded as a sequence of management practices, control structures and strategies designed to efficiently and sustainably drain surface water, while minimising pollution and managing the impact on water quality of local water bodies77. Flood mitigation measures also seek to mitigate adverse potential impacts of climate change such as sea level rise, more intense rainfall with wetter winters and warmer summers.
 
 The following Guiding Principles for SuDs shall be incorporated into development plans and LAPs:
 
@@ -5286,7 +5286,7 @@ A major innovation in the reformed funding model for the National Development Pl
 
 The launch of Project Ireland 2040 links planning and investment for the first time in Irish history through simultaneous publication of the National Planning Framework and the National Development Plan, to provide for Government policy and investment to facilitate social and economic progress in the coming years.
 
-The total investment of almost €116 billion under the National Development Plan (NDP) is designed to meet Ireland's infrastructure and investment needs over the ten years from 2018 to 2027, with strategic investment priorities aligned to each of the ten National Strategic Outcomes (NSOs) in the NPF. The National Development Plan provides for five-year multi-annual capital allocations, which will facilitate departments<sup>78</sup> in planning their investment programmes over the medium term. There is also a shift towards integrated regional investment plans, stronger co-ordination of sectoral strategies and more rigorous selection and appraisal of projects.
+The total investment of almost €116 billion under the National Development Plan (NDP) is designed to meet Ireland's infrastructure and investment needs over the ten years from 2018 to 2027, with strategic investment priorities aligned to each of the ten National Strategic Outcomes (NSOs) in the NPF. The National Development Plan provides for five-year multi-annual capital allocations, which will facilitate departments78 in planning their investment programmes over the medium term. There is also a shift towards integrated regional investment plans, stronger co-ordination of sectoral strategies and more rigorous selection and appraisal of projects.
 
 The funds are designed to stimulate renewal and investment in rural and urban areas, the environment and innovation and will complement other investment and funding opportunities outlined as part of the National Development Plan from Exchequer Funding Accounts and non-Exchequer State backed enterprises and bodies. There is also a significant focus on the environment with €22 billion allocated to tackling and dealing with climate change across transport, energy and commercial State agencies.
 
@@ -5307,7 +5307,7 @@ A number of key structures have been put in place to ensure implementation of th
 
 As part of Project Ireland 2040, the Government announced the establishment of a new Urban Regeneration and Development Fund (URDF), primarily to support the compact growth and sustainable development of Ireland's five cities and other large urban centres. In the first instance, the Department of Housing, Planning and Local Government (DHPLG) has responsibility for implementing the URDF, which has an allocation of €2 billion in the National Development Plan (NDP) to 2027. In line with the objectives of the National Planning Framework (NPF), the Fund is designed to leverage a greater proportion of residential and commercial development, supported by infrastructure, services and amenities, within the existing built 'footprint' of our larger settlements.
 
-Within the EMRA Region the Urban fund applies to Dublin City and the Metropolitan Area, the Key Regional Growth Centres of Athlone, Dundalk and Drogheda, towns with a population of more than 10,000 and Trim (as a town of fewer than 10,000 people but with more than 2,500 jobs). Further details on the types of proposals eligible for funding are outlined in Circular FPS05/2016 issued by the DHPLG<sup>79</sup>.
+Within the EMRA Region the Urban fund applies to Dublin City and the Metropolitan Area, the Key Regional Growth Centres of Athlone, Dundalk and Drogheda, towns with a population of more than 10,000 and Trim (as a town of fewer than 10,000 people but with more than 2,500 jobs). Further details on the types of proposals eligible for funding are outlined in Circular FPS05/2016 issued by the DHPLG79.
 
 78 Lead departments include DHPLG, DBEI, DTTAS, DRCD, DAFM, DCCAE, OPW, commercial SOEs, DCYA, DES, DH
 
@@ -5317,7 +5317,7 @@ Within the EMRA Region the Urban fund applies to Dublin City and the Metropolita
 
 #### **Disruptive Technologies Fund**
 
-As part of Project Ireland 2040, the Government has committed to providing an additional €1 billion for a new Rural Regeneration and Development Fund<sup>80</sup> over the period 2019 to 2027. The Fund provides investment to support rural renewal for suitable projects in towns and villages with a population of less than 10,000, and outlying areas. It is administered by the Department of Rural and Community Development. This Fund aims to support sustainable community and economic development in rural Ireland, including through regenerating smaller towns and villages and encouraging entrepreneurship and innovation to support job creation in rural areas. It will be a key instrument to support the objectives of the National Planning Framework, and in particular to achieve Strengthened Rural Economies and Communities – one of the NSOs of the NPF.
+As part of Project Ireland 2040, the Government has committed to providing an additional €1 billion for a new Rural Regeneration and Development Fund80 over the period 2019 to 2027. The Fund provides investment to support rural renewal for suitable projects in towns and villages with a population of less than 10,000, and outlying areas. It is administered by the Department of Rural and Community Development. This Fund aims to support sustainable community and economic development in rural Ireland, including through regenerating smaller towns and villages and encouraging entrepreneurship and innovation to support job creation in rural areas. It will be a key instrument to support the objectives of the National Planning Framework, and in particular to achieve Strengthened Rural Economies and Communities – one of the NSOs of the NPF.
 
 The Disruptive Technology Innovation Fund (DTIF) is a significant new initiative which aims to support Ireland's innovation ecosystem and to drive collaboration between public bodies, research, SMEs and industry. The DTIF is a competitive challenge-based fund for the development, deployment and commercialisation of innovative technology solutions to a broad range of challenge areas including health, services, energy and food and to achieve the NSOs of the NPF.
 
@@ -5327,7 +5327,7 @@ The Fund will support ambitious and strategic projects which contribute to susta
 
 #### Climate Action Fund
 
-The Climate Action Fund<sup>81</sup>, under the Department of Communications, Climate Action and Environment, aims to support initiatives that contribute to the achievement of Ireland's climate and energy targets which will leverage investment by public and private bodies. The Fund has an allocation of at least €500m over the period to 2027 and offers the potential for innovative interventions which, in the absence of support from the Fund, would not otherwise be developed.
+The Climate Action Fund81, under the Department of Communications, Climate Action and Environment, aims to support initiatives that contribute to the achievement of Ireland's climate and energy targets which will leverage investment by public and private bodies. The Fund has an allocation of at least €500m over the period to 2027 and offers the potential for innovative interventions which, in the absence of support from the Fund, would not otherwise be developed.
 
 The Climate Action Fund is planned to have a wide-ranging scope supporting projects that can contribute to Ireland's climate and energy targets and wider Government policy priorities, including the development of innovative and scalable solutions, projects that generate wider socio-economic benefits and leverage non-exchequer sourced investment.
 

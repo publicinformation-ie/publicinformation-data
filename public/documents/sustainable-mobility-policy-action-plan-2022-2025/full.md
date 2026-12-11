@@ -132,19 +132,6 @@ National Sustainable Mobility Policy
 
 ![](assets/p001-f02.webp)
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
 ## People Focused Mobility
 
 ### People Focused Mobility
@@ -343,18 +330,5 @@ SPSV Small public service vehicle
 TII Transport Infrastructure Ireland
 
 20
-
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 
 ![](assets/p024-f01.webp)

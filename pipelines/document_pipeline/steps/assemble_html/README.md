@@ -21,10 +21,11 @@ For each document, in order:
 2. Checks that the converter's `page_count` equals `extract_pages`'s (`PageCountMismatch`, meaning a stale conversion).
 3. Labels OCR pages: a page the converter OCR'd whose text layer holds fewer than `ocr_declaration_min_words` words, and which is not listed under `ocr_pages`, is `UndeclaredOcrPage`. Declared pages are cross-checked the other way. OCR on a page that already has a real text layer is expected converter behaviour (Marker runs its recogniser on many typeset pages), is not an error, and is still recorded in the document's `ocr_pages`. A document whose `documents.yml` entry sets `converter_options: {force_ocr: true}` is OCR'd on every page by declaration: every page is treated as an OCR page, the per-page declarations and their cross-checks are skipped, and the document is exempt from the text-recall guard (its text layer is not the text that is published).
 4. Cuts blocks into sections. Blocks are ordered by (page, top y). Each goes to the last structure node whose start is at or before it, within `tolerance_pt`. Near each node start the first heading block whose normalised text matches the node title becomes the cut and is dropped. With no match the cut is positional and `BoundaryUnmatched` is logged. A section left with nothing under its matched heading keeps that heading as its body (`HeadingOnlySection`). Page headers and footers are furniture and are excluded. Content before the first boundary becomes a synthetic `front-matter` section.
-5. Renders each section through the `nh3` allowlist, adding `data-page` and `data-ocr`. Image ids are `p{page:03d}-f{n:02d}` in reading order; graphic pages use `-g01`.
+5. Renders each section through the `nh3` allowlist, adding `data-page` and `data-ocr`. Image ids are `p{page:03d}-f{n:02d}` in reading order; graphic pages use `-g01`. While rendering, conservative semantic cleanup runs (each event logged, counts in the record's `html_cleanup`): top-level paragraphs with no text and tables with no cell text are dropped (`EmptyArtefactRemoved`); double-escaped paired inline markup (`&lt;sup&gt;…&lt;/sup&gt;` as literal text, for `sup`/`sub`/`em`/`strong` only, tag-free content) becomes real elements (`EscapedMarkupRepaired`); a same-page paragraph beginning `Table <number>` immediately before a table binds as that table's `<caption>` (`CaptionBound`). Ambiguous cases are left untouched; floating fragments are never re-attached and tables are never merged.
 6. Checks coverage: every page must contribute a non-furniture block, a matched heading or a graphic page to some section.
 7. Checks text recall per page: the share of text-layer words (minus furniture bands and repeated running heads/footers, minus text inside a figure the converter kept as an image, and excluding graphic and OCR pages) found in the published HTML, compared as a multiset after casefold, ligature repair and de-hyphenation. A running head or footer counts as furniture when its line sits wholly in the top or bottom 15% of the page and its text (digits removed) repeats on at least three pages at the same height, so a converter that drops one without flagging it does not create false text loss on every page. Words inside an image-bearing block are in the published figure even though they are not selectable; excluding them stops every labelled chart from reading as text loss.
-8. Replaces `bundles/<doc_slug>/` entirely (never leaves stale files), writing section HTML and WebP assets.
+8. Checks image coverage per page (`image_coverage.py`): embedded raster placements from `extract_pages`, deduplicated by xref, must be accounted for by a converter image on the page, a non-furniture text/table block covering >=80% of the image bbox, a declared graphic page, or an `accepted_image_loss` override. Decorative repeats (same xref on many pages, small) and full-page scans are excluded; graphic, OCR and furniture pages are exempt. A page with many drawings and a `Figure <number>` caption starting a text span, but no converter table block and no image, logs `ImageLoss` as a vector figure. See the audit that chose these thresholds (`openspec/changes/document-html-cleanup/image-audit.md`).
+9. Replaces `bundles/<doc_slug>/` entirely (never leaves stale files), writing section HTML and WebP assets.
 
 Every blocking error sets `publishable: false` and `publish_bundles` skips that document. No error aborts the run. An unexpected exception in one document becomes `AssembleHtmlFailed` and does not stop the others.
 
@@ -60,7 +61,10 @@ bundles/<doc_slug>/
   ],
   "furniture_pages": [3],
   "coverage": {"covered": [1, 2, 4], "gaps": [], "overlaps": [],
-               "accepted_text_loss": [{"page": 88, "reason": "...", "recall": 0.91}]},
+               "accepted_text_loss": [{"page": 88, "reason": "...", "recall": 0.91}],
+               "accepted_image_loss": [{"page": 93, "reason": "...", "xrefs": [], "vector": true}]},
+  "html_cleanup": {"empty_paragraphs": 12, "empty_tables": 0,
+                   "escaped_markup_repairs": 3, "captions_bound": 5},
   "graphic_pages": [40],
   "ocr_pages": [6],
   "recall": {"5": 0.99, "6": 1.0},
@@ -87,6 +91,12 @@ bundles/<doc_slug>/
 | `recall_missing_words` | 30 | Cap on missing words listed in a `TextLoss` context |
 | `ocr_declaration_min_words` | 50 | An OCR'd page whose text layer holds fewer words than this needs an `ocr_pages` declaration; at or above it, OCR on the page is expected converter behaviour |
 | `furniture_margin_pt` | 3.0 | Margin around furniture boxes when removing their text from the reference |
+| `image_min_fraction` | 0.01 | An embedded image counts as significant (for `ImageLoss`) when its largest placement covers at least this share of the page |
+| `image_repeat_pages` | 10 | An xref placed on at least this many pages is a decorative repeat candidate |
+| `image_repeat_max_fraction` | 0.02 | ...provided its largest placement stays below this share of the page |
+| `image_full_page_fraction` | 0.75 | An image covering at least this share of the page is a scan, not a lost figure |
+| `image_min_side_fraction` | 0.02 | A placement thinner than this share of the page width or height is a design spine/rule, not a figure |
+| `vector_min_drawings` | 50 | Minimum vector drawings on a page for the vector-figure `ImageLoss` signal (also requires a `Figure <number>` caption) |
 
 ## override.json
 
@@ -101,6 +111,9 @@ Hand-authored, never written by automation. It holds reviewed exceptions only; e
     ],
     "accepted_text_loss": [
       {"page": 88, "reason": "Decorative map labels in the text layer; reviewed against the PDF, nothing readable is missing"}
+    ],
+    "accepted_image_loss": [
+      {"page": 131, "reason": "Vector map: labels survive as text, figure itself not extractable; reviewed against the PDF"}
     ]
   }
 }
@@ -109,6 +122,7 @@ Hand-authored, never written by automation. It holds reviewed exceptions only; e
 - `furniture_pages`: pages a human has confirmed carry only furniture (a blank page, a chapter-divider design page, a back cover). Entries are `{"page": N, "reason": "..."}`; a bare page number is also accepted. A coverage gap on a listed page is moved to `furniture_pages` and stops blocking. If the page is in fact covered, `StaleFurnitureOverride` is logged.
 - `accepted_text_loss`: pages whose recall is below threshold after review. Each needs a `reason`. The `TextLoss` entry stays in `errors.json` with `accepted: true` and no longer blocks; the page, reason and recall are published in the record's `coverage.accepted_text_loss`. If the page has no loss now, `StaleAcceptedTextLoss` is logged.
 - `accepted_ocr_pages`: pages the converter OCR'd although their text layer is legitimately sparse (a short contents page, for example), reviewed and accepted without an `ocr_pages` declaration. Each needs a `reason`; the page stops blocking and is published in `coverage.accepted_ocr_pages`. If the page is now declared, not OCR'd, or has a usable text layer, `StaleAcceptedOcrPage` is logged.
+- `accepted_image_loss`: pages whose embedded/vector figure content is unaccounted for after review (a decorative divider photo with its text complete, a vector map whose labels survive as text). Each needs a `reason`; the `ImageLoss` entry stays in `errors.json` with `accepted: true` and no longer blocks; the page, reason, xrefs and vector flag are published in the record's (and `meta.json`'s) `coverage.accepted_image_loss`. If the page has no loss now, `StaleAcceptedImageLoss` is logged.
 
 Image-only pages are not fixed here: list them under `ocr_pages` (or `graphic_pages`) in `documents.yml`.
 
@@ -120,6 +134,7 @@ Logged to `errors.json`. Entries for documents this run does not touch are kept;
 |---|---|---|---|
 | `CoverageGap` | Yes | A page contributes no content to any section (furniture only, no blocks at all, or a declared OCR page that returned no text). Context carries `ocr_declared` for the last case. | Check the page against the PDF. If it really is furniture, list it under `furniture_pages`. If content was lost, fix `detect_structure` or the conversion. An empty OCR page may need a different `ocr_pages` declaration. |
 | `TextLoss` | Yes, unless `context.accepted` | Word recall on a page is below `recall_threshold`. Context has `recall`, `threshold` and `missing_words`. | Compare the page with the PDF. If text is genuinely missing, fix the conversion. If the loss is harmless, add the page to `accepted_text_loss` with a reason. |
+| `ImageLoss` | Yes, unless `context.accepted` | Embedded image(s) or a captioned vector figure on a page are accounted for by no converter image, text/table block or graphic page. Context has `xrefs`, `vector`, `drawings`. | Compare the page with the PDF. If a real figure was missed, consider a `graphic_pages` declaration or a converter fix; if the imagery is decorative or its content survives as text, add the page to `accepted_image_loss` with a reason. |
 | `UndeclaredOcrPage` | Yes | The converter OCR'd a page whose text layer holds fewer than `ocr_declaration_min_words` words and that is neither listed under `ocr_pages` nor accepted under `accepted_ocr_pages`. | Review the page, then list it under `ocr_pages` in `documents.yml`, or accept it under `accepted_ocr_pages` if the sparse text layer is legitimate. |
 | `PageCountMismatch` | Yes | The converter's page count differs from `extract_pages`'s; the conversion is stale or from another PDF. | Re-run `convert_pdfs` for the document (the cache key is the source sha256, so check the PDF is current). |
 | `ConversionMissing` | Yes (upstream) | `convert_pdfs` has no record for the document. | Check `convert_pdfs/errors.json`, fix, and re-run. Retried automatically. |
@@ -134,6 +149,10 @@ Logged to `errors.json`. Entries for documents this run does not touch are kept;
 | `HeadingOnlySection` | No | A section has a matched heading and nothing under it; it was written with the heading only. | Check the PDF if text is expected: two-column ordering can publish a section's body under its neighbour, and this entry cannot tell that apart. |
 | `StaleFurnitureOverride` | No | `override.json` lists a furniture page that is covered or out of range. | Remove the entry. |
 | `StaleAcceptedTextLoss` | No | `override.json` accepts a text loss on a page that has none now. | Remove the entry. |
+| `StaleAcceptedImageLoss` | No | `override.json` accepts an image loss on a page that has none now. | Remove the entry. |
+| `EmptyArtefactRemoved` | No | An empty top-level paragraph or text-less table was dropped while rendering. Context has `section`, `page`, `artefact` (`paragraph`/`table`), `count`. | Informational. Count from the record's `html_cleanup`. |
+| `EscapedMarkupRepaired` | No | Double-escaped paired inline markup was turned into real elements while rendering. Context has `section`, `page`, `count`. | Informational. |
+| `CaptionBound` | No | A `Table <number>` paragraph was bound into its table as `<caption>`. Context has `section`, `page`, `count`. | Informational; spot-check bindings in the corpus report. |
 | `DeclaredOcrPageNotOcred` | No | `ocr_pages` lists a page the converter did not OCR. | Review the declaration; the page may have a text layer. |
 | `StaleAcceptedOcrPage` | No | `accepted_ocr_pages` names a page that is declared, not OCR'd, or now has a usable text layer. | Remove the entry. |
 | `OcrPageNotScanned` | No | `ocr_pages` lists a page that does not exist, or one the converter did not OCR that has a real text layer. | Fix or remove the declaration in `documents.yml`. |

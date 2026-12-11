@@ -743,7 +743,7 @@ As set out in Figure 2.1, this decrease in total emissions relative to 2021 was 
 
 Agriculture is our largest source of emissions, representing 34.3% of total national GHG emissions. In 2022, agriculture emissions fell by 1.2%, largely due to reductions in chemical nitrogen fertiliser use, contributed to by increased prices due to the Russian invasion of Ukraine. The reduction in emissions achieved through the reduction in chemical nitrogen fertiliser use was partly offset by an increase in emissions from enteric fermentation (see chapter 16).
 
-The transport, electricity (primarily power generation), LULUCF and built environment (residential)<sup>4</sup> sectors respectively represent 17.1%, 14.4%, 10.7% and 9.7% of total emissions. Electricity emissions fell by 1.9% due to an increase in renewable electricity generation, coupled with a reduction in the use of coal, oil and peat generation. Built environment (residential) emissions fell by 12.7% in 2022 due to the impact of higher fuel prices, enhanced regulation of solid fuel use, and milder weather. Although in the transport sector, the fastest growing source of emissions over the past three decades, emissions increased by 6% as the rebound from COVID-19 restrictions continued, they remained 4.6% below pre-COVID levels. The main source of LULUCF emissions, which fell by 0.5% in 2022, is from grasslands on organic soils that have been drained for agricultural production.
+The transport, electricity (primarily power generation), LULUCF and built environment (residential)4 sectors respectively represent 17.1%, 14.4%, 10.7% and 9.7% of total emissions. Electricity emissions fell by 1.9% due to an increase in renewable electricity generation, coupled with a reduction in the use of coal, oil and peat generation. Built environment (residential) emissions fell by 12.7% in 2022 due to the impact of higher fuel prices, enhanced regulation of solid fuel use, and milder weather. Although in the transport sector, the fastest growing source of emissions over the past three decades, emissions increased by 6% as the rebound from COVID-19 restrictions continued, they remained 4.6% below pre-COVID levels. The main source of LULUCF emissions, which fell by 0.5% in 2022, is from grasslands on organic soils that have been drained for agricultural production.
 
 4 Chapter 15 'Built Environment' comprises both the 'Residential' and 'Commercial' elements of the Built Environment sector.
 
@@ -5280,7 +5280,7 @@ The 2018 baseline emissions for LULUCF have been refined each year since the car
 
 ![Figure 17.2 - Recent fluxes in the LULUCF baseline 121](assets/p303-f01.webp)
 
-Refinements to the inventory for all categories are a feature of the international monitoring and reporting process. Countries must improve their data collection and reporting and move away from "book values" to more refined and site-specific values gathered through research, mapping and data improvements (see Figure 17.3). For each refinement there is a need to recalculate the emissions reported all the way back to 1990, to ensure that we are comparing like with like. LULUCF is starting from a lower base and has further to travel than the other more generic fossil fuel-based sectors. Inventory refinements will continue until at least the end of the decade. Upcoming anticipated changes include revisions to the drainage status and associated emissions factors for grassland on peat soils in response to recent research<sup>122</sup>.
+Refinements to the inventory for all categories are a feature of the international monitoring and reporting process. Countries must improve their data collection and reporting and move away from "book values" to more refined and site-specific values gathered through research, mapping and data improvements (see Figure 17.3). For each refinement there is a need to recalculate the emissions reported all the way back to 1990, to ensure that we are comparing like with like. LULUCF is starting from a lower base and has further to travel than the other more generic fossil fuel-based sectors. Inventory refinements will continue until at least the end of the decade. Upcoming anticipated changes include revisions to the drainage status and associated emissions factors for grassland on peat soils in response to recent research122.
 
 121 Environmental Protection Agency, National Inventory Reports (2021, 2022, 2023)
 
@@ -6817,7 +6817,7 @@ Table 23.1 – Adaptation Sectors at National Level and Lead Department149
 | Water Services Infrastructure |  |
 | Public Health | Health | Department of Health |
 
-The completed sectoral plans<sup>150</sup> describe and assess the extent of the risks presented by climate change to a sector, and present contingency plans to address these risks and ensure climate resilience. They include actions to mainstream adaptation into policy and administration at sectoral level to improve the resilience of existing and planned critical infrastructure, systems and procedures, to the effects and variability of climate change, as well as to improve cooperation and coherence within and across sectors.
+The completed sectoral plans150 describe and assess the extent of the risks presented by climate change to a sector, and present contingency plans to address these risks and ensure climate resilience. They include actions to mainstream adaptation into policy and administration at sectoral level to improve the resilience of existing and planned critical infrastructure, systems and procedures, to the effects and variability of climate change, as well as to improve cooperation and coherence within and across sectors.
 
 150 gov.ie - Sectoral Adaptation Planning (www.gov.ie)
 
@@ -6962,13 +6962,13 @@ The actions in Table 22.2 below will be undertaken in support of Government poli
 ![](assets/p403-f01.webp)
 
 EPA With Additional Measures
-Indicative CAP23 pathway<sup>2</sup>
+Indicative CAP23 pathway2
 
 Gap between EPA WAM and indicative CAP23 pathway
 
-2021-25: +3.7 Mt CO<sub>2</sub>e
+2021-25: +3.7 Mt CO2e
 
-2026-30: +8.1 Mt CO<sub>2</sub>e
+2026-30: +8.1 Mt CO2e
 
 ![](assets/p403-f02.webp)
 ![](assets/p403-f03.webp)
@@ -6990,13 +6990,13 @@ Actual abatement
 Actual emissions Annualised SECs 1
 
 EPA With Additional Measures
-Indicative CAP23 pathway<sup>2</sup>
+Indicative CAP23 pathway2
 
 Gap between EPA WAM and indicative CAP23 pathway
 
-2021-25: +2.9 Mt CO<sub>2</sub>e
+2021-25: +2.9 Mt CO2e
 
-2026-30: +8.7 Mt CO<sub>2</sub>e
+2026-30: +8.7 Mt CO2e
 
 ![](assets/p405-f01.webp)
 ![](assets/p405-f02.webp)
@@ -7011,18 +7011,18 @@ Actual abatement 2018-22, p.a.: -3.7%
 
 ![1. SEC = Sectoral Emissions Ceiling. Based on an even distribution of emissions within each budget. | 2. Indicative pathw Source: DECC Climate Action Plan 2023, EPA: Ireland's Greenhouse Gas Emissions Projections. June 2023.](assets/p406-f01.webp)
 
-Actual emissions Annualised SECs <sup>1</sup>
+Actual emissions Annualised SECs 1
 
 EPA With Additional Measures
-Indicative CAP23 pathway<sup>2</sup>
+Indicative CAP23 pathway2
 
 Gap between EPA WAM and indicative CAP23 pathway
 
-2021-25: -0.8 Mt CO<sub>2</sub>e
+2021-25: -0.8 Mt CO2e
 
-2026-30: -1.2 Mt CO<sub>2</sub>e
+2026-30: -1.2 Mt CO2e
 
-29 MtCO<sub>2</sub>e SEC 2026 -30: 23 MtCO<sub>2</sub>e
+29 MtCO2e SEC 2026 -30: 23 MtCO2e
 
 ![](assets/p407-f01.webp)
 
@@ -7041,15 +7041,15 @@ Actual abatement
 ![1. SEC = Sectoral Emissions Ceiling. Based on an even distribution of emissions within each budget. | 2. Indicative pathway I Source: DECC Climate Action Plan 2023, EPA: Ireland's Greenhouse Gas Emissions Projections. June 2023.](assets/p408-f01.webp)
 
 Actual emissions
-Annualised SECs <sup>1</sup>
+Annualised SECs 1
 EPA With Additional Measures
-Indicative CAP23 pathway<sup>2</sup>
+Indicative CAP23 pathway2
 
 Gap between EPA WAM and indicative CAP23 pathway
 
-2021-25: +0.3 Mt CO<sub>2</sub>e
+2021-25: +0.3 Mt CO2e
 
-2026-30: +0.3 Mt CO<sub>2</sub>e
+2026-30: +0.3 Mt CO2e
 
 ![](assets/p409-f01.webp)
 
@@ -7062,16 +7062,16 @@ pased on linear trajectory to achieve target 2025 and 2030 emissions
 ![](assets/p410-f01.webp)
 ![1. SEC = Sectoral Emissions Ceiling. Based on an even distribution of emissions within each budget. | 2. Indicative pathwas Source: DECC Climate Action Plan 2023, EPA: Ireland's Greenhouse Gas Emissions Projections. June 2023.](assets/p410-f02.webp)
 
-Actual emissions Annualised SECs <sup>1</sup>
+Actual emissions Annualised SECs 1
 
 EPA With Additional Measures
-Indicative CAP23 pathway<sup>2</sup>
+Indicative CAP23 pathway2
 
 Gap between EPA WAM and indicative CAP23 pathway
 
-2021-25: +0.9 Mt CO<sub>2</sub>e
+2021-25: +0.9 Mt CO2e
 
-2026-30: +5.3 Mt CO<sub>2</sub>e
+2026-30: +5.3 Mt CO2e
 
 ![](assets/p411-f01.webp)
 
@@ -7097,19 +7097,6 @@ Gap between EPA WAM and indicative CAP23 pathway
 ![](assets/p413-f01.webp)
 
 1. SEC = Sectoral Emissions Ceiling. Based on an even distribution of emissions within each budget. | 2. Indicative pathway based on linear trajectory to achieve target 2025 and 2030 emissions
-
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 
 ![](assets/p415-f01.webp)
 ![](assets/p416-f01.webp)

@@ -63,7 +63,8 @@ Transport Infrastructure Ireland (TII)'s remit is to secure the provision, devel
 
 The SIP provides the practical framework through which TII gives effect to its Statement of Strategy 2026–2030, translating strategic objectives into measurable, organisation-wide sustainability actions. The SIP outlines the approach to governance, targets and performance monitoring, and supports the integration of environmental, social and governance considerations across TII's activities.
 
-![](assets/p003-f02.webp)![](assets/p003-f03.webp)
+![](assets/p003-f02.webp)
+![](assets/p003-f03.webp)
 
 Through the establishment of Sustainability Principles, Sustainability Outcomes, and aligned targets and metrics, the SIP enables TII to track progress, demonstrate accountability, and provide assurance to stakeholders, while supporting the delivery of safe, resilient and sustainable transport infrastructure for Ireland. The SIP further aligns our project delivery with current national targets and legislation, ensuring we contribute to achieving national decarbonisation goals, creating sustainable transport and delivering positive social impact.
 

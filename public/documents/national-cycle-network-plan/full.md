@@ -2440,7 +2440,7 @@ A series of 1-on-1 meetings or workshops were held with engaged parties at vario
 
 ##### C.6 Public Survey Feedback
 
-The respondents to the survey cycled more frequently compared to a nationally representative sample<sup>9</sup> (as might be expected based on engagement with and promotion by cycle advocacy groups).
+The respondents to the survey cycled more frequently compared to a nationally representative sample9 (as might be expected based on engagement with and promotion by cycle advocacy groups).
 
 ![Figure C.1: Cycle Trip Frequency](assets/p117-f01.webp)
 
@@ -4752,7 +4752,7 @@ The *National Biodiversity Action Plan* (NBAP) for Ireland provides a framework 
 
 8 Department of Culture, Heritage and the Gaeltacht (DCHG) (2017). *National Biodiversity Action Plan* *2017-2021.*
 
-substantial recovery be made by 2020. This follows the European Commission *EU Biodiversity* *Strategy to 2020* and the recent 8<sup>th</sup> Environmental Action Programme to 2030, to protect biodiversity, pursing zero pollution to air water and soil, and reducing climate pressures. At the time of writing this report the NBAP for 2021-2025 has not been released.
+substantial recovery be made by 2020. This follows the European Commission *EU Biodiversity* *Strategy to 2020* and the recent 8th Environmental Action Programme to 2030, to protect biodiversity, pursing zero pollution to air water and soil, and reducing climate pressures. At the time of writing this report the NBAP for 2021-2025 has not been released.
 
 ##### 4.3.2 Designated Sites
 
@@ -4795,7 +4795,7 @@ To protect its biodiversity resources, Ireland has designated numerous sites and
 
 Under the EU Habitats Directive (92/43/EEC), Member States are obliged to undertake surveillance of the conservation status of their natural habitats and species in the Annexes and under Article 17, to report to the European Commission (EC) every six years on their status and on the implementation of the measures taken under the Directive.
 
-The 2019 submission of Ireland's *Article 17 Report*<sup>13</sup> found 15% of habitats as '*favourable*': 46% as '*inadequate*' and 39% as '*bad*'. Some of the key findings to the report include:
+The 2019 submission of Ireland's *Article 17 Report*13 found 15% of habitats as '*favourable*': 46% as '*inadequate*' and 39% as '*bad*'. Some of the key findings to the report include:
 
 - Many Irish habitats are in unfavourable status. Although there are positive actions underway, many habitats are still declining.
 - The primary perturbations to Irish habitats are from pollution of watercourses, drainage
@@ -5253,11 +5253,11 @@ This means that nearly half of the surface waterbodies in Ireland are failing to
 
 46 **Ecological status** is an expression of the structure and functioning of aquatic ecosystems associated with surface waters. 47 **Chemical Status** is a pass/fail assignment with a failure defined by a face-value exceedance of an Environmental Quality Standards (EQS) for one or more Priority Action Substances (PAS) listed in Annex X of the Water Framework Directive (WFD). 48 EPA (2021). *Water Quality in 2020, An Indicators Report.*
 
-The latest water quality assessment (2013-2018) shows that there is a continuing decline in high status waterbodies, and an increase in the number of waterbodies in poor ecological health<sup>49</sup>. The loss of high-status waterbodies has implications for the survival of certain protected species sensitive to small changes in water quality such as the freshwater pearl mussel (*Margaritifera margaritifera*)<sup>50</sup>.
+The latest water quality assessment (2013-2018) shows that there is a continuing decline in high status waterbodies, and an increase in the number of waterbodies in poor ecological health49. The loss of high-status waterbodies has implications for the survival of certain protected species sensitive to small changes in water quality such as the freshwater pearl mussel (*Margaritifera margaritifera*)50.
 
-The number of bad status waterbodies has slightly fallen over each assessment period, but there are still 27 no. waterbodies in this category. These include nine rivers, 11 no. lakes and seven estuarine waterbodies<sup>51</sup>.
+The number of bad status waterbodies has slightly fallen over each assessment period, but there are still 27 no. waterbodies in this category. These include nine rivers, 11 no. lakes and seven estuarine waterbodies51.
 
-Groundwater quality in Ireland is good, with 92% of groundwater waterbodies having good chemical status. Waterbodies that fail to meet these objectives (38 no. waterbodies) are typically associated with historical contamination from industrial sites<sup>52</sup>.
+Groundwater quality in Ireland is good, with 92% of groundwater waterbodies having good chemical status. Waterbodies that fail to meet these objectives (38 no. waterbodies) are typically associated with historical contamination from industrial sites52.
 
 The figure below highlights the WFD River Waterbody Status for Ireland.
 
@@ -5647,17 +5647,17 @@ The SEA has considered, where relevant and / or appropriate, potential transboun
 
 The second State of the Environment Report for Northern Ireland (2013) - *From Evidence to Opportunity* provides a five-year update and commentary on various indicators across a number of themes to provide an evidence-based assessment of the state of the environment.
 
-The *Northern Ireland Environmental Statistics Report* (May 2022)<sup>75</sup> provides an annual update to the figures and provides further information around the trends outlined in the State of the Environment Report for Northern Ireland.
+The *Northern Ireland Environmental Statistics Report* (May 2022)75 provides an annual update to the figures and provides further information around the trends outlined in the State of the Environment Report for Northern Ireland.
 
-The geographical area of Northern Ireland totals 14,150 km<sup>2</sup>, which is approximately 12% of the land area of the island of Ireland and less than 6% of the UK<sup>76</sup>. Northern Ireland has a territorial sea area of 7,189 km<sup>2</sup>. Both the land and marine environments contain a wide variety and diversity of natural and historic features which influence human activities and opportunities<sup>77</sup>.
+The geographical area of Northern Ireland totals 14,150 km2, which is approximately 12% of the land area of the island of Ireland and less than 6% of the UK76. Northern Ireland has a territorial sea area of 7,189 km2. Both the land and marine environments contain a wide variety and diversity of natural and historic features which influence human activities and opportunities77.
 
-Air quality continues to improve, water quality has benefitted substantially from improved effluent controls, however in other areas, such as reversing the decline in biodiversity and meeting key objectives for landscapes, habitats for example, significant challenges remain<sup>78</sup>.
+Air quality continues to improve, water quality has benefitted substantially from improved effluent controls, however in other areas, such as reversing the decline in biodiversity and meeting key objectives for landscapes, habitats for example, significant challenges remain78.
 
 The key issues relating to the NCN Plan are similar to those outlined under each theme in the previous sections but are primarily related to the environment in Northern Ireland in close proximity to the border. **Table 4.3** presents a summary of the baseline environment in Northern Ireland
 
 **Table 4.3: Northern Ireland Baseline Environment**
 
-##### SEA Theme Baseline Summarv<sup>79 80</sup>
+##### SEA Theme Baseline Summarv79 80
 
 - There are 58 SACs. 16 SPAs and 20 Ramsar sites in Northern Ireland.
 - Some designations in the Republic of Ireland, such as Carlingford Lough SPA and Carlingford Shore SAC and Lough Melvin SAC, extend into Northern Ireland and as such present potential for transboundary effects.
@@ -8417,7 +8417,7 @@ Environmental considerations were integrated into the NCN Plan through:
 
 - Responses to consultation.
 - Communication of environmental sensitivities throughout the SEA process.
-- Appropriate Assessment<sup>2</sup>.
+- Appropriate Assessment2.
 - Consideration of alternatives.
 - Integration of individual measures into the NCN Plan (i.e., SEA and AA).
 
@@ -8434,9 +8434,9 @@ The 'environmental authorities' identified by the SEA Regulations, were issued t
 
 As the NCN Plan has the potential to affect the environment in Northern Ireland, transboundary consultation was also undertaken with the main environmental authority in Northern Ireland:
 
-• Department of Agriculture, Environment and Rural Affairs (DAERA): Northern Ireland Environment Agency (NIEA)<sup>3</sup>.
+• Department of Agriculture, Environment and Rural Affairs (DAERA): Northern Ireland Environment Agency (NIEA)3.
 
-The Draft NCN Plan and SEA Environmental Report were made available for consultation, alongside consultation on the draft NCN Plan<sup>4</sup>. The SEA environmental authorities, as well as
+The Draft NCN Plan and SEA Environmental Report were made available for consultation, alongside consultation on the draft NCN Plan4. The SEA environmental authorities, as well as
 
 &lt;sup>2</sup> A Stage 2 Appropriate Assessment (AA) has been undertaken alongside the preparation of the Plan.
 
@@ -9626,18 +9626,6 @@ Plate 1. Generalised model of traffic contribution to concentrations of pollutan
 2.3 A series of rulings of the Court of Justice of the European Union (CJEU) are relevant and are considered throughout this document. These rulings and their implications for this Appropriate Assessment are summarised in Table 2.
 
 **Table 2. Case law relevant to the Appropriate Assessment of the Proposed National Cycle Network Plan**
-
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 
 **Case** **Ruling** **Relevance to the AA of the Proposed National**  **Cycle Network Plan**
 
@@ -22263,14 +22251,17 @@ Prepared for: Transport Infrastructure Ireland AECOM
 #### **Appendix D** **European Sites and NCN Corridors**
 
 ![](assets/p1101-f01.webp)
-![](assets/p1102-f01.webp)![](assets/p1103-f01.webp)
+![](assets/p1102-f01.webp)
+![](assets/p1103-f01.webp)
 ![](assets/p1103-f02.webp)
 ![](assets/p1104-f01.webp)
 ![](assets/p1104-f02.webp)
-![](assets/p1105-f01.webp)![](assets/p1106-f01.webp)
+![](assets/p1105-f01.webp)
+![](assets/p1106-f01.webp)
 ![](assets/p1106-f02.webp)
 ![](assets/p1107-f01.webp)
-![](assets/p1107-f02.webp)![](assets/p1107-f03.webp)
+![](assets/p1107-f02.webp)
+![](assets/p1107-f03.webp)
 
 2 Leeson Lane, Dublin, D02 TR60
 

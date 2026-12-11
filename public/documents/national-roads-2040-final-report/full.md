@@ -511,7 +511,7 @@ The NR2040 strategy has been developed in accordance with the OECD recommendatio
 
 *Pages 20–20*
 
-The National Ports Policy, published in 2013 <sup>2</sup> by the Department of Transport, Tourism and Sport, establishes a broad set of principles to serve as the foundation for a policy framework that enables the port sector to grow in a sustainable way. The policies's primary objective is to promote a competitive and effective market for maritime transport services. The framework supports future decisions on port restructuring, designed in light of the economic issues that Ireland was facing at the time.
+The National Ports Policy, published in 2013 2 by the Department of Transport, Tourism and Sport, establishes a broad set of principles to serve as the foundation for a policy framework that enables the port sector to grow in a sustainable way. The policies's primary objective is to promote a competitive and effective market for maritime transport services. The framework supports future decisions on port restructuring, designed in light of the economic issues that Ireland was facing at the time.
 
 To ensure that the ports sector continues to expand sustainably, the connection between the port sector and the planning and development system is crucial.
 
@@ -664,9 +664,9 @@ Demographic and employment growth pose a significant challenge in the effort to 
 
 #### Adherence to Ireland's decarbonisation goals poses a significant challenge for the road transport sector, including the National Roads network
 
-Ireland's Climate Action Plan has set an overall Greenhouse Gas (GHG) emissions reduction target of 51 percent by 2030, compared with 2018, and climate neutrality by 2050. In July 2022, the Government announced sectoral emissions ceilings where the overall target of 51 percent reduction by 2030 can only be met depending on the success of each sector of the Irish economy (electricity, transport, buildings, industry, and agriculture) meeting their individual ceiling targets. The transport sector's ceiling for GHG emissions till 2030 was set to 6 Mega tonne CO2 equivalent<sup>5</sup>.
+Ireland's Climate Action Plan has set an overall Greenhouse Gas (GHG) emissions reduction target of 51 percent by 2030, compared with 2018, and climate neutrality by 2050. In July 2022, the Government announced sectoral emissions ceilings where the overall target of 51 percent reduction by 2030 can only be met depending on the success of each sector of the Irish economy (electricity, transport, buildings, industry, and agriculture) meeting their individual ceiling targets. The transport sector's ceiling for GHG emissions till 2030 was set to 6 Mega tonne CO2 equivalent5.
 
-The transport sector must play a significant role in this reduction, with a specific 42 percent - 51 percent target reduction by 2030. In 2020, road transport GHG emissions made up 94 percent of transport emissions in Ireland<sup>6</sup>. Especially concerning is the evidence that lockdown measures in response to the COVID-19 pandemic in 2020 resulted in a 16 percent decrease in transport emissions, compared to 2019<sup>7</sup> TII traffic counts showing that 2021 travel trends largely returned to 2019 pre-Covid levels<sup>8</sup>. Emissions from the sector are estimated to reduce to 39 percent below 2018 levels by 2030 if additional measures in plans and policies are implemented, including significant EV share by 2030 and measures to support more sustainable transport<sup>9</sup>.
+The transport sector must play a significant role in this reduction, with a specific 42 percent - 51 percent target reduction by 2030. In 2020, road transport GHG emissions made up 94 percent of transport emissions in Ireland6. Especially concerning is the evidence that lockdown measures in response to the COVID-19 pandemic in 2020 resulted in a 16 percent decrease in transport emissions, compared to 20197 TII traffic counts showing that 2021 travel trends largely returned to 2019 pre-Covid levels8. Emissions from the sector are estimated to reduce to 39 percent below 2018 levels by 2030 if additional measures in plans and policies are implemented, including significant EV share by 2030 and measures to support more sustainable transport9.
 
 5 Source: Department of the Taoiseach, 2022; gov.ie, 'Government announces sectoral emissions ceilings, setting Ireland on a pathway to turn the tide on climate change'
 
@@ -1411,13 +1411,13 @@ The enhanced regional and rural connectivity investment priority encapsulates th
 
 #### **5.4.1 National Primary Network**
 
-The NPF, under NSO2, highlights the need to improve accessibility to the South, North-West and North-East<sup>20</sup>; and identifies sections of the National Roads network that are prioritised for improvement.
+The NPF, under NSO2, highlights the need to improve accessibility to the South, North-West and North-East20; and identifies sections of the National Roads network that are prioritised for improvement.
 
 #### 5.4.1.1 Inter Urban Connectivity
 
 The NPF, under NSO-2, aims to reduce journey times between the five cities (Dublin, Cork, Galway, Limerick, and Waterford) and five centres of scale, Sligo, Letterkenny, Dundalk, Drogheda and Athlone. The NPF set a target for an average inter-urban speed of 90kph. Most of the inter-urban road travel on the existing motorway and dual carriageway network currently achieves or exceeds this target. On the existing motorway and dual carriageway network, the focus of investment will be on protection, renewal along with the provision of enhanced facilities for public transport on the approaches to cities.
 
-Tll analysis, using its National Transport Model<sup>21</sup>, has identified National Roads corridors where this target is not currently achieved and where additional interventions would support the achievement of an average inter-urban speed of approximately 90 kph, between the five cities and five centres of scale. These corridors are mainly National Primary roads as shown in Figure 5.3.
+Tll analysis, using its National Transport Model21, has identified National Roads corridors where this target is not currently achieved and where additional interventions would support the achievement of an average inter-urban speed of approximately 90 kph, between the five cities and five centres of scale. These corridors are mainly National Primary roads as shown in Figure 5.3.
 
 20 National Investment Framework for Transport in Ireland (December 2021), p. 38.
 

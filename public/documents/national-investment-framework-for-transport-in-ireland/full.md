@@ -14,19 +14,6 @@ National Investment Framework for Transport in Ireland
 
 ![](assets/p001-f02.webp)
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
 #### Table of Contents
 
 | List of Figures | 4 |
@@ -531,7 +518,7 @@ From comprising around a third of all land transport expenditure in the mid-2000
 
 is set to continue, with the revised NDP stating that prioritisation of projects will be in line with the Programme for Government commitment that investment in new public transport and new roads will be at a ratio of 2:1. It is also worth noting that investing in roads supports bus-based transport, which is the predominant mode of public transport in much of the country.
 
-measure also peaked in 2008, at 2.23%, before declining steeply to just 0.64% in 2013. Under the revised NDP, gross investment in transport will increase in the next five years, but still fall short of historical levels as a share of GNI\*, with projected investment ranging between 1.00% and 1.15% between 2021 and 2025. Figure 4 shows the annual capital allocation for transport between 2021 and 2025 as set out in the revised NDP.<sup>3</sup>
+measure also peaked in 2008, at 2.23%, before declining steeply to just 0.64% in 2013. Under the revised NDP, gross investment in transport will increase in the next five years, but still fall short of historical levels as a share of GNI\*, with projected investment ranging between 1.00% and 1.15% between 2021 and 2025. Figure 4 shows the annual capital allocation for transport between 2021 and 2025 as set out in the revised NDP.3
 
 While the NDP 2018-2027 represented a step change in public capital investment, which has since been maintained by the NDP 2021-2030, it is nevertheless important to note that as a share of national income investment in transport will be below historical levels in the coming years. Taking a long-run average, between 1953 and 2011 an estimated 1.13% of GDP was invested in land transport annually—though this average disguises the peaks and troughs which occurred over that period. The most significant of these peaks took place between 1999 and 2011, when land transport investment averaged 1.44% of GDP annually, reaching 1.86% in 2008.
 

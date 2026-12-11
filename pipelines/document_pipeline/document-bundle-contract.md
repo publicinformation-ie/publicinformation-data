@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-10
 **Status:** Authoritative. Both repos plan against this file. Current contract
-version: **2.0.0** (2026-12-01).
+version: **3.0.0** (2026-12-11). Earlier versions are in section 8.
 **Producer:** `publicinformation-data`, `pipelines/document_pipeline/steps/publish_bundles/`
 **Consumer:** `publicinformation-web`, a new `scripts/seed/documents.ts` stage
 
@@ -65,7 +65,7 @@ fail to build.
 
 ```json
 {
-  "version": "2.0.0",
+  "version": "3.0.0",
   "generated_at": "2026-08-10T09:14:22Z",
   "documents": [
     {
@@ -126,13 +126,21 @@ meta.json
 llms.txt
 full.html
 full.md
+style.css
 sections/<chapter-slug>/<section-slug>.html
 assets/<asset-id>.webp
 ```
 
-A bundle contains these files and nothing else. In particular a 2.0.0 bundle has
+A bundle contains these files and nothing else. In particular a 3.0.0 bundle has
 **no** `sections/**/*.md`; every section file listed in `meta.json` ends in
-`.html` and exists in the bundle.
+`.html` and exists in the bundle, and `style.css` exists at the bundle root.
+
+- `style.css` is the standard stylesheet for document HTML: one deterministic
+  file, element selectors only (section fragments carry no classes), giving
+  every element of the section subset a consistent default presentation
+  (spacing, table borders/margins, figure sizing). The same rules are embedded
+  in `full.html`. It is published inside the bundle only (not loose); loose
+  `full.html` is standalone via the embedded copy.
 
 - Paths inside the tar are **relative, with no leading `./` and no parent
   traversal**. The consumer must still reject any entry containing `..` or an
@@ -190,7 +198,8 @@ title, order and pages live.
     "gaps": [],
     "overlaps": [],
     "furniture_pages": [],
-    "accepted_text_loss": []
+    "accepted_text_loss": [],
+    "accepted_image_loss": []
   }
 }
 ```
@@ -208,6 +217,7 @@ across the whole document without parsing slugs. Chapters use `* 100 + 0`.
 | section `ocr_pages` | Present only when any of the section's pages were machine-read (OCR). Sorted 1-based page numbers. Omitted otherwise. |
 | `coverage.furniture_pages` | Pages whose only converter blocks were running headers or footers, listed by the assembly override as furniture. |
 | `coverage.accepted_text_loss` | Pages that failed the text recall guard, were reviewed, and were accepted by a curator in the assembly override. Empty for most documents. |
+| `coverage.accepted_image_loss` | (3.0.0) Pages whose embedded/vector figure content failed the image-coverage guard, were reviewed, and were accepted by a curator in the assembly override (`{page, reason, xrefs, vector}`). Empty for most documents. |
 
 Unchanged from 1.x: `slug`, `title`, `order`, `source_pages`, `word_count`, the
 `chapters` tree and `coverage.page_count`/`gaps`/`overlaps`.
@@ -220,7 +230,12 @@ body — a converter heading that matches the section title at its start is drop
 and the title lives in `meta.json`. The one exception: a section with nothing
 under its heading keeps that heading as its only content. The web repo should write its renderer against
 exactly this subset; everything else has been removed by an allowlist sanitiser
-before writing.
+before writing. Two further rendering rules: a section contains no paragraph
+with no text and no table with no cell text (such artefacts are dropped and
+logged during assembly), and text that is the escaped form of allowed inline
+markup (e.g. `&lt;sup&gt;`) is published as that markup. A `<caption>` appears
+only as the first child of its `table`; a same-page paragraph beginning
+`Table <number>` immediately before a table is bound as that caption.
 
 ```html
 <p data-page="94">Walking is the most accessible and equitable mode of transport…</p>
@@ -236,7 +251,7 @@ before writing.
 </table>
 ```
 
-**Allowed elements:** `h2`, `h3`, `h4`, `p`, `ul`, `ol`, `li`, `table`, `thead`,
+**Allowed elements:** `h2`, `h3`, `h4`, `p`, `ul`, `ol`, `li`, `table`, `caption`, `thead`,
 `tbody`, `tr`, `th`, `td`, `figure`, `img`, `figcaption`, `details`, `summary`,
 `em`, `strong`, `sub`, `sup`, `br`.
 
@@ -334,11 +349,16 @@ the same `bundle_sha256`.
 
 ### `full.html` and `full.md`
 
-- `full.html` is the document's sections concatenated: an `<h1>` for the
+- `full.html` (inside the bundle and loose) is a **complete standalone HTML
+  document**: doctype, `<head>` with charset, title and the standard
+  stylesheet embedded, then the body. Its body is the document's sections
+  concatenated: an `<h1>` for the
   document, an `<h2>` per chapter, then each section's title as an `<h3>`, with
   the section's own headings shifted down by two levels (`h2`→`h4`, `h3`→`h5`,
   `h4`→`h6`) so the heading hierarchy stays valid. Its allowed subset is the
   section subset plus `h1`, `h5` and `h6`; section files stay `h2`–`h4`.
+  `full.md` is still derived from the unwrapped fragment, so wrapping changes
+  presentation only.
 - `full.md` keeps its 1.x URL. It is **derived** from `full.html` by a pinned
   HTML-to-Markdown converter, not authored separately, and `llms.txt` says so.
   Its structure follows 1.x conventions (ATX headings, pipe tables where
@@ -399,6 +419,12 @@ is that the extraction is auditable against the original:
   published blocks met the configured threshold, or the page is listed in
   `coverage.accepted_text_loss` after curator review. A document with unreviewed
   text loss is not published.
+- Every page's image content is accounted for: embedded raster placements and
+  captioned vector figures are covered by a published figure asset, a declared
+  graphic page, converter text/table content, or listed in
+  `coverage.accepted_image_loss` after curator review. Decorative repeats and
+  full-page scans do not count as loss. A document with unreviewed image loss
+  is not published.
 - Every path in a section's `assets` list exists in the bundle, and every image
   `src` in a section is `assets/<asset-id>.webp` for a file in that section's
   `assets`.
@@ -449,6 +475,15 @@ OCR models are in scope: they are pinned and recorded in `meta.json` (section 4)
 
 Version history:
 
+- 3.0.0 (2026-12-11) — **breaking.** The bundle gains `style.css` (the closed
+  layout changes, so consumers enumerating members must accept it) and
+  `full.html` becomes a complete standalone document with the stylesheet
+  embedded. Section HTML may carry `<caption>` (first child of its `table`
+  only); empty paragraphs/text-less tables are no longer published (removals
+  logged), and double-escaped inline markup is repaired. `meta.json` coverage
+  gains `accepted_image_loss` (image-coverage guard alongside text recall).
+  `index.json` `version` is `"3.0.0"`. Slugs, URLs and heading-shift rules are
+  unchanged; every `bundle_sha256` changes.
 - 2.0.0 (2026-12-01) — **breaking.** Sections are HTML, not Markdown:
   `sections/<chapter>/<section>.html` replaces `.md`; frontmatter is removed
   (section metadata lives only in `meta.json`); section content is a fixed,
@@ -473,7 +508,8 @@ unexpected MAJOR rather than silently rendering a mangled site — the same post
 **Corpus comparison before publishing.** Before a converter, contract or assembly
 change is published, the data side runs a read-only report comparing candidate
 bundles with the published ones for every `documents.yml` entry, held and failed
-documents included: publishability, coverage gaps, recall per page, section and
+documents included: publishability, coverage gaps, recall per page, image
+coverage per page, empty-artefact removals per document, section and
 word counts, figure and graphic-page counts, slug changes and errors by type.
 Documents whose slug set changed are listed separately. The report writes no step
 output, bundle or `public/` file.
@@ -498,3 +534,20 @@ output, bundle or `public/` file.
 
 Rollback while the web accepts both majors is a revert of the data side's
 publish commit.
+
+**Migration notes for consumers (2.x to 3.0.0)**
+
+- Accept `version` `"3.0.0"`; expect `style.css` in every bundle and
+  `<caption>` elements in section files.
+- Apply the bundle `style.css` to document sections (site CSS layered after
+  it), or rely on the embedded copy in loose `full.html`.
+- `full.html` is now a complete document; treat everything after `<body>` as
+  the previous fragment. `full.md` is unchanged in kind (still derived from
+  the fragment).
+
+**Release order for 3.0.0** (coordinated, as for 2.0.0):
+
+1. `publicinformation-web` accepts 3.0.0, links the shipped stylesheet and
+   re-seeds.
+2. Only then does the data side publish 3.0.0 bundles to `public/documents`.
+3. Rollback is a revert of the data publish commit plus the web seed revert.

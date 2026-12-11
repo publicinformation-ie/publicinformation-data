@@ -44,6 +44,12 @@
         "page": 413,
         "reason": "Near-miss review 2026-12-02: recall 0.909 after the figure-text rule. Missing words include: epa, with, additional, ay. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
       }
+    ],
+    "accepted_image_loss": [
+      {
+        "page": 68,
+        "reason": "Vector bar chart (Figure 5.3): sector labels and EUR bn values survive as text fragments; the chart graphic is not extractable as a figure without rasterising this mixed text page. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      }
     ]
   },
   "climate-action-plan-2024-annex-of-actions": {
@@ -134,6 +140,16 @@
         "page": 242,
         "reason": "Near-miss review 2026-12-02: recall 0.937 after the figure-text rule. Missing words include: 710, 812, 1219, 1116, 1318, 2028, 1721, 1924, 2938, 2227\u2026. The maintainer reviewed the rendered page with the missing spans boxed and accepted the loss."
       }
+    ],
+    "accepted_image_loss": [
+      {
+        "page": 87,
+        "reason": "Boat photo missed by the converter (its region was classified as PageFooter furniture); the form table and text are complete. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      },
+      {
+        "page": 139,
+        "reason": "Kayak photo missed by the converter; page text complete. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      }
     ]
   },
   "cycleconnects-summary-report": {
@@ -157,6 +173,12 @@
       {
         "page": 290,
         "reason": "Only the 'Prepared for: Transport Infrastructure Ireland' credit is absent; the appendix heading 'Appendix A: Summary of Scoping Submissions' is published. Maintainer accepted 2026-12-02."
+      }
+    ],
+    "accepted_image_loss": [
+      {
+        "page": 101,
+        "reason": "The small criteria table on this page is also published as an HTML table (cell text present in the section); its embedded rendering was not extracted separately. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
       }
     ]
   },
@@ -543,6 +565,16 @@
     ],
     "furniture_pages": [
       95
+    ],
+    "accepted_image_loss": [
+      {
+        "page": 8,
+        "reason": "Blue panel (Figure 1.1) background raster not extracted as a figure; the panel's list text is published as HTML text. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      },
+      {
+        "page": 29,
+        "reason": "Blue panel (Figure 4.1) background raster not extracted as a figure; the panel's list text is published as HTML text. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      }
     ]
   },
   "rapid-build-active-travel-facilities-2023": {
@@ -570,6 +602,66 @@
       {
         "page": 1,
         "reason": "Cover: the title and date are set as cover artwork (extracted as page images); the plain-text layer declares them but the converter's text block carries only the artwork, so the word comparison reports a loss. The title is published in the front matter images. Reviewed against the PDF 2026-12-05."
+      }
+    ]
+  },
+  "climate-action-plan-2023": {
+    "accepted_image_loss": [
+      {
+        "page": 52,
+        "reason": "Raster bar chart (Figure 5.1: agreed sectoral emissions ceilings) not extracted by the converter; surrounding text complete. Held document. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      },
+      {
+        "page": 56,
+        "reason": "Raster investment chart (Figure 5.3) not extracted by the converter; values also stated in surrounding text. Held document. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      },
+      {
+        "page": 83,
+        "reason": "Raster territory map (Figure 8.1: proposed EU JTF territory) not extracted by the converter; counties named in surrounding text. Held document. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      },
+      {
+        "page": 268,
+        "reason": "Section divider graphic (Sustainable Development Goals logo page); heading text published. Held document. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      }
+    ]
+  },
+  "national-investment-framework-for-transport-in-ireland": {
+    "accepted_image_loss": [
+      {
+        "page": 22,
+        "reason": "Infographic raster (Figure 2: National Strategic Outcomes) not extracted by the converter; the outcomes are named in the surrounding prose. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      },
+      {
+        "page": 56,
+        "reason": "Lifecycle diagram raster (Figure 8: Public Spending Code project lifecycle) not extracted by the converter; surrounding text complete. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      }
+    ]
+  },
+  "nta-statement-of-strategy-2026-2030": {
+    "accepted_image_loss": [
+      {
+        "page": 6,
+        "reason": "Portrait photo missed by the converter (no converter block covers it); introduction text complete. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      }
+    ]
+  },
+  "tii-sustainability-implementation-plan-2026": {
+    "accepted_image_loss": [
+      {
+        "page": 6,
+        "reason": "Vision panel raster not extracted as a figure; panel text survives in the HTML. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      },
+      {
+        "page": 9,
+        "reason": "Policy-hierarchy diagram raster (Figure 4) not extracted by the converter; accompanying text complete. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      }
+    ]
+  },
+  "irelands-road-haulage-strategy-20222031": {
+    "accepted_image_loss": [
+      {
+        "page": 26,
+        "reason": "Revenue trade-statistics table is also published as an HTML table (cell text present in the section); its embedded rendering was not extracted separately. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
       }
     ]
   }

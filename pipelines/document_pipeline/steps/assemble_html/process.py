@@ -16,12 +16,18 @@ Gates (all set `publishable: false`; none aborts the run):
                       lists it under `furniture_pages`;
   * TextLoss          text-layer word recall below `recall_threshold`, unless
                       override.json lists the page under `accepted_text_loss`;
+  * ImageLoss         embedded/vector figure content on a page is not accounted
+                      for by a converter image, a text/table block, or a graphic
+                      page (see image_coverage.py), unless override.json lists
+                      the page under `accepted_image_loss`;
   * UndeclaredOcrPage the converter OCR'd a page not listed under `ocr_pages`;
   * upstream failures (no conversion, structure, graphic pages not rendered).
 Informational: BoundaryUnmatched, EmptySection, HeadingOnlySection,
-StaleFurnitureOverride, StaleAcceptedTextLoss, DeclaredOcrPageNotOcred, OcrPageNotScanned.
+StaleFurnitureOverride, StaleAcceptedTextLoss, DeclaredOcrPageNotOcred, OcrPageNotScanned,
+StaleAcceptedImageLoss, EmptyArtefactRemoved, EscapedMarkupRepaired, CaptionBound.
 
 override.json: {"<doc_slug>": {"accepted_text_loss": [{"page": N, "reason": "..."}],
+                               "accepted_image_loss": [{"page": N, "reason": "..."}],
                                "furniture_pages": [N, ...]}}
 """
 import argparse
@@ -43,6 +49,7 @@ from steps.assemble_html.assets import (
 from steps.assemble_html.coverage import check_coverage
 from steps.assemble_html.cut import (
     FRONT_MATTER_KEY, _chapter_node, cut_blocks, html_text)
+from steps.assemble_html.image_coverage import image_loss_pages
 from steps.assemble_html.recall import (
     margin_furniture_boxes, normalise_words, page_recall, published_text_by_page,
     reference_text)
@@ -53,10 +60,17 @@ STEP_DIR = Path(__file__).resolve().parent
 FRONT_MATTER_TITLE = "Front Matter"
 
 BLOCKING = frozenset({
-    "CoverageGap", "TextLoss", "UndeclaredOcrPage", "PageCountMismatch",
+    "CoverageGap", "TextLoss", "ImageLoss", "UndeclaredOcrPage", "PageCountMismatch",
     "ConversionMissing", "StructureMissing", "StructureUnpublishable",
     "GraphicPagesUnpublishable", "GraphicPagesMissing", "ImageMissing",
     "AssembleHtmlFailed"})
+# render_section cleanup kinds -> (error_type, counter key in record["html_cleanup"])
+_CLEANUP_KINDS = {
+    "empty_paragraph": ("EmptyArtefactRemoved", "empty_paragraphs"),
+    "empty_table": ("EmptyArtefactRemoved", "empty_tables"),
+    "escaped_markup_repair": ("EscapedMarkupRepaired", "escaped_markup_repairs"),
+    "caption_bound": ("CaptionBound", "captions_bound"),
+}
 UPSTREAM_FAILURES = frozenset({
     "ConversionMissing", "StructureMissing", "StructureUnpublishable",
     "GraphicPagesUnpublishable", "GraphicPagesMissing"})
@@ -88,10 +102,24 @@ def read_conversion(store_root: Path, convert_record: dict) -> tuple:
         return json.load(fh), cache
 
 
+def read_page_data(extract_record: dict, pages_base_dir: Path) -> dict:
+    """{page number: {spans, images, drawings (count), width, height}} from an
+    extract_pages document record (one read per page; the image-coverage guard
+    needs images/drawings that the recall guard alone did not)."""
+    out = {}
+    for e in extract_record["pages"]:
+        page = read_json(Path(pages_base_dir) / e["file"])
+        out[int(e["number"])] = {
+            "spans": page.get("spans", []),
+            "images": page.get("images", []),
+            "drawings": len(page.get("drawings") or []),
+            "width": page.get("width"), "height": page.get("height")}
+    return out
+
+
 def read_text_pages(extract_record: dict, pages_base_dir: Path) -> dict:
     """{page number: spans} from an extract_pages document record."""
-    return {int(e["number"]): read_json(Path(pages_base_dir) / e["file"]).get("spans", [])
-            for e in extract_record["pages"]}
+    return {n: d["spans"] for n, d in read_page_data(extract_record, pages_base_dir).items()}
 
 
 @dataclass
@@ -108,7 +136,7 @@ def _blocking(errors: list) -> list:
     for e in errors:
         t = e["error_type"]
         ctx = e["context"]
-        if t not in BLOCKING or (t == "TextLoss" and ctx.get("accepted")):
+        if t not in BLOCKING or (t in ("TextLoss", "ImageLoss") and ctx.get("accepted")):
             continue
         item = {"error_type": t}
         if "page" in ctx:
@@ -120,7 +148,11 @@ def _blocking(errors: list) -> list:
 def unpublishable_record(slug: str, errors: list, **extra) -> dict:
     blocking = _blocking(errors)
     return {"doc_slug": slug, **extra, "sections": [], "furniture_pages": [],
-            "coverage": {"accepted_text_loss": [], "accepted_ocr_pages": []}, "recall": {}, "ocr_pages": [],
+            "coverage": {"accepted_text_loss": [], "accepted_image_loss": [],
+                         "accepted_ocr_pages": []},
+            "html_cleanup": {"empty_paragraphs": 0, "empty_tables": 0,
+                             "escaped_markup_repairs": 0, "captions_bound": 0},
+            "recall": {}, "ocr_pages": [],
             "upstream_failed": any(e["error_type"] in UPSTREAM_FAILURES for e in errors),
             "publishable": False, "blocking_errors": blocking}
 
@@ -128,7 +160,7 @@ def unpublishable_record(slug: str, errors: list, **extra) -> dict:
 def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                    conversion_dir: Path, structure: dict, text_pages: dict, page_count: int,
                    page_sizes: dict, graphic_pages: list, ocr_declared, override: dict,
-                   config: dict, force_ocr: bool = False) -> Built:
+                   config: dict, force_ocr: bool = False, page_data: dict | None = None) -> Built:
     """Pure assembly of one document (no filesystem writes; reads only
     `conversion_dir` to confirm referenced images, "images/<name>", exist)."""
     errors: list = []
@@ -142,6 +174,8 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
         declared = list(range(1, page_count + 1))
     accepted = {int(a["page"]): a.get("reason", "")
                 for a in override.get("accepted_text_loss", [])}
+    accepted_image = {int(a["page"]): a.get("reason", "")
+                      for a in override.get("accepted_image_loss", [])}
     accepted_ocr = {int(a["page"]): a.get("reason", "")
                     for a in override.get("accepted_ocr_pages", [])}
     override_furniture = [int(p["page"] if isinstance(p, dict) else p)
@@ -231,10 +265,29 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
     graphic_ids = {p["asset_id"] for p in graphic_pages}
     graphic_used: set = set()
     heading_text_by_page: dict = {}
+    cleanup_counts = {"empty_paragraphs": 0, "empty_tables": 0,
+                      "escaped_markup_repairs": 0, "captions_bound": 0}
     for key, sblocks in cut.sections.items():
         chapter, section = key.split("/", 1)
         heading = cut.heading_blocks.get(key)
-        html = render_section(sblocks, asset_src=asset_src)
+
+        def on_cleanup(kind, page, count, _key=key):
+            error_type, counter = _CLEANUP_KINDS[kind]
+            cleanup_counts[counter] += count
+            extra = {"artefact": "paragraph" if kind == "empty_paragraph"
+                     else "table"} if kind == "empty_table" or kind == "empty_paragraph" else {}
+            what = {"empty_paragraph": "empty paragraph", "empty_table": "empty table",
+                    "escaped_markup_repair": "double-escaped inline markup",
+                    "caption_bound": "table caption"}[kind]
+            errors.append(_error(
+                error_type,
+                f"{count} x {what} on page {page} in section {_key}. Informational: "
+                + ("removed before publishing." if kind.startswith("empty_")
+                   else "repaired while publishing." if kind == "escaped_markup_repair"
+                   else "bound to its table while publishing."),
+                {**ctx, "section": _key, "page": page, "count": count, **extra}))
+
+        html = render_section(sblocks, asset_src=asset_src, on_cleanup=on_cleanup)
         pages = {int(b["page"]) for b in sblocks if not b.get("furniture")}
         # A heading printed with nothing under it keeps its heading, so the
         # section (and its route) still exists.
@@ -242,7 +295,7 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
         if heading is not None:
             pages.add(int(heading["page"]))
             if not html.strip():
-                html = render_section([heading], asset_src=asset_src)
+                html = render_section([heading], asset_src=asset_src, on_cleanup=on_cleanup)
                 heading_only = bool(html.strip())
             if not heading_only:  # a written heading is already in `rendered`
                 heading_text_by_page.setdefault(int(heading["page"]), []).append(
@@ -358,6 +411,43 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
             f"override.json accepts a text loss on page {page} but it has none now. "
             "Informational: remove the entry.", {**ctx, "page": page}))
 
+    # --- image coverage ---
+    if page_data is None:
+        page_data = {n: {"spans": s, "images": [], "drawings": 0,
+                         "width": 612, "height": 792}
+                     for n, s in text_pages.items()}
+    losses = image_loss_pages(
+        page_data, blocks, page_count=page_count,
+        exempt_pages=gpages | ocr_pages_all | set(cov["furniture_pages"]),
+        config=config)
+    accepted_image_loss: list = []
+    for page in sorted(losses):
+        loss = losses[page]
+        ok = page in accepted_image
+        ictx = {**ctx, "page": page, "xrefs": loss["xrefs"],
+                "vector": loss["vector"], "drawings": loss["drawings"]}
+        if ok:
+            ictx.update(accepted=True, reason=accepted_image[page])
+            accepted_image_loss.append(
+                {"page": page, "reason": accepted_image[page],
+                 "xrefs": loss["xrefs"], "vector": loss["vector"]})
+        what = ("vector figure content (drawings with a Figure caption, no image)"
+                if loss["vector"] and not loss["xrefs"]
+                else f"{len(loss['xrefs'])} embedded image(s) (xrefs "
+                     f"{[x['xref'] for x in loss['xrefs']]})")
+        errors.append(_error(
+            "ImageLoss",
+            f"Page {page}: {what} is not accounted for by a converter image, "
+            "converter text/table block or graphic page"
+            + (" (accepted in override.json)." if ok
+               else ". Not publishable until reviewed or accepted."),
+            ictx))
+    for page in sorted(set(accepted_image) - {a["page"] for a in accepted_image_loss}):
+        errors.append(_error(
+            "StaleAcceptedImageLoss",
+            f"override.json accepts an image loss on page {page} but it has none now. "
+            "Informational: remove the entry.", {**ctx, "page": page}))
+
     blocking = _blocking(errors)
     record = {
         "doc_slug": slug,
@@ -371,7 +461,9 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
         "furniture_pages": cov["furniture_pages"],
         "coverage": {"covered": cov["covered"], "gaps": cov["gaps"],
                      "overlaps": cov["overlaps"], "accepted_text_loss": accepted_loss,
+                     "accepted_image_loss": accepted_image_loss,
                      "accepted_ocr_pages": accepted_ocr_used},
+        "html_cleanup": cleanup_counts,
         "graphic_pages": sorted(gpages),
         "ocr_pages": actual_ocr,
         "recall": recall,
@@ -485,10 +577,12 @@ def process(slugs, *, converts, structures, extracts, detect, rasterised, declar
                                               page_count=int(extract["page_count"]))
             else:
                 payload, conversion_dir = read_blocks(store_root, convert)
+                page_data = read_page_data(extract, pages_base_dir)
                 built = build_document(
                     slug, convert_record=convert, blocks_payload=payload,
                     conversion_dir=conversion_dir, structure=structure,
-                    text_pages=read_text_pages(extract, pages_base_dir),
+                    text_pages={n: d["spans"] for n, d in page_data.items()},
+                    page_data=page_data,
                     page_count=int(extract["page_count"]),
                     page_sizes={int(p["number"]): p.get("height") for p in extract["pages"]},
                     graphic_pages=graphic,

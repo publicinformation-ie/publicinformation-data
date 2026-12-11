@@ -5930,9 +5930,6 @@ Directive 2013/53/EU does not apply to certain watercraft – see Article 2.2 of
 
 **Use approved GMDSS communications systems. A mobile phone should not be**  **relied on as the primary method of maritime communication.**
 
-|  |
-| --- |
-
 **Traffic Report Message logged with nearest Irish Coast Guard station:**
 
 **Safety Equipment Checklist completed by:**
@@ -6357,18 +6354,5 @@ Telephone: +353 (0)52 618 0055 Email: clonmel@fisheriesireland.ie
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 
 ![](assets/p268-f01.webp)
