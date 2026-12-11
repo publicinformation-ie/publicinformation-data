@@ -36,7 +36,7 @@ Each section file SHALL be an HTML fragment containing only these elements: `h2`
 
 #### Scenario: Table caption binds to its table
 
-- **WHEN** a table is immediately preceded, on the same page, by a paragraph that unambiguously captions it — text beginning with that table's number followed by a separator such as `-`, `.`, `:` or a dash
+- **WHEN** a table is immediately preceded, on the same page, by a paragraph that unambiguously captions it — text beginning with that table's number followed by a separator such as `-`, `.`, `:` or a dash, or by a short title (at most 25 words) whose first word is not a prose opener such as "below" or "shows"
 - **THEN** the section contains that text as the table's `<caption>` first child, and the paragraph no longer stands alone
 
 #### Scenario: Prose mentioning a table does not bind
