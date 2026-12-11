@@ -340,6 +340,14 @@ def build_actions(plan_records, plan_meta):
                 flags = reference.flags
                 action_text = " ".join(
                     (raw.get("action") or "").replace(_BEL, " ").split())
+            elif raw.get("action_number"):
+                # A document-specific extractor (`table_format` in
+                # documents.yml) states the printed number outright, e.g. the
+                # RSS Phase 2 sub-action "7A". It is the identity.
+                number = str(raw["action_number"]).strip()
+                printed, flags = number, []
+                action_text = " ".join(
+                    (raw.get("action") or "").replace(_BEL, " ").split())
             else:
                 ordinal, action_text = strip_leading_ordinal(raw.get("action"))
                 if ordinal is None:
@@ -372,7 +380,9 @@ def build_actions(plan_records, plan_meta):
             resolution = resolve_deadline(raw.get("raw_date"), timeline_raw,
                                           milestone_raw)
             parsed, confidence = resolution.parsed, resolution.confidence
-            if timeline_raw and parsed is None:
+            # A dash-only cell (CAP23 prints `-`) states "no deadline": the raw
+            # text is kept, but it is not a failed parse.
+            if timeline_raw.strip(_DASHES) and parsed is None:
                 errors.append(_error_dict(
                     "DateParseError",
                     "Timeline cell is non-empty but yielded no confident "
@@ -421,6 +431,23 @@ def _normalise_text(text) -> str:
     return " ".join(str(text or "").split())
 
 
+_ATTACHED_SUB_RE = re.compile(r"^([A-Z]{2}/\d{2}/\d+)([A-Z])$")
+_SEGMENT_SUB_RE = re.compile(r"^([A-Z]{2}/\d{2}/\d+)/([A-Z])$")
+
+
+def _alternate_sub_action_spelling(number):
+    """`EL/23/10B` <-> `EL/23/10/B`; None for anything that is not a coded
+    sub-action."""
+    text = str(number or "")
+    match = _ATTACHED_SUB_RE.match(text)
+    if match:
+        return f"{match.group(1)}/{match.group(2)}"
+    match = _SEGMENT_SUB_RE.match(text)
+    if match:
+        return f"{match.group(1)}{match.group(2)}"
+    return None
+
+
 def attribute_annex_observation(raw, plans, by_id):
     """`(action_id | None, error_type | None, detail)` for one annex observation.
 
@@ -431,6 +458,16 @@ def attribute_annex_observation(raw, plans, by_id):
     """
     number = raw.get("action_number")
     declaring = [plan for plan in plans if mint_action_id(plan, number) in by_id]
+    if not declaring:
+        # Annexes and plans spell a sub-action's letter two ways: attached
+        # (`EL/23/10B`) or as its own segment (`EL/23/10/B`). Only after the
+        # exact spelling misses, try the other one; never invent a new id.
+        alternate = _alternate_sub_action_spelling(number)
+        if alternate:
+            declaring = [plan for plan in plans
+                         if mint_action_id(plan, alternate) in by_id]
+            if declaring:
+                number = alternate
     if not declaring:
         return None, "UnattributableObservation", {"plans_searched": plans}
     if len(declaring) == 1:
