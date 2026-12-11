@@ -140,3 +140,27 @@ def test_scores_low_confidence_when_domain_does_not_match(tmp_path, monkeypatch)
 
     record = read_json(output_path)["results"][0]
     assert record["apify_confidence"] == "low_discarded"
+
+
+def test_research_drops_stale_error_for_that_body_only(tmp_path, monkeypatch):
+    """A resumed run re-searches body 1 (e.g. its name changed upstream).
+    Body 1's old WebsiteNotFound error goes; body 2's error, not re-searched, stays."""
+    from lib.file_utils import write_json
+
+    def _mock_batch_search(queries, api_token=None):
+        return {queries[0]: [{"link": "https://example.com", "url": "https://example.com"}]}
+
+    monkeypatch.setattr("steps.search_websites_apify.process.batch_search", _mock_batch_search)
+    write_json(tmp_path / "errors.json", [
+        {"step": STEP_NAME, "error_type": "WebsiteNotFound", "error_message": "Apify returned no results",
+         "context": {"public_body_id": 1, "query": "old query"}},
+        {"step": STEP_NAME, "error_type": "WebsiteNotFound", "error_message": "Apify returned no results",
+         "context": {"public_body_id": 2, "query": "other body"}},
+    ])
+    writer = IncrementalWriter(tmp_path / "output.json", STEP_NAME, force=True)
+
+    process(_input_data(_make_body(1, "Abbey Theatre")), tmp_path, writer)
+    writer.finalize()
+
+    errors = read_json(tmp_path / "errors.json")
+    assert [e["context"]["public_body_id"] for e in errors] == [2]
