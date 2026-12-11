@@ -34,7 +34,7 @@
 ## 6. Web adoption (publicinformation-web, separate repo)
 
 - [x] 6.1 Accept contract 3.0.0 in the web seed/validation and link the shipped `style.css` for document sections (site CSS layered after it); verify by web build/typecheck passing and a seeded document page rendering separated tables with spacing
-- [ ] 6.2 Re-seed document sections and assets at 3.0.0 and verify 0 missing image files and representative pages (a table-heavy section, a graphic page) against the source PDFs; deploy only after the data republication in 5.3 is merged
+- [x] 6.2 Re-seed document sections and assets at 3.0.0 and verify 0 missing image files and representative pages (a table-heavy section, a graphic page) against the source PDFs; deploy only after the data republication in 5.3 is merged
 
 ## Workflow follow-up
 
