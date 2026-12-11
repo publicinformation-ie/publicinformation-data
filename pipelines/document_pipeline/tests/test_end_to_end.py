@@ -204,7 +204,7 @@ def test_all_chain_steps_exit_zero(fixture_run):
 def test_index_json_lists_the_fixture_document_with_its_page_count(fixture_run):
     public_root = _public_root(fixture_run)
     index = json.loads((public_root / "index.json").read_text(encoding="utf-8"))
-    assert index["version"] == "3.0.0"
+    assert index["version"] == "3.1.0"
     assert index["failed"] == []
     (entry,) = [d for d in index["documents"] if d["doc_slug"] == DOC_SLUG]
     assert entry["page_count"] == 4
@@ -215,7 +215,7 @@ def test_bundle_unpacks_and_every_meta_json_path_resolves(fixture_run):
     members = _read_bundle(public_root)
 
     assert "meta.json" in members
-    assert "style.css" in members  # contract 3.0.0
+    assert "style.css" in members  # contract 3.0.0+ (sections-only since 3.1.0)
     assert members["full.html"].decode().startswith("<!DOCTYPE html>")
     meta = json.loads(members["meta.json"])
 

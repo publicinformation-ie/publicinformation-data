@@ -247,3 +247,159 @@ def test_caption_not_bound_when_ambiguous(blocks):
     out, events = render_events(blocks)
     assert "<caption>Table" not in out
     assert not [e for e in events if e[0] == "caption_bound"]
+
+
+# --- follow-up: split escaped markup repair (real converter-cache fixtures) ---
+
+def test_split_escaped_sup_footnote_repaired():
+    # national-cycle-network-plan p117 Footnote fixture (verbatim shape from
+    # the converter cache): the escaped marker is split across an element
+    # boundary, leaving "&lt;sup&gt;9&lt;/sup&gt;" as visible junk text.
+    out, events = render_events([blk(
+        "a", 117,
+        "<p><sup>&amp;</sup>lt;sup&gt;9&lt;/sup&gt; As capture via market research, "
+        "see Appendix D</p>", type="Footnote")])
+    assert out == ('<p data-page="117"><sup>9</sup> As capture via market '
+                   'research, see Appendix D</p>')
+    assert events == [("escaped_markup_repair", 117, 1)]
+    out2, events2 = render_events([blk("a", 117, out)])
+    assert out2 == out and not events2
+
+
+@pytest.mark.parametrize("tag,content", [("sub", "2"), ("em", "note"), ("strong", "x")])
+def test_split_escaped_inline_repaired(tag, content):
+    out, events = render_events([blk(
+        "a", 9, f"<p>before <{tag}>&amp;</{tag}>lt;{tag}&gt;{content}&lt;/{tag}&gt; after</p>")])
+    assert out == f'<p data-page="9">before <{tag}>{content}</{tag}> after</p>'
+    assert events == [("escaped_markup_repair", 9, 1)]
+
+
+def test_split_escaped_in_figure_alt_becomes_plain_text():
+    # climate-action-plan-2024 / EMRA class: the escaped marker survives in a
+    # figure's alt text. Alt text cannot carry markup, so the marker is
+    # unwrapped to its plain content (the superscript number).
+    out = render([blk("a", 278,
+                      "<p>Figure 16.1 Projections&lt;sup&gt;112&lt;/sup&gt;</p>",
+                      type="Figure", images=["raw/p1.jpeg"])])
+    assert 'alt="Figure 16.1 Projections112"' in out
+    assert "&lt;sup&gt;" not in out
+    out2 = render([blk("b", 166,
+                       "<p>Routes<sup>&amp;</sup>lt;sup&gt;51&lt;/sup&gt;</p>",
+                       type="Figure", images=["raw/p2.jpeg"])])
+    assert "&lt;sup&gt;" not in out2 and "&amp;" not in out2
+
+
+# --- follow-up: recursive empty artefacts (design D3) ---
+
+def test_empty_list_item_dropped_at_depth():
+    out, events = render_events([
+        blk("a", 9, "<ul><li><p></p></li><li>x</li></ul>")])
+    assert out == '<ul data-page="9"><li>x</li></ul>'
+    assert ("empty_paragraph", 9, 1) in events
+    assert ("empty_list_item", 9, 1) in events
+
+
+def test_list_with_no_surviving_items_dropped():
+    out, events = render_events([
+        blk("a", 9, "<ul><li></li><li> </li></ul><p>x</p>")])
+    assert out == '<p data-page="9">x</p>'
+    assert ("empty_list_item", 9, 2) in events
+    assert ("empty_list", 9, 1) in events
+
+
+def test_empty_figure_dropped():
+    out, events = render_events([
+        blk("a", 9, "<figure></figure><figure><p></p></figure><p>x</p>")])
+    assert out == '<p data-page="9">x</p>'
+    assert ("empty_figure", 9, 2) in events
+
+
+def test_zero_width_only_paragraph_is_empty():
+    out, events = render_events([
+        blk("a", 9, "<p>\u200b</p><p>\ufeff</p><p>x</p>")])
+    assert out == '<p data-page="9">x</p>'
+    assert events == [("empty_paragraph", 9, 2)]
+
+
+def test_caption_only_table_dropped_cell_text_judges():
+    out, events = render_events([
+        blk("a", 9, "<table><caption>Table 1</caption><tr><td></td></tr></table>"
+                    "<p>x</p>")])
+    assert out == '<p data-page="9">x</p>'
+    assert events == [("empty_table", 9, 1)]
+
+
+def test_table_with_caption_and_cell_text_kept():
+    out, events = render_events([
+        blk("a", 9, "<table><caption>Table 1</caption><tr><td>cell</td></tr></table>")])
+    assert "<caption>Table 1</caption>" in out and "<td>cell</td>" in out
+    assert not events
+
+
+def test_nested_empty_paragraph_in_cell_dropped_text_kept():
+    out, events = render_events([
+        blk("a", 9, "<table><tr><td><p></p>cell</td></tr></table>")])
+    assert "<td>cell</td>" in out
+    assert events == [("empty_paragraph", 9, 1)]
+
+
+def test_caption_binds_only_to_live_table():
+    # The table is cell-less, so it is dropped before binding; the would-be
+    # caption paragraph stays a paragraph (its text is not silently lost).
+    out, events = render_events([
+        blk("a", 9, "<p>Table 7 - Things</p>"),
+        blk("b", 9, "<table><tr><td></td></tr></table>")])
+    assert '<p data-page="9">Table 7 - Things</p>' in out
+    assert "<caption>" not in out
+    assert ("empty_table", 9, 1) in events
+
+
+# --- follow-up: caption separator guard (design D4) ---
+
+def test_prose_table_mention_not_bound():
+    out, events = render_events([
+        blk("a", 9, "<p>Table 3 below sets out the actions taken.</p>"),
+        blk("b", 9, "<table><tr><td>x</td></tr></table>")])
+    assert "<caption>" not in out
+    assert "<p>Table 3 below sets out the actions taken.</p>" in out.replace(
+        ' data-page="9"', "")
+    assert not [e for e in events if e[0] == "caption_bound"]
+
+
+@pytest.mark.parametrize("text", [
+    # Space-separated short titles: the CAP progress-report class found by
+    # the task 8.1 corpus audit (52 genuine captions in the 3.0.0 corpus).
+    "Table 1 Delivery by Department on Q1 2025 actions",
+    "Table 3.1 Minimum Provision for New Active Travel Infrastructure",
+    "Table 2 Sectoral Delivery to date under CAP23",
+])
+def test_space_title_caption_binds(text):
+    out, events = render_events([
+        blk("a", 9, f"<p>{text}</p>"),
+        blk("b", 9, "<table><tr><td>x</td></tr></table>")])
+    assert f"<caption>{text}</caption>" in out
+    assert events == [("caption_bound", 9, 1)]
+
+
+@pytest.mark.parametrize("text", [
+    "Table 3 shows the delivery pattern across departments this year",
+    "Table 3 below sets out the actions taken during the year",
+    "Table 3.1Actions glued to a word should not bind at all here",
+    "Table 1 " + " ".join(["word"] * 30),
+])
+def test_prose_table_openers_do_not_bind(text):
+    out, events = render_events([
+        blk("a", 9, f"<p>{text}</p>"),
+        blk("b", 9, "<table><tr><td>x</td></tr></table>")])
+    assert "<caption>" not in out
+    assert not [e for e in events if e[0] == "caption_bound"]
+
+
+@pytest.mark.parametrize("text", ["Table 3.1 – Emissions", "Table 4.1 - Actions",
+                                  "Table 2:", "Table 2", "Table 12.3.4. Data"])
+def test_caption_with_separator_binds(text):
+    out, events = render_events([
+        blk("a", 9, f"<p>{text}</p>"),
+        blk("b", 9, "<table><tr><td>x</td></tr></table>")])
+    assert f"<caption>{text}</caption>" in out
+    assert events == [("caption_bound", 9, 1)]

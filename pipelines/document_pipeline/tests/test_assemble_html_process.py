@@ -511,6 +511,8 @@ def test_cleanup_events_logged_and_counted(tmp_path):
     r = records["doc-a"]
     assert r["publishable"]  # cleanup is informational, never blocking
     assert r["html_cleanup"] == {"empty_paragraphs": 1, "empty_tables": 0,
+                                  "empty_list_items": 0, "empty_lists": 0,
+                                  "empty_figures": 0,
                                   "escaped_markup_repairs": 1, "captions_bound": 1}
     empty = next(x for x in errors if x["error_type"] == "EmptyArtefactRemoved")
     assert empty["context"]["page"] == 2 and empty["context"]["artefact"] == "paragraph"

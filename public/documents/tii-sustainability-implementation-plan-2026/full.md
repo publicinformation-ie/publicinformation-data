@@ -317,13 +317,19 @@ Internal policies and guidance support consistent, sustainability led decision m
 
 *Pages 13–18*
 
-![](assets/p013-f01.webp)
+![TII’s Overarching Principles](assets/p013-g01.webp)Text on this page
 
-#### **TII's Overarching Principles**
+TII’s Overarching Principles
 
-TII's two Overarching Principles in Figure 6 below underpin our six Sustainability Principles, providing the foundation of our Sustainability Implementation Plan. They set out our strategic direction and support consistent delivery across our activities, such as those highlighted in Figure 10. These principles are integral to delivering sustainable projects and programmes and embedding sustainability across TII.
+TII’s two Overarching Principles in Figure 6 below underpin our six Sustainability Principles, providing the foundation of our Sustainability Implementation Plan. They set out our strategic direction and support consistent delivery across our activities, such as those highlighted in Figure 10. These principles are integral to delivering sustainable projects and programmes and embedding sustainability across TII.
 
-**Our overarching principles underpin six sustainability principles that focus on key areas of delivery, guiding the development of**  **sustainable project outcomes and solutions.**
+Our overarching principles underpin six sustainability principles that focus on key areas of delivery, guiding the development of sustainable project outcomes and solutions.
+
+Figure 6: TII’s Overarching Principles
+
+11 TII Sustainability Implementation Plan | Our Future | 2026
+
+TII’s Overarching Principles
 
 ##### **Sustainability Ambitions**
 

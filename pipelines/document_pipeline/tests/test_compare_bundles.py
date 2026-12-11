@@ -58,7 +58,8 @@ def tree(tmp_path):
         err("CaptionBound", {"page": 2, "section": "ch/c", "count": 1})])
     _w(asm / "output.json", {"metadata": {"step": "assemble_html"}, "results": [
         {"doc_slug": "doc-ok", "recall": {"1": 1.0, "2": 0.5, "3": 0.96, "4": 0.94},
-         "html_cleanup": {"empty_paragraphs": 2, "empty_tables": 1,
+         "html_cleanup": {"empty_paragraphs": 2, "empty_tables": 1, "empty_list_items": 0,
+                          "empty_lists": 0, "empty_figures": 0,
                           "escaped_markup_repairs": 3, "captions_bound": 1}}]})
     docs = load_documents(yml, policy_ids={POLICY})
     return tmp_path, yml, pub, cand, asm, docs
@@ -103,7 +104,8 @@ def test_report_lists_everything_and_is_read_only(tree, tmp_path_factory):
     assert ok["errors"]["image_loss_pages"] == [3]
     assert ok["errors"]["accepted_image_loss_pages"] == [2]
     assert ok["candidate"]["accepted_image_loss_pages"] == [2]
-    assert ok["errors"]["html_cleanup"] == {"empty_paragraphs": 2, "empty_tables": 1,
+    assert ok["errors"]["html_cleanup"] == {"empty_paragraphs": 2, "empty_tables": 1, "empty_list_items": 0,
+                                            "empty_lists": 0, "empty_figures": 0,
                                             "escaped_markup_repairs": 3, "captions_bound": 1}
     assert "Image coverage: unaccepted ImageLoss pages [3]" in md
     assert "captions bound 1" in md
@@ -132,6 +134,7 @@ def test_recall_from_errors_only_without_output_json(tree):
     ok = next(r for r in rep["documents"] if r["doc_slug"] == "doc-ok")
     assert ok["errors"]["recall_below"] == 1 and ok["errors"]["recall_min"] == 0.5
     # without output.json the cleanup counters fall back to the error entries
-    assert ok["errors"]["html_cleanup"] == {"empty_paragraphs": 2, "empty_tables": 1,
+    assert ok["errors"]["html_cleanup"] == {"empty_paragraphs": 2, "empty_tables": 1, "empty_list_items": 0,
+                                            "empty_lists": 0, "empty_figures": 0,
                                             "escaped_markup_repairs": 3, "captions_bound": 1}
     assert ok["errors"]["image_loss_pages"] == [3]

@@ -1532,9 +1532,13 @@ The main focus of this Code of Practice is the recreational use of craft in Iris
 - **Never put any refuse into the sea**  **or other water;**
 - **Retain any refuse on board, store**  **it in a container and dispose of it**  **correctly ashore, recycling where**  **possible.**
 
-![](assets/p067-f01.webp)
+![Part B](assets/p067-g01.webp)Text on this page
 
-**Recommended**  **Guidelines for the**  **Safe Operation of**  **Recreational Craft**
+Part B
+
+Recommended Guidelines for the Safe Operation of Recreational Craft
+
+Part B
 
 ## Sail and Motor Boats – Coastal Operation
 
@@ -3824,11 +3828,7 @@ All radio navigation systems are susceptible to interference (including jamming)
 
 **If you see an Aid to Navigation**  **that is not functioning correctly,**  **please contact the Irish Lights 24**  **hour emergency number on**  **+353 1 280 1996.**
 
-![RACING MARKS](assets/p168-g01.webp)
-
-RACING MARKS
-
-Text on this page
+![RACING MARKS](assets/p168-g01.webp)Text on this page
 
 10
 
@@ -3853,6 +3853,8 @@ EMERGENCY RESPONSE: &ŽƌĂŝĚƐƚŽŶĂǀŝŐĂƚŝŽŶĐŽŶƚĂĐƚŽƵ
 ƌĞƐƉŽŶƐĞŶƵŵďĞƌŽŶϬϭͲϮϴϬϭϵϵϲ
 
 156
+
+RACING MARKS
 
 ![](assets/p169-f01.webp)
 

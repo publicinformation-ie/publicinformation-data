@@ -178,6 +178,7 @@ documents:
     public_body_id: 1570
 
   - doc_slug: tii-sustainability-implementation-plan-2026
+    graphic_pages: [13]
     ocr_pages: [11, 12, 44]
     title: "Sustainability Implementation Plan 2026"
     url: "https://www.tii.ie/media/rpkjdxbq/tii-sustainability-implementation-plan-2026.pdf"
@@ -225,6 +226,7 @@ documents:
     published_date: "2026-08-20"
 
   - doc_slug: permeability-best-practice-guide-2015
+    graphic_pages: [11]
     title: "Permeability Best Practice Guide"
     url: "https://www.nationaltransport.ie/wp-content/uploads/2015/07/NTA_Permeability_Report_-_Web.08.2015.pdf"
     policy_id: permeability-best-practice-guide
@@ -329,7 +331,7 @@ documents:
 
   - doc_slug: code-of-practice-recreational-craft
     ocr_pages: [103, 151, 267, 268]
-    graphic_pages: [168]
+    graphic_pages: [67, 168]
     title: "Code of Practice: The Safe Operation of Recreational Craft"
     url: "https://assets.gov.ie/static/documents/code-of-practice-for-the-safe-operation-of-recreational-craft-75c0ed13-84cb-40af-a689-.pdf"
     policy_id: code-of-practice-for-safe-operation-of-recreational-craft

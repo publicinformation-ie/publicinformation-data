@@ -2446,7 +2446,7 @@ The respondents to the survey cycled more frequently compared to a nationally re
 
 The vast majority of respondents agreed that they would like to cycle more than they do now and that the provision of safe, connected and inviting cycle infrastructure would encourage them to do so.
 
-&lt;sup>9</sup> As capture via market research, see Appendix D
+9 As capture via market research, see Appendix D
 
 ![Figure C.2 : Desire to Cycle More and the NCN Plan Vision](assets/p118-f01.webp)
 
@@ -4772,11 +4772,11 @@ To protect its biodiversity resources, Ireland has designated numerous sites and
 | Special Areas of Conservation (SAC) | Special Areas of Conservation (SAC) are designated under the EU Habitats Directive (92/43/EEC). | 439 (6 are offshore) SACs\* |
 | Special Protection Area (SPA) | Special Protection Areas (SPAs) are designated under the Birds Directive (2009/147/EC). | 165\* |
 
-&lt;sup>9</sup> UNESCO (2022). Biosphere Reserves.
+9 UNESCO (2022). Biosphere Reserves.
 
-&lt;sup>10</sup> RAMSAR (2022).
+10 RAMSAR (2022).
 
-&lt;sup>11</sup> Bird Life (2022). Data Zone.
+11 Bird Life (2022). Data Zone.
 
 | Designation Type | Description | Number of Sites |
 | --- | --- | --- |
@@ -4802,9 +4802,9 @@ The 2019 submission of Ireland's *Article 17 Report*13 found 15% of habitats as 
   / cutting of peat and wetlands, grazing, invasive species, recreation, urbanisation,
   fertilizer application and the construction of roads.
 
-&lt;sup>12</sup> NPWS (2021). Wildfowl sanctuaries.
+12 NPWS (2021). Wildfowl sanctuaries.
 
-&lt;sup>13</sup> NPWS (2019). *Ireland's Article 17 Report*.
+13 NPWS (2019). *Ireland's Article 17 Report*.
 
 - Nutrient loading is a major pressure for freshwater habitats with many considered unfavourable. Some marine habitats are considered to be improving.
 - Raised bogs in Ireland have a 'bad' status and they are in a trend of ongoing decline.
@@ -5261,13 +5261,13 @@ Groundwater quality in Ireland is good, with 92% of groundwater waterbodies havi
 
 The figure below highlights the WFD River Waterbody Status for Ireland.
 
-&lt;sup>49</sup> EPA (2021). Water Quality in 2020, An Indicators Report.
+49 EPA (2021). Water Quality in 2020, An Indicators Report.
 
-&lt;sup>50</sup> EPA (2021). Water Quality in 2020, An Indicators Report.
+50 EPA (2021). Water Quality in 2020, An Indicators Report.
 
-&lt;sup>51</sup> EPA (2021). Water Quality in 2020, An Indicators Report.
+51 EPA (2021). Water Quality in 2020, An Indicators Report.
 
-&lt;sup>52</sup> EPA (2021). Water Quality in 2020, An Indicators Report.
+52 EPA (2021). Water Quality in 2020, An Indicators Report.
 
 AECOM Ireland Limited 4th Floor, Adelphi Plaza Georges Street Upper Dun Laoghaire, Co. Dublin A96 T927, Ireland T. +353 1 238 3100 www.aecom.com
 
@@ -5668,17 +5668,17 @@ The key issues relating to the NCN Plan are similar to those outlined under each
 
 ##### **Biodiversity**
 
-&lt;sup>75</sup> DAERA (2022). Northern Ireland Environmental Statistics Report.
+75 DAERA (2022). Northern Ireland Environmental Statistics Report.
 
-&lt;sup>76</sup> NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
+76 NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
 
-&lt;sup>77</sup> NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
+77 NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
 
-&lt;sup>78</sup> NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
+78 NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
 
-&lt;sup>79</sup> DAERA (2022). Northern Ireland Environmental Statistics Report.
+79 DAERA (2022). Northern Ireland Environmental Statistics Report.
 
-&lt;sup>80</sup> NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
+80 NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
 
 ##### **SEA Theme** **Baseline Summary****79** **80**
 
@@ -6178,7 +6178,7 @@ Table 7.1: Summary of Appraisal Findings: Preferred NCN Corridor Options
 | Corridor 19 Athlone to Tullamore (Option 19A) | 18 |  |  |  |  |  |  |  |  |
 | Corridor 20 Limerick to Portlaoise (Option 20A) | 19 |  |  |  |  |  |  |  |  |
 
-&lt;sup>92</sup> Following updates to the Plan.
+92 Following updates to the Plan.
 
 SEA of the National Cycle Network Plan
 
@@ -8438,11 +8438,11 @@ As the NCN Plan has the potential to affect the environment in Northern Ireland,
 
 The Draft NCN Plan and SEA Environmental Report were made available for consultation, alongside consultation on the draft NCN Plan4. The SEA environmental authorities, as well as
 
-&lt;sup>2</sup> A Stage 2 Appropriate Assessment (AA) has been undertaken alongside the preparation of the Plan.
+2 A Stage 2 Appropriate Assessment (AA) has been undertaken alongside the preparation of the Plan.
 
-&lt;sup>3</sup> A submission was also received from Department for Communities (DfC): Historic Environment Division (HED).
+3 A submission was also received from Department for Communities (DfC): Historic Environment Division (HED).
 
-&lt;sup>4</sup> Website for the NCN Plan Consultation available at: <a href="https://ncn.consultation.ai/">https://ncn.consultation.ai/</a>
+4 Website for the NCN Plan Consultation available at: <a href="https://ncn.consultation.ai/">https://ncn.consultation.ai/</a>
 
 the relevant transboundary authority, were notified so that they may make a submission or observation in relation to the SEA Environmental Report and / or the draft NCN Plan.
 
@@ -8808,7 +8808,6 @@ Comments are noted and have been incorporated into the Final NCN Plan.
 - Chapter 14.
 - These chapters should be consulted along with the related Key Messages prior to finalising the NCN Plan and the SEA process.
 - HED welcomes the potential of the Plan to make the historic environment more accessible to the public through sustainable transport means. Recognise opportunities to better reveal the significance of heritage assets.
-
   - HED accepts the appraisal of findings for cross border corridor route options on cultural heritage as uncertain
   - To conserve or reuse heritage assets as ancillary facilities for cyclists, would serve to meet Cultural Heritage Objectives.
   - Opportunities to enhance understanding of local heritage along cycle routes is encouraged.
@@ -12178,7 +12177,6 @@ Croaghonagh Bog SAC (000129)
 | • | Athlone Tulamore | to |  | Office, 2021) |
 
 - Crosswood Bog SAC (002337) • Active raised bogs
-
   - Degraded raised bogs still capable of natural regeneration
 - Reclamation, including infilling.
   - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
@@ -12259,7 +12257,6 @@ Cummeen Strand/Drumcliff Bay (Sligo Bay) SAC (000627)
 - River Lamprey
 - Harbour Seal
 - Dalkey Islands SPA (004172) • Roseate tern
-
   - Common tern
   - Arctic tern
 - Any activity that involves the deliberate killing or capture of any species of naturally occurring bird in the wild state, save where a specific derogation within the meaning of Article 9 of the Directive is in place.
@@ -12549,7 +12546,6 @@ Dungarvan Harbour SPA (004032)
   - Dunlin
   - Black-tailed godwit
   - Bar-tailed godwit
-
   - Curlew
   - Redshank
   - Turnstone
@@ -13402,11 +13398,7 @@ type vegetation
 
 • Sligo to Ballina
 
-![Graphic from page 744](assets/p744-g01.webp)
-
-Graphic from page 744
-
-Text on this page
+![Graphic from page 744](assets/p744-g01.webp)Text on this page
 
 Appropriate Assessment Screening and Natura Impact Statement Transport Infrastructure Ireland
 
@@ -13423,6 +13415,8 @@ Reclamation, including infilling. Stocking or re-stocking with fish. Blasting, d
 Prepared for: Transport Infrastructure Ireland AECOM
 
 251
+
+Graphic from page 744
 
 crops on established reseeded grassland or cultivated land.]
 
@@ -14575,7 +14569,6 @@ County Clare, County Kerry, County (NPWS, 2022)
   - Redshank
   - Greenshank
   - Black-headed gull
-
   - Wetland and waterbirds
 
 - Reclamation, including infilling.
@@ -14957,7 +14950,6 @@ Prepared for: Transport Infrastructure Ireland AECOM
 | Slieve Bloom Mountains SPA • (004160) | County Offaly • Hen harrier • Construction, removal or • Limerick to 2022) alteration of fences, stone Portlaoise walls, hedgerows, banks or any (Office field boundary other than the temporary electric fencing. [Consent is not required for normal maintenance.] 2012) • Agricultural improvement of heath or bog. • Off-road recreational use of mechanically propelled vehicles. | (NPWS, of Attorney General, |
 
 - Reclamation, including infilling.
-
 - Cork to Tralee County Kerry (NPWS,
 
 Slieve Mish Mountains SAC (002185)
@@ -20925,11 +20917,7 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | impacts on any | demonstrated that there would be no adverse effect on site integrity. Where the cycle |
 |  |  |  | European sites | route will traverse a European site there will also be a need for consideration at the |
 
-![Graphic from page 1055](assets/p1055-g01.webp)
-
-Graphic from page 1055
-
-Text on this page
+![Graphic from page 1055](assets/p1055-g01.webp)Text on this page
 
 Appropriate Assessment Screening and Natura Impact Statement Transport Infrastructure Ireland
 
@@ -20948,6 +20936,8 @@ can be avoided if necessary. Therefore, while noise and visual disturbance impac
 Prepared for: Transport Infrastructure Ireland AECOM
 
 562
+
+Graphic from page 1055
 
 | Corridor Number and Name | European Sites wholly or partially within the 4km NCN | Consideration of potential | Mitigation approach for Corridor |
 | --- | --- | --- | --- |

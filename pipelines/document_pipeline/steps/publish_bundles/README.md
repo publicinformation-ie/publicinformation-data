@@ -49,7 +49,7 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 | `full.html` | yes |
 | `full.md` | yes |
 
-### Bundle interior (contract 3.0.0 §4)
+### Bundle interior (contract 3.1.0 §4)
 
 ```
 meta.json
@@ -62,8 +62,8 @@ assets/<asset-id>.webp
 ```
 
 - `meta.json` is written with sorted keys. Document-level `converter`, `converter_version`, `converter_config_sha256` come from `assemble_html`; `coverage` is `{page_count, gaps, overlaps, furniture_pages, accepted_text_loss, accepted_image_loss}`. Section files carry no frontmatter.
-- `style.css` is the one standard stylesheet (`STYLESHEET` in `process.py`, element selectors only), also embedded in `full.html` and reused by the library `index.html`. Bundles carry it; loose files do not (the embedded copy makes loose `full.html` standalone).
-- `full.html` is a complete standalone document (doctype, head with charset/title and the embedded stylesheet) whose body is the sections concatenated: `h1` document, `h2` chapter, `h3` section title, section headings shifted down two levels (`h2`->`h4`, `h3`->`h5`, `h4`->`h6`). The wrapping happens at write time only; `full.md` is derived from the unwrapped fragment.
+- `style.css` is the sections-only bundle stylesheet (`STYLESHEET` in `process.py`: bare element selectors from the section subset plus `h1`/`h5`/`h6` — no `body`/`a`/`code`, combinators, classes or pseudo-classes since 3.1.0), also embedded in `full.html`, followed there by the separate `FULL_PAGE_CSS` page-frame rule. The library `index.html` uses its own `INDEX_CSS` (document rules plus page chrome). Bundles carry `style.css`; loose files do not (the embedded copy makes loose `full.html` standalone).
+- `full.html` is a complete standalone document (doctype, head with charset/title, the embedded bundle stylesheet and the separate frame rule) whose body is the sections concatenated: `h1` document, `h2` chapter, `h3` section title, section headings shifted down two levels (`h2`->`h4`, `h3`->`h5`, `h4`->`h6`). The wrapping happens at write time only; `full.md` is derived from the unwrapped fragment.
 - `full.md` is **derived** from `full.html` by the pinned `markdownify` (`requirements.txt`; its output is part of `bundle_sha256`, so bumping it changes every bundle). ATX headings, `-` bullets, pipe tables; a `colspan=N` cell keeps its text in the first column and is padded with N-1 empty cells, `rowspan` is not expressed, a literal `|` in a cell is escaped.
 - `llms.txt` links the section `.html` files and credits the converter by name and version ("Converted with Marker 1.10.2").
 - `figure_count` counts distinct `f` assets only. Only assets referenced by some section's `assets` list are copied.
@@ -99,6 +99,7 @@ A refusal by the first run of the check changes neither `public/documents/` nor 
   | `error_type` | Scope | Cause |
   |---|---|---|
   | `PublishBundlesFailed` | document | Missing referenced asset, or any other per-document build failure. The document is skipped and the rest of the batch still runs; not marked processed, so a later run retries it |
+  | `PublishBundlesSlugChanged` | document | The candidate section slug set differs from the currently published bundle's (design D8). That document fails with reason `slug_changed`, its existing published directory is left untouched, and other documents still publish. Pass `--allow-slug-changes` only for an intentional restructure |
 
 - `public/documents/` — generated, gitignored, local-only (not published).
 
@@ -108,3 +109,4 @@ A refusal by the first run of the check changes neither `public/documents/` nor 
 - `--force` — re-publish every document instead of skipping already-processed ones.
 - `--public-root PATH` — override `public/documents/` (defaults to the repo root's, resolved from this file's location). Mainly for local testing; the shared runner never passes it.
 - `--verbose` — print each document's publish outcome.
+- `--allow-slug-changes` — publish documents whose section slug set changed vs the published bundle (echoed as a warning on stderr). Slugs are permanent public identifiers; the slug-set guard refuses such documents otherwise.

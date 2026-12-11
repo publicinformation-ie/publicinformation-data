@@ -254,7 +254,7 @@ Figures are rounded to the nearest percent
 \*Lorry/motorcycle/other includes lorry, van, motorcycle and other modes of transport including electric personal mobility vehicles such as electric scooters, electric skateboards, Segways, hoverboards and electric unicycles.
 Source: CSO National Travel Survey 2019
 
-&lt;sup>10</sup> www.nationaltransport.ie/wp-content/uploads/2020/09/National\_Household\_Travel\_Survey\_2017\_Report\_-\_December\_2018. pdf
+10 www.nationaltransport.ie/wp-content/uploads/2020/09/National\_Household\_Travel\_Survey\_2017\_Report\_-\_December\_2018. pdf
 
 The surveys differed in relation to the number of walking and cycling trips with the NHTS showing walking and cycling trips at 18% and 3% respectively compared to 14% and 1.5% in the National Travel Survey. The 2017 NHTS also showed a much higher proportion of education trips (23%) compared to 3% in the National Travel Survey. This arises from the exclusion of under-18s from the NTS and by the high proportion of companion trips (20%), many of which may involve accompanying a child to or from education.
 
