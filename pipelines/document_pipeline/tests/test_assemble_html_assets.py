@@ -42,9 +42,10 @@ def test_graphic_page_becomes_one_figure():
         assert label not in html
     assert "Next page" in html and "Page 3" not in html
     assert '<figure data-page="3"><img src="assets/p003-g01.webp" alt="Map of sites">' in html
-    assert "<figcaption>Map of sites</figcaption>" in html
+    # figcaption is the last child of figure (element-permitted-order).
     assert ("<details><summary>Text on this page</summary><p>Site A</p>"
-            "<p>Site B &amp; C</p></details></figure>") in html
+            "<p>Site B &amp; C</p></details>"
+            "<figcaption>Map of sites</figcaption></figure>") in html
 
 
 def test_details_only_with_long_description_and_text_inside_details():

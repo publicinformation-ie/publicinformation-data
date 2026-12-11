@@ -25,8 +25,48 @@ ALLOWED_TAGS = frozenset({
 # from a converter's "&lt;sup&gt;"): repaired to real elements in _walk. Content
 # must be tag-free, so legitimate literal text does not match.
 _ESCAPED_INLINE_RE = re.compile(r"<(?P<tag>sup|sub|em|strong)>(?P<content>[^<]+)</(?P=tag)>")
-# A paragraph unambiguously captioning the following table (design D4).
-_CAPTION_RE = re.compile(r"^\s*Table\s+\d+(?:\.\d+)*\b")
+# A paragraph unambiguously captioning the following table (design D4, as
+# amended by the task 8.1 corpus audit): the table number is followed by a
+# separator (-, ., :, en/em dash), by the end of the text, or by a short
+# title (<= 25 words) whose first word is not a prose opener — so prose
+# ("Table 3 below sets out…", "Table 3 shows…") never binds, while genuine
+# space-separated captions ("Table 1 Delivery by Department…", 52 in the
+# 3.0.0 corpus) still do.
+_CAPTION_PREFIX_RE = re.compile(r"^\s*Table\s+\d+(?:\.\d+)*")
+_CAPTION_SEPARATORS = "-.:–—"
+_CAPTION_PROSE_OPENERS = frozenset({
+    "below", "above", "shows", "show", "lists", "list", "sets", "set",
+    "describes", "describe", "outlines", "outline", "presents", "present",
+    "summarises", "summarizes", "summarise", "summarize", "gives", "give",
+    "contains", "contain", "provides", "provide", "refers", "refer",
+    "indicates", "indicate", "illustrates", "illustrate"})
+
+
+def _binds_as_caption(text: str) -> bool:
+    m = _CAPTION_PREFIX_RE.match(text)
+    if not m:
+        return False
+    rest = text[m.end():]
+    if not rest.strip():
+        return True
+    if rest.lstrip()[:1] in _CAPTION_SEPARATORS:
+        return True
+    if not rest[:1].isspace():
+        return False  # number glued to a word ("Table 3.1Actions…")
+    if len(text.split()) > 25:
+        return False
+    first = rest.strip().split()[0].strip(".,:;()").lower()
+    return first not in _CAPTION_PROSE_OPENERS
+# Split escaped marker (design D1, follow-up): the converter split the escaped
+# sequence across an element boundary, leaving e.g. <sup>&amp;</sup>lt;sup&gt;9
+# &lt;/sup&gt;. Parsed, that is a stray <sup> holding "&" followed by a text node
+# starting "lt;sup>9</sup>…". The tail pattern matches that text node.
+_SPLIT_TAIL_RE = re.compile(
+    r"^lt;(?P<tag>sup|sub|em|strong)>(?P<content>[^<]+)</(?P=tag)>")
+# Alt text cannot carry markup: escaped allowlist inline tags in alt text are
+# unwrapped to their plain content (design D1 follow-up; CAP2024/EMRA class).
+_ALT_SPLIT_RE = re.compile(r"&lt;(sup|sub|em|strong)>([^<]+)</\1>")
+_ALT_ESCAPED_RE = re.compile(r"<(sup|sub|em|strong)>([^<]+)</\1>")
 INLINE_TAGS = frozenset({"em", "strong", "sub", "sup", "br"})
 VOID_TAGS = frozenset({"br", "img"})
 # Elements that may stand at the top level of a section and carry data-page/data-ocr.
@@ -149,9 +189,89 @@ def _repair_text(text: str) -> tuple[list[Node], int]:
     return out, count
 
 
-def _walk(node: Node, *, keep_images: bool, repairs: list | None = None) -> None:
+def _plain_alt(text: str) -> str:
+    """Alt text carries no markup: unwrap escaped (or split-escaped) allowlist
+    inline tags to their plain content, e.g. ``<sup>112</sup>`` -> ``112``."""
+    text = _ALT_SPLIT_RE.sub(lambda m: m.group(2), text)
+    return _ALT_ESCAPED_RE.sub(lambda m: m.group(2), text)
+
+
+def _merge_split_repairs(kept: list[Node], repairs: list | None) -> list[Node]:
+    """Repair split escaped inline markup across sibling boundaries: a stray
+    inline element holding only ``&`` (the first half of ``&lt;``) immediately
+    followed by a text node starting ``lt;<tag>>…</tag>`` (the rest) becomes
+    one real element holding the tail's content. Anything else is untouched."""
+    out: list[Node] = []
+    i = 0
+    while i < len(kept):
+        child = kept[i]
+        nxt = kept[i + 1] if i + 1 < len(kept) else None
+        if (child.tag in ("sup", "sub", "em", "strong") and nxt is not None
+                and nxt.tag is None and _node_text(child).strip() == "&"):
+            m = _SPLIT_TAIL_RE.match(nxt.text)
+            if m and m.group("tag") == child.tag and m.group("content").strip():
+                el = Node(child.tag)
+                el.children.append(Node(None, text=m.group("content")))
+                out.append(el)
+                if repairs is not None:
+                    repairs[0] += 1
+                rest = nxt.text[m.end():]
+                if rest:
+                    if repairs is not None:
+                        nodes, n = _repair_text(rest)
+                        repairs[0] += n
+                        out.extend(nodes)
+                    else:
+                        out.append(Node(None, text=rest))
+                i += 2
+                continue
+        out.append(child)
+        i += 1
+    return out
+
+
+# Text made only of these characters (plus whitespace) counts as no text:
+# zero-width space and byte-order mark artefacts from the converter.
+_INVISIBLE_TEXT = dict.fromkeys(map(ord, "\u200b\ufeff"))
+
+
+def _text_is_empty(text: str) -> bool:
+    return not text.translate(_INVISIBLE_TEXT).strip()
+
+
+# Recursive empty-artefact kinds counted during the walk (design D3).
+_EMPTY_KINDS = ("empty_paragraph", "empty_list_item", "empty_list", "empty_figure")
+
+
+def _has_content(node: Node) -> bool:
+    """Text (zero-width aware) or an image anywhere below `node`."""
+    return _has_img(node) or not _text_is_empty(_node_text(node))
+
+
+def _has_live_list_item(node: Node) -> bool:
+    if node.tag == "li":
+        return _has_content(node)
+    return any(_has_live_list_item(c) for c in node.children)
+
+
+def _empty_kind(child: Node) -> str | None:
+    """The recursive-empty kind `child` qualifies for, or None (design D3)."""
+    if child.tag == "p" and not _has_content(child):
+        return "empty_paragraph"
+    if child.tag == "li" and not _has_content(child):
+        return "empty_list_item"
+    if child.tag in ("ul", "ol") and not _has_live_list_item(child):
+        return "empty_list"
+    if child.tag == "figure" and not _has_content(child):
+        return "empty_figure"
+    return None
+
+
+def _walk(node: Node, *, keep_images: bool, repairs: list | None = None,
+          empties: dict | None = None) -> None:
     """In place: b/i to strong/em, drop src-less or disallowed images, drop
-    layout whitespace in containers, repair double-escaped inline markup."""
+    layout whitespace in containers, repair double-escaped inline markup,
+    and drop empty artefacts (p/li/ul/ol/figure) at any depth."""
     kept: list[Node] = []
     for child in node.children:
         if child.tag == "img" and (not keep_images or not child.attrs.get("src")):
@@ -160,18 +280,25 @@ def _walk(node: Node, *, keep_images: bool, repairs: list | None = None) -> None
             child.tag = "strong"
         elif child.tag == "i":
             child.tag = "em"
+        if child.tag == "img" and child.attrs.get("alt"):
+            child.attrs["alt"] = _plain_alt(child.attrs["alt"])
         if (child.tag is None and not child.text.strip()
                 and (node.tag in CONTAINER_TAGS or node.tag == "root")):
             continue
-        _walk(child, keep_images=keep_images, repairs=repairs)
+        _walk(child, keep_images=keep_images, repairs=repairs, empties=empties)
         if child.tag is None and repairs is not None:
             nodes, n = _repair_text(child.text)
             if n:
                 repairs[0] += n
                 kept.extend(nodes)
                 continue
+        kind = _empty_kind(child)
+        if kind is not None:
+            if empties is not None:
+                empties[kind] = empties.get(kind, 0) + 1
+            continue
         kept.append(child)
-    node.children = kept
+    node.children = _merge_split_repairs(kept, repairs)
 
 
 def _flatten_inline(node: Node) -> list[Node]:
@@ -228,10 +355,18 @@ def _demote_heading(child: Node) -> Node | None:
 
 
 def _clean_tree(html: str, *, keep_images: bool = True,
-                repairs: list | None = None) -> Node:
+                repairs: list | None = None, empties: dict | None = None) -> Node:
     root = _parse(_nh3(html))
-    _walk(root, keep_images=keep_images, repairs=repairs)
+    _walk(root, keep_images=keep_images, repairs=repairs, empties=empties)
     return root
+
+
+def _cell_text_is_empty(node: Node) -> bool:
+    """True when no `th`/`td` descendant carries text (caption text judged
+    separately: a caption alone never saves a cell-less table, design D3)."""
+    if node.tag in ("th", "td"):
+        return _text_is_empty(_node_text(node))
+    return all(_cell_text_is_empty(c) for c in node.children)
 
 
 def _node_text(node: Node) -> str:
@@ -317,7 +452,17 @@ def render_section(blocks: list, *,
     `empty_table`); double-escaped paired inline markup is repaired
     (`escaped_markup_repair`); a same-page paragraph beginning with
     `Table <number>` immediately before a table binds as its `<caption>`
-    (`caption_bound`). Nothing else is rewritten."""
+    (`caption_bound`). Nothing else is rewritten.
+
+    Follow-up (designs D1/D3/D4): emptiness is zero-width/BOM-aware and
+    recursive — empty `p`/`li`/`ul`/`ol`/`figure` nodes are dropped in the
+    tree walk at any depth (`empty_list_item` / `empty_list` /
+    `empty_figure` kinds, plus nested `empty_paragraph`); a table is empty
+    when its *cells* carry no text (caption text does not save it, and the
+    drop happens before caption binding so a bound caption only ever lands
+    on a live table); caption binding requires a separator after the table
+    number, or a short title whose first word is not a prose opener; split
+    escaped inline markup is repaired across siblings."""
     def emit(kind: str, block: dict, count: int = 1) -> None:
         if on_cleanup is not None:
             on_cleanup(kind, int(block["page"]), count)
@@ -328,14 +473,18 @@ def render_section(blocks: list, *,
         if block.get("furniture"):
             continue
         repairs = [0]
-        nodes = _render_block(block, mapping, fallback, asset_src, repairs)
+        empties: dict = {}
+        nodes = _render_block(block, mapping, fallback, asset_src, repairs, empties)
         if repairs[0]:
             emit("escaped_markup_repair", block, repairs[0])
+        for kind in _EMPTY_KINDS:
+            if empties.get(kind):
+                emit(kind, block, empties[kind])
         for node in nodes:
-            if node.tag == "p" and not _node_text(node).strip() and not _has_img(node):
+            if node.tag == "p" and _text_is_empty(_node_text(node)) and not _has_img(node):
                 emit("empty_paragraph", block)
                 continue
-            if node.tag == "table" and not _node_text(node).strip():
+            if node.tag == "table" and _cell_text_is_empty(node):
                 emit("empty_table", block)
                 continue
             staged.append((node, block))
@@ -347,7 +496,7 @@ def render_section(blocks: list, *,
         nxt = staged[i + 1] if i + 1 < len(staged) else None
         if (node.tag == "p" and nxt is not None and nxt[0].tag == "table"
                 and int(nxt[1]["page"]) == int(block["page"])
-                and _CAPTION_RE.match(_node_text(node))
+                and _binds_as_caption(_node_text(node))
                 and not any(c.tag == "caption" for c in nxt[0].children)):
             caption = Node("caption")
             caption.children = node.children
@@ -362,16 +511,15 @@ def render_section(blocks: list, *,
 
 
 def _graphic_figure(block: dict) -> Node:
-    """`figure[data-page] > img, figcaption, details > summary + p...` for a
+    """`figure[data-page] > img, details > summary + p..., figcaption` for a
     rasterised page (synthetic `GraphicPage` block, see assets.py)."""
     caption = str(block.get("caption") or "").strip()
     figure = Node("figure")
     figure.children.append(Node("img", {"src": f"assets/{block['asset_id']}.webp",
                                         "alt": caption}))
-    if caption:
-        cap = Node("figcaption")
-        cap.children.append(Node(None, text=caption))
-        figure.children.append(cap)
+    # Child order below is img, details, figcaption: a <figcaption> must be
+    # the first or last child of <figure> (html-validate
+    # element-permitted-order, found by the corpus validation gate).
     lines = [ln.strip() for ln in str(block.get("long_description") or "").splitlines()]
     lines = [ln for ln in lines if ln]
     if lines:
@@ -384,22 +532,26 @@ def _graphic_figure(block: dict) -> Node:
             para.children.append(Node(None, text=line))
             details.children.append(para)
         figure.children.append(details)
+    if caption:
+        cap = Node("figcaption")
+        cap.children.append(Node(None, text=caption))
+        figure.children.append(cap)
     return figure
 
 
-def _render_block(block, mapping, fallback, asset_src, repairs=None) -> list[Node]:
+def _render_block(block, mapping, fallback, asset_src, repairs=None, empties=None) -> list[Node]:
     if block.get("type") == "GraphicPage":
         return [_graphic_figure(block)]
     html = block.get("html") or ""
     if block.get("images"):
-        alt = html_text(html)
+        alt = _plain_alt(html_text(html))
         figure = Node("figure")
         for path in block["images"]:
             src = asset_src(block, path)
             if src and _relative_src(src):
                 figure.children.append(Node("img", {"src": src, "alt": alt}))
         return [figure] if figure.children else []
-    root = _clean_tree(html, keep_images=False, repairs=repairs)
+    root = _clean_tree(html, keep_images=False, repairs=repairs, empties=empties)
     if is_heading(block):
         tag = mapping.get(block.get("level"), fallback)
         heading = Node(tag)

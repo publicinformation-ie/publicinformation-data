@@ -5,6 +5,12 @@
         "page": 2,
         "reason": "Contents page with a legitimately short text layer (45 words). The converter OCR'd it; the page is not a scan, so it is not declared under ocr_pages. Reviewed by the maintainer 2026-12-02."
       }
+    ],
+    "accepted_image_loss": [
+      {
+        "page": 5,
+        "reason": "Footer banner strip placement (3.7% of page) in the furniture-classified footer region; it does not overlap either extracted chart figure under per-image matching. Both chart figures are published and page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      }
     ]
   },
   "climate-action-plan-2026-q1-q2-legacy-progress-report": {
@@ -179,6 +185,18 @@
       {
         "page": 101,
         "reason": "The small criteria table on this page is also published as an HTML table (cell text present in the section); its embedded rendering was not extracted separately. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      },
+      {
+        "page": 1101,
+        "reason": "Small repeated top-right graphic (same xref on pp1101/1102/1105) on an appendix map page; it does not overlap the extracted main figure under per-image matching. Main figure published; page text (17 words) complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 1102,
+        "reason": "Small repeated top-right graphic (same xref on pp1101/1102/1105) on an appendix map page; it does not overlap the extracted main figure under per-image matching. Main figure published; page text (17 words) complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 1105,
+        "reason": "Small repeated top-right graphic (same xref on pp1101/1102/1105) on an appendix map page; it does not overlap the extracted main figure under per-image matching. Main figure published; page text (17 words) complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
       }
     ]
   },
@@ -195,6 +213,12 @@
       {
         "page": 27,
         "reason": "Only the printed page number '27' is absent; the running head on the same page is furniture. Maintainer accepted 2026-12-02."
+      }
+    ],
+    "accepted_image_loss": [
+      {
+        "page": 1,
+        "reason": "Cover collage: this wide strip placement sits between the two extracted cover pictures and overlaps neither by enough under per-image matching. Cover text and photos are published. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
       }
     ]
   },
@@ -502,6 +526,56 @@
         "page": 301,
         "reason": "Only unmatched words are the running header 'Cycle Design Manual'; the page's real text is present. Reviewed against the PDF 2026-12-05."
       }
+    ],
+    "accepted_image_loss": [
+      {
+        "page": 19,
+        "reason": "Wide photo/diagram tiled by the PDF into narrow vertical slice placements; converter Picture/FigureGroup blocks publish the same imagery cropped to sub-regions (per-tile overlap below the per-image matching threshold). Page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 20,
+        "reason": "Wide photo/diagram tiled by the PDF into narrow vertical slice placements; converter Picture/FigureGroup blocks publish the same imagery cropped to sub-regions (per-tile overlap below the per-image matching threshold). Page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 21,
+        "reason": "Wide photo/diagram tiled by the PDF into narrow vertical slice placements; converter Picture/FigureGroup blocks publish the same imagery cropped to sub-regions (per-tile overlap below the per-image matching threshold). Page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 24,
+        "reason": "Wide photo/diagram tiled by the PDF into narrow vertical slice placements; converter Picture/FigureGroup blocks publish the same imagery cropped to sub-regions (per-tile overlap below the per-image matching threshold). Page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 30,
+        "reason": "Figure 3.2 layout diagram: the lower placement strip was classified by the converter as an empty ListGroup under the extracted figure; the diagram is published from its upper placement. Page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 34,
+        "reason": "Wide photo/diagram tiled by the PDF into narrow vertical slice placements; converter Picture/FigureGroup blocks publish the same imagery cropped to sub-regions (per-tile overlap below the per-image matching threshold). Page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 35,
+        "reason": "Wide photo/diagram tiled by the PDF into narrow vertical slice placements; converter Picture/FigureGroup blocks publish the same imagery cropped to sub-regions (per-tile overlap below the per-image matching threshold). Page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 37,
+        "reason": "Wide photo/diagram tiled by the PDF into narrow vertical slice placements; converter Picture/FigureGroup blocks publish the same imagery cropped to sub-regions (per-tile overlap below the per-image matching threshold). Page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 45,
+        "reason": "Wide photo/diagram tiled by the PDF into narrow vertical slice placements; converter Picture/FigureGroup blocks publish the same imagery cropped to sub-regions (per-tile overlap below the per-image matching threshold). Page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 77,
+        "reason": "Wide photo/diagram tiled by the PDF into narrow vertical slice placements; converter Picture/FigureGroup blocks publish the same imagery cropped to sub-regions (per-tile overlap below the per-image matching threshold). Page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 124,
+        "reason": "Wide photo/diagram tiled by the PDF into narrow vertical slice placements; converter Picture/FigureGroup blocks publish the same imagery cropped to sub-regions (per-tile overlap below the per-image matching threshold). Page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
+        "page": 130,
+        "reason": "Wide photo/diagram tiled by the PDF into narrow vertical slice placements; converter Picture/FigureGroup blocks publish the same imagery cropped to sub-regions (per-tile overlap below the per-image matching threshold). Page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      }
     ]
   },
   "permeability-best-practice-guide-2015": {
@@ -570,6 +644,10 @@
       {
         "page": 8,
         "reason": "Blue panel (Figure 1.1) background raster not extracted as a figure; the panel's list text is published as HTML text. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      },
+      {
+        "page": 14,
+        "reason": "One of six glossary illustrations (top-right, 4.1% of page) was not extracted by the converter; the other five illustrations are published and every definition's text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
       },
       {
         "page": 29,
@@ -652,6 +730,10 @@
         "reason": "Vision panel raster not extracted as a figure; panel text survives in the HTML. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
       },
       {
+        "page": 7,
+        "reason": "Top-left photo/panel region was classified by the converter as empty Text blocks and not extracted; the page's main photo (49.6% placement) is extracted and page text is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      },
+      {
         "page": 9,
         "reason": "Policy-hierarchy diagram raster (Figure 4) not extracted by the converter; accompanying text complete. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
       }
@@ -662,6 +744,22 @@
       {
         "page": 26,
         "reason": "Revenue trade-statistics table is also published as an HTML table (cell text present in the section); its embedded rendering was not extracted separately. Reviewed against the PDF (document-html-cleanup corpus review, 2026-12-11)."
+      }
+    ]
+  },
+  "all-island-strategic-rail-review-final-report": {
+    "accepted_image_loss": [
+      {
+        "page": 83,
+        "reason": "Small section-head placement (1.1% of page) beside the extracted section picture; the converter picture beside it does not overlap this placement under per-image matching. Page text (464 words) is complete. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
+      }
+    ]
+  },
+  "climate-action-plan-2023-q2-progress-report": {
+    "accepted_image_loss": [
+      {
+        "page": 10,
+        "reason": "Figure 2 emissions-projections chart image was classified by the converter as an empty Text block over its bbox, so it was not extracted as a figure; its caption is published and the WEM/WAM scenario values are stated in the surrounding text. The page's other two figures are extracted. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
       }
     ]
   }
