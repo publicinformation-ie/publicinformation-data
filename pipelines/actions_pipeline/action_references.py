@@ -94,6 +94,12 @@ def parent_reference(number: str):
     return match.group(1) if match else None
 
 
+def is_coded_reference(number) -> bool:
+    """True for a Climate Action Plan code such as `LU/25/1` or `EL/23/10/B`.
+    Plain ordinals ("12") and lettered plan-local numbers ("7A") are not."""
+    return bool(_CODE_RE.match(str(number or "")))
+
+
 class InvalidEditionSlug(ValueError):
     """A plan carrying coded references whose slug does not name its edition.
     Process-fatal: the legacy check (D4) cannot run without the year."""
