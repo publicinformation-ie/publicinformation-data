@@ -15,8 +15,9 @@ def _w(p, obj):
     p.write_text(json.dumps(obj) if not isinstance(obj, str) else obj, encoding="utf-8")
 
 
-def _meta(slug, sections, assets=()):
-    return {"doc_slug": slug, "coverage": {"page_count": 4, "gaps": [], "overlaps": []},
+def _meta(slug, sections, assets=(), accepted_image_loss=()):
+    return {"doc_slug": slug, "coverage": {"page_count": 4, "gaps": [], "overlaps": [],
+            "accepted_image_loss": list(accepted_image_loss)},
             "chapters": [{"slug": "ch", "sections": [
                 {"slug": s, "word_count": n, "assets": list(assets) if i == 0 else []}
                 for i, (s, n) in enumerate(sections)]}]}
@@ -38,15 +39,27 @@ def tree(tmp_path):
     _w(cand / "index.json", {"version": "2.0.0", "documents": [{"doc_slug": "doc-ok"}],
                              "failed": [{"doc_slug": "doc-failed", "reason": "no_text_layer", "message": "scanned"},
                                         {"doc_slug": "doc-held", "reason": "held", "message": "still held"}]})
-    _w(cand / "doc-ok" / "meta.json", _meta("doc-ok", [("a", 12), ("c", 30)], ["p001-f01.webp", "p002-g01.webp"]))
+    _w(cand / "doc-ok" / "meta.json", _meta(
+        "doc-ok", [("a", 12), ("c", 30)], ["p001-f01.webp", "p002-g01.webp"],
+        accepted_image_loss=[{"page": 2, "reason": "r", "xrefs": [], "vector": False}]))
     asm = tmp_path / "asm"
+
+    def err(t, ctx):
+        return {"step": "assemble_html", "timestamp": "t", "error_type": t,
+                "error_message": "m", "context": {"doc_slug": "doc-ok", **ctx}}
     _w(asm / "errors.json", [
-        {"step": "assemble_html", "timestamp": "t", "error_type": "TextLoss", "error_message": "m",
-         "context": {"doc_slug": "doc-ok", "page": 2, "recall": 0.5, "missing_words": ["x"]}},
-        {"step": "assemble_html", "timestamp": "t", "error_type": "CoverageGap", "error_message": "m",
-         "context": {"doc_slug": "doc-ok", "page": 4}}])
+        err("TextLoss", {"page": 2, "recall": 0.5, "missing_words": ["x"]}),
+        err("CoverageGap", {"page": 4}),
+        err("ImageLoss", {"page": 3, "xrefs": [{"xref": 5}], "vector": False}),
+        err("ImageLoss", {"page": 2, "xrefs": [], "vector": True, "accepted": True, "reason": "r"}),
+        err("EmptyArtefactRemoved", {"page": 1, "section": "ch/a", "artefact": "paragraph", "count": 2}),
+        err("EmptyArtefactRemoved", {"page": 1, "section": "ch/a", "artefact": "table", "count": 1}),
+        err("EscapedMarkupRepaired", {"page": 2, "section": "ch/c", "count": 3}),
+        err("CaptionBound", {"page": 2, "section": "ch/c", "count": 1})])
     _w(asm / "output.json", {"metadata": {"step": "assemble_html"}, "results": [
-        {"doc_slug": "doc-ok", "recall": {"1": 1.0, "2": 0.5, "3": 0.96, "4": 0.94}}]})
+        {"doc_slug": "doc-ok", "recall": {"1": 1.0, "2": 0.5, "3": 0.96, "4": 0.94},
+         "html_cleanup": {"empty_paragraphs": 2, "empty_tables": 1,
+                          "escaped_markup_repairs": 3, "captions_bound": 1}}]})
     docs = load_documents(yml, policy_ids={POLICY})
     return tmp_path, yml, pub, cand, asm, docs
 
@@ -84,7 +97,16 @@ def test_report_lists_everything_and_is_read_only(tree, tmp_path_factory):
     assert data["recall_threshold"] == 0.95
     assert ok["errors"]["recall_below"] == 2 and ok["errors"]["recall_pages"] == 4
     assert ok["errors"]["recall_min"] == 0.5 and ok["errors"]["gaps"] == [4]
-    assert ok["errors"]["by_type"] == {"TextLoss": 1, "CoverageGap": 1}
+    assert ok["errors"]["by_type"] == {"TextLoss": 1, "CoverageGap": 1, "ImageLoss": 2,
+                                       "EmptyArtefactRemoved": 2, "EscapedMarkupRepaired": 1,
+                                       "CaptionBound": 1}
+    assert ok["errors"]["image_loss_pages"] == [3]
+    assert ok["errors"]["accepted_image_loss_pages"] == [2]
+    assert ok["candidate"]["accepted_image_loss_pages"] == [2]
+    assert ok["errors"]["html_cleanup"] == {"empty_paragraphs": 2, "empty_tables": 1,
+                                            "escaped_markup_repairs": 3, "captions_bound": 1}
+    assert "Image coverage: unaccepted ImageLoss pages [3]" in md
+    assert "captions bound 1" in md
     assert len(data["documents"]) == 3
 
 
@@ -109,3 +131,7 @@ def test_recall_from_errors_only_without_output_json(tree):
     rep = compare_bundles.build_report(docs, cand, pub, asm)
     ok = next(r for r in rep["documents"] if r["doc_slug"] == "doc-ok")
     assert ok["errors"]["recall_below"] == 1 and ok["errors"]["recall_min"] == 0.5
+    # without output.json the cleanup counters fall back to the error entries
+    assert ok["errors"]["html_cleanup"] == {"empty_paragraphs": 2, "empty_tables": 1,
+                                            "escaped_markup_repairs": 3, "captions_bound": 1}
+    assert ok["errors"]["image_loss_pages"] == [3]

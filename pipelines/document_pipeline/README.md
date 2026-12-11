@@ -1,6 +1,6 @@
 # document_pipeline
 
-Turns a curated list of large public-interest PDFs (transport strategies, statutory reviews, policy reports) into per-section Markdown plus extracted figures, packaged as one reproducible bundle per document and published to `public/documents/`. The full data contract both this pipeline and the web repo build against is [`pipelines/document_pipeline/document-bundle-contract.md`](../../pipelines/document_pipeline/document-bundle-contract.md) — read that first for the frontmatter keys, slug rules, `index.json` shape and bundle layout; this file is about running and triaging the pipeline, not the shape of its output.
+Turns a curated list of large public-interest PDFs (transport strategies, statutory reviews, policy reports) into per-section HTML plus extracted figures, packaged as one reproducible bundle per document and published to `public/documents/`. The full data contract both this pipeline and the web repo build against is [`pipelines/document_pipeline/document-bundle-contract.md`](../../pipelines/document_pipeline/document-bundle-contract.md) — read that first for the frontmatter keys, slug rules, `index.json` shape and bundle layout; this file is about running and triaging the pipeline, not the shape of its output.
 
 The authoritative step order is defined in [`pipeline.json`](pipeline.json). Steps run sequentially; each writes its output to `steps/<step>/output.json`.
 
@@ -18,8 +18,12 @@ The authoritative step order is defined in [`pipeline.json`](pipeline.json). Ste
 | 8 | [`extract_action_status`](steps/extract_action_status/) | For each `role: report` document, reads its annex tables and turns every action row into one dated status observation (status, reported deadline, progress narrative). |
 | 9 | [`fetch_status_annexes`](steps/fetch_status_annexes/) | Downloads each report's declared `status_annex` workbook (xlsx), validating the payload (zip + readable by openpyxl) rather than its content type. Always runs; annexes are a git-ignored download cache, declared by url + sha256 in `documents.yml` and verified before use. |
 | 10 | [`extract_annex_status`](steps/extract_annex_status/) | Reads each annex workbook against a reviewed table of header layouts (fail-closed) and emits one status observation per row, dated from the report's `published_date`. |
-| 11 | [`assemble_sections`](steps/assemble_sections/) | Cuts cleaned blocks into per-section Markdown, interleaves figures, asserts page coverage. |
-| 12 | [`publish_bundles`](steps/publish_bundles/) | Packs each publishable document into a `bundle.tar.gz` and writes `public/documents/index.json`. |
+| 11 | [`convert_pdfs`](steps/convert_pdfs/) | Converts each PDF into page-addressed content blocks (text, tables, figures) with the document's converter (Marker by default, Docling where declared); cached by source sha256. |
+| 12 | [`detect_graphic_pages`](steps/detect_graphic_pages/) | Proposes infographic/vector-map pages from `extract_pages` geometry for curator review against `graphic_pages` in `documents.yml` (proposes only; never decides). |
+| 13 | [`rasterise_graphic_pages`](steps/rasterise_graphic_pages/) | Renders each declared graphic page to one WebP with its text layer as long description. |
+| 14 | [`assemble_sections`](steps/assemble_sections/) | Cuts cleaned blocks into per-section Markdown, interleaves figures, asserts page coverage. |
+| 15 | [`assemble_html`](steps/assemble_html/) | Cuts converter blocks into per-section sanitised HTML, gates publication on coverage, text recall, image coverage and OCR labelling. |
+| 16 | [`publish_bundles`](steps/publish_bundles/) | Packs each publishable document into a `bundle.tar.gz` (contract 3.0.0, incl. `style.css`) and writes `public/documents/index.json`. |
 
 `ocr_pages`, `detect_structure` and `extract_figures` consume `extract_pages/output.json`; `clean_text` consumes `ocr_pages/output.json`; `extract_action_status` and `assemble_sections` both consume `clean_text/output.json`; `fetch_status_annexes` is triggered by `fetch_pdfs` (it reads only `documents.yml`) and `extract_annex_status` consumes `fetch_status_annexes/output.json`. An annex is an attachment of its report: the PDF steps never see it. Their explicit fan-in dependencies are recorded in `pipeline.json` under `input_steps`; the shared runner uses those paths both for staleness checks and for the `--input` argument. Keep that mapping in sync when changing the pipeline order.
 
@@ -183,9 +187,9 @@ The HTML-conversion steps add these. Each step's README has the full table.
 | `detect_graphic_pages` | `GraphicDetectionFailed` | Yes (no record) | Fix the upstream page data and re-run |
 | `detect_graphic_pages` | `UndeclaredGraphicPage`, `GraphicPageNotCandidate` | No | Add or review the `graphic_pages` declaration |
 | `rasterise_graphic_pages` | `SourcePdfMissing`, `GraphicPageRenderFailed`, `DocumentRasterisationFailed` | Yes (no record, retried) | Run `fetch_pdfs`; check the page against the PDF; re-fetch a bad PDF |
-| `assemble_html` | `CoverageGap`, `TextLoss`, `UndeclaredOcrPage`, `PageCountMismatch`, `ImageMissing`, `AssembleHtmlFailed` | Yes (`publishable: false`) | Review the page; `override.json` (`furniture_pages`, `accepted_text_loss`) or `ocr_pages` in `documents.yml` |
+| `assemble_html` | `CoverageGap`, `TextLoss`, `ImageLoss`, `UndeclaredOcrPage`, `PageCountMismatch`, `ImageMissing`, `AssembleHtmlFailed` | Yes (`publishable: false`) | Review the page; `override.json` (`furniture_pages`, `accepted_text_loss`, `accepted_image_loss`) or `ocr_pages` in `documents.yml` |
 | `assemble_html` | `ConversionMissing`, `StructureMissing`, `StructureUnpublishable`, `GraphicPagesUnpublishable`, `GraphicPagesMissing` | Yes (upstream; retried each run) | Fix the named upstream step |
-| `assemble_html` | `BoundaryUnmatched`, `EmptySection`, `HeadingOnlySection`, `StaleFurnitureOverride`, `StaleAcceptedTextLoss`, `DeclaredOcrPageNotOcred`, `OcrPageNotScanned` | No | Informational; see [`steps/assemble_html/README.md`](steps/assemble_html/README.md) |
+| `assemble_html` | `BoundaryUnmatched`, `EmptySection`, `HeadingOnlySection`, `StaleFurnitureOverride`, `StaleAcceptedTextLoss`, `StaleAcceptedImageLoss`, `EmptyArtefactRemoved`, `EscapedMarkupRepaired`, `CaptionBound`, `DeclaredOcrPageNotOcred`, `OcrPageNotScanned` | No | Informational; see [`steps/assemble_html/README.md`](steps/assemble_html/README.md) |
 
 ## Measuring chapter-split accuracy
 

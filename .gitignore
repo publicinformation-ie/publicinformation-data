@@ -95,3 +95,6 @@ pipelines/spc_pipeline/cache/
 pipelines/document_pipeline/.cache/
 # pytest tmp_path root (set by the root conftest.py)
 .cache/pytest-tmp/
+
+# html-validate (test-only, task 4.5 of document-html-cleanup)
+pipelines/document_pipeline/node_modules/

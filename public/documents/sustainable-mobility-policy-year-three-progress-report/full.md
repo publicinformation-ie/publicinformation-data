@@ -14,19 +14,6 @@ Source: https://assets.gov.ie/static/documents/076637ab/Year\_3\_Progress\_Repor
 
 ![](assets/p001-f02.webp)
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
 #### Table of contents
 
 |  | 2 |

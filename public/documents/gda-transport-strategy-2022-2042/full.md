@@ -785,7 +785,8 @@ The strategy was available to view in the NTA's offices which were opened to the
 
 **Figure 6.2:** Outdoor Advertisement on Transport Strategy Review from November 2021
 
-![](assets/p046-f01.webp)![](assets/p046-f02.webp)
+![](assets/p046-f01.webp)
+![](assets/p046-f02.webp)
 
 - **14.** Safety and Security of the Transport System;
 - **15.** Equality in Transport; and
@@ -2350,7 +2351,8 @@ It is the intention of the NTA, in collaboration with TII and the relevant local
 - **•** Serving longer distance bus from south-west Wicklow and east Carlow; and
 - **•** Serving regional bus from Blessington and Baltinglass plus other locations.
 
-![](assets/p139-f01.webp)![](assets/p140-f01.webp)
+![](assets/p139-f01.webp)
+![](assets/p140-f01.webp)
 
 transport across the region. It is proposed to finalise the network of services on a county-by county basis in consultation with local authorities and to undertake a full public consultation on the proposals commencing by early 2022.
 
@@ -2964,7 +2966,8 @@ Reallocation of Roadspace to Sustainable Modes
 Deliver N3-N4
 
 ![](assets/p169-f05.webp)
-![](assets/p169-f06.webp)![](assets/p169-f07.webp)
+![](assets/p169-f06.webp)
+![](assets/p169-f07.webp)
 ![](assets/p169-f08.webp)
 
 Online Improvements

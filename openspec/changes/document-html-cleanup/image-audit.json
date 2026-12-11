@@ -1,0 +1,1495 @@
+{
+  "sample": [
+    "gda-transport-strategy-2022-2042",
+    "national-roads-2040-final-report",
+    "climate-action-plan-2024",
+    "all-island-strategic-rail-review-final-report",
+    "nta-statement-of-strategy-2026-2030",
+    "moving-together-strategy",
+    "ev-infrastructure-strategy",
+    "code-of-practice-recreational-craft"
+  ],
+  "thresholds": [
+    0.001,
+    0.005,
+    0.01,
+    0.02
+  ],
+  "documents": [
+    {
+      "doc_slug": "gda-transport-strategy-2022-2042",
+      "page_count": 244,
+      "declared_graphic_pages": [
+        146
+      ],
+      "pages_with_drawings": 192,
+      "total_drawings": 22528,
+      "embedded_placements": 127,
+      "distinct_xrefs": 123,
+      "converter_image_files": 173,
+      "unaccounted": {
+        "0.001": [
+          {
+            "page": 4,
+            "xrefs": [
+              {
+                "xref": 16,
+                "max_fraction": 1.00664,
+                "width": 2869,
+                "height": 2030,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 5,
+            "xrefs": [
+              {
+                "xref": 23,
+                "max_fraction": 1.0063,
+                "width": 2868,
+                "height": 2030,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 17,
+            "xrefs": [
+              {
+                "xref": 3346,
+                "max_fraction": 2.5155,
+                "width": 3096,
+                "height": 4128,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 65,
+            "xrefs": [
+              {
+                "xref": 385,
+                "max_fraction": 0.00257,
+                "width": 7,
+                "height": 1660,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 105,
+            "xrefs": [
+              {
+                "xref": 3478,
+                "max_fraction": 1.0142,
+                "width": 2424,
+                "height": 1619,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 121,
+            "xrefs": [
+              {
+                "xref": 806,
+                "max_fraction": 0.00227,
+                "width": 6,
+                "height": 1484,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 181,
+            "xrefs": [
+              {
+                "xref": 2847,
+                "max_fraction": 0.0024,
+                "width": 7,
+                "height": 1500,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 197,
+            "xrefs": [
+              {
+                "xref": 2903,
+                "max_fraction": 0.0032,
+                "width": 7,
+                "height": 1251,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 203,
+            "xrefs": [
+              {
+                "xref": 2930,
+                "max_fraction": 0.00285,
+                "width": 8,
+                "height": 1993,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.005": [
+          {
+            "page": 4,
+            "xrefs": [
+              {
+                "xref": 16,
+                "max_fraction": 1.00664,
+                "width": 2869,
+                "height": 2030,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 5,
+            "xrefs": [
+              {
+                "xref": 23,
+                "max_fraction": 1.0063,
+                "width": 2868,
+                "height": 2030,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 17,
+            "xrefs": [
+              {
+                "xref": 3346,
+                "max_fraction": 2.5155,
+                "width": 3096,
+                "height": 4128,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 105,
+            "xrefs": [
+              {
+                "xref": 3478,
+                "max_fraction": 1.0142,
+                "width": 2424,
+                "height": 1619,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.01": [
+          {
+            "page": 4,
+            "xrefs": [
+              {
+                "xref": 16,
+                "max_fraction": 1.00664,
+                "width": 2869,
+                "height": 2030,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 5,
+            "xrefs": [
+              {
+                "xref": 23,
+                "max_fraction": 1.0063,
+                "width": 2868,
+                "height": 2030,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 17,
+            "xrefs": [
+              {
+                "xref": 3346,
+                "max_fraction": 2.5155,
+                "width": 3096,
+                "height": 4128,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 105,
+            "xrefs": [
+              {
+                "xref": 3478,
+                "max_fraction": 1.0142,
+                "width": 2424,
+                "height": 1619,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.02": [
+          {
+            "page": 4,
+            "xrefs": [
+              {
+                "xref": 16,
+                "max_fraction": 1.00664,
+                "width": 2869,
+                "height": 2030,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 5,
+            "xrefs": [
+              {
+                "xref": 23,
+                "max_fraction": 1.0063,
+                "width": 2868,
+                "height": 2030,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 17,
+            "xrefs": [
+              {
+                "xref": 3346,
+                "max_fraction": 2.5155,
+                "width": 3096,
+                "height": 4128,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 105,
+            "xrefs": [
+              {
+                "xref": 3478,
+                "max_fraction": 1.0142,
+                "width": 2424,
+                "height": 1619,
+                "placements": 1
+              }
+            ]
+          }
+        ]
+      },
+      "vector_candidates": [
+        {
+          "page": 131,
+          "drawings": 328
+        },
+        {
+          "page": 157,
+          "drawings": 322
+        }
+      ],
+      "repeat_xrefs_top": [
+        {
+          "xref": 3346,
+          "pages": 2
+        },
+        {
+          "xref": 3436,
+          "pages": 2
+        },
+        {
+          "xref": 3478,
+          "pages": 2
+        },
+        {
+          "xref": 11342,
+          "pages": 1
+        },
+        {
+          "xref": 4,
+          "pages": 1
+        },
+        {
+          "xref": 16,
+          "pages": 1
+        },
+        {
+          "xref": 23,
+          "pages": 1
+        },
+        {
+          "xref": 34,
+          "pages": 1
+        },
+        {
+          "xref": 43,
+          "pages": 1
+        },
+        {
+          "xref": 44,
+          "pages": 1
+        }
+      ]
+    },
+    {
+      "doc_slug": "national-roads-2040-final-report",
+      "page_count": 87,
+      "declared_graphic_pages": [
+        3
+      ],
+      "pages_with_drawings": 87,
+      "total_drawings": 5515,
+      "embedded_placements": 121,
+      "distinct_xrefs": 53,
+      "converter_image_files": 70,
+      "unaccounted": {
+        "0.001": [
+          {
+            "page": 15,
+            "xrefs": [
+              {
+                "xref": 57,
+                "max_fraction": 0.10689,
+                "width": 1125,
+                "height": 827,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 26,
+            "xrefs": [
+              {
+                "xref": 115,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 4
+              },
+              {
+                "xref": 113,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 4
+              },
+              {
+                "xref": 107,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 9
+              },
+              {
+                "xref": 108,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 9
+              },
+              {
+                "xref": 114,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 16
+              },
+              {
+                "xref": 117,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 4
+              },
+              {
+                "xref": 110,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 9
+              },
+              {
+                "xref": 116,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 1
+              },
+              {
+                "xref": 120,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 1
+              },
+              {
+                "xref": 121,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 1
+              },
+              {
+                "xref": 111,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 1
+              },
+              {
+                "xref": 118,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 1
+              },
+              {
+                "xref": 119,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 1
+              },
+              {
+                "xref": 122,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 1
+              },
+              {
+                "xref": 109,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 1
+              },
+              {
+                "xref": 112,
+                "max_fraction": 0.00361,
+                "width": 158,
+                "height": 158,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 28,
+            "xrefs": [
+              {
+                "xref": 128,
+                "max_fraction": 0.33382,
+                "width": 1580,
+                "height": 1839,
+                "placements": 1
+              },
+              {
+                "xref": 129,
+                "max_fraction": 0.02392,
+                "width": 934,
+                "height": 224,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.005": [
+          {
+            "page": 15,
+            "xrefs": [
+              {
+                "xref": 57,
+                "max_fraction": 0.10689,
+                "width": 1125,
+                "height": 827,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 28,
+            "xrefs": [
+              {
+                "xref": 128,
+                "max_fraction": 0.33382,
+                "width": 1580,
+                "height": 1839,
+                "placements": 1
+              },
+              {
+                "xref": 129,
+                "max_fraction": 0.02392,
+                "width": 934,
+                "height": 224,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.01": [
+          {
+            "page": 15,
+            "xrefs": [
+              {
+                "xref": 57,
+                "max_fraction": 0.10689,
+                "width": 1125,
+                "height": 827,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 28,
+            "xrefs": [
+              {
+                "xref": 128,
+                "max_fraction": 0.33382,
+                "width": 1580,
+                "height": 1839,
+                "placements": 1
+              },
+              {
+                "xref": 129,
+                "max_fraction": 0.02392,
+                "width": 934,
+                "height": 224,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.02": [
+          {
+            "page": 15,
+            "xrefs": [
+              {
+                "xref": 57,
+                "max_fraction": 0.10689,
+                "width": 1125,
+                "height": 827,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 28,
+            "xrefs": [
+              {
+                "xref": 128,
+                "max_fraction": 0.33382,
+                "width": 1580,
+                "height": 1839,
+                "placements": 1
+              },
+              {
+                "xref": 129,
+                "max_fraction": 0.02392,
+                "width": 934,
+                "height": 224,
+                "placements": 1
+              }
+            ]
+          }
+        ]
+      },
+      "vector_candidates": [
+        {
+          "page": 2,
+          "drawings": 100
+        },
+        {
+          "page": 85,
+          "drawings": 123
+        }
+      ],
+      "repeat_xrefs_top": [
+        {
+          "xref": 493,
+          "pages": 21
+        },
+        {
+          "xref": 4124,
+          "pages": 1
+        },
+        {
+          "xref": 25,
+          "pages": 1
+        },
+        {
+          "xref": 42,
+          "pages": 1
+        },
+        {
+          "xref": 43,
+          "pages": 1
+        },
+        {
+          "xref": 44,
+          "pages": 1
+        },
+        {
+          "xref": 45,
+          "pages": 1
+        },
+        {
+          "xref": 47,
+          "pages": 1
+        },
+        {
+          "xref": 49,
+          "pages": 1
+        },
+        {
+          "xref": 51,
+          "pages": 1
+        }
+      ]
+    },
+    {
+      "doc_slug": "climate-action-plan-2024",
+      "page_count": 416,
+      "declared_graphic_pages": [],
+      "pages_with_drawings": 230,
+      "total_drawings": 1622,
+      "embedded_placements": 51,
+      "distinct_xrefs": 46,
+      "converter_image_files": 89,
+      "unaccounted": {
+        "0.001": [
+          {
+            "page": 60,
+            "xrefs": [
+              {
+                "xref": 301,
+                "max_fraction": 0.00419,
+                "width": 6,
+                "height": 1728,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.005": [],
+        "0.01": [],
+        "0.02": []
+      },
+      "vector_candidates": [
+        {
+          "page": 68,
+          "drawings": 54
+        }
+      ],
+      "repeat_xrefs_top": [
+        {
+          "xref": 1855,
+          "pages": 6
+        },
+        {
+          "xref": 17974,
+          "pages": 1
+        },
+        {
+          "xref": 17976,
+          "pages": 1
+        },
+        {
+          "xref": 23,
+          "pages": 1
+        },
+        {
+          "xref": 25,
+          "pages": 1
+        },
+        {
+          "xref": 26,
+          "pages": 1
+        },
+        {
+          "xref": 56,
+          "pages": 1
+        },
+        {
+          "xref": 77,
+          "pages": 1
+        },
+        {
+          "xref": 255,
+          "pages": 1
+        },
+        {
+          "xref": 273,
+          "pages": 1
+        }
+      ]
+    },
+    {
+      "doc_slug": "all-island-strategic-rail-review-final-report",
+      "page_count": 162,
+      "declared_graphic_pages": [],
+      "pages_with_drawings": 162,
+      "total_drawings": 14384,
+      "embedded_placements": 429,
+      "distinct_xrefs": 116,
+      "converter_image_files": 155,
+      "unaccounted": {
+        "0.001": [
+          {
+            "page": 41,
+            "xrefs": [
+              {
+                "xref": 172,
+                "max_fraction": 0.61772,
+                "width": 1260,
+                "height": 1680,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.005": [
+          {
+            "page": 41,
+            "xrefs": [
+              {
+                "xref": 172,
+                "max_fraction": 0.61772,
+                "width": 1260,
+                "height": 1680,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.01": [
+          {
+            "page": 41,
+            "xrefs": [
+              {
+                "xref": 172,
+                "max_fraction": 0.61772,
+                "width": 1260,
+                "height": 1680,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.02": [
+          {
+            "page": 41,
+            "xrefs": [
+              {
+                "xref": 172,
+                "max_fraction": 0.61772,
+                "width": 1260,
+                "height": 1680,
+                "placements": 1
+              }
+            ]
+          }
+        ]
+      },
+      "vector_candidates": [],
+      "repeat_xrefs_top": [
+        {
+          "xref": 10,
+          "pages": 161
+        },
+        {
+          "xref": 150,
+          "pages": 8
+        },
+        {
+          "xref": 328,
+          "pages": 4
+        },
+        {
+          "xref": 51,
+          "pages": 2
+        },
+        {
+          "xref": 52,
+          "pages": 2
+        },
+        {
+          "xref": 96,
+          "pages": 2
+        },
+        {
+          "xref": 90,
+          "pages": 2
+        },
+        {
+          "xref": 88,
+          "pages": 2
+        },
+        {
+          "xref": 86,
+          "pages": 2
+        },
+        {
+          "xref": 92,
+          "pages": 2
+        }
+      ]
+    },
+    {
+      "doc_slug": "nta-statement-of-strategy-2026-2030",
+      "page_count": 28,
+      "declared_graphic_pages": [],
+      "pages_with_drawings": 28,
+      "total_drawings": 835,
+      "embedded_placements": 37,
+      "distinct_xrefs": 37,
+      "converter_image_files": 13,
+      "unaccounted": {
+        "0.001": [
+          {
+            "page": 5,
+            "xrefs": [
+              {
+                "xref": 18,
+                "max_fraction": 0.00749,
+                "width": 423,
+                "height": 155,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 6,
+            "xrefs": [
+              {
+                "xref": 23,
+                "max_fraction": 0.03132,
+                "width": 525,
+                "height": 520,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 7,
+            "xrefs": [
+              {
+                "xref": 29,
+                "max_fraction": 0.00766,
+                "width": 386,
+                "height": 173,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.005": [
+          {
+            "page": 5,
+            "xrefs": [
+              {
+                "xref": 18,
+                "max_fraction": 0.00749,
+                "width": 423,
+                "height": 155,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 6,
+            "xrefs": [
+              {
+                "xref": 23,
+                "max_fraction": 0.03132,
+                "width": 525,
+                "height": 520,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 7,
+            "xrefs": [
+              {
+                "xref": 29,
+                "max_fraction": 0.00766,
+                "width": 386,
+                "height": 173,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.01": [
+          {
+            "page": 6,
+            "xrefs": [
+              {
+                "xref": 23,
+                "max_fraction": 0.03132,
+                "width": 525,
+                "height": 520,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.02": [
+          {
+            "page": 6,
+            "xrefs": [
+              {
+                "xref": 23,
+                "max_fraction": 0.03132,
+                "width": 525,
+                "height": 520,
+                "placements": 1
+              }
+            ]
+          }
+        ]
+      },
+      "vector_candidates": [],
+      "repeat_xrefs_top": [
+        {
+          "xref": 7,
+          "pages": 1
+        },
+        {
+          "xref": 11,
+          "pages": 1
+        },
+        {
+          "xref": 18,
+          "pages": 1
+        },
+        {
+          "xref": 23,
+          "pages": 1
+        },
+        {
+          "xref": 29,
+          "pages": 1
+        },
+        {
+          "xref": 190,
+          "pages": 1
+        },
+        {
+          "xref": 192,
+          "pages": 1
+        },
+        {
+          "xref": 193,
+          "pages": 1
+        },
+        {
+          "xref": 194,
+          "pages": 1
+        },
+        {
+          "xref": 195,
+          "pages": 1
+        }
+      ]
+    },
+    {
+      "doc_slug": "moving-together-strategy",
+      "page_count": 176,
+      "declared_graphic_pages": [
+        172
+      ],
+      "pages_with_drawings": 81,
+      "total_drawings": 482,
+      "embedded_placements": 64,
+      "distinct_xrefs": 64,
+      "converter_image_files": 83,
+      "unaccounted": {
+        "0.001": [
+          {
+            "page": 29,
+            "xrefs": [
+              {
+                "xref": 95,
+                "max_fraction": 0.40687,
+                "width": 741,
+                "height": 640,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.005": [
+          {
+            "page": 29,
+            "xrefs": [
+              {
+                "xref": 95,
+                "max_fraction": 0.40687,
+                "width": 741,
+                "height": 640,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.01": [
+          {
+            "page": 29,
+            "xrefs": [
+              {
+                "xref": 95,
+                "max_fraction": 0.40687,
+                "width": 741,
+                "height": 640,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.02": [
+          {
+            "page": 29,
+            "xrefs": [
+              {
+                "xref": 95,
+                "max_fraction": 0.40687,
+                "width": 741,
+                "height": 640,
+                "placements": 1
+              }
+            ]
+          }
+        ]
+      },
+      "vector_candidates": [],
+      "repeat_xrefs_top": [
+        {
+          "xref": 10220,
+          "pages": 1
+        },
+        {
+          "xref": 10221,
+          "pages": 1
+        },
+        {
+          "xref": 10222,
+          "pages": 1
+        },
+        {
+          "xref": 10223,
+          "pages": 1
+        },
+        {
+          "xref": 10224,
+          "pages": 1
+        },
+        {
+          "xref": 15,
+          "pages": 1
+        },
+        {
+          "xref": 32,
+          "pages": 1
+        },
+        {
+          "xref": 48,
+          "pages": 1
+        },
+        {
+          "xref": 53,
+          "pages": 1
+        },
+        {
+          "xref": 70,
+          "pages": 1
+        }
+      ]
+    },
+    {
+      "doc_slug": "ev-infrastructure-strategy",
+      "page_count": 92,
+      "declared_graphic_pages": [
+        79
+      ],
+      "pages_with_drawings": 70,
+      "total_drawings": 2960,
+      "embedded_placements": 76,
+      "distinct_xrefs": 73,
+      "converter_image_files": 131,
+      "unaccounted": {
+        "0.001": [
+          {
+            "page": 17,
+            "xrefs": [
+              {
+                "xref": 53,
+                "max_fraction": 0.0026,
+                "width": 5,
+                "height": 1226,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 26,
+            "xrefs": [
+              {
+                "xref": 88,
+                "max_fraction": 0.00243,
+                "width": 5,
+                "height": 1227,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 68,
+            "xrefs": [
+              {
+                "xref": 293,
+                "max_fraction": 0.00243,
+                "width": 5,
+                "height": 1227,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.005": [],
+        "0.01": [],
+        "0.02": []
+      },
+      "vector_candidates": [
+        {
+          "page": 73,
+          "drawings": 92
+        }
+      ],
+      "repeat_xrefs_top": [
+        {
+          "xref": 2415,
+          "pages": 2
+        },
+        {
+          "xref": 2416,
+          "pages": 2
+        },
+        {
+          "xref": 1265,
+          "pages": 2
+        },
+        {
+          "xref": 2420,
+          "pages": 1
+        },
+        {
+          "xref": 22,
+          "pages": 1
+        },
+        {
+          "xref": 20,
+          "pages": 1
+        },
+        {
+          "xref": 28,
+          "pages": 1
+        },
+        {
+          "xref": 31,
+          "pages": 1
+        },
+        {
+          "xref": 32,
+          "pages": 1
+        },
+        {
+          "xref": 33,
+          "pages": 1
+        }
+      ]
+    },
+    {
+      "doc_slug": "code-of-practice-recreational-craft",
+      "page_count": 268,
+      "declared_graphic_pages": [
+        168
+      ],
+      "pages_with_drawings": 266,
+      "total_drawings": 9840,
+      "embedded_placements": 157,
+      "distinct_xrefs": 146,
+      "converter_image_files": 205,
+      "unaccounted": {
+        "0.001": [
+          {
+            "page": 35,
+            "xrefs": [
+              {
+                "xref": 132,
+                "max_fraction": 0.00369,
+                "width": 5,
+                "height": 860,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 87,
+            "xrefs": [
+              {
+                "xref": 324,
+                "max_fraction": 0.45314,
+                "width": 878,
+                "height": 562,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 102,
+            "xrefs": [
+              {
+                "xref": 385,
+                "max_fraction": 0.00277,
+                "width": 5,
+                "height": 710,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 107,
+            "xrefs": [
+              {
+                "xref": 414,
+                "max_fraction": 0.00256,
+                "width": 5,
+                "height": 620,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 139,
+            "xrefs": [
+              {
+                "xref": 562,
+                "max_fraction": 0.65563,
+                "width": 882,
+                "height": 809,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 161,
+            "xrefs": [
+              {
+                "xref": 689,
+                "max_fraction": 0.00263,
+                "width": 6,
+                "height": 493,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 188,
+            "xrefs": [
+              {
+                "xref": 876,
+                "max_fraction": 0.0037,
+                "width": 5,
+                "height": 873,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 195,
+            "xrefs": [
+              {
+                "xref": 922,
+                "max_fraction": 0.00312,
+                "width": 5,
+                "height": 712,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 242,
+            "xrefs": [
+              {
+                "xref": 1128,
+                "max_fraction": 0.00109,
+                "width": 35,
+                "height": 35,
+                "placements": 2
+              },
+              {
+                "xref": 1129,
+                "max_fraction": 0.00108,
+                "width": 35,
+                "height": 35,
+                "placements": 2
+              },
+              {
+                "xref": 1126,
+                "max_fraction": 0.00108,
+                "width": 35,
+                "height": 35,
+                "placements": 2
+              },
+              {
+                "xref": 1127,
+                "max_fraction": 0.00108,
+                "width": 35,
+                "height": 35,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.005": [
+          {
+            "page": 87,
+            "xrefs": [
+              {
+                "xref": 324,
+                "max_fraction": 0.45314,
+                "width": 878,
+                "height": 562,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 139,
+            "xrefs": [
+              {
+                "xref": 562,
+                "max_fraction": 0.65563,
+                "width": 882,
+                "height": 809,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.01": [
+          {
+            "page": 87,
+            "xrefs": [
+              {
+                "xref": 324,
+                "max_fraction": 0.45314,
+                "width": 878,
+                "height": 562,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 139,
+            "xrefs": [
+              {
+                "xref": 562,
+                "max_fraction": 0.65563,
+                "width": 882,
+                "height": 809,
+                "placements": 1
+              }
+            ]
+          }
+        ],
+        "0.02": [
+          {
+            "page": 87,
+            "xrefs": [
+              {
+                "xref": 324,
+                "max_fraction": 0.45314,
+                "width": 878,
+                "height": 562,
+                "placements": 1
+              }
+            ]
+          },
+          {
+            "page": 139,
+            "xrefs": [
+              {
+                "xref": 562,
+                "max_fraction": 0.65563,
+                "width": 882,
+                "height": 809,
+                "placements": 1
+              }
+            ]
+          }
+        ]
+      },
+      "vector_candidates": [
+        {
+          "page": 204,
+          "drawings": 128
+        }
+      ],
+      "repeat_xrefs_top": [
+        {
+          "xref": 17986,
+          "pages": 1
+        },
+        {
+          "xref": 34,
+          "pages": 1
+        },
+        {
+          "xref": 41,
+          "pages": 1
+        },
+        {
+          "xref": 39,
+          "pages": 1
+        },
+        {
+          "xref": 49,
+          "pages": 1
+        },
+        {
+          "xref": 61,
+          "pages": 1
+        },
+        {
+          "xref": 73,
+          "pages": 1
+        },
+        {
+          "xref": 114,
+          "pages": 1
+        },
+        {
+          "xref": 123,
+          "pages": 1
+        },
+        {
+          "xref": 132,
+          "pages": 1
+        }
+      ]
+    }
+  ]
+}

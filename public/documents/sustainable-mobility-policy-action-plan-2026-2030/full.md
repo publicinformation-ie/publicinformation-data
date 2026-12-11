@@ -14,19 +14,6 @@ Source: https://assets.gov.ie/static/documents/7da21a41/Sustainable\_Mobility\_P
 
 ![](assets/p001-f02.webp)
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
 #### Table of contents
 
 | Minister's Foreword | 2 |

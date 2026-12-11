@@ -2,8 +2,10 @@
 """Read-only corpus comparison: candidate bundles vs published bundles.
 
 Covers every documents.yml entry (held and failed included): publishability on
-each side, coverage gaps, recall per page, section / word counts, figure and
-graphic-page counts, slug-set changes and errors by type.
+each side, coverage gaps, recall per page, image coverage per page, HTML
+cleanup counts (empty-artefact removals, escaped-markup repairs, caption
+bindings), section / word counts, figure and graphic-page counts, slug-set
+changes and errors by type.
 
 Writes ONLY to --out (and --json). Everything else is opened read-only.
 Refuses an output path inside public/, any steps/<step>/ directory, or the
@@ -99,6 +101,9 @@ def _meta_stats(root, slug):
         "graphic_pages": g,
         "gaps": cov.get("gaps") or [],
         "overlaps": cov.get("overlaps") or [],
+        "accepted_image_loss_pages": sorted(
+            a["page"] for a in cov.get("accepted_image_loss") or []
+            if isinstance(a, dict) and isinstance(a.get("page"), int)),
         "converter": meta.get("converter"),
     }
 
@@ -168,12 +173,23 @@ def _entry_slug(entry, slugs):
     return None
 
 
-def _errors_for(entries, slug, slugs, threshold=None, recall=None):
+_CLEANUP_KEYS = ("empty_paragraphs", "empty_tables", "escaped_markup_repairs", "captions_bound")
+_CLEANUP_ERROR_KEYS = {
+    "EmptyArtefactRemoved": None,  # split by context.artefact below
+    "EscapedMarkupRepaired": "escaped_markup_repairs",
+    "CaptionBound": "captions_bound",
+}
+
+
+def _errors_for(entries, slug, slugs, threshold=None, recall=None, cleanup=None):
     """`recall` is the document's `output.json` {page: share} map: when present
     it supplies every page's recall (the errors only list pages below the
-    threshold)."""
+    threshold). `cleanup` is the record's `html_cleanup` counters when present;
+    otherwise counts are summed from the cleanup error entries."""
     threshold = recall_threshold() if threshold is None else threshold
-    out: dict[str, Any] = {"by_type": {}, "recall_min": None, "recall_pages": 0, "recall_below": 0, "gaps": []}
+    out: dict[str, Any] = {"by_type": {}, "recall_min": None, "recall_pages": 0, "recall_below": 0,
+                           "gaps": [], "image_loss_pages": [], "accepted_image_loss_pages": [],
+                           "html_cleanup": {k: 0 for k in _CLEANUP_KEYS}}
     if entries is None:
         return None
     if recall:
@@ -181,6 +197,8 @@ def _errors_for(entries, slug, slugs, threshold=None, recall=None):
         out["recall_pages"] = len(vals)
         out["recall_min"] = min(vals) if vals else None
         out["recall_below"] = sum(v < threshold for v in vals)
+    if isinstance(cleanup, dict):
+        out["html_cleanup"] = {k: int(cleanup.get(k) or 0) for k in _CLEANUP_KEYS}
     for e in entries:
         if not isinstance(e, dict) or _entry_slug(e, slugs) != slug:
             continue
@@ -195,6 +213,17 @@ def _errors_for(entries, slug, slugs, threshold=None, recall=None):
                 out["recall_below"] += 1
         if t == "CoverageGap" and "page" in ctx:
             out["gaps"].append(ctx["page"])
+        if t == "ImageLoss" and "page" in ctx:
+            key = "accepted_image_loss_pages" if ctx.get("accepted") else "image_loss_pages"
+            out[key].append(ctx["page"])
+        if not isinstance(cleanup, dict) and t in _CLEANUP_ERROR_KEYS:
+            count = int(ctx.get("count") or 1)
+            ckey = _CLEANUP_ERROR_KEYS[t]
+            if ckey is None:
+                ckey = "empty_tables" if ctx.get("artefact") == "table" else "empty_paragraphs"
+            out["html_cleanup"][ckey] += count
+    out["image_loss_pages"] = sorted(set(out["image_loss_pages"]))
+    out["accepted_image_loss_pages"] = sorted(set(out["accepted_image_loss_pages"]))
     return out
 
 
@@ -218,14 +247,17 @@ def build_report(documents, candidate, published, assemble_html=None):
             "converter": d.get("converter"),
             "graphic_pages_configured": d.get("graphic_pages"),
             "published": {k: v for k, v in old.items() if k != "stats"} | {"sections": len(os_), "word_counts": os_,
-                          **{k: (old["stats"] or {}).get(k) for k in ("figures", "graphic_pages", "gaps")}},
+                          **{k: (old["stats"] or {}).get(k)
+                             for k in ("figures", "graphic_pages", "gaps", "accepted_image_loss_pages")}},
             "candidate": {k: v for k, v in new.items() if k != "stats"} | {"sections": len(ns), "word_counts": ns,
-                          **{k: (new["stats"] or {}).get(k) for k in ("figures", "graphic_pages", "gaps")}},
+                          **{k: (new["stats"] or {}).get(k)
+                             for k in ("figures", "graphic_pages", "gaps", "accepted_image_loss_pages")}},
             "slugs_added": sorted(set(ns) - set(os_)) if (new["stats"] and old["stats"]) else [],
             "slugs_removed": sorted(set(os_) - set(ns)) if (new["stats"] and old["stats"]) else [],
             "slug_set_changed": bool(new["stats"] and old["stats"] and set(ns) != set(os_)),
             "errors": _errors_for(asm, slug, slugset, threshold,
-                                  (asm_out.get(slug) or {}).get("recall")),
+                                  (asm_out.get(slug) or {}).get("recall"),
+                                  (asm_out.get(slug) or {}).get("html_cleanup")),
         })
     return {"recall_threshold": threshold, "documents": rows}
 
@@ -245,14 +277,15 @@ def render_markdown(report):
     rows = report["documents"]
     L = ["# Corpus comparison: candidate vs published", "",
          f"Documents: {len(rows)}. Recall threshold: {report['recall_threshold']}.", "",
-         "| Document | Published | Candidate | Sections old/new | Figures old/new | Graphic pages old/new | Recall min (below) | Slugs changed |",
-         "|---|---|---|---|---|---|---|---|"]
+         "| Document | Published | Candidate | Sections old/new | Figures old/new | Graphic pages old/new | Recall min (below) | ImageLoss pages | Slugs changed |",
+         "|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
         p, c, e = r["published"], r["candidate"], r["errors"]
         rec = "-" if not e or e["recall_min"] is None else f"{e['recall_min']:.2f} ({e['recall_below']})"
+        iloss = "-" if not e else str(len(e["image_loss_pages"]))
         L.append(f"| {r['doc_slug']} | {p['status']} | {c['status']} | {p['sections']}/{c['sections']} "
                  f"| {_cell(p['figures'])}/{_cell(c['figures'])} | {_cell(p['graphic_pages'])}/{_cell(c['graphic_pages'])} "
-                 f"| {rec} | {'yes' if r['slug_set_changed'] else 'no'} |")
+                 f"| {rec} | {iloss} | {'yes' if r['slug_set_changed'] else 'no'} |")
     L += ["", "## Slug-set changes", ""]
     changed = [r for r in rows if r["slug_set_changed"]]
     if not changed:
@@ -276,6 +309,13 @@ def render_markdown(report):
                      f"{e['recall_below']} below {report['recall_threshold']}")
             if e["gaps"]:
                 L.append(f"- Assemble coverage gaps: {e['gaps']}")
+            L.append(f"- Image coverage: unaccepted ImageLoss pages {e['image_loss_pages'] or 'none'}; "
+                     f"accepted {e['accepted_image_loss_pages'] or 'none'} "
+                     f"(candidate meta accepted_image_loss pages: {_cell(c.get('accepted_image_loss_pages'))})")
+            hc = e["html_cleanup"]
+            L.append(f"- HTML cleanup (candidate): empty paragraphs {hc['empty_paragraphs']}, "
+                     f"empty tables {hc['empty_tables']}, escaped-markup repairs "
+                     f"{hc['escaped_markup_repairs']}, captions bound {hc['captions_bound']}")
         keys = sorted(set(p["word_counts"]) | set(c["word_counts"]))
         if keys:
             L += ["", "| Section | Words old | Words new |", "|---|---|---|"]

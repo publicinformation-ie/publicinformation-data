@@ -120,9 +120,19 @@ def fixture_run(tmp_path_factory):
     # experiments/ is never imported by a step, and the PDF-to-HTML bake-off
     # keeps multi-GB converter venvs under it; copying it made each run ~8 GB.
     shutil.copytree(PIPELINE_SRC, pipeline_copy,
-                    ignore=shutil.ignore_patterns("__pycache__", "experiments"))
+                    ignore=shutil.ignore_patterns("__pycache__", "experiments", "node_modules"))
 
     (pipeline_copy / "documents.yml").write_text(DOCUMENTS_YML, encoding="utf-8")
+
+    # The fixture PDF carries an image on page 3 that the seeded converter
+    # blocks do not reproduce, so the image-coverage guard would (correctly)
+    # block publication. Accept it in the copied override only.
+    override_path = pipeline_copy / "steps/assemble_html/override.json"
+    override = json.loads(override_path.read_text(encoding="utf-8")) if override_path.exists() else {}
+    override.setdefault(DOC_SLUG, {}).setdefault("accepted_image_loss", []).append(
+        {"page": 3, "reason": "E2E fixture: seeded blocks carry no image for the "
+                              "fixture PDF page-3 image (fixture-local acceptance)."})
+    override_path.write_text(json.dumps(override, indent=2) + "\n", encoding="utf-8")
 
     steps_dir = pipeline_copy / "steps"
     for step in STEPS:
@@ -194,7 +204,7 @@ def test_all_chain_steps_exit_zero(fixture_run):
 def test_index_json_lists_the_fixture_document_with_its_page_count(fixture_run):
     public_root = _public_root(fixture_run)
     index = json.loads((public_root / "index.json").read_text(encoding="utf-8"))
-    assert index["version"] == "2.0.0"
+    assert index["version"] == "3.0.0"
     assert index["failed"] == []
     (entry,) = [d for d in index["documents"] if d["doc_slug"] == DOC_SLUG]
     assert entry["page_count"] == 4
@@ -205,6 +215,8 @@ def test_bundle_unpacks_and_every_meta_json_path_resolves(fixture_run):
     members = _read_bundle(public_root)
 
     assert "meta.json" in members
+    assert "style.css" in members  # contract 3.0.0
+    assert members["full.html"].decode().startswith("<!DOCTYPE html>")
     meta = json.loads(members["meta.json"])
 
     for chapter in meta["chapters"]:

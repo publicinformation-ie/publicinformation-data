@@ -1291,7 +1291,8 @@ Further guidance is available within National (Infrastructure) Guidelines and St
 **Figure 4.6, Figure 4.7,** and **Figure 4.8** outline permissible layouts for access control. **Figure 4.9** and **Figure 4.10** provides an outline arrangement for a farm / crossing.
 
 ![Figure 4.6 Staggered Approach Barrier](assets/p042-f01.webp)
-![Figure 4.7 Access Gate](assets/p042-f02.webp)![Figure 4.8 Access Bollards](assets/p043-f01.webp)
+![Figure 4.7 Access Gate](assets/p042-f02.webp)
+![Figure 4.8 Access Bollards](assets/p043-f01.webp)
 
 When bollards are being installed, the following shall be considered:
 

@@ -443,7 +443,7 @@ Measure: Delivering an inclusive programme of engagement at the national, region
 
 50% renewable electricity share of demand.
 
-1.3 MtCO<sub>2</sub>eq.
+1.3 MtCO2eq.
 
 **Accelerate Renewable Energy Generation**
 
@@ -529,9 +529,9 @@ Decrease embodied carbon in construction materials produced and used in Ireland 
 
 Theme:
 
-At least 1 TWh consumption of zero emission gas for industrial heating<sup>2</sup>
+At least 1 TWh consumption of zero emission gas for industrial heating2
 
-0.2 MtCO<sub>2</sub>eq.
+0.2 MtCO2eq.
 
 Increasing Use of Zero-emission Gas
 
@@ -727,9 +727,9 @@ Note: abatement potential and KPIs are shared by all four measures (Commercial S
 
 ##### Theme:
 
-Support the delivery of savings of 0.375 MtCO<sub>2</sub>eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
+Support the delivery of savings of 0.375 MtCO2eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
 
-0.375 MtCO<sub>2</sub>eq.
+0.375 MtCO2eq.
 
 #### **Decarbonisation of Public and Commercial** **Heating**
 
@@ -833,7 +833,7 @@ Included in Basket of Sustainable Transport /
 
 Shift
 
-Demand Management Measures: 0.7 MtCO<sub>2</sub>eq.
+Demand Management Measures: 0.7 MtCO2eq.
 
 #### Measure: Active Travel Infrastructure Programme
 
@@ -972,7 +972,7 @@ Increasing Biofuels Blend Rates to E10/B12
 
 Measure: Reducing chemical N use and use of low emission chemical fertilisers
 
-2025 Abatement Potential for Measure: 0.75-0.9 MtCO<sub>2</sub>eq.
+2025 Abatement Potential for Measure: 0.75-0.9 MtCO2eq.
 
 Reduce Chemical N Use to a maximum of 330,000 tonnes
 
