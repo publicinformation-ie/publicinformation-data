@@ -41,6 +41,24 @@ def pick_best_url(body: dict) -> str | None:
     return candidates[0] if candidates else None
 
 
+def evict_failed_bodies(writer, errors_path: Path, override_path: Path) -> None:
+    """Evict bodies that failed last run so this run retries them.
+
+    A body with a record in override.json is skipped: its URL was confirmed
+    by hand, and evicting it would drop the override the writer just loaded."""
+    if not errors_path.exists():
+        return
+    failed_ids = {
+        e["context"]["public_body_id"]
+        for e in read_json(errors_path)
+        if isinstance(e, dict) and "public_body_id" in (e.get("context") or {})
+    }
+    if override_path.exists():
+        failed_ids -= {r.get("public_body_id") for r in read_json(override_path)}
+    if failed_ids:
+        writer._evict_keys(failed_ids)
+
+
 def process(input_data, step_dir, writer, verbose=False):
     errors_path = Path(step_dir) / "errors.json"
     write_json(errors_path, [])
@@ -118,16 +136,7 @@ def main():
                                override_path=override_path,
                                target_public_body=args.public_body)
 
-    errors_path = step_dir / "errors.json"
-    if errors_path.exists():
-        prior_errors = read_json(errors_path)
-        failed_ids = {
-            e["context"]["public_body_id"]
-            for e in prior_errors
-            if isinstance(e, dict) and "context" in e and "public_body_id" in e["context"]
-        }
-        if failed_ids:
-            writer._evict_keys(failed_ids)
+    evict_failed_bodies(writer, step_dir / "errors.json", override_path)
 
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")

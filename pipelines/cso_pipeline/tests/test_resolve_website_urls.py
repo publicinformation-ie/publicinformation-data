@@ -192,3 +192,30 @@ def test_bot_challenge_does_not_drop_a_lower_priority_candidate(tmp_path):
 
     assert result["official_website_url"] == "https://www.hsa.ie/"
     assert len(errors) == 1
+
+
+def test_override_survives_retry_of_previously_failed_body(tmp_path):
+    """A body that failed last run is retried, unless override.json now gives
+    its URL by hand: the override must stay, not be evicted and re-fetched."""
+    from steps.resolve_website_urls.process import evict_failed_bodies
+    from lib.file_utils import write_json
+
+    override = {"public_body_id": 2, "name": "B", "official_website_url": "https://b.ie/",
+                "overridden": True, "source_method": "manual"}
+    write_json(tmp_path / "override.json", [override])
+    write_json(tmp_path / "output.json", {"metadata": {}, "results": [
+        {"public_body_id": 1, "name": "A", "official_website_url": None},
+        {"public_body_id": 2, "name": "B", "official_website_url": None},
+    ]})
+    write_json(tmp_path / "errors.json", [
+        {"error_type": "NoUsableCandidate", "context": {"public_body_id": 1}},
+        {"error_type": "NoUsableCandidate", "context": {"public_body_id": 2}},
+    ])
+    writer = IncrementalWriter(tmp_path / "output.json", "resolve_website_urls",
+                               override_path=tmp_path / "override.json")
+
+    evict_failed_bodies(writer, tmp_path / "errors.json", tmp_path / "override.json")
+
+    assert not writer.is_processed(1)  # still retried
+    assert writer.is_processed(2)      # override kept
+    assert [r for r in writer.results if r["public_body_id"] == 2] == [override]

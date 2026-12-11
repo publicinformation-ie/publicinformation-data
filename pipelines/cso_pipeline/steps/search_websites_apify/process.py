@@ -30,6 +30,22 @@ def score_confidence(domain: str, body_name: str) -> str:
     return "low"
 
 
+def _drop_errors_for(step_dir, body_ids: set) -> None:
+    """Remove prior errors for bodies this run searches again.
+
+    A resumed run (no --force) re-searches only dirty bodies. Without this,
+    their old errors outlive the new result in errors.json."""
+    errors_path = Path(step_dir) / "errors.json"
+    if not errors_path.exists():
+        return
+    prior = read_json(errors_path)
+    kept = [e for e in prior
+            if not (isinstance(e, dict)
+                    and (e.get("context") or {}).get("public_body_id") in body_ids)]
+    if len(kept) != len(prior):
+        write_json(errors_path, kept)
+
+
 def process(input_data, step_dir, writer, verbose=False):
     bodies = input_data.get("public_bodies") or input_data.get("results", [])
 
@@ -48,6 +64,8 @@ def process(input_data, step_dir, writer, verbose=False):
 
     if not to_search:
         return
+
+    _drop_errors_for(step_dir, {b["public_body_id"] for b in to_search})
 
     queries = [build_query(b) for b in to_search]
     try:
