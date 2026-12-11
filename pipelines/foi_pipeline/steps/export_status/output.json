@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-11-12T13:35:14.413018+00:00"
+    "completed_at": "2026-12-11T17:06:44.751032+00:00"
   },
   "public_bodies": [
     {
@@ -137,7 +137,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 660,
+          "valid": 375,
           "errors": 0,
           "status": "success"
         }
@@ -343,7 +343,7 @@
         },
         "disclosure_files": {
           "total": 2,
-          "valid": 1,
+          "valid": 0,
           "failed": 0,
           "status": "success"
         },
@@ -419,7 +419,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 88,
+          "valid": 74,
           "errors": 0,
           "status": "success"
         }
@@ -484,7 +484,7 @@
         },
         "disclosure_files": {
           "total": 3,
-          "valid": 2,
+          "valid": 0,
           "failed": 0,
           "status": "success"
         },
@@ -561,7 +561,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 369,
+          "valid": 234,
           "errors": 0,
           "status": "success"
         }
@@ -1055,7 +1055,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 328,
+          "valid": 79,
           "errors": 0,
           "status": "success"
         }
@@ -1233,7 +1233,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1729,
+          "valid": 1319,
           "errors": 0,
           "status": "success"
         }
@@ -1268,7 +1268,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 93,
+          "valid": 55,
           "errors": 0,
           "status": "success"
         }
@@ -1370,14 +1370,14 @@
         },
         "disclosure_files": {
           "total": 114,
-          "valid": 2,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 42,
+          "valid": 0,
           "errors": 0,
-          "status": "success"
+          "status": "failed"
         }
       },
       "public_body_name": "Crawford Art Gallery",
@@ -1440,7 +1440,7 @@
         },
         "disclosure_files": {
           "total": 1,
-          "valid": 1,
+          "valid": 0,
           "failed": 0,
           "status": "success"
         },
@@ -1517,7 +1517,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1568,
+          "valid": 1554,
           "errors": 0,
           "status": "success"
         }
@@ -1657,12 +1657,12 @@
         },
         "disclosure_files": {
           "total": 24,
-          "valid": 23,
+          "valid": 24,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 881,
+          "valid": 703,
           "errors": 0,
           "status": "success"
         }
@@ -1734,9 +1734,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 701,
+          "valid": 0,
           "errors": 0,
-          "status": "success"
+          "status": "failed"
         }
       },
       "public_body_name": "Department of Enterprise, Tourism and Employment",
@@ -1808,7 +1808,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1293,
+          "valid": 822,
           "errors": 0,
           "status": "success"
         }
@@ -1844,7 +1844,7 @@
           "status": "failed"
         },
         "foi_requests": {
-          "valid": 32,
+          "valid": 173,
           "errors": 0,
           "status": "success"
         }
@@ -1917,7 +1917,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 4174,
+          "valid": 4122,
           "errors": 0,
           "status": "success"
         }
@@ -1953,7 +1953,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2796,
+          "valid": 2757,
           "errors": 0,
           "status": "success"
         }
@@ -2029,7 +2029,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 597,
+          "valid": 419,
           "errors": 0,
           "status": "success"
         }
@@ -2099,7 +2099,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2077,
+          "valid": 2028,
           "errors": 0,
           "status": "success"
         }
@@ -2136,7 +2136,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2678,
+          "valid": 2499,
           "errors": 0,
           "status": "success"
         }
@@ -2317,7 +2317,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 634,
+          "valid": 712,
           "errors": 0,
           "status": "success"
         }
@@ -2459,7 +2459,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 662,
+          "valid": 762,
           "errors": 0,
           "status": "success"
         }
@@ -2495,7 +2495,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 199,
+          "valid": 206,
           "errors": 0,
           "status": "success"
         }
@@ -2743,7 +2743,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 710,
+          "valid": 691,
           "errors": 0,
           "status": "success"
         }
@@ -2778,7 +2778,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 85,
+          "valid": 67,
           "errors": 0,
           "status": "success"
         }
@@ -2815,7 +2815,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 645,
+          "valid": 903,
           "errors": 0,
           "status": "success"
         }
@@ -2846,7 +2846,7 @@
         },
         "disclosure_files": {
           "total": 8,
-          "valid": 1,
+          "valid": 0,
           "failed": 0,
           "status": "success"
         },
@@ -3097,7 +3097,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 62,
+          "valid": 13,
           "errors": 0,
           "status": "success"
         }
@@ -3132,7 +3132,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 742,
+          "valid": 639,
           "errors": 0,
           "status": "success"
         }
@@ -3162,7 +3162,7 @@
         },
         "disclosure_files": {
           "total": 2,
-          "valid": 1,
+          "valid": 0,
           "failed": 0,
           "status": "success"
         },
@@ -3202,7 +3202,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 123,
+          "valid": 185,
           "errors": 0,
           "status": "success"
         }
@@ -3798,7 +3798,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 48,
+          "valid": 51,
           "errors": 0,
           "status": "success"
         }
@@ -3934,7 +3934,7 @@
         },
         "disclosure_files": {
           "total": 2,
-          "valid": 1,
+          "valid": 0,
           "failed": 0,
           "status": "success"
         },
@@ -3969,12 +3969,12 @@
         },
         "disclosure_files": {
           "total": 89,
-          "valid": 77,
+          "valid": 76,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 682,
+          "valid": 670,
           "errors": 0,
           "status": "success"
         }
@@ -4327,9 +4327,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 34,
+          "valid": 0,
           "errors": 0,
-          "status": "success"
+          "status": "failed"
         }
       },
       "public_body_name": "Law Reform Commission",
@@ -4432,7 +4432,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 534,
+          "valid": 140,
           "errors": 0,
           "status": "success"
         }
@@ -4467,9 +4467,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 79,
+          "valid": 0,
           "errors": 0,
-          "status": "success"
+          "status": "failed"
         }
       },
       "public_body_name": "Limerick and Clare Education and Training Board",
@@ -4503,7 +4503,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1552,
+          "valid": 1555,
           "errors": 0,
           "status": "success"
         }
@@ -4533,7 +4533,7 @@
         },
         "disclosure_files": {
           "total": 1,
-          "valid": 1,
+          "valid": 0,
           "failed": 0,
           "status": "success"
         },
@@ -4574,9 +4574,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 125,
+          "valid": 0,
           "errors": 0,
-          "status": "success"
+          "status": "failed"
         }
       },
       "public_body_name": "Longford and Westmeath Education and Training Board",
@@ -4682,7 +4682,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 985,
+          "valid": 921,
           "errors": 0,
           "status": "success"
         }
@@ -4788,7 +4788,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1138,
+          "valid": 1132,
           "errors": 0,
           "status": "success"
         }
@@ -5069,7 +5069,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 272,
+          "valid": 251,
           "errors": 0,
           "status": "success"
         }
@@ -5174,9 +5174,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 65,
+          "valid": 0,
           "errors": 0,
-          "status": "success"
+          "status": "failed"
         }
       },
       "public_body_name": "National Council for Curriculum and Assessment (NCCA)",
@@ -5311,7 +5311,7 @@
         },
         "disclosure_files": {
           "total": 1,
-          "valid": 1,
+          "valid": 0,
           "failed": 0,
           "status": "success"
         },
@@ -5456,7 +5456,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 96,
+          "valid": 87,
           "errors": 0,
           "status": "success"
         }
@@ -5776,7 +5776,7 @@
           "status": "failed"
         },
         "foi_requests": {
-          "valid": 1446,
+          "valid": 1248,
           "errors": 0,
           "status": "success"
         }
@@ -5947,7 +5947,7 @@
         },
         "disclosure_files": {
           "total": 23,
-          "valid": 3,
+          "valid": 2,
           "failed": 0,
           "status": "success"
         },
@@ -6303,7 +6303,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 33,
+          "valid": 31,
           "errors": 0,
           "status": "success"
         }
@@ -6446,7 +6446,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 743,
+          "valid": 373,
           "errors": 0,
           "status": "success"
         }
@@ -6481,7 +6481,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 93,
+          "valid": 97,
           "errors": 0,
           "status": "success"
         }
@@ -6764,9 +6764,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 16,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Skillnet Ireland",
@@ -6866,7 +6866,7 @@
         },
         "disclosure_files": {
           "total": 3,
-          "valid": 3,
+          "valid": 2,
           "failed": 0,
           "status": "success"
         },
@@ -6977,7 +6977,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 394,
+          "valid": 341,
           "errors": 0,
           "status": "success"
         }
@@ -7155,7 +7155,7 @@
         "foi_requests": {
           "valid": 3,
           "errors": 0,
-          "status": "success"
+          "status": "failed"
         }
       },
       "public_body_name": "Stewarts Care Limited",
@@ -7363,7 +7363,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 51,
+          "valid": 40,
           "errors": 0,
           "status": "success"
         }
@@ -7398,7 +7398,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 66,
+          "valid": 83,
           "errors": 0,
           "status": "success"
         }
@@ -7433,7 +7433,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 321,
+          "valid": 320,
           "errors": 0,
           "status": "success"
         }
@@ -7824,7 +7824,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1326,
+          "valid": 1047,
           "errors": 0,
           "status": "success"
         }
@@ -7929,7 +7929,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 708,
+          "valid": 652,
           "errors": 0,
           "status": "success"
         }
@@ -7965,7 +7965,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 110,
+          "valid": 98,
           "errors": 0,
           "status": "success"
         }
@@ -8281,7 +8281,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 6,
+          "valid": 119,
           "errors": 0,
           "status": "success"
         }
@@ -8311,7 +8311,7 @@
         },
         "disclosure_files": {
           "total": 9,
-          "valid": 2,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
@@ -8351,7 +8351,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 41,
+          "valid": 18,
           "errors": 0,
           "status": "success"
         }
@@ -8388,7 +8388,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 532,
+          "valid": 548,
           "errors": 0,
           "status": "success"
         }
@@ -8569,9 +8569,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 9,
+          "valid": 0,
           "errors": 0,
-          "status": "success"
+          "status": "failed"
         }
       },
       "public_body_name": "Carriglea Cairde Services",
@@ -9200,7 +9200,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 125,
+          "valid": 18,
           "errors": 0,
           "status": "success"
         }
@@ -9270,7 +9270,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 148,
+          "valid": 105,
           "errors": 0,
           "status": "success"
         }
@@ -9341,7 +9341,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 119,
+          "valid": 111,
           "errors": 0,
           "status": "success"
         }
@@ -9383,6 +9383,147 @@
       },
       "public_body_name": "St Vincents Hospital Fairview",
       "public_body_url": "https://svhf.ie/",
+      "public_body_category": "public body"
+    },
+    {
+      "public_body_id": 1611,
+      "status": {
+        "website_url": {
+          "url": "https://www.oco.ie/",
+          "status": "success"
+        },
+        "foi_page": {
+          "url": "https://www.oco.ie/library/oco-freedom-of-information-publication-scheme/",
+          "status": "success"
+        },
+        "foi_email": {
+          "email": null,
+          "status": "failed"
+        },
+        "disclosures_page": {
+          "url": "https://www.oco.ie/library/oco-freedom-of-information-publication-scheme/",
+          "status": "success"
+        },
+        "disclosure_files": {
+          "total": 0,
+          "valid": 0,
+          "failed": 0,
+          "status": "failed"
+        },
+        "foi_requests": {
+          "valid": 0,
+          "errors": 0,
+          "status": "failed"
+        }
+      },
+      "public_body_name": "Ombudsman for Children’s Office",
+      "public_body_url": "https://www.oco.ie/",
+      "public_body_category": "public body"
+    },
+    {
+      "public_body_id": 1747,
+      "status": {
+        "website_url": {
+          "url": "https://www.stjames.ie/",
+          "status": "success"
+        },
+        "foi_page": {
+          "url": null,
+          "status": "success"
+        },
+        "foi_email": {
+          "email": "aio@stjames.ie",
+          "status": "success",
+          "verified": true
+        },
+        "disclosures_page": {
+          "url": "https://www.stjames.ie/services/corporateaffairs/accesstoinformation/",
+          "status": "success"
+        },
+        "disclosure_files": {
+          "total": 4,
+          "valid": 1,
+          "failed": 0,
+          "status": "success"
+        },
+        "foi_requests": {
+          "valid": 0,
+          "errors": 0,
+          "status": "failed"
+        }
+      },
+      "public_body_name": "St. James’s Hospital , Dublin",
+      "public_body_url": "https://www.stjames.ie/",
+      "public_body_category": "public body"
+    },
+    {
+      "public_body_id": 1752,
+      "status": {
+        "website_url": {
+          "url": "https://www.stvincents.ie/",
+          "status": "success"
+        },
+        "foi_page": {
+          "url": "https://www.stvincents.ie/contact-us/freedom-of-information/",
+          "status": "success"
+        },
+        "foi_email": {
+          "email": "foi@svuh.ie",
+          "status": "success"
+        },
+        "disclosures_page": {
+          "url": "https://www.stvincents.ie/contact-us/freedom-of-information/",
+          "status": "success"
+        },
+        "disclosure_files": {
+          "total": 3,
+          "valid": 1,
+          "failed": 0,
+          "status": "success"
+        },
+        "foi_requests": {
+          "valid": 0,
+          "errors": 0,
+          "status": "failed"
+        }
+      },
+      "public_body_name": "St. Vincent’s University Hospital",
+      "public_body_url": "https://www.stvincents.ie/",
+      "public_body_category": "public body"
+    },
+    {
+      "public_body_id": 1751,
+      "status": {
+        "website_url": {
+          "url": null,
+          "status": "failed"
+        },
+        "foi_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "foi_email": {
+          "email": null,
+          "status": "not_attempted"
+        },
+        "disclosures_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "disclosure_files": {
+          "total": 0,
+          "valid": 0,
+          "failed": 0,
+          "status": "failed"
+        },
+        "foi_requests": {
+          "valid": 0,
+          "errors": 0,
+          "status": "failed"
+        }
+      },
+      "public_body_name": "St. Michael’s Hospital, Dun Laoghaire",
+      "public_body_url": null,
       "public_body_category": "public body"
     },
     {
@@ -9446,7 +9587,7 @@
           "status": "failed"
         },
         "foi_requests": {
-          "valid": 1367,
+          "valid": 1168,
           "errors": 0,
           "status": "success"
         }
@@ -9477,12 +9618,12 @@
         },
         "disclosure_files": {
           "total": 2,
-          "valid": 1,
+          "valid": 2,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 33,
+          "valid": 48,
           "errors": 0,
           "status": "success"
         }
@@ -9627,7 +9768,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 184,
+          "valid": 123,
           "errors": 0,
           "status": "success"
         }
@@ -9673,82 +9814,11 @@
       "public_body_category": "public body"
     },
     {
-      "public_body_id": 1611,
-      "status": {
-        "website_url": {
-          "url": "https://www.oco.ie/",
-          "status": "success"
-        },
-        "foi_page": {
-          "url": "https://www.oco.ie/library/oco-freedom-of-information-publication-scheme/",
-          "status": "success"
-        },
-        "foi_email": {
-          "email": null,
-          "status": "failed"
-        },
-        "disclosures_page": {
-          "url": "https://www.oco.ie/library/oco-freedom-of-information-publication-scheme/",
-          "status": "success"
-        },
-        "disclosure_files": {
-          "total": 0,
-          "valid": 0,
-          "failed": 0,
-          "status": "failed"
-        },
-        "foi_requests": {
-          "valid": 0,
-          "errors": 0,
-          "status": "failed"
-        }
-      },
-      "public_body_name": "Ombudsman for Children’s Office",
-      "public_body_url": "https://www.oco.ie/",
-      "public_body_category": "public body"
-    },
-    {
-      "public_body_id": 1747,
-      "status": {
-        "website_url": {
-          "url": "https://www.stjames.ie/",
-          "status": "success"
-        },
-        "foi_page": {
-          "url": null,
-          "status": "success"
-        },
-        "foi_email": {
-          "email": "aio@stjames.ie",
-          "status": "success",
-          "verified": true
-        },
-        "disclosures_page": {
-          "url": "https://www.stjames.ie/services/corporateaffairs/accesstoinformation/",
-          "status": "success"
-        },
-        "disclosure_files": {
-          "total": 4,
-          "valid": 3,
-          "failed": 0,
-          "status": "success"
-        },
-        "foi_requests": {
-          "valid": 0,
-          "errors": 0,
-          "status": "failed"
-        }
-      },
-      "public_body_name": "St. James’s Hospital , Dublin",
-      "public_body_url": "https://www.stjames.ie/",
-      "public_body_category": "public body"
-    },
-    {
       "public_body_id": 1748,
       "status": {
         "website_url": {
-          "url": null,
-          "status": "failed"
+          "url": "https://www.stjohnshospital.ie/",
+          "status": "success"
         },
         "foi_page": {
           "url": null,
@@ -9775,77 +9845,7 @@
         }
       },
       "public_body_name": "St. John’s Hospital, Limerick",
-      "public_body_url": null,
-      "public_body_category": "public body"
-    },
-    {
-      "public_body_id": 1752,
-      "status": {
-        "website_url": {
-          "url": "https://www.stvincents.ie/",
-          "status": "success"
-        },
-        "foi_page": {
-          "url": "https://www.stvincents.ie/contact-us/freedom-of-information/",
-          "status": "success"
-        },
-        "foi_email": {
-          "email": "foi@svuh.ie",
-          "status": "success"
-        },
-        "disclosures_page": {
-          "url": "https://www.stvincents.ie/contact-us/freedom-of-information/",
-          "status": "success"
-        },
-        "disclosure_files": {
-          "total": 3,
-          "valid": 1,
-          "failed": 0,
-          "status": "success"
-        },
-        "foi_requests": {
-          "valid": 12,
-          "errors": 0,
-          "status": "success"
-        }
-      },
-      "public_body_name": "St. Vincent’s University Hospital",
-      "public_body_url": "https://www.stvincents.ie/",
-      "public_body_category": "public body"
-    },
-    {
-      "public_body_id": 1751,
-      "status": {
-        "website_url": {
-          "url": null,
-          "status": "failed"
-        },
-        "foi_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "foi_email": {
-          "email": null,
-          "status": "not_attempted"
-        },
-        "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "disclosure_files": {
-          "total": 0,
-          "valid": 0,
-          "failed": 0,
-          "status": "failed"
-        },
-        "foi_requests": {
-          "valid": 0,
-          "errors": 0,
-          "status": "failed"
-        }
-      },
-      "public_body_name": "St. Michael’s Hospital, Dun Laoghaire",
-      "public_body_url": null,
+      "public_body_url": "https://www.stjohnshospital.ie/",
       "public_body_category": "public body"
     }
   ]

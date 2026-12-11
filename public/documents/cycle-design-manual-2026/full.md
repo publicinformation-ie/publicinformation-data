@@ -2324,13 +2324,11 @@ In situations where road markings alone may not provide the required level of pr
 
 In some circumstances where additional control, or assistance, is warranted, consideration can be given to using an alternative low level cycle signal, which provides a dedicated red signal stage, with audible warning, for the blind and partially sighted pedestrians wishing to cross the cycle track, more details are available in Section 4.4.5.2.1.
 
-![103](assets/p105-g01.webp)
-
-103
-
-Text on this page
+![103](assets/p105-g01.webp)Text on this page
 
 Cycle Design Manual Version 1.1
+
+103
 
 103
 
@@ -2856,13 +2854,11 @@ Streaming lanes are cycle lanes located between two traffic lanes, typically bet
 
 **Streaming lanes are no longer recommended for use in new**  **scheme designs.**
 
-![130](assets/p132-g01.webp)
-
-130
-
-Text on this page
+![130](assets/p132-g01.webp)Text on this page
 
 Cycle Design Manual Version 1.1
+
+130
 
 130
 
@@ -3044,13 +3040,11 @@ Early starts are recommend for use in conjunction with the following arrangement
 - **»** Two-stage right-turns; and
 - **»** Advanced stop lines (ASLs).
 
-![138](assets/p140-g01.webp)
-
-138
-
-Text on this page
+![138](assets/p140-g01.webp)Text on this page
 
 Cycle Design Manual Version 1.1
+
+138
 
 138
 
@@ -3382,13 +3376,11 @@ The design of the wheeling ramps should be such that pedestrians can still easil
 The suggested profiles for steel and concrete wheeling ramps are illustrated in Figure 4.126.
 
 ![Figure 4.125: Wheeling ramps retrofitted to concrete steps.](assets/p154-f02.webp)
-![153](assets/p155-g01.webp)
-
-153
-
-Text on this page
+![153](assets/p155-g01.webp)Text on this page
 
 Cycle Design Manual Version 1.1
+
+153
 
 153
 

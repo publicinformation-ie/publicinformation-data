@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "find_public_bodies_subject_to_foi",
-    "completed_at": "2026-11-12T13:16:36.468040+00:00"
+    "completed_at": "2026-12-11T17:06:24.574624+00:00"
   },
   "public_bodies": [
     {
@@ -9280,6 +9280,146 @@
       }
     },
     {
+      "public_body_id": 1611,
+      "name": "Ombudsman for Children’s Office",
+      "official_website_url": "https://www.oco.ie/",
+      "category": "public body",
+      "status": {
+        "website_url": {
+          "url": "https://www.oco.ie/",
+          "status": "not_attempted"
+        },
+        "foi_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "foi_email": {
+          "email": null,
+          "status": "not_attempted"
+        },
+        "disclosures_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "disclosure_files": {
+          "total": 0,
+          "valid": 0,
+          "failed": 0,
+          "status": "not_attempted"
+        },
+        "foi_requests": {
+          "valid": 0,
+          "errors": 0,
+          "status": "not_attempted"
+        }
+      }
+    },
+    {
+      "public_body_id": 1747,
+      "name": "St. James’s Hospital , Dublin",
+      "official_website_url": "https://www.stjames.ie/",
+      "category": "public body",
+      "status": {
+        "website_url": {
+          "url": "https://www.stjames.ie/",
+          "status": "not_attempted"
+        },
+        "foi_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "foi_email": {
+          "email": null,
+          "status": "not_attempted"
+        },
+        "disclosures_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "disclosure_files": {
+          "total": 0,
+          "valid": 0,
+          "failed": 0,
+          "status": "not_attempted"
+        },
+        "foi_requests": {
+          "valid": 0,
+          "errors": 0,
+          "status": "not_attempted"
+        }
+      }
+    },
+    {
+      "public_body_id": 1752,
+      "name": "St. Vincent’s University Hospital",
+      "official_website_url": "https://www.stvincents.ie/",
+      "category": "public body",
+      "status": {
+        "website_url": {
+          "url": "https://www.stvincents.ie/",
+          "status": "not_attempted"
+        },
+        "foi_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "foi_email": {
+          "email": null,
+          "status": "not_attempted"
+        },
+        "disclosures_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "disclosure_files": {
+          "total": 0,
+          "valid": 0,
+          "failed": 0,
+          "status": "not_attempted"
+        },
+        "foi_requests": {
+          "valid": 0,
+          "errors": 0,
+          "status": "not_attempted"
+        }
+      }
+    },
+    {
+      "public_body_id": 1751,
+      "name": "St. Michael’s Hospital, Dun Laoghaire",
+      "official_website_url": null,
+      "category": "public body",
+      "status": {
+        "website_url": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "foi_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "foi_email": {
+          "email": null,
+          "status": "not_attempted"
+        },
+        "disclosures_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "disclosure_files": {
+          "total": 0,
+          "valid": 0,
+          "failed": 0,
+          "status": "not_attempted"
+        },
+        "foi_requests": {
+          "valid": 0,
+          "errors": 0,
+          "status": "not_attempted"
+        }
+      }
+    },
+    {
       "public_body_id": 1085,
       "name": "Carlow County Council",
       "official_website_url": "https://carlow.ie/",
@@ -9560,153 +9700,13 @@
       }
     },
     {
-      "public_body_id": 1611,
-      "name": "Ombudsman for Children’s Office",
-      "official_website_url": "https://www.oco.ie/",
-      "category": "public body",
-      "status": {
-        "website_url": {
-          "url": "https://www.oco.ie/",
-          "status": "not_attempted"
-        },
-        "foi_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "foi_email": {
-          "email": null,
-          "status": "not_attempted"
-        },
-        "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "disclosure_files": {
-          "total": 0,
-          "valid": 0,
-          "failed": 0,
-          "status": "not_attempted"
-        },
-        "foi_requests": {
-          "valid": 0,
-          "errors": 0,
-          "status": "not_attempted"
-        }
-      }
-    },
-    {
-      "public_body_id": 1747,
-      "name": "St. James’s Hospital , Dublin",
-      "official_website_url": "https://www.stjames.ie/",
-      "category": "public body",
-      "status": {
-        "website_url": {
-          "url": "https://www.stjames.ie/",
-          "status": "not_attempted"
-        },
-        "foi_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "foi_email": {
-          "email": null,
-          "status": "not_attempted"
-        },
-        "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "disclosure_files": {
-          "total": 0,
-          "valid": 0,
-          "failed": 0,
-          "status": "not_attempted"
-        },
-        "foi_requests": {
-          "valid": 0,
-          "errors": 0,
-          "status": "not_attempted"
-        }
-      }
-    },
-    {
       "public_body_id": 1748,
       "name": "St. John’s Hospital, Limerick",
-      "official_website_url": null,
+      "official_website_url": "https://www.stjohnshospital.ie/",
       "category": "public body",
       "status": {
         "website_url": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "foi_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "foi_email": {
-          "email": null,
-          "status": "not_attempted"
-        },
-        "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "disclosure_files": {
-          "total": 0,
-          "valid": 0,
-          "failed": 0,
-          "status": "not_attempted"
-        },
-        "foi_requests": {
-          "valid": 0,
-          "errors": 0,
-          "status": "not_attempted"
-        }
-      }
-    },
-    {
-      "public_body_id": 1752,
-      "name": "St. Vincent’s University Hospital",
-      "official_website_url": "https://www.stvincents.ie/",
-      "category": "public body",
-      "status": {
-        "website_url": {
-          "url": "https://www.stvincents.ie/",
-          "status": "not_attempted"
-        },
-        "foi_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "foi_email": {
-          "email": null,
-          "status": "not_attempted"
-        },
-        "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "disclosure_files": {
-          "total": 0,
-          "valid": 0,
-          "failed": 0,
-          "status": "not_attempted"
-        },
-        "foi_requests": {
-          "valid": 0,
-          "errors": 0,
-          "status": "not_attempted"
-        }
-      }
-    },
-    {
-      "public_body_id": 1751,
-      "name": "St. Michael’s Hospital, Dun Laoghaire",
-      "official_website_url": null,
-      "category": "public body",
-      "status": {
-        "website_url": {
-          "url": null,
+          "url": "https://www.stjohnshospital.ie/",
           "status": "not_attempted"
         },
         "foi_page": {
@@ -19012,6 +19012,146 @@
       }
     },
     {
+      "public_body_id": 1611,
+      "name": "Ombudsman for Children’s Office",
+      "official_website_url": "https://www.oco.ie/",
+      "category": "public body",
+      "status": {
+        "website_url": {
+          "url": "https://www.oco.ie/",
+          "status": "not_attempted"
+        },
+        "foi_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "foi_email": {
+          "email": null,
+          "status": "not_attempted"
+        },
+        "disclosures_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "disclosure_files": {
+          "total": 0,
+          "valid": 0,
+          "failed": 0,
+          "status": "not_attempted"
+        },
+        "foi_requests": {
+          "valid": 0,
+          "errors": 0,
+          "status": "not_attempted"
+        }
+      }
+    },
+    {
+      "public_body_id": 1747,
+      "name": "St. James’s Hospital , Dublin",
+      "official_website_url": "https://www.stjames.ie/",
+      "category": "public body",
+      "status": {
+        "website_url": {
+          "url": "https://www.stjames.ie/",
+          "status": "not_attempted"
+        },
+        "foi_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "foi_email": {
+          "email": null,
+          "status": "not_attempted"
+        },
+        "disclosures_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "disclosure_files": {
+          "total": 0,
+          "valid": 0,
+          "failed": 0,
+          "status": "not_attempted"
+        },
+        "foi_requests": {
+          "valid": 0,
+          "errors": 0,
+          "status": "not_attempted"
+        }
+      }
+    },
+    {
+      "public_body_id": 1752,
+      "name": "St. Vincent’s University Hospital",
+      "official_website_url": "https://www.stvincents.ie/",
+      "category": "public body",
+      "status": {
+        "website_url": {
+          "url": "https://www.stvincents.ie/",
+          "status": "not_attempted"
+        },
+        "foi_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "foi_email": {
+          "email": null,
+          "status": "not_attempted"
+        },
+        "disclosures_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "disclosure_files": {
+          "total": 0,
+          "valid": 0,
+          "failed": 0,
+          "status": "not_attempted"
+        },
+        "foi_requests": {
+          "valid": 0,
+          "errors": 0,
+          "status": "not_attempted"
+        }
+      }
+    },
+    {
+      "public_body_id": 1751,
+      "name": "St. Michael’s Hospital, Dun Laoghaire",
+      "official_website_url": null,
+      "category": "public body",
+      "status": {
+        "website_url": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "foi_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "foi_email": {
+          "email": null,
+          "status": "not_attempted"
+        },
+        "disclosures_page": {
+          "url": null,
+          "status": "not_attempted"
+        },
+        "disclosure_files": {
+          "total": 0,
+          "valid": 0,
+          "failed": 0,
+          "status": "not_attempted"
+        },
+        "foi_requests": {
+          "valid": 0,
+          "errors": 0,
+          "status": "not_attempted"
+        }
+      }
+    },
+    {
       "public_body_id": 1085,
       "name": "Carlow County Council",
       "official_website_url": "https://carlow.ie/",
@@ -19292,153 +19432,13 @@
       }
     },
     {
-      "public_body_id": 1611,
-      "name": "Ombudsman for Children’s Office",
-      "official_website_url": "https://www.oco.ie/",
-      "category": "public body",
-      "status": {
-        "website_url": {
-          "url": "https://www.oco.ie/",
-          "status": "not_attempted"
-        },
-        "foi_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "foi_email": {
-          "email": null,
-          "status": "not_attempted"
-        },
-        "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "disclosure_files": {
-          "total": 0,
-          "valid": 0,
-          "failed": 0,
-          "status": "not_attempted"
-        },
-        "foi_requests": {
-          "valid": 0,
-          "errors": 0,
-          "status": "not_attempted"
-        }
-      }
-    },
-    {
-      "public_body_id": 1747,
-      "name": "St. James’s Hospital , Dublin",
-      "official_website_url": "https://www.stjames.ie/",
-      "category": "public body",
-      "status": {
-        "website_url": {
-          "url": "https://www.stjames.ie/",
-          "status": "not_attempted"
-        },
-        "foi_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "foi_email": {
-          "email": null,
-          "status": "not_attempted"
-        },
-        "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "disclosure_files": {
-          "total": 0,
-          "valid": 0,
-          "failed": 0,
-          "status": "not_attempted"
-        },
-        "foi_requests": {
-          "valid": 0,
-          "errors": 0,
-          "status": "not_attempted"
-        }
-      }
-    },
-    {
       "public_body_id": 1748,
       "name": "St. John’s Hospital, Limerick",
-      "official_website_url": null,
+      "official_website_url": "https://www.stjohnshospital.ie/",
       "category": "public body",
       "status": {
         "website_url": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "foi_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "foi_email": {
-          "email": null,
-          "status": "not_attempted"
-        },
-        "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "disclosure_files": {
-          "total": 0,
-          "valid": 0,
-          "failed": 0,
-          "status": "not_attempted"
-        },
-        "foi_requests": {
-          "valid": 0,
-          "errors": 0,
-          "status": "not_attempted"
-        }
-      }
-    },
-    {
-      "public_body_id": 1752,
-      "name": "St. Vincent’s University Hospital",
-      "official_website_url": "https://www.stvincents.ie/",
-      "category": "public body",
-      "status": {
-        "website_url": {
-          "url": "https://www.stvincents.ie/",
-          "status": "not_attempted"
-        },
-        "foi_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "foi_email": {
-          "email": null,
-          "status": "not_attempted"
-        },
-        "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
-        },
-        "disclosure_files": {
-          "total": 0,
-          "valid": 0,
-          "failed": 0,
-          "status": "not_attempted"
-        },
-        "foi_requests": {
-          "valid": 0,
-          "errors": 0,
-          "status": "not_attempted"
-        }
-      }
-    },
-    {
-      "public_body_id": 1751,
-      "name": "St. Michael’s Hospital, Dun Laoghaire",
-      "official_website_url": null,
-      "category": "public body",
-      "status": {
-        "website_url": {
-          "url": null,
+          "url": "https://www.stjohnshospital.ie/",
           "status": "not_attempted"
         },
         "foi_page": {
