@@ -59,7 +59,41 @@ STEP_DIR = Path(__file__).parent
 # §8), not over content. Bump MAJOR on a removed/retyped field, a changed slug
 # rule or a changed bundle layout; MINOR on a new optional field or
 # `detection_method` value. Coordinate with the web repo on any bump.
-CONTRACT_VERSION = "2.0.0"
+# 3.0.0 (document-html-cleanup): `style.css` joins the closed bundle layout,
+# `full.html` is a complete standalone document, sections may carry <caption>,
+# and meta coverage gains `accepted_image_loss`.
+CONTRACT_VERSION = "3.0.0"
+
+# The one standard stylesheet for document HTML (contract §4): written
+# byte-identically as the bundle's `style.css`, embedded in `full.html`, and
+# reused by the library `index.html`. Element selectors only — section
+# fragments carry no classes. Deterministic: a constant, never generated.
+STYLESHEET = """\
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+       max-width: 64rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; line-height: 1.6; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 1.2em 0 0.6em; }
+h2 { font-size: 1.5rem; line-height: 1.3; margin: 1.6em 0 0.6em; }
+h3 { font-size: 1.25rem; line-height: 1.35; margin: 1.4em 0 0.6em; }
+h4 { font-size: 1.1rem; line-height: 1.4; margin: 1.2em 0 0.5em; }
+h5, h6 { font-size: 1rem; line-height: 1.45; margin: 1.1em 0 0.5em; }
+p { margin: 0 0 1em; }
+body > p { font-size: 1.05rem; color: #333; }
+ul, ol { margin: 0 0 1em; padding-left: 1.6em; }
+li { margin: 0.25em 0; }
+a { color: #0645ad; text-decoration: none; }
+a:hover { text-decoration: underline; }
+table { border-collapse: collapse; margin: 1.2em 0; width: 100%; }
+caption { caption-side: top; text-align: left; font-weight: 600; padding: 0 0 0.4em; }
+th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid #ddd; font-size: 0.95em; vertical-align: top; }
+th { color: #555; font-weight: 600; }
+figure { margin: 1.2em 0; }
+img { max-width: 100%; height: auto; }
+figcaption { margin-top: 0.4em; color: #333; font-size: 0.95em; }
+details { margin: 1em 0; }
+summary { cursor: pointer; font-weight: 600; margin-bottom: 0.4em; }
+sub, sup { font-size: 0.75em; }
+code { background: #f2f2f2; padding: 0.1em 0.35em; border-radius: 3px; }
+"""
 
 _UNSAFE_ARCNAME = re.compile(r"(^/|(^|/)\.\.(/|$))")
 _FIGURE_ASSET_RE = re.compile(r"^p\d{3,4}-f\d{2}\.webp$")
@@ -140,6 +174,7 @@ def contract_meta(record: dict, fetch_record: dict, structure_record: dict | Non
             "overlaps": list(coverage["overlaps"]),
             "furniture_pages": list(record.get("furniture_pages") or []),
             "accepted_text_loss": list(coverage.get("accepted_text_loss") or []),
+            "accepted_image_loss": list(coverage.get("accepted_image_loss") or []),
         },
     }
 
@@ -198,6 +233,30 @@ def build_full_html(meta: dict, section_bodies: dict[str, str]) -> str:
             parts.append(f"<h3>{escape(section['title'])}</h3>\n"
                          f"<p><em>Pages {pages[0]}–{pages[1]}</em></p>\n{body}\n")
     return "\n".join(parts)
+
+
+def wrap_full_html(fragment: str, meta: dict) -> str:
+    """A complete standalone document around the `build_full_html` fragment:
+    doctype, head (charset, title, the standard stylesheet embedded) and body.
+    Applied only when writing `full.html` (bundle and loose); `full.md` is
+    still derived from the bare fragment (design D6)."""
+    title = escape(meta["title"])
+    body = fragment if fragment.endswith("\n") else fragment + "\n"
+    return (
+        "<!DOCTYPE html>\n"
+        '<html lang="en">\n'
+        "<head>\n"
+        '<meta charset="utf-8">\n'
+        f"<title>{title}</title>\n"
+        "<style>\n"
+        f"{STYLESHEET}"
+        "</style>\n"
+        "</head>\n"
+        "<body>\n"
+        f"{body}"
+        "</body>\n"
+        "</html>\n"
+    )
 
 
 class _DocMarkdown(MarkdownConverter):
@@ -290,21 +349,12 @@ def build_index_html(documents: list[dict]) -> str:
         '<meta charset="utf-8">\n'
         "<title>Strategies and Plans — PublicInformation.ie</title>\n"
         "<style>\n"
-        '  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;\n'
-        "         max-width: 64rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; line-height: 1.6; }\n"
-        "  h1 { font-size: 1.6rem; }\n"
-        "  p.lead { font-size: 1.05rem; color: #333; }\n"
-        "  a { color: #0645ad; text-decoration: none; }\n"
-        "  a:hover { text-decoration: underline; }\n"
-        "  table { border-collapse: collapse; margin: 1rem 0; width: 100%; }\n"
-        "  th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid #ddd; font-size: 0.95em; vertical-align: top; }\n"
-        "  th { color: #555; font-weight: 600; }\n"
-        "  code { background: #f2f2f2; padding: 0.1em 0.35em; border-radius: 3px; }\n"
+        f"{STYLESHEET}"
         "</style>\n"
         "</head>\n"
         "<body>\n"
         "<h1>Strategies and Plans</h1>\n"
-        '<p class="lead">Large public-interest strategy and plan documents from Irish public '
+        '<p>Large public-interest strategy and plan documents from Irish public '
         "bodies, split into per-section HTML (plus a Markdown rendering of the whole text) with extracted figures. Download a document as a "
         "reproducible bundle, or read its machine-readable LLMS.txt index.</p>\n"
         "<table>\n"
@@ -329,6 +379,7 @@ def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict
         "llms.txt": llms_txt.encode("utf-8"),
         "full.html": full_html.encode("utf-8"),
         "full.md": full_md.encode("utf-8"),
+        "style.css": STYLESHEET.encode("utf-8"),
     }
     for path, body in section_bodies.items():
         entries[path] = body.encode("utf-8")
@@ -500,8 +551,9 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
     asset_bytes = {name: (bundle_root / "assets" / name).read_bytes() for name in wanted_assets}
 
     llms_txt = build_llms_txt(meta)
-    full_html = build_full_html(meta, section_bodies)
-    full_md = build_full_md(full_html)
+    fragment = build_full_html(meta, section_bodies)
+    full_md = build_full_md(fragment)
+    full_html = wrap_full_html(fragment, meta)
     entries = bundle_entries(meta, section_bodies, asset_bytes, llms_txt, full_html, full_md)
     bundle = build_bundle_bytes(entries)
     bundle_sha256 = hashlib.sha256(bundle).hexdigest()

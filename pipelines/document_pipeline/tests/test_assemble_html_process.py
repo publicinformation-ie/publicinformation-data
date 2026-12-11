@@ -50,12 +50,17 @@ class Env:
         self.blocks = {}
         self.text = {}
 
-    def add_doc(self, slug, blocks=None, text=None, page_count=3, with_furniture_span=True):
+    def add_doc(self, slug, blocks=None, text=None, page_count=3, with_furniture_span=True,
+                page_images=None, page_drawings=None):
         self.slugs.append(slug)
         self.blocks[slug] = {"pages": [], "page_count": page_count,
                              "blocks": blocks if blocks is not None else good_blocks()}
         self.text[slug] = dict(text if text is not None else TEXT)
         self.page_count = page_count
+        self.page_images = getattr(self, "page_images", {})
+        self.page_drawings = getattr(self, "page_drawings", {})
+        self.page_images[slug] = page_images or {}
+        self.page_drawings[slug] = page_drawings or {}
 
     def _extract(self, slug):
         pages = []
@@ -67,7 +72,10 @@ class Env:
                               "line": 0, "span": 0})
             rel = f"pages/{slug}/{n:03d}.json"
             (self.pages_dir / rel).parent.mkdir(parents=True, exist_ok=True)
-            (self.pages_dir / rel).write_text(json.dumps({"number": n, "spans": spans}))
+            (self.pages_dir / rel).write_text(json.dumps({
+                "number": n, "spans": spans, "width": 612, "height": 792,
+                "images": getattr(self, "page_images", {}).get(slug, {}).get(n, []),
+                "drawings": [{}] * getattr(self, "page_drawings", {}).get(slug, {}).get(n, 0)}))
             pages.append({"number": n, "file": rel})
         return {"doc_slug": slug, "page_count": self.blocks[slug]["page_count"], "pages": pages}
 
@@ -486,3 +494,66 @@ def test_heading_only_section_records_its_ocr_page(tmp_path):
     records, _ = e.run()
     section = {s["key"]: s for s in records["doc-a"]["sections"]}["1-introduction/1-1-scope"]
     assert section["ocr_pages"] == [2]
+
+
+# --- semantic cleanup logging (task 2.1) ---
+
+def test_cleanup_events_logged_and_counted(tmp_path):
+    blocks = good_blocks() + [
+        blk("e1", 2, 340, "<p></p>"),
+        blk("e2", 2, 350, "<p>&lt;sup&gt;149&lt;/sup&gt; note</p>"),
+        blk("cap", 2, 360, "<p>Table 4.1 - Actions</p>"),
+        blk("tab", 2, 370, "<table><tr><td>cell</td></tr></table>"),
+    ]
+    e = Env(tmp_path)
+    e.add_doc("doc-a", blocks=blocks)
+    records, errors = e.run()
+    r = records["doc-a"]
+    assert r["publishable"]  # cleanup is informational, never blocking
+    assert r["html_cleanup"] == {"empty_paragraphs": 1, "empty_tables": 0,
+                                  "escaped_markup_repairs": 1, "captions_bound": 1}
+    empty = next(x for x in errors if x["error_type"] == "EmptyArtefactRemoved")
+    assert empty["context"]["page"] == 2 and empty["context"]["artefact"] == "paragraph"
+    assert empty["context"]["section"] == "1-introduction/1-1-scope"
+    assert "EscapedMarkupRepaired" in types(errors) and "CaptionBound" in types(errors)
+    html = (e.step_dir / "bundles/doc-a/sections/1-introduction/1-1-scope.html").read_text()
+    assert "<caption>Table 4.1 - Actions</caption>" in html and "<sup>149</sup>" in html
+    assert '<p data-page="2"></p>' not in html
+
+
+# --- image coverage guard (tasks 3.1/3.2) ---
+
+PHOTO = {2: [{"xref": 5, "bbox": [50, 100, 500, 400], "width": 800, "height": 400}]}
+
+
+def test_image_loss_on_unaccounted_photo_page(tmp_path):
+    e = Env(tmp_path)
+    e.add_doc("doc-a", page_images=PHOTO)
+    records, errors = e.run()
+    r = records["doc-a"]
+    assert not r["publishable"]
+    assert {"error_type": "ImageLoss", "page": 2} in r["blocking_errors"]
+    loss = next(x for x in errors if x["error_type"] == "ImageLoss")
+    assert loss["context"]["page"] == 2 and loss["context"]["xrefs"][0]["xref"] == 5
+
+
+def test_accepted_image_loss_published_in_coverage(tmp_path):
+    e = Env(tmp_path)
+    e.add_doc("doc-a", page_images=PHOTO)
+    records, errors = e.run(override={"doc-a": {"accepted_image_loss": [
+        {"page": 2, "reason": "photo missed by converter; page text complete"}]}})
+    r = records["doc-a"]
+    assert r["publishable"]
+    accepted = r["coverage"]["accepted_image_loss"]
+    assert accepted[0]["page"] == 2 and "converter" in accepted[0]["reason"]
+    loss = next(x for x in errors if x["error_type"] == "ImageLoss")
+    assert loss["context"]["accepted"] is True
+
+
+def test_stale_accepted_image_loss_logged(tmp_path):
+    e = Env(tmp_path)
+    e.add_doc("doc-a")
+    records, errors = e.run(override={"doc-a": {"accepted_image_loss": [
+        {"page": 2, "reason": "nothing lost here"}]}})
+    assert records["doc-a"]["publishable"]
+    assert "StaleAcceptedImageLoss" in types(errors)

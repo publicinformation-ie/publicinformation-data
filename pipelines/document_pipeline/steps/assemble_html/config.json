@@ -6,5 +6,11 @@
   "recall_min_words": 5,
   "recall_missing_words": 30,
   "ocr_declaration_min_words": 50,
-  "furniture_margin_pt": 3.0
+  "furniture_margin_pt": 3.0,
+  "image_min_fraction": 0.01,
+  "image_repeat_pages": 10,
+  "image_repeat_max_fraction": 0.02,
+  "image_full_page_fraction": 0.75,
+  "image_min_side_fraction": 0.02,
+  "vector_min_drawings": 50
 }

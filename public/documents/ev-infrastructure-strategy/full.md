@@ -14,20 +14,6 @@ Source: https://assets.gov.ie/static/documents/ev-infrastructure-strategy.pdf
 Electric Vehicle Charging Infrastructure
 
 ![](assets/p001-f03.webp)
-
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
 ![](assets/p003-f01.webp)
 ![](assets/p003-f02.webp)
 
@@ -699,17 +685,17 @@ As seen from Table 1, while each scenario shows
 | Scenario 4 | 2,660 | 1,180 | 3,840 | 169,000 |
 | Scenario 5 | 4,070 | 780 | 4,850 | 169,000 |
 
-top-up charging will increase<sup>41</sup>. When sited at motorway service locations, these will have the added benefit of supporting and enabling longer-distance emission-free travel. The siting of higher-powered, faster charge points will be dictated by two key factors: the consumer demand for particular charge points as well as the local electricity grid's ability to accommodate them in a timely fashion.
+top-up charging will increase41. When sited at motorway service locations, these will have the added benefit of supporting and enabling longer-distance emission-free travel. The siting of higher-powered, faster charge points will be dictated by two key factors: the consumer demand for particular charge points as well as the local electricity grid's ability to accommodate them in a timely fashion.
 
 The NNLC studies also showed that if EV charging can be done in smarter ways, the existing local network could accommodate much of this new load, and investment could be minimised or deferred. One of the cornerstone aspects of this programme is the rollout of grid demand-response services. These will help to engage households (as one customer cohort) to adjust demand based on signals sent by the grid operator and to get rewarded for providing this service.
 
 ##### Impacts on the Grid
 
-EirGrid's latest All-Island Generation Capacity Statement 2022-2031 provides an EV energy-demand forecast up to 2031<sup>43</sup>. It accounts for the number of vehicles, vehicle efficiency, and average distance per vehicle (Figure 2). It assumes that 100% of the CAP21 targets will be met with 845,000 passenger vehicles and 95,000 commercial vehicles by 2030. From the graph, we can see that electricity demand due to EV charging is expected to grow considerably in the next decade, particularly between 2025 and 2031.
+EirGrid's latest All-Island Generation Capacity Statement 2022-2031 provides an EV energy-demand forecast up to 203143. It accounts for the number of vehicles, vehicle efficiency, and average distance per vehicle (Figure 2). It assumes that 100% of the CAP21 targets will be met with 845,000 passenger vehicles and 95,000 commercial vehicles by 2030. From the graph, we can see that electricity demand due to EV charging is expected to grow considerably in the next decade, particularly between 2025 and 2031.
 
 As electric vehicle uptake increases, EV charging is expected to have a significant impact on the local (low and medium voltage) electricity grid.
 
-ESB Networks studies, as part of their National Network Local Connections Programme (NNLC)<sup>42</sup>, have shown that EV charging could result in different localised peaks at different times in different places. This would require significant investment in new and reinforced electrical networks to accommodate this additional electrical load.
+ESB Networks studies, as part of their National Network Local Connections Programme (NNLC)42, have shown that EV charging could result in different localised peaks at different times in different places. This would require significant investment in new and reinforced electrical networks to accommodate this additional electrical load.
 
 ![Figure 2: EV Energy Demand - Median Scenario](assets/p031-f01.webp)
 
@@ -2452,19 +2438,6 @@ Type 2 is the connector found at all standard chargers. The AC43 connector is us
 |  |  |
 |  |  |
 |  |  |
-
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 
 ![](assets/p092-f01.webp)
 ![](assets/p092-f02.webp)

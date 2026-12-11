@@ -144,3 +144,106 @@ def test_heading_in_body_block_demoted_and_furniture_skipped():
 def test_render_idempotent_through_sanitise():
     out = render([blk("a", 3, "<p><b>x</b></p><table><tr><td colspan=2>c</td></tr></table>")])
     assert sanitise_fragment(out) == out.replace("\n", "")
+
+
+def render_events(blocks):
+    events = []
+    out = render_section(blocks, asset_src=stub,
+                         on_cleanup=lambda k, p, c: events.append((k, p, c)))
+    return out, events
+
+
+# --- 2.1 empty artefacts ---
+
+def test_empty_paragraph_dropped_and_logged():
+    out, events = render_events([blk("a", 9, "<p></p><p>real</p>")])
+    assert out == '<p data-page="9">real</p>'
+    assert events == [("empty_paragraph", 9, 1)]
+
+
+def test_empty_table_dropped_and_logged_no_image_substituted():
+    out, events = render_events([
+        blk("a", 9, "<table><tbody><tr><td></td><td> </td></tr></tbody></table>"
+                    "<table><tr><td>cell</td></tr></table>")])
+    assert out == '<table data-page="9"><tbody><tr><td>cell</td></tr></tbody></table>'
+    assert events == [("empty_table", 9, 1)]
+
+
+def test_nonempty_content_untouched_by_empty_rule():
+    out, events = render_events([
+        blk("a", 1, "<p><br></p><p>x</p><table><tr><td></td><td>y</td></tr></table>")])
+    # <p><br></p> has no text: dropped. The table has cell text: kept whole,
+    # including its empty cell.
+    assert events == [("empty_paragraph", 1, 1)]
+    assert '<td></td><td>y</td>' in out
+
+
+# --- 2.2 escaped markup repair ---
+
+def test_escaped_sup_repaired():
+    out, events = render_events([blk("a", 9, "<p>&lt;sup&gt;149&lt;/sup&gt; describe</p>")])
+    assert out == '<p data-page="9"><sup>149</sup> describe</p>'
+    assert events == [("escaped_markup_repair", 9, 1)]
+
+
+@pytest.mark.parametrize("html", [
+    "<p>&lt;div&gt;x&lt;/div&gt;</p>",          # not allowed inline markup
+    "<p>a &lt; b</p>",                        # legitimate escaped less-than
+    "<p>&lt;sup&gt;unclosed</p>",             # no closing pair
+    "<p>&lt;span&gt;y&lt;/span&gt;</p>",        # disallowed tag
+])
+def test_legitimate_escaped_text_preserved(html):
+    out, events = render_events([blk("a", 9, html)])
+    assert "&lt;" in out and ("<sup>" not in out and "<span>" not in out
+                              and "<em>" not in out)
+    assert not [e for e in events if e[0] == "escaped_markup_repair"]
+
+
+def test_nested_escaped_only_inner_pair_repaired():
+    out, events = render_events([
+        blk("a", 9, "<p>&lt;em&gt;&lt;strong&gt;nested&lt;/strong&gt;&lt;/em&gt;</p>")])
+    # The <em> pair's content contains markup, so it stays escaped; the inner
+    # <strong> pair has tag-free content and is repaired on its own.
+    assert out == '<p data-page="9">&lt;em&gt;<strong>nested</strong>&lt;/em&gt;</p>'
+    assert events == [("escaped_markup_repair", 9, 1)]
+    out2, events2 = render_events([blk("a", 9, out)])
+    assert out2 == out and not events2
+
+
+def test_escaped_repair_idempotent():
+    out, _ = render_events([blk("a", 9, "<p>&lt;sub&gt;2&lt;/sub&gt; &lt;em&gt;e&lt;/em&gt;</p>")])
+    assert sanitise_fragment(out) == out
+    out2, events = render_events([blk("a", 9, out)])
+    assert out2 == out and not events
+
+
+# --- 2.3 caption binding ---
+
+def test_table_caption_binds_same_page():
+    out, events = render_events([
+        blk("a", 9, "<p>Table 4.1 - Actions</p>"),
+        blk("b", 9, "<table><tbody><tr><td>RE/24/1</td></tr></tbody></table>")])
+    assert ('<table data-page="9"><caption>Table 4.1 - Actions</caption>'
+            '<tbody><tr><td>RE/24/1</td></tr></tbody></table>') in out
+    assert events == [("caption_bound", 9, 1)]
+    assert sanitise_fragment(out.replace("\n", "")) == out.replace("\n", "")
+
+
+@pytest.mark.parametrize("blocks", [
+    # different page
+    [blk("a", 9, "<p>Table 4.1 - Actions</p>"),
+     blk("b", 10, "<table><tr><td>x</td></tr></table>")],
+    # intervening block
+    [blk("a", 9, "<p>Table 4.1 - Actions</p><p>some text</p>"),
+     blk("b", 9, "<table><tr><td>x</td></tr></table>")],
+    # text that does not start with a table number
+    [blk("a", 9, "<p>Actions taken under the plan</p>"),
+     blk("b", 9, "<table><tr><td>x</td></tr></table>")],
+    # table already has a caption
+    [blk("a", 9, "<p>Table 4.1 - Actions</p>"),
+     blk("b", 9, "<table><caption>Existing</caption><tr><td>x</td></tr></table>")],
+])
+def test_caption_not_bound_when_ambiguous(blocks):
+    out, events = render_events(blocks)
+    assert "<caption>Table" not in out
+    assert not [e for e in events if e[0] == "caption_bound"]

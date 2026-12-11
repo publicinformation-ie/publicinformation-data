@@ -8,6 +8,7 @@ turns a section's blocks into the final fragment: heading rank mapping,
 Output is built from a parsed tree and serialised with a fixed attribute order,
 so it is deterministic and idempotent (sanitising twice equals once).
 """
+import re
 from collections.abc import Callable
 from html import escape
 from html.parser import HTMLParser
@@ -17,9 +18,15 @@ import nh3
 from steps.assemble_html.cut import html_text, is_heading
 
 ALLOWED_TAGS = frozenset({
-    "h2", "h3", "h4", "p", "ul", "ol", "li", "table", "thead", "tbody", "tr",
-    "th", "td", "figure", "img", "figcaption", "details", "summary", "em",
+    "h2", "h3", "h4", "p", "ul", "ol", "li", "table", "caption", "thead", "tbody",
+    "tr", "th", "td", "figure", "img", "figcaption", "details", "summary", "em",
     "strong", "sub", "sup", "br"})
+# Double-escaped paired inline markup in text ("<sup>150</sup>" as literal text,
+# from a converter's "&lt;sup&gt;"): repaired to real elements in _walk. Content
+# must be tag-free, so legitimate literal text does not match.
+_ESCAPED_INLINE_RE = re.compile(r"<(?P<tag>sup|sub|em|strong)>(?P<content>[^<]+)</(?P=tag)>")
+# A paragraph unambiguously captioning the following table (design D4).
+_CAPTION_RE = re.compile(r"^\s*Table\s+\d+(?:\.\d+)*\b")
 INLINE_TAGS = frozenset({"em", "strong", "sub", "sup", "br"})
 VOID_TAGS = frozenset({"br", "img"})
 # Elements that may stand at the top level of a section and carry data-page/data-ocr.
@@ -121,9 +128,30 @@ def _nh3(html: str) -> str:
     )
 
 
-def _walk(node: Node, *, keep_images: bool) -> None:
+def _repair_text(text: str) -> tuple[list[Node], int]:
+    """Split text into nodes, turning paired escaped inline tags into elements."""
+    out: list[Node] = []
+    pos = count = 0
+    for m in _ESCAPED_INLINE_RE.finditer(text):
+        if not m.group("content").strip():
+            continue
+        if m.start() > pos:
+            out.append(Node(None, text=text[pos:m.start()]))
+        el = Node(m.group("tag"))
+        el.children.append(Node(None, text=m.group("content")))
+        out.append(el)
+        pos = m.end()
+        count += 1
+    if not count:
+        return [Node(None, text=text)], 0
+    if pos < len(text):
+        out.append(Node(None, text=text[pos:]))
+    return out, count
+
+
+def _walk(node: Node, *, keep_images: bool, repairs: list | None = None) -> None:
     """In place: b/i to strong/em, drop src-less or disallowed images, drop
-    layout whitespace in containers."""
+    layout whitespace in containers, repair double-escaped inline markup."""
     kept: list[Node] = []
     for child in node.children:
         if child.tag == "img" and (not keep_images or not child.attrs.get("src")):
@@ -135,7 +163,13 @@ def _walk(node: Node, *, keep_images: bool) -> None:
         if (child.tag is None and not child.text.strip()
                 and (node.tag in CONTAINER_TAGS or node.tag == "root")):
             continue
-        _walk(child, keep_images=keep_images)
+        _walk(child, keep_images=keep_images, repairs=repairs)
+        if child.tag is None and repairs is not None:
+            nodes, n = _repair_text(child.text)
+            if n:
+                repairs[0] += n
+                kept.extend(nodes)
+                continue
         kept.append(child)
     node.children = kept
 
@@ -193,10 +227,21 @@ def _demote_heading(child: Node) -> Node | None:
     return para
 
 
-def _clean_tree(html: str, *, keep_images: bool = True) -> Node:
+def _clean_tree(html: str, *, keep_images: bool = True,
+                repairs: list | None = None) -> Node:
     root = _parse(_nh3(html))
-    _walk(root, keep_images=keep_images)
+    _walk(root, keep_images=keep_images, repairs=repairs)
     return root
+
+
+def _node_text(node: Node) -> str:
+    if node.tag is None:
+        return node.text
+    return "".join(_node_text(c) for c in node.children)
+
+
+def _has_img(node: Node) -> bool:
+    return node.tag == "img" or any(_has_img(c) for c in node.children)
 
 
 def sanitise_fragment(html: str) -> str:
@@ -206,7 +251,7 @@ def sanitise_fragment(html: str) -> str:
     with their content. `b`/`i` become `strong`/`em`. `h1`/`h2` become `h2`,
     `h3` stays, `h4`-`h6` become `h4` (section-level rank mapping lives in
     `render_section`). An `img` without a bundle-relative `src` is dropped."""
-    root = _clean_tree(html)
+    root = _clean_tree(html, repairs=[0])
     _rewrite_headings(root, _default_heading)
     return "".join(c.serialise() for c in root.children)
 
@@ -256,22 +301,64 @@ def heading_tags(blocks: list) -> tuple[dict, str]:
 
 
 def render_section(blocks: list, *,
-                   asset_src: Callable[[dict, str], str | None]) -> str:
+                   asset_src: Callable[[dict, str], str | None],
+                   on_cleanup: Callable[[str, int, int], None] | None = None) -> str:
     """Render a section's blocks to its final HTML fragment.
 
     Furniture blocks are skipped. Every top-level element carries `data-page`
     (1-based) and, for machine-read blocks, `data-ocr="true"`. Image blocks
     become `<figure><img src=...></figure>`, with `asset_src(block, path)`
     supplying the bundle-relative `src` (None skips that image). Images in
-    other blocks' html are dropped: assets come only from `block["images"]`."""
+    other blocks' html are dropped: assets come only from `block["images"]`.
+
+    Semantic cleanup (design D4), each reported via
+    `on_cleanup(kind, page, count)` when given: top-level paragraphs with no
+    text and tables with no cell text are dropped (`empty_paragraph` /
+    `empty_table`); double-escaped paired inline markup is repaired
+    (`escaped_markup_repair`); a same-page paragraph beginning with
+    `Table <number>` immediately before a table binds as its `<caption>`
+    (`caption_bound`). Nothing else is rewritten."""
+    def emit(kind: str, block: dict, count: int = 1) -> None:
+        if on_cleanup is not None:
+            on_cleanup(kind, int(block["page"]), count)
+
     mapping, fallback = heading_tags(blocks)
-    parts: list[str] = []
+    staged: list[tuple[Node, dict]] = []
     for block in blocks:
         if block.get("furniture"):
             continue
-        nodes = _render_block(block, mapping, fallback, asset_src)
-        parts.extend(_stamp(n, block).serialise() for n in nodes)
-    return "\n".join(parts)
+        repairs = [0]
+        nodes = _render_block(block, mapping, fallback, asset_src, repairs)
+        if repairs[0]:
+            emit("escaped_markup_repair", block, repairs[0])
+        for node in nodes:
+            if node.tag == "p" and not _node_text(node).strip() and not _has_img(node):
+                emit("empty_paragraph", block)
+                continue
+            if node.tag == "table" and not _node_text(node).strip():
+                emit("empty_table", block)
+                continue
+            staged.append((node, block))
+    # Caption binding: paragraph immediately before its table, same page.
+    bound: list[tuple[Node, dict]] = []
+    i = 0
+    while i < len(staged):
+        node, block = staged[i]
+        nxt = staged[i + 1] if i + 1 < len(staged) else None
+        if (node.tag == "p" and nxt is not None and nxt[0].tag == "table"
+                and int(nxt[1]["page"]) == int(block["page"])
+                and _CAPTION_RE.match(_node_text(node))
+                and not any(c.tag == "caption" for c in nxt[0].children)):
+            caption = Node("caption")
+            caption.children = node.children
+            nxt[0].children.insert(0, caption)
+            emit("caption_bound", block)
+            bound.append(nxt)
+            i += 2
+            continue
+        bound.append((node, block))
+        i += 1
+    return "\n".join(_stamp(n, b).serialise() for n, b in bound)
 
 
 def _graphic_figure(block: dict) -> Node:
@@ -300,7 +387,7 @@ def _graphic_figure(block: dict) -> Node:
     return figure
 
 
-def _render_block(block, mapping, fallback, asset_src) -> list[Node]:
+def _render_block(block, mapping, fallback, asset_src, repairs=None) -> list[Node]:
     if block.get("type") == "GraphicPage":
         return [_graphic_figure(block)]
     html = block.get("html") or ""
@@ -312,7 +399,7 @@ def _render_block(block, mapping, fallback, asset_src) -> list[Node]:
             if src and _relative_src(src):
                 figure.children.append(Node("img", {"src": src, "alt": alt}))
         return [figure] if figure.children else []
-    root = _clean_tree(html, keep_images=False)
+    root = _clean_tree(html, keep_images=False, repairs=repairs)
     if is_heading(block):
         tag = mapping.get(block.get("level"), fallback)
         heading = Node(tag)

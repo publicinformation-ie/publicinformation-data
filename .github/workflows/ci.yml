@@ -37,6 +37,14 @@ jobs:
         run: uv run python scripts/generate_pipeline_docs.py --check
       - name: FOI pipeline tests
         run: uv run pytest pipelines/foi_pipeline/tests -q
+      - name: Set up Node (html-validate test tooling)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: pipelines/document_pipeline/package-lock.json
+      - name: Install pinned html-validate (test-only)
+        run: npm ci --prefix pipelines/document_pipeline
       - name: Document pipeline tests
         run: uv run pytest pipelines/document_pipeline/tests -q
       - name: SPC pipeline tests

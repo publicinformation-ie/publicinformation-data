@@ -742,7 +742,7 @@ Where:
 The formula is applicable for vessels having:
 
 - .1 f/B between 0.02 and 0.20;
-- .2 l<sub>s</sub>/L smaller than 0.60;
+- .2 ls/L smaller than 0.60;
 - .3 B/D between 1.75 and 2.15.
 
 For vessels with parameters outside of the above limits, the formula should be applied with special care.
@@ -1853,7 +1853,7 @@ factor for the rolling period (rolling coefficient) as given in paragraph 4;
 
 B breadth of the vessel in metres:
 
-T<sub>r</sub> time for a full rolling period in seconds (i.e. for one oscillation "to and
+Tr time for a full rolling period in seconds (i.e. for one oscillation "to and
 
 from" port - starboard - port, or vice versa).
 
