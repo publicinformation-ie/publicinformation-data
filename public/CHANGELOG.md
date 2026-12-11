@@ -4,6 +4,15 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions Louth] - 2026-12-11
+
+Additive content change: no field, vocabulary or `owl:versionInfo` change. No published motion changed or was removed.
+
+### Added
+- 798 motions from 84 Louth County Council full-council minutes files (meetings 2014-04-14 to 2026-07-20; 809 raw extracted motions, 798 after canonicalisation). The dataset now has 15,536 motions from 15 councils (was 14,738 from 14).
+- Louth is published as `latest/motions/bodies/louth-county-council.csv`. All its motions are labeled `council`; there are no district or committee motions.
+- The council website (louthcoco.ie) returned HTTP 500 on 2026-12-11, so minutes posted after October 2026 were not collected.
+
 ## [motions Kildare, Kilkenny and Kerry] - 2026-12-10
 
 Additive content change: no field, vocabulary or `owl:versionInfo` change. No published motion changed or was removed.
