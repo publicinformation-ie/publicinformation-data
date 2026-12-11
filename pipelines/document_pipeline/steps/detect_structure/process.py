@@ -151,6 +151,15 @@ def is_bold(font) -> bool:
     return bool(_BOLD_RE.search(font or ""))
 
 
+# Icon fonts set pictograms, not text. The Cycle Design Manual puts a 30pt
+# FontAwesome glyph (`¨`) in front of every section heading, on the same line:
+# glued on, it hid the heading's number and title from every match, and as the
+# line's largest span it set the line's size and font. Unlike the dingbat
+# bullets `clean_text` drops (Wingdings, Symbol), an icon glyph is never read
+# as content, so `page_lines` removes the span before it builds any line.
+_ICON_FONT_RE = re.compile(r"fontawesome", re.IGNORECASE)
+
+
 def page_lines(page: dict) -> list:
     """Group a page's spans into lines, in the extractor's raw span order.
 
@@ -166,6 +175,8 @@ def page_lines(page: dict) -> list:
     grouped = {}
     order = []
     for span in page.get("spans", []):
+        if _ICON_FONT_RE.search(span.get("font") or ""):
+            continue
         key = (span.get("block", 0), span.get("line", 0))
         if key not in grouped:
             grouped[key] = []
