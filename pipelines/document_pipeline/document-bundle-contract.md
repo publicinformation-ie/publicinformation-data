@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-10
 **Status:** Authoritative. Both repos plan against this file. Current contract
-version: **3.0.0** (2026-12-11). Earlier versions are in section 8.
+version: **3.1.0** (2026-12-11). Earlier versions are in section 8.
 **Producer:** `publicinformation-data`, `pipelines/document_pipeline/steps/publish_bundles/`
 **Consumer:** `publicinformation-web`, a new `scripts/seed/documents.ts` stage
 
@@ -65,7 +65,7 @@ fail to build.
 
 ```json
 {
-  "version": "3.0.0",
+  "version": "3.1.0",
   "generated_at": "2026-08-10T09:14:22Z",
   "documents": [
     {
@@ -136,11 +136,17 @@ A bundle contains these files and nothing else. In particular a 3.0.0 bundle has
 `.html` and exists in the bundle, and `style.css` exists at the bundle root.
 
 - `style.css` is the standard stylesheet for document HTML: one deterministic
-  file, element selectors only (section fragments carry no classes), giving
-  every element of the section subset a consistent default presentation
-  (spacing, table borders/margins, figure sizing). The same rules are embedded
-  in `full.html`. It is published inside the bundle only (not loose); loose
-  `full.html` is standalone via the embedded copy.
+  file giving every element of the section subset a consistent default
+  presentation (spacing, table borders/margins, figure sizing). Since 3.1.0
+  it is **sections-only**: every selector is a bare element name from the
+  section subset (plus `h1`, `h5`, `h6` for `full.html`'s shifted hierarchy) —
+  no `body`, `a` or `code` rules, no combinators, classes or pseudo-classes,
+  because section fragments carry no classes and consumers scope these rules
+  under their own container. The same rules are embedded in `full.html`,
+  followed there by a separate page-frame `body` rule that is **not** in
+  `style.css` (standalone-page chrome only). It is published inside the
+  bundle only (not loose); loose `full.html` is standalone via the embedded
+  copy.
 
 - Paths inside the tar are **relative, with no leading `./` and no parent
   traversal**. The consumer must still reject any entry containing `..` or an
@@ -350,8 +356,9 @@ the same `bundle_sha256`.
 ### `full.html` and `full.md`
 
 - `full.html` (inside the bundle and loose) is a **complete standalone HTML
-  document**: doctype, `<head>` with charset, title and the standard
-  stylesheet embedded, then the body. Its body is the document's sections
+  document**: doctype, `<head>` with charset, title, the bundle stylesheet
+  embedded plus the separate page-frame rule, then the body. Its body is the
+  document's sections
   concatenated: an `<h1>` for the
   document, an `<h2>` per chapter, then each section's title as an `<h3>`, with
   the section's own headings shifted down by two levels (`h2`→`h4`, `h3`→`h5`,
@@ -475,6 +482,17 @@ OCR models are in scope: they are pinned and recorded in `meta.json` (section 4)
 
 Version history:
 
+- 3.1.0 (2026-12-11) — **non-breaking.** `style.css` becomes sections-only:
+  page-chrome rules (`body`, `body > p`, `a`, `code`) leave the bundle
+  stylesheet; the standalone `body` frame rule is embedded only in
+  `full.html`, after the bundle rules. Layout, members, section format and
+  slugs are unchanged, so consumers accepting any 3.x need no change (their
+  existing scoping transforms keep working). Data-side cleanups ride along:
+  split escaped inline markup is repaired across element boundaries, empty
+  artefacts are removed recursively, caption binding requires a separator
+  after the table number, and image coverage matches converter images to
+  placements per image. `index.json` `version` is `"3.1.0"`; every
+  `bundle_sha256` changes.
 - 3.0.0 (2026-12-11) — **breaking.** The bundle gains `style.css` (the closed
   layout changes, so consumers enumerating members must accept it) and
   `full.html` becomes a complete standalone document with the stylesheet
@@ -544,6 +562,18 @@ publish commit.
 - `full.html` is now a complete document; treat everything after `<body>` as
   the previous fragment. `full.md` is unchanged in kind (still derived from
   the fragment).
+
+**Migration notes for consumers (3.0.0 to 3.1.0)**
+
+- Accept `version` `"3.1.0"` (any 3.x check already passes). Bundle layout
+  and section format are unchanged; only `style.css` bytes change.
+- The shipped stylesheet no longer contains `body`/`a`/`code` or combinator
+  rules, so a consumer scoping it under its document container needs no
+  special cases for page chrome. Transforms written for 3.0.0 (drop or
+  rewrite `body`-targeted rules) keep working unchanged.
+- In loose/bundled `full.html` the embedded CSS is now `style.css` plus one
+  trailing page-frame `body` rule; treat the first rules as the bundle
+  stylesheet.
 
 **Release order for 3.0.0** (coordinated, as for 2.0.0):
 
