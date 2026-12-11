@@ -47,6 +47,8 @@ jobs:
         run: npm ci --prefix pipelines/document_pipeline
       - name: Document pipeline tests
         run: uv run pytest pipelines/document_pipeline/tests -q
+      - name: Validate published full.html corpus (pinned html-validate)
+        run: pipelines/document_pipeline/node_modules/.bin/html-validate --config pipelines/document_pipeline/.htmlvalidate.json public/documents/*/full.html
       - name: SPC pipeline tests
         run: uv run pytest pipelines/spc_pipeline/tests -q
       - name: Actions pipeline tests

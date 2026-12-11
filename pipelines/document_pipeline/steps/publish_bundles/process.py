@@ -62,26 +62,28 @@ STEP_DIR = Path(__file__).parent
 # 3.0.0 (document-html-cleanup): `style.css` joins the closed bundle layout,
 # `full.html` is a complete standalone document, sections may carry <caption>,
 # and meta coverage gains `accepted_image_loss`.
-CONTRACT_VERSION = "3.0.0"
+# 3.1.0 (document-html-cleanup-fixes): the bundle stylesheet is sections-only
+# (element selectors for the section subset; no page-chrome rules), the
+# standalone `full.html` page-frame rule is a separate embedded block, and
+# the library index page has its own stylesheet.
+CONTRACT_VERSION = "3.1.0"
 
-# The one standard stylesheet for document HTML (contract §4): written
-# byte-identically as the bundle's `style.css`, embedded in `full.html`, and
-# reused by the library `index.html`. Element selectors only — section
-# fragments carry no classes. Deterministic: a constant, never generated.
+# The bundle stylesheet (contract §4): written byte-identically as the
+# bundle's `style.css` and embedded in `full.html`. Sections-only since
+# 3.1.0: every selector is a bare element name from the section subset
+# (plus h1/h5/h6 for full.html's shifted hierarchy) — no `body`, `a`,
+# `code`, combinators, classes or pseudo-classes, because fragments carry
+# no classes and consumers scope these rules under their own container.
+# Deterministic: a constant, never generated.
 STYLESHEET = """\
-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-       max-width: 64rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; line-height: 1.6; }
 h1 { font-size: 1.9rem; line-height: 1.25; margin: 1.2em 0 0.6em; }
 h2 { font-size: 1.5rem; line-height: 1.3; margin: 1.6em 0 0.6em; }
 h3 { font-size: 1.25rem; line-height: 1.35; margin: 1.4em 0 0.6em; }
 h4 { font-size: 1.1rem; line-height: 1.4; margin: 1.2em 0 0.5em; }
 h5, h6 { font-size: 1rem; line-height: 1.45; margin: 1.1em 0 0.5em; }
 p { margin: 0 0 1em; }
-body > p { font-size: 1.05rem; color: #333; }
 ul, ol { margin: 0 0 1em; padding-left: 1.6em; }
 li { margin: 0.25em 0; }
-a { color: #0645ad; text-decoration: none; }
-a:hover { text-decoration: underline; }
 table { border-collapse: collapse; margin: 1.2em 0; width: 100%; }
 caption { caption-side: top; text-align: left; font-weight: 600; padding: 0 0 0.4em; }
 th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid #ddd; font-size: 0.95em; vertical-align: top; }
@@ -92,6 +94,23 @@ figcaption { margin-top: 0.4em; color: #333; font-size: 0.95em; }
 details { margin: 1em 0; }
 summary { cursor: pointer; font-weight: 600; margin-bottom: 0.4em; }
 sub, sup { font-size: 0.75em; }
+"""
+
+# The standalone-page frame rule: embedded in `full.html` after STYLESHEET,
+# never shipped as a bundle file (contract §4). Page chrome, not document
+# styling — consumers of section fragments must not inherit it.
+FULL_PAGE_CSS = """\
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+       max-width: 64rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; line-height: 1.6; }
+"""
+
+# The library index page (`public/documents/index.html`) is a site page, not
+# a document fragment: it gets the document rules plus its own page chrome
+# (frame rule, lead-paragraph rule, link styling).
+INDEX_CSS = STYLESHEET + FULL_PAGE_CSS + """\
+body > p { font-size: 1.05rem; color: #333; }
+a { color: #0645ad; text-decoration: none; }
+a:hover { text-decoration: underline; }
 code { background: #f2f2f2; padding: 0.1em 0.35em; border-radius: 3px; }
 """
 
@@ -237,9 +256,10 @@ def build_full_html(meta: dict, section_bodies: dict[str, str]) -> str:
 
 def wrap_full_html(fragment: str, meta: dict) -> str:
     """A complete standalone document around the `build_full_html` fragment:
-    doctype, head (charset, title, the standard stylesheet embedded) and body.
-    Applied only when writing `full.html` (bundle and loose); `full.md` is
-    still derived from the bare fragment (design D6)."""
+    doctype, head (charset, title, the bundle stylesheet embedded plus the
+    separate FULL_PAGE_CSS frame rule) and body. Applied only when writing
+    `full.html` (bundle and loose); `full.md` is still derived from the bare
+    fragment (design D6)."""
     title = escape(meta["title"])
     body = fragment if fragment.endswith("\n") else fragment + "\n"
     return (
@@ -249,7 +269,7 @@ def wrap_full_html(fragment: str, meta: dict) -> str:
         '<meta charset="utf-8">\n'
         f"<title>{title}</title>\n"
         "<style>\n"
-        f"{STYLESHEET}"
+        f"{STYLESHEET}{FULL_PAGE_CSS}"
         "</style>\n"
         "</head>\n"
         "<body>\n"
@@ -349,7 +369,7 @@ def build_index_html(documents: list[dict]) -> str:
         '<meta charset="utf-8">\n'
         "<title>Strategies and Plans — PublicInformation.ie</title>\n"
         "<style>\n"
-        f"{STYLESHEET}"
+        f"{INDEX_CSS}"
         "</style>\n"
         "</head>\n"
         "<body>\n"
@@ -434,6 +454,24 @@ def _error_dict(error_type: str, message: str, context: dict) -> dict:
     # The keys lib.file_utils.append_error keeps; any others are dropped.
     return {"step": STEP_NAME, "error_type": error_type, "error_message": message,
             "context": context}
+
+
+class SlugSetChangedError(ValueError):
+    """The candidate section slug set differs from the published one.
+
+    Slugs are permanent public identifiers (design D8): publishing renamed
+    sections would silently break every existing URL, so the run fails this
+    document and leaves its published directory untouched unless the
+    operator explicitly opts in with --allow-slug-changes."""
+
+    def __init__(self, doc_slug: str, added: list, removed: list):
+        self.doc_slug = doc_slug
+        self.added = added
+        self.removed = removed
+        super().__init__(
+            f"section slug set changed for {doc_slug}: "
+            f"added {added or '[]'}, removed {removed or '[]'}; "
+            "rerun with --allow-slug-changes if this is intentional")
 
 
 class PublishGuardError(Exception):
@@ -524,11 +562,36 @@ def _exit_refused(errors: list[dict]) -> NoReturn:
     sys.exit(1)
 
 
+def _meta_slug_set(meta: dict) -> set:
+    """Section identity set of a contract meta: `chapter-slug/section-slug`."""
+    return {f"{chapter['slug']}/{section['slug']}"
+            for chapter in meta.get("chapters") or []
+            for section in chapter.get("sections") or []}
+
+
+def _check_slug_set(meta: dict, public_root: Path, *, allow_slug_changes: bool) -> None:
+    """Fail (SlugSetChangedError) when the candidate slug set differs from
+    the currently published loose meta.json. No published meta (first
+    publication) is exempt; an explicit opt-in skips the check (design D8)."""
+    if allow_slug_changes:
+        return
+    existing_path = public_root / meta["doc_slug"] / "meta.json"
+    if not existing_path.is_file():
+        return
+    existing = _meta_slug_set(read_json(existing_path))
+    candidate = _meta_slug_set(meta)
+    if existing != candidate:
+        raise SlugSetChangedError(
+            meta["doc_slug"], sorted(candidate - existing), sorted(existing - candidate))
+
+
 def _write_document(record: dict, fetch_record: dict, structure_record: dict | None,
-                    assemble_dir: Path, public_root: Path) -> dict:
+                    assemble_dir: Path, public_root: Path,
+                    allow_slug_changes: bool = False) -> dict:
     """Build and write one document's bundle + loose files. Returns the
     index.json entry. Raises on any problem — the caller isolates failures
-    per document."""
+    per document. Raises SlugSetChangedError before writing anything when
+    the candidate slug set differs from the published one (design D8)."""
     doc_slug = record["doc_slug"]
     if re.search(r"(^\.\.$|/|\\)", doc_slug) or doc_slug in (".", ".."):
         raise ValueError(f"unsafe doc_slug: {doc_slug!r}")
@@ -537,6 +600,7 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
         raise ValueError(f"bundle_dir escapes the assemble_html step: {record['bundle_dir']!r}")
 
     meta = contract_meta(record, fetch_record, structure_record)
+    _check_slug_set(meta, public_root, allow_slug_changes=allow_slug_changes)
 
     section_bodies = {}
     for chapter in meta["chapters"]:
@@ -629,7 +693,8 @@ def _blocking_message(record: dict) -> str:
 
 
 def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
-           step_dir, public_root, writer, doc_slug=None, verbose=False):
+           step_dir, public_root, writer, doc_slug=None, verbose=False,
+           allow_slug_changes=False):
     """Pack every publishable document into a bundle and (re)write
     `public/documents/index.json` from the full accumulated result set."""
     step_dir = Path(step_dir)
@@ -704,7 +769,21 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
 
         try:
             entry = _write_document(record, fetch_record, structures_by_doc.get(slug),
-                                    assemble_dir, public_root)
+                                    assemble_dir, public_root,
+                                    allow_slug_changes=allow_slug_changes)
+        except SlugSetChangedError as e:
+            # Design D8: the existing published directory stays untouched.
+            # Recording the document as failed (not merely unprocessed) keeps
+            # the orphan-prune below from removing that directory.
+            append_error(step_dir, _error_dict(
+                "PublishBundlesSlugChanged", str(e),
+                {"doc_slug": slug, "added": e.added, "removed": e.removed}))
+            writer.append([{
+                "doc_slug": slug, "status": "failed", "reason": "slug_changed",
+                "message": str(e)}])
+            if verbose:
+                print("[slug-changed]", flush=True)
+            continue
         except Exception as e:
             # One document's bundle failing to build (a missing asset file, a
             # stale sibling record) must not abort the batch. Not marked
@@ -759,8 +838,16 @@ def main():
     parser.add_argument("--verbose", action="store_true", help="Print progress")
     parser.add_argument("--public-root", type=Path, default=None,
                         help="Override public/documents/ (defaults to the repo root's)")
+    parser.add_argument("--allow-slug-changes", action="store_true",
+                        help="Publish documents whose section slug set changed "
+                             "vs the published bundle (slugs are permanent "
+                             "public identifiers; use only for an intentional "
+                             "restructure)")
     add_doc_arg(parser)
     args = parser.parse_args()
+    if args.allow_slug_changes:
+        print("WARNING: --allow-slug-changes given: section slug changes vs "
+              "the published bundles will be published.", file=sys.stderr)
 
     step_dir = STEP_DIR
     output_path = Path(args.output) if args.output else step_dir / "output.json"
@@ -792,7 +879,8 @@ def main():
 
     try:
         process(records, fetched_by_doc, structures_by_doc, assemble_dir,
-                step_dir, public_root, writer, doc_slug=args.doc, verbose=args.verbose)
+                step_dir, public_root, writer, doc_slug=args.doc, verbose=args.verbose,
+                allow_slug_changes=args.allow_slug_changes)
     except PublishGuardError as e:
         # process() has already appended these to errors.json.
         _exit_refused(e.errors)

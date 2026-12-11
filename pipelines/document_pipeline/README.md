@@ -23,7 +23,7 @@ The authoritative step order is defined in [`pipeline.json`](pipeline.json). Ste
 | 13 | [`rasterise_graphic_pages`](steps/rasterise_graphic_pages/) | Renders each declared graphic page to one WebP with its text layer as long description. |
 | 14 | [`assemble_sections`](steps/assemble_sections/) | Cuts cleaned blocks into per-section Markdown, interleaves figures, asserts page coverage. |
 | 15 | [`assemble_html`](steps/assemble_html/) | Cuts converter blocks into per-section sanitised HTML, gates publication on coverage, text recall, image coverage and OCR labelling. |
-| 16 | [`publish_bundles`](steps/publish_bundles/) | Packs each publishable document into a `bundle.tar.gz` (contract 3.0.0, incl. `style.css`) and writes `public/documents/index.json`. |
+| 16 | [`publish_bundles`](steps/publish_bundles/) | Packs each publishable document into a `bundle.tar.gz` (contract 3.1.0, incl. the sections-only `style.css`) and writes `public/documents/index.json`. |
 
 `ocr_pages`, `detect_structure` and `extract_figures` consume `extract_pages/output.json`; `clean_text` consumes `ocr_pages/output.json`; `extract_action_status` and `assemble_sections` both consume `clean_text/output.json`; `fetch_status_annexes` is triggered by `fetch_pdfs` (it reads only `documents.yml`) and `extract_annex_status` consumes `fetch_status_annexes/output.json`. An annex is an attachment of its report: the PDF steps never see it. Their explicit fan-in dependencies are recorded in `pipeline.json` under `input_steps`; the shared runner uses those paths both for staleness checks and for the `--input` argument. Keep that mapping in sync when changing the pipeline order.
 
