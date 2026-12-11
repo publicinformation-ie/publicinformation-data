@@ -131,11 +131,7 @@ Light Blue 2024 High-Level Action
 | CO2 | Carbon Dioxide |
 | CO2eq. | Carbon Dioxide Equivalent |
 
-![Graphic from page 6](assets/p006-g01.webp)
-
-Graphic from page 6
-
-Text on this page
+![Graphic from page 6](assets/p006-g01.webp)Text on this page
 
 Climate Action Plan 2024 Annex of Actions 6
 
@@ -204,6 +200,8 @@ FTAI Freight Transport Association of Ireland
 KPI Key Performance Indicator
 
 GDA Greater Dublin Area
+
+Graphic from page 6
 
 | LA | Local Authority |
 | --- | --- |

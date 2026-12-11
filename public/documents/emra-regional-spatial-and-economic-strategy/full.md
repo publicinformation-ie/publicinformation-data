@@ -3577,7 +3577,7 @@ The EPA 2016 report 'Health Benefits from Biodiversity and Green Infrastructure'
 
 \*\*proposed
 
-![Figure 7.3 Navigational map of the Region's main Green/Blueway routes<sup>51</sup>](assets/p166-f01.webp)
+![Figure 7.3 Navigational map of the Region's main Green/Blueway routes51](assets/p166-f01.webp)
 
 ##### **GUIDING PRINCIPLES**
 

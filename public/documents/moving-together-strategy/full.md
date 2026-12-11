@@ -3891,11 +3891,7 @@ By sharing good practice, third level institutions will lead on reducing private
 | 24b | Companies encouraged to seek accreditation for Smarter Travel efforts to demonstrate commitment to sustainable mobility e.g. Smarter Travel Mark. | Shift | NTA | DETE | Q4 2026 | Increased take up by relevant companies of NTA Smarter Travel Mark. |
 | 24c | Review the Climate Toolkit 4 Business to better account for the commute to work. | Avoid & Shift | DETE | DETE, NTA, DoT | Q3 2026 | Toolkit update if and as required. |
 
-![Supporting public engagement and consumer awareness](assets/p172-g01.webp)
-
-Supporting public engagement and consumer awareness
-
-Text on this page
+![Supporting public engagement and consumer awareness](assets/p172-g01.webp)Text on this page
 
 Moving Together – A Collaborative Approach to Systems Change in Transport
 
@@ -3962,6 +3958,8 @@ Commission research on how best to communicate the real cost of owning a car i.e
 ESRI Behavioural Research results published and informing policy options on initiatives to communicate cost of car ownership.
 
 172
+
+Supporting public engagement and consumer awareness
 
 ##### **Building the Evidence Base to Inform Policy Choices and** **Demonstrate Success**
 

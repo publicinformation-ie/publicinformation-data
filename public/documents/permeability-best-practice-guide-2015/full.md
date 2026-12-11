@@ -173,10 +173,17 @@ area closer to the local centre by walking and cycling. Figures 1.5 and 1.5A the
 An example of this is illustrated below. It comes from Knocklyon in Dublin, where access from a large residential block within walking distance of the neighbourhood centre was provided by a footpath through an open space. A major desire line was evident from the track worn into the grass. Figure 1.4 shows the works necessary to serve the desire line to bring the residential
 
 ![Figure 1.4: Scheme to Formalise Route](assets/p010-f01.webp)
+![Graphic from page 11](assets/p011-g01.webp)Text on this page
+
+Permeability Best Practice Guide 9
 
 Figure 1.5: Number of Housing Units within walking distance of Neighbourhood Centre WITHOUT link
 
-![Figure 1.5A: Number of Housing Units within walking distance of Neighbourhood Centre WITH link](assets/p011-f01.webp)
+Figure 1.5A: Number of Housing Units within walking distance of Neighbourhood Centre WITH link
+
+Additional residential units
+
+Graphic from page 11
 
 ###### 1.2.2 Benefits for Public Transport
 

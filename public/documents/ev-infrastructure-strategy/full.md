@@ -701,9 +701,9 @@ ESB Networks studies, as part of their National Network Local Connections Progra
 
 OECD/IEA; Nordic EV Outlook 2018: Insights from leaders in electric mobility | READ online (oecd-ilibrary.org)
 
-&lt;sup>42</sup> National Network, Local Connections Programme (esbnetworks.ie)
+42 National Network, Local Connections Programme (esbnetworks.ie)
 
-&lt;sup>43</sup> EirGrid and SONI - Ireland Capacity Outlook 2022-2031
+43 EirGrid and SONI - Ireland Capacity Outlook 2022-2031
 
 ### Managing energy demand and grid capacity
 
@@ -2062,11 +2062,7 @@ I usually have to stop and rest while on the road anyway, so it would be great t
 
 Mike is concerned about his journey becoming longer if he has to take time to charge and then take time to rest. He wants to be able to do both simultaneously.
 
-![Customer Journey – The HGV Driver](assets/p079-g01.webp)
-
-Customer Journey – The HGV Driver
-
-Text on this page
+![Customer Journey – The HGV Driver](assets/p079-g01.webp)Text on this page
 
 Electric Vehicle Charging Infrastructure Strategy 2022-2025
 
@@ -2125,6 +2121,8 @@ How might we design forecourts in a way that gives HGV drivers access to dedicat
 How might we ensure that charging requirements don't unnecessarily delay HGV drivers who are working to tight deadlines?
 
 77
+
+Customer Journey – The HGV Driver
 
 ![The Retired Urban Dweller](assets/p080-f01.webp)
 
