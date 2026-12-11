@@ -173,7 +173,11 @@ def _entry_slug(entry, slugs):
     return None
 
 
-_CLEANUP_KEYS = ("empty_paragraphs", "empty_tables", "escaped_markup_repairs", "captions_bound")
+_CLEANUP_KEYS = ("empty_paragraphs", "empty_tables", "empty_list_items", "empty_lists",
+                 "empty_figures", "escaped_markup_repairs", "captions_bound")
+_EMPTY_ARTEFACT_COUNTERS = {"paragraph": "empty_paragraphs", "table": "empty_tables",
+                            "list_item": "empty_list_items", "list": "empty_lists",
+                            "figure": "empty_figures"}
 _CLEANUP_ERROR_KEYS = {
     "EmptyArtefactRemoved": None,  # split by context.artefact below
     "EscapedMarkupRepaired": "escaped_markup_repairs",
@@ -220,7 +224,7 @@ def _errors_for(entries, slug, slugs, threshold=None, recall=None, cleanup=None)
             count = int(ctx.get("count") or 1)
             ckey = _CLEANUP_ERROR_KEYS[t]
             if ckey is None:
-                ckey = "empty_tables" if ctx.get("artefact") == "table" else "empty_paragraphs"
+                ckey = _EMPTY_ARTEFACT_COUNTERS.get(ctx.get("artefact"), "empty_paragraphs")
             out["html_cleanup"][ckey] += count
     out["image_loss_pages"] = sorted(set(out["image_loss_pages"]))
     out["accepted_image_loss_pages"] = sorted(set(out["accepted_image_loss_pages"]))
@@ -314,7 +318,9 @@ def render_markdown(report):
                      f"(candidate meta accepted_image_loss pages: {_cell(c.get('accepted_image_loss_pages'))})")
             hc = e["html_cleanup"]
             L.append(f"- HTML cleanup (candidate): empty paragraphs {hc['empty_paragraphs']}, "
-                     f"empty tables {hc['empty_tables']}, escaped-markup repairs "
+                     f"empty tables {hc['empty_tables']}, empty list items "
+                     f"{hc.get('empty_list_items', 0)}, empty lists {hc.get('empty_lists', 0)}, "
+                     f"empty figures {hc.get('empty_figures', 0)}, escaped-markup repairs "
                      f"{hc['escaped_markup_repairs']}, captions bound {hc['captions_bound']}")
         keys = sorted(set(p["word_counts"]) | set(c["word_counts"]))
         if keys:

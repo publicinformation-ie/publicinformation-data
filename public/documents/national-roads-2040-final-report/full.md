@@ -32,11 +32,7 @@ In developing the NR2040 strategy TII recognises that the customer of the future
 
 Changing travel patterns, demographics and new technologies make it hard to forecast future travel demands on National Roads. NR2040 is not a 'predict and provide' exercise, but a proactive policy-led strategy to maintain and develop a network that creates opportunities for the country, supporting economic growth whilst supporting our important goals around carbon reduction.
 
-![Table of Contents](assets/p003-g01.webp)
-
-Table of Contents
-
-Text on this page
+![Table of Contents](assets/p003-g01.webp)Text on this page
 
 Transport Infrastructure Ireland
 
@@ -101,6 +97,8 @@ Executive Summary v
 3.14 Customer Experience 22
 
 iii
+
+Table of Contents
 
 |  |  | 7 |
 | --- | --- | --- |

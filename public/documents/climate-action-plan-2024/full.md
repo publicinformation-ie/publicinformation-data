@@ -4837,7 +4837,7 @@ Agriculture accounted for 34.3% of Ireland's greenhouse gas (GHG) emissions in 2
 
 Although agricultural emissions have decreased recently, they have still been higher than the proposed pathway outlined in Climate Action Plan 2023 (CAP23). The Climate Change Advisory Council (CCAC) indicates that 44% of agriculture's sectoral emission ceiling for 2021-25 has already been expended in the first two years of the carbon budget period (CCAC, 2023).
 
-![Figure 16.1 – Agriculture Sector Emissions Relative to the Sectoral Emission Ceilings and EPA's 'WAM' Scenario Projections<sup>112</sup>](assets/p278-f01.webp)
+![Figure 16.1 – Agriculture Sector Emissions Relative to the Sectoral Emission Ceilings and EPA's 'WAM' Scenario Projections112](assets/p278-f01.webp)
 
 Sources: Climate Action Plan 2023 (Govt of Ireland, December 2022); Ireland's Greenhouse Gas Emissions Projections (EPA, June 2023
 

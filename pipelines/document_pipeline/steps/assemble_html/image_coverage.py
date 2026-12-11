@@ -11,6 +11,11 @@ returned for `ImageLoss` logging, mirroring the text-recall guard.
 Metric (chosen from the audit evidence, thresholds in config.json):
 - significant: an xref whose largest placement covers >= `image_min_fraction`
   of the page area on that page;
+- per-image matching (follow-up D6, audit in
+  openspec/changes/document-html-cleanup-fixes/image-audit.md): a significant
+  placement is accounted by a converter image block only when their bboxes
+  intersect by >= `image_match_fraction` of the smaller bbox area — an
+  unrelated converter image elsewhere on the page accounts for nothing;
 - excluded: full-page scans (>= `image_full_page_fraction`, the OCR-page
   precedent) and decorative repeats (same xref on >= `image_repeat_pages`
   pages with max fraction < `image_repeat_max_fraction`, e.g. a running logo);
@@ -37,14 +42,30 @@ def _area(bbox) -> float:
     return max(0.0, bbox[2] - bbox[0]) * max(0.0, bbox[3] - bbox[1])
 
 
-def _overlap_fraction(a, b) -> float:
-    """Share of bbox `a` overlapped by bbox `b`."""
-    area = _area(a)
-    if not area or not b or len(b) < 4:
+def _intersection_area(a, b) -> float:
+    if not b or len(b) < 4 or not a or len(a) < 4:
         return 0.0
     w = max(0.0, min(a[2], b[2]) - max(a[0], b[0]))
     h = max(0.0, min(a[3], b[3]) - max(a[1], b[1]))
-    return (w * h) / area
+    return w * h
+
+
+def _overlap_fraction(a, b) -> float:
+    """Share of bbox `a` overlapped by bbox `b`."""
+    area = _area(a)
+    if not area:
+        return 0.0
+    return _intersection_area(a, b) / area
+
+
+def _overlap_min_fraction(a, b) -> float:
+    """Intersection as a share of the smaller bbox area (the per-image match
+    metric, design D6): a converter crop lying wholly inside a larger
+    placement scores 1.0, as does a placement inside a larger crop."""
+    area = min(_area(a), _area(b))
+    if not area:
+        return 0.0
+    return _intersection_area(a, b) / area
 
 
 def image_loss_pages(page_data: dict, blocks: list, *, page_count: int,
@@ -61,6 +82,7 @@ def image_loss_pages(page_data: dict, blocks: list, *, page_count: int,
     full_page = float(config.get("image_full_page_fraction", 0.75))
     min_side = float(config.get("image_min_side_fraction", 0.02))
     vector_min = int(config.get("vector_min_drawings", 50))
+    match_fraction = float(config.get("image_match_fraction", 0.5))
 
     xref_pages: Counter = Counter()
     for data in page_data.values():
@@ -68,6 +90,7 @@ def image_loss_pages(page_data: dict, blocks: list, *, page_count: int,
             xref_pages[xref] += 1
 
     conv_files: Counter = Counter()
+    conv_boxes: defaultdict[int, list] = defaultdict(list)
     table_pages: set[int] = set()
     text_boxes: defaultdict[int, list] = defaultdict(list)
     for block in blocks:
@@ -78,6 +101,8 @@ def image_loss_pages(page_data: dict, blocks: list, *, page_count: int,
             table_pages.add(page)
         if block.get("images"):
             conv_files[page] += len(block["images"])
+            if block.get("bbox"):
+                conv_boxes[page].append(block["bbox"])
         elif block.get("bbox") and (block.get("html") or "").strip() \
                 and any(c.isalnum() for c in re.sub(r"<[^>]+>", " ", block["html"])):
             text_boxes[page].append(block["bbox"])
@@ -112,7 +137,8 @@ def image_loss_pages(page_data: dict, blocks: list, *, page_count: int,
                 continue  # design spine/rule at the page edge, not a figure
             if xref_pages[entry["xref"]] >= repeat_pages and frac < repeat_max:
                 continue
-            if conv_files.get(page):
+            if any(_overlap_min_fraction(entry["bbox"], box) >= match_fraction
+                   for box in conv_boxes.get(page, [])):
                 continue
             if any(_overlap_fraction(entry["bbox"], box) >= _OVERLAP_ACCOUNTED
                    for box in text_boxes.get(page, [])):
