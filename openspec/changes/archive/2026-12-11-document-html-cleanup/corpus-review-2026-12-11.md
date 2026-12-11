@@ -107,3 +107,21 @@ changes, no status changes** for any of the 49 documents. Final cleanup
 totals over 49 docs: 758 empty paragraphs, 18 empty tables, 154 escaped
 repairs, 349 captions bound. 16 `ImageLoss` pages total, all accepted
 with reasons (13 earlier + these 3).
+
+## Addendum: web verification (task 6.2, 2026-12-11)
+
+Data PR #59 merged (`3707fe6a`); Pages deploy served contract 3.0.0
+(`index.json` version verified live). Web PR #31 merged
+(publicinformation-web); Bunny deploy run seeded documents from the live
+3.0.0 bundles, built and deployed successfully.
+
+Live spot-checks on publicinformation.ie:
+
+- `GET /documents/<doc>/style.css` serves the scoped stylesheet
+  (`.document-body …` selectors, no bare `body` rule).
+- Section pages link it in `<head>` (before the site CSS bundle).
+- Caption rendering: CAP2024 §3.3 shows `<caption>Table 3.1 – Ireland's
+  Carbon Budgets</caption>`.
+- Graphic page: recreational-craft §10.9.1 serves `p168-g01.webp` (200).
+- Image sweep: 109 `<img>` refs across 15 sampled section pages in 5
+  documents — 0 missing.
