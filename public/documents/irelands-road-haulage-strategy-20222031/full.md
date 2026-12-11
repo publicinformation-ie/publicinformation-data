@@ -574,13 +574,11 @@ Source: FTAI 'Managers Guide to Distribution Costs Report 2022'
 
 \*\* &quot;Own account" operators self-provide transport as part of their wider business, eg. in manufacture, retail, and construction
 
-![Graphic from page 17](assets/p017-g01.webp)
-
-Graphic from page 17
-
-Text on this page
+![Graphic from page 17](assets/p017-g01.webp)Text on this page
 
 17
+
+Graphic from page 17
 
 ![Graphic from page 18](assets/p018-g01.webp)
 

@@ -2434,11 +2434,7 @@ The analysis also indicated that there are a number of corridors where demand fo
 
 As such, the Transport Strategy maintains the proposed Luas network from the 2016 Transport Strategy, complemented by the introduction of higher capacity bus vehicles as set out in section 12.2.3. The proposed 2042 Light Rail Network is shown in Figure 12.6. Additionally, the Transport Strategy includes a transport network for implementation post-2042 where further light rail lines are likely to be required (Figure 12.7).
 
-![Greater Dublin Area Transport Strategy 2022-2042](assets/p146-g01.webp)
-
-Greater Dublin Area Transport Strategy 2022-2042
-
-Text on this page
+![Greater Dublin Area Transport Strategy 2022-2042](assets/p146-g01.webp)Text on this page
 
 146 National Transport Authority Greater Dublin Area Transport Strategy 2022-2042
 
@@ -2567,6 +2563,8 @@ Bray
 MetroLink
 
 Bray
+
+Greater Dublin Area Transport Strategy 2022-2042
 
 MetroLink will integrate with local, regional and national bus and rail services at several points along its route, including key interchanges at Dublin Airport, Glasnevin, Tara Street and Charlemont.
 
