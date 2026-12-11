@@ -1,4 +1,4 @@
-"""Tests for the publish_bundles step (bundle contract 3.0.0).
+"""Tests for the publish_bundles step (bundle contract 3.1.0).
 
 Reproducibility is the load-bearing guarantee (contract §7): the web repo's
 skip-if-unchanged cache keys on `bundle_sha256`, so two builds over identical
@@ -20,6 +20,8 @@ from lib.file_utils import IncrementalWriter
 from steps.publish_bundles import process as publish_module
 from steps.publish_bundles.process import (
     CONTRACT_VERSION,
+    FULL_PAGE_CSS,
+    INDEX_CSS,
     STYLESHEET,
     PublishGuardError,
     build_bundle_bytes,
@@ -132,14 +134,15 @@ def assemble_dir(tmp_path, record):
 
 
 def run_process(tmp_path, records, fetched_by_doc, structures_by_doc, assemble_dir,
-                force=True, doc_slug=None, public_root=None):
+                force=True, doc_slug=None, public_root=None, allow_slug_changes=False):
     step_dir = tmp_path / "publish_bundles"
     step_dir.mkdir(parents=True, exist_ok=True)
     public_root = public_root or (tmp_path / "public" / "documents")
     writer = IncrementalWriter(step_dir / "output.json", "publish_bundles",
                                key_field="doc_slug", force=force)
     process(records, fetched_by_doc, structures_by_doc, assemble_dir,
-            step_dir, public_root, writer, doc_slug=doc_slug)
+            step_dir, public_root, writer, doc_slug=doc_slug,
+            allow_slug_changes=allow_slug_changes)
     writer.finalize()
     return step_dir, public_root
 
@@ -162,7 +165,7 @@ def test_index_json_matches_contract_shape_and_lists_one_document(
     _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
 
     index = json.loads((public_root / "index.json").read_text())
-    assert index["version"] == CONTRACT_VERSION == "3.0.0"
+    assert index["version"] == CONTRACT_VERSION == "3.1.0"
     assert "generated_at" in index
     assert [d["doc_slug"] for d in index["documents"]] == [DOC]
     assert index["failed"] == []
@@ -498,7 +501,7 @@ def test_wrap_full_html_is_complete_document_with_embedded_stylesheet(
     assert wrapped.startswith('<!DOCTYPE html>\n<html lang="en">\n<head>\n'
                                '<meta charset="utf-8">\n')
     assert f"<title>{DOC_TITLE}</title>" in wrapped
-    assert f"<style>\n{STYLESHEET}</style>" in wrapped
+    assert f"<style>\n{STYLESHEET}{FULL_PAGE_CSS}</style>" in wrapped
     assert wrapped.endswith("</body>\n</html>\n")
     # Fragment content (incl. heading shifting and data-page) is preserved.
     assert fragment.strip() in wrapped
@@ -514,12 +517,47 @@ def test_written_full_html_is_wrapped_but_full_md_comes_from_fragment(
     members = _read_bundle(public_root)
     full_html = members["full.html"].decode()
     assert full_html.startswith("<!DOCTYPE html>")
-    assert f"<style>\n{STYLESHEET}</style>" in full_html
+    assert f"<style>\n{STYLESHEET}{FULL_PAGE_CSS}</style>" in full_html
     meta = contract_meta(record, fetch_record, structure_record)
     expected_md = build_full_md(build_full_html(meta, _bodies(record)))
     assert members["full.md"].decode() == expected_md
-    # The library index reuses the same stylesheet constant.
-    assert STYLESHEET in build_index_html([])
+    # The library index page has its own stylesheet (INDEX_CSS).
+    assert INDEX_CSS in build_index_html([])
+
+
+# --- 3.1.0 stylesheet split (document-html-cleanup-fixes D5) ---
+
+_SECTION_ELEMENTS = {
+    "h1", "h2", "h3", "h4", "h5", "h6", "p", "ul", "ol", "li", "table",
+    "caption", "thead", "tbody", "tr", "th", "td", "figure", "img",
+    "figcaption", "details", "summary", "em", "strong", "sub", "sup", "br"}
+
+
+def _selectors(css):
+    for selector_text in re.findall(r"([^{}]+)\{", css):
+        for selector in selector_text.split(","):
+            yield selector.strip()
+
+
+def test_bundle_stylesheet_is_sections_only():
+    selectors = list(_selectors(STYLESHEET))
+    assert selectors, "stylesheet must not be empty"
+    for selector in selectors:
+        # Bare element names only: no body/a/code, no combinators
+        # (whitespace, >, +, ~), classes, ids or pseudo-classes.
+        assert selector in _SECTION_ELEMENTS, selector
+    assert FULL_PAGE_CSS.strip().startswith("body {")
+
+
+def test_frame_rule_only_in_full_html_not_in_bundle_stylesheet():
+    assert "body {" not in STYLESHEET
+    assert FULL_PAGE_CSS in wrap_full_html("<p>x</p>\n", {"title": "T"})
+
+
+def test_index_css_carries_page_chrome():
+    index_css = build_index_html([])
+    assert INDEX_CSS in index_css
+    assert "body {" in INDEX_CSS and "a {" in INDEX_CSS
 
 
 def test_full_md_is_derived_from_full_html_with_atx_headings_and_pipe_tables(
@@ -874,8 +912,8 @@ def test_bundle_failing_verification_after_the_loop_stops_before_the_index(
         record, fetch_record, structure_record, assemble_dir, tmp_path, monkeypatch):
     write_document = publish_module._write_document
 
-    def write_then_lose_bundle(*args):
-        entry = write_document(*args)
+    def write_then_lose_bundle(*args, **kwargs):
+        entry = write_document(*args, **kwargs)
         (args[-1] / entry["bundle"]).unlink()
         return entry
 
@@ -913,5 +951,64 @@ def test_doc_run_with_nothing_stale_is_not_refused(
             writer, doc_slug=DOC)
     index = json.loads((public_root / "index.json").read_text())
     assert [d["doc_slug"] for d in index["documents"]] == ["b", DOC]
+    assert json.loads((step_dir / "errors.json").read_text()) == []
+
+
+# --- slug-set guard (document-html-cleanup-fixes D8) ------------------------
+
+def _renamed_record(record, assemble_dir, tmp_path):
+    """A copy of `record` with section 1-1 renamed, and a matching bundle dir."""
+    import shutil
+    renamed = json.loads(json.dumps(record))
+    renamed["sections"][0]["slug"] = "1-1-renamed"
+    renamed["sections"][0]["key"] = "1-first-chapter/1-1-renamed"
+    renamed["sections"][0]["file"] = "sections/1-first-chapter/1-1-renamed.html"
+    new_dir = tmp_path / "assemble_renamed"
+    shutil.copytree(assemble_dir, new_dir)
+    old = new_dir / "bundles" / DOC / "sections/1-first-chapter/1-1-introduction.html"
+    shutil.copy(old, new_dir / "bundles" / DOC / "sections/1-first-chapter/1-1-renamed.html")
+    return renamed, new_dir
+
+
+def test_slug_change_blocked_and_published_dir_preserved(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _step, public_root = _publish(tmp_path, record, fetch_record, structure_record,
+                                  assemble_dir)
+    before = {name: (public_root / DOC / name).read_bytes()
+              for name in ("meta.json", "bundle.tar.gz", "full.html")}
+    renamed, new_dir = _renamed_record(record, assemble_dir, tmp_path)
+    other = {**record, "doc_slug": "other"}
+    step_dir, public_root = run_process(
+        tmp_path, [renamed, other], {DOC: fetch_record, "other": fetch_record},
+        {DOC: structure_record, "other": structure_record}, new_dir,
+        public_root=public_root)
+    # The renamed document failed; the other document still published.
+    index = json.loads((public_root / "index.json").read_text())
+    assert [d["doc_slug"] for d in index["documents"]] == ["other"]
+    assert [(f["doc_slug"], f["reason"]) for f in index["failed"]] == [
+        (DOC, "slug_changed")]
+    errors = json.loads((step_dir / "errors.json").read_text())
+    slug_errors = [e for e in errors if e["error_type"] == "PublishBundlesSlugChanged"]
+    assert len(slug_errors) == 1
+    assert slug_errors[0]["context"]["added"] == ["1-first-chapter/1-1-renamed"]
+    assert slug_errors[0]["context"]["removed"] == ["1-first-chapter/1-1-introduction"]
+    # The existing published directory is byte-identical.
+    for name, data in before.items():
+        assert (public_root / DOC / name).read_bytes() == data
+
+
+def test_slug_change_published_with_opt_in(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _step, public_root = _publish(tmp_path, record, fetch_record, structure_record,
+                                  assemble_dir)
+    renamed, new_dir = _renamed_record(record, assemble_dir, tmp_path)
+    step_dir, public_root = run_process(
+        tmp_path, [renamed], {DOC: fetch_record}, {DOC: structure_record}, new_dir,
+        public_root=public_root, allow_slug_changes=True)
+    index = json.loads((public_root / "index.json").read_text())
+    assert [d["doc_slug"] for d in index["documents"]] == [DOC]
+    meta = json.loads((public_root / DOC / "meta.json").read_text())
+    slugs = [s["slug"] for c in meta["chapters"] for s in c["sections"]]
+    assert slugs == ["1-1-renamed", "2-1-tables"]
     assert json.loads((step_dir / "errors.json").read_text()) == []
 

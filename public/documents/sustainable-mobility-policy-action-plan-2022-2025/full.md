@@ -245,11 +245,7 @@ National Sustainable Mobility Policy
 | ACTION | OWNER | SUPPORT | TIMELINE & OUTPUT |
 | 91. Examine the feasibility of utilising bus mounted cameras to detect and enforce illegal parking in bus lanes and if appropriate make recommendations for implementation. (RSS action 122) | NTA | AGS, DoT | Q4 2022 |
 
-![Abbreviations](assets/p022-g01.webp)
-
-Abbreviations
-
-Text on this page
+![Abbreviations](assets/p022-g01.webp)Text on this page
 
 National Sustainable Mobility Policy | Action Plan 2022-2025
 
@@ -330,5 +326,7 @@ SPSV Small public service vehicle
 TII Transport Infrastructure Ireland
 
 20
+
+Abbreviations
 
 ![](assets/p024-f01.webp)
