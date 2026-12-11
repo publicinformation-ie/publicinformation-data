@@ -111,6 +111,68 @@ def test_vector_caption_must_start_a_span():
     assert losses == {}
 
 
+# --- follow-up: per-image converter matching (design D6, audit-decided) ---
+
+PHOTO2 = img(6, [50, 450, 500, 750])
+
+
+def test_second_chart_unaccounted_when_only_first_extracted():
+    losses = image_loss_pages(
+        {1: page([PHOTO, PHOTO2])},
+        [blk(1, [50, 100, 500, 400], html="", images=["images/a.jpg"])],
+        page_count=1, exempt_pages=set(), config=CONFIG)
+    assert [x["xref"] for x in losses[1]["xrefs"]] == [6]
+
+
+def test_both_charts_accounted_when_both_extracted():
+    losses = image_loss_pages(
+        {1: page([PHOTO, PHOTO2])},
+        [blk(1, [50, 100, 500, 400], html="", images=["images/a.jpg"]),
+         blk(1, [50, 450, 500, 750], html="", images=["images/b.jpg"])],
+        page_count=1, exempt_pages=set(), config=CONFIG)
+    assert losses == {}
+
+
+def test_converter_crop_inside_placement_accounts():
+    # Footer-banner class from the audit: the converter picture is a tight
+    # crop lying wholly inside a much larger placement. Min-area share is 1.
+    banner = img(18, [4, 781, 329, 860], 732, 177)
+    losses = image_loss_pages(
+        {1: {**page([banner]), "width": 595, "height": 842}},
+        [blk(1, [23, 777, 120, 834], html="", images=["images/logo.jpg"])],
+        page_count=1, exempt_pages=set(), config=CONFIG)
+    assert losses == {}
+
+
+def test_partial_overlap_below_half_min_share_logs():
+    # One large converter bbox overlapping only 40% of the placement
+    # (180x300 of 450x300): below the 50% min-area threshold, so it logs.
+    losses = image_loss_pages(
+        {1: page([PHOTO])},
+        [blk(1, [320, 50, 900, 500], html="", images=["images/a.jpg"])],
+        page_count=1, exempt_pages=set(), config=CONFIG)
+    assert [x["xref"] for x in losses[1]["xrefs"]] == [5]
+
+
+def test_two_crops_inside_one_placement_account():
+    # Two converter crops, each lying wholly inside the placement: min-area
+    # share is 1 for each, so the placement is accounted.
+    losses = image_loss_pages(
+        {1: page([PHOTO])},
+        [blk(1, [50, 100, 230, 400], html="", images=["images/a.jpg"]),
+         blk(1, [320, 100, 500, 400], html="", images=["images/b.jpg"])],
+        page_count=1, exempt_pages=set(), config=CONFIG)
+    assert losses == {}
+
+
+def test_non_overlapping_converter_image_does_not_account():
+    losses = image_loss_pages(
+        {1: page([PHOTO])},
+        [blk(1, [50, 450, 500, 750], html="", images=["images/elsewhere.jpg"])],
+        page_count=1, exempt_pages=set(), config=CONFIG)
+    assert [x["xref"] for x in losses[1]["xrefs"]] == [5]
+
+
 def test_furniture_block_does_not_account():
     losses = image_loss_pages(
         {1: page([PHOTO])},

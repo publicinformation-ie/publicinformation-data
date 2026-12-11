@@ -68,9 +68,16 @@ BLOCKING = frozenset({
 _CLEANUP_KINDS = {
     "empty_paragraph": ("EmptyArtefactRemoved", "empty_paragraphs"),
     "empty_table": ("EmptyArtefactRemoved", "empty_tables"),
+    "empty_list_item": ("EmptyArtefactRemoved", "empty_list_items"),
+    "empty_list": ("EmptyArtefactRemoved", "empty_lists"),
+    "empty_figure": ("EmptyArtefactRemoved", "empty_figures"),
     "escaped_markup_repair": ("EscapedMarkupRepaired", "escaped_markup_repairs"),
     "caption_bound": ("CaptionBound", "captions_bound"),
 }
+# artefact context value per empty kind (EmptyArtefactRemoved errors)
+_EMPTY_ARTEFACT = {"empty_paragraph": "paragraph", "empty_table": "table",
+                   "empty_list_item": "list_item", "empty_list": "list",
+                   "empty_figure": "figure"}
 UPSTREAM_FAILURES = frozenset({
     "ConversionMissing", "StructureMissing", "StructureUnpublishable",
     "GraphicPagesUnpublishable", "GraphicPagesMissing"})
@@ -151,6 +158,8 @@ def unpublishable_record(slug: str, errors: list, **extra) -> dict:
             "coverage": {"accepted_text_loss": [], "accepted_image_loss": [],
                          "accepted_ocr_pages": []},
             "html_cleanup": {"empty_paragraphs": 0, "empty_tables": 0,
+                             "empty_list_items": 0, "empty_lists": 0,
+                             "empty_figures": 0,
                              "escaped_markup_repairs": 0, "captions_bound": 0},
             "recall": {}, "ocr_pages": [],
             "upstream_failed": any(e["error_type"] in UPSTREAM_FAILURES for e in errors),
@@ -266,6 +275,7 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
     graphic_used: set = set()
     heading_text_by_page: dict = {}
     cleanup_counts = {"empty_paragraphs": 0, "empty_tables": 0,
+                      "empty_list_items": 0, "empty_lists": 0, "empty_figures": 0,
                       "escaped_markup_repairs": 0, "captions_bound": 0}
     for key, sblocks in cut.sections.items():
         chapter, section = key.split("/", 1)
@@ -274,9 +284,10 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
         def on_cleanup(kind, page, count, _key=key):
             error_type, counter = _CLEANUP_KINDS[kind]
             cleanup_counts[counter] += count
-            extra = {"artefact": "paragraph" if kind == "empty_paragraph"
-                     else "table"} if kind == "empty_table" or kind == "empty_paragraph" else {}
+            extra = {"artefact": _EMPTY_ARTEFACT[kind]} if kind in _EMPTY_ARTEFACT else {}
             what = {"empty_paragraph": "empty paragraph", "empty_table": "empty table",
+                    "empty_list_item": "empty list item", "empty_list": "empty list",
+                    "empty_figure": "empty figure",
                     "escaped_markup_repair": "double-escaped inline markup",
                     "caption_bound": "table caption"}[kind]
             errors.append(_error(
