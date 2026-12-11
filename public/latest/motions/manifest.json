@@ -1,6 +1,6 @@
 {
-  "total_motions": 14738,
-  "total_bodies": 14,
+  "total_motions": 15536,
+  "total_bodies": 15,
   "total_municipal_districts": 12,
   "files": [
     {
@@ -58,6 +58,14 @@
       "url": "https://data.publicinformation.ie/latest/motions/bodies/kilkenny-county-council.csv",
       "row_count": 1038,
       "sha256": "7e5f01ca1645445284924d834845e4ec8129be407703c2383eab192aa2fa3206"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/louth-county-council",
+      "path": "bodies/louth-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/louth-county-council.csv",
+      "row_count": 798,
+      "sha256": "bebc5c6b64e1ed9a45b3b3536ef366d58a363c31cf64dc9fed551600c1cdf351"
     },
     {
       "kind": "body",
