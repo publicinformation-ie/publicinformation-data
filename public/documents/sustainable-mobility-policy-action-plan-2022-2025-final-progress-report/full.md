@@ -14,19 +14,6 @@ National Sustainable Mobility Policy Action Plan 2022-2025
 
 ![](assets/p001-f02.webp)
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
 #### Table of contents
 
 | Minister's Foreword | 2 |
@@ -508,19 +495,6 @@ The Strategy will now progress to the implementation phase, supported by a stron
 | 82 | Define a governance framework for the implementation and operation of Mobility as a Service (MaaS) to encompass all transport modes nationally. | Governance framework defined. | 2024 Q4 | The NTA submitted a paper to the Department of Transport on 28 May 2024. Work on finalising a governance structure and developing a MaaS project will commence after the Next Generation Ticketing project, which is currently underway, has been delivered. |
 | 83 | Rollout of Next Generation Ticketing (NGT) on all PSO bus services operating in Dublin. | 2023 NGT contract awarded 2025 Implementation of first bus route with NGT. | 2025 Q4 | The NTA and Indra signed a Framework Agreement for the rollout of NGT in Q2 2024. Systems design and development are underway. Work has commenced on planning for implementation of NGT in the Greater Dublin Area and a multi-phase plan has been prepared, with a view to rollout in the coming years. In Phase 1, targeted for completion by summer 2027, the new ticketing system will be developed. This will include integration with existing Leap cards so that Leap cards can continue to be used with the new system. Phase 2 will see the rollout of devices on bus and Luas services in the Greater Dublin Area, while Phase 3 will see the rollout of devices and turnstiles at all Irish Rail stations in the Greater Dublin Area. To ensure the operability of the 90-minute multi-modal fare within the Greater Dublin Area, Phase 2 and Phase 3 will go live simultaneously, with a current target date of summer 2028. From this point, public transport users in the Greater Dublin Area will be able to use contactless payment across all modes. Following this, Phase 4 will roll out ticket machines and devices on commuter buses and regional services beyond the Greater Dublin Area. |
 | 85 | Rollout Next Generation Bus Automated Vehicle Location System (AVL). | AVL system rolled out | 2025 Q4 | Next Generation AVL is in implementation. The project commenced System Acceptance Testing (SAT) in June 2025 and the first implementation of the new system is being piloted in Waterford as of early July 2026. The NTA and supplier teams will continue to monitor performance closely throughout the coming weeks to ensure stability and identify if any improvements are required. Subject to the pilot continuing successfully the Authority will commence planning the next deployments. |
-
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 
 ![](assets/p050-f01.webp)
 

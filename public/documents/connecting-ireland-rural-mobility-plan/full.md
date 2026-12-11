@@ -267,7 +267,7 @@ Times shown include interchange waiting time based on one interchange per trip o
 
 #### **Insights So Far**
 
-##### There are Gaps in the Network<sup>1</sup>
+##### There are Gaps in the Network1
 
 The current TFI public transport network provides a good level of spatial coverage outside of the cities. 41% of the population live within 400 metres of a route or service that allows a minimum of at least 3 return trips every weekday allowing people to get somewhere by public transport at different times of the day for a range of reasons, and not just for work and education purposes.
 

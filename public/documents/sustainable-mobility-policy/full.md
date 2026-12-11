@@ -13,20 +13,6 @@ Source: https://assets.gov.ie/static/documents/sustainable-mobility-policy.pdf
 National Sustainable Mobility Policy
 
 ![](assets/p001-f02.webp)
-
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
 ![](assets/p003-f01.webp)
 
 #### National Sustainable Mobility Policy
@@ -253,7 +239,7 @@ Private car use remains the most frequent mode of travel accounting for 74% of a
 
 longer journeys, active travel and public transport may not always be a viable option and the Climate Action Plan 2021 includes measures to promote the uptake of electric and low-emission vehicles where car journeys are necessary.
 
-To provide a more complete picture of transport trends, it is also useful to consider the National Household Travel Survey (NHTS)<sup>10</sup> which has been carried out by the National Transport Authority (NTA) every five years. The NHTS provides data to support the NTA's statutory responsibilities in strategic transport planning, to provide travel data for the update of their regional transport models, and for the development of additional transport modelling tools. The findings from the 2017 NHTS aligned with some of the key findings of the CSO's 2019 National Travel Survey including that Irish people use the car for 7 in 10 of all trips they take. Geographic variations were also similar, with the private car accounting for 62% of trips in the regional cities of Cork, Galway, Limerick and Waterford, compared to over 80% of trips by private car in rural areas.
+To provide a more complete picture of transport trends, it is also useful to consider the National Household Travel Survey (NHTS)10 which has been carried out by the National Transport Authority (NTA) every five years. The NHTS provides data to support the NTA's statutory responsibilities in strategic transport planning, to provide travel data for the update of their regional transport models, and for the development of additional transport modelling tools. The findings from the 2017 NHTS aligned with some of the key findings of the CSO's 2019 National Travel Survey including that Irish people use the car for 7 in 10 of all trips they take. Geographic variations were also similar, with the private car accounting for 62% of trips in the regional cities of Cork, Galway, Limerick and Waterford, compared to over 80% of trips by private car in rural areas.
 
 In 2019, nearly 57% of journeys of less than two kilometres were by private car while walking or cycling accounted for only approximately 40% of journeys over the same distance. This highlights the challenge in changing travel behaviour and encouraging people to make journeys by active travel and public transport rather than by private car, particularly for shorter journeys. We recognise that for some remote rural areas and
 
@@ -603,7 +589,7 @@ Learning from past experience, and as recommended by the OECD, the implementatio
 
 #### **Targets**
 
-Our overarching targets are aligned with the transport target metrics in the Climate Action Plan 2021 of 500,000 additional active travel and public transport journeys per day and a 10% reduction in kilometres driven by fossil fuelled cars by 2030. It is estimated that this will deliver a reduction in greenhouse emissions of 1.4MtCO<sub>2</sub>eq by 2030. The process for settling carbon budgets and associated sectoral emissions ceilings under the Climate Act, which is currently underway, may impact the targets for the transport chapter in the next revision of the Climate Action Plan 2022. Such changes will need to be taken into account as part of the on-going review of targets and indicators for this Policy.
+Our overarching targets are aligned with the transport target metrics in the Climate Action Plan 2021 of 500,000 additional active travel and public transport journeys per day and a 10% reduction in kilometres driven by fossil fuelled cars by 2030. It is estimated that this will deliver a reduction in greenhouse emissions of 1.4MtCO2eq by 2030. The process for settling carbon budgets and associated sectoral emissions ceilings under the Climate Act, which is currently underway, may impact the targets for the transport chapter in the next revision of the Climate Action Plan 2022. Such changes will need to be taken into account as part of the on-going review of targets and indicators for this Policy.
 
 ![](assets/p028-f01.webp)
 
@@ -734,19 +720,6 @@ Implementation of the Policy will be funded through the capital expenditure allo
 
 #### Notes
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
 ![](assets/p072-f01.webp)
 
 ## Principle 1: Safe and Green Mobility
@@ -765,7 +738,7 @@ We will continue to work to minimise risk through regulation and collaboration w
 
 Strategy 2021-2030 prioritises the safety of those who are most vulnerable to ensure their right to travel the roads safely is protected. The safety of people walking and cycling is a primary factor that needs to be considered carefully in the design of all transport schemes and services, and in retrofitting existing infrastructure if necessary.
 
-Ireland's road safety performance has improved considerably in recent years and the country was ranked as the second safest EU Member State in 2019, However, 147 lives were lost on the road and 1,111 people were seriously injured in 2020<sup>13</sup> and we need to do more to protect all road users and continue to work towards our Vision Zero commitment.
+Ireland's road safety performance has improved considerably in recent years and the country was ranked as the second safest EU Member State in 2019, However, 147 lives were lost on the road and 1,111 people were seriously injured in 202013 and we need to do more to protect all road users and continue to work towards our Vision Zero commitment.
 
 The Safe Routes to School Programme was developed in response to ongoing issues of safety and congestion at the school gate and on routes to school. Safer walking and cycling infrastructure within communities will be provided under the programme to make it easier for children, parents and teachers to safely walk, cycle and scoot to school every day.
 

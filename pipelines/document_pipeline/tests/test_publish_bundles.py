@@ -1,4 +1,4 @@
-"""Tests for the publish_bundles step (bundle contract 2.0.0).
+"""Tests for the publish_bundles step (bundle contract 3.0.0).
 
 Reproducibility is the load-bearing guarantee (contract §7): the web repo's
 skip-if-unchanged cache keys on `bundle_sha256`, so two builds over identical
@@ -20,6 +20,7 @@ from lib.file_utils import IncrementalWriter
 from steps.publish_bundles import process as publish_module
 from steps.publish_bundles.process import (
     CONTRACT_VERSION,
+    STYLESHEET,
     PublishGuardError,
     build_bundle_bytes,
     build_full_html,
@@ -33,6 +34,7 @@ from steps.publish_bundles.process import (
     index_errors,
     preflight_errors,
     process,
+    wrap_full_html,
 )
 
 DOC = "fixture-doc"
@@ -73,7 +75,9 @@ def record():
         ],
         "furniture_pages": [1],
         "coverage": {"covered": [2, 3, 4], "gaps": [], "overlaps": [],
-                     "accepted_text_loss": [{"page": 4, "reason": "map", "recall": 0.5}]},
+                     "accepted_text_loss": [{"page": 4, "reason": "map", "recall": 0.5}],
+                     "accepted_image_loss": [{"page": 3, "reason": "photo missed",
+                                              "xrefs": [{"xref": 5}], "vector": False}]},
         "graphic_pages": [4], "ocr_pages": [2], "recall": {}, "recall_threshold": 0.9,
         "upstream_failed": False, "publishable": True, "blocking_errors": [],
     }
@@ -158,7 +162,7 @@ def test_index_json_matches_contract_shape_and_lists_one_document(
     _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
 
     index = json.loads((public_root / "index.json").read_text())
-    assert index["version"] == CONTRACT_VERSION == "2.0.0"
+    assert index["version"] == CONTRACT_VERSION == "3.0.0"
     assert "generated_at" in index
     assert [d["doc_slug"] for d in index["documents"]] == [DOC]
     assert index["failed"] == []
@@ -341,7 +345,7 @@ def test_index_html_is_written_next_to_index_json(
 
 # --- bundle interior ------------------------------------------------------
 
-def test_bundle_has_exactly_the_2_0_0_layout_and_no_markdown_sections(
+def test_bundle_has_exactly_the_3_0_0_layout_and_no_markdown_sections(
         record, fetch_record, structure_record, assemble_dir, tmp_path):
     _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
     members = _read_bundle(public_root)
@@ -349,7 +353,8 @@ def test_bundle_has_exactly_the_2_0_0_layout_and_no_markdown_sections(
         "assets/p003-f01.webp", "assets/p004-g01.webp", "full.html", "full.md",
         "llms.txt", "meta.json",
         "sections/1-first-chapter/1-1-introduction.html",
-        "sections/2-second-chapter/2-1-tables.html"]
+        "sections/2-second-chapter/2-1-tables.html", "style.css"]
+    assert members["style.css"].decode() == STYLESHEET
     assert not [n for n in members if n.startswith("sections/") and not n.endswith(".html")]
 
 
@@ -382,7 +387,9 @@ def test_meta_json_fields(record, fetch_record, structure_record, assemble_dir, 
     assert meta["detection_method"] == "numbering"
     assert meta["coverage"] == {
         "page_count": 4, "gaps": [], "overlaps": [], "furniture_pages": [1],
-        "accepted_text_loss": [{"page": 4, "reason": "map", "recall": 0.5}]}
+        "accepted_text_loss": [{"page": 4, "reason": "map", "recall": 0.5}],
+        "accepted_image_loss": [{"page": 3, "reason": "photo missed",
+                                 "xrefs": [{"xref": 5}], "vector": False}]}
     c1, c2 = meta["chapters"]
     assert (c1["slug"], c1["order"], c1["source_pages"]) == ("1-first-chapter", 100, [2, 3])
     s = c1["sections"][0]
@@ -481,6 +488,38 @@ def test_full_html_heading_levels(record, fetch_record, structure_record):
     assert tags == [("1", DOC_TITLE), ("2", "1 First Chapter"), ("3", "1.1 Introduction"),
                     ("4", "Detail"), ("5", "Deeper"),
                     ("2", "2 Second Chapter"), ("3", "2.1 Tables")]
+
+
+def test_wrap_full_html_is_complete_document_with_embedded_stylesheet(
+        record, fetch_record, structure_record):
+    meta = contract_meta(record, fetch_record, structure_record)
+    fragment = build_full_html(meta, _bodies(record))
+    wrapped = wrap_full_html(fragment, meta)
+    assert wrapped.startswith('<!DOCTYPE html>\n<html lang="en">\n<head>\n'
+                               '<meta charset="utf-8">\n')
+    assert f"<title>{DOC_TITLE}</title>" in wrapped
+    assert f"<style>\n{STYLESHEET}</style>" in wrapped
+    assert wrapped.endswith("</body>\n</html>\n")
+    # Fragment content (incl. heading shifting and data-page) is preserved.
+    assert fragment.strip() in wrapped
+    tags = re.findall(r"<h([1-6])>([^<]*)</h", wrapped)
+    assert tags == [("1", DOC_TITLE), ("2", "1 First Chapter"), ("3", "1.1 Introduction"),
+                    ("4", "Detail"), ("5", "Deeper"),
+                    ("2", "2 Second Chapter"), ("3", "2.1 Tables")]
+
+
+def test_written_full_html_is_wrapped_but_full_md_comes_from_fragment(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    members = _read_bundle(public_root)
+    full_html = members["full.html"].decode()
+    assert full_html.startswith("<!DOCTYPE html>")
+    assert f"<style>\n{STYLESHEET}</style>" in full_html
+    meta = contract_meta(record, fetch_record, structure_record)
+    expected_md = build_full_md(build_full_html(meta, _bodies(record)))
+    assert members["full.md"].decode() == expected_md
+    # The library index reuses the same stylesheet constant.
+    assert STYLESHEET in build_index_html([])
 
 
 def test_full_md_is_derived_from_full_html_with_atx_headings_and_pipe_tables(

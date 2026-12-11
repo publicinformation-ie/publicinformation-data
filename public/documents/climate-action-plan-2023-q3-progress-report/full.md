@@ -232,7 +232,8 @@ In its Annual Review published in Q3, the CCAC placed emphasis on Government act
 
 ![](assets/p011-f03.webp)
 ![](assets/p011-f04.webp)
-![](assets/p011-f05.webp)![](assets/p011-f06.webp)
+![](assets/p011-f05.webp)
+![](assets/p011-f06.webp)
 
 Open Agri-Climate Rural Environment Scheme (ACRES)
 
@@ -445,7 +446,8 @@ Updated interconnection policy
 Supports for community participation in electricity demand flexibility
 
 ![](assets/p017-f05.webp)
-![](assets/p017-f06.webp)![](assets/p017-f07.webp)
+![](assets/p017-f06.webp)
+![](assets/p017-f07.webp)
 
 Policy framework for electricity storage
 

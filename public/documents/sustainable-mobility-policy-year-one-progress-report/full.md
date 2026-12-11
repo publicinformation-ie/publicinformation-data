@@ -285,7 +285,8 @@ Progress has also been made on the Smart and Sustainable Mobility Accelerator Pr
 Delivery is also well underway on several infrastructure projects, including the Waterford North Quays Pathfinder which held a groundbreaking ceremony in March 2023.
 
 ![](assets/p011-f03.webp)
-![](assets/p011-f04.webp)![](assets/p012-f01.webp)
+![](assets/p011-f04.webp)
+![](assets/p012-f01.webp)
 
 ### Project Management Approach
 

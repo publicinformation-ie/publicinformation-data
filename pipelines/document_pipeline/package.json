@@ -1,0 +1,8 @@
+{
+  "name": "document_pipeline",
+  "private": true,
+  "description": "Test-only tooling for document_pipeline (html-validate structural check on wrapped full.html; design D7 of openspec change document-html-cleanup). Never used at pipeline runtime.",
+  "devDependencies": {
+    "html-validate": "11.28.0"
+  }
+}

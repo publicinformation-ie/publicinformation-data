@@ -49,19 +49,21 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 | `full.html` | yes |
 | `full.md` | yes |
 
-### Bundle interior (contract 2.0.0 §4)
+### Bundle interior (contract 3.0.0 §4)
 
 ```
 meta.json
 llms.txt
 full.html
 full.md
+style.css
 sections/<chapter-slug>/<section-slug>.html
 assets/<asset-id>.webp
 ```
 
-- `meta.json` is written with sorted keys. Document-level `converter`, `converter_version`, `converter_config_sha256` come from `assemble_html`; `coverage` is `{page_count, gaps, overlaps, furniture_pages, accepted_text_loss}`. Section files carry no frontmatter.
-- `full.html` is the sections concatenated: `h1` document, `h2` chapter, `h3` section title, section headings shifted down two levels (`h2`->`h4`, `h3`->`h5`, `h4`->`h6`).
+- `meta.json` is written with sorted keys. Document-level `converter`, `converter_version`, `converter_config_sha256` come from `assemble_html`; `coverage` is `{page_count, gaps, overlaps, furniture_pages, accepted_text_loss, accepted_image_loss}`. Section files carry no frontmatter.
+- `style.css` is the one standard stylesheet (`STYLESHEET` in `process.py`, element selectors only), also embedded in `full.html` and reused by the library `index.html`. Bundles carry it; loose files do not (the embedded copy makes loose `full.html` standalone).
+- `full.html` is a complete standalone document (doctype, head with charset/title and the embedded stylesheet) whose body is the sections concatenated: `h1` document, `h2` chapter, `h3` section title, section headings shifted down two levels (`h2`->`h4`, `h3`->`h5`, `h4`->`h6`). The wrapping happens at write time only; `full.md` is derived from the unwrapped fragment.
 - `full.md` is **derived** from `full.html` by the pinned `markdownify` (`requirements.txt`; its output is part of `bundle_sha256`, so bumping it changes every bundle). ATX headings, `-` bullets, pipe tables; a `colspan=N` cell keeps its text in the first column and is padded with N-1 empty cells, `rowspan` is not expressed, a literal `|` in a cell is escaped.
 - `llms.txt` links the section `.html` files and credits the converter by name and version ("Converted with Marker 1.10.2").
 - `figure_count` counts distinct `f` assets only. Only assets referenced by some section's `assets` list are copied.

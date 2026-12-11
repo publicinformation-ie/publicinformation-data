@@ -216,7 +216,8 @@ to be able to model their impact.
 
 ![](assets/p011-f03.webp)
 ![](assets/p011-f04.webp)
-![](assets/p011-f05.webp)![](assets/p011-f06.webp)
+![](assets/p011-f05.webp)
+![](assets/p011-f06.webp)
 
 Open Agri-Climate Rural Environment Scheme (ACRES)
 
