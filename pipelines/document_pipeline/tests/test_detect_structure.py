@@ -861,6 +861,42 @@ def test_page_lines_keeps_the_raw_span_order_other_steps_rely_on():
     assert sorted(l.text for l in raw) == sorted(l.text for l in ordered)
 
 
+def test_page_lines_drops_an_icon_font_glyph_set_before_a_heading():
+    """Cycle Design Manual: every section heading follows a 30pt FontAwesome
+    glyph (`¨`) on the same line. Glued on, it hid the heading number and
+    title, and as the largest span it set the line's size and font."""
+    lines = page_lines(page([
+        span("¨", size=30.0, font="FontAwesome", x0=36.0, y0=60.0, index=0),
+        span("1.1 General", size=20.0, font="GothamBold", x0=73.0, y0=62.0, index=1),
+    ]))
+
+    assert [(l.text, l.size, l.font, l.lead) for l in lines] == [
+        ("1.1 General", 20.0, "GothamBold", "1.1 General")]
+    assert lines[0].bbox[0] == 73.0
+
+
+def test_page_lines_drops_a_line_that_is_only_an_icon_font_glyph():
+    lines = page_lines(page([span("¨", size=30.0, font="FontAwesome")]))
+
+    assert lines == []
+
+
+def test_outline_entry_resolves_past_an_icon_font_glyph():
+    pages = [page([
+        span("¨", size=30.0, font="FontAwesome", x0=36.0, y0=60.0, index=0),
+        span("1.1 General", size=20.0, font="GothamBold", x0=73.0, y0=62.0, index=1),
+        span("¨", size=30.0, font="FontAwesome", x0=297.0, y0=156.0, line=1, index=0),
+        span("1.2 Use of Guidance", size=20.0, font="GothamBold", x0=333.0, y0=158.0, line=1, index=1),
+    ], number=6)]
+    outline = [{"title": "1.1 General", "page": 6, "level": 2},
+               {"title": "1.2 Use of Guidance", "page": 6, "level": 2}]
+
+    resolved, problems = resolve_outline_positions(outline, pages)
+
+    assert problems == []
+    assert [e["y"] for e in resolved] == [62.0, 158.0]
+
+
 # --- joined runs in columns -------------------------------------------------
 
 def _index_for(pages):
