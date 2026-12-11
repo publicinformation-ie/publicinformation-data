@@ -265,3 +265,14 @@ def test_cap_hinted_relationships_keep_a_null_target_when_cap_editions_exist():
           "action_text": "Do a thing (Complements CAP action 268)", "source_page": 9}],
         actions, [], [], PLAN, hint_slugs=PLAN_HINT_SLUGS, curated=[])
     assert [(e["to_plan_hint"], e["to_action_id"]) for e in edges] == [("CAP", None)]
+
+
+def test_lettered_plan_local_numbers_are_never_carried_forward():
+    # RSS Phase 2 numbers its sub-actions "1A", "7B": plan-local, like plain
+    # ordinals, and its slug names no edition, so it must not be sorted by one.
+    rss = "road-safety-strategy-phase-2-action-plan-2025-2027"
+    other = "some-other-action-plan-2026"
+    assert edition_edges([
+        {"action_id": f"{rss}#1A", "plan_slug": rss, "action_number": "1A"},
+        {"action_id": f"{other}#1A", "plan_slug": other, "action_number": "1A"},
+    ]) == []

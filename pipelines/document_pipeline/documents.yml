@@ -286,6 +286,9 @@ documents:
     publisher: "Department of Transport"
     public_body_id: 1213
     published_date: "2025-07-16"
+    # The Primary Actions tables split across pages and bleed columns, so the
+    # generic reader recovers ~9 garbled rows; this parser rebuilds all 29.
+    table_format: rss-primary-actions
 
   - doc_slug: national-policy-framework-for-unmanned-aircraft-systems-implementation-action-plan-2026
     title: "National Policy Framework for Unmanned Aircraft Systems: Implementation Action Plan 2026"

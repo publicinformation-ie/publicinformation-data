@@ -628,3 +628,48 @@ def test_annex_text_differing_only_in_whitespace_is_not_a_mismatch():
         [annex_report([annex_obs("EN/23/1", text="Do  the thing ")], [CAP23])], actions)
     assert len(obs) == 1
     assert not [e for e in errors if e["error_type"] == "ActionTextMismatch"]
+
+
+def test_an_explicit_action_number_from_the_extractor_is_the_identity():
+    # A format-specific extractor (RSS Phase 2's `rss-primary-actions`) states
+    # the printed number outright, including lettered sub-actions; the action
+    # cell then carries no leading ordinal and the row no reference column.
+    raw = {**plan_action("Expand Network Safety Analysis", columns={"No.": "2", "Sub": "A"}),
+           "action_number": "2A"}
+    actions, errors = build_actions([plan_record([raw])], {})
+    assert [a["action_id"] for a in actions] == [mint_action_id(PLAN_SLUG, "2A")]
+    assert not [e for e in errors if e["error_type"] == "UnresolvedActionNumber"]
+
+
+def test_an_annex_sub_action_spelled_with_an_attached_letter_finds_the_segment_form():
+    # CAP23 Q2/Q3 annexes print `EL/23/10B`; the plan prints `EL/23/10/B`.
+    from steps.resolve_action_identity.process import attribute_annex_observation
+    cap23 = "climate-action-plan-2023-annex-of-actions"
+    by_id = {f"{cap23}#EL/23/10/B": {}}
+    assert attribute_annex_observation({"action_number": "EL/23/10B"}, [cap23], by_id) \
+        == (f"{cap23}#EL/23/10/B", None, {})
+
+
+def test_the_exact_spelling_wins_over_the_alternate_sub_action_spelling():
+    from steps.resolve_action_identity.process import attribute_annex_observation
+    cap23 = "climate-action-plan-2023-annex-of-actions"
+    by_id = {f"{cap23}#LU/23/7A": {}, f"{cap23}#LU/23/7/A": {}}
+    assert attribute_annex_observation({"action_number": "LU/23/7A"}, [cap23], by_id)[0] \
+        == f"{cap23}#LU/23/7A"
+
+
+@pytest.mark.parametrize("cell", ["-", "–", " — "])
+def test_a_dash_only_timeline_is_a_stated_absence_not_a_parse_failure(cell):
+    # CAP23 prints `-` in the timeline cell of actions with no deadline.
+    actions, errors = build_actions(
+        [plan_record([plan_action("1. Do a thing", columns={"Timeline": cell})])], {})
+    (action,) = actions
+    assert action["original_timeline_raw"] == cell.strip()
+    assert action["original_deadline_start"] is None
+    assert not [e for e in errors if e["error_type"] == "DateParseError"]
+
+
+def test_a_non_dash_unparseable_timeline_is_still_a_parse_failure():
+    _, errors = build_actions(
+        [plan_record([plan_action("1. Do a thing", columns={"Timeline": "Q1 and Q3"})])], {})
+    assert [e["error_type"] for e in errors] == ["DateParseError"]

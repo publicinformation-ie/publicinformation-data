@@ -766,3 +766,42 @@ def test_a_correction_is_fatal_when_two_rows_match():
                         ["BE/23/36", "training TEMPLATE two", "s", "o", "Q4 2023", "L"]])
     page["number"] = 57
     _fatal(page)
+
+
+def test_a_document_with_table_format_rss_primary_actions_uses_the_pdf_parser(
+        tmp_path, monkeypatch):
+    calls = []
+
+    def fake_parser(pdf_path, doc_slug):
+        calls.append((pdf_path, doc_slug))
+        return ([{"action_id": "p012-t01-r01", "action_number": "1A",
+                  "action": "Do a thing", "raw_date": "", "year": None,
+                  "quarter": None, "month": None, "day": None, "precision": None,
+                  "start": None, "end": None, "source_page": 12,
+                  "source_table": 1, "columns": {"No.": "1", "Sub": "A"}}],
+                [{"step": "extract_actions", "error_type": "RssUnexpectedActionCount",
+                  "error_message": "x", "context": {"doc_slug": doc_slug}}])
+
+    monkeypatch.setattr(extract_actions_process, "extract_primary_actions", fake_parser)
+    # The generic table on page 1 must be ignored for a table_format document.
+    record = {"doc_slug": "rss", "body_size": 10.0, "pages": [
+        {"number": 1, "blocks": [{"type": "table", "index": 0, "y": 1.0,
+                                  "text": [["ACTION", "DEADLINE"], ["A", "2030"]]}]}]}
+    step_dir = tmp_path / "extract_actions"
+    step_dir.mkdir()
+    writer = extract_actions_process.IncrementalWriter(
+        step_dir / "output.json", "extract_actions", key_field="doc_slug", force=True)
+    meta = {"rss": {"doc_title": "RSS", "source_url": "https://x", "public_body_id": 1,
+                    "publisher": None, "published_date": None,
+                    "table_format": "rss-primary-actions",
+                    "pdf_path": "/abs/rss.pdf"}}
+
+    process([record], meta, step_dir, writer)
+    writer.finalize()
+
+    assert calls == [("/abs/rss.pdf", "rss")]
+    (result,) = json.loads((step_dir / "output.json").read_text())["results"]
+    assert result["category"] == "undated-actions"
+    assert [a["action_number"] for a in result["actions"]] == ["1A"]
+    errors = json.loads((step_dir / "errors.json").read_text())
+    assert [e["error_type"] for e in errors] == ["RssUnexpectedActionCount"]

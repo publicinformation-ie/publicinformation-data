@@ -24,7 +24,7 @@ _OPTIONAL = ("publisher", "public_body_id", "published_date", "role",
              "reports_on", "expected_action_count", "expected_status_counts",
              "status_source", "hold", "ocr_pages", "action_table_layout",
              "reference_corrections", "status_annex", "graphic_pages",
-             "converter_options")
+             "converter_options", "table_format")
 
 VALID_ROLES = ("plan", "report")
 # Where a report's machine-readable status detail lives, when not in its PDF.
@@ -36,6 +36,10 @@ VALID_STATUS_ANNEX_FORMATS = ("xlsx",)
 # default (see extract_actions). Never auto-detected: undeclared documents are
 # read exactly as before.
 VALID_ACTION_TABLE_LAYOUTS = ("action_number_header", "carry_header")
+# Opt-in document-specific action parsers that replace extract_actions' generic
+# table reading for that document (see steps/extract_actions). Never
+# auto-detected.
+VALID_TABLE_FORMATS = ("rss-primary-actions",)
 # PDF-to-HTML converters. Chosen explicitly: `converter_default` (top level,
 # required) and an optional per-document `converter` override. There is no
 # automatic failover between them.
@@ -273,6 +277,18 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
             if policy_role != "action-plan":
                 raise ValueError(
                     f"{where} ({entry.get('doc_slug')}) sets action_table_layout but its policy_role is "
+                    f"{policy_role!r}; it is only permitted on an action-plan "
+                    f"entry")
+
+        if "table_format" in entry:
+            table_format = entry["table_format"]
+            if table_format not in VALID_TABLE_FORMATS:
+                raise ValueError(
+                    f"{where} ({entry.get('doc_slug')}) has table_format {table_format!r}; "
+                    f"must be one of {VALID_TABLE_FORMATS}")
+            if policy_role != "action-plan":
+                raise ValueError(
+                    f"{where} ({entry.get('doc_slug')}) sets table_format but its policy_role is "
                     f"{policy_role!r}; it is only permitted on an action-plan "
                     f"entry")
 
