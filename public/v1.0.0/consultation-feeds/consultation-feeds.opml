@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Irish council consultation feeds</title>
+  </head>
+  <body>
+    <outline text="Carlow County Council" title="Carlow County Council" type="rss" xmlUrl="https://consult.carlow.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.carlow.ie/en/browse" />
+    <outline text="Cavan County Council" title="Cavan County Council" type="rss" xmlUrl="https://consult.cavancoco.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.cavancoco.ie/en/browse" />
+    <outline text="Cork City Council" title="Cork City Council" type="rss" xmlUrl="https://consult.corkcity.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.corkcity.ie/en/browse" />
+    <outline text="Donegal County Council" title="Donegal County Council" type="rss" xmlUrl="https://consult.donegal.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.donegal.ie/en/browse" />
+    <outline text="Dublin City Council" title="Dublin City Council" type="rss" xmlUrl="https://consult.dublincity.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.dublincity.ie/en/browse" />
+    <outline text="Fingal County Council" title="Fingal County Council" type="rss" xmlUrl="https://consult.fingal.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.fingal.ie/en/browse" />
+    <outline text="Galway City Council" title="Galway City Council" type="rss" xmlUrl="https://consult.galwaycity.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.galwaycity.ie/en/browse" />
+    <outline text="Galway County Council" title="Galway County Council" type="rss" xmlUrl="https://consult.galway.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.galway.ie/en/browse" />
+    <outline text="Kerry County Council" title="Kerry County Council" type="rss" xmlUrl="https://consult.kerrycoco.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.kerrycoco.ie/en/browse" />
+    <outline text="Kildare County Council" title="Kildare County Council" type="rss" xmlUrl="https://consult.kildarecoco.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.kildarecoco.ie/en/browse" />
+    <outline text="Kilkenny County Council" title="Kilkenny County Council" type="rss" xmlUrl="https://consult.kilkenny.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.kilkenny.ie/en/browse" />
+    <outline text="Laois County Council" title="Laois County Council" type="rss" xmlUrl="https://consult.laois.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.laois.ie/en/browse" />
+    <outline text="Limerick City and County Council" title="Limerick City and County Council" type="rss" xmlUrl="https://mypoint.limerick.ie/en/rss/consultations/open.xml" htmlUrl="https://mypoint.limerick.ie/en/browse" />
+    <outline text="Longford County Council" title="Longford County Council" type="rss" xmlUrl="https://consult.longfordcoco.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.longfordcoco.ie/en/browse" />
+    <outline text="Louth County Council" title="Louth County Council" type="rss" xmlUrl="https://consult.louthcoco.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.louthcoco.ie/en/browse" />
+    <outline text="Mayo County Council" title="Mayo County Council" type="rss" xmlUrl="https://consult.mayo.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.mayo.ie/en/browse" />
+    <outline text="Meath County Council" title="Meath County Council" type="rss" xmlUrl="https://consult.meath.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.meath.ie/en/browse" />
+    <outline text="Monaghan County Council" title="Monaghan County Council" type="rss" xmlUrl="https://consult.monaghancoco.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.monaghancoco.ie/en/browse" />
+    <outline text="Offaly County Council" title="Offaly County Council" type="rss" xmlUrl="https://www.offaly.ie/c/public-consultations/feed/" htmlUrl="https://www.offaly.ie/c/public-consultations/" />
+    <outline text="Roscommon County Council" title="Roscommon County Council" type="rss" xmlUrl="https://consult.roscommoncoco.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.roscommoncoco.ie/en/browse" />
+    <outline text="Sligo County Council" title="Sligo County Council" type="rss" xmlUrl="https://consult.sligococo.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.sligococo.ie/en/browse" />
+    <outline text="South Dublin County Council" title="South Dublin County Council" type="rss" xmlUrl="https://consult.sdublincoco.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.sdublincoco.ie/en/browse" />
+    <outline text="Tipperary County Council" title="Tipperary County Council" type="rss" xmlUrl="https://yoursay.tipperarycoco.ie/en/rss/consultations/open.xml" htmlUrl="https://yoursay.tipperarycoco.ie/en/browse" />
+    <outline text="Waterford City and County Council" title="Waterford City and County Council" type="rss" xmlUrl="https://consult.waterfordcouncil.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.waterfordcouncil.ie/en/browse" />
+    <outline text="Westmeath County Council" title="Westmeath County Council" type="rss" xmlUrl="https://consult.westmeathcoco.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.westmeathcoco.ie/en/browse" />
+    <outline text="Wexford County Council" title="Wexford County Council" type="rss" xmlUrl="https://consult.wexfordcoco.ie/en/rss/consultations/open.xml" htmlUrl="https://consult.wexfordcoco.ie/en/browse" />
+  </body>
+</opml>

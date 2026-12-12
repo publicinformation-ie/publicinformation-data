@@ -28,6 +28,7 @@ PRIMARY = {
     "Public Body Actions": ("public-body-actions", "actions.csv"),
     "Motions": ("motions", "motions.csv"),
     "Transport Policies": ("transport-policies", "transport-policies.csv"),
+    "Consultation Feeds": ("consultation-feeds", "consultation-feeds.csv"),
     "Active Travel Allocations": ("active-travel-allocations", "active-travel-allocations.csv"),
 }
 

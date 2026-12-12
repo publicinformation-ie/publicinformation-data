@@ -122,7 +122,7 @@ def test_load_specs_rejects_missing_title(tmp_path):
 
 def test_repo_specs_resolve():
     specs = load_specs(REPO / "scripts/status_datasets.yml")
-    assert len(specs) == 14
+    assert len(specs) == 15
     for spec in specs:
         assert resolve_files(REPO / "public", spec), spec.id
         if spec.records:
