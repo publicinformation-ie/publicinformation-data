@@ -4,6 +4,16 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [consultation-feeds 1.0.0] - 2026-12-12
+
+### Added
+- Consultation Feeds dataset: one checked RSS feed address per local authority that publishes a feed of its open and upcoming public consultations, with a link to the council's consultation page, the publishing platform (`civiq` or `wordpress`), and the date the address was last checked. 26 of the 31 local authorities are covered; Clare, Cork County, Dún Laoghaire-Rathdown, Leitrim and Wicklow do not publish a usable feed and are named in the dataset README rather than given empty records.
+- JSON-LD (single `@context` + `@graph`) and CSV formats for Consultation Feeds, plus an OPML subscription list of all 26 feeds for importing into a feed reader.
+- CSVW metadata for the Consultation Feeds CSV.
+- JSON Schema for Consultation Feeds.
+- DCAT-AP metadata for the Consultation Feeds dataset, related to the Public Bodies dataset via `dct:relation`.
+- Hand-kept source register (`reference/consultation-feeds/feeds.csv`), the transform that publishes it (`scripts/transform_consultation_feeds.py`, which fails on an unknown body slug, a duplicate council or feed, an empty field, or an unknown platform), and a hand-run feed checker (`scripts/check_consultation_feeds.py`).
+
 ## [motions Louth] - 2026-12-11
 
 Additive content change: no field, vocabulary or `owl:versionInfo` change. No published motion changed or was removed.

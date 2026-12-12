@@ -225,6 +225,28 @@ Reads `pipelines/minutes_pipeline/steps/export_motions/output.json` and the auth
 uv run python scripts/transform_motions.py
 ```
 
+## transform_consultation_feeds.py
+
+Publishes the Consultation Feeds dataset from the hand-kept register `reference/consultation-feeds/feeds.csv` (one row per council that publishes a working consultation RSS feed).
+
+Validates each register slug against the slugs published in the Public Bodies dataset and fails closed — an unknown slug, a duplicate council or feed, an empty field, a non-HTTPS URL, an invalid `checked_on` date, or an unknown platform stops the transform. Writes JSON-LD, CSV and an OPML subscription list to `public/v1.0.0/consultation-feeds/`, mirrors the directory to `public/latest/consultation-feeds/` only when the payload content changes, and stamps `dct:modified` only on a change (the CSVW metadata and README in the versioned directory are hand-kept and committed alongside).
+
+### Usage
+
+```bash
+uv run python scripts/transform_consultation_feeds.py
+```
+
+## check_consultation_feeds.py
+
+Hand-run health check for the Consultation Feeds register: fetches every feed and reports whether it loads, parses as RSS, and how many items it carries. Never run in CI — it makes live requests to council sites. An empty feed is reported as `EMPTY` (look at the council's page; it may genuinely have nothing open), not a failure; exit code is 1 only if a feed fails to load or is not RSS.
+
+### Usage
+
+```bash
+uv run python scripts/check_consultation_feeds.py
+```
+
 ## trace_file.py
 
 Trace a single disclosure file URL through the FOI pipeline.

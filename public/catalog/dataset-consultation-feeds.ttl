@@ -1,0 +1,68 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<https://data.publicinformation.ie/dataset/consultation-feeds>
+    a dcat:Dataset ;
+    dct:title "Council Consultation RSS Feeds for Ireland"@en ;
+    dct:description "One checked RSS feed address per Irish local authority that publishes a feed of its open and upcoming public consultations, with a link to the council's consultation page and the platform publishing the feed. Covers 26 of the 31 local authorities; the five without a usable feed are named in the dataset README."@en ;
+    dct:publisher <https://www.publicinformation.ie/> ;
+    dct:creator <https://www.publicinformation.ie/> ;
+    dct:issued "2026-12-12"^^xsd:date ;
+    dct:modified "2026-12-12"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:keyword "consultation", "RSS", "local authority", "council", "Ireland", "open data"@en ;
+    dcat:theme <http://data.europa.eu/m8g/GOVERNMENT> ;
+    dcat:contactPoint [
+        a vcard:Organization ;
+        vcard:fn "PublicInformation.ie" ;
+        vcard:hasEmail <mailto:dave@publicinformation.ie> ;
+    ] ;
+    dct:relation <https://data.publicinformation.ie/dataset/public-bodies> ;
+
+    dcat:distribution [
+        a dcat:Distribution ;
+        dct:title "Council Consultation Feeds (JSON-LD, latest)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+        dcat:accessURL <https://data.publicinformation.ie/latest/consultation-feeds/consultation-feeds.jsonld> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v1.0.0/consultation-feeds/consultation-feeds.jsonld> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "application/ld+json" ;
+        dct:conformsTo <https://data.publicinformation.ie/schemas/consultation-feeds.schema.json> ;
+    ] , [
+        a dcat:Distribution ;
+        dct:title "Council Consultation Feeds (CSV, latest)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+        dcat:accessURL <https://data.publicinformation.ie/latest/consultation-feeds/consultation-feeds.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v1.0.0/consultation-feeds/consultation-feeds.csv> ;
+        dct:conformsTo <http://www.w3.org/ns/csvw> ;
+        dct:conformsTo <https://data.publicinformation.ie/v1.0.0/consultation-feeds/consultation-feeds.csv-metadata.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/csv" ;
+    ] , [
+        a dcat:Distribution ;
+        dct:title "Council Consultation Feeds (OPML, latest)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/XML> ;
+        dcat:accessURL <https://data.publicinformation.ie/latest/consultation-feeds/consultation-feeds.opml> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v1.0.0/consultation-feeds/consultation-feeds.opml> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/x-opml" ;
+    ] .
+
+<https://data.publicinformation.ie/dataset/consultation-feeds>
+    prov:wasGeneratedBy [
+        a prov:Activity ;
+        prov:startedAtTime "2026-12-12T00:00:00Z"^^xsd:dateTime ;
+        prov:wasAssociatedWith [
+            a prov:Agent ;
+            prov:actedOnBehalfOf <https://www.publicinformation.ie/> ;
+            foaf:name "PublicInformation.ie Pipeline" ;
+            foaf:homepage <https://github.com/publicinformation-ie/publicinformation-data> ;
+        ] ;
+    ] .

@@ -1,6 +1,6 @@
 # Consultation feeds dataset: design
 
-Status: draft, awaiting approval (2026-12-12)
+Status: approved and implemented (2026-12-12)
 
 ## Intent
 
@@ -106,4 +106,7 @@ counts, "Get the data" pages, changelog, and tests for the transform and schema.
 - Wicklow left out although its feed loads.
 - The five councils without a usable feed are named in the README, not given
   empty records. Adding one later is a content update with no schema change.
+- A single combined RSS feed aggregating all councils' consultations,
+  labelled by council, is future work for `publicinformation-news` (it cannot
+  be static). Google Alerts cannot consume RSS or OPML.
 - OPML file and check script added. Neither was requested.

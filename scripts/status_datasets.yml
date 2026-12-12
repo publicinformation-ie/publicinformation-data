@@ -116,6 +116,15 @@ datasets:
     records: "latest/public-bodies/public-bodies.csv"
     date_field: null
     body_field: null
+  - id: consultation-feeds
+    title: "Consultation feeds"
+    page_url: null
+    pipelines: []
+    files:
+      - "latest/consultation-feeds/*"
+    records: "latest/consultation-feeds/consultation-feeds.csv"
+    date_field: null
+    body_field: null
   - id: transport-policies
     title: "Transport policies"
     page_url: null

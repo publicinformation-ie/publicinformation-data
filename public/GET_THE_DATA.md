@@ -40,6 +40,10 @@ Links from each public body to its organisation page on datacatalogue.gov.ie, th
 
 Links from each public body to its page on lobbying.ie, Ireland's Register of Lobbying, with a point-in-time count of lobbying returns filed against it.
 
+## [Consultation feeds](latest/consultation-feeds/consultation-feeds.csv)
+
+Links from each local authority to its RSS feed of open and upcoming public consultations, where it publishes one: subscribe to a single council with its `feed_url`, or import the [OPML file](latest/consultation-feeds/consultation-feeds.opml) into a feed reader to follow all 26 at once. Five councils (Clare, Cork County, Dún Laoghaire-Rathdown, Leitrim and Wicklow) do not publish a usable feed and are not listed yet.
+
 ## [Staff numbers](latest/staff-numbers/staff-numbers.csv)
 
 Full-time-equivalent (FTE) staff numbers for the latest reported quarter, from the Department of Public Expenditure's public service numbers file. Each row is linked to a public body where its name could be matched; aggregates such as Second Level Education are kept as unmatched rows so the totals still add up.
@@ -111,6 +115,6 @@ In Google Sheets, use `=IMPORTDATA("https://data.publicinformation.ie/latest/act
 
 ---
 
-Want the full technical details behind each file (every column, how the data was collected, what to watch out for)? See the [Public Bodies](latest/public-bodies/README.md), [FOI Disclosures](latest/foi-disclosures/README.md), [FOI Request Files](latest/foi-request-files/README.md), [Who Does What](latest/who-does-what/README.md), [data.gov.ie Links](latest/data-gov-ie-links/README.md), [datacatalogue.gov.ie Links](latest/datacatalogue-gov-ie-links/README.md), [lobbying.ie Links](latest/lobbying-ie-links/README.md), [Staff Numbers](latest/staff-numbers/README.md), [Public Body Actions](latest/public-body-actions/README.md), [Motions](latest/motions/README.md), [SPC Meetings](latest/spc-meetings/README.md), [Transport Policies](latest/transport-policies/README.md) and [Transport RACI](latest/transport-raci/README.md) reference pages.
+Want the full technical details behind each file (every column, how the data was collected, what to watch out for)? See the [Public Bodies](latest/public-bodies/README.md), [FOI Disclosures](latest/foi-disclosures/README.md), [FOI Request Files](latest/foi-request-files/README.md), [Who Does What](latest/who-does-what/README.md), [data.gov.ie Links](latest/data-gov-ie-links/README.md), [datacatalogue.gov.ie Links](latest/datacatalogue-gov-ie-links/README.md), [lobbying.ie Links](latest/lobbying-ie-links/README.md), [Consultation Feeds](latest/consultation-feeds/README.md), [Staff Numbers](latest/staff-numbers/README.md), [Public Body Actions](latest/public-body-actions/README.md), [Motions](latest/motions/README.md), [SPC Meetings](latest/spc-meetings/README.md), [Transport Policies](latest/transport-policies/README.md) and [Transport RACI](latest/transport-raci/README.md) reference pages.
 
 Wondering how complete this data is, or found something that looks wrong? See [Data quality & reporting a problem](DATA_QUALITY.md).
