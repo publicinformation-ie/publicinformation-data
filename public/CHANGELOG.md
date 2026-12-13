@@ -4,21 +4,22 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-## [motions 11 more councils] - 2026-12-13
+## [motions 12 more councils] - 2026-12-13
 
 Additive content change: no field, vocabulary or `owl:versionInfo` change. No published motion changed or was removed.
 
 ### Added
-- 25,503 full-council motions from 1,345 minutes files. The dataset now has 41,039 motions from 26 councils (was 15,536 from 15).
-- New councils: Cavan, Clare, Galway City, Laois, Limerick, Longford, Sligo, South Dublin, Tipperary, Waterford and Westmeath.
+- 31,322 full-council motions from 1,591 minutes files. The dataset now has 46,858 motions from 27 councils (was 15,536 from 15).
+- New councils: Cavan, Clare, Cork City, Galway City, Laois, Limerick, Longford, Sligo, South Dublin, Tipperary, Waterford and Westmeath.
 - More motions for Cork County, Donegal, Kerry, Mayo, Offaly and Wexford. This includes Kerry's July 2024 minutes, which had failed extraction before.
 
 ### Not included
-- Cork City is extracted but held back. Its minutes list many motions only under the committee they were sent to, and these were labelled `deferred`.
+- 1,308 Cork City motions are held back. The minutes record that the council accepted a staff report on the motion, which is not the same as a decision on the motion.
 - 1,104 district and committee motions are held back, because the district or committee name was not always read correctly and it is part of the permanent identifier.
 - 20 Sligo motions are held back because the source pages have garbled characters.
 
 ### Known limits
+- Cork City's minutes list many motions only to send them to a committee. The council did not decide on these, so 1,484 of them that were extracted with another status have the status `not_recorded`.
 - Some Tipperary PDFs have margin notes that break up the text of a motion. There the motion text joins the broken lines, so it may not match the PDF's text layer character for character.
 
 ## [consultation-feeds 1.0.0] - 2026-12-12
