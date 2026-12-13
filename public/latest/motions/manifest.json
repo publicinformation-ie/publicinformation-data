@@ -1,6 +1,6 @@
 {
-  "total_motions": 41039,
-  "total_bodies": 26,
+  "total_motions": 46858,
+  "total_bodies": 27,
   "total_municipal_districts": 12,
   "files": [
     {
@@ -26,6 +26,14 @@
       "url": "https://data.publicinformation.ie/latest/motions/bodies/clare-county-council.csv",
       "row_count": 1086,
       "sha256": "9ec8ccc9be6945f4c8348cb064955e6c28fbd0a99e3ddf300f897d2844e1f148"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/cork-city-council",
+      "path": "bodies/cork-city-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/cork-city-council.csv",
+      "row_count": 5819,
+      "sha256": "f097d6229aaabf9a13dcdd9b22f641bdae2a3366537c88ab2b1f98daaccfeca4"
     },
     {
       "kind": "body",

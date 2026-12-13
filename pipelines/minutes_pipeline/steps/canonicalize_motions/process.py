@@ -8,6 +8,8 @@ from lib.body_refs import slugify
 from lib.cli_utils import add_common_args, filter_by_public_body, merge_replacing_body
 from lib.file_utils import read_json, write_json, write_status
 
+from steps.canonicalize_motions.referrals import only_referred
+
 STEP_NAME = "canonicalize_motions"
 
 CANONICAL_STATUSES = {
@@ -62,9 +64,12 @@ def meeting_type_of(record):
     return "council" if record.get("municipal_district") is None else "municipal_district"
 
 
-def canonicalize_records(input_records, authorities, body_id=None, errors_out=None):
+def canonicalize_records(input_records, authorities, body_id=None, errors_out=None,
+                         referred_out=None):
     """Return (canonical_motions, errors). input_records are extract_motions
-    records (each with a 'motions' list or None)."""
+    records (each with a 'motions' list or None). `referred_out` collects a
+    note for each motion whose status was set because the minutes only send
+    it to a committee."""
     canonical = []
     errors = errors_out if errors_out is not None else []
     meeting_state = {}
@@ -133,8 +138,16 @@ def canonicalize_records(input_records, authorities, body_id=None, errors_out=No
                     "error_message": f"unmapped status_label {motion.get('status_label')!r}",
                     "context": {"public_body_id": bid, "file_url": record.get("file_url")},
                 })
+            motion_id = f"{id_prefix}/m{state['seq']:03d}"
+            if (status_label not in ("not_recorded", "withdrawn")
+                    and only_referred(record.get("text"), raw)):
+                if referred_out is not None:
+                    referred_out.append({"motion_id": motion_id,
+                                         "extracted_status": status_label,
+                                         "file_url": record.get("file_url")})
+                status_label = "not_recorded"
             canonical.append({
-                "motion_id": f"{id_prefix}/m{state['seq']:03d}",
+                "motion_id": motion_id,
                 "public_body_id": bid,
                 "public_body_slug": auth["slug"],
                 "public_body_name": auth["name"],
@@ -173,10 +186,10 @@ def main():
     la_path = step_dir.parent / "find_local_authorities" / "output.json"
     authorities = _authority_map(read_json(la_path))
 
-    errors = []
+    errors, referred = [], []
     canonical, errors = canonicalize_records(
         input_data.get("results", []), authorities,
-        body_id=args.public_body, errors_out=errors)
+        body_id=args.public_body, errors_out=errors, referred_out=referred)
 
     # Shape-b merge-back for --public-body scoping.
     if args.public_body is not None and not args.force and output_path.exists():
@@ -188,6 +201,7 @@ def main():
             "step": STEP_NAME,
             "completed_at": datetime.now(timezone.utc).isoformat(),
             "total_records_output": len(canonical),
+            "referred_to_committee": referred,
         },
         "results": canonical,
     })
