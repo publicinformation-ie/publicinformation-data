@@ -110,3 +110,12 @@ def test_run_writes_duplicates_to_metadata_not_errors(tmp_path):
     assert meta["duplicates_dropped"] == 1
     assert meta["duplicates"][0]["error_type"] == "DuplicateDocument"
     assert json.loads((tmp_path / "errors.json").read_text()) == []
+
+
+def test_meetings_split_from_one_file_are_never_copies_of_each_other():
+    # Wexford's 2008 file repeats part of the March minutes in the April ones.
+    text = " ".join(f"word{i}" for i in range(400))
+    base = {"public_body_id": 1873, "file_url": "https://w.ie/CouncilMinutes2008.pdf", "motions": []}
+    parts = [{**base, "text": text + " march", "meeting_part": 3},
+             {**base, "text": text + " april", "meeting_part": 4}]
+    assert dedupe_records(parts) == (parts, [])

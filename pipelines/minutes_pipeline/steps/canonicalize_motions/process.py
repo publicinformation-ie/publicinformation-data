@@ -9,6 +9,7 @@ from lib.cli_utils import add_common_args, filter_by_public_body, merge_replacin
 from lib.file_utils import read_json, write_json, write_status
 
 from steps.canonicalize_motions.referrals import only_referred
+from steps.canonicalize_motions.text_repair import repair
 
 STEP_NAME = "canonicalize_motions"
 
@@ -114,18 +115,27 @@ def canonicalize_records(input_records, authorities, body_id=None, errors_out=No
         district = record.get("municipal_district")
         committee = record.get("committee")
         meeting_type = meeting_type_of(record)
+        if (meeting_type == "municipal_district" and not district
+                or meeting_type == "committee" and not committee):
+            errors.append({
+                "error_type": "MissingMeetingName",
+                "error_message": f"{meeting_type} has no confirmed name; "
+                                 "motion cannot get a stable id",
+                "context": {"public_body_id": bid, "file_url": record.get("file_url")},
+            })
+            continue
         # Districts and committees meet on the same day as the council, so
         # the district or committee is part of the id.
         id_parts = [auth["slug"]]
         if meeting_type == "municipal_district":
-            id_parts.append(slugify(district) if district else "municipal-district")
+            id_parts.append(slugify(district))
         elif meeting_type == "committee":
-            id_parts.append(slugify(committee) if committee else "committee")
+            id_parts.append(slugify(committee))
         id_prefix = "/".join([*id_parts, meeting_date])
         meeting_key = (bid, id_prefix)
         state = meeting_state.setdefault(meeting_key, {"seq": 0, "seen_texts": set()})
         for motion in motions:
-            raw = motion.get("motion_text") or ""
+            raw = repair(motion.get("motion_text") or "")
             norm = " ".join(raw.lower().split())
             if not norm or norm in state["seen_texts"]:
                 continue  # duplicate within the meeting, or empty
@@ -140,7 +150,7 @@ def canonicalize_records(input_records, authorities, body_id=None, errors_out=No
                 })
             motion_id = f"{id_prefix}/m{state['seq']:03d}"
             if (status_label not in ("not_recorded", "withdrawn")
-                    and only_referred(record.get("text"), raw)):
+                    and only_referred(record.get("text"), motion["motion_text"])):
                 if referred_out is not None:
                     referred_out.append({"motion_id": motion_id,
                                          "extracted_status": status_label,
@@ -157,8 +167,8 @@ def canonicalize_records(input_records, authorities, body_id=None, errors_out=No
                 "meeting_type": meeting_type,
                 "source_file_url": record.get("file_url"),
                 "motion_text": raw,
-                "proposer": motion.get("proposer"),
-                "seconder": motion.get("seconder"),
+                "proposer": repair(motion.get("proposer")),
+                "seconder": repair(motion.get("seconder")),
                 "status": status_label,
             })
 

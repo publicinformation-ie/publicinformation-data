@@ -5,17 +5,40 @@ Signals are read in order of reliability: the link text on the council page,
 the file name, then the heading on the first page. The first signal that names
 a scope decides. A file with no scope signal is a full council meeting, which
 matches how these files were labeled before this step existed."""
+import json
 import re
+from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 COUNCIL = "council"
 MUNICIPAL_DISTRICT = "municipal_district"
 COMMITTEE = "committee"
 
+# Committees that councils write in many ways. One name each, because the
+# name is part of the motion id.
+_KNOWN_COMMITTEES = [
+    (re.compile(r"(?<![a-z])l\.?c\.?d\.?c(?![a-z])"
+                r"|community\s+(?:and\s+)?development\s+[cg]ommittee", re.I),
+     "Local Community Development Committee"),
+    (re.compile(r"(?<![a-z])lcsp(?![a-z])|community\s+safety\s+partnership", re.I),
+     "Local Community Safety Partnership"),
+    (re.compile(r"(?<![a-z])ltacc(?![a-z])|traveller\s+accommodation\s+consultative\s+committee", re.I),
+     "Local Traveller Accommodation Consultative Committee"),
+]
+
+# "Meeting of Westmeath County Council held ..." names the meeting itself.
+# Districts and committees after "held" are only places or other meetings.
+_COUNCIL_TITLE = re.compile(
+    r"meeting\s+(?:\([^)]*\)\s*)?of\s+(?:the\s+)?(?:(?!municipal|district)[\w’'-]+\s+){1,2}"
+    r"(?:(?:city\s+(?:and|&)\s+)?county|city)\s+council(?!['’]s)"
+    r"(?!(?:(?!\bheld\b).){0,90}(?:municipal|district|committee|\bspc\b))"
+    r"|(?:special|monthly|ordinary|annual|statutory|plenary|county|city)\s+council\s+meeting",
+    re.I)
+
 HEADING_CHARS = 400  # only the top of page one: later text cites other bodies
 
 _MD = re.compile(
-    r"municipal\s+distr?ict|metropolitan\s+district|borough\s+district"
+    r"municipal\s+distr?i?ct|metropolitan\s+district|borough\s+district"
     r"|(?<![a-z])m\.?d(?![a-z])",
     re.I)
 _COMMITTEE = re.compile(
@@ -24,55 +47,40 @@ _COMMITTEE = re.compile(
 # A full-council heading that happens to contain a committee word.
 _COUNCIL = re.compile(r"full\s+council|plenary", re.I)
 
-# "Municipal District of Tullow", "Carlow Municipal District", "Loughrea MD"
-_MD_WORDS = r"(?i:municipal\s+distr?ict|metropolitan\s+district|borough\s+district)"
-_WORD = r"[A-Z][\w'’-]*"
-_MD_OF = re.compile(_MD_WORDS + r"\s+of\s+(?:the\s+)?(" + _WORD + r")(?:\s+(" + _WORD + r"))?")
-_MD_BEFORE = re.compile(r"(?:(" + _WORD + r")\s+)?(" + _WORD + r")\s+(?:" + _MD_WORDS
-                        + r"|M\.?D)(?![a-z])")
-_NOT_A_PLACE = {
-    "minutes", "minute", "meeting", "meetings", "monthly", "ordinary", "special", "annual",
-    "general", "agm", "the", "of", "county", "council", "comhairle", "contae", "draft",
-    "main", "budget", "and", "for", "cllr", "clir", "cathaoirleach", "leas-chathaoirleach",
-    "members", "member", "councillor", "present", "bardasach", "duiche", "dúiche",
-}
-_MONTHS = {"january", "february", "march", "april", "may", "june", "july", "august",
-           "september", "october", "november", "december"}
+_MD_WORDS = r"(?:municipal distr?i?ct|metropolitan district|borough district|md)"
+_DISTRICTS = {body: names for body, names in json.loads(
+    (Path(__file__).parent / "district_names.json").read_text(encoding="utf-8")).items()
+    if not body.startswith("_")}
 DISTRICT_SCAN_CHARS = 1500
 
 
-def _is_place_word(w):
-    lw = w.lower()
-    return lw not in _NOT_A_PLACE and lw not in _MONTHS and not re.search(r"\d", w)
+def _plain(text):
+    return re.sub(r"[\W_]+", " ", text.lower()).strip()
 
 
-def _candidates(text):
-    for m in _MD_OF.finditer(text):
-        first, second = m.group(1), m.group(2)
-        if _is_place_word(first):
-            yield first
-            if second and _is_place_word(second):
-                yield f"{first} {second}"
-    for m in _MD_BEFORE.finditer(text):
-        first, last = m.group(1), m.group(2)
-        if _is_place_word(last):
-            yield last
-            if first and _is_place_word(first):
-                yield f"{first} {last}"
+def district_name(body_id, texts):
+    """The listed district of this council that the texts name, or None.
 
-
-def district_name(texts):
-    """The district the texts name most often, or None.
-
-    Votes count each candidate place next to "Municipal District"; on a tie
-    the longer name wins (so "West Cork" beats "Cork" only when equally cited)."""
-    votes = {}
-    for text in texts:
-        for c in _candidates(text):
-            votes[c] = votes.get(c, 0) + 1
-    if not votes:
+    Texts are read in order. A place next to "Municipal District" decides,
+    and the first one wins; a text that names exactly one listed district
+    without those words decides next. Nothing else is guessed."""
+    spellings = {_plain(s): name
+                 for name, others in _DISTRICTS.get(str(body_id), {}).items()
+                 for s in (name, *others)}
+    if not spellings:
         return None
-    return max(votes, key=lambda c: (votes[c], len(c)))
+    place = "(" + "|".join(sorted(map(re.escape, spellings), key=len, reverse=True)) + ")"
+    beside = re.compile(rf"\b{place} {_MD_WORDS}\b|\b{_MD_WORDS} of (?:the )?{place}\b")
+    texts = [_plain(t) for t in texts]
+    for text in texts:
+        m = beside.search(text)
+        if m:
+            return spellings[m.group(1) or m.group(2)]
+    for text in texts:
+        named = {spellings[p] for p in re.findall(rf"\b{place}\b", text)}
+        if len(named) == 1:
+            return named.pop()
+    return None
 
 
 # "Minutes of [the] [Meeting of the] <X> Strategic Policy Committee"
@@ -83,6 +91,11 @@ _COMMITTEE_NAME = re.compile(
     re.I)
 _COMMITTEE_LEAD = re.compile(
     r"^(?:.*?\b(?:minutes\s+of\s+(?:the\s+)?(?:meeting\s+of\s+(?:the\s+)?)?)|(?:.*?council\s+))", re.I)
+
+
+# "Climate-Action-Community" is a file name; the rest are words from sentences.
+_NOT_A_NAME = re.compile(
+    r"\w-\w+-\w|\b(?:minutes|meeting|held|rising|draft|signed|memo|chair|room|council|cllr|in)\b", re.I)
 
 
 def _heading(text):
@@ -103,7 +116,21 @@ def signals(record):
     ]
 
 
+def known_committee(text):
+    return next((name for pattern, name in _KNOWN_COMMITTEES if pattern.search(text)), None)
+
+
 def scope_of_text(text):
+    """The scope that comes first in the text, or None."""
+    found = [(m.start(), COMMITTEE) for pattern, _ in _KNOWN_COMMITTEES
+             if (m := pattern.search(text))]
+    title = _COUNCIL_TITLE.search(text)
+    if title and all(title.start() < start for start, _ in found):
+        before = text[:title.start()]
+        if not _MD.search(before) and not _COMMITTEE.search(before):
+            return COUNCIL
+    if found:
+        return COMMITTEE
     if _MD.search(text):
         return MUNICIPAL_DISTRICT
     if _COMMITTEE.search(text) and not _COUNCIL.search(text):
@@ -123,12 +150,20 @@ def _tidy_case(words):
 
 def committee_name(text):
     """The committee a file names, or None. "SPC" is spelled out, so that one
-    committee gets one name whichever form a heading uses."""
+    committee gets one name whichever form a heading uses. Words that are not
+    part of a name (file-name fragments, sentences) give None."""
+    known = known_committee(text)
+    if known:
+        return known
     m = _COMMITTEE_NAME.search(text)
     if not m:
         return None
     lead, kind = m.group(1), m.group(2)
     lead = _COMMITTEE_LEAD.sub("", lead).strip(" ,-")
+    lead = re.sub(r"^minutes\s+", "", lead, flags=re.I)
+    if (not lead or not lead[0].isupper() or _NOT_A_NAME.search(lead)
+            or lead.lower() in ("policy", "strategic", "strategic policy")):
+        return None
     if re.fullmatch(r"s\.?p\.?c|strategic\s+policy\s+committee", kind, re.I):
         kind = "Strategic Policy Committee"
     else:
@@ -150,11 +185,13 @@ def classify(record):
         scope = scope_of_text(text)
         if scope is None:
             continue
+        if scope == COUNCIL:
+            return {"scope": COUNCIL, "via": source, "municipal_district": None, "committee": None}
         result = {"scope": scope, "via": source, "municipal_district": None, "committee": None}
         texts = [text] + [t for s, t in sigs if s != source]
         if scope == MUNICIPAL_DISTRICT:
             scan = [t for _, t in sigs[:2]] + [" ".join((record.get("text") or "")[:DISTRICT_SCAN_CHARS].split())]
-            result["municipal_district"] = district_name(scan)
+            result["municipal_district"] = district_name(record.get("public_body_id"), scan)
         else:
             result["committee"] = next(filter(None, map(committee_name, texts)), None)
         return result

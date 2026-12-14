@@ -1,0 +1,43 @@
+{
+  "_comment": "District names by public_body_id. Each key is the published name (it is part of the motion id, so never change one); the values are other spellings. Spelling, case and punctuation differences need no entry. A district that is not listed is held, not guessed.",
+  "1085": {
+    "Carlow": [],
+    "Muinebheag": [
+      "Bagenalstown"
+    ],
+    "Tullow": []
+  },
+  "1342": {
+    "Loughrea": []
+  },
+  "1470": {
+    "Borris-in-Ossory-Mountmellick": [],
+    "Graiguecullen-Portarlington": [],
+    "Portlaoise": []
+  },
+  "1508": {
+    "Ballina": [],
+    "Castlebar": [],
+    "Claremorris-Swinford": []
+  },
+  "1511": {
+    "Ashbourne": [],
+    "Kells": [],
+    "Laytown-Bettystown": [],
+    "Navan": [],
+    "Ratoath": [],
+    "Trim": []
+  },
+  "1590": {
+    "Edenderry": []
+  },
+  "1817": {
+    "Clonmel": [],
+    "Nenagh": [],
+    "Thurles": [],
+    "Tipperary-Cahir-Cashel": []
+  },
+  "1870": {
+    "Athlone-Moate": []
+  }
+}

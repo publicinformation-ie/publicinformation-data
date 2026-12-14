@@ -4,19 +4,20 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-## [motions 12 more councils] - 2026-12-13
+## [motions 12 more councils] - 2026-12-14
 
 Additive content change: no field, vocabulary or `owl:versionInfo` change. No published motion changed or was removed.
 
 ### Added
-- 31,322 full-council motions from 1,591 minutes files. The dataset now has 46,858 motions from 27 councils (was 15,536 from 15).
+- 33,712 motions from 1,756 minutes files: full council, municipal district and committee meetings. The dataset now has 49,248 motions from 27 councils (was 15,536 from 15).
 - New councils: Cavan, Clare, Cork City, Galway City, Laois, Limerick, Longford, Sligo, South Dublin, Tipperary, Waterford and Westmeath.
-- More motions for Cork County, Donegal, Kerry, Mayo, Offaly and Wexford. This includes Kerry's July 2024 minutes, which had failed extraction before.
+- More motions for Cork County, Donegal, Kerry, Kilkenny, Mayo, Meath, Offaly, Wexford and Wicklow. Wexford's 2008 to 2016 files each hold a whole year of meetings, and every motion has the date of its own meeting. This includes Kerry's July 2024 minutes, which had failed extraction before.
 
 ### Not included
 - 1,308 Cork City motions are held back. The minutes record that the council accepted a staff report on the motion, which is not the same as a decision on the motion.
-- 1,104 district and committee motions are held back, because the district or committee name was not always read correctly and it is part of the permanent identifier.
-- 20 Sligo motions are held back because the source pages have garbled characters.
+- 96 Cork City and Tipperary committee motions are held back, because their text was not found in the minutes or is too short to mean anything.
+- 29 motions are left out because they repeat a motion in another copy of the same minutes, such as a draft and a signed copy.
+- Files with no confirmed meeting date are left out.
 
 ### Known limits
 - Cork City's minutes list many motions only to send them to a committee. The council did not decide on these, so 1,484 of them that were extracted with another status have the status `not_recorded`.
