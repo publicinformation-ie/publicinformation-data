@@ -31,6 +31,8 @@ Supports **incremental resumption** keyed on `file_url` and propagates upstream 
 | `pdf_extractor` | PDF only. The chosen extractor: `"mistral_ocr"` (live Mistral call), or a selection candidate: `"pdfplumber"`, `"camelot_lattice"`, `"pymupdf"`, `"mistral_cache"`, `"camelot_stream"` |
 | `pdf_table_selection` | PDF only, absent for manual-override files and Mistral live results. `{"chosen", "kept_incumbent", "scores": {name: structure score \| {"error"} \| null}}` |
 | `pdf_merge_stats` | PDF only. `{"page_split_merges": N, "header_rows_stripped": N}` (every candidate goes through `_merge_page_splits`). |
+| `pdf_multiple_tables` | PDF only, present as `true` when the PDF holds more than one table object (rows are concatenated). |
+| `multiple_sheets` | XLSX/XLS only, present as `true` when the workbook has more than one non-empty sheet (only the first is extracted). |
 
 ## Notable files
 
@@ -93,7 +95,8 @@ As of 2025-06, this step uses parallel processing and persistent caching to impr
 - Default: 4 workers (configurable via `--workers N` CLI argument)
 - Threading parallelises network I/O (file downloads) effectively, since I/O releases the GIL
 - **PDF parsing (pdfplumber) is pure Python and does NOT release the GIL** — CPU-bound PDF work runs serially even with multiple workers; the speedup comes from overlapping downloads with parsing of already-cached files
-- For workloads that are predominantly cached PDFs, increasing `--workers` beyond 1 provides minimal benefit
+- For workloads that are predominantly cached PDFs, increasing `--workers` beyond 1 provides minimal benefit; use `--processes N` instead
+- `--processes N` runs a `ProcessPoolExecutor`, so parsing spreads across cores. It cannot be combined with `--allow-paid-ocr` (the Mistral semaphore is thread-only)
 
 ### Caching
 - Downloaded files are cached in `cache/` directory (ignored via `.gitignore`)
@@ -109,10 +112,11 @@ As of 2025-06, this step uses parallel processing and persistent caching to impr
 
 ### CLI Options
 - `--workers N`: Number of parallel workers (default: 8)
+- `--processes N`: Use N worker processes instead of threads (CPU-bound runs; default 0 = threads). Not compatible with `--allow-paid-ocr`
 - `--mistral-workers N`: Number of concurrent Mistral OCR API calls, independent of `--workers` (default: 2)
 
 ### Thread Safety
-- `ThreadPoolExecutor` is used instead of `ProcessPoolExecutor` to avoid pickling issues
+- Threads are the default; `--processes N` opts into a process pool (each worker process is pinned to one core to stop native libraries oversubscribing the CPU)
 - Results are collected and appended sequentially to maintain thread safety with `IncrementalWriter`
 
 ## Mistral OCR
