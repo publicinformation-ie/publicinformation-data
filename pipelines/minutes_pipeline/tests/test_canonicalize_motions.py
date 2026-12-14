@@ -162,16 +162,19 @@ def test_district_scope_from_the_file():
         "municipal_district", "meath/edenderry/2024-07-08/m001")
 
 
-def test_unnamed_scope_gets_a_generic_id_segment():
-    r = _motion_record(district=None)
-    r.update(meeting_scope="committee", committee=None)
-    [m], _ = canonicalize_records([r], _AUTH)
-    assert m["motion_id"] == "meath/committee/2024-07-08/m001"
-
-
 def test_council_scope_has_no_id_segment_and_null_committee():
     r = _motion_record(district=None)
     r.update(meeting_scope="council", committee=None)
     [m], _ = canonicalize_records([r], _AUTH)
     assert (m["meeting_type"], m["committee"], m["motion_id"]) == (
         "council", None, "meath/2024-07-08/m001")
+
+
+def test_district_or_committee_without_a_name_is_held():
+    for scope in ("municipal_district", "committee"):
+        record = {"public_body_id": 1511, "municipal_district": None, "committee": None,
+                  "meeting_scope": scope, "meeting_date": "2026-01-05", "file_url": "https://x.ie/m.pdf",
+                  "motions": [{"motion_text": "That X be done.", "status_label": "carried"}]}
+        motions, errors = canonicalize_records([record], {"1511": {"slug": "meath", "name": "Meath"}})
+        assert motions == []
+        assert [e["error_type"] for e in errors] == ["MissingMeetingName"]
