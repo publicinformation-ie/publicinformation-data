@@ -1,0 +1,23 @@
+# Test fixtures
+
+- `gov_ie_transport_publications.html` — trimmed copy of the real gov.ie
+  Department of Transport publications listing page captured on 2026-12-14
+  from `https://www.gov.ie/en/department-of-transport/publications/`.
+  The fixture keeps the real `main#main-content > div.gi-grid` listing
+  markup with all ten cards (three `/publications/` cards and seven
+  `/press-releases/` cards); page chrome/navigation/footer were removed.
+  Expected listing candidates: the three `/publications/` cards (the
+  press-release cards are not document-like listings):
+  - Notice under section 39A Railway Order - Environmental Impact
+    Assessment Report for proposed railway works, Dart+ Depot, Kilcock,
+    County Kildare — 2026-12-01
+  - Department of Transport Gender Pay Gap Report 2026 — 2026-11-19
+  - Dublin Airport (Passenger Capacity) Act 2026 — 2026-11-17
+- `gov_ie_transport_undated.html` — derivative of the first publication
+  card from the same real page with only the date removed from the
+  `gi-card-subheading` text (`Department of Transport; Publication`) to
+  exercise the undated-listing-row path (`published_date: null`,
+  `date_evidence: "not_stated"`). The card markup is otherwise unchanged.
+- `seed_valid.json` — valid `research_seed.json` fixture with one dated
+  seed row.
+- `seed_malformed.json` — malformed seed fixture (missing required fields).
