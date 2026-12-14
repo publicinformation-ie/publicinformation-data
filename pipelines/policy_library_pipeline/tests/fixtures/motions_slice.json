@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "motion_id": "cork-city/2017-07-10/m015",
+      "public_body_id": 1162,
+      "public_body_slug": "cork-city",
+      "public_body_name": "Cork City Council",
+      "municipal_district": null,
+      "committee": null,
+      "meeting_date": "2017-07-10",
+      "meeting_type": "council",
+      "source_file_url": "https://www.corkcity.ie/media/ux2bnhev/2017-07-10-minutes-council-meeting.pdf",
+      "motion_text": "I would like to propose a motion calling on the Council to reconsider the use of Roundup (containing the toxic chemical glyphosate) in weed control measures. The use of the Roundup herbicide from Monsanto has been linked to a number of diseases (including cancer).\nThis motion proposes that a more environmentally friendly method be adopted that does not pose health risks. The Council calls on the EPA to investigate the use of Roundup and other harmful chemicals with a view to finding safer alternatives.",
+      "proposer": "Cllr. T. Tynan",
+      "seconder": null,
+      "status": "carried_as_amended"
+    },
+    {
+      "motion_id": "kildare/2020-11-23/m006",
+      "public_body_id": 1456,
+      "public_body_slug": "kildare",
+      "public_body_name": "Kildare County Council",
+      "municipal_district": null,
+      "committee": null,
+      "meeting_date": "2020-11-23",
+      "meeting_type": "council",
+      "source_file_url": "https://kildarecoco.ie/YourCouncil/YourElectedCouncil/FullCouncil/ArchivedMeetings/2020/Minutes/231120 MINS Budget.pdf",
+      "motion_text": "Acknowledging the lack of funding for eliminating the use of glyphosate across the county in Budget 2021 despite the opportunity and success of the county pilots, that Municipal Districts reaffirm our commitment to the cost of €65,000 for 2020-2021, with the aim of Kildare County Council working to including this funding for item F0301 in the 2021 budget, from H909.",
+      "proposer": "Councillor Hamilton",
+      "seconder": "Councillor Liston",
+      "status": "carried"
+    },
+    {
+      "motion_id": "wexford/2019-07-08/m017",
+      "public_body_id": 1873,
+      "public_body_slug": "wexford",
+      "public_body_name": "Wexford County Council",
+      "municipal_district": null,
+      "committee": null,
+      "meeting_date": "2019-07-08",
+      "meeting_type": "council",
+      "source_file_url": "https://www.wexfordcoco.ie/sites/default/files/content/CouncilDemocracy/Final-County-Council-Meeting-08-07-19.pdf",
+      "motion_text": "I call on Wexford County Council to cease its use of and to prohibit the use of round up, glyphosate-based weedkillers and other toxic herbicides in all public places including public footpaths, road verges, play areas, council estates and parkland/amenity areas",
+      "proposer": "Cllr. T. Forde",
+      "seconder": null,
+      "status": "deferred"
+    },
+    {
+      "motion_id": "limerick/2026-01-26/m011",
+      "public_body_id": 1486,
+      "public_body_slug": "limerick",
+      "public_body_name": "Limerick City and County Council",
+      "municipal_district": null,
+      "committee": null,
+      "meeting_date": "2026-01-26",
+      "meeting_type": "council",
+      "source_file_url": "https://www.limerick.ie/sites/default/files/media/documents/2026-03/minutes-ordinary-meeting-of-limerick-city-and-county-council-26th-january-2026.pdf",
+      "motion_text": "That the Council will research and prepare a draft policy regarding the use of glyphosate and other herbicides and alternatives.",
+      "proposer": "Councillor O’Donovan",
+      "seconder": "Councillor Hickey-O’Mara",
+      "status": "carried"
+    },
+    {
+      "motion_id": "carlow/muinebheag/2026-07-08/m001",
+      "public_body_id": 1085,
+      "public_body_slug": "carlow",
+      "public_body_name": "Carlow County Council",
+      "municipal_district": "Muinebheag",
+      "committee": null,
+      "meeting_date": "2026-07-08",
+      "meeting_type": "municipal_district",
+      "source_file_url": "https://carlow.ie/sites/default/files/2026-09/Minutes%20Municipal%20District%20of%20Muinebheag%20July%202026.pdf",
+      "motion_text": "Resolved on the proposal of Cllr. D. Pender and seconded by Cllr. A. Gladney, following a show of hands that the draft minutes of the Municipal District of Muinebheag AGM held on the 10! June 2026 be confirmed as accurate and taken as read.",
+      "proposer": "Cllr. D. Pender",
+      "seconder": "Cllr. A. Gladney",
+      "status": "carried"
+    }
+  ]
+}

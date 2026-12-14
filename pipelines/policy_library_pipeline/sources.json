@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "source_id": "dept-agriculture-food-marine",
+      "public_body_name": "Department of Agriculture, Food and the Marine",
+      "listing_url": "https://www.gov.ie/en/publications/?organisation=Department%20of%20Agriculture%2C%20Food%20and%20the%20Marine",
+      "domain_hint": null
+    },
+    {
+      "source_id": "dept-housing-local-government-heritage",
+      "public_body_name": "Department of Housing, Local Government and Heritage",
+      "listing_url": "https://www.gov.ie/en/publications/?organisation=Department%20of%20Housing%2C%20Local%20Government%20and%20Heritage",
+      "domain_hint": null
+    },
+    {
+      "source_id": "dept-climate-energy-environment",
+      "public_body_name": "Department of Climate, Energy and the Environment",
+      "listing_url": "https://www.gov.ie/en/publications/?organisation=Department%20of%20Climate%2C%20Energy%20and%20the%20Environment",
+      "domain_hint": null
+    },
+    {
+      "source_id": "dept-health",
+      "public_body_name": "Department of Health",
+      "listing_url": "https://www.gov.ie/en/publications/?organisation=Department%20of%20Health",
+      "domain_hint": null
+    },
+    {
+      "source_id": "agency-epa",
+      "public_body_name": "Environmental Protection Agency (EPA)",
+      "listing_url": "https://www.epa.ie/publications/",
+      "domain_hint": null
+    },
+    {
+      "source_id": "agency-hse",
+      "public_body_name": "Health Service Executive (HSE)",
+      "listing_url": "https://about.hse.ie/publications/",
+      "domain_hint": null
+    },
+    {
+      "source_id": "agency-fsai",
+      "public_body_name": "Food Safety Authority of Ireland (FSAI)",
+      "listing_url": "https://www.fsai.ie/publications",
+      "domain_hint": null
+    },
+    {
+      "source_id": "agency-teagasc",
+      "public_body_name": "Teagasc",
+      "listing_url": "https://www.teagasc.ie/publications",
+      "domain_hint": null
+    },
+    {
+      "source_id": "agency-heritage-council",
+      "public_body_name": "Heritage Council",
+      "listing_url": "https://www.heritagecouncil.ie/publications",
+      "domain_hint": null
+    },
+    {
+      "source_id": "agency-inland-fisheries-ireland",
+      "public_body_name": "Inland Fisheries Ireland",
+      "listing_url": "https://www.fisheriesireland.ie/publications",
+      "domain_hint": null
+    },
+    {
+      "source_id": "agency-emra",
+      "public_body_name": "Eastern and Midland Regional Assembly",
+      "listing_url": "https://www.emra.ie/policy-and-research-reports-and-resources/",
+      "domain_hint": null
+    },
+    {
+      "source_id": "agency-nwra",
+      "public_body_name": "Northern and Western Regional Assembly",
+      "listing_url": "https://www.nwra.ie/policy-and-research-publications/",
+      "domain_hint": null
+    },
+    {
+      "source_id": "agency-sra",
+      "public_body_name": "Southern Regional Assembly",
+      "listing_url": "https://southernassembly.ie/resources-publications/",
+      "domain_hint": null
+    }
+  ]
+}

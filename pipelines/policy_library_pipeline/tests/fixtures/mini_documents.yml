@@ -1,0 +1,20 @@
+converter_default: marker
+
+documents:
+  - doc_slug: existing-report
+    title: "Existing Report 2024"
+    url: "https://assets.gov.ie/existing-report.pdf"
+    policy_id: existing-policy-plan
+    policy_role: primary
+    publisher: "Department of Transport"
+    public_body_id: 1213
+    published_date: "2024-01-01"
+
+  - doc_slug: existing-plan
+    title: "Existing Plan 2024"
+    url: "https://assets.gov.ie/existing-plan-old.pdf"
+    policy_id: existing-policy-plan
+    policy_role: primary
+    publisher: "Department of Transport"
+    public_body_id: 1213
+    published_date: "2024-02-01"
