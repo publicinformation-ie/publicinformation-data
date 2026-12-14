@@ -4,6 +4,21 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions remaining minutes files] - 2026-12-14
+
+Content change: no field, vocabulary or `owl:versionInfo` change. The dataset now has 53,519 motions (was 50,341 after the Wicklow transcript removal; this change stacks on it).
+
+### Added
+- 3,178 motions from 236 minutes files collected on 14 December 2026 that had not been extracted before, across all 27 councils. The largest sets are South Dublin (1,085 motions, including its older Word `.doc` minutes), Mayo (266), Wexford (164) and Louth (152). Cavan's Strategic Policy Committee minutes add 50 committee motions under the names their headings use.
+- Six meetings whose dates the resolver had refused, dated from their headings: Louth's special Local Property Tax meeting (29 September 2026), three South Dublin meetings (26 June 2020, 13 July 2026, 12 October 2026), Sligo's 2025 annual general meeting (30 June 2025) and Clare's July monthly meeting (13 July 2026; its one motion was already published from an earlier copy of the page).
+
+### Changed
+- Committee-name extraction now also reads names that follow "Strategic Policy Committee" in a heading ("Strategic Policy Committee Meeting on Housing, Social Inclusion & Corporate Services"), unwraps "Minutes from ..." headings, and drops a space before a comma. Names already published are unchanged.
+
+### Held back
+- Two committee files whose headings name no committee (Cavan SPC, 11 December 2023) or are garbled (Laois Climate Action and Community SPC, June 2026); 38 motions that repeat a motion in another copy of the same minutes; 6 Cork City committee motions not found in their minutes' text.
+- Cork County's special meeting of 31 July 2026 records 29 proposed variations by code only (for example `VAR-01-02-01-ALT`); those motions are published with the code as their text, as the minutes record them.
+
 ## [motions Wicklow duplicate transcripts] - 2026-12-14
 
 Content change: no field, vocabulary or `owl:versionInfo` change. The dataset now has 50,341 motions (was 50,465).
