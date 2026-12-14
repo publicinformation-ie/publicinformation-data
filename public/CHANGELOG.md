@@ -4,6 +4,14 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions Wicklow duplicate transcripts] - 2026-12-14
+
+Content change: no field, vocabulary or `owl:versionInfo` change. The dataset now has 50,341 motions (was 50,465).
+
+### Removed
+- 124 Wicklow motions from transcripts of ten meetings whose official minutes are already published: 17 May 2021 (45), 14 June 2021 (17), 21 June 2021 (2), 27 July 2021 (6), 4 October 2021 (7), 1 November 2021 (7), 7 February 2022 (8), 13 June 2022 (13), 7 November 2022 (12) and 13 February 2023 (7). Each meeting was checked motion by motion against its minutes, as for the 10 May 2021 transcript removed earlier the same day: the minutes hold the same business, usually in fuller form, and the identifiers of the minutes' motions are unchanged. A few spoken proposals recorded only in a transcript (for example two defeated Local Property Tax rates on 27 July 2021, which the minutes' text does list) are removed with their files; the files are named in `held_back.json`.
+- Transcripts with no official minutes of the same meeting stay published (22 March 2021, 12 April 2021, the budget meetings of 29 November 2021 and 28 November 2022, and 5 December 2022).
+
 ## [motions Cork City staff reports] - 2026-12-14
 
 Content change: no field, vocabulary or `owl:versionInfo` change. No identifier changed and no motion was removed. The dataset now has 50,465 motions (was 49,157).
