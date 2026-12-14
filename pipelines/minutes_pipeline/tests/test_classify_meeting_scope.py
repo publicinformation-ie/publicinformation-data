@@ -1,6 +1,6 @@
 """Headings and file names below are taken from real minutes files."""
 from steps.classify_meeting_scope.process import classify_records
-from steps.classify_meeting_scope.scope import classify, committee_name, district_name
+from steps.classify_meeting_scope.scope import classify, committee_name
 
 
 def _rec(link_text="", file_url="https://x.ie/m.pdf", text="", district=None, body=1085):
@@ -13,7 +13,7 @@ def _rec(link_text="", file_url="https://x.ie/m.pdf", text="", district=None, bo
 def test_full_council_minutes_default_to_council():
     r = _rec("Minutes Carlow County Council July 2026.pdf(PDF,1.2MB)",
              text="Minutes of July Meeting of Carlow County Council held in the Council Chamber")
-    assert classify(r) == {"scope": "council", "via": "default",
+    assert classify(r) == {"scope": "council", "via": "heading",
                            "municipal_district": None, "committee": None}
 
 
@@ -55,7 +55,7 @@ def test_district_from_heading_wins_by_votes_over_member_names():
 def test_county_council_letterhead_is_not_a_district_name():
     text = ("COMHAIRLE CONTAE CHEATHARLACH CARLOW COUNTY COUNCIL Minutes of Meeting of "
             "the Carlow Municipal District held on 12 May 2026")
-    assert district_name([text]) == "Carlow"
+    assert classify(_rec(text=text))["municipal_district"] == "Carlow"
 
 
 def test_committee_from_heading():
@@ -123,3 +123,74 @@ def test_body_scope():
     a, b = _rec(body=1), _rec(body=2)
     labeled, _ = classify_records([a, b], body_id=2)
     assert [r["public_body_id"] for r in labeled] == [2]
+
+
+# --- meetings that only mention a district or committee ---
+
+def test_council_heading_wins_over_places_and_committees_named_after_it():
+    for text in (
+        "Minutes of January Meeting of Westmeath County Council (Hybrid Meeting) held immediately "
+        "upon the rising of the Finance Committee Meeting on Monday 30 January 2023",
+        "MINUTES OF PROCEEDINGS OF SPECIAL MEETING OF TIPPERARY COUNTY COUNCIL HELD BY VIDEO "
+        "CONFERENCE CIVIC OFFICES, NENAGH, THURLES MUNICIPAL DISTRICT",
+        "WATERFORD CITY AND COUNTY COUNCIL No. 1c SPECIAL COUNCIL MEETING HELD ON 9th March, 2020 "
+        "IN THE CONFERENCE ROOM, CIVIC OFFICES, AND COMMITTEE ROOM, CITY HALL",
+    ):
+        got = classify(_rec("Minutes", text=text, body=1817))
+        assert (got["scope"], got["municipal_district"], got["committee"]) == ("council", None, None)
+
+
+def test_committee_of_the_council_is_not_a_council_meeting():
+    text = ("Minutes of Meeting of Galway County Council Environmental Protection and "
+            "Agriculture Strategic Policy Committee held on 23 April 2026")
+    assert classify(_rec(text=text, body=1342))["scope"] == "committee"
+
+
+# --- names ---
+
+def test_lcdc_has_one_name_however_it_is_written():
+    for link, text in (
+        ("LCDC Minutes 8thFebruary 2018", "Minutes of the L.C.D.C meeting on Thursday"),
+        ("", "Minutes of the L.C.D.C meeting on Thursday, 26th July 2018"),
+        ("Minutes_LCDC_Meeting_MAR_2015.pdf", "Minutes of fifth Meeting of Tipperary Local "
+         "Community and Development Committee"),
+        ("", "Coiste um Fhorbairt Pobail Aitiail Cork City Local Community Development Committee"),
+    ):
+        got = classify(_rec(link, text=text, body=1162))
+        assert (got["scope"], got["committee"]) == (
+            "committee", "Local Community Development Committee")
+
+
+def test_community_safety_partnership_is_a_committee():
+    got = classify(_rec("Minutes of Kerry LCSP Meeting", body=1449,
+                        text="Corca Dhuibhne Municipal District"))
+    assert (got["scope"], got["committee"]) == ("committee", "Local Community Safety Partnership")
+
+
+def test_spc_name_drops_the_word_minutes():
+    got = classify(_rec("Minutes Enterprise, Economic Development and Tourism SPC June 2026.pdf"))
+    assert got["committee"] == "Enterprise, Economic Development and Tourism Strategic Policy Committee"
+
+
+def test_text_that_is_not_a_committee_name_is_refused():
+    for text in ("Climate-Action-Community-SPC-Minutes-April 2026", "Draft SPC Standing Orders",
+                 "a Up County Council Policy Committee", "Strategic Policy Committee Standing Orders",
+                 "held immediately upon the rising of the Finance Committee",
+                 "Mary Farrell, Chair of Environment SPC"):
+        assert committee_name(text) is None
+
+
+def test_district_gets_its_listed_name_in_any_spelling():
+    for body, link, text, want in (
+        (1470, "Minutes Borris In Ossory Mountmellick MD July 2026.pdf", "", "Borris-in-Ossory-Mountmellick"),
+        (1470, "Minutes Graiguecullen Portarlington MD April 2026.pdf", "", "Graiguecullen-Portarlington"),
+        (1508, "Minutes - 27th April 2022", "MINUTES OF MEETING OF CASTLEBAR MUNICIPAL DISTRICT HELD", "Castlebar"),
+        (1817, "8th July CBD", "MEETING OF THE CLONMEL BOROUGH DISTRICT MONTHLY MEETING", "Clonmel"),
+        (1085, "Minutes Muinebheag Municipal Distrct AGM June 2026.pdf", "", "Muinebheag"),
+    ):
+        assert classify(_rec(link, text=text, body=body))["municipal_district"] == want
+
+
+def test_district_not_on_the_list_is_not_guessed():
+    got = classify(_rec("Minutes Atlantis Municipal District 2026.pdf", body=1085))
+    assert (got["scope"], got["municipal_district"]) == ("municipal_district", None)

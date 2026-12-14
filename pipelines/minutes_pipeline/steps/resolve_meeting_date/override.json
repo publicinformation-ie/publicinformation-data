@@ -1,0 +1,156 @@
+[
+  {
+    "file_url": "https://www.meath.ie/system/files/media/file-uploads/2021-07/06-2021%20Minutes%20June%20Laytown-Bettystown%20Municipal%20District.pdf",
+    "meeting_date": "2021-06-17",
+    "reason": "heading says 17th June 2021; link text says June 2021",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.corkcoco.ie/sites/default/files/2026-04/full-council-meeting-minutes-23-02-2026.pdf",
+    "meeting_date": "2026-02-23",
+    "reason": "heading says Monday 23rd February 2025, but that was a Sunday; the file name and link text say 23-02-2026, a Monday",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.offaly.ie/app/uploads/Council/Edenderry-Municipal-District/2025-June-Monthly-Meeting-.pdf",
+    "meeting_date": "2025-06-11",
+    "reason": "heading says Wednesday 11th June 2025, misread by OCR as 'Tith'; 11 June 2025 was a Wednesday",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.wicklow.ie/Portals/0/adam/Documents/Y3RpW2Y7302BzsGb5haDfQ/Link/Transcript Special Meeting 21st June 2021.pdf",
+    "meeting_date": "2021-06-21",
+    "reason": "heading says Monday 21st June 2020, but that was a Sunday; the file name says 2021, a Monday",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.meath.ie/system/files/media/file-uploads/2019-06/09-2015%20Minutes%20September%20Navan%20Municipal%20District.pdf",
+    "meeting_date": "2015-09-23",
+    "reason": "heading says 23rd September with no year; link text and file name say September 2015",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.meath.ie/system/files/media/file-uploads/2019-07/8th%20May%20Special%20Planning%20Meeting%20Minutes.pdf",
+    "meeting_date": "2012-05-08",
+    "reason": "heading says 8th May 2102, a typing error; link text says 8th May 2012",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.clarecoco.ie/council/meetings/minutes-july-monthly-meeting-clare-county-council",
+    "meeting_date": "2026-07-13",
+    "reason": "heading says Monday 13th July 2022, but that was a Wednesday; link text says July 2026, when the 13th was a Monday",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.clarecoco.ie/council/meetings/minutes/minutes-budget-2026-meeting-clare-county-council",
+    "meeting_date": "2025-11-26",
+    "reason": "budget meeting for 2026; heading says Wednesday 26th November 2025",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.clarecoco.ie/node/2801",
+    "meeting_date": "2024-11-28",
+    "reason": "budget meeting for 2025; heading says Thursday 28th November 2024",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.westmeathcoco.ie/en/media/Signed Minutes March 2026 Monthly Meeting.pdf",
+    "meeting_date": "2026-03-30",
+    "reason": "heading says Monday 30 March with no year; file name says March 2026, when the 30th was a Monday",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://laois.ie/sites/default/files/2026-07/AGM%20Minutes%20Borris%20In%20Ossory%20Mountmellick%20MD%20June%202026.pdf",
+    "meeting_date": "2026-06-09",
+    "reason": "heading says 9th of June 2025; link text and file name say June 2026, and the district's other June 2026 minutes are from the same day and room",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://waterfordcouncil.ie/app/uploads/2026/01/1b-Minutes-Statutory-Budget-Meeting-26-11-2025-1.pdf",
+    "meeting_date": "2025-11-26",
+    "reason": "heading says 26th November 2026; link text and file name say 2025, and the file was uploaded in January 2026",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://files.galwaycity.ie/uploads/downloads/council_meetings/170423_01_Minutes.pdf",
+    "meeting_date": "2023-04-17",
+    "reason": "date from link text 17-04-23 and file name 170423; the scanned heading is unreadable",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://files.galwaycity.ie/uploads/downloads/council_meetings/100521_01_Minutes.pdf",
+    "meeting_date": "2021-05-10",
+    "reason": "heading says Monday 10th May 2021; link text says 10-05-21",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://files.galwaycity.ie/uploads/downloads/council_meetings/110121_01_Minutes.pdf",
+    "meeting_date": "2021-01-11",
+    "reason": "heading says Monday 11th January 2021; link text says 11-01-21",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.tipperarycoco.ie/sites/default/files/2023-06/Minutes_LCDC_Meeting_DEC_2015.pdf",
+    "meeting_date": "2015-12-08",
+    "reason": "heading says Tuesday 8th December 2015, misread by OCR as 'g*'; 8 December 2015 was a Tuesday",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.sligococo.ie/YourCouncil/CountyCouncil/Minutes/Minutes2004/MeetingMainBody,9642,en.html",
+    "meeting_date": "2004-10-04",
+    "reason": "heading says 4th October 2004, a Monday; the link text's 2005 is wrong",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://meetings.southdublin.ie/Home/ViewReply/89885",
+    "meeting_date": "2026-05-11",
+    "reason": "the cover page shows the 8 June 2026 meeting that approved these minutes; the minutes say Monday 11 May 2026",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://meetings.southdublin.ie/Home/ViewReply/90789",
+    "meeting_date": "2026-07-13",
+    "reason": "the cover page shows the 14 September 2026 meeting that approved these minutes; the minutes say Monday 13 July 2026",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.corkcity.ie/media/qfffgrta/052-minutes-budget-meeting-12112025.pdf",
+    "meeting_date": "2025-11-12",
+    "reason": "heading says Wednesday 12th December 2025, but that was a Friday; link text and file name say 12 November 2025, a Wednesday",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.corkcity.ie/media/rjbdvgyl/signed-minutes-amended-lcdc-27022025.pdf",
+    "meeting_date": "2025-02-27",
+    "reason": "heading says 27th February with no year; link text says 27th February 2025",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://eagenda.mayo.ie/FilesUpLoaded/2020113173MCC_DraftMinutes_12102020.pdf",
+    "meeting_date": "2020-10-12",
+    "reason": "heading and file name say 12 October 2020; the link text's 14th September 2020 is wrong",
+    "source_method": "manual",
+    "overridden": true
+  }
+]

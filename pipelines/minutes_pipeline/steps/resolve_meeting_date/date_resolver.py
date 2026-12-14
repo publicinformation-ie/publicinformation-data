@@ -14,6 +14,11 @@ the future (FutureMeetingDate) or its year appears in neither the link text nor
 the file name (ContradictoryMeetingDate). Both must disagree because council
 link texts are sometimes mislabelled; the link text alone decides when the file
 name carries no year. The URL's upload folder is never read.
+
+A date is also held (ConflictingMeetingDate) when the heading's own
+"<weekday> <date>" is a real day and differs from it, or when the heading's
+weekday is wrong for it but right for a date in the link text or file name.
+Once checked by hand, the right date goes in override.json.
 """
 import re
 from datetime import date
@@ -68,6 +73,61 @@ def body_header_daymonth(text):
     return day, month, year
 
 
+_HEADING_CHARS = 900
+_DAYS = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+_WEEKDAY_DATE_RE = re.compile(
+    rf"\b({'|'.join(_DAYS)})\W{{0,3}}(\d{{1,2}})\W{{0,2}}(?:st|nd|rd|th)?\W{{1,3}}({_MONTH_ALT})\W{{1,3}}((?:19|20)\d{{2}})\b",
+    re.IGNORECASE)
+_NAME_WORD_DATE_RE = re.compile(
+    rf"(?<!\d)(\d{{1,2}})(?:st|nd|rd|th)?\W{{0,3}}({_MONTH_ALT})\W{{0,3}}((?:19|20)\d{{2}})(?!\d)", re.IGNORECASE)
+_NAME_NUMBER_DATE_RE = re.compile(r"(?<!\d)(\d{2})([.\-/_ ]?)(\d{2})\2((?:19|20)\d{2})(?!\d)")
+
+
+def _heading_weekday_date(text, resolved):
+    """(weekday, date) of the first "Monday 11 May 2026" in the heading, or
+    None. Once the heading has given the resolved date, a later one is
+    another meeting's."""
+    heading = " ".join((text or "")[:_HEADING_CHARS].split())
+    m = _WEEKDAY_DATE_RE.search(heading)
+    iso = _safe_iso(int(m.group(4)), _canon_month(m.group(3)), int(m.group(2))) if m else None
+    if not iso:
+        return None
+    for d, month, y in _NAME_WORD_DATE_RE.findall(heading[:m.start()]):
+        if _safe_iso(int(y), _canon_month(month), int(d)) == resolved.isoformat():
+            return None
+    return m.group(1).lower(), date.fromisoformat(iso)
+
+
+def _named_dates(record):
+    """Full dates written in the link text or the file name."""
+    name = unquote((record.get("file_url") or "").rsplit("/", 1)[-1])
+    found = []
+    for source in (record.get("link_text") or "", name):
+        found += [_safe_iso(int(y), _canon_month(m), int(d))
+                  for d, m, y in _NAME_WORD_DATE_RE.findall(source)]
+        found += [_safe_iso(int(y), _MONTHS[int(m) - 1], int(d))
+                  for d, _, m, y in _NAME_NUMBER_DATE_RE.findall(source) if 1 <= int(m) <= 12]
+    return {date.fromisoformat(iso) for iso in found if iso}
+
+
+def _conflict(record, iso):
+    """Why the heading casts doubt on a resolved date, or None."""
+    resolved = date.fromisoformat(iso)
+    heading = _heading_weekday_date(record.get("text"), resolved)
+    if heading is None:
+        return None
+    weekday, written = heading
+    real = _DAYS[written.weekday()] == weekday
+    if real and written != resolved:
+        return f"meeting date {iso} disagrees with the heading's {weekday} {written}"
+    if not real and written == resolved:
+        fits = sorted(d.isoformat() for d in _named_dates(record)
+                      if d != resolved and _DAYS[d.weekday()] == weekday)
+        if fits:
+            return f"{iso} was not a {weekday}, but {fits[0]} in the link text or file name was"
+    return None
+
+
 def _safe_iso(year: int, month: str, day: int):
     try:
         return date(year, _MONTH_INDEX[month], day).isoformat()
@@ -97,6 +157,9 @@ def _implausible(record, iso, today):
     """(error_type, message) when a resolved date cannot be trusted, else None."""
     if date.fromisoformat(iso) > today:
         return "FutureMeetingDate", f"meeting date {iso} is in the future"
+    conflict = _conflict(record, iso)
+    if conflict:
+        return "ConflictingMeetingDate", conflict
     year = iso[:4]
     link_years = _YEAR_RE.findall(record.get("link_text") or "")
     name = unquote((record.get("file_url") or "").rsplit("/", 1)[-1])

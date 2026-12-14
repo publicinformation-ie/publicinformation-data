@@ -1,3 +1,4 @@
+import json
 from datetime import date
 
 from steps.resolve_meeting_date.date_resolver import (
@@ -219,3 +220,52 @@ def test_resolve_ignores_the_url_folder_year_when_checking():
 def test_resolve_holds_silently_when_there_are_no_motions():
     record = _stated("2016-06-14", "Annual Meeting June 2017", "06-2017.pdf")
     assert resolve({**record, "motions": []}) == (None, None)
+
+
+# --- conflicting evidence ---
+
+def _conflict_rec(text, stated, link="Minutes", url="https://x.ie/m.pdf"):
+    return {"public_body_id": 1, "file_url": url, "link_text": link, "text": text,
+            "meeting_date": None, "stated_date": stated, "motions": [{"motion_text": "x"}]}
+
+
+def test_resolve_holds_a_date_that_the_heading_contradicts():
+    # South Dublin: the cover page carries the date of the next meeting.
+    rec = _conflict_rec("COUNCIL Monday, June 08, 2026 HEADED ITEM NO.1 Minutes of South Dublin "
+                        "County Council May 2026 County Council Meeting held on Monday 11 May 2026",
+                        "2026-06-08", "HI 1 Minutes for the May 2026 Council Meeting")
+    iso, err = resolve(rec)
+    assert iso is None and err["error_type"] == "ConflictingMeetingDate"
+
+
+def test_resolve_holds_an_impossible_weekday_when_the_file_name_fits_it():
+    # Cork City: 12 December 2025 was a Friday; 12 November 2025 was a Wednesday.
+    rec = _conflict_rec("MINUTES OF 2026 BUDGET MEETING HELD ON WEDNESDAY, 12th DECEMBER 2025",
+                        "2025-12-12", "12.11.2025 Minutes Budget Meeting",
+                        "https://x.ie/052-minutes-budget-meeting-12112025.pdf")
+    iso, err = resolve(rec)
+    assert iso is None and err["error_type"] == "ConflictingMeetingDate"
+
+
+def test_resolve_accepts_a_wrong_weekday_when_nothing_else_disagrees():
+    rec = _conflict_rec("MINUTES OF MEETING HELD ON TUESDAY 11th APRIL 2016", "2016-04-11",
+                        "2016 04 11 Minutes", "https://x.ie/110416-council-meeting-minutes.pdf")
+    assert resolve(rec) == ("2016-04-11", None)
+
+
+def test_override_sets_the_date(tmp_path):
+    rec = _conflict_rec("Monday, June 08, 2026 ... held on Monday 11 May 2026", "2026-06-08")
+    (tmp_path / "override.json").write_text(json.dumps([{
+        "file_url": rec["file_url"], "meeting_date": "2026-05-11", "reason": "cover page date",
+        "source_method": "manual", "overridden": True}]))
+    inp = tmp_path / "in.json"
+    inp.write_text(json.dumps({"results": [rec]}))
+    run(inp, tmp_path / "out.json", tmp_path)
+    assert json.loads((tmp_path / "out.json").read_text())["results"][0]["meeting_date"] == "2026-05-11"
+    assert json.loads((tmp_path / "errors.json").read_text()) == []
+
+
+def test_resolve_ignores_the_previous_meeting_named_after_this_one():
+    rec = _conflict_rec("Minutes of April Council Meeting held on 18th April, 2016 at 3.00p.m. "
+                        "Minutes of meeting held on Monday, 21st March, 2016 were approved", "2016-04-18")
+    assert resolve(rec) == ("2016-04-18", None)

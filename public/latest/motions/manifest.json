@@ -1,7 +1,7 @@
 {
-  "total_motions": 15536,
-  "total_bodies": 15,
-  "total_municipal_districts": 12,
+  "total_motions": 49248,
+  "total_bodies": 27,
+  "total_municipal_districts": 21,
   "files": [
     {
       "kind": "body",
@@ -13,19 +13,51 @@
     },
     {
       "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/cavan-county-council",
+      "path": "bodies/cavan-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/cavan-county-council.csv",
+      "row_count": 498,
+      "sha256": "483c6c1c6c821e0f6d26f4eeec0cea30d92d22c3362a20b5666aed36a56e8a8d"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/clare-county-council",
+      "path": "bodies/clare-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/clare-county-council.csv",
+      "row_count": 1119,
+      "sha256": "a0fb7bc42b969f50ca5523f01dfdc1759ea9553b2e072470f31dacf0c4830fa2"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/cork-city-council",
+      "path": "bodies/cork-city-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/cork-city-council.csv",
+      "row_count": 5872,
+      "sha256": "4e4bab6fe6bd0f3d4a4d0b250d31496004909c7f12f8cdaa59659a5682e88bb9"
+    },
+    {
+      "kind": "body",
       "public_body": "https://data.publicinformation.ie/body/cork-county-council",
       "path": "bodies/cork-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/cork-county-council.csv",
-      "row_count": 77,
-      "sha256": "a24554c54f2378d800f72d4a12ad3c895d44bd18d9f2d8be866335b9f06171f2"
+      "row_count": 138,
+      "sha256": "ddb94743f4ba605b0075f4ceb6e1141f87f454f431e676d4ce7857025b069197"
     },
     {
       "kind": "body",
       "public_body": "https://data.publicinformation.ie/body/donegal-county-council",
       "path": "bodies/donegal-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/donegal-county-council.csv",
-      "row_count": 114,
-      "sha256": "3604320879eff8e49998718be52e9f24ae13ee36716e43958d88609de1264043"
+      "row_count": 364,
+      "sha256": "3a862d09cb1a350e92a0e0e475ed3bed31cb5b1f04db7088f9223fc1fc846afa"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/galway-city-council",
+      "path": "bodies/galway-city-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/galway-city-council.csv",
+      "row_count": 1747,
+      "sha256": "88f811be442a3c63edc808856a247101576b9275a1a949c422e1046b0ddb5437"
     },
     {
       "kind": "body",
@@ -40,8 +72,8 @@
       "public_body": "https://data.publicinformation.ie/body/kerry-county-council",
       "path": "bodies/kerry-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/kerry-county-council.csv",
-      "row_count": 2545,
-      "sha256": "84648f569d2097bbb9003fd35c41c96038d0b3fda76d9f00d00355af20646d19"
+      "row_count": 2603,
+      "sha256": "9ad69428572f05d05b723380dc68c88101dfad36a1a70935982c8c21ca6788a3"
     },
     {
       "kind": "body",
@@ -56,8 +88,32 @@
       "public_body": "https://data.publicinformation.ie/body/kilkenny-county-council",
       "path": "bodies/kilkenny-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/kilkenny-county-council.csv",
-      "row_count": 1038,
-      "sha256": "7e5f01ca1645445284924d834845e4ec8129be407703c2383eab192aa2fa3206"
+      "row_count": 1040,
+      "sha256": "9d1450d9c012fee7dbbbdfe06a4559ace93dd73e517ae1fd93f3e863a7b98715"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/laois-county-council",
+      "path": "bodies/laois-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/laois-county-council.csv",
+      "row_count": 280,
+      "sha256": "ccc201f5bd6939f8a3c0d3fb0310eac039aafdd18ae57d8f11cdbe4b1dffed66"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/limerick-city-and-county-council",
+      "path": "bodies/limerick-city-and-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/limerick-city-and-county-council.csv",
+      "row_count": 674,
+      "sha256": "b88643ff905f3b5f6bf84137147145b38cb22c2f96dab2e673502eac0ab3981a"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/longford-county-council",
+      "path": "bodies/longford-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/longford-county-council.csv",
+      "row_count": 178,
+      "sha256": "5926d8349399126d5c3e78453a79bd502cedd2e457ecff5edbb859f1fc435ff0"
     },
     {
       "kind": "body",
@@ -72,16 +128,16 @@
       "public_body": "https://data.publicinformation.ie/body/mayo-county-council",
       "path": "bodies/mayo-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/mayo-county-council.csv",
-      "row_count": 1227,
-      "sha256": "faced1cfb25919ba40d25456d5b51ded911413f4ead03ad46b1c2bd27f929607"
+      "row_count": 2897,
+      "sha256": "a70e800580044fe38811b680742f18fe183292ab17be9e5f44f73a89e4bf4f0c"
     },
     {
       "kind": "body",
       "public_body": "https://data.publicinformation.ie/body/meath-county-council",
       "path": "bodies/meath-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/meath-county-council.csv",
-      "row_count": 5167,
-      "sha256": "dfe6eefaf431f599f74a3595e30a040818e399ad22bf22001e504966084b44d1"
+      "row_count": 5248,
+      "sha256": "c8e0ad74ca6f15b8f63eb83814617a58be20ba9718c62e2e75c783e1417e5f51"
     },
     {
       "kind": "body",
@@ -96,8 +152,8 @@
       "public_body": "https://data.publicinformation.ie/body/offaly-county-council",
       "path": "bodies/offaly-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/offaly-county-council.csv",
-      "row_count": 63,
-      "sha256": "8fa0224d1901ad76da568bfa1af9c1f2d189f1a263096acd959a91aabbeccf65"
+      "row_count": 366,
+      "sha256": "bf563433dd6fbccd3099de79cd3e6cf0383e39a2c7383beff4d21be37aa92718"
     },
     {
       "kind": "body",
@@ -109,19 +165,59 @@
     },
     {
       "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/sligo-county-council",
+      "path": "bodies/sligo-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/sligo-county-council.csv",
+      "row_count": 11490,
+      "sha256": "11639470d767e7e06f84bb6e5152b6e1a0c97c8e83b3a5329c534866ff56a854"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/south-dublin-county-council",
+      "path": "bodies/south-dublin-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/south-dublin-county-council.csv",
+      "row_count": 1851,
+      "sha256": "85ac0c1dc6e949467ace61dfbeedf9d709ba019b28b4bce1406a4e8c70edba14"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/tipperary-county-council",
+      "path": "bodies/tipperary-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/tipperary-county-council.csv",
+      "row_count": 1964,
+      "sha256": "5cbe070dd9a02026fc08a86a2bd5fcaaa4e8ced4db42d74b85f379eb5b6f0529"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/waterford-city-and-county-council",
+      "path": "bodies/waterford-city-and-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/waterford-city-and-county-council.csv",
+      "row_count": 1076,
+      "sha256": "5415a2492a64e01f42991b2ba05ae1919bb912cffc873f95c2cb153c282ba691"
+    },
+    {
+      "kind": "body",
+      "public_body": "https://data.publicinformation.ie/body/westmeath-county-council",
+      "path": "bodies/westmeath-county-council.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/bodies/westmeath-county-council.csv",
+      "row_count": 981,
+      "sha256": "5d79a2d7aaa41db9162208eacc56b9e2bdf7a0aef21f66cc9717827f499d2fd6"
+    },
+    {
+      "kind": "body",
       "public_body": "https://data.publicinformation.ie/body/wexford-county-council",
       "path": "bodies/wexford-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/wexford-county-council.csv",
-      "row_count": 7,
-      "sha256": "d73cade25e44f6e32db56eeee3c09c20bb0557802caed7c85ed20b60873c7cb8"
+      "row_count": 3562,
+      "sha256": "0b4110078e7af6bf352d1fc679328f2075490240c96e02df9b03ece822a97442"
     },
     {
       "kind": "body",
       "public_body": "https://data.publicinformation.ie/body/wicklow-county-council",
       "path": "bodies/wicklow-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/wicklow-county-council.csv",
-      "row_count": 1816,
-      "sha256": "b5cda3d1f06bacc0c9f2924c853b377caefd57e5699c3447f4c16a0f31984b9f"
+      "row_count": 1818,
+      "sha256": "960ab29e6a6dfb3df82983b0f73fee59818f3a3b6745ade9ad741422372e73ce"
     },
     {
       "kind": "municipal_district",
@@ -170,6 +266,60 @@
     },
     {
       "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/laois-county-council",
+      "path": "districts/laois-county-council/borris-in-ossory-mountmellick.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/laois-county-council/borris-in-ossory-mountmellick.csv",
+      "row_count": 79,
+      "sha256": "5d6e620905f74ffd9de0c1304cf7bd018da010b490802004bfdc2ffd02b11f89",
+      "municipal_district": "Borris-in-Ossory-Mountmellick"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/laois-county-council",
+      "path": "districts/laois-county-council/graiguecullen-portarlington.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/laois-county-council/graiguecullen-portarlington.csv",
+      "row_count": 51,
+      "sha256": "7260edfa5200f66b14064acb072551b0f57c188ae772953f942b11ce8cb7115b",
+      "municipal_district": "Graiguecullen-Portarlington"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/laois-county-council",
+      "path": "districts/laois-county-council/portlaoise.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/laois-county-council/portlaoise.csv",
+      "row_count": 46,
+      "sha256": "31c5aadf6195321b3d0a58e03e699c034b2837d35cea31a10e36a087056983a2",
+      "municipal_district": "Portlaoise"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/mayo-county-council",
+      "path": "districts/mayo-county-council/ballina.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/mayo-county-council/ballina.csv",
+      "row_count": 6,
+      "sha256": "eb08f8aa495f57207982f5219ea54265288f0c1759b314e9023452f1aad7a715",
+      "municipal_district": "Ballina"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/mayo-county-council",
+      "path": "districts/mayo-county-council/castlebar.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/mayo-county-council/castlebar.csv",
+      "row_count": 14,
+      "sha256": "0e03e10ed796d458e7bcde10aa8fdcb36d091de2ba509ca702298074b5e9ac27",
+      "municipal_district": "Castlebar"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/mayo-county-council",
+      "path": "districts/mayo-county-council/claremorris-swinford.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/mayo-county-council/claremorris-swinford.csv",
+      "row_count": 3,
+      "sha256": "f4fef699b1cf4fb759e9b9184224546a74b98edd84965982a3fb9152f3a809b1",
+      "municipal_district": "Claremorris-Swinford"
+    },
+    {
+      "kind": "municipal_district",
       "public_body": "https://data.publicinformation.ie/body/meath-county-council",
       "path": "districts/meath-county-council/ashbourne.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/meath-county-council/ashbourne.csv",
@@ -191,8 +341,8 @@
       "public_body": "https://data.publicinformation.ie/body/meath-county-council",
       "path": "districts/meath-county-council/laytown-bettystown.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/meath-county-council/laytown-bettystown.csv",
-      "row_count": 452,
-      "sha256": "59efa76d45a92679fab3ccfa3cf374521607fc8cf5900cf838bf5b6e3e0352ad",
+      "row_count": 454,
+      "sha256": "44e2d8a3ca074c5c72ef382c53522be1153c1057c1d807d00c05b7cd9fbd9e32",
       "municipal_district": "Laytown-Bettystown"
     },
     {
@@ -200,8 +350,8 @@
       "public_body": "https://data.publicinformation.ie/body/meath-county-council",
       "path": "districts/meath-county-council/navan.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/meath-county-council/navan.csv",
-      "row_count": 865,
-      "sha256": "ac2a59318e9c4883719779d882326e68f0f8af24fd80ca46d73865a997668897",
+      "row_count": 877,
+      "sha256": "c079eca51532d87074ce625a92efe698d3ba6f8474d99e797b7d778833bd9d53",
       "municipal_district": "Navan"
     },
     {
@@ -227,9 +377,36 @@
       "public_body": "https://data.publicinformation.ie/body/offaly-county-council",
       "path": "districts/offaly-county-council/edenderry.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/offaly-county-council/edenderry.csv",
-      "row_count": 63,
-      "sha256": "8fa0224d1901ad76da568bfa1af9c1f2d189f1a263096acd959a91aabbeccf65",
+      "row_count": 66,
+      "sha256": "f7633f24dac35d2988673d91cd69b992d342262e568e90698d700d526c60e60b",
       "municipal_district": "Edenderry"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/tipperary-county-council",
+      "path": "districts/tipperary-county-council/clonmel.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/tipperary-county-council/clonmel.csv",
+      "row_count": 5,
+      "sha256": "8b20a601986d4586ba7d1e3c1bc1a99d27802da9ebe69f625d61f2efd3bd7bda",
+      "municipal_district": "Clonmel"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/tipperary-county-council",
+      "path": "districts/tipperary-county-council/nenagh.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/tipperary-county-council/nenagh.csv",
+      "row_count": 6,
+      "sha256": "5a10ca28ceaa45c916c97e54495696eed6524a4dfad384967084262a07a1b548",
+      "municipal_district": "Nenagh"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/westmeath-county-council",
+      "path": "districts/westmeath-county-council/athlone-moate.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/westmeath-county-council/athlone-moate.csv",
+      "row_count": 8,
+      "sha256": "992252968afd75c991441316cf2cb62bc7bce371ab441f0735b3022f8e11adf9",
+      "municipal_district": "Athlone-Moate"
     }
   ]
 }
