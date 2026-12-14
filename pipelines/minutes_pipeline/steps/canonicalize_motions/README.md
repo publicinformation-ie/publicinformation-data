@@ -11,8 +11,9 @@ For each extracted record (each with a `motions` list or `null`):
 3. **Deduplicate** identical motion text within the same meeting.
 4. **Map the status** to the closed set via `map_status` (`CANONICAL_STATUSES`): `carried`, `carried_as_amended`, `not_carried`, `withdrawn`, `deferred`, `not_recorded`. Aliases (`defeated`/`lost` → `not_carried`, `amended` → `carried_as_amended`, …) are normalised.
 5. **Correct motions that were only sent to a committee** (`referrals.py`). Cork City lists motions under "approved the referral to the relevant Committee of the following motions". The council approved the referral and did not decide on the motions, so their status becomes `not_recorded`. A withdrawn motion stays `withdrawn`. `output.json` `metadata.referred_to_committee` has one note per changed motion, with its extracted status.
-6. **Set the meeting type** from `meeting_scope` (`council`, `municipal_district` or `committee`), written by `classify_meeting_scope`. A record without `meeting_scope` falls back to the earlier rule: `municipal_district` when a district is set, else `council`.
-7. **Repair one encoding fault** (`text_repair.py`). Some Sligo pages hold UTF-8 text that was read as Latin-1, so "manager’s" shows as garbled characters. The fault reverses exactly. Text that does not decode is left as it is.
+6. **Read the decision on a staff report** (`staff_reports.py`, Cork City only). "An Chomhairle considered and approved the report … on the following motion" means the motion is `carried`: "An Chomhairle" is the council (ruling of 14 December 2026). A later step in the same item decides instead: sent back or deferred, amended, or withdrawn. If the council only considered or noted the report and took no later step, the status is `not_recorded`. `output.json` `metadata.decided_by_staff_report` has one note per changed motion.
+7. **Set the meeting type** from `meeting_scope` (`council`, `municipal_district` or `committee`), written by `classify_meeting_scope`. A record without `meeting_scope` falls back to the earlier rule: `municipal_district` when a district is set, else `council`.
+8. **Repair one encoding fault** (`text_repair.py`). Some Sligo pages hold UTF-8 text that was read as Latin-1, so "manager’s" shows as garbled characters. The fault reverses exactly. Text that does not decode is left as it is.
 
 ## Fail-closed policy
 

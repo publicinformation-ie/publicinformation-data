@@ -3,7 +3,10 @@ import argparse
 import hashlib
 import io
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 import zipfile
 import xml.etree.ElementTree as ET
 from xml.parsers import expat as pyexpat
@@ -49,7 +52,9 @@ def _cache_path(cache_dir, url, suffix=".pdf"):
 _PDF_MAGIC = b"%PDF-"
 # A .docx is a zip archive; the PK\x03\x04 local-file header opens it.
 _ZIP_MAGIC = b"PK\x03\x04"
-_DOC_SUFFIXES = {"pdf": ".pdf", "docx": ".docx"}
+# An old .doc is an OLE2 compound file, as are other pre-2007 Office files.
+_OLE_MAGIC = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"
+_DOC_SUFFIXES = {"pdf": ".pdf", "docx": ".docx", "doc": ".doc"}
 _W_NS = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 
 
@@ -121,6 +126,40 @@ def extract_docx_text(docx_bytes: bytes) -> str:
     return "\n".join(lines)
 
 
+# textutil prints the instructions of Word fields (links, pictures, page
+# references) in front of the text that the reader sees.
+_FIELD_CODE = re.compile(
+    r'\s*\b(?:(?:HYPERLINK|INCLUDEPICTURE)(?=\s+[\\"])|PAGEREF(?=\s+_))'
+    r'(?:\s+(?:"[^"\n]*"|\\[a-z*]|MERGEFORMAT(?:INET)?\b|_\w+))+')
+
+
+def _strip_field_codes(text: str) -> str:
+    """Text without field instructions, or the marks between table cells."""
+    return _FIELD_CODE.sub("", text).replace("\x07", " ")
+
+
+def extract_doc_text(doc_bytes: bytes) -> str:
+    """Prose text of an old (.doc) Word document: one trimmed line per
+    paragraph or table cell, tabs as spaces. Uses macOS `textutil`, which only
+    reads the text and never runs macros."""
+    textutil = shutil.which("textutil")
+    if textutil is None:
+        raise ValueError("cannot read an old Word document: textutil (macOS) is not installed")
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "minutes.doc"
+        path.write_bytes(doc_bytes)
+        result = subprocess.run(
+            [textutil, "-convert", "txt", "-format", "doc", "-encoding", "UTF-8",
+             "-stdout", str(path)], capture_output=True, timeout=120)
+    text = result.stdout.decode("utf-8", errors="replace")
+    if result.returncode != 0 or not text.strip():
+        detail = result.stderr.decode("utf-8", errors="replace").strip()
+        raise ValueError(f"could not read the old Word document: {detail or 'no text'}")
+    text = _strip_field_codes(text)
+    lines = (re.sub(r"[ \t\xa0]+", " ", ln).strip() for ln in re.split(r"[\n\r\f\u2028\u2029]", text))
+    return "\n".join(ln for ln in lines if ln)
+
+
 def extract_document_text(data: bytes):
     """Return (text, extractor) for a PDF or Word document, chosen by magic bytes."""
     head = data.strip()
@@ -128,12 +167,14 @@ def extract_document_text(data: bytes):
         return extract_text(data)
     if head.startswith(_ZIP_MAGIC):
         return extract_docx_text(data), "docx"
-    raise ValueError("document is neither a PDF nor a DOCX "
-                     "(missing %PDF- or PK zip magic bytes)")
+    if head.startswith(_OLE_MAGIC):
+        return extract_doc_text(data), "doc"
+    raise ValueError("document is neither a PDF nor a DOCX nor a DOC "
+                     "(missing %PDF-, PK zip or OLE2 magic bytes)")
 
 
 def _download(url, cache_dir):
-    """Fetch a PDF or DOCX minutes file, persisting it to the cache so re-runs
+    """Fetch a PDF, DOCX or DOC minutes file, persisting it to the cache so re-runs
     don't re-fetch. The cache entry keeps the document's own suffix.
 
     Fails closed on any other body (e.g. an HTML error page served with a
@@ -150,9 +191,11 @@ def _download(url, cache_dir):
         suffix = _DOC_SUFFIXES["pdf"]
     elif head.startswith(_ZIP_MAGIC):
         suffix = _DOC_SUFFIXES["docx"]
+    elif head.startswith(_OLE_MAGIC):
+        suffix = _DOC_SUFFIXES["doc"]
     else:
-        raise ValueError(f"response from {url} is neither a PDF nor a DOCX "
-                         "(missing %PDF- or PK zip magic bytes)")
+        raise ValueError(f"response from {url} is neither a PDF nor a DOCX nor a DOC "
+                         "(missing %PDF-, PK zip or OLE2 magic bytes)")
     path = _cache_path(cache_dir, url, suffix)
     tmp_path = path.with_suffix(".tmp")
     tmp_path.write_bytes(data)
