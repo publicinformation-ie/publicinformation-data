@@ -260,6 +260,15 @@ documents:
     publisher: "National Transport Authority"
     public_body_id: 1570
 
+  - doc_slug: growing-the-tfi-network-expanding-services-in-2027
+    title: "Growing the TFI Network: Expanding Services in 2027"
+    url: "https://www.nationaltransport.ie/wp-content/uploads/2026/12/Growing-the-TFI-Network-Expanding-Services-in-2027.pdf"
+    policy_id: growing-the-tfi-network-expanding-services-in-2027
+    policy_role: primary
+    publisher: "National Transport Authority"
+    public_body_id: 1570
+    published_date: "2026-12-11"
+
   - doc_slug: national-safety-camera-strategy-2026
     title: "National Safety Camera Strategy"
     url: "https://assets.gov.ie/static/documents/e7c1c875/National_Safety_Camera_Strategy_for_publication.pdf"
