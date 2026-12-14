@@ -89,6 +89,16 @@ def test_malformed_seed_cli_exits_fatal(tmp_path, monkeypatch):
     assert not output_path.exists()
 
 
+def test_committed_research_seed_validates_and_traces_to_report_table_b():
+    pipeline_dir = Path(__file__).parent.parent
+    candidates = load_seed(pipeline_dir / "research_seed.json")
+    assert len(candidates) == 31
+    assert all(c["source_kind"] == "research_seed" for c in candidates)
+    assert all(any("Table B row" in (o.get("note") or "")
+                   for o in c["origins"]) for c in candidates)
+    assert all(c["domain_hint"] == "pesticides-weed-control" for c in candidates)
+
+
 def test_import_seed_carries_enumerated_sources_forward(tmp_path):
     input_data = {"results": [{"source_id": "dept-agri", "listing_url": "https://example.ie"}]}
     output = import_seed(input_data, FIXTURES / "seed_valid.json")

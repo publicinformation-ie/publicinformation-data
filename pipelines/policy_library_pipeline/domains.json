@@ -1,1 +1,951 @@
-[]
+[
+  {
+    "domain_id": "d01-local-government-governance-democracy-and-elections",
+    "title": "Local government governance, democracy and elections",
+    "cofog_codes": [
+      "01.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage",
+      "Department of the Taoiseach",
+      "Local Government Management Agency (LGMA)",
+      "National Oversight and Audit Commission",
+      "Office of the Ombudsman"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d02-national-public-administration-public-service-reform-and-digital-government",
+    "title": "National public administration, public service reform and digital government",
+    "cofog_codes": [
+      "01.1",
+      "01.3"
+    ],
+    "owner_public_body_names": [
+      "Department of the Taoiseach",
+      "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "Office of Government Procurement",
+      "Comptroller and Auditor General"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d03-public-sector-pay-workforce-and-pensions",
+    "title": "Public sector pay, workforce and pensions",
+    "cofog_codes": [
+      "01.3"
+    ],
+    "owner_public_body_names": [
+      "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "Department of Housing, Local Government and Heritage",
+      "Local Government Management Agency (LGMA)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d04-state-statistics-census-and-data-policy",
+    "title": "State statistics, census and data policy",
+    "cofog_codes": [
+      "01.3"
+    ],
+    "owner_public_body_names": [
+      "Central Statistics Office",
+      "Department of the Taoiseach",
+      "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d05-national-budget-taxation-and-public-debt",
+    "title": "National budget, taxation and public debt",
+    "cofog_codes": [
+      "01.1",
+      "01.7"
+    ],
+    "owner_public_body_names": [
+      "Department of Finance",
+      "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "National Treasury Management Agency (NTMA)",
+      "Office of the Revenue Commissioners",
+      "Comptroller and Auditor General",
+      "Irish Fiscal Advisory Council"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d06-local-government-finance-rates-and-centrallocal-funding",
+    "title": "Local government finance, rates and central–local funding",
+    "cofog_codes": [
+      "01.1",
+      "01.8"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage",
+      "Department of Finance",
+      "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "National Oversight and Audit Commission",
+      "Office of the Ombudsman"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d07-foreign-affairs-trade-eu-relations-and-development-aid",
+    "title": "Foreign affairs, trade, EU relations and development aid",
+    "cofog_codes": [
+      "01.1",
+      "01.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Foreign Affairs and Trade",
+      "Department of Enterprise, Tourism and Employment",
+      "Enterprise Ireland",
+      "Tourism Ireland"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d08-defence-defence-forces-and-overseas-peacekeeping",
+    "title": "Defence, Defence Forces and overseas peacekeeping",
+    "cofog_codes": [
+      "02.1",
+      "02.3"
+    ],
+    "owner_public_body_names": [
+      "Department of Defence",
+      "Department of Foreign Affairs and Trade",
+      "Office of the Ombudsman",
+      "Office of the Ombudsman for the Defence Forces",
+      "Army Pensions",
+      "Army Pensions Board"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d09-civil-defence-emergency-management-and-severe-weather",
+    "title": "Civil defence, emergency management and severe weather",
+    "cofog_codes": [
+      "02.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Defence",
+      "Department of Housing, Local Government and Heritage"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d10-policing-and-community-safety",
+    "title": "Policing and community safety",
+    "cofog_codes": [
+      "03.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Justice, Home Affairs and Migration",
+      "An Garda Síochána",
+      "Policing and Community Safety Authority",
+      "Forensic Science Ireland"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d11-fire-services-and-fire-safety",
+    "title": "Fire services and fire safety",
+    "cofog_codes": [
+      "03.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage",
+      "Department of Defence"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d12-courts-legal-aid-and-access-to-justice",
+    "title": "Courts, legal aid and access to justice",
+    "cofog_codes": [
+      "03.3"
+    ],
+    "owner_public_body_names": [
+      "Department of Justice, Home Affairs and Migration",
+      "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "Courts Service",
+      "Legal Aid Board"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d13-prisons-probation-and-parole",
+    "title": "Prisons, probation and parole",
+    "cofog_codes": [
+      "03.4"
+    ],
+    "owner_public_body_names": [
+      "Department of Justice, Home Affairs and Migration",
+      "Irish Prison Service",
+      "Probation Service"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d14-economic-development-enterprise-manufacturing-and-trade",
+    "title": "Economic development, enterprise, manufacturing and trade",
+    "cofog_codes": [
+      "04.1",
+      "04.4"
+    ],
+    "owner_public_body_names": [
+      "Department of Enterprise, Tourism and Employment",
+      "Department of Foreign Affairs and Trade",
+      "Enterprise Ireland",
+      "IDA Ireland",
+      "Competition and Consumer Protection Commission"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d15-employment-rights-workplace-relations-and-labour-affairs",
+    "title": "Employment rights, workplace relations and labour affairs",
+    "cofog_codes": [
+      "04.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Enterprise, Tourism and Employment",
+      "Department of Further and Higher Education, Research, Innovation and Science",
+      "Workplace Relations Commission (WRC)",
+      "Health and Safety Authority"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d16-agriculture-food-and-farm-policy",
+    "title": "Agriculture, food and farm policy",
+    "cofog_codes": [
+      "04.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Agriculture, Food and the Marine",
+      "Department of Health",
+      "Food Safety Authority of Ireland (FSAI)",
+      "Teagasc (The Agriculture and Food Development Authority of Ireland)",
+      "Bord Bia",
+      "An Rialálaí Agraibhia (The Agri Food Regulator)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d17-animal-welfare-dog-control-and-veterinary-services",
+    "title": "Animal welfare, dog control and veterinary services",
+    "cofog_codes": [
+      "04.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Agriculture, Food and the Marine"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d18-forestry-and-afforestation",
+    "title": "Forestry and afforestation",
+    "cofog_codes": [
+      "04.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Agriculture, Food and the Marine",
+      "Department of Climate, Energy and the Environment",
+      "Department of Housing, Local Government and Heritage"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d19-fisheries-aquaculture-and-inland-angling",
+    "title": "Fisheries, aquaculture and inland angling",
+    "cofog_codes": [
+      "04.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Agriculture, Food and the Marine",
+      "Department of Climate, Energy and the Environment",
+      "Bord Iascaigh Mhara",
+      "Sea-Fisheries Protection Authority (SFPA)",
+      "Aquaculture Licences Appeals Board",
+      "Inland Fisheries Ireland"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d20-energy-policy-electricity-renewables-and-grid",
+    "title": "Energy policy, electricity, renewables and grid",
+    "cofog_codes": [
+      "04.3"
+    ],
+    "owner_public_body_names": [
+      "Department of Climate, Energy and the Environment",
+      "Sustainable Energy Authority of Ireland (SEAI)",
+      "Commission for Regulation of Utilities (CRU)",
+      "Maritime Area Regulatory Authority"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d21-fossil-fuels-peat-and-just-transition",
+    "title": "Fossil fuels, peat and just transition",
+    "cofog_codes": [
+      "04.3"
+    ],
+    "owner_public_body_names": [
+      "Department of Climate, Energy and the Environment",
+      "Department of Agriculture, Food and the Marine"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d22-mining-quarries-and-extractive-industry",
+    "title": "Mining, quarries and extractive industry",
+    "cofog_codes": [
+      "04.4"
+    ],
+    "owner_public_body_names": [
+      "Department of Climate, Energy and the Environment",
+      "Environmental Protection Agency  (EPA)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d23-construction-building-standards-and-building-control",
+    "title": "Construction, building standards and building control",
+    "cofog_codes": [
+      "04.4"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage",
+      "Department of Enterprise, Tourism and Employment",
+      "An Coimisiún Pleanála",
+      "Office of the Planning Regulator",
+      "Tailte Éireann",
+      "The Land Development Agency DAC"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d24-road-network-road-maintenance-and-street-lighting",
+    "title": "Road network, road maintenance and street lighting",
+    "cofog_codes": [
+      "04.5",
+      "06.4"
+    ],
+    "owner_public_body_names": [
+      "Department of Transport",
+      "Transport Infrastructure Ireland",
+      "Road Safety Authority"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d25-public-transport-active-travel-and-rural-mobility",
+    "title": "Public transport, active travel and rural mobility",
+    "cofog_codes": [
+      "04.5"
+    ],
+    "owner_public_body_names": [
+      "Department of Transport",
+      "Department of Rural and Community Development and the Gaeltacht",
+      "National Transport Authority (NTA)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d26-rail-and-light-rail",
+    "title": "Rail and light rail",
+    "cofog_codes": [
+      "04.5"
+    ],
+    "owner_public_body_names": [
+      "Department of Transport",
+      "National Transport Authority (NTA)",
+      "Commission for Railway Regulation"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d27-ports-harbours-and-maritime-transport",
+    "title": "Ports, harbours and maritime transport",
+    "cofog_codes": [
+      "04.5"
+    ],
+    "owner_public_body_names": [
+      "Department of Transport",
+      "Department of Climate, Energy and the Environment"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d28-aviation-and-airports",
+    "title": "Aviation and airports",
+    "cofog_codes": [
+      "04.5"
+    ],
+    "owner_public_body_names": [
+      "Department of Transport",
+      "Irish Aviation Authority"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d29-telecommunications-broadband-and-postal-services",
+    "title": "Telecommunications, broadband and postal services",
+    "cofog_codes": [
+      "04.6"
+    ],
+    "owner_public_body_names": [
+      "Department of Culture, Communications and Sport",
+      "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "Commission for Communications Regulation"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d30-tourism-and-hospitality",
+    "title": "Tourism and hospitality",
+    "cofog_codes": [
+      "04.7"
+    ],
+    "owner_public_body_names": [
+      "Department of Enterprise, Tourism and Employment",
+      "Fáilte Ireland",
+      "Tourism Ireland"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d31-retail-town-centres-and-logistics",
+    "title": "Retail, town centres and logistics",
+    "cofog_codes": [
+      "04.7"
+    ],
+    "owner_public_body_names": [
+      "Department of Enterprise, Tourism and Employment",
+      "Competition and Consumer Protection Commission"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d32-urban-regeneration-and-strategic-development-projects",
+    "title": "Urban regeneration and strategic development projects",
+    "cofog_codes": [
+      "04.7"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage",
+      "Department of Rural and Community Development and the Gaeltacht",
+      "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "The Land Development Agency DAC",
+      "Office of the Planning Regulator",
+      "An Coimisiún Pleanála",
+      "Tailte Éireann"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d33-waste-management-circular-economy-and-litter",
+    "title": "Waste management, circular economy and litter",
+    "cofog_codes": [
+      "05.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Climate, Energy and the Environment",
+      "Environmental Protection Agency  (EPA)",
+      "Inland Fisheries Ireland"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d34-water-services-and-water-quality",
+    "title": "Water services and water quality",
+    "cofog_codes": [
+      "05.2",
+      "06.3"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage",
+      "Department of Climate, Energy and the Environment",
+      "Environmental Protection Agency  (EPA)",
+      "Uisce Éireann",
+      "Commission for Regulation of Utilities (CRU)",
+      "Health Service Executive"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d35-air-quality-noise-and-pollution-enforcement",
+    "title": "Air quality, noise and pollution enforcement",
+    "cofog_codes": [
+      "05.3"
+    ],
+    "owner_public_body_names": [
+      "Department of Climate, Energy and the Environment",
+      "Environmental Protection Agency  (EPA)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "pesticides-weed-control",
+    "title": "Pesticides, weed control and chemical safety",
+    "cofog_codes": [
+      "05.3"
+    ],
+    "owner_public_body_names": [
+      "Department of Agriculture, Food and the Marine",
+      "Department of Climate, Energy and the Environment",
+      "Environmental Protection Agency  (EPA)",
+      "Department of Health",
+      "Health Service Executive",
+      "Department of Housing, Local Government and Heritage",
+      "Food Safety Authority of Ireland (FSAI)",
+      "Teagasc (The Agriculture and Food Development Authority of Ireland)",
+      "National Parks and Wildlife Service",
+      "National Pesticides and Drinking Water Action Group"
+    ],
+    "motion_keywords": [
+      "glyphosat",
+      "herbicide",
+      "weedkiller",
+      "pesticide"
+    ]
+  },
+  {
+    "domain_id": "d37-biodiversity-wildlife-landscape-and-hunting",
+    "title": "Biodiversity, wildlife, landscape and hunting",
+    "cofog_codes": [
+      "05.4",
+      "04.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage",
+      "Department of Agriculture, Food and the Marine",
+      "Heritage Council",
+      "Inland Fisheries Ireland",
+      "Waterways Ireland"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d38-climate-action-emissions-reduction-and-adaptation",
+    "title": "Climate action, emissions reduction and adaptation",
+    "cofog_codes": [
+      "05.6",
+      "04.2",
+      "04.3",
+      "04.5",
+      "05.3",
+      "05.4",
+      "06.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Climate, Energy and the Environment",
+      "Sustainable Energy Authority of Ireland (SEAI)",
+      "Environmental Protection Agency  (EPA)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d39-housing-supply-and-affordability",
+    "title": "Housing supply and affordability",
+    "cofog_codes": [
+      "06.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage",
+      "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+      "Department of Finance",
+      "The Land Development Agency DAC",
+      "Housing Finance Agency"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d40-housing-management-maintenance-and-estate-regeneration",
+    "title": "Housing management, maintenance and estate regeneration",
+    "cofog_codes": [
+      "06.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d41-private-rented-sector-tenancy-and-housing-standards",
+    "title": "Private rented sector, tenancy and housing standards",
+    "cofog_codes": [
+      "06.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage",
+      "Residential Tenancies Board (RTB)",
+      "Property Services Regulatory Authority"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d42-homelessness-and-housing-supports",
+    "title": "Homelessness and housing supports",
+    "cofog_codes": [
+      "10.6",
+      "06.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage",
+      "Department of Social Protection",
+      "Health Service Executive",
+      "Approved Housing Bodies Regulatory Authority (AHBRA)",
+      "Residential Tenancies Board (RTB)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d43-community-and-rural-development-local-community-supports",
+    "title": "Community and rural development, local community supports",
+    "cofog_codes": [
+      "06.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Rural and Community Development and the Gaeltacht",
+      "Department of Housing, Local Government and Heritage",
+      "Pobal",
+      "Western Development Commission (WDC)",
+      "Údarás na Gaeltachta",
+      "Charities Regulator",
+      "Water Safety Ireland"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d44-medicines-medical-products-and-health-technology",
+    "title": "Medicines, medical products and health technology",
+    "cofog_codes": [
+      "07.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Health",
+      "Health Service Executive",
+      "Health Products Regulatory Authority (HPRA)",
+      "Health Information and Quality Authority (HIQA)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d45-primary-care-gp-dental-and-community-health-services",
+    "title": "Primary care, GP, dental and community health services",
+    "cofog_codes": [
+      "07.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Health",
+      "Health Service Executive",
+      "Department of Children, Disability and Equality",
+      "Pre-Hospital Emergency Care Council (PHECC)",
+      "Mental Health Commission"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d46-hospital-and-acute-services",
+    "title": "Hospital and acute services",
+    "cofog_codes": [
+      "07.3"
+    ],
+    "owner_public_body_names": [
+      "Department of Health",
+      "Health Service Executive",
+      "National Treatment Purchase Fund",
+      "Health Information and Quality Authority (HIQA)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d47-older-people-residential-care-and-nursing-homes",
+    "title": "Older people, residential care and nursing homes",
+    "cofog_codes": [
+      "07.3"
+    ],
+    "owner_public_body_names": [
+      "Department of Health",
+      "Health Service Executive",
+      "Department of Social Protection",
+      "Department of Children, Disability and Equality",
+      "Health Information and Quality Authority (HIQA)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d48-public-health-health-promotion-and-screening",
+    "title": "Public health, health promotion and screening",
+    "cofog_codes": [
+      "07.4"
+    ],
+    "owner_public_body_names": [
+      "Department of Health",
+      "Health Service Executive",
+      "Health Research Board (HRB)",
+      "Health Information and Quality Authority (HIQA)",
+      "Food Safety Authority of Ireland (FSAI)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d49-sport-leisure-facilities-and-parks",
+    "title": "Sport, leisure facilities and parks",
+    "cofog_codes": [
+      "08.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Culture, Communications and Sport",
+      "Sport Ireland"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d50-arts-and-culture",
+    "title": "Arts and culture",
+    "cofog_codes": [
+      "08.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Culture, Communications and Sport",
+      "The Arts Council (An Chomhairle Ealaíon)",
+      "Fís Éireann/Screen Ireland"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d51-libraries",
+    "title": "Libraries",
+    "cofog_codes": [
+      "08.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Rural and Community Development and the Gaeltacht",
+      "Department of Culture, Communications and Sport"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d52-heritage-museums-and-architectural-conservation",
+    "title": "Heritage, museums and architectural conservation",
+    "cofog_codes": [
+      "08.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage",
+      "Office of Public Works",
+      "Heritage Council"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d53-irish-language-and-gaeltacht-affairs",
+    "title": "Irish language and Gaeltacht affairs",
+    "cofog_codes": [
+      "08.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Rural and Community Development and the Gaeltacht",
+      "Údarás na Gaeltachta"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d54-broadcasting-media-and-publishing",
+    "title": "Broadcasting, media and publishing",
+    "cofog_codes": [
+      "08.3"
+    ],
+    "owner_public_body_names": [
+      "Department of Culture, Communications and Sport",
+      "Coimisiún na Meán",
+      "Fís Éireann/Screen Ireland"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d55-cemeteries-burial-grounds-and-community-facilities",
+    "title": "Cemeteries, burial grounds and community facilities",
+    "cofog_codes": [
+      "08.4"
+    ],
+    "owner_public_body_names": [
+      "Department of Housing, Local Government and Heritage"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d56-early-learning-childcare-and-early-years",
+    "title": "Early learning, childcare and early years",
+    "cofog_codes": [
+      "09.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Children, Disability and Equality",
+      "Department of Education and Youth",
+      "Pobal",
+      "Child and Family Agency (Tusla)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d57-primary-and-post-primary-school-education",
+    "title": "Primary and post-primary school education",
+    "cofog_codes": [
+      "09.1",
+      "09.2"
+    ],
+    "owner_public_body_names": [
+      "Department of Education and Youth",
+      "State Examinations Commission (SEC)",
+      "National Council for Curriculum and Assessment (NCCA)",
+      "National Council for Special Education (NCSE)",
+      "The Teaching Council",
+      "Educational Research Centre (ERC)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d58-further-education-apprenticeships-and-adultcommunity-education",
+    "title": "Further education, apprenticeships and adult/community education",
+    "cofog_codes": [
+      "09.3",
+      "09.5"
+    ],
+    "owner_public_body_names": [
+      "Department of Further and Higher Education, Research, Innovation and Science",
+      "Department of Enterprise, Tourism and Employment",
+      "Quality and Qualifications Ireland",
+      "Skillnet Ireland"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d59-higher-education-and-student-supports",
+    "title": "Higher education and student supports",
+    "cofog_codes": [
+      "09.4"
+    ],
+    "owner_public_body_names": [
+      "Department of Further and Higher Education, Research, Innovation and Science",
+      "Department of Housing, Local Government and Heritage",
+      "Higher Education Authority (HEA)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d60-school-transport-and-school-support-services",
+    "title": "School transport and school support services",
+    "cofog_codes": [
+      "09.6"
+    ],
+    "owner_public_body_names": [
+      "Department of Education and Youth",
+      "Department of Social Protection"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d61-disability-illness-and-carers-income-supports",
+    "title": "Disability, illness and carers' income supports",
+    "cofog_codes": [
+      "10.1"
+    ],
+    "owner_public_body_names": [
+      "Department of Social Protection",
+      "Department of Children, Disability and Equality",
+      "Health Service Executive",
+      "Citizens Information Board",
+      "National Disability Authority"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d62-pensions-older-people-and-survivors-income-supports",
+    "title": "Pensions, older people and survivors' income supports",
+    "cofog_codes": [
+      "10.2",
+      "10.3"
+    ],
+    "owner_public_body_names": [
+      "Department of Social Protection",
+      "Department of Health",
+      "The Pensions Authority",
+      "The Pensions Council",
+      "An tÚdarás Náisiúnta um Uathrollú Coigiltis Scoir (NAERSA)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d63-family-children-and-parenting-income-supports",
+    "title": "Family, children and parenting income supports",
+    "cofog_codes": [
+      "10.4"
+    ],
+    "owner_public_body_names": [
+      "Department of Social Protection",
+      "Department of Children, Disability and Equality",
+      "Citizens Information Board",
+      "Child and Family Agency (Tusla)"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d64-unemployment-supports-activation-and-community-employment",
+    "title": "Unemployment supports, activation and community employment",
+    "cofog_codes": [
+      "10.5"
+    ],
+    "owner_public_body_names": [
+      "Department of Social Protection",
+      "Department of Rural and Community Development and the Gaeltacht",
+      "Pobal"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d65-social-inclusion-poverty-traveller-and-migrant-supports",
+    "title": "Social inclusion, poverty, Traveller and migrant supports",
+    "cofog_codes": [
+      "10.7"
+    ],
+    "owner_public_body_names": [
+      "Department of Rural and Community Development and the Gaeltacht",
+      "Department of Social Protection",
+      "Department of Children, Disability and Equality",
+      "Department of Justice, Home Affairs and Migration",
+      "Irish Human Rights and Equality Commission",
+      "National Disability Authority",
+      "Adoption Authority of Ireland (AAI)",
+      "Pobal",
+      "Health Service Executive"
+    ],
+    "motion_keywords": []
+  },
+  {
+    "domain_id": "d66-research-development-and-innovation-rd-funding",
+    "title": "Research, development and innovation (R&D) funding",
+    "cofog_codes": [
+      "01.4",
+      "01.5",
+      "02.4",
+      "03.5",
+      "04.8",
+      "05.5",
+      "06.5",
+      "07.5",
+      "08.5",
+      "09.7",
+      "10.8"
+    ],
+    "owner_public_body_names": [
+      "Department of Further and Higher Education, Research, Innovation and Science",
+      "Taighde Éireann (Research Ireland)",
+      "Health Research Board (HRB)"
+    ],
+    "motion_keywords": []
+  }
+]

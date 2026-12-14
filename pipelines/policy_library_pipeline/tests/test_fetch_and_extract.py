@@ -42,6 +42,14 @@ def test_validate_sources_accepts_schema_and_rejects_malformed():
         validate_sources({"sources": [{"source_id": "missing-url"}]})
 
 
+def test_committed_sources_json_validates():
+    import json
+    pipeline_dir = Path(__file__).parent.parent
+    rows = validate_sources(json.loads((pipeline_dir / "sources.json").read_text()))
+    assert len(rows) == 13
+    assert all(row["listing_url"].startswith("http") for row in rows)
+
+
 def test_enumerate_sources_resolves_body_and_records_unresolved_error():
     sources = [
         _source(),
