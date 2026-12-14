@@ -27,3 +27,8 @@
   four glyphosate/herbicide keyword matches and one unrelated motion.
 - `mini_documents.yml` + `input_plans_fixture.md` — mini existing
   inventories for `normalize_candidates` tests.
+- `heritage_council_publications.html` — trimmed copy of the real Heritage
+  Council publications listing page captured on 2026-12-14 from
+  `https://www.heritagecouncil.ie/publications` (main region preserved).
+  Used to pin non-gov.ie facet/year-link exclusion and surrounding-heading
+  titles for image-only PDF links.

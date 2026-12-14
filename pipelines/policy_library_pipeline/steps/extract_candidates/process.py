@@ -21,6 +21,16 @@ _MONTHS = {
 }
 _DATE_RE = re.compile(r"^(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})\b")
 _DOC_EXTENSIONS = (".pdf", ".doc", ".docx")
+_FACET_SEGMENTS = {"year", "category", "categories", "tag", "tags",
+                   "page", "author", "search"}
+_NON_DOCUMENT_SLUG_PREFIXES = ("question-from-deputy-",)
+_GENERIC_TITLES = {"download", "download pdf", "download file", "view",
+                   "view pdf", "pdf", "read more", "read document", "more"}
+_DOWNLOAD_SIZE_RE = re.compile(r"^download[\s\xa0]+[\d.,]+\s*(?:kb|mb)\b", re.I)
+_ALT_TITLE_PREFIXES = (
+    "front cover of report", "report cover", "cover of guidance document",
+    "front cover of",
+)
 
 
 def _error(error_type, message, context):
@@ -51,16 +61,97 @@ def _parse_listing_date(text: str):
 
 def _is_document_link(url: str) -> bool:
     parts = urlsplit(url)
+    host = parts.netloc.lower()
     path = parts.path.lower()
     if path.endswith(_DOC_EXTENSIONS):
         return True
     # gov.ie publication item pages are listing documents; press releases,
     # navigation/filter links and pagination are not.
     segments = [s for s in parts.path.rstrip("/").split("/") if s]
-    if "publications" in segments:
-        idx = segments.index("publications")
-        return idx + 1 < len(segments)
+    if "publications" not in segments:
+        return False
+    idx = segments.index("publications")
+    if host == "www.gov.ie" or host.endswith(".gov.ie"):
+        if idx + 1 >= len(segments):
+            return False
+        slug = segments[idx + 1].lower()
+        if slug in _FACET_SEGMENTS or re.fullmatch(r"\d{4}", slug):
+            return False
+        return True
+    # Other hosts: only an exact /publications/<slug> item page, never
+    # facet/category/year/pagination routes or known non-document routes.
+    if idx != len(segments) - 2:
+        return False
+    slug = segments[-1].lower()
+    if slug in _FACET_SEGMENTS or re.fullmatch(r"\d{4}", slug):
+        return False
+    if re.fullmatch(r"p\d+", slug):
+        return False
+    if slug.startswith(_NON_DOCUMENT_SLUG_PREFIXES):
+        return False
+    return True
+
+
+def _collapse(text: str) -> str:
+    return " ".join(text.split())
+
+
+def _is_generic_title(text: str) -> bool:
+    t = _collapse(text).lower()
+    if not t:
+        return True
+    if t in _GENERIC_TITLES:
+        return True
+    if _DOWNLOAD_SIZE_RE.match(t):
+        return True
+    if t.startswith(("download ", "view ")):
+        return True
+    if t.startswith(_ALT_TITLE_PREFIXES):
+        return True
     return False
+
+
+def _nearby_heading(link, allow_previous=True):
+    node = link
+    for _ in range(4):
+        node = node.parent
+        if node is None or getattr(node, "name", None) in ("main", "body", "html", None):
+            break
+        headings = node.find_all(["h1", "h2", "h3", "h4", "h5", "h6"])
+        if len(headings) == 1:
+            return headings[0]
+        if len(headings) > 1:
+            classes = node.get("class") or []
+            if node.name in ("article", "li", "tr") or any(
+                    any(token in cls for token in ("card", "item", "publication"))
+                    for cls in classes):
+                return headings[0]
+            break
+    if allow_previous:
+        return link.find_previous(["h2", "h3", "h4", "h5", "h6"])
+    return None
+
+
+def _link_title(link):
+    raw = _collapse(link.get_text(" ", strip=True))
+    if raw and not _is_generic_title(raw):
+        return raw
+    heading = _nearby_heading(
+        link, allow_previous=not _DOWNLOAD_SIZE_RE.match(raw.lower()))
+    if heading is not None:
+        heading_text = _collapse(heading.get_text(" ", strip=True))
+        if heading_text and not _is_generic_title(heading_text):
+            return heading_text
+    for attr in ("aria-label", "title"):
+        value = link.get(attr)
+        if value:
+            attr_text = _collapse(str(value))
+            if attr_text and not _is_generic_title(attr_text):
+                return attr_text
+    lower = raw.lower()
+    if raw and lower not in _GENERIC_TITLES and not _DOWNLOAD_SIZE_RE.match(lower):
+        return raw
+    return None
 
 
 def extract_from_html(html: str, source: dict, accessed_on: str) -> list:
@@ -81,6 +172,8 @@ def extract_from_html(html: str, source: dict, accessed_on: str) -> list:
         found = []
         for region in from_regions:
             for link in region.find_all("a", href=True):
+                if link.find_parent(["header", "nav", "footer"]) is not None:
+                    continue
                 href = link["href"].strip()
                 if not href or href.startswith(("#", "javascript:", "mailto:", "tel:")):
                     continue
@@ -89,7 +182,7 @@ def extract_from_html(html: str, source: dict, accessed_on: str) -> list:
                     continue
                 if not _is_document_link(url):
                     continue
-                title = " ".join(link.get_text(" ", strip=True).split())
+                title = _link_title(link)
                 if not title:
                     continue
                 key_url = normalize_url(url)

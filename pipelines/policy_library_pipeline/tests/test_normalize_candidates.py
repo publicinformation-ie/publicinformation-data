@@ -93,6 +93,21 @@ def test_same_document_from_seed_and_listing_merges_with_two_origins_and_seed_da
     assert summary["by_match_status"]["new"] == 1
 
 
+def test_same_document_with_different_domain_hints_merges_additively_not_conflict():
+    listing = _candidate(domain_hint="transport")
+    seed = _candidate(domain_hint=["pesticides-weed-control", "health"],
+                      origins=[{"source_url": "reports/pilot.md#table-b",
+                                "accessed_on": "2026-12-14", "note": "Table B row B1"}])
+    results, errors, summary = normalize_candidates(
+        [listing, seed], _existing_documents(), _existing_policies(), BODY_CANDIDATES)
+    assert len(results) == 1
+    assert results[0]["match_status"] == "new"
+    assert results[0]["domain_hint"] == [
+        "transport", "pesticides-weed-control", "health"]
+    assert errors == []
+    assert summary["by_match_status"]["conflict"] == 0
+
+
 def test_undated_candidate_keeps_not_stated_evidence():
     results, errors, _ = normalize_candidates(
         [_candidate()], _existing_documents(), _existing_policies(), BODY_CANDIDATES)
