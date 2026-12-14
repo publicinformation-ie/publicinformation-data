@@ -4,6 +4,17 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions corrections] - 2026-12-14
+
+Corrections to published records: no field, vocabulary or `owl:versionInfo` change. The dataset now has 49,157 motions (was 49,248).
+
+### Removed
+- 91 Wicklow motions, `wicklow/2021-05-05/m001` to `m091`. They came from a draft transcript of the ordinary meeting of 10 May 2021, with the wrong date. The official minutes of that meeting hold the same business, including all 85 development plan amendments, and stay published as `wicklow/2021-05-10/...`.
+
+### Changed
+- 10 motions of the Kerry Local Community Safety Partnership were labelled as Corca Dhuibhne district or full council motions. They now have `meeting_type` `committee` and the partnership's name, and their identifiers changed: `kerry/corca-dhuibhne/2026-02-17/...`, `kerry/corca-dhuibhne/2026-04-21/...` and `kerry/2025-12-02/...` are now `kerry/local-community-safety-partnership/<date>/...` with the same motion numbers.
+- 2 Kilkenny Local Community Development Committee motions are from 26 September 2025, not 24 September. `kilkenny/kilkenny-local-community-development-committee/2025-09-24/m001` and `m002` are now `kilkenny/local-community-development-committee/2025-09-26/m001` and `m002`.
+
 ## [motions 12 more councils] - 2026-12-14
 
 Additive content change: no field, vocabulary or `owl:versionInfo` change. No published motion changed or was removed.
