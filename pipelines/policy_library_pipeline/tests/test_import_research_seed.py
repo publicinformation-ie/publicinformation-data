@@ -48,6 +48,13 @@ def test_malformed_seed_raises():
         validate_seed(malformed)
 
 
+def test_seed_domain_hint_may_be_list_for_cross_domain_membership():
+    seed = _seed()
+    seed["candidates"][0]["domain_hint"] = ["pesticides-weed-control", "health"]
+    candidate = validate_seed(seed)[0]
+    assert candidate["domain_hint"] == ["pesticides-weed-control", "health"]
+
+
 def test_seed_date_evidence_consistency_is_enforced():
     seed = _seed()
     seed["candidates"][0]["published_date"] = None
