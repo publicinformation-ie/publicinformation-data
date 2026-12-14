@@ -65,56 +65,73 @@ def _is_document_link(url: str) -> bool:
 
 def extract_from_html(html: str, source: dict, accessed_on: str) -> list:
     soup = BeautifulSoup(html, "html.parser")
-    main = soup.find("main", id="main-content") or soup.find("main")
-    if main is None:
-        raise ValueError("no main listing region (main#main-content or main) found")
+    mains = soup.find_all("main")
+    if mains:
+        regions = mains
+    else:
+        articles = soup.find_all("article")
+        if articles:
+            regions = articles
+        else:
+            raise ValueError("no main/article listing region found")
     listing_url = source["listing_url"]
-    candidates = []
     seen_urls = set()
-    for link in main.find_all("a", href=True):
-        href = link["href"].strip()
-        if not href or href.startswith(("#", "javascript:", "mailto:", "tel:")):
-            continue
-        url = urljoin(listing_url, href)
-        if urlsplit(url).scheme not in ("http", "https"):
-            continue
-        if not _is_document_link(url):
-            continue
-        title = " ".join(link.get_text(" ", strip=True).split())
-        if not title:
-            continue
-        key_url = normalize_url(url)
-        if key_url in seen_urls:
-            continue
-        seen_urls.add(key_url)
-        published_date = None
-        card = link.find_parent("div", class_="gi-card")
-        if card is not None:
-            subheading = card.select_one(".gi-card-subheading")
-            if subheading is not None:
-                published_date = _parse_listing_date(subheading.get_text(" ", strip=True))
-        candidates.append({
-            "candidate_id": candidate_key({"url": url}),
-            "source_kind": "listing",
-            "title_as_listed": title,
-            "url": url,
-            "publisher_name": source["public_body_name"],
-            "published_date": published_date,
-            "date_evidence": "listing" if published_date else "not_stated",
-            "lifecycle_stage": None,
-            "document_type": None,
-            "geographic_scope": None,
-            "origins": [{
-                "source_url": listing_url,
-                "accessed_on": accessed_on,
-                "note": None,
-            }],
-            "policy_title": None,
-            "reports_on_candidate": None,
-            "supersedes_candidate": None,
-            "eu_linkage_as_stated": None,
-            "domain_hint": source.get("domain_hint"),
-        })
+
+    def collect(from_regions):
+        found = []
+        for region in from_regions:
+            for link in region.find_all("a", href=True):
+                href = link["href"].strip()
+                if not href or href.startswith(("#", "javascript:", "mailto:", "tel:")):
+                    continue
+                url = urljoin(listing_url, href)
+                if urlsplit(url).scheme not in ("http", "https"):
+                    continue
+                if not _is_document_link(url):
+                    continue
+                title = " ".join(link.get_text(" ", strip=True).split())
+                if not title:
+                    continue
+                key_url = normalize_url(url)
+                if key_url in seen_urls:
+                    continue
+                seen_urls.add(key_url)
+                published_date = None
+                card = link.find_parent("div", class_="gi-card")
+                if card is not None:
+                    subheading = card.select_one(".gi-card-subheading")
+                    if subheading is not None:
+                        published_date = _parse_listing_date(
+                            subheading.get_text(" ", strip=True))
+                found.append({
+                    "candidate_id": candidate_key({"url": url}),
+                    "source_kind": "listing",
+                    "title_as_listed": title,
+                    "url": url,
+                    "publisher_name": source["public_body_name"],
+                    "published_date": published_date,
+                    "date_evidence": "listing" if published_date else "not_stated",
+                    "lifecycle_stage": None,
+                    "document_type": None,
+                    "geographic_scope": None,
+                    "origins": [{
+                        "source_url": listing_url,
+                        "accessed_on": accessed_on,
+                        "note": None,
+                    }],
+                    "policy_title": None,
+                    "reports_on_candidate": None,
+                    "supersedes_candidate": None,
+                    "eu_linkage_as_stated": None,
+                    "domain_hint": source.get("domain_hint"),
+                })
+        return found
+
+    candidates = collect(regions)
+    if not candidates:
+        body = soup.find("body")
+        if body is not None:
+            candidates = collect([body])
     return candidates
 
 
