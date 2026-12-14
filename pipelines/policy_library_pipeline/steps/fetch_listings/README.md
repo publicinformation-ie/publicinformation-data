@@ -1,10 +1,13 @@
 # fetch_listings
 
-Fetches each enumerated source's `listing_url` with `urllib` (descriptive
-User-Agent, 30 s timeout) and caches the response HTML at
-`cache/<source_id>.html`; the normalised URL hash (`url_hash`) is recorded
-in the output row. A source that fails to fetch records `fetch_ok: false`,
-a `FetchFailed` entry in `errors.json` (with `source_id`, `listing_url`,
+Fetches each enumerated source's `listing_url` with `urllib` (30 s
+timeout) and caches the response HTML at `cache/<source_id>.html`; the
+normalised URL hash (`url_hash`) is recorded in the output row. The
+User-Agent is browser-compatible and descriptive
+(`Mozilla/5.0 (compatible; PublicInformationPolicyLibrary/0.1;
++https://data.publicinformation.ie)`) because gov.ie returns 403 to a bare
+bot User-Agent. A source that fails to fetch records `fetch_ok: false`, a
+`FetchFailed` entry in `errors.json` (with `source_id`, `listing_url`,
 error), and the run continues with the remaining sources.
 
 The step carries `seed_candidates` from its predecessor output forward so
