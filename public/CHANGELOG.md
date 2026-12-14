@@ -4,6 +4,18 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions Cork City staff reports] - 2026-12-14
+
+Content change: no field, vocabulary or `owl:versionInfo` change. No identifier changed and no motion was removed. The dataset now has 50,465 motions (was 49,157).
+
+Cork City's minutes often record that the council ("An Chomhairle") "considered and approved the report" of a director on a motion. These motions now have the status `carried`. If the council then sent the motion back, amended it or withdrew it, that later step gives the status.
+
+### Added
+- 1,308 Cork City motions with a staff report, which were held back until this rule was decided.
+
+### Changed
+- The status of 784 published Cork City motions: 754 from `not_recorded` to `carried`, 21 from `not_carried` to `carried`, and 9 from `not_recorded` to `deferred`.
+
 ## [motions corrections] - 2026-12-14
 
 Corrections to published records: no field, vocabulary or `owl:versionInfo` change. The dataset now has 49,157 motions (was 49,248).
