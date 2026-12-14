@@ -1,0 +1,686 @@
+{
+  "candidates": [
+    {
+      "title_as_listed": "National Action Plan for the Sustainable Use of Pesticides 2013 (cover)",
+      "url": "http://www.pcs.agriculture.gov.ie/media/pesticides/content/sud/National%20Action%20Plan%20for%20the%20sustainable%20use%20of%20pesticides.pdf",
+      "publisher_name": "Department of Agriculture, Food and the Marine",
+      "published_date": null,
+      "date_evidence": "not_stated",
+      "lifecycle_stage": "framework",
+      "document_type": "policy",
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B1; publisher as reported: Pesticide Registration and Control Division, Department of Agriculture, Food and the Marine (as printed on cover); date evidence: 2013 stated on cover; day/month not stated; PDF metadata unreliable (file recreated 2019)"
+        }
+      ],
+      "policy_title": "National Action Plan for the Sustainable Use of Pesticides (Ireland)",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Directive 2009/128/EC (\"the Sustainable Use Directive\") transposed by Statutory Instrument No. 155 of 2012; Article 4 requires Member States to establish a National Action Plan; EU \"Pesticide Package\" (Regulation (EC) No 1107/2009, Regulation (EC) No 1185/2009, Directive 2009/128/EC); Water Framework Directive",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Irish National Action Plan for the Sustainable Use of Pesticides (Plant Protection Products), February 2019 (cover); DAFM PCS link labels it \"Irish National Action Plan for the Sustainable Use of Pesticides - February 2019\"; also circulated as Review of Irish National Action Plan for the Sustainable Use of Pesticides (Plant Protection Products), February 2019",
+      "url": "https://www.pcs.agriculture.gov.ie/media/pesticides/content/sud/Irish%20National%20Action%20Plan%20for%20the%20Sustainable%20Use%20of%20Pesticides%20-%20February%202019.pdf",
+      "publisher_name": "Department of Agriculture, Food and the Marine",
+      "published_date": null,
+      "date_evidence": "not_stated",
+      "lifecycle_stage": "review",
+      "document_type": "policy",
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B2; publisher as reported: Department of Agriculture, Food and the Marine (DAFM), Pesticide Registration and Control Divisions; date evidence: February 2019 stated on cover; executive summary refers to \"This review (2018)\"; PDF creation metadata 23 May 2019; secondary URLs: https://www.pcs.agriculture.gov.ie/sud/"
+        }
+      ],
+      "policy_title": "National Action Plan for the Sustainable Use of Pesticides (Ireland)",
+      "reports_on_candidate": "4dc3b0b43ea66fdd1b9dc9dd451c4fbe9bebd3d230a1aefc992f2790c7829758",
+      "supersedes_candidate": "4dc3b0b43ea66fdd1b9dc9dd451c4fbe9bebd3d230a1aefc992f2790c7829758",
+      "eu_linkage_as_stated": "Directive 2009/128/EC and transposition by Statutory Instrument No. 155 of 2012; Regulation (EC) No 1107/2009 (implemented by S.I. No. 159 of 2012); Regulation (EC) No 1185/2009; Directive 2009/127/EC; Regulation (EC) No 396/2005; Birds and Natural Habitats Directives 2009/147/EC and 92/43/EEC; Water Framework Directive 2000/60/EC; no reference to European Green Deal, Farm to Fork, Biodiversity Strategy 2030 or a 50% reduction target found in full-text search",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "National Pesticides and Drinking Water Action Group (NPDWAG) minutes, Backweston AgriLabs Building – 29 May 2024",
+      "url": "https://www.pcs.agriculture.gov.ie/media/pesticides/content/sud/wateractiongroup/2024-05-29%20National%20Pesticides%20and%20Drinking%20Water%20Action%20Group%20Meeting%20261124.pdf",
+      "publisher_name": "Department of Agriculture, Food and the Marine",
+      "published_date": null,
+      "date_evidence": "not_stated",
+      "lifecycle_stage": null,
+      "document_type": null,
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B3; publisher as reported: Department of Agriculture, Food and the Marine (DAFM) (NPDWAG Chair; minutes published on DAFM Pesticides website); date evidence: meeting held 29 May 2024 stated in document header; PDF creation metadata 25 November 2024; publication date not stated; secondary URLs: https://www.pcs.agriculture.gov.ie/sud/waterprotection/nationalpesticidesanddrinkingwateractiongroup/; lifecycle note: supporting record (not a lifecycle stage)"
+        }
+      ],
+      "policy_title": "Sustainable Use of Pesticides / National Action Plan implementation (NPDWAG governance)",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "\"The EU Commission withdrew its proposal for a Sustainable Use Regulation for pesticides on 6 February 2024. DAFM will continue to implement the measures of the existing Sustainable Use Directive (SUD) and will update Ireland's National Action Plan in this area.\" (item 6)",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Ireland's 4th National Biodiversity Action Plan 2023–2030; launched as \"Actions For Nature\" – Ireland's new National Biodiversity Action Plan",
+      "url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/publications/irelands-4th-national-biodiversity-action-plan-20232030/",
+      "publisher_name": "Department of Housing, Local Government and Heritage",
+      "published_date": "2024-01-25",
+      "date_evidence": "seed",
+      "lifecycle_stage": "strategy",
+      "document_type": "plan",
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B4; publisher as reported: National Parks and Wildlife Service (NPWS), Department of Housing, Local Government and Heritage; date evidence: 25 January 2024 — stated on gov.ie publication page and launch press release; PDF metadata creation date 17 May 2024 inconsistent (re-uploaded file); secondary URLs: https://www.npws.ie/sites/default/files/files/4th_National_Biodiversity_Action_Plan.pdf"
+        }
+      ],
+      "policy_title": "National Biodiversity Action Plan 2023–2030",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Action 2B6: \"By 2030, in line with the EU Biodiversity Strategy, the use and risk of pesticides is reduced by 50%\"; \"implement existing and new measures to reduce chemical pesticide use, in line with the EU regulatory framework for pesticides\"; indicator on percentage reduction in use and risk of chemical pesticides and use of hazardous pesticides in line with EU regulatory framework; also refers to 3rd River Basin Management Plan and EU Water Framework Directive in Global Biodiversity Framework target table",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "National Biodiversity Action Plan 2023-2030 Implementation Report 2025 (cover); gov.ie calls it \"2025 Implementation Report – 4th National Biodiversity Action Plan\" and \"2025 Report on Implementation of Ireland's National Biodiversity Action Plan 2023-2030\"",
+      "url": "https://assets.gov.ie/static/documents/971e9d39/2025_Implementation_Report_for_the_National_Biodiversity_Action_Plan_2023-2030.pdf",
+      "publisher_name": "Department of Housing, Local Government and Heritage",
+      "published_date": "2026-02-13",
+      "date_evidence": "seed",
+      "lifecycle_stage": "progress-report",
+      "document_type": "report",
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B5; publisher as reported: National Parks and Wildlife Service, Department of Housing, Local Government and Heritage; date evidence: 13 February 2026 — stated in gov.ie press release and publication page; PDF created 16 January 2026; secondary URLs: https://www.gov.ie/en/department-of-housing-local-government-and-heritage/publications/irelands-4th-national-biodiversity-action-plan-20232030/"
+        }
+      ],
+      "policy_title": "National Biodiversity Action Plan 2023–2030",
+      "reports_on_candidate": "a55179005896644d96768b8a519d2ac3db944ae9609db7babc70dc52b24c7a66",
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Action 2B6 update: \"In line with EU Strategies (Biodiversity/Farm to Fork) work towards a 50% reduction in the use and risk of chemical pesticides by 2030.\" Progress: Target 1 \"has reached the 50% target from the baseline period of 2015-2017. (It is at 55%)\"; Target 2 \"is currently calculated at 24% of the 50% target from the baseline period of 2015-2017\"; status \"On track\"; also states local authorities are reducing pesticide use where possible and exploring non-toxic treatments such as hot water and starch-based foam",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Food Vision 2030 – A World Leader in Sustainable Food Systems",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/policies/food-vision-2030-a-world-leader-in-sustainable-food-systems/",
+      "publisher_name": "Department of Agriculture, Food and the Marine",
+      "published_date": "2021-08-03",
+      "date_evidence": "seed",
+      "lifecycle_stage": "strategy",
+      "document_type": "policy",
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B6; publisher as reported: Department of Agriculture, Food and the Marine (DAFM) (stakeholder committee chaired by Tom Arnold; DAFM secretariat); date evidence: 3 August 2021 — stated in gov.ie press release \"Published on: 3 August 2021\"; secondary URLs: https://assets.gov.ie/static/documents/food-vision-2030-fc705628-d125-42e9-89e0-bca4dd67c49b.pdf"
+        }
+      ],
+      "policy_title": "Agri-food strategy to 2030",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Action 4: \"Ireland will play an active and constructive role in the development of measures to realise the objectives for pesticide use reduction in the EU Biodiversity Strategy 2030 and the Farm to Fork Strategy and in particular, the objective of reducing pesticide use by 50% by 2030.\" Action 5: assessments of Commission proposals and \"continued compliance with the EU Sustainable Use Directive\"; Action 3 on water mentions MCPA and other herbicides and integrated pest management",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Report of the Food Vision 2030 Tillage Group (cover: \"FOOD VISION 2030 TILLAGE GROUP REPORT\", April 2024)",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/final-report-of-the-food-vision-2030-tillage-group/",
+      "publisher_name": "Department of Agriculture, Food and the Marine",
+      "published_date": "2024-05-14",
+      "date_evidence": "seed",
+      "lifecycle_stage": "action-plan",
+      "document_type": "plan",
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B7; publisher as reported: Department of Agriculture, Food and the Marine (DAFM) / Food Vision 2030 Tillage Group; date evidence: \"April 2024\" stated on report cover; gov.ie publication page states \"Published on: 14 May 2024\"; secondary URLs: https://assets.gov.ie/static/documents/final-report-of-the-food-vision-2030-tillage-group.pdf"
+        }
+      ],
+      "policy_title": "Food Vision 2030 — tillage sector implementation",
+      "reports_on_candidate": "dbac1aaadcbf7e2f8bec2b2e85a25db06246f0b35a4d044f4dfe88e4222d4247",
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "\"The European Farm to Fork Strategy set down targets for the reduction in the overall use and risk of PPPs and more hazardous pesticides by 50% by 2030. As part of the Farm to Fork Strategy actions, the Commission published a proposal for a Sustainable Use of Pesticides Regulation (SUR) to replace the existing Directive (SUD) on 22 June 2022. However, this proposal was rejected by the European Parliament and was subsequently withdrawn by the Commission.\"; also lists Regulation (EC) No 1107/2009, Directive 2009/128/EC and Regulation (EC) 396/2005",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "National Irish Organic Strategy 2024 to 2030 (cover); gov.ie press release title \"National Organic Strategy 2024 – 2030\"",
+      "url": "https://assets.gov.ie/static/documents/national-organic-strategy.pdf",
+      "publisher_name": "Department of Agriculture, Food and the Marine",
+      "published_date": "2024-09-18",
+      "date_evidence": "seed",
+      "lifecycle_stage": "strategy",
+      "document_type": "policy",
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B8; publisher as reported: Department of Agriculture, Food and the Marine (DAFM) (Strategy produced by the Organic Strategy Forum); date evidence: launched 18 September 2024 — stated in gov.ie press release \"Published on: 18 September 2024\"; PDF metadata creation 13 September 2024"
+        }
+      ],
+      "policy_title": "Organic farming and food strategy 2024–2030",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Chapter 3 \"Policy Drivers\" includes 3.1 European Green Deal and 3.2 Farm to Fork Strategy; \"Implementation of the Green Deal for agriculture is through the EU's Farm to Fork strategy\"; \"The EU's Farm to Fork strategy sets out the ambition to have 25% of the EU's agricultural land farm organically by 2030.\"; also refers to EU Organic Action Plan and EU organic logo",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "National Strategy for Horticulture 2023-2027",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/national-strategy-horticulture-2023-to-2027/",
+      "publisher_name": "Department of Agriculture, Food and the Marine",
+      "published_date": "2023-06-02",
+      "date_evidence": "seed",
+      "lifecycle_stage": "strategy",
+      "document_type": "policy",
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B9; publisher as reported: Department of Agriculture, Food and the Marine (DAFM); date evidence: 2 June 2023 — stated in gov.ie press release \"Published on: 2 June 2023\", launched at Bloom 2023; secondary URLs: https://assets.gov.ie/static/documents/national-strategy-for-horticulture-2023-2027.pdf"
+        }
+      ],
+      "policy_title": "Horticulture sector strategy 2023–2027",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "No pesticide-specific EU policy linkage found; text refers to European Commission State Aid approval for a scheme; pesticide content notes pressure to reduce chemical pesticide use, need for essential pest control products meeting sustainability requirements, IPM adoption and possible capital scheme realignment for pesticide-use reduction",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "All-Ireland Pollinator Plan 2021–2025",
+      "url": "https://pollinators.ie/wp-content/uploads/2021/03/All-Ireland-Pollinator-Plan-2021-2025-WEB.pdf",
+      "publisher_name": "National Biodiversity Data Centre",
+      "published_date": "2021-03-26",
+      "date_evidence": "seed",
+      "lifecycle_stage": "action-plan",
+      "document_type": "plan",
+      "geographic_scope": null,
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B10; publisher as reported: National Biodiversity Data Centre (NBDC) / All-Ireland Pollinator Plan Steering Group (coordinated by NBDC); launched in Ireland by Ministers under Department of Housing, Local Government and Heritage press release; date evidence: 26 March 2021 — stated in gov.ie press release \"Published on: 26 March 2021\" and \"Today (March 26th 2021), the All-Ireland Pollinator Plan 2021-2025 is being launched\"; all-island cross-border document; includes Northern Ireland and is not Republic-of-Ireland-only"
+        }
+      ],
+      "policy_title": "All-Ireland Pollinator Plan 2021–2025",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Notes \"In 2018, the EU established the EU Pollinators Initiative ... to address the decline of wild pollinators in the EU\"; references EU EIP projects; Objective 1 Target 1.2 encouraging sustainable use of agricultural pesticides; Action 5 (RoI) through the National Action Plan for the Sustainable Use of Pesticides; Action 6 (NI) is UK NAP/DAERA guidance outside ROI scope; Action 7 annual trends in agricultural pesticide use",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "All-Ireland Pollinator Plan 2026-2030",
+      "url": "https://pollinators.ie/wp-content/uploads/2026/07/AIPP-2026-2030-WEB.pdf",
+      "publisher_name": "National Biodiversity Data Centre",
+      "published_date": "2026-07-09",
+      "date_evidence": "seed",
+      "lifecycle_stage": "action-plan",
+      "document_type": "plan",
+      "geographic_scope": null,
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B11; publisher as reported: National Biodiversity Data Centre (NBDC) / All-Ireland Pollinator Plan Steering Group; plan states funding from Department of Agriculture, Food and the Marine, National Parks and Wildlife Service, Government of Ireland Shared Island Fund and Northern Ireland Environment Agency; date evidence: launched 9 July 2026 at National Botanic Gardens, Dublin, by Minister for Nature, Heritage and Biodiversity Christopher O'Sullivan TD and Northern Ireland Minister Andrew Muir — NBDC/AIPP official launch page; plan PDF metadata 30 June 2026; no gov.ie press release located; secondary URLs: https://pollinators.ie/newaipp2026-2030/; all-island cross-border document; includes Northern Ireland and is not Republic-of-Ireland-only"
+        }
+      ],
+      "policy_title": "All-Ireland Pollinator Plan 2026–2030",
+      "reports_on_candidate": "b2716694b807a99bde80fcb0464eb2a12c166a862bb046e1c656ae301b0965a1",
+      "supersedes_candidate": "b2716694b807a99bde80fcb0464eb2a12c166a862bb046e1c656ae301b0965a1",
+      "eu_linkage_as_stated": "\"Delivery of the All-Ireland Pollinator Plan is embedded within Ireland's 4th National Biodiversity Action Plan (NBAP) 2023-2030. Most significant is the EU Nature Restoration Law, which was passed in 2024. Article 10 of the new Regulation places a duty on EU Member States to restore pollinator populations.\"; also cites Northern Ireland's Environmental Improvement Plan and forthcoming NI Nature Recovery Strategy (outside ROI-only scope); on pesticides: reduction in pesticide use recognised as key action for bodies with significant landholdings; local communities choosing to go \"pesticide-free\" recognised; refers to annual local-authority reporting on AIPP actions",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "CAP Strategic Plan 2023-2027 Summary Ireland (summary); full plan Ireland – CAP Strategic Plan 2023-2027 (CCI 2023IE06AFSP001)",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/the-cap-strategic-plan-2023-2027/",
+      "publisher_name": "Department of Agriculture, Food and the Marine",
+      "published_date": "2022-10-04",
+      "date_evidence": "seed",
+      "lifecycle_stage": "investment-plan",
+      "document_type": "plan",
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B12; publisher as reported: Department of Agriculture, Food and the Marine (DAFM); date evidence: Summary dated \"November 2022\" on cover; gov.ie approval press release \"Published on: 4 October 2022\"; press release states draft CSP adopted by European Commission 31 August 2022, Government approval 4 October 2022, implementation from 1 January 2023; Sixth Amendment text reports Commission decision date 24 February 2026, report generated 26 February 2026; secondary URLs: https://assets.gov.ie/243377/92dce3ee-f19e-4645-b58a-9ece0287e41b.pdf; https://assets.gov.ie/285103/9698ce87-5f01-48c2-99e7-2c9613f982f7.pdf"
+        }
+      ],
+      "policy_title": "Common Agricultural Policy Strategic Plan 2023–2027 (Ireland)",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "gov.ie press release: \"Under the CAP Strategic Plan Regulation 2115/2021, in addition to approval from the European Commission, Member States are required to carry out a Strategic Environmental Assessment ...\"; summary cover \"Funded by the European Union\"; GAEC 4 prohibits chemical fertilizers and pesticides within 3 metres of a watercourse; result indicator R.24 \"Sustainable and reduced use of pesticides\" total target value 7.45%; AECM and Organic Farming Scheme contributions stated in Sixth Amendment",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Public consultation on the EU Commissions proposal for a Sustainable Use of Pesticides Regulation (gov.ie consultation page)",
+      "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/consultations/public-consultation-on-the-eu-commissions-proposal-for-a-sustainable-use-of-pesticides-regulation/",
+      "publisher_name": "Department of Agriculture, Food and the Marine",
+      "published_date": "2022-11-04",
+      "date_evidence": "seed",
+      "lifecycle_stage": null,
+      "document_type": null,
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B13; publisher as reported: Department of Agriculture, Food and the Marine (DAFM); date evidence: gov.ie page: \"Published on: 4 November 2022\"; \"Open for submissions from: 4 November 2022\"; \"Submissions closed: 24 February 2023\"; \"Last updated on: 12 April 2025\"; secondary URLs: https://assets.gov.ie/static/documents/public-consultation-on-the-eu-commissions-proposal-for-a-sustainable-use-of-pesticides.pdf; lifecycle note: supporting record (consultation, not a lifecycle stage)"
+        }
+      ],
+      "policy_title": "EU Sustainable Use of Pesticides Regulation proposal — Irish public consultation",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Consultation on \"the European Commission's proposed Sustainable Use of Pesticides Regulation (SUR) to replace the existing Sustainable Use Directive (SUD)\"; states Farm to Fork targets: Target 1 reduce 50% use and risk of chemical pesticides by 2030 (baseline 2015–2017 under proposed SUR); Target 2 reduce 50% use of more hazardous pesticides by 2030; proposed SUR would require new Irish NAP with national reduction targets, NAP updated every 3 years, annual progress and implementation report, binding IPM crop-specific rules, sensitive-area restrictions, independent advisors, electronic IPM/PPP registers and central electronic register of pesticide application equipment",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Joint Position Paper: Pesticides in Drinking Water, September 2019",
+      "url": "https://www.epa.ie/publications/compliance--enforcement/drinking-water/advice--guidance/EPA_HSE_JPP_Pesticides_DrinkingWater---FINAL.pdf",
+      "publisher_name": "Health Service Executive",
+      "published_date": null,
+      "date_evidence": "not_stated",
+      "lifecycle_stage": null,
+      "document_type": null,
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B14; publisher as reported: Health Service Executive (HSE) and Environmental Protection Agency (EPA); date evidence: \"September 2019\" stated on cover; PDF creation metadata 10 September 2019; lifecycle note: supporting record (joint agency position paper, not a lifecycle stage)"
+        }
+      ],
+      "policy_title": "Pesticides in drinking water — joint agency position",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": null,
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Glyphosate (consumer advice page)",
+      "url": "https://www.fsai.ie/consumer-advice/food-safety-and-hygiene/chemicals-in-food/glyphosate",
+      "publisher_name": "Food Safety Authority of Ireland",
+      "published_date": null,
+      "date_evidence": "not_stated",
+      "lifecycle_stage": null,
+      "document_type": null,
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B15; publisher as reported: Food Safety Authority of Ireland (FSAI); date evidence: date not stated on page; lifecycle note: supporting record (official agency information page, not a lifecycle stage)"
+        }
+      ],
+      "policy_title": "Food safety information on glyphosate (not a policy or plan)",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "States that following assessments by EU Member State competent authorities and EFSA between 2019 and 2023 \"there is currently no scientific or legal justification for a ban on glyphosate\", leading to renewal of EU approval until 15 December 2033; EFSA 2023 peer review did not identify critical areas of concern; routine monitoring of glyphosate and other pesticides in food in Ireland is under the Multi-Annual National Control Plan for Pesticide Residues implemented by DAFM, with results in DAFM annual reports",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Regional Spatial & Economic Strategy 2019–2031",
+      "url": "https://www.emra.ie/rses-download/EMRA-RSES.pdf",
+      "publisher_name": "Eastern and Midland Regional Assembly",
+      "published_date": "2019-06-28",
+      "date_evidence": "seed",
+      "lifecycle_stage": "framework",
+      "document_type": "policy",
+      "geographic_scope": "regional",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B16; publisher as reported: Eastern and Midland Regional Assembly (EMRA); date evidence: 2019; made 28 June 2019 per official EMRA page; cover shows 2019–2031; exact publication day not stated on cover; secondary URLs: https://www.emra.ie/rses/"
+        }
+      ],
+      "policy_title": "Regional Spatial and Economic Strategy for the Eastern and Midland Region",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "EU environmental directives cited (Birds and Habitats Directives, Water Framework Directive, Marine Strategy Framework Directive, Nitrates Directive, SEA/EIA Directives); EU Life Nature and Biodiversity Fund cited as funder of the All-Ireland Pollinator Plan; no explicit EU Green Deal/Farm to Fork/Sustainable Use of Pesticides Directive link found",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Regional Spatial and Economic Strategy 2020–2032",
+      "url": "https://nwra.ie/pdfs/NWRA-RSES-2020-2032.pdf",
+      "publisher_name": "Northern and Western Regional Assembly",
+      "published_date": "2020-01-24",
+      "date_evidence": "seed",
+      "lifecycle_stage": "framework",
+      "document_type": "policy",
+      "geographic_scope": "regional",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B17; publisher as reported: Northern and Western Regional Assembly (NWRA); date evidence: 2020; made 24 January 2020 per official NWRA page and SEA statement; cover shows 2020–2032; secondary URLs: https://www.nwra.ie/rses"
+        }
+      ],
+      "policy_title": "Regional Spatial and Economic Strategy for the Northern and Western Region",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Cites European Green Deal, EU Birds and Habitats Directives and Water Framework Directive; no direct pesticide/SUD citation found",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Regional Spatial & Economic Strategy for the Southern Region 2020–2032",
+      "url": "https://southernassembly.ie/uploads/general-files/Southern%20Regional%20Assembly%20RSES%202020%20High%20Res.pdf",
+      "publisher_name": "Southern Regional Assembly",
+      "published_date": null,
+      "date_evidence": "not_stated",
+      "lifecycle_stage": "framework",
+      "document_type": "policy",
+      "geographic_scope": "regional",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B18; publisher as reported: Southern Regional Assembly (SRA); date evidence: 2020; published January 2020 per official SRA RSES and regional planning pages; cover shows 2020–2032; secondary URLs: https://southernassembly.ie/rses/"
+        }
+      ],
+      "policy_title": "Regional Spatial and Economic Strategy for the Southern Region",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Cites European Green Deal (including Farm to Fork, zero pollution and natural-capital themes), EU Biodiversity Strategy 2020, EU Birds and Habitats Directives and Water Framework Directive",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "County Development Plan 2022–2028 Written Statement",
+      "url": "https://dlrcoco.ie/sites/dlrcoco/files/atoms/files/written_statement.pdf",
+      "publisher_name": "Dún Laoghaire-Rathdown County Council",
+      "published_date": "2022-03-10",
+      "date_evidence": "seed",
+      "lifecycle_stage": "framework",
+      "document_type": "plan",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B19; publisher as reported: Dún Laoghaire-Rathdown County Council; date evidence: Adopted 10 March 2022; came into effect 21 April 2022 per official CDP page and council notice; date not stated on Written Statement cover; secondary URLs: https://www.dlrcoco.ie/county-development-plan/county-development-plan-2022-2028"
+        }
+      ],
+      "policy_title": "Dún Laoghaire-Rathdown County Development Plan 2022–2028",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Cites European Green Deal, EU Biodiversity Strategy for 2030, EU Birds and Habitats Directives and Water Framework Directive; Policy Objective GIB30 does not itself cite the Sustainable Use of Pesticides Directive",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Naas Local Area Plan 2021–2027 (also Plean Ceantair Áitiúil an Nás)",
+      "url": "https://kildarecoco.ie/AllServices/Planning/LocalAreaPlans/CurrentLocalAreaPlans/NaasLocalAreaPlan2021-2027/Naas%20Local%20Area%20Plan%2020212027.pdf",
+      "publisher_name": "Kildare County Council",
+      "published_date": "2021-10-21",
+      "date_evidence": "seed",
+      "lifecycle_stage": "framework",
+      "document_type": "plan",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B20; publisher as reported: Kildare County Council; date evidence: Adopted 21 October 2021; effective 1 December 2021 (stated in plan, PDF p. 2)"
+        }
+      ],
+      "policy_title": "Naas Local Area Plan 2021–2027",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Cites EU SEA and Appropriate Assessment requirements, EU Habitats Directive and Water Framework Directive; Objective NE 4.5 does not expressly cite the Sustainable Use of Pesticides Directive",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Local Authority Climate Action Plan 2024–2029",
+      "url": "https://kildarecoco.ie/AllServices/ClimateAction/KildareCountyCouncilClimateActionPlan2024-2029/LocalAuthorityClimateActionPlan20242029.pdf",
+      "publisher_name": "Kildare County Council",
+      "published_date": "2024-01-18",
+      "date_evidence": "seed",
+      "lifecycle_stage": "action-plan",
+      "document_type": "plan",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B21; publisher as reported: Kildare County Council; date evidence: Published 18 January 2024 per official council news page; date not stated on plan cover; secondary URLs: https://kildarecoco.ie/AllServices/ClimateAction/KildareCountyCouncilClimateActionPlan2024-2029"
+        }
+      ],
+      "policy_title": "Kildare County Council Climate Action Plan 2024–2029",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Cites European Green Deal, Paris Agreement and EU climate/energy targets; actions refer to avoiding effects on European sites; no Sustainable Use of Pesticides Directive citation found in the plan",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Louth County Council Climate Action Plan 2024–2029",
+      "url": "https://www.louthcoco.ie/media/jhmobdhv/louth-county-council-cap-2024-2029-1.pdf",
+      "publisher_name": "Louth County Council",
+      "published_date": "2024-02-19",
+      "date_evidence": "seed",
+      "lifecycle_stage": "action-plan",
+      "document_type": "plan",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B22; publisher as reported: Louth County Council; date evidence: Adopted 19 February 2024 per official CAP page and council minutes; date not stated on cover; secondary URLs: https://www.louthcoco.ie/en/publications/climate-action-plan"
+        }
+      ],
+      "policy_title": "Louth County Council Climate Action Plan 2024–2029",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Cites EU Mission on Adaptation to Climate Change, EU Floods Directive, Water Framework Directive and European sites; no Sustainable Use of Pesticides Directive citation found in the plan",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Leitrim County Council Climate Action Plan 2024–2029",
+      "url": "https://www.leitrim.ie/council/services/environment-climate-action/climate-action/climate-action-plan/leitrim-climate-action-plan-2024-2029.pdf",
+      "publisher_name": "Leitrim County Council",
+      "published_date": "2024-02-19",
+      "date_evidence": "seed",
+      "lifecycle_stage": "action-plan",
+      "document_type": "plan",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B23; publisher as reported: Leitrim County Council; date evidence: Adopted 19 February 2024 by resolution at full plenary Council meeting per official CAP page; date not stated on cover; secondary URLs: https://www.leitrim.ie/council/services/environment-climate-action/climate-action/climate-action-plan"
+        }
+      ],
+      "policy_title": "Leitrim County Council Climate Action Plan 2024–2029",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Cites European Green Deal, EU Habitats Directive, Water Framework Directive and European sites; no Sustainable Use of Pesticides Directive citation found in the plan itself (accompanying Natura Impact Report cites EU Plant Protection Directive 2009/127/EC)",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Galway City Council Local Authority Climate Action Plan 2024–2029",
+      "url": "https://www.galwaycity.ie/services/climate-action/climate-action-plan",
+      "publisher_name": "Galway City Council",
+      "published_date": "2024-02-12",
+      "date_evidence": "seed",
+      "lifecycle_stage": "action-plan",
+      "document_type": "plan",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B24; publisher as reported: Galway City Council; date evidence: Adopted 12 February 2024 per 2024 Annual Report p. 55 and official CAP page (adopted February 2024); date not stated on cover"
+        }
+      ],
+      "policy_title": "Galway City Council Local Authority Climate Action Plan 2024–2029",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Explicitly cites the European Union Sustainable Use of Pesticides Directive 2009/128/EC in Action 45; also cites European Green Deal and European sites",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Galway City Biodiversity Action Plan 2025–2030 (Irish title: Plean Gníomhaíochta Bithéagsúlachta Chathair na Gaillimhe)",
+      "url": "https://galwaycity.ie/sites/default/files/2025-11/Galway%20City%20Council%20Biodiversity%20Action%20Plan%202025-2030.pdf",
+      "publisher_name": "Galway City Council",
+      "published_date": null,
+      "date_evidence": "not_stated",
+      "lifecycle_stage": "action-plan",
+      "document_type": "plan",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B25; publisher as reported: Galway City Council; date evidence: 2025 (cover states plan period 2025–2030; official Biodiversity page lists current plan; exact publication day not stated on cover); secondary URLs: https://www.galwaycity.ie/biodiversity"
+        }
+      ],
+      "policy_title": "Galway City Biodiversity Action Plan 2025–2030",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Cites EU Biodiversity Strategy for 2030, EU Birds and Habitats Directives, EU Water Framework Directive, EU Nature Restoration Law, EU Soil Strategy and other EU frameworks; Action 1.4 expressly cites Habitats Directive, Sustainable Use of Pesticides and Water Framework Directive",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Kilkenny Biodiversity Action Plan 2025–2030",
+      "url": "https://kilkennycoco.ie/eng/publications/council_publications/kilkenny-biodiversity-action-plan-2025-2030.pdf",
+      "publisher_name": "Kilkenny County Council",
+      "published_date": null,
+      "date_evidence": "not_stated",
+      "lifecycle_stage": "action-plan",
+      "document_type": "plan",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B26; publisher as reported: Kilkenny County Council; date evidence: 2025; adopted May 2025 and launched August 2025 per 2025 Annual Report; cover states 2025–2030; secondary URLs: https://www.kilkennycoco.ie/eng/publications/council_publications/kilkenny-biodiversity-action-plan-2025-2030.html"
+        }
+      ],
+      "policy_title": "Kilkenny Biodiversity Action Plan 2025–2030",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Cites EU Biodiversity Strategy for 2030 and EU Nature Restoration Law (passed European Parliament June 2024); national NBAP 2023–2030",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "County Monaghan Biodiversity Action Plan 2026–2031",
+      "url": "https://monaghan.ie/wp-content/uploads/2026/09/County-Monaghan-Biodiversity-Action-Plan-2026-2031.pdf",
+      "publisher_name": "Monaghan County Council",
+      "published_date": "2026-09-01",
+      "date_evidence": "seed",
+      "lifecycle_stage": "action-plan",
+      "document_type": "plan",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B27; publisher as reported: Monaghan County Council; date evidence: 2026; launched 1 September 2026 per official launch/Biodiversity Action Plans page; cover states 2026–2031; secondary URLs: https://monaghan.ie/biodiversity/biodiversity-action-plans"
+        }
+      ],
+      "policy_title": "Monaghan County Council Biodiversity Action Plan 2026–2031",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Cites EU Birds and Habitats Directives and EU Nature Restoration Law 2024 as part of European Green Deal and EU Biodiversity Strategy; linked national NBAP actions referenced in action table",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Wicklow County Council Glyphosate Policy (inside title: Policy on the Use of Glyphosate)",
+      "url": "https://www.wicklow.ie/Portals/0/adam/Content/VldsPAyUBEKGdXDQxduTOA/Link/WCC%20Glyphosate%20Policy.pdf",
+      "publisher_name": "Wicklow County Council",
+      "published_date": "2022-07-04",
+      "date_evidence": "seed",
+      "lifecycle_stage": "framework",
+      "document_type": "policy",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B28; publisher as reported: Wicklow County Council; date evidence: July 2022 (cover states \"JULY 2022 FINAL\"); adopted 4 July 2022 (document control sheet and official Council minutes)"
+        }
+      ],
+      "policy_title": "Wicklow County Council Glyphosate Policy",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "No EU instrument cited in the policy; grounded in the All-Ireland Pollinator Plan 2021–2025 and Wicklow CDP context",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Westmeath County Council Rational Use of Pesticides Policy 2023 (listed on Council agenda as Draft Westmeath County Council Rational use of Pesticides Policy 2023)",
+      "url": "https://www.westmeathcoco.ie/en/media/Draft%20Westmeath%20County%20Council%20Rational%20use%20of%20Pesticides%20Policy%202023.pdf",
+      "publisher_name": "Westmeath County Council",
+      "published_date": "2023-07-18",
+      "date_evidence": "seed",
+      "lifecycle_stage": "framework",
+      "document_type": "policy",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B29; publisher as reported: Westmeath County Council; date evidence: Policy document dated 18 July 2023 (cover letter); adopted 24 July 2023 at Council meeting per official minutes; agenda listed it as draft; secondary URLs: https://www.westmeathcoco.ie/en/media/Minutes%20of%20Council%20Meeting%2024.07.2023.pdf"
+        }
+      ],
+      "policy_title": "Westmeath County Council Rational Use of Pesticides Policy 2023",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "Explicitly cites Directive 2009/128/EC (Sustainable Use of Pesticides Directive), DAFM guidance of 8 June 2023 for local authorities, and EU Biodiversity Strategy for 2030; states spraying in public/vulnerable areas without risk assessment may breach EU law",
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Kildare 2025 CAP Implementation Progress Report (as described in note; PDF file name \"2025 KCC CAP Implementation Progress Report for Elected Members Final\")",
+      "url": "https://kildarecoco.ie/media/2025%20KCC%20CAP%20Implementation%20Progress%20Report%20for%20Elected%20Members%20Final.pdf",
+      "publisher_name": "Kildare County Council",
+      "published_date": null,
+      "date_evidence": "not_stated",
+      "lifecycle_stage": "progress-report",
+      "document_type": "report",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B30; publisher as reported: Kildare County Council; date evidence: not stated in notes (described as 2025 report)"
+        }
+      ],
+      "policy_title": "Kildare County Council Climate Action Plan 2024–2029",
+      "reports_on_candidate": "8b674ad01eb627db101e919702114ce29eb91045e34fc1f749b8df79ea0849f6",
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": null,
+      "domain_hint": "pesticides-weed-control"
+    },
+    {
+      "title_as_listed": "Louth 2025 LACAP implementation report (as described in note; PDF file name \"lcc-lacap-action-implementation-reporting-for-elected-members-for-2025-003.pdf\")",
+      "url": "https://www.louthcoco.ie/media/bmaprlxr/lcc-lacap-action-implementation-reporting-for-elected-members-for-2025-003.pdf",
+      "publisher_name": "Louth County Council",
+      "published_date": null,
+      "date_evidence": "not_stated",
+      "lifecycle_stage": "progress-report",
+      "document_type": "report",
+      "geographic_scope": "local",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row B31; publisher as reported: Louth County Council; date evidence: April 2026 reported in note (issued); not verified from document cover in notes"
+        }
+      ],
+      "policy_title": "Louth County Council Climate Action Plan 2024–2029",
+      "reports_on_candidate": "093dc592fc2ecfcf8591a1a0395ff1d66a42622d27623c8ef1b7e9995dd09d28",
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": null,
+      "domain_hint": "pesticides-weed-control"
+    }
+  ]
+}

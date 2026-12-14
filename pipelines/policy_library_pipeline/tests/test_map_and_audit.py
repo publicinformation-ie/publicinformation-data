@@ -65,6 +65,18 @@ def _candidate(**overrides):
     return row
 
 
+def test_committed_domains_json_validates_with_pilot_domain_keywords():
+    import json
+    from pathlib import Path
+    pipeline_dir = Path(__file__).parent.parent
+    domains = validate_domains(json.loads((pipeline_dir / "domains.json").read_text()))
+    assert len(domains) == 66
+    pilot = next(d for d in domains if d["domain_id"] == "pesticides-weed-control")
+    assert pilot["motion_keywords"] == [
+        "glyphosat", "herbicide", "weedkiller", "pesticide"]
+    assert pilot["cofog_codes"] == ["05.3"]
+
+
 def test_validate_domains_rejects_missing_motion_keywords():
     bad = copy.deepcopy(DOMAINS)
     del bad[0]["motion_keywords"]
