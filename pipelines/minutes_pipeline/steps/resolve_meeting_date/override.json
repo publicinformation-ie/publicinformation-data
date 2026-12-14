@@ -152,5 +152,12 @@
     "reason": "heading and file name say 12 October 2020; the link text's 14th September 2020 is wrong",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "file_url": "https://www.kilkennycoco.ie/eng/your_council/lcdc/lcdc-kilkenny-meetings/minutes-of-september-lcdc-meeting.pdf",
+    "meeting_date": "2025-09-26",
+    "reason": "heading says Friday 24th September 2025, but that was a Wednesday; link text says 26th September 2025, a Friday",
+    "source_method": "manual",
+    "overridden": true
   }
 ]
