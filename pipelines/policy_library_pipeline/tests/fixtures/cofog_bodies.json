@@ -1,0 +1,84 @@
+{
+  "results": [
+    {
+      "public_body_id": 1196,
+      "name": "Department of Agriculture, Food and the Marine",
+      "nace_code": "O8413",
+      "nace_class": "8413",
+      "nace_class_name": "Regulation of and contribution to more efficient operation of businesses",
+      "legal_status": "Vote",
+      "aegis": null,
+      "government_department": "Department of Agriculture, Food and the Marine"
+    },
+    {
+      "public_body_id": 1774,
+      "name": "Teagasc (The Agriculture and Food Development Authority of Ireland)",
+      "nace_code": "O8413",
+      "nace_class": "8413",
+      "nace_class_name": "Regulation of and contribution to more efficient operation of businesses",
+      "legal_status": "Non-Commercial Agency under the aegis of Department",
+      "aegis": "Department",
+      "government_department": "Department of Agriculture, Food and the Marine"
+    },
+    {
+      "public_body_id": 2001,
+      "name": "Coillte CGA",
+      "nace_code": "A0210",
+      "nace_class": "0210",
+      "nace_class_name": "Silviculture and other forestry activities",
+      "legal_status": "Commercial Non-Financial Corporation under the aegis of Department",
+      "aegis": "Department",
+      "government_department": "Department of Agriculture, Food and the Marine"
+    },
+    {
+      "public_body_id": 1163,
+      "name": "Cork County Council",
+      "nace_code": "O8411",
+      "nace_class": "8411",
+      "nace_class_name": "General public administration activities",
+      "legal_status": "Non-Commercial Agency under the aegis of Local Government",
+      "aegis": "Local Government",
+      "government_department": "Cork County Council"
+    },
+    {
+      "public_body_id": 1235,
+      "name": "Dublin City Council",
+      "nace_code": "O8411",
+      "nace_class": "8411",
+      "nace_class_name": "General public administration activities",
+      "legal_status": "Non-Commercial Agency under the aegis of Local Government",
+      "aegis": "Local Government",
+      "government_department": "Dublin City Council"
+    },
+    {
+      "public_body_id": 1263,
+      "name": "Environmental Protection Agency  (EPA)",
+      "nace_code": "O8412",
+      "nace_class": "8412",
+      "nace_class_name": "Regulation of the activities of providing health care, education, cultural services and other social services, excluding social security",
+      "legal_status": "Non-Commercial Agency under the aegis of Department",
+      "aegis": "Department",
+      "government_department": "Department of Climate, Energy and the Environment"
+    },
+    {
+      "public_body_id": 1394,
+      "name": "Health Service Executive",
+      "nace_code": "Q8610",
+      "nace_class": "8610",
+      "nace_class_name": "Hospital activities",
+      "legal_status": "Non-Commercial Agency under the aegis of Department",
+      "aegis": "Department",
+      "government_department": "Department of Health"
+    },
+    {
+      "public_body_id": 1854,
+      "name": "Vhi Health Services DAC",
+      "nace_code": "Q8690",
+      "nace_class": "8690",
+      "nace_class_name": "Other human health activities",
+      "legal_status": "Commercial Non-Financial Corporation under the aegis of Department",
+      "aegis": "Department",
+      "government_department": "Department of Health"
+    }
+  ]
+}

@@ -187,6 +187,21 @@ Paid steps: `find_foi_pages_search` (apify), `find_disclosure_pages` (apify), `t
 
 Paid steps: `find_meeting_minutes_pages_search` (apify), `extract_motions` (llm).
 
+### `policy_library_pipeline` (10 steps)
+
+| # | Step |
+|---:|---|
+| 1 | `build_cofog_nace_crosswalk` |
+| 2 | `enumerate_sources` |
+| 3 | `import_research_seed` |
+| 4 | `fetch_listings` |
+| 5 | `extract_candidates` |
+| 6 | `normalize_candidates` |
+| 7 | `map_domains` |
+| 8 | `link_motion_topics` |
+| 9 | `audit_lifecycle` |
+| 10 | `export_inventory` |
+
 ### `spc_pipeline` (8 steps)
 
 | # | Step |
