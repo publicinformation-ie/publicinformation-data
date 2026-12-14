@@ -2,7 +2,7 @@
 
 Ingests Irish local-authority council meeting minutes (MVP: Meath County Council) and extracts the **motions** from each minutes document — a motion being a formal proposal put to a vote. Discovery mirrors the FOI pipeline's shape (authorities → minutes pages → minutes PDFs → text), but motion extraction is **prose**: an LLM reads each document and returns structured JSON, which the pipeline then canonicalises into stable, deduplicated motion records exported under `public/motions/`.
 
-The authoritative step order is defined in [`pipeline.json`](pipeline.json). Steps run sequentially; each writes its output to `steps/<step>/output.json`.
+The authoritative step order is defined in [`pipeline.json`](pipeline.json). Steps run sequentially; each writes its output to `steps/<step>/output.json`. Coverage status, the gap register and the proposed OpenSpec breakdown are in [`STATUS.md`](STATUS.md).
 
 ## Step sequence
 
