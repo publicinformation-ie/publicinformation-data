@@ -23,7 +23,7 @@ MATCH_STATUSES = ("new", "existing_document", "possible_duplicate",
 _NON_CONFLICT_FIELDS = {
     "candidate_id", "candidate_key", "source_kind", "url", "origins",
     "date_evidence", "match_status", "matched_doc_slug", "matched_policy_id",
-    "public_body_id", "public_body_match", "match_score",
+    "public_body_id", "public_body_match", "match_score", "domain_hint",
 }
 
 
@@ -90,6 +90,17 @@ def _distinct(values):
     return out
 
 
+def _domain_hints(candidate: dict) -> list:
+    hint = candidate.get("domain_hint")
+    if hint is None:
+        return []
+    if isinstance(hint, str):
+        return [hint] if hint else []
+    if isinstance(hint, list):
+        return [h for h in hint if isinstance(h, str) and h]
+    return []
+
+
 def _merge_group(group: list) -> tuple:
     base = copy.deepcopy(group[0])
     key = candidate_key(group[0])
@@ -129,6 +140,15 @@ def _merge_group(group: list) -> tuple:
     base["origins"] = origins
     base["source_kind"] = next(
         (c.get("source_kind") for c in group if c.get("source_kind") is not None), None)
+    # Domain hints are additive traversal metadata, not a bibliographic
+    # claim: union all stated hints across merged candidates instead of
+    # treating different hints as a conflict.
+    hints = []
+    for candidate in group:
+        for hint in _domain_hints(candidate):
+            if hint not in hints:
+                hints.append(hint)
+    base["domain_hint"] = hints or None
 
     published_date = base.get("published_date")
     if published_date is None:

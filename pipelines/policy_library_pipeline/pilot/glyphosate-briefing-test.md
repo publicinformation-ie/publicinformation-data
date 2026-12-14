@@ -8,10 +8,12 @@ pipeline already consumes (public-bodies names/directory and
 `minutes_pipeline` motions). Every claim below carries an inventory trace.
 
 **Trace legend:** `D-Bn` is a row in `document_candidates.json` (full
-`candidate_id` in the Appendix); `policy <id>` is a `policy_candidates.json`
-row; `cluster <id>` is a motion cluster in `domain_register.json`
-(`domain_id: pesticides-weed-control`). All documents were accessed
-2026-12-14.
+`candidate_id` in the Appendix), except `D-B16`, which is an
+`existing_document` match recorded in `steps/normalize_candidates/output.json`
+and shown separately in the Appendix; `policy <id>` is a
+`policy_candidates.json` row; `cluster <id>` is a motion cluster in
+`domain_register.json` (`domain_id: pesticides-weed-control`). All
+documents were accessed 2026-12-14.
 
 ## At a glance for the chamber
 
@@ -167,9 +169,11 @@ The domain register records the following canonical public-body owners for
 
 ## 4. Regional and local instruments
 
-The domain holds 15 regional/local records after excluding one
-cross-border record (see Appendix). They are a purposive archetype sample,
-not a census of all 31 authorities.
+The domain holds 16 regional/local seed records: 15 are in
+`document_candidates.json` and the EMRA RSES (`D-B16`) is matched as an
+existing document and therefore not duplicated in the new-candidate
+queue. They are a purposive archetype sample, not a census of all 31
+authorities.
 
 ### Regional spatial and economic strategies
 
@@ -272,7 +276,7 @@ From `steps/audit_lifecycle/output.json` (run/audit date 2026-12-14),
 |---|---|---:|---|
 | framework | present_verified | 8 | 8 owner listing sources |
 | strategy | present_listing | 4 | 8 |
-| action-plan | present_listing | 10 | 8 |
+| action-plan | present_listing | 8 | 8 |
 | investment-plan | present_listing | 1 | 8 |
 | progress-report | present_listing | 3 | 8 |
 | review | present_listing | 1 | 8 |

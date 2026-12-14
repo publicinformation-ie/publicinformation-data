@@ -101,6 +101,13 @@ def test_committed_research_seed_validates_and_traces_to_report_table_b():
     by_title = {c["title_as_listed"]: c for c in candidates}
     assert by_title["Naas Local Area Plan 2021–2027 "
                     "(also Plean Ceantair Áitiúil an Nás)"]["reports_on_candidate"] is not None
+    nap_2019 = next(c for c in candidates
+                    if "Irish National Action Plan" in c["title_as_listed"])
+    assert "15 September 2026" in nap_2019["origins"][0]["note"]
+    nbap_report = next(c for c in candidates
+                       if "Implementation Report 2025" in c["title_as_listed"])
+    assert "24% of the 50% target" in nbap_report["origins"][0]["note"]
+    assert "ambiguous" in nbap_report["origins"][0]["note"]
 
 
 def test_import_seed_carries_enumerated_sources_forward(tmp_path):

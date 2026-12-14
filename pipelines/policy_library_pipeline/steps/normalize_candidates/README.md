@@ -5,7 +5,10 @@ deduplication. All contributing `origins` are kept; stated values are never
 overwritten by nulls; two different stated values for one field mark the
 record `match_status: "conflict"` and add a `CandidateConflict` entry to
 `errors.json` (the record stays in output for inspection/counting but is
-quarantined from canonical exports).
+quarantined from canonical exports). `domain_hint` is additive traversal
+metadata, not a bibliographic conflict field: hints from all merged
+sources are unioned (string → single-element list) so many-to-many domain
+membership survives merging.
 
 Resolves each merged candidate's publisher to `public_body_id` with
 `domain_model.resolve_body` (exact normalised name, then fuzzy match at

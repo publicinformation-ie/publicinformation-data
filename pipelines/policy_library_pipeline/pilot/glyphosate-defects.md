@@ -33,6 +33,8 @@ a defect.
 | D3 | out-of-scope (Ireland-only scope) | Initial seed included the two All-Ireland Pollinator Plans (Table B `B10`, `B11`). The report flags both as all-island, including Northern Ireland, and therefore not Republic-of-Ireland-only; their publisher (National Biodiversity Data Centre) is also not in the 883-body dataset (2 `UnresolvedPublisher` errors). | Removed `B10`/`B11` from the ROI seed, leaving `geographic_scope` non-null for every seed row; re-ran with `--force` (normalize errors down to 0). The plans remain recorded in the research report and are excluded under the Ireland-only scope rule. |
 | D4 | pipeline fetch defect | gov.ie publication listing pages returned HTTP 403 to the bare bot User-Agent, failing 4 department sources. | Changed `fetch_listings` to a browser-compatible descriptive User-Agent (`Mozilla/5.0 (compatible; PublicInformationPolicyLibrary/0.1; ...)`); added a test; re-ran — all 13 sources fetched successfully (0 `FetchFailed`). |
 | D5 | pipeline extraction variance | Regional assembly listing pages put PDFs outside `<main>` or use `<article>` cards; EMRA and NWRA yielded 0 candidates. | Added extraction over all `<main>`/`<article>` regions and a body fallback for PDF links when those regions contain no document-like links; added tests; re-ran — EMRA/NWRA now yield candidates. |
+| D6 | missing-field (evidence) | Briefing evidence caveats for B2/B3 ("only NAP listed on DAFM SUD page in 15 September 2026 Wayback capture"; PCS Cloudflare-blocked) and B5 ("24% of the 50% target" wording ambiguous) were in the report but not in the seed origin notes the briefing cited. | Appended the caveats to the respective `origins[].note` entries in `research_seed.json`; added test assertions; re-ran with `--force`. |
+| D7 | promotion-queue quality defect | Over-broad non-gov.ie `/publications/<slug>` matching admitted Heritage Council year filters, IFI category facets and generic-link PDFs titled `"Download PDF"`/`"Download 97 KB"`/image-alt text into the Tier 0 queue (192/220 listing rows in the earlier run). | Restricted item-page matching to gov.ie hosts or exact non-gov `/publications/<slug>` item routes, rejected facet/category/year/pagination and known non-document routes, skipped header/nav/footer chrome, resolved generic PDF link titles from nearby local headings (skipping unlabelled generic links), and pinned with the real Heritage Council fixture plus generic-link tests. Re-run listing candidates fall from 192 to 125, with no year/category/generic-title rows. |
 
 ## Error triage for `errors.json` (current full run)
 
@@ -80,7 +82,7 @@ a defect.
    |---|---|---:|
    | framework | `present_verified` | 8 |
    | strategy | `present_listing` | 4 |
-   | action-plan | `present_listing` | 10 |
+   | action-plan | `present_listing` | 8 |
    | investment-plan | `present_listing` | 1 |
    | progress-report | `present_listing` | 3 |
    | review | `present_listing` | 1 |

@@ -155,6 +155,41 @@ def test_extraction_falls_back_to_body_pdfs_when_main_has_no_document_links():
     assert candidates[0]["url"] == "https://example.ie/uploads/wordpress-report.pdf"
 
 
+def test_heritage_council_real_page_excludes_year_facets_and_uses_headings_for_image_links():
+    html = (FIXTURES / "heritage_council_publications.html").read_text()
+    source = _source(source_id="heritage", public_body_name="Heritage Council",
+                     listing_url="https://www.heritagecouncil.ie/publications")
+    candidates = extract_from_html(html, source, accessed_on="2026-12-14")
+    assert len(candidates) >= 5
+    assert all(c["url"].lower().endswith(".pdf") for c in candidates)
+    assert not any("/publications/year/" in c["url"] for c in candidates)
+    assert all(not c["title_as_listed"].isdigit() for c in candidates)
+    assert "Climate Action Roadmap 2025" in {c["title_as_listed"] for c in candidates}
+    assert all("Download" not in c["title_as_listed"] for c in candidates)
+
+
+def test_generic_download_link_uses_nearby_heading_and_unlabelled_generic_is_skipped():
+    html = (
+        "<html><body><main>"
+        "<h2>Regional Economic Profile</h2>"
+        "<div class='button'><a href='https://www.nwra.ie/files/profile.pdf'>"
+        "Download PDF</a></div>"
+        "<div class='button'><a href='https://www.nwra.ie/files/orphan.pdf'>"
+        "Download 42 KB</a></div>"
+        "<a href='https://example.ie/publications/categories/angling'>Angling (69)</a>"
+        "<a href='https://about.hse.ie/publications/national-report-2025/'>National Report 2025</a>"
+        "</main></body></html>"
+    )
+    candidates = extract_from_html(html, _source(), accessed_on="2026-12-14")
+    by_url = {c["url"]: c for c in candidates}
+    assert by_url["https://www.nwra.ie/files/profile.pdf"]["title_as_listed"] == \
+        "Regional Economic Profile"
+    assert "https://www.nwra.ie/files/orphan.pdf" not in by_url
+    assert "https://example.ie/publications/categories/angling" not in by_url
+    assert by_url["https://about.hse.ie/publications/national-report-2025/"] \
+        ["title_as_listed"] == "National Report 2025"
+
+
 def test_undated_listing_row_is_not_stated():
     html = (FIXTURES / "gov_ie_transport_undated.html").read_text()
     candidates = extract_from_html(html, _source(), accessed_on="2026-12-14")
