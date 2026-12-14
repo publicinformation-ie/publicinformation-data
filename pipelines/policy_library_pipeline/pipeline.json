@@ -1,0 +1,25 @@
+{
+  "steps": [
+    "build_cofog_nace_crosswalk",
+    "enumerate_sources",
+    "import_research_seed",
+    "fetch_listings",
+    "extract_candidates",
+    "normalize_candidates",
+    "map_domains",
+    "link_motion_topics",
+    "audit_lifecycle",
+    "export_inventory"
+  ],
+  "input_steps": {
+    "enumerate_sources": "build_cofog_nace_crosswalk",
+    "import_research_seed": "enumerate_sources",
+    "fetch_listings": "import_research_seed",
+    "extract_candidates": "fetch_listings",
+    "normalize_candidates": "extract_candidates",
+    "map_domains": "normalize_candidates",
+    "link_motion_topics": "map_domains",
+    "audit_lifecycle": "link_motion_topics",
+    "export_inventory": "audit_lifecycle"
+  }
+}
