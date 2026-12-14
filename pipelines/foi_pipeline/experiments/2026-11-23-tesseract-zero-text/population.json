@@ -1,0 +1,456 @@
+{
+  "generated_at": "2026-11-23T09:06:01.069406+00:00",
+  "steps_dir": "/Volumes/ext/dev/publicinformation/publicinformation-data/pipelines/foi_pipeline/steps",
+  "corpus": {
+    "verify_pdf_records": 1788,
+    "text_layer": {
+      "present": 1761,
+      "zero_both": 17,
+      "unopenable": 8,
+      "zero_pymupdf_only": 2
+    }
+  },
+  "summary": {
+    "zero_text_files": 17,
+    "unopenable_pdfs": 8,
+    "by_stratum": {
+      "in_transform": 3,
+      "excluded_at_verify": 14
+    },
+    "in_transform_with_usable_rows": 2,
+    "in_transform_with_no_cells": 1,
+    "in_transform_mistral_cached": 2
+  },
+  "files": [
+    {
+      "public_body_id": 1089,
+      "name": "Carriglea Cairde Services",
+      "link_text": "Audited Accounts 2025",
+      "file_url": "http://carrigleaservices.com/wp-content/uploads/2026/05/CCS-Final-Accounts-December-2025.pdf",
+      "sha256": "422d9d5188571443c7ed719f9bd1fe4a2db6d79d5713040864b94ce7bdcfb096",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 43,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1089,
+      "name": "Carriglea Cairde Services",
+      "link_text": "Audited Accounts 2024",
+      "file_url": "http://carrigleaservices.com/wp-content/uploads/2025/05/AFS-Signed-Carriglea-Cairde-2024.pdf",
+      "sha256": "2eaf6aecdb185d178f9e690d4edcb54facfeb5c6de0f331aceb087e60378abd6",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 42,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1089,
+      "name": "Carriglea Cairde Services",
+      "link_text": "Audited Accounts 2023",
+      "file_url": "http://carrigleaservices.com/wp-content/uploads/2024/05/CCS-Final-Accounts-2023.pdf",
+      "sha256": "4ccbd22cfa6089afb2f17e678866447e64490f4ec5ca262bc1ed76848fb312cf",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 41,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1089,
+      "name": "Carriglea Cairde Services",
+      "link_text": "Audited Accounts 2021",
+      "file_url": "http://carrigleaservices.com/wp-content/uploads/2022/05/CCS-2021-Final-signed-AFS.pdf",
+      "sha256": "8a042f1334db7cda0a58f53bdf573bc191f17fcd11641e7157a539877e44aa93",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 43,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1089,
+      "name": "Carriglea Cairde Services",
+      "link_text": "Audited Accounts 2020",
+      "file_url": "http://carrigleaservices.com/wp-content/uploads/2021/05/Final-Signed-Accounts-2020.pdf",
+      "sha256": "7ababacffb6d76a2141565650433fad7e694f2380599354265f2666ba7a1f255",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 41,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1208,
+      "name": "Department of Justice, Home Affairs and Migration",
+      "link_text": "View",
+      "file_url": "https://assets.gov.ie/static/documents/non-personal-foi-requests-march-2015.pdf",
+      "sha256": "52a8ed716c276926e44de75f49418b39b23fa13a7ea62572d82a8726080903ae",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 2,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1208,
+      "name": "Department of Justice, Home Affairs and Migration",
+      "link_text": "View",
+      "file_url": "https://assets.gov.ie/static/documents/non-personal-foi-requests-february-2015.pdf",
+      "sha256": "790b51077514a6f25ee4c1f75f788918e9f94cef03c71a900fe6463e7a146877",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 1,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1560,
+      "name": "National Maternity Hospital, Holles St, Dublin",
+      "link_text": "Values",
+      "file_url": "https://nmh.ie/wp-content/uploads/2026/07/scanvisionmission.pdf",
+      "sha256": "3a216f6d1746e2ac48041ac13e6a874874175e671d3cc11d4c068cee4780b0f8",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 1,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1602,
+      "name": "Office of the Information Commissioner",
+      "link_text": "Download",
+      "file_url": "https://assets.oic.ie/media/283683/3d2af356-78e6-4a75-90df-8a8143edba60.pdf",
+      "sha256": "e6ac4c9b9fe460317cd27a66fcc4c6a780ce78f96d0e12439b3a1eeb02b3a038",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 8,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1602,
+      "name": "Office of the Information Commissioner",
+      "link_text": "Download",
+      "file_url": "https://assets.oic.ie/media/283685/40fed23c-1787-4899-a7e7-ddf0d3af460e.pdf",
+      "sha256": "6ff0074452e8880027975f405a96e2054c38e003e99ebb99965312e5574b0db4",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 3,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1602,
+      "name": "Office of the Information Commissioner",
+      "link_text": "Download",
+      "file_url": "https://assets.oic.ie/media/285697/526e42d9-cc19-4dec-b15a-7f70eb0d9551.pdf",
+      "sha256": "14572ca94442c79abca82ac4fe87d8b209ddc8a8139bbc88a804791574272dc6",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 4,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1602,
+      "name": "Office of the Information Commissioner",
+      "link_text": "Download",
+      "file_url": "https://assets.oic.ie/media/285721/51887bec-973c-4431-89fc-a90b3e63ee15.pdf",
+      "sha256": "b54448b965487c5d17499fca032152d0362e784eb730e632dc85b14399e5b53d",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 114,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1602,
+      "name": "Office of the Information Commissioner",
+      "link_text": "Download",
+      "file_url": "https://assets.oic.ie/media/286635/6f2c7071-70a5-47bb-9f82-3463f9d21647.pdf",
+      "sha256": "1af73e2b9e02785ef963b2f81297a774c1b1d47c94d1fe8442c5c3d9350ab116",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 36,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1602,
+      "name": "Office of the Information Commissioner",
+      "link_text": "Download",
+      "file_url": "https://assets.oic.ie/media/285693/62ff0d0b-2213-4327-8653-ea2cdf7ea012.pdf",
+      "sha256": "b6f7cd873992ae71e484c218381668421826d42a02107722842cda1c4e9e6215",
+      "verification_status": "unverified",
+      "verification_signal": null,
+      "excluded": null,
+      "stratum": "excluded_at_verify",
+      "pages": 11,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": false,
+        "row_count": 0,
+        "nonempty_cells": 0,
+        "pdf_extractor": null,
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1200,
+      "name": "Department of Defence",
+      "link_text": "View",
+      "file_url": "https://assets.gov.ie/static/documents/foi-disclosure-log-2017-efec4c68-3b79-4410-9af4-bc13c05f3d86.pdf",
+      "sha256": "cef3dc004d7d89be64158675d59c83952b036514993c6fc654a842e9b01f7cec",
+      "verification_status": "verified",
+      "verification_signal": "url:disclosure log",
+      "excluded": null,
+      "stratum": "in_transform",
+      "pages": 7,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": true,
+        "row_count": 60,
+        "nonempty_cells": 360,
+        "pdf_extractor": "mistral_cache",
+        "mistral_cached": true
+      }
+    },
+    {
+      "public_body_id": 1335,
+      "name": "Fáilte Ireland",
+      "link_text": "Disclosure Log 2024pdf,0.73MB",
+      "file_url": "https://assets-eu-01.kc-usercontent.com:443/5608854e-b2c7-0144-a5f6-88a7e629b0a4/e1a94111-56fd-43da-8326-7c328c24478c/foi-disclosure-log-2024.pdf",
+      "sha256": "458726ea2ee4e5e4a4caa947f6d9d9ba73e84693008a4ea4fd1b862b33379c06",
+      "verification_status": "verified",
+      "verification_signal": "url:disclosure log",
+      "excluded": null,
+      "stratum": "in_transform",
+      "pages": 5,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": true,
+        "row_count": 46,
+        "nonempty_cells": 0,
+        "pdf_extractor": "pdfplumber",
+        "mistral_cached": false
+      }
+    },
+    {
+      "public_body_id": 1470,
+      "name": "Laois County Council",
+      "link_text": "FOI-Disclosure-Log-2023.pdf (pdf, 255.23 KB)",
+      "file_url": "https://laois.ie/sites/default/files/2024-06/FOI-Disclosure-Log-2023.pdf",
+      "sha256": "1fc2839332cbba7c7f9d21db1c91e7dbd306ca1e52ee90d578852c150eeff25c",
+      "verification_status": "verified",
+      "verification_signal": "url:disclosure log",
+      "excluded": null,
+      "stratum": "in_transform",
+      "pages": 1,
+      "pymupdf_chars": 0,
+      "pdfplumber_chars": 0,
+      "text_layer": "zero_both",
+      "current": {
+        "in_transform": true,
+        "row_count": 17,
+        "nonempty_cells": 96,
+        "pdf_extractor": "mistral_cache",
+        "mistral_cached": true
+      }
+    },
+    {
+      "public_body_id": 1159,
+      "name": "Coombe Women and Infants University Hospital",
+      "file_url": "http://www.legislation.gov.uk/ukpga/2000/36/part/II/data.pdf",
+      "error": "EmptyFileError: Cannot open empty stream.",
+      "text_layer": "unopenable"
+    },
+    {
+      "public_body_id": 1159,
+      "name": "Coombe Women and Infants University Hospital",
+      "file_url": "http://www.legislation.gov.uk/ukpga/2000/36/data.pdf",
+      "error": "EmptyFileError: Cannot open empty stream.",
+      "text_layer": "unopenable"
+    },
+    {
+      "public_body_id": 1159,
+      "name": "Coombe Women and Infants University Hospital",
+      "file_url": "http://www.legislation.gov.uk/uksi/2004/3391/made/data.pdf",
+      "error": "EmptyFileError: Cannot open empty stream.",
+      "text_layer": "unopenable"
+    },
+    {
+      "public_body_id": 1159,
+      "name": "Coombe Women and Infants University Hospital",
+      "file_url": "http://www.legislation.gov.uk/uksi/2004/3391/part/3/made/data.pdf",
+      "error": "EmptyFileError: Cannot open empty stream.",
+      "text_layer": "unopenable"
+    },
+    {
+      "public_body_id": 1159,
+      "name": "Coombe Women and Infants University Hospital",
+      "file_url": "https://www.legislation.gov.uk/ukpga/2000/36/contents/data.pdf",
+      "error": "EmptyFileError: Cannot open empty stream.",
+      "text_layer": "unopenable"
+    },
+    {
+      "public_body_id": 1159,
+      "name": "Coombe Women and Infants University Hospital",
+      "file_url": "https://www.legislation.gov.uk/ukpga/2000/36/data.pdf",
+      "error": "EmptyFileError: Cannot open empty stream.",
+      "text_layer": "unopenable"
+    },
+    {
+      "public_body_id": 1159,
+      "name": "Coombe Women and Infants University Hospital",
+      "file_url": "https://www.legislation.gov.uk/uksi/2004/3391/contents/made/data.pdf",
+      "error": "EmptyFileError: Cannot open empty stream.",
+      "text_layer": "unopenable"
+    },
+    {
+      "public_body_id": 1159,
+      "name": "Coombe Women and Infants University Hospital",
+      "file_url": "https://www.legislation.gov.uk/uksi/2004/3391/made/data.pdf",
+      "error": "EmptyFileError: Cannot open empty stream.",
+      "text_layer": "unopenable"
+    }
+  ]
+}

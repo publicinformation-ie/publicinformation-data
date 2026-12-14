@@ -1,0 +1,5 @@
+results/tesseract/
+results/scratch/
+results/page-images/
+results/run_tesseract.log
+__pycache__/
