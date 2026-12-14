@@ -1,5 +1,5 @@
 {
-  "total_motions": 49157,
+  "total_motions": 50465,
   "total_bodies": 27,
   "total_municipal_districts": 20,
   "files": [
@@ -32,8 +32,8 @@
       "public_body": "https://data.publicinformation.ie/body/cork-city-council",
       "path": "bodies/cork-city-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/cork-city-council.csv",
-      "row_count": 5872,
-      "sha256": "4e4bab6fe6bd0f3d4a4d0b250d31496004909c7f12f8cdaa59659a5682e88bb9"
+      "row_count": 7180,
+      "sha256": "9c27d4a6b4ed288cd26c4abd3a6902602b41c6f439e6c9049d27851b8123ee0e"
     },
     {
       "kind": "body",
