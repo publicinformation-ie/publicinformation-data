@@ -41,6 +41,8 @@ def test_input_steps_covers_all_non_first_steps():
 
 def test_committed_input_files_exist_with_base_shape():
     sources = json.loads((PIPELINE_DIR / "sources.json").read_text())
-    assert sources == {"sources": []}
-    assert json.loads((PIPELINE_DIR / "cofog_groups.json").read_text()) == []
-    assert json.loads((PIPELINE_DIR / "domains.json").read_text()) == []
+    assert isinstance(sources, dict) and isinstance(sources.get("sources"), list)
+    cofog_groups = json.loads((PIPELINE_DIR / "cofog_groups.json").read_text())
+    assert isinstance(cofog_groups, list) and len(cofog_groups) >= 1
+    domains = json.loads((PIPELINE_DIR / "domains.json").read_text())
+    assert isinstance(domains, list)

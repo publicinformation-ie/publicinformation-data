@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "cofog_code": "04.2",
+    "cofog_title": "Agriculture, forestry, fishing and hunting",
+    "candidate_nace_classes": ["0162", "0210", "0322", "8413"],
+    "note": "UN COFOG code/title; candidate NACE classes are a hand-authored judgement for Irish candidate-owner discovery. 8413 is coarse (departments/regulators share it), so department/agency sweeps remain authoritative."
+  },
+  {
+    "cofog_code": "05.3",
+    "cofog_title": "Pollution abatement",
+    "candidate_nace_classes": ["3600", "3821", "8411", "8412"],
+    "note": "UN COFOG code/title; candidate NACE classes are a hand-authored judgement. 8411/8412 are coarse at council and central-regulator level; use bodies as candidate owners only."
+  },
+  {
+    "cofog_code": "05.4",
+    "cofog_title": "Protection of biodiversity and landscape",
+    "candidate_nace_classes": ["0210", "0322", "8411", "8412"],
+    "note": "UN COFOG code/title; candidate NACE classes are a hand-authored judgement. Councils (8411) and heritage/environment regulators (8412) are coarse; agencies and services discriminate better."
+  },
+  {
+    "cofog_code": "07.4",
+    "cofog_title": "Public health services",
+    "candidate_nace_classes": ["8412", "8610", "8690"],
+    "note": "UN COFOG code/title; candidate NACE classes are a hand-authored judgement for public-health bodies; 8412 is coarse at department/regulator level."
+  }
+]
