@@ -132,6 +132,7 @@ PINNED_POLICY_IDS = [
     "irelands-road-haulage-strategy-20222031",
     "national-policy-framework-for-unmanned-aircraft-systems-implementation-action-plan-2026",
     "road-safety-strategy-2021-2030",
+    "growing-the-tfi-network-expanding-services-in-2027",
 ]
 
 

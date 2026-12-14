@@ -34,6 +34,7 @@ The following table synthesises the authoritative landscape of active transport 
 | **Ireland's Road Haulage Strategy 2022–2031** | Department of Transport (DoT) | 2022–2031 | Road Freight Sustainability & Efficiency | Climate Action Plan, NIFTI |
 | **National Policy Framework for Unmanned Aircraft Systems: Implementation Action Plan 2026** | Department of Transport (DoT) | 2026 | UAS Airspace, Compliance & Innovation | National Policy Framework for Unmanned Aircraft Systems 2025 |
 | **Road Safety Strategy 2021-2030** | Department of Transport (DoT) | 2021–2030 | Vision Zero Road Safety Action Planning | National Safety Camera Strategy, NSMP |
+| **Growing the TFI Network: Expanding Services in 2027** | National Transport Authority (NTA) | 2027 | Nationwide PSO Service Expansion & TFI Network Growth | Connecting Ireland Rural Mobility Plan, BusConnects Programme Strategies, NSMP |
 
 ## National policies and strategies
 
@@ -119,6 +120,12 @@ Gov.ie
 | 28 | Ireland's Road Haulage Strategy 2022–2031                   | [Department of Transport publication](https://www.gov.ie/en/department-of-transport/publications/irelands-road-haulage-strategy-20222031/) |
 | 29 | National Policy Framework for Unmanned Aircraft Systems: Implementation Action Plan 2026 | [Department of Transport publication](https://www.gov.ie/en/department-of-transport/publications/national-policy-framework-for-unmanned-aircraft-systems/) |
 | 30 | Road Safety Strategy 2021-2030                               | [Road Safety Strategy: Phase 2 Action Plan 2025-2027](https://www.gov.ie/en/department-of-transport/publications/road-safety-strategy-phase-2-action-plan-2025-2027/) |
+
+## Public transport service expansion
+
+| #  | Policy / strategy                                          | Official URL                                                                                                             |
+| -- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| 31 | Growing the TFI Network: Expanding Services in 2027         | [NTA Growing the TFI Network (PDF)](https://www.nationaltransport.ie/wp-content/uploads/2026/12/Growing-the-TFI-Network-Expanding-Services-in-2027.pdf) |
 
 ## Items requiring further verification
 

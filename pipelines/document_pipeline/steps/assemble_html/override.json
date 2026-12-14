@@ -762,5 +762,13 @@
         "reason": "Figure 2 emissions-projections chart image was classified by the converter as an empty Text block over its bbox, so it was not extracted as a figure; its caption is published and the WEM/WAM scenario values are stated in the surrounding text. The page's other two figures are extracted. Reviewed against the PDF (document-html-cleanup-fixes corpus review, 2026-12-11)."
       }
     ]
+  },
+  "growing-the-tfi-network-expanding-services-in-2027": {
+    "accepted_image_loss": [
+      {
+        "page": 11,
+        "reason": "Both embedded images on page 11 are invisible in the rendered page (reviewed against the PDF, 2026-12-14): xref 193 (bus-interior photograph, 24.7% of page) is placed beneath the page's opaque pale-green panel, which covers the whole lower page; xref 731 (Luas tram photograph, 9.9%) is placed almost entirely off-page (visible sliver ~17pt at the left edge) and is published from page 10 where it is accounted for. Page text is complete in the bundle."
+      }
+    ]
   }
 }

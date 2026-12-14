@@ -1,0 +1,39 @@
+# Growing the TFI Network: Expanding Services in 2027
+
+> National Transport Authority — 2 chapters, 28 sections, 32 source pages.
+> Source: https://www.nationaltransport.ie/wp-content/uploads/2026/12/Growing-the-TFI-Network-Expanding-Services-in-2027.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–1
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–1
+- [Growing the TFI Network](sections/growing-the-tfi-network/) — pages 1–32
+  - [Growing the TFI Network](sections/growing-the-tfi-network/overview.html) — pages 1–4
+  - [Seven new or enhanced bus services for Carlow](sections/growing-the-tfi-network/seven-new-or-enhanced-bus.html) — pages 5–5
+  - [Two new or enhanced bus services for Cavan](sections/growing-the-tfi-network/two-new-or-enhanced-bus.html) — pages 6–6
+  - [Six new or enhanced bus services for Clare](sections/growing-the-tfi-network/six-new-or-enhanced-bus.html) — pages 7–7
+  - [Sixteen new or enhanced services for Cork](sections/growing-the-tfi-network/sixteen-new-or-enhanced.html) — pages 8–8
+  - [Five new or enhanced bus services for Donegal](sections/growing-the-tfi-network/five-new-or-enhanced-bus.html) — pages 9–9
+  - [Thirty Two new or enhanced services for Dublin](sections/growing-the-tfi-network/thirty-two-new-or-enhanced.html) — pages 10–11
+  - [Nine new or enhanced bus services for Galway](sections/growing-the-tfi-network/nine-new-or-enhanced-bus.html) — pages 12–12
+  - [Eleven new or enhanced bus services for Kerry](sections/growing-the-tfi-network/eleven-new-or-enhanced-bus.html) — pages 13–13
+  - [Eighteen new or enhanced services for Kildare](sections/growing-the-tfi-network/eighteen-new-or-enhanced.html) — pages 14–14
+  - [Five new or enhanced bus services for Kilkenny](sections/growing-the-tfi-network/five-new-or-enhanced-bus-2.html) — pages 15–15
+  - [Three new or enhanced services for Laois](sections/growing-the-tfi-network/three-new-or-enhanced.html) — pages 16–16
+  - [Three new or enhanced services for Leitrim](sections/growing-the-tfi-network/three-new-or-enhanced-2.html) — pages 17–17
+  - [Nine new or enhanced services for Limerick](sections/growing-the-tfi-network/nine-new-or-enhanced.html) — pages 18–18
+  - [Five new or enhanced services for Longford](sections/growing-the-tfi-network/five-new-or-enhanced.html) — pages 19–19
+  - [Six enhanced services for Louth](sections/growing-the-tfi-network/six-enhanced-services-for.html) — pages 20–20
+  - [Four new or enhanced bus services for Mayo](sections/growing-the-tfi-network/four-new-or-enhanced-bus.html) — pages 21–21
+  - [Four new or enhanced bus services for Meath](sections/growing-the-tfi-network/four-new-or-enhanced-bus-2.html) — pages 22–22
+  - [Two new or enhanced bus services for Monaghan](sections/growing-the-tfi-network/two-new-or-enhanced-bus-2.html) — pages 23–23
+  - [Five new or enhanced bus services for Offaly](sections/growing-the-tfi-network/five-new-or-enhanced-bus-3.html) — pages 24–24
+  - [Five new or enhanced services for Roscommon](sections/growing-the-tfi-network/five-new-or-enhanced-2.html) — pages 25–25
+  - [Two enhanced services for Sligo](sections/growing-the-tfi-network/two-enhanced-services-for.html) — pages 26–26
+  - [Ten new or enhanced services for Tipperary](sections/growing-the-tfi-network/ten-new-or-enhanced.html) — pages 27–27
+  - [Four new or enhanced bus services for Waterford](sections/growing-the-tfi-network/four-new-or-enhanced-bus-3.html) — pages 28–28
+  - [Five new or enhanced bus services for Westmeath](sections/growing-the-tfi-network/five-new-or-enhanced-bus-4.html) — pages 29–29
+  - [Five new or enhanced bus services for Wexford](sections/growing-the-tfi-network/five-new-or-enhanced-bus-5.html) — pages 30–31
+  - [Five new or enhanced bus services for Wicklow](sections/growing-the-tfi-network/five-new-or-enhanced-bus-6.html) — pages 31–32
