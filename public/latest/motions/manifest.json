@@ -1,5 +1,5 @@
 {
-  "total_motions": 50465,
+  "total_motions": 50341,
   "total_bodies": 27,
   "total_municipal_districts": 20,
   "files": [
@@ -216,8 +216,8 @@
       "public_body": "https://data.publicinformation.ie/body/wicklow-county-council",
       "path": "bodies/wicklow-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/wicklow-county-council.csv",
-      "row_count": 1727,
-      "sha256": "d91b46e33028393cc16f793d97faf3641abb665a6a81c638056dbd54993d98f4"
+      "row_count": 1603,
+      "sha256": "4cfef162b52782508bd7c23fb84567feab624b523625966d171dd4ea2bf779e3"
     },
     {
       "kind": "municipal_district",
