@@ -1,4 +1,6 @@
 import json
+import shutil
+import subprocess
 from pathlib import Path
 from unittest import mock
 
@@ -9,6 +11,7 @@ from steps.transform_minutes_files.process import (
     _download,
     _cache_path,
     _process_one,
+    extract_document_text,
     extract_html_text,
     extract_text,
     process,
@@ -397,3 +400,59 @@ def test_extract_docx_text_survives_deeply_nested_text_boxes():
     text, _ = extract_document_text(_docx_bytes("<w:p>" + body + "</w:p>"))
     assert text.splitlines()[0] == "deep"
     assert text.splitlines()[-1] == "bottom"
+
+
+# --- old Word (.doc) minutes ---
+
+OLE_MAGIC = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"
+needs_textutil = pytest.mark.skipif(shutil.which("textutil") is None,
+                                    reason="textutil is a macOS tool")
+
+
+def _doc_bytes(tmp_path, text):
+    source = tmp_path / "source.txt"
+    source.write_text(text, encoding="utf-8")
+    subprocess.run(["textutil", "-convert", "doc", "-encoding", "UTF-8",
+                    str(source), "-output", str(tmp_path / "source.doc")], check=True)
+    return (tmp_path / "source.doc").read_bytes()
+
+
+@needs_textutil
+def test_old_word_document_text_is_one_trimmed_line_per_paragraph(tmp_path):
+    data = _doc_bytes(tmp_path, "Minutes of Meeting\n\n  (C/0640/06)\tTeach Átha  \nIt was AGREED.\n")
+    assert data.startswith(OLE_MAGIC)
+    assert extract_document_text(data) == (
+        "Minutes of Meeting\n(C/0640/06) Teach Átha\nIt was AGREED.", "doc")
+
+
+@needs_textutil
+def test_old_office_file_that_is_not_a_word_document_is_an_error():
+    with pytest.raises(ValueError, match="could not read the old Word document"):
+        extract_document_text(OLE_MAGIC + b"\x00" * 600)
+
+
+def test_old_word_document_without_textutil_is_an_error(monkeypatch):
+    monkeypatch.setattr("steps.transform_minutes_files.process.shutil.which", lambda _: None)
+    with pytest.raises(ValueError, match="textutil"):
+        extract_document_text(OLE_MAGIC + b"\x00" * 600)
+
+
+def test_download_accepts_old_word_document_and_caches_it_as_doc(tmp_path):
+    url = "https://x.ie/Home/ViewReply/1"
+    with mock.patch("steps.transform_minutes_files.process.fetch") as m:
+        m.return_value = mock.Mock(content=OLE_MAGIC + b"body")
+        assert _download(url, tmp_path) == OLE_MAGIC + b"body"
+    assert _cache_path(tmp_path, url, ".doc").exists()
+
+
+def test_hidden_word_field_codes_are_removed_and_their_shown_text_kept():
+    from steps.transform_minutes_files.process import _strip_field_codes
+    for raw, want in (
+        ('see   HYPERLINK "http://www.southdublin.ie" www.southdublin.ie ). The', "see www.southdublin.ie ). The"),
+        ('accordance with  HYPERLINK "http://x.ie/sec18.html" \\l "partiii-sec18" Section 18', "accordance with Section 18"),
+        (' INCLUDEPICTURE "cid:image001.gif@01" \\* MERGEFORMATINET Motion', " Motion"),
+        ('HYPERLINK \\l "_Toc222819797" 1.0 Introduction PAGEREF _Toc222819797 \\h 174', "1.0 Introduction 174"),
+        ("1. \x07Minutes", "1.  Minutes"),
+        ("That the HYPERLINK page be fixed", "That the HYPERLINK page be fixed"),
+    ):
+        assert _strip_field_codes(raw) == want
