@@ -21,3 +21,9 @@
 - `seed_valid.json` — valid `research_seed.json` fixture with one dated
   seed row.
 - `seed_malformed.json` — malformed seed fixture (missing required fields).
+- `cofog_bodies.json` — small bodies slice with NACE fields for crosswalk tests.
+- `motions_slice.json` — five real rows from the 2026-12-14
+  `pipelines/minutes_pipeline/steps/export_motions/output.json` export:
+  four glyphosate/herbicide keyword matches and one unrelated motion.
+- `mini_documents.yml` + `input_plans_fixture.md` — mini existing
+  inventories for `normalize_candidates` tests.
