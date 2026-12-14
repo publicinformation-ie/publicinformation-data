@@ -172,6 +172,30 @@ def test_spc_name_drops_the_word_minutes():
     assert got["committee"] == "Enterprise, Economic Development and Tourism Strategic Policy Committee"
 
 
+def test_spc_name_can_follow_the_committee_words():
+    for text, want in (
+        ("Minutes of Strategic Policy Committee Meeting on Enterprise and Economic Development Date: 22 February, 2018",
+         "Enterprise and Economic Development Strategic Policy Committee"),
+        ("MINUTES OF STRATEGIC POLICY COMMITTEE MEETING ON HOUSING, SOCIAL INCLUSION & CORPORATE SERVICES on 9 December 2022 at 11.30 a.m.",
+         "Housing, Social Inclusion & Corporate Services Strategic Policy Committee"),
+        ("MINUTES OF STRATEGIC POLICY COMMITTEE MEETING ON ECONOMIC DEVELOPMENT Council Chamber Cavan Co Council 20 September 2016",
+         "Economic Development Strategic Policy Committee"),
+        ("Strategic Policy Committee — Housing, Regeneration & Planning Minutes of Meeting Held on the 03 June 2026",
+         "Housing, Regeneration & Planning Strategic Policy Committee"),
+        ("Minutes from Meeting of Climate Action Plan - Joint SPC: Friday, 26th June 2023",
+         "Climate Action Plan - Joint Strategic Policy Committee"),
+        ("Minutes from Climate and Biodiversity Action & Environment SPC Tuesday 25 February 2020",
+         "Climate and Biodiversity Action & Environment Strategic Policy Committee"),
+    ):
+        assert committee_name(text) == want, text
+
+
+def test_space_before_a_comma_is_an_extraction_artifact():
+    assert committee_name(
+        "Minutes of Economic Development , Enterprise & Planning Strategic Policy Committee Meeting") == (
+        "Economic Development, Enterprise & Planning Strategic Policy Committee")
+
+
 def test_text_that_is_not_a_committee_name_is_refused():
     for text in ("Climate-Action-Community-SPC-Minutes-April 2026", "Draft SPC Standing Orders",
                  "a Up County Council Policy Committee", "Strategic Policy Committee Standing Orders",
