@@ -126,6 +126,18 @@ def extract_docx_text(docx_bytes: bytes) -> str:
     return "\n".join(lines)
 
 
+# textutil prints the instructions of Word fields (links, pictures, page
+# references) in front of the text that the reader sees.
+_FIELD_CODE = re.compile(
+    r'\s*\b(?:(?:HYPERLINK|INCLUDEPICTURE)(?=\s+[\\"])|PAGEREF(?=\s+_))'
+    r'(?:\s+(?:"[^"\n]*"|\\[a-z*]|MERGEFORMAT(?:INET)?\b|_\w+))+')
+
+
+def _strip_field_codes(text: str) -> str:
+    """Text without field instructions, or the marks between table cells."""
+    return _FIELD_CODE.sub("", text).replace("\x07", " ")
+
+
 def extract_doc_text(doc_bytes: bytes) -> str:
     """Prose text of an old (.doc) Word document: one trimmed line per
     paragraph or table cell, tabs as spaces. Uses macOS `textutil`, which only
@@ -143,6 +155,7 @@ def extract_doc_text(doc_bytes: bytes) -> str:
     if result.returncode != 0 or not text.strip():
         detail = result.stderr.decode("utf-8", errors="replace").strip()
         raise ValueError(f"could not read the old Word document: {detail or 'no text'}")
+    text = _strip_field_codes(text)
     lines = (re.sub(r"[ \t\xa0]+", " ", ln).strip() for ln in re.split(r"[\n\r\f\u2028\u2029]", text))
     return "\n".join(ln for ln in lines if ln)
 

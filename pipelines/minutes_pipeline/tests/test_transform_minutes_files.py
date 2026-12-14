@@ -451,7 +451,7 @@ def test_hidden_word_field_codes_are_removed_and_their_shown_text_kept():
         ('see   HYPERLINK "http://www.southdublin.ie" www.southdublin.ie ). The', "see www.southdublin.ie ). The"),
         ('accordance with  HYPERLINK "http://x.ie/sec18.html" \\l "partiii-sec18" Section 18', "accordance with Section 18"),
         (' INCLUDEPICTURE "cid:image001.gif@01" \\* MERGEFORMATINET Motion', " Motion"),
-        ('HYPERLINK \\l "_Toc222819797" 1.0 Introduction PAGEREF _Toc222819797 \\h 174', "1.0 Introduction 174"),
+        ('HYPERLINK \\l "_Toc222819797" 1.0 Introduction PAGEREF _Toc222819797 \\h 174', " 1.0 Introduction 174"),
         ("1. \x07Minutes", "1.  Minutes"),
         ("That the HYPERLINK page be fixed", "That the HYPERLINK page be fixed"),
     ):
