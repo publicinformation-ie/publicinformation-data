@@ -4,7 +4,7 @@ import pytest
 
 from steps.enumerate_sources.process import enumerate_sources, validate_sources
 from steps.extract_candidates.process import extract_candidates, extract_from_html
-from steps.fetch_listings.process import fetch_sources
+from steps.fetch_listings.process import default_fetch, fetch_sources
 
 FIXTURES = Path(__file__).parent / "fixtures"
 CANDIDATES = [
@@ -94,6 +94,65 @@ def test_real_gov_ie_page_fixture_yields_exactly_expected_candidates():
     }] for c in candidates)
     assert all(c["candidate_id"] for c in candidates)
     assert "press-releases" not in {c["url"].split("/en/")[-1].split("/")[0] for c in candidates}
+
+
+def test_default_fetch_uses_browser_compatible_descriptive_user_agent(monkeypatch):
+    import urllib.request
+
+    captured = {}
+
+    class Response:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+        def read(self):
+            return b"ok"
+
+    def fake_urlopen(request, timeout=None):
+        captured["ua"] = request.get_header("User-agent") or request.headers.get("User-agent")
+        captured["timeout"] = timeout
+        return Response()
+
+    monkeypatch.setattr(urllib.request, "urlopen", fake_urlopen)
+    assert default_fetch("https://example.ie/listing/") == b"ok"
+    assert captured["ua"].startswith("Mozilla/5.0")
+    assert "PublicInformationPolicyLibrary" in captured["ua"]
+    assert captured["timeout"] == 30
+
+
+def test_extraction_handles_multiple_main_regions_and_no_main_article_listing():
+    multi_main = (
+        "<html><body>"
+        "<main><a href='https://example.ie/about/'>About</a></main>"
+        "<main><a href='https://example.ie/reports/annual.pdf'>Annual Report</a></main>"
+        "</body></html>"
+    )
+    candidates = extract_from_html(multi_main, _source(), accessed_on="2026-12-14")
+    assert [c["title_as_listed"] for c in candidates] == ["Annual Report"]
+
+    no_main = (
+        "<html><body><article>"
+        "<a href='https://example.ie/publications/regional-plan/'>Regional Plan</a>"
+        "</article></body></html>"
+    )
+    candidates = extract_from_html(no_main, _source(), accessed_on="2026-12-14")
+    assert [c["title_as_listed"] for c in candidates] == ["Regional Plan"]
+
+
+def test_extraction_falls_back_to_body_pdfs_when_main_has_no_document_links():
+    html = (
+        "<html><body>"
+        "<main><a href='https://example.ie/about/'>About</a></main>"
+        "<section><a href='https://example.ie/uploads/wordpress-report.pdf'>"
+        "Regional Report</a></section>"
+        "</body></html>"
+    )
+    candidates = extract_from_html(html, _source(), accessed_on="2026-12-14")
+    assert [c["title_as_listed"] for c in candidates] == ["Regional Report"]
+    assert candidates[0]["url"] == "https://example.ie/uploads/wordpress-report.pdf"
 
 
 def test_undated_listing_row_is_not_stated():

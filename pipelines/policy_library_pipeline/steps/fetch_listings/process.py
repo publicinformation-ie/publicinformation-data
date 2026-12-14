@@ -12,7 +12,10 @@ from lib.file_utils import read_json, write_json, write_status
 from domain_model import normalize_url
 
 STEP_NAME = "fetch_listings"
-USER_AGENT = "PublicInformationPolicyLibrary/0.1 (+https://data.publicinformation.ie; listing fetch)"
+USER_AGENT = (
+    "Mozilla/5.0 (compatible; PublicInformationPolicyLibrary/0.1; "
+    "+https://data.publicinformation.ie)"
+)
 TIMEOUT_SECONDS = 30
 
 

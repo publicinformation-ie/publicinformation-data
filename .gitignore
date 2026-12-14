@@ -98,3 +98,7 @@ pipelines/document_pipeline/.cache/
 
 # html-validate (test-only, task 4.5 of document-html-cleanup)
 pipelines/document_pipeline/node_modules/
+
+# policy_library_pipeline local outputs (exports are internal until post-pilot publish decision; listing cache is regenerable)
+pipelines/policy_library_pipeline/steps/fetch_listings/cache/
+pipelines/policy_library_pipeline/steps/export_inventory/*.json
