@@ -159,5 +159,47 @@
     "reason": "heading says Friday 24th September 2025, but that was a Wednesday; link text says 26th September 2025, a Friday",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "file_url": "https://www.louthcoco.ie/media/sudejlzy/signed-minutes-of-special-council-meeting-local-property-tax-2027.pdf",
+    "meeting_date": "2026-09-29",
+    "reason": "heading says Tuesday 29th September 2026, and 29 September 2026 was a Tuesday; the file name's 2027 is the year whose rate was set",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.clarecoco.ie/council/meetings/minutes/minutes-july-monthly-meeting-clare-county-council",
+    "meeting_date": "2026-07-13",
+    "reason": "heading says Monday 13th July 2022, but 13 July 2022 was a Wednesday and 13 July 2026 was a Monday; the link text says 2026",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://meetings.southdublin.ie/Home/ViewReply/90759",
+    "meeting_date": "2026-07-13",
+    "reason": "the heading is the meeting of Monday 13 July 2026; 26 June 2026 in the text is the annual meeting whose minutes it confirms",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://meetings.southdublin.ie/Home/ViewReply/66895",
+    "meeting_date": "2020-06-26",
+    "reason": "heading says the June 2020 annual meeting was held on Friday 26 June 2020, and 26 June 2020 was a Friday",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://meetings.southdublin.ie/Home/ViewReply/91228",
+    "meeting_date": "2026-10-12",
+    "reason": "the heading is the meeting of Monday 12 October 2026; 14 September 2026 in the text is the previous meeting whose minutes it confirms",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.sligococo.ie/YourCouncil/CountyCouncil/Minutes/Minutes2025/MeetingMainBody,73555,en.html",
+    "meeting_date": "2025-06-30",
+    "reason": "heading says the annual general meeting was held on Monday 30th June 2025, and 30 June 2025 was a Monday; the link text's 2026 is wrong",
+    "source_method": "manual",
+    "overridden": true
   }
 ]

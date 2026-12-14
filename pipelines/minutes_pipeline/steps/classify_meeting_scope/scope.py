@@ -90,7 +90,18 @@ _COMMITTEE_NAME = re.compile(
     r"(strategic\s+policy\s+committee|s\.?p\.?c|committee)(?![a-z])",
     re.I)
 _COMMITTEE_LEAD = re.compile(
-    r"^(?:.*?\b(?:minutes\s+of\s+(?:the\s+)?(?:meeting\s+of\s+(?:the\s+)?)?)|(?:.*?council\s+))", re.I)
+    r"^(?:.*?\b(?:minutes\s+(?:of|from)\s+(?:the\s+)?(?:meeting\s+of\s+(?:the\s+)?)?)|(?:.*?council\s+))", re.I)
+
+# "Strategic Policy Committee Meeting on <name> on 9 December 2022" and
+# "Strategic Policy Committee — <name> Minutes of Meeting Held on ...":
+# the name follows the committee words instead of preceding them.
+_COMMITTEE_AFTER = re.compile(
+    r"strategic\s+policy\s+committee\s*(?:—|–|:)\s*([A-Z][A-Za-z,&'’ -]{2,80}?)"
+    r"(?=\s+(?:minutes\s+of|held\s+on|date\s*:|microsoft|in\s+the\s+council"
+    r"|in\s+the\s+townhall|council\s+chamber|on\s+\d)|$)"
+    r"|strategic\s+policy\s+committee\s+meeting\s+on\s+([A-Z][A-Za-z,&'’ -]{2,80}?)"
+    r"(?=\s+(?:minutes\s+of|held\s+on|date\s*:|microsoft|in\s+the\s+council"
+    r"|in\s+the\s+townhall|council\s+chamber|on\s+\d)|$)", re.I)
 
 
 # "Climate-Action-Community" is a file name; the rest are words from sentences.
@@ -155,20 +166,33 @@ def committee_name(text):
     known = known_committee(text)
     if known:
         return known
+    def _after():
+        after = _COMMITTEE_AFTER.search(text)
+        if not after:
+            return None
+        lead = (after.group(1) or after.group(2)).strip(" ,-")
+        lead = re.sub(r"\s+,", ",", lead)
+        if (not lead or not lead[0].isupper() or _NOT_A_NAME.search(lead)
+                or lead.lower() in ("policy", "strategic", "strategic policy")):
+            return None
+        return " ".join(f"{_tidy_case(lead)} Strategic Policy Committee".split())
+
     m = _COMMITTEE_NAME.search(text)
     if not m:
-        return None
+        return _after()
     lead, kind = m.group(1), m.group(2)
     lead = _COMMITTEE_LEAD.sub("", lead).strip(" ,-")
     lead = re.sub(r"^minutes\s+", "", lead, flags=re.I)
     if (not lead or not lead[0].isupper() or _NOT_A_NAME.search(lead)
             or lead.lower() in ("policy", "strategic", "strategic policy")):
-        return None
+        # "Strategic Policy" + "Committee" matches the name-before pattern
+        # vacuously; the name may instead follow the committee words.
+        return _after()
     if re.fullmatch(r"s\.?p\.?c|strategic\s+policy\s+committee", kind, re.I):
         kind = "Strategic Policy Committee"
     else:
         kind = "Committee"
-    name = " ".join(f"{_tidy_case(lead)} {kind}".split())
+    name = " ".join(re.sub(r"\s+,", ",", f"{_tidy_case(lead)} {kind}").split())
     return name or None
 
 
