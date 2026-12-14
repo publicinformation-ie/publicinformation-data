@@ -44,3 +44,20 @@ Lifting a hold is a hand decision. None was lifted.
 - **Stale override:** REMOVED 2026-11-22 (`chore/detect-structure-housekeeping`): `road-safety-strategy-phase-2-action-plan-2025-2027` deleted from `override.json` — it targeted a document that is not in `documents.yml` or the 40-document snapshot, so it matched nothing. Re-add an override if the document is ever added back.
 - **`eval/input.json`** is an LFS snapshot of `extract_pages` output. Rebuild with `eval/make_input.py` after any change to extraction, and re-baseline with `score.py --refresh-baseline` only after writing a `RESULTS.md` entry (the protocol is at the top of that file).
 - **Annotation setup** (not committed): `steps/fetch_pdfs/pdfs` and `output.json` in a worktree are symlinks to the main checkout's copies; the gold review page is `eval/review_server.py` (LAN, port 8765).
+
+## 6. Salvaged from the `write-heading-only-sections` handoff (2026-12-04, recorded 2026-12-14)
+
+The handoff snapshot (`openspec/changes/write-heading-only-sections/handoff-2026-12-04.md` on the deleted branch, tip preserved as local tag `archive/write-heading-only-sections-2026-12-04`) described the documents 2.0.0 publish. Its publish state is superseded (bundles are now on the 3.x contract); the still-open items are:
+
+- **Two-column ordering** (`steps/assemble_html/cut.py` sorts by page then y): publishes some body text under a neighbouring section. Known defects were listed in `public/CHANGELOG.md` under `[documents 2.0.0]`. Changing the sort affects every document, so measure corpus-wide before changing it.
+- **Deferred structure fixes** with measured effects in `openspec/changes/fix-detect-structure-document-quirks/review.md`: contents title loop swallowing the next row; `Section N:` chapters; duplicate-title binding; silently skipped side-by-side headings; wrong-page and missing bookmarks. Check each against `RESULTS.md` first — several families have been addressed since.
+- **CAP 2023 and its annex** were held at handoff (chapter order; two missing chapters). Check the current `hold:` state in `documents.yml` and §2 above before acting.
+- **Done since handoff, do not redo:** the `publish_bundles` guard — it now refuses to run on missing or inconsistent inputs (`003887a7` and successors) instead of risking an empty index and orphan deletions.
+
+Durable notes from the handoff's "Things that cost time":
+
+- Web CI seeds and builds on separate runners: a local web `npm run build` does not test the hand-off; `scripts/seed/documents/ci-package.test.ts` in the web repo covers the packaging.
+- `route-parity.py` matches on section slug, so some `overview` rows point at unrelated chapters. No redirects were added (decision).
+- There is no 1.x publish path any more; rollback of the 2.0.0 publish was `git revert 44db3450`, then rebuild the web site (see `steps/convert_pdfs/README.md`).
+- A new worktree needs `scripts/build_foi_combined.py` run before the root tests pass.
+- Archive the OpenSpec changes `adopt-marker-html-conversion`, `fix-detect-structure-document-quirks` and `write-heading-only-sections` once their tasks are accepted as done. Parked archive work for four changes sits in local tag `parked/stash-0-actions-rss-2026-12-11` (2026-12-11 stash) — review before discarding.
