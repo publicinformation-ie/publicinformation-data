@@ -1,7 +1,7 @@
 {
-  "total_motions": 49248,
+  "total_motions": 49157,
   "total_bodies": 27,
-  "total_municipal_districts": 21,
+  "total_municipal_districts": 20,
   "files": [
     {
       "kind": "body",
@@ -73,7 +73,7 @@
       "path": "bodies/kerry-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/kerry-county-council.csv",
       "row_count": 2603,
-      "sha256": "9ad69428572f05d05b723380dc68c88101dfad36a1a70935982c8c21ca6788a3"
+      "sha256": "c4e500e99bba63879fdaaa16a416897250fdfceeb7355f8e0801d64399bb1a0f"
     },
     {
       "kind": "body",
@@ -89,7 +89,7 @@
       "path": "bodies/kilkenny-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/kilkenny-county-council.csv",
       "row_count": 1040,
-      "sha256": "9d1450d9c012fee7dbbbdfe06a4559ace93dd73e517ae1fd93f3e863a7b98715"
+      "sha256": "753dff960402761950d6f123206f604a0ebd8fa00a48a9ab4fea1de2571514da"
     },
     {
       "kind": "body",
@@ -216,8 +216,8 @@
       "public_body": "https://data.publicinformation.ie/body/wicklow-county-council",
       "path": "bodies/wicklow-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/wicklow-county-council.csv",
-      "row_count": 1818,
-      "sha256": "960ab29e6a6dfb3df82983b0f73fee59818f3a3b6745ade9ad741422372e73ce"
+      "row_count": 1727,
+      "sha256": "d91b46e33028393cc16f793d97faf3641abb665a6a81c638056dbd54993d98f4"
     },
     {
       "kind": "municipal_district",
@@ -254,15 +254,6 @@
       "row_count": 17,
       "sha256": "9bda84d96efbbbf676871771f92771bda43df75a2437af92671b09aea582c424",
       "municipal_district": "Loughrea"
-    },
-    {
-      "kind": "municipal_district",
-      "public_body": "https://data.publicinformation.ie/body/kerry-county-council",
-      "path": "districts/kerry-county-council/corca-dhuibhne.csv",
-      "url": "https://data.publicinformation.ie/latest/motions/districts/kerry-county-council/corca-dhuibhne.csv",
-      "row_count": 8,
-      "sha256": "b142d4141be8918cae62144014c4453bcb2012e6f14048e6bae7dc93daaae704",
-      "municipal_district": "Corca Dhuibhne"
     },
     {
       "kind": "municipal_district",
