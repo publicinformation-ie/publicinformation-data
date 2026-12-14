@@ -9,6 +9,7 @@ from lib.cli_utils import add_common_args, filter_by_public_body, merge_replacin
 from lib.file_utils import read_json, write_json, write_status
 
 from steps.canonicalize_motions.referrals import only_referred
+from steps.canonicalize_motions.staff_reports import RULED_BODIES, report_status
 from steps.canonicalize_motions.text_repair import repair
 
 STEP_NAME = "canonicalize_motions"
@@ -66,11 +67,12 @@ def meeting_type_of(record):
 
 
 def canonicalize_records(input_records, authorities, body_id=None, errors_out=None,
-                         referred_out=None):
+                         referred_out=None, reports_out=None):
     """Return (canonical_motions, errors). input_records are extract_motions
     records (each with a 'motions' list or None). `referred_out` collects a
     note for each motion whose status was set because the minutes only send
-    it to a committee."""
+    it to a committee, and `reports_out` one for each motion whose status
+    was set from the council's decision on a staff report."""
     canonical = []
     errors = errors_out if errors_out is not None else []
     meeting_state = {}
@@ -156,6 +158,17 @@ def canonicalize_records(input_records, authorities, body_id=None, errors_out=No
                                          "extracted_status": status_label,
                                          "file_url": record.get("file_url")})
                 status_label = "not_recorded"
+            elif bid in RULED_BODIES:
+                decided = report_status(record.get("text"), motion["motion_text"])
+                if decided == "not_recorded" and status_label not in ("carried", "not_carried"):
+                    decided = None  # no decision here does not undo a later step
+                if decided and decided != status_label:
+                    if reports_out is not None:
+                        reports_out.append({"motion_id": motion_id,
+                                            "extracted_status": status_label,
+                                            "status": decided,
+                                            "file_url": record.get("file_url")})
+                    status_label = decided
             canonical.append({
                 "motion_id": motion_id,
                 "public_body_id": bid,
@@ -196,10 +209,11 @@ def main():
     la_path = step_dir.parent / "find_local_authorities" / "output.json"
     authorities = _authority_map(read_json(la_path))
 
-    errors, referred = [], []
+    errors, referred, reports = [], [], []
     canonical, errors = canonicalize_records(
         input_data.get("results", []), authorities,
-        body_id=args.public_body, errors_out=errors, referred_out=referred)
+        body_id=args.public_body, errors_out=errors, referred_out=referred,
+        reports_out=reports)
 
     # Shape-b merge-back for --public-body scoping.
     if args.public_body is not None and not args.force and output_path.exists():
@@ -212,6 +226,7 @@ def main():
             "completed_at": datetime.now(timezone.utc).isoformat(),
             "total_records_output": len(canonical),
             "referred_to_committee": referred,
+            "decided_by_staff_report": reports,
         },
         "results": canonical,
     })
