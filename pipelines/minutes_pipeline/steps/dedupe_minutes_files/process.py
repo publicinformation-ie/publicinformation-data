@@ -91,10 +91,12 @@ def _link_body(records, idxs, uf):
         r = records[i]
         url = r.get("file_url")
         if url:
-            if url in by_url:
-                uf.union(by_url[url], i)
+            # One year file gives a record per meeting; those are not copies.
+            key = (url, r.get("meeting_part"))
+            if key in by_url:
+                uf.union(by_url[key], i)
             else:
-                by_url[url] = i
+                by_url[key] = i
         text = _norm_text(r)
         if len(text) >= MIN_TEXT_CHARS:
             h = hashlib.sha1(text.encode()).hexdigest()
@@ -110,6 +112,8 @@ def _link_body(records, idxs, uf):
             for b in distinct[a_pos + 1:]:
                 if uf.find(a) == uf.find(b):
                     continue
+                if records[a].get("meeting_part") and records[a].get("file_url") == records[b].get("file_url"):
+                    continue  # different meetings in one year file
                 if similarity(records[a], records[b]) >= SIMILARITY_THRESHOLD:
                     uf.union(a, b)
 

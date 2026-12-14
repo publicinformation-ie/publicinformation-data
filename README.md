@@ -44,7 +44,7 @@ Thirteen datasets are published as versioned Linked Data under `public/latest/<d
 | Consultation Feeds | v1.0.0 | 26 | [`public/latest/consultation-feeds/README.md`](public/latest/consultation-feeds/README.md) |
 | Staff Numbers | v1.0.0 | 220 | [`public/latest/staff-numbers/README.md`](public/latest/staff-numbers/README.md) |
 | Public Body Actions | v3.3.0 | 839 | [`public/latest/public-body-actions/README.md`](public/latest/public-body-actions/README.md) |
-| Motions | v3.0.0 | 46,858 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |
+| Motions | v3.0.0 | 49,248 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |
 | Active Travel Allocations | v1.0.0 | 5,060 | [`public/latest/active-travel-allocations/README.md`](public/latest/active-travel-allocations/README.md) |
 
 `public-bodies` is regenerated automatically by the FOI pipeline's `export_status` step on every full run (logic in `src/lib/publish_public_bodies.py`), so it always stays in lockstep with `pipeline-data.json`; the other datasets are produced by standalone `scripts/transform_*.py` — one standalone `scripts/transform_*.py` script per dataset (`ls scripts/transform_*.py`).
