@@ -1,0 +1,26 @@
+{
+  "candidates": [
+    {
+      "title_as_listed": "Example National Pesticide Action Plan",
+      "url": "https://www.gov.ie/en/publication/example-national-pesticide-action-plan/",
+      "publisher_name": "Department of Agriculture, Food and the Marine",
+      "published_date": "2024-03-01",
+      "date_evidence": "seed",
+      "lifecycle_stage": "action-plan",
+      "document_type": "plan",
+      "geographic_scope": "national",
+      "origins": [
+        {
+          "source_url": "reports/Irish policy domains pilot.md#table-b",
+          "accessed_on": "2026-12-14",
+          "note": "Table B row 1"
+        }
+      ],
+      "policy_title": "National Pesticide Action Plan",
+      "reports_on_candidate": null,
+      "supersedes_candidate": null,
+      "eu_linkage_as_stated": "EU Farm to Fork Strategy",
+      "domain_hint": "pesticides-weed-control"
+    }
+  ]
+}
