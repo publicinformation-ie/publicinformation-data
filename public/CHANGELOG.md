@@ -4,6 +4,15 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions person name normalisation] - 2026-12-15
+
+Content change: no field, vocabulary, `owl:versionInfo` or count change. The dataset remains 53,519 motions across 27 councils; `motion_id`, `motion_text`, `status`, dates and meeting fields are untouched.
+
+### Changed
+- `proposer` and `seconder` now use one bare display form per person per council, via the new `normalize_person_names` pipeline step and its committed reviewed registry (`pipelines/minutes_pipeline/steps/normalize_person_names/persons.json`). Titles (`Cllr.`, `Cllr`, `Councillor`, `Comhairleoir`, `Cathaoirleach`, …), punctuation/initial-spacing variants (`D.Bree`, `D Bree`, `O’Grady`/`O'Grady`/`O’ Grady`, `Mac Manus`) are coalesced. Distinct per-body person forms drop from 4,472 to 2,354 for proposers and 4,074 to 2,088 for seconders.
+- Reviewed Tier-1 identity merges: 446 reviewed merges (399 initial↔full-name and 47 surname-only, the latter where the surname is unique in the body and occurrences fall inside that person's active date range), each recorded with a reason in the registry. Two further generator candidates were rejected as invalid (an Offaly two-person `and` string wrongly offered as a full name and a Cork City Irish role residue), and the single-person guards exclude multi-person lists, group strings and role-only values from the registry and lookup. Ambiguous initial forms (63), surname-spelling pairs (30) and other ambiguous surname-only forms remain unmerged; resolving them via local-authority councillor lists is deferred in `openspec/changes/minutes-vocabulary-normalisation/followups.md`.
+- Multi-person strings (for example `Cllrs. A. One, B. Two`) are tidied only and never merged into one person; role-only values (`Mayor`, `Cathaoirleach`, `An Leas Ardmhéara`) are kept whitespace-collapsed verbatim, and group/organisation strings (for example `The group: …`, `Sinn Féin Councillors`) are kept verbatim.
+
 ## [motions remaining minutes files] - 2026-12-14
 
 Content change: no field, vocabulary or `owl:versionInfo` change. The dataset now has 53,519 motions (was 50,341 after the Wicklow transcript removal; this change stacks on it).

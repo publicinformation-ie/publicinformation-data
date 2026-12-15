@@ -168,7 +168,7 @@ Paid steps: `find_foi_pages_search` (apify), `find_disclosure_pages` (apify), `t
 | 2 | `match_public_bodies` |
 | 3 | `apply_overrides` |
 
-### `minutes_pipeline` (12 steps)
+### `minutes_pipeline` (13 steps)
 
 | # | Step |
 |---:|---|
@@ -183,7 +183,8 @@ Paid steps: `find_foi_pages_search` (apify), `find_disclosure_pages` (apify), `t
 | 9 | `dedupe_minutes_files` |
 | 10 | `classify_meeting_scope` |
 | 11 | `canonicalize_motions` |
-| 12 | `export_motions` |
+| 12 | `normalize_person_names` |
+| 13 | `export_motions` |
 
 Paid steps: `find_meeting_minutes_pages_search` (apify), `extract_motions` (llm).
 
