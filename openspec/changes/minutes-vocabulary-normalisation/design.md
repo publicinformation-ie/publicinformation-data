@@ -25,8 +25,11 @@ Goals:
 - Unambiguous initial↔full-name and obvious misspelling variants merged, via a
   reviewed table — never by edit-distance or surname alone.
 - Ambiguous forms left exactly as recorded (tidied only) and listed for review.
-- Normalisation applied both to new motions (`canonicalize_motions`) and to
-  the already-published corpus (`export_motions` backfill), idempotently.
+- Normalisation is a **separate pipeline step** (`normalize_person_names`)
+  between `canonicalize_motions` and `export_motions`, with its own
+  execution, outputs and registry — distinct from canonicalisation. It is
+  applied to new motions in-pipeline and to the assembled publish file
+  (published-verbatim + new) standalone for the backfill, idempotently.
 
 Non-goals:
 
@@ -39,7 +42,7 @@ Non-goals:
 
 ## Approach
 
-### 1. `person_names.py` (new, in `steps/canonicalize_motions/`)
+### 1. `person_names.py` (new, in `steps/normalize_person_names/`)
 
 Pure functions, unit-tested:
 
@@ -59,7 +62,7 @@ Pure functions, unit-tested:
   (following Tier-1 merges); on miss return `tidy_display(raw)`. `None`/empty
   stays `None`. Idempotent: normalising a normalised value returns it unchanged.
 
-### 2. `persons.json` registry (new, committed, in the step dir)
+### 2. `persons.json` registry (new, committed, in `steps/normalize_person_names/`)
 
 List of entries, following the `resolve_meeting_date/override.json`
 convention (`source_method`, `reason` on reviewed merges):
@@ -101,18 +104,33 @@ means adding the losing key to `merged_from` with a reason. No merge lands
 without that explicit entry. This follows the repo principle: never guess;
 write the ruling down.
 
-### 4. Where normalisation runs
+### 4. A separate step: `normalize_person_names`
 
-- `canonicalize_motions/process.py`: `proposer`/`seconder` =
-  `normalise_person(repair(raw), slug, registry)` (lines 183–184 today).
-  Registry loaded from the step dir like `resolve_meeting_date` loads
+Normalisation is its own pipeline step, inserted between
+`canonicalize_motions` and `export_motions` in `pipeline.json` (13 steps).
+Separate execution and treatment from canonicalisation: its own
+`process.py`, `output.json`, `errors.json`, registry and tests; it can be
+re-run or backfilled without re-running canonicalisation, and canonicalisation
+keeps its current meaning (IDs, status, dedupe).
+
+- **In-pipeline:** default input is `canonicalize_motions/output.json`
+  (`{metadata, results}`); output is the same shape with proposer/seconder
+  normalised and `metadata` notes (counts: records changed, registry hits,
+  Tier-1 merges applied, unregistered keys). `canonicalize_motions` output
+  stays raw, so its existing tests and behaviour are untouched.
+- **Backfill (standalone):** the publish path assembles previously published
+  motions verbatim (`public/motions/*.json`) plus new motions
+  (`assembled.json`, also `{results}`) — verbatim records never passed through
+  canonicalisation. The same step is run standalone on that file
+  (`--input assembled.json --output assembled-normalised.json`) before
+  `export_motions`, so both populations pass through one normalisation point.
+  Idempotency makes re-running it on already-normalised input harmless.
+- `export_motions` and `scripts/transform_motions.py`: unchanged. Export
+  keeps only its hold-back role; transform keeps reading export output.
+- Registry loaded from the step dir like `resolve_meeting_date` loads
   `override.json`. Scoped `--public-body` runs use the same committed registry.
-- `export_motions/process.py`: apply the same function to every record's
-  proposer/seconder on write. This is the backfill point: the publish path
-  assembles previously published motions verbatim (`public/motions/*.json`)
-  plus new canonical motions, and export is the choke point both pass through
-  (STATUS.md §2). Idempotency makes double application harmless.
-- `scripts/transform_motions.py`: unchanged (reads export output).
+- Pipeline docs regenerated (`scripts/generate_pipeline_docs.py`) and the
+  minutes pipeline README step table updated for the new step.
 
 ### 5. Committees — explicitly deferred
 
@@ -134,13 +152,15 @@ Recorded here so the deferral is a decision, not an oversight.
 2. **Vocabulary counts:** per-body distinct proposer forms in the new dataset
    equal the registry/fallback expectation (≈3,437 keys before Tier-1 merges;
    final number reported in the PR).
-3. **Unit tests** in `tests/test_canonicalize_motions.py` (+ export test):
-   each title prefix stripped (incl. `Comhairleoir`, `Cllr` without dot,
-   mid-string titles), apostrophe/spacing variants coalesce, dotted-initial
-   tidying, registry display wins, Tier-1 merge redirects, ambiguous and
-   multi-person strings tidied but not merged/split, `None` preserved,
-   idempotency (`normalise(normalise(x)) == normalise(x)`).
-4. **Regression:** existing canonicalize/export tests pass; `pipeline_status.py`
+3. **Unit tests** in a new `tests/test_normalize_person_names.py` (pure
+   functions + step runner): each title prefix stripped (incl. `Comhairleoir`,
+   `Cllr` without dot, mid-string titles), apostrophe/spacing variants
+   coalesce, dotted-initial tidying, registry display wins, Tier-1 merge
+   redirects, ambiguous and multi-person strings tidied but not merged/split,
+   `None` preserved, idempotency (`normalise(normalise(x)) == normalise(x)`),
+   and scoped `--public-body` filtering.
+4. **Regression:** existing canonicalize/export tests pass unchanged (their
+   steps are not modified); `pipeline_status.py`
    reports minutes `up_to_date` after the run; `transform_motions.py` runs
    clean and `public/` diff touches only proposer/seconder values plus
    `dct:modified`.
@@ -170,6 +190,10 @@ old→new mapping list for review before merging).
 
 ## My calls (correct me at approval)
 
+- **Separate step** `normalize_person_names` between `canonicalize_motions`
+  and `export_motions`, rather than wiring into either (maintainer-decided,
+  2026-12-15). Canonicalisation output stays raw; backfill runs the step
+  standalone on the assembled publish file.
 - Display form is the **bare name** — titles dropped, not standardised to
   `Cllr.`. `proposer` is documented as "Councillor who proposed"; the column
   semantics do not require the honorific.
