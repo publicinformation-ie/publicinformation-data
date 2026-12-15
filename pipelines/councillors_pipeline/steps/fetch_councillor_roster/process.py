@@ -135,7 +135,8 @@ def run(input_data: dict, council_map: dict[str, str], fetcher=fetch_html,
                 **ctx))
 
         for lea in page["leas"]:
-            lea_url = f"{BASE}/councillors/district/lea/{lea['lea_slug']}"
+            lea_url = (f"{BASE}/councillors/district/"
+                       f"{lea.get('kind', 'lea')}/{lea['lea_slug']}")
             lea_ctx = {**ctx, "lea_name": lea["lea_name"],
                        "lea_slug": lea["lea_slug"]}
             try:

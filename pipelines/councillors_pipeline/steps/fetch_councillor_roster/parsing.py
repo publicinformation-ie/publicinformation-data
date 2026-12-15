@@ -61,16 +61,25 @@ def parse_last_update(text: str) -> str | None:
 
 
 def parse_council_page(html: str) -> dict:
-    """`{"last_update": str | None, "leas": [{lea_slug, lea_name, count}]}`."""
+    """`{"last_update": str | None, "leas": [{lea_slug, lea_name, count, kind}]}`.
+
+    Council pages link both LEAs (`/district/lea/<slug>`) and municipal
+    districts (`/district/municipal/<slug>`); both page types carry the
+    same CSV + card layout. `kind` records which segment the slug came
+    from so the fetch step can rebuild the URL.
+    """
     soup = BeautifulSoup(html, "html.parser")
     leas = []
-    seen: set[str] = set()
-    for a in soup.find_all("a", href=re.compile(r"^/councillors/district/lea/")):
-        href = a.get("href") or ""
-        lea_slug = href.rstrip("/").rsplit("/", 1)[-1]
-        if not lea_slug or lea_slug in seen:
+    seen: set[tuple[str, str]] = set()
+    for a in soup.find_all(
+            "a", href=re.compile(r"^/councillors/district/(lea|municipal)/")):
+        href = str(a.get("href") or "")
+        parts = [p for p in href.split("/") if p]
+        kind = parts[-2] if len(parts) >= 2 else "lea"
+        lea_slug = parts[-1] if parts else ""
+        if not lea_slug or (kind, lea_slug) in seen:
             continue
-        seen.add(lea_slug)
+        seen.add((kind, lea_slug))
         name_span = a.find("span", class_="text-xl")
         lea_name = name_span.get_text(" ", strip=True) if name_span else ""
         m = _COUNT_RE.search(a.get_text(" ", strip=True))
@@ -78,6 +87,7 @@ def parse_council_page(html: str) -> dict:
             "lea_slug": lea_slug,
             "lea_name": lea_name,
             "count": int(m.group(1)) if m else 0,
+            "kind": kind,
         })
     return {"last_update": parse_last_update(html), "leas": leas}
 
