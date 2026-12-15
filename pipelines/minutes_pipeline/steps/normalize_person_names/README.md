@@ -7,7 +7,7 @@ Deterministic fan-in step that normalises motion `proposer`/`seconder` person na
 1. **Registry lookup** (`person_names.normalize_person`): uses `persons.json`, keyed by `(public_body_slug, person_key(raw))`, where the key strips titles (`Cllr.`, `Councillor`, `Comhairleoir`, `Cathaoirleach`, `Mayor`, …), punctuation and accents (single-letter initials keep their accent), and rejoins split surname prefixes (`O’ Grady` / `O'Grady`).
    - Registered display form wins (`D. Pender`, `D. Bree`); merged keys listed in `merged_from` redirect to the same display.
    - Unregistered names fall back to a tidy display (titles dropped, whitespace collapsed, apostrophes joined, initials dotted); they are counted in `metadata.unregistered_keys` as the regeneration trigger, not errors.
-2. **Guards**: values containing a comma (multi-person lists like `Cllrs. A. One, B. Two`) are tidied only, never registry-merged; role-only values (`Mayor`, `Cathaoirleach`) are kept verbatim because they are recorded text, not names. `None`/empty stay `None`.
+2. **Guards**: a single shared `is_single_person_value` predicate keeps non-person values out of registry entries, merge candidates and lookup. Multi-person lists (comma/semicolon/ampersand/slash or an `and`/`agus` connector, e.g. `Cllrs. A. One, B. Two`) are tidied only, never registry-merged; role-only values (`Mayor`, `Cathaoirleach`, `An Leas Ardmhéara`, `Príomh Chomhairleoir`) and group/organisation strings (`The group: …`, `Sinn Féin Councillors`, plural-titled collective labels) are kept whitespace-collapsed verbatim because they are recorded text, not a single person's name. `None`/empty stay `None`.
 3. **Backfill**: standalone `--input assembled.json --output assembled-normalised.json` on the publish path, then `export_motions` (applies hold-backs). Idempotent: normalising twice yields the same result.
 
 ## Registry (`persons.json`)
@@ -17,7 +17,8 @@ Generated once from the canonical corpus by `generate_persons.py --corpus <outpu
 ## Fail-closed policy
 
 - Missing `persons.json` is fatal — the step does not silently fall back to tidy-only for the whole corpus.
-- Duplicate or malformed registry entries raise `ValueError` in `build_lookup`.
+- Duplicate or malformed registry entries raise `ValueError` in `build_lookup`; a registry key or display that does not pass `is_single_person_value` (a multi-person list, group string or role-only value) is also rejected.
+- Regeneration (`generate_persons.py`) preserves reviewed merges without re-emitting merged-away keys as standalone entries, folds their occurrence counts into the target, keeps only manually reviewed displays, and lists removed keys in the review file.
 - `errors.json` is written as `[]`; the step records counts, not errors.
 
 ## Input / Output

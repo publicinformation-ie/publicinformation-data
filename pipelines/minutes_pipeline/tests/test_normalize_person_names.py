@@ -6,6 +6,7 @@ from steps.normalize_person_names.process import normalize_records, run
 from steps.normalize_person_names.generate_persons import (
     build_entries,
     initial_full_candidates,
+    merge_with_existing,
     surname_only_candidates,
     surname_spelling_candidates,
 )
@@ -85,6 +86,21 @@ def test_build_lookup_rejects_malformed_entries():
         ])
 
 
+def test_build_lookup_rejects_multi_person_and_role_entries():
+    with pytest.raises(ValueError):
+        build_lookup([{
+            "public_body_slug": "offaly",
+            "key": "john carroll and john clendennen",
+            "display": "John Carroll and Cllr John Clendennen",
+            "merged_from": ["j clendennen"], "count": 2,
+        }])
+    with pytest.raises(ValueError):
+        build_lookup([{
+            "public_body_slug": "south-dublin", "key": "the",
+            "display": "The Chair", "merged_from": [], "count": 2,
+        }])
+
+
 def test_normalize_person_registry_hit_merge_and_fallback():
     lookup = build_lookup(REGISTRY_ENTRIES)
     assert normalize_person("Cllr. Daniel Pender", "carlow", lookup) == "D. Pender"
@@ -105,11 +121,50 @@ def test_normalize_person_idempotent():
         assert normalize_person(once, "carlow", lookup) == once
 
 
-def test_normalize_person_never_merges_comma_lists():
-    lookup = build_lookup(REGISTRY_ENTRIES)
+def test_person_key_nfd_accented_initial_keeps_distinction():
+    # Decomposed Unicode input must keep the accented initial distinct too.
+    assert person_key("A\u0301. Smith") == person_key("Á. Smith")
+    assert person_key("A\u0301. Smith") != person_key("A. Smith")
+
+
+def test_normalize_person_never_rewrites_multi_person_or_role_strings():
+    # Deliberately corrupt raw lookup entries: none may be applied.
+    lookup = {
+        ("offaly", "j clendennen"): "John Carroll and Cllr John Clendennen",
+        ("offaly", "john carroll and john clendennen"):
+            "John Carroll and Cllr John Clendennen",
+        ("south-dublin", "the"): "The Chair",
+        ("cork-city", "ardmheara"): "t-Ardmhéara",
+    }
+    # The Offaly bug: a single councillor must never be rewritten to a
+    # two-person string.
+    assert normalize_person("Cllr. J. Clendennen", "offaly", lookup) == "J. Clendennen"
+    # Role-only strings stay as recorded, not rewritten to another office.
+    assert normalize_person("the Mayor", "south-dublin", lookup) == "the Mayor"
+    assert normalize_person("An Leas Ardmhéara", "cork-city", lookup) == "An Leas Ardmhéara"
+    # A multi-person string is tidied only even if its key matches a registry slot.
     assert normalize_person(
-        "Cllrs. A. Baker Bashua, M. Howard", "clare", lookup
-    ) == "A. Baker Bashua, M. Howard"
+        "John Carroll and Cllr John Clendennen", "offaly",
+        {("offaly", "john carroll and john clendennen"): "WRONG"},
+    ) == "John Carroll and Cllr John Clendennen"
+    # Group/plural-titled strings are kept verbatim, not tidied or merged.
+    assert normalize_person(
+        "The group: Joanna Byrne, Kevin Meenan", "louth",
+        {("louth", "group"): "WRONG"},
+    ) == "The group: Joanna Byrne, Kevin Meenan"
+    assert normalize_person("Cllrs. P. Gogarty", "south-dublin", {}) == "Cllrs. P. Gogarty"
+
+
+def test_normalize_person_never_merges_comma_lists_even_on_key_collision():
+    lookup = build_lookup([
+        {"public_body_slug": "sligo", "key": "d bree",
+         "display": "D. Bree", "merged_from": [], "count": 1},
+    ])
+    # "D. Bree, Councillor" has the same person_key (d bree) as D. Bree if
+    # the comma guard is absent; it must be tidied only, not registry-merged.
+    assert normalize_person(
+        "D. Bree, Councillor", "sligo", lookup
+    ) == "D. Bree, Councillor"
 
 
 def test_normalize_person_keeps_role_only_strings():
@@ -123,6 +178,65 @@ def test_normalize_person_keeps_role_only_strings():
 def _rec(slug, date, proposer=None, seconder=None):
     return {"public_body_slug": slug, "meeting_date": date,
             "proposer": proposer, "seconder": seconder}
+
+
+def test_build_entries_excludes_multi_person_and_role_group_strings():
+    records = [_rec("x", "2020-01-01", proposer=v) for v in [
+        "Cllr John Carroll and Cllr John Clendennen",
+        "Cllrs. X & Y",
+        "Cllr. A. One; Cllr. B. Two",
+        "The Mayor",
+        "An Leas Ardmhéara",
+        "t-Ardmhéara",
+        "The Lord Mayor",
+        "An tArdmhéara",
+        "An tÁrd Mhéara",
+        "An Leas Árd-Mhéara",
+        "the Director",
+        "Chief Executive",
+        "County Manager",
+        "Sinn Féin Councillors",
+        "The Labour Party",
+        "The group: Joanna Byrne, Kevin Meenan",
+        "Ballina Municipal District Councillors",
+        "Cllrs. P. Gogarty",
+        "All Members",
+        "10 members",
+        "The Arts Committee",
+    ]]
+    assert build_entries(records) == []
+
+
+def test_initial_full_candidates_ignore_multi_person_targets():
+    # Offaly regression: "and" joins two councillors; it must never be a
+    # merge target for one of them.
+    records = [
+        _rec("offaly", "2017-11-20", proposer="Cllr. J. Clendennen"),
+        _rec("offaly", "2023-01-23",
+             proposer="Cllr John Carroll and Cllr John Clendennen"),
+    ]
+    candidates, ambiguous = initial_full_candidates(records)
+    assert candidates == []
+    assert ambiguous == []
+
+
+def test_merge_with_existing_preserves_merges_and_stays_valid():
+    records = [
+        _rec("carlow", "2020-01-01", proposer="Cllr. Daniel Pender"),
+        _rec("carlow", "2020-02-01", proposer="D. Pender"),
+    ]
+    entries = build_entries(records)
+    existing = [{
+        "public_body_slug": "carlow", "key": "daniel pender",
+        "display": "Daniel Pender", "merged_from": ["d pender"],
+        "count": 1, "source_method": "manual", "reason": "reviewed",
+    }]
+    merged, removed = merge_with_existing(entries, existing)
+    lookup = build_lookup(merged)
+    assert lookup[("carlow", "d pender")] == "Daniel Pender"
+    assert removed == []
+    assert len(merged) == 1
+    assert merged[0]["count"] == 2
 
 
 def test_build_entries_display_frequency_and_tiebreak():
@@ -210,6 +324,10 @@ def test_normalize_records_rewrites_only_person_fields_and_counts():
          "public_body_slug": "clare", "motion_text": "That…",
          "status": "carried", "meeting_date": "2024-03-01",
          "proposer": "Cllr. D. Bree", "seconder": "Mayor"},
+        {"motion_id": "sligo/2024-04-01/m001", "public_body_id": 1716,
+         "public_body_slug": "sligo", "motion_text": "That…",
+         "status": "carried", "meeting_date": "2024-04-01",
+         "proposer": "D. Bree, Councillor", "seconder": "the Mayor"},
     ]
     original = [dict(r) for r in records]
     out, notes = normalize_records(records, lookup)
@@ -226,6 +344,10 @@ def test_normalize_records_rewrites_only_person_fields_and_counts():
     m3 = by_id["clare/2024-03-01/m001"]
     assert m3["proposer"] == "D. Bree"                # tidy fallback, other body
     assert m3["seconder"] == "Mayor"                  # role-only preserved
+    # Comma list key-collides with sligo:d bree if the guard is absent.
+    m4 = by_id["sligo/2024-04-01/m001"]
+    assert m4["proposer"] == "D. Bree, Councillor"
+    assert m4["seconder"] == "the Mayor"              # role phrase preserved
     assert notes["changed"] == 3
     assert notes["registry_hits"] == 1
     assert notes["tier1_merges_applied"] == 1
