@@ -9,6 +9,7 @@ TITLE_TOKENS = {
     "councillor", "councillors", "councilor", "cllr", "cllrs", "clr",
     "comhairleoir", "priomh", "cathaoirleach", "leas", "mayor", "chair",
     "mr", "mrs", "ms", "dr", "senator", "td",
+    "an",  # Irish article in e.g. "An Cathaoirleach, Cllr. John Dolan"
 }
 
 _SURNAME_PREFIXES = {"o", "mc", "mac"}
@@ -43,3 +44,34 @@ def person_key(raw) -> str:
             merged.append(tokens[i])
             i += 1
     return " ".join(merged)
+
+
+_INITIAL_DOT = re.compile(r"(?<=\b[^\W\d_])\.(?=[^\W\d_])", flags=re.UNICODE)
+_SINGLE_LETTER = re.compile(r"^[^\W\d_]$", flags=re.UNICODE)
+_APOSTROPHE_SPACES = re.compile(r"\s*([’'‘])\s*")
+
+
+def _title_core(token):
+    core = re.sub(r"^[^\w]+|[^\w]+$", "", token.lower(), flags=re.UNICODE)
+    return _strip_accents(core)
+
+
+def tidy_display(raw):
+    """Deterministic bare-name display: leading titles dropped, whitespace
+    collapsed, spaces around apostrophes removed, initials dotted.
+
+    Titles are dropped only as a leading run (so "John Moran, Mayor of
+    Limerick" keeps its recorded wording); the registry, keyed by
+    person_key (which drops titles anywhere), supplies the display form
+    for known people. Returns None for None/empty/all-title input."""
+    if not isinstance(raw, str) or not raw.strip():
+        return None
+    s = _APOSTROPHE_SPACES.sub(r"\1", raw.strip())
+    s = _INITIAL_DOT.sub(". ", s)
+    tokens = s.split()
+    while tokens and _title_core(tokens[0]) in TITLE_TOKENS:
+        tokens.pop(0)
+    tokens = [t + "." if _SINGLE_LETTER.match(t) else t for t in tokens]
+    if not tokens:
+        return None
+    return " ".join(tokens)
