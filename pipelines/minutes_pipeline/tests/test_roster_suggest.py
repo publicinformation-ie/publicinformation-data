@@ -121,7 +121,7 @@ def test_spelling_both_on_roster_confirmed_distinct():
     doc = build_suggestions(
         [roster_rec("Sean", "McGuinness"), roster_rec("Shane", "McGuiness")],
         records, registry, review(spelling=spelling))
-    assert doc["suggestions"] == []
+    assert [s for s in doc["suggestions"] if s["kind"] != "link"] == []
     assert any(u["reason"] == "confirmed_distinct" for u in doc["unsettled"])
 
 
@@ -131,7 +131,7 @@ def test_spans_earlier_term_not_suggested():
     doc = build_suggestions(
         [roster_rec("Clifford", "Kelly")], records, registry,
         review(initial=[{"public_body_slug": "x", "initial_key": "c kelly"}]))
-    assert doc["suggestions"] == []
+    assert [s for s in doc["suggestions"] if s["kind"] != "link"] == []
     assert doc["unsettled"][0]["reason"] == "spans_earlier_term"
     assert TERM_START == "2024-06-07"
 
@@ -144,7 +144,7 @@ def test_undated_occurrence_blocks_current_term_suggestion():
     doc = build_suggestions(
         [roster_rec("Clifford", "Kelly")], records, registry,
         review(initial=[{"public_body_slug": "x", "initial_key": "c kelly"}]))
-    assert doc["suggestions"] == []
+    assert [s for s in doc["suggestions"] if s["kind"] != "link"] == []
     assert doc["unsettled"][0]["reason"] == "spans_earlier_term"
 
 
@@ -325,3 +325,43 @@ def test_caveat_and_council_last_update_from_roster():
     assert doc["caveat"] == CAVEAT
     assert doc["council_last_update"] == {"x": "2026-09-03"}
     assert doc["term_start"] == "2024-06-07"
+
+
+def test_exact_match_yields_link_suggestion():
+    doc = build_suggestions(
+        [roster_rec("Clifford", "Kelly")],
+        [occ("Clifford Kelly")],
+        [entry("clifford kelly", "Clifford Kelly")],
+        review())
+    link = doc["suggestions"][0]
+    assert link["kind"] == "link" and link["case"] == "exact"
+    assert link["roster"]["councillor_id"] == "x/clifford-kelly"
+    assert doc["approve_links"] is False
+
+
+def test_exact_match_duplicate_roster_names_never_links():
+    a = roster_rec("John", "Kelly", lea="Area A")
+    b = roster_rec("John", "Kelly", lea="Area B")
+    doc = build_suggestions([a, b], [occ("John Kelly")],
+                             [entry("john kelly", "John Kelly")], review())
+    assert doc["suggestions"] == []
+    assert doc["unsettled"][0]["reason"] == "multiple_roster_matches"
+
+
+def test_exact_match_spanning_earlier_term_not_linked():
+    doc = build_suggestions(
+        [roster_rec("Clifford", "Kelly")],
+        [occ("Clifford Kelly", date="2019-05-01"), occ("Clifford Kelly")],
+        [entry("clifford kelly", "Clifford Kelly")], review())
+    assert doc["suggestions"] == []
+
+
+def test_entry_with_stored_id_absent_from_roster_is_stale_link():
+    e = entry("clifford kelly", "Clifford Kelly")
+    e["councillor_id"] = "x/clifford-kelley"
+    doc = build_suggestions([roster_rec("Clifford", "Kelly")],
+                             [occ("Clifford Kelly")], [e], review())
+    assert doc["stale_links"] == [{
+        "public_body_slug": "x", "key": "clifford kelly",
+        "councillor_id": "x/clifford-kelley"}]
+    assert doc["suggestions"] == []  # stored different ID: never overwritten

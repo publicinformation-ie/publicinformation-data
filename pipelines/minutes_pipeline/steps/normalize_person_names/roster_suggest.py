@@ -265,6 +265,46 @@ def build_suggestions(roster: list[dict], records: list[dict],
             ]
             consider(slug, source, "spelling", matches)
 
+    # Case 4: exact-match link suggestions.
+    for (slug, key), reg in sorted(registry_by_slot.items()):
+        if (slug, key) in settled or (slug, key) in seen_suggestions:
+            continue
+        if reg.get("councillor_id"):
+            continue  # never overwrite a stored ID (stale links reported below)
+        if not current_term(slug, key):
+            continue
+        matches = [e for e in roster_by_slug.get(slug, [])
+                   if e["key"] == key or e["unsplit_key"] == key]
+        if not matches:
+            continue
+        if len(matches) > 1:
+            names = ", ".join(sorted(m["record"].get("name") or "" for m in matches))
+            add_unsettled(slug, key, "exact", "multiple_roster_matches",
+                          f"multiple roster councillors match {key!r}: {names}")
+            continue
+        entry = matches[0]
+        rec = entry["record"]
+        sstat = stat(slug, key)
+        base = {
+            "suggestion_id": f"{slug}/{key}",
+            "case": "exact",
+            "public_body_slug": slug,
+            "source_key": key,
+            "source_count": sstat["count"],
+            "source_range": sstat["range"],
+            "roster": {
+                "councillor_id": rec.get("councillor_id"),
+                "name": rec.get("name"),
+                "lea_name": rec.get("lea_name"),
+                "source_url": (rec.get("provenance") or {}).get("source_url"),
+            },
+            "approved": False,
+        }
+        if entry["split"]:
+            base["flags"] = ["roster_initials_split"]
+        suggestions.append({**base, "kind": "link", "target_key": key})
+        seen_suggestions.add((slug, key))
+
     # Registry keys wholly in the current term but absent from the roster.
     not_on_roster = []
     for (slug, key), reg in sorted(registry_by_slot.items()):
@@ -281,6 +321,21 @@ def build_suggestions(roster: list[dict], records: list[dict],
                 "count": s["count"], "range": s["range"],
             })
 
+    roster_ids_by_slug: dict[str, set] = {}
+    for rec in roster:
+        slug = rec.get("authority_slug") or rec.get("public_body_slug") or ""
+        cid = rec.get("councillor_id")
+        if slug and cid:
+            roster_ids_by_slug.setdefault(slug, set()).add(cid)
+    stale_links = []
+    for (slug, key), reg in registry_by_slot.items():
+        cid = reg.get("councillor_id")
+        if cid and cid not in roster_ids_by_slug.get(slug, set()):
+            stale_links.append({
+                "public_body_slug": slug, "key": key, "councillor_id": cid,
+            })
+    stale_links.sort(key=lambda r: (r["public_body_slug"], r["key"]))
+
     suggestions.sort(key=lambda s: (s["public_body_slug"], s["source_key"], s["case"]))
     unsettled.sort(key=lambda u: (u["public_body_slug"], u["source_key"], u["case"]))
     # De-duplicate unsettled rows for the same slot+reason (spelling pairs).
@@ -295,7 +350,9 @@ def build_suggestions(roster: list[dict], records: list[dict],
         "caveat": caveat,
         "term_start": TERM_START,
         "council_last_update": council_last_update,
+        "approve_links": False,
         "suggestions": suggestions,
         "unsettled": deduped,
         "not_on_roster": not_on_roster,
+        "stale_links": stale_links,
     }
