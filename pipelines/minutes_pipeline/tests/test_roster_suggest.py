@@ -281,6 +281,33 @@ def test_suggest_cli_writes_review_and_digest(tmp_path, monkeypatch):
     assert "clifford kelly" in md
 
 
+def test_approved_changes_survive_regeneration():
+    from steps.normalize_person_names.generate_persons import (
+        build_entries,
+        merge_with_existing,
+    )
+
+    records = [occ("C. Kelly"), occ("C. Kelly"), occ("Clifford Kelly"),
+               occ("Brady")]
+    registry = build_entries(records)
+    display = _suggestion(kind="display_change", display="Philip Brady",
+                          source_key="brady", suggestion_id="x/brady")
+    display.pop("target_key"); display.pop("target_count"); display.pop("target_range")
+    applied, applied_ids, skipped = apply_suggestions(
+        registry, _doc([_suggestion(), display]))
+    assert skipped == []
+
+    regenerated, removed = merge_with_existing(build_entries(records), applied)
+    assert removed == []
+    by_key = {e["key"]: e for e in regenerated}
+    assert "c kelly" not in by_key
+    assert by_key["clifford kelly"]["merged_from"] == ["c kelly"]
+    assert by_key["clifford kelly"]["source_method"] == "manual"
+    assert "unofficial" in by_key["clifford kelly"]["reason"]
+    assert by_key["brady"]["display"] == "Philip Brady"
+    assert by_key["brady"]["source_method"] == "manual"
+
+
 def test_caveat_and_council_last_update_from_roster():
     doc = build_suggestions([roster_rec("Philip", "Brady")], [], [], review())
     assert doc["caveat"] == CAVEAT

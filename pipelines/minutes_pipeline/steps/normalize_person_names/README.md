@@ -14,6 +14,34 @@ Deterministic fan-in step that normalises motion `proposer`/`seconder` person na
 
 Generated once from the canonical corpus by `generate_persons.py --corpus <output.json> --registry persons.json --review <review.json>`, which also writes Tier-1 candidates (initial↔full, surname-only, spelling pairs) for human review. Approved merges are encoded by hand as `merged_from` + `reason` + `source_method: "manual"`; ambiguous candidates stay unmerged. Remaining research (councillor lists) is noted in `openspec/changes/minutes-vocabulary-normalisation/followups.md`. Regeneration preserves reviewed display/merge fields and lists removed keys.
 
+## Roster-backed suggestions
+
+`suggest_from_roster.py` uses the councillors pipeline roster
+(`pipelines/councillors_pipeline/`) to suggest merges/displays for the
+Tier-1 ambiguous cases (initial forms, surname-only keys, spelling pairs).
+It only ever **suggests** — a maintainer approves each suggestion in
+`roster-review.json` (`"approved": true`) and
+`apply_roster_suggestions.py` applies the approved ones to `persons.json`
+as manual merges. Unapproved suggestions and stale ones are left alone.
+
+```bash
+python suggest_from_roster.py --roster <canonicalize_roster/output.json> \
+  --corpus <canonicalize_motions/output.json> --registry persons.json \
+  --review <review-candidates.json> --out-dir <dir>   # writes roster-review.json/.md
+# review the digest, set "approved": true on suggestions to accept, then:
+python apply_roster_suggestions.py --review-file <dir>/roster-review.json --registry persons.json
+```
+
+Current-term rule: a key is only suggested if **every** corpus occurrence
+in that council is dated on/after 2024-06-07 (local elections); keys
+spanning earlier terms are reported as `spans_earlier_term`, never merged.
+The tool never creates registry entries (regeneration would drop them);
+with no exact full-name target it suggests a display change instead, and
+when the registry name differs from the roster (e.g. "Mike" vs
+"Michael Bray") it reports `registry_name_differs` rather than guessing.
+
+Councillor names come from contactyourtd.ie, an independent, manually maintained aggregator that is not an official source. Its list may lag resignations and co-options. Treat each suggestion as a lead to confirm, not as proof.
+
 ## Fail-closed policy
 
 - Missing `persons.json` is fatal — the step does not silently fall back to tidy-only for the whole corpus.
