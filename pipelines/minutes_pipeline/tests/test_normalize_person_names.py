@@ -1,6 +1,11 @@
 import pytest
 
-from steps.normalize_person_names.person_names import person_key, tidy_display
+from steps.normalize_person_names.person_names import (
+    build_lookup,
+    normalize_person,
+    person_key,
+    tidy_display,
+)
 
 
 @pytest.mark.parametrize("raw", [
@@ -44,6 +49,51 @@ def test_tidy_display():
     assert tidy_display(None) is None
     assert tidy_display("") is None
     assert tidy_display("Mayor") is None
+
+
+REGISTRY_ENTRIES = [
+    {"public_body_slug": "carlow", "key": "d pender", "display": "D. Pender",
+     "merged_from": ["daniel pender"], "count": 13},
+    {"public_body_slug": "sligo", "key": "d bree", "display": "D. Bree",
+     "merged_from": [], "count": 1617},
+]
+
+
+def test_build_lookup_redirects_merged_keys():
+    lookup = build_lookup(REGISTRY_ENTRIES)
+    assert lookup[("carlow", "d pender")] == "D. Pender"
+    assert lookup[("carlow", "daniel pender")] == "D. Pender"
+    assert ("sligo", "d pender") not in lookup
+
+
+def test_build_lookup_rejects_malformed_entries():
+    with pytest.raises(ValueError):
+        build_lookup([{"public_body_slug": "x", "key": "a b"}])  # no display
+    with pytest.raises(ValueError):
+        build_lookup(REGISTRY_ENTRIES + [
+            {"public_body_slug": "carlow", "key": "d pender",
+             "display": "Other Pender", "merged_from": [], "count": 1},
+        ])
+
+
+def test_normalize_person_registry_hit_merge_and_fallback():
+    lookup = build_lookup(REGISTRY_ENTRIES)
+    assert normalize_person("Cllr. Daniel Pender", "carlow", lookup) == "D. Pender"
+    assert normalize_person("Daniel Pender", "carlow", lookup) == "D. Pender"
+    assert normalize_person("Councillor D. Bree", "sligo", lookup) == "D. Bree"
+    # Same name, different body: no entry -> tidy fallback only.
+    assert normalize_person("Cllr. D. Bree", "carlow", lookup) == "D. Bree"
+    # Unknown person: tidy fallback.
+    assert normalize_person("Cllr. Z. Unknown", "carlow", lookup) == "Z. Unknown"
+    assert normalize_person(None, "carlow", lookup) is None
+
+
+def test_normalize_person_idempotent():
+    lookup = build_lookup(REGISTRY_ENTRIES)
+    for raw in ["Cllr. Daniel Pender", "Councillor D. Bree", "Cllr. Z. Unknown",
+                "Comhairleoir K. O’Flynn", "Cllr R. O’ Grady"]:
+        once = normalize_person(raw, "carlow", lookup)
+        assert normalize_person(once, "carlow", lookup) == once
 
 
 def test_person_key_none_and_empty():
