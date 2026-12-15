@@ -365,3 +365,95 @@ def test_entry_with_stored_id_absent_from_roster_is_stale_link():
         "public_body_slug": "x", "key": "clifford kelly",
         "councillor_id": "x/clifford-kelley"}]
     assert doc["suggestions"] == []  # stored different ID: never overwritten
+
+
+def test_apply_merge_and_display_write_councillor_id():
+    registry = [entry("c kelly", "C. Kelly"), entry("clifford kelly", "Clifford Kelly")]
+    doc = build_suggestions([roster_rec("Clifford", "Kelly")],
+                            [occ("C. Kelly"), occ("Clifford Kelly")],
+                            registry, review(initial=[{"public_body_slug": "x", "initial_key": "c kelly"}]))
+    doc["suggestions"][0]["approved"] = True
+    new, applied, skipped = apply_suggestions(registry, doc)
+    assert skipped == [] and len(applied) == 1
+    tgt = [e for e in new if e["key"] == "clifford kelly"][0]
+    assert tgt["councillor_id"] == "x/clifford-kelly"
+
+
+def test_apply_display_change_writes_councillor_id():
+    registry = [entry("clifford kelly", "C. Kelly")]
+    doc = build_suggestions([roster_rec("Clifford", "Kelly")],
+                            [occ("Clifford Kelly")],
+                            [entry("clifford kelly", "C. Kelly")], review())
+    disp = _suggestion(kind="display_change", display="Clifford Kelly",
+                       source_key="clifford kelly")
+    disp.pop("target_key"); disp.pop("target_count"); disp.pop("target_range")
+    new, applied, skipped = apply_suggestions(registry, _doc([disp]))
+    assert skipped == [] and applied == ["x/c kelly"]
+    assert new[0]["display"] == "Clifford Kelly"
+    assert new[0]["councillor_id"] == "x/clifford-kelly"
+    assert "unofficial" in new[0]["reason"]
+    # And the generated exact-match suggestion would be a link, not a display change.
+    assert all(s["kind"] == "link" for s in doc["suggestions"])
+
+
+def test_apply_merge_skips_prefix_mismatch():
+    registry = [entry("c kelly", "C. Kelly"), entry("clifford kelly", "Clifford Kelly")]
+    sug = _suggestion(roster={"councillor_id": "other/clifford-kelly",
+                              "name": "Clifford Kelly"})
+    new, applied, skipped = apply_suggestions(registry, _doc([sug]))
+    assert new == registry and applied == []
+    assert skipped and "other/clifford-kelly" in skipped[0]
+
+
+def test_bulk_links_require_flag_and_roster():
+    doc = build_suggestions([roster_rec("Clifford", "Kelly")],
+                            [occ("Clifford Kelly")],
+                            [entry("clifford kelly", "Clifford Kelly")], review())
+    registry = [entry("clifford kelly", "Clifford Kelly")]
+    # flag off: nothing applied
+    new, applied, _ = apply_suggestions(registry, doc, roster=[roster_rec("Clifford", "Kelly")])
+    assert "councillor_id" not in new[0]
+    # flag on, no roster: skipped with a summary message, registry unchanged
+    doc["approve_links"] = True
+    new, applied, skipped = apply_suggestions(registry, doc)
+    assert "councillor_id" not in new[0] and any("roster" in s for s in skipped)
+    # flag on + roster: applied and validated
+    new, applied, skipped = apply_suggestions(registry, doc, roster=[roster_rec("Clifford", "Kelly")])
+    assert new[0]["councillor_id"] == "x/clifford-kelly" and applied
+
+
+def test_bulk_link_skipped_when_roster_no_longer_has_id():
+    doc = build_suggestions([roster_rec("Clifford", "Kelly")],
+                            [occ("Clifford Kelly")],
+                            [entry("clifford kelly", "Clifford Kelly")], review())
+    doc["approve_links"] = True
+    registry = [entry("clifford kelly", "Clifford Kelly")]
+    new, applied, skipped = apply_suggestions(registry, doc, roster=[])
+    assert "councillor_id" not in new[0] and skipped
+
+
+def test_bulk_link_validation_rejects_wrong_authority_and_name_drift():
+    doc = build_suggestions([roster_rec("Clifford", "Kelly")],
+                            [occ("Clifford Kelly")],
+                            [entry("clifford kelly", "Clifford Kelly")], review())
+    doc["approve_links"] = True
+    registry = [entry("clifford kelly", "Clifford Kelly")]
+    wrong_authority = [{**roster_rec("Clifford", "Kelly"), "authority_slug": "y"}]
+    new, applied, skipped = apply_suggestions(registry, doc, roster=wrong_authority)
+    assert "councillor_id" not in new[0] and skipped
+    drifted = [roster_rec("Cliffy", "Kelly")]
+    new, applied, skipped = apply_suggestions(registry, doc, roster=drifted)
+    assert "councillor_id" not in new[0] and skipped
+
+
+def test_bulk_link_never_overwrites_existing_councillor_id():
+    doc = build_suggestions([roster_rec("Clifford", "Kelly")],
+                            [occ("Clifford Kelly")],
+                            [entry("clifford kelly", "Clifford Kelly")], review())
+    doc["approve_links"] = True
+    existing = entry("clifford kelly", "Clifford Kelly")
+    existing["councillor_id"] = "x/clifford-kelley"
+    new, applied, skipped = apply_suggestions(
+        [existing], doc, roster=[roster_rec("Clifford", "Kelly")])
+    assert new[0]["councillor_id"] == "x/clifford-kelley"
+    assert not applied and skipped
