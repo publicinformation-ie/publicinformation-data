@@ -33,6 +33,17 @@ def _load(path: str):
     return data
 
 
+def _load_roster(path: str):
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    if isinstance(data, dict):
+        if not isinstance(data.get("results"), list):
+            raise ValueError(f"roster {path} has no results list")
+        return data["results"]
+    if not isinstance(data, list):
+        raise ValueError(f"roster {path} is not a list or {{results: [...]}}")
+    return data
+
+
 def render_digest(doc: dict) -> str:
     lines = [doc.get("caveat", ""), ""]
     lines += ["## Roster list dates", "",
@@ -70,9 +81,13 @@ def render_digest(doc: dict) -> str:
                 target = f"display `{s.get('display')}`"
             flags = f" ({', '.join(s['flags'])})" if s.get("flags") else ""
             src_range = " .. ".join(str(d) for d in s.get("source_range") or [])
+            span = ""
+            if "source_current_term_count" in s:
+                span = (f" [{s.get('source_current_term_count')} current term, "
+                        f"{s.get('source_earlier_term_count')} earlier/undated]")
             lines.append(
                 f"- `{s['source_key']}` ({s['case']}, {s.get('source_count')} "
-                f"occurrence(s), {src_range}) -> {target}; roster: "
+                f"occurrence(s){span}, {src_range}) -> {target}; roster: "
                 f"{s['roster'].get('name')} [{s['roster'].get('lea_name')}]"
                 f"{flags} — {s['roster'].get('source_url')}")
         lines.append("")
@@ -126,7 +141,7 @@ def main() -> None:
     parser.add_argument("--out-dir", required=True)
     args = parser.parse_args()
 
-    roster = _load(args.roster)
+    roster = _load_roster(args.roster)
     records = _load(args.corpus)
     registry = _load(args.registry)
     review = _load(args.review)

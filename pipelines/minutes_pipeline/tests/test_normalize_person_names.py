@@ -437,6 +437,29 @@ def test_normalize_mixed_date_merge_target_only_links_post_term():
     assert out[1]["seconder_councillor_id"] == "x/clifford-kelly"
 
 
+def test_normalize_date_gate_fails_closed_on_malformed_dates():
+    e = {"public_body_slug": "x", "key": "clifford kelly",
+         "display": "Clifford Kelly", "merged_from": [], "count": 1,
+         "councillor_id": "x/clifford-kelly"}
+    lookup = build_lookup([e])
+    ids = build_id_lookup([e])
+    records = [
+        {"public_body_slug": "x", "meeting_date": "2024-06-07",
+         "proposer": "Clifford Kelly", "seconder": None},
+        {"public_body_slug": "x", "meeting_date": "2024-06-06",
+         "proposer": "Clifford Kelly", "seconder": None},
+        {"public_body_slug": "x", "meeting_date": "2024-13-01",
+         "proposer": "Clifford Kelly", "seconder": None},
+        {"public_body_slug": "x", "meeting_date": "not-a-date",
+         "proposer": "Clifford Kelly", "seconder": None},
+        {"public_body_slug": "x", "meeting_date": "2025-03-01T10:00:00",
+         "proposer": "Clifford Kelly", "seconder": None},
+    ]
+    out, _ = normalize_records(records, lookup, id_lookup=ids)
+    assert [r["proposer_councillor_id"] for r in out] == [
+        "x/clifford-kelly", None, None, None, None]
+
+
 def test_build_id_lookup_maps_merged_keys_and_validates_prefix():
     from steps.normalize_person_names.person_names import build_id_lookup
     e = {"public_body_slug": "x", "key": "clifford kelly",

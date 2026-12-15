@@ -98,6 +98,10 @@ def apply_suggestions(registry: list[dict], doc: dict, roster=None):
                 continue
             if source not in tgt.setdefault("merged_from", []):
                 tgt["merged_from"].append(source)
+            for alias in src.get("merged_from", []) or []:
+                if alias not in (target_key, source) and \
+                        alias not in tgt["merged_from"]:
+                    tgt["merged_from"].append(alias)
             tgt["count"] = (tgt.get("count") or 0) + (src.get("count") or 0)
             _write_id(tgt, cid, reason)
             entries.remove(src)
@@ -121,6 +125,10 @@ def apply_suggestions(registry: list[dict], doc: dict, roster=None):
             _write_id(entry, cid, reason)
             applied.append(sid)
         elif kind == "link":
+            if not doc.get("approve_links"):
+                skipped.append(
+                    f"{sid}: skipped, link suggestions require class approval "
+                    f"(approve_links: true) and a roster")
             continue  # class approval only, handled below
         else:
             skipped.append(f"{sid}: skipped, unknown suggestion kind {kind!r}")
@@ -188,7 +196,11 @@ def apply_suggestions(registry: list[dict], doc: dict, roster=None):
 def _load_roster(path: str):
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     if isinstance(data, dict):
-        return data.get("results", data)
+        if not isinstance(data.get("results"), list):
+            raise ValueError(f"roster {path} has no results list")
+        return data["results"]
+    if not isinstance(data, list):
+        raise ValueError(f"roster {path} is not a list or {{results: [...]}}")
     return data
 
 

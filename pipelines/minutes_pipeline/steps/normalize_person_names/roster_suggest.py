@@ -14,6 +14,7 @@ Current-term rule: a key is eligible only if every corpus occurrence of
 that key in that council is dated on/after TERM_START (2024-06-07).
 """
 import sys
+from datetime import date
 from pathlib import Path
 
 try:
@@ -28,11 +29,26 @@ except ImportError:  # run as a plain script from this directory
     from person_names import person_key
 
 TERM_START = "2024-06-07"
+TERM_START_DATE = date(2024, 6, 7)
 
 CAVEAT = ("Councillor names come from contactyourtd.ie, an independent, "
           "manually maintained aggregator that is not an official source. "
           "Its list may lag resignations and co-options. Treat each "
           "suggestion as a lead to confirm, not as proof.")
+
+
+def is_current_term_date(value) -> bool:
+    """True only for an ISO date string on/after TERM_START.
+
+    Fails closed: missing, malformed or non-date values are not current term.
+    """
+    if not isinstance(value, str):
+        return False
+    try:
+        parsed = date.fromisoformat(value)
+    except ValueError:
+        return False
+    return parsed >= TERM_START_DATE
 
 
 def roster_key(first_name: str, last_name: str) -> tuple[str, bool]:
@@ -107,39 +123,73 @@ def build_suggestions(roster: list[dict], records: list[dict],
     suggestions: list[dict] = []
     unsettled: list[dict] = []
     seen_suggestions: set[tuple[str, str]] = set()
+    accounted: set[tuple[str, str]] = set()
 
     def stat(slug, key):
         return stats.get((slug, key), {"count": 0, "range": [None, None], "dates": []})
 
-    def current_term(slug, key) -> bool:
-        # Every occurrence must be dated >= TERM_START. Stats count
-        # undated occurrences but _per_body_key_stats keeps only dated
-        # ones in "dates", so also require dates to cover the count —
-        # an undated occurrence might belong to an earlier term.
+    def entry_term_stats(slug, reg) -> dict:
+        """Occurrence stats across an entry's primary key and merged aliases."""
+        count = 0
+        dates: list = []
+        for k in [reg.get("key"), *(reg.get("merged_from") or [])]:
+            s = stat(slug, k)
+            count += s["count"]
+            dates.extend(s.get("dates") or [])
+        dated = sorted(d for d in dates if d)
+        rng = [dated[0], dated[-1]] if dated else [None, None]
+        current = sum(1 for d in dates if is_current_term_date(d))
+        return {
+            "count": count, "dates": dates, "range": rng,
+            "current": current, "earlier": count - current,
+            "undated": count - len(dates),
+        }
+
+    def slot_term_stats(slug, key) -> dict:
+        reg_entry = registry_by_slot.get((slug, key))
+        if reg_entry is not None:
+            return entry_term_stats(slug, reg_entry)
         s = stat(slug, key)
         dates = s.get("dates") or []
-        return (bool(dates) and len(dates) == s["count"]
-                and all(d >= TERM_START for d in dates))
+        current = sum(1 for d in dates if is_current_term_date(d))
+        return {
+            "count": s["count"], "dates": dates, "range": s["range"],
+            "current": current, "earlier": s["count"] - current,
+            "undated": s["count"] - len(dates),
+        }
+
+    def dates_all_current(tstats: dict) -> bool:
+        return (bool(tstats["dates"]) and len(tstats["dates"]) == tstats["count"]
+                and all(is_current_term_date(d) for d in tstats["dates"]))
+
+    def entry_has_current_term(slug, reg) -> bool:
+        return entry_term_stats(slug, reg)["current"] > 0
+
+    def entry_current_term(slug, reg) -> bool:
+        return dates_all_current(entry_term_stats(slug, reg))
 
     def add_unsettled(slug, source_key, case, reason, detail):
         unsettled.append({
             "public_body_slug": slug, "source_key": source_key,
             "case": case, "reason": reason, "detail": detail,
         })
+        accounted.add((slug, source_key))
 
     def resolve(slug, source_key, case, matches):
         """Exactly one roster match: merge, differs, or display change."""
         entry = matches[0]
         rec = entry["record"]
         rkey = entry["key"]
-        sstat = stat(slug, source_key)
+        tstats = slot_term_stats(slug, source_key)
         base = {
             "suggestion_id": f"{slug}/{source_key}",
             "case": case,
             "public_body_slug": slug,
             "source_key": source_key,
-            "source_count": sstat["count"],
-            "source_range": sstat["range"],
+            "source_count": tstats["count"],
+            "source_current_term_count": tstats["current"],
+            "source_earlier_term_count": tstats["earlier"],
+            "source_range": tstats["range"],
             "roster": {
                 "councillor_id": rec.get("councillor_id"),
                 "name": rec.get("name"),
@@ -151,27 +201,10 @@ def build_suggestions(roster: list[dict], records: list[dict],
         if entry["split"]:
             base["flags"] = ["roster_initials_split"]
 
-        target = registry_by_slot.get((slug, rkey))
-        if rkey != source_key and target is not None:
-            tstat = stat(slug, rkey)
-            suggestions.append({
-                **base, "kind": "merge", "target_key": rkey,
-                "target_count": tstat["count"] if (slug, rkey) in stats
-                else target.get("count"),
-                "target_range": tstat["range"],
-            })
-            seen_suggestions.add((slug, source_key))
-            return
-
-        if rkey == source_key:
-            suggestions.append({**base, "kind": "display_change",
-                                "display": rec.get("name")})
-            seen_suggestions.add((slug, source_key))
-            return
-
-        # No exact-key registry entry: a same-surname full entry with a
-        # compatible initial (e.g. roster "Mike" vs registry "michael")
-        # is reported, never guessed.
+        # A same-surname full entry with a compatible initial (e.g. roster
+        # "Mike" vs registry "michael", or a competing Michael vs Martin)
+        # is reported as unsettled for both merges and display changes,
+        # never guessed across.
         src_toks = source_key.split()
         others = sorted(
             k for (s, k) in registry_by_slot
@@ -186,21 +219,49 @@ def build_suggestions(roster: list[dict], records: list[dict],
                 f"{', '.join(others)}")
             return
 
+        target = registry_by_slot.get((slug, rkey))
+        if rkey != source_key and target is not None:
+            tstat = stat(slug, rkey)
+            suggestions.append({
+                **base, "kind": "merge", "target_key": rkey,
+                "target_count": tstat["count"] if (slug, rkey) in stats
+                else target.get("count"),
+                "target_range": tstat["range"],
+            })
+            seen_suggestions.add((slug, source_key))
+            accounted.add((slug, source_key))
+            return
+
+        if rkey == source_key:
+            suggestions.append({**base, "kind": "display_change",
+                                "display": rec.get("name")})
+            seen_suggestions.add((slug, source_key))
+            accounted.add((slug, source_key))
+            return
+
         suggestions.append({**base, "kind": "display_change",
                             "display": rec.get("name")})
         seen_suggestions.add((slug, source_key))
+        accounted.add((slug, source_key))
 
     def consider(slug, source_key, case, matches):
-        if (slug, source_key) in settled or (slug, source_key) in seen_suggestions:
+        if ((slug, source_key) in settled
+                or (slug, source_key) in seen_suggestions
+                or (slug, source_key) in accounted):
             return
-        if not current_term(slug, source_key):
-            s = stat(slug, source_key)
-            undated = s["count"] - len(s.get("dates") or [])
+        if (slug, source_key) not in registry_by_slot:
+            return  # stale corpus candidate with no registry entry to change
+        reg_entry = registry_by_slot.get((slug, source_key))
+        if reg_entry is not None and reg_entry.get("councillor_id"):
+            return  # already linked: never re-suggested or overwritten
+        tstats = slot_term_stats(slug, source_key)
+        if not dates_all_current(tstats):
+            undated = tstats["undated"]
             note = (f" including {undated} undated occurrence(s)" if undated else "")
             add_unsettled(
                 slug, source_key, case, "spans_earlier_term",
                 f"occurrences of {source_key!r} in {slug} are not all dated "
-                f"on/after {TERM_START}{note} (range {s['range']}); "
+                f"on/after {TERM_START}{note} (range {tstats['range']}); "
                 "merges are key-level, so earlier-term occurrences are left alone")
             return
         if not matches:
@@ -265,11 +326,14 @@ def build_suggestions(roster: list[dict], records: list[dict],
             ]
             consider(slug, source, "spelling", matches)
 
-    # Case 4: exact-match link suggestions.
+    # Case 4: exact-match link suggestions. A link is emitted only for
+    # current-term occurrences (the emission date gate keeps earlier/undated
+    # occurrences null), so a key spanning earlier terms is still eligible.
     for (slug, key), reg in sorted(registry_by_slot.items()):
-        if (slug, key) in settled or (slug, key) in seen_suggestions:
+        if ((slug, key) in settled or (slug, key) in seen_suggestions
+                or (slug, key) in accounted):
             continue
-        if not current_term(slug, key):
+        if not entry_has_current_term(slug, reg):
             continue
         matches = [e for e in roster_by_slug.get(slug, [])
                    if e["key"] == key or e["unsplit_key"] == key]
@@ -292,14 +356,16 @@ def build_suggestions(roster: list[dict], records: list[dict],
                     f"{rec.get('name')!r} ({rec.get('councillor_id')!r}); "
                     "not overwriting")
             continue  # never overwrite a stored ID
-        sstat = stat(slug, key)
+        estats = entry_term_stats(slug, reg)
         base = {
             "suggestion_id": f"{slug}/{key}",
             "case": "exact",
             "public_body_slug": slug,
             "source_key": key,
-            "source_count": sstat["count"],
-            "source_range": sstat["range"],
+            "source_count": estats["count"],
+            "source_current_term_count": estats["current"],
+            "source_earlier_term_count": estats["earlier"],
+            "source_range": estats["range"],
             "roster": {
                 "councillor_id": rec.get("councillor_id"),
                 "name": rec.get("name"),
@@ -312,22 +378,83 @@ def build_suggestions(roster: list[dict], records: list[dict],
             base["flags"] = ["roster_initials_split"]
         suggestions.append({**base, "kind": "link", "target_key": key})
         seen_suggestions.add((slug, key))
+        accounted.add((slug, key))
 
-    # Registry keys wholly in the current term but absent from the roster.
+    # Roster-driven pass for remaining wholly-current-term keys: initial+
+    # surname and surname-only keys that match exactly one roster councillor
+    # (e.g. "p horgan" -> Peter Horgan) yield the existing merge/display
+    # suggestion. These remain individual approvals, and the strict term guard
+    # stays because merges/display changes are key-level.
+    for (slug, key), reg in sorted(registry_by_slot.items()):
+        if (slug, key) in settled or (slug, key) in accounted:
+            continue
+        if reg.get("councillor_id"):
+            continue
+        if not entry_current_term(slug, reg):
+            continue
+        toks = key.split()
+        if len(toks) == 1:
+            case = "surname_only"
+            matches = [
+                e for e in roster_by_slug.get(slug, [])
+                if e["surname"] == key
+            ]
+        elif len(toks) >= 2 and len(toks[0]) == 1:
+            case = "initial"
+            surname = _surname_of(key)
+            matches = [
+                e for e in roster_by_slug.get(slug, [])
+                if e["surname"] == surname
+                and _initial_compatible(key, e["key"])
+            ]
+        else:
+            continue
+        if not matches:
+            continue  # left for not_on_roster below
+        if len(matches) > 1:
+            names = ", ".join(sorted(m["record"].get("name") or "" for m in matches))
+            add_unsettled(slug, key, case, "multiple_roster_matches",
+                          f"multiple roster councillors match {key!r}: {names}")
+        else:
+            resolve(slug, key, case, matches)
+
+    # Every unlinked registry key with a current-term occurrence must land in
+    # exactly one of suggestions / unsettled / not_on_roster; keys spanning
+    # earlier terms that no earlier case touched are reported as unsettled.
     not_on_roster = []
     for (slug, key), reg in sorted(registry_by_slot.items()):
-        if not current_term(slug, key):
+        if (slug, key) in settled or (slug, key) in accounted:
+            continue
+        if reg.get("councillor_id"):
+            continue
+        estats = entry_term_stats(slug, reg)
+        if estats["current"] == 0:
+            continue
+        if not dates_all_current(estats):
+            undated = estats["undated"]
+            note = (f" including {undated} undated occurrence(s)" if undated else "")
+            add_unsettled(
+                slug, key, "registry", "spans_earlier_term",
+                f"occurrences of {key!r} in {slug} are not all dated "
+                f"on/after {TERM_START}{note} (range {estats['range']}); "
+                "merges are key-level, so earlier-term occurrences are left alone")
             continue
         roster_keys = set()
         for e in roster_by_slug.get(slug, []):
             roster_keys.add(e["key"])
             roster_keys.add(e["unsplit_key"])
         if key not in roster_keys:
-            s = stat(slug, key)
             not_on_roster.append({
                 "public_body_slug": slug, "key": key,
-                "count": s["count"], "range": s["range"],
+                "count": estats["count"], "range": estats["range"],
             })
+        else:
+            # Should have been handled by Case 4/resolve; keep it visible
+            # rather than silently dropping it.
+            add_unsettled(
+                slug, key, "registry", "unhandled_exact_match",
+                f"exact roster match for {key!r} in {slug} reached the "
+                "pack fallback without a suggestion or earlier decision")
 
     roster_ids_by_slug: dict[str, set] = {}
     for rec in roster:
