@@ -10,7 +10,10 @@ Additive (MINOR) schema change: `owl:versionInfo` 3.0.0 -> 3.1.0, new release di
 
 ### Added
 - Optional `proposer_councillor_id` and `seconder_councillor_id` fields on motion records in both the JSON-LD and CSV (and the per-body/per-district CSVs). Each is an `<authority-slug>/<name-slug>` identifier present only when the occurrence is dated on/after 2024-06-07 and its person is linked to a current-term councillor in the reviewed person registry; omitted in JSON-LD and empty in CSV otherwise. Fields are declared in `public/schemas/motions.schema.json` and `motions.csv-metadata.json`.
-- `proposer_councillor_id and seconder_councillor_id are derived from councillor names matched to contactyourtd.ie, an unofficial, independently maintained aggregator; treat as leads to confirm, not proof.` The roster itself is not published; only the derived identifiers appear.
+- `proposer_councillor_id` and `seconder_councillor_id` are derived from councillor names matched to contactyourtd.ie, an unofficial, independently maintained aggregator; treat as leads to confirm, not proof. The roster itself is not published; only the derived identifiers appear.
+
+### Changed
+- Content refresh (same 53,519 motion identifiers, schema and `owl:versionInfo`): 18,990 current-term proposer/seconder occurrences across 11,606 motions now carry a `councillor_id` (649 distinct identifiers); pre-2024, undated and unresolved occurrences stay `null`. Proposer/seconder display forms also follow the reviewed person registry for 3,128 records (roster-backed merges/display changes and earlier reviewed registry merges); motion identifiers, counts and other fields are unchanged. The remaining unresolved cases stay visible in the roster review pack.
 
 ## [motions person name normalisation] - 2026-12-15
 
