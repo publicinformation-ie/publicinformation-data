@@ -22,7 +22,9 @@ def _motion():
         "source_file_url": "https://www.meath.ie/system/files/media/file-uploads/2026-06/05-2026%20Minutes%20Navan%20MD.pdf",
         "motion_text": "To ask the Executive to approve the construction of a pedestrian crossing on Abbey Road.",
         "proposer": "Eddie Fennessy",
+        "proposer_councillor_id": "meath/eddie-fennessy",
         "seconder": "Francis Deane",
+        "seconder_councillor_id": None,
         "status": "not_recorded",
     }
 
@@ -41,6 +43,7 @@ def test_build_record_shape():
         "source_file_url": "https://www.meath.ie/system/files/media/file-uploads/2026-06/05-2026%20Minutes%20Navan%20MD.pdf",
         "motion_text": "To ask the Executive to approve the construction of a pedestrian crossing on Abbey Road.",
         "proposer": "Eddie Fennessy",
+        "proposer_councillor_id": "meath/eddie-fennessy",
         "seconder": "Francis Deane",
         "status": "not_recorded",
     }
@@ -57,9 +60,12 @@ def test_build_record_omits_null_fields():
     motion = _motion()
     motion["municipal_district"] = None
     motion["proposer"] = None
+    motion["proposer_councillor_id"] = None
     record = build_record(motion, {1511: "meath-county-council"})
     assert "municipal_district" not in record
     assert "proposer" not in record
+    assert "proposer_councillor_id" not in record
+    assert "seconder_councillor_id" not in record
     assert record["status"] == "not_recorded"
 
 
@@ -86,21 +92,26 @@ def test_transform_to_csv_rows_flattens_records():
     assert fieldnames == [
         "id", "public_body", "public_body_id", "motion_id", "municipal_district",
         "committee", "meeting_date", "meeting_type", "source_file_url", "motion_text",
-        "proposer", "seconder", "status",
+        "proposer", "proposer_councillor_id", "seconder", "seconder_councillor_id",
+        "status",
     ]
     assert rows[0]["id"] == records[0]["@id"]
     assert rows[0]["public_body"] == records[0]["public_body"]
     assert rows[0]["motion_id"] == "meath/2026-05-20/m001"
+    assert rows[0]["proposer_councillor_id"] == "meath/eddie-fennessy"
+    assert rows[0]["seconder_councillor_id"] == ""
 
 
 def test_transform_to_csv_rows_null_fields_become_empty_cells():
     motion = _motion()
     motion["municipal_district"] = None
     motion["proposer"] = None
+    motion["proposer_councillor_id"] = None
     records = [build_record(motion, {1511: "meath-county-council"})]
     _, rows = transform_to_csv_rows(records)
     assert rows[0]["municipal_district"] == ""
     assert rows[0]["proposer"] == ""
+    assert rows[0]["proposer_councillor_id"] == ""
 
 
 def _ttl_text(modified_date):
