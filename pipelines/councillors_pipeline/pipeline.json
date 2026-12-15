@@ -1,0 +1,9 @@
+{
+  "refresh_target_days": 30,
+  "body_list_step": "/pipelines/minutes_pipeline/steps/find_local_authorities",
+  "steps": [
+    "/pipelines/minutes_pipeline/steps/find_local_authorities",
+    "fetch_councillor_roster",
+    "canonicalize_roster"
+  ]
+}
