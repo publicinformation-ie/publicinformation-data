@@ -12,6 +12,7 @@
     "dedupe_minutes_files",
     "classify_meeting_scope",
     "canonicalize_motions",
+    "normalize_person_names",
     "export_motions"
   ],
   "body_list_step": "find_local_authorities",
