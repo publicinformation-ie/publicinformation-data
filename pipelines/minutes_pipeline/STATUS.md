@@ -1,0 +1,342 @@
+# Minutes Pipeline — Coverage Status and Gap Register
+
+**Last updated:** 2026-12-15
+**Published dataset:** 53,519 motions, 27 of 31 local authorities (`public/latest/motions/manifest.json`)
+
+This document is the single register of where minutes/motions coverage is incomplete.
+It is the foundation for a series of OpenSpec changes (proposed breakdown in
+[§6](#6-proposed-openspec-changes)): each gap below should be closed by work under one
+of those changes, and closed only when the published dataset shows it. Update this file
+as gaps close; do not let it drift from the published data.
+
+How coverage was measured (2026-12-14):
+
+- Published per-body CSVs in `public/latest/motions/bodies/` — row counts, meeting-date
+  ranges, years present, meeting types.
+- Step funnels: `uv run python pipelines/minutes_pipeline/status.py --all --csv` and
+  per-body `status.py --public-body <slug>`.
+- Step `errors.json` files (counts below are from the runs named in §2).
+
+Caveat: "fully covered" means *every file found on the pinned minutes page(s) was
+transformed, extracted and published*. No reconciliation against official council
+meeting calendars has been done, so a body can look complete while a meeting the
+council never posted (or posted somewhere unpinned) is missing. Verifying against
+meeting calendars is part of the archive-discovery work (GAP-12/13).
+
+## 1. Coverage by authority
+
+| Authority | Motions | Published range | Verdict |
+|---|---:|---|---|
+| Carlow | 129 | 2026-04-01 – 2026-10-28 | Shallow — 2026 only (GAP-12) |
+| Cavan | 548 | 2016-02-29 – 2026-06-08 | Sparse 2016–2023, then full (GAP-13) |
+| Clare | 1,171 | 2023-01-09 – 2026-10-12 | Shallow — from 2023 (GAP-12) |
+| Cork City | 7,277 | 2014-01-13 – 2026-10-12 | Covered |
+| Cork County | 219 | 2026-02-23 – 2026-11-11 | Shallow — 2026 only (GAP-12) |
+| Donegal | 496 | 2024-06-21 – 2026-07-20 | Shallow — from Jun 2024; ends Jul 2026 (GAP-12) |
+| Dublin City | 0 | — | **Absent** (GAP-01) |
+| Dún Laoghaire‑Rathdown | 0 | — | **Absent** — SharePoint, needs download (GAP-02) |
+| Fingal | 0 | — | **Absent** — page found, zero files (GAP-03) |
+| Galway City | 1,865 | 2014-04-28 – 2026-10-12 | **2022 missing**; 2023–24 thin (GAP-07) |
+| Galway County | 133 | 2026-01-12 – 2026-10-19 | Shallow — 2026 only (GAP-12) |
+| Kerry | 2,717 | 2022-01-17 – 2026-10-19 | Shallow — from 2022 (GAP-12) |
+| Kildare | 1,951 | 2019-01-28 – 2025-12-15 | **Stale** — no 2026 (GAP-10) |
+| Kilkenny | 1,169 | 2014-01-20 – 2026-10-19 | **2015 & 2017 missing** (GAP-08) |
+| Laois | 326 | 2026-04-15 – 2026-11-09 | Shallow — 2026 only (GAP-12) |
+| Leitrim | 0 | — | **Absent** — bot challenge (GAP-04) |
+| Limerick | 759 | 2023-09-25 – 2026-11-09 | Shallow — from Sep 2023 (GAP-12) |
+| Longford | 253 | 2025-01-15 – 2026-10-19 | Shallow — from 2025 (GAP-12); Dec 2025 file failed extraction (GAP-11) |
+| Louth | 950 | 2014-04-14 – 2026-10-19 | Sparse 2014–2021, then full (GAP-13) |
+| Mayo | 3,163 | 2013-09-09 – 2026-11-09 | Covered (early years sparse) |
+| Meath | 5,272 | 2009-01-12 – 2026-11-23 | Covered |
+| Monaghan | 443 | 2025-01-06 – 2026-07-20 | Published, collection blocked (GAP-05) |
+| Offaly | 424 | 2017-06-19 – 2026-10-19 | Sparse 2017–2023, then fuller (GAP-13) |
+| Roscommon | 219 | 2025-04-28 – 2026-10-19 | Shallow — from 2025 (GAP-12) |
+| Sligo | 11,593 | 2002-01-14 – 2026-11-16 | Covered — deepest archive |
+| South Dublin | 2,936 | 2006-12-11 – 2026-10-12 | Covered, minus 34 dead early files (GAP-09) |
+| Tipperary | 2,009 | 2015-02-12 – 2026-09-14 | Covered |
+| Waterford | 1,086 | 2019-01-10 – 2026-09-10 | Covered |
+| Westmeath | 1,082 | 2016-01-25 – 2026-11-30 | Covered (2022 dip: 15 motions) |
+| Wexford | 3,726 | 2008-01-14 – 2026-10-12 | Covered |
+| Wicklow | 1,603 | 2019-11-04 – 2026-07-06 | Published, collection blocked; no 2020 (GAP-06) |
+
+Meeting-type coverage is narrower than the table suggests: 15 bodies publish
+full-council motions only (Clare, Cork County, Donegal, Galway City, Kildare,
+Limerick, Longford, Louth, Monaghan, Roscommon, Sligo, South Dublin, Waterford,
+Wexford, Wicklow). See GAP-14.
+
+## 2. Downstream run, 2026-12-14 — extracted minutes fully processed, nothing new to publish
+
+The downstream steps were run in the main checkout over the merged extraction output
+(3,892 records, including the 259-file December round):
+
+```bash
+uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline \
+  --from resolve_meeting_date --to canonicalize_motions --force --stop-on-error
+# resolve_meeting_date 4,000 records (34 errors)
+# dedupe_minutes_files 3,966 records (34 duplicates dropped)
+# classify_meeting_scope 3,966 records (6 errors)
+# canonicalize_motions 53,874 motions (200 errors)
+```
+
+**Publish path warning:** `canonicalize_motions` output is *not* the publishable corpus.
+Publishing is: assemble previously published motions verbatim (`public/motions/*.json`)
+plus canonical motions from never-published files under hold rules, then
+`export_motions` (which applies `held_back.json`), then `scripts/transform_motions.py`.
+Publishing canonicalize output directly would regress the dataset.
+
+Re-running that assembly against the current published baseline reproduced the dataset
+exactly: **53,519 motions — 0 added, 0 removed, 0 changed.** The 194 motions the
+assembly proposed adding were precisely the held-back Dublin City (4) and Wicklow
+transcript (190) motions, removed again by the export hold-back. Working artifacts:
+`.cache/motions-round3-2026-12-14/` (`assembled.json`, `export.json`, hold lists).
+
+Conclusion: everything extractable that is currently publishable already is published.
+What remains unpublished is either held for human review (§4, GAP-15) or not yet
+collected (§3). `scripts/pipeline_status.py --pipeline minutes_pipeline` now reports
+`up_to_date`; its suggested `find_minutes_files → ocr_minutes_files` window is a fresh
+collection run (Oct–Dec 2026 meetings), not a correction — see GAP-16.
+
+## 3. Gaps — collection and sources
+
+### GAP-01 Dublin City — absent; page blocked, deliberate hold-back
+
+Pinned Modern.gov page (`councilmeetings.dublincity.ie`) returns Cloudflare 403. The
+only files ever collected are 15 leftover 2020‑21 LTACC committee files (4 with motions),
+held back in `steps/export_motions/held_back.json` because publishing committee-only
+leftovers without council minutes would misrepresent coverage. Needs an accessible
+source for Dublin City council minutes.
+
+### GAP-02 Dún Laoghaire‑Rathdown — absent; minutes live in SharePoint behind tenant auth
+
+The pinned page (https://www.dlrcoco.ie/council-democracy/council-meetings) links to
+SharePoint sharing links in the `dlrMeetingPointPublic` site. Verified 2026-12-14 from
+this machine: both the `AllItems.aspx` folder URL and the sharing links 302-redirect to
+Microsoft tenant login (`login.microsoftonline.com`), so anonymous automated download
+is not possible. The collector finds the page but zero files, and logs no error.
+
+Folders linked from the pinned page:
+
+- County Council Meetings — `https://dlrcoco.sharepoint.com/:f:/s/dlrMeetingPointPublic/EquLkslOrk1ElnyVxjDgaQ4BULvwZ5lAcKWI2qajVt8_sw?e=1KL2Ea`
+  (folder: `Meeting Documents/01. County Council Meetings`)
+- Dundrum CHEPP — `https://dlrcoco.sharepoint.com/:f:/s/dlrMeetingPointPublic/Eq64D9LWYLhGpOou8wubTOUBjxOVhSjF2XwkaG4aMurZkA`
+- Dundrum ICC — `https://dlrcoco.sharepoint.com/:f:/s/dlrMeetingPointPublic/Elt6AWTwp1pNvNSX9H89ZsUBaqNhwsfjepNCOXsLi3-JLQ`
+- Dún Laoghaire CHEPP — `https://dlrcoco.sharepoint.com/:f:/s/dlrMeetingPointPublic/EvgVdMj2cqJLqhs7gR6nt-QB1-mQm8oEmeAlYH7Ut1l4Xw`
+- Dún Laoghaire ICC — `https://dlrcoco.sharepoint.com/:f:/s/dlrMeetingPointPublic/ErtY7HMum_1EkuRFPw1yxUgBxeU8b-si4tun-cd3TbpPtQ`
+- SPCs 2025–2029 — `https://dlrcoco.sharepoint.com/:f:/s/dlrMeetingPointPublic/IgAFUut1_zVWSpG47ImoXmfSAUgPtQZkcdZgSvetxPfjZWk?e=U6paEp`
+- SPCs 2019–2024 — `https://dlrcoco.sharepoint.com/:f:/s/dlrMeetingPointPublic/IgDwE5XhdfQ2QIcwv52X-_MbAXLRCtL6bPzudRRToxg6pjk?e=9GgoxP`
+
+**Download request (for the maintainer, who has SharePoint access):** download the
+whole `Meeting Documents` library if the UI allows (SharePoint folder "Download"
+gives a zip preserving the folder tree); at minimum the seven folders above. Preserve
+folder structure and filenames. Suggested landing spot: `.cache/dlr-sharepoint/`
+(gitignored). Once downloaded: inventory counts/dates, test text extraction on a
+sample, then ingest through the normal transform → OCR → extract path (the OpenSpec
+change in §6 decides whether ingestion is a manual-drop input or a collector change —
+note a collector cannot authenticate to the tenant, so sustained automation would
+need DLR to change sharing or publish an alternative feed).
+
+### GAP-03 Fingal — absent; pinned page yields zero files, no error logged
+
+Pinned page `https://www.fingal.ie/council-meetings` (manual override) is found, but
+`find_minutes_files` collects 0 files with no error. Investigate the page's actual
+link structure (likely JS-driven or non-PDF links the crawler doesn't follow).
+
+### GAP-04 Leitrim — absent; bot challenge
+
+`BotChallengeError` at `find_minutes_files` (`leitrim.moderngov.co.uk`); zero files.
+
+### GAP-05 Monaghan — collection blocked; published data ends Jul 2026
+
+`BotChallengeError` (`monaghan.ie`); zero files in the Oct 2026 run. The published
+443 motions (2025–2026) came from 23 earlier-collected files.
+
+### GAP-06 Wicklow — collection blocked; published data ends Jul 2026, no 2020
+
+Zero files found on the pinned page in the Oct 2026 run (no error logged that run;
+the site has presented a Sucuri challenge in other runs). Published 1,603 motions come
+from earlier-collected files. 2020 is absent from the published range entirely.
+
+### GAP-07 Galway City — 49 dead file links; 2022 missing, 2023–24 thin
+
+49 distinct files fail `transform_minutes_files` ("neither PDF nor DOCX" — the URLs no
+longer return a file), sampled Jan 2022 – Dec 2024. Published: 0 motions in 2022, 53 in
+2023, 121 in 2024 vs 215–261/year in 2017–2019. Needs replacement links (the
+`files.galwaycity.ie` paths may have moved).
+
+### GAP-08 Kilkenny — 29 dead file links; 2015 and 2017 missing
+
+29 files fail transform, concentrated 2014–2016 (plus 2020). Published has no 2015 or
+2017 motions at all, and single/double-digit years around them.
+
+### GAP-09 South Dublin — 34 dead file links in the oldest archive
+
+34 files fail transform, mostly the oldest `meetings.southdublin.ie` items (2006–2014
+range; many link texts are month-only). All years are present in publication, so the
+loss is individual early meetings, not whole years.
+
+### GAP-10 Kildare — pinned page stale; no 2026 meetings
+
+The pinned archive page ends at the 15 Dec 2025 meeting; no 2026 files are found
+(the only "2026" hit is the Budget 2026 meeting held Nov 2025). Re-pin to wherever
+current full-council minutes are published. Separately, the 9 Dec 2022 CDP special
+meeting file was skipped by extraction (`MotionExtractionSkipped`, GAP-15).
+
+### GAP-11 Longford — December 2025 meeting file failed extraction
+
+Single file (`minutes-december-meeting-of-longford-county-council.pdf`,
+`MotionExtractionError`). Re-extract when next touching Longford; do not force.
+
+### GAP-12 Shallow bodies — pinned page carries only recent years
+
+Carlow, Cork County, Galway County, Laois (2026 only — 9–18 distinct files each);
+Longford, Roscommon (from 2025); Donegal (from Jun 2024); Clare, Limerick (from 2023);
+Kerry (from 2022). For each, either the council only posts recent minutes on that page
+or an archive page exists unpinned. Discovery work: find archive/year pages or confirm
+none exist (then shallow is the source's limit, and this gap closes as "confirmed").
+
+### GAP-13 Sparse early years — verify against meeting calendars
+
+Cavan (2016–2023: 108 motions total, then 169–179/year), Louth (2014–2021 mostly
+≤26/year, then 100–279/year), Offaly (2017–2023 sparse), Westmeath (2022 dip: 15).
+These look like partial archives rather than quiet councils; check for unpinned
+archive pages and reconcile counts against the councils' meeting calendars.
+
+### GAP-14 Meeting-type coverage — council-only for 15 bodies
+
+Only Meath has municipal districts populated in `find_local_authorities` and multiple
+minutes pages pinned; everywhere else, district/committee coverage is whatever types
+happen to be linked from the single pinned full-council page. Bodies publishing
+council-only motions are listed in §1. Work: discover MD/SPC minutes pages per body
+and pin them (overrides), so `find_minutes_files` collects them; committee motions
+already flow through `classify_meeting_scope` once the files exist.
+
+### GAP-16 Collection is stale for everyone — fresh run needed
+
+Last full collection run: 2026-10-09 (discovery/transform/OCR). Oct–Dec 2026 meetings
+are therefore missing for most bodies (the December extraction round added files it
+found itself, which is why published ranges reach Oct/Nov 2026). A fresh
+`find_minutes_files → ocr_minutes_files` window, then extraction of the new files only
+(never re-run already-extracted files without cause), then the §2 downstream+assembly
+path, is the standing refresh procedure.
+
+## 4. GAP-15 Held motions queue — extracted but deliberately unpublished
+
+Per the data principle (never guess a date, name or status), the following are held
+with errors logged for human review. Each needs a ruling recorded as an override
+(`resolve_meeting_date/override.json`, `classify_meeting_scope` data, or
+`export_motions/held_back.json`) — not a code tweak to force them through.
+
+From the 2026-12-14 downstream run:
+
+- `resolve_meeting_date` — 34 files: `UnplacedMotion` ×20 (Wexford), `ContradictoryMeetingDate` ×8,
+  `UnresolvedMeetingDate` ×5 (incl. Wicklow May 2021 appendices, month-only headings),
+  `ConflictingMeetingDate` ×1.
+- `classify_meeting_scope` — 6 files `UnnamedMeetingScope` (Offaly ×2, Laois ×2,
+  Waterford ×1, Cavan ×1: committee minutes whose heading names no committee).
+- `canonicalize_motions` — 200 errors: `NoMotionsExtracted` ×182 (documents that
+  produced no motions, mostly Meath district files — verify these are genuinely
+  motion-free rather than extraction misses), `MissingMeetingDate` ×13,
+  `MissingMeetingName` ×3, `UnknownStatusLabel` ×1, `SkippedDocument` ×1.
+- Assembly hold rules — 89 motions from copies of published documents, 30 repeat copies
+  across duplicate documents, 6 committee motions not found in the minutes text or
+  under five words. Lists: `.cache/motions-round3-2026-12-14/round2/`.
+- Export hold-back (`held_back.json`) — Dublin City body (4 canonical motions,
+  GAP-01); 11 Wicklow transcript files (190 canonical motions) duplicating meetings
+  whose official minutes are published.
+
+Also carried over: `extract_motions` errors — Kildare 9 Dec 2022 CDP special meeting
+skipped (GAP-10), Longford Dec 2025 file error (GAP-11). And live Kilkenny LCDC
+motions use several spellings of the committee name (cosmetic; fold into this queue
+when next touching Kilkenny).
+
+## 5. What "done" looks like
+
+A gap closes when: (a) its files are collected and extracted (for source gaps), or a
+human ruling is recorded (for holds), **and** (b) the §2 publish path produces the new
+motions with a motion-by-motion diff showing only intended additions/changes, **and**
+(c) this register is updated. Source-limit confirmations (GAP-12) close by evidence
+that no archive exists, recorded in the gap entry.
+
+## 6. Proposed OpenSpec changes
+
+Foundation mapping only — create each change when its turn comes.
+
+1. **`minutes-dlr-sharepoint-ingestion`** — GAP-02. Depends on the maintainer's
+   SharePoint download (§3). Scope: inventory the downloaded library, ingest via
+   transform/OCR/extract, publish; decide the sustainable collection route
+   (manual drop vs alternative public feed). Also the template for any future
+   manual-drop source.
+2. **`minutes-dead-link-recovery`** — GAP-07/08/09. Find replacement URLs for the
+   112 dead files (Galway City 49, Kilkenny 29, South Dublin 34); re-run
+   transform → OCR → extract for those files only; publish via §2 path.
+3. **`minutes-blocked-sites-access`** — GAP-01/03/04/05/06. Dublin City, Leitrim,
+   Monaghan, Wicklow (bot challenges / Sucuri / Cloudflare) and Fingal (zero-file
+   page). Scope per body: alternative source (Modern.gov mirrors, agendas portals,
+   RSS) or fetch-strategy change; no credential stuffing or challenge evasion —
+   if a site stays blocked, close as confirmed-blocked with the evidence recorded.
+4. **`minutes-archive-and-current-page-discovery`** — GAP-10/12/13/16. Kildare
+   re-pin; archive-page discovery for the ten shallow bodies; calendar
+   reconciliation for sparse early years; then the standing fresh-collection run.
+5. **`minutes-meeting-type-coverage`** — GAP-14. Pin municipal-district and SPC
+   minutes pages for council-only bodies (starting with the Dublin
+   authorities' districts once GAP-01/02/03 land, and Clare/Cork County/
+   Galway County MDs).
+6. **`minutes-held-files-review`** — GAP-11/15. Work the hold queue in §4:
+   per-file human rulings into overrides; verify the 182 `NoMotionsExtracted`
+   Meath files; re-extract the two failed files. Publishes only what rulings release.
+
+Suggested order: 1 and 2 first (known-unblockable / known-source), then 4
+(discovery informs 3 and 5), 3, 5, 6 interleaved as rulings are made. GAP-16's
+fresh collection run rides along with whichever change runs next.
+
+## 7. Reproduction commands
+
+```bash
+uv run python scripts/pipeline_status.py --pipeline minutes_pipeline
+uv run python pipelines/minutes_pipeline/status.py --all --csv
+uv run python pipelines/minutes_pipeline/status.py --public-body <slug>
+# downstream (free; populates gitignored step outputs):
+uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline \
+  --from resolve_meeting_date --to canonicalize_motions --force --stop-on-error
+# publish path: assemble published-verbatim + new canonical motions under the hold
+# rules, then export_motions (applies held_back.json), then scripts/transform_motions.py.
+# Never publish canonicalize_motions/output.json directly.
+```
+
+## 8. Session learnings (2026-12-14 coverage review)
+
+Durable lessons, in the order they cost time:
+
+1. **The published corpus is assembled, not derived in one run.** Previously published
+   motions are kept verbatim (`public/motions/*.json`); only motions from
+   never-published files are added, under explicit hold rules, and `export_motions`
+   applies `held_back.json` last. Acceptance test for any data change: diff the export
+   against the published baseline motion-by-motion and explain every added/removed/
+   changed row (2026-12-14 run: 0/0/0). Never publish `canonicalize_motions` output
+   directly — it re-derives everything and regresses the corpus.
+2. **Funnel record counts mislead; distinct `file_url`s are the real unit.** Pinned
+   pages repeat the same links many times (Laois: 378 records = 18 files; Galway
+   County: 117 = 9; Carlow: 28 = 14). Judge drop-off on distinct URLs per step, and
+   remember OCR/extraction can legitimately *increase* counts (split documents).
+3. **Local step outputs can lag `public/` by a whole PR.** Downstream outputs in the
+   main checkout were empty while `public/` was current, making `status.py` report
+   every body as drying at `resolve_meeting_date`. Trust `public/latest/motions/`
+   for coverage; re-run downstream before diagnosing a "gap" from step outputs.
+4. **`export_motions` writes `public/motions/*.json` directly** from its `--input`.
+   Point it at the assembled file, never at canonicalize output, and check
+   `git status -- public/` afterwards — a correct assembly rewrites byte-identical files.
+5. **Dead links announce themselves in bulk.** `transform_minutes_files` errors of the
+   form "neither a PDF nor a DOCX" grouped by host identified all 112 dead files across
+   exactly three bodies; sampling their link texts mapped the holes onto published
+   year-gaps (e.g. Galway City's missing 2022) without reading a single PDF.
+6. **Shallow coverage is usually the source's limit, not a pipeline drop-off.** Compare
+   the years on the *found* files with the published range: when they match (Carlow,
+   Cork County, Galway County, Laois all find 2026-only files), the archive simply
+   isn't on the pinned page — discovery work, not debugging.
+7. **A SharePoint sharing link does not mean anonymous access.** Test any new source
+   with a redirect-chain check (`curl -sI -L`) before designing a collector: DLR's
+   links 302 to tenant Microsoft login, which no collector here can satisfy — that
+   forces the manual-download path (GAP-02) rather than a crawler change.
+8. **Gitignored step outputs are sometimes the only copy.** The merged extraction
+   output (3,892 records) exists only as `steps/extract_motions/output.json` locally;
+   preserve it into the main checkout before removing worktrees that produced it.
