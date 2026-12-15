@@ -75,3 +75,35 @@ def tidy_display(raw):
     if not tokens:
         return None
     return " ".join(tokens)
+
+
+def build_lookup(entries) -> dict:
+    """{(slug, key): display} from registry entries, merged keys included.
+
+    Raises ValueError on malformed entries or duplicate (slug, key)."""
+    lookup = {}
+    for entry in entries:
+        slug = entry.get("public_body_slug")
+        key = entry.get("key")
+        display = entry.get("display")
+        if not slug or not key or not display:
+            raise ValueError(f"registry entry missing slug/key/display: {entry!r}")
+        for k in [key, *entry.get("merged_from", [])]:
+            slot = (slug, k)
+            if slot in lookup and lookup[slot] != display:
+                raise ValueError(f"conflicting registry entries for {slot}")
+            lookup[slot] = display
+    return lookup
+
+
+def normalize_person(raw, body_slug, lookup):
+    """The one display form for a person string in one body.
+
+    Registry hit -> registered display; otherwise the tidy fallback.
+    None/empty -> None."""
+    if not isinstance(raw, str) or not raw.strip():
+        return None
+    hit = lookup.get((body_slug, person_key(raw)))
+    if hit is not None:
+        return hit
+    return tidy_display(raw)
