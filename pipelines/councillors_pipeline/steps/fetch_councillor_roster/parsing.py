@@ -117,7 +117,15 @@ def parse_lea_page(html: str) -> dict:
         name = re.sub(r"\s+", " ", h2.get_text(" ", strip=True)).strip()
         party_code = None
         badge = None
-        for cand in h2.find_all_next("span"):
+        # Scope the badge search to this card's container (the h2's parent
+        # div holds the name and its party badge); searching the rest of
+        # the document would steal the next councillor's badge when this
+        # card has none.
+        container = h2.parent
+        candidates = (container.find_all("span") if container is not None
+                      and getattr(container, "name", None) not in (None, "[document]")
+                      else [])
+        for cand in candidates:
             classes = cand.get("class") or []
             if "rounded-full" in classes and cand.find("span") is not None:
                 badge = cand

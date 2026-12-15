@@ -77,51 +77,77 @@ def _printed(rec: dict) -> str:
     return f"{rec['first_name']} {rec['last_name']}".strip()
 
 
+def _override_matches(rec: dict, entry: dict) -> bool:
+    """Authority + printed name, optionally narrowed by `lea_name`.
+
+    The optional `lea_name` lets a maintainer settle two identically
+    printed names in different LEAs of the same council.
+    """
+    if rec["authority_slug"] != entry["authority_slug"]:
+        return False
+    if _printed(rec) != entry["printed_name"]:
+        return False
+    lea = entry.get("lea_name")
+    return lea is None or rec.get("lea_name") == lea
+
+
 def canonicalize(raw: list[dict], overrides: dict,
-                 existing: dict[str, str]) -> tuple[list[dict], list[dict]]:
+                 existing: dict[str, str],
+                 only_authority: str | None = None) -> tuple[list[dict], list[dict]]:
     """Return (records, errors). Overrides apply first (remove, pin, add),
-    then the duplicate check, then the existing-ID comparison."""
+    then the duplicate check, then the existing-ID comparison.
+
+    With `only_authority` (a scoped run), overrides for other authorities
+    are ignored entirely — they neither apply nor report missing targets.
+    """
     overrides = overrides or {}
     errors: list[dict] = []
 
     working = [dict(r) for r in raw]
 
+    def _scoped(entry: dict) -> bool:
+        return only_authority is None or \
+            entry.get("authority_slug") == only_authority
+
     # remove
     for entry in overrides.get("remove", []):
-        target = [r for r in working
-                  if r["authority_slug"] == entry["authority_slug"]
-                  and _printed(r) == entry["printed_name"]]
+        if not _scoped(entry):
+            continue
+        target = [r for r in working if _override_matches(r, entry)]
         if not target:
             errors.append(_error(
                 "OverrideTargetMissing",
                 f"remove override for {entry['printed_name']!r} in "
                 f"{entry['authority_slug']} matches no roster record",
                 kind="remove", authority_slug=entry["authority_slug"],
-                printed_name=entry["printed_name"]))
+                printed_name=entry["printed_name"],
+                lea_name=entry.get("lea_name")))
             continue
         drop = {id(r) for r in target}
         working = [r for r in working if id(r) not in drop]
 
     # pin
-    pins: dict[tuple[str, str], dict] = {}
+    pins: list[dict] = []
     for entry in overrides.get("pin", []):
-        key = (entry["authority_slug"], entry["printed_name"])
-        target = [r for r in working
-                  if r["authority_slug"] == entry["authority_slug"]
-                  and _printed(r) == entry["printed_name"]]
+        if not _scoped(entry):
+            continue
+        target = [r for r in working if _override_matches(r, entry)]
         if not target:
             errors.append(_error(
                 "OverrideTargetMissing",
                 f"pin override for {entry['printed_name']!r} in "
                 f"{entry['authority_slug']} matches no roster record",
                 kind="pin", authority_slug=entry["authority_slug"],
-                printed_name=entry["printed_name"]))
+                printed_name=entry["printed_name"],
+                lea_name=entry.get("lea_name")))
             continue
-        pins[key] = entry
+        pins.append(entry)
 
     # add
     added: list[dict] = []
     for entry in overrides.get("add", []):
+        if not _scoped(entry):
+            continue
         added.append({
             "authority_slug": entry["authority_slug"],
             "public_body_id": entry["public_body_id"],
@@ -138,7 +164,7 @@ def canonicalize(raw: list[dict], overrides: dict,
     records: list[dict] = []
     for rec in working + added:
         printed = _printed(rec)
-        pin = pins.get((rec["authority_slug"], printed))
+        pin = next((p for p in pins if _override_matches(rec, p)), None)
         is_added = bool(rec.pop("_added", False)) if "_added" in rec else False
         cid = pin["councillor_id"] if pin else councillor_id(
             rec["authority_slug"], printed)
@@ -182,7 +208,11 @@ def canonicalize(raw: list[dict], overrides: dict,
                 f"councillor_id {cid!r} is produced by "
                 f"{len(by_id[cid])} roster records",
                 councillor_id=cid,
-                names=[r["name"] for r in by_id[cid]]))
+                names=[r["name"] for r in by_id[cid]],
+                records=[{"name": r["name"], "lea_name": r["lea_name"],
+                          "authority_slug": r["authority_slug"],
+                          "source_url": (r["provenance"] or {}).get("source_url")}
+                         for r in by_id[cid]]))
 
     # existing-ID consistency, restricted to authorities present in the roster
     roster_authorities = {r["authority_slug"] for r in survivors}
