@@ -182,6 +182,21 @@ def test_run_malformed_roster_is_fail_soft(tmp_path, monkeypatch):
     assert [e["error_type"] for e in errors] == ["RosterSuggestFailed"]
 
 
+def test_run_unreadable_existing_pack_is_preserved_and_warned(tmp_path, monkeypatch):
+    records = [motion()]
+    step_dir, input_path, output_path = _setup(
+        tmp_path, monkeypatch, records,
+        build_entries(records), [roster_rec("Clifford", "Kelly")])
+    pack_path = step_dir / "roster-review.json"
+    pack_path.write_text("{broken json", encoding="utf-8")
+    process.run(str(input_path), str(output_path), step_dir)
+
+    assert pack_path.read_text(encoding="utf-8") == "{broken json"
+    assert json.loads(output_path.read_text(encoding="utf-8"))["metadata"]["roster"]["pack_written"] is False
+    errors = json.loads((step_dir / "errors.json").read_text())
+    assert [e["error_type"] for e in errors] == ["RosterSuggestFailed"]
+
+
 def test_build_review_shape_and_parity_with_hand_review():
     records = [
         motion(proposer="C. Kelly"),

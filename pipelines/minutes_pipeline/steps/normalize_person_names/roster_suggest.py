@@ -269,8 +269,6 @@ def build_suggestions(roster: list[dict], records: list[dict],
     for (slug, key), reg in sorted(registry_by_slot.items()):
         if (slug, key) in settled or (slug, key) in seen_suggestions:
             continue
-        if reg.get("councillor_id"):
-            continue  # never overwrite a stored ID (stale links reported below)
         if not current_term(slug, key):
             continue
         matches = [e for e in roster_by_slug.get(slug, [])
@@ -284,6 +282,16 @@ def build_suggestions(roster: list[dict], records: list[dict],
             continue
         entry = matches[0]
         rec = entry["record"]
+        stored = reg.get("councillor_id")
+        if stored:
+            if stored != rec.get("councillor_id"):
+                add_unsettled(
+                    slug, key, "exact", "stored_id_conflict",
+                    f"registry entry has councillor_id {stored!r} but the sole "
+                    f"{slug} roster match for {key!r} is "
+                    f"{rec.get('name')!r} ({rec.get('councillor_id')!r}); "
+                    "not overwriting")
+            continue  # never overwrite a stored ID
         sstat = stat(slug, key)
         base = {
             "suggestion_id": f"{slug}/{key}",

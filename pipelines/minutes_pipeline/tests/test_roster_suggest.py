@@ -391,6 +391,17 @@ def test_entry_with_stored_id_absent_from_roster_is_stale_link():
     assert doc["suggestions"] == []  # stored different ID: never overwritten
 
 
+def test_stored_id_conflict_with_roster_match_is_reported_not_overwritten():
+    e = entry("john kelly", "John Kelly")
+    e["councillor_id"] = "x/jon-kelly"
+    doc = build_suggestions(
+        [roster_rec("John", "Kelly"), roster_rec("Jon", "Kelly")],
+        [occ("John Kelly")], [e], review())
+    assert doc["suggestions"] == []
+    assert doc["stale_links"] == []
+    assert [u["reason"] for u in doc["unsettled"]] == ["stored_id_conflict"]
+
+
 def test_apply_merge_and_display_write_councillor_id():
     registry = [entry("c kelly", "C. Kelly"), entry("clifford kelly", "Clifford Kelly")]
     doc = build_suggestions([roster_rec("Clifford", "Kelly")],
@@ -480,6 +491,20 @@ def test_bulk_link_never_overwrites_existing_councillor_id():
     new, applied, skipped = apply_suggestions(
         [existing], doc, roster=[roster_rec("Clifford", "Kelly")])
     assert new[0]["councillor_id"] == "x/clifford-kelley"
+    assert not applied and skipped
+
+
+def test_bulk_link_skipped_when_roster_now_has_duplicate_names():
+    doc = build_suggestions([roster_rec("John", "Kelly")],
+                            [occ("John Kelly")],
+                            [entry("john kelly", "John Kelly")], review())
+    doc["approve_links"] = True
+    registry = [entry("john kelly", "John Kelly")]
+    a = roster_rec("John", "Kelly", lea="Area A")
+    b = roster_rec("John", "Kelly", lea="Area B")
+    b["councillor_id"] = "x/john-kelly-b"
+    new, applied, skipped = apply_suggestions(registry, doc, roster=[a, b])
+    assert "councillor_id" not in new[0]
     assert not applied and skipped
 
 
