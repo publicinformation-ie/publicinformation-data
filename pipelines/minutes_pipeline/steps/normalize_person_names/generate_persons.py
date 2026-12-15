@@ -15,10 +15,12 @@ import sys
 from pathlib import Path
 
 try:
-    from steps.normalize_person_names.person_names import person_key, tidy_display
+    from steps.normalize_person_names.person_names import (
+        is_single_person_value, person_key, tidy_display,
+    )
 except ImportError:  # run as a plain script from this directory
     sys.path.insert(0, str(Path(__file__).parent))
-    from person_names import person_key, tidy_display
+    from person_names import is_single_person_value, person_key, tidy_display
 
 
 def _occurrences(records):
@@ -29,12 +31,10 @@ def _occurrences(records):
         date = r.get("meeting_date")
         for field in ("proposer", "seconder"):
             raw = r.get(field)
-            if not isinstance(raw, str) or not raw.strip() or "," in raw:
+            if not is_single_person_value(raw):
                 continue
             tidy = tidy_display(raw)
             key = person_key(raw)
-            if tidy is None or not key:
-                continue
             out.append((slug, key, tidy, date))
     return out
 
@@ -219,19 +219,45 @@ def surname_spelling_candidates(records):
 
 
 def merge_with_existing(entries, existing):
-    """Preserve reviewed fields; return (entries, removed_keys)."""
+    """Preserve reviewed fields and merges; return (entries, removed_keys).
+
+    Merged-away source keys are not re-emitted as standalone entries (their
+    generated count is folded into the target), so the regenerated registry
+    still passes build_lookup. Only manually reviewed displays are kept; auto
+    frequency displays refresh from the corpus."""
     old = {(e.get("public_body_slug"), e.get("key")): e for e in existing}
+    new_slots = {(e["public_body_slug"], e["key"]) for e in entries}
     removed = sorted(
-        f"{slug}:{key}" for (slug, key) in old
-        if (slug, key) not in {(e["public_body_slug"], e["key"]) for e in entries}
+        f"{slug}:{key}" for (slug, key) in old if (slug, key) not in new_slots
     )
+    generated_counts = {
+        (e["public_body_slug"], e["key"]): e["count"] for e in entries
+    }
+    merged_sources = {
+        (e["public_body_slug"], k)
+        for e in existing
+        if (e.get("public_body_slug"), e.get("key")) in new_slots
+        for k in e.get("merged_from", [])
+    }
+    kept = []
     for entry in entries:
-        prev = old.get((entry["public_body_slug"], entry["key"]))
+        slot = (entry["public_body_slug"], entry["key"])
+        if slot in merged_sources:
+            continue
+        prev = old.get(slot)
         if prev:
-            for field in ("display", "merged_from", "reason", "source_method"):
+            if prev.get("source_method") == "manual" and prev.get("display"):
+                entry["display"] = prev["display"]
+            for field in ("merged_from", "reason", "source_method"):
                 if prev.get(field) not in (None, [], ""):
                     entry[field] = prev[field]
-    return entries, removed
+            folded = sum(
+                generated_counts.get((entry["public_body_slug"], k), 0)
+                for k in entry.get("merged_from", [])
+            )
+            entry["count"] += folded
+        kept.append(entry)
+    return kept, removed
 
 
 def main():

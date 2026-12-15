@@ -14,9 +14,9 @@ try:
     from lib.file_utils import read_json, write_json, write_status
     from steps.normalize_person_names.person_names import (
         build_lookup,
+        is_single_person_value,
         normalize_person,
         person_key,
-        tidy_display,
     )
 except ImportError:  # run as a plain script from this directory
     REPO = Path(__file__).resolve().parents[4]
@@ -26,9 +26,9 @@ except ImportError:  # run as a plain script from this directory
     from lib.file_utils import read_json, write_json, write_status
     from steps.normalize_person_names.person_names import (
         build_lookup,
+        is_single_person_value,
         normalize_person,
         person_key,
-        tidy_display,
     )
 
 STEP_NAME = "normalize_person_names"
@@ -58,7 +58,7 @@ def _count_unregistered(unreg, slug, key):
 
 
 def normalize_records(records, lookup, body_id=None, merged_keys=None):
-    """Return (rules, notes). Copies each record, rewriting only proposer and
+    """Return (records, notes). Copies each record, rewriting only proposer and
     seconder; records of other bodies are skipped when body_id is scoped."""
     merged_keys = merged_keys or set()
     out = []
@@ -72,20 +72,18 @@ def normalize_records(records, lookup, body_id=None, merged_keys=None):
         rec_changed = False
         for field in ("proposer", "seconder"):
             raw = record.get(field)
-            before = copy.get(field)
             after = normalize_person(raw, slug, lookup)
             if after != raw:
                 copy[field] = after
                 rec_changed = True
-            if isinstance(raw, str) and raw.strip() and "," not in raw:
+            if is_single_person_value(raw):
                 key = person_key(raw)
-                if key and tidy_display(raw) is not None:
-                    if lookup.get((slug, key)) is not None:
-                        registry_hits += 1
-                        if (slug, key) in merged_keys or key != person_key(lookup[(slug, key)]):
-                            tier1 += 1
-                    else:
-                        _count_unregistered(unregistered, slug, key)
+                if lookup.get((slug, key)) is not None:
+                    registry_hits += 1
+                    if (slug, key) in merged_keys or key != person_key(lookup[(slug, key)]):
+                        tier1 += 1
+                else:
+                    _count_unregistered(unregistered, slug, key)
         if rec_changed:
             changed += 1
         out.append(copy)
