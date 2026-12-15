@@ -63,6 +63,14 @@ Paid steps: `extract_stated_deadlines` (llm).
 | 9 | `canonicalize_allocations` |
 | 10 | `export_allocations` |
 
+### `councillors_pipeline` (3 steps)
+
+| # | Step |
+|---:|---|
+| 1 | `/pipelines/minutes_pipeline/steps/find_local_authorities` |
+| 2 | `fetch_councillor_roster` |
+| 3 | `canonicalize_roster` |
+
 ### `cso_pipeline` (6 steps)
 
 | # | Step |
@@ -246,17 +254,18 @@ Paid steps: `extract_spc_items` (llm).
 
 ## Tests
 
-Four separate suites, all via `uv run pytest`:
+Five separate suites, all via `uv run pytest`:
 
 | Suite | Command |
 |---|---|
 | FOI pipeline steps + eval | `cd pipelines/foi_pipeline && uv run pytest tests/ -q` |
 | Document pipeline | `uv run pytest pipelines/document_pipeline/tests -q` |
 | SPC pipeline steps | `uv run pytest pipelines/spc_pipeline/tests -q` |
+| Councillors pipeline | `uv run pytest pipelines/councillors_pipeline/tests -q` |
 | Scripts / transforms (repo root) | `uv run pytest tests/ -q` |
 | Type checking | `uv run pyright` (shared `src/` library) |
 
-CI currently enforces the four test suites, `pyright`, and generated-document consistency. No formatter or linter is enforced.
+CI currently enforces the five test suites, `pyright`, and generated-document consistency. No formatter or linter is enforced.
 
 ## Pipeline Status
 
@@ -306,6 +315,7 @@ pipelines/
   actions_pipeline/    # Cross-document action identity + relationships → public-body-actions
   activetravel_pipeline/  # NTA Active Travel grant allocation PDFs → active-travel-allocations
   cso_pipeline/        # CSO Register ingestion; resolve_website_urls reused by foi_pipeline
+  councillors_pipeline/  # Current councillor roster from contactyourtd.ie (unofficial); settles minutes proposer/seconder names
   wdw_pipeline/        # "Who Does What" plain-English descriptions
   datagovie_pipeline/  # data.gov.ie organisation links
   datacatalogue_pipeline/  # datacatalogue.gov.ie organisation links

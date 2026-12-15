@@ -1,0 +1,327 @@
+import json
+
+import pytest
+
+from steps.normalize_person_names.apply_roster_suggestions import (
+    apply_suggestions,
+)
+from steps.normalize_person_names.roster_suggest import (
+    TERM_START,
+    build_suggestions,
+    roster_key,
+)
+
+CAVEAT = ("Councillor names come from contactyourtd.ie, an independent, "
+          "manually maintained aggregator that is not an official source. "
+          "Its list may lag resignations and co-options. Treat each "
+          "suggestion as a lead to confirm, not as proof.")
+
+
+def occ(display, date: str | None = "2025-03-01", slug="x"):
+    return {"public_body_slug": slug, "meeting_date": date,
+            "proposer": display, "seconder": None}
+
+
+def entry(key, display, merged_from=None, slug="x"):
+    return {"public_body_slug": slug, "key": key, "display": display,
+            "merged_from": merged_from or [], "count": 1}
+
+
+def roster_rec(first, last, slug="x", lea="Area"):
+    name = f"{first} {last}"
+    return {
+        "councillor_id": f"{slug}/{first.lower()}-{last.lower()}",
+        "name": name, "first_name": first, "last_name": last,
+        "authority_slug": slug, "public_body_id": 1, "lea_name": lea,
+        "party_code": "FG",
+        "provenance": {
+            "source": "contactyourtd.ie", "official": False,
+            "source_url": "https://www.contactyourtd.ie/councillors/district/lea/area",
+            "council_last_update": "2026-09-03",
+            "fetched_at": "2026-12-15T00:00:00+00:00", "caveat": CAVEAT,
+        },
+    }
+
+
+def review(initial=(), surname=(), spelling=()):
+    return {
+        "initial_full": {"candidates": [], "ambiguous": list(initial)},
+        "surname_only": {"candidates": [], "ambiguous": list(surname)},
+        "surname_spelling": list(spelling),
+    }
+
+
+def by_source(doc, kind="suggestions"):
+    return {s["source_key"]: s for s in doc[kind]}
+
+
+def test_roster_key_splits_allcaps_initials():
+    assert roster_key("TP", "O'Reilly") == ("t p oreilly", True)
+    assert roster_key("Philip", "Brady") == ("philip brady", False)
+
+
+def test_initial_merge_when_single_roster_match():
+    records = [occ("C. Kelly"), occ("Clifford Kelly")]
+    registry = [entry("c kelly", "C. Kelly"), entry("clifford kelly", "Clifford Kelly")]
+    doc = build_suggestions(
+        [roster_rec("Clifford", "Kelly")], records, registry,
+        review(initial=[{"public_body_slug": "x", "initial_key": "c kelly"}]))
+    s = by_source(doc)["c kelly"]
+    assert s["kind"] == "merge" and s["target_key"] == "clifford kelly"
+    assert s["case"] == "initial" and s["approved"] is False
+    assert s["roster"]["name"] == "Clifford Kelly"
+
+
+def test_initial_multiple_roster_matches_unsettled():
+    records = [occ("C. Kelly")]
+    registry = [entry("c kelly", "C. Kelly")]
+    doc = build_suggestions(
+        [roster_rec("Clifford", "Kelly"), roster_rec("Cathal", "Kelly")],
+        records, registry,
+        review(initial=[{"public_body_slug": "x", "initial_key": "c kelly"}]))
+    assert doc["suggestions"] == []
+    assert doc["unsettled"][0]["reason"] == "multiple_roster_matches"
+
+
+def test_surname_only_single_and_none():
+    records = [occ("Brady"), occ("Philip Brady"), occ("Doyle")]
+    registry = [entry("brady", "Brady"), entry("philip brady", "Philip Brady"),
+                entry("doyle", "Doyle")]
+    doc = build_suggestions(
+        [roster_rec("Philip", "Brady")], records, registry,
+        review(surname=[{"public_body_slug": "x", "surname_key": "brady"},
+                        {"public_body_slug": "x", "surname_key": "doyle"}]))
+    s = by_source(doc)["brady"]
+    assert s["kind"] == "merge" and s["target_key"] == "philip brady"
+    u = {u["source_key"]: u for u in doc["unsettled"]}
+    assert u["doyle"]["reason"] == "no_roster_match"
+
+
+def test_spelling_merges_into_roster_spelling():
+    records = [occ("S. McGuiness"), occ("Sean McGuinness")]
+    registry = [entry("s mcguiness", "S. McGuiness"),
+                entry("sean mcguinness", "Sean McGuinness")]
+    spelling = [{"public_body_slug": "x", "surname_a": "mcguiness",
+                 "surname_b": "mcguinness", "keys_a": ["s mcguiness"],
+                 "keys_b": ["sean mcguinness"]}]
+    doc = build_suggestions([roster_rec("Sean", "McGuinness")], records,
+                            registry, review(spelling=spelling))
+    s = by_source(doc)["s mcguiness"]
+    assert s["kind"] == "merge" and s["target_key"] == "sean mcguinness"
+    assert s["case"] == "spelling"
+
+
+def test_spelling_both_on_roster_confirmed_distinct():
+    records = [occ("S. McGuiness"), occ("Sean McGuinness")]
+    registry = [entry("s mcguiness", "S. McGuiness"),
+                entry("sean mcguinness", "Sean McGuinness")]
+    spelling = [{"public_body_slug": "x", "surname_a": "mcguiness",
+                 "surname_b": "mcguinness", "keys_a": ["s mcguiness"],
+                 "keys_b": ["sean mcguinness"]}]
+    doc = build_suggestions(
+        [roster_rec("Sean", "McGuinness"), roster_rec("Shane", "McGuiness")],
+        records, registry, review(spelling=spelling))
+    assert doc["suggestions"] == []
+    assert any(u["reason"] == "confirmed_distinct" for u in doc["unsettled"])
+
+
+def test_spans_earlier_term_not_suggested():
+    records = [occ("C. Kelly", date="2023-05-01"), occ("Clifford Kelly")]
+    registry = [entry("c kelly", "C. Kelly"), entry("clifford kelly", "Clifford Kelly")]
+    doc = build_suggestions(
+        [roster_rec("Clifford", "Kelly")], records, registry,
+        review(initial=[{"public_body_slug": "x", "initial_key": "c kelly"}]))
+    assert doc["suggestions"] == []
+    assert doc["unsettled"][0]["reason"] == "spans_earlier_term"
+    assert TERM_START == "2024-06-07"
+
+
+def test_undated_occurrence_blocks_current_term_suggestion():
+    records = [occ("C. Kelly", date=None), occ("C. Kelly"),
+               occ("Clifford Kelly")]
+    registry = [entry("c kelly", "C. Kelly"),
+                entry("clifford kelly", "Clifford Kelly")]
+    doc = build_suggestions(
+        [roster_rec("Clifford", "Kelly")], records, registry,
+        review(initial=[{"public_body_slug": "x", "initial_key": "c kelly"}]))
+    assert doc["suggestions"] == []
+    assert doc["unsettled"][0]["reason"] == "spans_earlier_term"
+
+
+def test_registry_name_differs_for_nickname():
+    records = [occ("Bray"), occ("Michael Bray")]
+    registry = [entry("bray", "Bray"), entry("michael bray", "Michael Bray")]
+    doc = build_suggestions(
+        [roster_rec("Mike", "Bray")], records, registry,
+        review(surname=[{"public_body_slug": "x", "surname_key": "bray"}]))
+    assert doc["suggestions"] == []
+    u = doc["unsettled"][0]
+    assert u["reason"] == "registry_name_differs"
+    assert "michael bray" in str(u["detail"])
+
+
+def test_display_change_when_no_full_entry():
+    records = [occ("C. Kelly")]
+    registry = [entry("c kelly", "C. Kelly")]
+    doc = build_suggestions(
+        [roster_rec("Clifford", "Kelly")], records, registry,
+        review(initial=[{"public_body_slug": "x", "initial_key": "c kelly"}]))
+    s = by_source(doc)["c kelly"]
+    assert s["kind"] == "display_change" and s["display"] == "Clifford Kelly"
+
+
+def test_tp_initials_split_flagged():
+    records = [occ("T. P. O'Reilly")]
+    registry = [entry("t p oreilly", "T. P. O'Reilly")]
+    doc = build_suggestions(
+        [roster_rec("TP", "O'Reilly")], records, registry,
+        review(initial=[{"public_body_slug": "x", "initial_key": "t p oreilly"}]))
+    s = by_source(doc)["t p oreilly"]
+    assert s["kind"] == "display_change"
+    assert "roster_initials_split" in s.get("flags", [])
+
+
+def test_not_on_roster_lists_current_term_absent_keys():
+    records = [occ("Gone Person"), occ("Philip Brady")]
+    registry = [entry("gone person", "Gone Person"),
+                entry("philip brady", "Philip Brady")]
+    doc = build_suggestions([roster_rec("Philip", "Brady")], records,
+                            registry, review())
+    assert [r["key"] for r in doc["not_on_roster"]] == ["gone person"]
+
+
+def test_already_settled_key_skipped():
+    records = [occ("C. Kelly"), occ("Clifford Kelly")]
+    registry = [entry("c kelly", "C. Kelly"),
+                entry("clifford kelly", "Clifford Kelly",
+                      merged_from=["c kelly"])]
+    doc = build_suggestions(
+        [roster_rec("Clifford", "Kelly")], records, registry,
+        review(initial=[{"public_body_slug": "x", "initial_key": "c kelly"}]))
+    assert "c kelly" not in by_source(doc)
+    assert all(u["source_key"] != "c kelly" for u in doc["unsettled"])
+
+
+def _suggestion(**over):
+    s = {
+        "suggestion_id": "x/c kelly", "kind": "merge", "case": "initial",
+        "public_body_slug": "x", "source_key": "c kelly",
+        "source_count": 2, "source_range": ["2025-01-01", "2025-02-01"],
+        "target_key": "clifford kelly", "target_count": 3,
+        "target_range": ["2025-01-01", "2025-03-01"],
+        "roster": {"councillor_id": "x/clifford-kelly",
+                   "name": "Clifford Kelly", "lea_name": "Area",
+                   "source_url": "https://example.invalid/lea"},
+        "approved": True,
+    }
+    s.update(over)
+    return s
+
+
+def _doc(suggestions):
+    return {"caveat": CAVEAT, "term_start": TERM_START,
+            "council_last_update": {"x": "2026-09-03"},
+            "suggestions": suggestions, "unsettled": [], "not_on_roster": []}
+
+
+def test_apply_merge():
+    registry = [entry("c kelly", "C. Kelly"), entry("clifford kelly", "Clifford Kelly")]
+    registry[0]["count"], registry[1]["count"] = 2, 3
+    new, applied, skipped = apply_suggestions(registry, _doc([_suggestion()]))
+    assert skipped == [] and applied == ["x/c kelly"]
+    assert len(new) == 1
+    t = new[0]
+    assert t["key"] == "clifford kelly" and t["merged_from"] == ["c kelly"]
+    assert t["count"] == 5 and t["source_method"] == "manual"
+    assert t["reason"] == (
+        "roster (contactyourtd.ie, unofficial, list dated 2026-09-03): "
+        "sole current x councillor matching 'c kelly' is Clifford Kelly")
+
+
+def test_apply_display_change_unapproved_and_stale():
+    registry = [entry("brady", "Brady")]
+    display = _suggestion(kind="display_change", display="Philip Brady",
+                          source_key="brady", suggestion_id="x/brady")
+    display.pop("target_key"); display.pop("target_count"); display.pop("target_range")
+    ghost = _suggestion(kind="display_change", display="Ghost Person",
+                        source_key="ghost person", suggestion_id="x/ghost person")
+    ghost.pop("target_key"); ghost.pop("target_count"); ghost.pop("target_range")
+    stale_merge = _suggestion(source_key="brady", suggestion_id="x/brady",
+                              target_key="missing person")
+    unapproved = {**display, "approved": False}
+    new, applied, skipped = apply_suggestions(
+        registry, _doc([unapproved, ghost, stale_merge]))
+    assert new == registry and applied == []
+    assert len(skipped) == 2
+    assert any("ghost person" in s for s in skipped)
+    assert any("missing person" in s for s in skipped)
+
+    new2, applied2, skipped2 = apply_suggestions(registry, _doc([display]))
+    assert skipped2 == [] and applied2 == ["x/brady"]
+    assert new2[0]["display"] == "Philip Brady"
+    assert new2[0]["source_method"] == "manual" and "unofficial" in new2[0]["reason"]
+
+
+def test_suggest_cli_writes_review_and_digest(tmp_path, monkeypatch):
+    import steps.normalize_person_names.suggest_from_roster as cli
+
+    (tmp_path / "roster.json").write_text(
+        json.dumps({"results": [roster_rec("Clifford", "Kelly")]}), encoding="utf-8")
+    (tmp_path / "corpus.json").write_text(
+        json.dumps({"results": [occ("C. Kelly"), occ("Clifford Kelly")]}),
+        encoding="utf-8")
+    (tmp_path / "registry.json").write_text(
+        json.dumps([entry("c kelly", "C. Kelly"),
+                    entry("clifford kelly", "Clifford Kelly")]), encoding="utf-8")
+    (tmp_path / "review.json").write_text(
+        json.dumps(review(initial=[{"public_body_slug": "x",
+                                    "initial_key": "c kelly"}])), encoding="utf-8")
+    out = tmp_path / "out"
+    monkeypatch.setattr("sys.argv", [
+        "suggest_from_roster", "--roster", str(tmp_path / "roster.json"),
+        "--corpus", str(tmp_path / "corpus.json"),
+        "--registry", str(tmp_path / "registry.json"),
+        "--review", str(tmp_path / "review.json"),
+        "--out-dir", str(out),
+    ])
+    cli.main()
+    doc = json.loads((out / "roster-review.json").read_text(encoding="utf-8"))
+    assert doc["suggestions"][0]["target_key"] == "clifford kelly"
+    md = (out / "roster-review.md").read_text(encoding="utf-8")
+    assert md.startswith(CAVEAT)
+    assert "| x | 2026-09-03 |" in md
+    assert "clifford kelly" in md
+
+
+def test_approved_changes_survive_regeneration():
+    from steps.normalize_person_names.generate_persons import (
+        build_entries,
+        merge_with_existing,
+    )
+
+    records = [occ("C. Kelly"), occ("C. Kelly"), occ("Clifford Kelly"),
+               occ("Brady")]
+    registry = build_entries(records)
+    display = _suggestion(kind="display_change", display="Philip Brady",
+                          source_key="brady", suggestion_id="x/brady")
+    display.pop("target_key"); display.pop("target_count"); display.pop("target_range")
+    applied, applied_ids, skipped = apply_suggestions(
+        registry, _doc([_suggestion(), display]))
+    assert skipped == []
+
+    regenerated, removed = merge_with_existing(build_entries(records), applied)
+    assert removed == []
+    by_key = {e["key"]: e for e in regenerated}
+    assert "c kelly" not in by_key
+    assert by_key["clifford kelly"]["merged_from"] == ["c kelly"]
+    assert by_key["clifford kelly"]["source_method"] == "manual"
+    assert "unofficial" in by_key["clifford kelly"]["reason"]
+    assert by_key["brady"]["display"] == "Philip Brady"
+    assert by_key["brady"]["source_method"] == "manual"
+
+
+def test_caveat_and_council_last_update_from_roster():
+    doc = build_suggestions([roster_rec("Philip", "Brady")], [], [], review())
+    assert doc["caveat"] == CAVEAT
+    assert doc["council_last_update"] == {"x": "2026-09-03"}
+    assert doc["term_start"] == "2024-06-07"
