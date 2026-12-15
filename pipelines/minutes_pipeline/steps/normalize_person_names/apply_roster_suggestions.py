@@ -82,10 +82,10 @@ def apply_suggestions(registry: list[dict], doc: dict, roster=None):
                     f"for {slug} no longer exists")
                 continue
             cid, err = _check_id(sug, slug)
-            if err is None and tgt.get("councillor_id") not in (None, cid):
+            if err is None and cid is not None and tgt.get("councillor_id") not in (None, cid):
                 err = (f"target already has councillor_id "
                        f"{tgt.get('councillor_id')!r}, not overwriting with {cid!r}")
-            if err is not None:
+            if err is not None or cid is None:
                 skipped.append(f"{sid}: skipped, {err}")
                 continue
             if source not in tgt.setdefault("merged_from", []):
@@ -103,10 +103,10 @@ def apply_suggestions(registry: list[dict], doc: dict, roster=None):
                     f"for {slug} no longer exists")
                 continue
             cid, err = _check_id(sug, slug)
-            if err is None and entry.get("councillor_id") not in (None, cid):
+            if err is None and cid is not None and entry.get("councillor_id") not in (None, cid):
                 err = (f"entry already has councillor_id "
                        f"{entry.get('councillor_id')!r}, not overwriting with {cid!r}")
-            if err is not None:
+            if err is not None or cid is None:
                 skipped.append(f"{sid}: skipped, {err}")
                 continue
             entry["display"] = sug.get("display")
@@ -139,26 +139,29 @@ def apply_suggestions(registry: list[dict], doc: dict, roster=None):
                         f"for {slug} no longer exists")
                     continue
                 cid, err = _check_id(sug, slug)
-                rec = roster_by_id.get(cid) if err is None else None
-                if err is None and rec is None:
-                    err = f"councillor_id {cid!r} is no longer on the roster"
-                if err is None:
+                rec = None
+                if err is None and cid is not None:
+                    rec = roster_by_id.get(cid)
+                    if rec is None:
+                        err = f"councillor_id {cid!r} is no longer on the roster"
+                if err is None and rec is not None:
                     rec_slug = rec.get("authority_slug") or rec.get(
                         "public_body_slug") or ""
                     if rec_slug != slug:
                         err = (f"roster record authority {rec_slug!r} "
                                f"does not match {slug!r}")
-                if err is None:
+                if err is None and rec is not None:
                     first, last = rec.get("first_name"), rec.get("last_name")
                     rkey, _split = roster_key(first, last)
                     unsplit = person_key(f"{first} {last}")
                     if source not in (rkey, unsplit):
                         err = (f"roster name {rec.get('name')!r} no longer "
                                f"matches suggestion key {source!r}")
-                if err is None and entry.get("councillor_id") not in (None, cid):
+                if (err is None and cid is not None and rec is not None
+                        and entry.get("councillor_id") not in (None, cid)):
                     err = (f"entry already has councillor_id "
                            f"{entry.get('councillor_id')!r}, not overwriting with {cid!r}")
-                if err is not None:
+                if err is not None or cid is None or rec is None:
                     skipped.append(f"{sid}: skipped, {err}")
                     continue
                 _write_id(entry, cid, _reason(
