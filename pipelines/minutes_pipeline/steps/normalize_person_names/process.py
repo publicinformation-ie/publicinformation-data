@@ -25,8 +25,8 @@ try:
         person_key,
     )
     from steps.normalize_person_names.roster_suggest import (
-        TERM_START,
         build_suggestions,
+        is_current_term_date,
     )
     from steps.normalize_person_names.suggest_from_roster import render_digest
 except ImportError:  # run as a plain script from this directory
@@ -48,8 +48,8 @@ except ImportError:  # run as a plain script from this directory
         person_key,
     )
     from steps.normalize_person_names.roster_suggest import (
-        TERM_START,
         build_suggestions,
+        is_current_term_date,
     )
     from steps.normalize_person_names.suggest_from_roster import render_digest
 
@@ -117,7 +117,7 @@ def normalize_records(records, lookup, body_id=None, merged_keys=None,
                 else:
                     _count_unregistered(unregistered, slug, key)
             cid = None
-            if single and (record.get("meeting_date") or "") >= TERM_START:
+            if single and is_current_term_date(record.get("meeting_date")):
                 cid = id_lookup.get((slug, key))
             copy[f"{field}_councillor_id"] = cid
             if cid is not None:
@@ -160,7 +160,9 @@ def build_review(records) -> dict:
 
 def _suggestion_identity(sug: dict):
     return (sug.get("public_body_slug"), sug.get("kind"),
-            sug.get("source_key"), sug.get("target_key"))
+            sug.get("source_key"), sug.get("target_key"),
+            (sug.get("roster") or {}).get("councillor_id"),
+            sug.get("display"))
 
 
 def _roster_path(step_dir) -> Path:
@@ -185,7 +187,12 @@ def generate_roster_pack(step_dir, records, registry_entries, public_body):
                 {})],
         )
     data = json.loads(path.read_text(encoding="utf-8"))
-    roster = data.get("results", []) if isinstance(data, dict) else data
+    if isinstance(data, dict):
+        if not isinstance(data.get("results"), list):
+            raise ValueError(f"roster has no results list: {path}")
+        roster = data["results"]
+    else:
+        roster = data
     if not isinstance(roster, list):
         raise ValueError(f"roster results is not a list: {path}")
     if not roster:
@@ -203,9 +210,23 @@ def generate_roster_pack(step_dir, records, registry_entries, public_body):
     fetched_at = max(fetched_times) if fetched_times else None
     errors = []
     roster_stale = False
-    if fetched_at:
+    if not fetched_at:
+        roster_stale = True
+        errors.append(_roster_error(
+            "StaleRoster",
+            "roster has no provenance.fetched_at; cannot confirm freshness",
+            {}))
+    else:
         try:
             ts = datetime.fromisoformat(fetched_at)
+        except ValueError:
+            roster_stale = True
+            errors.append(_roster_error(
+                "StaleRoster",
+                f"roster fetched_at {fetched_at!r} is unparseable; "
+                "cannot confirm freshness",
+                {"fetched_at": fetched_at}))
+        else:
             if ts.tzinfo is None:
                 ts = ts.replace(tzinfo=timezone.utc)
             if datetime.now(timezone.utc) - ts > timedelta(days=ROSTER_STALE_DAYS):
@@ -215,8 +236,6 @@ def generate_roster_pack(step_dir, records, registry_entries, public_body):
                     f"roster fetched_at {fetched_at} is older than "
                     f"{ROSTER_STALE_DAYS} days",
                     {"fetched_at": fetched_at}))
-        except ValueError:
-            pass
 
     doc = build_suggestions(roster, records, registry_entries, build_review(records))
 
@@ -306,6 +325,7 @@ def run(input_path, output_path, step_dir, public_body=None, force=False):
         "metadata": {
             "step": STEP_NAME,
             "completed_at": datetime.now(timezone.utc).isoformat(),
+            "scope": "scoped" if public_body is not None else "all",
             "total_records_output": len(normalised),
             **notes,
             "roster": roster_meta,

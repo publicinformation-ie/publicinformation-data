@@ -64,6 +64,7 @@ def test_run_writes_pack_and_metadata(tmp_path, monkeypatch):
     process.run(str(input_path), str(output_path), step_dir)
 
     out = json.loads(output_path.read_text(encoding="utf-8"))
+    assert out["metadata"]["scope"] == "all"
     assert out["metadata"]["roster"]["pack_written"] is True
     assert out["metadata"]["roster"]["scope"] == "all"
     assert out["metadata"]["roster"]["links"] == 1
@@ -141,6 +142,7 @@ def test_scoped_run_preserves_existing_pack(tmp_path, monkeypatch):
     process.run(str(input_path), str(output_path), step_dir, public_body=1)
     out = json.loads(output_path.read_text(encoding="utf-8"))
     assert pack_path.read_text(encoding="utf-8") == "sentinel"
+    assert out["metadata"]["scope"] == "scoped"
     assert out["metadata"]["roster"] == {"pack_written": False, "scope": "scoped"}
     assert json.loads((step_dir / "errors.json").read_text()) == []
 
@@ -195,6 +197,85 @@ def test_run_unreadable_existing_pack_is_preserved_and_warned(tmp_path, monkeypa
     assert json.loads(output_path.read_text(encoding="utf-8"))["metadata"]["roster"]["pack_written"] is False
     errors = json.loads((step_dir / "errors.json").read_text())
     assert [e["error_type"] for e in errors] == ["RosterSuggestFailed"]
+
+
+def test_run_missing_roster_fetched_at_is_stale_warn(tmp_path, monkeypatch):
+    rec = roster_rec("Clifford", "Kelly")
+    rec["provenance"].pop("fetched_at")
+    records = [motion()]
+    step_dir, input_path, output_path = _setup(
+        tmp_path, monkeypatch, records, build_entries(records), [rec])
+    process.run(str(input_path), str(output_path), step_dir)
+
+    out = json.loads(output_path.read_text(encoding="utf-8"))
+    assert out["metadata"]["roster"]["roster_stale"] is True
+    assert (step_dir / "roster-review.json").exists()
+    errors = json.loads((step_dir / "errors.json").read_text())
+    assert [e["error_type"] for e in errors] == ["StaleRoster"]
+
+
+def test_run_unparseable_roster_fetched_at_is_stale_warn(tmp_path, monkeypatch):
+    rec = roster_rec("Clifford", "Kelly", fetched_at="not-a-date")
+    records = [motion()]
+    step_dir, input_path, output_path = _setup(
+        tmp_path, monkeypatch, records, build_entries(records), [rec])
+    process.run(str(input_path), str(output_path), step_dir)
+
+    out = json.loads(output_path.read_text(encoding="utf-8"))
+    assert out["metadata"]["roster"]["roster_stale"] is True
+    errors = json.loads((step_dir / "errors.json").read_text())
+    assert [e["error_type"] for e in errors] == ["StaleRoster"]
+
+
+def test_run_roster_dict_without_results_is_fail_soft(tmp_path, monkeypatch):
+    records = [motion()]
+    step_dir, input_path, output_path = _setup(
+        tmp_path, monkeypatch, records, build_entries(records), None,
+        roster_raw=json.dumps({"unexpected": []}))
+    process.run(str(input_path), str(output_path), step_dir)
+
+    out = json.loads(output_path.read_text(encoding="utf-8"))
+    assert out["metadata"]["roster"]["pack_written"] is False
+    errors = json.loads((step_dir / "errors.json").read_text())
+    assert [e["error_type"] for e in errors] == ["RosterSuggestFailed"]
+
+
+def test_regeneration_approval_identity_includes_display_and_roster_id(
+        tmp_path, monkeypatch):
+    records = [motion(proposer="Horgan")]
+    roster = [roster_rec("Peter", "Horgan")]
+    step_dir, input_path, output_path = _setup(
+        tmp_path, monkeypatch, records, build_entries(records), roster)
+    roster_path = tmp_path / "roster.json"
+    pack_path = step_dir / "roster-review.json"
+
+    process.run(str(input_path), str(output_path), step_dir)
+    pack = json.loads(pack_path.read_text(encoding="utf-8"))
+    assert [(s["kind"], s["display"]) for s in pack["suggestions"]] == [
+        ("display_change", "Peter Horgan")]
+    pack["suggestions"][0]["approved"] = True
+    pack_path.write_text(json.dumps(pack), encoding="utf-8")
+
+    # Same keys and councillor_id, changed display: approval must not carry.
+    changed_display = {**roster[0], "name": "Peter A. Horgan"}
+    roster_path.write_text(
+        json.dumps({"results": [changed_display]}), encoding="utf-8")
+    process.run(str(input_path), str(output_path), step_dir)
+    pack = json.loads(pack_path.read_text(encoding="utf-8"))
+    assert pack["suggestions"][0]["display"] == "Peter A. Horgan"
+    assert pack["suggestions"][0]["approved"] is False
+    pack["suggestions"][0]["approved"] = True
+    pack_path.write_text(json.dumps(pack), encoding="utf-8")
+
+    # Same keys and display, changed councillor_id: approval must not carry.
+    changed_id = {**changed_display,
+                  "councillor_id": "x/peter-horgan-2"}
+    roster_path.write_text(
+        json.dumps({"results": [changed_id]}), encoding="utf-8")
+    process.run(str(input_path), str(output_path), step_dir)
+    pack = json.loads(pack_path.read_text(encoding="utf-8"))
+    assert pack["suggestions"][0]["roster"]["councillor_id"] == "x/peter-horgan-2"
+    assert pack["suggestions"][0]["approved"] is False
 
 
 def test_build_review_shape_and_parity_with_hand_review():

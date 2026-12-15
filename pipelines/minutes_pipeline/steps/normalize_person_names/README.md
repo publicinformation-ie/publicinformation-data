@@ -9,7 +9,7 @@ Deterministic fan-in step that normalises motion `proposer`/`seconder` person na
    - Unregistered names fall back to a tidy display (titles dropped, whitespace collapsed, apostrophes joined, initials dotted); they are counted in `metadata.unregistered_keys` as the regeneration trigger, not errors.
 2. **Guards**: a single shared `is_single_person_value` predicate keeps non-person values out of registry entries, merge candidates and lookup. Multi-person lists (comma/semicolon/ampersand/slash or an `and`/`agus` connector, e.g. `Cllrs. A. One, B. Two`) are tidied only, never registry-merged; role-only values (`Mayor`, `Cathaoirleach`, `An Leas Ardmhéara`, `Príomh Chomhairleoir`) and group/organisation strings (`The group: …`, `Sinn Féin Councillors`, plural-titled collective labels) are kept whitespace-collapsed verbatim because they are recorded text, not a single person's name. `None`/empty stay `None`.
 3. **Backfill**: standalone `--input assembled.json --output assembled-normalised.json` on the publish path, then `export_motions` (applies hold-backs). Idempotent: normalising twice yields the same result.
-4. **Councillor IDs**: every output record carries `proposer_councillor_id` and `seconder_councillor_id` (string or `null`). An ID is emitted only when the value is a single person whose registry entry carries a `councillor_id` (including merged keys) **and** the occurrence date is on/after `2024-06-07` (undated occurrences stay `null`; multi-person/role values stay `null`). Metadata counts these as `councillor_linked` / `councillor_unlinked` (scoped runs count only the scoped body).
+4. **Councillor IDs**: every output record carries `proposer_councillor_id` and `seconder_councillor_id` (string or `null`). An ID is emitted only when the value is a single person whose registry entry carries a `councillor_id` (including merged keys) **and** the occurrence date is a valid ISO date on/after `2024-06-07` (undated, malformed-dated, multi-person and role values stay `null`; the date gate fails closed). Metadata counts these as `councillor_linked` / `councillor_unlinked`; scoped runs count only the scoped body and label the metadata `scope: "scoped"` (unscoped: `"all"`).
 
 ## Registry (`persons.json`)
 
@@ -19,22 +19,23 @@ Generated once from the canonical corpus by `generate_persons.py --corpus <outpu
 
 Every unscoped `normalize_person_names` run reads the councillors pipeline roster as a side input at `pipelines/councillors_pipeline/steps/canonicalize_roster/output.json` (sibling repo path; run `councillors_pipeline` first) and writes, beside `output.json` in this step directory:
 
-- `roster-review.json` — machine-readable suggestions, all `"approved": false`, plus `approve_links: false`, `unsettled`, `not_on_roster`, `stale_links`, caveat and `council_last_update`.
+- `roster-review.json` — machine-readable suggestions (new ones default `"approved": false`; individual approvals carried over from an existing pack keep their flag), plus `approve_links: false`, `unsettled`, `not_on_roster`, `stale_links`, caveat and `council_last_update`.
 - `roster-review.md` — human digest grouped by council, with suggestion headline counts and a Stale links section.
 
 Both files are gitignored scratch. Tier-1 candidates are computed in-process with `generate_persons.py`'s candidate functions (no `.cache` review file is read). Suggestions come in three kinds:
 
-- `merge` — an ambiguous initial/surname-only/spelling key resolves to one roster councillor with an exact registry target.
+- `merge` — an ambiguous initial/surname-only/spelling key resolves to one roster councillor with an exact registry target. A roster-driven pass also resolves remaining wholly-current-term initial+surname and surname-only keys directly against roster full names (e.g. `p horgan` → Peter Horgan).
 - `display_change` — one roster councillor resolves the key but there is no exact full-name target.
-- `link` — an exact-match registry key equals one roster councillor key in the same authority (no ambiguity; one suggestion per key). Multiple roster councillors with the same key are reported as `multiple_roster_matches`, never linked.
+- Both merge and display-change resolution report `registry_name_differs` instead of suggesting when another compatible full-name registry entry shares the surname (for example a competing Michael vs Martin McDermott); the source key stays unsettled for review.
+- `link` — an exact-match registry key equals one roster councillor key in the same authority (no ambiguity; one suggestion per key). Multiple roster councillors with the same key are reported as `multiple_roster_matches`, never linked. Exact links consider any registry key with at least one current-term occurrence, including keys that also span earlier terms; the suggestion carries `source_current_term_count` and `source_earlier_term_count` (shown in the digest), and the emission date gate keeps earlier/undated occurrences `null`.
 
-The current-term rule is exact: every corpus occurrence of the key in that council must be dated on/after 2024-06-07 (undated occurrences block it). Keys spanning earlier terms are reported as `spans_earlier_term`, never merged or linked. Already-settled (merged-away) keys and entries that already carry a `councillor_id` are never re-suggested or overwritten.
+The current-term rule is exact for key-level changes: for `merge` and `display_change`, every corpus occurrence of the key in that council must be a valid date on/after 2024-06-07 (undated or malformed occurrences block it). Keys spanning earlier terms are reported as `spans_earlier_term`, never merged or given display changes. `link` only stores an ID on the key, whose emission is already date-gated per occurrence, so a key spanning earlier terms can still receive an exact-match link; its earlier occurrences stay `null`. Every unlinked registry key with a current-term occurrence is accounted for in exactly one of `suggestions`, `unsettled` (including `spans_earlier_term`) or `not_on_roster` — never silently omitted. Already-settled (merged-away) keys and entries that already carry a `councillor_id` are never re-suggested or overwritten.
 
 **Fail-soft**: the normal output is always written; roster problems become entries in `errors.json` only:
 
 - `RosterMissing` — roster file absent or empty.
-- `StaleRoster` — roster `provenance.fetched_at` (max) older than 30 days; the pack is still produced.
-- `RosterSuggestFailed` — malformed roster or suggestion failure; output preserved, pack not written.
+- `StaleRoster` — roster `provenance.fetched_at` (max) older than 30 days, or missing/unparseable (freshness cannot be confirmed); the pack is still produced and metadata reports `roster_stale: true`.
+- `RosterSuggestFailed` — malformed roster (including a JSON object with no `results` list) or suggestion failure; output preserved, pack not written.
 - `StaleCouncillorLink` — one entry per affected authority when a stored `councillor_id` in `persons.json` is no longer on the roster (`stale_links` lists the keys and stored IDs).
 
 Stored stale IDs are still emitted as stored (never silently changed). Clearing a stale link is a manual edit of `councillor_id` in `persons.json`; fix the entry and rerun from `normalize_person_names`. With `--public-body` the pack is not generated or overwritten (metadata reports `roster.scope: "scoped"` and `pack_written: false`), so a partial run cannot clobber a full-corpus pack; ID emission for that body is unaffected.
@@ -54,9 +55,9 @@ python apply_roster_suggestions.py \
   --roster pipelines/councillors_pipeline/steps/canonicalize_roster/output.json
 ```
 
-Approved merge/display suggestions write `councillor_id`, `source_method: "manual"` and a reason containing "unofficial" onto the affected entry. `approve_links: true` applies every `link` suggestion only when `--roster` is given, re-validating each against that roster (ID exists, authority slug matches the entry, roster name still hashes to the suggestion key); without `--roster`, links are skipped with a summary message. Entries that already carry a different `councillor_id` are never overwritten; prefix mismatches, missing roster records and name drift are reported and skipped.
+Approved merge/display suggestions write `councillor_id`, `source_method: "manual"` and a reason containing "unofficial" onto the affected entry. `approve_links: true` applies every `link` suggestion only when `--roster` is given, re-validating each against that roster (ID exists, authority slug matches the entry, roster name still hashes to the suggestion key); without `--roster`, links are skipped with a summary message. A `link` suggestion individually marked `"approved": true` while `approve_links` is false is skipped with a message naming the class flag. Entries that already carry a different `councillor_id` are never overwritten; prefix mismatches, missing roster records and name drift are reported and skipped. `--roster` must contain a `results` list (or be a JSON list); an object without `results` is rejected.
 
-Regenerating the pack preserves individual `"approved": true` flags by suggestion identity (slug + kind + source/target keys) so a pipeline run between approving and applying does not lose pending decisions. `approve_links` is **not** preserved: class approval resets to `false` on every regeneration and must be re-affirmed against the fresh pack.
+Regenerating the pack preserves individual `"approved": true` flags by suggestion identity (slug + kind + source/target keys + roster `councillor_id` + `display`) so a pipeline run between approving and applying does not lose pending decisions, while a changed roster ID/display invalidates the old approval. `approve_links` is **not** preserved: class approval resets to `false` on every regeneration and must be re-affirmed against the fresh pack.
 
 After applying, rerun from `normalize_person_names` so `output.json`, the export and published motions pick up the IDs: `uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline --from normalize_person_names --force --stop-on-error`.
 
@@ -76,13 +77,13 @@ Councillor names come from contactyourtd.ie, an independent, manually maintained
 ## Input / Output
 
 - Input: `canonicalize_motions/output.json` (or an assembled `{results}` file for backfill), `persons.json`, and the councillors roster side input.
-- Output: same shape with `metadata.step`, `completed_at`, `total_records_output`, `changed`, `registry_hits`, `tier1_merges_applied`, `councillor_linked`, `councillor_unlinked`, `unregistered_keys`, and `roster` (pack counts/scope/fetched_at/stale); `results` with `proposer`/`seconder` normalised and `proposer_councillor_id`/`seconder_councillor_id` added.
+- Output: same shape with `metadata.step`, `completed_at`, `scope` (`"all"` or `"scoped"`; the notes counts below cover the scoped body only when scoped), `total_records_output`, `changed`, `registry_hits`, `tier1_merges_applied`, `councillor_linked`, `councillor_unlinked`, `unregistered_keys`, and `roster` (pack counts/scope/fetched_at/stale); `results` with `proposer`/`seconder` normalised and `proposer_councillor_id`/`seconder_councillor_id` added.
 
 ## Notable files
 
 - `person_names.py` — pure key/tidy/lookup/normalise functions and `build_id_lookup`.
 - `generate_persons.py` — registry + review generator (not part of the pipeline step order); its candidate functions are reused in-process by the step.
-- `roster_suggest.py` — suggestion core (`build_suggestions`, current-term rule, link/stale handling).
+- `roster_suggest.py` — suggestion core (`build_suggestions`, current-term date gate, exact links, roster-driven initial/surname pass, pack accounting, stale handling).
 - `suggest_from_roster.py` — standalone CLI and shared `render_digest`.
 - `apply_roster_suggestions.py` — maintainer-run apply script (individual approvals + validated bulk links).
 - `persons.json` — committed reviewed registry.
