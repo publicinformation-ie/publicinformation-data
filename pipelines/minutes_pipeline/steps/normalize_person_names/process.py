@@ -224,17 +224,24 @@ def generate_roster_pack(step_dir, records, registry_entries, public_body):
     if old_path.exists():
         try:
             old = json.loads(old_path.read_text(encoding="utf-8"))
-        except (ValueError, OSError):
-            old = None
-        if isinstance(old, dict):
-            approved_ids = {
-                _suggestion_identity(s)
-                for s in old.get("suggestions", []) or []
-                if isinstance(s, dict) and s.get("approved")
-            }
-            for s in doc["suggestions"]:
-                if _suggestion_identity(s) in approved_ids:
-                    s["approved"] = True
+        except (ValueError, OSError) as exc:
+            raise ValueError(
+                f"existing roster pack is unreadable: {old_path}; "
+                f"fix or remove it before regenerating (pending approvals "
+                f"would be lost): {exc}") from exc
+        if not isinstance(old, dict):
+            raise ValueError(
+                f"existing roster pack is not a JSON object: {old_path}; "
+                f"fix or remove it before regenerating (pending approvals "
+                f"would be lost)")
+        approved_ids = {
+            _suggestion_identity(s)
+            for s in old.get("suggestions", []) or []
+            if isinstance(s, dict) and s.get("approved")
+        }
+        for s in doc["suggestions"]:
+            if _suggestion_identity(s) in approved_ids:
+                s["approved"] = True
 
     write_json(old_path, doc)
     (step_dir / DIGEST_NAME).write_text(render_digest(doc), encoding="utf-8")

@@ -51,6 +51,14 @@ def _write_id(entry: dict, cid: str, reason: str) -> None:
     entry["reason"] = reason
 
 
+def _roster_key_matches(rec: dict, source: str) -> bool:
+    first = rec.get("first_name") or ""
+    last = rec.get("last_name") or ""
+    rkey, _split = roster_key(first, last)
+    unsplit = person_key(f"{first} {last}")
+    return source in (rkey, unsplit)
+
+
 def apply_suggestions(registry: list[dict], doc: dict, roster=None):
     """Return (new registry, applied suggestion_ids, skipped messages)."""
     entries = [dict(e) for e in registry]
@@ -151,12 +159,19 @@ def apply_suggestions(registry: list[dict], doc: dict, roster=None):
                         err = (f"roster record authority {rec_slug!r} "
                                f"does not match {slug!r}")
                 if err is None and rec is not None:
-                    first, last = rec.get("first_name"), rec.get("last_name")
-                    rkey, _split = roster_key(first, last)
-                    unsplit = person_key(f"{first} {last}")
-                    if source not in (rkey, unsplit):
+                    if not _roster_key_matches(rec, source):
                         err = (f"roster name {rec.get('name')!r} no longer "
                                f"matches suggestion key {source!r}")
+                if err is None and rec is not None:
+                    matches = [
+                        r for r in roster
+                        if (r.get("authority_slug") or r.get(
+                            "public_body_slug") or "") == slug
+                        and _roster_key_matches(r, source)
+                    ]
+                    if len(matches) != 1:
+                        err = (f"roster now has {len(matches)} records matching "
+                               f"{source!r} for {slug}; exact-match link not unique")
                 if (err is None and cid is not None and rec is not None
                         and entry.get("councillor_id") not in (None, cid)):
                     err = (f"entry already has councillor_id "
