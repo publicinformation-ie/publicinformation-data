@@ -1,5 +1,11 @@
 import pytest
 
+from steps.normalize_person_names.generate_persons import (
+    build_entries,
+    initial_full_candidates,
+    surname_only_candidates,
+    surname_spelling_candidates,
+)
 from steps.normalize_person_names.person_names import (
     build_lookup,
     normalize_person,
@@ -109,6 +115,81 @@ def test_normalize_person_keeps_role_only_strings():
     assert normalize_person("Mayor", "x", {}) == "Mayor"
     assert normalize_person("Cathaoirleach", "x", {}) == "Cathaoirleach"
     assert normalize_person("the Mayor", "x", {}) == "the Mayor"
+
+
+def _rec(slug, date, proposer=None, seconder=None):
+    return {"public_body_slug": slug, "meeting_date": date,
+            "proposer": proposer, "seconder": seconder}
+
+
+def test_build_entries_display_frequency_and_tiebreak():
+    records = [
+        _rec("sligo", "2020-01-01", proposer="Councillor D. Bree"),
+        _rec("sligo", "2020-02-01", proposer="D Bree"),
+        _rec("sligo", "2020-03-01", seconder="Cllr D. Bree"),
+        # Equal counts, different tidy lengths -> shortest wins.
+        _rec("mayo", "2020-01-01", proposer="S. MacManus"),
+        _rec("mayo", "2020-02-01", proposer="S. Mac Manus"),
+        # Comma lists and role-only values produce no entries.
+        _rec("mayo", "2020-03-01", proposer="Cllrs. A. One, B. Two"),
+        _rec("mayo", "2020-04-01", proposer="Mayor"),
+    ]
+    entries = {(e["public_body_slug"], e["key"]): e for e in build_entries(records)}
+    assert entries[("sligo", "d bree")] == {
+        "public_body_slug": "sligo", "key": "d bree", "display": "D. Bree",
+        "merged_from": [], "count": 3,
+    }
+    assert entries[("mayo", "s macmanus")]["display"] == "S. MacManus"
+    assert len(entries) == 2
+
+
+def test_initial_full_candidates_split_ambiguous():
+    records = [
+        _rec("x", "2020-01-01", proposer="D. Pender"),
+        _rec("x", "2020-02-01", proposer="Cllr Daniel Pender"),
+        _rec("x", "2020-03-01", proposer="B. Connolly"),
+        _rec("x", "2020-04-01", proposer="Bernie Connolly"),
+        _rec("x", "2020-05-01", proposer="Bernadette Connolly"),
+    ]
+    candidates, ambiguous = initial_full_candidates(records)
+    assert [(c["initial_key"], c["full_key"]) for c in candidates] == [
+        ("d pender", "daniel pender")]
+    assert candidates[0]["initial_count"] == 1
+    assert candidates[0]["initial_range"] == ["2020-01-01", "2020-01-01"]
+    assert [(a["initial_key"], a["compatible_full_keys"]) for a in ambiguous] == [
+        ("b connolly", ["bernadette connolly", "bernie connolly"])]
+
+
+def test_surname_only_candidates_date_range_gate():
+    records = [
+        _rec("y", "2020-01-01", proposer="J. Smith"),
+        _rec("y", "2020-12-31", proposer="J. Smith"),
+        _rec("y", "2020-06-01", proposer="Cllr. Smith"),
+        _rec("z", "2021-01-01", proposer="K. Jones"),
+        _rec("z", "2021-12-31", proposer="K. Jones"),
+        _rec("z", "2023-01-01", proposer="Jones"),
+        _rec("w", "2020-01-01", proposer="A. Brown"),
+        _rec("w", "2020-02-01", proposer="B. Brown"),
+        _rec("w", "2020-03-01", proposer="Brown"),
+    ]
+    candidates, ambiguous = surname_only_candidates(records)
+    assert [(c["public_body_slug"], c["surname_key"], c["target_key"])
+            for c in candidates] == [("y", "smith", "j smith")]
+    by_slug = {a["public_body_slug"]: a for a in ambiguous}
+    assert by_slug["z"]["reason"] == "out_of_range"
+    assert by_slug["w"]["reason"] == "multiple_persons"
+    assert by_slug["w"]["person_keys"] == ["a brown", "b brown"]
+
+
+def test_surname_spelling_candidates():
+    records = (
+        [_rec("k", f"2020-01-0{i}", proposer="J. McGuinness") for i in (1, 2, 3)]
+        + [_rec("k", "2020-02-01", proposer="J. McGuiness") for _ in range(3)]
+        + [_rec("k", "2020-03-01", proposer="J. McGuiness")]
+    )
+    pairs = surname_spelling_candidates(records)
+    assert [(p["surname_a"], p["surname_b"], p["count_a"], p["count_b"])
+            for p in pairs] == [("mcguiness", "mcguinness", 4, 3)]
 
 
 def test_person_key_none_and_empty():
