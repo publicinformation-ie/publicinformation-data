@@ -29,7 +29,10 @@ def person_key(raw) -> str:
     if not isinstance(raw, str) or not raw.strip():
         return ""
     tokens = re.findall(r"[^\W_]+", raw.lower(), flags=re.UNICODE)
-    tokens = [t for t in (_strip_accents(t) for t in tokens) if t not in TITLE_TOKENS]
+    # De-accent tokens longer than one letter; a one-letter initial keeps its
+    # accent (Á. Smith vs A. Smith may be different people).
+    tokens = [(_strip_accents(t) if len(t) > 1 else t) for t in tokens]
+    tokens = [t for t in tokens if t not in TITLE_TOKENS]
     merged = []
     i = 0
     while i < len(tokens):
