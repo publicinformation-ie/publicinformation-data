@@ -8,7 +8,9 @@ Motions moved at meetings of Irish local authorities, extracted from the authori
 
 ## Versioning
 
-This directory (`v3.0.0/`) is an immutable, versioned release. `../../latest/motions/` always mirrors the newest version. Releases are also tagged in git (`motions-v3.0.0`). This dataset versions independently of the Public Bodies dataset. `dct:modified` in the catalogue metadata is updated automatically only when the published payload content actually changes; `owl:versionInfo` is bumped by hand only for breaking or additive schema changes.
+This directory (`v3.1.0/`) is an immutable, versioned release. `../../latest/motions/` always mirrors the newest version. Releases are also tagged in git (`motions-v3.1.0`). This dataset versions independently of the Public Bodies dataset. `dct:modified` in the catalogue metadata is updated automatically only when the published payload content actually changes; `owl:versionInfo` is bumped by hand only for breaking or additive schema changes.
+
+**3.1.0** adds two optional fields, `proposer_councillor_id` and `seconder_councillor_id` (and the matching CSV columns). They identify the proposer or seconder as a current-term councillor where the occurrence is dated on/after 2024-06-07 and the person is linked in the reviewed person registry. `proposer_councillor_id and seconder_councillor_id are derived from councillor names matched to contactyourtd.ie, an unofficial, independently maintained aggregator; treat as leads to confirm, not proof.` All existing fields, identifiers and counts are unchanged.
 
 **3.0.0** labels each motion from the minutes file it came from. District and committee minutes that a council publishes on its full-council page were labeled `council` before. They now get `meeting_type` `municipal_district` or `committee`. A new `committee` field names the committee. The identifier of such a motion includes the district or committee slug, so 65 identifiers from 2.0.0 changed: 63 Offaly motions (now `offaly/edenderry/...`) and 2 Mayo motions. Repeated copies of one minutes document are now published once.
 
@@ -42,7 +44,9 @@ Each motion record contains:
 | `source_file_url` | URI | URL of the source meeting minutes file the motion was extracted from | Yes |
 | `motion_text` | String | The motion as recorded in the minutes | Yes |
 | `proposer` | String | Councillor who proposed the motion; may be absent if not recorded | No |
+| `proposer_councillor_id` | String | Canonical identifier (`<authority-slug>/<name-slug>`) of the proposer as a current-term councillor; present only for linked occurrences dated on/after 2024-06-07. Derived from councillor names matched to contactyourtd.ie, an unofficial, independently maintained aggregator; treat as a lead to confirm, not proof | No |
 | `seconder` | String | Councillor who seconded the motion; may be absent if not recorded | No |
+| `seconder_councillor_id` | String | Canonical identifier (`<authority-slug>/<name-slug>`) of the seconder as a current-term councillor; present only for linked occurrences dated on/after 2024-06-07. Derived from councillor names matched to contactyourtd.ie, an unofficial, independently maintained aggregator; treat as a lead to confirm, not proof | No |
 | `status` | String | Outcome of the motion, one of the [motion-status vocabulary](../../vocabularies/motion-status.csv) terms | Yes |
 
 ## Files
@@ -76,6 +80,8 @@ Every record's `public_body` field is the exact same URI published as `@id` in t
 ## Provenance
 
 Source: the `minutes_pipeline` (`pipelines/minutes_pipeline/`), which discovers meeting-minutes PDFs published by local authorities, converts and OCRs them, extracts the motions recorded in them, and canonicalises each motion into a flat record with a stable `motion_id`. The published records are built from the step's canonical `export_motions/output.json` by `scripts/transform_motions.py`. Each motion's `public_body_id` is resolved against the Public Bodies data as described above. Motion text is published verbatim as recorded in the minutes.
+
+proposer_councillor_id and seconder_councillor_id are derived from councillor names matched to contactyourtd.ie, an unofficial, independently maintained aggregator; treat as leads to confirm, not proof. The councillor roster itself is not published as a dataset.
 
 ## Usage
 
@@ -111,7 +117,7 @@ curl -L https://data.publicinformation.ie/latest/motions/motions.csv
 - **Partial coverage.** The dataset covers the local authorities whose minutes the `minutes_pipeline` has ingested so far. As more authorities' minutes are added, new motions flow into this dataset.
 - **As recorded, not as decided.** `motion_text` is the motion as recorded in the minutes; `status` reflects what the minutes record about the outcome. Where the minutes record no outcome, `status` is `not_recorded` — this is an absence in the source, not an implicit "carried".
 - **Doubtful meeting dates are held back.** A document whose date is in the future, or whose year matches neither its link text nor its file name, is not published until reviewed.
-- **`proposer`/`seconder` may be blank** when the minutes do not name them.
+- **`proposer`/`seconder` may be blank** when the minutes do not name them. `proposer_councillor_id`/`seconder_councillor_id` are deliberately absent unless the occurrence is linked to a current-term councillor; an absent ID means "not linked", not "not a councillor", and historical-term occurrences are left unlinked in this version.
 - **No parliamentary detail.** A motion's eventual implementation, or debate around it, is out of scope for this dataset.
 
 ## Conformance

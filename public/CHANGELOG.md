@@ -4,6 +4,14 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions councillor ids] - 2026-12-15
+
+Additive (MINOR) schema change: `owl:versionInfo` 3.0.0 -> 3.1.0, new release directory `public/v3.1.0/motions/`. No existing field, identifier, vocabulary or count changed; 53,519 motions across 27 councils.
+
+### Added
+- Optional `proposer_councillor_id` and `seconder_councillor_id` fields on motion records in both the JSON-LD and CSV (and the per-body/per-district CSVs). Each is an `<authority-slug>/<name-slug>` identifier present only when the occurrence is dated on/after 2024-06-07 and its person is linked to a current-term councillor in the reviewed person registry; omitted in JSON-LD and empty in CSV otherwise. Fields are declared in `public/schemas/motions.schema.json` and `motions.csv-metadata.json`.
+- `proposer_councillor_id and seconder_councillor_id are derived from councillor names matched to contactyourtd.ie, an unofficial, independently maintained aggregator; treat as leads to confirm, not proof.` The roster itself is not published; only the derived identifiers appear.
+
 ## [motions person name normalisation] - 2026-12-15
 
 Content change: no field, vocabulary, `owl:versionInfo` or count change. The dataset remains 53,519 motions across 27 councils; `motion_id`, `motion_text`, `status`, dates and meeting fields are untouched.
