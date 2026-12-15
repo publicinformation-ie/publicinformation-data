@@ -1,6 +1,6 @@
 # Minutes Pipeline — Coverage Status and Gap Register
 
-**Last updated:** 2026-12-14
+**Last updated:** 2026-12-15
 **Published dataset:** 53,519 motions, 27 of 31 local authorities (`public/latest/motions/manifest.json`)
 
 This document is the single register of where minutes/motions coverage is incomplete.
@@ -302,3 +302,41 @@ uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline \
 # rules, then export_motions (applies held_back.json), then scripts/transform_motions.py.
 # Never publish canonicalize_motions/output.json directly.
 ```
+
+## 8. Session learnings (2026-12-14 coverage review)
+
+Durable lessons, in the order they cost time:
+
+1. **The published corpus is assembled, not derived in one run.** Previously published
+   motions are kept verbatim (`public/motions/*.json`); only motions from
+   never-published files are added, under explicit hold rules, and `export_motions`
+   applies `held_back.json` last. Acceptance test for any data change: diff the export
+   against the published baseline motion-by-motion and explain every added/removed/
+   changed row (2026-12-14 run: 0/0/0). Never publish `canonicalize_motions` output
+   directly — it re-derives everything and regresses the corpus.
+2. **Funnel record counts mislead; distinct `file_url`s are the real unit.** Pinned
+   pages repeat the same links many times (Laois: 378 records = 18 files; Galway
+   County: 117 = 9; Carlow: 28 = 14). Judge drop-off on distinct URLs per step, and
+   remember OCR/extraction can legitimately *increase* counts (split documents).
+3. **Local step outputs can lag `public/` by a whole PR.** Downstream outputs in the
+   main checkout were empty while `public/` was current, making `status.py` report
+   every body as drying at `resolve_meeting_date`. Trust `public/latest/motions/`
+   for coverage; re-run downstream before diagnosing a "gap" from step outputs.
+4. **`export_motions` writes `public/motions/*.json` directly** from its `--input`.
+   Point it at the assembled file, never at canonicalize output, and check
+   `git status -- public/` afterwards — a correct assembly rewrites byte-identical files.
+5. **Dead links announce themselves in bulk.** `transform_minutes_files` errors of the
+   form "neither a PDF nor a DOCX" grouped by host identified all 112 dead files across
+   exactly three bodies; sampling their link texts mapped the holes onto published
+   year-gaps (e.g. Galway City's missing 2022) without reading a single PDF.
+6. **Shallow coverage is usually the source's limit, not a pipeline drop-off.** Compare
+   the years on the *found* files with the published range: when they match (Carlow,
+   Cork County, Galway County, Laois all find 2026-only files), the archive simply
+   isn't on the pinned page — discovery work, not debugging.
+7. **A SharePoint sharing link does not mean anonymous access.** Test any new source
+   with a redirect-chain check (`curl -sI -L`) before designing a collector: DLR's
+   links 302 to tenant Microsoft login, which no collector here can satisfy — that
+   forces the manual-download path (GAP-02) rather than a crawler change.
+8. **Gitignored step outputs are sometimes the only copy.** The merged extraction
+   output (3,892 records) exists only as `steps/extract_motions/output.json` locally;
+   preserve it into the main checkout before removing worktrees that produced it.
