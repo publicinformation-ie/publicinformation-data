@@ -388,3 +388,23 @@ def test_person_key_none_and_empty():
     assert person_key(None) == ""
     assert person_key("") == ""
     assert person_key("Councillor") == ""
+
+
+def test_build_id_lookup_maps_merged_keys_and_validates_prefix():
+    from steps.normalize_person_names.person_names import build_id_lookup
+    e = {"public_body_slug": "x", "key": "clifford kelly",
+         "display": "Clifford Kelly", "merged_from": ["c kelly"], "count": 1,
+         "councillor_id": "x/clifford-kelly"}
+    ids = build_id_lookup([e])
+    assert ids[("x", "c kelly")] == "x/clifford-kelly"
+    assert ids[("x", "clifford kelly")] == "x/clifford-kelly"
+    bad = {"public_body_slug": "x", "key": "john kelly",
+           "display": "John Kelly", "merged_from": [], "count": 1,
+           "councillor_id": "other/john-kelly"}
+    with pytest.raises(ValueError):
+        build_id_lookup([bad])
+    conflict = {"public_body_slug": "x", "key": "other kelly",
+                "display": "Other Kelly", "merged_from": ["c kelly"],
+                "count": 1, "councillor_id": "x/other-kelly"}
+    with pytest.raises(ValueError):
+        build_id_lookup([e, conflict])

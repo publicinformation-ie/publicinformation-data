@@ -184,6 +184,38 @@ def build_lookup(entries) -> dict:
     return lookup
 
 
+def build_id_lookup(entries) -> dict:
+    """{(slug, key): councillor_id} for entries carrying one, merged keys included.
+
+    Raises ValueError on a prefix mismatch or conflicting IDs for one slot."""
+    ids = {}
+    for entry in entries:
+        slug = entry.get("public_body_slug")
+        key = entry.get("key")
+        display = entry.get("display")
+        if not slug or not key or not display:
+            raise ValueError(f"registry entry missing slug/key/display: {entry!r}")
+        if not is_single_person_value(display):
+            raise ValueError(f"registry display is not a single person: {entry!r}")
+        cid = entry.get("councillor_id")
+        if cid is not None:
+            if not isinstance(cid, str) or not cid.startswith(f"{slug}/") \
+                    or len(cid) <= len(slug) + 1:
+                raise ValueError(
+                    f"registry councillor_id {cid!r} does not match "
+                    f"public_body_slug {slug!r}: {entry!r}")
+        for k in [key, *entry.get("merged_from", [])]:
+            if not is_single_person_value(k):
+                raise ValueError(f"registry key is not a single person: {entry!r}")
+            if cid is None:
+                continue
+            slot = (slug, k)
+            if slot in ids and ids[slot] != cid:
+                raise ValueError(f"conflicting councillor_id values for {slot}")
+            ids[slot] = cid
+    return ids
+
+
 def normalize_person(raw, body_slug, lookup):
     """The one display form for a person string in one body.
 
