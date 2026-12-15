@@ -96,6 +96,21 @@ def test_normalize_person_idempotent():
         assert normalize_person(once, "carlow", lookup) == once
 
 
+def test_normalize_person_never_merges_comma_lists():
+    lookup = build_lookup(REGISTRY_ENTRIES)
+    assert normalize_person(
+        "Cllrs. A. Baker Bashua, M. Howard", "clare", lookup
+    ) == "A. Baker Bashua, M. Howard"
+
+
+def test_normalize_person_keeps_role_only_strings():
+    # Role-only values are recorded text, not names; tidying must not delete
+    # them (the person holding the role that day is not recorded here).
+    assert normalize_person("Mayor", "x", {}) == "Mayor"
+    assert normalize_person("Cathaoirleach", "x", {}) == "Cathaoirleach"
+    assert normalize_person("the Mayor", "x", {}) == "the Mayor"
+
+
 def test_person_key_none_and_empty():
     assert person_key(None) == ""
     assert person_key("") == ""
