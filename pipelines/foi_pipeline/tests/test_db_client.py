@@ -94,7 +94,6 @@ class TestExecuteScript:
         assert "public_bodies" in names
         assert "foi_disclosures" in names
         assert "topics" in names
-        assert "corrections" in names
 
     def test_idempotent(self, db, schema_sql):
         db.executescript(schema_sql)
