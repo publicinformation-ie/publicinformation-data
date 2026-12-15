@@ -100,10 +100,16 @@ def normalize_person(raw, body_slug, lookup):
     """The one display form for a person string in one body.
 
     Registry hit -> registered display; otherwise the tidy fallback.
-    None/empty -> None."""
+    Comma lists are tidied only, never merged into one person. Role-only
+    strings (all-title input, tidy -> None) pass through whitespace-collapsed
+    rather than being deleted. None/empty -> None."""
     if not isinstance(raw, str) or not raw.strip():
         return None
-    hit = lookup.get((body_slug, person_key(raw)))
-    if hit is not None:
-        return hit
-    return tidy_display(raw)
+    if "," not in raw:
+        hit = lookup.get((body_slug, person_key(raw)))
+        if hit is not None:
+            return hit
+    tidy = tidy_display(raw)
+    if tidy is None:
+        return " ".join(raw.split())
+    return tidy
