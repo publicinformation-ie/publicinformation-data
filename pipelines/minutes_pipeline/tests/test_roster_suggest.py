@@ -1,5 +1,10 @@
+import json
+
 import pytest
 
+from steps.normalize_person_names.apply_roster_suggestions import (
+    apply_suggestions,
+)
 from steps.normalize_person_names.roster_suggest import (
     TERM_START,
     build_suggestions,
@@ -183,6 +188,97 @@ def test_already_settled_key_skipped():
         review(initial=[{"public_body_slug": "x", "initial_key": "c kelly"}]))
     assert "c kelly" not in by_source(doc)
     assert all(u["source_key"] != "c kelly" for u in doc["unsettled"])
+
+
+def _suggestion(**over):
+    s = {
+        "suggestion_id": "x/c kelly", "kind": "merge", "case": "initial",
+        "public_body_slug": "x", "source_key": "c kelly",
+        "source_count": 2, "source_range": ["2025-01-01", "2025-02-01"],
+        "target_key": "clifford kelly", "target_count": 3,
+        "target_range": ["2025-01-01", "2025-03-01"],
+        "roster": {"councillor_id": "x/clifford-kelly",
+                   "name": "Clifford Kelly", "lea_name": "Area",
+                   "source_url": "https://example.invalid/lea"},
+        "approved": True,
+    }
+    s.update(over)
+    return s
+
+
+def _doc(suggestions):
+    return {"caveat": CAVEAT, "term_start": TERM_START,
+            "council_last_update": {"x": "2026-09-03"},
+            "suggestions": suggestions, "unsettled": [], "not_on_roster": []}
+
+
+def test_apply_merge():
+    registry = [entry("c kelly", "C. Kelly"), entry("clifford kelly", "Clifford Kelly")]
+    registry[0]["count"], registry[1]["count"] = 2, 3
+    new, applied, skipped = apply_suggestions(registry, _doc([_suggestion()]))
+    assert skipped == [] and applied == ["x/c kelly"]
+    assert len(new) == 1
+    t = new[0]
+    assert t["key"] == "clifford kelly" and t["merged_from"] == ["c kelly"]
+    assert t["count"] == 5 and t["source_method"] == "manual"
+    assert t["reason"] == (
+        "roster (contactyourtd.ie, unofficial, list dated 2026-09-03): "
+        "sole current x councillor matching 'c kelly' is Clifford Kelly")
+
+
+def test_apply_display_change_unapproved_and_stale():
+    registry = [entry("brady", "Brady")]
+    display = _suggestion(kind="display_change", display="Philip Brady",
+                          source_key="brady", suggestion_id="x/brady")
+    display.pop("target_key"); display.pop("target_count"); display.pop("target_range")
+    ghost = _suggestion(kind="display_change", display="Ghost Person",
+                        source_key="ghost person", suggestion_id="x/ghost person")
+    ghost.pop("target_key"); ghost.pop("target_count"); ghost.pop("target_range")
+    stale_merge = _suggestion(source_key="brady", suggestion_id="x/brady",
+                              target_key="missing person")
+    unapproved = {**display, "approved": False}
+    new, applied, skipped = apply_suggestions(
+        registry, _doc([unapproved, ghost, stale_merge]))
+    assert new == registry and applied == []
+    assert len(skipped) == 2
+    assert any("ghost person" in s for s in skipped)
+    assert any("missing person" in s for s in skipped)
+
+    new2, applied2, skipped2 = apply_suggestions(registry, _doc([display]))
+    assert skipped2 == [] and applied2 == ["x/brady"]
+    assert new2[0]["display"] == "Philip Brady"
+    assert new2[0]["source_method"] == "manual" and "unofficial" in new2[0]["reason"]
+
+
+def test_suggest_cli_writes_review_and_digest(tmp_path, monkeypatch):
+    import steps.normalize_person_names.suggest_from_roster as cli
+
+    (tmp_path / "roster.json").write_text(
+        json.dumps({"results": [roster_rec("Clifford", "Kelly")]}), encoding="utf-8")
+    (tmp_path / "corpus.json").write_text(
+        json.dumps({"results": [occ("C. Kelly"), occ("Clifford Kelly")]}),
+        encoding="utf-8")
+    (tmp_path / "registry.json").write_text(
+        json.dumps([entry("c kelly", "C. Kelly"),
+                    entry("clifford kelly", "Clifford Kelly")]), encoding="utf-8")
+    (tmp_path / "review.json").write_text(
+        json.dumps(review(initial=[{"public_body_slug": "x",
+                                    "initial_key": "c kelly"}])), encoding="utf-8")
+    out = tmp_path / "out"
+    monkeypatch.setattr("sys.argv", [
+        "suggest_from_roster", "--roster", str(tmp_path / "roster.json"),
+        "--corpus", str(tmp_path / "corpus.json"),
+        "--registry", str(tmp_path / "registry.json"),
+        "--review", str(tmp_path / "review.json"),
+        "--out-dir", str(out),
+    ])
+    cli.main()
+    doc = json.loads((out / "roster-review.json").read_text(encoding="utf-8"))
+    assert doc["suggestions"][0]["target_key"] == "clifford kelly"
+    md = (out / "roster-review.md").read_text(encoding="utf-8")
+    assert md.startswith(CAVEAT)
+    assert "| x | 2026-09-03 |" in md
+    assert "clifford kelly" in md
 
 
 def test_caveat_and_council_last_update_from_roster():
