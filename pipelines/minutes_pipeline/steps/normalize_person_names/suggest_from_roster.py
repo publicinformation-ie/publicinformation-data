@@ -48,14 +48,26 @@ def render_digest(doc: dict) -> str:
         return out
 
     lines += ["## Suggestions", ""]
-    sugg = grouped(doc.get("suggestions", []), "public_body_slug")
+    all_sugg = doc.get("suggestions", [])
+    merges = sum(1 for s in all_sugg if s.get("kind") == "merge")
+    displays = sum(1 for s in all_sugg if s.get("kind") == "display_change")
+    links = sum(1 for s in all_sugg if s.get("kind") == "link")
+    lines.append(
+        f"{len(all_sugg)} suggestion(s): {merges} merge(s), "
+        f"{displays} display change(s), {links} link(s).")
+    lines.append("")
+    sugg = grouped(all_sugg, "public_body_slug")
     if not sugg:
         lines.append("None.")
     for slug in sorted(sugg):
         lines += [f"### {slug}", ""]
         for s in sugg[slug]:
-            target = (f"merge into `{s['target_key']}`" if s["kind"] == "merge"
-                      else f"display `{s.get('display')}`")
+            if s["kind"] == "merge":
+                target = f"merge into `{s['target_key']}`"
+            elif s["kind"] == "link":
+                target = f"link `{(s.get('roster') or {}).get('councillor_id')}`"
+            else:
+                target = f"display `{s.get('display')}`"
             flags = f" ({', '.join(s['flags'])})" if s.get("flags") else ""
             src_range = " .. ".join(str(d) for d in s.get("source_range") or [])
             lines.append(
@@ -86,6 +98,19 @@ def render_digest(doc: dict) -> str:
             rng = " .. ".join(str(d) for d in r.get("range") or [])
             lines.append(f"- `{r['key']}` ({r.get('count')} occurrence(s), {rng})")
         lines.append("")
+
+    lines += ["## Stale links", ""]
+    stale = sorted(
+        doc.get("stale_links") or [],
+        key=lambda r: (r.get("public_body_slug", ""), r.get("key", "")))
+    if not stale:
+        lines.append("None.")
+    else:
+        for sl in stale:
+            lines.append(
+                f"- {sl['public_body_slug']}: `{sl['key']}` stored "
+                f"`{sl['councillor_id']}` is no longer on the roster")
+    lines.append("")
     return "\n".join(lines).rstrip() + "\n"
 
 

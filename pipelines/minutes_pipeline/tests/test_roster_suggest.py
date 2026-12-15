@@ -481,3 +481,21 @@ def test_bulk_link_never_overwrites_existing_councillor_id():
         [existing], doc, roster=[roster_rec("Clifford", "Kelly")])
     assert new[0]["councillor_id"] == "x/clifford-kelley"
     assert not applied and skipped
+
+
+def test_render_digest_handles_link_and_stale_links():
+    from steps.normalize_person_names.suggest_from_roster import render_digest
+
+    stale = entry("old kelly", "Old Kelly")
+    stale["councillor_id"] = "x/old-kelley"
+    doc = build_suggestions(
+        [roster_rec("Clifford", "Kelly")],
+        [occ("Clifford Kelly")],
+        [entry("clifford kelly", "Clifford Kelly"), stale], review())
+    assert doc["suggestions"][0]["kind"] == "link"
+    assert doc["stale_links"]
+    md = render_digest(doc)
+    assert "x/clifford-kelly" in md
+    assert "old kelly" in md and "x/old-kelley" in md
+    assert "## Stale links" in md
+    assert "link(s)" in md or "links" in md

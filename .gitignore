@@ -21,6 +21,8 @@ pipelines/foi_pipeline/steps/assess_table_structure/output.json
 pipelines/foi_pipeline/steps/filter_phantom_rows/output.json
 pipelines/foi_pipeline/steps/normalize_disclosure_cells/output.json
 **/errors.json
+pipelines/minutes_pipeline/steps/normalize_person_names/roster-review.json
+pipelines/minutes_pipeline/steps/normalize_person_names/roster-review.md
 **/pipeline-status.json
 **/changes.json
 **/coverage.json
