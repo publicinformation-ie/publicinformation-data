@@ -316,8 +316,32 @@ def test_approved_changes_survive_regeneration():
     assert by_key["clifford kelly"]["merged_from"] == ["c kelly"]
     assert by_key["clifford kelly"]["source_method"] == "manual"
     assert "unofficial" in by_key["clifford kelly"]["reason"]
+    assert by_key["clifford kelly"]["councillor_id"] == "x/clifford-kelly"
     assert by_key["brady"]["display"] == "Philip Brady"
     assert by_key["brady"]["source_method"] == "manual"
+
+
+def test_bulk_link_survives_regeneration():
+    from steps.normalize_person_names.generate_persons import (
+        build_entries,
+        merge_with_existing,
+    )
+
+    records = [occ("Clifford Kelly"), occ("C. Kelly")]
+    registry = build_entries(records)
+    doc = build_suggestions([roster_rec("Clifford", "Kelly")], records,
+                            registry, review())
+    doc["approve_links"] = True
+    applied_registry, applied, skipped = apply_suggestions(
+        registry, doc, roster=[roster_rec("Clifford", "Kelly")])
+    link_ids = [sid for sid in applied if sid == "x/clifford kelly"]
+    assert link_ids and skipped == []
+    target = [e for e in applied_registry if e["key"] == "clifford kelly"][0]
+    assert target["councillor_id"] == "x/clifford-kelly"
+    regenerated, _removed = merge_with_existing(
+        build_entries(records), applied_registry)
+    by_key = {e["key"]: e for e in regenerated}
+    assert by_key["clifford kelly"]["councillor_id"] == "x/clifford-kelly"
 
 
 def test_caveat_and_council_last_update_from_roster():

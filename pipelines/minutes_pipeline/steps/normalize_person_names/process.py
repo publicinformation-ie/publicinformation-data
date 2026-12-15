@@ -13,11 +13,13 @@ try:
     from lib.cli_utils import add_common_args, filter_by_public_body, merge_replacing_body
     from lib.file_utils import read_json, write_json, write_status
     from steps.normalize_person_names.person_names import (
+        build_id_lookup,
         build_lookup,
         is_single_person_value,
         normalize_person,
         person_key,
     )
+    from steps.normalize_person_names.roster_suggest import TERM_START
 except ImportError:  # run as a plain script from this directory
     REPO = Path(__file__).resolve().parents[4]
     sys.path.insert(0, str(REPO / "src"))
@@ -25,11 +27,13 @@ except ImportError:  # run as a plain script from this directory
     from lib.cli_utils import add_common_args, filter_by_public_body, merge_replacing_body
     from lib.file_utils import read_json, write_json, write_status
     from steps.normalize_person_names.person_names import (
+        build_id_lookup,
         build_lookup,
         is_single_person_value,
         normalize_person,
         person_key,
     )
+    from steps.normalize_person_names.roster_suggest import TERM_START
 
 STEP_NAME = "normalize_person_names"
 REGISTRY_NAME = "persons.json"
@@ -49,7 +53,8 @@ def load_registry(step_dir):
         (e["public_body_slug"], key)
         for e in entries for key in e.get("merged_from", [])
     }
-    return lookup, merged
+    id_lookup = build_id_lookup(entries)
+    return lookup, merged, id_lookup
 
 
 def _count_unregistered(unreg, slug, key):
@@ -57,12 +62,15 @@ def _count_unregistered(unreg, slug, key):
     per_body[key] = per_body.get(key, 0) + 1
 
 
-def normalize_records(records, lookup, body_id=None, merged_keys=None):
+def normalize_records(records, lookup, body_id=None, merged_keys=None,
+                      id_lookup=None):
     """Return (records, notes). Copies each record, rewriting only proposer and
     seconder; records of other bodies are skipped when body_id is scoped."""
     merged_keys = merged_keys or set()
+    id_lookup = id_lookup or {}
     out = []
     changed = registry_hits = tier1 = 0
+    councillor_linked = councillor_unlinked = 0
     unregistered = {}
     for record in records:
         if body_id is not None and record.get("public_body_id") != body_id:
@@ -76,14 +84,23 @@ def normalize_records(records, lookup, body_id=None, merged_keys=None):
             if after != raw:
                 copy[field] = after
                 rec_changed = True
-            if is_single_person_value(raw):
-                key = person_key(raw)
+            single = is_single_person_value(raw)
+            key = person_key(raw) if single else ""
+            if single:
                 if lookup.get((slug, key)) is not None:
                     registry_hits += 1
                     if (slug, key) in merged_keys or key != person_key(lookup[(slug, key)]):
                         tier1 += 1
                 else:
                     _count_unregistered(unregistered, slug, key)
+            cid = None
+            if single and (record.get("meeting_date") or "") >= TERM_START:
+                cid = id_lookup.get((slug, key))
+            copy[f"{field}_councillor_id"] = cid
+            if cid is not None:
+                councillor_linked += 1
+            elif single:
+                councillor_unlinked += 1
         if rec_changed:
             changed += 1
         out.append(copy)
@@ -91,17 +108,19 @@ def normalize_records(records, lookup, body_id=None, merged_keys=None):
         "changed": changed,
         "registry_hits": registry_hits,
         "tier1_merges_applied": tier1,
+        "councillor_linked": councillor_linked,
+        "councillor_unlinked": councillor_unlinked,
         "unregistered_keys": unregistered,
     }
     return out, notes
 
 
 def run(input_path, output_path, step_dir, public_body=None, force=False):
-    lookup, merged_keys = load_registry(step_dir)
+    lookup, merged_keys, id_lookup = load_registry(step_dir)
     input_data = filter_by_public_body(read_json(input_path), public_body)
     normalised, notes = normalize_records(
         input_data.get("results", []), lookup,
-        body_id=public_body, merged_keys=merged_keys)
+        body_id=public_body, merged_keys=merged_keys, id_lookup=id_lookup)
 
     output_path = Path(output_path)
     if public_body is not None and not force and output_path.exists():

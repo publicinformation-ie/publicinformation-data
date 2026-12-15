@@ -248,7 +248,7 @@ def merge_with_existing(entries, existing):
         if prev:
             if prev.get("source_method") == "manual" and prev.get("display"):
                 entry["display"] = prev["display"]
-            for field in ("merged_from", "reason", "source_method"):
+            for field in ("merged_from", "reason", "source_method", "councillor_id"):
                 if prev.get(field) not in (None, [], ""):
                     entry[field] = prev[field]
             folded = sum(

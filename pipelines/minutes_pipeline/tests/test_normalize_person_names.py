@@ -11,6 +11,7 @@ from steps.normalize_person_names.generate_persons import (
     surname_spelling_candidates,
 )
 from steps.normalize_person_names.person_names import (
+    build_id_lookup,
     build_lookup,
     normalize_person,
     person_key,
@@ -336,8 +337,12 @@ def test_normalize_records_rewrites_only_person_fields_and_counts():
     m1 = by_id["carlow/2024-01-01/m001"]
     assert m1["proposer"] == "D. Pender"              # merged key redirects
     assert m1["seconder"] == "Z. Unknown"             # unregistered tidied
-    assert {k: v for k, v in m1.items() if k not in ("proposer", "seconder")} == \
-        {k: v for k, v in original[0].items() if k not in ("proposer", "seconder")}
+    assert m1["proposer_councillor_id"] is None
+    assert m1["seconder_councillor_id"] is None
+    new_fields = ("proposer", "seconder",
+                  "proposer_councillor_id", "seconder_councillor_id")
+    assert {k: v for k, v in m1.items() if k not in new_fields} == \
+        {k: v for k, v in original[0].items() if k not in new_fields}
     m2 = by_id["carlow/2024-02-01/m001"]
     assert m2["proposer"] == "A. One, B. Two"         # comma list tidied only
     assert m2["seconder"] is None
@@ -388,6 +393,48 @@ def test_person_key_none_and_empty():
     assert person_key(None) == ""
     assert person_key("") == ""
     assert person_key("Councillor") == ""
+
+
+def test_normalize_emits_id_only_for_linked_current_term_occurrences():
+    e = {"public_body_slug": "x", "key": "clifford kelly",
+         "display": "Clifford Kelly", "merged_from": ["c kelly"], "count": 1,
+         "councillor_id": "x/clifford-kelly"}
+    lookup = build_lookup([e])
+    ids = build_id_lookup([e])
+    records = [
+        {"public_body_slug": "x", "public_body_id": 1, "meeting_date": "2025-03-01",
+         "proposer": "C. Kelly", "seconder": "Clifford Kelly"},
+        {"public_body_slug": "x", "public_body_id": 1, "meeting_date": "2019-05-01",
+         "proposer": "Clifford Kelly", "seconder": None},
+        {"public_body_slug": "x", "public_body_id": 1, "meeting_date": None,
+         "proposer": "Clifford Kelly", "seconder": "Clifford Kelly, John Kelly"},
+    ]
+    out, notes = normalize_records(records, lookup, id_lookup=ids)
+    assert out[0]["proposer_councillor_id"] == "x/clifford-kelly"   # merged key, current term
+    assert out[0]["seconder_councillor_id"] == "x/clifford-kelly"
+    assert out[1]["proposer_councillor_id"] is None                 # linked entry, earlier term
+    assert out[2]["proposer_councillor_id"] is None                 # undated
+    assert out[2]["seconder_councillor_id"] is None                 # multi-person: never linked
+    assert notes["councillor_linked"] == 2 and notes["councillor_unlinked"] >= 2
+
+
+def test_normalize_mixed_date_merge_target_only_links_post_term():
+    e = {"public_body_slug": "x", "key": "clifford kelly",
+         "display": "Clifford Kelly", "merged_from": ["c kelly"], "count": 1,
+         "councillor_id": "x/clifford-kelly"}
+    lookup = build_lookup([e])
+    ids = build_id_lookup([e])
+    records = [
+        {"public_body_slug": "x", "meeting_date": "2023-05-01",
+         "proposer": "Clifford Kelly", "seconder": "C. Kelly"},
+        {"public_body_slug": "x", "meeting_date": "2024-06-07",
+         "proposer": "Clifford Kelly", "seconder": "C. Kelly"},
+    ]
+    out, _ = normalize_records(records, lookup, id_lookup=ids)
+    assert out[0]["proposer_councillor_id"] is None
+    assert out[0]["seconder_councillor_id"] is None
+    assert out[1]["proposer_councillor_id"] == "x/clifford-kelly"
+    assert out[1]["seconder_councillor_id"] == "x/clifford-kelly"
 
 
 def test_build_id_lookup_maps_merged_keys_and_validates_prefix():
