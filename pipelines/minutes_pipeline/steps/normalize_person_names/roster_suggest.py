@@ -176,8 +176,8 @@ def build_suggestions(roster: list[dict], records: list[dict],
         if others:
             add_unsettled(
                 slug, source_key, case, "registry_name_differs",
-                "registry has full-name entries with this surname and a "
-                f"compatible initial: {', '.join(others)}")
+                "registry has other full-name entries for this surname: "
+                f"{', '.join(others)}")
             return
 
         suggestions.append({**base, "kind": "display_change",
