@@ -40,6 +40,20 @@ def test_council_page():
     assert any(l["lea_name"] == "Ballyjamesduff" for l in page["leas"])
 
 
+def test_council_page_includes_municipal_districts():
+    html = (
+        '<a href="/councillors/district/municipal/athlone-moate">'
+        '<span class="block text-xl font-bold text-gov-blue">Athlone-Moate</span>'
+        '<span>15 councillors &middot; Athlone, Moate</span></a>'
+        '<a href="/councillors/district/lea/athy">'
+        '<span class="block text-xl">Athy</span>'
+        '<span>5 councillors</span></a>'
+    )
+    page = parse_council_page(html)
+    assert {l["lea_slug"]: (l["count"], l["kind"]) for l in page["leas"]} == {
+        "athlone-moate": (15, "municipal"), "athy": (5, "lea")}
+
+
 def test_council_page_without_leas():
     assert parse_council_page("<html></html>")["leas"] == []
 
