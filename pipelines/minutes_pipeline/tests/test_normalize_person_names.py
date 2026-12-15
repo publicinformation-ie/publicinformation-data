@@ -1,5 +1,8 @@
+import json
+
 import pytest
 
+from steps.normalize_person_names.process import normalize_records, run
 from steps.normalize_person_names.generate_persons import (
     build_entries,
     initial_full_candidates,
@@ -190,6 +193,73 @@ def test_surname_spelling_candidates():
     pairs = surname_spelling_candidates(records)
     assert [(p["surname_a"], p["surname_b"], p["count_a"], p["count_b"])
             for p in pairs] == [("mcguiness", "mcguinness", 4, 3)]
+
+
+def test_normalize_records_rewrites_only_person_fields_and_counts():
+    lookup = build_lookup(REGISTRY_ENTRIES)
+    records = [
+        {"motion_id": "carlow/2024-01-01/m001", "public_body_id": 1085,
+         "public_body_slug": "carlow", "motion_text": "That…",
+         "status": "carried", "meeting_date": "2024-01-01",
+         "proposer": "Cllr. Daniel Pender", "seconder": "Cllr. Z. Unknown"},
+        {"motion_id": "carlow/2024-02-01/m001", "public_body_id": 1085,
+         "public_body_slug": "carlow", "motion_text": "That…",
+         "status": "carried", "meeting_date": "2024-02-01",
+         "proposer": "Cllrs. A. One, B. Two", "seconder": None},
+        {"motion_id": "clare/2024-03-01/m001", "public_body_id": 9999,
+         "public_body_slug": "clare", "motion_text": "That…",
+         "status": "carried", "meeting_date": "2024-03-01",
+         "proposer": "Cllr. D. Bree", "seconder": "Mayor"},
+    ]
+    original = [dict(r) for r in records]
+    out, notes = normalize_records(records, lookup)
+    assert records == original                        # input not mutated
+    by_id = {r["motion_id"]: r for r in out}
+    m1 = by_id["carlow/2024-01-01/m001"]
+    assert m1["proposer"] == "D. Pender"              # merged key redirects
+    assert m1["seconder"] == "Z. Unknown"             # unregistered tidied
+    assert {k: v for k, v in m1.items() if k not in ("proposer", "seconder")} == \
+        {k: v for k, v in original[0].items() if k not in ("proposer", "seconder")}
+    m2 = by_id["carlow/2024-02-01/m001"]
+    assert m2["proposer"] == "A. One, B. Two"         # comma list tidied only
+    assert m2["seconder"] is None
+    m3 = by_id["clare/2024-03-01/m001"]
+    assert m3["proposer"] == "D. Bree"                # tidy fallback, other body
+    assert m3["seconder"] == "Mayor"                  # role-only preserved
+    assert notes["changed"] == 3
+    assert notes["registry_hits"] == 1
+    assert notes["tier1_merges_applied"] == 1
+    assert notes["unregistered_keys"] == {
+        "carlow": {"z unknown": 1}, "clare": {"d bree": 1}}
+
+
+def test_run_scoped_merges_back_other_bodies(tmp_path):
+    step_dir = tmp_path / "step"
+    step_dir.mkdir()
+    (step_dir / "persons.json").write_text(json.dumps(REGISTRY_ENTRIES))
+    input_path = tmp_path / "input.json"
+    output_path = tmp_path / "output.json"
+    regenerate = {"motion_id": "meath/2024-01-01/m001", "public_body_id": 1511,
+                  "public_body_slug": "meath", "proposer": "X. Kept",
+                  "seconder": None, "status": "carried"}
+    output_path.write_text(json.dumps({"metadata": {}, "results": [regenerate]}))
+    input_path.write_text(json.dumps({"metadata": {}, "results": [
+        {"motion_id": "carlow/2024-01-01/m001", "public_body_id": 1085,
+         "public_body_slug": "carlow", "proposer": "Cllr. Daniel Pender",
+         "seconder": None, "status": "carried"},
+        {"motion_id": "meath/2024-02-01/m001", "public_body_id": 1511,
+         "public_body_slug": "meath", "proposer": "Cllr. Someone Else",
+         "seconder": None, "status": "carried"},
+    ]}))
+    count, notes = run(str(input_path), str(output_path), step_dir,
+                       public_body=1085, force=False)
+    out = json.loads(output_path.read_text())
+    by_id = {r["motion_id"]: r for r in out["results"]}
+    assert set(by_id) == {"meath/2024-01-01/m001", "carlow/2024-01-01/m001"}
+    assert by_id["meath/2024-01-01/m001"]["proposer"] == "X. Kept"
+    assert by_id["carlow/2024-01-01/m001"]["proposer"] == "D. Pender"
+    assert count == len(out["results"]) == 2
+    assert json.loads((step_dir / "errors.json").read_text()) == []
 
 
 def test_person_key_none_and_empty():
