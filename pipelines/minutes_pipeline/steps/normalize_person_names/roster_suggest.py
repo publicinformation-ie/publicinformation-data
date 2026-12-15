@@ -86,7 +86,8 @@ def build_suggestions(roster: list[dict], records: list[dict],
     stats = _per_body_key_stats(records)
     roster_by_slug = _roster_entries(roster)
     registry_by_slot = {
-        (e.get("public_body_slug"), e.get("key")): e for e in registry
+        (s, k): e for e in registry
+        if (s := e.get("public_body_slug")) and (k := e.get("key"))
     }
     settled = {
         (e.get("public_body_slug"), k)
@@ -207,6 +208,8 @@ def build_suggestions(roster: list[dict], records: list[dict],
     # Case 1: ambiguous initial forms.
     for item in (review or {}).get("initial_full", {}).get("ambiguous", []):
         slug, source = item.get("public_body_slug"), item.get("initial_key")
+        if not slug or not source:
+            continue
         matches = [e for e in roster_by_slug.get(slug, [])
                    if e["surname"] == _surname_of(source)
                    and _compatible_full(source, e["key"])]
@@ -215,6 +218,8 @@ def build_suggestions(roster: list[dict], records: list[dict],
     # Case 2: surname-only keys.
     for item in (review or {}).get("surname_only", {}).get("ambiguous", []):
         slug, source = item.get("public_body_slug"), item.get("surname_key")
+        if not slug or not source:
+            continue
         matches = [e for e in roster_by_slug.get(slug, []) if e["surname"] == source]
         consider(slug, source, "surname_only", matches)
 
@@ -222,6 +227,8 @@ def build_suggestions(roster: list[dict], records: list[dict],
     for item in (review or {}).get("surname_spelling", []) or []:
         slug = item.get("public_body_slug")
         a, b = item.get("surname_a"), item.get("surname_b")
+        if not slug or not a or not b:
+            continue
         roster_surnames = {e["surname"] for e in roster_by_slug.get(slug, [])}
         on_a, on_b = a in roster_surnames, b in roster_surnames
         if on_a and on_b:
