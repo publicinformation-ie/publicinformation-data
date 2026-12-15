@@ -17,7 +17,7 @@ CAVEAT = ("Councillor names come from contactyourtd.ie, an independent, "
           "suggestion as a lead to confirm, not as proof.")
 
 
-def occ(display, date="2025-03-01", slug="x"):
+def occ(display, date: str | None = "2025-03-01", slug="x"):
     return {"public_body_slug": slug, "meeting_date": date,
             "proposer": display, "seconder": None}
 
@@ -134,6 +134,18 @@ def test_spans_earlier_term_not_suggested():
     assert doc["suggestions"] == []
     assert doc["unsettled"][0]["reason"] == "spans_earlier_term"
     assert TERM_START == "2024-06-07"
+
+
+def test_undated_occurrence_blocks_current_term_suggestion():
+    records = [occ("C. Kelly", date=None), occ("C. Kelly"),
+               occ("Clifford Kelly")]
+    registry = [entry("c kelly", "C. Kelly"),
+                entry("clifford kelly", "Clifford Kelly")]
+    doc = build_suggestions(
+        [roster_rec("Clifford", "Kelly")], records, registry,
+        review(initial=[{"public_body_slug": "x", "initial_key": "c kelly"}]))
+    assert doc["suggestions"] == []
+    assert doc["unsettled"][0]["reason"] == "spans_earlier_term"
 
 
 def test_registry_name_differs_for_nickname():

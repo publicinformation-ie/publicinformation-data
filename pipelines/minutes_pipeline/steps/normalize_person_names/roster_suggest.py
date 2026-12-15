@@ -112,8 +112,14 @@ def build_suggestions(roster: list[dict], records: list[dict],
         return stats.get((slug, key), {"count": 0, "range": [None, None], "dates": []})
 
     def current_term(slug, key) -> bool:
-        dates = stat(slug, key).get("dates") or []
-        return bool(dates) and all(d >= TERM_START for d in dates)
+        # Every occurrence must be dated >= TERM_START. Stats count
+        # undated occurrences but _per_body_key_stats keeps only dated
+        # ones in "dates", so also require dates to cover the count —
+        # an undated occurrence might belong to an earlier term.
+        s = stat(slug, key)
+        dates = s.get("dates") or []
+        return (bool(dates) and len(dates) == s["count"]
+                and all(d >= TERM_START for d in dates))
 
     def add_unsettled(slug, source_key, case, reason, detail):
         unsettled.append({
@@ -188,10 +194,13 @@ def build_suggestions(roster: list[dict], records: list[dict],
         if (slug, source_key) in settled or (slug, source_key) in seen_suggestions:
             return
         if not current_term(slug, source_key):
+            s = stat(slug, source_key)
+            undated = s["count"] - len(s.get("dates") or [])
+            note = (f" including {undated} undated occurrence(s)" if undated else "")
             add_unsettled(
                 slug, source_key, case, "spans_earlier_term",
                 f"occurrences of {source_key!r} in {slug} are not all dated "
-                f"on/after {TERM_START} (range {stat(slug, source_key)['range']}); "
+                f"on/after {TERM_START}{note} (range {s['range']}); "
                 "merges are key-level, so earlier-term occurrences are left alone")
             return
         if not matches:

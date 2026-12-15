@@ -25,6 +25,8 @@ provisional; existing published IDs always win.
  "remove": [{"authority_slug", "printed_name", "reason"}]}
 ```
 
+`pin`/`remove` entries may also carry an optional `"lea_name"` to settle
+two identically printed names in different LEAs of the same council.
 Overrides apply in the order remove, pin, add. Overridden records carry
 `"overridden": true` and `"source_method": "manual"`. A pin or remove that
 matches no roster record is an `OverrideTargetMissing` error.

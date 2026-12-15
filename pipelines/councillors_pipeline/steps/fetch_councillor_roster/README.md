@@ -32,9 +32,13 @@ authority mapping is the committed `council_map.json` in this directory
 | `LastUpdateMissing` | no parseable "Last update" date (records still emitted) |
 | `PartyCodeMissing` | a card has no party badge (record kept, `party_code: null`) |
 
-Fatal (step exits 1, no output): `CouncilMapError` (a site council is
-missing from `council_map.json`, or an authority has no entry) and
-`RosterLayoutChanged` (the index page has no council links).
+Fatal (step exits 1, existing output untouched): `CouncilMapError` (a site
+council is missing from `council_map.json`, or an authority has no entry),
+`RosterLayoutChanged` (the index page has no council links),
+`PageFetchFailed` on the index page itself, a run that produces zero
+records, and a scoped run whose council page failed to fetch or lists no
+LEAs (the body's previous records are kept rather than replaced by a
+partial fetch).
 
 A scoped run (`--public-body <id>`) replaces only that body's records in
 the existing output.

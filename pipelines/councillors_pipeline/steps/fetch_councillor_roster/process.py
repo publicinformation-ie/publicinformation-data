@@ -38,6 +38,11 @@ class CouncilMapError(Exception):
     """council_map.json does not cover the site index or our authorities."""
 
 
+class RosterFetchFailed(Exception):
+    """The index page itself could not be fetched (fatal: without it no
+    council can be trusted to have been seen at all)."""
+
+
 def _error(error_type: str, message: str, **context) -> dict:
     return {
         "step": STEP_NAME,
@@ -81,7 +86,8 @@ def run(input_data: dict, council_map: dict[str, str], fetcher=fetch_html,
         public_body: int | None = None) -> tuple[list[dict], list[dict]]:
     """Return (raw records, errors); never writes files.
 
-    `CouncilMapError` and `RosterLayoutChanged` propagate (fatal).
+    `CouncilMapError`, `RosterLayoutChanged` and `RosterFetchFailed`
+    (index page only) propagate (fatal).
     """
     authorities = input_data.get("results") or input_data.get("public_bodies") or []
     authority_slugs = {a["slug"] for a in authorities}
@@ -94,10 +100,8 @@ def run(input_data: dict, council_map: dict[str, str], fetcher=fetch_html,
     try:
         index_html = fetcher(index_url)
     except Exception as exc:
-        errors.append(_error("PageFetchFailed",
-                             f"could not fetch {index_url}: {exc}",
-                             url=index_url, public_body_id=public_body))
-        return [], errors
+        raise RosterFetchFailed(
+            f"could not fetch {index_url}: {exc}") from exc
 
     index_slugs = parse_index(index_html)  # RosterLayoutChanged propagates
     check_council_map(council_map, index_slugs, authority_slugs)  # fatal
@@ -218,13 +222,30 @@ def main() -> None:
     try:
         records, errors = run(input_data, council_map, fetcher=fetch_html,
                               public_body=args.public_body)
-    except (CouncilMapError, RosterLayoutChanged) as exc:
-        append_error(step_dir, _error(type(exc).__name__, str(exc)))
-        print(f"Fatal: {type(exc).__name__}: {exc}", file=sys.stderr)
+    except (CouncilMapError, RosterLayoutChanged, RosterFetchFailed) as exc:
+        etype = ("PageFetchFailed" if isinstance(exc, RosterFetchFailed)
+                 else type(exc).__name__)
+        append_error(step_dir, _error(etype, str(exc),
+                                      public_body_id=args.public_body))
+        print(f"Fatal: {etype}: {exc}", file=sys.stderr)
         sys.exit(1)
 
     for entry in errors:
         append_error(step_dir, entry)
+
+    # Fail closed: never overwrite a good output with an empty/partial one.
+    # A scoped run whose council page failed (or produced no records) keeps
+    # the existing output untouched; a full run with no records at all is
+    # a site/layout change, not a roster.
+    body_failed = args.public_body is not None and any(
+        e["error_type"] in ("PageFetchFailed", "NoLeasFound")
+        and e["context"].get("public_body_id") == args.public_body
+        for e in errors)
+    if not records or body_failed:
+        print("Fatal: refusing to write an empty or fetch-failed roster "
+              f"({len(records)} record(s), {len(errors)} error(s))",
+              file=sys.stderr)
+        sys.exit(1)
 
     results = records
     if args.public_body is not None and output_path.exists():

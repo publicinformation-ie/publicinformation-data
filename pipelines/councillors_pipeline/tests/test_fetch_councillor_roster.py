@@ -8,6 +8,7 @@ import steps.fetch_councillor_roster.process as proc
 from steps.fetch_councillor_roster.process import (
     BASE,
     CouncilMapError,
+    RosterFetchFailed,
     load_council_map,
     run,
 )
@@ -110,6 +111,30 @@ def test_committed_map_covers_all_authorities():
     loaded = load_council_map(MAP)
     assert set(loaded.values()) == {a["slug"] for a in AUTHORITIES}
     assert len(loaded) == 31
+
+
+def test_index_fetch_failure_is_fatal():
+    with pytest.raises(RosterFetchFailed):
+        run(INPUT, COUNCIL_MAP, fetcher=make_fetcher(drop={"/councillors"}),
+            public_body=1)
+
+
+def test_scoped_zero_records_preserves_existing_output(tmp_path, monkeypatch):
+    out = tmp_path / "output.json"
+    inp = tmp_path / "input.json"
+    inp.write_text(json.dumps(INPUT), encoding="utf-8")
+    good = {"results": [{"public_body_id": 1, "authority_slug": "cavan"}]}
+    out.write_text(json.dumps(good), encoding="utf-8")
+    monkeypatch.setattr(proc, "fetch_html", make_fetcher(
+        {"/councillors/council/cavan-county-council": "<html></html>"}))
+    monkeypatch.setattr("sys.argv", [
+        "fetch_councillor_roster", "--input", str(inp), "--output", str(out),
+        "--public-body", "1", "--force",
+    ])
+    with pytest.raises(SystemExit) as exc:
+        proc.main()
+    assert exc.value.code == 1
+    assert json.loads(out.read_text(encoding="utf-8")) == good
 
 
 def test_scoped_run_preserves_other_councils(tmp_path, monkeypatch):

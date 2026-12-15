@@ -7,6 +7,7 @@ resignations and co-options. Treat each suggestion as a lead to confirm,
 not as proof.
 """
 import argparse
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -50,9 +51,39 @@ def main() -> None:
         repo / "pipelines" / "spc_pipeline" / "reference" / "councillors.json",
     )
 
-    records, errors = canonicalize(raw, overrides, existing)
+    # Scoped run: canonicalise only that body's slice of the (already
+    # merged) fetch output, then merge back. Canonicalising the whole
+    # input and merging would duplicate every other council.
+    effective_raw = raw
+    only_authority = None
+    if args.public_body is not None:
+        effective_raw = [r for r in raw
+                         if r.get("public_body_id") == args.public_body]
+        only_authority = (effective_raw[0]["authority_slug"]
+                          if effective_raw else None)
+        if not effective_raw:
+            append_error(step_dir, {
+                "step": STEP_NAME,
+                "timestamp": datetime.now(timezone.utc).isoformat(),
+                "error_type": "EmptyRoster",
+                "error_message": f"no fetched records for public_body_id "
+                                 f"{args.public_body}; refusing to overwrite",
+                "context": {"public_body_id": args.public_body},
+            })
+            print(f"Fatal: no fetched records for scoped body "
+                  f"{args.public_body}", file=sys.stderr)
+            sys.exit(1)
+
+    records, errors = canonicalize(effective_raw, overrides, existing,
+                                   only_authority=only_authority)
     for entry in errors:
         append_error(step_dir, entry)
+
+    if effective_raw and not records:
+        print("Fatal: canonicalisation produced no records from "
+              f"{len(effective_raw)} fetched record(s); refusing to write",
+              file=sys.stderr)
+        sys.exit(1)
 
     results = records
     if args.public_body is not None and output_path.exists():

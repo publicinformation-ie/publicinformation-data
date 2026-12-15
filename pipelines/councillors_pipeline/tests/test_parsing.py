@@ -58,6 +58,19 @@ def test_council_page_without_leas():
     assert parse_council_page("<html></html>")["leas"] == []
 
 
+def test_lea_page_missing_badge_does_not_steal_next_cards_party():
+    html = (
+        '<div><div><h2 class="text-2xl text-gov-blue">'
+        '<small>Cllr.</small> Ann One</h2></div></div>'
+        '<div><div><h2 class="text-2xl text-gov-blue">'
+        '<small>Cllr.</small> Bob Two</h2>'
+        '<span class="inline-flex rounded-full"><span>FF</span>'
+        '<span>Fianna Fáil</span></span></div></div>'
+    )
+    page = parse_lea_page(html)
+    assert [c["party_code"] for c in page["cards"]] == [None, "FF"]
+
+
 def test_lea_page_decodes_entities_and_keeps_printed_names():
     page = parse_lea_page(_page("ballyjamesduff.html"))
     names = [f'{r["first_name"]} {r["last_name"]}' for r in page["csv_rows"]]
