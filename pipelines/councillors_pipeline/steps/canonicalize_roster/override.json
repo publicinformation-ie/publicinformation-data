@@ -1,5 +1,13 @@
 {
-  "pin": [],
+  "pin": [
+    {
+      "authority_slug": "meath",
+      "printed_name": "Geraldine Keoghan",
+      "councillor_id": "meath/geraldine-keogan",
+      "name": "Geraldine Keogan",
+      "reason": "official Meath County Council councillor list (2026-12-16) spells the surname Keogan; contactyourtd.ie printed 'Geraldine Keoghan'"
+    }
+  ],
   "add": [],
   "remove": []
 }
