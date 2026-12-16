@@ -148,13 +148,18 @@ def propose_merges(entries, slug):
         components.setdefault(find(e["key"]), []).append(e)
 
     proposals = []
+    canonical_target = {}
     for comp in components.values():
-        if len(comp) < 2:
-            continue
         cids = {e.get("councillor_id") for e in comp if e.get("councillor_id")}
         if len(cids) > 1:
+            for e in comp:
+                canonical_target[e["key"]] = None
             continue
         target = max(comp, key=_canonical_score)
+        for e in comp:
+            canonical_target[e["key"]] = target
+        if len(comp) < 2:
+            continue
         for e in comp:
             if e is target:
                 continue
@@ -165,11 +170,18 @@ def propose_merges(entries, slug):
             })
 
     for e in single:
-        candidates = [f for f in full if f["key"].split()[-1] == e["key"]]
-        candidates = [f for f in candidates if not _conflicting_ids(e, f)]
-        if not candidates:
+        matched = [
+            canonical_target.get(f["key"])
+            for f in full
+            if f["key"].split()[-1] == e["key"]
+        ]
+        by_target_key = {
+            t["key"]: t for t in matched
+            if t is not None and not _conflicting_ids(e, t)
+        }
+        if not by_target_key:
             continue
-        target = max(candidates, key=_canonical_score)
+        target = max(by_target_key.values(), key=_canonical_score)
         proposals.append({
             "public_body_slug": slug,
             "source_key": e["key"],

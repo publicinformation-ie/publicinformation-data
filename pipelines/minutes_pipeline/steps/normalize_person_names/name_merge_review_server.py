@@ -11,6 +11,7 @@ import json
 import os
 import sys
 import tempfile
+import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -74,6 +75,7 @@ class ReviewApp:
         self.by_id = {c["id"]: c for c in self.candidates}
         self.decisions_path = Path(decisions_path)
         self.decisions = {}
+        self._lock = threading.RLock()
         self._load_decisions()
 
     def _load_decisions(self):
@@ -134,48 +136,50 @@ class ReviewApp:
             raise
 
     def state(self):
-        confirm = sum(
-            1 for d in self.decisions.values() if d["decision"] == "confirm")
-        reject = sum(
-            1 for d in self.decisions.values() if d["decision"] == "reject")
-        return {
-            "council": self.council,
-            "candidates": self.candidates,
-            "decisions": {
-                cid: self.decisions[cid] for cid in sorted(self.decisions)
-            },
-            "summary": {
-                "total": len(self.candidates),
-                "confirm": confirm,
-                "reject": reject,
-                "remaining": len(self.candidates) - confirm - reject,
-            },
-        }
+        with self._lock:
+            confirm = sum(
+                1 for d in self.decisions.values() if d["decision"] == "confirm")
+            reject = sum(
+                1 for d in self.decisions.values() if d["decision"] == "reject")
+            return {
+                "council": self.council,
+                "candidates": self.candidates,
+                "decisions": {
+                    cid: self.decisions[cid] for cid in sorted(self.decisions)
+                },
+                "summary": {
+                    "total": len(self.candidates),
+                    "confirm": confirm,
+                    "reject": reject,
+                    "remaining": len(self.candidates) - confirm - reject,
+                },
+            }
 
     def decide(self, candidate_id, decision):
-        if candidate_id not in self.by_id:
-            raise KeyError(candidate_id)
-        if decision not in ("confirm", "reject", "undo"):
-            raise ValueError(f"unknown decision {decision!r}")
-        updated = dict(self.decisions)
-        if decision == "undo":
-            updated.pop(candidate_id, None)
-        else:
-            cand = self.by_id[candidate_id]
-            updated[candidate_id] = {
-                "decision": decision,
-                "public_body_slug": cand["public_body_slug"],
-                "source_key": cand["source_key"],
-                "target_key": cand["target_key"],
-            }
-        previous = self.decisions
-        self.decisions = updated
-        try:
-            self._save_decisions()
-        except BaseException:
-            self.decisions = previous
-            raise
-        return self.state()
+        with self._lock:
+            if candidate_id not in self.by_id:
+                raise KeyError(candidate_id)
+            if decision not in ("confirm", "reject", "undo"):
+                raise ValueError(f"unknown decision {decision!r}")
+            updated = dict(self.decisions)
+            if decision == "undo":
+                updated.pop(candidate_id, None)
+            else:
+                cand = self.by_id[candidate_id]
+                updated[candidate_id] = {
+                    "decision": decision,
+                    "public_body_slug": cand["public_body_slug"],
+                    "source_key": cand["source_key"],
+                    "target_key": cand["target_key"],
+                }
+            previous = self.decisions
+            self.decisions = updated
+            try:
+                self._save_decisions()
+            except BaseException:
+                self.decisions = previous
+                raise
+            return self.state()
 
     def render_html(self):
         title = html.escape(self.council.replace("-", " ").title())
@@ -498,6 +502,14 @@ def _make_handler(app):
         def do_POST(self):
             if self.path != "/api/decision":
                 self._send_json(404, {"error": "not found"})
+                return
+            content_type = (self.headers.get("Content-Type") or "")
+            if content_type.split(";", 1)[0].strip().lower() != "application/json":
+                self._send_json(400, {"error": "Content-Type must be application/json"})
+                return
+            site = self.headers.get("Sec-Fetch-Site")
+            if site and site not in ("same-origin", "none"):
+                self._send_json(403, {"error": "cross-site request rejected"})
                 return
             try:
                 length = int(self.headers.get("Content-Length", "0"))

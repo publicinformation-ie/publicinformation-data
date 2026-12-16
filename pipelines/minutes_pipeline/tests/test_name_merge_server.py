@@ -1,5 +1,6 @@
 import json
 import threading
+import time
 import urllib.error
 import urllib.request
 
@@ -69,6 +70,78 @@ def test_malformed_candidates_and_render(tmp_path):
     html = app.render_html()
     assert "Meath name-merge review" in html
     assert "M. Gallagher" in html and "Michael Gallagher" in html
+
+
+def test_concurrent_decisions_serialize_without_losing_any(tmp_path):
+    path = tmp_path / "decisions.json"
+    a = candidate(0, "a smith", "alice smith")
+    b = candidate(1, "b smith", "bob smith")
+    app = ReviewApp(doc(a, b), path)
+    entered = threading.Event()
+    release = threading.Event()
+    real_save = app._save_decisions
+    calls = {"n": 0}
+
+    def blocking_save():
+        calls["n"] += 1
+        if calls["n"] == 1:
+            entered.set()
+            assert release.wait(2)
+        real_save()
+
+    app._save_decisions = blocking_save
+    results = {}
+    id_a = "meath:a smith->alice smith"
+    id_b = "meath:b smith->bob smith"
+
+    def do(cid):
+        results[cid] = app.decide(cid, "confirm")
+
+    t1 = threading.Thread(target=do, args=(id_a,))
+    t1.start()
+    assert entered.wait(2)
+    t2 = threading.Thread(target=do, args=(id_b,))
+    t2.start()
+    t2.join(0.2)
+    assert t2.is_alive(), "second decision must wait for the first save"
+    release.set()
+    t1.join(2)
+    t2.join(2)
+    assert set(app.state()["decisions"]) == {id_a, id_b}
+    saved = json.loads(path.read_text(encoding="utf-8"))
+    assert set(saved["decisions"]) == {id_a, id_b}
+
+
+def test_http_rejects_non_json_and_cross_site_posts(tmp_path):
+    path = tmp_path / "decisions.json"
+    app = ReviewApp(doc(candidate()), path)
+    server = create_server(app, 0)
+    port = server.server_address[1]
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    try:
+        base = f"http://127.0.0.1:{port}"
+        body = json.dumps({
+            "candidate_id": "meath:m gallagher->michael gallagher",
+            "decision": "confirm",
+        }).encode()
+        for headers, expected in (
+            ({"Content-Type": "text/plain"}, 400),
+            ({"Content-Type": "application/json",
+              "Sec-Fetch-Site": "cross-site"}, 403),
+        ):
+            req = urllib.request.Request(
+                base + "/api/decision", method="POST", headers=headers,
+                data=body)
+            with pytest.raises(urllib.error.HTTPError) as exc:
+                urllib.request.urlopen(req)
+            assert exc.value.code == expected
+        assert not path.exists()
+        assert app.state()["summary"]["remaining"] == 1
+    finally:
+        server.shutdown()
+        server.server_close()
+        thread.join(timeout=5)
 
 
 def test_http_routes_and_save(tmp_path):
