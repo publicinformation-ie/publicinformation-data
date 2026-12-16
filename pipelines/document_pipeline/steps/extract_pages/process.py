@@ -102,10 +102,23 @@ def extract_drawings(page: pymupdf.Page) -> list:
     return drawings
 
 
+def _is_fully_transparent(page: pymupdf.Page, smask: int) -> bool:
+    """True when an image's lone SMask is entirely zero (alpha 0)."""
+    if not smask:
+        return False
+    try:
+        pix = pymupdf.Pixmap(page.parent, smask)
+    except Exception:
+        return False
+    return not any(pix.samples)
+
+
 def extract_images(page: pymupdf.Page) -> list:
     images = []
     for info in page.get_images(full=True):
-        xref, width, height = info[0], info[2], info[3]
+        xref, smask, width, height = info[0], info[1], info[2], info[3]
+        if _is_fully_transparent(page, smask):
+            continue
         for rect in page.get_image_rects(xref):
             images.append({
                 "xref": int(xref),
