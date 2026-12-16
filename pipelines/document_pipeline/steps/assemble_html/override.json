@@ -21,6 +21,18 @@
       }
     ]
   },
+  "climate-action-plan-2026-2027": {
+    "accepted_ocr_pages": [
+      {
+        "page": 79,
+        "reason": "Chapter-divider page whose text layer legitimately holds only the chapter title and page number (5 words). The converter OCR'd it; it is a typeset page, not a scan, so it is not declared under ocr_pages. Reviewed against the PDF 2026-12-16."
+      },
+      {
+        "page": 109,
+        "reason": "Appendix table-of-contents page whose text layer legitimately holds 39 words. The converter OCR'd it; it is a typeset page, not a scan, so it is not declared under ocr_pages. Reviewed against the PDF 2026-12-16."
+      }
+    ]
+  },
   "sustainable-mobility-policy-action-plan-2026-2030": {
     "furniture_pages": [
       41
