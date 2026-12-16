@@ -9939,15 +9939,15 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "geraldine keoghan",
-  "display": "Geraldine Keoghan",
+  "key": "geraldine keogan",
+  "display": "Geraldine Keogan",
   "merged_from": [
-   "geraldine keogan"
+   "geraldine keoghan"
   ],
   "count": 41,
-  "councillor_id": "meath/geraldine-keoghan",
+  "councillor_id": "meath/geraldine-keogan",
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'geraldine keoghan' is Geraldine Keoghan; name-merge review 2026-12-16: maintainer-confirmed name merge ('geraldine keogan' -> 'Geraldine Keoghan')"
+  "reason": "official Meath County Council councillor list (2026-12-16): Geraldine Keogan; corrected name-merge review 2026-12-16: typo variant 'geraldine keoghan' merges into 'geraldine keogan' (the initial review had targeted the contactyourtd.ie misspelling 'Geraldine Keoghan')"
  },
  {
   "public_body_slug": "meath",
