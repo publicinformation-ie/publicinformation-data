@@ -9641,15 +9641,23 @@
   "public_body_slug": "meath",
   "key": "aisling dempsey",
   "display": "Aisling Dempsey",
-  "merged_from": [],
-  "count": 51
+  "merged_from": [
+   "ashling dempsey"
+  ],
+  "count": 52,
+  "source_method": "manual",
+  "reason": "name-merge review 2026-12-16: maintainer-confirmed name merge ('ashling dempsey' -> 'Aisling Dempsey')"
  },
  {
   "public_body_slug": "meath",
   "key": "aisling oneill",
   "display": "Aisling O’Neill",
-  "merged_from": [],
-  "count": 42
+  "merged_from": [
+   "ashling oneill"
+  ],
+  "count": 43,
+  "source_method": "manual",
+  "reason": "name-merge review 2026-12-16: maintainer-confirmed name merge ('ashling oneill' -> 'Aisling O’Neill')"
  },
  {
   "public_body_slug": "meath",
@@ -9685,22 +9693,14 @@
   "public_body_slug": "meath",
   "key": "ann dillon gallagher",
   "display": "Ann Dillon-Gallagher",
-  "merged_from": [],
-  "count": 50
- },
- {
-  "public_body_slug": "meath",
-  "key": "anne dillon gallagher",
-  "display": "Anne Dillon-Gallagher",
-  "merged_from": [],
-  "count": 21
- },
- {
-  "public_body_slug": "meath",
-  "key": "annedillon gallagher",
-  "display": "AnneDillon-Gallagher",
-  "merged_from": [],
-  "count": 1
+  "merged_from": [
+   "anne dillon gallagher",
+   "annedillon gallagher",
+   "dillon gallagher"
+  ],
+  "count": 74,
+  "source_method": "manual",
+  "reason": "name-merge review 2026-12-16: maintainer-confirmed name merge ('anne dillon gallagher' -> 'Ann Dillon-Gallagher'); name-merge review 2026-12-16: maintainer-confirmed name merge ('annedillon gallagher' -> 'Ann Dillon-Gallagher'); name-merge review 2026-12-16: maintainer-confirmed name merge ('dillon gallagher' -> 'Ann Dillon-Gallagher')"
  },
  {
   "public_body_slug": "meath",
@@ -9708,27 +9708,6 @@
   "display": "Annie Hoey",
   "merged_from": [],
   "count": 6
- },
- {
-  "public_body_slug": "meath",
-  "key": "ashling dempsey",
-  "display": "Ashling Dempsey",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
-  "key": "ashling oneill",
-  "display": "Ashling O’Neill",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
-  "key": "b reilly",
-  "display": "B. Reilly",
-  "merged_from": [],
-  "count": 7
  },
  {
   "public_body_slug": "meath",
@@ -9744,24 +9723,15 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "brian reilly",
-  "display": "Brian Reilly",
-  "merged_from": [],
-  "count": 6
- },
- {
-  "public_body_slug": "meath",
   "key": "bryan reilly",
   "display": "Bryan Reilly",
-  "merged_from": [],
-  "count": 100
- },
- {
-  "public_body_slug": "meath",
-  "key": "carey",
-  "display": "Carey",
-  "merged_from": [],
-  "count": 1
+  "merged_from": [
+   "b reilly",
+   "brian reilly"
+  ],
+  "count": 113,
+  "source_method": "manual",
+  "reason": "name-merge review 2026-12-16: maintainer-confirmed name merge ('b reilly' -> 'Bryan Reilly'); name-merge review 2026-12-16: maintainer-confirmed name merge ('brian reilly' -> 'Bryan Reilly')"
  },
  {
   "public_body_slug": "meath",
@@ -9789,13 +9759,6 @@
   "councillor_id": "meath/caroline-oreilly",
   "source_method": "manual",
   "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'caroline oreilly' is Caroline O'Reilly"
- },
- {
-  "public_body_slug": "meath",
-  "key": "cassidy",
-  "display": "Cassidy",
-  "merged_from": [],
-  "count": 3
  },
  {
   "public_body_slug": "meath",
@@ -9830,24 +9793,14 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "cudden",
-  "display": "Cudden",
-  "merged_from": [],
-  "count": 5
- },
- {
-  "public_body_slug": "meath",
-  "key": "damian oreilly",
-  "display": "Damian O'Reilly",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
   "key": "damien oreilly",
   "display": "Damien O’Reilly",
-  "merged_from": [],
-  "count": 202
+  "merged_from": [
+   "damian oreilly"
+  ],
+  "count": 203,
+  "source_method": "manual",
+  "reason": "name-merge review 2026-12-16: maintainer-confirmed name merge ('damian oreilly' -> 'Damien O’Reilly')"
  },
  {
   "public_body_slug": "meath",
@@ -9878,13 +9831,6 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "deane",
-  "display": "Deane",
-  "merged_from": [],
-  "count": 2
- },
- {
-  "public_body_slug": "meath",
   "key": "deirdre geraghty smith",
   "display": "Deirdre Geraghty-Smith",
   "merged_from": [],
@@ -9892,34 +9838,16 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "dillon gallagher",
-  "display": "Dillon Gallagher",
-  "merged_from": [],
-  "count": 2
- },
- {
-  "public_body_slug": "meath",
-  "key": "eddie fennessy",
-  "display": "Eddie Fennessy",
-  "merged_from": [],
-  "count": 120
- },
- {
-  "public_body_slug": "meath",
   "key": "edward fennessy",
   "display": "Edward Fennessy",
-  "merged_from": [],
-  "count": 217,
+  "merged_from": [
+   "eddie fennessy",
+   "edward fennesy"
+  ],
+  "count": 338,
   "councillor_id": "meath/edward-fennessy",
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'edward fennessy' is Edward Fennessy"
- },
- {
-  "public_body_slug": "meath",
-  "key": "edward fennesy",
-  "display": "Edward Fennesy",
-  "merged_from": [],
-  "count": 1
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'edward fennessy' is Edward Fennessy; name-merge review 2026-12-16: maintainer-confirmed name merge ('eddie fennessy' -> 'Edward Fennessy'); name-merge review 2026-12-16: maintainer-confirmed name merge ('edward fennesy' -> 'Edward Fennessy')"
  },
  {
   "public_body_slug": "meath",
@@ -9937,20 +9865,15 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "emer teibin",
-  "display": "Emer Téibin",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
   "key": "emer toibin",
   "display": "Emer Tóibín",
-  "merged_from": [],
-  "count": 107,
+  "merged_from": [
+   "emer teibin"
+  ],
+  "count": 108,
   "councillor_id": "meath/emer-toibin",
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'emer toibin' is Emer Tóibín"
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'emer toibin' is Emer Tóibín; name-merge review 2026-12-16: maintainer-confirmed name merge ('emer teibin' -> 'Emer Tóibín')"
  },
  {
   "public_body_slug": "meath",
@@ -9964,37 +9887,25 @@
   "key": "eoin holmes",
   "display": "Eoin Holmes",
   "merged_from": [
-   "holmes"
+   "holmes",
+   "eoin homes"
   ],
-  "count": 85,
+  "count": 86,
   "source_method": "manual",
-  "reason": "surname-only 'holmes' (29 occurrences, 2009-06-19..2009-06-19) inside 'eoin holmes' active range (2009-02-02..2013-12-16); sole person of that surname in body"
- },
- {
-  "public_body_slug": "meath",
-  "key": "eoin homes",
-  "display": "Eoin Homes",
-  "merged_from": [],
-  "count": 1
+  "reason": "surname-only 'holmes' (29 occurrences, 2009-06-19..2009-06-19) inside 'eoin holmes' active range (2009-02-02..2013-12-16); sole person of that surname in body; name-merge review 2026-12-16: maintainer-confirmed name merge ('eoin homes' -> 'Eoin Holmes')"
  },
  {
   "public_body_slug": "meath",
   "key": "eugene cassidy",
   "display": "Eugene Cassidy",
   "merged_from": [
-   "e cassidy"
+   "e cassidy",
+   "cassidy"
   ],
-  "count": 158,
+  "count": 161,
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'eugene cassidy' is Eugene Cassidy",
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'eugene cassidy' is Eugene Cassidy; name-merge review 2026-12-16: maintainer-confirmed name merge ('cassidy' -> 'Eugene Cassidy')",
   "councillor_id": "meath/eugene-cassidy"
- },
- {
-  "public_body_slug": "meath",
-  "key": "farrelly",
-  "display": "Farrelly",
-  "merged_from": [],
-  "count": 36
  },
  {
   "public_body_slug": "meath",
@@ -10008,27 +9919,16 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "fox",
-  "display": "Fox",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
-  "key": "francis dean",
-  "display": "Francis Dean",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
   "key": "francis deane",
   "display": "Francis Deane",
-  "merged_from": [],
-  "count": 524,
+  "merged_from": [
+   "deane",
+   "francis dean"
+  ],
+  "count": 527,
   "councillor_id": "meath/francis-deane",
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'francis deane' is Francis Deane"
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'francis deane' is Francis Deane; name-merge review 2026-12-16: maintainer-confirmed name merge ('deane' -> 'Francis Deane'); name-merge review 2026-12-16: maintainer-confirmed name merge ('francis dean' -> 'Francis Deane')"
  },
  {
   "public_body_slug": "meath",
@@ -10039,20 +9939,15 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "geraldine keogan",
-  "display": "Geraldine Keogan",
-  "merged_from": [],
-  "count": 40
- },
- {
-  "public_body_slug": "meath",
   "key": "geraldine keoghan",
   "display": "Geraldine Keoghan",
-  "merged_from": [],
-  "count": 1,
+  "merged_from": [
+   "geraldine keogan"
+  ],
+  "count": 41,
   "councillor_id": "meath/geraldine-keoghan",
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'geraldine keoghan' is Geraldine Keoghan"
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'geraldine keoghan' is Geraldine Keoghan; name-merge review 2026-12-16: maintainer-confirmed name merge ('geraldine keogan' -> 'Geraldine Keoghan')"
  },
  {
   "public_body_slug": "meath",
@@ -10073,13 +9968,6 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "harding",
-  "display": "Harding",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
   "key": "helen meyer",
   "display": "Helen Meyer",
   "merged_from": [],
@@ -10090,38 +9978,14 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "holloway",
-  "display": "Holloway",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
-  "key": "j holloway",
-  "display": "J. Holloway",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
-  "key": "jamal",
-  "display": "Jamal",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
-  "key": "james holloway",
-  "display": "James Holloway",
-  "merged_from": [],
-  "count": 2
- },
- {
-  "public_body_slug": "meath",
   "key": "james mangan",
   "display": "James Mangan",
-  "merged_from": [],
-  "count": 6
+  "merged_from": [
+   "jimmy mangan"
+  ],
+  "count": 7,
+  "source_method": "manual",
+  "reason": "name-merge review 2026-12-16: maintainer-confirmed name merge ('jimmy mangan' -> 'James Mangan')"
  },
  {
   "public_body_slug": "meath",
@@ -10141,19 +10005,26 @@
   "public_body_slug": "meath",
   "key": "jim holloway",
   "display": "Jim Holloway",
-  "merged_from": [],
-  "count": 94
+  "merged_from": [
+   "holloway",
+   "j holloway",
+   "james holloway"
+  ],
+  "count": 98,
+  "source_method": "manual",
+  "reason": "name-merge review 2026-12-16: maintainer-confirmed name merge ('holloway' -> 'Jim Holloway'); name-merge review 2026-12-16: maintainer-confirmed name merge ('j holloway' -> 'Jim Holloway'); name-merge review 2026-12-16: maintainer-confirmed name merge ('james holloway' -> 'Jim Holloway')"
  },
  {
   "public_body_slug": "meath",
   "key": "jimmy cudden",
   "display": "Jimmy Cudden",
   "merged_from": [
-   "j cudden"
+   "j cudden",
+   "cudden"
   ],
-  "count": 26,
+  "count": 31,
   "source_method": "manual",
-  "reason": "initial vs full name: 'j cudden' (1, 2012-05-08..2012-05-08) matches 'jimmy cudden' (25, 2009-02-02..2012-05-08)"
+  "reason": "initial vs full name: 'j cudden' (1, 2012-05-08..2012-05-08) matches 'jimmy cudden' (25, 2009-02-02..2012-05-08); name-merge review 2026-12-16: maintainer-confirmed name merge ('cudden' -> 'Jimmy Cudden')"
  },
  {
   "public_body_slug": "meath",
@@ -10165,13 +10036,6 @@
   "count": 48,
   "source_method": "manual",
   "reason": "surname-only 'fegan' (6 occurrences, 2009-05-05..2009-08-20) inside 'jimmy fegan' active range (2009-04-28..2014-05-12); sole person of that surname in body"
- },
- {
-  "public_body_slug": "meath",
-  "key": "jimmy mangan",
-  "display": "Jimmy Mangan",
-  "merged_from": [],
-  "count": 1
  },
  {
   "public_body_slug": "meath",
@@ -10189,11 +10053,13 @@
   "public_body_slug": "meath",
   "key": "joe fox",
   "display": "Joe Fox",
-  "merged_from": [],
-  "count": 137,
+  "merged_from": [
+   "fox"
+  ],
+  "count": 138,
   "councillor_id": "meath/joe-fox",
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'joe fox' is Joe Fox"
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'joe fox' is Joe Fox; name-merge review 2026-12-16: maintainer-confirmed name merge ('fox' -> 'Joe Fox')"
  },
  {
   "public_body_slug": "meath",
@@ -10218,21 +10084,16 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "john farrelly",
-  "display": "John Farrelly",
-  "merged_from": [],
-  "count": 3
- },
- {
-  "public_body_slug": "meath",
   "key": "john v farrelly",
   "display": "John V. Farrelly",
   "merged_from": [
-   "j v farrelly"
+   "j v farrelly",
+   "farrelly",
+   "john farrelly"
   ],
-  "count": 205,
+  "count": 244,
   "source_method": "manual",
-  "reason": "initial vs full name: 'j v farrelly' (31, 2009-06-08..2012-12-17) matches 'john v farrelly' (174, 2009-01-12..2013-07-01)"
+  "reason": "initial vs full name: 'j v farrelly' (31, 2009-06-08..2012-12-17) matches 'john v farrelly' (174, 2009-01-12..2013-07-01); name-merge review 2026-12-16: maintainer-confirmed name merge ('farrelly' -> 'John V. Farrelly'); name-merge review 2026-12-16: maintainer-confirmed name merge ('john farrelly' -> 'John V. Farrelly')"
  },
  {
   "public_body_slug": "meath",
@@ -10240,20 +10101,6 @@
   "display": "Johnny Guirke",
   "merged_from": [],
   "count": 69
- },
- {
-  "public_body_slug": "meath",
-  "key": "killian",
-  "display": "Killian",
-  "merged_from": [],
-  "count": 3
- },
- {
-  "public_body_slug": "meath",
-  "key": "leonard",
-  "display": "Leonard",
-  "merged_from": [],
-  "count": 9
  },
  {
   "public_body_slug": "meath",
@@ -10268,13 +10115,6 @@
   "display": "Liz McCormack",
   "merged_from": [],
   "count": 2
- },
- {
-  "public_body_slug": "meath",
-  "key": "m gallagher",
-  "display": "M. Gallagher",
-  "merged_from": [],
-  "count": 1
  },
  {
   "public_body_slug": "meath",
@@ -10305,41 +10145,18 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "mcelhinney",
-  "display": "McElhinney",
-  "merged_from": [],
-  "count": 2
- },
- {
-  "public_body_slug": "meath",
-  "key": "michaeal gallagher",
-  "display": "Michaeal Gallagher",
-  "merged_from": [],
-  "count": 2
- },
- {
-  "public_body_slug": "meath",
-  "key": "michael gallager",
-  "display": "Michael Gallager",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
   "key": "michael gallagher",
   "display": "Michael Gallagher",
-  "merged_from": [],
-  "count": 243,
+  "merged_from": [
+   "m gallagher",
+   "michaeal gallagher",
+   "michael gallager",
+   "michael gallgher"
+  ],
+  "count": 248,
   "councillor_id": "meath/michael-gallagher",
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'michael gallagher' is Michael Gallagher"
- },
- {
-  "public_body_slug": "meath",
-  "key": "michael gallgher",
-  "display": "Michael Gallgher",
-  "merged_from": [],
-  "count": 1
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'michael gallagher' is Michael Gallagher; name-merge review 2026-12-16: maintainer-confirmed name merge ('m gallagher' -> 'Michael Gallagher'); name-merge review 2026-12-16: maintainer-confirmed name merge ('michaeal gallagher' -> 'Michael Gallagher'); name-merge review 2026-12-16: maintainer-confirmed name merge ('michael gallager' -> 'Michael Gallagher'); name-merge review 2026-12-16: maintainer-confirmed name merge ('michael gallgher' -> 'Michael Gallagher')"
  },
  {
   "public_body_slug": "meath",
@@ -10374,20 +10191,16 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "nicholas killian",
-  "display": "Nicholas Killian",
-  "merged_from": [],
-  "count": 4
- },
- {
-  "public_body_slug": "meath",
   "key": "nick killian",
   "display": "Nick Killian",
-  "merged_from": [],
-  "count": 363,
+  "merged_from": [
+   "killian",
+   "nicholas killian"
+  ],
+  "count": 370,
   "councillor_id": "meath/nick-killian",
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'nick killian' is Nick Killian"
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'nick killian' is Nick Killian; name-merge review 2026-12-16: maintainer-confirmed name merge ('killian' -> 'Nick Killian'); name-merge review 2026-12-16: maintainer-confirmed name merge ('nicholas killian' -> 'Nick Killian')"
  },
  {
   "public_body_slug": "meath",
@@ -10403,15 +10216,13 @@
   "public_body_slug": "meath",
   "key": "noel leonard",
   "display": "Noel Leonard",
-  "merged_from": [],
-  "count": 111
- },
- {
-  "public_body_slug": "meath",
-  "key": "noel loenard",
-  "display": "Noel Loenard",
-  "merged_from": [],
-  "count": 1
+  "merged_from": [
+   "leonard",
+   "noel loenard"
+  ],
+  "count": 121,
+  "source_method": "manual",
+  "reason": "name-merge review 2026-12-16: maintainer-confirmed name merge ('leonard' -> 'Noel Leonard'); name-merge review 2026-12-16: maintainer-confirmed name merge ('noel loenard' -> 'Noel Leonard')"
  },
  {
   "public_body_slug": "meath",
@@ -10449,28 +10260,16 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "padraig fitsimons",
-  "display": "Padraig Fitsimons",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
-  "key": "padraig fitzimons",
-  "display": "Padraig Fitzimons",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
   "key": "padraig fitzsimons",
   "display": "Padraig Fitzsimons",
   "merged_from": [
-   "p fitzsimons"
+   "p fitzsimons",
+   "padraig fitsimons",
+   "padraig fitzimons"
   ],
-  "count": 236,
+  "count": 238,
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'padraig fitzsimons' is Padraig Fitzsimons",
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'padraig fitzsimons' is Padraig Fitzsimons; name-merge review 2026-12-16: maintainer-confirmed name merge ('padraig fitsimons' -> 'Padraig Fitzsimons'); name-merge review 2026-12-16: maintainer-confirmed name merge ('padraig fitzimons' -> 'Padraig Fitzsimons')",
   "councillor_id": "meath/padraig-fitzsimons"
  },
  {
@@ -10506,13 +10305,6 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "perer higgins",
-  "display": "Perer Higgins",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
   "key": "peter caffrey",
   "display": "Peter Caffrey",
   "merged_from": [],
@@ -10525,22 +10317,23 @@
   "public_body_slug": "meath",
   "key": "peter higgins",
   "display": "Peter Higgins",
-  "merged_from": [],
-  "count": 24
- },
- {
-  "public_body_slug": "meath",
-  "key": "philip cantwell",
-  "display": "Philip Cantwell",
-  "merged_from": [],
-  "count": 2
+  "merged_from": [
+   "perer higgins"
+  ],
+  "count": 25,
+  "source_method": "manual",
+  "reason": "name-merge review 2026-12-16: maintainer-confirmed name merge ('perer higgins' -> 'Peter Higgins')"
  },
  {
   "public_body_slug": "meath",
   "key": "phillip cantwell",
   "display": "Phillip Cantwell",
-  "merged_from": [],
-  "count": 21
+  "merged_from": [
+   "philip cantwell"
+  ],
+  "count": 23,
+  "source_method": "manual",
+  "reason": "name-merge review 2026-12-16: maintainer-confirmed name merge ('philip cantwell' -> 'Phillip Cantwell')"
  },
  {
   "public_body_slug": "meath",
@@ -10548,13 +10341,6 @@
   "display": "Regina Doherty",
   "merged_from": [],
   "count": 17
- },
- {
-  "public_body_slug": "meath",
-  "key": "reilly",
-  "display": "Reilly",
-  "merged_from": [],
-  "count": 1
  },
  {
   "public_body_slug": "meath",
@@ -10577,18 +10363,14 @@
   "public_body_slug": "meath",
   "key": "sarah reilly",
   "display": "Sarah Reilly",
-  "merged_from": [],
-  "count": 194,
+  "merged_from": [
+   "reilly",
+   "sarah reily"
+  ],
+  "count": 196,
   "councillor_id": "meath/sarah-reilly",
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'sarah reilly' is Sarah Reilly"
- },
- {
-  "public_body_slug": "meath",
-  "key": "sarah reily",
-  "display": "Sarah Reily",
-  "merged_from": [],
-  "count": 1
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'sarah reilly' is Sarah Reilly; name-merge review 2026-12-16: maintainer-confirmed name merge ('reilly' -> 'Sarah Reilly'); name-merge review 2026-12-16: maintainer-confirmed name merge ('sarah reily' -> 'Sarah Reilly')"
  },
  {
   "public_body_slug": "meath",
@@ -10689,20 +10471,16 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "susanne jamal",
-  "display": "Susanne Jamal",
-  "merged_from": [],
-  "count": 2
- },
- {
-  "public_body_slug": "meath",
   "key": "suzanne jamal",
   "display": "Suzanne Jamal",
-  "merged_from": [],
-  "count": 150,
+  "merged_from": [
+   "jamal",
+   "susanne jamal"
+  ],
+  "count": 153,
   "councillor_id": "meath/suzanne-jamal",
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'suzanne jamal' is Suzanne Jamal"
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'suzanne jamal' is Suzanne Jamal; name-merge review 2026-12-16: maintainer-confirmed name merge ('jamal' -> 'Suzanne Jamal'); name-merge review 2026-12-16: maintainer-confirmed name merge ('susanne jamal' -> 'Suzanne Jamal')"
  },
  {
   "public_body_slug": "meath",
@@ -10734,11 +10512,12 @@
   "key": "tracy mcelhinney",
   "display": "Tracy McElhinney",
   "merged_from": [
-   "t mcelhinney"
+   "t mcelhinney",
+   "mcelhinney"
   ],
-  "count": 19,
+  "count": 21,
   "source_method": "manual",
-  "reason": "initial vs full name: 't mcelhinney' (1, 2012-09-24..2012-09-24) matches 'tracy mcelhinney' (18, 2010-10-04..2014-01-13)"
+  "reason": "initial vs full name: 't mcelhinney' (1, 2012-09-24..2012-09-24) matches 'tracy mcelhinney' (18, 2010-10-04..2014-01-13); name-merge review 2026-12-16: maintainer-confirmed name merge ('mcelhinney' -> 'Tracy McElhinney')"
  },
  {
   "public_body_slug": "meath",
@@ -10756,34 +10535,28 @@
  },
  {
   "public_body_slug": "meath",
-  "key": "wayne hading",
-  "display": "Wayne Hading",
-  "merged_from": [],
-  "count": 1
- },
- {
-  "public_body_slug": "meath",
   "key": "wayne harding",
   "display": "Wayne Harding",
-  "merged_from": [],
-  "count": 191,
+  "merged_from": [
+   "harding",
+   "wayne hading"
+  ],
+  "count": 193,
   "councillor_id": "meath/wayne-harding",
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'wayne harding' is Wayne Harding"
- },
- {
-  "public_body_slug": "meath",
-  "key": "william carey",
-  "display": "William Carey",
-  "merged_from": [],
-  "count": 15
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current meath councillor matching 'wayne harding' is Wayne Harding; name-merge review 2026-12-16: maintainer-confirmed name merge ('harding' -> 'Wayne Harding'); name-merge review 2026-12-16: maintainer-confirmed name merge ('wayne hading' -> 'Wayne Harding')"
  },
  {
   "public_body_slug": "meath",
   "key": "willie carey",
   "display": "Willie Carey",
-  "merged_from": [],
-  "count": 42
+  "merged_from": [
+   "carey",
+   "william carey"
+  ],
+  "count": 58,
+  "source_method": "manual",
+  "reason": "name-merge review 2026-12-16: maintainer-confirmed name merge ('carey' -> 'Willie Carey'); name-merge review 2026-12-16: maintainer-confirmed name merge ('william carey' -> 'Willie Carey')"
  },
  {
   "public_body_slug": "meath",

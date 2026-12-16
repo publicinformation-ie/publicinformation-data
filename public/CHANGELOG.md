@@ -4,6 +4,14 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions Meath name merges] - 2026-12-16
+
+Content change: no field, vocabulary, `owl:versionInfo` or count change. The dataset remains 53,519 motions across 27 councils; `motion_id`, `motion_text`, `status`, dates and meeting fields are untouched, and no other council's data changed.
+
+### Changed
+- 45 maintainer-confirmed Meath person-name merges from the name-merge review page (45 confirmed, 0 rejected). `proposer`/`seconder` display forms changed on 299 motions (311 occurrences), including `Michaeal Gallagher` / `Michael Gallager` / `Michael Gallgher` / `M. Gallagher` -> `Michael Gallagher`, `Anne Dillon-Gallagher` / `AnneDillon-Gallagher` / `Dillon Gallagher` -> `Ann Dillon-Gallagher`, `Eddie Fennessy` -> `Edward Fennessy`, `Geraldine Keogan` -> `Geraldine Keoghan`, `Farrelly` -> `John V. Farrelly`, and nickname/surname-only variants (`William Carey` -> `Willie Carey`, `Leonard` -> `Noel Leonard`, `B. Reilly`/`Brian Reilly` -> `Bryan Reilly`, etc.).
+- 115 current-term occurrences of merged forms gained their target's `proposer_councillor_id`/`seconder_councillor_id` (5 distinct councillor identifiers); earlier-term occurrences stay `null`. Merged keys are recorded with manual-review reasons in `persons.json`; all candidates not on Meath remain for later review.
+
 ## [motions councillor ids] - 2026-12-15
 
 Additive (MINOR) schema change: `owl:versionInfo` 3.0.0 -> 3.1.0, new release directory `public/v3.1.0/motions/`. No existing field, identifier, vocabulary or count changed; 53,519 motions across 27 councils.
