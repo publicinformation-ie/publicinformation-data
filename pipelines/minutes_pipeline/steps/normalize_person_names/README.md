@@ -67,6 +67,46 @@ The standalone `suggest_from_roster.py` CLI keeps working for manual runs outsid
 
 Councillor names come from contactyourtd.ie, an independent, manually maintained aggregator that is not an official source. Its list may lag resignations and co-options. Treat each suggestion as a lead to confirm, not as proof.
 
+## Name-merge review page
+
+Maintainer-driven review of remaining person-name variants (for example Meath first-name typos such as `Michaeal Gallagher` and truncations such as `Dillon Gallagher`). Candidate generation reads the committed registry and the published per-body CSV for counts/date ranges; it proposes `source_key -> target_key` merges (initials, surname-only, surname spellings, full-name typo/nickname/truncation rules) and never writes the registry. Conflicting `councillor_id` entries are skipped fail-closed.
+
+```bash
+# 1. Generate candidates (Meath example; outputs under untracked .cache/)
+uv run python pipelines/minutes_pipeline/steps/normalize_person_names/name_merge_candidates.py \
+  --council meath \
+  --registry pipelines/minutes_pipeline/steps/normalize_person_names/persons.json \
+  --published-csv public/latest/motions/bodies/meath-county-council.csv \
+  --out .cache/name-merge-review/meath-candidates.json
+
+# 2. Serve the local review page (binds 127.0.0.1 only)
+uv run python pipelines/minutes_pipeline/steps/normalize_person_names/name_merge_review_server.py \
+  --candidates .cache/name-merge-review/meath-candidates.json \
+  --decisions .cache/name-merge-review/meath-decisions.json --port 8765
+```
+
+Page controls: `Y`/Enter confirm, `N` reject, `U` undo, left/right arrows navigate. Decisions are saved immediately and atomically to `.cache/name-merge-review/meath-decisions.json`; rejects stay in the file and are not re-proposed. For remote access, use an ngrok traffic policy with a random credential (never commit it):
+
+```yaml
+on_http_request:
+  - actions:
+      - type: basic-auth
+        config:
+          realm: name-merge-review
+          credentials:
+            - "<random-user>:<random-password>"
+          enforce: true
+```
+
+Apply only *confirmed* decisions as a manual maintainer write to `persons.json` (rejects are ignored; any skip writes nothing and exits nonzero):
+
+```bash
+uv run python pipelines/minutes_pipeline/steps/normalize_person_names/apply_name_merge_decisions.py \
+  --decisions .cache/name-merge-review/meath-decisions.json \
+  --registry pipelines/minutes_pipeline/steps/normalize_person_names/persons.json \
+  --review-label "name-merge review 2026-12-16"
+```
+
 ## Fail-closed policy
 
 - Missing `persons.json` is fatal — the step does not silently fall back to tidy-only for the whole corpus.
@@ -86,5 +126,8 @@ Councillor names come from contactyourtd.ie, an independent, manually maintained
 - `roster_suggest.py` — suggestion core (`build_suggestions`, current-term date gate, exact links, roster-driven initial/surname pass, pack accounting, stale handling).
 - `suggest_from_roster.py` — standalone CLI and shared `render_digest`.
 - `apply_roster_suggestions.py` — maintainer-run apply script (individual approvals + validated bulk links).
+- `name_merge_candidates.py` — proposed name-merge candidates with published counts/date ranges.
+- `name_merge_review_server.py` — localhost review page and atomic decisions persistence.
+- `apply_name_merge_decisions.py` — fail-closed apply script for confirmed review decisions.
 - `persons.json` — committed reviewed registry.
 - `--public-body` scoping uses `merge_replacing_body` (shape-b merge-back).
