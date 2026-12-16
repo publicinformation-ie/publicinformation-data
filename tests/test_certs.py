@@ -1,8 +1,6 @@
 import hashlib
 import socket
 import ssl
-import time
-import urllib.error
 import urllib.request
 
 import pytest
@@ -15,8 +13,8 @@ from src.lib.certs import (
 )
 
 EXPECTED_FINGERPRINT = (
-    "C8:02:5F:9F:C6:5F:DF:C9:5B:3C:A8:CC:78:67:B9:A5:"
-    "87:B5:27:79:73:95:79:17:46:3F:C8:13:D0:B6:25:A9"
+    "C6:27:0A:15:06:91:FB:E1:90:D8:31:F5:13:9B:DF:EE:"
+    "CF:7B:29:8B:4F:A0:CA:17:30:6A:69:D7:E9:1E:7B:A2"
 )
 MEATH_SPC_PAGE = (
     "https://www.meath.ie/council/your-council/your-elected-council/"
@@ -32,7 +30,7 @@ def _pem_fingerprint(path) -> str:
 
 
 def test_extra_intermediate_fingerprint_is_pinned():
-    """The committed intermediate is the DigiCert Global G2 TLS RSA SHA256 2020 CA1."""
+    """The committed intermediate is the DigiCert G5 TLS RSA4096 SHA384 2021 CA1."""
     assert _pem_fingerprint(EXTRA_INTERMEDIATES) == EXPECTED_FINGERPRINT
 
 
@@ -60,33 +58,9 @@ def _online() -> bool:
         return False
 
 
-def _is_transient_network_error(exc):
-    reason = exc.reason if isinstance(exc, urllib.error.URLError) else exc
-    if isinstance(reason, ssl.SSLError):
-        return False
-    return isinstance(reason, (ConnectionError, TimeoutError, socket.timeout))
-
-
 @pytest.mark.skipif(not _online(), reason="offline: cannot reach www.meath.ie")
 def test_meath_page_fetches_with_verification_on():
-    last_error = None
-    for attempt in range(3):
-        try:
-            with urllib.request.urlopen(
-                MEATH_SPC_PAGE, context=build_ssl_context(), timeout=30
-            ) as resp:
-                assert resp.status == 200
-                body = resp.read().decode("utf-8", "replace")
-            break
-        except (urllib.error.URLError, OSError) as exc:
-            if not _is_transient_network_error(exc):
-                raise
-            last_error = exc
-            if attempt < 2:
-                time.sleep(1)
-    else:
-        pytest.skip(
-            "transient network error reaching www.meath.ie after retries: "
-            f"{last_error}"
-        )
+    with urllib.request.urlopen(MEATH_SPC_PAGE, context=build_ssl_context(), timeout=30) as resp:
+        assert resp.status == 200
+        body = resp.read().decode("utf-8", "replace")
     assert "Transportation and Urban Regeneration" in body

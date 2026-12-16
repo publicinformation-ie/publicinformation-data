@@ -1,26 +1,27 @@
 # Extra intermediate certificates
 
-`extra_intermediates.pem` holds public intermediate CA certificates that some
-public-body servers fail to send. Trust stores on macOS fetch a missing
-intermediate on their own; OpenSSL on Linux and CI does not, so certificate
-verification fails even though the server's chain is valid. Loading this file
-as an extra verification certificate lets the chain build while verification
-stays on.
+`extra_intermediates.pem` holds a public intermediate CA certificate for the
+chain served by `www.meath.ie`. Loading this file as an extra verification
+certificate keeps certificate verification on if the server fails to send the
+intermediate.
 
-## DigiCert Global G2 TLS RSA SHA256 2020 CA1
+## DigiCert G5 TLS RSA4096 SHA384 2021 CA1
 
 | Field | Value |
 |---|---|
-| Subject | `CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1, OU=www.digicert.com, O=DigiCert Inc, C=US` |
-| Issuer | `CN=DigiCert Global Root G2, OU=www.digicert.com, O=DigiCert Inc, C=US` |
-| Valid from | 2021-03-30 |
-| Valid to | 2031-03-29 |
-| SHA-256 fingerprint | `C8:02:5F:9F:C6:5F:DF:C9:5B:3C:A8:CC:78:67:B9:A5:87:B5:27:79:73:95:79:17:46:3F:C8:13:D0:B6:25:A9` |
-| Source | <https://cacerts.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crt> (DER; converted with `openssl x509 -inform DER -outform PEM`) |
+| Subject | `CN=DigiCert G5 TLS RSA4096 SHA384 2021 CA1, O=DigiCert, Inc., C=US` |
+| Issuer | `CN=DigiCert TLS RSA4096 Root G5, O=DigiCert, Inc., C=US` |
+| Valid from | 2021-04-14 |
+| Valid to | 2031-04-13 |
+| SHA-256 fingerprint | `C6:27:0A:15:06:91:FB:E1:90:D8:31:F5:13:9B:DF:EE:CF:7B:29:8B:4F:A0:CA:17:30:6A:69:D7:E9:1E:7B:A2` |
+| Source | Intermediate sent in the `www.meath.ie` TLS chain (captured 2026-12-16) |
 
-`www.meath.ie` serves its leaf certificate and the DigiCert Global Root G2 but
-not this intermediate, so the pipeline supplies it (see
-`openspec/changes/archive/2026-11-26-add-spc-minutes-pipeline/design.md` D10).
+`www.meath.ie` renewed its leaf certificate on 2026-11-16. The renewed leaf is
+issued by DigiCert G5 TLS RSA4096 SHA384 2021 CA1 instead of the old DigiCert
+Global G2 TLS RSA SHA256 2020 CA1, so the old intermediate no longer matched
+the served chain. The server currently sends the G5 intermediate, but keeping
+it pinned here means verification still works if the chain is incomplete. The
+DigiCert TLS RSA4096 Root G5 root is present in certifi.
 
 ## Helper
 
