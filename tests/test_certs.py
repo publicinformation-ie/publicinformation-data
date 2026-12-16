@@ -1,6 +1,8 @@
 import hashlib
 import socket
 import ssl
+import time
+import urllib.error
 import urllib.request
 
 import pytest
@@ -58,9 +60,33 @@ def _online() -> bool:
         return False
 
 
+def _is_transient_network_error(exc):
+    reason = exc.reason if isinstance(exc, urllib.error.URLError) else exc
+    if isinstance(reason, ssl.SSLError):
+        return False
+    return isinstance(reason, (ConnectionError, TimeoutError, socket.timeout))
+
+
 @pytest.mark.skipif(not _online(), reason="offline: cannot reach www.meath.ie")
 def test_meath_page_fetches_with_verification_on():
-    with urllib.request.urlopen(MEATH_SPC_PAGE, context=build_ssl_context(), timeout=30) as resp:
-        assert resp.status == 200
-        body = resp.read().decode("utf-8", "replace")
+    last_error = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(
+                MEATH_SPC_PAGE, context=build_ssl_context(), timeout=30
+            ) as resp:
+                assert resp.status == 200
+                body = resp.read().decode("utf-8", "replace")
+            break
+        except (urllib.error.URLError, OSError) as exc:
+            if not _is_transient_network_error(exc):
+                raise
+            last_error = exc
+            if attempt < 2:
+                time.sleep(1)
+    else:
+        pytest.skip(
+            "transient network error reaching www.meath.ie after retries: "
+            f"{last_error}"
+        )
     assert "Transportation and Urban Regeneration" in body
