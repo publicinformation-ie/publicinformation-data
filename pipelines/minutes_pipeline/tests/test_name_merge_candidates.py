@@ -100,6 +100,18 @@ def test_surname_only_targets_canonical_and_omits_unmatched():
     }
 
 
+def test_surname_only_follows_component_canonical_target():
+    entries = [
+        entry("edward fennessy", "Edward Fennessy", 217),
+        entry("edward fennesy", "Edward Fennesy", 1),
+        entry("fennesy", "Fennesy", 1),
+    ]
+    assert pairs(entries) == {
+        ("edward fennesy", "edward fennessy"),
+        ("fennesy", "edward fennessy"),
+    }
+
+
 def test_conflicting_councillor_ids_component_is_skipped():
     entries = [
         entry("brian reilly", "Brian Reilly", 6, "meath/brian-reilly"),
