@@ -805,3 +805,40 @@ def test_a_document_with_table_format_rss_primary_actions_uses_the_pdf_parser(
     assert [a["action_number"] for a in result["actions"]] == ["1A"]
     errors = json.loads((step_dir / "errors.json").read_text())
     assert [e["error_type"] for e in errors] == ["RssUnexpectedActionCount"]
+
+
+def test_a_document_with_table_format_cap_further_actions_uses_the_pdf_parser(
+        tmp_path, monkeypatch):
+    calls = []
+
+    def fake_parser(pdf_path, doc_slug):
+        calls.append((pdf_path, doc_slug))
+        return ([{"action_id": "p051-t01-r01",
+                  "action": "Deliver RESS aligned to EU State Aid Decision",
+                  "raw_date": "", "year": None, "quarter": None, "month": None,
+                  "day": None, "precision": None, "start": None, "end": None,
+                  "source_page": 51, "source_table": 0,
+                  "columns": {"Action Number": "EL/26/1"}}], [])
+
+    monkeypatch.setattr(extract_actions_process,
+                        "extract_cap_further_actions", fake_parser)
+    record = {"doc_slug": "cap", "body_size": 10.0, "pages": [
+        {"number": 1, "blocks": [{"type": "table", "index": 0, "y": 1.0,
+                                  "text": [["ACTION", "DEADLINE"], ["A", "2030"]]}]}]}
+    step_dir = tmp_path / "extract_actions"
+    step_dir.mkdir()
+    writer = extract_actions_process.IncrementalWriter(
+        step_dir / "output.json", "extract_actions", key_field="doc_slug", force=True)
+    meta = {"cap": {"doc_title": "CAP", "source_url": "https://x",
+                    "public_body_id": 1198, "publisher": None, "published_date": None,
+                    "table_format": "cap-further-actions",
+                    "pdf_path": "/abs/cap.pdf"}}
+
+    process([record], meta, step_dir, writer)
+    writer.finalize()
+
+    assert calls == [("/abs/cap.pdf", "cap")]
+    (result,) = json.loads((step_dir / "output.json").read_text())["results"]
+    assert result["category"] == "undated-actions"
+    assert [a["columns"]["Action Number"] for a in result["actions"]] == ["EL/26/1"]
+    assert json.loads((step_dir / "errors.json").read_text()) == []
