@@ -148,3 +148,20 @@ def test_drawings_on_a_rotated_page_are_extracted_in_displayed_coordinates():
     (drawing,) = record["drawings"]
     # stored (50, 40, 150, 90) -> displayed x' 40..90, y' 692..792
     assert drawing["bbox"] == [40.0, 692.0, 90.0, 792.0]
+
+
+def test_fully_transparent_images_are_skipped():
+    import pymupdf
+    from steps.extract_pages.process import extract_images
+
+    doc = pymupdf.open()
+    page = doc.new_page()
+    transparent = pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 4, 4), True)
+    page.insert_image(pymupdf.Rect(50, 50, 100, 100), pixmap=transparent)
+    opaque = pymupdf.Pixmap(pymupdf.csRGB, 4, 4, b"\xff\x00\x00" * 16, False)
+    page.insert_image(pymupdf.Rect(150, 50, 200, 100), pixmap=opaque)
+
+    images = extract_images(page)
+
+    assert len(images) == 1
+    assert images[0]["bbox"] == [150.0, 50.0, 200.0, 100.0]
