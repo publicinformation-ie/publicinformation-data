@@ -39,7 +39,7 @@ VALID_ACTION_TABLE_LAYOUTS = ("action_number_header", "carry_header")
 # Opt-in document-specific action parsers that replace extract_actions' generic
 # table reading for that document (see steps/extract_actions). Never
 # auto-detected.
-VALID_TABLE_FORMATS = ("rss-primary-actions",)
+VALID_TABLE_FORMATS = ("rss-primary-actions", "cap-further-actions")
 # PDF-to-HTML converters. Chosen explicitly: `converter_default` (top level,
 # required) and an optional per-document `converter` override. There is no
 # automatic failover between them.
