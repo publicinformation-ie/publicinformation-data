@@ -1,6 +1,6 @@
 # extract_actions
 
-Finds the commitments inside a document's tables and turns each action row into clean, reviewable metadata. Seventh step in `document_pipeline` (between `clean_text` and `assemble_sections`). Reads only `clean_text`'s JSON — it never opens a PDF, which is what lets every function here be pure and tested against hand-written table fixtures in milliseconds.
+Finds the commitments inside a document's tables and turns each action row into clean, reviewable metadata. Seventh step in `document_pipeline` (between `clean_text` and `assemble_sections`). The generic path reads only `clean_text`'s JSON — it never opens a PDF, which is what lets every function there be pure and tested against hand-written table fixtures in milliseconds. Documents whose `documents.yml` entry sets `table_format` use a declared document-specific parser instead and do re-read the source PDF: `rss-primary-actions` (Road Safety Strategy Phase 2) and `cap-further-actions` (Climate Action Plan 2026/2027 sector Further Actions tables).
 
 Action plans such as the Sustainable Mobility Policy Action Plan 2026-2030 are mostly tables of actions, each with a target date, lead organisation and output. `clean_text` preserves those tables, but nothing downstream extracts the rows. This step is what makes them queryable: it classifies each document by whether it contains action tables, extracts each action row and its target date, and emits a reviewable categorisation record plus action rows themselves.
 

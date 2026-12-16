@@ -348,11 +348,12 @@ documents:
     publisher: "Department of Transport"
     public_body_id: 1213
 
-  # --- Climate Action Plan (CAP23-CAP25) --------------------------------------
+  # --- Climate Action Plan (CAP23-CAP26/27) -----------------------------------
   # Plan PDFs: DECC listing pages, one per plan year; published_date is the
-  # listing page's datePublished. Plans are policy_role: primary on purpose --
-  # only `action-plan` documents are action sources (see README), so none of
-  # these emit action records. Titles are read off the PDF covers.
+  # listing page's datePublished. Titles are read off the PDF covers. CAP23-25
+  # are policy_role: primary because their actions are sourced from their
+  # separate Annex of Actions PDFs; CAP 2026/2027 carries its Further Actions
+  # tables in the plan itself and is an action-plan source.
 
   # HELD BACK from publication on purpose (see `hold` below): detect_structure
   # collapses this 284-page plan into two chapters (pages 1-214 "Front Matter",
@@ -390,6 +391,29 @@ documents:
     publisher: "Department of Climate, Energy and the Environment"
     public_body_id: 1198
     published_date: "2025-04-15"
+
+  - doc_slug: climate-action-plan-2026-2027
+    # Page 35 is a full-page raster governance diagram whose only text-layer
+    # content is the page number; the converter OCR'd its labels.
+    ocr_pages: [35]
+    # Marker's table reader drops the acronym column from glossary pages 3 and
+    # 7 and returns empty cells for page 6. Render those three table pages as
+    # lossless graphic pages so the complete table survives in both the page
+    # image and its text-layer description (the PDF text layer is complete).
+    graphic_pages: [3, 6, 7]
+    title: "Climate Action Plan 2026/2027"
+    url: "https://assets.gov.ie/static/documents/9ea4ee83/Climate_Action_Plan_2026-2027_Publication.pdf"
+    policy_id: climate-action-plan
+    policy_role: action-plan
+    publisher: "Department of Climate, Energy and the Environment"
+    public_body_id: 1198
+    published_date: "2026-12-16"
+    role: plan
+    # The ten sector Further Actions tables (pages 51-52, 65-66, 76-78,
+    # 83-84, 93-94, 106-107) print 107 action rows. The printed BE sequence
+    # skips BE/26/12; it is left absent rather than guessed.
+    table_format: cap-further-actions
+    expected_action_count: 107
 
   # Progress reports: Taoiseach listing page. Their status detail is published in
   # companion spreadsheet annexes, so each declares `status_source: annex` and is

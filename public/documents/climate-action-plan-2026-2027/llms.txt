@@ -1,0 +1,35 @@
+# Climate Action Plan 2026/2027
+
+> Department of Climate, Energy and the Environment — 13 chapters, 13 sections, 117 source pages.
+> Source: https://assets.gov.ie/static/documents/9ea4ee83/Climate_Action_Plan_2026-2027_Publication.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–2
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–2
+- [Glossary of Acronyms](sections/glossary-of-acronyms/) — pages 3–7
+  - [Glossary of Acronyms](sections/glossary-of-acronyms/overview.html) — pages 3–7
+- [Chapter 1 - Introduction](sections/chapter-1-introduction/) — pages 8–13
+  - [Chapter 1 - Introduction](sections/chapter-1-introduction/overview.html) — pages 8–13
+- [Chapter 2 – State of Play](sections/chapter-2-state-of-play/) — pages 14–23
+  - [Chapter 2 – State of Play](sections/chapter-2-state-of-play/overview.html) — pages 14–23
+- [Chapter 3 – Ireland’s Climate Priorities](sections/chapter-3-ireland-s-climate-priorities/) — pages 24–32
+  - [Chapter 3 – Ireland’s Climate Priorities](sections/chapter-3-ireland-s-climate-priorities/overview.html) — pages 24–32
+- [Chapter 4 – Climate Governance and Delivery](sections/chapter-4-climate-governance-and-delivery/) — pages 33–41
+  - [Chapter 4 – Climate Governance and Delivery](sections/chapter-4-climate-governance-and-delivery/overview.html) — pages 33–41
+- [Chapter 5 – Electricity](sections/chapter-5-electricity/) — pages 42–52
+  - [Chapter 5 – Electricity](sections/chapter-5-electricity/overview.html) — pages 42–52
+- [Chapter 6 – Transport](sections/chapter-6-transport/) — pages 53–66
+  - [Chapter 6 – Transport](sections/chapter-6-transport/overview.html) — pages 53–66
+- [Chapter 7 – Built Environment](sections/chapter-7-built-environment/) — pages 67–78
+  - [Chapter 7 – Built Environment](sections/chapter-7-built-environment/overview.html) — pages 67–78
+- [Chapter 8 – Industry](sections/chapter-8-industry/) — pages 79–84
+  - [Chapter 8 – Industry](sections/chapter-8-industry/overview.html) — pages 79–84
+- [Chapter 9 – Agriculture and the Marine](sections/chapter-9-agriculture-and-the-marine/) — pages 85–94
+  - [Chapter 9 – Agriculture and the Marine](sections/chapter-9-agriculture-and-the-marine/overview.html) — pages 85–94
+- [Chapter 10 – Land Use, Land Use Change, and Forestry](sections/chapter-10-land-use-land-use-change-and-forestry/) — pages 95–108
+  - [Chapter 10 – Land Use, Land Use Change, and Forestry](sections/chapter-10-land-use-land-use-change-and-forestry/overview.html) — pages 95–108
+- [Appendix 1: Public Sector Climate Action Mandate](sections/appendix-1-public-sector-climate-action-mandate/) — pages 108–117
+  - [Appendix 1: Public Sector Climate Action Mandate](sections/appendix-1-public-sector-climate-action-mandate/overview.html) — pages 108–117

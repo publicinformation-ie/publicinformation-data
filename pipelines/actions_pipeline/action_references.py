@@ -26,7 +26,8 @@ _CHARSET_RE = re.compile(r"^[A-Za-z0-9/]+$")
 _ORDINAL_RE = re.compile(r"^\d{1,3}$")
 _CODE_RE = re.compile(r"^[A-Z]{2}/(\d{2})/\d+(?:/[A-Z]|[A-Z])?$")
 _SUB_ACTION_RE = re.compile(r"^([A-Z]{2}/\d{2}/\d+)(?:/[A-Z]|[A-Z])$")
-_SLUG_YEAR_RE = re.compile(r"^climate-action-plan-(20\d{2})-annex-of-actions$")
+_SLUG_YEAR_RE = re.compile(
+    r"^climate-action-plan-(20\d{2})(?:-annex-of-actions|-(20\d{2}))$")
 _BEL = "\x07"
 
 
@@ -107,13 +108,20 @@ class InvalidEditionSlug(ValueError):
 
 def edition_year(plan_slug: str) -> int:
     """The edition's year, from the slug pattern
-    `climate-action-plan-<year>-annex-of-actions`. Any other slug raises
+    `climate-action-plan-<year>-annex-of-actions` or
+    `climate-action-plan-<start-year>-<end-year>`. Any other slug raises
     `InvalidEditionSlug`, because guessing a year would silently mis-sort or
     mis-exclude actions."""
     match = _SLUG_YEAR_RE.match(plan_slug or "")
     if not match:
         raise InvalidEditionSlug(
             f"plan slug {plan_slug!r} does not match "
-            f"'climate-action-plan-<year>-annex-of-actions', so its edition "
+            f"'climate-action-plan-<year>-annex-of-actions' or "
+            f"'climate-action-plan-<start-year>-<end-year>', so its edition "
             f"year cannot be read; rename the document or extend the pattern")
-    return int(match.group(1))
+    start = int(match.group(1))
+    end = match.group(2)
+    if end is not None and int(end) <= start:
+        raise InvalidEditionSlug(
+            f"plan slug {plan_slug!r} has a non-increasing year range")
+    return start
