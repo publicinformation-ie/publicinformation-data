@@ -2,25 +2,7 @@
 -- Owned by publicinformation-data (this repo creates and stores the data).
 -- Used by:
 --   publicinformation-data db_upload step (populates pipeline tables)
---   publicinformation-web corrections.ts / foi-outreach.ts (inline copies for self-init)
-
-CREATE TABLE IF NOT EXISTS corrections (
-  correction_id        TEXT    PRIMARY KEY,
-  body_id              INTEGER NOT NULL,
-  body_name            TEXT    NOT NULL,
-  field                TEXT    NOT NULL CHECK (field IN ('website_url','foi_page','disclosures_page','foi_email')),
-  current_value        TEXT,
-  suggested_value      TEXT    NOT NULL,
-  submitter_did        TEXT    NOT NULL,
-  submitter_ip         TEXT    NOT NULL,
-  submitted_at         TEXT    NOT NULL,
-  status               TEXT    NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','accepted','rejected')),
-  accepted_at          TEXT,
-  rejected_at          TEXT,
-  reject_reason        TEXT,
-  pending_karma_record TEXT,
-  karma_pending        INTEGER NOT NULL DEFAULT 0
-);
+--   publicinformation-web foi-outreach.ts (inline copy for self-init)
 
 CREATE TABLE IF NOT EXISTS public_bodies (
   public_body_id            INTEGER PRIMARY KEY,

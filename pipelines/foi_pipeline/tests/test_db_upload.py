@@ -352,15 +352,6 @@ class TestClearPipelineTables:
             rows = db.execute(f"SELECT count(*) as n FROM {table}")
             assert rows[0]["n"] == 0, f"{table} not cleared"
 
-    def test_does_not_touch_corrections(self, db):
-        db.execute(
-            "INSERT INTO corrections (correction_id, body_id, body_name, field, suggested_value, submitter_did, submitter_ip, submitted_at) VALUES (?,?,?,?,?,?,?,?)",
-            ["c1", 1, "Body", "website_url", "https://new.ie", "did:plc:abc", "1.2.3.4", "2026-05-27T00:00:00Z"],
-        )
-        clear_pipeline_tables(db)
-        rows = db.execute("SELECT count(*) as n FROM corrections")
-        assert rows[0]["n"] == 1
-
 
 class TestUploadPublicBodies:
     def test_inserts_bodies(self, db, steps_dir):

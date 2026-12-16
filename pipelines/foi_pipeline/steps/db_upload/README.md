@@ -19,7 +19,7 @@ Tables written (in order):
 | `topic_keywords` | `generate_topics` |
 | `topic_disclosures` | `generate_topics` |
 
-Tables **not** touched: `corrections`, `outreach_requests`, `outreach_messages`, `message_classifications`.
+Tables **not** touched: `outreach_requests`, `outreach_messages`, `message_classifications`.
 
 ## Input
 

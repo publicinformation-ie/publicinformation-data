@@ -106,7 +106,7 @@ def apply_schema_migrations(db):
 
 
 def clear_pipeline_tables(db):
-    """Delete pipeline data in dependency order; leaves corrections/outreach tables untouched."""
+    """Delete pipeline data in dependency order; leaves outreach tables untouched."""
     tables = ["topic_disclosures", "topic_keywords", "topics",
               "foi_disclosures", "disclosure_files", "public_bodies"]
     db.execute_batch([(f"DELETE FROM {table}", []) for table in tables])
