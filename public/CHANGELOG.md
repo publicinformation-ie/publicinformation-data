@@ -4,6 +4,16 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [documents, content only] - 2026-12-16
+
+### Added
+- Added the Department of Climate, Energy and the Environment's **Climate Action Plan 2026/2027** (`climate-action-plan-2026-2027`) to the document library: 117 pages, 13 sections, published 2026-12-16 under the `climate-action-plan` policy (`policy_role: action-plan`). The document library now lists 49 published documents and 2 held documents.
+- The glossary's pages 3, 6 and 7 are published as lossless graphic pages (page image plus its complete PDF text layer as the long description) because Marker's table reader drops the acronym column on pages 3 and 7 and returns empty cells for page 6. Page 35, a full-page raster governance diagram, is published with its OCR text and listed under `ocr_pages`.
+- The plan is an action source: `extract_actions` reads its ten sector Further Actions tables (pages 51-52, 65-66, 76-78, 83-84, 93-94, 106-107) with the new `cap-further-actions` PDF parser, yielding 107 undated actions (`expected_action_count: 107`). The printed BE sequence skips `BE/26/12`; it is left absent rather than guessed. The actions pipeline resolves them as `climate-action-plan-2026-2027#<reference>`; the published `public-body-actions` dataset is unchanged in this release.
+
+### Changed
+- No `owl:versionInfo` change. Existing document bundles and document index entries are unchanged apart from the new document and its `policy_role`.
+
 ## [motions Meath name merges] - 2026-12-16
 
 Content change: no field, vocabulary, `owl:versionInfo` or count change. The dataset remains 53,519 motions across 27 councils; `motion_id`, `motion_text`, `status`, dates and meeting fields are untouched, and no other council's data changed.

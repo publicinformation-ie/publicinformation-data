@@ -55,6 +55,7 @@ from lib.cli_utils import add_doc_arg
 from lib.date_parse import parse_date, structured_fields
 from lib.file_utils import IncrementalWriter, append_error, read_json, write_json, write_status
 from lib.text_utils import normalize_text
+from steps.extract_actions.cap_further_actions import extract_cap_further_actions
 from steps.extract_actions.rss_primary_actions import extract_primary_actions
 
 STEP_NAME = "extract_actions"
@@ -588,6 +589,11 @@ def process(clean_records, meta, step_dir, writer, doc_slug=None, verbose=False)
                 # table reading for this document. It re-reads the source PDF
                 # because clean_text's reflow destroys this format's structure.
                 actions, errors = extract_primary_actions(document["pdf_path"], slug)
+                category = "undated-actions" if actions else "no-action-tables"
+                dated, undated = 0, (1 if actions else 0)
+            elif document.get("table_format") == "cap-further-actions":
+                actions, errors = extract_cap_further_actions(
+                    document["pdf_path"], slug)
                 category = "undated-actions" if actions else "no-action-tables"
                 dated, undated = 0, (1 if actions else 0)
             else:

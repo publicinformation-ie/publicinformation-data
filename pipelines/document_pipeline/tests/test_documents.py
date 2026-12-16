@@ -666,10 +666,11 @@ _ACTION_PLAN = (
 )
 
 
-def test_table_format_is_carried_on_an_action_plan(tmp_path):
+@pytest.mark.parametrize("fmt", ["rss-primary-actions", "cap-further-actions"])
+def test_table_format_is_carried_on_an_action_plan(tmp_path, fmt):
     (record,) = _load(_write(tmp_path, _ACTION_PLAN.format(
-        role="action-plan", fmt="rss-primary-actions")))
-    assert record["table_format"] == "rss-primary-actions"
+        role="action-plan", fmt=fmt)))
+    assert record["table_format"] == fmt
 
 
 @pytest.mark.parametrize("role,fmt", [("action-plan", "made-up-format"),
