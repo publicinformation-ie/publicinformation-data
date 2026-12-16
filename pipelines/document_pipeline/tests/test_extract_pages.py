@@ -156,7 +156,11 @@ def test_fully_transparent_images_are_skipped():
 
     doc = pymupdf.open()
     page = doc.new_page()
-    transparent = pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 4, 4), True)
+    # Supply explicit all-zero RGBA samples; the empty-pixmap constructor does
+    # not guarantee zeroed memory on every platform.
+    transparent = pymupdf.Pixmap(
+        pymupdf.csRGB, 4, 4, b"\x00" * (4 * 4 * 4), True)
+    assert not any(transparent.samples)
     page.insert_image(pymupdf.Rect(50, 50, 100, 100), pixmap=transparent)
     opaque = pymupdf.Pixmap(pymupdf.csRGB, 4, 4, b"\xff\x00\x00" * 16, False)
     page.insert_image(pymupdf.Rect(150, 50, 200, 100), pixmap=opaque)
