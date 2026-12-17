@@ -53,6 +53,7 @@ from steps.assemble_html.image_coverage import image_loss_pages
 from steps.assemble_html.recall import (
     margin_furniture_boxes, normalise_words, page_recall, published_text_by_page,
     reference_text)
+from steps.assemble_html.joins import join_split_tables
 from steps.assemble_html.repair import RepairContext
 from steps.assemble_html.sanitise import render_section
 
@@ -81,12 +82,14 @@ _CLEANUP_KINDS = {
     "footnote_marker_skipped": ("FootnoteMarkerSkipped", "footnote_markers_skipped"),
     "hyphen_restored": ("HyphenRestored", "hyphens_restored"),
     "continuation_row_merged": ("ContinuationRowMerged", "continuation_rows_merged"),
+    "table_joined": ("TableJoined", "tables_joined"),
+    "footnote_moved": ("FootnoteMoved", "footnotes_moved"),
     "key_id_normalised": ("ActionIdNormalised", "key_ids_normalised"),
     "prose_id_normalised": ("ActionIdNormalised", "prose_ids_normalised"),
 }
 _NEW_COUNTERS = ("inline_merges", "empty_table_rows", "cell_spans_trimmed",
                  "footnote_markers_restored", "footnote_markers_skipped", "hyphens_restored",
-                 "continuation_rows_merged", "key_ids_normalised", "prose_ids_normalised")
+                 "tables_joined", "footnotes_moved", "continuation_rows_merged", "key_ids_normalised", "prose_ids_normalised")
 # artefact context value per empty kind (EmptyArtefactRemoved errors)
 _EMPTY_ARTEFACT = {"empty_paragraph": "paragraph", "empty_table": "table",
                    "empty_list_item": "list_item", "empty_list": "list",
@@ -318,6 +321,8 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                     "footnote_marker_restored": "footnote marker wrapped in superscript",
                     "footnote_marker_skipped": "ambiguous footnote marker left unchanged",
                     "hyphen_restored": "hyphen restored at a line break",
+                    "table_joined": "table part joined across a page break",
+                    "footnote_moved": "footnote moved after a joined table",
                     "continuation_row_merged": "wrapped table row merged into its action row",
                     "key_id_normalised": "action ID in a key cell without internal spaces",
                     "prose_id_normalised": "action ID in prose without internal spaces"}[kind]
@@ -329,9 +334,12 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                    else "bound to its table while publishing."),
                 {**ctx, "section": _key, "page": page, "count": count, **extra}))
 
+        orig_sblocks = sblocks
+        if repair_ctx.on("page_joins"):
+            sblocks = join_split_tables(sblocks, on_cleanup)
         html = render_section(sblocks, asset_src=asset_src, on_cleanup=on_cleanup,
                               repair=repair_ctx)
-        pages = {int(b["page"]) for b in sblocks if not b.get("furniture")}
+        pages = {int(b["page"]) for b in orig_sblocks if not b.get("furniture")}
         # A heading printed with nothing under it keeps its heading, so the
         # section (and its route) still exists.
         heading_only = False
@@ -375,7 +383,7 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                         {**ctx, "section": key, "image": rel}))
                 else:
                     figure_assets[asset_id] = src
-        published_blocks = [heading] if heading_only else sblocks
+        published_blocks = [heading] if heading_only else orig_sblocks
         ocr_in_section = sorted({int(b["page"]) for b in published_blocks
                                  if b.get("ocr") and not b.get("furniture")})
         entry = {"key": key, "chapter": chapter, "chapter_title": chapter_title,

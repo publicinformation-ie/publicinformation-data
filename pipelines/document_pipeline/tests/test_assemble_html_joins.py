@@ -1,0 +1,73 @@
+from steps.assemble_html.joins import join_split_tables
+
+
+def blk(id, page, html, type="Table", furniture=False):
+    return {"id": id, "page": page, "bbox": [0, 0, 1, 1], "type": type, "html": html,
+            "images": [], "ocr": False, "furniture": furniture, "level": None}
+
+
+HEAD = "<tr><th>Ref</th><th>Action</th></tr>"
+
+
+def table(*rows, head=True):
+    return "<table>" + (HEAD if head else "") + "".join(
+        f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in rows) + "</table>"
+
+
+def run(blocks):
+    events = []
+    return join_split_tables(blocks, lambda k, p, c: events.append((k, p, c))), events
+
+
+def test_repeated_header_joined_with_row_pages():
+    out, events = run([blk("a", 20, table(("1", "x"))), blk("f", 20, "", "PageFooter", True),
+                       blk("b", 21, table(("2", "y")))])
+    tables = [b for b in out if b["type"] == "Table"]
+    assert len(tables) == 1
+    html = tables[0]["html"]
+    assert html.count("<th>Ref</th>") == 1
+    assert '<tr data-page="21"><td>2</td>' in html and "<tr><td>1</td>" in html
+    assert ("table_joined", 20, 1) in events
+
+
+def test_footnote_between_parts_moves_after():
+    out, events = run([blk("a", 20, table(("1", "x"))),
+                       blk("n", 20, "<p>47 More information</p>", "Footnote"),
+                       blk("b", 21, table(("2", "y")))])
+    assert [b["type"] for b in out] == ["Table", "Footnote"]
+    assert ("footnote_moved", 20, 1) in events
+
+
+def test_paragraph_between_prevents_join():
+    out, events = run([blk("a", 20, table(("1", "x"))), blk("p", 20, "<p>text</p>", "Text"),
+                       blk("b", 21, table(("2", "y")))])
+    assert [b["type"] for b in out] == ["Table", "Text", "Table"] and not events
+
+
+def test_heading_between_prevents_join():
+    out, _ = run([blk("a", 20, table(("1", "x"))), blk("h", 21, "<h2>H</h2>", "SectionHeader"),
+                  blk("b", 21, table(("2", "y")))])
+    assert len(out) == 3
+
+
+def test_same_column_count_alone_is_not_a_signal():
+    out, events = run([blk("a", 20, table(("1", "x"))),
+                       blk("b", 21, table(("2", "y"), head=False))])
+    assert len(out) == 2 and not events
+
+
+def test_continuation_row_signal_and_same_prefix_signal():
+    out, _ = run([blk("a", 20, table(("1", "x"))), blk("b", 21, table(("", "more"), head=False))])
+    assert len(out) == 1
+    keyed_a = table(("TR/26/1", "a"), ("TR/26/2", "b"), ("TR/26/3", "c"))
+    keyed_b = table(("TR/26/4", "d"), ("TR/26/5", "e"), ("TR/26/6", "f"), head=False)
+    out, _ = run([blk("a", 20, keyed_a), blk("b", 21, keyed_b)])
+    assert len(out) == 1
+    other = table(("AG/26/4", "d"), ("AG/26/5", "e"), ("AG/26/6", "f"), head=False)
+    out, _ = run([blk("a", 20, keyed_a), blk("b", 21, other)])
+    assert len(out) == 2
+
+
+def test_non_consecutive_pages_not_joined():
+    out, _ = run([blk("a", 20, table(("1", "x"))), blk("b", 22, table(("2", "y")))])
+    assert len(out) == 2
