@@ -23,6 +23,9 @@ A **three-way fan-in**, resolved by path — the shared runner passes exactly on
 | `assemble_html/bundles/<slug>/` | `record.bundle_dir` | Section `.html` files and `assets/*.webp` copied into the bundle |
 | `detect_structure/output.json` | sibling | `detection_method`, chapter `order` |
 | `fetch_pdfs/output.json` | sibling | `title`, `url`, `public_body_id`, `publisher`, `published_date`, `source_sha256`, `built_at` (`fetched_at`), `hold`, policy fields |
+| `documents.yml` | `load_documents()` | each document's curated `companions`, read directly so an edit takes effect without a forced re-fetch |
+| `check_companions/output.json` | sibling | `last_checked_at`, `check_outcome` per pending companion, keyed by `(kind, landing_url)`; absent → null |
+| `build_action_files/<doc_slug>/actions.json` | sibling (`ACTIONS_STEP`) | `in_annex` flags for `expected_action_count`; absent → null. The step does not exist yet (change `publish-climate-action-plan-chapter-actions`), so the count is null for every document today |
 
 A document `assemble_html` marked `publishable: false` is skipped and listed under `index.json`'s `failed` (`reason: "not_publishable"`, the blocking error types and pages in `message`). A `hold` in `documents.yml` wins over it (`reason: "held"`). Any other per-document build failure (a missing asset, a `bundle_dir` outside `assemble_html/`) logs `PublishBundlesFailed` and skips just that document.
 
@@ -37,7 +40,8 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 | `version` | `CONTRACT_VERSION` module constant |
 | `generated_at` | Wall-clock time of this `index.json` write — not inside any bundle, so it is not part of the reproducibility guarantee |
 | `documents[]` | One entry per publishable, successfully-bundled document, sorted by `doc_slug` |
-| `failed[]` | `{doc_slug, reason, message}` for every non-publishable or build-failed document, sorted by `doc_slug` |
+| `failed[]` | `{doc_slug, reason, message, companions}` for every non-publishable or build-failed document, sorted by `doc_slug` |
+| `companions` (each entry) | (3.2.0) The `meta.json` companions plus `last_checked_at` and `check_outcome`, overlaid at write time so the latest check shows even when no bundle was rebuilt. A published entry uses the companions its `meta.json` has; a failed entry (no bundle) takes them from `documents.yml`, so a held document still lists a pending annex |
 
 ### `public/documents/<doc_slug>/`
 
@@ -49,7 +53,7 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 | `full.html` | yes |
 | `full.md` | yes |
 
-### Bundle interior (contract 3.1.0 §4)
+### Bundle interior (contract 3.2.0 §4)
 
 ```
 meta.json
@@ -61,7 +65,7 @@ sections/<chapter-slug>/<section-slug>.html
 assets/<asset-id>.webp
 ```
 
-- `meta.json` is written with sorted keys. Document-level `converter`, `converter_version`, `converter_config_sha256` come from `assemble_html`; `coverage` is `{page_count, gaps, overlaps, furniture_pages, accepted_text_loss, accepted_image_loss}`. Section files carry no frontmatter.
+- `meta.json` is written with sorted keys. Document-level `converter`, `converter_version`, `converter_config_sha256` come from `assemble_html`; `coverage` is `{page_count, gaps, overlaps, furniture_pages, accepted_text_loss, accepted_image_loss}`. `companions` (3.2.0) is the curated list from `documents.yml` plus `expected_action_count`, with no check results, so a check never changes `bundle_sha256`. A resumed run rebuilds any document whose companions differ from its cached `output.json` entry. Section files carry no frontmatter.
 - `style.css` is the sections-only bundle stylesheet (`STYLESHEET` in `process.py`: bare element selectors from the section subset plus `h1`/`h5`/`h6` — no `body`/`a`/`code`, combinators, classes or pseudo-classes since 3.1.0), also embedded in `full.html`, followed there by the separate `FULL_PAGE_CSS` page-frame rule. The library `index.html` uses its own `INDEX_CSS` (document rules plus page chrome). Bundles carry `style.css`; loose files do not (the embedded copy makes loose `full.html` standalone).
 - `full.html` is a complete standalone document (doctype, head with charset/title, the embedded bundle stylesheet and the separate frame rule) whose body is the sections concatenated: `h1` document, `h2` chapter, `h3` section title, section headings shifted down two levels (`h2`->`h4`, `h3`->`h5`, `h4`->`h6`). The wrapping happens at write time only; `full.md` is derived from the unwrapped fragment.
 - `full.md` is **derived** from `full.html` by the pinned `markdownify` (`requirements.txt`; its output is part of `bundle_sha256`, so bumping it changes every bundle). ATX headings, `-` bullets, pipe tables; a `colspan=N` cell keeps its text in the first column and is padded with N-1 empty cells, `rowspan` is not expressed, a literal `|` in a cell is escaped.

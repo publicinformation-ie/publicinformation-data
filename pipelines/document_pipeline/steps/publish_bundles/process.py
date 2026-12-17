@@ -29,6 +29,13 @@ under `index.json`'s `failed` (`reason: "not_publishable"`, the blocking error
 types in `message`). A document whose `documents.yml` entry sets `hold` is
 listed under `failed` with `reason: "held"` and the hold string as `message`,
 no bundle written — regardless of `publishable`. Hold takes precedence.
+
+**Companions.** Each document's curated `companions` (documents.yml, read
+directly) go into `meta.json` with a derived `expected_action_count` and no
+watcher fields, so a check never changes `bundle_sha256`. `index.json` adds
+`last_checked_at` and `check_outcome` from `check_companions/output.json` at
+write time, on published and failed entries alike. A resumed run rebuilds a
+document whose companions differ from its cached entry.
 """
 from __future__ import annotations
 
@@ -48,11 +55,14 @@ from typing import NoReturn
 
 from markdownify import MarkdownConverter
 
+from documents import load_documents
 from lib.cli_utils import add_doc_arg
 from lib.file_utils import (IncrementalWriter, append_error, append_errors, read_json,
                             write_json, write_status)
 
 STEP_NAME = "publish_bundles"
+# Where each document's actions.json is built before packing (see _load_actions).
+ACTIONS_STEP = "build_action_files"
 STEP_DIR = Path(__file__).parent
 
 # SemVer over the bundle contract (pipelines/document_pipeline/document-bundle-contract.md
@@ -66,7 +76,10 @@ STEP_DIR = Path(__file__).parent
 # (element selectors for the section subset; no page-chrome rules), the
 # standalone `full.html` page-frame rule is a separate embedded block, and
 # the library index page has its own stylesheet.
-CONTRACT_VERSION = "3.1.0"
+# 3.2.0 (track-pending-companion-documents): meta.json and index.json gain
+# `companions`; index.json companions also carry `last_checked_at` and
+# `check_outcome`.
+CONTRACT_VERSION = "3.2.0"
 
 # The bundle stylesheet (contract §4): written byte-identically as the
 # bundle's `style.css` and embedded in `full.html`. Sections-only since
@@ -165,9 +178,56 @@ def _chapters(record: dict, nodes_by_slug: dict) -> list:
     return chapters
 
 
-def contract_meta(record: dict, fetch_record: dict, structure_record: dict | None = None) -> dict:
+def expected_action_count(companion: dict, actions_doc: dict | None) -> int | None:
+    """How many of the document's actions say they appear in `companion`.
+
+    Only annex membership is recorded on an action (`in_annex`), so the count
+    exists only for an `annex-of-actions` companion, and only when the
+    document has an `actions.json`. Otherwise null: unknown, never 0.
+    """
+    if actions_doc is None or companion["kind"] != "annex-of-actions":
+        return None
+    return sum(1 for action in actions_doc.get("actions") or []
+               if action.get("in_annex") is True)
+
+
+def meta_companions(curated: list | None, actions_doc: dict | None) -> list:
+    """`meta.json` `companions`: the curated fields from documents.yml plus
+    the derived `expected_action_count`. No watcher fields: they change on
+    every run and would break reproducible bundles (contract §7)."""
+    return [{
+        "kind": c["kind"],
+        "title": c["title"],
+        "landing_url": c["landing_url"],
+        "status": c["status"],
+        "doc_slug": c.get("doc_slug"),
+        "evidence": c["evidence"],
+        "checked_on": c["checked_on"],
+        "expected_fields": list(c.get("expected_fields") or []),
+        "expected_action_count": expected_action_count(c, actions_doc),
+    } for c in curated or []]
+
+
+def index_companions(companions: list, check_record: dict | None) -> list:
+    """`index.json` `companions`: the `meta.json` fields plus the latest
+    check_companions result, matched on (kind, landing_url). Null watcher
+    fields when the companion was never checked (or is published)."""
+    checks = {(c["kind"], c["landing_url"]): c
+              for c in (check_record or {}).get("companions") or []}
+    out = []
+    for c in companions:
+        check = checks.get((c["kind"], c["landing_url"])) if c["status"] == "pending" else None
+        out.append({**c,
+                    "last_checked_at": (check or {}).get("last_checked_at"),
+                    "check_outcome": (check or {}).get("check_outcome")})
+    return out
+
+
+def contract_meta(record: dict, fetch_record: dict, structure_record: dict | None = None,
+                  companions: list | None = None) -> dict:
     """The bundle's `meta.json` (contract §4): the per-document record plus
-    the navigation tree. Section `file` paths are already bundle-relative."""
+    the navigation tree. Section `file` paths are already bundle-relative.
+    `companions` is the output of meta_companions()."""
     structure_record = structure_record or {}
     nodes = {n["slug"]: n for n in structure_record.get("nodes") or []}
     coverage = record["coverage"]
@@ -195,6 +255,7 @@ def contract_meta(record: dict, fetch_record: dict, structure_record: dict | Non
             "accepted_text_loss": list(coverage.get("accepted_text_loss") or []),
             "accepted_image_loss": list(coverage.get("accepted_image_loss") or []),
         },
+        "companions": list(companions or []),
     }
 
 
@@ -230,6 +291,10 @@ def index_entry(fetch_record: dict, meta: dict, bundle_rel_path: str,
         # publishes null rather than failing the whole index.
         "policy_id": fetch_record.get("policy_id"),
         "policy_role": fetch_record.get("policy_role"),
+        # The companions exactly as this bundle's meta.json has them. Cached
+        # in output.json so a resumed run can tell when they changed;
+        # _write_index_json adds the watcher fields.
+        "companions": meta.get("companions", []),
     }
 
 
@@ -450,6 +515,23 @@ def _index_by_doc(path: Path) -> dict:
             if "doc_slug" in record}
 
 
+def _load_actions(steps_dir: Path, slugs: list) -> dict:
+    """doc_slug -> parsed actions.json, for documents that have one.
+
+    `actions.json` is built per document before packing by the
+    `ACTIONS_STEP` step (change publish-climate-action-plan-chapter-actions,
+    design D7). Until that step exists no document has one, and every
+    companion's `expected_action_count` is null. An unreadable file is an
+    error, never silently treated as "no actions".
+    """
+    found = {}
+    for slug in slugs:
+        path = Path(steps_dir) / ACTIONS_STEP / slug / "actions.json"
+        if path.is_file():
+            found[slug] = read_json(path)
+    return found
+
+
 def _error_dict(error_type: str, message: str, context: dict) -> dict:
     # The keys lib.file_utils.append_error keeps; any others are dropped.
     return {"step": STEP_NAME, "error_type": error_type, "error_message": message,
@@ -587,7 +669,8 @@ def _check_slug_set(meta: dict, public_root: Path, *, allow_slug_changes: bool) 
 
 def _write_document(record: dict, fetch_record: dict, structure_record: dict | None,
                     assemble_dir: Path, public_root: Path,
-                    allow_slug_changes: bool = False) -> dict:
+                    allow_slug_changes: bool = False,
+                    companions: list | None = None) -> dict:
     """Build and write one document's bundle + loose files. Returns the
     index.json entry. Raises on any problem — the caller isolates failures
     per document. Raises SlugSetChangedError before writing anything when
@@ -599,7 +682,7 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
     if not bundle_root.is_relative_to(assemble_dir.resolve()):
         raise ValueError(f"bundle_dir escapes the assemble_html step: {record['bundle_dir']!r}")
 
-    meta = contract_meta(record, fetch_record, structure_record)
+    meta = contract_meta(record, fetch_record, structure_record, companions)
     _check_slug_set(meta, public_root, allow_slug_changes=allow_slug_changes)
 
     section_bodies = {}
@@ -694,9 +777,14 @@ def _blocking_message(record: dict) -> str:
 
 def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
            step_dir, public_root, writer, doc_slug=None, verbose=False,
-           allow_slug_changes=False):
+           allow_slug_changes=False, companions_by_doc=None, checks_by_doc=None,
+           actions_by_doc=None):
     """Pack every publishable document into a bundle and (re)write
-    `public/documents/index.json` from the full accumulated result set."""
+    `public/documents/index.json` from the full accumulated result set.
+
+    `companions_by_doc` is each document's curated `companions` from
+    documents.yml, `checks_by_doc` the check_companions records and
+    `actions_by_doc` each document's parsed `actions.json` (absent: none)."""
     step_dir = Path(step_dir)
     assemble_dir = Path(assemble_dir)
     public_root = Path(public_root)
@@ -715,6 +803,22 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     documents = records
     if doc_slug is not None:
         documents = [r for r in documents if r["doc_slug"] == doc_slug]
+
+    # What each document's meta.json `companions` should be. A resumed run
+    # skips documents already published, and fetch_pdfs (also resumable) may
+    # not have re-read documents.yml, so compare against the cached entry and
+    # rebuild any in-scope document whose companions changed (D3, task 3.1).
+    actions_by_doc = actions_by_doc or {}
+    wanted = {r["doc_slug"]: meta_companions((companions_by_doc or {}).get(r["doc_slug"]),
+                                             actions_by_doc.get(r["doc_slug"]))
+              for r in records}
+    in_scope = {r["doc_slug"] for r in documents}
+    stale = {r["doc_slug"] for r in writer.results
+             if r.get("status") == "published" and r["doc_slug"] in in_scope
+             and r.get("companions") != wanted[r["doc_slug"]]}
+    if stale:
+        writer.results = [r for r in writer.results if r.get("doc_slug") not in stale]
+        writer.processed_keys -= stale
 
     for record in documents:
         slug = record["doc_slug"]
@@ -770,7 +874,8 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
         try:
             entry = _write_document(record, fetch_record, structures_by_doc.get(slug),
                                     assemble_dir, public_root,
-                                    allow_slug_changes=allow_slug_changes)
+                                    allow_slug_changes=allow_slug_changes,
+                                    companions=wanted[slug])
         except SlugSetChangedError as e:
             # Design D8: the existing published directory stays untouched.
             # Recording the document as failed (not merely unprocessed) keeps
@@ -802,7 +907,7 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     # Backstop for what this run wrote.
     verify_index()
 
-    _write_index_json(writer.results, public_root)
+    _write_index_json(writer.results, public_root, wanted, checks_by_doc or {})
 
     # General orphan-prune (contract §3, "never half-published"): remove any
     # public_root subdirectory that isn't a slug in the index we just wrote.
@@ -811,7 +916,24 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     _prune_orphaned_doc_dirs(public_root, valid_slugs, step_dir)
 
 
-def _write_index_json(results: list, public_root: Path) -> None:
+def _write_index_json(results: list, public_root: Path, companions_by_doc: dict | None = None,
+                      checks_by_doc: dict | None = None) -> None:
+    """Write index.json and index.html. Every entry's `companions` is
+    overlaid here, not cached, so the latest check shows even when no bundle
+    was rebuilt (design D3). A published entry keeps the companions its
+    meta.json has; a failed entry (no bundle) takes them from documents.yml,
+    so a held document still lists a pending annex."""
+    companions_by_doc = companions_by_doc or {}
+    checks_by_doc = checks_by_doc or {}
+
+    def entry(r):
+        out = {k: v for k, v in r.items() if k != "status"}
+        slug = r["doc_slug"]
+        base = (r["companions"] if r["status"] == "published" and "companions" in r
+                else companions_by_doc.get(slug, []))
+        out["companions"] = index_companions(base, checks_by_doc.get(slug))
+        return out
+
     published = sorted((r for r in results if r["status"] == "published"),
                        key=lambda r: r["doc_slug"])
     failed = sorted((r for r in results if r["status"] == "failed"),
@@ -819,8 +941,8 @@ def _write_index_json(results: list, public_root: Path) -> None:
     index = {
         "version": CONTRACT_VERSION,
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "documents": [{k: v for k, v in r.items() if k != "status"} for r in published],
-        "failed": [{k: v for k, v in r.items() if k != "status"} for r in failed],
+        "documents": [entry(r) for r in published],
+        "failed": [entry(r) for r in failed],
     }
     public_root.mkdir(parents=True, exist_ok=True)
     write_json(public_root / "index.json", index)
@@ -860,6 +982,12 @@ def main():
     steps_dir = assemble_dir.parent
     structures_by_doc = _index_by_doc(steps_dir / "detect_structure" / "output.json")
     fetched_by_doc = _index_by_doc(steps_dir / "fetch_pdfs" / "output.json")
+    # Companions come straight from documents.yml (not the fetch record), so
+    # an edit reaches meta.json without a forced re-fetch; check results come
+    # from check_companions, which runs just before this step.
+    companions_by_doc = {d["doc_slug"]: d["companions"] or [] for d in load_documents()}
+    checks_by_doc = _index_by_doc(steps_dir / "check_companions" / "output.json")
+    actions_by_doc = _load_actions(steps_dir, [r["doc_slug"] for r in records])
 
     public_root = args.public_root or (step_dir.parents[3] / "public" / "documents")
 
@@ -880,7 +1008,9 @@ def main():
     try:
         process(records, fetched_by_doc, structures_by_doc, assemble_dir,
                 step_dir, public_root, writer, doc_slug=args.doc, verbose=args.verbose,
-                allow_slug_changes=args.allow_slug_changes)
+                allow_slug_changes=args.allow_slug_changes,
+                companions_by_doc=companions_by_doc, checks_by_doc=checks_by_doc,
+                actions_by_doc=actions_by_doc)
     except PublishGuardError as e:
         # process() has already appended these to errors.json.
         _exit_refused(e.errors)

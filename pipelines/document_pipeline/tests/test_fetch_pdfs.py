@@ -89,6 +89,18 @@ def test_doc_metadata_carries_role_and_report_fields():
     assert meta["reports_on"] == "a-plan"
     assert meta["expected_status_counts"] == {"Complete": 58}
     assert meta["expected_action_count"] is None
+    assert meta["companions"] is None
+
+
+def test_doc_metadata_carries_companions():
+    companions = [{"kind": "annex-of-actions", "title": "Annex", "status": "pending",
+                   "landing_url": "https://example.ie/p/", "doc_slug": None,
+                   "evidence": "see the Annex", "checked_on": "2026-12-17",
+                   "expected_fields": []}]
+    meta = _doc_metadata({"doc_slug": "a", "policy_id": "p", "policy_role": "action-plan",
+                          "title": "A", "url": "https://example.ie/a.pdf",
+                          "companions": companions})
+    assert meta["companions"] == companions
 
 
 def test_doc_metadata_defaults_role_to_plan_when_absent():
