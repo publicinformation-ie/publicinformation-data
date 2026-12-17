@@ -1,0 +1,3 @@
+# State of Play
+
+For the actions and targets set out in this Climate Action plan to achieve the Government's sectoral emissions ceilings, key cross-cutting policies at national level will provide a broad, supportive, national policy framework to promote the transition to a climate neutral society. Government policies on taxation, expenditure, sustainable finance, spatial planning, digital transformation, and the bioeconomy provide an important enabling framework for individual, household, community, and company-level climate action. These policies also act as enablers for a wide range of other Government policies and activities within individual sectors.

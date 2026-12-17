@@ -2,11 +2,11 @@
 
 Source: https://assets.gov.ie/static/documents/7fcc6188/Climate\_Action\_Plan\_2025\_Q2\_and\_Q3\_Progress\_Report\_.pdf
 
-## 251016 Front Cover
+## Front Matter
 
-### 251016 Front Cover
+### Front Matter
 
-*Pages 1–1*
+*Pages 1–2*
 
 ![](assets/p001-f01.webp)
 ![](assets/p001-f02.webp)
@@ -17,7 +17,20 @@ Q2 & Q3 Progress Report
 
 ![](assets/p001-f03.webp)
 
-## 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
+##### **Table of Contents**
+
+| 1 | Executive Summary | 3 |
+| --- | --- | --- |
+|  | 1.1 Climate change news and activity in Q2 and Q3 2025 | 5 |
+| 2 | Agriculture | 7 |
+| 3 | Transport | 10 |
+| 4 | Electricity | 13 |
+| 5 | Buildings | 17 |
+| 6 | Industry | 20 |
+| 7 | Land Use, Land Use Change and Forestry | 22 |
+| 8 | Cross-cutting actions | 26 |
+
+## Executive Summary
 
 ### Executive Summary
 
@@ -110,26 +123,11 @@ In September, the Taoiseach along with Minister O'Brien established an Offshore 
 
 Green investment momentum continued, with the Ireland Strategic Investment Fund (ISIF) pledging over €160 million to climate technology businesses. Operating under the NTMA, ISIF has earmarked €1 billion for a second climate action fund to be allocated over the next four years, targeting emissions reduction, renewable energy, and carbon capture.
 
-### 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
-
-*Pages 2–2*
-
-#### **Table of Contents**
-
-| 1 | Executive Summary | 3 |
-| --- | --- | --- |
-|  | 1.1 Climate change news and activity in Q2 and Q3 2025 | 5 |
-| 2 | Agriculture | 7 |
-| 3 | Transport | 10 |
-| 4 | Electricity | 13 |
-| 5 | Buildings | 17 |
-| 6 | Industry | 20 |
-| 7 | Land Use, Land Use Change and Forestry | 22 |
-| 8 | Cross-cutting actions | 26 |
+## Agriculture
 
 ### Agriculture
 
-*Pages 7–7*
+*Pages 7–9*
 
 Agriculture was responsible for 35% of national emissions in 2023 and the provisional emissions for 2024 are also 35% (including LULUCF), making it the largest GHG emitting sector in Ireland. This excludes additional agriculture-related emissions from grasslands used for farming, which are accounted for within LULUCF. In 2023, agricultural emissions decreased to 20.7 MtCO2eq, driven by reductions in fertiliser use, liming and decreased milk production.
 
@@ -145,12 +143,6 @@ The EPA projects agricultural emissions will vary; they could rise by 1% under e
 By the end of Q3, a total tillage crop area of 335,266 hectares had been reached, 24,734 hectares short of the 2025 target of 360,000 hectares. Organic farming also reached 248,000 hectares, with a 2025 target of 250,000.
 
 ![](assets/p007-f03.webp)
-
-## 251211 Q2Q3 Climate Action Plan Infographics v3
-
-### 251211 Q2Q3 Climate Action Plan Infographics v3
-
-*Pages 8–8*
 
 #### **Making Family Farms** **More Sustainable**
 
@@ -183,11 +175,23 @@ Implementation of the Lisheen Bioeconomy Scaleup Initiative and the Circular Bio
 
 ![](assets/p008-f03.webp)
 
-## 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
+##### Delayed CAP24 Action AG/24/26
+
+##### Development of ecosystem services through the creation of a carbon farming framework
+
+A carbon farming framework is a structured approach to managing agricultural or land use practices in a way that captures and stores carbon (carbon sequestration) or reduces GHG emissions. It provides guidelines, methodologies, verification standards, and incentive structures for farmers and landowners to participate in carbon markets or climate mitigation programs.
+
+DAFM is working on an advanced draft of the key principles required for the development of Carbon farming and this will be published for consultation shortly. This consultation will seek stakeholder views to inform how the Framework established under the Carbon Removals and Carbon Farming Regulation ((EU) 2024/3012) is customised to an Irish context through a highlevel online survey.
+
+There is a need to move ahead and establish a national carbon farming framework through a suite of carbon farming measures that complements the environmental activity within the Common Agricultural Policy (CAP) Strategic Plan for Ireland (2023-2027) and that is cognisant of the trajectory and requirements at EU level. Once this process is finished, it will feed into the development of a National Carbon Farming Framework anticipated for delivery in 2026.
+
+![](assets/p009-f01.webp)
+
+## Transport
 
 ### Transport
 
-*Pages 10–10*
+*Pages 10–12*
 
 In 2023, Transport was responsible for 20% of total greenhouse gas emissions in Ireland and the provisional emissions for 2024 are also 20% (inclusive of LULUCF). The emissions from this sector are the second biggest (after Agriculture) and have experienced the largest increase of all sectors since 1990. As shown in Figure 4, the measures implemented, and the speed at which this takes place, will determine the rate at which transport emissions decline by 2030 (between 9.7 and 11.2 Mt CO2 eq. according to EPA projections).
 
@@ -205,29 +209,6 @@ In 2024, the 16% increase in biofuel use accounted for the majority of this emis
 By the end of Q3, the total number of EVs registered was 196,616, surpassing the 2025 target of 195,000 EVs.
 
 ![](assets/p010-f03.webp)
-
-### 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
-
-*Pages 9–9*
-
-#### Delayed CAP24 Action AG/24/26
-
-#### Development of ecosystem services through the creation of a carbon farming framework
-
-A carbon farming framework is a structured approach to managing agricultural or land use practices in a way that captures and stores carbon (carbon sequestration) or reduces GHG emissions. It provides guidelines, methodologies, verification standards, and incentive structures for farmers and landowners to participate in carbon markets or climate mitigation programs.
-
-DAFM is working on an advanced draft of the key principles required for the development of Carbon farming and this will be published for consultation shortly. This consultation will seek stakeholder views to inform how the Framework established under the Carbon Removals and Carbon Farming Regulation ((EU) 2024/3012) is customised to an Irish context through a highlevel online survey.
-
-There is a need to move ahead and establish a national carbon farming framework through a suite of carbon farming measures that complements the environmental activity within the Common Agricultural Policy (CAP) Strategic Plan for Ireland (2023-2027) and that is cognisant of the trajectory and requirements at EU level. Once this process is finished, it will feed into the development of a National Carbon Farming Framework anticipated for delivery in 2026.
-
-![](assets/p009-f01.webp)
-
-## 251211 Q2Q3 Climate Action Plan Infographics v3
-
-### 251211 Q2Q3 Climate Action Plan Infographics v3
-
-*Pages 11–11*
-
 ![](assets/p011-f01.webp)
 
 Q1
@@ -262,11 +243,24 @@ Local Authority EV Strategies published with rollout of charging infrastructure
 
 ![](assets/p011-f02.webp)
 
-## 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
+#### Completed CAP24 Action TR/24/18(TF)
+
+Rollout of expanded Regional Bike sharing schemes in Limerick, Cork, Waterford and Galway, including enhanced e-bike provision
+
+Shared mobility holds enormous potential for a genuinely new approach to transport – a people-centred approach that offers many different options for a range of everyday journeys. Action TR/24/18(TF) seeks to expand the availability of shared bike options in the cities of Cork, Limerick, Galway and Waterford through the launch of a new electric bike trial and the provision of additional bike-sharing stations in Cork and Limerick, with a view to further expansion across all four cities if the initial trials were successful.
+
+The e-bike trial commenced with the introduction of 100 e-bikes to Cork in March 2025. Also in Cork, a new fixed docking station was installed at County Hall, with a 'station-lite' concept trialled at Marina Promenade. This latter concept entailed the installation of a mobile docking station to align with events taking place in the city, allowing for the fleet to be distributed more flexibly in line with demand. Limerick also benefitted from new docking stations at Sexton Street and at the University.
+
+The popularity of the TFI Regional Bike scheme has been growing steadily in recent years, with 223,000 trips made in 2024, a 23% increase compared to 2023. This growth has accelerated in 2025, with a 51% increase in the first five months of the year in comparison to the same period in 2024, with Cork and Limerick performing particularly strongly. Following the success of the initial rollout of the e-bikes in Cork, a further 400 are due to be put into operation across all four cities later this year.
+
+![](assets/p012-f01.webp)
+![](assets/p012-f02.webp)
+
+## Electricity
 
 ### Electricity
 
-*Pages 13–13*
+*Pages 13–16*
 
 Energy industries (primarily electricity generation) accounted for 13% of national emissions in 2023 and the provisional emissions for 2024 are at 12% (including LULUCF). Increases in renewable electricity (e.g. wind and solar) and reductions in coal, oil, and peat use drive emissions reduction in the sector. Electricity emissions decreased by 26.2% from 2018 to 2023 due to the increasing share of renewable generation and net electricity imports. In 2024, renewables accounted for c.40% of electricity generation in Ireland.
 
@@ -282,30 +276,6 @@ In the Electricity sector, with 85.3% of the carbon budget 1 already used, a 15.
 As of November 2024, onshore wind capacity was 4,934 MW, approximately 82% of the 6GW 2025 target. The share of renewable energy reached 40.1%, with a 2025 target of 50%.
 
 ![](assets/p013-f03.webp)
-
-### 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
-
-*Pages 12–12*
-
-#### Completed CAP24 Action TR/24/18(TF)
-
-Rollout of expanded Regional Bike sharing schemes in Limerick, Cork, Waterford and Galway, including enhanced e-bike provision
-
-Shared mobility holds enormous potential for a genuinely new approach to transport – a people-centred approach that offers many different options for a range of everyday journeys. Action TR/24/18(TF) seeks to expand the availability of shared bike options in the cities of Cork, Limerick, Galway and Waterford through the launch of a new electric bike trial and the provision of additional bike-sharing stations in Cork and Limerick, with a view to further expansion across all four cities if the initial trials were successful.
-
-The e-bike trial commenced with the introduction of 100 e-bikes to Cork in March 2025. Also in Cork, a new fixed docking station was installed at County Hall, with a 'station-lite' concept trialled at Marina Promenade. This latter concept entailed the installation of a mobile docking station to align with events taking place in the city, allowing for the fleet to be distributed more flexibly in line with demand. Limerick also benefitted from new docking stations at Sexton Street and at the University.
-
-The popularity of the TFI Regional Bike scheme has been growing steadily in recent years, with 223,000 trips made in 2024, a 23% increase compared to 2023. This growth has accelerated in 2025, with a 51% increase in the first five months of the year in comparison to the same period in 2024, with Cork and Limerick performing particularly strongly. Following the success of the initial rollout of the e-bikes in Cork, a further 400 are due to be put into operation across all four cities later this year.
-
-![](assets/p012-f01.webp)
-![](assets/p012-f02.webp)
-
-## 251211 Q2Q3 Climate Action Plan Infographics v3
-
-### 251211 Q2Q3 Climate Action Plan Infographics v3
-
-*Pages 14–14*
-
 ![](assets/p014-f01.webp)
 
 Q1
@@ -338,35 +308,6 @@ All onshore and offshore RESS 2025 auctions completed and future RESS auction ca
 
 Develop consumer-led flexible demand processes
 
-## 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
-
-### Buildings
-
-*Pages 17–17*
-
-In total, 11% of Ireland's emissions in 2023 (including LULUCF) came from Buildings (mostly residential buildings) and the provisional emissions for 2024 are at 10.4%. Ireland is progressing with a major transformation of its building stock, including plans to retrofit 500,000 homes by 2030, roll out large-scale district heating in densely populated urban areas, and enhance energy performance standards for commercial buildings.
-
-![Figure 7: Buildings sector emissions share in 2023](assets/p017-f01.webp)
-![Figure 8: Gap to Target - Buildings](assets/p017-f02.webp)
-
-The provisional emissions for 2024 indicate that emissions from the Residential sector amounted to 5.61 million tonnes of CO₂ equivalent (Mt CO₂eq), representing an increase of 4.9% (0.26 Mt CO₂eq) compared to 2023.
-
-scenarios, respectively.
-
-Ireland's Final Greenhouse Gas Emissions 2023 highlight reductions in emissions driven by high fuel prices, regulation, and a milder winter. Coal use reduced by 22%, peat by 13%, oil by 0.3% and natural gas by 14%. EPA projections indicate that the sector will emit between 6.4 to 7.1 Mt CO2 eq. by 2030 under WAM and WEM
-
-Actions due for completion in Q2 and Q3 focused on key strategies to reduce emissions, such as improving building standards and decarbonising public sector building stock. A report on an embodied carbon methodology and structures to reduce carbon in construction materials was completed in Q3 (see annex).
-
-In 2024, all fossil fuels used for household space and water heating saw increases except peat, which decreased by 8.6%. Coal usage rose by 6.6%, kerosene by 8.5% and natural gas by 3.3%.
-
-By the end of Q3, 76,871 retrofits to B2 were completed, achieving 64% of the 2025 target. Additionally, 17,324 heat pumps were installed, with a target of 45,000 by 2025.
-
-![](assets/p017-f03.webp)
-
-### 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
-
-*Pages 15–16*
-
 #### **Completed CAP23 Action - EL/23/2**
 
 #### Publish the Renewable Electricity Spatial Policy Framework
@@ -394,12 +335,30 @@ Approved by Government in July 2025, the policy framework was informed by a 2023
 
 ![](assets/p016-f01.webp)
 
-## 251211 Q2Q3 Climate Action Plan Infographics v3
+## Buildings
 
-### 251211 Q2Q3 Climate Action Plan Infographics v3
+### Buildings
 
-*Pages 18–18*
+*Pages 17–19*
 
+In total, 11% of Ireland's emissions in 2023 (including LULUCF) came from Buildings (mostly residential buildings) and the provisional emissions for 2024 are at 10.4%. Ireland is progressing with a major transformation of its building stock, including plans to retrofit 500,000 homes by 2030, roll out large-scale district heating in densely populated urban areas, and enhance energy performance standards for commercial buildings.
+
+![Figure 7: Buildings sector emissions share in 2023](assets/p017-f01.webp)
+![Figure 8: Gap to Target - Buildings](assets/p017-f02.webp)
+
+The provisional emissions for 2024 indicate that emissions from the Residential sector amounted to 5.61 million tonnes of CO₂ equivalent (Mt CO₂eq), representing an increase of 4.9% (0.26 Mt CO₂eq) compared to 2023.
+
+scenarios, respectively.
+
+Ireland's Final Greenhouse Gas Emissions 2023 highlight reductions in emissions driven by high fuel prices, regulation, and a milder winter. Coal use reduced by 22%, peat by 13%, oil by 0.3% and natural gas by 14%. EPA projections indicate that the sector will emit between 6.4 to 7.1 Mt CO2 eq. by 2030 under WAM and WEM
+
+Actions due for completion in Q2 and Q3 focused on key strategies to reduce emissions, such as improving building standards and decarbonising public sector building stock. A report on an embodied carbon methodology and structures to reduce carbon in construction materials was completed in Q3 (see annex).
+
+In 2024, all fossil fuels used for household space and water heating saw increases except peat, which decreased by 8.6%. Coal usage rose by 6.6%, kerosene by 8.5% and natural gas by 3.3%.
+
+By the end of Q3, 76,871 retrofits to B2 were completed, achieving 64% of the 2025 target. Additionally, 17,324 heat pumps were installed, with a target of 45,000 by 2025.
+
+![](assets/p017-f03.webp)
 ![](assets/p018-f01.webp)
 
 #### **Legacy Actions** Q1
@@ -433,11 +392,19 @@ Develop first draft of National Building Renovation Plan in line with Energy Per
 ![](assets/p018-f02.webp)
 ![](assets/p018-f03.webp)
 
-## 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
+##### Completed CAP24 Action BE/24/1
+
+Development of regulations and Dwelling Energy Assessment Procedure (DEAP) to effectively ban fossil fuel boilers in new dwellings and those undergoing major renovation where practical
+
+Nearly Zero Energy Buildings (NZEB) standard was introduced in Part L of the Building Regulations in 2019. By end of 2024, all new dwellings were designed and constructed to NZEB standard. As a result, in 2025, 98% of new dwellings built in Ireland are now using electricity as main space heating fuel, i.e. mostly Air Source Heat Pumps. Fossil fuel boilers have effectively been banned in new dwellings. The effective ban of the use of fossil fuel boilers in new homes in Ireland is fully completed for new dwellings. The public consultation on major renovations for dwellings closed in February 2025. Work on the development of the regulations is continuing.
+
+![](assets/p019-f01.webp)
+
+## Industry
 
 ### Industry
 
-*Pages 20–20*
+*Pages 20–21*
 
 Industrial emissions accounted for 11% of Ireland's total emissions in 2023 (including LULUCF) and the provisional emissions for 2024 are also at 11%. Manufacturing combustion and industrial processes are the key emission sources. Industry emissions are largely affected by cement production in Ireland, which in turn can be impacted by economic cycles.
 
@@ -455,24 +422,6 @@ Emissions from the Manufacturing Combustion sector decreased slightly by 0.3%, o
 By the end 2024 the fossil fuel share of energy demand was 63.7%, short of the 2025 target of 45%.
 
 Emissions from the cement sector also declined, with total emissions from both
-
-### 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
-
-*Pages 19–19*
-
-#### Completed CAP24 Action BE/24/1
-
-Development of regulations and Dwelling Energy Assessment Procedure (DEAP) to effectively ban fossil fuel boilers in new dwellings and those undergoing major renovation where practical
-
-Nearly Zero Energy Buildings (NZEB) standard was introduced in Part L of the Building Regulations in 2019. By end of 2024, all new dwellings were designed and constructed to NZEB standard. As a result, in 2025, 98% of new dwellings built in Ireland are now using electricity as main space heating fuel, i.e. mostly Air Source Heat Pumps. Fossil fuel boilers have effectively been banned in new dwellings. The effective ban of the use of fossil fuel boilers in new homes in Ireland is fully completed for new dwellings. The public consultation on major renovations for dwellings closed in February 2025. Work on the development of the regulations is continuing.
-
-![](assets/p019-f01.webp)
-
-## 251211 Q2Q3 Climate Action Plan Infographics v3
-
-### 251211 Q2Q3 Climate Action Plan Infographics v3
-
-*Pages 21–21*
 
 ![](assets/p021-f01.webp)
 
@@ -512,11 +461,11 @@ Publish annual spending by enterprise agencies on client decarbonisation project
 
 Publish a report on work of the Carbon Capture Utilisation and Storage Taskforce
 
-## 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
+## Land Use, Land Use Change and Forestry
 
-### Land Use, Land Use Change and Forestry (LULUCF)
+### Land Use, Land Use Change and Forestry
 
-*Pages 22–22*
+*Pages 22–25*
 
 The EPA report Ireland's Final Greenhouse Gas Emissions noted that emissions from land use were 3.87 Mt CO2 eq. in 2023, and the provisional emissions for 2024 indicate that the sector accounts for 6.8% of Ireland's total emissions (including LULUCF). The LULUCF sector has been an emissions source in Ireland since 1990. It has a challenging future profile for emissions generation due to the ageing profile of existing trees, continued low planting rates and large areas of drained emissive peat soils used for farming, forestry and peat extraction.
 
@@ -532,12 +481,6 @@ The revised Annex III of the LULUCF Regulation (2023) sets out Member State LULU
 By the end of Q3, 2,266 hectares of afforestation had been achieved, short of the 2025 target of 8,000 hectares annually. 29,810 hectares of peatlands had been rehabilitated, nearing the 2025 target of 33,000 hectares.
 
 ![](assets/p022-f03.webp)
-
-## 251211 Q2Q3 Climate Action Plan Infographics v3
-
-### 251211 Q2Q3 Climate Action Plan Infographics v3
-
-*Pages 23–23*
 
 #### **Changing Our Land Use**
 
@@ -569,11 +512,37 @@ Support the restoration and rehabilitation of degraded peatlands
 
 Publish Coillte's Land-Use Strategic Implementation Plan
 
-## 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
+##### Delayed CAP25 Action **LU/25/1**
+
+##### Publish report of Phase 2 of the Land Use Review
+
+Under LU/25/1, the final report of the Phase 2 of the Land Use Review has been written and submitted to Ministers, with publication due pending the report going to government. Phase 2 of Ireland's Land Use Review aims to optimise land use across multiple government objectives, including improving socio-economic, climate, biodiversity, and water quality outcomes, by building on Phase 1's evidence base to identify and assess conflicting land use commitments and to develop potential policies and measures. Phase 2 of the report will help inform and support policymakers and landowners in their decisions for future land use.
+
+##### Completed CAP25 Action **LU/25/4**
+
+Raise awareness among forest owners of the impact of timing when deciding to fell their forest.
+
+The Felling Decision Tool provides financial information on the impact of timing for felling forests. The tool will help inform landowners on how to maximise their return on investment in forestry while also helping to maintain these forest carbon sinks for a longer period. The tool assists forest owners in making informed management decisions, helping assess timber revenues over a forest cycle and weigh risks of early felling versus potential further windblow damage in the context of storms.
+
+The Felling Decision Tool was promoted across a range of media to reach forest owners, including an online information note, a press release in the context of storm events, a circular to Registered Foresters and stakeholders, a YouTube video and direct engagement with forest owners at the Ploughing Championship.
+
+Ongoing promotion continued into October with direct engagement at Ireland's Woodland Show .and the Teagasc Let's Talk Trees Meetings.
+
+![](assets/p024-f01.webp)
+
+##### Completed CAP24 Action **LU/24/4**
+
+Review the proposed measures detailed in the Teagasc MACC to determine which actions are possible to deliver sustainably across all land use types
+
+The Teagasc Marginal Abatement Cost Curve (MACC) identifies measures like reducing nitrogen (N) fertiliser use, adopting clover and mixed species swards (MSS), using feed additives and improved Economic Breeding Index (EBI) for dairy, reducing finishing age, and increasing afforestation and agro-forestry. Under LU/24/4, an internal paper has been prepared and presented to the Climate Action Management Board within DAFM. This paper includes costings and recommendations; and the inclusion of updated forest Carbon Budget Modelling figures to supplement the updated mapping to 2030 targets. In addition, the LULUCF Organic Soil Flexibility has been finalised (July 1) and provides a mechanism to close the remaining gap to target. The paper and its recommendations will guide future work and in CAP 2026 preparation.
+
+![](assets/p025-f01.webp)
+
+## Cross-cutting actions
 
 ### Cross-cutting actions
 
-*Pages 26–26*
+*Pages 26–29*
 
 Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Several Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all crosscutting actions due for reporting is at Appendix 1.
 
@@ -586,43 +555,6 @@ Earlier this year, the EPA published the first National Climate Change Risk Asse
 The CCAC's Annual Review on Preparing for Ireland's Changing Climate emphasised the urgency of implementing adaptation measures. It made key recommendations, including ensuring permanent climate action roles in local authorities, establishing the Extreme Weather Assistance Scheme before the 2025/26 storm season, and ensuring clearly defined resilience outcomes in Sectoral Adaptation Plans. Progress has been made in this area with ten Sectoral Adaptation Plans covering thirteen sectoral areas developed in Q3, and Government approval is anticipated in Q4.
 
 ![](assets/p026-f01.webp)
-
-### 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
-
-*Pages 24–25*
-
-#### Delayed CAP25 Action **LU/25/1**
-
-#### Publish report of Phase 2 of the Land Use Review
-
-Under LU/25/1, the final report of the Phase 2 of the Land Use Review has been written and submitted to Ministers, with publication due pending the report going to government. Phase 2 of Ireland's Land Use Review aims to optimise land use across multiple government objectives, including improving socio-economic, climate, biodiversity, and water quality outcomes, by building on Phase 1's evidence base to identify and assess conflicting land use commitments and to develop potential policies and measures. Phase 2 of the report will help inform and support policymakers and landowners in their decisions for future land use.
-
-#### Completed CAP25 Action **LU/25/4**
-
-Raise awareness among forest owners of the impact of timing when deciding to fell their forest.
-
-The Felling Decision Tool provides financial information on the impact of timing for felling forests. The tool will help inform landowners on how to maximise their return on investment in forestry while also helping to maintain these forest carbon sinks for a longer period. The tool assists forest owners in making informed management decisions, helping assess timber revenues over a forest cycle and weigh risks of early felling versus potential further windblow damage in the context of storms.
-
-The Felling Decision Tool was promoted across a range of media to reach forest owners, including an online information note, a press release in the context of storm events, a circular to Registered Foresters and stakeholders, a YouTube video and direct engagement with forest owners at the Ploughing Championship.
-
-Ongoing promotion continued into October with direct engagement at Ireland's Woodland Show .and the Teagasc Let's Talk Trees Meetings.
-
-![](assets/p024-f01.webp)
-
-#### Completed CAP24 Action **LU/24/4**
-
-Review the proposed measures detailed in the Teagasc MACC to determine which actions are possible to deliver sustainably across all land use types
-
-The Teagasc Marginal Abatement Cost Curve (MACC) identifies measures like reducing nitrogen (N) fertiliser use, adopting clover and mixed species swards (MSS), using feed additives and improved Economic Breeding Index (EBI) for dairy, reducing finishing age, and increasing afforestation and agro-forestry. Under LU/24/4, an internal paper has been prepared and presented to the Climate Action Management Board within DAFM. This paper includes costings and recommendations; and the inclusion of updated forest Carbon Budget Modelling figures to supplement the updated mapping to 2030 targets. In addition, the LULUCF Organic Soil Flexibility has been finalised (July 1) and provides a mechanism to close the remaining gap to target. The paper and its recommendations will guide future work and in CAP 2026 preparation.
-
-![](assets/p025-f01.webp)
-
-## 251103 Cross Cutting Infographic Q2Q3 v1
-
-### 251103 Cross Cutting Infographic Q2Q3 v1
-
-*Pages 27–27*
-
 ![](assets/p027-f01.webp)
 
 #### **Legacy Actions**
@@ -660,15 +592,9 @@ Delayed
 
 ![](assets/p027-f03.webp)
 
-## 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
+##### Completed CAP25 Action JT/25/3
 
-### 251211 CAP25 Q2 Q3 Progress Report DRAFT\_cór v2
-
-*Pages 28–29*
-
-#### Completed CAP25 Action JT/25/3
-
-#### Establish the Skillnet Ireland Offshore Wind Skills Development Programme
+##### Establish the Skillnet Ireland Offshore Wind Skills Development Programme
 
 Under JT/25/3, the Skillnet Offshore Wind Academy (SOWA) was expanded with new education pathways focusing on priority roles aligned with Ireland's development stages of offshore wind. SOWA is a flagship initiative between Skillnet Ireland and Wind Energy Ireland, designed to accelerate Ireland's transition to a green economy by addressing critical skills gaps that exist in the rapidly growing offshore wind sector.
 

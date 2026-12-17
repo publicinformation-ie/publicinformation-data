@@ -165,7 +165,7 @@ Under this new Plan, the Leadership Group's oversight function will continue, an
 | 12. Establish a pathway to support commercial bus operators to transition to a 100% wheelchair accessible and low/zero emission fleet. | NTA | DoT | Q4 2026 | Pathway identified and decision taken on a potential support scheme. | Q2 2026 – Finalise options and produce recommendations. |
 | 13. Commence rollout of 95 new battery-electric DART+ carriages. | IÉ | DoT, NTA | Q2 2027 |  | Q3 2026 - Application to EU Agency for Railways for approval for new train fleet. |
 
-### Goal 3: Expand availability of sustainable mobility in metropolitan areas.
+### Goal 3: Expand availability of sustainable mobility in metropolitan areas
 
 *Pages 13–16*
 
@@ -197,7 +197,7 @@ Under this new Plan, the Leadership Group's oversight function will continue, an
 | 28. Commence construction of Luas Finglas, subject to Enforceable Railway Order. | NTA | DoT | 2029 | Construction of Luas Finglas commenced. | Q4 2027 – Commence main construction contract procurements. |
 | 29. Implement consistent, evenly spaced, clock faced timetables on Intercity and Commuter Rail Services outside of Peak Periods throughout the week. | NTA | DoT | 2029 | Revised rail timetables driven by demand and travel patterns. | Annual timetable revisions in line with operating requirements. |
 
-### Goal 4: Expand availability of sustainable mobility in regional and rural areas.
+### Goal 4: Expand availability of sustainable mobility in regional and rural areas
 
 *Pages 17–19*
 
@@ -221,7 +221,7 @@ Under this new Plan, the Leadership Group's oversight function will continue, an
 | 39. Extend programme of improved town bus services to towns across Ireland. | NTA | DoT | 2030 | Town services introduced or improved in Naas, Newbridge, Mullingar, Ennis and Tullamore. Existing services enhanced and expanded to meet rising demand. | Q1 2026 - Mullingar Town Service implemented. Q4 2026 - Ennis Town Service implemented, subject to funding and resources. |
 | 40. Continue bus stop and bus shelter programme for regional and rural services. | NTA | DoT | Annual | Deliver at least 150 additional bus shelters per year. | Q4 2026 – Deliver at least 150 additional bus shelters. Q4 2027 – Deliver at least 150 additional bus shelters. |
 
-### Goal 5: Encourage people to choose sustainable mobility over the private car.
+### Goal 5: Encourage people to choose sustainable mobility over the private car
 
 *Pages 20–31*
 
@@ -301,7 +301,7 @@ Under this new Plan, the Leadership Group's oversight function will continue, an
 | --- | --- | --- | --- | --- | --- |
 | 72. Assess need for increased capacity-building and access to necessary specialist skills in support of sustainable mobility delivery. | SMP Leadership Group | NTA, CCMA, LGMA, LAs, LASTNG, Academic sector | 2028 | Assessment complete. | Q1 2027 – Exercise to identify current training provision, and potential for enhancing existing capacity. |
 
-### Goal 8: Promote sustainable mobility through research and citizen engagement.
+### Goal 8: Promote sustainable mobility through research and citizen engagement
 
 *Pages 32–35*
 
@@ -331,7 +331,7 @@ Under this new Plan, the Leadership Group's oversight function will continue, an
 | 85. Strengthen work of the SMP Research Network by revisiting research priorities, fostering collaboration opportunities between stakeholders and academia, and ensuring research outputs are widely disseminated through a clear strategy and defined targets. | DoT | TII, NTA, SEAI, SMP Research Network | 2030 | Publication of SMP Research Network outputs through the Sustainable Mobility Academy online platform. | Q4 2027 – Carry out revision of research priorities. |
 | 86. Continue to carry out regular stakeholder engagement activities, including through a National Sustainable Mobility Forum every two years. | DoT |  | 2030 |  | Q2 2027 – National Sustainable Mobility Forum held. |
 
-### Goal 9: Better integrate land use and transport planning at all levels.
+### Goal 9: Better integrate land use and transport planning at all levels
 
 *Pages 36–38*
 

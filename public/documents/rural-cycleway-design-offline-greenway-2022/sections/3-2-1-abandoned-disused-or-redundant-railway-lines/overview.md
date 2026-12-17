@@ -1,0 +1,3 @@
+# Abandoned, Disused, or Redundant Railway Lines
+
+Before any potential consideration of retrofitting or redesign of an abandoned, disused, or redundant railway, it is essential that approval from the relevant authorities is acquired. In the case of disused railway lines, Iarnród Éireann should be consulted and their permission sought. Even though such lines are not currently in use, there may be a desire in the future to re-commission them for reasons of tourism, commuting and / or logistical transport. In respect of abandoned or redundant lines, the ownership of the full extent of the lands required should be clearly established, as parties other than Iarnród Éireann and Bord na Móna may have established rights.

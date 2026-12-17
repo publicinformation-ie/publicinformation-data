@@ -1,0 +1,3 @@
+# Non-compliance with the Carbon Budgets and Sectoral Emissions Ceilings
+
+As required, corrective or additional measures will be introduced to assist in reaching our climate targets. However, at the end of a five-year carbon budget period, any excess emissions will be carried forward to the next budgetary period, with that carbon budget reduced by the amount of the excess emissions. DPENDR will continue to monitor and review potential compliance costs associated with reaching Ireland's EU climate and energy targets, including applying methodologies to apportion any compliance costs to across the sectors with excess emissions.

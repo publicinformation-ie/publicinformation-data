@@ -1,0 +1,3 @@
+# The Five Cities Demand Management Study
+
+The Five Cities Demand Management Study, which was published in November 2021, arose from a commitment in the Climate Action Plan 2019. The rationale for undertaking the Study was to better understand generators of transport demand in the five cities of Dublin, Cork, Waterford, Limerick and Galway, and to encourage a greater shift to more sustainable and healthier forms of travel. The Study provides a focused and evidence-based approach to addressing the carbon, congestion and air quality challenges facing Irish cities – using insight from an extensive international best practice review, outputs from national and local stakeholder engagement as well as detailed qualitative and quantitative analysis.

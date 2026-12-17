@@ -333,9 +333,9 @@ Ireland's climate is undergoing significant changes, with 2023 being the warmest
 
 The adaptation landscape in Ireland is evolving through several key initiatives: the EPA is developing Ireland's first *National Climate Change Risk Assessment* (due Q1 2025), all 31 local authorities have adopted *Local Authority Climate Action Plans*, and 13 priority sectors are required to complete new *Sectoral Adaptation Plans* by Q3 2025. This comprehensive approach is supported by enhanced climate services from Met Éireann, including the TRANSLATE project for future climate projections, and a new National Framework for Climate Services. However, the EPA's *State of the Environment Report 2024* notes that implementation of climate adaptation measures remains too slow and fragmented, highlighting the need for more cross-sectoral integration and increased public and private sector involvement.
 
-## Chapter 1: The Critical Nature of the Challenge
+## The Critical Nature of the Challenge
 
-### Chapter 1: The Critical Nature of the Challenge
+### The Critical Nature of the Challenge
 
 *Pages 18–23*
 
@@ -408,9 +408,9 @@ While much of this Plan focuses on climate mitigation – the imperative to redu
 
 This Climate Action Plan sets out the roadmap to deliver on Ireland's climate ambition. It aligns with the legally binding economy-wide carbon budgets and sectoral emissions ceilings agreed by Government and will enable Ireland to make progress towards our 2030 targets and be well placed to meet mid-century decarbonisation objectives.
 
-## Chapter 2: Where We Stand
+## Where We Stand
 
-### Chapter 2: Where We Stand
+### Where We Stand
 
 *Pages 24–27*
 
@@ -448,9 +448,9 @@ The EPA's latest *Greenhouse Gas Emissions Projections 2023–2050* https://www.
 
 The latest projections are that there will be an 11% reduction in GHG emissions by 2030 compared to the 2018 level under the WEM scenario, and a 29% reduction under the WAM scenario. Both of these projections fall considerably short of the 51% reduction target. However, even under the WAM scenario the EPA excludes several CAP24 policies and measures as it could not identify a clear and feasible implementation pathway for them. If these are successfully implemented, there would be a 42% reduction in GHG emissions by 2030.
 
-## Chapter 3: Policy to Date and Expected Impact of Planned Policies
+## Policy to Date and Expected Impact of Planned Policies
 
-### Chapter 3: Policy to Date and Expected Impact of Planned Policies
+### Policy to Date and Expected Impact of Planned Policies
 
 *Pages 28–34*
 
@@ -567,11 +567,11 @@ Table 2. Sectoral Emission Ceilings
 
 5 Unallocated savings on an economy-wide basis in the second 5-year carbon budget period from 2026-2030, before factoring in net LULUCF sector emissions
 
-## Chapter 4: Research and Innovation
+## Research and Innovation
 
-### Chapter 4: Research and Innovation
+### Research and Innovation
 
-*Pages 35–42*
+*Pages 35–43*
 
 ![](assets/p035-f01.webp)
 
@@ -697,15 +697,13 @@ R&I actions and activities in 2025 will continue to be aligned with the R&I Them
 | RE/25/14 | Expand Research Ireland Public Engagement Funding Programme to increase awareness of sustainability, environment and climate action research. |
 | RE/25/15 | Establish national hub to support knowledge sharing and communication between researchers and policy practitioners on policy-linked research activity and innovation. |
 
-## Chapter 5: Governance
-
-### Chapter 5: Governance
-
-*Pages 43–48*
-
 ![](assets/p043-f01.webp)
 
-#### 5 Governance
+## Governance
+
+### Governance
+
+*Pages 43–48*
 
 Image: *Government Buildings*
 
@@ -791,9 +789,9 @@ The actions for focus on the allocating the currently unallocated emissions savi
 | GV/25/1 | Allocate currently unallocated emissions savings by sector ahead of 2026. |
 | GV/25/2 | Update sectoral emissions ceilings for the second carbon budget period (2026–2030). |
 
-## Chapter 6: Ensuring a Just Transition to a Climate Neutral Ireland
+## Ensuring a Just Transition to a Climate Neutral Ireland
 
-### Chapter 6: Ensuring a Just Transition to a Climate Neutral Ireland
+### Ensuring a Just Transition to a Climate Neutral Ireland
 
 *Pages 49–56*
 
@@ -928,11 +926,11 @@ The Government notes the CCAC's recommendation in their *2024 Agriculture Sector
 | JT/25/4 | Develop Skills and Capabilities for Sustainable Agriculture. |
 | JT/25/5 | Undertake a technical feasibility study for the establishment of a National e-Mobility Capability Centre. |
 
-## Chapter 7: Delivering a Just Transition in the Midlands Region
+## Delivering a Just Transition in the Midlands Region
 
-### Chapter 7: Delivering a Just Transition in the Midlands Region
+### Delivering a Just Transition in the Midlands Region
 
-*Pages 57–62*
+*Pages 57–63*
 
 ![](assets/p057-f01.webp)
 
@@ -1037,15 +1035,13 @@ Zero Emissions Vehicles Ireland are supporting the delivery of Destination Charg
 | JM/25/6 | Support decarbonisation of public local bus routes. |
 | JM/25/7 | Support decarbonisation of fleet for private bus operators. |
 
-## Chapter 8: Citizen Engagement
-
-### Chapter 8: Citizen Engagement
-
-*Pages 63–69*
-
 ![](assets/p063-f01.webp)
 
-#### 8 Citizen Engagement
+## Citizen Engagement
+
+### Citizen Engagement
+
+*Pages 63–69*
 
 Image: *DCEIDY Climate Assembly 11-04-2024*
 
@@ -1170,9 +1166,9 @@ The 2025 iteration of this NDCA and CAW programme will deliver:
 | CZ/25/2 | Deliver all components of the community engagement programme. |
 | CZ/25/3 | Deliver various research studies and improve the connectivity between the research community and policy makers. |
 
-## Chapter 9: Public Sector Leading by Example
+## Public Sector Leading by Example
 
-### Chapter 9: Public Sector Leading by Example
+### Public Sector Leading by Example
 
 *Pages 70–76*
 
@@ -1296,9 +1292,9 @@ Emissions from transport account for 28% of the public sector's overall GHG emis
 | PS/25/5 | Continue to implement the new Buying Greener Green Public Procurement Strategy and Action Plan 2024–2027. |
 | PS/25/6 | Request CSBs to provide green public procurement data, where available, to assist with reporting progress within the commercial semi-state sector, as envisaged in the Green Public Procurement Strategy and Action Plan. |
 
-## Chapter 10: Carbon Pricing and Cross-Cutting Policies
+## Carbon Pricing and Cross-Cutting Policies
 
-### Chapter 10: Carbon Pricing and Cross-Cutting Policies
+### Carbon Pricing and Cross-Cutting Policies
 
 *Pages 77–84*
 
@@ -1406,9 +1402,9 @@ The bioeconomy has been fully embraced in Ireland through the *National Policy S
 | CP/25/4 | Calculate updated forward projected estimates of carbon tax yields to 2030 on a WEM and WAM basis and examine domestic climate change policy impact on carbon tax yields. |
 | CP/25/5 | Continue to design National Planning Policy to appropriately support district heating. |
 
-## Chapter 11: Electricity
+## Electricity
 
-### Chapter 11: Electricity
+### Electricity
 
 *Pages 85–93*
 
@@ -1575,9 +1571,9 @@ The Future Framework for Offshore Renewable Energy, under the guiding principles
 | EL/25/14 | Launch Low Carbon Inertia Services Phase 2 procurement. |
 | EL/25/15 | Begin Future Arrangements for System Services Development. |
 
-## Chapter 12: Industry
+## Industry
 
-### Chapter 12: Industry
+### Industry
 
 *Pages 94–101*
 
@@ -1705,9 +1701,9 @@ The National Hydrogen Annual Work Programme has been updated for 2025. The progr
 | IN/25/5 | The Cement and Construction Decarbonisation Working Group will consider mechanisms to ensure that public bodies report compliance with new guidance to reduce embodied carbon in procured construction. |
 | IN/25/6 | Deliver the actions set out under the National Hydrogen Annual Work Programme for 2025. |
 
-## Chapter 13: Built Environment
+## Built Environment
 
-### Chapter 13: Built Environment
+### Built Environment
 
 *Pages 102–109*
 
@@ -1843,11 +1839,11 @@ The continued implementation of the Government's *Policy Statement on Geothermal
 | BE/25/8 | Continue the roll-out of the SEAI residential and community energy upgrade schemes. |
 | BE/25/9 | Continue roll-out of Social Housing National Retrofitting Programme with 2,500 retrofitted properties required to reach the BER B2 or equivalent and incorporating heat pump deployment targets. |
 
-## Chapter 14: Transport
+## Transport
 
-### Chapter 14: Transport
+### Transport
 
-*Pages 110–118*
+*Pages 110–119*
 
 ![](assets/p110-f01.webp)
 
@@ -1993,15 +1989,13 @@ The revised National Ports policy will endeavour to follow the CCAC's recommenda
 | TR/25/23 | Prioritise the delivery of further phases of the Busconnects Network Design Plan. |
 | TR/25/24 | Identify measures to improve sustainability of School Transport Scheme, informed by Phase 3 review. |
 
-## Chapter 15: Agriculture
-
-### Chapter 15: Agriculture
-
-*Pages 119–126*
-
 ![](assets/p119-f01.webp)
 
-#### 15 Agriculture
+## Agriculture
+
+### Agriculture
+
+*Pages 119–126*
 
 #### Key Messages
 
@@ -2134,9 +2128,9 @@ Building on developments in 2024 and to further build knowledge, Ireland is host
 | AG/25/20 | Progress the implementation of the Food Vision Tillage Report to increase the area of tillage crops and to enhance the environmental footprint of the sector. |
 | AG/25/21 | Continued and appropriate financial support for organic farmers, configured to encourage new entrants into the sector. |
 
-## Chapter 16: Land Use, Land Use Change, Forestry
+## Land Use, Land Use Change, Forestry
 
-### Chapter 16: Land Use, Land Use Change, Forestry
+### Land Use, Land Use Change, Forestry
 
 *Pages 127–134*
 
@@ -2276,9 +2270,9 @@ DAFM is engaged in the development of the EU certification framework for permane
 | LU/25/13 | Fund the geospatial drainage status detection mapping of organic rich soils for National Inventory Reporting and policy support needs. | |
 | LU/25/14 | Through the inventory refinement group, further develop and refine data collection and reporting for KPIs and actions for the LULUCF sector. |
 
-## Chapter 17: The Marine Environment
+## The Marine Environment
 
-### Chapter 17: The Marine Environment
+### The Marine Environment
 
 *Pages 135–141*
 
@@ -2392,9 +2386,9 @@ Research into 'blue carbon' seeks to better understand how marine ecosystems and
 | MA/25/6 | Through the EMFAF (European MAritime, Fisheries and Aquaculture Fund 2021–2027) carry out a re-engineering scheme for the fishing fleet which will introduce grant aid for new engines with 20% reduction in fuel or emissions. |
 | MA/25/7 | Continue the designation of marine Special Protection Areas. |
 
-## Chapter 18: Local Government
+## Local Government
 
-### Chapter 18: Local Government
+### Local Government
 
 *Pages 142–148*
 
@@ -2512,9 +2506,9 @@ The Department of Transport is funding capacity building in local authorities th
 | LG/25/5 | Roll out training for Regional Assembly and Local Authority staff under the revised Local Authority Renewable Energy Strategy (LARES) methodology. | |
 | LG/25/6 | Consider the recommendations from the CARO review with a view to implementing approved recommendations. |
 
-## Chapter 19: The Circular Economy and Other Emissions
+## The Circular Economy and Other Emissions
 
-### Chapter 19: The Circular Economy and Other Emissions
+### The Circular Economy and Other Emissions
 
 *Pages 149–156*
 
@@ -2659,9 +2653,9 @@ We will encourage the use of renewables in the petroleum refining process, inves
 | CE/25/3 | Establishing the foundations of an Extended Producer Responsibility Scheme for textiles. |
 | CE/25/4 | Support the implementation of the second Whole of Government Circular Economy Strategy. |
 
-## Chapter 20: International Climate Action
+## International Climate Action
 
-### Chapter 20: International Climate Action
+### International Climate Action
 
 *Pages 157–163*
 
@@ -2755,9 +2749,9 @@ Ireland's Climate Youth Delegate Programme is ongoing, with the third Climate Yo
 | IC/25/1 | Increase Ireland's year-on-year climate finance contribution for 2025. |
 | IC/25/2 | Prepare for Ireland's Chairing of the Working Party for International Climate Issues during its Presidency, which will include acting as EU Presidency for COP31. |
 
-## Chapter 21: Sustainable Development Goals
+## Sustainable Development Goals
 
-### Chapter 21: Sustainable Development Goals
+### Sustainable Development Goals
 
 *Pages 164–170*
 
@@ -2863,9 +2857,9 @@ Table 5. Breakdown of targets progress under CAP25
 
 The results of the SDG assessment of CAP25 will help support a broader analysis of Ireland's main national policies and help identify where there are synergies, gaps and conflicts, to achieve a more integrated approach to achieving the SDGs. This supports the whole-of-Government approach to their implementation, reinforces the position of the key Government bodies responsible for achieving the respective targets, while also making a key contribution to SDG target 17.4 - "Enhance policy coherence for sustainable development".
 
-## Chapter 22: Adaptation
+## Adaptation
 
-### Chapter 22: Adaptation
+### Adaptation
 
 *Pages 171–181*
 

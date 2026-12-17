@@ -563,6 +563,16 @@ NIFTI also establishes a process to help decide the best solution to an identifi
 
 ## Our Vision
 
+### Our Vision
+
+*Pages 26–27*
+
+**Our Vision**
+
+#### Introduction
+
+*This Policy sets out a strategic framework for sustainable mobility – active travel and*  *public transport - in Ireland to 2030. The primary focus is to cater for daily travel needs in a*  *more sustainable manner. We intend to achieve this by making sustainable modes the most*  *attractive choice.*
+
 ### Vision
 
 *Pages 27–27*
@@ -642,16 +652,6 @@ Implementation of the Policy will be funded through the capital expenditure allo
 
 ![](assets/p030-f01.webp)
 
-### Our Vision
-
-*Pages 26–27*
-
-**Our Vision**
-
-#### Introduction
-
-*This Policy sets out a strategic framework for sustainable mobility – active travel and*  *public transport - in Ireland to 2030. The primary focus is to cater for daily travel needs in a*  *more sustainable manner. We intend to achieve this by making sustainable modes the most*  *attractive choice.*
-
 ## List of Abbreviations
 
 ### List of Abbreviations
@@ -723,6 +723,40 @@ Implementation of the Policy will be funded through the capital expenditure allo
 ![](assets/p072-f01.webp)
 
 ## Principle 1: Safe and Green Mobility
+
+### Principle 1: Safe and Green Mobility
+
+*Pages 31–31*
+
+#### Introduction
+
+*Sustainable mobility needs to be safe and accessible for all users. We will support the*  *commitment to achieve Vision Zero (zero road deaths or serious injuries) on our roads by 2050*  *by ensuring that our existing and new walking, cycling and public transport networks continue*  *to meet the highest safety standards. Safe road use by all road users will also be fostered*  *through education, training and enforcement measures.*
+
+The design of walking and cycling infrastructure, as well as areas in the vicinity of public transport services, are important safety factors. Welldesigned, well-maintained, appropriately-lit, continuous and better integrated infrastructure can help people feel safe and encourage them to choose these options over the private car. We will also continue to support measures to address safety issues when travelling on public transport.
+
+to better facilitate walking, cycling and public transport is required. The overarching objective in urban centres should be to focus more on the movement of people rather than the movement of the private car.
+
+Modal shift will not be achieved if demand for transport is not managed effectively and we will put in place measures to support this. This Policy aims to make sure that active travel and public transport options are the preferred choice for as many people as possible.
+
+Expanding walking and cycling options to promote greater use of active travel can support our climate targets to reduce emissions as well as improving fitness levels and public health, and reducing congestion and private car use. Diverting short car trips to active modes will have a particular benefit in reducing air pollution to which short car trips disproportionately contribute due to the 'cold start' effect12.
+
+Five high-level goals have been developed to help us deliver this principle.
+
+#### **Safe and Green Mobility**
+
+#### **Goals**
+
+Alongside this, expanding public transport capacity and services and moving our public transport fleets to low and zero emission vehicles will enable people to make the switch towards more sustainable modes of travel and reduce car dependency. Transport needs are not uniform across the country and we recognise that tailored solutions will be needed for both urban and rural areas.
+
+- **1. Improve mobility safety.**
+- **2. Decarbonise public transport.**
+- **3. Expand availability of sustainable**  **mobility in metropolitan areas.**
+- **4. Expand availability of sustainable**  **mobility in regional and rural areas.**
+- **5. Encourage people to choose sustainable**  **mobility over the private car.**
+
+There is a need to rebalance transport movement in metropolitan areas and other urban centres away from the private car and towards active travel and public transport. This will require a greater allocation of available road/street space to be given to sustainable mobility. In addition, a rebalancing of traffic light signalling at junctions
+
+12 During the first minutes of starting a car, if engine block and coolant temperatures are low, incomplete combustion results in higher emissions than at ordinary operating temperatures.
 
 ### Safety
 
@@ -915,41 +949,48 @@ In 2020, the NTA, in partnership with sustainable transport charity Sustrans, pu
 ![16 www.nationaltransport.ie/bike-life-2019-dublin-metropolitan-area/](assets/p043-f01.webp)
 ![](assets/p044-f01.webp)
 
-### Principle 1: Safe and Green Mobility
+## Principle 2: People Focused Mobility
 
-*Pages 31–31*
+### Principle 2: People Focused Mobility
+
+*Pages 44–47*
+
+**Principle 2: People**  **Focused Mobility**
 
 #### Introduction
 
-*Sustainable mobility needs to be safe and accessible for all users. We will support the*  *commitment to achieve Vision Zero (zero road deaths or serious injuries) on our roads by 2050*  *by ensuring that our existing and new walking, cycling and public transport networks continue*  *to meet the highest safety standards. Safe road use by all road users will also be fostered*  *through education, training and enforcement measures.*
+*Sustainable mobility options should be accessible to everyone. We will support a people*  *focused and rights-based approach in the delivery of this Policy to enable access to education,*  *health care, work, and cultural and public life. Universally accessible, affordable and reliable*  *sustainable mobility can make a big difference to quality of life, and public transport in particular*  *can play a big part in reducing social isolation and enabling people to go about their daily lives.*
 
-The design of walking and cycling infrastructure, as well as areas in the vicinity of public transport services, are important safety factors. Welldesigned, well-maintained, appropriately-lit, continuous and better integrated infrastructure can help people feel safe and encourage them to choose these options over the private car. We will also continue to support measures to address safety issues when travelling on public transport.
+Under this Policy, we will continue to progressively make our walking, cycling and public transport systems more accessible for people with disabilities, people with reduced mobility and older people, using an integrated universal design approach. If we focus on the needs of our most vulnerable users, we can improve sustainable mobility options for everyone. An equality focus will be applied to the planning, design and operation of sustainable mobility projects to address issues such as safety, access, reliability, convenience and comfort.
 
-to better facilitate walking, cycling and public transport is required. The overarching objective in urban centres should be to focus more on the movement of people rather than the movement of the private car.
+Three high-level goals have been developed to help us deliver this principle.
 
-Modal shift will not be achieved if demand for transport is not managed effectively and we will put in place measures to support this. This Policy aims to make sure that active travel and public transport options are the preferred choice for as many people as possible.
-
-Expanding walking and cycling options to promote greater use of active travel can support our climate targets to reduce emissions as well as improving fitness levels and public health, and reducing congestion and private car use. Diverting short car trips to active modes will have a particular benefit in reducing air pollution to which short car trips disproportionately contribute due to the 'cold start' effect12.
-
-Five high-level goals have been developed to help us deliver this principle.
-
-#### **Safe and Green Mobility**
+#### **People Focused Mobility**
 
 #### **Goals**
 
-Alongside this, expanding public transport capacity and services and moving our public transport fleets to low and zero emission vehicles will enable people to make the switch towards more sustainable modes of travel and reduce car dependency. Transport needs are not uniform across the country and we recognise that tailored solutions will be needed for both urban and rural areas.
+- **6. Take a whole of journey approach to**  **mobility,** **promoting** **inclusive** **access** **for** **all.**
+  - **7. Design infrastructure according to**  **Universal Design Principles and the**  **Hierarchy of Road Users model.**
+- **8. Promote sustainable mobility through**  **research** **and** **citizen** **engagement.**
 
-- **1. Improve mobility safety.**
-- **2. Decarbonise public transport.**
-- **3. Expand availability of sustainable**  **mobility in metropolitan areas.**
-- **4. Expand availability of sustainable**  **mobility in regional and rural areas.**
-- **5. Encourage people to choose sustainable**  **mobility over the private car.**
+Achieving the necessary shift to sustainable mobility will require both individual and collective effort. Public and stakeholder engagement is vital to achieve the principles and goals of this Policy. We will increase our engagement with the public around sustainable mobility and continue to work collaboratively with stakeholders at national, regional and local levels as the Policy is implemented.
 
-There is a need to rebalance transport movement in metropolitan areas and other urban centres away from the private car and towards active travel and public transport. This will require a greater allocation of available road/street space to be given to sustainable mobility. In addition, a rebalancing of traffic light signalling at junctions
+![](assets/p045-f01.webp)
 
-12 During the first minutes of starting a car, if engine block and coolant temperatures are low, incomplete combustion results in higher emissions than at ordinary operating temperatures.
+#### International perspective | People focused mobility
 
-## Principle 2: People Focused Mobility
+The OECD Transport Strategies for Net-Zero Systems by Design report recommends a shift in transport policy to reverse car dependency and reduce emissions while improving wellbeing. This involves moving (i) from a focus on mobility towards accessibility; and (ii) from improving vehicles' performance in cardependent systems towards transforming the systems' functioning (i.e. a systemic mind-set) so that people can access places with ease without the need to travel long distances for every daily need.
+
+- people move daily. The report considers that the current design of city streets, with excessive and increasing road space granted to cars, fosters car dependency.
+- M **Spatial planning aimed at increasing**  **the proximity of people to places** to reverse urban sprawl. The report highlights the potential of the 15-minute city concept to guide and coordinate planning decisions so that people no longer need to travel long distances to meet their everyday needs and can get to many places by walking and cycling in less than 15 minutes.
+- M **Policies to mainstream shared**  **mobility** to accelerate the development of sustainable transport networks. The report considers that strengthening public transport networks is key to avoid the oftenobserved public transport low-cost, lowrevenue, low-quality trap. In parallel, the report identifies that support to mainstream shared bicycles and micro-mobility, and the expansion of on-demand micro-transit services is key to make these modes convenient options for daily trips.
+
+It identifies the following policies with the potential to reverse car dependency:
+
+M **Street redesign and improved**  **management of public space** to reverse the trend of induced demand (i.e. increased vehicle ownership and use) by reallocating public space and investment to low carbon and space efficient modes, and balancing space use between transport and other uses. This can result in 'disappearing traffic' and make sustainable modes central to how
+
+![](assets/p046-f01.webp)
+![](assets/p047-f01.webp)
 
 ### Whole of journey approach
 
@@ -1154,48 +1195,34 @@ The Department of Transport and its agencies are engaging in various research pr
 
 ![](assets/p058-f01.webp)
 
-### Principle 2: People Focused Mobility
+## Principle 3: Better Integrated Mobility
 
-*Pages 44–47*
+### Principle 3: Better Integrated Mobility
 
-**Principle 2: People**  **Focused Mobility**
+*Pages 58–59*
+
+**Principle** **3:** **Better** **Integrated Mobility**
 
 #### Introduction
 
-*Sustainable mobility options should be accessible to everyone. We will support a people*  *focused and rights-based approach in the delivery of this Policy to enable access to education,*  *health care, work, and cultural and public life. Universally accessible, affordable and reliable*  *sustainable mobility can make a big difference to quality of life, and public transport in particular*  *can play a big part in reducing social isolation and enabling people to go about their daily lives.*
+*How we lay out our cities, towns and villages and how we connect communities to our*  *transport system are key factors in increasing the use of sustainable mobility. Sustainable*  *mobility planning must be integrated at all stages of land use planning – at national, regional*  *and local level. Better integrated land use and transport planning and transport-orientated*  *development can help counteract dispersed settlements and organise the transport system*  *in a way that facilitates the conversion of car trips to active travel and public transport trips.*  *Compact communities will allow people to reach local amenities by a short walk or cycle.*  *Higher-density urban neighbourhoods located along frequent public transport routes can*  *facilitate longer journeys without reliance on a private car.*
 
-Under this Policy, we will continue to progressively make our walking, cycling and public transport systems more accessible for people with disabilities, people with reduced mobility and older people, using an integrated universal design approach. If we focus on the needs of our most vulnerable users, we can improve sustainable mobility options for everyone. An equality focus will be applied to the planning, design and operation of sustainable mobility projects to address issues such as safety, access, reliability, convenience and comfort.
+Private vehicles are the largest emitting segment of the transport fleet. Providing meaningful alternatives to everyday car journeys, especially in our cities, is fundamental to achieving our climate objectives. In tandem to promoting more sustainable travel modes we need to lessen car kilometres driven if we are to achieve the required 51% reduction in transport emissions. This is about reducing the need to travel and reducing the distance people are required to travel through the consolidation of development. Planning policy will continue to work to address low density/ suburban sprawl, which increases the distance people must travel and ultimately can lock in car-dependent patterns of behaviour. Reducing car journeys offers many co-benefits in terms of health, reducing congestion, and facilitating more accessible and vibrant communities.
 
-Three high-level goals have been developed to help us deliver this principle.
+align sustainable mobility services making them efficient, responsive and easy to use. Consideration will be given to how best promote the adoption of shared mobility schemes and the integration of newer modes such as electric scooters with other modes.
 
-#### **People Focused Mobility**
+Two high-level goals have been developed to help us deliver this principle.
+
+#### **Better Integrated** **Mobility**
 
 #### **Goals**
 
-- **6. Take a whole of journey approach to**  **mobility,** **promoting** **inclusive** **access** **for** **all.**
-  - **7. Design infrastructure according to**  **Universal Design Principles and the**  **Hierarchy of Road Users model.**
-- **8. Promote sustainable mobility through**  **research** **and** **citizen** **engagement.**
+- **9.** **Better** **integrate** **land** **use** **and** **transport** **planning at all levels.**
+- **10. Promote smart and integrated mobility**  **through** **innovative** **technologies** **and** **development** **of** **appropriate** **regulation.**
 
-Achieving the necessary shift to sustainable mobility will require both individual and collective effort. Public and stakeholder engagement is vital to achieve the principles and goals of this Policy. We will increase our engagement with the public around sustainable mobility and continue to work collaboratively with stakeholders at national, regional and local levels as the Policy is implemented.
+Transport is inherently complex with new problems and solutions constantly emerging. Investment in innovative technologies will
 
-![](assets/p045-f01.webp)
-
-#### International perspective | People focused mobility
-
-The OECD Transport Strategies for Net-Zero Systems by Design report recommends a shift in transport policy to reverse car dependency and reduce emissions while improving wellbeing. This involves moving (i) from a focus on mobility towards accessibility; and (ii) from improving vehicles' performance in cardependent systems towards transforming the systems' functioning (i.e. a systemic mind-set) so that people can access places with ease without the need to travel long distances for every daily need.
-
-- people move daily. The report considers that the current design of city streets, with excessive and increasing road space granted to cars, fosters car dependency.
-- M **Spatial planning aimed at increasing**  **the proximity of people to places** to reverse urban sprawl. The report highlights the potential of the 15-minute city concept to guide and coordinate planning decisions so that people no longer need to travel long distances to meet their everyday needs and can get to many places by walking and cycling in less than 15 minutes.
-- M **Policies to mainstream shared**  **mobility** to accelerate the development of sustainable transport networks. The report considers that strengthening public transport networks is key to avoid the oftenobserved public transport low-cost, lowrevenue, low-quality trap. In parallel, the report identifies that support to mainstream shared bicycles and micro-mobility, and the expansion of on-demand micro-transit services is key to make these modes convenient options for daily trips.
-
-It identifies the following policies with the potential to reverse car dependency:
-
-M **Street redesign and improved**  **management of public space** to reverse the trend of induced demand (i.e. increased vehicle ownership and use) by reallocating public space and investment to low carbon and space efficient modes, and balancing space use between transport and other uses. This can result in 'disappearing traffic' and make sustainable modes central to how
-
-![](assets/p046-f01.webp)
-![](assets/p047-f01.webp)
-
-## Principle 3: Better Integrated Mobility
+![](assets/p059-f01.webp)
 
 ### Integration of land use and transport planning
 
@@ -1292,30 +1319,3 @@ A number of projects are being developed by the NTA which will lay the foundatio
 The ticketing equipment that is procured for BusConnects will be required to be capable of being used anywhere. It will act as a foundation to introduce modern payment methods across all modes of public transport and enable the provision of seamless integrated ticketing. Next Generation Ticketing offers a platform for any subsequent extensions into MaaS, enabling the NTA to offer a single user account from which customers can access complementary transport services such as bike and car sharing.
 
 ![](assets/p066-f01.webp)
-
-### Principle 3: Better Integrated Mobility
-
-*Pages 58–59*
-
-**Principle** **3:** **Better** **Integrated Mobility**
-
-#### Introduction
-
-*How we lay out our cities, towns and villages and how we connect communities to our*  *transport system are key factors in increasing the use of sustainable mobility. Sustainable*  *mobility planning must be integrated at all stages of land use planning – at national, regional*  *and local level. Better integrated land use and transport planning and transport-orientated*  *development can help counteract dispersed settlements and organise the transport system*  *in a way that facilitates the conversion of car trips to active travel and public transport trips.*  *Compact communities will allow people to reach local amenities by a short walk or cycle.*  *Higher-density urban neighbourhoods located along frequent public transport routes can*  *facilitate longer journeys without reliance on a private car.*
-
-Private vehicles are the largest emitting segment of the transport fleet. Providing meaningful alternatives to everyday car journeys, especially in our cities, is fundamental to achieving our climate objectives. In tandem to promoting more sustainable travel modes we need to lessen car kilometres driven if we are to achieve the required 51% reduction in transport emissions. This is about reducing the need to travel and reducing the distance people are required to travel through the consolidation of development. Planning policy will continue to work to address low density/ suburban sprawl, which increases the distance people must travel and ultimately can lock in car-dependent patterns of behaviour. Reducing car journeys offers many co-benefits in terms of health, reducing congestion, and facilitating more accessible and vibrant communities.
-
-align sustainable mobility services making them efficient, responsive and easy to use. Consideration will be given to how best promote the adoption of shared mobility schemes and the integration of newer modes such as electric scooters with other modes.
-
-Two high-level goals have been developed to help us deliver this principle.
-
-#### **Better Integrated** **Mobility**
-
-#### **Goals**
-
-- **9.** **Better** **integrate** **land** **use** **and** **transport** **planning at all levels.**
-- **10. Promote smart and integrated mobility**  **through** **innovative** **technologies** **and** **development** **of** **appropriate** **regulation.**
-
-Transport is inherently complex with new problems and solutions constantly emerging. Investment in innovative technologies will
-
-![](assets/p059-f01.webp)

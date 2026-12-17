@@ -1,6 +1,6 @@
 # Climate Action Plan 2025 Q4 Progress Report
 
-> Department of the Taoiseach — 7 chapters, 7 sections, 24 source pages.
+> Department of the Taoiseach — 9 chapters, 9 sections, 24 source pages.
 > Source: https://assets.gov.ie/static/documents/997e4afc/Climate_Action_Plan_2025_Q4_Progress_Report.pdf
 > Full text: full.md (derived from full.html)
 > Converted with Marker 1.10.2. Keep this credit if you republish the text.
@@ -13,11 +13,15 @@
   - [Executive Summary](sections/1-executive-summary/overview.html) — pages 3–4
 - [Agriculture](sections/2-agriculture/) — pages 5–7
   - [Agriculture](sections/2-agriculture/overview.html) — pages 5–7
-- [Transport](sections/3-transport/) — pages 8–13
-  - [Transport](sections/3-transport/overview.html) — pages 8–13
+- [Transport](sections/3-transport/) — pages 8–10
+  - [Transport](sections/3-transport/overview.html) — pages 8–10
+- [Electricity](sections/4-electricity/) — pages 11–13
+  - [Electricity](sections/4-electricity/overview.html) — pages 11–13
 - [Buildings](sections/5-buildings/) — pages 14–16
   - [Buildings](sections/5-buildings/overview.html) — pages 14–16
-- [Industry](sections/6-industry/) — pages 17–21
-  - [Industry](sections/6-industry/overview.html) — pages 17–21
+- [Industry](sections/6-industry/) — pages 17–18
+  - [Industry](sections/6-industry/overview.html) — pages 17–18
+- [Land Use, Land Use Change and Forestry (LULUCF)](sections/7-land-use-land-use-change-and-forestry-lulucf/) — pages 19–21
+  - [Land Use, Land Use Change and Forestry (LULUCF)](sections/7-land-use-land-use-change-and-forestry-lulucf/overview.html) — pages 19–21
 - [Cross-cutting actions](sections/8-cross-cutting-actions/) — pages 22–24
   - [Cross-cutting actions](sections/8-cross-cutting-actions/overview.html) — pages 22–24

@@ -1,0 +1,5 @@
+# Rural Recognition
+
+Not surprisingly, kilometres travelled by car, and the associated level of emissions per capita from transport, is significantly higher in rural areas than for inner suburban and urban areas. It is acknowledged that those living in rural areas, particularly in one-off houses or on offshore islands, have less access to sustainable means of travel compared with those living in or close to large urban centres. In light of this and given that the greatest health impacts from traffic congestion and pollution is experienced by urban residents and workers, it is intended that demand management measures will be rolled out, in the first instance, to such centres. Having regard to rural communities, where the provision of
+
+Taking account of evidence, research and experience nationally and internationally in developing and implementing similar strategies, the following guiding principles were identified as key to ensuring broad public acceptance of the Strategy and as a means of elevating the key issues for consideration, particularly during the implementation phase.

@@ -21,10 +21,10 @@
   - [Governance of the SMP Action Plan 2026-2030](sections/governance-of-the-smp-action-plan-2026-2030/overview.html) — pages 8–8
   - [Goal 1: Improve mobility safety](sections/governance-of-the-smp-action-plan-2026-2030/goal-1-improve-mobility-safety.html) — pages 9–10
   - [Goal 2: Decarbonise public transport](sections/governance-of-the-smp-action-plan-2026-2030/goal-2-decarbonise-public-transport.html) — pages 11–12
-  - [Goal 3: Expand availability of sustainable mobility in metropolitan areas.](sections/governance-of-the-smp-action-plan-2026-2030/goal-3-expand-availability-of-sustainable-mobility-in-metropolitan-areas.html) — pages 13–16
-  - [Goal 4: Expand availability of sustainable mobility in regional and rural areas.](sections/governance-of-the-smp-action-plan-2026-2030/goal-4-expand-availability-of-sustainable-mobility-in-regional-and-rural-areas.html) — pages 17–19
-  - [Goal 5: Encourage people to choose sustainable mobility over the private car.](sections/governance-of-the-smp-action-plan-2026-2030/goal-5-encourage-people-to-choose-sustainable-mobility-over-the-private-car.html) — pages 20–31
-  - [Goal 8: Promote sustainable mobility through research and citizen engagement.](sections/governance-of-the-smp-action-plan-2026-2030/goal-8-promote-sustainable-mobility-through-research-and-citizen-engagement.html) — pages 32–35
-  - [Goal 9: Better integrate land use and transport planning at all levels.](sections/governance-of-the-smp-action-plan-2026-2030/goal-9-better-integrate-land-use-and-transport-planning-at-all-levels.html) — pages 36–38
+  - [Goal 3: Expand availability of sustainable mobility in metropolitan areas](sections/governance-of-the-smp-action-plan-2026-2030/goal-3-expand-availability-of-sustainable-mobility-in-metropolitan-areas.html) — pages 13–16
+  - [Goal 4: Expand availability of sustainable mobility in regional and rural areas](sections/governance-of-the-smp-action-plan-2026-2030/goal-4-expand-availability-of-sustainable-mobility-in-regional-and-rural-areas.html) — pages 17–19
+  - [Goal 5: Encourage people to choose sustainable mobility over the private car](sections/governance-of-the-smp-action-plan-2026-2030/goal-5-encourage-people-to-choose-sustainable-mobility-over-the-private-car.html) — pages 20–31
+  - [Goal 8: Promote sustainable mobility through research and citizen engagement](sections/governance-of-the-smp-action-plan-2026-2030/goal-8-promote-sustainable-mobility-through-research-and-citizen-engagement.html) — pages 32–35
+  - [Goal 9: Better integrate land use and transport planning at all levels](sections/governance-of-the-smp-action-plan-2026-2030/goal-9-better-integrate-land-use-and-transport-planning-at-all-levels.html) — pages 36–38
 - [Abbreviations](sections/abbreviations/) — pages 39–42
   - [Abbreviations](sections/abbreviations/overview.html) — pages 39–42

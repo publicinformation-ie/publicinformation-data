@@ -48,26 +48,26 @@ Source: https://www.nationaltransport.ie/wp-content/uploads/2023/01/2022-GDA-Cyc
 
 ![](assets/p003-f01.webp)
 
-## DUBLIN METROPOLITAN AREA
+## Dublin Metropolitan Area
 
-### DUBLIN METROPOLITAN AREA
+### Dublin Metropolitan Area
 
 *Pages 4–4*
 
 ![](assets/p004-f01.webp)
 
-## DUBLIN CITY CENTRE
+## Dublin City Centre
 
-### DUBLIN CITY CENTRE
+### Dublin City Centre
 
 *Pages 5–6*
 
 ![](assets/p005-f01.webp)
 ![](assets/p006-f01.webp)
 
-## DUBLIN NORTH CENTRAL
+## Dublin North Central
 
-### DUBLIN NORTH CENTRAL
+### Dublin North Central
 
 *Pages 7–9*
 
@@ -75,9 +75,9 @@ Source: https://www.nationaltransport.ie/wp-content/uploads/2023/01/2022-GDA-Cyc
 ![](assets/p008-f01.webp)
 ![](assets/p009-f01.webp)
 
-## DUBLIN SOUTH CENTRAL
+## Dublin South Central
 
-### DUBLIN SOUTH CENTRAL
+### Dublin South Central
 
 *Pages 10–12*
 
@@ -110,41 +110,41 @@ Source: https://www.nationaltransport.ie/wp-content/uploads/2023/01/2022-GDA-Cyc
 
 ![](assets/p016-f01.webp)
 
-## BRAY & ENNISKERRY
+## Bray & Enniskerry
 
-### BRAY & ENNISKERRY
+### Bray & Enniskerry
 
 *Pages 17–17*
 
 ![](assets/p017-f01.webp)
 
-## CLANE & PROSPEROUS
+## Clane & Prosperous
 
-### CLANE & PROSPEROUS
+### Clane & Prosperous
 
 *Pages 18–18*
 
 ![](assets/p018-f01.webp)
 
-## DUNSHAUGHLIN, RATHOATH & ASHBOURNE
+## Dunshaughlin, Rathoath & Ashbourne
 
-### DUNSHAUGHLIN, RATHOATH & ASHBOURNE
+### Dunshaughlin, Rathoath & Ashbourne
 
 *Pages 19–19*
 
 ![](assets/p019-f01.webp)
 
-## ENFIELD & KILCOCK
+## Enfield & Kilcock
 
-### ENFIELD & KILCOCK
+### Enfield & Kilcock
 
 *Pages 20–20*
 
 ![](assets/p020-f01.webp)
 
-## GREYSTONES & KILPEDDER
+## Greystones & Kilpedder
 
-### GREYSTONES & KILPEDDER
+### Greystones & Kilpedder
 
 *Pages 21–21*
 
@@ -158,25 +158,25 @@ Source: https://www.nationaltransport.ie/wp-content/uploads/2023/01/2022-GDA-Cyc
 
 ![](assets/p022-f01.webp)
 
-## KILCOOLE & NEWTOWNMOUNTKENNEDY
+## Kilcoole & Newtownmountkennedy
 
-### KILCOOLE & NEWTOWNMOUNTKENNEDY
+### Kilcoole & Newtownmountkennedy
 
 *Pages 23–23*
 
 ![](assets/p023-f01.webp)
 
-## LUSK, RUSH & DONABATE
+## Lusk, Rush & Donabate
 
-### LUSK, RUSH & DONABATE
+### Lusk, Rush & Donabate
 
 *Pages 24–24*
 
 ![](assets/p024-f01.webp)
 
-## MAYNOOTH, CELBRIDGE & LEIXLIP
+## Maynooth, Celbridge & Leixlip
 
-### MAYNOOTH, CELBRIDGE & LEIXLIP
+### Maynooth, Celbridge & Leixlip
 
 *Pages 25–26*
 
@@ -191,17 +191,17 @@ Source: https://www.nationaltransport.ie/wp-content/uploads/2023/01/2022-GDA-Cyc
 
 ![](assets/p027-f01.webp)
 
-## NEWBRIDGE & KILDARE
+## Newbridge & Kildare
 
-### NEWBRIDGE & KILDARE
+### Newbridge & Kildare
 
 *Pages 28–28*
 
 ![](assets/p028-f01.webp)
 
-## SWORDS, MALAHIDE & PORTMARNOCK
+## Swords, Malahide & Portmarnock
 
-### SWORDS, MALAHIDE & PORTMARNOCK
+### Swords, Malahide & Portmarnock
 
 *Pages 29–29*
 

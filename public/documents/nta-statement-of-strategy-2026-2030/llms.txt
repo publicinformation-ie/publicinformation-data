@@ -41,14 +41,14 @@
 - [Goals](sections/goals/) — pages 18–18
   - [Goals](sections/goals/overview.html) — pages 18–18
 - [Strategic Objectives](sections/strategic-objectives/) — pages 19–24
-  - [Transport Planning](sections/strategic-objectives/10-transport-planning.html) — pages 20–20
-  - [Transport Safety & Regulation](sections/strategic-objectives/10-transport-safety-regulation.html) — pages 22–22
   - [Strategic Objectives](sections/strategic-objectives/overview.html) — pages 19–19
   - [Customer First](sections/strategic-objectives/customer-first.html) — pages 19–19
+  - [Transport Planning](sections/strategic-objectives/10-transport-planning.html) — pages 20–20
   - [Climate & Environmental Action](sections/strategic-objectives/climate-environmental-action.html) — pages 20–20
   - [Transport Infrastructure](sections/strategic-objectives/transport-infrastructure.html) — pages 21–21
-  - [People & Organisation](sections/strategic-objectives/people-organisation.html) — pages 23–24
   - [Transport Services](sections/strategic-objectives/13-transport-services.html) — pages 21–22
+  - [Transport Safety & Regulation](sections/strategic-objectives/10-transport-safety-regulation.html) — pages 22–22
+  - [People & Organisation](sections/strategic-objectives/people-organisation.html) — pages 23–24
 - [Delivery Challenges & Key Risks](sections/delivery-challenges-key-risks/) — pages 24–26
   - [Delivery Challenges & Key Risks](sections/delivery-challenges-key-risks/overview.html) — pages 24–25
   - [Key Risks](sections/delivery-challenges-key-risks/key-risks.html) — pages 26–26

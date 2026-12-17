@@ -1,0 +1,11 @@
+# National Planning Framework
+
+Key to the success of sustainable and accessible mobility objectives is compact growth, better integrated land use, and planning that takes a transport-led approach to the development of housing and new settlements. As building communities predicated on car ownership is no longer sustainable, better integrated, transport-led planning will promote a modal shift towards public transport and empower people to move away from car dependency.
+
+The revised NPF was approved by Government in April 2025. It emphasises the need for Transport-Oriented Development (ToD) by providing new sustainable communities at brownfield and greenfield locations along existing or planned high-capacity public transport corridors. The revised Framework will be critical in the context of meeting climate objectives and emphasising the intrinsic link between transport and spatial planning; particularly in the context of compact growth, demand management, transport orientated development and improved, people-centred urban centres. There has been close engagement between departments and relevant agencies on how this revision and its implementation can optimise outcomes from a transport and specifically a demand management perspective (see Recommendation 1 in Chapter 10).
+
+The National Planning Framework (NPF) and the National Development Plan (NDP) combine to form Project Ireland 2040. The NPF sets the Government's vision and strategy for the development of Ireland to 2040, while the NDP provides the supporting capital investment plan for the period. Project Ireland 2040 supports sustainable mobility objectives through certain strategic outcomes not least the following: Compact Growth; Enhanced Regional Accessibility; Strengthened Rural Economies; Sustainable Mobility; and Transition to a Low Carbon and Climate Resilient Society. Like this Strategy, wellbeing, equality, and opportunity represent the core, and interdependent themes of Project Ireland 2040 (PI 2040).
+
+![](assets/p046-f01.webp)
+
+The NPF, which was revised in 2025, is at the apex of strategic planning in Ireland and establishes the overall national planning policy strategy, with which other planning policy at the national level is aligned.
