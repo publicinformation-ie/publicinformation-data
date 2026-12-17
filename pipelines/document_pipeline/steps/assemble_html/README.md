@@ -157,6 +157,14 @@ Logged to `errors.json`. Entries for documents this run does not touch are kept;
 | `EmptyArtefactRemoved` | No | An empty paragraph/list item/list/figure or cell-less table was dropped while rendering (any depth). Context has `section`, `page`, `artefact` (`paragraph`/`table`/`list_item`/`list`/`figure`), `count`. | Informational. Count from the record's `html_cleanup`. |
 | `EscapedMarkupRepaired` | No | Double-escaped paired inline markup was turned into real elements while rendering. Context has `section`, `page`, `count`. | Informational. |
 | `CaptionBound` | No | A `Table <number>` paragraph was bound into its table as `<caption>`. Context has `section`, `page`, `count`. | Informational; spot-check bindings in the corpus report. |
+| `InlineMarkupMerged` | No | Split or empty `strong`, `em`, `sup` or `sub` elements were merged (counter `inline_merges`). | Informational. |
+| `CellSpanTrimmed` | No | A cell span that overhung the table edge was trimmed (`cell_spans_trimmed`). | Informational. |
+| `FootnoteMarkerRestored` | No | A footnote marker that the text layer sets raised and small was wrapped in `sup` (`footnote_markers_restored`). `FootnoteMarkerSkipped` counts ambiguous markers left unchanged (`footnote_markers_skipped`). | Informational; spot-check in the corpus report. |
+| `HyphenRestored` | No | A hyphen that the text layer shows in a compound word broken at a line end was restored (`hyphens_restored`). | Informational; spot-check in the corpus report. |
+| `TableJoined` | No | A table split by a page break was joined (`tables_joined`). `FootnoteMoved` counts footnotes moved after the joined table (`footnotes_moved`). | Informational; spot-check in the corpus report. |
+| `HeadingRenumbered` | No | A heading level was set from its printed number (`headings_renumbered`). | Informational. |
+| `ContinuationRowMerged` | No | A wrapped table row was merged into its action row (`continuation_rows_merged`). | Informational. |
+| `ActionIdNormalised` | No | A spaced action ID was written without spaces. Context `where` is `key` (`key_ids_normalised`) or `prose` (`prose_ids_normalised`). | Informational. |
 | `DeclaredOcrPageNotOcred` | No | `ocr_pages` lists a page the converter did not OCR. | Review the declaration; the page may have a text layer. |
 | `StaleAcceptedOcrPage` | No | `accepted_ocr_pages` names a page that is declared, not OCR'd, or now has a usable text layer. | Remove the entry. |
 | `OcrPageNotScanned` | No | `ocr_pages` lists a page that does not exist, or one the converter did not OCR that has a real text layer. | Fix or remove the declaration in `documents.yml`. |
