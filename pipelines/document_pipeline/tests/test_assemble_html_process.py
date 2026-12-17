@@ -81,7 +81,7 @@ class Env:
 
     def run(self, *, doc=None, force=True, override=None, declared_ocr=None, config=None,
             slugs=None, structures=None, detect=None, rasterised=None, declared_graphic=None,
-            read_blocks=None, force_ocr=None):
+            read_blocks=None, force_ocr=None, text_alternatives=None):
         extracts = {s: self._extract(s) for s in self.slugs}
         converts = {s: {"converter": "marker", "converter_version": "1.0",
                         "converter_config_sha256": "c" * 8, "source_sha256": "s" * 8,
@@ -97,6 +97,7 @@ class Env:
             override=override or {}, config=config or CONFIG, store_root=self.tmp,
             pages_base_dir=self.pages_dir, rasterise_root=self.tmp / "ras",
             step_dir=self.step_dir, writer=writer, doc_slug=doc, force_ocr=force_ocr,
+            text_alternatives=text_alternatives,
             read_blocks=read_blocks or (
                 lambda root, rec: (self.blocks[rec["cache_dir"]], self.tmp / "img")))
         writer.finalize()
@@ -234,6 +235,58 @@ def test_text_inside_a_kept_figure_is_not_loss(tmp_path):
     records, errors = run([40, 200, 520, 260])        # image nowhere near the text
     assert not records["doc-a"]["publishable"]
     assert {"error_type": "TextLoss", "page": 2} in records["doc-a"]["blocking_errors"]
+
+
+ALT = {"doc-a": [{"page": 2, "caption": "Governance structure",
+                  "columns": ["Body", "Role"], "rows": [["Government", "Sets policy"]],
+                  "source_pages": [2]}]}
+
+
+def _alt_env(tmp_path, *, image_pages=(2,)):
+    from PIL import Image
+    e = Env(tmp_path)
+    blocks = good_blocks() + [
+        blk(f"pic{p}", p, 350 + i, "<p>chart labels</p>", "Figure", ocr=True,
+            images=[f"images/p{p}_{i}.jpg"]) for i, p in enumerate(image_pages)]
+    blocks.append(blk("lab", 2, 345, "<h3>Chart label</h3>", "SectionHeader", ocr=True))
+    e.add_doc("doc-a", blocks=blocks)
+    (e.tmp / "img" / "images").mkdir(parents=True, exist_ok=True)
+    for i, p in enumerate(image_pages):
+        Image.new("RGB", (8, 8), "white").save(e.tmp / "img" / "images" / f"p{p}_{i}.jpg")
+    return e
+
+
+def test_text_alternative_renders_table_alt_and_demotes_ocr_headings(tmp_path):
+    e = _alt_env(tmp_path)
+    records, errors = e.run(text_alternatives=ALT, declared_ocr={"doc-a": [2]})
+    html = (e.step_dir / "bundles/doc-a/sections/1-introduction/1-1-scope.html").read_text()
+    assert 'alt="Governance structure"' in html
+    assert '<table data-page="2"><caption>Governance structure</caption>' in html
+    assert '<th scope="col">Body</th>' in html and "<td>Sets policy</td>" in html
+    assert html.index("<img") < html.index("<table")
+    assert "<h3" not in html and "<p" in html and "Chart label" in html
+    assert "TextAlternativeUnmatched" not in types(errors)
+
+
+def test_text_alternative_on_a_page_without_an_image_is_blocking(tmp_path):
+    e = _alt_env(tmp_path, image_pages=())
+    records, errors = e.run(text_alternatives=ALT, declared_ocr={"doc-a": [2]})
+    assert "TextAlternativeUnmatched" in types(errors)
+    assert not records["doc-a"]["publishable"]
+
+
+def test_text_alternative_beyond_page_count_is_blocking(tmp_path):
+    e = _alt_env(tmp_path)
+    far = {"doc-a": [{**ALT["doc-a"][0], "page": 40}]}
+    records, errors = e.run(text_alternatives=far, declared_ocr={"doc-a": [2]})
+    assert "TextAlternativeUnmatched" in types(errors)
+
+
+def test_second_image_part_keeps_empty_alt(tmp_path):
+    e = _alt_env(tmp_path, image_pages=(2, 2))
+    e.run(text_alternatives=ALT, declared_ocr={"doc-a": [2]})
+    html = (e.step_dir / "bundles/doc-a/sections/1-introduction/1-1-scope.html").read_text()
+    assert html.count('alt="Governance structure"') == 1 and 'alt=""' in html
 
 
 def test_dropped_paragraph_is_text_loss(env):

@@ -722,7 +722,8 @@ def _render_block(block, mapping, fallback, asset_src, repairs=None, empties=Non
         return [_graphic_figure(block)]
     html = block.get("html") or ""
     if block.get("images"):
-        alt = _plain_alt(html_text(html))
+        alt = (_plain_alt(block["alt_override"]) if "alt_override" in block
+               else _plain_alt(html_text(html)))
         figure = Node("figure")
         for path in block["images"]:
             src = asset_src(block, path)

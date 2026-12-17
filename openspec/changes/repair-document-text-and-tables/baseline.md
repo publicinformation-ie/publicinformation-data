@@ -105,3 +105,8 @@ Re-assembled all 51 documents from cached conversions with only the 2.1 changes 
 - `sustainable-mobility-policy-year-three-progress-report`: 20 pages
 - `sustainable-mobility-policy-year-two-progress-report`: 14 pages
 - `tii-sustainability-implementation-plan-2026`: 2 pages
+
+## 5.2 page-split joins check
+
+After the join step, CAP25 chapter 21 holds the SDG table as one table (15 rows, `data-page` 168 to 170 on its rows). The CAP25 annex bundle still has 84 separate per-Measure tables, because text sits between them. Corpus totals for this run: 210 tables joined, 3 footnotes moved.
+Footnote 47 is not directly after the joined table in the rendered section: the converter did not emit it as a Footnote block there (it is page furniture or merged text), so footnotes_moved did not apply to it.

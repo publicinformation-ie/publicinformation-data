@@ -53,6 +53,7 @@ from steps.assemble_html.image_coverage import image_loss_pages
 from steps.assemble_html.recall import (
     margin_furniture_boxes, normalise_words, page_recall, published_text_by_page,
     reference_text)
+from steps.assemble_html.alternatives import apply_text_alternatives
 from steps.assemble_html.joins import join_split_tables
 from steps.assemble_html.repair import RepairContext
 from steps.assemble_html.sanitise import render_section
@@ -65,7 +66,7 @@ BLOCKING = frozenset({
     "CoverageGap", "TextLoss", "ImageLoss", "UndeclaredOcrPage", "PageCountMismatch",
     "ConversionMissing", "StructureMissing", "StructureUnpublishable",
     "GraphicPagesUnpublishable", "GraphicPagesMissing", "ImageMissing",
-    "AssembleHtmlFailed"})
+    "AssembleHtmlFailed", "TextAlternativeUnmatched"})
 # render_section cleanup kinds -> (error_type, counter key in record["html_cleanup"])
 _CLEANUP_KINDS = {
     "empty_paragraph": ("EmptyArtefactRemoved", "empty_paragraphs"),
@@ -187,7 +188,8 @@ def unpublishable_record(slug: str, errors: list, **extra) -> dict:
 def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                    conversion_dir: Path, structure: dict, text_pages: dict, page_count: int,
                    page_sizes: dict, graphic_pages: list, ocr_declared, override: dict,
-                   config: dict, force_ocr: bool = False, page_data: dict | None = None) -> Built:
+                   config: dict, force_ocr: bool = False, page_data: dict | None = None,
+                   text_alternatives: list | None = None) -> Built:
     """Pure assembly of one document (no filesystem writes; reads only
     `conversion_dir` to confirm referenced images, "images/<name>", exist)."""
     errors: list = []
@@ -272,6 +274,9 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
 
     # --- cut ---
     blocks = substitute_graphic_pages(blocks, graphic_pages)
+    blocks, alt_errors = apply_text_alternatives(blocks, text_alternatives, page_count)
+    for error_type, message, context in alt_errors:
+        errors.append(_error(error_type, message, {**ctx, **context}))
     cut = cut_blocks(blocks, structure, doc_slug=slug,
                      tolerance_pt=config["tolerance_pt"], window_pt=config["window_pt"],
                      window_blocks=config["window_blocks"])
@@ -584,7 +589,7 @@ def _graphic_pages(slug, detect, rasterised, declared_graphic) -> tuple:
 def process(slugs, *, converts, structures, extracts, detect, rasterised, declared_ocr,
             declared_graphic, override, config, store_root, pages_base_dir,
             rasterise_root, step_dir, writer, doc_slug=None, verbose=False,
-            read_blocks=read_conversion, force_ocr=None) -> None:
+            read_blocks=read_conversion, force_ocr=None, text_alternatives=None) -> None:
     """Assemble each document and write its bundle, record and errors."""
     step_dir = Path(step_dir)
     targets = [s for s in slugs if doc_slug is None or s == doc_slug]
@@ -641,7 +646,8 @@ def process(slugs, *, converts, structures, extracts, detect, rasterised, declar
                     page_sizes={int(p["number"]): p.get("height") for p in extract["pages"]},
                     graphic_pages=graphic,
                     ocr_declared=declared_ocr.get(slug), override=override.get(slug, {}),
-                    config=config, force_ocr=bool((force_ocr or {}).get(slug)))
+                    config=config, force_ocr=bool((force_ocr or {}).get(slug)),
+                    text_alternatives=(text_alternatives or {}).get(slug))
                 record, errors = built.record, built.errors
             write_bundle(step_dir, slug, built, graphic, rasterise_root)
         except Exception as e:
@@ -699,6 +705,8 @@ def main():
             force_ocr={d["doc_slug"]: bool((d.get("converter_options") or {})
                                            .get("force_ocr"))
                        for d in documents if d.get("converter_options")},
+            text_alternatives={d["doc_slug"]: d["text_alternatives"] for d in documents
+                               if d.get("text_alternatives")},
             override=load_override(), config=load_config(), store_root=common.store_root(),
             pages_base_dir=steps_dir / "extract_pages",
             rasterise_root=steps_dir / "rasterise_graphic_pages" / "assets",
