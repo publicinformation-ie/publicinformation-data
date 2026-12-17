@@ -9,9 +9,9 @@
 
 ## 2. Missingness vocabulary
 
-- [ ] 2.1 Write `reference/semantics/schemes/missingness.yml` with the nine concepts. Each needs a definition, an `absence_verified` flag and a scope note saying the values must not be counted as zero, false or a negative outcome (design D4). Verify the generator accepts it.
+- [x] 2.1 Write `reference/semantics/schemes/missingness.yml` with the nine concepts. Each needs a definition, an `absence_verified` flag and a scope note saying the values must not be counted as zero, false or a negative outcome (design D4). Verify the generator accepts it.
 - [ ] 2.2 Have the user review the missingness definitions and record `reviewed_by`/`reviewed_on` in the YAML. Verify that the generator refuses to publish a scheme with no review record.
-- [ ] 2.3 Generate `public/vocabularies/missingness.*`, `public/ns/missingness/index.html` and `public/catalog/dataset-missingness.ttl`. Add `tests/test_missingness_vocabulary.py` covering exactly nine notations, `unmatched` marked unverified, and the `not_recorded` scope note. Verify that the test passes.
+- [x] 2.3 Generate `public/vocabularies/missingness.*`, `public/ns/missingness/index.html` and `public/catalog/dataset-missingness.ttl`. Add `tests/test_missingness_vocabulary.py` covering exactly nine notations, `unmatched` marked unverified, and the `not_recorded` scope note. Verify that the test passes.
 
 ## 3. FOI vocabularies
 
