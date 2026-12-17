@@ -245,7 +245,7 @@ def _text_is_empty(text: str) -> bool:
 _EMPTY_KINDS = ("empty_paragraph", "empty_list_item", "empty_list", "empty_figure",
                 "empty_table_row", "cell_span_trimmed", "footnote_marker_restored",
                 "footnote_marker_skipped", "hyphen_restored", "continuation_row_merged",
-                "key_id_normalised", "prose_id_normalised")
+                "key_id_normalised", "prose_id_normalised", "heading_renumbered")
 
 
 def _has_content(node: Node) -> bool:
@@ -565,6 +565,41 @@ def heading_tags(blocks: list) -> tuple[dict, str]:
     return mapping, (mapping[levels[-1]] if levels else "h4")
 
 
+_HEADING_NUMBER_RE = re.compile(r"^\s*(\d{1,2}(?:\.\d{1,2})*)\.?\s")
+
+
+def numbered_heading_tags(blocks: list, mapping: dict, fallback: str) -> dict:
+    """`{id(block): tag}` for the section's headings when any is numbered (D7).
+
+    A numbered heading's depth (`4.2.1` is 3) relative to the shallowest
+    numbered heading in the section gives its rank (h2, h3, h4; deeper stays
+    h4), whatever level the converter reported. An unnumbered heading keeps its
+    converter-level tag but sits at most one rank below the last numbered
+    heading, so the outline never skips a level. Printed gaps are kept; nothing
+    is invented. No numbered heading: an empty dict (rank-order mapping)."""
+    heads = [b for b in blocks if not b.get("furniture") and is_heading(b)]
+    depth = {}
+    for b in heads:
+        m = _HEADING_NUMBER_RE.match(html_text(b.get("html") or ""))
+        if m:
+            depth[id(b)] = m.group(1).count(".") + 1
+    if not depth:
+        return {}
+    base = min(depth.values())
+    out: dict = {}
+    last_rank = None
+    for b in heads:
+        if id(b) in depth:
+            rank = min(2 + depth[id(b)] - base, 4)
+            last_rank = rank
+        else:
+            rank = int(mapping.get(b.get("level"), fallback)[1:])
+            if last_rank is not None:
+                rank = min(rank, last_rank + 1, 4)
+        out[id(b)] = f"h{rank}"
+    return out
+
+
 def render_section(blocks: list, *,
                    asset_src: Callable[[dict, str], str | None],
                    on_cleanup: Callable[[str, int, int], None] | None = None,
@@ -602,6 +637,8 @@ def render_section(blocks: list, *,
     if flags is None and repair is not None:
         flags = repair.flags
     mapping, fallback = heading_tags(blocks)
+    numbered = (numbered_heading_tags(blocks, mapping, fallback)
+                if _repair.flag_on(flags, "heading_numbering") else {})
     staged: list[tuple[Node, dict]] = []
     for block in blocks:
         if block.get("furniture"):
@@ -609,7 +646,10 @@ def render_section(blocks: list, *,
         repairs = [0, 0]
         empties: dict = {}
         nodes = _render_block(block, mapping, fallback, asset_src, repairs, empties,
-                              repair=repair, flags=flags)
+                              repair=repair, flags=flags, numbered=numbered)
+        if id(block) in numbered and numbered[id(block)] != mapping.get(
+                block.get("level"), fallback):
+            empties["heading_renumbered"] = empties.get("heading_renumbered", 0) + 1
         if repairs[0]:
             emit("escaped_markup_repair", block, repairs[0])
         if repairs[1]:
@@ -677,7 +717,7 @@ def _graphic_figure(block: dict) -> Node:
 
 
 def _render_block(block, mapping, fallback, asset_src, repairs=None, empties=None,
-                  repair=None, flags=None) -> list[Node]:
+                  repair=None, flags=None, numbered=None) -> list[Node]:
     if block.get("type") == "GraphicPage":
         return [_graphic_figure(block)]
     html = block.get("html") or ""
@@ -693,7 +733,7 @@ def _render_block(block, mapping, fallback, asset_src, repairs=None, empties=Non
     if repair is not None:
         _apply_repairs(root, int(block["page"]), repair, empties if empties is not None else {})
     if is_heading(block):
-        tag = mapping.get(block.get("level"), fallback)
+        tag = (numbered or {}).get(id(block)) or mapping.get(block.get("level"), fallback)
         heading = Node(tag)
         heading.children = _flatten_inline(root)
         if _repair.flag_on(flags, "inline_merge"):

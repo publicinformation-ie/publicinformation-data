@@ -519,7 +519,7 @@ def test_cleanup_events_logged_and_counted(tmp_path):
                                           "footnote_markers_restored", "footnote_markers_skipped",
                                           "hyphens_restored", "continuation_rows_merged",
                                           "key_ids_normalised", "prose_ids_normalised",
-                                          "tables_joined", "footnotes_moved")}}
+                                          "tables_joined", "footnotes_moved", "headings_renumbered")}}
     empty = next(x for x in errors if x["error_type"] == "EmptyArtefactRemoved")
     assert empty["context"]["page"] == 2 and empty["context"]["artefact"] == "paragraph"
     assert empty["context"]["section"] == "1-introduction/1-1-scope"

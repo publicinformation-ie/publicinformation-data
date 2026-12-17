@@ -470,3 +470,38 @@ def test_row_page_kept_only_when_different_from_table():
     assert "<tr>" in same
     diff = render([blk("t", 5, '<table><tr data-page="6"><td>a</td></tr></table>', type="Table")])
     assert '<tr data-page="6">' in diff
+
+
+# --- heading levels from printed numbering (6.1) ---
+
+def _h(i, text, level, page=37):
+    return blk(f"h{i}", page, f"<h{level}>{text}</h{level}>", type="SectionHeader", level=level)
+
+
+def test_numbering_sets_heading_depth_whatever_converter_level():
+    heads = [(1, "4.1 Overview", 6), (2, "4.2 Governance", 5), (3, "4.2.1 Government", 3),
+             (4, "4.2.2 Board", 6), (5, "4.2.5 Delivery", 5), (6, "4.4 Public Sector", 6),
+             (7, "4.5 Next", 1), (8, "4.5.1 Detail", 6), (9, "4.6 End", 2)]
+    html = render([_h(*x) for x in heads])
+    tags = re.findall(r"<(h\d) data-page=\"37\">(\S+)", html)
+    assert tags == [("h2", "4.1"), ("h2", "4.2"), ("h3", "4.2.1"), ("h3", "4.2.2"),
+                    ("h3", "4.2.5"), ("h2", "4.4"), ("h2", "4.5"), ("h3", "4.5.1"),
+                    ("h2", "4.6")]
+    assert "4.3" not in html
+
+
+def test_unnumbered_heading_never_skips_a_level():
+    html = render([_h(1, "4.1 Overview", 2), _h(2, "Chart label", 6)])
+    assert '<h3 data-page="37">Chart label' in html
+
+
+def test_no_numbered_headings_keeps_rank_order_mapping():
+    html = render([_h(1, "Alpha", 1), _h(2, "Beta", 4), _h(3, "Gamma", 6)])
+    assert re.findall(r"<(h\d) ", html) == ["h2", "h3", "h4"]
+
+
+def test_numbering_event_counted():
+    seen = []
+    render_section([_h(1, "4.1 A", 6), _h(2, "4.1.1 B", 6)], asset_src=stub,
+                   on_cleanup=lambda k, p, c: seen.append(k))
+    assert "heading_renumbered" in seen
