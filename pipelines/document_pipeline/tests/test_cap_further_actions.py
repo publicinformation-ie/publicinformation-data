@@ -6,14 +6,17 @@ from steps.extract_actions.cap_further_actions import (
     Word,
     classify_line,
     extract_cap_further_actions,
+    find_header,
+    group_by_band,
     group_lines,
     header_action_x0,
     join_action_lines,
 )
 
-_PDF = (pathlib.Path(__file__).resolve().parents[1]
-        / "steps/fetch_pdfs/pdfs"
-        / "climate-action-plan-2026-2027.pdf")
+_PDF_DIR = pathlib.Path(__file__).resolve().parents[1] / "steps/fetch_pdfs/pdfs"
+_PDF = _PDF_DIR / "climate-action-plan-2026-2027.pdf"
+_PDF_25 = _PDF_DIR / "climate-action-plan-2025.pdf"
+_PDF_24 = _PDF_DIR / "climate-action-plan-2024.pdf"
 
 
 def _header():
@@ -123,3 +126,79 @@ def test_extract_cap_further_actions_rebuilds_wrapped_topics_and_headings():
     # mistaken for another action row.
     assert by_code["AG/26/6"]["action"].startswith(
         "In addition to AG/25/5, support the investments")
+
+
+def test_classify_line_reads_a_printed_flag_as_part_of_the_reference_cell():
+    for printed in ("TR/24/1(TF)", "TR/24/4 (TF)", "TR/24/17 TF", "TR/24/23 (NR)"):
+        words = [Word(printed.split(" ")[0], 61.0, 100.0, 328.0, 340.0)]
+        if " " in printed:
+            words.append(Word(printed.split(" ", 1)[1], 104.0, 120.0, 328.0, 340.0))
+        words.append(Word("Progress", 192.0, 230.0, 328.0, 340.0))
+        kind, left, right = classify_line(words, 192.0)
+        assert (kind, left, right) == ("action", printed, "Progress"), printed
+
+
+def test_find_header_reads_the_one_line_and_the_wrapped_header():
+    one = [Word("Action", 61.0, 90.0, 150.0, 160.0), Word("Number", 101.0, 140.0, 150.0, 160.0),
+           Word("Action", 164.0, 190.0, 150.0, 160.0)]
+    assert find_header([one]) == (0, 164.0, 61.0)
+    # CAP24: the narrow Number cell wraps under the first Action.
+    top = [Word("Action", 61.0, 90.0, 215.0, 225.0), Word("Action", 135.0, 160.0, 215.0, 225.0)]
+    below = [Word("Number", 61.0, 100.0, 230.0, 240.0)]
+    assert find_header([top, below]) == (1, 135.0, 61.0)
+    assert find_header([top]) is None
+    assert find_header([[Word("Action", 61.0, 90.0, 1.0, 2.0)]]) is None
+
+
+def test_group_by_band_keeps_lines_of_one_ruled_row_together():
+    def line(top):
+        return (Word("x", 100.0, 110.0, top, top + 10.0),)
+    lines = [line(185.0), line(189.0), line(197.0), line(222.0)]
+    edges = [179.0, 216.0, 244.0]
+    groups = group_by_band(lines, edges)
+    assert [len(g) for g in groups] == [3, 1]
+    # No rules: every line stays alone, so the line-by-line reading is unchanged.
+    assert [len(g) for g in group_by_band(lines, [])] == [1, 1, 1, 1]
+
+
+@pytest.mark.skipif(not _PDF.exists(), reason="CAP 2026/2027 source PDF not fetched")
+def test_cap_2026_rows_carry_the_reference_font_that_marks_annex_actions():
+    actions, _ = extract_cap_further_actions(str(_PDF), "cap-2026")
+    fonts = {}
+    for action in actions:
+        fonts.setdefault(action["columns"]["Reference Font"], []).append(
+            action["columns"]["Action Number"])
+    assert {font: len(codes) for font, codes in fonts.items()} == {
+        "Arial-BoldMT": 103, "ArialMT": 4}
+    assert sorted(fonts["ArialMT"]) == ["LU/26/1", "TR/26/4", "TR/26/5", "TR/26/6"]
+
+
+@pytest.mark.skipif(not _PDF_25.exists(), reason="CAP 2025 source PDF not fetched")
+def test_cap_2025_plan_yields_167_rows_with_their_whole_text_and_fonts():
+    actions, errors = extract_cap_further_actions(str(_PDF_25), "cap-2025")
+    assert errors == []
+    assert len(actions) == 167
+    by_code = {a["columns"]["Action Number"]: a for a in actions}
+    assert len(by_code) == 167
+    fonts = [a["columns"]["Reference Font"] for a in actions]
+    assert fonts.count("Lato-Heavy") == 82 and fonts.count("Lato-Semibold") == 85
+    # The reference is centred in a tall row: the first text line prints above
+    # the line that holds it, and must still start the action.
+    assert by_code["JM/25/1"]["action"] == (
+        "Support the economic diversification of the local economy through the "
+        "development of the regenerative Tourism sector.")
+    assert by_code["JM/25/3"]["action"].startswith("Support piloting, demonstration")
+
+
+@pytest.mark.skipif(not _PDF_24.exists(), reason="CAP 2024 source PDF not fetched")
+def test_cap_2024_plan_yields_227_rows_across_both_header_layouts():
+    actions, errors = extract_cap_further_actions(str(_PDF_24), "cap-2024")
+    assert errors == []
+    assert len(actions) == 227
+    codes = [a["columns"]["Action Number"] for a in actions]
+    assert len(set(codes)) == 227
+    assert "TR/24/1(TF)" in codes and "TR/24/4 (TF)" in codes and "TR/24/23 (NR)" in codes
+    assert {"TR/24/8 (TF)", "TR/24/10", "TR/24/26"} <= set(codes)
+    assert {a["columns"]["Reference Font"] for a in actions} == {"Lato-Regular"}
+    by_code = {a["columns"]["Action Number"]: a for a in actions}
+    assert by_code["CE/24/1"]["action"].startswith("Develop a new levy on")
