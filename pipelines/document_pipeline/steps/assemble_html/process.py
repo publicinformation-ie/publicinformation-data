@@ -73,11 +73,14 @@ _CLEANUP_KINDS = {
     "empty_figure": ("EmptyArtefactRemoved", "empty_figures"),
     "escaped_markup_repair": ("EscapedMarkupRepaired", "escaped_markup_repairs"),
     "caption_bound": ("CaptionBound", "captions_bound"),
+    "inline_merge": ("InlineMarkupMerged", "inline_merges"),
+    "empty_table_row": ("EmptyArtefactRemoved", "empty_table_rows"),
+    "cell_span_trimmed": ("CellSpanTrimmed", "cell_spans_trimmed"),
 }
 # artefact context value per empty kind (EmptyArtefactRemoved errors)
 _EMPTY_ARTEFACT = {"empty_paragraph": "paragraph", "empty_table": "table",
                    "empty_list_item": "list_item", "empty_list": "list",
-                   "empty_figure": "figure"}
+                   "empty_figure": "figure", "empty_table_row": "table_row"}
 UPSTREAM_FAILURES = frozenset({
     "ConversionMissing", "StructureMissing", "StructureUnpublishable",
     "GraphicPagesUnpublishable", "GraphicPagesMissing"})
@@ -160,7 +163,8 @@ def unpublishable_record(slug: str, errors: list, **extra) -> dict:
             "html_cleanup": {"empty_paragraphs": 0, "empty_tables": 0,
                              "empty_list_items": 0, "empty_lists": 0,
                              "empty_figures": 0,
-                             "escaped_markup_repairs": 0, "captions_bound": 0},
+                             "escaped_markup_repairs": 0, "captions_bound": 0,
+                      "inline_merges": 0, "empty_table_rows": 0, "cell_spans_trimmed": 0},
             "recall": {}, "ocr_pages": [],
             "upstream_failed": any(e["error_type"] in UPSTREAM_FAILURES for e in errors),
             "publishable": False, "blocking_errors": blocking}
@@ -276,7 +280,8 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
     heading_text_by_page: dict = {}
     cleanup_counts = {"empty_paragraphs": 0, "empty_tables": 0,
                       "empty_list_items": 0, "empty_lists": 0, "empty_figures": 0,
-                      "escaped_markup_repairs": 0, "captions_bound": 0}
+                      "escaped_markup_repairs": 0, "captions_bound": 0,
+                      "inline_merges": 0, "empty_table_rows": 0, "cell_spans_trimmed": 0}
     for key, sblocks in cut.sections.items():
         chapter, section = key.split("/", 1)
         heading = cut.heading_blocks.get(key)
@@ -289,12 +294,16 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                     "empty_list_item": "empty list item", "empty_list": "empty list",
                     "empty_figure": "empty figure",
                     "escaped_markup_repair": "double-escaped inline markup",
-                    "caption_bound": "table caption"}[kind]
+                    "caption_bound": "table caption",
+                    "inline_merge": "split or empty inline element",
+                    "empty_table_row": "empty table row",
+                    "cell_span_trimmed": "cell overhanging the table edge"}[kind]
             errors.append(_error(
                 error_type,
                 f"{count} x {what} on page {page} in section {_key}. Informational: "
                 + ("removed before publishing." if kind.startswith("empty_")
-                   else "repaired while publishing." if kind == "escaped_markup_repair"
+                   else "repaired while publishing." if kind in (
+                       "escaped_markup_repair", "inline_merge", "cell_span_trimmed")
                    else "bound to its table while publishing."),
                 {**ctx, "section": _key, "page": page, "count": count, **extra}))
 

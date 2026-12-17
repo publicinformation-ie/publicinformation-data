@@ -513,7 +513,9 @@ def test_cleanup_events_logged_and_counted(tmp_path):
     assert r["html_cleanup"] == {"empty_paragraphs": 1, "empty_tables": 0,
                                   "empty_list_items": 0, "empty_lists": 0,
                                   "empty_figures": 0,
-                                  "escaped_markup_repairs": 1, "captions_bound": 1}
+                                  "escaped_markup_repairs": 1, "captions_bound": 1,
+                                      "inline_merges": 0, "empty_table_rows": 0,
+                                      "cell_spans_trimmed": 0}
     empty = next(x for x in errors if x["error_type"] == "EmptyArtefactRemoved")
     assert empty["context"]["page"] == 2 and empty["context"]["artefact"] == "paragraph"
     assert empty["context"]["section"] == "1-introduction/1-1-scope"
