@@ -1,0 +1,54 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+
+<https://data.publicinformation.ie/dataset/foi-known-issue>
+    a dcat:Dataset ;
+    dct:title "FOI known-issue type"@en ;
+    dct:description "The `issue_type` values in the `known_issues` entries of published FOI disclosure rows. Each entry is an extraction-confidence signal recorded where the pipeline could not map a cell to a canonical value or date; an empty list means none were flagged, not that the row is verified. The published schema declares `known_issues` as strings while the per-body files hold {field, issue_type, raw_value} objects; that mismatch is documented in the bindings and is not fixed here."@en ;
+    dct:publisher <https://www.publicinformation.ie/> ;
+    dct:creator <https://www.publicinformation.ie/> ;
+    dct:issued "2026-12-17"^^xsd:date ;
+    dct:modified "2026-12-17"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core#> ;
+    dct:relation <https://data.publicinformation.ie/dataset/foi-disclosures> ;
+    dcat:keyword "vocabulary", "SKOS", "open data"@en ;
+    dcat:theme <http://data.europa.eu/m8g/GOVERNMENT> ;
+    dcat:contactPoint [
+        a vcard:Organization ;
+        vcard:fn "PublicInformation.ie" ;
+        vcard:hasEmail <mailto:dave@publicinformation.ie> ;
+    ] ;
+    dcat:distribution [
+        a dcat:Distribution ;
+        dct:title "FOI known-issue type (JSON)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+        dcat:accessURL <https://data.publicinformation.ie/vocabularies/foi-known-issue.json> ;
+        dcat:downloadURL <https://data.publicinformation.ie/vocabularies/foi-known-issue.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "application/json" ;
+    ] , [
+        a dcat:Distribution ;
+        dct:title "FOI known-issue type (CSV)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+        dcat:accessURL <https://data.publicinformation.ie/vocabularies/foi-known-issue.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/vocabularies/foi-known-issue.csv> ;
+        dct:conformsTo <http://www.w3.org/ns/csvw> ;
+        dct:conformsTo <https://data.publicinformation.ie/vocabularies/foi-known-issue.csv-metadata.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/csv" ;
+    ] , [
+        a dcat:Distribution ;
+        dct:title "FOI known-issue type (Turtle)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/TTL> ;
+        dcat:accessURL <https://data.publicinformation.ie/vocabularies/foi-known-issue.ttl> ;
+        dcat:downloadURL <https://data.publicinformation.ie/vocabularies/foi-known-issue.ttl> ;
+        dct:conformsTo <http://www.w3.org/2004/02/skos/core#> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/turtle" ;
+    ] .

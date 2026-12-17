@@ -1,0 +1,38 @@
+# PublicInformation.ie open data
+
+> PublicInformation.ie publishes open data about Irish public bodies: FOI disclosure logs, council motions, SPC meetings, active-travel allocations, public body actions, staff numbers and transport responsibilities. Read these four rules before you analyse any dataset.
+
+1. Coverage is partial. Most datasets cover only the bodies and years that were found and processed. Check the `coverage` block of each dataset in [status.json](https://data.publicinformation.ie/status.json) before you read a count as a national total.
+2. Absence is not zero. A blank, a held row or a withheld row is not a zero or a "no". Read the [missingness vocabulary](https://data.publicinformation.ie/vocabularies/missingness.md) and exclude those states from rates.
+3. The same field name can mean different things. A `status` in motions is not a `status` in actions. Read the [glossary](https://data.publicinformation.ie/vocabularies/glossary.md) before you compare or pool fields across datasets.
+4. Compute figures with the published definitions. Use the formulas, filters and caveats in [metrics.json](https://data.publicinformation.ie/semantics/metrics.json) so a figure can be checked against one documented method.
+
+## Start here
+
+- [status.json](https://data.publicinformation.ie/status.json): freshness, size, pipeline state, errors, coverage and known limitations of every dataset
+- [Vocabulary registry](https://data.publicinformation.ie/vocabularies/registry.json): every published vocabulary, its steward, status and known gaps
+- [Glossary](https://data.publicinformation.ie/vocabularies/glossary.md): every term with its definition and URI, and fields whose meaning differs between datasets
+- [Bindings](https://data.publicinformation.ie/semantics/bindings.json): which dataset fields and values map to which vocabulary concept, with match level and caveat
+- [Metric definitions](https://data.publicinformation.ie/semantics/metrics.json): declarative formulas with worked examples
+
+## Datasets
+
+- [FOI disclosure logs](https://data.publicinformation.ie/latest/foi-disclosures/README.md): `foi-disclosures`. [schema](https://data.publicinformation.ie/schemas/foi-disclosures.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-foi-disclosures.ttl), [bindings](https://data.publicinformation.ie/semantics/bindings.json), [error summary](https://data.publicinformation.ie/status-errors/foi-disclosures.json)
+- [FOI request files](https://data.publicinformation.ie/latest/foi-request-files/README.md): `foi-request-files`. [schema](https://data.publicinformation.ie/schemas/foi-request-files.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-foi-request-files.ttl), [error summary](https://data.publicinformation.ie/status-errors/foi-request-files.json)
+- [Council motions](https://data.publicinformation.ie/latest/motions/README.md): `motions`. [schema](https://data.publicinformation.ie/schemas/motions.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-motions.ttl), [bindings](https://data.publicinformation.ie/semantics/bindings.json), [metrics](https://data.publicinformation.ie/semantics/metrics.json), [error summary](https://data.publicinformation.ie/status-errors/motions.json)
+- [SPC meetings](https://data.publicinformation.ie/latest/spc-meetings/README.md): `spc-meetings`. [schema](https://data.publicinformation.ie/schemas/spc-meetings.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-spc-meetings.ttl), [bindings](https://data.publicinformation.ie/semantics/bindings.json), [error summary](https://data.publicinformation.ie/status-errors/spc-meetings.json)
+- [Active travel allocations](https://data.publicinformation.ie/latest/active-travel-allocations/README.md): `active-travel-allocations`. [schema](https://data.publicinformation.ie/schemas/active-travel-allocations.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-active-travel-allocations.ttl), [bindings](https://data.publicinformation.ie/semantics/bindings.json), [metrics](https://data.publicinformation.ie/semantics/metrics.json), [error summary](https://data.publicinformation.ie/status-errors/active-travel-allocations.json)
+- [Public body actions](https://data.publicinformation.ie/latest/public-body-actions/README.md): `public-body-actions`. [schema](https://data.publicinformation.ie/schemas/public-body-actions.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-public-body-actions.ttl), [bindings](https://data.publicinformation.ie/semantics/bindings.json), [error summary](https://data.publicinformation.ie/status-errors/public-body-actions.json)
+- [data.gov.ie links](https://data.publicinformation.ie/latest/data-gov-ie-links/README.md): `data-gov-ie-links`. [schema](https://data.publicinformation.ie/schemas/data-gov-ie-links.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-data-gov-ie-links.ttl)
+- [datacatalogue.gov.ie links](https://data.publicinformation.ie/latest/datacatalogue-gov-ie-links/README.md): `datacatalogue-gov-ie-links`. [schema](https://data.publicinformation.ie/schemas/datacatalogue-gov-ie-links.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-datacatalogue-gov-ie-links.ttl)
+- [lobbying.ie links](https://data.publicinformation.ie/latest/lobbying-ie-links/README.md): `lobbying-ie-links`. [schema](https://data.publicinformation.ie/schemas/lobbying-ie-links.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-lobbying-ie-links.ttl)
+- [Staff numbers](https://data.publicinformation.ie/latest/staff-numbers/README.md): `staff-numbers`. [schema](https://data.publicinformation.ie/schemas/staff-numbers.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-staff-numbers.ttl), [bindings](https://data.publicinformation.ie/semantics/bindings.json)
+- [Who does what](https://data.publicinformation.ie/latest/who-does-what/README.md): `who-does-what`. [schema](https://data.publicinformation.ie/schemas/who-does-what.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-who-does-what.ttl)
+- [Public bodies](https://data.publicinformation.ie/latest/public-bodies/README.md): `public-bodies`. [schema](https://data.publicinformation.ie/schemas/public-bodies.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-public-bodies.ttl), [bindings](https://data.publicinformation.ie/semantics/bindings.json)
+- [Consultation feeds](https://data.publicinformation.ie/latest/consultation-feeds/README.md): `consultation-feeds`. [schema](https://data.publicinformation.ie/schemas/consultation-feeds.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-consultation-feeds.ttl)
+- [Transport policies](https://data.publicinformation.ie/latest/transport-policies/README.md): `transport-policies`. [schema](https://data.publicinformation.ie/schemas/transport-policies.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-transport-policies.ttl)
+- [Transport RACI](https://data.publicinformation.ie/latest/transport-raci/README.md): `transport-raci`. [schema](https://data.publicinformation.ie/schemas/transport-raci.schema.json), [catalogue record](https://data.publicinformation.ie/catalog/dataset-transport-raci.ttl), [bindings](https://data.publicinformation.ie/semantics/bindings.json)
+
+## Vocabularies
+
+- [Vocabulary registry](https://data.publicinformation.ie/vocabularies/registry.json): lists every vocabulary with links to its Turtle, JSON, CSV and resolver page

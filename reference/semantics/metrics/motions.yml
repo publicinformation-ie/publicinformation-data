@@ -1,0 +1,71 @@
+review:
+  reviewed_by: "PublicInformation.ie maintainer"
+  reviewed_on: "2026-12-17"
+dataset: motions
+metrics:
+  - id: motions.count
+    title: Motions published
+    definition: The number of published motion rows (motion_id), for each public body and each calendar year of meeting_date.
+    formula: {aggregate: count, field: motion_id, group_by: [public_body_id, year(meeting_date)]}
+    optional_group_by: [meeting_type]
+    unit: motions
+    time_grain: calendar year of meeting_date
+    caveat: >-
+      Rows include full-council, municipal-district and committee meetings; filter or group by meeting_type to
+      compare like with like. Motions held back for a doubtful meeting date are absent. Only bodies whose minutes
+      the pipeline reached have rows, so a missing body means no data, not no motions.
+    version: 1.0.0
+    examples:
+      - {group_by: [public_body_id, "year(meeting_date)"], select: {public_body_id: "1162", "year(meeting_date)": "2018"}}
+  - id: motions.carried-rate
+    title: Share of motions carried
+    definition: >-
+      Motions with status carried or carried_as_amended, divided by all motions whose outcome was recorded.
+      Motions with status not_recorded are left out of both the numerator and the denominator.
+    formula:
+      aggregate: ratio
+      numerator: {aggregate: count, field: motion_id, filters: [{field: status, op: in, value: [carried, carried_as_amended]}]}
+      denominator: {aggregate: count, field: motion_id}
+      group_by: [year(meeting_date)]
+    optional_group_by: [public_body_id, meeting_type]
+    unit: ratio (0 to 1)
+    time_grain: calendar year of meeting_date
+    caveat: >-
+      The rate covers only motions with a recorded outcome. Withdrawn and deferred motions stay in the
+      denominator as not carried. Held-back motions are absent.
+    version: 1.0.0
+    examples:
+      - {group_by: ["year(meeting_date)"], select: {"year(meeting_date)": "2025"}}
+  - id: motions.outcome-recorded-rate
+    title: Share of motions with a recorded outcome
+    definition: Motions whose status is not not_recorded, divided by all published motions.
+    formula:
+      aggregate: ratio
+      numerator: {aggregate: count, field: motion_id, filters: [{field: status, op: not_in, value: [not_recorded]}]}
+      denominator: {aggregate: count, field: motion_id}
+      group_by: [year(meeting_date)]
+      include_missing: true
+      include_missing_reason: >-
+        The metric measures how often the minutes record an outcome, so the not_recorded motions must stay in the
+        denominator.
+    optional_group_by: [public_body_id]
+    unit: ratio (0 to 1)
+    time_grain: calendar year of meeting_date
+    caveat: >-
+      This measures the minutes, not the council. Low values reflect how minutes are written or how the extractor
+      read them. Held-back motions are absent.
+    version: 1.0.0
+    examples:
+      - {group_by: ["year(meeting_date)"], select: {"year(meeting_date)": "2025"}}
+  - id: motions.authorities-with-motions
+    title: Authorities with published motions
+    definition: The number of distinct public bodies (public_body_id) that have at least one published motion.
+    formula: {aggregate: count_distinct, field: public_body_id}
+    unit: public bodies
+    time_grain: all published years
+    caveat: >-
+      The count is of bodies whose minutes were found and extracted, not of all councils. The coverage entry gives
+      the denominator (local authorities) once agreed.
+    version: 1.0.0
+    examples:
+      - {}

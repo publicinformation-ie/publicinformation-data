@@ -1,0 +1,237 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pi: <https://data.publicinformation.ie/ns/terms#> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type>
+    a skos:ConceptScheme ;
+    dct:title "FOI requester type"@en ;
+    skos:scopeNote "The sixteen canonical requester categories the pipeline assigns to the `requester_type` field of FOI disclosure logs. They are the categories public bodies use, not a harmonised scale: several overlap (Journalist and Media; Individual, Member of the Public and Public; Personal and Non-Personal), are not merged, and must not be summed as if they were distinct groups."@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:creator "PublicInformation.ie" ;
+    dct:issued "2026-12-17"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    pi:status "active" ;
+    skos:hasTopConcept <https://data.publicinformation.ie/ns/foi-requester-type#journalist>, <https://data.publicinformation.ie/ns/foi-requester-type#other>, <https://data.publicinformation.ie/ns/foi-requester-type#member-of-the-public>, <https://data.publicinformation.ie/ns/foi-requester-type#non-personal>, <https://data.publicinformation.ie/ns/foi-requester-type#client>, <https://data.publicinformation.ie/ns/foi-requester-type#business-interest-group>, <https://data.publicinformation.ie/ns/foi-requester-type#elected-oireachtas>, <https://data.publicinformation.ie/ns/foi-requester-type#elected-councillor>, <https://data.publicinformation.ie/ns/foi-requester-type#elected-unknown>, <https://data.publicinformation.ie/ns/foi-requester-type#media>, <https://data.publicinformation.ie/ns/foi-requester-type#individual>, <https://data.publicinformation.ie/ns/foi-requester-type#personal>, <https://data.publicinformation.ie/ns/foi-requester-type#staff>, <https://data.publicinformation.ie/ns/foi-requester-type#public>, <https://data.publicinformation.ie/ns/foi-requester-type#solicitor>, <https://data.publicinformation.ie/ns/foi-requester-type#appellant> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#journalist>
+    a skos:Concept ;
+    skos:notation "journalist" ;
+    skos:prefLabel "Journalist"@en ;
+    skos:definition "A requester the body records as a journalist."@en ;
+    skos:scopeNote "Overlaps Media: bodies use either label for press requests. The two are not merged; do not treat them as disjoint or sum them as distinct groups."@en ;
+    skos:hiddenLabel "journalists" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#other>
+    a skos:Concept ;
+    skos:notation "other" ;
+    skos:prefLabel "Other"@en ;
+    skos:definition "A requester the body records as other, or simply as an applicant, without a more specific category."@en ;
+    skos:scopeNote "A residual category whose content differs between bodies."@en ;
+    skos:hiddenLabel "applicant" ;
+    skos:hiddenLabel "others" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#member-of-the-public>
+    a skos:Concept ;
+    skos:notation "member-of-the-public" ;
+    skos:prefLabel "Member of the Public"@en ;
+    skos:definition "A requester the body records as a member of the public."@en ;
+    skos:scopeNote "Overlaps Individual and Public. They are not merged; do not sum them as if disjoint."@en ;
+    skos:hiddenLabel "a member of the public" ;
+    skos:hiddenLabel "member of public" ;
+    skos:hiddenLabel "mop" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#non-personal>
+    a skos:Concept ;
+    skos:notation "non-personal" ;
+    skos:prefLabel "Non-Personal"@en ;
+    skos:definition "A request the body records as non-personal: for information that is not about the requester."@en ;
+    skos:scopeNote "Describes the kind of request rather than the kind of requester, and is the counterpart of Personal."@en ;
+    skos:hiddenLabel "individual (non- personal)" ;
+    skos:hiddenLabel "individual (non-personal)" ;
+    skos:hiddenLabel "non -personal" ;
+    skos:hiddenLabel "non pers" ;
+    skos:hiddenLabel "non personal" ;
+    skos:hiddenLabel "non- personal" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#client>
+    a skos:Concept ;
+    skos:notation "client" ;
+    skos:prefLabel "Client"@en ;
+    skos:definition "A requester the body records as a client of the body or of its services."@en ;
+    skos:hiddenLabel "client request" ;
+    skos:hiddenLabel "clients" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#business-interest-group>
+    a skos:Concept ;
+    skos:notation "business-interest-group" ;
+    skos:prefLabel "Business/Interest Group"@en ;
+    skos:definition "A requester the body records as a business, company or interest group."@en ;
+    skos:hiddenLabel "app.housing body" ;
+    skos:hiddenLabel "association" ;
+    skos:hiddenLabel "business" ;
+    skos:hiddenLabel "business / industry" ;
+    skos:hiddenLabel "business / interest group" ;
+    skos:hiddenLabel "business / interest groups" ;
+    skos:hiddenLabel "business group" ;
+    skos:hiddenLabel "business interest" ;
+    skos:hiddenLabel "business interest group" ;
+    skos:hiddenLabel "business interest groups" ;
+    skos:hiddenLabel "business/ interest" ;
+    skos:hiddenLabel "business/ interest group" ;
+    skos:hiddenLabel "business/ interest groups" ;
+    skos:hiddenLabel "business/in terest group" ;
+    skos:hiddenLabel "business/inte rest group" ;
+    skos:hiddenLabel "business/interest" ;
+    skos:hiddenLabel "business/interest groups" ;
+    skos:hiddenLabel "campaign organisation" ;
+    skos:hiddenLabel "campaign organization" ;
+    skos:hiddenLabel "charitable organisation" ;
+    skos:hiddenLabel "commercial" ;
+    skos:hiddenLabel "company" ;
+    skos:hiddenLabel "group" ;
+    skos:hiddenLabel "group business/interest" ;
+    skos:hiddenLabel "groups" ;
+    skos:hiddenLabel "housing association" ;
+    skos:hiddenLabel "industry" ;
+    skos:hiddenLabel "interest group" ;
+    skos:hiddenLabel "interest groups" ;
+    skos:hiddenLabel "interested group" ;
+    skos:hiddenLabel "interested party" ;
+    skos:hiddenLabel "member of business/interest group" ;
+    skos:hiddenLabel "ngo" ;
+    skos:hiddenLabel "organisation" ;
+    skos:hiddenLabel "residents association" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#elected-oireachtas>
+    a skos:Concept ;
+    skos:notation "elected-oireachtas" ;
+    skos:prefLabel "Elected-Oireachtas"@en ;
+    skos:definition "A requester the body records as a member of the Oireachtas or a public representative acting through the Oireachtas."@en ;
+    skos:scopeNote "Overlaps Elected-Unknown: some bodies record only 'public representative'."@en ;
+    skos:hiddenLabel "member of oireachtas" ;
+    skos:hiddenLabel "member of the oireachtas" ;
+    skos:hiddenLabel "member of the oireachtas/elected representative" ;
+    skos:hiddenLabel "oireachtas" ;
+    skos:hiddenLabel "oireachtas / public representative" ;
+    skos:hiddenLabel "oireachtas / public representatives" ;
+    skos:hiddenLabel "oireachtas / public reps" ;
+    skos:hiddenLabel "oireachtas member" ;
+    skos:hiddenLabel "oireachtas member/ councillor" ;
+    skos:hiddenLabel "oireachtas member/councillor" ;
+    skos:hiddenLabel "oireachtas members" ;
+    skos:hiddenLabel "oireachtas/ public reps" ;
+    skos:hiddenLabel "oireachtas/elected representative" ;
+    skos:hiddenLabel "oireachtas/elected representatives" ;
+    skos:hiddenLabel "oireachtas/public" ;
+    skos:hiddenLabel "oireachtas/public representative" ;
+    skos:hiddenLabel "oireachtas/public representatives" ;
+    skos:hiddenLabel "oireachtas/public reps" ;
+    skos:hiddenLabel "oireactas" ;
+    skos:hiddenLabel "oireactas / public reps" ;
+    skos:hiddenLabel "public rep" ;
+    skos:hiddenLabel "td / senator" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#elected-councillor>
+    a skos:Concept ;
+    skos:notation "elected-councillor" ;
+    skos:prefLabel "Elected-Councillor"@en ;
+    skos:definition "A requester the body records as a local authority councillor."@en ;
+    skos:hiddenLabel "councillor" ;
+    skos:hiddenLabel "member of local authority" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#elected-unknown>
+    a skos:Concept ;
+    skos:notation "elected-unknown" ;
+    skos:prefLabel "Elected-Unknown"@en ;
+    skos:definition "A requester the body records as an elected representative or politician without saying at which level."@en ;
+    skos:scopeNote "May include Oireachtas members and councillors; do not add it to Elected-Oireachtas or Elected-Councillor."@en ;
+    skos:hiddenLabel "elected member" ;
+    skos:hiddenLabel "politician" ;
+    skos:hiddenLabel "public representative" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#media>
+    a skos:Concept ;
+    skos:notation "media" ;
+    skos:prefLabel "Media"@en ;
+    skos:definition "A requester the body records as media, press or a reporter."@en ;
+    skos:scopeNote "Overlaps Journalist. The two are not merged; do not treat them as disjoint or sum them as distinct groups."@en ;
+    skos:hiddenLabel "press" ;
+    skos:hiddenLabel "reporter" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#individual>
+    a skos:Concept ;
+    skos:notation "individual" ;
+    skos:prefLabel "Individual"@en ;
+    skos:definition "A requester the body records as an individual or private individual."@en ;
+    skos:scopeNote "Overlaps Member of the Public and Public. They are not merged; do not sum them as if disjoint."@en ;
+    skos:hiddenLabel "private individual" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#personal>
+    a skos:Concept ;
+    skos:notation "personal" ;
+    skos:prefLabel "Personal"@en ;
+    skos:definition "A request the body records as personal: for information about the requester."@en ;
+    skos:scopeNote "Describes the kind of request rather than the kind of requester, and is the counterpart of Non-Personal."@en ;
+    skos:hiddenLabel "individual (personal)" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#staff>
+    a skos:Concept ;
+    skos:notation "staff" ;
+    skos:prefLabel "Staff"@en ;
+    skos:definition "A requester the body records as one of its own staff."@en ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#public>
+    a skos:Concept ;
+    skos:notation "public" ;
+    skos:prefLabel "Public"@en ;
+    skos:definition "A requester the body records simply as the public."@en ;
+    skos:scopeNote "Overlaps Member of the Public and Individual. They are not merged; do not sum them as if disjoint."@en ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#solicitor>
+    a skos:Concept ;
+    skos:notation "solicitor" ;
+    skos:prefLabel "Solicitor"@en ;
+    skos:definition "A requester the body records as a solicitor or legal firm, including one acting for a client."@en ;
+    skos:hiddenLabel "legal firm" ;
+    skos:hiddenLabel "solicitor on behalf of member of the public" ;
+    skos:hiddenLabel "solicitors" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
+
+<https://data.publicinformation.ie/ns/foi-requester-type#appellant>
+    a skos:Concept ;
+    skos:notation "appellant" ;
+    skos:prefLabel "Appellant"@en ;
+    skos:definition "A person appealing a decision, such as a licensing decision, who is recorded by the body as an appellant."@en ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .

@@ -108,7 +108,8 @@ def test_resolve_files_dedups_and_skips_dirs(tmp_path):
 
 def test_load_specs_rejects_duplicate_id(tmp_path):
     y = tmp_path / "s.yml"
-    y.write_text("datasets:\n  - {id: a, title: A, files: [x]}\n  - {id: a, title: B, files: [y]}\n")
+    cov = "coverage: {unit: u, null_reason: r, held: {zero_reason: z}, withheld: {zero_reason: z}}, known_limitations: []"
+    y.write_text(f"datasets:\n  - {{id: a, title: A, files: [x], {cov}}}\n  - {{id: a, title: B, files: [y], {cov}}}\n")
     with pytest.raises(ValueError, match="duplicate"):
         load_specs(y)
 
