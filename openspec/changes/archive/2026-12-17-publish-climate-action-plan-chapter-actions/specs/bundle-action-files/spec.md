@@ -78,7 +78,7 @@ An action's `replaces` SHALL list, in sorted order, the `action_id` of every act
 #### Scenario: Reference printed with a space
 
 - **WHEN** the plan prints `IN/26/ 1`
-- **THEN** the action has `id` `IN/26/1`, `id_printed` `IN/26/ 1`, `id_variants` including the printed form, and `action_id` `climate-action-plan-2026-2027#IN/26/1`
+- **THEN** the action has `id` `IN/26/1`, `id_printed` `IN/26/1` (the printed cell is whitespace-normalised), `action_id` `climate-action-plan-2026-2027#IN/26/1`, and no duplicate variant is listed
 
 #### Scenario: Printed variant with a flag or letter
 
@@ -88,7 +88,7 @@ An action's `replaces` SHALL list, in sorted order, the `action_id` of every act
 #### Scenario: Due dates and recurring
 
 - **WHEN** a row prints "Q 4 2024" or "Q1 and Q3"
-- **THEN** it has `due_raw` as printed, a normalised `original_due` (quarter or range of quarters), `stated_due` when a report states a different date, and `recurring: true` for multi-quarter or annual schedules
+- **THEN** it has `due_raw` as printed, a normalised `original_due` (quarter, or no bounds for an annual recurring schedule), `stated_due` when a report states a different date, and `recurring: true` for multi-quarter or annual schedules
 
 #### Scenario: Latest status
 
@@ -149,9 +149,9 @@ When a plan's chapter table prints a reference that its edition's annex publishe
 
 ### Requirement: actions.json is a minor contract addition
 
-Adding `actions.json` and `crosswalk.json` / `action-register.json` SHALL be published as the next minor version of the bundle contract (3.2.0 if it lands first). The contract SHALL document its URL, shape and the rule that a missing file means the document has no actions.
+Adding `actions.json` SHALL be published as an additive minor version of the bundle contract (`3.5.0` for this change). The contract SHALL document its URL, shape and the rule that a missing file means the document has no actions.
 
 #### Scenario: Contract version
 
 - **WHEN** `index.json` is written after this change
-- **THEN** its `version` has major 3 and a minor higher than before this change, and the contract's version history names `actions.json`
+- **THEN** its `version` has major 3 and is at least `3.5.0`, and the contract's version history names `actions.json`

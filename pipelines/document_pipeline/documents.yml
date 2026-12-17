@@ -381,6 +381,12 @@ documents:
     publisher: "Department of Climate, Energy and the Environment"
     public_body_id: 1198
     published_date: "2023-12-20"
+    # The Plan prints a Further Actions table per sector. 118 of its 227 rows
+    # are also in the annex; 109 are printed only here. The anchor names the
+    # annex whose references join those rows (see publish-climate-action-plan-chapter-actions).
+    table_format: cap-further-actions
+    action_anchor: climate-action-plan-2024-annex-of-actions
+    expected_action_count: 109
 
   - doc_slug: climate-action-plan-2025
     ocr_pages: [164, 188]
@@ -391,6 +397,12 @@ documents:
     publisher: "Department of Climate, Energy and the Environment"
     public_body_id: 1198
     published_date: "2025-04-15"
+    # 167 printed rows. The 82 whose reference prints in Lato-Heavy are the
+    # annex actions; the 85 in Lato-Semibold are printed only in the Plan.
+    table_format: cap-further-actions
+    action_anchor: climate-action-plan-2025-annex-of-actions
+    annex_marker_font: Lato-Heavy
+    expected_action_count: 85
 
   - doc_slug: climate-action-plan-2026-2027
     # Page 35 is a full-page raster governance diagram whose only text-layer
@@ -404,7 +416,7 @@ documents:
     title: "Climate Action Plan 2026/2027"
     url: "https://assets.gov.ie/static/documents/9ea4ee83/Climate_Action_Plan_2026-2027_Publication.pdf"
     policy_id: climate-action-plan
-    policy_role: action-plan
+    policy_role: primary
     publisher: "Department of Climate, Energy and the Environment"
     public_body_id: 1198
     published_date: "2026-12-16"
@@ -413,6 +425,9 @@ documents:
     # 83-84, 93-94, 106-107) print 107 action rows. The printed BE sequence
     # skips BE/26/12; it is left absent rather than guessed.
     table_format: cap-further-actions
+    # Bold reference cells (Arial-BoldMT) mark the annex actions; the annex is
+    # not released, so no anchor yet.
+    annex_marker_font: Arial-BoldMT
     # Tables 5.4, 6.3, 7.4, 8.3, 9.4 and 10.4 (pages 51, 65, 76, 83, 93, 106)
     # say "(Actions in bold appear in the Annex)", and gov.ie says "Once finalised, the Annex of Actions will be
     # available for download here." Not released yet; check_companions
@@ -481,7 +496,7 @@ documents:
       format: xlsx
       sha256: "223a97833251700db9926576033250841568cc5a76aa4961f4166d7fced9c5c2"
     expected_status_counts:   # post-exclusion, as published; enforced by transform_public_body_actions
-      Complete: 35
+      Complete: 36
       Delayed: 24
 
   - doc_slug: climate-action-plan-2023-q3-progress-report
@@ -501,7 +516,7 @@ documents:
       format: xlsx
       sha256: "1584197ab56913ed7ceda56647108ac6a32710bc8d7c69cf2a80b1f61fe9ad87"
     expected_status_counts:   # post-exclusion, as published; enforced by transform_public_body_actions
-      Complete: 23
+      Complete: 24
       Delayed: 42
 
   - doc_slug: climate-action-plan-2023-q4-progress-report

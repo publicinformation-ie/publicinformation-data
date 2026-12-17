@@ -19,7 +19,7 @@ Each plan year's Annex of Actions document SHALL be curated as that edition's ac
 #### Scenario: CAP24 plan-only chapter actions
 
 - **WHEN** the CAP24 Plan is processed end to end, anchored on the CAP24 annex
-- **THEN** its 109 references that the annex does not declare publish under the Plan slug, and the annex's 126 references stay published under the annex slug (the plan's 14 of 60 sector actions printed in the annex are joined rows only)
+- **THEN** its 109 references that the annex does not declare publish under the Plan slug, and the annex's 126 references stay published under the annex slug (its 118 joined rows repeat annex actions in the Plan's `actions.json` only)
 
 #### Scenario: Plan with no published annex
 

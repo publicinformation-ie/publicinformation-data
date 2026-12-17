@@ -42,6 +42,26 @@ def test_non_reportable_and_duplicate_flags():
     assert (dup.number, dup.flags) == ("EL/23/1", ["duplicate"])
 
 
+def test_a_bare_tf_and_the_nr_flag_are_flags_not_identity():
+    bare = parse_reference("TR/24/17 TF")
+    assert (bare.number, bare.printed, bare.flags) == (
+        "TR/24/17", "TR/24/17 TF", ["taskforce"])
+    nr = parse_reference("TR/24/23 (NR)")
+    assert (nr.number, nr.printed, nr.flags) == (
+        "TR/24/23", "TR/24/23 (NR)", ["non_reportable"])
+    assert parse_reference("TR/24/17 TF").number == parse_reference("TR/24/17 (TF)").number
+
+
+def test_sub_action_letters_keep_distinct_identities():
+    numbers = [parse_reference(r).number for r in ("CP/23/4", "CP/23/4/A", "CP/23/4/B")]
+    assert numbers == ["CP/23/4", "CP/23/4/A", "CP/23/4/B"]
+
+
+def test_a_letter_glued_to_tf_is_not_guessed():
+    with pytest.raises(InvalidReference):
+        parse_reference("TR/24/17TF")
+
+
 def test_flags_combine_in_either_order_and_report_in_a_fixed_order():
     a = parse_reference("TR/23/26**(TF)")
     b = parse_reference("TR/23/2*(TF)")
@@ -100,9 +120,14 @@ def test_edition_year_comes_from_the_plan_slug():
     assert edition_year("climate-action-plan-2026-2027") == 2026
 
 
+def test_edition_year_accepts_a_plan_document_slug():
+    assert edition_year("climate-action-plan-2025") == 2025
+    assert edition_year("climate-action-plan-2024") == 2024
+
+
 @pytest.mark.parametrize("slug", [
     "no-year-here", "sustainable-mobility-policy-action-plan-2022-2025",
-    "climate-action-plan-2023", "climate-action-plan-2023-annex-of-actions-v2",
+    "climate-action-plan-2023-annex-of-actions-v2",
     "climate-action-plan-1999-annex-of-actions", "climate-action-plan-2026-2026",
     "climate-action-plan-2027-2026", ""])
 def test_a_slug_that_does_not_name_its_edition_is_fatal(slug):

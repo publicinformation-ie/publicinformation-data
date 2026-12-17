@@ -17,6 +17,27 @@
 #   relationship:      a term from relationships.VOCABULARY
 #   evidence:          verbatim source text, or the reviewed basis for the claim
 #
-# Ships empty: the carried_forward_to edges from 2022-2025 to 2026-2030 need
-# their narrative claims reviewed first (spec §15).
-relationships: []
+# Every edge below was read against the printed text of both rows. A shared
+# printed reference alone is never enough: extract_relationships publishes it
+# as a `shares_reference_with` edge (reference family) and nothing more.
+relationships:
+  # LU/25/1 is the one same-reference pair that is the same commitment. The
+  # 2023 annex (p84) says "Publication of Phase 2 of the Land Use Review -
+  # Polices, Measures and Actions", due Q1 2025, led by DECC, DAFM and DHLGH.
+  # The 2025 annex (p52) says "Delivery of Phase 2 of the Land Use Review by
+  # end of Q1 2025 and update on progress towards Phase 1 recommendations",
+  # due Q2 2025, led by DECC. Same deliverable, same subject, slipped one quarter.
+  - from: climate-action-plan-2023-annex-of-actions#LU/25/1
+    to: climate-action-plan-2025-annex-of-actions#LU/25/1
+    relationship: carried_forward_to
+    asserted_in: action_relationships.yml
+    evidence: >-
+      Reviewed 2026-12. Both rows deliver Phase 2 of the Land Use Review. The
+      2023 annex (p84) reads "Publication of Phase 2 of the Land Use Review -
+      Polices, Measures and Actions", due Q1 2025. The 2025 annex (p52) reads
+      "Delivery of Phase 2 of the Land Use Review by end of Q1 2025 and update
+      on progress towards Phase 1 recommendations", due Q2 2025. The subject
+      and the deliverable match; the 2025 row adds a Phase 1 update. Other
+      same-reference pairs carry no curated edge until a person reviews them.
+      The 2023 and 2024 rows of AD/25/1, AD/25/2 and MA/24/1 read alike and
+      are candidates for review.

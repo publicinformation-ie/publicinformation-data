@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-10
 **Status:** Authoritative. Both repos plan against this file. Current contract
-version: **3.4.0** (2026-12-17). Earlier versions are in section 8.
+version: **3.5.0** (2026-12-17). Earlier versions are in section 8.
 **Producer:** `publicinformation-data`, `pipelines/document_pipeline/steps/publish_bundles/`
 **Consumer:** `publicinformation-web`, a new `scripts/seed/documents.ts` stage
 
@@ -41,6 +41,7 @@ https://data.publicinformation.ie/documents/<doc-slug>/llms.txt
 https://data.publicinformation.ie/documents/<doc-slug>/full.md
 https://data.publicinformation.ie/documents/<doc-slug>/full.html
 https://data.publicinformation.ie/documents/<doc-slug>/toc.json
+https://data.publicinformation.ie/documents/<doc-slug>/actions.json
 https://data.publicinformation.ie/documents/<doc-slug>/sections/<chapter-slug>/<section-slug>.md
 ```
 
@@ -54,9 +55,11 @@ images. One archive per document, rather than thousands of loose files, because:
 - The web build fetches one object per document instead of one per asset.
 - `bundle_sha256` in `index.json` gives the seed a cheap skip-if-unchanged check.
 
-`llms.txt`, `full.md`, `full.html` and `toc.json` are published **both** inside
-the bundle and as loose files at the URLs above, so an LLM or crawler can fetch
-them without unpacking. The `full.md` URL is unchanged from 1.x. Per-section
+`llms.txt`, `full.md`, `full.html`, `toc.json` and `actions.json` are published
+**both** inside the bundle and as loose files at the URLs above, so an LLM or crawler can fetch
+them without unpacking. `actions.json` exists only for a document that prints
+actions (section 4, `actions.json`); for any other document the loose URL
+returns not found. The `full.md` URL is unchanged from 1.x. Per-section
 Markdown (`.md`) is published **loose only** at the path named by the section's
 `md_file` (`sections/<chapter-slug>/<section-slug>.md`); it is never inside the
 bundle.
@@ -70,7 +73,7 @@ fail to build.
 
 ```json
 {
-  "version": "3.4.0",
+  "version": "3.5.0",
   "generated_at": "2026-08-10T09:14:22Z",
   "documents": [
     {
@@ -148,6 +151,7 @@ document that disappears from `index.json` should disappear from the site.
 ```
 meta.json
 toc.json
+actions.json        (only when the document prints actions)
 llms.txt
 full.html
 full.md
@@ -156,7 +160,8 @@ sections/<chapter-slug>/<section-slug>.html
 assets/<asset-id>.webp
 ```
 
-A bundle contains these files and nothing else. In particular a 3.x bundle has
+A bundle contains these files and nothing else. `actions.json` is the only
+optional file. In particular a 3.x bundle has
 **no** `sections/**/*.md`; every section file listed in `meta.json` ends in
 `.html` and exists in the bundle, and `style.css` exists at the bundle root.
 Per-section Markdown is published loose beside the bundle only (section §2 and
@@ -307,7 +312,7 @@ and there are no timestamps, so builds are reproducible. It carries no assets.
   "doc_slug": "gda-transport-strategy-2022-2042",
   "title": "Greater Dublin Area Transport Strategy 2022–2042",
   "page_count": 412,
-  "contract_version": "3.4.0",
+  "contract_version": "3.5.0",
   "printed_contents": [
     {"title": "Foreword", "number": null, "level": 1, "source_page": 8},
     {"title": "The Critical Nature of the Challenge", "number": "1", "level": 1, "source_page": 23}
@@ -346,7 +351,7 @@ and there are no timestamps, so builds are reproducible. It carries no assets.
 | Field | Guarantee |
 |---|---|
 | `doc_slug`, `title`, `page_count` | Same as `meta.json` and `index.json`. |
-| `contract_version` | The contract version at publish time (`3.4.0`). |
+| `contract_version` | The contract version at publish time (`3.5.0`). |
 | `printed_contents` | The parsed printed contents list, in printed order: `title`, `number` (printed heading number or null), `level` (1-based printed level) and `source_page` (printed page number, roman or null when none). Empty when the document prints no parseable contents list. |
 | chapter/section `slug`, `title`, `title_source`, `title_confidence`, `source_pages`, `word_count`, `table_word_count`, `md_file` | Equal to the same field in `meta.json`, in the same order. Chapters add `number`; sections add `md_file`; chapters also nest `sections`. |
 | chapter and section `action_count`, `action_count_by_theme` | Null when the document has no `actions.json`. When it does, the section count is the number of rows whose `chapter_slug`/`section_slug` name it, and `action_count_by_theme` maps sector code (from `cap-sectors`) to count for the same rows (null sectors are not themed). A chapter sums its sections; rows with null slugs count in no chapter. |
@@ -365,6 +370,80 @@ and there are no timestamps, so builds are reproducible. It carries no assets.
 | companion `checked_on` | ISO-8601 date a curator last checked `landing_url` by hand. |
 | companion `expected_fields` | The action details the companion is expected to supply, from `lead`, `deadline`, `output`, `kpi`, `steps`, `stakeholders`, in curated order. Empty when not declared. The consumer turns the codes into words. |
 | companion `expected_action_count` | Nullable integer. For an `annex-of-actions` companion, the number of this document's actions recorded as appearing in the annex (`in_annex: true` in the document's `actions.json`). Null when the document has no `actions.json`, and for other kinds, whose membership no action records. Null means unknown, not zero. |
+
+### `actions.json`
+
+Published only for a document that is the source of at least one action, or that
+prints rows joined to another document's actions. It sits at the root of the
+bundle and loose beside it, with identical bytes. A progress report, a held
+document and a document that prints no actions have no `actions.json`: a missing
+file means the document has no actions, not that its actions are unknown. Rows are in source page
+order, then printed order. Keys are in the order shown and the file uses a
+two-space indent, so two builds give the same bytes. The example below is
+illustrative.
+
+```json
+{
+  "doc_slug": "climate-action-plan-2025",
+  "contract_version": "3.5.0",
+  "actions": [
+    {
+      "id": "AG/25/6",
+      "id_printed": "AG/25/6",
+      "id_variants": [],
+      "action_id": "climate-action-plan-2025#AG/25/6",
+      "text": "Publish the national agri-food research strategy.",
+      "lead_body": null,
+      "support": null,
+      "timeline": null,
+      "chapter_slug": "chapter-15-agriculture",
+      "section_slug": "overview",
+      "source_page": 122,
+      "in_annex": false,
+      "in_annex_source": "annex-document",
+      "sector": "agriculture",
+      "original_due": null,
+      "stated_due": null,
+      "due_raw": null,
+      "recurring": false,
+      "status": null,
+      "status_as_of": null,
+      "status_source_doc": null,
+      "replaces": []
+    }
+  ]
+}
+```
+
+| Field | Guarantee |
+|---|---|
+| `doc_slug`, `contract_version` | The document and the contract version at publish time. |
+| `id` | The canonical reference. Flags (`(TF)`, `TF`, `(NR)`, `*`, `**`) and spaces are removed. A plain number such as `12` is an ordinal. |
+| `id_printed` | The reference as the source printed it, flags included. |
+| `id_variants` | Every distinct printed spelling of the reference across the corpus when more than one appears. Otherwise an empty list. |
+| `action_id` | The dataset identity, `<plan_slug>#<id>`. A joined row carries the annex action's `action_id`. |
+| `text` | The cleaned action text as this document prints it. |
+| `lead_body`, `support`, `timeline` | The source table's columns. Null when the table prints no such column or the cell is empty. Never an empty string. A joined row takes them from the annex action. |
+| `chapter_slug`, `section_slug` | The one section of this bundle that holds `source_page`. When two sections hold the page, the one whose text prints the reference. Both are null when that still leaves zero or several sections. |
+| `source_page` | The PDF page that prints the row. |
+| `in_annex`, `in_annex_source` | Annex membership, true, false or null, and its source: `annex-document`, `bold-marker` or `not-applicable`. |
+| `sector` | A code from the `cap-sectors` vocabulary, or null. |
+| `original_due` | `{start, end, precision}` of the due date the plan prints, normalised, or null. `precision` is `quarter`, `year`, `range`, `month`, `day`, `annual` or `ongoing`. |
+| `due_raw` | The due date cell as printed, or null. |
+| `stated_due` | `{start, end, precision}` of a later date that a progress report, or a legacy annex reprint, states for the action, only when it differs from `original_due`. Otherwise null. |
+| `recurring` | True for a repeating schedule such as `Annual` or `Q2 and Q4 Annually`. |
+| `status`, `status_as_of`, `status_source_doc` | The latest status observation: the status term, its as-of date and the report that holds it. Null when there is none. |
+| `replaces` | The `action_id` of every action with a curated lineage edge to this one, sorted. Reference-family and structure-family edges never appear. Empty when none. |
+
+A **joined row** is a plan row whose reference the plan's annex already
+publishes. The plan lists it with the annex's `action_id`, the plan's own
+printed text, chapter, section and page, and the annex action's lead body,
+support and timeline. It does not create a second dataset action.
+
+Every `action_id` is an action in the dataset release published in the same run.
+Publication stops when it is not. For a row that is not joined, `text`, `in_annex`,
+`in_annex_source`, `chapter_slug`, `section_slug`, `sector`, `original_due` and
+`recurring` equal the dataset values.
 
 ### Section HTML
 
@@ -644,6 +723,16 @@ OCR models are in scope: they are pinned and recorded in `meta.json` (section 4)
 
 Version history:
 
+- 3.5.0 (2026-12-17) — **non-breaking.** A document that prints actions gains
+  `actions.json`, in the bundle and loose at
+  `documents/<doc-slug>/actions.json`. `toc.json` `action_count` and
+  `action_count_by_theme` are filled from it. `meta.json` `companions`
+  `expected_action_count` is filled for `annex-of-actions` companions. Layout,
+  section format and slugs are unchanged. A document without actions has no
+  `actions.json`, which a consumer must treat as "no actions". `index.json`
+  `version` is `"3.5.0"`; every `bundle_sha256` changes for a document with an
+  `actions.json`, and for any other document only through the `toc.json`
+  `contract_version`.
 - 3.4.0 (2026-12-17) — **non-breaking.** Text and table repairs in the section
   HTML. `<tr>` may carry `data-page` when a joined table has rows from a later
   page. Footnote markers are `<sup>` (including those fused to words in 3.3.0
@@ -766,6 +855,18 @@ publish commit.
 - In loose/bundled `full.html` the embedded CSS is now `style.css` plus one
   trailing page-frame `body` rule; treat the first rules as the bundle
   stylesheet.
+
+**Migration notes for consumers (3.4.0 to 3.5.0)**
+
+- Accept `version` `"3.5.0"` (any 3.x check already passes). Nothing was removed
+  or retyped.
+- Read `actions.json` (in the bundle or loose) for the actions a document prints.
+  A missing file means the document has no actions. Ignore any field you do not
+  use: later minor versions can add fields.
+- `toc.json` `action_count` and `action_count_by_theme` are no longer always null.
+  Null still means the document has no `actions.json`.
+- A joined row repeats an annex action under the plan, so count actions by
+  `action_id`, not by row, when you combine documents.
 
 **Migration notes for consumers (3.3.0 to 3.4.0)**
 

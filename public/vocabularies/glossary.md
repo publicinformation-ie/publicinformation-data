@@ -27,6 +27,7 @@ Scheme `action-relationship`, [https://data.publicinformation.ie/ns/action](http
 - **Carried Forward To** (`carried_forward_to`): The same underlying commitment continues, largely unchanged in scope, as the target action in a later plan edition. <https://data.publicinformation.ie/ns/action#carried_forward_to>
 - **Complements** (`complements`): The two actions are distinct commitments that support one another. A reference-family term: it does not assert that they are the same underlying commitment, and must not be used to reconstruct an action's history across plan editions. <https://data.publicinformation.ie/ns/action#complements>
 - **References** (`references`): The source action mentions or depends on the target action without being the same underlying commitment. A reference-family term: it does not assert continuity, and must not be used to reconstruct an action's history across plan editions. <https://data.publicinformation.ie/ns/action#references>
+- **Shares Reference With** (`shares_reference_with`): Two actions in different plan editions print the same action reference. A reference-family term: the printed reference alone does not say that they are the same commitment. It must not be used to reconstruct an action's history across plan editions. Only curated lineage edges do that. <https://data.publicinformation.ie/ns/action#shares_reference_with>
 - **Part Of** (`part_of`): The source action is a sub-action of the target action within the same plan edition. A structure-family term: it describes how one edition is organised, not a link between editions, and not a claim about history. <https://data.publicinformation.ie/ns/action#part_of>
 
 ### Action status
@@ -46,6 +47,32 @@ Scheme `body-type`, [https://data.publicinformation.ie/ns/body-type](https://dat
 - **Government Department** (`department`): A department of the Irish Government <https://data.publicinformation.ie/ns/body-type#department>
 - **Local Authority** (`local_authority`): A local government body <https://data.publicinformation.ie/ns/body-type#local_authority>
 - **Public Body** (`public_body`): A public sector body that is neither a government department nor a local authority <https://data.publicinformation.ie/ns/body-type#public_body>
+
+### Climate Action Plan sector
+
+Scheme `cap-sectors`, [https://data.publicinformation.ie/ns/cap-sector](https://data.publicinformation.ie/ns/cap-sector), status active.
+
+- **Adaptation** (`adaptation`): The Adaptation sector of the Climate Action Plan. Labels every action whose reference starts with AD. <https://data.publicinformation.ie/ns/cap-sector#adaptation>
+- **Agriculture** (`agriculture`): The Agriculture sector of the Climate Action Plan. Labels every action whose reference starts with AG. <https://data.publicinformation.ie/ns/cap-sector#agriculture>
+- **Built Environment** (`built-environment`): The Built Environment sector of the Climate Action Plan. Labels every action whose reference starts with BE. <https://data.publicinformation.ie/ns/cap-sector#built-environment>
+- **The Circular Economy and Other Emissions** (`circular-economy`): The The Circular Economy and Other Emissions sector of the Climate Action Plan. Labels every action whose reference starts with CE. <https://data.publicinformation.ie/ns/cap-sector#circular-economy>
+- **Critical Nature of the Challenge** (`critical-nature-of-the-challenge`): The Critical Nature of the Challenge sector of the Climate Action Plan. Labels every action whose reference starts with CN. <https://data.publicinformation.ie/ns/cap-sector#critical-nature-of-the-challenge>
+- **Carbon Pricing and Cross-Cutting Policies** (`carbon-pricing`): The Carbon Pricing and Cross-Cutting Policies sector of the Climate Action Plan. Labels every action whose reference starts with CP. <https://data.publicinformation.ie/ns/cap-sector#carbon-pricing>
+- **Citizen Engagement** (`citizen-engagement`): The Citizen Engagement sector of the Climate Action Plan. Labels every action whose reference starts with CZ. <https://data.publicinformation.ie/ns/cap-sector#citizen-engagement>
+- **Electricity** (`electricity`): The Electricity sector of the Climate Action Plan. Labels every action whose reference starts with EL. <https://data.publicinformation.ie/ns/cap-sector#electricity>
+- **Governance** (`governance`): The Governance sector of the Climate Action Plan. Labels every action whose reference starts with GV. <https://data.publicinformation.ie/ns/cap-sector#governance>
+- **International Climate Action** (`international-climate-action`): The International Climate Action sector of the Climate Action Plan. Labels every action whose reference starts with IC. <https://data.publicinformation.ie/ns/cap-sector#international-climate-action>
+- **Industry** (`industry`): The Industry sector of the Climate Action Plan. Labels every action whose reference starts with one of IN, EN. <https://data.publicinformation.ie/ns/cap-sector#industry>
+- **Delivering a Just Transition in the Midlands Region** (`just-transition-midlands`): The Delivering a Just Transition in the Midlands Region sector of the Climate Action Plan. Labels every action whose reference starts with JM. <https://data.publicinformation.ie/ns/cap-sector#just-transition-midlands>
+- **Ensuring a Just Transition to a Climate Neutral Ireland** (`just-transition`): The Ensuring a Just Transition to a Climate Neutral Ireland sector of the Climate Action Plan. Labels every action whose reference starts with JT. <https://data.publicinformation.ie/ns/cap-sector#just-transition>
+- **Local Government** (`local-government`): The Local Government sector of the Climate Action Plan. Labels every action whose reference starts with LG. <https://data.publicinformation.ie/ns/cap-sector#local-government>
+- **Land Use, Land Use Change and Forestry** (`land-use`): The Land Use, Land Use Change and Forestry sector of the Climate Action Plan. Labels every action whose reference starts with LU. <https://data.publicinformation.ie/ns/cap-sector#land-use>
+- **The Marine Environment** (`marine`): The The Marine Environment sector of the Climate Action Plan. Labels every action whose reference starts with MA. <https://data.publicinformation.ie/ns/cap-sector#marine>
+- **Policy to Date and Expected Impact of Planned Policies** (`policy-to-date`): The Policy to Date and Expected Impact of Planned Policies sector of the Climate Action Plan. Labels every action whose reference starts with PD. <https://data.publicinformation.ie/ns/cap-sector#policy-to-date>
+- **Public Sector Leading by Example** (`public-sector`): The Public Sector Leading by Example sector of the Climate Action Plan. Labels every action whose reference starts with PS. <https://data.publicinformation.ie/ns/cap-sector#public-sector>
+- **Choosing the Pathways** (`pathways`): The Choosing the Pathways sector of the Climate Action Plan. Labels every action whose reference starts with PW. <https://data.publicinformation.ie/ns/cap-sector#pathways>
+- **Research and Innovation** (`research-and-innovation`): The Research and Innovation sector of the Climate Action Plan. Labels every action whose reference starts with RE. <https://data.publicinformation.ie/ns/cap-sector#research-and-innovation>
+- **Transport** (`transport`): The Transport sector of the Climate Action Plan. Labels every action whose reference starts with TR. <https://data.publicinformation.ie/ns/cap-sector#transport>
 
 ### Classification of the Functions of Government (COFOG) 1999
 

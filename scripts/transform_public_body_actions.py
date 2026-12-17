@@ -41,11 +41,16 @@ RESOLVED_PATH = "pipelines/actions_pipeline/steps/resolve_action_identity/output
 RELATIONSHIPS_PATH = "pipelines/actions_pipeline/steps/extract_relationships/output.json"
 MILESTONES_PATH = "pipelines/actions_pipeline/steps/extract_milestones/output.json"
 STATED_PATH = "pipelines/actions_pipeline/steps/extract_stated_deadlines/output.json"
+RESOLVE_ERRORS_PATH = "pipelines/actions_pipeline/steps/resolve_action_identity/errors.json"
+# Placement of each own row in its bundle section (build_action_files), and the
+# loose files that the document pipeline published (checked as a release rule).
+ACTION_FILES_GLOB = "pipelines/document_pipeline/steps/build_action_files/*/actions.json"
+PUBLISHED_ACTION_FILES_GLOB = "public/documents/*/actions.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
 STATUS_VOCABULARY_PATH = "public/vocabularies/action-status.csv"
 RELATIONSHIP_VOCABULARY_PATH = "public/vocabularies/action-relationship.csv"
 
-OUTPUT_DIR = "public/v3.3.0/public-body-actions"
+OUTPUT_DIR = "public/v3.4.0/public-body-actions"
 LATEST_DIR = "public/latest/public-body-actions"
 TTL_PATH = "public/catalog/dataset-public-body-actions.ttl"
 
@@ -63,7 +68,11 @@ ACTION_FIELDS = [
     "original_timeline_raw", "lead", "support", "output", "source_page",
     "source_ref", "action_text_clean", "original_deadline_label",
     "original_deadline_milestones", "action_reference_printed", "action_flags",
+    "in_annex", "in_annex_source", "chapter_slug", "section_slug", "sector",
+    "recurring",
 ]
+# Booleans render as `true` / `false` in CSV, and as empty when unknown.
+BOOLEAN_FIELDS = {"in_annex", "recurring"}
 # Fields holding a list. CSV renders them `;`-joined (declared as a list in the
 # CSVW); JSON-LD keeps them as arrays.
 LIST_FIELDS = {"action_flags"}
@@ -115,9 +124,95 @@ def _rows(records, fields):
             value = record.get(field)
             if field in LIST_FIELDS:
                 value = LIST_SEPARATOR.join(value or [])
+            elif field in BOOLEAN_FIELDS and value is not None:
+                value = "true" if value else "false"
             row[field] = _cell(value)
         rows.append(row)
     return rows
+
+
+def attach_placement(actions: list, action_files: dict) -> list:
+    """Copies of `actions` with `chapter_slug` and `section_slug` from the own
+    rows of the `actions.json` files. An own row is a row whose `action_id`
+    belongs to the file's own document. A joined row, which shows another
+    document's action under a Plan, never places that action. An action with no
+    own row has null slugs."""
+    placed = {}
+    for doc_slug, content in action_files.items():
+        for row in content.get("actions", []):
+            if row["action_id"].split("#")[0] == doc_slug:
+                placed[row["action_id"]] = (row.get("chapter_slug"), row.get("section_slug"))
+    result = []
+    for action in actions:
+        chapter, section = placed.get(action["action_id"], (None, None))
+        result.append({**action, "chapter_slug": chapter, "section_slug": section})
+    return result
+
+
+def due_date_disagreements(errors: list) -> list:
+    """One line per `DueDateDisagreement` of the identity step, for the release
+    output. The dataset keeps the original date; a person decides which is right."""
+    return [f"{e['error_message']} ({(e.get('context') or {}).get('action_id', '')})"
+            for e in errors if e.get("error_type") == "DueDateDisagreement"]
+
+
+def _due_object(action: dict):
+    precision = action.get("original_deadline_precision")
+    if not precision:
+        return None
+    return {"start": action.get("original_deadline_start"),
+            "end": action.get("original_deadline_end"), "precision": precision}
+
+
+def check_action_files(actions: list, action_files: dict) -> list:
+    """Every difference between the release and the published `actions.json` files.
+
+    Every row must name an action in the release, so a bundle never links to an
+    action the dataset lacks. For an own row, `text`, `in_annex`, `in_annex_source`,
+    `chapter_slug`, `section_slug`, `sector`, `original_due` and `recurring` must
+    equal the release. A joined row is only checked for existence: it shows the
+    Plan's own wording of another document's action.
+    """
+    by_id = {a["action_id"]: a for a in actions}
+    violations = []
+    for doc_slug, content in sorted(action_files.items()):
+        for row in content.get("actions", []):
+            action = by_id.get(row["action_id"])
+            if action is None:
+                violations.append(
+                    f"{doc_slug}/actions.json: {row['action_id']} is not an action "
+                    f"in the release (orphan)")
+                continue
+            if row["action_id"].split("#")[0] != doc_slug:
+                continue
+            expected = {
+                "text": action.get("action_text_clean"),
+                "in_annex": action.get("in_annex"),
+                "in_annex_source": action.get("in_annex_source"),
+                "chapter_slug": action.get("chapter_slug"),
+                "section_slug": action.get("section_slug"),
+                "sector": action.get("sector"),
+                "original_due": _due_object(action),
+                "recurring": bool(action.get("recurring")),
+            }
+            for field, value in expected.items():
+                actual = row.get(field)
+                if field == "recurring":
+                    actual = bool(actual)
+                if actual != value:
+                    violations.append(
+                        f"{doc_slug}/actions.json: {row['action_id']} {field} is "
+                        f"{actual!r} but the release has {value!r}")
+    return violations
+
+
+def load_action_files(pattern: str) -> dict:
+    """doc_slug -> parsed `actions.json`, for every file that matches `pattern`."""
+    found = {}
+    for path in sorted(Path(".").glob(pattern)):
+        content = json.loads(path.read_text(encoding="utf-8"))
+        found[content["doc_slug"]] = content
+    return found
 
 
 def build_action_rows(actions):
@@ -492,11 +587,21 @@ def copy_to_latest():
 def publish_all(actions, observations, relationships, expectations,
                 status_terms, relationship_terms, body_slug_lookup=None,
                 output_dir=Path(OUTPUT_DIR), ttl_path=Path(TTL_PATH),
-                *, milestones=None) -> bool:
-    """Assert every invariant, then write. Returns True if content changed."""
+                *, milestones=None, action_files=None,
+                published_action_files=None) -> bool:
+    """Assert every invariant, then write. Returns True if content changed.
+
+    `action_files` places each own row in its bundle section (build_action_files
+    output). `published_action_files` are the loose `actions.json` files under
+    `public/documents/`; they default to `action_files`. Each must agree with
+    the release, and one orphan aborts the run."""
+    actions = attach_placement(actions, action_files or {})
     violations = check_invariants(actions, observations, relationships,
                                   expectations, status_terms, relationship_terms,
                                   milestones=milestones)
+    violations += check_action_files(
+        actions, published_action_files if published_action_files is not None
+        else (action_files or {}))
     if violations:
         raise InvariantViolation(
             f"{len(violations)} validation invariant(s) failed; nothing "
@@ -556,6 +661,12 @@ def main():
         public_bodies = json.load(f)["public_bodies"]
 
     actions = resolved["actions"]
+    try:
+        with open(RESOLVE_ERRORS_PATH) as f:
+            for line in due_date_disagreements(json.load(f)):
+                print(f"Release check, due date disagreement: {line}")
+    except FileNotFoundError:
+        pass
     observations = merge_stated_deadlines(resolved["observations"],
                                           stated["stated_deadlines"])
     body_slug_lookup = {b["public_body_id"]: slugify(b["name"])
@@ -566,7 +677,9 @@ def main():
         load_expectations(),
         load_vocabulary(STATUS_VOCABULARY_PATH),
         load_vocabulary(RELATIONSHIP_VOCABULARY_PATH),
-        body_slug_lookup=body_slug_lookup, milestones=milestones)
+        body_slug_lookup=body_slug_lookup, milestones=milestones,
+        action_files=load_action_files(ACTION_FILES_GLOB),
+        published_action_files=load_action_files(PUBLISHED_ACTION_FILES_GLOB))
 
     stated_count = sum(1 for o in observations if o.get("stated_deadline_precision"))
     summary = (f"{len(actions)} action(s), {len(observations)} observation(s), "

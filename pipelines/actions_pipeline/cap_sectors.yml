@@ -1,0 +1,113 @@
+# Curated sector vocabulary for Climate Action Plan actions (cap-sectors).
+#
+# One sector per row. `code` is the stable published identifier. `prefixes`
+# lists every two-letter reference prefix that an edition prints for the
+# sector. `headings` lists every printed section heading that the corpus
+# maps to the sector, spelled as printed (including the CAP 2024 box-drawing
+# form "TR │Transport"). A prefix or heading that this file does not list is
+# logged and gets a null sector: nothing is guessed.
+#
+# Evidence: the headings were read from the page header of each prefix's first
+# page in the CAP 2023, 2024 and 2025 annexes and the CAP 2024, 2025 and
+# 2026/2027 Plans (see docs/analysis/2026-12-cap25-annex-completeness.md).
+# CAP 2023 prints "EN" under the heading "Industry", so EN and IN share the
+# industry sector. The owner reviews this mapping before release.
+sectors:
+  - code: adaptation
+    name: Adaptation
+    prefixes: [AD]
+    headings: ["AD │Adaptation", "AD | Adaptation", "Adaptation"]
+  - code: agriculture
+    name: Agriculture
+    prefixes: [AG]
+    headings: ["AG │Agriculture", "AG | Agriculture", "Agriculture", "Agriculture and the Marine"]
+  - code: built-environment
+    name: Built Environment
+    prefixes: [BE]
+    headings: ["BE │Built Environment", "BE | Built Environment", "Built Environment",
+               "Built Environment (Residential)", "Built Environment (Commercial)"]
+  - code: circular-economy
+    name: The Circular Economy and Other Emissions
+    prefixes: [CE]
+    headings: ["CE │The Circular Economy", "CE | The Circular Economy", "The Circular Economy",
+               "The Circular Economy and Other Emissions"]
+  - code: critical-nature-of-the-challenge
+    name: Critical Nature of the Challenge
+    prefixes: [CN]
+    headings: ["CN | Critical Nature of the Challenge", "Critical Nature of the Challenge"]
+  - code: carbon-pricing
+    name: Carbon Pricing and Cross-Cutting Policies
+    prefixes: [CP]
+    headings: ["CP │Carbon Pricing and Cross-cutting Policies", "CP | Carbon Pricing and Cross-cutting Policies",
+               "Carbon Pricing and Cross-cutting Policies", "Carbon Pricing and Cross-Cutting Policies"]
+  - code: citizen-engagement
+    name: Citizen Engagement
+    prefixes: [CZ]
+    headings: ["CZ │Citizen Engagement", "CZ | Citizen Engagement", "Citizen Engagement"]
+  - code: electricity
+    name: Electricity
+    prefixes: [EL]
+    headings: ["EL │Electricity", "EL | Electricity", "Electricity"]
+  - code: governance
+    name: Governance
+    prefixes: [GV]
+    headings: ["GV │Governance of the Challenge", "GV | Governance of the Challenge",
+               "Governance of the Challenge", "Governance"]
+  - code: international-climate-action
+    name: International Climate Action
+    prefixes: [IC]
+    headings: ["IC │International Climate Action", "IC | International Climate Action",
+               "International Climate Action"]
+  - code: industry
+    name: Industry
+    prefixes: [IN, EN]
+    headings: ["IN │Industry", "IN | Industry", "EN | Industry", "Industry"]
+  - code: just-transition-midlands
+    name: Delivering a Just Transition in the Midlands Region
+    prefixes: [JM]
+    headings: ["JM │Delivering a Just Transition in the Midlands Region",
+               "JM | Delivering a Just Transition in the Midlands Region",
+               "Delivering a Just Transition in the Midlands Region",
+               "A Just Transition Implementation Plan for the Midlands Region"]
+  - code: just-transition
+    name: Ensuring a Just Transition to a Climate Neutral Ireland
+    prefixes: [JT]
+    headings: ["JT │Ensuring a Just Transition to a Climate Neutral Ireland",
+               "JT | Ensuring a Just Transition to a Climate Neutral Ireland",
+               "Ensuring a Just Transition to a Climate Neutral Ireland"]
+  - code: local-government
+    name: Local Government
+    prefixes: [LG]
+    headings: ["LG │Local Government", "LG | Local Government", "Local Government"]
+  - code: land-use
+    name: Land Use, Land Use Change and Forestry
+    prefixes: [LU]
+    headings: ["LU │Land Use, Land Use Change and Forestry", "LU | Land Use, Land Use Change and Forestry",
+               "Land Use, Land Use Change and Forestry", "Land Use, Land Use Change, and Forestry",
+               "Land Use, Land Use Change, Forestry", "Land Use, Land Use Change & Forestry"]
+  - code: marine
+    name: The Marine Environment
+    prefixes: [MA]
+    headings: ["MA │The Marine Environment", "MA | The Marine Environment", "The Marine Environment", "Marine"]
+  - code: policy-to-date
+    name: Policy to Date and Expected Impact of Planned Policies
+    prefixes: [PD]
+    headings: ["PD | Policy to Date and Expected Impact of Planned Policies",
+               "Policy to Date and Expected Impact of Planned Policies"]
+  - code: public-sector
+    name: Public Sector Leading by Example
+    prefixes: [PS]
+    headings: ["PS │Public Sector Leading by Example", "PS | Public Sector Leading by Example",
+               "Public Sector Leading by Example"]
+  - code: pathways
+    name: Choosing the Pathways
+    prefixes: [PW]
+    headings: ["PW │Choosing the Pathways", "PW | Choosing the Pathways", "Choosing the Pathways"]
+  - code: research-and-innovation
+    name: Research and Innovation
+    prefixes: [RE]
+    headings: ["RE │Research and Innovation", "RE | Research and Innovation", "Research and Innovation"]
+  - code: transport
+    name: Transport
+    prefixes: [TR]
+    headings: ["TR │Transport", "TR | Transport", "Transport"]

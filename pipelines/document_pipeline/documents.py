@@ -26,7 +26,8 @@ _OPTIONAL = ("publisher", "public_body_id", "published_date", "role",
              "status_source", "hold", "ocr_pages", "action_table_layout",
              "reference_corrections", "status_annex", "graphic_pages",
              "converter_options", "table_format", "companions", "section_titles",
-             "text_alternatives", "status_glyphs", "infographic_subset")
+             "text_alternatives", "status_glyphs", "infographic_subset",
+             "action_anchor", "annex_marker_font")
 _ENTRY_KEYS = set(_REQUIRED) | set(_OPTIONAL) | {"converter"}
 _FILE_KEYS = {"converter_default", "documents"}
 
@@ -70,6 +71,26 @@ class InvalidDocumentRole(ValueError):
     actions, so a bad link would silently mis-attribute every observation in
     the document rather than losing one field.
     """
+
+
+def is_action_source(entry) -> bool:
+    """True when the document may be an action source (extract_actions).
+
+    A curated `action-plan` always is. A `primary` Plan is one only when it
+    declares a `table_format` (an explicit opt-in, never auto-detected):
+    `policy_role` keeps its meaning as the document's place in the policy."""
+    role = entry.get("policy_role")
+    return role == "action-plan" or (role == "primary" and bool(entry.get("table_format")))
+
+
+_EDITION_YEAR_RE = re.compile(r"(?:^|-)(20\d{2})(?:-|$)")
+
+
+def slug_edition_year(doc_slug: str) -> int | None:
+    """The first four-digit year in a slug (`climate-action-plan-2025-annex-of-actions`
+    is 2025, `climate-action-plan-2026-2027` is 2026), else None."""
+    match = _EDITION_YEAR_RE.search(doc_slug or "")
+    return int(match.group(1)) if match else None
 
 
 def reports_on_slugs(reports_on) -> list:
@@ -503,6 +524,11 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
             entry["text_alternatives"] = _validate_text_alternatives(
                 entry["text_alternatives"], where)
 
+        # An action source: an action-plan, or a primary Plan that opts in with
+        # an explicit table_format. The keys below belong to action sources only.
+        source_ok = is_action_source({"policy_role": policy_role,
+                                      "table_format": entry.get("table_format")})
+
         if "action_table_layout" in entry:
             layout = entry["action_table_layout"]
             if (not isinstance(layout, list) or not layout
@@ -512,11 +538,11 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
                     f"{where} ({entry.get('doc_slug')}) has action_table_layout {layout!r}; must be a "
                     f"non-empty list of unique values from "
                     f"{VALID_ACTION_TABLE_LAYOUTS}")
-            if policy_role != "action-plan":
+            if not source_ok:
                 raise ValueError(
                     f"{where} ({entry.get('doc_slug')}) sets action_table_layout but its policy_role is "
-                    f"{policy_role!r}; it is only permitted on an action-plan "
-                    f"entry")
+                    f"{policy_role!r} without a table_format; it is only permitted on an "
+                    f"action-plan entry, or a primary entry that declares table_format")
 
         if "table_format" in entry:
             table_format = entry["table_format"]
@@ -524,11 +550,36 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
                 raise ValueError(
                     f"{where} ({entry.get('doc_slug')}) has table_format {table_format!r}; "
                     f"must be one of {VALID_TABLE_FORMATS}")
-            if policy_role != "action-plan":
+            if policy_role not in ("action-plan", "primary"):
                 raise ValueError(
                     f"{where} ({entry.get('doc_slug')}) sets table_format but its policy_role is "
                     f"{policy_role!r}; it is only permitted on an action-plan "
-                    f"entry")
+                    f"or primary entry")
+
+        if "annex_marker_font" in entry:
+            font = entry["annex_marker_font"]
+            if not isinstance(font, str) or not font.strip():
+                raise ValueError(
+                    f"{where} ({entry.get('doc_slug')}) has annex_marker_font {font!r}; "
+                    f"must be the exact font name of a marked reference cell")
+            if not source_ok:
+                raise ValueError(
+                    f"{where} ({entry.get('doc_slug')}) sets annex_marker_font but is not "
+                    f"an action source (an action-plan, or a primary entry that "
+                    f"declares table_format)")
+            entry["annex_marker_font"] = font.strip()
+
+        if "action_anchor" in entry:
+            anchor = entry["action_anchor"]
+            if not isinstance(anchor, str) or not SLUG_RE.match(anchor):
+                raise ValueError(
+                    f"{where} ({entry.get('doc_slug')}) has action_anchor {anchor!r}; "
+                    f"must be the doc_slug of another curated document")
+            if not source_ok:
+                raise ValueError(
+                    f"{where} ({entry.get('doc_slug')}) sets action_anchor but is not "
+                    f"an action source (an action-plan, or a primary entry that "
+                    f"declares table_format)")
 
         if "reference_corrections" in entry:
             corrections = entry["reference_corrections"]
@@ -547,11 +598,11 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
                         f"{name} entry {item!r}; each must be "
                         f"{{page (>= 1), printed, corrected, text_starts, evidence}} with "
                         f"printed different from corrected")
-            if policy_role != "action-plan":
+            if not source_ok:
                 raise ValueError(
                     f"{where} ({entry.get('doc_slug')}) sets reference_corrections but "
                     f"its policy_role is {policy_role!r}; it is only permitted on an "
-                    f"action-plan entry")
+                    f"action-plan entry, or a primary entry that declares table_format")
 
         expected_actions = entry.get("expected_action_count")
         if expected_actions is not None and (isinstance(expected_actions, bool)
@@ -607,6 +658,27 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
                 raise InvalidDocumentRole(
                     f"{path} entry {record['doc_slug']!r} reports on {target!r}, "
                     f"which is not a role: plan entry")
+        anchor = record["action_anchor"]
+        if anchor is not None:
+            name = f"{path} entry {record['doc_slug']!r} has action_anchor {anchor!r}"
+            target = by_slug.get(anchor)
+            if target is None:
+                raise ValueError(f"{name}, which is not a doc_slug in this file")
+            if target["policy_id"] != record["policy_id"]:
+                raise ValueError(
+                    f"{name}, which belongs to a different policy; a Plan and its "
+                    f"anchor must share the same policy_id")
+            if not is_action_source(target):
+                raise ValueError(
+                    f"{name}, which is not an action source (an action-plan, or a "
+                    f"primary entry that declares table_format)")
+            if (slug_edition_year(anchor) is None
+                    or slug_edition_year(anchor) != slug_edition_year(record["doc_slug"])):
+                raise ValueError(
+                    f"{name}, which is from another edition; the anchor and the "
+                    f"Plan must name the same edition year")
+            if anchor == record["doc_slug"]:
+                raise ValueError(f"{name}, which is the entry itself")
         for companion in record["companions"] or []:
             if companion["status"] == "published" and companion["doc_slug"] not in slugs:
                 raise ValueError(

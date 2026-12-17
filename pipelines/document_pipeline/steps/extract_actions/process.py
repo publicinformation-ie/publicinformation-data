@@ -51,6 +51,7 @@ import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
+from documents import is_action_source
 from lib.cli_utils import add_doc_arg
 from lib.date_parse import parse_date, structured_fields
 from lib.file_utils import IncrementalWriter, append_error, read_json, write_json, write_status
@@ -573,7 +574,12 @@ def process(clean_records, meta, step_dir, writer, doc_slug=None, verbose=False)
         # policy (strategy, code of practice) can carry tables that merely
         # look like action tables. fetch_pdfs always supplies policy_role;
         # a record without one (legacy fixtures) is treated as an action plan.
-        if ((meta.get(slug) or {}).get("policy_role") or "action-plan") != "action-plan":
+        # A primary Plan is a source only when documents.yml opts it in with a
+        # table_format.
+        source = meta.get(slug) or {}
+        if not is_action_source({
+                "policy_role": source.get("policy_role") or "action-plan",
+                "table_format": source.get("table_format")}):
             if verbose:
                 print(f"  {slug} ... [skipped: not an action plan]", flush=True)
             continue
@@ -623,6 +629,9 @@ def process(clean_records, meta, step_dir, writer, doc_slug=None, verbose=False)
             "publisher": document.get("publisher"),
             "published_date": document.get("published_date"),
             "public_body_id": document.get("public_body_id"),
+            "policy_role": document.get("policy_role"),
+            "action_anchor": document.get("action_anchor"),
+            "annex_marker_font": document.get("annex_marker_font"),
             "category": category,
             "dated_table_count": dated,
             "undated_table_count": undated,
@@ -666,6 +675,8 @@ def main():
                    "action_table_layout": record.get("action_table_layout"),
                    "reference_corrections": record.get("reference_corrections"),
                    "table_format": record.get("table_format"),
+                   "action_anchor": record.get("action_anchor"),
+                   "annex_marker_font": record.get("annex_marker_font"),
                    "pdf_path": (str(steps_dir / "fetch_pdfs" / record["pdf_path"])
                                 if record.get("pdf_path") else None)}
             for slug, record in fetched.items()}

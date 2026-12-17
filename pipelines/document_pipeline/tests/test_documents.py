@@ -57,6 +57,8 @@ def test_load_documents_returns_one_normalised_record(tmp_path):
         "graphic_pages": None,
         "converter_options": None,
         "table_format": None,
+        "action_anchor": None,
+        "annex_marker_font": None,
         "companions": None,
         "section_titles": None,
         "text_alternatives": None,
@@ -743,10 +745,108 @@ def test_table_format_is_carried_on_an_action_plan(tmp_path, fmt):
 
 
 @pytest.mark.parametrize("role,fmt", [("action-plan", "made-up-format"),
-                                      ("primary", "rss-primary-actions")])
-def test_table_format_rejects_unknown_values_and_non_action_plans(tmp_path, role, fmt):
+                                      ("primary", "made-up-format")])
+def test_table_format_rejects_unknown_values(tmp_path, role, fmt):
     with pytest.raises(ValueError, match="table_format"):
         _load(_write(tmp_path, _ACTION_PLAN.format(role=role, fmt=fmt)))
+
+
+def test_a_primary_plan_that_declares_table_format_is_an_action_source(tmp_path):
+    from documents import is_action_source
+    (record,) = _load(_write(tmp_path, _ACTION_PLAN.format(
+        role="primary", fmt="cap-further-actions")))
+    assert record["table_format"] == "cap-further-actions"
+    assert is_action_source(record)
+
+
+def test_a_primary_plan_without_table_format_is_not_an_action_source(tmp_path):
+    from documents import is_action_source
+    (record,) = _load(write_yaml(tmp_path, ACTION_PLAN.replace("action-plan", "primary")))
+    assert not is_action_source(record)
+    assert is_action_source({"policy_role": "action-plan", "table_format": None})
+
+
+def test_action_table_layout_on_a_primary_plan_needs_a_table_format(tmp_path):
+    text = (ACTION_PLAN.replace("action-plan", "primary")
+            + "    action_table_layout: [carry_header]\n")
+    with pytest.raises(ValueError, match="action_table_layout"):
+        _load(write_yaml(tmp_path, text))
+    ok = text + "    table_format: cap-further-actions\n"
+    assert _load(write_yaml(tmp_path, ok))[0]["action_table_layout"] == ["carry_header"]
+
+
+def test_a_progress_report_cannot_declare_table_format(tmp_path):
+    text = _ACTION_PLAN.format(role="progress-report", fmt="cap-further-actions")
+    with pytest.raises(ValueError):
+        _load(_write(tmp_path, text))
+
+
+# --- action_anchor and annex_marker_font --------------------------------------
+
+def _anchored(*, anchor="cap-2025-annex", plan_slug="cap-2025", annex_slug="cap-2025-annex",
+              annex_role="action-plan", annex_policy="greater-dublin-area-transport-strategy",
+              extra=""):
+    return (
+        "documents:\n"
+        f"  - doc_slug: {annex_slug}\n"
+        '    title: "Annex"\n'
+        '    url: "https://example.org/annex.pdf"\n'
+        f"    policy_id: {annex_policy}\n"
+        f"    policy_role: {annex_role}\n"
+        f"  - doc_slug: {plan_slug}\n"
+        '    title: "Plan"\n'
+        '    url: "https://example.org/plan.pdf"\n'
+        "    policy_id: greater-dublin-area-transport-strategy\n"
+        "    policy_role: primary\n"
+        "    table_format: cap-further-actions\n"
+        f"    action_anchor: {anchor}\n" + extra)
+
+
+def test_a_valid_action_anchor_is_carried(tmp_path):
+    records = _load(_write(tmp_path, _anchored()))
+    assert {r["doc_slug"]: r["action_anchor"] for r in records} == {
+        "cap-2025-annex": None, "cap-2025": "cap-2025-annex"}
+
+
+def test_the_annex_marker_font_is_carried_and_trimmed(tmp_path):
+    records = _load(_write(tmp_path, _anchored(extra="    annex_marker_font: ' Lato-Heavy '\n")))
+    assert records[1]["annex_marker_font"] == "Lato-Heavy"
+
+
+@pytest.mark.parametrize("font", ["''", "12", "[a]"])
+def test_a_malformed_annex_marker_font_is_rejected(tmp_path, font):
+    with pytest.raises(ValueError, match="annex_marker_font"):
+        _load(_write(tmp_path, _anchored(extra=f"    annex_marker_font: {font}\n")))
+
+
+def test_an_anchor_from_another_edition_is_fatal(tmp_path):
+    text = _anchored(anchor="cap-2024-annex", annex_slug="cap-2024-annex")
+    with pytest.raises(ValueError, match="cap-2025.*action_anchor.*cap-2024-annex.*edition"):
+        _load(_write(tmp_path, text))
+
+
+def test_an_anchor_of_another_policy_is_fatal(tmp_path):
+    text = _anchored(annex_policy="national-sustainable-mobility-policy-nsmp")
+    with pytest.raises(ValueError, match="cap-2025.*action_anchor.*different policy"):
+        _load(_write(tmp_path, text))
+
+
+def test_an_anchor_that_is_not_an_action_source_is_fatal(tmp_path):
+    text = _anchored(annex_role="primary")
+    with pytest.raises(ValueError, match="cap-2025.*action_anchor.*not an action source"):
+        _load(_write(tmp_path, text))
+
+
+def test_an_anchor_naming_no_document_is_fatal(tmp_path):
+    with pytest.raises(ValueError, match="action_anchor.*not a doc_slug"):
+        _load(_write(tmp_path, _anchored(anchor="cap-2025-missing")))
+
+
+def test_anchor_and_marker_font_are_not_allowed_on_a_non_source(tmp_path):
+    for key, value in (("action_anchor", "an-annex"), ("annex_marker_font", "Lato-Heavy")):
+        text = (ACTION_PLAN.replace("action-plan", "primary") + f"    {key}: {value}\n")
+        with pytest.raises(ValueError, match=key):
+            _load(write_yaml(tmp_path, text))
 
 
 # --- companions -----------------------------------------------------------

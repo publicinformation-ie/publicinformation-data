@@ -17,6 +17,7 @@ def test_the_vocabulary_declares_a_family_for_every_term():
         "split_into": "lineage", "merged_into": "lineage",
         "carried_forward_to": "lineage",
         "complements": "reference", "references": "reference",
+        "shares_reference_with": "reference",
         "part_of": "structure"}
 
 
@@ -140,4 +141,29 @@ def test_the_shipped_file_parses_against_an_empty_corpus():
     """The committed file must always load — it is a process-fatal input."""
     from pathlib import Path
     shipped = Path(__file__).parents[1] / "action_relationships.yml"
-    assert load_relationships(shipped, set()) == []
+    known = {"climate-action-plan-2023-annex-of-actions#LU/25/1",
+             "climate-action-plan-2025-annex-of-actions#LU/25/1"}
+    assert [e["relationship"] for e in load_relationships(shipped, known)] == [
+        "carried_forward_to"]
+
+
+def test_the_shipped_curated_file_carries_lu_25_1_with_evidence():
+    from relationships import RELATIONSHIPS_PATH
+    cap23 = "climate-action-plan-2023-annex-of-actions#LU/25/1"
+    cap25 = "climate-action-plan-2025-annex-of-actions#LU/25/1"
+    edges = load_relationships(RELATIONSHIPS_PATH, {cap23, cap25})
+    (edge,) = [e for e in edges if e["from_action_id"] == cap23]
+    assert (edge["to_action_id"], edge["relationship"], edge["family"], edge["method"]) == (
+        cap25, "carried_forward_to", "lineage", "curated")
+    assert "Land Use Review" in edge["evidence"]
+
+
+def test_a_shared_reference_term_can_be_curated_but_stays_reference_family(tmp_path):
+    body = """relationships:
+  - from: plan-a#1
+    to: plan-b#7
+    relationship: shares_reference_with
+    evidence: Both print the same reference.
+"""
+    (edge,) = load_relationships(write(tmp_path, body), KNOWN)
+    assert edge["family"] == "reference"

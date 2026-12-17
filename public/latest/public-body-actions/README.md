@@ -2,7 +2,7 @@
 
 **Dataset URI:** `https://data.publicinformation.ie/dataset/public-body-actions`
 
-The published commitments of Irish public bodies and how their reported status changed over time. Covers the Department of Transport's Sustainable Mobility Policy (SMP) corpus — the 2022-2025 action plan, its four progress reports, and the 2026-2030 plan — and the Climate Action Plan annexes of actions for 2023, 2024 and 2025. Part of the PublicInformation.ie Open Data Publishing initiative.
+The published commitments of Irish public bodies and how their reported status changed over time. Covers the Department of Transport's Sustainable Mobility Policy (SMP) corpus — the 2022-2025 action plan, its four progress reports, and the 2026-2030 plan — the Road Safety Strategy 2021-2030 Phase 2 Action Plan 2025-2027, and the Climate Action Plan: the 2023, 2024 and 2025 annexes of actions and the 2024, 2025 and 2026/2027 Plans (their Further Actions tables). Part of the PublicInformation.ie Open Data Publishing initiative.
 
 **Base URI:** `https://data.publicinformation.ie/`
 
@@ -26,8 +26,8 @@ This dataset records what a plan or progress report *stated* — the action as p
 | `plan_title` | String | Title of the declaring plan | Yes |
 | `source_url` | URI | Source URL of the declaring plan | Yes |
 | `action_number` | String | The reference the plan itself gives the action (`12`, or coded such as `EL/23/6/A`); unique only within a plan. Text, not an integer, since v3.0.0 | Yes |
-| `action_reference_printed` | String | The reference exactly as printed, including any flag marks (`*`, `**`, `(TF)`) | Yes |
-| `action_flags` | String | Named flags for the marks printed against the reference (`*` gives `non_reportable`, `**` gives `duplicate`, `(TF)` gives `taskforce`), separated by `;`; empty when none | Yes |
+| `action_reference_printed` | String | The reference as printed, whitespace-normalised, including any flag marks (`*`, `**`, `(TF)`, bare `TF`, `(NR)`) | Yes |
+| `action_flags` | String | Named flags for the marks printed against the reference (`*` and `(NR)` give `non_reportable`, `**` gives `duplicate`, `(TF)` and bare `TF` give `taskforce`), separated by `;`; empty when none | Yes |
 | `action_text` | String | The action as published, with its leading ordinal and bullet artifacts stripped | Yes |
 | `action_text_clean` | String | Action text with confirmed PDF-extraction artefacts repaired; the display field. `action_text` remains the untouched extraction | Yes |
 | `original_deadline_raw` | String | The plan's deadline cell, verbatim | Yes |
@@ -35,7 +35,7 @@ This dataset records what a plan or progress report *stated* — the action as p
 | `original_deadline_end` | Date | Normalised deadline end | No |
 | `original_deadline_precision` | String | `day`, `month`, `quarter`, `year`, `range`, `annual` or `ongoing` (the last two carry no start or end); null when the printed timeline cannot be parsed | No |
 | `original_deadline_confidence` | String | `stated` (a single unambiguous deadline, transcribed, including Annual/Ongoing) or `interpreted` (derived by the latest-milestone rule); empty exactly when no precision was resolved | Yes |
-| `original_deadline_label` | String | Short, display-ready final deadline (`2023`, `Q4 2027`, `Annual`, `Ongoing`). Where no date can be parsed it is the Timeline text as printed (`Q1 and Q3`). Null where the plan prints no deadline | No |
+| `original_deadline_label` | String | Short, display-ready final deadline (`2023`, `Q4 2027`, `Annual`, `Ongoing`). Where no date can be parsed it is the Timeline text as printed (`Q4`). Null where the plan prints no deadline | No |
 | `original_deadline_milestones` | String | Milestone prose preserved from the plan's timeline or interim-milestones cell; empty for a single-date action | Yes |
 | `original_timeline_raw` | String | The plan's full timeline cell verbatim, preserving milestone structure the single deadline collapses | Yes |
 | `lead` | String | Lead organisation | Yes |
@@ -43,6 +43,12 @@ This dataset records what a plan or progress report *stated* — the action as p
 | `output` | String | Proposed output | Yes |
 | `source_page` | Integer | Page number in the source PDF | Yes |
 | `source_ref` | String | Positional reference in the source PDF, for provenance only — never an identity | Yes |
+| `in_annex` | Boolean | Whether the plan's Annex of Actions lists the action: `true` or `false`; empty when the plan has no annex. A Plan's value comes from its published annex, or from the declared bold reference font when no annex is published yet | No |
+| `in_annex_source` | String | How `in_annex` was decided: `annex-document`, `bold-marker` or `not-applicable` | No |
+| `chapter_slug` | String | Slug of the published document chapter that prints the action (for example `chapter-15-agriculture`); empty when the plan has no published bundle or the row cannot be placed | No |
+| `section_slug` | String | Slug of the published document section that prints the action, inside `chapter_slug`; empty with `chapter_slug` | No |
+| `sector` | String | A code from the [`cap-sectors`](../../vocabularies/cap-sectors.csv) vocabulary for the Climate Action Plan sector of the action's reference prefix; empty for plans with ordinal references and no sector prefix | No |
+| `recurring` | Boolean | `true` when the printed timeline repeats on a schedule (`Annual`, `Q1 and Q3`, `Q2 and Q4 Annually`); `false` for a single date or no schedule | No |
 
 ### `action-status-observations.csv` — one row per report per action it mentions
 
@@ -85,7 +91,7 @@ A plan with zero observations is correct, not missing data — the 2026-2030 pla
 | `asserted_in` | String | `doc_slug` of the document making the assertion | Yes |
 | `evidence` | String | Verbatim source text for the assertion | Yes |
 
-`part_of` (family `structure`) links a sub-action such as `EL/23/6/A` to its parent `EL/23/6`; it records how a plan is organised, not history. `family` before traversal: only `lineage` edges (`renumbered_as`, `supersedes`, `split_into`, `merged_into`, `carried_forward_to`) reconstruct an action's history across plan editions. `complements` and `references` are `reference`-family — they do not imply continuity, and following them as if they were lineage will fabricate a history that was never asserted.
+`part_of` (family `structure`) links a sub-action such as `EL/23/6/A` to its parent `EL/23/6`; it records how a plan is organised, not history. `family` before traversal: only `lineage` edges (`renumbered_as`, `supersedes`, `split_into`, `merged_into`, `carried_forward_to`) reconstruct an action's history across plan editions, and they come only from curated entries in `action_relationships.yml`. `complements`, `references` and `shares_reference_with` are `reference`-family — `shares_reference_with` records that two editions print the same reference without saying they are the same commitment, and following any reference-family edge as if it were lineage would fabricate a history that was never asserted.
 
 A null `to_action_id` means the target plan is not in the corpus. A null `to_action_number` means the source document named a plan but no numbered action within it (a plan-level edge).
 
@@ -114,29 +120,31 @@ A date appears only where the plan states one; text with no stated date is one u
 
 `original_deadline_label` is the final date in a multi-milestone cell, provided the cell has at least one year-labelled milestone; a separate DEADLINE column always wins. The earlier milestones are not lost: they stay in `original_deadline_milestones` and `original_timeline_raw`.
 
-`annual` and `ongoing` precisions mean the plan stated an open-ended commitment rather than a date. They have no start or end, so sort them deliberately rather than treating them as missing. A `stated` confidence is valid for these rows (the plan stated an open-ended commitment, not a date).
+`annual` precision covers an open-ended annual commitment and a recurring multi-quarter schedule (`Q1 and Q3`, `Q2 and Q4 Annually`); `ongoing` is a continuing commitment. Both have no start or end, so sort them deliberately rather than treating them as missing; `recurring` is `true` for a repeating schedule. A `stated` confidence is valid for these rows (the plan stated the schedule, not a single date).
 
-`original_deadline_label` may be null where a plan prints no deadline (a "-" or empty Timeline cell: 20 Climate Action Plan 2023 rows). A "-" Timeline is not inherited from the parent action. Where the Timeline is printed but cannot be parsed (for example `Q1 and Q3`), the label holds the printed text and the precision, start and end are null.
+`original_deadline_label` may be null where a plan prints no deadline (a "-" or empty Timeline cell: 20 Climate Action Plan 2023 rows). A "-" Timeline is not inherited from the parent action. Where the Timeline is printed but cannot be parsed (for example `Q4`, a quarter with no year), the label holds the printed text and the precision, start and end are null.
 
-## Climate Action Plan annexes (new in 3.0.0)
+## Climate Action Plan actions (annexes in 3.0.0; Plans in 3.4.0)
 
-The Climate Action Plan 2023, 2024 and 2025 annexes of actions add 445, 126 and 82 actions respectively (653 in all). The CAP 2024 and CAP 2025 annexes hold only the new high-impact actions of that year, not each plan's full roadmap; do not read their counts as the size of the plan. Rows referring to earlier years' actions are excluded, and `carried_forward_to` links editions.
+The Climate Action Plan 2023, 2024 and 2025 annexes of actions add 445, 126 and 82 actions respectively (653 in all). The CAP 2024 Plan adds the 109 references printed only in its chapter tables (its 227 rows include 118 joined rows that repeat annex actions in the Plan's `actions.json`, not in this dataset), the CAP 2025 Plan adds 85 plan-only references, and the CAP 2026/2027 Plan adds 107 actions (no annex has been released yet). The release has 954 Climate Action Plan actions. The CAP 2024 and CAP 2025 annexes hold only the new high-impact actions of that year, not each plan's full roadmap; do not read their counts as the size of the plan. Rows referring to earlier years' actions are excluded rather than republished; lineage across editions comes only from curated `carried_forward_to` edges, and `shares_reference_with` records a shared printed reference without implying continuity.
 
-Coded references repeat across sub-actions; where a table prints "-" in the action cell, the sub-action text is inherited from its parent row. One misprinted reference in the CAP 2023 annex (BE/23/38) is corrected by a curated entry, with `action_reference_printed` keeping the printed form.
+A Plan whose chapter tables print action references is an action source anchored on its edition's annex: a reference the annex already declares publishes only under the annex slug, and the Plan's other references publish under the Plan slug. Every action carries `in_annex` and `in_annex_source`; `sector` is a code from the 21-term `cap-sectors` vocabulary (mapping all 22 printed prefixes, including CAP 2023 `EN`, `CN` and `PD`, and printed section headings such as the CAP 2024 `TR │Transport`), and `recurring` marks repeating schedules.
+
+Coded references repeat across sub-actions; where a table prints "-" in the action cell, the sub-action text is inherited from its parent row. One misprinted reference in the CAP 2023 annex (BE/23/38) is corrected by a curated entry, with `action_reference_printed` keeping the printed form. Attached and slashed sub-action forms share an action only when the plan declares one form: `EL/23/10/A` and `EL/23/10/B` each stay distinct, with `EL/23/10A` and `EL/23/10B` recorded as printed variants; their two status observations are now joined.
 
 ## Climate Action Plan status annexes (new in 3.1.0)
 
-Eight Climate Action Plan progress reports (2023 Q1 to the Q1 and Q2 2026 legacy report) publish status in a companion XLSX annex. Each annex row is an observation dated from its report's publication date and attributed to the plan edition that declared the action (`reports_on` may list several plans; a reference declared by two editions goes to the one matching the code year). Status is read from the cell text only (`Complete`, `Delayed`, `On Schedule`); fill colours are ignored. This release adds records only: no field, type or vocabulary changed.
+Ten Climate Action Plan progress reports (2023 Q1 to the Q1 and Q2 2026 legacy report) publish status in a companion XLSX annex. Each annex row is an observation dated from its report's publication date and attributed to the plan edition that declared the action (`reports_on` may list several plans; a reference declared by two editions goes to the one matching the code year). Status is read from the cell text only (`Complete`, `Delayed`, `On Schedule`); fill colours are ignored.
 
-Not published, and logged for review: one `Discontinued` row (`AG/23/10`, 2024 Q1&Q2), which the status vocabulary cannot express; two rows whose printed reference (`EL/23/10A`, `EL/23/10B`) does not match the plan's `EL/23/10/A` and `EL/23/10/B`. The Q2&Q3 2025 and Q4 2025 reports have no curated publication date and contribute no observations. Where an annex timeline is not a strict quarter and year, `reported_deadline_raw` keeps the printed text and the structured deadline fields are null. For 64 observations the annex wording of the action differs from the plan's published text; they are published against the plan's action and flagged for review.
+Not published, and logged for review: two `Discontinued` rows (`AG/23/10`, 2024 Q1&Q2; `JM/24/9`), which the status vocabulary cannot express. The Q2&Q3 2025 and Q4 2025 reports carry upper-bound curated publication dates (2026-01-31 and 2026-04-16). Where an annex timeline is not a strict quarter and year, `reported_deadline_raw` keeps the printed text and the structured deadline fields are null. For 64 observations the annex wording of the action differs from the plan's published text; they are published against the plan's action and flagged for review.
 
 ## Reading `latest_status`
 
-`latest_status`/`latest_as_of` are derived by joining observations on `action_id` and taking the greatest `as_of`; null means "not yet reported", not "unknown". In this release that is all 95 actions of the 2026–2030 plan and the 200 Climate Action Plan annex actions that no status annex observes (453 of the 653 have at least one observation).
+`latest_status`/`latest_as_of` are derived by joining observations on `action_id` and taking the greatest `as_of`; null means "not yet reported", not "unknown". In this release 582 of the 1,169 actions have no observation yet: all 301 Plan-only Climate Action Plan actions, 157 of the 653 Climate Action Plan annex actions, the 95 actions of the 2026–2030 plan and the 29 Road Safety Strategy actions.
 
 ## Known limitations
 
-The current run has <!-- count:action_observations -->1,189<!-- /count --> observations: 279 from the four transport progress reports (Year One, Year Two, Year Three and Final) and 910 from the ten Climate Action Plan progress reports. Rows in a report whose status term is not in the published `action-status` vocabulary are omitted (`UnknownStatusValue`) rather than coerced to a nearest value; these are logged individually in the step's `errors.json`, so the gap is auditable rather than silent.
+The current run has <!-- count:action_observations -->1,191<!-- /count --> observations: 279 from the four transport progress reports (Year One, Year Two, Year Three and Final) and 912 from the ten dated Climate Action Plan progress reports. Rows in a report whose status term is not in the published `action-status` vocabulary are omitted (`UnknownStatusValue`) rather than coerced to a nearest value; these are logged individually in the step's `errors.json`, so the gap is auditable rather than silent.
 
 `parent_id` and `government_department_id` on the public body are different things: the first is the body's parent in the register hierarchy, the second the department that sponsors it. Do not use one as a substitute for the other.
 
@@ -156,10 +164,11 @@ The source PDFs contain ligature-reordering artifacts introduced by PDF text ext
 - **[../../catalog/dataset-public-body-actions.ttl](../../catalog/dataset-public-body-actions.ttl)** — DCAT-AP metadata (RDF/Turtle), related to the Public Bodies and Documents datasets via `dct:relation`
 - **[../../vocabularies/action-status.csv](../../vocabularies/action-status.csv)** — controlled vocabulary for `status`
 - **[../../vocabularies/action-relationship.csv](../../vocabularies/action-relationship.csv)** — controlled vocabulary for `relationship`
+- **[../../vocabularies/cap-sectors.csv](../../vocabularies/cap-sectors.csv)** — controlled vocabulary for `sector`
 
 ## Versioning
 
-This directory (`v3.3.0/`) is an immutable, versioned release. `../../latest/public-body-actions/` always mirrors the newest version. Releases are also tagged in git (`public-body-actions-v3.3.0`).
+This directory (`v3.4.0/`) is an immutable, versioned release. `../../latest/public-body-actions/` always mirrors the newest version. Releases are also tagged in git (`public-body-actions-v3.4.0`).
 
 ## Accessing Data
 
@@ -176,7 +185,7 @@ curl -L https://data.publicinformation.ie/latest/public-body-actions/public-body
 | Standard | Level | Notes |
 |----------|-------|-------|
 | 5-Star Linked Data | ★★★★ | JSON-LD with dereferenceable URIs; no SPARQL endpoint |
-| CSVW | Full | One `TableGroup` covering all three tables and their foreign keys |
+| CSVW | Full | One `TableGroup` covering all four tables and their foreign keys |
 | DCAT-AP | Full | Complete dataset metadata, related to Public Bodies and Documents via `dct:relation` |
 | JSON Schema | Full | `$defs` entry per table, enums drawn from the published vocabularies |
 

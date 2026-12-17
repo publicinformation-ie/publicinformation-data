@@ -28,6 +28,19 @@ Two further jobs:
    - `ActionTextMismatch` is a non-blocking warning: the annex action text (whitespace-normalised) differs from the plan's text; the observation still publishes.
 6. For the *earliest* report mentioning each action, compares its reported deadline against the action's original deadline. A mismatch is `DeadlineDivergedAtFirstReport` — informational, not a fault: it means the action had already slipped before the first progress report was written, which is exactly the kind of row this dataset exists to surface.
 
+## Anchors, annex membership and joined rows
+
+A Plan chapter table and an annex can print the same action. A document names the other with `action_anchor` in `documents.yml`. The anchor's rows always mint, so a published identity never moves when an anchor is added later. A row of the anchored document whose reference the anchor already declares is a **joined row**. It mints no action and is published only in `output.json` `joined_rows` (and later in `actions.json`). The rows the anchor does not declare mint under the anchored document's own slug (`climate-action-plan-2025#AG/25/6`). A missing anchor is `AnchorNotPublished`. An anchor that has an anchor itself is `AnchorIsAnchored`. The wording of a joined row can differ from the anchor's: `JoinedRowTextMismatch` logs it. Both texts stay.
+
+Every action carries `in_annex` and `in_annex_source`. The order of precedence is:
+
+1. The action's own document is an annex (`-annex-of-actions`): `true`, `annex-document`.
+2. A Plan whose anchor is published, or that a published annex anchors to: membership in that annex, `annex-document`. When `annex_marker_font` is also declared, every row is cross-checked. A row that the marker flags and the annex lacks, or the reverse, is a non-blocking `AnnexMembershipDisagreement`. Annex membership decides.
+3. A Plan with only `annex_marker_font`: the reference cell's font (`columns["Reference Font"]`) equal to the declared font is `true`, anything else `false`, with `bold-marker`. A marker that flags every row or none of them is `AnnexMarkerUnusable`: `in_annex` is empty and the error names the document.
+4. Anything else: empty, `not-applicable`.
+
+A legacy reprint (an annex row whose delivery year is earlier than its edition) still mints nothing. Its stated date attaches to the action that declared the reference, in `output.json` `reprints`. If the dates differ, `DueDateDisagreement` lists both. Neither wins.
+
 ## Inputs
 
 - `--input`: `document_pipeline/steps/extract_actions/output.json` (wired via `pipeline.json`'s `input_steps` — the runner asserts it exists and is non-empty, exiting with "run document_pipeline first" otherwise).
@@ -36,7 +49,7 @@ Two further jobs:
 
 ## Output
 
-`output.json` — `{ metadata, actions: [...], observations: [...] }`.
+`output.json` — `{ metadata, actions: [...], observations: [...], joined_rows: [...], reprints: [...] }`. `metadata.extract_actions_sha256` is the hash of the `extract_actions` input. `build_action_files` refuses a different input.
 
 | `actions[]` field | Description |
 |---|---|
@@ -52,6 +65,10 @@ Two further jobs:
 | `original_deadline_milestones` | The plan's interim-milestone prose — the separate `INTERIM MILESTONES` column when the plan publishes one, else the timeline cell when it carries more than the bare date, else `""`; published repaired (`repair_text`), with `original_deadline_raw` keeping the verbatim cell as the audit trail where milestones derive from the timeline cell; where a separate milestone column supplies the prose, it is published only in repaired form — its verbatim source remains in the upstream `extract_actions` output |
 | `original_timeline_raw` | The plan's own timeline cell text, preserved verbatim regardless of parse outcome |
 | `lead` / `support` / `output` | Read off the plan table's own columns |
+| `in_annex` / `in_annex_source` | Annex membership (see above): `true`/`false`/null, and `annex-document`, `bold-marker` or `not-applicable` |
+| `sector` | A code from `cap_sectors.yml` by the reference prefix, or null. An unknown prefix is `UnmappedSectorPrefix` |
+| `recurring` | `true` for a repeating schedule (`Annual`, `Q1 and Q3`, `Q2 and Q4 Annually`) |
+| `id_variants` | Every distinct printed spelling of the reference seen across the corpus when more than one appears, else `[]` |
 | `source_page` / `source_ref` | Positional provenance only — never identity |
 
 | `observations[]` field | Description |
@@ -69,6 +86,12 @@ Two further jobs:
 |---|---|---|
 | `UnresolvedActionNumber` | plan action / observation | No leading ordinal on a plan action cell, or an observation's `action_number` (under its report's `reports_on`) matches no plan action; skipped, never guessed onto a neighbour |
 | `DateParseError` | plan action | A non-empty timeline cell yielded no confident deadline; raw text kept, structured fields null |
+| `AnchorNotPublished` / `AnchorIsAnchored` | document | The `action_anchor` names no published document, or one with an anchor of its own; no row is joined |
+| `JoinedRowTextMismatch` | joined row | The anchored document words the action differently; non-blocking |
+| `AnnexMembershipDisagreement` | plan action | Marker font and anchor disagree; non-blocking, the anchor decides |
+| `AnnexMarkerUnusable` | document | `annex_marker_font` marks every row or none; `in_annex` stays empty |
+| `UnmappedSectorPrefix` | plan action | The reference prefix is not in `cap_sectors.yml`; `sector` is null |
+| `DueDateDisagreement` | reprint | A legacy reprint states a different due date than the original edition; both are kept |
 | `DeadlineDivergedAtFirstReport` | observation | Informational only — the earliest report's deadline for an action differs from the plan's original deadline, i.e. the action had already slipped before the first report |
 
 ## Running it
