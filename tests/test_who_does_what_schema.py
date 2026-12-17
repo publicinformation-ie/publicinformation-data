@@ -1,6 +1,7 @@
 import json
 
 import jsonschema
+from jsonschema.validators import validator_for
 import pytest
 
 SCHEMA_PATH = "public/schemas/who-does-what.schema.json"
@@ -26,5 +27,6 @@ def test_all_27_published_records_validate_against_schema():
         doc = json.load(f)
     records = doc["@graph"]
     assert len(records) == 27
+    validator = validator_for(schema)(schema)
     for record in records:
-        jsonschema.validate(record, schema)
+        validator.validate(record)
