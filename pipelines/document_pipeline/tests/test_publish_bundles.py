@@ -1629,3 +1629,18 @@ def test_loose_section_markdown_is_per_section_and_stale_files_are_removed(
     old_md = public_root / DOC / "sections/1-first-chapter/1-1-introduction.md"
     new_md = public_root / DOC / "sections/1-first-chapter/1-1-renamed.md"
     assert not old_md.exists() and new_md.is_file()
+
+
+def test_full_md_keeps_sup_and_sub_as_inline_html():
+    md = html_to_markdown("<p>Emissions of 12 MtCO2eq.<sup>25</sup> and H<sub>2</sub>O "
+                          "are <strong>cut</strong> by <em>half</em>.</p>")
+    assert "MtCO2eq.<sup>25</sup>" in md and "H<sub>2</sub>O" in md
+    assert "**cut**" in md and "*half*" in md
+    assert "<strong>" not in md and "<em>" not in md
+
+
+def test_full_md_empty_sup_is_dropped_and_table_cell_keeps_sup():
+    md = html_to_markdown("<p>a<sup></sup>b</p><table><tr><th>H</th></tr>"
+                          "<tr><td>x<sup>1</sup></td></tr></table>")
+    assert "<sup></sup>" not in md and "ab" in md
+    assert "| x<sup>1</sup> |" in md

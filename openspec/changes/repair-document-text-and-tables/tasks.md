@@ -88,7 +88,7 @@
 
 ## 9. full.md super/subscripts
 
-- [ ] 9.1 Add failing `publish_bundles` tests: `MtCO2eq.<sup>25</sup>` survives into `full.md` as inline HTML, `<sub>` likewise, and no other inline HTML appears. Add `convert_sup`/`convert_sub` to `_DocMarkdown`. Verify the tests pass and the `publish_bundles` README mentions the rule.
+- [x] 9.1 Add failing `publish_bundles` tests: `MtCO2eq.<sup>25</sup>` survives into `full.md` as inline HTML, `<sub>` likewise, and no other inline HTML appears. Add `convert_sup`/`convert_sub` to `_DocMarkdown`. Verify the tests pass and the `publish_bundles` README mentions the rule.
 
 ## 10. Corpus comparison report
 
