@@ -4,7 +4,7 @@
 
 See proposal.md for the reasons and the round-2 review items (#6 text half, #9 table half, #11, #13 text half).
 
-The current pipeline is HTML-first (bundle 2.0+, contract 3.1.0):
+The current pipeline is HTML-first (bundle 2.0+, contract 3.3.0):
 
 ```
 convert_pdfs (Marker 1.10.2 blocks, cached) ─┐
@@ -125,7 +125,7 @@ Rendering:
 - Write `alt` text only. Rejected: it cannot hold a 5-column structure.
 
 ### D9. Contract
-This is an additive minor bump, "the next minor version (3.2.0 if it lands first)". It coordinates with `track-pending-companion-documents`, which already generalises "Bundle layout" to 3.x ≥ 3.2.0. The change does not modify that requirement.
+This is an additive minor bump, "minor version 3.4.0 (3.3.0 is current on main)". The "Bundle layout" requirement already accepts any 3.x at or above 3.3.0, so it is not modified.
 
 `document-bundle-contract.md` gains:
 - `data-page` on `tr` (§4 attribute table),
