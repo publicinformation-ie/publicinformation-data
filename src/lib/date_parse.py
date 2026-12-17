@@ -35,7 +35,13 @@ _DASH = r"[–—\-]"
 _OPEN_ENDED_RE = re.compile(r"^(annual|ongoing)\b", re.IGNORECASE)
 _QUARTER_RANGE_RE = re.compile(
     rf"^q([1-4])\s+(\d{{4}})\s*{_DASH}\s*q([1-4])\s+(\d{{4}})$", re.IGNORECASE)
-_QUARTER_SINGLE_RE = re.compile(r"^q([1-4])\s+(\d{4})$", re.IGNORECASE)
+# `Q 4 2024` (a space inside the quarter code) is the stated quarter, not a
+# whole year; the space is optional so `Q4 2024` still matches.
+_QUARTER_SINGLE_RE = re.compile(r"^q\s?([1-4])\s+(\d{4})$", re.IGNORECASE)
+# `Q1 and Q3`, `Q2 and Q4 Annually`: a schedule of several quarters with no
+# year. It is recurring, so it parses as an annual schedule: no date bounds.
+_QUARTER_LIST_RE = re.compile(
+    r"^q[1-4](?:\s*(?:,|and|&)\s*q[1-4])+(?:\s+annually)?$", re.IGNORECASE)
 _QUARTER_SINGLE_YEAR_FIRST_RE = re.compile(r"^(\d{4})\s+q([1-4])$", re.IGNORECASE)
 _YEAR_RANGE_RE = re.compile(rf"^(\d{{4}})\s*{_DASH}\s*(\d{{4}})$")
 _YEAR_RE = re.compile(r"^(\d{4})$")
@@ -83,6 +89,9 @@ def parse_date(raw):
     open_ended = _OPEN_ENDED_RE.match(text)
     if open_ended and not re.search(r"\d", text):
         return _structured(open_ended.group(1).lower())
+
+    if _QUARTER_LIST_RE.match(text):
+        return _structured("annual")
 
     match = _QUARTER_RANGE_RE.match(text)
     if match:
@@ -162,3 +171,9 @@ def structured_fields(parsed) -> dict:
     callers merge it into a record and would otherwise alias one dict across
     every undated row."""
     return parsed if parsed is not None else dict(EMPTY_STRUCTURED)
+
+
+def is_recurring(parsed) -> bool:
+    """True when the parsed deadline is a repeating schedule (`Annual`,
+    `Q1 and Q3`, `Q2 and Q4 Annually`). `Ongoing` is not a schedule."""
+    return bool(parsed) and parsed.get("precision") == "annual"

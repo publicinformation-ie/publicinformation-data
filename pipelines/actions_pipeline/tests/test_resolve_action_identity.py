@@ -507,8 +507,7 @@ def test_a_curated_correction_uses_the_corrected_identity_and_keeps_the_printed_
 # --- D10: the label when no deadline can be parsed -----------------------------
 
 @pytest.mark.parametrize("cell,label", [
-    ("Q1 and Q3", "Q1 and Q3"), ("Q2  and Q4\nAnnually", "Q2 and Q4 Annually"),
-    ("Q4", "Q4"), ("-", None), ("", None), ("\u2013", None)])
+    ("Q4", "Q4"), ("Q1 or Q3", "Q1 or Q3"), ("-", None), ("", None), ("\u2013", None)])
 def test_an_unparseable_timeline_is_the_label_as_printed_or_null(cell, label):
     result = resolve_deadline("", cell)
     assert result.parsed is None and result.confidence is None
@@ -671,5 +670,304 @@ def test_a_dash_only_timeline_is_a_stated_absence_not_a_parse_failure(cell):
 
 def test_a_non_dash_unparseable_timeline_is_still_a_parse_failure():
     _, errors = build_actions(
-        [plan_record([plan_action("1. Do a thing", columns={"Timeline": "Q1 and Q3"})])], {})
+        [plan_record([plan_action("1. Do a thing", columns={"Timeline": "Q1 or Q3"})])], {})
     assert [e["error_type"] for e in errors] == ["DateParseError"]
+
+
+# --- quarter codes and recurring schedules -----------------------------------
+
+def test_a_spaced_quarter_code_is_the_stated_quarter_not_the_year():
+    result = resolve_deadline("", "Q 4 2024")
+    assert (result.parsed["precision"], result.parsed["quarter"]) == ("quarter", 4)
+    assert (result.parsed["start"], result.parsed["end"]) == ("2024-10-01", "2024-12-31")
+    assert result.label == "Q 4 2024"
+    assert result.confidence == "stated"
+
+
+def test_a_spaced_quarter_code_inside_milestone_prose_is_the_stated_quarter():
+    result = resolve_deadline("", "Publish the plan by Q 4 2024")
+    assert result.parsed["end"] == "2024-12-31"
+    assert result.parsed["precision"] == "quarter"
+
+
+@pytest.mark.parametrize("cell", ["Q1 and Q3", "Q2  and Q4\nAnnually", "Q1, Q3"])
+def test_a_multi_quarter_schedule_parses_as_recurring_and_keeps_its_wording(cell):
+    result = resolve_deadline("", cell)
+    assert result.parsed["precision"] == "annual"
+    assert result.parsed["start"] is None
+    assert result.label == " ".join(cell.split())
+    assert result.confidence == "stated"
+
+
+def test_recurring_is_true_for_a_schedule_and_false_for_a_dated_deadline():
+    actions, errors = build(CAP23, [
+        coded_action("CP/23/6/A", timeline="Q2 and Q4 Annually"),
+        coded_action("CP/23/7", timeline="Q4 2023"),
+        coded_action("CP/23/8", timeline="Q1 and Q3")])
+    assert [a["recurring"] for a in actions] == [True, False, True]
+    assert not [e for e in errors if e["error_type"] == "DateParseError"]
+
+
+def test_the_ongoing_cell_is_not_recurring():
+    actions, _ = build(CAP23, [coded_action("CP/23/9", timeline="Ongoing")])
+    assert actions[0]["recurring"] is False
+
+
+# --- sector ------------------------------------------------------------------
+
+def test_a_coded_action_gets_the_sector_of_its_prefix():
+    actions, errors = build(CAP23, [coded_action("EN/23/1"), coded_action("IN/23/1", page=13)])
+    assert [a["sector"] for a in actions] == ["industry", "industry"]
+    assert errors == []
+
+
+def test_an_unknown_prefix_gives_a_null_sector_and_an_error_naming_it():
+    actions, errors = build(CAP23, [coded_action("ZZ/23/1")])
+    assert actions[0]["sector"] is None
+    (error,) = [e for e in errors if e["error_type"] == "UnmappedSectorPrefix"]
+    assert error["context"]["action_number"] == "ZZ/23/1"
+
+
+def test_an_ordinal_action_has_no_sector_and_no_error():
+    actions, errors = build_actions([plan_record([plan_action("1. Do a thing")])], {})
+    assert actions[0]["sector"] is None
+    assert not [e for e in errors if e["error_type"] == "UnmappedSectorPrefix"]
+
+
+# --- anchoring, in_annex and joined rows -------------------------------------
+
+CAP25_PLAN = "climate-action-plan-2025"
+LATO_HEAVY, LATO_SEMI = "Lato-Heavy", "Lato-Semibold"
+
+
+def font_row(code, font, text="Do the thing", page=20):
+    return plan_action(text, columns={"Action Number": code, "Reference Font": font},
+                       ref=f"p{page:03d}-t01-r01", page=page)
+
+
+def annex_row(code, text="Do the thing", page=5):
+    return coded_action(code, text, timeline="Q4 2025", page=page)
+
+
+def anchored_records(*, plan_rows, annex_rows, anchor=CAP25, marker=LATO_HEAVY):
+    plan = plan_record(plan_rows, slug=CAP25_PLAN)
+    plan["action_anchor"] = anchor
+    if marker:
+        plan["annex_marker_font"] = marker
+    return [plan_record(annex_rows, slug=CAP25), plan]
+
+
+def test_a_plan_row_the_anchor_declares_is_a_joined_row_not_an_action():
+    extras = {}
+    actions, errors = build_actions(anchored_records(
+        plan_rows=[font_row("AG/25/1", LATO_HEAVY), font_row("AG/25/6", LATO_SEMI)],
+        annex_rows=[annex_row("AG/25/1")]), {}, extras)
+    assert [a["action_id"] for a in actions] == [
+        f"{CAP25}#AG/25/1", f"{CAP25_PLAN}#AG/25/6"]
+    (joined,) = extras["joined_rows"]
+    assert joined["action_id"] == f"{CAP25}#AG/25/1"
+    assert joined["source_slug"] == CAP25_PLAN
+    assert joined["reference_font"] == LATO_HEAVY
+    assert errors == []
+
+
+def test_the_anchor_works_whichever_order_the_documents_arrive():
+    records = anchored_records(
+        plan_rows=[font_row("AG/25/1", LATO_HEAVY), font_row("AG/25/6", LATO_SEMI)],
+        annex_rows=[annex_row("AG/25/1")])
+    forward, _ = build_actions(records, {})
+    backward, _ = build_actions(list(reversed(records)), {})
+    assert sorted(a["action_id"] for a in forward) == sorted(a["action_id"] for a in backward)
+
+
+def test_a_published_identity_does_not_move_when_the_anchor_is_added():
+    without = anchored_records(
+        plan_rows=[font_row("AG/25/1", LATO_HEAVY)], annex_rows=[annex_row("AG/25/1")])
+    without[1].pop("action_anchor")
+    before, _ = build_actions(without, {})
+    assert f"{CAP25}#AG/25/1" in {a["action_id"] for a in before}
+    after, _ = build_actions(anchored_records(
+        plan_rows=[font_row("AG/25/1", LATO_HEAVY)], annex_rows=[annex_row("AG/25/1")]), {})
+    assert f"{CAP25}#AG/25/1" in {a["action_id"] for a in after}
+    assert f"{CAP25_PLAN}#AG/25/1" not in {a["action_id"] for a in after}
+
+
+def test_an_anchored_plan_action_is_not_in_the_annex_and_the_annex_action_is():
+    actions, _ = build_actions(anchored_records(
+        plan_rows=[font_row("AG/25/1", LATO_HEAVY), font_row("AG/25/6", LATO_SEMI)],
+        annex_rows=[annex_row("AG/25/1")]), {})
+    by_id = {a["action_id"]: a for a in actions}
+    assert (by_id[f"{CAP25}#AG/25/1"]["in_annex"],
+            by_id[f"{CAP25}#AG/25/1"]["in_annex_source"]) == (True, "annex-document")
+    assert (by_id[f"{CAP25_PLAN}#AG/25/6"]["in_annex"],
+            by_id[f"{CAP25_PLAN}#AG/25/6"]["in_annex_source"]) == (False, "annex-document")
+
+
+def test_marker_and_anchor_that_agree_log_nothing():
+    _, errors = build_actions(anchored_records(
+        plan_rows=[font_row("AG/25/1", LATO_HEAVY), font_row("AG/25/6", LATO_SEMI)],
+        annex_rows=[annex_row("AG/25/1")]), {})
+    assert not [e for e in errors if e["error_type"] == "AnnexMembershipDisagreement"]
+
+
+def test_a_marked_row_the_anchor_lacks_is_logged_and_the_anchor_decides():
+    actions, errors = build_actions(anchored_records(
+        plan_rows=[font_row("AG/25/1", LATO_HEAVY), font_row("AG/25/6", LATO_HEAVY)],
+        annex_rows=[annex_row("AG/25/1")]), {})
+    (error,) = [e for e in errors if e["error_type"] == "AnnexMembershipDisagreement"]
+    assert error["context"]["action_number"] == "AG/25/6"
+    by_id = {a["action_id"]: a for a in actions}
+    assert by_id[f"{CAP25_PLAN}#AG/25/6"]["in_annex"] is False
+
+
+def test_an_anchored_row_the_marker_does_not_flag_is_logged_too():
+    _, errors = build_actions(anchored_records(
+        plan_rows=[font_row("AG/25/1", LATO_SEMI), font_row("AG/25/6", LATO_SEMI)],
+        annex_rows=[annex_row("AG/25/1")]), {})
+    (error,) = [e for e in errors if e["error_type"] == "AnnexMembershipDisagreement"]
+    assert error["context"]["action_number"] == "AG/25/1"
+
+
+def test_a_plan_without_an_anchor_uses_its_marker_font():
+    plan = plan_record([font_row("TR/26/1", "Arial-BoldMT"), font_row("TR/26/4", "ArialMT")],
+                       slug="climate-action-plan-2026-2027")
+    plan["annex_marker_font"] = "Arial-BoldMT"
+    actions, errors = build_actions([plan], {})
+    assert [(a["in_annex"], a["in_annex_source"]) for a in actions] == [
+        (True, "bold-marker"), (False, "bold-marker")]
+    assert errors == []
+
+
+@pytest.mark.parametrize("fonts", [["Arial-BoldMT", "Arial-BoldMT"], ["ArialMT", "ArialMT"]])
+def test_a_marker_that_marks_all_or_none_of_the_rows_is_unusable(fonts):
+    plan = plan_record([font_row("TR/26/1", fonts[0]), font_row("TR/26/2", fonts[1])],
+                       slug="climate-action-plan-2026-2027")
+    plan["annex_marker_font"] = "Arial-BoldMT"
+    actions, errors = build_actions([plan], {})
+    assert [a["in_annex"] for a in actions] == [None, None]
+    assert {a["in_annex_source"] for a in actions} == {"bold-marker"}
+    (error,) = [e for e in errors if e["error_type"] == "AnnexMarkerUnusable"]
+    assert error["context"]["plan_slug"] == "climate-action-plan-2026-2027"
+
+
+def test_a_plan_with_no_annex_concept_is_not_applicable():
+    actions, _ = build_actions([plan_record([plan_action("1. Do a thing")])], {})
+    assert (actions[0]["in_annex"], actions[0]["in_annex_source"]) == (None, "not-applicable")
+
+
+def test_an_annex_document_action_is_in_the_annex_by_its_document():
+    actions, _ = build(CAP23, [coded_action("EL/23/1")])
+    assert (actions[0]["in_annex"], actions[0]["in_annex_source"]) == (True, "annex-document")
+
+
+def test_a_later_annex_anchored_to_the_plan_decides_the_plan_actions_membership():
+    plan = plan_record([font_row("EL/26/1", "Arial-BoldMT"), font_row("EL/26/2", "Arial-BoldMT"),
+                        font_row("EL/26/3", "ArialMT")], slug="climate-action-plan-2026-2027")
+    plan["annex_marker_font"] = "Arial-BoldMT"
+    annex = plan_record([annex_row("EL/26/1"), annex_row("EL/26/9")],
+                        slug="climate-action-plan-2026-2027-annex-of-actions")
+    annex["action_anchor"] = "climate-action-plan-2026-2027"
+    extras = {}
+    actions, errors = build_actions([plan, annex], {}, extras)
+    by_id = {a["action_id"]: a for a in actions}
+    plan_id = "climate-action-plan-2026-2027#EL/26/"
+    assert by_id[plan_id + "1"]["in_annex"] is True
+    assert by_id[plan_id + "1"]["in_annex_source"] == "annex-document"
+    assert by_id[plan_id + "2"]["in_annex"] is False   # the marker said true; the annex omits it
+    assert by_id[plan_id + "3"]["in_annex"] is False
+    # The annex mints only what the Plan does not declare.
+    assert "climate-action-plan-2026-2027-annex-of-actions#EL/26/9" in by_id
+    assert "climate-action-plan-2026-2027-annex-of-actions#EL/26/1" not in by_id
+    assert [e["context"]["action_number"] for e in errors
+            if e["error_type"] == "AnnexMembershipDisagreement"] == ["EL/26/2"]
+
+
+def test_a_missing_anchor_document_is_logged_and_nothing_is_joined():
+    plan = plan_record([font_row("AG/25/1", LATO_HEAVY)], slug=CAP25_PLAN)
+    plan["action_anchor"] = CAP25
+    actions, errors = build_actions([plan], {})
+    assert [a["action_id"] for a in actions] == [f"{CAP25_PLAN}#AG/25/1"]
+    assert [e["error_type"] for e in errors if e["error_type"] == "AnchorNotPublished"]
+
+
+def test_anchor_and_marker_come_from_the_documents_metadata_too():
+    records = anchored_records(plan_rows=[font_row("AG/25/1", LATO_HEAVY)],
+                               annex_rows=[annex_row("AG/25/1")], marker=None)
+    records[1].pop("action_anchor")
+    extras = {}
+    build_actions(records, {CAP25_PLAN: {"action_anchor": CAP25}}, extras)
+    assert len(extras["joined_rows"]) == 1
+
+
+def test_a_joined_row_with_different_wording_is_logged_but_not_blocking():
+    _, errors = build_actions(anchored_records(
+        plan_rows=[font_row("AG/25/1", LATO_HEAVY, text="Support farmers")],
+        annex_rows=[annex_row("AG/25/1", text="Support all farmers")]), {})
+    (error,) = [e for e in errors if e["error_type"] == "JoinedRowTextMismatch"]
+    assert error["context"]["action_id"] == f"{CAP25}#AG/25/1"
+
+
+# --- id variants ---------------------------------------------------------------
+
+def test_id_variants_list_every_printed_spelling_when_more_than_one():
+    from steps.resolve_action_identity.process import apply_id_variants
+    actions, _ = build(CAP25, [coded_action("EL/25/10")])
+    apply_id_variants(actions, {actions[0]["action_id"]: {"EL/25/10", "EL/25/ 10"}})
+    assert actions[0]["id_variants"] == ["EL/25/ 10", "EL/25/10"]
+
+
+def test_id_variants_are_empty_when_one_spelling_is_printed():
+    from steps.resolve_action_identity.process import apply_id_variants
+    actions, _ = build(CAP25, [coded_action("EL/25/10")])
+    apply_id_variants(actions, {})
+    assert actions[0]["id_variants"] == []
+
+
+def test_an_annex_observation_with_another_spelling_adds_a_variant():
+    from steps.resolve_action_identity.process import apply_id_variants
+    cap23 = "climate-action-plan-2023-annex-of-actions"
+    actions = cap_actions((cap23, ["EL/23/10/B"]))
+    forms = {actions[0]["action_id"]: {"EL/23/10/B"}}
+    build_observations([annex_report([annex_obs("EL/23/10B", raw_reference="EL/23/10B")],
+                                     [cap23])], actions, forms)
+    apply_id_variants(actions, forms)
+    assert actions[0]["id_variants"] == ["EL/23/10/B", "EL/23/10B"]
+
+
+# --- legacy reprints state a due date ----------------------------------------------
+
+def test_a_reprint_with_a_different_due_date_is_kept_apart_and_the_disagreement_is_listed():
+    extras = {}
+    cap24 = "climate-action-plan-2024-annex-of-actions"
+    original = plan_record([coded_action("EL/24/3", timeline="Q3 2024")], slug=cap24)
+    reprint = plan_record([coded_action("EL/24/3", timeline="Q2 2024", page=3)], slug=CAP25)
+    actions, errors = build_actions([original, reprint], {}, extras)
+    assert [a["action_id"] for a in actions] == [f"{cap24}#EL/24/3"]
+    assert actions[0]["original_deadline_label"] == "Q3 2024"
+    (record,) = extras["reprints"]
+    assert (record["action_id"], record["stated_due_label"], record["stated_due_end"]) == (
+        f"{cap24}#EL/24/3", "Q2 2024", "2024-06-30")
+    (error,) = [e for e in errors if e["error_type"] == "DueDateDisagreement"]
+    assert error["context"]["original_due"] == "Q3 2024"
+    assert error["context"]["stated_due"] == "Q2 2024"
+
+
+def test_a_reprint_with_the_same_due_date_is_recorded_without_a_disagreement():
+    extras = {}
+    cap24 = "climate-action-plan-2024-annex-of-actions"
+    original = plan_record([coded_action("EL/24/3", timeline="Q3 2024")], slug=cap24)
+    reprint = plan_record([coded_action("EL/24/3", timeline="Q3 2024", page=3)], slug=CAP25)
+    _, errors = build_actions([original, reprint], {}, extras)
+    assert len(extras["reprints"]) == 1
+    assert not [e for e in errors if e["error_type"] == "DueDateDisagreement"]
+
+
+# --- provenance of the input ---------------------------------------------------
+
+def test_metadata_records_the_sha256_of_the_extract_actions_input():
+    import hashlib
+    from steps.resolve_action_identity.process import build_metadata
+    data = b'{"results": []}'
+    metadata = build_metadata([], [], [], data)
+    assert metadata["extract_actions_sha256"] == hashlib.sha256(data).hexdigest()
+    assert metadata["joined_row_count"] == 0

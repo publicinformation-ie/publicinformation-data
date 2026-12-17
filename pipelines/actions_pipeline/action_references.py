@@ -31,7 +31,7 @@ _ORDINAL_RE = re.compile(r"^\d{1,3}$")
 _CODE_RE = re.compile(r"^[A-Z]{2}/(\d{2})/\d+(?:/[A-Z]|[A-Z])?$")
 _SUB_ACTION_RE = re.compile(r"^([A-Z]{2}/\d{2}/\d+)(?:/[A-Z]|[A-Z])$")
 _SLUG_YEAR_RE = re.compile(
-    r"^climate-action-plan-(20\d{2})(?:-annex-of-actions|-(20\d{2}))?$")
+    r"^climate-action-plan-(20\d{2})(?:-(20\d{2}))?(?:-annex-of-actions)?$")
 _BEL = "\x07"
 
 
@@ -114,7 +114,8 @@ def edition_year(plan_slug: str) -> int:
     """The edition's year, from the slug pattern
     `climate-action-plan-<year>-annex-of-actions`,
     `climate-action-plan-<year>` (a Plan document) or
-    `climate-action-plan-<start-year>-<end-year>`. Any other slug raises
+    `climate-action-plan-<start-year>-<end-year>`, each with an optional
+    `-annex-of-actions` suffix. Any other slug raises
     `InvalidEditionSlug`, because guessing a year would silently mis-sort or
     mis-exclude actions."""
     match = _SLUG_YEAR_RE.match(plan_slug or "")

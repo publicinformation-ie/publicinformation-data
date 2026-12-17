@@ -32,17 +32,19 @@ Two further jobs:
     guessed onto a neighbouring action.
 """
 import argparse
+import hashlib
 import re
 import sys
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 
-from lib.date_parse import OPEN_ENDED, parse_date
+from lib.date_parse import OPEN_ENDED, is_recurring, parse_date
 from lib.file_utils import append_errors, read_json, write_json, write_status
 from lib.text_repairs import repair_text
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from cap_sectors import SectorMap  # noqa: E402
 from action_references import (  # noqa: E402
     InvalidReference,
     edition_year,
@@ -71,7 +73,7 @@ REFERENCE_ALIASES = ("action number", "action no", "action no.",
 _BEL = "\x07"
 _ORDINAL_RE = re.compile(r"^\s*(\d{1,3})\s*[.)]\s*")
 _YEAR_RE = re.compile(r"\d{4}")
-_QUARTER_PREFIX_RE = re.compile(r"q([1-4])\s*$", re.IGNORECASE)
+_QUARTER_PREFIX_RE = re.compile(r"q\s?([1-4])\s*$", re.IGNORECASE)
 _DASHES = "-–—"
 
 
@@ -175,7 +177,7 @@ def _label_for(parsed, raw_text):
     says. Every other precision keeps the normalised raw text, which for a
     transcribed cell is already short.
     """
-    if parsed["precision"] in OPEN_ENDED:
+    if parsed["precision"] in OPEN_ENDED and not re.search(r"\d", raw_text):
         return parsed["precision"].capitalize()
     return raw_text
 
@@ -289,134 +291,422 @@ def resolve_original_deadline(raw_date, timeline_cell):
     return result.parsed, result.confidence
 
 
-def build_actions(plan_records, plan_meta):
-    """`(actions, errors)` — the canonical action set across every plan."""
-    actions = []
-    errors = []
-    seen_ids = set()
+ANNEX_SLUG_SUFFIX = "-annex-of-actions"
 
-    for record in plan_records:
-        plan_slug = record["doc_slug"]
-        meta = plan_meta.get(plan_slug) or {}
-        for raw in record.get("actions") or []:
-            source_ref = raw.get("action_id")
-            columns = raw.get("columns") or {}
-            where = {"plan_slug": plan_slug, "source_ref": source_ref,
-                     "source_page": raw.get("source_page")}
 
-            reference_cell = column_value(columns, REFERENCE_ALIASES)
-            if reference_cell:
-                # The plan prints a reference column (Climate Action Plan
-                # annexes). It is the identity; the action cell is only text.
-                correction = raw.get("reference_correction")
-                try:
-                    reference = parse_reference(reference_cell)
-                    printed_as = reference.printed
-                    if correction:
-                        # D8: a curated misprint correction; the corrected
-                        # reference is the identity, the misprint stays in
-                        # action_reference_printed.
-                        reference = parse_reference(reference_cell.replace(
-                            correction["printed"], correction["corrected"], 1))
-                except InvalidReference as e:
-                    errors.append(_error_dict(
-                        e.error_type, f"{e} Row skipped, no number minted.",
-                        {**where, "raw_reference": reference_cell}))
-                    continue
-                if reference.year is not None:
-                    # Fatal for a slug that does not name its edition (3.2e).
-                    plan_year = edition_year(plan_slug)
-                    if reference.year < plan_year:
-                        errors.append(_error_dict(
-                            "OutOfEditionReference",
-                            f"Reference delivery year {reference.year} is "
-                            f"earlier than the {plan_year} edition: a legacy "
-                            f"reprint, excluded from this edition.",
-                            {**where, "raw_reference": reference_cell,
-                             "edition_year": plan_year}))
-                        continue
-                number = reference.number
-                printed = printed_as if correction else reference.printed
-                flags = reference.flags
-                action_text = " ".join(
-                    (raw.get("action") or "").replace(_BEL, " ").split())
-            elif raw.get("action_number"):
-                # A document-specific extractor (`table_format` in
-                # documents.yml) states the printed number outright, e.g. the
-                # RSS Phase 2 sub-action "7A". It is the identity.
-                number = str(raw["action_number"]).strip()
-                printed, flags = number, []
-                action_text = " ".join(
-                    (raw.get("action") or "").replace(_BEL, " ").split())
-            else:
-                ordinal, action_text = strip_leading_ordinal(raw.get("action"))
-                if ordinal is None:
-                    errors.append(_error_dict(
-                        "UnresolvedActionNumber",
-                        "Plan action cell carries no leading ordinal and the "
-                        "row no reference column, so the row has no stated "
-                        "number to be identified by; skipped.",
-                        {**where, "raw_reference": None}))
-                    continue
-                number = str(ordinal)
-                printed, flags = number, []
+def is_annex_slug(slug) -> bool:
+    """True for a Climate Action Plan annex document. Only an annex's own
+    actions are "in the annex" by virtue of the document itself."""
+    return str(slug or "").endswith(ANNEX_SLUG_SUFFIX)
 
-            action_id = mint_action_id(plan_slug, number)
-            if action_id in seen_ids:
-                errors.append(_error_dict(
-                    "DuplicateActionReference",
-                    "The plan prints this reference on more than one row (for "
-                    "example with and without a flag); the first row is "
-                    "kept, this one is excluded.",
-                    {**where, "action_number": number,
-                     "raw_reference": reference_cell or number}))
-                continue
-            seen_ids.add(action_id)
 
-            timeline_raw = (column_value(columns, TIMELINE_ALIASES)
-                            or raw.get("raw_date") or "").replace(_BEL, " ")
-            timeline_raw = " ".join(timeline_raw.split())
-            milestone_raw = column_value(columns, MILESTONE_ALIASES)
-            resolution = resolve_deadline(raw.get("raw_date"), timeline_raw,
+def _normalise_font(font) -> str:
+    return " ".join(str(font or "").split())
+
+
+def _row_deadline(raw, columns):
+    """`(timeline_raw, resolution)` for one extracted row."""
+    timeline_raw = (column_value(columns, TIMELINE_ALIASES)
+                    or raw.get("raw_date") or "").replace(_BEL, " ")
+    timeline_raw = " ".join(timeline_raw.split())
+    milestone_raw = column_value(columns, MILESTONE_ALIASES)
+    return timeline_raw, resolve_deadline(raw.get("raw_date"), timeline_raw,
                                           milestone_raw)
-            parsed, confidence = resolution.parsed, resolution.confidence
-            # A dash-only cell (CAP23 prints `-`) states "no deadline": the raw
-            # text is kept, but it is not a failed parse.
-            if timeline_raw.strip(_DASHES) and parsed is None:
+
+
+def _mint_record(record, meta, sector_map, errors, legacy):
+    """Every action one extracted document declares, as candidate rows.
+
+    A candidate carries its `reference_font` (the printed font of the
+    reference cell, when the parser recorded it) under a private key; the
+    anchoring step needs it and drops it. Legacy reprints (a reference whose
+    delivery year predates the edition) are not minted. They are appended to
+    `legacy` so a later step can attach their stated date to the action that
+    first declared them."""
+    plan_slug = record["doc_slug"]
+    seen_ids = set()
+    candidates = []
+    for raw in record.get("actions") or []:
+        source_ref = raw.get("action_id")
+        columns = raw.get("columns") or {}
+        where = {"plan_slug": plan_slug, "source_ref": source_ref,
+                 "source_page": raw.get("source_page")}
+
+        reference_cell = column_value(columns, REFERENCE_ALIASES)
+        if reference_cell:
+            # The plan prints a reference column (Climate Action Plan
+            # annexes). It is the identity; the action cell is only text.
+            correction = raw.get("reference_correction")
+            try:
+                reference = parse_reference(reference_cell)
+                printed_as = reference.printed
+                if correction:
+                    # D8: a curated misprint correction; the corrected
+                    # reference is the identity, the misprint stays in
+                    # action_reference_printed.
+                    reference = parse_reference(reference_cell.replace(
+                        correction["printed"], correction["corrected"], 1))
+            except InvalidReference as e:
                 errors.append(_error_dict(
-                    "DateParseError",
-                    "Timeline cell is non-empty but yielded no confident "
-                    "deadline; raw text kept, structured fields null.",
-                    {"plan_slug": plan_slug, "action_number": number,
-                     "original_timeline_raw": timeline_raw}))
+                    e.error_type, f"{e} Row skipped, no number minted.",
+                    {**where, "raw_reference": reference_cell}))
+                continue
+            if reference.year is not None:
+                # Fatal for a slug that does not name its edition (3.2e).
+                plan_year = edition_year(plan_slug)
+                if reference.year < plan_year:
+                    errors.append(_error_dict(
+                        "OutOfEditionReference",
+                        f"Reference delivery year {reference.year} is "
+                        f"earlier than the {plan_year} edition: a legacy "
+                        f"reprint, excluded from this edition.",
+                        {**where, "raw_reference": reference_cell,
+                         "edition_year": plan_year}))
+                    legacy.append({"plan_slug": plan_slug, "number": reference.number,
+                                   "printed": printed_as, "raw": raw,
+                                   "columns": columns, "where": where})
+                    continue
+            number = reference.number
+            printed = printed_as if correction else reference.printed
+            flags = reference.flags
+            action_text = " ".join(
+                (raw.get("action") or "").replace(_BEL, " ").split())
+        elif raw.get("action_number"):
+            # A document-specific extractor (`table_format` in
+            # documents.yml) states the printed number outright, e.g. the
+            # RSS Phase 2 sub-action "7A". It is the identity.
+            number = str(raw["action_number"]).strip()
+            printed, flags = number, []
+            action_text = " ".join(
+                (raw.get("action") or "").replace(_BEL, " ").split())
+        else:
+            ordinal, action_text = strip_leading_ordinal(raw.get("action"))
+            if ordinal is None:
+                errors.append(_error_dict(
+                    "UnresolvedActionNumber",
+                    "Plan action cell carries no leading ordinal and the "
+                    "row no reference column, so the row has no stated "
+                    "number to be identified by; skipped.",
+                    {**where, "raw_reference": None}))
+                continue
+            number = str(ordinal)
+            printed, flags = number, []
 
-            actions.append({
-                "action_id": action_id,
-                "public_body_id": meta.get("public_body_id") or record.get("public_body_id"),
-                "plan_slug": plan_slug,
-                "plan_title": meta.get("doc_title") or record.get("doc_title") or plan_slug,
-                "source_url": meta.get("source_url") or record.get("source_url") or "",
-                "action_number": number,
-                "action_reference_printed": printed,
-                "action_flags": flags,
-                "action_text": action_text,
-                "action_text_clean": repair_text(action_text),
-                "original_deadline_raw": timeline_raw,
-                "original_deadline_start": parsed["start"] if parsed else None,
-                "original_deadline_end": parsed["end"] if parsed else None,
-                "original_deadline_precision": parsed["precision"] if parsed else None,
-                "original_deadline_confidence": confidence,
-                "original_deadline_label": resolution.label,
-                "original_deadline_milestones": repair_text(resolution.milestones),
-                "original_timeline_raw": timeline_raw,
-                "lead": column_value(columns, LEAD_ALIASES),
-                "support": column_value(columns, SUPPORT_ALIASES),
-                "output": column_value(columns, OUTPUT_ALIASES),
-                "source_page": raw.get("source_page"),
-                "source_ref": source_ref,
+        action_id = mint_action_id(plan_slug, number)
+        if action_id in seen_ids:
+            errors.append(_error_dict(
+                "DuplicateActionReference",
+                "The plan prints this reference on more than one row (for "
+                "example with and without a flag); the first row is "
+                "kept, this one is excluded.",
+                {**where, "action_number": number,
+                 "raw_reference": reference_cell or number}))
+            continue
+        seen_ids.add(action_id)
+
+        timeline_raw, resolution = _row_deadline(raw, columns)
+        parsed, confidence = resolution.parsed, resolution.confidence
+        # A dash-only cell (CAP23 prints `-`) states "no deadline": the raw
+        # text is kept, but it is not a failed parse.
+        if timeline_raw.strip(_DASHES) and parsed is None:
+            errors.append(_error_dict(
+                "DateParseError",
+                "Timeline cell is non-empty but yielded no confident "
+                "deadline; raw text kept, structured fields null.",
+                {"plan_slug": plan_slug, "action_number": number,
+                 "original_timeline_raw": timeline_raw}))
+
+        sector, prefix = sector_map.for_reference(number)
+        if prefix is not None and sector is None:
+            errors.append(_error_dict(
+                "UnmappedSectorPrefix",
+                f"Reference prefix {prefix!r} is not in cap_sectors.yml; "
+                f"sector left null, never guessed.",
+                {**where, "action_number": number}))
+
+        candidates.append({
+            "action_id": action_id,
+            "public_body_id": meta.get("public_body_id") or record.get("public_body_id"),
+            "plan_slug": plan_slug,
+            "plan_title": meta.get("doc_title") or record.get("doc_title") or plan_slug,
+            "source_url": meta.get("source_url") or record.get("source_url") or "",
+            "action_number": number,
+            "action_reference_printed": printed,
+            "action_flags": flags,
+            "action_text": action_text,
+            "action_text_clean": repair_text(action_text),
+            "original_deadline_raw": timeline_raw,
+            "original_deadline_start": parsed["start"] if parsed else None,
+            "original_deadline_end": parsed["end"] if parsed else None,
+            "original_deadline_precision": parsed["precision"] if parsed else None,
+            "original_deadline_confidence": confidence,
+            "original_deadline_label": resolution.label,
+            "original_deadline_milestones": repair_text(resolution.milestones),
+            "original_timeline_raw": timeline_raw,
+            "lead": column_value(columns, LEAD_ALIASES),
+            "support": column_value(columns, SUPPORT_ALIASES),
+            "output": column_value(columns, OUTPUT_ALIASES),
+            "sector": sector,
+            "recurring": is_recurring(parsed),
+            "source_page": raw.get("source_page"),
+            "source_ref": source_ref,
+            "_reference_font": _normalise_font(columns.get("Reference Font")),
+        })
+    return candidates
+
+
+def _anchor_of(record, meta):
+    return record.get("action_anchor") or meta.get("action_anchor")
+
+
+def _marker_font_of(record, meta):
+    return _normalise_font(record.get("annex_marker_font")
+                           or meta.get("annex_marker_font"))
+
+
+def _same_reference(number, other_numbers):
+    """The spelling under which `other_numbers` declares `number`, or None.
+    The exact spelling wins. Only then is the other sub-action spelling
+    tried (`EL/23/10B` and `EL/23/10/B`), never an invented one."""
+    if number in other_numbers:
+        return number
+    alternate = _alternate_sub_action_spelling(number)
+    if alternate and alternate in other_numbers:
+        return alternate
+    return None
+
+
+def build_actions(plan_records, plan_meta, extras=None):
+    """`(actions, errors)` — the canonical action set across every plan.
+
+    When `extras` is a dict it also receives `joined_rows` (anchored rows
+    that mint no action), `reprints` (legacy reprints that state a date for
+    an earlier action) and `printed_forms` (action_id to every printed
+    spelling seen), which `main` publishes beside the actions."""
+    errors = []
+    sector_map = SectorMap()
+    legacy = []
+    candidates = {}
+    order = []
+    records_by_slug = {}
+    for record in plan_records:
+        slug = record["doc_slug"]
+        records_by_slug[slug] = record
+        order.append(slug)
+        candidates[slug] = _mint_record(
+            record, plan_meta.get(slug) or {}, sector_map, errors, legacy)
+
+    # Anchoring (D1). A record that names an anchor loses every row whose
+    # reference the anchor already declares: that row becomes a joined row,
+    # published only in actions.json. The anchor's own rows always mint, so a
+    # published identity never moves when an anchor is added later.
+    joined_rows = []
+    annex_refs = {}        # plan slug -> numbers its annex declares
+    anchored_plans = set()  # plans whose annex membership is decided by an anchor
+    anchor_of = {}
+    for slug in order:
+        record = records_by_slug[slug]
+        anchor = _anchor_of(record, plan_meta.get(slug) or {})
+        if not anchor:
+            continue
+        if anchor not in candidates or anchor == slug:
+            errors.append(_error_dict(
+                "AnchorNotPublished",
+                f"{slug!r} names {anchor!r} as its anchor, but that document "
+                f"published no actions in this run; no row is joined.",
+                {"plan_slug": slug, "action_anchor": anchor}))
+            continue
+        if _anchor_of(records_by_slug[anchor], plan_meta.get(anchor) or {}):
+            errors.append(_error_dict(
+                "AnchorIsAnchored",
+                f"{slug!r} names {anchor!r} as its anchor, but that document "
+                f"has an anchor of its own; no row is joined.",
+                {"plan_slug": slug, "action_anchor": anchor}))
+            continue
+        anchor_of[slug] = anchor
+        anchor_numbers = {c["action_number"] for c in candidates[anchor]}
+        plan_slug = anchor if is_annex_slug(slug) else slug
+        plan_side = anchor if plan_slug == anchor else slug
+        keep, matched = [], set()
+        for candidate in candidates[slug]:
+            declared = _same_reference(candidate["action_number"], anchor_numbers)
+            if declared is None:
+                keep.append(candidate)
+                continue
+            matched.add(candidate["action_number"] if plan_slug == slug else declared)
+            anchor_action = next(c for c in candidates[anchor]
+                                 if c["action_number"] == declared)
+            joined_rows.append({
+                "action_id": anchor_action["action_id"],
+                "source_slug": slug,
+                "action_number": declared,
+                "action_reference_printed": candidate["action_reference_printed"],
+                "action_flags": candidate["action_flags"],
+                "action_text": candidate["action_text"],
+                "action_text_clean": candidate["action_text_clean"],
+                "lead": candidate["lead"],
+                "support": candidate["support"],
+                "output": candidate["output"],
+                "original_deadline_raw": candidate["original_deadline_raw"],
+                "original_deadline_label": candidate["original_deadline_label"],
+                "source_page": candidate["source_page"],
+                "source_ref": candidate["source_ref"],
+                "reference_font": candidate["_reference_font"],
             })
+            if (candidate["action_text_clean"] != anchor_action["action_text_clean"]
+                    and _normalise_text(candidate["action_text"])
+                    != _normalise_text(anchor_action["action_text"])):
+                errors.append(_error_dict(
+                    "JoinedRowTextMismatch",
+                    "The anchored document prints different wording for an "
+                    "action its anchor declares. Non-blocking: both texts are "
+                    "kept, the anchor's identity is published.",
+                    {"action_id": anchor_action["action_id"],
+                     "source_slug": slug, "anchor_slug": anchor,
+                     "action_number": declared}))
+        candidates[slug] = keep
+        annex_refs.setdefault(plan_side, set()).update(matched)
+        anchored_plans.add(plan_side)
 
+    actions = []
+    for slug in order:
+        actions.extend(candidates[slug])
+
+    _assign_annex_membership(actions, joined_rows, records_by_slug, plan_meta,
+                             anchored_plans, annex_refs, anchor_of, errors)
+    reprints = _attach_reprints(legacy, actions, errors)
+
+    printed_forms = {}
+    for action in actions:
+        printed_forms.setdefault(action["action_id"], set()).add(
+            action["action_reference_printed"])
+    for joined in joined_rows:
+        printed_forms.setdefault(joined["action_id"], set()).add(
+            joined["action_reference_printed"])
+    for action in actions:
+        action.pop("_reference_font", None)
+    if extras is not None:
+        extras["joined_rows"] = joined_rows
+        extras["reprints"] = reprints
+        extras["printed_forms"] = printed_forms
     return actions, errors
+
+
+def _assign_annex_membership(actions, joined_rows, records_by_slug, plan_meta,
+                             anchored_plans, annex_refs, anchor_of, errors):
+    """Set `in_annex` / `in_annex_source` on every action (D2).
+
+    Precedence: (1) the action's own document is an annex; (2) a Plan whose
+    anchor is published, or that a published annex anchors to: membership in
+    that annex, cross-checked against the marker font when one is declared;
+    (3) a Plan with only a marker font: the marker; (4) anything else:
+    empty, `not-applicable`."""
+    joined_fonts = {}
+    for joined in joined_rows:
+        joined_fonts.setdefault(joined["source_slug"], {})[
+            joined["action_number"]] = joined["reference_font"]
+
+    by_plan = {}
+    for action in actions:
+        by_plan.setdefault(action["plan_slug"], []).append(action)
+
+    for slug, rows in by_plan.items():
+        meta = plan_meta.get(slug) or {}
+        marker = _marker_font_of(records_by_slug[slug], meta)
+        if is_annex_slug(slug) and slug not in anchored_plans:
+            for action in rows:
+                action["in_annex"], action["in_annex_source"] = True, "annex-document"
+            continue
+        if slug in anchored_plans:
+            declared = annex_refs.get(slug, set())
+            fonts = {}
+            for action in rows:
+                fonts[action["action_number"]] = action["_reference_font"]
+            fonts.update(joined_fonts.get(slug, {}))
+            for action in rows:
+                action["in_annex"] = action["action_number"] in declared
+                action["in_annex_source"] = "annex-document"
+            if marker:
+                for number, font in sorted(fonts.items()):
+                    flagged = font == marker
+                    in_anchor = number in declared
+                    if flagged != in_anchor:
+                        errors.append(_error_dict(
+                            "AnnexMembershipDisagreement",
+                            f"{number!r} in {slug!r}: the {marker!r} marker "
+                            f"says {'in' if flagged else 'not in'} the annex, "
+                            f"the anchor says {'in' if in_anchor else 'not in'}. "
+                            f"Non-blocking: anchor membership decides.",
+                            {"plan_slug": slug, "action_number": number,
+                             "reference_font": font, "annex_marker_font": marker,
+                             "in_anchor": in_anchor}))
+            continue
+        if marker:
+            fonts = {action["_reference_font"] for action in rows}
+            flagged = [a for a in rows if a["_reference_font"] == marker]
+            if not flagged or len(flagged) == len(rows):
+                errors.append(_error_dict(
+                    "AnnexMarkerUnusable",
+                    f"{slug!r} declares annex_marker_font {marker!r}, but it "
+                    f"marks {'every' if flagged else 'no'} row "
+                    f"(fonts seen: {sorted(fonts)}). in_annex left empty.",
+                    {"plan_slug": slug, "annex_marker_font": marker,
+                     "fonts_seen": sorted(fonts)}))
+                for action in rows:
+                    action["in_annex"], action["in_annex_source"] = None, "bold-marker"
+                continue
+            for action in rows:
+                action["in_annex"] = action["_reference_font"] == marker
+                action["in_annex_source"] = "bold-marker"
+            continue
+        for action in rows:
+            action["in_annex"], action["in_annex_source"] = None, "not-applicable"
+
+
+def _attach_reprints(legacy, actions, errors):
+    """Attach each legacy reprint's stated due date to the action that
+    declared the reference in its own edition.
+
+    A reprint of `EL/24/3` in the 2025 annex is not a 2025 action, so it
+    mints nothing. When it states a deadline that differs from the original
+    one, the two are kept apart and the disagreement is logged as
+    `DueDateDisagreement`. Nothing is silently resolved."""
+    by_number = {}
+    for action in actions:
+        by_number.setdefault(action["action_number"], []).append(action)
+    reprints = []
+    for entry in legacy:
+        targets = by_number.get(entry["number"]) or []
+        if len(targets) != 1:
+            continue
+        target = targets[0]
+        timeline_raw, resolution = _row_deadline(entry["raw"], entry["columns"])
+        parsed = resolution.parsed
+        record = {
+            "action_id": target["action_id"],
+            "source_slug": entry["plan_slug"],
+            "action_reference_printed": entry["printed"],
+            "stated_due_raw": timeline_raw,
+            "stated_due_label": resolution.label,
+            "stated_due_start": parsed["start"] if parsed else None,
+            "stated_due_end": parsed["end"] if parsed else None,
+            "stated_due_precision": parsed["precision"] if parsed else None,
+            "recurring": is_recurring(parsed),
+            "source_page": entry["raw"].get("source_page"),
+        }
+        reprints.append(record)
+        if parsed and (parsed["start"], parsed["end"]) != (
+                target["original_deadline_start"], target["original_deadline_end"]):
+            errors.append(_error_dict(
+                "DueDateDisagreement",
+                f"{target['action_id']!r} is due {target['original_deadline_label']!r} "
+                f"in its own edition and {resolution.label!r} in the reprint in "
+                f"{entry['plan_slug']!r}. Both are kept; neither is chosen.",
+                {"action_id": target["action_id"],
+                 "original_due": target["original_deadline_label"],
+                 "stated_due": resolution.label,
+                 "reprint_slug": entry["plan_slug"]}))
+    return reprints
 
 
 def _plans_of(record) -> list:
@@ -480,7 +770,7 @@ def attribute_annex_observation(raw, plans, by_id):
                                           "reference_year": year}
 
 
-def build_observations(report_records, actions):
+def build_observations(report_records, actions, printed_forms=None):
     """`(observations, errors)` — every report observation joined to an action.
 
     Two sources reach here, and both are joined through the report's explicit
@@ -543,6 +833,9 @@ def build_observations(report_records, actions):
                 errors.append(_error_dict(error_type, message, context))
                 continue
             action = by_id[action_id]
+            if printed_forms is not None and is_annex and raw.get("raw_reference"):
+                printed_forms.setdefault(action_id, set()).add(
+                    " ".join(str(raw["raw_reference"]).split()))
 
             if is_annex:
                 reported = _normalise_text(raw.get("action_text"))
@@ -606,8 +899,33 @@ def _repo_root() -> Path:
 def _plan_meta(documents) -> dict:
     return {doc["doc_slug"]: {"doc_title": doc.get("title"),
                               "source_url": doc.get("url"),
-                              "public_body_id": doc.get("public_body_id")}
+                              "public_body_id": doc.get("public_body_id"),
+                              "action_anchor": doc.get("action_anchor"),
+                              "annex_marker_font": doc.get("annex_marker_font")}
             for doc in documents}
+
+
+def build_metadata(actions, observations, joined_rows, extract_actions_bytes) -> dict:
+    """The output's `metadata`. `extract_actions_sha256` is the hash of the
+    exact extract_actions output this run resolved: build_action_files
+    refuses to run against any other."""
+    return {"step": STEP_NAME,
+            "generated_at": datetime.now(timezone.utc).isoformat(),
+            "action_count": len(actions),
+            "observation_count": len(observations),
+            "joined_row_count": len(joined_rows),
+            "extract_actions_sha256": hashlib.sha256(extract_actions_bytes).hexdigest()}
+
+
+def apply_id_variants(actions, printed_forms):
+    """Set `id_variants` on every action: every distinct printed spelling of
+    its reference seen across the corpus when more than one appears, else
+    empty. The canonical `action_number` and `action_reference_printed` stay
+    as they are."""
+    for action in actions:
+        forms = printed_forms.get(action["action_id"]) or set()
+        forms = forms | {action["action_reference_printed"]}
+        action["id_variants"] = sorted(forms) if len(forms) > 1 else []
 
 
 def main():
@@ -650,17 +968,20 @@ def main():
     from documents import load_documents
     documents = load_documents()
 
-    actions, action_errors = build_actions(plan_records, _plan_meta(documents))
-    observations, observation_errors = build_observations(report_records, actions)
+    extras = {}
+    actions, action_errors = build_actions(plan_records, _plan_meta(documents), extras)
+    observations, observation_errors = build_observations(
+        report_records, actions, extras["printed_forms"])
+    apply_id_variants(actions, extras["printed_forms"])
 
     append_errors(step_dir, action_errors + observation_errors)
     write_json(output_path, {
-        "metadata": {"step": STEP_NAME,
-                     "generated_at": datetime.now(timezone.utc).isoformat(),
-                     "action_count": len(actions),
-                     "observation_count": len(observations)},
+        "metadata": build_metadata(actions, observations, extras["joined_rows"],
+                                   input_path.read_bytes()),
         "actions": actions,
         "observations": observations,
+        "joined_rows": extras["joined_rows"],
+        "reprints": extras["reprints"],
     })
     write_status(step_dir, len(actions))
     print(f"Resolved {len(actions)} action(s) and {len(observations)} "
