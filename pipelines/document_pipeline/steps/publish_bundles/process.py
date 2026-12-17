@@ -65,6 +65,8 @@ from steps.detect_structure.process import is_artefact_title
 STEP_NAME = "publish_bundles"
 # Where each document's actions.json is built before packing (see _load_actions).
 ACTIONS_STEP = "build_action_files"
+# Where targets.json / glossary.json / term-aliases.json are built before packing.
+TARGETS_STEP = "extract_targets_glossary"
 STEP_DIR = Path(__file__).parent
 
 # SemVer over the bundle contract (pipelines/document_pipeline/document-bundle-contract.md
@@ -89,7 +91,10 @@ STEP_DIR = Path(__file__).parent
 # 3.5.0 (publish-climate-action-plan-chapter-actions): a document that prints
 # actions gains `actions.json`, in the bundle and loose, and `toc.json` action
 # counts are filled from it.
-CONTRACT_VERSION = "3.5.0"
+# 3.6.0 (publish-plan-targets-and-glossary): a Plan edition may gain
+# `targets.json` and `glossary.json`, and the newest Plan edition gains
+# `term-aliases.json`, all optional and packed inside the bundle and loose.
+CONTRACT_VERSION = "3.6.0"
 
 # The bundle stylesheet (contract §4): written byte-identically as the
 # bundle's `style.css` and embedded in `full.html`. Sections-only since
@@ -775,10 +780,13 @@ def build_section_markdown(section: dict, body: str) -> str:
 def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict[str, bytes],
                    llms_txt: str, full_html: str, full_md: str,
                    toc: dict | None = None,
-                   actions_bytes: bytes | None = None) -> list[tuple[str, bytes]]:
+                   actions_bytes: bytes | None = None,
+                   targets_bytes: bytes | None = None,
+                   glossary_bytes: bytes | None = None,
+                   term_aliases_bytes: bytes | None = None) -> list[tuple[str, bytes]]:
     """The bundle's file list, sorted by path (contract §7: reproducibility).
-    `actions_bytes` is the exact `actions.json` file: the tar member and the
-    loose file carry the same bytes. Without it the member is absent."""
+    An optional JSON argument is the exact file: the tar member and the loose
+    file carry the same bytes. Without it the member is absent."""
     if toc is None:
         toc = build_toc(meta)
     entries = {
@@ -789,8 +797,12 @@ def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict
         "full.md": full_md.encode("utf-8"),
         "style.css": STYLESHEET.encode("utf-8"),
     }
-    if actions_bytes is not None:
-        entries["actions.json"] = actions_bytes
+    for name, data in (("actions.json", actions_bytes),
+                       ("targets.json", targets_bytes),
+                       ("glossary.json", glossary_bytes),
+                       ("term-aliases.json", term_aliases_bytes)):
+        if data is not None:
+            entries[name] = data
     for path, body in section_bodies.items():
         entries[path] = body.encode("utf-8")
     for name, data in asset_bytes.items():
@@ -863,6 +875,15 @@ def _load_actions_bytes(steps_dir: Path, slugs: list) -> dict:
     found = {}
     for slug in slugs:
         path = Path(steps_dir) / ACTIONS_STEP / slug / "actions.json"
+        if path.is_file():
+            found[slug] = path.read_bytes()
+    return found
+
+def _load_optional_bytes(steps_dir: Path, slugs: list, filename: str) -> dict:
+    """doc_slug -> exact bytes of one optional file from TARGETS_STEP."""
+    found = {}
+    for slug in slugs:
+        path = Path(steps_dir) / TARGETS_STEP / slug / filename
         if path.is_file():
             found[slug] = path.read_bytes()
     return found
@@ -1039,6 +1060,9 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
                     section_titles: dict | None = None,
                     actions_doc: dict | None = None,
                     actions_bytes: bytes | None = None,
+                    targets_bytes: bytes | None = None,
+                    glossary_bytes: bytes | None = None,
+                    term_aliases_bytes: bytes | None = None,
                     step_dir: Path | None = None) -> dict:
     """Build and write one document's bundle + loose files. Returns the
     index.json entry. Raises on any problem — the caller isolates failures
@@ -1087,7 +1111,9 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
     full_md = build_full_md(fragment)
     full_html = wrap_full_html(fragment, meta)
     entries = bundle_entries(meta, section_bodies, asset_bytes, llms_txt, full_html, full_md,
-                             toc=toc, actions_bytes=actions_bytes)
+                             toc=toc, actions_bytes=actions_bytes,
+                             targets_bytes=targets_bytes, glossary_bytes=glossary_bytes,
+                             term_aliases_bytes=term_aliases_bytes)
     bundle = build_bundle_bytes(entries)
     bundle_sha256 = hashlib.sha256(bundle).hexdigest()
 
@@ -1102,11 +1128,15 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
     (doc_root / "full.html").write_text(full_html, encoding="utf-8")
     (doc_root / "full.md").write_text(full_md, encoding="utf-8")
     _write_section_markdowns(doc_root, meta, section_bodies)
-    actions_path = doc_root / "actions.json"
-    if actions_bytes is not None:
-        actions_path.write_bytes(actions_bytes)
-    elif actions_path.exists():
-        actions_path.unlink()    # a document that no longer prints actions
+    for name, data in (("actions.json", actions_bytes),
+                       ("targets.json", targets_bytes),
+                       ("glossary.json", glossary_bytes),
+                       ("term-aliases.json", term_aliases_bytes)):
+        path = doc_root / name
+        if data is not None:
+            path.write_bytes(data)
+        elif path.exists():
+            path.unlink()    # the document no longer qualifies for this optional file
 
     entry = index_entry(fetch_record, meta,
                         bundle_rel_path=f"{doc_slug}/bundle.tar.gz",
@@ -1114,6 +1144,9 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
     # Resume state only: process() compares it to spot a changed actions.json.
     # _write_index_json drops it, so index.json keeps its contract shape.
     entry["actions_sha256"] = _sha256_or_none(actions_bytes)
+    entry["targets_sha256"] = _sha256_or_none(targets_bytes)
+    entry["glossary_sha256"] = _sha256_or_none(glossary_bytes)
+    entry["term_aliases_sha256"] = _sha256_or_none(term_aliases_bytes)
     return entry
 
 
@@ -1176,7 +1209,8 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
            step_dir, public_root, writer, doc_slug=None, verbose=False,
            allow_slug_changes=False, companions_by_doc=None, checks_by_doc=None,
            actions_by_doc=None, section_titles_by_doc=None,
-           actions_bytes_by_doc=None):
+           actions_bytes_by_doc=None, targets_bytes_by_doc=None,
+           glossary_bytes_by_doc=None, term_aliases_bytes_by_doc=None):
     """Pack every publishable document into a bundle and (re)write
     `public/documents/index.json` from the full accumulated result set.
 
@@ -1209,6 +1243,9 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     # rebuild any in-scope document whose companions changed (D3, task 3.1).
     actions_by_doc = actions_by_doc or {}
     actions_bytes_by_doc = actions_bytes_by_doc or {}
+    targets_bytes_by_doc = targets_bytes_by_doc or {}
+    glossary_bytes_by_doc = glossary_bytes_by_doc or {}
+    term_aliases_bytes_by_doc = term_aliases_bytes_by_doc or {}
     wanted = {r["doc_slug"]: meta_companions((companions_by_doc or {}).get(r["doc_slug"]),
                                              actions_by_doc.get(r["doc_slug"]))
               for r in records}
@@ -1217,7 +1254,13 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
              if r.get("status") == "published" and r["doc_slug"] in in_scope
              and (r.get("companions") != wanted[r["doc_slug"]]
                   or r.get("actions_sha256")
-                  != _sha256_or_none(actions_bytes_by_doc.get(r["doc_slug"])))}
+                  != _sha256_or_none(actions_bytes_by_doc.get(r["doc_slug"]))
+                  or r.get("targets_sha256")
+                  != _sha256_or_none(targets_bytes_by_doc.get(r["doc_slug"]))
+                  or r.get("glossary_sha256")
+                  != _sha256_or_none(glossary_bytes_by_doc.get(r["doc_slug"]))
+                  or r.get("term_aliases_sha256")
+                  != _sha256_or_none(term_aliases_bytes_by_doc.get(r["doc_slug"])))}
     if stale:
         writer.results = [r for r in writer.results if r.get("doc_slug") not in stale]
         writer.processed_keys -= stale
@@ -1282,6 +1325,9 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
                 section_titles=(section_titles_by_doc or {}).get(slug),
                 actions_doc=actions_by_doc.get(slug),
                 actions_bytes=actions_bytes_by_doc.get(slug),
+                targets_bytes=targets_bytes_by_doc.get(slug),
+                glossary_bytes=glossary_bytes_by_doc.get(slug),
+                term_aliases_bytes=term_aliases_bytes_by_doc.get(slug),
                 step_dir=step_dir)
         except SlugSetChangedError as e:
             # Design D8: the existing published directory stays untouched.
@@ -1334,7 +1380,9 @@ def _write_index_json(results: list, public_root: Path, companions_by_doc: dict 
     checks_by_doc = checks_by_doc or {}
 
     def entry(r):
-        out = {k: v for k, v in r.items() if k not in ("status", "actions_sha256")}
+        out = {k: v for k, v in r.items()
+               if k not in ("status", "actions_sha256", "targets_sha256",
+                            "glossary_sha256", "term_aliases_sha256")}
         slug = r["doc_slug"]
         base = (r["companions"] if r["status"] == "published" and "companions" in r
                 else companions_by_doc.get(slug, []))
@@ -1398,6 +1446,10 @@ def main():
     checks_by_doc = _index_by_doc(steps_dir / "check_companions" / "output.json")
     actions_by_doc = _load_actions(steps_dir, [r["doc_slug"] for r in records])
     actions_bytes_by_doc = _load_actions_bytes(steps_dir, [r["doc_slug"] for r in records])
+    slugs = [r["doc_slug"] for r in records]
+    targets_bytes_by_doc = _load_optional_bytes(steps_dir, slugs, "targets.json")
+    glossary_bytes_by_doc = _load_optional_bytes(steps_dir, slugs, "glossary.json")
+    term_aliases_bytes_by_doc = _load_optional_bytes(steps_dir, slugs, "term-aliases.json")
 
     public_root = args.public_root or (step_dir.parents[3] / "public" / "documents")
 
@@ -1422,6 +1474,9 @@ def main():
                 companions_by_doc=companions_by_doc, checks_by_doc=checks_by_doc,
                 actions_by_doc=actions_by_doc,
                 actions_bytes_by_doc=actions_bytes_by_doc,
+                targets_bytes_by_doc=targets_bytes_by_doc,
+                glossary_bytes_by_doc=glossary_bytes_by_doc,
+                term_aliases_bytes_by_doc=term_aliases_bytes_by_doc,
                 section_titles_by_doc=section_titles_by_doc)
     except PublishGuardError as e:
         # process() has already appended these to errors.json.

@@ -1,0 +1,58 @@
+# Curated Climate Action Plan target/KPI tables, metric-key aliases and
+# overrides (change publish-plan-targets-and-glossary).
+#
+# `target_tables` confirms the target/KPI tables extracted per edition.
+# The audit `docs/analysis/2026-12-plan-targets-glossary-baseline.md` lists every
+# candidate table; tables not declared here are not extracted.
+#
+# `metric_aliases` map printed metric wording (+ optional sector/doc context)
+# to a stable key. Anything not matched falls back to a deterministic kebab key
+# and is listed in the step's audit.json for curator review.
+#
+# `target_overrides` are for unambiguous text-layer corrections only; the
+# reviewed_on date records the owner's review.
+reviewed_on: "2026-12-17"
+metric_aliases:
+  # Review #10 metric wording drift: district-heating capacity is printed as a
+  # 2025/2030 table quantity in CAP24 and as annual capacity ("per year") in
+  # CAP 2026/27; both describe the same metric.
+  - raw: "Up to 2.5 TWh of district heating"
+    doc: climate-action-plan-2024
+    sector: built-environment
+    metric_key: district-heating-capacity
+    reason: "CAP24 Table 14.5 prints a 2.5 TWh 2030 district-heating quantity; CAP26/27 prints the same 2.7 TWh capacity per year"
+  - raw: "Deliver up to 2.7 terawatt-hours (TWh) per year of heating through district heating networks by 2030"
+    doc: climate-action-plan-2026-2027
+    sector: built-environment
+    metric_key: district-heating-capacity
+    reason: "CAP26/27 wording of the district-heating capacity target; 'per year' phrasing is the review #10 drift example"
+target_tables:
+  - doc: climate-action-plan-2024
+    section: built-environment/14-4-2025-and-2030-kpis
+    source_table: "Table 14.5"
+  - doc: climate-action-plan-2024
+    section: built-environment/14-4-2025-and-2030-kpis
+    source_table: "Table 14.6"
+  - doc: climate-action-plan-2024
+    section: transport/15-3-targets-and-2025-and-2030-kpis
+    source_table: "Table 15.5"
+  - doc: climate-action-plan-2025
+    section: chapter-11-electricity/overview
+    source_table: "Key Targets"
+  - doc: climate-action-plan-2025
+    section: chapter-12-industry/overview
+    source_table: "Key Targets"
+  - doc: climate-action-plan-2025
+    section: chapter-15-agriculture/overview
+    source_table: "Key Targets"
+  - doc: climate-action-plan-2026-2027
+    section: chapter-2-state-of-play/overview
+    source_table: "Table 1"
+  - doc: climate-action-plan-2026-2027
+    section: chapter-5-electricity/overview
+    source_table: "Key Targets for 2030"
+  - doc: climate-action-plan-2026-2027
+    section: chapter-9-agriculture-and-the-marine/overview
+    source_table: "Key Targets for 2030"
+target_overrides: []
+glossary_overrides: []

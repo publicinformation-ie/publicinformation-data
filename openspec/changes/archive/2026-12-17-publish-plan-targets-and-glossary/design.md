@@ -99,7 +99,7 @@ The step writes into its step directory; `publish_bundles` packs `targets.json`/
 
 ### D5. Contract
 
-Additive optional files under the next minor contract version (3.2.0 if first). Contract §2 URLs (`targets.json`, `glossary.json`, `term-aliases.json`), §4 interior list and schemas/examples for each, §8 changelog + migration note: missing file means none published; ignore unknown fields; source terminology is not rewritten. The last change to archive merges the optional-file list.
+Additive optional files under the next minor contract version (3.6.0 in this landing). Contract §2 URLs (`targets.json`, `glossary.json`, `term-aliases.json`), §4 interior list and schemas/examples for each, §8 changelog + migration note: missing file means none published; ignore unknown fields; source terminology is not rewritten. The last change to archive merges the optional-file list.
 
 ## Risks / Trade-offs
 
