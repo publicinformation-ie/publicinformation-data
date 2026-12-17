@@ -1644,3 +1644,8 @@ def test_full_md_empty_sup_is_dropped_and_table_cell_keeps_sup():
                           "<tr><td>x<sup>1</sup></td></tr></table>")
     assert "<sup></sup>" not in md and "ab" in md
     assert "| x<sup>1</sup> |" in md
+
+
+def test_full_md_keeps_bracketed_status_text():
+    md = html_to_markdown("<table><tr><th>S</th></tr><tr><td>[Delivered]</td></tr></table>")
+    assert "| [Delivered] |" in md

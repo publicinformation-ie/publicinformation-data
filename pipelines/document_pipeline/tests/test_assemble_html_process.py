@@ -81,7 +81,8 @@ class Env:
 
     def run(self, *, doc=None, force=True, override=None, declared_ocr=None, config=None,
             slugs=None, structures=None, detect=None, rasterised=None, declared_graphic=None,
-            read_blocks=None, force_ocr=None, text_alternatives=None):
+            read_blocks=None, force_ocr=None, text_alternatives=None,
+            status_glyphs=None, infographic_subset=None):
         extracts = {s: self._extract(s) for s in self.slugs}
         converts = {s: {"converter": "marker", "converter_version": "1.0",
                         "converter_config_sha256": "c" * 8, "source_sha256": "s" * 8,
@@ -97,7 +98,8 @@ class Env:
             override=override or {}, config=config or CONFIG, store_root=self.tmp,
             pages_base_dir=self.pages_dir, rasterise_root=self.tmp / "ras",
             step_dir=self.step_dir, writer=writer, doc_slug=doc, force_ocr=force_ocr,
-            text_alternatives=text_alternatives,
+            text_alternatives=text_alternatives, status_glyphs=status_glyphs,
+            infographic_subset=infographic_subset,
             read_blocks=read_blocks or (
                 lambda root, rec: (self.blocks[rec["cache_dir"]], self.tmp / "img")))
         writer.finalize()
@@ -572,7 +574,9 @@ def test_cleanup_events_logged_and_counted(tmp_path):
                                           "footnote_markers_restored", "footnote_markers_skipped",
                                           "hyphens_restored", "continuation_rows_merged",
                                           "key_ids_normalised", "prose_ids_normalised",
-                                          "tables_joined", "footnotes_moved", "headings_renumbered")}}
+                                          "tables_joined", "footnotes_moved", "headings_renumbered",
+                                          "status_glyphs_replaced", "unmapped_status_glyphs",
+                                          "kpi_cells_ambiguous")}}
     empty = next(x for x in errors if x["error_type"] == "EmptyArtefactRemoved")
     assert empty["context"]["page"] == 2 and empty["context"]["artefact"] == "paragraph"
     assert empty["context"]["section"] == "1-introduction/1-1-scope"
@@ -659,3 +663,66 @@ def test_all_flags_off_reproduces_legacy_html(env):
     assert "<tr><td>a</td><td></td></tr><tr><td></td><td></td></tr>" in html
     assert "<strong>a</strong><strong>b</strong>" in html
     assert "RepairLowersRecall" not in types(env.errors())
+
+
+# --- round 2: status glyphs, infographic subset, ambiguous KPI cells (10.2-10.4) ---
+
+def _glyph_env(tmp_path, table_html, para="<p>Delivered ✓ on time</p>"):
+    e = Env(tmp_path)
+    blocks = good_blocks() + [blk("t", 2, 400, table_html, "Table"), blk("g", 2, 450, para)]
+    text = dict(TEXT)
+    text[2] = TEXT[2] + ["Status", "Delivered ✓ on time"]
+    e.add_doc("doc-a", blocks=blocks, text=text)
+    return e
+
+
+def _scope(e):
+    return (e.step_dir / "bundles/doc-a/sections/1-introduction/1-1-scope.html").read_text()
+
+
+def test_status_glyph_cell_and_inline_glyph_become_text(tmp_path):
+    e = _glyph_env(tmp_path, "<table><tr><th>Action</th><th>Status</th></tr>"
+                             "<tr><td>A</td><td>✓</td></tr></table>")
+    records, errors = _run_with(e, {"doc-a": {"✓": "Delivered"}})
+    html = _scope(e)
+    assert "<td>[Delivered]</td>" in html and "Delivered [Delivered] on time" in html
+    assert "UnmappedStatusGlyph" not in types(errors)
+
+
+def test_unmapped_status_glyph_is_logged_and_unchanged(tmp_path):
+    e = _glyph_env(tmp_path, "<table><tr><th>Action</th><th>Status</th></tr>"
+                             "<tr><td>A</td><td>☓</td></tr></table>")
+    records, errors = _run_with(e, {"doc-a": {"✓": "Delivered"}})
+    assert "<td>☓</td>" in _scope(e)
+    assert "UnmappedStatusGlyph" in types(errors)
+    assert records["doc-a"]["html_cleanup"]["unmapped_status_glyphs"] == 1
+
+
+def test_ambiguous_kpi_cell_is_logged_and_unchanged(tmp_path):
+    e = _glyph_env(tmp_path, "<table><tr><th>KPI</th><th>Value</th></tr>"
+                             "<tr><td>Vehicles</td><td>280,0006</td></tr></table>")
+    records, errors = e.run()
+    assert "<td>280,0006</td>" in _scope(e)
+    assert "KpiCellAmbiguous" in types(errors)
+    assert records["doc-a"]["html_cleanup"]["kpi_cells_ambiguous"] == 1
+
+
+def _run_with(e, glyphs):
+    return e.run(status_glyphs=glyphs)
+
+
+def test_infographic_subset_renders_statement_and_alt(tmp_path):
+    e = _alt_env(tmp_path)
+    subset = {"doc-a": {"page": 2, "statement": "24 high impact actions", "count": 24}}
+    records, errors = e.run(infographic_subset=subset, declared_ocr={"doc-a": [2]})
+    html = _scope(e)
+    assert "<p data-page=\"2\">24 high impact actions</p>" in html
+    assert "24 high impact actions\"" in html.split("<img")[1].split(">")[0]
+    assert "TextAlternativeUnmatched" not in types(errors)
+
+
+def test_infographic_subset_on_page_without_image_is_blocking(tmp_path):
+    e = _alt_env(tmp_path, image_pages=())
+    subset = {"doc-a": {"page": 2, "statement": "24 high impact actions", "count": 24}}
+    records, errors = e.run(infographic_subset=subset, declared_ocr={"doc-a": [2]})
+    assert "TextAlternativeUnmatched" in types(errors)

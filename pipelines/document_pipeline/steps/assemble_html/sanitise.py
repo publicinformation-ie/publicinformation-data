@@ -245,7 +245,8 @@ def _text_is_empty(text: str) -> bool:
 _EMPTY_KINDS = ("empty_paragraph", "empty_list_item", "empty_list", "empty_figure",
                 "empty_table_row", "cell_span_trimmed", "footnote_marker_restored",
                 "footnote_marker_skipped", "hyphen_restored", "continuation_row_merged",
-                "key_id_normalised", "prose_id_normalised", "heading_renumbered")
+                "key_id_normalised", "prose_id_normalised", "heading_renumbered",
+                "status_glyph_replaced", "unmapped_status_glyph", "kpi_cell_ambiguous")
 
 
 def _has_content(node: Node) -> bool:
@@ -754,10 +755,34 @@ def _bump(counts: dict, kind: str, n: int = 1) -> None:
     counts[kind] = counts.get(kind, 0) + n
 
 
+_KPI_AMBIGUOUS = re.compile(r"^\d{1,3}(?:,\d{3})+\d$")
+_GLYPH_ONLY = re.compile(r"^[^\w\s]+(?:\s+[^\w\s]+)*$")
+
+
 def _repair_text_node(node: Node, page: int, ctx, counts: dict, *,
                       in_table: bool) -> list[Node]:
     """Footnote markers (wrapped in `<sup>`), restored hyphens and, outside
     tables, spaced action IDs, for one text node."""
+    glyphs = getattr(ctx, "status_glyphs", None)
+    if glyphs:
+        whole = node.text.strip()
+        if in_table and whole in glyphs:
+            _bump(counts, "status_glyph_replaced")
+            return [Node(None, text=f"[{glyphs[whole]}]")]
+        if in_table and whole and _GLYPH_ONLY.match(whole):
+            tokens = whole.split()
+            if tokens and all(t in glyphs for t in tokens):
+                _bump(counts, "status_glyph_replaced", len(tokens))
+                return [Node(None, text=" ".join(f"[{glyphs[t]}]" for t in tokens))]
+            _bump(counts, "unmapped_status_glyph")
+            return [node]
+        if not in_table:
+            text = node.text
+            for glyph, word in glyphs.items():
+                text, n = re.subn(rf"(?<!\S){re.escape(glyph)}(?!\S)", f"[{word}]", text)
+                if n:
+                    _bump(counts, "status_glyph_replaced", n)
+            node = Node(None, text=text) if text != node.text else node
     pieces: list[Node] = [node]
     if ctx.on("footnote_markers"):
         text_of_page = ctx.page_text.get(page, "")
@@ -816,6 +841,14 @@ def _repair_table(table: Node, page: int, ctx, counts: dict) -> None:
     rows = list(_iter_rows(table))
     if not rows:
         return
+    for r in rows:
+        for c in _cells(r):
+            # A thousands-grouped number with one extra trailing digit ("280,0006")
+            # is a number with a fused footnote marker or a garble. The text layer
+            # did not settle it as a marker, so leave it and say so.
+            if (_KPI_AMBIGUOUS.match(_node_text(c).strip())
+                    and not any(x.tag == "sup" for x in c.children)):
+                _bump(counts, "kpi_cell_ambiguous")
     body = [r for r in rows
             if not (r.children and all(c.tag == "th" for c in _cells(r)) and _cells(r))]
     first = [_node_text(_cells(r)[0]) if _cells(r) else "" for r in body]
