@@ -121,7 +121,6 @@ def test_published_bindings_json_is_current():
     assert bs.check(REPO, require_review=False) == []
 
 
-@pytest.mark.xfail(strict=True, reason="awaiting the user's review of the bindings (task 4.5); remove this marker once reviewed")
 def test_bindings_are_reviewed():
     raw = yaml.safe_load((REPO / sb.BINDINGS_PATH).read_text(encoding="utf-8"))
     assert raw.get("review", {}).get("reviewed_by"), "bindings.yml has no review record yet (task 4.5)"

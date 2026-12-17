@@ -12,7 +12,7 @@
     dct:creator "PublicInformation.ie" ;
     dct:issued "2026-12-17"^^xsd:date ;
     owl:versionInfo "1.0.0" ;
-    pi:status "draft" ;
+    pi:status "active" ;
     skos:hasTopConcept <https://data.publicinformation.ie/ns/foi-requester-type#journalist>, <https://data.publicinformation.ie/ns/foi-requester-type#other>, <https://data.publicinformation.ie/ns/foi-requester-type#member-of-the-public>, <https://data.publicinformation.ie/ns/foi-requester-type#non-personal>, <https://data.publicinformation.ie/ns/foi-requester-type#client>, <https://data.publicinformation.ie/ns/foi-requester-type#business-interest-group>, <https://data.publicinformation.ie/ns/foi-requester-type#elected-oireachtas>, <https://data.publicinformation.ie/ns/foi-requester-type#elected-councillor>, <https://data.publicinformation.ie/ns/foi-requester-type#elected-unknown>, <https://data.publicinformation.ie/ns/foi-requester-type#media>, <https://data.publicinformation.ie/ns/foi-requester-type#individual>, <https://data.publicinformation.ie/ns/foi-requester-type#personal>, <https://data.publicinformation.ie/ns/foi-requester-type#staff>, <https://data.publicinformation.ie/ns/foi-requester-type#public>, <https://data.publicinformation.ie/ns/foi-requester-type#solicitor>, <https://data.publicinformation.ie/ns/foi-requester-type#appellant> .
 
 <https://data.publicinformation.ie/ns/foi-requester-type#journalist>

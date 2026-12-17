@@ -1,6 +1,3 @@
-# Data-to-concept bindings. DRAFT: needs the user's review (task 4.5); until a `review:` block
-# is added, scripts/build_semantics.py refuses to publish (see --allow-unreviewed).
-#
 # match: scheme (every value of the field is a concept of the target scheme), exact | close |
 # broad | narrow (one source value mapped to one concept; exact and close cite evidence), or
 # unbound (no vocabulary yet; the caveat says why).
@@ -8,6 +5,9 @@
 # value: "" means a blank cell. field "*" is a row state: the rows are absent from the published file.
 # A dotted path such as known_issues[].issue_type reaches into an array of objects.
 # file: data file under public/latest/<dataset>/ when the primary table is not the right one.
+review:
+  reviewed_by: "PublicInformation.ie maintainer"
+  reviewed_on: "2026-12-17"
 last_verified: "2026-12-17"
 bindings:
   # ---- motions (fully bound) ----

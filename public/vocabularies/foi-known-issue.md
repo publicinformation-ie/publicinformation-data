@@ -4,7 +4,7 @@ This vocabulary holds 4 terms. It is generated from `reference/semantics/schemes
 
 The `issue_type` values in the `known_issues` entries of published FOI disclosure rows. Each entry is an extraction-confidence signal recorded where the pipeline could not map a cell to a canonical value or date; an empty list means none were flagged, not that the row is verified. The published schema declares `known_issues` as strings while the per-body files hold {field, issue_type, raw_value} objects; that mismatch is documented in the bindings and is not fixed here.
 
-- Version: 1.0.0 (draft); steward: PublicInformation.ie
+- Version: 1.0.0 (active); steward: PublicInformation.ie
 - Namespace: `https://data.publicinformation.ie/ns/foi-known-issue#`
 - JSON: [foi-known-issue.json](foi-known-issue.json)
 - CSV: [foi-known-issue.csv](foi-known-issue.csv) (CSVW metadata: [foi-known-issue.csv-metadata.json](foi-known-issue.csv-metadata.json))

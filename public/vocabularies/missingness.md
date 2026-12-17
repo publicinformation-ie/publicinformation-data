@@ -4,7 +4,7 @@ This vocabulary holds 9 terms. It is generated from `reference/semantics/schemes
 
 The ways a published value or row can be absent from a PublicInformation.ie dataset. Each state says whether the absence was verified at the source or whether the project could not determine the value. A value in any of these states is not a zero, a "no" or a negative outcome.
 
-- Version: 1.0.0 (draft); steward: PublicInformation.ie
+- Version: 1.0.0 (active); steward: PublicInformation.ie
 - Namespace: `https://data.publicinformation.ie/ns/missingness#`
 - JSON: [missingness.json](missingness.json)
 - CSV: [missingness.csv](missingness.csv) (CSVW metadata: [missingness.csv-metadata.json](missingness.csv-metadata.json))
