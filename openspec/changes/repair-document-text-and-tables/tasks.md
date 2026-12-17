@@ -49,18 +49,18 @@
 
 ## 5. Page-split tables
 
-- [ ] 5.1 Add failing `process.py` tests on block lists for these cases:
+- [x] 5.1 Add failing `process.py` tests on block lists for these cases:
   - Tables on pp.20/21 with a repeated header join, with the header kept once and page-21 rows carrying `data-page="21"`.
   - A converter `Footnote` block between the parts moves after the joined table.
   - A paragraph or heading between the parts prevents the join.
   - The same column count without any join signal prevents the join.
 
   Implement the join (`tables_joined`, `footnotes_moved`). Verify the tests pass.
-- [ ] 5.2 Run the corpus and confirm that the CAP25 SDG table (`full.md:2841`–`2857`) is now one table, followed by footnote 47. Also confirm the CAP25 annex per-Measure tables stay separate. Record both in `baseline.md`.
+- [x] 5.2 Run the corpus and confirm that the CAP25 SDG table (`full.md:2841`–`2857`) is now one table, followed by footnote 47. Also confirm the CAP25 annex per-Measure tables stay separate. Record both in `baseline.md`.
 
 ## 6. Heading levels
 
-- [ ] 6.1 Add failing tests for `heading_tags`:
+- [x] 6.1 Add failing tests for `heading_tags`:
   - In the CAP26/27 chapter 4 section, `4.1`, `4.2`, `4.4`, `4.5` and `4.6` render `h2`, and `4.2.1`–`4.2.5` and `4.5.1` render `h3`, whatever the converter level.
   - No `4.3` is created.
   - A section with no numbered headings keeps rank-order mapping.

@@ -82,6 +82,7 @@ _CLEANUP_KINDS = {
     "footnote_marker_skipped": ("FootnoteMarkerSkipped", "footnote_markers_skipped"),
     "hyphen_restored": ("HyphenRestored", "hyphens_restored"),
     "continuation_row_merged": ("ContinuationRowMerged", "continuation_rows_merged"),
+    "heading_renumbered": ("HeadingRenumbered", "headings_renumbered"),
     "table_joined": ("TableJoined", "tables_joined"),
     "footnote_moved": ("FootnoteMoved", "footnotes_moved"),
     "key_id_normalised": ("ActionIdNormalised", "key_ids_normalised"),
@@ -89,7 +90,7 @@ _CLEANUP_KINDS = {
 }
 _NEW_COUNTERS = ("inline_merges", "empty_table_rows", "cell_spans_trimmed",
                  "footnote_markers_restored", "footnote_markers_skipped", "hyphens_restored",
-                 "tables_joined", "footnotes_moved", "continuation_rows_merged", "key_ids_normalised", "prose_ids_normalised")
+                 "tables_joined", "footnotes_moved", "headings_renumbered", "continuation_rows_merged", "key_ids_normalised", "prose_ids_normalised")
 # artefact context value per empty kind (EmptyArtefactRemoved errors)
 _EMPTY_ARTEFACT = {"empty_paragraph": "paragraph", "empty_table": "table",
                    "empty_list_item": "list_item", "empty_list": "list",
@@ -321,6 +322,7 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                     "footnote_marker_restored": "footnote marker wrapped in superscript",
                     "footnote_marker_skipped": "ambiguous footnote marker left unchanged",
                     "hyphen_restored": "hyphen restored at a line break",
+                    "heading_renumbered": "heading level set from its printed number",
                     "table_joined": "table part joined across a page break",
                     "footnote_moved": "footnote moved after a joined table",
                     "continuation_row_merged": "wrapped table row merged into its action row",
