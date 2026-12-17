@@ -46,6 +46,7 @@ class Vocab:
     status: str
     generated: bool
     concepts: list[VocabConcept]
+    scope_note: str = ""
 
     def resolve(self, value: str) -> VocabConcept | None:
         key = fold(value)
@@ -114,7 +115,7 @@ def load_vocabs(repo: Path, schemes: list[Scheme]) -> dict[str, Vocab]:
         concepts = [VocabConcept(s.concept_uri(c.notation), c.notation, c.label, c.definition,
                                  {fold(c.notation), fold(c.label), *(fold(x) for x in c.alt_labels + c.hidden_labels)})
                     for c in s.concepts]
-        vocabs[sid] = Vocab(sid, s.uri, s.title, s.version, s.license, s.steward, s.status, True, concepts)
+        vocabs[sid] = Vocab(sid, s.uri, s.title, s.version, s.license, s.steward, s.status, True, concepts, s.scope_note.strip())
     for vid, entry in sorted(source.items()):
         csv_path = public / "vocabularies" / f"{vid}.csv"
         if not csv_path.exists():

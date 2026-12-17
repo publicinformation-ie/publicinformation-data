@@ -240,3 +240,17 @@ uv run python scripts/audit_text_artefacts.py            # summary
 uv run python scripts/audit_text_artefacts.py --json     # full report
 uv run python scripts/audit_text_artefacts.py --check    # exit 1 on clean-field residue
 ```
+
+## build_semantics.py
+
+Builds every published semantics file from the reviewed sources in `reference/semantics/`: the project-owned SKOS vocabularies (`schemes/*.yml`), `public/semantics/bindings.json` (from `bindings.yml`), `public/semantics/metrics.json` (from `metrics/*.yml`, with worked examples computed from the published CSVs), `public/vocabularies/registry.json` and `public/vocabularies/glossary.md`. Output is a pure function of the sources, the committed `public/` data and the code maps. A source without a review record (`review.reviewed_by` and `reviewed_on`) is not published. See `reference/semantics/README.md`.
+
+### Usage
+
+```bash
+uv run python scripts/build_semantics.py                     # write changed files under public/
+uv run python scripts/build_semantics.py --check             # exit 1 if a committed file differs; never writes
+uv run python scripts/build_semantics.py --allow-unreviewed  # draft run that skips the review gate
+```
+
+Run it after any `transform_*` refresh and after any scheme, bindings or metrics edit.
