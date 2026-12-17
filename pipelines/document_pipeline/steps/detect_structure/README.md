@@ -1,6 +1,6 @@
 # detect_structure
 
-Turns each document's extracted pages into a chapter/section tree. Third step in `document_pipeline`. Reads only `extract_pages`'s JSON — it never opens a PDF, which is what lets every heuristic here be a pure function tested against hand-written page fixtures in milliseconds.
+Turns each document's extracted pages into a chapter/section tree. Third step in `document_pipeline`. Reads only `ocr_pages`'s JSON (the extract_pages pages plus OCR text for curator-listed image-only pages) — it never opens a PDF, which is what lets every heuristic here be a pure function tested against hand-written page fixtures in milliseconds.
 
 ## What it does
 
@@ -20,7 +20,9 @@ For each document in `extract_pages/output.json`:
 
    Two guards keep prose out of the numbering strategy: a candidate is rejected if it is set at body size and not bold, or if its title is longer than 120 characters or reads as a sentence (ends in `.` and has more than four words). `2.4 million trips are made each day.` matches the heading pattern perfectly and is rejected only by the size guard.
 
-   An outline with one entry at its shallowest level (a lone `Untitled`, a document-title wrapper, or one root over its own children) says nothing about where chapters start, so it is not used: the cascade continues as if there were no outline, `detection_method` names the strategy that actually produced the tree, and an informational `OutlineNotUsed` error records why.
+   Every node also carries `artefact_title`: true when its unnumbered title matches the fixed artefact patterns (a six- or eight-digit date-code prefix such as `260707 Front Cover v2`, a bare draft/placeholder such as `DRAFT 1` or `Untitled`, a trailing version or proofing suffix such as `… v3` or `… DRAFT_cór v2`, or a file-name shape such as `Report.pdf` or `…_for website`). A numbered heading is never an artefact. `title_source` is `override` when an `override.json` entry set the title, else `source`.
+
+   An outline with one entry at its shallowest level (a lone `Untitled`, a document-title wrapper, or one root over its own children) says nothing about where chapters start, so it is not used: the cascade continues as if there were no outline, `detection_method` names the strategy that actually produced the tree, and an informational `OutlineNotUsed` error records why. **Artefact outline levels are skipped:** when every entry at the shallowest remaining level is an artefact title, that level is dropped and the levels below move up (repeated while the condition holds); a mixed level is kept and only its artefact entries are flagged. The legacy merged-file report's `260707 Front Cover v2` / `DRAFT 1` levels and CAP25 Q2–Q3's repeated DRAFT_cór/Infographics levels disappear this way, exposing the numbered sector chapters beneath them. After the skip, the plausibility rule above still decides whether the outline is used.
 
    **Outline preparation** happens before the cascade, in `detect_document_structure` (the one entry point shared by `process()` and the accuracy eval, so both score the same tree): non-heading bookmarks are dropped, wrapped bookmarks are merged, and each entry is moved to the page where its heading is printed. Titles have whitespace collapsed (line breaks, thin spaces, control characters) before the heading number is split off, so `3 Long Term Strategic Issues⏎for National Roads` is number `3`. Two adjacent same-level, same-page entries are merged only when the second has no number, the first does not end in `.`, `!` or `?`, and the joined title is the exact text of a heading line on that page (`15. Freight, Delivery and` + `Servicing`); two real headings that share a page, such as `2.7` and `2.8`, stay apart because their join matches no line. An unverified pair is left as it is.
 
@@ -28,7 +30,9 @@ For each document in `extract_pages/output.json`:
 
    TOC parsing records each entry's **printed page** (`printed_page`: an int for arabic, the printed string for roman, none otherwise; matched to its row by position, since right-column numbers are read after the left column) and **joins a wrapped title** onto the entry before it. A line joins only in a TOC that prints page numbers (at least half its entries have one), when the entry before it has no page yet, the line sits directly below it in the same type size and is not indented less, and it has no heading number and does not open with its own label (`Goal 7:`). The page number of the joined entry is the one on its last line. A second shape is joined the same way: when the page number was printed level with a wrapped title's **first** line, the entry already has its page, so a line with no page of its own joins it when the entry is numbered, the line is hanging-indented past the entry's left edge (`3.3 Grid Development and Resilience for Delivery of Higher-Speed Charging` / `Infrastructure`), it sits directly below it in the same type size, the entry's column is one that prints page numbers, and the line boxes overlap by no more than a fifth of the type size. Such a line does not count as being in a paged column itself (a hanging indent makes a column of continuation lines), and an unnumbered paged entry followed by an indented line stays two entries. A heading number printed straight against an all-caps title (`2CONSTRUCTION, STRUCTURAL STRENGTH`, `10NAVIGATION EQUIPMENT`) is read as the number, so the entry keeps its number alias and still meets the body heading; a short capital run (`3D Printing`, `2A Approval`) is not split. A `Chapter N` label (`Chapter 1 – Introduction`, or `CHAPTER 2:` alone on the line above its title) is read as the heading number `N`; a body heading printed with the same label meets the entry by title alone. With at least two labels the level signal is `label` (after `numbering`, before `indent`): unnumbered non-furniture entries between labels are sections, a repeated chapter number is a section of that chapter, and furniture and division labels (`Appendix A`, `Annex 2`, `Part B`) stay level 1. Thresholds were pinned by the read-only experiment in `experiments/2026-10-17-toc-splitting-comparison/`.
 
-4. Assigns `parent` (nearest preceding node of a lower level), `order` (from the heading number where there is one — `1.1` → 101 — otherwise from position), and `end_page`.
+   **Reconciliation with the printed contents list** runs in `detect_document_structure` after any strategy: every non-furniture printed entry is matched to a node by page (within a small tolerance for printed-page offsets) and normalized title (a trailing parenthetical abbreviation or a node's `Chapter N` wrapper may differ). A match copies the printed title, printed number and printed level onto the node (a printed top-level entry promotes a nested node; an existing chapter is never demoted; an unnumbered entry indented past the top-level column is not promoted), without changing its slug. A printed numbered chapter missing from the tree is added only when a matching body heading is printed in its nearby page range and no node already starts on that heading's page. Every printed entry left unmatched is reported as `PrintedContentsEntryUnmatched`, never invented. The parsed list is recorded as `printed_contents` (`title`, `number`, `level`, `source_page`) for publishing.
+
+4. Assigns `parent` (nearest preceding node of a lower level), `order` (from the heading number where there is one — `1.1` → 101 — otherwise from position), and `end_page`. Reconciliation keeps each existing node's positional `order`; only added nodes take their computed order.
 5. Applies `override.json`, if present, and records whether it did.
 
 `detection_method` is recorded per document, so a weakly-detected tree is visible in the data — and badgeable in the web repo — rather than an invisible assumption baked into the published site.
@@ -41,7 +45,7 @@ Supports **incremental resumption** via `IncrementalWriter` (`key_field="doc_slu
 
 ## Input
 
-`extract_pages/output.json`, via `--input` (required). Page sidecars are resolved relative to that file's parent directory using each record's `pages[].file`.
+`ocr_pages/output.json`, via `--input` (required). Page sidecars are resolved relative to that file's parent directory using each record's `pages[].file` (non-OCR pages point into `extract_pages/pages/`). `ocr_pages` output has the same shape as `extract_pages` output, so the accuracy snapshot (built from extract_pages pages) still runs the same detection entry point.
 
 ## Output
 
@@ -54,6 +58,7 @@ Supports **incremental resumption** via `IncrementalWriter` (`key_field="doc_slu
 | `overridden` | `true` when at least one `override.json` entry was applied to this document |
 | `page_count` | Number of pages in the document |
 | `toc_entry_count`, `toc_matched_count`, `toc_match_rate` | Present when a TOC was detected: the plausible-heading entry count, how many were matched above the score floor, and their ratio |
+| `printed_contents` | Parsed printed contents list: `{title, number, level, source_page}` per printed line, in printed order (empty when none was parsed) |
 | `nodes` | The tree, in document order — see below |
 
 Each node:
@@ -69,6 +74,8 @@ Each node:
 | `confidence` | Per the strategy table above |
 | `parent` | Slug of the enclosing node, or `null` |
 | `order` | Sort key: `1.1` → 101; unnumbered trees fall back to chapter/section position |
+| `artefact_title` | True when the unnumbered title matches the authoring-tool artefact patterns (number, or an override title, is never an artefact) |
+| `title_source` | `override` when `override.json` set the title, else `source` |
 
 Repeated headings — `1.1 Introduction` continued onto the next page, or the same title used twice — get a `-2`, `-3` … suffix, because the slug is a published URL segment and collisions cannot be allowed to silently overwrite one another.
 
@@ -85,6 +92,7 @@ Repeated headings — `1.1 Introduction` continued onto the next page, or the sa
   | `SupplementHeadingRejected` | A numbered body heading not listed in the TOC was not added as a section: it would be a chapter, it does not carry the number of the TOC chapter whose span it lies in, or that chapter has no number to match. Informational; the context gives the heading, page and reason |
   | `OutlineNotUsed` | The PDF outline had fewer than two entries at its shallowest level, so it was not used as chapter evidence and detection continued with the TOC, numbering, font or flat strategy. Informational |
   | `OutlineEntryDropped` | An outline bookmark had no usable title (empty, no letters such as `1.`, or a Word `_Hlk`/`_Toc` auto-bookmark) and was dropped from the tree |
+  | `PrintedContentsEntryUnmatched` | A printed contents entry matched no node and no body heading was found in its page range; no node invented. Informational, and audited for curation |
   | `OutlineEntryUnresolved` | An outline bookmark names only a page and its exact title was not found, so its `y` stays at the page top (the validation gate will usually flag the resulting duplicate boundary). Resolution joins up to 4 wrapped lines (running headers of another size are skipped) and, only after an exact miss on the stated page, tries the previous page for a heading-sized line (InDesign `/Fit` bookmarks can point one page late); it never guesses or tries the next page |
   | `InvalidStructure` | The final tree (after overrides) failed `validate_split` (e.g. no level-1 node, orphaned or empty sections). The tree is not altered and the record is still written. Validation always runs in production; an unresolved entry blocks the merge — fix it with an `override.json` entry |
   | `UnknownOverrideSlug` | An `override.json` entry names a slug detection no longer produces — the heading was probably renamed, or the detection method changed |

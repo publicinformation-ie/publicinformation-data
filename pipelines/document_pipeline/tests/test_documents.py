@@ -58,6 +58,7 @@ def test_load_documents_returns_one_normalised_record(tmp_path):
         "converter_options": None,
         "table_format": None,
         "companions": None,
+        "section_titles": None,
         "converter": "marker",
     }]
 
@@ -852,3 +853,45 @@ def test_readme_companions_example_passes_validation(tmp_path):
     assert companion["status"] == "pending"
     assert companion["doc_slug"] is None
     assert companion["expected_fields"] == ["lead", "deadline", "output", "kpi"]
+
+
+# --- section_titles -----------------------------------------------------------
+
+def test_section_titles_load_as_a_slug_to_title_map(tmp_path):
+    extra = ("    section_titles:\n"
+             "      260707-front-cover-v2: Cover\n"
+             "      draft-1: Progress report\n")
+    (record,) = _load(_write(tmp_path, "documents:\n" + _doc(extra=extra)))
+    assert record["section_titles"] == {
+        "260707-front-cover-v2": "Cover", "draft-1": "Progress report"}
+
+
+@pytest.mark.parametrize("value", [
+    "section_titles: [Cover]\n",
+    "section_titles: Cover\n",
+    "section_titles:\n      Not_A_Slug: Cover\n",
+    "section_titles:\n      1-intro: \"\"\n",
+    "section_titles:\n      1-intro: null\n",
+    "section_titles:\n      1-intro: 5\n",
+    "section_titles:\n      1-intro: DRAFT 2\n",
+])
+def test_malformed_section_titles_are_fatal(tmp_path, value):
+    with pytest.raises(ValueError, match="section_titles"):
+        _load(_write(tmp_path, "documents:\n" + _doc(extra="    " + value.replace("\n      ", "\n      "))))
+
+
+def test_unknown_document_entry_key_is_fatal(tmp_path):
+    extra = "    section_title:\n      1-intro: Cover\n"
+    with pytest.raises(ValueError, match="unknown"):
+        _load(_write(tmp_path, "documents:\n" + _doc(extra=extra)))
+
+
+def test_readme_section_titles_example_passes_validation(tmp_path):
+    from pathlib import Path
+    import re
+    readme = (Path(__file__).parent.parent / "README.md").read_text(encoding="utf-8")
+    m = re.search(r"<!-- section-titles-example -->\n```yaml\n(.*?)```", readme, re.S)
+    assert m, "README section_titles example block not found"
+    (record,) = _load(_write(tmp_path, m.group(1)))
+    assert record["section_titles"] == {
+        "260707-front-cover-v2": "Cover", "draft-1": "Progress report"}

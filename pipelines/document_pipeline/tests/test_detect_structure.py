@@ -310,8 +310,11 @@ def test_process_applies_the_override_file(tmp_path, make_writer):
     assert record["overridden"] is True
     node = next(n for n in record["nodes"] if n["slug"] == "1-1-introduction")
     assert node["title"] == "Introduction and context"
+    assert node["title_source"] == "override"
+    assert node["artefact_title"] is False
     assert set(node) == {"level", "number", "title", "slug", "start_page", "start_y",
-                         "end_page", "confidence", "parent", "order"}
+                         "end_page", "confidence", "parent", "order",
+                         "artefact_title", "title_source"}
 
 
 # --- TOC-name helpers ------------------------------------------------------
@@ -1947,3 +1950,269 @@ def test_a_number_glued_to_a_short_capital_run_is_not_split():
 
     assert _split_number("3D Printing") == (None, "3D Printing")
     assert _split_number("2A Approval") == (None, "2A Approval")
+
+
+# --- artefact titles (change document-toc-and-section-titles) ------------------
+
+def test_is_artefact_title_flags_tool_artefacts():
+    from steps.detect_structure.process import is_artefact_title
+
+    for title in [
+        "260707 Front Cover v2",
+        "DRAFT 1",
+        "Untitled",
+        "260707 Q2 Climate Action Plan Infographics v2",
+        "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+        "251211 Q2Q3 Climate Action Plan Infographics v3",
+        "CAP Q1Q2 Progress Report_for website",
+        "Report.pdf",
+    ]:
+        assert is_artefact_title(title) is True, title
+
+
+def test_is_artefact_title_accepts_real_headings():
+    from steps.detect_structure.process import is_artefact_title
+
+    assert is_artefact_title("Executive Summary", "1") is False
+    assert is_artefact_title("Land Use, Land Use Change and Forestry (LULUCF)", "7") is False
+    assert is_artefact_title("Draft Guidelines for Planning Authorities") is False
+    assert is_artefact_title("Transport Strategy 2022–2042") is False
+    # A numbered heading is never an artefact, even if its title looks like one.
+    assert is_artefact_title("DRAFT 1", "2") is False
+
+
+def test_nodes_carry_artefact_and_title_source_flags():
+    outline = [{"level": 1, "title": "DRAFT 1", "page": 1, "y": 76.0},
+               {"level": 1, "title": "1 Executive Summary", "page": 2, "y": 76.0}]
+    pages = [page([span("DRAFT 1", size=18.0, y0=76.0)], number=1),
+             page([span("1 Executive Summary", size=18.0, y0=76.0)], number=2)]
+    nodes, _method, _ = detect_structure(pages, outline, 2)
+    flags = {node.title: (node.artefact_title, node.title_source) for node in nodes}
+    assert flags == {"DRAFT 1": (True, "source"), "Executive Summary": (False, "source")}
+    assert nodes[0].to_dict()["artefact_title"] is True
+    assert nodes[0].to_dict()["title_source"] == "source"
+
+
+def test_override_title_sets_title_source_and_clears_artefact_flag():
+    nodes = detect_structure(
+        [page([span("DRAFT 1", size=18.0, y0=76.0)], number=1),
+         page([span("2 Methods", size=18.0, y0=76.0)], number=2)],
+        [{"level": 1, "title": "DRAFT 1", "page": 1, "y": 76.0},
+         {"level": 1, "title": "2 Methods", "page": 2, "y": 76.0}], 2)[0]
+    slug = by_slug(nodes)["draft-1"].slug
+    merged, _errors = merge_overrides(nodes, [
+        {"slug": slug, "title": "Progress report"}], 2)
+    node = by_slug(merged)[slug]
+    assert node.title == "Progress report"
+    assert node.title_source == "override"
+    assert node.artefact_title is False
+
+
+def test_override_without_title_keeps_title_source():
+    nodes = detect_structure(
+        [page([span("1 First Chapter", size=18.0, y0=76.0)], number=1),
+         page([span("2 Second Chapter", size=18.0, y0=76.0)], number=2)],
+        [{"level": 1, "title": "1 First Chapter", "page": 1, "y": 76.0},
+         {"level": 1, "title": "2 Second Chapter", "page": 2, "y": 76.0}], 2)[0]
+    merged, _errors = merge_overrides(nodes, [{"slug": "2-second-chapter", "level": 2}], 2)
+    node = by_slug(merged)["2-second-chapter"]
+    assert node.level == 2
+    assert node.title_source == "source"
+
+
+# --- outline levels made only of artefacts are skipped ------------------------
+
+def _artefact_outline_pages(count=10):
+    return [page([span(f"Page {n}", size=11.0, y0=100.0)], number=n)
+            for n in range(1, count + 1)]
+
+
+def _legacy_outline():
+    outline = [{"level": 1, "title": "260707 Front Cover v2", "page": 1, "y": 10.0},
+               {"level": 1, "title": "DRAFT 1", "page": 2, "y": 10.0},
+               {"level": 2, "title": "CAP Q1Q2 Progress Report_for website", "page": 2, "y": 20.0},
+               {"level": 2, "title": "260707 Q2 Climate Action Plan Infographics v2", "page": 3, "y": 10.0}]
+    for index, name in enumerate(["Executive Summary", "Agriculture", "Transport", "Electricity",
+                                  "Buildings", "Industry", "Land Use, Land Use Change and Forestry (LULUCF)",
+                                  "Cross-cutting actions"], start=1):
+        outline.append({"level": 3, "title": f"{index} {name}", "page": 2 + index, "y": 50.0})
+    return outline
+
+
+def test_outline_levels_made_only_of_artefacts_are_dropped_for_the_legacy_report():
+    from steps.detect_structure.process import detect_document_structure
+
+    nodes, method, _report, _problems = detect_document_structure(
+        _artefact_outline_pages(10), _legacy_outline(), 10)
+
+    assert method == "outline"
+    assert [n.title for n in nodes] == [
+        "Executive Summary", "Agriculture", "Transport", "Electricity", "Buildings",
+        "Industry", "Land Use, Land Use Change and Forestry (LULUCF)", "Cross-cutting actions"]
+    assert [n.level for n in nodes] == [1] * 8
+    assert [n.number for n in nodes] == [str(i) for i in range(1, 9)]
+    assert not any(n.artefact_title for n in nodes)
+    assert [n.slug for n in nodes] == [
+        "1-executive-summary", "2-agriculture", "3-transport", "4-electricity",
+        "5-buildings", "6-industry", "7-land-use-land-use-change-and-forestry-lulucf",
+        "8-cross-cutting-actions"]
+
+
+def test_outline_levels_made_only_of_artefacts_are_dropped_for_cap25_q2_q3():
+    from steps.detect_structure.process import detect_document_structure
+
+    outline = []
+    sectors = [(1, "Executive Summary", 3), (2, "Agriculture", 7), (3, "Transport", 10),
+               (4, "Electricity", 13), (5, "Buildings", 17), (6, "Industry", 20),
+               (7, "Land Use, Land Use Change and Forestry", 22), (8, "Cross-cutting actions", 26)]
+    for number, name, pg in sectors:
+        outline.append({"level": 1, "title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+                        "page": max(pg - 1, 1), "y": 10.0})
+        outline.append({"level": 2, "title": f"{number} {name}", "page": pg, "y": 50.0})
+    outline.insert(0, {"level": 1, "title": "251016 Front Cover", "page": 1, "y": 10.0})
+    outline.insert(2, {"level": 3, "title": "1.1 Climate change news and activity in Q2 and Q3 2025",
+                       "page": 5, "y": 50.0})
+    nodes, method, _report, _problems = detect_document_structure(
+        _artefact_outline_pages(29), outline, 29)
+
+    assert method == "outline"
+    chapters = [n for n in nodes if n.level == 1]
+    assert [n.title for n in chapters] == [name for _num, name, _pg in sectors]
+    assert not any(n.artefact_title for n in nodes)
+    sections = [n for n in nodes if n.level == 2]
+    assert [n.title for n in sections] == ["Climate change news and activity in Q2 and Q3 2025"]
+    assert sections[0].parent == "1-executive-summary"
+
+
+def test_a_mixed_outline_level_is_kept_and_flags_the_artefact():
+    from steps.detect_structure.process import detect_document_structure
+
+    outline = [{"level": 1, "title": "DRAFT 1", "page": 1, "y": 10.0},
+               {"level": 1, "title": "1 Real Chapter", "page": 2, "y": 10.0}]
+    nodes, method, _report, _problems = detect_document_structure(
+        _artefact_outline_pages(3), outline, 3)
+
+    assert method == "outline"
+    assert [(n.title, n.artefact_title) for n in nodes] == [
+        ("DRAFT 1", True), ("Real Chapter", False)]
+
+
+def test_an_outline_skip_that_leaves_one_entry_falls_through_and_is_reported():
+    from steps.detect_structure.process import detect_document_structure
+
+    outline = [{"level": 1, "title": "DRAFT 1", "page": 1, "y": 10.0},
+               {"level": 1, "title": "DRAFT 2", "page": 2, "y": 10.0},
+               {"level": 2, "title": "Real Heading", "page": 2, "y": 40.0}]
+    pages = [page([span("DRAFT 1", size=18.0, y0=10.0)], number=1),
+             page([span("Real Heading", size=18.0, y0=40.0)], number=2)]
+    nodes, method, _report, problems = detect_document_structure(pages, outline, 2)
+
+    assert method != "outline"
+    assert [p["error_type"] for p in problems] == ["OutlineNotUsed"]
+
+
+# --- reconciliation with the printed contents list -----------------------------
+
+def _toc_doc(rows, bodies, page_count=None):
+    """A contents page plus body pages with bold headings and prose.
+
+    rows: [(printed line, printed page)]; bodies: {page: [heading, ...]}.
+    """
+    spans = [span("Contents", size=20.0, y0=60.0, block=0)]
+    for index, (text, printed_page) in enumerate(rows):
+        _toc_row(spans, text, 120.0 + 20.0 * index, number_page=printed_page,
+                 block=10 + index)
+    pages = [page(spans, number=1)]
+    last = max(page_count or 0, *bodies.keys(), 12)
+    for number in range(2, last + 1):
+        body_spans = []
+        y = 80.0
+        for index, heading in enumerate(bodies.get(number, [])):
+            body_spans.append(span(heading, size=18.0, font="Helvetica-Bold",
+                                   y0=y, block=index))
+            y += 40.0
+        body_spans.append(span(
+            f"prose text for the body of page {number} runs here at body size and is long enough.",
+            size=11.0, y0=y + 40.0, block=50))
+        pages.append(page(body_spans, number=number))
+    return pages
+
+
+def test_reconciliation_copies_printed_title_number_and_level():
+    from steps.detect_structure.process import detect_document_structure_with_contents
+
+    pages = _toc_doc([("1 Beta", 2), ("1.1 Alpha", 4)],
+                     {2: ["1 Beta"], 4: ["1.1 ALPHA"]})
+    outline = [{"level": 2, "title": "1 Beta", "page": 2, "y": 80.0},
+               {"level": 2, "title": "1.1 ALPHA", "page": 4, "y": 80.0}]
+    nodes, method, _report, problems, contents = detect_document_structure_with_contents(
+        pages, outline, len(pages))
+
+    assert method == "outline" and problems == []
+    alpha = by_slug(nodes)["1-1-alpha"]
+    assert (alpha.title, alpha.number, alpha.level) == ("Alpha", "1.1", 2)
+    assert alpha.parent == "1-beta"
+    beta = by_slug(nodes)["1-beta"]
+    assert (beta.title, beta.number, beta.level) == ("Beta", "1", 1)
+    assert contents == [
+        {"title": "Beta", "number": "1", "level": 1, "source_page": 2},
+        {"title": "Alpha", "number": "1.1", "level": 2, "source_page": 4}]
+
+
+def test_reconciliation_promotes_a_printed_top_level_entry_nested_in_the_outline():
+    from steps.detect_structure.process import detect_document_structure_with_contents
+
+    pages = _toc_doc([("Foreword", 2), ("Executive Summary", 4), ("Main", 5)],
+                     {2: ["Foreword"], 4: ["Executive Summary"], 5: ["Main"]})
+    outline = [{"level": 1, "title": "Foreword", "page": 2, "y": 80.0},
+               {"level": 2, "title": "EXECUTIVE SUMMARY", "page": 4, "y": 80.0},
+               {"level": 1, "title": "Main", "page": 5, "y": 80.0}]
+    nodes, _method, _report, problems, _contents = detect_document_structure_with_contents(
+        pages, outline, len(pages))
+
+    assert problems == []
+    summary = by_slug(nodes)["executive-summary"]
+    assert summary.level == 1 and summary.parent is None
+    assert summary.title == "Executive Summary"
+    assert [n.slug for n in nodes if n.level == 1] == [
+        "foreword", "executive-summary", "main"]
+    foreword = by_slug(nodes)["foreword"]
+    assert (foreword.start_page, foreword.end_page) == (2, 3)
+    assert (summary.start_page, summary.end_page) == (4, 4)
+
+
+def test_reconciliation_adds_a_missing_printed_numbered_chapter_with_a_body_heading():
+    from steps.detect_structure.process import detect_document_structure_with_contents
+
+    pages = _toc_doc([("1 Alpha", 2), ("2 Beta", 4), ("3 Gamma", 5)],
+                     {2: ["1 Alpha"], 4: ["2 Beta"], 5: ["3 Gamma"]})
+    outline = [{"level": 1, "title": "1 Alpha", "page": 2, "y": 80.0},
+               {"level": 1, "title": "2 Beta", "page": 4, "y": 80.0}]
+    nodes, _method, _report, problems, _contents = detect_document_structure_with_contents(
+        pages, outline, len(pages))
+
+    assert problems == []
+    gamma = by_slug(nodes)["3-gamma"]
+    assert (gamma.title, gamma.number, gamma.level) == ("Gamma", "3", 1)
+    assert gamma.parent is None and gamma.start_page == 5
+    assert by_slug(nodes)["2-beta"].end_page == 4
+    assert [n.slug for n in sorted(nodes, key=lambda n: n.order)] == [
+        "1-alpha", "2-beta", "3-gamma"]
+
+
+def test_reconciliation_reports_an_unmatched_printed_entry_and_does_not_invent_it():
+    from steps.detect_structure.process import detect_document_structure_with_contents
+
+    pages = _toc_doc([("1 Alpha", 2), ("2 Beta", 4), ("4 Delta", 6)],
+                     {2: ["1 Alpha"], 4: ["2 Beta"]}, page_count=6)
+    outline = [{"level": 1, "title": "1 Alpha", "page": 2, "y": 80.0},
+               {"level": 1, "title": "2 Beta", "page": 4, "y": 80.0}]
+    nodes, _method, _report, problems, contents = detect_document_structure_with_contents(
+        pages, outline, len(pages))
+
+    assert not any("delta" in n.slug for n in nodes)
+    assert (problems[-1]["error_type"], problems[-1]["context"]) == (
+        "PrintedContentsEntryUnmatched", {
+            "title": "Delta", "number": "4", "level": 1, "page": 6})
+    assert contents[-1] == {
+        "title": "Delta", "number": "4", "level": 1, "source_page": 6}
