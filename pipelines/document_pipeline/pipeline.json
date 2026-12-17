@@ -19,7 +19,7 @@
     "publish_bundles"
   ],
   "input_steps": {
-    "detect_structure": "extract_pages",
+    "detect_structure": "ocr_pages",
     "extract_figures": "extract_pages",
     "clean_text": "ocr_pages",
     "extract_action_status": "clean_text",

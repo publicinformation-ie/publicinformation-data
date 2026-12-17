@@ -300,6 +300,8 @@ class Node:
     confidence: float = 0.0
     parent: object = None
     order: int = 0
+    artefact_title: bool = False
+    title_source: str = "source"
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -320,7 +322,8 @@ def _make(level, number, title, page, y, confidence) -> Node:
     title = clean_title(title)
     slug_source = f"{number} {title}" if number else title
     return Node(level=int(level), number=number, title=title, slug=slugify(slug_source),
-                start_page=int(page), start_y=round(float(y), 2), confidence=confidence)
+                start_page=int(page), start_y=round(float(y), 2), confidence=confidence,
+                artefact_title=is_artefact_title(title, number), title_source="source")
 
 
 # A short uppercase code and a pipe (`RE | Research and Innovation`, `RE |Research`):
@@ -372,6 +375,34 @@ def clean_title(text) -> str:
     t = _CONTROL_RE.sub(" ", str(text))
     t = re.sub(r"\s+", " ", t).strip()
     return _LEADING_FRAGMENT_RE.sub("", t).strip()
+
+
+_ARTEFACT_DATE_PREFIX_RE = re.compile(r"^\d{6}(\d{2})?[\s_-]", re.IGNORECASE)
+_ARTEFACT_BARE_RE = re.compile(
+    r"^(draft|final|copy|untitled|document|new document)\s*\d*$", re.IGNORECASE)
+_ARTEFACT_VERSION_RE = re.compile(
+    r"(?:[\s_-]v\d+(?:\.\d+)*|[\s_-](?:final|draft)(?:_cór)?\s*\d*)$", re.IGNORECASE)
+_ARTEFACT_FILENAME_RE = re.compile(
+    r"\w_\w|\.(?:pdf|docx?|indd|pptx?|xlsx?)$|\bfor (?:web|website|print)\b",
+    re.IGNORECASE)
+
+
+def is_artefact_title(title, number=None) -> bool:
+    """True when a heading title is an authoring-tool artefact rather than a
+    real heading: a date-code prefix (`260707 Front Cover`), a bare draft or
+    placeholder (`DRAFT 1`, `Untitled`), a trailing version or proofing suffix
+    (`… v3`, `… DRAFT_cór v2`), or a file-name shape (`Report_for website`,
+    `Report.pdf`). A numbered heading is never an artefact. Fixed patterns, not
+    a score, so every decision can be explained (design D1)."""
+    if number:
+        return False
+    t = re.sub(r"\s+", " ", str(title or "")).strip()
+    if not t:
+        return False
+    return bool(_ARTEFACT_DATE_PREFIX_RE.match(t)
+                or _ARTEFACT_BARE_RE.match(t)
+                or _ARTEFACT_VERSION_RE.search(t)
+                or _ARTEFACT_FILENAME_RE.search(t))
 
 
 def is_heading_candidate(title) -> bool:
@@ -564,6 +595,39 @@ def _can_merge_outline(first: dict, second: dict, by_page: dict) -> bool:
     page_no = int(first.get("page", 1))
     want = normalize_heading_text(f"{first_title} {second_title}")
     return _find_title_line(page_no, by_page.get(page_no), want, set()) is not None
+
+
+def _outline_entry_is_artefact(entry: dict) -> bool:
+    number, title = _split_outline_title(entry.get("title", ""))
+    return is_artefact_title(title, number)
+
+
+def skip_artefact_outline_levels(outline: list):
+    """Drop shallowest outline levels made only of authoring-tool artefacts.
+
+    The publisher merges separately authored files, and their file names become
+    the outline's top levels (`260707 Front Cover v2`, `DRAFT 1`). If every
+    entry at the shallowest remaining level is an artefact title, the level is
+    removed and the levels below move up; the loop repeats. A mixed level is
+    kept, and only its artefact entries stay flagged. Returns (outline, skipped).
+    """
+    entries = list(outline or [])
+    skipped = False
+    while entries:
+        levels = sorted({int(entry.get("level", 1)) for entry in entries})
+        shallowest = levels[0]
+        at_level = [e for e in entries if int(e.get("level", 1)) == shallowest]
+        if not all(_outline_entry_is_artefact(entry) for entry in at_level):
+            break
+        skipped = True
+        rest = [e for e in entries if int(e.get("level", 1)) != shallowest]
+        if not rest:
+            entries = []
+            break
+        mapping = {level: index + 1 for index, level in enumerate(levels[1:])}
+        entries = [{**entry, "level": mapping[int(entry.get("level", 1))]}
+                   for entry in rest]
+    return entries, skipped
 
 
 def from_outline(outline: list) -> list:
@@ -1720,22 +1784,220 @@ def detect_structure(pages: list, outline=None, page_count=None):
     return assign_page_ranges(nodes, total), method, toc_report
 
 
-def detect_document_structure(pages: list, raw_outline, page_count=None):
-    """The one detection entry point, shared by `process()` and the accuracy eval.
+def _strip_chapter_label(title) -> str:
+    """`Chapter 1 – Introduction` -> `Introduction`, for comparison only."""
+    match = _CHAPTER_LABEL_RE.match(str(title or "").strip())
+    if match and match.group(2).strip():
+        return match.group(2).strip()
+    return str(title or "")
 
-    Prepares the outline exactly as production does (drops `_Hlk` bookmarks and
-    other non-headings, then moves each entry to the page where its heading is
-    printed) and runs the cascade. Returns `(nodes, method, toc_report, problems)`;
-    `problems` are the outline and TOC error dicts `process()` writes to
-    `errors.json` (`error_type`, `error_message`, `context`, no `doc_slug`).
-    Keeping this in one place stops the eval scoring a tree production never writes.
-    """
+
+def _match_title_score(entry_title, node_title) -> int:
+    """0 no match, 1 match ignoring a trailing parenthetical abbreviation
+    (`… Forestry` vs `… Forestry (LULUCF)`), 2 exact normalized title match.
+    A node title wrapped in a `Chapter N` label matches its printed title."""
+    a = normalize_heading_text(str(entry_title or "").replace("|", " "))
+    if not a:
+        return 0
+    for candidate in (node_title, _strip_chapter_label(node_title)):
+        b = normalize_heading_text(str(candidate or "").replace("|", " "))
+        if not b:
+            continue
+        if a == b:
+            return 2
+        strip = lambda t: re.sub(r"\s*\([^()]*\)\s*$", "", t).strip()
+        sa, sb = strip(a), strip(b)
+        if sa and sa == sb:
+            return 1
+    return 0
+
+
+def _infer_printed_page_offset(entries: list, nodes: list) -> int:
+    """Most common difference between a node's PDF start page and its printed
+    page, for entries whose title matches a node. Printed page numbers often
+    exclude roman front matter (`sustainable-mobility-policy`: PDF page = printed
+    page + 2); the CAP reports count from the cover (offset 0)."""
+    deltas = Counter()
+    for entry in entries:
+        if entry.get("furniture"):
+            continue
+        printed_page = entry.get("printed_page")
+        if not (isinstance(printed_page, int) and not isinstance(printed_page, bool)):
+            continue
+        for node in nodes:
+            if _match_title_score(entry.get("title"), node.title) > 0:
+                deltas[node.start_page - printed_page] += 1
+    if not deltas:
+        return 0
+    return max(deltas.items(), key=lambda item: (item[1], -abs(item[0])))[0]
+
+
+def _find_heading_in_range(pages, start_page, end_page, title, running, body,
+                           toc_pages=frozenset()):
+    """Find a body heading matching `title` on pages start_page..end_page
+    (inclusive), never on a contents page. Returns the best scoring occurrence
+    dict, or None."""
+    range_pages = [p for p in pages
+                   if start_page <= int(p.get("number", 0)) <= end_page]
+    if not range_pages:
+        return None
+    index = build_occurrence_index(range_pages, set(toc_pages), running, body)
+    occurrences = [occ for occ in find_occurrences(index, title)
+                   if not _below_score_floor(occ, body)]
+    if not occurrences:
+        return None
+    return max(occurrences, key=lambda o: (score_occurrence(o, body), -o["page"], -o["y0"]))
+
+
+def reconcile_with_printed_contents(nodes: list, entries: list, pages: list,
+                                    page_count: int, toc_pages=frozenset()):
+    """Reconcile a detected tree with the document's printed contents list
+    (design D3). Mutates the nodes' title/number/level in place where a printed
+    entry matches by page and normalized title, promotes a matched top-level
+    entry to level 1, and adds a missing printed numbered chapter only when a
+    matching body heading exists in its printed page range. Returns
+    `(nodes, problems)`; unmatched printed entries are reported, never
+    invented. `printed_contents` is derived from `entries` by the caller."""
+    problems = []
+    if not entries:
+        return nodes, problems
+    body = body_size(pages)
+    running = running_header_texts(pages)
+    claimed = set()
+    matched = set()
+    # Printed page numbers usually match the PDF page, but some documents
+    # number from the cover (offset 0) and others count roman front matter
+    # (offset 2-3). A small tolerance lets a title match the nearest page
+    # without letting a distant repeated title ('Introduction') claim a node.
+    page_tolerance = 3
+    numbered_top = [entry for entry in entries
+                    if int(entry.get("level") or 1) == 1 and entry.get("number")
+                    and isinstance(entry.get("x0"), (int, float))]
+    top_pool = numbered_top or [entry for entry in entries
+                                if int(entry.get("level") or 1) == 1
+                                and isinstance(entry.get("x0"), (int, float))]
+    top_x0s = Counter(round(entry["x0"], 1) for entry in top_pool)
+    top_x0 = top_x0s.most_common(1)[0][0] if top_x0s else None
+
+    # Rule 1 and 2: match printed entries to nodes by page and title; the
+    # printed title, number and level replace the detection's.
+    for entry_index, entry in enumerate(entries):
+        if entry.get("furniture"):
+            continue
+        printed_page = entry.get("printed_page")
+        page_int = (printed_page if isinstance(printed_page, int)
+                    and not isinstance(printed_page, bool) else None)
+        candidates = []
+        for node_index, node in enumerate(nodes):
+            if node_index in claimed:
+                continue
+            if page_int is not None and abs(node.start_page - page_int) > page_tolerance:
+                continue
+            score = _match_title_score(entry.get("title"), node.title)
+            if score == 0:
+                continue
+            if page_int is None and score < 2:
+                continue
+            number_eq = (entry.get("number") is not None and node.number is not None
+                         and str(entry.get("number")) == str(node.number))
+            distance = abs(node.start_page - page_int) if page_int is not None else 0
+            candidates.append((score, number_eq, -distance, -node_index, node_index))
+        if page_int is None and len(candidates) != 1:
+            continue
+        if not candidates:
+            continue
+        best_index = max(candidates)[-1]
+        node = nodes[best_index]
+        node.title = clean_title(entry.get("title")) or node.title
+        node.number = entry.get("number")
+        node.artefact_title = is_artefact_title(node.title, node.number)
+        printed_level = int(entry.get("level") or 1)
+        # A printed top-level entry promotes a nested node. Do not demote an
+        # existing chapter from level 1: that would re-cut chapters the printed
+        # contents already agrees with, and move unrelated section URLs.
+        # An unnumbered line whose indent is deeper than the top-level column
+        # is a subsection the parser mis-levelled (`_infer_levels` numbering
+        # fallback gives unnumbered lines level 1); it does not promote.
+        indented = (entry.get("number") is None and printed_level == 1
+                    and top_x0 is not None and isinstance(entry.get("x0"), (int, float))
+                    and entry["x0"] > top_x0 + 8)
+        if not indented and (printed_level == 1 or node.level > 1):
+            node.level = printed_level
+        claimed.add(best_index)
+        matched.add(entry_index)
+
+    # Rule 3: a printed numbered chapter missing from the tree is added only
+    # when its heading is printed in the body within its printed page range.
+    for entry_index, entry in enumerate(entries):
+        if entry_index in matched or entry.get("furniture"):
+            continue
+        number = entry.get("number")
+        if int(entry.get("level") or 1) != 1 or not number:
+            continue
+        printed_page = entry.get("printed_page")
+        if not (isinstance(printed_page, int) and not isinstance(printed_page, bool)):
+            continue
+        start = printed_page
+        end = int(page_count or len(pages) or start)
+        for following in entries[entry_index + 1:]:
+            if following.get("furniture"):
+                continue
+            other_page = following.get("printed_page")
+            if (int(following.get("level") or 1) <= 1
+                    and isinstance(other_page, int) and not isinstance(other_page, bool)
+                    and other_page > start):
+                end = other_page - 1
+                break
+        end = max(start, min(end, int(page_count or len(pages) or start)))
+        occurrence = _find_heading_in_range(
+            pages, start, min(end, start + page_tolerance), entry.get("title"),
+            running, body, toc_pages)
+        if occurrence is None:
+            continue
+        # A node already starting on the heading's page means the chapter is
+        # represented (possibly under a different title); never add a duplicate.
+        if any(other.start_page == occurrence["page"] for other in nodes):
+            continue
+        nodes.append(_make(1, number, entry.get("title"), occurrence["page"],
+                           occurrence["y0"], CONFIDENCE["toc"]))
+        matched.add(entry_index)
+
+    # Rule 4: every printed entry left unmatched is reported.
+    for entry_index, entry in enumerate(entries):
+        if entry_index in matched or entry.get("furniture"):
+            continue
+        problems.append(_error(
+            "PrintedContentsEntryUnmatched",
+            f"Printed contents entry {entry.get('title')!r} (page {entry.get('printed_page')}) "
+            "matched no node and no body heading was found in its page range.",
+            {"title": entry.get("title"), "page": entry.get("printed_page"),
+             "number": entry.get("number"), "level": entry.get("level")}))
+    return nodes, problems
+
+
+def printed_contents_from_entries(entries: list) -> list:
+    """The published `printed_contents` shape (contract §4): each printed line
+    with `title`, `number`, `level` and `source_page`."""
+    return [{
+        "title": entry.get("title"),
+        "number": entry.get("number"),
+        "level": int(entry.get("level") or 1),
+        "source_page": entry.get("printed_page"),
+    } for entry in entries or []]
+
+
+def detect_document_structure_with_contents(pages: list, raw_outline, page_count=None):
+    """`detect_document_structure` plus the parsed printed contents list and the
+    reconciled tree (design D3). Returns `(nodes, method, toc_report, problems,
+    printed_contents)`."""
     outline, problems = filter_outline(raw_outline)
     outline, _merged = merge_wrapped_outline_entries(outline, pages)
     outline, unresolved = resolve_outline_positions(outline, pages)
     problems = list(problems) + list(unresolved)
-    if outline and not outline_is_plausible(outline):
-        shallowest = min(int(entry.get("level", 1)) for entry in outline)
+    outline, skipped = skip_artefact_outline_levels(outline)
+    if (outline or skipped) and not outline_is_plausible(outline):
+        shallowest = (min(int(entry.get("level", 1)) for entry in outline)
+                      if outline else None)
         problems.append({
             "error_type": "OutlineNotUsed",
             "error_message": ("The PDF outline was not used as chapter evidence: it has fewer than "
@@ -1748,6 +2010,47 @@ def detect_document_structure(pages: list, raw_outline, page_count=None):
     nodes, method, toc_report = detect_structure(pages, outline, page_count)
     if toc_report is not None:
         problems += list(toc_report.get("errors", []))
+
+    parsed_toc = parse_toc(pages, body_size(pages)) if pages else ([], [], "none", {})
+    entries = parsed_toc[0] if pages else []
+    toc_pages = set(parsed_toc[1]) if pages else set()
+    printed_contents = printed_contents_from_entries(entries)
+    if entries:
+        total = int(page_count or len(pages))
+        old_orders = {id(node): node.order for node in nodes}
+        nodes, reconciled_problems = reconcile_with_printed_contents(
+            nodes, entries, pages, total, toc_pages)
+        problems += reconciled_problems
+        nodes = dedupe_slugs(_in_document_order(nodes))
+        nodes = assign_hierarchy(nodes)
+        # D4: positional `order` stays as the tree assigned it; only nodes
+        # added by reconciliation take the order hierarchy gave them.
+        used = {order for node_id, order in old_orders.items()
+                if any(id(n) == node_id for n in nodes)}
+        for node in nodes:
+            if id(node) in old_orders:
+                node.order = old_orders[id(node)]
+        for node in sorted((n for n in nodes if id(n) not in old_orders),
+                           key=lambda n: (n.start_page, n.start_y, n.level)):
+            while node.order in used:
+                node.order += 1
+            used.add(node.order)
+        nodes = assign_page_ranges(nodes, total)
+    return nodes, method, toc_report, problems, printed_contents
+
+
+def detect_document_structure(pages: list, raw_outline, page_count=None):
+    """The one detection entry point, shared by `process()` and the accuracy eval.
+
+    Prepares the outline exactly as production does (drops `_Hlk` bookmarks and
+    other non-headings, then moves each entry to the page where its heading is
+    printed) and runs the cascade. Returns `(nodes, method, toc_report, problems)`;
+    `problems` are the outline and TOC error dicts `process()` writes to
+    `errors.json` (`error_type`, `error_message`, `context`, no `doc_slug`).
+    Keeping this in one place stops the eval scoring a tree production never writes.
+    """
+    nodes, method, toc_report, problems, _contents = detect_document_structure_with_contents(
+        pages, raw_outline, page_count)
     return nodes, method, toc_report, problems
 
 
@@ -1810,6 +2113,10 @@ def merge_overrides(nodes: list, patches: list, page_count=None):
             continue
         values = {k: v for k, v in patch.items() if k != "slug"}
         indexed[slug] = replace(indexed[slug], **values)
+        if "title" in values:
+            # An override title is curated, so it is never an artefact title.
+            indexed[slug] = replace(indexed[slug], title_source="override",
+                                     artefact_title=False)
         applied[slug] = values
 
     merged = list(indexed.values())
@@ -1877,8 +2184,9 @@ def process(upstream_records, pages_base_dir, step_dir, writer, doc_slug=None,
 
         pages = load_pages(pages_base_dir, record)
         page_count = int(record.get("page_count") or len(pages))
-        nodes, method, toc_report, problems = detect_document_structure(
-            pages, record.get("outline"), page_count)
+        nodes, method, toc_report, problems, printed_contents = (
+            detect_document_structure_with_contents(
+                pages, record.get("outline"), page_count))
         for problem in problems:
             append_error(step_dir, {
                 "step": STEP_NAME,
@@ -1937,6 +2245,7 @@ def process(upstream_records, pages_base_dir, step_dir, writer, doc_slug=None,
             "overridden": overridden,
             "page_count": page_count,
             "nodes": [node.to_dict() for node in nodes],
+            "printed_contents": printed_contents,
         }
         if toc_report is not None:
             record_out["toc_entry_count"] = toc_report["entry_count"]

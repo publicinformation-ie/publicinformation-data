@@ -147,7 +147,7 @@ def fixture_run(tmp_path_factory):
            "PYTHONPATH": f"{pipeline_copy}{os.pathsep}{REPO_ROOT / 'src'}"}
 
     prev_out = None
-    input_steps = {"detect_structure": "extract_pages", "extract_figures": "extract_pages",
+    input_steps = {"detect_structure": "ocr_pages", "extract_figures": "extract_pages",
                    "clean_text": "ocr_pages",
                    "assemble_sections": "clean_text", "convert_pdfs": "fetch_pdfs",
                    "detect_graphic_pages": "extract_pages",
@@ -204,7 +204,7 @@ def test_all_chain_steps_exit_zero(fixture_run):
 def test_index_json_lists_the_fixture_document_with_its_page_count(fixture_run):
     public_root = _public_root(fixture_run)
     index = json.loads((public_root / "index.json").read_text(encoding="utf-8"))
-    assert index["version"] == "3.2.0"
+    assert index["version"] == "3.3.0"
     assert index["failed"] == []
     (entry,) = [d for d in index["documents"] if d["doc_slug"] == DOC_SLUG]
     assert entry["page_count"] == 4
