@@ -22,12 +22,12 @@ concepts:
   - notation: UnrecognizedRequesterType
     label: "Unrecognized requester type"
     status: active
-    definition: "The requester cell held text that the pipeline's requester-type map does not recognise; the raw text is kept in the entry's raw_value and `requester_type` carries no canonical value."
+    definition: "The requester cell held text that the pipeline's requester-type map does not recognise; the raw text is kept in the entry's raw_value and also stays in `requester_type`, which then holds a value that is not a canonical requester type."
     scope_note: "Occurs on the field requester_type."
   - notation: UnrecognizedDecisionStatus
     label: "Unrecognized decision status"
     status: active
-    definition: "The decision cell held text that the pipeline's status map does not recognise; the raw text is kept in the entry's raw_value and `decision_status` carries no canonical value."
+    definition: "The decision cell held text that the pipeline's status map does not recognise; the raw text is kept in the entry's raw_value and also stays in `decision_status`, which then holds a value that is not a canonical decision status."
     scope_note: "Occurs on the field decision_status."
   - notation: UnparseableDate
     label: "Unparseable date"
