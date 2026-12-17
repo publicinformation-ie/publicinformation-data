@@ -8,4 +8,4 @@ For this reason it is recommended that all dedicated cycle facilities, with the 
 
 For cycle lanes at carriageway level through junctions, the red colour should be provided using High Friction Surfacing with approved PrTrait in Accordance with Road Pavements – Bituminous Materials (CC-SPW-00900). Where cycle tracks are raised across side roads, and at entrances with higher traffic flows e.g. entrances to garages and retail/business parks, the same recommendations apply. In high traffic flow locations this may need replacing every 5 years to maintain impact.
 
-**»** **Legibility** – the more that a consistent surface colour is applied, the greater the level of understanding and appreciation will be for its purposes from all user groups.
+**» Legibility** – the more that a consistent surface colour is applied, the greater the level of understanding and appreciation will be for its purposes from all user groups.

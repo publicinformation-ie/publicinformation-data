@@ -3,15 +3,15 @@
 ![](assets/p008-f01.webp)
 ![](assets/p008-f02.webp)
 
-## **New Routes - Phase 1.1 BusConnects**
+## New Routes - Phase 1.1 BusConnects
 
 Phase 1.1 of BusConnects Cork is the first stage of the BusConnects Cork network redesign, introducing new and enhanced bus services, improved frequencies and expanded coverage to communities including Upper Glanmire, Glenville, and Blarney Business Park and a frequent Orbital service between Blackpool and CUH via Hollyhill.
 
-## **Enhanced Route 226**
+## Enhanced Route 226
 
 ## New Route 262
 
-## **New Route 247**
+## New Route 247
 
 Midleton — Ballymacoda
 
@@ -19,11 +19,11 @@ Kinsale — Airport — Cork
 
 Bandon — Waterfall — West Cork City
 
-## **Enhanced Route 320**
+## Enhanced Route 320
 
-## **New Route 256**
+## New Route 256
 
-## **New Route 267**
+## New Route 267
 
 Charleville — Limerick Increased frequency
 
@@ -33,7 +33,7 @@ Dunmanway — Courtmacsherry
 
 ## Enhanced Route 266a/266b
 
-## **Enhanced Route 233**
+## Enhanced Route 233
 
 ## New Route 515
 
@@ -43,11 +43,11 @@ Killarnev - Mallow
 
 Baltimore — Castletownsend Increased frequency
 
-## **Enhanced Route 232**
+## Enhanced Route 232
 
-## **Enhanced Route 243**
+## Enhanced Route 243
 
-## **Enhanced Route 522**
+## Enhanced Route 522
 
 Castletownbere — Kilcrohane Evening service
 
@@ -55,11 +55,11 @@ Newmarket — Cork Improved coverage
 
 Charleville — Mallow Additional evening services
 
-## **Enhanced Route 529**
+## Enhanced Route 529
 
-## **Enhanced Route 523**
+## Enhanced Route 523
 
-## **Rail Enhancement**
+## Rail Enhancement
 
 Michelstown — Clondulane
 Extension and improved hours
@@ -71,9 +71,9 @@ Dublin — Cork/ Limerick New evening rail service
 
 ## What has recently been delivered?
 
-## **New TFI Local Link Routes**
+## New TFI Local Link Routes
 
-## **Enhanced TFI Local Link Routes**
+## Enhanced TFI Local Link Routes
 
 Route 263: Dursey - Kilcrohane (2025)
 
@@ -87,7 +87,7 @@ Route 266: Baltimore - Union Hall/Castletownsend (2024)
 
 Route 282: Kenmare - Castletownbere (2024)
 
-## **Enhanced Bus Éireann Routes**
+## Enhanced Bus Éireann Routes
 
 Route 265: Skibbereen - Mizen Head (2024)
 
@@ -119,7 +119,7 @@ Route 328: Limerick - Mitchelstown (2022)
 
 Route 31: Parnell Place - Knockraha (2025)
 
-## **Rail Enhancements**
+## Rail Enhancements
 
 Dublin - Cork: New early morning service (2025) Cork Commuter Rail: Enhanced frequency (2023)
 

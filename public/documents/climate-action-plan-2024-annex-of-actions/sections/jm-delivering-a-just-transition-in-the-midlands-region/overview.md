@@ -4,7 +4,7 @@
 
 **Theme: Delivering a Just Transition in the Midlands Region**
 
-### **Measures: Tailored Funding Interventions**
+### Measures: Tailored Funding Interventions
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16,9 +16,7 @@
 | JM/24/4 | Support the restoration and rehabilitation of degraded peatlands | Identify interventions to support the restoration and rehabilitation of degraded peatland sites including fens, raised and blanket bogs and other wetland types | Engagement with stakeholders to support preparation of restoration and rehabilitation plans | Q4 2024 | NPWS | Landowners, farmers, SMEs, Local community development groups, amenity users, former peat communities |
 | JM/24/5 | Support research, knowledge transfer and monitoring activities on rewetting measures for farmed peat soils through the Midlands Carbon Catchment Study | Midlands Carbon Catchment Study consortium appointment process | Consortium appointed to deliver on the objectives of the MCCS | Q4 2024 | DAFM | Landowners, farmers |
 | JM/24/6 | Support regeneration, repurposing and sustainable development of walking and cycling tracks and trails, and waterways | Design, ensure regulatory compliance and implement schemes | Completion of the 'development phase' across a number of potential locations and submission of applications for evaluations for the delivery phase of trails | Q4 2024 | Fáilte Ireland (Reporting lead: DTCAGSM) | DECC, EMRA, DTCAGSM |
-
 | JM/24/7 | Support decarbonisation of public local bus routes | Identification of new electric charging infrastructure in key location(s) in the Territory for the provision of new electric buses | Assessment of potential routes, buses and charging locations to determine the optimal arrangement for decarbonisation | Q4 2024 | D/Transport, NTA | Bus operators, transport users, former peat communities |
-| --- | --- | --- | --- | --- | --- | --- |
 | JM/24/8 | Support decarbonisation of fleet for private bus operators | Provide supports for the decarbonisation of private bus fleets in the EUJTF territory to move to electric vehicles | Engage with private bus operators in the provision of expert advice and potential supports for specific aspects of electrification | Q4 2024 | D/Transport, NTA | Owners and operators of private bus services, former peat communities and transport users |
 | JM/24/9 | Provide publicly accessible vehicle charge point infrastructure at community facilities in the region | Provide the infrastructure works (civil and electrical work) and the installation of the electric vehicle charging points at selected locations | Community facility sites approved for infrastructure works and installation of charge point infrastructure | Q4 2024 | D/Transport, ZEVI | Owners, operators and users of community buildings |
 

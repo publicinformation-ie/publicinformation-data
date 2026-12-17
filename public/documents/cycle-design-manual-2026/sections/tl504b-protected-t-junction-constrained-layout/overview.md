@@ -10,7 +10,7 @@
 
 ![](assets/p267-f01.webp)
 
-## **TRAFFIC SIGNAL HEADS**
+## TRAFFIC SIGNAL HEADS
 
 RTS 001 Primary
 RTS 001 Secondary

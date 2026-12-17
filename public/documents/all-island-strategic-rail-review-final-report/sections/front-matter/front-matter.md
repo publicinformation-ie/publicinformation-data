@@ -4,7 +4,7 @@
 ![](assets/p001-f02.webp)
 ![](assets/p001-f03.webp)
 
-**Department of Transport** **and Department for Infrastructure**
+**Department of Transport and Department for Infrastructure**
 
 ## All-Island Strategic Rail Review
 
@@ -18,7 +18,7 @@ Final Report
 ![](assets/p003-f02.webp)
 ![](assets/p003-f03.webp)
 
-### **Department of Transport and Department** **for** **Infrastructure**
+### Department of Transport and Department for Infrastructure
 
 ## All-Island Strategic Rail Review
 

@@ -18,7 +18,7 @@ Tll analysis indicated speeding in this area was cause for concern and safety ri
 
 ![](assets/p038-f02.webp)
 
-### 5.2.2 Asset Management & Network Operations
+## 5.2.2 Asset Management & Network Operations
 
 A key priority for TII is to maintain the existing National Roads network to a robust and safe standard. Essential maintenance at the optimal time will reduce safety risks and the overall cost. A significant percentage of National Roads annual expenditure will relate to the maintenance, protection, and renewal of existing national roads.
 
@@ -26,9 +26,9 @@ Strategies to prioritise protection and renewal were successfully implemented fo
 
 TII is investing in increased development and deployment of smart infrastructure, to improve road capacity, safety, efficiency, and performance. Emerging and mature technologies include C-ITS, variable speed limits, connected maintenance sensors, and weigh-in-motion technology. Integration of transport and smart infrastructure will also require telecommunication improvements to gain benefits from digitalisation and support decarbonisation.
 
-### **Project** **showcase-** **Dynamic** **Traffic** **Management** **Enhancing** **Motorway** **Operation** **Services**
+### Project showcase- Dynamic Traffic Management Enhancing Motorway Operation Services
 
-### **Project** **showcase-** **C-ITS** **Cooperative** **Intelligent** **Transport** **Systems** **pilot**
+### Project showcase- C-ITS Cooperative Intelligent Transport Systems pilot
 
 ![](assets/p039-f01.webp)
 
@@ -54,7 +54,7 @@ A national Cooperative Intelligent Transportation System (C-ITS) pilot project, 
 
 ![](assets/p040-f01.webp)
 
-### **5.2.3 Resilience** **&** **Climate** **Adaptation**
+## 5.2.3 Resilience & Climate Adaptation
 
 There is a need to ensure the road network is resilient to the effects of climate change, identified as a strategic issue for the National Road network and therefore a new portfolio theme in TII's scope of work.
 
@@ -62,7 +62,7 @@ TII is updating its 'Strategy for Adapting to Climate Change on Ireland's Light 
 
 TII is continually maintaining and renewing road pavements and road assets such as signage, crash barriers and noise barriers. Adaptation to climate change is included in drainage designs by strengthening bridges and raising of roads, allowing for future increases in rainfall intensities and volumes, preventing roads becoming impassable after heavy rainfall.
 
-### **National** **Roads** **Operational** **Continuity** **during** **Storm** **Emma** **(2018)**
+### National Roads Operational Continuity during Storm Emma (2018)
 
 ![National Motorway covered in snow](assets/p040-f02.webp)
 

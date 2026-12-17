@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-10
 **Status:** Authoritative. Both repos plan against this file. Current contract
-version: **3.3.0** (2026-12-17). Earlier versions are in section 8.
+version: **3.4.0** (2026-12-17). Earlier versions are in section 8.
 **Producer:** `publicinformation-data`, `pipelines/document_pipeline/steps/publish_bundles/`
 **Consumer:** `publicinformation-web`, a new `scripts/seed/documents.ts` stage
 
@@ -70,7 +70,7 @@ fail to build.
 
 ```json
 {
-  "version": "3.3.0",
+  "version": "3.4.0",
   "generated_at": "2026-08-10T09:14:22Z",
   "documents": [
     {
@@ -307,7 +307,7 @@ and there are no timestamps, so builds are reproducible. It carries no assets.
   "doc_slug": "gda-transport-strategy-2022-2042",
   "title": "Greater Dublin Area Transport Strategy 2022–2042",
   "page_count": 412,
-  "contract_version": "3.3.0",
+  "contract_version": "3.4.0",
   "printed_contents": [
     {"title": "Foreword", "number": null, "level": 1, "source_page": 8},
     {"title": "The Critical Nature of the Challenge", "number": "1", "level": 1, "source_page": 23}
@@ -346,7 +346,7 @@ and there are no timestamps, so builds are reproducible. It carries no assets.
 | Field | Guarantee |
 |---|---|
 | `doc_slug`, `title`, `page_count` | Same as `meta.json` and `index.json`. |
-| `contract_version` | The contract version at publish time (`3.3.0`). |
+| `contract_version` | The contract version at publish time (`3.4.0`). |
 | `printed_contents` | The parsed printed contents list, in printed order: `title`, `number` (printed heading number or null), `level` (1-based printed level) and `source_page` (printed page number, roman or null when none). Empty when the document prints no parseable contents list. |
 | chapter/section `slug`, `title`, `title_source`, `title_confidence`, `source_pages`, `word_count`, `table_word_count`, `md_file` | Equal to the same field in `meta.json`, in the same order. Chapters add `number`; sections add `md_file`; chapters also nest `sections`. |
 | chapter and section `action_count`, `action_count_by_theme` | Null when the document has no `actions.json`. When it does, the section count is the number of rows whose `chapter_slug`/`section_slug` name it, and `action_count_by_theme` maps sector code (from `cap-sectors`) to count for the same rows (null sectors are not themed). A chapter sums its sections; rows with null slugs count in no chapter. |
@@ -405,7 +405,7 @@ only as the first child of its `table`; a same-page paragraph beginning
 |---|---|---|
 | `colspan`, `rowspan`, `scope` | `th`, `td` (`scope` on `th`) | Table structure. |
 | `src`, `alt` | `img` | `src` is always bundle-relative `assets/<asset-id>.webp`. |
-| `data-page` | top-level block elements | 1-based source page of the block. |
+| `data-page` | top-level block elements, and `tr` | 1-based source page of the block. On a `tr` it appears only when the row comes from a different page than its table (a table that a page break split and that was joined). Absent means the row is on the table's page. |
 | `data-ocr` | block elements | Exactly one form, `data-ocr="true"` (no bare attribute), on blocks whose text was machine-read (OCR). |
 
 Anything else — `<script>`, `style` and `class` attributes, links (`<a>`),
@@ -442,6 +442,26 @@ unchanged structure tree are identical.
 a cell spanning two columns is `<td colspan="2">`. In 1.x such tables were demoted
 to a `kind: "table"` image; in 2.0.0 they are not images. `t` assets are used only
 where a table cannot be represented as a table.
+
+**Joined tables.** A table that a page break split is published as one table. The
+table's `data-page` is the page of its first part. A row from a later page carries
+its own `<tr data-page="N">`, so a consumer can still cite the right PDF page for
+each row. Footnotes that sat between the parts follow the joined table.
+
+**Text alternatives.** A diagram that has no readable text can have a curated text
+alternative: a `<table data-page="N">` with a `<caption>`, a `<thead>` of
+`th scope="col"` and the rows, placed right after the page's last image. The first
+image of the page has the caption as `alt`; the other image parts keep `alt=""`.
+Cells use the document's own wording, and an empty cell means the document does not
+say.
+
+**Status as text.** Where a document declares a glyph map, a status glyph in a
+table cell or in running text is published as bracketed text (for example
+`[Delivered]`). A glyph with no mapping is left as it was.
+
+**Infographic subset.** Where a document states that an infographic shows a subset
+of actions, the statement (and its count) is published as a paragraph after the
+image, and the image `alt` includes the statement.
 
 **Images.** `src` is bundle-relative `assets/<asset-id>.webp`. The `assets` list
 in `meta.json` is the authoritative index of what a section references; the web
@@ -507,6 +527,9 @@ the same `bundle_sha256`.
   presentation only.
 - `full.md` keeps its 1.x URL. It is **derived** from `full.html` by a pinned
   HTML-to-Markdown converter, not authored separately, and `llms.txt` says so.
+  Since 3.4.0 it keeps `<sup>` and `<sub>` as inline HTML (for example
+  `MtCO2eq.<sup>25</sup>`) because Markdown has no superscript. No other inline
+  HTML appears in it.
   Its structure follows 1.x conventions (ATX headings, pipe tables where
   rectangular), but the HTML is the source of truth and a table that cannot be
   expressed in Markdown may degrade there.
@@ -621,6 +644,17 @@ OCR models are in scope: they are pinned and recorded in `meta.json` (section 4)
 
 Version history:
 
+- 3.4.0 (2026-12-17) — **non-breaking.** Text and table repairs in the section
+  HTML. `<tr>` may carry `data-page` when a joined table has rows from a later
+  page. Footnote markers are `<sup>` (including those fused to words in 3.3.0
+  bundles), hyphens broken at line ends are restored, empty table rows and
+  overhanging cells are removed, tables split by a page break are joined, wrapped
+  action rows are merged, and heading levels follow the printed numbering.
+  Curated text-alternative tables, status text and infographic subset
+  captions can appear where a document declares them. `full.md` keeps `<sup>` and
+  `<sub>` as inline HTML. Layout, members, section format and slugs are unchanged.
+  `index.json` `version` is `"3.4.0"`; `bundle_sha256` changes for every bundle
+  whose text changed.
 - 3.3.0 (2026-12-17) — **non-breaking.** `toc.json` joins the bundle and loose
   files; loose per-section Markdown is published at `md_file`; `meta.json`
   gains chapter `number`/`title_source`/`title_confidence`/`word_count`/
@@ -732,6 +766,19 @@ publish commit.
 - In loose/bundled `full.html` the embedded CSS is now `style.css` plus one
   trailing page-frame `body` rule; treat the first rules as the bundle
   stylesheet.
+
+**Migration notes for consumers (3.3.0 to 3.4.0)**
+
+- Accept `version` `"3.4.0"` (any 3.x check already passes). Ignore a `data-page`
+  attribute on `tr` if you do not use it; when you do, a row without it is on the
+  table's page.
+- Render inline `<sup>` and `<sub>` in `full.md`, or strip them if your Markdown
+  renderer cannot show raw HTML.
+- A table can now stand in for a diagram (first image `alt` equals its caption),
+  and a cell can hold bracketed status text such as `[Delivered]`. Both are
+  ordinary HTML: no new element or attribute.
+- Word counts change slightly (joined rows lose separators and empty rows go).
+  Section slugs do not change.
 
 **Migration notes for consumers (3.2.0 to 3.3.0)**
 

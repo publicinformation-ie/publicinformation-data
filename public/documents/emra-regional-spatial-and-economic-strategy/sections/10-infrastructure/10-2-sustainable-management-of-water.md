@@ -1,6 +1,6 @@
 # Sustainable Management of Water
 
-## **Regional Context**
+## Regional Context
 
 With finite resources and an emphasis on environmental compliance and network upgrades, future investment in water services to accommodate growth will need to be focused. In this context balanced growth that supports the efficient and effective use of existing infrastructure will be a key consideration in ensuring the sustainable social and economic growth of Ireland into the future. The quantum, location and distribution of planned development must have regard to the capacity of public water services and seek to make efficient use of and maximise the capacity of existing and planned water services infrastructure.
 
@@ -14,7 +14,7 @@ Water supply for the wider Dublin area is at critical levels of demand and to fa
 
 The development of a new rural settlement investment approach, coordinating Irish Water, local authority, developer and community led solutions to ensuring that sustainable water services solutions are progressively implemented should be encouraged. Irish Water's National Water Resources Plan is due to be prepared and EMRA will engage fully with Irish Water in its preparation of same.
 
-## **Table 10.1: Strategic Water Services Projects**
+## Table 10.1: Strategic Water Services Projects
 
 The Water Supply Project for the Eastern and Midland Region to supply water to the Greater Dublin Area and other communities in the Eastern and Midlands Region
 
@@ -28,9 +28,9 @@ The Rural Water Programme
 
 ![](assets/p220-f01.webp)
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Water Supply**
+## Water Supply
 
 RPO 10.1: Local authorities shall include proposals in development plans to ensure the efficient and sustainable use and development of water resources and water services infrastructure in order to manage and conserve water resources in a manner that supports a healthy society, economic development requirements and a cleaner environment
 
@@ -50,15 +50,15 @@ RPO 10.4: Support Irish Water and the relevant local authorities in the Region t
 
 RPO 10.5: Work closely with Irish Water to revise the Draft Investment Plan (2020-2024) and subsequent investment plans to align the supply of water services with the settlement strategy and objectives of the EMRA Regional Spatial and Economic Strategy.
 
-## **Urban Waste Water Treatment**
+## Urban Waste Water Treatment
 
 The Greater Dublin Drainage Project aims to provide drainage infrastructure to support the continued development of the Greater Dublin Area. The project aims to provide long term sustainable wastewater drainage and treatment.
 
-The elimination of untreated discharges from settlements in the short term, while planning strategically for longterm growth and taking account of the requirements of the Urban WW Directive should underpin the approach to waste water treatment in the Region.
+The elimination of untreated discharges from settlements in the short term, while planning strategically for long-term growth and taking account of the requirements of the Urban WW Directive should underpin the approach to waste water treatment in the Region.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Waste Water Treatment**
+## Waste Water Treatment
 
 RPO 10.10: Support Irish Water and the relevant local authorities in the Region to eliminate untreated planning strategically for long term growth in tandem with Project Ireland 2040 and in increasing compliance Treatment Directive from 39% today to 90% by the
 
@@ -84,11 +84,11 @@ RPO 10.14: EMRA supports the servicing of rural villages housing in the countrys
 
 ![](assets/p222-f01.webp)
 
-## **Surface Water**
+## Surface Water
 
-## **GUIDING PRINCIPLES**
+## GUIDING PRINCIPLES
 
-Approaches to manage surface water that take account of water quantity (flooding), water quality (pollution), biodiversity (wildlife and plants) and amenity are collectively referred to as Sustainable Drainage Systems (SuDS). SuDS mimic nature and typically manage rainfall close to where it falls thereby reducing the risk of fluvial and pluvial flooding and can be regarded as a sequence of management practices, control structures and strategies designed to efficiently and sustainably drain surface water, while minimising pollution and managing the impact on water quality of local water bodies77. Flood mitigation measures also seek to mitigate adverse potential impacts of climate change such as sea level rise, more intense rainfall with wetter winters and warmer summers.
+Approaches to manage surface water that take account of water quantity (flooding), water quality (pollution), biodiversity (wildlife and plants) and amenity are collectively referred to as Sustainable Drainage Systems (SuDS). SuDS mimic nature and typically manage rainfall close to where it falls thereby reducing the risk of fluvial and pluvial flooding and can be regarded as a sequence of management practices, control structures and strategies designed to efficiently and sustainably drain surface water, while minimising pollution and managing the impact on water quality of local water bodies<sup>77</sup>. Flood mitigation measures also seek to mitigate adverse potential impacts of climate change such as sea level rise, more intense rainfall with wetter winters and warmer summers.
 
 The following Guiding Principles for SuDs shall be incorporated into development plans and LAPs:
 
@@ -99,13 +99,13 @@ The following Guiding Principles for SuDs shall be incorporated into development
 - Encourage the use of Green Roofs where expansive roofs are proposed such as industrial, apartment, civic, commercial, leisure and educational buildings, and non-porous surfacing to create safe places.
 - Seek to reduce the extent of hard surfacing and paving as well as requiring the use of sustainable drainage techniques. Where possible, consideration should be given to measures that have benefits for both WFD and flood risk management objectives, such as natural water retention measures, and also for biodiversity and potentially other objectives.
 
-SuDS can play a role in reducing and managing runoff from new developments to surface water drainage systems, reducing the impact of such developments on flood risk downstream, as well as improving water quality and contributing to local amenity.
+SuDS can play a role in reducing and managing run-off from new developments to surface water drainage systems, reducing the impact of such developments on flood risk downstream, as well as improving water quality and contributing to local amenity.
 
 The incorporation of the principle of Sustainable Urban Drainage (SuDs) in all public and private developments in urban areas is recommended as is the need for diversion of storm water from combined sewers where possible in order to overcome challenges in relation to management of surface water and its separation from foul sewage.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Surface Water**
+## Surface Water
 
 RPO 10.15: Support the relevant local authorities (and Irish Water where relevant) in the Region to improve storm water infrastructure to improve sustainable drainage and reduce the risk of flooding in the urban environment and in the development and provision at a local level of Sustainable Urban Drainage solutions.
 

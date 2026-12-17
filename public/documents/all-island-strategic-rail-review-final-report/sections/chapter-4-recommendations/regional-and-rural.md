@@ -4,20 +4,20 @@ The island of Ireland's railway network today is approximately half of its size 
 
 The Review has considered options to:
 
-- **Connect as many towns with**  **populations of 10,000 or more to**  **the rail network as possible**. These towns (including some in city regions that are out of the scope of this Review) are shown in Figure 11. A threshold of towns with a population of 10,000 was chosen as this is the threshold used by Ireland's National Planning Framework as a definition of a "large town" and is the threshold used by Northern Ireland's Statistics and Research Agency as the definition of a "medium town".
-- **Directly connect each of the**  **regions of the island of Ireland**. These were defined in the "Work Package 1: Context and Policy" Report and are shown in **Figure 11**.
+- **Connect as many towns with populations of 10,000 or more to the rail network as possible**. These towns (including some in city regions that are out of the scope of this Review) are shown in Figure 11. A threshold of towns with a population of 10,000 was chosen as this is the threshold used by Ireland's National Planning Framework as a definition of a "large town" and is the threshold used by Northern Ireland's Statistics and Research Agency as the definition of a "medium town".
+- **Directly connect each of the regions of the island of Ireland**. These were defined in the "Work Package 1: Context and Policy" Report and are shown in **Figure 11**.
 - **Improve intraregional connectivity**. There are several "missing links" within the regions that could support important inter and intra-regional journeys (also shown in **Figure 11**).
 
 railways around the mid part of the 20th century cut some rural communities off from the rail network. Additionally, **interregional connectivity is poor** in many places, especially in border areas.
 
-It is clear from responses to the initial public consultation that **there** **is**  **significant stakeholder interest in**  **restoring abandoned railways** and improving connectivity in poorly served areas of the island, particularly in the North West and South East. Public policy in both jurisdictions is increasingly recognising the need to rebalance the economy away from Dublin and Belfast to enable all parts of the island to prosper.
+It is clear from responses to the initial public consultation that **there is significant stakeholder interest in restoring abandoned railways** and improving connectivity in poorly served areas of the island, particularly in the North West and South East. Public policy in both jurisdictions is increasingly recognising the need to rebalance the economy away from Dublin and Belfast to enable all parts of the island to prosper.
 
 ![](assets/p059-f02.webp)
 ![](assets/p060-f01.webp)
 
-- Linked to the cost, **they would have a**  **significant adverse impact on the**  **natural environment**. As an example, the Review considered multiple opportunities for boosting connectivity in the North West of the island but ruled out options that would cut through the Sperrins Area of Outstanding Natural Beauty.
-- The Review's assessment of the carbon impact of some packages of interventions found that some options might generate **more carbon**  **emissions** through their construction than would be offset through attracting more people to the railway from less sustainable travel options.
-- **They do not align with local**  **planning policy**. The Review has not taken forward options to develop new railways that contradict the National Transport Authority's metropolitan strategies, Northern Ireland Executive policies, or on alignments that local authorities consider to be better suited to alternative modes.
+- Linked to the cost, **they would have a significant adverse impact on the natural environment**. As an example, the Review considered multiple opportunities for boosting connectivity in the North West of the island but ruled out options that would cut through the Sperrins Area of Outstanding Natural Beauty.
+- The Review's assessment of the carbon impact of some packages of interventions found that some options might generate **more carbon emissions** through their construction than would be offset through attracting more people to the railway from less sustainable travel options.
+- **They do not align with local planning policy**. The Review has not taken forward options to develop new railways that contradict the National Transport Authority's metropolitan strategies, Northern Ireland Executive policies, or on alignments that local authorities consider to be better suited to alternative modes.
 
 To achieve the aims outlined above, the Review examined options for reinstating former railways and building new railways across the whole island of Ireland. The Review sifted these options and grouped them into four geographical regions:
 
@@ -28,10 +28,10 @@ To achieve the aims outlined above, the Review examined options for reinstating 
 
 Short listed options were then assessed (as "packages"), costed, and appraised against the Review's Goals and Objectives. Some options were found to be unviable because:
 
-- **They would not attract enough**  **demand** (within the Review's horizon up to 2050) to justify having a regular passenger rail service. In many cases, lower cost public transport options such as buses and coaches may provide a better service than a highly infrequent rail service.
-- **They would be highly** **costly to**  **deliver**. This is especially the case for potential rail routes that cut through challenging terrain (which is common in coastal areas around the island).
+- **They would not attract enough demand** (within the Review's horizon up to 2050) to justify having a regular passenger rail service. In many cases, lower cost public transport options such as buses and coaches may provide a better service than a highly infrequent rail service.
+- **They would be highly costly to deliver**. This is especially the case for potential rail routes that cut through challenging terrain (which is common in coastal areas around the island).
 
-A full list of the options that were considered, along with rationale for why some were taken forward and why others were not, is provided in **Appendix** **B**. The options recommended for further study are discussed in more detail below.
+A full list of the options that were considered, along with rationale for why some were taken forward and why others were not, is provided in **Appendix B**. The options recommended for further study are discussed in more detail below.
 
 ![](assets/p061-f01.webp)
 ![Figure 11 Regional and rural connectivity challenges](assets/p061-f02.webp)
@@ -60,11 +60,11 @@ While many of the larger settlements along the west coast of Ireland are served 
 
 These opportunities include:
 
-- **Restoring the rail line between**  **Derry** **~ Londonderry and**  **Portadown.** This would link the large towns of Strabane, Omagh, and Dungannon to the rail network and greatly improve intercity connectivity between Derry~Londonderry and both Dublin and Belfast.
-- **Reinstating the railway** **from**  **Portadown to Armagh, Cavan,** **and**  **Mullingar.** This would reconnect many towns to the network and boost connectivity between Northern Ireland, the Midlands, and the West.
-- **Building a** **new direct line** **between**  **Lisburn and Newry,** together with a tunnel from Adelaide to the Lisburn area. This would improve journey times and deliver much needed capacity on the Belfast-Dublin route, while also providing rail services to Banbridge and Dromore.
-- **Electrifying** **much of the network**, which would contribute to decarbonisation and improve journey times on existing lines.
-- **Integrating bus and rail ticketing** **and timetabling.** This would enable people in areas without direct rail services, such as Enniskillen, to seamlessly connect with the rail network for longer journeys.
+- **Restoring the rail line between Derry ~ Londonderry and Portadown.** This would link the large towns of Strabane, Omagh, and Dungannon to the rail network and greatly improve intercity connectivity between Derry~Londonderry and both Dublin and Belfast.
+- **Reinstating the railway from Portadown to Armagh, Cavan, and Mullingar.** This would reconnect many towns to the network and boost connectivity between Northern Ireland, the Midlands, and the West.
+- **Building a new direct line between Lisburn and Newry,** together with a tunnel from Adelaide to the Lisburn area. This would improve journey times and deliver much needed capacity on the Belfast-Dublin route, while also providing rail services to Banbridge and Dromore.
+- **Electrifying much of the network**, which would contribute to decarbonisation and improve journey times on existing lines.
+- **Integrating bus and rail ticketing and timetabling.** This would enable people in areas without direct rail services, such as Enniskillen, to seamlessly connect with the rail network for longer journeys.
 
 Further to the north there have been no rail services in County Donegal since the mid-twentieth century, although the county once had an extensive network – albeit narrow gauge rather than Irish gauge. The Western Rail Corridor connecting Limerick to Sligo, which was closed to scheduled passenger services in the 1960s and 1970s, had been expected to reopen as far north as Claremorris in the 2007-2013 National Development Plan. However, with the onset of the 2008 financial crisis, only the section between Ennis and Athenry was completed.
 
@@ -76,10 +76,10 @@ Many new lines have been assessed, including routes linking Derry~Londonderry to
 
 These interventions include:
 
-- **Improving services** **between Galway**  **and Dublin,** **Limerick, Cork** **and**  **Waterford** – together with double tracking between Athenry and Galway.
-- **Improving service frequencies**  **between key Mayo towns and**  **Athlone** by building more passing loops on this corridor.
-- **Restoring the rail line between**  **Athenry and Claremorris**. This would be particularly beneficial for freight, allowing a direct route for freight from Ballina and Westport to ports on the South Coast that avoid the most congested part of the rail network around Dublin. This would also reconnect Tuam to the railway and enable direct services between Galway and Mayo.
-- **Developing a new rail** **link from**  **Letterkenny to Derry~Londonderry**. This would connect the major urban centres of the North West to each other and greatly improve access to Belfast and Dublin.
+- **Improving services between Galway and Dublin, Limerick, Cork and Waterford** – together with double tracking between Athenry and Galway.
+- **Improving service frequencies between key Mayo towns and Athlone** by building more passing loops on this corridor.
+- **Restoring the rail line between Athenry and Claremorris**. This would be particularly beneficial for freight, allowing a direct route for freight from Ballina and Westport to ports on the South Coast that avoid the most congested part of the rail network around Dublin. This would also reconnect Tuam to the railway and enable direct services between Galway and Mayo.
+- **Developing a new rail link from Letterkenny to Derry~Londonderry**. This would connect the major urban centres of the North West to each other and greatly improve access to Belfast and Dublin.
 
 Given the relatively low population density and lack of larger towns across the region, the Review has found that expansion of rail is difficult to justify in much of the region within the horizon of the Review. Furthermore, there is challenging terrain in many parts of the region – for instance, a line between Sligo and Derry-Londonderry would require complex crossings of the River Garavogue and River Erne and then a route through the Barnesmore Gap. The relatively low level of anticipated demand suggests that rail is not the appropriate solution to improve connectivity along many of the routes assessed.
 
@@ -122,7 +122,7 @@ Furthermore, installing a curve at Limerick Junction would enable trains to leav
 
 Given its central location, restored rail links through the region would also help integrate other regions across the island. The Review considered direct services from Belfast to Galway that would link the West and North East to each other in addition to connecting the communities along the way. Lines through the region would also deliver alternative freight paths to Northern Ireland that avoid the most congested parts of the network around Dublin, improving the reliability of both passenger and freight services across the network.
 
-Bisected by the border, the North Midlands region is centred on parts of counties Armagh, Cavan, Fermanagh, and Monaghan. It saw large scale closures to its rail network in the midtwentieth century and today is entirely unserved by rail. This is despite the region containing several large towns that are relatively close to the two largest cities on the island – Dublin and Belfast.
+Bisected by the border, the North Midlands region is centred on parts of counties Armagh, Cavan, Fermanagh, and Monaghan. It saw large scale closures to its rail network in the mid-twentieth century and today is entirely unserved by rail. This is despite the region containing several large towns that are relatively close to the two largest cities on the island – Dublin and Belfast.
 
 The Review considered the potential of rail to serve several functions within the region. One of these would be to connect communities within the region to each other and to their nearest major cities of Belfast, Dublin, and Galway. Public transport and road connections within the region are often poor compared to other parts of the island which impacts on its economic competitiveness. Large settlements such as Armagh and Cavan are within the commuting catchment of Belfast and Dublin and restored rail links would have a beneficial impact on access to employment, third level education, healthcare, and international gateways.
 
@@ -163,9 +163,9 @@ To deliver the regional and rural Goals and Objectives of this Review, both gove
 
 ![The Borders Railway at Galashiels (Photo: Walter Baxter, Creative Commons)](assets/p070-f01.webp)
 
-This demand has exposed the 'basic' infrastructure and caused overcrowding which would not have been an issue had actual demand mirrored the forecasted demand. While high demand should be seen as a success, the failure to anticipate this demand has meant that the Borders Railway has effectively capped its capacity. Some of the constraints built into the infrastructure also presents longterm challenges in decarbonising the railway.
+This demand has exposed the 'basic' infrastructure and caused overcrowding which would not have been an issue had actual demand mirrored the forecasted demand. While high demand should be seen as a success, the failure to anticipate this demand has meant that the Borders Railway has effectively capped its capacity. Some of the constraints built into the infrastructure also presents long-term challenges in decarbonising the railway.
 
-The Borders Railway serves a northsouth corridor in the South East of Scotland connecting the city centre of Edinburgh with settlements to the South East of the city, Midlothian, and the Borders. The corridor runs c. 50km from Edinburgh City Centre to the village of Tweedbank in the Borders. This railway was closed in 1969 and partially reopened in September 2015.
+The Borders Railway serves a north-south corridor in the South East of Scotland connecting the city centre of Edinburgh with settlements to the South East of the city, Midlothian, and the Borders. The corridor runs c. 50km from Edinburgh City Centre to the village of Tweedbank in the Borders. This railway was closed in 1969 and partially reopened in September 2015.
 
 The Business Case for reinstating this railway was borderline (at best), and the Final Business Case reported a Benefit to Cost Ratio of 0.5 – 0.7 in 2012. The railway specification was limited to an unelectrified, single-track railway, reflecting relatively cautious demand forecasts.
 

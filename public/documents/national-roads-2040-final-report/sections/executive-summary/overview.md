@@ -1,6 +1,6 @@
 # Executive Summary
 
-## **Introduction**
+## Introduction
 
 National Roads 2040 (NR2040) is TII's long-term strategy for planning, operating, and maintaining the National Roads network. NR2040 has been developed to support the delivery of Project Ireland 2040 objectives and to align with the Department of Transport's (DoT) National Investment Framework for Transport in Ireland (NIFTI, December 2021). NR2040 also aligns with commitments in wider policy including the Climate Action Plan and the DoT's National Sustainable Mobility policy.
 
@@ -10,13 +10,13 @@ The National Roads network consists of almost 5,300 km of roads: National Primar
 
 NR2040 is a framework for investment in the face of social and environmental change. NR2040 is also an opportunity to communicate TII's strategic perspective, providing guidance to Sponsoring Agencies and Local Authorities. It is important to note that as a framework, a list of national road projects is not included within the strategy and no specific future schemes are referenced. NR2040 will not be used as an internal operational plan or multi annual budget. However, it will influence the plans and development of schemes at a Sponsoring Agency/Local Authority level.
 
-## **Supporting** **Policy**
+## Supporting Policy
 
 NR2040 was prepared in succession to NIFTI to ensure alignment between the departmental investment framework and the operational and functional needs of National Roads. Collaboration has taken place between DoT and TII, ensuring a common understanding of the network function, current and future users' and infrastructure requirements on the network, to enable Project Ireland 2040.
 
 NR2040 will have a key role in supporting policy at a national, regional and local level. Recent Government policy including Climate Action Plan 2023 (CAP) identifies the importance of modal shift to support decarbonisation. CAP2023 sets out a roadmap of actions in various sectors, including transport, to reduce greenhouse gas emissions by 51% by 2030 (relative to 2018 levels) and reach net zero emissions no later than 2050. NR2040 will support such targets by implementing NIFTI Intervention and Modal Hierarchies (reviewed in section 2.3) influencing schemes to focus on sustainable transport interventions including public transport and active travel.
 
-## **Long** **Term** **Strategic** **Issues** **for** **the** **National** **Roads**
+## Long Term Strategic Issues for the National Roads
 
 To ensure that the future needs of the National Roads network and its customers are met, the context of how the network is used may change over the coming decades and must be understood. The following issues have been considered by TII in developing a strategy for National Roads.
 
@@ -37,7 +37,7 @@ To ensure that the future needs of the National Roads network and its customers 
 
 ![](assets/p007-f01.webp)
 
-## **NR2040 Vision and Objectives**
+## NR2040 Vision and Objectives
 
 NR2040 sets out Tll's long-term strategy for the maintenance, development, and management of Ireland's National Roads network. NR2040 is fully aligned with NIFTI and Project Ireland 2040 and focuses on strategic issues for National Roads identified by Tll.
 
@@ -70,7 +70,7 @@ National Roads must cater for all road users. Planning for the network must cons
 
 The National Roads network is a key national asset that has received significant investment over the years, primarily related to the maintenance, the improvement and expansion of the network. In light of national targets associated with supporting decarbonisation and climate action, TII stewardship will evolve to manage, improve and enhance the National Roads network in line with these ambitions and as a key public asset.
 
-## **National Road Investment and Priorities**
+## National Road Investment and Priorities
 
 ![](assets/p008-f01.webp)
 
@@ -116,7 +116,7 @@ The National Secondary Network must respond to a wide variety of needs, as it pe
 
 ![](assets/p010-f01.webp)
 
-## **Implementing NR2040**
+## Implementing NR2040
 
 Implementing NR2040 will be undertaken in collaboration with Sponsoring Agencies and Local Authorities. The Implementation chapter within the main report outlines:
 

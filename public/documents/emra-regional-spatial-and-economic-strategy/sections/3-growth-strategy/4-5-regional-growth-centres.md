@@ -1,8 +1,8 @@
 # Regional Growth Centres
 
-Regional Growth Centres are large towns with a high level of selfsustaining employment and services that act as regional economic drivers and play a significant role for a wide catchment area.
+Regional Growth Centres are large towns with a high level of self-sustaining employment and services that act as regional economic drivers and play a significant role for a wide catchment area.
 
-The RSES supports the direction of significant population and economic growth towards the key Regional Growth Centres of Athlone, Drogheda and Dundalk. These towns, located outside the Dublin Metropolitan Area are, in addition to Dublin, critical to the implementation of effective regional development as set out in the NPF. They will accommodate significant new investment in housing, transport and employment generating activity. They are important selfsustaining centres that act as economic drivers for the Region, capitalising on their strategic location and high-quality connections to Dublin, while also servicing and supporting a wider local economy, which extends beyond the Region in the case of Athlone and cross border in the case of Dundalk.
+The RSES supports the direction of significant population and economic growth towards the key Regional Growth Centres of Athlone, Drogheda and Dundalk. These towns, located outside the Dublin Metropolitan Area are, in addition to Dublin, critical to the implementation of effective regional development as set out in the NPF. They will accommodate significant new investment in housing, transport and employment generating activity. They are important self-sustaining centres that act as economic drivers for the Region, capitalising on their strategic location and high-quality connections to Dublin, while also servicing and supporting a wider local economy, which extends beyond the Region in the case of Athlone and cross border in the case of Dundalk.
 
 There is an opportunity to improve sustainable transport links and to provide for the requisite infrastructure required to enable these towns grow to their full potential. The growth of these towns will realise a more consolidated urban form that will optimise the use of existing and planned services by increasing population and employment density in a sustainable fashion. The Strategy sets out a strategic development framework for their future growth to allow them to reach sufficient scale to be drivers of regional growth.
 
@@ -17,7 +17,7 @@ Future development required to achieve the vision for Athlone includes the regen
 
 In order to enhance co-ordination of development in Athlone, where the town and its environs lie within the combined functional area of two local authorities and two regional assemblies, the preparation and adoption of a Joint Urban Area Plan (UAP) will be vital for Westmeath County Council and Roscommon County Council.
 
-## **Residential Development:**
+## Residential Development:
 
 Key to the success of Athlone is the availability of zoned and serviced lands within the existing built up area to facilitate significant population growth. The development of lands at Curragh Lissywollen, Lisseywollen South, Cornamagh, Cornamaddy and Monksland / Bellanamullia, have the potential to deliver the population targets identified in the RSES. In particular, the development of the strategic landbank at Lissywollen South, also offers the opportunity to develop a new urban quarter extending from the town centre, while the development of Monksland / Bellanamullia lands supports the continued development of the Athlone West area.
 
@@ -27,7 +27,7 @@ Vital to the growth of Athlone as a Regional Centre is the provision of high qua
 
 ## Tourism:
 
-## **Economic Development:**
+## Economic Development:
 
 Athlone has an established economic base with significant administrative, retail, industrial, tourism and services employment, which serves an extensive catchment area that extends beyond the region. The development of Athlone as a Regional Growth Centre offers an opportunity to maximise its central accessible location and to build on the resilience of its local employment base that includes existing economic clusters of indigenous and international companies in the manufacturing, pharmaceutical, research and development, medical devices, ICT and software development sectors. Athlone's success in attracting Foreign Direct Investment makes it an optimal location for future investment as the key regional economic driver for the centre of the Country.
 
@@ -48,7 +48,7 @@ The provision of increased employment densities to support envisaged population 
 
 It is important to acknowledge the strong economic and employment role that the retail sector within Athlone provides. It is considered that the Joint Retail Strategy by Westmeath and Roscommon County Councils will augment the development of Athlone as a regional shopping destination.
 
-## **Enabling Infrastructure**
+## Enabling Infrastructure
 
 Athlone is well serviced by the national road and rail networks and its position makes the Regional Centre easily accessible. The Strategy supports the improvement of strategic inter-regional connections to Dublin, Galway, Limerick and Sligo, along with the improvement of public transport links within the Regional Centre and its hinterland. Transport infrastructural upgrades between Athlone and the Key Towns of the area namely Longford, Mullingar, Tullamore, Portlaoise and Roscommon will serve to create a more cohesive region and allow for the Key Towns to capitalise on Athlone's role as a Regional Growth Centre.
 
@@ -98,9 +98,9 @@ In tandem with the requirements outlined in the Implementation Roadmap for the N
   provision of sustainable transport, recreation and amenity
   spaces to support existing and future populations.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Athlone Regional Growth Centre**
+## Athlone Regional Growth Centre
 
 RPO 4.4: A cross boundary statutory Joint Urban Area Plan (UAP) for the Regional Growth Centre of Athlone shall be jointly prepared by Westmeath and Roscommon County Councils in collaboration with EMRA and NWRA. The UAP will support, the development of Athlone as an attractive, vibrant and highly accessible Regional Centre and economic driver for the centre of the Country.
 
@@ -133,13 +133,13 @@ The physical, economic and social regeneration of the Heritage Quarter is promot
 
 In order to enhance co-ordination of development in Drogheda where the town and its environs lie within the combined functional area of two local authorities, the preparation and adoption of a statutory Joint Urban Area Plan (UAP), to be jointly prepared by Louth County Council and Meath County Council will be a priority. The UAP will provide for a coordinated planning framework to identify and deliver strategic sites and regeneration areas so that a minimum of 30% compact growth can be achieved.
 
-## **Residential Development:**
+## Residential Development:
 
-## **Economic Development:**
+## Economic Development:
 
 Key to the success of Drogheda as a self-sustaining Regional Growth Centre is targeted compact growth through the renewal and regeneration of underused, vacant and/or derelict town centre lands for residential and commercial development facilitated through the joint UAP. The availability of vacant and derelict serviced sites for residential development within the town centre also allows for an opportunity to contribute towards place making. In this regard the regeneration of the Westgate Area, will attract more people to live in the town core.
 
-Drogheda is strategically located between the Dublin and Belfast Metropolitan areas with access to the deep labour markets in both the Dublin and Belfast city regions. The further development of the Dublin-Belfast Economic Corridor providing improved accessibility for setup or relocation of indigenous businesses and FDI to the area will enhance its role as a key regional economic driver. To support economic growth and competitiveness and realise the potential of the Dublin-Belfast Economic Corridor, continued crossborder collaboration and co-operation between the relevant departments, agencies and stakeholders will be necessary.
+Drogheda is strategically located between the Dublin and Belfast Metropolitan areas with access to the deep labour markets in both the Dublin and Belfast city regions. The further development of the Dublin-Belfast Economic Corridor providing improved accessibility for setup or relocation of indigenous businesses and FDI to the area will enhance its role as a key regional economic driver. To support economic growth and competitiveness and realise the potential of the Dublin-Belfast Economic Corridor, continued cross-border collaboration and co-operation between the relevant departments, agencies and stakeholders will be necessary.
 
 It is acknowledged that rapid phases of housing delivery in recent years requires the need to promote self-sustaining economic and employment-based development opportunities in the town to provide for employment growth for the existing population and to reverse commuting patterns. Job opportunities in the town will also help to combat social exclusion. The development of existing town centre brownfield and infill sites and the sustainable and co-ordinated development of zoned lands in the northern environs and southern environs of the town will be supported. The objective is to create compact mixed use employment and residential communities in key locations and in proximity to established residential areas and transport hubs while balancing growth north and south of the town centre.
 
@@ -155,11 +155,11 @@ Finally there is a requirement for both a transport strategy and a retail strate
 
 The River Boyne is the most important natural amenity of Drogheda and should be central to any future strategy for the town and its regeneration. Enhancing and developing the existing parklands and open space to the west of the town will provide an important new link to Brú na Boinne and beyond and allow the recreational value and leisure uses of this area to be maximised.
 
-## **Enabling Infrastructure:**
+## Enabling Infrastructure:
 
 The joint UAP shall provide a coordinated planning framework by the local authorities and other agencies to identify and deliver strategic development and regeneration areas to achieve compact growth targets and to prioritise infrastructure investment The goal of achieving compact urban growth will increase the need to improve accessibility and sustainable mobility. There will need to be investment in the requisite infrastructure to enable Drogheda to develop as a sustainable Regional Growth Centre. Drogheda will benefit from the proposed DART expansion programme identified in Project Ireland 2040, which will provide for a fast, high-frequency electrified rail service to the town to enhance the existing heavy rail service. The existing McBride Rail Station will continue to be the main public transport hub for Drogheda and its environs. However, accessibility to the station will need to be improved, including access to the undeveloped lands to the east of the station, and stronger linkage should be forged between rail and bus services in the town.
 
-Drogheda is strategically located on the Dublin-Belfast Economic Corridor and the existing high capacity road and national rail links play a critical role in supporting economic growth and competitiveness for the region. The RSES supports the improvement and protection of walking and cycling routes such as the Boyne Greenway and public transport provision including accessibility by rail in order to support sustainable productivity growth while protecting the intraregional capacity of the existing motorway network.
+Drogheda is strategically located on the Dublin-Belfast Economic Corridor and the existing high capacity road and national rail links play a critical role in supporting economic growth and competitiveness for the region. The RSES supports the improvement and protection of walking and cycling routes such as the Boyne Greenway and public transport provision including accessibility by rail in order to support sustainable productivity growth while protecting the intra-regional capacity of the existing motorway network.
 
 The planning and delivery of the Drogheda Flood Relief Scheme will protect existing development and future growth. The RSES recognises and supports the regional significance and role of Drogheda Port including its potential for relocation and the future development of the Port Access Northern Cross Route (PANCR).
 
@@ -182,9 +182,9 @@ The RSES envisages a population target of 50,000 is for the entire settlement of
 
 ![](assets/p064-f01.webp)
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Drogheda Regional Growth Centre**
+## Drogheda Regional Growth Centre
 
 RPO 4.11: A cross boundary statutory Joint Urban Area Plan (UAP) for the Regional Growth Centre of Drogheda shall be jointly prepared by Louth and Meath County Councils in collaboration with EMRA. The UAP will support, the development of Drogheda as an attractive, vibrant and highly accessible Regional Centre and economic driver. The Joint UAP will identify a functional urban area and plan boundary for the plan area and strategic housing and employment development areas and infrastructure investment requirements to promote greater coordination and sequential delivery of serviced lands for development.
 
@@ -228,15 +228,15 @@ The preparation and adoption of a statutory Urban Area Plan (UAP) shall be a pri
 
 Key to the success of Dundalk as a self-sustaining Regional Growth Centre is targeted compact growth through the renewal and regeneration of underused, vacant and/or derelict town centre lands for residential and commercial development facilitated through the UAP. The availability of vacant and derelict serviced sites for residential development within the town centre and other character areas will facilitate place making opportunities. Continued proactive targeting of vacant properties for their acquisition and renewal will reduce vacancy and increase the active housing stock within this Regional Growth Centre. Sustainable urban expansion will be delivered through the development of the Mount Avenue area and other lands, supported by associated enabling infrastructure.
 
-## **Economic Development:**
+## Economic Development:
 
-## **Enabling Infrastructure:**
+## Enabling Infrastructure:
 
-Having regard to the town's proximity to the border with Northern Ireland and the linkages between Dundalk and Northern Ireland there is a need to ensure resilience to the potential implications of Brexit. Dundalk is strategically located between the Dublin and Belfast Metropolitan areas with access to the deep labour markets in both the Dublin and Belfast city regions. The further development of the linear Dublin-Belfast Economic Corridor and improved accessibility for setup or relocation of indigenous businesses and FDI to the area will enhance its role as a key regional economic driver. To support economic growth and competitiveness and realise the potential of the Dublin-Belfast Economic Corridor, continued crossborder collaboration and co-operation between the relevant departments, agencies and stakeholders will be necessary.
+Having regard to the town's proximity to the border with Northern Ireland and the linkages between Dundalk and Northern Ireland there is a need to ensure resilience to the potential implications of Brexit. Dundalk is strategically located between the Dublin and Belfast Metropolitan areas with access to the deep labour markets in both the Dublin and Belfast city regions. The further development of the linear Dublin-Belfast Economic Corridor and improved accessibility for setup or relocation of indigenous businesses and FDI to the area will enhance its role as a key regional economic driver. To support economic growth and competitiveness and realise the potential of the Dublin-Belfast Economic Corridor, continued cross-border collaboration and co-operation between the relevant departments, agencies and stakeholders will be necessary.
 
 The UAP shall provide for a coordinated planning framework to identify and deliver strategic development and regeneration areas to achieve compact growth targets and to priortise infrastructure investment. The goal of achieving compact urban growth will increase the need to improve accessibility and sustainable mobility and provide for the requisite infrastructure to enable Dundalk to develop as a Regional Growth Centre. This will include a transport strategy for Dundalk which prioritises modal shift, process and operational improvements to the Dundalk wastewater treatment plant and the planning and delivery of the Dundalk Flood Relief Scheme.
 
-Dundalk is strategically located on the Dublin-Belfast Economic Corridor and the existing high capacity road and national rail links play a critical role in supporting economic growth and competitiveness for the region. The RSES supports the improvement and protection of public transport provision including accessibility by rail in order to support sustainable productivity growth while protecting the intraregional capacity of the existing motorway network.
+Dundalk is strategically located on the Dublin-Belfast Economic Corridor and the existing high capacity road and national rail links play a critical role in supporting economic growth and competitiveness for the region. The RSES supports the improvement and protection of public transport provision including accessibility by rail in order to support sustainable productivity growth while protecting the intra-regional capacity of the existing motorway network.
 
 Dundalk has a strong and broad economic and employment base with a healthy equilibrium between resident workers and jobs and is an acknowledged established Pharma hub. Commerce and trade are the largest industries, followed by professional services concentrated in IDA Dundalk Business & Technology Park, and Xerox Technology Park. Furthermore, the presence of Dundalk Institute of Technology provides a key driver for an enterprise ecosystem along with the existing sectoral clusters. The RSES supports the Dundalk Institute of Technology (DKIT) to continue to develop as a centre for excellence for education in the north east.
 
@@ -250,7 +250,7 @@ Finally there is a requirement for both a transport strategy and a retail strate
 
 The RSES envisages a population target of 50,000 for the entire settlement of Dundalk up to 2031. The preparation and adoption of a statutory Urban Area Plan (UAP) by Louth County Council is to be a priority. The UAP is the appropriate mechanism to determine the functional urban area and plan boundary along with the distribution of population. In tandem with the requirements outlined in the Implementation Roadmap for the National Planning Framework the UAP for the Regional Centre of Dundalk should endeavour to support and provide for the following:
 
-## **Dundalk Urban Area Plan (UAP)**
+## Dundalk Urban Area Plan (UAP)
 
 A statutory Urban Area Plan (UAP) shall be prepared by Louth County Council for the Regional Growth Centre of Dundalk in collaboration with the EMRA. The UAP will support the development of Dundalk as an attractive, vibrant and highly accessible Regional Centre and economic driver. The UAP will provide a coordinated planning framework to identify and deliver strategic sites and regeneration areas for the future physical, economic and social development of the town to ensure targeted compact growth of a minimum of 30% is achieved. The UAP shall facilitate the sustainable, compact, sequential growth and urban regeneration in the town core by consolidating the built footprint of Dundalk through regeneration of the town centre Core Character Area with a focus on rejuvenation of Clanbrassil Street / St. Nicholas Quarter and development of key town centre infill / brownfield sites in this area. A significant proportion of future urban development shall be accommodated on infill/ brownfield sites by encouraging development, including renewal and regeneration of underused, vacant or derelict town centre lands for residential development to facilitate population growth. The UAP will identify a functional urban area and plan boundary for the plan area and strategic housing and employment development areas and infrastructure investment requirements to promote greater coordination and sequential delivery of serviced lands for development.
 
@@ -265,9 +265,9 @@ A statutory Urban Area Plan (UAP) shall be prepared by Louth County Council for 
 ![](assets/p069-f01.webp)
 ![](assets/p070-f01.webp)
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Dundalk Regional Growth Centre**
+## Dundalk Regional Growth Centre
 
 RPO 4.19: A statutory Urban Area Plan (UAP) shall be prepared by Louth County Council for the Regional Growth Centre of Dundalk in collaboration with the EMRA. The UAP will support the development of Dundalk as an attractive, vibrant and highly accessible Regional Centre and economic driver. The UAP will identify a functional urban area and plan boundary for the plan area and strategic housing and employment development areas and infrastructure investment requirements to promote greater coordination and sequential delivery of serviced lands for development.
 

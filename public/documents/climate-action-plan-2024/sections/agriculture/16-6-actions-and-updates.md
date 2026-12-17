@@ -4,7 +4,7 @@
 
 Our 2030 decarbonisation ambition will require all sectors to increase emission mitigation actions if we are to achieve our national and EU targets. For the agriculture sector, the following measures will be critical to success:
 
-## *Significant Reduction in Nitrous Oxide Emissions by Changing Farm* *Management Practices in relation to Nutrient Use*
+## *Significant Reduction in Nitrous Oxide Emissions by Changing Farm Management Practices in relation to Nutrient Use*
 
 Nitrogen is a key nutrient which, when applied to land, promotes plant and crop growth. However, this application generates emissions of nitrous oxide and can result in air and water pollution. This sector has the opportunity to reduce chemical fertiliser use by the end of the decade, with a maximum usage target of 300,000 tonnes set for the sector. Over the last number of years, sales of chemical nitrogen fertiliser have been increasing to a peak, in the Act's base year of 2018, of 408,000 tonnes.
 
@@ -40,7 +40,7 @@ Also key to reducing emissions will be the use on Irish farms of low emission fe
 
 ## *Support Transition to Alternative Land Uses through Diversification Options*
 
-There is a clear need to enhance the sector's contribution across food production, climate change mitigation and resilience, and energy security of a decarbonising system. There are also issues to be addressed around food security and food demand, and the importance of avoiding impacts on food availability and affordability. Increasing the volume of homegrown proteins and cereals to support our livestock sector is a key objective.
+There is a clear need to enhance the sector's contribution across food production, climate change mitigation and resilience, and energy security of a decarbonising system. There are also issues to be addressed around food security and food demand, and the importance of avoiding impacts on food availability and affordability. Increasing the volume of home-grown proteins and cereals to support our livestock sector is a key objective.
 
 In order to address these areas, recommendations arising from the Food Vision sectoral groupings will be mobilised, including to incentivise voluntary livestock reductions. To have an impact, it is essential that any voluntary reduction is structured in a way that ensures that reductions in breeding ruminants on a participating farm are not offset by increases in breeding ruminant numbers. Livestock farmers will be provided with diversification options, for example, in the following key areas:
 

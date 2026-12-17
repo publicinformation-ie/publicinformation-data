@@ -2,9 +2,9 @@
 
 ![](assets/p108-f01.webp)
 
-## **Introduction**
+## Introduction
 
-## **Summary of responses**
+## Summary of responses
 
 In total, 474 responses were received as part of the public consultation. Of these:
 
@@ -38,11 +38,11 @@ Excluding responses relating to Fermanagh, approximately 74% of the remaining re
 
 that they are from the location in question have not had their location assumed.
 
-## **Categorises of responses**
+## Categorises of responses
 
 ### Jurisdiction
 
-## **Sentiment of responses**
+## Sentiment of responses
 
 A total of 151 responses were from respondents based in Ireland, 109 in Northern Ireland, 8 from respondents spanning the border or based outside the island, and 186 did not explicitly state a location. While more respondents were based in Ireland, when weighted by population a higher proportion of responses came from respondents based in Northern Ireland. The proportions of respondents per category were broadly similar in each jurisdiction.
 
@@ -71,9 +71,9 @@ Airport, Ireland West Airport, and Shannon Airport, along with new station propo
 
 generally critical of the review are considered together. Only 2% of respondents were unsupportive of investing more in rail.
 
-## **Location specific comments**
+## Location specific comments
 
-## **Key themes**
+## Key themes
 
 A significant number of the responses received mentioned specific rail routes that respondents wished to see included in the final Report.
 
@@ -119,7 +119,7 @@ While urban rail services did not fall within the scope of the Review, and the r
 
 125mph speeds would be too ambitious while others said they were insufficient.
 
-## **Further research**
+## Further research
 
 In response to feedback from the public consultation, the technical advisor team:
 
@@ -140,7 +140,7 @@ This additional work provided the following insights and outcomes:
 - Tourist demand specifically does not appear to be a large source of trips when compared to leisure trips more generally. The analysis does not suggest that tourist demand has been underestimated in the trip rate model, and as such the demand estimates for new stations are reasonable – assuming that future rail travel behaviours are broadly in line with those on the existing network.
 - Including an additional railway between Omagh and Enniskillen would likely represent poor value for money – see below for details.
 
-## **Focus on Enniskillen**
+## Focus on Enniskillen
 
 In response to feedback from the public consultation, further analysis was undertaken to investigate the viability of including a rail link to Enniskillen in the final Report.
 
@@ -157,12 +157,12 @@ In response to feedback from the public consultation, further analysis was under
 
 Given these findings, a rail link to Enniskillen has not been included in the recommendations in the final Report.
 
-## **Amendments to the final Report**
+## Amendments to the final Report
 
 - The Report has been amended to reflect plans to improve connectivity to the South East – as outlined in the latest Greater Dublin Area Transport Strategy – to include the extension of the DART network to Wicklow.
 - The timeline for delivery has been adjusted to bring forward the reinstatement of the North Midlands railway between Portadown and Armagh from a long-term to a medium-term horizon.
 - Maps have been amended to include a proposed new station at Craigavon.
-- Some technical wording has been adjusted to ensure it reflects the "highlevel" nature of the Review (for example, by removing references to in-cab signalling).
+- Some technical wording has been adjusted to ensure it reflects the "high-level" nature of the Review (for example, by removing references to in-cab signalling).
 - A reference has been added to the Executive Summary to emphasise the need to safeguard alignments for future railways and stations.
 
 The following amendments have been included in this final Report to take account of feedback from responses received from the public consultation.

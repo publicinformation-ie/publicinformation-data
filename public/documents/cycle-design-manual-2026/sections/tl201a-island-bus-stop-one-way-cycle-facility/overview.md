@@ -1,6 +1,6 @@
 # TL201A Island Bus Stop – One-way cycle facility
 
-## **TL201A Island Bus Stop**
+## TL201A Island Bus Stop
 
 ![](assets/p220-f01.webp)
 
@@ -8,9 +8,9 @@
 
 ![](assets/p220-f02.webp)
 
-### **CORE FEATURES**
+### CORE FEATURES
 
-### **Design Notes:**
+### Design Notes:
 
 - 100mm wide vellow line (chlorinated rubber with applied glass beads) behind bus stop kerbs. Back of line to be 0.5m from kerb face
 - 9 Bus stop kerb
@@ -33,7 +33,7 @@
 - 4. The minimum radii required to allow a universal design vehicle to navigate the chicane should be used as a speed control measure.
 - 5. Refer to Section 4.2.12.2 for guidance on tactile
 
-### **OPTIONAL FEATURES**
+### OPTIONAL FEATURES
 
 14 Detectable bookends (if landscaped, ensure low height vegetation and good maintenance regime)
 

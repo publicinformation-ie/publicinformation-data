@@ -8,9 +8,9 @@ General applicability:
 
 ![](assets/p224-f01.webp)
 
-### **CORE FEATURES**
+### CORE FEATURES
 
-### **Design Notes:**
+### Design Notes:
 
 - (8) 100mm wide yellow line (chlorinated rubber with applied glass beads) behind bus stop kerbs. Back of line to be 0.5m from kerb face
 - 9 Bus stop kerb

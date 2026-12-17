@@ -2,7 +2,7 @@
 
 ![](assets/p244-f01.webp)
 
-## **NOTES:**
+## NOTES:
 
 - 1. Protected layout for priority junction with cycle facilities on both approach roads.
 - 2. Also suitable if side road does not have dedicated cycle infrastructure but there is a desire to provide protected cycle movements in all directions at the junction or to future-proof the junction for future cycle scheme on the side road.
@@ -11,7 +11,7 @@
 - 5. Segregated uncontrolled crossings of the main road may be sufficient for a priority junction, depending on traffic volumes (refer to section 4.5.2).
 - 6. Provision of refuge islands is recommended where space permits.
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
 ![](assets/p244-f02.webp)
 
@@ -28,9 +28,9 @@ SLOW M 106C
 
 M 112
 
-## **KEY DIMENSIONS**
+## KEY DIMENSIONS
 
-## **KEY FEATURES**
+## KEY FEATURES
 
 - Red blister tactile
 - Zebra crossing beacon or sign (Refer to Traffic Signs Manual)

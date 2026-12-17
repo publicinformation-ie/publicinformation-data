@@ -6,11 +6,11 @@ Six new or enhanced bus services for Clare
 
 What's planned for 2027?
 
-## **Enhanced** **Route 344**
+## Enhanced Route 344
 
-## **Enhanced** **Route 333**
+## Enhanced Route 333
 
-### **New Route 338**
+### New Route 338
 
 Kilkee — Ennis Improved journey time to Ennis
 
@@ -18,11 +18,11 @@ Ennis — Whitegate Extended to Portumna
 
 Ennistymon — Corofin — Ennis
 
-## **Enhanced** **Route 337**
+## Enhanced Route 337
 
-## **Enhanced** **Route 335**
+## Enhanced Route 335
 
-## **Enhanced** **Route 339**
+## Enhanced Route 339
 
 Ennis — Kilrush Increased frequency
 
@@ -32,9 +32,9 @@ Milltown Malbay — Ennis Increased frequency
 
 ### What has recently been delivered?
 
-### **Enhanced Bus Éireann Routes**
+### Enhanced Bus Éireann Routes
 
-### **New TFI Local Link Routes**
+### New TFI Local Link Routes
 
 Route 350: Galway - Ennis (2025) Route 330: Ennis - Shannon (2024) Route 343: Limerick - Shannon Airport
 
@@ -46,19 +46,19 @@ Route 344: Ennis - Whitegate (2023) Route 318: Ennis - Limerick (2023) Route 342
 
 Route 345: Scariff - Limerick (2022)
 
-### **New TFI Bus Éireann Routes**
+### New TFI Bus Éireann Routes
 
-### **New Town Services**
+### New Town Services
 
 Route 316: Sixmilebridge - Shannon (2024)
 
 Route 317: Limerick - Ennis (2024)
 
-### **Ennis Town Bus Service:**
+### Ennis Town Bus Service:
 
 NS1 and NS2 (2026)
 
-### **Enhanced TFI Local Link Routes**
+### Enhanced TFI Local Link Routes
 
 Route 331: Ballyvaughan - Ennis (2022) Route 339: Ennis - Kilrush (2022)
 

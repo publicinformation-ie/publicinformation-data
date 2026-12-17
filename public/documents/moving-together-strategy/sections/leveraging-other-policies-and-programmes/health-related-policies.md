@@ -6,15 +6,15 @@ Air pollution, including pollution caused by vehicles, is known to have adverse 
 
 While existing policy measures will go a long way towards reducing transport's contribution to these pollutants, the key role that demand management can play in addressing air pollution issues is recognised in the Clean Air Strategy.
 
-Physical inactivity is also a major public health issue, with estimates of circa €1.5 billion annually27 being attributed to incurred costs for our health system. Ireland's National Physical
+Physical inactivity is also a major public health issue, with estimates of circa €1.5 billion annually<sup>27</sup> being attributed to incurred costs for our health system. Ireland's National Physical
 
-23 GDA Transport Strategy, 2022 - 2042 - Preliminary EqIA
+<sup>23</sup> GDA Transport Strategy, 2022 - 2042 - Preliminary EqIA
 
-24 IHREC Annual Report, 2017
+<sup>24 </sup> IHREC Annual Report, 2017
 
-25 Islamophobia In Dublin: Experiences and How to Respond
+<sup>25</sup> Islamophobia In Dublin: Experiences and How to Respond
 
-26 Dey, S., Caulfield, B. and Ghosh, B., 2018. Potential health and economic benefits of banning diesel traffic in Dublin, Ireland. Journal of Transport & Health, 10, pp.156-166.
+<sup>26 </sup> Dey, S., Caulfield, B. and Ghosh, B., 2018. Potential health and economic benefits of banning diesel traffic in Dublin, Ireland. Journal of Transport & Health, 10, pp.156-166.
 
 60
 
@@ -28,7 +28,7 @@ A more physically active Irish society is one that is imbued with a physical act
 
 As well as the beneficial health impacts of switching to a low carbon transport system, the health sector has a considerable role to play in reducing transport demand through the provision of online and digital services, effective mobility management plans for reducing traffic to existing hospital and health centres and through building programmes that locate new services with the objectives of this Strategy in mind.
 
-While our adult population is one of the more active in Europe28, only 15% of Irish children meet the WHO recommended physical activity guidelines. Furthermore, the number of children actively travelling to school has declined since 2018. Achieving a behavioural shift towards more active forms of travel where possible, particularly for school children, will also have the benefit of improving societal health and easing the burden on our healthcare system over the long-term.
+While our adult population is one of the more active in Europe<sup>28</sup>, only 15% of Irish children meet the WHO recommended physical activity guidelines. Furthermore, the number of children actively travelling to school has declined since 2018. Achieving a behavioural shift towards more active forms of travel where possible, particularly for school children, will also have the benefit of improving societal health and easing the burden on our healthcare system over the long-term.
 
 The close alignment of health benefits and demand management/supply side measures were discussed across many of the expert subgroups.
 

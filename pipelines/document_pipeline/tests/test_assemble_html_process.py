@@ -81,7 +81,8 @@ class Env:
 
     def run(self, *, doc=None, force=True, override=None, declared_ocr=None, config=None,
             slugs=None, structures=None, detect=None, rasterised=None, declared_graphic=None,
-            read_blocks=None, force_ocr=None):
+            read_blocks=None, force_ocr=None, text_alternatives=None,
+            status_glyphs=None, infographic_subset=None):
         extracts = {s: self._extract(s) for s in self.slugs}
         converts = {s: {"converter": "marker", "converter_version": "1.0",
                         "converter_config_sha256": "c" * 8, "source_sha256": "s" * 8,
@@ -97,6 +98,8 @@ class Env:
             override=override or {}, config=config or CONFIG, store_root=self.tmp,
             pages_base_dir=self.pages_dir, rasterise_root=self.tmp / "ras",
             step_dir=self.step_dir, writer=writer, doc_slug=doc, force_ocr=force_ocr,
+            text_alternatives=text_alternatives, status_glyphs=status_glyphs,
+            infographic_subset=infographic_subset,
             read_blocks=read_blocks or (
                 lambda root, rec: (self.blocks[rec["cache_dir"]], self.tmp / "img")))
         writer.finalize()
@@ -234,6 +237,58 @@ def test_text_inside_a_kept_figure_is_not_loss(tmp_path):
     records, errors = run([40, 200, 520, 260])        # image nowhere near the text
     assert not records["doc-a"]["publishable"]
     assert {"error_type": "TextLoss", "page": 2} in records["doc-a"]["blocking_errors"]
+
+
+ALT = {"doc-a": [{"page": 2, "caption": "Governance structure",
+                  "columns": ["Body", "Role"], "rows": [["Government", "Sets policy"]],
+                  "source_pages": [2]}]}
+
+
+def _alt_env(tmp_path, *, image_pages=(2,)):
+    from PIL import Image
+    e = Env(tmp_path)
+    blocks = good_blocks() + [
+        blk(f"pic{p}", p, 350 + i, "<p>chart labels</p>", "Figure", ocr=True,
+            images=[f"images/p{p}_{i}.jpg"]) for i, p in enumerate(image_pages)]
+    blocks.append(blk("lab", 2, 345, "<h3>Chart label</h3>", "SectionHeader", ocr=True))
+    e.add_doc("doc-a", blocks=blocks)
+    (e.tmp / "img" / "images").mkdir(parents=True, exist_ok=True)
+    for i, p in enumerate(image_pages):
+        Image.new("RGB", (8, 8), "white").save(e.tmp / "img" / "images" / f"p{p}_{i}.jpg")
+    return e
+
+
+def test_text_alternative_renders_table_alt_and_demotes_ocr_headings(tmp_path):
+    e = _alt_env(tmp_path)
+    records, errors = e.run(text_alternatives=ALT, declared_ocr={"doc-a": [2]})
+    html = (e.step_dir / "bundles/doc-a/sections/1-introduction/1-1-scope.html").read_text()
+    assert 'alt="Governance structure"' in html
+    assert '<table data-page="2"><caption>Governance structure</caption>' in html
+    assert '<th scope="col">Body</th>' in html and "<td>Sets policy</td>" in html
+    assert html.index("<img") < html.index("<table")
+    assert "<h3" not in html and "<p" in html and "Chart label" in html
+    assert "TextAlternativeUnmatched" not in types(errors)
+
+
+def test_text_alternative_on_a_page_without_an_image_is_blocking(tmp_path):
+    e = _alt_env(tmp_path, image_pages=())
+    records, errors = e.run(text_alternatives=ALT, declared_ocr={"doc-a": [2]})
+    assert "TextAlternativeUnmatched" in types(errors)
+    assert not records["doc-a"]["publishable"]
+
+
+def test_text_alternative_beyond_page_count_is_blocking(tmp_path):
+    e = _alt_env(tmp_path)
+    far = {"doc-a": [{**ALT["doc-a"][0], "page": 40}]}
+    records, errors = e.run(text_alternatives=far, declared_ocr={"doc-a": [2]})
+    assert "TextAlternativeUnmatched" in types(errors)
+
+
+def test_second_image_part_keeps_empty_alt(tmp_path):
+    e = _alt_env(tmp_path, image_pages=(2, 2))
+    e.run(text_alternatives=ALT, declared_ocr={"doc-a": [2]})
+    html = (e.step_dir / "bundles/doc-a/sections/1-introduction/1-1-scope.html").read_text()
+    assert html.count('alt="Governance structure"') == 1 and 'alt=""' in html
 
 
 def test_dropped_paragraph_is_text_loss(env):
@@ -513,7 +568,15 @@ def test_cleanup_events_logged_and_counted(tmp_path):
     assert r["html_cleanup"] == {"empty_paragraphs": 1, "empty_tables": 0,
                                   "empty_list_items": 0, "empty_lists": 0,
                                   "empty_figures": 0,
-                                  "escaped_markup_repairs": 1, "captions_bound": 1}
+                                  "escaped_markup_repairs": 1, "captions_bound": 1,
+                                      **{k: 0 for k in (
+                                          "inline_merges", "empty_table_rows", "cell_spans_trimmed",
+                                          "footnote_markers_restored", "footnote_markers_skipped",
+                                          "hyphens_restored", "continuation_rows_merged",
+                                          "key_ids_normalised", "prose_ids_normalised",
+                                          "tables_joined", "footnotes_moved", "headings_renumbered",
+                                          "status_glyphs_replaced", "unmapped_status_glyphs",
+                                          "kpi_cells_ambiguous")}}
     empty = next(x for x in errors if x["error_type"] == "EmptyArtefactRemoved")
     assert empty["context"]["page"] == 2 and empty["context"]["artefact"] == "paragraph"
     assert empty["context"]["section"] == "1-introduction/1-1-scope"
@@ -559,3 +622,107 @@ def test_stale_accepted_image_loss_logged(tmp_path):
         {"page": 2, "reason": "nothing lost here"}]}})
     assert records["doc-a"]["publishable"]
     assert "StaleAcceptedImageLoss" in types(errors)
+
+
+# --- recall-neutral guard (task 8.1) ---
+
+def test_repair_that_deletes_a_word_blocks_with_before_and_after(env, monkeypatch):
+    real = P.render_section
+
+    def lossy(blocks, **kw):
+        html = real(blocks, **kw)
+        repair = kw.get("repair")
+        if repair is not None and repair.on("inline_merge"):
+            html = html.replace("county ", "")
+        return html
+
+    monkeypatch.setattr(P, "render_section", lossy)
+    records, errors = env.run()
+    (err,) = [e for e in errors if e["error_type"] == "RepairLowersRecall"]
+    assert err["context"]["page"] == 2
+    assert err["context"]["recall_after"] < err["context"]["recall_before"]
+    assert "inline_merge" in err["context"]["repairs"]
+    assert not records["doc-a"]["publishable"]
+
+
+def test_neutral_repairs_log_no_recall_error(env):
+    records, errors = env.run()
+    assert "RepairLowersRecall" not in types(errors)
+    assert records["doc-a"]["publishable"]
+
+
+def test_all_flags_off_reproduces_legacy_html(env):
+    from steps.assemble_html.repair import ALL_FLAGS
+    off = {**CONFIG, "repairs": {f: False for f in ALL_FLAGS}}
+    blocks = good_blocks() + [blk("t", 2, 400, "<table><tr><td>a</td><td></td></tr>"
+                                  "<tr><td></td><td></td></tr></table>", "Table"),
+                              blk("m", 2, 420, "<p><strong>a</strong><strong>b</strong></p>")]
+    env.add_doc("doc-a", blocks=blocks)
+    env.run(config=off)
+    html = (env.step_dir / "bundles/doc-a/sections/1-introduction/1-1-scope.html").read_text()
+    assert "<tr><td>a</td><td></td></tr><tr><td></td><td></td></tr>" in html
+    assert "<strong>a</strong><strong>b</strong>" in html
+    assert "RepairLowersRecall" not in types(env.errors())
+
+
+# --- round 2: status glyphs, infographic subset, ambiguous KPI cells (10.2-10.4) ---
+
+def _glyph_env(tmp_path, table_html, para="<p>Delivered ✓ on time</p>"):
+    e = Env(tmp_path)
+    blocks = good_blocks() + [blk("t", 2, 400, table_html, "Table"), blk("g", 2, 450, para)]
+    text = dict(TEXT)
+    text[2] = TEXT[2] + ["Status", "Delivered ✓ on time"]
+    e.add_doc("doc-a", blocks=blocks, text=text)
+    return e
+
+
+def _scope(e):
+    return (e.step_dir / "bundles/doc-a/sections/1-introduction/1-1-scope.html").read_text()
+
+
+def test_status_glyph_cell_and_inline_glyph_become_text(tmp_path):
+    e = _glyph_env(tmp_path, "<table><tr><th>Action</th><th>Status</th></tr>"
+                             "<tr><td>A</td><td>✓</td></tr></table>")
+    records, errors = _run_with(e, {"doc-a": {"✓": "Delivered"}})
+    html = _scope(e)
+    assert "<td>[Delivered]</td>" in html and "Delivered [Delivered] on time" in html
+    assert "UnmappedStatusGlyph" not in types(errors)
+
+
+def test_unmapped_status_glyph_is_logged_and_unchanged(tmp_path):
+    e = _glyph_env(tmp_path, "<table><tr><th>Action</th><th>Status</th></tr>"
+                             "<tr><td>A</td><td>☓</td></tr></table>")
+    records, errors = _run_with(e, {"doc-a": {"✓": "Delivered"}})
+    assert "<td>☓</td>" in _scope(e)
+    assert "UnmappedStatusGlyph" in types(errors)
+    assert records["doc-a"]["html_cleanup"]["unmapped_status_glyphs"] == 1
+
+
+def test_ambiguous_kpi_cell_is_logged_and_unchanged(tmp_path):
+    e = _glyph_env(tmp_path, "<table><tr><th>KPI</th><th>Value</th></tr>"
+                             "<tr><td>Vehicles</td><td>280,0006</td></tr></table>")
+    records, errors = e.run()
+    assert "<td>280,0006</td>" in _scope(e)
+    assert "KpiCellAmbiguous" in types(errors)
+    assert records["doc-a"]["html_cleanup"]["kpi_cells_ambiguous"] == 1
+
+
+def _run_with(e, glyphs):
+    return e.run(status_glyphs=glyphs)
+
+
+def test_infographic_subset_renders_statement_and_alt(tmp_path):
+    e = _alt_env(tmp_path)
+    subset = {"doc-a": {"page": 2, "statement": "24 high impact actions", "count": 24}}
+    records, errors = e.run(infographic_subset=subset, declared_ocr={"doc-a": [2]})
+    html = _scope(e)
+    assert "<p data-page=\"2\">24 high impact actions</p>" in html
+    assert "24 high impact actions\"" in html.split("<img")[1].split(">")[0]
+    assert "TextAlternativeUnmatched" not in types(errors)
+
+
+def test_infographic_subset_on_page_without_image_is_blocking(tmp_path):
+    e = _alt_env(tmp_path, image_pages=())
+    subset = {"doc-a": {"page": 2, "statement": "24 high impact actions", "count": 24}}
+    records, errors = e.run(infographic_subset=subset, declared_ocr={"doc-a": [2]})
+    assert "TextAlternativeUnmatched" in types(errors)

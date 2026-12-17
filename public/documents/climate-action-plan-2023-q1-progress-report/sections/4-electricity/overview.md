@@ -1,8 +1,8 @@
 # Electricity
 
-## **4** **Electricity**
+## 4 Electricity
 
-### **Electricity Emissions Context**
+### Electricity Emissions Context
 
 14.4%
 
@@ -16,7 +16,7 @@ CAP23 continues ambition to increase renewable electricity generation to 80% by 
 
 The Plan further aims to produce green hydrogen from surplus renewable electricity and introduces targets and actions to create new flexible gas-fired generation of at least 2GW to assist with energy security during the transition. Increased
 
-**Figure 5** **Electricity** **emissions growth in 2021**
+**Figure 5 Electricity emissions growth in 2021**
 
 attention is also given to accelerating other flexibilities (including storage) and demand side management.
 
@@ -80,6 +80,6 @@ Enhanced reporting framework for large energy users
 
 Companies who sell large amounts of energy have targets under the scheme. They must offer supports to make your home or business more energy efficient (e.g. insulation, window glazing, changed heating systems or information provision). For every unit of energy saved, they achieve energy credits towards their targets. This will help Ireland to reach national and European energy saving targets.
 
-From 2014 - 2020 obligated parties supported energy efficiency in more than 290,000 dwellings and over 3,000 businesses. This offset c.1.2Mt of CO2 emissions and resulted in recurring financial savings of approximately €240 million per year.
+From 2014 - 2020 obligated parties supported energy efficiency in more than 290,000 dwellings and over 3,000 businesses. This offset c.1.2Mt of CO<sup>2</sup> emissions and resulted in recurring financial savings of approximately €240 million per year.
 
 **What's new?** The newly redesigned scheme is now being implemented as of January this year. The scheme has been redesigned in response to amendments to the EU Energy Efficiency Directive (EED) and the Government's climate priorities. This will build on the obligation scheme that has been in place since 2014 and will contribute significantly to the delivery of Ireland's energy-saving target under the revised EED.

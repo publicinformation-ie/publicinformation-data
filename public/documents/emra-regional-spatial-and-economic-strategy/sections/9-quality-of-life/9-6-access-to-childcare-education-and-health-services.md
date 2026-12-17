@@ -10,9 +10,9 @@ Optimally, schools need to be located along sustainable transport corridors (i.e
 
 Social infrastructure should be easily accessible by walking, cycling and public transport. Shared use and co-location of facilities should be encouraged, in order to align service provision, use land more efficiently and facilitate opportunities for further inclusion and community participation.
 
-## **Childcare and Schools**
+## Childcare and Schools
 
-Provision of quality affordable childcare places is critical, both developmentally for children and also as an effective labour market intervention. Affordability of childcare is a factor, particularly so for low-income families, and is deemed as a barrier to employment73.
+Provision of quality affordable childcare places is critical, both developmentally for children and also as an effective labour market intervention. Affordability of childcare is a factor, particularly so for low-income families, and is deemed as a barrier to employment<sup>73</sup>.
 
 The RSES aims to address mis-alignment in the Region across a range of factors including school provision, facilities and child-friendly amenities. School provision is a key part of social infrastructure to be provided in tandem with housing provision. The RSES will seek to prioritise the alignment of targeted and planned population and employment growth with educational investment, including the provision of new schools on well-located sites within or close to existing built-up areas that meet the diverse needs of local populations.
 
@@ -20,13 +20,13 @@ Through local authority county development plans and local area plan policy, co-
 
 ![73 Indecon International Economic Consultants Indecon Report on Support for Childcare for Working Families and Implications for Employment, Prepared for Donegal County Childcare Committee, November 2013](assets/p211-f01.webp)
 
-## **Third Level Education and Lifelong Learning**
+## Third Level Education and Lifelong Learning
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
 Access to high quality education and training has an important role to play in developing sustainable and balanced communities in the Region. Third level institutions and higher education providers in the Region are a critical enabler of economic development, providing continuing professional development, advanced research, and facilities to support business growth and clustering. Universities are also vital in providing higher order skills necessary to attract and retain major international companies. Third level education should be complemented by further education and apprenticeship training.
 
-## **Childcare, Education and Life Long Learning**
+## Childcare, Education and Life Long Learning
 
 RPO 9.20: Support investment in the sustainable development of the Region's childcare services as an integral part of regional infrastructure to include:
 
@@ -47,15 +47,15 @@ The development of multi-campus Technological Universities will lead the develop
 
 The EMRA will support the provision of high quality education and training provision, including the allocation of sufficient sites and the development of childcare facilities, schools, colleges and universities in appropriate locations to cater for population growth targets under the RSES, to provide for greater educational choice to facilitate improvement in skills, and to assist in tackling disadvantage.
 
-## **Healthcare**
+## Healthcare
 
 The availability and access to health services is central to creating healthier places. In addressing lifestyle induced illness and an aging population, the provision of educative and primary health care can support lifestyle adjustments that help people avoid tertiary care, leading to a more effective and less burdened health-care system.
 
 Gaps in the Region's healthcare infrastructure, in particular the demand and capacity for primary care, acute care and social care services need to be addressed to meet the health care needs of a growing and ageing population, including the recommendations of the Trauma Steering Group – A Trauma System for Ireland.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Provision of Health Services**
+## Provision of Health Services
 
 RPO 9.23: Facilitate the development of primary health care centres, hospitals, clinics, and facilities to cater for the specific needs of an ageing population in appropriate urban areas in accordance with RSES settlement strategy and core strategies of development plans.
 

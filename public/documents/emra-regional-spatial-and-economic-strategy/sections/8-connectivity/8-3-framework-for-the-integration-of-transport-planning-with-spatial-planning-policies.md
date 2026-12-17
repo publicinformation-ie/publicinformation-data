@@ -23,7 +23,7 @@ Transport policies and objectives for the Midlands and County Louth, as well as 
 - Improvements to walking and cycling provision in towns and villages; and
 - Improvements to public transport provision in rural areas.
 
-At the most strategic level, the transport objectives underpinning the RSES are based on two complementary elements with the overarching goal of prioritising sustainable transport modes in order to achieve improvements in air quality, reduction in CO2 emissions and noise reduction:
+At the most strategic level, the transport objectives underpinning the RSES are based on two complementary elements with the overarching goal of prioritising sustainable transport modes in order to achieve improvements in air quality, reduction in CO<sub>2</sub> emissions and noise reduction:
 
 Table 8.1 sets out the hierarchy of policies and plans, against which transport policy in the EMRA area is formulated and implemented.
 
@@ -36,9 +36,9 @@ Key targets set out in the Government's Smarter Travel Policy in terms of modal 
 
 ![Figure 8.1: EMRA Strategic Transport Infrastructure](assets/p186-f01.webp)
 
-## **GUIDING PRINCIPLES**
+## GUIDING PRINCIPLES
 
-## **Integration of Land Use and Transport**
+## Integration of Land Use and Transport
 
 The RSES provides the basis for the integration of land use and transport planning in the Region, informing the preparation and implementation of plans, programmes and projects at all levels. To achieve this the EMRA, in conjunction with local authorities, the NTA and other agencies, will seek to apply the following Guiding Principles in statutory land use plans, taking into consideration the requirements of both urban and rural areas across the Region.
 
@@ -72,13 +72,13 @@ The RSES provides the basis for the integration of land use and transport planni
 - The management of space in town and village centres should deliver a high level of priority and permeability for walking, cycling and public transport modes to create accessible, attractive, vibrant and safe, places to work, live, shop and engage in community life. Accessibility by car does need to be provided for, but in a manner, which complements the alternative available modes. Local traffic management and the location / management of destination car parking should be carefully provided.
 - Planning at the local level should prioritise walking, cycling and public transport by maximising the number of people living within walking and cycling distance of their neighbourhood or district centres, public transport services, and other services at the local level such as schools.
 
-## **Local Transport Plans (LTP)**
+## Local Transport Plans (LTP)
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
 **Local Transport Plans (LTP) will represent the lowest** tier of the NPF's framework for the integration of land use and transport planning and the achievement of the NPF's objective of 'compact smart growth', they will be subject to further environmental assessment at local level as appropriate.
 
-## **Integration of Transport and Land Use Planning**
+## Integration of Transport and Land Use Planning
 
 RPO 8.1: The integration of transport and land use principles expressed in the transport strategy of the RSES.
 
@@ -94,19 +94,19 @@ The policies, objectives and measures which emerge from the LTPs shall be incorp
 
 The settlements for which Local Transport Plans will be made will include, but will not be limited to, Athlone, Dundalk, Drogheda, Arklow, Ashbourne, Balbriggan, Longford, Mullingar, Portlaoise, Naas, Navan, Newbridge, Tullamore, and Wicklow-Rathnew and certain large settlements or development areas within the Dublin Metropolitan Area.
 
-## **REGIONAL POLICY OBJECTIVE:**
+## REGIONAL POLICY OBJECTIVE:
 
-## **Regional Strategy for Freight Transport**
+## Regional Strategy for Freight Transport
 
 RPO 8.5: To support the preparation of a regional strategy for freight transport in collaboration with the
 
-## **REGIONAL POLICY OBJECTIVE:**
+## REGIONAL POLICY OBJECTIVE:
 
-## **Local Transport Plans**
+## Local Transport Plans
 
 RPO 8.6: In order to give local expression to the regional level Transport Strategy within the Region in conjunction
 
-## **Mobility Management Plan (MMP)**
+## Mobility Management Plan (MMP)
 
 ## The Role of Transport in Rural Development
 
@@ -122,9 +122,9 @@ This package generally includes measures to promote and improve the attractivene
 
 The planning process affords an opportunity to facilitate and deliver a more socially inclusive society through the mitigation of the built environment through better design, greater integration and accessibility across all societal needs and disabilities. Transport is one of a number of key policy areas through which social inclusion can be effectively addressed in this manner. Transport policies and investments will be developed to assist the greatest number of people with mobility, sensory and cognitive impairments in the shortest possible time with a particular focus on meeting the needs and opportunities of an ageing population.
 
-## **REGIONAL POLICY OBJECTIVE:**
+## REGIONAL POLICY OBJECTIVE:
 
-## **Mobility Management and Travel Plans**
+## Mobility Management and Travel Plans
 
 RPO 8.7: To promote the use of mobility management and travel plans to bring about behaviour change and more sustainable transport use.
 

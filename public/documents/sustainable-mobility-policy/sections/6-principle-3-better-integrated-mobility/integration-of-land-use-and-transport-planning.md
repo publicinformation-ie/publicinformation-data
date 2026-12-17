@@ -49,10 +49,10 @@ for cities and towns providing the necessary empirical evidence to support fundi
 
 The Southern Regional Assembly's (SRA) Regional Spatial and Economic Strategy (RSES) and Metropolitan Area Strategic Plans for Cork, Limerick-Shannon, and Waterford, set a vision for the Southern Region to become one of Europe's most "Creative", "Innovative", "Liveable" and "Greenest" regions.
 
-Through Interreg Europe's MATCH-UP Project19, the SRA with ARUP developed a "10 Minute Towns Framework20" to implement the RSES's Regional Policy 176 "10-Minute Cities and Towns". The concept promotes permeable mobility where access to all essential services is within a 10-minute walk/cycle or public transport connection from people's homes with benefits including lower emissions, improved health, placemaking and quality of life. The framework provides a step-by-step methodology for local authorities to map their cities and towns, providing guidance for catchment mapping, modelling walking/cycling networks, identifying constraints and required infrastructure improvements. Local authorities can use the framework in sustainable planning
+Through Interreg Europe's MATCH-UP Project<sup>19</sup>, the SRA with ARUP developed a "10 Minute Towns Framework<sup>20</sup>" to implement the RSES's Regional Policy 176 "10-Minute Cities and Towns". The concept promotes permeable mobility where access to all essential services is within a 10-minute walk/cycle or public transport connection from people's homes with benefits including lower emissions, improved health, placemaking and quality of life. The framework provides a step-by-step methodology for local authorities to map their cities and towns, providing guidance for catchment mapping, modelling walking/cycling networks, identifying constraints and required infrastructure improvements. Local authorities can use the framework in sustainable planning
 
 The SRA continues disseminating the attributes of 10 Minute Cities and Towns, increasingly supported through city and county development plans. The SRA will host learning workshops, in association with the Department of Transport and the NTA, to increase knowledge of transport policy support, guidance tools including the 10 Minute Cities and Towns Framework and funding streams for sustainable mobility actions in 2022 in the Southern Region.
 
-19 www.southernassembly.ie/eu-projects/MATCH-UP
+<sup>19</sup> www.southernassembly.ie/eu-projects/MATCH-UP
 
-20 www.southernassembly.ie/regional-planning/rses-implementation/10-minute-towns
+<sup>20</sup> www.southernassembly.ie/regional-planning/rses-implementation/10-minute-towns

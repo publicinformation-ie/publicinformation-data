@@ -5,7 +5,7 @@
 
 287
 
-## **TL701 Protected Roundabout with Cycle Priority**
+## TL701 Protected Roundabout with Cycle Priority
 
 Cyclist perspective view approaching roundabout
 
@@ -22,7 +22,7 @@ Cyclist perspective view approaching roundabout
 ![](assets/p290-f01.webp)
 ![](assets/p290-f02.webp)
 
-## **TL701 Protected Roundabout with Cycle Priority**
+## TL701 Protected Roundabout with Cycle Priority
 
 Cyclist perspective view approaching roundabout crossing
 

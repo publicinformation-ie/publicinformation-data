@@ -18,22 +18,22 @@ The EPA also reports that current and planned measures are unlikely to deliver t
 
 ![](assets/p021-f03.webp)
 
-## **Changing Our Land Use**
+## Changing Our Land Use
 
 ![](assets/p022-f01.webp)
 ![](assets/p022-f02.webp)
 
-### **Legacy Actions**
+### Legacy Actions
 
 ![](assets/p022-f03.webp)
 ![](assets/p022-f04.webp)
 ![](assets/p022-f05.webp)
 
-**Review progress towards 2030 KPI of an additional**  **30,000 ha of peatland rehabilitation and explore**  **potential to increase target**
+**Review progress towards 2030 KPI of an additional 30,000 ha of peatland rehabilitation and explore potential to increase target**
 
 ![](assets/p022-f06.webp)
 
-**Complete rehabilitation works on c.500ha of selected**  **wetlands sites and complete restoration plans for a**  **second phase**
+**Complete rehabilitation works on c.500ha of selected wetlands sites and complete restoration plans for a second phase**
 
 ### Completed CAP24 Action LU/25/1
 

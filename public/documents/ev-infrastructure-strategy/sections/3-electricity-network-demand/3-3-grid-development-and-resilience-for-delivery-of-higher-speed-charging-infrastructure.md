@@ -1,8 +1,8 @@
 # Grid Development and Resilience for Delivery of Higher-Speed Charging Infrastructure
 
-**Destination, en-route, and other fast-charging infrastructure is important for the continued**  **uptake of electric vehicles. Therefore, it is essential for the electricity grid to have the**  **capacity and resilience to support such demand. The grid must be supported by a smart and**  **equally-resilient charging network. Zero Emission Vehicles Ireland will intensively engage**  **with ESBN, EirGrid, CRU, and energy suppliers, as well as charge point and forecourt**  **operators, to ensure a timely and coordinated approach to energy provision and grid**  **management.**
+**Destination, en-route, and other fast-charging infrastructure is important for the continued uptake of electric vehicles. Therefore, it is essential for the electricity grid to have the capacity and resilience to support such demand. The grid must be supported by a smart and equally-resilient charging network. Zero Emission Vehicles Ireland will intensively engage with ESBN, EirGrid, CRU, and energy suppliers, as well as charge point and forecourt operators, to ensure a timely and coordinated approach to energy provision and grid management.**
 
-Even with off-peak overnight charging (AC 7 kW) as the baseline default charging option for most EV users, there remains a need for provision of higher-speed top-up charging at trip destinations or en route. In practice, this would involve higherspeed DC charging at power levels ranging from 50 kW up to 350 kW.
+Even with off-peak overnight charging (AC 7 kW) as the baseline default charging option for most EV users, there remains a need for provision of higher-speed top-up charging at trip destinations or en route. In practice, this would involve higher-speed DC charging at power levels ranging from 50 kW up to 350 kW.
 
 on AFIR requirements, this number will need to increase to between 780-1,320 rapid-charging points.
 

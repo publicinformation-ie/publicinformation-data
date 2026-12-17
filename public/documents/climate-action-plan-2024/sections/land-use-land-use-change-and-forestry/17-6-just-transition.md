@@ -2,7 +2,7 @@
 
 ![](assets/p320-f01.webp)
 
-**EU Just Transition Fund – Rehabilitation of degraded peatlands and**  **wetlands**
+**EU Just Transition Fund – Rehabilitation of degraded peatlands and wetlands**
 
 ## Integrated, structured, evidence-based approach
 

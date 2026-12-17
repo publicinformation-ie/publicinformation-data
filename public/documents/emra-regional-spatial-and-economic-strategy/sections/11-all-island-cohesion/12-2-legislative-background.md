@@ -6,9 +6,9 @@ The preparation, review and monitoring of the RSES, which replaces the Regional 
 
 Section 23 of the Planning and Development Act 2000 states "The objective of regional spatial and economic strategies shall be to support the implementation of the National Planning Framework and the economic policies and objectives of the Government by providing a long-term strategic planning and economic framework for the development of the region for which the strategies are prepared which shall be consistent with the National Planning Framework and the economic policies or objectives of the Government." The Eastern and Midland Regional Assembly commenced the statutory process of the formulation of the RSES in 2017 and the strategy was made by the elected members on June 28th 2019.
 
-## **Consistency with the Regional** **Spatial and Economic Strategy**
+## Consistency with the Regional Spatial and Economic Strategy
 
-### **Monitoring the Strategy**
+### Monitoring the Strategy
 
 **Section 27 of the Planning and Development Act 2000** requires that a planning authority shall ensure, when making a development plan or a local area plan, that the plan is consistent with any regional spatial and economic strategy in force for its area. Under the Act, regional assemblies are obliged to prepare submissions or observations in relation to the making of, and variations to, local authority development plans stating whether, in the opinion of the Regional Assembly, the development plan, and in particular its Core Strategy are consistent with the RSES in force for the area of the development plan. If, in the opinion of the Regional Assembly a development plan and its Core Strategy are not consistent with the RSES, the submission or observations and report shall include recommendations as to what amendments, in the opinion of the Regional Assembly, are required to ensure that they are consistent.
 

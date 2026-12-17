@@ -2,7 +2,7 @@
 
 ## Minister's Foreword
 
-We are now one year into the implementation phase of the *National Sustainable Mobility Policy* (SMP)1 – a policy that aims to transform how we travel, making sustainable journeys more attractive and feasible for all.
+We are now one year into the implementation phase of the *National Sustainable Mobility Policy* (SMP)<sup>1</sup> – a policy that aims to transform how we travel, making sustainable journeys more attractive and feasible for all.
 
 It will be enormously challenging to achieve our target of halving transport emissions by 2030, but this report shows that every week progress is being made. We will work hard to build on this momentum, providing people with access to reliable and realistic sustainable mobility options. In this way, we can achieve our targets together – through more walking and cycling and more use of new and enhanced public transport services especially in rural areas. If we move together, we can reap the benefits of sustainable mobility in terms of health, safety, and well-being.
 

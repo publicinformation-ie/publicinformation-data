@@ -10,13 +10,13 @@ Among the priorities of the National Transport Authority (NTA) are to encourage 
 
 As such, the NTA, in collaboration with South Dublin County Council and AECOM, have developed this policy guidance on how best to facilitate demand for walking and cycling in existing built-up areas. This relates to the retention and creation of linkages within the urban environment for people to walk and cycle from their homes to shops, schools, local services, places of work and public transport stops and stations. In the latter case, by providing connections to existing public transport services, access to these services will be improved and increased levels of use may be expected. This in turn supports enhancement of these public transport services through increased frequency and improved stop facilities, and can also make a key difference in decisions about service retentions.
 
-With this in mind, and in order to help achieve the above priorities, the NTA funds transport infrastructure measures which facilitate and promote walking, cycling and public transport. This funding programme builds upon work already being undertaken by local authorities aimed at addressing gaps in their transport networks. In many cases, these "gaps" comprise situations where demand for walking and cycling in towns and cities is not being met by the transport network. Locations where severance is "built-in" to the environment by high walls or a preponderance of culde-sacs, would be common examples. The NTA encourages the transformation of such neighbourhoods into permeable ones, where people can walk or cycle through areas safely and conveniently, and in a manner which confers a competitive advantage to these modes over motorised forms, particularly the private car.
+With this in mind, and in order to help achieve the above priorities, the NTA funds transport infrastructure measures which facilitate and promote walking, cycling and public transport. This funding programme builds upon work already being undertaken by local authorities aimed at addressing gaps in their transport networks. In many cases, these "gaps" comprise situations where demand for walking and cycling in towns and cities is not being met by the transport network. Locations where severance is "built-in" to the environment by high walls or a preponderance of cul-de-sacs, would be common examples. The NTA encourages the transformation of such neighbourhoods into permeable ones, where people can walk or cycle through areas safely and conveniently, and in a manner which confers a competitive advantage to these modes over motorised forms, particularly the private car.
 
 People need to access services and workplaces on a daily basis. An approach to urban development which creates choice in this regard is therefore required. This guidance note seeks to provide a basis for the delivery of this choice in existing built-up areas by promoting permeability for pedestrians and cyclists, thereby addressing the legacy of severance built-in to recent expansions of Irish towns and cities.
 
 ## Table of Contents
 
-### **Part I – The Concept of Permeability**
+### Part I – The Concept of Permeability
 
 | 1. | What is Permeability | 5 |
 | --- | --- | --- |
@@ -40,7 +40,6 @@ People need to access services and workplaces on a daily basis. An approach to u
 | 3.2 | Priority for Pedestrians and Cyclists | 21 |
 | 3.3 | Design of Links | 21 |
 | 3.4 3.5 | Junction Design Quality of Service Scoring | 23 23 |
-|  |  |  |
 | 4. | Alternatives to Right-of-Way Extinguishments25 |  |
 | 4.1 | Context | 25 |
 | 4.2 | Hidden Costs of Link Closures | 25 |
@@ -53,7 +52,6 @@ People need to access services and workplaces on a daily basis. An approach to u
 |  | 6.1.2 Identifying Areas with Poor Permeability | 30 |
 |  | 6.1.3 Consider Current Usage Patterns | 32 |
 | 6.2 | 6.1.4 Consulting With Residents and Local Elected Representatives Creating Outline Designs | 33 33 |
-|  |  |  |
 
 | 7. | Scheme Assessment36 |  |
 | --- | --- | --- |
@@ -81,7 +79,6 @@ People need to access services and workplaces on a daily basis. An approach to u
 |  | 10.1.5 Maintenance 10.1.6 Road Safety | 46 46 |
 |  | 10.1.7 Addressing Public Concerns | 46 |
 | 11. | Evaluation and Monitoring48 |  |
-|  |  |  |
 | 11.1 11.2 | Why evaluate? Evaluation Methods and Techniques | 48 48 |
 | 11.3 | Post Implementation Actions | 49 |
 | 11.4 | Updating the best practice guidelines | 51 |

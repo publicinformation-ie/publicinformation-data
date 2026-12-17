@@ -48,14 +48,14 @@ Department of Transport, Tourism and Sport
 |  |  | 2.7.5 Wicklow Port Company | 33 |
 |  |  | 2.7.6 Other ports of regional significance | 33 |
 |  |  | 2.7.7 Legislative amendments required for ports of regional significance | 33 |
-| 3. | Corporate Governance | | | |
+| 3. | Corporate Governance | | |
 |  | 3.1 | Introduction | 37 |
 |  | 3.2 | The Code of Practice for the Governance of State Bodies | 38 |
 |  | 3.3 | Port company boards | 38 |
 |  | 3.4 | Dividend policy | 39 |
 |  | 3.5 | Future funding | 40 |
 |  | 3.6 | Port company pensions | 40 |
-| 4. | Ports Policy and the Planning and Development System | | | | |
+| 4. | Ports Policy and the Planning and Development System | | |
 |  | 4.1 | Introduction | 43 |
 |  | 4.2 | Future capacity requirements | 43 |
 |  | 4.3 | Port master-planning | 45 |
@@ -104,7 +104,7 @@ Table 1.1: Ports, ownership structure, vessel arrivals, 2011
 | Wicklow | Port Company | 56 |
 | Youghal | Local Authority | 82 |
 
-*\** *In July 2011 Dundalk Port Company was dissolved and its functions transferred to Dublin Port Company.*
+*<sup>\*</sup> In July 2011 Dundalk Port Company was dissolved and its functions transferred to Dublin Port Company.*
 
 One harbour authority, Bantry Bay, operates under the aegis of the Department of Transport, Tourism and Sport, while local authorities run four ports. Finally, there are two fisheries centres where commercial freight traffic is incidental to their primary purposes, and one privately owned commercial port, Greenore.
 
@@ -156,7 +156,6 @@ This decline has alleviated the immediate national capacity concerns that came t
 | Table 2.12: | New Ross Port Company overview | 32 |
 | Table 2.13: | Wicklow Port Company overview | 33 |
 | Table 4.1: | Capacity reports | 44 |
-|  |  |  |
 
 ##### List of Figures
 
@@ -186,7 +185,7 @@ The organisational structure of Ireland's commercial ports sector has been large
 
 This structure of independent competing port companies has responded reasonably well to evolving market demands. However, with the difficult challenges now facing the sector, it is timely to reconsider whether the current structure is best suited to developing the type of port services and infrastructure required for the future.
 
-The port governance model in Ireland is broadly in line with the European norm. A recent survey by the European Sea Ports Organisation found *"that the*  *vast majority of port authorities in Europe are publicly*  *owned"* and that *"the ownership situation of port*  *authorities looks fairly stable"* (Verhoeven, 2011). The United Kingdom is an exception, with many ports having been privatised in the period since 1980. However, many important UK ports remain in public ownership. In Northern Ireland, Belfast, Warrenpoint and Derry remain in public ownership. Larne is privately owned.
+The port governance model in Ireland is broadly in line with the European norm. A recent survey by the European Sea Ports Organisation found *"that the vast majority of port authorities in Europe are publicly owned"* and that *"the ownership situation of port authorities looks fairly stable"* (Verhoeven, 2011). The United Kingdom is an exception, with many ports having been privatised in the period since 1980. However, many important UK ports remain in public ownership. In Northern Ireland, Belfast, Warrenpoint and Derry remain in public ownership. Larne is privately owned.
 
 ### Report of the Review Group on State Assets and Liabilities
 
@@ -196,11 +195,11 @@ The Review Group on State Assets and Liabilities contained two specific recommen
 
 Since the corporatisation of the State-owned ports, ports policy in Ireland has remained *laissez faire* with regard to the organisation and development of the sector. The port companies are each independently tasked with developing their particular port and commercial business, subject to certain reserved Ministerial functions.
 
-**Recommendation 29:** *The Review Group recommends*  *that the State-owned ports, including Rosslare, should*  *be re-structured into several competing multi-port*  *companies, built around Dublin, Cork and Shannon*  *Foynes. The Competition Authority should be consulted*  *concerning the amalgamation process.*
+**Recommendation 29:** *The Review Group recommends that the State-owned ports, including Rosslare, should be re-structured into several competing multi-port companies, built around Dublin, Cork and Shannon Foynes. The Competition Authority should be consulted concerning the amalgamation process.*
 
 Government has made two relatively minor interventions in the organisational structure of the sector since 1996. In 2000, Shannon Estuary Ports Company and Foynes Port Company were merged to form Shannon Foynes Port Company. In 2011, Dundalk Port Company was dissolved and its functions transferred to Dublin Port Company. Both of these interventions were reactive developments, which arose due to a port company encountering financial and corporate governance difficulties, rather than forming part of a broader ports policy development framework.
 
-**Recommendation 30:** *The Review Group recommends*  *the privatisation of some or all of the ports should be*  *considered, ideally after the recommended restructuring.*  *The adequacy of competition in the sector on an all-**Ireland basis should be reviewed prior to privatisation*  *and suitable regulatory arrangements instituted if*  *deemed necessary.*
+**Recommendation 30:** *The Review Group recommends the privatisation of some or all of the ports should be considered, ideally after the recommended restructuring. The adequacy of competition in the sector on an all-Ireland basis should be reviewed prior to privatisation and suitable regulatory arrangements instituted if deemed necessary.*
 
 The report's recommendations are attractive in their relative simplicity and clarity. However, the diversity of the Irish commercial ports sector militates against such a 'one size fits all' approach.
 
@@ -210,7 +209,7 @@ The report's recommendations are attractive in their relative simplicity and cla
 
 National Ports Policy is designed to ensure that the ports sector is capable of responding to these global trends. For ports that have a limited future in commercial shipping over the medium to long term, a development framework that best suits their individual circumstances is required.
 
-The core objective of National Ports Policy is to facilitate a competitive and effective market for maritime transport services. Since we are an island nation, it is critically important that our international maritime gateways be fit for purpose. The longterm international trend in ports and shipping is to consolidate resources in order to achieve optimum efficiencies of scale. This has knock-on effects in terms of vessel size, the depth of water required at ports and the type and scale of port hinterland transport connections.
+The core objective of National Ports Policy is to facilitate a competitive and effective market for maritime transport services. Since we are an island nation, it is critically important that our international maritime gateways be fit for purpose. The long-term international trend in ports and shipping is to consolidate resources in order to achieve optimum efficiencies of scale. This has knock-on effects in terms of vessel size, the depth of water required at ports and the type and scale of port hinterland transport connections.
 
 The ports differ greatly in current capability and future potential. This policy recognises the role played by all our ports, while acknowledging the differences between them.
 
@@ -218,17 +217,17 @@ National Ports Policy therefore categorises those ports that handle commercial f
 
 These trends are not new and have over the years led to gradual consolidation among Irish commercial ports. Commercial shipping no longer uses ports such as Arklow and Westport, which were once busy commercial ports. The economic downturn has accelerated this process; port traffic has increasingly gravitated towards the larger ports in recent years to avail of capacity and economies of scale, in particular ship size. These trends in both a global and Irish context are highlighted in Tables 2.1, 2.2 and 2.3 below. These trends present obvious opportunities for development at some ports and challenges for others.
 
-#### **Ports of National Significance (Tier 1)**
+#### Ports of National Significance (Tier 1)
 
-*Dublin Port Company, the Port of Cork Company and*  *Shannon Foynes Port Company*
+*Dublin Port Company, the Port of Cork Company and Shannon Foynes Port Company*
 
-#### **Ports of National Significance (Tier 2)**
+#### Ports of National Significance (Tier 2)
 
 *The Port of Waterford Company and Rosslare Europort*
 
-#### **Ports of Regional Significance**
+#### Ports of Regional Significance
 
-*Drogheda Port Company, Dún Laoghaire Harbour*  *Company, Galway Harbour Company, New Ross Port*  *Company, Wicklow Port Company and all other ports*  *that handle commercial freight*
+*Drogheda Port Company, Dún Laoghaire Harbour Company, Galway Harbour Company, New Ross Port Company, Wicklow Port Company and all other ports that handle commercial freight*
 
 Sections 2.5–2.7 deal with this categorisation and the individual port companies in greater detail.
 
@@ -280,7 +279,7 @@ It must be acknowledged that competition between ports can be limited due to the
 
 For inclusion in the core network, ports must enjoy significant volumes of freight and/or passenger traffic, have a high level of international connectivity and, by 2030, be connected to the core European rail and road network.
 
-A number of studies completed since port corporatisation in the late 1990s, such as the *Assessment of Shipping Costs to and from Irish ports*  *2000*, the *Performance Audit of State Ports in 2001* and the Forfás *Assessment of Port Services – Issues*  *for Enterprise 2009*, have all referred positively to the competitive conditions in the sector. However, no specific independent study of competition in the sector has been undertaken to date.
+A number of studies completed since port corporatisation in the late 1990s, such as the *Assessment of Shipping Costs to and from Irish ports 2000*, the *Performance Audit of State Ports in 2001* and the Forfás *Assessment of Port Services – Issues for Enterprise 2009*, have all referred positively to the competitive conditions in the sector. However, no specific independent study of competition in the sector has been undertaken to date.
 
 The Minister for Jobs, Enterprise and Innovation announced in June 2012 that he had requested the Competition Authority to carry out a study of the ports sector in Ireland. In line with commitments given in the Action Plan for Jobs, the Competition Authority will publish the results of this market study in 2013. Its outcome will inform future Government policy on competition in the ports sector, and the Department of Transport, Tourism and Sport will deliver a reasoned response to any recommendations made to the Department within six months of publication.
 
@@ -298,7 +297,7 @@ Competition within the sector exists both in terms of inter-port competition and
 
 Dublin Port Company is the State's largest port company. It handles approx. 43% of all seaborne trade in the State. The port's importance is even more pronounced in the higher-value unitised (LoLo and RoRo) sectors, where it handles approx. 70% of all LoLo and 85% of all RoRo trade in the State (IMDO, 2012a).
 
-The criteria used by the European Commission are broadly similar to those used in identifying the **Ports of**  **National Significance (Tier 1)**. These are the ports that:
+The criteria used by the European Commission are broadly similar to those used in identifying the **Ports of National Significance (Tier 1)**. These are the ports that:
 
 - are responsible for at least 15% to 20% of overall tonnage through Irish ports, and
 - have clear potential to lead the development of future port capacity in the medium and long term, when and as required.
@@ -311,7 +310,7 @@ Three ports are proposed for inclusion in the TEN-T core network: Dublin, Cork a
 - Reintegration of the port with the city.
 - Development of the port to the highest environmental standards.
 
-**The continued commercial development of these**  **three Ports of National Significance (Tier 1) is a key**  **objective of National Ports Policy**.
+**The continued commercial development of these three Ports of National Significance (Tier 1) is a key objective of National Ports Policy**.
 
 In relation to the TEN-T core network, it is proposed that the Greater Dublin Area (GDA) Ports Cluster be included as a core port. This port cluster concept encompasses the existing ports within the GDA, and any future port facilities that might be developed up to 2050. This is consistent with the current Regional Planning Guidelines for the GDA 2010–2022, which support examination of the expansion of Dublin Port and/or a new port facility on the east coast of the GDA.
 
@@ -319,7 +318,7 @@ It is recognised that the location of Dublin Port Company inevitably gives the p
 
 The Government endorses the core principles underpinning the company's Masterplan, and the continued commercial development of Dublin Port Company is a key strategic objective of National Ports Policy.
 
-However, National Ports Policy categorises only Dublin Port Company as a Port of National Significance (Tier 1)1 within the Greater Dublin Area.
+However, National Ports Policy categorises only Dublin Port Company as a Port of National Significance (Tier 1)<sup>1</sup> within the Greater Dublin Area.
 
 Table 2.4: Dublin Port Company overview
 
@@ -331,9 +330,9 @@ Table 2.4: Dublin Port Company overview
 | Profit after Interest and Tax (€'000) | 14,063 | 20,534 | 27,911 |
 | Employees | 455 | 152 | 145 |
 
-*\** *1998 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 1998 was the first full financial year as a commercial port company*
 
-*1 National Ports Policy categorises Dún Laoghaire Harbour Company*  *and Drogheda Port Company as Ports of Regional Significance*  *(see section 2.7).*
+*<sup>1 </sup>National Ports Policy categorises Dún Laoghaire Harbour Company and Drogheda Port Company as Ports of Regional Significance (see section 2.7).*
 
 ### Port of Cork Company and Shannon Foynes Port Company
 
@@ -349,11 +348,11 @@ Shannon Foynes Port Company is the largest bulk port in the country and handles 
 
 The company has sought to diversify into other sectors through, for example, promoting the estuary as a specialist energy hub, in particular in the emerging, experimental ocean energy sector (offshore wind and wave energy).
 
-The Port of Cork's *Strategic Development Plan*  *Review*, published in 2010, outlined the company's intention over time to relocate commercial trade to the lower harbour area at Ringaskiddy. The Port of Cork is continuing to engage with relevant stakeholders with a view to a phased implementation of this review's recommendations.
+The Port of Cork's *Strategic Development Plan Review*, published in 2010, outlined the company's intention over time to relocate commercial trade to the lower harbour area at Ringaskiddy. The Port of Cork is continuing to engage with relevant stakeholders with a view to a phased implementation of this review's recommendations.
 
 Shannon Foynes Port Company is currently undertaking a master-planning exercise with a view to outlining its vision for its development over the next 30 years. In addition, it is working with other stakeholders in the Shannon estuary area on the completion of an Integrated Framework Plan for the estuary as a whole, as provided for in the Mid-West Regional Planning Guidelines.
 
-The Government endorses the core principles underpinning the company's *Strategic Development*  *Plan Review*, and the continued commercial development of the Port of Cork Company is a key strategic objective of National Ports Policy.
+The Government endorses the core principles underpinning the company's *Strategic Development Plan Review*, and the continued commercial development of the Port of Cork Company is a key strategic objective of National Ports Policy.
 
 National Ports Policy clearly identifies as a matter of reasonable priority the improvement of the road and rail freight connections to Shannon Foynes Port. In particular, it supports the re-opening of the rail freight connection, provided it is commercially viable.
 
@@ -369,7 +368,7 @@ Table 2.5: Port of Cork Company overview
 | Profit after Interest and Tax (€'000) | 5,543 | 2,114 | 1,197 |
 | Employees | 104 | 107 | 107 |
 
-*\** *1998 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 1998 was the first full financial year as a commercial port company*
 
 Table 2.6: Shannon Foynes Port Company overview
 
@@ -381,7 +380,7 @@ Table 2.6: Shannon Foynes Port Company overview
 | Profit after Interest and Tax (€'000) | -2,945 | 1,103 | 2,728 |
 | Employees | 55 | 44 | 42 |
 
-*\** *2001 was the first full financial year of the amalgamated Shannon Foynes Port Company*
+*<sup>\*</sup> 2001 was the first full financial year of the amalgamated Shannon Foynes Port Company*
 
 ### Ports of National Significance (Tier 2)
 
@@ -395,7 +394,7 @@ National Ports Policy also identifies a second tier of ports, **Ports of Nationa
 - have the clear, demonstrable potential to handle higher volumes of unitised traffic, and
 - have the existing transport links to serve a wider, national marketplace beyond their immediate region.
 
-#### **The Government is committed to acting to ensure** **that both the Port of Waterford and Rosslare** **Europort achieve their full potential.**
+#### The Government is committed to acting to ensure that both the Port of Waterford and Rosslare Europort achieve their full potential.
 
 Arising from consideration of the recently completed study of the Port of Waterford (see section 2.6.1), and the external advice commissioned by the Department in relation to Rosslare Europort (see section 2.6.2), the Government will publish a pathway for these two ports of Ports of National Significance (Tier 2) to achieve their full potential.
 
@@ -421,9 +420,9 @@ Table 2.7: Port of Waterford Company overview
 | Profit after Interest and Tax (€'000) | -975 | -574 | -440 |
 | Employees | 15 | 38\*\* | 35\*\* |
 
-*\** *2000 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 2000 was the first full financial year as a commercial port company*
 
-*\*\** *2010 and 2011 employee figures include those employed in Waterford Container Terminal Ltd. a wholly owned subsidiary of the Company since 2001.*
+*<sup>\*\*</sup> 2010 and 2011 employee figures include those employed in Waterford Container Terminal Ltd. a wholly owned subsidiary of the Company since 2001.*
 
 ![Figure 2.1: Port of Waterford – traffic share as a percentage of total market](assets/p026-f01.webp)
 
@@ -451,11 +450,11 @@ Rosslare Europort is the fourth largest port in terms of overall tonnage handled
 
 *Pages 27–28*
 
-A number of studies (including the *High Level Review*  *of the State Commercial Ports*, 2003, and the Joint Committee on Transport's *Report on the Ports Sector*, 2010) have highlighted the potentially inhibiting factor of the port's unusual legislative and operational status, when compared to the other State-owned ports, and recommended its integration within the State commercial port governance framework.
+A number of studies (including the *High Level Review of the State Commercial Ports*, 2003, and the Joint Committee on Transport's *Report on the Ports Sector*, 2010) have highlighted the potentially inhibiting factor of the port's unusual legislative and operational status, when compared to the other State-owned ports, and recommended its integration within the State commercial port governance framework.
 
 While commercial shipping in Ireland is centred on the five Ports of National Significance referred to above, 14 other ports handle commercial traffic and function as important facilitators of trade for their regional and local hinterland. They collectively handle 8% of total commercial traffic in the State.
 
-As seen in Table 2.8, of these 14 ports, five are Stateowned port companies: Drogheda Port Company, Dún Laoghaire Harbour Company, Galway Harbour Company, New Ross Port Company and Wicklow Port Company.
+As seen in Table 2.8, of these 14 ports, five are State-owned port companies: Drogheda Port Company, Dún Laoghaire Harbour Company, Galway Harbour Company, New Ross Port Company and Wicklow Port Company.
 
 National Ports Policy is committed to ensuring that the full commercial and operational potential of Rosslare Europort is achieved. Therefore, external advice has been sought in order to analyse in depth the commercial and operational performance of the port, and if necessary to make recommendations as to any changes in its future corporate governance and/or operational structures.
 
@@ -484,11 +483,11 @@ However, the National Ports Policy recognises the importance of these ports in s
 
 In the European Union there are many instances of successful commercial ports whose ownership is vested in local or regional government. The review of port ownership structures published by the European Sea Ports Organisation in 2011 (Verhoeven, 2011) indicated that almost 41% of the ports surveyed were controlled by some level of government other than central government.
 
-The remaining nine ports2 are operated by local authorities, are fishery harbour centres in which commercial freight traffic is incidental to their primary function, or are privately owned.
+The remaining nine ports<sup>2</sup> are operated by local authorities, are fishery harbour centres in which commercial freight traffic is incidental to their primary function, or are privately owned.
 
 The volume of traffic handled at the five smaller State-owned port companies has declined in both absolute and relative terms over the past decade. Collectively, these five companies now handle just 3% of total tonnage.
 
-In relation to the five smaller State commercial port companies, it is clear that, notwithstanding their continuing importance as regional ports, they are not facilities of national significance that would justify their control and oversight by the Department of Transport, Tourism and Sport. There are more appropriate local governance structures that are better placed to ensure that the maximum potential for the regional hinterland of each such port is best achieved. Integration within local governance structures would also facilitate examination of the potential role offered by local or regional privatesector interests in particular circumstances.
+In relation to the five smaller State commercial port companies, it is clear that, notwithstanding their continuing importance as regional ports, they are not facilities of national significance that would justify their control and oversight by the Department of Transport, Tourism and Sport. There are more appropriate local governance structures that are better placed to ensure that the maximum potential for the regional hinterland of each such port is best achieved. Integration within local governance structures would also facilitate examination of the potential role offered by local or regional private-sector interests in particular circumstances.
 
 It is clear that there is no longer a need for central Government shareholding in those State commercial port companies that fulfil a regional or local need. The longer-term development of these ports is best placed within their regional and local communities to allow both develop in a manner that is mutually beneficial.
 
@@ -510,7 +509,7 @@ Table 2.9: Drogheda Port Company overview
 | Profit after Interest and Tax (€'000) | 458 | 161 | 521 |
 | Employees | 20 | 13 | 10 |
 
-*\** *1998 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 1998 was the first full financial year as a commercial port company*
 
 ### Drogheda Port Company
 
@@ -532,7 +531,7 @@ The Department will initiate discussions with the local authority and the Harbou
 
 *Pages 29–29*
 
-Dún Laoghaire Harbour Company is the smallest of the State commercial port companies in terms of overall freight tonnage handled in 2011. However, it remains the third largest passenger ferry port in the State, after Dublin and Rosslare. In recent years the harbour has moved away from commercial portrelated business and is increasingly viewed as a centre for marine-related tourism and recreational activities.
+Dún Laoghaire Harbour Company is the smallest of the State commercial port companies in terms of overall freight tonnage handled in 2011. However, it remains the third largest passenger ferry port in the State, after Dublin and Rosslare. In recent years the harbour has moved away from commercial port-related business and is increasingly viewed as a centre for marine-related tourism and recreational activities.
 
 ### Galway Harbour Company
 
@@ -552,7 +551,7 @@ Table 2.10: Dún Laoghaire Harbour Company overview
 | Profit after Interest and Tax (€'000) | 1,957 | 302 | -829 |
 | Employees | 60 | 40 | 28 |
 
-*\** *1998 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 1998 was the first full financial year as a commercial port company*
 
 Similar to Dún Laoghaire harbour, the location of the harbour close to Galway's city centre limits its potential for further expansion in terms of increasing trade. However, the inner harbour is an immensely attractive location for the development of marine tourism and leisure facilities, in particular a marina, as well as for urban redevelopment.
 
@@ -560,7 +559,7 @@ and corporate governance oversight of the Harbour Company from the Department to
 
 The Department will initiate discussions with the local authorities, the Harbour Company and other relevant stakeholders to determine the most suitable method of transfer, within the framework set out in section 2.7.7.
 
-While there is no Exchequer support available for these developments, National Ports Policy endorses the development proposals in respect of the inner harbour, as referred to in the *Regional Planning*  *Guidelines for the West Region 2010–2022* and the *Galway City Development Plan 2011–2017*, for marine tourism and leisure facilities as well as for urban redevelopment and regeneration. Furthermore, the Government notes the return of cruise tourist traffic to Galway harbour in 2012, and supports the company's efforts to develop this business.
+While there is no Exchequer support available for these developments, National Ports Policy endorses the development proposals in respect of the inner harbour, as referred to in the *Regional Planning Guidelines for the West Region 2010–2022* and the *Galway City Development Plan 2011–2017*, for marine tourism and leisure facilities as well as for urban redevelopment and regeneration. Furthermore, the Government notes the return of cruise tourist traffic to Galway harbour in 2012, and supports the company's efforts to develop this business.
 
 ### New Ross Port Company
 
@@ -586,7 +585,7 @@ Table 2.11: Galway Harbour Company overview
 | Profit after Interest and Tax (€'000) | 128 | 312 | 1,472 |
 | Employees | 14 | 16 | 14 |
 
-*\** *1998 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 1998 was the first full financial year as a commercial port company*
 
 Table 2.12: New Ross Port Company overview
 
@@ -598,7 +597,7 @@ Table 2.12: New Ross Port Company overview
 | Profit after Interest and Tax (€'000) | 123 | -45 | -42 |
 | Employees | 11 | 5 | 5 |
 
-*\** *1998 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 1998 was the first full financial year as a commercial port company*
 
 ### Wicklow Port Company and Legislative amendments required for ports of regional significance
 
@@ -645,7 +644,7 @@ Table 2.13: Wicklow Port Company overview
 | Profit after Interest and Tax (€'000) | 96 | -266 | -26 |
 | Employees | 3 | 3 | 3 |
 
-*\** *2003 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 2003 was the first full financial year as a commercial port company*
 
 **Image Credit:** Drogheda Port Company
 
@@ -715,9 +714,9 @@ The Department is committed to ensuring that regular meetings at both Ministeria
 
 #### 3.3 Port company boards
 
-The *Ports Policy Statement* 2005 proposed a reduction in the total number of directors in order to ensure that boards were *"more focused and clearly aligned, on*  *an individual member level, solely on the achievement*  *of the commercial objectives and well-being of the port*  *company"*. Amendments contained in the Harbours (Amendment) Act 2009 have facilitated a gradual reduction in board size from 12 to eight, and by the end of 2012 all port company boards will comprise no more than eight directors.
+The *Ports Policy Statement* 2005 proposed a reduction in the total number of directors in order to ensure that boards were *"more focused and clearly aligned, on an individual member level, solely on the achievement of the commercial objectives and well-being of the port company"*. Amendments contained in the Harbours (Amendment) Act 2009 have facilitated a gradual reduction in board size from 12 to eight, and by the end of 2012 all port company boards will comprise no more than eight directors.
 
-All State bodies, including the port companies, must adhere to the requirements of the *Code of Practice for*  *the Governance of State Bodies*.
+All State bodies, including the port companies, must adhere to the requirements of the *Code of Practice for the Governance of State Bodies*.
 
 The code seeks to provide a framework for the application of best practice in corporate governance across the State sector. Government expects State bodies to provide leadership by meeting the highest standards in all their commercial and non-commercial dealings.
 
@@ -725,9 +724,9 @@ For each company to achieve its full potential, it is essential that its board b
 
 Nevertheless, the code acknowledges that some of its requirements may be too onerous for smaller State bodies. In such cases, and as outlined in section 1.1 of the code, those bodies may engage with their parent Department to seek a more proportional approach toward the application of certain provisions.
 
-The *Code of Practice for the Governance of State*  *Bodies* states that boards should regularly review their operation and seek to identify ways to improve effectiveness. The code suggests that this review should include an identification of gaps in competencies at board level; it states that, where such gaps are identified, chairpersons should advise the Minister in due time ahead of any vacancies arising. A number of chairpersons have availed of this opportunity. The Government encourages this practice among the State commercial ports.
+The *Code of Practice for the Governance of State Bodies* states that boards should regularly review their operation and seek to identify ways to improve effectiveness. The code suggests that this review should include an identification of gaps in competencies at board level; it states that, where such gaps are identified, chairpersons should advise the Minister in due time ahead of any vacancies arising. A number of chairpersons have availed of this opportunity. The Government encourages this practice among the State commercial ports.
 
-As part of the broader framework for re-organisation referred to in the section on 'Organisational and Ownership Structure', the proposed realignment of those smaller ports of regional importance within more appropriate governance structures will also allow them avail of shared resources in the area of corporate services. This is in line with the recommendations contained in the *Public Sector*  *Reform Plan*, and in addition will alleviate concerns about the onerous nature of ensuring compliance with corporate governance requirements, among what are some of the smallest State commercial companies in existence.
+As part of the broader framework for re-organisation referred to in the section on 'Organisational and Ownership Structure', the proposed realignment of those smaller ports of regional importance within more appropriate governance structures will also allow them avail of shared resources in the area of corporate services. This is in line with the recommendations contained in the *Public Sector Reform Plan*, and in addition will alleviate concerns about the onerous nature of ensuring compliance with corporate governance requirements, among what are some of the smallest State commercial companies in existence.
 
 In line with the Government's commitment to ensure greater transparency in the State board appointment process, the Department has advertised publicly for expressions of interest from suitably qualified members of the public to serve on the boards of bodies under the Department's remit, including the port companies. This process has attracted a wider and more diverse range of candidates for port board positions than the existing statutory consultation process, which involves formal consultation with stakeholder organisations. Therefore, it is proposed to remove the statutory consultation in favour of the broader expressionsof-interest process. However, it shall continue to be the practice, on a non-statutory basis, to consult the existing stakeholders on an annual basis with regard to forthcoming board vacancies.
 
@@ -741,7 +740,7 @@ It is important that all board members be aware that they are Ministerial appoin
 
 interests. To ensure that conflicts of interests do not arise, the Harbours (Amendment) 2009 Act prevents ports users from being appointed to port company boards. Furthermore, the previous practice of having local authority members directly appointed by right to the board of port companies was ended.
 
-The Report of the *Review Group on State Assets and*  *Liabilities* stated that, in respect of cash dividends from the commercial State bodies generally, financial returns were *"low and reliability is patchy"* (Review Group, 2011). The report also stated that the general financial performance of the ports had been disappointing since corporatisation, particularly in respect of the financial return to the State.
+The Report of the *Review Group on State Assets and Liabilities* stated that, in respect of cash dividends from the commercial State bodies generally, financial returns were *"low and reliability is patchy"* (Review Group, 2011). The report also stated that the general financial performance of the ports had been disappointing since corporatisation, particularly in respect of the financial return to the State.
 
 Under section 177 of the Local Government Act 2001, local authority members are obliged to withdraw from deliberations in which they may have any interest other than that of a public representative. In November 2008 for example, the three Dublin City councillors who then sat on the board of Dublin Port Company were forced to withdraw from a council discussion on the company's planning application to reclaim and develop 21 hectares of foreshore. Given such potential conflict of interest, it is proposed to appoint local authority members to the board of commercial port companies only in exceptional circumstances.
 
@@ -763,7 +762,7 @@ Finally, National Ports Policy places a strong emphasis on the retention of corp
 
 *Pages 38–38*
 
-The National Pensions Framework, published in 2010, recognised that there are *"significant problems with*  *the typical current design for funded defined benefit*  *schemes"*, while stating that any changes to schemes remain *"a matter for negotiation at scheme level*  *between employees, unions, trustees and employers"*.
+The National Pensions Framework, published in 2010, recognised that there are *"significant problems with the typical current design for funded defined benefit schemes"*, while stating that any changes to schemes remain *"a matter for negotiation at scheme level between employees, unions, trustees and employers"*.
 
 The policy outlined in the 2005 *Ports Policy Statement* that the ports sector should receive no further Exchequer funding for infrastructure development or otherwise will be maintained.
 
@@ -823,7 +822,7 @@ AVERAGE GROSS TONNAGE
 
 The port governance model in Ireland is broadly in line with that elsewhere in Europe. This model is one of publicly controlled port authorities with high levels of private-sector involvement in the provision of infrastructure and services.
 
-The core objective of National Ports Policy is to facilitate a competitive and effective market for maritime transport services. The long-term international trend in ports and shipping is toward increased consolidation of resources in order to achieve optimum efficiencies of scale. This has knockon effects in terms of vessel size, the depths of water required at ports and the type and scale of port hinterland transport connections.
+The core objective of National Ports Policy is to facilitate a competitive and effective market for maritime transport services. The long-term international trend in ports and shipping is toward increased consolidation of resources in order to achieve optimum efficiencies of scale. This has knock-on effects in terms of vessel size, the depths of water required at ports and the type and scale of port hinterland transport connections.
 
 Two ports fulfil these criteria: the Port of Waterford Company and Rosslare Europort.
 
@@ -858,11 +857,11 @@ The Department intends to monitor the on-going development of port performance i
 
 The provision of adequate and efficient capacity into the future remains a crucial strategic objective; however, ports policy is not prescriptive as regards the location of future port capacity.
 
-It is clear that there is no short-term pressure on national port capacity; however, the planning and development of large-scale infrastructure such as commercial port development demands a longterm vision.
+It is clear that there is no short-term pressure on national port capacity; however, the planning and development of large-scale infrastructure such as commercial port development demands a long-term vision.
 
-It is important that the boards of the State commercial port companies be comprised of individuals with the appropriate mix of commercial, legal and accountancy skills required of any commercial company. In line with the recommendations of the *Code of Practice for*  *the Governance of State Bodies*, the boards of the State commercial port companies should identify any gaps in competencies at board level and advise the Minister in due time ahead of any vacancies arising.
+It is important that the boards of the State commercial port companies be comprised of individuals with the appropriate mix of commercial, legal and accountancy skills required of any commercial company. In line with the recommendations of the *Code of Practice for the Governance of State Bodies*, the boards of the State commercial port companies should identify any gaps in competencies at board level and advise the Minister in due time ahead of any vacancies arising.
 
-The planning, financing and development of largescale infrastructure projects, such as major port capacity proposals, require significant organisational, operational and financial resources. It is important that, in the State commercial ports sector, bodies bringing forward significant port capacity developments have the resources required to ensure that the State's and the public's interest is protected and enhanced.
+The planning, financing and development of large-scale infrastructure projects, such as major port capacity proposals, require significant organisational, operational and financial resources. It is important that, in the State commercial ports sector, bodies bringing forward significant port capacity developments have the resources required to ensure that the State's and the public's interest is protected and enhanced.
 
 All Ports of National Significance are expected to establish a clear financial dividend policy in line with broader Government policy. Where the Minister is not satisfied with the dividend policy adopted by a port company, consideration may be given to a Ministerial direction pursuant to section 41(4)(b) of the Harbours Act 1996.
 
@@ -874,7 +873,7 @@ The policy outlined in the 2005 *Ports Policy Statement* that the ports sector s
 
 Shareholder support for major port capacity developments designed to address national capacity requirements will only be considered within this framework.
 
-Ports are frequently located in estuaries or coastal zones which are recognised as being *"among the*  *most dynamic and complex ecosystems in the world"* (Commission of the European Communities, 2011a). Development within such complex and sensitive areas is subject to stringent oversight at both a national and European level.
+Ports are frequently located in estuaries or coastal zones which are recognised as being *"among the most dynamic and complex ecosystems in the world"* (Commission of the European Communities, 2011a). Development within such complex and sensitive areas is subject to stringent oversight at both a national and European level.
 
 A number of our Ports of National Significance have completed or commenced port masterplanning exercises. These companies should engage with the relevant planning authorities to ensure that port masterplans and relevant planning and development strategies are complementary and consistent.
 
@@ -914,7 +913,7 @@ The sustainable development of the port sector depends to a large extent on the 
 
 National Ports Policy is not prescriptive as regards the specific location of future port capacity. Locational indications regarding the specific location of future port capacity developments are incorporated within the existing planning and development hierarchy. The role of National Ports Policy is to establish a framework for setting out the likely requirements in the future, to highlight the strategic importance of providing for the continued development of the commercial port network, and to set out the bodies tasked with developing this additional capacity.
 
-The provision of adequate and efficient capacity into the future is a crucial Government strategic objective. The policy review consultation document listed a number of emerging trends in global maritime transportation, which provide important indicators as to what may be required to ensure *"adequate and*  *efficient capacity"* (Department of Transport, 2010) at Irish ports into the future.
+The provision of adequate and efficient capacity into the future is a crucial Government strategic objective. The policy review consultation document listed a number of emerging trends in global maritime transportation, which provide important indicators as to what may be required to ensure *"adequate and efficient capacity"* (Department of Transport, 2010) at Irish ports into the future.
 
 ![Figure 4.1: Average gross tonnage of vessels calling at Irish ports](assets/p041-f01.webp)
 
@@ -930,17 +929,17 @@ As can be seen in Table 4.1, the Department has previously commissioned several 
 
 Shareholder support for major port capacity developments designed to address national capacity requirements will only be considered within the framework established above.
 
-The most recent report was the *Dublin Port National*  *Development Plan Study*, conducted in 2009. It referred to the need for significant additional unitised port capacity within the Greater Dublin Area emerging in the 2020–2030 period. This was incorporated into the most recent Regional Planning Guidelines for the area.
+The most recent report was the *Dublin Port National Development Plan Study*, conducted in 2009. It referred to the need for significant additional unitised port capacity within the Greater Dublin Area emerging in the 2020–2030 period. This was incorporated into the most recent Regional Planning Guidelines for the area.
 
 In light of the importance of the planning for future capacity, the Department of Transport, Tourism and Sport intends to instigate a more formalised approach toward capacity forecasting through commissioning independent analyses at regular intervals from 2018 onwards.
 
-Since publication of that report, the unitised market sectors have experienced fluctuating and differing fortunes; LoLo traffic in the State fell by 8% in the period 2009–2011 while RoRo traffic increased by 8% in the same period. However, recent analysis by both Dublin and Cork port companies indicates that the conclusions of the *Dublin Port National Development*  *Plan Study* remain largely valid and the State will require additional significant unitised capacity in the post-2030 period.
+Since publication of that report, the unitised market sectors have experienced fluctuating and differing fortunes; LoLo traffic in the State fell by 8% in the period 2009–2011 while RoRo traffic increased by 8% in the same period. However, recent analysis by both Dublin and Cork port companies indicates that the conclusions of the *Dublin Port National Development Plan Study* remain largely valid and the State will require additional significant unitised capacity in the post-2030 period.
 
 As part of broader Departmental work on freight policy, the Department will establish a format for regular, on-going origin and destination surveys in order to independently establish freight flows to/ from the ports. The Irish Maritime Development Office (IMDO) has conducted research on this matter and is expected to report shortly to the Department.
 
 In addition to the above, there are other emerging capacity requirements and opportunities in other areas, including cruise tourism and the offshore energy market.
 
-The planning, financing and development of largescale infrastructure projects, such as major port capacity proposals, requires significant organisational, operational and financial resources. It is important that, in the State commercial ports sector, bodies bringing forward significant port capacity developments have the resources required to ensure that the State's and the public's interest is protected and enhanced.
+The planning, financing and development of large-scale infrastructure projects, such as major port capacity proposals, requires significant organisational, operational and financial resources. It is important that, in the State commercial ports sector, bodies bringing forward significant port capacity developments have the resources required to ensure that the State's and the public's interest is protected and enhanced.
 
 Table 4.1: Capacity reports
 
@@ -960,17 +959,17 @@ In the cruise tourism market, a number of initiatives are under way or under con
 
 Efficient hinterland connections are critically important to any port's ability to facilitate large volumes of traffic. The European Commission's *Communication on a European Ports Policy*, published in 2007, highlights the importance of reliable and sustainable hinterland connections as part of an integrated transport chain.
 
-In relation to the emerging ocean energy sector, the recently published IMDO *Report on Irish Ports'*  *Offshore Renewable Energy Services* concluded that the three Ports of National Significance (Tier 1) had the greatest potential in servicing current and future demand in the offshore renewable energy sector. The report additionally identified the two Ports of National Significance (Tier 2), as well as Galway Harbour Company and Killybegs Fishery Harbour Centre, as having important potential in terms of servicing future demand in this sector. National Ports Policy endorses these findings.
+In relation to the emerging ocean energy sector, the recently published IMDO *Report on Irish Ports' Offshore Renewable Energy Services* concluded that the three Ports of National Significance (Tier 1) had the greatest potential in servicing current and future demand in the offshore renewable energy sector. The report additionally identified the two Ports of National Significance (Tier 2), as well as Galway Harbour Company and Killybegs Fishery Harbour Centre, as having important potential in terms of servicing future demand in this sector. National Ports Policy endorses these findings.
 
 Such connections will also be an important feature of the revised TEN-T proposals. All TEN-T core ports must be connected to both the TEN-T core road and rail networks.
 
-The vast majority of Ireland's freight movements to and from ports are via road. As acknowledged in the European Commission's White Paper, *Roadmap to a*  *Single European Transport Area – Towards a Competitive*  *and Resource-Efficient Transport System*, it is likely that *"freight movements over short and medium distances*  *(below some 300km) will to a considerable extent remain*  *on trucks"* (Commission of the European Communities, 2011c).
+The vast majority of Ireland's freight movements to and from ports are via road. As acknowledged in the European Commission's White Paper, *Roadmap to a Single European Transport Area – Towards a Competitive and Resource-Efficient Transport System*, it is likely that *"freight movements over short and medium distances (below some 300km) will to a considerable extent remain on trucks"* (Commission of the European Communities, 2011c).
 
 ### Port master-planning
 
 *Pages 43–43*
 
-The interconnections between the national primary road network and the commercial port network will continue to be of primary importance. This is recognised in the recently adopted *Spatial Planning*  *and National Roads – Guidelines for Planning*  *Authorities*. These state that *"the primary purpose*  *of the national road network is to provide strategic*  *transport links between the main centres of population*  *and employment, including key international gateways*  *such as the main ports and airports"* (Department of Environment, Community and Local Government, 2012).
+The interconnections between the national primary road network and the commercial port network will continue to be of primary importance. This is recognised in the recently adopted *Spatial Planning and National Roads – Guidelines for Planning Authorities*. These state that *"the primary purpose of the national road network is to provide strategic transport links between the main centres of population and employment, including key international gateways such as the main ports and airports"* (Department of Environment, Community and Local Government, 2012).
 
 Port master-planning is in line with international best practice generally and it is consistent with policy to improve integrated planning for all modes of transport. National Ports Policy recognises strongly the desirability of this process for the long-term planning of all Ports of National Significance (Tier 1 and 2). Dublin, Cork, Shannon Foynes and Rosslare have each completed or are in the process of completing masterplans.
 
@@ -1020,9 +1019,9 @@ National Ports Policy encourages ports and local authorities to collaborate on i
 
 *Pages 47–47*
 
-Ports operate in a unique environment, located at the interface of land and water. All Irish ports are located in estuaries or coastal zones, which are recognised as *"amongst the most dynamic and*  *complex ecosystems in the world"* (Commission of the European Communities, 2011a). Environmental legislation in recent years has sought to strengthen the protection of such ecosystems. Development within such sensitive areas is subject to stringent oversight at both a national and European level.
+Ports operate in a unique environment, located at the interface of land and water. All Irish ports are located in estuaries or coastal zones, which are recognised as *"amongst the most dynamic and complex ecosystems in the world"* (Commission of the European Communities, 2011a). Environmental legislation in recent years has sought to strengthen the protection of such ecosystems. Development within such sensitive areas is subject to stringent oversight at both a national and European level.
 
-It is recognised at European level that uncertainties exist with regard to the interpretation and application of the Birds and Habitats Directives in respect of port development. In January 2011, the European Commission published its guidelines, *The Implementation of the Birds and Habitats Directives*  *in Estuaries and Coastal Zones*.
+It is recognised at European level that uncertainties exist with regard to the interpretation and application of the Birds and Habitats Directives in respect of port development. In January 2011, the European Commission published its guidelines, *The Implementation of the Birds and Habitats Directives in Estuaries and Coastal Zones*.
 
 The policy review consultation document listed the most important pieces of applicable European environmental legislation. Recently enacted amendments to the Planning and Development Acts have addressed shortcomings in the previous legislative framework that were identified by the Court of Justice of the European Union. The overarching principle behind these legislative measures is economic development that complies with the requirements of national and European law for the protection of the environment.
 
@@ -1054,9 +1053,9 @@ The commercial ports sector and other stakeholders have consistently raised issu
 
 While the legislation proposed to be published during 2013 will address many of the concerns expressed by the commercial ports sector about consent issues and general administrative processes, other legacy issues may require specific engagement between the sector and the Department of the Environment, Community and Local Government.
 
-A number of administrative improvements have been introduced in recent years to improve the consent process. Further business process improvements are planned for the period to 2014, as referred to in the recently published integrated marine plan *Harnessing*  *our Ocean Wealth*, to address identified issues with the current caseload.
+A number of administrative improvements have been introduced in recent years to improve the consent process. Further business process improvements are planned for the period to 2014, as referred to in the recently published integrated marine plan *Harnessing our Ocean Wealth*, to address identified issues with the current caseload.
 
-The Irish Ports Association has been requested to consider the issue and collectively draw up a document dealing with outstanding foreshorerelated issues, beyond the proposed legislative remit above, which may form the basis of future sectorspecific engagement with the Department of the Environment, Community and Local Government.
+The Irish Ports Association has been requested to consider the issue and collectively draw up a document dealing with outstanding foreshore-related issues, beyond the proposed legislative remit above, which may form the basis of future sector-specific engagement with the Department of the Environment, Community and Local Government.
 
 Additionally, both the Programme of Government and *Harnessing our Ocean Wealth* highlight the need for a new planning and consent architecture for development on the foreshore, if Ireland is to leverage maximum value from its marine resource.
 
@@ -1074,7 +1073,7 @@ Currently all development at Irish ports is subject to the provisions of the Pla
 
 *Pages 51–54*
 
-##### 6. Appendix I – Actions and Timelines
+#### 6. Appendix I – Actions and Timelines
 
 | Section Ref. | Action | Timeline |
 | --- | --- | --- |
@@ -1108,17 +1107,17 @@ Commission of the European Communities. (2007). *Communication on a European por
 
 Department of Transport. (2010). *Ports Policy Review Consultation Document*.
 
-Commission of the European Communities. (2011a). *The Implentation of the Birds and Habitats Directives in*  *Estuaries and Coastal Zones*.
+Commission of the European Communities. (2011a). *The Implentation of the Birds and Habitats Directives in Estuaries and Coastal Zones*.
 
-Dublin and Mid-East Regional Authorities. (2010). *Regional Planning Guidelines for the Greater Dublin Area*  *2010 - 2022*.
+Dublin and Mid-East Regional Authorities. (2010). *Regional Planning Guidelines for the Greater Dublin Area 2010 - 2022*.
 
-Commission of the European Communities. (2011b). *Proposal for a Regulation of the European Parliament*  *and of the Council on Union guidelines for the*  *development of the trans-European transport network*.
+Commission of the European Communities. (2011b). *Proposal for a Regulation of the European Parliament and of the Council on Union guidelines for the development of the trans-European transport network*.
 
 Dublin Port Company. (2012). *Dublin Port Company Masterplan 2012 - 2040*.
 
 Dún Laoghaire Harbour Company. (2011). *Dún Laoghaire Harbour Masterplan*.
 
-Commission of the European Communities. (2011c). *White Paper- Roadmap to a Single European Transport*  *Area – Towards a competitive and resource efficient*  *transport system*.
+Commission of the European Communities. (2011c). *White Paper- Roadmap to a Single European Transport Area – Towards a competitive and resource efficient transport system*.
 
 Galway City Council. (2011). *Galway City Council Development Plan 2011 - 2017*.
 
@@ -1132,11 +1131,11 @@ CSO. (2011). *Statistics of Port Traffic 2010*.
 
 *Report on Irish Ports' Offshore Renewable Energy Services*.
 
-Department of Agriculture, Food and the Marine. (2012). *Harnessing our Ocean Wealth - An Integrated*  *Marine Plan for Ireland*.
+Department of Agriculture, Food and the Marine. (2012). *Harnessing our Ocean Wealth - An Integrated Marine Plan for Ireland*.
 
 Indecon International Economic Consultants. (2009). *Dublin Port National Development Plan Study*.
 
-Department of Communications, Marine and Natural Resources. (2003). *High Level Review of the State*  *commercial ports*.
+Department of Communications, Marine and Natural Resources. (2003). *High Level Review of the State commercial ports*.
 
 Joint Oireachtas Committee on Transport. (2010). *Report on the Ports' Sector*.
 
@@ -1146,7 +1145,7 @@ Department of Communications, Marine and Natural Resources. (2005). *Ports Polic
 
 Port of Cork Company. (2010). *Strategic Development Plan Review 2010*.
 
-Department of Environment, Community and Local Government. (2012). *Spatial Planning and National*  *Roads- Guidelines for Planning Authorities*.
+Department of Environment, Community and Local Government. (2012). *Spatial Planning and National Roads- Guidelines for Planning Authorities*.
 
 Review Group. (2011). *Report of the Review Group on State Assets and Liabilities*.
 
@@ -1158,11 +1157,11 @@ UNCTAD. (2011). *Review of Maritime Transport*.
 
 Department of Public Expenditure and Reform. (2011). *Public Sector Reform Plan*.
 
-Verhoeven, P. (2011). *European Port Governance -*  *Report of an enquiry into the current governance of*  *European Seaports*.
+Verhoeven, P. (2011). *European Port Governance - Report of an enquiry into the current governance of European Seaports*.
 
 Department of Social Protection. (2010). *National Pensions Framework*.
 
-The West Regional Authority. (2010). *Regional Planning*  *Guidelines for the West Region 2010 - 2022*
+The West Regional Authority. (2010). *Regional Planning Guidelines for the West Region 2010 - 2022*
 
 ![](assets/p059-f01.webp)
 ![](assets/p060-f01.webp)

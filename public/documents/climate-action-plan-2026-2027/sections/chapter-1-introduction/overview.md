@@ -1,8 +1,8 @@
 # Introduction
 
-## **Chapter** **1** **-** **Introduction**
+## Chapter 1 - Introduction
 
-### **1.1** **Context**
+## 1.1 Context
 
 The Government remains committed to Ireland's long-term objective of achieving a climate resilient, biodiversity rich, environmentally sustainable and climate-neutral economy by no later than 2050. Achieving this long-term transition will require sustained action across Government and society, supported by pathways that give people, communities and businesses the confidence to plan and invest for the future, while ensuring that the transition is just, fair and equitable.
 
@@ -22,7 +22,7 @@ The Government is committed to protecting Ireland's present and future generatio
 
 This update to the Climate Action Plan draws these strands together in a focused way that seeks to address emerging implementation challenges, while protecting affordability and mainstreaming core pillars of climate action such as the Just Transition and building the State's resilience to climate change.
 
-## **1.2** **Focus** **on** **Delivery** **and** **Implementation**
+## 1.2 Focus on Delivery and Implementation
 
 Decarbonisation works best when it supports broader societal goals, such as improving quality of life by offering more public transport options for workers, more comfortable buildings for their residents, and cleaner air for all of us to enjoy. The Climate Priorities set out in this Plan are intended to support that focus, helping sectors to concentrate efforts on those measures which are high-impact in terms of carbon reductions and quality of life benefits. Other policies and measures established through previous Climate Action Plans will continue to be progressed.
 
@@ -36,7 +36,7 @@ These structures for overseeing climate delivery have developed through successi
 
 Local government is also an increasingly important delivery partner for climate action, providing a key link with local communities. Early engagement with local authorities on relevant actions will support their integration, where appropriate, into local plans and programmes. The Plan also provides for further support to build local authority and community capacity to accelerate climate action delivery.
 
-### **1.3** **Affordability,** **Energy** **Security** **and** **Just** **Transition**
+## 1.3 Affordability, Energy Security and Just Transition
 
 Affordability, competitiveness and energy security are important considerations in the delivery of climate action. Even in the short number of years since the Climate Act was adopted, the world has changed significantly in respect of these issues. There is, therefore, a strong need to refocus on measures which improve Ireland's energy affordability and security.
 
@@ -48,7 +48,7 @@ The National Energy Affordability Taskforce (NEAT) was established in 2025 to id
 
 Ensuring a just, fair and equitable transition remains an important consideration across the Plan. Just Transition principles are incorporated throughout Climate Action Plan 2026/2027, with consideration given to the impacts and opportunities arising for individuals, households, workers, communities and regions. The Just Transition Framework introduced in Climate Action Plan 2021 continues to guide this approach, alongside further work to support the development of a Just Transition Strategy.
 
-### **1.4** **Building** **on** **Previous** **Climate** **Action** **Plans**
+## 1.4 Building on Previous Climate Action Plans
 
 The Climate Action and Low Carbon Development Act, 2015 (as amended; "the Climate Act") frames the series of Climate Action Plans as iterative in nature and subject to periodic updating, in light of ongoing progress in key areas. Previous updates to the Climate Action Plans focused on establishing the programmes and measures needed to reduce emissions across the economy and building the funding and capacity to achieve them. These major policy programmes are now in place across key sectors, and they provide the basis for continued and accelerated implementation.
 
@@ -66,7 +66,7 @@ The identification of "Climate Priorities" in this Plan does not diminish the St
 
 The transition to climate neutrality is not achieved by restricting or inhibiting any economic activity or project in isolation, rather it is best achieved through the delivery of an integrated series of policies and programmes that supports the achievement of Ireland's climate objectives while maintaining the State's competitiveness and delivering a just transition for all. Furthermore, climate action must also align with national objectives on affordability, security of energy supply and national competitiveness. Actions and measures in this plan form part of an overall Government policy framework, to be implemented across Government in an integrated manner.
 
-## **1.5** **Developing** **Climate** **Action** **Plan** **2026/2027**
+## 1.5 Developing Climate Action Plan 2026/2027
 
 Climate Action Plan 2026/2027 draws on analysis and extensive engagement across Government, public bodies, stakeholders and the public. The work of the CAPPB and CADB, together with advice and analysis from the Environmental Protection Agency (EPA) and the Climate Change Advisory Council (CCAC), has also contributed to the development of the Plan. In addition, the important work of the Joint Oireachtas Committee on Climate,
 
@@ -76,6 +76,6 @@ The public consultation on Climate Action Plan 2026/2027, held in 2026, received
 
 Building on the experience of delivery, the identification of barriers and opportunities from across Government, society and business, the resulting Plan places a strong emphasis on implementation, high-impact priorities, and targeted actions that address the conditions needed to support continued delivery.
 
-### **1.6** **Structure** **of** **the** **Plan**
+## 1.6 Structure of the Plan
 
 This update to the Plan is structured to move from the overall context for climate action and Ireland's current position to the priorities for the period ahead and the arrangements for delivery. Chapter 2 sets out the current state of play, Chapter 3 sets out the climate priorities identified for the Plan, and Chapter 4 sets out the climate governance and delivery arrangements. The remainder of the Plan addresses implementation across the principal sectors of the economy, including electricity, transport, the built environment, industry, agriculture and land use, together with relevant cross-cutting actions and the Public Sector Mandate.

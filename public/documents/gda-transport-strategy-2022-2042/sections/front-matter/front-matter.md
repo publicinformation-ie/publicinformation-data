@@ -3,13 +3,13 @@
 ![](assets/p001-f01.webp)
 ![](assets/p001-f02.webp)
 
-**Greater Dublin Area**  **Transport Strategy**
+**Greater Dublin Area Transport Strategy**
 
 2022 2042
 
 ![](assets/p002-f01.webp)
 
-## **Contents Contents**
+## Contents Contents
 
 |  | PART A – The Background | 4 |
 | --- | --- | --- |
@@ -38,6 +38,6 @@
 ![](assets/p003-f01.webp)
 ![](assets/p003-f02.webp)
 
-## **Part A** **The Background**
+## Part A The Background
 
 ![](assets/p006-f01.webp)

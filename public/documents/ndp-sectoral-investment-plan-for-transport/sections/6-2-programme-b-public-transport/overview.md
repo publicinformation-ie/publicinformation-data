@@ -1,23 +1,23 @@
 # Programme B - Public Transport
 
-**High Level Goal: To deliver an accessible, efficient safe and sustainable Public Transport system that**  **supports communities, households and businesses.**
+**High Level Goal: To deliver an accessible, efficient safe and sustainable Public Transport system that supports communities, households and businesses.**
 
 ![](assets/p020-f01.webp)
 
-### **Public Transport Indicative Annual Allocations**
+### Public Transport Indicative Annual Allocations
 
 | Programme B: Public Transport\* | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026 2027 2028 2029 2030 | | | | | | | |
 | €1.4bn | €2bn | €2.5bn | €2.3bn | €1.9bn |
 
-\*All funding is indicative, subject to annual Estimates process, and excludes the provision of €2 billion from the Infrastructure, Climate and Nature Fund to support the commencement of MetroLink's construction. Rounding may affect totals.
+<sup>\*</sup>All funding is indicative, subject to annual Estimates process, and excludes the provision of €2 billion from the Infrastructure, Climate and Nature Fund to support the commencement of MetroLink's construction. Rounding may affect totals.
 
-### **Investment Strategies**
+### Investment Strategies
 
 NDP investment in the public transport network in each of the five cities is guided by the metropolitan area transport strategies, which have been developed by the NTA. This evidence-informed, plan-led approach to transport investment is in line with international best-practice, and each of the strategies sets out investment priorities over the short, medium, and longer term. Outside of the five cities, the All-Island Strategic Rail Review sets out an ambitious vision for the future development of the inter-city and interregional rail network, while investment in rural bus infrastructure is informed by requirements arising from the continued implementation of the Connecting Ireland Rural Mobility plan.
 
-### **Programme Summary**
+### Programme Summary
 
 The NDP funding for public transport is allocated primarily in line with the Department's NIFTI intervention hierarchy of Maintain, Optimise, Improve, and New. This approach involves prioritising investment in the protection and renewal of existing assets before investing in new ones, on economic and environmental grounds. All of the investment supports the aim of a modal shift to public transport.
 
@@ -45,7 +45,7 @@ On light rail, construction will commence on Luas Finglas, with a Railway Order 
 
 Investment under the public transport programme will also help support improved access to Dublin Airport, complementing improved connections from the road network from the west and north of the airport campus.
 
-### **Delivery Structures**
+### Delivery Structures
 
 There are well-established delivery structures in place in the public transport programme, with the NTA acting as day-to-day Approving Authority and different agencies acting as Sponsoring Agencies under the Infrastructure Guidelines. The protection and renewal of the rail network is undertaken by Iarnród Éireann's Infrastructure Manager Division, under the statutory oversight of the Commission for Railway Regulation (CRR) and reporting to the Department.
 

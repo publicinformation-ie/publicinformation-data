@@ -54,7 +54,7 @@ National Sustainable Mobility Policy
 
 #### Minister's Foreword
 
-We are now one year into the implementation phase of the *National Sustainable Mobility Policy* (SMP)1 – a policy that aims to transform how we travel, making sustainable journeys more attractive and feasible for all.
+We are now one year into the implementation phase of the *National Sustainable Mobility Policy* (SMP)<sup>1</sup> – a policy that aims to transform how we travel, making sustainable journeys more attractive and feasible for all.
 
 It will be enormously challenging to achieve our target of halving transport emissions by 2030, but this report shows that every week progress is being made. We will work hard to build on this momentum, providing people with access to reliable and realistic sustainable mobility options. In this way, we can achieve our targets together – through more walking and cycling and more use of new and enhanced public transport services especially in rural areas. If we move together, we can reap the benefits of sustainable mobility in terms of health, safety, and well-being.
 
@@ -91,7 +91,7 @@ The following highlights some of the key progress achieved during the first year
 
 - Ӄ Established a new division the Sustainable Mobility Management and Implementation Division (SMMID) - within the Department of Transport (DoT) to focus resources on demand management, shared mobility, and delivery of actions under the SMP, including the establishment of a Portfolio Management Office (PMO).
 - Ӄ Established a taskforce, referred to as the SMP Leadership Group (LG), to oversee and drive the implementation of Policy.
-- Ӄ Established a Delivery Team (DT) to support the LG and to develop and oversee the delivery of a Pathfinder Programme.2
+- Ӄ Established a Delivery Team (DT) to support the LG and to develop and oversee the delivery of a Pathfinder Programme.<sup>2</sup>
 - Ӄ Launched a new Pathfinder Programme consisting of 35 sustainable mobility projects, which are aligned to the SMP. Pathfinder branding also developed and deployed.
 - Ӄ Planned and delivered workshops to assist with the mitigation of identified risks in the implementation of the SMP.
 
@@ -107,7 +107,7 @@ The 91 actions in the SMP Action Plan are grouped under 10 high-level goals, all
 
 To govern delivery of the SMP effectively, the Department of Transport has established a new Sustainable Mobility Management and Implementation Division (SMMID). In addition to having responsibility for policy on the emerging areas of shared mobility, demand management, and mobility hubs, SMMID also provides a secretariat to the SMP Leadership Group and Delivery Team which work to oversee and drive implementation of the SMP Action Plan and the SMP Pathfinder Programme, respectively.
 
-#### **Principle 1: Safe and Green Mobility**
+#### Principle 1: Safe and Green Mobility
 
 - 1. Improve Mobility Safety.
 - 2. Decarbonise Public Transport.
@@ -115,13 +115,13 @@ To govern delivery of the SMP effectively, the Department of Transport has estab
 - 4. Expand availability of sustainable mobility in regional and rural areas.
 - 5. Encourage people to choose sustainable mobility over the private car.
 
-#### **Principle 2: People-Focused Mobility**
+#### Principle 2: People-Focused Mobility
 
 - 1. Take a whole of journey approach to mobility, promoting inclusive access for all.
 - 2. Design infrastructure according to Universal Design Principles and the Hierarchy of Road Users model.
 - 3. Promote sustainable mobility through research and citizen engagement.
 
-#### **Principle 3: Better-Integrated Mobility**
+#### Principle 3: Better-Integrated Mobility
 
 - 1. Better integrate land use and transport planning at all levels.
 - 2. Promote smart and integrated mobility through innovative technologies and development of appropriate regulation.
@@ -132,13 +132,13 @@ To govern delivery of the SMP effectively, the Department of Transport has estab
 
 *Pages 6–6*
 
-#### **SMP Action Progress to end April 2023**
+#### SMP Action Progress to end April 2023
 
 **On Schedule** 48 Actions
 
 ![](assets/p006-f01.webp)
 
-**Full details of progress across all 91 actions may be found in Annex I.**  **For ease of reference, the following provides a summary of the highlighted action categories in Figure 1**
+**Full details of progress across all 91 actions may be found in Annex I. For ease of reference, the following provides a summary of the highlighted action categories in Figure 1**
 
 ### On-Schedule
 
@@ -156,37 +156,37 @@ The Department has also established a number of groups to complement wider effor
 
 In its first year, the SMP has had a direct and positive impact on the daily transport experiences of members of the public.
 
-Enhanced public transport services have been introduced to towns and villages around Ireland with the commencement of the Connecting Ireland Programme3. 250,000 people in over 50 towns and villages have been connected through access to new or enhanced services.4 The work to enhance rural connectivity and mobility will continue throughout 2023 and into the coming years and will include innovative measures such as Smart Demand Responsive Transport (DRT) and rural hackney schemes (SMP Action 36).
+Enhanced public transport services have been introduced to towns and villages around Ireland with the commencement of the Connecting Ireland Programme<sup>3</sup>. 250,000 people in over 50 towns and villages have been connected through access to new or enhanced services.<sup>4</sup> The work to enhance rural connectivity and mobility will continue throughout 2023 and into the coming years and will include innovative measures such as Smart Demand Responsive Transport (DRT) and rural hackney schemes (SMP Action 36).
 
-#### **Young Adult Travel Card**
+#### Young Adult Travel Card
 
 The Young Adult and Student Travel Card (YAC) was introduced on PSO services in May 2022 and extended to include participating commercial bus services in September 2022, allowing students and young people to avail of a 50% reduction in travel fares. Funding was secured under Budget 2023 to continue the YAC scheme, allowing for more sustainable transport choices to be availed of more readily among this cohort.
 
-Work to establish Active Travel units across all 31 local authorities (Action 54) was completed, with Active Travel officers working to deliver enhanced facilities across the country, providing local communities with safer and more accessible opportunities for walking, cycling, and other forms of active travel. In addition, many Active Travel units are now closely involved in the delivery of projects as part of the Pathfinder Programme, thus helping to showcase the potential of sustainable mobility in our cities, towns, and rural areas over the next 2/3 years.5
+Work to establish Active Travel units across all 31 local authorities (Action 54) was completed, with Active Travel officers working to deliver enhanced facilities across the country, providing local communities with safer and more accessible opportunities for walking, cycling, and other forms of active travel. In addition, many Active Travel units are now closely involved in the delivery of projects as part of the Pathfinder Programme, thus helping to showcase the potential of sustainable mobility in our cities, towns, and rural areas over the next 2/3 years.<sup>5</sup>
 
 There have been 142,243 Young Adult Cards issued since the commencement of the programme. In addition, there have been 98,238 student cards issued which includes third level students who are over 23 and not eligible for YACs.
 
 Planning and conducting an ex-post evaluation of the project, incorporating lessons learned into processes and guidance, and submitting an Ex-post Evaluation Report to the Approving Authority.
 
-Under the Climate Action Plan 20236, DoT is committed to developing a National Demand Management Strategy to identify mechanisms for increasing efficiency in the transport system rather than increasing capacity and for complementing sustainable mobility objectives. To this end, the department has established a unit (Action 39) to lead on development of the Strategy. Work to develop this strategy had commenced by end April.
+Under the Climate Action Plan 2023<sup>6</sup>, DoT is committed to developing a National Demand Management Strategy to identify mechanisms for increasing efficiency in the transport system rather than increasing capacity and for complementing sustainable mobility objectives. To this end, the department has established a unit (Action 39) to lead on development of the Strategy. Work to develop this strategy had commenced by end April.
 
 ![3 https://www.nationaltransport.ie/wp-content/uploads/2023/03/Connecting-Ireland-Bulletin-Q1-2023-Rev.4-1.pdf](assets/p007-f01.webp)
 
-As per the commitment under Action 71, the first National Sustainable Mobility Forum7 was convened in Athlone on 19-20 April 2023. It brought together a diverse range of stakeholders and interest parties from across Ireland, and beyond, to discuss key issues related to sustainable mobility and future policy priorities.
+As per the commitment under Action 71, the first National Sustainable Mobility Forum<sup>7</sup> was convened in Athlone on 19-20 April 2023. It brought together a diverse range of stakeholders and interest parties from across Ireland, and beyond, to discuss key issues related to sustainable mobility and future policy priorities.
 
-4 https://www.nationaltransport.ie/wp-content/uploads/2023/03/Connecting-Ireland-Phase-1-Key-Achievements-Infographic.pdf
+<sup>4 </sup>https://www.nationaltransport.ie/wp-content/uploads/2023/03/Connecting-Ireland-Phase-1-Key-Achievements-Infographic.pdf
 
-5 https://www.gov.ie/en/press-release/9f9b8-minister-ryan-launches-transformative-pathfinder-projects-to-bring-more-publictransport-walking-and-cycling-options-to-our-villages-towns-and-cities-by-2025/
+<sup>5 </sup>https://www.gov.ie/en/press-release/9f9b8-minister-ryan-launches-transformative-pathfinder-projects-to-bring-more-publictransport-walking-and-cycling-options-to-our-villages-towns-and-cities-by-2025/
 
-6 https://www.gov.ie/en/publication/7bd8c-climate-action-plan-2023/
+<sup>6 </sup>https://www.gov.ie/en/publication/7bd8c-climate-action-plan-2023/
 
-7 https://www.gov.ie/en/publication/0d8cd-national-sustainable-mobility-forum-19-20-april-2023/
+<sup>7 </sup>https://www.gov.ie/en/publication/0d8cd-national-sustainable-mobility-forum-19-20-april-2023/
 
 A number of delays reflect alignment issues with other policies and strategies, where actions with shared objectives are replicated in the SMP. For example, five Road Safety Strategy-related actions were delayed at end April – namely actions 7, 64, 65, 66, and 91. While it is anticipated that these actions will be completed in Q3, the department, in conjunction with the Road Safety Authority, commenced a process in early 2023 to consolidate and modify all actions under Phase One of the Road Safety Strategy, and it is intended that any recalibration of actions as part of this process, when concluded, will be reflected in any future updates of the SMP.
 
-#### **Transport for Ireland** **(TFI) Live App**
+#### Transport for Ireland (TFI) Live App
 
-The new TFI Live App was rolled out in February 2023 and combined the previously available Real Time Ireland and Journey Planner apps.8 The new app fulfils SMP Action 84, and brings together real-time information for Bus Éireann, Go Ahead Ireland, Dublin Bus, Luas, and Iarnród Éireann Irish Rail services, as well as providing other tools for planning and managing transport journeys.
+The new TFI Live App was rolled out in February 2023 and combined the previously available Real Time Ireland and Journey Planner apps.<sup>8</sup> The new app fulfils SMP Action 84, and brings together real-time information for Bus Éireann, Go Ahead Ireland, Dublin Bus, Luas, and Iarnród Éireann Irish Rail services, as well as providing other tools for planning and managing transport journeys.
 
 Of the 13 actions that were delayed at end April, two have since been completed. Action 89 relating to the introduction of PPTs was completed with the passing of new Road Traffic and Roads Act 2023 and Action 73 (as above) was completed with the publication of the Transport Appraisal Framework. Accordingly, by the end of June, the number of delayed actions had fallen to 12%.
 
@@ -212,7 +212,7 @@ An unavoidable delay arose in relation to Action 73. In this case, it was pruden
 
 Similarly, Action 22, which relates to BusConnects network redesign, laid out some specific deadlines for the finalisation of the Cork and Galway bus network redesigns. The Cork network redesign was finalised successfully in 2022 and work on implementation of this plan is ongoing in 2023. The design of the Galway network has been slightly delayed. The proposed redesigned Galway bus network was published for public consultation in April 2023. Taking into account submissions received, the Galway bus network redesign will be amended, and the proposed new network will be published in the coming months. However, it is important to note that this portion of the action is just one element of a large project which is otherwise progressing on schedule.
 
-#### **National Household** **Travel Survey**
+#### National Household Travel Survey
 
 The National Household Travel Survey is designed to provide a comprehensive picture of the daily travel patterns of Irish residents. The SMP (Action 69) commits to publishing this survey on annual basis so that we can track progress across SMP objectives. Details on the NTA's most recent National Household Travel Survey in 2022 is planned for release later in 2023. This will be complemented by Action 42 which commits to expanding the Walking and Cycling Index to Cork, Galway, Limerick and Waterford to assess infrastructure; travel behaviour; the impact of walking and cycling; and new initiatives in each city.
 
@@ -242,9 +242,9 @@ Two of these actions relate to programmes of work whose status will not fully ma
 
 *Pages 10–10*
 
-#### **Leadership Group**
+#### Leadership Group
 
-#### **Delivery Team**
+#### Delivery Team
 
 The SMP included a commitment to agree a mechanism for the delivery of a programme of 'pathfinder' projects which would seek to highlight a broad variety of innovative projects with the potential to transform sustainable mobility options in our cities, towns, and rural areas, and to deliver these projects by 2025. It was envisaged in that this programme would bring increased momentum to the delivery of projects at a local level, providing templates for replication and scaling up elsewhere.
 
@@ -376,7 +376,7 @@ The remaining five work programmes are not under the remit of this taskforce and
 
 *Pages 16–16*
 
-#### **SMP Action Status to end April 2023**
+#### SMP Action Status to end April 2023
 
 In the tables below, references to CAP actions (or to actions which complement CAP actions) should be taken to mean the Climate Action Plan 2021 (CAP21) which helped to inform the drafting of the SMP and its action plan, rather than the more recent CAP23.
 
@@ -394,11 +394,6 @@ Actions are categorised according to status at end April. Where actions have mad
 
 | Expand Walking and Cycling Index to Cork, Galway, Walking and Cycling Index Limerick and has been rolled out to the Waterford to assess regional cities and surveys Survey expanded to 42 infrastructure; 2023 Q4 Complete are underway. Following Shift regional cities. travel behaviour; the surveys, individual the impact of reports will be prepared and walking and cycling; published in early 2024. and new initiatives in each city. Ensure all transport operators are contractually obliged to put in All PSO contracts have place operational been updated to include 51 procedures to Contracts updated 2022 Q4 Complete Shift a requirement for these assist people with operational procedures. mobility difficulties in event of unplanned service disruptions. Following initial rollout on Introduce Young PSO services, Young Adult Adult Card on Leap Card implemented on 53 a phased basis. Card introduced 2022 Q4 Complete all services in September Shift (Complements CAP 2022 and now moved action 248) to Business-as-Usual Operations. Fund the establishment of units within local authorities to implement active Units have been established 54 Units established 2022 Q4 Complete Shift travel schemes in in all 31 local authorities. accordance with best practice and national design guidance. Establish an infrastructure audit team to review compliance with Arrangements have been national design Audit team put in place allowing for 55 2022 Q4 Complete Shift guidance and established appropriate reviews and assess value for assessments. money approaches in design and construction. |  |  |  |  |
 | --- | --- | --- | --- | --- |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
 
 | 59 | Update national standards and project management guidelines to facilitate all road users on the national road network including the delivery of public transport facilities. | Standards and guidelines updated | 2022 Q4 | Complete | Workstream coordinated by National Guidelines and Standards Group (related to Action 63). Significant work has been done to update standards on national roads around cycling, bus priority measures, and other measures. | Avoid |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -441,7 +436,6 @@ Many of these actions have annual outputs, with elements due to date successfull
 | 10 | Develop a strategy to transition the Small Public Service Vehicle (SPSV) fleet to lower/ zero emission technologies. | Strategy developed and implementation commenced. | 2024 Q4 | On Schedule | Zero Emission Vehicles Ireland was established within the Department of Transport in July 2022. ZEVI will have responsibility for developing the Strategy | Improve |
 | 11 | Commence delivery of phase 1 of Cork Area Commuter Rail Programme. | 2024 Kent Station platform completed. 2025 Midleton double- tracking completed. | 2024 Q4 | On Schedule | Kent Station: Construction Contract was awarded at the end of March 2023 and mobilisation to site is planned for Q3 2023. Midleton Double-Tracking: larnród Éireann submitted a Railway Order to An Bord Pleanála in Q4 2022, and Detailed Design of the project has commenced | Shift |
 | 13 | Transition Dublin Metropolitan PSO bus services to low/zero emission bus fleet. (Complements CAP action 268) | 50% of fleet transitioned to low/zero emission vehicles. | 2025 Q4 | On Schedule | In progress. | Improve |
-|  |  |  |  |  |  |  |
 
 | 14 | Transition Cork, Galway, Limerick and Waterford metropolitan area PSO bus services to low/zero emission bus fleet. (Complements CAP action 269) | 40% of fleet transitioned to low/zero emission vehicles. | 2025 Q4 | On Schedule | In progress. | Improve |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -456,7 +450,6 @@ Many of these actions have annual outputs, with elements due to date successfull
 | 23 | Commence delivery of BusConnects Core Bus Corridor Infrastructure Works in the five cities. (Complements CAP actions 241, 242, 243, 244) | 2022 Construction of Salmon Weir cycling and pedestrian bridge commenced as part of BusConnects Galway. Planning process for Cross City Link commenced as part of BusConnects Galway. 2023 Planning process for Dublin Road scheme commenced as part of BusConnects Galway. On-street construction of Radial Core Bus Corridor Schemes commenced as part of BusConnects Dublin. | 2023 Q4 | On Schedule | Salmon Weir Bridge opened in May 2023. The planning consent application to An Bord Pleanala in respect of Galway's Cross City Link project was submitted in September 2022. Design work is under way on Dublin Road scheme with planning consent application planned for Q4 2023. | Shift |
 | 26 | Develop pedestrian enhancement plans for the regional growth centres and key towns. | Plans developed. | 2024 Q4 | On Schedule | Initial scoping work commenced - linked to Action 17 | Shift |
 | 30 | Expand greenway network establishing linkages with towns and villages in line with the strategic national cycle network. (Complements CAP action 231) | 350 km of greenway constructed or under construction. | 2025 Q4 | On Schedule | Approx 200km of greenway currently under construction. | Shift |
-|  |  |  |  |  |  |  |
 
 | 33 | Identify the potential for integration of non-emergency health transport services with the Local Link services by conducting and monitoring a pilot project in Leitrim to deliver nonemergency health transport services. | Pilot completed and implementation strategy developed. | 2024 Q4 | On Schedule | This is a 3-year pilot, with a formal commitment to review in 2024. | Shift |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -517,7 +510,6 @@ Many of these actions have annual outputs, with elements due to date successfull
 | 65 | Review and make recommendations on facilitating cyclists and pedestrians at junctions, including measures that do not require powered traffic signals. (RSS action 56) |  | 2022 Q4 | Delayed | This action is linked to progress in relation to other areas including completion of the National Cycle Manual (NCM) (Action 55). A report to consider overall progress will be completed in Q3 2023, which will identify where further action may be required. | Shift |
 | 66 | Conduct a pilot (with supporting infrastructure) to examine the feasibility of introducing a 'cyclist turning left on red' provision. Take into account best international practice around other cycling priority measures and make recommendations. (RSS action 57) |  | 2022 Q4 | Delayed | Requires new secondary legislation to empower pilot. The intention is to finalise this in 2023 with pilot(s) to be complete by end 2024. | Shift |
 | 68 | Develop and implement a public engagement strategy to promote the benefits of sustainable mobility and raise public awareness of options. | Engagement strategy developed | 2022 Q4 | Delayed | This is to be progressed in the context of new CAP23 actions and is due for completion in Q3 2023. | Avoid |
-|  |  |  |  |  |  |  |
 
 | 73 | Develop and update appraisal guidance and appraisal review processes based on the most relevant and applicable evidence and methodological advances in the sustainable mobility area. | Appraisal guidance updated to replace existing Common Appraisal Framework. | 2022 Q4 | Delayed | Publication was delayed to take account of DPENDR Circular 06/2023, published in March 2023. Finalised appraisal guidance was published in June 2023. | Shift |
 | --- | --- | --- | --- | --- | --- | --- |

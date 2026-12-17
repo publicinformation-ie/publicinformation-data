@@ -2,13 +2,13 @@
 
 Recommended that layout is only considered where no other island bus stop layouts are feasible, and where mixing buses and cyclists is not considered a suitable option. Should only be considered at quieter bus stops with lower flows of cyclists and bus passengers. Layout characteristics: General applicability: Island width ≥1m <2m (See notes) Shelter / Seating Location On footway Boarding point location In line with zebra crossing as shown Bus stop pole required Yes Departure required for use Yes Indicative total layout width 4.0 - 5.0m
 
-## **TL202A Shared Bus Stop** **Landing Zone**
+## TL202A Shared Bus Stop Landing Zone
 
 **– One-way cycle facility**
 
 ![](assets/p222-f01.webp)
 
-### **CORE FEATURES**
+### CORE FEATURES
 
 - 100mm wide yellow line (chlorinated rubber with applied glass beads) behind bus stop kerbs. Back of line to be 0.5m from kerb face **8**
 - **9** Bus stop kerb
@@ -35,7 +35,7 @@ Recommended that layout is only considered where no other island bus stop layout
 - 6. The minimum radii required to allow a universal design vehicle to navigate the chicane should be used as a speed control measure.
 - 7. Refer to Section 4.2.12.2 for guidance on tactile paving.
 
-### **OPTIONAL FEATURES**
+### OPTIONAL FEATURES
 
 - **16** Detectable bookends (if landscaped, **17** ensure low height vegetation and good maintenance regime)
   - Edge treatments to channelise pedestrians to zebra crossing

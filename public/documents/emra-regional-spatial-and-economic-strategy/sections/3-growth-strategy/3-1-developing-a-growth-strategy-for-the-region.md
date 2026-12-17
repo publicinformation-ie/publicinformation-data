@@ -1,6 +1,6 @@
 # Developing a Growth Strategy for the Region
 
-### **Asset-Based Approach**
+### Asset-Based Approach
 
 The RSES is tasked with the development of planning and economic development policy for future needs in the Region based upon consideration of the availability of land, resources, environment and infrastructure capacity. A key part of developing the Growth Strategy is the examination of alternatives and approaches as part of the Strategic Environmental Assessment (SEA) including the 'business as usual' approach which sees a continuation of current trends.
 
@@ -33,7 +33,7 @@ Table 3.1 Asset/Potential based criteria approach to Growth Strategy
 
 ![Figure 3.1 Growth Strategy - Strategic Connections](assets/p029-f01.webp)
 
-### **Strategic Connections**
+### Strategic Connections
 
 ### Strategic Connections to the Southern Region
 
@@ -41,7 +41,7 @@ The Dublin to Cork rail corridor is strategically important linking the two larg
 
 The growth strategy for the Region is underpinned by a settlement strategy (set out in Chapter 4 People and Place) and an integrated land use and transportation strategy (Chapter 8 Connectivity) which seeks to protect and enhance global connectivity and regional accessibility, including the Trans European TEN-T road, rail and port network. Investment in sustainable mobility will be delivered through local transport plans (LTPs), to be prepared by local authorities in collaboration with transport agencies, to include, but not limited to, Athlone, Dundalk, Drogheda, Portlaoise, Mullingar, Tullamore, Longford, Balbriggan, Navan, Naas, Newbridge, Wicklow-Rathnew, Ashbourne, Arklow and urban areas in the Dublin Metropolitan Area.
 
-### **Integrating the Environment**
+### Integrating the Environment
 
 The RSES seeks to protect and enhance strategic connections in the Region, including;
 
@@ -63,7 +63,7 @@ Recent analysis in projecting the current trends scenario suggests an ongoing sh
 
 Athlone is strategically located in the centre of Ireland as a gateway to the west between Dublin and Galway. Cross border co-ordination of future development will be supported by investment in sustainable mobility including increased recreational use of the Grand Canal and completion of the Dublin to Galway Greenway which is designated as a trans-European Eurovelo Route. Longford is strategically located as a portal to the northwest on the Dublin to Sligo rail corridor, also serving the key towns of Mullingar and Maynooth. Planned upgrades to the M/N4 motorway, enhanced rail services on the Dublin-Sligo line including DART to Maynooth and increased recreational use of the Royal Canal as part of a Dublin to Westport Greenway, will improve northwest connectivity. Dublin to Cavan generally follows the N/M3, while development of the cross border A5 route connecting to the N/M2 will improve connectivity between Dublin and the border counties to Derry and Letterkenny.
 
-### **Development of Alternative Scenarios**
+### Development of Alternative Scenarios
 
 The selection of scenarios is informed by the Regional Strategic Outcomes (RSOs) and 3 Key Principles as set out in Chapter 2 Strategic Vision of the RSES along with key issues identified in the RSES engagement and SEA process. The consideration of alternatives is set out in full in the SEA Environmental Report and can be summarised and reflected below in the three broad questions that were asked;
 

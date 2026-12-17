@@ -15,7 +15,7 @@ In Ireland, several important climate publications were released this quarter:
 - **CCAC Annual Review 2025:** The first of the CCAC Annual Review 2025 publications noted that extreme weather events such as Storm Eowyn have demonstrated vulnerabilities in critical infrastructure and essential services.
 - **Programme for Government:** The Programme for Government restated its determination that Ireland, together with our EU partners, will play its full part in tackling climate change.
 
-## **New Developments in the Agriculture Sector**
+## New Developments in the Agriculture Sector
 
 Agriculture was a big focus this quarter. In January, Ireland and New Zealand announced €5.2 million in funding for three agri-climate research projects under the Ireland-New Zealand Joint Research Initiative (JRI). Irish partners, including Teagasc and the University of Galway, will receive €2.3 million for research on mitigation measures, methane emissions, and inventory refinement. The JRI has invested nearly €20 million since 2022 to advance sustainable agriculture.
 
@@ -27,11 +27,11 @@ The Forestry Knowledge Transfer Group (KTG) Scheme has been reopened for 2025, m
 
 The Irish government has launched the NeighbourWood Scheme under the Forestry Programme 2023-2027 to support the development of community-accessible woodlands. The scheme has a key role in promoting recreation, well-being, and environmental benefits emphasising the social and health benefits of local forests. Funding will be available for woodland enhancements and recreational facilities, benefiting both urban and rural communities.
 
-## **Retrofitting**
+## Retrofitting
 
 The Government has announced €8 million in funding to improve energy efficiency across Further Education and Training (FET) buildings under the Green Devolved Capital Grant. The funding will support small-scale but high-impact measures such as energy audits, insulation upgrades, and the replacement of fossil fuel heating systems with renewables.
 
-## **Legal Cases**
+## Legal Cases
 
 Coolglass Wind Farm was successful in its judicial review of An Bord Pleanála's (ABP) refusal of its planning application. An Coimisiún Pleanála has sought leave to appeal the decision. Internationally, courts have continued to play an increasing role on climate, interpreting relevant legislation. A Dutch court has recently ruled that the government must intensify efforts to cut nitrogen pollution in protected nature areas, and that at least half of the country's vulnerable habitats must meet safe nitrogen levels by 2030, or the government will face a €10 million penalty.
 

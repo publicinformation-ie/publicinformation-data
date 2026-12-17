@@ -2,7 +2,7 @@
 
 ![](assets/p064-f01.webp)
 
-## **8** **Monitoring, Evaluation and Learning Framework**
+## 8 Monitoring, Evaluation and Learning Framework
 
 Establishing a framework for ongoing NCN monitoring, evaluation and learning is essential to measuring the success of a cycle network and to identify areas that may require improvement. It is equally important to identify the most suitable monitoring methods.
 

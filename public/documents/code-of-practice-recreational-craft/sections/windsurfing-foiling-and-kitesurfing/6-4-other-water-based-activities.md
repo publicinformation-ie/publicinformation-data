@@ -1,6 +1,6 @@
 # Other water based activities
 
-While this Code of Practice is focused primarily on the safe operation of navigable recreational craft, there are many other waterbased activities where appropriate training, knowledge and safety awareness are of similar importance.
+While this Code of Practice is focused primarily on the safe operation of navigable recreational craft, there are many other water-based activities where appropriate training, knowledge and safety awareness are of similar importance.
 
 Check the weather and tides before you paddle out. Learn to observe the ocean so you can identify rips, wind changes and other hazards.
 

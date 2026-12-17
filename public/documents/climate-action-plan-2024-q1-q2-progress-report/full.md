@@ -10,13 +10,13 @@ Source: https://assets.gov.ie/static/documents/climate-action-plan-2024-q1-and-q
 
 ![](assets/p001-f01.webp)
 
-#### **Climate Action Plan**
+#### Climate Action Plan
 
 Progress Report
 
 ![](assets/p001-f02.webp)
 
-##### **Table of Contents**
+##### Table of Contents
 
 | 1 | Intr | odu | ction | 3 |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Progress Report
 
 *Pages 3–3*
 
-#### **1** **Introduction**
+#### 1 Introduction
 
 This Progress Report on the Climate Action Plan (CAP) 2024 1 details progress on the 10 new actions that were due for completion in Q1 2024 and the 23 new actions due for completion in Q2 2024. At the end of Q2, 20 of the 33 new CAP24 actions have been delivered.
 
@@ -47,13 +47,13 @@ The progress made on high impact actions delayed from CAP 2023 is also included 
 
 There are persistent challenges within the system to deliver on climate action and risks to meeting international, EU and national emissions reduction targets are evident. Transparent reporting on progress is intended to draw attention to these risks, maintain accountability for delivery and help identify solutions to barriers encountered.
 
-This report is organised into sectoral chapters in order of emissions impact (Agriculture, Transport, Electricity, Buildings, Industry, and Land Use, Land-use Change and Forestry (LULUCF)). A new chapter is introduced in this progress report to highlight cross-cutting actions that provide an essential enabling framework for climate action. Throughout the chapters, attention is given to Key Performance Indicators (KPIs), emissions trends and projections2 , detail from the recent Climate Change in the Irish Mind (CCIM) survey, the Climate Change Advisory Council Annual Report, and high impact action case studies.
+This report is organised into sectoral chapters in order of emissions impact (Agriculture, Transport, Electricity, Buildings, Industry, and Land Use, Land-use Change and Forestry (LULUCF)). A new chapter is introduced in this progress report to highlight cross-cutting actions that provide an essential enabling framework for climate action. Throughout the chapters, attention is given to Key Performance Indicators (KPIs), emissions trends and projections<sup>2</sup> , detail from the recent Climate Change in the Irish Mind (CCIM) survey, the Climate Change Advisory Council Annual Report, and high impact action case studies.
 
 Building on progress in CAP23, the CAP24 Annex of Actions aims to further limit reportable actions to new initiatives or significant steps towards the Government's climate ambitions. The continued implementation of lower impact or already established activities (e.g. present in the action tables in the final Plan but not in the Annex) do not fall for centralised reporting by the Department of the Taoiseach. High-impact activity is therefore detailed in this Progress Report, with information on every reportable action due contained at Appendix 1.
 
-1 Note for the purposes of this report, CAP24 refers to the final CAP24 that published on 21 May 2024 following the detailed SEA/AA process and public consultation on the draft CAP that published in December 2023. Amendments to the Plan and its Annex of Actions occurred as part of this consultation and so Q1 and Q2 reporting was combined to reflect the most recent version of CAP.
+<sup>1</sup> Note for the purposes of this report, CAP24 refers to the final CAP24 that published on 21 May 2024 following the detailed SEA/AA process and public consultation on the draft CAP that published in December 2023. Amendments to the Plan and its Annex of Actions occurred as part of this consultation and so Q1 and Q2 reporting was combined to reflect the most recent version of CAP.
 
-2 This includes the Q2 published EPA emissions projections under WEM (with existing measures) and WAM (with additional measures) scenarios. WEM includes measures being implemented by the end of 2022. WAM assumes implementation of planned policies and models their predicted impact on GHGs (e.g. some ambitious CAP24 measures).
+<sup>2</sup> This includes the Q2 published EPA emissions projections under WEM (with existing measures) and WAM (with additional measures) scenarios. WEM includes measures being implemented by the end of 2022. WAM assumes implementation of planned policies and models their predicted impact on GHGs (e.g. some ambitious CAP24 measures).
 
 ### Climate change news and activity in Q1 and Q2 2024
 
@@ -65,7 +65,7 @@ The urgency to curb climate change by cutting greenhouse gas (GHG) emissions is 
 
 The latest EPA data shows that Ireland's greenhouse gas emissions fell by 6.8% in 2023 (excluding LULUCF), compared with 2022. Reductions were seen in almost all sectors. While this downward trend is very welcome, we need to further intensify our efforts to drive emissions down at the scale and pace required to meet national and EU targets.
 
-#### **Climate Change** **in Europe**
+#### Climate Change in Europe
 
 The first half of 2024 saw the first European Climate Risk Assessment released by the EU Commission. It reported that Europe is unprepared for the climate risks it faces, including wildfires, extreme weather, and strain on public finances. Heat stress, floods, coastal ecosystems, and disaster recovery are the most pressing concerns, with the inadequacy of current adaptation efforts emphasised.
 
@@ -75,7 +75,7 @@ The EU Environment Council's approved the Nature Restoration Law in June. Irelan
 
 In February, the EU Commission presented its assessment of a 2040 climate target. It
 
-#### **Pricing Emissions**
+#### Pricing Emissions
 
 - was completed in Q1. It outlines Ireland's plan to achieve 20GW of offshore wind by 2040 and at least 37GW by 2050, working to secure Ireland's energy future, reduce GHGs, and boost economic growth.
 - Ireland's first National Biomethane Strategy was published in May. It aims to produce 5.7TWh of biomethane by 2030 and emphasises the role of farmers in producing renewable energy. Capital grants and the Renewable Heat Obligation will support industry growth.
@@ -84,11 +84,11 @@ In February, the EU Commission presented its assessment of a 2040 climate target
 
 Methane emissions received significant attention to date in 2024. In June, Denmark announced plans to introduce Europe's first carbon tax on agriculture. This tax aims to help reduce beef and dairy production by taxing emissions from livestock, thus incentivising farmers to switch to less emission-intensive activities including crops and pork production. The Danish government is also set to provide €5.3 billion to reforest agricultural land, set aside carbon-rich lowland soil, and buy out certain farms to reduce nitrogen emissions.
 
-#### **Climate Change in the Irish Mind**
+#### Climate Change in the Irish Mind
 
 In Q1, the EPA published the second wave of its 'Climate Change in the Irish Mind' (CCIM) project. Findings show strong majority support for climate action amongst the Irish public. 87% say that Ireland has responsibility to act on climate change and reduce GHGs. 9 in 10 say that the issue of climate change is personally important, with a large majority (79%) saying that climate change should be either a "very high" or "high" priority for Government. Support for specific sectoral policies is explored in chapters throughout this Progress Report.
 
-#### **Action in Ireland**
+#### Action in Ireland
 
 In addition to actions outlined in this Progress Report, 2024 to date has seen additional climate initiatives in Ireland, including:
 
@@ -124,11 +124,11 @@ In addition to actions outlined in this Progress Report, 2024 to date has seen a
 
 *Pages 8–9*
 
-In total, 20 of the 33 new actions due to date under CAP24 have been completed. The progress of high impact actions delayed from CAP 2023 is also included in this Report, with 21 of 47 reportable legacy actions3 completing in the first half of 2024.
+In total, 20 of the 33 new actions due to date under CAP24 have been completed. The progress of high impact actions delayed from CAP 2023 is also included in this Report, with 21 of 47 reportable legacy actions<sup>3</sup> completing in the first half of 2024.
 
 Delivery by responsible Department for new actions due in the first half of 2024 is detailed in Table 1. Table 2 outlines Departmental delivery on legacy CAP23 actions. Table 3 details action implementation by sector to date, reflective of the whole-of-government effort required to reduce emissions across our economy and society.
 
-**Table 1** **Delivery by Department on new Q1** **and Q2** **2024 actions**
+**Table 1 Delivery by Department on new Q1 and Q2 2024 actions**
 
 | Department | Completed Q1 and Q2 actions | Total no. of new actions due |
 | --- | --- | --- |
@@ -139,7 +139,7 @@ Delivery by responsible Department for new actions due in the first half of 2024
 | DFHERIS | 3 | 3 |
 | TOTAL | 20 | 33 |
 
-**Table 2** **Delivery by Department on legacy CAP23 actions due for reporting in 2024**
+**Table 2 Delivery by Department on legacy CAP23 actions due for reporting in 2024**
 
 | Department | CAP23 Legacy actions complete | Discontinued Legacy Action | On Schedule Legacy Action | Total Legacy actions due |
 | --- | --- | --- | --- | --- |
@@ -153,11 +153,11 @@ Delivery by responsible Department for new actions due in the first half of 2024
 | DFA | 1 | 0 | 0 | 1 |
 | TOTAL | 21 | 1 | 1 | 49 |
 
-3 Note, as per Table 2, that one additional legacy action published in Q4 2023 from D/Transport is considered to be 'on schedule' in keeping with EU negotiations, and will thus be removed from the legacy exercise next quarter and reported on instead later in the year. Another legacy action has been discontinued by DAFM and so could not be attributed as 'complete' or 'delayed' in progress reporting and will also be removed from reporting in Q3.
+<sup>3</sup> Note, as per Table 2, that one additional legacy action published in Q4 2023 from D/Transport is considered to be 'on schedule' in keeping with EU negotiations, and will thus be removed from the legacy exercise next quarter and reported on instead later in the year. Another legacy action has been discontinued by DAFM and so could not be attributed as 'complete' or 'delayed' in progress reporting and will also be removed from reporting in Q3.
 
 **8**
 
-**Table 3** **Delivery by Sector by end of Q2** **2024** **(including delayed high impact CAP23 actions)**
+**Table 3 Delivery by Sector by end of Q2 2024 (including delayed high impact CAP23 actions)**
 
 | Sector | Complete | Total actions due |
 | --- | --- | --- |
@@ -176,7 +176,7 @@ Delivery by responsible Department for new actions due in the first half of 2024
 
 Examples of high impact actions completed and delayed in the first half of 2024 are in Tables 4 and 5. These include both new Q1 and Q2 actions from CAP24 and the legacy actions that rolled over from CAP23 for reporting this year. With significant potential for direct emissions reduction, example actions are further expanded upon in chapters throughout this progress report. Information on every reportable action is at Appendix 1.
 
-**Table 4** **Examples of high impact actions completed in Q1** **and Q2 2024**
+**Table 4 Examples of high impact actions completed in Q1 and Q2 2024**
 
 | Sector | Actions completed in Q1 and Q2 2024 |
 | --- | --- |
@@ -195,7 +195,7 @@ Examples of high impact actions completed and delayed in the first half of 2024 
 | Local Government | Adopt 31 Local Authority Climate Action Plans (new Q1) |
 | Adaptation | Develop a new National Adaptation Framework (new Q2) |
 
-**Table 5** **Examples of high impact actions delayed in** **Q1 and Q2** **2024**
+**Table 5 Examples of high impact actions delayed in Q1 and Q2 2024**
 
 | Sector | Actions delayed in Q1 and Q2 2024 |
 | --- | --- |
@@ -221,11 +221,11 @@ Examples of high impact actions completed and delayed in the first half of 2024 
 
 In total, 39 actions are reported as delayed in the first half of 2024, including 13 from CAP24 and 26 legacy high impact actions from CAP23. The most common reasons reported by Departments for delivery delays include:
 
-- **Need for** **further** **stakeholder engagement**, including public consultation or internal consensus building within working groups, departments and agencies;
+- **Need for further stakeholder engagement**, including public consultation or internal consensus building within working groups, departments and agencies;
 - **Layers of administrative clearance**, whereby actions are significantly advanced and are awaiting final approval or publication (e.g. final drafts have been prepared or schemes are awaiting final launch) and expect completion in Q3;
 - **Issues of sequencing and alignment**, whereby the completion of actions is reliant on the finalisation of another activity or policy both at national and/or EU levels; and
 - **Capacity and capability constraints**, including internal resourcing issues and procurement delays arising from a reliance on external expertise for climate policy or scheme development; and/or
-- **Unexpected** **legal or technical** **complexity**, often leading to the need for extra time for additional research, outreach, legal drafting, and/or the development of new working approaches.
+- **Unexpected legal or technical complexity**, often leading to the need for extra time for additional research, outreach, legal drafting, and/or the development of new working approaches.
 
 Delays in climate action delivery must be urgently overcome to work towards emissions reduction targets at international, EU and national levels. Failure to complete climate actions now will result in steeper trajectories and decarbonisation pathways to bring sectors, society and the Irish economy back on track.
 
@@ -235,7 +235,7 @@ Delays in climate action delivery must be urgently overcome to work towards emis
 
 *Pages 12–14*
 
-#### **2** **Agriculture**
+#### 2 Agriculture
 
 Agriculture is the largest GHG emitting sector in Ireland, responsible for 34% of national emissions in 2023. In 2023, agricultural emissions decreased to 20.78 MtCO2eq, mostly driven by reductions in fertiliser use and liming, as well as a reduction in overall cattle numbers. When combined with additional agriculture-related emissions from grasslands used for farming currently accounted for in LULUCF, agricultural activity accounts for
 
@@ -263,7 +263,7 @@ Q
 
 Review maximum nitrogen limits
 
-##### **Legacy CAP23 Actions**
+##### Legacy CAP23 Actions
 
 - Develop proposal for a cow reduction or an exit scheme
 - Publish a National Biomethane Strategy
@@ -285,13 +285,13 @@ Industry agreement for tracking the use of methane reducing ingredients
 
 ![](assets/p013-f03.webp)
 
-##### **Agriculture -** **Complete** **CAP23 Legacy Action**
+##### Agriculture - Complete CAP23 Legacy Action
 
 **Did You Know?** In January 2024, a public consultation was initiated on a draft National Biomethane Strategy. The consultation gathered input from stakeholders on proposed plans to establish a biomethane industry in Ireland. The consultation closed in March after receiving 200 submissions. The final version of the National Biomethane Strategy published in May.
 
-**What's new****?** A National Biomethane Strategy is key to scale up indigenously produced biomethane to a target of 5.7 TWh per annum by 2030. This is equivalent to c.10% of Ireland's current overall gas demand. Biomethane will help to decarbonise this energy source and displace fossil gas in many hard-to-decarbonise sectors. The contribution that biomethane could make to gas supply in Ireland could also improve energy security, all the while providing an alternative income for farmers to produce the inputs required (e.g. grass, slurry). The publication of Ireland's first National Biomethane Strategy also supports the CAP24 objective of providing land use diversification options for livestock farmers.
+**What's new?** A National Biomethane Strategy is key to scale up indigenously produced biomethane to a target of 5.7 TWh per annum by 2030. This is equivalent to c.10% of Ireland's current overall gas demand. Biomethane will help to decarbonise this energy source and displace fossil gas in many hard-to-decarbonise sectors. The contribution that biomethane could make to gas supply in Ireland could also improve energy security, all the while providing an alternative income for farmers to produce the inputs required (e.g. grass, slurry). The publication of Ireland's first National Biomethane Strategy also supports the CAP24 objective of providing land use diversification options for livestock farmers.
 
-##### **Agriculture** **–** **Discontinued** **CAP23 Legacy Action**
+##### Agriculture – Discontinued CAP23 Legacy Action
 
 **Did You Know?** Meeting climate targets for agriculture will require transformational change. CAP23 included an action to develop a proposal for a voluntary cow reduction or exit scheme (AG/23/10). This proposal did not complete in the first half of 2024 under legacy CAP23 reporting, with a decision taken by DAFM to no longer pursue this action.
 
@@ -305,7 +305,7 @@ There is a need to enhance the sustainability of agriculture across food product
 
 *Pages 15–17*
 
-#### **3** **Transport**
+#### 3 Transport
 
 At 20%, transport was the second biggest greenhouse gas emitting sector in Ireland in 2023, experiencing the largest increase of all sectors since 1990. In its projections, the EPA estimates that emissions from transport will reduce by 5 - 26% between 2022 and 2030 depending on the speed and scale of measures implemented (Figure 8).
 
@@ -327,7 +327,7 @@ CAP24 maintains a focus on the "Avoid Shift Improve" framework established in CA
 ![](assets/p015-f03.webp)
 ![](assets/p016-f01.webp)
 
-#### **Key Performance Indicators / 2030 Targets**
+#### Key Performance Indicators / 2030 Targets
 
 ![](assets/p016-f02.webp)
 
@@ -347,7 +347,7 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-##### **Legacy CAP23 Actions**
+##### Legacy CAP23 Actions
 
 - Publish National Demand Management Strategy
 - Published pedestrian enhancement plans for the five cities
@@ -386,17 +386,17 @@ Progress renewable fuel legislation
 
 \* Based on Fuel Excise Clearances data which provide a proxy for sales and the associated level of consumption. Comparing Jan-Apr 2018 to 2024.
 
-##### **Transport -** **Complete CAP23 Legacy Action**
+##### Transport - Complete CAP23 Legacy Action
 
-**Did You Know?** Under Action TR/23/58, the Department of Transport has prepared a highpowered electric vehicle (EV) charging strategy. The final strategy published in May 2024 as the 'National Road EV Charging Network Plan' and with a focus on charging on en-route, motorway, primary and secondary roads. The Plan outlines a path to achieve cleaner transportation, alongside proposals for investment, regulation, and policy instruments.
+**Did You Know?** Under Action TR/23/58, the Department of Transport has prepared a high-powered electric vehicle (EV) charging strategy. The final strategy published in May 2024 as the 'National Road EV Charging Network Plan' and with a focus on charging on en-route, motorway, primary and secondary roads. The Plan outlines a path to achieve cleaner transportation, alongside proposals for investment, regulation, and policy instruments.
 
-**Wh****at's new****?** Fast, reliable, and widespread EV charging infrastructure will support the move away from fossil-fuelled cars. Fleet electrification is expected to provide the greatest share of emissions abatement in the medium term in the transport sector under CAP24. Ireland also has significant obligations to meet under the EU Alternative Fuels Infrastructure Regulation, with mandatory targets set for the accessibility, type and location of charging facilities along our road networks. A comprehensive National EV Charging Network Plan will help to guide and ensure this investment.
+**What's new?** Fast, reliable, and widespread EV charging infrastructure will support the move away from fossil-fuelled cars. Fleet electrification is expected to provide the greatest share of emissions abatement in the medium term in the transport sector under CAP24. Ireland also has significant obligations to meet under the EU Alternative Fuels Infrastructure Regulation, with mandatory targets set for the accessibility, type and location of charging facilities along our road networks. A comprehensive National EV Charging Network Plan will help to guide and ensure this investment.
 
-##### **Transport -** **Delayed** **CAP23 Legacy Action**
+##### Transport - Delayed CAP23 Legacy Action
 
 **Did You Know?** Drafting of a National Transport Demand Strategy (TR/23/19) made significant progress in the first half of 2024, with a Draft Strategy and Implementation Plan launching for public consultation in April. Public consultation and targeted stakeholder engagement on the Strategy will continue until August and an SEA/AA screening process will also be undertaken in this period**.** It will then be resubmitted to Government for approval and final publication in Q4.
 
-**Why is it needed?** The new strategy, entitled '*Moving Together: A Strategic Approach to Improving*  *the Efficiency of Ireland's Transport System'*, aims to reduce the economic and social costs of congestion and car-dependency alongside significant investment and scale-up in public transport, active travel and EV infrastructure. It is crucial for better transport planning, containing options that can be taken at national, regional and local levels to help avoid and shift Irish transport emissions. It will make the country's transport system work better for everyone.
+**Why is it needed?** The new strategy, entitled '*Moving Together: A Strategic Approach to Improving the Efficiency of Ireland's Transport System'*, aims to reduce the economic and social costs of congestion and car-dependency alongside significant investment and scale-up in public transport, active travel and EV infrastructure. It is crucial for better transport planning, containing options that can be taken at national, regional and local levels to help avoid and shift Irish transport emissions. It will make the country's transport system work better for everyone.
 
 ![](assets/p017-f01.webp)
 
@@ -406,9 +406,9 @@ Progress renewable fuel legislation
 
 *Pages 18–20*
 
-#### **4** **Electricity**
+#### 4 Electricity
 
-Energy industries (primarily power generation) accounted for 13% of national emissions in 2023. Increases in renewable generation (e.g. wind and solar) and reductions in coal, oil, and peat use drive emissions reduction in the sector. In 2023, renewables accounted for 42% of electricity generation in Ireland, an increase from 38.6% in 2022. CAP24 recommits to achieving 80% of electricity demand from renewable sources by 2030.
+Energy industries (primarily power generation) accounted for 13% of national emissions in 2023. Increases in renewable generation (e.g. wind and solar) and reductions in coal, oil, and peat use drive emissions reduction in the sector. In 2023, renewables accounted for 42% of electricity generation in Ireland, an increase from 38.6% in 2022. CAP24 re-commits to achieving 80% of electricity demand from renewable sources by 2030.
 
 ![Figure 10: Gap to Target – Electricity](assets/p018-f01.webp)
 ![Figure 9: Electricity sector emissions share](assets/p018-f02.webp)
@@ -455,13 +455,13 @@ Implement Hybrid Connection Roadmap
 
 Adopt Electricity Storage Policy Framework
 
-##### **Electricity** **–** **Complete CAP24 Action**
+##### Electricity – Complete CAP24 Action
 
 **Did You Know?** Under EL/24/17, the number of large fossil-fuel electricity generators that must operate on Ireland's grid has been reduced. EirGrid is now able to operate the grid with just four large conventional fossil-fuelled generators (down from five) when there is sufficient power available from renewable generators such as wind and solar. The new operational policy came into place on 7 April 2024.
 
-**What's new****?** The reduction in fossil fuel generators in the Republic of Ireland means that the allisland electricity grid can now operate with seven large conventional fossil-fuelled generators in total, four in the State (down from five) and three in Northern Ireland (unchanged). This is important to facilitate higher levels of renewables on the system and reduce carbon emissions from non-renewable generation that would otherwise use fossil fuels like coal, oil or gas. EirGrid is aiming to further reduce the minimum requirement for conventional fossil-fuelled generation over the coming years.
+**What's new?** The reduction in fossil fuel generators in the Republic of Ireland means that the allisland electricity grid can now operate with seven large conventional fossil-fuelled generators in total, four in the State (down from five) and three in Northern Ireland (unchanged). This is important to facilitate higher levels of renewables on the system and reduce carbon emissions from non-renewable generation that would otherwise use fossil fuels like coal, oil or gas. EirGrid is aiming to further reduce the minimum requirement for conventional fossil-fuelled generation over the coming years.
 
-##### **Electricity -** **Delayed CAP23 Legacy Action**
+##### Electricity - Delayed CAP23 Legacy Action
 
 **Did You Know?** CRU conducted an extensive public consultation in Q1 2024 to support the development of a National Energy Demand Strategy and Implementation Plan. This is a legacy action from CAP23 (EL/23/24) and, due to extended consultation timelines, is now expected to finalise in Q3 2024.
 
@@ -475,7 +475,7 @@ Adopt Electricity Storage Policy Framework
 
 *Pages 21–23*
 
-#### **5** **Buildings**
+#### 5 Buildings
 
 Emissions from all buildings made up 11% of Ireland's emissions in 2023. Most of this (c.9%) was from residential buildings. Energy prices, yearly temperatures, energy efficiency measures, fuel switching, and remote working all influence emissions from buildings. Emissions from the residential sector have decreased by c.7% since 2022.
 
@@ -548,13 +548,13 @@ Provide the legislative basis for the regulation of geothermal energy
 ![](assets/p022-f02.webp)
 ![](assets/p022-f03.webp)
 
-##### **Buildings -** **Complete** **CAP23 Legacy Action**
+##### Buildings - Complete CAP23 Legacy Action
 
 **Did You Know?** Under Action BE/23/12, DECC sought to establish a loan guarantee scheme to support the delivery of low-cost finance for home retrofit to consumers. The Home Energy Upgrade Loan Scheme was launched on 24 April 2024 in response. This Government-backed €500 million scheme will support homeowners to invest in energy efficiency in a more affordable and accessible way.
 
 **What's new?** Homeowners can now borrow from €5,000 to €75,000 at significantly lower interest rates to make their homes warmer and cheaper to run. Bank of Ireland, AIB and PTSB are now offering loans to homeowners under the Scheme, with rates from 3%. The loan guarantee scheme is the first of its kind for both Ireland and the European Investment Bank Group. With more lenders and increased competition in the market, it is expected that rates will be increasingly competitive, offering consumers more choice and value.
 
-##### **Buildings -** **Delayed** **CAP23 Legacy Action**
+##### Buildings - Delayed CAP23 Legacy Action
 
 **Did You Know?** The Government has committed to decarbonise heating sources including through developing a roadmap to phase out fossil fuel heating systems in all buildings. Last year, the Government established a Heat and Built Environment Delivery Taskforce to drive delivery of retrofitting, renewable heat, district heating, and decarbonising the overall energy needs of buildings. The development of the promised roadmap falls under the remit of the Taskforce and a draft roadmap has been made available by the SEAI. The Energy Performance in Buildings Directive however at EU level requires a similar roadmap to be drafted by all Member States, with uncertainty on the scope of that roadmap which may impact publication timelines.
 
@@ -568,7 +568,7 @@ Provide the legislative basis for the regulation of geothermal energy
 
 *Pages 24–26*
 
-#### **6** **Industry**
+#### 6 Industry
 
 Industrial emissions accounted for 10% of Ireland's total emissions in 2023. Manufacturing combustion and industrial processes are the key emissions sources. Industry emissions are largely affected by cement production in Ireland, which in turn
 
@@ -623,13 +623,13 @@ Enterprise agencies to provide a range of supports to their clients in implement
 
 ![](assets/p025-f03.webp)
 
-##### **Industry** **–** **Complete** **CAP23 Legacy Action**
+##### Industry – Complete CAP23 Legacy Action
 
 **Did You Know?** Industrial emissions account for c.10% of Ireland's emissions, signalling the important leadership role that manufacturing businesses (e.g. food and beverage, cement, pharmaceutical, and chemicals) must play in reducing national carbon emissions. In June, under Action EN/23/3, the 'Decarbonisation of Industrial Heat Roadmap' was published. It sets out what the operating environment for energy used in manufacturing will look like in the future, helping industry to make clear investment decisions that reduce emissions going forward.
 
-**What's new****?** The Decarbonisation of Industrial Heat Roadmap identifies the key interventions to decarbonise heat-use in manufacturing, including the supports that are available to companies, forthcoming regulations, and the policies underpinning them. At the launch of the roadmap, €300 million in funding was also announced to help further drive the decarbonisation of Ireland's industrial emitters and ensure that they are supported in the transition. The funding will be used by Enterprise Ireland and IDA Ireland to support client companies reduce their emissions between now and 2030 through the Environmental Aid Scheme.
+**What's new?** The Decarbonisation of Industrial Heat Roadmap identifies the key interventions to decarbonise heat-use in manufacturing, including the supports that are available to companies, forthcoming regulations, and the policies underpinning them. At the launch of the roadmap, €300 million in funding was also announced to help further drive the decarbonisation of Ireland's industrial emitters and ensure that they are supported in the transition. The funding will be used by Enterprise Ireland and IDA Ireland to support client companies reduce their emissions between now and 2030 through the Environmental Aid Scheme.
 
-##### **Industry -** **Delayed** **CAP24 Action**
+##### Industry - Delayed CAP24 Action
 
 **Did You Know?** Under IN/24/8 in CAP24, a commitment was made to develop an implementation plan for the National Hydrogen Strategy which published in July 2023. The implementation plan did not complete by the end of Q2 as agreed, with initial delays in assigning resources cited as the key reason. It is now expected to complete in Q3 2024.
 
@@ -643,9 +643,9 @@ Enterprise agencies to provide a range of supports to their clients in implement
 
 *Pages 27–29*
 
-##### **7** **Land** **Use,** **Land** **Use** **Change** **and** **Forestry**
+#### 7 Land Use, Land Use Change and Forestry
 
-Using current estimates, land uses have net emissions of c.5.6Mt CO2 eq in 2023, more than the emissions from residential buildings (5.3Mt CO2 eq). The Land Use, Land Use Change and Forestry (LULUCF) sector has been an emissions source in Ireland since 1990 and has a
+Using current estimates, land uses have net emissions of c.5.6Mt CO<sup>2</sup> eq in 2023, more than the emissions from residential buildings (5.3Mt CO<sup>2</sup> eq). The Land Use, Land Use Change and Forestry (LULUCF) sector has been an emissions source in Ireland since 1990 and has a
 
 ![Figure 16: Expected LULUCF Emissions](assets/p027-f01.webp)
 
@@ -668,7 +668,7 @@ In the EPA's CCIM report released this year, a large majority of people (91%) su
 ![](assets/p027-f03.webp)
 ![](assets/p028-f01.webp)
 
-#### **Changing Our Land Use**
+#### Changing Our Land Use
 
 ##### Key Performance Indicators / 2030 Targets
 
@@ -726,13 +726,13 @@ No new high impact reportable actions for delivery this quarter
 
 ![](assets/p028-f08.webp)
 
-###### **LULUCF** **–** **Complete** **CAP23 legacy action**
+##### LULUCF – Complete CAP23 legacy action
 
 **Did You Know?** Drained organic soils (including on agricultural grasslands) are a big emissions source in Ireland, while mineral soils can sequester and store carbon under the right conditions. Under RE/23/1, commitments were made to establish a National Agricultural Soil Carbon Observatory to better understand these dynamics. The Observatory aims to provide cutting-edge research facilities to better refine agricultural emission inventories and help to identify new mitigation measures to reduce greenhouse gas emissions from soils.
 
-**What's new****?** As of May 2024, 28 carbon measurement towers have been successfully installed on sites around the country. Data from all towers is manually collected monthly, and 14 towers are remotely reporting data to a Teagasc server every half-hour, with the aim of all towers reporting in data by the end of Q4. A data platform is in development to support the management of the data and to ensure standardisation of data processing. Additional staff and research projects have been appointed in Teagasc to support the operation of the Observatory and the overall objective to publish Irish specific soil carbon sequestration/emission factors by 2027.
+**What's new?** As of May 2024, 28 carbon measurement towers have been successfully installed on sites around the country. Data from all towers is manually collected monthly, and 14 towers are remotely reporting data to a Teagasc server every half-hour, with the aim of all towers reporting in data by the end of Q4. A data platform is in development to support the management of the data and to ensure standardisation of data processing. Additional staff and research projects have been appointed in Teagasc to support the operation of the Observatory and the overall objective to publish Irish specific soil carbon sequestration/emission factors by 2027.
 
-###### **LULUCF** **–** **Delayed CAP24 Action**
+##### LULUCF – Delayed CAP24 Action
 
 **Did You Know?** Shared National Vision, Ireland's Forest Strategy published under CAP23 emphasised the role of trees in Ireland's economic and environmental future. Implementing this Strategy will result in increased forest cover nationally, with multifunctional and diverse forests delivering multiple benefits for climate, nature, wood production, people, communities, the economy and rural development. Under LU/24/1 in CAP24, a new communication plan for the Strategy was due for delivery to promote activity in the sector. While significant promotion of the new forestry programme and forest strategy is taking place, a revised communication plan was delayed and will be delivered in Q4 2024.
 
@@ -746,7 +746,7 @@ No new high impact reportable actions for delivery this quarter
 
 *Pages 30–33*
 
-#### **8** **Cross-cutting** **actions**
+#### 8 Cross-cutting actions
 
 Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, engagement, resilience, and leadership. Diverse Departments and Agencies contribute to their completion, providing a whole-of-Government response and enabling framework for national climate action. Information on all cross-cutting actions due for reporting are contained in Appendix 1.
 
@@ -765,7 +765,7 @@ Examples of high impact cross-cutting actions completed and delayed so far in 20
 ![](assets/p030-f01.webp)
 ![](assets/p031-f01.webp)
 
-##### **CAP23 Legacy Actions**
+##### CAP23 Legacy Actions
 
 - Develop Marine Planning Policy Statement and Marine Planning Guidelines
 - Enact Marine Protected Areas legislation
@@ -821,7 +821,7 @@ Publication of a National Implementation Strategy for nature-based solutions
 
 Improve the resilience of Ireland's water infrastructure
 
-##### **Cross-cutting -** **Complete CAP24 Action**
+##### Cross-cutting - Complete CAP24 Action
 
 **Did You Know?** Government policy is moving Ireland towards achieving a 'circular economy'. We cannot continue to 'make, use and throw away' in linear patterns of production and consumption. Circularity means using our resources more sustainably and, by moving to a circular economy, we can reduce material use. To date, over approximately 60% of plastic bottles and cans are being collected for recycling through recycling bins, which means that the remainder are not collected, leading to increased littering.
 
@@ -830,13 +830,13 @@ Improve the resilience of Ireland's water infrastructure
 ![Figure 17 Minister Smyth welcomes launch of Deposit Return Scheme. Source: X](assets/p032-f01.webp)
 ![](assets/p032-f02.webp)
 
-##### **Cross-cutting -** **Complete** **CAP24 Action**
+##### Cross-cutting - Complete CAP24 Action
 
 **Did You Know?** Ireland's Climate Action and Low Carbon Development (Amendment) Act (2021) required each Local Authority to prepare a Local Authority Climate Action Plan to meet national climate targets and develop resilience to the impacts of climate change. Local Authorities are key drivers in advancing climate policy locally. Under CAP24 Action LG/24/1, Climate Action Plans have now been adopted in all 31 Local Authorities.
 
 **What's new?** Completing local climate plans is an important milestone. Collectively, there are almost 4,000 practical climate measures to be completed over the next five years. Each climate plan is built on a strong evidence base, including likely climate change risks to their area and Baseline Emissions Inventories for sectors locally. Each Local Authority is also responsible for establishing a Decarbonising Zone (DZ). DZs are intended to be the focus for a range of climate mitigation, adaptation and biodiversity measures and will help to identify projects which will contribute to the delivery of the national climate objective.
 
-##### **Cross-cutting -** **Delayed CAP23 Legacy Action**
+##### Cross-cutting - Delayed CAP23 Legacy Action
 
 **Did You Know?** Achieving Ireland's climate targets will require transformational change across our economy and society. This transition must be fair, and just, and the costs must be shared equitably. Originally due under CAP23, Action JT/23/1*, Establish a Just Transition Commission*, has been subject to delays while a dedicated Taskforce scoped possible roles and structures for the Commission. Government approval of its recommendations and to establish a Just Transition Commission was secured in April 2024, with a recruitment campaign for members and a chair expected shortly. It is expected that the Commission will commence its work in Q3 2024.
 
@@ -850,7 +850,7 @@ Improve the resilience of Ireland's water infrastructure
 
 *Pages 34–36*
 
-#### **9** **Conclusion**
+#### 9 Conclusion
 
 Scheduled CAP24 actions, and delayed high impact CAP23 actions, must be urgently delivered to bridge gaps towards our national, EU and international targets. This is critical to reap the economic advantages of the transition, avoid potentially significant compliance costs and ensure that Ireland plays its full part in global efforts to protect from the further devastating impact that climate change is having worldwide.
 
@@ -862,7 +862,7 @@ The EPA Ireland's Climate Change Assessment (ICCA) released earlier this year, d
 
 Yet, the European Environment Agency reports that for 2022 Ireland ranked the highest in the EU when all GHGs are considered on a per capita basis, having recently overtaken Luxembourg. This highlights the immense transformation needed across Irish systems to lessen our disproportionate impact on the world's climate.
 
-##### *What you can do* *for climate action* *with support from Government*
+##### *What you can do for climate action with support from Government*
 
 Individuals and communities are at the heart of the green transition and the impact of climate change will be felt at every level. CAP24 aims to further empower individuals and communities so that positive choices can be made for the future that will bring long-term benefits across Ireland.
 
@@ -879,7 +879,7 @@ To keep up to date with the Government's Climate Action Initiatives, subscribe t
 
 The EPA projections released in May 2024 have also warned that Ireland is not on track to meet national or EU emissions reduction obligations despite the inclusion of most CAP24 measures.
 
-The EPA acknowledge that although *"a legal basis for deep, rapid and sustained national emissions*  *cuts now exists**…**current policy and action remain insufficient to meet these aims**" (p3)*. The pathways forward are reported as clearer for energy, transport and buildings, than for agriculture and land use. This must be rectified to achieve the deep and sustained mitigation required.
+The EPA acknowledge that although *"a legal basis for deep, rapid and sustained national emissions cuts now exists…current policy and action remain insufficient to meet these aims" (p3)*. The pathways forward are reported as clearer for energy, transport and buildings, than for agriculture and land use. This must be rectified to achieve the deep and sustained mitigation required.
 
 The outcomes of the Climate in the Irish Mind study detailed throughout this Progress Report illustrate that people are concerned about climate change and strongly support climate action. A majority believe that it will make our country more economically resilient and create jobs (56%) and that climate action will improve our quality of life (74%). The survey also found that nearly 80% of Irish people support climate change policies and believe that it should be a high priority for Government to act on it.
 

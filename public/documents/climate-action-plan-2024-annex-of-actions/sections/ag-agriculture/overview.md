@@ -8,7 +8,7 @@
 
 Measure: Reducing chemical N use and use of low emission chemical fertilisers
 
-2025 Abatement Potential for Measure: 0.75-0.9 MtCO2eq.
+2025 Abatement Potential for Measure: 0.75-0.9 MtCO<sub>2</sub>eq.
 
 Reduce Chemical N Use to a maximum of 330,000 tonnes
 
@@ -23,13 +23,13 @@ Target 80 - 90 % uptake of inhibited urea on grassland farms
 | --- | --- | --- | --- | --- | --- | --- |
 | AG/24/12 | Implementation of the Common Agricultural Policy Strategic Plan (CSP) | Establishment of multispecies and clover swards Continue to enforce requirements under the Nitrates Action Programme Continue to enforce requirements under ACRES Provide support for the production of legumes, which play an important role in fixing nitrogen from the atmosphere resulting in reduced chemical nitrogen fertiliser usuage | Funding through the Eco-Scheme, ACRES Scheme and Protein Aid Scheme | Q4 2024 | DAFM | Teagasc, DHLGH, Ag. Consultants, Industry |
 
-### **Theme: Husbandry Practices**
+### Theme: Husbandry Practices
 
 ### 2025 KPI:
 
 2025 Abatement Potential for Measure: 0.68 MTCO2eq.
 
-**Measure: Reduce Greenhouse Gas Emissions from the**  **bovine herd**
+**Measure: Reduce Greenhouse Gas Emissions from the bovine herd**
 
 Target Finishing Age of 24-25 Months
 
@@ -43,13 +43,13 @@ Reduce age at first calving of suckler beef cows
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Arrange appropriate knowledge transfer activities around the demonstrations |  |  |  |  |  |
 
-### **Theme: Diversification**
+### Theme: Diversification
 
 ### 2025 KPI:
 
 2025 Abatement Potential for Measure: 1.4 MTCO2eq.
 
-**Measure: Expanding the indigenous biomethane sector through**  **anaerobic digestion, increasing the area under tillage and**  **increasing the level of Organic Farming**
+**Measure: Expanding the indigenous biomethane sector through anaerobic digestion, increasing the area under tillage and increasing the level of Organic Farming**
 
 Production of 1 TWh of Biomethane by 2025
 
@@ -59,7 +59,7 @@ Target up to 360,000 ha of tillage
 
 Target of up to 250kha of Organic Farming
 
-### **2023 – 2025 Actions**
+### 2023 – 2025 Actions
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |

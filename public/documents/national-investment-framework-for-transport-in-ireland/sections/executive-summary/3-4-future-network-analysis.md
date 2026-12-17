@@ -8,19 +8,19 @@ The final element of NIFTI supporting analysis considers the potential needs and
 
 Extensive modelling exercises have been conducted for a variety of future scenarios across the network, the most important of which is the 2040 Do-Minimum scenario. In this scenario, it is assumed that the population of Ireland will grow in accordance with NPF population and settlement projections out to 2040, with all the associated increase in travel demand that comes from that growth. To develop a sense of future infrastructure supply, it is also assumed that proposed transport investment under the NDP 2018-2027 is delivered. This excludes projects that received a commitment for pre-appraisal or consideration within the NDP 2018-2027. The purpose of these modelling exercises is to identify where there may be gaps in the future provision of transport to inform investment decisions and NIFTI. Effectively, the modelling indicates where additional interventions may be required, beyond those set out in the NDP, between now and 2040 to enable the NPF.
 
-Unlike capital investment for which a mediumterm plan exists through the revised NDP, current allocations are subject to the annual Budgetary Estimates process. As such, while the revised NDP commits significant capital investment to protection and renewal, it is uncertain when the current expenditure component of asset protection and renewal will be restored to its precrisis levels.
+Unlike capital investment for which a medium-term plan exists through the revised NDP, current allocations are subject to the annual Budgetary Estimates process. As such, while the revised NDP commits significant capital investment to protection and renewal, it is uncertain when the current expenditure component of asset protection and renewal will be restored to its precrisis levels.
 
 **05**
 
 ## Key Transport Challenge
 
-**Maintaining existing**  **transport infrastructure**  **and ensuring the resilience**  **of the most strategically**  **important parts of the**  **network**
+**Maintaining existing transport infrastructure and ensuring the resilience of the most strategically important parts of the network**
 
 It is important to note that this scenario is not necessarily realistic. It assumes that the population continues to grow until 2040 but that
 
 there is no additional transport provision to cater for rising travel demand beyond the 2030 time horizon of the current NDP. In reality, some form of response from the transport sector would be inevitable, and in the absence of this response the actual population would not live in the modelled areas.
 
-## **ENHANCING URBAN MOBILITY**
+## ENHANCING URBAN MOBILITY
 
 ![](assets/p038-f01.webp)
 
@@ -32,7 +32,7 @@ Over 150m journeys were taken on Dublin Bus services in 2019. However, the netwo
 
 At present, there is a lack of continuous dedicated bus lanes in the city, with buses often sharing road space with other traffic. This results in poor journey time reliability and service quality for passengers. The existing structure of bus routes also largely provides connections on a radial basis, from suburbs to the city centre. This means there is a lack of direct services between the suburbs and results in multiple bus routes serving a single area. Finally, the existing fare structure needs to be simplified with an upgraded ticketing system that can accommodate modern contactless payment technology.
 
-A consistent issue identified in the modelling for the five cities is congestion. This is especially widespread for Dublin and Cork, while Galway, Limerick and Waterford are projected to experience significant pressures on specific links. Congestion is a substantial drain on the economy, with research estimating that congestion in the Greater Dublin Area could cost more than €2bn annually by 2033—albeit in the absence of intervention.11 It also has significant adverse impacts on quality of life for the residents of cities.
+A consistent issue identified in the modelling for the five cities is congestion. This is especially widespread for Dublin and Cork, while Galway, Limerick and Waterford are projected to experience significant pressures on specific links. Congestion is a substantial drain on the economy, with research estimating that congestion in the Greater Dublin Area could cost more than €2bn annually by 2033—albeit in the absence of intervention.<sup>11</sup> It also has significant adverse impacts on quality of life for the residents of cities.
 
 Given space constraints, urban congestion will primarily have to be addressed by encouraging modal shift to sustainable modes. The provision of park and ride at strategic locations beyond the cities can increase the catchment of public transport and provide an alternative means of reaching the city centre. Within the cities, frequent and reliable public transport of sufficient capacity and high-quality active travel infrastructure can incentivise people to travel using sustainable modes rather than by car.
 
@@ -46,11 +46,11 @@ While Dublin is the first city to implement a BusConnects programme, all five ci
 
 capacity issues in the modelling are adjacent to public transport hubs, such as train stations, or are at locations with few alternative links available, such as roundabouts and bridges.
 
-## **ENCOURAGING COMPACT GROWTH**
+## ENCOURAGING COMPACT GROWTH
 
 ![](assets/p039-f01.webp)
 
-**Transport****orientated**  **development**
+**Transportorientated development**
 
 Investment beyond the cities can help address pressures on urban infrastructure if traffic is diverted from entering the city centre, creating more space for sustainable mobility solutions. For example, the modelling suggests that this will be a result of the proposed Galway City Ring Road, by diverting east-west traffic which currently has to travel through the city around the city instead. As far as possible, infrastructure investment should take trips out of cities and towns which do not inherently need to be there, such as heavy goods vehicles travelling to ports via urban areas.
 
@@ -64,19 +64,19 @@ Dún Laoghaire also has a high proportion of households without a car. Crucially
 
 Combined with competitive journey times to the city centre when compared with the private car, the comprehensive provision of sustainable mobility likely contributes to the modal split of the Dún Laoghaire Local Electoral Area, in which 46% of people commuted using a sustainable mode according to 2016 Census figures.
 
-A number of sites have been identified within the existing footprints of our cities for special development. Transport-orientated development is an approach that seeks to maximise the amount of new housing, employment and services provided in close proximity to highquality transport connections. In this way, the transport sector can facilitate compact growth and improved quality of life.
+A number of sites have been identified within the existing footprints of our cities for special development. Transport-orientated development is an approach that seeks to maximise the amount of new housing, employment and services provided in close proximity to high-quality transport connections. In this way, the transport sector can facilitate compact growth and improved quality of life.
 
 Interventions to encourage modal shift have been found to be much more effective in a brief window just after someone moves home. Many areas earmarked for development are located adjacent to existing rail links but in others there may be an opportunity to encourage modal shift by ensuring that high-quality sustainable mobility services and infrastructure are in place when the first residents move in. Again, the appropriate sequencing of interventions will be a foremost consideration for future investment.
 
 issues also affect travellers in the North West and North East. Significant delays will also be a problem on the radial routes into and out of Ireland's cities. It will therefore be necessary for some investment in improved interurban connectivity. Where appropriate, this should include improvements to public transport services, both rail- and road-based.
 
-The National Strategic Outcomes point to a number of priorities for the interurban network. Improving capacity and capability will support successful communities, deliver high-quality transport and promote balanced economic development, particularly as investment would necessarily be primarily focused outside the Eastern region on the basis of the needs identified. To ensure that interurban travel is clean and low-carbon, it will also be necessary to encourage modal shift to public transport through improved services and to transition away from fossil fuel vehicles and towards alternative fuels and technologies. The transition to low-emission vehicles will also require the development of lowcarbon energy sources and a national network of charging infrastructure.
+The National Strategic Outcomes point to a number of priorities for the interurban network. Improving capacity and capability will support successful communities, deliver high-quality transport and promote balanced economic development, particularly as investment would necessarily be primarily focused outside the Eastern region on the basis of the needs identified. To ensure that interurban travel is clean and low-carbon, it will also be necessary to encourage modal shift to public transport through improved services and to transition away from fossil fuel vehicles and towards alternative fuels and technologies. The transition to low-emission vehicles will also require the development of low-carbon energy sources and a national network of charging infrastructure.
 
 **06**
 
 ## Key Transport Challenge
 
-**Increasing sustainable**  **mode share to reduce**  **emissions and address**  **urban congestion**
+**Increasing sustainable mode share to reduce emissions and address urban congestion**
 
 Balanced regional development is another of the central outcomes of the NPF. Improved accessibility between regions and between urban areas will be crucial in achieving this NSO. To support this objective, the NPF sets a target of improving interurban journey times by increasing average speeds to 90km/h between the five cities and five regional centres.
 
@@ -92,15 +92,15 @@ As well as enabling balanced and sustainable regional development, improved inte
 
 NIFTI supporting analysis indicates that there will be challenges on the National Roads network by 2040 in the Do-Minimum scenario, particularly on the links connecting urban centres other than Dublin. The southern cities of Cork, Limerick and Waterford are projected to have disproportionately long journey times between each other given geographical distances. Similar
 
-**Improving interurban**  **connectivity, particularly in**  **the South, North West and**  **North East**
+**Improving interurban connectivity, particularly in the South, North West and North East**
 
 While half of the population growth over coming decades is targeted at the cities and towns, it is worth reiterating that the other half is targeted at smaller urban and rural areas. If the NPF is to be achieved, rural Ireland must be an attractive place to live and work, with reasonable access to services and amenities.
 
-## **ENSURING ACCESSIBILITY**
+## ENSURING ACCESSIBILITY
 
 ![](assets/p041-f01.webp)
 
-**Lifeline roads**  **on the Dingle**  **peninsula**
+**Lifeline roads on the Dingle peninsula**
 
 Rural communities rely on urban areas for accessing certain services. The development of the national transport network will therefore be vital to enhancing access to services for people in rural Ireland. Continued investment in urban transport networks will aid those living in rural areas as well.
 
@@ -130,13 +130,13 @@ MetroLink will be crucial to maintaining adequate surface access and ensuring su
 
 Key Transport Challenge
 
-**Ensuring the future**  **capacity of key strategic**  **links to Ireland's**  **international gateways**
+**Ensuring the future capacity of key strategic links to Ireland's international gateways**
 
 **08**
 
 Key Transport Challenge
 
-**Safeguarding accessibility**  **for rural Ireland by**  **protecting and renewing**  **existing infrastructure**
+**Safeguarding accessibility for rural Ireland by protecting and renewing existing infrastructure**
 
 A final area considered in NIFTI supporting analysis is how unanticipated shocks or accelerations of existing trends, such as the disruption caused by the COVID-19 pandemic, can result in different travel demands, patterns and behaviours than those projected in the existing transport models. It is possible that short-term changes to travel patterns brought about by such shocks may develop into long-term, permanent features of the transport landscape, affecting key transport investment considerations such as commuting patterns and modal choice.
 
@@ -158,4 +158,4 @@ planning process, which can lead to enhanced adaptability and help guard against
 
 ## Key Transport Challenge
 
-**Ensuring that transport**  **investment decisions are**  **robust to unanticipated**  **shocks and uncertainty**
+**Ensuring that transport investment decisions are robust to unanticipated shocks and uncertainty**

@@ -4,9 +4,9 @@ The SMP was designed to align with many national and international policies. In 
 
 to the development of Active Travel and Greenway infrastructure over the same period. These commitments are incorporated as actions with defined outputs in this Action Plan, and progress on their implementation will be tracked through annual SMP Progress Reports.
 
-The first revision of the **National Planning**  **Framework** reaffirms the critical importance of taking an integrated approach to land use and transport. The Framework seeks to enable Transport Orientated Development (TOD) at scale at suitable locations, served by highcapacity public transport. This closely aligns with SMP Goal 9: Better integrate land use and transport planning at all levels.
+The first revision of the **National Planning Framework** reaffirms the critical importance of taking an integrated approach to land use and transport. The Framework seeks to enable Transport Orientated Development (TOD) at scale at suitable locations, served by highcapacity public transport. This closely aligns with SMP Goal 9: Better integrate land use and transport planning at all levels.
 
-The **National Development Plan Review 2025** and associated **Sectoral Investment Plan for**  **Transport** commits to approximately €12.1 billion in public transport capital investment funding from 2026-2030, to advance projects including MetroLink, DART+, BusConnects, and the Cork Area Commuter Rail Programme. €360 million is also allocated per annum
+The **National Development Plan Review 2025** and associated **Sectoral Investment Plan for Transport** commits to approximately €12.1 billion in public transport capital investment funding from 2026-2030, to advance projects including MetroLink, DART+, BusConnects, and the Cork Area Commuter Rail Programme. €360 million is also allocated per annum
 
 ![](assets/p007-f01.webp)
 

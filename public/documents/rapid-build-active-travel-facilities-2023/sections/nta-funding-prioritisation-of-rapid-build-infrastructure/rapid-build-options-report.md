@@ -16,4 +16,4 @@ If rapid build is not feasible, for at least part of the scheme, NTA agreement s
 
 Some schemes may require a combination of rapid and traditional build, e.g. links upgraded using rapid build techniques and junctions, the point where pedestrians and cyclists are most vulnerable, fully upgraded.
 
-**It is important to note that projects may be deprioritised should a rapid build option not be possible**  **as resources, both financial and skills, need to be focused on delivering projects more quickly in**  **response to Climate Action Plan Targets.**
+**It is important to note that projects may be deprioritised should a rapid build option not be possible as resources, both financial and skills, need to be focused on delivering projects more quickly in response to Climate Action Plan Targets.**

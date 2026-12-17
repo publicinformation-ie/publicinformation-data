@@ -10,15 +10,15 @@
 
 - Industry accounted for 10.4% of Ireland's GHG emissions in 2023;
 - Between 2018 and 2023, industry emissions decreased by 9.6%, to a provisional ~6.29 MtCO2eq. in 2023;
-- The 2023 figure represents a 11.3% decrease on the peak of 7.09 MtCO2eq. in 2021.28
+- The 2023 figure represents a 11.3% decrease on the peak of 7.09 MtCO2eq. in 2021.<sup>28</sup>
 
 ### Trajectory
 
-The 2023–2050 EPA Projections Report indicates that while annual emissions are reducing for the first carbon budget period, mitigation will be insufficient. The projected excess will be ~3 MtCO2eq. for the first budgetary period and ~7 MtCO2eq. for the second (2026– 2030) budgetary period.29
+The 2023–2050 EPA Projections Report indicates that while annual emissions are reducing for the first carbon budget period, mitigation will be insufficient. The projected excess will be ~3 MtCO2eq. for the first budgetary period and ~7 MtCO2eq. for the second (2026– 2030) budgetary period.<sup>29</sup>
 
-28 Environmental Protection Agency (EPA), *GHG Provisional Emissions Inventory 1990-2023*, July 2024.
+<sup>28</sup> Environmental Protection Agency (EPA), *GHG Provisional Emissions Inventory 1990-2023*, July 2024.
 
-29 Environmental Protection Agency (EPA), *Ireland's Greenhouse Gas Emissions Projections 2023–2050*.
+<sup>29</sup> Environmental Protection Agency (EPA), *Ireland's Greenhouse Gas Emissions Projections 2023–2050*.
 
 ### Trends
 
@@ -43,15 +43,15 @@ CAP25 actions are seeking solutions to the challenging problems in construction 
 
 ### 12.1.1 Progress and trajectory
 
-2018 to 2023 was a period of economic growth yet the sector's emissions have gradually decreased by 9.6% since 2018, except for a post-Covid high in 2021. The reduction in emissions contributes to the growing evidence of a partial decoupling of industrial emissions from economic growth. Emissions decreased by 5.1% in 2023 relative to 2022, and overall, by 9.6% relative to 2018.30 Fuel switching away from carbon intensive fuels to lower carbon ones has been one of the primary drivers for the reduction to date. Significant industry investments in decarbonisation by some of Ireland's largest industrial emitters are also driving mitigation, as these companies embed climate action into their activities. The shift towards electrification and zero- or low-carbon fuels in manufacturing will need to be accelerated to deliver on the sectoral targets.
+2018 to 2023 was a period of economic growth yet the sector's emissions have gradually decreased by 9.6% since 2018, except for a post-Covid high in 2021. The reduction in emissions contributes to the growing evidence of a partial decoupling of industrial emissions from economic growth. Emissions decreased by 5.1% in 2023 relative to 2022, and overall, by 9.6% relative to 2018.<sup>30</sup> Fuel switching away from carbon intensive fuels to lower carbon ones has been one of the primary drivers for the reduction to date. Significant industry investments in decarbonisation by some of Ireland's largest industrial emitters are also driving mitigation, as these companies embed climate action into their activities. The shift towards electrification and zero- or low-carbon fuels in manufacturing will need to be accelerated to deliver on the sectoral targets.
 
 The sector's carbon budget for the period 2021–2025 is 30 MtCO2eq. The sector has used up 20 MtCO2eq in the first three years of the carbon budget, or 66.7% (23.6% in 2021, 22.1% in 2022 and 21% in 2023). The sector now needs to emit an average of 5 MtCO2eq. annually in 2024 and 2025 to achieve its first carbon budget.
 
-The EPA's WEM scenario in their Greenhouse Gas Emissions Projections 2023-2050 shows the sector's emissions on a pathway to exceed the carbon budget by ~3 MtCO2eq. in the period 2021–2025, and ~7 MtCO2eq.31 in the period 2026–2030. The latest projections are an improvement on the EPA's previous projections that showed emissions exceeding the first and second carbon budgets by ~4.4 MtCO2eq. and ~9.5 MtCO2eq., respectively. While the reduction in projected emissions is noted, the sector remains off track to meet its emissions reduction targets. CAP25 will build on the progress made in previous iterations of the plan, accelerating mitigation measures for the remaining carbon budget period.
+The EPA's WEM scenario in their Greenhouse Gas Emissions Projections 2023-2050 shows the sector's emissions on a pathway to exceed the carbon budget by ~3 MtCO2eq. in the period 2021–2025, and ~7 MtCO2eq.<sup>31</sup> in the period 2026–2030. The latest projections are an improvement on the EPA's previous projections that showed emissions exceeding the first and second carbon budgets by ~4.4 MtCO2eq. and ~9.5 MtCO2eq., respectively. While the reduction in projected emissions is noted, the sector remains off track to meet its emissions reduction targets. CAP25 will build on the progress made in previous iterations of the plan, accelerating mitigation measures for the remaining carbon budget period.
 
-30 A Conscious Decoupling: the relationship between economy activity and greenhouse gas emissions in Ireland. gov.ie - Economic Insights - Spring 2023 (www.gov.ie).
+<sup>30</sup> A Conscious Decoupling: the relationship between economy activity and greenhouse gas emissions in Ireland. gov.ie - Economic Insights - Spring 2023 (www.gov.ie).
 
-31 Based on EPA's 2023–2050 projections, using projection figures for 2024–2030 and EPA emissions inventories from 2021–2023.
+<sup>31</sup> Based on EPA's 2023–2050 projections, using projection figures for 2024–2030 and EPA emissions inventories from 2021–2023.
 
 ![Figure 2. Industry Sector Emissions Relative to the Sectoral Emission Ceilings and EPA's 'WAM' Scenario Projections](assets/p098-f01.webp)
 
@@ -77,19 +77,19 @@ Electrification of manufacturing processes, the use of biomass and biogas for he
 
 #### *Roadmap for the Decarbonisation of Industrial Heat*
 
-Key Government actions delivered in 2024 include the publication of the *Roadmap for the*  *Decarbonisation of Industrial Heat*. 32 This Roadmap outlines the necessary trajectory to meet the sector's decarbonisation targets set out under the Climate Action Plan.
+Key Government actions delivered in 2024 include the publication of the *Roadmap for the Decarbonisation of Industrial Heat*. <sup>32</sup> This Roadmap outlines the necessary trajectory to meet the sector's decarbonisation targets set out under the Climate Action Plan.
 
 The Department of Enterprise, Trade and Employment (DETE) is advancing a programme of work to address the barriers to industry decarbonisation, working across the system to identify the policies and levers that will unlock carbon abatement opportunities. DETE will ensure that €300 million will be available to drive the decarbonisation for the sector over the coming years.
 
-#### *Reducing Embodied Carbon in Cement and Concrete through Public* *Procurement*
+#### *Reducing Embodied Carbon in Cement and Concrete through Public Procurement*
 
-DETE's 2024 report *Reducing embodied carbon in cement and concrete through Public*  *Procurement in Ireland* highlights the purchasing power of the State to drive a change on the demand-side, such that construction materials producers, developers and builders are incentivised to reduce the embodied carbon in construction.
+DETE's 2024 report *Reducing embodied carbon in cement and concrete through Public Procurement in Ireland* highlights the purchasing power of the State to drive a change on the demand-side, such that construction materials producers, developers and builders are incentivised to reduce the embodied carbon in construction.
 
 The report identified four areas for attention to drive public bodies to better procure cement products and construction projects broadly, to send appropriate market signals to the sector. These include measures such as using less concrete and less cement by designing, specifying, and managing products on site better; specifying lower carbon concrete; specifying lower carbon cement; and introducing broader carbon management systems for large infrastructure projects.
 
-32 Roadmap for the Decarbonisation of Industrial Heat - DETE (enterprise.gov.ie)
+<sup>32</sup> Roadmap for the Decarbonisation of Industrial Heat - DETE (enterprise.gov.ie)
 
-New technical guidance has been issued to all Government departments and local authorities for the implementation of these measures on projects commencing design from 1 September 2024. This guidance is aligned with forthcoming EU regulations under the Energy Performance of Buildings Directive, which will similarly require a whole lifecycle GHG emissions assessment for many new buildings.
+New technical guidance has been issued to all Government departments and local authorities for the implementation of these measures on projects commencing design from 1 September 2024. This guidance is aligned with forthcoming EU regulations under the Energy Performance of Buildings Directive, which will similarly require a whole life-cycle GHG emissions assessment for many new buildings.
 
 Public bodies are now required under the *Public Sector Mandate* to use best practice project design to reduce embodied carbon; procure concretes with clinker replacements (lower carbon); and require that large construction projects produce a whole life-cycle GHG emissions assessment.
 

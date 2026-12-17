@@ -8,7 +8,7 @@ A lifejacket is designed to prevent drowning and must be capable of returning th
 
 If oil or hazardous and noxious substances are seen in the sea, the master of a vessel should report it to the Irish Coast Guard or, if such substances are seen inside harbour limits, to the harbour master or person performing the functions of the harbour master in relation to the harbour.
 
-## **Legislative Requirements**
+## Legislative Requirements
 
 ▪ Pleasure Craft (Personal Flotation Devices and Operation) (Safety) Regulations 2005 (S.I. No. 921 of 2005), as amended by the Pleasure Craft (Personal Flotation Devices and Operation) (Safety) (Amendment) Regulations 2012 (S.I. No. 349 of 2012) and the
 

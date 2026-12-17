@@ -2,7 +2,7 @@
 
 ![](assets/p292-f01.webp)
 
-## **TL702 Protected Roundabout without Cycle Priority**
+## TL702 Protected Roundabout without Cycle Priority
 
 ## Cyclist perspective view approaching roundabout
 
@@ -20,7 +20,7 @@
 ![](assets/p293-f01.webp)
 ![](assets/p293-f02.webp)
 
-## **TL702 Protected Roundabout without Cycle Priority**
+## TL702 Protected Roundabout without Cycle Priority
 
 Cyclist perspective view at uncontrolled crossing
 

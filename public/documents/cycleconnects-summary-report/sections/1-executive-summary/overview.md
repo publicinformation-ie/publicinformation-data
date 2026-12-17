@@ -1,6 +1,6 @@
 # Executive Summary
 
-## **1.** **Executive Summary**
+## 1. Executive Summary
 
 This report outlines the plan for CycleConnects developed by AECOM on behalf of the NTA. This plan outlines the steps taken in the development of this National Plan which is comprised of 22 individual cycle networks in each respective county. Individual technical notes and maps for the separate counties can be found on the NTA consultation webpage. The plan does not prescribe any cycle infrastructure for the routes presented but mainly serves to illustrate the potential cycle connections between all major towns and cities outside the Greater Dublin Area (GDA).
 

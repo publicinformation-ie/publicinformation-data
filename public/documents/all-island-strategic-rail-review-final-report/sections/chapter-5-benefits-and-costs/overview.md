@@ -2,37 +2,37 @@
 
 ![](assets/p090-f01.webp)
 
-### **Introduction**
+### Introduction
 
-There would also be **more direct**  **services** between the island's largest cities, significantly improved connectivity for journeys across the island that transit through Dublin, and on some routes (such as Dublin – Belfast) potentially a quadrupling in service frequencies between key cities.
+There would also be **more direct services** between the island's largest cities, significantly improved connectivity for journeys across the island that transit through Dublin, and on some routes (such as Dublin – Belfast) potentially a quadrupling in service frequencies between key cities.
 
 This Chapter summarises the benefits, costs, and other impacts that would likely be delivered by the key recommendations outlined in **Chapter 4**. It also shows how they support the Review's Goals and Objectives.
 
-The development of the recommendations presented in **Chapter**  **4** was informed by capital cost, operational cost, demand, revenue, and carbon assessment. It was supported by an objective environmental assessment. **Appendix** **B** sets out all the interventions that were considered by this Review. It also outlines the process that was followed to determine which interventions should be taken forward for more detailed analysis and, ultimately, be included as recommendations in this Report. **Further**  **assessment, analysis, approval, and**  **funding would be required to take any**  **recommendation** **presented in Chapter**  **4** **forward**, and it is for the governments in both jurisdictions to decide which interventions should be pursued.
+The development of the recommendations presented in **Chapter 4** was informed by capital cost, operational cost, demand, revenue, and carbon assessment. It was supported by an objective environmental assessment. **Appendix B** sets out all the interventions that were considered by this Review. It also outlines the process that was followed to determine which interventions should be taken forward for more detailed analysis and, ultimately, be included as recommendations in this Report. **Further assessment, analysis, approval, and funding would be required to take any recommendation presented in Chapter 4 forward**, and it is for the governments in both jurisdictions to decide which interventions should be pursued.
 
 The benefits of more frequent services would be particularly felt in areas that are currently served by fewer than half a dozen services in each direction per day.
 
 The operations of the railway will also be more **reliable** and **resilient**, as there will be more capacity to absorb shocks and more physical segregation between different types of passenger and freight services.
 
-The recommendations of this Review would **significantly increase access to**  **the railway network** – especially in western parts of Northern Ireland, as well as the North West, Midlands, and South East of Ireland.
+The recommendations of this Review would **significantly increase access to the railway network** – especially in western parts of Northern Ireland, as well as the North West, Midlands, and South East of Ireland.
 
-If all recommendations were delivered, then the **number of people living within**  **5km of a railway station could grow by**  **over 700,000** - representing a 25% growth from today's population catchment. Additionally, every county in Ireland and Local Government District in Northern Ireland would have at least one rail station served by a regular passenger rail service. Furthermore, integrated busrail tickets and timetables could enable the benefits of rail extensions to reach communities served by rural bus routes that interchange with rail hubs.
+If all recommendations were delivered, then the **number of people living within 5km of a railway station could grow by over 700,000** - representing a 25% growth from today's population catchment. Additionally, every county in Ireland and Local Government District in Northern Ireland would have at least one rail station served by a regular passenger rail service. Furthermore, integrated busrail tickets and timetables could enable the benefits of rail extensions to reach communities served by rural bus routes that interchange with rail hubs.
 
-### **Benefits for railway users**
+### Benefits for railway users
 
-Perhaps the most visible benefits to railway users that would be realised if the recommendations of this Review were delivered would be **transformational**  **improvements** in the **quality, speed,**  **and frequency of rail services** across the island of Ireland. These benefits would be unlocked as each intervention is implemented, incrementally building a combined all-island impact when all recommendations are delivered.
+Perhaps the most visible benefits to railway users that would be realised if the recommendations of this Review were delivered would be **transformational improvements** in the **quality, speed, and frequency of rail services** across the island of Ireland. These benefits would be unlocked as each intervention is implemented, incrementally building a combined all-island impact when all recommendations are delivered.
 
 Rail journey times between the largest cities would be significantly reduced – in some cases halved – and would be materially quicker than car. (**Figure 17**).
 
-If all the recommendations were delivered, then **passenger** **journeys** undertaken on the island's rail network **could double**. Similarly, the market share of rail would also double from around 3% of passenger kms today to more than 6% (before any demand management measures are considered, which could increase mode share further). It could also increase the revenues of the rail industry, depending on the fares policy adopted.
+If all the recommendations were delivered, then **passenger journeys** undertaken on the island's rail network **could double**. Similarly, the market share of rail would also double from around 3% of passenger kms today to more than 6% (before any demand management measures are considered, which could increase mode share further). It could also increase the revenues of the rail industry, depending on the fares policy adopted.
 
-### **Benefits for non-railway users**
+### Benefits for non-railway users
 
 In addition to the benefits highlighted above, the recommendations of this Review would contribute to several wider socioeconomic and environmental goals.
 
-Analysis for this Review indicates it would: **reduce congestion** on the island's road networks, **reduce**  **accidents**, **improve air quality**, **reduce**  **noise**, and **reduce the carbon footprint** of the transport sector. There would also be reduced carbon emissions from railway operations, and mode shift would add further carbon benefits.
+Analysis for this Review indicates it would: **reduce congestion** on the island's road networks, **reduce accidents**, **improve air quality**, **reduce noise**, and **reduce the carbon footprint** of the transport sector. There would also be reduced carbon emissions from railway operations, and mode shift would add further carbon benefits.
 
-The Review's recommendations would also enable the island's largest cities to boost their multi-modal public transport offer. A new east-west railway in Dublin would deliver transformational improvements in **cross-city connectivity**  **for the Greater Dublin Area** and benefit journeys across the island that transit through Dublin. Additional capacity around Dublin and Belfast would enable Iarnród Éireann and Translink to **boost**  **local services**. Dublin, Belfast, and Shannon would benefit from **airport rail**  **links** that would enable 90% of commercial aviation passengers to access their airports by rail.
+The Review's recommendations would also enable the island's largest cities to boost their multi-modal public transport offer. A new east-west railway in Dublin would deliver transformational improvements in **cross-city connectivity for the Greater Dublin Area** and benefit journeys across the island that transit through Dublin. Additional capacity around Dublin and Belfast would enable Iarnród Éireann and Translink to **boost local services**. Dublin, Belfast, and Shannon would benefit from **airport rail links** that would enable 90% of commercial aviation passengers to access their airports by rail.
 
 The recommendations could deliver a significant boost to the **productivity** of the economy in both jurisdictions through promoting agglomeration – that is, productivity arising from pooling and sharing of resources and knowledge across labour markets and between cities and major economic hubs.
 
@@ -45,17 +45,17 @@ A summary of the key outcomes and benefits that could be delivered is presented 
 ![](assets/p093-f01.webp)
 ![](assets/p093-f02.webp)
 
-#### **Figure 17**
+#### Figure 17
 
 ### Indicative journey times by rail and car
 
 This shows indicative in-vehicle passenger journey times between selected stations for the current rail and car journeys and for future rail journeys that would benefit from the recommendations in this Review. This assumes maximum speeds of 200km/h would be achieved on most intercity lines. For the existing journey times, the fastest scheduled services on a weekday are shown. The modelling used to generate these estimates assumes the interventions would take effect in 2040 and would therefore reflect the projected population and economy of the island in this year. The comparison car journey times shown in the same chart present the average in vehicle journey car journey times between the same stations in 2021.
 
-### **Costs**
+### Costs
 
-### **Other trade-offs** **considered**
+### Other trade-offs considered
 
-In addition to the monetised costs outlined above, there would be **other**  **trade-offs and impacts** arising from the delivery of the interventions described in **Chapter 4**, particularly during their construction. This includes **potential**  **disruption to communities**, **townscapes**, **severance**, **biodiversity**, **landscapes**, **noise,** and **carbon**  **emissions** driven by the construction of new railways. These impacts and tradeoffs have been carefully considered by this Review and have shaped many of the recommendations.
+In addition to the monetised costs outlined above, there would be **other trade-offs and impacts** arising from the delivery of the interventions described in **Chapter 4**, particularly during their construction. This includes **potential disruption to communities**, **townscapes**, **severance**, **biodiversity**, **landscapes**, **noise,** and **carbon emissions** driven by the construction of new railways. These impacts and trade-offs have been carefully considered by this Review and have shaped many of the recommendations.
 
 The Review has undertaken a high-level, top-down assessment of the **capital**, **maintenance**, and **operating costs** of delivering the recommendations of this Review. These costs were informed by benchmarking exercises of Ireland and other European railways and benefitted from insights from Iarnród Éireann and Translink.
 
@@ -63,23 +63,23 @@ In 2021 prices, the **capital cost** of the Review's recommendations is estimate
 
 In general, most of this Review's recommendations focus on existing railways and corridors, which minimises their impact, though some new lines/reopening of old lines is proposed. The Review also recommends tunnelled interventions in urban areas to reduce their impact.
 
-The **additional** **operating and**  **maintenance costs** for maintaining a larger rail network on the island are estimated to be circa **€600m/£500m** in 2021 prices, which could be met by additional revenue and/or government support (depending on fare levels).
+The **additional operating and maintenance costs** for maintaining a larger rail network on the island are estimated to be circa **€600m/£500m** in 2021 prices, which could be met by additional revenue and/or government support (depending on fare levels).
 
 The Review does not recommend constructing new railways through the North West coastal region, partly because of concerns about the impact of this on the environment, as well as value for money considerations. Similarly, the Review has also ruled out developing a large high speed rail system, related to concerns that the carbon generated from its construction would not be offset by downstream carbon emission reductions, and value for money issues.
 
-This investment would take around **25**  **years to deliver**, which suggests an annual capital spend of the order of **€1.3/£1.1bn** would be required above existing commitments. A breakdown of these costs is provided in **Table 3** and more details about on how they were derived is set out in **Appendix** **B**.
+This investment would take around **25 years to deliver**, which suggests an annual capital spend of the order of **€1.3/£1.1bn** would be required above existing commitments. A breakdown of these costs is provided in **Table 3** and more details about on how they were derived is set out in **Appendix B**.
 
-Going forward, each major intervention described in this report would be subject to **rigorous economic, equality,** **and**  **environmental impact assessments**, which will help to further strengthen benefits, control costs, and mitigate potential environmental impacts.
+Going forward, each major intervention described in this report would be subject to **rigorous economic, equality, and environmental impact assessments**, which will help to further strengthen benefits, control costs, and mitigate potential environmental impacts.
 
 While these additional costs are significant, and will increase with inflation, they are similar in scale to the funding Ireland invested in the 2000s to expand its motorway network and would be shared across both jurisdictions.
 
-### **Assessment and appraisal**
+### Assessment and appraisal
 
-### **Personas and stories**
+### Personas and stories
 
 **Customer personas** are fictional profiles which represent characteristics of both existing and potential customers of the rail network. The purpose of developing personas is to help understand and empathise with a diverse range of customer needs and help to embed a customer mindset in the decision-making process. Understanding the customer and their end-to-end journey helps ensure that services can stay resilient to changing needs and trends.
 
-The Review assessed and appraised several interventions in different combinations (referred to as "Packages" and "Scenarios" in **Appendix** **B**). A qualitative Multi Criteria Assessment of these Packages and Scenarios is presented in **Table A.5** in **Appendix** **B**. Some interventions (largely freight and customer service interventions) were not quantitatively assessed but were qualitatively assessed. An economic appraisal of the recommendations of this Review suggests that – altogether – they have the potential to generate a **Benefit**  **to Cost Ratio broadly equal to** **one** under the Department of Transport's Common Appraisal Framework (the approach used for Northern Ireland generated lower BCRs). A breakdown of the monetised benefits and costs generated by this appraisal is shown in **Figure 18**.
+The Review assessed and appraised several interventions in different combinations (referred to as "Packages" and "Scenarios" in **Appendix B**). A qualitative Multi Criteria Assessment of these Packages and Scenarios is presented in **Table A.5** in **Appendix B**. Some interventions (largely freight and customer service interventions) were not quantitatively assessed but were qualitatively assessed. An economic appraisal of the recommendations of this Review suggests that – altogether – they have the potential to generate a **Benefit to Cost Ratio broadly equal to one** under the Department of Transport's Common Appraisal Framework (the approach used for Northern Ireland generated lower BCRs). A breakdown of the monetised benefits and costs generated by this appraisal is shown in **Figure 18**.
 
 Several personas were created during the first stages of the Review to enable the project team to form an understanding of the challenges people face today. The personas were informed by a desktop study of current literature, news articles, and data analysis as well as feedback from the public consultation. **Table 5**  below presents some of the tangible benefits a future transformed railway could deliver for these customer personas.
 
@@ -127,33 +127,32 @@ Breakdown of monetised costs and benefits of the recommendations of this Review 
 | Rolling stock | 800 – 1,300 | 700 – 1,000 |
 | Total (capital and rolling stock) | 20,400 – 31,800 | 17,000 – 26,500 |
 | Additional annual operating and maintenance costs | 600 – 900 | 500 – 800 |
-|  |  |  |
 
-#### **Table 3**
+#### Table 3
 
 #### Capital cost estimates of recommended interventions
 
 Based on broad assumptions on route and service specifications and includes 56% optimism bias. Some estimates in this table may differ to other estimates prepared by other parties for some interventions. This is because a 'top-down' approach to cost estimating (based on unit costs applied to items such as 1km of new track and/or stations) was necessary to provide estimates for a large number of interventions, which is by its nature likely to yield different results.
 
-**In summary, the qualitative and quantitative assessments and appraisals**  **undertaken for this** **review suggest that, as a whole, the recommendations of this**  **Review could deliver net economic benefits for the island of Ireland while meeting**  **all the Review's Goals and Objectives (see Table 4).**
+**In summary, the qualitative and quantitative assessments and appraisals undertaken for this review suggest that, as a whole, the recommendations of this Review could deliver net economic benefits for the island of Ireland while meeting all the Review's Goals and Objectives (see Table 4).**
 
 ![](assets/p097-f01.webp)
 
-#### **Table 4**
+#### Table 4
 
 How the recommendations of this Review deliver its Goals and Objectives
 
 ![](assets/p098-f01.webp)
 
-## **Lauren**
+## Lauren
 
-### **The student**
+### The student
 
 Lauren is a 19-year-old student who commutes from Strathfoyle in Derry~Londonderry to the University of Ulster campus in Coleraine.
 
-### **Today's railway**
+### Today's railway
 
-### **A potential future railway**
+### A potential future railway
 
 - Lauren lives far from Derry~Londonderry station and often needs a lift from her parents.
 - A lack of secure cycle parking at the station and on board the train for bikes dissuades Lauren from cycling to and from the station.
@@ -165,15 +164,15 @@ Lauren is a 19-year-old student who commutes from Strathfoyle in Derry~Londonder
 
 ![](assets/p098-f02.webp)
 
-## **Marta**
+## Marta
 
-### **The commuter**
+### The commuter
 
 Marta is a 35-year-old who travels from her home in Newry to work in Dublin two days per week.
 
-#### **Today's railway**
+#### Today's railway
 
-#### **A potential future railway**
+#### A potential future railway
 
 - Marta now works on a hybrid schedule, so season tickets no longer represent good value for money and day return tickets are expensive.
 - Neither her home nor her workplace are immediately adjacent to stations so her first and last mile connections can be inconvenient.
@@ -185,15 +184,15 @@ Marta is a 35-year-old who travels from her home in Newry to work in Dublin two 
 
 ![](assets/p099-f01.webp)
 
-## **Darren**
+## Darren
 
-#### **The business traveller**
+#### The business traveller
 
 Darren is a 42-year-old based in Cork who regularly travels for business to Dublin, Belfast, and Galway.
 
-#### **Today's railway**
+#### Today's railway
 
-#### **A potential future railway**
+#### A potential future railway
 
 - Major enhancements to intercity connectivity, such as cross-Dublin routes, and timetable integration will make journeys between Cork, Belfast, and Galway much faster.
 - High-quality Wi-Fi could be provided on board all services to ensure that rail is an attractive option.
@@ -207,15 +206,15 @@ Darren is a 42-year-old based in Cork who regularly travels for business to Dubl
 
 ![](assets/p099-f02.webp)
 
-## **Holly**
+## Holly
 
-#### **The wheelchair user**
+#### The wheelchair user
 
 Holly is a 29-year-old living in Ballymote who plans to visit Kilkenny for a weekend away with friends.
 
-#### **A potential future railway**
+#### A potential future railway
 
-#### **Today's railway**
+#### Today's railway
 
 - Upgrades to carriages, platforms, and station layouts will increase accessibility and provide step-free access for all users. Alternative contact methods will make arranging assistance more convenient.
 - The integration of the network in Dublin through a link between Kilcock and Adamstown will make the journey much more convenient with a single interchange at Adamstown or Heuston.
@@ -227,15 +226,15 @@ Holly is a 29-year-old living in Ballymote who plans to visit Kilkenny for a wee
 
 ![](assets/p100-f01.webp)
 
-### **Jim**
+### Jim
 
-#### **The retired traveller**
+#### The retired traveller
 
 Jim is a 73-year-old retiree living in Westport who often visits his children and grandchildren in Galway. With a free travel pass, he likes to take public transport as much as he can.
 
-### **A potential future railway**
+### A potential future railway
 
-### **Today's railway**
+### Today's railway
 
 - A direct and regular passenger rail service between Westport and Galway would be significantly faster and more convenient for passengers like Jim, enabling him to make this journey more often and spend more time with his family in Galway.
 - Investment in more accessible stations will ensure that facilities such lifts are available to serve an expanding railway.

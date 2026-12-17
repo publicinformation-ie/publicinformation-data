@@ -8,11 +8,11 @@ Within the Gateway Region, towns, such as some of those located in the Midlands,
 
 It will be crucial to promote activity in towns that support local and surrounding urban and rural populations through good connectivity, support for economic development and regeneration opportunities, strengthening communities (including rural communities) across our region, in line with Regional Strategic Outcomes 2 and 3 of the RSES.
 
-### **Self-Sustaining Towns**
+### Self-Sustaining Towns
 
 Self-Sustaining Towns are towns that require contained growth, focusing on driving investment in services, employment growth and infrastructure whilst balancing housing delivery.
 
-### **Self-Sustaining Growth Towns**
+### Self-Sustaining Growth Towns
 
 Self-Sustaining Growth Towns are towns that contain a reasonable level of jobs and services which adequately caters for the people of its service catchment. This may include sub-county market towns and commuter towns with good transport links, which have capacity for continued commensurate growth.
 
@@ -22,13 +22,13 @@ Towns in the Dublin Metropolitan Area and Core Region tend to have experienced s
 
 Towns recording the highest growth rates in the country over the last ten years (>32%), and which have lower levels of employment provision include; Ashbourne, Balbriggan, Blessington, Clane, Kinsealy-Drinan, Lusk, Laytown-Bettystown, Ratoath, and Sallins. Nevertheless, it should also be noted that such towns are important employment and service centres. In addition some of these settlements, such as Ashbourne and Ratoath have the potential to strengthen their employment base and develop as important centres of employment due to their strategic location, connectivity with surrounding settlements, and the availability of a skilled workforce.
 
-### 4.8 Rural Places: Towns, Villages and the Countryside
+## 4.8 Rural Places: Towns, Villages and the Countryside
 
 The RSES recognises the major contribution that rural places make towards regional and national development in economic, social and environmental terms. Rural areas in the Region, including the Gaeltacht area, contribute to Ireland's unique culture and identity, and provide significant natural resources, biodiversity, environmental qualities and landscape features.
 
 Physically, the rural parts of the region are characterised by a diverse range of natural amenities and landscapes, including rich agricultural lands, bog lands, mountains and uplands, lakes, rivers and streams and coastal areas. The Region is home to many vibrant rural communities, in towns, villages and the countryside. There are visible differences between the many types of rural areas and rural communities, including scale, accessibility, the influence of neighbouring urban centres, natural resource assets and access to infrastructure and services. These differences ought to be recognised in planning for rural places.
 
-### **Challenges Facing Rural Places**
+### Challenges Facing Rural Places
 
 Rural areas are facing many challenges, ranging from urban generated pressures in some areas to a declining and ageing population in other areas, changes to economic structure, and lack of access to infrastructure and new technologies. The Government's Action Plan for Rural Development, Realising Our Rural Potential, provides the framework for a co-ordinated approach across Government to the economic and social development of rural communities. The Plan focuses on both the economic and social development of rural Ireland and the regions. It sets out measures which will directly benefit rural places, as well as the enterprises which operate within them, with over 270 specific actions to be delivered over a three-year period to 2020.
 
@@ -36,7 +36,7 @@ Rural areas are facing many challenges, ranging from urban generated pressures i
 
 A key challenge is to ensure that in planning for rural places, responses are uniquely tailored to recognise the balance required between managing urban generated demand in the most accessible rural areas, typically in proximity to Dublin and other towns, whilst supporting the sustainable growth of rural communities and economies, including those facing decline. In general, those rural places in proximity to large urban centres have experienced significant growth and urban generated pressures and require levels of growth to be managed in order to ensure that there is a requisite service level for the existing population. Those in more peripheral locations have experienced decline in population and marked vacancy, requiring support for the existing population and regeneration of existing cores. The development strategy for these rural places is to be set out in the core strategies of county development plans.
 
-### **Planning for Future Growth in Rural Places**
+### Planning for Future Growth in Rural Places
 
 ### Housing
 
@@ -51,19 +51,19 @@ In terms of population distribution within the Region, 94% of the EMRA's total p
 
 For some rural areas, urban and commuter generated development has undesirably affected the character and cohesion of these locations. Simultaneously, in less accessible rural locations, population levels have declined and it has been difficult to sustain basic services and community facilities at these locations.
 
-As part of Project Ireland 2040, the Government has committed to providing an additional €1 billion for a new Rural Regeneration and Development Fund10 over the period 2019 to 2027. The Fund will provide investment to support rural renewal for suitable projects in towns and villages with a population of less than 10,000, and outlying areas. It will be administered by the Department of Rural and Community Development. This fund provides an opportunity to support the revitalisation of rural Ireland, to make a significant and sustainable impact on rural communities, and to address depopulation in small rural towns, villages and rural areas. It will be a key instrument to support the objectives of the NPF, and in particular to achieve Strengthened Rural Economies and Communities - one of the National Strategic Outcomes of the NPF. The RIAI's Toolkit for Towns and Villages offers useful advice for local authorities in relation to rural regeneration.
+As part of Project Ireland 2040, the Government has committed to providing an additional €1 billion for a new Rural Regeneration and Development Fund<sup>10</sup> over the period 2019 to 2027. The Fund will provide investment to support rural renewal for suitable projects in towns and villages with a population of less than 10,000, and outlying areas. It will be administered by the Department of Rural and Community Development. This fund provides an opportunity to support the revitalisation of rural Ireland, to make a significant and sustainable impact on rural communities, and to address depopulation in small rural towns, villages and rural areas. It will be a key instrument to support the objectives of the NPF, and in particular to achieve Strengthened Rural Economies and Communities - one of the National Strategic Outcomes of the NPF. The RIAI's Toolkit for Towns and Villages offers useful advice for local authorities in relation to rural regeneration.
 
 The NPF and RSES make a distinction between areas under urban influence, i.e. within the commuter catchment of cities and large towns and centres of employment, and rural areas outside these catchments. In such areas a more flexible approach based primarily on siting and design will apply.
 
 Core strategies for county development plans shall identify areas under strong urban influence in the hinterlands of settlements and set the appropriate rural housing policy response to avoid ribbon and over spill development from urban areas, support revitalised towns and villages, achieve sustainable compact growth targets, sustainably address rural decline and protect the rural resource for rural communities.
 
-### **CASE STUDY:**
+### CASE STUDY:
 
-### **Enabling and Sustaining the Rural Economy**
+### Enabling and Sustaining the Rural Economy
 
 This Section should be read in conjunction with the Rural Economy section at Chapter 6 Economy and Employment of this document.
 
-### **Rural Regeneration and Development Fund**
+### Rural Regeneration and Development Fund
 
 ![](assets/p096-f01.webp)
 
@@ -71,7 +71,7 @@ A key objective of the NPF is to enable all parts of the Country – both urban 
 
 The rejuvenation of rural towns and villages requires that appropriate job creation can be supported in rural areas. Traditional sectors such as agriculture, tourism, extractive industries and forestry are complemented by diversification in sectors such as food, renewable energy and opportunities provided from improved digital connectivity. The agri-food sector plays a significant role in Ireland's rural economy and this sector is supported through the implementation of Food Wise 2025. The forestry sector is another significant contributor to the economy as is tourism and the development of greenways, blueways and peatways to provide an alternative visitor experience. Energy production, including renewable energy in the form of wind, solar and biomass have to date largely been provided in rural areas and the location of future renewable energy production is likely to be met in rural areas. (For further details in relation to rural economy refer to Chapter 6 Economy and Employment and in relation to digital connectivity Chapter 8 Connectivity).
 
-Under the Rural Regeneration and Development Fund (RRDF) approximately €2.9m has been allocated to the Historic Granard Motte Project, to develop a major tourism and amenity attraction at the site of Granard Motte, a national monument at Granard, Co. Longford. The project will develop a heritage park on 15 acres of land and will recreate a living Norman Village and children's amenities. It will complement previous successful funding applications on the site that saw the development of a 'Knights and Conquests' Heritage Centre and an onsite café as part of the REDZ scheme and Town and Village Renewal scheme. The Knights and Conquests Centre11 is an interpretative centre telling the story of the Norman Knights in Ireland, allowing visitors an opportunity to walk through time and learn about life in Norman Ireland.
+Under the Rural Regeneration and Development Fund (RRDF) approximately €2.9m has been allocated to the Historic Granard Motte Project, to develop a major tourism and amenity attraction at the site of Granard Motte, a national monument at Granard, Co. Longford. The project will develop a heritage park on 15 acres of land and will recreate a living Norman Village and children's amenities. It will complement previous successful funding applications on the site that saw the development of a 'Knights and Conquests' Heritage Centre and an onsite café as part of the REDZ scheme and Town and Village Renewal scheme. The Knights and Conquests Centre<sup>11</sup> is an interpretative centre telling the story of the Norman Knights in Ireland, allowing visitors an opportunity to walk through time and learn about life in Norman Ireland.
 
 The RRDF funds will be used to bring additionality to the overall project, allowing for a tourism product of national and international scale to be opened on the site. This will be a living history village, which will result in an immersive visitor experience on Norman life 800 years ago, where visitors will be transported back to Norman Ireland through a series of innovative living history displays and activities, supported by audiovisual presentations, augmented reality, VR and print. It will link into the Granard Motte, bringing it back into playing a pivotal role in the development of the town.
 
@@ -79,9 +79,9 @@ The RSES supports tourism development and promotional branding to ensure that ar
 
 This project is a collaboration between Longford County Council, the local community and Fáilte Ireland. The RRDF allowed this project to be significantly scaled up to that of a tourism product that would encourage people to visit, enhancing the visitor experience and therefore the long term sustainability of the project. This means that this project will have a significant economic impact on the town of Granard and the wider region. It is anticipated that in excess of 40 jobs will be created as a result of this project and 15,000 visitors projected to visit the site yearly, once fully operational. This will benefit existing and new businesses in Granard.
 
-### **REGIONAL POLICY OBJECTIVES:**
+### REGIONAL POLICY OBJECTIVES:
 
-### **Rural Areas**
+### Rural Areas
 
 RPO 4.77: In development plan policy local authorities shall prioritise the regeneration of rural towns and villages through identification of significant regeneration projects for rural villages and rural areas which could harness untapped assets with community and wider private and public sector support and investment including the Rural Regeneration and Development Fund.
 
@@ -101,7 +101,7 @@ RPO 4.80: Local authorities shall manage urban generated growth in Rural Areas U
 
 ![](assets/p098-f01.webp)
 
-### 5.1 Introduction and Context
+## 5.1 Introduction and Context
 
 Increasingly city regions are the focal point for internationally mobile investment and high skilled jobs. While Dublin performs well on an international scale, it has significant challenges in areas such as transport, housing, amenities, sustainability and liveability. Therefore, it is imperative that Dublin should have a clear ambition and vision to build on its strengths as a global metropolitan region.
 
@@ -127,19 +127,19 @@ Dublin City and suburbs has a population of 1.2 million people, in 2016, while t
 
 See Appendix E for more detail on the definition of the DMA boundary.
 
-### 5.2 Vision
+## 5.2 Vision
 
 The vision for the MASP was developed in collaboration with key stakeholders in tandem with and complementary to the vision for the RSES. The visioning process identified some key strengths and place attributes to determine current issues and opportunities and building on this, developed a vision for where the Dublin metropolitan area should be in 12 to 20 years.
 
 Over this horizon the MASP needs to be flexible enough to adapt and respond to external risks such as climate change, technology disruption, demographic and cultural change and economic shocks and to support a future transition to low carbon, for sustainable and electric mobility, increased access to online services and an ability to respond to and benefit from smart technologies.
 
-## **Vision Statement**
+## Vision Statement
 
 Over the years to 2031 and with a 2040 horizon, the Dublin metropolitan area will;
 
 "build on our strengths to become a smart, climate resilient and global city region, expanding access to and improved housing choice, travel options and quality of life for people who live, work, study in
 
-The Dublin Metropolitan Area is young, diverse and multicultural and is performing well at an international level. However, there is a need to better manage the sustainable and compact growth of the city, and to address key challenges related to housing supply, affordability, transport, sustainability and liveability to ensure Dublin can sustain its competitiveness, provide good quality of life for residents and continue to attract and retain talent and investment as a global city region.
+The Dublin Metropolitan Area is young, diverse and multi-cultural and is performing well at an international level. However, there is a need to better manage the sustainable and compact growth of the city, and to address key challenges related to housing supply, affordability, transport, sustainability and liveability to ensure Dublin can sustain its competitiveness, provide good quality of life for residents and continue to attract and retain talent and investment as a global city region.
 
 Key assets are Dublin's vibrancy, welcoming people and unique character, culture and heritage assets along with access to Dublin Bay and the coastline, the Phoenix Park and the Dublin and Wicklow Mountains. The friendliness and diversity of its people and the concentration of amenities, social and economic opportunities and access to public transport networks are also key to Dublin's success.
 

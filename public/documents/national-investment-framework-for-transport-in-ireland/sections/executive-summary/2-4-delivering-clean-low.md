@@ -1,6 +1,6 @@
 # Delivering Clean, Low-
 
-## 2.4 | **Delivering Clean, Low****carbon and Environmentally** **Sustainable Mobility**
+## 2.4 | **Delivering Clean, Lowcarbon and Environmentally Sustainable Mobility**
 
 A sustainable transport system is one that can meet the needs of the population today without compromising its ability to meet the needs of the population tomorrow. In terms of environmental sustainability, the reduction in greenhouse gas emissions is a foremost priority. This is reflected in National Strategic Outcome 8, which is the transition to a low-carbon and climate resilient society. It is also a national objective to achieve
 

@@ -3,13 +3,13 @@
 ![](assets/p133-f01.webp)
 ![Figure 4.105: Examples of low level cycle signals attached to full height signal pole (left) and as standalone signal arrangement (right).](assets/p133-f02.webp)
 
-### 4.4.5.1 General
+## 4.4.5.1 General
 
 Chapter 9 of the Traffic Signs Manual (TSM), provides details of the requirements for traffic signals for use both at new installations or when replacing equipment at existing locations. The layout, symbols and the circumstances in which each signal may be used are specified. Chapter 9 should be read in conjunction with other relevant chapters of the Traffic Signs Manual.
 
 The following sections presents some guidance on cycle provisions at signal-controlled junctions based on TSM requirements however designers should always refer to TSM for the most up-to-date guidance.
 
-### 4.4.5.2 Signal heads
+## 4.4.5.2 Signal heads
 
 Cycle-only phases at signal-controlled junctions are controlled by three-aspect cycle signals RTS 007, which have red, amber and green cycle symbols. Two sizes of signals to RTS 007 are permitted as detailed in Table 4.25 below.
 
@@ -20,7 +20,7 @@ Table 4.25: Permitted types of three-aspect cycle signals RTS 007.
 | High Level Cycle Signals | 200 mm | 2.1 m to 3.05 m |
 | Low Level Cycle Signals | 80 - 110 mm | 1.5 m to 1.7 m |
 
-## 4.4.5.2.1. Alternative low level cycle signal for optional use at zebra crossings of cycle tracks
+### 4.4.5.2.1. Alternative low level cycle signal for optional use at zebra crossings of cycle tracks
 
 Low level cycle signals can be attached to full height traffic signal poles or may be installed as standalone signals on shorter poles, like the examples shown in Figure 4.105.
 
@@ -38,17 +38,17 @@ A new single aspect low level cycle signal, see Figure 4.106, is being trialled 
 
 Loop detectors need accurate positioning and calibrating to ensure they reliably detect cycle traffic. In a mixed traffic junction, loops for general traffic may not pick up cyclists, who tend to ride across the extremity of the loop, therefore the position of the loop in the lane relative to the path of the cycle traffic should be considered. Similar considerations will be needed for loop detectors within cycle lanes and Advanced Stop Lines (ASLs). The maintenance of loop detectors is important in order to ensure that the cycle provision through the junction is supported and that the relevant phase is demanded when a cyclists rolls over the detector. Faults should be reported, inspected and repaired by the relevant persons.
 
-The use of on crossing detection should be considered where necessary to automatically extending crossing times at signalcontrolled junctions and signalised crossings when needed.
+The use of on crossing detection should be considered where necessary to automatically extending crossing times at signal-controlled junctions and signalised crossings when needed.
 
-### **Push Button Units**
+### Push Button Units
 
 Push button units (PBUs) may also be used as a means of detecting cyclists at junctions. Were PBUs are used they must be located in such a way that they are accessible to all people cycling, including those using non-standard cycles such as cargo bikes or handcycles. Where cyclists approach a signalised crossing perpendicular to the carriageway, they should be able to safely access the PBU without their cycle vehicle encroaching onto the carriageway.
 
-### 4.4.5.3 Cycle detection
+## 4.4.5.3 Cycle detection
 
 Detection for cyclists needs careful consideration. Well positioned detector equipment with suitable sensitivity settings should
 
-### 4.4.5.4 Signal timings
+## 4.4.5.4 Signal timings
 
 It is therefore recommended that PBUs should be located a minimum of 1.5 m from the edge of the carriageway. This may mean that the PBU is located on a standalone pole in advance of the cycle signal head as shown in Figure 4.107.
 
@@ -102,26 +102,26 @@ An all-red period before and after the pedestrian crossing phase shall be a mini
 
 accordingly. After the flashing amber stage, cyclists get a short separate green stage to ensure they can safely cross if pedestrian flows are high. The typical sequence is illustrated in Figure 4.109 .
 
-### 4.4.5.5 Staging and Phasing
+## 4.4.5.5 Staging and Phasing
 
-In line with the principles of a safe system approach, signalcontrolled junctions should be staged appropriately to minimise the risk of conflict between cyclists and other road users. The optimum staging for each junction will be determined by the required junction operational parameters and local site conditions. Notwithstanding this, the following staging arrangements are recommended to minimise the risk of conflict between cyclists and other road users.
+In line with the principles of a safe system approach, signal-controlled junctions should be staged appropriately to minimise the risk of conflict between cyclists and other road users. The optimum staging for each junction will be determined by the required junction operational parameters and local site conditions. Notwithstanding this, the following staging arrangements are recommended to minimise the risk of conflict between cyclists and other road users.
 
 ![Figure 4.109: Typical sequence for a nested pelican arrangement.](assets/p137-f01.webp)
 
-### **Minimising conflict with pedestrians**
+### Minimising conflict with pedestrians
 
 Generally, cycle phases should not run in conflict across pedestrian crossings i.e. cyclists should not cross pedestrian crossings during the pedestrian phase in a signal-controlled junction.
 
 In exceptional circumstances, where specific conditions exist, a nested pelican arrangement like that used on the Grand Canal Cycle Route in Dublin may be considered. The specific conditions result from taking into consideration the cumulative impact of the competing interests and space constraints in the surrounding environment as presented below. Where the following conditions exist a nested pelican may be considered:
 
-### **Minimising conflict with turning motor traffic**
+### Minimising conflict with turning motor traffic
 
 - **»** Very constrained space i.e. old street network and a pinch point like a bridge.
 - **»** On a Public Tansport Corridor with a bus priority system in effiect where there is a key focus to maintain bus time reliability.
 - **»** Competing demands for different movements/modes.
 - **»** The need to keep cycle lengths to a minimum to maintain linkages to other junctions on the Urban Traffic Control system.
 
-One of the key considerations in the design of signalised junctions from a cycling perspective is the conflict between turning motor traffic and straight-ahead cyclists. The following are the recommended arrangements for dealing with this conflict for rightturning and left-turning motor traffic.
+One of the key considerations in the design of signalised junctions from a cycling perspective is the conflict between turning motor traffic and straight-ahead cyclists. The following are the recommended arrangements for dealing with this conflict for right-turning and left-turning motor traffic.
 
 ### *Right-turning motor traffic*
 
@@ -139,7 +139,7 @@ In this type of arrangement, pedestrians get a short green stage first, followed
 
 Preferably, left-turning motor traffic and straight-ahead cyclists will also be separately staged to eliminate the conflict risk.
 
-However, at signal-controlled junctions with lower volumes of leftturning motor traffic, to achieve optimum operational effectiveness including the efficient movement of cyclists, consideration can be given to permitting straight-ahead cyclists and left-turning motor traffic to proceed at the same time in a partial conflict arrangement. Partial conflicts are strongly discouraged if:
+However, at signal-controlled junctions with lower volumes of left-turning motor traffic, to achieve optimum operational effectiveness including the efficient movement of cyclists, consideration can be given to permitting straight-ahead cyclists and left-turning motor traffic to proceed at the same time in a partial conflict arrangement. Partial conflicts are strongly discouraged if:
 
 ![Figure 4.110: Example of flashing amber LED studs at a protected junction.7](assets/p138-f01.webp)
 
@@ -160,7 +160,7 @@ Table 4.28: Thresholds for partial conflict based on volume of left-turning moto
 
 Where partial conflicts between left-turning motor traffic and straight-ahead cyclists are being implemented, the following additional features are recommended:
 
-### 4.4.5.6 Early start
+## 4.4.5.6 Early start
 
 In an early start arrangement, a low level cycle signal can be used to give cyclists a green signal in advance of the main traffic phase where cycle traffic and motor traffic are not separately staged. This enables cyclists to establish themselves within the junction ahead of the release of general traffic, in order to reduce the risk of potential conflicts between cyclists and turning motor traffic.
 

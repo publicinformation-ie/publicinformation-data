@@ -11,13 +11,13 @@ Source: https://www.nationaltransport.ie/wp-content/uploads/2023/01/Greater-Dubl
 ![](assets/p001-f01.webp)
 ![](assets/p001-f02.webp)
 
-**Greater Dublin Area**  **Transport Strategy**
+**Greater Dublin Area Transport Strategy**
 
 2022 2042
 
 ![](assets/p002-f01.webp)
 
-#### **Contents Contents**
+#### Contents Contents
 
 |  | PART A – The Background | 4 |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ Source: https://www.nationaltransport.ie/wp-content/uploads/2023/01/Greater-Dubl
 ![](assets/p003-f01.webp)
 ![](assets/p003-f02.webp)
 
-#### **Part A** **The Background**
+#### Part A The Background
 
 ![](assets/p006-f01.webp)
 
@@ -56,7 +56,7 @@ Source: https://www.nationaltransport.ie/wp-content/uploads/2023/01/Greater-Dubl
 
 *Pages 7–10*
 
-#### **1. Introduction**
+#### 1. Introduction
 
 This Transport Strategy for the Greater Dublin Area 2022- 2042 (Transport Strategy) replaces the previous framework, titled the Transport Strategy for the Greater Dublin Area 2016- 2035, which was approved by the then Minister for Transport, Tourism and Sport in 2016.
 
@@ -95,11 +95,11 @@ This Transport Strategy is also based on national policies on sustainability as 
 
 *Pages 11–16*
 
-#### **2. Progress Made on the Prior Transport Strategy**
+#### 2. Progress Made on the Prior Transport Strategy
 
 Since the prior transport strategy was approved by Government in 2016, the NTA, along with the Councils, other transport delivery agencies and transport operators, have worked hard to build and develop that strategy's projects and proposals. Major progress in the last four years includes:
 
-*"The Luas Cross City project has demonstrated the city's*  *ability to conduct large scale infrastructure projects.*  *Not only did it come in on time and on budget, but the*  *city's footfall rose in each year of construction. This is a*  *remarkable achievement that should be celebrated and*  *is testament to the manner in which the NTA and TII*  *undertook the project and the manner in which business*  *concerns were taken on board. This certainly bodes well*  *for future large-scale projects to be undertaken in the*  *coming years"*
+*"The Luas Cross City project has demonstrated the city's ability to conduct large scale infrastructure projects. Not only did it come in on time and on budget, but the city's footfall rose in each year of construction. This is a remarkable achievement that should be celebrated and is testament to the manner in which the NTA and TII undertook the project and the manner in which business concerns were taken on board. This certainly bodes well for future large-scale projects to be undertaken in the coming years"*
 
 ##### 2.1 Rail
 
@@ -110,13 +110,13 @@ Since the prior transport strategy was approved by Government in 2016, the NTA, 
 
 *The Dublin City Business Improvement District*
 
-*www.wearedublintown.ie/2017/12/dublin-town-welcomes**introduction-luas-cross-city/*
+*www.wearedublintown.ie/2017/12/dublin-town-welcomesintroduction-luas-cross-city/*
 
 y A major upgrade of the city centre railway signalling system was completed in 2020, which allows a significant increase in the number of trains that can operate in the central city area, including a 50% increase in the number of trains able to cross the Loop Line Bridge over the Liffey.
 
 ![](assets/p012-f01.webp)
 
-###### 2.2 Walking and Cycling
+##### 2.2 Walking and Cycling
 
 - y We have invested tens of millions of euros in walking and cycling across the Greater Dublin Area since 2016, and significant additional investment for these modes was provided under the Covid-19 and Stimulus programmes in 2020.
 - y Some example projects include the new cycleway along the seafront in Clontarf, the off-road pedestrian/cycling route between Baldoyle and Portmarnock, and the Royal Canal Greenway from North Strand Road into the Docklands, among numerous other schemes delivered across the GDA.
@@ -178,9 +178,9 @@ y The fare system has been restructured and simplified including the introductio
 
 *Pages 17–24*
 
-#### **3.** **Strategy Challenges**
+#### 3. Strategy Challenges
 
-*"We want to make sure that we provide good public*  *transport, cycling and walking infrastructure, so people*  *are less reliant on their cars, and we can cut congestion.*  *We have already committed to an additional 500,000*  *public transport and active travel journeys daily by 2035.* *Policies need to be better aligned to achieve more*  *ambitious targets for modal shift, involving building*  *supporting infrastructures."*
+*"We want to make sure that we provide good public transport, cycling and walking infrastructure, so people are less reliant on their cars, and we can cut congestion. We have already committed to an additional 500,000 public transport and active travel journeys daily by 2035. Policies need to be better aligned to achieve more ambitious targets for modal shift, involving building supporting infrastructures."*
 
 ##### 3.1 Introduction
 
@@ -220,13 +220,13 @@ As we move into the final phases of the Covid-19 Pandemic, the debate has shifte
 
 This approach provides a spectrum of potential transport
 
-patterns against which the Strategy can be validated. The NTA is satisfied that this approach fully accounts for the potential longterm impacts of the Covid-19 pandemic in line with the best information available at present.
+patterns against which the Strategy can be validated. The NTA is satisfied that this approach fully accounts for the potential long-term impacts of the Covid-19 pandemic in line with the best information available at present.
 
 Metropolitan Area. Similar patterns are evident for trips to education.
 
 Addressing this legacy, and ensuring it is not compounded, is a major challenge for the Transport Strategy and for the planning authorities.
 
-In terms of the implementation of the Transport Strategy, travel patterns and trends will continue to be constantly monitored by the NTA and our partner agencies, and this information will be used as an input into the planning and design of major transport investment schemes As the immediate transport impacts of Covid-19 through 2020 and 2021 settle into medium and longterm impacts, the NTA will respond and ensure our monitoring and analysis remains up-to-date.
+In terms of the implementation of the Transport Strategy, travel patterns and trends will continue to be constantly monitored by the NTA and our partner agencies, and this information will be used as an input into the planning and design of major transport investment schemes As the immediate transport impacts of Covid-19 through 2020 and 2021 settle into medium and long-term impacts, the NTA will respond and ensure our monitoring and analysis remains up-to-date.
 
 ##### 3.5 Revitalisation of the City Centre and Town Centres
 
@@ -242,7 +242,7 @@ Development patterns in the Greater Dublin Area have historically provided signi
 
 During various phases of growth, development has tended to the periphery; to greenfield lands, remote from existing or proposed transport infrastructure; and at densities too low to support public transport or facilitate walking and cycling. In many cases, development also leapfrogged the urban area to edge of town sites in various settlements across Leinster.
 
-This pattern of growth created a whole new group of highly cardependent commuters across the region. According to the 2016 Census, 55% of residents of the GDA travel to work by car. This masks spatial variations whereby the figure for those living in the inner suburbs is 47%, but rises to 70% for those outside the
+This pattern of growth created a whole new group of highly car-dependent commuters across the region. According to the 2016 Census, 55% of residents of the GDA travel to work by car. This masks spatial variations whereby the figure for those living in the inner suburbs is 47%, but rises to 70% for those outside the
 
 The implementation of the Transport Strategy will need to respond to these challenges by providing higher levels of accessibility by sustainable modes to Dublin City Centre and other key urban centres; by expanding night-time and off-peak services; and by ensuring that towns and villages across the GDA are provided with safe and convenient cycling and walking facilities.
 
@@ -316,13 +316,13 @@ Extensive engagement with stakeholders, local communities and the wider public i
 
 *Pages 25–38*
 
-#### **4.Policy Review**
+#### 4.Policy Review
 
-##### 4.1 Introduction
+#### 4.1 Introduction
 
 In preparing this transport strategy, the NTA took into account a vast array of policies, guidelines, plans and programmes of a large number of international, national, regional and local government bodies and agencies. These included the UN Sustainable Development Goals, the Climate Action Plan 2021 and recent climate action legislation.
 
-*"Planning and transport policies are highly*  *interdependent. Establishment of the National Transport*  *Authority (NTA) in 2009 was intended to deliver a more*  *focused and integrated approach to the planning and*  *delivery of integrated transport infrastructure and services*  *both on a national basis generally and especially in the*  *Greater Dublin Area."*
+*"Planning and transport policies are highly interdependent. Establishment of the National Transport Authority (NTA) in 2009 was intended to deliver a more focused and integrated approach to the planning and delivery of integrated transport infrastructure and services both on a national basis generally and especially in the Greater Dublin Area."*
 
 This chapter focuses on a key input into the Transport Strategy – the Climate Action and Low Carbon Development (Amendment) Act 2021, which sets out emissions reduction targets on a statutory basis.
 
@@ -330,7 +330,7 @@ This chapter focuses on a key input into the Transport Strategy – the Climate 
 
 Detail is also provided on the two primary statutory policy documents which, from a policy and integrated planning perspective, have most directly framed the Transport Strategy:
 
-##### 4.2 Climate Action Legislation
+#### 4.2 Climate Action Legislation
 
 - y Project Ireland 2040; and
 - y The Eastern and Midland Regional Assembly's Regional Spatial and Economic Strategy.
@@ -347,7 +347,7 @@ To achieve that objective the Act sets out a number of actions.
 
 This is a highly significant and challenging target, which will fundamentally guide and direct transport provision and use in Ireland over the next decade. Achieving this target will require a major transformation in transport patterns, focused on increasing travel by sustainable modes and reducing travel by petrol/diesel powered vehicles.
 
-###### These include:
+##### These include:
 
 - y The preparation of an annual update to the Climate Action Plan 2019;
 - y The preparation, not less frequently than once every 5 years, of a national long term climate action strategy (referred to as a 'national long term climate action strategy');
@@ -358,13 +358,13 @@ This is a highly significant and challenging target, which will fundamentally gu
 
 Chapter 16 of the Transport Strategy sets out a pathway for the achievement of a 50% reduction in CO2 emissions for travel in the GDA by 2030 through a combination of measures to be implemented by a range of actors, including government, local authorities and the private sector.
 
-##### 4.3 Project Ireland 2040
+#### 4.3 Project Ireland 2040
 
-###### **4.3.1** **National Planning Framework 2040 (NPF)**
+##### 4.3.1 National Planning Framework 2040 (NPF)
 
 The NPF is a strategic development framework that sets out the long-term context for Ireland's physical development and associated progress in economic, social and environmental terms until 2040. These are set out under a number of National Strategic Outcomes and Priorities, as illustrated in Figure 4.1.
 
-###### **NPF National Policy Objectives**
+###### NPF National Policy Objectives
 
 The various policies within the NPF are structured under National Policy Objectives (NPOs). NPOs were developed following extensive analysis and consultation and set a new way forward for regional and local planning and sustainable development policy in Ireland.
 
@@ -377,7 +377,7 @@ The key NPOs relevant to the development of the Transport Strategy include:
 - y **NPO 1c:** 320,000 additional people in employment in the EMR (1.34 million in total);
 - y **NPO 2a:** A target of 50% of future population and employment growth will be focused in the existing five cities and their suburbs;
 - y **NPO 3a:** At least 40% of all new housing to be delivered nationally within the existing built-up areas of cities, towns and villages on infill and/or brownfield sites;
-- y **NPO 3b:** Deliver at least half (50%) of all new homes that are targeted in the five cities and suburbs of Dublin, Cork, Limerick, Galway and Waterford, within their existing builtup footprints;
+- y **NPO 3b:** Deliver at least half (50%) of all new homes that are targeted in the five cities and suburbs of Dublin, Cork, Limerick, Galway and Waterford, within their existing built-up footprints;
 - y **NPO 9:** Settlements outside of 'City and Suburbs' may be identified for significant (i.e. 30% or more) rates of population growth at regional and local planning stages. The NPF makes reference to the fact that these settlements may lie within the commuter catchment of the City or in areas that have potential for high sustainable mode shares. This would align with settlements along the existing rail lines and future high capacity transport corridors in the GDA;
 - y **NPO 27:** Ensure the integration of safe and convenient alternatives to the car into the design of our communities, by prioritising walking and cycling accessibility to both existing and proposed developments, and integrating physical activity facilities for all ages; and
 
@@ -394,20 +394,20 @@ Key future growth enablers directly related to transport include:
 - y Improving access to Dublin Airport, to include improved public transport access; and
 - y Facilitating the growth of Dublin Port through greater efficiency, limited expansion into Dublin Harbour and improved road access, particularly to/from the southern port area.
 
-###### **NSO 2 – Enhanced Regional Accessibility**
+###### NSO 2 – Enhanced Regional Accessibility
 
 - y Protection and Renewal Programme for National Roads;
 - y Investment in regional and commuter bus fleet;
 - y Various national road schemes; and
 - y Protection and renewal of the railway network.
 
-##### **NSO 3 – Strengthened Rural Economies and** **Communities**
+##### NSO 3 – Strengthened Rural Economies and Communities
 
 - y Greenways Strategy;
 - y Active Travel in towns and villages; and
 - y "Connecting Ireland" public transport programme.
 
-###### **NSO 4 – Sustainable Mobility**
+###### NSO 4 – Sustainable Mobility
 
 - y Metrolink;
 - y BusConnects Dublin;
@@ -415,7 +415,7 @@ Key future growth enablers directly related to transport include:
 - y Continued investment in bus and train fleets;
 - y Transition urban bus fleet to low emission, including electric buses;
 
-##### **4.3.2National Development Plan 2021-2030** **(NDP)**
+##### 4.3.2National Development Plan 2021-2030 (NDP)
 
 The NDP sets out the investment priorities that will underpin the successful implementation of the NPF up to 2030.
 
@@ -425,12 +425,12 @@ The NDP sets out the investment priorities that will underpin the successful imp
 - y Safe Routes to Schools Programme; and
 - y Undertake appraisal, planning and design of Luas network expansion to Bray, Finglas, Lucan, and Poolbeg.
 
-###### **NSO 6 - High-Quality International Connectivity**
+###### NSO 6 - High-Quality International Connectivity
 
 - y Completion of the new North Runway for Dublin Airport; and
 - y Further infrastructural investment at Dublin Port to accommodate larger sea-going vessels and increase capacity.
 
-##### **NSO 8 – Transition to a Low-Carbon and** **Climate-Resilient Society**
+##### NSO 8 – Transition to a Low-Carbon and Climate-Resilient Society
 
 - y Nearly one million electric vehicles on the road by 2030 with additional charging infrastructure to cater for growth
 - y An additional 500,000 sustainable mobility journeys per day by 2030;
@@ -441,13 +441,13 @@ Comprehensive integrated public transport network for Ireland's cities connectin
 
 the Intervention Hierarchy, maintaining the existing transport network will be given first priority, followed by maximising the value of the network through optimising its use. Infrastructural investments will only be considered after these two categories have been assessed as inappropriate for the identified problem, with upgrades to existing infrastructure to be considered before new infrastructure.
 
-##### 4.4 National Investment Framework for Transport in Ireland
+#### 4.4 National Investment Framework for Transport in Ireland
 
 The National Investment Framework for Transport in Ireland (NIFTI), published in 2021, translate the NPF's NSOs into a transport specific investment context. NIFTI will guide transport investment in the years ahead to enable the National Planning Framework, support the Climate Action Plan, and promote positive social, environmental and economic outcomes throughout Ireland.
 
 These hierarchies have been fully incorporated into the development of the Transport Strategy.
 
-##### 4.5 Regional Spatial and Economic Strategy
+#### 4.5 Regional Spatial and Economic Strategy
 
 It is within the context of NIFTI that the Transport Strategy has been developed and the Regional Spatial and Economic Strategy (RSES) will be reviewed.
 
@@ -504,7 +504,7 @@ Key transport policies which were developed in collaboration with NTA include Gu
 - y **RPO 5.3:** Future development in the Dublin Metropolitan Area shall be planned and designed in a manner that facilitates sustainable travel patterns, with a particular focus on increasing the share of active modes (walking and cycling) and public transport use and creating a safe attractive street environment for pedestrians and cyclists; and
 - y **RPO 5.8:** Support the promotion and development of greenway infrastructure and facilities in the Dublin metropolitan area and to support the expansion and connections between key strategic cycle routes and greenways as set out in the NTA Greater Dublin Area Cycle Network Plan.
 
-###### **Metropolitan Area Strategic Plan**
+##### Metropolitan Area Strategic Plan
 
 The RSES also incorporates the Dublin Metropolitan Area Strategic Plan (MASP). This plan includes a number of guiding principles and identifies the strategic development corridors for accommodating future growth. It also sets out the enabling infrastructure, including transport. The MASP comprises a key input into the transport strategy by providing clear direction in terms of spatial planning policy at the Metropolitan level.
 
@@ -534,7 +534,7 @@ y **RPO 5.2:** Support the delivery of key sustainable transport projects includ
 
 A further set of RPOs detail the EMRA's support for the transport schemes and projects set out in the Transport Strategy for the GDA 2016-2035. The NTA has taken the above objectives, the population and employment forecasts, and the outcomes of our detailed liaison with the local authorities which translated the regional forecasts into local areas, and has prepared this Transport Strategy as a transportation response to the demand set out by the land use agencies. In this manner, the Transport Strategy has been developed to be consistent with the RSES, incorporating the MASP, in line with the relevant legislative requirements.
 
-##### **4.6.1** **International/European**
+##### 4.6.1 International/European
 
 - y Transforming our world: the 2030 Agenda for Sustainable Development (UN, 2015)
 - y The Paris Agreement (UN, 2015)
@@ -548,7 +548,7 @@ A further set of RPOs detail the EMRA's support for the transport schemes and pr
 - y United Nations Convention on the Rights of Persons with Disabilities (UN, 2006)
 - y Accessibility and Useability of the Built Environment (CEN, CENELEC, 2021)
 
-##### 4.6 Other Policies
+#### 4.6 Other Policies
 
 The following policies and plans have also been taken into account in a number of ways in preparing this Transport Strategy. They have assisted in crafting the strategy's aims and objectives, provided direction in terms of future land use patterns, set out overarching government policies; and provided detailed guidance on how best to deliver the transport strategy.
 
@@ -560,9 +560,9 @@ This is not intended to be an exhaustive list and there are many legislative and
 - y National Disability Inclusion Strategy 2017-2021 (Department of Children, Equality, Disability, Integration and Youth, 2017)
 - y EN 17478: Transport Services Customer communications for passenger transport services: A Universal Design approach (NSAI, 2021)
 
-##### **4.6.2 National**
+##### 4.6.2 National
 
-###### **Policies and Plans**
+###### Policies and Plans
 
 - y National Sustainable Mobility Plan (Dept. of Transport, 2022)
 - y Five Cities Demand Management Study (Department of Transport)
@@ -577,7 +577,7 @@ This is not intended to be an exhaustive list and there are many legislative and
 - y Climate Action Plan (Government of Ireland, 2021)
 - y Interim Climate Actions (Government of Ireland, 2021)
 
-###### **Guidance**
+###### Guidance
 
 - y Sustainable Residential Development in Urban Areas (Department of Environment, Heritage and Local Government, 2009)
 - y Guidelines for Planning Authorities on Sustainable Urban Housing: Design Standards for New Apartments (Department of Housing, Local Government and Heritage, 2020)
@@ -591,13 +591,13 @@ This is not intended to be an exhaustive list and there are many legislative and
 
 ![](assets/p037-f01.webp)
 
-##### **4.6.3** **Regional**
+##### 4.6.3 Regional
 
 - y Transport Strategy for the Greater Dublin Area 2016-2035 (NTA, 2016)
 - y Integrated Implementation Plan 2019-2024 (NTA, 2019)
 - y Greater Dublin Area Cycle Network Plan (NTA, 2013)
 
-##### **4.6.4 County**
+##### 4.6.4 County
 
 - y Dublin City Development Plan
 - y Fingal County Development Plan
@@ -608,7 +608,7 @@ This is not intended to be an exhaustive list and there are many legislative and
 - y Wicklow County Development Plan
 - y Emerging Draft Development Plans
 
-###### **4.6.5 Local**
+##### 4.6.5 Local
 
 - y Local Area Plans (LAPs)
 - y Strategic Development Zone (SDZ) Planning Schemes
@@ -617,7 +617,7 @@ This is not intended to be an exhaustive list and there are many legislative and
 
 ![](assets/p038-f01.webp)
 
-#### **5.Strategy Aim** **and Objectives**
+#### 5.Strategy Aim and Objectives
 
 ## Strategy Aim and Objectives
 
@@ -625,7 +625,7 @@ This is not intended to be an exhaustive list and there are many legislative and
 
 *Pages 39–42*
 
-#### **5.** **Strategy Aim and Objectives**
+#### 5. Strategy Aim and Objectives
 
 ##### 5.1 Introduction
 
@@ -633,17 +633,17 @@ This is not intended to be an exhaustive list and there are many legislative and
 
 In crafting a 20 year transport strategy, it is vital at the outset to develop a clear understanding of what it is you are trying to achieve. Based on the challenges set out earlier, plus the plans, programmes and policies at the international, national and local level, in particular the investment priorities of NIFTI, and on the statutory role of the strategy, the following aim and objectives has been established for the Transport Strategy.
 
-*"Priority 1. Undertake strategic transport planning seeking*  *the optimal alignment of land use and transport policy*  *and practice, enabling an increased proportion of travel by*  *sustainable transport modes.*
+*"Priority 1. Undertake strategic transport planning seeking the optimal alignment of land use and transport policy and practice, enabling an increased proportion of travel by sustainable transport modes.*
 
-*"Priority 2. Promote the use of more sustainable modes of*  *transport.*
+*"Priority 2. Promote the use of more sustainable modes of transport.*
 
-*"Priority 3. Implement an effective infrastructure*  *investment programme that delivers sustainable and*  *public transport infrastructure in a cost effective manner."*
+*"Priority 3. Implement an effective infrastructure investment programme that delivers sustainable and public transport infrastructure in a cost effective manner."*
 
 ##### 5.2 Strategy Aim
 
 The overall aim of the Transport Strategy is:
 
-*"To provide a sustainable, accessible and effective transport*  *system for the Greater Dublin Area which meets the region's*  *climate change requirements, serves the needs of urban and*  *rural communities, and supports the regional economy."*
+*"To provide a sustainable, accessible and effective transport system for the Greater Dublin Area which meets the region's climate change requirements, serves the needs of urban and rural communities, and supports the regional economy."*
 
 *National Transport Authority Statement of Strategy 2018-2022.*
 
@@ -655,23 +655,23 @@ The overall aim of the Transport Strategy is:
 
 Four objectives have been developed to support the delivery of the overall aim of the Transport Strategy. These are set out below.
 
-##### **5.3.1 An Enhanced Natural and Built Environment**
+###### 5.3.1 An Enhanced Natural and Built Environment
 
 To create a better environment and meet our environmental obligations by transitioning to a clean, low emission transport system, increasing walking, cycling and public transport use, and reducing car dependency.
 
-##### **5.3.2Connected Communities and Better** **Quality of Life**
+##### 5.3.2Connected Communities and Better Quality of Life
 
 To enhance the health and quality of life of our society by improving connectivity between people and places, delivering safe and integrated transport options, and increasing opportunities for walking and cycling.
 
-###### **5.3.3A Strong Sustainable Economy**
+###### 5.3.3A Strong Sustainable Economy
 
 To support sustainable economic activity and growth by improving the opportunity for people to travel for work or business where and when they need to, and facilitating the efficient movement of goods.
 
-###### **5.3.4An Inclusive Transport System**
+###### 5.3.4An Inclusive Transport System
 
 To deliver a high quality, equitable and accessible transport system, which caters for the needs of all members of society.
 
-#### **5.3 Strategy** Objectives
+##### **5.3 Strategy** Objectives
 
 ![](assets/p041-f01.webp)
 
@@ -689,9 +689,9 @@ To create a better environment and meet our environmental obligations by transit
 ![](assets/p041-f04.webp)
 ![](assets/p041-f05.webp)
 
-##### **A Strong Sustainable Economy**
+##### A Strong Sustainable Economy
 
-#### **An Inclusive** **Transport System**
+#### An Inclusive Transport System
 
 To support sustainable economic activity and growth by improving the opportunity for people to travel for work or business where and when they need to, and facilitating the efficient movement of goods.
 
@@ -710,21 +710,21 @@ To deliver a high quality, equitable and accessible transport system, which cate
 
 *Pages 43–48*
 
-#### **6.Public Consultation**
+#### 6.Public Consultation
 
-##### 6.1 Pre-Draft Consultation
+#### 6.1 Pre-Draft Consultation
 
-*"We should re-engineer our towns and cities for*  *public transport, cyclists and pedestrians and invest in*  *sustainable transport solutions that meet the needs of*  *rural and urban communities. For example, the concept*  *of the '15-minute city' is receiving greater attention as*  *a means to reduce congestion, enhance public spaces,*  *revitalise local economies, increase public transport*  *efficiency and improve quality of life.*
+*"We should re-engineer our towns and cities for public transport, cyclists and pedestrians and invest in sustainable transport solutions that meet the needs of rural and urban communities. For example, the concept of the '15-minute city' is receiving greater attention as a means to reduce congestion, enhance public spaces, revitalise local economies, increase public transport efficiency and improve quality of life.*
 
 The views and opinions of the public and stakeholders in the development of the draft Strategy was considered a central element of the process. Section 12 (8) of the Dublin Transport Authority Act sets out the requirement to engage with a number of stakeholders and members of the public at the outset during the preparation of the draft Strategy.
 
 To this end, the NTA prepared a Pre-Draft Issues Paper in November 2020. This Issues Paper highlighted some of the main considerations and opportunities for the new Transport Strategy, and sought public and stakeholder input into its development at the inception stage.
 
-*Furthermore, open public spaces in the GDA should be*  *realigned to apply more sustainable travel measures such*  *as additional pedestrian crossings, cycle facilities and bus*  *routes to increase sustainable accessibility and allow our*  *public spaces to be used in a more sustainable way."*
+*Furthermore, open public spaces in the GDA should be realigned to apply more sustainable travel measures such as additional pedestrian crossings, cycle facilities and bus routes to increase sustainable accessibility and allow our public spaces to be used in a more sustainable way."*
 
 A full Public Consultation then commenced from 23rd November 2020 to 22nd January 2021, and the public were asked to assist in the development of the strategy goals and objectives, and to help identify transport requirements and opportunities. Parallel to this a list of key stakeholders were contacted and asked for their views.
 
-*Engineers Ireland – Pre-draft Submission on the Transport*  *Strategy, January 2020*
+*Engineers Ireland – Pre-draft Submission on the Transport Strategy, January 2020*
 
 Paper were prepared, and direct contact was made with various Disability Groups.
 
@@ -751,7 +751,7 @@ In summary the main issues raised were as follows:
 
 All of the submissions were carefully considered and taken into account in the development of the Transport Strategy.
 
-##### 6.2 Consultation on the Draft Strategy
+#### 6.2 Consultation on the Draft Strategy
 
 - y Preliminary Equality Impact Assessment;
 - y Pre-Draft Public Consultation Report;
@@ -760,7 +760,7 @@ All of the submissions were carefully considered and taken into account in the d
 - y 5 Transport Scheme Studies; and
 - y 4 Studies of Specific Transport Sectors
 
-##### **6.2.1** **The Consultation Exercise**
+##### 6.2.1 The Consultation Exercise
 
 The Draft Transport Strategy was published on the 9th November for an 8 week consultation period. As another wave of the pandemic emerged at this time and work-from-home advice was reinstated, this consultation was undertaken on a virtual basis.
 
@@ -792,7 +792,7 @@ The strategy was available to view in the NTA's offices which were opened to the
 - **15.** Equality in Transport; and
 - **16.** Enforcement of Traffic Laws.
 
-##### **6.2.2The Main Issues Raised**
+##### 6.2.2The Main Issues Raised
 
 Clearly with over 1,000 submissions, a vast array of issues emerged. A number of campaigns emerged in a similar manner to the pre-draft stage, with a focus on individual project-level considerations.
 
@@ -814,7 +814,7 @@ The main issues raised were as follows:
 - **12.** New Rail Stations;
 - **13.** Accessibility and Catering for Disabled People;
 
-##### **6.2.3NTA Response**
+##### 6.2.3NTA Response
 
 The NTA Strategy Team reviewed each submission. The submissions were then summarised using the online portal, focussing on those elements of each submission which sought a specific change to the transport strategy. These suggested changes were considered and a response drafted to each.
 
@@ -830,15 +830,15 @@ As such, this Transport Strategy comprises a comprehensive approach to transport
 
 *Pages 49–54*
 
-#### **7.** **Strategy Development Process**
+#### 7. Strategy Development Process
 
 ##### 7.1 Introduction
 
-*"The objective of the transport strategy shall be to*  *provide a long-term strategic planning framework for the*  *integrated development of transport infrastructure and*  *services in the GDA.*
+*"The objective of the transport strategy shall be to provide a long-term strategic planning framework for the integrated development of transport infrastructure and services in the GDA.*
 
 This chapter provides a brief summary of the process of developing the Transport Strategy. Further details of aspects of the development work can be found in the following separate documents:
 
-*When preparing a transport strategy the Authority shall*  *have regard to:*
+*When preparing a transport strategy the Authority shall have regard to:*
 
 - **1.** Report on the Pre-Draft Public Consultation;
 - **2.** GDA Transport Strategy Modelling Report;
@@ -847,8 +847,8 @@ This chapter provides a brief summary of the process of developing the Transport
 - **5.** Various Sectoral Studies; and
 - **6.** The SEA Environmental Report and AA Natura Impact Statement.
 
-- *•* *demographic, economic, social, travel and transport*  *trends in the GDA;*
-- *•* *•* *existing, planned and projected land use*  *developments."*
+- *• demographic, economic, social, travel and transport trends in the GDA;*
+- *• • existing, planned and projected land use developments."*
 
 *Dublin Transport Authority Act, Government of Ireland, 2009*
 
@@ -858,7 +858,7 @@ proposals. The outcome from those scheme-specific studies then fed into the over
 
 ##### 7.2 Analysis Work
 
-##### **7.2.1** **Population and Employment Projections**
+###### 7.2.1 Population and Employment Projections
 
 ##### 7.3 Sectoral Studies
 
@@ -868,7 +868,7 @@ In addition to the analysis of various transport infrastructure measures, from t
 
 ##### 7.4 Development of Transport Strategy
 
-##### **7.2.2** **Supplementary Area-Based Studies**
+###### 7.2.2 Supplementary Area-Based Studies
 
 To provide more detailed analysis in certain geographic areas, including particular growth locations, a number of area-based studies were undertaken to supplement the information already available. The outputs from this work then fed into the regional level considerations undertaken in framing the Transport Strategy. Many of the localised recommendations emerging from this work, however, are more appropriately dealt with at the local area planning or scheme level and do not form part of this Transport Strategy.
 
@@ -876,13 +876,13 @@ The development of the Transport Strategy took account of the various area-based
 
 A key driver in the development of the Transport Strategy has been the legislatively-based target to reduce overall greenhouse gas emission by 51% by the end of 2030, compared with 2018, with the achievement of such an ambitious target directing large elements of the strategy.
 
-##### **7.2.3** **Supplementary Scheme Studies**
+###### 7.2.3 Supplementary Scheme Studies
 
 Specific scheme studies were undertaken to assess the appropriateness of certain infrastructure proposals for inclusion in the Transport Strategy. These included road, rail and metro
 
 The following sets out the key steps in the development of the Transport Strategy:
 
-##### **7.4.1** **Environmental Assessment**
+###### 7.4.1 Environmental Assessment
 
 The alignments and details of proposed transport projects set out in the Transport Strategy, unless already provided for by plans or proposals that have been subject to environmental assessment, are indicative only and are subject to further development as the design and planning processes for individual projects progress. New projects will be required to be subject to lower-tier environmental assessment and detailed corridor and route selection processes as relevant (including those arising from SEA recommendation "Corridor and Route Selection Process" integrated into Chapter 18.
 
@@ -901,7 +901,7 @@ The alignments and details of proposed transport projects set out in the Transpo
 ![](assets/p053-f01.webp)
 ![](assets/p054-f01.webp)
 
-**Planning for Sustainable** **Transport** **8.**
+**Planning for Sustainable Transport 8.**
 
 ## Planning for Sustainable Transport
 
@@ -909,17 +909,17 @@ The alignments and details of proposed transport projects set out in the Transpo
 
 *Pages 55–72*
 
-#### **8.** **Planning for Sustainable Transport**
+#### 8. Planning for Sustainable Transport
 
 ##### 8.1 Introduction
 
-*"The objective of transport investment is to contribute to*  *economic, social and cultural progress of the Region, and*  *the protection and enhancement of the environment, in*  *line with Government priorities in other sectors.*
+*"The objective of transport investment is to contribute to economic, social and cultural progress of the Region, and the protection and enhancement of the environment, in line with Government priorities in other sectors.*
 
 Transport is a derived demand, in that people travel primarily out of a need for other things such as education, work and shopping. The management of this demand where it is created is a critical element of transport planning in the GDA. The pattern of where people live, work, attend school or college, socialise etc. is therefore the key determinant in the type of transport system we require. Historically in the GDA, the location of services and employment, and the policy of providing car-based solutions to transport problems has led to the creation of an overly car-dependent city-region. The consequences of this include issues such as congestion, air pollution, severance, unattractive urban environments, poor walking and cycling environments, and a public transport system which is significantly compromised by the requirement to serve travel patterns which are dispersed and complex.
 
-*The success of transport planning in meeting society's*  *needs requires close integration of transport investment*  *and land use planning, to guide the direction of future*  *development within the Region."*
+*The success of transport planning in meeting society's needs requires close integration of transport investment and land use planning, to guide the direction of future development within the Region."*
 
-*Regional Spatial and Economic Strategy, 2019-2031 – The Eastern*  *and Midland Regional Assembly*
+*Regional Spatial and Economic Strategy, 2019-2031 – The Eastern and Midland Regional Assembly*
 
 ![](assets/p055-f01.webp)
 
@@ -929,7 +929,7 @@ for in a different way. The traditional approach to transport planning was based
 
 ##### 8.2 Emerging Concepts in Integrated Land Use and Transport Planning
 
-##### **8.2.1** **Avoid-Shift-Improve**
+###### 8.2.1 Avoid-Shift-Improve
 
 Emerging national transport policy approach is based on the Avoid-Shift-Improve principle which can be summarised as follows:
 
@@ -941,7 +941,7 @@ A more recently developed approach sets out an alternative process of deciding, 
 
 The measures throughout this Transport Strategy can be categorised under each of these headings. The land use and demand management measures seek to reduce trip lengths and frequency. The public transport, walking and cycling measures seek to engender significant mode shift, and the NTA's programme of public transport fleet electrification is an example of an improvement.
 
-##### **8.2.2Decide and Provide**
+##### 8.2.2Decide and Provide
 
 The land use, transport infrastructure and services measures contained in this Transport Strategy are based on the overarching national policy of promoting more sustainable
 
@@ -951,7 +951,7 @@ Following on from the Avoid-Shift-Improve principle, the travel demand that is d
 
 transport patterns and reducing transport related greenhouse gas emissions. While car-based transport will continue to be unavoidable for many people, the provision of additional public transport infrastructure and services, together with enhanced cycling and walking facilities, will enable more people to transition to sustainable transport modes. This "Decide and Provide" approach has formed the basis of development of this Transport Strategy.
 
-##### **8.2.3 15-Minute City**
+###### 8.2.3 15-Minute City
 
 The 15-minute city and 10-minute neighbourhood concepts have emerged in recent years and have gained particular traction globally as a result of the Covid-19 pandemic. They have emerged as a coherent means of expressing the need to include transport as a central consideration in the planning and design of urban areas. In essence, these concepts are centred on the premise that people should be able to meet most of their needs within a short walking or cycling distance of their homes.
 
@@ -965,7 +965,7 @@ basis for its implementation in development plans and local area plans. Their ap
 
 Due to the significantly greater numbers of people that can be carried by bus and tram, public transport needs to be prioritised over the private car in the design of our transport networks.
 
-##### **Measure PLAN1 – Policy Concepts in Transport** **and Land Use Planning**
+##### Measure PLAN1 – Policy Concepts in Transport and Land Use Planning
 
 Within this hierarchy, the requirements of disabled motorists need to be considered in a different way to those of other private car users. In designing our transport networks and traffic regimes, there is a need to ensure that they are considered carefully, while addressing the overarching imperative to reduce the impact of car traffic and serve the needs of users of mass transit, cyclists and pedestrians. Additionally, the requirements in relation to goods delivery and servicing must be considered.
 
@@ -977,7 +977,7 @@ The road user hierarchy is a fundamental input into the Transport Strategy. Figu
 
 In order to encourage the use of sustainable modes of transport, the design of our networks must consider a hierarchy of users and provide for them in that order, in accordance with the NIFTI Modal Hierarchy.
 
-###### **Measure PLAN2 – The Road User Hierarchy**
+###### Measure PLAN2 – The Road User Hierarchy
 
 Almost all journeys begin and end on footpaths. In addition to those who walk for the entirety of journeys, public transport users have to walk or use wheelchairs etc. to get to and from stops and stations and car drivers often need to travel a distance from their parking spaces to shops and places of work. As such, the pedestrian is placed at the top of the user hierarchy.
 
@@ -985,7 +985,7 @@ The NTA, in the decision-making process around the design, planning and funding 
 
 ![Figure 8.1: Road User Hierarchy](assets/p059-f01.webp)
 
-##### **Measure PLAN3 – Housing and Transport**
+##### Measure PLAN3 – Housing and Transport
 
 The NTA will continue to support sustainable housing provision in the GDA.
 
@@ -995,7 +995,7 @@ SDZ Planning Schemes, Local Area Plans and large planning applications should be
 
 The NTA is fully engaged with EMRA and the local authorities in this matter and will continue to play its role, via the planning process, in ensuring that demand for housing is met in a timely and sustainable manner.
 
-Facilitating the delivery of large numbers of new housing units of high quality and diversity, in locations which maximise the number and the range of households who can travel by public transport, walking and cycling, is a critical aspect of integrated transport and land use planning in the GDA. All of the major land banks in Metropolitan Dublin which will cater for the demand for housing in the region, in line with the NPF and RSES, are supported by the NTA and will be served by highquality public transport.
+Facilitating the delivery of large numbers of new housing units of high quality and diversity, in locations which maximise the number and the range of households who can travel by public transport, walking and cycling, is a critical aspect of integrated transport and land use planning in the GDA. All of the major land banks in Metropolitan Dublin which will cater for the demand for housing in the region, in line with the NPF and RSES, are supported by the NTA and will be served by high-quality public transport.
 
 ##### 8.5 Consolidation of Development
 
@@ -1009,15 +1009,15 @@ Consolidation of development is at the core of integrated land use and transport
 
 Such an approach allows for new populations to emerge in areas already served by public transport and active travel modes, and where a range of social services and retail can be accessed without recourse to the private car, and without the need to travel long distances. It also facilitates the use of existing infrastructure and service patterns to deliver significant uplifts in accessibility whereby new services can effectively "plug-in" to an already established network. For example, the City Edge Masterplan can benefit from existing rail lines and bus services but also from the major investments in those modes contained in the later sections of this Transport Strategy.
 
-##### **Measure PLAN5 – Retail Development**
+##### Measure PLAN5 – Retail Development
 
 Major retail developments will be supported at city and town centre locations, at locations which form part of major residential development areas such as Cherrywood or Clonburris or as extensions to legacy retail centres. Major new "out-of-town" retail developments will not be supported.
 
-###### **Measure PLAN4 – Consolidated Development**
+###### Measure PLAN4 – Consolidated Development
 
 In accordance with the NPF and RSES, the NTA will support and prioritise development patterns in the GDA which seek to consolidate development as a means of preventing urban sprawl, reducing the demand for long-distance travel and maximising the use of existing transport infrastructure and services.
 
-###### **Measure PLAN6 – Office Developments**
+###### Measure PLAN6 – Office Developments
 
 Large scale office developments will be supported at city and town centre locations and at locations that fall within the footprint of existing and proposed urban areas served, or proposed to be served, by high quality public transport. Large-scale office developments will not be supported at more peripheral and / or less accessible locations.
 
@@ -1027,7 +1027,7 @@ Peripheral development will be supported in exceptional circumstances – on an 
 
 ##### 8.6 Transit-Oriented Development
 
-##### **Measure PLAN7 – Transit-Oriented Development**
+##### Measure PLAN7 – Transit-Oriented Development
 
 At a level down from the strategic consolidation of development generally into existing built-up areas, the focussing of this development towards public transport services is critical. Transit-Oriented Development (TOD) is a concept that has existed for some time (see Figure 8.3). In the GDA, it has been given expression in recent years by development proposals based primarily on accessibility to existing and proposed rail lines. Most notably, the Adamstown and Cherrywood Strategic Development Zones (SDZs) and the forthcoming City Edge Masterplan are based on servicing a major part of the transport demand by Luas and / or DART.
 
@@ -1057,11 +1057,11 @@ Facilitating movement by walking and cycling is a critical element in neighbourh
 
 In existing urban and suburban areas which are defined by culde-sacs and boundary walls which segregate neighbourhoods – often along social class lines – the removal of these physical barriers to allow access for pedestrians and cyclists, including connections to nearby public transport, can be problematic. Many schemes, however, have been successfully realised by the local authorities in the GDA, in collaboration with the NTA.
 
-##### **Measure PLAN8 – Mixed Uses**
+##### Measure PLAN8 – Mixed Uses
 
 The NTA will continue to support and facilitate land use policies which seek to provide for an appropriate mix of uses at the district and neighbourhood level.
 
-##### **Measure PLAN9 – Filtered Permeability**
+##### Measure PLAN9 – Filtered Permeability
 
 Development Plans, SDZ Planning Schemes and Local Area Plans in the GDA should ensure that the road and street networks in new development areas are designed on the basis of providing for filtered permeability, and should incorporate measures which deliver filtered permeability in existing neighbourhoods.
 
@@ -1076,7 +1076,7 @@ The latter two items are set out in more detail in the Traffic Management and Be
 
 Only 4% of teenagers cycle to education in the GDA. 32% are driven by car. Nationally, the proportion of children being driven to school has risen from 16% in 1981 to 53% in 2016. The proportion cycling to school nationally has fallen from a peak of 15% to 2%. While these figures do not show the significant geographical variations, the trend has been clear for many years in that the school run has become a prominent challenge for transport planning in the city-region. This gives rise to a number of issues, including:
 
-###### **Measure PLAN10 – School Site Selection**
+###### Measure PLAN10 – School Site Selection
 
 In the site selection process for new schools, sustainable transport shall be a critical consideration. The NTA will support those schools where it can be demonstrated that the majority of students and staff will be able to travel to the school by public transport, walking and cycling.
 
@@ -1086,7 +1086,7 @@ In the site selection process for new schools, sustainable transport shall be a 
 - y Increased air pollution levels at schools; and
 - y Lack of exercise for children leading to obesity and other associated health issues.
 
-##### **Measure PLAN11 – Location of Schools**
+##### Measure PLAN11 – Location of Schools
 
 Development Plans, SDZ Planning Schemes and Local Area Plans in the GDA should ensure that access by walking, cycling and public transport is a key determinant in the location of new schools.
 
@@ -1094,9 +1094,9 @@ The NTA is addressing school transport issues nationally in three specific ways:
 
 y Redesigning urban bus networks to provide enhanced bus services to school locations;
 
-##### **Measure PLAN12 – Design of Schools**
+##### Measure PLAN12 – Design of Schools
 
-##### **Measure PLAN13 – Road Network Serving** **Schools**
+##### Measure PLAN13 – Road Network Serving Schools
 
 Planning for new schools and the expansion of existing schools in the GDA should ensure that the detailed design is undertaken in a manner which maximises the priority for pedestrians and cyclists. Access, footpaths, cycle parking and car parking (if required) should all be arranged so as to eliminate, as far as practicable, interference and conflict between pedestrians, cyclists and motorists.
 
@@ -1112,7 +1112,7 @@ Set down or drop-off areas are not encouraged in close proximity to schools, unl
 
 ##### 8.10 Urban Design and Placemaking
 
-##### **Measure PLAN14 – Urban Design in Major** **Infrastructure Projects**
+##### Measure PLAN14 – Urban Design in Major Infrastructure Projects
 
 The NTA will incorporate a high standard of urban design and placemaking, taking into account architectural heritage, into the planning and design of all major public transport infrastructure schemes, and will consider how greater biodiversity can be fostered.
 
@@ -1120,11 +1120,11 @@ Placemaking is the process of creating quality places that people want to live, 
 
 Better street design in urban areas, including the presence of active street frontages and facilities such as seating and incidental open spaces, will encourage more people to choose to walk, cycle or use public transport by making the overall experience safer, more accessible and attractive. It will lower traffic speeds, reduce unnecessary car use and create a built environment that responds more sympathetically to the distinctive natures of the individual communities and places across the GDA. The potential also exists to foster greater biodiversity in urban areas through good urban design which takes this issue fully into account.
 
-##### **Measure PLAN15 – Urban Design in Walking and** **Cycling Projects**
+##### Measure PLAN15 – Urban Design in Walking and Cycling Projects
 
 In the design, planning and prioritisation of walking and cycling schemes, the NTA and the local authorities will ensure the incorporation of urban design and placemaking considerations, taking into account architectural heritage, and will consider how greater biodiversity could be fostered.
 
-##### **Measure PLAN16 – Reallocation of Road Space**
+##### Measure PLAN16 – Reallocation of Road Space
 
 With this in mind, the NTA to date has incorporated high-quality urban design and placemaking improvements into the design of major transport schemes. This policy will continue as part of the implementation of the Transport Strategy. In conjunction with the local authorities, the NTA have also implemented a number of walking and cycling schemes across the GDA which have led to significant enhancements to the urban environment.
 
@@ -1150,7 +1150,7 @@ When making Development Plans and Local Area Plans, local authorities are also r
 - y Transport investment priorities; and
 - y Protection and support for sustainable transport projects.
 
-##### **MEASURE PLAN17 – Local Transport Plans**
+##### MEASURE PLAN17 – Local Transport Plans
 
 The NTA will promote and assist Local Authorities to develop Local Transport Plans based on the ABTA methodology as part of the statutory plan-making process.
 
@@ -1178,19 +1178,19 @@ In assessing planning applications, the NTA seek a comprehensive approach from a
 
 *Pages 73–94*
 
-#### **9.** **Integration and Inclusion**
+#### 9. Integration and Inclusion
 
 ##### 9.1 Introduction
 
-*"Mobility plays a vital role in our daily lives and has*  *become a defining factor of current society, the way we*  *live and move. Mobility, or the ability to move from one*  *location to the other, links cultural, economic, social and*  *political aspects of our global society.*
+*"Mobility plays a vital role in our daily lives and has become a defining factor of current society, the way we live and move. Mobility, or the ability to move from one location to the other, links cultural, economic, social and political aspects of our global society.*
 
 Metropolitan and regional transport operates as a network. This network is only as strong as its weakest link and the ability of people to change seamlessly from one mode to another – walking to the bus; cycling to the train station; changing from one bus to another – is critical. The features of a wellintegrated human-centred transport system include the physical environment of stops and stations; the length and quality of the walk between services; crossing points; travel information; fares integration; cycle parking; shelter; frequency and capacity of connecting services.
 
-*The global mobility demand continues to grow, along with*  *the mobility systems' carbon impact. In order to manage*  *future mobility demand, and a much-needed transition*  *to sustainable, low carbon mobility, it will be crucial to*  *achieve seamless transitions from one transport mode to*  *another. The sole provision of transport options will not be*  *enough."*
+*The global mobility demand continues to grow, along with the mobility systems' carbon impact. In order to manage future mobility demand, and a much-needed transition to sustainable, low carbon mobility, it will be crucial to achieve seamless transitions from one transport mode to another. The sole provision of transport options will not be enough."*
 
 Transport Integration also encompasses the manner in which the public transport, pedestrian and cycling networks link to other major facilities such as major rail stations, Dublin Port, in particular for passengers wishing to travel by ferry without cars, and Dublin Airport.
 
-*Mobility Hubs Of The Future: Towards A New Mobility Behaviour,*  *ARUP, 2020*
+*Mobility Hubs Of The Future: Towards A New Mobility Behaviour, ARUP, 2020*
 
 Finally, Transport Integration relates to the fact that the transport system operates in the context of wider social and cultural norms prevalent in the city region. The manner in which service providers and infrastructure respond to the wide variety of needs across all sectors of society is a central consideration.
 
@@ -1204,7 +1204,7 @@ Dublin Airport and Dublin Port are two of the most important economic assets in 
 
 One of the growth enablers for the Eastern and Midland Region, of which the GDA forms part, is the development of the Dublin-Belfast Economic Corridor, including Drogheda, Dundalk and Newry.
 
-In terms of Dublin Airport – as a major employer, passenger destination and freight hub – access by all modes is vital. Furthermore, by its nature, Dublin Airport requires bespoke transport solutions such as high-frequency high capacity bus vehicles which also cater for passengers with luggage; outof-hours and late night services for passengers and staff; and enhanced bus services in the wider North Dublin Area for staff travelling to work.
+In terms of Dublin Airport – as a major employer, passenger destination and freight hub – access by all modes is vital. Furthermore, by its nature, Dublin Airport requires bespoke transport solutions such as high-frequency high capacity bus vehicles which also cater for passengers with luggage; out-of-hours and late night services for passengers and staff; and enhanced bus services in the wider North Dublin Area for staff travelling to work.
 
 The Transport Strategy facilitates this national objective in a number of ways, including the following:
 
@@ -1219,7 +1219,7 @@ The NTA will ensure that the implementation of the full range of Transport Strat
 
 In relation to Dublin Port, while the volumes of passenger trips generated are significantly lower than those generated by the Airport, they are of primary economic importance. The location of the port is also a factor which places additional emphasis on the need to cater appropriately for goods vehicles. This strategy incorporates additional road access for the South
 
-###### **Measure INT1 – Dublin-Belfast Economic Corridor**
+###### Measure INT1 – Dublin-Belfast Economic Corridor
 
 It is the intention of the NTA, in conjunction with all relevant agencies and Governments, to provide the investment in transport infrastructure and services which will foster the development of the Dublin-Belfast Economic Corridor.
 
@@ -1235,11 +1235,11 @@ Examples of this include the step-change in the quality of the cycle network pro
 
 As such, the integration of all transport modes and wider transport considerations into the implementation of individual transport schemes is an important element.
 
-###### **Measure INT2 – International Gateways**
+###### Measure INT2 – International Gateways
 
 It is the intention of the NTA, in conjunction with public transport operators, TII, and the local authorities, to serve the international gateways with the landside transport infrastructure and services which will facilitate their sustainable operation.
 
-##### **Measure INT3 – Integration of all Modes in** **Transport Schemes**
+##### Measure INT3 – Integration of all Modes in Transport Schemes
 
 It is the intention of the NTA, in the design and planning of transport schemes, to ensure that the needs of all transport modes are considered, as appropriate, based on the objectives of the scheme and on the road user hierarchy.
 
@@ -1249,7 +1249,7 @@ Throughout the lifetime of the strategy, the NTA will continue to work with Dubl
 
 ##### 9.5 Park & Ride and Interchanges
 
-##### **9.5.1 Park and Ride**
+###### 9.5.1 Park and Ride
 
 There is a substantial number of people in regional towns, the rural hinterland and to a lesser extent in the metropolitan area, who do not have ease of access to high quality public transport by walking or cycling.
 
@@ -1261,7 +1261,7 @@ Park & Ride can intercept car trips where people are reliant on private car at a
 
 Caution must be exercised in the planning of Park & Ride facilities to ensure that unintended consequences do not arise as a result of their provision, such as:
 
-###### **Measure INT4 – Park & Ride**
+###### Measure INT4 – Park & Ride
 
 It is the intention of the NTA to secure the development of a network of regional level bus and rail based Park and Ride facilities in the GDA at appropriate locations where the national road network meets, or is in close proximity to, high capacity bus and rail services.
 
@@ -1287,7 +1287,7 @@ It is the intention of the NTA to secure the development of a network of regiona
 | N11) | 12 | Bus | Fassaroe | Junction 7 | 400 |
 |  | 13 | Rail | Woodbrook | Junction 5 | 1000 |
 
-##### **9.5.2Major Interchange Facilities / Mobility Hubs**
+##### 9.5.2Major Interchange Facilities / Mobility Hubs
 
 Dublin Airport also comprises a major interchange facility with multiple bus services converging at this location, as well as a major taxi facility. This interchange will be enhanced through the delivery of MetroLink and improved local and orbital bus services as part of BusConnects.
 
@@ -1297,7 +1297,7 @@ In general, high quality interchanges or Mobility Hubs can significantly broaden
 
 Examples of major interchanges in operation in the GDA include Bray and Dún Laoghaire stations and Tallaght, where a number of local bus routes meet rail services for onward travel to the city centre and elsewhere. Under BusConnects Dublin, a number of interchanges are currently in development and as the DART+ and light rail projects currently being designed are progressed, additional facilities will be developed. These will include major bus/bus, bus/rail and rail/rail interchanges. At these major interchanges, shared mobility options could be considered such as car club facilities, and significant numbers of secure and sheltered cycle parking and supporting services are also required. Taxis will also play a significant part in the overall public service offer at these locations.
 
-###### **Measure INT5 – Major Interchanges and Mobility** **Hubs**
+###### Measure INT5 – Major Interchanges and Mobility Hubs
 
 It is the intention of the NTA, in conjunction with TII, Irish Rail, local authorities, and landowners to deliver high quality major interchange facilities or Mobility Hubs at appropriate locations served by high capacity public transport services.
 
@@ -1305,7 +1305,7 @@ These mobility hubs must be carefully designed to ensure the transfer or waiting
 
 These will be designed to be as seamless as possible and will incorporate a wide range of facilities as appropriate such as cycle parking, seating, shelter, kiosks selling refreshments plus the provision of travel information in printed and digital formats.
 
-##### **9.5.3 Other Interchanges**
+###### 9.5.3 Other Interchanges
 
 ##### 9.6 Revised Fare Structure
 
@@ -1317,13 +1317,13 @@ The new fares structure comprises a short-distance fare on single leg journeys (
 
 Provided customers commence the final leg of their journey within 90 minutes of the start of their overall trip, the new 90 minute fare will permit travel on all Bus, Luas and Rail services in Dublin including Dart and Commuter Rail services (up to a certain distance on the heavy rail services).
 
-###### **Measure INT6 - Interchange**
+###### Measure INT6 - Interchange
 
 A new youth fare will also be introduced in the early phase of the strategy period as part of this restructuring.
 
 It is the intention of the NTA, in conjunction with local authorities and transport operators, to ensure that passengers wishing to change between services on the transport network are provided with as safe, convenient and seamless interchange experience.
 
-##### **Measure INT7 – Fare Structure**
+##### Measure INT7 – Fare Structure
 
 It is the intention of the NTA that the new fare structure will be monitored throughout the period of the strategy and further changes implemented where appropriate.
 
@@ -1331,21 +1331,21 @@ It is the intention of the NTA that the new fare structure will be monitored thr
 
 ##### 9.8 Mobility as a Service
 
-One of the NTA's overall objectives is to develop a state-ofthe-art ticketing system that ultimately makes payments more convenient for passengers. The Next Generation Ticketing (NGT) element of BusConnects Dublin will implement an account based ticketing system as the preferred option. This system aims to use cashless technology, allowing for payments to be made using cEMV (contactless credit and debit cards), mobile phones and tokens, all linked to a payment account. In addition to the bus system, NGT will also be implemented across other public transport modes including Metro, Luas and Heavy Rail allowing for a seamless multimodal trip. The BusConnects Dublin NGT element, in conjunction with simpler fares, will also facilitate the bus boarding process and reduce dwell times at bus stops.
+One of the NTA's overall objectives is to develop a state-of-the-art ticketing system that ultimately makes payments more convenient for passengers. The Next Generation Ticketing (NGT) element of BusConnects Dublin will implement an account based ticketing system as the preferred option. This system aims to use cashless technology, allowing for payments to be made using cEMV (contactless credit and debit cards), mobile phones and tokens, all linked to a payment account. In addition to the bus system, NGT will also be implemented across other public transport modes including Metro, Luas and Heavy Rail allowing for a seamless multimodal trip. The BusConnects Dublin NGT element, in conjunction with simpler fares, will also facilitate the bus boarding process and reduce dwell times at bus stops.
 
 Mobility as a Service (MaaS) describes a mobile application that allows a single consumer portal for all forms of mobility to be planned, procured and compared. Economic research points to pricing as the primary driver of behaviour change, and through MaaS, customers can be better informed about the price of different mobility options. In the GDA, this concept has been integrated into the Next Generation Ticketing, which will provide a foundation for the future development and roll out of MaaS. The development of such services by the private sector will also be monitored and integrated where appropriate.
 
-##### **Measure INT9 – Mobility As A Service**
+##### Measure INT9 – Mobility As A Service
 
 It is the intention of the NTA to investigate the potential for MaaS to play a role in the GDA transport system and the use of the Next Generation Ticketing roll-out as a basis for its implementation, as appropriate.
 
-###### **Measure INT8 – Next Generation Ticketing**
+###### Measure INT8 – Next Generation Ticketing
 
 It is the intention of the NTA to deliver Next Generation Ticketing in the short term, facilitating seamless multimodal travel and reducing dwell times at bus stops.
 
 ![](assets/p081-f01.webp)
 
-##### **9.9.1** **Smarter Travel Workplaces and Campuses**
+###### 9.9.1 Smarter Travel Workplaces and Campuses
 
 ##### 9.9 Behavioural Change
 
@@ -1367,23 +1367,23 @@ Behavioural Change is an integral part of the NTA's functions and responsibiliti
 
 ![](assets/p083-f01.webp)
 
-##### **Measure INT10 – Smarter Travel Workplaces and** **Campuses**
+##### Measure INT10 – Smarter Travel Workplaces and Campuses
 
 The NTA will continue to expand the Smarter Travel Workplaces and Campuses Programme in order to directly influence travel behaviour in the GDA and to maximise the use of public transport, walking and cycling infrastructure and services to be developed under the Transport Strategy.
 
-##### **9.9.2 Green-Schools Travel**
+###### 9.9.2 Green-Schools Travel
 
 Green-Schools is Ireland's leading environmental management and education programme for schools. Travel is the fourth module of the programme and through a wide range of measures and a high level of hands-on engagement with school communities, this programme has been extremely successful in promoting the sustainable travel agenda and reducing car use for travel to school. The success of the Green-School Travel programme is based on two factors. The first is that the Green-Schools Travel module is delivered through their effective '7 Step' methodology (as set out on the Green Schools website), which acts as a guide to teachers and pupils.
 
-###### **Measure INT11 – Green Schools Travel**
+###### Measure INT11 – Green Schools Travel
 
 The NTA will continue to support An Taisce in the operation and expansion of the Green-Schools Travel Module as a key measure in fostering of a sustainable transport culture from a young age and in reducing car use to school.
 
 The second success factor is that experienced An Taisce Green-Schools Travel Education Officers are on hand to assist schools interested in changing travel behaviour. They offer resources, advice, and the opportunity to network with other schools. The NTA is committed to the maintenance and expansion of this programme on a national basis.
 
-##### **9.9.4 Sustainable Travel Incentives**
+###### 9.9.4 Sustainable Travel Incentives
 
-##### **9.9.3 Residential Travel Planning**
+###### 9.9.3 Residential Travel Planning
 
 Residential Travel Planning or Personal Travel Planning programmes involve delivering a set of measures to a neighbourhood or development area. The overall aim is similar to workplace, campus or schools programmes, but the programmes are delivered on a door-to-door personalised basis. They include undertaking surveys; providing personalised travel information; holding events; and monitoring and evaluation. As they relate to large populations and require an individualised and personal approach, these programmes require significant resources, including personnel.
 
@@ -1397,19 +1397,19 @@ In conjunction with Government and other agencies, the NTA will explore further 
 
 They are often used in single large developments, such as major apartment schemes and new development areas such as Adamstown – a pilot project was undertaken here in 2010 – but could be rolled out to any location in the GDA. The development of major new infrastructure and significant improvements to public transport services as part of the implementation of the Transport Strategy may offer an opportunity for this type of direct engagement with communities.
 
-##### **Measure INT13 – Sustainable Transport** **Incentives**
+##### Measure INT13 – Sustainable Transport Incentives
 
 The NTA, in conjunction with Government and other agencies, will over the period of the transport strategy, explore the potential for additional sustainable transport incentives to encourage more people to transfer to public transport and cycling.
 
-##### **Measure INT12 – Residential Travel Planning**
+##### Measure INT12 – Residential Travel Planning
 
 The NTA, in conjunction with the local authorities and the transport operators, will consider the role of Residential Travel Planning programmes as a means of encouraging sustainable travel behaviour across the GDA.
 
 ##### 9.10 Small Public Service Vehicles
 
-##### **Measure INT14 – Small Public Service Vehicles**
+##### Measure INT14 – Small Public Service Vehicles
 
-Taxis provide an important transport service offering doorto-door trips and form a key component of the overall public transport system. Taxis offer the ability to complete one-off trips that are difficult to provide for efficiently by other modes and are an intrinsic part of the region's public transport system. They can be of particular importance for disabled and elderly people who may not be in a position to drive or readily use public transport. There is therefore potential for taxis to play an important role in Mobility Hubs and Interchanges as set out in 9.4.2. The following measures will be brought forward in cooperation with the local authorities and the taxi industry over the period of the strategy.
+Taxis provide an important transport service offering door-to-door trips and form a key component of the overall public transport system. Taxis offer the ability to complete one-off trips that are difficult to provide for efficiently by other modes and are an intrinsic part of the region's public transport system. They can be of particular importance for disabled and elderly people who may not be in a position to drive or readily use public transport. There is therefore potential for taxis to play an important role in Mobility Hubs and Interchanges as set out in 9.4.2. The following measures will be brought forward in cooperation with the local authorities and the taxi industry over the period of the strategy.
 
 The NTA, with the cooperation of the local authorities and the taxi industry, will support the operation of an efficient and effective taxi service for the GDA through the following actions:
 
@@ -1423,15 +1423,15 @@ The NTA, with the cooperation of the local authorities and the taxi industry, wi
 
 ##### 9.11Equality in Transport
 
-##### **Measure INT15 – Equality in Transport**
+##### Measure INT15 – Equality in Transport
 
-##### **9.11.1** **Introduction**
+###### 9.11.1 Introduction
 
 The NTA, in conjunction with the transport operators, local authorities, TII, An Garda Síochána, and other stakeholders will endeavour to ensure that the transport system is designed, operated, and managed in a manner which seeks to eliminate discrimination.
 
 Transport is not a public good which can be accessed equally by all members of society. There are a number of grounds under which people can experience discrimination and inequality in transport, in particular on the grounds of disability, gender and age. Transport agencies and operators are required under legislation to design and operate infrastructure and services in a manner which does not lead to such discrimination.
 
-##### **9.11.2 Inclusivity Campaigns**
+###### 9.11.2 Inclusivity Campaigns
 
 The public transport system aims to be a reliable and accessible system but also where people feel confident and safe to travel on. Campaigns will continue to be run on all modes of public transport to remind people of politeness and etiquette for others as we travel together. Anti-racism; JAM Card (a card which allows people with a learning difficulty, autism or communication barrier tell others they need 'Just A Minute' discreetly and easily); LGBTQ+; and Respect for staff campaigns will continue to be highlighted on the public transport system.
 
@@ -1439,7 +1439,7 @@ To take the example of gender, there are specific concerns around access to publ
 
 In addition to these aspects, it is also an objective to ensure that the transport system welcomes all potential users, without discrimination.
 
-###### **Measure INT16 – Equality and Inclusivity** **Campaigns**
+###### Measure INT16 – Equality and Inclusivity Campaigns
 
 These issues, while there is a transport-specific element to them all, cannot be solved by transport alone. Discrimination and crime against people are wider social problems that can only be fully addressed at that level; however, those responsible for delivering transport infrastructure and services, have a major role to play.
 
@@ -1447,7 +1447,7 @@ The NTA, in conjunction with the transport operators, will continue to implement
 
 ![Inclusivity Campaigns: Anti Racism campaignposter (top) and the JAM Card (bottom)](assets/p087-f01.webp)
 
-##### **9.11.3 Equality Impact Assessments**
+###### 9.11.3 Equality Impact Assessments
 
 There is a requirement to ensure that the Transport Strategy meets the standards of equality across the nine grounds under which people may potentially experience inequality, as follows:
 
@@ -1467,13 +1467,13 @@ While many transport measures within the Transport Strategy seek to address ineq
 
 ![](assets/p087-f03.webp)
 
-###### **Measure INT17 – Equality Impact Assessments**
+###### Measure INT17 – Equality Impact Assessments
 
 The NTA, in conjunction with transport agencies and local authorities, will ensure that projects and schemes arising out of the Transport Strategy, will be subject to equality impact assessment, as appropriate.
 
-##### **9.11.4 Late Night Transport**
+###### 9.11.4 Late Night Transport
 
-###### **Measure INT19 – Travelling at Night**
+###### Measure INT19 – Travelling at Night
 
 The provision of night-time transport options is essential for any modern city. Late night transport is critical to meet the travel needs of late-night/early-morning commuters, to serve the night-time economy of Dublin City, major suburban centres and regional towns, and to provide a reliable transport alternative to the private car.
 
@@ -1485,13 +1485,13 @@ In recent years, the NTA has begun to introduce 24-hour bus services and is comm
 
 The safety of people walking and cycling at night time is also an important factor and will need to be considered more carefully in the design of transport schemes and services.
 
-##### **Measure INT18 – Late Night Transport**
+##### Measure INT18 – Late Night Transport
 
 In order to serve those who travel to work outside the AM and PM peaks; to support the night-time economy of Dublin City and the wider GDA; and to generally broaden access to public transport at all times for all trip purposes, the NTA will expand a range of public transport services to run on a 24-hour basis as appropriate.
 
 on some vehicles. Wheelchair lifts require significantly more space at footpath level to allow the wheelchair lift to operate.
 
-##### **9.11.5 Accessible Infrastructure**
+###### 9.11.5 Accessible Infrastructure
 
 There are many bus and rail stations on the network that did not have universal design in mind when they were originally built many decades ago. In order for all people to be able to utilise public transport, the infrastructure must not create barriers to people in accessing the services. Significant work has already been undertaken in retrofitting train and bus stations to provide enhanced accessibility for disabled people but further work is required to ensure that all stations are fully accessible.
 
@@ -1499,7 +1499,7 @@ A retrofit programme to create suitable stops at which to operate coach wheelcha
 
 There are many lifts in existing train and tram stations, which are essential for some passengers being able to access a platform or station building. Lifts that break down or are out of service for long periods of time cause a customer to lose confidence in being able to access that station and potentially stop them from using public transport altogether. Significant funding is being provided to replace and/or renovate older lifts to ensure that they are in good working order for their passengers. Video surveillance of the lifts is being installed to reduce the potential of future breakdowns caused by vandalism.
 
-###### **Measure INT20 – Accessible Infrastructure**
+###### Measure INT20 – Accessible Infrastructure
 
 During the period of the Transport Strategy, the NTA will ensure that public transport infrastructure and facilities in the GDA are made accessible for all users and that additional resources for the maintenance and repair of lifts are made available.
 
@@ -1509,9 +1509,9 @@ Most bus stops in the GDA are serviced by low floor buses and are accessible to 
 
 ![](assets/p089-f01.webp)
 
-##### **9.11.7 Travel Assistance Scheme**
+###### 9.11.7 Travel Assistance Scheme
 
-##### **9.11.6 Accessible and Reliable Information**
+###### 9.11.6 Accessible and Reliable Information
 
 The NTA recognise the need for passengers to be able to plan their journey and get reliable information in an easy and accessible manner. The TFI website is constantly being updated so that customers have one place to go to get information on all the transport modes. The National Journey Planner App allows people access information on their journeys in real time to allow them to make an informed decision.
 
@@ -1519,11 +1519,11 @@ Using the Public Transport System can seem daunting for many disabled people. Th
 
 At present, bus poles are a variety of red, grey and yellow poles at bus stops, which are maintained by different operators including commercial operators. The installation of a single style bus stop pole at all bus stops in Ireland will allow decluttering of the bus stop area. A yellow/green head plate and yellow carousel on the bus pole (providing additional visibility for the visually impaired), will have up to date information of the services stopping at that location. A QR code will allow a passenger to be connected directly to the Journey Planner App to obtain the real time information of the services stopping at that specific stop.
 
-###### **Measure INT22 – Travel Assistance Scheme**
+###### Measure INT22 – Travel Assistance Scheme
 
 The NTA, in conjunction with the transport operators, will maintain and expand the Travel Assistance Scheme, with resources increased to address the changes to service patterns arising out of investment in BusConnects and Connecting Ireland.
 
-##### **Measure INT21 – Travel Information**
+##### Measure INT21 – Travel Information
 
 The NTA will ensure that public transport information on websites, apps, on-street, at key destinations, and in-vehicle – in both digital and printed format – is standardised, up-to-date and universally accessible.
 
@@ -1551,7 +1551,7 @@ It is anticipated that the work of this group will facilitate direct engagement 
 - y Speeding on motorways leading to turbulence and congestion;
 - y Red-light jumping causing collisions with trams and
 
-###### **Measure INT23 – Transport User Advisory Group**
+###### Measure INT23 – Transport User Advisory Group
 
 The NTA will foster and enhance the direct relationship between the transport system and the public and stakeholders via the Transport User Advisory Group in order to deliver and maintain improvements to the networks and services.
 
@@ -1573,9 +1573,9 @@ The NTA, local authorities and An Garda Síochána will continue to cooperate wi
 
 The NTA, and other agencies, will seek to minimise the level of disruption these projects will cause and ensure that up-to-date travel information is provided. This will ensure that the efficient and safe movement of people and goods continues throughout the GDA.
 
-###### **Measure INT25 – Construction Management**
+###### Measure INT25 – Construction Management
 
-##### **Measure INT24 – Enforcement of Road Traffic Laws**
+##### Measure INT24 – Enforcement of Road Traffic Laws
 
 The NTA, in conjunction with the local authorities, TII, Irish Rail, and other agencies will ensure that the level of disruption to the transport system and to wider activity throughout the region will be minimised, and that up-to-date travel information is provided during the construction of transport infrastructure projects.
 
@@ -1592,17 +1592,17 @@ The NTA, in conjunction with the local authorities, the Road Safety Authority, T
 
 *Pages 95–104*
 
-#### **10. Walking, Accessibility and Public Realm**
+#### 10. Walking, Accessibility and Public Realm
 
 ##### 10.1 Introduction
 
-*"A permeable district can contribute to a range of*  *planning objectives related to design, social integration*  *and transport.*
+*"A permeable district can contribute to a range of planning objectives related to design, social integration and transport.*
 
 This chapter refers to those parts of the transport network where walking and other forms of personal mobility (other than bicycles, motorcycles and E-scooters) are the primary modes. This relates to the environment for pedestrians, wheelchair users, those using mobility aids, and also to those walking with buggies and strollers. Walking, as defined by the Census, is an important mode of travel, accounting for 18% of trips to work and education in the GDA in 2016, and 13% of trips to work in Dublin. In addition, most people who travel are pedestrians for some part of their journey, and adequate provision for pedestrians is therefore a matter of general relevance. A high quality network of footpaths and crossings should be safe, coherent, direct, attractive and comfortable. However, in both urban and rural areas, it is often not of a standard that meets the needs of all users.
 
-*Permeability can enhance the attractiveness of a*  *neighbourhood through the provision of additional*  *useable open space; can increase social interactions by*  *facilitating more activity in the public realm, and can*  *maximise the potential for walking and cycling to a range*  *of services."*
+*Permeability can enhance the attractiveness of a neighbourhood through the provision of additional useable open space; can increase social interactions by facilitating more activity in the public realm, and can maximise the potential for walking and cycling to a range of services."*
 
-*Permeability: A Best Practice Guide, National Transport*  *Authority, 2013*
+*Permeability: A Best Practice Guide, National Transport Authority, 2013*
 
 ##### 10.2 The Message from the Covid-19 Pandemic
 
@@ -1620,7 +1620,7 @@ The NTA and local authorities implemented a large number of schemes to provide f
 
 ![](assets/p096-f01.webp)
 
-###### **Measure WALK1 – Steady State Maintenance of** **Footpaths**
+###### Measure WALK1 – Steady State Maintenance of Footpaths
 
 Development Plans in the GDA will include objectives to maintain footpaths to a high standard across the GDA.
 
@@ -1636,7 +1636,7 @@ Footpaths are also places of congregation and recreation,
 
 and often accommodate a wide array of street furniture and other items such as bins, cycle parking, benches, planting and street lighting. When determining the required width it will be necessary to take account of, and plan for, the full spectrum of uses in order to provide adequately for all needs. Inappropriate uses such as car parking, advertising boards and encroachment by unregulated outdoor seating, must also be controlled to ensure footpaths serve their primary functions adequately.
 
-##### **Measure WALK3 – Decluttering Footpaths**
+##### Measure WALK3 – Decluttering Footpaths
 
 Local authorities in the GDA will rationalise street furniture, poles and signs, and remove redundant poles, signs or other clutter in Dublin city centre and other town centres and their approaches, to allow for easier people movement.
 
@@ -1646,7 +1646,7 @@ The requirements of rural footpaths are less complex than in urban areas. In man
 
 While the provision of high quality footpaths is an essential component of a good walking network, it is most often the case that the manner in which junctions in urban areas are designed causes the most issues for pedestrians. Traditionally designed to cater for the maximum throughput of motorised traffic, many junctions in urban areas are characterised by multiple vehicle lanes; wide entry and exit flares; lack of formalised crossings and slip lanes.
 
-##### **Measure WALK2 – Improved Footpaths**
+##### Measure WALK2 – Improved Footpaths
 
 The NTA, in conjunction with local authorities, will implement footpath improvement schemes across the GDA where required throughout the period of the Transport Strategy in order to ensure that they are of sufficient width, adequately lit, serve both sides of the road in urban areas (in most cases), are of good quality surfacing, provide for seating at appropriate locations, and are free of unnecessary clutter.
 
@@ -1660,7 +1660,7 @@ These types of junctions are not conducive to the promotion and facilitation of 
 
 trips, with the design of such junctions being too focused on maximising vehicle throughput rather than people throughput. It is essential that the NTA and local authorities continue to address these deficiencies and seek to rebalance the operation of many of these junctions to reflect the needs of the nonmotorised modes. Actions that can be taken include the creation of more compact junctions through the removal of slip lanes and/or the narrowing of carriageway entries / exits. The introduction of more single stage crossings can also be considered in addition to the potential inclusion of an "all movements" pedestrian phase, enabling parallel, perpendicular and diagonal pedestrian movement.
 
-##### **Measure WALK4 – Improved Junctions**
+##### Measure WALK4 – Improved Junctions
 
 The NTA, in conjunction with local authorities, will implement junction improvements across the GDA as follows:
 
@@ -1679,17 +1679,17 @@ and can improve the crossing experience for all users. More green time for pedes
 
 In some instances, zebra crossings may be the most appropriate solution, and these will be provided in those cases.
 
-##### **Measure WALK5 – Crossing Times**
+##### Measure WALK5 – Crossing Times
 
 The NTA, with the cooperation of the local authorities, will address identified deficiencies in pedestrian crossing times at signalised junctions, in particular at locations where demand for pedestrian movements is likely to be high.
 
-###### **Measure WALK6 – Crossing Points**
+###### Measure WALK6 – Crossing Points
 
 The NTA, with the cooperation of the local authorities, will install additional pedestrian crossing points where requirements are identified.
 
 ##### 10.7 Additional Crossing Points
 
-Junctions in the road and street network generate demand for pedestrian crossings. However, existing crossings are not always on pedestrian desire lines, and the requirements to maintain traffic flow can compromise the delivery of a street network that provides adequately for pedestrians. Specific land uses or trip generators, such as schools, bus stops and park entrances, also generate crossing demand that can be midblock, i.e. not associated with junctions.
+Junctions in the road and street network generate demand for pedestrian crossings. However, existing crossings are not always on pedestrian desire lines, and the requirements to maintain traffic flow can compromise the delivery of a street network that provides adequately for pedestrians. Specific land uses or trip generators, such as schools, bus stops and park entrances, also generate crossing demand that can be mid-block, i.e. not associated with junctions.
 
 ##### 10.8 Wayfinding Information
 
@@ -1705,7 +1705,7 @@ signage, but also incorporates other technical means such as audio assistance an
 
 These options should be considered in the order above. In all cases, arrangements for goods delivery will require to be considered.
 
-###### **Measure WALK7 - Wayfinding**
+###### Measure WALK7 - Wayfinding
 
 The NTA, with the cooperation of the local authorities, will support the delivery of new, and the expansion and improvement of existing, wayfinding systems particularly in Dublin City Centre, Metropolitan centres and towns and villages across the GDA and their integration into journey planning apps.
 
@@ -1728,7 +1728,7 @@ required to enforce the modal restrictions in place.
 
 Trials and pilot pedestrianisation schemes could form part of the approach to implement such schemes.
 
-###### **Measure WALK8 – Traffic-Free Streets and** **Pedestrianisation**
+###### Measure WALK8 – Traffic-Free Streets and Pedestrianisation
 
 The NTA will support local authorities in the provision of traffic-free streets and pedestrianised streets in town centres where there are benefits to transport and/or the local environment and/or the local economy.
 
@@ -1740,7 +1740,7 @@ The needs of persons with disabilities, including wheelchair users and those who
 
 Above all else, the presence of street clutter is an issue which affects walkers with visual impairments and persons with disabilities most seriously relative to other users. Excessive street clutter or the presence of parked vehicles on footpaths can prevent movement by wheelchairs and buggies and will present a particular hazard for visually impaired pedestrians.
 
-##### **Measure WALK9 – Disabled People**
+##### Measure WALK9 – Disabled People
 
 Local authorities in the GDA and the NTA will take full account of disabled people and pedestrians with mobility impairments when delivering transport schemes which affect the pedestrian environment; and will implement improvements to existing facilities where appropriate and encourage the enforcement of the Road Traffic Laws in this regard.
 
@@ -1753,23 +1753,23 @@ Local authorities in the GDA and the NTA will take full account of disabled peop
 
 *Pages 105–120*
 
-#### **11.** **Cycling and Personal Mobility Vehicles**
+#### 11. Cycling and Personal Mobility Vehicles
 
 ##### 11.1 Introduction
 
-*"Nearly a quarter of adults cycle at least once a week in*  *the Dublin metropolitan area, with 11% cycling five days a*  *week or more."*
+*"Nearly a quarter of adults cycle at least once a week in the Dublin metropolitan area, with 11% cycling five days a week or more."*
 
 Since the publication of the prior transport strategy in 2016, cycling mode share has continued to grow steadily in line with trends evident since the mid-2000s. While the reasons for this growth are varied, cycling levels in the GDA and nationally are now higher than at any point in the past 30 years. The findings of the NTA / Sustrans Bike Life survey, conducted before the Covid-19 pandemic and available on the NTA website, illustrates clearly the prevailing patterns of cycling and attitudes of the public towards this mode and how it is served (see inset).
 
-*"69% would find more cycle tracks along roads, physically*  *separated from traffic and pedestrians useful to help them*  *cycle more."*
+*"69% would find more cycle tracks along roads, physically separated from traffic and pedestrians useful to help them cycle more."*
 
-*"84% of residents also support building more physically*  *separated on-road cycle tracks, even when this would*  *mean less space for other road traffic.*
+*"84% of residents also support building more physically separated on-road cycle tracks, even when this would mean less space for other road traffic.*
 
-*"Cycling in the Dublin area takes up to 60,000 cars off the*  *roads each day."*
+*"Cycling in the Dublin area takes up to 60,000 cars off the roads each day."*
 
 The notable growth and diversification in cycling in terms of the range of people cycling, their reasons for cycling, and bicycle type in the recent past requires a strong policy foundation and adequate funding to support the continuation of these trends.
 
-*"Cycling creates €258.5 million in economic benefits for*  *the individual and society annually."*
+*"Cycling creates €258.5 million in economic benefits for the individual and society annually."*
 
 Many challenges have emerged in providing the step-change in the quality of cycling infrastructure required to serve this growth. While there has been a number of high quality schemes delivered across the region, such as along sections of the canals and on some key radial routes, the requirement to deliver a coherent network linking origins and destinations and catering for trips within communities and to schools remains. The need to deliver this comprehensive network has become even more apparent during the Covid-19 pandemic.
 
@@ -1803,7 +1803,7 @@ The revised network forms a key component of the overall transport network for t
 
 In 2013 the NTA published the Greater Dublin Area Cycle Network Plan. The purpose of the Plan was to guide investment in cycle infrastructure by the NTA and other related agencies, by developing a network of cycle routes for the GDA. The route network comprises Primary, Secondary, Feeder, Greenway and Inter-urban routes for the region, including dedicated town networks for all settlements. The network also incorporates those elements of the Dublin-Galway Euro-Velo 2 route that are within the GDA.
 
-##### **Measure CYC1 – GDA Cycle Network**
+##### Measure CYC1 – GDA Cycle Network
 
 It is the intention of the NTA and the local authorities to deliver a safe, comprehensive, attractive and legible cycle network in accordance with the updated Greater Dublin Area Cycle Network.
 
@@ -1823,13 +1823,13 @@ Design standards change over time, however, and new approaches emerge internatio
 
 and its range broadens, different needs also emerge. As more women and girls cycle, for example, personal security needs may become more pronounced, in particular on off-road greenways. There has also been notable growth in electric bikes, cargo bicycles and tricycles, multi-seat family cycles, plus hand cycles and adapted cycles catering for users with a range of mobility limitations.
 
-##### **Measure CYC2 – Cycle Infrastructure Design**
+##### Measure CYC2 – Cycle Infrastructure Design
 
 It is the intention of the NTA to ensure that cycle infrastructure in the GDA provides an appropriate quality of service to all users, through the implementation of the design guidance contained in the latest version of the National Cycle Manual.
 
 All of these factors contribute to the manner in which cycle infrastructure is provided. As such, the NTA is in the process of reviewing and updating the National Cycle Manual to take account of these issues and developing international practice.
 
-###### **Measure CYC3 – Extended Hours of Operation** **of Cycle Infrastructure**
+###### Measure CYC3 – Extended Hours of Operation of Cycle Infrastructure
 
 One of the key aspects of cycle infrastructure provision is the period of time during which they are dedicated for the use of cyclists. As the number of cyclists grows and as their population and associated needs diversifies, the requirement to ensure that cyclists can travel unimpeded along their entire journeys becomes critical well outside the traditional traffic peak hours. This needs to be reflected in how cycle infrastructure is managed and in the associated management of traffic, loading and parking.
 
@@ -1837,7 +1837,7 @@ The NTA and local authorities will extend the operations of cycle infrastructure
 
 Similarly, the maintenance of the surface quality and markings associated with cycle infrastructure is important from a safety and attractiveness point of view and will need to be undertaken in a manner which reflects the objectives of all agencies in this regard.
 
-###### **Measure CYC4 – Maintenance of Cycle** **Infrastructure**
+###### Measure CYC4 – Maintenance of Cycle Infrastructure
 
 The local authorities will maintain the cycle network to a high standard, ensuring that it is safe, comfortable and attractive to cycle.
 
@@ -1845,7 +1845,7 @@ The local authorities will maintain the cycle network to a high standard, ensuri
 
 ##### 11.5 Cycle Parking
 
-##### **Measure CYC5 – Cycle Parking**
+##### Measure CYC5 – Cycle Parking
 
 The availability of cycle parking at the beginning and end of a journey can greatly influence the decision to choose to cycle. Destination cycle parking can be provided in a range of locations, including privately at workplaces, as public cycle parking in urban areas either on-street or in larger off-street facilities, or at other destinations such as cultural, leisure or recreational facilities. Where public cycle parking is provided it must cater for the full spectrum of cycles.
 
@@ -1853,7 +1853,7 @@ It is the intention of the NTA to deliver, through the statutory planning proces
 
 A public cycle parking strategy should also be included by local authorities in Development Plans and Local Area Plans in tandem with workplace parking standards and residential cycle parking standards. In urban areas, public cycle parking is often occupied by workers from the locality who may park on street for the full day if they lack workplace parking, or by local residents without dedicated parking at home. By promoting workplace and residential parking provision, the demand for on-street parking may reduce. Existing on-street stands can then serve their primary purpose of catering for shorter-term retail, leisure or business use.
 
-###### **Measure CYC6 – Cycle Parking Strategies**
+###### Measure CYC6 – Cycle Parking Strategies
 
 Local authorities will prepare public cycle parking strategies in order to ensure that there is sufficient shortstay safe and secure cycle parking available on-street and/ or off-street, including spaces for cargo bikes and other non-standard bike designs, in city, town and village centres.
 
@@ -1877,35 +1877,35 @@ Accordingly, the NTA will seek the development of a structured network of coordi
 
 There are three main strands to plans for bike sharing over the lifetime of this strategy – expansion of bike sharing schemes across the region, provision of electric bike sharing and interoperability between different schemes.
 
-###### **Measure CYC7 – Bike Share Scheme Expansion**
+###### Measure CYC7 – Bike Share Scheme Expansion
 
 The NTA, in collaboration with the local authorities, will seek the development of a structured network of coordinated bike share schemes, appropriately serving key urban areas and operating on an integrated basis.
 
-##### **11.6.1Expansion of Bike Share Schemes**
+##### 11.6.1Expansion of Bike Share Schemes
 
 The *dublinbikes* scheme was introduced by Dublin City Council in 2009 and has undergone a number of expansions since
 
 ![](assets/p113-f01.webp)
 
-#### **11.6.2 Electrification of Bike Rental Schemes**
+###### 11.6.2 Electrification of Bike Rental Schemes
 
 The provision of electric bikes can attract new users to bike sharing schemes and can extend the overall reach of a scheme. They offer the benefits of lower effort and potentially longer distances. However, as noted earlier, bike share schemes work best when they cater for shorter journeys in urban areas, and the potential for further electrification should be considered in the context of the operational limits of a bike share scheme. However, more and more schemes internationally offer electric bike options as part of their offering and customers have embraced the new potential offered by electric bikes.
 
 Accordingly, the NTA will support the provision of electric bike share schemes, appropriately integrated in the overall bike share scheme structure for the region.
 
-##### **Measure CYC8 – Bike Share Scheme** **Electrification**
+##### Measure CYC8 – Bike Share Scheme Electrification
 
 The NTA will support the provision of electric bike share schemes, appropriately integrated in the overall bike share scheme structure for the region.
 
 ![](assets/p114-f01.webp)
 
-##### **11.6.3 Interoperability between Bike Share** **Schemes**
+###### 11.6.3 Interoperability between Bike Share Schemes
 
 The uncontrolled expansion of bike share schemes in an uncoordinated way is undesirable on several levels. Firstly, commercial realities mean that multiple schemes may focus on particularly lucrative areas but omit coverage of other less viable areas. Secondly, a multitude of singular schemes operating across the region, means that a user may need to be a member of, and subscriber to, multiple schemes in order to cover the spectrum of trips that he or she may wish to make.
 
 To address the latter point, achieving interoperability between different schemes is patently desirable from a customer perspective. The ability of a customer of Scheme A to be able to use the bikes of Scheme B when appropriate, extends the usefulness of the family of bike share schemes, and is a precursor to the concept of "mobility as a service".
 
-###### **Measure CYC9 – Interoperability between Bike** **Schemes**
+###### Measure CYC9 – Interoperability between Bike Schemes
 
 While this requires commercial and technical arrangements to be put in place between operators, the NTA intends to pursue a programme of interoperability between bike sharing schemes within the GDA.
 
@@ -1915,7 +1915,7 @@ The NTA will seek to put in place interoperability arrangements between bike sha
 
 ##### 11.7 Bikes on Public Transport
 
-###### **Measure CYC10 – Bikes on Public Transport**
+###### Measure CYC10 – Bikes on Public Transport
 
 Folding bikes are permitted on all public transport vehicles. At present, there is limited space for bringing standard bicycles on public transport. Only Inter-City trains permit bicycles on all services, and DART trains permit them during off-peak hours. Standard bikes are not permitted on Luas or metropolitan bus services.
 
@@ -1929,21 +1929,21 @@ Luas, by virtue of its operating characteristics which include no storage space;
 
 ##### 11.8 Emerging Personal Mobility Modes
 
-##### **Measure CYC11 – Pedal Assisted E-Bikes**
+##### Measure CYC11 – Pedal Assisted E-Bikes
 
 The NTA and local authorities will take into account the growing use of pedal-assisted E-bikes, and the benefits they may bring, in planning and designing the transport network in the GDA.
 
-##### **11.8.1Electric Bikes**
+##### 11.8.1Electric Bikes
 
 Electric bicycles or e-bikes are bicycles with an integrated electric motor used to assist propulsion. This means that they can extend the travel distance, or gradients traversed, well beyond the typical limits of a standard bicycle. They use rechargeable batteries and typically reach top speeds of 25km/h. E-bikes can be broken down into two broad categories, Pedelecs and S-Pedelecs.
 
-##### **11.8.2 Electric Scooters**
+###### 11.8.2 Electric Scooters
 
 An electric scooter, or an e-scooter is similar to a two-wheeled manual scooter except it does not require any physical effort. It is propelled forward by an electric motor and is equipped with brakes. The e-scooter is rechargeable, and the electricity is stored on a battery within the scooter.
 
 Pedelecs are pedal-assisted e-bikes and are treated as bicycles under Irish law. S-pedelecs are fully mechanically propelled vehicles which reach speeds well above 25 km/h and are treated like mopeds under Irish law. As such, the latter is dealt with in Chapter 14.
 
-E-scooters are not currently legislated for use on public roads in Ireland, but upcoming legislation will seek to introduce a balance between encouraging uptake of scooters and other personal mobility vehicles while addressing user and public safety issues. Individually owned vehicles are already in use on Dublin streets, on footpaths, cycle tracks and lanes and onroad, and without specific speed limits.
+E-scooters are not currently legislated for use on public roads in Ireland, but upcoming legislation will seek to introduce a balance between encouraging uptake of scooters and other personal mobility vehicles while addressing user and public safety issues. Individually owned vehicles are already in use on Dublin streets, on footpaths, cycle tracks and lanes and on-road, and without specific speed limits.
 
 There is a significant opportunity for pedal-assisted E-Bikes to play a far greater role in the GDA's transport system, primarily by extending the range of "cycleable" trips to 10 km and beyond. There are challenges associated with E-bikes in terms of mixing vehicles of varying speeds and the desire for overtaking, as well as speed expectations of pedestrians and motorists –this point is linked to the requirement for enhanced cycle infrastructure. The NTA is of the view that this emerging trend will continue and that transport investment priorities will need to reflect the growth of pedal-assisted E-bikes.
 
@@ -1951,7 +1951,7 @@ E-scooters are highly transportable for the customer; various designs enable rap
 
 can be relatively cheap to build and maintain and their small footprint means otherwise unused spaces could be used productively.
 
-##### **11.8.3 Other Emerging Personal Mobility Modes**
+###### 11.8.3 Other Emerging Personal Mobility Modes
 
 Beyond e-scooters and e-bikes, there is a plethora of emerging personal mobility modes coming to market. Improved overall safety and footfall in newly pedestrianised areas have encouraged the uptake of micro-mobility modes such as Segways, Folding Scooters, Electric Skateboards and Quadricycles. As people continue to find new modes of personal mobility and as their legal status is clarified, the available infrastructure may also need to evolve to support these new mobility modes and how they are used.
 
@@ -1959,11 +1959,11 @@ E-scooters present similar challenges to E-bikes in terms of the mixing of modes
 
 E-scooter trips may also be simply replacing cycling and walking trips, and in such a scenario they would not be contributing to reduced congestion or emissions. The NTA will respond as required to the legislation adopted in this area and will consider E-scooters as part of the implementation of the Transport Strategy.
 
-###### **Measure CYC13 – Other Emerging Personal** **Mobility Modes**
+###### Measure CYC13 – Other Emerging Personal Mobility Modes
 
 The NTA, local authorities and Government will monitor emerging trends in personal mobility and respond accordingly in terms of legislation, regulation and infrastructure design.
 
-##### **Measure CYC12 – Electric Scooters**
+##### Measure CYC12 – Electric Scooters
 
 Subsequent to the enactment of national legislation, the NTA and local authorities will take into account the growing use of E-scooters and the benefits they may bring, in planning and designing the transport network in the GDA.
 
@@ -1980,7 +1980,7 @@ In addition to the above, there are additional measures which support the cyclin
 
 As these areas are constantly growing in range and depth, the NTA will monitor any emerging technologies, infrastructure, policies and programmes which support cycling and other personal mobility modes.
 
-###### **Measure CYC14 – Supporting Measures for** **Cycling**
+###### Measure CYC14 – Supporting Measures for Cycling
 
 The NTA will monitor new developments related to supporting measures for cycling, including emerging technologies, infrastructure, policies and programmes, with a view to their implementation in the GDA.
 
@@ -1993,19 +1993,19 @@ The NTA will monitor new developments related to supporting measures for cycling
 
 *Pages 121–167*
 
-#### **12. Public Transport**
+#### 12. Public Transport
 
 ##### 12.1 Introduction
 
-*"Public transport is essential to a city of Dublin's size and*  *density, because there is simply not room for everyone's car."*
+*"Public transport is essential to a city of Dublin's size and density, because there is simply not room for everyone's car."*
 
-##### **12.1.1** **The Capacity Dimension**
+###### 12.1.1 The Capacity Dimension
 
-*"The vast majority of public transport in Dublin is provided*  *by buses and this will remain true, at minimum, for the*  *next ten or more years, and will always be true to some*  *extent."*
+*"The vast majority of public transport in Dublin is provided by buses and this will remain true, at minimum, for the next ten or more years, and will always be true to some extent."*
 
 Public transport services operate on a spectrum based on their capacity. A conventional low frequency bus service, such as an hourly service to a regional town, carries a relatively small number of passengers compared to a high-capacity rail service such as Metro or DART. In between these two extremes, there are a wide range of other options, including;
 
-*"Even in cities like Paris, where almost everyone is within*  *800m of a metro station, enormous numbers of people*  *travel by bus."*
+*"Even in cities like Paris, where almost everyone is within 800m of a metro station, enormous numbers of people travel by bus."*
 
 - y Standard Bus Service single route every 15 minutes carrying less than 400 passengers per hour;
 - y Very High frequency Bus Services combined routes every 1 ½ to 2 minutes supported by bus priority, carrying approximately 3,000 passengers per hour;
@@ -2013,21 +2013,21 @@ Public transport services operate on a spectrum based on their capacity. A conve
 - y Standard Light Rail every 3 to 4 minutes which can carry up to about 5,000 passengers per hour
 - y High Frequency Light Rail every 2 minutes which can carry up to about 10,000 passengers per hour (assuming long length trams).
 
-*"As a result, a study of Dublin's bus network is a study of*  *most of the public transport in Dublin. It is also a study of*  *what can be done soon."*
+*"As a result, a study of Dublin's bus network is a study of most of the public transport in Dublin. It is also a study of what can be done soon."*
 
-*Bus Connects Network Redesign Choices Report,*  *Jarrett Walker & Associates and NTA, 2017*
+*Bus Connects Network Redesign Choices Report, Jarrett Walker & Associates and NTA, 2017*
 
 Understanding this concept is critical in understanding the approach of the NTA to the provision of public transport infrastructure and services over the lifetime of this strategy and beyond.
 
 It should be noted that the above capacity bands are not rigid categories and that higher capacities can be provided where larger vehicles are used or higher frequencies can be obtained.
 
-##### **12.1.2 Message from the Covid-19 Pandemic**
+###### 12.1.2 Message from the Covid-19 Pandemic
 
 the CSO census, this comprises a comprehensive data source for ensuring that any changes in travel behaviour are captured regularly and can input into strategic planning decisions over the period up to 2042, including in the review of this Transport Strategy in 2028.
 
 The period since March 2020 has been an extremely challenging one for public transport providers, operators, regulators and passengers globally. Demand for travel plummeted as lockdowns were enforced, and the only people travelling were primarily essential workers.
 
-##### **12.1.3 Overall Approach**
+###### 12.1.3 Overall Approach
 
 As society completes its reopening and as people return to public transport, the permanent changes in travel behaviour arising from the pandemic will emerge. The most important aspect of this, in terms of public transport passenger numbers and long-term strategic transport planning, will primarily be the increased numbers of people working from home. Remote education and online shopping will also have an impact, but the future of the "rush-hour" commute to work will be a major determinant in the level of capacity required to be provided by public transport.
 
@@ -2041,7 +2041,7 @@ In a developing region, travel demand patterns don't remain static and will evol
 
 The NTA monitors public transport trends on an on-going basis and, combined with annual surveys, traffic counts and
 
-##### **12.1.4 The Public Transport Strategy**
+###### 12.1.4 The Public Transport Strategy
 
 be addressed by increasing the frequency of services or the capacity of the vehicles, or both. In relation to the bus services, a similar approach will be taken where the response to demand growth will be to increase the frequency of service or to use larger bus vehicles or both.
 
@@ -2059,23 +2059,23 @@ The optimal arrangement along these particular corridors is to develop a reliabl
 
 Accordingly, some of the details of the individual proposals will be subject to amendment as this design development work is undertaken. The design and planning of individual projects will be carried out in accordance with prevailing legislation relating to environmental assessment and public consultation.
 
-##### **12.1.5 Public Transport Interchange**
+###### 12.1.5 Public Transport Interchange
 
-##### **Measure PT1 – Steady-State Maintenance of** **Public Transport**
+##### Measure PT1 – Steady-State Maintenance of Public Transport
 
 While the Transport Strategy includes various bus and rail schemes along certain corridors, it is the manner in which these schemes interconnect which forms the key strength of the network, as set out in Chapter 9. The Transport Strategy radically increases the potential for interchange across the GDA by providing for several additional high-frequency rail and bus services; connected by high-frequency orbital buses. This approach significantly reduces the time taken to travel where two public transport journeys are required and reduces the cost of the journey through revisions to the fare structure. As such, the options and choices available to people in the GDA to travel conveniently and cost-effectively by public transport are greatly increased.
 
 The NTA and transport operators will ensure that existing public transport infrastructure, including roads, road markings and signage, and fleet will be maintained at a high standard and renewed at the appropriate time.
 
-##### **12.1.7 Resilience of the Public Transport Network**
+###### 12.1.7 Resilience of the Public Transport Network
 
 Climate change effects have the potential to directly impact on public transport infrastructure. The European Commission's "Technical Guidance on the Climate Proofing of Infrastructure in the period 2021-2027" provides an approach to ensuring that climate change mitigation and adaptation measures are integrated into the development of infrastructure projects. The NTA will incorporate all relevant measures into the implementation of the Transport Strategy.
 
-###### **12.1.6 Maintenance and Renewal**
+###### 12.1.6 Maintenance and Renewal
 
 All public transport infrastructure deteriorates over time and needs replacing. Significant investment is required on an on-going basis to replace vehicles, shelters, information signage, station facilities etc. The NTA, with all of the transport operators, must ensure that the infrastructure and fleet is kept up-to-date and that the level of investment to maintain the steady state is available every year, in addition to the level of investment in new infrastructure.
 
-###### **Measure PT2 – Climate Proofing New Public** **Transport Infrastructure**
+###### Measure PT2 – Climate Proofing New Public Transport Infrastructure
 
 The NTA will ensure that all new public transport infrastructure is proofed for resilience against the potential impacts arising from climate change.
 
@@ -2083,7 +2083,7 @@ The NTA will ensure that all new public transport infrastructure is proofed for 
 
 The on-going operations of our bus and rail services can also be subject to significant disruptions and shocks. These include service disruptions caused by motorists crashing into level crossing or trams; adverse weather conditions; or road traffic collisions. As our reliance on mass transit as a means of addressing the climate crisis and to serve social and economic needs increases, there is a requirement to ensure that the public transport system is resilient and has the capacity to withstand shocks.
 
-##### **Measure PT3 – Resilience of the Public** **Transport Services**
+##### Measure PT3 – Resilience of the Public Transport Services
 
 The NTA and transport operators will prepare a public transport resilience strategy for the GDA.
 
@@ -2097,11 +2097,11 @@ Linked to the previous measure, this is of particular relevance in a scenario wh
 - y Changes to Road Traffic Law in order to deter red-light jumping at level crossings; and
 - y Assessment of the infrastructural requirements to protect coastal public transport infrastructure.
 
-##### **12.2.2 BusConnects Dublin and Additional** **Investment**
+###### 12.2.2 BusConnects Dublin and Additional Investment
 
 ##### 12.2 Bus
 
-##### **12.2.1 Introduction**
+###### 12.2.1 Introduction
 
 BusConnects Dublin was launched in 2017. It is a multi-faceted programme comprising the following elements:
 
@@ -2126,9 +2126,9 @@ Some of these elements cut across all transport modes and have been dealt with i
 
 Together these programmes, which are described in more detail in subsequent sections, are seeking to significantly improve the image of the bus by providing a radically enhanced level of service, with the objective of increasing the share of people using public transport. This is being achieved through improvements to bus infrastructure, bus fleet, passenger facilities and passenger information. This chapter sets out the objectives of the NTA up to 2042 under these programme headings.
 
-###### **Core Bus Corridors**
+###### Core Bus Corridors
 
-As part of the 2016-2035 Transport Strategy, indicative radial and orbital Core Bus Corridors were identified. Over the last 3 years, and with the input of the public at several stages of nonstatutory public consultations, the NTA has sought to bring forward the development of the key radial corridors. In doing so, the NTA has refined and altered the proposals across these corridors and have endeavoured to design a new bus system
+As part of the 2016-2035 Transport Strategy, indicative radial and orbital Core Bus Corridors were identified. Over the last 3 years, and with the input of the public at several stages of non-statutory public consultations, the NTA has sought to bring forward the development of the key radial corridors. In doing so, the NTA has refined and altered the proposals across these corridors and have endeavoured to design a new bus system
 
 ![](assets/p127-f01.webp)
 
@@ -2161,15 +2161,15 @@ These schemes are shows in Figure 12.1
 
 ![](assets/p129-f01.webp)
 
-###### **Measure BUS1 – Core Bus Corridor Programme**
+###### Measure BUS1 – Core Bus Corridor Programme
 
 Subject to receipt of statutory consents, it is the intention of the NTA to implement the 12 Core Bus Corridors as set out in the BusConnects Dublin programme.
 
-###### **Measure BUS2 – Additional Radial Core Bus** **Corridors**
+###### Measure BUS2 – Additional Radial Core Bus Corridors
 
 It is the intention of the NTA to evaluate the need for, and deliver, additional priority on radial corridors.
 
-##### **Measure BUS3 – Orbital and Local Bus Routes**
+##### Measure BUS3 – Orbital and Local Bus Routes
 
 It is the intention of the NTA to provide significant improvements to orbital and local bus services in the following ways:
 
@@ -2197,7 +2197,7 @@ Figure 12.2: Orbital Core Bus Corridors Greater Dublin Area Transport Strategy 2
 
 ![](assets/p132-f01.webp)
 
-###### **New Dublin Area Bus Service Network**
+###### New Dublin Area Bus Service Network
 
 Following three rounds of public consultation which began in 2017, the NTA finalised and published the New Dublin Area Bus Network in September 2020 and commenced its implementation in 2021 with the introduction of the H and C Spines and supporting services.
 
@@ -2213,7 +2213,7 @@ Under the plans, the network will be arranged on the basis of spines radiating f
 - y Peak-Only Routes services operating during the peak travel periods, generally weekday mornings and evenings, providing additional capacity along key bus corridors; and
 - y Express Routes direct services from outer suburbs to the City Centre at peak commute hours, operating a limited stop service to get passengers to their destinations faster.
 
-##### **Measure BUS5 – Bus Service Network** **Monitoring and Review**
+##### Measure BUS5 – Bus Service Network Monitoring and Review
 
 It is the intention of the NTA to continually monitor the demand for bus services in the Dublin Area as part of the roll-out of the new service network and as part of the monitoring and periodic review of the Transport Strategy, and enhance or amend the service network as appropriate.
 
@@ -2225,15 +2225,15 @@ In addition to the revised network of service, analysis during the preparation o
 
 In the case of the latter, the increased demand for public transport to serve Dublin Airport will be a key factor in advance of the delivery of MetroLink.
 
-###### **Measure BUS4 – New Dublin Area Bus Service** **Network**
+###### Measure BUS4 – New Dublin Area Bus Service Network
 
 It is the intention of the NTA to complete the delivery of the new Dublin Area Bus Service Network in 2024.
 
 ![Figure 12.3: New Dublin Area Bus Service Network Extract](assets/p134-f01.webp)
 
-##### **12.2.3 Higher Capacity Bus Fleet**
+###### 12.2.3 Higher Capacity Bus Fleet
 
-##### **12.2.4 Zero Emissions Buses**
+###### 12.2.4 Zero Emissions Buses
 
 As referenced in section 12.1.4, it is envisaged that some bus corridors will require increased capacity by transitioning to higher capacity bus systems as demand for travel on those corridors exceeds that which can be served by high frequency bus services,.
 
@@ -2247,9 +2247,9 @@ In relation to the regional and intercity coach fleet, emerging technologies wil
 
 The precise vehicle to the be introduced will be determined at the appropriate time and the choice will take into account the operating environment including street widths; interactions with Luas; requirements for cyclists and pedestrians; and bus parking and layover considerations.
 
-##### **Measure BUS7 – Zero Emission Bus Fleet for** **Dublin**
+##### Measure BUS7 – Zero Emission Bus Fleet for Dublin
 
-##### **Measure BUS6 – Higher Capacity Bus Fleet**
+##### Measure BUS6 – Higher Capacity Bus Fleet
 
 It is the intention of the NTA to deliver a fully low emission vehicle Bus Fleet for the Dublin Area by 2030 and a Zero Emission fleet by 2035.
 
@@ -2257,7 +2257,7 @@ In the later phases of the Transport Strategy period, it is the intention of the
 
 ![](assets/p136-f01.webp)
 
-##### **Measure BUS8 – Regional and Intercity Coach** **Fleet**
+##### Measure BUS8 – Regional and Intercity Coach Fleet
 
 The NTA will monitor emerging fuel technologies for adoption into the regional and intercity services, in order that a low or zero emission coach fleet, in line with available vehicle types, for the GDA is achieved.
 
@@ -2267,41 +2267,41 @@ The graph shows how the transition to zero emission vehicles for the urban bus f
 
 In conjunction with the transport operators, the NTA will review the requirements for bus depots in the GDA and deliver new facilities where required.
 
-##### **12.2.5 Bus and Coach Stations**
+###### 12.2.5 Bus and Coach Stations
 
 The development and enlargement of the bus network during the period of the Transport Strategy may give rise to the need to develop bespoke bus stations in certain locations, in particular in the key settlements of the GDA such as Navan or Wicklow. Changes in the management of services may also require alterations to how existing stations are operated and necessitate their further development and enhancement to cater for additional services. This will be done with the cooperation of the transport operators and CIE.
 
-###### **Measure BUS10 – Bus Depots**
+###### Measure BUS10 – Bus Depots
 
 It is the intention of the NTA, in conjunction with the transport operators, to review the optimal arrangement for depot facilities across the GDA; deliver new facilities where required; and provide for the re-use of decommissioned facilities as appropriate.
 
-###### **Measure BUS9 – Bus and Coach Stations**
+###### Measure BUS9 – Bus and Coach Stations
 
 The NTA will monitor emerging fuel technologies for adoption into the regional and intercity services, in order that a low or zero emission coach fleet, in line with available vehicle types, for the GDA is achieved.
 
-##### **12.2.7 Bus Livery**
+###### 12.2.7 Bus Livery
 
 Under the BusConnects Dublin programme, the exterior and interior of buses, known as the bus livery, will be standardised across different operators to give the bus system the feeling of a modern, integrated and effective public transport system. The requirement for the adoption of a uniform brand is set out in legislation.
 
-##### **12.2.6 Bus Depots**
+###### 12.2.6 Bus Depots
 
 Over the lifetime of the Strategy, the requirement for bus depots may change, in terms of number, capacity and geographical location. In consultation with the transport operators and land use authorities, the NTA will review the requirements for bus depots in the GDA and provide new or enhanced facilities where required or otherwise justified on transport grounds.
 
 Initially, the rollout of the new TFI livery will be focused on new buses and coaches entering the Public Service Obligation (PSO) fleet and on routes that are launching as part of the BusConnects new Dublin Area Bus Service Network, but it will eventually also be deployed nationwide.
 
-##### **Measure BUS11 – Bus Livery**
+##### Measure BUS11 – Bus Livery
 
-##### **Measure BUS12 – New Bus Stops and Shelters**
+##### Measure BUS12 – New Bus Stops and Shelters
 
 It is the intention of the NTA to deliver a consistent livery to all PSO buses in the Greater Dublin Area.
 
 It is the intention of the NTA to continue to roll-out the programme of bus stop and shelter provision, and to monitor potential for further expansion and upgrade during the lifetime of the strategy.
 
-##### **12.2.8 New Bus Stops and Shelters**
+###### 12.2.8 New Bus Stops and Shelters
 
 Under BusConnects Dublin and Connecting Ireland (section 12.2.7) we will enhance bus stops in the Dublin region, with better route and fare information and with timetable information specific to each stop. All operators will adopt this style and the current assortment of poles at multi-operator stops will be removed. This new style has been specifically developed to be consistent with the new bus livery to provide visual consistency. It has commenced rollout and will continue to be progressively installed in the coming years.
 
-##### **12.2.9 Regional Core Bus Corridors**
+###### 12.2.9 Regional Core Bus Corridors
 
 In relation to bus travel originating outside the Metropolitan Area, it is an aim of the NTA to ensure that the reliability and efficiency of regional bus services is maximised. In order to do so, a degree of bus priority will be sought on the national routes where traffic congestion does or could cause delays to bus/coach services, including on approaches to the M50 and the built-up area of the city. On certain corridors, the priority will then tie-in to that proposed as part of the BusConnects Dublin corridor programme and its expansion.
 
@@ -2332,7 +2332,7 @@ Bus shelter provision will be significantly expanded as part of the BusConnects 
 
 These Regional Core Bus Corridors are shown in Figure 12.5.
 
-###### **Measure BUS13 – Regional Core Bus Corridors**
+###### Measure BUS13 – Regional Core Bus Corridors
 
 ###### y M4/N4, via Chapelizod Bypass
 
@@ -2356,37 +2356,37 @@ It is the intention of the NTA, in collaboration with TII and the relevant local
 
 transport across the region. It is proposed to finalise the network of services on a county-by county basis in consultation with local authorities and to undertake a full public consultation on the proposals commencing by early 2022.
 
-###### **Bus Priority in Towns and Villages**
+###### Bus Priority in Towns and Villages
 
 Many regional and long-distance bus services are subject to delay as they travel through towns and villages across the GDA. This has a negative impact on journey time reliability and on the attractiveness of the services as a whole. It is likely that there are opportunities for the delivery of bus priority in many of these urban areas, in the form of bus lanes, bus gates, traffic signalling or other similar arrangements, in particular where the settlement has alternatives for private car traffic such as distributor or relief roads. The NTA, with the local authorities will seek to provide such priority where traffic congestion is, or is likely to, delay bus movement. Such measures will fully take into account any policies and objectives related to the public realm and urban environment in these towns and villages.
 
 ![](assets/p141-f01.webp)
 
-##### **Measure BUS14 – Bus Priority in Towns and** **Villages**
+##### Measure BUS14 – Bus Priority in Towns and Villages
 
 The NTA and local authorities will implement bus priority measures in towns and villages in the GDA in order to reduce delays to bus services.
 
-##### **12.2.10 Connecting Ireland and Further Investment**
+###### 12.2.10 Connecting Ireland and Further Investment
 
 Connecting Ireland is the NTA's programme to address the gaps in connections to local and regional centres in rural Ireland, to allow for the access to local services without the need for a car and to provide the option of more sustainable
 
 Over the lifetime of the strategy, and in order to ensure that an effective alternative to the private car can be offered in rural parts of the GDA for all trip purposes, the NTA will undertake further service improvements after the initial rollout of Connecting Ireland has been completed, where demand is identified and / or where analysis of travel patterns shows a persistently high dependency on the private car. Over time, it is expected that the services provided under Connecting Ireland will grow and expand to address the need to transition a significant proportion car journeys to public transport in order to reduce greenhouse gas emissions.
 
-##### **12.2.11 Local Link and Demand Responsive** **Services**
+###### 12.2.11 Local Link and Demand Responsive Services
 
 For communities that are not in close proximity to the services operated by the main transport operators, or where more localised routes are required, Local Link can provide that public transport service. These services are managed via the NTA's Local Link Offices, and provide scheduled routes to local communities as well as demand responsive services. Evening services are being developed to further meet the needs of the local community.
 
 This measure will allow people who are not close to the services provided by the larger transport operators to access public transport and the services within their own community.
 
-##### **Measure BUS15 – Connecting Ireland**
+##### Measure BUS15 – Connecting Ireland
 
 It is the intention of the NTA to complete and implement the Connecting Ireland programme in the short term, including the assessment of bespoke services within the Key Towns of the GDA, as a means of ensuring that the towns and villages of the GDA are well served by public transport.
 
-###### **Measure BUS17 – Local Link and Demand** **Responsive Transport**
+###### Measure BUS17 – Local Link and Demand Responsive Transport
 
 It is the intention of the NTA to further develop the Local Link programme as a key element of the regional transport system, in order to ensure that rural areas are adequately served.
 
-###### **Measure BUS16 – Regional and Rural Bus Services**
+###### Measure BUS16 – Regional and Rural Bus Services
 
 ![](assets/p142-f01.webp)
 
@@ -2396,7 +2396,7 @@ The NTA will continue improving the public transport offer in rural parts of the
 
 ##### 12.3 Light Rail
 
-##### **12.3.1 Introduction**
+###### 12.3.1 Introduction
 
 Since the inclusion of a light rail network in the Dublin Transport Initiative Strategy in 1994, the reintroduction of tram services into Dublin has been a major element of successive plans and investment programmes for the regional transport system. The construction and expansion of the Luas Red and Green lines, which first opened in 2004, has been regarded as a major success characterised by enhanced connectivity; increased frequencies and capacities relative to bus; and significant positive impacts on their urban environments through which they pass.
 
@@ -2408,7 +2408,7 @@ In developing this transport strategy, the NTA took all of these issues into acc
 
 As such, a network of multiple high-capacity lines incorporating bus and light rail is a more viable option in serving a city of the scale and density of Dublin in that a much wider population can be served directly with a high quality system than could feasibly be served with a more limited Metro network.
 
-#### **Light Rail**
+#### Light Rail
 
 ![](assets/p144-f01.webp)
 
@@ -2568,7 +2568,7 @@ Greater Dublin Area Transport Strategy 2022-2042
 
 MetroLink will integrate with local, regional and national bus and rail services at several points along its route, including key interchanges at Dublin Airport, Glasnevin, Tara Street and Charlemont.
 
-##### **12.3.2 Metrolink**
+###### 12.3.2 Metrolink
 
 In the Transport Strategy, the term Metro is used to describe a fully-segregated light rail system. It has a potential capacity significantly higher than Luas and can run at much greater speeds as there is no interaction with other transport modes. In order to provide this level of service, however, substantial sections of these systems are required to operate underground and are therefore more expensive than Luas.
 
@@ -2576,19 +2576,19 @@ Charlemont offers the optimal location for the primary interchange with the Gree
 
 The proposal to serve the northern suburbs of Dublin City, Swords and Dublin Airport by a direct rail line from the City Centre has been a long-standing objective of transport planning in Dublin. This is based on the forecast travel demand along this corridor. Swords had a population of just under 40,000 in 2016 and is planned to grow significantly. Dublin Airport is Ireland's main international gateway and, postpandemic, is forecast to grow in terms of passenger numbers and employee numbers. Between the Airport and the South City Centre terminus, there are also major population centres such as Ballymun and Glasnevin, plus the North City Centre defined by its commercial, retail and cultural attractions.
 
-###### **Measure LRT1 – Metrolink**
+###### Measure LRT1 – Metrolink
 
 A Railway Order application for the MetroLink was made to An Bord Pleanála in 2022. Subject to receipt of approval, it is intended to proceed with the construction of the project.
 
-##### **Measure LRT2 – Further Metro Development**
+##### Measure LRT2 – Further Metro Development
 
 The current Metrolink project has been identified as the most advantageous way to serve the critical levels of transport demand on this corridor. The Preferred Route for MetroLink, which runs from Estuary in North Dublin, where a strategic Park and Ride is also proposed, to the south city at Charlemont was determined following the completion of a comprehensive route options assessment study, which was also informed by the outcome from two rounds of non-statutory public consultation.
 
 In reviewing and updating the Transport Strategy, which takes place every 6 years, the NTA will assess the requirement to provide additional Metro lines in the GDA based on updated forecast demand for travel and on emerging significant changes in land use and spatial policy, including previously considered options to extend Metrolink southwards towards UCD, or along the existing Luas Green Line, or towards South West Dublin.
 
-##### **12.3.3 Luas**
+###### 12.3.3 Luas
 
-##### **12.3.4 Finglas**
+###### 12.3.4 Finglas
 
 As set out in section 12.1.3, in analysing forecast demand for travel as part of the strategy development work, it emerged that there will be a number of corridors where the level of demand for travel will grow to higher levels than can be catered for by bus at some point beyond 2042. In such cases these corridors will have their passenger carrying capabilities increased by transitioning to higher capacity Luas systems. As such the Luas network in the Transport Strategy can be categorised in the following manner:
 
@@ -2598,13 +2598,13 @@ The Green Line extension to Broombridge (Luas Cross City) was opened to passenge
 - **2.** Lines to be delivered by 2042; and
 - **3.** Lines to be delivered after 2042.
 
-###### **Measure LRT3 – Luas Finglas**
+###### Measure LRT3 – Luas Finglas
 
 It is intended to extend the Luas Green Line northwards to Finglas, inclusive of a potential park and ride facility at or close to its terminal stop.
 
 In those cases where additional capacity along a bus corridor may be required, it is anticipated that the bus priority delivered under the BusConnects Core Bus Corridors will provide the basis of the higher capacity intervention, with combined services, including combined light rail/bus services, potentially operating on the particular corridor. However, in some cases alternative alignments may be identified following assessment studies.
 
-##### **12.3.5 Lucan**
+###### 12.3.5 Lucan
 
 Based on work carried out previously, and further subsequent analyses, the NTA is satisfied that sufficient demand for a light rail line from the city centre towards Lucan exists and that a project should be pursued to meet this demand.
 
@@ -2612,15 +2612,15 @@ This section therefore sets out the proposed light rail elements of the comprehe
 
 The alignment and the locations to be served between Lucan and the City Centre have yet to be determined and will be subject to further assessment and analyses.
 
-##### **12.3.7 Poolbeg**
+###### 12.3.7 Poolbeg
 
-###### **Measure LRT4 – Luas Lucan**
+###### Measure LRT4 – Luas Lucan
 
 The Poolbeg Strategic Development Zone (SDZ) and potential further growth in its environs will lead to increased demand for travel from this sector of the city. Analysis undertaken on the Transport Strategy indicates that this demand may be catered for by bus, cycling and walking up to 2042, however, depending on the scale and phasing of development, it may be necessary to consider delivering Luas to this area during the later periods of the Transport Strategy.
 
 It is intended to develop a light rail line from Lucan to the City Centre, supplementing and complementing the planned bus system, to serve the overall public transport needs in this area.
 
-##### **12.3.6 Bray and Environs**
+###### 12.3.6 Bray and Environs
 
 The alignment and locations to be served between the existing Red Line and Poolbeg have yet to be determined and will be subject to detailed design and planning work. Work undertaken to date in the regard will form a key input into this assessment.
 
@@ -2630,15 +2630,15 @@ Based on work carried out previously, and further subsequent analyses, the NTA i
 
 The alignment and the locations to be served between Bride's Glen and Bray have yet to be determined and will be subject to detailed design and planning work.
 
-###### **Measure LRT5 – Luas Bray**
+###### Measure LRT5 – Luas Bray
 
 It is intended to extend the Luas Green Line southwards in order to serve the Bray and Environs area.
 
 This network is shown in Figure 12.7.
 
-##### **Measure LRT6 – Luas Poolbeg**
+##### Measure LRT6 – Luas Poolbeg
 
-###### **Measure LRT7 – Post-2042 Luas Lines**
+###### Measure LRT7 – Post-2042 Luas Lines
 
 Subject to the assessment of forecast travel demand arising out of development patterns in the SDZ and its environs, it is intended to extend the Red line to Poolbeg.
 
@@ -2657,7 +2657,7 @@ The NTA will undertake detailed appraisal, planning and design work for the foll
   - **b.** Sandyford to City Centre
 - \* Subject to Measure LRT2
 
-##### **12.3.8 Additional Luas Lines Post-2042**
+###### 12.3.8 Additional Luas Lines Post-2042
 
 As referenced in sections 12.1.3 and 12.3.3, the analysis undertaken for the Transport Strategy indicates that a number of corridors in the GDA will, in the longer term, generate travel demand above that which can be catered for by higher capacity bus systems and are likely to require upgrading to light rail in the period after 2042.
 
@@ -2670,23 +2670,23 @@ The detailed alignments and locations to be served will be subject to these asse
 
 as part of this strategy. Instead, for this strategy period, the capacity and frequency on the current Green Line from Sandyford northwards to the city centre will be incrementally increased through the provision of additional tram fleet and services and associated turnback arrangements to meet forecast passenger demand.
 
-##### **12.3.9 Orbital Luas**
+###### 12.3.9 Orbital Luas
 
 The analysis undertaken for the Transport Strategy indicated that demand for orbital public transport in the Metropolitan area during the period of the strategy can be satisfactorily accommodated by bus. These requirements may change in line with land use planning and development patterns as they may emerge over the coming years. As such, the requirement for a higher capacity system will be monitored as part of the periodic review of the Transport Strategy, with a view to identifying and protecting alignments, as required, for delivery after 2042.
 
-##### **Measure LRT9 – Luas Green Line**
+##### Measure LRT9 – Luas Green Line
 
 During the period of this strategy, it is intended to deliver significant additional capacity on the Luas Green Line through the provision of additional fleet and necessary infrastructure to meet forecast passenger demand.
 
-###### **Measure LRT8 – Orbital Luas**
+###### Measure LRT8 – Orbital Luas
 
 During the latter half of the period of the Transport Strategy, and subject to assessment, it is intended to identify and protect an alignment or alignments for orbital light rail to meet increased demand in Metropolitan Dublin.
 
-##### **12.3.11 New Light Rail Stops**
+###### 12.3.11 New Light Rail Stops
 
 In the delivery of light rail lines, the frequency of stops is a critical concern. Generally, Luas stops are more frequent than heavy rail or Metro stops but less frequent than bus stops. On the existing Red and Green Lines, there is limited potential for new stops. However, the NTA and TII will explore options for additional tram stops where demand for travel is identified.
 
-##### **12.3.10 Luas Green Line Upgrade**
+###### 12.3.10 Luas Green Line Upgrade
 
 The challenges associated with the upgrading of the Luas Green Line to a metro standard of service have led to the emergence of an alternative proposal which seeks to meet travel demand from south of Sandyford along a new light rail corridor which serves UCD post-2042. As such, the upgrading of the Green Line to metro standard is not being pursued
 
@@ -2694,17 +2694,17 @@ The challenges associated with the upgrading of the Luas Green Line to a metro s
 
 network in order to achieve effective operations. This is of increased importance as additional Luas lines are added into the transport environment as proposed in the Transport Strategy. This may require grade separation of some crossing movements, particularly in the City Centre.
 
-##### **Measure LRT10 – New Light Rail Stops**
+##### Measure LRT10 – New Light Rail Stops
 
 The NTA, in conjunction with TII, will monitor the changes in demand for travel on the Green and Red lines and consider the development of additional stops where sufficient passenger usage has been identified.
 
-###### **Measure LRT11 – Enhance Priority for Trams**
+###### Measure LRT11 – Enhance Priority for Trams
 
 A new stop on the Naas Road will be provided as part of the early phases of the City Edge development.
 
 The NTA, in conjunction with TII and the local authorities, will explore how best to manage the road and street network to:
 
-##### **12.3.12 Enhanced Priority for Trams**
+###### 12.3.12 Enhanced Priority for Trams
 
 - **•** ensure reliable and competitive journey times for Luas;
   - **•** maximise service efficiency; and
@@ -2712,7 +2712,7 @@ The NTA, in conjunction with TII and the local authorities, will explore how bes
 
 The Luas, as an on-street system, is subject to interactions with other transport modes. This provides a challenge in achieving competitive and consistent journey times and reliability, in particular as trams travel through the city centre. This is most evident on the Red Line from Heuston to Connolly, where it traverses a number of important bus corridors and the core O'Connell Street bus and Luas corridor, as well as passing Busáras.
 
-##### **12.3.13 Expanded Depots**
+###### 12.3.13 Expanded Depots
 
 This issue leads to "bunching" of trams and ultimately the inefficient use of the available capacity. Often trams which have been subject to delay become overcrowded at peak hours while the next tram which arrives very soon after, is not close to capacity. It also makes it difficult to add capacity to these sections of the line.
 
@@ -2722,15 +2722,15 @@ The NTA view it as essential that high-capacity public transport services are gi
 
 ![](assets/p154-f01.webp)
 
-##### **Measure LRT12 – Additional Depot Facilities**
+##### Measure LRT12 – Additional Depot Facilities
 
 It is intended to provide additional depot facilities as required to cater for an expanded light rail network.
 
-##### **12.3.14 Improved Security**
+###### 12.3.14 Improved Security
 
 Anti-social behaviour can be an issue both on rail services and at tram stops. There are a number of measures that the NTA, TII and other government agencies can deliver in order to mitigate this issue.
 
-##### **Measure LRT13 – Improved Security on** **Light Rail**
+##### Measure LRT13 – Improved Security on Light Rail
 
 The NTA, in conjunction with TII and An Garda Síochána, will implement, subject to funding, enhanced security measures on the light rail network as appropriate, including CCTV, increased numbers of security personnel, plus additional night time illumination where required.
 
@@ -2739,7 +2739,7 @@ The NTA, in conjunction with TII and An Garda Síochána, will implement, subjec
 
 ##### 12.4 DART+ and Rail
 
-##### **12.4.1 Introduction**
+###### 12.4.1 Introduction
 
 The spine of the Dublin transport system has historically been provided by the heavy rail network, in particular by the east coast suburban line since its electrification in 1984. In 2019, 35.6 million journeys were undertaken on Dublin Commuter and DART services, up from 25.9 million in 2013. According to the NTA / Dublin City Council Canal Cordon Count in 2019, 17% of all trips into Dublin City Centre in the AM Peak were undertaken by Heavy Rail. As passenger numbers recover from the pandemic, and as further development occurs along heavy rail lines, it is anticipated that this mode will play an increasingly important role in the GDA transport system.
 
@@ -2758,13 +2758,13 @@ DART+ Coastal North All alignments are indicative and subject to further plannin
 
 and better serve routes entering the City Centre; and
 
-##### **12.4.2 DART+**
+###### 12.4.2 DART+
 
 The current electrified DART network is 50km long, extending from Malahide and Howth in the north to Greystones in the south. The DART+ Programme seeks to increase this electrified network to 150km, in order to facilitate increased train capacity to meet current and future demands which will be achieved through a modernisation of the existing railway corridors. It will also contribute to Ireland's transition to a low carbon and climate resilient society.
 
 y New grade-separated pedestrian, cycle and vehicle crossings as required.
 
-##### **12.4.4 DART+ South West**
+###### 12.4.4 DART+ South West
 
 DART+ South West includes the following:
 
@@ -2774,11 +2774,11 @@ DART+ South West includes the following:
 
 The DART+ Programme was launched in 2019 and, in addition to fleet expansion, comprises 4 main projects based on corridors as follows:
 
-##### **12.4.3 DART+ West**
+###### 12.4.3 DART+ West
 
 DART+ West includes the following:
 
-###### **12.4.5 DART+ Coastal North**
+###### 12.4.5 DART+ Coastal North
 
 - y Electrification of the Maynooth line from City Centre to Maynooth (40km approx);
 - y City Centre enhancements at Connolly;
@@ -2793,11 +2793,11 @@ DART+ Coastal North includes the following:
 - y Subject to modelling and assessment, station modifications to enhance train service capacity (Howth Junction, Clongriffin, Malahide & Drogheda); and
 - y Re-configuration and upgrading of existing rail depots at Drogheda & Fairview.
 
-###### **12.4.6 DART+ Coastal South**
+###### 12.4.6 DART+ Coastal South
 
 DART+ Coastal South includes the following:
 
-##### **12.4.8 DART+ Tunnel**
+###### 12.4.8 DART+ Tunnel
 
 - y Elimination of level crossings to reduce rail/road conflict that limits train capacity;
 - y Provision of new grade-separated pedestrian, cycle and vehicle crossings as required;
@@ -2807,7 +2807,7 @@ DART+ Coastal South includes the following:
 
 Since then, the Phoenix Park Tunnel link has been brought into operational service, providing connectivity from the Kildare line to the city centre stations of Connolly, Tara and Pearse. In addition, the NTA and Irish Rail have reviewed the tunnel project in order to further optimise its potential and ensure that its progress would deliver the maximum benefits for transport in the city-region.
 
-##### **12.4.7 Fleet Procurement**
+###### 12.4.7 Fleet Procurement
 
 The DART+ Programme will be accompanied by a significant investment in rail carriages which will be required to serve these corridors. The new fleet will either be fully electric train sets or battery electric fleet which can operate in advance of full electrification, using terminal charging arrangements.
 
@@ -2815,17 +2815,17 @@ The NTA are satisfied that, in the longer term, the requirement for an additiona
 
 In addition, the train sets providing the Enterprise service between Dublin and Belfast will be replaced as part of a renewal programme for this service.
 
-##### **Measure RAIL1 – DART+**
+##### Measure RAIL1 – DART+
 
 The DART+ Programme will be implemented, providing electrified services to Drogheda in the north and Maynooth plus Celbridge in the west, in addition to an enhanced level of service to Greystones. The programme will include additional fleet, aligned with higher passenger demand, and a higher frequency of service on all lines.
 
-###### **Measure RAIL2 – DART+ Tunnel**
+###### Measure RAIL2 – DART+ Tunnel
 
 An alignment for the DART+ Tunnel will be preserved and protected to allow its future delivery subsequent to the strategy period, but subject to periodic review to determine whether earlier implementation is required by emerging transport patterns.
 
-##### **12.4.9 Further Extension of DART**
+###### 12.4.9 Further Extension of DART
 
-###### **Measure RAIL3 – DART Extension**
+###### Measure RAIL3 – DART Extension
 
 Forecast demand for travel, when considered in tandem with the need to reduce transport emissions, has shown that, over the lifetime of the Transport Strategy, there will be a requirement to extend the DART+ programme to key locations in the GDA. An extension of the DART service on the Kildare Line to Naas / Sallins will provide additional capacity to this area, including to the planned regional Park & Ride site in this vicinity.
 
@@ -2837,7 +2837,7 @@ The NTA and Irish Rail will, over the lifetime of the Strategy, extend the DART 
 
 Given its location within the Dublin Metropolitan Area and the associated potential for growth, it is considered that it will be necessary in the future to extend some DART services to commence and terminate at Kilcock.
 
-##### **12.4.10 Navan Rail Line**
+###### 12.4.10 Navan Rail Line
 
 On the South-East Line, the extension of electrified services to Wicklow town would provide a significant enhancement of rail service to this county town, which will alleviate some of the road congestion pressures along this overall transport corridor.
 
@@ -2851,31 +2851,31 @@ Having regard to the commuting patterns from this area and analysis work underta
 
 ![](assets/p163-f01.webp)
 
-##### **Measure RAIL4 – Navan Rail Line**
+##### Measure RAIL4 – Navan Rail Line
 
 The existing rail network in the GDA will be extended by the provision of a new rail line from the M3 Parkway terminus station (just west of Dunboyne) to Navan town, serving Dunshaughlin and Kilmessan along its route.
 
 The precise alignment of this line will be determined as the project proceeds through the scheme design, appraisal and planning processes.
 
-##### **12.4.11 Regional and Intercity Services**
+###### 12.4.11 Regional and Intercity Services
 
 The NTA will support the delivery of improved regional and intercity services to enhance connectivity within and to the GDA. The improvement of frequency and capacity of services will help to promote public transport usage between settlements within the GDA. The NTA will continue to work with Irish Rail to make improvements to services within the region.
 
 As part of these improvements, the NTA, in conjunction with Irish Rail, will undertake an assessment of the need for further infrastructural enhancements on the Northern and South East lines to facilitate the combination of intercity and commuter services.
 
-##### **Measure RAIL 5 – Regional and Intercity** **Services**
+##### Measure RAIL 5 – Regional and Intercity Services
 
-##### **Measure RAIL6 – New Rail Stations**
+##### Measure RAIL6 – New Rail Stations
 
 The NTA, in conjunction with Irish Rail, will develop new rail stations at Cabra, Glasnevin, Heuston West, Kylemore, Woodbrook, west of Sallins, west of Louisa Bridge and west of Maynooth. Kishoge station will also open in the short term as development of the Clonburris SDZ is realised. Other stations will be considered where development patterns support such provision.
 
 The NTA will continue to work with Irish Rail to improve regional and intercity services which will benefit connectivity within and to the GDA.
 
-##### **12.4.12 New Rail Stations**
+###### 12.4.12 New Rail Stations
 
 As the commuter rail network is electrified under DART+, the benefits in terms of improved and more uniform train speeds and frequencies along these lines can facilitate additional stops. As such, high levels of public transport accessibility can be spread to locations which currently accrue little gains from the presence of a rail corridor. Similarly, as development patterns evolve within Dublin and in regional towns, there may be merit in considering moving stations to capture new demand, in particular if demand at the existing location is low or access is constrained.
 
-##### **12.4.13 Upgrades to Existing Stations**
+###### 12.4.13 Upgrades to Existing Stations
 
 The maintenance of train stations in terms of general upkeep is a factor in people's choice to use this mode of travel. This can relate to lifts (dealt with under Inclusion), escalators, passenger information signs and literature; toilets; bins and litter; as well as the overall upkeep in terms of visual attractiveness. Many stations in the GDA are in need of investment in order to make them more comfortable for passengers and more attractive. The NTA and Irish Rail will continue to invest in rail station buildings and supporting infrastructure.
 
@@ -2883,27 +2883,27 @@ The provision of a new station at Woodbrook, north of Bray, is well advanced and
 
 In addition, a major upgrade of Tara Station will be undertaken to facilitate enhanced interchange between MetroLink and the DART network.
 
-##### **12.4.15 Passenger Information**
+###### 12.4.15 Passenger Information
 
-##### **Measure RAIL7 – Station Upgrades**
+##### Measure RAIL7 – Station Upgrades
 
 The provision of clear and concise information to transport users is a critical component of a successful transport system. Accurate and reliable information, such as train arrival / departure times and next stop announcements all form part of the required information for train users. Substantial investment will be undertaken to upgrade and better integrate the various information systems related to the heavy rail services.
 
 The NTA, in conjunction with Irish Rail, will upgrade, refurbish and maintain train stations across the GDA to ensure that they are of an appropriate standard and provide a good quality experience for passengers.
 
-##### **12.4.16 Improved Security**
+###### 12.4.16 Improved Security
 
-##### **12.4.14 National Train Control Centre**
+###### 12.4.14 National Train Control Centre
 
 Similar to the light rail network, anti-social behaviour can be an issue both on DART, Regional and Intercity rail services, and at stations. There are a number of measures that the NTA, Irish Rail and other government agencies can deliver in order to mitigate this issue.
 
 The development of a new control centre for the national rail network was an objective of the previous transport strategy, as the existing traffic control centre was approaching the limit of its capacity with systems and equipment nearing the end of their useful lives. This project commenced construction in 2020 with the building element intended to be completed in 2022, and the control centre forecast to be fully operational in 2025.
 
-##### **Measure RAIL9 – Security of Rail System**
+##### Measure RAIL9 – Security of Rail System
 
 The NTA, in conjunction with Irish Rail and An Garda Síochána, will implement enhanced security measures on the rail network as appropriate, including CCTV, and increased numbers of security personnel when and where appropriate.
 
-##### **Measure RAIL8 – National Train Control Centre**
+##### Measure RAIL8 – National Train Control Centre
 
 The NTA and Irish Rail plan to complete the National Train Control Centre in 2025.
 
@@ -2916,7 +2916,7 @@ The NTA and Irish Rail plan to complete the National Train Control Centre in 202
 
 *Pages 167–180*
 
-#### **13. Roads**
+#### 13. Roads
 
 ##### 13.1 Introduction
 
@@ -2943,7 +2943,7 @@ As such, they will be required to demonstrate that the scheme objectives align w
 
 Given that national transport policy seeks an increase in the use of public transport, cycling and walking, and a reduction in the growth in car travel, it is important that certain principles are reflected in the development of individual road projects within the GDA. Accordingly, it is intended that road development in the GDA will be undertaken in accordance with the following principles:
 
-###### **Measure ROAD1 – Principles of Road** **Development**
+###### Measure ROAD1 – Principles of Road Development
 
 - **1.** That there will be no significant increase in capacity for private car trips on radial roads within the Metropolitan Area, except where re-alignments or junction changes are necessary for safety reasons;
 - **2.** Provision will be made for steady state investment in the GDA's road network;
@@ -2957,7 +2957,7 @@ Given that national transport policy seeks an increase in the use of public tran
 
 Reallocation of Roadspace to Sustainable Modes
 
-**Motorways and** **National Roads**
+**Motorways and National Roads**
 
 ![](assets/p169-f04.webp)
 
@@ -2977,18 +2977,18 @@ Improved Resilience for National Road Network
 
 ##### 13.3 National Roads
 
-###### **Measure ROAD2 – National Roads Requirements**
+###### Measure ROAD2 – National Roads Requirements
 
 There is a clear need to minimise the impacts of increased congestion on the national road network and keep these vital national transport arteries operating satisfactorily at all times in so far as practicable. To facilitate the delivery of the National Planning Frameworks NSO2 (Enhanced Regional Accessibility) and NS06 (High-Quality International Connectivity) within the GDA, improving the resilience and safety of the national road network in order to maintain its reliability and functionality will be critical. The approach taken will be to extend the life and optimise the use of the existing network and, where appropriate, minimise the need to build new infrastructure.
 
 - **1.** The primary function of national roads is to cater for strategic traffic and this function must be protected;
-- **2.** Strategic traffic, in the context of national roads, is primarily comprised of inter-urban and interregional traffic. This includes vehicles involved in the transportation of goods and products, especially those travelling to and from the main ports and airports, both freight and passenger related. It also includes buses, other public service vehicles and cars which contribute to national and regional economic development;
+- **2.** Strategic traffic, in the context of national roads, is primarily comprised of inter-urban and inter-regional traffic. This includes vehicles involved in the transportation of goods and products, especially those travelling to and from the main ports and airports, both freight and passenger related. It also includes buses, other public service vehicles and cars which contribute to national and regional economic development;
 - **3.** Within the GDA, the asset value, reliability and functionality of the national road network will be protected and maintained;
 - **4.** 4Secondary local functions should not be encouraged, or planned for, on national roads in the GDA;
 - **5.** National roads are not to be developed or planned, to support the continued urban expansion through the zoning of residential land uses adjacent to or within national road corridors;
 - **6.** Secondary local function traffic on national roads can be accommodated insofar as it does not impact on the primary function, which is to cater for strategic traffic;
 
-##### **13.3.1 National Roads Requirements**
+###### 13.3.1 National Roads Requirements
 
 With the above in mind, the requirements for the GDA national road network are set out below. These are complementary to the Section 28 Spatial Planning and National Roads Guidelines for Planning Authorities (2012):
 
@@ -3006,7 +3006,7 @@ With the above in mind, the requirements for the GDA national road network are s
 - y Various enhancements and measures to protect the strategic function of the M50 for the efficient movement of people and freight; and
 - y Various projects and schemes to protect the steady-state condition of the national road network and to improve safety.
 
-##### **13.3.2 National Roads Projects**
+###### 13.3.2 National Roads Projects
 
 During the period of the Strategy it is intended to further manage, develop and enhance the national road network including the delivery of the following projects:
 
@@ -3014,33 +3014,33 @@ y Improvements to the Lissenhall junction on the M1, supporting the delivery of 
 
 ![](assets/p172-f01.webp)
 
-##### **Measure ROAD3 – National Roads Projects**
+##### Measure ROAD3 – National Roads Projects
 
 It is the intention of the NTA and TII to deliver the national road schemes listed in the Transport Strategy, subject to their appraisal against national and regional policies and objectives.
 
-##### **13.3.3 Eastern Bypass**
+###### 13.3.3 Eastern Bypass
 
 The Eastern Bypass scheme would comprise an extension of the M50 from the Dublin Tunnel to Sandyford completing a full orbital motorway around Dublin. Dating back many decades, updated assessment work, taking account of current transport policies, has identified that the scheme is no longer required to be developed. Accordingly, it is not intended to progress this project as part of this Transport Strategy
 
 Subject to the retention of a corridor reservation for the South Port Access Route (detailed later), the lands reserved for this scheme in the Dublin City Development Plan, Poolbeg Strategic Development Zone Planning Scheme and Dún Laoghaire Rathdown County Development Plan can be released for development. In relation to the southern section, the NTA is of the view that the lands reserved in the Dún Laoghaire Rathdown County Development Plan for this scheme should be reserved, pending the outcome of an assessment for its potential use as a transport corridor accommodating sustainable transport modes.
 
-##### **Measure ROAD5 – Southern Port Access Route**
+##### Measure ROAD5 – Southern Port Access Route
 
-###### **Measure ROAD4 – Lands Reserved for the** **Eastern Bypass**
+###### Measure ROAD4 – Lands Reserved for the Eastern Bypass
 
 A new public road which links from the national road network at the Dublin Tunnel to serve the south port lands and adjoining areas will be delivered. A reservation for such development should be included in the Dublin City Development Plan.
 
 The NTA will collaborate with Dún Laoghaire Rathdown County Council in undertaking an assessment of the potential for the southern section of the former Eastern Bypass corridor reservation – as provided for in the County Development Plan – to accommodate a sustainable transport link. Pending completion of this assessment the existing reservation should be retained.
 
-##### **13.3.5 Leinster Orbital Route**
+###### 13.3.5 Leinster Orbital Route
 
 The Leinster Orbital Route comprises an orbital road proposal extending from Drogheda to the Naas/Newbridge area with intermediate links to Navan and other towns. Given the above road principles and Government policy related to reducing transport's contribution to emissions, this project will not be progressed in its existing form. Instead it is proposed to provide online, or mainly online, improvements to the existing road network to cater for orbital demand along these corridors.
 
-##### **13.3.4 Access to Dublin Port**
+###### 13.3.4 Access to Dublin Port
 
 As set out in section 10.3, it is a requirement of the NTA, TII and other agencies to facilitate the efficient and sustainable operations of Dublin Port. One of the key issues relating to the port is the difficulty in accessing the south port estate from the national road network, in particular the connection to the Dublin Tunnel. It is proposed to address this by means of the delivery of the Southern Port Access Route, a new public road extending from the national road network at the M50 Dublin Tunnel to serve the south port lands and adjoining areas.
 
-##### **Measure ROAD6 – Catering for Orbital** **Movement in Leinster**
+##### Measure ROAD6 – Catering for Orbital Movement in Leinster
 
 ![](assets/p173-f01.webp)
 
@@ -3058,23 +3058,23 @@ In particular, the Dublin Tunnel section of the M50 provides a dedicated access 
 
 Given the critical contribution that motorways make to the overall transportation network, major traffic incidents requiring a motorway closure can cause widespread traffic congestion which can quickly impact a significant part of the GDA. Accordingly, it is important that an appropriate level of resilience is provided for such critical infrastructure.
 
-##### **13.4.1 M50 Motorway Resilience**
+###### 13.4.1 M50 Motorway Resilience
 
 While arrangements are in place to deal with unplanned closures of the M50 due to incidents such as road traffic collisions, there is a lack of adequate resilience along the section of the M50 between Junctions 6 and 7. In addition, there is a need to have clearer designated routes available in the event of a closure of the Dublin Tunnel, given its strategic significance in Dublin's transport system.
 
 ![](assets/p175-f01.webp)
 
-##### **Measure ROAD7 – Dublin Tunnel Emergency** **Diversion Route**
+##### Measure ROAD7 – Dublin Tunnel Emergency Diversion Route
 
 It is intended that a route on the existing road network will be identified and designated which will provide surface connectivity for HGV traffic from the M50/M1 Junction to Dublin Port and its surrounding area in the event of an emergency or prolonged closure of the Dublin Tunnel.
 
-##### **Measure ROAD8 – Emergency Diversion Routes**
+##### Measure ROAD8 – Emergency Diversion Routes
 
 The relevant local authorities, in collaboration with TII, will undertake design and analyses to assess the benefits and implications of a road link between the N3 and N4 national roads, which could provide critical infrastructure resilience in the event of incidents arising on the M50 between Junctions 6 and 7, in addition to providing potential orbital public transport corridor.
 
 ##### 13.5 Regional and Local Roads
 
-##### **Measure ROAD9 - Regional and Local Roads Policy**
+##### Measure ROAD9 - Regional and Local Roads Policy
 
 Regional and local roads make up the vast majority of the road network in the Greater Dublin Area. In relation to the elements of this network outside urban areas, and in accordance with any associated measures set out in previous chapters, it is intended to implement the following measure to guide the development of regional and local roads in the GDA.
 
@@ -3097,7 +3097,7 @@ Within urban areas, the function of roads extends beyond transport and movement 
 
 The performance of the road network is dependent upon the quality of the service provided. As such, it is essential that the physical road network, including supporting infrastructure, is maintained to a high standard in order that it operates efficiently for goods movement, buses, bicycles and private cars.
 
-###### **Measure ROAD11 – Road Maintenance**
+###### Measure ROAD11 – Road Maintenance
 
 Place-making focuses on the interaction between people and the urban environment and achieving a high quality of life, sense of place and belonging. Planning and urban design play a central role in realising quality places. Well-designed streets, which make up a key element of the public realm, can create connected physical, social and transport networks
 
@@ -3105,19 +3105,19 @@ The local authorities in the GDA and TII will ensure that the road network is ma
 
 namely walking, cycling or public transport, that promote real alternatives to car journeys. High quality, integrated street design can be effective in cost and efficiency by managing traffic speeds and through fostering a greater understanding between users of all transport modes.
 
-##### **Measure ROAD12 – Street Signage**
+##### Measure ROAD12 – Street Signage
 
 The local authorities in the GDA will undertake periodic audits of street name signs in order to ensure that adequate signage is provided; illegible signs are removed; and that inconsistencies are addressed.
 
-###### **Measure ROAD10 – Urban Roads and Streets**
+###### Measure ROAD10 – Urban Roads and Streets
 
 The implementation of the Transport Strategy will support and facilitate a place based approach to urban roads and streets, based on the measures in Chapter 14.
 
 ##### 13.8 Roadspace Reallocation
 
-##### **MEASURE ROAD13 – Roadspace Reallocation**
+##### MEASURE ROAD13 – Roadspace Reallocation
 
-In line with transport policies and objectives to reduce cardependency and to favour sustainable modes over the private car, and as a means of achieving reductions in carbon emissions, it is the intention to reallocate roadspace from its current use for general traffic to the exclusive use by walking, cycling and public transport.
+In line with transport policies and objectives to reduce car-dependency and to favour sustainable modes over the private car, and as a means of achieving reductions in carbon emissions, it is the intention to reallocate roadspace from its current use for general traffic to the exclusive use by walking, cycling and public transport.
 
 The local authorities and the NTA will implement a programme of roadspace reallocation from use by general traffic or as parking to exclusive use by sustainable modes as appropriate, as a means of achieving the following:
 
@@ -3146,17 +3146,17 @@ Roadspace reallocation can take many forms but generally refers to the following
 
 *Pages 181–196*
 
-#### **14. Traffic Management and Travel Options**
+#### 14. Traffic Management and Travel Options
 
 ##### 14.1 Introduction
 
-*"The desire for safe, attractive and vibrant streets is*  *reflected in a range of existing transport, planning and*  *environmental policies and objectives. These policies*  *and objectives address how neighbourhoods, villages*  *and towns are created and protected. They relate not*  *only to road safety and civil engineering, but also to*  *town planning, urban design, architecture, landscape*  *architecture and conservation.*
+*"The desire for safe, attractive and vibrant streets is reflected in a range of existing transport, planning and environmental policies and objectives. These policies and objectives address how neighbourhoods, villages and towns are created and protected. They relate not only to road safety and civil engineering, but also to town planning, urban design, architecture, landscape architecture and conservation.*
 
 The preceding chapters have set out an ambitious vision for the supply of public transport, walking and cycling infrastructure and a broad range of integration measures. These measures, even when combined, will not be sufficient to reduce emissions from transport in the GDA to the extent required under national policy. They are a necessity in terms of supplying the infrastructure and services required to meet demand, but they must be augmented by measures which seek to manage the manner in which traffic can move around the region, and by measures which seek to directly influence people's travel behaviour. This chapter sets out those measures which will apply at the regional level in the GDA and which will be implemented by the NTA, TII and the local authorities in accordance with current Government policy.
 
-*"More significantly, they bear directly on broad societal*  *issues, ranging from economic development, employment,*  *tourism and recreation, through health, crime and security*  *and onto education, social inclusion, energy efficiency and*  *climate change."*
+*"More significantly, they bear directly on broad societal issues, ranging from economic development, employment, tourism and recreation, through health, crime and security and onto education, social inclusion, energy efficiency and climate change."*
 
-*Design Manual for Urban Roads and Streets, Government of*  *Ireland, 2013*
+*Design Manual for Urban Roads and Streets, Government of Ireland, 2013*
 
 The main objective of Traffic Management is to ensure that the regional transport system continues to operate in an efficient manner, i.e., that the movement of people by public transport, walking and cycling, and the movement of goods, is not adversely affected by private car traffic, and that the impacts of traffic congestion can be minimised. Measures which confer an advantage on sustainable modes can help meet this objective. Many of these are set out in the Walking, Cycling and Bus sections of the strategy, but those aimed specifically at managing private vehicular traffic are included here.
 
@@ -3172,7 +3172,7 @@ Dublin City Centre is the location with the greatest intensity and mix of activi
 
 It is also the location with potentially the greatest level of conflict and contest over public space, including the road and street network. Every mode of travel needs to be accommodated in some form in order to ensure that the needs of residents, businesses, workers and visitors are met. These needs, however, must be balanced in a way that favours sustainable mobility and the transition to a zero-carbon transport system, and the level of accommodation of each mode will not be equal on every road and street.
 
-##### **Measure TM1 – Management of Dublin City** **Centre**
+##### Measure TM1 – Management of Dublin City Centre
 
 The NTA and Dublin City Council, in collaboration, will deliver the public transport, cycling and walking networks, and public realm that are required to serve an expanding City Centre and to facilitate a post-Covid recovery based on sustainable transport.
 
@@ -3190,11 +3190,11 @@ As the towns and urban settlements in the GDA grow, there will be need to ensure
 
 With regular sports and entertainment events throughout the year and other major cultural festivals which generate significant levels of transport demand, there is a need to continue to provide adequate transport services, cater for pedestrians and cyclists and manage event traffic in a manner which minimises impact on the transport network and the level of service offered to the general population while people are travelling to and from the venues.
 
-###### **Measure TM2 – Management of Urban Centres**
+###### Measure TM2 – Management of Urban Centres
 
 The NTA and relevant local authorities, in collaboration, will deliver the public transport, cycling and walking networks, and public realm that are required to serve local centres, and to facilitate a post-Covid recovery based on sustainable transport.
 
-##### **Measure TM3 – Event Traffic Management**
+##### Measure TM3 – Event Traffic Management
 
 Event organisers should coordinate with An Garda Síochána, local authorities, NTA and other stakeholders to ensure that the appropriate level of public transport is provided for large events; that cycling and walking are promoted and facilitated; and that event traffic is managed in a way which minimises its impact on the wider transport networks.
 
@@ -3210,13 +3210,13 @@ The reduction of speed limits in urban areas has the potential to make the use o
 
 particular for the most vulnerable road users and their parents or carers.
 
-###### **Measure TM5 – Variable Speed Limits**
+###### Measure TM5 – Variable Speed Limits
 
 Variable Speed Limits will be considered for implementation on appropriate sections of the strategic road network as a means of reducing turbulence, improving traffic flow and enhancing safety.
 
 Reduced speed limits of 30kph have been implemented on many roads throughout Dublin City and in various locations across the GDA. This is a key traffic management measure for the promotion of place-making plus walking and cycling.
 
-##### **Measure TM4 – Reduced Speed Limits**
+##### Measure TM4 – Reduced Speed Limits
 
 ##### 14.7 Low-Traffic Neighbourhoods
 
@@ -3228,7 +3228,7 @@ Low traffic neighbourhoods comprise groups of residential streets, bordered by d
 
 A variable speed limit is a dynamic speed restriction on a given stretch of road. The speed limit changes according to the current environmental and traffic conditions and is displayed on an electronic traffic sign This helps avoid stop-start driving behaviour and reduces disruptions along the strategic road network. TII are currently progressing plans for variable speed limits on the M50, subject to legislative updates.
 
-##### **Measure TM6 – Low-Traffic Neighbourhoods**
+##### Measure TM6 – Low-Traffic Neighbourhoods
 
 The NTA will support local authorities seeking to implement Low-Traffic Neighbourhoods in urban areas across the region.
 
@@ -3240,7 +3240,7 @@ Over the period of the strategy, assessments will be carried out to identify oth
 
 Car-free zones have the potential to confer advantage to sustainable modes of transport, and to reprioritise the use of, and enhance, public space. Car-free zones can be implemented on a small or large scale, for instance at a city block level or at a wider neighbourhood level, while still maintaining access for those who live in the area or for essential services and facilitating public transport. They can also be implemented at various times of the day or days of the week, in particular in a trial phase which allows the strengths and weaknesses of the proposals to be understood.
 
-###### **Measure TM7 – Car Free Zones**
+###### Measure TM7 – Car Free Zones
 
 The NTA will support local authorities seeking to provide car free zones in urban areas where there are benefits to transport, traffic and/or the local economy.
 
@@ -3252,11 +3252,11 @@ This programme has already delivered significant improvements to front-of-school
 
 requiring retrofitting of ramps for example at a later stage. Their application should consider the needs of all users, including disabled people and those with visual impairments in their detailed design.
 
-##### **Measure TM8 – Home Zones**
+##### Measure TM8 – Home Zones
 
 The NTA will support local authorities seeking to provide home zones in residential areas as appropriate.
 
-###### **Measure TM9 – Safe Routes to School**
+###### Measure TM9 – Safe Routes to School
 
 The Safe Routes to School programme will be rolled out and expanded over the period of the Transport Strategy in a collaborative manner by An Taisce, NTA, the local authorities, supported by the Departments of Transport and Education.
 
@@ -3264,7 +3264,7 @@ The Safe Routes to School programme will be rolled out and expanded over the per
 
 The Safe Routes to School programme was established in early 2021 and is operated by the An Taisce Green-Schools Programme in partnership with the NTA and the local authorities, supported by the Department of Transport and the Department of Education. The Safe Routes to School Programme is designed to encourage as many pupils and students as possible in primary and post-primary schools to walk and cycle. It has three aims:
 
-##### **Measure TM10 – School Streets**
+##### Measure TM10 – School Streets
 
 The NTA will support local authorities and schools in implementing school streets where appropriate.
 
@@ -3286,7 +3286,7 @@ Car sharing schemes can also play a significant role in reducing the requirement
 
 Today, the developments planned for the public transport network, the growth of cycling, and emergence of shared mobility could feasibly facilitate reduced car ownership rates across the GDA and an associated reduced demand for car parking.
 
-###### **Measure TM11 – Car Sharing**
+###### Measure TM11 – Car Sharing
 
 The NTA will support the local authorities, workplaces and other relevant agenices and companies in the implementation of car sharing initiatives, in particular as part of new housing developments.
 
@@ -3296,7 +3296,7 @@ In general, the most restrictive parking standard would apply in Dublin City Cen
 
 The least restrictive standards would apply in the most peripheral locations, where (insofar as residential development and commercial development can be justified), the lowest densities would apply.
 
-##### **14.12.1 Car Parking Standards**
+###### 14.12.1 Car Parking Standards
 
 The manner in which car parking is considered, in conjunction with other planning policies, can have a critical influence on:
 
@@ -3307,11 +3307,11 @@ The manner in which car parking is considered, in conjunction with other plannin
 - y Car-based congestion; and
 - y The achievement of higher levels of public transport service provision.
 
-##### **14.12.2 Residential Car Parking Standards**
+###### 14.12.2 Residential Car Parking Standards
 
 Table 14.1 sets out the proposed residential parking standards by location for the GDA, which the NTA recommends is incorporated into all Development Plans.
 
-###### **Measure TM12 – Residential Parking Standards**
+###### Measure TM12 – Residential Parking Standards
 
 It is recommended that local authorities incorporate maximum residential parking standards into their Development Plans guided by the provisions set out in Table 14.1.
 
@@ -3336,7 +3336,7 @@ The approach taken to parking standards by local authorities in the GDA should s
 
 ![](assets/p190-f01.webp)
 
-###### **Car-Free Residential Development**
+###### Car-Free Residential Development
 
 At locations served by a range of high-quality public transport services and within convenient cycling distance of Dublin City Centre, the NTA recommends that residential development proposals consider providing zero parking spaces (excluding parking for persons with disabilities). This will apply primarily to developments within 6km of Dublin City Centre or at major rail interchanges.
 
@@ -3344,9 +3344,9 @@ The provision of regional standards for the various destination uses for each pa
 
 The NTA is also supportive of an approach that caps car parking on an area-wide basis in locations where the highest intensity of development occurs, or in areas that have high levels of accessibility by public transport, walking or cycling.
 
-###### **Measure TM13 – Car Free Residential** **Developments**
+###### Measure TM13 – Car Free Residential Developments
 
-##### **Measure TM14 – Destination Parking Standards**
+##### Measure TM14 – Destination Parking Standards
 
 The NTA will support local authorities in assessing the potential for, and delivery of car-free residential developments in locations close to Dublin City Centre and at major rail-based interchanges / Mobility Hubs.
 
@@ -3356,7 +3356,7 @@ In providing for car-free developments, the two key considerations will be the l
 
 Additionally, guidance on maximum car parking standards for different land-uses and locations, in association with local authorities, will be prepared by the NTA with the objective of reducing the numbers of parking that can be permitted via the planning process.
 
-###### **Reduction in Existing Workplace Parking**
+###### Reduction in Existing Workplace Parking
 
 ![](assets/p190-f02.webp)
 
@@ -3364,17 +3364,17 @@ Dublin City Centre is the most accessible location in the GDA in terms of public
 
 with the most potential for people to travel to by walking and cycling. Locations such as the Key Towns in the GDA and large metropolitan centres also benefit from high public transport accessibility by a range of modes and have significant potential for walking and cycling. As such, measures are recommended to discourage the use of existing workplace parking in these locations and reduce the number of spaces available over time.
 
-##### **Car-Free Commercial Development in Dublin City Centre**
+##### Car-Free Commercial Development in Dublin City Centre
 
 In relation to new commercial developments in Dublin City Centre, there has been significant progress in reducing the amount of parking provided in office blocks and other uses. Under the Transport Strategy, the potential exists for new developments to be progressed which provide for no parking, other than spaces required for disabled people.
 
 In recent years, development patterns and trends have begun to trend in this direction and this is supported by the NTA.
 
-###### **MEASURE TM16 – Car-Free Commercial** **Development in Dublin City Centre**
+###### MEASURE TM16 – Car-Free Commercial Development in Dublin City Centre
 
 It is recommended that the Dublin City Development Plan incorporate a policy which states that proposals for commercial development in Dublin City Centre will seek to provide zero parking, other than those spaces that may be required for disabled people.
 
-###### **Measure TM15 – Existing Workplace Parking in** **Dublin City Centre**
+###### Measure TM15 – Existing Workplace Parking in Dublin City Centre
 
 It is the intention of the NTA to discourage the use of existing car parking spaces at all workplaces in Dublin City Centre, Key Towns and large metropolitan centres, through such measures as:
 
@@ -3383,21 +3383,21 @@ It is the intention of the NTA to discourage the use of existing car parking spa
 - y As opportunities for redevelopment arise, the use of the planning process to reduce parking at centres over time; and
 - y Incentives for the re-development of parking spaces for more productive uses.
 
-##### **Car-Free Commercial Development at Major** **Interchanges**
+##### Car-Free Commercial Development at Major Interchanges
 
 Outside the city centre, the Transport Strategy provides for increased accessibility at many locations across the GDA, in particular at rail / rail and rail / bus interchanges. At such locations, where travel from a range of locations by sustainable modes will become more attractive, the requirement for car parking spaces will diminish and their provision could induce unnecessary car use.
 
-##### **MEASURE TM18 – Parking Management at Retail** **Centres**
+##### MEASURE TM18 – Parking Management at Retail Centres
 
-##### **MEASURE TM17 – Car-Free Commercial** **Development at Major Interchanges**
+##### MEASURE TM17 – Car-Free Commercial Development at Major Interchanges
 
 The NTA will, in conjunction with local authorities, assess the need for the introduction of parking charges at retail developments in order to reduce the impact of car traffic on these locations and their local communities, and will seek the implementation of the outcomes of that assessment.
 
 Proposals for major employment development close to major interchanges where high-quality bus or rail services meet, which seek to provide car parking, should provide evidence as to why their proposed development cannot operate without car parking.
 
-##### **14.12.5 On-Street Parking**
+###### 14.12.5 On-Street Parking
 
-##### **14.12.4 Parking Management at Retail Centres**
+###### 14.12.4 Parking Management at Retail Centres
 
 The availability of cheap or free on-street parking can encourage the use of the private car over sustainable modes. In town centres, parking charges should be set at a rate which deters commuter or long-stay parking but facilitates shoppers and visitors who will use them for a short period and contribute to the local economy.
 
@@ -3411,7 +3411,7 @@ with Government, there are a number of measures that the NTA and local authoriti
 
 The provision of electric vehicle fast-charging points at appropriate locations will play a key role in encouraging the continued trend in the purchase and use of electric vehicles. The widespread availability of electric vehicle charging points can mitigate the concern regarding electric vehicle range and therefore encourage the greater uptake of this type of vehicle. However, care is required in the implementation of charging infrastructure at origin, to ensure that it does not encroach on footpaths or otherwise compromise the free movement of pedestrians, cyclists and buses.
 
-##### **Measure TM19 – On-Street Parking**
+##### Measure TM19 – On-Street Parking
 
 The NTA will support local authorities in seeking to reduce the level of free or cheaply available on-street parking with a view to the reallocation of the roadspace to sustainable modes, and/or the implementation of charging regimes which facilitates motorists contributing to the local economy.
 
@@ -3429,23 +3429,23 @@ While many of the measures required to achieve this conversion are outside the r
 
 ##### 14.14 Motorcycles and Mopeds
 
-##### **Measure TM20 – Electric Cars**
+##### Measure TM20 – Electric Cars
 
 Motorcycles and Mopeds (including S-Pedelecs, as referred to in section 11.8.1) are an established form of transport in the GDA and have a role to play in reducing the impact of traffic, in particular in urban areas insofar as they take up less space in terms of parking and storage. On the road, they are regarded as a private motorised vehicle which takes up less space than a car, but as they are required by law to drive and queue within general traffic and operate at similar speeds to cars, they still require significant roadspace. The traditional motorcycle or moped does not fall into the category of public transport because they are individual, or into the definition of sustainable transport as they run on petrol engines and therefore produce emissions. As such, there is no policy basis upon which the NTA would seek to promote their use as an alternative to the private car. The advantages of smaller traditional mopeds in terms of space and reducing impact on the urban environment is acknowledged.
 
 The NTA, TII and local authorities will facilitate the conversion of the private car fleet to electric in the following ways:
 
-- y Providing public charging points at key destinations such as public car parks, Park and Ride facilities, onstreet in town centres, and public parks;
+- y Providing public charging points at key destinations such as public car parks, Park and Ride facilities, on-street in town centres, and public parks;
 - y Ensuring that where car parking is proposed as part of new residential developments, provision is made for all spaces to be dedicated over time to electric cars with provision for charging infrastructure built-in from the outset;
 - y Exploring potential approaches for the provision of charging points in existing residential areas where houses do not have dedicated off-street parking;
 - y Providing significantly expanded electric car charging facilities at service stations on the road network, particularly the national road network; and
 - y Ensuring that charging infrastructure does not encroach on footpaths, impair the public realm or otherwise compromise the free movement of pedestrians, cyclists and public transport.
 
-##### **Measure TM21 - Motorcycles and Mopeds**
+##### Measure TM21 - Motorcycles and Mopeds
 
 The NTA acknowledges the role of motorcycles and mopeds in road transport and will work with other agencies and local authorities to ensure that these vehicles are facilitated as part of the transport network.
 
-##### **14.14.1 Motorcycle Parking**
+###### 14.14.1 Motorcycle Parking
 
 There is currently a shortage of dedicated motorcycle parking in Dublin City Centre and other settlements in the GDA, and at other
 
@@ -3457,9 +3457,9 @@ Autonomous vehicles use automated driver-assistance systems such as Radar/LiDAR,
 
 The Department of Transport recently undertook a public consultation process in order to inform a new cross-Government national strategy. The NTA will seek to utilise and encourage appropriate emerging technologies as they relate to public transport, supporting walking and cycling or reducing reliance on private car use.
 
-###### **Measure TM22 – Motorcycle Parking**
+###### Measure TM22 – Motorcycle Parking
 
-###### **Measure TM23 – Connected and Autonomous** **Vehicles**
+###### Measure TM23 – Connected and Autonomous Vehicles
 
 The NTA will support local authorities in the provision of dedicated public motorcycle parking in the interests of improving the urban environment for all street users.
 
@@ -3479,7 +3479,7 @@ Connected and autonomous vehicles are an emerging and potentially significant ch
 
 *Pages 197–202*
 
-#### **15. Freight, Delivery and Servicing**
+#### 15. Freight, Delivery and Servicing
 
 policies, set out clear pathways to the decarbonisation of private cars and public transport, to date an approach has not been formally adopted for similar measures in the freight sector, largely due to the technological challenges associated with larger vehicles operating over long distances.
 
@@ -3491,7 +3491,7 @@ It is clear, however, that the Climate Action Plan targets for 2030 cannot be ac
 
 While presenting challenges in terms of safety, congestion, air and noise pollution, the clustering of activities, allied to an improvement in the strategic transport infrastructure offers the possibility of innovative approaches to mitigate the impact of freight activity and reconcile with demand / demand patterns and operational requirements associated with other modes and journey purposes.
 
-###### **Measure FREIGHT1 – Environmental Measures** **for Freight**
+##### Measure FREIGHT1 – Environmental Measures for Freight
 
 It is the intention of the NTA, in collaboration with other authorities, to:
 
@@ -3507,7 +3507,7 @@ The freight sector is a significant contributor to carbon emissions. While the T
 
 ##### 15.3 Freight Strategy
 
-###### **Measure FREIGHT2 - Strategy for Sustainable** **Freight Distribution**
+###### Measure FREIGHT2 - Strategy for Sustainable Freight Distribution
 
 Regional Policy Objective 8.5 of the EMRA RSES supports the preparation of a strategy for freight transport in collaboration with the relevant transport agencies and the other Assemblies. From a climate change perspective, this should contribute to the acceleration of the decarbonisation of the freight sector, integrate smart technologies in logistics management and reinforce the important role that the strategic rail and road (including TEN-T) network play in efficiently moving freight. However, given the types of vehicles, their large size and the long distance nature of many of their operations, it is important to acknowledge the challenges faced by the decarbonisation of road freight transport.
 
@@ -3534,7 +3534,7 @@ HGV management proposals may include the following:
 - y Ensure that the Dublin Tunnel continues to perform its primary function of providing access to Dublin Port for freight traffic;
 - y Assessment of the potential for, and, if appropriate, introduction of similar HGV management measures in other major town centres in the GDA;
 
-###### **Measure FREIGHT3 – Planning Policy and Freight**
+###### Measure FREIGHT3 – Planning Policy and Freight
 
 It is recommended that local authorities in the GDA, with the input of the NTA and TII, identify appropriate locations for freight-intensive developments in their Development Plans.
 
@@ -3551,9 +3551,9 @@ HGVs play an integral role in the movement of goods throughout the Greater Dubli
 - y Network developments; and
 - y Policy initiative
 
-##### **Measure FREIGHT5 – Rail Freight**
+##### Measure FREIGHT5 – Rail Freight
 
-###### **Measure FREIGHT 4 – HGV Management**
+###### Measure FREIGHT 4 – HGV Management
 
 The NTA will support Irish Rail in the implementation of the outcomes of the Rail Freight 2040 Strategy.
 
@@ -3582,7 +3582,7 @@ and trips to construction sites are controlled using a booking system. The level
 - y Minimising empty return trips by taking inspiration from innovative practices such as the Utrecht Cargohopper and Gothenburg's Stadleveransen city delivery system; and
 - y Supporting the placement of local 'Click and Collect' facilities at rail stations, new residential developments and Park and Ride facilities, to reduce the amount of individual personal deliveries to workplaces and homes where the recipient is often absent.
 
-###### **Measure FREIGHT6 – Construction Logistics** **Centres**
+###### Measure FREIGHT6 – Construction Logistics Centres
 
 It is the intention of the NTA, as part of the Regional Freight Strategy, to investigate the potential for Construction and Logistics Centres in the GDA.
 
@@ -3594,7 +3594,7 @@ Personal delivery and waste management services also expected to increase substa
 
 Objectives to manage this increase in delivery and servicing include:
 
-##### **Measure FREIGHT7 – Consolidation Centres**
+##### Measure FREIGHT7 – Consolidation Centres
 
 It is the intention of the NTA, in collaboration with local authorities, to support and secure the delivery of consolidation centres and break bulk facilities, which will facilitate smaller vehicles delivering to Dublin City Centre and other major town centres.
 
@@ -3608,19 +3608,19 @@ y Examination of the case for urban or micro-consolidation centres within the GD
 
 *Pages 203–212*
 
-#### **16. Climate Action Management**
+#### 16. Climate Action Management
 
 ##### 16.1 Introduction
 
-*"Effective Transport Demand Management measures will*  *be needed to respond to the increasing mobility needs*  *of the growing population and economies of the five*  *cities, while continuing to manage congestion, reduce*  *greenhouse gas emissions, improve air quality and*  *improve the urban environment.*
+*"Effective Transport Demand Management measures will be needed to respond to the increasing mobility needs of the growing population and economies of the five cities, while continuing to manage congestion, reduce greenhouse gas emissions, improve air quality and improve the urban environment.*
 
 This chapter sets out the arrangements that will be implemented, in addition to the other specific measures in this Strategy, to ensure that transport in the GDA makes the required contribution to the national target of reducing transport emissions by 50% by 2030. According to the analysis and emissions modelling undertaken by the NTA in the development of the strategy, the measures presented in the previous chapters go a significant way towards this. Further measures will be required, most specifically additional demand management measures to reduce the relative cost of sustainable modes, and greater use of alternative fuels.
 
-*Taking decisive and rapid action to address these issues*  *will be a major challenge, but the benefits for our cities'*  *residents and visitors are huge – cleaner air, a sustainable*  *use of the world's scarce resources, more connected and*  *healthier communities and liveable vibrant cities."*
+*Taking decisive and rapid action to address these issues will be a major challenge, but the benefits for our cities' residents and visitors are huge – cleaner air, a sustainable use of the world's scarce resources, more connected and healthier communities and liveable vibrant cities."*
 
 As set out in the previous chapters, the Strategy aims to provide an effective and sustainable transport system across the region and to accommodate future travel growth in a managed and balanced way. However, without complementary demand management measures, which have the objective of reducing emissions by 50% by, inter alia, encouraging greater use of alternatives to the private car, the full benefits of the Strategy will not be achieved.
 
-*Five Cities Demand Management Study, Recommendations*  *Report, Government of Ireland, 2021*
+*Five Cities Demand Management Study, Recommendations Report, Government of Ireland, 2021*
 
 greenhouse gas emissions, the Act requires a total reduction of 51% in such emissions over the period to 2030, relative to a baseline of 2018. This overall target has been disaggregated into sectoral targets, with the transport sector required to achieve a 50% reduction.
 
@@ -3701,7 +3701,7 @@ Each of the three approaches was then considered, with the Core Measures include
 
 While this package of measures does deliver a very significant level of decrease in greenhouse gas emissions, it does not fully achieve the required 50% reduction target – a further reduction in the order of 0.4 MtCO2eq is needed to reach the prescribed threshold.
 
-##### **16.6.1 Approach 1 – Fuel Price Increases**
+###### 16.6.1 Approach 1 – Fuel Price Increases
 
 Approach 1 is focussed on altering the cost of vehicle operation, being petrol/diesel vehicles.
 
@@ -3723,7 +3723,7 @@ Assessment work undertaken has identified that a transition of about one third o
 
 However, hydrogen power is an embryonic technology for HGV use and it is too early to rely upon the successful advancement of this propulsion technology for widespread use in order to reach the emissions target.
 
-##### **16.6.2 Approach 2 – Additional Electrification**
+###### 16.6.2 Approach 2 – Additional Electrification
 
 A second approach to the full achievement of the emissions' target is through additional electrification. Under this approach, an accelerated level of transition to electrically powered vehicles would be incentivised such that the increased take-up of such vehicles provides the required additional emissions reductions.
 
@@ -3750,7 +3750,7 @@ However, this is only one permutation from the multiple potential configurations
 
 While the earlier sections of this chapter focus on the need to achieve the vehicle emissions target, there are additional reasons for the implementation of certain demand management measures. For instance, the conversion of all vehicles to electric vehicles would fully achieve the climate change objectives in transport, but would do nothing to reduce congestion. If car use continued unabated, traffic congestion would still persist and worsen, resulting in a diminished quality of life for many commuters struggling through long commutes in congested traffic conditions.
 
-##### **16.6.3 Approach 3 – Congestion / low emission** **zones plus road pricing / tolling**
+###### 16.6.3 Approach 3 – Congestion / low emission zones plus road pricing / tolling
 
 Under this approach there are a number of different fiscally based arrangements that could be put in place to reduce the level of car travel and promote a greater transference to sustainable modes. These include congestion charging, low emission zone (or zones), tolling and/or road pricing.
 
@@ -3774,13 +3774,13 @@ It should also be borne in mind that potential exists for unintended negative en
 
 ![](assets/p209-f01.webp)
 
-##### **Measure CLIMATE1**
+##### Measure CLIMATE1
 
 The NTA, in conjunction with the local authorities and TII will, in the implementation of measures to reduce overall carbon emissions from transport, seek to avoid or mitigate negative localised impacts on noise and air quality through the application of appropriate local measures.
 
 It is acknowledged that Approach 1 (increased fuel price) is a national policy issue rather than a regional matter. It is likely that general carbon pricing policy will see increased fuel costs of some level over the coming years to reflect the overall objective of reducing fossil fuel use.
 
-##### **Measure CLIMATE2**
+##### Measure CLIMATE2
 
 To ensure full compliance with the 50% carbon emissions reductions targets by 2030, the NTA will develop, and secure the implementation of, appropriate demand management measures to achieve the required emission reductions.
 
@@ -3804,7 +3804,7 @@ Emissions targets are clearly established for 2030 under the provisions of the C
 
 The continued electrification of the transport fleet and the implementation of the remaining elements of this strategy will further reduce greenhouse gas emissions within the GDA. Assessment work carried out has indicated that greenhouse gas emissions from transport in the GDA will reduce to below 1 MtCO2eq by 2042.
 
-###### **Measure CLIMATE3**
+###### Measure CLIMATE3
 
 Through the implementation of the full measures set out in this strategy, in combination with the plans and programmes of Government, the NTA will contribute to a reduction in CO2 emissions from transport in the GDA to below 1 MtCO2eq by 2042.
 
@@ -3818,7 +3818,7 @@ Through the implementation of the full measures set out in this strategy, in com
 
 It should be noted that the various outcomes presented in this section do not include the final demand management measures that will be developed and implemented under the Demand Management Scheme referenced in Measure CLIMATE2. The subsequent inclusion of those demand management measures will further increase the proportion of transport by sustainable modes.
 
-#### **17. Strategy Outcomes**
+#### 17. Strategy Outcomes
 
 ##### 17.1 Introduction
 
@@ -3826,7 +3826,7 @@ The Transport Strategy has been analysed and tested using the NTA's Strategic Tr
 
 ##### 17.2 How the Strategy Contributes to an Enhanced Natural and Built Environment
 
-##### **17.2.1 Consolidated Development**
+###### 17.2.1 Consolidated Development
 
 The Transport Strategy sets out a number of policies and objectives that directly benefit the policy of development consolidation. Chapter 8 contains a number of planning principles which the NTA will endeavour to ensure are incorporated into Development Plans and other planning policy documents, and are applied to development proposals, via our role as a prescribed body for planning matters.
 
@@ -3840,9 +3840,9 @@ The impact of the strategy is measured against 2016 primarily. This is the last 
 
 The Transport Strategy therefore facilitates the growth and development of the GDA in a manner which reduces urban sprawl; land take; damage to habitats; protects biodiversity; and avoids potential adverse effects on protected sites.
 
-##### **17.2.2 Public Realm and Placemaking**
+###### 17.2.2 Public Realm and Placemaking
 
-##### **17.2.4 Carbon Emissions**
+###### 17.2.4 Carbon Emissions
 
 In terms of contributing to a better built environment, the measures outlined in Chapters 8, 10 and 14 in particular place a great emphasis on the creation of people-centred urban areas – the transformation of streets as thoroughfares into places people wish to congregate and where movement on foot and by bicycle is safer and more convenient.
 
@@ -3852,11 +3852,11 @@ The Transport Strategy, in combination with other Government policies and progra
 
 The development of the walking and cycling network, as well as the development of high-quality public transport across the GDA, including the reallocation of roadspace from private car to sustainable modes, will foster the development of Dublin's urban villages and other towns, as well as maintaining and enhancing the role of Dublin City Centre. This placemaking approach will contribute to an enhanced urban environment.
 
-##### **17.2.3 Reduced Impacts of Traffic**
+###### 17.2.3 Reduced Impacts of Traffic
 
 Linked to the previous point, the reorientation of transport and land use planning away from the facilitation of the private car may contribute to this environmental objective by rebalancing the needs of this mode with those of the other modes across the settlements of the GDA. This would lead to improved air quality; greater roadspace reallocation to sustainable modes, and the improvement of the visual environment by reducing the effects of cars parked – both on-street and in off-street car parks – which can dominate urban environments.
 
-##### **17.2.5 Air Quality**
+###### 17.2.5 Air Quality
 
 The Transport Strategy, in combination with other Government policies and programmes is forecast to lead to a significant reduction in air polluting emissions compared to 2016. (Table 17.1).
 
@@ -3873,9 +3873,9 @@ taken as a panacea for all noise issues as friction between tyres and the road s
 
 Overall the Transport Strategy, in combination with other Government policies and developing technologies, is forecast to lead to a reduction in the numbers of people in the GDA being exposed to high noise levels from transport.
 
-##### **17.2.6 Noise**
+###### 17.2.6 Noise
 
-##### **17.2.7 Mode Share**
+###### 17.2.7 Mode Share
 
 The Transport Strategy leads to a significant reduction in the use of the private car for trips for all purposes (see following section). This is forecast to reduce the numbers of people exposed to unacceptable noise levels from traffic, in particular within urban areas.
 
@@ -3889,7 +3889,7 @@ The electrification of the public transport fleet, in addition to the private ca
 
 14.6% to 17.5%. In the Metropolitan Area, these figures are 17.0% and 19.7% respectively.
 
-###### **24 Hour Period**
+#### 24 Hour Period
 
 The Transport Strategy is forecast to lead to a significant reduction in car mode share for the GDA from 57.7% in 2016 to 48.6% in 2042 for all trip purposes throughout the day. The Cycling mode share for all trips over the 24 hour period is forecast to increase from 3.7% in 2016 to 11.5% in 2042 (Figure 17.2).
 
@@ -3905,7 +3905,7 @@ The numbers using public transport in the GDA over a 24 hour period increase by 
 ![](assets/p216-f02.webp)
 ![](assets/p217-f01.webp)
 
-###### **AM Peak Period**
+##### AM Peak Period
 
 In the AM Peak Period (7-10am) the mode share for car is forecast to drop from 54.8% to 43.8% in the GDA, with increases in public transport and cycling. (Figure 17.4).
 
@@ -3926,11 +3926,11 @@ In Metropolitan Dublin in the AM Peak Period, the mode share for car is forecast
 
 ##### 17.3 How the Strategy Leads to More Connected Communities and Better Quality of Life
 
-###### **17.3.1 Enhancing Community Interaction**
+###### 17.3.1 Enhancing Community Interaction
 
 The Transport Strategy sets out how all parts of the GDA can be brought closer together by sustainable transport investment. The ability of people to travel locally to district and neighbourhood centres and town and village centres by walking, cycling and public transport will be enhanced. The potential for greater levels of travel for social reasons across the city, suburbs, and within and between settlements across the GDA, will also increase as the full and integrated public transport network develops. The maintenance and growth of Local Link will reduce the effects of rural isolation.
 
-##### **17.2.8 Vehicle Kilometres**
+###### 17.2.8 Vehicle Kilometres
 
 The Transport Strategy is forecast to lead to an 18% reduction in the number of vehicle-kilometres travelled to work compared to 2016 and an 8% reduction for business trips. These are shown in Table 17.2. Vehicle kilometres travelled is forecast to reduce by 10% for all trips including commercial vehicles, Heavy Goods Vehicles and Taxis in 2042 with the strategy in place compared to without the strategy.
 
@@ -3941,7 +3941,7 @@ spontaneous, personal interactions than travel by private car. The reorientation
 - y Better reliability and associated reduced travel stress; and
 - y Reduced rural isolation as a result of increased coverage and frequency of services.
 
-##### **17.3.3 Travel Time to Major Destinations**
+###### 17.3.3 Travel Time to Major Destinations
 
 With the Transport Strategy in place in 2042, the number of people living within 30 minutes journey time to major destinations in the AM Peak increases significantly. 31% more residents of the GDA will be able to reach the City Centre in that time by public transport compared to a 2042 scenario without the transport strategy in place, and 45% more will be within 30 minutes of a major hospital. (Table 17.3 and Figure 17.6)
 
@@ -3956,7 +3956,7 @@ Social interactions are also more frequent on residential roads and streets with
 | University | 468,349 | 677,554 | 792,486 | 69% | 17% |
 | Hospital | 408,610 | 572,253 | 737,066 | 80% | 29% |
 
-##### **17.3.2 High Quality Public Transport Coverage**
+###### 17.3.2 High Quality Public Transport Coverage
 
 The level of public transport service on offer to an individual and the quality of that service is a major factor in that person's quality of life. The Transport Strategy sets out a wide range of public transport measures which, in combination, would provide the people of the GDA with a significantly enhanced quality of life in this regard, in the following ways:
 
@@ -3969,13 +3969,13 @@ This reduction in casualties is due primarily to a reduction in car use, but doe
 
 In terms of cycling and walking modes specifically, the rollout of segregated cycle routes on all the main corridors and elsewhere across the GDA, as well as the greenway network, will make this mode significantly safer and more accessible to people of all ages and cycling abilities. Additionally, improvements to the pedestrian environment, including better crossing facilities and footpaths, are likely to reduce collisions.
 
-The Transport Strategy sets out a number of measures which will seek to ensure that the transport system is safe from a personal security point of view. This relates to security onboard public transport as well as ensuring that walking routes are safe at night with lighting, CCTV etc., as well as ensuring that people can get home safely throughout the night by expanding the amount of late night services including those operating 24hr a day.
+The Transport Strategy sets out a number of measures which will seek to ensure that the transport system is safe from a personal security point of view. This relates to security on-board public transport as well as ensuring that walking routes are safe at night with lighting, CCTV etc., as well as ensuring that people can get home safely throughout the night by expanding the amount of late night services including those operating 24hr a day.
 
-##### **17.3.4 Safety**
+###### 17.3.4 Safety
 
 The implementation of the Transport Strategy is forecast to save 86 lives over its appraisal period and 333 serious casualties when compared to a scenario without the Transport Strategy, using available transport modelling and appraisal methods. For this indicator, the appraisal period is 30 years beyond the strategy end-year of 2042.
 
-###### **17.3.5 Access to Education**
+###### 17.3.5 Access to Education
 
 The Transport Strategy will be a factor, via the planning process, in ensuring that transport is a central consideration in the decisions around the location and design of new and extended schools in the GDA.
 
@@ -3985,7 +3985,7 @@ For existing schools, the Transport Strategy provides a range of public transpor
 
 By proposing a comprehensive and integrated transport network that serves all trip purposes by all modes at all times of the day, the Transport Strategy ensures that the value of the maximum range of activities will be harnessed and that the economic costs of congestion and suppressed demand due to inconvenience are reduced.
 
-##### **17.3.6 Promoting Culture and the Night-Time** **Economy**
+###### 17.3.6 Promoting Culture and the Night-Time Economy
 
 The implementation of the Transport Strategy will contribute significantly to the promotion of the cultural, hospitality and night-time economy of the GDA.
 
@@ -3995,11 +3995,11 @@ By providing high-quality public transport services on a 24hr basis in Metropoli
 
 ##### 17.4 How the Strategy Contributes to a Strong and Sustainable Economy
 
-##### **17.4.2 Business Trips**
+###### 17.4.2 Business Trips
 
 The Transport Strategy is forecast to facilitate a greater level of business travel, and a much greater amount of this travel is forecast to be undertaken by sustainable transport, with these modes accounting for 38% of business trips in 2042 with the strategy in place, compared to 26% in 2016. However there will be a slight increase in journey time effecting businesses still dependent on the car.
 
-##### **17.4.1 Fostering Economic Activity**
+###### 17.4.1 Fostering Economic Activity
 
 The transport system is a critical factor in the economic health of city regions. It is essential that all trip purposes at all times are facilitated in an efficient manner as almost every journey has an
 
@@ -4018,9 +4018,9 @@ Figure 17.7: Trips to Work 2016 and 2042 With Strategy AM Peak
 ![](assets/p222-f01.webp)
 ![](assets/p222-f02.webp)
 
-##### **17.4.4 Goods Vehicles**
+###### 17.4.4 Goods Vehicles
 
-##### **17.4.6 Travel to Dublin Airport**
+###### 17.4.6 Travel to Dublin Airport
 
 While the modelling is focussed on movement of people, there are a number of outputs related to goods vehicles and freight movement generally.
 
@@ -4032,7 +4032,7 @@ The Transport Strategy sets out an ambitious programme of engagement between all
 
 Travel time to Dublin Airport by car decreases by 13% in the AM Peak as a result of the Transport Strategy and by 21% by Public Transport compared to a scenario without the strategy in place in 2042. This primarily reflects the impact of Metrolink and the Core Bus Corridors. As more people use bus and light rail, the reduced numbers travelling by car also benefit from reduced congestion. While the time travelled by car increases relative to 2016, this must be viewed in the context of the significant shift to sustainable modes that the strategy enables.
 
-##### **17.4.5 Travel to Dublin Port**
+###### 17.4.5 Travel to Dublin Port
 
 The Transport Strategy facilitates more than double the amount of vehicles accessing Dublin Port in the AM Peak compared to 2016. While the travel time increases, this clearly demonstrates that the strategy protects the strategic function of Dublin Port by ensuring that the radical interventions required across the GDA to meet climate change targets,
 
@@ -4058,7 +4058,7 @@ do not adversely affect the movement of essential goods traffic to and from Dubl
 
 ##### 17.5 How the Strategy Fosters an Inclusive Transport System
 
-##### **17.5.1 Equality**
+###### 17.5.1 Equality
 
 The Transport Strategy places great emphasis on inclusion and equality and it will be subject to a full Equality Impact Assessment prior to finalisation.
 
@@ -4076,7 +4076,7 @@ In relation to the 9 grounds of discrimination referenced in section 9.11, while
   - y increasing the frequency and capacity of public transport services; and
   - y the expansion of the Travel Assistance Scheme.
 
-##### **17.5.2 Health**
+###### 17.5.2 Health
 
 The implementation of the transport strategy will foster a healthier transport culture in the following ways:
 
@@ -4086,7 +4086,7 @@ The implementation of the transport strategy will foster a healthier transport c
 
 The measures set out above will also contribute in a significant positive manner in addressing matters of socio-economic inequality, in particular by providing affordable alternatives to the private car, including serving rural areas by Connecting Ireland and Local Link.
 
-###### **17.5.3 Access to Jobs**
+###### 17.5.3 Access to Jobs
 
 The Transport Strategy is forecast to increase the numbers of jobs accessible to people living in the GDA by 30 minutes public transport journey time by 5%.
 
@@ -4094,13 +4094,13 @@ As such, the Transport Strategy, within its statutory remit, and in combination 
 
 This, coupled with the improvements to the walking and cycling environment, demonstrates the manner in which the Transport Strategy will make it easier for people to access the workplace by sustainable modes without the need to own a car. Disadvantaged Areas.
 
-##### **17.5.4 Access to Jobs for those Living in** **Disadvantaged Areas**
+###### 17.5.4 Access to Jobs for those Living in Disadvantaged Areas
 
 The Transport Strategy is forecast to increase the numbers of jobs accessible to people living in Disadvantaged Areas in the GDA by 30 minutes public transport journey time by 57%.
 
 Car ownership rates are significantly lower in disadvantaged areas and as such, this is an important metric which demonstrates the impact of the strategy in facilitating access to the labour market for those with limited travel options.
 
-##### **17.5.5 Accessibility to High Frequency Public** **Transport**
+###### 17.5.5 Accessibility to High Frequency Public Transport
 
 The number of people forecast to be living within a 800m catchment of a rail, light rail or high frequency bus service will grow by 182% between 2016 and 2042 with the strategy in place.
 
@@ -4112,7 +4112,7 @@ The number of people forecast to be living within a 800m catchment of a rail, li
 
 *Pages 229–234*
 
-#### **18. Environmental Assessment**
+#### 18. Environmental Assessment
 
 ##### 18.3 Lower-level Decision Making
 
@@ -4179,7 +4179,7 @@ All projects and plans arising from this Strategy will be screened for the need 
 
 In implementing the Strategy, the Authority will support relevant provisions contained in the National Energy and Climate Plan, the Climate Adaptation Strategies of planning authorities within the Greater Dublin Area, the Climate Action Plan, National Climate Change Adaptation Framework (2018), the National Mitigation Plan (2017), the Department of Transport's Sectoral Adaptation Plan for Transport Infrastructure, which builds on the 2017 "Adaptation Planning – Developing Resilience to Climate Change in the Irish Transport Sector", and the sectoral adaptation plans of local authorities.
 
-##### **18.5.1 Protection of Natura 2000 Sites**
+###### 18.5.1 Protection of Natura 2000 Sites
 
 No projects giving rise to adverse effects on the integrity of European sites (cumulatively, directly or indirectly) arising from their size or scale, land take, proximity, resource requirements, emissions (disposal to land, water or air), transportation requirements, duration of construction, operation, decommissioning or from any other effects shall be permitted on the basis of this Strategy (either individually or in combination with other plans or projects)1, 2.
 
@@ -4215,9 +4215,9 @@ In implementing the Strategy, the Authority will ensure that the measures includ
 
 It is the intention of the NTA to deliver the Transport Strategy in accordance with the high-level phasing shown in Figure 19.1. The planning and design stage of major projects takes several years and it is worth noting that significant progress has been made in the design and planning for MetroLink, the DART+ Programme, the BusConnects Core Bus Corridors and Luas Finglas. The implementation of the BusConnects New Dublin Area Bus Network has commenced and significant resources have now been allocated to the delivery of the GDA Cycle Network Plan across the local authorities.
 
-##### **19. Next Steps**
+#### 19. Next Steps
 
-###### 19.1 Phasing
+##### 19.1 Phasing
 
 The pace of implementation of the Transport Strategy will be dictated by the level of available funding. While the planning process for schemes can be lengthy and complex, it is the budgetary environment which primarily determines the rate at which strategic infrastructure projects can be delivered. As such, the phasing of this strategy has been fully aligned with the National Development Plan 2021-30.
 
@@ -4251,9 +4251,9 @@ this investment will deliver the public transport infrastructure, cycling networ
 
 including the Eastern and Midlands Regional Assembly, and local authorities. It may be necessary to expand some of these data sources to ensure that they are appropriate to fully assess the identified indicators and to ensure that they can be provided in a timely manner to allow for interim reporting.
 
-###### 19.2 Monitoring
+##### 19.2 Monitoring
 
-###### **19.2.1 Introduction**
+###### 19.2.1 Introduction
 
 To ensure that the policies and proposals of the Strategy are being implemented in a coordinated, effective and timely manner, it is essential that a robust monitoring programme is put in place. This section details the measures and indicators which will be used to undertake this task.
 
@@ -4272,15 +4272,15 @@ Examples of sources for monitoring the strategy include:
 
 Monitoring can demonstrate the positive effects facilitated by the Transport Strategy including those relating to improving sustainable transport and meeting our climate change obligations as they relate to transport. Likewise, monitoring can enable, at an early stage, the identification of unforeseen adverse effects which will allow the NTA to undertake appropriate remedial action if required.
 
-###### **19.2.2 Objectives and Indicators**
+###### 19.2.2 Objectives and Indicators
 
 Monitoring is based around the collation of available indicators which allow quantitative and qualitative measures of trends and progress over time relating to the achievement of the Strategy Objectives as set out in Chapter 5. Monitoring is an ongoing process and the programme will allow for flexibility and the further refinement of indicators.
 
 The NTA will continue its liaison and cooperation with the CSO on the methods and frequency of data collection to ensure that information is obtained in a timely and meaningful manner.
 
-###### **19.2.3 Sources**
+###### 19.2.3 Sources
 
-###### **19.2.4 Reporting**
+###### 19.2.4 Reporting
 
 Measurements for indicators generally come from existing sources. Existing sources include those maintained by the NTA, TII, Central Statistics Office and other relevant authorities
 
@@ -4290,9 +4290,9 @@ A Monitoring Report which assesses the implementation of the Strategy against th
 
 2025 in advance of the review of the Strategy. This document will be prepared in parallel to the Monitoring Report prepared for the Strategic Environmental Assessment.
 
-###### 19.3 Considerations for the Review of the RSES
+##### 19.3 Considerations for the Review of the RSES
 
-###### **19.3.1 Introduction**
+###### 19.3.1 Introduction
 
 This Transport Strategy seeks to provide a transport system which greatly enhances the quality of life for residents, workers and visitors to the GDA, as well as meeting our climate change obligations. The land use policies and assumptions used are set out in the current RSES. The RSES is required to be reviewed periodically, and the next iteration will be required to address the recent updates to National climate change policy. In addition, as set out in legislation, the RSES must be consistent with the Transport Strategy, offering an opportunity to further align the policy direction and integration of land use and transport planning.
 
@@ -4308,7 +4308,7 @@ transport planning, there are still many instances in which transport has not be
 
 As such, there are zoned undeveloped lands across the GDA which are in locations that are not served by high quality public transport; and where walking and cycling for purposes such as commuting to work, college or retail are more challenging than in larger centres or Dublin City and Suburbs. Furthermore, even within Dublin City and Suburbs, there are some zoned areas that are sub-optimal in transport terms.
 
-###### **19.3.3 Accessibility Afforded by Public Transport** **Corridors**
+###### 19.3.3 Accessibility Afforded by Public Transport Corridors
 
 This section sets out one potential pathway towards land use patterns which avoid such development and towards a more consolidated and urbanised future for the GDA which would contribute to Ireland meeting its climate change targets as they relate to transport emissions; and in which less time and resources are expended on travel between homes and workplaces; retail and other uses.
 
@@ -4318,7 +4318,7 @@ The progress of the recommendations of this chapter will be a matter for EMRA, t
 
 This assessment was based on the Strategic Development Areas and Corridors, set out in Table 5.1 of the EMRA RSES, with a view to identifying key areas at scale with potential to grow, and which were within the catchment of the proposed 2042 strategic public transport network. It is noted that potential growth areas also exist outside the Metropolitan area, but this has not been included in the assessment. The output of this analysis is illustrated in Figure 19.2.
 
-###### **19.3.2 Challenges for Consolidation**
+###### 19.3.2 Challenges for Consolidation
 
 In the current RSES, a target of 50% of future population growth is to be located within Dublin City and suburbs. Outside of these locations, significant growth is provided for in regional growth centres, key large towns, smaller settlements and rural areas. Similar policies apply for other land uses such as employment and retail.
 
@@ -4328,11 +4328,11 @@ In the current RSES, a target of 50% of future population growth is to be locate
 
 y Restrictions on the development of peripheral sites zoned for employment to low-intensity uses only which demonstrate low dependency on the use of the private car.
 
-###### **19.3.4 Appropriate Locations for Development**
+###### 19.3.4 Appropriate Locations for Development
 
 Based on the above map, it is evident that in order to ensure that land use development complements investment in transport and acts as an enabler of the actions required to address climate change, further management of peripheral development is required. As such, and in accordance with the Planning and Development Act, Section 28 Ministerial Guidelines and Departmental Circulars, the NTA will recommend that the Eastern and Midland Regional Assembly, in the preparation of the next Regional Spatial and Economic Strategy, and the local authorities, in preparing their subsequent statutory plans, insofar as is practicable, seek greater levels of development consolidation in the following ways:
 
-###### **19.3.5 Potential Mechanisms for Delivery**
+###### 19.3.5 Potential Mechanisms for Delivery
 
 To assist in the delivery of integrated land use and transport planning in a manner which will assist in the move towards a low carbon region, the NTA recommends that the on-going review of the legislation, guidance, policies and plans which affect the development of land in the GDA, takes the provisions of the Transport Strategy into account.
 
@@ -4345,13 +4345,13 @@ This Transport Strategy has set out a major transport investment programme, the 
 - y Policies which ensure that school developments will take place within walking and cycling distance of its population catchment;
 - y A review of the potential for high intensity residential, employment and mixed use development at key locations within Metropolitan Dublin, where it has been identified that the existing land uses comprise an under-utilisation; and
 
-###### **19.3.6 Conclusion**
+###### 19.3.6 Conclusion
 
 This section sets out an approach that could be taken to further the integration of land use planning and transport planning in the GDA as well as ensuring that our climate change obligations with regard to transport are met. This will form the basis for the NTA's engagement with the EMRA in the preparation of the next RSES and with Government on the review of the NPF, as well as a framework for how the NTA will interact with Local Authorities in relation to new Development Plans and Local Area Plans.
 
 Changes to the planning system and legislative framework may be required to deliver this, and the NTA will cooperate with all relevant agencies in this regard.
 
-#### **GLOSSARY**
+#### GLOSSARY
 
 | Term | Definition |
 | --- | --- |
@@ -4376,9 +4376,8 @@ Changes to the planning system and legislative framework may be required to deli
 | NDP | National Development Plan |
 | NIFIT | National Investment Framework for Transport in Ireland |
 
-|  |  |
-| --- | --- |
 | NPF | National Planning Framework |
+| --- | --- |
 | NTA | National Transport Authority |
 | NTP | National Technology Park |
 | Passive Supervision | Informal Security provided by activity and overlooking |
@@ -4397,7 +4396,6 @@ Changes to the planning system and legislative framework may be required to deli
 | TfI | Transport for Ireland - the national transport brand |
 | TII | Transport Infrastructure Ireland - Agency responsible for National Roads |
 | TOD | Transit-Oriented Development - Development based on high levels of transport accessibility |
-|  |  |
 
 ![](assets/p243-f01.webp)
 

@@ -2,7 +2,7 @@
 
 ![](assets/p196-f02.webp)
 
-## ¨ **6.9 Larger cycles and E-bike** **parking**
+## ¨ **6.9 Larger cycles and E-bike parking**
 
 Ways to help plan the quantity and location of cycle parking investments may include:
 

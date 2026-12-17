@@ -1,6 +1,6 @@
 # Communications and Engagement
 
-**Communications and**  **Engagement**
+**Communications and Engagement**
 
 Effective consultation, engagement and communication initiatives will be key to increasing public and stakeholder support for the recommendations identified in this Strategy. Public opposition has been highlighted as a challenge across all of the sub- group discussions, and indeed in the context of the wider implementation of the Government's Climate Action ambitions.
 
@@ -26,7 +26,7 @@ Communications and engagement-related actions are also expected to be a key feat
 
 The labels provide consumers with information regarding the CO2 emissions and fuel efficiency of new cars to facilitate informed decisions.
 
-At the 2024 Forum29, a new Sustainable Mobility Academy (SMA) was launched. This platform brings together professionals from national and local governments, academia and the private sector, creating a space to connect, and share insights on sustainable mobility. Key features of the platform include:
+At the 2024 Forum<sup>29</sup>, a new Sustainable Mobility Academy (SMA) was launched. This platform brings together professionals from national and local governments, academia and the private sector, creating a space to connect, and share insights on sustainable mobility. Key features of the platform include:
 
 In light of this, the Department of Transport is engaging fully and proactively with the EU's reappraisal of the Car Labelling Directive 1999/94/EC. The review is expected to be complete in 2026, after which a new regulation may be proposed by the European Commission. Required amendments to the implementing regulations at a national level will be followed through as a priority. This work will be a critical element in implementing Recommendation 27 of this Strategy (raising consumer awareness on emissions from car use).
 
@@ -51,7 +51,7 @@ TO IMPROVING MY HEALTH AND LIFESTYLE IN MY CITY
 - • Rather than focusing on instilling fear of climate change where many citizens likely will be sceptical if 'it will ever happen'.
 - • Instead, focused primarily on the long-term health and wellbeing benefits of changing your lifestyle for cleaner air quality in your city.
 
-## **KEY LEARNINGS**
+## KEY LEARNINGS
 
 - • Localised campaign and using local colloquial language.
 - • Framed as positive lifestyle choice.

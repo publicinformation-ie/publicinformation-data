@@ -6,9 +6,9 @@
 
 Theme:
 
-50-55% share of carbon neutral heating in total fuel demand1
+50-55% share of carbon neutral heating in total fuel demand<sup>1</sup>
 
-0.6 MtCO2eq.
+0.6 MtCO<sub>2</sub>eq.
 
 Carbon-neutral Heating
 
@@ -19,13 +19,12 @@ Measure: Carbon-neutral Heating
 | IN/25/1 | Enterprise agencies to focus on and prioritise high impact projects with higher decarbonisation potential as part of their ongoing engagement strategy with clients | As per headline action | Publish annual spending by enterprise agencies on client decarbonisation projects under Environmental Aid Programme and Green Transition Fund | Q4 2025 | DETE | EI, IDA |
 | IN/25/2 | Analyse the price differential between the price of fossil fuels and the price of renewables, examining options that may incentivise electrification of heat | As per headline action | Raise topic and progress potential solutions through the Heat and Built Environment Taskforce | Q3 2025 | DETE | DECC |
 
-1 Carbon neutral heating includes substitution of fossil-fuel heating (e.g., electrification and biomass) and excludes the use of zero-emission gas (e.g., biomethane blending). The abatement figure is updated as a correction to the CAP23 abatement potential to reflect the abatement potential related to a 50-55% share of carbon neutral heating in total fuel demand.
+<sup>1 </sup>Carbon neutral heating includes substitution of fossil-fuel heating (e.g., electrification and biomass) and excludes the use of zero-emission gas (e.g., biomethane blending). The abatement figure is updated as a correction to the CAP23 abatement potential to reflect the abatement potential related to a 50-55% share of carbon neutral heating in total fuel demand.
 
 | Theme: | 2025 KPI: | 2026 Abatement Potential: |
 | --- | --- | --- |
 | Construction Materials | Decrease embodied carbon in construction materials produced | 0.4 MtCO₂eq. |
 |  | and used in Ireland by 10% through product substitution |  |
-|  |  |  |
 
 **Measure:** Construction Materials
 

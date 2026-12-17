@@ -18,13 +18,13 @@ Among the priorities of the National Transport Authority (NTA) are to encourage 
 
 As such, the NTA, in collaboration with South Dublin County Council and AECOM, have developed this policy guidance on how best to facilitate demand for walking and cycling in existing built-up areas. This relates to the retention and creation of linkages within the urban environment for people to walk and cycle from their homes to shops, schools, local services, places of work and public transport stops and stations. In the latter case, by providing connections to existing public transport services, access to these services will be improved and increased levels of use may be expected. This in turn supports enhancement of these public transport services through increased frequency and improved stop facilities, and can also make a key difference in decisions about service retentions.
 
-With this in mind, and in order to help achieve the above priorities, the NTA funds transport infrastructure measures which facilitate and promote walking, cycling and public transport. This funding programme builds upon work already being undertaken by local authorities aimed at addressing gaps in their transport networks. In many cases, these "gaps" comprise situations where demand for walking and cycling in towns and cities is not being met by the transport network. Locations where severance is "built-in" to the environment by high walls or a preponderance of culde-sacs, would be common examples. The NTA encourages the transformation of such neighbourhoods into permeable ones, where people can walk or cycle through areas safely and conveniently, and in a manner which confers a competitive advantage to these modes over motorised forms, particularly the private car.
+With this in mind, and in order to help achieve the above priorities, the NTA funds transport infrastructure measures which facilitate and promote walking, cycling and public transport. This funding programme builds upon work already being undertaken by local authorities aimed at addressing gaps in their transport networks. In many cases, these "gaps" comprise situations where demand for walking and cycling in towns and cities is not being met by the transport network. Locations where severance is "built-in" to the environment by high walls or a preponderance of cul-de-sacs, would be common examples. The NTA encourages the transformation of such neighbourhoods into permeable ones, where people can walk or cycle through areas safely and conveniently, and in a manner which confers a competitive advantage to these modes over motorised forms, particularly the private car.
 
 People need to access services and workplaces on a daily basis. An approach to urban development which creates choice in this regard is therefore required. This guidance note seeks to provide a basis for the delivery of this choice in existing built-up areas by promoting permeability for pedestrians and cyclists, thereby addressing the legacy of severance built-in to recent expansions of Irish towns and cities.
 
 #### Table of Contents
 
-##### **Part I – The Concept of Permeability**
+##### Part I – The Concept of Permeability
 
 | 1. | What is Permeability | 5 |
 | --- | --- | --- |
@@ -48,7 +48,6 @@ People need to access services and workplaces on a daily basis. An approach to u
 | 3.2 | Priority for Pedestrians and Cyclists | 21 |
 | 3.3 | Design of Links | 21 |
 | 3.4 3.5 | Junction Design Quality of Service Scoring | 23 23 |
-|  |  |  |
 | 4. | Alternatives to Right-of-Way Extinguishments25 |  |
 | 4.1 | Context | 25 |
 | 4.2 | Hidden Costs of Link Closures | 25 |
@@ -61,7 +60,6 @@ People need to access services and workplaces on a daily basis. An approach to u
 |  | 6.1.2 Identifying Areas with Poor Permeability | 30 |
 |  | 6.1.3 Consider Current Usage Patterns | 32 |
 | 6.2 | 6.1.4 Consulting With Residents and Local Elected Representatives Creating Outline Designs | 33 33 |
-|  |  |  |
 
 | 7. | Scheme Assessment36 |  |
 | --- | --- | --- |
@@ -89,7 +87,6 @@ People need to access services and workplaces on a daily basis. An approach to u
 |  | 10.1.5 Maintenance 10.1.6 Road Safety | 46 46 |
 |  | 10.1.7 Addressing Public Concerns | 46 |
 | 11. | Evaluation and Monitoring48 |  |
-|  |  |  |
 | 11.1 11.2 | Why evaluate? Evaluation Methods and Techniques | 48 48 |
 | 11.3 | Post Implementation Actions | 49 |
 | 11.4 | Updating the best practice guidelines | 51 |
@@ -199,11 +196,11 @@ According to the World Health Organisation, "forms of transport that entail phys
 
 A higher number of pedestrians and cyclists in housing estates and neighbourhood centres also changes the perception of a place in terms of safety. Passive supervision, the mere presence of more people, makes the place safer. By maintaining or creating links for pedestrians and cyclists, this enhanced safety can be provided. Design is critical in this regard and this aspect is addressed in later sections.
 
-1 http://www.euro.who.int/en/health-topics/environment-andhealth/Transport-and-health/data-and-statistics/physicalactivity2
+<sup>1</sup> http://www.euro.who.int/en/health-topics/environment-andhealth/Transport-and-health/data-and-statistics/physicalactivity2
 
 In the case of schools, if a proposal to open a new link would result in more children walking and cycling to school and less congestion at the school at peak times, this would be advantageous. Children would benefit from increased levels of exercise with consequent improved health and fitness. Parents, as well as children, will also benefit from increased social interaction. Schools are a critical element which binds a community together and their role in social capital building can be significantly aided by facilitating walking and cycling on the school trip.
 
-Related to the above discussion, it is vital that the affected communities are fully aware of the likely benefits and any potential disbenefits of increasing permeability. Community "buy-in" is the cornerstone of this approach. Consensus must be sought, insofar as is possible, between local residents and the relevant authorities as to the objective of any proposal to maintain an existing link or create a new one. It should be borne in mind that more than one-quarter of households in Dublin City and Suburbs do not have access to a car and slightly less than onequarter in the other main urban and suburban areas in the State. The needs of those without access to cars is a critical consideration in terms of social equity.
+Related to the above discussion, it is vital that the affected communities are fully aware of the likely benefits and any potential disbenefits of increasing permeability. Community "buy-in" is the cornerstone of this approach. Consensus must be sought, insofar as is possible, between local residents and the relevant authorities as to the objective of any proposal to maintain an existing link or create a new one. It should be borne in mind that more than one-quarter of households in Dublin City and Suburbs do not have access to a car and slightly less than one-quarter in the other main urban and suburban areas in the State. The needs of those without access to cars is a critical consideration in terms of social equity.
 
 #### 1.3 Key Points
 
@@ -237,7 +234,7 @@ Most of these traditional central districts have maintained their role and funct
 
 ![Figure 2.2: Traditional Inner Suburban Residential District in Dublin – Note the grid pattern](assets/p015-f02.webp)
 
-In recent decades, however, the cities, towns and villages of Ireland have undergone unprecedented levels of growth. According to the 2011 Census, 28% of all the housing stock in the State was constructed after 2001. Of these, two-thirds were detached or semi-detached houses. In many cases these were built as part of large housing estates appended onto an existing urban area, be it a suburb, town or village. It was commonplace for such developments to be characterised by a preponderance of cul-desacs, high walls or railings with no breaks along long distributor roads, and with no linkages to existing development areas or to local services. This is shown in Figure 2.3 where a long unbroken wall separates two large housing estates. The social objectives of planning, as referred to in Section 1.2 were not met. In fact the exact opposite was achieved in many locations throughout Ireland, as segregation between development areas contributed to a general failure to foster community spirit and boost social capital.
+In recent decades, however, the cities, towns and villages of Ireland have undergone unprecedented levels of growth. According to the 2011 Census, 28% of all the housing stock in the State was constructed after 2001. Of these, two-thirds were detached or semi-detached houses. In many cases these were built as part of large housing estates appended onto an existing urban area, be it a suburb, town or village. It was commonplace for such developments to be characterised by a preponderance of cul-de-sacs, high walls or railings with no breaks along long distributor roads, and with no linkages to existing development areas or to local services. This is shown in Figure 2.3 where a long unbroken wall separates two large housing estates. The social objectives of planning, as referred to in Section 1.2 were not met. In fact the exact opposite was achieved in many locations throughout Ireland, as segregation between development areas contributed to a general failure to foster community spirit and boost social capital.
 
 Allied to this, commercial development tended towards large out-of-town shopping centres located on stand-alone greenfield sites remote from the low-density suburbs they were intended to serve, often severed by major distributor roads which skirted the perimeters of the developments. In most cases, the entire centre was surrounded by car parking. Walking and cycling as modes of transport were marginalised. This was in stark contrast to the picture in Figure 2.1.
 
@@ -246,9 +243,9 @@ These more recent patterns, evident in many locations, have resulted in unpreced
 ![](assets/p016-f01.webp)
 ![](assets/p016-f02.webp)
 
-###### 2.2.1 Safety
+##### 2.2.1 Safety
 
-##### 2.2 Transport Implications
+#### 2.2 Transport Implications
 
 The design and environment associated with impermeable neighbourhoods can affect pedestrian and cyclist safety. Figure 2.4 shows a common feature of recent urban development in Ireland – the distributor road. This road is designed to facilitate high volumes of fastmoving vehicular traffic. The high walls on either side combine with its generally straight alignment to give it a canyon effect, while also preventing movement between housing areas.
 
@@ -270,9 +267,9 @@ In considering traffic safety, the design of the road pictured seeks to eliminat
 
 It can be seen that the nature of the local network gives rise to a PRD of 1.9. In other words, the distance one must walk or cycle to the local centre is almost double the direct line distance. Such a high value militates against cycling and walking as a preferred mode choice, indicates obstacles to accessing public transport services and promotes a culture of car dependency.
 
-###### 2.2.2 Coherence
+##### 2.2.2 Coherence
 
-Figure 2.6, using the An Post Geo-Directory3 and accessibility software, shows the residential units within 700 metres, point-topoint distance, of the same neighbourhood centre. 700 metres equates to just under 10 minutes' walk. It shows just how few houses in the immediate area have an acceptable PRD. All the green houses have a low PRD and therefore they have a direct route to Hartstown neighbourhood centre. The red houses have a high PRD which means they have an indirect route to the neighbourhood centre. However, the dark green houses still require a journey of over 700m to their local shops, so although they have a direct route it is still beyond what would be regarded as a desirable walking distance to local services.
+Figure 2.6, using the An Post Geo-Directory<sup>3</sup> and accessibility software, shows the residential units within 700 metres, point-topoint distance, of the same neighbourhood centre. 700 metres equates to just under 10 minutes' walk. It shows just how few houses in the immediate area have an acceptable PRD. All the green houses have a low PRD and therefore they have a direct route to Hartstown neighbourhood centre. The red houses have a high PRD which means they have an indirect route to the neighbourhood centre. However, the dark green houses still require a journey of over 700m to their local shops, so although they have a direct route it is still beyond what would be regarded as a desirable walking distance to local services.
 
 The approach to urban development in recent years may be regarded as somewhat incoherent in the following ways:
 
@@ -283,25 +280,25 @@ The approach to urban development in recent years may be regarded as somewhat in
 
 This type of development is typical of the expansion of Irish towns and cities that occurred in recent years. It has had the effect of dissuading people from walking and cycling, meaning the car has become the norm as a mode for even the shortest trips for the most basic purposes such as the local shop or school.
 
-###### 2.2.3 Directness
+##### 2.2.3 Directness
 
-By not providing for safe and direct linkages to local services, people have to walk or cycle along very circuitous routes adding distance and time to local trips. The relationship between the actual distance required to walk or cycle and the direct line distance is known as **Pedestrian**  **Route Directness** or PRD. The lowest possible value is 1.0, with 1.2 - 1.5 regarded as an acceptable standard internationally.
+By not providing for safe and direct linkages to local services, people have to walk or cycle along very circuitous routes adding distance and time to local trips. The relationship between the actual distance required to walk or cycle and the direct line distance is known as **Pedestrian Route Directness** or PRD. The lowest possible value is 1.0, with 1.2 - 1.5 regarded as an acceptable standard internationally.
 
 Figures 2.5 and 2.6 on the following pages, taken from work undertaken by Fingal County Council a number of years ago, show how PRD can be applied to Hartstown, Dublin. The Local Authority examined the journey from a housing estate to the local neighbourhood centre.
 
-3 GeoDirectory is a service, jointly established by An Post and Ordnance Survey Ireland, that provides a complete database of all of the buildings in the Republic of Ireland and their geolocation details. It holds records for 1.8 million properties.
+<sup>3</sup> GeoDirectory is a service, jointly established by An Post and Ordnance Survey Ireland, that provides a complete database of all of the buildings in the Republic of Ireland and their geolocation details. It holds records for 1.8 million properties.
 
 ![Figure 2.5: Pedestrian Route Directness in HartstownFigure 2.6: Housing Pedestrian Route Directness in Hartstown](assets/p019-f01.webp)
 ![](assets/p019-f02.webp)
 
-###### 2.2.4 Attractiveness
+##### 2.2.4 Attractiveness
 
 - ` Are there obstructions to pedestrian and cyclist movement? and
 - ` Is the surface of a high quality and continuous?
 
 The attractiveness of a route is linked in some ways to the safety aspect outlined above. Certain elements of the nature of a walking and cycling environment may either attract or deter a potential user. In many parts of urban Ireland, the following have been a feature:
 
-###### 2.2.6 Informal Solutions
+##### 2.2.6 Informal Solutions
 
 Allied to the poor quality of service and a general absence of permeability, another aspect of this legacy is the creation of ad-hoc informal links and solutions to overcoming severance by the general public. This is common throughout urban areas and gives planners and urban designers ready-made clues as to the desire lines that should be satisfied through interventions. The images below show this common urban phenomenon clearly:
 
@@ -318,7 +315,7 @@ While Figure 2.4 on page 15 may also be related to this point, in that it shows 
 
 ![](assets/p020-f02.webp)
 
-###### 2.2.5 Comfort
+##### 2.2.5 Comfort
 
 Comfort is the final aspect of the pedestrian and cycling environment worth considering and while it is related back to the previous points, it may also refer to the following further considerations;
 
@@ -350,7 +347,7 @@ This legacy of poor planning of transport linkages and general permeability in s
 
 This section sets out the guiding principles for maintaining and providing permeability in existing urban and suburban areas, with the objective of overcoming the transport deficiencies associated with the legacy of development in recent years outlined above.
 
-As referred to earlier, the critical concept which runs as a common thread throughout this document is that of filtered permeability. This can be defined as the provision of a competitive advantage to walking and cycling by creating or maintaining linkages for these modes in the absence of links for motorised transport. In other words, for any trip in a builtup environment, it should be most direct by walking and cycling, but not necessarily by car. This encourages people to walk and cycle as it minimises the distance and time taken to travel by these modes relative to the car.
+As referred to earlier, the critical concept which runs as a common thread throughout this document is that of filtered permeability. This can be defined as the provision of a competitive advantage to walking and cycling by creating or maintaining linkages for these modes in the absence of links for motorised transport. In other words, for any trip in a built-up environment, it should be most direct by walking and cycling, but not necessarily by car. This encourages people to walk and cycle as it minimises the distance and time taken to travel by these modes relative to the car.
 
 There are a number of existing guidelines and policy documents which aim to enhance the layout and design of urban areas. These include the following:
 
@@ -496,7 +493,7 @@ A single closure may not appear to have these impacts but the cumulative effects
 
 In the same manner, overgrowth is a deterrent to users. Vegetation can hide the link from public view, cause darkness and provide cover for antisocial behaviour to go undetected. A person entering a laneway, for example, who cannot see into the space, may be deterred as they do not know what or who is in there. The removal of overgrowth which does this, or its reduction to beneath eye level, should be considered in all instances.
 
-##### 4.3 Alternative Approach
+#### 4.3 Alternative Approach
 
 Allied to the provision of lighting and removal of overgrowth, the widening of the entrances to the link, if the link is a laneway, helps with visibility and passive supervision, as more passers-by will be able to see into the link, deterring anti-social behaviour.
 
@@ -512,7 +509,7 @@ In extreme cases, CCTV may also be considered as a measure to promote a link as 
 - ` Upgrade of existing surface materials; and
 - ` Action against littering and dumping.
 
-The overarching measure, however, relates to community engagement and the type of "buyin" referred to in Section 6.1.4. The advantages of permeability must be placed to the fore in any consultations in advance of a link closure. These may be described as follows:
+The overarching measure, however, relates to community engagement and the type of "buy-in" referred to in Section 6.1.4. The advantages of permeability must be placed to the fore in any consultations in advance of a link closure. These may be described as follows:
 
 - ` Access to local services will remain easier for those without cars, helping to overcome a key element of social exclusion;
 - ` Those with access to cars may be more likely to walk and cycle if a link is maintained and enhanced;
@@ -537,7 +534,7 @@ If the community supports a link and sees the benefits of its maintenance, the u
 
 This guide sets out each step in the process of implementing permeability schemes in existing urban areas, under the following headings, elaborated upon below:
 
-Part II of this document comprises a step-bystep guide devised in partnership between AECOM and South Dublin County Council for the implementation of permeability schemes. This approach is complemented by a toolkit set out in the appendix. While the NTA has incorporated this approach into this guidance, it should be regarded as one of a number of ways in which to assess a scheme. There are alternative approaches, particularly in the area of GIS analysis and the NTA will collaborate with implementing agencies in order to devise the most appropriate method of analysis for a particular project.
+Part II of this document comprises a step-by-step guide devised in partnership between AECOM and South Dublin County Council for the implementation of permeability schemes. This approach is complemented by a toolkit set out in the appendix. While the NTA has incorporated this approach into this guidance, it should be regarded as one of a number of ways in which to assess a scheme. There are alternative approaches, particularly in the area of GIS analysis and the NTA will collaborate with implementing agencies in order to devise the most appropriate method of analysis for a particular project.
 
 - ` Scheme Identification
 - ` Scheme Appraisal
@@ -665,7 +662,7 @@ Table 7.1: Key Assessment Metrics
 
 | Source | Metric | Description |
 | --- | --- | --- |
-| GIS Analysis | Catchment Size | Calculation of the number of people within 800m (approximately a 10 minute walk) of the scheme through the road and path network | | |
+| GIS Analysis | Catchment Size | Calculation of the number of people within 800m (approximately a 10 minute walk) of the scheme through the road and path network |
 |  |  | Measurement of how the catchment network performs against its theoretical maximum by comparing crow flies and through the network catchment population sizes. |
 |  |  | The number of households / people who will benefit from the construction of the link in accessing local services. |
 |  | Walking and Cycling Journey Time Savings | The journey time savings to the most popular local destinations as a result of the scheme are calculated. (Aim to establish 5 key destinations for each project) |
@@ -759,7 +756,7 @@ For further information see 'REACHING OUT: Guidelines on Consultation for Public
 
 #### 9.4.1 Quantitative and Qualitative Surveys
 
-Quantitative consultation techniques can be used where there is a requirement in quantifying the numbers of people who have a particular view or opinion. The most common costeffective methods are postal surveys, leaflet drops and face- to-face interviews. These are useful for obtaining factual information but they are not as effective for understanding issues in depth. Quantitative methods are useful for gaining an overall view of residents reactions to a scheme. The reliability of the information from sample surveys is dependent on the use of a good sampling method to ensure that the survey respondents are representative of the wider target community.
+Quantitative consultation techniques can be used where there is a requirement in quantifying the numbers of people who have a particular view or opinion. The most common cost-effective methods are postal surveys, leaflet drops and face- to-face interviews. These are useful for obtaining factual information but they are not as effective for understanding issues in depth. Quantitative methods are useful for gaining an overall view of residents reactions to a scheme. The reliability of the information from sample surveys is dependent on the use of a good sampling method to ensure that the survey respondents are representative of the wider target community.
 
 It is important that local residents are consulted directly to allow individual opinions to be expressed, but this should not be limited to just those residents in the streets and roads directly affected. Those living within a certain radius, e.g. 500m, or those living in areas which will benefit from the scheme, should also be consulted.
 
@@ -775,11 +772,11 @@ Designing a consultation exercise that incorporates both quantitative and qualit
 
 Informing consultees of other opportunities that may be available to influence the decision is also useful; for example, the scheme may be the subject of a Part 8 planning process during which statutory consultation will be undertaken.
 
-##### 9.4 Consultation techniques
+#### 9.4 Consultation techniques
 
 Several consultation techniques are available. There are various techniques available to consult and involve stakeholders, which also contributes to a range of responses. As such, it is best to consider a variety of techniques - time, resources and skills permitting.
 
-4 http://www.taoiseach.ie/eng/Publications/Publications\_Archive/ Publications\_2011/Reaching\_Out\_-\_Guidelines\_on\_Consultation\_ for\_Public\_Sector\_Bodies.doc
+<sup>4</sup> http://www.taoiseach.ie/eng/Publications/Publications\_Archive/ Publications\_2011/Reaching\_Out\_-\_Guidelines\_on\_Consultation\_ for\_Public\_Sector\_Bodies.doc
 
 #### Case Study: Consultation Approach: Dargle Wood, Knocklyon
 
@@ -801,11 +798,11 @@ A number of 'Door to Door' meetings and on-site meetings with residents in the a
 
 representative as they initially claim and often information provided is not statistically robust. These meetings also tend to focus on specific local issues, rather than the general principles of the project. For these reasons, meetings with community organisations are a useful way of collecting views, but are best not used in isolation.
 
-###### 9.4.2 Face to Face Meetings
+##### 9.4.2 Face to Face Meetings
 
 Face to face meetings can be a useful way of obtaining the views of organisations that represent groups within the wider community; they can also be useful in providing residents with a 'face' for the organisation. These meetings can be a relatively rapid way of gathering viewpoints, but it is important to note that community organisations may not be as
 
-###### 9.4.3 Public Meetings
+##### 9.4.3 Public Meetings
 
 The following bullet points outline a typical public consultation strategy for a scheme:
 
@@ -832,14 +829,14 @@ Figure 9.1: Stages of Consultation
 - ` Statutory Public submissions (Part 8); and
 - ` Full Council vote on Part 8 proposal
 
-##### 9.6 Review and evaluate consultation
+#### 9.6 Review and evaluate consultation
 
 Prior to proceeding to detailed design, the project team and key stakeholders should carry out a review of the implications of the public consultation process. The key issues raised during the consultation stage and proposed design amendments are evaluated. In general, the status of the project can be categorised as one of the following:
 
-- **1.** **Status:** Requires minor design amendments **Action:** Proceed to detailed design and construction
-- **2.** **Status:** Significant issues raised in public consultation and/or material amendments to the preliminary design adopted **Action:** Assess the amended project using PAT (or similar)
+- **1. Status:** Requires minor design amendments **Action:** Proceed to detailed design and construction
+- **2. Status:** Significant issues raised in public consultation and/or material amendments to the preliminary design adopted **Action:** Assess the amended project using PAT (or similar)
 
-Scheme phasing, management procedures and further consultation can be incorporated to mitigate issues raised. A commitment to a postimplementation review may be beneficial with the understanding that any issues that arise will be investigated and addressed. Following the assessment of the revised scheme, the Local Authority, key stakeholders and the funding authority (if applicable) evaluate the next step for the scheme.
+Scheme phasing, management procedures and further consultation can be incorporated to mitigate issues raised. A commitment to a post-implementation review may be beneficial with the understanding that any issues that arise will be investigated and addressed. Following the assessment of the revised scheme, the Local Authority, key stakeholders and the funding authority (if applicable) evaluate the next step for the scheme.
 
 Significant amendments to the preliminary design and/or insurmountable issues may result in increased costs and reduced benefits and it may be recommended not to proceed to detailed design or construction
 
@@ -849,7 +846,7 @@ Significant amendments to the preliminary design and/or insurmountable issues ma
 
 ![](assets/p046-f02.webp)
 
-###### 10.1 Identifying Good Design
+#### 10.1 Identifying Good Design
 
 ` Best Practice Urban Design Manual (2009).
 
@@ -869,7 +866,7 @@ should be read in conjunction with Chapter 3 in Part I.
 
 personal security by maximising provision of informal surveillance and ensuring long sight lines are present where possible.
 
-###### 10.1.1 Directness
+##### 10.1.1 Directness
 
 Lighting can also help to improve personal security. In South Dublin 'white light' has been an important feature of permeability schemes. This type of light mimics day-light and is particularly good for facilitating facial recognition and distance viewing. With white light it is possible to see further and distinguish people sooner during hours of darkness. As such, it is considered to be safer than more traditional forms of street lighting. The lighting used is also energy-efficient with integrated dynamic dimming and lamps which allow light to be focused on the proposed route, rather than dispersing over a wider area. As many permeability projects are through open space areas this is particularly important to contribute towards reducing light pollution and the 'dark skies' initiative, and also decreases impacts on fauna in the area. As these routes are direct routes from homes to popular destinations, once they are surfaced and adequately lit with long sightlines and / or pedestrian surveillance, they tend to be well used. To date, it has been the experience in South Dublin County Council that where shortcuts existed and anti-social behaviour was reported, that the formalising of the routes, encouraging usage of the route caused a decrease in anti-social behaviour as the increased usage and passive surveillance dispersed anti-social gatherings.
 
@@ -881,11 +878,11 @@ Scheme design should also consider the impact of obstructions along the route. T
 
 Other factors, such as graffiti, vandalism and evidence of neglect can also influence perceptions of personal security for users and residents; therefore, aesthetic improvements in addition to the provision of paths should be considered as part of final designs. Resolving such issues can have a big impact on improving the visual appeal of the area and making the route more appealing to users.
 
-###### 10.1.2 Personal Security
+##### 10.1.2 Personal Security
 
 Personal Security is another concern and can be the key factor in discouraging some users from current informal routes. Residents often perceive that opening up new pedestrian routes can affect their personal security; opening areas up to antisocial behaviour and crime.
 
-###### 10.1.3 Legibility
+##### 10.1.3 Legibility
 
 A number of factors can influence the personal security of routes; formal surveillance, such as CCTV or informal surveillance or such as being overlooked by properties. CCTV may not always be a cost-effective proposition, therefore, designs should seek to increase perceived
 
@@ -893,19 +890,19 @@ Legibility is the ease with which potential users can understand and navigate th
 
 the way and continuity of surface material. Continuity of surface material should be incorporated into all scheme designs. Consideration should also be given to including signage where high levels of use are anticipated and particularly where the route provides direct access to nearby destinations or the wider walking and cycling network.
 
-###### 10.1.6 Road Safety
+##### 10.1.6 Road Safety
 
 Permeability schemes typically provide more direct connections between trafficked streets for use by both pedestrians and cyclists. If sufficient consideration is not given to safety issues these schemes have the potential to cause conflicts between these different transport modes; therefore, consideration of safety issues should form a significant element of the detailed design stage. Where significant numbers of pedestrians will be required to cross busy roads to access a permeability scheme it will be necessary to give consideration to providing suitable pedestrian crossings with appropriate signals. It is also important that the proposed scheme design does not increase the potential for accidents between pedestrians and cyclists and does not cause undue delay to users.
 
-###### 10.1.4 Quality of Environment
+##### 10.1.4 Quality of Environment
 
 The quality of the environment affects all aspects of scheme design and can influence universal accessibility, personal security, legibility, safety and usage levels. Where possible; schemes should be designed so that path gradients are not too steep, although in practice this may be a compromise with providing suitable levels of directness. Where possible a route should aim to give the area it travels through a sense of place (being a destination in its own right). At the very least it should avoid detracting from an area which already achieves this. The use of suitable high quality materials and soft landscaping can assist in maximising the environmental quality of a permeability scheme.
 
-###### 10.1.7 Addressing Public Concerns
+##### 10.1.7 Addressing Public Concerns
 
 Residents may have concerns, particularly where a permeability scheme will open up access to areas where antisocial behaviour is perceived to occur. In many cases, generic designs will not be sufficient to alleviate these concerns. Through consultation with residents about their specific concerns and through a rigorous design process, as described above, it is possible to address these concerns which primarily relate to personal security issues. Examples of completed schemes from South Dublin as outlined below have shown that areas where antisocial behaviour was a problem prior to implementation of a scheme, the area can be transformed as a result of the scheme. It is important to note the existing environment and existing issues and emphasise the improvement potential of the scheme.
 
-###### 10.1.5 Maintenance
+##### 10.1.5 Maintenance
 
 Maintenance is an important consideration and the need for ongoing maintenance is often not sufficiently considered at scheme design stage. Poor maintenance has a negative impact on the quality of the environment and can also affect whether people perceive a route as safe and secure. This can ultimately affect whether people continue to use a route. If a scheme is to be implemented it is important that the ongoing maintenance costs are factored into the cost equation from the outset. Additionally it is also worth considering at the design stage whether – through careful design and selection of durable materials – the ongoing maintenance requirements of a scheme can be reduced. This could be through, for example selecting soft landscaping which requires limited maintenance or choosing materials with anti-graffiti coatings, or surfaces that are easily repaired.
 
@@ -915,9 +912,9 @@ The proposals for the permeability link at Knocklyon through Dargle Wood open sp
 
 The following text provided by a local resident and member of the Residents Association Committee discusses views amongst residents before implementation of the Dargle Wood Scheme:
 
-*'This green space has a long history of antisocial behaviour… drugs, alcohol abuse, loitering*  *motorbiking etc.*
+*'This green space has a long history of antisocial behaviour… drugs, alcohol abuse, loitering motorbiking etc.*
 
-*Residents thought that making the area more accessible and providing public lighting would*  *worsen these problems and they opposed the project on these grounds. Negotiations (with the*  *council) focussed on what could be done as part of the project to improve the living conditions*  *and environment of those residents directly affected by it.'*
+*Residents thought that making the area more accessible and providing public lighting would worsen these problems and they opposed the project on these grounds. Negotiations (with the council) focussed on what could be done as part of the project to improve the living conditions and environment of those residents directly affected by it.'*
 
 ##### Project Design Summary
 
@@ -937,7 +934,7 @@ These included the following;
 
 The below text provided by the same local resident indicates how residents views have changed as a result of the modified scheme.
 
-*'Residents' fears and concerns of a worsening antisocial behaviour situation has not materialised*  *to date and the amended project carried out has so far brought improvements that can be built*  *upon...the putting in place of the review process post project (evaluation) has also helped to*  *assuage residents' concerns in the event that adjustments may be required'.*
+*'Residents' fears and concerns of a worsening antisocial behaviour situation has not materialised to date and the amended project carried out has so far brought improvements that can be built upon...the putting in place of the review process post project (evaluation) has also helped to assuage residents' concerns in the event that adjustments may be required'.*
 
 ![](assets/p050-f01.webp)
 
@@ -974,7 +971,7 @@ changed significantly from that assessed prior to implementation. If the scheme 
 
 The above evaluation techniques may highlight issues with a scheme in terms of how people are using (or choosing not to use) the scheme or identify ways of further maximising scheme benefits. Where solutions are identified and considered viable and affordable further modifications to the scheme should be implemented.
 
-The main element of the evaluation consists of completing the post-implementation onsite audit. This audit is the same as the preimplementation audit, but includes additional questions relating to the path width and quality and durability of materials for any new infrastructure. To maintain as much consistency as possible it is preferable if the same person who completed the previous audit also completes the post implementation audit. Comparison of the pre and post implementation site audits provides an indication of the benefits achieved by the scheme. These can be compared to the predicted benefits and the reasons for any discrepancies should be considered to identify lessons for the future schemes and scheme design.
+The main element of the evaluation consists of completing the post-implementation on-site audit. This audit is the same as the pre-implementation audit, but includes additional questions relating to the path width and quality and durability of materials for any new infrastructure. To maintain as much consistency as possible it is preferable if the same person who completed the previous audit also completes the post implementation audit. Comparison of the pre and post implementation site audits provides an indication of the benefits achieved by the scheme. These can be compared to the predicted benefits and the reasons for any discrepancies should be considered to identify lessons for the future schemes and scheme design.
 
 Examples of ways SDCC has sought to maximise the usage of routes include:
 
@@ -1002,7 +999,7 @@ An official opening of the Dargle Wood was held on the 21st of September 2012 at
 
 Following the implementation of the Dargle Wood scheme the lines of communication developed at the consultation stage between local residents, the community Gardai and SDCC were maintained. A post construction survey was carried out on the route both to see what usage was occurring along the route and also to assess whether the projected value of the route was being realised. Valuable survey feedback was also received from a local school (See quote below):
 
-*"Did you know? 18% of our pupils use Dargle Wood to get to St. Colmcilles SNS. That's 124 out of*  *676 pupils*"
+*"Did you know? 18% of our pupils use Dargle Wood to get to St. Colmcilles SNS. That's 124 out of 676 pupils*"
 
 Survey results indicated that the route was extremely popular with school goers in particular. Following this feedback the Council applied to the National Transport Authority and received funding to install two Toucan crossings at either side of the route, one at Knocklyon Road and one on Templeroan Road. These were installed towards the end of 2012 and further enhanced the route making it safer and more attractive to vulnerable users in particular.
 
@@ -1020,7 +1017,7 @@ guidelines
 
 Permeability schemes of this nature are a relatively new concept in Ireland. This document provides an initial summary of the current best practice approach to identifying, assessing and implementing these types of schemes based primarily upon experience and scheme examples from South Dublin County Council. As this guidance is used by different authorities in Ireland and as further schemes are implemented and evaluated, additional examples of good practice and relevant experiences may be added to these guidelines, which are intended as a 'living document', with regular updates helping to ensure it remains useful and relevant.
 
-###### 11.5 Working groups and frequency
+#### 11.5 Working groups and frequency
 
 It is recommended that those involved in the implementation of permeability schemes across Ireland form a working group to discuss the effectiveness and limitations of schemes, to allow dissemination of further examples of best practice and to provide mutual support. It is initially recommended that these groups meet at six monthly intervals to allow time between meetings for recommendations from previous meetings to be implemented.
 
@@ -1028,11 +1025,11 @@ It is recommended that those involved in the implementation of permeability sche
 
 Audit processes are discussed individually in the following pages, before outlining how these two elements can be combined to form an overall assessment of scheme benefits.
 
-###### A.1 Permeability Assessment Toolkit (PAT)
+##### A.1 Permeability Assessment Toolkit (PAT)
 
 Once potential permeability schemes have been identified the Permeability Assessment Toolkit (PAT) designed by AECOM on behalf of South Dublin County Council provides an example of a logical and consistent methodology for assessing the schemes taking account of a number of different characteristics of the scheme, including:
 
-###### Case Study: Dargle Wood, Knocklyon, Rathfarnham
+##### Case Study: Dargle Wood, Knocklyon, Rathfarnham
 
 To illustrate the Permeability Assessment Toolkit (PAT), the results from the scheme at Dargle Wood are presented for each step of the analysis to demonstrate the nature of the outputs provided for the scheme.
 
@@ -1041,7 +1038,7 @@ To illustrate the Permeability Assessment Toolkit (PAT), the results from the sc
 - ` The quality, safety and security of the existing environment and the likely benefits of the scheme; and
 - ` Current levels of walking and cycling in the area.
 
-###### A.2 GIS Analysis
+##### A.2 GIS Analysis
 
 To enable assessment of the permeability schemes, a GIS pedestrian network model is built to allow routing analysis to be undertaken. There are a number of packages available, but as part of the development of PAT, AECOM used the ArcGIS software alongside the Network Analyst extension for the South Dublin County Council examples. A digital roads and paths layer, such as the OpenStreet Map data is brought into the software and built into a navigable pedestrian network. The proposed schemes are then manually coded into this network following the alignments indicated in initial designs. The locations of key destinations, such as Schools, Shopping Centres, Parks, Business Parks and Healthcare facilities, which residents might wish to access, are then included.
 
@@ -1068,7 +1065,7 @@ In addition to 'crow flies' catchment areas tools such as ArcGIS Network Analyst
 
 Figure 7.1 shows an example of this type of catchment mapping for the Dargle Wood Scheme. Here the blue and red ovals show the theoretical 'crow flies' 400m and 800m catchments of the scheme. The blue and red filled shapes show the 400m and 800m catchments for journeys through the road and path network.
 
-###### A.2.1 Catchment Analysis
+##### A.2.1 Catchment Analysis
 
 To establish the number of people who could potentially benefit from a scheme, buffers are created around the area of proposed schemes at 400m and 800m intervals to represent a likely 'crow flies' catchment on foot or by bike.
 
@@ -1105,7 +1102,6 @@ The table below shows these key statistics for the catchment areas identified fo
 | Households with No Car (South Dublin = 14%) |  | 70 | (5%) |
 | Destinations (by community need) |  |  |  |
 | 1 | School |  |  |
-|  |  |  |  |
 
 2 School Complex
 
@@ -1113,9 +1109,9 @@ The table below shows these key statistics for the catchment areas identified fo
 
 4 Bus stop (West) 5 Bus stop (East)
 
-###### Case Study: Journey time statistics: Dargle Wood, Knocklyon
+##### Case Study: Journey time statistics: Dargle Wood, Knocklyon
 
-###### A.2.2 Access to Key Destinations
+##### A.2.2 Access to Key Destinations
 
 The demographic information discussed above is useful in helping to understand the character of an area and aids the identification of destinations which may be important to the local population considering the local demographic patterns identified. For example, an area with a high number of primary school aged children may consider access to primary schools important; an area with an ageing population may consider access to community centres or health facilities particularly important. All services should be linked to residential areas as a principle as set out in Section 3.
 
@@ -1125,11 +1121,11 @@ Following the identification of the key destinations in the catchment area, the 
 
 The difference between these two sets of journey times provides an estimate of the likely 'journey time benefits' of the scheme. In the calculation of the overall benefits of the scheme, the average journey time benefit for all of the destinations is used to provide a 'journey time benefit' score as part of the wider assessment of benefits.
 
-##### **Permeability** **Assessment** **Toolkit**
+##### Permeability Assessment Toolkit
 
-###### Quantitative Assessment
+##### Quantitative Assessment
 
-###### Scheme Details
+##### Scheme Details
 
 | Scheme ID and Name: DW |  | Shared route at Dargle Wood, Knocklyon |
 | --- | --- | --- |
@@ -1137,7 +1133,7 @@ The difference between these two sets of journey times provides an estimate of t
 | Scheme Cost | € - |  |
 | Scheme Length | 349.59m |  |
 
-###### Destinations (by community need)
+##### Destinations (by community need)
 
 - 1 School
 - 2 School Complex
@@ -1145,7 +1141,7 @@ The difference between these two sets of journey times provides an estimate of t
 - 4 Bus stop (West)
 - 5 Bus stop (East)
 
-###### Calculated Walking and Cycling Distances (and times) to Key Destinations
+##### Calculated Walking and Cycling Distances (and times) to Key Destinations
 
 |  | Prior Conditions |  |  | Anticipated Impact |  | Time Saving | |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1156,7 +1152,7 @@ The difference between these two sets of journey times provides an estimate of t
 | Bus stop (West) | 709.4 | 2.7 | 8.9 | 317.2 | 1.2 | 4.0 | 1.5 | 4.9 |
 | Bus stop (East) | 1,103.2 | 4.1 | 13.8 | 830.8 | 3.1 | 10.4 | 1.0 | 3.4 |
 
-###### A.3 On Site Audit
+##### A.3 On Site Audit
 
 Further analysis of the type set out in Section 1.2 of this document could then be carried out in order to assess the impact of the scheme on the number of residential units within walking distance before and after implementation. In the Knocklyon case, before the link was developed, 1,699 units were within a kilometre of the local centre by walking. After the link opened there were 2,089. Taking average household size in this area from the 2011 Census of 2.9, this equates to more than 1,100 extra potential customers for the shops and services at this location now living within walking distance. The link has had a similar impact on the numbers within cycling distance. This is a very important measure in the assessment of a proposed link in terms of local economic well-being.
 
@@ -1180,43 +1176,19 @@ Figure 7.2: Example of a Site Audit form for Dargle Wood, Knocklyon
 
 |  |  |  |
 | --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 |  |  | What type of |
-|  |  |  |
 |  |  | scheme is it? |
-|  |  |  |
-|  |  |  |
 |  |  | How direct and obstruction |
 |  |  | free are any current routes? |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 |  |  | How secure does |
-|  |  |  |
 |  |  | the area feel? |
-|  |  |  |
-|  |  |  |
 |  |  | Is the current route |
 |  |  | legible to follow? |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 |  |  | How nice is the |
 |  |  | environment? |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 |  |  | How well maintained is the |
 |  |  | route and environment? |
-|  |  |  |
-|  |  |  |
 |  |  | How safe does it feel? |
-|  |  |  |
-|  |  |  |
 |  |  | How well used is it? |
 
 ![](assets/p060-f01.webp)
@@ -1256,9 +1228,6 @@ For the Dargle Wood scheme the audit results indicate that the scheme does overc
 | Background Noise | 3 | 3 | LOW 3 | MEDIUM 2 | HIGH 1 |  |
 | Perceived air quality | 3 | 3 | GOOD 3 | AVERAGE 2 | BAD 1 |  |
 | Maintenance |  |  |  |  |  |  |
-
-| Permeability Assessment Toolkit |  | Qualitative Assessment | | | | | |
-| --- | --- | --- | --- | --- | --- | --- | --- |
 | Cleanliness | 2 | 3 | GOOD 3 | AVERAGE 2 | BAD 1 |  |
 | Drainage - evidence of ponding? | 2 | 2 | GOOD 2 | BAD 1 |  |  |
 | Evidence of neglect - e.g poor maintenance | 2 | 2 | Y 1 | N 2 |  |  |
@@ -1287,10 +1256,10 @@ The table overleaf shows the overall assessment of the benefits of the Dargle Wo
 | Assessment Toolkit |  |  |  |  |  |  |  |
 | Scheme Details |  |  |  |  |  |  |  |
 | Scheme ID and Name: | DW Shared route at Dargle Wood, Knocklyon | | | | | | |
-| Scheme | Creation of new east/west pedestrian and cycle link through green space connecting to | | | | | | | |
-| Description existing pedestrian routes. | | | | | | | | |
+| Scheme | Creation of new east/west pedestrian and cycle link through green space connecting to | | | | | | |
+| Description existing pedestrian routes. | | | | | | | |
 | Catchment Size |  | SCORE: 5/10 | | | | | |
-| Population within 800m (through network) |  | 4,508 | | | | | | |
+| Population within 800m (through network) |  | 4,508 | | | | | |
 | Performance against theoretical maximum |  |  | 47% |  |  |  | 2 |
 | Socio - Demographic Profile of population within 800m of the scheme (through network) |  |  |  |  |  |  | SCORE: 8/15 |
 |  |  | Value |  | Percentage |  |  |  |
@@ -1318,7 +1287,7 @@ The table overleaf shows the overall assessment of the benefits of the Dargle Wo
 | Road safety | 5 | 5 | 0 |  |
 | Overall Qualitative Score | 58% | 88% | 29% | 29% |
 
-###### Contribution to Objectives (aligned to national and local policy objectives) **Text based upon interpretation of wider assessment** Encourage the use of walking and cycling for local trips; encouraging modal shift away from car use. This scheme would benefit a large catchment area of people with a relatively high propensity to walk and cycle. The likely journey time benefits of the scheme are moderately high. Provide safe and secure walking and cycling routes which have a positive impact upon the public realm. The area is already considered fairly safe and secure, with a relatively high quality environment, which will be improved by the scheme Provide routes which more directly serve key local education, employment, health, retail and community destinations. The scheme will provide more direct access to a local shopping centre, schools and bus stops. Provide more direct connections to the wider walking, cycling and public transport networks. The scheme would slightly improve access to bus routes on main distributor roads.
+##### Contribution to Objectives (aligned to national and local policy objectives) **Text based upon interpretation of wider assessment** Encourage the use of walking and cycling for local trips; encouraging modal shift away from car use. This scheme would benefit a large catchment area of people with a relatively high propensity to walk and cycle. The likely journey time benefits of the scheme are moderately high. Provide safe and secure walking and cycling routes which have a positive impact upon the public realm. The area is already considered fairly safe and secure, with a relatively high quality environment, which will be improved by the scheme Provide routes which more directly serve key local education, employment, health, retail and community destinations. The scheme will provide more direct access to a local shopping centre, schools and bus stops. Provide more direct connections to the wider walking, cycling and public transport networks. The scheme would slightly improve access to bus routes on main distributor roads.
 
 Appendix: Permeability Assessment Toolkit **64**
 

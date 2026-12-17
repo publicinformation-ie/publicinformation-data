@@ -14,7 +14,7 @@ Table 2.10: Dún Laoghaire Harbour Company overview
 | Profit after Interest and Tax (€'000) | 1,957 | 302 | -829 |
 | Employees | 60 | 40 | 28 |
 
-*\** *1998 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 1998 was the first full financial year as a commercial port company*
 
 Similar to Dún Laoghaire harbour, the location of the harbour close to Galway's city centre limits its potential for further expansion in terms of increasing trade. However, the inner harbour is an immensely attractive location for the development of marine tourism and leisure facilities, in particular a marina, as well as for urban redevelopment.
 
@@ -22,4 +22,4 @@ and corporate governance oversight of the Harbour Company from the Department to
 
 The Department will initiate discussions with the local authorities, the Harbour Company and other relevant stakeholders to determine the most suitable method of transfer, within the framework set out in section 2.7.7.
 
-While there is no Exchequer support available for these developments, National Ports Policy endorses the development proposals in respect of the inner harbour, as referred to in the *Regional Planning*  *Guidelines for the West Region 2010–2022* and the *Galway City Development Plan 2011–2017*, for marine tourism and leisure facilities as well as for urban redevelopment and regeneration. Furthermore, the Government notes the return of cruise tourist traffic to Galway harbour in 2012, and supports the company's efforts to develop this business.
+While there is no Exchequer support available for these developments, National Ports Policy endorses the development proposals in respect of the inner harbour, as referred to in the *Regional Planning Guidelines for the West Region 2010–2022* and the *Galway City Development Plan 2011–2017*, for marine tourism and leisure facilities as well as for urban redevelopment and regeneration. Furthermore, the Government notes the return of cruise tourist traffic to Galway harbour in 2012, and supports the company's efforts to develop this business.

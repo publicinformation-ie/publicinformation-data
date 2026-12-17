@@ -6,7 +6,7 @@ Cycle hangars are usually provided on-street within residential areas to provide
 
 A hangar is broadly similar in size to a standard parking space (dimensions vary by manufacturer) but the footprint is larger than a vehicle and may overhang the adjacent footway or carriageway, see Figure 6.10.
 
-## **Common Use**
+## Common Use
 
 Streets with terraced housing or houses in multiple occupation in older high-density residential areas.
 

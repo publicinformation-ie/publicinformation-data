@@ -8,9 +8,9 @@ The Dublin Region is the major load centre on the Irish electricity transmission
 
 The main energy networks serving the Region are electricity and gas. Having regard to projected population growth and economic growth in the Region it is important that the existing electricity and gas networks can be upgraded to provide appropriate capacity to facilitate development of the Region. Improving energy efficiency is vital in order to reduce energy consumption while improving economic growth. The roll-out of Smart Grids to support Smart Cities development is supported to advance this sector. Increased connectivity with other grids is also needed and projects such as the North South interconnector are of great importance for the Region. See relevant policy supports in relation to Smart technologies in Chapter 6 Economy and Employment and Chapter 7 Environment and Climate.
 
-## **CASE STUDY:**
+## CASE STUDY:
 
-## **CODEMA**
+## CODEMA
 
 Codema is Dublin's Energy Agency, providing advice and support for the four local authorities in the Dublin Region in ensuring their own sustainable energy use. Codema is also engaging with EU and SEAI funded energy programmes to promote innovation in the region. An increasingly important role is to increase energy awareness among citizens and energy stakeholders, thus providing a comprehensive local and regional service for energy and climate change.
 
@@ -18,13 +18,13 @@ The diversification of our energy production systems away from fossil fuels and 
 
 Examples of Codema's work include Climate Change action planning, district heating system planning, energy performance contracting, management of European projects, energy saving behavioural campaigns, and detailed energy reviews.
 
-## **Future Electricity and Gas Supply and Demand**
+## Future Electricity and Gas Supply and Demand
 
 Support for the development of a safe, secure and reliable supply of electricity and the development of enhanced electricity networks as well as new transmission infrastructure projects that might be brought forward in the lifetime of this plan under EirGrid's (2017) Grid Development Strategy will serve the existing and future needs of the Region and strengthen all-island energy infrastructure and interconnection capacity.
 
 ![](assets/p225-f01.webp)
 
-## **GUIDING PRINCIPLES**
+## GUIDING PRINCIPLES
 
 Local authority development plans shall facilitate the provision of energy networks in principle based on the following guiding principles and considerations:
 
@@ -44,9 +44,9 @@ Local authority development plans shall facilitate the provision of energy netwo
 
 The following Regional Policy Objectives are outlined to ensure the development of the energy networks in a safe and secure way to meet projected demand levels, to meet Government Policy, to ensure a long-term, sustainable and competitive energy future for Ireland and enable energy service providers to deliver their statutory function.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Energy Infrastructure**
+## Energy Infrastructure
 
 RPO 10.19: Support roll-out of the Smart Grids and Smart Cities Action Plan enabling new connections, grid balancing, energy management and micro grid development.
 

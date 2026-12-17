@@ -1,6 +1,6 @@
 # PW │Choosing the Pathways
 
-## **Key Heading: Unallocated Emissions Savings**
+## Key Heading: Unallocated Emissions Savings
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |

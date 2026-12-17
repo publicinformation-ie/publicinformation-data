@@ -14,11 +14,11 @@
 - 3. Single lane approach on side road should be used
 - 9. Ensure good intervisibility between all road users at the crossing point.
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
-## **KEY FEATURES**
+## KEY FEATURES
 
-## **KEY DIMENSIONS**
+## KEY DIMENSIONS
 
 ![](assets/p248-f02.webp)
 ![](assets/p248-f03.webp)

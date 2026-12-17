@@ -4,15 +4,15 @@
 
 The following specific sectors- as labour intensive economic activities - are of particular importance to the Region, given their sensitivity for job creation, maintenance and sustainability.
 
-## **Retail**
+## Retail
 
 The retail sector is a significant employer and economic contributor in the Region. It also plays a key role in placemaking and creating attractive liveable environments. As a significant attractor it enables the provision of strong mixed-use commercial cores throughout the network of city, towns and villages in the Region and can play a key role in the regeneration of areas.
 
 The Retail Planning Guidelines for Planning Authorities 2012 are designed to ensure retail development is plan-led, to promote city centre vitality through the sequential approach to development, enable good quality development in appropriate locations, facilitate a modal shift; all to deliver quality urban design outcomes.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Retail Strategies and Retail Planning Guidelines**
+## Retail Strategies and Retail Planning Guidelines
 
 RPO 6.10: EMRA will support the preparation of a Retail Strategy / Strategies for the Region in accordance with the Retail Planning Guidelines for Planning Authorities 2012, or any subsequent update, to update the retail hierarchy and apply floorspace requirements for the Region.
 
@@ -60,9 +60,9 @@ The concepts of vitality and viability are central to maintaining and enhancing 
 
 The Framework for Town Centre Renewal (Retail Consultation Forum, 2017) sets out an action plan for Town Centre renewal which has the potential to support viable and sustainable towns and villages that meet the long-term needs of our society, economy and environment. Refer to Chapter 9 Quality of Life for additional policies in relation to placemaking.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Town Centre Renewal**
+## Town Centre Renewal
 
 RPO 6.12: Local authorities shall include objectives in development plans and local area plans supporting emphasis on placemaking for town centres, for example through inclusion of a Placemaking Strategy for towns and implementation of Town Centre Renewal Plans.
 
@@ -70,9 +70,9 @@ RPO 6.13: Local authorities shall support the preparation of Design Guidelines t
 
 RPO 6.14: EMRA will support the use of targeted financial incentives to re-establish the dominant role of town centres provided for in planning policy to encourage a greater take up of town centre development opportunities for retail, residential, commercial, and leisure uses.
 
-## **Tourism**
+## Tourism
 
-## **Natural and Cultural Tourism Assets**
+## Natural and Cultural Tourism Assets
 
 A safe, clean environment, scenic landscapes and rich heritage contribute greatly to our cultural identity and quality of life, and are key attractions for overseas visitors to the island of Ireland. The Government's Tourism Policy Statement People, Place and Policy Growing Tourism to 2025 sets the Government's primary objectives for tourism i.e. to increase overseas visitors and revenue and the associated employment whilst protecting our natural, built and cultural assets. The 'Action Plan for Rural Development Realising our Rural Potential' highlights the potential of activity tourism to contribute to economic growth in rural areas.
 
@@ -96,9 +96,9 @@ Fáilte Ireland has identified that our landscape and heritage are the key drive
 
 Three of the four Fáilte Ireland's regional tourism brands are based in the Region: Dublin- Surprising by Nature, Ireland's Ancient East and Ireland's Hidden Heartlands. Their research has identified niche areas such as food, heritage and cycling tourism which can be built into unique tourism product offerings for each of their regional tourism brands.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Natural and Cultural Tourism Assets**
+## Natural and Cultural Tourism Assets
 
 RPO 6.15: Support the preparation and implementation of Visitor Experience Development Plans within the Region to underpin the overarching regional tourism brands and to deliver greater tourism benefits and to promote the natural and cultural assets of the Region
 
@@ -108,17 +108,17 @@ RPO 6.16: Support working with relevant landowners and recreational/ tourism age
 
 RPO 6.17: Support the maintenance of, and enhanced access to state and semi-state lands such as National Parks, Forest Parks, Waterways, etc., together with Monuments and Historic Properties, for recreation and tourism purposes. Access should be planned and managed in a sustainable manner that protects environmental sensitivities, ecological corridors, and the ability of local infrastructure to support increased tourism.
 
-## **CASE STUDY:**
+## CASE STUDY:
 
-## **Lough Boora Discovery Park**
+## Lough Boora Discovery Park
 
 RPO 6.18: Support the preparation and implementation of local authority tourism strategies and diaspora strategies. All tourism strategies and plans should include clear monitoring protocols to monitor the ongoing effect of tourism on sensitive features with particular focus on natural and built heritage assets.
 
 ![](assets/p139-f01.webp)
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Tourism**
+## Tourism
 
 RPO 6.19: Support the local strategies that are already in place to link the River Shannon Blueway, The Royal and Grand Canal Greenways and the proposed Barrow Blueway right across the Midlands, incorporating the towns of Longford, Athlone, Mullingar, Tullamore and Portarlington.
 
@@ -128,7 +128,7 @@ RPO 6.20: Support Offaly County Council, Bord na Móna and Coillte in the develo
 
 Lough Boora, which once supplied over a million tonnes of peat every year, is now a sanctuary for wildlife, with a visitor centre and 24 land sculptures, inspired by the area's industrial heritage. It is also a prime outdoor recreation attraction with an extensive network of off road walkways and cycle paths, including the Mesolithic Route, one of the most important historic sites in Ireland. Lough Boora now attracts over 100,000 visitors a year.
 
-## **Investing in the Tourism Product**
+## Investing in the Tourism Product
 
 There needs to be a recognition that investment is needed in the assets themselves in terms of ensuring their sustainability and ability to support a growing tourism industry. Adequate recognition of the value of investing in heritage conservation will reduce the potential conflict with loss of authenticity and appreciation of a place, tourism provision and more informed planning decisions. Investing in heritage in terms of placemaking will benefit not just tourism but the local citizen.
 
@@ -150,13 +150,13 @@ To come to an area, visitors need reassurance that there will be enough attracti
 
 ## REGIONAL POLICY OBJECTIVE:
 
-## **Identification of Destination Towns**
+## Identification of Destination Towns
 
 RPO 6.21: EMRA will work with local authorities and Fáilte Ireland to identify destination towns within the Region for the prioritisation of investment and supports to drive tourism growth in the Region, to spread the benefit of tourism throughout the Region and to encourage the increase of tourism product development.
 
 ![](assets/p140-f01.webp)
 
-## **Marine**
+## Marine
 
 ## Agriculture
 
@@ -168,28 +168,28 @@ Marine resources provide many non-commercial benefits too, for example amenity, 
 
 Agricultural production, sustainability, food security and health are closely linked and there is a growing recognition on the value of agricultural land, particularly in areas that are experiencing strong urbanisation pressures. There is a need to ensure both the protection of the agriculture industry and the rural landscape that supports it. This includes recognising the value of horticultural land, protecting the resource productivity of agricultural land and addressing development pressures and the potential impact that Brexit will have on agriculture and food exports throughout the region.
 
-## **REGIONAL POLICY OBJECTIVE:**
+## REGIONAL POLICY OBJECTIVE:
 
-## **Marine Economy**
+## Marine Economy
 
 RPO 6.22: EMRA support the preparation of the Marine Spatial Plan (MSP) to ensure alignment, and consistency between land use and ocean based planning, and to ensure co-ordination which supports the protection of the marine environment and the growth of the Marine economy.
 
 Agriculture is both highly exposed to and is a significant contributor of Climate Change, accounting for over a third of all national emissions. Current quantity and export driven Irish agriculture targets are set out in Food Harvest 2020 and Food Wise 2025. There is a need to align our climate targets and the future proofing of the agricultural economy and to establish sustainable farming practices and production methods. The Smart Farming programme promotes the adoption of resource efficiency measures that demonstrate both cost savings and environmental benefits.
 
-## **Low Carbon Economy and Circular Economy**
+## Low Carbon Economy and Circular Economy
 
 An acceleration of the transformation of our economic activities and the way we live towards a more sustainable setting is one of our main aspirations.
 
 Section 7.9, Climate Change, provides further detail on the approach the RSES adopts to transform our Region into a low carbon and circular Region. Nevertheless, there is an opportunity for the Region's enterprise and innovation ecosystem to explore sectoral opportunities in industries that employ green technologies and are in line with our National Adaptation Framework.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Agriculture**
+## Agriculture
 
 RPO 6.24: Support the Departments of Agriculture, Food and the Marine, and Communications, Climate Action and Environment to enhance the competitiveness of the agriculture sector with an urgent need for mitigation as well as real and effective and adaptation mechanisms for the long-term sustainability of the agri-sector.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Low Carbon and Circular Economy**
+## Low Carbon and Circular Economy
 
 RPO 6.23: Support enterprise development agencies and LEOs on the development of industries that create and employ green technologies and take measures to accelerate the transition towards a low carbon economy and circular economy.

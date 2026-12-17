@@ -1,8 +1,8 @@
 # Land Use, Land Use Change and Forestry
 
-### **7** **Land** **Use,** **Land** **Use** **Change** **and** **Forestry**
+## 7 Land Use, Land Use Change and Forestry
 
-Using current estimates, land uses have net emissions of c.5.6Mt CO2 eq in 2023, more than the emissions from residential buildings (5.3Mt CO2 eq). The Land Use, Land Use Change and Forestry (LULUCF) sector has been an emissions source in Ireland since 1990 and has a
+Using current estimates, land uses have net emissions of c.5.6Mt CO<sup>2</sup> eq in 2023, more than the emissions from residential buildings (5.3Mt CO<sup>2</sup> eq). The Land Use, Land Use Change and Forestry (LULUCF) sector has been an emissions source in Ireland since 1990 and has a
 
 ![Figure 16: Expected LULUCF Emissions](assets/p027-f01.webp)
 
@@ -25,7 +25,7 @@ In the EPA's CCIM report released this year, a large majority of people (91%) su
 ![](assets/p027-f03.webp)
 ![](assets/p028-f01.webp)
 
-## **Changing Our Land Use**
+## Changing Our Land Use
 
 ### Key Performance Indicators / 2030 Targets
 
@@ -83,13 +83,13 @@ No new high impact reportable actions for delivery this quarter
 
 ![](assets/p028-f08.webp)
 
-#### **LULUCF** **–** **Complete** **CAP23 legacy action**
+### LULUCF – Complete CAP23 legacy action
 
 **Did You Know?** Drained organic soils (including on agricultural grasslands) are a big emissions source in Ireland, while mineral soils can sequester and store carbon under the right conditions. Under RE/23/1, commitments were made to establish a National Agricultural Soil Carbon Observatory to better understand these dynamics. The Observatory aims to provide cutting-edge research facilities to better refine agricultural emission inventories and help to identify new mitigation measures to reduce greenhouse gas emissions from soils.
 
-**What's new****?** As of May 2024, 28 carbon measurement towers have been successfully installed on sites around the country. Data from all towers is manually collected monthly, and 14 towers are remotely reporting data to a Teagasc server every half-hour, with the aim of all towers reporting in data by the end of Q4. A data platform is in development to support the management of the data and to ensure standardisation of data processing. Additional staff and research projects have been appointed in Teagasc to support the operation of the Observatory and the overall objective to publish Irish specific soil carbon sequestration/emission factors by 2027.
+**What's new?** As of May 2024, 28 carbon measurement towers have been successfully installed on sites around the country. Data from all towers is manually collected monthly, and 14 towers are remotely reporting data to a Teagasc server every half-hour, with the aim of all towers reporting in data by the end of Q4. A data platform is in development to support the management of the data and to ensure standardisation of data processing. Additional staff and research projects have been appointed in Teagasc to support the operation of the Observatory and the overall objective to publish Irish specific soil carbon sequestration/emission factors by 2027.
 
-#### **LULUCF** **–** **Delayed CAP24 Action**
+### LULUCF – Delayed CAP24 Action
 
 **Did You Know?** Shared National Vision, Ireland's Forest Strategy published under CAP23 emphasised the role of trees in Ireland's economic and environmental future. Implementing this Strategy will result in increased forest cover nationally, with multifunctional and diverse forests delivering multiple benefits for climate, nature, wood production, people, communities, the economy and rural development. Under LU/24/1 in CAP24, a new communication plan for the Strategy was due for delivery to promote activity in the sector. While significant promotion of the new forestry programme and forest strategy is taking place, a revised communication plan was delayed and will be delivered in Q4 2024.
 

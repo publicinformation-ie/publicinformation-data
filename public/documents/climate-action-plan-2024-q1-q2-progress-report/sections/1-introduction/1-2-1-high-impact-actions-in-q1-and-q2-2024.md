@@ -2,7 +2,7 @@
 
 Examples of high impact actions completed and delayed in the first half of 2024 are in Tables 4 and 5. These include both new Q1 and Q2 actions from CAP24 and the legacy actions that rolled over from CAP23 for reporting this year. With significant potential for direct emissions reduction, example actions are further expanded upon in chapters throughout this progress report. Information on every reportable action is at Appendix 1.
 
-**Table 4** **Examples of high impact actions completed in Q1** **and Q2 2024**
+**Table 4 Examples of high impact actions completed in Q1 and Q2 2024**
 
 | Sector | Actions completed in Q1 and Q2 2024 |
 | --- | --- |
@@ -21,7 +21,7 @@ Examples of high impact actions completed and delayed in the first half of 2024 
 | Local Government | Adopt 31 Local Authority Climate Action Plans (new Q1) |
 | Adaptation | Develop a new National Adaptation Framework (new Q2) |
 
-**Table 5** **Examples of high impact actions delayed in** **Q1 and Q2** **2024**
+**Table 5 Examples of high impact actions delayed in Q1 and Q2 2024**
 
 | Sector | Actions delayed in Q1 and Q2 2024 |
 | --- | --- |

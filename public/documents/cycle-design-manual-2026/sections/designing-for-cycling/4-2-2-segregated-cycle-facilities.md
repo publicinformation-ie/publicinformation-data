@@ -19,15 +19,15 @@ The segregation can be continuous or intermittent (light segregation), with vary
 Links on residential streets with low traffic
 
 - should be legible to all road users. Access and egress arrangements, crossing locations, user priority, and interfaces/thresholds should be clearly identified and self-evident;
-- **»** **Pedestrian interactions**  interactions between pedestrians and cyclists should be minimised with each having their own space, to the greatest extent practicable, ideally separated by a change in level. Designers should examine pedestrian desire lines and behaviours and, where segregation is provided between the cycle lane/track and the traffic lanes, incorporate appropriately located gaps in the segregation and accessible crossings into the design. Designers should consider increasing legibility by having a strong colour contrast at interfaces/thresholds;
-- **»** **Two-way cycling**  facilities for twoway cycling should be protected with a verge, raised kerb or other suitable vertical elements. Two-way cycle facilities are likely to place cyclists adjacent to oncoming traffic lanes and therefore a physical buffer is required. Stepped Cycle Tracks (i.e. segregation with low-height 60 mm kerbs) are not suitable for two-way cycling;
-- **»** **Cycling surface** all new segregated cycle facilities should have a red coloured surface. Where an alternative colour is proposed, a departure should be sought in accordance with the requirements
+- **» Pedestrian interactions**  interactions between pedestrians and cyclists should be minimised with each having their own space, to the greatest extent practicable, ideally separated by a change in level. Designers should examine pedestrian desire lines and behaviours and, where segregation is provided between the cycle lane/track and the traffic lanes, incorporate appropriately located gaps in the segregation and accessible crossings into the design. Designers should consider increasing legibility by having a strong colour contrast at interfaces/thresholds;
+- **» Two-way cycling**  facilities for two-way cycling should be protected with a verge, raised kerb or other suitable vertical elements. Two-way cycle facilities are likely to place cyclists adjacent to oncoming traffic lanes and therefore a physical buffer is required. Stepped Cycle Tracks (i.e. segregation with low-height 60 mm kerbs) are not suitable for two-way cycling;
+- **» Cycling surface** all new segregated cycle facilities should have a red coloured surface. Where an alternative colour is proposed, a departure should be sought in accordance with the requirements
 
 - stated in the Department of Transport circular "NGS Circular 2 of 2022" (See Section 1.3 regarding relaxations and departues). In the case of retrofit schemes, the existing surface should be milled down and inlayed with a new red asphalt surface course;
-- **»** **Drainage** The drainage of a cycle facility must aim to remove surface water quickly and efficiently to avoid ponding. The cycle track should have a sufficient crossfall to allow for adequate drainage;
-- **»** **Parking and loading** where there is a risk of persistent loading or parking on the cycle facility, the use of full-height kerb upstands or bollards should be considered. Where carriageway space is available, parking protected cycle facilities could be used;
-- **»** **Visual impact** appropriate materials should be chosen to fit in with the aesthetics of the surrounding streetscape; and
-- **»** **Maintenance** the width of the cycle facility and the type of segregation used will impact on the maintenance operations. Usually access to the road edge/kerb will be required for road sweeping, gully cleaning, lighting repairs, etc. The need for ongoing maintenance can be minimised at design stage by careful consideration of the type of segregation, materials and drainage.
+- **» Drainage** The drainage of a cycle facility must aim to remove surface water quickly and efficiently to avoid ponding. The cycle track should have a sufficient crossfall to allow for adequate drainage;
+- **» Parking and loading** where there is a risk of persistent loading or parking on the cycle facility, the use of full-height kerb upstands or bollards should be considered. Where carriageway space is available, parking protected cycle facilities could be used;
+- **» Visual impact** appropriate materials should be chosen to fit in with the aesthetics of the surrounding streetscape; and
+- **» Maintenance** the width of the cycle facility and the type of segregation used will impact on the maintenance operations. Usually access to the road edge/kerb will be required for road sweeping, gully cleaning, lighting repairs, etc. The need for ongoing maintenance can be minimised at design stage by careful consideration of the type of segregation, materials and drainage.
 
 on the material and the horizontal (buffer width) and vertical separation.
 
@@ -37,10 +37,10 @@ This section provides guidance on the key design considerations for the differen
 
 The following should be considered when designing segregated cycle facilities:
 
-- **»** **Type of segregation**  the design of the segregation between the cycle track/lane and the vehicular traffic lane influences the level of comfort experienced by cyclists. For example, a kerbed buffer with infill paving or landscaping provides higher levels of comfort than bollards;
-- **»** **Widths**  the width requirements for segregated cycle facilities are covered in Section 2.6. On retrofit schemes, where practicable, the space required for the cycle facility should generally be reallocated from the carriageway and not taken from the footpath;
-- **»** **Movement and place**  the context of the road should inform the design of the appropriate type of cycle facility and type of segregation to be used (see DMURS, Section 3.2);
-- **»** **Legibility** segregated cycle facilities
+- **» Type of segregation**  the design of the segregation between the cycle track/lane and the vehicular traffic lane influences the level of comfort experienced by cyclists. For example, a kerbed buffer with infill paving or landscaping provides higher levels of comfort than bollards;
+- **» Widths**  the width requirements for segregated cycle facilities are covered in Section 2.6. On retrofit schemes, where practicable, the space required for the cycle facility should generally be reallocated from the carriageway and not taken from the footpath;
+- **» Movement and place**  the context of the road should inform the design of the appropriate type of cycle facility and type of segregation to be used (see DMURS, Section 3.2);
+- **» Legibility** segregated cycle facilities
 
 may be appropriate include:
 

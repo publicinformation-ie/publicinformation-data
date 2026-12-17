@@ -18,15 +18,15 @@ As of November 2024, onshore wind capacity was 4,934 MW, approximately 82% of th
 
 Q1
 
-## **Legacy Actions**
+## Legacy Actions
 
 Publish Long Duration Energy Storage (LDES) Procurement recommendations paper
 
-- **Publish the Renewable Electricity Spatial**  **Policy Framework**
-- **Publish a roadmap for the development**  **and implementation of Regional**  **Renewable Electricity Strategies**
-- **Revise National Planning Framework to**  **include capacities to allocate national**  **renewable targets regionally**
-- **Publish Regional Renewable Electricity**  **Strategies**
-- **Develop a Private Wires Policy Frame****work**
+- **Publish the Renewable Electricity Spatial Policy Framework**
+- **Publish a roadmap for the development and implementation of Regional Renewable Electricity Strategies**
+- **Revise National Planning Framework to include capacities to allocate national renewable targets regionally**
+- **Publish Regional Renewable Electricity Strategies**
+- **Develop a Private Wires Policy Framework**
 - **Implement Hybrid Connection Roadmap**
   - Completed on Time Completed subsequently Delayed
 
@@ -46,7 +46,7 @@ All onshore and offshore RESS 2025 auctions completed and future RESS auction ca
 
 Develop consumer-led flexible demand processes
 
-## **Completed CAP23 Action - EL/23/2**
+## Completed CAP23 Action - EL/23/2
 
 ## Publish the Renewable Electricity Spatial Policy Framework
 
@@ -58,7 +58,7 @@ Action EL/23/2 was due to be completed in 2023, however, publication of this Fra
 
 ![](assets/p015-f01.webp)
 
-## **Completed CAP24 Action - EL/24/9**
+## Completed CAP24 Action - EL/24/9
 
 ## Develop a Private Wires Policy Framework
 

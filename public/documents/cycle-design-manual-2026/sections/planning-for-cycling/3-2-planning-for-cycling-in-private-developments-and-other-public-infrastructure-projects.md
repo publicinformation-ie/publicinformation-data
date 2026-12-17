@@ -1,10 +1,10 @@
 # Planning for Cycling in Private Developments and Other Public Infrastructure Projects
 
-## ¨ **3.2 Planning for Cycling in** **Private Developments and Other** **Public Infrastructure Projects**
+## ¨ **3.2 Planning for Cycling in Private Developments and Other Public Infrastructure Projects**
 
 ![](assets/p031-f01.webp)
 
-### 3.2.1 Large scale developments
+## 3.2.1 Large scale developments
 
 Where new large scale developments (residential/commercial/ industrial) are being planned that are not governed by existing cycle network plans, it will be necessary to plan a network of cycle routes that connect all parts of the development to each other and also routes that connect the overall development into existing and planned cycle networks.
 
@@ -27,7 +27,7 @@ If the provision of cycle facilities is not deemed appropriate by the planning a
 
 Many larger developments also provide significant areas of new open space for the benefit of residents. These areas provide opportunities to create new cycling and walking routes between different parts of the development and to the areas beyond the site, unbundling walking and cycling from motor traffic (see example in Figure 3.4). Traffic free routes should be reasonably direct and form a connected part of the overall network, with a cross-section that meets the level of use that is expected. Designers should consider the personal security issues that may be associated with cycle routes away from buildings, and routes should be designed with lighting, surfacing and drainage that ensures they are useable at all times and in all seasons.
 
-### 3.2.2 Urban regeneration/public realm schemes
+## 3.2.2 Urban regeneration/public realm schemes
 
 Urban regeneration and public realm schemes are typically located in city/town centre environments with many key destinations therefore appropriate cycle facilities should be provided for within such schemes.
 
@@ -35,7 +35,7 @@ It is recognised that in town centre environments in particular there are likely
 
 ![Figure 3.4: Cruagh Greenway, Stepaside, Dublin delivered as part of a large residential development.](assets/p032-f01.webp)
 
-### 3.2.3 New/improved capital transport projects
+## 3.2.3 New/improved capital transport projects
 
 The provision of active travel facilities including cycle facilities should be considered for all new/improved capital transport projects e.g. road and public transport projects.
 

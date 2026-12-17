@@ -1,8 +1,8 @@
 # Buildings
 
-### **6** **Buildings**
+## 6 Buildings
 
-#### **Buildings Emissions Context**
+### Buildings Emissions Context
 
 Share of GHGs in Ireland in 2021 12.3%
 
@@ -18,14 +18,14 @@ CAP23 focuses on enhancing home heating efficiencies and investing in renewable 
 
 CAP23 brings an increased focus on district heating compared to previous CAPs, targeting up to 2.5 TWh of district heating installed capacity by 2030. Improved building regulations will also require that all new dwellings are built to Nearly Zero
 
-**Figure 8** **Residential**  **emissions reduction in 2021**
+**Figure 8 Residential emissions reduction in 2021**
 
 Energy Building (NZEB) standard by 2025, and Zero Emission Building (ZEB) standard by 2030. Finally, roadmaps to decarbonise commercial and public building stocks are also a priority in CAP23 along with the exploration of other novel heating sources such as renewable gas and geothermal energy.
 
 ![Figure 9 Residential emissions trends 1990-2021 (EPA, 2022)](assets/p021-f02.webp)
 ![Figure 10 Commercial and public building emissions trends 1990-2021 (EPA 2022)](assets/p022-f01.webp)
 
-#### *In Focus in Q1 2023: Buildings*
+### *In Focus in Q1 2023: Buildings*
 
 **Did You Know?** In the residential rental sector, the incentives to invest in energy efficiency upgrades are misaligned between landlords and tenants, i.e. the benefits of retrofitting a house or apartment for warmer, more comfortable and cheaper-to-run homes do not primarily accrue to the person who pays for the transaction. This can impact negatively on the energy performance of the sector and in ensuring a Just Transition for those who rent.
 
@@ -33,7 +33,7 @@ Energy Building (NZEB) standard by 2025, and Zero Emission Building (ZEB) standa
 
 ![](assets/p023-f01.webp)
 
-#### Gap to Target
+### Gap to Target
 
 ![](assets/p023-f02.webp)
 

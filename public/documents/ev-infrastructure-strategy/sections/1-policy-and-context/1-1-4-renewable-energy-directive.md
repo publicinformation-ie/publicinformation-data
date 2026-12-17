@@ -4,7 +4,7 @@ The Renewable Energy Directive is the legal framework for the development of ren
 
 While this policy does not directly cover the provision of public charging infrastructure, it is key that the EV Charging Infrastructure Strategy aligns with its principles and targets. These include shifting away from the private car to greater use of active travel and public transport as part of the overall 'Avoid, Shift, Improve' principle.
 
-Since its introduction in 2009, the ambition and measures in the directive have been reviewed several times in order to deliver the urgent emission cuts required. The latest proposed revision is now being considered by the European Council and the European Parliament, and it is expected to be adopted by first quarter 202319.
+Since its introduction in 2009, the ambition and measures in the directive have been reviewed several times in order to deliver the urgent emission cuts required. The latest proposed revision is now being considered by the European Council and the European Parliament, and it is expected to be adopted by first quarter 2023<sup>19</sup>.
 
 The scale of behavioural change required to achieve these targets is transformational and unprecedented. Therefore, it will be key to understand how the implementation of the National Sustainable Mobility Policy will impact on accelerating trends, urban development, user behaviours, and, consequently, on public charging infrastructure needs.
 

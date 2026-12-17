@@ -2,7 +2,7 @@
 
 ![](assets/p140-f01.webp)
 
-### **Mitigation** **Measures**
+### Mitigation Measures
 
 | nvironmental Aspect | Mitigation Measure |
 | --- | --- |
@@ -51,9 +51,8 @@
 
 ![](assets/p144-f01.webp)
 
-|  |  |
-| --- | --- |
 | nvironmental Aspect | Mitigation Measure | |
+| --- | --- | --- |
 |  | Lighting |
 |  | Proposals arising from the implementation of the Review will demonstrate that the design of lighting minimises the incidence of light spillage or pollution into the surrounding environment and that there is no unacceptable adverse effect on the integrity of European Sites (i.e. no unacceptable adverse effect on QIs/SCIs of European Sites). |
 | It should be demonstrated that the design and implementation of a hierarchy of light intensity zones has been factored into designs to ensure that environmental impact is minimised as far as possible particularly in areas proximate to ecological corridors and European Sites. It is encouraged that that any developments arising from the implementation of the Review maintain dark skies in rural areas and limit light pollution in urban and rural areas. | |
@@ -146,11 +145,11 @@
 | All | Any new railway lines shall be subject to feasibility, constraints and route options selections assessments. |
 | All | Any developments arising from the implementation of the Review shall be subject to the relevant environmental assessments, as re uired (i.e. Environmental Impact Assessment, Environmental Impact Assessment Screening, Appropriate Assessment, Habitats Regulations Assessment). |
 
-### **Table C.1**
+### Table C.1
 
 Strategic Environmental Assessment and Appropriate Assessment Mitigation Measures
 
-### **Monitoring Measures**
+### Monitoring Measures
 
 | nvironmental Component | Indicators | Monitoring Sources | Frequency/Responsibi lity |
 | --- | --- | --- | --- |
@@ -244,7 +243,7 @@ Strategic Environmental Assessment and Appropriate Assessment Mitigation Measure
 | Noise Action Plans | Local Authorities, every 5 years (Ireland) and Air and Environmental Quality nit (AEQ) DAERA, every 5 years (Northern Ireland) |
 | Northern Ireland Environmental Statistics Report | DAERA (annually) |
 
-## **Table C.2**
+## Table C.2
 
 Strategic Environmental Assessment and Appropriate Assessment Monitoring Measures
 

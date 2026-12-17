@@ -2,7 +2,7 @@
 
 ![](assets/p001-f01.webp)
 
-## **Climate Action Plan 2023**
+## Climate Action Plan 2023
 
 ### Progress Report
 
@@ -10,7 +10,7 @@
 
 ![](assets/p001-f02.webp)
 
-#### **Table of Contents**
+#### Table of Contents
 
 | Ιa | ible of | f Contents | i |
 | --- | --- | --- | --- |
@@ -24,6 +24,6 @@
 | 2 | Agr | riculture | 8 |
 | 3 | Tra | ansport | 11 |
 | 4 | Electricity | | |
-| 5 | Land Use, Land Use Change and Forestry | | | |
+| 5 | Land Use, Land Use Change and Forestry | | |
 | 6 | Buildings | | |
-| 7 | Industry 23 | | | |
+| 7 | Industry 23 | | |

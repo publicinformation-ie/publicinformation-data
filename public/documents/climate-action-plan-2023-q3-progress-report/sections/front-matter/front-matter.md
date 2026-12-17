@@ -2,13 +2,13 @@
 
 ![](assets/p001-f01.webp)
 
-## **Climate Action Plan**
+## Climate Action Plan
 
 Progress Report
 
 ![](assets/p001-f02.webp)
 
-## **Table of Contents**
+## Table of Contents
 
 | Ta | ble | of | Contents | i |
 | --- | --- | --- | --- | --- |

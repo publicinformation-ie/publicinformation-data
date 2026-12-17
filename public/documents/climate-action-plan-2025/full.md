@@ -183,7 +183,6 @@ Beyond the legally binding targets set in our climate legislation, there is an e
 | LA CAP | Local Authority Climate Action Plan |
 | LDCs | Least Developed Countries |
 | LDVs | Light-Duty Vehicle |
-|  |  |
 
 |  |  |
 | --- | --- |
@@ -218,7 +217,6 @@ Beyond the legally binding targets set in our climate legislation, there is an e
 | NPF | National Planning Framework |
 | NPWS | National Parks and Wildlife Service |
 | NRF | National Reserve Fund |
-|  |  |
 
 | NTA | National Transport Authority |
 | --- | --- |
@@ -252,7 +250,6 @@ Beyond the legally binding targets set in our climate legislation, there is an e
 | SPA | Special Protection Area |
 | STEM | Science, Technology, Engineering and Mathematics |
 | tCO2eq. | Tonnes of Carbon Dioxide |
-|  |  |
 
 | TEN-T | Trans-European Transport Network |
 | --- | --- |
@@ -281,7 +278,7 @@ The governance framework for CAP25 maintains continuity with CAP24, featuring qu
 
 ##### Just Transition
 
-CAP25 strengthens Ireland's commitment to ensuring a just transition through its fourprinciple framework, focusing on evidence-based planning, skills development, equitable cost distribution, and social dialogue. Key developments include the establishment of a Just Transition Commission and work on the development of national indicators to measure progress. Skills development is prioritised through initiatives like SOLAS's *National Further*  *Education and Training Strategy for the Green Transition* and sector-specific programmes in offshore wind and e-mobility. Regional implementation continues in the Midlands, with almost €90 million committed through the EU Just Transition Fund for projects spanning economic diversification, peatland rehabilitation, and sustainable mobility. The *National*  *Dialogue on Climate Action* (NDCA) is expanding its community engagement through targeted workshops and the new CAW programme to ensure vulnerable communities remain central to the transition process.
+CAP25 strengthens Ireland's commitment to ensuring a just transition through its fourprinciple framework, focusing on evidence-based planning, skills development, equitable cost distribution, and social dialogue. Key developments include the establishment of a Just Transition Commission and work on the development of national indicators to measure progress. Skills development is prioritised through initiatives like SOLAS's *National Further Education and Training Strategy for the Green Transition* and sector-specific programmes in offshore wind and e-mobility. Regional implementation continues in the Midlands, with almost €90 million committed through the EU Just Transition Fund for projects spanning economic diversification, peatland rehabilitation, and sustainable mobility. The *National Dialogue on Climate Action* (NDCA) is expanding its community engagement through targeted workshops and the new CAW programme to ensure vulnerable communities remain central to the transition process.
 
 ##### Citizen Engagement
 
@@ -289,13 +286,13 @@ Building on the NDCA, which engaged over 15,000 members of the public between 20
 
 ##### Public Sector
 
-The public sector continues to demonstrate climate action leadership through strategic initiatives and governance frameworks, with public sector emissions decreasing by 2.7% in 2023 compared to 2022. The sector is implementing an updated *Public Sector*  *Climate Action Mandate* for 2025, which strengthens requirements around green public procurement, building retrofitting, and sustainable operations. Key targets include reducing GHG emissions by 51% and improving energy efficiency by 50% by 2030, with buildings accounting for 45-50% of the sector's energy consumption and transport representing 28% of emissions.
+The public sector continues to demonstrate climate action leadership through strategic initiatives and governance frameworks, with public sector emissions decreasing by 2.7% in 2023 compared to 2022. The sector is implementing an updated *Public Sector Climate Action Mandate* for 2025, which strengthens requirements around green public procurement, building retrofitting, and sustainable operations. Key targets include reducing GHG emissions by 51% and improving energy efficiency by 50% by 2030, with buildings accounting for 45-50% of the sector's energy consumption and transport representing 28% of emissions.
 
 To achieve these goals, public bodies are developing *Climate Action Roadmaps*, implementing enhanced monitoring and reporting systems through the Sustainable Energy Authority of Ireland (SEAI), and participating in initiatives like the Reduce Your Use campaign. The sector is also focusing on capacity building through climate action training, with new centralised training programs for civil servants launched in 2024. Progress is being made across various subsectors, including commercial semi-state bodies, schools (through the Energy Retrofit Pathfinder Programme), and public buildings, while the new *Green Public Procurement Strategy and Action Plan 2024–2027* is driving the implementation of sustainable procurement practices.
 
 ##### Investment
 
-Budget 2025 allocated €951 million in carbon tax revenues to support Ireland's lowcarbon transition through socially progressive programmes, representing a €163 million increase from 2024. Significant investment channels have been established, including the *Climate Action Fund* and the new *Infrastructure, Climate and Nature Fund*, which commits €3.15 billion for designated environmental projects over the period 2026–2030. The €500 million *Home Energy Upgrade Loan Scheme* launched in 2024 facilitates private investment in residential energy efficiency, while Ireland's Green Bond programme continues to raise substantial capital market funding for climate projects. Additionally, EU funding through the *Social Climate Fund* will provide up to €663 million to Ireland over the 2026–2032 period to support vulnerable groups in the transition. These diverse funding streams collectively create a robust financial framework to support Ireland's climate objectives and carbon budgets.
+Budget 2025 allocated €951 million in carbon tax revenues to support Ireland's low-carbon transition through socially progressive programmes, representing a €163 million increase from 2024. Significant investment channels have been established, including the *Climate Action Fund* and the new *Infrastructure, Climate and Nature Fund*, which commits €3.15 billion for designated environmental projects over the period 2026–2030. The €500 million *Home Energy Upgrade Loan Scheme* launched in 2024 facilitates private investment in residential energy efficiency, while Ireland's Green Bond programme continues to raise substantial capital market funding for climate projects. Additionally, EU funding through the *Social Climate Fund* will provide up to €663 million to Ireland over the 2026–2032 period to support vulnerable groups in the transition. These diverse funding streams collectively create a robust financial framework to support Ireland's climate objectives and carbon budgets.
 
 #### Electricity
 
@@ -374,7 +371,7 @@ Warming has continued in 2024 with the average global temperature for the 12-mon
 
 It is critical that the international community continues to step up efforts towards meeting the Paris Agreement objectives of holding the increase in the global average temperature to well below 2°C above pre-industrial levels and pursuing efforts to limit the temperature increase to 1.5°C above pre-industrial levels, recognising that this would significantly reduce the risks and impacts of climate change. With the World Meteorological Organisation reporting in June 2024 that there is an 80% likelihood that the annual average global temperature will temporarily exceed 1.5°C above pre-industrial levels for at least one of the next five years, the need for immediate and significant action to reduce GHG emissions is more apparent than ever.
 
-This urgent need for action was reflected at COP28 which agreed that limiting global warming to 1.5°C requires deep, rapid and sustained reductions in global GHG emissions of 43% by 2030 and 60% by 2035 compared to 2019 levels and reaching net zero CO2 emissions globally by 2050. The COP28 agreement also calls on the Parties to triple global renewable energy capacity and double the rate of energy efficiency improvements by 2030, to accelerate efforts globally towards net zero emission energy systems, making use of zero- and low-carbon fuels well before or by around mid-century. While emphasising the importance of a just transition, it also seeks to accelerate efforts to phase down unabated coal power; to phase out inefficient fossil fuel subsidies; and other measures that drive the transition away from fossil fuels in energy systems, in a just, orderly and equitable manner, with developed countries continuing to take the lead. Parties are also encouraged to come forward with ambitious, economy-wide emission reduction targets, covering all GHGs, sectors and categories and aligned with the 1.5°C limit in their next round of nationally determined contributions (NDCs) by early 2025.
+This urgent need for action was reflected at COP28 which agreed that limiting global warming to 1.5°C requires deep, rapid and sustained reductions in global GHG emissions of 43% by 2030 and 60% by 2035 compared to 2019 levels and reaching net zero CO<sup>2</sup> emissions globally by 2050. The COP28 agreement also calls on the Parties to triple global renewable energy capacity and double the rate of energy efficiency improvements by 2030, to accelerate efforts globally towards net zero emission energy systems, making use of zero- and low-carbon fuels well before or by around mid-century. While emphasising the importance of a just transition, it also seeks to accelerate efforts to phase down unabated coal power; to phase out inefficient fossil fuel subsidies; and other measures that drive the transition away from fossil fuels in energy systems, in a just, orderly and equitable manner, with developed countries continuing to take the lead. Parties are also encouraged to come forward with ambitious, economy-wide emission reduction targets, covering all GHGs, sectors and categories and aligned with the 1.5°C limit in their next round of nationally determined contributions (NDCs) by early 2025.
 
 In a major step forward, the Parties also agreed on targets for the Global Goal on Adaptation and its framework, which identify where the world needs to get to in order to be resilient to the impacts of a changing climate and to assess countries' efforts in this regard. COP28 also resulted in unprecedented recognition and momentum for linking efforts to address the climate and biodiversity crises. Alongside pollution, these make up the triple planetary crisis – the three, main interlinked environmental issues facing humanity. Governments were called on to consider ecosystems, biodiversity and carbon stores, such as forests, when developing their NDCs in 2025.
 
@@ -382,7 +379,7 @@ In a major step forward, the Parties also agreed on targets for the Global Goal 
 
 The Green Deal makes a commitment to achieve climate neutrality in the EU by 2050. In 2023, work was completed on the revision of the EU's climate, energy and transport-related legislation under the 'Fit for 55 Package' aligning EU laws with the 2030 and 2050 climate ambition. Ireland fully supported this enhanced ambition. Looking ahead and building on achievements to date, Europe aims to become a continent with clean, low-carbon, affordable energy and sustainable food and materials, making it resilient against future crises.
 
-The Climate Law obliges the EU to adopt a legally-binding 2040 climate target. In February 2024 the Commission recommended a net reduction of 90% in greenhouse gas emissions by 2040 compared to 1990 levels. To achieve this, the Commission proposes a range of measures and strategies including a significant increase in investment in energy infrastructure and lowcarbon solutions; support for innovative technologies in industry and agriculture; the creation of a market for low-carbon and circular products; and the development of a sustainable industry and competitiveness agenda. The incoming EU Commission will now make the legislative proposal to include the 2040 target in the European Climate Law and will ensure that the appropriate post-2030 policy framework is in place to deliver the 2040 target.
+The Climate Law obliges the EU to adopt a legally-binding 2040 climate target. In February 2024 the Commission recommended a net reduction of 90% in greenhouse gas emissions by 2040 compared to 1990 levels. To achieve this, the Commission proposes a range of measures and strategies including a significant increase in investment in energy infrastructure and low-carbon solutions; support for innovative technologies in industry and agriculture; the creation of a market for low-carbon and circular products; and the development of a sustainable industry and competitiveness agenda. The incoming EU Commission will now make the legislative proposal to include the 2040 target in the European Climate Law and will ensure that the appropriate post-2030 policy framework is in place to deliver the 2040 target.
 
 #### 1.4 Accelerating Climate Action
 
@@ -398,13 +395,13 @@ Under the Climate Action and Low Carbon Development (Amendment) Act 2021, Irelan
 
 The European Climate Law set legally binding EU-wide targets of reducing net GHG emissions by at least 55% by 2030, compared to 1990 levels, and achieving net-zero GHG emissions by 2050. Ireland will play its part in achieving the EU-wide 2030 target by meeting its binding targets under the Emissions Trading Scheme, Effort Sharing Regulation and Land Use, Land Use Change and Forestry Regulation.
 
-Whereas the annual update to the Climate Action Plan is a legal requirement of the 2021 Act, Ireland also publishes other related plans which are submitted to the European Commission under EU law. The *National Energy and Climate Plan 2021-2030* outlines Ireland's plan to address the five dimensions of the energy union https://www.gov.ie/en/ publication/1d2c1-irelands-draft-updated-necp-2021-2030/; and the *Long-term Strategy*  *on Greenhouse Gas Emissions Reduction* sets out indicative pathways, beyond 2030, towards achieving climate neutrality for Ireland by 2050 https://www.gov.ie/en/publication/ e4e81-long-term-strategy-on-greenhouse-gas-emissions-reductions/.
+Whereas the annual update to the Climate Action Plan is a legal requirement of the 2021 Act, Ireland also publishes other related plans which are submitted to the European Commission under EU law. The *National Energy and Climate Plan 2021-2030* outlines Ireland's plan to address the five dimensions of the energy union https://www.gov.ie/en/ publication/1d2c1-irelands-draft-updated-necp-2021-2030/; and the *Long-term Strategy on Greenhouse Gas Emissions Reduction* sets out indicative pathways, beyond 2030, towards achieving climate neutrality for Ireland by 2050 https://www.gov.ie/en/publication/ e4e81-long-term-strategy-on-greenhouse-gas-emissions-reductions/.
 
 CAP24 set out an ambitious all-of-Government response to the challenges posed by climate change. The mid-year progress report on CAP24 shows continued progress towards Ireland's climate targets with 20 out of 33 new actions completed on time. High impact actions delivered in the first half of 2024 include: delivering a low-cost finance scheme for home retrofits; publishing a *National Biomethane Strategy*; publishing a national EV charging strategy; publishing a decarbonisation roadmap for industrial heat; updating the shadow price of carbon; adopting 31 *Local Authority Climate Action Plans* and publishing a new *National Adaptation Framework*.
 
 Oversight of the delivery of CAP25, by the Department of the Taoiseach, will continue to ensure that critical coordination across all Departments and Agencies is in place. This means that stakeholders will remain focussed on timely implementation in their areas and anticipate any corrective measures needed.
 
-While much of this Plan focuses on climate mitigation – the imperative to reduce our emissions of greenhouse gases and thereby reduce warming – we also need to focus on climate adaptation. This is addressed primarily in chapter 22 of this Plan but is also mainstreamed across the Plan as a whole. In addition, the second statutory *National*  *Adaptation Framework*, published in June 2024, sets out the actions we are taking to reduce our vulnerability and increase our resilience to climate change.
+While much of this Plan focuses on climate mitigation – the imperative to reduce our emissions of greenhouse gases and thereby reduce warming – we also need to focus on climate adaptation. This is addressed primarily in chapter 22 of this Plan but is also mainstreamed across the Plan as a whole. In addition, the second statutory *National Adaptation Framework*, published in June 2024, sets out the actions we are taking to reduce our vulnerability and increase our resilience to climate change.
 
 This Climate Action Plan sets out the roadmap to deliver on Ireland's climate ambition. It aligns with the legally binding economy-wide carbon budgets and sectoral emissions ceilings agreed by Government and will enable Ireland to make progress towards our 2030 targets and be well placed to meet mid-century decarbonisation objectives.
 
@@ -468,9 +465,9 @@ The updates follow a structured annual cycle, with specific phases for planning,
 
 In contrast to previous iterations of the Climate Action Plan, CAP25 is to be read in conjunction with CAP24 and takes account of key developments in the policy and evidence base in the previous year while setting out a range of new actions in response to the latest data. This is intended to facilitate a focus on the delivery of outstanding actions from CAP24 and high-impact legacy actions from CAP23.
 
-#### 3.1.1 Preparation of the Climate Action Plan
+##### 3.1.1 Preparation of the Climate Action Plan
 
-The preparation and delivery of a Climate Action Plan requires strong levels of cross-Government cooperation and collaboration, detailed technical analysis across a range of sectors, and extensive stakeholder engagement, including a public consultation and *Call for*  *Expert Evidence*, which were undertaken for CAP24.
+The preparation and delivery of a Climate Action Plan requires strong levels of cross-Government cooperation and collaboration, detailed technical analysis across a range of sectors, and extensive stakeholder engagement, including a public consultation and *Call for Expert Evidence*, which were undertaken for CAP24.
 
 The public consultation for CAP24 revealed broad support for ambitious climate action, but also highlighted the need for accelerated implementation across sectors, especially in areas like renewable energy, sustainable transport, building retrofits, and agriculture. Key themes included the need for stronger governance and accountability mechanisms, more public engagement and education, addressing just transition issues, and taking a systems-level approach to the climate challenge.
 
@@ -502,9 +499,9 @@ Where the above processes have been or are being undertaken, the measures identi
 
 ##### 3.2.1 Carbon Budgets
 
-A carbon budget represents the total amount of emissions, measured in tonnes of CO2 equivalent1, that may be emitted by a country or region during a specific time-period. The 2021 Climate Act mandated the Climate Change Advisory Council (CCAC) to propose carbon budgets for each of the periods 2021–2025; 2026–2030; and 2031–2035 (provisional). The EPA's latest projections of GHG emissions for the period 2023–2050 indicate that Ireland will exceed the first two carbon budgets by a margin of 17%–27%. According to the EPA's provisional emissions inventory for 2023, 64% of the first Carbon Budget was used within the first three years of the budgetary period, requiring a substantial 8% annual emissions reduction for 2024 and 2025 to stay within budget.
+A carbon budget represents the total amount of emissions, measured in tonnes of CO<sup>2</sup> equivalent<sup>1</sup>, that may be emitted by a country or region during a specific time-period. The 2021 Climate Act mandated the Climate Change Advisory Council (CCAC) to propose carbon budgets for each of the periods 2021–2025; 2026–2030; and 2031–2035 (provisional). The EPA's latest projections of GHG emissions for the period 2023–2050 indicate that Ireland will exceed the first two carbon budgets by a margin of 17%–27%. According to the EPA's provisional emissions inventory for 2023, 64% of the first Carbon Budget was used within the first three years of the budgetary period, requiring a substantial 8% annual emissions reduction for 2024 and 2025 to stay within budget.
 
-1 Metric measure used to compare the emissions from various greenhouse gases on the basis of their globalwarming potential (GWP), by converting amounts of other gases to the equivalent amount of carbon dioxide with the same global warming potential.
+<sup>1</sup> Metric measure used to compare the emissions from various greenhouse gases on the basis of their globalwarming potential (GWP), by converting amounts of other gases to the equivalent amount of carbon dioxide with the same global warming potential.
 
 Any excess emissions at the end of the first budgetary period will be carried forward to the second budgetary period, thereby requiring greater emissions reductions during that period. The CCAC has prepared its next series of statutory recommendations for the carbon budget programme, which comprises proposals to finalise the 2031–2035 carbon budget and introduce a new provisional budget for the period 2036–2040. These budgets will be considered by Government and the Houses of the Oireachtas in 2025 and, when finalised and approved, will form the basis for new SEC allocations and climate policy identification for the post-2030 period.
 
@@ -520,7 +517,7 @@ Table 1. Ireland's Carbon Budgets
 
 Sectoral emissions ceilings set out the maximum amount of GHG emissions that are permitted in different sectors of the economy during a carbon budgetary period. These are presented in Table 2.
 
-#### 3.2.3 Unallocated Emissions Savings
+##### 3.2.3 Unallocated Emissions Savings
 
 The sectoral emissions ceilings, agreed by the Government in July 2022, include 26 MtCO2eq. of unallocated savings in the second carbon budgetary period from 2026 to 2030 (5.25 MtCO2eq. per annum). These unallocated savings need to be addressed as soon as possible in advance of the second carbon budgetary period.
 
@@ -544,7 +541,7 @@ Table 2. Sectoral Emission Ceilings
 
 *(Figures for MtCO*2*eq. for 2018, 2025 and 2030 have been rounded. This may lead to some discrepancies)*
 
-|  | 2018 Baseline (MtCO2eq.)2 | Sectoral Emission Ceilings for each 5-year carbon budget period (MtCO2eq.) |  |
+|  | 2018 Baseline (MtCO2eq.)<sup>2</sup> | Sectoral Emission Ceilings for each 5-year carbon budget period (MtCO2eq.) |  |
 | --- | --- | --- | --- |
 | Sector | 2018 | 2021–2025\* | 2026–2030\* |
 | Electricity | 10 | 40 | 20 |
@@ -556,16 +553,16 @@ Table 2. Sectoral Emission Ceilings
 | Other (F-Gases, Waste & Petroleum refining) | 2 | 9 | 8 |
 | LULUCF | 5 | Reflecting the continued volatility for LULUCF baseline emissions to 2030 and beyond, a new approach aligned with the EU LULUCF Regulation has been adopted (see chapter 16) | |
 | Total | 68 |
-| Annual unallocated Emission Savings in 2030 | – | – | 5.254 |
-| Unallocated Savings 2026–20305 | – | – | 26 |
+| Annual unallocated Emission Savings in 2030 | – | – | 5.25<sup>4</sup> |
+| Unallocated Savings 2026–2030<sup>5</sup> | – | – | 26 |
 
-2 Million tonnes of carbon dioxide equivalent
+<sup>2</sup> Million tonnes of carbon dioxide equivalent
 
-3 See Agriculture chapter section 15.1.1 for information on refinement to baseline figure
+<sup>3</sup> See Agriculture chapter section 15.1.1 for information on refinement to baseline figure
 
-4 Unallocated savings on an economy-wide basis in 2030 (final year of second carbon budget period), before factoring in net LULUCF sector emissions
+<sup>4</sup> Unallocated savings on an economy-wide basis in 2030 (final year of second carbon budget period), before factoring in net LULUCF sector emissions
 
-5 Unallocated savings on an economy-wide basis in the second 5-year carbon budget period from 2026-2030, before factoring in net LULUCF sector emissions
+<sup>5</sup> Unallocated savings on an economy-wide basis in the second 5-year carbon budget period from 2026-2030, before factoring in net LULUCF sector emissions
 
 ## Research and Innovation
 
@@ -599,17 +596,17 @@ Research has been central in developing an understanding of climate change and i
 
 #### 4.2 Current State of Play
 
-Ireland has built a strong R&I system6. *Impact 2030*, *Ireland's Research and Innovation*  *Strategy* seeks to advance the strategic development of R&I and its impact on our economy and society. In 2024 a new competitive R&I funding agency, Taighde Éireann - Research Ireland7, was established. It amalgamates the activities and functions of the Irish Research Council and Science Foundation Ireland and will capitalise on their strengths in driving world class R&I in Ireland. In October 2024, Professor Aoife McLysaght was appointed as the Government Science Advisor, a role which is part of new science advice structures that will assist in informing responses to complex and challenging policy issues. In addition, the Department of the Environment, Climate and Communications R&I Strategy published its inaugural R&I Strategy which commits to supporting the full spectrum of R&I, from new knowledge creation through to demonstration, scale-up and widespread deployment of the new solutions needed to achieve our climate targets.
+Ireland has built a strong R&I system<sup>6</sup>. *Impact 2030*, *Ireland's Research and Innovation Strategy* seeks to advance the strategic development of R&I and its impact on our economy and society. In 2024 a new competitive R&I funding agency, Taighde Éireann - Research Ireland<sup>7</sup>, was established. It amalgamates the activities and functions of the Irish Research Council and Science Foundation Ireland and will capitalise on their strengths in driving world class R&I in Ireland. In October 2024, Professor Aoife McLysaght was appointed as the Government Science Advisor, a role which is part of new science advice structures that will assist in informing responses to complex and challenging policy issues. In addition, the Department of the Environment, Climate and Communications R&I Strategy published its inaugural R&I Strategy which commits to supporting the full spectrum of R&I, from new knowledge creation through to demonstration, scale-up and widespread deployment of the new solutions needed to achieve our climate targets.
 
-Climate and climate-related R&I8 (CCR&I) is performed within the higher education, public, private and third (charities, nongovernmental and community organisations) sectors and is supported by funding from public (including EU funds9), private, and philanthropic sources. CCR&I is also supported by participation in European and global research infrastructures such as the Integrated Carbon Observation System. According to the latest data published by the EPA, €79.8 million of competitive funding (183 new projects) was awarded for CCR&I in 2022, including €22 million for climate research. €40 million of EU funding was leveraged by Irish researchers in 2022, including €5.1 million for new EU LIFE projects. This report also notes an increase in CCR&I scientific publications that include authors in Ireland. The Civil Service Research Network continues to support engagement between researchers and Government Departments.
+Climate and climate-related R&I<sup>8</sup> (CCR&I) is performed within the higher education, public, private and third (charities, nongovernmental and community organisations) sectors and is supported by funding from public (including EU funds<sup>9</sup>), private, and philanthropic sources. CCR&I is also supported by participation in European and global research infrastructures such as the Integrated Carbon Observation System. According to the latest data published by the EPA, €79.8 million of competitive funding (183 new projects) was awarded for CCR&I in 2022, including €22 million for climate research. €40 million of EU funding was leveraged by Irish researchers in 2022, including €5.1 million for new EU LIFE projects. This report also notes an increase in CCR&I scientific publications that include authors in Ireland. The Civil Service Research Network continues to support engagement between researchers and Government Departments.
 
-6 Summary details of the main Government Departments and Agencies involved in carrying out and supporting CCR&I is at https://www.gov.ie/en/publication/b1359-climate-research-and-innovationacross-government/
+<sup>6</sup> Summary details of the main Government Departments and Agencies involved in carrying out and supporting CCR&I is at https://www.gov.ie/en/publication/b1359-climate-research-and-innovationacross-government/
 
-7 https://www.gov.ie/en/press-release/e0f96-minister-odonovan-announces-establishment-of-taighdeeireann-research-ireland/
+<sup>7</sup> https://www.gov.ie/en/press-release/e0f96-minister-odonovan-announces-establishment-of-taighdeeireann-research-ireland/
 
-8 Climate Research: contributes directly to our understanding of climate and how it is changing. Climate-related R&I: includes research on the impacts of climate change in different sectors and solutions to address it.
+<sup>8</sup> Climate Research: contributes directly to our understanding of climate and how it is changing. Climate-related R&I: includes research on the impacts of climate change in different sectors and solutions to address it.
 
-9 European R&I programmes include Horizon Europe, the LIFE Programme and Innovation Fund
+<sup>9</sup> European R&I programmes include Horizon Europe, the LIFE Programme and Innovation Fund
 
 R&I has played a critical role in informing our understanding of climate change and its potential impact on Ireland. It has informed the development of climate policy, including the Climate Act and annual Climate Action Plans. Modelling continues to inform climate mitigation actions, allowing us to assess the feasibility and impacts of proposed actions and determine necessary investment costs. Continued investment in R&I will be important in supporting policy; in gaining new insights from climate science and in understanding the impacts of climate change for Ireland; in relation to deep sectoral decarbonisation; in developing systems thinking and understanding how the integration of climate action across sectors can be achieved; and in harnessing the potential of new innovative technologies including carbon capture, utilisation and storage, bioenergy, and geothermal energy. Continued engagement between different R&I disciplines and strengthening research-policy links will be crucial for addressing the climate challenge.
 
@@ -619,9 +616,9 @@ R&I has played a critical role in informing our understanding of climate change 
 
 There have been several important R&I developments since CAP24. A selection are described below.
 
-###### *4.3.1.1* *Strategic Initiatives*
+###### *4.3.1.1 Strategic Initiatives*
 
-DECC has initiated a process to develop a *Framework to Guide Climate and Climate-**Related Strategic Research and Innovation* (CAP24 Action RE/24/1). This is led by an Interdepartmental Steering Group and will enable enhanced cross-sectoral and cross-Departmental cooperation and coordination in relation to CCR&I. The Framework will outline the main strategic R&I priorities and gaps in CCR&I and identify optimal mechanisms to fund strategic CCR&I priority areas, ensuring that there is effective cross-agency collaboration where required.
+DECC has initiated a process to develop a *Framework to Guide Climate and Climate-Related Strategic Research and Innovation* (CAP24 Action RE/24/1). This is led by an Interdepartmental Steering Group and will enable enhanced cross-sectoral and cross-Departmental cooperation and coordination in relation to CCR&I. The Framework will outline the main strategic R&I priorities and gaps in CCR&I and identify optimal mechanisms to fund strategic CCR&I priority areas, ensuring that there is effective cross-agency collaboration where required.
 
 Ireland's Climate Change Assessment (ICCA) – the first comprehensive and authoritative assessment of the state of knowledge of climate change in Ireland was published in January 2024. The Assessment was undertaken by Irish researchers, in a process led by the EPA, and is based on scientific research and observations in Ireland, linked to EU and global analyses. ICCA updates our national understanding of climate change, its impacts and response options, and identifies associated evidence gaps and research priorities. Outreach and communication activities are ongoing in 2024.
 
@@ -633,35 +630,35 @@ The Roadmap supports a coordinated Government approach to realising the potentia
 
 Met Éireann's TRANSLATE project produced the first set of standardised climate projections for Ireland and phase two of the project is due for completion in 2025, updating the dataset with the latest global climate models.
 
-###### *4.3.1.2* *Research Centres and National Research Infrastructures*
+###### *4.3.1.2 Research Centres and National Research Infrastructures*
 
-In 2024, Research Ireland Centres BiOrbic10 and VistaMilk11 were successful in securing a second phase of government investment of approximately €44 million. In addition, two inaugural Co-Centres were established, with a budget of approximately €70 million, including funding from Research Ireland, Northern Ireland's Department of Agriculture, Environment and Rural Affairs and UK Research and Innovation. The Co-Centre for Sustainable Food Systems and the Co-Centre for Climate + Biodiversity + Water will each facilitate a STEM-led multi-disciplinary programme of R&I. The Co-Centres are the first research centres to bring researchers across from Ireland, Northern Ireland and Great Britain, together at scale.
+In 2024, Research Ireland Centres BiOrbic<sup>10</sup> and VistaMilk<sup>11</sup> were successful in securing a second phase of government investment of approximately €44 million. In addition, two inaugural Co-Centres were established, with a budget of approximately €70 million, including funding from Research Ireland, Northern Ireland's Department of Agriculture, Environment and Rural Affairs and UK Research and Innovation. The Co-Centre for Sustainable Food Systems and the Co-Centre for Climate + Biodiversity + Water will each facilitate a STEM-led multi-disciplinary programme of R&I. The Co-Centres are the first research centres to bring researchers across from Ireland, Northern Ireland and Great Britain, together at scale.
 
-SEAI have signed agreements with the Lir National Ocean Test Facility (NOTF) at University College Cork and the Smartbay test site in Galway Bay to provide a national offshore renewable energy test site infrastructure. The SEAI-Lir-NOTF ORE Industry Access Programme, will provide facilities for laboratory testing or numerical modelling of ORE generation technologies12 and marine enterprises that capture innovations intended for marine use.
+SEAI have signed agreements with the Lir National Ocean Test Facility (NOTF) at University College Cork and the Smartbay test site in Galway Bay to provide a national offshore renewable energy test site infrastructure. The SEAI-Lir-NOTF ORE Industry Access Programme, will provide facilities for laboratory testing or numerical modelling of ORE generation technologies<sup>12</sup> and marine enterprises that capture innovations intended for marine use.
 
 Research Ireland's Infrastructure call committed over €6m to three climate relevant projects in 2024, covering optical fibre earth sensing, solid-state battery analysis and testing facilities, and a MaREI Centre floating wind testbed integrated with an Energy System Observatory which is co-funded by SEAI.
 
-###### *4.3.1.3* *Initiatives Linking Research with Policy or Industry*
+###### *4.3.1.3 Initiatives Linking Research with Policy or Industry*
 
 Several Fellowship programmes are in place which enable researchers from Higher Education Institutions (HEIs) to work in government bodies to progress important CCR&I projects. This includes the EPA Climate Fellowship Programme 2024, the SEAI Fellowship Programme and the Research Ireland Public Service Fellowship Programme.
 
-10 BiOrbic's mission is to enable a vibrant sustainable circular bioeconomy through research excellence, innovation and the development of the bioeconomy leaders.
+<sup>10</sup> BiOrbic's mission is to enable a vibrant sustainable circular bioeconomy through research excellence, innovation and the development of the bioeconomy leaders.
 
-11 VistaMilk's mission is to lead the Agri-Food technology sector through innovation and enhanced sustainability across the dairy supply chain and to positively impact the environment, animal well-being and the health of consumers.
+<sup>11</sup> VistaMilk's mission is to lead the Agri-Food technology sector through innovation and enhanced sustainability across the dairy supply chain and to positively impact the environment, animal well-being and the health of consumers.
 
-12 This includes Wave, Wind, Tidal, Floating Solar and Energy conservation technology.
+<sup>12</sup> This includes Wave, Wind, Tidal, Floating Solar and Energy conservation technology.
 
 Building on successful awards in 2018, the Marine Institute launched the Industry-Led Awards 2024 with €2.4 million in funding for research and innovation costs for the development of innovative technologies, products and services in existing or new marinebased businesses.
 
 The Department of Agriculture, Food and the Marine (DAFM) joined the Global Methane Hub's (GMH) *Enteric Methane R&D Accelerator* at the end of 2023 with a commitment of €5 million over the next three years. This international initiative aims to accelerate research investment in methane reduction technologies through targeted R&I investments, for example in feed additives, animal genetics, long-term animal trials, rumen microbiology and methane measurement and monitoring.
 
-Recent outputs from the National Blue Carbon Research Programme (2022–2027) explore the potential for carbon storage in coastal saltmarshes, sea grass meadows, sand, and sediments. The Quest project, led by a team from Research Ireland's Centre iCRAG, published a policy brief on *Carbon in Marine Sediments: Dundalk Bay and*  *Potential Climate Mitigation*.
+Recent outputs from the National Blue Carbon Research Programme (2022–2027) explore the potential for carbon storage in coastal saltmarshes, sea grass meadows, sand, and sediments. The Quest project, led by a team from Research Ireland's Centre iCRAG, published a policy brief on *Carbon in Marine Sediments: Dundalk Bay and Potential Climate Mitigation*.
 
 In September 2024, the Construct Innovate Technology Centre initiated six focused housing research projects related to modern methods of construction, climate change adaptation, decarbonisation and the circular economy. These programmes are intended to establish a roadmap to safely decarbonise the construction sector by 2050 and deliver on other key policy objectives.
 
-The Civil Service Research Network continued work to address barriers to access and utilisation of research activity for policy decision making. 2024 saw the publication of *A*  *Guide to Commissioning and Procuring Research for Civil and Public Servants* to enhance direct cooperation between the research sector and policy practitioners.
+The Civil Service Research Network continued work to address barriers to access and utilisation of research activity for policy decision making. 2024 saw the publication of *A Guide to Commissioning and Procuring Research for Civil and Public Servants* to enhance direct cooperation between the research sector and policy practitioners.
 
-###### *4.3.1.4* *European Research Initiatives*
+###### *4.3.1.4 European Research Initiatives*
 
 The Sea Level Rise Assessment Report (joint publication by JPI Climate & JPI Oceans) was published by the JPI Oceans Sea Level Rise Knowledge Hub on 8 November 2024. The report aims to synthesise the current scientific knowledge on sea level rise and its impacts across local, national, and European basin scales, to support evidence-based policy and decision making primarily targeting coastal areas.
 
@@ -826,33 +823,33 @@ In CAP21, the Government adopted a principles-based approach to integrate just t
 
 ##### 6.1.1 Principle 1: An integrated, structured, and evidence-based approach to identify and respond to just transition needs as they emerge
 
-Following commitments in previous Climate Action Plans, and informed by the final report of the Taskforce on Just Transition13, the Government approved the establishment of a new Just Transition Commission in April 2024, with its chair and members appointed in October 2024 following Government approval14. The Commission will support the Government in its work to provide that Ireland's transition to the National Climate Objective has regard to a just transition and advise the Government on how to deliver a just transition through its climate action policies.
+Following commitments in previous Climate Action Plans, and informed by the final report of the Taskforce on Just Transition<sup>13</sup>, the Government approved the establishment of a new Just Transition Commission in April 2024, with its chair and members appointed in October 2024 following Government approval<sup>14</sup>. The Commission will support the Government in its work to provide that Ireland's transition to the National Climate Objective has regard to a just transition and advise the Government on how to deliver a just transition through its climate action policies.
 
 The CCAC's *2023 Annual Review* recommended the development of a set of national indicators to measure our progress towards a just transition and the implementation of our just transition principles across climate action. In response to this, DECC commissioned scoping research, through the EPA, to identify key elements of a future framework, such as main areas of focus and recommended indicators. This research will be completed by the end of 2024 and will inform a second phase of development in 2025, including stakeholder engagements to further inform this work.
 
 The CCAC's *2024 Industry and Waste Sector Review* called for the development of a Just Transition Plan for relevant sectors covered by the Review to provide a pathway to the green transition of these sectors without disadvantaging their workforce and wider community. In line with the approach that relevant sectoral Ministers are responsible for implementing the Just Transition Framework within their areas, DECC proposes to
 
-13 https://www.gov.ie/en/publication/just-transition-commission/?referrer=https://www.gov.ie/en/ publication/e3666-just-transition-taskforce/
+<sup>13</sup> https://www.gov.ie/en/publication/just-transition-commission/?referrer=https://www.gov.ie/en/ publication/e3666-just-transition-taskforce/
 
-14 https://www.gov.ie/en/press-release/f208b-government-approves-membership-of-new-just-transitioncommission/
+<sup>14</sup> https://www.gov.ie/en/press-release/f208b-government-approves-membership-of-new-just-transitioncommission/
 
 develop a Just Transition Policy Toolkit to provide further guidance to policymakers on the integration and implementation of just transition principles across climate action policies.
 
 The ongoing integration of just transition into Ireland's climate action policies continues to be guided by developments at the international and EU levels. At the UN level, COP28 hosted the Just Transition Pathways Work Programme to further the goals of the Paris Agreement on a just and equitable transition. The First and Second Dialogues under this work programme took place in 2024 and focused on the lessons learned from incorporating just transition elements into Nationally Determined Contributions, Adaptation Plans, and Long-Term Strategies.
 
-Within the EU, just transition remains a guiding principle for the implementation of the European Green Deal and climate policies for the period to 2040. The Council of the European Union's 2022 Recommendation15 continue to guide Member States on the integration of just transition into national policies. The Council's June 2024 conclusions on Mid-Term Review of the 8th Environmental Action Programme re-affirmed this and invited the new European Commission to explore ways to further mainstream just transition into policies and existing frameworks.
+Within the EU, just transition remains a guiding principle for the implementation of the European Green Deal and climate policies for the period to 2040. The Council of the European Union's 2022 Recommendation<sup>15</sup> continue to guide Member States on the integration of just transition into national policies. The Council's June 2024 conclusions on Mid-Term Review of the 8th Environmental Action Programme re-affirmed this and invited the new European Commission to explore ways to further mainstream just transition into policies and existing frameworks.
 
 ###### Sectoral Case Study
 
-**The Bioeconomy Demonstration Initiative**  **under the EU Just Transition Fund is**  **providing €10 million funding for projects**  **to pilot and demonstrate the bioeconomy in**  **action within the wider-Midlands region.**
+**The Bioeconomy Demonstration Initiative under the EU Just Transition Fund is providing €10 million funding for projects to pilot and demonstrate the bioeconomy in action within the wider-Midlands region.**
 
 ###### Agriculture
 
-**The funding will support the development**  **of two projects encouraging close**  **collaboration between stakeholders along**  **the bio-based value chain. This feeds**  **into the Government's overall ambition**  **to be a global leader for the bioeconomy,**  **and to integrate sustainable economic**  **development into our economic model.**
+**The funding will support the development of two projects encouraging close collaboration between stakeholders along the bio-based value chain. This feeds into the Government's overall ambition to be a global leader for the bioeconomy, and to integrate sustainable economic development into our economic model.**
 
-**An integrated, structured, and evidence****based approach to identify and plan our**  **response to just transition requirements.**
+**An integrated, structured, and evidencebased approach to identify and plan our response to just transition requirements.**
 
-15 Recommendation on ensuring a fair transition towards climate neutrality EUR-Lex - 32022H0627(04) - EN - EUR-Lex (europa.eu)
+<sup>15</sup> Recommendation on ensuring a fair transition towards climate neutrality EUR-Lex - 32022H0627(04) - EN - EUR-Lex (europa.eu)
 
 ##### 6.1.2 Principle 2: People are equipped with the right skills to be able to participate in and benefit from the future net zero economy
 
@@ -872,11 +869,11 @@ The Human Capital Initiative and Springboard+ provide free or highly subsidised 
 
 ###### Sectoral Case Study
 
-**Upskilling courses in Nearly Zero Energy**  **Buildings/Retrofit skills for construction**  **workers are offered through a network of six**  **Centres of Excellence operated by several**  **Education and Training Boards. These**  **targeted upskilling and reskilling courses**  **are designed to rapidly develop skills for the**  **construction sector. The number of learners**  **availing of these opportunities has increased**  **steadily since the first centre was opened in**  **2020 with a cumulative total of over 11,000**  **enrolments between 2020 and 2024.**
+**Upskilling courses in Nearly Zero Energy Buildings/Retrofit skills for construction workers are offered through a network of six Centres of Excellence operated by several Education and Training Boards. These targeted upskilling and reskilling courses are designed to rapidly develop skills for the construction sector. The number of learners availing of these opportunities has increased steadily since the first centre was opened in 2020 with a cumulative total of over 11,000 enrolments between 2020 and 2024.**
 
 ###### Industry
 
-**People are equipped with the right skills to**  **be able to participate in and benefit from the**  **future net zero economy.**
+**People are equipped with the right skills to be able to participate in and benefit from the future net zero economy.**
 
 ##### 6.1.3 Principle 3: The costs are shared so that the impact is equitable and existing inequalities are not exacerbated
 
@@ -886,13 +883,13 @@ A new EU Social Climate Fund, introduced as part of the *Fit for 55* framework, 
 
 ###### Sectoral Case Study
 
-**A record budget of €240 million was**  **provided to the Warmer Homes Scheme in**  **Budget 2025. The Scheme offers free energy**  **upgrades to eligible homeowners who are**  **most at risk of energy poverty. This is an €83**  **million increase on the scheme's 2023 budget**  **when 5,800 homes benefitted from a budget**  **of €157 million and received fully funded**  **upgrades, leaving these homes warmer, more**  **comfortable, and more affordable to heat.**
+**A record budget of €240 million was provided to the Warmer Homes Scheme in Budget 2025. The Scheme offers free energy upgrades to eligible homeowners who are most at risk of energy poverty. This is an €83 million increase on the scheme's 2023 budget when 5,800 homes benefitted from a budget of €157 million and received fully funded upgrades, leaving these homes warmer, more comfortable, and more affordable to heat.**
 
 ###### Built Environment
 
-**Costs are shared so that the impact is**  **equitable and existing inequalities are**  **not exacerbated.**
+**Costs are shared so that the impact is equitable and existing inequalities are not exacerbated.**
 
-**Following public consultation, a revised Energy**  **Poverty Action Plan will be published to set out**  **a wide range of clear, timebound actions aimed**  **at tackling energy poverty with appropriate**  **governance and evaluation, building on and**  **supplementing existing measures.**
+**Following public consultation, a revised Energy Poverty Action Plan will be published to set out a wide range of clear, timebound actions aimed at tackling energy poverty with appropriate governance and evaluation, building on and supplementing existing measures.**
 
 ##### 6.1.4 Principle 4: Social dialogue to ensure impacted citizens and communities are empowered and are core to the transition process
 
@@ -900,21 +897,21 @@ Engaging with impacted or vulnerable communities is essential to ensure no one i
 
 A new CAW programme will continue to expand to support and encourage local action on climate and community resilience in 2025. Engagements with local and community groups through the CAW programme have so far targeted areas such as retrofitting in deprived areas; public transport in rural Ireland; and specific challenges facing Disabled Persons Organisations, coastal communities and young people.
 
-The Government notes the CCAC's recommendation in their *2024 Agriculture Sectoral*  *Review* for a just transition dialogue with farmers, rural workers and communities to support their understanding of the cost, benefits and incentives of climate actions and to inform future interventions aimed at these groups. As this recommendation encompasses large sections of the population in addition to farmers specifically, it aligns with activities planned under the NDCA as well as sector-specific engagements under the direct remit of the DAFM. These activities will also build on and be informed by the recommendations of current and previous stakeholder-informed processes, including the 2023 National Economic and Social Council report16 and the Government's ongoing Land Use Review17.
+The Government notes the CCAC's recommendation in their *2024 Agriculture Sectoral Review* for a just transition dialogue with farmers, rural workers and communities to support their understanding of the cost, benefits and incentives of climate actions and to inform future interventions aimed at these groups. As this recommendation encompasses large sections of the population in addition to farmers specifically, it aligns with activities planned under the NDCA as well as sector-specific engagements under the direct remit of the DAFM. These activities will also build on and be informed by the recommendations of current and previous stakeholder-informed processes, including the 2023 National Economic and Social Council report<sup>16</sup> and the Government's ongoing Land Use Review<sup>17</sup>.
 
-16 NESC *Just Transition in Agriculture and Land Use 2023* https://www.nesc.ie/publications/exploring-a-justtransition-in-agriculture-and-land-use/
+<sup>16</sup> NESC *Just Transition in Agriculture and Land Use 2023* https://www.nesc.ie/publications/exploring-a-justtransition-in-agriculture-and-land-use/
 
-17 https://www.gov.ie/en/press-release/34bea-government-publishes-phase-i-report-of-the-land-usereview/
+<sup>17</sup> https://www.gov.ie/en/press-release/34bea-government-publishes-phase-i-report-of-the-land-usereview/
 
 ###### Sectoral Case Study
 
-**DECC engaged extensively with citizens and**  **key stakeholder groups on the South Coast**  **Designated Maritime Area Plan for offshore**  **renewable energy, the first maritime spatial**  **plan for offshore renewable energy in Ireland.**  **Engagements included a non-statutory**  **public consultation between August and**  **October 2023 and a 6-week statutory public**  **consultation from 3 May to 14 June 2024,**  **with a further period of consultation in**  **August 2024.**
+**DECC engaged extensively with citizens and key stakeholder groups on the South Coast Designated Maritime Area Plan for offshore renewable energy, the first maritime spatial plan for offshore renewable energy in Ireland. Engagements included a non-statutory public consultation between August and October 2023 and a 6-week statutory public consultation from 3 May to 14 June 2024, with a further period of consultation in August 2024.**
 
 ###### Electricity Sector
 
-**Social dialogue to ensure impacted citizens**  **and communities are empowered and are**  **core to the transition process.**
+**Social dialogue to ensure impacted citizens and communities are empowered and are core to the transition process.**
 
-**Online webinars were also held to provide**  **access to those who could not attend an**  **in-person event, with specific engagement**  **with young people through on-campus**  **engagement with third level students in**  **Cork and Wexford. DECC also appointed**  **a Fisheries Liaison Officer and Community**  **Liaison Officer to continually engage in**  **outreach and communications with fishers**  **and coastal communities.**
+**Online webinars were also held to provide access to those who could not attend an in-person event, with specific engagement with young people through on-campus engagement with third level students in Cork and Wexford. DECC also appointed a Fisheries Liaison Officer and Community Liaison Officer to continually engage in outreach and communications with fishers and coastal communities.**
 
 #### 6.2 Actions for 2025 (actions in bold appear in the Annex)
 
@@ -977,7 +974,7 @@ The total amount committed to selected projects from the Ireland's EU Just Trans
 
 ##### 7.3.1 Priority 1: Generating employment for former peat communities by investing in the diversification of the local economy
 
-###### *Supporting the economic diversification of the local economy through the* *development of the regenerative tourism sector*
+###### *Supporting the economic diversification of the local economy through the development of the regenerative tourism sector*
 
 Fáilte Ireland is supporting the development of regenerative tourism in the Midlands to diversify local economies and strengthen the appeal of the Midlands as a tourist destination.
 
@@ -1011,11 +1008,11 @@ Through Fáilte Ireland, Bord Na Móna were awarded €3.6 million in June 2024 
 
 ##### 7.3.3 Priority 3: Providing former peat communities with smart and sustainable mobility options to enable them to benefit directly from the green transition
 
-###### *Support decarbonisation of fleet for private bus operators and public* *local bus routes*
+###### *Support decarbonisation of fleet for private bus operators and public local bus routes*
 
 This action will progress during 2025, including the provision of expert advice and supports for specific aspects of electrification. Key stakeholders providing advice include ESB Networks, civil engineering designers, electric bus manufacturers, and planning experts. Electrification consultancy and electrification grants will be made available, while at the same time progressing the electrification of an existing diesel Local Link route.
 
-###### *Installation of publicly available charge point infrastructure at community* *centre sites*
+###### *Installation of publicly available charge point infrastructure at community centre sites*
 
 Zero Emissions Vehicles Ireland are supporting the delivery of Destination Charge Point infrastructure across the designated Territory via the EU Just Transition Fund. More detail on this can be found in chapter 14, 14.2.4 'Zero Emissions Vehicles Ireland (ZEVI) programme initiatives'.
 
@@ -1070,7 +1067,7 @@ Government will continue to engage, enable and empower everyone in Irish society
 
 Between 2021 and 2024 over 15,000 members of the public and over 1,000 stakeholders were engaged through the NDCA programme in an active dialogue on climate action and policy. The response was clear and conveyed a sense of urgency and enthusiasm to work with the government. The dialogue also helped identify a substantial number of people and communities (e.g. sports clubs, schools, biodiversity groups, volunteer groups) taking climate action, where people still lack information, knowledge, resources, or capacity to do so, and highlighted the need for 'joined up thinking' and 'ambitious policies' to be reflected at the local level.
 
-###### *8.1.1.1* *Climate Actions Work: a community led campaign of communication* *and engagement on Climate Action*
+###### *8.1.1.1 Climate Actions Work: a community led campaign of communication and engagement on Climate Action*
 
 These insights inspired the development of the 2024 CAW programme. This is a new, first of its kind national engagement and communications campaign to support and encourage action on climate and community resilience. The CAW programme focuses on hearing from, and working with, local communities, focusing on local people and places, encouraging, and supporting climate actions that these communities design and develop themselves. It empowers local communities to build on their work across three key areas:
 
@@ -1078,7 +1075,7 @@ These insights inspired the development of the 2024 CAW programme. This is a new
 - ` Promoting engagement: developing an engagement programme;
 - ` Supporting new activations: providing new opportunities and supporting those who are vulnerable to the transition to climate neutrality or who feel disenfranchised.
 
-###### *8.1.1.2* *Climate Actions Work: Communities of Place and Green Sports* *Club Programmes*
+###### *8.1.1.2 Climate Actions Work: Communities of Place and Green Sports Club Programmes*
 
 In 2024 the CAW programme delivered across two main programme areas:
 
@@ -1090,7 +1087,7 @@ The NDCA team held a series of pilot engagement events in a range of communities
 
 Modelled on the success of the GAA Green Club Programme, DECC worked with National Governing Bodies representing sporting organisations including the Football Association of Ireland, Irish Rugby Football Union, Athletics Ireland, Tennis Ireland, Golf Ireland, and the Federation of Irish Sport to cocreate a Green Club programme for each individual sport. The pilot involved five pilot clubs across Ireland in each sport. The programme supports clubs in taking simple and effective climate action in their grounds and activities in the areas of energy, biodiversity and water.
 
-###### *8.1.1.3* *Climate Actions Work: Resources and Supports*
+###### *8.1.1.3 Climate Actions Work: Resources and Supports*
 
 The programme focuses on encouraging and supporting climate actions that are designed and developed by communities themselves. The goal of the programme is to provide better supports for new and existing climate projects, organisations, and communities across Ireland on their climate journey to i) enhance the capacity of those taking climate action, and ii) support those who are not yet engaged. These supports include:
 
@@ -1110,7 +1107,7 @@ The main deliverables in 2024 under research and innovation included the publica
 - ` A behavioural study on barriers to climate action and persona development employing the MAPPS (Motivation Ability, Processing, Physical Social) behavioural change framework which identified barriers to taking specific climate action and understanding of means to overcoming these barriers.
 
 - ` Three new behavioural research studies including:
-  - *Gap Analysis on Behavioural Research Related to Climate Policy and*  *Interventions (UCD);*
+  - *Gap Analysis on Behavioural Research Related to Climate Policy and Interventions (UCD);*
   - *Encouraging Cooperation in Climate Collective Action Problems (ESRI)*; and
   - *Person Centred Attitudes to Climate Change (DCU)*.
 - ` In 2024 the NDCA team developed a KPI on a Power BI Dashboard to allow policy makers to incorporate social and behavioural research insights into policy design;
@@ -1118,7 +1115,7 @@ The main deliverables in 2024 under research and innovation included the publica
 
 ##### 8.1.3 Measures to Deliver Targets in 2025
 
-###### *8.1.3.1* *National Dialogue on Climate Action (NDCA) 2025*
+###### *8.1.3.1 National Dialogue on Climate Action (NDCA) 2025*
 
 The NDCA team will continue to evolve the national engagement programme in 2025 across the following key deliverables:
 
@@ -1126,7 +1123,7 @@ The NDCA team will continue to evolve the national engagement programme in 2025 
 - ` In 2025, the 7th and 8th National Climate Stakeholder Forums (NCSF) will continue to apply a deliberative workshop approach and function as a consultative forum on climate issues. In 2025 it will continue to host one meeting in Dublin and one in a regional location;
 - ` EPA Climate Conference, Climate Lecture Series and Support Workshops will continue to host a series of annual engagement events.
 
-###### *8.1.3.2* *Climate Actions Work 2025*
+###### *8.1.3.2 Climate Actions Work 2025*
 
 Over the coming year, Climate Actions Work will expand in the following areas:
 
@@ -1134,7 +1131,7 @@ Over the coming year, Climate Actions Work will expand in the following areas:
 - ` Communities of Interest: employing learnings from the community programme to expand the CAW initiative to networks, businesses, and special interest groups;
 - ` Sports Programmes: expanding the Green Club Programme to more sporting organisations and clubs.
 
-##### *8.1.3.3* *Research and Innovation Programme 2025*
+###### *8.1.3.3 Research and Innovation Programme 2025*
 
 The NDCA team will continue to evolve the National Research and Innovation Programme in 2025 across the following:
 
@@ -1188,7 +1185,7 @@ To achieve this, the public sector strives to:
 - Strengthen climate governance frameworks in public sector bodies;
 - Prioritise areas of action to enhance climate literacy in the public sector;
 - Implement policies to decarbonise the public sector vehicle fleet, and to reduce the numbers of unsustainable journeys generated by public sector activity and decarbonise and retrofit public sector buildings;
-- Fully implement the *Buying Greener: Green Public Procurement Strategy and*  *Action Plan 2024–2027.*
+- Fully implement the *Buying Greener: Green Public Procurement Strategy and Action Plan 2024–2027.*
 
 ##### Expected Outcomes
 
@@ -1206,7 +1203,7 @@ Public sector climate action policy has continued to evolve across the successiv
 
 Emissions from public services have decreased by 2.7% in 2023 compared to 2022 emissions, due to a decrease in natural gas and oil use in the public services sector.
 
-Table 3. Public Sector GHG Emissions, 202318
+Table 3. Public Sector GHG Emissions, 2023<sup>18</sup>
 
 | Total Emissions Mt CO2eq | Public Sector Share of Total GHG Emissions | Public Sector Emissions Mt CO2eq |
 | --- | --- | --- |
@@ -1221,7 +1218,7 @@ The *Public Sector Climate Action Mandate* applies to all bodies covered by deca
 
 The mandate highlights the main climate action objectives for public bodies and is reviewed annually – refer to Appendix 1 for the full *Public Sector Climate Action Mandate*.
 
-18 EPA-Provisional-GHG-Report-Jul24-v6.pdf
+<sup>18</sup> EPA-Provisional-GHG-Report-Jul24-v6.pdf
 
 Figures in Table 3 are the "Public Services" figures from the EPA Inventory category 1.A.4.a. The source for Public Services emissions is the SEAI Energy Balance, specifically: Water Supply, Sewerage, and Waste Management (NACE 36-39); Public Administration (NACE 84); Education (NACE 85); and Health, Residential Care, and Social Work activities (NACE 86-88). Most of the emissions in 1.A.4.a are related to the heating of buildings. The following are not included: transport emissions related to public sector fleet (captured in the transport sector 1.A.3); and emissions associated with the generation of the electricity being used (captured in 1.A.1)
 
@@ -1231,7 +1228,7 @@ In 2024 SEAI re-developed the M&R process to track the 2030 public sector target
 
 ##### 9.2.3 Climate Action Roadmaps
 
-Each public sector body to which the mandate applies will develop a *Climate Action*  *Roadmap*, setting out how it will deliver on its energy efficiency and emissions reduction targets. In Q2 2024 updated guidance was published, reflecting the changes to the Mandate, to support the preparation Roadmaps. In 2024, 42% of public sector bodies submitted a *Climate Action Roadmap* to the SEAI. An enhanced programme of engagement is being planned for 2025 to include additional briefings, clinics and information circulars to improve Roadmap completion rates. This will be complemented by enhanced communication and targeted system reminders via the SEAI M&R System. New guidance will be developed by DECC, SEAI and the EPA to support the implementation of this updated 2025 mandate.
+Each public sector body to which the mandate applies will develop a *Climate Action Roadmap*, setting out how it will deliver on its energy efficiency and emissions reduction targets. In Q2 2024 updated guidance was published, reflecting the changes to the Mandate, to support the preparation Roadmaps. In 2024, 42% of public sector bodies submitted a *Climate Action Roadmap* to the SEAI. An enhanced programme of engagement is being planned for 2025 to include additional briefings, clinics and information circulars to improve Roadmap completion rates. This will be complemented by enhanced communication and targeted system reminders via the SEAI M&R System. New guidance will be developed by DECC, SEAI and the EPA to support the implementation of this updated 2025 mandate.
 
 ##### 9.2.4 Reduce Your Use Campaign (RYU)
 
@@ -1239,13 +1236,13 @@ All public sector bodies implemented and promoted energy saving actions over the
 
 ##### 9.2.5 Public Sector Bodies to which the Public Sector Mandate does not apply
 
-The public sector climate action mandate does not apply to commercial semi-state bodies (CSB), the school sector, or local authorities.19
+The public sector climate action mandate does not apply to commercial semi-state bodies (CSB), the school sector, or local authorities.<sup>19</sup>
 
 ###### *Commercial Semi-State Bodies (CSB)*
 
 Since 2023, NewERA has provided DECC with biannual updates which have outlined continuing progress amongst the CSBs in meeting the Framework commitments. In its most recent update, NewERA notes that all 26 CSBs have climate action objectives in place that have been approved at Board level, including targets in relation to energy efficiency and GHG emissions reduction.
 
-19 Local authorities covered in chapter 18 of the Climate Action Plan.
+<sup>19</sup> Local authorities covered in chapter 18 of the Climate Action Plan.
 
 From 2025, NewERA's reporting on the implementation of the Framework across the semi-state sector will move to an annual basis. Further consideration will be given to the relationship between the CSBs' reporting obligations under the Framework and the disclosures that many CSBs will be required to make in accordance with the Corporate Sustainability Reporting Directive (CSRD), once CSRD reporting is well established.
 
@@ -1261,25 +1258,25 @@ The commitment to undertake an annual survey of public sector climate literacy p
 
 ##### 9.2.7 Circular Economy and Green Public Procurement
 
-The Government has published and periodically updates its *Whole of Government Circular*  *Economy Strategy*. The *Buying Greener: Green Public Procurement Strategy and Action Plan*  *2024–2027*20 approved by Government, and published in April 2024, will play a key role in driving the implementation of green and circular procurement practices across the public sector.
+The Government has published and periodically updates its *Whole of Government Circular Economy Strategy*. The *Buying Greener: Green Public Procurement Strategy and Action Plan 2024–2027*<sup>20</sup> approved by Government, and published in April 2024, will play a key role in driving the implementation of green and circular procurement practices across the public sector.
 
 ##### 9.2.8 Ambitious Cross-cutting Decarbonisation
 
-###### *SEAI Annual Report on Public Sector Decarbonisation and Energy* *Efficiency Performance*
+###### *SEAI Annual Report on Public Sector Decarbonisation and Energy Efficiency Performance*
 
 Public bodies are required to report annual energy data to the SEAI using their online national energy M&R system. SEAI launched a new M&R system in 2024. It will track individual public bodies' progress towards mandated energy targets and will also track public bodies' compliance with mandated actions. The Annual Report 2023 on Public Sector Energy Performance, which reports on 2022 data, shows that the 345 public bodies and 3,015 schools who reported, collectively improved their energy efficiency by 32.5% since 2009.
 
 ###### *Retrofitting and Improving the Energy Efficiency of Public Sector Buildings*
 
-There are between 12,500 and 13,700 buildings in the public sector. Buildings account for 45-50%21 of the energy consumed by the public sector and almost half of total energy related GHG emissions.
+There are between 12,500 and 13,700 buildings in the public sector. Buildings account for 45-50%<sup>21</sup> of the energy consumed by the public sector and almost half of total energy related GHG emissions.
 
 The combined total primary energy consumption of the 345 public bodies and 3,015 schools which reported (representing 99% of the energy consumption of the sector) was 9,888 GWh, and total energy related GHG emissions were 1,736 KtCO2. Non-electricity GHG emissions had decreased by 3.9% from the GHG baseline, while total emissions had decreased by 17.3%. SEAI supports retrofitting and improving the energy efficiency and decarbonisation of public buildings through its public Sector Pathfinder Programme.
 
 ###### *Decarbonisation of Public Sector Fleet and Journeys Generated by Sector*
 
-Emissions from transport account for 28% of the public sector's overall GHG emissions, the second largest portion after buildings. (see chapter 14 for further information on electrifying the vehicle fleets of public sector organisations). The sector also generates transport demand through employee commutes and service users. To make those journeys more sustainable public sector bodies are encouraged to apply for the Smarter Travel Mark. Since the Mark was launched in May 2023, 37 public sector organisations have already been awarded the Mark, with a potential reach of approximately 48,000 staff and 98,000 students. These organisations have provided sustainable mobility facilities such as cycle parking, showers, lockers and drying rooms, and over 1,500 car parking spaces have been decommissioned across the public sector organisations awarded the Mark. Work to develop a new strategy *Moving Together – A Strategic Approach to the Improved Efficiency of the Transport System in*  *Ireland* (see chapter 14), which will build on related public sector initiatives in transport, took place in 2024. The success of future initiatives will depend on strong leadership from all sectors of the economy and Government to help reduce unsustainable transport journeys, but particularly from the public sector. There is a clear need to embed demand management principles and practices across the sector, providing guidance and support to replicate good practice and build on existing mechanisms like the NTA's Smarter Travel Mark and the SEAI's M&R System, to give full effect to transport-related objectives under the *Public Sector*  *Climate Action Mandate.*
+Emissions from transport account for 28% of the public sector's overall GHG emissions, the second largest portion after buildings. (see chapter 14 for further information on electrifying the vehicle fleets of public sector organisations). The sector also generates transport demand through employee commutes and service users. To make those journeys more sustainable public sector bodies are encouraged to apply for the Smarter Travel Mark. Since the Mark was launched in May 2023, 37 public sector organisations have already been awarded the Mark, with a potential reach of approximately 48,000 staff and 98,000 students. These organisations have provided sustainable mobility facilities such as cycle parking, showers, lockers and drying rooms, and over 1,500 car parking spaces have been decommissioned across the public sector organisations awarded the Mark. Work to develop a new strategy *Moving Together – A Strategic Approach to the Improved Efficiency of the Transport System in Ireland* (see chapter 14), which will build on related public sector initiatives in transport, took place in 2024. The success of future initiatives will depend on strong leadership from all sectors of the economy and Government to help reduce unsustainable transport journeys, but particularly from the public sector. There is a clear need to embed demand management principles and practices across the sector, providing guidance and support to replicate good practice and build on existing mechanisms like the NTA's Smarter Travel Mark and the SEAI's M&R System, to give full effect to transport-related objectives under the *Public Sector Climate Action Mandate.*
 
-21 SEAI Annual Report on Public Sector Energy Performance, section 3.3
+<sup>21</sup> SEAI Annual Report on Public Sector Energy Performance, section 3.3
 
 #### 9.3 Actions for 2025
 
@@ -1320,9 +1317,9 @@ Carbon Pricing and 10 Cross-Cutting Policies
 
 ##### 10.1.1 Carbon tax and the transition to a low carbon economy
 
-Budget 2025 allocated €951 million in carbon tax revenues22 to a range of programmes supporting Ireland's transition to a low carbon economy and protecting those most vulnerable as part of this transition, an increase of €163 million on 2024. In line with the approach taken in previous years, and as committed to in the Programme for Government, allocations were prioritised to targeted social welfare interventions; to residential and community energy efficiency upgrades; and to programmes to incentivise the agriculture sector to farm in a greener and more sustainable way.
+Budget 2025 allocated €951 million in carbon tax revenues<sup>22</sup> to a range of programmes supporting Ireland's transition to a low carbon economy and protecting those most vulnerable as part of this transition, an increase of €163 million on 2024. In line with the approach taken in previous years, and as committed to in the Programme for Government, allocations were prioritised to targeted social welfare interventions; to residential and community energy efficiency upgrades; and to programmes to incentivise the agriculture sector to farm in a greener and more sustainable way.
 
-Budget analysis sets out that the impact of the planned 2025 increase in carbon tax and accompanying social protection package continues to be progressive, with households in the bottom five income deciles better off due to the measures funded by additional carbon tax funds.23.
+Budget analysis sets out that the impact of the planned 2025 increase in carbon tax and accompanying social protection package continues to be progressive, with households in the bottom five income deciles better off due to the measures funded by additional carbon tax funds.<sup>23</sup>.
 
 ##### 10.1.2 EU Emissions Trading System
 
@@ -1332,9 +1329,9 @@ EU Member States have the option of applying for a derogation from the requireme
 
 A new EU Social Climate Fund, introduced as part of the Fit for 55 framework, will operate over the period 2026–2032 with up to €663 million available to Ireland from EU resources to invest under its Social Climate Plan. The Plan will target supports to mitigate the impacts of the increases in the costs of fossil fuels over time on the most vulnerable.
 
-22 See Department of Finance (2024) paper: Carbon Tax Exchequer Revenue Projections 2024-2030
+<sup>22</sup> See Department of Finance (2024) paper: Carbon Tax Exchequer Revenue Projections 2024-2030
 
-23 *Budget 2025 The Use of Carbon Tax Funds*, available from www.budget.gov.ie
+<sup>23</sup> *Budget 2025 The Use of Carbon Tax Funds*, available from www.budget.gov.ie
 
 ##### 10.1.3 Mobilising Investment for Climate Action
 
@@ -1354,7 +1351,7 @@ Up to €3.15 billion in the ICNF is being set aside for the multi-annual fundin
 
 Ireland is committed to the implementation of a series of progressive green budgeting reforms to better embed climate and environmental goals within the budgetary process, with a view to improving outcomes. To support these reforms, Ireland continues to actively participate in the European Commission's Green Budget Expert Group, the OECD Paris Collaborative on Green Budgeting, and participates in the Coalition of Finance Ministers for Climate Action.
 
-A number of process changes were introduced from Revised Estimate Volume 2024 in the interests of improved data collection and more detailed assessment, as well as improved communication and transparency. These processes are in iterative development, with work in 2025 focussing on integration with performance reporting, linking allocation decisions to outcomes and impacts. As part of this process, the annual outline of the climate and environmental expenditure allocated as part of the Revised Estimates Volume 2025 will be available at https://www.gov.ie/en/collection/a92af-green-budgeting/ once published. As part of Budget 2025, the Department of Finance has undertaken a review of its Green Budgeting analysis and published updates as part of the Budget in its updated *Beyond*  *GDP – Quality of Life Assessment* publication24.
+A number of process changes were introduced from Revised Estimate Volume 2024 in the interests of improved data collection and more detailed assessment, as well as improved communication and transparency. These processes are in iterative development, with work in 2025 focussing on integration with performance reporting, linking allocation decisions to outcomes and impacts. As part of this process, the annual outline of the climate and environmental expenditure allocated as part of the Revised Estimates Volume 2025 will be available at https://www.gov.ie/en/collection/a92af-green-budgeting/ once published. As part of Budget 2025, the Department of Finance has undertaken a review of its Green Budgeting analysis and published updates as part of the Budget in its updated *Beyond GDP – Quality of Life Assessment* publication<sup>24</sup>.
 
 ##### 10.1.5 Mobilising Private Sector Investment
 
@@ -1362,7 +1359,7 @@ The €500 million Home Energy Upgrade Loan Scheme, launched in April 2024, enab
 
 Ireland's Irish Sovereign Green Bond programme continues to raise significant resources on the capital markets for allocation into climate-related investments, with the most recent allocation report listing €521 million of allocations to eligible green projects during 2023, representing 15.3% of climate and environmental related expenditure during the year.
 
-24 See Budget 2025: Beyond GDP - Quality of Life Assessment, Green Budgeting (Chapter 6): Budget 2025: Beyond GDP – Quality of Life Assessment
+<sup>24</sup> See Budget 2025: Beyond GDP - Quality of Life Assessment, Green Budgeting (Chapter 6): Budget 2025: Beyond GDP – Quality of Life Assessment
 
 ##### 10.1.6 Promoting a Sustainable Financial System
 
@@ -1384,11 +1381,11 @@ A revised and strengthened NPF and the Planning and Development Act are high lev
 
 *Harnessing Digital – The Digital Ireland Framework*, published in 2022, reflects Ireland's ambition to continue to be a digital leader at the heart of European and global digital developments. It sets out a roadmap to drive the digital transition across our economy and society, and it complements work towards achieving Ireland's climate targets, with our green and digital ambitions re-enforcing each other. It includes targets, high-level workstreams and deliverables across four dimensions, in line with the EU's Digital Decade 2030 - Digital Transformation of Business; Skills; Digital Infrastructure; and the Digitalisation of Public Services.
 
-The Government also continues to support remote working through its *Making Remote*  *Work: National Remote Work Strategy* as part of its wider commitment to increased participation in the labour market; more balanced regional development; improved work/ life balance; reduced commuting times; and reduced transport-related carbon emissions.
+The Government also continues to support remote working through its *Making Remote Work: National Remote Work Strategy* as part of its wider commitment to increased participation in the labour market; more balanced regional development; improved work/ life balance; reduced commuting times; and reduced transport-related carbon emissions.
 
 ##### 10.1.9 Bioeconomy
 
-The bioeconomy has been fully embraced in Ireland through the *National Policy Statement*  *on the Bioeconomy* 2018 and the national *Bioeconomy Action Plan 2023–2025*. In 2024, the development of our bioeconomy was supported through programmes such as the EU Just Transition Fund and the Shared Island Fund. The potential for uptake of technologies such as biotechnology and biomanufacturing, and the uptake of biobased products such as biochar, to contribute to climate action was recognised in CAP24 and will be considered for a new Bioeconomy Strategy for Ireland in 2025.
+The bioeconomy has been fully embraced in Ireland through the *National Policy Statement on the Bioeconomy* 2018 and the national *Bioeconomy Action Plan 2023–2025*. In 2024, the development of our bioeconomy was supported through programmes such as the EU Just Transition Fund and the Shared Island Fund. The potential for uptake of technologies such as biotechnology and biomanufacturing, and the uptake of biobased products such as biochar, to contribute to climate action was recognised in CAP24 and will be considered for a new Bioeconomy Strategy for Ireland in 2025.
 
 #### 10.2 Actions for 2025
 
@@ -1417,7 +1414,7 @@ The bioeconomy has been fully embraced in Ireland through the *National Policy S
 ##### State of Play
 
 - Electricity accounted for 12.5% of Ireland's GHG emissions in 2023. Between 2018 and 2023, electricity emissions decreased by 26.2%, to a provisional ~7.6 MtCO2eq. in 2023.
-- The 2023 figure represents a 22% decrease on the 2021 emissions which had risen to 9.89 MtCO2eq.25
+- The 2023 figure represents a 22% decrease on the 2021 emissions which had risen to 9.89 MtCO2eq.<sup>25</sup>
 
 ##### Trajectory
 
@@ -1425,11 +1422,11 @@ The 2023–2050 EPA Projections Report indicates that while annual emissions are
 
 ##### Trends
 
-The 22% reduction in emissions in the electricity sector is due to an increase in the share of renewable electricity generation, from 38.6% to 40.7% from 2022 to 2023, with wind energy accounting for 33.7% of electricity supply (up from 33.1%), and an increase in net imports of electricity, rising from 1% in 2022 to 10% in 2023, resulting in a reduction in the use of coal-, oil-, and gas-fired plant for domestic generation.26
+The 22% reduction in emissions in the electricity sector is due to an increase in the share of renewable electricity generation, from 38.6% to 40.7% from 2022 to 2023, with wind energy accounting for 33.7% of electricity supply (up from 33.1%), and an increase in net imports of electricity, rising from 1% in 2022 to 10% in 2023, resulting in a reduction in the use of coal-, oil-, and gas-fired plant for domestic generation.<sup>26</sup>
 
-25 Environmental Protection Agency (EPA), *GHG Provisional Emissions Inventory 1990–2023*, July 2024.
+<sup>25</sup> Environmental Protection Agency (EPA), *GHG Provisional Emissions Inventory 1990–2023*, July 2024.
 
-26 For greater detail see, https://www.seai.ie/publications/Energy-Supply-and-Security-of-Supply-Part-A. pdf
+<sup>26</sup> For greater detail see, https://www.seai.ie/publications/Energy-Supply-and-Security-of-Supply-Part-A. pdf
 
 ##### Actions
 
@@ -1465,13 +1462,13 @@ A DECC led subgroup of the Accelerating Renewable Electricity Taskforce was esta
 
 ##### 11.1.1 Analysis of sectoral emissions
 
-Considerable progress has been made in decarbonising the electricity sector, which resulted in the reduction in electricity generation emissions of 22% in 202327, against an increase in electricity demand (+3%). This reduction was due to an increase in both the use of indigenous renewable electricity generation sources (over 6 GW installed capacity by end-2023) and electricity imports, allowing for a reduction in fossil-based domestic generation.
+Considerable progress has been made in decarbonising the electricity sector, which resulted in the reduction in electricity generation emissions of 22% in 2023<sup>27</sup>, against an increase in electricity demand (+3%). This reduction was due to an increase in both the use of indigenous renewable electricity generation sources (over 6 GW installed capacity by end-2023) and electricity imports, allowing for a reduction in fossil-based domestic generation.
 
-Ireland remains a world leader in both wind generation and the integration of nonsynchronous renewable electricity onto the grid. Wind energy accounted for 33.7% of electricity generation in Ireland in 2023, with a further 7% coming from other renewable sources, such as solar, hydro, and biomass.
+Ireland remains a world leader in both wind generation and the integration of non-synchronous renewable electricity onto the grid. Wind energy accounted for 33.7% of electricity generation in Ireland in 2023, with a further 7% coming from other renewable sources, such as solar, hydro, and biomass.
 
 Interconnection continues to increase in importance, helping us and our European partners balance electricity supply and demand between countries. Our interconnectivity is expanding, with the 500 MW Greenlink Interconnector to Great Britain due to come onstream in early 2025 and the 700 MW Celtic Interconnector to France in 2027.
 
-27 Environmental Protection Agency (EPA), *GHG Provisional Emissions Inventory 1990–2023*, July 2024.
+<sup>27</sup> Environmental Protection Agency (EPA), *GHG Provisional Emissions Inventory 1990–2023*, July 2024.
 
 #### 11.2 Actions and Updates
 
@@ -1587,15 +1584,15 @@ The Future Framework for Offshore Renewable Energy, under the guiding principles
 
 - Industry accounted for 10.4% of Ireland's GHG emissions in 2023;
 - Between 2018 and 2023, industry emissions decreased by 9.6%, to a provisional ~6.29 MtCO2eq. in 2023;
-- The 2023 figure represents a 11.3% decrease on the peak of 7.09 MtCO2eq. in 2021.28
+- The 2023 figure represents a 11.3% decrease on the peak of 7.09 MtCO2eq. in 2021.<sup>28</sup>
 
 ##### Trajectory
 
-The 2023–2050 EPA Projections Report indicates that while annual emissions are reducing for the first carbon budget period, mitigation will be insufficient. The projected excess will be ~3 MtCO2eq. for the first budgetary period and ~7 MtCO2eq. for the second (2026– 2030) budgetary period.29
+The 2023–2050 EPA Projections Report indicates that while annual emissions are reducing for the first carbon budget period, mitigation will be insufficient. The projected excess will be ~3 MtCO2eq. for the first budgetary period and ~7 MtCO2eq. for the second (2026– 2030) budgetary period.<sup>29</sup>
 
-28 Environmental Protection Agency (EPA), *GHG Provisional Emissions Inventory 1990-2023*, July 2024.
+<sup>28</sup> Environmental Protection Agency (EPA), *GHG Provisional Emissions Inventory 1990-2023*, July 2024.
 
-29 Environmental Protection Agency (EPA), *Ireland's Greenhouse Gas Emissions Projections 2023–2050*.
+<sup>29</sup> Environmental Protection Agency (EPA), *Ireland's Greenhouse Gas Emissions Projections 2023–2050*.
 
 ##### Trends
 
@@ -1620,15 +1617,15 @@ CAP25 actions are seeking solutions to the challenging problems in construction 
 
 ##### 12.1.1 Progress and trajectory
 
-2018 to 2023 was a period of economic growth yet the sector's emissions have gradually decreased by 9.6% since 2018, except for a post-Covid high in 2021. The reduction in emissions contributes to the growing evidence of a partial decoupling of industrial emissions from economic growth. Emissions decreased by 5.1% in 2023 relative to 2022, and overall, by 9.6% relative to 2018.30 Fuel switching away from carbon intensive fuels to lower carbon ones has been one of the primary drivers for the reduction to date. Significant industry investments in decarbonisation by some of Ireland's largest industrial emitters are also driving mitigation, as these companies embed climate action into their activities. The shift towards electrification and zero- or low-carbon fuels in manufacturing will need to be accelerated to deliver on the sectoral targets.
+2018 to 2023 was a period of economic growth yet the sector's emissions have gradually decreased by 9.6% since 2018, except for a post-Covid high in 2021. The reduction in emissions contributes to the growing evidence of a partial decoupling of industrial emissions from economic growth. Emissions decreased by 5.1% in 2023 relative to 2022, and overall, by 9.6% relative to 2018.<sup>30</sup> Fuel switching away from carbon intensive fuels to lower carbon ones has been one of the primary drivers for the reduction to date. Significant industry investments in decarbonisation by some of Ireland's largest industrial emitters are also driving mitigation, as these companies embed climate action into their activities. The shift towards electrification and zero- or low-carbon fuels in manufacturing will need to be accelerated to deliver on the sectoral targets.
 
 The sector's carbon budget for the period 2021–2025 is 30 MtCO2eq. The sector has used up 20 MtCO2eq in the first three years of the carbon budget, or 66.7% (23.6% in 2021, 22.1% in 2022 and 21% in 2023). The sector now needs to emit an average of 5 MtCO2eq. annually in 2024 and 2025 to achieve its first carbon budget.
 
-The EPA's WEM scenario in their Greenhouse Gas Emissions Projections 2023-2050 shows the sector's emissions on a pathway to exceed the carbon budget by ~3 MtCO2eq. in the period 2021–2025, and ~7 MtCO2eq.31 in the period 2026–2030. The latest projections are an improvement on the EPA's previous projections that showed emissions exceeding the first and second carbon budgets by ~4.4 MtCO2eq. and ~9.5 MtCO2eq., respectively. While the reduction in projected emissions is noted, the sector remains off track to meet its emissions reduction targets. CAP25 will build on the progress made in previous iterations of the plan, accelerating mitigation measures for the remaining carbon budget period.
+The EPA's WEM scenario in their Greenhouse Gas Emissions Projections 2023-2050 shows the sector's emissions on a pathway to exceed the carbon budget by ~3 MtCO2eq. in the period 2021–2025, and ~7 MtCO2eq.<sup>31</sup> in the period 2026–2030. The latest projections are an improvement on the EPA's previous projections that showed emissions exceeding the first and second carbon budgets by ~4.4 MtCO2eq. and ~9.5 MtCO2eq., respectively. While the reduction in projected emissions is noted, the sector remains off track to meet its emissions reduction targets. CAP25 will build on the progress made in previous iterations of the plan, accelerating mitigation measures for the remaining carbon budget period.
 
-30 A Conscious Decoupling: the relationship between economy activity and greenhouse gas emissions in Ireland. gov.ie - Economic Insights - Spring 2023 (www.gov.ie).
+<sup>30</sup> A Conscious Decoupling: the relationship between economy activity and greenhouse gas emissions in Ireland. gov.ie - Economic Insights - Spring 2023 (www.gov.ie).
 
-31 Based on EPA's 2023–2050 projections, using projection figures for 2024–2030 and EPA emissions inventories from 2021–2023.
+<sup>31</sup> Based on EPA's 2023–2050 projections, using projection figures for 2024–2030 and EPA emissions inventories from 2021–2023.
 
 ![Figure 2. Industry Sector Emissions Relative to the Sectoral Emission Ceilings and EPA's 'WAM' Scenario Projections](assets/p098-f01.webp)
 
@@ -1654,19 +1651,19 @@ Electrification of manufacturing processes, the use of biomass and biogas for he
 
 ###### *Roadmap for the Decarbonisation of Industrial Heat*
 
-Key Government actions delivered in 2024 include the publication of the *Roadmap for the*  *Decarbonisation of Industrial Heat*. 32 This Roadmap outlines the necessary trajectory to meet the sector's decarbonisation targets set out under the Climate Action Plan.
+Key Government actions delivered in 2024 include the publication of the *Roadmap for the Decarbonisation of Industrial Heat*. <sup>32</sup> This Roadmap outlines the necessary trajectory to meet the sector's decarbonisation targets set out under the Climate Action Plan.
 
 The Department of Enterprise, Trade and Employment (DETE) is advancing a programme of work to address the barriers to industry decarbonisation, working across the system to identify the policies and levers that will unlock carbon abatement opportunities. DETE will ensure that €300 million will be available to drive the decarbonisation for the sector over the coming years.
 
-###### *Reducing Embodied Carbon in Cement and Concrete through Public* *Procurement*
+###### *Reducing Embodied Carbon in Cement and Concrete through Public Procurement*
 
-DETE's 2024 report *Reducing embodied carbon in cement and concrete through Public*  *Procurement in Ireland* highlights the purchasing power of the State to drive a change on the demand-side, such that construction materials producers, developers and builders are incentivised to reduce the embodied carbon in construction.
+DETE's 2024 report *Reducing embodied carbon in cement and concrete through Public Procurement in Ireland* highlights the purchasing power of the State to drive a change on the demand-side, such that construction materials producers, developers and builders are incentivised to reduce the embodied carbon in construction.
 
 The report identified four areas for attention to drive public bodies to better procure cement products and construction projects broadly, to send appropriate market signals to the sector. These include measures such as using less concrete and less cement by designing, specifying, and managing products on site better; specifying lower carbon concrete; specifying lower carbon cement; and introducing broader carbon management systems for large infrastructure projects.
 
-32 Roadmap for the Decarbonisation of Industrial Heat - DETE (enterprise.gov.ie)
+<sup>32</sup> Roadmap for the Decarbonisation of Industrial Heat - DETE (enterprise.gov.ie)
 
-New technical guidance has been issued to all Government departments and local authorities for the implementation of these measures on projects commencing design from 1 September 2024. This guidance is aligned with forthcoming EU regulations under the Energy Performance of Buildings Directive, which will similarly require a whole lifecycle GHG emissions assessment for many new buildings.
+New technical guidance has been issued to all Government departments and local authorities for the implementation of these measures on projects commencing design from 1 September 2024. This guidance is aligned with forthcoming EU regulations under the Energy Performance of Buildings Directive, which will similarly require a whole life-cycle GHG emissions assessment for many new buildings.
 
 Public bodies are now required under the *Public Sector Mandate* to use best practice project design to reduce embodied carbon; procure concretes with clinker replacements (lower carbon); and require that large construction projects produce a whole life-cycle GHG emissions assessment.
 
@@ -1741,7 +1738,7 @@ The first carbon budget allocates 36 MtCO2eq. for the two sectoral emissions cei
 
 ###### *Standards and Regulations*
 
-The CCAC's 2024 review of the built environment noted an urgent need to reduce and ultimately phase out Ireland's fossil fuels and replace heating systems with lowcarbon alternatives such as heat pumps and district heating systems. In support of these goals, fossil fuel boilers have already been effectively phased out in new dwellings and Government has approved the General Scheme of the Heat (Networks and Miscellaneous Provisions) Bill 2024. Furthermore, a roadmap to phase out fossil fuel boilers in existing buildings is being prepared under the auspices of the Heat and Built Environment Taskforce to align with EPBD (Energy Performance of Buildings Directive) requirements. An embodied GHG emissions calculation methodology is under development for Q3 2025 by SEAI which will be aligned with EPBD embodied GHG reporting requirements.
+The CCAC's 2024 review of the built environment noted an urgent need to reduce and ultimately phase out Ireland's fossil fuels and replace heating systems with low-carbon alternatives such as heat pumps and district heating systems. In support of these goals, fossil fuel boilers have already been effectively phased out in new dwellings and Government has approved the General Scheme of the Heat (Networks and Miscellaneous Provisions) Bill 2024. Furthermore, a roadmap to phase out fossil fuel boilers in existing buildings is being prepared under the auspices of the Heat and Built Environment Taskforce to align with EPBD (Energy Performance of Buildings Directive) requirements. An embodied GHG emissions calculation methodology is under development for Q3 2025 by SEAI which will be aligned with EPBD embodied GHG reporting requirements.
 
 ###### *EU Legislation and Standards*
 
@@ -1757,7 +1754,7 @@ The general scheme of the proposed Heat Bill has been approved by Government and
 
 The legislation will: support the development and expansion of district heating networks by public, private and utility actors; ensure price protections for new district heating customers and existing communal heating consumers; provide for a licencing regime for suppliers, builders and operators of district heating; provide pathway provisions for State ownership of privately developed heat networks; and provide for plan-led development of heat networks. Furthermore, building on the National Heat Study, a Heat Policy Statement will be published for public consultation and the terms and conditions for the Support Scheme for Renewable Heat are being updated to accommodate funding support for large scale district heating projects.
 
-To further support the decarbonisation of the heat sector, Government has agreed to the introduction of the Renewable Heat Obligation (RHO), with scheme parameters now being finalised for approval. The RHO will obligate suppliers over a certain threshold to ensure a proportion of the energy they supply is renewable, and it will incentivise the production of indigenously produced biomethane, in line with the *National Biomethane*  *Strategy* published in 2024.
+To further support the decarbonisation of the heat sector, Government has agreed to the introduction of the Renewable Heat Obligation (RHO), with scheme parameters now being finalised for approval. The RHO will obligate suppliers over a certain threshold to ensure a proportion of the energy they supply is renewable, and it will incentivise the production of indigenously produced biomethane, in line with the *National Biomethane Strategy* published in 2024.
 
 The Infrastructure, Climate and Nature Fund (ICNF) announced by the Government in Budget 2024 offers one potential funding source to support the delivery of measures to reduce emissions in the built environment sector.
 
@@ -1767,35 +1764,35 @@ The policies and measures introduced under the National Residential Retrofit Pla
 
 ![](assets/p106-f01.webp)
 
-###### *Developments under the National Residential Retrofit Plan during* *2024 include:*
+###### *Developments under the National Residential Retrofit Plan during 2024 include:*
 
 ##### Pillar 1 Driving Demand and Activity
 
-**The Warmer Homes Scheme is delivering a greater volume of deeper and more complex**  **upgrades for households at risk of energy poverty with significantly shorter wait times.**
+**The Warmer Homes Scheme is delivering a greater volume of deeper and more complex upgrades for households at risk of energy poverty with significantly shorter wait times.**
 
-**New and enhanced supports were introduced for projects focused solely on residential**  **upgrades; retrofitting multi-unit developments; and area-based home retrofit projects.**
+**New and enhanced supports were introduced for projects focused solely on residential upgrades; retrofitting multi-unit developments; and area-based home retrofit projects.**
 
 **In October, SEAI launched a Pilot Scheme to retrofit traditional built homes.**
 
-**In July, SEAI launched a pilot scheme to deliver additional retrofits to households at risk of**  **energy poverty, leveraging private investment from the obligated parties under the Energy**  **Efficiency Obligation Scheme.**
+**In July, SEAI launched a pilot scheme to deliver additional retrofits to households at risk of energy poverty, leveraging private investment from the obligated parties under the Energy Efficiency Obligation Scheme.**
 
-**The final report on Government's Warmth and Wellbeing pilot scheme was published in July.**  **This report shows evidence of the benefits of home energy upgrades to both the physical and**  **mental health of participants over a three-year period following their energy efficiency upgrade.**
+**The final report on Government's Warmth and Wellbeing pilot scheme was published in July. This report shows evidence of the benefits of home energy upgrades to both the physical and mental health of participants over a three-year period following their energy efficiency upgrade.**
 
-**A number of changes to SEAI scheme rules were introduced to make the process of accessing**  **heat pump grants easier for homeowners.**
+**A number of changes to SEAI scheme rules were introduced to make the process of accessing heat pump grants easier for homeowners.**
 
-**The VAT rate for the installation of heat pumps will reduce to 9%, the lowest rate allowable**  **under the VAT Directive.**
+**The VAT rate for the installation of heat pumps will reduce to 9%, the lowest rate allowable under the VAT Directive.**
 
 ##### Pillar 2 Funding and Financing
 
 **In 2024, a total of €527 million was allocated to support residental retrofit across Government.**
 
-**In April, the €500 million Home Energy Upgrade Loan Scheme was launched offering retrofit**  **loans from 3%.**
+**In April, the €500 million Home Energy Upgrade Loan Scheme was launched offering retrofit loans from 3%.**
 
 ##### Pillar 3 Skills and Standards
 
-**Six Nearly Zero Energy Building (NZEB)/Retrofit Centres of Excellence are operational**  **expanding availability and uptake of NZEB and retrofit upskilling/reskilling courses.**
+**Six Nearly Zero Energy Building (NZEB)/Retrofit Centres of Excellence are operational expanding availability and uptake of NZEB and retrofit upskilling/reskilling courses.**
 
-**D/FHERIS has launched a Domestic Heat Pump Installation Incentivisation Scheme for**  **plumbers seeking to upskill as SEAI-registered heat pump installers accelerating the adoption**  **of heat pumps by boosting the supply chain's installation capacity.**
+**D/FHERIS has launched a Domestic Heat Pump Installation Incentivisation Scheme for plumbers seeking to upskill as SEAI-registered heat pump installers accelerating the adoption of heat pumps by boosting the supply chain's installation capacity.**
 
 ###### *Rental Sector*
 
@@ -1821,7 +1818,7 @@ In June 2024, Government agreed and published the *National Adaptation Framework
 
 ###### *Geothermal Energy*
 
-The continued implementation of the Government's *Policy Statement on Geothermal Energy for*  *a Circular Economy* supports the sustainable use of Ireland's geothermal energy through the development of a regulatory framework and a strategy to help decarbonise the heating and cooling of buildings and industrial processes and to reduce peak loads on the electricity grid during winter. The legislation and strategy will align with policy on district heating.
+The continued implementation of the Government's *Policy Statement on Geothermal Energy for a Circular Economy* supports the sustainable use of Ireland's geothermal energy through the development of a regulatory framework and a strategy to help decarbonise the heating and cooling of buildings and industrial processes and to reduce peak loads on the electricity grid during winter. The legislation and strategy will align with policy on district heating.
 
 #### 13.3 Actions for 2025
 
@@ -1869,7 +1866,7 @@ Actions for 2025 reflect continuation of, and are in line with, agreed policies 
 
 ##### Key Targets
 
-No change has been made to the key performance indictors provided in Table 15.5 of CAP24, to set out the level of change required to meet a 50% compliant pathway. Key targets include: 20% reduction in total vehicle kilometres travelled relative to business-asusual, 50% reduction in fuel usage, and significant increases to sustainable transport trips and modal share. Fleet electrification and biofuels are expected to provide the greatest share of emissions abatement in the medium term.
+No change has been made to the key performance indictors provided in Table 15.5 of CAP24, to set out the level of change required to meet a 50% compliant pathway. Key targets include: 20% reduction in total vehicle kilometres travelled relative to business-as-usual, 50% reduction in fuel usage, and significant increases to sustainable transport trips and modal share. Fleet electrification and biofuels are expected to provide the greatest share of emissions abatement in the medium term.
 
 #### 14.1 State of Play
 
@@ -1933,9 +1930,9 @@ Connecting Ireland services continue to see an increase in patronage and a total
 
 ###### *Zero Emissions Vehicles Ireland (ZEVI) programme initiatives*
 
-In 2024, a range of policies were published, including the *National En-Route EV Charging*  *Plan and the Regional and Local EV Charging Network Plan 2024–2030*.
+In 2024, a range of policies were published, including the *National En-Route EV Charging Plan and the Regional and Local EV Charging Network Plan 2024–2030*.
 
-The vision set out in these documents, and in the overarching *National EV Charging*  *Infrastructure Strategy*, envisages a 300% increase in charging capacity by 2025. It will see fast recharging stations established for cars and vans every 60 km along the main transport corridors, as well as dedicated HGV charging facilities on the Trans-European Transport Network (TEN-T) network and at key urban nodes, will bolster public confidence in transitioning to electric vehicles, and is in line with the recent adoption of the EU Alternative Fuels Infrastructure Regulation (AFIR).
+The vision set out in these documents, and in the overarching *National EV Charging Infrastructure Strategy*, envisages a 300% increase in charging capacity by 2025. It will see fast recharging stations established for cars and vans every 60 km along the main transport corridors, as well as dedicated HGV charging facilities on the Trans-European Transport Network (TEN-T) network and at key urban nodes, will bolster public confidence in transitioning to electric vehicles, and is in line with the recent adoption of the EU Alternative Fuels Infrastructure Regulation (AFIR).
 
 Two new infrastructure schemes in 2024 will accelerate the development of high-powered EVs along Ireland's motorway and dual carriageway network and the primary and secondary national road network. At local level, other schemes such as the Shared Island Sport Scheme will see public charging installed at sports clubs and community facilities.
 
@@ -1975,9 +1972,6 @@ The revised National Ports policy will endeavour to follow the CCAC's recommenda
 | TR/25/12 | Advance the Enterprise Replacement Fleet project to provide new trains on the cross-border intercity rail service between Dublin and Belfast, allowing for increased service frequency and faster journey times. |
 | TR/25/13 | Review of the National Ports Policy to set a policy framework to contribute to the decarbonisation of maritime transport and the wider logistics chain and to support the development of Offshore Renewable Energy (ORE). |
 | TR/25/14 | Ongoing delivery of Destination Charge Point Scheme including sports clubs and community facilities. |
-
-| Action Number | Action |
-| --- | --- |
 | TR/25/15 | Roll out of key elements of electric vehicle (EV) Infrastructure Strategy. |
 | TR/25/16 | Procurement Strategy for Shared Ireland Fund (SIF) Eastern Green Hydrogen Corridor Demonstrator Project. |
 | TR/25/17 | Submit Finalised Alternative Fuels Infrastructure Regulation National Policy Framework to EU Commission (incl. Strategic Environmental Assessment/Appropriate Assessment). |
@@ -2001,7 +1995,7 @@ The revised National Ports policy will endeavour to follow the CCAC's recommenda
 
 ##### Overview
 
-Agriculture accounted for 34.3% of Ireland's greenhouse gas (GHG) emissions in 202333. Agriculture emissions decreased by 4.6% or 1.0 MtCO2eq. to 20.782 MtCO2eq. in 2023, compared to 2022.
+Agriculture accounted for 34.3% of Ireland's greenhouse gas (GHG) emissions in 2023<sup>33</sup>. Agriculture emissions decreased by 4.6% or 1.0 MtCO2eq. to 20.782 MtCO2eq. in 2023, compared to 2022.
 
 ##### Trajectory
 
@@ -2015,7 +2009,7 @@ Much of the reduction in emissions since 2021 can be attributed to the drop in n
 
 In addition to the delivery of multi-annual programmes, 2024 saw the publication of the *National Biomethane Strategy* and the launch of grant aid towards development of the sector. This is expected to drive expansion of the anaerobic digestion sector towards the target of 5.7 TWh by 2030. The reopening of the Organic Farming Scheme and the implementation of the Forestry Strategy have significant potential to create opportunities for Irish farmers to diversify their farming enterprises.
 
-33 Total is inclusive of Land Use, Land Use Change and Forestry
+<sup>33</sup> Total is inclusive of Land Use, Land Use Change and Forestry
 
 ##### Key Targets
 
@@ -2044,7 +2038,7 @@ Although agricultural emissions have decreased, they remain above the proposed p
 
 Agriculture emissions decreased by 4.6% or 1.0 MtCO2eq. to 20.782 MtCO2eq. in 2023, compared to 2022. This was primarily due to an 18% reduction in fertiliser nitrogen use, leading to -0.43 MtCO2eq. fewer emissions from agricultural soils. A 26.6% decrease in liming and a 2.1% reduction in methane from enteric fermentation in livestock in combination represent a further -0.46 MtCO2eq. However, the total reduction from the 2018 baseline to 2023 is provisionally 2.9%, making the achievement of the 2030 target of a 25% reduction a significant challenge.
 
-The EPA identified a gap in agriculture's expected emissions target34. It suggests that, under planned GHG reduction measures, emissions will decrease to 19 MtCO2eq. by 2030 rather than the 17.25 MtCO2eq. required. Much of this projected gap is due to the lack of sufficient data to allow the EPA to model CAP23's diversification measures, responsible for up to 1.5 MtCO2eq. of mitigation. To achieve these reductions, it is necessary to ensure that farmers continue to take up diversification opportunities. Furthermore, appropriate data capture needs to be put in place so that these diversification measures can be properly evaluated.
+The EPA identified a gap in agriculture's expected emissions target<sup>34</sup>. It suggests that, under planned GHG reduction measures, emissions will decrease to 19 MtCO2eq. by 2030 rather than the 17.25 MtCO2eq. required. Much of this projected gap is due to the lack of sufficient data to allow the EPA to model CAP23's diversification measures, responsible for up to 1.5 MtCO2eq. of mitigation. To achieve these reductions, it is necessary to ensure that farmers continue to take up diversification opportunities. Furthermore, appropriate data capture needs to be put in place so that these diversification measures can be properly evaluated.
 
 The sector is based on biological systems and as such inventory refinements are expected along the road to 2030. 2023 saw a substantial refinement in the methodology used by the EPA to calculate agricultural emissions, with a greater level of detail regarding non-dairy cattle. This led to a reduction in the 2018 baseline emissions associated with agriculture, from 23.18 MtCO2eq. to 21.39 MtCO2eq. It should be noted that this represents a change in the accuracy for specific elements of the system, driven by improved scientific knowledge, rather than an actual reduction of emissions.
 
@@ -2054,7 +2048,7 @@ In 2023, methane accounted for 72.1% of agriculture sector, decreasing by 2.1% s
 
 In 2024 there were 310,411 tonnes of chemical nitrogen sold, which means that the 2025 interim target of 330,000 tonnes has already been achieved.
 
-34 https://www.epa.ie/our-services/monitoring--assessment/climate-change/ghg/agriculture/
+<sup>34</sup> https://www.epa.ie/our-services/monitoring--assessment/climate-change/ghg/agriculture/
 
 Sales of straight nitrogen from inhibited urea were 47,315 tonnes, which was a 39% increase on 2023 sales (34,006 tonnes). Sales of inhibited urea have been steadily increasing since 2018. In 2024, 57% of total urea sales were from straight inhibited urea products.
 
@@ -2096,7 +2090,7 @@ Carbon farming is a core principle of diversification, and a policy document wil
 
 Carbon farming has the potential to make a significant contribution to achieving climate neutrality by 2050 by removing carbon from the atmosphere and reducing emissions. In December 2024, the EU adopted to the Carbon Removal Certification Framework Regulation, which will provide a structure to certify these activities. In line with this development, finalising a first policy position on what this would look like in Ireland is important to inform implementation in practice.
 
-Building on developments in 2024 and to further build knowledge, Ireland is hosting the 2nd European Carbon Farming Summit in March 2025. This event will support highlevel stakeholder engagement to develop robust carbon farming markets and policies. It represents a space for sharing knowledge and experiences and will provide a dynamic platform to take forward the outcomes of public consultation for implementation in terms of a carbon farming framework for Ireland.
+Building on developments in 2024 and to further build knowledge, Ireland is hosting the 2nd European Carbon Farming Summit in March 2025. This event will support high-level stakeholder engagement to develop robust carbon farming markets and policies. It represents a space for sharing knowledge and experiences and will provide a dynamic platform to take forward the outcomes of public consultation for implementation in terms of a carbon farming framework for Ireland.
 
 #### 15.3 Actions for 2025 (actions in bold appear in the Annex)
 
@@ -2108,15 +2102,11 @@ Building on developments in 2024 and to further build knowledge, Ireland is host
 | AG/25/4 | Develop an Action Plan on Reducing Age of Slaughter. |
 | AG/25/5 | Tackle the challenge of securing access to and cost of feed in the organic livestock sector, particularly in relation to organic milling. |
 | AG/25/6 | Monitor progress of biomethane capital grant projects and ensure successful delivery of funds. |
-| AG/25/7 | Continue to research the efficacy of GHG-reducing feed ingredients under development for pasture-based systems (including their assessment over the lifetimes of animals), including methods of administering at pasture. |
-|  | Begin consideration of options and issues relating to the eventual use of approved feed additives and ingredients by farmers. |
+| AG/25/7 | Continue to research the efficacy of GHG-reducing feed ingredients under development for pasture-based systems (including their assessment over the lifetimes of animals), including methods of administering at pasture. Begin consideration of options and issues relating to the eventual use of approved feed additives and ingredients by farmers. |
 | AG/25/8 | Progress phase 2 of the Carbon Farming Framework consultation process. |
 | AG/25/9 | Double the area devoted to organic crops and vegetables to 14,000 hectares by 2030. |
 | AG/25/10 | Roll out a wider pilot programme for the incorporation of methane reducing additives (enteric and manure) within the Signpost dairy farms. |
 | AG/25/11 | Develop a mechanism to assess the abatement credentials of the Common Agricultural Policy Strategic Plan (CSP) schemes. |
-
-| Action Number | Action |
-| --- | --- |
 | AG/25/12 | Encourage lime application and support nutrient management planning. |
 | AG/25/13 | Monitor the use of Chemical Nitrogen. |
 | AG/25/14 | Continue to support and expand establishment of multi-species and clover swards to reduce N dependence. |
@@ -2170,17 +2160,17 @@ Image: *Wet Land in an Irish Turf Bog*
 
 ##### 16.1.1 Progress and trajectory
 
-The LULUCF sector has been a net source of GHG emissions in all years from 1990 to 2022. The latest final inventory data shows that LULUCF emissions stood at 3.98 Mt CO2eq. in 202235, with a reported decline in emissions compared to the previous inventory owing to inventory refinements. LULUCF emissions are projected to increase and reach 7.9 MtCO2eq. by 2030 under the WEM scenario, driven mainly by the age and management profile of our forest stock as our 1990s era plantings mature and are harvested. The rate of increase is flatter under the WAM scenario, reaching approximately 5 Mt CO2eq.36
+The LULUCF sector has been a net source of GHG emissions in all years from 1990 to 2022. The latest final inventory data shows that LULUCF emissions stood at 3.98 Mt CO2eq. in 2022<sup>35</sup>, with a reported decline in emissions compared to the previous inventory owing to inventory refinements. LULUCF emissions are projected to increase and reach 7.9 MtCO2eq. by 2030 under the WEM scenario, driven mainly by the age and management profile of our forest stock as our 1990s era plantings mature and are harvested. The rate of increase is flatter under the WAM scenario, reaching approximately 5 Mt CO2eq.<sup>36</sup>
 
 ![Figure 3. Projected LULUCF emissions / removals to 2030 with coloured categories, for WEM and WAM scenarios.37](assets/p129-f01.webp)
 
 Work is ongoing to deliver phase 2 of the Land Use Review and it is due for completion in Q1 2025. This will further develop the knowledge, analysis, and shared understanding necessary for the consideration of how Ireland's land can be used in a way that meets the Government objectives of improving socioeconomic, climate, biodiversity, water, and air quality outcomes. As in phase one, this is a review of Ireland's land use, not formulation of a land use strategy, however its findings will feed into future policy.
 
-35 Ireland's National Inventory Report 2024 (EPA)
+<sup>35</sup> Ireland's National Inventory Report 2024 (EPA)
 
-36 Ireland's Greenhouse Gas Emissions Projections, 2030–2050 (EPA)
+<sup>36</sup> Ireland's Greenhouse Gas Emissions Projections, 2030–2050 (EPA)
 
-37 Greenhouse Gas Emissions and Removals from Land Use, Land Use Change and Forestry (EPA)
+<sup>37</sup> Greenhouse Gas Emissions and Removals from Land Use, Land Use Change and Forestry (EPA)
 
 ##### 16.1.2 Baseline fluctuations and the new approach
 
@@ -2188,17 +2178,17 @@ As set out in CAP24, the sector now pursues an approach that is aligned to how t
 
 The LULUCF sector has binding and ambitious emissions-reduction targets, and actions that are updated annually, as with other sectors, with the Minister for Agriculture, Food and the Marine, coordinating with the Minister for Housing, Local Government and Heritage, having responsibility for its delivery.
 
-The baseline emissions for LULUCF have been refined each year since the carbon budgets were set. Notably in response to recent research38 39, major inventory refinements in 202440 include revisions to the drainage status and associated emissions factors for grassland on peat soils and peat extraction on peatlands (wetlands), reducing reported national emissions by 45% overall. Such inventory refinements have been and will continue to be a feature for this sector going forward as scientific knowledge improves. As set out in CAP24, activity levels will be reviewed ahead of the second carbon budget period, commencing no later than Q2 2025 and will include a consideration of latest inventory data, in order to ensure that targets remain ambitious and in line with objectives.
+The baseline emissions for LULUCF have been refined each year since the carbon budgets were set. Notably in response to recent research<sup>38 39</sup>, major inventory refinements in 2024<sup>40</sup> include revisions to the drainage status and associated emissions factors for grassland on peat soils and peat extraction on peatlands (wetlands), reducing reported national emissions by 45% overall. Such inventory refinements have been and will continue to be a feature for this sector going forward as scientific knowledge improves. As set out in CAP24, activity levels will be reviewed ahead of the second carbon budget period, commencing no later than Q2 2025 and will include a consideration of latest inventory data, in order to ensure that targets remain ambitious and in line with objectives.
 
 ##### 16.1.3 Analysis of sectoral emissions
 
 Forest land contributed a removal of approx. 1.6 Mt CO2eq. in 2022, with an additional removal of approx. 0.9 Mt CO2eq. from harvested wood products (HWP) in the same year. The EPA's most up to date GHG projections indicate that the strength of CO2 removals from forest land (incl. HWP) is declining and will become a source of emissions by 2024 under the WEM scenario, or 2028 under the WAM scenario. This transition is associated with a reduction in the level of afforestation over a long period of time (since the 1990s), an increase in the level of harvest from the private sector, a decline in growth rates associated with age class legacy shifts and continued emissions from forests on organic soils.
 
-38 'Drainage status of grassland peat soils in Ireland', P. Tuohy & others (Journal of Environmental Management 2023)
+<sup>38</sup> 'Drainage status of grassland peat soils in Ireland', P. Tuohy & others (Journal of Environmental Management 2023)
 
-39 'A review of greenhouse gas emissions and removals from Irish peatlands', E. Aitova & others (Mires and Peat, 2023)
+<sup>39</sup> 'A review of greenhouse gas emissions and removals from Irish peatlands', E. Aitova & others (Mires and Peat, 2023)
 
-40 Ireland's National Inventory Report 2024 (EPA)
+<sup>40</sup> Ireland's National Inventory Report 2024 (EPA)
 
 Grasslands contributed an emission of approx. 2.5 MtCO2eq. in 2022. Grasslands have been a consistent source of emissions to the atmosphere, mainly due to the significant amount of CO2 released per hectare to the atmosphere from grasslands on drained organic (peat) soils. In Ireland's *National Inventory Report for 2024*, data taken from new research led to the 339,000 ha of grasslands on drained organic soils being disaggregated into a drained area of 141,000 ha and a rewetted area of 199,000 ha. The latter is assumed to have reverted to a rewetted status as a result of ineffective drainage rather than an intentional rewetting intervention. This rewetted area will still give rise to emissions, however at a much lower rate than its drained counterparts. In addition, country specific emission factors were incorporated. Initiatives such as the Teagasc D-TECT project and the National Agricultural Soil Carbon Observatory will also improve our understanding of carbon dynamics on grasslands and croplands.
 
@@ -2298,7 +2288,7 @@ Compared to the terrestrial environment, much uncertainty remains with regard to
 
 2024 has seen the delivery of key actions:
 
-- Finalisation of Ireland's *Marine Strategy Framework Directive Marine*  *Strategy Part 1;*
+- Finalisation of Ireland's *Marine Strategy Framework Directive Marine Strategy Part 1;*
 - Completion of an Ecological Sensitivity Analysis of the South Coast;
 - Publication of the South Coast Designated Maritime Area Plan (DMAP);
 - Progress on the designation of marine Special Protection Areas (SPAs) under the Birds Directive – particularly the designation of the Seas off Wexford SPA, the largest SPA in the history of the state at 305,000 hectares.
@@ -2351,7 +2341,7 @@ Research into 'blue carbon' seeks to better understand how marine ecosystems and
 
 #### 17.2 Progress on Actions
 
-###### *Development Framework for Offshore Energy*
+##### *Development Framework for Offshore Energy*
 
 - ` The South Coast DMAP for Offshore Renewable Energy has been published [and laid before the Oireachtas]. The DMAP identifies four areas off the south coast that are considered suitable locations for future offshore renewable energy;
 - ` Following the ecological sensitivity analysis of the western Irish Sea supported by DHLGH and completed in June 2023, a further ecological sensitivity analysis of the Celtic Sea was undertaken in 2024 to examine suitable areas for potential protection off the south of Ireland, and to help inform processes around the potential siting of ORE infrastructure.
@@ -2362,7 +2352,7 @@ Research into 'blue carbon' seeks to better understand how marine ecosystems and
 - ` Provision for a statutory ocean environment policy statement, setting out the Government's policy objectives and related targets for Ireland's marine environment, is made in the draft Marine Protected Areas Bill, currently at an advanced stage of development. Timelines for the policy statement's adoption and periodic revision are envisaged in the draft MPA Bill;
 - ` Significant marine areas have been classified for designation as SPAs for marine bird conservation, in order to meet obligations in that regard, under the Birds Directive. These include the North-west Irish Sea SPA and the Seas off Wexford SPA. These areas are important for a wide range of bird species throughout the year. These designations increase the percentage of protected marine waters around Ireland to almost 10% in line with EU and international commitments.
 
-###### *Marine Climate Change Monitoring and Assessment*
+##### *Marine Climate Change Monitoring and Assessment*
 
 - ` The identification of potential marine climate indicators to monitor and assess the effects of climate change on the marine environment (CAP23 Action MA/23/7) is considered a complementary step in the process of developing a coherent national marine climate change monitoring and assessment programme. A report identifying these potential indicators is being prepared by the Marine Institute;
 - ` Ireland delivered an initial assessment of the impacts of climate change on Ireland's marine environment to the European Commission under the MSFD (CAP24 Action MA/24/8). This development supports the integrated delivery of regional assessments under the OSPAR Convention for the Protection of the Marine Environment of the North-East Atlantic and will further inform the measures Ireland will need to address the effects of climate change in our seas and ocean;
@@ -2412,7 +2402,7 @@ The Local Government sector has a critical role to play in implementing climate 
 
 ##### 18.1.1 The Reach and Role of Local Government
 
-As set out in the Climate Action Plan 2024, the local government sector has a critical role to play in implementing measures to meet Ireland's national climate targets. Local authorities continue to be critical delivery bodies for a range of services on the ground. In 2022, local authorities invested almost €10.2 billion in the services they provide to the public, an increase of €0.7 billion compared to 202141.
+As set out in the Climate Action Plan 2024, the local government sector has a critical role to play in implementing measures to meet Ireland's national climate targets. Local authorities continue to be critical delivery bodies for a range of services on the ground. In 2022, local authorities invested almost €10.2 billion in the services they provide to the public, an increase of €0.7 billion compared to 2021<sup>41</sup>.
 
 ##### 18.1.2 National Climate Policy and Legislation
 
@@ -2426,7 +2416,7 @@ Local authorities have a key role in facilitating the accelerated deployment of 
 
 The draft NPF includes regional onshore renewable electricity targets for commercial scale wind and solar which are allocated across the three Regional Assemblies. These will be distributed across local authorities by way of Regional Renewable Energy Strategies to be included in revised Regional Spatial and Economic Strategies. This will ensure greater alignment between regional and local plans and national renewable energy targets. Under the Planning and Development Act 2024, each of the Regional Spatial and Economic Strategies must also include a strategy relating to climate change adaptation and mitigation that is consistent with national policies, and a strategy relating to marine and coastal matters which facilitates the coordination of land-sea interactions for coastal planning authorities.
 
-41 Department of Housing, Local Government and Heritage (2022). Amalgamated Audited Annual Financial Statements. 31 Local Authorities for the year ended 31 December 2022. Available: https://www.gov.ie/ pdf/?file=https://assets.gov.ie/298160/72fe95fe-59cf-4a49-bd04-2598af2eb7d8.pdf#page=null
+<sup>41</sup> Department of Housing, Local Government and Heritage (2022). Amalgamated Audited Annual Financial Statements. 31 Local Authorities for the year ended 31 December 2022. Available: https://www.gov.ie/ pdf/?file=https://assets.gov.ie/298160/72fe95fe-59cf-4a49-bd04-2598af2eb7d8.pdf#page=null
 
 ###### *Local Authority Renewable Energy Strategy Guidelines*
 
@@ -2477,7 +2467,7 @@ A Service Level Agreement was signed in 2018 between DECC and the host local aut
 
 In 2024, sanction was provided to local authorities to recruit staff for the roll-out of public EV charging infrastructure to meet growing demand for destination and residential charging. Local authorities are working closely with Zero Emission Vehicles Ireland (ZEVI) and the new capacity is expected to come to full fruition over 2025.
 
-Consultation on a new transport strategy, *Moving Together: A Strategic Approach to the*  *Improved Efficiency of the Transport System in Ireland*, took place in 2024. This involved engagement with local government staff and elected members given the role local government will play in reducing transport demand and emissions. The draft strategy proposes a range of supports to help local authorities with implementation.
+Consultation on a new transport strategy, *Moving Together: A Strategic Approach to the Improved Efficiency of the Transport System in Ireland*, took place in 2024. This involved engagement with local government staff and elected members given the role local government will play in reducing transport demand and emissions. The draft strategy proposes a range of supports to help local authorities with implementation.
 
 ##### 18.3.4 EU Climate-Neutral and Smart Cities Mission
 
@@ -2500,10 +2490,10 @@ The Department of Transport is funding capacity building in local authorities th
 | Action Number | Action |
 | --- | --- |
 | LG/25/1 | Deliver Phase 2 of the Local Authority Climate Action Training Programme to ensure local authority staff and elected members can access relevant and practical climate training. |
-| LG/25/2 | Support local authorities in implementing their Decarbonising Zones (DZs) through the national DZ Advisory Group. | |
+| LG/25/2 | Support local authorities in implementing their Decarbonising Zones (DZs) through the national DZ Advisory Group. |
 | LG/25/3 | Develop Local Authority Climate Action Plan Stakeholder and Sectoral Reports. |
 | LG/25/4 | Implement the Local Authority Climate Action Plans. |
-| LG/25/5 | Roll out training for Regional Assembly and Local Authority staff under the revised Local Authority Renewable Energy Strategy (LARES) methodology. | |
+| LG/25/5 | Roll out training for Regional Assembly and Local Authority staff under the revised Local Authority Renewable Energy Strategy (LARES) methodology. |
 | LG/25/6 | Consider the recommendations from the CARO review with a view to implementing approved recommendations. |
 
 ## The Circular Economy and Other Emissions
@@ -2525,7 +2515,7 @@ The Circular Economy 19 and Other Emissions
 
 #### 19.1 State of Play – the Circular Economy
 
-Ireland's first circular economy strategy: *The Whole of Government Circular Economy Strategy*  *2022–2023*, was launched in December 2021 and is being implemented on an ongoing basis. The Strategy sets out an overall approach to circular economy policy; identifies key objectives; and indicates the direction of future policy development. The second Strategy, due to be published by 2024, is to be developed on a statutory basis, as established under the Circular Economy Miscellaneous Provisions Act 2022.
+Ireland's first circular economy strategy: *The Whole of Government Circular Economy Strategy 2022–2023*, was launched in December 2021 and is being implemented on an ongoing basis. The Strategy sets out an overall approach to circular economy policy; identifies key objectives; and indicates the direction of future policy development. The second Strategy, due to be published by 2024, is to be developed on a statutory basis, as established under the Circular Economy Miscellaneous Provisions Act 2022.
 
 To provide a robust evidence-base for the second Strategy, a national Circularity Gap Report was commissioned in early 2024, looking at key sectors within the circular economy, including the built environment, consumables, textiles and agriculture and the bioeconomy.
 
@@ -2533,20 +2523,20 @@ This Circularity Gap Report provides the required evidence base and technical an
 
 In 2024, the following actions were delivered:
 
-###### *Innovation*
+##### *Innovation*
 
 ` The Circular Economy Innovation Grant Scheme reopened in 2024 with funding of €650,000 available for projects.
 
-###### *Waste Recovery, Recycling and Re-use*
+##### *Waste Recovery, Recycling and Re-use*
 
 - ` The roll-out of a national Deposit Return Scheme for the collection of plastic drinks bottles and aluminium/steel cans, as part of action to increase our recycling rate of this type of material from 55% to 90% by 2029;
 - ` The publication of the local government sector's first National Waste Management Plan for a Circular Economy 2024–2030, replacing previous regionally based plans;
 - ` Commencement of phasing out levy exemptions for construction and demolition (C&D) waste from the existing Waste Recovery Levy and Landfill Levy;
-- ` EPA's introduction of a national by-product decision for greenfield soil and stone.42
+- ` EPA's introduction of a national by-product decision for greenfield soil and stone.<sup>42</sup>
 
-42 National-By-Product-greenfield-stone--Criteria-Ref.-No.-BP-N002.2024.pdf (epa.ie)
+<sup>42</sup> National-By-Product-greenfield-stone--Criteria-Ref.-No.-BP-N002.2024.pdf (epa.ie)
 
-###### *Strategies, Plans and Roadmaps*
+##### *Strategies, Plans and Roadmaps*
 
 - ` The publication of the Government's Buying Greener: Green Public Procurement Strategy and Action Plan 2024–2027, which recognises the role of the public sector's purchasing decisions on driving and supporting a circular economy (see also to Chapter 10: Public Sector Leading by Example);
 - ` Continued work on the development of roadmaps for circularity in the textiles and construction sectors respectively, along with the publication of a national policy statement on textiles;
@@ -2555,11 +2545,11 @@ In 2024, the following actions were delivered:
 - ` The development of a national circular economy platform to provide an authoritative source of information about the circular economy by the Rediscovery Centre which will go live early in 2025;
 - ` Progress has been made on the establishment of a national centre of excellence for circular manufacturing and innovation.
 
-###### *Consultation and Communication*
+##### *Consultation and Communication*
 
 ` A communications campaign to raise awareness of circular economy principles and practices was developed in 2022 and has been presented in media bursts across print, radio and digital, up to and including 2024. A further campaign focusing on textiles and launched exclusively on social/digital platforms went live in October 2024. The 'Reverse the Trend' campaign encourages reuse, re-wear and sharing habits amongst young high-frequency clothes purchasers.
 
-###### *Regulations and legislation*
+##### *Regulations and legislation*
 
 - ` New regulations for the provision of an organic waste bin for food waste and light garden waste to all households were implemented, to support reaching the targets for recycling Municipal Solid Waste (MSW) of 55% by 2025, 60% by 2030, and 65% by 2035;
 - ` Completion of negotiations on the Packaging and Packaging Waste Regulation, implementation of which will be key to driving circularity within the packaging sector;
@@ -2587,9 +2577,9 @@ Petroleum refining emissions arise from the conversion process for turning crude
 
 ##### 19.3.1 State of Play
 
-These emissions sources accounted for around 3% of Ireland's greenhouse gases in 2023. Waste is the largest of the three emissions sources in the sector, with the breakdown for 202343 as: Waste 0.85 MtCO2eq., Petroleum Refining 0.29 MtCO2 eq., and F-gases 0.7 MtCO2eq.
+These emissions sources accounted for around 3% of Ireland's greenhouse gases in 2023. Waste is the largest of the three emissions sources in the sector, with the breakdown for 2023<sup>43</sup> as: Waste 0.85 MtCO2eq., Petroleum Refining 0.29 MtCO2 eq., and F-gases 0.7 MtCO2eq.
 
-Emissions from the sector have decreased by around 14% on 2018 levels, driven mainly by reductions in waste and F-gas emissions as EU regulations are implemented. Projections for emissions for waste, petroleum refining and f-gases published in 2024 show a slight increase over the sectoral carbon budgets 1 and 2 by 203044.
+Emissions from the sector have decreased by around 14% on 2018 levels, driven mainly by reductions in waste and F-gas emissions as EU regulations are implemented. Projections for emissions for waste, petroleum refining and f-gases published in 2024 show a slight increase over the sectoral carbon budgets 1 and 2 by 2030<sup>44</sup>.
 
 ##### 19.3.2 F-gases
 
@@ -2606,9 +2596,9 @@ Waste emissions in Ireland fell 9.4% in 2023 from 2018 figures and are projected
 
 To achieve our targets, all these areas need improvement, particularly developing better prevention strategies; improving capture rates; and reducing both contamination and the amount of non-recyclable materials.
 
-43 Ireland's Provisional Greenhouse Gas Emissions 1990-2023 as of July 2024, available at Ireland's Provisional Greenhouse Gas Emissions 1990-2023 | Environmental Protection Agency (epa.ie)
+<sup>43</sup> Ireland's Provisional Greenhouse Gas Emissions 1990-2023 as of July 2024, available at Ireland's Provisional Greenhouse Gas Emissions 1990-2023 | Environmental Protection Agency (epa.ie)
 
-44 Latest EPA Inventory and Projections data as of May 2024, available at Greenhouse gas emissions and projections | Environmental Protection Agency (epa.ie)
+<sup>44</sup> Latest EPA Inventory and Projections data as of May 2024, available at Greenhouse gas emissions and projections | Environmental Protection Agency (epa.ie)
 
 Ireland met the 2010, 2013 and 2020 targets under the Landfill Directive (1999/31/EC). Ireland's success in diverting waste from landfill is underpinned by two key levers: increases in the levy for disposal of waste to landfill; and requirements to divert BMW from disposal to landfill under the Landfill Directive targets.
 
@@ -2667,7 +2657,7 @@ International 20 Climate Action
 
 ##### State of Play
 
-- 2024 continues to see new global temperature records, with June marking a 12-month period in which each month was recorded as the hottest on record according to EU Copernicus Climate Change Service;45
+- 2024 continues to see new global temperature records, with June marking a 12-month period in which each month was recorded as the hottest on record according to EU Copernicus Climate Change Service;<sup>45</sup>
 - The first Global Stocktake (GST) which was completed at the UNFCCC COP28 meeting assessed that, on its current course, the world has not done enough to achieve the Paris Agreement temperature goal or to keep the 1.5°C limit in reach;
 - At COP29, the parties were able to agree on a new goal consisting of two parts: 'core' financing of at least USD 300 billion annually by 2035, and an 'additional layer' of up to USD 1.3 trillion primarily encompassing private financing.
 
@@ -2680,7 +2670,7 @@ International 20 Climate Action
 - Ireland's climate diplomacy will continue to promote the voices of those who are most vulnerable to climate change, championing a human rights-based and inclusive approach to global climate action;
 - Ireland will continue to scale up its international climate finance, maintaining our focus on support for climate resilience and adaptation, while also expanding to support other priorities such as responding to Loss and Damage and biodiversity protection and restoration.
 
-45 July was second warmest on record, ending record-breaking 13-month streak | Copernicus
+<sup>45</sup> July was second warmest on record, ending record-breaking 13-month streak | Copernicus
 
 #### 20.1 Introduction
 
@@ -2736,7 +2726,7 @@ Ireland continues to be a strong supporter of the work of the IPCC and promotes 
 
 ##### 20.3.2 Gender, Youth and Climate Action
 
-There have been continuing developments in the increasingly prominent intersection between human rights and the environment and specifically the right to a clean, healthy and sustainable environment. In April 2024, the European Court of Human Rights (ECtHR) delivered its rulings on the cases of *Duarte Agostinho and Others v. Portugal and Others*  *('Duarte'), Verein KlimaSeniorinnen Schweiz and Others v. Switzerland* ('Swiss Case'), and *Carême*  *v. France*. Ireland was a respondent in Duarte and provided written observations and oral submissions as a third party in the Swiss Case. The rulings of the ECHR in these cases will be relevant in future case law regarding the right to a healthy environment and Ireland is considering their impact.
+There have been continuing developments in the increasingly prominent intersection between human rights and the environment and specifically the right to a clean, healthy and sustainable environment. In April 2024, the European Court of Human Rights (ECtHR) delivered its rulings on the cases of *Duarte Agostinho and Others v. Portugal and Others ('Duarte'), Verein KlimaSeniorinnen Schweiz and Others v. Switzerland* ('Swiss Case'), and *Carême v. France*. Ireland was a respondent in Duarte and provided written observations and oral submissions as a third party in the Swiss Case. The rulings of the ECHR in these cases will be relevant in future case law regarding the right to a healthy environment and Ireland is considering their impact.
 
 Continuing its support of gender-sensitive climate action, Ireland has partnered with the Global Alliance for Green and Gender Action (GAGGA), a women-led, Global-South focused consortium supporting gender-just climate activism. GAGGA works to strengthen local women's leadership in inclusive lobbying and advocacy for gender-just mitigation and adaptation processes. In line with Ireland's strong focus on locally-led development, GAGGA's funding mechanism operates in support of locally-led solutions, ensuring that funds reach organisations directly.
 
@@ -2810,13 +2800,13 @@ The Pact also confirmed the need to keep global temperature rise to 1.5°C above
 
 #### 21.2 The Contribution of the Climate Action Plan to the Sustainable Development Goals
 
-In support of SDG target 17.14–To achieve greater Policy Coherence for Sustainable Development, each policy chapter in CAP25 has been assessed for SDG impact at SDG target level46. This specific SDG chapter evaluates the overall contribution of CAP25 to SDG progression.
+In support of SDG target 17.14–To achieve greater Policy Coherence for Sustainable Development, each policy chapter in CAP25 has been assessed for SDG impact at SDG target level<sup>46</sup>. This specific SDG chapter evaluates the overall contribution of CAP25 to SDG progression.
 
-46 Each policy chapter of the CAP25 was assessed for its alignment with the SDGs, using the Accelerating Action SDG Mapping tool, resulting in a composite assessment of the CAP overall.
+<sup>46</sup> Each policy chapter of the CAP25 was assessed for its alignment with the SDGs, using the Accelerating Action SDG Mapping tool, resulting in a composite assessment of the CAP overall.
 
 The below assessment reflects this overall contribution in respect of each of these Chapters, and also takes into account any developments and updates from CAP24, in relation to this year's Climate Action Plan.
 
-The findings of the assessment highlight that all 17 SDGs are being progressed by actions set out under the CAP25. At target level, 117 out of 169 SDG targets are being progressed by actions set out under CAP2547.
+The findings of the assessment highlight that all 17 SDGs are being progressed by actions set out under the CAP25. At target level, 117 out of 169 SDG targets are being progressed by actions set out under CAP25<sup>47</sup>.
 
 CAP25 is strongly aligned with particular Goals, progressing all targets under SDG 1–No Poverty, SDG 2–Zero Hunger, SDG 7–Affordable and Clean Energy, and SDG 13–Climate Action.
 
@@ -2830,7 +2820,7 @@ Table 5. Breakdown of targets progress under CAP25
 |  | Goal 2: Zero Hunger | All |
 |  | Goal 3: Good Health and Wellbeing | 4 out of 13 3.3; 3.4; 3.6; and 3.9 |
 
-47 More information and a full explanation of the 17 SDGs and the 169 Targets can be found at: https://sdgs. un.org/goals
+<sup>47</sup> More information and a full explanation of the 17 SDGs and the 169 Targets can be found at: https://sdgs. un.org/goals
 
 | Sustainable Development Goal | | Targets being progressed by actions in CAP25 |
 | --- | --- | --- |
@@ -2839,17 +2829,11 @@ Table 5. Breakdown of targets progress under CAP25
 |  | Goal 6: Clean Water and Sanitation | 6 out of 8 6.1; 6.3; 6.4; 6.5; 6.6; and 6.b |
 |  | Goal 7: Affordable and Clean Energy | All |
 |  | Goal 8: Decent Work and Economic Growth | 8 out of 12 8.1; 8.2; 8.3; 8.4; 8.5; 8.6; 8.8; and 8.9; |
-
-| Sustainable Development Goal | | Targets being progressed by actions in CAP25 |
-| --- | --- | --- |
 |  | Goal 9: Industry, Innovation and Infrastructure | 8 out of 9 9.1; 9.2; 9.3; 9.4; 9.5; 9.a, and 9.c |
 |  | Goal 10: Reduced Inequality | 7 out of 10 10.1; 10.2; 10.3; 10.4; 10.5; 10.a; and 10.b |
 |  | Goal 11: Sustainable Cities and Communities | 9 out of 10 11.1; 11.2; 11.3; 11.4; 11.5; 11.6; 11.7; 11.a; and 11.b |
 |  | Goal 12: Responsible Consumption and Production | 10 out of 11 12.1; 12.2; 12.3; 12.4; 12.5; 12.6; 12.7; 12.8; 12.b; and 12.c |
 |  | Goal 13: Climate Action | All |
-
-| Sustainable Development Goal | | Targets being progressed by actions in CAP25 |
-| --- | --- | --- |
 |  | Goal 14: Life Below Water | 7 out of 10 14.1; 14.2; 14.3; 14.4; 14.5; 14.7; and 14.a |
 |  | Goal 15: Life on Land | 8 out of 12 15.1; 15.2; 15.3; 15.4; 15.5; 15.9; 15.a; and 15.b |
 |  | Goal 16: Peace and Justice Strong Institutions | 4 out of 12 16.7; 16.8; 16.10; and 16.b |
@@ -2871,46 +2855,46 @@ The results of the SDG assessment of CAP25 will help support a broader analysis 
 
 ##### State of Play
 
-- Ireland's climate is changing in terms of average temperatures, sea level rise, precipitation patterns, and frequency of extreme weather events. 2023 was the warmest year on record48 in Ireland with Spring 2024 being one of the warmest and wettest springs on record;49
-- A study by experts at World Weather Attribution, Met Éireann and Maynooth University has shown that the 2023 floods in Midleton and East Cork were over twice as likely to happen compared to pre-industrial times due to climate change;50
+- Ireland's climate is changing in terms of average temperatures, sea level rise, precipitation patterns, and frequency of extreme weather events. 2023 was the warmest year on record<sup>48</sup> in Ireland with Spring 2024 being one of the warmest and wettest springs on record;<sup>49</sup>
+- A study by experts at World Weather Attribution, Met Éireann and Maynooth University has shown that the 2023 floods in Midleton and East Cork were over twice as likely to happen compared to pre-industrial times due to climate change;<sup>50</sup>
 - A level of climate change is already locked in and will have significant impacts across the Irish economy, infrastructure and society. These impacts will be exacerbated by further GHG emissions;
-- Ireland's second statutory National Adaptation Framework (NAF) was approved by Government and published on 5 June 202451. The NAF updates the Government's policy on adaptation and brings greater emphasis to a number of new areas including avoiding maladaptation, ensuring just resilience and increasing the use of nature-based solutions.
+- Ireland's second statutory National Adaptation Framework (NAF) was approved by Government and published on 5 June 2024<sup>51</sup>. The NAF updates the Government's policy on adaptation and brings greater emphasis to a number of new areas including avoiding maladaptation, ensuring just resilience and increasing the use of nature-based solutions.
 
-48 Annual Climate Statement for 2023 (Met Éireann)
+<sup>48</sup> Annual Climate Statement for 2023 (Met Éireann)
 
-49 Climate Statement for Spring 2023 (Met Éireann)
+<sup>49</sup> Climate Statement for Spring 2023 (Met Éireann)
 
-50 What role did climate change play in Midleton flooding last year? (rte.ie)
+<sup>50</sup> What role did climate change play in Midleton flooding last year? (rte.ie)
 
-51 gov - National Adaptation Framework (NAF) (www.gov.ie)
+<sup>51</sup> gov - National Adaptation Framework (NAF) (www.gov.ie)
 
 - New Sectoral Adaptation Plans (SAPs) for 13 priority sectors are required to be completed by Q3 2025 in line with the new NAF by the relevant lead Government Departments and with support from relevant agencies;
 - Revised Sectoral Planning Guidelines were published in Summer 2024 to assist Sectors and ensure a consistent approach to adaptation planning across Government;
 - The EPA is leading on Ireland's first National Climate Change Risk Assessment (NCCRA) to be delivered by Q1 2025. At a national level, this will set out priority climate risks and establish a strong, common basis for national and sectoral climate change risk assessment in Ireland;
 - Local Authority Climate Action Plans (LACAPs) were adopted by all 31 local authorities early in 2024. LACAPs include adaptation measures to be taken at local level and local climate risk assessments;
-- The EPA published a report on the implementation of Climate Adaptation Indicators with lessons learned from the Transport Sector in July 2024.52
+- The EPA published a report on the implementation of Climate Adaptation Indicators with lessons learned from the Transport Sector in July 2024.<sup>52</sup>
 
-52 https://www.epa.ie/publications/monitoring--assessment/climate-change/implementation-of-climateadaptation-indicators-lessons-learned-from-the-transport-sector.php
+<sup>52</sup> https://www.epa.ie/publications/monitoring--assessment/climate-change/implementation-of-climateadaptation-indicators-lessons-learned-from-the-transport-sector.php
 
 #### 22.1 State of Play
 
 ##### 22.1.1 Climate Context
 
-The introductory chapters note the continuing changes to climate and the associated locked in impacts. Attribution studies can now assess the contribution of climate change to specific extreme weather events. A recent attribution study53 by the ICARUS Climate Change Research Centre in Maynooth University found that the extreme rainfall that occurred over two days on 17 and 18 October 2023, and which caused flooding around the country, most notably in Midleton, County Cork, had an increased intensity of around 13% due to climate change and global warming.
+The introductory chapters note the continuing changes to climate and the associated locked in impacts. Attribution studies can now assess the contribution of climate change to specific extreme weather events. A recent attribution study<sup>53</sup> by the ICARUS Climate Change Research Centre in Maynooth University found that the extreme rainfall that occurred over two days on 17 and 18 October 2023, and which caused flooding around the country, most notably in Midleton, County Cork, had an increased intensity of around 13% due to climate change and global warming.
 
-A separate study54, undertaken at the Maynooth Icarus Centre, in relation to the frequency, magnitude and spatial extent of extreme summer temperature events in Ireland has shown that a temperature event of 33 degrees Celsius in Dublin's Phoenix Park has gone from being a 1 in 180-year event in 1942 to a 1 in 9-year event in 2020. The study also estimates that the likelihood of a temperature of more than 34 degrees Celsius, a value not yet recorded in Ireland, is 57 times more likely to occur than 80 years ago. The study also shows that changes in the extreme temperatures observed were much larger than changes in average temperature, emphasising the need for adaptation to high and extreme temperatures across key sectors such as health, agriculture and our infrastructure.
+A separate study<sup>54</sup>, undertaken at the Maynooth Icarus Centre, in relation to the frequency, magnitude and spatial extent of extreme summer temperature events in Ireland has shown that a temperature event of 33 degrees Celsius in Dublin's Phoenix Park has gone from being a 1 in 180-year event in 1942 to a 1 in 9-year event in 2020. The study also estimates that the likelihood of a temperature of more than 34 degrees Celsius, a value not yet recorded in Ireland, is 57 times more likely to occur than 80 years ago. The study also shows that changes in the extreme temperatures observed were much larger than changes in average temperature, emphasising the need for adaptation to high and extreme temperatures across key sectors such as health, agriculture and our infrastructure.
 
 The cumulative impact of projected climate changes has the potential to result in abrupt and/or irreversible changes in the climate system (so-called tipping points), including the possible collapse of the Atlantic Meridional Overturning Circulation. The risk of going beyond these tipping points increases with increased global warming. Climate change mitigation, aimed at reducing and stabilising GHG emissions, is the most effective strategy for preventing the crossing of critical environmental tipping points, as reliance solely on adaptation may prove insufficient in averting irreversible ecological consequences.
 
 ##### 22.1.2 Adaptation Developments at EU Level
 
-The first European Climate Risk Assessment (EUCRA)55, published in March 2024, highlights 36 climate risks endangering Europe's energy and food security, ecosystems, infrastructure, water resources, financial stability, and public health. The assessment reveals that many of these risks have already reached critical levels and could become catastrophic without urgent and decisive measures. This pioneering assessment synthesises knowledge to aid strategic policymakers.
+The first European Climate Risk Assessment (EUCRA)<sup>55</sup>, published in March 2024, highlights 36 climate risks endangering Europe's energy and food security, ecosystems, infrastructure, water resources, financial stability, and public health. The assessment reveals that many of these risks have already reached critical levels and could become catastrophic without urgent and decisive measures. This pioneering assessment synthesises knowledge to aid strategic policymakers.
 
-53 https://mural.maynoothuniversity.ie/18245/1/Scientific%20report%20-%20Midleton%20floods.pdf
+<sup>53</sup> https://mural.maynoothuniversity.ie/18245/1/Scientific%20report%20-%20Midleton%20floods.pdf
 
-54 2111.08616 (arxiv.org)
+<sup>54</sup> 2111.08616 (arxiv.org)
 
-55 European Climate Risk Assessment — European Environment Agency (europa.eu)
+<sup>55</sup> European Climate Risk Assessment — European Environment Agency (europa.eu)
 
 The EU Adaptation Mission is ongoing. Dublin City, Cork City, Galway City, Louth County Council, Mayo County Council, Offaly County Council and Sligo County Council are EU Adaptation Mission Charter Signatories which have received support from Climate Matters that is bespoke to the climate change adaptation challenges they face and the stage at which they are in the adaptation planning cycle. The intent is to achieve systems innovation that enables climate resilience to be achieved.
 
@@ -2930,27 +2914,27 @@ The new NAF builds on the previous iteration of the previous NAF bringing greate
 
 The NAF recognises the importance of a whole of Government response to climate adaptation and sets out the governance structure for adaptation at national level. It outlines the roles of multiple stakeholders in ensuring a comprehensive and effective adaptation response. This includes the need for climate services, climate data as well as technical and advisory support sectors, local authorities, communities and the private sector. Under the NAF, 13 priority sectors under 7 lead departments are required to prepare Sectoral Adaptation Plans (SAPs) under the Climate Act (see below chart) by Q3 2025. Each SAP identifies the key risks faced across the sector and the approach being taken to address these risks and build climate resilience for the future. The NAF also identifies a new Planning and Built Environment adaptation sector with a scoping exercise on adaptation to be undertaken.
 
-Sectoral Planning Guidelines for Climate Change Adaptation56 have been published to assist the sectors required to prepare statutory SAPs under the NAF. The Guidelines aim to ensure that a coherent and consistent approach to adaptation planning is adopted by the key sectors in Ireland. The Guidelines draw on the most up-to-date national approaches to climate change risk assessment (e.g., the NCCRA) and sources of climate and adaptation information (e.g., the Irish Climate Change Assessment Report (ICCA), the National Framework for Climate Services (NFCS), and Climate Ireland). The National Adaptation Governance structure is set out in the diagram below.
+Sectoral Planning Guidelines for Climate Change Adaptation<sup>56</sup> have been published to assist the sectors required to prepare statutory SAPs under the NAF. The Guidelines aim to ensure that a coherent and consistent approach to adaptation planning is adopted by the key sectors in Ireland. The Guidelines draw on the most up-to-date national approaches to climate change risk assessment (e.g., the NCCRA) and sources of climate and adaptation information (e.g., the Irish Climate Change Assessment Report (ICCA), the National Framework for Climate Services (NFCS), and Climate Ireland). The National Adaptation Governance structure is set out in the diagram below.
 
 ![Figure 4. National Adaptation Governance structure](assets/p176-f01.webp)
 
 ###### *EPA Role*
 
-The EPA's ICCA (Ireland's Climate Change Assessment)57 report published in Q1 2024 provides a comprehensive and authoritative assessment of the state of knowledge around all key aspects of climate change. Volume three of the report explores concepts such as adaptation and just transition. The EPA has also established the Climate Ireland Adaptation Network (CIAN) aimed at sharing expertise and creating learning opportunities around adaptation among practitioners in Ireland as well as improving the consistency of adaptation implementation.
+The EPA's ICCA (Ireland's Climate Change Assessment)<sup>57</sup> report published in Q1 2024 provides a comprehensive and authoritative assessment of the state of knowledge around all key aspects of climate change. Volume three of the report explores concepts such as adaptation and just transition. The EPA has also established the Climate Ireland Adaptation Network (CIAN) aimed at sharing expertise and creating learning opportunities around adaptation among practitioners in Ireland as well as improving the consistency of adaptation implementation.
 
-56 https://www.gov.ie/en/publication/e399c-sectoral-planning-guidelines-for-climate-change-adaptation/
+<sup>56</sup> https://www.gov.ie/en/publication/e399c-sectoral-planning-guidelines-for-climate-change-adaptation/
 
-57 Ireland's Climate Change Assessment (ICCA) | Environmental Protection Agency (epa.ie)
+<sup>57</sup> Ireland's Climate Change Assessment (ICCA) | Environmental Protection Agency (epa.ie)
 
 The EPA has continued developing the first National Climate Change Risk Assessment (NCCRA), which provides solution insights to inform the adaptation planning process. The methodology outlines the approach for the development and delivery of the NCCRA in three stages; risk identification, risk assessment and urgency and adaptation prioritisation, underpinned by a preliminary stage on scoping and context. The EPA regularly updates the Climate Ireland platform which serves as a key resource for adaptation-related information in Ireland.
 
-The EPA published the State of the Environment Report 2024 in October58. The report notes that *"Ireland needs to be resilient to ongoing and future climate change impacts. The*  *implementation of climate adaptation measures is currently too slow and fragmented. More*  *cross-sectoral and integrated adaptation actions can deliver multiple benefits. Doing better*  *requires more financing, working with people and nature, monitoring and evaluating outcomes*  *and increasing public and private sector involvement."*
+The EPA published the State of the Environment Report 2024 in October<sup>58</sup>. The report notes that *"Ireland needs to be resilient to ongoing and future climate change impacts. The implementation of climate adaptation measures is currently too slow and fragmented. More cross-sectoral and integrated adaptation actions can deliver multiple benefits. Doing better requires more financing, working with people and nature, monitoring and evaluating outcomes and increasing public and private sector involvement."*
 
 ##### *Met Éireann Role*
 
-Met Éireann supports climate adaptation in Ireland by analysing and communicating how Ireland's climate is changing and by providing future climate projections. The TRANSLATE project59 produced and operationalised standardised future climate projections for Ireland in support of climate adaptation planning and decision-making. TRANSLATE provides the climate data to enable sectors to plan for the changing climate in Ireland up to 2100. TRANSLATE 2 is due for completion in 2025. It will incorporate the latest global climate models of relevance to Ireland.
+Met Éireann supports climate adaptation in Ireland by analysing and communicating how Ireland's climate is changing and by providing future climate projections. The TRANSLATE project<sup>59</sup> produced and operationalised standardised future climate projections for Ireland in support of climate adaptation planning and decision-making. TRANSLATE provides the climate data to enable sectors to plan for the changing climate in Ireland up to 2100. TRANSLATE 2 is due for completion in 2025. It will incorporate the latest global climate models of relevance to Ireland.
 
-Met Éireann also co-ordinates the National Framework for Climate Services (NFCS)60, which aims to support the production of standardised and comparable climate services by the climate community in Ireland. These climate services will support climate adaptation through the provision of tailored information and services that ensure adaptation measures are targeted.
+Met Éireann also co-ordinates the National Framework for Climate Services (NFCS)<sup>60</sup>, which aims to support the production of standardised and comparable climate services by the climate community in Ireland. These climate services will support climate adaptation through the provision of tailored information and services that ensure adaptation measures are targeted.
 
 ##### 22.2.2 Monitoring Adaptation Action
 
@@ -2958,11 +2942,11 @@ In addition to CAP actions being monitored by the Department of an Taoiseach and
 
 In October 2023, a subgroup of the Senior Officials Group (SOG) on the Environment and Climate Change was established to examine resourcing and governance for Climate Adaptation policy. The sub SOG on Adaptation has met on four occasions and heard from Government Departments and Agencies as well as from local authority representatives
 
-58 https://www.epa.ie/our-services/monitoring--assessment/assessment/state-of-environment-report-/
+<sup>58</sup> https://www.epa.ie/our-services/monitoring--assessment/assessment/state-of-environment-report-/
 
-59 TRANSLATE – One Climate Resource for Ireland
+<sup>59</sup> TRANSLATE – One Climate Resource for Ireland
 
-60 National Framework for Climate Services
+<sup>60</sup> National Framework for Climate Services
 
 and the Climate Change Advisory Council (CCAC). The CCAC has recently published its *Annual Review 2024 – Preparing for Ireland's Changing Climate*.
 
@@ -2985,9 +2969,6 @@ The EPA has commenced work on Ireland's first Climate Change Risk Assessment whi
 | AD/25/7 | Develop Sectoral Adaptation Plan for the Flood Risk Management sector. |
 | AD/25/8 | Develop Sectoral Adaptation Plan for the Transport Infrastructure sector. |
 | AD/25/9 | Develop Sectoral Adaptation Plan for Water Services Infrastructure. |
-
-| Action Number | Action |
-| --- | --- |
 | AD/25/10 | Develop Sectoral Adaptation Plan for the Built and Archaeological Heritage sector. |
 | AD/25/11 | Develop Sectoral Adaptation Plan for the Health sector. |
 | AD/25/12 | Develop Sectoral Adaptation Plan for the Agriculture sector. |
@@ -3017,33 +2998,33 @@ The EPA has commenced work on Ireland's first Climate Change Risk Assessment whi
 
 The Public Sector Climate Action Mandate applies to all bodies covered by decarbonisation targets, except for Local Authorities, Commercial Semi-State Bodies, and the School Sector. The mandate highlights the main climate action objectives for public bodies and will be reviewed annually. All public sector bodies are encouraged to avail of the SEAI's Partnership Programme, irrespective of whether the mandate applies or not. Support is available for implementing the mandate and for climate action more generally.
 
-##### 1. Our Targets
+#### 1. Our Targets
 
 - 1.1. **Reduce energy related GHG emissions by 51% in 2030**61**;**
 - 1.2. **Improve energy efficiency in the public sector by 50% by 2030;**
-- 1.3. **Update Climate Action Roadmaps annually within 6 months of the publication of**  **the Climate Action Plan. Develop Climate Action Roadmaps if none are in place.**
+- 1.3. **Update Climate Action Roadmaps annually within 6 months of the publication of the Climate Action Plan. Develop Climate Action Roadmaps if none are in place.**
 
-##### 2. Our People
+#### 2. Our People
 
-- 2.1. **Establish and resource Green Teams, reporting to senior management, to become**  **integrated drivers of sustainability in every public sector body;**
-- 2.2. **Nominate a member of the Management Board as the Climate and Sustainability**  **Champion with responsibility for implementing and reporting on the mandate;**
-- 2.3. **Incorporate appropriate climate action and sustainability training (technical and**  **behavioural, including green procurement training) into learning and development**  **strategies for staff;**
-- 2.4. **Organise staff workshops (at least annually) to engage on climate issues, including**  **a focus on decreasing the organisation's carbon footprint;**
-- 2.5. **Ensure all senior management (P.O. level or equivalent and above) and members of**  **State Boards**62**, complete a climate action leadership training course.**
+- 2.1. **Establish and resource Green Teams, reporting to senior management, to become integrated drivers of sustainability in every public sector body;**
+- 2.2. **Nominate a member of the Management Board as the Climate and Sustainability Champion with responsibility for implementing and reporting on the mandate;**
+- 2.3. **Incorporate appropriate climate action and sustainability training (technical and behavioural, including green procurement training) into learning and development strategies for staff;**
+- 2.4. **Organise staff workshops (at least annually) to engage on climate issues, including a focus on decreasing the organisation's carbon footprint;**
+- 2.5. **Ensure all senior management (P.O. level or equivalent and above) and members of State Boards**62**, complete a climate action leadership training course.**
 
-61 Target related to energy-related emissions
+<sup>61</sup> Target related to energy-related emissions
 
-62 Members of state boards of state bodies that are subject to the Public Sector Climate Action Mandate.
+<sup>62</sup> Members of state boards of state bodies that are subject to the Public Sector Climate Action Mandate.
 
-##### 3. Our Way of Working
+#### 3. Our Way of Working
 
 - 3.1. **Report on the following in the Annual Report of the public sector body;**
   - GHG emissions
   - Implementation of the mandate
   - Sustainability activities
   - Compliance with Circular 1/2020: Procedures for offsetting the emissions associated with official air travel
-- 3.2. **Using SEAI's Public Sector M&R System, public bodies are to report annually**  **on implementation of the individual mandate requirements using a "comply**  **and explain" approach;**
-- 3.3. **Achieve formal environmental certification for large public sector bodies, such**  **as ISO 50001 (Energy Management Standard) or ISO 14001 (Environmental**  **Management System), with a view to going beyond ISO 14001 to adopting Eco**  **Management and Audit Scheme (EMAS). Specifically;**
+- 3.2. **Using SEAI's Public Sector M&R System, public bodies are to report annually on implementation of the individual mandate requirements using a "comply and explain" approach;**
+- 3.3. **Achieve formal environmental certification for large public sector bodies, such as ISO 50001 (Energy Management Standard) or ISO 14001 (Environmental Management System), with a view to going beyond ISO 14001 to adopting Eco Management and Audit Scheme (EMAS). Specifically;**
   - **3.3.1.** All public sector bodies with an energy spend greater than €2 million per annum to achieve ISO 50001 certification by end-2024;
   - **3.3.2.** All remaining public bodies to implement energy management programmes as per SEAI's energy management guidance (S.I. 426 of 2014) and report to SEAI annually on its M&R system.
 
@@ -3056,8 +3037,8 @@ The Public Sector Climate Action Mandate applies to all bodies covered by decarb
 
 **3.5.1.** Specify low carbon construction methods and low carbon cement material as far as practicable as per guidance issued by Department of Enterprise, Trade and Employment for directly procured or supported construction projects from 2024:
 
-- **3.5.2.** Adhere to the best practice guidelines for the preparation of Resource and Waste Management Plans for construction and demolition projects for directly procured or supported construction projects from 202463;
-- **3.5.3.** A minimum proportion of construction materials procured by public bodies under new contract arrangements to comprise recycled materials, that is informed by a Circularity Roadmap for the Construction Sector and the 2nd Whole of Government Circular Economy Strategy to be published in 202564.
+- **3.5.2.** Adhere to the best practice guidelines for the preparation of Resource and Waste Management Plans for construction and demolition projects for directly procured or supported construction projects from 2024<sup>63</sup>;
+- **3.5.3.** A minimum proportion of construction materials procured by public bodies under new contract arrangements to comprise recycled materials, that is informed by a Circularity Roadmap for the Construction Sector and the 2nd Whole of Government Circular Economy Strategy to be published in 2025<sup>64</sup>.
 
 ##### 3.6. **Organic Food**
 
@@ -3077,9 +3058,9 @@ The Public Sector Climate Action Mandate applies to all bodies covered by decarb
 - **3.9.1.** Review any paper-based processes and evaluate the possibilities for digitisation so it becomes the default approach. Eliminate paper-based processes as far as is practicable. Where office paper for printing and photocopying must be procured, 100% of the paper must be recycled paper;
 - **3.9.2.** Measure and monitor paper consumption.
 
-63 EPA Best Practice Guidelines for the preparation of resource & waste management plans for construction and demolition projects: https://www.epa.ie/publications/circular-economy/resources/ CDWasteGuidelines.pdf
+<sup>63</sup> EPA Best Practice Guidelines for the preparation of resource & waste management plans for construction and demolition projects: https://www.epa.ie/publications/circular-economy/resources/ CDWasteGuidelines.pdf
 
-64 This target will be updated following further data analysis, and publication of the 2nd Whole of Government Circular Economy Strategy which will include sectoral targets in relation to the construction sector.
+<sup>64</sup> This target will be updated following further data analysis, and publication of the 2nd Whole of Government Circular Economy Strategy which will include sectoral targets in relation to the construction sector.
 
 ##### 3.10. **Water**
 
@@ -3093,25 +3074,25 @@ The Public Sector Climate Action Mandate applies to all bodies covered by decarb
 
 ##### 3.12. **Other Materials**
 
-- **3.12.1.** Support Ireland's Producer Responsibility Initiatives in the collection and recycling of products including the Deposit Return Scheme65;
+- **3.12.1.** Support Ireland's Producer Responsibility Initiatives in the collection and recycling of products including the Deposit Return Scheme<sup>65</sup>;
 - **3.12.2.** Contract waste collection services that are segregated into a minimum of 3 streams – residual/general waste, recycling waste and organic/biowaste and monitor weights collected.
 
-##### 4. Our Buildings and Vehicles
+#### 4. Our Buildings and Vehicles
 
-- 4.1. **Promote the use of bicycles (including push bikes, electric bikes, and cargo bikes)**  **and shared mobility options as an alternative to car use among employees and**  **visitors by creating and maintaining facilities (both inside and outside of buildings)**  **that support such options, including secure and accessible bicycle parking, shared**  **mobility parking, and charging stations, as appropriate, with a view to achieving**  **the National Transport Authority's Smarter Travel Mar;**
-- 4.2. **Phase out the use of parking in buildings that have access to a range of public**  **transport services and active/shared mobility options for the majority of staff/** **visitors, while providing that sufficient accessible parking is maintained for**  **those with physical mobility issues;**
-- 4.3. **Display an up-to-date Display Energy Certificate in every public building that is**  **open to the public to clearly show energy use.**
+- 4.1. **Promote the use of bicycles (including push bikes, electric bikes, and cargo bikes) and shared mobility options as an alternative to car use among employees and visitors by creating and maintaining facilities (both inside and outside of buildings) that support such options, including secure and accessible bicycle parking, shared mobility parking, and charging stations, as appropriate, with a view to achieving the National Transport Authority's Smarter Travel Mar;**
+- 4.2. **Phase out the use of parking in buildings that have access to a range of public transport services and active/shared mobility options for the majority of staff/ visitors, while providing that sufficient accessible parking is maintained for those with physical mobility issues;**
+- 4.3. **Display an up-to-date Display Energy Certificate in every public building that is open to the public to clearly show energy use.**
 
-65 Extended Producer Responsibility (EPR): https://www.gov.ie/en/publication/63441-extended-producerresponsibility/
+<sup>65</sup> Extended Producer Responsibility (EPR): https://www.gov.ie/en/publication/63441-extended-producerresponsibility/
 
-- 4.4. **The public sector will not install heating systems that use fossil fuels after 2023,**  **in (1) new buildings, and (2) "major renovation" retrofit projects as defined in**  **the Energy Performance of Buildings Directive (EPBD) unless at least one of the**  **following exceptions applies;**
+- 4.4. **The public sector will not install heating systems that use fossil fuels after 2023, in (1) new buildings, and (2) "major renovation" retrofit projects as defined in the Energy Performance of Buildings Directive (EPBD) unless at least one of the following exceptions applies;**
   - The fossil-fuel use is only through using electricity from the grid
   - There is no technically viable non-fossil alternative (generally only related to applications for a purpose other than space heating)
   - The installation of a renewable space heating system would increase final CO2 emissions
   - The fossil-fuel use is provided for backup, peaking, or operational purposes (and makes up less than 10% of annual heating energy)
   - Where the direct replacement of existing fossil fuel heating is required for an emergency maintenance purpose
-- 4.5. **All tenders for the public procurement of energy-related products, heating**  **equipment, or indoor and outdoor lighting to include a requirement for tenderers**  **to specify recommendations and options for the product, when the product or**  **components of the product comes to the end of life, that consider environmental**  **sustainability, including options for reuse, repair, and recycling. Comply with SI**  **626 of 2016 to procure Triple E registered products or equivalent;**
-- 4.6. **All tenders for the public procurement of indoor cleaning services to include a**  **requirement for tenderers to specify the training that will be put in place to ensure**  **that all staff involved in delivery of the contract have the knowledge and skills to**  **apply cleaning methods, which will reduce the environmental impact of the services;**
+- 4.5. **All tenders for the public procurement of energy-related products, heating equipment, or indoor and outdoor lighting to include a requirement for tenderers to specify recommendations and options for the product, when the product or components of the product comes to the end of life, that consider environmental sustainability, including options for reuse, repair, and recycling. Comply with SI 626 of 2016 to procure Triple E registered products or equivalent;**
+- 4.6. **All tenders for the public procurement of indoor cleaning services to include a requirement for tenderers to specify the training that will be put in place to ensure that all staff involved in delivery of the contract have the knowledge and skills to apply cleaning methods, which will reduce the environmental impact of the services;**
 
 ##### 4.7. **Buildings**
 
@@ -3122,10 +3103,10 @@ The Public Sector Climate Action Mandate applies to all bodies covered by decarb
 
 ##### 4.8. **Vehicles**
 
-Procure (purchase or lease) only zero-emissions vehicles from the end of 2022, enabling Ireland to go beyond the requirements of the EU Directive, amending Directive 2009/33/ EC on the promotion of clean and energy-efficient road transport vehicles (EU Directive 2019/1161, the Clean Vehicle Directive) and act as an international leader in this area. An exception applies where the vehicle is exempt under European Communities (Clean and Energy-Efficient Road Transport Vehicles) (Amendment) Regulations (S.I. 381 of 2021)66. Public sector procurement contracts for delivery and haulage should specify zero-emissions vehicles where possible.
+Procure (purchase or lease) only zero-emissions vehicles from the end of 2022, enabling Ireland to go beyond the requirements of the EU Directive, amending Directive 2009/33/ EC on the promotion of clean and energy-efficient road transport vehicles (EU Directive 2019/1161, the Clean Vehicle Directive) and act as an international leader in this area. An exception applies where the vehicle is exempt under European Communities (Clean and Energy-Efficient Road Transport Vehicles) (Amendment) Regulations (S.I. 381 of 2021)<sup>66</sup>. Public sector procurement contracts for delivery and haulage should specify zero-emissions vehicles where possible.
 
 **4.8.1.** As an enabler for the switch to zero-emissions vehicles and meeting Climate Action Plan targets, in 2024 public sector bodies with a vehicle fleet should develop a plan for installation of charging infrastructure in relevant locations. The plan should align installation of infrastructure with timelines for decarbonisation of the body's fleet. The plan should be included in the body's Climate Action Roadmap.
 
-66 Major manufacturers have indicated their commitment to increasing the availability of e-trucks to the market by mid-decade. However, it is acknowledged that it may not be possible to procure the desired number or variety of zero emission heavy-duty vehicles until the second carbon budgetary period (2026– 2030). Depending on market developments, public sector bodies should, at the least, ensure to procure (purchase or lease) 'Clean Vehicles,' in accordance with the EU Clean Vehicles Directive, to meet their heavy-duty vehicle targets.
+<sup>66</sup> Major manufacturers have indicated their commitment to increasing the availability of e-trucks to the market by mid-decade. However, it is acknowledged that it may not be possible to procure the desired number or variety of zero emission heavy-duty vehicles until the second carbon budgetary period (2026– 2030). Depending on market developments, public sector bodies should, at the least, ensure to procure (purchase or lease) 'Clean Vehicles,' in accordance with the EU Clean Vehicles Directive, to meet their heavy-duty vehicle targets.
 
 ![](assets/p188-f01.webp)

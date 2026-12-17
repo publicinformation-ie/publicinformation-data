@@ -31,17 +31,17 @@ Progress has also been made on the Smart and Sustainable Mobility Accelerator Pr
 
 ![](assets/p014-f01.webp)
 
-## **Case Study | CycleRight –** **The National Cycle Training Standard**
+## Case Study | CycleRight – The National Cycle Training Standard
 
 ![](assets/p014-f02.webp)
 
-CycleRight is the **National Cycling Training**  **Standard** launched by Cycling Ireland in January 2017. Training is delivered to primary school children, usually in 5th or 6th classes, and funding from the Department of Transport, both directly and through the Road Safety Authority (RSA), allows the expansion of the training programme with increased numbers year-by-year.
+CycleRight is the **National Cycling Training Standard** launched by Cycling Ireland in January 2017. Training is delivered to primary school children, usually in 5th or 6th classes, and funding from the Department of Transport, both directly and through the Road Safety Authority (RSA), allows the expansion of the training programme with increased numbers year-by-year.
 
 CycleRight Core Training teaches children the **basics of cycle safety**, including core bike-handling skills, traffic manoeuvres, group cycling, traffic simulation, speed and judgement, and all-road awareness and observation skills. In addition, a specific course for individuals with a disability is delivered and allocation for up to 1,000 students to receive this course is made per annum.
 
-Departmental funding goes towards reducing the cost of the training programme for students, with a subvention of €35 per student provided. In 2023, funding was provided for the subvention to be increased for students in DEIS schools, who receive €45 towards the training programme. Around **9,000 students**  **from DEIS schools received training in**  **2023**, and a target of 10,000 (included in the overall target of 40-42,000) has been set for 2024.
+Departmental funding goes towards reducing the cost of the training programme for students, with a subvention of €35 per student provided. In 2023, funding was provided for the subvention to be increased for students in DEIS schools, who receive €45 towards the training programme. Around **9,000 students from DEIS schools received training in 2023**, and a target of 10,000 (included in the overall target of 40-42,000) has been set for 2024.
 
-15,300 students were recorded as having received training in the first year of the Programme, and, excluding 2020 and 2021 which was impacted by school closures during COVID-19 lockdown periods, this number has risen consistently in the intervening years. Around 35,000 students received the training in 2023, and a **target of 40,000 - 42,000**  **students has been set for 2024** in line with the target outlined in the National Sustainable Mobility Policy of an additional 5,000 students trained under CycleRight per annum.
+15,300 students were recorded as having received training in the first year of the Programme, and, excluding 2020 and 2021 which was impacted by school closures during COVID-19 lockdown periods, this number has risen consistently in the intervening years. Around 35,000 students received the training in 2023, and a **target of 40,000 - 42,000 students has been set for 2024** in line with the target outlined in the National Sustainable Mobility Policy of an additional 5,000 students trained under CycleRight per annum.
 
 The Department of Transport is committed to continuing to work with Cycling Ireland and other stakeholders, to ensure that the children have access to this important safety training, thereby encouraging them to use this sustainable transport option for both school and leisure activities.
 

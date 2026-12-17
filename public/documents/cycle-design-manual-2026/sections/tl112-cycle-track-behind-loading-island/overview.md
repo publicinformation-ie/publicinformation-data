@@ -2,9 +2,9 @@
 
 ![](assets/p214-f01.webp)
 
-### **KEY DIMENSIONS**
+### KEY DIMENSIONS
 
-### **KEY FEATURES**
+### KEY FEATURES
 
 ## ROAD MARKINGS (Refer to TSM Chapter 7)
 

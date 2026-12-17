@@ -2,9 +2,9 @@
 
 In total, 8 of the 16 new actions due in Q3 and 45 of the 76 new actions due in Q4 under CAP24 were completed by year end, combining to 53 of 92 actions delivered (Table 1). The progress of CAP24 actions previously delayed from Q1 and Q2 2024 is also included in this progress report, with 7 of the 13 delayed CAP24 actions completed by the end of Q4. This results in an overall implementation rate for CAP24 of 64%, with 80 of the 125 actions that were due for delivery completed this year (Table 2).
 
-Progress on the remaining 26 high impact actions delayed from CAP23 is also included in this Report, with 8 of these high impact legacy actions completed by year end (Table 3). Table 4 details action implementation by sector to date, reflective of the whole-ofgovernment effort required to reduce emissions across our economy and society.
+Progress on the remaining 26 high impact actions delayed from CAP23 is also included in this Report, with 8 of these high impact legacy actions completed by year end (Table 3). Table 4 details action implementation by sector to date, reflective of the whole-of-government effort required to reduce emissions across our economy and society.
 
-**Table 1** **Delivery by Department on new Q3 and Q4 2024 actions**
+**Table 1 Delivery by Department on new Q3 and Q4 2024 actions**
 
 | Department | Completed Q3 and Q4 actions | Total no. of new actions due |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ Progress on the remaining 26 high impact actions delayed from CAP23 is also incl
 | DFIN | 2 | 2 |
 | TOTAL | 53 | 92 |
 
-**Table 2** **Delivery by Department on CAP24 actions to date**
+**Table 2 Delivery by Department on CAP24 actions to date**
 
 | Department | Complete Q1 2024 actions | Complete Q2 2024 actions | Complete Q3 2024 actions | Complete Q4 2024 actions | Total no. of actions completed | Total no. of actions due under CAP24 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Progress on the remaining 26 high impact actions delayed from CAP23 is also incl
 | DFIN | - | - | - | 2 | 2 | 2 |
 | TOTAL | 10 | 18 | 7 | 45 | 80 | 125 |
 
-**Table 3** **Delivery by Department on legacy CAP23 actions due for reporting in 2024**
+**Table 3 Delivery by Department on legacy CAP23 actions due for reporting in 2024**
 
 | Department | CAP23 Legacy actions completed | Total legacy actions due |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ Progress on the remaining 26 high impact actions delayed from CAP23 is also incl
 | D/Taoiseach | 1 | 1 |
 | TOTAL | 8 | 26 |
 
-**Table 4** **Delivery by Sector on CAP24 actions to date** **(including delayed high impact CAP23 actions)**
+**Table 4 Delivery by Sector on CAP24 actions to date (including delayed high impact CAP23 actions)**
 
 | Sector | # of Complete actions | Total actions due |
 | --- | --- | --- |

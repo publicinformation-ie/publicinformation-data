@@ -53,6 +53,9 @@ from steps.assemble_html.image_coverage import image_loss_pages
 from steps.assemble_html.recall import (
     margin_furniture_boxes, normalise_words, page_recall, published_text_by_page,
     reference_text)
+from steps.assemble_html.alternatives import apply_infographic_subset, apply_text_alternatives
+from steps.assemble_html.joins import join_split_tables
+from steps.assemble_html.repair import ALL_FLAGS, RepairContext
 from steps.assemble_html.sanitise import render_section
 
 STEP_NAME = "assemble_html"
@@ -63,7 +66,8 @@ BLOCKING = frozenset({
     "CoverageGap", "TextLoss", "ImageLoss", "UndeclaredOcrPage", "PageCountMismatch",
     "ConversionMissing", "StructureMissing", "StructureUnpublishable",
     "GraphicPagesUnpublishable", "GraphicPagesMissing", "ImageMissing",
-    "AssembleHtmlFailed"})
+    "AssembleHtmlFailed", "TextAlternativeUnmatched",
+    "RepairLowersRecall"})
 # render_section cleanup kinds -> (error_type, counter key in record["html_cleanup"])
 _CLEANUP_KINDS = {
     "empty_paragraph": ("EmptyArtefactRemoved", "empty_paragraphs"),
@@ -73,11 +77,30 @@ _CLEANUP_KINDS = {
     "empty_figure": ("EmptyArtefactRemoved", "empty_figures"),
     "escaped_markup_repair": ("EscapedMarkupRepaired", "escaped_markup_repairs"),
     "caption_bound": ("CaptionBound", "captions_bound"),
+    "inline_merge": ("InlineMarkupMerged", "inline_merges"),
+    "empty_table_row": ("EmptyArtefactRemoved", "empty_table_rows"),
+    "cell_span_trimmed": ("CellSpanTrimmed", "cell_spans_trimmed"),
+    "footnote_marker_restored": ("FootnoteMarkerRestored", "footnote_markers_restored"),
+    "footnote_marker_skipped": ("FootnoteMarkerSkipped", "footnote_markers_skipped"),
+    "hyphen_restored": ("HyphenRestored", "hyphens_restored"),
+    "continuation_row_merged": ("ContinuationRowMerged", "continuation_rows_merged"),
+    "heading_renumbered": ("HeadingRenumbered", "headings_renumbered"),
+    "table_joined": ("TableJoined", "tables_joined"),
+    "footnote_moved": ("FootnoteMoved", "footnotes_moved"),
+    "status_glyph_replaced": ("StatusGlyphReplaced", "status_glyphs_replaced"),
+    "unmapped_status_glyph": ("UnmappedStatusGlyph", "unmapped_status_glyphs"),
+    "kpi_cell_ambiguous": ("KpiCellAmbiguous", "kpi_cells_ambiguous"),
+    "key_id_normalised": ("ActionIdNormalised", "key_ids_normalised"),
+    "prose_id_normalised": ("ActionIdNormalised", "prose_ids_normalised"),
 }
+_NEW_COUNTERS = ("inline_merges", "empty_table_rows", "cell_spans_trimmed",
+                 "footnote_markers_restored", "footnote_markers_skipped", "hyphens_restored",
+                 "tables_joined", "footnotes_moved", "headings_renumbered", "continuation_rows_merged", "key_ids_normalised", "prose_ids_normalised",
+                 "status_glyphs_replaced", "unmapped_status_glyphs", "kpi_cells_ambiguous")
 # artefact context value per empty kind (EmptyArtefactRemoved errors)
 _EMPTY_ARTEFACT = {"empty_paragraph": "paragraph", "empty_table": "table",
                    "empty_list_item": "list_item", "empty_list": "list",
-                   "empty_figure": "figure"}
+                   "empty_figure": "figure", "empty_table_row": "table_row"}
 UPSTREAM_FAILURES = frozenset({
     "ConversionMissing", "StructureMissing", "StructureUnpublishable",
     "GraphicPagesUnpublishable", "GraphicPagesMissing"})
@@ -160,7 +183,8 @@ def unpublishable_record(slug: str, errors: list, **extra) -> dict:
             "html_cleanup": {"empty_paragraphs": 0, "empty_tables": 0,
                              "empty_list_items": 0, "empty_lists": 0,
                              "empty_figures": 0,
-                             "escaped_markup_repairs": 0, "captions_bound": 0},
+                             "escaped_markup_repairs": 0, "captions_bound": 0,
+                      **{k: 0 for k in _NEW_COUNTERS}},
             "recall": {}, "ocr_pages": [],
             "upstream_failed": any(e["error_type"] in UPSTREAM_FAILURES for e in errors),
             "publishable": False, "blocking_errors": blocking}
@@ -169,7 +193,10 @@ def unpublishable_record(slug: str, errors: list, **extra) -> dict:
 def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                    conversion_dir: Path, structure: dict, text_pages: dict, page_count: int,
                    page_sizes: dict, graphic_pages: list, ocr_declared, override: dict,
-                   config: dict, force_ocr: bool = False, page_data: dict | None = None) -> Built:
+                   config: dict, force_ocr: bool = False, page_data: dict | None = None,
+                   text_alternatives: list | None = None,
+                   status_glyphs: dict | None = None,
+                   infographic_subset: dict | None = None) -> Built:
     """Pure assembly of one document (no filesystem writes; reads only
     `conversion_dir` to confirm referenced images, "images/<name>", exist)."""
     errors: list = []
@@ -254,6 +281,11 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
 
     # --- cut ---
     blocks = substitute_graphic_pages(blocks, graphic_pages)
+    blocks, alt_errors = apply_text_alternatives(blocks, text_alternatives, page_count)
+    blocks, subset_errors = apply_infographic_subset(blocks, infographic_subset, page_count)
+    alt_errors = alt_errors + subset_errors
+    for error_type, message, context in alt_errors:
+        errors.append(_error(error_type, message, {**ctx, **context}))
     cut = cut_blocks(blocks, structure, doc_slug=slug,
                      tolerance_pt=config["tolerance_pt"], window_pt=config["window_pt"],
                      window_blocks=config["window_blocks"])
@@ -274,9 +306,24 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
     graphic_ids = {p["asset_id"] for p in graphic_pages}
     graphic_used: set = set()
     heading_text_by_page: dict = {}
+    dropped_text_by_page: dict = {}   # repeated table headers dropped by a join
     cleanup_counts = {"empty_paragraphs": 0, "empty_tables": 0,
                       "empty_list_items": 0, "empty_lists": 0, "empty_figures": 0,
-                      "escaped_markup_repairs": 0, "captions_bound": 0}
+                      "escaped_markup_repairs": 0, "captions_bound": 0,
+                      **{k: 0 for k in _NEW_COUNTERS}}
+    page_text: dict = {}
+    for sblocks in cut.sections.values():
+        for b in sblocks:
+            if not b.get("furniture"):
+                page_text[int(b["page"])] = page_text.get(int(b["page"]), "") + " " + html_text(
+                    b.get("html", ""))
+    repair_ctx = RepairContext(text_pages, page_text, config.get("repairs"), status_glyphs)
+    # Design D5: each section is also rendered with every repair off, so a repair
+    # that lowers a page's recall is caught. Skipped when nothing is switched on.
+    any_repair = any(repair_ctx.on(f) for f in ALL_FLAGS)
+    repair_off = RepairContext(text_pages, page_text, {f: False for f in ALL_FLAGS})
+    rendered_off: list = []
+    repair_names = [f for f in ALL_FLAGS if repair_ctx.on(f)]
     for key, sblocks in cut.sections.items():
         chapter, section = key.split("/", 1)
         heading = cut.heading_blocks.get(key)
@@ -285,28 +332,54 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
             error_type, counter = _CLEANUP_KINDS[kind]
             cleanup_counts[counter] += count
             extra = {"artefact": _EMPTY_ARTEFACT[kind]} if kind in _EMPTY_ARTEFACT else {}
+            if kind in ("key_id_normalised", "prose_id_normalised"):
+                extra = {"where": kind.split("_")[0]}
             what = {"empty_paragraph": "empty paragraph", "empty_table": "empty table",
                     "empty_list_item": "empty list item", "empty_list": "empty list",
                     "empty_figure": "empty figure",
                     "escaped_markup_repair": "double-escaped inline markup",
-                    "caption_bound": "table caption"}[kind]
+                    "caption_bound": "table caption",
+                    "inline_merge": "split or empty inline element",
+                    "empty_table_row": "empty table row",
+                    "cell_span_trimmed": "cell overhanging the table edge",
+                    "footnote_marker_restored": "footnote marker wrapped in superscript",
+                    "footnote_marker_skipped": "ambiguous footnote marker left unchanged",
+                    "hyphen_restored": "hyphen restored at a line break",
+                    "heading_renumbered": "heading level set from its printed number",
+                    "status_glyph_replaced": "status glyph written as text",
+                    "unmapped_status_glyph": "status glyph with no mapping in documents.yml",
+                    "kpi_cell_ambiguous": "KPI cell with two possible readings",
+                    "table_joined": "table part joined across a page break",
+                    "footnote_moved": "footnote moved after a joined table",
+                    "continuation_row_merged": "wrapped table row merged into its action row",
+                    "key_id_normalised": "action ID in a key cell without internal spaces",
+                    "prose_id_normalised": "action ID in prose without internal spaces"}[kind]
             errors.append(_error(
                 error_type,
                 f"{count} x {what} on page {page} in section {_key}. Informational: "
                 + ("removed before publishing." if kind.startswith("empty_")
-                   else "repaired while publishing." if kind == "escaped_markup_repair"
+                   else "repaired while publishing." if kind not in ("caption_bound",)
                    else "bound to its table while publishing."),
                 {**ctx, "section": _key, "page": page, "count": count, **extra}))
 
-        html = render_section(sblocks, asset_src=asset_src, on_cleanup=on_cleanup)
-        pages = {int(b["page"]) for b in sblocks if not b.get("furniture")}
+        orig_sblocks = sblocks
+        if repair_ctx.on("page_joins"):
+            sblocks = join_split_tables(
+                sblocks, on_cleanup,
+                lambda page, text: dropped_text_by_page.setdefault(page, []).append(text))
+        html = render_section(sblocks, asset_src=asset_src, on_cleanup=on_cleanup,
+                              repair=repair_ctx)
+        html_off = (render_section(orig_sblocks, asset_src=asset_src, repair=repair_off)
+                    if any_repair and html.strip() else None)
+        pages = {int(b["page"]) for b in orig_sblocks if not b.get("furniture")}
         # A heading printed with nothing under it keeps its heading, so the
         # section (and its route) still exists.
         heading_only = False
         if heading is not None:
             pages.add(int(heading["page"]))
             if not html.strip():
-                html = render_section([heading], asset_src=asset_src, on_cleanup=on_cleanup)
+                html = render_section([heading], asset_src=asset_src, on_cleanup=on_cleanup,
+                                      repair=repair_ctx)
                 heading_only = bool(html.strip())
             if not heading_only:  # a written heading is already in `rendered`
                 heading_text_by_page.setdefault(int(heading["page"]), []).append(
@@ -323,6 +396,7 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                 {**ctx, "section": key}))
             continue
         rendered.append(html)
+        rendered_off.append(html if html_off is None or heading_only else html_off)
         node = cut.section_nodes.get(key, {})
         if key == FRONT_MATTER_KEY:
             title, order, chapter_title = FRONT_MATTER_TITLE, 0, FRONT_MATTER_TITLE
@@ -342,7 +416,7 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                         {**ctx, "section": key, "image": rel}))
                 else:
                     figure_assets[asset_id] = src
-        published_blocks = [heading] if heading_only else sblocks
+        published_blocks = [heading] if heading_only else orig_sblocks
         ocr_in_section = sorted({int(b["page"]) for b in published_blocks
                                  if b.get("ocr") and not b.get("furniture")})
         entry = {"key": key, "chapter": chapter, "chapter_title": chapter_title,
@@ -379,6 +453,13 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
     published = published_text_by_page(rendered)
     for page, texts in heading_text_by_page.items():
         published[page] = published.get(page, "") + " " + " ".join(texts)
+    for page, texts in dropped_text_by_page.items():
+        published[page] = published.get(page, "") + " " + " ".join(texts)
+    published_off = None
+    if any_repair:
+        published_off = published_text_by_page(rendered_off)
+        for page, texts in heading_text_by_page.items():
+            published_off[page] = published_off.get(page, "") + " " + " ".join(texts)
     recall: dict = {}
     accepted_loss: list = []
     skip = gpages | ocr_pages_all
@@ -403,6 +484,19 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
         if res is None:
             continue
         recall[str(page)] = round(res["recall"], 4)
+        if published_off is not None:
+            before = page_recall(
+                reference_text(text_pages[page], boxes, config["furniture_margin_pt"]),
+                published_off.get(page, ""), min_words=config["recall_min_words"],
+                max_missing=config["recall_missing_words"])
+            if before is not None and res["recall"] < before["recall"] - 1e-9:
+                errors.append(_error(
+                    "RepairLowersRecall",
+                    f"Page {page}: recall is {res['recall']:.4f} with repairs on and "
+                    f"{before['recall']:.4f} with every repair off. A repair removed text. "
+                    "Switch repairs off one at a time in config.json to find it.",
+                    {**ctx, "page": page, "recall_before": round(before["recall"], 4),
+                     "recall_after": round(res["recall"], 4), "repairs": repair_names}))
         if res["recall"] < config["recall_threshold"]:
             ok = page in accepted
             tctx = {**ctx, "page": page, "recall": round(res["recall"], 4),
@@ -541,7 +635,8 @@ def _graphic_pages(slug, detect, rasterised, declared_graphic) -> tuple:
 def process(slugs, *, converts, structures, extracts, detect, rasterised, declared_ocr,
             declared_graphic, override, config, store_root, pages_base_dir,
             rasterise_root, step_dir, writer, doc_slug=None, verbose=False,
-            read_blocks=read_conversion, force_ocr=None) -> None:
+            read_blocks=read_conversion, force_ocr=None, text_alternatives=None,
+            status_glyphs=None, infographic_subset=None) -> None:
     """Assemble each document and write its bundle, record and errors."""
     step_dir = Path(step_dir)
     targets = [s for s in slugs if doc_slug is None or s == doc_slug]
@@ -598,7 +693,10 @@ def process(slugs, *, converts, structures, extracts, detect, rasterised, declar
                     page_sizes={int(p["number"]): p.get("height") for p in extract["pages"]},
                     graphic_pages=graphic,
                     ocr_declared=declared_ocr.get(slug), override=override.get(slug, {}),
-                    config=config, force_ocr=bool((force_ocr or {}).get(slug)))
+                    config=config, force_ocr=bool((force_ocr or {}).get(slug)),
+                    text_alternatives=(text_alternatives or {}).get(slug),
+                    status_glyphs=(status_glyphs or {}).get(slug),
+                    infographic_subset=(infographic_subset or {}).get(slug))
                 record, errors = built.record, built.errors
             write_bundle(step_dir, slug, built, graphic, rasterise_root)
         except Exception as e:
@@ -656,6 +754,12 @@ def main():
             force_ocr={d["doc_slug"]: bool((d.get("converter_options") or {})
                                            .get("force_ocr"))
                        for d in documents if d.get("converter_options")},
+            text_alternatives={d["doc_slug"]: d["text_alternatives"] for d in documents
+                               if d.get("text_alternatives")},
+            status_glyphs={d["doc_slug"]: d["status_glyphs"] for d in documents
+                           if d.get("status_glyphs")},
+            infographic_subset={d["doc_slug"]: d["infographic_subset"] for d in documents
+                                if d.get("infographic_subset")},
             override=load_override(), config=load_config(), store_root=common.store_root(),
             pages_base_dir=steps_dir / "extract_pages",
             rasterise_root=steps_dir / "rasterise_graphic_pages" / "assets",

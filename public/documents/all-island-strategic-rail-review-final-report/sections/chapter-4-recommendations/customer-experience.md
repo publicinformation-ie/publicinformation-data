@@ -2,11 +2,11 @@
 
 ![](assets/p083-f01.webp)
 
-Many of the interventions outlined in this section will be seen as '**Business as** **Usual'** as the railway continuously improves its customer offer. One example of this is the railway's continuous programme to improve accessibility by investing in stations and rolling stock that provide a seamless experience for all passengers – regardless of their needs.
+Many of the interventions outlined in this section will be seen as '**Business as Usual'** as the railway continuously improves its customer offer. One example of this is the railway's continuous programme to improve accessibility by investing in stations and rolling stock that provide a seamless experience for all passengers – regardless of their needs.
 
-**Customer experience** **cuts** **across all aspects**  **of the railways across**  **the island**. Customer
+**Customer experience cuts across all aspects of the railways across the island**. Customer
 
-satisfaction is driven by a wide range of factors that can affect all stages of a typical journey. This journey includes **multiple stages**, which are: journey planning; ticket purchase (and affordability); the journey to the station; experience at the station; experience on the train; interchange and egress; the journey to destination; and post journey customer care (lost property, compensation, etc.). To deliver a good customer experience it is therefore important to consider **each part of a**  **customer's journey** and work to ensure this journey is as seamless as possible.
+satisfaction is driven by a wide range of factors that can affect all stages of a typical journey. This journey includes **multiple stages**, which are: journey planning; ticket purchase (and affordability); the journey to the station; experience at the station; experience on the train; interchange and egress; the journey to destination; and post journey customer care (lost property, compensation, etc.). To deliver a good customer experience it is therefore important to consider **each part of a customer's journey** and work to ensure this journey is as seamless as possible.
 
 As fully integrated, vertically aligned operators, Iarnród Éireann and Translink are well placed to deliver a seamless customer experience. Many of the factors that drive customer satisfaction are monitored by **Public Service Contracts** in both jurisdictions. The contract in place in Ireland imposes penalties on Iarnród Éireann if they consistently fail to deliver good customer service.
 
@@ -22,7 +22,7 @@ In addition, there are opportunities to improve the passenger experience by:
 - Targeting investments that add capacity to **reduce overcrowding**, such as longer trains and more frequent passenger services.
 - Using cascaded rolling stock to deliver more frequent, **'clock-face' timetable** services.
 
-Many topics considered in this section were highlighted in hundreds of responses to the first public consultation that supported this Review. In particular, respondents highlighted concerns about **accessibility**, **integration**, **affordability,**  **cleanliness** and **anti-social behaviour.** Some of the concerns highlighted in the public consultation could and should be addressed in the short term. Indeed, there are already many initiatives underway in both jurisdictions to improve customer experience, such as investments in integrated ticketing systems, step-free access, and new rolling stock.
+Many topics considered in this section were highlighted in hundreds of responses to the first public consultation that supported this Review. In particular, respondents highlighted concerns about **accessibility**, **integration**, **affordability, cleanliness** and **anti-social behaviour.** Some of the concerns highlighted in the public consultation could and should be addressed in the short term. Indeed, there are already many initiatives underway in both jurisdictions to improve customer experience, such as investments in integrated ticketing systems, step-free access, and new rolling stock.
 
 Both jurisdictions should continue to invest in online, in-station, and on-board information systems and leverage opportunities presented by the latest technology. For example, many on-board **customer information systems** also provide information about crowding in different carriages, toilet occupancy, the status of connecting services, and notices about events. Additionally, both jurisdictions should work with operators to enable them to provide real-time timetables and performance data through **Advanced Programming Interfaces** (APIs). This will enable developers to build applications that provide customers with better information to enable them to plan their end-to-end journeys.
 
@@ -31,7 +31,7 @@ Both jurisdictions should continue to invest in online, in-station, and on-board
 - Providing a wider range of hot and cold **catering** at larger stations and on longer distance services.
 - Providing, maintaining, and cleaning high-quality **facilities** (e.g., washrooms) at stations and on longer distance services.
 - Providing **wi-fi** and **charging facilities** at stations and onboard trains to enable passengers to work and enjoy online activities on board services.
-- Providing **car parking**, secure **bike**  **storage** (at stations and on trains), and **high-quality interchanges** with public transport and walking and cycling networks at stations.
+- Providing **car parking**, secure **bike storage** (at stations and on trains), and **high-quality interchanges** with public transport and walking and cycling networks at stations.
 - Ensuring the railway estate is **accessible** for passengers with mobility needs.
 
 ### Stations
@@ -50,22 +50,22 @@ The quality, timeliness, and accuracy of **information** provided to customers (
 
 ### Fares and ticketing
 
-One of the most popular topics of political discourse about the railways – and public transport in general – is the **affordability**  **and simplicity of fares**. There will always be a challenge in balancing the needs of passengers (and the benefits to society arising from their decision to travel by rail and not by car) with the needs of taxpayers, who ultimately fund the gap between the cost of running the railway and the revenues generated from operations. At the time of writing, each EU Member State that has a railway (as well as the UK) provides some form of subsidy to passenger rail services. In some cases, governments are covering more than half the total cost of operating passenger rail services in their jurisdictions. Some subsidy is therefore likely to be needed for years to come.
+One of the most popular topics of political discourse about the railways – and public transport in general – is the **affordability and simplicity of fares**. There will always be a challenge in balancing the needs of passengers (and the benefits to society arising from their decision to travel by rail and not by car) with the needs of taxpayers, who ultimately fund the gap between the cost of running the railway and the revenues generated from operations. At the time of writing, each EU Member State that has a railway (as well as the UK) provides some form of subsidy to passenger rail services. In some cases, governments are covering more than half the total cost of operating passenger rail services in their jurisdictions. Some subsidy is therefore likely to be needed for years to come.
 
 One of the most significant drivers of customer satisfaction is the quality, accessibility, maintenance, and cleanliness of **rolling stock**. In addition to the quality of the on-board experience that is provided by rolling stock, the size of the fleet often drives the regularity and frequency of timetables, which is another key driver of customer satisfaction.
 
 Many of the infrastructure-led interventions described earlier in this chapter will only deliver their full benefits if they are supported by high-quality, lowcarbon, high-performance, accessible rolling stock. This presents some challenges in timing the delivery of interventions. For example, much of the Iarnród Éireann intercity fleet (which is entirely driven by diesel traction) is relatively new and will not need to be replaced for at least a decade. This suggests the near-term focus of electrification should be on DART and Enterprise services, as rolling stock for these services is due for renewal earlier.
 
-The Irish government has recently reduced fares for some journeys and aspires to generally **improve the**  **affordability of public transport**. There may be opportunities to further reduce fares where capacity is in high supply, for example in counter peak directions travelling out of Dublin in the morning. Varying fares on longer distance services could help match demand to supply for services that offer reservations systems.
+The Irish government has recently reduced fares for some journeys and aspires to generally **improve the affordability of public transport**. There may be opportunities to further reduce fares where capacity is in high supply, for example in counter peak directions travelling out of Dublin in the morning. Varying fares on longer distance services could help match demand to supply for services that offer reservations systems.
 
 In the longer term, both jurisdictions should ensure their future rolling stock fleets are:
 
 - As **standardised** and consistent as possible (as they generally are today).
 - Capable of electric and non-electric (but otherwise decarbonised) **traction**.
 - Capable of reaching up to **160km/h** on regional and rural routes and up to **200km/h** on intercity routes – if the infrastructure-led interventions described above are delivered.
-- Configured to provide **high levels of**  **comfort, accessibility** and highquality **amenities** (e.g., information, wi-fi, charging points, good quality catering, washrooms, etc.).
+- Configured to provide **high levels of comfort, accessibility** and high-quality **amenities** (e.g., information, wi-fi, charging points, good quality catering, washrooms, etc.).
 
-There are opportunities to **further**  **improve ticketing systems**. Digital ticketing and contactless payment systems should continue to roll out across the whole island, and these should integrate well with other payment systems.
+There are opportunities to **further improve ticketing systems**. Digital ticketing and contactless payment systems should continue to roll out across the whole island, and these should integrate well with other payment systems.
 
 ### Accessibility and integration
 
@@ -77,31 +77,31 @@ There are examples of the initiatives listed above being delivered in both juris
 
 ### Cross-border partnership working
 
-As the railway grows and develops potentially more cross-border opportunities, there could be a case for **strengthening** **cross-border working** in the planning of cross-border infrastructure and rail services. This is likely to be needed if the number of cross-border passenger rail services grows from a few dozen today to potentially over a hundred in the future.
+As the railway grows and develops potentially more cross-border opportunities, there could be a case for **strengthening cross-border working** in the planning of cross-border infrastructure and rail services. This is likely to be needed if the number of cross-border passenger rail services grows from a few dozen today to potentially over a hundred in the future.
 
 That said, there are opportunities to further improve the accessibility and integration by:
 
 - Improving the **physical integration** of rail stations with other public transport and active travel options.
 - Improving the **accessibility** of the railway, particularly for those with mobility needs. This should include step-free access to and within stations and, where future interventions allow, step-free rolling stock.
-- Providing better **information about**  **accessibility** on on-line platforms and using a**udio-visual announcements** on trains and at stations.
+- Providing better **information about accessibility** on on-line platforms and using a**udio-visual announcements** on trains and at stations.
 - Aligning **fare structures** and **concessions**, between both rail operators and/or with other public transport providers.
-- Integrating modern **customer**  **information** and **payment systems**.
+- Integrating modern **customer information** and **payment systems**.
 
-Finally, the Department of Transport and Department for Infrastructure, along with other key stakeholders who have been engaged in this Review, wish to highlight the benefits of undertaking this exercise across both jurisdictions, and express the hope that such an exercise can be repeated. The final recommendation of this Review is, therefore, to encourage political leaders to commit to a **re****evaluation of this Review** over its timeframe to reflect on progress to date, refresh objectives, and – where appropriate – amend recommendations to deliver the railway the island of Ireland needs to thrive as a prosperous, sustainable community in the long-term.
+Finally, the Department of Transport and Department for Infrastructure, along with other key stakeholders who have been engaged in this Review, wish to highlight the benefits of undertaking this exercise across both jurisdictions, and express the hope that such an exercise can be repeated. The final recommendation of this Review is, therefore, to encourage political leaders to commit to a **reevaluation of this Review** over its timeframe to reflect on progress to date, refresh objectives, and – where appropriate – amend recommendations to deliver the railway the island of Ireland needs to thrive as a prosperous, sustainable community in the long-term.
 
-- **Invest in improving integration**  **within rail and between rail and**  **other transport options** – and put in place appropriate forums to coordinate work across institutions. **28**
-- **Deliver clock-face timetable** **calling**  **patterns** that integrate with other services. **29**
-- **Develop cross-border structures** **to**  **improve the effectiveness of cross****border infrastructure and rail**  **service planning.** **30**
-- **Continue to** **invest in a rolling**  **programme of accessibility**  **improvements, including step-free**  **access,** to ensure that all people have equal access to the railways. **31**
-- **Update the All-Island Strategic Rail**  **Review once a decade**, taking account of latest policies and developments. **32**
+- **Invest in improving integration within rail and between rail and other transport options** – and put in place appropriate forums to coordinate work across institutions. **28**
+- **Deliver clock-face timetable calling patterns** that integrate with other services. **29**
+- **Develop cross-border structures to improve the effectiveness of crossborder infrastructure and rail service planning. 30**
+- **Continue to invest in a rolling programme of accessibility improvements, including step-free access,** to ensure that all people have equal access to the railways. **31**
+- **Update the All-Island Strategic Rail Review once a decade**, taking account of latest policies and developments. **32**
 
-## **Recommendations**
+## Recommendations
 
 Both jurisdictions are recommended to:
 
-- **Continue to invest in initiatives that**  **deliver a seamless customer**  **journey** such as improving information provision and catering. **25**
-- **Continue to** **benchmark and**  **monitor** **service quality and deliver**  **continuous improvement.** The Public Service Contracts provide a framework for holding operators to account for delivering high levels of service. **26**
-- **Ensure future rolling stock**  **specifications are aligned to the**  **infrastructure-led** **interventions**  **outlined in this Review.** This includes increasing the size and/or speed of the rolling stock fleet to deliver higher frequency service patterns and new services. **27**
+- **Continue to invest in initiatives that deliver a seamless customer journey** such as improving information provision and catering. **25**
+- **Continue to benchmark and monitor service quality and deliver continuous improvement.** The Public Service Contracts provide a framework for holding operators to account for delivering high levels of service. **26**
+- **Ensure future rolling stock specifications are aligned to the infrastructure-led interventions outlined in this Review.** This includes increasing the size and/or speed of the rolling stock fleet to deliver higher frequency service patterns and new services. **27**
 
 The costs of these interventions are not included in the capital costs presented in **Chapter 5** but would be expected to be included in "business as usual" costs.
 

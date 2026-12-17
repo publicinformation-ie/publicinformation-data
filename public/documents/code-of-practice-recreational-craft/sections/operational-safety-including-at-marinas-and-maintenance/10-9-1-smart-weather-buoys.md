@@ -12,7 +12,7 @@ Information and data feedback from the smart weather buoys around the coast are 
 
 All radio navigation systems are susceptible to interference (including jamming) and environmental effects, which can adversely affect their availability. Irish Lights strongly advises that no single Aids to Navigation system should be used in isolation and that users should use all alternative means available to cross check the information received. Further information can be found at www.irishlights.ie.
 
-**If you see an Aid to Navigation**  **that is not functioning correctly,**  **please contact the Irish Lights 24**  **hour emergency number on**  **+353 1 280 1996.**
+**If you see an Aid to Navigation that is not functioning correctly, please contact the Irish Lights 24 hour emergency number on +353 1 280 1996.**
 
 ![RACING MARKS](assets/p168-g01.webp)Text on this page
 

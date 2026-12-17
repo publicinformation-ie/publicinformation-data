@@ -7,7 +7,7 @@
 
 River kayaking ranges from touring on slow moving Grade 1 water in either open canoes or recreational kayaks, to the more extreme white water river running, which can include whitewater rapids, waterfalls and features such as stoppers and undercuts. Trained and competent persons only should attempt the more extreme activities.
 
-**In addition to the basic safety**  **precautions mentioned in**  **previous sections,**  **operators should observe the**  **following additional checks and**  **advice:**
+**In addition to the basic safety precautions mentioned in previous sections, operators should observe the following additional checks and advice:**
 
 The following additional equipment should be considered:
 
@@ -48,23 +48,23 @@ Essential equipment should be carried on the person and the remainder in an easi
 - Matches/lighter.
 - Be aware of the river's grading and of the water level before committing. The different grades are listed in the Table below:
 
-## **Grade I: Flat Water**
+## Grade I: Flat Water
 
 Water is stationary or extremely slow moving and without any obstructions.
 
-## **Grade II: Moderately Difficult**
+## Grade II: Moderately Difficult
 
 The way down a river is clear but simple obstructions do exist. Small stoppers and small drops can be present. There are places where the flow accelerates. There is a choice of routes.
 
-## **Grade III: Difficult**
+## Grade III: Difficult
 
 There is a route that is easily recognisable from the water. Waves can be irregular. Boulders and obstructions can be numerous. Stoppers and small eddies exist. Inspection is advisable.
 
-## **Grade IV: Very Difficult**
+## Grade IV: Very Difficult
 
 The route is not always clear and inspection is advisable. Rapids are continuous and breakouts are few and small. Stoppers are powerful. Continual manoeuvring with precise control and good decision making is required.
 
-## **Grade V: Extremely Difficult**
+## Grade V: Extremely Difficult
 
 Inspection is essential because serious dangers can exist. Large drops, narrow passages, very complex boulder fields, ever changing water and difficult holes are characteristic of this grade. Difficulties are continuous.
 

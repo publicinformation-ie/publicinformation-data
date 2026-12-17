@@ -1,6 +1,6 @@
 # Tendering operations to moored craft
 
-There are instances where boats are moored offshore due to tidal or draft restrictions and access to them is achieved by the use of a smaller tender launched from shore. In such instances, **where a tender is used to**  **access and board a moored vessel,**  **the following precautions should be**  **taken:**
+There are instances where boats are moored offshore due to tidal or draft restrictions and access to them is achieved by the use of a smaller tender launched from shore. In such instances, **where a tender is used to access and board a moored vessel, the following precautions should be taken:**
 
 - Crew must wear a PFD/lifejacket at all times for the operation of boarding the tender, transit to and boarding of the moored craft.
 - It is recommended that operators carry a waterproof handheld VHF radio.

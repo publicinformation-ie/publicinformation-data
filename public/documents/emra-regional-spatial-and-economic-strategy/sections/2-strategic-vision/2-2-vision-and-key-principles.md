@@ -14,11 +14,11 @@ In addition to the above the Eastern and Midland Regional Assembly (EMRA) also c
 
 Our ambition is for the RSES to provide a platform for coordination and collaboration between local authorities, state and semi-state bodies to develop a shared responsibility and understanding about how we plan, to achieve a better future for all up to 2031 and beyond.
 
-### **KEY PRINCIPLES**
+### KEY PRINCIPLES
 
 The Strategy is underpinned by key cross-cutting principles that reflect the three pillars of sustainability; Social, Environmental and Economic, and expressed in a manner which best reflects the challenges and opportunities of the Region. The central need is for the RSES to be people focussed, as 'quality of life' encapsulates strong economic output and stability, good environmental performance and a good standard of living for all.
 
-## **Vision Statement**
+## Vision Statement
 
 "To create a sustainable and competitive Region that supports the health and wellbeing of our people and places, from urban to rural, with access to quality housing, travel and employment opportunities for all"
 

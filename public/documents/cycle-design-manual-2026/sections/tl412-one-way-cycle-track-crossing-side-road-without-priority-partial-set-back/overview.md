@@ -2,7 +2,7 @@
 
 ![](assets/p251-f01.webp)
 
-## **NOTES:**
+## NOTES:
 
 - 1. May be suitable for side road junctions in urban areas where it is considered necessary for cyclists to lose priority. Refer to Section 4.3.3.2 for guidance on cycle priority at side roads.
 - 2. Raised crossing of side road is preferable.
@@ -14,9 +14,9 @@
 - 8. Consider if advance warning for cyclists is required.
 - 9. Consider pedestrian desire lines on main road and if the provision of a crossing(s) is required.
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
-## **KEY DIMENSIONS** **KEY FEATURES**
+## KEY DIMENSIONS KEY FEATURES
 
 ![](assets/p251-f02.webp)
 
@@ -32,7 +32,7 @@ RRM 017 **E**
 
 M 112
 
-M 114 **B** **C** RRM 001
+M 114 **B C** RRM 001
 
 **f3** Pole with sign RUS 027 on side f3
 

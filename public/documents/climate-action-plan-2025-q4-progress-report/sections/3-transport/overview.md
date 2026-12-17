@@ -7,9 +7,9 @@ The Transport sector was responsible for 20.9% of total greenhouse gas emissions
 
 10 new Transport Actions were due for completion in Q4 2025. Of these, 4 were completed on time, including a targeted follow-up advertising campaign encouraging a switch to sustainable transport modes, as well commencing the construction of the Liffey Valley core Bus Corridor scheme in December 2025 with an expected completion date of 2028.
 
-None of the 7 outstanding Transport Actions from CAP23 and CAP24 were completed in Q4. Key legacy Actions that will require prompt delivery include *Publication of a National Demand*  *Management Strategy* and *Complete first*  *public consultation on a draft national ports*  *policy.*
+None of the 7 outstanding Transport Actions from CAP23 and CAP24 were completed in Q4. Key legacy Actions that will require prompt delivery include *Publication of a National Demand Management Strategy* and *Complete first public consultation on a draft national ports policy.*
 
-Of the 5 delayed CAP25 Q3 Transport Actions, only one was completed this quarter – commencement of work to develop a new *Sustainable Mobility Policy*  *Action Plan for 2026 to 2030.*
+Of the 5 delayed CAP25 Q3 Transport Actions, only one was completed this quarter – commencement of work to develop a new *Sustainable Mobility Policy Action Plan for 2026 to 2030.*
 
 By the end of Q4, the total number of EVs registered was 204,874, now far surpassing the 2025 target of 175,000 passenger EVs.
 
@@ -20,7 +20,7 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-## **Legacy Actions**
+## Legacy Actions
 
 - Publish National Demand Management Strategy
 - Publish Policy Statement on Mobility

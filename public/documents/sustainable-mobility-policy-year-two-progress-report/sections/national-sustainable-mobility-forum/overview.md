@@ -23,7 +23,7 @@ A report of the Forum has been published and is available to access here.
 
 ## Moving Together: A Strategic Approach to the Improved Efficiency of the Transport System in Ireland
 
-As per Action 39 of the SMP, which committed to establishing 'a Demand Management Unit within the Department of Transport to develop an approach to traffic demand management taking account of the recommendations of the Five Cities Demand Management Study' and a later commitment in CAP23 to develop a new national demand management strategy, the Department published for public consultation a draft Strategy '*Moving together - A Strategic*  *Approach to Improving the Efficiency of Ireland's*  *Transport System*' in April 2024.
+As per Action 39 of the SMP, which committed to establishing 'a Demand Management Unit within the Department of Transport to develop an approach to traffic demand management taking account of the recommendations of the Five Cities Demand Management Study' and a later commitment in CAP23 to develop a new national demand management strategy, the Department published for public consultation a draft Strategy '*Moving together - A Strategic Approach to Improving the Efficiency of Ireland's Transport System*' in April 2024.
 
 transport service enhancements in urban and rural areas, new active travel infrastructure, and the Safe Routes to Schools Programme. In this way, it can unlock the full potential of the Government's investment in sustainable mobility options as envisaged by the SMP.
 
@@ -33,7 +33,7 @@ This draft strategy is intended to be a call for collective action across Govern
 
 ![](assets/p018-f01.webp)
 
-### **Case Study | Dún Laoghaire-Rathdown Public Realm** **and Coastal Mobility Route**
+### Case Study | Dún Laoghaire-Rathdown Public Realm and Coastal Mobility Route
 
 Over the last few years, Dun Laoghaire Rathdown County Council (DLRCC) have introduced a series of "Living Streets" initiatives including segregated cycleways, public realm design, and reconfigured vehicle circulation to support pedestrians and cyclists in the area of Dun Laoghaire as well as Blackrock. In essence, this approach is introducing a 10-minute town model. A key part of the Living Streets case study is the 4.5km coastal mobility route (CMR), which links five villages along the South Dublin coast between Blackrock to Sandycove.
 

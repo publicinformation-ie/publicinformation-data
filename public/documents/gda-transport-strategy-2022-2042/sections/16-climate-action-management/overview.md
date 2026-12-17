@@ -1,18 +1,18 @@
 # Climate Action Management
 
-## **16. Climate Action Management**
+## 16. Climate Action Management
 
 ### 16.1 Introduction
 
-*"Effective Transport Demand Management measures will*  *be needed to respond to the increasing mobility needs*  *of the growing population and economies of the five*  *cities, while continuing to manage congestion, reduce*  *greenhouse gas emissions, improve air quality and*  *improve the urban environment.*
+*"Effective Transport Demand Management measures will be needed to respond to the increasing mobility needs of the growing population and economies of the five cities, while continuing to manage congestion, reduce greenhouse gas emissions, improve air quality and improve the urban environment.*
 
 This chapter sets out the arrangements that will be implemented, in addition to the other specific measures in this Strategy, to ensure that transport in the GDA makes the required contribution to the national target of reducing transport emissions by 50% by 2030. According to the analysis and emissions modelling undertaken by the NTA in the development of the strategy, the measures presented in the previous chapters go a significant way towards this. Further measures will be required, most specifically additional demand management measures to reduce the relative cost of sustainable modes, and greater use of alternative fuels.
 
-*Taking decisive and rapid action to address these issues*  *will be a major challenge, but the benefits for our cities'*  *residents and visitors are huge – cleaner air, a sustainable*  *use of the world's scarce resources, more connected and*  *healthier communities and liveable vibrant cities."*
+*Taking decisive and rapid action to address these issues will be a major challenge, but the benefits for our cities' residents and visitors are huge – cleaner air, a sustainable use of the world's scarce resources, more connected and healthier communities and liveable vibrant cities."*
 
 As set out in the previous chapters, the Strategy aims to provide an effective and sustainable transport system across the region and to accommodate future travel growth in a managed and balanced way. However, without complementary demand management measures, which have the objective of reducing emissions by 50% by, inter alia, encouraging greater use of alternatives to the private car, the full benefits of the Strategy will not be achieved.
 
-*Five Cities Demand Management Study, Recommendations*  *Report, Government of Ireland, 2021*
+*Five Cities Demand Management Study, Recommendations Report, Government of Ireland, 2021*
 
 greenhouse gas emissions, the Act requires a total reduction of 51% in such emissions over the period to 2030, relative to a baseline of 2018. This overall target has been disaggregated into sectoral targets, with the transport sector required to achieve a 50% reduction.
 
@@ -93,7 +93,7 @@ Each of the three approaches was then considered, with the Core Measures include
 
 While this package of measures does deliver a very significant level of decrease in greenhouse gas emissions, it does not fully achieve the required 50% reduction target – a further reduction in the order of 0.4 MtCO2eq is needed to reach the prescribed threshold.
 
-### **16.6.1 Approach 1 – Fuel Price Increases**
+#### 16.6.1 Approach 1 – Fuel Price Increases
 
 Approach 1 is focussed on altering the cost of vehicle operation, being petrol/diesel vehicles.
 
@@ -115,7 +115,7 @@ Assessment work undertaken has identified that a transition of about one third o
 
 However, hydrogen power is an embryonic technology for HGV use and it is too early to rely upon the successful advancement of this propulsion technology for widespread use in order to reach the emissions target.
 
-### **16.6.2 Approach 2 – Additional Electrification**
+#### 16.6.2 Approach 2 – Additional Electrification
 
 A second approach to the full achievement of the emissions' target is through additional electrification. Under this approach, an accelerated level of transition to electrically powered vehicles would be incentivised such that the increased take-up of such vehicles provides the required additional emissions reductions.
 
@@ -142,7 +142,7 @@ However, this is only one permutation from the multiple potential configurations
 
 While the earlier sections of this chapter focus on the need to achieve the vehicle emissions target, there are additional reasons for the implementation of certain demand management measures. For instance, the conversion of all vehicles to electric vehicles would fully achieve the climate change objectives in transport, but would do nothing to reduce congestion. If car use continued unabated, traffic congestion would still persist and worsen, resulting in a diminished quality of life for many commuters struggling through long commutes in congested traffic conditions.
 
-### **16.6.3 Approach 3 – Congestion / low emission** **zones plus road pricing / tolling**
+#### 16.6.3 Approach 3 – Congestion / low emission zones plus road pricing / tolling
 
 Under this approach there are a number of different fiscally based arrangements that could be put in place to reduce the level of car travel and promote a greater transference to sustainable modes. These include congestion charging, low emission zone (or zones), tolling and/or road pricing.
 
@@ -166,13 +166,13 @@ It should also be borne in mind that potential exists for unintended negative en
 
 ![](assets/p209-f01.webp)
 
-### **Measure CLIMATE1**
+### Measure CLIMATE1
 
 The NTA, in conjunction with the local authorities and TII will, in the implementation of measures to reduce overall carbon emissions from transport, seek to avoid or mitigate negative localised impacts on noise and air quality through the application of appropriate local measures.
 
 It is acknowledged that Approach 1 (increased fuel price) is a national policy issue rather than a regional matter. It is likely that general carbon pricing policy will see increased fuel costs of some level over the coming years to reflect the overall objective of reducing fossil fuel use.
 
-### **Measure CLIMATE2**
+### Measure CLIMATE2
 
 To ensure full compliance with the 50% carbon emissions reductions targets by 2030, the NTA will develop, and secure the implementation of, appropriate demand management measures to achieve the required emission reductions.
 
@@ -196,7 +196,7 @@ Emissions targets are clearly established for 2030 under the provisions of the C
 
 The continued electrification of the transport fleet and the implementation of the remaining elements of this strategy will further reduce greenhouse gas emissions within the GDA. Assessment work carried out has indicated that greenhouse gas emissions from transport in the GDA will reduce to below 1 MtCO2eq by 2042.
 
-#### **Measure CLIMATE3**
+#### Measure CLIMATE3
 
 Through the implementation of the full measures set out in this strategy, in combination with the plans and programmes of Government, the NTA will contribute to a reduction in CO2 emissions from transport in the GDA to below 1 MtCO2eq by 2042.
 

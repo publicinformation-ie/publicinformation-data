@@ -6,7 +6,7 @@ Fourteen of the actions in the Action Plan have passed their deadline as set out
 
 Technical work on Action 40 to develop a demand management scheme for the Greater Dublin Area has been completed. It is anticipated that the scheme will be finalised following the expected publication of the national demand management strategy, 'Moving Together', in the coming months - subject to the necessary Government approval.
 
-With regard to Action 12, to commence delivery of the DART+ Programme, the subactions related to DART+ West and DART+ South West have been completed. Both projects have received planning approval, although that approval is conditional in the case of DART+ West. However, the scope of the DART+ Coastal South project has evolved and this part of the programme is being progressed on a phased basis. Consequently, not all of the Action has been completed to date.
+With regard to Action 12, to commence delivery of the DART+ Programme, the sub-actions related to DART+ West and DART+ South West have been completed. Both projects have received planning approval, although that approval is conditional in the case of DART+ West. However, the scope of the DART+ Coastal South project has evolved and this part of the programme is being progressed on a phased basis. Consequently, not all of the Action has been completed to date.
 
 The development of a governance framework for the implementation of Mobility as a Service (MaaS) (Action 82) is delayed as the NTA progresses Next Generation Ticketing (NGT), although an initial paper has been developed and submitted to the Department. Once NGT has been delivered, work on finalising a governance framework for MaaS will resume.
 

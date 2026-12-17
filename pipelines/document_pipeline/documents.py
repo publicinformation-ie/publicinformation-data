@@ -25,7 +25,8 @@ _OPTIONAL = ("publisher", "public_body_id", "published_date", "role",
              "reports_on", "expected_action_count", "expected_status_counts",
              "status_source", "hold", "ocr_pages", "action_table_layout",
              "reference_corrections", "status_annex", "graphic_pages",
-             "converter_options", "table_format", "companions", "section_titles")
+             "converter_options", "table_format", "companions", "section_titles",
+             "text_alternatives", "status_glyphs", "infographic_subset")
 _ENTRY_KEYS = set(_REQUIRED) | set(_OPTIONAL) | {"converter"}
 _FILE_KEYS = {"converter_default", "documents"}
 
@@ -114,6 +115,70 @@ def _iso_date(value) -> str | None:
         except ValueError:
             return None
     return None
+
+
+def _is_page(value) -> bool:
+    return isinstance(value, int) and not isinstance(value, bool) and value >= 1
+
+
+def _validate_text_alternatives(items, where: str) -> list:
+    """Validate one entry's `text_alternatives` and return it normalised.
+
+    Each item is {page, caption, columns, rows, source_pages}: a curated table
+    that stands in for a figure on `page`. Rows must be as long as `columns`.
+    `source_pages` lists the pages the cells were read from. A page may carry
+    one alternative. Whether `page` exists in the PDF is checked by
+    assemble_html, which knows the page count.
+    """
+    name = f"{where} has text_alternatives"
+    if not isinstance(items, list) or not items:
+        raise ValueError(f"{name} {items!r}; must be a non-empty list")
+    allowed = {"page", "caption", "columns", "rows", "source_pages"}
+    required = {"page", "caption", "columns", "rows"}
+    out, seen = [], set()
+    for item in items:
+        if not isinstance(item, dict):
+            raise ValueError(f"{name} item {item!r}; must be a mapping")
+        unknown = set(item) - allowed
+        missing = required - set(item)
+        if unknown or missing:
+            raise ValueError(
+                f"{name} item has unknown key(s) {sorted(unknown)} and missing key(s) "
+                f"{sorted(missing)}; allowed: {sorted(allowed)}")
+        page = item["page"]
+        if not _is_page(page):
+            raise ValueError(f"{name} page {page!r}; must be a positive integer")
+        if page in seen:
+            raise ValueError(f"{name} has two items for page {page}")
+        seen.add(page)
+        caption = item["caption"]
+        if not isinstance(caption, str) or not caption.strip():
+            raise ValueError(f"{name} page {page} caption {caption!r}; must be a non-empty string")
+        columns = item["columns"]
+        if (not isinstance(columns, list) or not columns
+                or any(not isinstance(c, str) or not c.strip() for c in columns)):
+            raise ValueError(
+                f"{name} page {page} columns {columns!r}; must be a non-empty list of "
+                f"non-empty strings")
+        rows = item["rows"]
+        if not isinstance(rows, list) or not rows:
+            raise ValueError(f"{name} page {page} rows {rows!r}; must be a non-empty list")
+        for row in rows:
+            if (not isinstance(row, list) or len(row) != len(columns)
+                    or any(not isinstance(c, str) for c in row)):
+                raise ValueError(
+                    f"{name} page {page} row {row!r}; must be a list of {len(columns)} "
+                    f"strings, one per column")
+        source = item.get("source_pages", [page])
+        if (not isinstance(source, list) or not source
+                or any(not _is_page(p) for p in source)
+                or len(set(source)) != len(source)):
+            raise ValueError(
+                f"{name} page {page} source_pages {source!r}; must be a non-empty list of "
+                f"unique positive integers")
+        out.append({"page": page, "caption": caption.strip(), "columns": list(columns),
+                    "rows": [list(r) for r in rows], "source_pages": sorted(source)})
+    return sorted(out, key=lambda i: i["page"])
 
 
 def _validate_companions(companions, name: str) -> list:
@@ -409,6 +474,34 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
                     f"{where} has graphic_pages {gpages!r}; must be a non-empty list of "
                     f"unique 1-based page numbers (positive integers)")
             entry["graphic_pages"] = sorted(gpages)
+
+        if "status_glyphs" in entry:
+            glyphs = entry["status_glyphs"]
+            if (not isinstance(glyphs, dict) or not glyphs
+                    or any(not isinstance(k, str) or not k.strip() or not isinstance(v, str)
+                           or not v.strip() or v != v.strip() or "[" in v or "]" in v
+                           for k, v in glyphs.items())):
+                raise ValueError(
+                    f"{where} has status_glyphs {glyphs!r}; must be a non-empty mapping from "
+                    f"a glyph name to a status word (no brackets, no surrounding spaces)")
+            entry["status_glyphs"] = dict(sorted(glyphs.items()))
+
+        if "infographic_subset" in entry:
+            sub = entry["infographic_subset"]
+            if (not isinstance(sub, dict) or set(sub) != {"page", "statement", "count"}
+                    or not _is_page(sub["page"]) or not _is_page(sub["count"] or 0)
+                    or not isinstance(sub["statement"], str) or not sub["statement"].strip()):
+                raise ValueError(
+                    f"{where} has infographic_subset {sub!r}; must be "
+                    f"{{page: N, statement: <text from the document>, count: M}} with "
+                    f"positive integers and a non-empty statement")
+            entry["infographic_subset"] = {"page": sub["page"],
+                                           "statement": sub["statement"].strip(),
+                                           "count": sub["count"]}
+
+        if "text_alternatives" in entry:
+            entry["text_alternatives"] = _validate_text_alternatives(
+                entry["text_alternatives"], where)
 
         if "action_table_layout" in entry:
             layout = entry["action_table_layout"]

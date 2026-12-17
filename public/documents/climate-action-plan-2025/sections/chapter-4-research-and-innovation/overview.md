@@ -26,17 +26,17 @@ Research has been central in developing an understanding of climate change and i
 
 ## 4.2 Current State of Play
 
-Ireland has built a strong R&I system6. *Impact 2030*, *Ireland's Research and Innovation*  *Strategy* seeks to advance the strategic development of R&I and its impact on our economy and society. In 2024 a new competitive R&I funding agency, Taighde Éireann - Research Ireland7, was established. It amalgamates the activities and functions of the Irish Research Council and Science Foundation Ireland and will capitalise on their strengths in driving world class R&I in Ireland. In October 2024, Professor Aoife McLysaght was appointed as the Government Science Advisor, a role which is part of new science advice structures that will assist in informing responses to complex and challenging policy issues. In addition, the Department of the Environment, Climate and Communications R&I Strategy published its inaugural R&I Strategy which commits to supporting the full spectrum of R&I, from new knowledge creation through to demonstration, scale-up and widespread deployment of the new solutions needed to achieve our climate targets.
+Ireland has built a strong R&I system<sup>6</sup>. *Impact 2030*, *Ireland's Research and Innovation Strategy* seeks to advance the strategic development of R&I and its impact on our economy and society. In 2024 a new competitive R&I funding agency, Taighde Éireann - Research Ireland<sup>7</sup>, was established. It amalgamates the activities and functions of the Irish Research Council and Science Foundation Ireland and will capitalise on their strengths in driving world class R&I in Ireland. In October 2024, Professor Aoife McLysaght was appointed as the Government Science Advisor, a role which is part of new science advice structures that will assist in informing responses to complex and challenging policy issues. In addition, the Department of the Environment, Climate and Communications R&I Strategy published its inaugural R&I Strategy which commits to supporting the full spectrum of R&I, from new knowledge creation through to demonstration, scale-up and widespread deployment of the new solutions needed to achieve our climate targets.
 
-Climate and climate-related R&I8 (CCR&I) is performed within the higher education, public, private and third (charities, nongovernmental and community organisations) sectors and is supported by funding from public (including EU funds9), private, and philanthropic sources. CCR&I is also supported by participation in European and global research infrastructures such as the Integrated Carbon Observation System. According to the latest data published by the EPA, €79.8 million of competitive funding (183 new projects) was awarded for CCR&I in 2022, including €22 million for climate research. €40 million of EU funding was leveraged by Irish researchers in 2022, including €5.1 million for new EU LIFE projects. This report also notes an increase in CCR&I scientific publications that include authors in Ireland. The Civil Service Research Network continues to support engagement between researchers and Government Departments.
+Climate and climate-related R&I<sup>8</sup> (CCR&I) is performed within the higher education, public, private and third (charities, nongovernmental and community organisations) sectors and is supported by funding from public (including EU funds<sup>9</sup>), private, and philanthropic sources. CCR&I is also supported by participation in European and global research infrastructures such as the Integrated Carbon Observation System. According to the latest data published by the EPA, €79.8 million of competitive funding (183 new projects) was awarded for CCR&I in 2022, including €22 million for climate research. €40 million of EU funding was leveraged by Irish researchers in 2022, including €5.1 million for new EU LIFE projects. This report also notes an increase in CCR&I scientific publications that include authors in Ireland. The Civil Service Research Network continues to support engagement between researchers and Government Departments.
 
-6 Summary details of the main Government Departments and Agencies involved in carrying out and supporting CCR&I is at https://www.gov.ie/en/publication/b1359-climate-research-and-innovationacross-government/
+<sup>6</sup> Summary details of the main Government Departments and Agencies involved in carrying out and supporting CCR&I is at https://www.gov.ie/en/publication/b1359-climate-research-and-innovationacross-government/
 
-7 https://www.gov.ie/en/press-release/e0f96-minister-odonovan-announces-establishment-of-taighdeeireann-research-ireland/
+<sup>7</sup> https://www.gov.ie/en/press-release/e0f96-minister-odonovan-announces-establishment-of-taighdeeireann-research-ireland/
 
-8 Climate Research: contributes directly to our understanding of climate and how it is changing. Climate-related R&I: includes research on the impacts of climate change in different sectors and solutions to address it.
+<sup>8</sup> Climate Research: contributes directly to our understanding of climate and how it is changing. Climate-related R&I: includes research on the impacts of climate change in different sectors and solutions to address it.
 
-9 European R&I programmes include Horizon Europe, the LIFE Programme and Innovation Fund
+<sup>9</sup> European R&I programmes include Horizon Europe, the LIFE Programme and Innovation Fund
 
 R&I has played a critical role in informing our understanding of climate change and its potential impact on Ireland. It has informed the development of climate policy, including the Climate Act and annual Climate Action Plans. Modelling continues to inform climate mitigation actions, allowing us to assess the feasibility and impacts of proposed actions and determine necessary investment costs. Continued investment in R&I will be important in supporting policy; in gaining new insights from climate science and in understanding the impacts of climate change for Ireland; in relation to deep sectoral decarbonisation; in developing systems thinking and understanding how the integration of climate action across sectors can be achieved; and in harnessing the potential of new innovative technologies including carbon capture, utilisation and storage, bioenergy, and geothermal energy. Continued engagement between different R&I disciplines and strengthening research-policy links will be crucial for addressing the climate challenge.
 
@@ -46,9 +46,9 @@ R&I has played a critical role in informing our understanding of climate change 
 
 There have been several important R&I developments since CAP24. A selection are described below.
 
-#### *4.3.1.1* *Strategic Initiatives*
+#### *4.3.1.1 Strategic Initiatives*
 
-DECC has initiated a process to develop a *Framework to Guide Climate and Climate-**Related Strategic Research and Innovation* (CAP24 Action RE/24/1). This is led by an Interdepartmental Steering Group and will enable enhanced cross-sectoral and cross-Departmental cooperation and coordination in relation to CCR&I. The Framework will outline the main strategic R&I priorities and gaps in CCR&I and identify optimal mechanisms to fund strategic CCR&I priority areas, ensuring that there is effective cross-agency collaboration where required.
+DECC has initiated a process to develop a *Framework to Guide Climate and Climate-Related Strategic Research and Innovation* (CAP24 Action RE/24/1). This is led by an Interdepartmental Steering Group and will enable enhanced cross-sectoral and cross-Departmental cooperation and coordination in relation to CCR&I. The Framework will outline the main strategic R&I priorities and gaps in CCR&I and identify optimal mechanisms to fund strategic CCR&I priority areas, ensuring that there is effective cross-agency collaboration where required.
 
 Ireland's Climate Change Assessment (ICCA) – the first comprehensive and authoritative assessment of the state of knowledge of climate change in Ireland was published in January 2024. The Assessment was undertaken by Irish researchers, in a process led by the EPA, and is based on scientific research and observations in Ireland, linked to EU and global analyses. ICCA updates our national understanding of climate change, its impacts and response options, and identifies associated evidence gaps and research priorities. Outreach and communication activities are ongoing in 2024.
 
@@ -60,35 +60,35 @@ The Roadmap supports a coordinated Government approach to realising the potentia
 
 Met Éireann's TRANSLATE project produced the first set of standardised climate projections for Ireland and phase two of the project is due for completion in 2025, updating the dataset with the latest global climate models.
 
-#### *4.3.1.2* *Research Centres and National Research Infrastructures*
+#### *4.3.1.2 Research Centres and National Research Infrastructures*
 
-In 2024, Research Ireland Centres BiOrbic10 and VistaMilk11 were successful in securing a second phase of government investment of approximately €44 million. In addition, two inaugural Co-Centres were established, with a budget of approximately €70 million, including funding from Research Ireland, Northern Ireland's Department of Agriculture, Environment and Rural Affairs and UK Research and Innovation. The Co-Centre for Sustainable Food Systems and the Co-Centre for Climate + Biodiversity + Water will each facilitate a STEM-led multi-disciplinary programme of R&I. The Co-Centres are the first research centres to bring researchers across from Ireland, Northern Ireland and Great Britain, together at scale.
+In 2024, Research Ireland Centres BiOrbic<sup>10</sup> and VistaMilk<sup>11</sup> were successful in securing a second phase of government investment of approximately €44 million. In addition, two inaugural Co-Centres were established, with a budget of approximately €70 million, including funding from Research Ireland, Northern Ireland's Department of Agriculture, Environment and Rural Affairs and UK Research and Innovation. The Co-Centre for Sustainable Food Systems and the Co-Centre for Climate + Biodiversity + Water will each facilitate a STEM-led multi-disciplinary programme of R&I. The Co-Centres are the first research centres to bring researchers across from Ireland, Northern Ireland and Great Britain, together at scale.
 
-SEAI have signed agreements with the Lir National Ocean Test Facility (NOTF) at University College Cork and the Smartbay test site in Galway Bay to provide a national offshore renewable energy test site infrastructure. The SEAI-Lir-NOTF ORE Industry Access Programme, will provide facilities for laboratory testing or numerical modelling of ORE generation technologies12 and marine enterprises that capture innovations intended for marine use.
+SEAI have signed agreements with the Lir National Ocean Test Facility (NOTF) at University College Cork and the Smartbay test site in Galway Bay to provide a national offshore renewable energy test site infrastructure. The SEAI-Lir-NOTF ORE Industry Access Programme, will provide facilities for laboratory testing or numerical modelling of ORE generation technologies<sup>12</sup> and marine enterprises that capture innovations intended for marine use.
 
 Research Ireland's Infrastructure call committed over €6m to three climate relevant projects in 2024, covering optical fibre earth sensing, solid-state battery analysis and testing facilities, and a MaREI Centre floating wind testbed integrated with an Energy System Observatory which is co-funded by SEAI.
 
-#### *4.3.1.3* *Initiatives Linking Research with Policy or Industry*
+#### *4.3.1.3 Initiatives Linking Research with Policy or Industry*
 
 Several Fellowship programmes are in place which enable researchers from Higher Education Institutions (HEIs) to work in government bodies to progress important CCR&I projects. This includes the EPA Climate Fellowship Programme 2024, the SEAI Fellowship Programme and the Research Ireland Public Service Fellowship Programme.
 
-10 BiOrbic's mission is to enable a vibrant sustainable circular bioeconomy through research excellence, innovation and the development of the bioeconomy leaders.
+<sup>10</sup> BiOrbic's mission is to enable a vibrant sustainable circular bioeconomy through research excellence, innovation and the development of the bioeconomy leaders.
 
-11 VistaMilk's mission is to lead the Agri-Food technology sector through innovation and enhanced sustainability across the dairy supply chain and to positively impact the environment, animal well-being and the health of consumers.
+<sup>11</sup> VistaMilk's mission is to lead the Agri-Food technology sector through innovation and enhanced sustainability across the dairy supply chain and to positively impact the environment, animal well-being and the health of consumers.
 
-12 This includes Wave, Wind, Tidal, Floating Solar and Energy conservation technology.
+<sup>12</sup> This includes Wave, Wind, Tidal, Floating Solar and Energy conservation technology.
 
 Building on successful awards in 2018, the Marine Institute launched the Industry-Led Awards 2024 with €2.4 million in funding for research and innovation costs for the development of innovative technologies, products and services in existing or new marinebased businesses.
 
 The Department of Agriculture, Food and the Marine (DAFM) joined the Global Methane Hub's (GMH) *Enteric Methane R&D Accelerator* at the end of 2023 with a commitment of €5 million over the next three years. This international initiative aims to accelerate research investment in methane reduction technologies through targeted R&I investments, for example in feed additives, animal genetics, long-term animal trials, rumen microbiology and methane measurement and monitoring.
 
-Recent outputs from the National Blue Carbon Research Programme (2022–2027) explore the potential for carbon storage in coastal saltmarshes, sea grass meadows, sand, and sediments. The Quest project, led by a team from Research Ireland's Centre iCRAG, published a policy brief on *Carbon in Marine Sediments: Dundalk Bay and*  *Potential Climate Mitigation*.
+Recent outputs from the National Blue Carbon Research Programme (2022–2027) explore the potential for carbon storage in coastal saltmarshes, sea grass meadows, sand, and sediments. The Quest project, led by a team from Research Ireland's Centre iCRAG, published a policy brief on *Carbon in Marine Sediments: Dundalk Bay and Potential Climate Mitigation*.
 
 In September 2024, the Construct Innovate Technology Centre initiated six focused housing research projects related to modern methods of construction, climate change adaptation, decarbonisation and the circular economy. These programmes are intended to establish a roadmap to safely decarbonise the construction sector by 2050 and deliver on other key policy objectives.
 
-The Civil Service Research Network continued work to address barriers to access and utilisation of research activity for policy decision making. 2024 saw the publication of *A*  *Guide to Commissioning and Procuring Research for Civil and Public Servants* to enhance direct cooperation between the research sector and policy practitioners.
+The Civil Service Research Network continued work to address barriers to access and utilisation of research activity for policy decision making. 2024 saw the publication of *A Guide to Commissioning and Procuring Research for Civil and Public Servants* to enhance direct cooperation between the research sector and policy practitioners.
 
-#### *4.3.1.4* *European Research Initiatives*
+#### *4.3.1.4 European Research Initiatives*
 
 The Sea Level Rise Assessment Report (joint publication by JPI Climate & JPI Oceans) was published by the JPI Oceans Sea Level Rise Knowledge Hub on 8 November 2024. The report aims to synthesise the current scientific knowledge on sea level rise and its impacts across local, national, and European basin scales, to support evidence-based policy and decision making primarily targeting coastal areas.
 

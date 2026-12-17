@@ -8,7 +8,7 @@ The EPA's first National Climate Change Risk Assessment identified 115 climate-r
 
 Globally, the climate crisis was underscored by new figures from the Internal Displacement Monitoring Centre (IDMC) showing that war and natural disasters displaced a record 83.4 million people worldwide last year—equivalent to the entire population of Germany.
 
-## **Energy**
+## Energy
 
 In April, the CCACs Electricity Sectoral Review highlighted that storms, including Darragh and Éowyn, exposed vulnerabilities in electricity infrastructure and emphasised the risks affecting water, telecoms, transport, health and agriculture. It warned that, while electricity emissions fell by about 7% from 2023 to 2024, the current pace of renewable deployment and investment in grid infrastructure remains insufficient; some renewable capacity already in use cannot be fully utilised due to grid constraints. Key CCAC recommendations include accelerating grid resilience, improving planning permissions for existing wind projects, and enhancing demand flexibility measures.
 
@@ -16,7 +16,7 @@ Eirgrid's Winter Outlook forecast for this year is encouraging, as it indicates 
 
 energy transition and security. In September, ESB announced that it had successfully installed over two million smart meters, with four out of five households now having a smart meter. This roll-out aims to promote efficient energy use, reduce consumption, and support climate targets and the clean energy transition.
 
-## **Offshore Wind Development**
+## Offshore Wind Development
 
 In April, EirGrid launched a €1 billion multi-year procurement programme for Ireland's offshore electricity grid. This programme, covering offshore substations and associated subsea/underground cables, will be a key enabler for connecting future offshore wind capacity to the grid.
 
@@ -26,6 +26,6 @@ Ireland has one of the EU's most ambitious expansion targets, aiming to deliver 
 
 In September, the Taoiseach along with Minister O'Brien established an Offshore Wind Energy Clearing House to address identified impediments to the timely delivery of a vibrant offshore renewable energy sector. Compromising of Secretaries General from relevant Government as well as industry representatives, it supports and reinforces the work of the Offshore Wind Delivery Taskforce, especially where issues cannot be resolved at Taskforce level and require an additional high-level intervention from the centre of Government.
 
-## **Investment**
+## Investment
 
 Green investment momentum continued, with the Ireland Strategic Investment Fund (ISIF) pledging over €160 million to climate technology businesses. Operating under the NTMA, ISIF has earmarked €1 billion for a second climate action fund to be allocated over the next four years, targeting emissions reduction, renewable energy, and carbon capture.

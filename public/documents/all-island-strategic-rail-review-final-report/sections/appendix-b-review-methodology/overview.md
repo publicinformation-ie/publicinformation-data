@@ -4,7 +4,7 @@
 
 The outputs of this work are published alongside this Final Report as the following documents:
 
-## **Approach and methodology**
+## Approach and methodology
 
 The technical work underpinning the All-Island Strategic Rail Review was delivered through eight stages. A diagram illustrating the stages is provided in **Figure B.1**. The key activities undertaken at each stage of the study were:
 
@@ -25,24 +25,24 @@ The rest of this Appendix describes the key activities that were undertaken at e
 
 ![Figure B.1 Stages in the Review](assets/p119-f01.webp)
 
-There were two iterations of Stage H – the first iteration appraised seven packages of interventions, and the second assessed a **Final Package of**  **Recommendations** based on the best performing elements of the other packages. The recommendations in this Review align with those interventions included in this Package.
+There were two iterations of Stage H – the first iteration appraised seven packages of interventions, and the second assessed a **Final Package of Recommendations** based on the best performing elements of the other packages. The recommendations in this Review align with those interventions included in this Package.
 
 enhancements to existing railways and the development of new (or reinstatement of former) rail corridors. They were generally restricted to infrastructure interventions – complementary measures were considered at a broader, qualitative level. The long list of options was then passed through the first of three sifts. This sift focused on ruling out options due to unambiguous, strategic constraints, including those that were:
 
-## **Stage A** **| Context**
+## Stage A | Context
 
 In **Stage A** the project team undertook an extensive review of the policy, socioeconomic, and environmental context of the island of Ireland and its railways. The evidence collated by this review enabled the team to identify the key strategic corridors and connectivity opportunities to be included in the scope of the Review. A public consultation was also held at this Stage, and the insights from this consultation informed all subsequent stages of the Review. One of the key outputs from Stage A was the development of **Goals** and **Objectives** for this Review.
 
 - **Not aligned with policy.** This ruled out options that were not aligned to strategies such as the Greater Dublin Area Transport Strategy and Cork Metropolitan Area Transport Strategy, as identified in Stage A.
 - **Out of the scope of the study.** This ruled out options that did not serve the strategic movement corridors and connectivity opportunities identified in Stages B and C.
-- **Targeting corridors or towns with**  **very low demand potential.**  Interventions that aimed to connect towns with populations of 10,000 or more that passed through sparsely populated areas (e.g., Letterkenny – Sligo) were considered, whereas interventions that did not extend to towns of a similar population and only served sparsely populated areas (e.g., West Cork) were deemed to be unviable for rail.
-- **Likely to generate an adverse**  **impact on protected areas where**  **better alternative corridors exist.**  For example, the Review considered multiple options for a new railway between Portadown and Derry~Londonderry but ruled out options that ran through the Sperrins Area of Outstanding Natural Beauty.
+- **Targeting corridors or towns with very low demand potential.**  Interventions that aimed to connect towns with populations of 10,000 or more that passed through sparsely populated areas (e.g., Letterkenny – Sligo) were considered, whereas interventions that did not extend to towns of a similar population and only served sparsely populated areas (e.g., West Cork) were deemed to be unviable for rail.
+- **Likely to generate an adverse impact on protected areas where better alternative corridors exist.**  For example, the Review considered multiple options for a new railway between Portadown and Derry~Londonderry but ruled out options that ran through the Sperrins Area of Outstanding Natural Beauty.
 
-## **Stages** **B&C** **| Corridor definition**
+## Stages B&C | Corridor definition
 
 In **Stage B** the evidence collated in Stage A was used to identify where rail could play a role in supporting passenger and freight connectivity on the island of Ireland. In **Stage C**, concepts (or typologies) were developed for strategic movement corridors to highlight the type of movements rail could support across the island of Ireland. This further enabled the team to tighten the scope of the Review. The key corridors (and their roles) identified and analysed in these stages are presented in **Figure A.2**.
 
-## **Stage D | Sift 1**
+## Stage D | Sift 1
 
 In **Stage D** the project team collated a long list of options for interventions on the strategic movement corridors identified in Stages B and C and undertook an initial sift of these options. Options for interventions were sourced from the project team, client team, High Level Steering Group members, and feedback gathered from the public consultation exercise. The options were carefully tabulated in a central database and updated throughout the sifting process. They included proposals for
 
@@ -51,18 +51,18 @@ The results of Sift 1 (**Stage D**) are presented in **Table B.1**.
 ![](assets/p121-f01.webp)
 ![Figure A. 2 Strategic movement corridors on the island of Ireland](assets/p121-f02.webp)
 
-## **Stage E** **| Package development**
+## Stage E | Package development
 
-## **Stage F** **| Sift 2**
+## Stage F | Sift 2
 
 In **Stage E** the project team combined options into groups of interventions called **packages**. These packages were developed to enable functionally similar interventions to be qualitatively assessed against the Review's Goals and Objectives in Stage F. The packages were defined as follows:
 
 In **Stage F** the project team undertook a qualitative assessment of the packages developed in Stage E. Almost all the options that passed Sift 1 were found to support many of the Review's key Goals and Objectives. However, it was recognised at this stage that some of the regional and rural packages may need to be disaggregated as they progressed to the next stage.
 
-- **Package 1** **–** **Do Minimum:** This package focused on committed interventions and options that required minimal investment in new infrastructure (e.g., some regional service frequency enhancements).
-- **Package 2** **–** **Transformational**  **Intercity Connectivity:** This package included variants of possible future segregated high-speed railways that would deliver top speeds of 300km/h / 186mph between major cities.
-- **Package 3** **–** **Enhanced Regional**  **Connectivity:** This package included upgrades to the existing rail network to improve journey times and service frequencies on longer distance routes.
-- **Package 4 –** **Enhanced Rural**  **Connectivity:** This package included the reinstatement of old and creation of new railways to fill strategic gaps and expand rail access to rural areas.
+- **Package 1 – Do Minimum:** This package focused on committed interventions and options that required minimal investment in new infrastructure (e.g., some regional service frequency enhancements).
+- **Package 2 – Transformational Intercity Connectivity:** This package included variants of possible future segregated high-speed railways that would deliver top speeds of 300km/h / 186mph between major cities.
+- **Package 3 – Enhanced Regional Connectivity:** This package included upgrades to the existing rail network to improve journey times and service frequencies on longer distance routes.
+- **Package 4 – Enhanced Rural Connectivity:** This package included the reinstatement of old and creation of new railways to fill strategic gaps and expand rail access to rural areas.
 
 Sift 2 established that a "spider" high speed rail network (based on multiple lines radiating from Dublin) would be much more costly to deliver than a "linear" high speed network (based on a single line from Cork to Belfast via Dublin), while both options would largely meet the same Goals and Objectives. The latter option was therefore taken forward to the next Stage, while alternative high speed rail options were "parked".
 
@@ -152,11 +152,11 @@ The results of Sift 1 (**Stage D**) and Sift 2 (**Stage F**) are presented in **
 | 4.15 | Adamstown – Maynooth (new line) |  |  |  |  |  | Proceed |
 | 4.16 | Enfield – Edenderry |  |  | X | X |  | Park |
 
-### **Table B.1**
+### Table B.1
 
 Sift 1 and 2 Results (Stages D and F)
 
-## **Stage G** **|** **Package refinement**
+## Stage G | Package refinement
 
 - Through services between Cork and Galway via Limerick with modifications to track and platforms at Limerick Junction to allow more through movements Cork-Limerick and Limerick-Waterford.
 - Direct services between Belfast and Portrush.
@@ -180,7 +180,7 @@ The packages defined in Stage E were therefore refined to create the following s
 - One train per hour on intercity routes between Dublin and Belfast, Cork, Limerick, Galway, and Waterford.
 - One train per two hours on regional routes including Galway-Limerick, Limerick-Cork, Limerick-Ballybrophy, Dublin-Sligo, Dublin-Westport/Ballina, and Greystones-Rosslare Europort.
 
-### **Package 2a |** **Higher Speed**
+### Package 2a | Higher Speed
 
 - Upgraded track, including realignments, to deliver up to 200km/h / 125mph line speed on intercity routes between Dublin and Belfast, Galway, Limerick, Cork, and Waterford.
 - A new rail route between Drogheda and Inchicore, partially in tunnels, to allow for direct trains between Belfast and the major cities in the South and West via Dublin. This includes new stations at Drogheda East, Dublin Airport, and Glasnevin to connect with MetroLink, DART, and the airport.
@@ -188,7 +188,7 @@ The packages defined in Stage E were therefore refined to create the following s
 
 ![](assets/p126-f01.webp)
 
-### **Package 3a |** **Northern Ireland**
+### Package 3a | Northern Ireland
 
 • Dual tracking between Galway and Athenry.
 
@@ -197,7 +197,7 @@ The packages defined in Stage E were therefore refined to create the following s
 - Enhanced suburban rail around Derry~Londonderry, with extra track capacity, new stations on the line to Coleraine, and a new spur to Limavady.
 - Additional stations and capacity enhancements (e.g., passing loops) on the existing Derry~Londonderry-Belfast line including new stations on this corridor, all with at least hourly service.
 
-### **Package 2b |** **High Speed**
+### Package 2b | High Speed
 
 - A new 300km/h / 186mph electrified rail alignment between Belfast and Cork via Dublin and Limerick, acting as a spine for the island's rail network.
 - Upgrades to the Portarlington-Galway and Kildare-Waterford lines to 200km/h / 125mph, with both lines having through connections to the Belfast-Dublin-Cork spine.
@@ -205,7 +205,7 @@ The packages defined in Stage E were therefore refined to create the following s
 - A new link between Hazelhatch and Kilcock, allowing trains from Sligo to travel directly to Heuston. This both separates longer distance trains from the DART network and enables trains from Sligo to travel directly to Dublin Airport and onwards towards Belfast.
 - A restored Mullingar-Athlone link, allowing services between Dublin and Galway and Mayo to alternate between routing via Portarlington and via Mullingar.
 
-## **Package 3b |** **West Coast**
+## Package 3b | West Coast
 
 - A new 120km/h / 75mph electrified line between Derry~Londonderry and Sligo, double-tracked between Derry~Londonderry and Letterkenny and single-track between Letterkenny and Sligo. Hourly services along the whole line and two trains per hour between Letterkenny and Derry~Londonderry.
 - A new 120km/h / 75mph electrified single-track line between and Sligo and Athenry, with hourly Sligo-Galway services.
@@ -217,12 +217,12 @@ The packages defined in Stage E were therefore refined to create the following s
 
 ![](assets/p127-f01.webp)
 
-### **Package 3c |** **South Coast**
+### Package 3c | South Coast
 
-## **Package 3d |** **North Midlands**
+## Package 3d | North Midlands
 
 - Electrification and speed and capacity enhancements along the Limerick Junction-Waterford line to enable 120km/h / 75mph running.
-- A new 120km/h electrified doubletracked line between Waterford and Wexford via New Ross, with interventions to deconflict rail movements in Wexford Town.
+- A new 120km/h electrified double-tracked line between Waterford and Wexford via New Ross, with interventions to deconflict rail movements in Wexford Town.
 - A new 120km/h / 75mph electrified single-track line between Midleton and Waterford along the South Coast with an hourly service.
 - Direct services between Rosslare Europort and both Limerick and Cork. Intercity trains to/from Waterford (with origin/destination in Belfast/Derry~Londonderry via Dublin) which continue to Rosslare Europort.
 - Existing Dublin-Rosslare Europort service is replaced with hourly Greystones-Wexford service, connecting with the DART at Greystones and Wicklow.
@@ -236,9 +236,9 @@ The packages defined in Stage E were therefore refined to create the following s
 
 ![](assets/p127-f02.webp)
 
-Further information about the assessment and appraisal undertaken for this Review is provided in the **Work**  **Package 3: Appraisal and Definition** **Report** that is published alongside this Report. A breakdown of benefits and costs in present values (discounted and presented in 2010/11 prices), are presented in **Table B.3** (for CAF) and **Table B.4** (for TAG).
+Further information about the assessment and appraisal undertaken for this Review is provided in the **Work Package 3: Appraisal and Definition Report** that is published alongside this Report. A breakdown of benefits and costs in present values (discounted and presented in 2010/11 prices), are presented in **Table B.3** (for CAF) and **Table B.4** (for TAG).
 
-## **Stage H** **|** **Appraisal** **and Sift 3**
+## Stage H | Appraisal and Sift 3
 
 In **Stage H** the project team undertook a qualitative assessment and economic appraisal of the packages that were developed in Stage G. The core economic appraisal undertaken at this stage was based on the following guidance sources:
 
@@ -249,7 +249,7 @@ In **Stage H** the project team undertook a qualitative assessment and economic 
 - UK Treasury Green Book; and
 - National Transport Authority and Transport Infrastructure Ireland Guidance.
 
-## **Benefits**
+## Benefits
 
 As part of the economic appraisal of the packages, the following benefits were considered and, where possible, monetised for each package:
 
@@ -272,7 +272,7 @@ The economic appraisal was based on demand estimates that were delivered using a
 
 appraisal results, along with a breakdown of benefits and costs in present values (discounted and presented in 2010/11 prices), are presented in **Table B.3** (for CAF) and **Table B.4** (for TAG).
 
-## **Costs**
+## Costs
 
 The following costs were considered and, where possible, monetised.
 
@@ -280,44 +280,44 @@ The following costs were considered and, where possible, monetised.
 - Rolling stock costs; and
 - Additional operating and maintenance costs.
 
-**It should be noted that the packages**  **were assessed as combinations and**  **not in isolation**. This reflects the Review's assumption that the additional regional and rural interventions included in packages 3a, 3b, 3c and 3d would not be delivered in isolation but would likely be delivered alongside interventions included in Package 1, Package 2a, and Package 2b. **Table B.2** shows which interventions were included in each package for qualitative assessment and appraisal.
+**It should be noted that the packages were assessed as combinations and not in isolation**. This reflects the Review's assumption that the additional regional and rural interventions included in packages 3a, 3b, 3c and 3d would not be delivered in isolation but would likely be delivered alongside interventions included in Package 1, Package 2a, and Package 2b. **Table B.2** shows which interventions were included in each package for qualitative assessment and appraisal.
 
-Cost estimates were drawn from recent relevant projects, studies, and experience, including insights from Iarnród Éireann and Translink. They were based on assumptions for unit costs for items such as kilometres of new railway, rolling stock units, or train kilometres operated. The estimates presented for some interventions in this report may differ to other estimates prepared by other parties for similar interventions. This is because a 'topdown' approach to cost estimating was necessary to provide estimates for a large number of interventions, which is by its nature likely to yield different results to more detailed 'bottom-up' estimates.
+Cost estimates were drawn from recent relevant projects, studies, and experience, including insights from Iarnród Éireann and Translink. They were based on assumptions for unit costs for items such as kilometres of new railway, rolling stock units, or train kilometres operated. The estimates presented for some interventions in this report may differ to other estimates prepared by other parties for similar interventions. This is because a 'top-down' approach to cost estimating was necessary to provide estimates for a large number of interventions, which is by its nature likely to yield different results to more detailed 'bottom-up' estimates.
 
-## **Development of** **recommendations**
+## Development of recommendations
 
 The first iteration of the appraisal undertaken in Stage H showed that:
 
-- While many combinations and permutations of the packages supported the Review's Goals and Objectives, many delivered a **poor**  **Benefit to Cost Ratio (BCR)** – in some cases, significantly below one.
+- While many combinations and permutations of the packages supported the Review's Goals and Objectives, many delivered a **poor Benefit to Cost Ratio (BCR)** – in some cases, significantly below one.
 - Several of the **regional and rural**  packages were judged to be unviable as they generated too little demand to justify their cost. The carbon assessment also found that some routes would not generate enough modal shift to offset the carbon generated by the construction of the new railways.
-- A **new segregated high-speed**  **railway** from Cork to Belfast via Dublin would represent very poor value for money – but some sections of the route that was appraised appeared to stimulate high demand.
+- A **new segregated high-speed railway** from Cork to Belfast via Dublin would represent very poor value for money – but some sections of the route that was appraised appeared to stimulate high demand.
 
 Optimism Bias was applied to all these costs to reflect uncertainty, risk, and contingency. The level of Optimism Bias varies between CAF and TAG. Further details about the assumptions underpinning the cost estimates are provided in the **Work Package 3 Report.**
 
-## **Appraisal**
+## Appraisal
 
 The investment frameworks listed above were applied to prepare present value estimates for the benefits, costs, net present value, and benefit to cost ratios of each package. Results based on the TAG framework are presented in 2010 values, and results based on CAF guidance are presented in 2011 values. Both frameworks applied a 60-year appraisal period for the packages. The
 
 ![](assets/p130-f01.webp)
 
-**Tables** **B.3** and **B.4** show the economic appraisal of the recommendations delivered a BCR above one under the Common Appraisal Framework approach (increasing to 1.1 with wider impacts) and **Table B.5** shows the Final Scenario strongly supports the Review's Goals and Objectives. Indeed, the final package of recommendations performs as well as or better than the other packages against all but three of the criteria used to assess their performance.
+**Tables B.3** and **B.4** show the economic appraisal of the recommendations delivered a BCR above one under the Common Appraisal Framework approach (increasing to 1.1 with wider impacts) and **Table B.5** shows the Final Scenario strongly supports the Review's Goals and Objectives. Indeed, the final package of recommendations performs as well as or better than the other packages against all but three of the criteria used to assess their performance.
 
-The results from this appraisal were used to develop a **final package of**  **recommendations,** **(Package 3e)**, which combined the best performing elements of the other seven packages.
+The results from this appraisal were used to develop a **final package of recommendations, (Package 3e)**, which combined the best performing elements of the other seven packages.
 
 **Table B.2** presents interventions that were included in the final package of recommendations and explains why some options were not taken forward.
 
-## **Recommendations appraisal**
+## Recommendations appraisal
 
-This does not mean that each recommendation is guaranteed to produce a BCR above one when assessed individually in future appraisals, but the evidence suggests that when taken together, **the benefits**  **of delivering the** **recommendations** **in**  **this Review –** **including non****monetised benefits –** **more than**  **outweigh their** **costs**.
+This does not mean that each recommendation is guaranteed to produce a BCR above one when assessed individually in future appraisals, but the evidence suggests that when taken together, **the benefits of delivering the recommendations in this Review – including nonmonetised benefits – more than outweigh their costs**.
 
-An appraisal of the recommendations was then undertaken, and the results of this appraisal are presented alongside the results of the other packages in **Table B.3** **(€)** and **Table B.4** **(£)**. The assessment results for all eight packages are presented in a Multi Criteria Assessment Framework in **Table**  **B.5**.The project team also estimated the scale of **wider impacts,** which account for agglomeration and imperfect competition, that Scenario 3e could deliver.
+An appraisal of the recommendations was then undertaken, and the results of this appraisal are presented alongside the results of the other packages in **Table B.3 (€)** and **Table B.4 (£)**. The assessment results for all eight packages are presented in a Multi Criteria Assessment Framework in **Table B.5**.The project team also estimated the scale of **wider impacts,** which account for agglomeration and imperfect competition, that Scenario 3e could deliver.
 
 |  | Intervention / Option | |  |  | Package |  |  | Comment |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ref |  | 1 | 2a | 2b | 3a | 3b | 3c | 3d | 3e | Result |  |
 | 1.01a | Belfast – Antrim – Derry~LD (online improvements) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ ✓ |  | Included |  |
 | 1.01b | Limavady (new spur) |  |  |  | ✓ |  |  |  | ✓ | Included |  |
-| 1.02a | Drogheda – Newry (online improvements) | | ✓ |  | ✓ | ✓ | ✓ |  | ✓ ✓ | Included |  |
+| 1.02a | Drogheda – Newry (online improvements) | ✓ |  | ✓ | ✓ | ✓ |  | ✓ ✓ | Included |  |
 | 1.02b | Belfast – Newry (new line) |  |  | ✓ |  |  |  |  | ✓ | Included |  |
 | 1.02c | Belfast – Newry (four-tracking) |  | ✓ |  | ✓ | ✓ | ✓ | ✓ |  | Parked |  |
 | 1.02d | Clongriffin – Drogheda (four-tracking) |  |  |  |  |  |  |  |  | Parked | See note 1 |
@@ -367,23 +367,23 @@ An appraisal of the recommendations was then undertaken, and the results of this
 | 4.05b | Limerick Commuter service (using Foynes link) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  | ✓ ✓ | Included |  |
 | 4.15 | Adamstown – Maynooth (new line) |  |  | ✓ |  |  |  |  | ✓ | Included | See note 7 |
 
-### **Table B.2**
+### Table B.2
 
 Composition of packages and development of Final Scenario (Package 3e) north of Clongriffin, it will be necessary to add capacity on this corridor.
 
 ## Notes on the Final Scenario
 
-- **1.** **Dublin –** **Belfast corridor**: Several options were considered for delivering faster and more frequent intercity services on this corridor. Detailed consultation with Iarnród Éireann and Translink helped establish the following:
-  - **Belfast –** **Newry**: It would be very expensive to four-track the railway on this part of the corridor due to built-up areas, the constrained configuration of Portadown station, challenging alignments, and a significant number of level crossings. A shorter, direct line is likely to be a more viable solution for at this part of this corridor, but both options should be considered in developing this intervention.
-  - **Drogheda –** **Clongriffin**: This corridor is likely to become constrained when the DART is extended north. The Review examined options to provide additional loops, fully four-track the line, and develop a new (shorter and faster) line in parallel. From a qualitative standpoint, the new line appears to offer more advantages than disadvantages, but all options would need to be considered for this corridor.
-  - **Clongriffin –** **Connolly**: Several studies in the past have concluded that it would be technically viable to deliver a four-tracked solution on this corridor. This Review has considered developing a tunnel from Clongriffin to Connolly (or Spencer Dock if it were part of a cross-Dublin Tunnel scheme) and concluded this would be extremely costly to deliver. However, to realise the benefits of interventions
+- **1. Dublin – Belfast corridor**: Several options were considered for delivering faster and more frequent intercity services on this corridor. Detailed consultation with Iarnród Éireann and Translink helped establish the following:
+  - **Belfast – Newry**: It would be very expensive to four-track the railway on this part of the corridor due to built-up areas, the constrained configuration of Portadown station, challenging alignments, and a significant number of level crossings. A shorter, direct line is likely to be a more viable solution for at this part of this corridor, but both options should be considered in developing this intervention.
+  - **Drogheda – Clongriffin**: This corridor is likely to become constrained when the DART is extended north. The Review examined options to provide additional loops, fully four-track the line, and develop a new (shorter and faster) line in parallel. From a qualitative standpoint, the new line appears to offer more advantages than disadvantages, but all options would need to be considered for this corridor.
+  - **Clongriffin – Connolly**: Several studies in the past have concluded that it would be technically viable to deliver a four-tracked solution on this corridor. This Review has considered developing a tunnel from Clongriffin to Connolly (or Spencer Dock if it were part of a cross-Dublin Tunnel scheme) and concluded this would be extremely costly to deliver. However, to realise the benefits of interventions
 
-- 2. **Hazelhatch –** **Portarlington**: The Review has examined several options for adding capacity on this corridor, which is needed if the objectives of a higher frequency intercity service (and more frequent and regular commuter service) are to be realised. The options considered include four tracking part or all this section and/or building a new line to the north of the existing alignment. Qualitatively, the latter option appears to have a lower impact on the environment as the current alignment runs through built up areas and the Curragh. As with the interventions discussed above, the business case process should consider all three options.
+- 2. **Hazelhatch – Portarlington**: The Review has examined several options for adding capacity on this corridor, which is needed if the objectives of a higher frequency intercity service (and more frequent and regular commuter service) are to be realised. The options considered include four tracking part or all this section and/or building a new line to the north of the existing alignment. Qualitatively, the latter option appears to have a lower impact on the environment as the current alignment runs through built up areas and the Curragh. As with the interventions discussed above, the business case process should consider all three options.
 - 3. **Cross-Dublin Link**: The Review has considered two broad approaches for linking the North East of the rail network to the South West, enabling transformational improvements in cross-island and cross-Dublin connectivity. This is seen as a critically important intervention to deliver the Review's Goals and Objectives for the intercity network. Two options have been considered: one that links Heuston to Drogheda via Dublin Airport (north-south), and one that broadly follows the DART+ Tunnel / Interconnector scheme (east-west). Following consultation with senior stakeholders in industry and government, it has been concluded that the east-west option aligns better with wider aspirations for the Greater Dublin Area. This option also has the benefit of being carefully studied in the recent past, which has enabled
 
 - passenger service. This link was also retained, but all other proposed links in Package 3b were dropped form the Final Scenario.
 - 6. **North Midlands**: Modelling undertaken for interventions in this Package showed demand would be skewed to the corridor between Portadown, Armagh, Clones, Cavan, and Mullingar. The same modelling showed that demand between Clones, Enniskillen and Sligo would be much lower – and therefore would be unlikely to represent good value for money. Similarly, the modelling showed that providing a railway for this corridor via Enniskillen and Omagh would probably not stimulate enough demand to justify developing a new railway on this corridor. In response to the public consultation held July – September 2023, the economic feasibility of a link to Enniskillen was further tested and confirmed the initial assessment. This suggests a higher frequency, integrated bus link between Enniskillen and rail stations such as Omagh, Dungannon, and Cavan would offer a better public transport offer at this time.
-- 7. **Sligo** **–** **Dublin:** The Final Scenario includes a link between Adamstown and Maynooth/Kilcock to enable Sligo trains to access Heuston (and potentially a new cross-Dublin tunnel) as an alternative to Connolly. This may be needed if (as is planned) the frequency of DART services increases on the route between Maynooth and Connolly, which would likely limit the speed of longer distance services as well as limit opportunities to increase the frequencies of these services.
+- 7. **Sligo – Dublin:** The Final Scenario includes a link between Adamstown and Maynooth/Kilcock to enable Sligo trains to access Heuston (and potentially a new cross-Dublin tunnel) as an alternative to Connolly. This may be needed if (as is planned) the frequency of DART services increases on the route between Maynooth and Connolly, which would likely limit the speed of longer distance services as well as limit opportunities to increase the frequencies of these services.
 
 - planners to identify a technically feasible and deliverable route.
 - 4. **South Coast**: Modelling undertaken for interventions in this corridor generally showed they would attract a reasonable level of patronage. They would also support rail freight between the South Coast Ports and the rest of the island. However, it would likely be more cost effective to route longer distance services between Cork and Waterford via improved railways between both cities and Limerick Junction rather than on a new line, so a new railway between Cork and Waterford was not included in the Final Scenario (package 3e).
@@ -443,15 +443,15 @@ Economic appraisal results, Common Appraisal Framework approach 2011 Prices, €
 | Net Present Value | (1,700) | (7,700) | (25,200) | (10,300) | (12,000) | (9,500) | (11,600) | (8,500) |
 | Benefit to Cost Ratio | 0.7 | 0.5 | 0.3 | 0.4 | 0.4 | 0.5 | 0.4 | 0.6 |
 
-### **Table B.4**
+### Table B.4
 
 Economic appraisal results, Transport Analysis Guidance approach 2010 Prices, £100m, discounted, rounded to nearest £m (except where a figure has an asterisk \*)
 
-## **The Final Package of Recommendations**
+## The Final Package of Recommendations
 
 In summary, the interventions identified as recommendations for this Review are:
 
-### **Short term** **and decarbonisation:**
+### Short term and decarbonisation:
 
 - Through services between Cork and Galway via Limerick with modifications to track and platforms at Limerick Junction to allow more through movements Cork-Limerick.
 - Direct services between Belfast and Portrush.
@@ -463,18 +463,18 @@ In summary, the interventions identified as recommendations for this Review are:
 - One train per hour on intercity routes between Dublin and Belfast, Cork, Limerick, Galway, and Waterford.
 - One train per two hours on regional routes including Galway-Limerick, Limerick-Cork, Limerick-Ballybrophy, Dublin-Sligo, Dublin-Westport/Ballina, and Greystones-Rosslare Europort.
 
-## **Intercity**
+## Intercity
 
-- A new 200km/h / 125mph doubletracked electrified alignment between Hazelhatch and Portarlington and a link to the Kildare-Waterford line.
-- A short link between Maynooth and Adamstown to separate longerdistance trains from the DART services.
+- A new 200km/h / 125mph double-tracked electrified alignment between Hazelhatch and Portarlington and a link to the Kildare-Waterford line.
+- A short link between Maynooth and Adamstown to separate longer-distance trains from the DART services.
 - Double tracking from Dublin as far as Mullingar, Athlone, and Kilkenny, as well as between Galway and Athenry.
 
 - A new 200km/h / 125mph line from Belfast to Newry via Hillsborough, Dromore, and Banbridge, with connections to the Lisburn-Antrim line and towards Portadown.
-- A new 200km/h / 125mph line linking Drogheda to Clongriffin with fourtracking from Clongriffin to Connolly/Spencer Dock.
+- A new 200km/h / 125mph line linking Drogheda to Clongriffin with four-tracking from Clongriffin to Connolly/Spencer Dock.
 - A spur to Dublin Airport from Clongriffin.
 - A cross-Dublin tunnel from the north of Spencer Dock to Heuston, with connections for DART and MetroLink at several stations in Dublin City Centre.
 
-### **Regional and rural**
+### Regional and rural
 
 - A reinstated single-track line between Mullingar and Athlone.
 - A reinstated single-track line between Claremorris and Athenry via Tuam.
@@ -488,7 +488,7 @@ In summary, the interventions identified as recommendations for this Review are:
 - Dual-tracking and new stations between Belfast and Antrim (on the Belfast – Derry~Londonderry line).
 - A new single-track line between Portadown and Mullingar via Armagh, Monaghan, Clones, and Cavan.
 
-**Other interventions including enhanced port connectivity, inland freight**  **terminals, reduced freight access charges, and customer experience**  **initiatives were not quantitively assessed but have been qualitatively**  **assessed and are included in the Review's recommendations.**
+**Other interventions including enhanced port connectivity, inland freight terminals, reduced freight access charges, and customer experience initiatives were not quantitively assessed but have been qualitatively assessed and are included in the Review's recommendations.**
 
 ![](assets/p137-f01.webp)
 ![](assets/p138-f01.webp)
@@ -516,7 +516,6 @@ In summary, the interventions identified as recommendations for this Review are:
 
 | Show stopper | Strong negative | Slight negative | Neutral | Slight positive | Strong positive |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
 
 Results of a qualitative multi-criteria assessment of the performance of the eight packages against the Review's Goals and Objectives. Key to shading is provided to the right.
 

@@ -78,7 +78,7 @@ The NTA is leading transport planning in our cities, on a statutory basis in Dub
 
 The duration of this Statement of Strategy will be a period of significant focus on the delivery of major sustainable transport infrastructure projects, all across the State. In the same timeframe, many smaller, yet crucial projects will be progressed, including the National Train Control Centre (NTCC), the Cork Area Commuter Rail (CACR) programme and a comprehensive suite of enhancements around passenger information, just to mention a few. These infrastructure projects are designed to integrate with and complement each other, contributing to a national sustainable transport system, meeting the needs of people all around the country. Major projects to be significantly advanced include CycleConnects, Connecting Ireland, BusConnects (in Dublin and other cities), Luas, MetroLink, DART+ and Next Generation Ticketing (NGT).
 
-The NTA welcomes the 2025 Programme for Government commitment to develop a sustainable funding model for Public Service Obligation (PSO) transport services or subsidised transport services, into the future. When developing the funding model, it will be important to be mindful that new requirements will emerge as various elements of the NTA's capital investment programme are completed. The NTA believes that the transition to multi-year funding allocations would be very helpful in enabling the organisation to plan and implement service delivery more effectively, especially where there are significant service changes. Also, for medium and longterm strategic transport planning, clarity as regards the optimal balance between user fares and PSO funding would be very beneficial.
+The NTA welcomes the 2025 Programme for Government commitment to develop a sustainable funding model for Public Service Obligation (PSO) transport services or subsidised transport services, into the future. When developing the funding model, it will be important to be mindful that new requirements will emerge as various elements of the NTA's capital investment programme are completed. The NTA believes that the transition to multi-year funding allocations would be very helpful in enabling the organisation to plan and implement service delivery more effectively, especially where there are significant service changes. Also, for medium and long-term strategic transport planning, clarity as regards the optimal balance between user fares and PSO funding would be very beneficial.
 
 The NTA are committed to enhancing regional and rural transport, including through the Connecting Ireland Rural Mobility Plan, a programme designed to expand bus services, improve frequency, and ensure reliable connections between towns, villages, and rural communities. There will be further investment in Local Link services, expanding the Transport for Ireland (TFI) network. Additionally, there will be close collaboration with licensed, commercial bus and coach operators to further develop their services, which constitute an essential component of Ireland's public transport ecosystem, especially in rural Ireland.
 
@@ -176,7 +176,7 @@ The NTA also has some specific functions in respect of infrastructure and the in
 
 *Pages 9–10*
 
-##### **At a national level, the role of the NTA is to:**
+##### At a national level, the role of the NTA is to:
 
 - **›** Procure public transport services by means of public transport service contracts
 - **›** Develop an integrated, accessible public transport network
@@ -196,7 +196,7 @@ The NTA also has some specific functions in respect of infrastructure and the in
 - **›** In accordance with the Network and Information Security Directive 2022/2555 (NIS2), oversee essential and important entities in the roads sector
 - **›** In accordance with the Critical Entities Resilience (CER) Directive, enhance transport resilience in Ireland through oversight of critical entities in the sector
 
-##### **Within the Greater Dublin Area the NTA has the following additional roles:**
+##### Within the Greater Dublin Area the NTA has the following additional roles:
 
 - **›** Undertake strategic planning of transport
 - **›** Secure the effective management of traffic and of transport demand
@@ -204,7 +204,7 @@ The NTA also has some specific functions in respect of infrastructure and the in
 
 #### Other functions:
 
-##### **Non-statutory functions undertaken on behalf of Department of Transport are:**
+##### Non-statutory functions undertaken on behalf of Department of Transport are:
 
 - **›** Strategic transport planning for the regional cities (Cork, Galway, Limerick and Waterford)
 - **›** Administration of the Smarter Travel Workplaces and Smarter Travel Campus Programmes
@@ -349,14 +349,14 @@ Looking Forward Strategically
 
 The values held by the NTA guide how we behave and our decision-making process. We will deliver on our strategy while adhering to our core values as set out below.
 
-- **›** **Public Service Commitment**  we will prioritise the needs of the public in all transport planning and delivery, while ensuring services are inclusive, equitable, and responsive to community needs.
-- **›** **Sustainability**  we will promote environmentally responsible transport solutions and support Ireland's climate goals through active travel initiatives and lowemission public transport fleet.
-- **›** **Safety and Reliability**  we will maintain high standards of safety for all transport users, while delivering consistent, dependable services that people can trust.
-- **›** **Accessibility and Inclusion**  we will foster an inclusive workplace and implement transport solutions that support accessible transport for people of all ages, abilities, and locations, promoting universal design and rural connectivity.
-- **›** **Innovation and Efficiency**  we will embrace smart technologies and data-driven decision-making, while empowering our people to continuously improve systems and practices, to maximise performance and value for money.
-- **›** **Transparency and Accountability**  we will operate with openness, integrity, and clear communication, being accountable to our people, the public, stakeholders, and government.
-- **›** **Strategic Vision**  we will plan for long-term mobility needs with foresight and adaptability, aligning transport infrastructure with national development and urban planning, while investing in our people's development to meet future challenges.
-- **›** **Collaboration**  – we will work together in partnership with stakeholders including local authorities, transport operators, and communities, while fostering cooperation across sectors to deliver integrated transport networks.
+- **› Public Service Commitment**  we will prioritise the needs of the public in all transport planning and delivery, while ensuring services are inclusive, equitable, and responsive to community needs.
+- **› Sustainability**  we will promote environmentally responsible transport solutions and support Ireland's climate goals through active travel initiatives and lowemission public transport fleet.
+- **› Safety and Reliability**  we will maintain high standards of safety for all transport users, while delivering consistent, dependable services that people can trust.
+- **› Accessibility and Inclusion**  we will foster an inclusive workplace and implement transport solutions that support accessible transport for people of all ages, abilities, and locations, promoting universal design and rural connectivity.
+- **› Innovation and Efficiency**  we will embrace smart technologies and data-driven decision-making, while empowering our people to continuously improve systems and practices, to maximise performance and value for money.
+- **› Transparency and Accountability**  we will operate with openness, integrity, and clear communication, being accountable to our people, the public, stakeholders, and government.
+- **› Strategic Vision**  we will plan for long-term mobility needs with foresight and adaptability, aligning transport infrastructure with national development and urban planning, while investing in our people's development to meet future challenges.
+- **› Collaboration**  – we will work together in partnership with stakeholders including local authorities, transport operators, and communities, while fostering cooperation across sectors to deliver integrated transport networks.
 
 ### Mission, Vision & Values
 
@@ -368,7 +368,7 @@ The values held by the NTA guide how we behave and our decision-making process. 
 
 *Pages 17–17*
 
-**To connect Ireland's people and places, by providing accessible, high quality,**  **sustainable transport infrastructure and services, contributing to vibrant,**  **climate resilient communities, a healthy environment, balanced regional**  **development and a strong economy.**
+**To connect Ireland's people and places, by providing accessible, high quality, sustainable transport infrastructure and services, contributing to vibrant, climate resilient communities, a healthy environment, balanced regional development and a strong economy.**
 
 ### Vision
 
@@ -386,14 +386,14 @@ In fulfilling our mission, our vision is to be:
 
 *Pages 18–18*
 
-- **•** **Customer First**  With a deep understanding of customer needs, deliver infrastructure and services that meet those needs, placing an emphasis on accessibility, inclusivity, integration, efficiency and value for money.
-- **•** **Climate & Environmental Action** Pursue a transition to more sustainable modes of transport, reduce transport emissions and implement demand management measures. Protect biodiversity, promote nature-based solutions, as well as maintaining a climate and environmentally conscious organisation.
-- **•** **Transport Planning**  Undertake strategic transport planning, seeking the optimal alignment of land use with transport policy and practice.
-- **•** **Transport Infrastructure**  Implement a comprehensive investment programme that delivers sustainable transport infrastructure in an efficient and effective manner.
-- **•** **Transport Services**  Secure the optimal provision of accessible, reliable, high quality, subsidised public transport services for people in all regions across Ireland. Leverage technology and data insights to continuously improve services, including the information provided to the public.
-- **•** **Transport Safety & Regulation**  Strengthen security arrangements on public transport. Regulate and enhance the small public service vehicle (SPSV) and commercial bus sectors, as well as clamping activities across the State. Enforce EU Passenger Rights Regulations.
-- **•** **Stakeholder Engagement**  Keep the public informed of the NTA's activities while engaging, collaborating and partnering effectively with external parties to support the achievement of our strategy.
-- **•** **People & Organisation**  Support the development of our people in a positive working environment, while maintaining an innovative, fit-for-purpose and evidencebased organisation, to achieve high standards in governance and service delivery.
+- **• Customer First**  With a deep understanding of customer needs, deliver infrastructure and services that meet those needs, placing an emphasis on accessibility, inclusivity, integration, efficiency and value for money.
+- **• Climate & Environmental Action** Pursue a transition to more sustainable modes of transport, reduce transport emissions and implement demand management measures. Protect biodiversity, promote nature-based solutions, as well as maintaining a climate and environmentally conscious organisation.
+- **• Transport Planning**  Undertake strategic transport planning, seeking the optimal alignment of land use with transport policy and practice.
+- **• Transport Infrastructure**  Implement a comprehensive investment programme that delivers sustainable transport infrastructure in an efficient and effective manner.
+- **• Transport Services**  Secure the optimal provision of accessible, reliable, high quality, subsidised public transport services for people in all regions across Ireland. Leverage technology and data insights to continuously improve services, including the information provided to the public.
+- **• Transport Safety & Regulation**  Strengthen security arrangements on public transport. Regulate and enhance the small public service vehicle (SPSV) and commercial bus sectors, as well as clamping activities across the State. Enforce EU Passenger Rights Regulations.
+- **• Stakeholder Engagement**  Keep the public informed of the NTA's activities while engaging, collaborating and partnering effectively with external parties to support the achievement of our strategy.
+- **• People & Organisation**  Support the development of our people in a positive working environment, while maintaining an innovative, fit-for-purpose and evidence-based organisation, to achieve high standards in governance and service delivery.
 
 ## Strategic Objectives
 
@@ -410,7 +410,7 @@ In the pursuit of delivering on the NTA's goals, each goal has been assigned sev
 - 1. Continue developing a deep understanding of customer or transport user needs, to help ensure that the infrastructure and services delivered for urban and rural communities, effectively address those needs.
 - 2. Continuously improve integration of transport infrastructure and services to provide customers with an easy-to-use public transport network and a seamless end-to-end journey experience.
 - 3. Complete the national rollout of Next Generation Ticketing, a modern and user-friendly ticketing solution that includes mobile phone and debit/credit card payments.
-- 4. Complete the transition to a singular Automatic Vehicle Location system showing the realtime location of vehicles, for all PSO bus services.
+- 4. Complete the transition to a singular Automatic Vehicle Location system showing the real-time location of vehicles, for all PSO bus services.
 - 5. Develop a pilot programme of mobility hubs incorporating shared cars, shared bikes (standard and electric, including cargo bikes) and, where appropriate, e-scooters.
 - 6. Ensure there is effective ongoing communication with customers, particularly during service disruptions, with enhancements including the Customer Information Services programme for the rail network.
 - 7. Deliver a Bus Stop Enhancement Programme, which includes the transition of all bus stops to the TFI style as well as providing consistent, accurate, up-to-date customer information at stops, stations and on-board services.
@@ -527,19 +527,19 @@ In the pursuit of delivering on the NTA's goals, each goal has been assigned sev
 
 In delivering the NTA's comprehensive programme of work over the coming years, some key delivery challenges have been identified, including those outlined below:
 
-##### **Funding Constraints**
+##### Funding Constraints
 
-##### **Labour Shortages**
+##### Labour Shortages
 
 Over the coming years, Government have ambitious plans to significantly enhance active travel infrastructure and public transport services across the State, as well as reducing carbon emissions from the public transport fleet. However, as there are also many competing demands on Government funding, the NTA anticipates constraints in some areas including the funding of necessary staff, which may slow delivery. The NTA strongly believes that a multi-annual funding envelope for PSO transport services is required, with clear links established between infrastructural investment and the ensuing current expenditure implications for operation and maintenance in future years.
 
 In delivering major transport projects, the NTA anticipates that the pressure to attract and retain skilled workers will intensify, especially for specialist skills which can be in short supply worldwide. Increasing competition from other sectors for construction personnel may further constrain capacity, requiring coordinated efforts across government, unions, and other key stakeholders to help ensure sustainable staffing levels. The NTA will require a timely assessment and where applicable, approval from Government for requests to sanction additional staff for an increasing programme of work and expansion of functions. In the operation of transport services, persistent labour shortages are anticipated, particularly in the recruitment of bus drivers and vehicle mechanics, impacting service delivery.
 
-##### **Planning Approvals**
+##### Planning Approvals
 
 Major projects are complex and timeconsuming to advance through the planning process, often encountering unanticipated issues. After receiving planning approval, judicial reviews and appeals can frequently stall projects for extended periods or ultimately result in the planning approval being overturned. Given how closely transport delivery depends on timely, predictable planning decisions, the NTA welcomes recent progress across the planning system.
 
-##### **Compliance Requirements**
+##### Compliance Requirements
 
 The NTA's activities are subject to extensive compliance requirements including the Infrastructure Guidelines, the EU public procurement directives and Climate Action Plan 2025. Whilst such policies and measures help ensure that high standards are maintained, they require significant rigour and can be time intensive, slowing delivery. For example, effective procurement processes can be complex and timeconsuming but are critical to maintain competitive tension and in turn ensure that value for money is achieved.
 

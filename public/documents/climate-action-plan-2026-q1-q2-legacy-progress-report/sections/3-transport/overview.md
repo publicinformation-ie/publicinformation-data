@@ -16,15 +16,15 @@ Transport is also the second biggest contributor to GHGs after Agriculture under
 ![](assets/p010-f02.webp)
 ![Fuel Usage Data used as a proxy for Overall Transport GHG Emissions](assets/p010-f03.webp)
 
-## **Legacy Actions**
+## Legacy Actions
 
-- **Deliver 200km of walking and cycling infrastruc****ture over 2025**
-- **Commence new shared mobility operations in**  **four metropolitan areas**
-- **Deliver c.225 charging points in sports clubs,**  **with additional 60-80 charging points under the**  **Just Transition Fund**
-- **Submit nalised Alternative Fuels Infra****structure Regulation National Policy Framework**  **to EU Commission**
-- **Submit Memo for Government on Car Advertis****ing Proposals**
+- **Deliver 200km of walking and cycling infrastructure over 2025**
+- **Commence new shared mobility operations in four metropolitan areas**
+- **Deliver c.225 charging points in sports clubs, with additional 60-80 charging points under the Just Transition Fund**
+- **Submit nalised Alternative Fuels Infrastructure Regulation National Policy Framework to EU Commission**
+- **Submit Memo for Government on Car Advertising Proposals**
 - **Publish revised National Ports Policy**
-- **Implement Renewable Transport Fuel Policy**  **Statement 2023-2025**
+- **Implement Renewable Transport Fuel Policy Statement 2023-2025**
 - **Publish National Demand Management Strategy**
 
 ![](assets/p010-f04.webp)
@@ -39,7 +39,7 @@ Transport is also the second biggest contributor to GHGs after Agriculture under
 
 Did you know? Under CAP23, the Department of Transport were due to publish a National Demand Management Strategy for transport by the end of Q4 2024. The Strategy took a significant amount of additional work, analysis and stakeholder engagement to bring to completion and it was published in March 2026.
 
-Why is it important? Demand management is an essential pillar of emissions reductions in Transport in successive Climate Action Plans as part of the 'Avoid-Shift-Improve' framework. The newly published Demand Management Strategy, entitled '*Moving*  *Together: A Collaborative Approach to Systems Change in Transport 2026–* *2030',* critically addresses the 'Avoid' piece of the established climate action framework. In essence, it involves eliminating the creation of unnecessary transport emissions by reducing travel demand through better planning and carefully designed schemes that create more efficiency and less congestion across the transport system. In turn, it is expected to bring benefits not only for reduced transport emissions but improved safety through fewer road collisions, reduced economic and social costs of congestion and improved air quality, health and wellbeing.
+Why is it important? Demand management is an essential pillar of emissions reductions in Transport in successive Climate Action Plans as part of the 'Avoid-Shift-Improve' framework. The newly published Demand Management Strategy, entitled '*Moving Together: A Collaborative Approach to Systems Change in Transport 2026– 2030',* critically addresses the 'Avoid' piece of the established climate action framework. In essence, it involves eliminating the creation of unnecessary transport emissions by reducing travel demand through better planning and carefully designed schemes that create more efficiency and less congestion across the transport system. In turn, it is expected to bring benefits not only for reduced transport emissions but improved safety through fewer road collisions, reduced economic and social costs of congestion and improved air quality, health and wellbeing.
 
 The new Strategy aims to encourage collaboration across the public, private and community sectors and to find innovative ways for supporting this ambition. It will be implemented with four key principles in mind: Just Transition, Accessibility and Inclusion, Rural Recognition and Economic and Financial Sustainability. Rather than a prescriptive set of top-down actions, the Strategy lists 32 recommendations and is intended to provide the high-level direction required at a national level. It references a wide range of options that can be selected at national, regional and local level, aiming to guide, support and enable appropriate authorities in public and private domains to take ownership and shape their own actions in a coherent, evidence-based manner.
 

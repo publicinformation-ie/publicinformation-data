@@ -1,6 +1,6 @@
 # European
 
-*European Green Deal and EU Sustainable*  *and Smart Mobility Strategy*
+*European Green Deal and EU Sustainable and Smart Mobility Strategy*
 
 ![](assets/p021-f01.webp)
 

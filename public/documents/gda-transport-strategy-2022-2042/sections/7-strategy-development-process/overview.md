@@ -1,14 +1,14 @@
 # Strategy Development Process
 
-## **7.** **Strategy Development Process**
+## 7. Strategy Development Process
 
 ### 7.1 Introduction
 
-*"The objective of the transport strategy shall be to*  *provide a long-term strategic planning framework for the*  *integrated development of transport infrastructure and*  *services in the GDA.*
+*"The objective of the transport strategy shall be to provide a long-term strategic planning framework for the integrated development of transport infrastructure and services in the GDA.*
 
 This chapter provides a brief summary of the process of developing the Transport Strategy. Further details of aspects of the development work can be found in the following separate documents:
 
-*When preparing a transport strategy the Authority shall*  *have regard to:*
+*When preparing a transport strategy the Authority shall have regard to:*
 
 - **1.** Report on the Pre-Draft Public Consultation;
 - **2.** GDA Transport Strategy Modelling Report;
@@ -17,8 +17,8 @@ This chapter provides a brief summary of the process of developing the Transport
 - **5.** Various Sectoral Studies; and
 - **6.** The SEA Environmental Report and AA Natura Impact Statement.
 
-- *•* *demographic, economic, social, travel and transport*  *trends in the GDA;*
-- *•* *•* *existing, planned and projected land use*  *developments."*
+- *• demographic, economic, social, travel and transport trends in the GDA;*
+- *• • existing, planned and projected land use developments."*
 
 *Dublin Transport Authority Act, Government of Ireland, 2009*
 
@@ -28,7 +28,7 @@ proposals. The outcome from those scheme-specific studies then fed into the over
 
 ### 7.2 Analysis Work
 
-### **7.2.1** **Population and Employment Projections**
+#### 7.2.1 Population and Employment Projections
 
 ### 7.3 Sectoral Studies
 
@@ -38,7 +38,7 @@ In addition to the analysis of various transport infrastructure measures, from t
 
 ### 7.4 Development of Transport Strategy
 
-### **7.2.2** **Supplementary Area-Based Studies**
+#### 7.2.2 Supplementary Area-Based Studies
 
 To provide more detailed analysis in certain geographic areas, including particular growth locations, a number of area-based studies were undertaken to supplement the information already available. The outputs from this work then fed into the regional level considerations undertaken in framing the Transport Strategy. Many of the localised recommendations emerging from this work, however, are more appropriately dealt with at the local area planning or scheme level and do not form part of this Transport Strategy.
 
@@ -46,13 +46,13 @@ The development of the Transport Strategy took account of the various area-based
 
 A key driver in the development of the Transport Strategy has been the legislatively-based target to reduce overall greenhouse gas emission by 51% by the end of 2030, compared with 2018, with the achievement of such an ambitious target directing large elements of the strategy.
 
-### **7.2.3** **Supplementary Scheme Studies**
+#### 7.2.3 Supplementary Scheme Studies
 
 Specific scheme studies were undertaken to assess the appropriateness of certain infrastructure proposals for inclusion in the Transport Strategy. These included road, rail and metro
 
 The following sets out the key steps in the development of the Transport Strategy:
 
-### **7.4.1** **Environmental Assessment**
+#### 7.4.1 Environmental Assessment
 
 The alignments and details of proposed transport projects set out in the Transport Strategy, unless already provided for by plans or proposals that have been subject to environmental assessment, are indicative only and are subject to further development as the design and planning processes for individual projects progress. New projects will be required to be subject to lower-tier environmental assessment and detailed corridor and route selection processes as relevant (including those arising from SEA recommendation "Corridor and Route Selection Process" integrated into Chapter 18.
 
@@ -71,4 +71,4 @@ The alignments and details of proposed transport projects set out in the Transpo
 ![](assets/p053-f01.webp)
 ![](assets/p054-f01.webp)
 
-**Planning for Sustainable** **Transport** **8.**
+**Planning for Sustainable Transport 8.**

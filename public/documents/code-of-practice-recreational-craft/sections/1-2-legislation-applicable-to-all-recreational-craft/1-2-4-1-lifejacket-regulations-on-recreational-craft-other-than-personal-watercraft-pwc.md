@@ -4,7 +4,7 @@ The PFD/lifejacket requirements under the Regulations do not apply to a person o
 
 The following provisions apply to all recreational craft:
 
-**All persons on board any craft of**  **less than 7 m in length must wear**  **a personal flotation device (PFD)**  **or a lifejacket while on board an**  **open craft or while on the deck of**  **a decked craft, other than when**  **the craft is made fast to the shore.**
+**All persons on board any craft of less than 7 m in length must wear a personal flotation device (PFD) or a lifejacket while on board an open craft or while on the deck of a decked craft, other than when the craft is made fast to the shore.**
 
 - (a) is wearing, putting on or taking off scuba diving equipment or
 - (b) is about to engage in, or has just completed swimming (including snorkelling) from the craft.

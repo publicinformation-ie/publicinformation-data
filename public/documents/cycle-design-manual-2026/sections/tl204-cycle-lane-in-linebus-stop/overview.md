@@ -1,6 +1,6 @@
 # TL204 Cycle Lane & In-lineBus Stop
 
-## **TL204 Cycle Lane & In-line** **Bus Stop**
+## TL204 Cycle Lane & In-line Bus Stop
 
 | Layout characteristics: |  | General applicability: |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 
 ![](assets/p226-f01.webp)
 
-### **CORE FEATURES**
+### CORE FEATURES
 
 - **1** Height differential between footpath and cycle lane
 - Cycle lane surfaced red

@@ -16,7 +16,7 @@ Most of these traditional central districts have maintained their role and funct
 
 ![Figure 2.2: Traditional Inner Suburban Residential District in Dublin – Note the grid pattern](assets/p015-f02.webp)
 
-In recent decades, however, the cities, towns and villages of Ireland have undergone unprecedented levels of growth. According to the 2011 Census, 28% of all the housing stock in the State was constructed after 2001. Of these, two-thirds were detached or semi-detached houses. In many cases these were built as part of large housing estates appended onto an existing urban area, be it a suburb, town or village. It was commonplace for such developments to be characterised by a preponderance of cul-desacs, high walls or railings with no breaks along long distributor roads, and with no linkages to existing development areas or to local services. This is shown in Figure 2.3 where a long unbroken wall separates two large housing estates. The social objectives of planning, as referred to in Section 1.2 were not met. In fact the exact opposite was achieved in many locations throughout Ireland, as segregation between development areas contributed to a general failure to foster community spirit and boost social capital.
+In recent decades, however, the cities, towns and villages of Ireland have undergone unprecedented levels of growth. According to the 2011 Census, 28% of all the housing stock in the State was constructed after 2001. Of these, two-thirds were detached or semi-detached houses. In many cases these were built as part of large housing estates appended onto an existing urban area, be it a suburb, town or village. It was commonplace for such developments to be characterised by a preponderance of cul-de-sacs, high walls or railings with no breaks along long distributor roads, and with no linkages to existing development areas or to local services. This is shown in Figure 2.3 where a long unbroken wall separates two large housing estates. The social objectives of planning, as referred to in Section 1.2 were not met. In fact the exact opposite was achieved in many locations throughout Ireland, as segregation between development areas contributed to a general failure to foster community spirit and boost social capital.
 
 Allied to this, commercial development tended towards large out-of-town shopping centres located on stand-alone greenfield sites remote from the low-density suburbs they were intended to serve, often severed by major distributor roads which skirted the perimeters of the developments. In most cases, the entire centre was surrounded by car parking. Walking and cycling as modes of transport were marginalised. This was in stark contrast to the picture in Figure 2.1.
 
@@ -25,9 +25,9 @@ These more recent patterns, evident in many locations, have resulted in unpreced
 ![](assets/p016-f01.webp)
 ![](assets/p016-f02.webp)
 
-#### 2.2.1 Safety
+### 2.2.1 Safety
 
-### 2.2 Transport Implications
+## 2.2 Transport Implications
 
 The design and environment associated with impermeable neighbourhoods can affect pedestrian and cyclist safety. Figure 2.4 shows a common feature of recent urban development in Ireland – the distributor road. This road is designed to facilitate high volumes of fastmoving vehicular traffic. The high walls on either side combine with its generally straight alignment to give it a canyon effect, while also preventing movement between housing areas.
 
@@ -49,9 +49,9 @@ In considering traffic safety, the design of the road pictured seeks to eliminat
 
 It can be seen that the nature of the local network gives rise to a PRD of 1.9. In other words, the distance one must walk or cycle to the local centre is almost double the direct line distance. Such a high value militates against cycling and walking as a preferred mode choice, indicates obstacles to accessing public transport services and promotes a culture of car dependency.
 
-#### 2.2.2 Coherence
+### 2.2.2 Coherence
 
-Figure 2.6, using the An Post Geo-Directory3 and accessibility software, shows the residential units within 700 metres, point-topoint distance, of the same neighbourhood centre. 700 metres equates to just under 10 minutes' walk. It shows just how few houses in the immediate area have an acceptable PRD. All the green houses have a low PRD and therefore they have a direct route to Hartstown neighbourhood centre. The red houses have a high PRD which means they have an indirect route to the neighbourhood centre. However, the dark green houses still require a journey of over 700m to their local shops, so although they have a direct route it is still beyond what would be regarded as a desirable walking distance to local services.
+Figure 2.6, using the An Post Geo-Directory<sup>3</sup> and accessibility software, shows the residential units within 700 metres, point-topoint distance, of the same neighbourhood centre. 700 metres equates to just under 10 minutes' walk. It shows just how few houses in the immediate area have an acceptable PRD. All the green houses have a low PRD and therefore they have a direct route to Hartstown neighbourhood centre. The red houses have a high PRD which means they have an indirect route to the neighbourhood centre. However, the dark green houses still require a journey of over 700m to their local shops, so although they have a direct route it is still beyond what would be regarded as a desirable walking distance to local services.
 
 The approach to urban development in recent years may be regarded as somewhat incoherent in the following ways:
 
@@ -62,25 +62,25 @@ The approach to urban development in recent years may be regarded as somewhat in
 
 This type of development is typical of the expansion of Irish towns and cities that occurred in recent years. It has had the effect of dissuading people from walking and cycling, meaning the car has become the norm as a mode for even the shortest trips for the most basic purposes such as the local shop or school.
 
-#### 2.2.3 Directness
+### 2.2.3 Directness
 
-By not providing for safe and direct linkages to local services, people have to walk or cycle along very circuitous routes adding distance and time to local trips. The relationship between the actual distance required to walk or cycle and the direct line distance is known as **Pedestrian**  **Route Directness** or PRD. The lowest possible value is 1.0, with 1.2 - 1.5 regarded as an acceptable standard internationally.
+By not providing for safe and direct linkages to local services, people have to walk or cycle along very circuitous routes adding distance and time to local trips. The relationship between the actual distance required to walk or cycle and the direct line distance is known as **Pedestrian Route Directness** or PRD. The lowest possible value is 1.0, with 1.2 - 1.5 regarded as an acceptable standard internationally.
 
 Figures 2.5 and 2.6 on the following pages, taken from work undertaken by Fingal County Council a number of years ago, show how PRD can be applied to Hartstown, Dublin. The Local Authority examined the journey from a housing estate to the local neighbourhood centre.
 
-3 GeoDirectory is a service, jointly established by An Post and Ordnance Survey Ireland, that provides a complete database of all of the buildings in the Republic of Ireland and their geolocation details. It holds records for 1.8 million properties.
+<sup>3</sup> GeoDirectory is a service, jointly established by An Post and Ordnance Survey Ireland, that provides a complete database of all of the buildings in the Republic of Ireland and their geolocation details. It holds records for 1.8 million properties.
 
 ![Figure 2.5: Pedestrian Route Directness in HartstownFigure 2.6: Housing Pedestrian Route Directness in Hartstown](assets/p019-f01.webp)
 ![](assets/p019-f02.webp)
 
-#### 2.2.4 Attractiveness
+### 2.2.4 Attractiveness
 
 - ` Are there obstructions to pedestrian and cyclist movement? and
 - ` Is the surface of a high quality and continuous?
 
 The attractiveness of a route is linked in some ways to the safety aspect outlined above. Certain elements of the nature of a walking and cycling environment may either attract or deter a potential user. In many parts of urban Ireland, the following have been a feature:
 
-#### 2.2.6 Informal Solutions
+### 2.2.6 Informal Solutions
 
 Allied to the poor quality of service and a general absence of permeability, another aspect of this legacy is the creation of ad-hoc informal links and solutions to overcoming severance by the general public. This is common throughout urban areas and gives planners and urban designers ready-made clues as to the desire lines that should be satisfied through interventions. The images below show this common urban phenomenon clearly:
 
@@ -97,7 +97,7 @@ While Figure 2.4 on page 15 may also be related to this point, in that it shows 
 
 ![](assets/p020-f02.webp)
 
-#### 2.2.5 Comfort
+### 2.2.5 Comfort
 
 Comfort is the final aspect of the pedestrian and cycling environment worth considering and while it is related back to the previous points, it may also refer to the following further considerations;
 
@@ -129,7 +129,7 @@ This legacy of poor planning of transport linkages and general permeability in s
 
 This section sets out the guiding principles for maintaining and providing permeability in existing urban and suburban areas, with the objective of overcoming the transport deficiencies associated with the legacy of development in recent years outlined above.
 
-As referred to earlier, the critical concept which runs as a common thread throughout this document is that of filtered permeability. This can be defined as the provision of a competitive advantage to walking and cycling by creating or maintaining linkages for these modes in the absence of links for motorised transport. In other words, for any trip in a builtup environment, it should be most direct by walking and cycling, but not necessarily by car. This encourages people to walk and cycle as it minimises the distance and time taken to travel by these modes relative to the car.
+As referred to earlier, the critical concept which runs as a common thread throughout this document is that of filtered permeability. This can be defined as the provision of a competitive advantage to walking and cycling by creating or maintaining linkages for these modes in the absence of links for motorised transport. In other words, for any trip in a built-up environment, it should be most direct by walking and cycling, but not necessarily by car. This encourages people to walk and cycle as it minimises the distance and time taken to travel by these modes relative to the car.
 
 There are a number of existing guidelines and policy documents which aim to enhance the layout and design of urban areas. These include the following:
 

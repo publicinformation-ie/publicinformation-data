@@ -8,7 +8,7 @@ Table 5.1 – Actions
 | --- | --- |
 | PW/24/1 | Heat and Built Environment Taskforce, and Accelerating Renewable Energy Taskforce, to respectively evaluate potential further GHG abatement opportunities in (i) energy efficiency; heat; and fossil fuel energy demand in the commercial sector (buildings and processes), and (ii) accelerating the future electricity system, for the purpose of addressing the currently unallocated emission savings |
 
-35 EPA (2023), Air Quality in Ireland Report 2022
+<sup>35</sup> EPA (2023), Air Quality in Ireland Report 2022
 
 | Action Number | Action |
 | --- | --- |

@@ -1,6 +1,6 @@
 # NTA Responsibilities
 
-### **At a national level, the role of the NTA is to:**
+### At a national level, the role of the NTA is to:
 
 - **›** Procure public transport services by means of public transport service contracts
 - **›** Develop an integrated, accessible public transport network
@@ -20,7 +20,7 @@
 - **›** In accordance with the Network and Information Security Directive 2022/2555 (NIS2), oversee essential and important entities in the roads sector
 - **›** In accordance with the Critical Entities Resilience (CER) Directive, enhance transport resilience in Ireland through oversight of critical entities in the sector
 
-### **Within the Greater Dublin Area the NTA has the following additional roles:**
+### Within the Greater Dublin Area the NTA has the following additional roles:
 
 - **›** Undertake strategic planning of transport
 - **›** Secure the effective management of traffic and of transport demand
@@ -28,7 +28,7 @@
 
 ## Other functions:
 
-### **Non-statutory functions undertaken on behalf of Department of Transport are:**
+### Non-statutory functions undertaken on behalf of Department of Transport are:
 
 - **›** Strategic transport planning for the regional cities (Cork, Galway, Limerick and Waterford)
 - **›** Administration of the Smarter Travel Workplaces and Smarter Travel Campus Programmes

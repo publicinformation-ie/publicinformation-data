@@ -8,7 +8,7 @@ The National Roads network should also be fit for the transport of heavy vehicle
 
 ![](assets/p041-f02.webp)
 
-### 5.3.1 Movement of People
+## 5.3.1 Movement of People
 
 The National Roads network should cater for the needs of all road users, including cyclists and pedestrians. Where sections of the network present a hostile or dangerous environment for cyclists and pedestrians, TII will work to provide segregated active travel facilities adjacent to National Roads. TII will identify and address severance associated with busy urban National Roads through provision of safe crossing infrastructure for cyclists and pedestrians.
 
@@ -26,7 +26,7 @@ The project was progressed in five sections and fully open to the public in 2022
 
 ![](assets/p042-f01.webp)
 
-### **5.3.2 Movement** **of** **Goods**
+## 5.3.2 Movement of Goods
 
 The National Roads network plays an important role in the carriage of goods and services in urban areas, in particular to and from airports and ports. The Department of Transport is currently developing its ten-year strategy for the haulage sector; TII will implement actions arising for the National Roads network.
 
@@ -36,7 +36,7 @@ Iarnród Éireann has identified potential routes suitable to rail, within an in
 
 ![](assets/p042-f02.webp)
 
-### **Project** **showcase-** **Dublin** **Tunnel**
+### Project showcase- Dublin Tunnel
 
 M50, M1 and Dublin Tunnel represent the most important elements of the national network for the domestic movement of goods.
 
@@ -48,11 +48,11 @@ Dublin Tunnel also benefits the city of Dublin and its residents, workers and vi
 
 ![](assets/p042-f03.webp)
 
-### **5.3.3 Demand** **and** **Traffic** **Management**
+## 5.3.3 Demand and Traffic Management
 
 TII will support travel demand management measures for National Roads in the five cities (Dublin, Cork, Galway, Limerick, and Waterford) and implement other government policy on demand management on national roads. TII will expand traffic management measures in congested sections of national roads to ensure optimal vehicle flow to minimise carbon emissions, particularly from freight.
 
-### **Project showcase- M50 Demand Management Study (DMS)**
+### Project showcase- M50 Demand Management Study (DMS)
 
 ![](assets/p043-f01.webp)
 

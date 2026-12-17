@@ -1,6 +1,6 @@
 # Buildings
 
-## **5** **Buildings**
+## 5 Buildings
 
 Share of GHGs in Ireland in 2022
 
@@ -23,7 +23,7 @@ In its Annual Review 2023 released this quarter, the CCAC recommends more urgenc
 
 ![](assets/p021-f01.webp)
 
-#### Gap to Target
+### Gap to Target
 
 ![](assets/p021-f02.webp)
 ![](assets/p021-f03.webp)
@@ -101,7 +101,7 @@ Rollout of solar panels on all schools
 
 Rollout of Pathfinder Programme for cost effective public sector retrofitting
 
-#### *High Impact Action Complete in Q3* *2023: Buildings*
+### *High Impact Action Complete in Q3 2023: Buildings*
 
 **Did You Know?** While Action BE/23/28 was originally due in Q1, the District Heating Steering Group Report required under this action was approved by Government and published in July 2023. It outlines key recommendations, including around the need for a legislative framework for district heating, a proposed single utility ownership model, the potential for a centre of excellence and need for financial supports. Information on the steering group and the published report can be found here.
 

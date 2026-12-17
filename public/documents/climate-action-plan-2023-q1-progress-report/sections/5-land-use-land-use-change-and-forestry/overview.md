@@ -1,10 +1,10 @@
 # Land Use, Land Use Change and Forestry
 
-## **5** **Land** **Use,** **Land** **Use** **Change** **and** **Forestry**
+## 5 Land Use, Land Use Change and Forestry
 
 ![](assets/p018-f01.webp)
 
-### **LULUCF Emissions Context**
+### LULUCF Emissions Context
 
 Land Use, Land Use Change and Forestry (LULUCF) has been an emissions source in Ireland since 1990. Land uses emitted 7.8Mt CO2 eq in 2021, roughly equivalent to emissions from the entire residential sector. Emissions from LULUCF are 25% higher than in 1990 (Figure 7).
 

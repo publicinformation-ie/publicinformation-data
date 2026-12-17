@@ -1,6 +1,6 @@
 # Metrics
 
-### **8.2** **Metrics**
+### 8.2 Metrics
 
 Explicit measurable KPIs will be defined at the outset of each implementation phase. This section outlines a number of potential measures that could be considered, based on the Policy Objectives used in the development of the NCN Plan.
 
@@ -16,25 +16,25 @@ Explicit measurable KPIs will be defined at the outset of each implementation ph
 | Propose safe and accessible infrastructure that encourages modal shift and limits interactions with other vehicles. | Make-up of NCN: Percentage off-road, on-road, segregated, shared, etc. |
 | Percentage of NCN deemed to be fully accessible Demographic breakdown of users on routes focusing on accessibility |
 
-## **Appendices**
+## Appendices
 
-## **Contents**
+## Contents
 
-**Appendix A** **Policy & Literature Review** **Appendix B** **International Case Studie****s**
+**Appendix A Policy & Literature Review Appendix B International Case Studies**
 
-**Appendix C** **Public & Stakeholder Feedbac****k**
+**Appendix C Public & Stakeholder Feedback**
 
-**Appendix D** **Market Research Finding****s**
+**Appendix D Market Research Findings**
 
-**Appendix E** **Corridor Assessmen****t** **Appendix F** **SEA Screening Repor****t**
+**Appendix E Corridor Assessment Appendix F SEA Screening Report**
 
-**Appendix G** **SEA Environmental Repor****t** **Appendix H** **SEA Adoption Statemen****t** **Appendix I** **Natura Impact Statemen****t**
+**Appendix G SEA Environmental Report Appendix H SEA Adoption Statement Appendix I Natura Impact Statement**
 
 ## Appendix A
 
-## **Policy and Literature Review**
+## Policy and Literature Review
 
-### **International Policy**
+### International Policy
 
 ### 2030 Agenda for Sustainable Development
 
@@ -52,7 +52,7 @@ The development of the NCN Plan strongly aligns with five SDGs, highlighted in F
 
 ![Figure A.1 : United Nations, Sustainable Development Goals (Source: www.un.org)](assets/p071-f01.webp)
 
-## **European Policy**
+## European Policy
 
 ### European Union Sustainable and Smart Mobility Strategy (2020)
 
@@ -64,9 +64,9 @@ The Sustainable and Smart Mobility Strategy is structured around three key objec
 - Smart mobility: supporting sustainable choices by taking advantage of digitalisation and automation to achieve seamless, safe and efficient connectivity.
 - Resilient mobility: bouncing back from the COVID-19 pandemic by creating a Single European Transport Area that is affordable and accessible for all citizens and businesses with resilience against future crises and safety and security challenges.
 
-Implementation of a National Cycle Network is in line with a key element of the Strategy to make alternative sustainable mode choices available, as well as proposals to promote zero-emission mobility and to increase and improve public transport and infrastructure for walking and cycling along the TEN-T network.1
+Implementation of a National Cycle Network is in line with a key element of the Strategy to make alternative sustainable mode choices available, as well as proposals to promote zero-emission mobility and to increase and improve public transport and infrastructure for walking and cycling along the TEN-T network.<sup>1</sup>
 
-### **National Policy**
+### National Policy
 
 ### Climate Action Plan 2023
 
@@ -76,7 +76,7 @@ Previous Climate Action Plan 2021 targets have been revised to meet this higher 
 
 An Annex to the plan outlines the specific actions to be taken to meet the targets outlined in the plan. Several actions are related to delivering cycling and walking infrastructure and encouraging an increased level of modal shift towards active travel and away from private car use, while Action TR/23/30 specifically calls for the advance rollout of the National Cycle and Greenway Networks. .
 
-1 Trans-European Transport Network (TEN-T) https://transport.ec.europa.eu/transport-themes/infrastructure-andinvestment/trans-european-transport-network-ten-t\_en
+<sup>1</sup> Trans-European Transport Network (TEN-T) https://transport.ec.europa.eu/transport-themes/infrastructure-andinvestment/trans-european-transport-network-ten-t\_en
 
 ### Project Ireland 2040 National Planning Framework (NPF)
 
@@ -95,8 +95,8 @@ The Framework outlines a policy objective to improve accessibility between centr
 
 Development of the NCN Plan is also consistent with
 
-- National Policy Objective 27 (Pg. 82): "*Ensure the integration of safe and convenient alternatives to* *the car into the design of our communities, by prioritising walking and cycling accessibility to both* *existing and proposed developments and integrating physical activity facilities for all age*".
-- National Policy Objective 64 (129): "*Improve air quality and help prevent people being exposed to* *unacceptable levels of pollution in our urban and rural areas through integrated land use and spatial* *planning that supports public transport, walking and cycling as more favourable modes of transport* *to the private car*".
+- National Policy Objective 27 (Pg. 82): "*Ensure the integration of safe and convenient alternatives to the car into the design of our communities, by prioritising walking and cycling accessibility to both existing and proposed developments and integrating physical activity facilities for all age*".
+- National Policy Objective 64 (129): "*Improve air quality and help prevent people being exposed to unacceptable levels of pollution in our urban and rural areas through integrated land use and spatial planning that supports public transport, walking and cycling as more favourable modes of transport to the private car*".
 
 ### Project Ireland 2040 National Development Plan 2021-2030
 
@@ -106,7 +106,7 @@ The NDP has been developed with a strong focus on climate action and the environ
 
 The NDP outlines a total public investment of €165 billion over the period 2021-2030. In a step-change in the approach towards funding active travel in Ireland, over the next 10 years, approximately €360 million per annum has been earmarked by the Government for investment in walking and cycling infrastructure in cities, towns and villages across the country, including Greenways.
 
-The NDP references the NCN Plan and highlights its role as a "*valuable resource in relation to active* *travel connectivity around Ireland*" (Pg. 84).
+The NDP references the NCN Plan and highlights its role as a "*valuable resource in relation to active travel connectivity around Ireland*" (Pg. 84).
 
 ### Programme for Government: Our Shared Future (Programme for Government, 2020)
 
@@ -124,7 +124,7 @@ The National Sustainable Mobility Policy sets out a strategic framework to 2030 
 
 In line with the targets of the Climate Action Plan, the policy aims to deliver at least 500,000 additional daily active travel and public transport journeys by 2030 and a 10% reduction in the number of kilometres driven by emission producing cars.
 
-The overall vision outlined in the Policy is "*to connect people and places with sustainable mobility that* *is safe, green, accessible and efficient*". To this end, the policy is guided by three key principles, which are underpinned by ten high-level goals, as summarised in Figure A.3.
+The overall vision outlined in the Policy is "*to connect people and places with sustainable mobility that is safe, green, accessible and efficient*". To this end, the policy is guided by three key principles, which are underpinned by ten high-level goals, as summarised in Figure A.3.
 
 The NCN Plan is therefore consistent with the principles of the sustainable mobility policy and in particular, the following goals:
 
@@ -142,7 +142,7 @@ The NCN Plan is therefore consistent with the principles of the sustainable mobi
 
 Figure A.3 : National Sustainable Mobility Policy – Principles and Goals
 
-With specific reference to Goal 4, the policy notes that "*a strategic national cycle network will be* *identified, providing key inter-urban links and enabling the continued development and delivery of that* *network*". Development of the strategic NCN is Core Action 29 in the associated Action Plan.
+With specific reference to Goal 4, the policy notes that "*a strategic national cycle network will be identified, providing key inter-urban links and enabling the continued development and delivery of that network*". Development of the strategic NCN is Core Action 29 in the associated Action Plan.
 
 ### National Investment Framework for Transport in Ireland (NIFTI) (2021)
 
@@ -166,7 +166,7 @@ The NCN Plan aligns in particular, with the Decarbonisation and Enhanced Regiona
 
 ![Figure A.5: NIFTI Modal Hierarchy and Intervention Hierarchy](assets/p076-f01.webp)
 
-Another key consideration for the NCN as outlined in NIFTI is the need for transport infrastructure to be "*accessible by design, so that it accounts for and serves the needs of all members of our society. The* *United Nations Sustainable Development Goals stress the importance of providing access to safe,* *affordable, accessible and sustainable transport systems for all by 2030, referencing in particular the* *needs of women, children, persons with disabilities and older persons*".
+Another key consideration for the NCN as outlined in NIFTI is the need for transport infrastructure to be "*accessible by design, so that it accounts for and serves the needs of all members of our society. The United Nations Sustainable Development Goals stress the importance of providing access to safe, affordable, accessible and sustainable transport systems for all by 2030, referencing in particular the needs of women, children, persons with disabilities and older persons*".
 
 ### Outdoor Recreational Plan for Public Lands and Waters in Ireland (2017-2021) (Department of Transport, Tourism and Sport, 2016)
 
@@ -188,21 +188,21 @@ The primary aim of the government's road safety strategy is to reduce the number
 
 The Road Safety Strategy will feature three phases of action plans, the first of which will run from 2021- 2024 and includes two types of road safety actions: high-impact actions and support actions. Two of the high-impact actions in the Phase 1 Action Plan are:
 
-*"During 2021–2025, construct 1,000 km of segregated walking and cycling facilities to provide safe* *cycling and walking arrangements for users of all ages".*
+*"During 2021–2025, construct 1,000 km of segregated walking and cycling facilities to provide safe cycling and walking arrangements for users of all ages".*
 
-*"Develop a National Cycle Network plan for interurban rural cycling and walking, and an* *implementation plan for delivery in Phases 2 & 3".*
+*"Develop a National Cycle Network plan for interurban rural cycling and walking, and an implementation plan for delivery in Phases 2 & 3".*
 
 The NCN Plan will therefore play a significant role in supporting the goals of the Strategy.
 
 ### Ireland's 4th National Biodiversity Plan (2023-2027)
 
-The 4thNational Biodiversity Action Plan (NBAP) will set the national biodiversity agenda for the period 2023-2027. The Plan will aim to improve the governance of biodiversity in Ireland so that we can better respond to the biodiversity crisis.
+The 4t<sup>h</sup>National Biodiversity Action Plan (NBAP) will set the national biodiversity agenda for the period 2023-2027. The Plan will aim to improve the governance of biodiversity in Ireland so that we can better respond to the biodiversity crisis.
 
 The Plan has been in development since October 2021, with a second draft of the Plan due to be issued for public consultation in the second half of 2022. The final version of the Plan will be published in early 2023.
 
 The 4th NBAP is supported by a set of objectives, outcomes, targets, actions, and indicators which are interdependent and set out how Ireland will achieve its vision for biodiversity. These elements of NBAP will be considered in the delivery of the NCN.
 
-### **Regional & Local Policy**
+### Regional & Local Policy
 
 ### Regional Spatial and Economic Strategies
 
@@ -257,7 +257,7 @@ All the regional city transport strategies include proposals for cycle networks.
 
 ### Area-Based Transport Assessments (ABTAs)
 
-The Climate Action Plan notes that "*Outside of the cities, local transport plans for the regional growth* *centres and key towns will allow for local implementation of national and regional level land use and* *transport policies. These plans will be prepared based on the Area Based Transport Assessment* *Guidance produced by the NTA and TII*".
+The Climate Action Plan notes that "*Outside of the cities, local transport plans for the regional growth centres and key towns will allow for local implementation of national and regional level land use and transport policies. These plans will be prepared based on the Area Based Transport Assessment Guidance produced by the NTA and TII*".
 
 Work on a number of these ABTAs has already commenced, with more planned in the near future. Where relevant, the NCN Plan takes account of the need for interface between the NCN and any local cycle networks developed as part of the ABTAs.
 
@@ -265,9 +265,9 @@ Work on a number of these ABTAs has already commenced, with more planned in the 
 
 The recent trends in national policy towards recognising the role of cycling in facilitating a shift towards sustainable mobility and a low carbon, climate resilient and sustainable society has started to be reflected in recent County Development Plans and Local Area Plans. By way of examples:
 
-- The Kildare County Development Plan 2017-2023 notes that "*The Council recognises the* *importance of both walking and cycling to the overall well being and quality of life of residents", and* *that "It is policy of the Council to support green and blueway projects that promote walking and* *cycling in conjunction with the relevant organisations and bodies*".
-- The Galway County Development Plan 2022-2028 contains a Policy Objective (WC4 Modern Network of Walking and Cycling Infrastructure) "*To continue to work and engage with the National* *Transport Authority, the Department of Transport, Tourism, and Sport and other agencies in* *developing a modern network of walking and cycling infrastructure in the County*".
-- The County Donegal Development Plan 2018-2024 notes that "*It is a policy of the Council to ensure* *that large scale development proposals provide walking and cycling infrastructure*".
+- The Kildare County Development Plan 2017-2023 notes that "*The Council recognises the importance of both walking and cycling to the overall well being and quality of life of residents", and that "It is policy of the Council to support green and blueway projects that promote walking and cycling in conjunction with the relevant organisations and bodies*".
+- The Galway County Development Plan 2022-2028 contains a Policy Objective (WC4 Modern Network of Walking and Cycling Infrastructure) "*To continue to work and engage with the National Transport Authority, the Department of Transport, Tourism, and Sport and other agencies in developing a modern network of walking and cycling infrastructure in the County*".
+- The County Donegal Development Plan 2018-2024 notes that "*It is a policy of the Council to ensure that large scale development proposals provide walking and cycling infrastructure*".
 
 While this presents examples from a small number of plans, this trend is becoming prevalent across all county and local development plans and, as such, development of the NCN Plan is in line with County and local level policy.
 
@@ -283,7 +283,7 @@ School mobility management (BC03) plans are also outlined in the document. In 20
 
 Development of the NCN Plan is therefore consistent with the goals and recommendations of the Study.
 
-## **Cycling Network and Design Standards**
+## Cycling Network and Design Standards
 
 ### TII Rural Cycleway Design (2022)
 
@@ -331,11 +331,11 @@ The guidance outlined in the Strategy was considered in the development of the N
 
 ### TII Sustainability Implementation Plan (2021)
 
-TII's Sustainability Implementation Plan outlines their commitment "*to becoming a leader in delivering* *and operating sustainable transport infrastructure in line with Project Ireland 2040, the Programme for* *Government, the UN Sustainable Development Goals and the European Green Deal*".
+TII's Sustainability Implementation Plan outlines their commitment "*to becoming a leader in delivering and operating sustainable transport infrastructure in line with Project Ireland 2040, the Programme for Government, the UN Sustainable Development Goals and the European Green Deal*".
 
 The document establishes core sustainability principles, which are derived from national policy. The NCN Plan aligns with many of these principles, including 'providing effective, efficient and equitable mobility', and 'enabling safe and resilient networks'.
 
-## **Academic Literature Review**
+## Academic Literature Review
 
 The academic review was undertaken as part of the process of developing a clear understanding of potential NCN users and their needs. The review included a range of research papers, articles, data sets. A summary of the publications included in the academic review is provided in Table A.2 below.
 
@@ -404,13 +404,13 @@ One of the reasons for this difference is the lack of 'social safety' on cyclewa
 
 ## Appendix B
 
-## **International Case Studies**
+## International Case Studies
 
-### **B.1** **Network Planning Case Studies**
+### B.1 Network Planning Case Studies
 
 As part of the development of the NCN Plan, a review was undertaken of international best practices. A detailed assessment of cycle networks currently in place in Denmark, the United Kingdom (UK), and Hungary was completed. These case studies include relevant details regarding the development of cycle infrastructure, implementation, and impact where available, as well as lessons learnt that may be applicable to the NCN Plan.
 
-## **Denmark**
+## Denmark
 
 Denmark was selected as an example of 'best in class' for both cycle culture (cycling accounts for 26% of trips under 5km) and the quality of cycle infrastructure provided, while also being of a comparable geographic size to Ireland.
 
@@ -470,7 +470,7 @@ with the estimated cost of €295m for development of the complete network of su
 
 ![Figure B.4 : Inner Ring Route C94](assets/p089-f01.webp)
 
-There are plans to further upgrade the network of Super Cycle Highways. A total of 45 cycle highways are expected to be built by 2045 in response to the increasing levels of congestion experienced in Copenhagen, particularly during weekdays (C40, 2019). The capital region of Denmark covers over 2,500km2 and comprises of 29 individual municipalities. Currently, the cycle highways link 19 of these municipalities. However, with the introduction of the new cycle highways all 29 municipalities will be linked. The network will then total more than 750km. The total cost of building these new routes is projected to cost €295 million (C40, 2019). The new routes are also expected to facilitate 6 million new cycling trips annually and replace 1 million car journeys. 70% of funding of the cycle highways comes from the Government of the Capital Region of Denmark with the remaining 30% coming from the neighbouring municipalities.
+There are plans to further upgrade the network of Super Cycle Highways. A total of 45 cycle highways are expected to be built by 2045 in response to the increasing levels of congestion experienced in Copenhagen, particularly during weekdays (C40, 2019). The capital region of Denmark covers over 2,500km<sup>2</sup> and comprises of 29 individual municipalities. Currently, the cycle highways link 19 of these municipalities. However, with the introduction of the new cycle highways all 29 municipalities will be linked. The network will then total more than 750km. The total cost of building these new routes is projected to cost €295 million (C40, 2019). The new routes are also expected to facilitate 6 million new cycling trips annually and replace 1 million car journeys. 70% of funding of the cycle highways comes from the Government of the Capital Region of Denmark with the remaining 30% coming from the neighbouring municipalities.
 
 ### Lessons Learnt: Use of and Integration with Existing Cycle Infrastructure
 
@@ -486,7 +486,7 @@ The 11 National Cycle Routes were designed with the requirements of recreational
 
 In the case of the Super Cycle Highways, traffic engineers from each individual municipality discussed which routes they wanted to implement in their locality. These were all combined in one map and resulted in cycle superhighways being placed through nearly every municipality. From this, a heat map was created to identify the most popular segments and routes were selected. Site visits were undertaken including a comprehensive analysis of current cycle infrastructure (from YouTube video WEBINAR: Cycle Superhighways, Lessons from Copenhagen (September 2021))
 
-### **UK**
+### UK
 
 The UK was selected as a case study based on planned integration with the NCN (with the Northern Ireland network), as well as having similar weather, geography, pre-existing infrastructure, and propensity to cycle.
 
@@ -559,7 +559,7 @@ As previously mentioned, the 2018 Sustrans report identified 46% of the Network 
 
 ![Figure B.6 : Reclassified Routes of the UK NCN in Northern Ireland](assets/p093-f01.webp)
 
-### **Hungary**
+### Hungary
 
 Hungary was selected as an example of a network currently in development and being developed at a stage marginally ahead of Ireland.
 
@@ -606,15 +606,15 @@ The cycle network is constantly being upgraded and improved. Fifty-one automatic
 
 Safety is a concern for the Hungarian NCN as it is aimed to appeal to as many users as possible. Route lighting is obligatory on national, regional, and local cycle spaces in urban areas. Reducing car speeds is considered the most impactful safety element when the cycle paths are integrated with roads. Within the guidelines produced, it was discussed that low traffic roads (roads with less than 500 vehicles per day and with a maximum speed limit of 50kmph) are suited to cycle usage. Roads above this threshold must segregate cyclists from traffic. The width of the cycle lane is important and must be kept over 2.5m.
 
-## **B.2** **Network Design Case Studies**
+## B.2 Network Design Case Studies
 
 In the development of the NCN Plan, cycle network design guidelines / requirements currently in place in Germany, the United Kingdom (UK), and the Netherlands were reviewed. These case studies include relevant details regarding existing cycle infrastructure and cycle trips, cycle policy, and examples of specific design requirements (focusing on link types), as well as lessons learnt that may be applicable to the NCN Plan.
 
-### **Germany**
+### Germany
 
-Germany was selected as an example of successfully providing cycle infrastructure at a national level and promoting a modal shift. There are some 72 million cycles and 2.5 million e-cycles in Germany – 30% of households in German cities use cycling as their sole means of transport (deutschalnd.de, 2017). Many German cities offer segregated cycle paths and / or ensure safety standards are met on mixedmotor traffic streets. In rural areas, the two types of long-distance cycling routes are *Radnetz* *Deutschland* (the German Cycling Network) and *Radschnellwegen* (cycle highways).
+Germany was selected as an example of successfully providing cycle infrastructure at a national level and promoting a modal shift. There are some 72 million cycles and 2.5 million e-cycles in Germany – 30% of households in German cities use cycling as their sole means of transport (deutschalnd.de, 2017). Many German cities offer segregated cycle paths and / or ensure safety standards are met on mixedmotor traffic streets. In rural areas, the two types of long-distance cycling routes are *Radnetz Deutschland* (the German Cycling Network) and *Radschnellwegen* (cycle highways).
 
-*Radnetz Deutschland* (the German Cycling Network) comprises of 12 long-distance cycle routes, called D-Routes, and the *'*Germany Unity Cycle Route', connecting all regions of Germany (Radnetz Deutschland - the German Cycle Network, 2022). These cycling routes existed prior to being designated as D-Routes over a ten-year period from 2002-2012. The routes are primarily intended for tourism purposes, are well signposted and have the D-Route logo painted at intervals throughout the network. Some of these routes overlap with the EuroVelo network 2 .
+*Radnetz Deutschland* (the German Cycling Network) comprises of 12 long-distance cycle routes, called D-Routes, and the *'*Germany Unity Cycle Route', connecting all regions of Germany (Radnetz Deutschland - the German Cycle Network, 2022). These cycling routes existed prior to being designated as D-Routes over a ten-year period from 2002-2012. The routes are primarily intended for tourism purposes, are well signposted and have the D-Route logo painted at intervals throughout the network. Some of these routes overlap with the EuroVelo network <sup>2</sup> .
 
 ![Figure B.9 : Map of D- Routes (Red) and the Germany Unity Cycle Route (Blue)](assets/p097-f01.webp)
 
@@ -677,13 +677,13 @@ The Research Society for Roads and Traffic (FGSV) is a non-profit research group
 
 ### The Directives for the Design of Urban Roads (RASt)
 
-The Directives for the Design of Urban Roads (RASt) is a set of guidelines produced by the FGSV. A full chapter in this document has been dedicated to aiding federal states and local authorities in designing infrastructure for cyclists. These guidelines have been adopted and integrated into the StVO3 (Road Traffic Regulations in Germany) by the German Ministry for Transport and Technology as minimum standards throughout most federal states in Germany. In some federal states, such as North Rhine-Westphalia, the application of the RASt is a mandatory requirement for financial support from the Federal Government.
+The Directives for the Design of Urban Roads (RASt) is a set of guidelines produced by the FGSV. A full chapter in this document has been dedicated to aiding federal states and local authorities in designing infrastructure for cyclists. These guidelines have been adopted and integrated into the StVO<sup>3</sup> (Road Traffic Regulations in Germany) by the German Ministry for Transport and Technology as minimum standards throughout most federal states in Germany. In some federal states, such as North Rhine-Westphalia, the application of the RASt is a mandatory requirement for financial support from the Federal Government.
 
 General Administrative Regulation on road traffic regulations (VwV-StVO) (verwaltungsvorschriften-im-internet.de)
 
 The RASt gives basic considerations when designing for cycle traffic. Firstly, a decision must be made on what type of cycling infrastructure should be installed. Possible design interventions are listed in Table B.2 and described in more detail below.
 
-Table B.2 : Design Standards of Varying Cycling Infrastructures*4*
+Table B.2 : Design Standards of Varying Cycling Infrastructures*<sup>4</sup>*
 
 | Cycle Route Type | Motor Speed (km/h) | Direction | Peak hour cycle flow (either one way or two-way depending on cycle route type) | Desirable minimum width\* (m) | Absolute minimum at constraints (m) |
 | --- | --- | --- | --- | --- | --- |
@@ -704,7 +704,7 @@ In lower-traffic roads (under 500 vehicles per hour during peak times) and on ro
 
 hour). They are separated from the main road by a lane edge marking, usually 0.25m wide. These lanes should have a colour and / or material differentiation from the main road. It is mandatory for cyclists to use these lanes when they are available. Suitable parameters for the main road are carriageway widths
 
-4 https://www.fgsv-verlag.de/pub/media/pdf/200\_E\_PDF.v.pdf
+<sup>4</sup> https://www.fgsv-verlag.de/pub/media/pdf/200\_E\_PDF.v.pdf
 
 up to 6.0m in traffic volumes up to 500 vehicles per hour and carriageway widths of 7.0m in traffic volumes up to 1,000 vehicles per hour to allow for safe overtaking for cars without endangering cyclists.
 
@@ -731,7 +731,7 @@ The German National Cycling Plan incorporates many aspects other than just infra
 
 Longer inter-urban routes will incorporate varying levels of demand depending on where each section is (e.g., urban, suburban, rural). Defining the link type requirement based on anticipated demand allows a single corridor to include multiple link types, however, where underlying demand is difficult to determine (or potentially supressed due to poor existing infrastructure) this could result in the development of suboptimal links.
 
-### **United Kingdom**
+### United Kingdom
 
 The UK was selected as a case study based on having a similar governance structure with regards to road policy and management, as well as having similar geography and pre-existing cycle infrastructure to Ireland. The UK's cycle infrastructure is made up of national, regional and local networks. While the National Cycle Network is overseen by a single entity, Sustrans, and is relatively comprehensive, consisting of over 20,000km of sign-posted routes across the country, regional and local networks are administered by separate authorities. For example, Transport for London (TfL) oversees the Cycleways network (formerly Cycle Superhighways and Quietways) which are routes that link communities, businesses, and destinations (TfL, 2022). Similar networks are found in many of the major cities throughout the UK and are designated by the local governing body.
 
@@ -743,20 +743,20 @@ Over the course of 2020/21, over £220m was provided to local authorities in Eng
 
 ### Cycle Infrastructure Design Manual
 
-The *Cycle Infrastructure Design* manual5 published by DfT in 2020 is a comprehensive document of guidelines that aims to support the delivery of high-quality cycling infrastructure. The document succeeds the *Cycling and Walking Investment Strategy 1* that secured over £1Bn in funding for active travel between 2016 and 2021 (Hawkes, 2021). Inclusive cycling is the underlying theme of the document 'so that people of all ages and abilities are considered'. The manual provides a recommended basis for design standards based on five overarching design principles and 22 summary principles.
+The *Cycle Infrastructure Design* manual<sup>5</sup> published by DfT in 2020 is a comprehensive document of guidelines that aims to support the delivery of high-quality cycling infrastructure. The document succeeds the *Cycling and Walking Investment Strategy 1* that secured over £1Bn in funding for active travel between 2016 and 2021 (Hawkes, 2021). Inclusive cycling is the underlying theme of the document 'so that people of all ages and abilities are considered'. The manual provides a recommended basis for design standards based on five overarching design principles and 22 summary principles.
 
 This manual provides guidance for local authorities and defines the minimum criteria for funding. Schemes that do not meet these minimum criteria may still apply but require additional justification (DfT, 2020).
 
 To promote the five overarching design principles of coherence, directness, safety, comfort and attractiveness, the manual includes a table that summarises the traffic conditions when protected spaces for cycling (fully kerbed cycle tracks, stepped cycle tracks, and light segregation), marked cycle lanes without physical features, and cycling in mixed traffic are appropriate. For example, a cycle lane with a speed limit of 20mph (approximately 30kph) and a motor flow of 2500pcus (passenger car units) per day is defined as a 'provision suited for most people', whereas a cycle route integrated with traffic
 
-5https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment\_data/file/951074/cycle-infrastructuredesign-ltn-1-20.pdf
+<sup>5</sup>https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment\_data/file/951074/cycle-infrastructuredesign-ltn-1-20.pdf
 
 (mixed traffic) with a speed limit of 30mph (approximately 50kph) and a motor flow of 3500pcus per day is a 'provision suited for a few people and will exclude most potential users' (DfT, 2020).
 
-| Speed Limit1 Motor Traffic Flow (pcu/24 hour)2 | The second second | Protected Space for Cycling | | | Cycle Lane | Mixed Traffic |
+| Speed Limit<sup>1</sup> Motor Traffic Flow (pcu/24 hour)<sup>2</sup> | The second second | Protected Space for Cycling | | | Cycle Lane | Mixed Traffic |
 | --- | --- | --- | --- | --- | --- | --- |
 | Fully Kerbed Cycle Track | Stepped Cycle Track | Light Segregation | (mandatory/ advisory) |  |
-| 20 mph3 | 0 2000 4000 6000+ |  |  |  |  |  |
+| 20 mph<sup>3</sup> | 0 2000 4000 6000+ |  |  |  |  |  |
 |  |  |  |  |  |  |  |
 | 30 mph | 0 2000 4000 6000+ |  |  |  |  |  |
 |  |  |  |  | 1 |  |  |
@@ -806,7 +806,7 @@ Table B.3 : Cycle Lane and Track Widths (extract from *Cycle Infrastructure Desi
 |  | >1000 | 4.0 | 3.0 |
 | Cycle lane | 1 way | All – cyclists able to use carriageway to overtake | 2.0 | 1.5 |
 
-\*Based on a saturation flow of 1 cyclist per second per metre of space. For user comfort a lower density is generally desirable.
+<sup>\*</sup>Based on a saturation flow of 1 cyclist per second per metre of space. For user comfort a lower density is generally desirable.
 
 Table B.4 : Minimum Recommended Horizontal Separation between Carriageway and Cycle Tracks\* (extract from *Cycle Infrastructure Design* manual)
 
@@ -818,11 +818,11 @@ Table B.4 : Minimum Recommended Horizontal Separation between Carriageway and Cy
 | 60 [approximately 95kph] | 2.5 | 2.0 |
 | 70 [approximately 110kph] | 3.5 | 3.0 |
 
-\*Separation strip should be at least 0.5m alongside kerbside parking and 1.5m where wheelchair access is required.
+<sup>\*</sup>Separation strip should be at least 0.5m alongside kerbside parking and 1.5m where wheelchair access is required.
 
 ### Regional Design Manuals
 
-Many regional or local authorities publish their own design standards for application on cycle infrastructure under their authority. A frequently cited and referenced manual is that produced by Transport for London (TfL), the London Cycling Design Standards (LCDS)6 published in 2019.
+Many regional or local authorities publish their own design standards for application on cycle infrastructure under their authority. A frequently cited and referenced manual is that produced by Transport for London (TfL), the London Cycling Design Standards (LCDS)<sup>6</sup> published in 2019.
 
 The LCDS details guiding principles and detailed design requirements. It does not carry a legal obligation, but 'any decision to depart from its advice should be accompanied by a reasoned justification for doing so' (Transport for London, 2019). It specifies six core design outcomes, similar to those of the *Cycle Infrastructure Design* manual: Safety, Directness, Comfort, Coherence, Attractiveness and Adaptability.
 
@@ -832,7 +832,7 @@ It also specifies 20 guiding principles (also like those of the *Cycle Infrastru
 - 2. Facilities must be designed for larger numbers of users.
 - 3. Cycles must be treated as vehicles, not as pedestrians.
 
-6https://bicycleinfrastructuremanuals.com/manuals1/London%20Cycling%20Design%20Standards%202016\_UK%20London.pd f
+<sup>6</sup>https://bicycleinfrastructuremanuals.com/manuals1/London%20Cycling%20Design%20Standards%202016\_UK%20London.pd f
 
 - 4. Cyclists need space separated from volume motor traffic.
 - 5. Where full segregation is not possible, semi-segregation may be the answer.
@@ -879,11 +879,11 @@ The Traffic-free Routes and Greenways Design Guide is more detailed and does pro
 
 ### Accessibility
 
-Although the design and implementation of cycling infrastructure is addressed by local authorities, Sustrans have published guidelines to promote safe and accessible cycling infrastructure which can be accessed online7 . One of these is the self-published *Cycling for Everyone Report* that takes inspiration from the *Equality ACT 2010* placing 'a duty upon the public sector to protect people from discrimination in wider society' (Sustrans, 2020).
+Although the design and implementation of cycling infrastructure is addressed by local authorities, Sustrans have published guidelines to promote safe and accessible cycling infrastructure which can be accessed online<sup>7</sup> . One of these is the self-published *Cycling for Everyone Report* that takes inspiration from the *Equality ACT 2010* placing 'a duty upon the public sector to protect people from discrimination in wider society' (Sustrans, 2020).
 
 To make cycling more accessible for all people and different cycle types, Sustrans recommends several actions that can be taken to design new and adjust existing cycle infrastructure. Firstly, removing or adjusting barriers on existing cycle infrastructure including gates, access barriers, and steps should be a priority. This includes widening existing routes and designing routes to provide adequate turning space for all cycles. Another action includes ensuring inclusive cycle design infrastructures are set and followed. Sustrans advocate for inclusive design standards developed as part of a wider set of cycling infrastructure standards. This includes improving the consistency of routes (colour, signage, surface materials, etc.) and giving priority to cyclists and pedestrians at junctions. Sustrans recommends introducing continuing professional development (CPD) training for engineers on inclusive cycling including experiential training where transport professionals meet a whole range of users to other perspectives and try-out adoptive cycles. Finally, Sustrans recommends prioritising cycling infrastructure where public transport is poor.
 
-7 Walking and cycling infrastructure design guidance - Sustrans.org.uk, https://www.sustrans.org.uk/forprofessionals/infrastructure/walking-and-cycling-infrastructure-design-guidance
+<sup>7</sup> Walking and cycling infrastructure design guidance - Sustrans.org.uk, https://www.sustrans.org.uk/forprofessionals/infrastructure/walking-and-cycling-infrastructure-design-guidance
 
 ### Lessons Learnt
 
@@ -895,7 +895,7 @@ Allowing each authority to determine their own set of design standards provides 
 
 The Design Principles of the Cycle Infrastructure Design Manual provide a purpose or desired outcome while the Summary Principles (or Guiding Principles of the London Cycling Design Standards) provide suggestions on how the outcomes might be achieved. Both are important to include as guidance to designers / planners as part of the design process.
 
-## **Netherlands**
+## Netherlands
 
 The Netherlands was selected as an example of 'best in class' for both cycle culture, the quality of cycle infrastructure and providing international leadership in cycle design standards. The Netherlands is widely regarded as the world's most successful cycle nation with over 35,000km of segregated cycle lanes (Dutch Cycling Embassy, 2021). Over one quarter (28%) of all journeys are made by cycling, covering over 17.6 billion kilometres per annum. Cycling in the Netherlands is also considered to be very safe, with less than one fatality per 100 million kilometres cycled.
 
@@ -961,7 +961,7 @@ The CROW design manual also recommends that the ratio of the volume of motor veh
 
 ![Figure B.16 : Suggested Solutions for Profile Choice when Mixing Motorised Traffic and Bicycle Traffic (CROW)](assets/p113-f01.webp)
 
-8 CROW – Design Manual for Bicycle Traffic
+<sup>8</sup> CROW – Design Manual for Bicycle Traffic
 
 Table B.5 : Recommended Standards for Varying Types of Cycling Infrastructure (CROW)
 
@@ -986,7 +986,7 @@ The explicit focus of designing from a cyclist's point of view – including vul
 
 ## Appendix C
 
-## **Public and Stakeholder Feedback**
+## Public and Stakeholder Feedback
 
 ### C.1 Written Submissions
 
@@ -1025,13 +1025,13 @@ A series of 1-on-1 meetings or workshops were held with engaged parties at vario
 
 ### C.6 Public Survey Feedback
 
-The respondents to the survey cycled more frequently compared to a nationally representative sample9 (as might be expected based on engagement with and promotion by cycle advocacy groups).
+The respondents to the survey cycled more frequently compared to a nationally representative sample<sup>9</sup> (as might be expected based on engagement with and promotion by cycle advocacy groups).
 
 ![Figure C.1: Cycle Trip Frequency](assets/p117-f01.webp)
 
 The vast majority of respondents agreed that they would like to cycle more than they do now and that the provision of safe, connected and inviting cycle infrastructure would encourage them to do so.
 
-9 As capture via market research, see Appendix D
+<sup>9</sup> As capture via market research, see Appendix D
 
 ![Figure C.2 : Desire to Cycle More and the NCN Plan Vision](assets/p118-f01.webp)
 
@@ -1081,7 +1081,7 @@ both accessibility and the implementation of the NCN Plan. These categories are 
 
 ![Figure C.10 : Implementation Sub-Categories](assets/p123-f01.webp)
 
-## **C.7** **Feedback on Proposed Corridors**
+## C.7 Feedback on Proposed Corridors
 
 Feedback received from the public consultation was analysed, as summarised below, and taken into consideration before a review and finalisation of the NCN.
 
@@ -1098,97 +1098,73 @@ Table C.2: Proposed Changes on the NCN from Public Consultation
 | 3 | NA | Bandon to Bantry | 15 | Incorporates proposed greenway along existing abandoned railway to attract tourists and provide commuting option in West Cork | Proposed greenway assessed and advanced separately to NCN. Proposed greenway does not connect with any towns >5k population – and thus does not meet the core NCN requirement - no adjustment required to proposed NCN. |  |
 | 4 | NA | Carlow to Enniscorthy | 10 | Connects Bunclody and 60,000 residents along this coast to midlands corridor with the NCN, will encourage both tourism and daily commuting trips along the route | Bunclody population < 2k (2016 census), no other towns > 1k along proposed route – no adjustment required to proposed NCN. |  |
 | 5 | NA | Cahir to Cashel | 7 | Inclusion of a proposed greenway will provide a connection between tourist areas and will connect Cashel, a town of over 4,000 people | Proposed greenway assessed and advanced separately to NCN. Cashel <5k population (2016 census) and tourist destinations determined to not be NCN nodes in and of themselves – no adjustment required to proposed NCN. |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 | 6 | 12A | Galway to Castlebar | 6 | Cycle paths along this corridor without existing cycle infrastructure will encourage a modal shift for commuters in towns surrounding Galway with this alternate corridor option. | NCN Corridor 12B performed better than 12A in Corridor Assessment, especially regarding connecting settlements, schools and sports facilities – no adjustment required to proposed NCN. | Galway Cycling Campaign |
 | 7 | NA | Westport to Leenane | 5 | Attractive for leisure cyclists, can make use of existing infrastructure to provide coastal access | Leenane population <1k (2016 census), tourist offering better suited to potential greenway network – no adjustment required to proposed NCN. | Galway Cycling Campaign |
 | 8 | NA | Rosslare to Waterford | 4 | Redesignating the current railway into a greenway by removing the rail infrastructure would provide a more direct connection through the southern areas of County Wexford. Opposition to the removal of the railway was also voiced. | Potential use of existing rail corridor pending Irish Rail strategic review – no adjustment required to proposed NCN. |  |
 | 9 | NA | Naas to Carlow | 4 | NCN cycleway through this corridor would connect smaller towns (like Brannockstown and Grangecon) with insufficient public transport access to larger population centres. | Both towns listed <1k population (2016 census) – no adjustment required to proposed NCN. |  |
 | 10 | NA | Clonmel to Thurles | 3 | Existing railways can be repurposed into a tourist connection between large population centres in County Tipperary through underserved midlands region. | NCN connects secondary nodes to primary nodes (or to secondary nodes if that is the most appropriate link to the primary node). Suggested link | Tipperary County Council |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | better suited to county cycle network – no adjustment required to proposed NCN. |  |
 | 11 | NA | Belleek, Rossnowlagh and Bundoran with Ballyshannon | 3 | Proposed cycleways to connect County Donegal to Northern Ireland via local amenities to increase tourist and leisure activity in the region that aligns with NI Strategic Greenways proposal. | NI Strategic Greenway will be integrated with the NCN – Sligo-Donegal corridor could be adjusted in future based on progress of suggested greenway; no adjustment required to proposed NCN at present. |  |
 | 12 | NA | Great Western Greenway | 2 | Inclusion of the Great Western Greenway will increase access to western parts of the country for tourists and residents alike, emphasising Irelands focus on environmental sustainability. | Great Western Greenway already established and functioning successfully. No settlement >5k (2016 census) west of Westport along the greenway – no adjustment required to proposed NCN. |  |
 | 13 | NA | Buncrana to Inishowen | 2 | Incorporation of this proposed greenway would increase access to beginning of Wild Atlantic Way cycle route in an area underserved by public transport. | Proposed greenway provides connection, no settlement >5k (2016 census) north of Buncrana – no adjustment required to proposed NCN. |  |
 | 14 | NA | Tralee to Dingle | 2 | Current cycleway development lacks segregation and is therefore unsafe for cyclists. | Tourist destination better suited to greenway solution – no adjustment required to proposed NCN. |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 | 15 | NA | Athenry to Loughrea | 2 | Existing railway corridor between these two population centres can be leveraged to create this connection for leisure and commuting trips. The proposed route would travel north from Loughrea on the existing rail corridor and then west to Athenry. | Minor refinement required to Galway-Athlone corridor to include Athenry. |  |
 | 16 | NA | Middleton to Whitegate | 2 | Cycleway along the harbour would connect various existing cycleways, increasing accessibility in County Cork for tourist and leisure cyclists. | Tourist destination better suited to greenway solution – no adjustment required to proposed NCN. |  |
 | 17 | NA | Dublin to Blessington | 2 | Increases access to iconic cycle route, Wicklow Way, allowing for tourists and commuters a comfortable journey along a corridor currently without segregated cycleways. | Blessington-Naas corridor included in proposed NCN which then connects onto Dublin. Direct Dublin-Blessington connection via Dodder Greenway included in proposed GDA network – no adjustment required to proposed NCN. |  |
 | 18 | 56A | Tullamore to Portaloise | 2 | Proposed revision to provide more direct link between Portlaoise and Tullamore via Mountmellick increasing connectivity between rural regions and providing commuter access to cyclists in Mountmellick | NCN corridor 56B incorporates secondary nodes of Portarlington town and train station so is preferred route – no adjustment to proposed NCN. |  |
 | 19 | NA | Trim to Kilcock | 2 | Proposed revision to provide more direct link between Trim and Kilcock adding cycle infrastructure onto an | Trim connected to Royal Canal Greenway via Ballynakill. Proposed GDA network |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | already heavily used cycle corridor and increasing access to the Royal Canal Greenway in Kilcock. | provides link from Trim to Kilcock – no adjustment required to proposed NCN. |  |
 | 20 | NA | Farranfore to Caherciveen | 2 | Farranfore, a transportation hub, lacks connection to growing midsized towns in County Kerry. | Proposed greenway covers rural connection – no adjustment required to proposed NCN. |  |
 | 21 | NA | Galway to Spiddal | 2 | No details provided; suggested expansion of network. | No settlement >5k (2016 census), better suited to county cycle network – no adjustment required to proposed NCN. | Galway Cycling Campaign |
 | 22 | NA | Wexford to New Ross | 2 | Suggested as a contingency route for County Wexford if other routes are not feasible. Proposed to run alongside the N25. | Proposed Wexford-New Ross corridor aligns with other regional corridors and reduces potential parallel / duplicate sections – no adjustment required to proposed NCN. | Wexford Bicycle User Group, Cyclist.ie |
 | 23 | NA | Navan to Clonee | 2 | Proposed additional corridor connecting Navan more directly with Dublin via Clonee (rather than via Swords). No details provided; suggested expansion of network. | Proposed GDA cycle network provides suggested link – no adjustment required to proposed NCN. | Meath County Council, Navan Cycling Initiative |
 | 24 | NA | Carrickmacross to Longford | 1 | Network south of border deemed to be light, suggestion of increasing density by connecting Carrickmacross to Longford. | Additional East / West route would connect Bailieborough (2.7k) and Ballyjamesduff (2.7k). Very long connection of secondary node to nonadjacent primary node – no |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | adjustment required to proposed NCN. |  |
 | 25 | NA | Ballybofey to Glenties | 1 | Access to central County Donegal can be increased by developing cycle path along this corridor's abandoned railway. | No settlements > 1k (2016 census) connected – no adjustment required to proposed NCN. |  |
 | 26 | 85A | Longford to Cavan | 1 | Proposed revision to provide more direct link between Longford and Cavan by choosing this alternative corridor option, providing access to inland rural towns. | While NCN corridor 85A is the most direct connection between the two nodes, it performed the poorest amongst the three options – no adjustment required to proposed NCN. |  |
 | 27 | NA | Boyle to Ballaghaderreen | 1 | No details provided; suggested expansion of network. | Boyle is included on the Longford-Sligo corridor. Ballaghaderreen is settlement of approximately 2k (2016 census) with no other settlements > 1k between it and Boyle – no adjustment required to proposed NCN. |  |
 | 28 | NA | Waterford to Kerry via Mallow and Fermoy | 1 | No details provided; suggested expansion of network to include a planned greenway and extension west from Mallow. | Proposed greenway connects Dungarven to Mallow (via Fermoy). All suggested connections are between secondary nodes. No primary node included – no adjustment required to proposed NCN. |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 | 29 | NA | Carnew to Gorey | 1 | Provide safe cycle access to busy commuter corridor. | Carnew town of approximately 1k (2016 census), connection to Gorey better aligned to county network – no adjustment required to proposed NCN. |  |
 | 30 | 50A | Enniscorthy to Wexford | 1 | Route option A on this corridor can use the existing Macmine rail line and wide shoulders on N11 for fully segregated cycleway. | NCN corridor 50A scored well in the Options Assessment, but corridor 50B aligns with other corridors and reduces potential parallel / duplicate sections – no adjustment required to proposed NCN. | Wexford Bicycle User Group |
 | 31 | NA | Roscrea to Birr | 1 | Connection between the heritage site of Birr and Roscrea would facilitate active transport and access to larger cities for residents along this corridor. | Birr settlement of approximately 4.4k (2016 census), Roscrea included on NCN as a secondary node. Connection within 20km trip distance, but better aligned to county network – no adjustment required to proposed NCN. |  |
 | 32 | 83B | Drogheda to Dundalk | 1 | No details provided; suggested revision of network to alternative corridor option. | NCN corridor 83B performed well in the Options Assessment, but the selected corridor 83C aligns with a GDA cycle network proposed coastal greenway project – no adjustment required to proposed NCN. |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 | 33 | 73B | Dublin to Naas | 1 | Existing roadway in poor condition resulting in cycle tire punctures. | NCN corridor 73B performed well in the Options Assessment, but the selected corridor 73B aligns with the planned Grand Canal Greenway project. A parallel corridor via the Dodder Greenway is included in proposed GDA network – no adjustment required to proposed NCN. |  |
 | 34 | NA | Wicklow to Rathdrum | 1 | Cycleways along this corridor would increase interconnectivity between NCN and regional rail network through connection with Rathdrum train station on Connolly-Rosslare line. | Rathdrum settlement of approximately 1.6k (2016 census), Wicklow included on NCN as a secondary node. Connection within 20km trip distance, but better aligned to county network – no adjustment required to proposed NCN. |  |
 | 35 | NA | Wicklow to Roundwood | 1 | Connections within Wicklow can increase cycle accessibility for tourists to various attractions. | Roundwood settlement of <1k (2016 census), Wicklow included on NCN as a secondary node. Connection within 20km trip distance, but better aligned to county network – no adjustment required to proposed NCN. |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 | 36 | NA | Wicklow to Laragh | 1 | Connections within Wicklow can increase cycle accessibility for tourists to various attractions. | Laragh settlement of <1k (2016 census), Wicklow\nincluded on NCN as a secondary node. Connection within 20km trip distance, but better aligned to county network – no adjustment required to proposed NCN. |  |
 | 37 | 13A | Castlebar to Longford | 1 | Existing railway corridor can be leveraged to include Swinford into the NCN by choosing this alternative corridor option. | NCN corridor 13B scored better than 13A in the Options Assessment, particularly regarding settlements. It also aligns better with other proposed corridors reducing duplicate infrastructure – no adjustment required to proposed NCN. |  |
 | 38 | NA | Integration with Liffey Tolka Project | 1 | Incorporation of these planned cycleways along Dublin Port will create more widespread access to the larger NCN network for cyclists in this area of the city and vice versa. | Dublin Port included as secondary node on NCN. Integration with planned Tolka Project could be included as part of Connolly-Dublin Port corridor, but NCN would not incorporate entire route of proposed Liffey Tolka Project. | Dublin Port Company |
 
 ## Appendix D
 
-## **Market Research Findings**
+## Market Research Findings
 
 ### Findings and Insights from Response to Nationally Representative Survey
 
 | Question / Theme | Findings | Insights |
 | --- | --- | --- |
-| Who Cycles? |  Those who cycle more are generally more confident cyclists  Those aged 55+ are over-represented in non cyclists and those aged 35-44 are over represented in Enthusiastic Cyclists  Female representation decreases with trip frequency ABC1 socio-economic group10 is over  represented in Enthusiastic Cyclists  Those living in larger settlements tend to cycle more frequently  E-cycle ownership increases with frequency of trips, although Enthusiastic Cyclists are less likely than Daily Cyclists to own e-cycle (38% compared to 43%)  E-cycle owners tend to cycle more frequently, than non-motorised cycle owners  While the vast majority of respondents would like to cycle more (80%), desire to cycle aligns more with current cycling confidence level |  There is a large cohort of the population currently not cycling who want to cycle (approximately 20% of the general population)  The more confident a person is on a cycle, the more they want to cycle and the more frequently they cycle – increasing general cycling confidence should increase both the number of active cyclists and cycle trips  Campaigns to increase cycling may need to target differing needs of segments; women, those aged 55+ and more rural residents are all less likely to cycle |
+| Who Cycles? |  Those who cycle more are generally more confident cyclists  Those aged 55+ are over-represented in non cyclists and those aged 35-44 are over represented in Enthusiastic Cyclists  Female representation decreases with trip frequency ABC1 socio-economic group<sup>10</sup> is over  represented in Enthusiastic Cyclists  Those living in larger settlements tend to cycle more frequently  E-cycle ownership increases with frequency of trips, although Enthusiastic Cyclists are less likely than Daily Cyclists to own e-cycle (38% compared to 43%)  E-cycle owners tend to cycle more frequently, than non-motorised cycle owners  While the vast majority of respondents would like to cycle more (80%), desire to cycle aligns more with current cycling confidence level |  There is a large cohort of the population currently not cycling who want to cycle (approximately 20% of the general population)  The more confident a person is on a cycle, the more they want to cycle and the more frequently they cycle – increasing general cycling confidence should increase both the number of active cyclists and cycle trips  Campaigns to increase cycling may need to target differing needs of segments; women, those aged 55+ and more rural residents are all less likely to cycle |
 | Where do they Cycle? |  While lower in rural areas, the majority of people own or have access to a cycle  Large town and small town residents show the highest desire to own / access a cycle  Respondents less likely to commute by cycle than take a trip by cycle for visiting, recreation or exercise  Most cyclists make trips of <5km, except for recreational (non-family) and exercise trips which are on average longer (54% and 53% respectively)  E-cycles increase the percentage of cyclists making 5-20km commuting trips, but not those making >20km trips. |  Cycle access / ownership programs might be beneficially targeted at rural and small town residents  More people cycle for recreational purposes than commuting purposes, although commuting trips may represent a large proportion of total trips  Longer distance trips (>10km) should cater more towards recreational and exercise use / preferences  Significant increase in >20km commutes potentially limited with increased adoption of e cycles |
 | Infrastructure Preferences |  Safety is the top factor influencing a person's decision to make a trip by cycle  Enthusiastic Cyclists rank safety and security lower, but adjacent traffic volume and speed higher than other groups as well as the need to transport people / items  Women rank safety and security higher than men, but this decreases with age – "None of |  Even those with no confidence cycling in general feel some level of confidence, on average, on a greenway or cycleway  Providing safe segregated cycle infrastructure should increase general cycling confidence and be the |
 
-10 CSO classification to represent 'Professional workers'
+<sup>10</sup> CSO classification to represent 'Professional workers'
 
 | Question / Theme | Findings | Insights |
 | --- | --- | --- |
-|  | the above" is top ranked in 55+ age group11 Men consistently rank safety and security as top factor, but similar to women "None of the above" also increases with age.  Segregated cycle infrastructure (greenways and cycle tracks) is preferred for >60% of respondents across all trip types. Regional / local roads and grey ways score highest for exercise use (7%).  The more frequently you cycle, the more confident a cyclist you are  Cycling confidence is impacted by infrastructure; average confidence on greenways and cycle tracks increases even for those with no confidence  Women are less confident cyclists than men across all age groups and appear to lose confidence with age | preferred option for most cyclists across all trip types  Safety should be the top priority for infrastructure design  Ingrained behaviour / preferences may limit change to cycling behaviour in older age groups |
+|  | the above" is top ranked in 55+ age group<sup>11</sup> Men consistently rank safety and security as top factor, but similar to women "None of the above" also increases with age.  Segregated cycle infrastructure (greenways and cycle tracks) is preferred for >60% of respondents across all trip types. Regional / local roads and grey ways score highest for exercise use (7%).  The more frequently you cycle, the more confident a cyclist you are  Cycling confidence is impacted by infrastructure; average confidence on greenways and cycle tracks increases even for those with no confidence  Women are less confident cyclists than men across all age groups and appear to lose confidence with age | preferred option for most cyclists across all trip types  Safety should be the top priority for infrastructure design  Ingrained behaviour / preferences may limit change to cycling behaviour in older age groups |
 | Route Preferences |  Most people are willing to divert commuting trips for segregated cycle infrastructure  Preference between using a regional road or national road (with cycle lane) is not clear cut, with exception of Enthusiastic Cyclists who strongly prefer using a regional road  More direct long-distance trips are slightly preferred in general (44% compared to 37%), with the exception of Enthusiastic Cyclists who have a strong preference for longer greenway routes (48% compared to (28%)  There is general agreement that pedestrians should share space with cyclists on greenways (53% agree, 27% disagree) |  Cyclists will take a longer route to use safer infrastructure  Enthusiastic Cyclists have preferences distinct to other cyclist segments, but are a small proportion of cyclists overall  Greenways should continue to facilitate both pedestrians and cyclists |
 
-11 The response options to the question "What factors influence your decision to make a trip by cycle?" were: i) Safety and Security, ii) Need to transport other people or items, iii) Bicycle parking at destination, iv) Landscape/ scenery, v) Adjacent traffic speed, vi) Adjacent traffic volume, vii) Gradient, viii) Number of junctions, ix) Other (option to specify), and x) None of the above.
+<sup>11</sup> The response options to the question "What factors influence your decision to make a trip by cycle?" were: i) Safety and Security, ii) Need to transport other people or items, iii) Bicycle parking at destination, iv) Landscape/ scenery, v) Adjacent traffic speed, vi) Adjacent traffic volume, vii) Gradient, viii) Number of junctions, ix) Other (option to specify), and x) None of the above.
 
 ## Appendix E
 
-## **Corridor Assessment**
+## Corridor Assessment
 
 This Appendix outlines the Assessment Framework developed to determine the best performing Corridor, where multiple Corridor Options between two nodes had been identified.
 
 It also includes a series of tables presenting the assessment of the corridor options considered for the NCN and a summary of the preferred corridor options.
 
-## **E.1** **Approach**
+## E.1 Approach
 
 Where multiple options for NCN Corridors had been identified, the performance of each option was determined by consideration against a range of assessment criteria as described below. The assessment of Corridor Options against these criteria was informed by a series of specific data sets.
 
@@ -1205,15 +1181,12 @@ Where multiple options for NCN Corridors had been identified, the performance of
 | number of users. Future-proof cycle route capacity, taking account of population growth and additional demand from modal shift. | Integration with Tourist Attractions | Fáilte Ireland database of tourist attractions with visitor numbers <200k total visitors in 2019. |
 | Scenery and Route Attractiveness | ESRI Basemap |
 | Connect to strategic destinations outside of urban areas as appropriate (including centres of education, centres of employment, and leisure destinations). |  |  |
-
-| NCN Plan Objectives | NCN Assessment Criteria | Data Set |
-| --- | --- | --- |
 | Enhance local environments and biodiversity where possible (e.g., pollinator plans, green corridors). Support the development of cycling and walking culture in Ireland. | Impact on sensitive areas | Database of Special Protection Areas, Special Areas of Conservations and Proposed National Heritage Areas / National Heritage Areas and architectural conservation areas – Developed by AECOM. |
 | Connect to strategic destinations outside of urban areas (including | Social Inclusion | Pobal deprivation index - Developed by AECOM |
 | transport hubs and tourist destinations), as appropriate. | Integration with Smaller Settlements | Database of smaller settlements between the 1,000 and 5,000 population (Other Nodes) |
 |  | Gradient | ESRI Contour Maps |
 
-### **E.2** **Assessment Methodology**
+### E.2 Assessment Methodology
 
 Geospatial analysis of multiple datasets was central to the assessment of options. ArcGIS was used extensively to undertake the assessment of corridor options. A 2km buffer was applied from the centre line of indicative routes to give a 4km assessment zone along each of the NCN Corridors. Within these 4km corridors key assessment criteria as describe above were calculated to inform a multi criteria analysis of options.
 
@@ -1229,15 +1202,15 @@ The existing level of commuting demand was estimated for each Corridor Option ba
 
 ### Leisure Trips
 
-To assess how each Corridor Option promotes the use of active modes for leisure trips a database of leisure locations was compiled, containing the location of sporting clubs, off-road cycle trails and other leisure facilities. Corridor Options were then buffered12 in ArcGIS and intersected with leisure facility locations. The number of locations within the Corridor buffer was counted and compared across Corridor Options to highlight the best performing Option.
+To assess how each Corridor Option promotes the use of active modes for leisure trips a database of leisure locations was compiled, containing the location of sporting clubs, off-road cycle trails and other leisure facilities. Corridor Options were then buffered<sup>12</sup> in ArcGIS and intersected with leisure facility locations. The number of locations within the Corridor buffer was counted and compared across Corridor Options to highlight the best performing Option.
 
 ### School Trips
 
-A database of all primary and secondary school locations in the country was compiled and plotted in ArcGIS. Corridor Options were then buffered13 in ArcGIS either side of the Option and intersected with the location of schools. The number of schools within the Corridor Option buffer was counted and compared across Corridor Options to highlight the best performing Option.
+A database of all primary and secondary school locations in the country was compiled and plotted in ArcGIS. Corridor Options were then buffered<sup>13</sup> in ArcGIS either side of the Option and intersected with the location of schools. The number of schools within the Corridor Option buffer was counted and compared across Corridor Options to highlight the best performing Option.
 
-12 2km buffer is applied in all areas
+<sup>12</sup> 2km buffer is applied in all areas
 
-13 2km buffer is applied in all areas
+<sup>13</sup> 2km buffer is applied in all areas
 
 ### Safety
 
@@ -1305,7 +1278,7 @@ In developing Corridor Options emphasis was placed on making connections with ex
 
 Severe gradients have a negative impact on the likelihood of people switching to cycling. This element informed the scoring and ranking of Corridors in terms of their demand. Options were ranked based on their route through contour maps with the route with the least amount of gradient change being more favourable.
 
-## **E.3** **Scoring System**
+## E.3 Scoring System
 
 A 5-point Likert scale was used to analyse the different corridor options. The highest rank given showing major advantages compared to the other option(s) and the lowest rank given showing major disadvantages compared to other option(s). This is outlined below. The scores were assigned manually based on a review of the output from the GIS analysis of each option.
 
@@ -1316,7 +1289,7 @@ A 5-point Likert scale was used to analyse the different corridor options. The h
 | Minor disadvantages over other option(s) | -1 |
 | Major disadvantages over other option(s) | -2 |
 
-## **E.4** **Assessment Summary**
+## E.4 Assessment Summary
 
 Following the analysis and options assessment outlined in the method above, the preferred corridor options are listed below. Full details of the assessment for each corridor are provided in Section E.5.
 
@@ -1345,7 +1318,7 @@ Following the analysis and options assessment outlined in the method above, the 
 | Enniscorthy to Waterford | 47 | B | Newry to Dundalk | 90 | B |
 | Enniscorthy to Wexford | 50 | B |  |  |  |
 
-## **E.5** **Assessment Details**
+## E.5 Assessment Details
 
 Options assessments are detailed here. Specifically, the options were assessed based on estimated demand, safety, integration with existing and planned cycle infrastructure, environmental impacts, social inclusion, and connectivity to smaller settlements, transport modes and tourist attractions.
 
@@ -2524,7 +2497,7 @@ Option B is the preferred option due to its existing alignments, scenery and rou
 
 ## Appendix F
 
-## **SEA Screening Report**
+## SEA Screening Report
 
 ![](assets/p180-f01.webp)
 
@@ -2533,15 +2506,12 @@ Option B is the preferred option due to its existing alignments, scenery and rou
 | Prepared by | Checked by | Verified by | Approved by |
 | --- | --- | --- | --- |
 | Nick Chisholm-Batten Associate Director | Alastair Peattie Associate Director | Ben Green Associate Director | Ben Green Associate Director |
-|  |  |  |  |
 
 ### Revision History
 
 | Revision | Revision date | Details | Authorized | Name | Position |
 | --- | --- | --- | --- | --- | --- |
 | V2.0 | th November 12 2021 | Draft for client comment | th November 12 2021 | Nick Chisholm Batten | Associate Director |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
 
 ### Prepared for:
 
@@ -2557,7 +2527,7 @@ T: +353 1 238 3100 aecom.com
 
 This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use of our client (the "Client") in accordance with generally accepted consultancy principles, the budget for fees and the terms of reference agreed between AECOM and the Client. Any information provided by third parties and referred to herein has not been checked or verified by AECOM, unless otherwise expressly stated in the document. No third party may rely upon this document without the prior and express written agreement of AECOM.
 
-### **Table of Contents**
+### Table of Contents
 
 | 1. | Introduction1 |  |
 | --- | --- | --- |
@@ -2577,40 +2547,40 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
 |  | Setting the framework for plans and projects 8 |  |
 |  | Conclusions 9 |  |
 
-*This* *page* *is* *intentionally* *blank.*
+*This page is intentionally blank.*
 
-## **1.** **Introduction**
+## 1. Introduction
 
-## **Purpose of this SEA** **Screening Report**
+## Purpose of this SEA Screening Report
 
 - 1.1 This Strategic Environmental Assessment (SEA) Screening Report has been prepared in relation to the National Cycle Network Plan by AECOM.
 - 1.2 The purpose of the Screening Report is to set out a screening opinion with regards to whether a full SEA process is required to accompany the development of the National Cycle Network Plan. The screening opinion is to be presented to the statutory consultation bodies for SEA, the Environmental Protection Agency (EPA) and the Minister for the Environment, Climate and Communications for their comment.
 
-## **Strategic Environmental Assessment** **and screening**
+## Strategic Environmental Assessment and screening
 
 - 1.3 Directive 2001/42/EC 'The SEA Directive' requires certain plans and programmes to undergo a SEA process. An SEA is the formal, systematic evaluation of the likely significant environmental effects of implementing a plan or programme, or variation to a plan or programme before a decision is made to adopt it.
 - 1.4 The requirement for SEA in Ireland was introduced by European Communities (Environmental Assessment of Certain Plans and Programmes) Regulations 2004 (S.I. 435 of 2004) and The Planning and Development Strategic Environmental Assessment (SEA) Regulations 2004 (S.I. 436 of 2004). These Regulations have since been amended by the European Communities (Environmental Assessment of Certain Plans and Programmes) (Amendment) Regulations 2011 (S.I. No. 200 of 2011) and the Planning and Development (SEA) (Amendment) Regulations 2011 (S.I. No. 201 of 2011). These transposed the SEA Directive into Irish law.
 - 1.5 Section 9 (4) of SI No. 435/2004 requires the screening of individual plans or programmes, based on the criteria in Schedule 1 of the SEA Regulations, which will support a determination as to whether or not significant effects on the environment would be likely to arise.
 
-## **Structure of this SEA Screening Report**
+## Structure of this SEA Screening Report
 
 - 1.6 This Screening Report provides a screening opinion as to whether the National Cycle Network Plan is likely to lead to significant environment effects, and as such requires an SEA process. In this context it presents the following:
   - Details and context of the National Cycle Network Plan, including its scope and likely content, its relationship with national, regional and local plans and strategies and the key environmental constraints in the vicinity of the areas affected by the National Cycle Network Plan (**Chapter 2**)
   - A discussion of the potential significant environmental effects of the National Cycle Network Plan and their significance (**Chapter 3**); and
   - A summary of the screening opinion (**Chapter 4**).
 
-## **2.** **Overview of the National Cycle** **Network** **Plan**
+## 2. Overview of the National Cycle Network Plan
 
-## **The National Cycle Network Plan**
+## The National Cycle Network Plan
 
 - 2.1 Transport Infrastructure Ireland (TII) are currently working with key stakeholders to prepare a new National Cycle Network (NCN) Plan. This will map existing cycling infrastructure and identify gaps where future investment could be focused in order to establish a comprehensive and connected cycling network around Ireland.
 - 2.2 The NCN Plan will focus on the inter-urban network with a priority on connectivity between urban areas of 5,000+ population, as well as to strategic destinations outside of urban areas (including transport hubs, centres of education, centres of employment, leisure destinations, and tourist destinations). It will aim to maximise the number of users and encourage modal shift. Where possible, the network will also optimise the potential for daily activities via active travel (e.g. school and work commutes) and integrate with existing and proposed active travel infrastructure.
 - 2.3 The plan continues the previous work of TII's National Cycle Network Scoping Study (2010) which proposed a high-level route corridor connecting urban centres of 10,000+ population. It also aligns with the ongoing work of the National Transport Authority (NTA) in developing urban cycle networks in areas of 5,000+ population. As such, the NCN Plan aims to compliment the various active travel infrastructure projects currently under development, and in planning, by providing a core spine that other networks and routes can connect to and expand upon.
 - 2.4 The vision for the NCN Plan is as follows:
 
-*Develop a safe, connected, and inviting cycle network between urban areas and key*  *destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce*  *the carbon impact of transport and promote a healthy and inclusive society.*
+*Develop a safe, connected, and inviting cycle network between urban areas and key destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce the carbon impact of transport and promote a healthy and inclusive society.*
 
-## **Scope** **/** **geographical coverage of the NCN Plan**
+## Scope / geographical coverage of the NCN Plan
 
 - 2.5 The NCN Plan will set out a proposed national cycle network connecting settlements with 5,000 inhabitants or more along identified corridors (**Figure 2.1**). It will also seek to connect key strategic destinations, (e.g. top tourist attractions, transport hubs, centres of education, centres of employment and others).
 - 2.6 The likely corridors identified through the NCN Plan will mainly cover non-urban areas. This is given urban cycle networks are being covered by work currently being undertaken by the NTA.
@@ -2618,7 +2588,7 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
 
 ![Figure 2.1: Settlements of over 5,000 inhabitants in the Republic of Ireland](assets/p186-f01.webp)
 
-## **Wider policy framework associated with the NCN** **Plan**
+## Wider policy framework associated with the NCN Plan
 
 - 2.8 The National Development Plan 2021-2030 highlights that the NCN Plan will provide a framework for a comprehensive and connecting cycling network and serve to inform future planning and project delivery decisions in relation to walking and cycling infrastructure. In this respect the National Development Plan highlights that it will be a valuable resource in relation to active travel connectivity around Ireland.
 - 2.9 The NCN Plan is also being prepared in close conjunction with the NTA's various initiatives on local cycle networks and in association with the provisions of the following:
@@ -2631,14 +2601,14 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
   - Public Spending Code (PSC).
 - 2.10 The NCN Plan is not specifically required by legislative, regulatory or administrative provisions. It is however being progressed as a key component of the development of a National Cycle Network in Ireland.
 
-## **Key environmental constraints potentially affected** **by the NCN Plan**
+## Key environmental constraints potentially affected by the NCN Plan
 
 - 2.11 As highlighted above, the NCN Plan will focus on key inter-urban routes. Whilst still to be determined, the corridors to be identified have the potential to pass through or close to key environmental designations in Ireland, focus on sensitive locations such as disused railway lines and canal corridors, and affect key habitats such as bogs or heathlands.
 - 2.12 The designations with the potential to be affected include: National Parks; Special Areas of Conservation, Special Protection Areas and Ramsar sites; and Natural Heritage Areas. They also have the potential to affect features recorded on the Site and Monuments Record and National Inventory of Architectural Heritage.
 
-## **3.** **Screening determination**
+## 3. Screening determination
 
-## **Screening criteria**
+## Screening criteria
 
 - 3.1 Schedule 1 of S.I. No. 435/2004 European Communities (Environmental Assessment of Certain Plans and Programmes) Regulations 2004 (as amended) sets out the criteria for determining the likely significant effects of implementing the plan on the environment. The criteria are based on those set out in Annex II of the SEA Directive.
 - 3.2 These criteria are as follows:
@@ -2661,13 +2631,13 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
     - the effects on areas or landscapes which have a recognised national, European Union or international protection status.
 - 3.3 The following section of this Screening Report therefore assesses the proposed NCN Plan against the criteria set out above.
 
-## **Screening assessment**
+## Screening assessment
 
 3.4 **Table 3.1** and **Table 3.2** below presents the screening assessment using the criteria for determining the likely significance of effects as set out in the Annex II of the SEA Directive and Schedule 1 of the SEA Regulations.
 
-**Table 3.1: Screening assessment relating to Schedule 1 (1)** **of the SEA Regulations**
+**Table 3.1: Screening assessment relating to Schedule 1 (1) of the SEA Regulations**
 
-**The characteristics of the plan, having due regard, in particular,** **to the following criteria**
+**The characteristics of the plan, having due regard, in particular, to the following criteria**
 
 |  |  |
 | --- | --- |
@@ -2680,7 +2650,7 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
 
 **Table 3.2: Screening assessment relating to Schedule 1 (2) of the SEA Regulations**
 
-### **Characteristics of the effects and of the area likely to be affected, having regard, in** **particular, to**
+### Characteristics of the effects and of the area likely to be affected, having regard, in particular, to
 
 | Criteria | Screening assessment |
 | --- | --- |
@@ -2696,30 +2666,30 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
 | The effects on areas or landscapes which have a recognised national, European Union or international protection status. | Heritage Areas. These corridors are also likely to be in locations in proximity to features recorded on the Site and Monuments Record and National Inventory of Architectural Heritage. Whilst the NCN Plan has the potential to take forward corridors within areas of significant environmental sensitivity, the plan will not propose specific schemes within these corridors. However, within these corridors, the plan will set |
 |  | the framework for plans and projects which have the potential to have significant environment effects. These could include short, medium and long-term effects, direct and indirect effects, and cumulative effects. |
 
-## **4.** **Summary and conclusions**
+## 4. Summary and conclusions
 
 4.1 The NCN Plan has been screened against the criteria set out in the SEA Directive and implementing SEA Regulations. The below summary discusses the two overarching considerations on whether the NCN Plan should be screened in as requiring a full SEA process.
 
-## **Legislative, regulatory or administrative provisions**
+## Legislative, regulatory or administrative provisions
 
 - 4.2 Article 2 of the SEA Directive and Schedule 2 2.(3) of S.I. No 435/2004 suggests that SEA may only be required for plans and programmes which are required by "legislative, regulatory or administrative provisions".
-- 4.3 Whilst the NCN Plan is not specifically required by legislative, regulatory or administrative provisions, case law in Ireland suggests that this is not a reason to screen out the plan for SEA. In this respect European Commission guidance1 on the issue suggests that, relating to nonmandatory plans and programmes:
-  - *"Where there is any doubt, the distinction between plans* *and programmes and other measures*  *should be drawn by referring to the specific objective laid down in Article 1 of the SEAD [SEA*  *Directive], namely that plans and programmes which are likely to have significant effects on the*  *environment are subject to an* *environmental assessment."*
+- 4.3 Whilst the NCN Plan is not specifically required by legislative, regulatory or administrative provisions, case law in Ireland suggests that this is not a reason to screen out the plan for SEA. In this respect European Commission guidance<sup>1</sup> on the issue suggests that, relating to nonmandatory plans and programmes:
+  - *"Where there is any doubt, the distinction between plans and programmes and other measures should be drawn by referring to the specific objective laid down in Article 1 of the SEAD [SEA Directive], namely that plans and programmes which are likely to have significant effects on the environment are subject to an environmental assessment."*
 - 4.4 In light of these considerations, the NCN Plan should not be screened out for SEA due to it not being a mandatory plan required by legislative, regulatory or administrative provisions.
 
-## **Setting the framework** **for plans and projects**
+## Setting the framework for plans and projects
 
-- 4.5 Schedule 2 2.(9) of SI No 435/2004 highlights that an SEA "*shall be carried out for all plans and*  *programmes…which are prepared for agriculture, forestry, fisheries, energy, industry, transport,*  *waste management, water management, telecommunications and tourism, and which set the*  *framework for future development consent of projects listed in Annexes I and II to the*  *Environmental Impact Assessment Directive*".
+- 4.5 Schedule 2 2.(9) of SI No 435/2004 highlights that an SEA "*shall be carried out for all plans and programmes…which are prepared for agriculture, forestry, fisheries, energy, industry, transport, waste management, water management, telecommunications and tourism, and which set the framework for future development consent of projects listed in Annexes I and II to the Environmental Impact Assessment Directive*".
 - 4.6 A key consideration is therefore whether the NCN Plan sets the framework for projects which require Environmental Impact Assessment.
 - 4.7 In this regard the NCN Plan will identify, at a strategic-level, key corridors for interventions. Detailed proposals for these corridors will then be implemented through subsequent plans and projects. In terms of whether these projects are likely to require EIA, this depends on whether they meet the criteria set out by provisions relating to the classes set out in Annex I or II of the EIA Directive, specifically in Schedule 5, Part 2 of the Planning and Development Regulations 2001, as amended.
 - 4.8 Whilst cycling infrastructure is not specifically highlighted in Schedule 5, Part 2, there is some potential for projects which subsequently come forward within the identified corridors to require EIA. As such, the determination of whether such projects would require an EIA is dependent on the outcome of EIA screening on these projects.
 - 4.9 The NCN Plan may also set the framework for plans which cover smaller elements of the National Cycle Network. Whilst these would not be plans deemed as mandatory under legislative, regulatory or administrative provisions, these plans could potentially include proposals which have the potential to have significant effects on the environment. These plans may therefore themselves require SEA.
 
-1 European Commission 2017 REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT under Article 12(3) of Directive 2001/42/EC on the assessment of the effects of certain plans and programmes on the environment https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52017DC0234&from=EN
+<sup>1</sup> European Commission 2017 REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT under Article 12(3) of Directive 2001/42/EC on the assessment of the effects of certain plans and programmes on the environment https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52017DC0234&from=EN
 
 4.10 In this respect the NCN Plan has the potential to set the framework for plans and projects which have the potential to lead to significant effects on the environment.
 
-## **Conclusions**
+## Conclusions
 
 - 4.11 In conclusion, the NCN Plan will identify, at a national level, key strategic corridors for interventions. It will comprise a proposed national network connecting settlements of over 5,000 inhabitants along identified corridors, including key strategic destinations. Detailed proposals for these corridors will then be taken forward and implemented through subsequent plans and projects.
 - 4.12 Whilst the NCN Plan will itself not propose detailed interventions within the identified corridors, it will influence the location of new strategic active travel infrastructure, particularly outside urban areas. This infrastructure has the potential to take place in locations with significant environmental sensitivity, including in terms of landscape, historic environment and biodiversity designations.

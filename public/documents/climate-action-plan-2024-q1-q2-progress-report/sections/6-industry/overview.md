@@ -1,6 +1,6 @@
 # Industry
 
-## **6** **Industry**
+## 6 Industry
 
 Industrial emissions accounted for 10% of Ireland's total emissions in 2023. Manufacturing combustion and industrial processes are the key emissions sources. Industry emissions are largely affected by cement production in Ireland, which in turn
 
@@ -55,13 +55,13 @@ Enterprise agencies to provide a range of supports to their clients in implement
 
 ![](assets/p025-f03.webp)
 
-### **Industry** **–** **Complete** **CAP23 Legacy Action**
+### Industry – Complete CAP23 Legacy Action
 
 **Did You Know?** Industrial emissions account for c.10% of Ireland's emissions, signalling the important leadership role that manufacturing businesses (e.g. food and beverage, cement, pharmaceutical, and chemicals) must play in reducing national carbon emissions. In June, under Action EN/23/3, the 'Decarbonisation of Industrial Heat Roadmap' was published. It sets out what the operating environment for energy used in manufacturing will look like in the future, helping industry to make clear investment decisions that reduce emissions going forward.
 
-**What's new****?** The Decarbonisation of Industrial Heat Roadmap identifies the key interventions to decarbonise heat-use in manufacturing, including the supports that are available to companies, forthcoming regulations, and the policies underpinning them. At the launch of the roadmap, €300 million in funding was also announced to help further drive the decarbonisation of Ireland's industrial emitters and ensure that they are supported in the transition. The funding will be used by Enterprise Ireland and IDA Ireland to support client companies reduce their emissions between now and 2030 through the Environmental Aid Scheme.
+**What's new?** The Decarbonisation of Industrial Heat Roadmap identifies the key interventions to decarbonise heat-use in manufacturing, including the supports that are available to companies, forthcoming regulations, and the policies underpinning them. At the launch of the roadmap, €300 million in funding was also announced to help further drive the decarbonisation of Ireland's industrial emitters and ensure that they are supported in the transition. The funding will be used by Enterprise Ireland and IDA Ireland to support client companies reduce their emissions between now and 2030 through the Environmental Aid Scheme.
 
-### **Industry -** **Delayed** **CAP24 Action**
+### Industry - Delayed CAP24 Action
 
 **Did You Know?** Under IN/24/8 in CAP24, a commitment was made to develop an implementation plan for the National Hydrogen Strategy which published in July 2023. The implementation plan did not complete by the end of Q2 as agreed, with initial delays in assigning resources cited as the key reason. It is now expected to complete in Q3 2024.
 

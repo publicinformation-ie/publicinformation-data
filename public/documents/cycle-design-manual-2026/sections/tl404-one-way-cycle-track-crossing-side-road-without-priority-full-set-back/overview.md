@@ -20,9 +20,9 @@
 
 ## ROAD MARKINGS (Refer to TSM Chapter 7)
 
-## **KEY DIMENSIONS**
+## KEY DIMENSIONS
 
-## **KEY FEATURES**
+## KEY FEATURES
 
 - 2m typically (refer to width calculator)
 - b by 5% max. gradient of ramp

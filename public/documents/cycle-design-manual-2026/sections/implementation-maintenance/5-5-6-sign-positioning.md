@@ -12,8 +12,8 @@ Details on the design of Cycle Network Signs can be found in Chapter 4 of the Tr
 
 The decision points can be categorised into 3 subcategories:
 
-- **»** **Primary Decision Point** principally located at large crossings, multiple footway systems, and often where there are multiple route options;
-- **»** **Secondary Decision Point** The secondary decision point is principally located along a defined routes where there is often more than one option to continue along the route; and
-- **»** **Tertiary Decision Point** The tertiary decision point is principally located along a route where users need minor guidance.
+- **» Primary Decision Point** principally located at large crossings, multiple footway systems, and often where there are multiple route options;
+- **» Secondary Decision Point** The secondary decision point is principally located along a defined routes where there is often more than one option to continue along the route; and
+- **» Tertiary Decision Point** The tertiary decision point is principally located along a route where users need minor guidance.
 
 ![Figure 5.11: Active Travel Directional Signing in Dun Laoghaire.](assets/p178-f01.webp)

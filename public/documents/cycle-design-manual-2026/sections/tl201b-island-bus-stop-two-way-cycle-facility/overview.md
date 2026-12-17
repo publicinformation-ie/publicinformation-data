@@ -11,15 +11,15 @@
 | Bus stop pole required | Yes | and contexts. |
 | Departure required for use | No |  |
 
-## **TL201B Island Bus Stop**
+## TL201B Island Bus Stop
 
 - Two-way cycle facility
 
 ![](assets/p221-f01.webp)
 
-### **Design Notes:**
+### Design Notes:
 
-### **CORE FEATURES**
+### CORE FEATURES
 
 - 9 Bus stop kerb
 - 8.5m x 2m clear zone free from poles & street furniture
@@ -45,7 +45,7 @@
 - Raised zebra pedestrian crossing (3 stripes minimum)
 - (8) 100mm wide yellow line (chlorinated rubber with applied glass beads) behind bus stop kerbs. Back of line to be 0.5m from kerb face
 
-### **OPTIONAL FEATURES**
+### OPTIONAL FEATURES
 
 ![](assets/p221-f02.webp)
 

@@ -25,7 +25,7 @@ Other considerations in determining cycle width are:
 
 If vertical objects such as a wall, a fence or a safety barrier are located immediately adjacent to a cycleway the effective width of the cycleway will be reduced. It is, therefore, necessary to provide a lateral clearance / buffer between the object and the cycleway to avoid limiting the effective capacity of the cycleway. **Table 4.7** provides the minimum separation distance required where vertical objects are located adjacent to cycleways.
 
-**Table 4.7** **Mandatory Minimum Lateral Clearance**
+**Table 4.7 Mandatory Minimum Lateral Clearance**
 
 | Type of Edge Constraint | Desirable Min (m) |
 | --- | --- |
@@ -35,7 +35,7 @@ If vertical objects such as a wall, a fence or a safety barrier are located imme
 
 It is unusual for the dynamic envelope of any cycle to be any greater than 1.4m, and consequently, any one-way cycle lane or track should be at least 1.5m wide, or it will risk excluding some types of user. Additional width shall be provided if the expected flow of pedestrians and cyclists is high. Low volume facilities are those considered to attract less than 300 users an hour and high-volume facilities are those expected to attract greater than 300 users an hour.
 
-**Table 4.8** **Mandatory Minimum Widths for Cycle Facilities**
+**Table 4.8 Mandatory Minimum Widths for Cycle Facilities**
 
 | Cycleway Types | Volume | Minimum Width (m) |
 | --- | --- | --- |
@@ -50,11 +50,11 @@ For minimum dimensions at underbridges and subways the Designer will refer to **
 
 *Note:*
 
-*1.* *When determining minimum facility widths, the Designer shall take cognisance of operation and maintenance considerations*  *including access and emergency service access.*
+*1. When determining minimum facility widths, the Designer shall take cognisance of operation and maintenance considerations including access and emergency service access.*
 
-*That is, facility width in excess of those outlined within* *Table 4.8* *may be required where the facility must provide access for*  *emergency service providers, operation and maintenance equipment, local or farming access, continuity of level of provision, or*  *other. The Designer shall prepare an emergency access plan for the facility to ensure that emergency service access is*  *available to all areas of the cycleway.*
+*That is, facility width in excess of those outlined within Table 4.8 may be required where the facility must provide access for emergency service providers, operation and maintenance equipment, local or farming access, continuity of level of provision, or other. The Designer shall prepare an emergency access plan for the facility to ensure that emergency service access is available to all areas of the cycleway.*
 
-**Table 4.9** **Minimum Width Dimensions for subways** **and overbridges**
+**Table 4.9 Minimum Width Dimensions for subways and overbridges**
 
 | Type of Subway / overbridge | Width (m) |
 | --- | --- |

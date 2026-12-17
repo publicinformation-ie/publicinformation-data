@@ -55,13 +55,13 @@ The Pact also confirmed the need to keep global temperature rise to 1.5°C above
 
 ## 21.2 The Contribution of the Climate Action Plan to the Sustainable Development Goals
 
-In support of SDG target 17.14–To achieve greater Policy Coherence for Sustainable Development, each policy chapter in CAP25 has been assessed for SDG impact at SDG target level46. This specific SDG chapter evaluates the overall contribution of CAP25 to SDG progression.
+In support of SDG target 17.14–To achieve greater Policy Coherence for Sustainable Development, each policy chapter in CAP25 has been assessed for SDG impact at SDG target level<sup>46</sup>. This specific SDG chapter evaluates the overall contribution of CAP25 to SDG progression.
 
-46 Each policy chapter of the CAP25 was assessed for its alignment with the SDGs, using the Accelerating Action SDG Mapping tool, resulting in a composite assessment of the CAP overall.
+<sup>46</sup> Each policy chapter of the CAP25 was assessed for its alignment with the SDGs, using the Accelerating Action SDG Mapping tool, resulting in a composite assessment of the CAP overall.
 
 The below assessment reflects this overall contribution in respect of each of these Chapters, and also takes into account any developments and updates from CAP24, in relation to this year's Climate Action Plan.
 
-The findings of the assessment highlight that all 17 SDGs are being progressed by actions set out under the CAP25. At target level, 117 out of 169 SDG targets are being progressed by actions set out under CAP2547.
+The findings of the assessment highlight that all 17 SDGs are being progressed by actions set out under the CAP25. At target level, 117 out of 169 SDG targets are being progressed by actions set out under CAP25<sup>47</sup>.
 
 CAP25 is strongly aligned with particular Goals, progressing all targets under SDG 1–No Poverty, SDG 2–Zero Hunger, SDG 7–Affordable and Clean Energy, and SDG 13–Climate Action.
 
@@ -75,7 +75,7 @@ Table 5. Breakdown of targets progress under CAP25
 |  | Goal 2: Zero Hunger | All |
 |  | Goal 3: Good Health and Wellbeing | 4 out of 13 3.3; 3.4; 3.6; and 3.9 |
 
-47 More information and a full explanation of the 17 SDGs and the 169 Targets can be found at: https://sdgs. un.org/goals
+<sup>47</sup> More information and a full explanation of the 17 SDGs and the 169 Targets can be found at: https://sdgs. un.org/goals
 
 | Sustainable Development Goal | | Targets being progressed by actions in CAP25 |
 | --- | --- | --- |
@@ -84,17 +84,11 @@ Table 5. Breakdown of targets progress under CAP25
 |  | Goal 6: Clean Water and Sanitation | 6 out of 8 6.1; 6.3; 6.4; 6.5; 6.6; and 6.b |
 |  | Goal 7: Affordable and Clean Energy | All |
 |  | Goal 8: Decent Work and Economic Growth | 8 out of 12 8.1; 8.2; 8.3; 8.4; 8.5; 8.6; 8.8; and 8.9; |
-
-| Sustainable Development Goal | | Targets being progressed by actions in CAP25 |
-| --- | --- | --- |
 |  | Goal 9: Industry, Innovation and Infrastructure | 8 out of 9 9.1; 9.2; 9.3; 9.4; 9.5; 9.a, and 9.c |
 |  | Goal 10: Reduced Inequality | 7 out of 10 10.1; 10.2; 10.3; 10.4; 10.5; 10.a; and 10.b |
 |  | Goal 11: Sustainable Cities and Communities | 9 out of 10 11.1; 11.2; 11.3; 11.4; 11.5; 11.6; 11.7; 11.a; and 11.b |
 |  | Goal 12: Responsible Consumption and Production | 10 out of 11 12.1; 12.2; 12.3; 12.4; 12.5; 12.6; 12.7; 12.8; 12.b; and 12.c |
 |  | Goal 13: Climate Action | All |
-
-| Sustainable Development Goal | | Targets being progressed by actions in CAP25 |
-| --- | --- | --- |
 |  | Goal 14: Life Below Water | 7 out of 10 14.1; 14.2; 14.3; 14.4; 14.5; 14.7; and 14.a |
 |  | Goal 15: Life on Land | 8 out of 12 15.1; 15.2; 15.3; 15.4; 15.5; 15.9; 15.a; and 15.b |
 |  | Goal 16: Peace and Justice Strong Institutions | 4 out of 12 16.7; 16.8; 16.10; and 16.b |

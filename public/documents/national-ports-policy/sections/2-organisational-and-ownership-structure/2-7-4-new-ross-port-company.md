@@ -20,7 +20,7 @@ Table 2.11: Galway Harbour Company overview
 | Profit after Interest and Tax (€'000) | 128 | 312 | 1,472 |
 | Employees | 14 | 16 | 14 |
 
-*\** *1998 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 1998 was the first full financial year as a commercial port company*
 
 Table 2.12: New Ross Port Company overview
 
@@ -32,4 +32,4 @@ Table 2.12: New Ross Port Company overview
 | Profit after Interest and Tax (€'000) | 123 | -45 | -42 |
 | Employees | 11 | 5 | 5 |
 
-*\** *1998 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 1998 was the first full financial year as a commercial port company*

@@ -1,10 +1,10 @@
 # Progress Made on the Prior Transport Strategy
 
-## **2. Progress Made on the Prior Transport Strategy**
+## 2. Progress Made on the Prior Transport Strategy
 
 Since the prior transport strategy was approved by Government in 2016, the NTA, along with the Councils, other transport delivery agencies and transport operators, have worked hard to build and develop that strategy's projects and proposals. Major progress in the last four years includes:
 
-*"The Luas Cross City project has demonstrated the city's*  *ability to conduct large scale infrastructure projects.*  *Not only did it come in on time and on budget, but the*  *city's footfall rose in each year of construction. This is a*  *remarkable achievement that should be celebrated and*  *is testament to the manner in which the NTA and TII*  *undertook the project and the manner in which business*  *concerns were taken on board. This certainly bodes well*  *for future large-scale projects to be undertaken in the*  *coming years"*
+*"The Luas Cross City project has demonstrated the city's ability to conduct large scale infrastructure projects. Not only did it come in on time and on budget, but the city's footfall rose in each year of construction. This is a remarkable achievement that should be celebrated and is testament to the manner in which the NTA and TII undertook the project and the manner in which business concerns were taken on board. This certainly bodes well for future large-scale projects to be undertaken in the coming years"*
 
 ### 2.1 Rail
 
@@ -15,13 +15,13 @@ Since the prior transport strategy was approved by Government in 2016, the NTA, 
 
 *The Dublin City Business Improvement District*
 
-*www.wearedublintown.ie/2017/12/dublin-town-welcomes**introduction-luas-cross-city/*
+*www.wearedublintown.ie/2017/12/dublin-town-welcomesintroduction-luas-cross-city/*
 
 y A major upgrade of the city centre railway signalling system was completed in 2020, which allows a significant increase in the number of trains that can operate in the central city area, including a 50% increase in the number of trains able to cross the Loop Line Bridge over the Liffey.
 
 ![](assets/p012-f01.webp)
 
-#### 2.2 Walking and Cycling
+### 2.2 Walking and Cycling
 
 - y We have invested tens of millions of euros in walking and cycling across the Greater Dublin Area since 2016, and significant additional investment for these modes was provided under the Covid-19 and Stimulus programmes in 2020.
 - y Some example projects include the new cycleway along the seafront in Clontarf, the off-road pedestrian/cycling route between Baldoyle and Portmarnock, and the Royal Canal Greenway from North Strand Road into the Docklands, among numerous other schemes delivered across the GDA.

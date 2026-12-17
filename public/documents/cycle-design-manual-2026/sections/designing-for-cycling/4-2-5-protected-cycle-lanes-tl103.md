@@ -8,9 +8,9 @@ They can be an effective option for retrofit schemes to provide protection to un
 
 At side roads it is important to have tight corner radii and to allow a gap for access in the segregation opposite the side road.
 
-### 4.2.5.2 Continuous Separator Kerbs
+## 4.2.5.2 Continuous Separator Kerbs
 
-### 4.2.5.1 Design Features and Considerations
+## 4.2.5.1 Design Features and Considerations
 
 A continuous separator kerb typically comprises an extruded, or cast in-situ, concrete kerb raised above carriageway, such as the example shown in Figure 4.16. level. Ideally the separator kerb width should be 250 mm or wider but may be reduced in width on physically constrained routes. A wider kerb is more visible to cyclists and pedestrians. It can also be used as a refuge by pedestrians crossing the road (who tend to step up, onto, and over the kerb). Wider separation can be achieved using precast kerbs infilled with concrete, paving setts, or planting.
 
@@ -30,7 +30,7 @@ The provision of gaps in the segregation should be designed to optimise protecti
 
 The existing road drainage can be utilised by providing gaps in the separator kerb to allow surface water to flow from the carriageway.
 
-### 4.2.5.3 Modular Islands and Separators
+## 4.2.5.3 Modular Islands and Separators
 
 Modular separators comprise a single-piece unit of concrete, reconstituted stone, or rubber material. They are suitable for rapid deployment or interim schemes. This option has great flexibility in terms of design layout and can easily be modified during, or after, construction.
 
@@ -56,7 +56,7 @@ Similar to permanent separator kerbs, modular units may not be suitable for rout
 
 As with any vertical element used to segregate cyclists, the height of the bollard will impact on the effective width of the cycle facility. Where bollards are above 600 mm high it is desirable to provide an additional outside clearance of 500 mm (refer to the Width Calculator in Section 2.6).
 
-### 4.2.5.4 Discrete Vertical Elements
+## 4.2.5.4 Discrete Vertical Elements
 
 Vertical elements such as flexible bollards (as shown in Figure 4.18) and delineators provide intermittent (light) segregation from traffic. They can be a quick and cost-effective means of providing a protected cycle lane; however, they do have ongoing costs resulting from the need to frequently replace damaged bollards.
 
@@ -86,7 +86,7 @@ A buffer (0.75 m recommended width) should be provided between the cycle lane an
 
 Planters are typically raised above the carriageway on feet to allow for drainage; however, additional breaks can be provided at intervals to suit the drainage requirements of the road and allow access for maintenance.
 
-### 4.2.5.6 Parking Protected Cycle Lanes
+## 4.2.5.6 Parking Protected Cycle Lanes
 
 Parking bays should be sufficiently wide to reduce encroachment of vehicles into the buffer zone.
 

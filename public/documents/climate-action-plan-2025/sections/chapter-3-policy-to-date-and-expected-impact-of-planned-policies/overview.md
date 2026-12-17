@@ -14,9 +14,9 @@ The updates follow a structured annual cycle, with specific phases for planning,
 
 In contrast to previous iterations of the Climate Action Plan, CAP25 is to be read in conjunction with CAP24 and takes account of key developments in the policy and evidence base in the previous year while setting out a range of new actions in response to the latest data. This is intended to facilitate a focus on the delivery of outstanding actions from CAP24 and high-impact legacy actions from CAP23.
 
-## 3.1.1 Preparation of the Climate Action Plan
+### 3.1.1 Preparation of the Climate Action Plan
 
-The preparation and delivery of a Climate Action Plan requires strong levels of cross-Government cooperation and collaboration, detailed technical analysis across a range of sectors, and extensive stakeholder engagement, including a public consultation and *Call for*  *Expert Evidence*, which were undertaken for CAP24.
+The preparation and delivery of a Climate Action Plan requires strong levels of cross-Government cooperation and collaboration, detailed technical analysis across a range of sectors, and extensive stakeholder engagement, including a public consultation and *Call for Expert Evidence*, which were undertaken for CAP24.
 
 The public consultation for CAP24 revealed broad support for ambitious climate action, but also highlighted the need for accelerated implementation across sectors, especially in areas like renewable energy, sustainable transport, building retrofits, and agriculture. Key themes included the need for stronger governance and accountability mechanisms, more public engagement and education, addressing just transition issues, and taking a systems-level approach to the climate challenge.
 
@@ -48,9 +48,9 @@ Where the above processes have been or are being undertaken, the measures identi
 
 ### 3.2.1 Carbon Budgets
 
-A carbon budget represents the total amount of emissions, measured in tonnes of CO2 equivalent1, that may be emitted by a country or region during a specific time-period. The 2021 Climate Act mandated the Climate Change Advisory Council (CCAC) to propose carbon budgets for each of the periods 2021–2025; 2026–2030; and 2031–2035 (provisional). The EPA's latest projections of GHG emissions for the period 2023–2050 indicate that Ireland will exceed the first two carbon budgets by a margin of 17%–27%. According to the EPA's provisional emissions inventory for 2023, 64% of the first Carbon Budget was used within the first three years of the budgetary period, requiring a substantial 8% annual emissions reduction for 2024 and 2025 to stay within budget.
+A carbon budget represents the total amount of emissions, measured in tonnes of CO<sup>2</sup> equivalent<sup>1</sup>, that may be emitted by a country or region during a specific time-period. The 2021 Climate Act mandated the Climate Change Advisory Council (CCAC) to propose carbon budgets for each of the periods 2021–2025; 2026–2030; and 2031–2035 (provisional). The EPA's latest projections of GHG emissions for the period 2023–2050 indicate that Ireland will exceed the first two carbon budgets by a margin of 17%–27%. According to the EPA's provisional emissions inventory for 2023, 64% of the first Carbon Budget was used within the first three years of the budgetary period, requiring a substantial 8% annual emissions reduction for 2024 and 2025 to stay within budget.
 
-1 Metric measure used to compare the emissions from various greenhouse gases on the basis of their globalwarming potential (GWP), by converting amounts of other gases to the equivalent amount of carbon dioxide with the same global warming potential.
+<sup>1</sup> Metric measure used to compare the emissions from various greenhouse gases on the basis of their globalwarming potential (GWP), by converting amounts of other gases to the equivalent amount of carbon dioxide with the same global warming potential.
 
 Any excess emissions at the end of the first budgetary period will be carried forward to the second budgetary period, thereby requiring greater emissions reductions during that period. The CCAC has prepared its next series of statutory recommendations for the carbon budget programme, which comprises proposals to finalise the 2031–2035 carbon budget and introduce a new provisional budget for the period 2036–2040. These budgets will be considered by Government and the Houses of the Oireachtas in 2025 and, when finalised and approved, will form the basis for new SEC allocations and climate policy identification for the post-2030 period.
 
@@ -66,7 +66,7 @@ Table 1. Ireland's Carbon Budgets
 
 Sectoral emissions ceilings set out the maximum amount of GHG emissions that are permitted in different sectors of the economy during a carbon budgetary period. These are presented in Table 2.
 
-## 3.2.3 Unallocated Emissions Savings
+### 3.2.3 Unallocated Emissions Savings
 
 The sectoral emissions ceilings, agreed by the Government in July 2022, include 26 MtCO2eq. of unallocated savings in the second carbon budgetary period from 2026 to 2030 (5.25 MtCO2eq. per annum). These unallocated savings need to be addressed as soon as possible in advance of the second carbon budgetary period.
 
@@ -90,7 +90,7 @@ Table 2. Sectoral Emission Ceilings
 
 *(Figures for MtCO*2*eq. for 2018, 2025 and 2030 have been rounded. This may lead to some discrepancies)*
 
-|  | 2018 Baseline (MtCO2eq.)2 | Sectoral Emission Ceilings for each 5-year carbon budget period (MtCO2eq.) |  |
+|  | 2018 Baseline (MtCO2eq.)<sup>2</sup> | Sectoral Emission Ceilings for each 5-year carbon budget period (MtCO2eq.) |  |
 | --- | --- | --- | --- |
 | Sector | 2018 | 2021–2025\* | 2026–2030\* |
 | Electricity | 10 | 40 | 20 |
@@ -102,13 +102,13 @@ Table 2. Sectoral Emission Ceilings
 | Other (F-Gases, Waste & Petroleum refining) | 2 | 9 | 8 |
 | LULUCF | 5 | Reflecting the continued volatility for LULUCF baseline emissions to 2030 and beyond, a new approach aligned with the EU LULUCF Regulation has been adopted (see chapter 16) | |
 | Total | 68 |
-| Annual unallocated Emission Savings in 2030 | – | – | 5.254 |
-| Unallocated Savings 2026–20305 | – | – | 26 |
+| Annual unallocated Emission Savings in 2030 | – | – | 5.25<sup>4</sup> |
+| Unallocated Savings 2026–2030<sup>5</sup> | – | – | 26 |
 
-2 Million tonnes of carbon dioxide equivalent
+<sup>2</sup> Million tonnes of carbon dioxide equivalent
 
-3 See Agriculture chapter section 15.1.1 for information on refinement to baseline figure
+<sup>3</sup> See Agriculture chapter section 15.1.1 for information on refinement to baseline figure
 
-4 Unallocated savings on an economy-wide basis in 2030 (final year of second carbon budget period), before factoring in net LULUCF sector emissions
+<sup>4</sup> Unallocated savings on an economy-wide basis in 2030 (final year of second carbon budget period), before factoring in net LULUCF sector emissions
 
-5 Unallocated savings on an economy-wide basis in the second 5-year carbon budget period from 2026-2030, before factoring in net LULUCF sector emissions
+<sup>5</sup> Unallocated savings on an economy-wide basis in the second 5-year carbon budget period from 2026-2030, before factoring in net LULUCF sector emissions

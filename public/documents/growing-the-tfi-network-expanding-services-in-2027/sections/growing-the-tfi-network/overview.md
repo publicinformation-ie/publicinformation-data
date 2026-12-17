@@ -37,7 +37,7 @@
 
 ![](assets/p003-f01.webp)
 
-### **Introduction**
+### Introduction
 
 By Anne Shaw, CEO, National Transport Authority (NTA)
 

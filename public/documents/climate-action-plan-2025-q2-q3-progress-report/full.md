@@ -17,7 +17,7 @@ Q2 & Q3 Progress Report
 
 ![](assets/p001-f03.webp)
 
-##### **Table of Contents**
+##### Table of Contents
 
 | 1 | Executive Summary | 3 |
 | --- | --- | --- |
@@ -81,13 +81,13 @@ Table 3 Delivery by Department on legacy actions due for reporting in Q2 & Q3 20
 | --- | --- | --- |
 | DCEE | 4 | 27 |
 | DAFM | 1 | 6 |
-| D/Transport | 2 | 101 |
+| D/Transport | 2 | 10<sup>1</sup> |
 | DHLGH | 2 | 5 |
 | DPER | 1 | 4 |
 | DETE | 0 | 2 |
 | TOTAL | 10 | 54 |
 
-1 Action JM/24/9 has been discontinued (see Annex for details) and will be removed from reporting from Q4 2025.
+<sup>1</sup> Action JM/24/9 has been discontinued (see Annex for details) and will be removed from reporting from Q4 2025.
 
 ### Climate change news and activity in Q2 and Q3 2025
 
@@ -101,7 +101,7 @@ The EPA's first National Climate Change Risk Assessment identified 115 climate-r
 
 Globally, the climate crisis was underscored by new figures from the Internal Displacement Monitoring Centre (IDMC) showing that war and natural disasters displaced a record 83.4 million people worldwide last year—equivalent to the entire population of Germany.
 
-#### **Energy**
+#### Energy
 
 In April, the CCACs Electricity Sectoral Review highlighted that storms, including Darragh and Éowyn, exposed vulnerabilities in electricity infrastructure and emphasised the risks affecting water, telecoms, transport, health and agriculture. It warned that, while electricity emissions fell by about 7% from 2023 to 2024, the current pace of renewable deployment and investment in grid infrastructure remains insufficient; some renewable capacity already in use cannot be fully utilised due to grid constraints. Key CCAC recommendations include accelerating grid resilience, improving planning permissions for existing wind projects, and enhancing demand flexibility measures.
 
@@ -109,7 +109,7 @@ Eirgrid's Winter Outlook forecast for this year is encouraging, as it indicates 
 
 energy transition and security. In September, ESB announced that it had successfully installed over two million smart meters, with four out of five households now having a smart meter. This roll-out aims to promote efficient energy use, reduce consumption, and support climate targets and the clean energy transition.
 
-#### **Offshore Wind Development**
+#### Offshore Wind Development
 
 In April, EirGrid launched a €1 billion multi-year procurement programme for Ireland's offshore electricity grid. This programme, covering offshore substations and associated subsea/underground cables, will be a key enabler for connecting future offshore wind capacity to the grid.
 
@@ -119,7 +119,7 @@ Ireland has one of the EU's most ambitious expansion targets, aiming to deliver 
 
 In September, the Taoiseach along with Minister O'Brien established an Offshore Wind Energy Clearing House to address identified impediments to the timely delivery of a vibrant offshore renewable energy sector. Compromising of Secretaries General from relevant Government as well as industry representatives, it supports and reinforces the work of the Offshore Wind Delivery Taskforce, especially where issues cannot be resolved at Taskforce level and require an additional high-level intervention from the centre of Government.
 
-#### **Investment**
+#### Investment
 
 Green investment momentum continued, with the Ireland Strategic Investment Fund (ISIF) pledging over €160 million to climate technology businesses. Operating under the NTMA, ISIF has earmarked €1 billion for a second climate action fund to be allocated over the next four years, targeting emissions reduction, renewable energy, and carbon capture.
 
@@ -144,7 +144,7 @@ By the end of Q3, a total tillage crop area of 335,266 hectares had been reached
 
 ![](assets/p007-f03.webp)
 
-#### **Making Family Farms** **More Sustainable**
+#### Making Family Farms More Sustainable
 
 ![](assets/p008-f01.webp)
 
@@ -152,11 +152,11 @@ By the end of Q3, a total tillage crop area of 335,266 hectares had been reached
 
 Launch a 60% grant-aided Nutrient Storage Scheme to support reduced reliance on chemical fertiliser
 
-- **Establish group and finalise an**  **implementation report for a just climate**  **transition in agriculture**
+- **Establish group and finalise an implementation report for a just climate transition in agriculture**
 - **Review maximum nitrogen limits**
 - **Publish draft carbon farming framework**
-- **New/updated measures from the Teagasc**  **MACC included in the Climate Action Plan**
-- **Industry agreement for tracking the use of**  **methane reducing ingredients**
+- **New/updated measures from the Teagasc MACC included in the Climate Action Plan**
+- **Industry agreement for tracking the use of methane reducing ingredients**
 - **Cow reduction scheme**
 
 **Q2**
@@ -165,7 +165,7 @@ Launch a 60% grant-aided Nutrient Storage Scheme to support reduced reliance on 
 
 **Q3**
 
-**No new high impact reportable actions for**  **delivery this quarter**
+**No new high impact reportable actions for delivery this quarter**
 
 ![](assets/p008-f02.webp)
 
@@ -181,7 +181,7 @@ Implementation of the Lisheen Bioeconomy Scaleup Initiative and the Circular Bio
 
 A carbon farming framework is a structured approach to managing agricultural or land use practices in a way that captures and stores carbon (carbon sequestration) or reduces GHG emissions. It provides guidelines, methodologies, verification standards, and incentive structures for farmers and landowners to participate in carbon markets or climate mitigation programs.
 
-DAFM is working on an advanced draft of the key principles required for the development of Carbon farming and this will be published for consultation shortly. This consultation will seek stakeholder views to inform how the Framework established under the Carbon Removals and Carbon Farming Regulation ((EU) 2024/3012) is customised to an Irish context through a highlevel online survey.
+DAFM is working on an advanced draft of the key principles required for the development of Carbon farming and this will be published for consultation shortly. This consultation will seek stakeholder views to inform how the Framework established under the Carbon Removals and Carbon Farming Regulation ((EU) 2024/3012) is customised to an Irish context through a high-level online survey.
 
 There is a need to move ahead and establish a national carbon farming framework through a suite of carbon farming measures that complements the environmental activity within the Common Agricultural Policy (CAP) Strategic Plan for Ireland (2023-2027) and that is cognisant of the trajectory and requirements at EU level. Once this process is finished, it will feed into the development of a National Carbon Farming Framework anticipated for delivery in 2026.
 
@@ -215,17 +215,17 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-#### **Legacy Actions**
+#### Legacy Actions
 
 **Q2**
 
-- **Publish National Demand Management**  **Strategy**
-- **Publish Policy Statement on Mobility**  **Hubs**
-- **Restore Shannon-Foynes to Limerick rail**  **freight line**
-- **Delivery of c.150 charging points under**  **the Destination Charge Point Scheme**
+- **Publish National Demand Management Strategy**
+- **Publish Policy Statement on Mobility Hubs**
+- **Restore Shannon-Foynes to Limerick rail freight line**
+- **Delivery of c.150 charging points under the Destination Charge Point Scheme**
 - **Progress renewable fuel legislation**
 
-**No new high impact reportable actions for**  **delivery this quarter**
+**No new high impact reportable actions for delivery this quarter**
 
 **Q3**
 
@@ -280,15 +280,15 @@ As of November 2024, onshore wind capacity was 4,934 MW, approximately 82% of th
 
 Q1
 
-#### **Legacy Actions**
+#### Legacy Actions
 
 Publish Long Duration Energy Storage (LDES) Procurement recommendations paper
 
-- **Publish the Renewable Electricity Spatial**  **Policy Framework**
-- **Publish a roadmap for the development**  **and implementation of Regional**  **Renewable Electricity Strategies**
-- **Revise National Planning Framework to**  **include capacities to allocate national**  **renewable targets regionally**
-- **Publish Regional Renewable Electricity**  **Strategies**
-- **Develop a Private Wires Policy Frame****work**
+- **Publish the Renewable Electricity Spatial Policy Framework**
+- **Publish a roadmap for the development and implementation of Regional Renewable Electricity Strategies**
+- **Revise National Planning Framework to include capacities to allocate national renewable targets regionally**
+- **Publish Regional Renewable Electricity Strategies**
+- **Develop a Private Wires Policy Framework**
 - **Implement Hybrid Connection Roadmap**
   - Completed on Time Completed subsequently Delayed
 
@@ -308,7 +308,7 @@ All onshore and offshore RESS 2025 auctions completed and future RESS auction ca
 
 Develop consumer-led flexible demand processes
 
-#### **Completed CAP23 Action - EL/23/2**
+#### Completed CAP23 Action - EL/23/2
 
 #### Publish the Renewable Electricity Spatial Policy Framework
 
@@ -320,7 +320,7 @@ Action EL/23/2 was due to be completed in 2023, however, publication of this Fra
 
 ![](assets/p015-f01.webp)
 
-#### **Completed CAP24 Action - EL/24/9**
+#### Completed CAP24 Action - EL/24/9
 
 #### Develop a Private Wires Policy Framework
 
@@ -363,14 +363,14 @@ By the end of Q3, 76,871 retrofits to B2 were completed, achieving 64% of the 20
 
 #### **Legacy Actions** Q1
 
-- **Publish a roadmap to phase out fossil**  **fuel heating systems in all buildings**
+- **Publish a roadmap to phase out fossil fuel heating systems in all buildings**
 - **Publish a National Heat Policy Statement**
-- **Publish report on the split incentive for**  **rental properties**
-- **Publish roadmap for long-term**  **decarbonisation of commercial buildings**
-- **Provide a national level assessment of**  **potential candidate areas for district**  **heating**
-- **Implement the SEAI Business Energy**  **Upgrades Scheme**
-- **Develop regulations to effectively ban**  **fossil fuel boilers in new dwellings**
-- **Provide the legislative basis for the**  **regulation of geothermal energy**
+- **Publish report on the split incentive for rental properties**
+- **Publish roadmap for long-term decarbonisation of commercial buildings**
+- **Provide a national level assessment of potential candidate areas for district heating**
+- **Implement the SEAI Business Energy Upgrades Scheme**
+- **Develop regulations to effectively ban fossil fuel boilers in new dwellings**
+- **Provide the legislative basis for the regulation of geothermal energy**
 
 No new high impact reportable actions for delivery this quarter
 
@@ -380,8 +380,8 @@ No new high impact reportable actions for delivery this quarter
 
 **Q3**
 
-- **Publication of the Public Sector 2025 building**  **decarbonisation Roadmap**
-- **Publish bill to transpose Energy Performance**  **of Buildings Directive**
+- **Publication of the Public Sector 2025 building decarbonisation Roadmap**
+- **Publish bill to transpose Energy Performance of Buildings Directive**
 
 \*This KPI shows the number of B2s delivered but does not include the impact of non-B2 retrots. For more information please refer to the SEAI Home Energy Upgrades annual report
 
@@ -429,15 +429,15 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-#### **Legacy Actions**
+#### Legacy Actions
 
-**Conduct feasibility assessment on carbon**  **capture and storage**
+**Conduct feasibility assessment on carbon capture and storage**
 
 **Q2**
 
 ![](assets/p021-f02.webp)
 
-**Publish the implemention plan for the**  **National Hydrogen Strategy**
+**Publish the implemention plan for the National Hydrogen Strategy**
 
 **No new high impact reportable actions for delivery this quarter**
 
@@ -451,7 +451,7 @@ Completed on Time Completed subsequently Delayed
 
 ![](assets/p021-f04.webp)
 
-**Propose tax measures to incentivise the installation of energy**  **efficient equipment**
+**Propose tax measures to incentivise the installation of energy efficient equipment**
 
 Q4
 
@@ -482,7 +482,7 @@ By the end of Q3, 2,266 hectares of afforestation had been achieved, short of th
 
 ![](assets/p022-f03.webp)
 
-#### **Changing Our Land Use**
+#### Changing Our Land Use
 
 ![](assets/p023-f01.webp)
 
@@ -490,15 +490,15 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-#### **Legacy Actions**
+#### Legacy Actions
 
 **Q2**
 
-**Review proposed Teagasc MACC**  **measures to determine which actions are**  **possible to deliver sustainably across all**  **land use types and provide a detailed**  **mapping exercise to achieve the EU**  **LULUCF regulation target**
+**Review proposed Teagasc MACC measures to determine which actions are possible to deliver sustainably across all land use types and provide a detailed mapping exercise to achieve the EU LULUCF regulation target**
 
 **Deliver Phase 2 of the Land Use Review**
 
-**No new high impact reportable actions for**  **Q3**
+**No new high impact reportable actions for Q3**
 
 ![](assets/p023-f02.webp)
 
@@ -544,7 +544,7 @@ The Teagasc Marginal Abatement Cost Curve (MACC) identifies measures like reduci
 
 *Pages 26–29*
 
-Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Several Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all crosscutting actions due for reporting is at Appendix 1.
+Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Several Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all cross-cutting actions due for reporting is at Appendix 1.
 
 Ireland is experiencing first-hand the growing impacts of climate change. Within the last 12 months, Storms Éowyn and Daragh brought power outages and extensive damage to infrastructure. Investing in climate change adaptation measures now will help support communities and businesses into the future.
 
@@ -557,7 +557,7 @@ The CCAC's Annual Review on Preparing for Ireland's Changing Climate emphasised 
 ![](assets/p026-f01.webp)
 ![](assets/p027-f01.webp)
 
-#### **Legacy Actions**
+#### Legacy Actions
 
 - **Develop Marine Planning Policy Statement and Marine Planning Guidelines**
 - **Enact Marine Protected Areas legislation**
@@ -578,15 +578,15 @@ Q1
 
 Q4
 
-**Support the implementation of projects under the Local and**  **Regional Economic Strategies Support Scheme**
+**Support the implementation of projects under the Local and Regional Economic Strategies Support Scheme**
 
 **All Sectoral Adaptation Plans approved and published**
 
 Completed on Time Completed subsequently
 
-**Develop 'green budgeting' analysis of expenditure allocations to**  **align with performance reporting**
+**Develop 'green budgeting' analysis of expenditure allocations to align with performance reporting**
 
-**Deliver Phase 2 of the Local Authority Climate Action Training**  **Programme to ensure local authority staff and elected members**  **can access relevant and practical climate training**
+**Deliver Phase 2 of the Local Authority Climate Action Training Programme to ensure local authority staff and elected members can access relevant and practical climate training**
 
 Delayed
 
@@ -600,7 +600,7 @@ Under JT/25/3, the Skillnet Offshore Wind Academy (SOWA) was expanded with new e
 
 SOWA provides upskilling opportunities to facilitate labour market mobility for professionals seeking to work in this sector. These opportunities include flexible training, mentorship, onthe-job project work and a suite of stackable, interchangeable micro-credential programmes. It delivers targeted, accredited and stackable micro-credentials that offer flexible training formats to support labour market mobility and career progression.
 
-The newly launched www.skillnetoffshorewindacademy.ie showcases the 2025/26 microcredential offering. To date, 12 micro-credential courses have been developed, focusing on priority roles aligned with Ireland's development stages of offshore wind, including Ornithologists, Geophysicists, GIS Technicians, Resource Analysts, Offshore Project Managers, EIA Managers, and HV Technicians.
+The newly launched www.skillnetoffshorewindacademy.ie showcases the 2025/26 micro-credential offering. To date, 12 micro-credential courses have been developed, focusing on priority roles aligned with Ireland's development stages of offshore wind, including Ornithologists, Geophysicists, GIS Technicians, Resource Analysts, Offshore Project Managers, EIA Managers, and HV Technicians.
 
 ![](assets/p028-f01.webp)
 ![](assets/p028-f02.webp)

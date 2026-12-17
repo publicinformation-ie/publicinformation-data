@@ -4,9 +4,9 @@ Delivery of the EV Charging Infrastructure Strategy (particularly the AFIR infra
 
 The ambition of this strategy is to deliver an EV charging network that will meet and be ahead of EV users' needs. Underpinned by the strategy's fundamental principles, and the understanding of consumer needs, delivery of EV charging infrastructure will be guided by the following understandings:
 
-- M **Home charging** should be the main form of charging for most electric vehicle owners. Actions will be taken to prioritise the installation of smart home chargers and to encourage the deployment of V2G technologies where feasible.
-- M **Residential neighbourhood charging** will provide a similar solution to home charging for EV owners without access to a driveway.
-- M **Destination charging** will bridge the gap between home and local charging and meet the
+- <sup>M</sup> **Home charging** should be the main form of charging for most electric vehicle owners. Actions will be taken to prioritise the installation of smart home chargers and to encourage the deployment of V2G technologies where feasible.
+- <sup>M</sup> **Residential neighbourhood charging** will provide a similar solution to home charging for EV owners without access to a driveway.
+- <sup>M</sup> **Destination charging** will bridge the gap between home and local charging and meet the
 
 **Table 3:** *Risks and Dependencies for Delivering EV Infrastructure*
 

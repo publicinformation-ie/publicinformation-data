@@ -1,6 +1,6 @@
 # Facilitating Safe,
 
-## 2.6 | **Facilitating Safe,** **Accessible, Reliable and** **Efficient Travel on the** **Network**
+## 2.6 | **Facilitating Safe, Accessible, Reliable and Efficient Travel on the Network**
 
 To support the continued vibrancy of rural Ireland, rural areas must be attractive places to live and work. This will mean ensuring reliable access to services and amenities, particularly for communities that are highly dependent on a small number of regionally important transport links. Given that transport in rural Ireland largely does not face capacity constraints, a key focus will be meeting maintenance requirements for existing infrastructure to provide a guaranteed level of connectivity to centres of scale. This will be supplemented by the targeted provision of new infrastructure and services where necessary.
 
@@ -12,4 +12,4 @@ Moreover, many of Ireland's strategic links are part of either the core or compr
 
 Enhancing regional and rural accessibility, with improved services and reliable journey times to centres of scale, and pursuing compact growth are essential to ensuring that economic development and opportunity is distributed across the regions, with conditions that attract investment and foster opportunities for indigenous employment and enterprise growth.
 
-On the interurban network, an objective of the NPF is to deliver average journey time speeds of 90km/h or better between all of Ireland's cities and regional centres.2 In some instances this will mean the development of new infrastructure or upgrading of existing infrastructure, though addressing congestion on the key strategic links surrounding our cities will also be necessary to improve reliability. Investment in interurban bus and rail services can ensure accessibility to centres of scale for those who are unable to travel by car, while meeting asset protection and renewal requirements can help to ensure the safety of the network.
+On the interurban network, an objective of the NPF is to deliver average journey time speeds of 90km/h or better between all of Ireland's cities and regional centres.<sup>2</sup> In some instances this will mean the development of new infrastructure or upgrading of existing infrastructure, though addressing congestion on the key strategic links surrounding our cities will also be necessary to improve reliability. Investment in interurban bus and rail services can ensure accessibility to centres of scale for those who are unable to travel by car, while meeting asset protection and renewal requirements can help to ensure the safety of the network.

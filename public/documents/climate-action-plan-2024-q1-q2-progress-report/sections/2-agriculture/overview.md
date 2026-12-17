@@ -1,6 +1,6 @@
 # Agriculture
 
-## **2** **Agriculture**
+## 2 Agriculture
 
 Agriculture is the largest GHG emitting sector in Ireland, responsible for 34% of national emissions in 2023. In 2023, agricultural emissions decreased to 20.78 MtCO2eq, mostly driven by reductions in fertiliser use and liming, as well as a reduction in overall cattle numbers. When combined with additional agriculture-related emissions from grasslands used for farming currently accounted for in LULUCF, agricultural activity accounts for
 
@@ -28,7 +28,7 @@ Q
 
 Review maximum nitrogen limits
 
-### **Legacy CAP23 Actions**
+### Legacy CAP23 Actions
 
 - Develop proposal for a cow reduction or an exit scheme
 - Publish a National Biomethane Strategy
@@ -50,13 +50,13 @@ Industry agreement for tracking the use of methane reducing ingredients
 
 ![](assets/p013-f03.webp)
 
-### **Agriculture -** **Complete** **CAP23 Legacy Action**
+### Agriculture - Complete CAP23 Legacy Action
 
 **Did You Know?** In January 2024, a public consultation was initiated on a draft National Biomethane Strategy. The consultation gathered input from stakeholders on proposed plans to establish a biomethane industry in Ireland. The consultation closed in March after receiving 200 submissions. The final version of the National Biomethane Strategy published in May.
 
-**What's new****?** A National Biomethane Strategy is key to scale up indigenously produced biomethane to a target of 5.7 TWh per annum by 2030. This is equivalent to c.10% of Ireland's current overall gas demand. Biomethane will help to decarbonise this energy source and displace fossil gas in many hard-to-decarbonise sectors. The contribution that biomethane could make to gas supply in Ireland could also improve energy security, all the while providing an alternative income for farmers to produce the inputs required (e.g. grass, slurry). The publication of Ireland's first National Biomethane Strategy also supports the CAP24 objective of providing land use diversification options for livestock farmers.
+**What's new?** A National Biomethane Strategy is key to scale up indigenously produced biomethane to a target of 5.7 TWh per annum by 2030. This is equivalent to c.10% of Ireland's current overall gas demand. Biomethane will help to decarbonise this energy source and displace fossil gas in many hard-to-decarbonise sectors. The contribution that biomethane could make to gas supply in Ireland could also improve energy security, all the while providing an alternative income for farmers to produce the inputs required (e.g. grass, slurry). The publication of Ireland's first National Biomethane Strategy also supports the CAP24 objective of providing land use diversification options for livestock farmers.
 
-### **Agriculture** **–** **Discontinued** **CAP23 Legacy Action**
+### Agriculture – Discontinued CAP23 Legacy Action
 
 **Did You Know?** Meeting climate targets for agriculture will require transformational change. CAP23 included an action to develop a proposal for a voluntary cow reduction or exit scheme (AG/23/10). This proposal did not complete in the first half of 2024 under legacy CAP23 reporting, with a decision taken by DAFM to no longer pursue this action.
 

@@ -1,6 +1,6 @@
 # Relaxations and Departures
 
-## ¨ **1.4 Relaxations** **and Departures**
+## ¨ **1.4 Relaxations and Departures**
 
 ![](assets/p007-f02.webp)
 

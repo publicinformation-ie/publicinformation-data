@@ -1,6 +1,6 @@
 # Introduction
 
-## **1. Introduction**
+## 1. Introduction
 
 This Transport Strategy for the Greater Dublin Area 2022- 2042 (Transport Strategy) replaces the previous framework, titled the Transport Strategy for the Greater Dublin Area 2016- 2035, which was approved by the then Minister for Transport, Tourism and Sport in 2016.
 

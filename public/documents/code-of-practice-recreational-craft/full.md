@@ -10,7 +10,7 @@ Source: https://assets.gov.ie/static/documents/code-of-practice-for-the-safe-ope
 
 ![](assets/p001-f01.webp)
 
-#### **Acknowledgments**
+#### Acknowledgments
 
 The Irish Maritime Administration would like to thank the following for their assistance in the preparation of the Code of Practice for the Safe Operation of Recreational Craft:
 
@@ -22,72 +22,70 @@ First Print Edition: 2006 Revised: 2008, 2017
 
 This revised edition: 2024
 
-#### **Important Contact Information**
+#### Important Contact Information
 
 #### Irish Coast Guard
 
 **In an emergency** ring 999 **or** 112 **or** use VHF Channel 16 **and ask for the Coast Guard.**
 
-##### **Irish Coast Guard HQ**
+##### Irish Coast Guard HQ
 
-**Email:** **admin@irishcoastguard.ie**
-
-**Department of Transport**
-
-**Leeson Lane** **Dublin 2**  **D02 TR60** **Ireland**
-
-**Website:** **www.gov.ie/transport**
-
-##### **Marine Survey Office**
-
-**Telephone:** **+353 (0)1 678 3400** **Email:** **mso@transport.gov.ie**
+**Email: admin@irishcoastguard.ie**
 
 **Department of Transport**
 
-**Leeson Lane** **Dublin 2**  **D02 TR60** **Ireland**
+**Leeson Lane Dublin 2 D02 TR60 Ireland**
 
-**Website:** **www.gov.ie/transport**
+**Website: www.gov.ie/transport**
 
-##### **Maritime Safety Policy Division**
+##### Marine Survey Office
 
-**Telephone:** **+353 (0)1 678 3434**
+**Telephone: +353 (0)1 678 3400 Email: mso@transport.gov.ie**
 
 **Department of Transport**
 
-**Leeson Lane** **Dublin 2**  **D02 TR60** **Ireland**
+**Leeson Lane Dublin 2 D02 TR60 Ireland**
 
-**Email:** **marineleisuresafety@transport.gov.ie**
+**Website: www.gov.ie/transport**
 
-**Website:** **www.gov.ie/transport**
+##### Maritime Safety Policy Division
 
-#### **Contents**
+**Telephone: +353 (0)1 678 3434**
+
+**Department of Transport**
+
+**Leeson Lane Dublin 2 D02 TR60 Ireland**
+
+**Email: marineleisuresafety@transport.gov.ie**
+
+**Website: www.gov.ie/transport**
+
+#### Contents
 
 | Foreword | | | 1 |
 | --- | --- | --- | --- |
 |  |  |  | General Introduction and Safety Checklists | 3 |
-|  | Think and Prepare – Checklist of Basic Requirements and Advice | | | 7 |
-|  | Think and Prepare – Identify and Assess Hazards and Risks | | | 10 |
-|  | Think and Prepare – Fatigue | | | 17 |
+|  | Think and Prepare – Checklist of Basic Requirements and Advice | | 7 |
+|  | Think and Prepare – Identify and Assess Hazards and Risks | | 10 |
+|  | Think and Prepare – Fatigue | | 17 |
 |  |  |  | Think and Prepare – Traffic Report Messages – Let the Coast Guard know | 18 |
 |  |  |  | Think and Prepare – Designate a Shore-based Contact Person | 20 |
 | Part A |  | Recreational Craft | Statutory requirements for the Safe Operation of | 21 |
 |  | Chapter 1 | Legislation |  | 22 |
 | 1.1 |  |  | Statutory requirements for recreational craft | 23 |
 |  | 1.1.1 |  | Marine Notices – Get on the List! | 23 |
-| 1.2 | Legislation applicable to all recreational craft | | | 27 |
+| 1.2 | Legislation applicable to all recreational craft | | 27 |
 |  | 1.2.1 |  | Collision Regulations | 27 |
 |  | 1.2.2 |  | SOLAS Chapter V - safety of navigation | 27 |
-|  | 1.2.3 |  | The International Convention for the prevention of pollution from ships (MARPOL) | |
+|  | 1.2.3 |  | The International Convention for the prevention of pollution from ships (MARPOL) |
 |  |  | 1.2.3.1 | Prevention of pollution by garbage from ships – Annex V of MARPOL | 28 |
 |  |  | 1.2.3.2 | Obligations under the Port Reception Facilities Directive | 28 |
 |  |  | 1.2.3.3 | Prevention of pollution by oil from ships - Annex I of MARPOL | 28 |
 |  | 1.2.4 |  | Wearing of Personal Flotation Devices/Lifejackets | 29 |
 |  |  | 1.2.4.1 | Lifejacket regulations on recreational craft other than personal watercraft (PWC) | 30 |
-|  |  |  |  |  |
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 |  |  | 1.2.4.2 | Lifejacket regulations on personal watercraft (PWC), e.g. Jet Skis | 30 |
+| --- | --- | --- | --- | --- |
 |  |  | 1.2.4.3 | Lifejacket regulations for Waterskiing, Wake Boarding, Parasailing and other towed rides | 31 |
 |  | 1.2.5 |  | Operation of recreational craft - minimum age levels | 31 |
 |  | 1.2.6 |  | Controls on alcohol and drugs | 31 |
@@ -167,8 +165,8 @@ This revised edition: 2024
 
 | 3.3 | Safety Equipment Checklist | 84 |
 | --- | --- | --- |
-| 3.4 | Boat Angling – Inland Waters | | |
-| 3.5 | Communications | | |
+| 3.4 | Boat Angling – Inland Waters | |
+| 3.5 | Communications | |
 | 3.6 | Spread of invasive species by boats on inland waters | 89 |
 |  | Chapter 4 Sailing Dinghies | 91 |
 |  | Think and Prepare – Checklist of Basic Requirements and Advice | 92 |
@@ -211,7 +209,7 @@ This revised edition: 2024
 |  | Think and Prepare – Checklist of Basic Requirements and Advice | 118 |
 | 7.1 | Training | 121 |
 | 7.2 | Prior to entering the water | 121 |
-| 7.3 | Personal Safety Equipment | | | |
+| 7.3 | Personal Safety Equipment | | |
 | 7.4 | Sea Kayaking | | |
 | 7.5 | River Kayaking/Canoeing | 124 |
 | 7.6 | National Association for canoe and kayak activities | 126 |
@@ -285,7 +283,6 @@ This revised edition: 2024
 | 11.10 | Flares | 179 |
 |  | 11.10.1 Disposal of expired pyrotechnics | 180 |
 | 11.11 | Mobile Devices | 181 |
-|  |  |  |
 |  | Appendices | 182 |
 |  | Appendix 1 The International Regulations for Preventing Collisions at Sea (COLREGS) | 183 |
 |  | Appendix 2 Guidance notes on Radiocommunications | 196 |
@@ -313,11 +310,11 @@ Significant numbers of recreational craft of all types operate on our coastal wa
 
 I encourage all persons who use recreational craft to read this Code of Practice and to follow the safety advice and guidance contained in the Code.
 
-**Eamon Ryan T.D.** **Minister for Transport**
+**Eamon Ryan T.D. Minister for Transport**
 
 ![](assets/p014-f01.webp)
 
-#### **Foreword** **Minister Lawless**
+#### Foreword Minister Lawless
 
 This updated Code of Practice contains a number of "Think and Prepare" safety reminders, recommendations and checklists that are designed to underline the importance of thought and preparation before individuals decide to start a journey on the water. By taking simple basic steps, you can improve your situation and be better prepared in the event of changing circumstances. Know fully the craft you are setting out in. As well as wearing a personal flotation device or lifejacket, checking weather forecasts and telling someone shore-based about your plans, all owners and users of recreational craft are encouraged to let the Coast Guard know about their planned journey by logging a Traffic Report message with the nearest Coast Guard station. This will help the rescue authorities in the event of a need for search and rescue.
 
@@ -333,31 +330,31 @@ I urge all users of recreational craft to familiarise themselves with this Code 
 
 "Think and Prepare" is a short but important consideration that should be integral to any decision to use a recreational craft. Much of this is common sense but it is essential to reiterate the basic rules and think ahead before any outing.
 
-**James Lawless T.D.** **Minister of State at the Department of**  **Transport**
+**James Lawless T.D. Minister of State at the Department of Transport**
 
 ![](assets/p015-f01.webp)
 
-#### **General Introduction and Safety** **Checklists**
+#### General Introduction and Safety Checklists
 
-##### **Background**
+##### Background
 
 Revised editions were published in 2008 and 2017. This new and revised Code of Practice represents the culmination of a review and stakeholder consultation process undertaken in 2022 and 2023.
 
 The vision of the Irish Maritime Directorate Strategy 2021 – 2025 is to have a safe, sustainable maritime transport sector and to facilitate competitive maritime transport services and safe use of the marine environment. One of the Core Objectives of the Strategy is to "Enhance Maritime Safety" and this objective underlies the work of the Irish Maritime Directorate in relation to the safety of recreational craft. In accordance with the Department of Transport Statement of Strategy 2023 – 2025, safety is at the heart of transport policy. The approach to maritime safety involves a combination of policy development, statutory regulation, safety awareness promotion and enforcement.
 
-##### **Who is the Code for?**
+##### Who is the Code for?
 
 This Code of Practice for the Safe Operation of Recreational Craft is intended for use by owners, operators and users of recreational craft. Recreational craft are vessels used for leisure or sport purposes, regardless of their means of propulsion. They are also sometimes referred to as pleasure craft.
 
 This Code applies to all recreational craft operating in Irish waters, including:
 
 - , **Sailing craft**
-- , **Boats used for recreational**  **angling**
-- , **Personal watercraft**  **(e.g. jet skis)**
+- , **Boats used for recreational angling**
+- , **Personal watercraft (e.g. jet skis)**
 - , **Rowing boats**
 - , **Canoes, kayaks**
-- , **Stand-Up Paddleboards (when**  **used for navigation)**
-- , **Motor boats, ski boats,**  **powerboats, sports boats and**  **dive boats**
+- , **Stand-Up Paddleboards (when used for navigation)**
+- , **Motor boats, ski boats, powerboats, sports boats and dive boats**
 - , **Windsurfers**
 - , **Non-powered craft.**
 
@@ -383,9 +380,9 @@ The Irish Maritime Administration encourages all those engaged in leisure pursui
 
 In the tables, all rows that contain a tick mark or number indicate a mandatory and/or recommended requirement for the type of craft indicated. Any mention of 'miles' in the Code of Practice is a reference to nautical miles.
 
-##### **Are you serious about your safety** **on the water? Make time for** **Maritime Safety.**
+##### Are you serious about your safety on the water? Make time for Maritime Safety.
 
-##### **Amendments**
+##### Amendments
 
 The Code of Practice will be kept under review to ensure that it remains up to date. Revisions will be posted from time to time on the website of the Department of Transport (https://www.gov.ie/en/ publication/66ff7e-safe-operationof-recreational-craft/) and on www.safetyonthewater.ie.
 
@@ -399,7 +396,7 @@ Persons engaged in water based activities are encouraged to learn to swim and to
 
 Ph: + 353 1 678 3434 Email: marineleisuresafety@transport.gov.ie
 
-##### **Think and Prepare Safety** **Reminders**
+##### Think and Prepare Safety Reminders
 
 The following pages present important safety recommendations, checklists and information to be considered each time you plan to take to the water.
 
@@ -410,11 +407,11 @@ The following pages present important safety recommendations, checklists and inf
 
 ##### Checklist of Basic Requirements and Advice
 
-**It is recommended that all owners and users of recreational craft**  **should follow this Checklist of Basic Requirements and Advice both before**  **going on the water and while on the water:**
+**It is recommended that all owners and users of recreational craft should follow this Checklist of Basic Requirements and Advice both before going on the water and while on the water:**
 
 - **Get training** from an approved training provider in the correct use of the type of craft you wish to use (See Appendix 9);
 - **Wear a Personal Flotation Device/Lifejacket:** Know about the legal requirements in relation to the wearing and carrying of Personal Flotation Devices/Lifejackets and the need for the proper care and maintenance of such devices. These requirements are dealt with in Part A of the Code of Practice;
-- **Check current weather forecasts and sea/lake/river conditions prior to**  **departure** and plan your voyage accordingly (see Appendix 6, Weather, Sea States and Tides);
+- **Check current weather forecasts and sea/lake/river conditions prior to departure** and plan your voyage accordingly (see Appendix 6, Weather, Sea States and Tides);
 - **Check for any Hazards and Risks and Prepare a Passage Plan** See Appendix 8 of the Code of Practice for an example of a passage planning template and note the information on hazards and risk assessment on pages 10 – 16. Assess the hazards and risks before leaving shore but continue to be aware during your trip as the conditions can change;
 - **Avoid operating alone:** Be aware of the additional risks involved with single person operation when there is nobody else on board or nearby to help you or to raise the alarm. Make sure you have an effective means of quickly re-boarding your craft in the event that you fall overboard;
 - **Carry out Pre-Departure Safety Checks and Briefing**  Check your craft and safety equipment. All persons on board should know what to do in the event of an emergency, where the safety/emergency equipment is on board, e.g. flares, radio equipment, lifejackets, etc., and how to use the equipment;
@@ -426,8 +423,8 @@ The following pages present important safety recommendations, checklists and inf
 - **Tell someone about the plans for your trip a designated person ashore** should know your departure and return times, where you are going, and what to do to raise the alarm if necessary. See page 20 for a suggested information template;
 - **Let the Coast Guard know:** Before you go out on the water, it is recommended that all recreational craft users log a Traffic Report message via the nearest Coast Guard Radio Station – see page 18 for further information;
 - **Bring a dependable means of communication.** VHF radio equipment is the recommended method of communication and craft users should be familiar with its use. Mobile phones should not be relied on and should only be considered as a back up means of communication. Where mobile phone use is proposed, the phone should be in a waterproof pouch with a lanyard, be fully charged at all times and the signal strength and charge indicator should be regularly checked while the vessel is underway;
-- **Consider bringing an appropriate Personal Locator Beacon (PLB) or**  **Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert – See sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including the registration of such devices;
-- **Be responsible do not be under the influence of alcohol or drugs**  **during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
+- **Consider bringing an appropriate Personal Locator Beacon (PLB) or Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert – See sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including the registration of such devices;
+- **Be responsible do not be under the influence of alcohol or drugs during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
 - **Be aware of and recognise the symptoms of fatigue** get proper sleep and rest before your journey;
 - **Wear suitable clothing and footwear;**
 
@@ -438,16 +435,16 @@ The following pages present important safety recommendations, checklists and inf
 ##### Checklist of Basic Requirements and Advice
 
 - **Float to live:** If you unexpectedly fall into the water, the initial cold shock can cause you to gasp, breathe uncontrollably, breathe in water and panic. If you are not wearing a Personal Flotation Device or lifejacket, lay your head back with ears submerged. Stay calm, try to relax and breath normally. Try to float or tread water while you catch your breath. A properly fitted lifejacket will keep your head above water, ensuring you gasp air. Once the cold shock has passed, try to get hold of something that will help you float and get as much of your body out of the water as possible. To lessen heat escape, keep your legs together with arms and elbows by your side. Once you are calm, call for help;
-- **In a marine emergency**, raise the alarm on **VHF Channel 16** or **call 999** **or 112** and **ask for the Coast Guard**.
+- **In a marine emergency**, raise the alarm on **VHF Channel 16** or **call 999 or 112** and **ask for the Coast Guard**.
 
 ![](assets/p021-f02.webp)
 ![](assets/p022-f01.webp)
 
-##### **What is a Hazard?**
+##### What is a Hazard?
 
 A Hazard is something that could cause harm to you or others.
 
-##### **What is a Risk?**
+##### What is a Risk?
 
 A Risk is the likelihood of harm being caused if you are exposed to a Hazard.
 
@@ -466,7 +463,7 @@ It is recommended that before you go out on the water, you carry out a hazard id
 
 ![](assets/p023-f01.webp)
 
-**Risk**  **Assessment** **Risks**  **Associated**  **with** **Hazards** **Control**  **Measures in**  **Place** **Evaluate**  **and Monitor**  **Control**  **Measures** **Identify**  **Hazards**
+**Risk Assessment Risks Associated with Hazards Control Measures in Place Evaluate and Monitor Control Measures Identify Hazards**
 
 Identifying hazards will depend on the type of recreational craft activity you are taking part in. A common hazard for all users is adverse weather conditions or forecast. Weather plays a big role in safety on the water.
 
@@ -494,7 +491,7 @@ Below is an example of a template that could be used to assist with conducting a
 
 **It is important to remain aware of your situation on the water.**
 
-##### **Assess the hazards and risks** *before* **leaving shore but continue to be** **aware** *during* **your trip as the conditions can change.**
+##### **Assess the hazards and risks** *before* **leaving shore but continue to be aware** *during* **your trip as the conditions can change.**
 
 There are many types of hazards and associated risks and these can vary depending on a range of factors that present themselves both before and during a trip. The following Table lists some possible hazards. The list is not exhaustive but is presented to provoke and encourage thought before a trip is commenced and during a trip.
 
@@ -523,9 +520,8 @@ There are many types of hazards and associated risks and these can vary dependin
 
 ![](assets/p027-f01.webp)
 
-|  | | | |
-| --- | --- | --- | --- |
 | Possible Hazard | Risk associated with the Hazard | Control Measure/Mitigation |
+| --- | --- | --- |
 | Lack of Knowledge of Local Hazards, e.g. rough water, fast flowing water, areas of shallow water, flooded river, debris in the water | Dangerous sea/water conditions. Unknown obstacles/ dangers. | Plan your voyage. |
 | Tides | Fast flowing tide. Being swept out to sea. | Check tide times. Avoid having to return against a fast-flowing tide. Carry enough fuel for your journey plus some reserve. |
 | Lack of Training. Unqualified coaches/persons Age and level of experience of those on board. Lack of Knowledge re. how to use equipment such as VHF radio, rescue equipment. | Lack of Knowledge regarding what to do in an emergency. | Get appropriate training from an approved training provider. |
@@ -547,7 +543,7 @@ It is important to be aware of and to recognise the symptoms of fatigue, which c
 - Stress
 - Over-estimating your abilities.
 
-##### **Symptoms of fatigue include**
+##### Symptoms of fatigue include
 
 - Mental confusion or judgement errors
 - Inability to focus
@@ -556,7 +552,7 @@ It is important to be aware of and to recognise the symptoms of fatigue, which c
 - Increased irritability
 - Reduced concern for safety.
 
-##### **Some precautions**
+##### Some precautions
 
 - Proper Sleep and Rest before the journey
 - Dress appropriately for the weather
@@ -570,7 +566,7 @@ It is important to be aware of and to recognise the symptoms of fatigue, which c
 
 Before you go out on the water, it is recommended that all recreational craft users log a Traffic Report message (TR) via the nearest Coast Guard Radio Station. Marine Notice No. 61 of 2020 provides information regarding Irish Coast Guard VHF working channels. There is no charge for this service.
 
-Please note, however, that it is still the responsibility of your designated contact person ashore to report any concerns if your boat is overdue in returning from a voyage. **The Irish Coast Guard will not initiate overdue**  **procedures based on Traffic Report messages.**
+Please note, however, that it is still the responsibility of your designated contact person ashore to report any concerns if your boat is overdue in returning from a voyage. **The Irish Coast Guard will not initiate overdue procedures based on Traffic Report messages.**
 
 In the event of an emergency, a TR will help rescue authorities know where to start looking and how many people are aboard your vessel. When you have completed your trip and have arrived at your destination, please remember to close the TR via VHF radio or phone to confirm that you have safely completed your voyage. Failing to close the TR will not initiate a search. Your shore contact should raise an alarm from ashore if you fail to return as planned.
 
@@ -588,9 +584,8 @@ A TR can be created by VHF radio (Channel 16 or IRCG VHF working channels) or by
 
 Information to create a TR should include the following:
 
-|  |
-| --- |
 | Traffic Report Message (TR) | |
+| --- | --- |
 | Date: |
 | Vessel Name (and Call Sign): |
 | Vessel Type: | |
@@ -607,7 +602,7 @@ It is most important to always ensure that a designated person ashore is aware o
 
 The following is a suggested information template for your Shore-based Contact Person:
 
-##### **Shore-based Contact Person Template**
+##### Shore-based Contact Person Template
 
 | Vessel name and description including Call Sign | Date |
 | --- | --- |
@@ -624,7 +619,7 @@ The following is a suggested information template for your Shore-based Contact P
 
 whether it applies to all recreational craft or to particular types of craft depending on the size of the craft.
 
-##### **1.1 Statutory requirements for** **recreational craft**
+#### 1.1 Statutory requirements for recreational craft
 
 Part A of the Code lists and explains the legislation that applies to recreational craft operating within Irish waters. Owners and operators of such craft must comply with the legislation. Statutory requirements arise from Irish maritime legislation, European Union Directives and the State's obligations under various international maritime conventions adopted by the International Maritime Organization (IMO) and other international maritime bodies.
 
@@ -632,19 +627,19 @@ In addition, a local authority, harbour authority and Waterways Ireland have pow
 
 Legislation comprises primary legislation such as the Merchant Shipping Acts 1894 to 2022 and associated secondary legislation in the form of Statutory Instruments (Merchant Shipping Rules and Regulations).
 
-##### **1.1.1 Marine Notices – Get on the** **List!**
+##### 1.1.1 Marine Notices – Get on the List!
 
 Marine Notices are published by the Department of Transport throughout the year to publicise important safety, regulatory and other information relating to the maritime sector in Ireland, including construction works or surveys at sea that affect navigation.
 
-**You can see the detail of Irish**  **Maritime Legislation on the Irish**  **Statute Book at**
+**You can see the detail of Irish Maritime Legislation on the Irish Statute Book at**
 
-**www.irishstatutebook.ie**  **or**  **https://www.irishstatutebook.ie**
+**www.irishstatutebook.ie or https://www.irishstatutebook.ie**
 
 Marine Notices from current and past years that continue to apply are available on the Department of Transport webpage at www.gov.ie.
 
 While much of the national maritime law is mainly directed at commercial shipping, there are certain parts of it that apply to recreational craft and this is set out in Table A. Table A lists the relevant legislation and indicates
 
-**If you would like to be added to**  **the email circulation list for new**  **Marine Notices, send a request to**  **marinenotices@transport.gov.ie.**
+**If you would like to be added to the email circulation list for new Marine Notices, send a request to marinenotices@transport.gov.ie.**
 
 The Commissioners of Irish Lights, Waterways Ireland, harbour and local authorities also issue marine notices or notices to mariners from time to time for waters under their jurisdiction. For example, the Waterways Ireland Special Marine
 
@@ -691,7 +686,7 @@ Motor boats form a significant section of the recreational craft market. For the
 
 Part B contains recommendations rather than statutory requirements.
 
-#### **Note:**
+#### Note:
 
 For the purpose of Part B, sailing craft are considered to be craft primarily propelled by harnessing the power of the wind. This covers all forms of day boats, inshore and offshore cruisers, regardless of size, and incorporates competitive and non-competitive boats.
 
@@ -741,7 +736,7 @@ A number of regulations in Chapter V of the International Convention for the Saf
 
 *Pages 40–40*
 
-#### **1.2.3.2 Obligations under the Port** **Reception Facilities Directive**
+#### 1.2.3.2 Obligations under the Port Reception Facilities Directive
 
 ### Prevention of pollution by garbage from ships – Annex V of MARPOL
 
@@ -758,7 +753,7 @@ All recreational craft must comply with the following requirements in relation t
 - (b) It is prohibited to dispose of cooking oil into the sea;
 - (c) The disposal into the sea of food wastes must be made as far away as practicable from the nearest land but is in any case prohibited if the distance from the nearest land is less than 12 nautical miles.
 
-Additionally, **recreational craft of 12**  **metres or more** in length overall must display placards which notify the crew of the requirements concerning the disposal of garbage.
+Additionally, **recreational craft of 12 metres or more** in length overall must display placards which notify the crew of the requirements concerning the disposal of garbage.
 
 Recreational craft users should be aware of and comply with port authority and local authority waste reception and handling plans. Attention is also drawn to the obligations under the EU Port Reception Facilities Regulations 2022
 
@@ -788,7 +783,7 @@ A lifejacket is designed to prevent drowning and must be capable of returning th
 
 If oil or hazardous and noxious substances are seen in the sea, the master of a vessel should report it to the Irish Coast Guard or, if such substances are seen inside harbour limits, to the harbour master or person performing the functions of the harbour master in relation to the harbour.
 
-#### **Legislative Requirements**
+#### Legislative Requirements
 
 ▪ Pleasure Craft (Personal Flotation Devices and Operation) (Safety) Regulations 2005 (S.I. No. 921 of 2005), as amended by the Pleasure Craft (Personal Flotation Devices and Operation) (Safety) (Amendment) Regulations 2012 (S.I. No. 349 of 2012) and the
 
@@ -811,7 +806,7 @@ The PFD/lifejacket requirements under the Regulations do not apply to a person o
 
 The following provisions apply to all recreational craft:
 
-**All persons on board any craft of**  **less than 7 m in length must wear**  **a personal flotation device (PFD)**  **or a lifejacket while on board an**  **open craft or while on the deck of**  **a decked craft, other than when**  **the craft is made fast to the shore.**
+**All persons on board any craft of less than 7 m in length must wear a personal flotation device (PFD) or a lifejacket while on board an open craft or while on the deck of a decked craft, other than when the craft is made fast to the shore.**
 
 - (a) is wearing, putting on or taking off scuba diving equipment or
 - (b) is about to engage in, or has just completed swimming (including snorkelling) from the craft.
@@ -823,13 +818,13 @@ The following provisions apply to all recreational craft:
 - The master or owner of any craft is required to ensure that either a PFD or a lifejacket is carried on the craft for each person on board.
 - The master or owner of a craft is required to take all reasonable steps to ensure that all persons under the age of 16 years wear a PFD/lifejacket while on board an open craft or while on the deck of a decked craft.
 
-**Every person on a personal** **watercraft is required to wear a**  **personal flotation device (PFD)**  **or a lifejacket at all times while**  **on board or being towed in any**  **manner by a personal watercraft.**
+**Every person on a personal watercraft is required to wear a personal flotation device (PFD) or a lifejacket at all times while on board or being towed in any manner by a personal watercraft.**
 
 ▪ The master or owner of a PWC is required to take all reasonable steps to ensure that a person under the age of 16 years complies with the requirement to wear a PFD/lifejacket while on board or being towed by a PWC.
 
 The term "fast power craft" means a craft that can attain a speed through or over water of 17 knots or more.
 
-**A person under the age of 16**  **years should not be allowed to**  **operate or control a personal**  **watercraft such as a jet ski or a**  **fast power craft that can attain a**  **speed through or over water of 17**  **knots or more.**
+**A person under the age of 16 years should not be allowed to operate or control a personal watercraft such as a jet ski or a fast power craft that can attain a speed through or over water of 17 knots or more.**
 
 ### Lifejacket regulations for Waterskiing, Wake Boarding, Parasailing and other towed rides
 
@@ -837,7 +832,7 @@ The term "fast power craft" means a craft that can attain a speed through or ove
 
 The Pleasure Craft (Personal Flotation Devices and Operation) (Safety) Regulations 2005 (S.I. No. 921 of 2005), as amended, apply as follows to water skiing, wake boarding, parasailing and other towed rides:
 
-**A person under the age of 12**  **years should not be allowed to**  **operate or control a craft with an**  **engine rating of more than 5 hp**  **(3.7 kW).**
+**A person under the age of 12 years should not be allowed to operate or control a craft with an engine rating of more than 5 hp (3.7 kW).**
 
 ▪ The master or owner of a craft with an engine rating of more than 5 hp (3.7 kW) is required to take all reasonable steps to ensure that a person under the age of 12 years does not operate or control the craft.
 
@@ -848,7 +843,7 @@ The Pleasure Craft (Personal Flotation Devices and Operation) (Safety) Regulatio
 
 *Pages 43–43*
 
-**Be responsible – do not be under**  **the influence of alcohol or drugs**  **during a trip**
+**Be responsible – do not be under the influence of alcohol or drugs during a trip**
 
 More information on PFD/lifejackets is set out in Appendix 5.
 
@@ -867,7 +862,7 @@ drugs or of drugs and alcohol in circumstances that could affect the safety of p
 
 *Pages 44–45*
 
-**Under the Maritime Safety Act**  **2005, authorised persons or a**  **member of the Garda Síochána**  **have powers to take enforcement**  **action in a range of circumstances,**  **including when a person is**  **operating a craft in a manner that**  **poses a risk or danger to other**  **persons. It is also an offence to**  **operate a craft in Irish waters**  **without reasonable consideration**  **of other persons using those**  **waters or at a speed that is**  **unreasonable having regard to**  **the circumstances and the place**  **where the craft is operating.**
+**Under the Maritime Safety Act 2005, authorised persons or a member of the Garda Síochána have powers to take enforcement action in a range of circumstances, including when a person is operating a craft in a manner that poses a risk or danger to other persons. It is also an offence to operate a craft in Irish waters without reasonable consideration of other persons using those waters or at a speed that is unreasonable having regard to the circumstances and the place where the craft is operating.**
 
 ▪ Any person being towed or on board a vessel or object of any kind that is being towed by a pleasure craft shall not consume alcohol or drugs or any combination of drugs or drugs and alcohol.
 
@@ -879,7 +874,7 @@ Authorised Officers include members of the Garda Síochána, Naval Service, Harb
 
 The Maritime Safety Act 2005 (No. 11 of 2005), as amended, also contains prohibitions on operating a vessel in Irish waters while under the influence of alcohol or drugs (see section 1.7).
 
-**A member of the Garda Síochána**  **who reasonably suspects that**  **a person is committing or has**  **committed an offence under Part**  **2 of the Maritime Safety Act 2005**  **or section 23 or 24 of that Act**  **involving careless or dangerous**  **navigation or operation of a craft**  **may arrest without warrant the**  **person.**
+**A member of the Garda Síochána who reasonably suspects that a person is committing or has committed an offence under Part 2 of the Maritime Safety Act 2005 or section 23 or 24 of that Act involving careless or dangerous navigation or operation of a craft may arrest without warrant the person.**
 
 and construction of leisure boats and personal watercraft between 2.5 metres and 24 metres in length, such as sailing craft, motor boats and jet skis. It also lays down particular requirements for manufacturers, importers, private importers and distributors of watercraft. The following watercraft products come within the scope of the Directive:
 
@@ -897,13 +892,13 @@ Directive 2014/90/EU sets the performance and testing standards for marine safet
 - Propulsion engines installed or specifically intended for installation in or on watercraft, or subject to major engine modification;
 - Watercraft subject to major craft conversion.
 
-**When purchasing marine equipment**  **other than PFDs, ensure it always**  **carries the approval wheel mark**  **shown below as required by**  **legislation.**
+**When purchasing marine equipment other than PFDs, ensure it always carries the approval wheel mark shown below as required by legislation.**
 
 ![](assets/p045-f01.webp)
 
-*Marine Equipment*  *Directive approval*  *Wheelmark*
+*Marine Equipment Directive approval Wheelmark*
 
-**In the case of a**  **PFD, ensure it**  **always carries the**  **approval CE mark**  **shown opposite or**  **the approval wheel**  **mark shown above.**
+**In the case of a PFD, ensure it always carries the approval CE mark shown opposite or the approval wheel mark shown above.**
 
 ![](assets/p045-f02.webp)
 
@@ -913,7 +908,7 @@ Under Directive 2013/53/EU, any watercraft falling under its scope (whether new 
 
 *Pages 45–48*
 
-#### **Summary of Directive**
+#### Summary of Directive
 
 Directive 2013/53/EU updates legislative requirements in Ireland dating from June 1998 for the design
 
@@ -929,7 +924,7 @@ requirements cover technical, safety and environmental specifications.
 
 Directive 94/25/EC, amended by Directive 2003/44/EC, continues to apply to recreational craft, personal watercraft, components or propulsion engines placed on the EU market for the first time before 18 January 2017.
 
-#### **Exempted watercraft**
+#### Exempted watercraft
 
 Directive 2013/53/EU does not apply to some watercraft products intended for sports and leisure purposes as listed in Article 2.2 of the Directive. However, particular products are required to be labelled as specified in the Directive. With regard to the design and construction requirements, specified in Part A of Annex 1, the Directive does not apply to the following products:
 
@@ -941,7 +936,7 @@ Directive 2013/53/EU does not apply to some watercraft products intended for spo
 
 Certain exemptions with regard to exhaust and noise emission requirements also apply as set out in the Directive.
 
-#### **Design categories for watercraft** **coming within the scope of the** **Directive**
+#### Design categories for watercraft coming within the scope of the Directive
 
 The Directive specifies design categories (A, B, C and D) for watercraft based on suitability for navigation conditions such as ranges of wind force and significant wave height. Further information on these design categories can be found in Part A of Annex 1 to the Directive,
 
@@ -979,7 +974,7 @@ Other essential requirements in the Directive include:
 - a written manual in a language easily understood by the end-user, to accompany all watercraft to ensure their safe use;
 - sufficient structure, stability and
 
-#### **CE marking and essential** **requirements**
+#### CE marking and essential requirements
 
 All watercraft, components and propulsion engines are subject to CE marking, indicating that a product complies with the Directive. In the case of a watercraft, CE marking must be affixed to the Watercraft Builder's Plate, mounted separately from the craft's identification number, and in the case of a propulsion engine, directly on the engine. In the case of a component,
 
@@ -991,11 +986,11 @@ All watercraft, components and propulsion engines are subject to CE marking, ind
 
 administration of the Unique Code of the Manufacturer (UCM) and appointed the Marine Survey Office as the competent authority for assigning the UCM.
 
-See Appendix 7 for advice on purchasing products that fall within the scope of the recreational craft and personal watercraft Directive 2013/53/EU. From time to time the European Commission issues Safety Alerts via the **Rapid Exchange of**  **Information System (RAPEX)** on unsafe consumer products. The system may be accessed at https:// ec.europa.eu/safety-gate-alerts/ screen/webReport#weeklyReports.
+See Appendix 7 for advice on purchasing products that fall within the scope of the recreational craft and personal watercraft Directive 2013/53/EU. From time to time the European Commission issues Safety Alerts via the **Rapid Exchange of Information System (RAPEX)** on unsafe consumer products. The system may be accessed at https:// ec.europa.eu/safety-gate-alerts/ screen/webReport#weeklyReports.
 
 ![CE Plate for Category 'C' boat](assets/p048-f01.webp)
 
-#### **European Union (Recreational** **Craft and Personal Watercraft)** **Regulations**
+#### European Union (Recreational Craft and Personal Watercraft) Regulations
 
 The provisions of the Directive are given effect in Irish law by the European Union (Recreational Craft and Personal Watercraft) Regulations 2017 (S.I. No. 65 of 2017) as amended by S.I. No. 217 of 2017 and S.I. No. 288 of 2023. Attention is also drawn to Marine Notice No. 33 of 2015, Marine Notice No. 10 of 2017, Marine Notice No. 23 of 2017 and Marine Notice No. 44 of 2023 which provide further information regarding the requirements of the Directive and the related regulations.
 
@@ -1049,7 +1044,7 @@ The licence document will contain a unique Radio Call Sign for the craft and a M
 
 *Pages 50–52*
 
-**Emergency Position Indicating Radio**  **Beacons (EPIRBs)**
+**Emergency Position Indicating Radio Beacons (EPIRBs)**
 
 A 406 MHz EPIRB is a radio transmitter that can be activated in an emergency situation to raise a distress alert. (Refer to Marine Notice No. 81 of 2022).
 
@@ -1065,28 +1060,28 @@ Although the Cospas-Sarsat System is designed to independently locate
 
 activated EPIRBs with accuracy using doppler techniques, newer beacons are available with an integrated GPS receiver chip for the EPIRB to determine its own location using signals from global navigation satellite systems (GNSS) such as GPS. In order to ensure the greatest degree of positional accuracy in the event of a GPS EPIRB activation, GPS EPIRBs must be programmed with Standard Location Protocol with the Maritime Mobile Service Identity (MMSI) number of the vessel.
 
-#### **Personal Locator Beacons (PLBs)**
+#### Personal Locator Beacons (PLBs)
 
 A Personal Locator Beacon or PLB is a portable radio transmitter and a personal life-saving appliance that can be attached to or form part of a personal flotation device. PLBs work on the same principle as EPIRBs. When correctly activated in an emergency situation, a PLB transmits a 406 MHz signal which is detected by the Cospas-Sarsat satellite system. The distress alert is then reported to search and rescue authorities and helps them in the detection and location of persons in distress.
 
-**All EPIRBs must be tested regularly**  **as per manufacturers instructions.**  **Care should also be taken to ensure**  **that the EPIRB battery is in date.**
+**All EPIRBs must be tested regularly as per manufacturers instructions. Care should also be taken to ensure that the EPIRB battery is in date.**
 
 - PLBs are designed to be carried by an individual.
 - EPIRBs can be manually activated or automatically activated on contact with water.
-- **PLBs usually can only be manually**  **activated but some models**  **activate on contact with water.**  The intended activity should be taken into account when selecting a PLB.
+- **PLBs usually can only be manually activated but some models activate on contact with water.**  The intended activity should be taken into account when selecting a PLB.
 - EPIRBs are designed to transmit while floating.
-- **PLBs MUST be held clear out of**  **the water for transmission.**
+- **PLBs MUST be held clear out of the water for transmission.**
 - The environmental survivability of EPIRBs is greater than that of PLBs.
 
-**All EPIRBs must be correctly**  **programmed and registered with**  **the MSO. Any changes to the**  **vessel's registered details must**  **be immediately notified to the**  **MSO.** Search and rescue (SAR) authorities rely on the EPIRB register in the event of an EPIRB activation. Correct programming and registration is essential to ensure that the SAR authorities have accurate, reliable and up to date information about a vessel and its contacts in the event of an emergency. It also allows any inadvertent false alerts to be quickly resolved without the unnecessary deployment of search and rescue resources. (Refer to Marine Notices Nos. 70 and 81 of 2022).
+**All EPIRBs must be correctly programmed and registered with the MSO. Any changes to the vessel's registered details must be immediately notified to the MSO.** Search and rescue (SAR) authorities rely on the EPIRB register in the event of an EPIRB activation. Correct programming and registration is essential to ensure that the SAR authorities have accurate, reliable and up to date information about a vessel and its contacts in the event of an emergency. It also allows any inadvertent false alerts to be quickly resolved without the unnecessary deployment of search and rescue resources. (Refer to Marine Notices Nos. 70 and 81 of 2022).
 
-In view of the above, a PLB is not considered to be a substitute for an EPIRB. However, **a PLB provides an**  **effective means of distress alerting**  **in a small craft if used correctly.**
+In view of the above, a PLB is not considered to be a substitute for an EPIRB. However, **a PLB provides an effective means of distress alerting in a small craft if used correctly.**
 
 It is recommended that PLBs carried on Irish vessels be the 406 MHz satellite type. It is also recommended that PLBs have an integrated GPS receiver. This is to enable greater position accuracy, hence a quicker response time in the event of activation. PLBs should be type approved by Cospas-Sarsat and certified in accordance with the Radio Equipment Directive 2014/53/ EU.
 
-**The wearing of a PLB by seafarers,**  **particularly those boating alone, is**  **recommended.**
+**The wearing of a PLB by seafarers, particularly those boating alone, is recommended.**
 
-A PLB does not require a ship radio licence but **all PLBs must**  **be correctly registered** with the Commission for Communications Regulation (ComReg). A PLB has a unique identification code which is part of its signal. Correct registration of PLBs is essential to ensure that the SAR authorities have accurate, reliable and up to date information and contacts in the event of an emergency.
+A PLB does not require a ship radio licence but **all PLBs must be correctly registered** with the Commission for Communications Regulation (ComReg). A PLB has a unique identification code which is part of its signal. Correct registration of PLBs is essential to ensure that the SAR authorities have accurate, reliable and up to date information and contacts in the event of an emergency.
 
 **Note:** Compliance with the Radio Equipment Directive 2014/53/ EU is indicated by a "CE Mark of Conformity".
 
@@ -1098,7 +1093,7 @@ ComReg has an online registration facility for PLB devices in Ireland – See Ma
 
 *Pages 52–52*
 
-#### **1.3 Legislation applicable to** **recreational craft greater than** **12 metres in length**
+#### 1.3 Legislation applicable to recreational craft greater than 12 metres in length
 
 ### Nautical charts and publications
 
@@ -1140,7 +1135,7 @@ Website: www.comreg.ie Email: licensing@comreg.ie Phone: (01) 804 9668 (Consumer
 
 *Pages 53–53*
 
-#### **1.4 Legislation applicable to** **recreational craft greater than** **15 net registered tonnes (NRT)**
+#### 1.4 Legislation applicable to recreational craft greater than 15 net registered tonnes (NRT)
 
 ### Registration of recreational craft – Mercantile Marine Act 1955 as amended
 
@@ -1150,13 +1145,13 @@ Applicable legislation:
 
 Mercantile Marine Act 1955, as amended.
 
-*"An Act to provide for the national*  *character, ownership and registry of*  *Irish ships, for the mortgage, sale,*  *transfer and measurement of tonnage*  *of such ships."*
+*"An Act to provide for the national character, ownership and registry of Irish ships, for the mortgage, sale, transfer and measurement of tonnage of such ships."*
 
 Registration imparts nationality on a vessel and brings it within the legal jurisdiction of the flag it flies. Therefore, Irish law applies to an Irish Flagged vessel even though it may be travelling worldwide. A vessel's registration papers establish its bona fides in a very similar manner as a national passport does for an individual. Registration may establish criminal jurisdiction in the event of an incident or accident in international waters.
 
 A major advantage of registration is the establishment of Title to the vessel, i.e. who actually owns it. This is essential if planning to take the boat overseas. There are also financial aspects to registration – lending institutions will only offer marine mortgages on registered craft, and mortgages on all such craft are recorded.
 
-**NOTE: A recreational craft that**  **is less than 12 metres in length**  **that goes out to sea or attempts to**  **go out to sea is required to carry**  **an Illustrated Table of Life Saving**  **Signals.**
+**NOTE: A recreational craft that is less than 12 metres in length that goes out to sea or attempts to go out to sea is required to carry an Illustrated Table of Life Saving Signals.**
 
 It is also possible to carry digital publications.
 
@@ -1206,7 +1201,7 @@ The new ship registration regime will not come into operation until the necessar
 
 *Pages 56–56*
 
-#### **1.5 Legislation applicable** **to recreational craft of 13.7** **metres in length and greater**
+#### 1.5 Legislation applicable to recreational craft of 13.7 metres in length and greater
 
 ### Lifesaving and Safety Equipment
 
@@ -1254,18 +1249,18 @@ There are different Rules for craft constructed before and after 1986, as follow
 
 Craft in this category are unlikely to proceed to sea and will always operate in smooth or partially smooth waters. If they do proceed to sea, it is usually during the period April to October, and they must remain within three miles of the coastline.
 
-#### **1.5.1.1 Class XII recreational craft** **constructed on or after 1 July** **1986 of 13.7 metres in length and** **greater but less than 21.3 metres** **in length**
+#### 1.5.1.1 Class XII recreational craft constructed on or after 1 July 1986 of 13.7 metres in length and greater but less than 21.3 metres in length
 
 These craft are covered by the Merchant Shipping (Life Saving Appliances) Rules 1993 – S.I. No. 380 of 1993.
 
-#### **Category (2)+ craft that are engaged** **on either:**
+#### Category (2)+ craft that are engaged on either:
 
 Coastal areas are divided into areas of "smooth waters", "partially smooth waters" and "to Sea". The specific areas are defined in a Marine Notice issued by the Department of Transport and are subject to periodic review. As of 2024, the relevant Marine Notice is Marine Notice No. 23 of 2023. This Marine Notice is available at www.gov.ie - https:// www.gov.ie/en/collection/e762fdmarine-notices/
 
 - A voyage to **sea**, in the course of which the craft is **more** than three miles from the coast, or
 - A voyage to sea during the months of November to March inclusive.
 
-#### **1.5.1.2 Class XII recreational craft** **constructed on or after 1 July** **1986 of 21.3 metres in length and** **greater**
+#### 1.5.1.2 Class XII recreational craft constructed on or after 1 July 1986 of 21.3 metres in length and greater
 
 These craft are covered by the Merchant Shipping (Life Saving Appliances) Rules 1993 – S.I. No. 380 of 1993.
 
@@ -1273,10 +1268,10 @@ Craft in this size range comprise two categories based on the area of operation 
 
 Craft greater than or equal to 21.3 metres in length and regardless of sea area operation must carry the lifesaving equipment set out in the following Table C. The Table lists the different lifesaving equipment and indicates what is required, depending on the size of the craft.
 
-#### **Category (1)\* craft that are either:**
+#### Category (1)\* craft that are either:
 
 - Engaged in voyages which **do not** proceed to sea, or
-- Which usually only **proceed to**  **sea** during the months of **April**  **to October** inclusive, on voyages during which the craft is **never**  **more** than three miles from the coast.
+- Which usually only **proceed to sea** during the months of **April to October** inclusive, on voyages during which the craft is **never more** than three miles from the coast.
 
 **Table C: Class XII boats – Mandatory Lifesaving Equipment**
 
@@ -1360,7 +1355,7 @@ While there are different sets of Rules which may apply to a recreational craft 
 | Fire hose spray nozzle for machinery spaces |  |  | ✓ |
 | Fireman's axe |  |  | ✓ |
 
-\* Power driven fire pumps may be driven from the main engine. However, if this option is used, a second manual fire pump, external to the machinery spaces, must also be supplied. This additional manual pump must be able to supply a 6 metre jet of water through a 10 mm nozzle.
+<sup>\*</sup> Power driven fire pumps may be driven from the main engine. However, if this option is used, a second manual fire pump, external to the machinery spaces, must also be supplied. This additional manual pump must be able to supply a 6 metre jet of water through a 10 mm nozzle.
 
 ### Recreational craft less than 13.7 metres in length
 
@@ -1415,7 +1410,7 @@ The bye-laws were amended in 1994 to prevent the discharge of sewage directly in
 
 *Pages 63–63*
 
-#### **1.6.2 Navigation on the Shannon**
+#### 1.6.2 Navigation on the Shannon
 
 ### Canal System Navigation
 
@@ -1452,7 +1447,7 @@ One of the primary purposes of this Act is to strengthen the law against imprope
 
 Buoys, Beacons and Perches are
 
-**A member of the Garda Síochána who**  **reasonably suspects that a person**  **is committing or has committed an**  **offence under Part 2 of the Maritime**  **Safety Act 2005 or section 23 or**  **24 of that Act involving careless or**  **dangerous navigation or operation of**  **a craft may arrest without warrant the**  **person.**
+**A member of the Garda Síochána who reasonably suspects that a person is committing or has committed an offence under Part 2 of the Maritime Safety Act 2005 or section 23 or 24 of that Act involving careless or dangerous navigation or operation of a craft may arrest without warrant the person.**
 
 craft, to outlaw reckless behaviour in operating or on board vessels and to promote good practice in operating vessels generally. The Act also updates safety regulation-making provisions for passenger boats, fishing vessels and pleasure craft, and updates penalty and other provisions of certain related Acts.
 
@@ -1460,16 +1455,16 @@ The main provisions of the Act which affect recreational craft are as follows:
 
 The Local Government Management Agency website provides links to the individual websites for each local authority area – https://www.lgma. ie/en/irish-local-government/. It is recommended that checks are made with the relevant local authority for information on the beach bye-laws that may apply in that county.
 
-#### **Part 2 Personal Watercraft and** **Recreational Craft**
+#### Part 2 Personal Watercraft and Recreational Craft
 
 The main provisions of this Part are:
 
-- Clear powers for local authorities, Waterways Ireland, harbour companies, Iarnród Éireann and, in respect of the six fishery harbour centres, the Minister for Agriculture, Food and the Marine, to make byelaws to regulate and control the use of jet skis and other fast powered recreational craft.
+- Clear powers for local authorities, Waterways Ireland, harbour companies, Iarnród Éireann and, in respect of the six fishery harbour centres, the Minister for Agriculture, Food and the Marine, to make bye-laws to regulate and control the use of jet skis and other fast powered recreational craft.
 - The appointment by local authorities, Waterways Ireland, harbour companies, Iarnród Éireann and, in respect of the six fishery harbour centres, the Minister for Agriculture, Food and the Marine, of authorised persons to enforce the provisions of the Act. The Garda Síochána also play a key role in enforcement.
 - The seizure, detention and forfeiture of craft involved in serious offences and the disqualification of serious offenders from operating the craft in question in the interest of public safety and heritage protection.
 - Fines of up to €2,000 on summary conviction for bye-law contraventions.
 
-#### **Part 3 Prohibitions relating to Vessels** **– Codes of Practice for the Safe** **Operation of Vessels**
+#### Part 3 Prohibitions relating to Vessels – Codes of Practice for the Safe Operation of Vessels
 
 The main provisions of this Part address:
 
@@ -1488,15 +1483,15 @@ or to imprisonment for a term not exceeding 6 months, or both, or on conviction 
 
 ▪ the preparation and publication of Codes of Practice to promote the proper and safe operation of vessels.
 
-#### **Part 4 Safety Regulations – Passenger** **Boats, Fishing Vessels and Pleasure** **Craft**
+#### Part 4 Safety Regulations – Passenger Boats, Fishing Vessels and Pleasure Craft
 
 ▪ The main provisions of this Part, as amended, update and restate Ministerial regulation-making provisions dating from 1992 in relation to passenger boats, fishing vessels and pleasure craft.
 
-#### **Part 5 Amendment of Certain** **Enactments**
+#### Part 5 Amendment of Certain Enactments
 
 This Part updates the offences, enforcement and penalty provisions in a number of related Acts, including those relating to fixed payment notices ("on-the-spot-fines").
 
-#### **Part 6 Provisions relating to the** **foreshore and to foreshore and** **aquaculture licences**
+#### Part 6 Provisions relating to the foreshore and to foreshore and aquaculture licences
 
 Part 6 amends certain provisions in the Foreshore Acts.
 
@@ -1506,7 +1501,7 @@ Part 6 amends certain provisions in the Foreshore Acts.
 
 *Pages 65–65*
 
-#### **1.8 Other legislation and** **considerations**
+#### 1.8 Other legislation and considerations
 
 ### Merchant Shipping (Salvage and Wreck) Act 1993 – Wrecks and stranded vessels
 
@@ -1519,18 +1514,18 @@ For example, where the use of recreational craft involves an employer/employee r
 - ▪ It is an offence to board or attempt to board any wrecked or stranded vessel without the permission of the master or owner of that vessel. This is unless acting in an emergency for the purpose of either saving the lives of shipwrecked persons or saving the vessel or any part of its cargo or apparel from destruction.
 - Any person authorised to raise or remove a wrecked or stranded vessel must exercise due care in carrying out such operations to prevent or minimise damage to the environment.
 
-#### **1.8.3 Environmental Pollution –** **dangerous waste and litter**
+#### 1.8.3 Environmental Pollution – dangerous waste and litter
 
 Certain wrecks may be protected under the National Monuments (Amendment) Act 1987 and a licence may be required from the Department of Housing, Local Government and Heritage to dive such wrecks.
 
 Marine litter is an increasing problem for the marine environment and can harm ocean ecosystems, wildlife and humans. Plastic litter can persist in the marine environment indefinitely. Recreational craft users have a role to play in ensuring that they act responsibly in the disposal of all food, domestic and operational wastes produced on board. This includes food wastes, paper products, rags, glass, metal, bottles, crockery, discarded fishing lines/hooks/nets, baby care products and other refuse from vessels. The basic principles are:
 
-#### **1.8.2 Other requirements for** **commercial recreational craft** **operations**
+#### 1.8.2 Other requirements for commercial recreational craft operations
 
 The main focus of this Code of Practice is the recreational use of craft in Irish waters. However, owners and operators of recreational craft are reminded that where such craft are operated on a commercial basis, certain other legislative requirements under other relevant legislation such as the Merchant Shipping Acts, the Sea Pollution Acts, and the Safety, Health and Welfare at Work Act 2005 (No. 10 of 2005) may apply in particular circumstances.
 
-- **Never put any refuse into the sea**  **or other water;**
-- **Retain any refuse on board, store**  **it in a container and dispose of it**  **correctly ashore, recycling where**  **possible.**
+- **Never put any refuse into the sea or other water;**
+- **Retain any refuse on board, store it in a container and dispose of it correctly ashore, recycling where possible.**
 
 ![Part B](assets/p067-g01.webp)Text on this page
 
@@ -1546,13 +1541,13 @@ Part B
 
 *Pages 69–72*
 
-**Sail and Motor Boats –**  **Coastal Operation**
+**Sail and Motor Boats – Coastal Operation**
 
 ![](assets/p070-f01.webp)
 
 #### Checklist of Basic Requirements and Advice
 
-**It is recommended that all owners and users of sail and motor boats**  **should follow this Checklist of Basic Requirements and Advice both before**  **going on the water and while on the water:**
+**It is recommended that all owners and users of sail and motor boats should follow this Checklist of Basic Requirements and Advice both before going on the water and while on the water:**
 
 - **Get training** from an approved training provider in the correct use of the type of craft you wish to use;
 - **Wear a Personal Flotation Device/Lifejacket:** Know about the legal requirements in relation to the wearing and carrying of Personal Flotation Devices/Lifejackets and the need for the proper care and maintenance of such devices. These requirements are dealt with in Part A of the Code of Practice. Select the proper type based on activity or boating conditions. See Marine Notice No. 32 of 2019;
@@ -1568,8 +1563,8 @@ Part B
 - **Tell someone about the plans for your trip** a designated person ashore should know your departure and return times, where you are going, and what to do to raise the alarm if necessary. See page 63 for a suggested information template;
 - **Let the Coast Guard know:** Before you go out on the water, it is recommended that all recreational craft users log a Traffic Report message via the nearest Coast Guard Radio Station – see page 61 for further information;
 - **Bring a dependable means of communication.** VHF radio equipment is the recommended method of communication and craft users should be familiar with its use. Mobile phones should not be relied on and should only be considered as a back up means of communication. Where mobile phone use is proposed, the phone should be in a waterproof pouch with a lanyard, be fully charged at all times and the signal strength and charge indicator should be regularly checked while the vessel is underway;
-- **Consider bringing an appropriate Personal Locator Beacon (PLB) or**  **Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert. See Marine Notice No. 25 of 2010 as amended, Marine Notice No. 38 of 2013, Marine Notice No. 70 of 2022 and sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including in relation to the registration of such devices;
-- **Be responsible do not be under the influence of alcohol or drugs**  **during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
+- **Consider bringing an appropriate Personal Locator Beacon (PLB) or Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert. See Marine Notice No. 25 of 2010 as amended, Marine Notice No. 38 of 2013, Marine Notice No. 70 of 2022 and sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including in relation to the registration of such devices;
+- **Be responsible do not be under the influence of alcohol or drugs during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
 - **Be aware of and recognise the symptoms of fatigue**  get proper sleep and rest before your journey;
 
 ![](assets/p072-f01.webp)
@@ -1578,7 +1573,7 @@ Part B
 
 - **Wear suitable clothing and footwear;**
 - **Float to live:** If you unexpectedly fall into the water, the initial cold shock can cause you to gasp, breathe uncontrollably, breathe in water and panic. If you are not wearing a Personal Flotation Device or lifejacket, lay your head back with ears submerged. Stay calm, try to relax and breath normally. Try to float or tread water while you catch your breath. A properly fitted lifejacket will keep your head above water, ensuring you gasp air. Once the cold shock has passed, try to get hold of something that will help you float and get as much of your body out of the water as possible. To lessen heat escape, keep your legs together with arms and elbows by your side. Once you are calm, call for help;
-- **In a marine emergency**, raise the alarm on **VHF Channel 16** or **call** **999** **or 112** and **ask for the Coast Guard**.
+- **In a marine emergency**, raise the alarm on **VHF Channel 16** or **call 999 or 112** and **ask for the Coast Guard**.
 
 ![](assets/p072-f02.webp)
 
@@ -1604,7 +1599,7 @@ All voyages, regardless of their purpose, duration or distance, require some ele
 - Capability of the crew on board take into account the experience and physical ability of the crew. Crews may be impacted by the cold, tiredness and seasickness and this could result in an overburdened skipper
 - Planned route utilising charts and pilotage information as required – make sure the crew is familiar
 
-**See Appendix 8 for an example of a**  **voyage/passage planning template.**
+**See Appendix 8 for an example of a voyage/passage planning template.**
 
 ### Traffic Report Messages – Let the Coast Guard know
 
@@ -1614,7 +1609,7 @@ Before you go out on the water, it is recommended that all recreational craft us
 
 Please note, however, that it is still the responsibility of your designated contact person ashore to report any
 
-concerns if your boat is overdue in returning from a voyage. **The Irish**  **Coast Guard will not initiate overdue**  **procedures based on Traffic Report**  **messages.**
+concerns if your boat is overdue in returning from a voyage. **The Irish Coast Guard will not initiate overdue procedures based on Traffic Report messages.**
 
 shore contact should raise an alarm from ashore if you fail to return as planned.
 
@@ -1622,9 +1617,9 @@ A TR can be created by VHF radio (Channel 16 or IRCG VHF working channels) or by
 
 In the event of an emergency, a TR will help rescue authorities know where to start looking and how many people are aboard your vessel. When you have completed your trip and have arrived at your destination, please remember to close the TR via VHF radio or phone to confirm that you have safely completed your voyage. Failing to close the TR will not initiate a search. Your
 
-- **+353 (0)1 662 0922 for MRCC**  **Dublin,**
-- **+353 (0)74 937 0103 for MRSC**  **Malin Head, or**
-- **+353 (0)66 947 6109 for MRSC**  **Valentia.**
+- **+353 (0)1 662 0922 for MRCC Dublin,**
+- **+353 (0)74 937 0103 for MRSC Malin Head, or**
+- **+353 (0)66 947 6109 for MRSC Valentia.**
 
 Information to create a TR should include the following:
 
@@ -1646,7 +1641,7 @@ knows what to do to raise the alarm if the need arises.
 
 It is most important to always ensure that a designated person ashore is aware of the intended voyage, departure and return times, and
 
-#### **Shore-based Contact Person Template**
+#### Shore-based Contact Person Template
 
 | Vessel name and description including Call Sign | Date |
 | --- | --- |
@@ -1684,7 +1679,7 @@ Response on the coast is provided by Search and Rescue Units (SRUs), which inclu
 
 Safety cards are an acceptable way of providing the above information.
 
-#### **2.4 Recommended safety** **equipment**
+#### 2.4 Recommended safety equipment
 
 On sailboats and motor boats less than 13.7 metres in length, the safety equipment carried should reflect the boat's function and area of operation.
 
@@ -1720,7 +1715,7 @@ The following paragraphs provide a list and description of each of the vessel ca
 
 *Pages 78–83*
 
-#### **2.4.2 Category B – Offshore**
+##### 2.4.2 Category B – Offshore
 
 - with Collision Regulations (see Appendix 1) or local navigation bye-laws;
 - be capable of operating in seas of up to 0.3 metres in height with occasional waves of maximum height 0.5 metres, and wind force up to Beaufort 4.
@@ -1731,11 +1726,11 @@ Boats in this category would generally be expected to be in excess of 7 metres i
 - undertake offshore passages of between 50 and 500 miles,
 - be capable of sustaining seas up to 4 metres in height and wind force up to Beaufort 8.
 
-#### **2.5 Safety Equipment Checklist**
+#### 2.5 Safety Equipment Checklist
 
 Table E sets out the recommended type and quantity of equipment that should be carried for each category of craft. The levels of recommended equipment should be regarded as a minimum. Owners are encouraged to equip boats to a higher standard.
 
-#### **2.4.3 Category C – Inshore**
+##### 2.4.3 Category C – Inshore
 
 Boats in this category would generally be expected to be in excess of 5 metres in length and -
 
@@ -1746,7 +1741,7 @@ Mariners should stow fire extinguishers and a hand-held VHF in the cockpit, wher
 
 It is recommended that auxillary motors for sailing yachts should be suitably sized for the intended area of operation and the vessel in question.
 
-#### **2.4.4 Category D – Sheltered** **waters**
+##### 2.4.4 Category D – Sheltered waters
 
 Boats in this category would generally be expected to:
 
@@ -1777,7 +1772,7 @@ Sail boat and motorboat – Offshore/ Coastal
 | 1.10 | Buoyancy sling with floating line – can be fitted in lieu of one horseshoe lifebelt. | ✓ | ✓ | ✓ |  |
 | 1.11 | Boarding Ladder. | ✓ | ✓ | ✓ | ✓ |
 
-\*Category C craft engaged on overnight coastal passages.
+<sup>\*</sup>Category C craft engaged on overnight coastal passages.
 
 | 2. | Flares (all to be within expiry date and manufacturer's instructions to be followed - see Chapter 11) | A | B | C | D |
 | --- | --- | --- | --- | --- | --- |
@@ -1817,11 +1812,11 @@ Notice No. 37 of 2017.
 
 # If carrying cooking equipment
 
-**\* Do not deploy the bucket overboard while the boat is moving.**
+**<sup>\* </sup>Do not deploy the bucket overboard while the boat is moving.**
 
-✓\* In craft with enclosed accommodation.
+<sup>✓</sup>\* In craft with enclosed accommodation.
 
-\*\* Where gas is installed.
+<sup>\*\* </sup>Where gas is installed.
 
 | 5. | Navigation Equipment | A | B | C | D |
 | --- | --- | --- | --- | --- | --- |
@@ -1852,7 +1847,7 @@ Notice No. 37 of 2017.
 | 6.5 | Softwood tapered plugs, located adjacent to all through hull underwater fittings. | ✓ | ✓ | ✓ |  |
 | 6.6 | All through hull fittings to be fitted with isolation valves. | ✓ | ✓ | ✓ |  |
 
-**\* Do not deploy the bucket overboard while the boat is moving.**
+**<sup>\* </sup>Do not deploy the bucket overboard while the boat is moving.**
 
 | 7. | Anchors and Warps | A | B | C | D |
 | --- | --- | --- | --- | --- | --- |
@@ -1865,9 +1860,6 @@ Notice No. 37 of 2017.
 | 8.1 | Emergency steering means, i.e. tiller for vessels fitted with wheel steering as their primary means of steering. | ✓ | ✓ | ✓ | ✓ |
 | 8.2 | Waterproof torch, capable of also being used for signalling. | ✓ | ✓ | ✓ | ✓ |
 | 8.3 | An appropriate tool kit and spare parts for the type of craft being used. | ✓ | ✓ | ✓ | ✓ |
-
-| 8. | General Equipment | A | B | C | D |
-| --- | --- | --- | --- | --- | --- |
 | 8.4 | Suitable secondary means of engine starting including battery, hand start or suitable jump leads. | ✓ | ✓ | ✓ |  |
 | 8.5 | Suitable First Aid Kit including a First Aid manual. | ✓ | ✓ | ✓ | ✓ |
 | 8.6 | Storm sails which can be quickly rigged, or the facility to deep reef sails on yachts. | ✓ | ✓ | ✓ |  |
@@ -1881,9 +1873,9 @@ Notice No. 37 of 2017.
 
 *Pages 83–84*
 
-#### **2.6 Special considerations for** **persons with disabilities**
+#### 2.6 Special considerations for persons with disabilities
 
-#### **2.7 Competitive use – Yachts**
+#### 2.7 Competitive use – Yachts
 
 The Irish Sailing Association, now known as Irish Sailing, is the national authority for sailboat racing in Ireland. All vessel owners/skippers participating competitively must be members of Irish Sailing and all such racing must comply with World
 
@@ -1903,13 +1895,13 @@ Irish Sailing provides Dive Boat Coxswain courses from time to time. There are a
 
 *Pages 84–84*
 
-#### **2.8 Dive Boat operations** **2.8.1 Training**
+#### 2.8 Dive Boat operations 2.8.1 Training
 
 ### Safety
 
 *Pages 84–85*
 
-**Dive boat operators should be**  **competent in the following:**
+**Dive boat operators should be competent in the following:**
 
 - Be familiar with and experienced in "picking up divers", recovery of equipment procedure in the water, and relevant hand signals.
 - Be aware of procedures for missing diver and missing pair of divers on the surface.
@@ -1934,7 +1926,7 @@ Dive boat operators are recommended to undertake appropriate training and surviv
 
 *Pages 85–85*
 
-#### **Dive boat users should observe the** **following additional precautions:**
+#### Dive boat users should observe the following additional precautions:
 
 - Be aware of weather forecast, tidal conditions and the bottom conditions for the dive site.
 - Ensure that there are at least two appropriate means of raising the alarm such as a VHF radio, a Personal Locator Beacon or flares.
@@ -1964,15 +1956,15 @@ Divers should carefully plan their dive, considering sea conditions, forecasted 
 
 Before starting a dive, recreational Scuba and Technical Divers are encouraged to log a Dive Traffic Report message (TR) with a Coast Guard Radio Station on VHF Channel 16 or by calling direct on a working channel. Marine Notice No. 61 of 2020 provides information regarding Irish Coast Guard VHF working channels. There is no charge for this service.
 
-A Dive TR should be closed out via VHF radio or phone when all divers are returned to the surface and the dive operation is completed. **The**  **Irish Coast Guard will not initiate**  **overdue procedures based on**  **Dive TRs which are not closed out**  **at the end of a dive.** It is still the responsibility of the Dive Boat Cox or your designated contact person ashore to report any concerns if divers or the dive boat are overdue in returning from a voyage.
+A Dive TR should be closed out via VHF radio or phone when all divers are returned to the surface and the dive operation is completed. **The Irish Coast Guard will not initiate overdue procedures based on Dive TRs which are not closed out at the end of a dive.** It is still the responsibility of the Dive Boat Cox or your designated contact person ashore to report any concerns if divers or the dive boat are overdue in returning from a voyage.
 
 The Dive TR provides the Coast Guard with an awareness of the diving activities and location information in the event of an emergency. The Dive TR will also help rescue authorities know where to start looking and how many people are aboard the vessel or in the water during the planned dive. It is recommended that every dive vessel is fitted with a VHF radio and carries a secondary means of communication such as a mobile phone in a waterproof case.
 
 A TR can be created by VHF radio (Channel 16 or IRCG VHF working channels) or by phoning the relevant Coast Guard Rescue Co-ordination Centre on:
 
-- **+353 (0)1 662 0922 for MRCC**  **Dublin,**
-- **+353 (0)74 937 0103 for MRSC**  **Malin Head, or**
-- **+353 (0)66 947 6109 for MRSC**  **Valentia.**
+- **+353 (0)1 662 0922 for MRCC Dublin,**
+- **+353 (0)74 937 0103 for MRSC Malin Head, or**
+- **+353 (0)66 947 6109 for MRSC Valentia.**
 
 Vessels engaged in recreational diving operations should ensure a designated person ashore is aware of the dive plans and intended return times of the dive group and knows what to do to raise the alarm if the need arises. See section 2.2.2 of this Code for a Shore-based Contact Person Template setting out the information to be provided.
 
@@ -1990,7 +1982,7 @@ Information to create a Dive TR should include the following:
 | Dive Duration: |
 | Air or Mixed Gas: |
 
-#### **2.8.5 Operation of RIBs as Dive** **Boats**
+#### 2.8.5 Operation of RIBs as Dive Boats
 
 requirements and recommendations relating to safety on board small fishing vessels and is available to view or download on www.gov.ie.
 
@@ -2004,7 +1996,7 @@ Attention is also drawn to Marine Notice No. 17 of 2019 regarding the safety of 
 
 Recreational boaters may also engage in **non-commercial potting** for lobster or crabs. Such activities are limited to a small number of pots and the catch is intended for the owner's table and not for commercial resale.
 
-The **Non-Commercial Pot Fishing**  **(Lobster and Crab) Regulations 2016**  **(S.I. No. 31 of 2016)**, provide a range of management measures for noncommercial pot fishing for crab and lobster. The measures apply since 1 February 2016 to non-licenced recreational boats fishing within the internal waters or territorial seas of the State. The measures include:
+The **Non-Commercial Pot Fishing (Lobster and Crab) Regulations 2016 (S.I. No. 31 of 2016)**, provide a range of management measures for non-commercial pot fishing for crab and lobster. The measures apply since 1 February 2016 to non-licenced recreational boats fishing within the internal waters or territorial seas of the State. The measures include:
 
 ### National Association
 
@@ -2027,9 +2019,9 @@ Diving Ireland is the National Governing Body for diving and recreational underw
 
 Boats engaged in non-commercial potting should have a suitable means of re-boarding in the event of a crew member falling overboard.
 
-Operators of boats engaged in noncommercial potting should be aware of a number of associated dangers including:
+Operators of boats engaged in non-commercial potting should be aware of a number of associated dangers including:
 
-**Attention is also drawn to Marine**  **Notice No. 31 of 2023, Advice re.**  **Use of appropriate Marker Buoys/** **Ropes when engaged in Pot Fishing**  **for lobster, crab or other fish or**  **shellfish, and the annexed Good**  **Practice Guide to Pot Marker Buoys.**  Persons who carry out pot fishing (whether commercially or noncommercially) are reminded of their obligations to other users of the sea. The use of too long a line of rope can result in a situation where even vessels that have taken a wide berth around marker buoys could have their propellers fouled by the rope. Do not use unsuitable 'floats' such as empty drink cans, plastic bottles and dark-coloured floats, which offer poor visibility and can be mistaken for floating debris.
+**Attention is also drawn to Marine Notice No. 31 of 2023, Advice re. Use of appropriate Marker Buoys/ Ropes when engaged in Pot Fishing for lobster, crab or other fish or shellfish, and the annexed Good Practice Guide to Pot Marker Buoys.**  Persons who carry out pot fishing (whether commercially or noncommercially) are reminded of their obligations to other users of the sea. The use of too long a line of rope can result in a situation where even vessels that have taken a wide berth around marker buoys could have their propellers fouled by the rope. Do not use unsuitable 'floats' such as empty drink cans, plastic bottles and dark-coloured floats, which offer poor visibility and can be mistaken for floating debris.
 
 - adverse effects on a vessel's handling or stability characteristics due to incorrect stowage of potting equipment or retro-fitting or poor installation of non-design items such as hydraulic pot haulers;
 - risk of becoming trapped in potting lines when shooting;
@@ -2073,7 +2065,7 @@ angler going to sea or fishing from a boat should consider:
 
 #### Checklist of Basic Requirements and Advice
 
-**It is recommended that all owners and users of sail and motor boats**  **should follow this Checklist of Basic Requirements and Advice both before**  **going on the water and while on the water:**
+**It is recommended that all owners and users of sail and motor boats should follow this Checklist of Basic Requirements and Advice both before going on the water and while on the water:**
 
 - **Get training** from an approved training provider in the correct use of the type of craft you wish to use;
 - **Wear a Personal Flotation Device/Lifejacket:** Know about the legal requirements in relation to the wearing and carrying of Personal Flotation Devices/Lifejackets and the need for the proper care and maintenance of such devices. These requirements are dealt with in Part A of the Code of Practice. Select the proper type based on activity or boating conditions. See Marine Notice No. 32 of 2019;
@@ -2089,8 +2081,8 @@ angler going to sea or fishing from a boat should consider:
 - **Tell someone about the plans for your trip** a designated person ashore should know your departure and return times, where you are going, and what to do to raise the alarm if necessary. See page 20 for a suggested information template;
 - **Let the Coast Guard know:** Before you go out on the water, it is recommended that all recreational craft users log a Traffic Report message via the nearest Coast Guard Radio Station – see page 18 for further information;
 - **Bring a dependable means of communication.** VHF radio equipment is the recommended method of communication and craft users should be familiar with its use. Mobile phones should not be relied on and should only be considered as a back up means of communication. Where mobile phone use is proposed, the phone should be in a waterproof pouch with a lanyard, be fully charged at all times and the signal strength and charge indicator should be regularly checked while the vessel is underway;
-- **Consider bringing an appropriate Personal Locator Beacon (PLB) or**  **Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert. See Marine Notice No. 25 of 2010 as amended, Marine Notice No. 38 of 2013, Marine Notice No. 70 of 2022 and sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including in relation to the registration of such devices;
-- **Be responsible do not be under the influence of alcohol or drugs**  **during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
+- **Consider bringing an appropriate Personal Locator Beacon (PLB) or Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert. See Marine Notice No. 25 of 2010 as amended, Marine Notice No. 38 of 2013, Marine Notice No. 70 of 2022 and sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including in relation to the registration of such devices;
+- **Be responsible do not be under the influence of alcohol or drugs during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
 - **Be aware of and recognise the symptoms of fatigue**  get proper sleep and rest before your journey;
 - **Wear suitable clothing and footwear;**
 
@@ -2099,7 +2091,7 @@ angler going to sea or fishing from a boat should consider:
 #### Checklist of Basic Requirements and Advice
 
 - **Float to live:** If you unexpectedly fall into the water, the initial cold shock can cause you to gasp, breathe uncontrollably, breathe in water and panic. If you are not wearing a Personal Flotation Device or lifejacket, lay your head back with ears submerged. Stay calm, try to relax and breath normally. Try to float or tread water while you catch your breath. A properly fitted lifejacket will keep your head above water, ensuring you gasp air. Once the cold shock has passed, try to get hold of something that will help you float and get as much of your body out of the water as possible. To lessen heat escape, keep your legs together with arms and elbows by your side. Once you are calm, call for help;
-- **In a marine emergency**, raise the alarm on **VHF Channel 16** or **call** **999** **or 112** and **ask for the Coast Guard**.
+- **In a marine emergency**, raise the alarm on **VHF Channel 16** or **call 999 or 112** and **ask for the Coast Guard**.
 
 ![](assets/p094-f02.webp)
 
@@ -2113,7 +2105,7 @@ Waterways Ireland has responsibility for the following:
 - the Shannon-Erne Waterway
 - the Shannon Navigation.
 
-**The Lough Corrib Navigation**  **Trustees** have responsibility for the following inland waterways:
+**The Lough Corrib Navigation Trustees** have responsibility for the following inland waterways:
 
 - Corrib system
 - Eglinton Canal system
@@ -2134,7 +2126,7 @@ A Navigational Guide to the Shannon, Shannon-Erne and Erne Waterways is also ava
 
 *Pages 96–96*
 
-#### **3.1 Training**
+#### 3.1 Training
 
 It is recommended that persons participating in sail and motorboat craft activities undertake appropriate training. A number of training schemes and approved courses are available and information can be obtained directly from course providers.
 
@@ -2159,7 +2151,7 @@ For the purpose of this Code, sailboats and motor boats are classed in six categ
 
 *Pages 96–100*
 
-#### **3.3 Safety Equipment Checklist**
+#### 3.3 Safety Equipment Checklist
 
 Boat owners should be aware of the category that applies to their vessel, based on its intended usage and area of operation, and ensure it is equipped with the required safety equipment. The following paragraphs provide a description of two vessel categories. Table F recommends the type and quantity of equipment that each category of craft should carry in the respective operating areas.
 
@@ -2196,11 +2188,11 @@ It is recommended that auxillary motors for sailing boats should be suitably siz
 |  | 3.5 Smoke Alarm. | ✓ |  |
 |  | 3.6 Carbon Monoxide Alarm. | ✓\* |  |
 
-**\* Do not deploy the bucket overboard while the boat is moving.**
+**<sup>\* </sup>Do not deploy the bucket overboard while the boat is moving.**
 
-**\*\* Where gas is installed.**
+**<sup>\*\* </sup>Where gas is installed.**
 
-✓**\* In craft with enclosed accommodation.**
+<sup>✓</sup>**\* In craft with enclosed accommodation.**
 
 | 4. | Navigation Equipment | E | F |
 | --- | --- | --- | --- |
@@ -2254,7 +2246,7 @@ It is recommended that auxillary motors for sailing boats should be suitably siz
 
 While inland water conditions are different to those of coastal or sea areas, they can be equally as dangerous to small craft due to rapid local deterioration of weather and surface conditions that can occur. There have been many fatalities among users of small boats on our inland waters over the years.
 
-**Anglers and operators of boats**  **should always be aware of their**  **stability limitations. Never overload**  **or overpower such boats and always**  **exercise the following best practice**  **in their use:**
+**Anglers and operators of boats should always be aware of their stability limitations. Never overload or overpower such boats and always exercise the following best practice in their use:**
 
 Fishing from small boats on larger rivers and inland lakes is a popular past time. Craft used are predominantly of a small, narrow beamed, low freeboard design, propelled by either oars or outboard engines. Historically these boats were wooden boats of clinker type construction. In latter years they have been replaced by fiberglass replicas.
 
@@ -2268,7 +2260,7 @@ Fishing from small boats on larger rivers and inland lakes is a popular past tim
 
 Fibreglass boats constructed after 1998 must comply with the Recreational Craft Directive (RCD) and each hull must have a CE marking and plate fitted.
 
-**It is essential that owners do not**  **modify or alter boats from their**  **original design.** Doing so may compromise the stability, handling characteristics or sea keeping qualities of a boat. Examples of such modifications are:
+**It is essential that owners do not modify or alter boats from their original design.** Doing so may compromise the stability, handling characteristics or sea keeping qualities of a boat. Examples of such modifications are:
 
 - Modification of seating arrangements by fitting of swivel seating for anglers on thwarts or directly to gunwales;
 - Fitting of permanent launching wheels to the transom;
@@ -2278,7 +2270,7 @@ an outboard engine in excess of the boat's maximum power design rating;
 owners should also consider carrying an EPIRB or PLB on-board. (See Radiocommunications section 1.2.12 for more information on EPIRBs and PLBs).
 
 - Carry sufficient anchoring equipment and have it readily available to anchor the boat quickly in an emergency. Practice regularly!
-- If operating single handed, make sure a means of quickly reboarding the boat is available in the event of a person overboard situation occurring;
+- If operating single handed, make sure a means of quickly re-boarding the boat is available in the event of a person overboard situation occurring;
 - Pre-plan prior to departure, to deal with possible rapid deterioration of conditions on the water, for example:
   - Identify alternative safe landing points;
   - Check radio/phone coverage in the area of operation;
@@ -2354,11 +2346,11 @@ Tel: +353 (0) 1 884 2600 Email: info@fisheriesireland.ie Web: www.fisheriesirela
 
 #### Checklist of Basic Requirements and Advice
 
-**It is recommended that all owners and users of sailing dinghies should**  **follow this Checklist of Basic Requirements and Advice both before going**  **on the water and while on the water:**
+**It is recommended that all owners and users of sailing dinghies should follow this Checklist of Basic Requirements and Advice both before going on the water and while on the water:**
 
 - **Get training** from an approved training provider in the correct use of the craft you wish to use;
 - **Wear a Personal Flotation Device/Lifejacket:** Know about the legal requirements in relation to the wearing of Personal Flotation Devices/ Lifejackets and the need for the proper care and maintenance of such devices. These requirements are dealt with in Part A of the Code of Practice. Select the proper type based on activity or boating conditions. See Marine Notice No. 32 of 2019;
-- **Check current weather forecasts and water conditions prior to**  **departure** and plan your voyage accordingly. If bad weather is forecast, consider postponing your trip. Strong tides and currents can carry you away very quickly, so watch what is happening around you to avoid getting caught out. If in doubt, don't go out! (see Appendix 6, Weather, Sea States and Tides);
+- **Check current weather forecasts and water conditions prior to departure** and plan your voyage accordingly. If bad weather is forecast, consider postponing your trip. Strong tides and currents can carry you away very quickly, so watch what is happening around you to avoid getting caught out. If in doubt, don't go out! (see Appendix 6, Weather, Sea States and Tides);
 - **Check for any Hazards and Risks and Prepare a Passage Plan** See Appendix 8 of the Code of Practice for an example of a passage planning template and note the information on hazards and risk assessment on pages 10 – 16. Assess the hazards and risks before leaving shore but continue to be aware during your trip as the conditions can change;
 - **Avoid operating alone:** Be aware of the additional risks involved with single person operation when there is nobody else on board or nearby to help you or to raise the alarm. Make sure you are able to re-board your craft in the event that you fall overboard;
 - **Carry out Pre-Departure Safety Checks and Briefing** Check the condition of your craft and safety equipment. All persons on board should know what to do in the event of an emergency, where the safety/emergency equipment is on board, e.g. flares, radio equipment, etc., and how to use the equipment;
@@ -2370,8 +2362,8 @@ Tel: +353 (0) 1 884 2600 Email: info@fisheriesireland.ie Web: www.fisheriesirela
 - **Tell someone about the plans for your trip**  a designated person ashore should know your departure and return times, where you are going, and what to do to raise the alarm if necessary. See page 20 for a suggested information template;
 - **Let the Coast Guard know:** Before you go out on the water, it is recommended that all recreational craft users log a Traffic Report message via the nearest Coast Guard Radio Station – see page 18 for further information;
 - **Bring a dependable means of communication.** VHF radio equipment is the recommended method of communication and craft users should be familiar with its use. Mobile phones should not be relied on and should only be considered as a back up means of communication. Where mobile phone use is proposed, the phone should be in a waterproof pouch with a lanyard, be fully charged at all times and the signal strength and charge indicator should be regularly checked while the vessel is underway;
-- **Consider bringing an appropriate Personal Locator Beacon (PLB) or**  **Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert. See Marine Notice No. 25 of 2010 as amended, Marine Notice No. 38 of 2013, Marine Notice No. 70 of 2022 and sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including in relation to the registration of such devices;
-- **Be responsible do not be under the influence of alcohol or drugs**  **during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
+- **Consider bringing an appropriate Personal Locator Beacon (PLB) or Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert. See Marine Notice No. 25 of 2010 as amended, Marine Notice No. 38 of 2013, Marine Notice No. 70 of 2022 and sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including in relation to the registration of such devices;
+- **Be responsible do not be under the influence of alcohol or drugs during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
 - **Be aware of and recognise the symptoms of fatigue** get proper sleep and rest before your journey;
 - **Wear suitable clothing and footwear;**
 
@@ -2380,7 +2372,7 @@ Tel: +353 (0) 1 884 2600 Email: info@fisheriesireland.ie Web: www.fisheriesirela
 #### Checklist of Basic Requirements and Advice
 
 - **Float to live:** If you unexpectedly fall into the water, the initial cold shock can cause you to gasp, breathe uncontrollably, breathe in water and panic. If you are not wearing a Personal Flotation Device or lifejacket, lay your head back with ears submerged. Stay calm, try to relax and breath normally. Try to float or tread water while you catch your breath. A properly fitted lifejacket will keep your head above water, ensuring you gasp air. Once the cold shock has passed, try to get hold of something that will help you float and get as much of your body out of the water as possible. To lessen heat escape, keep your legs together with arms and elbows by your side. Once you are calm, call for help;
-- **In a marine emergency**, raise the alarm on **VHF Channel 16** or **call** **999** **or 112** and **ask for the Coast Guard**.
+- **In a marine emergency**, raise the alarm on **VHF Channel 16** or **call 999 or 112** and **ask for the Coast Guard**.
 
 ![](assets/p106-f02.webp)
 
@@ -2401,7 +2393,7 @@ It is recommended that dinghy sailors undertake appropriate training, including 
 
 *Pages 107–107*
 
-#### **4.2 Safety Recommendations** **If you are dinghy sailing, you should** **adhere to the following practices.**
+#### 4.2 Safety Recommendations If you are dinghy sailing, you should adhere to the following practices.
 
 - 1. Always wear a suitable PFD/ lifejacket when sailing. Buoyancy provided by a wet suit or dry suit is not sufficient (see Part A of this Code for statutory requirements).
 - 2. Wear suitable clothes, wetsuits or drysuits, particularly if there is potential to capsize.
@@ -2438,18 +2430,18 @@ Telephone: +353 (0)1 280 0239 Email: info@sailing.ie Website: www.sailing.ie
 
 *Pages 109–113*
 
-**Personal Watercraft –**  **Jet Skis and High Speed**  **Power Boats**
+**Personal Watercraft – Jet Skis and High Speed Power Boats**
 
 ![](assets/p110-f01.webp)
 
 #### Checklist of Basic Requirements and Advice
 
-**It is recommended that all owners and users of personal watercraft and**  **high speed power boats should follow this Checklist of Basic Requirements**  **and Advice both before going on the water and while on the water:**
+**It is recommended that all owners and users of personal watercraft and high speed power boats should follow this Checklist of Basic Requirements and Advice both before going on the water and while on the water:**
 
 - **Get training** from an approved training provider in the correct use of the type of craft you wish to use;
 - **Wear a Personal Flotation Device/Lifejacket:** Know about the legal requirements in relation to the wearing and carrying of Personal Flotation Devices/Lifejackets and the need for the proper care and maintenance of such devices. These requirements are dealt with in Part A of the Code of Practice. Select the proper type based on activity or boating conditions. See Marine Notice No. 32 of 2019;
 - **Engine kill cord:** Always wear one when using a personal watercraft and test it prior to departing the berth;
-- **Check current weather forecasts and water conditions prior to**  **departure** and plan your voyage accordingly (see Appendix 6, Weather, Sea States and Tides);
+- **Check current weather forecasts and water conditions prior to departure** and plan your voyage accordingly (see Appendix 6, Weather, Sea States and Tides);
 - **Check for any Hazards and Risks and Prepare a Passage Plan** See Appendix 8 of the Code of Practice for an example of a passage planning template and note the information on hazards and risk assessment on pages 10 – 16. Assess the hazards and risks before leaving shore but continue to be aware during your trip as the conditions can change;
 - **Avoid operating alone:** Be aware of the additional risks involved with single person operation when there is nobody else nearby to help you or to raise the alarm;
 - **Be aware of local bye-laws:** Avoid restricted areas and busy swimming areas;
@@ -2462,8 +2454,8 @@ Telephone: +353 (0)1 280 0239 Email: info@sailing.ie Website: www.sailing.ie
 - **Tell someone about the plans for your trip** a designated person ashore should know your departure and return times, where you are going, and what to do to raise the alarm if necessary. See page 20 for a suggested information template;
 - **Let the Coast Guard know:** Before you go out on the water, it is recommended that all recreational craft users log a Traffic Report message via the nearest Coast Guard Radio Station – see page 18 for further information;
 - **Bring a dependable means of communication.** VHF radio equipment is the recommended method of communication and craft users should be familiar with its use. Mobile phones should not be relied on and should only be considered as a back up means of communication. Where mobile phone use is proposed, the phone should be in a waterproof pouch with a lanyard, be fully charged at all times and the signal strength and charge indicator should be regularly checked while the vessel is underway;
-- **Consider bringing an appropriate Personal Locator Beacon (PLB) or**  **Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert. See Marine Notice No. 25 of 2010 as amended, sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including in relation to the registration of such devices;
-- **Be responsible do not be under the influence of alcohol or drugs**  **during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
+- **Consider bringing an appropriate Personal Locator Beacon (PLB) or Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert. See Marine Notice No. 25 of 2010 as amended, sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including in relation to the registration of such devices;
+- **Be responsible do not be under the influence of alcohol or drugs during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
 - **Be aware of and recognise the symptoms of fatigue**  get proper sleep and rest before your journey;
 - **Wear suitable clothing and footwear;**
 
@@ -2472,7 +2464,7 @@ Telephone: +353 (0)1 280 0239 Email: info@sailing.ie Website: www.sailing.ie
 #### Checklist of Basic Requirements and Advice
 
 - **Float to live:** If you unexpectedly fall into the water, the initial cold shock can cause you to gasp, breathe uncontrollably, breathe in water and panic. If you are not wearing a Personal Flotation Device or lifejacket, lay your head back with ears submerged. Stay calm, try to relax and breath normally. Try to float or tread water while you catch your breath. A properly fitted lifejacket will keep your head above water, ensuring you gasp air. Once the cold shock has passed, try to get hold of something that will help you float and get as much of your body out of the water as possible. To lessen heat escape, keep your legs together with arms and elbows by your side. Once you are calm, call for help;
-  - **In a marine emergency**, raise the alarm on **VHF Channel 16** or **call** **999** **or 112** and **ask for the Coast Guard**.
+  - **In a marine emergency**, raise the alarm on **VHF Channel 16** or **call 999 or 112** and **ask for the Coast Guard**.
 
 ![](assets/p112-f02.webp)
 
@@ -2511,7 +2503,7 @@ A PWC is a watercraft that is less than 4.88 metres (16 feet) long, propelled by
 
 *Pages 113–113*
 
-#### **5.1 Training**
+#### 5.1 Training
 
 It is recommended that persons operating a PWC undertake appropriate training. There are a number of training schemes and approved courses available and information can be obtained directly from course providers (see Appendix 9 for details of course providers).
 
@@ -2527,7 +2519,7 @@ It is recommended that persons operating a PWC undertake appropriate training. T
 - A suitable helmet, preferably fitted with facial protection, if operating offshore or involved in wave jumping.
 - Goggles are recommended, especially for salt water riding.
 
-**All persons on board a jet ski must**  **wear a personal flotation device**  **(PFD) or a lifejacket.**
+**All persons on board a jet ski must wear a personal flotation device (PFD) or a lifejacket.**
 
 ### Emergency Procedures
 
@@ -2540,7 +2532,7 @@ It is recommended that persons operating a PWC undertake appropriate training. T
 
 *Pages 114–114*
 
-#### **5.4 Personal watercraft** **operations**
+#### 5.4 Personal watercraft operations
 
 ### Prior to entering the water (Pre-Launch Checks)
 
@@ -2622,7 +2614,7 @@ A high-speed power/sports boat is generally regarded as one capable of achieving
 
 demands on the skills and capabilities of their operators. These craft allow a much shorter reaction time to an incident than conventional motor craft.
 
-**Competency and Skills - Ensure**  **you have received adequate**  **training in the operation and**  **handling characteristics of the**  **boat type you are using.**
+**Competency and Skills - Ensure you have received adequate training in the operation and handling characteristics of the boat type you are using.**
 
 It is recommended that persons participating in power/sports boat activities undertake appropriate training. A number of training schemes and approved courses are available and information can be obtained directly from course providers (see Appendix 9).
 
@@ -2631,7 +2623,7 @@ It is recommended that persons participating in power/sports boat activities und
 - Carry sunscreen protection SPF 30 or higher and UVA protection;
 - If using an inflatable boat or RIB, ensure all tubes are correctly inflated.
 
-**Persons under 16 years of age are**  **not allowed to be in command of**  **a fast power/sports craft, i.e.**  **a craft that can attain a speed**  **through or over water of 17 knots**  **or more.**
+**Persons under 16 years of age are not allowed to be in command of a fast power/sports craft, i.e. a craft that can attain a speed through or over water of 17 knots or more.**
 
 ### National Association
 
@@ -2656,7 +2648,7 @@ It is recommended that persons participating in power/sports boat activities und
 | Compass |  |
 | Chart of sea area |  |
 
-#### **5.6 National Association**
+#### 5.6 National Association
 
 Irish Sailing is the national governing body for PWCs in Ireland (see Appendix 10 for contact details).
 
@@ -2673,7 +2665,7 @@ Irish Sailing is the national governing body for PWCs in Ireland (see Appendix 1
 - Do not overload the craft these craft are designed for a maximum number of persons. If the boat is CE marked, this number will be indicated on the CE plate on the transom;
 - Secure all boat equipment correctly;
 
-**A person under the age of 12**  **years should not operate or**  **control a craft with an engine**  **rating of more than 5 hp (3.7 kW).**
+**A person under the age of 12 years should not operate or control a craft with an engine rating of more than 5 hp (3.7 kW).**
 
 Attention is also drawn to the recommended minimum safety equipment to be carried on boats as set out in Table E to Chapter 2 of this Code. Owners are encouraged to equip boats to a higher standard.
 
@@ -2681,14 +2673,14 @@ Attention is also drawn to the recommended minimum safety equipment to be carrie
 
 *Pages 117–118*
 
-**Wear a PFD – All persons on**  **board any boat under 7 metres**  **in length must wear a PFD/** **lifejacket. It's the law.**
+**Wear a PFD – All persons on board any boat under 7 metres in length must wear a PFD/ lifejacket. It's the law.**
 
-**Engine kill cord – Always wear**  **one, and test it prior to departing**  **the berth.**
+**Engine kill cord – Always wear one, and test it prior to departing the berth.**
 
 - ▪ Ensure all occupants are secure and use the supplied seating and handgrips;
 - If intending to swim from your boat, consider its freeboard. Check beforehand and make sure there is a suitable means to re-board from the water.
 
-#### **5.10 Competitive use –** **Powerboats**
+#### 5.10 Competitive use – Powerboats
 
 The Powerboat Association of Northern Ireland is the National Authority for powerboat racing in Ireland. All competitive activity is run in accordance with the rules and procedures of the Union Internationale Motonautique (UIM), which is the world governing body for Powerboating. The UIM rules set out requirements for vessel safety, skipper qualification, scrutiny requirements and safety management.
 
@@ -2698,7 +2690,7 @@ The Powerboat Association of Northern Ireland is the National Authority for powe
 
 Persons involved in recreational towed activities such as waterskiing, wakeboarding and the towing of inflatable doughnuts, etc., should be aware of the following:
 
-#### **5.10.1 Powerboat Race Training**
+#### 5.10.1 Powerboat Race Training
 
 - A suitable PFD/lifejacket must be worn.
 - There should always be an observer in addition to the boat driver aboard the towing craft.
@@ -2725,12 +2717,12 @@ The Irish Waterski and Wakeboard Federation is the national body for waterskiing
 
 #### Checklist of Basic Requirements and Advice
 
-**It is recommended that those taking part in windsurfing and foiling should**  **follow this Checklist of Basic Requirements and Advice both before going**  **on the water and while on the water:**
+**It is recommended that those taking part in windsurfing and foiling should follow this Checklist of Basic Requirements and Advice both before going on the water and while on the water:**
 
 - **Get training** from an approved training provider in the correct use of the type of craft you wish to use;
 - **Wear a Personal Flotation Device/Lifejacket:** Know about the legal requirements in relation to the wearing of Personal Flotation Devices/ Lifejackets and the need for the proper care and maintenance of such devices. These requirements are dealt with in Part A of the Code of Practice;
 - **Wear a suitable leash:** Always stay with your board;
-- **Check current weather forecasts and water conditions prior to**  **departure** and plan your voyage accordingly (see Appendix 6, Weather, Sea States and Tides);
+- **Check current weather forecasts and water conditions prior to departure** and plan your voyage accordingly (see Appendix 6, Weather, Sea States and Tides);
 - **Check for any Hazards and Risks and Prepare a Passage Plan** See Appendix 8 of the Code of Practice for an example of a passage planning template and note the information on hazards and risk assessment on pages 10 – 16. Assess the hazards and risks before leaving shore but continue to be aware during your trip as the conditions can change;
 - **Avoid operating alone:** Be aware of the additional risks involved with single person operation when there is nobody else nearby to help you or to raise the alarm;
 - **Be aware of local bye-laws:** Avoid restricted areas and busy swimming areas;
@@ -2744,7 +2736,7 @@ The Irish Waterski and Wakeboard Federation is the national body for waterskiing
 - **Let the Coast Guard know:** Before you go out on the water, it is recommended that all recreational craft users log a Traffic Report message via the nearest Coast Guard Radio Station – see page 18 for further information;
 - **Bring a dependable means of communication.** VHF radio equipment is the recommended method of communication and craft users should be familiar with its use. Mobile phones should not be relied on and should only be considered as a back up means of communication. Where mobile phone use is proposed, the phone should be in a waterproof pouch with a lanyard, be fully charged at all times and the signal strength and charge indicator should be regularly checked while the vessel is underway;
 - **Consider bringing an appropriate Personal Locator Beacon (PLB)** as these provide an effective means to send a distress alert. See Section 1.2.12.1 and Appendix 2 of the Code for further information, including in relation to the registration of such devices;
-- **Be responsible do not be under the influence of alcohol or drugs**  **during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
+- **Be responsible do not be under the influence of alcohol or drugs during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
 - **Be aware of and recognise the symptoms of fatigue** get proper sleep and rest before your journey;
 - **Wear suitable clothing and footwear;**
 
@@ -2761,7 +2753,7 @@ The Irish Waterski and Wakeboard Federation is the national body for waterskiing
 
 *Pages 123–123*
 
-#### **6.2 Windsurfing Safety** **6.2.1 Prior to entering the water**
+#### 6.2 Windsurfing Safety 6.2.1 Prior to entering the water
 
 ### Training
 
@@ -2771,7 +2763,7 @@ The Irish Waterski and Wakeboard Federation is the national body for waterskiing
 - Ensure that your name and contact number are marked on your board. Where possible, apply retro reflective tape to the board hull.
 - Avoid sailing alone there is safety in numbers.
 
-#### **6.1 Training**
+#### 6.1 Training
 
 It is recommended that persons participating in windsurfing and foiling undertake appropriate training. There are a number of training schemes and approved courses available. Information can be obtained directly from course providers (see Appendix 9 for details of course providers).
 
@@ -2818,7 +2810,7 @@ It is recommended that persons participating in windsurfing and foiling undertak
 
 *Pages 125–125*
 
-**The following are some Safe Surfing**  **Guidelines from Irish Surfing that**  **apply to various surfing disciplines:**
+**The following are some Safe Surfing Guidelines from Irish Surfing that apply to various surfing disciplines:**
 
 Learn to surf at an Irish Surfing registered surf club or surf school.
 
@@ -2838,7 +2830,7 @@ Always let somebody on land know where you have gone and when you will return.
 
 *Pages 125–126*
 
-While this Code of Practice is focused primarily on the safe operation of navigable recreational craft, there are many other waterbased activities where appropriate training, knowledge and safety awareness are of similar importance.
+While this Code of Practice is focused primarily on the safe operation of navigable recreational craft, there are many other water-based activities where appropriate training, knowledge and safety awareness are of similar importance.
 
 Check the weather and tides before you paddle out. Learn to observe the ocean so you can identify rips, wind changes and other hazards.
 
@@ -2862,7 +2854,7 @@ As with all water-based activities, it is important to get the right training. I
 
 If you get caught in a rip do not try to paddle against it, paddle across it. If you find yourself in difficulty, stay calm, do not discard your board, wave one arm in the air and shout to attract attention. Do not panic.
 
-#### **Before you go on the water:**
+#### Before you go on the water:
 
 - It is recommended to take a training course from a qualified instructor.
 - Check all foot straps and that the hydrofoil is in good condition.
@@ -2885,7 +2877,7 @@ Be aware of other water users and always show respect to other craft.
 - Boots/water shoes: Water boots are recommended to keep your feet safe from the hydrofoil wings or anything sharp on the seafloor.
 - Dress appropriately, wear a wetsuit. Immersion in cold water can result in a life-threatening drop in body temperature. Hypothermia can also be caused by wind chill, rain and perspiration. Wearing your PFD/lifejacket affords additional protection against the cold.
 
-#### **On the water:**
+#### On the water:
 
 - Stay clear of commercial traffic and shipping channels.
 - Ensure you are off the water well before sunset.
@@ -2907,14 +2899,14 @@ It is recommended that a person should not participate in kitesurfing unless the
 
 The following is a summary of some important safety advice:
 
-#### **Before you go out on the water –** **Always**
+#### Before you go out on the water – Always
 
 - Wear a helmet, buoyancy aid and quick release harness.
 - Check your equipment thoroughly and regularly. Repair any damage.
 - Carry a flare or some other means of attracting attention.
 - Carry a knife that can cut your kite flying line.
 
-#### **Other Safety Gear**
+#### Other Safety Gear
 
 ▪ Helmet: A helmet will protect your head from any impacts from your board, hydrofoil, or anything that happens to be underwater.
 
@@ -2923,7 +2915,7 @@ The following is a summary of some important safety advice:
 - Use an effective kite leash and safety system
 - Act in a responsible manner.
 
-#### **Never**
+#### Never
 
 - risk the safety of others.
 - kitesurf in or near bathing areas, swimmers, boats, other craft, marked navigation channels, buoys or moorings.
@@ -2932,13 +2924,13 @@ The following is a summary of some important safety advice:
 
 Further information regarding Kitesurfing, including setting up, launching and landing, is available in the Kitesurfing Safety publication on www.safetyonthewater.ie.
 
-#### **Never**
+#### Never
 
 - Tether yourself to a kite in a closed system – only use a quick release harness system.
 - Sail in offshore winds.
 - Ride so far away from shore that you cannot swim back in an emergency.
 
-#### **On the water – Always**
+#### On the water – Always
 
 - give way to other water users near the seafront
 - retreat to a safe zone outside and any navigation channels when other craft approach
@@ -2960,12 +2952,12 @@ Further information regarding Kitesurfing, including setting up, launching and l
 
 #### Checklist of Basic Requirements and Advice
 
-**It is recommended that those taking part in canoeing, kayaking or**  **stand-up paddle boarding activities should follow this Checklist of Basic**  **Requirements and Advice both before going on the water and while on the**  **water:**
+**It is recommended that those taking part in canoeing, kayaking or stand-up paddle boarding activities should follow this Checklist of Basic Requirements and Advice both before going on the water and while on the water:**
 
 - **Get training** from an approved training provider in the correct use of the type of craft you wish to use. Practice capsize and recovery drills;
 - **Wear a suitable Personal Flotation Device/Lifejacket:** Know about the legal requirements in relation to the wearing of Personal Flotation Devices/Lifejackets and the need for the proper care and maintenance of such devices. These requirements are dealt with in Part A of the Code of Practice. Note that the term Personal Flotation Device includes a buoyancy aid;
-- **Use a suitable paddle for your craft. Use a suitable leash when stand****up paddle boarding;**
-- **Check current weather forecasts and water conditions prior to**  **departure** and plan your voyage accordingly (see Appendix 6, Weather, Sea States and Tides);
+- **Use a suitable paddle for your craft. Use a suitable leash when standup paddle boarding;**
+- **Check current weather forecasts and water conditions prior to departure** and plan your voyage accordingly (see Appendix 6, Weather, Sea States and Tides);
 - **Check for any Hazards and Risks and Prepare a Passage Plan**  See Appendix 8 of the Code of Practice for an example of a passage planning template and note the information on hazards and risk assessment on pages 10 – 16. Assess the hazards and risks before leaving shore but continue to be aware during your trip as the conditions can change;
 - **Avoid operating alone:** Be aware of the additional risks involved with single person operation when there is nobody else nearby to help you or to raise the alarm;
 - **Be aware of local bye-laws:** Avoid restricted areas and busy swimming areas;
@@ -2979,7 +2971,7 @@ Further information regarding Kitesurfing, including setting up, launching and l
 - **Let the Coast Guard know:** Before you go out on the water, it is recommended that all recreational craft users log a Traffic Report message via the nearest Coast Guard Radio Station – see page 18 for further information;
 - **Bring a dependable means of communication.** VHF radio equipment is the recommended method of communication and craft users should be familiar with its use. Mobile phones should not be relied on and should only be considered as a back up means of communication;
 - **Consider bringing an appropriate Personal Locator Beacon (PLB)** as these provide an effective means to send a distress alert. See section 1.2.12.1 and Appendix 2 of the Code for further information, including in relation to the registration of such devices;
-- **Be responsible do not be under the influence of alcohol or drugs**  **during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
+- **Be responsible do not be under the influence of alcohol or drugs during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
 - **Be aware of and recognise the symptoms of fatigue** get proper sleep and rest before your journey;
 - **Wear suitable clothing and footwear;**
 
@@ -3024,7 +3016,7 @@ There are a number of basic safety precautions that should be applied to any can
 
 *Pages 133–135*
 
-#### **7.1 Training**
+#### 7.1 Training
 
 Before taking to the water, undertake a recognised training course in the correct use of the specific type of canoe you wish to use. Be completely familiar with relevant rescue/recovery drills, self-righting techniques, e.g. Eskimo roll, etc. Practice such drills with fellow members of your group. Canoeing Ireland have a comprehensive training and accreditation scheme, which covers river, sea kayaking, open canoes and stand-up paddle boarding on inland waterways. Information regarding training courses and registered training
 
@@ -3047,7 +3039,7 @@ beacon (PLB). See Chapter 1 for further information on PLBs and their registrati
 
 *Pages 135–135*
 
-Kayaking on the sea presents unique challenges and risks compared with other disciplines of kayaking. It is recommended that participants get sea kayak specific training and join a club before participating. Inflatable craft such as inflatable kayaks are not suitable for use in sea kayaking. **In addition to the safety advice and**  **requirements in sections 7.1, 7.2 and**  **7.3, sea kayakers should observe the**  **following precautions:**
+Kayaking on the sea presents unique challenges and risks compared with other disciplines of kayaking. It is recommended that participants get sea kayak specific training and join a club before participating. Inflatable craft such as inflatable kayaks are not suitable for use in sea kayaking. **In addition to the safety advice and requirements in sections 7.1, 7.2 and 7.3, sea kayakers should observe the following precautions:**
 
 ![](assets/p135-f01.webp)
 
@@ -3080,7 +3072,7 @@ Kayaking on the sea presents unique challenges and risks compared with other dis
 
 River kayaking ranges from touring on slow moving Grade 1 water in either open canoes or recreational kayaks, to the more extreme white water river running, which can include whitewater rapids, waterfalls and features such as stoppers and undercuts. Trained and competent persons only should attempt the more extreme activities.
 
-**In addition to the basic safety**  **precautions mentioned in**  **previous sections,**  **operators should observe the**  **following additional checks and**  **advice:**
+**In addition to the basic safety precautions mentioned in previous sections, operators should observe the following additional checks and advice:**
 
 The following additional equipment should be considered:
 
@@ -3121,23 +3113,23 @@ Essential equipment should be carried on the person and the remainder in an easi
 - Matches/lighter.
 - Be aware of the river's grading and of the water level before committing. The different grades are listed in the Table below:
 
-#### **Grade I: Flat Water**
+#### Grade I: Flat Water
 
 Water is stationary or extremely slow moving and without any obstructions.
 
-#### **Grade II: Moderately Difficult**
+#### Grade II: Moderately Difficult
 
 The way down a river is clear but simple obstructions do exist. Small stoppers and small drops can be present. There are places where the flow accelerates. There is a choice of routes.
 
-#### **Grade III: Difficult**
+#### Grade III: Difficult
 
 There is a route that is easily recognisable from the water. Waves can be irregular. Boulders and obstructions can be numerous. Stoppers and small eddies exist. Inspection is advisable.
 
-#### **Grade IV: Very Difficult**
+#### Grade IV: Very Difficult
 
 The route is not always clear and inspection is advisable. Rapids are continuous and breakouts are few and small. Stoppers are powerful. Continual manoeuvring with precise control and good decision making is required.
 
-#### **Grade V: Extremely Difficult**
+#### Grade V: Extremely Difficult
 
 Inspection is essential because serious dangers can exist. Large drops, narrow passages, very complex boulder fields, ever changing water and difficult holes are characteristic of this grade. Difficulties are continuous.
 
@@ -3186,7 +3178,7 @@ If using a SUP for navigation on the flat waters of lakes, estuaries or coastal 
 
 *Pages 140–140*
 
-#### **7.8 National Association for** **stand-up paddle boarding** **activities**
+#### 7.8 National Association for stand-up paddle boarding activities
 
 ### On the water
 
@@ -3214,11 +3206,11 @@ The Irish Surfing Association (Irish Surfing) is the national governing body for
 
 #### Checklist of Basic Requirements and Advice
 
-**It is recommended that all owners and users of rowing boats should follow**  **this Checklist of Basic Requirements and Advice both before going on the**  **water and while on the water:**
+**It is recommended that all owners and users of rowing boats should follow this Checklist of Basic Requirements and Advice both before going on the water and while on the water:**
 
 - **Get training** from an approved training provider in the correct use of the type of craft you wish to use. Be familiar with and instructed in the capsize drill;
 - **Wear a Personal Flotation Device/Lifejacket:** Know about the legal requirements in relation to the wearing and carrying of Personal Flotation Devices/Lifejackets and the need for the proper care and maintenance of such devices. These requirements are dealt with in Part A of the Code of Practice. Select the proper type based on activity or conditions. See Marine Notice No. 32 of 2019;
-- **Check current weather forecasts and water conditions prior to**  **departure** and plan your voyage accordingly (see Appendix 6, Weather, Sea States and Tides);
+- **Check current weather forecasts and water conditions prior to departure** and plan your voyage accordingly (see Appendix 6, Weather, Sea States and Tides);
 - **Check for any Hazards and Risks and Prepare a Passage Plan** See Appendix 8 of the Code of Practice for an example of a passage planning template and note the information on hazards and risk assessment on pages 10 – 16. Assess the hazards and risks before leaving shore but continue to be aware during your trip as the conditions can change;
 - **Avoid operating alone:** Be aware of the additional risks involved with single person operation when there is nobody else nearby to help you or to raise the alarm;
 - **Carry out Pre-Departure Safety Checks and Briefing** Check the condition of your craft and safety equipment. All persons on board should know what to do in the event of an emergency, where the safety/emergency equipment is on board, e.g. flares, radio equipment, etc., and how to use the equipment;
@@ -3227,11 +3219,11 @@ The Irish Surfing Association (Irish Surfing) is the national governing body for
 
 #### Checklist of Basic Requirements and Advice
 
-- **Tell someone about the plans for your trip a designated person**  **ashore** should know your departure and return times, where you are going, and what to do to raise the alarm if necessary. See page 20 for a suggested information template;
+- **Tell someone about the plans for your trip a designated person ashore** should know your departure and return times, where you are going, and what to do to raise the alarm if necessary. See page 20 for a suggested information template;
 - **Let the Coast Guard know:** Before you go out on the water, it is recommended that all recreational craft users log a Traffic Report message via the nearest Coast Guard Radio Station – see page 18 for further information;
 - **Bring a dependable means of communication.** VHF radio equipment is the recommended method of communication and craft users should be familiar with its use. Mobile phones should not be relied on and should only be considered as a back up means of communication. Where mobile phone use is proposed, the phone should be in a waterproof pouch with a lanyard, be fully charged at all times and the signal strength and charge indicator should be regularly checked while the vessel is underway;
-- **Consider bringing an appropriate Personal Locator Beacon (PLB) or**  **Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert. Where a number of boats are on the water at one time, perhaps the attending safety boat could carry a PLB or EPIRB. See sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including in relation to the registration of such devices;
-- **Be responsible do not be under the influence of alcohol or drugs**  **during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
+- **Consider bringing an appropriate Personal Locator Beacon (PLB) or Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert. Where a number of boats are on the water at one time, perhaps the attending safety boat could carry a PLB or EPIRB. See sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including in relation to the registration of such devices;
+- **Be responsible do not be under the influence of alcohol or drugs during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
 - **Be aware of and recognise the symptoms of fatigue**  get proper sleep and rest before your journey;
 - **Wear suitable clothing and footwear;**
 
@@ -3329,9 +3321,9 @@ Coaches, coxswains and crew should at all times be aware of local navigation rul
 - Coaching/Rescue boats that are in attendance should be suitably equipped and be operated by competent operators.
 - Unescorted outings are not encouraged and, if undertaken, a designated person ashore should know the departure times, destinations and return times. It is also important that a person reports back advising the designated person of their safe return.
 
-#### **Coastal Rowing Boats and** **Equipment**
+#### Coastal Rowing Boats and Equipment
 
-#### **Boats should:**
+#### Boats should:
 
 - Be suitable for the waters and conditions in which they are to be used.
 - Be maintained and in good condition.
@@ -3360,7 +3352,7 @@ Coaches, coxswains and crew should at all times be aware of local navigation rul
 - Navigation Lights (if operating during darkness or after sunset).
 - Suitable lifejackets/PFDs should be worn at all times.
 
-#### **Recommended Equipment:**
+#### Recommended Equipment:
 
 - Navigation Lights (for operation during darkness).
 - A bailer.
@@ -3377,7 +3369,7 @@ Coaches, coxswains and crew should at all times be aware of local navigation rul
 - Life buoys.
 - Ample fuel to cover the voyage.
 
-#### **Rowing Equipment and fittings:**
+#### Rowing Equipment and fittings:
 
 - Oars should be well maintained and structurally sound.
 - Tillers/rudders should be structurally sound, including fixings and rope or tiller handle.
@@ -3385,7 +3377,7 @@ Coaches, coxswains and crew should at all times be aware of local navigation rul
 - Hatch covers, where required, must be fitted, sealed and secured.
 - Foot and heel restraints should be structurally sound and fitted with a quick release mechanism in case of an emergency.
 
-#### **Safety Boats should:**
+#### Safety Boats should:
 
 ▪ Be quick, manoeuvrable, and stable and should never create an excessive wash which will impact on
 
@@ -3400,7 +3392,7 @@ The Irish Coastal Rowing Federation is a governing body for coastal rowing in Ir
 - Boat Launching and Recovery, including how to launch and recover a boat in unfavourable or deteriorating conditions
 - Crew Changeovers.
 
-#### **8.6 National Associations**
+#### 8.6 National Associations
 
 Rowing Ireland is the National Governing Body for rowing in Ireland and represents over 100 Clubs across Ireland (See Appendix 10 for contact details).
 
@@ -3505,7 +3497,7 @@ Hire craft in Irish waters are generally confined to Categories C, D, E and F.
 
 *Pages 155–156*
 
-**Operational Safety,**  **including at marinas,**  **and maintenance**
+**Operational Safety, including at marinas, and maintenance**
 
 Chapter 10 provides basic guidance on safety and maintenance.
 
@@ -3518,7 +3510,7 @@ Chapter 10 provides basic guidance on safety and maintenance.
 
 *Pages 156–156*
 
-There are instances where boats are moored offshore due to tidal or draft restrictions and access to them is achieved by the use of a smaller tender launched from shore. In such instances, **where a tender is used to**  **access and board a moored vessel,**  **the following precautions should be**  **taken:**
+There are instances where boats are moored offshore due to tidal or draft restrictions and access to them is achieved by the use of a smaller tender launched from shore. In such instances, **where a tender is used to access and board a moored vessel, the following precautions should be taken:**
 
 - Crew must wear a PFD/lifejacket at all times for the operation of boarding the tender, transit to and boarding of the moored craft.
 - It is recommended that operators carry a waterproof handheld VHF radio.
@@ -3543,7 +3535,7 @@ While the use of a marina facility offers benefits of increased convenience and 
 
 Take note of speed limits and "no wake areas" in harbours, approaching marinas or near swimming areas.
 
-**Users are encouraged to observe**  **the following precautions when**  **using and moving about on marina**  **installations:**
+**Users are encouraged to observe the following precautions when using and moving about on marina installations:**
 
 - Wear suitable non-slip footwear.
 - Be aware of the surface condition of decks, particularly if wet.
@@ -3567,7 +3559,7 @@ Take note of speed limits and "no wake areas" in harbours, approaching marinas o
 
 ![](assets/p158-f01.webp)
 
-#### **10.3 Slipways**
+#### 10.3 Slipways
 
 - Report any safety concerns regarding the condition of the slipway to the owners.
 - Keep slipways clear of obstruction for other users by removing vehicles, trailers, trolleys, dinghies and other gear.
@@ -3610,7 +3602,7 @@ Launching/recovering craft from any beach, particularly one subject to surf, can
 - Advise a responsible person ashore of your plans, including departure and return times, launch locations and intended destinations. Always inform them of your safe return.
 - Check with the relevant local authority/local Beach Bye-laws that there is no prohibition on beach launching.
 
-#### **10.5 Maintenance** **10.5.1 Rigging**
+#### 10.5 Maintenance 10.5.1 Rigging
 
 ### Rigging
 
@@ -3626,7 +3618,7 @@ Rigging demands constant attention and inspection on an ongoing basis. While a b
 
 *Pages 161–161*
 
-#### **The following maintenance** **of a vessel's rigging should be** **undertaken:**
+#### The following maintenance of a vessel's rigging should be undertaken:
 
 On craft fitted with inboard engines, prior to proceeding to sea the following procedures should be undertaken:
 
@@ -3675,7 +3667,7 @@ On craft fitted with outboard engines, the following procedures should be follow
 
 *Pages 162–162*
 
-#### **For Inboard Engine**
+#### For Inboard Engine
 
 ![10.5.4 Annual engine maintenance](assets/p162-f01.webp)
 
@@ -3685,7 +3677,7 @@ On craft fitted with outboard engines, the following procedures should be follow
 - Spare change of engine oil.
 - Spare jubilee clips to suit hoses on board.
 
-#### **For Outboard Engine**
+#### For Outboard Engine
 
 ### Annual engine maintenance
 
@@ -3723,7 +3715,7 @@ Failure of electrical components can result in a number of scenarios ranging fro
 - Pliers and vise grips.
 - Can of WD40 release oil, if relevant.
 
-#### **The following recommendations for** **owners of pleasure craft should be** **noted:**
+#### The following recommendations for owners of pleasure craft should be noted:
 
 ![](assets/p163-f02.webp)
 
@@ -3749,7 +3741,7 @@ Failure of electrical components can result in a number of scenarios ranging fro
 - 7. Sufficient spares should be carried onboard to enable repair of a vessel's essential systems in the event of failure.
 - 8. Any failure of critical systems should be investigated immediately to determine the cause, and any repairs should be carried out by a qualified individual.
 
-#### **Additional reference material:**
+#### Additional reference material:
 
 It is essential that all installation and any planned maintenance or repair work is undertaken by a qualified technician to an approved standard - (ISO 10239:2014 Small Craft – Liquefied Petroleum Gas (LPG) Systems), and in accordance with the manufacturer's instructions.
 
@@ -3768,7 +3760,7 @@ Gas Cylinders should always:
 
 *Pages 165–166*
 
-#### **The following safety devices should** **be fitted to any LPG system:**
+#### The following safety devices should be fitted to any LPG system:
 
 Many recreational craft are fitted with Liquid Petroleum Gas (LPG) installations and appliances, primarily in the form of cookers. LPG is supplied in pressurised cylinders and is usually propane, butane or a mixture of the two gases.
 
@@ -3784,7 +3776,7 @@ When handled incorrectly, the dangers associated with LPG systems include fire, 
 - Carbon Monoxide alarms and local fire alarms should also be fitted in spaces containing cookers;
 - All gas safety isolation and safety devices should be clearly marked to indicate their function and the open and closed positions.
 
-#### **Emergency Action**
+#### Emergency Action
 
 In the event of a gas leak being detected, the following actions should be taken:
 
@@ -3812,7 +3804,7 @@ A means of exhaust ventilation should be fitted to the space where a LPG applian
 
 *Pages 167–167*
 
-#### **10.9 Commissioners of Irish** **Lights (Irish Lights)**
+#### 10.9 Commissioners of Irish Lights (Irish Lights)
 
 ### Smart Weather Buoys
 
@@ -3830,7 +3822,7 @@ Information and data feedback from the smart weather buoys around the coast are 
 
 All radio navigation systems are susceptible to interference (including jamming) and environmental effects, which can adversely affect their availability. Irish Lights strongly advises that no single Aids to Navigation system should be used in isolation and that users should use all alternative means available to cross check the information received. Further information can be found at www.irishlights.ie.
 
-**If you see an Aid to Navigation**  **that is not functioning correctly,**  **please contact the Irish Lights 24**  **hour emergency number on**  **+353 1 280 1996.**
+**If you see an Aid to Navigation that is not functioning correctly, please contact the Irish Lights 24 hour emergency number on +353 1 280 1996.**
 
 ![RACING MARKS](assets/p168-g01.webp)Text on this page
 
@@ -3868,7 +3860,7 @@ RACING MARKS
 
 *Pages 170–170*
 
-**The procedures described in this**  **Chapter do not prevent the use by**  **any vessel, survival craft or person in**  **distress of any means at their**  **disposal to attract attention, make**  **known their position and obtain**  **help.**
+**The procedures described in this Chapter do not prevent the use by any vessel, survival craft or person in distress of any means at their disposal to attract attention, make known their position and obtain help.**
 
 | CALLSIGN |  |  | EI (Or other |
 | --- | --- | --- | --- |
@@ -3880,7 +3872,7 @@ RACING MARKS
 
 **CALLSIGN EI \_\_ \_\_ \_\_ \_\_**
 
-#### **STATE THE POSITION OF THE** **VESSEL.**
+#### STATE THE POSITION OF THE VESSEL.
 
 ![](assets/p170-f01.webp)
 
@@ -3890,7 +3882,7 @@ RACING MARKS
 
 *Pages 170–170*
 
-#### **STATE THE NATURE OF DISTRESS.**
+#### STATE THE NATURE OF DISTRESS.
 
 (e.g. sinking, man overboard, fire on board, …)
 
@@ -3898,9 +3890,9 @@ RACING MARKS
 
 *Pages 170–170*
 
-**STATE THE NUMBER OF PERSONS**  **ABOARD.**
+**STATE THE NUMBER OF PERSONS ABOARD.**
 
-**STATE ANY OTHER USEFUL**  **INFORMATION.**
+**STATE ANY OTHER USEFUL INFORMATION.**
 
 In cases where there is grave or imminent danger to either the vessel or persons on board, including man overboard situations, then a MAYDAY should be broadcast on Channel 16 with the VHF unit set to high power in the following format, after pressing the VHF Distress Button (if your VHF has a DSC function):
 
@@ -3914,35 +3906,35 @@ In circumstances that are considered to be grave but do not require immediate as
 
 **"MAYDAY, MAYDAY, MAYDAY,**
 
-#### **This is 'NAME OF VESSEL', 'NAME** **OF VESSEL', 'NAME OF VESSEL'**
+#### This is 'NAME OF VESSEL', 'NAME OF VESSEL', 'NAME OF VESSEL'
 
 (State the name of the vessel **three** times)
 
 **"PAN-PAN, PAN-PAN, PAN-PAN,**
 
-**ALL STATIONS, ALL STATIONS, ALL**  **STATIONS,**
+**ALL STATIONS, ALL STATIONS, ALL STATIONS,**
 
-**THIS IS 'NAME OF VESSEL', 'NAME**  **OF VESSEL', 'NAME OF VESSEL'.**
+**THIS IS 'NAME OF VESSEL', 'NAME OF VESSEL', 'NAME OF VESSEL'.**
 
 (State the vessels name **three** times)
 
-#### **STATE THE POSITION OF THE** **VESSEL.**
+#### STATE THE POSITION OF THE VESSEL.
 
 (If possible give the position from a GPS receiver or bearings from and distance to any known fixed points e.g. "Position one mile South of Fastnet Lighthouse")
 
-#### **STATE THE NATURE OF THE** **URGENCY.**
+#### STATE THE NATURE OF THE URGENCY.
 
 (e.g. Vessel adrift, mechanical failure)
 
-**STATE THE NUMBER OF PERSONS**  **ABOARD.**
+**STATE THE NUMBER OF PERSONS ABOARD.**
 
-**ASSISTANCE REQUIRED AND**  **ANY FURTHER RELEVANT**  **INFORMATION.**
+**ASSISTANCE REQUIRED AND ANY FURTHER RELEVANT INFORMATION.**
 
 **OVER".**
 
 ![](assets/p172-f01.webp)
 
-#### **Guidance on VHF Distress Alert Procedures**
+#### Guidance on VHF Distress Alert Procedures
 
 ![](assets/p172-f02.webp)
 
@@ -3980,7 +3972,7 @@ Portable VHF radio equipment can be used on small boats particularly where it is
 
 This only works on DSC radio sets. The operator initiates an all station call by simply uncovering and pushing the red SOS switch on the radio's panel. This will transmit the Maritime Mobile Service Identity (MMSI) code - a series of 9 digits without any further action required by the crew.
 
-The portable VHF will only be licensed for use on a boat for communications with coast stations, harbour authorities, marinas and other boats - **it should not be used**  **on land**.
+The portable VHF will only be licensed for use on a boat for communications with coast stations, harbour authorities, marinas and other boats - **it should not be used on land**.
 
 In addition to the MMSI code, if interfaced with a GPS, it can also give a boat's position and possibly the type of emergency (depending on settings).
 
@@ -3992,7 +3984,7 @@ In addition to the MMSI code, if interfaced with a GPS, it can also give a boat'
 
 There is one model of Distress Beacon - the '406 MHz'.
 
-#### **406 beacon**
+#### 406 beacon
 
 This is a digital signal and covers the entire globe. 406 beacons have a **unique identification code** which is part of its signal. When properly registered, the unique code provides information about the boat carrying the beacon. This includes the owner's emergency contact and the country of registration. The 406 signal may be received within seconds by geostationary satellites.
 
@@ -4025,7 +4017,7 @@ The Automatic Identification System (AIS) is an automatic tracking system used o
 
 *Pages 177–177*
 
-#### **11.6 Survival at sea**
+#### 11.6 Survival at sea
 
 ### Cold Water Shock and Hypothermia
 
@@ -4043,7 +4035,7 @@ After boarding a liferaft it is still possible to succumb to hypothermia. Indivi
 
 Survival at sea even for relatively short periods of time is dependent on suitable equipment, adequate preparation and knowledge of survival techniques.
 
-A number of recognised course providers offer a **one day Basic Sea**  **Survival Course** (see Appendix 9 for details of course providers) covering both the theoretical and practical aspects of sea survival techniques.
+A number of recognised course providers offer a **one day Basic Sea Survival Course** (see Appendix 9 for details of course providers) covering both the theoretical and practical aspects of sea survival techniques.
 
 #### **11.6.1.1** Cold Water Shock
 
@@ -4053,20 +4045,20 @@ A number of recognised course providers offer a **one day Basic Sea**  **Surviva
 
 When you are immersed in water, the skin and limbs cool rapidly. Then the heart, brain and internal organs cool. Hypothermia occurs when deep body temperature drops by at least 2°C. The rate of onset will depend on water temperature and the protective measures you have taken to reduce body cooling. Body build, body fat, fitness level and types of clothing worn all affect the rate of onset.
 
-#### **Signs and Symptoms:**
+#### Signs and Symptoms:
 
 - Initial deep gasping
 - Uncontrollable rapid breathing, with possible dizziness and pins and needles
 - Panic
 - A large increase in both heart rate and blood pressure
 
-#### **Dangers:**
+#### Dangers:
 
 - Inhalation of water
 - Drowning
 - Stroke or heart attack
 
-#### **Signs and Symptoms:**
+#### Signs and Symptoms:
 
 - Early dulling of sensation in hands and impaired muscle function
 - Violent shivering with blueness around the lips
@@ -4076,7 +4068,7 @@ When you are immersed in water, the skin and limbs cool rapidly. Then the heart,
 - Slow and laboured breathing
 - Pulse weakens but difficult to feel in any case because of cold
 
-#### **Prevention:**
+#### Prevention:
 
 - Use recognized 'man overboard' prevention equipment
 - Wear approved lifejackets
@@ -4085,7 +4077,7 @@ When you are immersed in water, the skin and limbs cool rapidly. Then the heart,
 - Hold on to some support and do not attempt to swim until symptoms have subsided (approx. 2-3 minutes)
 - Exit the water as soon as possible
 
-#### **Dangers:**
+#### Dangers:
 
 - Impaired sensation and muscle coordination may impair some early vital lifesaving actions involving hands
 - Loss of consciousness
@@ -4093,7 +4085,7 @@ When you are immersed in water, the skin and limbs cool rapidly. Then the heart,
 - Cardiac arrest
 - Death
 
-#### **Follow up:**
+#### Follow up:
 
 - Monitor airway, breathing and circulation
 - Prevent further loss of heat
@@ -4102,7 +4094,7 @@ When you are immersed in water, the skin and limbs cool rapidly. Then the heart,
 
 **Note:** Do not assume a person is dead. They may only be in hibernation.
 
-#### **Prevention/Retention of Heat in** **water:**
+#### Prevention/Retention of Heat in water:
 
 - Give warm sweet drinks if conscious, do not give alcohol.
 - Avoid rubbing the victim's body.
@@ -4114,7 +4106,7 @@ When you are immersed in water, the skin and limbs cool rapidly. Then the heart,
 
 See Water Safety Ireland website, www.watersafety.ie, for more information.
 
-**Note: If a person requires**  **immediate medical attention, call**  **the Coast Guard on VHF Channel**  **16 or ring 999 or 112.**
+**Note: If a person requires immediate medical attention, call the Coast Guard on VHF Channel 16 or ring 999 or 112.**
 
 ### Choosing a Liferaft
 
@@ -4122,9 +4114,9 @@ See Water Safety Ireland website, www.watersafety.ie, for more information.
 
 When selecting a liferaft, it is recommended that you seek advice from the chandler and be aware of what equipment is included.
 
-#### **Follow up:**
+#### Follow up:
 
-#### **ORC Pack**
+#### ORC Pack
 
 - Prevent further heat loss.
 - Monitor airway, breathing and circulation.
@@ -4147,7 +4139,7 @@ When selecting a liferaft, it is recommended that you seek advice from the chand
 
 It is recommended that additional equipment is carried in a suitable grab bag.
 
-#### **World Sailing Pack**
+#### World Sailing Pack
 
 - Torch (with spare batteries and bulb)
 - Seasickness tablets (6 per person)
@@ -4185,7 +4177,7 @@ It is recommended that additional equipment is carried in a suitable grab bag.
 - 'Wet' notebook and pencil
 - Rescue quoit and line (30 m floating)
 
-#### **SOLAS A Pack**
+#### SOLAS A Pack
 
 As SOLAS B Pack plus:
 
@@ -4198,7 +4190,7 @@ As SOLAS B Pack plus:
 - Rations (10,000 kilojoules per person; non thirst provoking)
 - Tin-opener
 
-#### **SOLAS B Pack**
+#### SOLAS B Pack
 
 - Bailer
 - Sponges (2)
@@ -4209,9 +4201,9 @@ As SOLAS B Pack plus:
 - Signal card
 - Instruction leaflets
 
-**There are a number of essential**  **points to consider when selecting a**  **liferaft:**
+**There are a number of essential points to consider when selecting a liferaft:**
 
-▪ **Two Compartment Buoyancy**  **Chambers** – allows one chamber to be damaged without compromising the buoyancy of the raft.
+▪ **Two Compartment Buoyancy Chambers** – allows one chamber to be damaged without compromising the buoyancy of the raft.
 
 - ▪ **Canopy** – protects the crew from the elements, reduces risk of exposure and improves the chances of the raft avoiding total inversion if capsized by a wave or inflating upside down.
 - **Inflatable Floor** offers improved insulation against the cold.
@@ -4289,7 +4281,7 @@ Once all crew are in the liferaft:
 
 *Pages 183–183*
 
-#### **11.7 Man overboard and** **recovery procedures**
+#### 11.7 Man overboard and recovery procedures
 
 ### Recovery of man overboard
 
@@ -4303,11 +4295,11 @@ Position the person adjacent to the boat and, if the person is physically capabl
 
 The situation can be even more traumatic if the skipper is lost and an inexperienced crew are on board.
 
-**On losing a crew member overboard,**  **other crew should undertake the**  **following actions:**
+**On losing a crew member overboard, other crew should undertake the following actions:**
 
 ![](assets/p183-f02.webp)
 
-**For an exhausted or injured**  **crewmember, external means of**  **recovery will be required, such as:**
+**For an exhausted or injured crewmember, external means of recovery will be required, such as:**
 
 - Dedicated recovery sling under the arms of the individual, using halyards/winches, boom, etc. to provide leverage.
 - Use of victim's safety harness or PFD/lifejacket fitted with integral harness.
@@ -4321,7 +4313,7 @@ On boats with outboard engines, the engine may be used as an impromptu ladder to
 
 Falling into cold water will result in a gasp reflex causing uncontrolled breathing, panic and cardiac stress. A lifejacket will keep your head above water, ensuring you breathe in air.
 
-Be aware of the dangers of hypothermia affecting persons who have been immersed in the sea for a period of time. Ensure the casualty is kept dry and warm. Alcohol should not be given to the person. **Note the**  **advice in section 11.6.1 of this Code.**
+Be aware of the dangers of hypothermia affecting persons who have been immersed in the sea for a period of time. Ensure the casualty is kept dry and warm. Alcohol should not be given to the person. **Note the advice in section 11.6.1 of this Code.**
 
 Many boats are equipped with a bathing platform at the stern which facilitates recovery of persons from the water.
 
@@ -4332,7 +4324,7 @@ Many boats are equipped with a bathing platform at the stern which facilitates r
 
 *Pages 186–186*
 
-#### **11.7.2.2 Craft with an engine**
+#### 11.7.2.2 Craft with an engine
 
 ### Craft without an engine and Craft with an engine
 
@@ -4340,7 +4332,7 @@ Many boats are equipped with a bathing platform at the stern which facilitates r
 
 To stay as close to the person in the water as possible:
 
-#### **11.7.2.1 Craft without an engine**
+#### 11.7.2.1 Craft without an engine
 
 A simple way to recover is to:
 
@@ -4357,7 +4349,7 @@ A simple way to recover is to:
 - 4. In a larger craft, it is easier to come alongside to windward of the person in the water and make the recovery over the leeward side.
 - 5. In a dinghy, come alongside to the leeward of the person in the water and make the recovery by the weather shroud.
 
-**Ensure there are no lines or sheets**  **lying loose on deck or overside**  **that could foul the propeller.**
+**Ensure there are no lines or sheets lying loose on deck or overside that could foul the propeller.**
 
 4. Motor to leeward of the person in the water and approach the person head to wind.
 
@@ -4365,7 +4357,7 @@ A simple way to recover is to:
 ![](assets/p186-f02.webp)
 ![](assets/p187-f01.webp)
 
-#### **Other turning manoeuvres**
+#### Other turning manoeuvres
 
 - 1. If you can see the person in the water clearly, a simple sight 180 degree turn is the quickest.
 - 2. If you lose sight of the casualty, due to poor visibility or heavy weather and sea state, the "Williamson Turn" is a good way to get to a reciprocal course which will take you back down your track. From the moment the skipper is aware of a "man overboard" situation, put the helm to starboard and adopt a course of "original course + 60 degrees". Then put the helm immediately to port until the vessel has completed a turn which brings the compass reading to "original course plus or minus 180 degrees". This will put you on a reciprocal course where you
@@ -4378,7 +4370,7 @@ A simple way to recover is to:
 
 - 5. The initial approach to the person in the water will vary depending on weather/sea conditions and the type of boat. Let the weather help rather than hinder. Stop upwind and drift down.
 - 6. If you are concerned about drifting onto the person in the water, bring your stern into the wind. If you are not confident with your boat handling skills or if it looks likely that the boat could come down on top of the person in the water, throw them the heaving line and pull them alongside to a position that is a safe place for recovery.
-- **7.** **Ensure the propeller is not**  **turning when you are alongside**  **the person in the water.**
+- **7. Ensure the propeller is not turning when you are alongside the person in the water.**
 
 - Use the most substantial and longest line available to you. Join several together using a bowline if necessary.
 - Use a light heaving line as the first line to be transferred between boats. The heavier towline can be passed across using this line.
@@ -4416,7 +4408,7 @@ effect of its own propeller, and controllability through its rudder, which is pr
 - Due to the risk of static build-up from a hovering helicopter, follow the pilot's instructions exactly with regard to the earthing of a static discharge wire prior to placing the winchman on board. The wire is usually dropped into the sea to discharge static prior to commencing the operation.
 - Under no circumstances should the winch line be made fast at any time to the boat.
 - On arrival of the winchman on board, that person will assume command of all subsequent operations. Follow the instruction given at all times.
-- **Do not fire parachute flares when**  **a helicopter is operating in the**  **vicinity.**
+- **Do not fire parachute flares when a helicopter is operating in the vicinity.**
 
 In the event of a helicopter rescue situation, the following points should be noted and followed:
 
@@ -4461,9 +4453,9 @@ Everyone on board should know where the flares are stored and how to use them.
 ![](assets/p192-f01.webp)
 ![](assets/p192-f02.webp)
 
-**Operating Instructions**  **are printed on all flares**  **- always read them**  **prior to firing!**
+**Operating Instructions are printed on all flares - always read them prior to firing!**
 
-**Do not operate**  **flares when a Rescue**  **Helicopter is in the**  **immediate vicinity**  **always follow the pilot's**  **instructions.**
+**Do not operate flares when a Rescue Helicopter is in the immediate vicinity always follow the pilot's instructions.**
 
 ![](assets/p192-f03.webp)
 ![](assets/p192-f04.webp)
@@ -4476,7 +4468,7 @@ leisure market in this country are of SOLAS standard.
 
 Expiry dates are generally 3 years from the date of manufacture. Flares should be replaced prior to the expiry date as the chemical components used in flares degrade over time and variations in temperature and humidity can accelerate this process.
 
-#### **Pyrotechnic expiry dates**
+#### Pyrotechnic expiry dates
 
 Flares have clearly marked instructions for use and expiry dates printed on the packaging. The expiry dates printed on pyrotechnics (flares) are determined by the required performance of the distress signals as set by marine approval bodies.
 
@@ -4502,7 +4494,7 @@ In date flares should be stored on board in a waterproof, buoyant container.
 
 Any queries concerning TEPs should be addressed to the Marine Survey Office at email MSO@transport.gov.ie.
 
-#### **Safe disposal**
+#### Safe disposal
 
 Out of date flares must be disposed of carefully. Marine Notices are issued from time to time in relation to the safe disposal of time expired pyrotechnics (TEPs), for example Marine Notice No. 13 of 2000 as amended in September 2022. Individuals or organisations may bring TEPSs to certain chandlers, as listed in the Marine Notice, noting the following points:
 
@@ -4510,17 +4502,17 @@ Out of date flares must be disposed of carefully. Marine Notices are issued from
 
 *Pages 193–268*
 
-**A mobile phone should not be**  **relied on as the primary method of**  **contacting the emergency services.**  Having said that, it is recommended that all vessels operating on inland lakes and waterways as well as in coastal waters carry a fully charged mobile phone contained in a watertight storage bag or casing. The mobile phone should at all times be fully charged and the signal strength and the charge indicator of the mobile phone should be regularly checked while the vessel is under way.
+**A mobile phone should not be relied on as the primary method of contacting the emergency services.**  Having said that, it is recommended that all vessels operating on inland lakes and waterways as well as in coastal waters carry a fully charged mobile phone contained in a watertight storage bag or casing. The mobile phone should at all times be fully charged and the signal strength and the charge indicator of the mobile phone should be regularly checked while the vessel is under way.
 
 ▪ Expired pyrotechnics should be handled with due care and diligence. Avoid any action that might cause fire or explosion.
 
 ![](assets/p194-f01.webp)
 
-#### **Appendix 1**
+#### Appendix 1
 
 While the complete rulebook forms a large and detailed publication, there are a number of condensed versions available specifically tailored for the recreational boat user. Recreational craft operators should familiarise themselves with some of the rules and regulations so there will be no hesitation on their part, when a possible risk of collision arises.
 
-##### **The International Regulations** **for Preventing Collisions at Sea** **(COLREGs)**
+##### The International Regulations for Preventing Collisions at Sea (COLREGs)
 
 - Collision avoidance rules
 - Navigation lights
@@ -4560,17 +4552,17 @@ The Regulations govern the following:
 - Maintain a proper lookout at all times and in all directions. Craft under sail should regularly check the area "below" or to lee of them where visibility is obstructed by the vessels sails.
 - Craft should at all times proceed at a safe speed, considering weather conditions, traffic density, visibility, depth of available water and the crafts manoeuvring qualities.
 
-##### **Collision Prevention**
+##### Collision Prevention
 
-**A number of the collision prevention**  **rules are included below.**
+**A number of the collision prevention rules are included below.**
 
-##### **Narrow channels – Rule 9**
+##### Narrow channels – Rule 9
 
 Rule 9 sets out requirements in relation to the navigation of narrow channels. This is particularly important in river estuaries and narrow buoyed channels that are frequented by both large commercial vessels and recreational craft. Among the requirements are the following:
 
 ▪ a vessel proceeding along the course of a narrow channel or fairway shall keep as near to the outer limit of the channel or fairway which lies on her starboard side as is safe and practicable.
 
-##### **Sailing Vessels – Rule 12**
+##### Sailing Vessels – Rule 12
 
 ![](assets/p197-f01.webp)
 
@@ -4582,7 +4574,7 @@ When two sailing vessels are approaching one another, and at risk of collision, 
 
 For the purpose of this Rule the windward side shall be deemed to be the side opposite to that on which the mainsail is carried.
 
-##### **Head-on Situations – Rule 14**
+##### Head-on Situations – Rule 14
 
 **Rules 16 and 17** concern actions by **give-way and stand-on vessels** respectively. In summary, the give-way vessel shall take early and substantial action to keep well clear; the stand-on vessel shall keep its course and speed but may take action to avoid collision if the give way vessel is not acting correctly.
 
@@ -4594,7 +4586,7 @@ For the purpose of this Rule the windward side shall be deemed to be the side op
 
 (c) When a vessel is in any doubt as to whether such a situation exists it shall assume that it does exist and act accordingly.
 
-##### **Navigation Lights**
+##### Navigation Lights
 
 Note: For sailing vessels see Rule 12.
 
@@ -4604,7 +4596,7 @@ Navigation lights must be displayed on boats operating between sunset and sunris
 
 **Rule 20** of the Collision Regulations requires that lights prescribed shall, if carried, be exhibited from sunset to sunrise and from sunrise to sunset in restricted visibility, and may be exhibited in all other circumstances when it is deemed necessary.
 
-##### **Crossing Situations – Rule 15**
+##### Crossing Situations – Rule 15
 
 When two power-driven vessels are crossing and at risk of collision, the vessel that has the other on its starboard side shall keep out of the way and shall, if circumstances permit, avoid crossing ahead of the other vessel.
 
@@ -4624,11 +4616,11 @@ Minimum light visibility (nm) for vessel length (m) (White, red, yellow, green).
 | Towing light | 3 nm | 2 nm | 2 nm |
 | All round light | 3 nm | 2 nm | 2 nm |
 
-\*Where the length of the ship is 12 m or greater, but less than 20 m, the masthead light visibility is 3 nm.
+<sup>\*</sup>Where the length of the ship is 12 m or greater, but less than 20 m, the masthead light visibility is 3 nm.
 
 ![](assets/p200-f01.webp)
 
-##### **Light Combinations**
+##### Light Combinations
 
 The term "under way" in relation to a vessel is used to describe a vessel that is not at anchor or made fast to the shore or aground.
 
@@ -4672,13 +4664,13 @@ L. A vessel, when towing, shall exhibit two masthead lights in a vertical line (
 
 ![](assets/p202-f03.webp)
 
-**Rule 28** A vessel constrained by draught may exhibit three vertical allround red lights in a vertical line or a cylinder in addition to the navigation lights prescribed for power-driven vessels in Rule 23.
+**Rule 28** A vessel constrained by draught may exhibit three vertical all-round red lights in a vertical line or a cylinder in addition to the navigation lights prescribed for power-driven vessels in Rule 23.
 
 K. A vessel, when fishing other than trawling, shall exhibit two all-round lights in a vertical line, the upper being red, the lower white and, when making way through the water, sidelights and a stern light.
 
 ![](assets/p202-f04.webp)
 
-##### **Sound Signals**
+##### Sound Signals
 
 *'I am altering my course to starboard.'*
 
@@ -4703,7 +4695,7 @@ Sound signals may be used to indicate a vessel's position or movement at night o
 
 ![](assets/p203-f04.webp)
 
-*'I intend to overtake you on your*  *starboard side.'*
+*'I intend to overtake you on your starboard side.'*
 
 (Two prolonged and one short blast).
 
@@ -4713,17 +4705,17 @@ Sound signals may be used to indicate a vessel's position or movement at night o
 
 **Prolonged blast** – a sound blast of 4 to 6 seconds duration
 
-*'I intend to overtake you on your port*  *side.'*
+*'I intend to overtake you on your port side.'*
 
 (Two prolonged and two short blasts)
 
-##### **Manoeuvring and warning signals –** **Rule 34**
+##### Manoeuvring and warning signals – Rule 34
 
 Craft that are within sight of each other may signal their manoeuvring intentions by the following sound signals (Whistle signals may also be supplemented by light signals using the same code):
 
 ![](assets/p203-f06.webp)
 
-*Response of vessel about to be*  *overtaken indicating its agreement.*
+*Response of vessel about to be overtaken indicating its agreement.*
 
 (One prolonged, one short, one prolonged and one short blast).
 
@@ -4751,7 +4743,7 @@ Craft that are within sight of each other may signal their manoeuvring intention
 
 When vessels are in sight of each other and there is some doubt as to the intentions or actions of the other, or there is some doubt as to whether sufficient action is being taken to avoid collision, the vessel in doubt should indicate by giving at least 5 short and rapid blasts on the whistle. This may be supplemented by a light signal of at least five short and rapid flashes.
 
-##### **Signals to Attract Attention – Rule** **36**
+##### Signals to Attract Attention – Rule 36
 
 If necessary to attract the attention of another vessel, any vessel may make light or sound signals that cannot be mistaken for any signal authorised elsewhere in the Collision Regulations, or may direct the beam of its searchlight in the direction of the danger, in such a way as not to embarrass any vessel. Any light to attract the attention of another vessel shall be such that it cannot be mistaken for any aid to navigation. For the purpose of this Rule, the use of high intensity intermittent or revolving lights, such as strobe lights, shall be avoided.
 
@@ -4770,7 +4762,7 @@ Note: In the context of Rule 36, acceptance of the use of a white hand-held flar
 - Flames on a vessel e.g. from a burning tar or oil barrel.
 - Approved signals transmitted by radio communication systems, including survival craft radar transponders.
 
-##### **Distress Signals – Rule 37**
+##### Distress Signals – Rule 37
 
 Rule 37 refers to distress signals. The following are internationally recognised signals to indicate distress and the need for assistance:
 
@@ -4833,12 +4825,10 @@ Message Understood.
 
 Drop a message.
 
-|  |  |
-| --- | --- |
 |  | Three white star signals or three light and sound rockets fired at approximately |
+| --- | --- |
 | - | hree white star signand rockets fired |
 | - | Three w sound re |
-|  |  |
 
 To be used by Ships, Aircraft or Persons in Distress, when communicating with life-saving stations, maritime rescue units and aircraft engaged in search and rescue operations.
 
@@ -4858,7 +4848,7 @@ z
 
 #### sequence of 3 manoeuvres meaning proceed to this direction. Air to Surface Direction Signals
 
-#### **LIFE SAVING SIGNALS**
+#### LIFE SAVING SIGNALS
 
 ![](assets/p207-f07.webp)
 
@@ -4880,21 +4870,21 @@ Note: Use International Code of Signal by means of lights or flags or by laying 
 
 ![](assets/p207-f09.webp)
 
-#### **Appendix 2**
+#### Appendix 2
 
 GMDSS on a voluntary basis.
 
 To voluntarily participate in the GMDSS and voluntarily install GMDSS marine band operating radio equipment on board a recreational craft, the vessel must obtain a ship radio licence which allows the licenced vessel to operate without causing interference on maritime radio frequencies. The licence details the frequency bands on which the vessel's radio or radio navigational equipment may operate.
 
-##### **Guidance notes on** **Radiocommunications**
+##### Guidance notes on Radiocommunications
 
-##### **Who Should Carry a VHF?**
+##### Who Should Carry a VHF?
 
 The installation of marine radio transmitting equipment is voluntary for vessels such as recreational craft. However, it is recommended that all recreational craft capable of carrying either a fixed radio or portable VHF radio should do so.
 
-##### **Are there licensing requirements?**
+##### Are there licensing requirements?
 
-##### **What Certification is required to** **operate a VHF radio?**
+##### What Certification is required to operate a VHF radio?
 
 A **Ship Radio Licence** is required for any vessel fitted with a VHF Radio and a qualified marine radio operator must be on board the vessel to operate the radio equipment.
 
@@ -4909,9 +4899,9 @@ Two types of marine radio operator certification are available for the majority 
 
 The International Telecommunication Union (ITU) and International Maritime Organization (IMO) have established a worldwide system of radio communication for distress and safety, the Global Maritime Distress and Safety System (GMDSS). The ITU and IMO have agreed that non-SOLAS vessels, such as recreational craft, may participate within the
 
-##### **Where to get Certification?**
+##### Where to get Certification?
 
-##### **Irish Maritime Radio Licence System** **- IMRAD**
+##### Irish Maritime Radio Licence System - IMRAD
 
 Marine radio operator course providers organise courses country wide and further information on recognised course providers is available on the Department of Transport's website www.seafarers.ie. The trained marine radio operator is competent to operate the onboard radio installation during distress and safety communication incidents without causing interference and is trained in the GMDSS relevant to the type of vessel on which they will operate.
 
@@ -4925,7 +4915,7 @@ When a Radio Licence application has been approved, a Radio Call Sign and Mariti
 
 A Ship Radio Licence is available via the Irish Maritime Radio Licence System (IMRAD) and covers fixed set VHF Radios, Handheld Radio, EPIRBS and AIS systems that may be fitted to a vessel. (Regarding IMRAD, refer to Marine Notices Nos. 70 and 81 of 2022).
 
-##### **What type of radiocommunications** **equipment should I install on** **recreational craft?**
+##### What type of radiocommunications equipment should I install on recreational craft?
 
 equipment or EPIRB, if fitted, by the installation engineer. Radio equipment programmed with the maritime identities (callsign and MMSI) of one vessel may not be used from another vessel.
 
@@ -4939,16 +4929,13 @@ It should also be noted that Automatic Identification System (AIS), transponder 
 
 | Sea Area Vessel Category | Category A – Ocean | Category B – Offshore | Category C – Inshore | Category D – Sheltered Waters |
 | --- | --- | --- | --- | --- |
-| Sea Area radio range | A1 – approx. 30 nM | | | | |
+| Sea Area radio range | A1 – approx. 30 nM | | | |
 | VHF | Fixed type approved VHF Radiotelephony on Channels 16, 13, 6 | Fixed type approved VHF Radiotelephony on Channels 16, 13, 6 | Fixed type approved VHF Radiotelephony on Channels 16, 13, 6 | Fixed type approved VHF Radiotelephony on Channels 16, 13, 6 |
 | Handheld VHF | Handheld waterproof VHF with charging facility or spare battery in waterproof container | Handheld waterproof VHF with charging facility or spare battery in waterproof container | Handheld waterproof VHF with charging facility or spare battery in waterproof container |  |
 | VHF Digital Selective Calling (DSC) | VHF DSC on Channel 70 | VHF DSC on Channel 70 | VHF DSC on Channel 70 |  |
 | EPIRB/PLB | Type-approved EPIRB or PLB | Type-approved EPIRB or PLB | Type-approved EPIRB or PLB |  |
 | Search and Rescue Transponder (SART) | Type-approved SART | Type-approved SART |  |  |
 | NAVTEX | NAVTEX receiver | NAVTEX receiver |  |  |
-
-| Sea Area Vessel Category | Category A – Ocean | Category B – Offshore | Category C – Inshore | Category D – Sheltered Waters |
-| --- | --- | --- | --- | --- |
 | Sea Area radio range | A2 (30 – 200 nM from Coast Radio Station, coverage of a MF DSC equipped Coast Station) | |  |  |
 | MF or RMSS | MF DSC 2187.5 kHz or INMARSAT Ship Earth Station, eg. Satcom C, Satcom M, Mini-M or Iridium equivalent | MF DSC 2187.5 kHz or INMARSAT Ship Earth Station, eg. Satcom C, Satcom M, Mini-M or Iridium equivalent |  |  |
 | Sea Area radio range | A3 (>200 nM, beyond the coverage of a MF DSC equipped Coast Station) | |  |  |
@@ -4958,15 +4945,15 @@ It should also be noted that Automatic Identification System (AIS), transponder 
 
 ![](assets/p213-f01.webp)
 
-##### **Radio equipment specifications**
+##### Radio equipment specifications
 
 All radiocommunications equipment installed on recreational craft must meet the technical and legislative standards as set out in the European Union Radio Equipment Directive (RED) and the Marine Equipment Directive (MED).
 
 Equipment must have the CE mark to show compliance with the Directives. Equipment manufactured to the higher Marine Equipment Directive standards is also acceptable.
 
-**Note: Radiocommunications**  **equipment manufactured in the**  **US, which does not meet these**  **standards, will not be accepted and**  **will not be licensed in Ireland.**
+**Note: Radiocommunications equipment manufactured in the US, which does not meet these standards, will not be accepted and will not be licensed in Ireland.**
 
-##### **Calculation of VHF Range**
+##### Calculation of VHF Range
 
 VHF range is generally regarded as line of sight. The key factors in determining VHF range are:
 
@@ -4976,9 +4963,9 @@ VHF range is generally regarded as line of sight. The key factors in determining
 
 There are six types of marks under the IALA System A:
 
-#### **Appendix 3**
+#### Appendix 3
 
-##### **Buoyage**
+##### Buoyage
 
 - 1. Lateral.
 - 2. Cardinal.
@@ -4987,24 +4974,24 @@ There are six types of marks under the IALA System A:
 - 5. Safe Water.
 - 6. Emergency Wreck Marking.
 
-##### **Coastal Water Schemes**
+##### Coastal Water Schemes
 
-##### **Buoyage Types**
+##### Buoyage Types
 
 Buoyage used in Irish Coastal Waters is International Association of Marine Aids to Navigation and Lighthouse Authorities (IALA) Region A. Under this system, boats proceeding up a marked or buoyed channel from sea must always have their starboard side to the green buoys. Other countries may have a different system.
 
-##### **1. Lateral Marks**
+#### 1. Lateral Marks
 
 These are used to indicate the port (left) and the starboard (right) sides of the channels when travelling in the Direction of Buoyage, that is into port from seaward.
 
 **Port-hand marks** are coloured red and the basic shape is cylindrical (can) for buoy (and topmark when fitted). If lit, the light will be red and may have a rhythm. Such a mark would be on the port side of a vessel when travelling in the direction of buoyage.
 
-##### **Direction of Buoyage**
+##### Direction of Buoyage
 
 ![](assets/p214-f01.webp)
 ![](assets/p214-f02.webp)
 
-**On entering Port the starboard-hand**  **mark (green) should be passed on**  **the vessels starboard (right) side.**  **When leaving Port the port-hand**  **mark (red) should be passed on the**  **vessels starboard (right) side.**
+**On entering Port the starboard-hand mark (green) should be passed on the vessels starboard (right) side. When leaving Port the port-hand mark (red) should be passed on the vessels starboard (right) side.**
 
 Colour: Red
 
@@ -5033,7 +5020,7 @@ When marks are numbered, the odd numbers will lie on the starboard side and the 
 
 ![](assets/p215-f03.webp)
 
-##### **2. Cardinal Marks**
+#### 2. Cardinal Marks
 
 These are used to indicate the location of the best navigable water; to show the safe side on which to pass danger (rocks, wrecks, shoals, etc.) and to draw attention to a feature in a channel.
 
@@ -5053,7 +5040,7 @@ point upwards
 
 The shape of a cardinal mark is not significant but, in the case of a buoy, it will be a pillar or spar. The most important daylight feature of the cardinal mark is the black double cone topmark and the four different arrangements that indicate the relevant direction from the mark.
 
-##### **North Cardinal Mark**
+##### North Cardinal Mark
 
 This has two cones pointing up. If lit, a north marker exhibits a continuous quick or very quick flashing white light.
 
@@ -5061,13 +5048,13 @@ Pass on the northern side of this mark.
 
 Black and yellow horizontal bands are used to colour the cardinal marks. If lit, the mark will exhibit a white light of Quick Flash (= about 1 per second) or Very Quick Flash (= about 2 per second) characteristic. The rhythm of the light will indicate the particular quadrant of the mark.
 
-##### **East Cardinal Mark**
+##### East Cardinal Mark
 
 This has two cones pointing away from each other. When lit, an east mark exhibits a white light flashing in groups of three (3) quick or very quick flashes.
 
 Pass on the eastern side of this mark.
 
-##### **South Cardinal Mark**
+##### South Cardinal Mark
 
 The association of two flashes = two spheres, may assist the memory with this one.
 
@@ -5077,11 +5064,11 @@ Isolated Danger Marks are not always positioned centrally over a danger and it i
 
 Pass on the southern side of this mark.
 
-##### **4. Special Marks**
+#### 4. Special Marks
 
 These are used to indicate a special area or feature, the nature of which may be found by consulting a chart or sailing directions.
 
-##### **West Cardinal Mark**
+##### West Cardinal Mark
 
 This has two cones point to point. When lit, a west mark exhibits a white light flashing in groups of nine (9) quick or very quick flashes.
 
@@ -5089,7 +5076,7 @@ The colour of the special mark is always yellow and the top mark is a single yel
 
 Pass on the western side of this mark.
 
-##### **3. Isolated Danger Marks**
+#### 3. Isolated Danger Marks
 
 ![](assets/p217-f01.webp)
 
@@ -5097,7 +5084,7 @@ These are on, or moored above, an isolated danger of limited extent that has nav
 
 ![](assets/p218-f01.webp)
 
-##### **5. Safe Water Marks**
+#### 5. Safe Water Marks
 
 strips. The topmark, which is fitted when practicable to pillar and spar buoys, is spherical and red. If lit, an isophase occulting or single long flashing white light is exhibited.
 
@@ -5107,9 +5094,9 @@ Operators of vessels are cautioned that large commercial vessels may pass close 
 
 ![](assets/p218-f02.webp)
 
-##### **Inland Waterways Schemes**
+##### Inland Waterways Schemes
 
-##### **6. Emergency Wreck Marking** **Buoy**
+#### 6. Emergency Wreck Marking Buoy
 
 Masters using inland waterways should exercise caution and refer to charts and navigation guides regularly to avoid confusion. Details of the principal marking schemes used on the Shannon, Erne and Lough Corrib waterways are provided below.
 
@@ -5119,7 +5106,7 @@ Information in relation to buoyage on other inland waterway systems should be ob
 
 **Colour:** Blue/Yellow vertical stripes, coloured in equal number and dimensions (minimum of 4 stripes and maximum of 8 stripes).
 
-##### **Shannon Navigation**
+##### Shannon Navigation
 
 Waterways Ireland has responsibility for the management, maintenance, restoration and development of a number of inland navigable waterways including the Shannon.
 
@@ -5153,7 +5140,7 @@ Red marks are kept to your left (port) going upstream and into bays and harbours
 
 ![](assets/p222-f01.webp)
 
-gauge is located 100 metres or more from the bridge so that it provides time and space for the master of the boat to assess the available airdraft (headroom) under the bridge versus the known air-draft of their boat (the height of the boat above the waterline). On the Shannon Navigation, the air-draft is either affixed to a navigation marker or is placed on a pole/spar along the side of the riverbank.
+gauge is located 100 metres or more from the bridge so that it provides time and space for the master of the boat to assess the available air-draft (headroom) under the bridge versus the known air-draft of their boat (the height of the boat above the waterline). On the Shannon Navigation, the air-draft is either affixed to a navigation marker or is placed on a pole/spar along the side of the riverbank.
 
 In the example below, the air-draft gauge is affixed to a starboard hand navigation marker approximately 100 metres from the bridge. In the photograph, the available air-draft under the bridge is approximately 4.65 metres. If the water level rises, then the air-draft will read less, meaning that there is less head room for a boat to pass under the bridge. If the water level drops, the air-draft will read more, meaning that there will be more head room for a boat to pass under the bridge.
 
@@ -5163,17 +5150,17 @@ In the example below, the air-draft gauge is affixed to a starboard hand navigat
 
 **Air-draft gauge:** Bridges on the Shannon Navigation and Shannon-Erne Waterway are provided with air-draft gauges to assist masters of vessels with assessing whether their boat will be able to pass safely under the bridge that they are approaching. Air-draft in relation to a bridge is the headroom/distance from the waterline to the underside of the bridge. Generally, the air-draft
 
-##### **Erne Navigation**
+##### Erne Navigation
 
 Many of the Erne system marks are numbered and the numbers can be referenced to the navigation guide.
 
 On the Erne navigation the marking system consists mainly of stakes with red and white painted top-marks. The top marks are semi-circular in shape and mounted so that the flat edge of the semicircle is horizontal, either at the top of the mark or at the bottom. Both faces of the semi-circle are painted - the red half of each face denotes the hazardous side of the mark and white denotes the safe side.
 
-##### **Shannon-Erne Waterway**
+##### Shannon-Erne Waterway
 
 The Shannon Navigation system of red and green lateral marks is used on the Shannon-Erne Waterway from Leitrim to the middle of the summit level (Lough Scur) at a point just west of Keshkerrigan. From this point east to the Erne, the waterway uses the Erne marking scheme.
 
-##### **Corrib Navigation**
+##### Corrib Navigation
 
 In some areas on the large lakes, white painted stone cairns are used to help with position location.
 
@@ -5190,15 +5177,15 @@ Marks (see Figure 3) can consist of:
 
 ![Figure 3 - Erne System Marks](assets/p223-f01.webp)
 
-##### **Danforth**
+##### Danforth
 
-#### **Appendix 4**
+#### Appendix 4
 
 ![](assets/p224-f01.webp)
 
-##### **Anchoring, Stability and Boat** **Handling**
+##### Anchoring, Stability and Boat Handling
 
-##### **Anchoring**
+##### Anchoring
 
 Anchoring is an essential element of seamanship and all operators must be familiar with the procedure and carry the proper equipment on board. Anchoring is done for two principal reasons:
 
@@ -5209,17 +5196,17 @@ Commonly used, it has two pivoting flukes that dig into the bottom. The Danforth
 
 The object is to secure the boat to the bottom in such a manner that it will not pull free in any anticipated weather conditions. Anchoring is a safe, simple and speedy operation provided a number of basic guidelines are followed. The equipment needed for anchoring consists essentially of an anchor and rode, which may be either line or chain, with shackles to join the various segments.
 
-##### **Plough Anchor**
+##### Plough Anchor
 
 ![](assets/p224-f02.webp)
 
-##### **Anchors**
+##### Anchors
 
 There are many types of anchors and new designs appear from time to time. Some examples of the most widely used are as follows:
 
 ![](assets/p225-f01.webp)
 
-##### **Folding Anchor**
+##### Folding Anchor
 
 ![](assets/p225-f02.webp)
 
@@ -5227,11 +5214,11 @@ The plough anchor is very effective because it has sufficient weight to enable i
 
 Generally suitable only for the smallest of craft and deployment in moderate conditions. It has the advantage of folding closed when stored, rather like an umbrella, and is easily stowed on board.
 
-##### **The Fortress**
+##### The Fortress
 
 ![](assets/p225-f03.webp)
 
-##### **The Bruce**
+##### The Bruce
 
 ![](assets/p225-f04.webp)
 
@@ -5243,7 +5230,7 @@ or rocky, or weedy, then the flukes cannot bury and the anchor will not set.
 
 Advances in design have led to a new generation of multipurpose anchors such as the Rocna and Manson Supreme brands. Notable features are the roll bar, hardened tip and concave profile of the anchor fluke. The provision of a roll bar and skids allows the anchor to consistently present at the correct angle for setting into the seabed. The concave fluke profile provides for greater holding power and the hardened chisel point of the fluke allows the anchor to set correctly in mud, hard sand and sea weed. These anchors are resistant to wind and tide shifts. The sharp chisel tip combines with a very high weight on tip, which ensures an instant reliable set. The size of the units may create problems of storage on some existing anchor bow rollers.
 
-##### **The Delta**
+##### The Delta
 
 ![](assets/p226-f01.webp)
 
@@ -5251,9 +5238,9 @@ The Delta anchor is a fixed shank plough, essentially a development of the CQR m
 
 The number and type of anchors for a particular craft should be largely determined by the size and intended cruising area of the vessel.
 
-##### **The Anchor Rode**
+##### The Anchor Rode
 
-##### **New generation anchors**
+##### New generation anchors
 
 Connecting the anchor to the vessel is the anchor rode, which may be either a chain or synthetic rope. Ensure the anchor rode is correctly connected to the vessel in the first instance with the appropriate shackle. An advantage of chain is its weight adds to the holding power of any anchor and it is resistant to damage. However, it is heavy and difficult to use and stow. If the rode is comprised entirely of chain, it is generally necessary to
 
@@ -5267,19 +5254,19 @@ Shelter from the wind is important because calmer water will put less strain on 
 
 Line is favoured by many for anchoring because its elasticity absorbs the shock load when anchoring in moderate to heavy swells. Three-stranded twisted nylon is preferred over double-braid line because it stretches more. If you use line for your rode, a length of chain several metres long should be inserted just above the anchor to counteract against any chafing on rocks or coral. The weight of this chain also keeps the lower end of the rode down against the bottom, thereby making the pull on the anchor more horizontal. A swivel connection should be used between anchor and chain to assist in the proper setting and stowing of the anchor.
 
-##### **Approaching the Anchorage**
+##### Approaching the Anchorage
 
 Ensure all anchoring equipment is ready for deployment prior to making an approach. If there are other boats in the anchorage you have selected, look for a place where you will have adequate swinging room. Estimate the swinging circles of the other anchored boats — note how the other boats are lying to any wind and current. Reduce speed and enter the anchorage on the same heading as boats already anchored, slowing even more as you approach your chosen spot.
 
-##### **Anchoring Procedures and** **Techniques**
+##### Anchoring Procedures and Techniques
 
-##### **Selecting an Anchorage**
+##### Selecting an Anchorage
 
 Unless it is an emergency, the first step in anchoring is deciding where to lower your anchor. Do not anchor in a channel or the approaches to a channel. Refer to local charts and sailing instructions as a source of suitable anchoring locations.
 
 Prevailing winds, bottom depth, bottom composition, tidal rises and
 
-##### **Setting the Anchor**
+##### Setting the Anchor
 
 used) and the line made fast to a Samson post, anchor bitts or a cleat. When the rode is fully extended, apply a burst of reverse power to make sure that the anchor is holding.
 
@@ -5287,11 +5274,11 @@ When you have reached just beyond where you want to anchor, check all headway an
 
 Take a series of bearings on shoreside marks for use as a reference as to your boat's position and check them on a frequent basis to ensure your craft has not dragged her anchor.
 
-##### **Getting Underway**
+##### Getting Underway
 
 When you are ready to leave your anchorage, go forward slowly, taking in the anchor rode by windlass or by hand as it becomes slack. Once the boat is positioned directly above, the anchor will break out of the bottom and can be recovered on board.
 
-##### **Dangers Involved in Anchoring**
+##### Dangers Involved in Anchoring
 
 - Where it is necessary to range out anchor chain/line on deck prior to dropping an anchor, ensure it is flaked out in a safe manner and does not pose a hazard to crew. Be aware of the dangers to hands/fingers of chain running at speed out over rollers. Also when recovering line, ensure it is quickly and promptly stowed so as to avoid the risk of injury.
 - Always ensure an anchor line is deployed over the forward end of a boat using a suitable stemhead roller or fairlead. This is essential to keep a craft's head to the prevailing conditions.
@@ -5315,7 +5302,7 @@ The ability of any boat to right itself is called stability. It should be eviden
 
 Recreational craft designs built under the Recreational Craft Directive will have been assessed against an ISO stability and buoyancy standard. The essential requirements dictate that a boat must have appropriate buoyancy, stability and freeboard for the design category it is intended for. The Builder's Plate mounted on the transom will include the boats maximum recommended load, indicated by the maximum number of persons and/or equipment. It is essential that craft are not overloaded.
 
-##### **Stability**
+##### Stability
 
 A boat may be subject to heeling forces from a number of sources, from which it must have the ability to right itself or suffer a capsize.
 
@@ -5326,7 +5313,7 @@ Typical forces include:
 
 While a boat floats at its mooring, there are two basic forces at work -
 
-The other point, the **Centre of**  **Buoyancy (CB)**, will be in the centre of the underwater portion of your boat, and it is through this that the upwardly acting buoyancy force acts.
+The other point, the **Centre of Buoyancy (CB)**, will be in the centre of the underwater portion of your boat, and it is through this that the upwardly acting buoyancy force acts.
 
 ▪ **gravity**, a naturally downward force that is trying to pull the boat toward the centre of the earth
 
@@ -5348,15 +5335,15 @@ As long as the upward force of buoyancy is able to return the boat to an upright
 
 seek professional advice before commencing.
 
-##### **Boat Handling Hazards**
+##### Boat Handling Hazards
 
-##### **Overloading**
+##### Overloading
 
 This will reduce a boat's freeboard and affect its handling abilities. Commonly it can result in capsize and sinking on smaller craft.
 
 If for any reason, however, the Centre of Gravity should shift outside of the Centre of Buoyancy, it creates a negative righting moment and the boat is going to capsize. (Fig. 3)
 
-##### **Offset Loading**
+##### Offset Loading
 
 Where the load is poorly distributed to one side it will result in reduced stability in one direction of heel, making the boat vulnerable to swamping due to reduced freeboard, and generally suffering from permanent list. Such a craft will have its handling characteristics adversely affected.
 
@@ -5366,35 +5353,35 @@ Negative righting moments occur due to the Centre of Gravity (CG) of a boat bein
 - Due to structural modifications for which the craft was never designed, e.g. addition of wheelhouse, seating on top of existing wheelhouses, taller rigs, in mast furling, radar sets, etc.,
 - Excess water in bilges or flooding (Alters position of CG).
 
-##### **Poor Trim**
+##### Poor Trim
 
 This will result in a boat sitting either too far down in the water at the bow or stern depending on where the weight is positioned. If too far forward, water will be taken over the bow and steering will be effected. If aft, there is the risk of swamping over the stern and handling will be affected.
 
 Besides careful stowing, boat handling may affect a boats stability, e.g. **never** run parallel to large waves in a boat that is overloaded or too small for the situation. As the waves cause the boat to roll from one side to the other, the positions of the CG and the CB are constantly changing. Even a relatively small change during the rolling, such as gear shifting or a passenger moving to the low side, will create a negative righting moment. Always think twice about any modification to your boat that raises its Centre of Gravity, and
 
-##### **Weight too High**
+##### Weight too High
 
 This will reduce stability and make the boat unstable. Always distribute weight as low as possible.
 
-##### **Swamping**
+##### Swamping
 
 The rapid filling of a boat with water as a result of poor loading and/or wave action.
 
 Lifejackets provide face up in-water support to the user regardless of physical conditions.
 
-#### **Appendix 5**
+#### Appendix 5
 
-**Personal Flotation Devices/** **Lifejackets, Jacklines and Safety**  **Harness**
+**Personal Flotation Devices/ Lifejackets, Jacklines and Safety Harness**
 
 Buoyancy aids require the user to make swimming and other postural movements to position the user with the face out of the water.
 
-##### **Types of personal flotation devices** **(PFD/Lifejackets)**
+##### Types of personal flotation devices (PFD/Lifejackets)
 
 The following Table lists the different types of PFD/lifejackets with suggested guidance on selection and where they should be used. The Table is for guidance only. Persons must assess the risks appropriate to their area of operation and select personal flotation devices accordingly.
 
 The term personal flotation device (PFD) is an all-encompassing term, which covers all forms of lifejackets and buoyancy aids intended to help keep a person afloat in the water. These range from "CE" marked or "wheel marked" lifejackets through to "CE" marked buoyancy aids.
 
-##### **Type and Markings** **Suggested Uses**
+##### Type and Markings Suggested Uses
 
 ##### **International Standard:** IMO SOLAS/EU Marine Equipment Directive
 
@@ -5402,9 +5389,9 @@ Lifejackets for seagoing ships. Intended primarily for use on seagoing ships und
 
 ![](assets/p232-f01.webp)
 
-For offshore use and by people who are using items of significant weight and thus require additional buoyancy. Also of value to those who are using clothing which traps air and which will adversely affect the selfrighting capacity of the lifejacket. Designed to ensure that the user is floating with his/ her mouth and nose clear of the surface at an angle and with sufficient freeboard to limit mouth immersions in waves.
+For offshore use and by people who are using items of significant weight and thus require additional buoyancy. Also of value to those who are using clothing which traps air and which will adversely affect the self-righting capacity of the lifejacket. Designed to ensure that the user is floating with his/ her mouth and nose clear of the surface at an angle and with sufficient freeboard to limit mouth immersions in waves.
 
-##### **European Harmonised** **Standard:**
+##### European Harmonised Standard:
 
 I.S. EN ISO 12402-2:2006
 
@@ -5412,11 +5399,11 @@ I.S. EN ISO 12402-2:2006
 
 ![](assets/p232-f02.webp)
 
-##### **Type and Markings** **Suggested Uses**
+##### Type and Markings Suggested Uses
 
 For swimmers and non-swimmers of any age. For general offshore and rough weather use. Turns most unconscious wearers face up in water. However, performance may be affected if the user is wearing heavy and/or waterproof clothing. May be suitable for use in tidal waters or when foul weather clothing is being worn and where the wearers may not be capable of helping themselves due to injury or exhaustion.
 
-##### **European Harmonised** **Standard:**
+##### European Harmonised Standard:
 
 I.S. EN ISO 12402-3:2006
 
@@ -5424,7 +5411,7 @@ I.S. EN ISO 12402-3:2006
 
 ![](assets/p233-f01.webp)
 
-##### **European Harmonised** **Standard:**
+##### European Harmonised Standard:
 
 For swimmers of any age. For use in relatively sheltered/calm waters and intended for those who may have to wait for rescue. Will not turn unconscious wearers face up in water (particularly when wearing heavy clothing). May be suitable in instances where the wearers remain capable of helping themselves. Whilst these PFDs may be less bulky than other types of PFDs, they should not be used in rough conditions or when there is wave splash.
 
@@ -5436,7 +5423,7 @@ I.S. EN ISO 12402-4:2006
 
 Only for good swimmers and for use near to a bank or shore where help is close at hand. Requires active participation of the user. Will not hold the face of an unconscious wearer clear of the water and does not have sufficient buoyancy to protect people who are unable to help themselves. May be suitable in circumstances where more bulky or buoyant devices could impair the user's activity or actually endanger them. They have minimum bulk and cost, but they are of limited use in disturbed water and cannot be expected to keep the user safe for a long period of time. Not a lifejacket.
 
-##### **European Harmonised** **Standard:**
+##### European Harmonised Standard:
 
 I.S. EN ISO 12402-5:2006
 
@@ -5444,32 +5431,32 @@ I.S. EN ISO 12402-5:2006
 
 ![](assets/p233-f03.webp)
 
-##### **Type and Markings** **Suggested Uses**
+##### Type and Markings Suggested Uses
 
 These are special purpose devices for specific needs that go beyond the requirements of the average user and those that rely on the skill, knowledge, special training and participation of the user. This should be stated clearly in the information supplied by the manufacturer of these items. For use when fire-fighting. They are also for use with personal watercraft (jet skis), water skiing or similar towed uses and are also used for white water rafting.
 
-**Special purpose Lifejackets**  **and buoyancy aids**  **performance levels 50-275**
+**Special purpose Lifejackets and buoyancy aids performance levels 50-275**
 
-**European Harmonised**  **Standard:**
+**European Harmonised Standard:**
 
 I.S. EN ISO 12402-6:2006
 
-##### **Before purchasing a PFD/** **Lifejacket ensure:**
+##### Before purchasing a PFD/ Lifejacket ensure:
 
-**It is essential that pleasure and**  **recreational craft owners select**  **PFDs that are suitable for the**  **particular circumstances in which**  **they will be used.**
+**It is essential that pleasure and recreational craft owners select PFDs that are suitable for the particular circumstances in which they will be used.**
 
 - 1. The device is sufficient to give a person using it a positive buoyancy in waters which are likely to be encountered. Users should be aware that certain PFDs may not perform as well in extreme climate conditions, even if they are fully approved PFDs.
 - 2. PFDs may also be affected by other conditions of use, such as chemical exposure and welding, and may require additional protection, e.g. a protective layer, to meet the specific requirements of use. If the user intends taking a PFD into such conditions, the user must be satisfied that the PFD will not be adversely affected.
 - 3. The device is appropriate to the body weight and chest girth of the person who is to wear it.
 - 4. The device has on it the CE
 
-##### **Note**
+##### Note
 
 **Irish Standard (I.S.)** refers to National Standards which are used to ensure uniformity and minimum standards for products and services in Ireland. Only Irish manufacturers will have this prefix. Other European manufacturers will use their own country prefix instead of I.S.
 
 **EuroNorm (EN)** refers to Europeanwide standards that are used for ensuring the uniformity and minimum standards for products and services.
 
-**International Organisation for**  **Standardisation (ISO)** refers to International Standards that are used to ensure uniformity and minimum standards for products and services at an international level.
+**International Organisation for Standardisation (ISO)** refers to International Standards that are used to ensure uniformity and minimum standards for products and services at an international level.
 
 conformity marking consisting of the initials "CE" taking the form of the specimen given in Annex II of Regulation (EC) 765/2008 of 9 July 2008 or the mark of conformity in the form of the symbol set out in Annex I to Council Directive 2014/90/EU of 23 July 2014.
 
@@ -5480,7 +5467,7 @@ conformity marking consisting of the initials "CE" taking the form of the specim
 
 This Appendix attempts to deal with these issues and to highlight concerns and issues that should be considered in selecting a PFD/ lifejacket.
 
-**Please Note: Some inflatable**  **PFDs come provided with crotch**  **straps and others are sold with the**  **crotch strap as an optional extra. To**  **maximise the lifesaving potential of**  **inflatable PFDs, it is recommended**  **that a crotch strap (or leg straps)**  **should always be worn, over the top**  **of all clothing. For further details see**  **Marine Notice Nos. 39 of 2013, 48**  **of 2015, 27 of 2016 and 32 of 2019.**
+**Please Note: Some inflatable PFDs come provided with crotch straps and others are sold with the crotch strap as an optional extra. To maximise the lifesaving potential of inflatable PFDs, it is recommended that a crotch strap (or leg straps) should always be worn, over the top of all clothing. For further details see Marine Notice Nos. 39 of 2013, 48 of 2015, 27 of 2016 and 32 of 2019.**
 
 Inflatable PFD/lifejackets such as those complying with I.S. EN ISO 12402-3:2006 (EN 396) and I.S. EN ISO 12402-2:2006 (EN 399) are lightweight and less restrictive and can be worn comfortably in both warm and cold weather. They can also be fitted with automatic inflation devices and may turn the wearer face upwards in the water, depending on the clothing worn.
 
@@ -5490,7 +5477,7 @@ It must be recognised that clothing traps air, which may result in a person not 
 
 (marinenotices@transport.gov.ie).
 
-##### **Notes for selection of PFD/** **Lifejackets**
+##### Notes for selection of PFD/ Lifejackets
 
 The selection of a PFD/Lifejacket is a complex issue and it is dependent on many factors such as:
 
@@ -5510,7 +5497,7 @@ Consideration should also be given to fitting personal flotation devices with li
 ![](assets/p236-f02.webp)
 ![](assets/p236-f03.webp)
 
-##### **Guidance for correct use of** **PFD/Lifejackets**
+##### Guidance for correct use of PFD/Lifejackets
 
 - 1. Inflatable personal flotation devices must be worn over all clothing and not underneath. This is to ensure that there is sufficient space for the device to inflate and that the wearer's breathing is not restricted.
 - 2. PFD/lifejackets should be worn in the correct position on the torso as per the manufacturer's instructions to prevent them from riding up above the wearer's shoulders. Hold-down devices such as crotch straps or thigh straps can greatly assist in keeping the PFD in the correct position. Where supplied, thigh straps should be correctly fitted and adjusted.
@@ -5531,9 +5518,9 @@ Consideration should also be given to fitting personal flotation devices with li
 - 7. Automatically inflatable PFD/ lifejackets, which operate by means of a soluble bobbin, may activate in error if left in a damp condition. When inflatable PFD/lifejackets are not being worn, they should be hung to dry vertically to ensure that all moisture drains away from the bobbin. Covers are available which reduce the problem of accidental inflation.
 - 8. Where PFDs are required to be carried on board a craft, it is recommended that they are stored in a readily accessible position which may save time in an emergency situation.
 
-**Please Note: Wearers must be**  **aware of the legal requirements in**  **relation to the wearing of PFDs and**  **the penalties arising from non****compliance. For further details see**  **Chapter 1 and Marine Notice No. 32**  **of 2019.**
+**Please Note: Wearers must be aware of the legal requirements in relation to the wearing of PFDs and the penalties arising from noncompliance. For further details see Chapter 1 and Marine Notice No. 32 of 2019.**
 
-##### **Jacklines and Safety Harnesses** **Lifelines/Jackstays**
+##### Jacklines and Safety Harnesses Lifelines/Jackstays
 
 ![](assets/p237-f02.webp)
 
@@ -5551,26 +5538,26 @@ There are a number of points to be aware of in relation to jackstays:
 
 ![](assets/p238-f02.webp)
 
-#### **Appendix 6**
+#### Appendix 6
 
-##### **Gale Warnings**
+##### Gale Warnings
 
 Gale warnings are issued by Met Éireann for Irish coastal waters, which are regarded as extending 30 nautical miles out from the coastline, and the Irish Sea or part thereof.
 
-##### **Weather, Sea States and Tides**
+##### Weather, Sea States and Tides
 
-##### **Forecasts and Warnings**
+##### Forecasts and Warnings
 
 Met Éireann issues scheduled daily weather forecasts for small boats operating in Irish coastal waters and on inland lakes:
 
-**Gale Warnings** are issued if winds of Beaufort **Force**  **8** are expected and a Status Yellow Marine (Gale) warning will be issued. **Strong Gale**  **Warnings** are issued if Beaufort Force 9 winds or frequent gusts of at least 52 knots are expected.
+**Gale Warnings** are issued if winds of Beaufort **Force 8** are expected and a Status Yellow Marine (Gale) warning will be issued. **Strong Gale Warnings** are issued if Beaufort Force 9 winds or frequent gusts of at least 52 knots are expected.
 
 - the **Sea Area Forecast** for 24 hours ahead with an outlook for the following 24 hours is issued by the duty forecaster in Met Éireann four times a day; at 00:00, 06:00, 12:00 and 18:00 local time with relevant Small Craft Warnings and Gale Warnings for the period. Details of the terminology used in the sea area forecast is available at https://www.met.ie/forecasts/ marine-inland-lakes/sea-areaforecast-terminology.
 - the **Inland Lakes Forecast** is issued at 06:00 for the remainder of daylight hours and is updated at 13:00. This forecast covers Lough Derg, Lough Ree, Lough Corrib and Lough Mask, and Lough Key and Lough Allen.
 
-**Storm Force Warning**s are issued if Beaufort **Force**  **10** winds or frequent gusts of at least 61 knots are expected and a Status Orange Marine (Gale) warning will be issued.
+**Storm Force Warning**s are issued if Beaufort **Force 10** winds or frequent gusts of at least 61 knots are expected and a Status Orange Marine (Gale) warning will be issued.
 
-**Violent Storm Force**  **Warnings** are issued if Beaufort **Force 11** winds or frequent gusts of at least 69 knots are expected and a Status Red Marine (Gale) warning will be issued. **Hurricane Force Warnings** are issued if Beaufort **Force 12** winds are expected.
+**Violent Storm Force Warnings** are issued if Beaufort **Force 11** winds or frequent gusts of at least 69 knots are expected and a Status Red Marine (Gale) warning will be issued. **Hurricane Force Warnings** are issued if Beaufort **Force 12** winds are expected.
 
 These forecasts include essential information on expected wind direction and wind strength, state of sea, wave height, sea temperatures, swell, visibility, and changes expected during the forecast period.
 
@@ -5583,25 +5570,25 @@ Check well ahead of your planned trip – you can get an idea of the changes in 
   - IRCG Coast Radio Stations make a prior announcement of weather forecasts on Marine VHF Radio Channel 16 and then broadcast the forecast on the named relevant VHF Radio working channel. Sea Area Forecasts are broadcast every 3 hours beginning at 01:03 local time – i.e. broadcast times are: 01:03, 04:03, 07:03, 10:03, 13:03, 16:06, 19:03, 22:03 local time.
 - Gale Warning broadcasts are also preceded by an announcement on Marine VHF Channel 16. They are broadcast on receipt and are repeated at the next one of the following times: 00:33, 06:33, 12:33 and 18:33 local time.
 
-##### **Small Craft Warnings**
+##### Small Craft Warnings
 
 Small Craft Warnings are issued if winds of Beaufort Force 6 (22 knots) are expected in areas up to 10 nautical miles offshore.
 
-**Always check the weather**  **for your location before**  **going afloat.**
+**Always check the weather for your location before going afloat.**
 
 **If in doubt, don't go out.**
 
 Weather forecasts can be obtained from the following sources:
 
-##### **Primary Weather Sources:**
+##### Primary Weather Sources:
 
-- **Met Éireann weather forecasts**  **and warnings** are available on www.met.ie and on the Met Éireann App. Detailed 10-day forecasts for all locations in Ireland are available based on GPS location.
+- **Met Éireann weather forecasts and warnings** are available on www.met.ie and on the Met Éireann App. Detailed 10-day forecasts for all locations in Ireland are available based on GPS location.
   - Sea Area Forecast – https://www. met.ie/forecasts/marine-inlandlakes/sea-area-forecast
   - Inland Lakes Forecast https:// www.met.ie/forecasts/marineinland-lakes/inland-lakes
   - Buoy Reports https://www. met.ie/forecasts/marine-inlandlakes/buoys.
-- **Met Éireann weather warning**  **alert push notifications are**  **available on the Met Éireann app.** Tap Menu/My Warnings/Add. You can set up notifications for any county and warning type. You can
+- **Met Éireann weather warning alert push notifications are available on the Met Éireann app.** Tap Menu/My Warnings/Add. You can set up notifications for any county and warning type. You can
 
-##### **Secondary Weather Sources:**
+##### Secondary Weather Sources:
 
 - Harbour Offices and Marinas will post a copy of the current local sea area forecast on noticeboards, as will Yacht Clubs during sailing events.
 - Marine Institute Weather Buoys – https://www.marine. ie/site-area/data-services/realtime-observations/real-timeobservations.
@@ -5632,11 +5619,11 @@ height given when making visual observations of wave height).
 
 Individual waves in the wave train will have heights in excess of the significant height. The highest wave of all will have a height about twice the significant height.
 
-##### **State of Sea**
+##### State of Sea
 
 The wave height is the vertical distance between the crest and the preceding or following trough. The following table gives a description of the wave system associated with a range of Significant Wave Heights. The Significant Wave Height is defined as the average height of the highest one-third of the waves. (It is very close to the value of wave
 
-##### **Beaufort Scale**
+##### Beaufort Scale
 
 | Force Short | | Specifications for use on Sea/Land | | Wind speed at 10m above ground level | | |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5658,7 +5645,7 @@ The wave height is the vertical distance between the crest and the preceding or 
 
 ![](assets/p243-f01.webp)
 
-##### **Beaufort Force 0**
+##### Beaufort Force 0
 
 **Wind speed (knots):** Under 1 **Wind description:** Calm
 
@@ -5666,7 +5653,7 @@ The wave height is the vertical distance between the crest and the preceding or 
 
 ![](assets/p243-f02.webp)
 
-##### **Beaufort Force 1**
+##### Beaufort Force 1
 
 **Wind speed (knots):** 1-3 **Wind description:** Light Airs
 
@@ -5676,7 +5663,7 @@ scales, no foam crests.
 
 ![](assets/p243-f03.webp)
 
-##### **Beaufort Force 2**
+##### Beaufort Force 2
 
 **Wind speed (knots):** 4-6 **Wind description:** Light
 
@@ -5686,7 +5673,7 @@ Breeze
 
 ![](assets/p243-f04.webp)
 
-##### **Beaufort Force 3**
+##### Beaufort Force 3
 
 **Wind speed (knots):** 7-10 **Wind description:** Gentle
 
@@ -5696,7 +5683,7 @@ Breeze
 
 ![](assets/p244-f01.webp)
 
-##### **Beaufort Force 4**
+##### Beaufort Force 4
 
 **Wind speed (knots):** 11-16 **Wind description:** Moderate Breeze
 
@@ -5704,7 +5691,7 @@ Breeze
 
 ![](assets/p244-f02.webp)
 
-##### **Beaufort Force 5**
+##### Beaufort Force 5
 
 **Wind speed (knots):** 17-21 **Wind description:** Fresh
 
@@ -5714,7 +5701,7 @@ Breeze
 
 ![](assets/p244-f03.webp)
 
-##### **Beaufort Force 6**
+##### Beaufort Force 6
 
 **Wind speed (knots):** 22-27 **Wind description:** Strong
 
@@ -5724,7 +5711,7 @@ Breeze
 
 ![](assets/p244-f04.webp)
 
-##### **Beaufort Force 7**
+##### Beaufort Force 7
 
 **Wind speed (knots):** 28-33 **Wind description:** Near Gale
 
@@ -5732,7 +5719,7 @@ Breeze
 
 ![](assets/p245-f01.webp)
 
-##### **Beaufort Force 8**
+##### Beaufort Force 8
 
 **Wind speed (knots):** 34-40 **Wind description:** Gale
 
@@ -5740,7 +5727,7 @@ Breeze
 
 ![](assets/p245-f02.webp)
 
-##### **Beaufort Force 9**
+##### Beaufort Force 9
 
 **Wind speed (knots):** 41-47 **Wind description:** Strong Gale
 
@@ -5748,7 +5735,7 @@ Breeze
 
 ![](assets/p245-f03.webp)
 
-##### **Beaufort Force 10**
+##### Beaufort Force 10
 
 **Wind speed (knots):** 48-55 **Wind description:** Storm
 
@@ -5756,13 +5743,13 @@ Breeze
 
 are important for many recreational activities including swimming, sailing, fishing, boat berthing, anchoring and passage planning. Notable hazards from tides include tide rips and races, inadvertent grounding and stray navigation. Tidal level predictions and information can be obtained from various nautical Almanacs, newspapers, websites and phone apps.
 
-##### **Tides**
+##### Tides
 
 Along with the weather, an understanding of tides and how they affect sea states is important. Some knowledge of tides is desirable before going afloat on the sea.
 
 The tide is basically the rise and fall of the sea level, is caused by the combined effects of the forces exerted by the Moon and the Sun and can have a marked effect on maritime-related activities. On Irish coastal waters, tides are semidiurnal (two high and low waters each day). Tides can also influence marine activities in that they result in water movements (tidal streams). This movement can be significant inshore such as on estuaries and near headlands. Tide levels/streams
 
-##### **Sea Surface Temperature** **Forecast**
+##### Sea Surface Temperature Forecast
 
 The Sea Surface Temperature forecast map is available on the Met Éireann website (https://www.met. ie/forecasts/marine-inland-lakes/ sea-surface-temperature) for 7 days ahead.
 
@@ -5771,7 +5758,7 @@ The Sea Surface Temperature forecast map is available on the Met Éireann websit
 
 This map shows areas covered by Met Éireann marine forecasts.
 
-##### **Weather Buoys**
+##### Weather Buoys
 
 **M4** : 54.9982°N 09.992154°W
 
@@ -5785,7 +5772,7 @@ The Marine Institute and the Commissioners of Irish Lights (Irish Lights) both h
 
 **M6** : 53.07482°N 15.88135°W
 
-##### **Marine Institute Buoy Positions**
+##### Marine Institute Buoy Positions
 
 ▪ Deep Atlantic: Approximately 210 nautical miles (389 km) west southwest of Slyne Head.
 
@@ -5799,11 +5786,11 @@ The buoy network provides vital data for weather forecasts, shipping bulletins, 
 
 ▪ Off the Cork coast: Approximately 30 nautical miles (56 km) southwest of Mizen Head.
 
-#### **Appendix 7**
+#### Appendix 7
 
 Union (Recreational Craft and Personal Watercraft) (Procedures for Watercraft Identification) Regulations 2017 (S.I. No. 217 of 2017). A further amendment was made in the European Union (Recreational Craft and Personal Watercraft) (Amendment) Regulations 2023 (S.I. No. 288 of 2023) arising from Regulation (EU) 2019/1020 of the European Parliament and of the Council of 20 June 2019 on market surveillance and compliance of products.
 
-**Directive on Recreational Craft**  **and Personal Watercraft –**  **Advice on buying a Recreational**  **Craft**
+**Directive on Recreational Craft and Personal Watercraft – Advice on buying a Recreational Craft**
 
 Since June 1998 all recreational craft new to the European Economic Area 1 (EEA) were required to comply with the Recreational Craft Directive, Directive 94/25/ EC, as amended. The Directive was implemented in Ireland by the European Communities (Recreational Craft) Regulations 1998 (S.I. No. 40 of 1998), as amended in 2004 by the European Communities (Recreational Craft) (Amendment) Regulations 2004 (S.I. No. 422 of 2004).
 
@@ -5811,26 +5798,26 @@ The Directive is beneficial to consumers as it requires craft to meet essential 
 
 Directive 2013/53/EU on recreational craft and personal watercraft repealed Directive 94/25/ EC on recreational craft from 18 January 2016. However, Directive 94/25/EC, as amended by Directive 2003/44/EC, continues to apply to recreational craft, personal watercraft, components or propulsion engines placed on the EU market for the first time before 18 January 2017. Directive 2013/53/EU was transposed into Irish law through the European Union (Recreational Craft and Personal Watercraft) Regulations 2017 (S.I. No. 65 of 2017), as amended by the European
 
-**Watercraft products within the**  **scope of Directive 2013/53/EU**  **(and Regulation 3(1) of S.I. No. 65 of**  **2017), as amended:**
+**Watercraft products within the scope of Directive 2013/53/EU (and Regulation 3(1) of S.I. No. 65 of 2017), as amended:**
 
 - Recreational craft of hull length from 2.5 metres to 24 metres;
 - Personal watercraft of less than 4 metres in hull length;
 - Partly completed watercraft, being
 
-1. The EEA consists of Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain and Sweden.
+<sup>1.</sup> The EEA consists of Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain and Sweden.
 
 - a partly completed recreational craft or personal watercraft;
 - Components, when placed separately on the Union market (e.g. ignition-protected equipment for inboard and stern drive petrol engines and petrol tank spaces; starting-gear protection devices for outboard engines; steering wheels, steering mechanisms and cable assemblies; fuel tanks intended for fixed installations and fuel hoses; prefabricated hatches, and port lights);
 - Propulsion engines installed or specifically intended for installation in or on watercraft, or subject to major engine modification;
 - Watercraft subject to major craft conversion.
 
-##### **Anyone considering purchasing a** **watercraft product should check for** **the following:**
+##### Anyone considering purchasing a watercraft product should check for the following:
 
-- 1. in the case of a watercraft, that it is affixed with a **Watercraft**  **Builder's Plate** and that it has sufficient structure, stability and buoyancy in accordance with its design category;
-- 2. that it is affixed with the **CE**  **marking**;
-- 3. in the case of a propulsion engine, that it is marked with a **Propulsion Engine**  **Identification** and complies with other essential requirements of the Directive, e.g. **installation requirements**;
+- 1. in the case of a watercraft, that it is affixed with a **Watercraft Builder's Plate** and that it has sufficient structure, stability and buoyancy in accordance with its design category;
+- 2. that it is affixed with the **CE marking**;
+- 3. in the case of a propulsion engine, that it is marked with a **Propulsion Engine Identification** and complies with other essential requirements of the Directive, e.g. **installation requirements**;
 - 4. in the case of an imported product, that it is labelled with the **importers contact details**;
-- 5. that it is identified by a **type,**  **batch or serial number** or a **Watercraft Identification**  **Number (WIN)**;
+- 5. that it is identified by a **type, batch or serial number** or a **Watercraft Identification Number (WIN)**;
 - 6. that it is accompanied by an **Owner's Manual(s)**; and
 - 7. that it is accompanied by a **Declaration**.
 
@@ -5838,13 +5825,13 @@ A boat owner who has bought a new boat or a used boat in a third country and ret
 
 When buying a boat, it is recommended that you deal with a reputable Broker and engage the services of a qualified Marine Surveyor to inspect any prospective purchase.
 
-- If a sail kit is provided with a recreational craft, the maximum sail area (m2 or ft2 ).
+- If a sail kit is provided with a recreational craft, the maximum sail area (m<sup>2</sup> or ft<sup>2</sup> ).
 
-##### **1 and 2: Watercraft Builder's** **Plate, CE Mark and Design** **Category**
+#### 1 and 2: Watercraft Builder's Plate, CE Mark and Design Category
 
 Each watercraft must carry a permanently affixed plate, preferably in the cockpit or near the main steering position, containing the following information:
 
-A Watercraft Builders Plate should not be affixed to a partly completed watercraft. In the case of postconstruction assessment, the contact details of the notified body that has carried out the conformity assessment are included on the Builder's Plate, in place of those of the manufacturer, and the words 'post-construction assessment' are also included.
+A Watercraft Builders Plate should not be affixed to a partly completed watercraft. In the case of post-construction assessment, the contact details of the notified body that has carried out the conformity assessment are included on the Builder's Plate, in place of those of the manufacturer, and the words 'post-construction assessment' are also included.
 
 - Manufacturer's name, registered trade name or registered trade mark, as well as contact address;
 - CE marking;
@@ -5868,7 +5855,7 @@ Each watercraft must have sufficient structure, stability and buoyancy in accord
 - A unique engine serial number;
 - CE marking.
 
-##### **3. Propulsion Engine** **Requirements**
+#### 3. Propulsion Engine Requirements
 
 Every engine must be clearly and durably marked with the following information:
 
@@ -5883,7 +5870,7 @@ outboard propulsion engines must have an emergency stopping device fitted.
 
 of a Member State. In Ireland, unique codes of the manufacturer are assigned by the Marine Survey Office of the Department of Transport;
 
-##### **4. Importer's Plate**
+#### 4. Importer's Plate
 
 The plate must indicate the importer's name, registered trade name or registered trade mark, as well as contact address, preferably in the cockpit or near the main steering position, but not on the Watercraft Builder's Plate.
 
@@ -5892,11 +5879,11 @@ The plate must indicate the importer's name, registered trade name or registered
 - 16 Year of Manufacture (2016);
 - 14 Model year (2014).
 
-##### **5. Product Identification**
+#### 5. Product Identification
 
 In the case of a propulsion engine, a unique engine serial number must be permanently marked on the engine. In the case of a watercraft, a Watercraft Identification Number (WIN) must be marked in two positions:
 
-##### **6. Owner's Manual**
+#### 6. Owner's Manual
 
 Every product must have an Owner's Manual. This must be in a language easily understood by the end-user, which in Ireland is Irish or English. It contains the instructions and information essential to the safe use of the product, drawing particular attention to the set-up, maintenance, regular operation of the product, prevention of risks and risk management. It should also contain all the instructions and manuals for any equipment fitted. For propulsion engines, the maximum rated engine power must be declared in the Owner's Manual.
 
@@ -5905,14 +5892,14 @@ Every product must have an Owner's Manual. This must be in a language easily und
 
 The Watercraft Identification Number is unique to each craft. It is a code that identifies the manufacturer, country of manufacture and date of construction, as follows:
 
-##### **IE ABC 12345 D 16 14**
+##### IE ABC 12345 D 16 14
 
 - IE Country code of the manufacturer, i.e. where the craft was built;
 - ABC Unique Code of the Manufacturer - assigned by the national authority
 
-**Please note that this advice is**  **designed to provide basic guidance.**  **It is not a complete authoritative**  **statement of the law.**
+**Please note that this advice is designed to provide basic guidance. It is not a complete authoritative statement of the law.**
 
-##### **7. Declaration**
+#### 7. Declaration
 
 Each individual product must be accompanied by an EU Declaration of Conformity or, in the case of a partly completed watercraft, by a Declaration by the manufacturer or the importer of the partly completed watercraft. This is a legal document signed by the manufacturer, or his or her authorised representative, stating that the craft meets all the requirements. This is an important document, particularly if the craft is to be used or taken into other Member States, as enforcement officials can ask to see it.
 
@@ -5924,9 +5911,9 @@ Telephone: + 353 (0)1 678 3400 Email: mso@transport.gov.ie
 
 Directive 2013/53/EU does not apply to certain watercraft – see Article 2.2 of the Directive, Regulation 3(2) of S.I. No. 65 of 2017, as amended, and section 1.2.9 of this Code.
 
-#### **Appendix 8**
+#### Appendix 8
 
-##### **Passage Planning Template**
+##### Passage Planning Template
 
 | Vessel |  |  |  | Date |
 | --- | --- | --- | --- | --- |
@@ -5934,7 +5921,7 @@ Directive 2013/53/EU does not apply to certain watercraft – see Article 2.2 of
 | Weather Forecast |  |  |  |  |
 | Tides | HW | LW | Spring / Neap | Draft |
 
-**Use approved GMDSS communications systems. A mobile phone should not be**  **relied on as the primary method of maritime communication.**
+**Use approved GMDSS communications systems. A mobile phone should not be relied on as the primary method of maritime communication.**
 
 **Traffic Report Message logged with nearest Irish Coast Guard station:**
 
@@ -5944,15 +5931,15 @@ Directive 2013/53/EU does not apply to certain watercraft – see Article 2.2 of
 | --- | --- | --- | --- | --- | --- |
 | Fuel Checked |  | Fresh Water |  |  | Food/Equipment |  |
 
-##### **Charts and publications to be used for passage**
+##### Charts and publications to be used for passage
 
 Insert the chart numbers and the relevant pages of the sailing directions and/ or Almanac here:
 
-**Confirm route is marked on charts and agrees with this passage plan** **Y** **N**
+**Confirm route is marked on charts and agrees with this passage plan Y N**
 
 **Any rocks, shallow areas, strong currents or other dangers on the route**
 
-**Contingency plans and safe places of refuge on the proposed route** **Note:** Check tides and access for any alternative ports and bays. Ensure chart is on board.
+**Contingency plans and safe places of refuge on the proposed route Note:** Check tides and access for any alternative ports and bays. Ensure chart is on board.
 
 | Name and contact information of person/organisation ashore informed of the voyage details including estimated time of arrival or return. |  |
 | --- | --- |
@@ -5972,9 +5959,9 @@ The following table is used to give an indication of the proposed track the vess
 
 **Total Distance**
 
-#### **Appendix 9**
+#### Appendix 9
 
-##### **List of Course Providers**
+##### List of Course Providers
 
 **(see Appendix 10 for full contact details)**
 
@@ -5990,17 +5977,17 @@ The following table is used to give an indication of the proposed track the vess
 | Chapter 9: International Certificate for Operators of Pleasure Craft | ▪ Irish Sailing |
 | Chapter 11: Emergency Procedures | ▪ Contact the Marine Survey Office |
 
-#### **Appendix 10**
+#### Appendix 10
 
-##### **Contact Details**
+##### Contact Details
 
-##### **10.1 Irish Maritime Administration contacts:**
+##### 10.1 Irish Maritime Administration contacts:
 
 Website: www.gov.ie/transport
 
-##### **Maritime Safety Policy Division**
+##### Maritime Safety Policy Division
 
-##### **Mercantile Marine Office (Dublin)**
+##### Mercantile Marine Office (Dublin)
 
 Irish Maritime Administration Department of Transport Leeson Lane Dublin 2 D02 TR60
 
@@ -6014,9 +6001,9 @@ Email:
 
 marineleisuresafety@transport.gov.ie
 
-##### **Marine Survey Office (Ballyshannon)**
+##### Marine Survey Office (Ballyshannon)
 
-##### **Irish Coast Guard HQ**
+##### Irish Coast Guard HQ
 
 Department of Transport Town Council Building Abbeyview Ballyshannon Co. Donegal F94 C44W
 
@@ -6026,9 +6013,9 @@ Email: admin@irishcoastguard.ie
 
 Telephone: +353 (0)71 982 2400 Email: mso@transport.gov.ie
 
-##### **Marine Survey Office (Dublin)**
+##### Marine Survey Office (Dublin)
 
-##### **Marine Survey Office (Cork)**
+##### Marine Survey Office (Cork)
 
 Irish Maritime Administration Department of Transport Leeson Lane Dublin 2 D02 TR60
 
@@ -6038,13 +6025,13 @@ Telephone: +353 (0)1 678 3400 Email: mso@transport.gov.ie
 
 Telephone: +353 (0)21 496 8992 Email: mso@transport.gov.ie
 
-##### **10.2 Contact Details for other** **organisations:**
+##### 10.2 Contact Details for other organisations:
 
-**Commissioners of Irish Lights (Irish**  **Lights)**
+**Commissioners of Irish Lights (Irish Lights)**
 
 Harbour Road Dun Laoghaire Co. Dublin A96 H500
 
-##### **Bord Iascaigh Mhara**
+##### Bord Iascaigh Mhara
 
 Crofton Road Dun Laoghaire Co. Dublin A96 E5A0
 
@@ -6054,11 +6041,11 @@ Telephone: +353 (0)1 214 4100
 
 Email: info@bim.ie Website: www.bim.ie
 
-##### **Diving Ireland**
+##### Diving Ireland
 
 78a Patrick Street Dun Laoghaire Co. Dublin A96 HY45
 
-##### **Canoeing Ireland**
+##### Canoeing Ireland
 
 Irish Sport HQ Sport Ireland Campus Blanchardstown Dublin 15 D15 DY62
 
@@ -6066,11 +6053,11 @@ Telephone: +353 (0)1 284 4601 Email: info@diving.ie Website: www.diving.ie
 
 Telephone: +353 (0)1 625 1105 Email: info@canoe.ie Website: www.canoe.ie
 
-##### **Inland Waterways Association of** **Ireland (IWAI)**
+##### Inland Waterways Association of Ireland (IWAI)
 
 2 Kylemore Park Taylor's Hill Galway H91 T22T
 
-##### **Commission for Communications** **Regulation (ComReg)**
+##### Commission for Communications Regulation (ComReg)
 
 1 Dockland Central Guild Street Dublin 1 D01 E4XO
 
@@ -6080,7 +6067,7 @@ Telephone:
 
 Consumer: +353 (0)1 804 9668 Industry: +353 (0)1 804 9707
 
-##### **Irish Coastal Rowing Federation**
+##### Irish Coastal Rowing Federation
 
 Email: consumerline@comreg.ie licensing@comreg.ie
 
@@ -6088,9 +6075,9 @@ Email: secretary@coastalrowing.ie Website: www.coastalrowing.ie
 
 Website: www.comreg.ie
 
-##### **Irish Sailing Association (Irish Sailing)**
+##### Irish Sailing Association (Irish Sailing)
 
-##### **Marine Casualty Investigation Board**
+##### Marine Casualty Investigation Board
 
 3 Park Road Dun Laoghaire Co. Dublin A96 K3C3
 
@@ -6108,9 +6095,9 @@ Email: info@sailing.ie Website: www.sailing.ie
 
 Email: info@mcib.ie Website: www.mcib.ie
 
-##### **Irish Sea Kayaking Association**
+##### Irish Sea Kayaking Association
 
-##### **Met Éireann Headquarters**
+##### Met Éireann Headquarters
 
 65/67 Glasnevin Hill
 
@@ -6122,7 +6109,7 @@ Dublin 9 D09 Y921
 
 Telephone: +353 (0)1 806 4200 Email: met.eireann@met.ie
 
-##### **Irish Surfing**
+##### Irish Surfing
 
 Unit 2 Enterprise Centre Main Street Easkey Co. Sligo F26 W8HE
 
@@ -6130,7 +6117,7 @@ Website: www.met.ie https://www.met.ie/forecasts/
 
 marine-inland-lakes
 
-##### **General Forecasting Division** **(Met Éireann)**
+##### General Forecasting Division (Met Éireann)
 
 Telephone: +353 (0)96 49 428 Email: info@irishsurfing.ie Website: www.irishsurfing.ie
 
@@ -6138,9 +6125,9 @@ Telephone: +353 (0)1 806 4255 Email: forecasts@met.ie Note: Provision of forecas
 
 subject to a fee
 
-##### **Irish Waterski and Wakeboard** **Federation**
+##### Irish Waterski and Wakeboard Federation
 
-##### **Powerboat Association of Northern** **Ireland**
+##### Powerboat Association of Northern Ireland
 
 Email: info@irishwwf.ie Website: www.irishwwf.ie
 
@@ -6148,7 +6135,7 @@ Email: info@irishwwf.ie Website: www.irishwwf.ie
 
 Lisburn BT28 2JN
 
-##### **Irish Windsurfing Association**
+##### Irish Windsurfing Association
 
 Northern Ireland
 
@@ -6158,9 +6145,9 @@ Email: contact@powerboatni.org Website: www.powerboatni.org
 
 Website: www.windsurfing.ie
 
-##### **Rowing Ireland**
+##### Rowing Ireland
 
-##### **Water Safety Ireland**
+##### Water Safety Ireland
 
 National Rowing Centre Farran Wood Ovens Co. Cork P31 K704
 
@@ -6170,11 +6157,11 @@ Telephone: +353 (0)91 564 400 Fax: +353 (0)91 564 700 Email: info@watersafety.ie
 
 Telephone: +353 (0)21 743 4044 Fax: +353 (0)21 743 4045 Email: info@rowingireland.ie Website: www.rowingireland.ie
 
-##### **Waterways Ireland**
+##### Waterways Ireland
 
 The Inspector of Navigation Waterways Ireland The Docks Athlone Co. Westmeath
 
-##### **Royal National Lifeboat Institution** **(RNLI)**
+##### Royal National Lifeboat Institution (RNLI)
 
 Airside Swords Co. Dublin K67 WA24
 
@@ -6186,17 +6173,17 @@ Website: www.waterwaysireland.org
 
 Website: www.rnli.org
 
-##### **Scouting Ireland (Head Office)**
+##### Scouting Ireland (Head Office)
 
 Scouting Ireland Larch Hill Dublin 16 D16 P023
 
 Telephone: +353 (0)1 495 6300 Fax: +353 (0)1 495 6301 Email: questions@scouts.ie Website: www.scouts.ie
 
-##### **10.3 Fishery Bodies**
+##### 10.3 Fishery Bodies
 
-##### **IFI Dublin**
+##### IFI Dublin
 
-##### **Inland Fisheries Ireland (HQ)**
+##### Inland Fisheries Ireland (HQ)
 
 3044 Lake Drive Citywest Business Campus Dublin D24 CK66
 
@@ -6206,9 +6193,9 @@ Telephone: +353 (0)1 884 2693 Email: dublin@fisheriesireland.ie
 
 Telephone: +353 (0)1 884 2600 Email: info@fisheriesireland.ie
 
-##### **IFI Galway**
+##### IFI Galway
 
-##### **IFI Ballina**
+##### IFI Ballina
 
 Teach Breac Earl's Island Galway H91 E2A2
 
@@ -6218,11 +6205,11 @@ Telephone: +353 (0)91 563 118 Email: galway@fisheriesireland.ie
 
 Telephone: +353 (0)96 22 788 Email: ballina@fisheriesireland.ie
 
-##### **IFI Limerick**
+##### IFI Limerick
 
 Ashbourne Business Park Dock Road Limerick V94 NPE0
 
-##### **IFI Ballyshannon**
+##### IFI Ballyshannon
 
 Station Road Ballyshannon Co. Donegal F94 WV76
 
@@ -6234,11 +6221,11 @@ Email:
 
 Ballyshannon@fisheriesireland.ie
 
-##### **IFI Macroom**
+##### IFI Macroom
 
 Sunnyside House Macroom Co Cork P12 X602
 
-##### **IFI Clonmel**
+##### IFI Clonmel
 
 Anglesea Street Clonmel Co. Tipperary E91 RD25
 
@@ -6246,23 +6233,23 @@ Telephone: +353 (0)26 41222 Email: macroom@fisheriesireland.ie
 
 Telephone: +353 (0)52 618 0055 Email: clonmel@fisheriesireland.ie
 
-#### **Appendix 11**
+#### Appendix 11
 
-##### **Glossary of Terms**
+##### Glossary of Terms
 
 | AHC | Ampere Hour Capacity |
 | --- | --- |
-|  | Automatic Identification System | |
-| AIS |  | |
+|  | Automatic Identification System |
+| AIS |  |
 | Class XII Boats | Recreational craft greater than 13.7 m in length. |
 | COLREGS | The International Regulations for Preventing Collisions at Sea, as amended. |
-| ComReg | Commission for Communications Regulation | |
+| ComReg | Commission for Communications Regulation |
 | COSPAS/SARSAT | A satellite system to provide distress and alert information to Search and Rescue services. |
 | CQR | Pronounce "secure" - a plough anchor. |
 | DSC | Digital Selective Calling (part of GMDSS). |
 | DoT | Department of Transport |
 | EPIRB | Emergency Position Indicating Radio Beacon. |
-| GMDSS | Global Maritime Distress and Safety System. | |
+| GMDSS | Global Maritime Distress and Safety System. |
 | GMDSS Sea Area A1 | An area within the radiotelephone coverage of at least one VHF coast radio station in which continuous DSC alerting is available (approx. 30 nautical miles from a coast station). |
 | GMDSS Sea Area A2 | An area, excluding Sea Area A1, within the radiotelephone coverage of at least one MF coast radio station in which continuous DSC alerting is available (approximately 150 nautical miles from a coast station). |
 | GMDSS Sea Area A3 | An area, excluding sea areas A1 and A2, within the coverage of an INMARSAT geo-stationary satellite in which continuous alerting is available (approximately 70°N to 70°S). |
@@ -6290,17 +6277,16 @@ Telephone: +353 (0)52 618 0055 Email: clonmel@fisheriesireland.ie
 | MSO | Marine Survey Office – a division of the IMA and DoT. | |
 | NAVTEX | Marine Safety Information service, via dedicated telex receiver. |
 | NRT | Net Registered Tonnes |
-|  |  |
 
 | Partially Smooth Waters | Areas of water specified as "partially smooth" in a Marine Notice. |
 | --- | --- |
-| PFD | Personal Flotation Device | | | |
+| PFD | Personal Flotation Device |
 | PLB | Personal Locator Beacon |
 | Pleasure Craft | See recreational craft. |
-| PWC | Personal Watercraft (jet skis) | | | |
-| RCD | Recreational Craft and Personal Watercraft Directive | | | |
-| Recreational Craft | Vessels used for leisure or sport purposes. | | |
-| RIB | Rigid Inflatable Boat | | |
+| PWC | Personal Watercraft (jet skis) |
+| RCD | Recreational Craft and Personal Watercraft Directive |
+| Recreational Craft | Vessels used for leisure or sport purposes. |
+| RIB | Rigid Inflatable Boat |
 | RMSS | Recognized Mobile Satellite Service – a service that operates through a satellite system and is recognised by the IMO for use in the GMDSS. |
 | RNLI | Royal National Lifeboat Institution |
 | SAR | Search and Rescue services incorporating cliff, sea and air rescue. |
@@ -6317,48 +6303,8 @@ Telephone: +353 (0)52 618 0055 Email: clonmel@fisheriesireland.ie
 
 | Notes |  |  |  |
 | --- | --- | --- | --- |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
 
 | Notes |  |  |  |
 | --- | --- | --- | --- |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
 
 ![](assets/p268-f01.webp)

@@ -2,19 +2,19 @@
 
 The delivery and governance architecture for climate planning and reporting continues to be strengthened over successive plans to better reflect the scale and nature of the challenge ahead. This includes building on the existing foundation of policy development, while taking into consideration lessons learnt in previous years, and upgrading the structures, processes and public sector capacity required to deliver the plan. Key areas of change include:
 
-- ` Expansion of the delivery taskforce approach, with cross-departmental and multidisciplinary taskforces taking on responsibility for more actions;
+- ` Expansion of the delivery taskforce approach, with cross-departmental and multi-disciplinary taskforces taking on responsibility for more actions;
 - ` Further streamlining of climate measures and actions to ensure the highest impact emissions abatement measures are prioritised;
 - ` More targeted climate reporting to better understand trends and assess interventions;
 - ` Increased transparency and accountability, with Agency-led actions to be reported alongside Department-led actions in published quarterly progress reports on future Climate Action Plans;
 - ` Identification risks to key deliverables by the Climate Action Delivery Board to ensure barriers to implementation are addressed.
 
-### 6.4.1 Delivery Structures and Rhythm
+## 6.4.1 Delivery Structures and Rhythm
 
 ### *6.4.1.1 Annual Cycle for Climate Action Plan Delivery*
 
-The annual cycle for climate action planning and reporting sets out the delivery processes that inform and support the preparation and implementation of our Climate Action Plans, providing further clarity and detail regarding the important milestones and actions required to deliver on our climate commitments. It was described in Climate Action Plan 2023 (CAP23) and has been refined to align with broader Government cycles, allowing responsible Departments time for collaboration and early review of sectoral proposals.40 It will be reflected in the development and delivery of future Climate Action Plans.
+The annual cycle for climate action planning and reporting sets out the delivery processes that inform and support the preparation and implementation of our Climate Action Plans, providing further clarity and detail regarding the important milestones and actions required to deliver on our climate commitments. It was described in Climate Action Plan 2023 (CAP23) and has been refined to align with broader Government cycles, allowing responsible Departments time for collaboration and early review of sectoral proposals.<sup>40</sup> It will be reflected in the development and delivery of future Climate Action Plans.
 
-40 Compared to the version in CAP23, the finalised annual cycle has shifted the timeline for the proposed Memorandum for Government setting out current progress status and defining key shifts necessary in an upcoming Climate Action Plan from Q1 to Q2. This is to allow for the publication of the EPA's Emissions Projections Report so that these projections can be integrated into the consideration of key shifts required. The annual cycle also incorporates additional guidance from the Department of Public Expenditure, NDP Delivery and Reform to emphasise the requirement for Government Departments to estimate the costs and effects of measures under consideration for the Climate Action Plan and ensure that their proposed measures are be aligned and integrated with the annual budget cycle.
+<sup>40</sup> Compared to the version in CAP23, the finalised annual cycle has shifted the timeline for the proposed Memorandum for Government setting out current progress status and defining key shifts necessary in an upcoming Climate Action Plan from Q1 to Q2. This is to allow for the publication of the EPA's Emissions Projections Report so that these projections can be integrated into the consideration of key shifts required. The annual cycle also incorporates additional guidance from the Department of Public Expenditure, NDP Delivery and Reform to emphasise the requirement for Government Departments to estimate the costs and effects of measures under consideration for the Climate Action Plan and ensure that their proposed measures are be aligned and integrated with the annual budget cycle.
 
 ![Figure 6.1 - Climate Action Planning Cycle](assets/p080-f01.webp)
 
@@ -40,7 +40,7 @@ The final stage involves engagement with Government Ministers, leading to Govern
 
 ![](assets/p081-f01.webp)
 
-The Annual Climate Action Reporting Cycle comprises the following key publications,41 events, and milestones:
+The Annual Climate Action Reporting Cycle comprises the following key publications,<sup>41</sup> events, and milestones:
 
 ### *First Quarter*
 
@@ -58,11 +58,11 @@ Drafting of the Climate Action Plan is completed drafted. EPA publishes its Prov
 
 The Climate Action Plan is published. The CCAC's Annual Report is submitted to the Minister for the Environment, Climate and Communications, and published. Relevant sectoral Ministers report to the Joint Oireachtas Committee on Environment and Climate Action. Taoiseach publishes the third Quarterly Progress Report of the current year.
 
-### *6.4.2 Climate Delivery Taskforces*
+## *6.4.2 Climate Delivery Taskforces*
 
 The creation of delivery taskforces has been an innovative approach to embedding climate as a core part of Government business. It addresses the challenging implementation of cross-cutting actions within Climate Action Plans. These taskforces will continue to operate into 2024 and beyond. Membership is drawn from across Government Departments and Agencies, as well as from key external stakeholders. The taskforces have fostered a collaborative approach in extremely challenging areas of climate policy, ensuring enhanced delivery over time. Summary detail on the taskforces and related structures is provided in table 6.2 below.
 
-41 Key publications from major research bodies are also taken into account during the year (e.g. Teagasc MACC publications: Marginal Abatement Cost Curve 2023 - Teagasc | Agriculture and Food Development Authority).
+<sup>41</sup> Key publications from major research bodies are also taken into account during the year (e.g. Teagasc MACC publications: Marginal Abatement Cost Curve 2023 - Teagasc | Agriculture and Food Development Authority).
 
 Table 6.2 – Taskforce and Related Structures Summary
 
@@ -72,14 +72,14 @@ Table 6.2 – Taskforce and Related Structures Summary
 | Citizen Engagement | A Climate Communications and Engagement Taskforce was established in 2022 to drive strategic climate communications and citizen engagement |
 | Communications | A Climate Communications Coordination Committee, established in 2021, is chaired by the Department of An Taoiseach and coordinates climate-related communications across Government |
 | Public Sector | A Public Sector Working Group (reporting to the Heat and Built Environment Taskforce) is undertaking a detailed assessment of the options available to support the delivery of the public sector's decarbonisation objectives with a particular focus on incentivising early action |
-| Electricity | An Offshore Wind Delivery Taskforce42 was established in 2022 and has developed a system-wide implementation plan. An Accelerating Renewable Electricity Taskforce was established in 2023 to identify, coordinate, and prioritise the development and implementation of the policies required to ensure we meet our 2030 onshore renewable electricity targets, as set out in CAP23 |
+| Electricity | An Offshore Wind Delivery Taskforce<sup>42</sup> was established in 2022 and has developed a system-wide implementation plan. An Accelerating Renewable Electricity Taskforce was established in 2023 to identify, coordinate, and prioritise the development and implementation of the policies required to ensure we meet our 2030 onshore renewable electricity targets, as set out in CAP23 |
 | Industry | An Industrial Heat Decarbonisation Working Group (reporting to the Heat and Built Environment Taskforce) is focusing on decarbonising industry and enterprise which is key to our future economic competitiveness |
-| Residential Built Environment | A Heat and Built Environment Taskforce43 has been established to accelerate and drive delivery in relation to retrofitting, renewable heat, district heating and decarbonisation of the building stock |
+| Residential Built Environment | A Heat and Built Environment Taskforce<sup>43</sup> has been established to accelerate and drive delivery in relation to retrofitting, renewable heat, district heating and decarbonisation of the building stock |
 | Commercial Built Environment | A Commercial Built Environment Working Group (reporting to the Heat and Built Environment Taskforce) focused on long term decarbonisation of the commercial sector |
 
-42 gov.ie - Offshore Wind Delivery Taskforce (www.gov.ie)
+<sup>42</sup> gov.ie - Offshore Wind Delivery Taskforce (www.gov.ie)
 
-43 gov.ie - Heat and Built Environment Taskforce (www.gov.ie)
+<sup>43</sup> gov.ie - Heat and Built Environment Taskforce (www.gov.ie)
 
 | Taskforce | Summary |
 | --- | --- |
@@ -87,6 +87,6 @@ Table 6.2 – Taskforce and Related Structures Summary
 | Agriculture | The Department of Agriculture, Food and the Marine has established five high-level Working Groups across Beef and Dairy; Inputs and Additives; Land Use, Land Change and Forestry (LULUCF); the Marine Environment; and Public Sector, to address barriers and challenges to implementation of climate action |
 | LULUCF | A high-level Oversight Group, and Technical and Stakeholder Engagement Working Groups, have been established in 2023 to deliver Phase 2 of the Land-use Review |
 
-### 6.4.3 Key Performance Indicators
+## 6.4.3 Key Performance Indicators
 
 A monitoring and reporting system to track progress against the key performance indicators (KPIs) set out in Climate Action Plans has been developed. Starting in 2024, DECC will publish an annual KPI Report, complementing the quarterly reporting by the Department of An Taoiseach, and the periodic reporting by the EPA and CCAC.

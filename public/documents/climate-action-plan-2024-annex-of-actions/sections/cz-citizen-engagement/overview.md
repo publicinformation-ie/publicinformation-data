@@ -11,9 +11,9 @@ Measure: Delivering an inclusive programme of engagement at the national, region
 | CZ/24/1 | Support climate literacy through formal education (primary and post-primary education) | Commence phased introduction of a new Leaving Certificate (Established) subject–Climate Action and Sustainable Development | Climate Action and Sustainable Development as a Leaving Certificate (Established) subject | Q4 2024 | D/Education | DECC, An Taisce |
 | CZ/24/2 | Support climate literacy through formal education (higher education courses) | Embed learning for sustainability/ climate in higher education courses through relevant HCI Pillar 3 projects | New courses and microcredentials in sustainability established in 2023/24 academic year | Q4 2024 | HEA (Reporting lead: DFHERIS) | DFHERIS, HEIs |
 
-### **Theme: Research and Evaluation**
+### Theme: Research and Evaluation
 
-### **Measure: Delivering robust system to measure climate action at all levels**
+### Measure: Delivering robust system to measure climate action at all levels
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -2,7 +2,7 @@
 
 National Ports Policy is designed to ensure that the ports sector is capable of responding to these global trends. For ports that have a limited future in commercial shipping over the medium to long term, a development framework that best suits their individual circumstances is required.
 
-The core objective of National Ports Policy is to facilitate a competitive and effective market for maritime transport services. Since we are an island nation, it is critically important that our international maritime gateways be fit for purpose. The longterm international trend in ports and shipping is to consolidate resources in order to achieve optimum efficiencies of scale. This has knock-on effects in terms of vessel size, the depth of water required at ports and the type and scale of port hinterland transport connections.
+The core objective of National Ports Policy is to facilitate a competitive and effective market for maritime transport services. Since we are an island nation, it is critically important that our international maritime gateways be fit for purpose. The long-term international trend in ports and shipping is to consolidate resources in order to achieve optimum efficiencies of scale. This has knock-on effects in terms of vessel size, the depth of water required at ports and the type and scale of port hinterland transport connections.
 
 The ports differ greatly in current capability and future potential. This policy recognises the role played by all our ports, while acknowledging the differences between them.
 
@@ -10,17 +10,17 @@ National Ports Policy therefore categorises those ports that handle commercial f
 
 These trends are not new and have over the years led to gradual consolidation among Irish commercial ports. Commercial shipping no longer uses ports such as Arklow and Westport, which were once busy commercial ports. The economic downturn has accelerated this process; port traffic has increasingly gravitated towards the larger ports in recent years to avail of capacity and economies of scale, in particular ship size. These trends in both a global and Irish context are highlighted in Tables 2.1, 2.2 and 2.3 below. These trends present obvious opportunities for development at some ports and challenges for others.
 
-## **Ports of National Significance (Tier 1)**
+## Ports of National Significance (Tier 1)
 
-*Dublin Port Company, the Port of Cork Company and*  *Shannon Foynes Port Company*
+*Dublin Port Company, the Port of Cork Company and Shannon Foynes Port Company*
 
-## **Ports of National Significance (Tier 2)**
+## Ports of National Significance (Tier 2)
 
 *The Port of Waterford Company and Rosslare Europort*
 
-## **Ports of Regional Significance**
+## Ports of Regional Significance
 
-*Drogheda Port Company, Dún Laoghaire Harbour*  *Company, Galway Harbour Company, New Ross Port*  *Company, Wicklow Port Company and all other ports*  *that handle commercial freight*
+*Drogheda Port Company, Dún Laoghaire Harbour Company, Galway Harbour Company, New Ross Port Company, Wicklow Port Company and all other ports that handle commercial freight*
 
 Sections 2.5–2.7 deal with this categorisation and the individual port companies in greater detail.
 

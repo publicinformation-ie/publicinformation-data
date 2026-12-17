@@ -4,4 +4,4 @@ Environmental conditions have a significant impact on the long-term performance 
 
 Based on pavement design research conducted in Ireland it has been determined that environmental conditions do not vary sufficiently across the country to substantiate the inclusion of an environmental condition related design parameter.
 
-## **7.3** **Pavement Type and Material Selection**
+## 7.3 Pavement Type and Material Selection

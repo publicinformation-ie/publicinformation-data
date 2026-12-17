@@ -33,7 +33,7 @@ As such, support and investment in sustainable mobility is a common action / pol
 
 ![](assets/p026-f01.webp)
 
-Sustainable Mobility Policy, the latter of which specifically notes that "*a strategic national cycle network* *will be identified, providing key inter-urban links and enabling the continued development and delivery* *of that network*".
+Sustainable Mobility Policy, the latter of which specifically notes that "*a strategic national cycle network will be identified, providing key inter-urban links and enabling the continued development and delivery of that network*".
 
 The importance of cycling in realising sustainable mobility targets/goals is reflected in many policy documents, including the Programme for Government (2020), Regional Spatial and Economic Strategies and Greater Dublin Area (and other regional cities) Transport Strategies. It is also reflected in the National Investment Framework for Transport Infrastructure (NIFTI) (2021), which places active travel at the top of its modal hierarchy. The objectives of the NCN Plan support and align with European, national, regional and local objectives.
 

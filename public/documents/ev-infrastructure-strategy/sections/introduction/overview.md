@@ -1,8 +1,8 @@
 # Introduction
 
-## **What will this Strategy do?**
+## What will this Strategy do?
 
-**This strategy is a pathway for delivery of electric vehicle (EV) charge point infrastructure. Such**  **infrastructure will support the delivery of the Climate Action Plan ambition of almost a million EVs on**  **Irish roads by 2030. The strategy will also help to ensure that EV charge point infrastructure provision**  **remains ahead of demand.**
+**This strategy is a pathway for delivery of electric vehicle (EV) charge point infrastructure. Such infrastructure will support the delivery of the Climate Action Plan ambition of almost a million EVs on Irish roads by 2030. The strategy will also help to ensure that EV charge point infrastructure provision remains ahead of demand.**
 
 This strategy reflects the urgent need for action to address climate change and the need for a strategic and just transition to sustainable ways of travelling. It considers the different charging needs of urban and rural communities. It also takes into account the current trajectory of EV uptake and the increasing demand that will be placed on electricity distribution networks as more car users switch to electric options.
 
@@ -10,7 +10,7 @@ to meet the needs of citizens to 2030, the finer detail is mainly focused on the
 
 The Government, through the National Development Plan, has allocated €100m in the period to 2025 to support investment in EV charging infrastructure. It is anticipated that this will leverage multiples of that figure in private funding, all of which will help to deliver the strategy.
 
-In the coming years, as EVs become mainstream, we expect to see increasing uptake of homecharging solutions for EV owners, as well as an increased demand for a seamless public charging network.
+In the coming years, as EVs become mainstream, we expect to see increasing uptake of home-charging solutions for EV owners, as well as an increased demand for a seamless public charging network.
 
 In order to coordinate and oversee the delivery of the strategy, the Zero Emission Vehicles Ireland (ZEVI) office was established in July 2022. This office sits within the Department of Transport and reports regularly to the Minister.
 
@@ -33,4 +33,4 @@ by 2025. Collaboration and engagement with the haulage sector and other key stak
 - Home/apartment charging AC, off-peak charging to be encouraged.
 - Residential neighbourhood charging AC, replicating off-peak charging options for people without access to a home charge point.
 - Destination charging AC or DC, depending on the type of destination.
-- Motorway/en-route charging DC highpowered charging at highest charge power capacities.
+- Motorway/en-route charging DC high-powered charging at highest charge power capacities.

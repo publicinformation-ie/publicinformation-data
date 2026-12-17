@@ -15,9 +15,9 @@ Table 18.1 – 2024 Actions
 
 | Action Number | Action |
 | --- | --- |
-| MA/24/7 | Undertake Ecological Sensitivity Analysis of the South Coast | |
-| MA/24/8 | Pilot assessment of the impacts of climate change on Ireland's Marine Environment | |
-| MA/24/9 | Investigate the potential of renewable energies in Fishery Harbour Centres | | |
+| MA/24/7 | Undertake Ecological Sensitivity Analysis of the South Coast |
+| MA/24/8 | Pilot assessment of the impacts of climate change on Ireland's Marine Environment |
+| MA/24/9 | Investigate the potential of renewable energies in Fishery Harbour Centres |
 | MA/24/10 | Examine the feasibility of providing weather stations within the Fishery Harbour Centres to provide real time information to harbour management and users and to record extreme weather events |
 | MA/24/11 | Complete a pilot study on improving the carbon efficiency of fishing gear design |
 | MA/24/12 | As part of the Clean Oceans Initiative work with the industry to recycle fishing gears |

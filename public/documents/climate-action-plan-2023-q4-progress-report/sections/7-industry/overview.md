@@ -1,6 +1,6 @@
 # Industry
 
-## **7** **Industry**
+## 7 Industry
 
 Share of GHGs in Ireland in 2022 9.7%
 

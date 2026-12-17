@@ -10,15 +10,15 @@
 | Bus stop pole required | Yes | Should only be considered at quieter bus |
 | Departure required for use | Yes | stops with lower flows of cyclists and bus passengers. |
 
-## **TL202B Shared Bus Stop** **Landing Zone**
+## TL202B Shared Bus Stop Landing Zone
 
 - Two-way cycle facility
 
 ![](assets/p223-f01.webp)
 
-### **CORE FEATURES**
+### CORE FEATURES
 
-### **Design Notes:**
+### Design Notes:
 
 - 9 Bus stop kerb
 - 8.5m x 2m clear zone free from poles & street furniture
@@ -46,7 +46,7 @@
 - 6. The minimum radii required to allow a universal design vehicle to navigate the chicane should be used as a speed control measure.
 - 7. Refer to Section 4.2.12.2 for guidance on tactile paving.
 
-### **OPTIONAL FEATURES**
+### OPTIONAL FEATURES
 
 ![](assets/p223-f02.webp)
 

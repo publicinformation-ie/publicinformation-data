@@ -1,6 +1,6 @@
 # Residential/Neighbourhood Charging
 
-## **Electric Vehicle Public Charge Point Grant****77**
+## Electric Vehicle Public Charge Point Grant<sup>77</sup>
 
 How might we enable users to avail of lower-cost electricity for charging?
 
@@ -12,11 +12,11 @@ How might we encourage users to install clean energy at home?
 
 The main focus of the scheme is to provide
 
-75 https://www.seai.ie/grants/electric-vehicle-grants/electric-vehicle-home-charger-grant/
+<sup>75</sup> https://www.seai.ie/grants/electric-vehicle-grants/electric-vehicle-home-charger-grant/
 
-76 Apartment Charging Grant | EV Grants | SEAI
+<sup>76</sup> Apartment Charging Grant | EV Grants | SEAI
 
-77 https://www.seai.ie/grants/electric-vehicle-grants/public-charge-point/
+<sup>77</sup> https://www.seai.ie/grants/electric-vehicle-grants/public-charge-point/
 
 support for the installation of infrastructure for EV owners who don't have access to a private parking space. Funding is provided for the installation of 22 kWh standard charge points.
 
@@ -28,11 +28,11 @@ As part of a review of this scheme, ZEVI have reviewed supports for local author
 
 ![](assets/p051-f01.webp)
 
-How might we ensure that those who don't have a private charger can rely on public onstreet chargers?
+How might we ensure that those who don't have a private charger can rely on public on-street chargers?
 
-- M Government delivery and operation of charge points;
-- M Government funding of the enabling capital works, with installation and operation of charge points delivered through the private sector;
-- M The full outsourcing of capital works, charge point installation, and operations.
+- <sup>M</sup> Government delivery and operation of charge points;
+- <sup>M</sup> Government funding of the enabling capital works, with installation and operation of charge points delivered through the private sector;
+- <sup>M</sup> The full outsourcing of capital works, charge point installation, and operations.
 
 How might we provide safe, convenient, and accessible chargers and information to those who need it?
 
@@ -44,9 +44,9 @@ How might we support those who are unfamiliar with EV chargers to confidently fi
 
 ![](assets/p051-f03.webp)
 
-## **eSPSV Infrastructure Grant Scheme**
+## eSPSV Infrastructure Grant Scheme
 
-## **The FASTER Project79**
+## The FASTER Project<sup>79</sup>
 
 The FASTER Project is an international joint initiative that aims to support the installation of 50 kW capacity in 73 EV charging stations on the island of Ireland and in Scotland. The project, which is a partnership between regional and local authorities and academic institutions in all three jurisdictions, has been awarded over €6.4 million from the European Union's INTERREG VA Programme.
 

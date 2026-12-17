@@ -57,6 +57,6 @@ National Investment Framework for Transport in Ireland Intervention Hierarchy
 
 ![](assets/p013-f01.webp)
 
-**The National Investment Framework**  **for Transport in Ireland is the strategic**  **framework for future investment decision**  **making in land transport. It will guide**  **transport investment in the years ahead to**  **enable the National Planning Framework,**  **support the Climate Action Plan, and**  **promote positive social, environmental and**  **economic outcomes throughout Ireland.**
+**The National Investment Framework for Transport in Ireland is the strategic framework for future investment decision making in land transport. It will guide transport investment in the years ahead to enable the National Planning Framework, support the Climate Action Plan, and promote positive social, environmental and economic outcomes throughout Ireland.**
 
 ![](assets/p013-f02.webp)

@@ -6,7 +6,7 @@ Ireland's Government Road Safety Strategy 2021-2030
 
 ![](assets/p001-f02.webp)
 
-## **Contents**
+## Contents
 
 | Foreword | 2 |
 | --- | --- |

@@ -1,10 +1,10 @@
 # Transport
 
-## **3** **Transport**
+## 3 Transport
 
-### **Transport Emissions Context**
+### Transport Emissions Context
 
-**Share of GHGs**  **in Ireland in**  **2021** **15.7%**
+**Share of GHGs in Ireland in 2021 15.7%**
 
 Overall, transport accounted for 15.7% of Ireland's total GHGs in 2021, increasing by 6.7% in 2021 on the previous year (Figure 3). Transport emissions overall have increased by 112.2% between 1990 and 2021, the greatest increase of all sectors (Figure 4).
 
