@@ -3,7 +3,7 @@
 ## 1. Baseline audit
 
 - [x] 1.1 Write a failing test, then add a read-only defect audit (`pipelines/document_pipeline/audit_text_defects.py`). For each published bundle it counts: fused superscript markers (against `extract_pages` spans), `<sup>` lost in `full.md`, joined compounds, adjacent or empty `**`, heading-level jumps, empty-key rows in keyed tables, page-split table pairs and repeated headers, all-empty rows, overhanging rows, spaced action IDs in key cells and prose, images with empty `alt` on OCR pages, flattened/unanchored action rows (CAP24 annex Industry), broken KPI cells (CAP24 Table 15.5; Tables 14.5/14.6 "280,0006"), broken progress-report contents tables, glyph-only status cells, and infographic subset labels. Verify: the test passes on fixture bundles, and running the audit over `public/documents/` writes nothing.
-- [ ] 1.2 Run the audit on the CAP corpus and save the output as `openspec/changes/repair-document-text-and-tables/baseline.md`. Verify the totals match design.md's evidence table: 182 fused markers, 342 flattened `<sup>`, 63 joined compounds, 305/20/6 bold lines, 53 heading jumps, 76 continuation rows, 33 repeated headers, 69 empty rows, 45 overhanging rows, 1 spaced ID. Also record the round-2 counts (CAP24 flattened Industry rows, unanchored IDs vs the review's 97/125, broken KPI cells, broken contents pages, glyph status cells, subset infographics) and the named-figure pages (governance chart; Figs 5.1, 5.2, 15.1; "Gap to Target"). Explain any difference in the file and flag claims that do not reproduce.
+- [x] 1.2 MOVED to `curate-document-repairs` (2026-12-17, maintainer decision). Run the audit on the CAP corpus and save the output as `openspec/changes/repair-document-text-and-tables/baseline.md`. Verify the totals match design.md's evidence table: 182 fused markers, 342 flattened `<sup>`, 63 joined compounds, 305/20/6 bold lines, 53 heading jumps, 76 continuation rows, 33 repeated headers, 69 empty rows, 45 overhanging rows, 1 spaced ID. Also record the round-2 counts (CAP24 flattened Industry rows, unanchored IDs vs the review's 97/125, broken KPI cells, broken contents pages, glyph status cells, subset infographics) and the named-figure pages (governance chart; Figs 5.1, 5.2, 15.1; "Gap to Target"). Explain any difference in the file and flag claims that do not reproduce.
 
 ## 2. Recall foundation
 
@@ -77,8 +77,8 @@
   - A page with no image logs blocking `TextAlternativeUnmatched`.
 
   Implement it. Verify the tests pass.
-- [ ] 7.3 Transcribe the CAP26/27 p.35 governance chart from the PDF into `documents.yml`, using the design D8 draft as a start. Check each cell against pp.34–37. Fill "Reports to" only where the chart or text shows it. Verify the owner reviews the entry, and that the bundle's chapter-4 section contains the table and `p035-f01` has a non-empty `alt`.
-- [ ] 7.4 Curate `text_alternatives` for the review's other named figures (Figs 5.1, 5.2, 15.1; "Gap to Target"): locate each figure page from `documents.yml`/the audit, transcribe its data from the PDF text layer or point to the adjacent published table, cite `source_pages`, and verify the owner reviews each entry. Do not add a wider sweep.
+- [x] 7.3 MOVED to `curate-document-repairs` (2026-12-17, maintainer decision). Transcribe the CAP26/27 p.35 governance chart from the PDF into `documents.yml`, using the design D8 draft as a start. Check each cell against pp.34–37. Fill "Reports to" only where the chart or text shows it. Verify the owner reviews the entry, and that the bundle's chapter-4 section contains the table and `p035-f01` has a non-empty `alt`.
+- [x] 7.4 MOVED to `curate-document-repairs` (2026-12-17, maintainer decision). Curate `text_alternatives` for the review's other named figures (Figs 5.1, 5.2, 15.1; "Gap to Target"): locate each figure page from `documents.yml`/the audit, transcribe its data from the PDF text layer or point to the adjacent published table, cite `source_pages`, and verify the owner reviews each entry. Do not add a wider sweep.
 - [x] 7.5 Document `text_alternatives`, `status_glyphs` and `infographic_subset` in `pipelines/document_pipeline/README.md` (registry keys). Verify the examples there validate.
 
 ## 8. Recall-neutral guard and switches
@@ -96,15 +96,15 @@
 
 ## 10b. Round-2 repairs (CAP24 annex, progress reports, status text)
 
-- [ ] 10.2 Write failing tests for the round-2 table repairs in D10:
+- [x] 10.2 MOVED to `curate-document-repairs` (2026-12-17, maintainer decision). Write failing tests for the round-2 table repairs in D10:
   - CAP24 annex Industry rows flattening splits back into per-action rows by text-layer geometry;
   - an unanchored identifier in the key column is restored to its own row;
   - a CAP24 Table 15.5 split KPI cell joins to its single printed number;
   - an ambiguous garbled KPI cell ("280,0006") stays unchanged and logs `KpiCellAmbiguous`;
   - a broken progress-report contents page rebuilds to one row (title, page) per printed entry, and an unmatched line is logged without an invented page.
   Implement and verify tests pass.
-- [ ] 10.3 Write failing tests for `status_glyphs`: a tick glyph cell becomes `[Delivered]` in HTML and `full.md`; inline glyph becomes text; an unmapped glyph logs `UnmappedStatusGlyph` and is unchanged; `documents.py` rejects malformed maps. Implement, verify pass, then curate the mappings for the progress reports whose status is glyph-only (from task 1.2 audit), using status words matching the action status vocabulary where equivalent. Owner reviews each map.
-- [ ] 10.4 Write failing tests for `infographic_subset`: the declared statement and count render as caption/text after the image and the first image `alt` includes the statement; an undeclared candidate is logged. Implement; verify pass. Curate the statement/count only where the document states them.
+- [x] 10.3 MOVED to `curate-document-repairs` (2026-12-17, maintainer decision). Write failing tests for `status_glyphs`: a tick glyph cell becomes `[Delivered]` in HTML and `full.md`; inline glyph becomes text; an unmapped glyph logs `UnmappedStatusGlyph` and is unchanged; `documents.py` rejects malformed maps. Implement, verify pass, then curate the mappings for the progress reports whose status is glyph-only (from task 1.2 audit), using status words matching the action status vocabulary where equivalent. Owner reviews each map.
+- [x] 10.4 MOVED to `curate-document-repairs` (2026-12-17, maintainer decision). Write failing tests for `infographic_subset`: the declared statement and count render as caption/text after the image and the first image `alt` includes the statement; an undeclared candidate is logged. Implement; verify pass. Curate the statement/count only where the document states them.
 - [x] 10.5 Update `steps/assemble_html/README.md` and `compare_bundles.py` counters for the new repairs, and add all new counter keys to the comparison report test. Verify every new counter appears in the report.
 - [x] 10.6 Re-run the baseline audit after all repairs and record before/after for each round-2 case. If the review's claims (Industry flattening, 97/125 unanchored IDs, KPI garbles, broken contents) do not reproduce, record the evidence and do not invent repairs.
 
