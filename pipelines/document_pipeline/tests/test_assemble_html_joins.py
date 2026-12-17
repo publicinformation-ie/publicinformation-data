@@ -98,3 +98,10 @@ def test_all_leading_header_rows_of_a_repeat_are_dropped():
     assert html.index("Output") < html.index("<td>1</td>") < html.index("<td>2</td>")
     join_split_tables([blk("a", 31, a), blk("b", 32, b)], None, lambda p, t: dropped.append((p, t)))
     assert dropped == [(32, "No. Action Output")]
+
+
+def test_keyed_table_whose_first_row_is_promoted_to_th_still_joins():
+    a = "<table><tr><th>Ref</th><th>Action</th></tr><tr><td>EL/26/1</td><td>x</td></tr><tr><td>EL/26/11</td><td>v</td></tr><tr><td>EL/26/12</td><td>y</td></tr></table>"
+    b = "<table><tr><th>EL/26/13</th><th>z</th></tr><tr><td>EL/26/14</td><td>w</td></tr><tr><td>EL/26/15</td><td>u</td></tr></table>"
+    out, _ = run([blk("a", 51, a), blk("b", 52, b)])
+    assert len([x for x in out if x["type"] == "Table"]) == 1
