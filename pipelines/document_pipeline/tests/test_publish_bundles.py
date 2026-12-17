@@ -11,6 +11,7 @@ import hashlib
 import io
 import json
 import re
+from pathlib import Path
 import sys
 import tarfile
 
@@ -165,7 +166,7 @@ def test_index_json_matches_contract_shape_and_lists_one_document(
     _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
 
     index = json.loads((public_root / "index.json").read_text())
-    assert index["version"] == CONTRACT_VERSION == "3.1.0"
+    assert index["version"] == CONTRACT_VERSION == "3.2.0"
     assert "generated_at" in index
     assert [d["doc_slug"] for d in index["documents"]] == [DOC]
     assert index["failed"] == []
@@ -216,7 +217,7 @@ def test_held_publishable_document_is_failed_as_held_with_no_bundle(
     index = json.loads((public_root / "index.json").read_text())
     assert index["documents"] == []
     assert index["failed"] == [{"doc_slug": DOC, "reason": "held",
-                                "message": "Withheld on purpose."}]
+                                "message": "Withheld on purpose.", "companions": []}]
     assert not (public_root / DOC).exists()
 
 
@@ -228,7 +229,7 @@ def test_hold_wins_over_not_publishable(
 
     index = json.loads((public_root / "index.json").read_text())
     assert index["failed"] == [{"doc_slug": "broken-doc", "reason": "held",
-                                "message": "Held, not a gap."}]
+                                "message": "Held, not a gap.", "companions": []}]
     assert not (public_root / "broken-doc").exists()
 
 
@@ -1012,3 +1013,263 @@ def test_slug_change_published_with_opt_in(
     assert slugs == ["1-1-renamed", "2-1-tables"]
     assert json.loads((step_dir / "errors.json").read_text()) == []
 
+
+
+# --- companions (track-pending-companion-documents) --------------------------
+
+ANNEX = {"kind": "annex-of-actions", "title": "Fixture Annex of Actions",
+         "landing_url": "https://example.org/publications/fixture/", "status": "pending",
+         "doc_slug": None, "evidence": "(Actions in bold appear in the Annex)",
+         "checked_on": "2026-12-17", "expected_fields": ["lead", "deadline", "output", "kpi"]}
+WATCHER_FIELDS = {"last_checked_at", "check_outcome"}
+
+
+def _check(at, outcome="unchanged", companion=ANNEX):
+    return {DOC: {"doc_slug": DOC, "companions": [{
+        "kind": companion["kind"], "title": companion["title"],
+        "landing_url": companion["landing_url"], "fingerprint": "f" * 64, "links": [],
+        "last_checked_at": at, "last_success_at": at, "check_outcome": outcome,
+        "new_links": []}]}}
+
+
+def _actions(flags):
+    return {"doc_slug": DOC, "contract_version": "3.2.0",
+            "actions": [{"id": f"A/{i}", "in_annex": f} for i, f in enumerate(flags)]}
+
+
+def _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir, *,
+           companions=None, checks=None, actions=None, force=True):
+    step_dir = tmp_path / "publish_bundles"
+    step_dir.mkdir(parents=True, exist_ok=True)
+    public_root = tmp_path / "public" / "documents"
+    writer = IncrementalWriter(step_dir / "output.json", "publish_bundles",
+                               key_field="doc_slug", force=force)
+    process([record], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir,
+            step_dir, public_root, writer,
+            companions_by_doc={DOC: companions} if companions is not None else {},
+            checks_by_doc=checks or {},
+            actions_by_doc={DOC: actions} if actions is not None else {})
+    writer.finalize()
+    index = json.loads((public_root / "index.json").read_text())
+    meta = json.loads((public_root / DOC / "meta.json").read_text()) \
+        if (public_root / DOC / "meta.json").exists() else None
+    return index, meta, public_root
+
+
+def _count_builds(monkeypatch):
+    calls = []
+    real = publish_module._write_document
+
+    def counting(record, *a, **kw):
+        calls.append(record["doc_slug"])
+        return real(record, *a, **kw)
+
+    monkeypatch.setattr(publish_module, "_write_document", counting)
+    return calls
+
+
+# 3.1a expected_action_count
+
+def test_expected_action_count_counts_in_annex_actions():
+    from steps.publish_bundles.process import expected_action_count
+    assert expected_action_count(ANNEX, _actions([True, True, False, True, False])) == 3
+
+
+def test_expected_action_count_is_null_without_actions_json():
+    from steps.publish_bundles.process import expected_action_count
+    assert expected_action_count(ANNEX, None) is None
+
+
+def test_expected_action_count_is_null_for_a_kind_with_no_recorded_membership():
+    # Only annex membership is recorded on an action (`in_annex`); nothing
+    # records whether an action appears in an `appendix` or `other` companion.
+    from steps.publish_bundles.process import expected_action_count
+    assert expected_action_count(dict(ANNEX, kind="appendix"), _actions([True])) is None
+
+
+def test_expected_action_count_reaches_meta_json(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _i, meta, _p = _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                          companions=[ANNEX], actions=_actions([True, True, False, True, False]))
+    assert meta["companions"][0]["expected_action_count"] == 3
+
+
+# 3.2 meta.json
+
+def test_meta_json_carries_curated_companions_without_watcher_fields(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _i, meta, public_root = _run_c(tmp_path, record, fetch_record, structure_record,
+                                   assemble_dir, companions=[ANNEX], checks=_check("2026-12-17T09:00:00+00:00"))
+    assert meta["companions"] == [{**ANNEX, "expected_action_count": None}]
+    assert not WATCHER_FIELDS & set(meta["companions"][0])
+    # The copy inside the bundle is the same.
+    assert json.loads(_read_bundle(public_root)["meta.json"])["companions"] == meta["companions"]
+
+
+def test_meta_json_companions_is_empty_when_none_declared(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _i, meta, _p = _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    assert meta["companions"] == []
+
+
+def test_meta_json_expected_fields_is_empty_when_not_declared(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    bare = {k: v for k, v in ANNEX.items() if k != "expected_fields"}
+    _i, meta, _p = _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                          companions=[bare])
+    assert meta["companions"][0]["expected_fields"] == []
+
+
+def test_check_time_does_not_change_the_bundle(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    shas = []
+    for n, at in enumerate(("2026-12-17T09:00:00+00:00", "2026-12-18T10:00:00+00:00")):
+        index, _m, public_root = _run_c(
+            tmp_path / f"run{n}", record, fetch_record, structure_record, assemble_dir,
+            companions=[ANNEX], checks=_check(at, "unreachable" if n else "unchanged"))
+        shas.append((index["documents"][0]["bundle_sha256"],
+                     (public_root / DOC / "meta.json").read_bytes()))
+    assert shas[0] == shas[1]
+
+
+# 3.1 dirty tracking
+
+def test_editing_only_companions_rebuilds_meta_json_on_an_unforced_run(
+        record, fetch_record, structure_record, assemble_dir, tmp_path, monkeypatch):
+    _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir, companions=[ANNEX])
+    builds = _count_builds(monkeypatch)
+    edited = dict(ANNEX, checked_on="2026-12-20")
+    _i, meta, _p = _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                          companions=[edited], force=False)
+    assert builds == [DOC]
+    assert meta["companions"][0]["checked_on"] == "2026-12-20"
+
+
+def test_unchanged_companions_do_not_rebuild_on_an_unforced_run(
+        record, fetch_record, structure_record, assemble_dir, tmp_path, monkeypatch):
+    _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir, companions=[ANNEX])
+    builds = _count_builds(monkeypatch)
+    _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir,
+           companions=[ANNEX], checks=_check("2026-12-18T09:00:00+00:00"), force=False)
+    assert builds == []
+
+
+def test_a_changed_action_count_rebuilds_on_an_unforced_run(
+        record, fetch_record, structure_record, assemble_dir, tmp_path, monkeypatch):
+    _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir, companions=[ANNEX])
+    builds = _count_builds(monkeypatch)
+    _i, meta, _p = _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                          companions=[ANNEX], actions=_actions([True]), force=False)
+    assert builds == [DOC]
+    assert meta["companions"][0]["expected_action_count"] == 1
+
+
+# 3.3 index.json overlay
+
+def test_index_overlays_the_latest_check_on_a_published_entry(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    index, _m, _p = _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                           companions=[ANNEX],
+                           checks=_check("2026-12-17T09:00:00+00:00", "unreachable"))
+    (c,) = index["documents"][0]["companions"]
+    assert c == {**ANNEX, "expected_action_count": None,
+                 "last_checked_at": "2026-12-17T09:00:00+00:00",
+                 "check_outcome": "unreachable"}
+    assert c["checked_on"] == "2026-12-17"
+
+
+def test_index_watcher_fields_are_null_when_never_checked(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    index, _m, _p = _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                           companions=[ANNEX])
+    (c,) = index["documents"][0]["companions"]
+    assert c["last_checked_at"] is None and c["check_outcome"] is None
+
+
+def test_index_watcher_fields_are_null_for_a_published_companion(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    published = dict(ANNEX, status="published", doc_slug="fixture-annex")
+    index, _m, _p = _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                           companions=[published], checks=_check("2026-12-17T09:00:00+00:00"))
+    (c,) = index["documents"][0]["companions"]
+    assert c["doc_slug"] == "fixture-annex"
+    assert c["last_checked_at"] is None and c["check_outcome"] is None
+
+
+def test_index_companions_is_empty_when_none_declared(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    index, _m, _p = _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    assert index["documents"][0]["companions"] == []
+
+
+def test_index_refreshes_the_check_without_a_rebuild(
+        record, fetch_record, structure_record, assemble_dir, tmp_path, monkeypatch):
+    _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir,
+           companions=[ANNEX], checks=_check("2026-12-17T09:00:00+00:00"))
+    builds = _count_builds(monkeypatch)
+    index, _m, _p = _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                           companions=[ANNEX], force=False,
+                           checks=_check("2026-12-18T09:00:00+00:00", "changed"))
+    assert builds == []
+    (c,) = index["documents"][0]["companions"]
+    assert (c["last_checked_at"], c["check_outcome"]) == ("2026-12-18T09:00:00+00:00", "changed")
+
+
+def test_held_document_still_lists_its_companions_in_failed(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    held = dict(fetch_record, hold="Under review.")
+    index, meta, _p = _run_c(tmp_path, record, held, structure_record, assemble_dir,
+                             companions=[ANNEX],
+                             checks=_check("2026-12-17T09:00:00+00:00", "unreachable"))
+    assert meta is None and index["documents"] == []
+    (failed,) = index["failed"]
+    assert failed["reason"] == "held"
+    (c,) = failed["companions"]
+    assert c["status"] == "pending" and c["check_outcome"] == "unreachable"
+
+
+def test_not_publishable_document_lists_empty_companions_in_failed(
+        not_publishable_record, fetch_record, structure_record, assemble_dir, tmp_path):
+    index, _m, _p = _run_c(tmp_path, not_publishable_record, fetch_record,
+                           structure_record, assemble_dir)
+    (failed,) = index["failed"]
+    assert failed["companions"] == []
+
+
+def test_load_actions_reads_the_built_actions_json_file(tmp_path):
+    from steps.publish_bundles.process import ACTIONS_STEP, _load_actions, expected_action_count
+    path = tmp_path / ACTIONS_STEP / DOC / "actions.json"
+    path.parent.mkdir(parents=True)
+    path.write_text(json.dumps(_actions([True, False, True, True, False])))
+    found = _load_actions(tmp_path, [DOC, "no-actions-doc"])
+    assert set(found) == {DOC}
+    assert expected_action_count(ANNEX, found.get(DOC)) == 3
+    assert expected_action_count(ANNEX, found.get("no-actions-doc")) is None
+
+
+# 3.4 the contract documents exactly what is published
+
+def _contract_json_blocks():
+    contract = (Path(__file__).parent.parent / "document-bundle-contract.md").read_text(
+        encoding="utf-8")
+    return [json.loads(b) for b in re.findall(r"```json\n(.*?)```", contract, re.S)]
+
+
+def test_contract_json_examples_parse_and_declare_the_current_version():
+    blocks = _contract_json_blocks()
+    assert blocks
+    (index_example,) = [b for b in blocks if "generated_at" in b]
+    assert index_example["version"] == CONTRACT_VERSION
+
+
+def test_contract_companion_examples_match_the_published_fields(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    blocks = _contract_json_blocks()
+    (index_example,) = [b for b in blocks if "generated_at" in b]
+    (meta_example,) = [b for b in blocks if "chapters" in b]
+    index, meta, _p = _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                             companions=[ANNEX], checks=_check("2026-12-17T09:00:00+00:00"))
+    assert set(meta_example["companions"][0]) == set(meta["companions"][0])
+    assert (set(index_example["documents"][0]["companions"][0])
+            == set(index["documents"][0]["companions"][0]))
+    assert "companions" in index_example["failed"][0]
