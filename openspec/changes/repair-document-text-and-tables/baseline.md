@@ -110,3 +110,28 @@ Re-assembled all 51 documents from cached conversions with only the 2.1 changes 
 
 After the join step, CAP25 chapter 21 holds the SDG table as one table (15 rows, `data-page` 168 to 170 on its rows). The CAP25 annex bundle still has 84 separate per-Measure tables, because text sits between them. Corpus totals for this run: 210 tables joined, 3 footnotes moved.
 Footnote 47 is not directly after the joined table in the rendered section: the converter did not emit it as a Footnote block there (it is page furniture or merged text), so footnotes_moved did not apply to it.
+
+
+## 12. Whole-corpus verification (2026-12-17)
+
+Candidate: `assemble_html --force` over all 51 documents, then `publish_bundles` into a scratch root (not `public/`), then `compare_bundles.py` against the main checkout's `public/documents/` (contract 3.3.0).
+
+12.1 results
+- RepairLowersRecall: 0 (it fired on 140 pages in 14 documents until the join credited the dropped repeated header text to the later page).
+- TextLoss: 60 (main 66, none new). ImageLoss: 38 (main 38, none new).
+- Slug set changes: none. Publishable: 51 of 51 in both. Held: `climate-action-plan-2023` and `climate-action-plan-2023-annex-of-actions` stay held. 49 bundles written.
+- Index version 3.4.0 (published 3.3.0). 38 of 51 documents have a different word count (1,388,449 to 1,387,432 words overall: -0.07%, from removed repeated headers, empty rows and merged markers).
+- Counters: inline_merges 14277, empty_table_rows 440, cell_spans_trimmed 331, footnote_markers_restored 430 (skipped 43), hyphens_restored 383, tables_joined 210, footnotes_moved 3, headings_renumbered 767, continuation_rows_merged 56, key_ids_normalised 1; kpi_cells_ambiguous, status_glyphs_replaced, prose_ids_normalised 0 (no curated maps yet).
+
+12.2 audit totals over the 15 `climate-action-plan-*` bundles, published vs candidate
+- adjacent bold lines 278 -> 0; all-empty rows 82 -> 0; empty bold lines 20 -> 0; empty-key rows 62 -> 5
+- fused markers 173 -> 15 (the audit now ignores markers already in `<sup>`); `<sup>` flattened in full.md 342 -> 0
+- joined compounds 59 -> 1 (the audit now keeps in-word hyphens); heading jumps 56 -> 28; md empty rows 38 -> 7
+- overhanging rows 45 -> 11; page-split table pairs 156 -> 138 and repeated headers 83 -> 69 (the CAP annex tables stay separate on purpose, see section 5.2); spaced IDs 1 -> 0
+- broken KPI cells 1 -> 1 (`280,0006` is logged as `KpiCellAmbiguous`, not guessed); glyph status cells 23 -> 23 and empty-alt OCR images 317 -> 317 (need curation, tasks 7.x and 10.3)
+- CAP26/27: no `IN/26/ 1`, no `climaterelated`, no `**–****`; chapter 4 headings 4.1, 4.2 at one level and 4.2.1 to 4.2.5 one level lower; `BE/26/2` appears 10 times (one row per mention, checked in the table). One `|  |  |` line remains in CAP26/27 full.md (line 1147), left open.
+- CAP25: `2023<sup>33</sup>` and `MtCO2eq.<sup>25</sup>` present.
+
+12.3 spot checks (PDF text layer, `pdftotext -layout`)
+- Joined tables: 29 tables span more than one page. Checked SMP action plan 2026-2030 pp.21-24 (header repeats on each page, actions 50 to 56 continue, one header row kept), CAP24 pp.174-175 (header repeats on p.175, rows continue), CAP25 SDG table pp.168-170 (see section 5.2). Also read first cells of national-roads-2040 pp.78-83, SMP year-three pp.46-51 and road-safety pp.15-17 in the HTML: header rows and sections are consistent. No false join found. Not every one of the 10 was opened in the PDF.
+- Restored hyphens: 12 random words new in the candidate (for example climate-related, co-funded, top-down, project-level, self-sustaining). Nine split across a line end in the PDF as the repair assumes. Three (zero-emission, on-street, off-street in ev-infrastructure-strategy) are hyphenated in the PDF mid-line, so they are genuine hyphens. No false hyphen found.
