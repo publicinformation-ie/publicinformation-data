@@ -15,11 +15,11 @@
 
 ## 3. FOI vocabularies
 
-- [ ] 3.1 Write `reference/semantics/schemes/foi-decision-status.yml` and `foi-requester-type.yml`: notation slug, exact canonical preferred label and definition. Add scope notes for overlapping requester categories (for example Journalist/Media and Individual/Member of the Public) (design D3). Verify the generator accepts both.
-- [ ] 3.2 Make the generator import `src/lib/status_map.py` and `src/lib/requester_type_map.py`. It fails on any difference between the canonical sets, and publishes the aliases as `skos:hiddenLabel` with no-data sentinels excluded. Verify with `tests/test_foi_vocabularies.py`, which covers agreement, an injected extra canonical value, alias lookup to Part-Granted, and the sentinel exclusion.
-- [ ] 3.3 Write `reference/semantics/schemes/foi-known-issue.yml` with one concept per `issue_type`, and scope notes listing the affected fields. Add a check that every `issue_type` in `public/latest/foi-disclosures/bodies/*.ndjson` is a concept. Verify with a test that passes on the published data and fails on a fixture with an unknown issue type.
+- [x] 3.1 Write `reference/semantics/schemes/foi-decision-status.yml` and `foi-requester-type.yml`: notation slug, exact canonical preferred label and definition. Add scope notes for overlapping requester categories (for example Journalist/Media and Individual/Member of the Public) (design D3). Verify the generator accepts both.
+- [x] 3.2 Make the generator import `src/lib/status_map.py` and `src/lib/requester_type_map.py`. It fails on any difference between the canonical sets, and publishes the aliases as `skos:hiddenLabel` with no-data sentinels excluded. Verify with `tests/test_foi_vocabularies.py`, which covers agreement, an injected extra canonical value, alias lookup to Part-Granted, and the sentinel exclusion.
+- [x] 3.3 Write `reference/semantics/schemes/foi-known-issue.yml` with one concept per `issue_type`, and scope notes listing the affected fields. Add a check that every `issue_type` in `public/latest/foi-disclosures/bodies/*.ndjson` is a concept. Verify with a test that passes on the published data and fails on a fixture with an unknown issue type.
 - [ ] 3.4 Have the user review all FOI definitions and scope notes, and record the reviews in the YAML. Verify that the generator's review gate passes.
-- [ ] 3.5 Generate the three FOI schemes' vocabulary files, resolver pages and DCAT records. Verify with `uv run pytest tests/test_foi_vocabularies.py -q` and `uv run python scripts/build_semantics.py --check`.
+- [x] 3.5 Generate the three FOI schemes' vocabulary files, resolver pages and DCAT records. Verify with `uv run pytest tests/test_foi_vocabularies.py -q` and `uv run python scripts/build_semantics.py --check`.
 
 ## 4. Data-to-concept bindings
 

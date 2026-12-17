@@ -1,0 +1,94 @@
+# DRAFT definitions of the sixteen canonical FOI requester types; needs the user's review (task 3.4).
+# Membership and aliases come from src/lib/requester_type_map.py; only the meaning is written here.
+scheme:
+  id: foi-requester-type
+  title: "FOI requester type"
+  scope_note: >-
+    The sixteen canonical requester categories the pipeline assigns to the `requester_type` field
+    of FOI disclosure logs. They are the categories public bodies use, not a harmonised scale:
+    several overlap (Journalist and Media; Individual, Member of the Public and Public; Personal
+    and Non-Personal), are not merged, and must not be summed as if they were distinct groups.
+  license: "https://creativecommons.org/licenses/by/4.0/"
+  steward: "PublicInformation.ie"
+  version: "1.0.0"
+  issued: "2026-12-17"
+  status: draft
+  changelog:
+    - version: "1.0.0"
+      date: "2026-12-17"
+      note: "First release: sixteen canonical requester types and their known raw spellings."
+concepts:
+  - notation: journalist
+    label: "Journalist"
+    status: active
+    definition: "A requester the body records as a journalist."
+    scope_note: "Overlaps Media: bodies use either label for press requests. The two are not merged; do not treat them as disjoint or sum them as distinct groups."
+  - notation: other
+    label: "Other"
+    status: active
+    definition: "A requester the body records as other, or simply as an applicant, without a more specific category."
+    scope_note: "A residual category whose content differs between bodies."
+  - notation: member-of-the-public
+    label: "Member of the Public"
+    status: active
+    definition: "A requester the body records as a member of the public."
+    scope_note: "Overlaps Individual and Public. They are not merged; do not sum them as if disjoint."
+  - notation: non-personal
+    label: "Non-Personal"
+    status: active
+    definition: "A request the body records as non-personal: for information that is not about the requester."
+    scope_note: "Describes the kind of request rather than the kind of requester, and is the counterpart of Personal."
+  - notation: client
+    label: "Client"
+    status: active
+    definition: "A requester the body records as a client of the body or of its services."
+  - notation: business-interest-group
+    label: "Business/Interest Group"
+    status: active
+    definition: "A requester the body records as a business, company or interest group."
+  - notation: elected-oireachtas
+    label: "Elected-Oireachtas"
+    status: active
+    definition: "A requester the body records as a member of the Oireachtas or a public representative acting through the Oireachtas."
+    scope_note: "Overlaps Elected-Unknown: some bodies record only 'public representative'."
+  - notation: elected-councillor
+    label: "Elected-Councillor"
+    status: active
+    definition: "A requester the body records as a local authority councillor."
+  - notation: elected-unknown
+    label: "Elected-Unknown"
+    status: active
+    definition: "A requester the body records as an elected representative or politician without saying at which level."
+    scope_note: "May include Oireachtas members and councillors; do not add it to Elected-Oireachtas or Elected-Councillor."
+  - notation: media
+    label: "Media"
+    status: active
+    definition: "A requester the body records as media, press or a reporter."
+    scope_note: "Overlaps Journalist. The two are not merged; do not treat them as disjoint or sum them as distinct groups."
+  - notation: individual
+    label: "Individual"
+    status: active
+    definition: "A requester the body records as an individual or private individual."
+    scope_note: "Overlaps Member of the Public and Public. They are not merged; do not sum them as if disjoint."
+  - notation: personal
+    label: "Personal"
+    status: active
+    definition: "A request the body records as personal: for information about the requester."
+    scope_note: "Describes the kind of request rather than the kind of requester, and is the counterpart of Non-Personal."
+  - notation: staff
+    label: "Staff"
+    status: active
+    definition: "A requester the body records as one of its own staff."
+  - notation: public
+    label: "Public"
+    status: active
+    definition: "A requester the body records simply as the public."
+    scope_note: "Overlaps Member of the Public and Individual. They are not merged; do not sum them as if disjoint."
+  - notation: solicitor
+    label: "Solicitor"
+    status: active
+    definition: "A requester the body records as a solicitor or legal firm, including one acting for a client."
+  - notation: appellant
+    label: "Appellant"
+    status: active
+    definition: "A person appealing a decision, such as a licensing decision, who is recorded by the body as an appellant."
