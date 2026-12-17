@@ -38,9 +38,9 @@
 
 ## 6. Vocabulary registry and glossary
 
-- [ ] 6.1 Generate `public/vocabularies/registry.json`. Distribution links, resolver link, concept count, definition presence, bound fields and computed gaps are derived from files and bindings; stewardship, licence and status come from the sources. Verify with `tests/test_vocabulary_registry.py`: `motion-status` has a `null` resolver and the two expected gaps, and an unregistered fixture vocabulary fails the check.
-- [ ] 6.2 Generate `public/vocabularies/glossary.md`: each term's definition, scheme and URI, plus generated "same word, different meaning" sections for field names bound to different targets in two or more datasets. Verify with a test that `status` lists motions and actions with a warning, and that a changed fixture definition appears after regeneration.
-- [ ] 6.3 Document the sources and regeneration in `reference/semantics/README.md`, and add `build_semantics.py` to `scripts/AGENTS.md`, including when to run it (after any `transform_*` refresh and after any scheme, bindings or metrics edit). Verify that the documented command runs as written.
+- [x] 6.1 Generate `public/vocabularies/registry.json`. Distribution links, resolver link, concept count, definition presence, bound fields and computed gaps are derived from files and bindings; stewardship, licence and status come from the sources. Verify with `tests/test_vocabulary_registry.py`: `motion-status` has a `null` resolver and the two expected gaps, and an unregistered fixture vocabulary fails the check.
+- [x] 6.2 Generate `public/vocabularies/glossary.md`: each term's definition, scheme and URI, plus generated "same word, different meaning" sections for field names bound to different targets in two or more datasets. Verify with a test that `status` lists motions and actions with a warning, and that a changed fixture definition appears after regeneration.
+- [x] 6.3 Document the sources and regeneration in `reference/semantics/README.md`, and add `build_semantics.py` to `scripts/AGENTS.md`, including when to run it (after any `transform_*` refresh and after any scheme, bindings or metrics edit). Verify that the documented command runs as written.
 
 ## 7. `status.json` version 2
 

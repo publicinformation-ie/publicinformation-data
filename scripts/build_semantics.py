@@ -28,9 +28,10 @@ for _p in (REPO_ROOT, REPO_ROOT / "src"):
     if str(_p) not in sys.path:
         sys.path.insert(0, str(_p))
 
-from src.lib import foi_vocab_sync, metric_defs, semantic_bindings as sb, vocab_registry as vr, vocabulary_publish as vp  # noqa: E402
+from src.lib import foi_vocab_sync, glossary, metric_defs, semantic_bindings as sb, vocab_registry as vr, vocabulary_publish as vp  # noqa: E402
 
 SEMANTICS_DIR = "reference/semantics"
+GENERATED_FILES = ("semantics/bindings.json", "semantics/metrics.json", "vocabularies/registry.json", "vocabularies/glossary.md")
 
 
 class SemanticsError(Exception):
@@ -79,6 +80,10 @@ def render_bindings(repo: Path, schemes: list[vp.Scheme], *, require_review: boo
                                 last_verified=str(raw["last_verified"]))
     out = {"semantics/bindings.json": (json.dumps(doc, indent=2, ensure_ascii=False) + "\n").encode("utf-8")}
     metrics = metric_defs.build_metrics_doc(repo, bindings, vocabs, reviewed_by=metrics_reviewer(repo, require_review=require_review))
+    doc_entries = doc["bindings"]
+    registry = vr.build_registry(repo, vocabs, doc_entries)
+    out["vocabularies/registry.json"] = (json.dumps(registry, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    out["vocabularies/glossary.md"] = glossary.build_glossary(vocabs, doc_entries).encode("utf-8")
     out["semantics/metrics.json"] = (json.dumps(metrics, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
     return out
 
@@ -129,7 +134,7 @@ def write(repo: Path, *, require_review: bool = True) -> list[str]:
     for scheme in load_schemes(repo, require_review=require_review):
         if vp.publish(repo / "public", scheme, bound_datasets=bound_datasets(repo, scheme.id)):
             written.append(scheme.id)
-    for rel in ("semantics/bindings.json", "semantics/metrics.json"):
+    for rel in GENERATED_FILES:
         if rel in rendered:
             target = repo / "public" / rel
             if not target.exists() or target.read_bytes() != rendered[rel]:
