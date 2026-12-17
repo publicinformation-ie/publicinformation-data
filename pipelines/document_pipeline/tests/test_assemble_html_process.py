@@ -618,3 +618,44 @@ def test_stale_accepted_image_loss_logged(tmp_path):
         {"page": 2, "reason": "nothing lost here"}]}})
     assert records["doc-a"]["publishable"]
     assert "StaleAcceptedImageLoss" in types(errors)
+
+
+# --- recall-neutral guard (task 8.1) ---
+
+def test_repair_that_deletes_a_word_blocks_with_before_and_after(env, monkeypatch):
+    real = P.render_section
+
+    def lossy(blocks, **kw):
+        html = real(blocks, **kw)
+        repair = kw.get("repair")
+        if repair is not None and repair.on("inline_merge"):
+            html = html.replace("county ", "")
+        return html
+
+    monkeypatch.setattr(P, "render_section", lossy)
+    records, errors = env.run()
+    (err,) = [e for e in errors if e["error_type"] == "RepairLowersRecall"]
+    assert err["context"]["page"] == 2
+    assert err["context"]["recall_after"] < err["context"]["recall_before"]
+    assert "inline_merge" in err["context"]["repairs"]
+    assert not records["doc-a"]["publishable"]
+
+
+def test_neutral_repairs_log_no_recall_error(env):
+    records, errors = env.run()
+    assert "RepairLowersRecall" not in types(errors)
+    assert records["doc-a"]["publishable"]
+
+
+def test_all_flags_off_reproduces_legacy_html(env):
+    from steps.assemble_html.repair import ALL_FLAGS
+    off = {**CONFIG, "repairs": {f: False for f in ALL_FLAGS}}
+    blocks = good_blocks() + [blk("t", 2, 400, "<table><tr><td>a</td><td></td></tr>"
+                                  "<tr><td></td><td></td></tr></table>", "Table"),
+                              blk("m", 2, 420, "<p><strong>a</strong><strong>b</strong></p>")]
+    env.add_doc("doc-a", blocks=blocks)
+    env.run(config=off)
+    html = (env.step_dir / "bundles/doc-a/sections/1-introduction/1-1-scope.html").read_text()
+    assert "<tr><td>a</td><td></td></tr><tr><td></td><td></td></tr>" in html
+    assert "<strong>a</strong><strong>b</strong>" in html
+    assert "RepairLowersRecall" not in types(env.errors())

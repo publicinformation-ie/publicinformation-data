@@ -83,8 +83,8 @@
 
 ## 8. Recall-neutral guard and switches
 
-- [ ] 8.1 Add a failing test: a repair stub that deletes a word causes blocking `RepairLowersRecall` with before and after values and the repair types. Neutral repairs log nothing. Implement the double render and the `config.json` `repairs` flags (all on). Verify the tests pass, and that turning every flag off reproduces the current section HTML byte for byte on a fixture.
-- [ ] 8.2 Add a `test_end_to_end.py` check that the same inputs give the same `bundle_sha256` twice with repairs on. Verify it passes.
+- [x] 8.1 Add a failing test: a repair stub that deletes a word causes blocking `RepairLowersRecall` with before and after values and the repair types. Neutral repairs log nothing. Implement the double render and the `config.json` `repairs` flags (all on). Verify the tests pass, and that turning every flag off reproduces the current section HTML byte for byte on a fixture.
+- [x] 8.2 Add a `test_end_to_end.py` check that the same inputs give the same `bundle_sha256` twice with repairs on. Verify it passes.
 
 ## 9. full.md super/subscripts
 

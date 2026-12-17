@@ -280,3 +280,30 @@ def test_first_chapter_markdown_matches_the_golden_file(fixture_run):
     golden = (Path(__file__).parent / "golden" /
               "1-first-chapter__1-1-introduction.md").read_text(encoding="utf-8")
     assert _normalize_source_url(produced) == golden
+
+
+def test_same_inputs_give_the_same_bundle_sha256_twice_with_repairs_on(fixture_run):
+    """Repairs are deterministic: re-assembling and re-publishing the same cached
+    conversion gives the same bundle_sha256 (design D6)."""
+    tmp_root = fixture_run.parents[2]
+    pipeline_copy = tmp_root / "document_pipeline"
+    public_root = tmp_root / "public" / "documents"
+    index_path = public_root / "index.json"
+    before = {d["doc_slug"]: d["bundle_sha256"]
+              for d in json.loads(index_path.read_text(encoding="utf-8"))["documents"]}
+    env = {**os.environ, "DOCUMENT_PIPELINE_STORE": str(tmp_root / "store"),
+           "PYTHONPATH": f"{pipeline_copy}{os.pathsep}{REPO_ROOT / 'src'}"}
+    steps_dir = pipeline_copy / "steps"
+    for step, input_step in (("assemble_html", "convert_pdfs"),
+                             ("publish_bundles", "assemble_html")):
+        step_dir = steps_dir / step
+        cmd = [sys.executable, str(step_dir / "process.py"),
+               "--input", str(steps_dir / input_step / "output.json"),
+               "--output", str(step_dir / "output.json"), "--force"]
+        if step == "publish_bundles":
+            cmd += ["--public-root", str(public_root)]
+        result = subprocess.run(cmd, env=env, capture_output=True, text=True)
+        assert result.returncode == 0, result.stdout + result.stderr
+    after = {d["doc_slug"]: d["bundle_sha256"]
+             for d in json.loads(index_path.read_text(encoding="utf-8"))["documents"]}
+    assert after == before and DOC_SLUG in after
