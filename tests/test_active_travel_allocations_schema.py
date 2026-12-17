@@ -4,6 +4,7 @@ import re
 from pathlib import Path
 
 import jsonschema
+from jsonschema.validators import validator_for
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = REPO_ROOT / "public/schemas/active-travel-allocations.schema.json"
@@ -52,8 +53,10 @@ def test_the_allocation_is_a_non_negative_integer():
 def test_every_published_record_validates_against_the_schema():
     published = records()
     assert published
+    s = schema()
+    validator = validator_for(s)(s)
     for record in published:
-        jsonschema.validate(record, schema())
+        validator.validate(record)
 
 
 def test_no_published_record_uses_a_stream_outside_the_vocabulary():

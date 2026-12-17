@@ -2,6 +2,7 @@ import json
 from pathlib import Path
 
 import jsonschema
+from jsonschema.validators import validator_for
 import pytest
 
 from scripts.transform_spc_meetings import (
@@ -111,10 +112,11 @@ def test_records_get_stable_uris_and_body_links():
 
 
 def test_every_record_validates_against_the_schema():
+    validator = validator_for(SCHEMA)(SCHEMA)
     for kind, records in _records().items():
         assert records, kind
         for record in records:
-            jsonschema.validate(record, SCHEMA)
+            validator.validate(record)
 
 
 def test_schema_accepts_the_new_terms_and_requires_the_provenance_fields():

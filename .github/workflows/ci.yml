@@ -1,8 +1,18 @@
 name: CI
 
 on:
+  # Branch pushes are covered by pull_request. A push trigger on every
+  # branch ran the whole suite twice for each push to an open PR.
   push:
+    branches: [main]
   pull_request:
+  workflow_dispatch:
+
+# A new push to a PR cancels its older, superseded run. Runs on main are
+# never cancelled, so every merge gets a full result.
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
   verify:
@@ -10,8 +20,19 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+      # LFS objects (about 800 MB) come from a cache keyed on the LFS file
+      # list, so a run downloads only the objects that changed.
+      - name: Hash LFS file list
+        id: lfs-id
+        run: echo "hash=$(git lfs ls-files --long | cut -d ' ' -f1 | sort | sha256sum | cut -c1-64)" >> "$GITHUB_OUTPUT"
+      - name: Restore LFS cache
+        uses: actions/cache@v4
         with:
-          lfs: true
+          path: .git/lfs/objects
+          key: lfs-${{ steps.lfs-id.outputs.hash }}
+          restore-keys: lfs-
+      - name: Pull LFS files
+        run: git lfs pull
       - name: Set up Python
         uses: actions/setup-python@v5
         with:

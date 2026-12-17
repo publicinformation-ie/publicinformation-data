@@ -3,6 +3,7 @@ import json
 import re
 
 import jsonschema
+from jsonschema.validators import validator_for
 
 SCHEMA_PATH = "public/schemas/motions.schema.json"
 JSONLD_PATH = "public/v3.1.0/motions/motions.jsonld"
@@ -44,8 +45,9 @@ def test_every_published_record_validates_against_schema():
     with open(JSONLD_PATH) as f:
         records = json.load(f)["@graph"]
     assert len(records) == 53519
+    validator = validator_for(schema)(schema)
     for record in records:
-        jsonschema.validate(record, schema)
+        validator.validate(record)
 
 
 def test_schema_status_enum_matches_vocabulary():
