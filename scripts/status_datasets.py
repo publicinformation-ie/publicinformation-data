@@ -16,6 +16,26 @@ import yaml
 
 
 @dataclass(frozen=True)
+class Measure:
+    """How one coverage number is obtained: a named counter, a declared zero, or null with a reason."""
+    counter: str | None = None
+    unit: str | None = None
+    zero_reason: str | None = None
+    null_reason: str | None = None
+
+
+@dataclass(frozen=True)
+class CoverageSpec:
+    unit: str
+    denominator: Measure | None  # None: no defensible denominator, see null_reason
+    denominator_source: str | None
+    covered: Measure | None
+    null_reason: str | None
+    held: Measure
+    withheld: Measure
+
+
+@dataclass(frozen=True)
 class DatasetSpec:
     id: str
     title: str
@@ -26,6 +46,8 @@ class DatasetSpec:
     date_field: str | None
     body_field: str | None
     as_of_step: str | None = None  # step whose completion is data_as_of; default: last regular step
+    coverage: CoverageSpec | None = None
+    known_limitations: tuple[tuple[str, str], ...] = ()
 
 
 @dataclass(frozen=True)
@@ -33,6 +55,52 @@ class RecordStats:
     record_count: int | None
     newest_record_date: str | None
     body_count: int | None
+
+
+def _measure(raw: object, where: str, *, allow_zero: bool = True) -> Measure:
+    if not isinstance(raw, dict):
+        raise ValueError(f"{where} must be a mapping with exactly one of counter, zero_reason, null_reason")
+    given = [k for k in ("counter", "zero_reason", "null_reason") if raw.get(k)]
+    if len(given) != 1:
+        raise ValueError(f"{where} needs exactly one of counter, zero_reason, null_reason (got {given or 'none'})")
+    if raw.get("zero_reason") and not allow_zero:
+        raise ValueError(f"{where} cannot be a declared zero")
+    return Measure(raw.get("counter"), raw.get("unit"), raw.get("zero_reason"), raw.get("null_reason"))
+
+
+def _coverage(entry: dict, path: Path) -> CoverageSpec:
+    where = f"{path.name}: dataset '{entry['id']}' coverage"
+    raw = entry.get("coverage")
+    if not isinstance(raw, dict) or not raw.get("unit"):
+        raise ValueError(f"{where} is required and needs a 'unit'")
+    den, null_reason = raw.get("denominator"), raw.get("null_reason")
+    if bool(den) == bool(null_reason):
+        raise ValueError(f"{where} needs either a denominator or a null_reason, not both and not neither")
+    if den and (not isinstance(den, dict) or not den.get("counter") or not den.get("source") or not raw.get("covered")):
+        raise ValueError(f"{where}: a denominator needs counter, source and a covered counter")
+    if null_reason and raw.get("covered"):
+        raise ValueError(f"{where}: covered needs a denominator")
+    return CoverageSpec(
+        unit=raw["unit"],
+        denominator=Measure(counter=den["counter"]) if den else None,
+        denominator_source=den["source"] if den else None,
+        covered=_measure(raw["covered"], f"{where} covered", allow_zero=False) if den else None,
+        null_reason=null_reason,
+        held=_measure(raw.get("held"), f"{where} held"),
+        withheld=_measure(raw.get("withheld"), f"{where} withheld"),
+    )
+
+
+def _limitations(entry: dict, path: Path) -> tuple[tuple[str, str], ...]:
+    raw = entry.get("known_limitations")
+    if not isinstance(raw, list):
+        raise ValueError(f"{path.name}: dataset '{entry['id']}' needs a known_limitations list (it may be empty)")
+    out = []
+    for item in raw:
+        if not isinstance(item, dict) or not item.get("title") or not item.get("url"):
+            raise ValueError(f"{path.name}: dataset '{entry['id']}' known_limitations entries need title and url")
+        out.append((item["title"], item["url"]))
+    return tuple(out)
 
 
 def load_specs(path: Path) -> list[DatasetSpec]:
@@ -58,6 +126,8 @@ def load_specs(path: Path) -> list[DatasetSpec]:
                 date_field=entry.get("date_field"),
                 body_field=entry.get("body_field"),
                 as_of_step=entry.get("as_of_step"),
+                coverage=_coverage(entry, path),
+                known_limitations=_limitations(entry, path),
             )
         )
     return specs

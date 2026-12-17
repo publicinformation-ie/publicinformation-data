@@ -14,6 +14,15 @@ datasets:
     records: "latest/foi-disclosures/bodies/*.ndjson"
     date_field: date_received
     body_field: public_body_id
+    coverage:
+      unit: "public body subject to FOI"
+      denominator: {counter: foi_in_scope_bodies, source: "public-bodies records whose foi_scope is FullScope (public/latest/public-bodies/public-bodies.csv); a body is counted as covered when the name on its disclosure rows equals the name of its record"}
+      covered: {counter: foi_bodies_with_disclosures}
+      held: {zero_reason: "no rows are held back from the disclosure files; rows that cannot be read are kept and flagged in known_issues"}
+      withheld: {zero_reason: "no rows are withheld from the disclosure files"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/foi-disclosures/README.md"}
+      - {title: "Binding caveats", url: "https://data.publicinformation.ie/semantics/bindings.json"}
   - id: foi-request-files
     as_of_step: export_status
     title: "FOI request files"
@@ -24,6 +33,13 @@ datasets:
     records: "latest/foi-request-files/foi-request-files.csv"
     date_field: null
     body_field: null
+    coverage:
+      unit: "request file"
+      null_reason: "no list of the FOI request files that bodies hold is available to count against"
+      held: {null_reason: "the pipeline keeps held rows only in outputs that are not committed"}
+      withheld: {null_reason: "the pipeline keeps withheld rows only in outputs that are not committed"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/foi-request-files/README.md"}
   - id: motions
     title: "Council motions"
     page_url: "https://www.publicinformation.ie/data/motions/"
@@ -33,6 +49,16 @@ datasets:
     records: "latest/motions/motions.csv"
     date_field: meeting_date
     body_field: public_body_id
+    coverage:
+      unit: "local authority"
+      denominator: {counter: local_authorities, source: "public-bodies records of type local_authority (public/latest/public-bodies/public-bodies.csv)"}
+      covered: {counter: motions_authorities}
+      held: {counter: motions_held_back, unit: "held bodies and held source files listed in pipelines/minutes_pipeline/steps/export_motions/held_back.json"}
+      withheld: {zero_reason: "the motions export has no withheld stage; held-back entries are counted under held"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/motions/README.md"}
+      - {title: "Binding caveats", url: "https://data.publicinformation.ie/semantics/bindings.json"}
+      - {title: "Metric caveats", url: "https://data.publicinformation.ie/semantics/metrics.json"}
   - id: spc-meetings
     title: "SPC meetings"
     page_url: "https://www.publicinformation.ie/data/spc-meetings/"
@@ -42,6 +68,14 @@ datasets:
     records: "latest/spc-meetings/meetings.csv"
     date_field: meeting_date
     body_field: public_body_id
+    coverage:
+      unit: "meeting"
+      null_reason: "no list of the SPC meetings that took place is available to count against"
+      held: {null_reason: "the pipeline keeps held rows only in outputs that are not committed"}
+      withheld: {null_reason: "the pipeline keeps withheld rows only in outputs that are not committed"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/spc-meetings/README.md"}
+      - {title: "Binding caveats", url: "https://data.publicinformation.ie/semantics/bindings.json"}
   - id: active-travel-allocations
     title: "Active travel allocations"
     page_url: "https://www.publicinformation.ie/data/active-travel-allocations/"
@@ -51,6 +85,15 @@ datasets:
     records: "latest/active-travel-allocations/active-travel-allocations.csv"
     date_field: null
     body_field: public_body_id
+    coverage:
+      unit: "source document"
+      null_reason: "no list of the expected NTA allocation documents is available to count against"
+      held: {null_reason: "the pipeline keeps held rows only in outputs that are not committed"}
+      withheld: {null_reason: "withheld rows are recorded only in a pipeline output that is not committed"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/active-travel-allocations/README.md"}
+      - {title: "Binding caveats", url: "https://data.publicinformation.ie/semantics/bindings.json"}
+      - {title: "Metric caveats", url: "https://data.publicinformation.ie/semantics/metrics.json"}
   - id: public-body-actions
     title: "Public body actions"
     page_url: null
@@ -60,6 +103,14 @@ datasets:
     records: "latest/public-body-actions/actions.csv"
     date_field: null
     body_field: null
+    coverage:
+      unit: "action"
+      null_reason: "no list of the actions in the source plans is held outside this dataset"
+      held: {null_reason: "the pipeline keeps held rows only in outputs that are not committed"}
+      withheld: {null_reason: "the pipeline keeps withheld rows only in outputs that are not committed"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/public-body-actions/README.md"}
+      - {title: "Binding caveats", url: "https://data.publicinformation.ie/semantics/bindings.json"}
   - id: data-gov-ie-links
     title: "data.gov.ie links"
     page_url: null
@@ -69,6 +120,13 @@ datasets:
     records: "latest/data-gov-ie-links/data-gov-ie-links.csv"
     date_field: null
     body_field: null
+    coverage:
+      unit: "link"
+      null_reason: "the source catalogue has no fixed count to compare against"
+      held: {null_reason: "the pipeline keeps held rows only in outputs that are not committed"}
+      withheld: {null_reason: "the pipeline keeps withheld rows only in outputs that are not committed"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/data-gov-ie-links/README.md"}
   - id: datacatalogue-gov-ie-links
     title: "datacatalogue.gov.ie links"
     page_url: null
@@ -78,6 +136,13 @@ datasets:
     records: "latest/datacatalogue-gov-ie-links/datacatalogue-gov-ie-links.csv"
     date_field: null
     body_field: null
+    coverage:
+      unit: "link"
+      null_reason: "the source catalogue has no fixed count to compare against"
+      held: {null_reason: "the pipeline keeps held rows only in outputs that are not committed"}
+      withheld: {null_reason: "the pipeline keeps withheld rows only in outputs that are not committed"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/datacatalogue-gov-ie-links/README.md"}
   - id: lobbying-ie-links
     title: "lobbying.ie links"
     page_url: null
@@ -87,6 +152,13 @@ datasets:
     records: "latest/lobbying-ie-links/lobbying-ie-links.csv"
     date_field: null
     body_field: null
+    coverage:
+      unit: "link"
+      null_reason: "the source register has no fixed count to compare against"
+      held: {null_reason: "the pipeline keeps held rows only in outputs that are not committed"}
+      withheld: {null_reason: "the pipeline keeps withheld rows only in outputs that are not committed"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/lobbying-ie-links/README.md"}
   # Curated for now: staffnumbers_pipeline has never been run on the publishing machine.
   # Restore pipelines: ["staffnumbers_pipeline"] after running it.
   - id: staff-numbers
@@ -98,6 +170,14 @@ datasets:
     records: "latest/staff-numbers/staff-numbers.csv"
     date_field: null
     body_field: null
+    coverage:
+      unit: "public body"
+      null_reason: "curated reference dataset; no external population"
+      held: {zero_reason: "curated dataset: published as curated, with no hold or withhold step"}
+      withheld: {zero_reason: "curated dataset: published as curated, with no hold or withhold step"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/staff-numbers/README.md"}
+      - {title: "Binding caveats", url: "https://data.publicinformation.ie/semantics/bindings.json"}
   - id: who-does-what
     title: "Who does what"
     page_url: null
@@ -107,6 +187,13 @@ datasets:
     records: "latest/who-does-what/who-does-what.csv"
     date_field: null
     body_field: null
+    coverage:
+      unit: "record"
+      null_reason: "the source pages have no fixed count to compare against"
+      held: {null_reason: "the pipeline keeps held rows only in outputs that are not committed"}
+      withheld: {null_reason: "the pipeline keeps withheld rows only in outputs that are not committed"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/who-does-what/README.md"}
   - id: public-bodies
     title: "Public bodies"
     page_url: null
@@ -116,6 +203,14 @@ datasets:
     records: "latest/public-bodies/public-bodies.csv"
     date_field: null
     body_field: null
+    coverage:
+      unit: "public body"
+      null_reason: "curated reference dataset; no external population"
+      held: {zero_reason: "curated dataset: published as curated, with no hold or withhold step"}
+      withheld: {zero_reason: "curated dataset: published as curated, with no hold or withhold step"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/public-bodies/README.md"}
+      - {title: "Binding caveats", url: "https://data.publicinformation.ie/semantics/bindings.json"}
   - id: consultation-feeds
     title: "Consultation feeds"
     page_url: null
@@ -125,6 +220,13 @@ datasets:
     records: "latest/consultation-feeds/consultation-feeds.csv"
     date_field: null
     body_field: null
+    coverage:
+      unit: "feed"
+      null_reason: "curated reference dataset; no external population"
+      held: {zero_reason: "curated dataset: published as curated, with no hold or withhold step"}
+      withheld: {zero_reason: "curated dataset: published as curated, with no hold or withhold step"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/consultation-feeds/README.md"}
   - id: transport-policies
     title: "Transport policies"
     page_url: null
@@ -134,6 +236,13 @@ datasets:
     records: "latest/transport-policies/transport-policies.csv"
     date_field: null
     body_field: null
+    coverage:
+      unit: "policy"
+      null_reason: "curated reference dataset; no external population"
+      held: {zero_reason: "curated dataset: published as curated, with no hold or withhold step"}
+      withheld: {zero_reason: "curated dataset: published as curated, with no hold or withhold step"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/transport-policies/README.md"}
   - id: transport-raci
     title: "Transport RACI"
     page_url: null
@@ -143,3 +252,11 @@ datasets:
     records: "latest/transport-raci/assignments.csv"
     date_field: null
     body_field: null
+    coverage:
+      unit: "RACI assignment"
+      null_reason: "curated reference dataset; no external population"
+      held: {zero_reason: "curated dataset: published as curated, with no hold or withhold step"}
+      withheld: {zero_reason: "curated dataset: published as curated, with no hold or withhold step"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/transport-raci/README.md"}
+      - {title: "Binding caveats", url: "https://data.publicinformation.ie/semantics/bindings.json"}
