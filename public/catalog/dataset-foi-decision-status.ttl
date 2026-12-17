@@ -16,6 +16,7 @@
     dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:conformsTo <http://www.w3.org/2004/02/skos/core#> ;
+    dct:relation <https://data.publicinformation.ie/dataset/foi-disclosures> ;
     dcat:keyword "vocabulary", "SKOS", "open data"@en ;
     dcat:theme <http://data.europa.eu/m8g/GOVERNMENT> ;
     dcat:contactPoint [

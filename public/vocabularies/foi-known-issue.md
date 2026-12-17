@@ -15,13 +15,13 @@ A term URI has the form `https://data.publicinformation.ie/ns/foi-known-issue#<n
 
 ## `UnrecognizedRequesterType`: Unrecognized requester type
 
-The requester cell held text that the pipeline's requester-type map does not recognise; the raw text is kept in the entry's raw_value and `requester_type` carries no canonical value.
+The requester cell held text that the pipeline's requester-type map does not recognise; the raw text is kept in the entry's raw_value and also stays in `requester_type`, which then holds a value that is not a canonical requester type.
 
 Scope: Occurs on the field requester_type.
 
 ## `UnrecognizedDecisionStatus`: Unrecognized decision status
 
-The decision cell held text that the pipeline's status map does not recognise; the raw text is kept in the entry's raw_value and `decision_status` carries no canonical value.
+The decision cell held text that the pipeline's status map does not recognise; the raw text is kept in the entry's raw_value and also stays in `decision_status`, which then holds a value that is not a canonical decision status.
 
 Scope: Occurs on the field decision_status.
 

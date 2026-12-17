@@ -19,7 +19,7 @@
     a skos:Concept ;
     skos:notation "UnrecognizedRequesterType" ;
     skos:prefLabel "Unrecognized requester type"@en ;
-    skos:definition "The requester cell held text that the pipeline's requester-type map does not recognise; the raw text is kept in the entry's raw_value and `requester_type` carries no canonical value."@en ;
+    skos:definition "The requester cell held text that the pipeline's requester-type map does not recognise; the raw text is kept in the entry's raw_value and also stays in `requester_type`, which then holds a value that is not a canonical requester type."@en ;
     skos:scopeNote "Occurs on the field requester_type."@en ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-known-issue> .
@@ -28,7 +28,7 @@
     a skos:Concept ;
     skos:notation "UnrecognizedDecisionStatus" ;
     skos:prefLabel "Unrecognized decision status"@en ;
-    skos:definition "The decision cell held text that the pipeline's status map does not recognise; the raw text is kept in the entry's raw_value and `decision_status` carries no canonical value."@en ;
+    skos:definition "The decision cell held text that the pipeline's status map does not recognise; the raw text is kept in the entry's raw_value and also stays in `decision_status`, which then holds a value that is not a canonical decision status."@en ;
     skos:scopeNote "Occurs on the field decision_status."@en ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-known-issue> .
