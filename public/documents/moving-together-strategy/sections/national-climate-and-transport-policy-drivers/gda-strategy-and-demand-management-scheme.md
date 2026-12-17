@@ -1,0 +1,5 @@
+# GDA Strategy and Demand Management Scheme
+
+As a key delivery agency for sustainable mobility, the NTA's Greater Dublin Area Transport Strategy 2022-2042 sets out how the transport system will be developed over this period to meet the needs of a growing population while reducing emissions by 50% across the region, covering Dublin, Meath, Wicklow and Kildare, by 2030. As well as significant investment in active, shared and public transport infrastructure and services, a key lever to achieve such reduction will be a GDA Demand Management Scheme, which the NTA expect to publish by 2026. This Strategy provides the strategic framework and impetus for that Scheme and further schemes to be developed in the remaining five cities and other local authority areas in a coherent manner.
+
+The PfG commits to focusing on linking new housing developments to public transport and schools through TOD. Further to this, the Revised NPF 2025 affirms a strong commitment to TOD with potential for supporting the delivery of new sustainable communities at brownfield and greenfield locations - by locating them along existing or planned high-capacity public transport corridors.

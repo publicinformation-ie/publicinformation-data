@@ -164,7 +164,7 @@ Completion date is now expected to be Q4 2027.
 
 ### Transport
 
-*Pages 8–13*
+*Pages 8–10*
 
 The Transport sector was responsible for 20.9% of total greenhouse gas emissions in Ireland in 2024. The emissions from this sector are the second biggest (after Agriculture) and have experienced the largest increase of all sectors since 1990. Figure 4 indicates that the measures implemented, and the speed at which this takes place, will determine the rate at which transport emissions decline by 2030 (to reach between 9.74 and 11.24 Mt CO2 eq. according to the EPA projections, short of the 6 MT target).
 
@@ -186,7 +186,7 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-##### **Legacy Actions**
+#### **Legacy Actions**
 
 - Publish National Demand Management Strategy
 - Publish Policy Statement on Mobility
@@ -216,9 +216,9 @@ Q4
 
 \* Based on Fuel Excise Clearances data which provide a proxy for sales and the associated level of consumption.
 
-##### Delayed CAP25 Action TR/25/15
+#### Delayed CAP25 Action TR/25/15
 
-##### Roll out of key elements of electric vehicle (EV) Infrastructure Strategy
+#### Roll out of key elements of electric vehicle (EV) Infrastructure Strategy
 
 While all schemes under this Action have been launched, the roll out of key elements of the EV Infrastructure Strategy has been delayed in 2025. Significant work in this area has taken place. For example:
 
@@ -234,7 +234,11 @@ Overall, there has been steady growth in the number of EV registrations in Irela
 
 ![](assets/p010-f01.webp)
 
-#### 4 Electricity
+## Electricity
+
+### Electricity
+
+*Pages 11–13*
 
 Energy industries (primarily electricity generation) accounted for 12.3% of national emissions in 2024. Electricity emissions decreased for a third consecutive year in 2024 and are now at an all-time low across the 1990 to 2024 time series at 7.2 Mt CO2eq. Reductions are in part due to the increased share of net electricity imports as well as increased renewable generation. In 2024, renewables accounted for c.40% of electricity demand in Ireland.
 
@@ -356,7 +360,7 @@ As work remains ongoing between DCEE and the Department of Housing, Local Govern
 
 ### Industry
 
-*Pages 17–21*
+*Pages 17–18*
 
 In 2024, Industrial emissions accounted for 10.9% of Ireland's total emissions. Manufacturing combustion and industrial processes are the key emission sources. Industry emissions are largely affected by cement production in Ireland, which in turn
 
@@ -379,7 +383,7 @@ Q1
 
 No new high impact reportable actions for delivery this quarter % \left( 1\right) =\left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left(
 
-###### **Legacy Actions**
+#### **Legacy Actions**
 
 - Conduct feasibility assessment on carbon capture and storage
 - Publish the implemention plan for the National Hydrogen Strategy
@@ -398,7 +402,11 @@ No new high impact reportable actions for delivery this quarter
 
 ![](assets/p018-f02.webp)
 
-##### 7 Land Use, Land Use Change and Forestry (LULUCF)
+## Land Use, Land Use Change and Forestry (LULUCF)
+
+### Land Use, Land Use Change and Forestry (LULUCF)
+
+*Pages 19–21*
 
 In 2024, Ireland's emissions from land use were <u>4.5% of total emissions</u>. The LULUCF sector has been an emissions source in Ireland since 1990. It has a challenging future profile for emissions generation due to the ageing profile of existing trees, continued low planting rates and large areas of drained emissive peat soils used for farming, forestry and peat extraction.
 

@@ -157,267 +157,6 @@ We recognise that for many people, the car may be the only viable transport choi
 
 ![Darragh O'Brien Minister for Transport](assets/p006-f01.webp)
 
-## Acronyms
-
-### Acronyms
-
-*Pages 7–12*
-
-| Acronym | Meaning |
-| --- | --- |
-| CDS | Curb Data Specifications |
-| CMR | Coastal Mobility Route |
-| COAD | Chronic Obstructive Airways Disease |
-| COPD | Chronic obstructive pulmonary disease |
-| COTW | Commission on Taxation and Welfare |
-| CSO | Central Statistics Office |
-| CSRD | Corporate Sustainability Reporting Directive |
-| DART | Dublin Area Rapid Transport |
-| DCEE | The Department of Climate, Energy and the Environment |
-| DETE | Department of Enterprise, Tourism and Employment |
-| DHLGH | Department of Housing, Local Government, and Heritage |
-| DLRCC | Dun Laoghaire-Rathdown County Council |
-| DMURS | Design Manual for Urban Roads and Streets |
-| DEY | Department of Education and Youth |
-| DoT | Department of Transport |
-| DPER | Department of Public Expenditure, NDP Delivery and Reform |
-| DPRO | Disability Persons Representative Organisation |
-
-| Acronym | Meaning |
-| --- | --- |
-| ABTAs | Area Based Transport Assessments |
-| AFIR | Alternative Fuels Infrastructure Regulation |
-| AFHDV | Alternative Fuels Heavy Duty Vehicles |
-| AISRR | All-Island Strategic Rail Review |
-| ANPR | Automatic nameplate recognition |
-| AT | Active Travel |
-| BÉ | Bus Éireann |
-| BEV | Battery Electric Vehicle |
-| BIK | Benefit-in-Kind |
-| BRUCE | Better Road User Charging Evaluation |
-| CAF | Common Appraisal Framework for Transport Projects and Programmes |
-| CAFE | Clean Air For Europe |
-| CAP | Climate Action Plan |
-| CAROs | Climate Action Regional Offices |
-| CAS | Clean Air Strategy |
-| CCAC | Climate Change Advisory Council |
-| CCMA | City and County Management Association |
-
-| Acronym | Meaning |
-| --- | --- |
-| DCEDIY | Department of Children, Equality, Disability, Integration and Youth |
-| DRS | Diesel Rebate Scheme |
-| DSGBV | Domestic, Sexual and Gender-Based Violence |
-| DTA | Dublin Transport Authority |
-| DZ | Decarbonisation Zone |
-| EMRA | Eastern and Midlands Regional Assembly |
-| EPA | Environmental Protection Agency |
-| ESD | Education for Sustainable Development |
-| ESR | Effort Sharing Regulation |
-| ETD | Energy Taxation Directive |
-| EU | European Union |
-| EV | Electric Vehicle |
-| FDI | Foreign Direct Investment |
-| FED | Fuel Excise Duty |
-| FTAI | Freight Transport Association Ireland |
-| GDA | Greater Dublin Area |
-| GDP | Gross Domestic Product |
-| GHG | Greenhouse Gas |
-| GPP | Green Public Procurement |
-| HDVs | Heavy Duty Vehicles |
-
-| Acronym | Meaning |
-| --- | --- |
-| HGVs | Heavy Goods Vehicles |
-| HSE | Health Service Executive |
-| IBEC | Irish Business and Employers Confederation |
-| ICE | Internal Combustion Engine |
-| ICT | Information and communications technology |
-| IRHA | Irish Road Haulage Association |
-| IPCC | Intergovernmental Panel on Climate Change |
-| ITF | International Transport Forum |
-| ITS | Intelligent Transport Systems |
-| KM | Kilometre |
-| LAs | Local Authorities |
-| LATPs | Local Area Transport Plans |
-| LDVs | Light Duty Vehicles |
-| LEZ | Low Emission Vehicle |
-| LFS | Labour Force Survey |
-| LG | Leadership Group |
-| LiDAR | Light Detection and Ranging |
-| LPT | Local Property Tax |
-| LVS | Land Value Sharing |
-| MaaS | Mobility as a Service |
-| MATS | Metropolitan Area Transport Strategies |
-
-| Acronym | Meaning |
-| --- | --- |
-| MT | Megatons |
-| NCDs | Non-Communicable Diseases |
-| NCSE | National Council for Special Education |
-| NCPC | National Competitiveness and Productivity Council' |
-| NCT | National Car Testing |
-| NDCs | Nationally Determined Contributions |
-| NDFM | National Demand Forecasting Model |
-| NDP | National Development Plan |
-| NESC | National Economic and Social Council |
-| NECP | National Energy and Climate Plan |
-| NGOs | Non-Governmental Associations |
-| NGT | Next Generation Ticketing |
-| NHTS | National Household Travel Survey |
-| NIFTI | National Investment Framework for Transport in Ireland |
-| NLTP | National Land Transport Programme |
-| NO2 | Nitrogen Dioxide |
-| NOx | Nitrogen Oxides |
-| NPF | National Planning Framework |
-
-| Acronym | Meaning |
-| --- | --- |
-| NPO | National Policy Objective |
-| NSO | National Strategic Outcomes |
-| NTA | National Transport Authority |
-| NTS | National Travel Survey |
-| NWRA | Northern and Western Regional Assembly |
-| NVDF | National Vehicle and Driver File |
-| NZ | New Zealand |
-| NZD | New Zealand Dollar |
-| NZTP | New Zealand Transport Program |
-| OECD | Organisation for Economic Cooperation and Development |
-| OPM | Open Mobility Foundation |
-| OPR | Office of Planning Regulator |
-| OPW | Office of Public Works |
-| PAX | Passengers |
-| PfG | Programme for Government |
-| PHEV | Plug-in Hybrid Electric Vehicle |
-| PI 2040 | Project Ireland 2040 |
-| PM | Fine Particulate Matter |
-| PPPs | Public Private Partnerships |
-| PSO | Public Service Obligation |
-| PTAL | Public Transport Accessibility Levels |
-
-| Acronym | Meaning |
-| --- | --- |
-| RAs | Regional Assemblies |
-| RED | Renewable Energy Directive |
-| REPs | Regional Enterprise Plans |
-| RES-T' | Renewable Energy Share Transport |
-| RMS | Regional Modelling System |
-| RRDF | Rural Regeneration and Development Fund |
-| RSA | Road Safety Authority |
-| RSESs | Regional Spatial and Economic Strategies |
-| RUC | Road User Charging |
-| RZLT | Residential Zoned Land Tax |
-| SCSGs | Sustainable and Compact Settlement Guidelines |
-| SEAI | Sustainable Energy Authority of Ireland |
-| SDGs | Sustainable Development Goals |
-| SEN | Special Education Needs |
-| SMP | Sustainable Mobility Policy |
-| SRA | Southern Regional Assembly |
-| SRD | Sustainable Residential Development |
-| SRTS | Safe Routes to School Programme |
-| STS | School Transport Scheme |
-
-| Acronym | Meaning |
-| --- | --- |
-| SuDS | Sustainable Urban Drainage |
-| SVT | Site Value Tax |
-| TAA | Transport and Accessibility Appraisal |
-| TAF | Transport Appraisal Framework |
-| TCF | Town Centre First |
-| TDM | Transport Demand Management |
-| TEN-T | Trans European Network – Transport |
-| TFI | Transport for Ireland |
-| TfL | Transport for London |
-| TII | Transport Infrastructure Ireland |
-| TIMES | The Integrated MARKAL EFOM1 System |
-| TKM | Tonnes per Kilometre |
-| TOD | Transport-Oriented Development |
-| TROs | Town Regeneration Officers |
-| TSG | Tax Strategy Group |
-| TU | Technological University |
-| UDZs | Urban Development Zones |
-| UPS | United Postal Service |
-| UN | United Nations |
-| UNCRPD | United Nations Convention on The Rights of Persons with Disabilities |
-
-| Acronym | Meaning |
-| --- | --- |
-| UNFCCC | UN Framework Convention on Climate Change |
-| URDF | Urban Regeneration Development Fund |
-| VAT | Value Added Tax |
-| VFEL | Vehicle Fuel-Efficiency Labelling |
-| VKT | Vehicle Kilometres Travelled |
-| VRT | Vehicle Regulation Tax |
-| WHO | World Health Organisation |
-| WPL | Workplace Parking Levy |
-| ZEHDV | Zero Emission Heavy Duty Vehicle |
-| ZEVI | Zero Emission Vehicles Ireland |
-| ZEV | Zero Emissions Vehicle |
-
-![](assets/p012-f01.webp)
-
-## Executive Summary
-
-### Executive Summary
-
-*Pages 13–16*
-
-Moving Together – 'A Collaborative Approach to Systems Change in Transport' has been developed to make our transport system more efficient for everyone and to help alleviate the impacts of congestion on the economy, the environment and the health of our society.
-
-In line with commitments in the Programme for Government 2025, this Strategy is a call for collective action across Government and society not only to reduce carbon emissions from transport over the medium to long term but to help alleviate the more immediate issues of congestion, road collisions and air pollution.
-
-but the personal costs of congestion are just as concerning. As well as the air quality implications of congestion – for vehicle occupants and those in close proximity - and the negative health impacts due to stress and inactivity, time spent in traffic can also mean a displacement of time away from family and community life.
-
-Compounded by a historical misalignment between population growth, economic activity, land-use patterns, and infrastructure capacity, Ireland has become ever more reliant on private transport in recent decades. While our carbased system has served us reasonably well up to now, it is largely accepted that change is needed especially by those who routinely spend large parts of their life negotiating heavy traffic. In previous decades, space across the country was systematically reallocated to cars - through urban planning and as part of large-scale road building programmes. This was done to keep pace with a swell in vehicle numbers on our roads. For example, the number of licensed vehicles in Ireland increased by 2.3 million from 1985 to 2025. While goods vehicles increased by 465% over this period, private cars accounted for most of the growth, with an increase of 1.8 million vehicles2.
-
-In the revised NDP, the Government has committed to investing in a diverse range of transport options— public transport, active travel, roads, maritime, and aviation—to enhance connectivity across urban and rural areas, giving people more choice and supporting sustainable growth.
-
-The Strategy will unlock the full potential of this investment in sustainable mobility options by prioritising these modes. Essentially, it is about putting people, and their needs, at the centre of Ireland's future transport system.
-
-While the impetus for this document arises from a commitment in the Climate Action Plan, and will support the Government's pledge to take sustained action to tackle the climate crisis and to decarbonise the economy, the Strategy is also seeking to reinforce a shift to more sustainable modes of transport for better health, safety and wellbeing outcomes through network optimisation and associated reductions in congestion, air and noise pollution as above.
-
-Good infrastructure is vital, and high-quality roads will continue to be the life-blood of the transport network, but there are physical, environmental and societal trade-offs in supporting an everincreasing car-dependent system – with limits on the level of additional capacity that can be built. For this reason, a more efficient use of the existing system is needed – one that reduces the need for travel in the first instance by delivering significant system change, and by releasing the full potential of the Government's investment – current and future - in active, shared and public transport infrastructure and services.
-
-The economic cost of congestion in the Greater Dublin Area was estimated to be €336m in 2022, rising to circa €1.5bn by 20401. An additional analysis of the regional cities - Cork, Galway, and Waterford - shows that congestion costs are projected to rise substantially in these cities over the same period. Without further intervention, the per capita economic impact could double or even triple in certain locations. Clearly, time lost from congestion has significant economic costs,
-
-1 https://assets.gov.ie/static/documents/the-economic-cost-of-congestion-in-the-greater-dublin-area-2022-2040.pdf
-
-particular, the Strategy notes the potential that new rail services and extra capacity within our existing services can provide and notes the need for ongoing investment in rail in order to deliver a fully efficient public transport system. The Strategy further acknowledges the need to continue supporting electrification and improving the charging infrastructure for electric vehicles across Ireland, in particular noting that people in rural areas are more dependent on cars and, on average, use cars more than in urban areas. This will continue to be the case for many, and the Strategy reflects this reality.
-
-In relation to climate targets, the 2022 Organisation for Economic Co-operation and Development (OECD) report 'Redesigning Ireland's Transport System for Net Zero'3 advised that Ireland is unlikely to achieve its ambitious climate goals without a systemic change in its transport system and substantially different patterns of travel behaviours than those observed today. By way of demonstration, the recent National Household Travel Survey 2024 (NHTS) reported that over 7 in 10 (71%) journeys in Ireland are made by car.
-
-The OECD called on the need for policies with a high transformative potential such as road space reallocation, the mainstreaming of on-demand shared services and greater communication efforts to address car-centric mindsets.
-
-It is intended that this Strategy will provide the guidance needed for public bodies, including local authorities and local council representatives, to develop bespoke plans for their own areas – plans that are co-created with local communities.
-
-The development of 'Moving Together' is a policy response to the recommendations of the OECD, and will provide an over-arching direction for achieving fair and equitable efficiencies in our transport system, guided by four key principles Just Transition; Accessibility and Inclusion; Rural Recognition; and Economic and Financial Sustainability.
-
-Reflecting the system-wide changes required to optimise the use of the transport network across all modes, this Strategy has been guided by substantial research, notably the work of the Five Cities Demand Management Study, insights from the 2022 OECD Report and the International Transport Forum4. Engagement has been central to its development also, involving stakeholders from government departments and agencies, local authorities, industry, academia, and NGOs. Key areas that were considered as part of the Strategy were Integrated Land Use and Transport Planning; Optimal Use of Space; Fiscal Measures; Generators of Demand (Movement of People); Generators of Demand (Movement of Goods) and Captive Car Users. The outcome from this engagement is reflected in Chapter 9 of the Strategy and the collective suite of recommendations, are represented in Chapter 10.
-
-This Strategy is not about eliminating the car as a mode of transport or curtailing travel and personal freedoms. It is about finding new approaches to making travel, by whatever means, more efficient and pleasant for everyone.
-
-In this way, the Strategy seeks to:
-
-- ᴏ identify and leverage the potential of existing Government policies and programmes to impact travel demand;
-- ᴏ identify and address any impediments to policy measures that reduce travel demand and/or increase transport system efficiencies; and
-- ᴏ enable action at national, local and community level that will help deliver the objectives of the Strategy in a coherent and collaborative manner.
-
-The Strategy does not, however, contain a prescriptive set of top-down actions. This type of approach will not work. It is a strategic framework intended to provide the high-level direction required at a national level to achieve the objectives identified, referencing a wide range of options that can be selected at national, regional and local level, and supporting, guiding and enabling the appropriate authorities and entities, both in the public and private domain, to take ownership and shape their own actions in a coherent, evidence-based manner.
-
-It also recognises the importance of an efficient, comfortable and affordable public transport system, and emphasises the need to significantly improve the availability and reliable frequency of public transport in rural and urban areas. In
-
-3 https://www.oecd.org/en/publications/redesigning-ireland-s-transport-for-net-zero\_b798a4c1-en.html
-
-4 https://www.itf-oecd.org/tcad
-
-The 32 recommendations in Chapter 10 are the product of a constructive, collaborative and concerted effort across a broad range of Government departments, members of the National Steering Group, the expert subgroups members of the public and a wide range of representative and civil society bodies to identify the type of interventions that can cumulatively make a lasting and positive impact on behaviour.
-
-This Strategy provides a framework for delivering the systemic change recommended by the OECD by signaling the need for that change, identifying all the policies and programmes that can contribute to that change and enabling those actors across the system, whether national, local, civil society or business, to collaborate and move together towards the vision of a future transport system that sustainably connects people and places, in a way that is efficient, accessible, safe, and healthy for all. It is vital to the credibility of the Strategy that its implementation is demonstrably fair and equitable. This has been the approach taken to developing the Strategy and it will be the approach taken to its implementation.
-
-![](assets/p016-f01.webp)
-
-1. **Introduction**
-
 ## Introduction
 
 ### Ambition
@@ -705,6 +444,205 @@ In that context, the National Demand Management Steering Group will be reconfigu
 
 2. **Understanding the Challenge**
 
+## Acronyms
+
+### Acronyms
+
+*Pages 7–12*
+
+| Acronym | Meaning |
+| --- | --- |
+| CDS | Curb Data Specifications |
+| CMR | Coastal Mobility Route |
+| COAD | Chronic Obstructive Airways Disease |
+| COPD | Chronic obstructive pulmonary disease |
+| COTW | Commission on Taxation and Welfare |
+| CSO | Central Statistics Office |
+| CSRD | Corporate Sustainability Reporting Directive |
+| DART | Dublin Area Rapid Transport |
+| DCEE | The Department of Climate, Energy and the Environment |
+| DETE | Department of Enterprise, Tourism and Employment |
+| DHLGH | Department of Housing, Local Government, and Heritage |
+| DLRCC | Dun Laoghaire-Rathdown County Council |
+| DMURS | Design Manual for Urban Roads and Streets |
+| DEY | Department of Education and Youth |
+| DoT | Department of Transport |
+| DPER | Department of Public Expenditure, NDP Delivery and Reform |
+| DPRO | Disability Persons Representative Organisation |
+
+| Acronym | Meaning |
+| --- | --- |
+| ABTAs | Area Based Transport Assessments |
+| AFIR | Alternative Fuels Infrastructure Regulation |
+| AFHDV | Alternative Fuels Heavy Duty Vehicles |
+| AISRR | All-Island Strategic Rail Review |
+| ANPR | Automatic nameplate recognition |
+| AT | Active Travel |
+| BÉ | Bus Éireann |
+| BEV | Battery Electric Vehicle |
+| BIK | Benefit-in-Kind |
+| BRUCE | Better Road User Charging Evaluation |
+| CAF | Common Appraisal Framework for Transport Projects and Programmes |
+| CAFE | Clean Air For Europe |
+| CAP | Climate Action Plan |
+| CAROs | Climate Action Regional Offices |
+| CAS | Clean Air Strategy |
+| CCAC | Climate Change Advisory Council |
+| CCMA | City and County Management Association |
+
+| Acronym | Meaning |
+| --- | --- |
+| DCEDIY | Department of Children, Equality, Disability, Integration and Youth |
+| DRS | Diesel Rebate Scheme |
+| DSGBV | Domestic, Sexual and Gender-Based Violence |
+| DTA | Dublin Transport Authority |
+| DZ | Decarbonisation Zone |
+| EMRA | Eastern and Midlands Regional Assembly |
+| EPA | Environmental Protection Agency |
+| ESD | Education for Sustainable Development |
+| ESR | Effort Sharing Regulation |
+| ETD | Energy Taxation Directive |
+| EU | European Union |
+| EV | Electric Vehicle |
+| FDI | Foreign Direct Investment |
+| FED | Fuel Excise Duty |
+| FTAI | Freight Transport Association Ireland |
+| GDA | Greater Dublin Area |
+| GDP | Gross Domestic Product |
+| GHG | Greenhouse Gas |
+| GPP | Green Public Procurement |
+| HDVs | Heavy Duty Vehicles |
+
+| Acronym | Meaning |
+| --- | --- |
+| HGVs | Heavy Goods Vehicles |
+| HSE | Health Service Executive |
+| IBEC | Irish Business and Employers Confederation |
+| ICE | Internal Combustion Engine |
+| ICT | Information and communications technology |
+| IRHA | Irish Road Haulage Association |
+| IPCC | Intergovernmental Panel on Climate Change |
+| ITF | International Transport Forum |
+| ITS | Intelligent Transport Systems |
+| KM | Kilometre |
+| LAs | Local Authorities |
+| LATPs | Local Area Transport Plans |
+| LDVs | Light Duty Vehicles |
+| LEZ | Low Emission Vehicle |
+| LFS | Labour Force Survey |
+| LG | Leadership Group |
+| LiDAR | Light Detection and Ranging |
+| LPT | Local Property Tax |
+| LVS | Land Value Sharing |
+| MaaS | Mobility as a Service |
+| MATS | Metropolitan Area Transport Strategies |
+
+| Acronym | Meaning |
+| --- | --- |
+| MT | Megatons |
+| NCDs | Non-Communicable Diseases |
+| NCSE | National Council for Special Education |
+| NCPC | National Competitiveness and Productivity Council' |
+| NCT | National Car Testing |
+| NDCs | Nationally Determined Contributions |
+| NDFM | National Demand Forecasting Model |
+| NDP | National Development Plan |
+| NESC | National Economic and Social Council |
+| NECP | National Energy and Climate Plan |
+| NGOs | Non-Governmental Associations |
+| NGT | Next Generation Ticketing |
+| NHTS | National Household Travel Survey |
+| NIFTI | National Investment Framework for Transport in Ireland |
+| NLTP | National Land Transport Programme |
+| NO2 | Nitrogen Dioxide |
+| NOx | Nitrogen Oxides |
+| NPF | National Planning Framework |
+
+| Acronym | Meaning |
+| --- | --- |
+| NPO | National Policy Objective |
+| NSO | National Strategic Outcomes |
+| NTA | National Transport Authority |
+| NTS | National Travel Survey |
+| NWRA | Northern and Western Regional Assembly |
+| NVDF | National Vehicle and Driver File |
+| NZ | New Zealand |
+| NZD | New Zealand Dollar |
+| NZTP | New Zealand Transport Program |
+| OECD | Organisation for Economic Cooperation and Development |
+| OPM | Open Mobility Foundation |
+| OPR | Office of Planning Regulator |
+| OPW | Office of Public Works |
+| PAX | Passengers |
+| PfG | Programme for Government |
+| PHEV | Plug-in Hybrid Electric Vehicle |
+| PI 2040 | Project Ireland 2040 |
+| PM | Fine Particulate Matter |
+| PPPs | Public Private Partnerships |
+| PSO | Public Service Obligation |
+| PTAL | Public Transport Accessibility Levels |
+
+| Acronym | Meaning |
+| --- | --- |
+| RAs | Regional Assemblies |
+| RED | Renewable Energy Directive |
+| REPs | Regional Enterprise Plans |
+| RES-T' | Renewable Energy Share Transport |
+| RMS | Regional Modelling System |
+| RRDF | Rural Regeneration and Development Fund |
+| RSA | Road Safety Authority |
+| RSESs | Regional Spatial and Economic Strategies |
+| RUC | Road User Charging |
+| RZLT | Residential Zoned Land Tax |
+| SCSGs | Sustainable and Compact Settlement Guidelines |
+| SEAI | Sustainable Energy Authority of Ireland |
+| SDGs | Sustainable Development Goals |
+| SEN | Special Education Needs |
+| SMP | Sustainable Mobility Policy |
+| SRA | Southern Regional Assembly |
+| SRD | Sustainable Residential Development |
+| SRTS | Safe Routes to School Programme |
+| STS | School Transport Scheme |
+
+| Acronym | Meaning |
+| --- | --- |
+| SuDS | Sustainable Urban Drainage |
+| SVT | Site Value Tax |
+| TAA | Transport and Accessibility Appraisal |
+| TAF | Transport Appraisal Framework |
+| TCF | Town Centre First |
+| TDM | Transport Demand Management |
+| TEN-T | Trans European Network – Transport |
+| TFI | Transport for Ireland |
+| TfL | Transport for London |
+| TII | Transport Infrastructure Ireland |
+| TIMES | The Integrated MARKAL EFOM1 System |
+| TKM | Tonnes per Kilometre |
+| TOD | Transport-Oriented Development |
+| TROs | Town Regeneration Officers |
+| TSG | Tax Strategy Group |
+| TU | Technological University |
+| UDZs | Urban Development Zones |
+| UPS | United Postal Service |
+| UN | United Nations |
+| UNCRPD | United Nations Convention on The Rights of Persons with Disabilities |
+
+| Acronym | Meaning |
+| --- | --- |
+| UNFCCC | UN Framework Convention on Climate Change |
+| URDF | Urban Regeneration Development Fund |
+| VAT | Value Added Tax |
+| VFEL | Vehicle Fuel-Efficiency Labelling |
+| VKT | Vehicle Kilometres Travelled |
+| VRT | Vehicle Regulation Tax |
+| WHO | World Health Organisation |
+| WPL | Workplace Parking Levy |
+| ZEHDV | Zero Emission Heavy Duty Vehicle |
+| ZEVI | Zero Emission Vehicles Ireland |
+| ZEV | Zero Emissions Vehicle |
+
+![](assets/p012-f01.webp)
+
 ## Understanding the Challenge
 
 ### Understanding the Challenge
@@ -795,6 +733,68 @@ It is noteworthy that, using the NTA model, fossil fuel price increases are effe
 ![](assets/p033-f01.webp)
 
 3.
+
+## Executive Summary
+
+### Executive Summary
+
+*Pages 13–16*
+
+Moving Together – 'A Collaborative Approach to Systems Change in Transport' has been developed to make our transport system more efficient for everyone and to help alleviate the impacts of congestion on the economy, the environment and the health of our society.
+
+In line with commitments in the Programme for Government 2025, this Strategy is a call for collective action across Government and society not only to reduce carbon emissions from transport over the medium to long term but to help alleviate the more immediate issues of congestion, road collisions and air pollution.
+
+but the personal costs of congestion are just as concerning. As well as the air quality implications of congestion – for vehicle occupants and those in close proximity - and the negative health impacts due to stress and inactivity, time spent in traffic can also mean a displacement of time away from family and community life.
+
+Compounded by a historical misalignment between population growth, economic activity, land-use patterns, and infrastructure capacity, Ireland has become ever more reliant on private transport in recent decades. While our carbased system has served us reasonably well up to now, it is largely accepted that change is needed especially by those who routinely spend large parts of their life negotiating heavy traffic. In previous decades, space across the country was systematically reallocated to cars - through urban planning and as part of large-scale road building programmes. This was done to keep pace with a swell in vehicle numbers on our roads. For example, the number of licensed vehicles in Ireland increased by 2.3 million from 1985 to 2025. While goods vehicles increased by 465% over this period, private cars accounted for most of the growth, with an increase of 1.8 million vehicles2.
+
+In the revised NDP, the Government has committed to investing in a diverse range of transport options— public transport, active travel, roads, maritime, and aviation—to enhance connectivity across urban and rural areas, giving people more choice and supporting sustainable growth.
+
+The Strategy will unlock the full potential of this investment in sustainable mobility options by prioritising these modes. Essentially, it is about putting people, and their needs, at the centre of Ireland's future transport system.
+
+While the impetus for this document arises from a commitment in the Climate Action Plan, and will support the Government's pledge to take sustained action to tackle the climate crisis and to decarbonise the economy, the Strategy is also seeking to reinforce a shift to more sustainable modes of transport for better health, safety and wellbeing outcomes through network optimisation and associated reductions in congestion, air and noise pollution as above.
+
+Good infrastructure is vital, and high-quality roads will continue to be the life-blood of the transport network, but there are physical, environmental and societal trade-offs in supporting an everincreasing car-dependent system – with limits on the level of additional capacity that can be built. For this reason, a more efficient use of the existing system is needed – one that reduces the need for travel in the first instance by delivering significant system change, and by releasing the full potential of the Government's investment – current and future - in active, shared and public transport infrastructure and services.
+
+The economic cost of congestion in the Greater Dublin Area was estimated to be €336m in 2022, rising to circa €1.5bn by 20401. An additional analysis of the regional cities - Cork, Galway, and Waterford - shows that congestion costs are projected to rise substantially in these cities over the same period. Without further intervention, the per capita economic impact could double or even triple in certain locations. Clearly, time lost from congestion has significant economic costs,
+
+1 https://assets.gov.ie/static/documents/the-economic-cost-of-congestion-in-the-greater-dublin-area-2022-2040.pdf
+
+particular, the Strategy notes the potential that new rail services and extra capacity within our existing services can provide and notes the need for ongoing investment in rail in order to deliver a fully efficient public transport system. The Strategy further acknowledges the need to continue supporting electrification and improving the charging infrastructure for electric vehicles across Ireland, in particular noting that people in rural areas are more dependent on cars and, on average, use cars more than in urban areas. This will continue to be the case for many, and the Strategy reflects this reality.
+
+In relation to climate targets, the 2022 Organisation for Economic Co-operation and Development (OECD) report 'Redesigning Ireland's Transport System for Net Zero'3 advised that Ireland is unlikely to achieve its ambitious climate goals without a systemic change in its transport system and substantially different patterns of travel behaviours than those observed today. By way of demonstration, the recent National Household Travel Survey 2024 (NHTS) reported that over 7 in 10 (71%) journeys in Ireland are made by car.
+
+The OECD called on the need for policies with a high transformative potential such as road space reallocation, the mainstreaming of on-demand shared services and greater communication efforts to address car-centric mindsets.
+
+It is intended that this Strategy will provide the guidance needed for public bodies, including local authorities and local council representatives, to develop bespoke plans for their own areas – plans that are co-created with local communities.
+
+The development of 'Moving Together' is a policy response to the recommendations of the OECD, and will provide an over-arching direction for achieving fair and equitable efficiencies in our transport system, guided by four key principles Just Transition; Accessibility and Inclusion; Rural Recognition; and Economic and Financial Sustainability.
+
+Reflecting the system-wide changes required to optimise the use of the transport network across all modes, this Strategy has been guided by substantial research, notably the work of the Five Cities Demand Management Study, insights from the 2022 OECD Report and the International Transport Forum4. Engagement has been central to its development also, involving stakeholders from government departments and agencies, local authorities, industry, academia, and NGOs. Key areas that were considered as part of the Strategy were Integrated Land Use and Transport Planning; Optimal Use of Space; Fiscal Measures; Generators of Demand (Movement of People); Generators of Demand (Movement of Goods) and Captive Car Users. The outcome from this engagement is reflected in Chapter 9 of the Strategy and the collective suite of recommendations, are represented in Chapter 10.
+
+This Strategy is not about eliminating the car as a mode of transport or curtailing travel and personal freedoms. It is about finding new approaches to making travel, by whatever means, more efficient and pleasant for everyone.
+
+In this way, the Strategy seeks to:
+
+- ᴏ identify and leverage the potential of existing Government policies and programmes to impact travel demand;
+- ᴏ identify and address any impediments to policy measures that reduce travel demand and/or increase transport system efficiencies; and
+- ᴏ enable action at national, local and community level that will help deliver the objectives of the Strategy in a coherent and collaborative manner.
+
+The Strategy does not, however, contain a prescriptive set of top-down actions. This type of approach will not work. It is a strategic framework intended to provide the high-level direction required at a national level to achieve the objectives identified, referencing a wide range of options that can be selected at national, regional and local level, and supporting, guiding and enabling the appropriate authorities and entities, both in the public and private domain, to take ownership and shape their own actions in a coherent, evidence-based manner.
+
+It also recognises the importance of an efficient, comfortable and affordable public transport system, and emphasises the need to significantly improve the availability and reliable frequency of public transport in rural and urban areas. In
+
+3 https://www.oecd.org/en/publications/redesigning-ireland-s-transport-for-net-zero\_b798a4c1-en.html
+
+4 https://www.itf-oecd.org/tcad
+
+The 32 recommendations in Chapter 10 are the product of a constructive, collaborative and concerted effort across a broad range of Government departments, members of the National Steering Group, the expert subgroups members of the public and a wide range of representative and civil society bodies to identify the type of interventions that can cumulatively make a lasting and positive impact on behaviour.
+
+This Strategy provides a framework for delivering the systemic change recommended by the OECD by signaling the need for that change, identifying all the policies and programmes that can contribute to that change and enabling those actors across the system, whether national, local, civil society or business, to collaborate and move together towards the vision of a future transport system that sustainably connects people and places, in a way that is efficient, accessible, safe, and healthy for all. It is vital to the credibility of the Strategy that its implementation is demonstrably fair and equitable. This has been the approach taken to developing the Strategy and it will be the approach taken to its implementation.
+
+![](assets/p016-f01.webp)
+
+1. **Introduction**
 
 ## International and European Policy Drivers
 
@@ -1087,6 +1087,302 @@ The co-benefits of this Strategy particularly in terms of road safety will be ca
 ![](assets/p045-f01.webp)
 
 5.
+
+## Appendix 1 Case Studies
+
+### Appendix 1 Case Studies
+
+*Pages 139–140*
+
+An essential element of the Strategy is recognising existing and ongoing success, which can be harnessed to deliver impact. While the concept of demand management may be in its infancy in Ireland, there are many national and international examples of successful implementation in this area – examples that could be leveraged by other local authorities and agencies to achieve the objectives set out in this Strategy. The following represents a sample summary of case studies that were gathered to inform this Strategy and published as part of the public consultation process in 2024. As well as a case studies compendium, the subgroup reports featured many relevant examples of learnings from practice40.
+
+##### **Background**
+
+In 2023, as part of the Pathfinder Programme, Sligo partnered with Bolt to extend their shared e-bike scheme. Part of the motivation for this project was to make Sligo a "3km Cycle Friendly Town". The Bolt e-Bike pilot had initially begun in July 2022. Initially intended as a 6-month pilot, it was extended for 12 months due to its popularity and success. The trial scheme included 40 designated bike parking areas around Sligo Town, with 80 bikes. The trial was successful, and has now been further extended, with additional charging stations, and more than 10,216 unique users recorded as of May 2025.
+
+##### **Measure Impact**
+
+#### **National Case Studies**
+
+### Sligo County Council:
+
+*Pages 140–146*
+
+The pilot sought to understand if a shared e-bike scheme could encourage the desired modal shift from private car usage towards sustainable transport within Sligo. Since its introduction, over 194,844 trips have been taken on the e-bikes, travelling over 371,534 kms (as of May 2025). The average journey is 9 minutes and covers a journey of 2km. The high uptake and usage following the pilot demonstrated the success of the scheme and helped to justify the case for an active travel corridor connecting Carraroe, Sligo Town and Atlantic Technological University which is currently being developed.
+
+#### **1.** **Sligo County Council:** Active Travel
+
+Sligo County Council established a partnership with mobility companies, to provide a new active travel offering to its citizens and tourists with minimal cost to the local authority. Through this partnership, Sligo gained access to data to support future decision making on further provision of active travel infrastructure.
+
+![Figure 18: Bike and e-bike rental schemes in Ireland as of 2023](assets/p140-f01.webp)
+
+###### **Lessons Learned**
+
+###### **Background**
+
+Cork City Council pedestrianised the streets of Cork City centre temporarily in the summer of 2020 as part of 'Reimagining Cork City' programme. In January 2021, the seventeen streets in Cork City centre were permanently pedestrianised.
+
+Utilising a pilot approach is an effective tool for delivering impact in a short timeframe and can be easily replicated through the continuation and broadening of current schemes. Additionally, shared mobility including e-bikes, scooters or on-demand shared transport offer the benefits of geocoding and GPS tracking to collect detailed trip data. This is helpful to understand where travel demand exists and can be used to support the justification of more sustainable infrastructure, as seen with the planned active travel corridor connection between Sligo Town and ATU.
+
+Initially, the scheme was established in response to the Covid-19 pandemic and the need for accessible public space – reallocating road space so that pedestrians could move about at a safe distance from each other. Good air quality is an important long-term objective for Cork City Council. The pedestrianisation initiative not only supports public health, but also creates a liveable and people-friendly city. Cork also hosted its first car-free day on September 23rd, 2023, in the city centre as part of a pilot initiative. The car-free area stretched from Grattan Street in the west of the city centre as far as the Custom House building in the east of the centre, a total of 1.7km by car.
+
+#### **2.** **Cork City Council:** Pedestrianisation and Carfree Initiatives
+
+Cork City Council reallocated road space to active travel and pedestrians across the city centre, utilising a variety of funding streams. These pilots allowed Cork City to establish an evidence base (e.g. measured improvements in air quality) and to take on board learnings in order to better refine future iterations of these initiatives.
+
+###### **Measure Impact**
+
+Both initiatives provided the public with the opportunity to reimagine a different reality for the city centre and to understand how the absence of cars on the pedestrianised streets could improve the day-to-day experience of residents and
+
+![Figure 19: Map of cork city pedestrianised streets](assets/p141-f01.webp)
+
+Blackrock. The combination of these projects entitled Living Streets is in essence a 10-minute town model. A key part of the Living Streets case study is the 4.5km coastal mobility route (CMR), which links five villages along the South Dublin coast between Blackrock to Sandycove.
+
+visitors alike. As part of the car free day pilot, air quality impacts were analysed via air-node sensors installed at appropriate locations. The sensors measure nitrogen oxide (NO2), which is strongly associated with traffic-related emissions. At midday on 23 September 2023, the car-free day pilot commenced, and within 10 minutes, there was a recorded reduction in NO2 of 50%. Over the next 50 minutes, the sensors recorded further reductions in NO2 until 3pm. From 3pm, the levels of NO2 steadily rose, before returning to typical pre-car free day levels by 5pm.
+
+###### **Measure Impact**
+
+DLRCC worked with Technological University Dublin (TUD) to develop an evaluation framework to define what data needs to be collected for monitoring and analysis. The independent evaluation of the CMR by TUD found that the route demonstrated positive impacts both in terms of mobility and from a socio-economic perspective. It is the highest performing cycle route in the DLR area, with bike trips increasing through the provision of quality cycle infrastructure. In terms of business and economic impact, businesses interviewed along the CMR were largely positive regarding its economic impact and accepted or supported its ongoing presence. Several businesses noted an increase in footfall.
+
+##### **Recommendations and Lessons** **Learned**
+
+These initiatives are replicable across all scales and settlement types but there is a need for monitoring expertise. By collaborating with institutions such as universities, there is the possibility to access equipment, skills and resources which may not otherwise be available in the local authority. Vehicle restrictions on some streets can lead to more air pollution on other streets, where the air flow is less. Using low-cost sensors for street scale monitoring can provide enhanced data.
+
+The Blackrock main street redesign also had significant stakeholder support with 84% and 72% of surveyed residents and businesses, respectively, confirming the new layout is a good addition.
+
+###### **Lessons Learned**
+
+#### **3.** **Dun Laoghaire-Rathdown** **County Council:** Public Realm and Coastal Mobility Route
+
+A lesson learnt from implementing the schemes in Blackrock and Dun Laoghaire is the need to use tactical urbanism or pilots to illustrate the benefits of a scheme. It is important to use language that highlights the benefits to the community – focus on improving the streets and green spaces. Regular engagement helps to bring people along on the journey, furthering support. Having strong input and buy-in from resident or business community is important and valuable to success.
+
+###### **Background**
+
+DLRCC introduced initiatives including segregated cycleways, public realm design, and reconfigured vehicle circulation to support pedestrians and cyclists in the area Dun Laoghaire as well as
+
+Engaging with a single representative body (e.g. a chamber of commerce) can be useful, while seeking broader inputs. One recommendation is to manage the narrative of the scheme, in terms of highlighting the long-term success and positive qualities that the scheme brings. Telling the story well creates buy-in.
+
+Dun-Laoghaire Rathdown County Council (DLRCC) has taken a multi-disciplinary approach to public realm improvements and the enhancement of active travel infrastructure, drawing on expertise across communications and accessibility to complement technical excellence. By prioritising engagement and leveraging realised success in other areas, they were able to secure buy-in and build public support across the Blackrock and Dun Laoghaire areas.
+
+A multi-disciplinary team that can work without silos and understands the project is efficient in implementing the scheme. Ensuring universal design and engaging with disability or community groups on co-design of the scheme is crucial to ensure accessibility and inclusion.
+
+#### **4.** **Dublin City Council I:** Parking Regulations
+
+When existing schools apply for alterations and extensions, DCC seeks removal or reduction in car parking on site, the provision of cycle and scooter parking and the preparation of a School Travel Plan.
+
+Dublin City Council utilises carparking policy as a tool to deliver modal shift and behavioural change in urban areas. In addition, Dublin City is actively innovating to support the optimisation of freight, introducing freight consolidation, last-mile green delivery and innovative technologies in the movement of goods in the city.
+
+In recognition of hospitals as large employment centres with some in Dublin having thousands of staff, DCC has been working proactively to make hospital campuses more sustainable. Since the mid-2000s DCC has required hospitals to undertake car parking and staff travel surveys. DCC has worked with hospitals to develop sustainable mobility strategies for the hospital campuses with restriction of car parking and proactive car parking management central to the approach.
+
+###### **Background**
+
+Over the last two decades, Dublin City Council has embedded sustainable car parking policies in the city development plans with a particular emphasis on car parking as a mechanism to reduce congestion and encourage modal shifts. Limiting car parking at destination has been policy for Dublin City Council since the early 2000s, and this was strengthened by the 2005-2011 Dublin City Development Plan, which brought in maximum, accessibility-based car parking standards based on three zones across the city. DCC has been working to remove free on-street carparking over the past two decades and on-street Pay and Display schemes have been implemented in efforts to reduce long term on-street commuter parking in favour of short-term parking. Car clubs have also been a new feature of shared mobility over the last decade to address changes to car parking at destination. Regarding residential car parking, maximum accessibility-based standards are also applicable to residential developments. DCC has developed an integrated approach to mobility planning for new residential developments in collaboration with the developers of the sites41. For each site, an integrated mobility strategy is developed.
+
+###### **Measure Impact**
+
+The implementation of all these policies results in minimal car parking at destination, maximum accessibility-based standards at origin and the introduction of sophisticated travel and mobility planning in schools, businesses and hospitals. In the case of business use, the policies have been effective mechanisms for behavioural change.
+
+#### **Dublin City Council II:** Kerbside Management Pilot
+
+###### **Background**
+
+Kerbside management refers to the planning, organisation and regulation of activities that take place at the edge of the roadways, specifically the areas adjacent to the kerb. The kerbside plays a crucial role in urban transportation as it provides space for various activities, including parking, loading and unloading, public transit stops, pedestrian facilities and cycling infrastructure.
+
+With the growth in technology and new modes of transport, it has become increasingly important to manage competing demands on the kerbside in order to create an urban space where communities can thrive.
+
+DCC works proactively with the Department of Education and Youth to develop sustainable mobility strategies for the new schools. New schools have been developed as car-free with only limited accessible car parking spaces. This approach is supported by the provision of highquality cycle and scooter parking provision, maximisation of permeability to the schools, improvements to the surrounding environs and the preparation of School Travel Plans.
+
+###### **Measure Impact**
+
+Led by Smart Dublin, two kerbside management platforms were trial and tested with different teams in Dublin City Council. Different data
+
+sets that were either surveyed or pulled from open data sets and made available on the digital platform. The pilot captured more than 15 unique kerb regulations with 4000+ data points for 60+ kerb kilometres.
+
+#### **Dublin City Council III:** Micro Consolidation Centres (Eco Hubs)
+
+###### **Background**
+
+#### **Recommendations and Lessons** **Learned**
+
+A Micro Consolidation Centre refers to a strategically positioned logistics facility situated within the boundaries of the urban area, specifically focusing on Dublin City Centre. This hub serves a defined geographical scope and facilitates a transition to low-emission vehicles or alternative modes of transportation, such as walking and cargo bikes, for the final phase of product deliveries.
+
+Keeping the kerbside maps up-to date posed as a real challenge for the pilot. Smart Dublin realised that the data could be kept updated in two ways (1) the City Council teams update the maps whenever any changes were made on the streets. This would require major process changes and would not be viable for a small pilot project; (2) A third party would be required to resurvey the area, under contract, on a quarterly basis using either LiDAR or mobile mapping.
+
+The Dublin City Development Plan sets out policies and objectives to guide how and where development will take place in the city over the lifetime of the Plan. Under the plan for 2022- 2028, Dublin City Council commit to achieving a significant reduction in the number of motorised delivery vehicles in the city through supporting and promoting the use of the 'last-mile' delivery and the development of sustainable deliveries eco hubs and distribution centres.
+
+It is also important for the local authorities to use common data standards to advance their kerb management journey. Smart Dublin, which is part of the Open Mobility Foundation (OMF), is also exploring Curb Data Specifications (CDS). CDS is developed as an open standard by a public Curb Management Working Group that began work in 2020 and includes 160+ leaders of major US cities, transit systems, global automotive and delivery enterprises, and technology startups.
+
+![Figure 20: Kerbside management tool](assets/p144-f01.webp)
+![](assets/p145-f01.webp)
+
+###### **Measure Impact**
+
+Dublin City Council published an Eco Hub Bye Law in 2018 under which a Sustainable Deliveries Eco Hub Operator (Delivery and/or Logistics Companies) can apply to the Council for a Licence to operate an on-street Sustainable Deliveries Eco Hub prior to commencing operation.
+
+UPS (United Postal Services) is operating eco hubs successfully at two locations and through these hubs UPS has eliminated the use of five diesel delivery vehicles in the city centre, easing congestion and reducing CO2 emissions by up to 45% in 2020 .
+
+#### **Recommendations and Lessons** **Learned**
+
+Public space in Dublin is ever-changing and this can make it difficult for local authorities to accommodate the demand of public space to host the eco hub. Hence, Dublin City Council is now seeking solutions to facilitate the sustainable deliveries of eco hubs and distribution centres in off-street locations in Dublin City by working closely with the delivery companies and infrastructure providers.
+
+![](assets/p145-f02.webp)
+
+The WPL charge started at £288 per annum per liable car parking space and was increased each year by inflation along with a three-year accelerator. The cost per space for the 2023/24 period is £522. Nottingham City Council included certain exemptions and discounts in the Scheme.
+
+### International Case Studies
+
+*Pages 146–153*
+
+#### **Nottingham, UK:** Workplace Parking Levy
+
+###### **Measure Impact**
+
+Nottingham, UK, addressed carparking through the introduction of a workplace parking levy in 2011 which currently operates at 100% compliance. A lengthy process for the city, it took four years to get from business case to implementation. Nottingham prioritised public and industry engagement throughout the planning and development process and continued this through to implementation, providing access to supports for businesses in travel and transport planning.
+
+As the Nottingham WPL was introduced as part of a wider strategy to reduce car use, the impact of the WPL in isolation cannot be identified. However, the impacts of the wider strategy have been monitored and reported, from which the likely impacts of the WPL can be discerned, for example:
+
+- ᴏ Liable parking space numbers reduced by 25% initially and then levelled out.
+- ᴏ 80% of employers now pass the levy charge onto employees – covering just over half of the liable spaces.
+- ᴏ The public transport improvements paid for by the levy create better alternatives to the car. Around 40% of workplaces are served by the tram and 55,000 employees use it to commute to work.
+- ᴏ Traffic has declined by 9% since 2004.
+- ᴏ Reducing car parking demand leads to redevelopment potential on brownfield sites, which reduces demand on greenfield sites which are normally more difficult to serve by sustainable modes. This has been very important for some large employers such as the two universities.
+- ᴏ The number of employers with travel plans has doubled since 2012 – one third of larger employers now have travel plans.
+
+![](assets/p146-f01.webp)
+
+##### **Background**
+
+Nottingham introduced a Workplace Parking Levy (WPL) in the city in 2011. WPL is a charge on the occupier of premises (typically the employer) for the number of parking spaces they provide that are used by employees, business customers, business visitors, and anyone parking in the course of their business or education (including students). A WPL is a pricing mechanism intended to help directly manage car demand and generate revenue streams that are often ringfenced to be invested in local sustainable transport. There is an incentive for employers who are subject to the levy to reduce the number of parking spaces they provide.
+
+There is no evidence of any significant negative economic impact in Nottingham. WPL has raised almost £90 million in 10 years.
+
+Multiple benefits are associated with WPL, including reduction in car trips and the associated air pollution, carbon emissions and traffic. These charges applied can generate funds that can be invested in sustainable transport and lower demand for car spaces providing opportunities for alternative land uses. Indirectly, a WPL can help manage the wider impacts of traffic on communities and the environment, such as air pollution and poor land utilisation.
+
+#### **Recommendations and Lessons** **Learned**
+
+There are several takeaways regarding the Nottingham Workplace Parking Levy, including:
+
+ᴏ Parking levies are best applied in areas that are well suited to public transport investment or are already served by public transport, thereby offering an alternative.
+
+ᴏ Timeline for introduction can be lengthy with a need to allow for constructive consultation. It is important to clearly identify the allocation of funds raised by the WPL, and ideally use the monies raised to invest in sustainable transport as an alternative to the car.
+
+design and the ability to grow active travel mode share while supporting economic development. Amsterdam also runs two on-demand transport services in AMLflex and Mokumflex and takes an economic approach to the allocation of urban space. Public space is described as holding more economic value than ever before. Streets, squares and parks are not only a location requirement for residents and companies, but also a production environment.
+
+#### **Amsterdam**
+
+Amsterdam's car and bicycle parking development standards encourage residents to own more bikes than cars, while their approach to the design of public spaces makes it simple and affordable to create high quality public spaces.
+
+Amsterdam, the Netherlands has standardised and simplified the planning processes in urban areas to provide a transport system that prioritises sustainable modes. Sustainable mobility (via active travel and on-demand public transport) is seen as the preferred option to users due to the transparency of planning processes and the prioritisation of craftmanship, innovation and user experience across design and implementation.
+
+Parking standards in Amsterdam are divided into three zones:
+
+- ᴏ "A localities" (purple), have very good public transport accessibility and easy access to intercity train stations, so the municipality only prescribes a maximum parking standard.
+- ᴏ "B localities" (grey), have good public transport, but are further away from intercity stations. In these locations, the municipality applies both minimum and maximum parking standards.
+
+##### **Background**
+
+The Amsterdam metropolitan area offers a lot of lessons learned to Ireland with regards to urban
+
+![Figure 23: Zonal mapping of Amsterdam car parking standards](assets/p147-f01.webp)
+![Figure 24: Zonal mapping of Amsterdam bicycle parking standards](assets/p148-f01.webp)
+
+ᴏ "C localities" (orange), are more rural areas that don't have good public transport options. Parking numbers in these areas are more customised – the municipality may require that parking is provided on private property, but parking on the street may also be allowed.
+
+#### **Lessons Learned**
+
+The standardisation and simplification of urban design processes can improve the speed and quality of completed street redesigns. Framing sustainable transport and urban space developments from an economic perspective, attracting investment and young knowledge workers and encouraging retail and hospitality spending makes it easy to get stakeholders on board with changes to the status quo.
+
+Bicycle parking standards similarly vary by area of the city, with Zones 1, 2, and 3. Bicycle parking is always provided as a minimum standard. For residential developments, individual bike storage facilities are the preferred parking method, but communal storage facilities are permissible. In practice, this typically means that individual storage is most logical for low-rise housing, while collective storage is most logical for multi-storey housing. All of these standards are higher than car parking standards, encouraging households to own multiple bikes, but not multiple cars.
+
+Amsterdam's parking standards that encourage residents to own more bikes than cars and require developers to support the municipality's reduction of on-street car parking is a cost-effective way to reduce car usage and improve the quality of the public realm. These standards cost very little for the municipality to enforce, while allowing them to completely transform streetscapes without removing the net amount of parking in the city.
+
+###### **Measure Impact**
+
+On-demand transport may have its place in the more rural and peri-urban areas of Ireland, and the possibility of partnering with private operators may make this form of transport a cost-effective way of bringing public transport to areas where traditional public transport is infeasible.
+
+Car vehicle-kilometres travelled has largely stayed the same since 1990, despite its population growing approximately 25%. This would indicate that growth is being facilitated by public transport and active travel, rather than by private car.
+
+#### **Copenhagen** Metro and Cycle Superhighway
+
+The Copenhagen Metro is a light rapid transit system throughout the three municipalities of Copenhagen, Frederiksberg and Tarnby. The system operates 24/7 and is a world leading public transportation system. The metro system is served by a network of driverless trains and does not operate on a timetable but rather has fixed intervals (between 2-4 minutes) depending on the time of the day.
+
+Copenhagen has rolled out ambitious and extensive public transport and active travel projects in an effort to promote modal shift and reduce car usage in the city. The delivery, and extension of, the Copenhagen Metro and the development of cycle superhighways can act as two examples of how large projects can influence travel patterns.
+
+The cycle superhighways in Copenhagen are a coherent network of cycle highways across the capital region, where the needs of cyclists are given the highest priority in the road hierarchy. A cycle superhighway is defined by its location and physical qualities. The highways connect work, study, and residential areas as well as public transportation hubs making it easy to combine a commute with public transport. The superhighway network ensures a safe, smooth ride with fewer stops and increased safety with the aim to increase the number of commuters who bike 5-30km daily.
+
+###### **Background**
+
+The expansion of the metro network and the development of cycle superhighways in Copenhagen have resulted in a significant shift from car use in the city, while encouraging a transport network which is sustainable, fast and safe for all ages, persons and abilities.
+
+![Figure 25: Copenhagen metro line network map](assets/p149-f01.webp)
+
+###### **Lessons Learned**
+
+###### **Measure Impact**
+
+Overall annual ridership of the metro system grew significantly between 2010 to 2019, from 52.5 million to 78.9 million. The expansion of the network, along with the existing network lines, has resulted in approximately 85% of citizens in Copenhagen having access to a metro or train station within 600 meters from their home, as well as being a part of the 75% of total resident journeys covered by foot, bicycle or public transport modes.
+
+The use of public/private financing structures to develop a highly efficient and highly used metro network in the capital, which is possible through the re-development and renewal of urban areas and land, could be an avenue to support the heavy investment and financing required for transportation developments.
+
+The development of cycle superhighways, combining new and existing cycle pathway infrastructure, could also work in the context of Ireland's cities and their surrounding commuter belts. Through the improvement to existing cycling networks, there will be a reduction in travel disruptions caused by the provision of new routes.
+
+After the development of the first 8 cycle superhighways in 2019, the following outcomes were found:
+
+- ᴏ 23% increase in number of cyclists when route is upgraded to a cycle superhighway.
+- ᴏ 14% of the increase in cyclists are from new cyclists that previously travelled by car.
+
+Overall, across both projects, establishing clear frameworks, collaborations and partnerships were crucial for the successful implementation. User buy-in is equally important. Finally, the various forms of public and active travel modes in the city are well integrated to each other. Across the metro line, there are many stations which are shared by other s-train services in the city and are all well connected to bus routes and stops. Most stations on the network are fitted with bike racks, and bikes can be brought onto the Metro. The cross integration across the different transport offerings is something Ireland could seek to incorporate in their own travel network, to make the utilisation of multiple forms of public and active travel modes for users easier, and more accessible.
+
+In terms of environmental benefits, the development of the 45 superhighways are projected to result in annual reductions of 1,500 tonnes of CO2 emissions per year, as well as leading to an avoidance of 2,500 kg of NOx emissions per year.
+
+Outside of emissions reduction, wider benefits include reductions in hours spent in traffic, reductions in commute times, reductions in car journeys, reductions in public cost spend due to a reduction in sick days taken due to the wider health benefits of cycling and economic benefits resulting from reduced congestion.
+
+![Figure 26: Financing model for metro expansion](assets/p150-f01.webp)
+
+#### **New Zealand** Road User Charging
+
+Road user charging apples to both heavy duty vehicles (HDVs) and light duty vehicles (LDVs) in NZ. Under the current system, operators of all vehicles that do not use a fuel that is charged Fuel Excise Duty (FED) are subject to paying road user charges (note Petrol vehicles pay FED). Therefore, diesel vehicles and most recently LDV Electric Vehicles (EVs) pay road user charges. Currently, road user charges for LDVs are NZ $76 per 1000 Km prepaid licence for a vehicle <3500 kg (€0.043 cents/km). NZ petrol excise duty is currently charged at $0.70 per litre43 (approx. €0.043). The cost of road user charging for HDVs is greater (from €82 - €1,087 per 1,000 km) and varies depending on vehicle type and weight)44.
+
+New Zealand has long been a pioneer of road user charging (RUC). Introduced in 1978, RUC in New Zealand is mature and the ringfenced revenue is used to maintain the country's extensive road network and to fund the New Zealand Transport Program (NZTP).
+
+###### **Background**
+
+New Zealand (NZ) is one of the pioneers in road user charging having first introduced it in 197842. From its introduction which was initially driven by a need to generate revenue to fund road maintenance, the NZ road user charging system is now also a funding source for the land transport system. Its core concept is a road user charging approach based on vehicle's distance travelled (i.e. it does not vary by time and location) and contribution of these funds to transport investment, operations and maintenance.
+
+NZ provides a number of key considerations and potential lessons learnt for other jurisdictions, such as Ireland, considering the implementation of a road user charging system.
+
+###### **Measure Impact**
+
+The NZ road user charging system generates a significant revenue stream ($NZD 2 billion, equivalent to €1.1 billion, in the 2020/21 financial year). This revenue supports (and is ringfenced for) investment in road maintenance,
+
+![](assets/p151-f01.webp)
+
+42 First introduced via the Road User Charges Act ("RUC Act"), 1977
+
+43 Road user charges: light vehicles (Factsheet 38) | Waka Kotahi NZ Transport Agency (nzta.govt.nz), Rates of petrol excise duty and road user charges | Ministry of Transport
+
+44 RUC rates and transaction fees | Waka Kotahi NZ Transport Agency (nzta.govt.nz)
+
+subsidies in public transport, enforcement, and road safety. The NZ Road user charging system materially contributes to the funding for broader National Land Transport Program (NLTP) objectives including transport infrastructure investment, maintenance and road safety.
+
+- alternative road user charging approaches such as tolling which generally costs considerably more.
+- ᴏ Enforcement: The 'honour system' supported by odometer readings and ad hoc Police checks is a simple and low-cost form of enforcement.
+
+Furthermore, under the current system vehicles are charged according to their overall use of the road network and the associated costs they impose, this system has gained general public acceptance in terms of equity, and has now been in operation for almost 50 years.
+
+###### **Lessons Learned**
+
+Case studies such as this one are important for Ireland to consider in the context of electrification and the implementation of other transport policies. Key lessons learned from the NZ case study include:
+
+- ᴏ Equity: The ability to accurately allocate charges based on road usage and to reduce road user charging for exempt vehicles/users which are subject to FED promotes equity and fairness, ensuring that those who use the roads more contribute proportionally
+- ᴏ EV Transition: NZ provides an example of a climate action focussed jurisdiction which is implementing road user charging on alternative fuelled vehicles including LDV EVs (introduced 1st April 2024/brought forward from initial date of 2030) and HDV EVs (31 December 2025) whilst continuing to endeavour to encourage the EV transition.
+- ᴏ Public Awareness: The importance of effective communication, engagement and consultation with key stakeholders can help in fostering public acceptance, enhancing its effectiveness and legitimacy.
+- ᴏ Sustainable Funding: Transparent mechanisms for reporting on and allocating revenues associated with road user charging can enable the public to appreciate how transport infrastructure/ services are funded, benefiting all road users.
+- ᴏ Economically efficient collection system:
+
+The operational cost of road user charging in NZ represents c. 1% of the total road user charging revenue which compares very favourably to the operational cost of
+
+![](assets/p153-f01.webp)
 
 ## Leveraging Other Policies and Programmes
 
@@ -1484,6 +1780,133 @@ The optimisation of road space across users such as pedestrians, cyclists, share
 
 ![](assets/p062-f01.webp)
 
+## Appendix 2 Ensuring a Just Transition through Investment
+
+### Appendix 2 Ensuring a Just Transition through Investment
+
+*Pages 153–160*
+
+**Appendix 2**  **Ensuring a Just Transition**  **through Investment**
+
+#### **Keeping public transport** **affordable**
+
+Just transition is a core principle of this Strategy and will guide the implementation of the recommendations outlined in Appendix 3. More broadly, the Just Transition Framework is guiding the Department of Transport's approach to implementing climate action policies, ensuring that investment is targeted to support people as the economy decarbonises.
+
+- ᴏ Approximately 1.6m (or 30% of the population) adults and children in Ireland can travel for free on PSO services, as well as on certain commercial bus services under the Free Travel Scheme
+- ᴏ An additional 1m people between the age of 9 and 25 benefit from significantly reduced fares, with those between 19 and 25 receiving a 50% discount with the Young Adult Card
+- ᴏ There is also no charge for people aged 16+ who travel as companions with persons over 70 years of age
+- ᴏ Therefore, circa 50% of the population have access to free travel or significantly reduced fares, while fares for the remainder of the population are also heavily subsidised
+
+While Just Transition primarily refers to an equitable transition for those people whose jobs/ employment are directly impacted by the green transition, it also encompasses wider equity, justice and wellbeing considerations as well as the 'leave no-one behind' principle, which is enshrined under the United Nation's Sustainable Development Goals (SDGs). By making sustainable forms of transport more affordable and accessible, workers can be shielded from the impacts of decarbonisation in terms of cost and provided with greater opportunities for engaging in and taking up roles/jobs in the low-carbon economy of the future.
+
+Key initiatives to reduce or eliminate fares have been put in place in recent years, including the introduction of the 90-minute fare, and the launch of the Young Adult Card. In 2025, free public transport was extended for children to include those aged 5 to 8 years. Free travel for all children under-five on subsidised public transport services was introduced in 2017.
+
+Just Transition principles are also aligned to efforts to protect those who are transport poor, or those vulnerable groups or micro-enterprises who are most at risk of transport poverty and/ or the impact of rising fossil fuel prices as Ireland and Europe decarbonises. For this reason, it is recognised that Just Transition in transport can be best achieved by (1) keeping public transport affordable and (2) providing better infrastructure and services to more people and enterprises.
+
+Taken alongside more longstanding initiatives such as the Department of Social Protection's Free Travel Scheme for older and disabled people, these measures ensure that approximately 1.6 million people in Ireland can travel for free on PSO services and some commercial bus services. In September 2025, a new Free Travel Companion scheme was launched, meaning anyone over 16 years of age can travel for free when acting as a companion for persons aged 70 or over.
+
+Following a revision of Ireland's National Development Plan, as part of a commitment under the Programme for Government 2025, over €24 billion has been pledged for transport infrastructure over the period 2026-2030. In 2026, and to support the above objectives, the Department of Transport has been allocated more than €4.7 billion to progress the continued roll-out of active travel and public transport infrastructure as well as the continuation of enhanced Public Service Obligation (PSO) and Local Link services. The implementation of recommendations under the Moving Together strategy is heavily reliant on the concurrent delivery of feasible and affordable alternatives to the private car – and an environment that makes it easier for people to choose healthier, more efficient and less polluting journeys.
+
+In addition to the foregoing, more than one million young people benefit from significantly reduced fares (those aged 9 to 25) while PSO fares for the remainder of the population are also heavily subsidised, by up to 64% on the cost per passenger (in 2023), through the Exchequer. The cost of using public transport can also be substantively reduced for employees through the Taxsaver Commuter Ticket Scheme.
+
+Collectively, these initiatives serve to make sustainable transport a more affordable option for the whole population, but particularly families, young people and those most vulnerable to fossil fuel increases. Average fares on all PSO transport services per passenger in Ireland remain low in comparison to other countries and are in line with the commitment in the Programme for Government to keeping fares low and affordable, while acknowledging the need to develop a sustainable funding model for PSO services into the future.
+
+#### **Providing better infrastructure** **and services to more people**
+
+The 2025 Programme for Government commits to streamlining the delivery of major transport projects, from planning to execution and to providing extra funding for the improvement of transport networks countrywide to promote increased business investment in the economy and the supply of new housing. It also places a focus on linking new housing developments to public transport and schools through Transport Oriented Development, ensuring easy access for residents and visitors. Moreover, it commits to developing a new Sustainable Mobility Action Plan which promotes sustainable modes and transportoriented development to address congestion, improve air quality and reduce noise, and enhance attractiveness and accessibility of cities, neighbourhoods and town centres. The work to develop this Plan is underway and will underpin the following:
+
+As well as keeping public transport more affordable, schemes like the Cycle to Work Scheme make it more affordable for employees to purchase bikes, e-bikes and cargo bikes, thus providing another avenue for offsetting the impacts of rising fossil fuel prices. Other, more targeted measures are also being trialled. For example, the Department of Transport, in conjunction with the Department of Rural and Community Development and the Gaeltacht, have introduced a pilot initiative (2022-2025) via Pobal's Community Services Programme to provide high quality up-cycled bicycles and e-bikes to those on low incomes and/or are marginalised/ disadvantaged. Just Transition is at the heart of these schemes.
+
+#### **Addressing Public Transport** **Gaps in Rural Ireland**
+
+A key aspect of Just Transition is addressing challenges specific to rural areas. Rural Recognition, along with Just Transition, are among the key principles shaping this Strategy. It is well recognised that non-urban areas in Ireland experience hotspots of forced car ownership and transport disadvantage, including high levels of transport poverty. Under Ireland's National Sustainable Mobility Policy, an enhanced rural transport network is being implemented through the 5-year Connecting Ireland Rural Mobility Plan. To date, 185 new and enhanced services have been introduced since the Plan was launched in 2022. New connections have been made to 240 towns and villages, 41 colleges, 61 hospitals and 71 new connections to onward rail services.
+
+#### **Ensuring equity of access to** **Primary and Post-Primary** **Education**
+
+As outlined in Chapter 5 of this Strategy, the School Transport Scheme is transporting over 181,000 children in 2026. This Scheme supports those households most at risk of transport poverty and ensures equity of access to education through the provision of low-cost school transport services i.e. annual fees for the service are currently €50 for primary students, €75 for post-primary students and €125 for a family ticket (for the 2025-2026 school year). There are no fees for children with special needs who avail of services under the Scheme. It is anticipated that access to the Scheme will be expanded in the coming years so that an additional 90,000 pupils can be carried by 2030 when compared with 2024. This will be facilitated through pilots that integrate school transport services with general public transport services as well as expanded eligibility criterion under the Scheme.
+
+Funding for Rural Transport has seen a five-fold increase over the last decade, with commensurate increases in passenger numbers, rising from 1.76m in 2015 to 6.97m in 2025. The Programme for Government 2025 commits to increasing Local Link services in rural areas to better connect villages, towns, and cities, and continuing the rollout of Connecting Ireland Rural Mobility Plan and investment in new town bus services.
+
+platforms to boost the rail network's resilience and capacity. Funding is provided to support the full delivery of these projects by 2030.
+
+#### **Continuous Investment in Public** **Transport Infrastructure**
+
+IIreland is committed to the delivery of major public transport projects. That commitment is evidenced by last year's review of the National Development Plan, which allocates approximately €10.1 billion for public transport infrastructure investment from 2026 to 2030, with a further €2 billion from the Infrastructure, Climate and Nature Fund specifically to start construction on MetroLink. This €12.1 billion investment marks a major increase in public transport capital funding, more than double the level seen in the previous five years.
+
+The Strategy also identifies Major Projects to be progressed for the longer-run, involving intercity electrification and significant capacity upgrades on the rail network. Included among these Major Projects is the reinstatement of the Western Rail Corridor between Claremorris and Athenry, and funding is provided in the Sectoral Plan to advance this project into construction.
+
+With their flexibility and adaptability, buses are the foundation of our public transport systems, and BusConnects is the programme to improve bus services in our cities. To date, BusConnects Dublin has made the most progress, with all 12 Core Bus Corridor schemes approved by An Coimisiún Pleanála. The Liffey Valley to the City Centre scheme is the first to enter construction, to be shortly followed by Ballymun / Finglas to the City Centre in the second half of 2026. BusConnects in the other cities is at various stages of advancement, and the National Development Plan is to support construction on new Sustainable Transport Corridors in Cork (subject to planning) and Galway. This will significantly improve the infrastructure available to support the continued investment in bus services, supported through the PSO programme.
+
+In addition to the Government's support for MetroLink through the provision of funding, the project has also seen other positive developments, such as the granting of the Railway Order. With planning permission and funding secured, significant momentum has been gained, with procurement commencing in 2026 and construction earmarked to start by the end of 2027.
+
+Investment in the Sectoral Plan provides funding to advance the DART+ Programme into construction, starting with DART+ West to enter construction from 2027, which will act as a key enabler for the rest of the Programme.
+
+#### **Improving Accessibility of** **Services and Sustainable Options**
+
+In Cork, Phase 1 the Cork Area Commuter Rail Programme, which consists of a signalling upgrade, construction of a through-platform at Kent Station, which opened in April 2025, and double-tracking from Glounthaune to Midleton, will be completed in 2026. The Sectoral Plan provides funding to commence Phase 2 starting with new train stations at Blackpool and Dunkettle and initial electrification works and depot construction.
+
+![Accessible Local Link Services](assets/p156-f01.webp)
+
+Accessibility and inclusion are central to the principle of Just Transition. In addition to making new transport infrastructure accessible from the design stage, Ireland's Public Transport Accessibility Retrofit Programme is making
+
+The Rail Project Prioritisation Strategy, which was prepared with the assistance of the European Investment Bank, the Department of Infrastructure in Northern Ireland, the NTA and rail agencies across the island, was published in December 2025. This outlines how to best sequence and optimise the recommendations of the All-Island Strategic Rail Review which was launched in July 2024.
+
+legacy infrastructure and facilities accessible for everyone, including disabled people and older people, in line with SDG Target 11.2 and the UN Convention on the Rights of Persons with Disabilities. The Programme consists of subprogrammes, including in rural and regional areas, to upgrade accessibility at bus and train stations, increase the number of wheelchair accessible taxis and provide supports to enable disabled people
+
+The Strategy specifies short-term rail infrastructure investments, referred to as Early Interventions, to be delivered in the coming years, including a series of new track passing loops and
+
+#### **Expanding the Provision of** **Shared Mobility Options**
+
+to travel independently on public transport. The Programme was allocated €25m in 2025 which was a 67% increase on the 2024 allocation. This increased allocation will be maintained under the National Development Plan 2026-2030. Ireland's National Human Rights Strategy for Disabled People 2025-2030 also contains a number of priority accessible transport actions, some in the area of the associated Built Environment and Active Travel. The Strategy emphasises the importance of using Universal Design and Whole of Journey principles, and engaging with disabled people to ensure accessible transport for everyone and especially for disabled people.
+
+Shared mobility is recognised for its high transformative potential in transport decarbonisation, and in the sustainable and compact growth of our urban centres. Equally, shared mobility hubs can expand journeymaking choices, by providing easy access to a range of transport modes, such as bikes, e-bikes, e-scooters, e-cargo bikes and electric vehicles. The provision of shared mobility services and hubs can also help to reduce car ownership by offering a cost-effective alternative to owning a personal vehicle, alleviating the financial burden of car maintenance, insurance, and fuel.
+
+#### **Ongoing Investment in Active** **Travel Infrastructure**
+
+On-demand shared services have been operating in Ireland for some time. Over the last decade, publicly funded bike-sharing schemes have been rolled out across Ireland's five cities. In addition to these publicly funded initiatives, a growing number of services are now being operated on a commercial basis under licence or contract with local authorities. For example, car-sharing services have been available in Ireland for over a decade and an increasing number of car-sharing companies are now in operation. Other companies are providing access to shared pedal bikes and e-bikes in towns across the country, with Ireland's first shared e-scooter scheme launched in Wexford in August 2024.
+
+Significant investment in walking and cycling infrastructure is set to continue into 2026 for walking and cycling projects (circa €1 million every day). Most of this funding is allocated to the National Transport Authority (NTA) for its Active Travel Infrastructure Programme the remainder is allocated to Transport Infrastructure Ireland (TII) for Greenways. As well as being a tourism proposition, Greenways also provide alternative and safe infrastructure in areas of the country that are transport poor and heavily reliant on cars. Many of the existing and planned Greenways routes pass though electoral divisions which have been scored as disadvantaged per the Pobal Deprivation Index.
+
+![](assets/p157-f01.webp)
+
+Acknowledging the potential of shared mobility across multiple policy objectives, Ireland is working hard to expand the availability of related services. For example, the bike sharing schemes in the cities of Cork, Limerick, Galway and Waterford
+
+By investing in extensive active travel infrastructure and networks, those most impacted or vulnerable to fossil fuel increases can be provided with a safe and affordable alternative to private car use for short journeys. The 2025 Programme for Government reasserts the need for investment in dedicated infrastructure for walking and cycling, in consultation with communities and people of all abilities including older people and people with disabilities, to promote active travel across Ireland for those commuting or enjoying the countryside. It also commits to:
+
+are being expanded, to encompass wider areas of operation and more modes (e.g. e-scooters, e-bikes, e-cargo bikes etc), with enhanced services coming on stream from late 2026. The 2025 Programme for government also commits to the more specific goal of coordinating bike and e-bike rental programmes across further and higher education campuses.
+
+- ᴏ increasing investment in greenways, blueways and pedestrian-friendly infrastructure,
+- ᴏ expanding the Safe Routes to School initiative, and
+- ᴏ providing a dedicated maintenance budget to each local authority to maintain active travel infrastructure, including footpaths.
+
+In respect of the latter i.e. the zero-emission heavy duty vehicles (ZEHDV) scheme, grants are made available to companies and enterprises who wish to buy zero emission heavy duty vehicles (instead of buying diesel equivalent). The scheme, which has a budget of €4m in 2026, provides greater grant aid to smaller companies verses larger companies (60% of the cost differential for small companies, 50% for medium companies and 30% for larger companies). Included in this budget is the Zero Emission Heavy Duty Vehicle Infrastructure (ZEHDVI) scheme, which supports companies and enterprises with the costs of charging infrastructure and related technical equipment. This ZEHDVI scheme also gives greater support to smaller companies - 50% of the cost for small companies, 40% for medium companies, 20% for larger sized companies. Similarly, the permissible funding levels for ZEHDVI allows for a 10%-15% uplift of funding for companies in disadvantaged areas (defined though Section 6 of Article 36 of GBER) based on the company size and location of the investment relative to the regional aid map.45
+
+Also, in keeping with a Programme for Government pledge to establish mobility hubs in every local authority area, a new Mobility Hub Pilot Programme is also being developed to test how mobility hub networks might be designed and operated on a long-term basis and to inform a model for more widespread delivery of hub networks nationwide. While the business case for the Programme is still in development, it is intended that approximately 300 hubs will be rolled out across five urban locations from 2027.
+
+These initiatives reflect the growing ambition for shared mobility to be a key player in Ireland's transport landscape, given its potential to offer an affordable alternative to private car use.
+
+#### **Supporting captive car users and** **the transition to zero emissions** **vehicles**
+
+The Moving Together strategy acknowledges that many people are locked into car dependency due to various personal circumstances.
+
+![](assets/p158-f01.webp)
+
+These supports underpin Ireland's Regional and Local EV Charging Network Plan, which provides a pathway for the accelerated delivery of regional and local networks of public EV charging infrastructure in cities, towns and villages across Ireland, in line with both national and European ambitions for cleaner transportation. This Plan, which was published in 2025, ensures a cohesive and standardised approach and will be led by local authorities, working together to develop regional and local strategies to promote a unified and efficient rollout of charging infrastructure and to facilitate the equitable transition to EVs.
+
+Continuous investment in our road networks is vital to ensuring connectivity and safety for car drivers, as well as for bus travel, cycling and walking. The 2025 Programme for Government commits to increasing funding for new roads as part of the NDP review. It also commits to an increase in funds for the protection and renewal of the road network to address maintenance backlogs.
+
+To ensure drivers and businesses also have the opportunity to access lower running costs through zero-emissions private or commercial transport, where alternative options are not available or feasible, a generous range of supports is currently in place to support a transition to electric. These include a purchase grant for battery electric vehicles (BEVs); a home charging scheme; an apartment charging scheme; a benefit-in-kind tax relief for BEVs and home chargers; a VRT relief of up to €5,000 for BEVs; accelerated capital allowances for BEVs and a low rate of annual motor tax. From a business perspective, among some of the supports available is a grant for taxi drivers to make the switch to an electric vehicle (EV); and a grant for HDVs to bridge the gap between a zero-emission vehicle and a fossil fuel vehicle.
+
+The new Programme for Government 2025 commits to developing a new National EV Infrastructure Strategy which ensures EV charging is ahead of demand and in line with EU mandated obligations, including neighbourhood charging for those who do not have access to home charging and charging across the main transport arteries. It commits to substantially increasing the number of publicly available EV charging points, ensuring better coverage nationwide, and reducing the average distance between EV recharging points. It also commits to making EVs more affordable by examining the current EV grant system and the introduction of additional incentives and reviewing customs duties on second-hand EV imports.
+
+#### **In summary**
+
+As acknowledged in the NDP, there is a need for record levels of capital investment in public transport infrastructure to be complemented by increased and expanded public transport services as supported under the Public Service Obligation (PSO) subsidy. Continued funding will need to be secured yearly from the budget process to meet existing levels of PSO services between 2026 to 2030. To maximise the benefit of capital investment, and to ensure Just Transition principles are upheld, the Department of Transport will continue its close engagement with the Department of Public Expenditure Infrastructure, Public Service Reform and Digitalisation to align current requirements for services as well as rollout of demand management measures with the delivery of major infrastructure projects.
+
+Without the large-scale investment envisaged in the NDP, the transport sector would be at critical risk of significantly underachieving in its effort to cut transport emissions in half by 2030. Demand management measures can help to minimise that risk, by complementing the investment envisaged in the coming years - through greater use of the infrastructure and services provided and greater efficiency through the consequential reduction in overall car journeys. For this reason, it is anticipated that the deployment of many demand management measures will be rolled out in tandem with, or subsequent to, the planned investment to 2030 and beyond, ensuring that 'no one is left behind' in our transition to a better and more efficient transport system.
+
+![](assets/p160-f01.webp)
+
 ## Communications and Engagement
 
 ### Communications and Engagement
@@ -1565,6 +1988,319 @@ Appendix 1, which includes national and international demand management use case
 
 7. **Legislative Powers and Levers**
 
+## Appendix 3 Implementation Plan
+
+### Appendix 3 Implementation Plan
+
+*Pages 160–176*
+
+#### Strengthened Implementation of Demand Management across National Planning System
+
+A-S-I No. Action Framework Lead Support Timeline Output/Outcome
+
+Strengthen policy alignment and implementation mechanisms to deliver NPF National Strategic Outcome 1
+'Compact Growth' and NSO 4 'Sustainable Mobility' given the critical role of compact growth in reducing travel demand and in enhancing transport system efficiencies.
+
+|  | demand and in emiancing transport system emiciencies. | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **1**a | Identify and embed revised NPF transport priorities as part of RSES and MATS updates. | Avoid | RAs, NTA | LAs | RSES Q2 2028 MATS Q2 2029 | Transport planning investment priorities incorporated, as required, into the statutory Regional Spatial and Economic Strategies and Metropolitan Area Strategic Plans. |
+| 1b | Enhance implementation mechanisms to deliver transport planning priorities in line with revised NPF (NPO 10, 97 and 99). | Avoid | DHLGH | DoT | Q2 2026 | Enhanced mechanisms identified to support NPF implementation, with timelines for introduction. |
+| 1c | Extend NTA statutory arrangements for spatial and transport planning in the Greater Dublin Area to other cities for Metropolitan Area Transport Strategies in line with revised NPF. | Avoid | DoT | DHLGH, NTA, RAs | Q2 2027 | NTA remit extended with effect that plans will be on a statutory footing. |
+| 1d | Establish advisory arrangements to assist delivery of these actions. | Avoid | DHLGH, DoT | NTA, TII, LDA | Q3 2026 | Advisory arrangements identified. |
+
+##### **Embedding Polluter Pays Principle in Taxation Policy over** **Medium to Long Term**
+
+| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2 | Identify a pathway for the development of a cohesive, equitable and future-proofed taxation approach on transport based on a 'user and polluter pays' principle. | | | | | | | | |
+| 2a | Review the current range of taxes and charges applying to transport (VRT, motor tax, excise, carbon tax, tolls and VAT etc). | Avoid | DoF, DoT | TII, NTA | Q2 2027 | Establish working group and bring forward options to Government to further integrate a 'user and polluter pays' approach into taxation on transport, having regard to Just Transition principles. Outcome: A more holistic and equitable taxation and road user charging system that more accurately captures and apportions the costs and externalities of private car use in line with a 'user and polluter pays' approach, helping to contain demand as well as offset the projected loss of tax revenue from the transition to zero emission vehicles. |
+| 2b | Consider learnings and potential next steps on the implementation of a national road user charging | Avoid & Shift | DoT, TII | NTA, DoF | Q2 2027 | Feasibility of a national road user charging pilot examined with |
+
+DoF Q2 2027
+
+of a national road user charging model taking account of latest international practice.
+
+options for implementation in line with Action 2a and 2b
+
+##### **Empowering and Supporting Local Authorities**
+
+**A-S-I**
+
+**No.** **Action** **Framework** **Lead** **Support** **Timeline** **Output/Outcome**
+
+3 Develop Demand Management strategies at Local Authority (LA) level taking account of the delivery of sustainable mobility alternatives.
+
+LA Strategies developed as part of wider transport planning processes and DoT/NTA guidance. Strategies should encourage innovation through use of technology and AI and be disability-proofed, and consider potential impacts on gender, neurodiverse people and marginalised groups.
+
+Develop local DM strategies in line with guidance provided by DoT/ NTA (see Recommendation 4) that facilitate compact growth targets outlined in the NPF and the Regional Spatial and Economic Strategies.
+
+Avoid RAs, LAs, NTA, TII DoT Q3 2027
+
+3a
+
+4 Prepare guidance and develop modelling and other supports for LAs on the development of tailored Demand Management strategies, starting with cities outside GDA and major urban towns.
+
+| 4a | Using the NTA's Demand Management (DM) Scheme for the GDA as a template, prepare guidance and rollout supports for the local authorities. | Avoid | NTA | DoT | Q4 2026 | Guidance provided to LAs to inform approach, emphasising need for cocreation/decision making at local level including elected representatives. |
+| --- | --- | --- | --- | --- | --- | --- |
+| 4b | Develop other supports for LAs including existing transport modelling tools to assist in the preparation of Local Area Demand | Avoid | NTA | DoT | Q4 2026 | Supports in place including models for application at local level. |
+
+Management Schemes.
+
+5 Update national guidelines and standards in support of demand management measures and strengthen supporting oversight and co-ordination structures.
+
+DMURS Advice Note developed in relation to re-allocating street space, having regard to international best practice including the principles of Universal Design. Consistency required across other relevant documents including NTA's Cycle Design Manual, Rapid Build Document, DoT statutory Section 38 Guidelines, Infrastructure Equality Guidance and other relevant DoT and TII standards.
+
+The co-ordination and implementation of demand management measures will be supported through the existing National Guidelines and Standards Group with the aim of revisiting and prioritising space for transport modes that are less carbon and space intensive; as well as for reallocation of destinations to promote proximity.
+
+Avoid & Shift DoT, NTA, TII, DHLGH LAs Q3 2026
+
+5a
+
+| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 6 | Enable LAs to prioritise and deliver demand management through greater integration, collaboration and establishment of multidisciplinary teams. | | | | | | | |
+| 6a | Agree model and approach for the creation of multidisciplinary teams that can support planning, sustainable mobility, active travel, shared mobility, demand management and provision of infrastructure for EVs. | Avoid, Shift & Improve | SMP Leadership Group | DoT, DHLGH, NTA, TII, CCMA | Q3 2026 | Model and approach agreed. |
+| 6b | Consultation at broadest level undertaken within LAs. | Avoid, Shift & Improve | DoT | NTA, DHLGH | Q4 2026 | Protocols established by LAs to ensure those working on sustainable mobility projects in LAs are consulted with in respect to local area and transport plans as well as planning applications. |
+| 7 | Incorporate demand management principles into Active Travel Schemes while assuring alignment with sustainable accessibility and road safety requirements. | | | | | | |
+| 7a | Ensure funding criteria for AT schemes optimises their demand management potential, while ensuring alignment with sustainable accessibility and road safety requirements. Update associated guidelines where relevant (see Recommendations 6 and 7). | Avoid | DoT, NTA | RSA | Q2 2026 | Funding criteria reviewed and adjusted where appropriate - including any associated guidance. |
+
+| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 8 | Communications and engagement support for LAs. | | | | | | | |
+| 8a | Expand and improve community engagement activities based on good practice and pilot learnings. | Avoid & Shift | DoT | NTA, D/ Sport, Sport Ireland, An Taisce, LAs | Q3 2026 | Public engagement pilot initiatives developed and learnings disseminated. |
+| 8b | Develop evidence-based guidance for LA s and others to engage effectively with communities in pre and post scheme development, through Sustainable Mobility Academy. | Avoid & Shift | DoT, NTA, TII | LGMA, CAROs, LAs | Q4 2026 | Sustainable Mobility Academy platform enhanced to support knowledge sharing, networking opportunities and dissemination of best-practice consultation and engagement toolkits (including database of best-in-class Irish projects). |
+| 8c | Develop training and accreditation programme for LAs, including councillors, in relation to DM approaches, based on SMP Smart and Sustainable Accelerator Pathfinder. | Avoid & Shift | DoT, NTA | / | Q4 2026 | Long term training and development model developed to include short, on-demand training modules, site visits etc. |
+| 8d | Develop a long-term strategy and implementation plan for the Sustainable Mobility Academy. | Avoid & Shift | DoT, NTA, TII | All transport bodies | Q3 2026 | Long-term strategy and implementation plan in place. |
+| 9 | Supplement, through alternative financing options, existing supports from national Government. | | | | | | |
+| 9a | Explore broader financing options for LAs including EU funding supports for DM related measures. | Avoid, Shift & Improve | CCMA, RAs | LAs, NTA, TII, LGMA, New Era, DoF | Q4 2026 | Potential non-Exchequer financing options identified and guidance disseminated to LAs. |
+
+##### **Driving Efficiency in Freight Sector**
+
+| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 10 | Continue to enhance rail freight capacity and explore potential for future growth in the sector. |  |  |  |  |  |
+| 10a | Increase freight capacity on existing rail lines. | Avoid & Shift | IE | DoT | Q4 2027 | In line with IÉ's Rail Freight Strategy, additional freight carriages introduced to rolling stock. |
+| 10b | Explore opportunities for growing rail freight services on new railway lines. | Avoid & Shift | IE | NTA, DoT | Q4 2028 | Review impact of Shannon Foynes line on freight efficiencies following opening in 2027, to inform potential for building rail freight capacity into planned new lines/services identified under AISRR Project Prioritisation Strategy. |
+
+| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 | Develop Sustainable Freight Distribution Strategies for 5 Cities. | | | | | | |
+| 11a | Develop strategy for sustainable freight distribution, with key stakeholders, for the Greater Dublin Area. | Avoid & Shift | NTA | RAs, LAs, TII, DoT | Q2 2027 | Initial consultation undertaken with lead organisations to agree scope and approach. Associated requirements for specialist services identified. Work programme agreed and draft strategies published. |
+| 11b | Following completion of GDA Strategy (action 11a), advance freight strategies, where appropriate, for other parts of the country, focused on Regional and/or Metropolitan Areas. | Avoid & Shift | NTA | RAs, LAs, TII, DoT | Q4 2027 | Cross regional Freight Strategy Working Group in place. Scope for Regional (and Metropolitan Level) Freight Strategies agreed between the NTA, TII, Regional Assemblies and relevant stakeholders. Associated requirement for specialist services identified and relevant draft strategies published. |
+| 12 | Improve opportunities for freight consolidation, last-mile green delivery and use of technology. | | | | | | |
+| 12a | Work with key stakeholders to explore opportunities and collaborate on freight efficiency proposals. | Avoid, Shift & Improve | DoT | NTA, CCMA, DETE, LAs, Industry, TII | Q4 2026 | Building on the outputs from the Senator project, identify options for pilots to assess the feasibility of related proposals. |
+| 12b | Consider the role and operational model for multi modal logistics hubs in an Irish context. | Avoid & Shift | NTA | Industry, TII, LAs | Q4 2026 | Undertake a feasibility study for establishing a logistics hub in the Shannon estuary. |
+
+#### Strengthening Supply Side Measures to Complement Demand Management
+
+| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 13 | Develop further 'supply side' measures, particularly shared mobility interventions, to augment sustainable mobility alternatives in next iteration of SMP Action Plan. | | | | | | | |
+| **1**3a | Working with delivery partners, implement additional measures to support captive car users, further supporting the objectives of the SMP. This should include, inter alia, the roll-out and scaling up of shared mobility/mobility hubs at a national level. | Shift & Improve | DoT, NTA, TII, LAs | / | Q1 2026 | SMP Action Plan 2026-2030 approved, reflecting relevant measures identified in this Strategy. |
+| 14 | Review existing incentives f Usages. | or encouraging | g uptake of EV | s, with a focu | s on targete | d supports for Captive Car |
+| 14a | Identify incentives to support EV transition in areas/amongst particular cohorts where sustainable alternatives not readily available. | Improve | DoT, ZEVI | DoF, TII, NTA | Q3 2026 | Suitable incentives to switch to zero-emissions vehicles agreed as part Budgetary process. |
+| 14b | Identify additional supports for zero emission transition in HDVs. | Improve | DoT, ZEVI | DoF, TII, NTA | Q3 2026 | Additional incentives in place for HDV transition in line with AFIR obligations and Road Haulage Strategy commitments. |
+| 15 | Continue to evolve opportu | nities for flexil | ole and remote | working and | l digitalisatio | on. |
+| **1**5a | Review latest data, research and supports for remote working and digitalisation. | Avoid | DETE, DPER | / | Q3 2026 | Further evolve supports if/ where needed and lead by example by providing a toolkit for Department/ Offices to evaluate blended working in their organisations and adhere to the 'Digital and Innovation at Scale commitments in Better Public Services', and the 'Public Service Transformation Strategy'. |
+| 16 | Encourage greater utilisatio | n of remote wo | orking from hu | bs. |  |  |
+| 16a | Encourage remote working from hubs. | Avoid & Shift | DRCDG/ DETE | / | Q2 2026 | Ensure National Hubs Strategy contains commitments to promote the use of remote working hubs which will, inter alia, reduce the distance travelled over longer journeys. |
+
+##### **Providing Enabling Legislation to Support Appropriate** **Measures**
+
+**A-S-I**
+
+**No.** **Action** **Framework** **Lead** **Support** **Timeline** **Output/Outcome**
+
+###### 17 Review relevant legislation to ensure powers are sufficient to bring forward demand management measures.
+
+17a Undertake mapping of demand management-type measures identified in the strategy and assess whether existing legislation provides sufficient powers to LAs, agencies and relevant Ministers.
+
+Mapping complete and
+
+actions identified. This will provide a pathway towards developing a robust
+
+NTA Q4 2026
+
+Avoid DoT, DCEE LAs, TII,
+
+legislative framework for the delivery of demand management measures.
+
+##### **Embedding Demand Management Principles and Practices** **Across Public Sector**
+
+**A-S-I**
+
+**No.** **Action** **Framework** **Lead** **Support** **Timeline** **Output/Outcome**
+
+###### 18 Embed demand management principles across all relevant Government funding programmes.
+
+Review undertaken of policies and programmes with increased attention to travel impacts, recognising the need to encourage sustainable travel, where options are available and working in collaboration with organisations in receipt of funding.
+
+18a Undertake a review to identify Government policies and funding programmes that inadvertently generate travel demand and identify potential opportunities to mitigate their impacts.
+
+Avoid DoT All depts/ agencies Q4 2026
+
+Through mechanisms such as the Climate Action Public Sector Mandate and School Sector Climate Action Mandate, support action that seeks to mitigate travel generating activities in key
+
+agencies Q4 2026 Guidance and other levers developed to support public sector bodies taking action to
+
+Avoid DCEE, DoT All depts/
+
+18b
+
+address travel demand.
+
+sectors (e.g. sports, education,
+
+business, tourism).
+
+19 Reduce transport demand created by public sector services.
+
+19a All public sector bodies with more than 100 employees will be required to engage with the Smarter Travel Programme within one year of the publication of the Strategy.
+
+Relevant public sector bodies to commence engagement with NTA Smarter Travel Programme.
+
+Avoid DoT, NTA DCEE Q4 2026
+
+| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 19b | Commence process to incorporate carbon recognition for non-PS target attributable transport related emissions into the SEAI's M&R system. | Avoid & Shift | SEAI, NTA | DoT, DCEE | Q4 2026 | Methodology developed and applied to public sector bodies. |
+| 20 | Leverage potential of Civil for all cars regardless of en |  | avel Rates to | effect change, | including the | e introduction of single rate |
+| 20a | Introduce a single rate for all cars regardless of engine type. | Avoid, Shift & Improve | DPER | DoT | Q4 2026 | Options brought to Government. |
+| 20b | Examine role of CS Motor Travel Rates system in providing higher rates for greater annual distances travelled. | Avoid & Shift | DPER | DoT | Q4 2026 | Options brought to Government. |
+
+#### Engaging with education and sports sector to embed demand management principles and practices
+
+By sharing good practice, third level institutions will lead on reducing private car journeys to and from campus through climate action strategies and Green Campus Programme.
+
+| 21a | Increase the supply of student accommodation. | Avoid | DFHERIS | HEA, HEIs | Q4 2030 | Increasing the supply of purpose-built student accommodation and digs accommodation in the vicinity of HEIs will reduce travel demand. Students, living on or near campus means shorter, more sustainable journeys by walking or cycling, which also supports wellbeing and campus engagement. At a broader level, increasing student accommodation supply can help create a more balanced and efficient use of transport infrastructure. |
+| --- | --- | --- | --- | --- | --- | --- |
+| 21b | Encourage HEIs to make progress in reducing car travel demand and monitor progress in this regard. | Shift | DoT, NTA | DFHERIS | Q4 2026 | Monitoring mechanism to be developed which would be published to track progress. |
+
+| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 22 | Increase sustainable mobility supports for primary and secondary school-going children. |  |  |  |  |  |
+| 22a | Advance integration of school transport scheme with public transport services. | Shift | DEY | NTA, DoT | Q2 2026 | Evaluation of pilots to guide the planning and implementation needed for a national rollout of a revised School Transport Scheme. Implementation of the recommendations will continue to be planned subject to resources being available to meet the increased demand from 22b. |
+| 22b | Support measures to expand the School Transport Scheme (STS). | Shift | DoT, DEY | / | Q4 2030 | Access to the School Transport Scheme will be expanded so that an additional 100,000 pupils can be carried by 2030 (162,000 to 262,000) relative to 2024. |
+| 22c | Building on the School Streets Guidance, which was published in 2025, engage with local authorities to design and implement School Streets as part of the Safe Routes to School Programme. | Avoid & Shift | NTA | DoT, DEY | Q4 2027 | Doubling the number of School Streets (including trials). |
+
+| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 23 | Sporting organisations will with local communities. | encourage less c | ar travel to | o sports fixtures | and training | sessions in collaboration |
+| **23**a | Building on the model of the Green Club Programme, develop toolkit for sports sector to embed demand management principles and support sustainable mobility. | Avoid & Shift | DCCS | Sport Ireland, Sporting Orgs, DoT, NTA, | Q1 2027 | Existing or new transport toolkits expanded to guide the sports sectors in helping to reduce demand, particularly single occupancy car travel, through specific strategies for reducing their transport emissions - for example, available local measures such as fixtures scheduling, car park reduction, provision of public transport shuttle services, location of sports grounds, encouragement of carpooling, private bus hire sharing of best practice etc. |
+| 23b | All national governing bodies to develop strategies, supported by toolkits (action 23a). | Avoid & Shift | DCCS | Sport Ireland, Sporting Orgs, DoT NTA | Q1 2028 | Strategies in place from national governing sports bodies for reducing their transport emissions through, for example, available local measures such as fixtures scheduling, car park reduction, provision of public transport shuttle services, location of sports grounds, encouragement of car-pooling, private bus hire, sharing of best practice etc, akin to NTA's Smarter Travel Programme. |
+| 23c | Monitor, measure, share and recognise performance to reduce transport demand generated from sports related activities. | Avoid & Shift | DoT | DCCS | Q1 2028 | Progress shared across sporting bodies, particularly recognition of efforts to achieve the best practice. |
+| \_ |  |  |  |  |  |  |
+
+#### Engaging with business sector to embed demand management principles and practices
+
+| 24 | Strengthening focus on tran | nsport/mobility | y related dime | ensions of corp | orate sustai | nability requirements. |
+| --- | --- | --- | --- | --- | --- | --- |
+| 24a | Examine and support recommendations on how logistics models can be modified to alleviate congestion at peak times. | Avoid & Shift | NTA, DETE, DoT | Business with +250 employees | Q4 2026 | Working Group in place involving the retail sector and other relevant stakeholders to support this recommendation through existing engagement structures. |
+| 24b | Companies encouraged to seek accreditation for Smarter Travel efforts to demonstrate commitment to sustainable mobility e.g. Smarter Travel Mark. | Shift | NTA | DETE | Q4 2026 | Increased take up by relevant companies of NTA Smarter Travel Mark. |
+| 24c | Review the Climate Toolkit 4 Business to better account for the commute to work. | Avoid & Shift | DETE | DETE, NTA, DoT | Q3 2026 | Toolkit update if and as required. |
+
+![Supporting public engagement and consumer awareness](assets/p172-g01.webp)Text on this page
+
+Moving Together – A Collaborative Approach to Systems Change in Transport
+
+Avoid DoT DoF Q3 2026
+
+24d Develop options to address subsidies and incentives for workplace parking.
+
+Options identified for disincentivising workplace parking as part of DOF/DOT Working Group (established under Rec 2).
+
+No. Action
+
+A-S-I Framework Lead Support Timeline Output/Outcome
+
+25 Work with the operators of visitor attractions, tourist hubs and major event organisers to increase the proportion of visitors arriving at sites/festivals by public transport and other sustainable options.
+
+OPW, Tourism
+
+Avoid & Shift DETE, DoT
+
+Q1 2027
+
+25a
+
+Operators, Airports, Ports,
+
+DHLGH, NTA
+
+Embed greater public transport use for visitor attractions and transport hubs (ports and airports).
+
+Explore options for assisting tourism operators and transport hubs to reduce unsustainable travel demand and to enable decarbonised touring, including the role of planning and licensing in relation to travel demand generated by attractions.
+
+25b
+
+Avoid & Shift DoT NTA, LAs, Transport Ops. Q3 2026
+
+Promote collaboration across agencies, operators and promoters to help facilitate greater access to sustainable travel options for large events.
+
+Best Practice identified and pilots developed to support greater collaboration. Current licensing for large events examined in terms of travel demand conditionality.
+
+Supporting public engagement and consumer awareness
+
+26 Work with the insurance industry to examine how it can contribute to the achievement of the objectives of this strategy, particularly in respect of consumer communication on activities that may reduce unnecessary car ownership.
+
+Avoid & Shift DoF DoT Q3 2026
+
+26a
+
+Targeted consumer communications delivered on related activities.
+
+Work with the insurance sector on a suite of consumer targeted communications on activities like carpooling, named driver experience, no claims bonus and electric vehicle insurance to inform the public on methods that could reduce unnecessary vehicle ownership and journeys as well as supporting the transition to EVs.
+
+27 Raise consumer awareness on vehicle buying and ownership.
+
+27a Increased consumer awareness of car emissions. Improve DoT ASAI, SEAI Q3 2026
+
+Undertake engagement at EU level on the Commission’s ongoing review of Regulations relating to vehicle labelling and mandatory disclosure of emissions data, coupled with specific research to assess the potential of supplementary domestic regulatory frameworks on car advertising.
+
+Shift DoT ESRI Q2 2026
+
+27b
+
+Commission research on how best to communicate the real cost of owning a car i.e., the cost of running a car and the external costs of car use.
+
+ESRI Behavioural Research results published and informing policy options on initiatives to communicate cost of car ownership.
+
+172
+
+Supporting public engagement and consumer awareness
+
+##### **Building the Evidence Base to Inform Policy Choices and** **Demonstrate Success**
+
+| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 28 | Enhance modelling tools to better understand the impacts of specific demand management measures as part |  |  |  |  |  |
+| 28a | of wider climate action initiatives. Enhance modelling tools to better understand the impacts of specific demand management measures as part of wider climate action initiatives. | Avoid | NTA, TII, SEAI, DoT, ESRI, DCEE | / | Q2 2026 | National transport emissions modelling refreshed to take account of demand management measures including through notably CAP26 Corrective Action Modelling Project which is also developing appropriate links with other transport and energy models to re-calibrate national transport emissions modelling overall. |
+| 28b | Building on the Life Emerald Project, identify opportunities for utilising the national air quality modelling infrastructure to assess the effect of demand management measures on localised air pollution. | Avoid | EPA | DoT, NTA, DCEE | Q2 2027 | Opportunities identified, especially in areas at risk of exceedance of air pollution limits under AAQD. |
+| 28c | Determine potential parameters for local transport related interventions to improve air quality. | Avoid & Shift | DCEE | DoT, EPA, LAs, UTRAP | Q4 2026 | Support a pilot programme with a sample of Local Authorities to develop roadmaps for reducing air pollution levels in identified areas of concern, in anticipation of new requirement under the Ambient Air Quality Directive (AAQD). |
+| 29 | Commission research to measure and model the cumulative and relative impacts of the recommendations. | | | | | | |
+| 29a | Continue to build understanding of cumulative and relative impacts of the recommendations in Strategy. | Avoid | DoT | NTA, TII, SEAI, EPA | Q2 2026 | CAP Corrective Action Modelling Project (CAMP) to provide detailed consideration of how measures could interact with each other and will identify the degree to which approaches (i.e. suite of measures) would be most efficient in reducing transport emissions. This will include a socio-economic assessment to consider the economic and |
+
+social impacts of measures.
+
+| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 30 | Undertake analysis on the effectiveness of reducing car parking as a demand management measure, taking account of wider parking availability. | | | | | | | |
+| 30a | Commence development of a national parking data inventory. | Avoid | DoT | DHLGH, NTA, TII, OPW, RAs | Q2 2026 | Agree approach to developing a national parking inventory for towns with populations over 20k to support potential parking related measures inter alia through the LA Demand Management Strategies. |
+| 30b | Establish quantum and nature of car parking that is available in urban centres. | Avoid | DoT | DHLGH, NTA,TII | Q4 2026 | Methodology developed to capture key data for replication and comparison across urban centres nationally, with an initial focus on towns with populations over 20k. |
+| 30c | Quantify space currently dedicated to parking across the public sector. | Avoid | DoT | DHLGH, NTA, TII, OPW | Q4 2026 | Establish quantum of public sector car parking provision. Develop methodology, including potential mapping and tracking of parking spaces, for achieving objectives in the Public Sector Mandate. |
+| 30d | Examine effectiveness of reducing car parking as a demand management measure. | Avoid | DoT, NTA | LAs | Q2 2027 | Undertake analysis, building on data captured from actions 30a to 30c above, to inform approaches to parking control that support objectives of this Strategy. |
+| 31 | Establish mechanism to support demand management pilot measures. | | | | | | | |
+| 31a | Design an appropriate funding mechanism to support LAs in particular to develop and roll out pilot, demonstrator projects to evaluate impacts. | Avoid | DoT | DoF, NTA | Q4 2026 | Funding options identified to support pilot demonstrator and capacity building initiatives across all sectors involved in the implementation of the Strategy, including ongoing research. |
+
+| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 32 | Establish an oversight mechanism to monitor and evaluate the Strategy. | | | | | | | |
+| 32a | Establish an oversight mechanism to monitor and evaluate the Strategy, ensuring its evaluation is fully aligned with the Just Transition Framework. | Avoid | DoT | / | Q2 2026 | National Demand Management Steering Group reconfigured with focus on delivery and monitoring outcomes against well- being metrics identified. Separate Consultative Group established reflecting wider set of interests and stakeholders involved in the strategy, chaired independently. Membership to include a range of cohorts include disabled communities and business interests amongst others. |
+| 32b | Agree and develop structured mechanism for data capture to inform the work of the Groups established under 32. | Avoid | DoT | / | Q3 2026 | Agree parameters for data capture, and reporting, in line with Chapter 12 Evaluation. Capture and share public facing and community focused data to help build awareness, understanding and wider acceptance. |
+
+![](assets/p176-f01.webp)
+![](assets/p176-f02.webp)
+
 ## Legislative Powers and Levers
 
 ### Legislative Powers and Levers
@@ -1607,12 +2343,6 @@ A key output from this recommendation, as detailed in the Implementation Plan (A
 
 ## Research and Policy Analysis
 
-### Research and Policy Analysis
-
-*Pages 69–69*
-
-This Strategy has been informed by a wide range of research, and evidence-based policy analysis. The primary sources are itemised below highlighting relevant findings.
-
 ### The Five Cities Demand Management Study
 
 *Pages 69–69*
@@ -1652,6 +2382,12 @@ This Strategy has been informed by the ITF Outlook, which encourages decision ma
 - ᴏ Combine pricing measures in a coherent manner and allocate funds to sustainable modes.
 
 ![Figure 13: The main problems associated with increasing urban traffic and congestion](assets/p070-f01.webp)
+
+### Research and Policy Analysis
+
+*Pages 69–69*
+
+This Strategy has been informed by a wide range of research, and evidence-based policy analysis. The primary sources are itemised below highlighting relevant findings.
 
 ### OECD Report
 
@@ -1812,29 +2548,6 @@ The research also suggested certain longer-term opportunities such as:
 
 ## Six Key Areas of Focus
 
-### Six Key Areas of Focus
-
-*Pages 78–78*
-
-![](assets/p078-f01.webp)
-
-As outlined in the Introduction and informed by the foregoing research in Chapter 8, the Steering Group identified a number of key areas that warranted particular focus – areas that were considered to have the most potential for impacting transport demand reduction, given their role in generating journeys (particularly where historic system design has been less than optimal).
-
-In summary, it is clear from the subgroups' examination of the research and case studies provided that there is already significant scope within existing
-
-policies and programmes to strengthen demand management as a focus. It is also clear that solutions here will need to be tailored to specific circumstances particularly at a Local Authority level and that experimentation and innovation will be a feature of demand management schemes in order to test their impact but also to gain support and demonstrate the benefits of related measures. There is also a clear message from the sub-groups deliberations that measures to address travel demand need to work alongside the rollout of supply side measures – and therefore the continued acceleration of the Sustainable Mobility Policy Action Plan is key to the success of this Strategy.
-
-Consequently, and as noted in Chapter 1, the National Steering Group established expert subgroups to focus on the following areas:
-
-- 1. Integrated Land Use and Transport Planning - to consider how a high-level national policy approach to demand management could support and inform the revision to the NPF and current policy approaches to compact growth of settlements.
-- 2. Optimal Use of Space to examine a range of measures for maximising the well-being of people and the utility of public space, particularly in urban centres.
-- 3. Fiscal Measures to consider the role of fiscal measures in encouraging a shift towards sustainable mobility journeys – and greater network optimisation - while ensuring the ongoing fiscal sustainability of the sector's contribution to the Exchequer.
-- 4. Generators of Demand (People) to consider demand generated by escort-to-education trips, including the role of the School Transport Scheme and Safe Routes to School Programme as well as other major generators of transport demand e.g., hospitals/health services, tourism, leisure/sport and large transport hubs like Dublin Airport.
-- 5. Generators of Demand (Freight) to consider demand generated by industrial zones, ports, retail parks and consignors, freight hubs and gateways as well as the construction industry.
-- 6. Captive Car Usage to consider the impacts on, and supports for, captive car usage in line with the principle of just transition.
-
-A summary of the outputs from each of the subgroups is set out as follows. These reflect 'point in time' considerations and can be reviewed in more detail in the associated reports that were prepared by each sub-group:
-
 ### Integrated Land-Use and Transport Planning
 
 *Pages 78–84*
@@ -1954,6 +2667,29 @@ urban environment. This prioritisation not only improves public health by encour
 availability and charging in urban centres (large towns and cities) in relation to on-street parking, commercial parking, retail parking, workplace parking etc., and the preparation of parking quantum guidelines to better inform behaviour and activities and to support the development of targeted measures aimed at demand reduction. More specifically, the potential undesirable impact and costs to society of expensive urban centre car parking and free peripheral car parking needs to be fully quantified.
 
 An inventory would be needed to gather data on how much of the space is being dedicated to parking for bicycles, micro-mobility etc. how the space dedicated to different modes compares and if that is consistent with climate and wellbeing goals. This would require cross-agency collaboration to identify an approach to the development of a national parking inventory, thus allowing for a better understanding of parking provision, and the development of targeted measures aimed at demand reduction. This workstream would be encompassed under the following recommendation:
+
+### Six Key Areas of Focus
+
+*Pages 78–78*
+
+![](assets/p078-f01.webp)
+
+As outlined in the Introduction and informed by the foregoing research in Chapter 8, the Steering Group identified a number of key areas that warranted particular focus – areas that were considered to have the most potential for impacting transport demand reduction, given their role in generating journeys (particularly where historic system design has been less than optimal).
+
+In summary, it is clear from the subgroups' examination of the research and case studies provided that there is already significant scope within existing
+
+policies and programmes to strengthen demand management as a focus. It is also clear that solutions here will need to be tailored to specific circumstances particularly at a Local Authority level and that experimentation and innovation will be a feature of demand management schemes in order to test their impact but also to gain support and demonstrate the benefits of related measures. There is also a clear message from the sub-groups deliberations that measures to address travel demand need to work alongside the rollout of supply side measures – and therefore the continued acceleration of the Sustainable Mobility Policy Action Plan is key to the success of this Strategy.
+
+Consequently, and as noted in Chapter 1, the National Steering Group established expert subgroups to focus on the following areas:
+
+- 1. Integrated Land Use and Transport Planning - to consider how a high-level national policy approach to demand management could support and inform the revision to the NPF and current policy approaches to compact growth of settlements.
+- 2. Optimal Use of Space to examine a range of measures for maximising the well-being of people and the utility of public space, particularly in urban centres.
+- 3. Fiscal Measures to consider the role of fiscal measures in encouraging a shift towards sustainable mobility journeys – and greater network optimisation - while ensuring the ongoing fiscal sustainability of the sector's contribution to the Exchequer.
+- 4. Generators of Demand (People) to consider demand generated by escort-to-education trips, including the role of the School Transport Scheme and Safe Routes to School Programme as well as other major generators of transport demand e.g., hospitals/health services, tourism, leisure/sport and large transport hubs like Dublin Airport.
+- 5. Generators of Demand (Freight) to consider demand generated by industrial zones, ports, retail parks and consignors, freight hubs and gateways as well as the construction industry.
+- 6. Captive Car Usage to consider the impacts on, and supports for, captive car usage in line with the principle of just transition.
+
+A summary of the outputs from each of the subgroups is set out as follows. These reflect 'point in time' considerations and can be reviewed in more detail in the associated reports that were prepared by each sub-group:
 
 ### Optimal Use of Space
 
@@ -3256,739 +3992,3 @@ More broadly, it should be noted that CAP23 also introduces more detailed modal 
 The Strategy will also be reviewed, and recalibrated as necessary, to maximise its effect after three years following publication.
 
 ![](assets/p139-f01.webp)
-
-## Appendix 1 Case Studies
-
-### Sligo County Council:
-
-*Pages 140–146*
-
-The pilot sought to understand if a shared e-bike scheme could encourage the desired modal shift from private car usage towards sustainable transport within Sligo. Since its introduction, over 194,844 trips have been taken on the e-bikes, travelling over 371,534 kms (as of May 2025). The average journey is 9 minutes and covers a journey of 2km. The high uptake and usage following the pilot demonstrated the success of the scheme and helped to justify the case for an active travel corridor connecting Carraroe, Sligo Town and Atlantic Technological University which is currently being developed.
-
-#### **1.** **Sligo County Council:** Active Travel
-
-Sligo County Council established a partnership with mobility companies, to provide a new active travel offering to its citizens and tourists with minimal cost to the local authority. Through this partnership, Sligo gained access to data to support future decision making on further provision of active travel infrastructure.
-
-![Figure 18: Bike and e-bike rental schemes in Ireland as of 2023](assets/p140-f01.webp)
-
-###### **Lessons Learned**
-
-###### **Background**
-
-Cork City Council pedestrianised the streets of Cork City centre temporarily in the summer of 2020 as part of 'Reimagining Cork City' programme. In January 2021, the seventeen streets in Cork City centre were permanently pedestrianised.
-
-Utilising a pilot approach is an effective tool for delivering impact in a short timeframe and can be easily replicated through the continuation and broadening of current schemes. Additionally, shared mobility including e-bikes, scooters or on-demand shared transport offer the benefits of geocoding and GPS tracking to collect detailed trip data. This is helpful to understand where travel demand exists and can be used to support the justification of more sustainable infrastructure, as seen with the planned active travel corridor connection between Sligo Town and ATU.
-
-Initially, the scheme was established in response to the Covid-19 pandemic and the need for accessible public space – reallocating road space so that pedestrians could move about at a safe distance from each other. Good air quality is an important long-term objective for Cork City Council. The pedestrianisation initiative not only supports public health, but also creates a liveable and people-friendly city. Cork also hosted its first car-free day on September 23rd, 2023, in the city centre as part of a pilot initiative. The car-free area stretched from Grattan Street in the west of the city centre as far as the Custom House building in the east of the centre, a total of 1.7km by car.
-
-#### **2.** **Cork City Council:** Pedestrianisation and Carfree Initiatives
-
-Cork City Council reallocated road space to active travel and pedestrians across the city centre, utilising a variety of funding streams. These pilots allowed Cork City to establish an evidence base (e.g. measured improvements in air quality) and to take on board learnings in order to better refine future iterations of these initiatives.
-
-###### **Measure Impact**
-
-Both initiatives provided the public with the opportunity to reimagine a different reality for the city centre and to understand how the absence of cars on the pedestrianised streets could improve the day-to-day experience of residents and
-
-![Figure 19: Map of cork city pedestrianised streets](assets/p141-f01.webp)
-
-Blackrock. The combination of these projects entitled Living Streets is in essence a 10-minute town model. A key part of the Living Streets case study is the 4.5km coastal mobility route (CMR), which links five villages along the South Dublin coast between Blackrock to Sandycove.
-
-visitors alike. As part of the car free day pilot, air quality impacts were analysed via air-node sensors installed at appropriate locations. The sensors measure nitrogen oxide (NO2), which is strongly associated with traffic-related emissions. At midday on 23 September 2023, the car-free day pilot commenced, and within 10 minutes, there was a recorded reduction in NO2 of 50%. Over the next 50 minutes, the sensors recorded further reductions in NO2 until 3pm. From 3pm, the levels of NO2 steadily rose, before returning to typical pre-car free day levels by 5pm.
-
-###### **Measure Impact**
-
-DLRCC worked with Technological University Dublin (TUD) to develop an evaluation framework to define what data needs to be collected for monitoring and analysis. The independent evaluation of the CMR by TUD found that the route demonstrated positive impacts both in terms of mobility and from a socio-economic perspective. It is the highest performing cycle route in the DLR area, with bike trips increasing through the provision of quality cycle infrastructure. In terms of business and economic impact, businesses interviewed along the CMR were largely positive regarding its economic impact and accepted or supported its ongoing presence. Several businesses noted an increase in footfall.
-
-##### **Recommendations and Lessons** **Learned**
-
-These initiatives are replicable across all scales and settlement types but there is a need for monitoring expertise. By collaborating with institutions such as universities, there is the possibility to access equipment, skills and resources which may not otherwise be available in the local authority. Vehicle restrictions on some streets can lead to more air pollution on other streets, where the air flow is less. Using low-cost sensors for street scale monitoring can provide enhanced data.
-
-The Blackrock main street redesign also had significant stakeholder support with 84% and 72% of surveyed residents and businesses, respectively, confirming the new layout is a good addition.
-
-###### **Lessons Learned**
-
-#### **3.** **Dun Laoghaire-Rathdown** **County Council:** Public Realm and Coastal Mobility Route
-
-A lesson learnt from implementing the schemes in Blackrock and Dun Laoghaire is the need to use tactical urbanism or pilots to illustrate the benefits of a scheme. It is important to use language that highlights the benefits to the community – focus on improving the streets and green spaces. Regular engagement helps to bring people along on the journey, furthering support. Having strong input and buy-in from resident or business community is important and valuable to success.
-
-###### **Background**
-
-DLRCC introduced initiatives including segregated cycleways, public realm design, and reconfigured vehicle circulation to support pedestrians and cyclists in the area Dun Laoghaire as well as
-
-Engaging with a single representative body (e.g. a chamber of commerce) can be useful, while seeking broader inputs. One recommendation is to manage the narrative of the scheme, in terms of highlighting the long-term success and positive qualities that the scheme brings. Telling the story well creates buy-in.
-
-Dun-Laoghaire Rathdown County Council (DLRCC) has taken a multi-disciplinary approach to public realm improvements and the enhancement of active travel infrastructure, drawing on expertise across communications and accessibility to complement technical excellence. By prioritising engagement and leveraging realised success in other areas, they were able to secure buy-in and build public support across the Blackrock and Dun Laoghaire areas.
-
-A multi-disciplinary team that can work without silos and understands the project is efficient in implementing the scheme. Ensuring universal design and engaging with disability or community groups on co-design of the scheme is crucial to ensure accessibility and inclusion.
-
-#### **4.** **Dublin City Council I:** Parking Regulations
-
-When existing schools apply for alterations and extensions, DCC seeks removal or reduction in car parking on site, the provision of cycle and scooter parking and the preparation of a School Travel Plan.
-
-Dublin City Council utilises carparking policy as a tool to deliver modal shift and behavioural change in urban areas. In addition, Dublin City is actively innovating to support the optimisation of freight, introducing freight consolidation, last-mile green delivery and innovative technologies in the movement of goods in the city.
-
-In recognition of hospitals as large employment centres with some in Dublin having thousands of staff, DCC has been working proactively to make hospital campuses more sustainable. Since the mid-2000s DCC has required hospitals to undertake car parking and staff travel surveys. DCC has worked with hospitals to develop sustainable mobility strategies for the hospital campuses with restriction of car parking and proactive car parking management central to the approach.
-
-###### **Background**
-
-Over the last two decades, Dublin City Council has embedded sustainable car parking policies in the city development plans with a particular emphasis on car parking as a mechanism to reduce congestion and encourage modal shifts. Limiting car parking at destination has been policy for Dublin City Council since the early 2000s, and this was strengthened by the 2005-2011 Dublin City Development Plan, which brought in maximum, accessibility-based car parking standards based on three zones across the city. DCC has been working to remove free on-street carparking over the past two decades and on-street Pay and Display schemes have been implemented in efforts to reduce long term on-street commuter parking in favour of short-term parking. Car clubs have also been a new feature of shared mobility over the last decade to address changes to car parking at destination. Regarding residential car parking, maximum accessibility-based standards are also applicable to residential developments. DCC has developed an integrated approach to mobility planning for new residential developments in collaboration with the developers of the sites41. For each site, an integrated mobility strategy is developed.
-
-###### **Measure Impact**
-
-The implementation of all these policies results in minimal car parking at destination, maximum accessibility-based standards at origin and the introduction of sophisticated travel and mobility planning in schools, businesses and hospitals. In the case of business use, the policies have been effective mechanisms for behavioural change.
-
-#### **Dublin City Council II:** Kerbside Management Pilot
-
-###### **Background**
-
-Kerbside management refers to the planning, organisation and regulation of activities that take place at the edge of the roadways, specifically the areas adjacent to the kerb. The kerbside plays a crucial role in urban transportation as it provides space for various activities, including parking, loading and unloading, public transit stops, pedestrian facilities and cycling infrastructure.
-
-With the growth in technology and new modes of transport, it has become increasingly important to manage competing demands on the kerbside in order to create an urban space where communities can thrive.
-
-DCC works proactively with the Department of Education and Youth to develop sustainable mobility strategies for the new schools. New schools have been developed as car-free with only limited accessible car parking spaces. This approach is supported by the provision of highquality cycle and scooter parking provision, maximisation of permeability to the schools, improvements to the surrounding environs and the preparation of School Travel Plans.
-
-###### **Measure Impact**
-
-Led by Smart Dublin, two kerbside management platforms were trial and tested with different teams in Dublin City Council. Different data
-
-sets that were either surveyed or pulled from open data sets and made available on the digital platform. The pilot captured more than 15 unique kerb regulations with 4000+ data points for 60+ kerb kilometres.
-
-#### **Dublin City Council III:** Micro Consolidation Centres (Eco Hubs)
-
-###### **Background**
-
-#### **Recommendations and Lessons** **Learned**
-
-A Micro Consolidation Centre refers to a strategically positioned logistics facility situated within the boundaries of the urban area, specifically focusing on Dublin City Centre. This hub serves a defined geographical scope and facilitates a transition to low-emission vehicles or alternative modes of transportation, such as walking and cargo bikes, for the final phase of product deliveries.
-
-Keeping the kerbside maps up-to date posed as a real challenge for the pilot. Smart Dublin realised that the data could be kept updated in two ways (1) the City Council teams update the maps whenever any changes were made on the streets. This would require major process changes and would not be viable for a small pilot project; (2) A third party would be required to resurvey the area, under contract, on a quarterly basis using either LiDAR or mobile mapping.
-
-The Dublin City Development Plan sets out policies and objectives to guide how and where development will take place in the city over the lifetime of the Plan. Under the plan for 2022- 2028, Dublin City Council commit to achieving a significant reduction in the number of motorised delivery vehicles in the city through supporting and promoting the use of the 'last-mile' delivery and the development of sustainable deliveries eco hubs and distribution centres.
-
-It is also important for the local authorities to use common data standards to advance their kerb management journey. Smart Dublin, which is part of the Open Mobility Foundation (OMF), is also exploring Curb Data Specifications (CDS). CDS is developed as an open standard by a public Curb Management Working Group that began work in 2020 and includes 160+ leaders of major US cities, transit systems, global automotive and delivery enterprises, and technology startups.
-
-![Figure 20: Kerbside management tool](assets/p144-f01.webp)
-![](assets/p145-f01.webp)
-
-###### **Measure Impact**
-
-Dublin City Council published an Eco Hub Bye Law in 2018 under which a Sustainable Deliveries Eco Hub Operator (Delivery and/or Logistics Companies) can apply to the Council for a Licence to operate an on-street Sustainable Deliveries Eco Hub prior to commencing operation.
-
-UPS (United Postal Services) is operating eco hubs successfully at two locations and through these hubs UPS has eliminated the use of five diesel delivery vehicles in the city centre, easing congestion and reducing CO2 emissions by up to 45% in 2020 .
-
-#### **Recommendations and Lessons** **Learned**
-
-Public space in Dublin is ever-changing and this can make it difficult for local authorities to accommodate the demand of public space to host the eco hub. Hence, Dublin City Council is now seeking solutions to facilitate the sustainable deliveries of eco hubs and distribution centres in off-street locations in Dublin City by working closely with the delivery companies and infrastructure providers.
-
-![](assets/p145-f02.webp)
-
-The WPL charge started at £288 per annum per liable car parking space and was increased each year by inflation along with a three-year accelerator. The cost per space for the 2023/24 period is £522. Nottingham City Council included certain exemptions and discounts in the Scheme.
-
-### Appendix 1 Case Studies
-
-*Pages 139–140*
-
-An essential element of the Strategy is recognising existing and ongoing success, which can be harnessed to deliver impact. While the concept of demand management may be in its infancy in Ireland, there are many national and international examples of successful implementation in this area – examples that could be leveraged by other local authorities and agencies to achieve the objectives set out in this Strategy. The following represents a sample summary of case studies that were gathered to inform this Strategy and published as part of the public consultation process in 2024. As well as a case studies compendium, the subgroup reports featured many relevant examples of learnings from practice40.
-
-##### **Background**
-
-In 2023, as part of the Pathfinder Programme, Sligo partnered with Bolt to extend their shared e-bike scheme. Part of the motivation for this project was to make Sligo a "3km Cycle Friendly Town". The Bolt e-Bike pilot had initially begun in July 2022. Initially intended as a 6-month pilot, it was extended for 12 months due to its popularity and success. The trial scheme included 40 designated bike parking areas around Sligo Town, with 80 bikes. The trial was successful, and has now been further extended, with additional charging stations, and more than 10,216 unique users recorded as of May 2025.
-
-##### **Measure Impact**
-
-#### **National Case Studies**
-
-### International Case Studies
-
-*Pages 146–153*
-
-#### **Nottingham, UK:** Workplace Parking Levy
-
-###### **Measure Impact**
-
-Nottingham, UK, addressed carparking through the introduction of a workplace parking levy in 2011 which currently operates at 100% compliance. A lengthy process for the city, it took four years to get from business case to implementation. Nottingham prioritised public and industry engagement throughout the planning and development process and continued this through to implementation, providing access to supports for businesses in travel and transport planning.
-
-As the Nottingham WPL was introduced as part of a wider strategy to reduce car use, the impact of the WPL in isolation cannot be identified. However, the impacts of the wider strategy have been monitored and reported, from which the likely impacts of the WPL can be discerned, for example:
-
-- ᴏ Liable parking space numbers reduced by 25% initially and then levelled out.
-- ᴏ 80% of employers now pass the levy charge onto employees – covering just over half of the liable spaces.
-- ᴏ The public transport improvements paid for by the levy create better alternatives to the car. Around 40% of workplaces are served by the tram and 55,000 employees use it to commute to work.
-- ᴏ Traffic has declined by 9% since 2004.
-- ᴏ Reducing car parking demand leads to redevelopment potential on brownfield sites, which reduces demand on greenfield sites which are normally more difficult to serve by sustainable modes. This has been very important for some large employers such as the two universities.
-- ᴏ The number of employers with travel plans has doubled since 2012 – one third of larger employers now have travel plans.
-
-![](assets/p146-f01.webp)
-
-##### **Background**
-
-Nottingham introduced a Workplace Parking Levy (WPL) in the city in 2011. WPL is a charge on the occupier of premises (typically the employer) for the number of parking spaces they provide that are used by employees, business customers, business visitors, and anyone parking in the course of their business or education (including students). A WPL is a pricing mechanism intended to help directly manage car demand and generate revenue streams that are often ringfenced to be invested in local sustainable transport. There is an incentive for employers who are subject to the levy to reduce the number of parking spaces they provide.
-
-There is no evidence of any significant negative economic impact in Nottingham. WPL has raised almost £90 million in 10 years.
-
-Multiple benefits are associated with WPL, including reduction in car trips and the associated air pollution, carbon emissions and traffic. These charges applied can generate funds that can be invested in sustainable transport and lower demand for car spaces providing opportunities for alternative land uses. Indirectly, a WPL can help manage the wider impacts of traffic on communities and the environment, such as air pollution and poor land utilisation.
-
-#### **Recommendations and Lessons** **Learned**
-
-There are several takeaways regarding the Nottingham Workplace Parking Levy, including:
-
-ᴏ Parking levies are best applied in areas that are well suited to public transport investment or are already served by public transport, thereby offering an alternative.
-
-ᴏ Timeline for introduction can be lengthy with a need to allow for constructive consultation. It is important to clearly identify the allocation of funds raised by the WPL, and ideally use the monies raised to invest in sustainable transport as an alternative to the car.
-
-design and the ability to grow active travel mode share while supporting economic development. Amsterdam also runs two on-demand transport services in AMLflex and Mokumflex and takes an economic approach to the allocation of urban space. Public space is described as holding more economic value than ever before. Streets, squares and parks are not only a location requirement for residents and companies, but also a production environment.
-
-#### **Amsterdam**
-
-Amsterdam's car and bicycle parking development standards encourage residents to own more bikes than cars, while their approach to the design of public spaces makes it simple and affordable to create high quality public spaces.
-
-Amsterdam, the Netherlands has standardised and simplified the planning processes in urban areas to provide a transport system that prioritises sustainable modes. Sustainable mobility (via active travel and on-demand public transport) is seen as the preferred option to users due to the transparency of planning processes and the prioritisation of craftmanship, innovation and user experience across design and implementation.
-
-Parking standards in Amsterdam are divided into three zones:
-
-- ᴏ "A localities" (purple), have very good public transport accessibility and easy access to intercity train stations, so the municipality only prescribes a maximum parking standard.
-- ᴏ "B localities" (grey), have good public transport, but are further away from intercity stations. In these locations, the municipality applies both minimum and maximum parking standards.
-
-##### **Background**
-
-The Amsterdam metropolitan area offers a lot of lessons learned to Ireland with regards to urban
-
-![Figure 23: Zonal mapping of Amsterdam car parking standards](assets/p147-f01.webp)
-![Figure 24: Zonal mapping of Amsterdam bicycle parking standards](assets/p148-f01.webp)
-
-ᴏ "C localities" (orange), are more rural areas that don't have good public transport options. Parking numbers in these areas are more customised – the municipality may require that parking is provided on private property, but parking on the street may also be allowed.
-
-#### **Lessons Learned**
-
-The standardisation and simplification of urban design processes can improve the speed and quality of completed street redesigns. Framing sustainable transport and urban space developments from an economic perspective, attracting investment and young knowledge workers and encouraging retail and hospitality spending makes it easy to get stakeholders on board with changes to the status quo.
-
-Bicycle parking standards similarly vary by area of the city, with Zones 1, 2, and 3. Bicycle parking is always provided as a minimum standard. For residential developments, individual bike storage facilities are the preferred parking method, but communal storage facilities are permissible. In practice, this typically means that individual storage is most logical for low-rise housing, while collective storage is most logical for multi-storey housing. All of these standards are higher than car parking standards, encouraging households to own multiple bikes, but not multiple cars.
-
-Amsterdam's parking standards that encourage residents to own more bikes than cars and require developers to support the municipality's reduction of on-street car parking is a cost-effective way to reduce car usage and improve the quality of the public realm. These standards cost very little for the municipality to enforce, while allowing them to completely transform streetscapes without removing the net amount of parking in the city.
-
-###### **Measure Impact**
-
-On-demand transport may have its place in the more rural and peri-urban areas of Ireland, and the possibility of partnering with private operators may make this form of transport a cost-effective way of bringing public transport to areas where traditional public transport is infeasible.
-
-Car vehicle-kilometres travelled has largely stayed the same since 1990, despite its population growing approximately 25%. This would indicate that growth is being facilitated by public transport and active travel, rather than by private car.
-
-#### **Copenhagen** Metro and Cycle Superhighway
-
-The Copenhagen Metro is a light rapid transit system throughout the three municipalities of Copenhagen, Frederiksberg and Tarnby. The system operates 24/7 and is a world leading public transportation system. The metro system is served by a network of driverless trains and does not operate on a timetable but rather has fixed intervals (between 2-4 minutes) depending on the time of the day.
-
-Copenhagen has rolled out ambitious and extensive public transport and active travel projects in an effort to promote modal shift and reduce car usage in the city. The delivery, and extension of, the Copenhagen Metro and the development of cycle superhighways can act as two examples of how large projects can influence travel patterns.
-
-The cycle superhighways in Copenhagen are a coherent network of cycle highways across the capital region, where the needs of cyclists are given the highest priority in the road hierarchy. A cycle superhighway is defined by its location and physical qualities. The highways connect work, study, and residential areas as well as public transportation hubs making it easy to combine a commute with public transport. The superhighway network ensures a safe, smooth ride with fewer stops and increased safety with the aim to increase the number of commuters who bike 5-30km daily.
-
-###### **Background**
-
-The expansion of the metro network and the development of cycle superhighways in Copenhagen have resulted in a significant shift from car use in the city, while encouraging a transport network which is sustainable, fast and safe for all ages, persons and abilities.
-
-![Figure 25: Copenhagen metro line network map](assets/p149-f01.webp)
-
-###### **Lessons Learned**
-
-###### **Measure Impact**
-
-Overall annual ridership of the metro system grew significantly between 2010 to 2019, from 52.5 million to 78.9 million. The expansion of the network, along with the existing network lines, has resulted in approximately 85% of citizens in Copenhagen having access to a metro or train station within 600 meters from their home, as well as being a part of the 75% of total resident journeys covered by foot, bicycle or public transport modes.
-
-The use of public/private financing structures to develop a highly efficient and highly used metro network in the capital, which is possible through the re-development and renewal of urban areas and land, could be an avenue to support the heavy investment and financing required for transportation developments.
-
-The development of cycle superhighways, combining new and existing cycle pathway infrastructure, could also work in the context of Ireland's cities and their surrounding commuter belts. Through the improvement to existing cycling networks, there will be a reduction in travel disruptions caused by the provision of new routes.
-
-After the development of the first 8 cycle superhighways in 2019, the following outcomes were found:
-
-- ᴏ 23% increase in number of cyclists when route is upgraded to a cycle superhighway.
-- ᴏ 14% of the increase in cyclists are from new cyclists that previously travelled by car.
-
-Overall, across both projects, establishing clear frameworks, collaborations and partnerships were crucial for the successful implementation. User buy-in is equally important. Finally, the various forms of public and active travel modes in the city are well integrated to each other. Across the metro line, there are many stations which are shared by other s-train services in the city and are all well connected to bus routes and stops. Most stations on the network are fitted with bike racks, and bikes can be brought onto the Metro. The cross integration across the different transport offerings is something Ireland could seek to incorporate in their own travel network, to make the utilisation of multiple forms of public and active travel modes for users easier, and more accessible.
-
-In terms of environmental benefits, the development of the 45 superhighways are projected to result in annual reductions of 1,500 tonnes of CO2 emissions per year, as well as leading to an avoidance of 2,500 kg of NOx emissions per year.
-
-Outside of emissions reduction, wider benefits include reductions in hours spent in traffic, reductions in commute times, reductions in car journeys, reductions in public cost spend due to a reduction in sick days taken due to the wider health benefits of cycling and economic benefits resulting from reduced congestion.
-
-![Figure 26: Financing model for metro expansion](assets/p150-f01.webp)
-
-#### **New Zealand** Road User Charging
-
-Road user charging apples to both heavy duty vehicles (HDVs) and light duty vehicles (LDVs) in NZ. Under the current system, operators of all vehicles that do not use a fuel that is charged Fuel Excise Duty (FED) are subject to paying road user charges (note Petrol vehicles pay FED). Therefore, diesel vehicles and most recently LDV Electric Vehicles (EVs) pay road user charges. Currently, road user charges for LDVs are NZ $76 per 1000 Km prepaid licence for a vehicle <3500 kg (€0.043 cents/km). NZ petrol excise duty is currently charged at $0.70 per litre43 (approx. €0.043). The cost of road user charging for HDVs is greater (from €82 - €1,087 per 1,000 km) and varies depending on vehicle type and weight)44.
-
-New Zealand has long been a pioneer of road user charging (RUC). Introduced in 1978, RUC in New Zealand is mature and the ringfenced revenue is used to maintain the country's extensive road network and to fund the New Zealand Transport Program (NZTP).
-
-###### **Background**
-
-New Zealand (NZ) is one of the pioneers in road user charging having first introduced it in 197842. From its introduction which was initially driven by a need to generate revenue to fund road maintenance, the NZ road user charging system is now also a funding source for the land transport system. Its core concept is a road user charging approach based on vehicle's distance travelled (i.e. it does not vary by time and location) and contribution of these funds to transport investment, operations and maintenance.
-
-NZ provides a number of key considerations and potential lessons learnt for other jurisdictions, such as Ireland, considering the implementation of a road user charging system.
-
-###### **Measure Impact**
-
-The NZ road user charging system generates a significant revenue stream ($NZD 2 billion, equivalent to €1.1 billion, in the 2020/21 financial year). This revenue supports (and is ringfenced for) investment in road maintenance,
-
-![](assets/p151-f01.webp)
-
-42 First introduced via the Road User Charges Act ("RUC Act"), 1977
-
-43 Road user charges: light vehicles (Factsheet 38) | Waka Kotahi NZ Transport Agency (nzta.govt.nz), Rates of petrol excise duty and road user charges | Ministry of Transport
-
-44 RUC rates and transaction fees | Waka Kotahi NZ Transport Agency (nzta.govt.nz)
-
-subsidies in public transport, enforcement, and road safety. The NZ Road user charging system materially contributes to the funding for broader National Land Transport Program (NLTP) objectives including transport infrastructure investment, maintenance and road safety.
-
-- alternative road user charging approaches such as tolling which generally costs considerably more.
-- ᴏ Enforcement: The 'honour system' supported by odometer readings and ad hoc Police checks is a simple and low-cost form of enforcement.
-
-Furthermore, under the current system vehicles are charged according to their overall use of the road network and the associated costs they impose, this system has gained general public acceptance in terms of equity, and has now been in operation for almost 50 years.
-
-###### **Lessons Learned**
-
-Case studies such as this one are important for Ireland to consider in the context of electrification and the implementation of other transport policies. Key lessons learned from the NZ case study include:
-
-- ᴏ Equity: The ability to accurately allocate charges based on road usage and to reduce road user charging for exempt vehicles/users which are subject to FED promotes equity and fairness, ensuring that those who use the roads more contribute proportionally
-- ᴏ EV Transition: NZ provides an example of a climate action focussed jurisdiction which is implementing road user charging on alternative fuelled vehicles including LDV EVs (introduced 1st April 2024/brought forward from initial date of 2030) and HDV EVs (31 December 2025) whilst continuing to endeavour to encourage the EV transition.
-- ᴏ Public Awareness: The importance of effective communication, engagement and consultation with key stakeholders can help in fostering public acceptance, enhancing its effectiveness and legitimacy.
-- ᴏ Sustainable Funding: Transparent mechanisms for reporting on and allocating revenues associated with road user charging can enable the public to appreciate how transport infrastructure/ services are funded, benefiting all road users.
-- ᴏ Economically efficient collection system:
-
-The operational cost of road user charging in NZ represents c. 1% of the total road user charging revenue which compares very favourably to the operational cost of
-
-![](assets/p153-f01.webp)
-
-## Appendix 2 Ensuring a Just Transition through Investment
-
-### Appendix 2 Ensuring a Just Transition through Investment
-
-*Pages 153–160*
-
-**Appendix 2**  **Ensuring a Just Transition**  **through Investment**
-
-#### **Keeping public transport** **affordable**
-
-Just transition is a core principle of this Strategy and will guide the implementation of the recommendations outlined in Appendix 3. More broadly, the Just Transition Framework is guiding the Department of Transport's approach to implementing climate action policies, ensuring that investment is targeted to support people as the economy decarbonises.
-
-- ᴏ Approximately 1.6m (or 30% of the population) adults and children in Ireland can travel for free on PSO services, as well as on certain commercial bus services under the Free Travel Scheme
-- ᴏ An additional 1m people between the age of 9 and 25 benefit from significantly reduced fares, with those between 19 and 25 receiving a 50% discount with the Young Adult Card
-- ᴏ There is also no charge for people aged 16+ who travel as companions with persons over 70 years of age
-- ᴏ Therefore, circa 50% of the population have access to free travel or significantly reduced fares, while fares for the remainder of the population are also heavily subsidised
-
-While Just Transition primarily refers to an equitable transition for those people whose jobs/ employment are directly impacted by the green transition, it also encompasses wider equity, justice and wellbeing considerations as well as the 'leave no-one behind' principle, which is enshrined under the United Nation's Sustainable Development Goals (SDGs). By making sustainable forms of transport more affordable and accessible, workers can be shielded from the impacts of decarbonisation in terms of cost and provided with greater opportunities for engaging in and taking up roles/jobs in the low-carbon economy of the future.
-
-Key initiatives to reduce or eliminate fares have been put in place in recent years, including the introduction of the 90-minute fare, and the launch of the Young Adult Card. In 2025, free public transport was extended for children to include those aged 5 to 8 years. Free travel for all children under-five on subsidised public transport services was introduced in 2017.
-
-Just Transition principles are also aligned to efforts to protect those who are transport poor, or those vulnerable groups or micro-enterprises who are most at risk of transport poverty and/ or the impact of rising fossil fuel prices as Ireland and Europe decarbonises. For this reason, it is recognised that Just Transition in transport can be best achieved by (1) keeping public transport affordable and (2) providing better infrastructure and services to more people and enterprises.
-
-Taken alongside more longstanding initiatives such as the Department of Social Protection's Free Travel Scheme for older and disabled people, these measures ensure that approximately 1.6 million people in Ireland can travel for free on PSO services and some commercial bus services. In September 2025, a new Free Travel Companion scheme was launched, meaning anyone over 16 years of age can travel for free when acting as a companion for persons aged 70 or over.
-
-Following a revision of Ireland's National Development Plan, as part of a commitment under the Programme for Government 2025, over €24 billion has been pledged for transport infrastructure over the period 2026-2030. In 2026, and to support the above objectives, the Department of Transport has been allocated more than €4.7 billion to progress the continued roll-out of active travel and public transport infrastructure as well as the continuation of enhanced Public Service Obligation (PSO) and Local Link services. The implementation of recommendations under the Moving Together strategy is heavily reliant on the concurrent delivery of feasible and affordable alternatives to the private car – and an environment that makes it easier for people to choose healthier, more efficient and less polluting journeys.
-
-In addition to the foregoing, more than one million young people benefit from significantly reduced fares (those aged 9 to 25) while PSO fares for the remainder of the population are also heavily subsidised, by up to 64% on the cost per passenger (in 2023), through the Exchequer. The cost of using public transport can also be substantively reduced for employees through the Taxsaver Commuter Ticket Scheme.
-
-Collectively, these initiatives serve to make sustainable transport a more affordable option for the whole population, but particularly families, young people and those most vulnerable to fossil fuel increases. Average fares on all PSO transport services per passenger in Ireland remain low in comparison to other countries and are in line with the commitment in the Programme for Government to keeping fares low and affordable, while acknowledging the need to develop a sustainable funding model for PSO services into the future.
-
-#### **Providing better infrastructure** **and services to more people**
-
-The 2025 Programme for Government commits to streamlining the delivery of major transport projects, from planning to execution and to providing extra funding for the improvement of transport networks countrywide to promote increased business investment in the economy and the supply of new housing. It also places a focus on linking new housing developments to public transport and schools through Transport Oriented Development, ensuring easy access for residents and visitors. Moreover, it commits to developing a new Sustainable Mobility Action Plan which promotes sustainable modes and transportoriented development to address congestion, improve air quality and reduce noise, and enhance attractiveness and accessibility of cities, neighbourhoods and town centres. The work to develop this Plan is underway and will underpin the following:
-
-As well as keeping public transport more affordable, schemes like the Cycle to Work Scheme make it more affordable for employees to purchase bikes, e-bikes and cargo bikes, thus providing another avenue for offsetting the impacts of rising fossil fuel prices. Other, more targeted measures are also being trialled. For example, the Department of Transport, in conjunction with the Department of Rural and Community Development and the Gaeltacht, have introduced a pilot initiative (2022-2025) via Pobal's Community Services Programme to provide high quality up-cycled bicycles and e-bikes to those on low incomes and/or are marginalised/ disadvantaged. Just Transition is at the heart of these schemes.
-
-#### **Addressing Public Transport** **Gaps in Rural Ireland**
-
-A key aspect of Just Transition is addressing challenges specific to rural areas. Rural Recognition, along with Just Transition, are among the key principles shaping this Strategy. It is well recognised that non-urban areas in Ireland experience hotspots of forced car ownership and transport disadvantage, including high levels of transport poverty. Under Ireland's National Sustainable Mobility Policy, an enhanced rural transport network is being implemented through the 5-year Connecting Ireland Rural Mobility Plan. To date, 185 new and enhanced services have been introduced since the Plan was launched in 2022. New connections have been made to 240 towns and villages, 41 colleges, 61 hospitals and 71 new connections to onward rail services.
-
-#### **Ensuring equity of access to** **Primary and Post-Primary** **Education**
-
-As outlined in Chapter 5 of this Strategy, the School Transport Scheme is transporting over 181,000 children in 2026. This Scheme supports those households most at risk of transport poverty and ensures equity of access to education through the provision of low-cost school transport services i.e. annual fees for the service are currently €50 for primary students, €75 for post-primary students and €125 for a family ticket (for the 2025-2026 school year). There are no fees for children with special needs who avail of services under the Scheme. It is anticipated that access to the Scheme will be expanded in the coming years so that an additional 90,000 pupils can be carried by 2030 when compared with 2024. This will be facilitated through pilots that integrate school transport services with general public transport services as well as expanded eligibility criterion under the Scheme.
-
-Funding for Rural Transport has seen a five-fold increase over the last decade, with commensurate increases in passenger numbers, rising from 1.76m in 2015 to 6.97m in 2025. The Programme for Government 2025 commits to increasing Local Link services in rural areas to better connect villages, towns, and cities, and continuing the rollout of Connecting Ireland Rural Mobility Plan and investment in new town bus services.
-
-platforms to boost the rail network's resilience and capacity. Funding is provided to support the full delivery of these projects by 2030.
-
-#### **Continuous Investment in Public** **Transport Infrastructure**
-
-IIreland is committed to the delivery of major public transport projects. That commitment is evidenced by last year's review of the National Development Plan, which allocates approximately €10.1 billion for public transport infrastructure investment from 2026 to 2030, with a further €2 billion from the Infrastructure, Climate and Nature Fund specifically to start construction on MetroLink. This €12.1 billion investment marks a major increase in public transport capital funding, more than double the level seen in the previous five years.
-
-The Strategy also identifies Major Projects to be progressed for the longer-run, involving intercity electrification and significant capacity upgrades on the rail network. Included among these Major Projects is the reinstatement of the Western Rail Corridor between Claremorris and Athenry, and funding is provided in the Sectoral Plan to advance this project into construction.
-
-With their flexibility and adaptability, buses are the foundation of our public transport systems, and BusConnects is the programme to improve bus services in our cities. To date, BusConnects Dublin has made the most progress, with all 12 Core Bus Corridor schemes approved by An Coimisiún Pleanála. The Liffey Valley to the City Centre scheme is the first to enter construction, to be shortly followed by Ballymun / Finglas to the City Centre in the second half of 2026. BusConnects in the other cities is at various stages of advancement, and the National Development Plan is to support construction on new Sustainable Transport Corridors in Cork (subject to planning) and Galway. This will significantly improve the infrastructure available to support the continued investment in bus services, supported through the PSO programme.
-
-In addition to the Government's support for MetroLink through the provision of funding, the project has also seen other positive developments, such as the granting of the Railway Order. With planning permission and funding secured, significant momentum has been gained, with procurement commencing in 2026 and construction earmarked to start by the end of 2027.
-
-Investment in the Sectoral Plan provides funding to advance the DART+ Programme into construction, starting with DART+ West to enter construction from 2027, which will act as a key enabler for the rest of the Programme.
-
-#### **Improving Accessibility of** **Services and Sustainable Options**
-
-In Cork, Phase 1 the Cork Area Commuter Rail Programme, which consists of a signalling upgrade, construction of a through-platform at Kent Station, which opened in April 2025, and double-tracking from Glounthaune to Midleton, will be completed in 2026. The Sectoral Plan provides funding to commence Phase 2 starting with new train stations at Blackpool and Dunkettle and initial electrification works and depot construction.
-
-![Accessible Local Link Services](assets/p156-f01.webp)
-
-Accessibility and inclusion are central to the principle of Just Transition. In addition to making new transport infrastructure accessible from the design stage, Ireland's Public Transport Accessibility Retrofit Programme is making
-
-The Rail Project Prioritisation Strategy, which was prepared with the assistance of the European Investment Bank, the Department of Infrastructure in Northern Ireland, the NTA and rail agencies across the island, was published in December 2025. This outlines how to best sequence and optimise the recommendations of the All-Island Strategic Rail Review which was launched in July 2024.
-
-legacy infrastructure and facilities accessible for everyone, including disabled people and older people, in line with SDG Target 11.2 and the UN Convention on the Rights of Persons with Disabilities. The Programme consists of subprogrammes, including in rural and regional areas, to upgrade accessibility at bus and train stations, increase the number of wheelchair accessible taxis and provide supports to enable disabled people
-
-The Strategy specifies short-term rail infrastructure investments, referred to as Early Interventions, to be delivered in the coming years, including a series of new track passing loops and
-
-#### **Expanding the Provision of** **Shared Mobility Options**
-
-to travel independently on public transport. The Programme was allocated €25m in 2025 which was a 67% increase on the 2024 allocation. This increased allocation will be maintained under the National Development Plan 2026-2030. Ireland's National Human Rights Strategy for Disabled People 2025-2030 also contains a number of priority accessible transport actions, some in the area of the associated Built Environment and Active Travel. The Strategy emphasises the importance of using Universal Design and Whole of Journey principles, and engaging with disabled people to ensure accessible transport for everyone and especially for disabled people.
-
-Shared mobility is recognised for its high transformative potential in transport decarbonisation, and in the sustainable and compact growth of our urban centres. Equally, shared mobility hubs can expand journeymaking choices, by providing easy access to a range of transport modes, such as bikes, e-bikes, e-scooters, e-cargo bikes and electric vehicles. The provision of shared mobility services and hubs can also help to reduce car ownership by offering a cost-effective alternative to owning a personal vehicle, alleviating the financial burden of car maintenance, insurance, and fuel.
-
-#### **Ongoing Investment in Active** **Travel Infrastructure**
-
-On-demand shared services have been operating in Ireland for some time. Over the last decade, publicly funded bike-sharing schemes have been rolled out across Ireland's five cities. In addition to these publicly funded initiatives, a growing number of services are now being operated on a commercial basis under licence or contract with local authorities. For example, car-sharing services have been available in Ireland for over a decade and an increasing number of car-sharing companies are now in operation. Other companies are providing access to shared pedal bikes and e-bikes in towns across the country, with Ireland's first shared e-scooter scheme launched in Wexford in August 2024.
-
-Significant investment in walking and cycling infrastructure is set to continue into 2026 for walking and cycling projects (circa €1 million every day). Most of this funding is allocated to the National Transport Authority (NTA) for its Active Travel Infrastructure Programme the remainder is allocated to Transport Infrastructure Ireland (TII) for Greenways. As well as being a tourism proposition, Greenways also provide alternative and safe infrastructure in areas of the country that are transport poor and heavily reliant on cars. Many of the existing and planned Greenways routes pass though electoral divisions which have been scored as disadvantaged per the Pobal Deprivation Index.
-
-![](assets/p157-f01.webp)
-
-Acknowledging the potential of shared mobility across multiple policy objectives, Ireland is working hard to expand the availability of related services. For example, the bike sharing schemes in the cities of Cork, Limerick, Galway and Waterford
-
-By investing in extensive active travel infrastructure and networks, those most impacted or vulnerable to fossil fuel increases can be provided with a safe and affordable alternative to private car use for short journeys. The 2025 Programme for Government reasserts the need for investment in dedicated infrastructure for walking and cycling, in consultation with communities and people of all abilities including older people and people with disabilities, to promote active travel across Ireland for those commuting or enjoying the countryside. It also commits to:
-
-are being expanded, to encompass wider areas of operation and more modes (e.g. e-scooters, e-bikes, e-cargo bikes etc), with enhanced services coming on stream from late 2026. The 2025 Programme for government also commits to the more specific goal of coordinating bike and e-bike rental programmes across further and higher education campuses.
-
-- ᴏ increasing investment in greenways, blueways and pedestrian-friendly infrastructure,
-- ᴏ expanding the Safe Routes to School initiative, and
-- ᴏ providing a dedicated maintenance budget to each local authority to maintain active travel infrastructure, including footpaths.
-
-In respect of the latter i.e. the zero-emission heavy duty vehicles (ZEHDV) scheme, grants are made available to companies and enterprises who wish to buy zero emission heavy duty vehicles (instead of buying diesel equivalent). The scheme, which has a budget of €4m in 2026, provides greater grant aid to smaller companies verses larger companies (60% of the cost differential for small companies, 50% for medium companies and 30% for larger companies). Included in this budget is the Zero Emission Heavy Duty Vehicle Infrastructure (ZEHDVI) scheme, which supports companies and enterprises with the costs of charging infrastructure and related technical equipment. This ZEHDVI scheme also gives greater support to smaller companies - 50% of the cost for small companies, 40% for medium companies, 20% for larger sized companies. Similarly, the permissible funding levels for ZEHDVI allows for a 10%-15% uplift of funding for companies in disadvantaged areas (defined though Section 6 of Article 36 of GBER) based on the company size and location of the investment relative to the regional aid map.45
-
-Also, in keeping with a Programme for Government pledge to establish mobility hubs in every local authority area, a new Mobility Hub Pilot Programme is also being developed to test how mobility hub networks might be designed and operated on a long-term basis and to inform a model for more widespread delivery of hub networks nationwide. While the business case for the Programme is still in development, it is intended that approximately 300 hubs will be rolled out across five urban locations from 2027.
-
-These initiatives reflect the growing ambition for shared mobility to be a key player in Ireland's transport landscape, given its potential to offer an affordable alternative to private car use.
-
-#### **Supporting captive car users and** **the transition to zero emissions** **vehicles**
-
-The Moving Together strategy acknowledges that many people are locked into car dependency due to various personal circumstances.
-
-![](assets/p158-f01.webp)
-
-These supports underpin Ireland's Regional and Local EV Charging Network Plan, which provides a pathway for the accelerated delivery of regional and local networks of public EV charging infrastructure in cities, towns and villages across Ireland, in line with both national and European ambitions for cleaner transportation. This Plan, which was published in 2025, ensures a cohesive and standardised approach and will be led by local authorities, working together to develop regional and local strategies to promote a unified and efficient rollout of charging infrastructure and to facilitate the equitable transition to EVs.
-
-Continuous investment in our road networks is vital to ensuring connectivity and safety for car drivers, as well as for bus travel, cycling and walking. The 2025 Programme for Government commits to increasing funding for new roads as part of the NDP review. It also commits to an increase in funds for the protection and renewal of the road network to address maintenance backlogs.
-
-To ensure drivers and businesses also have the opportunity to access lower running costs through zero-emissions private or commercial transport, where alternative options are not available or feasible, a generous range of supports is currently in place to support a transition to electric. These include a purchase grant for battery electric vehicles (BEVs); a home charging scheme; an apartment charging scheme; a benefit-in-kind tax relief for BEVs and home chargers; a VRT relief of up to €5,000 for BEVs; accelerated capital allowances for BEVs and a low rate of annual motor tax. From a business perspective, among some of the supports available is a grant for taxi drivers to make the switch to an electric vehicle (EV); and a grant for HDVs to bridge the gap between a zero-emission vehicle and a fossil fuel vehicle.
-
-The new Programme for Government 2025 commits to developing a new National EV Infrastructure Strategy which ensures EV charging is ahead of demand and in line with EU mandated obligations, including neighbourhood charging for those who do not have access to home charging and charging across the main transport arteries. It commits to substantially increasing the number of publicly available EV charging points, ensuring better coverage nationwide, and reducing the average distance between EV recharging points. It also commits to making EVs more affordable by examining the current EV grant system and the introduction of additional incentives and reviewing customs duties on second-hand EV imports.
-
-#### **In summary**
-
-As acknowledged in the NDP, there is a need for record levels of capital investment in public transport infrastructure to be complemented by increased and expanded public transport services as supported under the Public Service Obligation (PSO) subsidy. Continued funding will need to be secured yearly from the budget process to meet existing levels of PSO services between 2026 to 2030. To maximise the benefit of capital investment, and to ensure Just Transition principles are upheld, the Department of Transport will continue its close engagement with the Department of Public Expenditure Infrastructure, Public Service Reform and Digitalisation to align current requirements for services as well as rollout of demand management measures with the delivery of major infrastructure projects.
-
-Without the large-scale investment envisaged in the NDP, the transport sector would be at critical risk of significantly underachieving in its effort to cut transport emissions in half by 2030. Demand management measures can help to minimise that risk, by complementing the investment envisaged in the coming years - through greater use of the infrastructure and services provided and greater efficiency through the consequential reduction in overall car journeys. For this reason, it is anticipated that the deployment of many demand management measures will be rolled out in tandem with, or subsequent to, the planned investment to 2030 and beyond, ensuring that 'no one is left behind' in our transition to a better and more efficient transport system.
-
-![](assets/p160-f01.webp)
-
-## Appendix 3 Implementation Plan
-
-### Appendix 3 Implementation Plan
-
-*Pages 160–176*
-
-#### Strengthened Implementation of Demand Management across National Planning System
-
-A-S-I No. Action Framework Lead Support Timeline Output/Outcome
-
-Strengthen policy alignment and implementation mechanisms to deliver NPF National Strategic Outcome 1
-'Compact Growth' and NSO 4 'Sustainable Mobility' given the critical role of compact growth in reducing travel demand and in enhancing transport system efficiencies.
-
-|  | demand and in emiancing transport system emiciencies. | | | | | | | |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **1**a | Identify and embed revised NPF transport priorities as part of RSES and MATS updates. | Avoid | RAs, NTA | LAs | RSES Q2 2028 MATS Q2 2029 | Transport planning investment priorities incorporated, as required, into the statutory Regional Spatial and Economic Strategies and Metropolitan Area Strategic Plans. |
-| 1b | Enhance implementation mechanisms to deliver transport planning priorities in line with revised NPF (NPO 10, 97 and 99). | Avoid | DHLGH | DoT | Q2 2026 | Enhanced mechanisms identified to support NPF implementation, with timelines for introduction. |
-| 1c | Extend NTA statutory arrangements for spatial and transport planning in the Greater Dublin Area to other cities for Metropolitan Area Transport Strategies in line with revised NPF. | Avoid | DoT | DHLGH, NTA, RAs | Q2 2027 | NTA remit extended with effect that plans will be on a statutory footing. |
-| 1d | Establish advisory arrangements to assist delivery of these actions. | Avoid | DHLGH, DoT | NTA, TII, LDA | Q3 2026 | Advisory arrangements identified. |
-
-##### **Embedding Polluter Pays Principle in Taxation Policy over** **Medium to Long Term**
-
-| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2 | Identify a pathway for the development of a cohesive, equitable and future-proofed taxation approach on transport based on a 'user and polluter pays' principle. | | | | | | | | |
-| 2a | Review the current range of taxes and charges applying to transport (VRT, motor tax, excise, carbon tax, tolls and VAT etc). | Avoid | DoF, DoT | TII, NTA | Q2 2027 | Establish working group and bring forward options to Government to further integrate a 'user and polluter pays' approach into taxation on transport, having regard to Just Transition principles. Outcome: A more holistic and equitable taxation and road user charging system that more accurately captures and apportions the costs and externalities of private car use in line with a 'user and polluter pays' approach, helping to contain demand as well as offset the projected loss of tax revenue from the transition to zero emission vehicles. |
-| 2b | Consider learnings and potential next steps on the implementation of a national road user charging | Avoid & Shift | DoT, TII | NTA, DoF | Q2 2027 | Feasibility of a national road user charging pilot examined with |
-
-DoF Q2 2027
-
-of a national road user charging model taking account of latest international practice.
-
-options for implementation in line with Action 2a and 2b
-
-##### **Empowering and Supporting Local Authorities**
-
-**A-S-I**
-
-**No.** **Action** **Framework** **Lead** **Support** **Timeline** **Output/Outcome**
-
-3 Develop Demand Management strategies at Local Authority (LA) level taking account of the delivery of sustainable mobility alternatives.
-
-LA Strategies developed as part of wider transport planning processes and DoT/NTA guidance. Strategies should encourage innovation through use of technology and AI and be disability-proofed, and consider potential impacts on gender, neurodiverse people and marginalised groups.
-
-Develop local DM strategies in line with guidance provided by DoT/ NTA (see Recommendation 4) that facilitate compact growth targets outlined in the NPF and the Regional Spatial and Economic Strategies.
-
-Avoid RAs, LAs, NTA, TII DoT Q3 2027
-
-3a
-
-4 Prepare guidance and develop modelling and other supports for LAs on the development of tailored Demand Management strategies, starting with cities outside GDA and major urban towns.
-
-| 4a | Using the NTA's Demand Management (DM) Scheme for the GDA as a template, prepare guidance and rollout supports for the local authorities. | Avoid | NTA | DoT | Q4 2026 | Guidance provided to LAs to inform approach, emphasising need for cocreation/decision making at local level including elected representatives. |
-| --- | --- | --- | --- | --- | --- | --- |
-| 4b | Develop other supports for LAs including existing transport modelling tools to assist in the preparation of Local Area Demand | Avoid | NTA | DoT | Q4 2026 | Supports in place including models for application at local level. |
-
-Management Schemes.
-
-5 Update national guidelines and standards in support of demand management measures and strengthen supporting oversight and co-ordination structures.
-
-DMURS Advice Note developed in relation to re-allocating street space, having regard to international best practice including the principles of Universal Design. Consistency required across other relevant documents including NTA's Cycle Design Manual, Rapid Build Document, DoT statutory Section 38 Guidelines, Infrastructure Equality Guidance and other relevant DoT and TII standards.
-
-The co-ordination and implementation of demand management measures will be supported through the existing National Guidelines and Standards Group with the aim of revisiting and prioritising space for transport modes that are less carbon and space intensive; as well as for reallocation of destinations to promote proximity.
-
-Avoid & Shift DoT, NTA, TII, DHLGH LAs Q3 2026
-
-5a
-
-| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| 6 | Enable LAs to prioritise and deliver demand management through greater integration, collaboration and establishment of multidisciplinary teams. | | | | | | | |
-| 6a | Agree model and approach for the creation of multidisciplinary teams that can support planning, sustainable mobility, active travel, shared mobility, demand management and provision of infrastructure for EVs. | Avoid, Shift & Improve | SMP Leadership Group | DoT, DHLGH, NTA, TII, CCMA | Q3 2026 | Model and approach agreed. |
-| 6b | Consultation at broadest level undertaken within LAs. | Avoid, Shift & Improve | DoT | NTA, DHLGH | Q4 2026 | Protocols established by LAs to ensure those working on sustainable mobility projects in LAs are consulted with in respect to local area and transport plans as well as planning applications. |
-| 7 | Incorporate demand management principles into Active Travel Schemes while assuring alignment with sustainable accessibility and road safety requirements. | | | | | | |
-| 7a | Ensure funding criteria for AT schemes optimises their demand management potential, while ensuring alignment with sustainable accessibility and road safety requirements. Update associated guidelines where relevant (see Recommendations 6 and 7). | Avoid | DoT, NTA | RSA | Q2 2026 | Funding criteria reviewed and adjusted where appropriate - including any associated guidance. |
-
-| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| 8 | Communications and engagement support for LAs. | | | | | | | |
-| 8a | Expand and improve community engagement activities based on good practice and pilot learnings. | Avoid & Shift | DoT | NTA, D/ Sport, Sport Ireland, An Taisce, LAs | Q3 2026 | Public engagement pilot initiatives developed and learnings disseminated. |
-| 8b | Develop evidence-based guidance for LA s and others to engage effectively with communities in pre and post scheme development, through Sustainable Mobility Academy. | Avoid & Shift | DoT, NTA, TII | LGMA, CAROs, LAs | Q4 2026 | Sustainable Mobility Academy platform enhanced to support knowledge sharing, networking opportunities and dissemination of best-practice consultation and engagement toolkits (including database of best-in-class Irish projects). |
-| 8c | Develop training and accreditation programme for LAs, including councillors, in relation to DM approaches, based on SMP Smart and Sustainable Accelerator Pathfinder. | Avoid & Shift | DoT, NTA | / | Q4 2026 | Long term training and development model developed to include short, on-demand training modules, site visits etc. |
-| 8d | Develop a long-term strategy and implementation plan for the Sustainable Mobility Academy. | Avoid & Shift | DoT, NTA, TII | All transport bodies | Q3 2026 | Long-term strategy and implementation plan in place. |
-| 9 | Supplement, through alternative financing options, existing supports from national Government. | | | | | | |
-| 9a | Explore broader financing options for LAs including EU funding supports for DM related measures. | Avoid, Shift & Improve | CCMA, RAs | LAs, NTA, TII, LGMA, New Era, DoF | Q4 2026 | Potential non-Exchequer financing options identified and guidance disseminated to LAs. |
-
-##### **Driving Efficiency in Freight Sector**
-
-| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 | Continue to enhance rail freight capacity and explore potential for future growth in the sector. |  |  |  |  |  |
-| 10a | Increase freight capacity on existing rail lines. | Avoid & Shift | IE | DoT | Q4 2027 | In line with IÉ's Rail Freight Strategy, additional freight carriages introduced to rolling stock. |
-| 10b | Explore opportunities for growing rail freight services on new railway lines. | Avoid & Shift | IE | NTA, DoT | Q4 2028 | Review impact of Shannon Foynes line on freight efficiencies following opening in 2027, to inform potential for building rail freight capacity into planned new lines/services identified under AISRR Project Prioritisation Strategy. |
-
-| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 | Develop Sustainable Freight Distribution Strategies for 5 Cities. | | | | | | |
-| 11a | Develop strategy for sustainable freight distribution, with key stakeholders, for the Greater Dublin Area. | Avoid & Shift | NTA | RAs, LAs, TII, DoT | Q2 2027 | Initial consultation undertaken with lead organisations to agree scope and approach. Associated requirements for specialist services identified. Work programme agreed and draft strategies published. |
-| 11b | Following completion of GDA Strategy (action 11a), advance freight strategies, where appropriate, for other parts of the country, focused on Regional and/or Metropolitan Areas. | Avoid & Shift | NTA | RAs, LAs, TII, DoT | Q4 2027 | Cross regional Freight Strategy Working Group in place. Scope for Regional (and Metropolitan Level) Freight Strategies agreed between the NTA, TII, Regional Assemblies and relevant stakeholders. Associated requirement for specialist services identified and relevant draft strategies published. |
-| 12 | Improve opportunities for freight consolidation, last-mile green delivery and use of technology. | | | | | | |
-| 12a | Work with key stakeholders to explore opportunities and collaborate on freight efficiency proposals. | Avoid, Shift & Improve | DoT | NTA, CCMA, DETE, LAs, Industry, TII | Q4 2026 | Building on the outputs from the Senator project, identify options for pilots to assess the feasibility of related proposals. |
-| 12b | Consider the role and operational model for multi modal logistics hubs in an Irish context. | Avoid & Shift | NTA | Industry, TII, LAs | Q4 2026 | Undertake a feasibility study for establishing a logistics hub in the Shannon estuary. |
-
-#### Strengthening Supply Side Measures to Complement Demand Management
-
-| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 | Develop further 'supply side' measures, particularly shared mobility interventions, to augment sustainable mobility alternatives in next iteration of SMP Action Plan. | | | | | | | |
-| **1**3a | Working with delivery partners, implement additional measures to support captive car users, further supporting the objectives of the SMP. This should include, inter alia, the roll-out and scaling up of shared mobility/mobility hubs at a national level. | Shift & Improve | DoT, NTA, TII, LAs | / | Q1 2026 | SMP Action Plan 2026-2030 approved, reflecting relevant measures identified in this Strategy. |
-| 14 | Review existing incentives f Usages. | or encouraging | g uptake of EV | s, with a focu | s on targete | d supports for Captive Car |
-| 14a | Identify incentives to support EV transition in areas/amongst particular cohorts where sustainable alternatives not readily available. | Improve | DoT, ZEVI | DoF, TII, NTA | Q3 2026 | Suitable incentives to switch to zero-emissions vehicles agreed as part Budgetary process. |
-| 14b | Identify additional supports for zero emission transition in HDVs. | Improve | DoT, ZEVI | DoF, TII, NTA | Q3 2026 | Additional incentives in place for HDV transition in line with AFIR obligations and Road Haulage Strategy commitments. |
-| 15 | Continue to evolve opportu | nities for flexil | ole and remote | working and | l digitalisatio | on. |
-| **1**5a | Review latest data, research and supports for remote working and digitalisation. | Avoid | DETE, DPER | / | Q3 2026 | Further evolve supports if/ where needed and lead by example by providing a toolkit for Department/ Offices to evaluate blended working in their organisations and adhere to the 'Digital and Innovation at Scale commitments in Better Public Services', and the 'Public Service Transformation Strategy'. |
-| 16 | Encourage greater utilisatio | n of remote wo | orking from hu | bs. |  |  |
-| 16a | Encourage remote working from hubs. | Avoid & Shift | DRCDG/ DETE | / | Q2 2026 | Ensure National Hubs Strategy contains commitments to promote the use of remote working hubs which will, inter alia, reduce the distance travelled over longer journeys. |
-
-##### **Providing Enabling Legislation to Support Appropriate** **Measures**
-
-**A-S-I**
-
-**No.** **Action** **Framework** **Lead** **Support** **Timeline** **Output/Outcome**
-
-###### 17 Review relevant legislation to ensure powers are sufficient to bring forward demand management measures.
-
-17a Undertake mapping of demand management-type measures identified in the strategy and assess whether existing legislation provides sufficient powers to LAs, agencies and relevant Ministers.
-
-Mapping complete and
-
-actions identified. This will provide a pathway towards developing a robust
-
-NTA Q4 2026
-
-Avoid DoT, DCEE LAs, TII,
-
-legislative framework for the delivery of demand management measures.
-
-##### **Embedding Demand Management Principles and Practices** **Across Public Sector**
-
-**A-S-I**
-
-**No.** **Action** **Framework** **Lead** **Support** **Timeline** **Output/Outcome**
-
-###### 18 Embed demand management principles across all relevant Government funding programmes.
-
-Review undertaken of policies and programmes with increased attention to travel impacts, recognising the need to encourage sustainable travel, where options are available and working in collaboration with organisations in receipt of funding.
-
-18a Undertake a review to identify Government policies and funding programmes that inadvertently generate travel demand and identify potential opportunities to mitigate their impacts.
-
-Avoid DoT All depts/ agencies Q4 2026
-
-Through mechanisms such as the Climate Action Public Sector Mandate and School Sector Climate Action Mandate, support action that seeks to mitigate travel generating activities in key
-
-agencies Q4 2026 Guidance and other levers developed to support public sector bodies taking action to
-
-Avoid DCEE, DoT All depts/
-
-18b
-
-address travel demand.
-
-sectors (e.g. sports, education,
-
-business, tourism).
-
-19 Reduce transport demand created by public sector services.
-
-19a All public sector bodies with more than 100 employees will be required to engage with the Smarter Travel Programme within one year of the publication of the Strategy.
-
-Relevant public sector bodies to commence engagement with NTA Smarter Travel Programme.
-
-Avoid DoT, NTA DCEE Q4 2026
-
-| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| 19b | Commence process to incorporate carbon recognition for non-PS target attributable transport related emissions into the SEAI's M&R system. | Avoid & Shift | SEAI, NTA | DoT, DCEE | Q4 2026 | Methodology developed and applied to public sector bodies. |
-| 20 | Leverage potential of Civil for all cars regardless of en |  | avel Rates to | effect change, | including the | e introduction of single rate |
-| 20a | Introduce a single rate for all cars regardless of engine type. | Avoid, Shift & Improve | DPER | DoT | Q4 2026 | Options brought to Government. |
-| 20b | Examine role of CS Motor Travel Rates system in providing higher rates for greater annual distances travelled. | Avoid & Shift | DPER | DoT | Q4 2026 | Options brought to Government. |
-
-#### Engaging with education and sports sector to embed demand management principles and practices
-
-By sharing good practice, third level institutions will lead on reducing private car journeys to and from campus through climate action strategies and Green Campus Programme.
-
-| 21a | Increase the supply of student accommodation. | Avoid | DFHERIS | HEA, HEIs | Q4 2030 | Increasing the supply of purpose-built student accommodation and digs accommodation in the vicinity of HEIs will reduce travel demand. Students, living on or near campus means shorter, more sustainable journeys by walking or cycling, which also supports wellbeing and campus engagement. At a broader level, increasing student accommodation supply can help create a more balanced and efficient use of transport infrastructure. |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21b | Encourage HEIs to make progress in reducing car travel demand and monitor progress in this regard. | Shift | DoT, NTA | DFHERIS | Q4 2026 | Monitoring mechanism to be developed which would be published to track progress. |
-
-| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| 22 | Increase sustainable mobility supports for primary and secondary school-going children. |  |  |  |  |  |
-| 22a | Advance integration of school transport scheme with public transport services. | Shift | DEY | NTA, DoT | Q2 2026 | Evaluation of pilots to guide the planning and implementation needed for a national rollout of a revised School Transport Scheme. Implementation of the recommendations will continue to be planned subject to resources being available to meet the increased demand from 22b. |
-| 22b | Support measures to expand the School Transport Scheme (STS). | Shift | DoT, DEY | / | Q4 2030 | Access to the School Transport Scheme will be expanded so that an additional 100,000 pupils can be carried by 2030 (162,000 to 262,000) relative to 2024. |
-| 22c | Building on the School Streets Guidance, which was published in 2025, engage with local authorities to design and implement School Streets as part of the Safe Routes to School Programme. | Avoid & Shift | NTA | DoT, DEY | Q4 2027 | Doubling the number of School Streets (including trials). |
-
-| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| 23 | Sporting organisations will with local communities. | encourage less c | ar travel to | o sports fixtures | and training | sessions in collaboration |
-| **23**a | Building on the model of the Green Club Programme, develop toolkit for sports sector to embed demand management principles and support sustainable mobility. | Avoid & Shift | DCCS | Sport Ireland, Sporting Orgs, DoT, NTA, | Q1 2027 | Existing or new transport toolkits expanded to guide the sports sectors in helping to reduce demand, particularly single occupancy car travel, through specific strategies for reducing their transport emissions - for example, available local measures such as fixtures scheduling, car park reduction, provision of public transport shuttle services, location of sports grounds, encouragement of carpooling, private bus hire sharing of best practice etc. |
-| 23b | All national governing bodies to develop strategies, supported by toolkits (action 23a). | Avoid & Shift | DCCS | Sport Ireland, Sporting Orgs, DoT NTA | Q1 2028 | Strategies in place from national governing sports bodies for reducing their transport emissions through, for example, available local measures such as fixtures scheduling, car park reduction, provision of public transport shuttle services, location of sports grounds, encouragement of car-pooling, private bus hire, sharing of best practice etc, akin to NTA's Smarter Travel Programme. |
-| 23c | Monitor, measure, share and recognise performance to reduce transport demand generated from sports related activities. | Avoid & Shift | DoT | DCCS | Q1 2028 | Progress shared across sporting bodies, particularly recognition of efforts to achieve the best practice. |
-| \_ |  |  |  |  |  |  |
-
-#### Engaging with business sector to embed demand management principles and practices
-
-| 24 | Strengthening focus on tran | nsport/mobility | y related dime | ensions of corp | orate sustai | nability requirements. |
-| --- | --- | --- | --- | --- | --- | --- |
-| 24a | Examine and support recommendations on how logistics models can be modified to alleviate congestion at peak times. | Avoid & Shift | NTA, DETE, DoT | Business with +250 employees | Q4 2026 | Working Group in place involving the retail sector and other relevant stakeholders to support this recommendation through existing engagement structures. |
-| 24b | Companies encouraged to seek accreditation for Smarter Travel efforts to demonstrate commitment to sustainable mobility e.g. Smarter Travel Mark. | Shift | NTA | DETE | Q4 2026 | Increased take up by relevant companies of NTA Smarter Travel Mark. |
-| 24c | Review the Climate Toolkit 4 Business to better account for the commute to work. | Avoid & Shift | DETE | DETE, NTA, DoT | Q3 2026 | Toolkit update if and as required. |
-
-![Supporting public engagement and consumer awareness](assets/p172-g01.webp)Text on this page
-
-Moving Together – A Collaborative Approach to Systems Change in Transport
-
-Avoid DoT DoF Q3 2026
-
-24d Develop options to address subsidies and incentives for workplace parking.
-
-Options identified for disincentivising workplace parking as part of DOF/DOT Working Group (established under Rec 2).
-
-No. Action
-
-A-S-I Framework Lead Support Timeline Output/Outcome
-
-25 Work with the operators of visitor attractions, tourist hubs and major event organisers to increase the proportion of visitors arriving at sites/festivals by public transport and other sustainable options.
-
-OPW, Tourism
-
-Avoid & Shift DETE, DoT
-
-Q1 2027
-
-25a
-
-Operators, Airports, Ports,
-
-DHLGH, NTA
-
-Embed greater public transport use for visitor attractions and transport hubs (ports and airports).
-
-Explore options for assisting tourism operators and transport hubs to reduce unsustainable travel demand and to enable decarbonised touring, including the role of planning and licensing in relation to travel demand generated by attractions.
-
-25b
-
-Avoid & Shift DoT NTA, LAs, Transport Ops. Q3 2026
-
-Promote collaboration across agencies, operators and promoters to help facilitate greater access to sustainable travel options for large events.
-
-Best Practice identified and pilots developed to support greater collaboration. Current licensing for large events examined in terms of travel demand conditionality.
-
-Supporting public engagement and consumer awareness
-
-26 Work with the insurance industry to examine how it can contribute to the achievement of the objectives of this strategy, particularly in respect of consumer communication on activities that may reduce unnecessary car ownership.
-
-Avoid & Shift DoF DoT Q3 2026
-
-26a
-
-Targeted consumer communications delivered on related activities.
-
-Work with the insurance sector on a suite of consumer targeted communications on activities like carpooling, named driver experience, no claims bonus and electric vehicle insurance to inform the public on methods that could reduce unnecessary vehicle ownership and journeys as well as supporting the transition to EVs.
-
-27 Raise consumer awareness on vehicle buying and ownership.
-
-27a Increased consumer awareness of car emissions. Improve DoT ASAI, SEAI Q3 2026
-
-Undertake engagement at EU level on the Commission’s ongoing review of Regulations relating to vehicle labelling and mandatory disclosure of emissions data, coupled with specific research to assess the potential of supplementary domestic regulatory frameworks on car advertising.
-
-Shift DoT ESRI Q2 2026
-
-27b
-
-Commission research on how best to communicate the real cost of owning a car i.e., the cost of running a car and the external costs of car use.
-
-ESRI Behavioural Research results published and informing policy options on initiatives to communicate cost of car ownership.
-
-172
-
-Supporting public engagement and consumer awareness
-
-##### **Building the Evidence Base to Inform Policy Choices and** **Demonstrate Success**
-
-| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| 28 | Enhance modelling tools to better understand the impacts of specific demand management measures as part |  |  |  |  |  |
-| 28a | of wider climate action initiatives. Enhance modelling tools to better understand the impacts of specific demand management measures as part of wider climate action initiatives. | Avoid | NTA, TII, SEAI, DoT, ESRI, DCEE | / | Q2 2026 | National transport emissions modelling refreshed to take account of demand management measures including through notably CAP26 Corrective Action Modelling Project which is also developing appropriate links with other transport and energy models to re-calibrate national transport emissions modelling overall. |
-| 28b | Building on the Life Emerald Project, identify opportunities for utilising the national air quality modelling infrastructure to assess the effect of demand management measures on localised air pollution. | Avoid | EPA | DoT, NTA, DCEE | Q2 2027 | Opportunities identified, especially in areas at risk of exceedance of air pollution limits under AAQD. |
-| 28c | Determine potential parameters for local transport related interventions to improve air quality. | Avoid & Shift | DCEE | DoT, EPA, LAs, UTRAP | Q4 2026 | Support a pilot programme with a sample of Local Authorities to develop roadmaps for reducing air pollution levels in identified areas of concern, in anticipation of new requirement under the Ambient Air Quality Directive (AAQD). |
-| 29 | Commission research to measure and model the cumulative and relative impacts of the recommendations. | | | | | | |
-| 29a | Continue to build understanding of cumulative and relative impacts of the recommendations in Strategy. | Avoid | DoT | NTA, TII, SEAI, EPA | Q2 2026 | CAP Corrective Action Modelling Project (CAMP) to provide detailed consideration of how measures could interact with each other and will identify the degree to which approaches (i.e. suite of measures) would be most efficient in reducing transport emissions. This will include a socio-economic assessment to consider the economic and |
-
-social impacts of measures.
-
-| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| 30 | Undertake analysis on the effectiveness of reducing car parking as a demand management measure, taking account of wider parking availability. | | | | | | | |
-| 30a | Commence development of a national parking data inventory. | Avoid | DoT | DHLGH, NTA, TII, OPW, RAs | Q2 2026 | Agree approach to developing a national parking inventory for towns with populations over 20k to support potential parking related measures inter alia through the LA Demand Management Strategies. |
-| 30b | Establish quantum and nature of car parking that is available in urban centres. | Avoid | DoT | DHLGH, NTA,TII | Q4 2026 | Methodology developed to capture key data for replication and comparison across urban centres nationally, with an initial focus on towns with populations over 20k. |
-| 30c | Quantify space currently dedicated to parking across the public sector. | Avoid | DoT | DHLGH, NTA, TII, OPW | Q4 2026 | Establish quantum of public sector car parking provision. Develop methodology, including potential mapping and tracking of parking spaces, for achieving objectives in the Public Sector Mandate. |
-| 30d | Examine effectiveness of reducing car parking as a demand management measure. | Avoid | DoT, NTA | LAs | Q2 2027 | Undertake analysis, building on data captured from actions 30a to 30c above, to inform approaches to parking control that support objectives of this Strategy. |
-| 31 | Establish mechanism to support demand management pilot measures. | | | | | | | |
-| 31a | Design an appropriate funding mechanism to support LAs in particular to develop and roll out pilot, demonstrator projects to evaluate impacts. | Avoid | DoT | DoF, NTA | Q4 2026 | Funding options identified to support pilot demonstrator and capacity building initiatives across all sectors involved in the implementation of the Strategy, including ongoing research. |
-
-| No. | Action | A-S-I Framework | Lead | Support | Timeline | Output/Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| 32 | Establish an oversight mechanism to monitor and evaluate the Strategy. | | | | | | | |
-| 32a | Establish an oversight mechanism to monitor and evaluate the Strategy, ensuring its evaluation is fully aligned with the Just Transition Framework. | Avoid | DoT | / | Q2 2026 | National Demand Management Steering Group reconfigured with focus on delivery and monitoring outcomes against well- being metrics identified. Separate Consultative Group established reflecting wider set of interests and stakeholders involved in the strategy, chaired independently. Membership to include a range of cohorts include disabled communities and business interests amongst others. |
-| 32b | Agree and develop structured mechanism for data capture to inform the work of the Groups established under 32. | Avoid | DoT | / | Q3 2026 | Agree parameters for data capture, and reporting, in line with Chapter 12 Evaluation. Capture and share public facing and community focused data to help build awareness, understanding and wider acceptance. |
-
-![](assets/p176-f01.webp)
-![](assets/p176-f02.webp)

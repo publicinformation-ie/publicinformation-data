@@ -1,0 +1,3 @@
+# At Risk of Delay
+
+A number of actions have been identified as being at risk of delay despite progress being made. In some cases, this is due to delays arising in dependent actions – for example, Action 90 relates to usage and safety regulations for PPTs which must be submitted to the European Commission for consideration for a minimum 12 weeks. This piece of work was dependent on the successful enactment of the Road Traffic and Roads Act 2023 which occurred in late June. Thus, while the action is now likely to be complete by end 2023, the earlier delay in enacting the relevant legislation has created a minor risk of late delivery for Action 90.

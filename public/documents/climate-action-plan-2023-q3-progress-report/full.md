@@ -39,6 +39,8 @@ Progress Report
 
 *Pages 3–3*
 
+#### **1** **Executive** **Summary**
+
 This is the third Progress Report on Climate Action Plan (CAP) 2023. It details progress on the 42 actions due for implementation in Q3 2023. A **delivery rate of 29%** is reported, with 12 of the Q3 actions completing on time. A considerable number of delayed actions report minor delays and are expected to complete shortly.
 
 The progress of actions delayed from Q1 and Q2 2023 is also included in this report, with 50% of overdue actions completing in 2023 (12 of 24 actions). Combining delivery from Q1, Q2 and Q3 2023 results in an implementation rate of **67% for CAP23 to date** (87 of 129 actions delivered so far).
@@ -200,6 +202,8 @@ Further detail on the high impact actions due in Q3 2023 is provided next throug
 
 *Pages 10–12*
 
+#### **2** **Agriculture**
+
 Share of GHGs in Ireland in 2022
 
 Agriculture is the largest GHG emitting sector in Ireland, directly responsible for 34.3% of national emissions. Methane from raising livestock is the biggest sectoral source, accounting for c.68% of these GHGs. When combined with additional agriculture-related emissions from organic soils drained for farming uses (grasslands) currently accounted for in LULUCF, agricultural activity combined accounts for c.45% of Irish emissions.
@@ -224,11 +228,11 @@ In its Annual Review published in Q3, the CCAC placed emphasis on Government act
 
 ![](assets/p011-f01.webp)
 
-#### Gap to Target
+##### Gap to Target
 
 ![](assets/p011-f02.webp)
 
-#### Key Performance Indicators / 2030 Targets
+##### Key Performance Indicators / 2030 Targets
 
 ![](assets/p011-f03.webp)
 ![](assets/p011-f04.webp)
@@ -286,13 +290,13 @@ Encourage extensive livestock farming practices through eco-schemes
 
 Proposal for a cow reduction or an exit scheme
 
-##### *High Impact Action Completed* *in Q3* *2023:* *Agriculture*
+###### *High Impact Action Completed* *in Q3* *2023:* *Agriculture*
 
 **Did You Know?** Reduced nitrogen fertiliser use and fertiliser switching represent key actions for emissions reductions in agriculture under CAP23. A National Fertiliser Database can work to track fertiliser sales more accurately, helping to monitor the impact and success of any interventions implemented.
 
 **What's new?** While originally due in Q2, a National Fertiliser Database has since been established under Action AG/23/1 in Q3 2023. It is now a requirement, under recently established legislation, to be registered with DAFM and placed on the Database to sell or purchase fertiliser in Ireland. This requirement will help to provide a more realistic picture of where fertiliser is applied to land, minimise reporting requirements for farmers and facilitate timely farmer payments under established eco-schemes. Over 110,000 farmers have registered to date. For more information, please see here.
 
-#### *High Impact Action Delayed* *in Q3* *2023: Agriculture*
+##### *High Impact Action Delayed* *in Q3* *2023: Agriculture*
 
 **Did You Know?** Under Action AG/23/13, DAFM were due to deliver Ireland's first National Biomethane Strategy. A dedicated working group has been meeting monthly to progress this action, but it failed to complete on time in Q3. Through extensive consultation, the Strategy aims to identity actionable recommendations to stimulate a biomethane industry in Ireland and mobilise the 5.7 TWh target established in CAP23. The Strategy is close to finalisation and is expected to publish in Q4.
 
@@ -303,6 +307,8 @@ Proposal for a cow reduction or an exit scheme
 ### Transport
 
 *Pages 13–15*
+
+#### **3** **Transport**
 
 **Share of GHGs**  **in Ireland in**  **2022**
 
@@ -404,6 +410,8 @@ Increase electric bus fleet procurement, including depot charging upgrades
 
 *Pages 16–19*
 
+#### **4** **Electricity**
+
 14.4%
 
 Energy industries (primarily power generation) accounted for 14.4% of national emissions in 2022. Renewables accounted for 37% of electricity generated in 2022.
@@ -495,6 +503,8 @@ Enhanced reporting framework for large energy users
 
 *Pages 20–22*
 
+#### **5** **Buildings**
+
 Share of GHGs in Ireland in 2022
 
 Emissions from all buildings made up 11.1% of Ireland's emissions in 2022. Most of this (9%) was from residential buildings. Energy prices, average yearly temperatures, energy efficiency measures, fuel switching, and remote working have all influenced emissions from buildings in recent times.
@@ -516,7 +526,7 @@ In its Annual Review 2023 released this quarter, the CCAC recommends more urgenc
 
 ![](assets/p021-f01.webp)
 
-##### Gap to Target
+###### Gap to Target
 
 ![](assets/p021-f02.webp)
 ![](assets/p021-f03.webp)
@@ -594,13 +604,13 @@ Rollout of solar panels on all schools
 
 Rollout of Pathfinder Programme for cost effective public sector retrofitting
 
-##### *High Impact Action Complete in Q3* *2023: Buildings*
+###### *High Impact Action Complete in Q3* *2023: Buildings*
 
 **Did You Know?** While Action BE/23/28 was originally due in Q1, the District Heating Steering Group Report required under this action was approved by Government and published in July 2023. It outlines key recommendations, including around the need for a legislative framework for district heating, a proposed single utility ownership model, the potential for a centre of excellence and need for financial supports. Information on the steering group and the published report can be found here.
 
 **Why is it needed?** Ireland currently has one of the lowest shares of renewable heating in Europe, with district heating making up less than 1% of the market. This tried and tested heating method is particularly useful for decarbonising older building stock, something which other European countries have done successfully. This technology is being actively pursued in Ireland, and the District Heating Steering Group was formed under CAP21. Under their remit, the group provided a key report to government on the steps needed to ensure district heating is developed in a structured way.
 
-#### *High Impact Action Delayed in Q3 2023: Buildings*
+##### *High Impact Action Delayed in Q3 2023: Buildings*
 
 **Did You Know?** Retrofitting your home means carrying out multiple energy upgrades such as installing insulation and heat pumps. Home retrofits allow consumers to make energy, carbon and economic savings, while also enhancing the value of their home. However, the upfront costs of retrofitting can be prohibitive, so CAP23 aims to support the delivery of low-cost finance for home retrofit to consumers by putting a loan guarantee in place for householders to access.
 
@@ -675,6 +685,8 @@ Land Use Review Interim Reporting
 
 *Pages 26–28*
 
+#### **7** **Industry**
+
 Share of GHGs in Ireland in 2022 9.7%
 
 Industrial emissions accounted for 9.7% of Ireland's total emissions in 2022, with manufacturing combustion and industrial processes as the key emissions sources. These emissions are largely affected by cement production in Ireland, with emissions increasing, for example, in times of economic boom and when Covid-19 restrictions relaxed.
@@ -693,13 +705,13 @@ Recommendations from the CCAC Annual Review 2023 this quarter include the need f
 
 ![](assets/p027-f01.webp)
 
-##### *High Impact Action Delayed in Q3 2023: Industry*
+###### *High Impact Action Delayed in Q3 2023: Industry*
 
 **Did You Know?** As we increasingly consider the carbon embodied in construction materials, the demand for low carbon building materials is increasing. Producers, including cement manufacturers, can implement changes to their production processes and mix designs to create a lower carbon alternative to traditional materials.
 
 **What's new?** A recommendation was due to Cabinet in Q3 specifying low carbon construction methods and low carbon cement material, as far as practicable, for directly procured or supported construction projects from 2023. This is an important part of the public sector leading by example in low carbon construction methods, but the action was delayed in Q3. DETE successfully secured expert services in May and a study is being produced to inform policy on the procurement of low carbon cement material. Results from this study will inform recommendations that will be brought to Government.
 
-#### *High Impact Action Delayed in Q3 2023: Commercial Buildings*
+##### *High Impact Action Delayed in Q3 2023: Commercial Buildings*
 
 **Did You Know?** CAP23 sets out our level of ambition for decarbonising commercial buildings and a detailed roadmap is being developed to guide this process. While this action rests under the SEC for buildings, it has important implications for businesses across Ireland. The roadmap aims to set out the key existing and new policy interventions to support and reduce emissions from the commercial sector. It will set out the standards, regulations and timelines that will help drive the necessary changes in heating and energy systems.
 

@@ -166,7 +166,7 @@ def test_index_json_matches_contract_shape_and_lists_one_document(
     _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
 
     index = json.loads((public_root / "index.json").read_text())
-    assert index["version"] == CONTRACT_VERSION == "3.2.0"
+    assert index["version"] == CONTRACT_VERSION == "3.3.0"
     assert "generated_at" in index
     assert [d["doc_slug"] for d in index["documents"]] == [DOC]
     assert index["failed"] == []
@@ -357,7 +357,7 @@ def test_bundle_has_exactly_the_3_0_0_layout_and_no_markdown_sections(
         "assets/p003-f01.webp", "assets/p004-g01.webp", "full.html", "full.md",
         "llms.txt", "meta.json",
         "sections/1-first-chapter/1-1-introduction.html",
-        "sections/2-second-chapter/2-1-tables.html", "style.css"]
+        "sections/2-second-chapter/2-1-tables.html", "style.css", "toc.json"]
     assert members["style.css"].decode() == STYLESHEET
     assert not [n for n in members if n.startswith("sections/") and not n.endswith(".html")]
 
@@ -1266,10 +1266,366 @@ def test_contract_companion_examples_match_the_published_fields(
         record, fetch_record, structure_record, assemble_dir, tmp_path):
     blocks = _contract_json_blocks()
     (index_example,) = [b for b in blocks if "generated_at" in b]
-    (meta_example,) = [b for b in blocks if "chapters" in b]
+    (meta_example,) = [b for b in blocks if "chapters" in b and "companions" in b]
     index, meta, _p = _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir,
                              companions=[ANNEX], checks=_check("2026-12-17T09:00:00+00:00"))
     assert set(meta_example["companions"][0]) == set(meta["companions"][0])
     assert (set(index_example["documents"][0]["companions"][0])
             == set(index["documents"][0]["companions"][0]))
     assert "companions" in index_example["failed"][0]
+
+
+# --- reading order, word counts, titles, toc.json and section Markdown --------
+
+def _copy_record(record):
+    return json.loads(json.dumps(record))
+
+
+def test_chapter_sections_publish_in_source_page_order_and_number_is_printed(
+        record, fetch_record):
+    from steps.publish_bundles.process import contract_meta
+
+    rec = _copy_record(record)
+    rec["sections"] = [
+        _section("1-first-chapter", "Transport", "15-5-actions", "15.5 Actions",
+                 1505, [5, 6], [], "<p>action table</p>"),
+        _section("1-first-chapter", "Transport", "overview", "Key Messages",
+                 1600, [2, 2], [], "<h2>Key Messages</h2><p>opening</p>"),
+    ]
+    structure = {"doc_slug": DOC, "detection_method": "outline", "nodes": [
+        {"slug": "1-first-chapter", "title": "Transport", "order": 1600, "number": "15",
+         "title_source": "source", "artefact_title": False},
+        {"slug": "15-5-actions", "title": "15.5 Actions", "order": 1505, "number": "15.5",
+         "title_source": "source", "artefact_title": False},
+    ]}
+    bodies = {s["file"]: "<p>content</p>" for s in rec["sections"]}
+    meta = contract_meta(rec, fetch_record, structure, section_bodies=bodies)
+    chapter = meta["chapters"][0]
+    assert [s["slug"] for s in chapter["sections"]] == ["overview", "15-5-actions"]
+    assert chapter["number"] == "15"
+    assert chapter["order"] == 1600                      # positional order unchanged
+    assert [s["order"] for s in chapter["sections"]] == [1600, 1505]
+    assert [s["slug"] for s in chapter["sections"]] == ["overview", "15-5-actions"]
+
+
+def test_html_word_counts_separate_tag_boundaries_and_table_words():
+    from steps.assemble_html.cut import html_word_counts
+
+    words, table_words = html_word_counts(
+        "<table><tr><th>Action<br>Number</th><th>Actions</th></tr></table>")
+    assert (words, table_words) == (3, 3)
+    words, table_words = html_word_counts(
+        "<p>one two</p><table><tr><td>three four</td></tr></table>")
+    assert (words, table_words) == (4, 2)
+
+
+def test_contract_meta_word_counts_come_from_section_html_and_sum_per_chapter(
+        record, fetch_record):
+    from steps.publish_bundles.process import contract_meta
+
+    rec = _copy_record(record)
+    html = '<p>one two</p><table><tr><td>three four</td></tr></table>'
+    rec["sections"] = [_section("1-first-chapter", "1 First Chapter", "1-1-introduction",
+                                "1.1 Introduction", 101, [2, 2], [], html)]
+    structure = {"doc_slug": DOC, "detection_method": "numbering", "nodes": [
+        {"slug": "1-first-chapter", "title": "1 First Chapter", "order": 100,
+         "title_source": "source", "artefact_title": False}]}
+    meta = contract_meta(rec, fetch_record, structure,
+                         section_bodies={rec["sections"][0]["file"]: html})
+    section = meta["chapters"][0]["sections"][0]
+    assert (section["word_count"], section["table_word_count"]) == (4, 2)
+    assert meta["chapters"][0]["word_count"] == 4
+    assert meta["chapters"][0]["table_word_count"] == 2
+
+
+def _title_structure(chapter_title="Source Chapter", chapter_source="source",
+                     chapter_artefact=False, section_title="Source Section",
+                     section_source="source", section_artefact=False):
+    return {"doc_slug": DOC, "detection_method": "outline", "nodes": [
+        {"slug": "1-first-chapter", "title": chapter_title, "order": 100, "number": None,
+         "title_source": chapter_source, "artefact_title": chapter_artefact},
+        {"slug": "1-1-introduction", "title": section_title, "order": 101,
+         "number": "1.1", "title_source": section_source,
+         "artefact_title": section_artefact},
+        {"slug": "2-second-chapter", "title": "Second Chapter", "order": 200,
+         "number": "2", "title_source": "source", "artefact_title": False},
+        {"slug": "2-1-tables", "title": "Tables", "order": 201, "number": "2.1",
+         "title_source": "source", "artefact_title": False},
+    ]}
+
+
+def _title_bodies(record, first="<p>body</p>"):
+    bodies = {s["file"]: "<p>body</p>" for s in record["sections"]}
+    bodies["sections/1-first-chapter/1-1-introduction.html"] = first
+    return bodies
+
+
+def test_curated_section_titles_win_and_conflict_is_logged(record, fetch_record):
+    from steps.publish_bundles.process import contract_meta
+
+    structure = _title_structure(section_source="override")
+    problems = []
+    meta = contract_meta(
+        record, fetch_record, structure, section_bodies=_title_bodies(record),
+        section_titles={"1-first-chapter": "Curated Chapter",
+                        "1-1-introduction": "Curated Section"},
+        problems=problems)
+    chapter = meta["chapters"][0]
+    assert (chapter["title"], chapter["title_source"], chapter["title_confidence"]) == (
+        "Curated Chapter", "override", "high")
+    section = chapter["sections"][0]
+    assert (section["title"], section["title_source"], section["title_confidence"]) == (
+        "Curated Section", "override", "high")
+    assert [p["error_type"] for p in problems] == ["ConflictingTitleOverride"]
+    assert problems[0]["context"] == {"slug": "1-first-chapter"} or \
+        problems[0]["context"]["slug"] == "1-1-introduction"
+    assert any(p["context"]["slug"] == "1-1-introduction" for p in problems)
+
+
+def test_unknown_curated_slug_logs_informational_and_document_publishes(
+        record, fetch_record):
+    from steps.publish_bundles.process import contract_meta
+
+    problems = []
+    meta = contract_meta(record, fetch_record, _title_structure(),
+                         section_bodies=_title_bodies(record),
+                         section_titles={"no-such-slug": "Ignored"},
+                         problems=problems)
+    assert [p["error_type"] for p in problems] == ["UnknownSectionTitleSlug"]
+    assert problems[0]["context"] == {"slug": "no-such-slug"}
+    assert len(meta["chapters"]) == 2
+
+
+def test_artefact_title_derives_from_first_non_artefact_heading(record, fetch_record):
+    from steps.publish_bundles.process import contract_meta
+
+    structure = _title_structure(section_title="DRAFT 1", section_artefact=True)
+    html = ('<h2>DRAFT 2</h2><p>lead</p>'
+            '<h3>Making Family Farms More Sustainable</h3><p>body</p>')
+    meta = contract_meta(record, fetch_record, structure,
+                         section_bodies=_title_bodies(record, html))
+    section = meta["chapters"][0]["sections"][0]
+    assert (section["title"], section["title_source"], section["title_confidence"]) == (
+        "Making Family Farms More Sustainable", "derived", "low")
+
+
+def test_chapter_derives_from_its_first_section_by_page_and_no_heading_gives_pages(
+        record, fetch_record):
+    from steps.publish_bundles.process import contract_meta
+
+    rec = _copy_record(record)
+    rec["sections"] = [
+        _section("1-first-chapter", "DRAFT 1", "late", "DRAFT 1", 101, [5, 6], [],
+                 "<h2>Later Heading</h2><p>late</p>"),
+        _section("1-first-chapter", "DRAFT 1", "overview", "DRAFT 1", 1600, [2, 2], [],
+                 "<h2>Early Heading</h2><p>early</p>"),
+    ]
+    structure = {"doc_slug": DOC, "detection_method": "outline", "nodes": [
+        {"slug": "1-first-chapter", "title": "DRAFT 1", "order": 1600,
+         "title_source": "source", "artefact_title": True},
+        {"slug": "late", "title": "DRAFT 1", "order": 101,
+         "title_source": "source", "artefact_title": True},
+    ]}
+    bodies = {s["file"]: "<p>x</p>" for s in rec["sections"]}
+    bodies["sections/1-first-chapter/overview.html"] = "<h2>Early Heading</h2><p>early</p>"
+    bodies["sections/1-first-chapter/late.html"] = "<h2>Later Heading</h2><p>late</p>"
+    meta = contract_meta(rec, fetch_record, structure, section_bodies=bodies)
+    chapter = meta["chapters"][0]
+    assert (chapter["title"], chapter["title_source"], chapter["title_confidence"]) == (
+        "Early Heading", "derived", "low")
+    overview = chapter["sections"][0]
+    assert overview["slug"] == "overview"
+    assert (overview["title"], overview["title_source"]) == ("Early Heading", "derived")
+
+    # No heading: a page label.
+    rec2 = _copy_record(record)
+    rec2["sections"] = [_section("1-first-chapter", "DRAFT 1", "1-1-introduction",
+                                 "DRAFT 1", 101, [8, 9], [], "<p>no heading</p>")]
+    structure2 = {"doc_slug": DOC, "detection_method": "outline", "nodes": [
+        {"slug": "1-first-chapter", "title": "DRAFT 1", "order": 100,
+         "title_source": "source", "artefact_title": True},
+        {"slug": "1-1-introduction", "title": "DRAFT 1", "order": 101,
+         "title_source": "source", "artefact_title": True},
+    ]}
+    bodies2 = {rec2["sections"][0]["file"]: "<p>no heading</p>"}
+    meta2 = contract_meta(rec2, fetch_record, structure2, section_bodies=bodies2)
+    assert meta2["chapters"][0]["sections"][0]["title"] == "Pages 8–9"
+    assert meta2["chapters"][0]["sections"][0]["title_source"] == "derived"
+
+
+def test_overview_inherits_chapter_and_front_matter_is_derived_high(record, fetch_record):
+    from steps.publish_bundles.process import contract_meta
+
+    rec = _copy_record(record)
+    rec["sections"] = [
+        _section("1-first-chapter", "Old", "overview", "Old", 101, [2, 2], [],
+                 "<p>opening</p>"),
+        _section("front-matter", "Front Matter", "front-matter", "Front Matter", 0,
+                 [1, 1], [], "<p>cover</p>"),
+    ]
+    for s in rec["sections"]:
+        if s["chapter"] == "front-matter":
+            s["key"] = "front-matter/front-matter"
+    structure = {"doc_slug": DOC, "detection_method": "outline", "nodes": [
+        {"slug": "1-first-chapter", "title": "Old", "order": 100,
+         "title_source": "source", "artefact_title": False},
+    ]}
+    bodies = {s["file"]: "<p>x</p>" for s in rec["sections"]}
+    meta = contract_meta(rec, fetch_record, structure,
+                         section_bodies=_title_bodies(rec),
+                         section_titles={"1-first-chapter": "Cover"})
+    chapters = {c["slug"]: c for c in meta["chapters"]}
+    assert (chapters["1-first-chapter"]["title"], chapters["1-first-chapter"]["title_source"]) == (
+        "Cover", "override")
+    overview = chapters["1-first-chapter"]["sections"][0]
+    assert (overview["title"], overview["title_source"]) == ("Cover", "override")
+    front = chapters["front-matter"]
+    assert (front["title"], front["title_source"], front["title_confidence"]) == (
+        "Front Matter", "derived", "high")
+    assert (front["sections"][0]["title"], front["sections"][0]["title_source"],
+            front["sections"][0]["title_confidence"]) == ("Front Matter", "derived", "high")
+
+
+def test_dominance_lowers_confidence_and_logs_candidates(record, fetch_record):
+    from steps.publish_bundles.process import contract_meta
+
+    rec = _copy_record(record)
+    html = "<h2>1 Executive Summary</h2><p>one two three four five</p><h2>2 Agriculture</h2>"
+    rec["sections"] = [_section("1-first-chapter", "Chapter", "1-1-introduction",
+                                "Section", 101, [2, 2], [], html)]
+    structure = {"doc_slug": DOC, "detection_method": "outline", "nodes": [
+        {"slug": "1-first-chapter", "title": "Chapter", "order": 100,
+         "title_source": "source", "artefact_title": False},
+        {"slug": "1-1-introduction", "title": "Section", "order": 101,
+         "title_source": "source", "artefact_title": False},
+    ]}
+    problems = []
+    meta = contract_meta(rec, fetch_record, structure,
+                         section_bodies={rec["sections"][0]["file"]: html},
+                         problems=problems)
+    chapter = meta["chapters"][0]
+    assert chapter["title_confidence"] == "low"
+    assert chapter["sections"][0]["title_confidence"] == "low"
+    (entry,) = [p for p in problems if p["error_type"] == "DominantUnstructuredNode"]
+    assert entry["context"]["slug"] == "1-first-chapter"
+    assert entry["context"]["word_share"] >= 0.9
+    assert entry["context"]["candidates"] == ["1 Executive Summary", "2 Agriculture"]
+    assert [s["slug"] for s in chapter["sections"]] == ["1-1-introduction"]
+
+
+def test_large_chapter_with_five_source_sections_stays_high(record, fetch_record):
+    from steps.publish_bundles.process import contract_meta
+
+    rec = _copy_record(record)
+    sections = []
+    structure_nodes = [{"slug": "1-first-chapter", "title": "Big Chapter", "order": 100,
+                        "title_source": "source", "artefact_title": False},
+                       {"slug": "2-second-chapter", "title": "Small Chapter", "order": 200,
+                        "title_source": "source", "artefact_title": False}]
+    bodies = {}
+    for i in range(5):
+        slug = f"s{i}"
+        sec = _section("1-first-chapter", "Big Chapter", slug, f"Section {i}",
+                       101 + i, [2, 2], [], "<p>x</p>")
+        sections.append(sec)
+        bodies[sec["file"]] = "<p>" + " ".join(["word"] * 184) + "</p>"
+        structure_nodes.append({"slug": slug, "title": f"Section {i}", "order": 101 + i,
+                                "title_source": "source", "artefact_title": False})
+    small = _section("2-second-chapter", "Small Chapter", "small", "Small", 201,
+                     [3, 3], [], "<p>x</p>")
+    sections.append(small)
+    bodies[small["file"]] = "<p>" + " ".join(["word"] * 80) + "</p>"
+    structure_nodes.append({"slug": "small", "title": "Small", "order": 201,
+                            "title_source": "source", "artefact_title": False})
+    rec["sections"] = sections
+    problems = []
+    meta = contract_meta(rec, fetch_record,
+                         {"doc_slug": DOC, "detection_method": "outline", "nodes": structure_nodes},
+                         section_bodies=bodies, problems=problems)
+    big = meta["chapters"][0]
+    assert big["title_confidence"] == "high"
+    assert all(s["title_confidence"] == "high" for s in big["sections"])
+    assert not [p for p in problems if p["error_type"] == "DominantUnstructuredNode"]
+
+
+def test_toc_json_shape_matches_meta_and_is_in_bundle_and_loose(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    structure = {**structure_record, "printed_contents": [
+        {"title": "1 First Chapter", "number": "1", "level": 1, "source_page": 2}]}
+    _s, public_root = _publish(tmp_path, record, fetch_record, structure, assemble_dir)
+    toc_bytes = (public_root / DOC / "toc.json").read_bytes()
+    members = _read_bundle(public_root)
+    assert members["toc.json"] == toc_bytes
+    toc = json.loads(toc_bytes)
+    meta = json.loads(members["meta.json"])
+    assert set(toc) == {"doc_slug", "title", "page_count", "contract_version",
+                        "printed_contents", "chapters"}
+    assert toc["contract_version"] == CONTRACT_VERSION
+    assert toc["printed_contents"] == structure["printed_contents"]
+    assert toc["doc_slug"] == meta["doc_slug"] and toc["title"] == meta["title"]
+    for tc, mc in zip(toc["chapters"], meta["chapters"]):
+        assert tc["slug"] == mc["slug"] and tc["title"] == mc["title"]
+        assert tc["number"] == mc["number"]
+        assert tc["source_pages"] == mc["source_pages"]
+        assert tc["word_count"] == mc["word_count"] == sum(
+            s["word_count"] for s in mc["sections"])
+        assert tc["table_word_count"] == mc["table_word_count"]
+        assert tc["action_count"] is None and tc["action_count_by_theme"] is None
+        assert "assets" not in tc
+        assert "order" not in tc
+        for ts, ms in zip(tc["sections"], mc["sections"]):
+            for field in ("slug", "title", "title_source", "title_confidence",
+                          "source_pages", "word_count", "table_word_count", "md_file"):
+                assert ts[field] == ms[field]
+            assert ts["action_count"] is None and ts["action_count_by_theme"] is None
+            assert "assets" not in ts
+    # Two builds give identical bytes.
+    _publish(tmp_path, record, fetch_record, structure, assemble_dir)
+    assert (public_root / DOC / "toc.json").read_bytes() == toc_bytes
+
+
+def test_toc_action_counts_come_from_actions_json(record, fetch_record,
+                                                 structure_record, assemble_dir, tmp_path):
+    actions = {"doc_slug": DOC, "contract_version": "3.3.0", "actions": [
+        {"chapter_slug": "1-first-chapter", "section_slug": "1-1-introduction", "sector": "EL"},
+        {"chapter_slug": "1-first-chapter", "section_slug": "1-1-introduction", "sector": "EL"},
+        {"chapter_slug": "1-first-chapter", "section_slug": "1-1-introduction", "sector": "AG"},
+        {"chapter_slug": None, "section_slug": None, "sector": "EL"},
+    ]}
+    _i, _meta, public_root = _run_c(tmp_path, record, fetch_record, structure_record,
+                                    assemble_dir, actions=actions)
+    toc = json.loads((public_root / DOC / "toc.json").read_text())
+    chapter = toc["chapters"][0]
+    section = chapter["sections"][0]
+    assert section["action_count"] == 3
+    assert section["action_count_by_theme"] == {"AG": 1, "EL": 2}
+    assert chapter["action_count"] == 3
+    assert chapter["action_count_by_theme"] == {"AG": 1, "EL": 2}
+    other = toc["chapters"][1]["sections"][0]
+    assert other["action_count"] == 0 and other["action_count_by_theme"] == {}
+
+
+def test_loose_section_markdown_is_per_section_and_stale_files_are_removed(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    meta = json.loads((public_root / DOC / "meta.json").read_text())
+    for chapter in meta["chapters"]:
+        for section in chapter["sections"]:
+            assert section["md_file"] == f"sections/{chapter['slug']}/{section['slug']}.md"
+            path = public_root / DOC / section["md_file"]
+            assert path.is_file()
+            text = path.read_text()
+            assert section["title"] in text
+    first_md = (public_root / DOC / "sections/1-first-chapter/1-1-introduction.md").read_text()
+    second_md = (public_root / DOC / "sections/2-second-chapter/2-1-tables.md").read_text()
+    assert "Walking is available." in first_md and "wide" not in first_md
+    assert "wide" in second_md and "Walking is available." not in second_md
+    members = _read_bundle(public_root)
+    assert not [n for n in members if n.startswith("sections/") and n.endswith(".md")]
+
+    renamed, new_dir = _renamed_record(record, assemble_dir, tmp_path)
+    run_process(tmp_path, [renamed], {DOC: fetch_record}, {DOC: structure_record},
+                new_dir, public_root=public_root, allow_slug_changes=True)
+    old_md = public_root / DOC / "sections/1-first-chapter/1-1-introduction.md"
+    new_md = public_root / DOC / "sections/1-first-chapter/1-1-renamed.md"
+    assert not old_md.exists() and new_md.is_file()

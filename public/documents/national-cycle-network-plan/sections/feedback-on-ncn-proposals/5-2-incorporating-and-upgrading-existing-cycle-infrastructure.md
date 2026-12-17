@@ -1,0 +1,3 @@
+# Incorporating and Upgrading Existing Cycle Infrastructure
+
+Many survey respondents suggested incorporating and upgrading existing cycle infrastructure into the proposed NCN. This would be an efficient and cost-effective way to improve the NCN and connect key destinations. Respondents highlighted that many existing routes and infrastructure are underutilised and in need of repair. Incorporating such routes and upgrading existing infrastructure would make them more attractive and safer for people to use. Furthermore, it will support local communities and economies by attracting more people to the area.

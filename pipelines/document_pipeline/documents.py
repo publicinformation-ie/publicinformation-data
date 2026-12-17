@@ -25,7 +25,9 @@ _OPTIONAL = ("publisher", "public_body_id", "published_date", "role",
              "reports_on", "expected_action_count", "expected_status_counts",
              "status_source", "hold", "ocr_pages", "action_table_layout",
              "reference_corrections", "status_annex", "graphic_pages",
-             "converter_options", "table_format", "companions")
+             "converter_options", "table_format", "companions", "section_titles")
+_ENTRY_KEYS = set(_REQUIRED) | set(_OPTIONAL) | {"converter"}
+_FILE_KEYS = {"converter_default", "documents"}
 
 VALID_ROLES = ("plan", "report")
 # Where a report's machine-readable status detail lives, when not in its PDF.
@@ -195,6 +197,32 @@ def _validate_companions(companions, name: str) -> list:
     return normalised
 
 
+def _validate_section_titles(section_titles, name: str) -> dict:
+    """Validate a document's curated `section_titles`: slug -> title.
+
+    Slugs cannot be checked against the tree here (detection has not run yet),
+    so publish_bundles logs an unknown slug instead. Titles must not be
+    authoring-tool artefacts (design D6); a curator uses this map to replace a
+    bad derived or source title.
+    """
+    if not isinstance(section_titles, dict):
+        raise ValueError(
+            f"{name} has section_titles {section_titles!r}; must be a mapping of node slug to title")
+    from steps.detect_structure.process import is_artefact_title
+
+    for slug, title in section_titles.items():
+        if not isinstance(slug, str) or not SLUG_RE.match(slug):
+            raise ValueError(
+                f"{name} section_titles key {slug!r} must match {SLUG_RE.pattern}")
+        if not isinstance(title, str) or not title.strip():
+            raise ValueError(
+                f"{name} section_titles[{slug!r}] is {title!r}; must be a non-empty string")
+        if is_artefact_title(title):
+            raise ValueError(
+                f"{name} section_titles[{slug!r}] is {title!r}, an authoring-tool artefact title")
+    return dict(section_titles)
+
+
 def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
     """Parse and validate documents.yml. Raises ValueError on any violation."""
     path = Path(path)
@@ -207,6 +235,10 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
 
     if not isinstance(raw, dict):
         raise ValueError(f"{path} must be a mapping with a 'documents' list")
+    unknown_file_keys = sorted(set(raw) - _FILE_KEYS)
+    if unknown_file_keys:
+        raise ValueError(
+            f"{path} has unknown top-level key(s) {unknown_file_keys}; allowed: {sorted(_FILE_KEYS)}")
     converter_default = raw.get("converter_default")
     if converter_default not in VALID_CONVERTERS:
         raise ValueError(
@@ -223,6 +255,10 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
         where = f"{path} entry {index}"
         if not isinstance(entry, dict):
             raise ValueError(f"{where} is not a mapping")
+        unknown_entry_keys = sorted(set(entry) - _ENTRY_KEYS)
+        if unknown_entry_keys:
+            raise ValueError(
+                f"{where} has unknown key(s) {unknown_entry_keys}; allowed: {sorted(_ENTRY_KEYS)}")
 
         for field in _REQUIRED:
             if not entry.get(field):
@@ -448,6 +484,10 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
         if "companions" in entry:
             entry["companions"] = _validate_companions(
                 entry["companions"], f"{where} ({entry.get('doc_slug')})")
+
+        if "section_titles" in entry:
+            entry["section_titles"] = _validate_section_titles(
+                entry["section_titles"], f"{where} ({entry.get('doc_slug')})")
 
         record = {field: entry[field] for field in _REQUIRED}
         record.update({field: entry.get(field) for field in _OPTIONAL})

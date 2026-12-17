@@ -237,7 +237,7 @@ Interoperability, in its widest sense, is the ability of computer systems or sof
 
 Council of the Houses of the Oireachtas) was formally adopted. These carbon budgets placed legally-binding limits on the level of emissions that may be released during a specific time period. This was the first time such limits had been introduced.
 
-### National and international policy context
+### National and International Policy Context
 
 *Pages 17–17*
 
@@ -296,7 +296,7 @@ At an EU level, the upcoming Alternative Fuels Infrastructure Regulation (AFIR) 
 
 'Develop a national infrastructure strategy to address on-street, location and fast-charging infrastructure needs to stay ahead of demand, having particular regard to non-urban needs'.
 
-### EU ‘Fit for 55’
+### Eu ‘Fit For 55’
 
 *Pages 18–19*
 
@@ -602,7 +602,7 @@ The strategy focuses on the provision of publiclyaccessible charging infrastruct
 
 ## Electricity Network Demand
 
-### Demand on the system and expansion of EV charging
+### Demand on the System and Expansion of EV Charging
 
 *Pages 28–31*
 
@@ -705,7 +705,7 @@ OECD/IEA; Nordic EV Outlook 2018: Insights from leaders in electric mobility | R
 
 43 EirGrid and SONI - Ireland Capacity Outlook 2022-2031
 
-### Managing energy demand and grid capacity
+### Managing Energy Demand and Grid Capacity
 
 *Pages 32–32*
 
@@ -724,7 +724,7 @@ Other initiatives also have the potential to offset increased EV energy demands.
 
 ![](assets/p032-f01.webp)
 
-### Grid development and resilience for delivery of higher-speed charging infrastructure
+### Grid Development and Resilience for Delivery of Higher-Speed Charging Infrastructure
 
 *Pages 33–33*
 
@@ -820,7 +820,7 @@ When the Jackson family travel in Ireland, they want to have a seamless EV exper
 
 for heavy-duty buses, as well as pilot electric road system (ERS)48.
 
-### Innovating for the future: EV charging for local conditions and diverse user needs
+### Innovating for the Future: EV Charging for Local Conditions and Diverse User Needs
 
 *Pages 35–35*
 
@@ -832,7 +832,7 @@ Widespread innovation is ongoing across the full spectrum of the EV ecosystem. T
 
 In the **light vehicle sector,** charge point types are being developed to respond to accelerating research and development in vehicles. An example of this is the improvement in battery capacities and technologies, enabling faster charging. Different types of charge points are also being explored to consider even easier charging experiences such as wireless and battery swap technologies, and multifunctional charging platforms. Chargers and EV battery systems are also being developed to provide new controls and services such as mobile and automated EV charging systems. These will enable charging points to automatically respond to price signals or to availability of renewable energy. New technologies will allow vehicles to provide services to the home or electricity grid through Vehicle-to-Grid (V2G) or Vehicle-to-House (V2H) systems.
 
-### Case studies
+### Case Studies
 
 *Pages 35–37*
 
@@ -1074,9 +1074,9 @@ Infrastructure supported by the Government's Climate Action Fund is being rolled
 
 ![](assets/p045-f01.webp)
 
-## Strategy structure
+## Strategy Structure
 
-### Strategy structure
+### Strategy Structure
 
 *Pages 15–16*
 
@@ -1129,7 +1129,7 @@ Ultimately, there is no one charging solution for EV users: each type of charge-
 
 #### **5.3 Risks and Dependencies**
 
-### What will be delivered
+### What Will Be Delivered
 
 *Pages 46–47*
 
@@ -1202,7 +1202,7 @@ Each one of these new charge points will have to overcome challenges of site ava
 | Scenario 4 | 2,660 | 1,180 | 3,840 | 169,000 |
 | Scenario 5 | 4,070 | 780 | 4,850 | 169,000 |
 
-### Existing Exchequer supports for charging infrastructure
+### Existing Exchequer Supports for Charging Infrastructure
 
 *Pages 50–50*
 
@@ -1212,7 +1212,7 @@ Since July 2022, the Electric Vehicle Home Charger Grant has been expanded to in
 
 Currently, Exchequer funding is available for the following types of EV charging infrastructure:
 
-### Home charging
+### Home Charging
 
 *Pages 50–50*
 
@@ -1298,7 +1298,7 @@ Since the launch of the Scheme in 2020, charge points have been installed in Dub
 
 The Ireland-specific part of the project aims to fund up to 40 fast charge points in various locations on both sides of the border. The target date for delivery is May 2023.
 
-### New Infrastructure Supports to deliver for User needs:
+### New Infrastructure Supports to Deliver for User Needs:
 
 *Pages 52–52*
 
@@ -1312,7 +1312,7 @@ How might we ensure that taxi drivers have dedicated access to chargers at busy 
 
 ZEVI will work with the private sector to incentivise and popularise the use of 'shared charging' (a person renting out the use of their home charge point to other EV owners) on a wider scale in Ireland. Shared charging can bring significant benefits, particularly in urban areas, where it can provide a charging solution for EV owners without a home-charging option themselves.
 
-### Top-up charging (Destination and En-route)
+### Top-Up Charging (Destination and En-Route)
 
 *Pages 52–52*
 
@@ -1403,7 +1403,7 @@ How might we ensure that people with special requirements in terms of accessibil
 
 How might we enable people who only need a car a few times a year to avoid car ownership but still have the use of a sustainable car when needed?
 
-### En-route charging network
+### En-Route Charging Network
 
 *Pages 54–56*
 
@@ -1435,7 +1435,7 @@ This is also indicated by the Alternative Fuels Infrastructure Regulation. In ad
 
 **2.** By 2030, this level of cover will be deployed throughout the full TEN-T Comprehensive Network and the capacity on the Core Network will be doubled to 600 kW.
 
-### Heavy-duty vehicle charging hubs
+### Heavy-Duty Vehicle Charging Hubs
 
 *Pages 56–58*
 
@@ -1493,14 +1493,6 @@ How might we design forecourts in a way that gives HGV drivers access to dedicat
 ![](assets/p058-f01.webp)
 
 ## Implementation
-
-### Residential Charging
-
-*Pages 67–68*
-
-![](assets/p067-f01.webp)
-
-M **Communications and Reporting:** This section details the reports and communications that ZEVI will be making to the public, to the Government, and to the European Union in relation to the progress being made on expanding the charging infrastructure nationally.
 
 ### Implementation
 
@@ -1710,6 +1702,14 @@ Incentivise consumer action and stimulate EV demand
 | 13. | Develop new Residential Charging Scheme (Carried forward) |  |
 | 14. | Progress the 'FASTER' EV charging project (Ongoing) | Completion of planned EV charge point rollout programme in border M counties |
 | 15. | Implement a Destination Charge Point Scheme by Q3 2022 (Carried forward) | Installation of destination charge points in locations such as hotels, M visitor centres, and parks. |
+
+### Residential Charging
+
+*Pages 67–68*
+
+![](assets/p067-f01.webp)
+
+M **Communications and Reporting:** This section details the reports and communications that ZEVI will be making to the public, to the Government, and to the European Union in relation to the progress being made on expanding the charging infrastructure nationally.
 
 ### Overview of Implementation Plan
 

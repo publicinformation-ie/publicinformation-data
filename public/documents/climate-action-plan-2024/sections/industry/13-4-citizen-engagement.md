@@ -1,0 +1,3 @@
+# Citizen Engagement
+
+Climate Conversations 2022 are a core component of the annual National Dialogue on Climate Action programme. 4,300 people across Ireland were engaged through the online consultation in addition to public participation network workshops. The public consultation found over four-fifths (81%) of respondents said that businesses and enterprises play a "very important" role in delivering climate action. People supported stronger regulations on emissions, stricter reporting requirements, but think that companies – particularly SMEs – require increased support from the Government to improve their climate literacy and reduce emissions.

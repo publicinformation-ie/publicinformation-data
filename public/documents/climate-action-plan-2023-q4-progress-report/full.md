@@ -33,6 +33,8 @@ Source: https://assets.gov.ie/static/documents/climate-action-plan-2023-fourth-p
 
 *Pages 3–3*
 
+#### **1** **Executive** **Summary**
+
 This is the fourth and final Progress Report on Climate Action Plan (CAP) 2023. It details progress on the 161 new actions due for completion in Q4 2023. A **delivery rate of 60%** is reported (96 actions completed on time).
 
 The progress of actions delayed from Q1, Q2 and Q3 2023 is also included in this report, with just 12% of overdue actions completing in 2023 (5 of 42 actions). Combining delivery from Q1 to Q4 2023 results in a final implementation rate of **65%** **for CAP23** (188 of 290 actions completed)**.**
@@ -238,6 +240,8 @@ Further detail on high impact actions due in Q4 is provided next through sectora
 
 *Pages 12–15*
 
+#### **2** **Agriculture**
+
 Share of GHGs in Ireland in 2022
 
 Agriculture is the largest greenhouse gas (GHG) emitting sector in Ireland, responsible for 34.3% of national emissions in 2022. Methane, largely from producing beef and dairy, is the biggest sectoral source, accounting for c.68% of Irish agricultural GHGs. When combined with additional agriculture-related emissions from organic soils drained for farming uses (grasslands) currently accounted for in LULUCF, agricultural activity accounts for c.42% of total Irish emissions.
@@ -256,19 +260,19 @@ CAP24 commits to implement specific and targeted actions to drive the delivery o
 
 ![](assets/p013-f01.webp)
 
-#### *High Impact Action Completed* *in Q4* *2023:* *Agriculture*
+##### *High Impact Action Completed* *in Q4* *2023:* *Agriculture*
 
 **Did You Know?** Climate action advisory services to farmers are essential to transfer knowledge and skills from national research and policy to action on the ground. Supporting farmers with the right information, demonstration farms, data and online tools can help to build capacity for the implementation of climate action in the sector.
 
 **What's new?** Under Action RE/23/1/A in CAP23, Teagasc has established a Signpost Advisory Programme, with 21 Climate Advisors now actively engaging with farmers throughout the country. By the end of October, over 7,000 farmers had signed up to participate in this new advisory programme through 420 workshops. A new sustainability digital platform (AgNav) has also launched and is operating as a closed pilot for Bord Bia Quality Assured beef and dairy farmers. This tool will help individual farmers engage with the emissions profile for their farm and plan necessary actions to reduce them.
 
-#### *High Impact Action Delayed* *in Q4* *2023: Agriculture*
+##### *High Impact Action Delayed* *in Q4* *2023: Agriculture*
 
 **Did You Know?** Under Action AG/23/13, DAFM were due to deliver Ireland's first National Biomethane Strategy in Q3 2023. This action remained delayed in Q4 2023. It was published for public consultation at the end of January, ahead of consideration of the Plan by Government to allow for its finalisation.
 
 **Why is it needed?** Biomethane provides an income and land use diversification opportunity for farmers by using grass and other farm wastes (e.g. slurry) to produce renewable gas. A national strategy will help to identify actionable recommendations to stimulate a biomethane industry in Ireland and mobilise the 5.7 TWh target established in CAP23. With the aim of leading to voluntary reductions in livestock numbers on farm, biomethane, in turn, will also provide for emissions reductions in the transport and industry sectors as fossil fuels are displaced.
 
-#### *High Impact Action Delayed* *in Q4* *2023: Agriculture*
+##### *High Impact Action Delayed* *in Q4* *2023: Agriculture*
 
 **Did You Know?** Under Action AG/23/10, DAFM were due to publish a proposal for a cow reduction or an exit scheme. It did not complete in Q4 2023 and will carry forward for delivery and reporting under CAP24 as a high impact action for the sector.
 
@@ -279,6 +283,8 @@ CAP24 commits to implement specific and targeted actions to drive the delivery o
 ### Transport
 
 *Pages 16–18*
+
+#### **3** **Transport**
 
 **Share of GHGs**  **in Ireland in**  **2022** **17.1%**
 
@@ -307,7 +313,7 @@ Addressing emerging challenges and risks to abatement delivery is also central t
 ![](assets/p017-f01.webp)
 ![](assets/p017-f02.webp)
 
-#### Key Performance Indicators / 2030 Targets
+##### Key Performance Indicators / 2030 Targets
 
 ![](assets/p017-f03.webp)
 ![](assets/p017-f04.webp)
@@ -366,13 +372,13 @@ Based on Fuel Excise Clearances data which provide a proxy for sales and the ass
 
 ![](assets/p017-f11.webp)
 
-##### *High Impact Action Completed in Q4* *2023:* *Transport*
+###### *High Impact Action Completed in Q4* *2023:* *Transport*
 
 **Did You Know?** Providing more sustainable transport options for rural communities is key to achieving emissions reductions in the transport sector. Connecting Ireland, a major public transport initiative developed by the National Transport Authority (NTA), prioritises public transport projects that enhance regional and rural connectivity, improving the alternatives to private car use.
 
 **What's new?** Under Action TR/23/41(TF) in CAP23, Connecting Ireland Phase 2 introduced 24 new and 41 enhanced public transport services connecting approximately 194 towns nationwide. 94% of Carlow town's population is now within an 800-metre walk of a bus stop on the new town service network. In addition, the new Clonmel town service launched in December 2023 and has supported over 10,000 passenger journeys in its first month of operation. This expansion and increased frequency of public transport services in rural Ireland is an essential step towards the reduction in fossil-fuelled vehicle kilometres travelled by private cars.
 
-##### *High Impact Action Delayed in Q4* *2023: Transport*
+###### *High Impact Action Delayed in Q4* *2023: Transport*
 
 **Did You Know?** Under Action TR/23/19 in CAP23, a National Demand Management Strategy (DMS) was due to publish in Q4 2023. Strategy development is at an advanced stage, with a draft expected to be submitted to Government for approval to publish for public consultation in Q1 2024.
 
@@ -383,6 +389,8 @@ Based on Fuel Excise Clearances data which provide a proxy for sales and the ass
 ### Electricity
 
 *Pages 19–22*
+
+#### **4** **Electricity**
 
 Energy industries (primarily power generation) accounted for 14.4% of national emissions in 2022. Electricity emissions decreased by 2% in 2022 due to an increase in renewable (e.g. wind and solar) generation, coupled with reductions in coal, oil, and peat use. In 2022, renewables accounted for 38.6% of electricity generation in Ireland, an increase from 35% in 2021. CAP23 committed to achieving 80% of electricity demand from renewable sources by 2030. The proposed pathway to achieve our renewable ambition in the electricity sector is detailed in EirGrid's *Shaping*  *our Electricity Future*.
 
@@ -404,19 +412,19 @@ The electricity sector continues to face significant challenges, particularly gi
 
 ![](assets/p020-f01.webp)
 
-#### *High Impact Action Completed in Q4 2023: Electricity*
+##### *High Impact Action Completed in Q4 2023: Electricity*
 
 **Did You Know?** Currently, the Electricity Supply Board (ESB) owns the national grid infrastructure in Ireland. Private wires have the potential to provide off-grid solutions for the generation and supply of electricity. If private wires are enabled, this would allow parties other than ESB to install and own electricity infrastructure, outside the confines of their own property, and to transmit electricity. Off-grid solutions such as private wires may further assist in meeting our climate targets and sectoral emissions ceilings.
 
 **What's new?** In Q4 2023, DECC, under action EL/23/15, published a public consultation on private wires. The consultation ran from 18 August to 27 October 2023. This year DECC will publish a summary report of the consultation responses and will develop a policy on private wires.
 
-#### *High Impact Action Delayed in Q4 2023: Electricity*
+##### *High Impact Action Delayed in Q4 2023: Electricity*
 
 **Did You Know?** In Q4 2023, under action EL/23/2, DECC sought to publish the Renewable Electricity Spatial Policy Framework. The objective of this spatial policy framework is to effectively translate national renewable electricity objectives, including those outlined in CAP23, to the regional level and allocate spatial and generation capacity targets. This action did not complete in Q4 2023 as planned. Regional renewable electricity capacity targets are now proposed to be included in the review of the National Planning Framework which is due to be brought to Government in 2024.
 
 **Why is it needed?** The Renewable Electricity Spatial Policy Framework will set out the national policy framework for onshore renewable electricity (e.g. wind and solar infrastructure) across the country. The delay to the expansion of onshore renewable capacity, along with the continued use of coal in electricity generation, means that steeper emissions reductions will be required in the future to keep within established carbon budgets and sectoral emissions ceilings.
 
-#### *High Impact Action Delayed in Q4 2023: Electricity*
+##### *High Impact Action Delayed in Q4 2023: Electricity*
 
 **Did You Know?** The Electricity Demand Side Strategy, mandated in CAP23 under action EL/23/24, will consider the options on how all customer groups can bring greater flexibility to their energy consumption. For example, this can include by changing usage to avoid peak times thereby reducing pressure on the grid and assisting with energy security. The Commission for Regulation of Utilities (CRU) did not complete the action in Q4 as intended, but plan to publish their Energy Demand Strategy Package in Q1 2024.
 
@@ -427,6 +435,8 @@ The electricity sector continues to face significant challenges, particularly gi
 ### Buildings
 
 *Pages 23–26*
+
+#### **5** **Buildings**
 
 Share of GHGs in Ireland in 2022
 
@@ -505,19 +515,19 @@ Rollout of solar panels on all schools
 
 Rollout of Pathfinder Programme for cost effective public sector retrofitting
 
-##### *High Impact Action Complete in Q4* *2023: Buildings*
+###### *High Impact Action Complete in Q4* *2023: Buildings*
 
 **Did You Know?** Under action BE/23/5 in CAP23, DECC committed to provide a record budget allocation for SEAI residential and community retrofit schemes in 2023. This was confirmed in Q4, with preliminary data showing significant growth in the delivery of home energy upgrades supported by SEAI grants. Across schemes, over 47,800 property upgrades were supported in 2023 - a 76% increase on 2022. Of which, over 17,400 were upgraded to a Building Energy Rating of B2 or better - a 106% increase on 2022.
 
 **What's new?** Completion and continuation of this action is important to drive retrofit demand and activity at scale and support homeowners, businesses, and community organisations in the climate neutral transition. This will help to reduce emissions from buildings and create a host of additional benefits for occupants including warmer, more comfortable places to live and work, as well as helping to lower energy bills. 64,300 applications for grant support were received by SEAI in 2023 equating to a 28% increase on 2022 levels. This indicates a strong pipeline of works for 2024.
 
-#### *High Impact Action Delayed in Q4* *2023: Buildings*
+##### *High Impact Action Delayed in Q4* *2023: Buildings*
 
 **Did You Know?** A National Heat Policy Statement was due to publish in Q4 2023 under action BE/23/26. This Statement intended to build on findings of the National Heat Study conducted by SEAI that identified the options available to decarbonise Ireland's energy used for heating and cooling homes, businesses and industry. Screening on the Heat Policy Statement completed in Q4, and the outcome identified that a full Strategic Environmental Assessment (SEA) / Appropriate Assessment (AA) is required. Initial statutory consultations are progressing, but this delayed the finalisation of the Statement in Q4 as originally intended.
 
 **Why is it needed?** A National Heat Policy Statement is essential to provide clarity on planned pathways towards climate neutrality for Irish buildings. This includes, among other elements, decisions on the future use of fossil fuels in buildings, with implications for refurbishments, fuel purchases, renewable heat planning and planned boiler replacements. The publication of the Statement is essential to outline, to all stakeholders, the comprehensive approach to decarbonising the heat sector in Ireland.
 
-##### *High Impact Action Delayed in Q4 2023:* **Buildings** **(Commercial)**
+###### *High Impact Action Delayed in Q4 2023:* **Buildings** **(Commercial)**
 
 **Did You Know?** In CAP23, under the action BE/23/31, DETE were to develop a detailed roadmap for long-term decarbonisation of commercial buildings. This action is delayed but is expected to publish shortly once approved by the Commercial Built Environment Working Group and presented to Government for information. This is expected by the end of Q1 2024.
 
@@ -571,6 +581,8 @@ CAP24 acknowledges that it will be necessary to review and amend LULUCF activity
 
 *Pages 30–32*
 
+#### **7** **Industry**
+
 Share of GHGs in Ireland in 2022 9.7%
 
 Industrial emissions accounted for 9.7% of Ireland's total emissions in 2022, with manufacturing combustion and industrial processes as the key emissions sources. These emissions are largely affected by cement production in Ireland, with emissions increasing, for example, in times of economic boom and when Covid-19 restrictions relaxed.
@@ -587,13 +599,13 @@ The draft CAP24 notes the key measures to decarbonise the industry sector includ
 
 ![](assets/p031-f01.webp)
 
-#### *High Impact Action Delayed in Q4 2023:* **Industry**
+##### *High Impact Action Delayed in Q4 2023:* **Industry**
 
 **Did You Know?** Under action EN/23/3, DETE sought to prepare a decarbonisation roadmap for industrial heat in Q4 2023. This roadmap was delayed in Q4 but is now being reviewed in advance of publication, which is expected shortly. This work will be based on the recommendations of the SEAI National Heat Study which provides a comprehensive assessment of the options available to decarbonise Ireland's energy used for heating and cooling homes, businesses, and industry.
 
 **Why is it needed?** Carbon abatement in industry requires improvements in energy efficiency; greater electrification of low-to-medium temperature heating; and increased supply and use of biomethane and green hydrogen for higher temperature purposes. The National Heat Study notes that a clear signal is required for fuel switching in industry, which this action EN/23/3 could provide. A timetable for the phase out of fossil fuels, a switch to green hydrogen or biomethane use on the gas grid and a combination of the use of district heating and heat pumps will play a vital role in fast decarbonisation of industry in Ireland. This needs to be clearly mapped out to promote the required behavioural changes and investment.
 
-#### *High Impact Action Delayed in Q4 2023:* **Industry**
+##### *High Impact Action Delayed in Q4 2023:* **Industry**
 
 **Did You Know?** Under action EN/23/6, DECC were to conduct a feasibility assessment on carbon capture and storage (CCS). CCS involves capturing the carbon dioxide produced by power generation or industrial activity and then storing it through sequestering it in geological formations or within materials.
 

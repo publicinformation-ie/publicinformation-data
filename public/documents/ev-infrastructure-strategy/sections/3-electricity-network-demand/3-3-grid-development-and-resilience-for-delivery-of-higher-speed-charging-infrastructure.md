@@ -1,0 +1,9 @@
+# Grid Development and Resilience for Delivery of Higher-Speed Charging Infrastructure
+
+**Destination, en-route, and other fast-charging infrastructure is important for the continued**  **uptake of electric vehicles. Therefore, it is essential for the electricity grid to have the**  **capacity and resilience to support such demand. The grid must be supported by a smart and**  **equally-resilient charging network. Zero Emission Vehicles Ireland will intensively engage**  **with ESBN, EirGrid, CRU, and energy suppliers, as well as charge point and forecourt**  **operators, to ensure a timely and coordinated approach to energy provision and grid**  **management.**
+
+Even with off-peak overnight charging (AC 7 kW) as the baseline default charging option for most EV users, there remains a need for provision of higher-speed top-up charging at trip destinations or en route. In practice, this would involve higherspeed DC charging at power levels ranging from 50 kW up to 350 kW.
+
+on AFIR requirements, this number will need to increase to between 780-1,320 rapid-charging points.
+
+Delivering this ultra-rapid charging network will require a high level of planning as well as engagement with energy providers and electricity network operators. The energy demand for this will be significant, with power demands of above 2 MW required in some cases. This is equivalent to a connection for a large factory or 800-home housing estate. This will necessitate much planning, as well as deep reinforcement of the electricity network in some instances. It can take 90 working days to complete planning studies and develop a quotation for such a large installation. It is critical that ESB Networks are informed at the earliest stage of planning and that every EV charger is installed in compliance with all regulated connection policies and contractual agreements.

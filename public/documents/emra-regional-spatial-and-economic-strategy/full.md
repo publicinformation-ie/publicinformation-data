@@ -632,12 +632,6 @@ Ensure the long-term management of flood risk and build resilience to increased 
 
 ## Growth Strategy
 
-### Settlement Strategy
-
-*Pages 45–45*
-
-Figure 4.2 Settlement Strategy
-
 ### Growth Strategy
 
 *Pages 26–27*
@@ -998,6 +992,12 @@ The RSES has used a robust evidence based approach to derive a settlement hierar
 | Rural | Villages and the wider rural region | To be defined by development plans. | | | |
 
 #### **Settlement Strategy** **Regional Growth Centres** **Dublin City and Suburbs** **Key Towns** Support significant population Support the consolidation and Provide for the sustainable, re-intensification of and economic growth to drive compact, sequential growth and effective regional urban regeneration in the town infill/brownfield sites to development, with a vision for core of identified Key Towns by provide high density and consolidating the built footprint Athlone to act as a lead town people intensive uses within for the Midlands growing to Dundalk through a focus on regeneration the existing built up area and around 30,000 by 2031. The and development of identified ensure that the development vision for Drogheda and of future development areas is Key Town centre infill / co-ordinated with the delivery Dundalk is for both to reach a brownfield sites. target population in the region of key water and public transport infrastructure. of 50,000 by 2031. Longford **Drogheda** Navan Mullingar Swords **Athlone** **Maynooth** **Dublin City** Tullamore **O** Bray Portlaoise Wicklow/Rathnew Carlow/Graiguecullen **Rural Places** **Self-Sustaining Growth Towns** **Self-Sustaining Towns** Settlements with strong service and Some settlements, particularly those that Support the sustainable growth of rural areas employment functions may have the capacity have undergone rapid residential by promoting the revitalisation of rural towns to support a level of commensurate population expansion will require targeted investment and villages, including ready to go and employment growth to become more in local employment and services to grow regeneration projects coupled with investment self-sustaining, in line with their capacity of at a more sustainable level appropriate to where required in local employment and public transport, services and infrastructure, to their position in the hierarchy, to be services and targeted rural housing policies, to be determined by local authorities. determined by local authorities. be determined by local authorities. Dublin City & Suburbs Metropolitan Area **Dublin-Belfast Corridor** Core Region **Regional Growth Centres** Key road **Key Towns** Rail **Gateway Region**
+
+### Settlement Strategy
+
+*Pages 45–45*
+
+Figure 4.2 Settlement Strategy
 
 ### Deﬁning a Settlement Typology
 
@@ -2145,100 +2145,6 @@ The development of the proposed Metrolink project, subject to appraisal and deli
 
 \*Development at Fassaroe will be undertaken in collaboration between Wicklow County Council, Dún Laoghaire-Rathdown County Council and the transport agencies \*\*Dublin Enterprise Zone is not directly served by existing or planned rail and will require improve bus connections and demand management measures
 
-### Rural Places: Towns, Villages and the Countryside
-
-*Pages 133–135*
-
-Advanced manufacturing, smart manufacturing, biopharma, bioprocessing, applied nanotechnology, alcoholic beverages, marine energy, energy storage, wind energy, advance manufacturing, experiential tourism, and Fintech.
-
-The Action Plan for Rural Development set for 2020 aims to protect and promote the sense of place and culture and the quality, character and distinctiveness of the Irish rural landscape that make Ireland's rural areas authentic and attractive as places to live, work and visit.
-
-#### Regional Growth Centres: Athlone, Drogheda and Dundalk
-
-The current Action Plan places a major focus on strengthening Ireland's rural fabric and supporting the communities who live there; Planning for the future growth and development of rural areas, including addressing decline, with a special focus on activating the potential for the renewal and development of smaller towns and villages; Putting in place planning and investment policies to support job creation in the rural economy; addressing connectivity gaps; better co-ordination of existing investment programmes dealing with social inclusion, rural development and town and village renewal.
-
-The role of these Regional Growth Centres within the RSES is to serve as a focal point to gain critical mass and to deliver positive impacts to their surrounding areas and enhance overall regional and national growth (see Chapter 4 People and Place). A coordinated approach to infrastructure investment will be taken for the development of all urban centres and inter-connections in order to build greater levels of critical mass and to facilitate effective movement of goods and people internationally and nationally.
-
-#### Sectoral Opportunities Key Towns, Self- Sustaining Growth Towns, Self- Sustaining Towns and Rural Places
-
-The presence of Third level institutes in Athlone and Dundalk can play an increasingly strong role as key drivers of economic growth. These Technology and Innovation Poles envisage building facilities, developing the expertise and supportive capabilities of the Institutes of Technologies (IoTs) working with Enterprise Ireland (EI) and IDA. The IoTs can play a key role as drivers of enterprise activity across the Regions through inter-institutional connections and impactful collaboration.
-
-Precision farming, biotechnology, Tourism including experiential tourism, food and beverage products, functional food premium, renewable energy, solar energy microgeneration, wind energy, energy storage, and low carbon construction.
-
-The smaller towns and the rural economy are an important part of the social fabric in the Region. There is a need for promotion in rural places of new economic opportunities arising from digital connectivity and indigenous innovation and enterprise as well as more traditional natural and resource assets (e.g. food, energy, tourism), underpinned by the quality of life offering.
-
-Local authorities may leverage the Local Enterprise Office (LEO) network, Chambers of Commerce and business networks to expand and diversify their rural enterprise base (see Figures 6.5 and 6.6 Enterprise Development and Innovation Assets maps for Dublin and the Region).
-
-The Assembly, through its European functions, will assist in leveraging of the EU's Common Agricultural Policy to improve agricultural productivity, ensuring that farmers earn a reasonable living, help to address climate change, maintain rural areas and landscapes and keep the rural economy alive.
-
-New business formation and innovation in rural areas depend on drivers such as the presence of human capital, proximity and access to higher education institutions, ICT infrastructure including broadband, transport infrastructure and the presence of a wide sectoral mix.
-
-It is an ambition of the RSES to stimulate a greater number of start-ups, more export focussed companies, and to enhance the business survival rates overall in the Region. Many companies will continue to trade on the domestic market and they play an important role in Ireland's economy across a broad range of sectors and activities. In terms of employment-intensive sectors such as retail, tourism, construction, education and health, while these may not be the focus of an export-led technology-focussed economic strategy they are core employers in the Region and will continue to do so. These sectors also have significant implications for the RSO of placemaking and creating attractive environments in which to live and work.
-
-The Partnership Companies, Local Community Development Committees (LCDCs), Local Enterprise Centres and LECPs in rural areas should prioritise regeneration of town and village cores, promotion of local industry and enable the ambition of all places and enhance quality of life.
-
-#### **CASE STUDY:**
-
-#### **Irish Rural Link Programme**
-
-Irish Rural Link (IRL), is a national network of organisations and individuals campaigning for sustainable rural development in Ireland and Europe. IRL, a non-profit organisation directly represents over 600 community groups and is a member of the Community and Voluntary Pillar of Social Partnership.
-
-While the RSES seeks to anticipate and plan for jobs growth and economic development, new and unexpected opportunities for enterprise development are likely to arise for particular locational reasons, such as local resources, skills, assets, innovation or quality of life.
-
-The network provides a structure through which rural groups and individuals, representing disadvantaged rural communities, can articulate their common needs and priorities, share their experiences and present their case to policy-makers at local, national and European Level. Projects include the Farm Safety Programme, National Rural Network and Local Public Banking and a number of EU funded projects.25
-
-#### **CASE STUDY:**
-
-#### **Boyne Valley Food Hub**
-
-The Boyne Valley region has been synonymous with food production and trade as far back as 10,000 years ago. The Boyne Valley Food Hub is a flagship project of Boyne Valley Food Innovation District in partnership with local authorities and LEOs, Enterprise Ireland, Bord Bia, IDA, Teagasc and with leading universities and industry. The aim is to accelerate the growth of the agri-food sector through collaboration, innovation, and clustering to support scalable, sustainable and profitable food businesses in Meath, Louth, Kildare and Wicklow.
-
-Local authorities should enable the identification of regeneration and rural development projects within existing towns and villages by identifying and quantifying available land (serviced or with potential to be serviced) and vacant buildings. Cross-boundary and inter-regional partnerships should be prioritised and nurtured. For instance, the Upper Shannon Erne Future Economy Project brings together the counties of Cavan, Leitrim, Roscommon and Longford to explore and develop opportunities in renewable energy, tourism, and digital strategies.
-
-Boyne Valley Food Hub packages a number of industry deliverables including food units for start-up and scaling food business, a community kitchen, a Food Innovation and Research Lab and onsite food technologist and business development manager, to support food innovation programmes.
-
-#### **REGIONAL POLICY OBJECTIVES:**
-
-RPO 6.7: Support local authorities to develop sustainable and economically efficient rural economies through initiatives to enhance sectors such as agricultural and food, forestry, fishing and aquaculture, energy and extractive industries, the bioeconomy, tourism, and diversification into alternative on-farm and off-farm activities, while at the same time noting the importance of maintaining and protecting the natural landscape and built heritage.
-
-#### **Unexpected Opportunities for Enterprise Development**
-
-RPO 6.2: Support local authorities to ensure their LECPs and city and county development plans are sufficiently agile to account for unexpected opportunities, to accommodate valid propositions for enterprise development that may emerge and for which there are strong locational drivers that do not apply to the same extent elsewhere.
-
-RPO 6.8: To support the sustainable development of tourism in the Region in line with the strategic objectives of both Ireland's Ancient East and Ireland's Hidden Heartlands experience brand propositions.
-
-#### **REGIONAL POLICY OBJECTIVE:**
-
-#### **REGIONAL POLICY OBJECTIVES:**
-
-#### **Dublin - Belfast Economic Corridor**
-
-RPO 6.3: Support the effective planning and development of large centres of population and employment along the main economic corridor, in particular Drogheda and Dundalk.
-
-#### **Regional Enterprise Plans**
-
-RPO 6.9: The Regional Assembly supports the Regional Enterprise Plans to focus on;
-
-- Support a high level of economic success throughout the region by building on local strengths and regional innovation capacity.
-- Position and support the growth of the Midlands as an advanced manufacturing centre of excellence.
-- Leverage opportunities in big data and data analytics from iLOFAR.
-- Ensure that the Midlands is well positioned to address the challenges posed by the transition to a low carbon economy and renewable energy.
-- Increase enterprise engagement in innovation, research and development to ensure Dublin's continued competitiveness and productivity.
-- Build a pipeline of sustainable and scalable startups in Dublin and provide quality support.
-- Develop the Mid-East as a hub for the Screen Content Creation Sector.
-- Build an ecosystem framework to support the financial services, payments and agrifood sectors throughout the Region.
-- Develop a network of innovative co-working spaces in the region to mitigate long commuting times, promote remote working opportunities and life-style benefits.
-
-#### **REGIONAL POLICY OBJECTIVES:**
-
-#### **Rural Economy**
-
-RPO 6.4: Local authorities shall identify measures in LECPs for regeneration in small towns and villages cores.
-
-RPO 6.5: Local authorities shall explore projects in LECPs for the enhancement of the competitiveness of their rural areas by supporting innovation in rural economic development and enterprise through the diversification of the rural economy into new sectors and services, including ICT-based industries and those addressing climate change and sustainability. Cross-boundary and inter-regional partnerships are encouraged and they will be supported.
-
-RPO 6.6: Support local authorities to explore mechanisms for the emergence of a diversified sectoral mix in rural areas. This includes the identification of appropriate locations to drive regeneration of these rural towns and villages for example by the provision of serviced sites for housing and co-working/incubator space near Institutes of Technology to facilitate technological spillovers through greater connections and linkages.
-
 ### Enabling Infrastructure
 
 *Pages 106–106*
@@ -2714,7 +2620,101 @@ Key Towns, strong market/sub county towns are locations that have an economic fu
 
 #### Sectoral Opportunities Dublin-Belfast Economic Corridor (including Dundalk and Drogheda)
 
-### Speciﬁc Sectors: Retail, Tourism, Marine, Low Carbon Economy and Agriculture
+### Rural Places: Towns, Villages and the Countryside
+
+*Pages 133–135*
+
+Advanced manufacturing, smart manufacturing, biopharma, bioprocessing, applied nanotechnology, alcoholic beverages, marine energy, energy storage, wind energy, advance manufacturing, experiential tourism, and Fintech.
+
+The Action Plan for Rural Development set for 2020 aims to protect and promote the sense of place and culture and the quality, character and distinctiveness of the Irish rural landscape that make Ireland's rural areas authentic and attractive as places to live, work and visit.
+
+#### Regional Growth Centres: Athlone, Drogheda and Dundalk
+
+The current Action Plan places a major focus on strengthening Ireland's rural fabric and supporting the communities who live there; Planning for the future growth and development of rural areas, including addressing decline, with a special focus on activating the potential for the renewal and development of smaller towns and villages; Putting in place planning and investment policies to support job creation in the rural economy; addressing connectivity gaps; better co-ordination of existing investment programmes dealing with social inclusion, rural development and town and village renewal.
+
+The role of these Regional Growth Centres within the RSES is to serve as a focal point to gain critical mass and to deliver positive impacts to their surrounding areas and enhance overall regional and national growth (see Chapter 4 People and Place). A coordinated approach to infrastructure investment will be taken for the development of all urban centres and inter-connections in order to build greater levels of critical mass and to facilitate effective movement of goods and people internationally and nationally.
+
+#### Sectoral Opportunities Key Towns, Self- Sustaining Growth Towns, Self- Sustaining Towns and Rural Places
+
+The presence of Third level institutes in Athlone and Dundalk can play an increasingly strong role as key drivers of economic growth. These Technology and Innovation Poles envisage building facilities, developing the expertise and supportive capabilities of the Institutes of Technologies (IoTs) working with Enterprise Ireland (EI) and IDA. The IoTs can play a key role as drivers of enterprise activity across the Regions through inter-institutional connections and impactful collaboration.
+
+Precision farming, biotechnology, Tourism including experiential tourism, food and beverage products, functional food premium, renewable energy, solar energy microgeneration, wind energy, energy storage, and low carbon construction.
+
+The smaller towns and the rural economy are an important part of the social fabric in the Region. There is a need for promotion in rural places of new economic opportunities arising from digital connectivity and indigenous innovation and enterprise as well as more traditional natural and resource assets (e.g. food, energy, tourism), underpinned by the quality of life offering.
+
+Local authorities may leverage the Local Enterprise Office (LEO) network, Chambers of Commerce and business networks to expand and diversify their rural enterprise base (see Figures 6.5 and 6.6 Enterprise Development and Innovation Assets maps for Dublin and the Region).
+
+The Assembly, through its European functions, will assist in leveraging of the EU's Common Agricultural Policy to improve agricultural productivity, ensuring that farmers earn a reasonable living, help to address climate change, maintain rural areas and landscapes and keep the rural economy alive.
+
+New business formation and innovation in rural areas depend on drivers such as the presence of human capital, proximity and access to higher education institutions, ICT infrastructure including broadband, transport infrastructure and the presence of a wide sectoral mix.
+
+It is an ambition of the RSES to stimulate a greater number of start-ups, more export focussed companies, and to enhance the business survival rates overall in the Region. Many companies will continue to trade on the domestic market and they play an important role in Ireland's economy across a broad range of sectors and activities. In terms of employment-intensive sectors such as retail, tourism, construction, education and health, while these may not be the focus of an export-led technology-focussed economic strategy they are core employers in the Region and will continue to do so. These sectors also have significant implications for the RSO of placemaking and creating attractive environments in which to live and work.
+
+The Partnership Companies, Local Community Development Committees (LCDCs), Local Enterprise Centres and LECPs in rural areas should prioritise regeneration of town and village cores, promotion of local industry and enable the ambition of all places and enhance quality of life.
+
+#### **CASE STUDY:**
+
+#### **Irish Rural Link Programme**
+
+Irish Rural Link (IRL), is a national network of organisations and individuals campaigning for sustainable rural development in Ireland and Europe. IRL, a non-profit organisation directly represents over 600 community groups and is a member of the Community and Voluntary Pillar of Social Partnership.
+
+While the RSES seeks to anticipate and plan for jobs growth and economic development, new and unexpected opportunities for enterprise development are likely to arise for particular locational reasons, such as local resources, skills, assets, innovation or quality of life.
+
+The network provides a structure through which rural groups and individuals, representing disadvantaged rural communities, can articulate their common needs and priorities, share their experiences and present their case to policy-makers at local, national and European Level. Projects include the Farm Safety Programme, National Rural Network and Local Public Banking and a number of EU funded projects.25
+
+#### **CASE STUDY:**
+
+#### **Boyne Valley Food Hub**
+
+The Boyne Valley region has been synonymous with food production and trade as far back as 10,000 years ago. The Boyne Valley Food Hub is a flagship project of Boyne Valley Food Innovation District in partnership with local authorities and LEOs, Enterprise Ireland, Bord Bia, IDA, Teagasc and with leading universities and industry. The aim is to accelerate the growth of the agri-food sector through collaboration, innovation, and clustering to support scalable, sustainable and profitable food businesses in Meath, Louth, Kildare and Wicklow.
+
+Local authorities should enable the identification of regeneration and rural development projects within existing towns and villages by identifying and quantifying available land (serviced or with potential to be serviced) and vacant buildings. Cross-boundary and inter-regional partnerships should be prioritised and nurtured. For instance, the Upper Shannon Erne Future Economy Project brings together the counties of Cavan, Leitrim, Roscommon and Longford to explore and develop opportunities in renewable energy, tourism, and digital strategies.
+
+Boyne Valley Food Hub packages a number of industry deliverables including food units for start-up and scaling food business, a community kitchen, a Food Innovation and Research Lab and onsite food technologist and business development manager, to support food innovation programmes.
+
+#### **REGIONAL POLICY OBJECTIVES:**
+
+RPO 6.7: Support local authorities to develop sustainable and economically efficient rural economies through initiatives to enhance sectors such as agricultural and food, forestry, fishing and aquaculture, energy and extractive industries, the bioeconomy, tourism, and diversification into alternative on-farm and off-farm activities, while at the same time noting the importance of maintaining and protecting the natural landscape and built heritage.
+
+#### **Unexpected Opportunities for Enterprise Development**
+
+RPO 6.2: Support local authorities to ensure their LECPs and city and county development plans are sufficiently agile to account for unexpected opportunities, to accommodate valid propositions for enterprise development that may emerge and for which there are strong locational drivers that do not apply to the same extent elsewhere.
+
+RPO 6.8: To support the sustainable development of tourism in the Region in line with the strategic objectives of both Ireland's Ancient East and Ireland's Hidden Heartlands experience brand propositions.
+
+#### **REGIONAL POLICY OBJECTIVE:**
+
+#### **REGIONAL POLICY OBJECTIVES:**
+
+#### **Dublin - Belfast Economic Corridor**
+
+RPO 6.3: Support the effective planning and development of large centres of population and employment along the main economic corridor, in particular Drogheda and Dundalk.
+
+#### **Regional Enterprise Plans**
+
+RPO 6.9: The Regional Assembly supports the Regional Enterprise Plans to focus on;
+
+- Support a high level of economic success throughout the region by building on local strengths and regional innovation capacity.
+- Position and support the growth of the Midlands as an advanced manufacturing centre of excellence.
+- Leverage opportunities in big data and data analytics from iLOFAR.
+- Ensure that the Midlands is well positioned to address the challenges posed by the transition to a low carbon economy and renewable energy.
+- Increase enterprise engagement in innovation, research and development to ensure Dublin's continued competitiveness and productivity.
+- Build a pipeline of sustainable and scalable startups in Dublin and provide quality support.
+- Develop the Mid-East as a hub for the Screen Content Creation Sector.
+- Build an ecosystem framework to support the financial services, payments and agrifood sectors throughout the Region.
+- Develop a network of innovative co-working spaces in the region to mitigate long commuting times, promote remote working opportunities and life-style benefits.
+
+#### **REGIONAL POLICY OBJECTIVES:**
+
+#### **Rural Economy**
+
+RPO 6.4: Local authorities shall identify measures in LECPs for regeneration in small towns and villages cores.
+
+RPO 6.5: Local authorities shall explore projects in LECPs for the enhancement of the competitiveness of their rural areas by supporting innovation in rural economic development and enterprise through the diversification of the rural economy into new sectors and services, including ICT-based industries and those addressing climate change and sustainability. Cross-boundary and inter-regional partnerships are encouraged and they will be supported.
+
+RPO 6.6: Support local authorities to explore mechanisms for the emergence of a diversified sectoral mix in rural areas. This includes the identification of appropriate locations to drive regeneration of these rural towns and villages for example by the provision of serviced sites for housing and co-working/incubator space near Institutes of Technology to facilitate technological spillovers through greater connections and linkages.
+
+### Speciﬁc sectors: Retail, Tourism, Marine, Low Carbon Economy and Agriculture
 
 *Pages 136–141*
 
@@ -4404,62 +4404,6 @@ RPO 8.26: The EMRA supports the preparation of planning guidelines to facilitate
 
 ## Quality of Life
 
-### Healthy Placemaking
-
-*Pages 205–207*
-
-Figure 9.2 Healthy Placemaking Stategy
-
-#### **Recreation and Open Space**
-
-#### **REGIONAL POLICY OBJECTIVES:**
-
-The focus on compact growth and increased densities in urban areas will require a greater alignment between the development of communities and the provision and planning of open space to provide for the recreational and amenity needs of communities. The RSES supports the preparation of open space and parks strategies by local authorities, and for enhanced cross boundary collaboration to provide for a hierarchy of open space provision including regional scale open space and recreational facilities.
-
-#### **Healthy Placemaking**
-
-RPO 9.10 In planning for the creation of healthy and to the car and to prioritise and promote cycling and walking in the design of streets and public spaces. Local authorities shall have regard to the Guiding Principles for 'Healthy Placemaking' and 'Integration of Land Use and Transport' as set out in the RSES and to national policy as set out in 'Sustainable Residential Development in Urban Areas' and the 'Design Manual for Urban Roads and Streets (DMURS)'.
-
-Recreation infrastructure and green spaces which are attractive, rich in biodiversity and well connected are shown to contribute to improved physical and mental health. It is important to consider green space within a holistic framework as it can be enhanced through other means in the built environment including the quality of the surrounding environment, density of residences, land-use mix, connectedness and walkability. The presence of green spaces also has a role to play in reducing air pollution, mitigating floods, protecting wildlife and improving building energy performance.
-
-RPO 9.11: Local authorities shall support the preparation of Design Guidelines to provide for improvements in the appearance of streetscapes and for revitalising uses that build on the longer-term vision for space.
-
-RPO 9.12: In Planning policy formulation and implementation local authorities and other stakeholders shall be informed by the need to cater mitigation of the built environment, and in particular for the needs of an ageing population.
-
-Research shows that access to green spaces (parks, forests, fields, trees, etc.) and blues spaces (rivers, canals, lakes, coasts) also have clear health benefits. These green and blue spaces can be called green and blue infrastructure (GBI), see Case Study 'GBI Health'69. Green infrastructure in all its forms and multifunctionality is addressed in Chapter 7 Environment and Climate.
-
-RPO 9.13: Local authorities and relevant agencies shall ensure that new social infrastructure developments are accessible and inclusive for a range of users by adopting a universal design approach and provide for an age friendly society in which people of all
-
-#### CASE STUDY:
-
-#### **GBI Health**
-
-Research has shown that people in areas with more GBI (Green and Blue Infrastructure) tend to be healthier. GBI Health is a research project by NUI Maynooth, University College Dublin and the Eastern and Midland Regional Assembly that applied a health led approach to examine the strength of the effect that different types of GBI e.g. rivers versus parks, can have on human health.
-
-This research carried out an audit of Irish health data to identify areas of low and high health outcomes and used GIS mapping to determine what types of GBI were present at multiple scales (neighbourhood to region). The results of the spatial analysis and statistical modelling confirmed associations of good health outcomes with the presence of GBI and associations of poor health outcomes with lower levels of GBI. The results found stronger associations with green rather than with blue space.
-
-#### **GUIDING PRINCIPLES**
-
-#### **REGIONAL POLICY OBJECTIVES:**
-
-#### **Recreation and Open Space**
-
-In planning for recreation and open space local authorities should follow these Guiding Principles:
-
-RPO 9.14: Local authorities shall seek to support the planned provision of easily accessible social, community, cultural and recreational facilities and ensure that all communities have access to a range of facilities that meet the needs of the communities they serve.
-
-- Facilitate a sufficient supply of good quality sports and recreation facilities, including networks for walking, cycling and other activities and shall maximise the multiple use of such facilities by encouraging the co-location of services between sports providers, schools, colleges and other community facilities.
-- Support play policies to address the play and recreation needs of children and young people and ensure the integration of play provision and child-friendly neighbourhoods.
-- Provide for the development of dedicated youth spaces in key urban areas and the development of multifunction spaces in smaller communities / rural areas.
-
-RPO 9.15: Local authorities shall support the vision and objectives of the National Sports Policy, including working with local sports partnerships, clubs, communities and partnerships within and beyond sport, to increase sport and physical activity participation levels locally.
-
-RPO 9.16: Local authorities shall support the objectives of public health policy including Healthy Ireland and the National Physical Activity Plan, through integrating such policies, where appropriate and at the applicable scale, with planning policies contained in development plans.
-
-RPO 9.17: To support local authorities in the development of regional scale Open Space and Recreational facilities particularly those close to large or growing population centres in the Region.
-
-![](assets/p207-f01.webp)
-
 ### Introduction
 
 *Pages 198–199*
@@ -4663,6 +4607,62 @@ Guiding Principles for the creation of healthy and attractive places68, to ensur
 - Open space to be planned for on a multi-functional basis incorporating ecosystem services, climate change measures, Green Infrastructure and key landscape features in their design.
 
 #### Physical Infrastructure Promote good urban design to create vibrant urban centres and attractive, safe and accessible public spaces Healthy Placemaking Improve both physical and social infrastructure to attract wheatment and diversify local economies Improve both physical and social infrastructure to create places that are healthy and attractive to live, work, visit and invest in... Strong inclusive community. Strong inclusive community. Strong inclusive community. Strong inclusive community. Strong inclusive community. Strong inclusive community. Strong inclusive community. Strong inclusive are healthy and attractive to live, work, visit and invest in... Recreation and ogen space. Provide access to nature and green spaces, and play and active recreation opportunities. Sense of place Promote arts, culture and hentage led regeneration as key to our dentity and the character of places.
+
+### Healthy Placemaking
+
+*Pages 205–207*
+
+Figure 9.2 Healthy Placemaking Stategy
+
+#### **Recreation and Open Space**
+
+#### **REGIONAL POLICY OBJECTIVES:**
+
+The focus on compact growth and increased densities in urban areas will require a greater alignment between the development of communities and the provision and planning of open space to provide for the recreational and amenity needs of communities. The RSES supports the preparation of open space and parks strategies by local authorities, and for enhanced cross boundary collaboration to provide for a hierarchy of open space provision including regional scale open space and recreational facilities.
+
+#### **Healthy Placemaking**
+
+RPO 9.10 In planning for the creation of healthy and to the car and to prioritise and promote cycling and walking in the design of streets and public spaces. Local authorities shall have regard to the Guiding Principles for 'Healthy Placemaking' and 'Integration of Land Use and Transport' as set out in the RSES and to national policy as set out in 'Sustainable Residential Development in Urban Areas' and the 'Design Manual for Urban Roads and Streets (DMURS)'.
+
+Recreation infrastructure and green spaces which are attractive, rich in biodiversity and well connected are shown to contribute to improved physical and mental health. It is important to consider green space within a holistic framework as it can be enhanced through other means in the built environment including the quality of the surrounding environment, density of residences, land-use mix, connectedness and walkability. The presence of green spaces also has a role to play in reducing air pollution, mitigating floods, protecting wildlife and improving building energy performance.
+
+RPO 9.11: Local authorities shall support the preparation of Design Guidelines to provide for improvements in the appearance of streetscapes and for revitalising uses that build on the longer-term vision for space.
+
+RPO 9.12: In Planning policy formulation and implementation local authorities and other stakeholders shall be informed by the need to cater mitigation of the built environment, and in particular for the needs of an ageing population.
+
+Research shows that access to green spaces (parks, forests, fields, trees, etc.) and blues spaces (rivers, canals, lakes, coasts) also have clear health benefits. These green and blue spaces can be called green and blue infrastructure (GBI), see Case Study 'GBI Health'69. Green infrastructure in all its forms and multifunctionality is addressed in Chapter 7 Environment and Climate.
+
+RPO 9.13: Local authorities and relevant agencies shall ensure that new social infrastructure developments are accessible and inclusive for a range of users by adopting a universal design approach and provide for an age friendly society in which people of all
+
+#### CASE STUDY:
+
+#### **GBI Health**
+
+Research has shown that people in areas with more GBI (Green and Blue Infrastructure) tend to be healthier. GBI Health is a research project by NUI Maynooth, University College Dublin and the Eastern and Midland Regional Assembly that applied a health led approach to examine the strength of the effect that different types of GBI e.g. rivers versus parks, can have on human health.
+
+This research carried out an audit of Irish health data to identify areas of low and high health outcomes and used GIS mapping to determine what types of GBI were present at multiple scales (neighbourhood to region). The results of the spatial analysis and statistical modelling confirmed associations of good health outcomes with the presence of GBI and associations of poor health outcomes with lower levels of GBI. The results found stronger associations with green rather than with blue space.
+
+#### **GUIDING PRINCIPLES**
+
+#### **REGIONAL POLICY OBJECTIVES:**
+
+#### **Recreation and Open Space**
+
+In planning for recreation and open space local authorities should follow these Guiding Principles:
+
+RPO 9.14: Local authorities shall seek to support the planned provision of easily accessible social, community, cultural and recreational facilities and ensure that all communities have access to a range of facilities that meet the needs of the communities they serve.
+
+- Facilitate a sufficient supply of good quality sports and recreation facilities, including networks for walking, cycling and other activities and shall maximise the multiple use of such facilities by encouraging the co-location of services between sports providers, schools, colleges and other community facilities.
+- Support play policies to address the play and recreation needs of children and young people and ensure the integration of play provision and child-friendly neighbourhoods.
+- Provide for the development of dedicated youth spaces in key urban areas and the development of multifunction spaces in smaller communities / rural areas.
+
+RPO 9.15: Local authorities shall support the vision and objectives of the National Sports Policy, including working with local sports partnerships, clubs, communities and partnerships within and beyond sport, to increase sport and physical activity participation levels locally.
+
+RPO 9.16: Local authorities shall support the objectives of public health policy including Healthy Ireland and the National Physical Activity Plan, through integrating such policies, where appropriate and at the applicable scale, with planning policies contained in development plans.
+
+RPO 9.17: To support local authorities in the development of regional scale Open Space and Recreational facilities particularly those close to large or growing population centres in the Region.
+
+![](assets/p207-f01.webp)
 
 ### Social and Economic Opportunity
 

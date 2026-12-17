@@ -1,6 +1,6 @@
 # Climate Action Plan 2024
 
-> Department of Climate, Energy and the Environment — 25 chapters, 142 sections, 416 source pages.
+> Department of Climate, Energy and the Environment — 28 chapters, 142 sections, 416 source pages.
 > Source: https://assets.gov.ie/static/documents/climate-action-plan-2024-8ccbde73-e288-4241-8b26-6b4922389f25.pdf
 > Full text: full.md (derived from full.html)
 > Converted with Marker 1.10.2. Keep this credit if you republish the text.
@@ -9,11 +9,14 @@
 
 - [Front Matter](sections/front-matter/) — pages 1–7
   - [Front Matter](sections/front-matter/front-matter.html) — pages 1–7
-- [Foreword](sections/foreword/) — pages 8–23
+- [Foreword](sections/foreword/) — pages 8–9
   - [Foreword](sections/foreword/overview.html) — pages 8–9
-  - [Glossary of Acronyms](sections/foreword/glossary-of-acronyms.html) — pages 10–16
-  - [Executive Summary](sections/foreword/executive-summary.html) — pages 17–23
+- [Glossary of Acronyms](sections/glossary-of-acronyms/) — pages 10–16
+  - [Glossary of Acronyms](sections/glossary-of-acronyms/overview.html) — pages 10–16
+- [Executive Summary](sections/executive-summary/) — pages 17–23
+  - [Executive Summary](sections/executive-summary/overview.html) — pages 17–23
 - [The Critical Nature of the Challenge](sections/the-critical-nature-of-the-challenge/) — pages 24–32
+  - [The Critical Nature of the Challenge](sections/the-critical-nature-of-the-challenge/overview.html) — pages 24–24
   - [Introduction](sections/the-critical-nature-of-the-challenge/1-1-introduction.html) — pages 25–25
   - [Human Influence](sections/the-critical-nature-of-the-challenge/1-2-human-influence.html) — pages 25–26
   - [Paris Agreement](sections/the-critical-nature-of-the-challenge/1-3-paris-agreement.html) — pages 26–28
@@ -21,25 +24,25 @@
   - [European Green Deal](sections/the-critical-nature-of-the-challenge/1-5-european-green-deal.html) — pages 29–29
   - [Climate Action is Accelerating](sections/the-critical-nature-of-the-challenge/1-6-climate-action-is-accelerating.html) — pages 29–29
   - [Taking Action in Ireland](sections/the-critical-nature-of-the-challenge/1-7-taking-action-in-ireland.html) — pages 29–32
-  - [The Critical Nature of the Challenge](sections/the-critical-nature-of-the-challenge/overview.html) — pages 24–24
 - [Where We Stand](sections/where-we-stand/) — pages 33–42
+  - [Where We Stand](sections/where-we-stand/overview.html) — pages 33–33
   - [Trends in Ireland’s Emissions to Date](sections/where-we-stand/2-1-trends-in-ireland-s-emissions-to-date.html) — pages 34–37
   - [Ireland’s National Climate Targets](sections/where-we-stand/2-2-ireland-s-national-climate-targets.html) — pages 37–38
   - [Projections for Ireland’s Emissions](sections/where-we-stand/2-3-projections-for-ireland-s-emissions.html) — pages 39–42
-  - [Where We Stand](sections/where-we-stand/overview.html) — pages 33–33
 - [Policy to Date and Expected Impact of Planned Policies](sections/policy-to-date-and-expected-impact-of-planned-policies/) — pages 43–49
+  - [Policy to Date and Expected Impact of Planned Policies](sections/policy-to-date-and-expected-impact-of-planned-policies/overview.html) — pages 43–43
   - [Ireland’s Emissions Reduction Targets](sections/policy-to-date-and-expected-impact-of-planned-policies/3-1-ireland-s-emissions-reduction-targets.html) — pages 44–44
   - [Climate Action Plans](sections/policy-to-date-and-expected-impact-of-planned-policies/3-2-climate-action-plans.html) — pages 44–45
   - [Carbon Budgets and Sectoral Emissions Ceilings](sections/policy-to-date-and-expected-impact-of-planned-policies/3-3-carbon-budgets-and-sectoral-emissions-ceilings.html) — pages 46–49
-  - [Policy to Date and Expected Impact of Planned Policies](sections/policy-to-date-and-expected-impact-of-planned-policies/overview.html) — pages 43–43
 - [Research and Innovation](sections/research-and-innovation/) — pages 49–61
+  - [Research and Innovation](sections/research-and-innovation/overview.html) — pages 49–50
   - [Introduction](sections/research-and-innovation/4-1-introduction.html) — pages 51–51
   - [Current State of Play](sections/research-and-innovation/4-2-current-state-of-play.html) — pages 51–52
   - [Themes of Strategic Importance](sections/research-and-innovation/4-3-themes-of-strategic-importance.html) — pages 52–58
   - [A Strategic Approach to Climate Research and Innovation](sections/research-and-innovation/4-4-a-strategic-approach-to-climate-research-and-innovation.html) — pages 58–59
   - [Actions](sections/research-and-innovation/4-5-actions.html) — pages 60–61
-  - [Research and Innovation](sections/research-and-innovation/overview.html) — pages 49–50
 - [Choosing the Pathways](sections/choosing-the-pathways/) — pages 62–74
+  - [Choosing the Pathways](sections/choosing-the-pathways/overview.html) — pages 62–62
   - [Introduction](sections/choosing-the-pathways/5-1-introduction.html) — pages 63–63
   - [Sectoral Emissions Ceilings and Pathways](sections/choosing-the-pathways/5-2-sectoral-emissions-ceilings-and-pathways.html) — pages 63–63
   - [Emissions Trajectory and Projections](sections/choosing-the-pathways/5-3-emissions-trajectory-and-projections.html) — pages 63–66
@@ -48,8 +51,8 @@
   - [Measures to Address Unallocated Savings](sections/choosing-the-pathways/5-6-measures-to-address-unallocated-savings.html) — pages 68–71
   - [Benefits for Ireland](sections/choosing-the-pathways/5-7-benefits-for-ireland.html) — pages 71–72
   - [Actions](sections/choosing-the-pathways/5-8-actions.html) — pages 72–74
-  - [Choosing the Pathways](sections/choosing-the-pathways/overview.html) — pages 62–62
 - [Governance](sections/governance/) — pages 75–87
+  - [Governance](sections/governance/overview.html) — pages 75–75
   - [Introduction](sections/governance/6-1-introduction.html) — pages 76–76
   - [Review of Sectoral Emissions Ceiling Ministerial Accountability Framework](sections/governance/6-2-review-of-sectoral-emissions-ceiling-ministerial-accountability-framework.html) — pages 76–77
   - [Oversight of Government](sections/governance/6-3-oversight-of-government.html) — pages 77–78
@@ -59,36 +62,36 @@
   - [Alignment with Ireland’s Long-term Climate Strategy](sections/governance/6-7-alignment-with-ireland-s-long-term-climate-strategy.html) — pages 85–85
   - [Alignment with EU Governance and Reporting Framework](sections/governance/6-8-alignment-with-eu-governance-and-reporting-framework.html) — pages 85–86
   - [Actions](sections/governance/6-9-actions.html) — pages 86–87
-  - [Governance](sections/governance/overview.html) — pages 75–75
 - [Ensuring a Just Transition to a Climate Neutral Ireland](sections/ensuring-a-just-transition-to-a-climate-neutral-ireland/) — pages 88–98
+  - [Ensuring a Just Transition to a Climate Neutral Ireland](sections/ensuring-a-just-transition-to-a-climate-neutral-ireland/overview.html) — pages 88–88
   - [Introduction](sections/ensuring-a-just-transition-to-a-climate-neutral-ireland/7-1-introduction.html) — pages 89–89
   - [Just Transition Framework and Principles](sections/ensuring-a-just-transition-to-a-climate-neutral-ireland/7-2-just-transition-framework-and-principles.html) — pages 90–95
   - [Principle 3: The costs are shared so that the impact is equitable and existing inequalities are not exacerbated](sections/ensuring-a-just-transition-to-a-climate-neutral-ireland/7-5-principle-3-the-costs-are-shared-so-that-the-impact-is-equitable-and-existing-inequalities-are-not-exacerbated.html) — pages 96–97
   - [Actions](sections/ensuring-a-just-transition-to-a-climate-neutral-ireland/7-7-actions.html) — pages 97–98
-  - [Ensuring a Just Transition to a Climate Neutral Ireland](sections/ensuring-a-just-transition-to-a-climate-neutral-ireland/overview.html) — pages 88–88
 - [Delivering a Just Transition in the Midlands Region](sections/delivering-a-just-transition-in-the-midlands-region/) — pages 99–108
+  - [Delivering a Just Transition in the Midlands Region](sections/delivering-a-just-transition-in-the-midlands-region/overview.html) — pages 99–99
   - [Responding to the Transition](sections/delivering-a-just-transition-in-the-midlands-region/8-1-responding-to-the-transition.html) — pages 100–100
   - [Measures to Deliver a Just Transition in the Midlands](sections/delivering-a-just-transition-in-the-midlands-region/8-2-measures-to-deliver-a-just-transition-in-the-midlands.html) — pages 100–106
   - [Actions](sections/delivering-a-just-transition-in-the-midlands-region/8-3-actions.html) — pages 106–108
-  - [Delivering a Just Transition in the Midlands Region](sections/delivering-a-just-transition-in-the-midlands-region/overview.html) — pages 99–99
 - [Citizen Engagement](sections/citizen-engagement/) — pages 108–123
+  - [Citizen Engagement](sections/citizen-engagement/overview.html) — pages 108–109
   - [State of Play](sections/citizen-engagement/9-1-state-of-play.html) — pages 110–114
   - [Measures to Deliver Targets in 2024](sections/citizen-engagement/9-2-measures-to-deliver-targets-in-2024.html) — pages 114–120
   - [Impacts from a National Campaign of Communication and Engagement on Climate Action](sections/citizen-engagement/9-3-impacts-from-a-national-campaign-of-communication-and-engagement-on-climate-action.html) — pages 120–121
   - [Actions](sections/citizen-engagement/9-4-actions.html) — pages 121–123
-  - [Citizen Engagement](sections/citizen-engagement/overview.html) — pages 108–109
 - [Public Sector Leading by Example](sections/public-sector-leading-by-example/) — pages 123–140
+  - [Public Sector Leading by Example](sections/public-sector-leading-by-example/overview.html) — pages 123–124
   - [State of Play](sections/public-sector-leading-by-example/10-1-state-of-play.html) — pages 125–125
   - [2025 and 2030 Key Performance Indicators](sections/public-sector-leading-by-example/10-2-2025-and-2030-key-performance-indicators.html) — pages 126–128
   - [Measures to Deliver Target Impact](sections/public-sector-leading-by-example/10-3-measures-to-deliver-target-impact.html) — pages 128–138
   - [Actions](sections/public-sector-leading-by-example/10-4-actions.html) — pages 138–140
-  - [Public Sector Leading by Example](sections/public-sector-leading-by-example/overview.html) — pages 123–124
 - [Carbon Pricing and Cross-Cutting Policies](sections/carbon-pricing-and-cross-cutting-policies/) — pages 141–153
+  - [Carbon Pricing and Cross-Cutting Policies](sections/carbon-pricing-and-cross-cutting-policies/overview.html) — pages 141–141
   - [State of Play](sections/carbon-pricing-and-cross-cutting-policies/11-1-state-of-play.html) — pages 142–142
   - [Measures to Deliver Cross-cutting Policy Objectives](sections/carbon-pricing-and-cross-cutting-policies/11-2-measures-to-deliver-cross-cutting-policy-objectives.html) — pages 142–152
   - [Actions](sections/carbon-pricing-and-cross-cutting-policies/11-3-actions.html) — pages 152–153
-  - [Carbon Pricing and Cross-Cutting Policies](sections/carbon-pricing-and-cross-cutting-policies/overview.html) — pages 141–141
 - [Electricity](sections/electricity/) — pages 153–178
+  - [Electricity](sections/electricity/overview.html) — pages 153–155
   - [State of Play](sections/electricity/12-1-state-of-play.html) — pages 155–160
   - [Sectoral Ceiling and Carbon Budgets](sections/electricity/12-2-sectoral-ceiling-and-carbon-budgets.html) — pages 160–160
   - [Emissions Projections for Electricity](sections/electricity/12-3-emissions-projections-for-electricity.html) — pages 161–163
@@ -96,31 +99,31 @@
   - [Citizen Engagement](sections/electricity/12-4-citizen-engagement.html) — pages 169–170
   - [Just Transition](sections/electricity/12-5-just-transition.html) — pages 170–171
   - [Actions](sections/electricity/12-6-actions.html) — pages 171–178
-  - [Electricity](sections/electricity/overview.html) — pages 153–155
 - [Industry](sections/industry/) — pages 178–199
+  - [Industry](sections/industry/overview.html) — pages 178–180
   - [State of Play](sections/industry/13-1-state-of-play.html) — pages 180–184
   - [Sectoral Ceiling and Carbon Budgets](sections/industry/13-2-sectoral-ceiling-and-carbon-budgets.html) — pages 184–184
   - [2025 and 2030 KPIs](sections/industry/13-3-2025-and-2030-kpis.html) — pages 185–193
   - [Citizen Engagement](sections/industry/13-4-citizen-engagement.html) — pages 193–193
   - [Just Transition](sections/industry/13-5-just-transition.html) — pages 194–195
   - [Actions](sections/industry/13-6-actions.html) — pages 195–199
-  - [Industry](sections/industry/overview.html) — pages 178–180
 - [Built Environment](sections/built-environment/) — pages 199–231
+  - [Built Environment](sections/built-environment/overview.html) — pages 199–200
   - [State of Play](sections/built-environment/14-1-state-of-play.html) — pages 201–204
   - [Greenhouse Gas Emissions in the Built Environment](sections/built-environment/14-2-greenhouse-gas-emissions-in-the-built-environment.html) — pages 204–205
   - [Sectoral Emissions Ceilings in the Built Environment](sections/built-environment/14-3-sectoral-emissions-ceilings-in-the-built-environment.html) — pages 205–207
   - [2025 and 2030 KPIs](sections/built-environment/14-4-2025-and-2030-kpis.html) — pages 208–224
   - [Just Transition](sections/built-environment/14-5-just-transition.html) — pages 224–226
   - [Actions](sections/built-environment/14-6-actions.html) — pages 226–231
-  - [Built Environment](sections/built-environment/overview.html) — pages 199–200
 - [Transport](sections/transport/) — pages 232–273
+  - [Transport](sections/transport/overview.html) — pages 232–232
   - [State of Play](sections/transport/15-1-state-of-play.html) — pages 233–241
   - [Measures to Deliver Sectoral Emissions Ceilings](sections/transport/15-2-measures-to-deliver-sectoral-emissions-ceilings.html) — pages 242–259
   - [Targets and 2025 and 2030 KPIs](sections/transport/15-3-targets-and-2025-and-2030-kpis.html) — pages 259–263
   - [Just Transition](sections/transport/15-4-just-transition.html) — pages 264–265
   - [Actions](sections/transport/15-5-actions.html) — pages 265–273
-  - [Transport](sections/transport/overview.html) — pages 232–232
 - [Agriculture](sections/agriculture/) — pages 274–298
+  - [Agriculture](sections/agriculture/overview.html) — pages 274–276
   - [State of Play](sections/agriculture/16-1-state-of-play.html) — pages 277–281
   - [Sectoral Ceiling and Carbon Budgets](sections/agriculture/16-2-sectoral-ceiling-and-carbon-budgets.html) — pages 281–283
   - [2025 and 2030 KPIs Key Metrics](sections/agriculture/16-3-2025-and-2030-kpis-key-metrics.html) — pages 283–285
@@ -128,8 +131,8 @@
   - [Just Transition](sections/agriculture/16-5-just-transition.html) — pages 286–287
   - [Actions and Updates](sections/agriculture/16-6-actions-and-updates.html) — pages 287–293
   - [Actions](sections/agriculture/16-7-actions.html) — pages 293–298
-  - [Agriculture](sections/agriculture/overview.html) — pages 274–276
 - [Land Use, Land Use Change, and Forestry](sections/land-use-land-use-change-and-forestry/) — pages 298–327
+  - [Land Use, Land Use Change, and Forestry](sections/land-use-land-use-change-and-forestry/overview.html) — pages 298–300
   - [State of Play](sections/land-use-land-use-change-and-forestry/17-1-state-of-play.html) — pages 301–304
   - [A New Approach to Achieve our Goals for LULUCF](sections/land-use-land-use-change-and-forestry/17-2-a-new-approach-to-achieve-our-goals-for-lulucf.html) — pages 304–307
   - [Measures to Deliver Sectoral Abatement](sections/land-use-land-use-change-and-forestry/17-3-measures-to-deliver-sectoral-abatement.html) — pages 308–317
@@ -137,40 +140,40 @@
   - [2025 and 2030 KPIs](sections/land-use-land-use-change-and-forestry/17-5-2025-and-2030-kpis.html) — pages 319–319
   - [Just Transition](sections/land-use-land-use-change-and-forestry/17-6-just-transition.html) — pages 320–321
   - [Actions](sections/land-use-land-use-change-and-forestry/17-7-actions.html) — pages 322–327
-  - [Land Use, Land Use Change, and Forestry](sections/land-use-land-use-change-and-forestry/overview.html) — pages 298–300
 - [The Marine Environment](sections/the-marine-environment/) — pages 328–340
+  - [The Marine Environment](sections/the-marine-environment/overview.html) — pages 328–329
   - [State of Play](sections/the-marine-environment/18-1-state-of-play.html) — pages 330–334
   - [Measures to Deliver](sections/the-marine-environment/18-2-measures-to-deliver.html) — pages 335–338
   - [Actions](sections/the-marine-environment/18-3-actions.html) — pages 338–340
-  - [The Marine Environment](sections/the-marine-environment/overview.html) — pages 328–329
 - [Local Government](sections/local-government/) — pages 340–355
+  - [Local Government](sections/local-government/overview.html) — pages 340–341
   - [State of Play](sections/local-government/19-1-state-of-play.html) — pages 342–347
   - [Measures to Deliver](sections/local-government/19-2-measures-to-deliver.html) — pages 347–352
   - [Supporting Local Government Delivery](sections/local-government/19-3-supporting-local-government-delivery.html) — pages 352–353
   - [Actions](sections/local-government/19-4-actions.html) — pages 353–355
-  - [Local Government](sections/local-government/overview.html) — pages 340–341
 - [The Circular Economy and Other Emissions](sections/the-circular-economy-and-other-emissions/) — pages 355–369
+  - [The Circular Economy and Other Emissions](sections/the-circular-economy-and-other-emissions/overview.html) — pages 355–356
   - [State of Play – the Circular Economy](sections/the-circular-economy-and-other-emissions/20-1-state-of-play-the-circular-economy.html) — pages 357–358
   - [Measures to Deliver a Circular Economy](sections/the-circular-economy-and-other-emissions/20-2-measures-to-deliver-a-circular-economy.html) — pages 358–358
   - [Other (F-gases, Waste and Petroleum Refinement)](sections/the-circular-economy-and-other-emissions/20-3-other-f-gases-waste-and-petroleum-refinement.html) — pages 358–367
   - [Actions](sections/the-circular-economy-and-other-emissions/20-4-actions.html) — pages 368–369
-  - [The Circular Economy and Other Emissions](sections/the-circular-economy-and-other-emissions/overview.html) — pages 355–356
 - [International Climate Action](sections/international-climate-action/) — pages 369–380
+  - [International Climate Action](sections/international-climate-action/overview.html) — pages 369–371
   - [Introduction](sections/international-climate-action/21-1-introduction.html) — pages 372–373
   - [Developments in International Climate Policy](sections/international-climate-action/21-2-developments-in-international-climate-policy.html) — pages 373–377
   - [Principles for Climate Action](sections/international-climate-action/21-3-principles-for-climate-action.html) — pages 377–379
   - [Actions](sections/international-climate-action/21-4-actions.html) — pages 379–380
-  - [International Climate Action](sections/international-climate-action/overview.html) — pages 369–371
 - [Sustainable Development Goals](sections/sustainable-development-goals/) — pages 381–386
+  - [Sustainable Development Goals](sections/sustainable-development-goals/overview.html) — pages 381–381
   - [Background](sections/sustainable-development-goals/22-1-background.html) — pages 382–382
   - [The Contribution of the Climate Action Plan to the Sustainable Development Goals](sections/sustainable-development-goals/22-2-the-contribution-of-the-climate-action-plan-to-the-sustainable-development-goals.html) — pages 383–386
-  - [Sustainable Development Goals](sections/sustainable-development-goals/overview.html) — pages 381–381
-- [Adaptation](sections/adaptation/) — pages 386–416
+- [Adaptation](sections/adaptation/) — pages 386–400
+  - [Adaptation](sections/adaptation/overview.html) — pages 386–388
   - [What is Climate Adaptation?](sections/adaptation/23-1-what-is-climate-adaptation.html) — pages 389–390
   - [Global and EU Position](sections/adaptation/23-2-global-and-eu-position.html) — pages 390–392
   - [Policy Measures for Ireland](sections/adaptation/23-3-policy-measures-for-ireland.html) — pages 393–396
   - [Local Adaptation](sections/adaptation/23-4-local-adaptation.html) — pages 397–397
   - [Climate Impact Information for Ireland](sections/adaptation/23-5-climate-impact-information-for-ireland.html) — pages 397–398
   - [Actions](sections/adaptation/23-6-actions.html) — pages 398–400
-  - [Adaptation](sections/adaptation/overview.html) — pages 386–388
-  - [Appendix 1 Sectoral Emissions Graphics](sections/adaptation/appendix-1-sectoral-emissions-graphics.html) — pages 402–416
+- [Appendix 1 Sectoral Emissions Graphics](sections/appendix-1-sectoral-emissions-graphics/) — pages 402–416
+  - [Appendix 1 Sectoral Emissions Graphics](sections/appendix-1-sectoral-emissions-graphics/overview.html) — pages 402–416

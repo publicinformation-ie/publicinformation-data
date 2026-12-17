@@ -1,0 +1,5 @@
+# EU Taxonomy
+
+This aim of this Strategy is to communicate the high-level direction, consisting of a set of guiding principles, that will define the type of the actions that implementing authorities may take out to 2030 and beyond. It aims to identify where potential barriers to implementation exist and sets out a work programme to remove them. As it is not prescriptive on the nature of measures to be taken by implementing bodies, the full cost of measures to be deployed is not yet know.
+
+The EU Taxonomy for sustainable activities, established by EU Regulation 2020/852, is a classification system designed to guide investments towards environmentally sustainable economic activities. It aims to clarify what constitutes a sustainable activity and, in doing so, support the European Green Deal's goals of carbon neutrality and a circular economy. The regulation, which came into force in July 2020, lays the groundwork for the taxonomy, while the European Commission is elaborating on it through delegated and implementing acts.

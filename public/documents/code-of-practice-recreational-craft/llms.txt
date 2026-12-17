@@ -1,6 +1,6 @@
 # Code of Practice: The Safe Operation of Recreational Craft
 
-> Department of Transport — 19 chapters, 161 sections, 268 source pages.
+> Department of Transport — 19 chapters, 160 sections, 268 source pages.
 > Source: https://assets.gov.ie/static/documents/code-of-practice-for-the-safe-operation-of-recreational-craft-75c0ed13-84cb-40af-a689-.pdf
 > Full text: full.md (derived from full.html)
 > Converted with Marker 1.10.2. Keep this credit if you republish the text.
@@ -69,8 +69,8 @@
   - [Recommended safety equipment](sections/sail-and-motor-boats-coastal-operation/2-4-recommended-safety-equipment.html) — pages 78–83
   - [Special considerations for persons with disabilities and Competitive use – Yachts](sections/sail-and-motor-boats-coastal-operation/2-6-special-considerations-for-persons-with-disabilities.html) — pages 83–84
   - [Dive Boat operations](sections/sail-and-motor-boats-coastal-operation/2-8-dive-boat-operations.html) — pages 84–84
-  - [Training](sections/sail-and-motor-boats-coastal-operation/2-8-1-training.html) — pages 84–84
   - [Safety](sections/sail-and-motor-boats-coastal-operation/2-8-2-safety.html) — pages 84–85
+  - [Training](sections/sail-and-motor-boats-coastal-operation/2-8-1-training.html) — pages 84–84
   - [Pre-departure Checks and Briefing](sections/sail-and-motor-boats-coastal-operation/2-8-3-pre-departure-checks-and-briefing.html) — pages 85–85
   - [Traffic Report Message for Divers – Let the Coast Guard know](sections/sail-and-motor-boats-coastal-operation/2-8-4-traffic-report-message-for-divers-let-the-coast-guard-know.html) — pages 86–88
   - [National Association](sections/sail-and-motor-boats-coastal-operation/2-9-national-association.html) — pages 88–88
@@ -78,7 +78,6 @@
   - [Sea Angling Boats](sections/sail-and-motor-boats-coastal-operation/2-11-sea-angling-boats.html) — pages 89–91
 - [Sail and Motor Boats – Inland Waterways](sections/sail-and-motor-boats-inland-waterways/) — pages 92–103
   - [Sail and Motor Boats – Inland Waterways](sections/sail-and-motor-boats-inland-waterways/overview.html) — pages 92–95
-  - [Training](sections/sail-and-motor-boats-inland-waterways/3-1-training.html) — pages 96–96
   - [Category E](sections/sail-and-motor-boats-inland-waterways/3-2-1-category-e.html) — pages 96–96
   - [Category F](sections/sail-and-motor-boats-inland-waterways/3-2-2-category-f.html) — pages 96–96
   - [Recommended minimum safety equipment – Inland Waters](sections/sail-and-motor-boats-inland-waterways/3-2-recommended-minimum-safety-equipment-inland-waters.html) — pages 96–100
@@ -93,24 +92,24 @@
   - [National Association](sections/sailing-dinghies/4-4-national-association.html) — pages 108–109
 - [Personal Watercraft – Jet Skis and High Speed Power Boats](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/) — pages 109–119
   - [Personal Watercraft – Jet Skis and High Speed Power Boats](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/overview.html) — pages 109–113
-  - [Training](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-1-training.html) — pages 113–113
   - [Recommended equipment for personal watercraft](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-2-recommended-equipment-for-personal-watercraft.html) — pages 113–114
+  - [Training](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-1-training.html) — pages 113–113
   - [Personal equipment to be worn/carried by operator of the personal watercraft](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-3-personal-equipment-to-be-worn-carried-by-operator-of-the-personal-watercraft.html) — pages 114–114
   - [Emergency Procedures](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-4-2-emergency-procedures.html) — pages 114–114
   - [Personal watercraft operations](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-4-personal-watercraft-operations.html) — pages 114–114
   - [Prior to entering the water (Pre-Launch Checks)](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-4-1-prior-to-entering-the-water-pre-launch-checks.html) — pages 114–115
   - [On the water](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-4-3-on-the-water.html) — pages 115–115
-  - [Offshore Cruising](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-5-offshore-cruising.html) — pages 115–116
-  - [National Association](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-6-national-association.html) — pages 116–116
+  - [Offshore Cruising](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-5-offshore-cruising.html) — pages 115–115
   - [Personal Watercraft Safety Checklist](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-7-personal-watercraft-safety-checklist.html) — pages 116–116
   - [High Speed Power/Sports Boats – Operation and handling](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-8-high-speed-power-sports-boats-operation-and-handling.html) — pages 116–117
+  - [National Association](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-6-national-association.html) — pages 116–116
   - [On the water:](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-8-2-on-the-water.html) — pages 117–117
   - [Pre-departure Checks:](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-8-1-pre-departure-checks.html) — pages 117–118
   - [Waterskiing, Wakeboarding and towed rides](sections/personal-watercraft-jet-skis-and-high-speed-power-boats/5-9-waterskiing-wakeboarding-and-towed-rides.html) — pages 118–119
 - [Windsurfing, Foiling and Kitesurfing](sections/windsurfing-foiling-and-kitesurfing/) — pages 120–129
-  - [Windsurfing, Foiling and Kitesurfing](sections/windsurfing-foiling-and-kitesurfing/overview.html) — pages 120–123
-  - [Training](sections/windsurfing-foiling-and-kitesurfing/6-1-training.html) — pages 123–123
+  - [Windsurfing, Foiling and Kitesurfing](sections/windsurfing-foiling-and-kitesurfing/overview.html) — pages 120–122
   - [Windsurfing Safety](sections/windsurfing-foiling-and-kitesurfing/6-2-windsurfing-safety.html) — pages 123–123
+  - [Training](sections/windsurfing-foiling-and-kitesurfing/6-1-training.html) — pages 123–123
   - [Prior to entering the water](sections/windsurfing-foiling-and-kitesurfing/6-2-1-prior-to-entering-the-water.html) — pages 123–124
   - [On the water](sections/windsurfing-foiling-and-kitesurfing/6-2-2-on-the-water.html) — pages 124–125
   - [Safe Surfing Guidelines](sections/windsurfing-foiling-and-kitesurfing/6-4-1-safe-surfing-guidelines.html) — pages 125–125
@@ -120,10 +119,10 @@
   - [Kitesurfing Safety](sections/windsurfing-foiling-and-kitesurfing/6-4-3-kitesurfing-safety.html) — pages 127–129
 - [Canoeing/Kayaking and Stand-Up Paddle Boarding](sections/canoeing-kayaking-and-stand-up-paddle-boarding/) — pages 129–141
   - [Canoeing/Kayaking and Stand-Up Paddle Boarding](sections/canoeing-kayaking-and-stand-up-paddle-boarding/overview.html) — pages 129–133
-  - [Training](sections/canoeing-kayaking-and-stand-up-paddle-boarding/7-1-training.html) — pages 133–135
   - [Prior to entering the water](sections/canoeing-kayaking-and-stand-up-paddle-boarding/7-2-prior-to-entering-the-water.html) — pages 133–133
-  - [Personal Safety Equipment](sections/canoeing-kayaking-and-stand-up-paddle-boarding/7-3-personal-safety-equipment.html) — pages 135–135
+  - [Training](sections/canoeing-kayaking-and-stand-up-paddle-boarding/7-1-training.html) — pages 133–135
   - [Sea Kayaking](sections/canoeing-kayaking-and-stand-up-paddle-boarding/7-4-sea-kayaking.html) — pages 135–135
+  - [Personal Safety Equipment](sections/canoeing-kayaking-and-stand-up-paddle-boarding/7-3-personal-safety-equipment.html) — pages 135–135
   - [River Kayaking/Canoeing](sections/canoeing-kayaking-and-stand-up-paddle-boarding/7-5-river-kayaking-canoeing.html) — pages 136–138
   - [National Association for canoe and kayak activities](sections/canoeing-kayaking-and-stand-up-paddle-boarding/7-6-national-association-for-canoe-and-kayak-activities.html) — pages 138–138
   - [Stand-Up Paddle Boards (SUPs)](sections/canoeing-kayaking-and-stand-up-paddle-boarding/7-7-stand-up-paddle-boards-sups.html) — pages 138–139

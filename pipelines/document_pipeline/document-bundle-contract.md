@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-10
 **Status:** Authoritative. Both repos plan against this file. Current contract
-version: **3.2.0** (2026-12-17). Earlier versions are in section 8.
+version: **3.3.0** (2026-12-17). Earlier versions are in section 8.
 **Producer:** `publicinformation-data`, `pipelines/document_pipeline/steps/publish_bundles/`
 **Consumer:** `publicinformation-web`, a new `scripts/seed/documents.ts` stage
 
@@ -40,6 +40,8 @@ https://data.publicinformation.ie/documents/<doc-slug>/bundle.tar.gz
 https://data.publicinformation.ie/documents/<doc-slug>/llms.txt
 https://data.publicinformation.ie/documents/<doc-slug>/full.md
 https://data.publicinformation.ie/documents/<doc-slug>/full.html
+https://data.publicinformation.ie/documents/<doc-slug>/toc.json
+https://data.publicinformation.ie/documents/<doc-slug>/sections/<chapter-slug>/<section-slug>.md
 ```
 
 `bundle.tar.gz` is a gzipped tar carrying all of a document's HTML sections and
@@ -52,9 +54,12 @@ images. One archive per document, rather than thousands of loose files, because:
 - The web build fetches one object per document instead of one per asset.
 - `bundle_sha256` in `index.json` gives the seed a cheap skip-if-unchanged check.
 
-`llms.txt`, `full.md` and `full.html` are published **both** inside the bundle
-and as loose files at the URLs above, so an LLM or crawler can fetch them without
-unpacking. The `full.md` URL is unchanged from 1.x.
+`llms.txt`, `full.md`, `full.html` and `toc.json` are published **both** inside
+the bundle and as loose files at the URLs above, so an LLM or crawler can fetch
+them without unpacking. The `full.md` URL is unchanged from 1.x. Per-section
+Markdown (`.md`) is published **loose only** at the path named by the section's
+`md_file` (`sections/<chapter-slug>/<section-slug>.md`); it is never inside the
+bundle.
 
 ---
 
@@ -65,7 +70,7 @@ fail to build.
 
 ```json
 {
-  "version": "3.2.0",
+  "version": "3.3.0",
   "generated_at": "2026-08-10T09:14:22Z",
   "documents": [
     {
@@ -142,6 +147,7 @@ document that disappears from `index.json` should disappear from the site.
 
 ```
 meta.json
+toc.json
 llms.txt
 full.html
 full.md
@@ -150,9 +156,11 @@ sections/<chapter-slug>/<section-slug>.html
 assets/<asset-id>.webp
 ```
 
-A bundle contains these files and nothing else. In particular a 3.0.0 bundle has
+A bundle contains these files and nothing else. In particular a 3.x bundle has
 **no** `sections/**/*.md`; every section file listed in `meta.json` ends in
 `.html` and exists in the bundle, and `style.css` exists at the bundle root.
+Per-section Markdown is published loose beside the bundle only (section §2 and
+`md_file` in §4 `meta.json`).
 
 - `style.css` is the standard stylesheet for document HTML: one deterministic
   file giving every element of the section subset a consistent default
@@ -202,16 +210,25 @@ title, order and pages live.
     {
       "slug": "10-walking-accessibility-and-public-realm",
       "title": "10 Walking, Accessibility and Public Realm",
+      "title_source": "source",
+      "title_confidence": "high",
       "order": 1000,
+      "number": "10",
       "source_pages": [94, 118],
+      "word_count": 812,
+      "table_word_count": 120,
       "sections": [
         {
           "slug": "10-1-introduction",
           "title": "10.1 Introduction",
+          "title_source": "source",
+          "title_confidence": "high",
           "order": 1001,
           "file": "sections/10-walking-accessibility-and-public-realm/10-1-introduction.html",
+          "md_file": "sections/10-walking-accessibility-and-public-realm/10-1-introduction.md",
           "source_pages": [94, 96],
           "word_count": 812,
+          "table_word_count": 120,
           "assets": ["p094-f01.webp"],
           "ocr_pages": [95]
         }
@@ -259,6 +276,81 @@ across the whole document without parsing slugs. Chapters use `* 100 + 0`.
 
 Unchanged from 1.x: `slug`, `title`, `order`, `source_pages`, `word_count`, the
 `chapters` tree and `coverage.page_count`/`gaps`/`overlaps`.
+
+**New in 3.3.0**
+
+| Field | Meaning |
+|---|---|
+| chapter `number` | Nullable string. The printed chapter number from the document's printed contents list (`"10"`), not its positional index (`order`). Null when the source prints none. |
+| chapter/section `title_source` | `source` (tree or printed contents), `derived` (first non-artefact heading, page label, or the fixed `Front Matter` label) or `override` (curated `section_titles` in `documents.yml`, or an `override.json` title). |
+| chapter/section `title_confidence` | `high` for `source`/`override` titles, the fixed front-matter label, and structured documents; `low` for derived titles and for dominant unstructured nodes (a section holding 90% or more of the document's words, or such a chapter with fewer than two `source`/`override` sections). |
+| section `table_word_count` | Words inside `<table>` elements of the section's HTML (a subset of `word_count`). Chapter `table_word_count` is the sum of its sections. |
+| section `md_file` | Relative path of the loose per-section Markdown, `sections/<chapter-slug>/<section-slug>.md`. |
+| chapter `word_count` | The sum of its sections' `word_count`. |
+
+**Word counts.** `word_count` is the number of visible words in the section body,
+tables included. Every HTML tag boundary is a word separator, so
+`<th>Action<br>Number</th><th>Actions</th>` yields `Action`, `Number`, `Actions`
+(three words), not one joined token. `table_word_count` counts the words inside
+`<table>` elements. `full.md` adds its own headings, page labels and Markdown
+syntax, so its split differs. Values may change when the tokenisation was fixed
+(changed in 3.3.0); the definition is the contract.
+
+### `toc.json`
+
+The compact per-document table of contents, built from `meta.json` so the two
+cannot disagree, and published both inside the bundle and loose. Keys are fixed
+and there are no timestamps, so builds are reproducible. It carries no assets.
+
+```json
+{
+  "doc_slug": "gda-transport-strategy-2022-2042",
+  "title": "Greater Dublin Area Transport Strategy 2022–2042",
+  "page_count": 412,
+  "contract_version": "3.3.0",
+  "printed_contents": [
+    {"title": "Foreword", "number": null, "level": 1, "source_page": 8},
+    {"title": "The Critical Nature of the Challenge", "number": "1", "level": 1, "source_page": 23}
+  ],
+  "chapters": [
+    {
+      "slug": "10-walking-accessibility-and-public-realm",
+      "title": "10 Walking, Accessibility and Public Realm",
+      "title_source": "source",
+      "title_confidence": "high",
+      "number": "10",
+      "source_pages": [94, 118],
+      "word_count": 812,
+      "table_word_count": 120,
+      "action_count": 0,
+      "action_count_by_theme": {},
+      "sections": [
+        {
+          "slug": "10-1-introduction",
+          "title": "10.1 Introduction",
+          "title_source": "source",
+          "title_confidence": "high",
+          "source_pages": [94, 96],
+          "word_count": 812,
+          "table_word_count": 120,
+          "action_count": 0,
+          "action_count_by_theme": {},
+          "md_file": "sections/10-walking-accessibility-and-public-realm/10-1-introduction.md"
+        }
+      ]
+    }
+  ]
+}
+```
+
+| Field | Guarantee |
+|---|---|
+| `doc_slug`, `title`, `page_count` | Same as `meta.json` and `index.json`. |
+| `contract_version` | The contract version at publish time (`3.3.0`). |
+| `printed_contents` | The parsed printed contents list, in printed order: `title`, `number` (printed heading number or null), `level` (1-based printed level) and `source_page` (printed page number, roman or null when none). Empty when the document prints no parseable contents list. |
+| chapter/section `slug`, `title`, `title_source`, `title_confidence`, `source_pages`, `word_count`, `table_word_count`, `md_file` | Equal to the same field in `meta.json`, in the same order. Chapters add `number`; sections add `md_file`; chapters also nest `sections`. |
+| chapter and section `action_count`, `action_count_by_theme` | Null when the document has no `actions.json`. When it does, the section count is the number of rows whose `chapter_slug`/`section_slug` name it, and `action_count_by_theme` maps sector code (from `cap-sectors`) to count for the same rows (null sectors are not themed). A chapter sums its sections; rows with null slugs count in no chapter. |
+| chapter `source_pages` | Span of its first section's first page to its last section's last page, with sections in source page order. |
 
 **New in 3.2.0**
 
@@ -404,7 +496,8 @@ the same `bundle_sha256`.
 - `full.html` (inside the bundle and loose) is a **complete standalone HTML
   document**: doctype, `<head>` with charset, title, the bundle stylesheet
   embedded plus the separate page-frame rule, then the body. Its body is the
-  document's sections
+  document's sections, published in source page order within each chapter (each
+  chapter's opening pages such as Key Messages come before its action tables)
   concatenated: an `<h1>` for the
   document, an `<h2>` per chapter, then each section's title as an `<h3>`, with
   the section's own headings shifted down by two levels (`h2`→`h4`, `h3`→`h5`,
@@ -528,6 +621,16 @@ OCR models are in scope: they are pinned and recorded in `meta.json` (section 4)
 
 Version history:
 
+- 3.3.0 (2026-12-17) — **non-breaking.** `toc.json` joins the bundle and loose
+  files; loose per-section Markdown is published at `md_file`; `meta.json`
+  gains chapter `number`/`title_source`/`title_confidence`/`word_count`/
+  `table_word_count` and section `title_source`/`title_confidence`/
+  `table_word_count`/`md_file`; the word-count definition is fixed (tag
+  boundaries separate words, so counts change); section order within a chapter
+  follows source pages. Layout, section format and slugs change only for the
+  four documents named in the migration notes. `index.json` `version` is
+  `"3.3.0"`; every `bundle_sha256` changes because `toc.json` and metadata
+  change.
 - 3.2.0 (2026-12-17) — **non-breaking.** `meta.json` gains a document-level
   `companions` list (curated fields plus `expected_action_count`), and every
   `index.json` `documents[]` and `failed[]` entry gains `companions` with the
@@ -629,6 +732,23 @@ publish commit.
 - In loose/bundled `full.html` the embedded CSS is now `style.css` plus one
   trailing page-frame `body` rule; treat the first rules as the bundle
   stylesheet.
+
+**Migration notes for consumers (3.2.0 to 3.3.0)**
+
+- Accept `version` `"3.3.0"` (any 3.x check already passes) and ignore files
+  and fields you do not use; nothing was removed or retyped. A missing
+  `toc.json` or `md_file` file means the consumer is reading an older bundle.
+- Read `toc.json` (in the bundle or loose) for a compact table of contents;
+  read each section's Markdown from the loose path in `md_file` when present.
+  `sections/**/*.md` is never inside the bundle.
+- Word counts changed under the fixed tokenisation; do not compare old and new
+  `word_count` values as if the definition had not changed.
+- Four documents were re-cut once and have new section URLs:
+  `climate-action-plan-2026-q1-q2-legacy-progress-report` (the 26 legacy-report
+  entries get reviewed web redirects), `climate-action-plan-2025-q2-q3-progress-report`,
+  `climate-action-plan-2025-q4-progress-report` and `climate-action-plan-2024`.
+  Every other document keeps its slugs. Each re-cut publishes an old-to-new
+  path list for the web redirect map.
 
 **Migration notes for consumers (3.1.0 to 3.2.0)**
 

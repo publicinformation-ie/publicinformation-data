@@ -1,0 +1,9 @@
+# Sectoral Emissions Ceilings and Pathways
+
+## 5.2. Sectoral Emissions Ceilings and Pathways
+
+Achieving the sectoral emissions ceilings will require ambitious climate action across all parts of the economy. Table 3.2 in chapter 3 illustrates the emissions reductions for each sector as required by the sectoral emissions ceilings for each carbon budget period.
+
+Sectoral pathways to achieve the sectoral emissions ceilings were agreed, backed by specific measures and actions for each sector. Key performance indicators are used to track progress towards emissions targets and enable each sector to gauge the need for additional corrective actions, as required by the Climate Act.
+
+The sectoral emissions ceilings and the pathways detailed in Climate Action Plan 2023 (CAP23) were largely based on analytical work produced by the Department of the Environment, Climate and Communications. In Climate Action Plan 2024 (CAP24), this has been enhanced as many sectors have developed their own independent but complementary analytical approaches. This allows for deeper insight into the decarbonisation measures available to the sector and their associated abatement potential, ultimately building confidence in each sector's emissions reduction pathway. For example, the agriculture sector now benefits from updated modelling of emissions reduction measures in the 2023 Teagasc Marginal Abatement Cost Curve (MACC); the pathway for the electricity sector is detailed in EirGrid's *Shaping our Electricity Future*; and the National Transport Authority have modelled the measures underpinning the pathway for the transport sector. It should be noted that the abatement figures in CAP24 may not precisely bridge from 2018 emissions to the 2030 target because some abatement is needed to address assumed growth in underlying economic activity (e.g., in electricity, some abatement measures are needed to address growth in electricity demand).

@@ -1905,12 +1905,6 @@ Irish Sailing provides Dive Boat Coxswain courses from time to time. There are a
 
 #### **2.8 Dive Boat operations** **2.8.1 Training**
 
-### Training
-
-*Pages 84–84*
-
-Dive boat operators are recommended to undertake appropriate training and survival courses. Training courses cover a range of important safety issues including dive planning and preparation, navigation and safety equipment, diving in low-visibility conditions, how to deal with out-ofair emergencies, the use of surface marker buoys and how to call for help and deal with an emergency on the surface.
-
 ### Safety
 
 *Pages 84–85*
@@ -1929,6 +1923,12 @@ All dive boats should have their engine in neutral when deploying and recovering
 - Ensure all equipment carried on the craft is stowed correctly to ensure that the stability and safety of the craft is not compromised.
 - Correct flag and signals must be displayed to indicate to other boat users that there are divers in the water.
 - International Code of signals Flag "A". "I have a diver down, keep
+
+### Training
+
+*Pages 84–84*
+
+Dive boat operators are recommended to undertake appropriate training and survival courses. Training courses cover a range of important safety issues including dive planning and preparation, navigation and safety equipment, diving in low-visibility conditions, how to deal with out-ofair emergencies, the use of surface marker buoys and how to call for help and deal with an emergency on the surface.
 
 ### Pre-departure Checks and Briefing
 
@@ -2130,15 +2130,11 @@ Other waterways may be under the administration of the relevant local authority/
 
 A Navigational Guide to the Shannon, Shannon-Erne and Erne Waterways is also available to purchase from a number of outlets.
 
-### Training
+### Category E
 
 *Pages 96–96*
 
 #### **3.1 Training**
-
-### Category E
-
-*Pages 96–96*
 
 It is recommended that persons participating in sail and motorboat craft activities undertake appropriate training. A number of training schemes and approved courses are available and information can be obtained directly from course providers.
 
@@ -2493,14 +2489,6 @@ A PWC is a watercraft that is less than 4.88 metres (16 feet) long, propelled by
 - Basic first aid kit.
 - PWC should be equipped with a lanyard/kill cord to cut out the engine; the lanyard/kill cord must be attached to the operator's body, clothing, or PFD/lifejacket. A spare lanyard/kill cord should always be carried on board.
 
-### Training
-
-*Pages 113–113*
-
-It is recommended that persons operating a PWC undertake appropriate training. There are a number of training schemes and approved courses available and information can be obtained directly from course providers (see Appendix 9 for details of course providers).
-
-![](assets/p113-f02.webp)
-
 ### Recommended equipment for personal watercraft
 
 *Pages 113–114*
@@ -2518,6 +2506,16 @@ It is recommended that persons operating a PWC undertake appropriate training. T
 - Ensure all engine access and storage doors are correctly secured and sealed.
 - Be aware of correct procedures for launching and recovery of a PWC using a trailer.
 - Operators should be familiar with and have practiced the procedure for righting a capsized boat. Rolling a craft over the wrong way may result in water entering into the engine, causing serious damage to it and rendering the PWC inoperative.
+
+### Training
+
+*Pages 113–113*
+
+#### **5.1 Training**
+
+It is recommended that persons operating a PWC undertake appropriate training. There are a number of training schemes and approved courses available and information can be obtained directly from course providers (see Appendix 9 for details of course providers).
+
+![](assets/p113-f02.webp)
 
 ### Personal equipment to be worn/carried by operator of the personal watercraft
 
@@ -2574,7 +2572,7 @@ possible to get out of the water, wearing your PFD/lifejacket will help increase
 
 ### Offshore Cruising
 
-*Pages 115–116*
+*Pages 115–115*
 
 Subject to suitable weather and sea conditions, these craft are capable of undertaking coastal or offshore passages.
 
@@ -2589,31 +2587,6 @@ It is recommended that the following are carried on board:
 - Chart of sea area.
 
 The majority of PWCs are not fitted with navigation lights, which the law requires for operating at night. Therefore the use of such PWCs is restricted to a period between sunrise and sunset.
-
-| Pre-Launch Checks | Tickbox |
-| --- | --- |
-| Local bye-laws/speed restrictions |  |
-| Weather Forecast |  |
-| Tides |  |
-| Local Chart |  |
-| Fuel and oil tank full |  |
-| Seats/Hatches sealed |  |
-| External hull check |  |
-| Engine test run |  |
-| Engine Stops tested |  |
-| Offshore Cruising | Tickbox |
-| Cruise in company |  |
-| Passage Plan |  |
-| Nominated Person Ashore |  |
-| VHF Radio |  |
-| Compass |  |
-| Chart of sea area |  |
-
-### National Association
-
-*Pages 116–116*
-
-Irish Sailing is the national governing body for PWCs in Ireland (see Appendix 10 for contact details).
 
 ### Personal Watercraft Safety Checklist
 
@@ -2659,6 +2632,33 @@ It is recommended that persons participating in power/sports boat activities und
 - If using an inflatable boat or RIB, ensure all tubes are correctly inflated.
 
 **Persons under 16 years of age are**  **not allowed to be in command of**  **a fast power/sports craft, i.e.**  **a craft that can attain a speed**  **through or over water of 17 knots**  **or more.**
+
+### National Association
+
+*Pages 116–116*
+
+| Pre-Launch Checks | Tickbox |
+| --- | --- |
+| Local bye-laws/speed restrictions |  |
+| Weather Forecast |  |
+| Tides |  |
+| Local Chart |  |
+| Fuel and oil tank full |  |
+| Seats/Hatches sealed |  |
+| External hull check |  |
+| Engine test run |  |
+| Engine Stops tested |  |
+| Offshore Cruising | Tickbox |
+| Cruise in company |  |
+| Passage Plan |  |
+| Nominated Person Ashore |  |
+| VHF Radio |  |
+| Compass |  |
+| Chart of sea area |  |
+
+#### **5.6 National Association**
+
+Irish Sailing is the national governing body for PWCs in Ireland (see Appendix 10 for contact details).
 
 ### On the water:
 
@@ -2719,7 +2719,7 @@ The Irish Waterski and Wakeboard Federation is the national body for waterskiing
 
 ### Windsurfing, Foiling and Kitesurfing
 
-*Pages 120–123*
+*Pages 120–122*
 
 ![](assets/p120-f01.webp)
 
@@ -2757,23 +2757,25 @@ The Irish Waterski and Wakeboard Federation is the national body for waterskiing
 
 ![](assets/p122-f02.webp)
 
-- carry you offshore or away from your start point.
-- Ensure that your name and contact number are marked on your board. Where possible, apply retro reflective tape to the board hull.
-- Avoid sailing alone there is safety in numbers.
-
-### Training
-
-*Pages 123–123*
-
-It is recommended that persons participating in windsurfing and foiling undertake appropriate training. There are a number of training schemes and approved courses available. Information can be obtained directly from course providers (see Appendix 9 for details of course providers).
-
-![](assets/p123-f01.webp)
-
 ### Windsurfing Safety
 
 *Pages 123–123*
 
 #### **6.2 Windsurfing Safety** **6.2.1 Prior to entering the water**
+
+### Training
+
+*Pages 123–123*
+
+- carry you offshore or away from your start point.
+- Ensure that your name and contact number are marked on your board. Where possible, apply retro reflective tape to the board hull.
+- Avoid sailing alone there is safety in numbers.
+
+#### **6.1 Training**
+
+It is recommended that persons participating in windsurfing and foiling undertake appropriate training. There are a number of training schemes and approved courses available. Information can be obtained directly from course providers (see Appendix 9 for details of course providers).
+
+![](assets/p123-f01.webp)
 
 ### Prior to entering the water
 
@@ -2994,27 +2996,6 @@ Further information regarding Kitesurfing, including setting up, launching and l
 
 providers is available on the Canoeing Ireland website at www.canoe.ie. (see Appendix 9 for details of course providers).
 
-### Training
-
-*Pages 133–135*
-
-Before taking to the water, undertake a recognised training course in the correct use of the specific type of canoe you wish to use. Be completely familiar with relevant rescue/recovery drills, self-righting techniques, e.g. Eskimo roll, etc. Practice such drills with fellow members of your group. Canoeing Ireland have a comprehensive training and accreditation scheme, which covers river, sea kayaking, open canoes and stand-up paddle boarding on inland waterways. Information regarding training courses and registered training
-
-![](assets/p134-f01.webp)
-
-- Check the hull is fitted with grab loops/towing lines. Kayaks over 270 cm in length should have decklines fitted fore and aft.
-- Ensure that a responsible person is aware of your intended departure, locations and return details.
-- Assess and study potential courses for hidden dangers, hazards, currents, etc., prior to putting craft into the water.
-- Ensure that you have a dependable means of communication. A mobile phone should not be relied on as the primary method of contacting the emergency services. Marine VHF radio equipment is the recommended method of communication. Where mobile phone use is proposed, the phone should at all times be fully charged and the signal strength and charge indicator should be regularly checked while the vessel is underway. If carrying a mobile phone or Marine VHF radio, they should be in a suitable watertight cover.
-
-marked on the hull. The addition of strips of retro-reflective tape to the hull is recommended.
-
-- ▪ Open canoes are not suitable for the sea.
-- All kayaks should have suitable footrests.
-- Avoid carrying pets as their potential activity could contribute to a capsize situation.
-
-beacon (PLB). See Chapter 1 for further information on PLBs and their registration. This will enable early alerting of the rescue services in the event of an emergency.
-
 ### Prior to entering the water
 
 *Pages 133–133*
@@ -3039,6 +3020,37 @@ In this Code of Practice, the term **canoe** when used also refers to a kayak.
 
 There are a number of basic safety precautions that should be applied to any canoeing activity, regardless of its speciality.
 
+### Training
+
+*Pages 133–135*
+
+#### **7.1 Training**
+
+Before taking to the water, undertake a recognised training course in the correct use of the specific type of canoe you wish to use. Be completely familiar with relevant rescue/recovery drills, self-righting techniques, e.g. Eskimo roll, etc. Practice such drills with fellow members of your group. Canoeing Ireland have a comprehensive training and accreditation scheme, which covers river, sea kayaking, open canoes and stand-up paddle boarding on inland waterways. Information regarding training courses and registered training
+
+![](assets/p134-f01.webp)
+
+- Check the hull is fitted with grab loops/towing lines. Kayaks over 270 cm in length should have decklines fitted fore and aft.
+- Ensure that a responsible person is aware of your intended departure, locations and return details.
+- Assess and study potential courses for hidden dangers, hazards, currents, etc., prior to putting craft into the water.
+- Ensure that you have a dependable means of communication. A mobile phone should not be relied on as the primary method of contacting the emergency services. Marine VHF radio equipment is the recommended method of communication. Where mobile phone use is proposed, the phone should at all times be fully charged and the signal strength and charge indicator should be regularly checked while the vessel is underway. If carrying a mobile phone or Marine VHF radio, they should be in a suitable watertight cover.
+
+marked on the hull. The addition of strips of retro-reflective tape to the hull is recommended.
+
+- ▪ Open canoes are not suitable for the sea.
+- All kayaks should have suitable footrests.
+- Avoid carrying pets as their potential activity could contribute to a capsize situation.
+
+beacon (PLB). See Chapter 1 for further information on PLBs and their registration. This will enable early alerting of the rescue services in the event of an emergency.
+
+### Sea Kayaking
+
+*Pages 135–135*
+
+Kayaking on the sea presents unique challenges and risks compared with other disciplines of kayaking. It is recommended that participants get sea kayak specific training and join a club before participating. Inflatable craft such as inflatable kayaks are not suitable for use in sea kayaking. **In addition to the safety advice and**  **requirements in sections 7.1, 7.2 and**  **7.3, sea kayakers should observe the**  **following precautions:**
+
+![](assets/p135-f01.webp)
+
 ### Personal Safety Equipment
 
 *Pages 135–135*
@@ -3056,14 +3068,6 @@ There are a number of basic safety precautions that should be applied to any can
 - Be aware of the effects of interaction between wind and tide on sea states.
 - Carry a chart for the area of operation. These can be laminated and attached to the kayak deck.
 - Carry a compass.
-
-### Sea Kayaking
-
-*Pages 135–135*
-
-Kayaking on the sea presents unique challenges and risks compared with other disciplines of kayaking. It is recommended that participants get sea kayak specific training and join a club before participating. Inflatable craft such as inflatable kayaks are not suitable for use in sea kayaking. **In addition to the safety advice and**  **requirements in sections 7.1, 7.2 and**  **7.3, sea kayakers should observe the**  **following precautions:**
-
-![](assets/p135-f01.webp)
 
 ### River Kayaking/Canoeing
 

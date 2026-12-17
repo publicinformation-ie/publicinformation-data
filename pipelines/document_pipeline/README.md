@@ -24,7 +24,7 @@ The authoritative step order is defined in [`pipeline.json`](pipeline.json). Ste
 | 14 | [`assemble_sections`](steps/assemble_sections/) | Cuts cleaned blocks into per-section Markdown, interleaves figures, asserts page coverage. |
 | 15 | [`assemble_html`](steps/assemble_html/) | Cuts converter blocks into per-section sanitised HTML, gates publication on coverage, text recall, image coverage and OCR labelling. |
 | 16 | [`check_companions`](steps/check_companions/) | Always runs. Fetches the landing page of each pending companion document once and raises `CompanionLandingChanged` when its set of document links changes. Never adds a document. |
-| 17 | [`publish_bundles`](steps/publish_bundles/) | Packs each publishable document into a `bundle.tar.gz` (contract 3.2.0, incl. the sections-only `style.css` and document `companions`) and writes `public/documents/index.json`. |
+| 17 | [`publish_bundles`](steps/publish_bundles/) | Packs each publishable document into a `bundle.tar.gz` (contract 3.3.0, incl. `toc.json`, the sections-only `style.css` and document `companions`), writes loose per-section Markdown, and writes `public/documents/index.json`. |
 
 `ocr_pages`, `detect_structure` and `extract_figures` consume `extract_pages/output.json`; `clean_text` consumes `ocr_pages/output.json`; `extract_action_status` and `assemble_sections` both consume `clean_text/output.json`; `fetch_status_annexes` is triggered by `fetch_pdfs` (it reads only `documents.yml`) and `extract_annex_status` consumes `fetch_status_annexes/output.json`. An annex is an attachment of its report: the PDF steps never see it. Their explicit fan-in dependencies are recorded in `pipeline.json` under `input_steps`; the shared runner uses those paths both for staleness checks and for the `--input` argument. Keep that mapping in sync when changing the pipeline order.
 
@@ -152,6 +152,21 @@ documents:
         evidence: "(Actions in bold appear in the Annex)"
         checked_on: 2026-12-17
         expected_fields: [lead, deadline, output, kpi]
+```
+
+- `section_titles` — optional, any document. A curated map from a node slug (as detected by `detect_structure`) to a replacement title. It wins over the detected or printed title and publishes the title with `title_source: override` in `meta.json` and `toc.json`; the slug never changes. Slugs must match the slug pattern and titles must be non-empty and not authoring-tool artefacts (for example `DRAFT 2`), or loading fails. A slug that matches no node is logged as `UnknownSectionTitleSlug` and the document still publishes. Use `override.json` for structure corrections (levels, parents, pages, drops); it can still set a title, but if both name the same slug `section_titles` wins and `ConflictingTitleOverride` is logged. This block is validated by `tests/test_documents.py`:
+
+<!-- section-titles-example -->
+```yaml
+documents:
+  - doc_slug: example-plan-2026
+    title: "Example Plan 2026"
+    url: "https://example.org/example-plan-2026.pdf"
+    policy_id: greater-dublin-area-transport-strategy
+    policy_role: action-plan
+    section_titles:
+      260707-front-cover-v2: Cover
+      draft-1: Progress report
 ```
 
 **`policy_id` and the policy inventory.** `policy_id` must resolve against the merged policy inventory: every `input_plans_<domain>.md` file in this directory (`input_plans_transport.md`, `input_plans_climate.md`) is parsed by `policies.py` and merged into one namespace, each record carrying its `domain`. A `policy_id` defined by two files is process-fatal, and `number` is row order *within its own file* — never an identifier across domains. Datasets built from the inventory filter to their own domain (`scripts/transform_transport_policies.py` publishes `domain == "transport"` only), so adding a domain does not change another domain's published dataset. Annual plans are editions of one policy: the single `climate-action-plan` policy holds the CAP23–CAP25 plan PDFs and their progress reports.
