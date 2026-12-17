@@ -59,7 +59,7 @@ Curated `term_aliases.yml` SHALL publish `term-aliases.json` on the newest editi
 
 ### Requirement: glossary and alias files are additive optional bundle files
 
-`glossary.json` and `term-aliases.json` SHALL be published as additive optional files under the next minor contract version (3.2.0 if it lands first). Missing files SHALL mean the document publishes no glossary/aliases, not an error. Both SHALL be deterministic (two builds give identical bytes). Source terminology in section HTML and `full.md` SHALL NOT be rewritten.
+`glossary.json` and `term-aliases.json` SHALL be published as additive optional files under the next minor contract version (3.6.0 in this landing). Missing files SHALL mean the document publishes no glossary/aliases, not an error. Both SHALL be deterministic (two builds give identical bytes). Source terminology in section HTML and `full.md` SHALL NOT be rewritten.
 
 #### Scenario: Contract version
 
