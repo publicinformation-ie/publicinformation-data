@@ -64,3 +64,21 @@ def test_check_coverage_gaps_furniture_and_stale():
     r = check_coverage(5, {"a": {1, 2}, "b": {2, 3}}, {4: [{}]}, [5, 1])
     assert r["covered"] == [1, 2, 3] and r["gaps"] == [4]
     assert r["furniture_pages"] == [4, 5] and r["stale_override"] == [1] and r["overlaps"] == []
+
+
+def test_restored_hyphen_counts_as_found():
+    ref = reference_text([span("the climate-", 10, 10, 80, 20, line=0),
+                          span("related policy here ok", 10, 22, 120, 32, line=1)], [])
+    res = page_recall(ref, "the climate-related policy here ok", min_words=5, max_missing=5)
+    assert res and res["recall"] == 1.0
+    res = page_recall("the climate-related policy here ok", "the climaterelated policy here ok",
+                      min_words=5, max_missing=5)
+    assert res and res["recall"] == 1.0
+
+
+def test_row_page_wins_inside_joined_table():
+    html = ('<table data-page="83"><tbody><tr><td>one</td></tr>'
+            '<tr data-page="84"><td>two</td></tr><tr><td>three</td></tr></tbody></table>')
+    by = published_text_by_page([html])
+    assert "two" in by[84] and "two" not in by[83]
+    assert "one" in by[83] and "three" in by[83]

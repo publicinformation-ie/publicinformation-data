@@ -32,6 +32,12 @@ Named-figure pages (governance chart; Figs 5.1, 5.2, 15.1; "Gap to Target") are 
 
 ## Recall changes from the recall foundation (2.2)
 
+Re-assembled all 51 documents from cached conversions with only the 2.1 changes applied (`--from assemble_html --to assemble_html --force`), compared with the main checkout's `assemble_html/output.json`.
+
+**First attempt (hyphens removed inside words on both sides):** 573 pages changed and one crossed the threshold (`national-cycle-network-plan` p.684, 0.9505 to 0.9495; the page's real loss is five words, "prepared for transport infrastructure ireland", and the joined words only shrank the denominator).
+
+**Narrowed rule (used):** `normalise_words` keeps its line-end de-hyphenation only. Hyphen-agnostic matching is done in `page_recall`: a reference word joined at a line break counts as found when the published text has its two halves (and the reverse), pairing only words still lost and published words still unmatched, so the reference word count never changes. Result: 559 pages changed, **0 pages lower, 0 pages crossing below the threshold**, no publishability change. Pages whose recall rose are in the summary below (all rises).
+
 ## Per-document totals (raw audit table)
 
 | document | adjacent_bold_lines | all_empty_rows | broken_kpi_cells | empty_alt_ocr_images | empty_bold_lines | empty_key_rows | fused_markers | glyph_only_status_cells | heading_jumps | high_impact_mentions | joined_compounds | marker_total | md_empty_rows | md_spaced_ids | overhanging_rows | page_split_table_pairs | repeated_headers | spaced_action_ids | sup_flattened | unbalanced_bold_lines |
@@ -52,3 +58,50 @@ Named-figure pages (governance chart; Figs 5.1, 5.2, 15.1; "Gap to Target") are 
 | climate-action-plan-2026-2027 | 131 | 9 | 0 | 11 | 6 | 61 | 15 | 0 | 10 | 5 | 14 | 15 | 8 | 1 | 6 | 8 | 0 | 1 | 25 | 1 |
 | climate-action-plan-2026-q1-q2-legacy-progress-report | 2 | 0 | 0 | 1 | 4 | 0 | 0 | 0 | 2 | 5 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | **total** | 278 | 82 | 1 | 317 | 20 | 62 | 234 | 23 | 56 | 212 | 88 | 259 | 38 | 1 | 45 | 156 | 83 | 1 | 342 | 6 |
+
+
+## Recall changes per document (2.2): pages changed (all rises)
+
+- `all-island-strategic-rail-review-final-report`: 13 pages
+- `climate-action-plan-2023`: 30 pages
+- `climate-action-plan-2023-annex-of-actions`: 6 pages
+- `climate-action-plan-2023-q1-progress-report`: 2 pages
+- `climate-action-plan-2023-q2-progress-report`: 1 pages
+- `climate-action-plan-2023-q4-progress-report`: 2 pages
+- `climate-action-plan-2024`: 51 pages
+- `climate-action-plan-2024-annex-of-actions`: 10 pages
+- `climate-action-plan-2024-q1-q2-progress-report`: 1 pages
+- `climate-action-plan-2024-q3-q4-progress-report`: 1 pages
+- `climate-action-plan-2025`: 8 pages
+- `climate-action-plan-2025-annex-of-actions`: 10 pages
+- `climate-action-plan-2025-q1-progress-report`: 1 pages
+- `climate-action-plan-2026-2027`: 14 pages
+- `climate-action-plan-2026-q1-q2-legacy-progress-report`: 1 pages
+- `code-of-practice-fishing-vessels-under-15m`: 3 pages
+- `code-of-practice-recreational-craft`: 9 pages
+- `cycle-design-manual-2026`: 22 pages
+- `cycleconnects-summary-report`: 1 pages
+- `ev-infrastructure-strategy`: 16 pages
+- `gda-transport-strategy-2022-2042`: 17 pages
+- `guidance-on-bus-stop-locations-in-rural-areas-2016`: 3 pages
+- `irelands-road-haulage-strategy-20222031`: 10 pages
+- `moving-together-strategy`: 14 pages
+- `national-cycle-network-plan`: 199 pages
+- `national-investment-framework-for-transport-in-ireland`: 4 pages
+- `national-policy-framework-for-unmanned-aircraft-systems-implementation-action-plan-2026`: 1 pages
+- `national-ports-policy`: 2 pages
+- `national-roads-2040-final-report`: 7 pages
+- `national-safety-camera-strategy-2026`: 1 pages
+- `ndp-sectoral-investment-plan-for-transport`: 1 pages
+- `permeability-best-practice-guide-2015`: 4 pages
+- `rapid-build-active-travel-facilities-2023`: 2 pages
+- `road-safety-strategy-phase-2-action-plan-2025-2027`: 8 pages
+- `rural-cycleway-design-offline-greenway-2022`: 9 pages
+- `sustainable-mobility-policy`: 4 pages
+- `sustainable-mobility-policy-action-plan-2022-2025`: 2 pages
+- `sustainable-mobility-policy-action-plan-2022-2025-final-progress-report`: 15 pages
+- `sustainable-mobility-policy-action-plan-2026-2030`: 10 pages
+- `sustainable-mobility-policy-year-one-progress-report`: 8 pages
+- `sustainable-mobility-policy-year-three-progress-report`: 20 pages
+- `sustainable-mobility-policy-year-two-progress-report`: 14 pages
+- `tii-sustainability-implementation-plan-2026`: 2 pages
