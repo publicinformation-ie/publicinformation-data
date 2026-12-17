@@ -2,7 +2,7 @@
 
 ![](assets/p258-f01.webp)
 
-## **TL502 Protected Junction - CYCLOPS Layout**
+## TL502 Protected Junction - CYCLOPS Layout
 
 ## Cyclist perspective view at the junction
 
@@ -19,7 +19,7 @@
 
 ![](assets/p259-f02.webp)
 
-## **TL502 Protected Junction - CYCLOPS Layout**
+## TL502 Protected Junction - CYCLOPS Layout
 
 Cyclist perspective view crossing the road
 

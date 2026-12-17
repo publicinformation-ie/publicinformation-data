@@ -2,7 +2,7 @@
 
 ![](assets/p276-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. Uncontrolled crossing of carriageways with low traffic speeds/volumes (refer to section 4.5.2).
 - 2. Pedestrians and cyclists cross in a shared crossing.
@@ -14,11 +14,11 @@
 - 8. Public lighting should be provided at the crossing.
 - 9. Bollards may be considered where access control is required.
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
-#### **ROAD MARKINGS** **(Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
 - **a** 3m (2m minimum)
 - **b** 5m minimum level approach to road (maximum longitudinal gradient of 2.5%)
@@ -49,7 +49,7 @@ Buff blister tactile
 
 Shared area
 
-## **TL602 Shared Uncontrolled Crossing**
+## TL602 Shared Uncontrolled Crossing
 
 Perspective view approaching road crossing
 
@@ -67,7 +67,7 @@ Perspective view approaching road crossing
 
 ![](assets/p277-f02.webp)
 
-## **TL602 Shared Uncontrolled Crossing**
+## TL602 Shared Uncontrolled Crossing
 
 ## Crossing approach from driver perspective
 

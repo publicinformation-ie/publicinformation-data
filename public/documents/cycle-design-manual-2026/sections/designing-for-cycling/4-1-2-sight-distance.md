@@ -1,6 +1,6 @@
 # Sight Distance
 
-### 4.1.2.2 Stopping Sight Distance
+## 4.1.2.2 Stopping Sight Distance
 
 ## 4.1.2.1 Dynamic Sight Distance
 

@@ -1,6 +1,6 @@
 # Liquified/Liquid Petroleum Gas (LPG)
 
-## **The following safety devices should** **be fitted to any LPG system:**
+## The following safety devices should be fitted to any LPG system:
 
 Many recreational craft are fitted with Liquid Petroleum Gas (LPG) installations and appliances, primarily in the form of cookers. LPG is supplied in pressurised cylinders and is usually propane, butane or a mixture of the two gases.
 
@@ -16,7 +16,7 @@ When handled incorrectly, the dangers associated with LPG systems include fire, 
 - Carbon Monoxide alarms and local fire alarms should also be fitted in spaces containing cookers;
 - All gas safety isolation and safety devices should be clearly marked to indicate their function and the open and closed positions.
 
-## **Emergency Action**
+## Emergency Action
 
 In the event of a gas leak being detected, the following actions should be taken:
 

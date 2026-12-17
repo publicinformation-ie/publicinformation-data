@@ -1,6 +1,6 @@
 # Industry
 
-## **7** **Industry**
+## 7 Industry
 
 Share of GHGs in Ireland in 2022 9.7%
 
@@ -20,7 +20,7 @@ Recommendations from the CCAC Annual Review 2023 this quarter include the need f
 
 ![](assets/p027-f01.webp)
 
-#### *High Impact Action Delayed in Q3 2023: Industry*
+### *High Impact Action Delayed in Q3 2023: Industry*
 
 **Did You Know?** As we increasingly consider the carbon embodied in construction materials, the demand for low carbon building materials is increasing. Producers, including cement manufacturers, can implement changes to their production processes and mix designs to create a lower carbon alternative to traditional materials.
 

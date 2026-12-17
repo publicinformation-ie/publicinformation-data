@@ -1,8 +1,8 @@
 # Implementation of the NCN Plan
 
-## **7** **Implementation of the NCN Plan**
+## 7 Implementation of the NCN Plan
 
-### **7.1** **Overview**
+### 7.1 Overview
 
 Throughout development of the NCN Plan, particularly in relation to benchmarking and stakeholder engagement, a number of key factors were identified which would support successful delivery of the NCN, as follows:
 

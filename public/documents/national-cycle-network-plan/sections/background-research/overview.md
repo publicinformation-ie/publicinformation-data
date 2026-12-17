@@ -2,7 +2,7 @@
 
 ![](assets/p024-f01.webp)
 
-## **2** **Background Research**
+## 2 Background Research
 
 The development of the NCN Plan was underpinned by a comprehensive data collection exercise. This section summarises the data collection, background research and analysis undertaken to inform development of the NCN Plan including:
 

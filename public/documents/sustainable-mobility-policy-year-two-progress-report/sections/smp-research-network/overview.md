@@ -12,6 +12,6 @@ The Department both chairs and provides secretarial support to the network. Memb
 
 The Research Network meets on a quarterly basis. At meetings, members discuss their current and future research projects in order to share awareness of this work between members, prevent duplication and to explore potential collaboration opportunities where appropriate. The Network also enhances awareness of the potential to leverage existing outputs, data sources and funding streams for future research, as well as support and advise on mechanisms in which to do so.
 
-The Research Network developed eight research priorities to support the allocation of scarce research resources and funding across the transport sector to support the 10 highlevel goals under the SMP. It also undertook a research mapping exercise to identify which priorities may require additional research to help direct resources towards those areas. The Research Network will conduct an updated mapping exercise in Q4 2024.
+The Research Network developed eight research priorities to support the allocation of scarce research resources and funding across the transport sector to support the 10 high-level goals under the SMP. It also undertook a research mapping exercise to identify which priorities may require additional research to help direct resources towards those areas. The Research Network will conduct an updated mapping exercise in Q4 2024.
 
 The Research Network also engages with the broader research community. External

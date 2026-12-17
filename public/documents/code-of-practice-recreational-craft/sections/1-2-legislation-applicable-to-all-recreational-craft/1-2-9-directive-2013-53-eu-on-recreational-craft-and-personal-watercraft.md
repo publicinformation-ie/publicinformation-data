@@ -1,6 +1,6 @@
 # Directive 2013/53/EU on recreational craft and personal watercraft
 
-## **Summary of Directive**
+## Summary of Directive
 
 Directive 2013/53/EU updates legislative requirements in Ireland dating from June 1998 for the design
 
@@ -16,7 +16,7 @@ requirements cover technical, safety and environmental specifications.
 
 Directive 94/25/EC, amended by Directive 2003/44/EC, continues to apply to recreational craft, personal watercraft, components or propulsion engines placed on the EU market for the first time before 18 January 2017.
 
-## **Exempted watercraft**
+## Exempted watercraft
 
 Directive 2013/53/EU does not apply to some watercraft products intended for sports and leisure purposes as listed in Article 2.2 of the Directive. However, particular products are required to be labelled as specified in the Directive. With regard to the design and construction requirements, specified in Part A of Annex 1, the Directive does not apply to the following products:
 
@@ -28,7 +28,7 @@ Directive 2013/53/EU does not apply to some watercraft products intended for spo
 
 Certain exemptions with regard to exhaust and noise emission requirements also apply as set out in the Directive.
 
-## **Design categories for watercraft** **coming within the scope of the** **Directive**
+## Design categories for watercraft coming within the scope of the Directive
 
 The Directive specifies design categories (A, B, C and D) for watercraft based on suitability for navigation conditions such as ranges of wind force and significant wave height. Further information on these design categories can be found in Part A of Annex 1 to the Directive,
 
@@ -66,7 +66,7 @@ Other essential requirements in the Directive include:
 - a written manual in a language easily understood by the end-user, to accompany all watercraft to ensure their safe use;
 - sufficient structure, stability and
 
-## **CE marking and essential** **requirements**
+## CE marking and essential requirements
 
 All watercraft, components and propulsion engines are subject to CE marking, indicating that a product complies with the Directive. In the case of a watercraft, CE marking must be affixed to the Watercraft Builder's Plate, mounted separately from the craft's identification number, and in the case of a propulsion engine, directly on the engine. In the case of a component,
 
@@ -78,10 +78,10 @@ All watercraft, components and propulsion engines are subject to CE marking, ind
 
 administration of the Unique Code of the Manufacturer (UCM) and appointed the Marine Survey Office as the competent authority for assigning the UCM.
 
-See Appendix 7 for advice on purchasing products that fall within the scope of the recreational craft and personal watercraft Directive 2013/53/EU. From time to time the European Commission issues Safety Alerts via the **Rapid Exchange of**  **Information System (RAPEX)** on unsafe consumer products. The system may be accessed at https:// ec.europa.eu/safety-gate-alerts/ screen/webReport#weeklyReports.
+See Appendix 7 for advice on purchasing products that fall within the scope of the recreational craft and personal watercraft Directive 2013/53/EU. From time to time the European Commission issues Safety Alerts via the **Rapid Exchange of Information System (RAPEX)** on unsafe consumer products. The system may be accessed at https:// ec.europa.eu/safety-gate-alerts/ screen/webReport#weeklyReports.
 
 ![CE Plate for Category 'C' boat](assets/p048-f01.webp)
 
-## **European Union (Recreational** **Craft and Personal Watercraft)** **Regulations**
+## European Union (Recreational Craft and Personal Watercraft) Regulations
 
 The provisions of the Directive are given effect in Irish law by the European Union (Recreational Craft and Personal Watercraft) Regulations 2017 (S.I. No. 65 of 2017) as amended by S.I. No. 217 of 2017 and S.I. No. 288 of 2023. Attention is also drawn to Marine Notice No. 33 of 2015, Marine Notice No. 10 of 2017, Marine Notice No. 23 of 2017 and Marine Notice No. 44 of 2023 which provide further information regarding the requirements of the Directive and the related regulations.

@@ -2,7 +2,7 @@
 
 ## 11.2.1 Environmental Taxation and Carbon Pricing
 
-Taxation policy can play a central role in encouraging the changes necessary to reduce our greenhouse gas (GHG) emissions and to support additional environmental benefits. According to Climate Conversations 2022, the majority of people think carbon pricing and taxation are important in delivering climate action.64 We are committed to having in place a taxation framework that plays its part in incentivising, along with other available policy levers, the necessary actions to reduce our emissions. There are already a number of environmentally progressive elements to Ireland's taxation regime:
+Taxation policy can play a central role in encouraging the changes necessary to reduce our greenhouse gas (GHG) emissions and to support additional environmental benefits. According to Climate Conversations 2022, the majority of people think carbon pricing and taxation are important in delivering climate action.<sup>64</sup> We are committed to having in place a taxation framework that plays its part in incentivising, along with other available policy levers, the necessary actions to reduce our emissions. There are already a number of environmentally progressive elements to Ireland's taxation regime:
 
 - ` A carbon tax, in place since 2010, that is one of the most broadly-based carbon taxation systems in the world. Legislation is in place to increase the annual rate of carbon tax until at least 2030. Government policy is to ringfence additional carbon tax receipts for a range of measures, including funding a socially progressive retrofit programme; targeted social welfare measures; and supports to incentivise farming in a more sustainable way;
 - ` A suite of taxation incentives to promote the uptake of electric vehicles, including substantial Vehicle Registration Tax (VRT) relief and Benefit-in-Kind (BIK) exemptions;
@@ -12,7 +12,7 @@ We are committed to regularly reviewing key direct and indirect environmental ta
 
 ` Examining the introduction of an emissions-based tax regime for light goods vehicles;
 
-64 Climate Conversations 2022 Summary Report, available at: https://www.gov.ie/pdf/?file=https://assets. gov.ie/269497/819505a2-9637-434e-af87-62f3899e86fd.pdf#page=null
+<sup>64</sup> Climate Conversations 2022 Summary Report, available at: https://www.gov.ie/pdf/?file=https://assets. gov.ie/269497/819505a2-9637-434e-af87-62f3899e86fd.pdf#page=null
 
 - ` Examining gradually phasing out VAT rebates on commercial fuel use where electric alternatives exist;
 - ` Examining the gradual equalisation of the diesel and petrol excise rates;
@@ -20,7 +20,7 @@ We are committed to regularly reviewing key direct and indirect environmental ta
 - ` Supporting the use of accelerated capital allowances to promote investment in energy efficient equipment and zero-emissions commercial vehicles;
 - ` Assessing the role for taxation measures, in meeting our building retrofit targets set out in this plan.
 
-## *11.2.1.1 Emissions Trading System*
+### *11.2.1.1 Emissions Trading System*
 
 In 2023 agreement was reached on a number of important reforms to the EU Emissions Trading System, including:
 
@@ -29,7 +29,7 @@ In 2023 agreement was reached on a number of important reforms to the EU Emissio
 - ` The introduction of a new Social Climate Fund to help address any potential adverse effects of ETS II on the most vulnerable transport users and householders in society;
 - ` The establishment of a unique Carbon Border Adjustment Mechanism (CBAM) in order to avoid carbon leakage in intensive industrial activities.
 
-## *11.2.1.2 Shadow Price of Carbon*
+### *11.2.1.2 Shadow Price of Carbon*
 
 The Infrastructure Guidelines are the set of rules the Government uses to evaluate the consequences of the capital investment decisions it faces and include the rules for carrying out economic appraisal. According to these rules, each cost benefit analysis is required to incorporate a quantitative assessment of the net impact the proposal will have on GHG emissions. These emissions are then priced according to a schedule of values that are based on the estimated marginal cost society will incur to reach specific climate targets.
 
@@ -60,7 +60,7 @@ Over the longer term, as set out in the NDP 2021-2030, the Department will exami
 
 ## 11.2.2 Mobilisation of Investment for Climate Action
 
-## *11.2.2.1 Project Ireland 2040 Funds*
+### *11.2.2.1 Project Ireland 2040 Funds*
 
 The four Project Ireland 2040 funds, comprising the Climate Action Fund, Disruptive Technologies Innovation Fund, the Urban Regeneration and Development Fund, and the Rural Regeneration and Development Fund, have a collective budget of an estimated €4 billion to 2027. Each of the four funds will continue to promote investments for climate action within the scope of its mandate.
 
@@ -68,13 +68,13 @@ The Climate Action Fund will continue to fund projects and initiatives that cont
 
 In January 2023, the Minister for Housing, Local Government and Heritage launched a new €150 million scheme from the Urban Regeneration and Development Fund for vacancy projects as part of the Vacant Homes Action Plan. The fund is available to Local Authorities to acquire vacant or derelict properties or sites and carry out the necessary works to make them more attractive for re-use or re-sale. Housing for All committed to incorporating activation of vacant properties as a key criterion in the Urban Regeneration and Development Fund.
 
-## *11.2.2.2 Infrastructure, Climate and Nature Fund*
+### *11.2.2.2 Infrastructure, Climate and Nature Fund*
 
 Government recently agreed to establish new mechanisms to save windfall corporation tax receipts in a way that mitigates future economic, demographic and environmental risks. Part of this approach is the establishment of a €14 billion Infrastructure, Climate and Nature Fund (ICNF). The ICNF will support two goals. Firstly, in the event of an economic downturn, the fund will be deployed to support the continued delivery of the NDP. This would include the delivery of critical climate projects such as the National Retrofit Plan, the National Sustainable Mobility Policy and major public transport infrastructure. Secondly, in the event that the economy continues to perform well, up to €3.15 billion of the fund will be made available for the delivery of projects over the period 2026-2030 that demonstrate support for the achievement of climate, nature and water quality targets.
 
 The establishment of the ICNF represents a clear understanding by Government that investing in climate mitigation to modernise our economy is a prudent course of action. In addition to boosting the attractiveness of Ireland as a destination for foreign direct investment, it will help Ireland avoid direct compliance costs that would otherwise be imposed under EU law.
 
-## *11.2.2.3 Green Budgeting and Climate-related Budgetary Expenditure*
+### *11.2.2.3 Green Budgeting and Climate-related Budgetary Expenditure*
 
 Ireland is committed to the implementation of a series of progressive green budgeting reforms to better embed climate and environmental goals within the budgetary process, with a view to improving outcomes. To support these reforms, Ireland joined the OECD Paris Collaborative on Green Budgeting and participates in the Coalition of Finance Ministers for Climate Action.
 
@@ -86,21 +86,21 @@ The next phase of reform will focus on broadening the coverage of green budgetin
 
 To inform the public and policy makers about measures that are helping or hindering progress towards our climate targets, DPENDR has developed definitions to identify, track and report on Government spending that may be having a negative impact on climate and environmental outcomes. Assessing spending that may be having a negative impact on climate and environmental outcomes will be informed by the ex-post assessment of fossil fuel and similar subsides conducted by the Central Statistics Office and international best practice. DPENDR routinely publishes supporting information on methodologies used to arrive at these assessments.
 
-As the first step in this process, in February 2023, DPENDR published a review of fossil fuel subsidies and other potentially climate harmful supports.66 The focus of the paper centred on the Exchequer supports made available through voted expenditure in the Revised
+As the first step in this process, in February 2023, DPENDR published a review of fossil fuel subsidies and other potentially climate harmful supports.<sup>66</sup> The focus of the paper centred on the Exchequer supports made available through voted expenditure in the Revised
 
-65 Available at: https://www.gov.ie/en/publication/7097e-budget-2024-beyond-gdp-quality-of-lifeassessment/
+<sup>65 </sup>Available at: https://www.gov.ie/en/publication/7097e-budget-2024-beyond-gdp-quality-of-lifeassessment/
 
-66 https://www.gov.ie/pdf/?file=https://assets.gov.ie/246726/9111558d-d0b6-4623-8862-ec16111dd8ba. pdf
+<sup>66</sup> https://www.gov.ie/pdf/?file=https://assets.gov.ie/246726/9111558d-d0b6-4623-8862-ec16111dd8ba. pdf
 
 Estimates Volumes 2023. The outputs of the review are included in DPENDR's overall green budgeting work. More detailed identification and tracking of climate related Government expenditure, both favourable and unfavourable, is to be included in future iterations of the Revised Estimates Volume, starting with 2024, to help inform budgetary allocation decisions.
 
-Building on the work of the Department of Finance's green budgeting publications, new research examining the Potential Fiscal Impacts of the transition to a lower carbon economy in Ireland, was published this year.67 This new research finds that current environmental taxes are an important source of revenue for the State. At present, environmental taxes contribute approximately €5.3 billion annually or around 6.4% of overall Exchequer tax revenue in 2022. This proportion in relative terms has, however, dropped from close to 11% of overall Exchequer tax revenue in 2012 and, over the next seven years, the transition to a lower carbon economy will have a significant impact on Exchequer finances. If current taxation policy remains unchanged, and if the necessary actions as set out in Climate Action Plan 2023 are implemented to bring about the appropriate levels of emissions reductions, projected estimates point to a potential overall fall in Exchequer revenues over the medium term. Exchequer revenues raised by way of taxes on fossil fuels, including transportation, are estimated to fall over the medium term by around €1 billion, from around €5.3 billion in 2022 to around €4.3 billion in 2030. While this potential reduction in Exchequer tax revenues may seem relatively small in absolute terms, over the medium term it would mean environmental taxes could fall from around 2.1% of domestic economic growth (or GNI\*) in 2022, to around 1.4% of GNI\* in 2030. These falls in Exchequer revenue are based on expected changes in individuals and businesses adapting their behaviour to use less fossil fuels and fewer fossil fuel vehicles over the medium-term (between 2023 to 2030).
+Building on the work of the Department of Finance's green budgeting publications, new research examining the Potential Fiscal Impacts of the transition to a lower carbon economy in Ireland, was published this year.<sup>67</sup> This new research finds that current environmental taxes are an important source of revenue for the State. At present, environmental taxes contribute approximately €5.3 billion annually or around 6.4% of overall Exchequer tax revenue in 2022. This proportion in relative terms has, however, dropped from close to 11% of overall Exchequer tax revenue in 2012 and, over the next seven years, the transition to a lower carbon economy will have a significant impact on Exchequer finances. If current taxation policy remains unchanged, and if the necessary actions as set out in Climate Action Plan 2023 are implemented to bring about the appropriate levels of emissions reductions, projected estimates point to a potential overall fall in Exchequer revenues over the medium term. Exchequer revenues raised by way of taxes on fossil fuels, including transportation, are estimated to fall over the medium term by around €1 billion, from around €5.3 billion in 2022 to around €4.3 billion in 2030. While this potential reduction in Exchequer tax revenues may seem relatively small in absolute terms, over the medium term it would mean environmental taxes could fall from around 2.1% of domestic economic growth (or GNI\*) in 2022, to around 1.4% of GNI\* in 2030. These falls in Exchequer revenue are based on expected changes in individuals and businesses adapting their behaviour to use less fossil fuels and fewer fossil fuel vehicles over the medium-term (between 2023 to 2030).
 
 As the economy moves towards lower carbon use over the medium term, policy will need to consider how to use taxation as an instrument in the transition. In particular, policy makers will need to consider and decide how to protect current Exchequer revenue streams in an environmentally appropriate fashion, alongside influencing and encouraging behavioural change in order to achieve decarbonisation over the medium term, and carbon neutrality by no later than 2050. Against this background, policy formulation must also recognise that public finances in Ireland will come under increasing pressure from factors other than climate change, such as population ageing and other demographic changes. While it is important to understand that changes to taxation by itself cannot achieve the necessary GHG emissions reductions, as the transition to a lower carbon economy is an economy-wide problem, taxation has nonetheless an important role to play.
 
-67 See: https://www.gov.ie/en/publication/dd671-potential-fiscal-impacts-of-the-transition-to-a-lowercarbon-economy-in-ireland/,' – Department of Finance July 2023.
+<sup>67</sup> See: https://www.gov.ie/en/publication/dd671-potential-fiscal-impacts-of-the-transition-to-a-lowercarbon-economy-in-ireland/,' – Department of Finance July 2023.
 
-## *11.2.2.4 Mobilising Private Sector Investment*
+### *11.2.2.4 Mobilising Private Sector Investment*
 
 The low-carbon transition will require significant private investment alongside Exchequer expenditure on a sustained basis over a number of decades. This investment will cover a range of activities:
 
@@ -116,7 +116,7 @@ NewERA will continue to work with the commercial State companies, the Ireland St
 
 The European Investment Bank (EIB), as the financing arm of the EU, is one of the world's main financiers of climate action and environmental sustainability. The EIB is supporting Ireland's transition to a low carbon, energy efficient, sustainable economy with investments in sectors, including public infrastructure, transport, housing, and renewable energy, among others. The EIB provides around €1 billion per annum in financing and investments to Ireland, with a target of 50% of this figure to be dedicated to climate action and environmental sustainability that aligns with the goals of the Paris Agreement in support of the EU's aim to be carbon neutral by 2050. Underscoring the bank's commitment to supporting the climate transition in EU Member States, in November 2023 the EIB and the Government signed an agreement that paves the way for a new €500 million low cost retrofit loan scheme which will be administered by the Strategic Banking Corporation of Ireland.
 
-## *11.2.2.5 Promoting a Sustainable Financial System*
+### *11.2.2.5 Promoting a Sustainable Financial System*
 
 Under forthcoming and existing EU rules, financial institutions, when they are funding the acquisition of assets, will be required to understand the climate resilience of assets and the sustainability of the technology they are investing in, as well as other climate vulnerabilities their assets might face.
 
@@ -152,9 +152,9 @@ At present, the NPF integrates our national climate objectives via the following
 - ` National Policy Objective 55 Promote renewable energy use and generation at appropriate locations within the built and natural environment to meet national objectives towards achieving a low carbon economy by 2050;
 - ` National Policy Objective 56 Sustainably manage waste generation, investing in different types of waste treatment and support circular economy principles, prioritising prevention, reuse, recycling, and recovery, to support a healthy environment, economy and society.
 
-The Government approved the commencement of the process to revise the NPF and publish the roadmap for this first revision in 202368. The roadmap identifies climate action as one of the key drivers for consideration as part of the revision process, having regard to policy and legislative changes since 2018. The first revision of the NPF can provide further opportunities to integrate specific policies that further the national climate objective.
+The Government approved the commencement of the process to revise the NPF and publish the roadmap for this first revision in 2023<sup>68</sup>. The roadmap identifies climate action as one of the key drivers for consideration as part of the revision process, having regard to policy and legislative changes since 2018. The first revision of the NPF can provide further opportunities to integrate specific policies that further the national climate objective.
 
-68 https://www.gov.ie/en/publication/deef6-a-road-map-for-the-first-revision-of-the-national-planningframework/
+<sup>68</sup> https://www.gov.ie/en/publication/deef6-a-road-map-for-the-first-revision-of-the-national-planningframework/
 
 The three Regional Spatial and Economic Strategies for each Regional Assembly area, sitting at the tier below the NPF, also contain a range of policy objectives in order to ensure emissions can be reduced and targets met, and these feed directly into Development Plans at the more local level. At this level, national and regional climate objectives (including energy) are given effect through specific policies and objectives that reflect the local context. Section 10(2)(n) of our Planning and Development Act, 2000 (as amended) specifically identifies Climate Action (adaptation and mitigation) as a mandatory objective to be included in all Development Plans. Adopted by the elected members of the Local Authority, these plans are subject to a review and evaluation by the Office of the Planning Regulator to ensure consistency with national policy and guidance. The role of Local Authorities in climate action is explored further in chapter 19.
 
@@ -172,6 +172,6 @@ The Government will also continue to support remote working through its Making R
 
 Our bioeconomy is a powerful enabling tool which can address the key challenges that the climate transition poses while providing sustainable sources of proteins; bioactivities; energy; biobased fertiliser; locally sourced feed for our animals; nature-based building materials; and many other innovative sustainable products that displace fossil fuels, while ensuring both the continued success of our agri-food, marine, industry and forestry sectors and contributing to our emissions reduction targets and the development of a circular economy.
 
-Supporting our bioeconomy offers us the potential to modernise industries and sectors through innovation while minimising and managing the impact on our climate or environment, as often these new bio-based solutions can course-correct previously harmful practices. The bioeconomy seeks to do more with less, it seeks to cascade the use of our biological resources for higher value diversification opportunities, and harness waste and natural capital sustainably, displacing the use of fossil-based, fossil-reliant, or nonrenewable products.
+Supporting our bioeconomy offers us the potential to modernise industries and sectors through innovation while minimising and managing the impact on our climate or environment, as often these new bio-based solutions can course-correct previously harmful practices. The bioeconomy seeks to do more with less, it seeks to cascade the use of our biological resources for higher value diversification opportunities, and harness waste and natural capital sustainably, displacing the use of fossil-based, fossil-reliant, or non-renewable products.
 
-The bioeconomy has been fully embraced at national and EU levels through the *National*  *Policy Statement on the Bioeconomy 2018* and through the EU Bioeconomy Strategy. These strategies aim to accelerate the development of a sustainable European bioeconomy market, which will aid in the delivery of the Sustainable Development Goals while also assisting in the delivery of goals outlined in the Paris Climate Accords and the European Green Deal transformation. A new national Bioeconomy *Action Plan 2023-2025* has recently been adopted by Government, representing a key step in achieving the vision outlined in the *National Policy Statement on the Bioeconomy*. Climate Action Plan 2024 will progress its implementation through increased public and stakeholder understanding and awareness of the bioeconomy, and biobased innovation and solutions, and through the development of guidelines and the launch of a call, developing further opportunities for the bioeconomy.
+The bioeconomy has been fully embraced at national and EU levels through the *National Policy Statement on the Bioeconomy 2018* and through the EU Bioeconomy Strategy. These strategies aim to accelerate the development of a sustainable European bioeconomy market, which will aid in the delivery of the Sustainable Development Goals while also assisting in the delivery of goals outlined in the Paris Climate Accords and the European Green Deal transformation. A new national Bioeconomy *Action Plan 2023-2025* has recently been adopted by Government, representing a key step in achieving the vision outlined in the *National Policy Statement on the Bioeconomy*. Climate Action Plan 2024 will progress its implementation through increased public and stakeholder understanding and awareness of the bioeconomy, and biobased innovation and solutions, and through the development of guidelines and the launch of a call, developing further opportunities for the bioeconomy.

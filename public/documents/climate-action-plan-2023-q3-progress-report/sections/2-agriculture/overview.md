@@ -1,6 +1,6 @@
 # Agriculture
 
-## **2** **Agriculture**
+## 2 Agriculture
 
 Share of GHGs in Ireland in 2022
 
@@ -18,7 +18,7 @@ Livestock diversification measures proposed in CAP23 were not included in the re
 
 There is also a need, as with all sectors, to move measures from currently 'planned' (WAM) to 'being implemented' (WEM) to ensure their impact as quickly as possible as part of carbon budget considerations. This can be achieved by firming up policy delivery pathways and providing relevant
 
-**Figure 1** **Projected**  **Agriculture emissions to**  **2030 (EPA, 2023)**
+**Figure 1 Projected Agriculture emissions to 2030 (EPA, 2023)**
 
 support and clarity to farmers (e.g. timelines, resourcing, incentives, disincentives etc).
 
@@ -88,13 +88,13 @@ Encourage extensive livestock farming practices through eco-schemes
 
 Proposal for a cow reduction or an exit scheme
 
-#### *High Impact Action Completed* *in Q3* *2023:* *Agriculture*
+### *High Impact Action Completed in Q3 2023: Agriculture*
 
 **Did You Know?** Reduced nitrogen fertiliser use and fertiliser switching represent key actions for emissions reductions in agriculture under CAP23. A National Fertiliser Database can work to track fertiliser sales more accurately, helping to monitor the impact and success of any interventions implemented.
 
 **What's new?** While originally due in Q2, a National Fertiliser Database has since been established under Action AG/23/1 in Q3 2023. It is now a requirement, under recently established legislation, to be registered with DAFM and placed on the Database to sell or purchase fertiliser in Ireland. This requirement will help to provide a more realistic picture of where fertiliser is applied to land, minimise reporting requirements for farmers and facilitate timely farmer payments under established eco-schemes. Over 110,000 farmers have registered to date. For more information, please see here.
 
-### *High Impact Action Delayed* *in Q3* *2023: Agriculture*
+### *High Impact Action Delayed in Q3 2023: Agriculture*
 
 **Did You Know?** Under Action AG/23/13, DAFM were due to deliver Ireland's first National Biomethane Strategy. A dedicated working group has been meeting monthly to progress this action, but it failed to complete on time in Q3. Through extensive consultation, the Strategy aims to identity actionable recommendations to stimulate a biomethane industry in Ireland and mobilise the 5.7 TWh target established in CAP23. The Strategy is close to finalisation and is expected to publish in Q4.
 

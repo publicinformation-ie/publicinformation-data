@@ -1,6 +1,6 @@
 # Transport
 
-## **3** **Transport**
+## 3 Transport
 
 In 2023, Transport was responsible for 20% of total greenhouse gas emissions in Ireland (inclusive of LULUCF). The emissions from this sector are the second biggest (after Agriculture) and have faced the largest increase of all sectors since 1990. As can be seen in Figure 4, the measures implemented, and speed at which this takes place, will determine the rate at which transport emissions decline by 2030 (between 5-26%,
 
@@ -12,7 +12,7 @@ according to EPA projections).
 
 Reducing emissions is a key challenge in transport at a time of increasing demand. Positively, public transport operators in Ireland are now providing a record one million passenger journeys a day. Much of this increase is a result of the introduction and improvement of services under the Connecting Ireland Rural Mobility Plan, reduced public transport fares and the BusConnects Network Redesign.
 
-more compact development and decrease reliance on private cars, whilst moving trips to rail, bus, cycling and walking. These alternative transport modes are essential for developing a sustainable and climateneutral transport sector in Ireland.
+more compact development and decrease reliance on private cars, whilst moving trips to rail, bus, cycling and walking. These alternative transport modes are essential for developing a sustainable and climate-neutral transport sector in Ireland.
 
 The EPA report considers the benefits and savings that have arisen from existing policies and measures from the Climate Action Plan as simply keeping pace with the increasing number of larger and heavier private vehicles (including SUVs) that are pushing emissions upwards.
 
@@ -38,7 +38,7 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-### **Legacy CAP23 Actions**
+### Legacy CAP23 Actions
 
 - Publish National Demand Management Strategy
 - Published pedestrian enhancement plans for the five cities
@@ -69,13 +69,13 @@ Restore Shannon-Foynes to Limerick rail freight line
 
 \* Based on Fuel Excise Clearances data which provide a proxy for sales and the associated level of consumption. Comparing Jan-Oct 2018 to 2024.
 
-#### **Transport** **–** **Completed CAP24 Q4 Action**
+### Transport – Completed CAP24 Q4 Action
 
-**Did you know?** With continued increases in passenger numbers, the electrification of public buses is essential to decarbonise public transport operations. Action TR/24/19 committed to advance the electrification of Public Service Obligation (PSO) bus services, including both electric bus fleet procurement and depot charging upgrades. A procurement framework is now in place to deliver 800 electric buses over a five-year period, with CAP24 committing to c.120 doubledeck battery electric buses entering passenger service by the end of Q4 2024.
+**Did you know?** With continued increases in passenger numbers, the electrification of public buses is essential to decarbonise public transport operations. Action TR/24/19 committed to advance the electrification of Public Service Obligation (PSO) bus services, including both electric bus fleet procurement and depot charging upgrades. A procurement framework is now in place to deliver 800 electric buses over a five-year period, with CAP24 committing to c.120 double-deck battery electric buses entering passenger service by the end of Q4 2024.
 
-**Wh****at's new****?** All 120 double-deck electric buses from the first procurement order entered passenger service by the end of 2024. As planned, 100 of these buses are in Dublin and the remaining 20 are in Limerick. The number of electric buses in passenger service is expected to increase during 2025 as more of the teething issues identified with buses and charging infrastructure are resolved. A total of 136 high-power charging guns are now also available at Dublin Bus depots in Dublin. Combined, these activities serve to cut reliance on fossil fuels, reducing emissions from the transport sector. Looking to the future, the National Transport Authority intends that 85% of the Dublin Metropolitan Area urban bus network will be operated by low and zero emission buses by 2032, and solely by zero emission buses by 2035.
+**What's new?** All 120 double-deck electric buses from the first procurement order entered passenger service by the end of 2024. As planned, 100 of these buses are in Dublin and the remaining 20 are in Limerick. The number of electric buses in passenger service is expected to increase during 2025 as more of the teething issues identified with buses and charging infrastructure are resolved. A total of 136 high-power charging guns are now also available at Dublin Bus depots in Dublin. Combined, these activities serve to cut reliance on fossil fuels, reducing emissions from the transport sector. Looking to the future, the National Transport Authority intends that 85% of the Dublin Metropolitan Area urban bus network will be operated by low and zero emission buses by 2032, and solely by zero emission buses by 2035.
 
-#### **Transport** **–** **Delayed CAP24 Q3 Action**
+### Transport – Delayed CAP24 Q3 Action
 
 **Did you know**? Both the Sustainable Mobility Policy (SMP) and CAP24 include actions to expand the availability of shared mobility options in Ireland that could lessen reliance on individualised transport ownership and modes. To progress this objective, the development and publication of a Policy Statement on Mobility Hubs was included as a Q3 Action (TR/24/17 TF) under CAP24, which has not completed yet. Combined, the actions commit the Department of Transport to working closely with shared mobility services providers and partnerships to develop more coherent policy and supports - including technical innovation and appropriate regulation - to scale up shared mobility services around the country**.**
 

@@ -20,9 +20,9 @@ Bike share schemes can reduce reliance on the private car for shorter journeys, 
 
 Pedestrian enhancement plans will be developed for each of the five metropolitan areas. These will set out proposals for the enhancement of pedestrian movement and the improvement of the public realm, including the potential to achieve improvements through both retrofitting of existing infrastructure and the provision of new infrastructure. The plans should take account of other sustainable mobility requirements and the needs of all users, including people with disabilities.
 
-Recent years have seen increases in the use of public transport with over 290 million passenger journeys on subsidised bus and rail services in 201915. Prior to the COVID-19 pandemic, this resulted in some public transport routes operating at full capacity creating peak-time crowding. While the longer-term impact of COVID-19 on travel demand is unclear, the capacity issues
+Recent years have seen increases in the use of public transport with over 290 million passenger journeys on subsidised bus and rail services in 2019<sup>15</sup>. Prior to the COVID-19 pandemic, this resulted in some public transport routes operating at full capacity creating peak-time crowding. While the longer-term impact of COVID-19 on travel demand is unclear, the capacity issues
 
-15 www.nationaltransport.ie/wp-content/uploads/2021/12/PSO-Bus-and-Rail-Statistics-Bulletin-for-2019.pdf
+<sup>15</sup> www.nationaltransport.ie/wp-content/uploads/2021/12/PSO-Bus-and-Rail-Statistics-Bulletin-for-2019.pdf
 
 of improving people's accessibility and increasing modal shift. Improved and expanded bus services and infrastructure are a key priority, and in the five metropolitan areas, these improvements and expansions will be delivered through BusConnects programmes in each. BusConnects programmes comprise a number of different elements including the network redesign of bus services and the development of core bus corridors infrastructure, including segregated cycling facilities, on the busiest routes to make journeys faster, predictable and reliable. BusConnects will enhance the capacity and potential of the public transport system by increasing and replacing the bus fleets with low emission vehicles and
 
@@ -66,12 +66,12 @@ The Strategic Rail Review will examine all aspects of inter-urban and inter-regi
 
 Connecting Ireland is a five year plan which has been developed by the NTA to increase public transport connectivity for people living outside our major cities and towns. It seeks to make public transport for rural communities more useful for more people by:
 
-- M Ensuring public transport caters for a range of functions and not just focus on options for commuting to work or education.
-- M Better integrating timetables to make public transport more useful and connections between different public transport options easier.
+- <sup>M</sup> Ensuring public transport caters for a range of functions and not just focus on options for commuting to work or education.
+- <sup>M</sup> Better integrating timetables to make public transport more useful and connections between different public transport options easier.
 
-- M Improving existing services.
-- M Adding new services.
-- M Enhancing the current Demand Responsive Transport network which meets the transport needs of people who live in remote locations.
+- <sup>M</sup> Improving existing services.
+- <sup>M</sup> Adding new services.
+- <sup>M</sup> Enhancing the current Demand Responsive Transport network which meets the transport needs of people who live in remote locations.
 
 Connecting Ireland will be implemented collaboratively by the NTA, local authorities, other state agencies, the commercial bus sector, PSO operators and Local Link. Following analysis of feedback received through public consultation, the NTA will commence detailed planning and phased implementation of Connecting Ireland from 2022.
 
@@ -79,5 +79,5 @@ To get a better understanding of where improvements are needed, the NTA carried 
 
 ![](assets/p041-f01.webp)
 
-- M Addressing gaps in the network as two in five villages are not connected to their nearby big town.
-- M Improving connectivity between places as some areas are well connected while others are not well served.
+- <sup>M</sup> Addressing gaps in the network as two in five villages are not connected to their nearby big town.
+- <sup>M</sup> Improving connectivity between places as some areas are well connected while others are not well served.

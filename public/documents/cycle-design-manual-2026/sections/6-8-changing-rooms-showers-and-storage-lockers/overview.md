@@ -2,7 +2,7 @@
 
 ![](assets/p196-f01.webp)
 
-## ¨ **6.8 Changing Rooms, Showers** **and Storage Lockers**
+## ¨ **6.8 Changing Rooms, Showers and Storage Lockers**
 
 demand or spare capacity. Spare capacity is required so that users can be confident of finding a space. If a location is regularly almost full (circa 95% occupancy of capacity) the provision should be increased.
 

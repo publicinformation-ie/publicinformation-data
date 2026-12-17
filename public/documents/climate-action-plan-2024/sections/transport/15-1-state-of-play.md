@@ -1,6 +1,6 @@
 # State of Play
 
-### 15.1.1 Trends in the Transport Sector
+## 15.1.1 Trends in the Transport Sector
 
 The sectoral emissions ceilings agreed by Government set the required level of abatement to be achieved in the transport sector by 2030 at 50%. In quantitative terms, this legally binding target thus obligates the transport sector to achieve a reduction from its 2018 emissions baseline of 12.2 MtCO2eq. to 6.1 MtCO2eq. by 2030, and to do so in a manner that is consistent with a sectoral emissions ceiling of 54 MtCO2eq. for the first carbon budget period (2021-2025), and a further reduced sectoral emissions ceiling of 37 MtCO2eq. over the second carbon budget period (2026-2030).
 
@@ -44,19 +44,19 @@ Table 15.4 – Trends in GHG Emissions
 
 In the context that CAP23 was the first action plan which took the legally binding carbon budgets and established sectoral emissions ceilings into account, a significant change in transport policy approach was also set out therein – adopting and applying the AVOID-SHIFT-IMPROVE framework for greater transport sustainability, underpinned by detailed transport modelling and stakeholder consultation.
 
-Table 15.5 again sets out the key 2030 metrics required to achieve our emissions targets, and these metrics were informed by a detailed programme of transport modelling undertaken with the National Transport Authority, on the level of change required to be delivered to achieve our 50% abatement ambition. As such, it is not currently expected that these targets will require significant change in future updates in the short- or mediumterm, though the Department will continue to monitor trends and update its modelling where such corrective action is necessary.
+Table 15.5 again sets out the key 2030 metrics required to achieve our emissions targets, and these metrics were informed by a detailed programme of transport modelling undertaken with the National Transport Authority, on the level of change required to be delivered to achieve our 50% abatement ambition. As such, it is not currently expected that these targets will require significant change in future updates in the short- or medium-term, though the Department will continue to monitor trends and update its modelling where such corrective action is necessary.
 
 This modelling leveraged the NTA's Regional Modelling System, which is underpinned by a National Demand Forecasting Model (NDFM) that accounts for projected demographic growth and spatial planning data. This is considered to be the most robust tool available to the Department of Transport capable of estimating overall emissions impact and the behavioral responses to potential interventions and policy measures at a national level.
 
-### *15.1.2 Stocktake of Abatement Progress to Date and Corrective Actions* *Required*
+## *15.1.2 Stocktake of Abatement Progress to Date and Corrective Actions Required*
 
 In terms of taking stock of abatement progress to date and in relation to whether any corrective actions are required, EPA projections (as shown below) have estimated a potential cumulative 5-year overshoot of approximately 1 MtCO2eq. of the sector's first carbon budget by 2025 without further corrective action. Over this period, the capacity to deliver large-scale mitigation measures through the provision of new major public transport infrastructure and services, or through a significant shift of the vehicle fleet to zero-emission alternatives is limited. EPA projections for the second carbon budget period also suggest that this level of overshoot continues over the 2026-2030 period, leading to a cumulative projected deficit of approximately 5 MtCO2eq. relative to the sector's 37 MtCO2eq. carbon budget over 2026-2030.
 
-### Figure 15.1 – Transport Sector Emissions Relative to the Sectoral Emission Ceilings and EPA's 'WAM' Scenario Projections104
+### Figure 15.1 – Transport Sector Emissions Relative to the Sectoral Emission Ceilings and EPA's 'WAM' Scenario Projections<sup>104</sup>
 
 Acknowledging that there is a significant difference in the modelling approaches between the two agencies, the Department of Transport will continue to engage with the EPA on differences between the EPA's and National Transport Authority's (NTA) projections, including through multi-stakeholder engagement with the Sustainable Energy Authority of Ireland. While a degree of divergence will always be expected between different models, it is expected that further work to align modelling and growth assumptions could result in closer agreement of current emissions projections.
 
-104 A more detailed graphic regarding the Transport sector's emissions relative to Sectoral Emission Ceilings and EPA projections is available in Appendix 1
+<sup>104 </sup>A more detailed graphic regarding the Transport sector's emissions relative to Sectoral Emission Ceilings and EPA projections is available in Appendix 1
 
 ![Figure 15.1](assets/p236-f01.webp)
 
@@ -85,7 +85,7 @@ The EPA's data also highlights the increasing role of renewable fuels in transpo
 - ` The launch of the 'Your Journey Counts' advertising campaign;
 - ` The adoption of key EU files such as the Alternative Fuels Infrastructure Regulation, FuelEU Maritime and forthcoming ReFuelEU Aviation regulation that will enable further emissions abatement.
 
-### 15.1.3 Managing Risks to Delivery
+## 15.1.3 Managing Risks to Delivery
 
 - ` However, while progress is being made, there are significant internal and external risks and challenges to delivery which need to be acknowledged. Various challenges were recently noted by Government in the context of delivering public transport and active travel infrastructure, with similar challenges experienced across all abatement channels. These are reflected below:
 - ` Inflation and Exchequer Funding: Delivering the policies, services and infrastructure required to achieve emissions targets requires sustained and significant Exchequer funding across all areas; including public transport capital investment, enhancements in public transport service provision, EV charging Infrastructure, EV incentives, and improved active travel and public realm projects.
@@ -103,7 +103,7 @@ including high powered charging infrastructure - which must be closely managed i
 
 Addressing these risks and challenges requires a range of responses including a clear prioritisation of the demands being made on the system against their potential to contribute to the abatement targets set, along with a cross-Government partnership approach, involving relevant departments, local authorities, industry, academia, and wider society. This collaborative system-wide approach is reflected in the membership and terms of reference of the structures established to steer delivery of the transport decarbonisation pathway (notably the Leadership Group for the Sustainable Mobility Policy, Zero Emission Vehicles Ireland (ZEVI), the Road Freight Forum, the National Steering Group for the Demand Management Strategy and the Inter-Departmental Group on Alternative Fuels for Transport) and the strong emphasis on regular public engagement and stakeholder consultation in the development of the associated policies. Consideration of the wider risks to delivery of the Climate Action Plan, across all sectors, is also a key aspect of the Climate Action Delivery Board role.
 
-### 15.1.4 Critical Role for Public Sector and Local Authorities
+## 15.1.4 Critical Role for Public Sector and Local Authorities
 
 As outlined in Chapter 10, the public sector also has a key leadership role to play, both in embedding climate action as a central value and objective across all its organisations, and as a catalyst for ambitious climate action across wider society.
 
@@ -111,7 +111,7 @@ Local authorities (Chapter 19) are particularly critical to implementation and d
 
 Local authority capacity was recognised as a key delivery risk in the context of the Sustainable Mobility Policy (SMP) and associated Pathfinder Programme. To better understand the risk and identify potential mitigating actions, the Department of Transport has engaged extensively with local authorities in 2023. The output from this engagement was shared with the Department of Housing, Local Government and Heritage (DHLGH) in the context of considering broader policy supports for Local Authorities.
 
-### 15.1.5 Climate Change Advisory Council Recommendations
+## 15.1.5 Climate Change Advisory Council Recommendations
 
 The following textbox highlights key recommendations of the Climate Change Advisory Council (CCAC) for the transport sector, which have been considered in this annual CAP update. In its preamble to the recommendations for the transport sector, the CCAC Annual Review 2023 welcomed the CAP23 introduction of the Avoid–Shift–Improve hierarchy for greater transport sustainability, which is retained in Climate Action Plan 2024 (CAP24). Specific references are made to these recommendations in the following measures section (15.2) where they are being addressed or taken into account. Some recommendations relate to policy areas covered in other chapters.
 

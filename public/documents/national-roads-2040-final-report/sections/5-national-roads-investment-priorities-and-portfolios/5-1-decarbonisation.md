@@ -18,7 +18,7 @@ Tll will contribute to integrated mobility by investing in measures such as Park
 
 TII will ensure that the potential for induced travel demand will be estimated for all major projects such that the need for any future investments in the road network will align with decarbonisation objectives.
 
-### **Project showcase - Park and Share Facility (M1)**
+### Project showcase - Park and Share Facility (M1)
 
 Tll and Louth County Council opened, in October 2021, Ireland's first purpose-built Park and Share Facility on the Motorway Network, off junction 16 (formally the N52 Junction).
 
@@ -30,7 +30,7 @@ The project incorporates: Wiring for Electric Vehicles (EV); Flood Lighting CCTV
 
 ![](assets/p037-f01.webp)
 
-### **5.1.2 Electric** **Vehicle** **Charging**
+## 5.1.2 Electric Vehicle Charging
 
 The National Development Plan (2021-2030) Strategic Investment Priority for Transport includes the target of nearly one million electric vehicles on the road by 2030 with additional charging infrastructure to cater for growth. The Climate Action Plan requires a significant increase in the proportion of Electric Vehicles (EVs) in the car fleet to transition away from internal combustion engines. It is also likely that the sale of new vehicles with internal combustion engines will be banned during the 2030s, with the European Parliament having voted to mandate that all new car and van sales should be zero emissions from 2035. To achieve the required uptake, barriers must be addressed, particularly in the areas of range anxiety and the widespread availability of charging infrastructure.
 
@@ -38,11 +38,11 @@ TII will work with the Department of Transport's Zero Emissions Vehicles office 
 
 ![](assets/p037-f02.webp)
 
-### **5.1.3 Active** **Travel**
+## 5.1.3 Active Travel
 
 TII is committed to delivering improved active travel provision in all its projects, such as improving the safety of the National Roads network for active travel users and reducing the severance caused by some National Roads in urban areas. TII will collaborate with stakeholders to progress the National Cycle Network plan to cater for more active trips and expand the Greenway network nationwide, on behalf of the Department of Transport. Provision of safe, high quality active travel infrastructure will encourage modal shift and may result in reductions in carbon emissions.
 
-### **Project** **showcase** **–** **TII** **Road** **Emissions** **Model**
+### Project showcase – TII Road Emissions Model
 
 TII has developed and maintains a Road Emissions Model (REM) and can quantify and visualise the greenhouse gas emissions (CO2 and CO2e) of the National Roads network's vehicle users in the existing situation and the future.
 

@@ -1,14 +1,14 @@
 # What’s Been Achieved Since Publication of the Draft Strategy
 
 - share knowledge, and to integrate industry and private sector investment with innovation and consumer needs;
-- M **Government funding supports** to stimulate targeted EV charge point rollout, to address gaps in EV provision, and to ensure a comprehensive network for all as the EV market develops.
+- <sup>M</sup> **Government funding supports** to stimulate targeted EV charge point rollout, to address gaps in EV provision, and to ensure a comprehensive network for all as the EV market develops.
 
-## **6.3 What's Been Achieved Since** **Publication of the Draft Strategy**
+## 6.3 What's Been Achieved Since Publication of the Draft Strategy
 
 Chapter 7 of the Draft EV Charging Infrastructure Strategy identified high-level actions to drive delivery and to stimulate EV infrastructure availability. These fall under three broad areas:
 
-- M **Public sector actions** to coordinate the delivery of infrastructure across all levels of Government and to facilitate the development of a comprehensive mixed-type EV charge point network serving the needs of all citizens;
-- M **Integrated EV delivery and stakeholder**  **engagement** to leverage existing expertise,
+- <sup>M</sup> **Public sector actions** to coordinate the delivery of infrastructure across all levels of Government and to facilitate the development of a comprehensive mixed-type EV charge point network serving the needs of all citizens;
+- <sup>M</sup> **Integrated EV delivery and stakeholder engagement** to leverage existing expertise,
 
 Several of the initial actions identified have been completed. These are outlined in the tables below. Any actions that have not been completed will be carried through to the implementation plan that will be published along with this strategy.
 
@@ -24,9 +24,9 @@ Several of the initial actions identified have been completed. These are outline
 | 3. Update and publish final Electric Vehicle Charging Infrastructure Strategy before end of 2022 | This document, the final Electric Vehicle Charging Infrastructure Stategy M (reflecting feedback from the public consultation process) will be published in January 2023. |
 | 4. Publish detailed Implementation Plan before end of 2022 | An action plan for EV infrastructure delivery was developed. This will be M published in January 2023. |
 
-### **Integrated EV Delivery and Stakeholder Engagement**
+### Integrated EV Delivery and Stakeholder Engagement
 
-#### **Objectives**
+### Objectives
 
 Coordinate and support EV infrastructure delivery across the EV ecosystem and on a strategic and comprehensive national basis
 
@@ -41,9 +41,9 @@ Support private-sector investment and technological innovations to meet consumer
 | (Groups established with first workshops convened in October 2022) |  |
 | 9. Engagement and collaboration with Northern Ireland Executive and UK OZEV - ongoing | Facilitation of a comprehensive and optimised EV network on both sides M of the border. This network will reflect the integrated and all-island nature of the energy sector and transport infrastructure. |
 
-### **Government Funding Supports**
+### Government Funding Supports
 
-#### **Objectives**
+### Objectives
 
 Increased provision of targeted EV charging infrastructure for all citizens
 

@@ -6,19 +6,19 @@ Recommendation 30: Undertake analysis on the effectiveness of reducing car parki
 
 The full list of recommendations is set out in tabular form under Chapter 10.
 
-## **Optimal Use of Space**
+## Optimal Use of Space
 
-## **Introduction**
+## Introduction
 
 In the ongoing evolution of land-use and transport planning, the management and strategic allocation of public space has emerged as a critical component of any holistic demand management strategy. Public space management involves the deliberate allocation and reallocation of physical space within the public realm to accommodate the diverse needs of the people who use it, while addressing the challenges and opportunities posed by increasing population density, climate policy, and growing transport demands.
 
-Significant research has demonstrated the cobenefits of road space reallocation, when space in cities, towns and villages is made accessible to active and public transport modes. Economic regeneration is one such outcome, with an increase in footfall to shops in pedestrian-planned areas with high-quality public realm. This has been demonstrated across various urban contexts through monitoring and evaluation. Public health is another compelling co-benefit that emerges from road space reallocation. Car-centric cities are seeing the risks associated with air pollution and noncommunicable diseases (NCDs), which are exacerbated by how we design our streets and enable people to move about.
+Significant research has demonstrated the co-benefits of road space reallocation, when space in cities, towns and villages is made accessible to active and public transport modes. Economic regeneration is one such outcome, with an increase in footfall to shops in pedestrian-planned areas with high-quality public realm. This has been demonstrated across various urban contexts through monitoring and evaluation. Public health is another compelling co-benefit that emerges from road space reallocation. Car-centric cities are seeing the risks associated with air pollution and noncommunicable diseases (NCDs), which are exacerbated by how we design our streets and enable people to move about.
 
 Reallocating public space to sustainable transport modes i.e., walking, cycling, wheeling and public transport, yields a range of associated co-benefits fostering a healthier, safer, and more vibrant
 
 promote cycling as a safe, sustainable, efficient, and convenient mode of transport. These measures involve the creation of dedicated cycling lanes, bike-sharing schemes, and the expansion of cycling infrastructure and associated facilities such as parking or changing rooms. By reallocating space for cyclists more people will be encouraged to choose cycling as their preferred means of travel, reducing car use, alleviating traffic congestion, and reducing carbon emissions.
 
-## **Measures Discussed**
+## Measures Discussed
 
 In collaboration with various stakeholders, a comprehensive set of measures were considered for the purposes of:
 
@@ -33,9 +33,9 @@ As with the reallocation of space in favour of pedestrians, reallocation typical
 
 Underpinning all measures discussed, was an emphasis on the importance of safety and accessibility for everyone; elements that should be integral to every optimal use of space measure.
 
-## **Measures focused on** **reallocating space in favour of** **public transport**
+## Measures focused on reallocating space in favour of public transport
 
-## **Measures focused on** **reallocating space in favour of** **pedestrians**
+## Measures focused on reallocating space in favour of pedestrians
 
 The primary objective of measures focused on reallocating space in favour of public transport is to enhance the safety, attractiveness, efficiency, and sustainability of public transport systems while reducing dependence on private car use.
 
@@ -43,11 +43,11 @@ The primary objective of measures focused on reallocating space in favour of ped
 
 This involves the creation and reallocation of space to dedicated bus lanes, tram lines, and transport hubs, as well as improving the accessibility and connectivity of these systems within urban and rural areas. By reallocating space to prioritise public transport, citizens will be incentivised to choose more sustainable modes of commuting, thereby reducing greenhouse gas emissions, and promoting a shift toward ecofriendly transport options.
 
-## **Measures focused on improving** **liveability within urban areas to** **promote compact growth and** **regeneration**
+## Measures focused on improving liveability within urban areas to promote compact growth and regeneration
 
 The primary objective of measures aimed at improving liveability within urban areas to promote compact growth and regeneration is to create inviting, secure, and easily accessible urban spaces and public realm that foster community life, while also promoting sustainable consumption, local business growth, and mixed-
 
-## **Measures focused on** **reallocating space in favour of** **cyclists**
+## Measures focused on reallocating space in favour of cyclists
 
 The main objective of measures focused on reallocating space in favour of cyclists is to
 
@@ -55,17 +55,17 @@ use development. These measures involve the revitalisation of streetscapes, pede
 
 urban accessibility, and foster a more inclusive and resilient urban environment.
 
-## **Challenges**
+## Challenges
 
-When analysing road space reallocation measures, it was evident that several challenges were common across all measures. Often, this reallocation involves repurposing space previously dedicated to on-street parking or reducing the number or size of car lanes in favour of wider footpaths, segregated cycle lanes, pedestrianfriendly amenities, and public transport. For this reason, the main challenges discussed by the subgroup for these types of measures usually included divergences in the views of businesses and communities, negative media coverage, concerns over traffic flow, legal and regulatory processes and requirements, and potential points of conflict between pedestrians (particularly those with visual or mobility impairments), cyclists and vehicles. The intersection of cycle lanes with pedestrian paths or footpaths, can cause particular issues for those with physical or sensory issues and for disabled people. Another challenge faced by existing schemes designed and implemented in Ireland is their lack of connectivity with a wider and well- designed local network (sometimes welldesigned lanes start and end abruptly), preventing people from planning longer trips.
+When analysing road space reallocation measures, it was evident that several challenges were common across all measures. Often, this reallocation involves repurposing space previously dedicated to on-street parking or reducing the number or size of car lanes in favour of wider footpaths, segregated cycle lanes, pedestrian-friendly amenities, and public transport. For this reason, the main challenges discussed by the subgroup for these types of measures usually included divergences in the views of businesses and communities, negative media coverage, concerns over traffic flow, legal and regulatory processes and requirements, and potential points of conflict between pedestrians (particularly those with visual or mobility impairments), cyclists and vehicles. The intersection of cycle lanes with pedestrian paths or footpaths, can cause particular issues for those with physical or sensory issues and for disabled people. Another challenge faced by existing schemes designed and implemented in Ireland is their lack of connectivity with a wider and well- designed local network (sometimes well-designed lanes start and end abruptly), preventing people from planning longer trips.
 
-## **Measures focused on** **reallocating space in favour of** **sustainable logistics**
+## Measures focused on reallocating space in favour of sustainable logistics
 
 The main objective of measures focused on reallocating space in favour of sustainable logistics is to enhance the overall performance of the logistics network, reduce congestion, lower emissions, and improve the overall sustainability of urban freight operations. By strategically reorganising and prioritising space within cities, towns and villages, these measures aim to facilitate the seamless movement of goods while minimising the negative impacts associated with traditional freight transport. Some examples of potential interventions include allocating dedicated spaces to eco-friendly delivery vehicles, cargo-bikes, or micro-consolidation centres.
 
 To move away from Ireland's car-dependent system and make the reallocation of road space work, convenient sustainable transport alternatives need to be in place, starting with a robust public transport network as the system backbone. However, full delivery of this can be a lengthy process consisting of the public and stakeholder engagement needed to refine proposals, planning and design, complex approval procedures and the potential requirement for land acquisition and compulsory purchase orders. Another challenge faced by implementing authorities is funding constraints.
 
-## **Policy and regulation measures** **focused on managing and** **regulating street space**
+## Policy and regulation measures focused on managing and regulating street space
 
 The primary objective of policy and regulation measures focused on managing and regulating street space is to create a more efficient, sustainable, and equitable transport system. These measures encompass initiatives such as traffic management policies, lane reallocation, kerb management strategies, parking regulations or the creation of assessment tools e.g. healthy streets assessments. By implementing such policies, countries aim to reduce traffic congestion, encourage the use of public transport, cycling, and walking, and minimise the environmental impact of transport, including greenhouse gas emissions. Additionally, these measures are seen as necessary to improve road safety, enhance
 
@@ -77,7 +77,7 @@ The effective implementation of the measures requires a strategic and collaborat
 
 and plans to avoid conflicting and overlapping objectives. Several considerations were identified as essential to the success of the delivery of the measures. These considerations were:
 
-## **Conclusion and** **Recommendations**
+## Conclusion and Recommendations
 
 As above, strategic allocation and management of public space has emerged as a critical component in urban transport planning. Taking account of the analysis and conclusions of this sub-group, a number of recommendations are set out below reflecting the vital role of Local Authorities in particular.
 
@@ -86,15 +86,15 @@ As above, strategic allocation and management of public space has emerged as a c
 - ᴏ Equity and inclusion; and
 - ᴏ Planning legislation.
 
-## **Demand Management Strategies** **and Schemes**
+## Demand Management Strategies and Schemes
 
 Communication, whether through campaigns, information sharing, public consultation or meetings, has emerged as an essential step to successfully implement any demand management measures. Community buy-in is not just desirable but is a prerequisite for the success and sustainability of measures.
 
 In recognition of the role that urban centres have in generating transport demand, particularly the quantum and use of space designated to cars, it is recommended that LAs develop a strategy to reduce transport demand in their jurisdiction, with a particular focus on urban centres. It is intended that such strategies and related schemes will, through best practice, encourage the integration of demand management principles within statutory plan making processes and contribute to the national CAP target of reducing vehicle kilometres travelled by 20%. Work is already underway on a Demand Management Scheme for the GDA, which is being progressed by the NTA.
 
-Tactical urbanism, involving small-scale, low-cost interventions, can play a pivotal role in testing the proposed measures before moving towards fullscale implementation. Pilot projects allow for realworld experimentation, offering tangible evidence of potential benefits and addressing concerns in a controlled setting. This approach is particularly effective in building public confidence and showcasing the positive impacts of the measures.
+Tactical urbanism, involving small-scale, low-cost interventions, can play a pivotal role in testing the proposed measures before moving towards fullscale implementation. Pilot projects allow for real-world experimentation, offering tangible evidence of potential benefits and addressing concerns in a controlled setting. This approach is particularly effective in building public confidence and showcasing the positive impacts of the measures.
 
-An emphasis on equity and social inclusion must be embedded in implementation considerations. Strategies must ensure that the proposed reallocation of space does not disproportionately impact key groups that face systemic exclusion. Equity-focused assessments can guide decisionmaking to create an inclusive urban environment that benefits all residents.
+An emphasis on equity and social inclusion must be embedded in implementation considerations. Strategies must ensure that the proposed reallocation of space does not disproportionately impact key groups that face systemic exclusion. Equity-focused assessments can guide decision-making to create an inclusive urban environment that benefits all residents.
 
 For LAs outside of the GDA, these strategies and schemes will augment work already underway to transform urban centres into people-centered destinations – places that work better for all (pedestrians, cyclists, buses, drivers, disabled people, families, business, delivery workers, children, visitors, and residents), ensuring equity and inclusion.
 
@@ -120,7 +120,7 @@ LAs are already encouraged to create inviting and vibrant centres - incorporatin
 
 It is acknowledged that urban spaces are multifunctional and subject to competing demands. Moves towards space re-allocation in favour of sustainable transport modes and the introduction of urban greening can also support other policies such as nature-based management of urban rainwater, nature restoration and climate adaptation. The use of such nature-based solutions is in line with NPO 57 "Integrating sustainable water management solutions, such as Sustainable Urban Drainage (SuDS), porous surfacing and green roofs, to create safe places" and NPO 58 "Integrated planning for Green Infrastructure and ecosystem services will be incorporated into the preparation of statutory land use plans".
 
-## **Guidelines**
+## Guidelines
 
 In relation to the guidance and modelling, these will be informed by the Five Cities Demand Management Study and the analysis underway in developing a Demand Management Scheme for the GDA. They will be developed by the NTA and will build on the good practice guidance already in place through the Design Manual for Urban Roads and Streets DMURS, the NTA's Permeability Best Practice Guide and Walkability Toolkit Advice Note on Street Space Reallocation, and the Cycle Design Manual. A DMURS Advice Note on street space reallocation is also being prepared. As well as integrating with work already underway e.g., five cities' Pedestrian Enhancement Plans, the guidance will encourage LAs to take a coherent approach to the development of a suitable
 
@@ -140,14 +140,14 @@ Taking account of national policy priorities, it is recommended that the guidanc
 - ᴏ the creation of safe, attractive, and easily navigable environments for walking and cycling, and for the use of shared and public transport through the optimal use of available street space;
 - ᴏ the development of kerbside management strategies to efficiently allocate kerb space for activities such as loading/unloading, deliveries, and passenger pick-up/drop-off, thereby helping to reduce congestion and promote well-being;
 - ᴏ the implementation of flexible kerb space usage, which allows dynamic allocation of space based on the time of day or specific needs, optimising road space for various activities, including deliveries, and reducing congestion;
-- ᴏ parking controls for on-street and offstreet parking, as well as the public and private parking supply with the intention of controlling the availability or price of parking spaces i.e.-who, when and how long vehicles may park at a particular location as well as time restrictions, user restrictions, limits on the number of parking spaces and their spatial distribution (including parking hierarchies), and parking pricing;
+- ᴏ parking controls for on-street and off-street parking, as well as the public and private parking supply with the intention of controlling the availability or price of parking spaces i.e.-who, when and how long vehicles may park at a particular location as well as time restrictions, user restrictions, limits on the number of parking spaces and their spatial distribution (including parking hierarchies), and parking pricing;
 - ᴏ opportunities for reducing parking and encouraging the redevelopment of parking spaces for more productive uses where redevelopment of urban centres/sites arise;
 
 In relation to existing national guidelines, it is recommended that these are strengthened, streamlined, and further updated to ensure demand management objectives are supported in a coherent way that avoids any overlapping effects. Measures aimed at reducing demand are most effective when not deployed in isolation. The existing National Guidelines and Standards Group will support, through their work, the coordination and implementation of demand management measures across the sector with the aim of revisiting and prioritising space for transport modes that are less carbon and space intensive; as well as for reallocation of destinations to promote proximity. A DMURS Advice Note in relation to reallocating street space is being developed and this recommendation envisages that further work may be required to develop other documents such as an NTA Rapid Build Document and Section 38 Guidelines.
 
 While standards have a key role in supporting the integration of packages of measures, it is recognised that such measures will need to be clearly defined before they could be transcribed into design standards or Project Management Guidelines. Providing for 'new' space should also be included. For example, in upcoming changes to the TEN-T Regulations, there may be requirements for the provision of space for active modes and better integration of different modal networks.
 
-## **Resourcing**
+## Resourcing
 
 to upskill, and this needs to be a recognised as part of their job description to allow for meaningful engagement in training/education.
 
@@ -187,4 +187,4 @@ Recommendation 31: Establish mechanism to support demand management pilot measur
 
 The full list of recommendations across the whole Strategy is available in Chapter 10.
 
-## **Demonstration**
+## Demonstration

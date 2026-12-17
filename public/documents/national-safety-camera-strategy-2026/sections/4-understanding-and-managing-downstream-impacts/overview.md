@@ -46,4 +46,4 @@ The modelling outputs led the WG to conclude that, given existing downstream cap
 
 It is appreciated that such systems in other European countries have considerably more cameras. Notably, many of these jurisdictions have different legal systems and / or different enabling conditions and / or higher payment compliance rates. However, as part of its work, a number of other lessons learned from abroad in relation to safety and traffic management cameras were analysed by the WG.
 
-3 The Judicial Planning Working Group Report, 24 February 2023, https://www.courts.ie/content/publication-judicialplanning-working-group-report
+<sup>3</sup> The Judicial Planning Working Group Report, 24 February 2023, https://www.courts.ie/content/publication-judicialplanning-working-group-report

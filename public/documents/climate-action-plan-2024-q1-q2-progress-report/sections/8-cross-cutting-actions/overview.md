@@ -1,6 +1,6 @@
 # Cross-cutting actions
 
-## **8** **Cross-cutting** **actions**
+## 8 Cross-cutting actions
 
 Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, engagement, resilience, and leadership. Diverse Departments and Agencies contribute to their completion, providing a whole-of-Government response and enabling framework for national climate action. Information on all cross-cutting actions due for reporting are contained in Appendix 1.
 
@@ -19,7 +19,7 @@ Examples of high impact cross-cutting actions completed and delayed so far in 20
 ![](assets/p030-f01.webp)
 ![](assets/p031-f01.webp)
 
-### **CAP23 Legacy Actions**
+### CAP23 Legacy Actions
 
 - Develop Marine Planning Policy Statement and Marine Planning Guidelines
 - Enact Marine Protected Areas legislation
@@ -75,7 +75,7 @@ Publication of a National Implementation Strategy for nature-based solutions
 
 Improve the resilience of Ireland's water infrastructure
 
-### **Cross-cutting -** **Complete CAP24 Action**
+### Cross-cutting - Complete CAP24 Action
 
 **Did You Know?** Government policy is moving Ireland towards achieving a 'circular economy'. We cannot continue to 'make, use and throw away' in linear patterns of production and consumption. Circularity means using our resources more sustainably and, by moving to a circular economy, we can reduce material use. To date, over approximately 60% of plastic bottles and cans are being collected for recycling through recycling bins, which means that the remainder are not collected, leading to increased littering.
 
@@ -84,13 +84,13 @@ Improve the resilience of Ireland's water infrastructure
 ![Figure 17 Minister Smyth welcomes launch of Deposit Return Scheme. Source: X](assets/p032-f01.webp)
 ![](assets/p032-f02.webp)
 
-### **Cross-cutting -** **Complete** **CAP24 Action**
+### Cross-cutting - Complete CAP24 Action
 
 **Did You Know?** Ireland's Climate Action and Low Carbon Development (Amendment) Act (2021) required each Local Authority to prepare a Local Authority Climate Action Plan to meet national climate targets and develop resilience to the impacts of climate change. Local Authorities are key drivers in advancing climate policy locally. Under CAP24 Action LG/24/1, Climate Action Plans have now been adopted in all 31 Local Authorities.
 
 **What's new?** Completing local climate plans is an important milestone. Collectively, there are almost 4,000 practical climate measures to be completed over the next five years. Each climate plan is built on a strong evidence base, including likely climate change risks to their area and Baseline Emissions Inventories for sectors locally. Each Local Authority is also responsible for establishing a Decarbonising Zone (DZ). DZs are intended to be the focus for a range of climate mitigation, adaptation and biodiversity measures and will help to identify projects which will contribute to the delivery of the national climate objective.
 
-### **Cross-cutting -** **Delayed CAP23 Legacy Action**
+### Cross-cutting - Delayed CAP23 Legacy Action
 
 **Did You Know?** Achieving Ireland's climate targets will require transformational change across our economy and society. This transition must be fair, and just, and the costs must be shared equitably. Originally due under CAP23, Action JT/23/1*, Establish a Just Transition Commission*, has been subject to delays while a dedicated Taskforce scoped possible roles and structures for the Commission. Government approval of its recommendations and to establish a Just Transition Commission was secured in April 2024, with a recruitment campaign for members and a chair expected shortly. It is expected that the Commission will commence its work in Q3 2024.
 

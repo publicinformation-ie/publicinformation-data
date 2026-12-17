@@ -73,7 +73,7 @@ Source: https://assets.gov.ie/static/documents/irelands-road-haulage-strategy-20
 
 *Pages 4–5*
 
-#### **Minister Ryan**
+#### Minister Ryan
 
 In the meantime, biofuels will play an important transitional role for existing vehicle types. Ireland has already set a trajectory to achieve a 20 percent mix of renewable fuel in biodiesel by 2030 via the Biofuels Obligation Scheme and there may be potential for greater use of biofuels, biomethane and green hydrogen in heavy goods road transport if sustainability credentials can be properly verified and production capacity for these new fuels is increased. Vehicle technology and fuel changes will still need to be complemented by other measures however. Here the circular economy concept can be applied to freight transport – digital and operational changes can maximise the efficiency of existing operations and routings, for example through greater load sharing and the establishment of freight consolidation centres. While this strategy is focused on road freight, it also includes a section on integrated and intermodal transport which highlights the importance of network planning across modes at the national, regional, and local levels. It also looks forward to the All-Island Strategic Rail Review, which explicitly includes a goal to identify opportunities for Ireland's ports and airports to be linked with the rail network. These linkages will be key to our ambition of integrating road and rail freight in order to reduce congestion and emissions.
 
@@ -91,7 +91,7 @@ At the recent COP27 in Egypt, Ireland was proud to become a signatory to the Glo
 
 *Minister for Transport*
 
-#### **Minister Naughton**
+#### Minister Naughton
 
 ![](assets/p005-f01.webp)
 
@@ -109,7 +109,7 @@ The publication of this Strategy was a commitment in the Programme for Governmen
 
 #### Hildegarde Naughton TD,
 
-*Minister of State at the Department of Transport*  *with special responsibility for International and Road*  *Transport and Logistics*
+*Minister of State at the Department of Transport with special responsibility for International and Road Transport and Logistics*
 
 ![](assets/p005-f02.webp)
 
@@ -159,9 +159,6 @@ The implementation of the actions outlined in this Strategy will be monitored by
 | CPC | Certificate of Professional Competence |
 | CSO | Central Statistics Office |
 | D/Transport | Department of Transport |
-
-| Acronym | Meaning |
-| --- | --- |
 | GDPR | General Data Protection Regulation |
 | GHG | Greenhouse Gas |
 | HDV | Heavy-Duty Vehicle |
@@ -196,9 +193,6 @@ The implementation of the actions outlined in this Strategy will be monitored by
 | OEMs | Original Equipment Manufacturers |
 | PCR | Polymerase Chain Reaction |
 | PPP | Public Private Partnership |
-
-| Acronym | Meaning |
-| --- | --- |
 | RED | Renewable Energy Directive |
 | RES-T | Renewable Energy Share in Transport |
 | RFNBO | Renewable Fuel of Non Biological Origin |
@@ -294,13 +288,13 @@ Ireland's domestic and international road freight sector is an integral part of 
 
 The strategy has seven thematic sections. They are:
 
-- **1.** **Brexit, COVID-19 & Crisis Management**
-- **2.** **Sustainability & Decarbonisation**
-- **3.** **Road Infrastructure and Usage Charging**
-- **4.** **Integrated Transport Planning and Intermodal**  **Transport**
-- **5.** **Road Safety & Enforcement**
-- **6.** **The EU Mobility Package and Road Transport**  **Operator Licensing**
-- **7.** **Labour Market & Skills.**
+- **1. Brexit, COVID-19 & Crisis Management**
+- **2. Sustainability & Decarbonisation**
+- **3. Road Infrastructure and Usage Charging**
+- **4. Integrated Transport Planning and Intermodal Transport**
+- **5. Road Safety & Enforcement**
+- **6. The EU Mobility Package and Road Transport Operator Licensing**
+- **7. Labour Market & Skills.**
 
 Each section sets out the relevant background and context for that area and then goes on to outline the actions, initiatives and progress that have taken place in those areas in recent years. The strategy then introduces a series of proposed actions in each section. These are split into 'Short-term priorities' which are expected to be completed in a 2-3 year timeframe and 'Enablers for Medium- to Long-term progress' which will ensure the delivery of policy objectives over the full term of this strategy.
 
@@ -346,7 +340,7 @@ This Strategy will be formally reviewed in 2027 by the Road Freight Forum and th
 
 The European Union (EU) Mobility package and Road Transport Operator Licensing section outlines the background to the EU Mobility package – which aims to better balance the objectives of safety, social fairness, economic growth and sustainability
 
-##### **Below is a tabular summary of the Strategy overall**
+##### Below is a tabular summary of the Strategy overall
 
 #### What has already been achieved
 
@@ -354,7 +348,7 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 
 #### term Enablers
 
-##### **Crisis Management**
+##### Crisis Management
 
 - Brexit Stakeholder Group
 - National Contact Points & EU Green Lanes
@@ -369,7 +363,7 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 - Mapping of available Data
 - Identification of data sources of collection points to resolve recognised data gaps
 
-##### **Sustainability & Decarbonisation**
+##### Sustainability & Decarbonisation
 
 - CAP 21 Actions Established
 - Global Memorandum of Understanding (MoU) on Zero-Emission Mediumand Heavy-Duty Vehicles MHDVs)
@@ -400,7 +394,7 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 
 #### term Enablers
 
-##### **Road Infrastructure & Usage Charging**
+##### Road Infrastructure & Usage Charging
 
 - National Development Plan (NDP) – Significant investment in the national road network over the 10 years covered.
 - National Investment Framework for Transport in Ireland (NIFTI) investment priorities & hierarchy
@@ -410,7 +404,7 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 - Fulfil Trans-European Transport Network requirements
 - Advance further phases of BRUCE
 
-##### **Integrated Transport Planning & Intermodal Transport**
+##### Integrated Transport Planning & Intermodal Transport
 
 - All Island Strategic Rail Review
 - Strategies for Sustainable freight Distribution
@@ -426,7 +420,7 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 - Container Terminal Ringaskiddy
 - National Aviation Policy 2015
 
-##### **Road Safety & Enforcement**
+##### Road Safety & Enforcement
 
 - Road Safety Strategy
 - Education campaigns for Professional Drivers
@@ -440,9 +434,9 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 
 #### What has already been achieved
 
-#### Short-term Priorities Medium to Longterm Enablers
+#### Short-term Priorities Medium to Long-term Enablers
 
-##### **EU Mobility Package & Road Transport Operator Licensing**
+##### EU Mobility Package & Road Transport Operator Licensing
 
 - Licensing for Light Commercial Vehicles (LCVs)
 - Posted Drivers regime implemented and in operation
@@ -451,7 +445,7 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 - New Information Technology (IT) system for Road Transport Operator Licensing
 - Maintain active role in negotiations shaping EU Transport Legislation
 
-##### **Labour Market & Skills**
+##### Labour Market & Skills
 
 - Consideration of New License Exchange Agreements
 - Logistics and Supply Chain Skills week 2023
@@ -478,7 +472,6 @@ https://www.gov.ie/en/consultation/e3c08-second-public-consultation-on-ten-year-
 
 | Submission Party |
 | --- |
-|  |
 | Submissions Received during First Consultation |
 | Authentic Energy Management Services (AEMS) |
 | Bridgestone Ireland |
@@ -572,7 +565,7 @@ Wednesday is the busiest day for HGVs, with an average of 59,000 HGV journeys re
 
 Source: FTAI 'Managers Guide to Distribution Costs Report 2022'
 
-\*\* &quot;Own account" operators self-provide transport as part of their wider business, eg. in manufacture, retail, and construction
+<sup>\*\* &</sup>quot;Own account" operators self-provide transport as part of their wider business, eg. in manufacture, retail, and construction
 
 ![Graphic from page 17](assets/p017-g01.webp)Text on this page
 
@@ -602,23 +595,23 @@ This Strategy sets out the strategic and policy direction for the haulage and he
 
 State, supporting key infrastructure and enabling the maintenance of economic and social activity. Road transport operators demonstrated agility and resilience in their continued operations to ensure the delivery of medical supplies and vaccines, as well as food products and medicines, essential to everyday life and to the COVID-19 crisis response in particular.
 
-The International Transport Forum (ITF) has forecast that global freight transport demand will more than double over the next three decades1. As an island nation, Ireland's domestic and international road freight sector plays a vital role in the economy. The movement of almost all goods relies on at least some element of road transport within multimodal supply chains, which also include sea, air and rail freight. The haulage and road freight sector is a key employer and makes a significant economic contribution, bringing products into Ireland which are essential to Irish construction, manufacturing and service businesses as well as supporting Irish exports that are sold abroad.
+The International Transport Forum (ITF) has forecast that global freight transport demand will more than double over the next three decades<sup>1</sup>. As an island nation, Ireland's domestic and international road freight sector plays a vital role in the economy. The movement of almost all goods relies on at least some element of road transport within multimodal supply chains, which also include sea, air and rail freight. The haulage and road freight sector is a key employer and makes a significant economic contribution, bringing products into Ireland which are essential to Irish construction, manufacturing and service businesses as well as supporting Irish exports that are sold abroad.
 
 In addition to these crises, the sector faces other long-standing challenges. There is a particular shortage of HGV drivers both in Ireland and internationally, and a skills shortage and lack of diversity more generally in the wider logistics and supply chain sector. There is a need to attract more young people and women into the industry to address this systemic issue.
 
-The licensed haulage sector2 in Ireland is mostly made up of smaller operators with fewer than five vehicles, many of which are family businesses. Anecdotally, there is a concern that many of these businesses will not be taken over by the next generation, meaning that the driver shortage will worsen unless action is taken. These small haulage businesses currently operate in a very competitive environment, with tight margins on operating profits and with limited bargaining power in relation to the rates they charge much larger client companies. Some further consolidation of the sector over the next decade could reasonably be expected on this basis.
+The licensed haulage sector<sup>2</sup> in Ireland is mostly made up of smaller operators with fewer than five vehicles, many of which are family businesses. Anecdotally, there is a concern that many of these businesses will not be taken over by the next generation, meaning that the driver shortage will worsen unless action is taken. These small haulage businesses currently operate in a very competitive environment, with tight margins on operating profits and with limited bargaining power in relation to the rates they charge much larger client companies. Some further consolidation of the sector over the next decade could reasonably be expected on this basis.
 
-In line with the commitment in the Programme for Government, this strategy focuses on generating efficiencies and improving standards, while helping to create secure employment and assisting the haulage and road freight sector to move to a lowcarbon future. This Strategy sets out the measures and supporting policies which are needed to deliver on these objectives, in particular for decarbonisation and in developing the skills base to ensure the long-term viability of the sector. Addressing these and other challenges will make a significant contribution to the achievement of Ireland's climate goals as well as promoting greater efficiency within road transport operations.
+In line with the commitment in the Programme for Government, this strategy focuses on generating efficiencies and improving standards, while helping to create secure employment and assisting the haulage and road freight sector to move to a low-carbon future. This Strategy sets out the measures and supporting policies which are needed to deliver on these objectives, in particular for decarbonisation and in developing the skills base to ensure the long-term viability of the sector. Addressing these and other challenges will make a significant contribution to the achievement of Ireland's climate goals as well as promoting greater efficiency within road transport operations.
 
 The haulage and road freight sector is highly regulated, with many of the regulatory requirements emanating from EU legislation on road transport market access, operator licensing and driving as a profession. Recent changes to EU regulations in the Mobility Package were focused on drivers' working conditions, special posting rules for drivers in international transport, access to the haulage market, and improved enforcement. Regulations designed to address non-compliance with operator
 
 This is the first dedicated strategy for the road haulage and heavy goods road freight sector in Ireland. It is a sector which has long been recognised as important by Government, but this has become more evident to the public at large during recent crises. Through Brexit, COVID-19 and the Ukraine crisis, the sector has shown its importance as a critical enabler of a functioning supply chain, bringing essential supplies into and around the
 
-1 ITF, Transport Outlook 2021
+<sup>1</sup> ITF, Transport Outlook 2021
 
-2 Those operating for hire or reward and transporting goods using a vehicle with a maximum permitted weight above 3.5 tonnes are legally required to hold a Road Transport Operator Licence, as well as an EU Community Licence to engage in the international carriage of goods by road for hire or reward within the Member States of the European Union. The licensed commercial road haulage fleet is therefore a subset of all of the commercial vehicles and HGVs on Irish roads.
+<sup>2 </sup>Those operating for hire or reward and transporting goods using a vehicle with a maximum permitted weight above 3.5 tonnes are legally required to hold a Road Transport Operator Licence, as well as an EU Community Licence to engage in the international carriage of goods by road for hire or reward within the Member States of the European Union. The licensed commercial road haulage fleet is therefore a subset of all of the commercial vehicles and HGVs on Irish roads.
 
-establishment and cabotage3 rules included the requirement for HGVs used in international transport to return to the country where the truck is registered every eight weeks. For island and peripheral states, this requirement is more onerous on their operators, given the distances involved and the need for a ferry transport leg. There is a need to strike a balance to ensure that EU rules designed to promote fair competition also work for Member States at the geographic periphery of the Union.
+establishment and cabotage<sup>3</sup> rules included the requirement for HGVs used in international transport to return to the country where the truck is registered every eight weeks. For island and peripheral states, this requirement is more onerous on their operators, given the distances involved and the need for a ferry transport leg. There is a need to strike a balance to ensure that EU rules designed to promote fair competition also work for Member States at the geographic periphery of the Union.
 
 approach involving industry partners in the haulage, road freight and wider logistics sectors, a number of different Government Departments, academia, training bodies and the business community, along with EU and international partners. This Strategy sets out a roadmap for those stakeholders to tackle challenge and change together. It will build upon the cooperative relationships developed between industry and Government during recent crises, when practical and pragmatic solutions to specific challenges were found when needed. A key output of this Strategy will be the establishment of a more formal mechanism to continue that cooperation and problem-solving into the future via the proposed Road Freight Forum.
 
@@ -632,7 +625,7 @@ Now and in the years to come, climate will be the clear focus at EU level. The '
 
 This Strategy recognises the scale of the challenge that the industry is facing and acknowledges that the journey ahead will not be easy. It reflects Government's awareness that addressing these challenges requires a multi-layered, collaborative
 
-3 Cabotage is the provision of road haulage services within a Member State by an operator established in another EU Member State.
+<sup>3 </sup>Cabotage is the provision of road haulage services within a Member State by an operator established in another EU Member State.
 
 ## Strategy Structure
 
@@ -664,9 +657,9 @@ One of the key short-term priorities emerging from the Strategy is the establish
 
 A second public consultation on a draft version of the strategy ran during November. A total of 27 submissions were received as part of the second consultation. The sections below take account of those submissions and many of the actions and measures proposed in this Strategy come from the stakeholder key suggestions submitted as part of the consultation process.
 
-In April 2021, the Department of Transport launched a public consultation on the Road Haulage Strategy to seek stakeholder and citizen views on its development. The topic areas addressed were: COVID-19, Brexit, Sustainability and Decarbonisation, Road Safety, EU Road Transport Policy, Road Infrastructure, Labour Market and Skills and Intermodal Transport. This consultation ended in July 2021 and a total of 43 submissions were received. These submissions were then analysed by consultants from Arup on behalf of the Department of Transport and a summary report was prepared and published by the department based on that analysis.4
+In April 2021, the Department of Transport launched a public consultation on the Road Haulage Strategy to seek stakeholder and citizen views on its development. The topic areas addressed were: COVID-19, Brexit, Sustainability and Decarbonisation, Road Safety, EU Road Transport Policy, Road Infrastructure, Labour Market and Skills and Intermodal Transport. This consultation ended in July 2021 and a total of 43 submissions were received. These submissions were then analysed by consultants from Arup on behalf of the Department of Transport and a summary report was prepared and published by the department based on that analysis.<sup>4</sup>
 
-4 gov.ie - Public Consultation on Ten-year Strategy for the Haulage Sector (www.gov.ie)
+<sup>4 </sup>gov.ie - Public Consultation on Ten-year Strategy for the Haulage Sector (www.gov.ie)
 
 ![Graphic from page 23](assets/p023-g01.webp)
 
@@ -702,7 +695,7 @@ The above-mentioned crises underline the importance of a fully functioning suppl
 
 Early in the COVID-19 crisis, global demand for oil fell to historic lows and oil-producing states cut back production significantly. However, with the arrival of effective vaccines against COVID-19, oil demand began to recover at a much faster rate than expected. This in turn had a significant effect on the price of oil.
 
-Brexit posed significant challenges to the transport sector. As an island nation on the far western edge of the EU, Ireland's trade with continental Europe and beyond operated to a large extent by road through the United Kingdom (UK) via the socalled landbridge. Any additional barriers – be they physical, regulatory, or technical – to the access arrangements previously in place between the UK and Ireland had the potential to disrupt this trade and be detrimental to the overall economy. Planning for Brexit was carried out in parallel for two scenarios – a scenario where there was an agreement between the EU and UK and a no-deal scenario.
+Brexit posed significant challenges to the transport sector. As an island nation on the far western edge of the EU, Ireland's trade with continental Europe and beyond operated to a large extent by road through the United Kingdom (UK) via the so-called landbridge. Any additional barriers – be they physical, regulatory, or technical – to the access arrangements previously in place between the UK and Ireland had the potential to disrupt this trade and be detrimental to the overall economy. Planning for Brexit was carried out in parallel for two scenarios – a scenario where there was an agreement between the EU and UK and a no-deal scenario.
 
 Russia's invasion of Ukraine has had further repercussions for the global economy. The move away from using Russian oil and gas has compounded the global oil supply problems of the COVID-19 crisis period and pushed global oil prices even higher. For transport operators, fuel is a major business cost and where it has not been possible to pass on that higher fuel cost to customers, road transport operators are seeing reduced profitability, with some experiencing liquidity issues that threaten the viability of their businesses. In addition, there have been disruptions to trade flows and supply chains for other commodities such as fertiliser and animal feed, as well as scarcity of key input products such as the AdBlue fuel additive for diesel HGVs and limited availability of vehicle parts
 
@@ -724,7 +717,7 @@ While industry and Government were able to work closely together to identify iss
 
 *Pages 26–29*
 
-#### **Brexit**
+#### Brexit
 
 In responding to Brexit the key objective of the Department of Transport was to minimise, as far as possible, the impacts on the transport sector and, in particular on international transport connectivity. In doing so, the Department worked with other Government Departments, the European Commission, Task Force UK and with national sectoral stakeholders across the aviation, haulage and road freight, maritime and public transport sectors on both policy and operational levels.
 
@@ -734,7 +727,7 @@ In the initial post-Brexit period, the new customs and sanitary and phytosanitar
 
 As well as the general Brexit stakeholder forum, there was regular engagement between Department of Transport officials and haulage and road freight stakeholders at Brexit stakeholder meetings, including participation from the Revenue Commissioners and the Department of Agriculture, Food and the Marine. Additionally, the Revenue Commissioners held a technical workshop with the Irish Road Haulage Association (IRHA) in January 2021 to provide assistance and training on new Revenue systems.
 
-As transport operators became more familiar with new systems these problems eased. The table below from the Revenue Commissioners5 shows key statistics on the facilitation of trade with Great Britain (GB) in the post Brexit period.
+As transport operators became more familiar with new systems these problems eased. The table below from the Revenue Commissioners<sup>5</sup> shows key statistics on the facilitation of trade with Great Britain (GB) in the post Brexit period.
 
 A significant amount of preparedness for Brexit was in place in advance of March 2019 for a potential no-deal Brexit. This included vital contingency measures at EU level to ensure continued connectivity for international road haulage.
 
@@ -767,13 +760,13 @@ be added. That this market continues to provide uninterrupted connectivity to in
 
 Roll-on Roll-off (RoRo) traffic on these services rose by 94 percent compared to 2020. This demand was driven largely by a reduction in the use of the UK Landbridge. Direct EU traffic now represents one third of all RoRo volume, compared to 17 percent in recent years.
 
-The extract below from the Irish Maritime Development Office Unitised Traffic Report6 shows the changes overall in roll on roll off traffic from Ireland to GB and EU –
+The extract below from the Irish Maritime Development Office Unitised Traffic Report<sup>6</sup> shows the changes overall in roll on roll off traffic from Ireland to GB and EU –
 
 This reorganisation of Ireland's supply chains was greatly assisted by the response of the shipping industry in terms of increasing capacity to match market demand. Operators in both RoRo and Load-on Load-off (LoLo) markets responded to this demand in late 2020 by adding an unprecedented amount of capacity to these direct services. In 2019 Ireland had about 30 direct sailings to and from European ports. Today, there are over 60 direct sailings to the continent and capacity continues to
 
 ![](assets/p027-f01.webp)
 
-#### **COVID-19**
+#### COVID-19
 
 between Government and sectoral representatives from the early stages of the COVID-19 crisis. Measures put in place to help support the continued functioning of the haulage and freight sector included:
 
@@ -803,7 +796,7 @@ The SMEI proposal will be progressed through the normal EU legislative procedure
 
 At EU level there has also been recognition of the need to ensure the normal function of the
 
-#### **Ukraine Crisis**
+#### Ukraine Crisis
 
 Ireland remains resolute in its solidarity and support for Ukraine and the Government is committed to helping Ukrainians who have been displaced by war. Work is ongoing with European and international partners to address the humanitarian crisis and accommodate Ukrainian nationals now living in the EU, including in Ireland.
 
@@ -817,11 +810,11 @@ Soon after the conflict began, the Department of the Environment, Climate and Co
 
 The Framework sets out the government's action in response to these issues under key headings:
 
-increase in the wholesale price of oil and knockon increases in the retail price of oil products for consumers and businesses. Central Statistics Office (CSO) figures showed an increase in the price of diesel of 17.3 percent from February to March 2022. In response to this sudden peak, on 9 March 20228, the Minister for Finance announced a temporary reduction on the excise duties charged on petrol, diesel and marked gas oil, reducing excise duty by 20 cent per litre of petrol and 15 cent per litre of diesel. This offset some of the increase in fuel costs for all citizens and businesses.
+increase in the wholesale price of oil and knock-on increases in the retail price of oil products for consumers and businesses. Central Statistics Office (CSO) figures showed an increase in the price of diesel of 17.3 percent from February to March 2022. In response to this sudden peak, on 9 March 2022<sup>8</sup>, the Minister for Finance announced a temporary reduction on the excise duties charged on petrol, diesel and marked gas oil, reducing excise duty by 20 cent per litre of petrol and 15 cent per litre of diesel. This offset some of the increase in fuel costs for all citizens and businesses.
 
 - Ӄ Managing the impact on consumers and businesses;
 - Ӄ Ensuring security of energy supply in the nearterm;
-- Ӄ Reducing dependency on imported fossil fuels;7
+- Ӄ Reducing dependency on imported fossil fuels;<sup>7</sup>
 
 Ireland is reasonably well insulated overall from direct supply shocks, as few imports of crude oil and a comparatively small proportion of Ireland's refined product originate in Russia. In the time since the conflict began, Irish importers have voluntarily moved away from imports of oil originating in Russia.
 
@@ -841,15 +834,15 @@ Government will continue to monitor fuel prices and the impacts on haulage and f
 
 The most immediate impact of the war in Ukraine on Ireland's energy supply was a rapid and significant increase in the price of energy. There was a sharp
 
-7 More information on the National Energy Security Framework is available here - gov.ie - National Energy Security Framework (www.gov.ie)
+<sup>7 </sup>More information on the National Energy Security Framework is available here - gov.ie - National Energy Security Framework (www.gov.ie)
 
-8 https://www.cso.ie/en/releasesandpublications/er/cpi/consumerpriceindexmarch2022/
+<sup>8 </sup>https://www.cso.ie/en/releasesandpublications/er/cpi/consumerpriceindexmarch2022/
 
 ### Short-Term Priorities
 
 *Pages 30–31*
 
-##### **Communication between Government and Stakeholders**
+##### Communication between Government and Stakeholders
 
 Although it is recognised that supply chains, for the most part, continued to function throughout theses global crises, communication by Government and pro-active engagement with stakeholders is considered vital in a time of continuing international uncertainty. The public consultation for this strategy underlined this importance of this aspect to the sector.
 
@@ -875,7 +868,7 @@ D/Transport
 
 Establish a Road Freight Forum with representatives from relevant Government Departments, agencies and the haulage, freight distribution and logistics sector
 
-##### **Mapping Data Availability**
+##### Mapping Data Availability
 
 The successive crises of Brexit, Covid and Ukraine not only demonstrated the need for improved communication among stakeholders, they also exposed the need for improved data collection and sharing in order to support evidence informed policy making. The Department recognises the need to improve in the area of data analytics. In the
 
@@ -905,7 +898,7 @@ Commission a study to establish current data availability and quality, identify 
 
 *Pages 32–33*
 
-##### **Data Sharing for Improved Policymaking**
+##### Data Sharing for Improved Policymaking
 
 Following the completion of the data project to map current data availability (Action 2), the next step will be to engage with stakeholders to identify data sources or data collection points which can be used to fill the data gaps. This will include the evaluation of a data repository for haulage and freight and explore the opportunities this might offer to inform evidence-based decision-making and to test different policy scenarios.
 
@@ -928,7 +921,7 @@ Following completion of the data audit; engage with stakeholders to identify dat
 
 *Pages 33–39*
 
-The transport sector overall emitted approximately 10.9 megatonnes (Mt) of carbon dioxide equivalent in 20219 , equivalent to 17.7 percent of Ireland's overall greenhouse gas (GHG) emissions. The main source of GHG emissions from Ireland's transport sector is from road transport —accounting for approximately 94 percent of all transport emissions in 2021. This includes emissions from private cars, buses and heavy goods and light goods vehicles as shown in the pie chart below.
+The transport sector overall emitted approximately 10.9 megatonnes (Mt) of carbon dioxide equivalent in 2021<sup>9</sup> , equivalent to 17.7 percent of Ireland's overall greenhouse gas (GHG) emissions. The main source of GHG emissions from Ireland's transport sector is from road transport —accounting for approximately 94 percent of all transport emissions in 2021. This includes emissions from private cars, buses and heavy goods and light goods vehicles as shown in the pie chart below.
 
 ![](assets/p033-f02.webp)
 
@@ -938,17 +931,17 @@ Even with the impact of COVID-19 and widespread travel restrictions, private car
 
 Goods Vehicles (LGVs) accounted for 18 percent of total emissions.
 
-The chart below shows the evolution of transport CO2 emissions by mode since 1990 based on figures from the SEAI10.
+The chart below shows the evolution of transport CO2 emissions by mode since 1990 based on figures from the SEAI<sup>10</sup>.
 
 ![9 EPA - Ireland's Provisional Greenhouse Gas Emissions](assets/p033-f03.webp)
 
-10 It should be noted that SEAI and EPA use different methodologies for counting emissions - therefore the two data sets are not directly comparable.
+<sup>10 </sup>It should be noted that SEAI and EPA use different methodologies for counting emissions - therefore the two data sets are not directly comparable.
 
 Energy use in the road haulage and logistics sector is strongly influenced by the overall level of commercial and economic activity. Economic activities with high levels of road transport energy use include construction, import/export activity and the delivery of goods to wholesalers and retail. Decoupling growth in freight and emissions growth will be crucial to meet sectoral targets.
 
-##### **Climate Action Plan & Sectoral Ceilings**
+##### Climate Action Plan & Sectoral Ceilings
 
-Under the *Climate Action and Low-Carbon*  *Development (Amendment)* Act 2021 ('the Act'), by 2030, Ireland is legally obliged to reduce its greenhouse gas emissions by 51 percent relative to its 2018 emissions baseline. The Act also outlines Ireland's National Climate Objective to work towards a climate resilient, biodiversity rich, and climate neutral economy, which will be realised by no later than 2050.
+Under the *Climate Action and Low-Carbon Development (Amendment)* Act 2021 ('the Act'), by 2030, Ireland is legally obliged to reduce its greenhouse gas emissions by 51 percent relative to its 2018 emissions baseline. The Act also outlines Ireland's National Climate Objective to work towards a climate resilient, biodiversity rich, and climate neutral economy, which will be realised by no later than 2050.
 
 target numbers for low emission vehicles. While the CAP21 target of 3,500 Low emission vehicles remains in CAP23, a further complementary target of 30 percent of sales of new Medium- and Heavy-Duty Vehicles (MHDVs) to be zero emission by 2030 is also set. Further details on the 30 percent target, which covers trucks and buses, can be found on page 42. While this is an ambitious target, it recognises that in 2030 the majority of sales of new HGVs will likely still be internal combustion engine ICE vehicles.
 
@@ -956,7 +949,7 @@ The Climate Action Plan 2021 set an indicative range of emissions reductions for
 
 In terms of the sectoral ceiling for transport, it was agreed by Government that the transport sector as a whole would be required to deliver a 50 percent reduction in emissions from the 2018 baseline of 12.2 Mt per annum, to reach an emissions level of approximately 6 Mt per annum by 2030. This legally binding target thus requires a reduction in transport emissions in a manner that is consistent with a sectoral emissions ceiling of 54 Mt for the first carbon budget period (2021-2025), and a further reduced sectoral emissions ceiling of 37 Mt over the second carbon budget period (2026-2030). Modelling work completed for CAP23 has demonstrated that a 50 percent decarbonisation pathway for the transport sector is possible by 2030. It is clear that compliance with the sectoral ceiling for transport will require a truly transformative level of behavioural and systems change, and a fundamental rethink of how both people and goods move across the transport network.
 
-In April 2022, based on recommendations submitted by the Climate Change Advisory Council, the Government adopted a carbon budget programme, covering three five-year periods11, which mapped out a trajectory to meet emissions reduction targets through the setting of economy-wide emissions ceilings. In July 2022, Government further established the level of emissions abatement to be borne by various sectors of the economy, termed 'sectoral emissions ceilings', under the first two of these carbon budgets. These sectoral ceilings place a maximum cap on the volume of greenhouse gas emissions that are permitted by different sectors of the economy in each budget period. Under the Act, relevant Ministers are obligated to ensure that the sectors for which they are responsible pursue policies that are consistent with these sectoral ceilings and are underpinned by actions and measures set out in annual Climate Action Plans (CAPs).
+In April 2022, based on recommendations submitted by the Climate Change Advisory Council, the Government adopted a carbon budget programme, covering three five-year periods<sup>11</sup>, which mapped out a trajectory to meet emissions reduction targets through the setting of economy-wide emissions ceilings. In July 2022, Government further established the level of emissions abatement to be borne by various sectors of the economy, termed 'sectoral emissions ceilings', under the first two of these carbon budgets. These sectoral ceilings place a maximum cap on the volume of greenhouse gas emissions that are permitted by different sectors of the economy in each budget period. Under the Act, relevant Ministers are obligated to ensure that the sectors for which they are responsible pursue policies that are consistent with these sectoral ceilings and are underpinned by actions and measures set out in annual Climate Action Plans (CAPs).
 
 Responses to the public consultation for this strategy demonstrated that there is a high degree of acceptance of the need to decarbonise. However, respondents also emphasised that road freight is a sector which will be harder to abate and requested realistic transition deadlines in which to make the necessary changes. Therefore, it is also important to note that the CAP23 modelling shows, that while the scale of emissions reduction required by the heavy goods sector is significant in the medium term to
 
@@ -981,7 +974,7 @@ changes. Fuel price increase will form an element of those measures in the perio
 
 Demand side measures will also be necessary to induce the necessary volume of behavioural
 
-##### **EU Green Deal and Fit for 55 Package**
+##### EU Green Deal and Fit for 55 Package
 
 alternatives to diesel powertrains are not yet widely available.
 
@@ -991,7 +984,7 @@ Though in recent years, there has been a high level of uncertainty as to the lik
 
 Road freight will be impacted by a number of the Fit for 55 proposals, including revisions to the Renewable Energy Directive (RED III), CO2 emissions performance standards for heavy duty vehicles, and most notably the proposed Alternative Fuels Infrastructure Regulation (AFIR). AFIR aims to ensure that the public has access to a sufficient infrastructure network for recharging or refuelling road vehicles or ships with alternative fuels. AFIR contains provisions for the construction of recharging points for electric HDVs and refuelling stations for hydrogen HGVs along the Trans-European Transport Network (TEN-T), which it aims to have completed by 2030. These proposals are still being negotiated at EU level so the precise implications for Ireland are not yet known.
 
-Strong public commitments have been made by major original equipment manufacturers (OEMs) to increase the availability and supply of electric trucks to the market by mid-decade.12 These announcements include, for example, Scania's targets of 10 percent of truck sales to be electric in 2025 and increasing to 50 percent in 2030, Renault Trucks' prediction that 10 percent of their sales volume will be electric by 2025 and 35 percent by 2030 and Daimler's expectation that 60 percent of its truck sales will be zero-emission by 2030. In addition, major OEMs have also announced their commitment to sell 100 percent renewably powered trucks by 2040. Analysis by the European Federation for Transport and Environment of the various announcements made by European truck makers suggests a worst-case scenario of 480,000 Zero Emission Vehicles (ZEVs) on the road in 2030 with a best-case scenario of 630,000.
+Strong public commitments have been made by major original equipment manufacturers (OEMs) to increase the availability and supply of electric trucks to the market by mid-decade.<sup>12</sup> These announcements include, for example, Scania's targets of 10 percent of truck sales to be electric in 2025 and increasing to 50 percent in 2030, Renault Trucks' prediction that 10 percent of their sales volume will be electric by 2025 and 35 percent by 2030 and Daimler's expectation that 60 percent of its truck sales will be zero-emission by 2030. In addition, major OEMs have also announced their commitment to sell 100 percent renewably powered trucks by 2040. Analysis by the European Federation for Transport and Environment of the various announcements made by European truck makers suggests a worst-case scenario of 480,000 Zero Emission Vehicles (ZEVs) on the road in 2030 with a best-case scenario of 630,000.
 
 The Commission is also expected to publish a review of CO2 emissions standards for HDVs (truck and bus) by the end of 2022. Current standards for HDVs require most new trucks to reduce their emissions by 15 percent in 2025, and 30 percent in 2030. More stringent standards will be necessary to align HDVs with the European Climate Law.
 
@@ -1000,16 +993,15 @@ While a relatively clear pathway has been identified in CAP23 for the decarbonis
 | Scenarios – EU27 | 2025 | 2030 | |
 | --- | --- | --- | --- |
 |  | Sales shares ZEVs on the road | Sales shares ZEVs on the road |
-|  |  |  |
 
 | Worst-case scenario | 4.2 percent | 50,000 | 40.8 percent | 480,000 |
 | --- | --- | --- | --- | --- |
 | Intermediate scenario | 6.9 percent | 80,000 | 43.3 percent | 560,000 |
 | Best-case scenario | 9.2 percent | 106,000 | 46.5 percent | 630,000 |
 
-12 202108\_truck\_CO2\_report - clean copy (transportenvironment.org
+<sup>12 </sup>202108\_truck\_CO2\_report - clean copy (transportenvironment.org
 
-The European Automobile Manufacturers' Association (ACEA) estimate that there are more than €6.2 million trucks in circulation in the European Union13. Therefore, under the best-case scenario with new sales volumes at 46.5 percent electric trucks in 2030, this represents approximately 10 percent of the total fleet.
+The European Automobile Manufacturers' Association (ACEA) estimate that there are more than €6.2 million trucks in circulation in the European Union<sup>13</sup>. Therefore, under the best-case scenario with new sales volumes at 46.5 percent electric trucks in 2030, this represents approximately 10 percent of the total fleet.
 
 Since there is now good consensus that Battery Electric Vehicles will play a key role in decarbonising heavy goods freight, it is important that the right mix of policy, regulatory and incentive measures are put in place to support this.
 
@@ -1021,7 +1013,7 @@ LASH FIRE is an international research project, running from September 2019 to A
 
 Just as there are systems in place to deal with fires in conventional vehicles, there is a need to learn how best to deal with fires in battery electric vehicles and adapt systems. As needed in this regard. The LASH FIRE project has identified a number of work packages towards the achievement of this goal – cooperation and communication, formal safety assessment, ship integration, effective manual operations, inherently safe design, ignition prevention, detection, extinguishment and containment.
 
-*For more see* *lashfire.eu* *| Legislative Assessment for Safety Hazards of Fire and Innovations in Ro-Ro Ship Environment*
+*For more see lashfire.eu | Legislative Assessment for Safety Hazards of Fire and Innovations in Ro-Ro Ship Environment*
 
 It will take time for Battery Electric Vehicles to become widely available and affordable across Europe. Irelands' peripheral status, as well as the requirement for right hand drive vehicles, could lead to a slower uptake in Ireland. Given the additional impetus to decarbonising the sector provided by the high levels of ambition set out in national targets and the time it will take for battery electric trucks to become available and affordable, interim non-technological solutions and complementary measures will need to be implemented in the shortto medium-term to meet the required emissions abatement targets. Biofuel blending, where renewable fuels are mixed into liquid fossil fuels, will play a large role as a transitional measure in the short term that will help to reduce emissions in both passenger transport and road haulage. Improving logistical efficiency through reducing congestion and overall demand, and via more sustainable practices, such as eco-driving, mode shift and better integrated delivery services will all be key to reducing emissions and fuel costs.
 
@@ -1033,7 +1025,7 @@ The increase in biofuels is currently one of the main pillars of land transport 
 
 Similarly, while biomethane has the potential to be used up to 100 percent in road transport vehicles, there are also availability and affordability issues associated with this, given wider cross-sectoral demand. To support the wider availability of biomethane and its decarbonisation potential, the Climate Action Plan in setting out alternative pathways for the agriculture sector, is seeking to increase Ireland's capacity for anaerobic digestion to 5.7 Terawatthours by 2030. This could have benefits for the production and supply of biomethane available for road transport. To maximise these benefits, the Department is seeking to incentivise supply of biomethane through multiplier renewable transport fuel certificates that can be awarded in the future for its supply in the transport sector, subject to legislation.
 
-HVO in particular is in high demand as a globally traded commodity on the open energy market. As indicated by the recently published Department of Transport biofuel study report on the sustainability and availability of renewable transport fuels, one of the key challenges for increasing the supply of biofuels, including HVO, is ensuring sustainability and availability. The study projected an estimated consumption of biodiesel, including HVO, of between 570- 730m litres under a 20percent biodiesel (B20) by 2030 blending scenario. There is potential for indigenous production to scale up to between 435m and 735m litres of biodiesel/HVO in 2030, but with low recoverable feedstock supplies14 reliance on imported feedstocks (used cooking oil and tallow) will continue to be high. Therefore, while it is currently possible for a transport operator to rely upon 100 percent HVO, there are affordability and availability issues including competition from other sectors for the same renewable fuels, as well as fluctuations in global feedstock prices and demand.
+HVO in particular is in high demand as a globally traded commodity on the open energy market. As indicated by the recently published Department of Transport biofuel study report on the sustainability and availability of renewable transport fuels, one of the key challenges for increasing the supply of biofuels, including HVO, is ensuring sustainability and availability. The study projected an estimated consumption of biodiesel, including HVO, of between 570- 730m litres under a 20percent biodiesel (B20) by 2030 blending scenario. There is potential for indigenous production to scale up to between 435m and 735m litres of biodiesel/HVO in 2030, but with low recoverable feedstock supplies<sup>14</sup> reliance on imported feedstocks (used cooking oil and tallow) will continue to be high. Therefore, while it is currently possible for a transport operator to rely upon 100 percent HVO, there are affordability and availability issues including competition from other sectors for the same renewable fuels, as well as fluctuations in global feedstock prices and demand.
 
 Improving logistical efficiency through reducing congestion and overall demand, and via more sustainable practices, such as eco-driving, mode shift and better integrated delivery services will also be key to reducing emissions and fuel costs.
 
@@ -1048,7 +1040,7 @@ Examples of interventions which are being made to reduce this effect include the
 
 an EU database for all biofuel supply. In this regard, the Department of Transport is engaged with the European Commission on an ongoing basis, including through the working group on sustainability, set up under the Renewable Energy Directive.
 
-14 There is the potential for 70 million litres of biodiesel from indigenous feedstock
+<sup>14 </sup>There is the potential for 70 million litres of biodiesel from indigenous feedstock
 
 key to ensure car drivers, who currently share roads with goods vehicle traffic, have alternative transport options such as safe active travel infrastructure and public transport. This could help reduce congestion which in turn would reduce emissions from HGVs. This approach is particularly important for the sections of national road network with the greatest volumes of goods vehicles.
 
@@ -1080,13 +1072,13 @@ CAP21 sets out the initial pathway to decarbonising transport, and the publicati
 
 Comparing these targets relative to December 2021 fleet data, when there were 385,099 goods vehicles on the road, approximately 1,980 light goods vehicles were fully battery electric (BEV), or plug-in hybrid vehicles (PHEV) while there were around 90 low-emission HGVs on Irish roads. In both cases, these levels account for just 2 percent of the 2030 targets and significant uptake will be required over the coming years.
 
-##### **Biofuels Obligation Scheme and Renewable & Advanced Fuels for Transport Policy** **Statement**
+##### Biofuels Obligation Scheme and Renewable & Advanced Fuels for Transport Policy Statement
 
 Renewable transport fuels represent an important transitional measure on the pathway to a fully decarbonised fleet, and can help to deliver emissions abatement in road haulage, while improved technology options develop. The deployment of biofuels has been the primary mechanism used to date to increase the share of renewable energy in the transport sector. It has made a significant contribution to reducing emissions. In 2020, 239 million litres of biofuels replaced about 209 million litres of fossil fuels, avoiding approximately 520 KtCO2eq. of emissions.
 
 in CAP21 and under European obligations for renewable energy supply and use in transport.
 
-Commitments contained in the policy refer to increases in the supply of biofuels commencing in 2022, which for the haulage sector will relate to increases in the level of biodiesel use from approximately 7 percent (B7) to 20 percent (B20) levels by 2030; as well as a commitment to ensuring the maintenance of the highest standards of sustainability of the biofuel supply from source, and incentives to develop and supply a wider range of renewable fuels. The Policy Statement also provides a framework for an ongoing process of consultation and review regarding the longerterm changes proposed. HVO will be essential in meeting the B20 blending target in diesel, as it is a biofuel that can be blended in diesel beyond the B7 blend wall for biodiesel.
+Commitments contained in the policy refer to increases in the supply of biofuels commencing in 2022, which for the haulage sector will relate to increases in the level of biodiesel use from approximately 7 percent (B7) to 20 percent (B20) levels by 2030; as well as a commitment to ensuring the maintenance of the highest standards of sustainability of the biofuel supply from source, and incentives to develop and supply a wider range of renewable fuels. The Policy Statement also provides a framework for an ongoing process of consultation and review regarding the longer-term changes proposed. HVO will be essential in meeting the B20 blending target in diesel, as it is a biofuel that can be blended in diesel beyond the B7 blend wall for biodiesel.
 
 The Biofuels Obligation Scheme, administered by NORA, has been in place since 2010. Under the scheme, suppliers of certain fuels to the road transport market are required to include a certain proportion of biofuels, which must meet strict sustainability criteria, as part of their fuel mix. The scheme has been the primary policy measure used to increase the share of renewable energy in the transport sector and has also made a significant contribution to reducing greenhouse gas emissions. The current biofuel obligation rate (which will be renamed the renewable transport fuel obligation in 2023) for the 2022 obligation period is 13 percent by volume.
 
@@ -1098,23 +1090,23 @@ The Renewable Fuels for Transport Policy Statement, which was published by the M
 
 The continued contribution of biofuels towards Ireland's commitment to reduce greenhouse gas emissions will continue to be subject to analysis and review.
 
-##### **Eco-Driving**
+##### Eco-Driving
 
 Eco-driving is an important transitional measure to help to reduce emissions and fuel costs, as well as improving road safety and providing upskilling opportunities for HGV drivers. ICE engines are expected to make up the majority of the fleet until at least 2030 and soft measures such as eco-driving will play an important role in reducing emissions in the medium term. Stakeholder consultation carried out during a Department of Transport and TII cosponsored freight decarbonisation study also
 
-identified eco-driving as a possible way of reducing carbon emissions from Irish HDVs. Eco-driving is the practice of driving in a way that minimises fuel consumption and the emission of carbon dioxide. Fuel costs are a significant expense, accounting for between 35-40 percent of operating costs for vehicles16, with lower fuel burn also helping businesses and private motorists to reduce running costs. the HGV sector, it is implemented through driver training, supported by the use of telematics
+identified eco-driving as a possible way of reducing carbon emissions from Irish HDVs. Eco-driving is the practice of driving in a way that minimises fuel consumption and the emission of carbon dioxide. Fuel costs are a significant expense, accounting for between 35-40 percent of operating costs for vehicles<sup>16</sup>, with lower fuel burn also helping businesses and private motorists to reduce running costs. the HGV sector, it is implemented through driver training, supported by the use of telematics
 
-15 Review of Requirements and Constraints on Biofuels in Ireland
+<sup>15 </sup>Review of Requirements and Constraints on Biofuels in Ireland
 
-16 FTAI - Managers Guide to Distribution Costs 2022
+<sup>16</sup> FTAI - Managers Guide to Distribution Costs 2022
 
 implemented and on the adoption of eco-driving techniques by individual drivers. Eco-driving is among the climate mitigation measures being supported by the Climate Action Fund through the Three County Energy Agency's 'Greener HGVs' project which offers a grant of up to 30 percent of the cost of installing smart telematics hardware and software in eligible vehicles.
 
 to track vehicle speeds, stop-start patterns, and fuel consumption.
 
-As well as cost efficiency and roads safety cobenefits, international research, and a recently published Department of Transport co-funded study17 indicate that eco-driving can generate possible carbon savings of between 2 percent and 15 percent, depending on the types of programmes
+As well as cost efficiency and roads safety co-benefits, international research, and a recently published Department of Transport co-funded study<sup>17</sup> indicate that eco-driving can generate possible carbon savings of between 2 percent and 15 percent, depending on the types of programmes
 
-#### **Incentivising Fleet Transition – the Alternative Fuels Heavy Duty Vehicle Grant** **Scheme**
+#### Incentivising Fleet Transition – the Alternative Fuels Heavy Duty Vehicle Grant Scheme
 
 While the public consultation on this Strategy saw calls for Government to support the replacement of older, more polluting vehicles in the current commercial fleet with more modern EURO VI (and future EURO VII) diesel alternatives, it must be noted that Ireland is subject to strict European mandates on the elimination and phase-out of fossil fuel subsidies. The clear direction of European policy is away from supports for diesel powered vehicles and any proposed schemes would be highly unlikely to be approved under recently revised State Aid Guidelines. However, the transition to electric vehicles is expected to take time in the Heavy Goods Freight sector and ICE vehicles will continue to make up the majority of the fleet in the medium term.
 
@@ -1128,17 +1120,17 @@ It should be noted that due to expected changes in European Commission 'State Ai
 
 In 2022, grant support was available for the purchase of AFHDVs of the following fuel types
 
-##### **The Low Emission Vehicle Toll Incentive or 'LEVTI' Scheme**
+##### The Low Emission Vehicle Toll Incentive or 'LEVTI' Scheme
 
 The Low Emission Vehicle Toll Incentive or 'LEVTI' Scheme, which offers toll discounts for alternatively-fuelled vehicles, was introduced in July 2018. It is expected to run until 31 December 2022, or up until it has supported a maximum of 50,000 Low Emission Vehicles. Alternatively-
 
 fuelled heavy-duty vehicle technologies eligible for support under the Scheme in 2022 included CNG, FCEV and battery electric technologies. Eligible vehicles can qualify for up to a 50 percent discount on tolls up to an annual cap of €1,000.
 
-##### **Zero Emission Vehicles Ireland**
+##### Zero Emission Vehicles Ireland
 
-- Ӄ Vehicles: incentivising uptake of electric cars, taxis, light goods vehicles and low- and zeroemission heavy goods vehicles.
+- Ӄ Vehicles: incentivising uptake of electric cars, taxis, light goods vehicles and low- and zero-emission heavy goods vehicles.
 - Ӄ Infrastructure: delivering the infrastructure to support the uptake of EVs.
-- Ӄ Engagement: leading on public and stakeholder engagement in relation to electric and zeroemission vehicles.
+- Ӄ Engagement: leading on public and stakeholder engagement in relation to electric and zero-emission vehicles.
 
 The Zero Emission Vehicles Ireland (ZEVI) office was launched in July 2022 and will have an important role in facilitating the haulage sector's transition to a low-carbon future.
 
@@ -1148,11 +1140,11 @@ Key mechanisms that can help to decarbonise road freight are already being imple
 
 Ӄ Strategy and policy: overall ZEVI strategy, crossdepartmental working groups such as the Electric Vehicle Policy Pathway Group, coordinating activity in relation to regulation and taxation for EVs, coordination and monitoring of EV targets, input to Climate Action Plans, management of EU files.
 
-##### **Global Memorandum of Understanding on Zero Emission Medium and Heavy-Duty** **Vehicles**
+##### Global Memorandum of Understanding on Zero Emission Medium and Heavy-Duty Vehicles
 
 Accelerating the replacement of older, more polluting ICE vehicles in the commercial fleet will be key to the sector's decarbonisation. An important aspect of this, as indicated in the feedback received during the public consultation for this Strategy, is for Government to set out a clear policy signal to both industry and the major OEMs regarding the level of future demand and supports that can be expected.
 
-100 percent by 2040. Average sales of MHDV over the period 2014-2021 (weights >3,500 kg) suggest an average of 2,700 new registrations per annum. An assumption of 10 percent growth in sales to 2030 would see new registrations of approximately 3,000 per year, approximately 900 of MHDVs sold in 2030 would therefore be required to be zeroemission in order to comply with the MoU's 30 percent target. It is important to note that the target figure of 900 would include sales of new buses.
+100 percent by 2040. Average sales of MHDV over the period 2014-2021 (weights >3,500 kg) suggest an average of 2,700 new registrations per annum. An assumption of 10 percent growth in sales to 2030 would see new registrations of approximately 3,000 per year, approximately 900 of MHDVs sold in 2030 would therefore be required to be zero-emission in order to comply with the MoU's 30 percent target. It is important to note that the target figure of 900 would include sales of new buses.
 
 Building on similar declarations that were made at COP26 on achieving an accelerated deployment of zero-emission passenger and light-duty vehicles, Ireland joined like-minded states at COP27 in the signing of a Global Memorandum of Understanding (MoU) on Zero-Emission Medium and Heavy-Duty Vehicles.
 
@@ -1160,7 +1152,7 @@ This signal gives Irish haulage and logistics operators greater clarity for thei
 
 This MoU sets out a global commitment to achieve a minimum of 30 percent of all new MHDV sales (bus and truck) to be zero-emission by 2030 and
 
-##### **Improving Urban Logistics and Last-Mile Delivery**
+##### Improving Urban Logistics and Last-Mile Delivery
 
 As in passenger transport, enabling the freight sector and businesses to avail of cleaner and more efficient delivery alternatives will be necessary to reduce Ireland's transport emissions and meet climate goals as well as meeting industry concerns about unnecessary delays and providing certainty
 
@@ -1176,7 +1168,7 @@ A number of local authorities have also initiated e-cargo bike pilot schemes and
 
 Electrification is already a commercially viable option for last-mile deliveries in towns and urban centres and An Post has demonstrated the benefits that can be realised by businesses who make this shift. Recognised as the first postal service in the world to attain zero-emission delivery status in
 
-##### **Project SENATOR**
+##### Project SENATOR
 
 The schemes aim to provide a framework for cities to follow to ensure that urban freight logistics are sustainable in the long run.
 
@@ -1184,7 +1176,7 @@ Dublin has been chosen as one of two 'Urban Living Lab' cities for the SENATOR U
 
 Within Dublin, the project partners aim to improve the liveability of the city by dealing with traffic congestion due to commercial vehicles, inefficient use of loading bays and an inefficient urban logistics system. The trial will take place in retail and commercial districts in Dublin city centre where space for deliveries and commercial vehicles is limited and at a premium.
 
-##### **CountEmissions EU**
+##### CountEmissions EU
 
 initiative aims to provide a common framework for calculating GHG emissions of transport operations in the freight and passenger transport sectors.
 
@@ -1196,7 +1188,7 @@ Door-to-door transport and logistics operations are usually very complex due to 
 
 One such instrument is greenhouse gas (GHG) emissions accounting, which generates, shares and compares emissions data of both unimodal and multimodal transport activities and operations. This can incentivise companies, customers, and passengers to take up more environmentally friendly and efficient transport solutions. This
 
-##### **Feature Piece – Decarbonisation in Practice**
+##### Feature Piece – Decarbonisation in Practice
 
 Many freight decarbonisation technologies and innovations are being trialled across Ireland, Europe, and further afield. Examples of some of the technologies introduced and their trials are detailed below.
 
@@ -1264,7 +1256,7 @@ Germany currently has three eHighways, which in total are just over 10 kilometre
 
 *Pages 47–50*
 
-##### **High ambition for EU CO****2** **Truck emissions standards and reducing regulatory barriers**
+##### High ambition for EU CO<sup>2</sup> Truck emissions standards and reducing regulatory barriers
 
 While the ultimate ambition for the sector is for a shift to net-zero, as an interim measure Ireland will also advocate for and support EU regulations that promote more stringent HGV vehicle emission standards. The forthcoming EU negotiations will set out the trajectory and requirements for Original Equipment Manufacturers (OEMs) to produce and sell cleaner trucks and provide an important opportunity to ensure that voluntary statements made by major manufacturers are backed with regulatory safeguards.
 
@@ -1274,13 +1266,13 @@ Advocate for and support EU regulations that promote more stringent HGV vehicle 
 
 D/Transport,
 
-##### **Certification of Eco-driving Schemes**
+##### Certification of Eco-driving Schemes
 
 aspects of eco-driving. Although eco-driving is its own reward in terms of fuel efficiency for operators, as well as reduced emissions, the Department will consider the potential and feasibility of specific incentives that might work to encourage operators to adopt and maintain eco-driving practices.
 
 There are a number of existing eco-driving programmes in Ireland, such as the schemes run through FTA Ireland and the SOLAS-funded Smart Driving programme developed by Mayo, Sligo and Leitrim ETB and Waterford and Wexford ETB, in collaboration with the Irish Road Haulage Association (IRHA).
 
-In the first phase of implementation of the haulage Strategy, the Department of Transport will take steps to establish a national certification/accreditation system for these eco-driving programmes. This will set a standard for these courses to meet and validate their approach, which should encourage greater take up among operators. A recently published Department of Transport co-funded study18 found that eco-driving training should include driver behaviour, attitudes and knowledge of the strategic, tactical and operational
+In the first phase of implementation of the haulage Strategy, the Department of Transport will take steps to establish a national certification/accreditation system for these eco-driving programmes. This will set a standard for these courses to meet and validate their approach, which should encourage greater take up among operators. A recently published Department of Transport co-funded study<sup>18</sup> found that eco-driving training should include driver behaviour, attitudes and knowledge of the strategic, tactical and operational
 
 #### Action 05
 
@@ -1288,7 +1280,7 @@ Establish a national certification/accreditation system for eco-driving courses.
 
 D/Transport,
 
-##### **Freight Consolidation Centres**
+##### Freight Consolidation Centres
 
 An Post distribution centre at Port Laoise and the concentration of private sector freight consolidation centres adjacent to the N2 at Coldwaters and the N7 near Citywest and Naas shows the potential of these facilities.
 
@@ -1315,7 +1307,7 @@ D/Transport, TII
 
 Complete study examining the feasibility of Freight consolidation Centres to consolidate and rationalise freight transport & identify next steps
 
-##### **Taxation of Fuel**
+##### Taxation of Fuel
 
 Energy taxation is governed by the Energy Taxation Directive (ETD) which sets out excise duty rules covering all energy products in the EU used for heating and transport, as well as electricity. The Directive sets out minimum levels of taxation applicable to these energy products for specific fuel uses and provides for reduced levels of taxation for certain fuel uses under qualifying conditions.
 
@@ -1333,13 +1325,13 @@ Conduct a study to examine the role of biofuels tax and inform renewable transpo
 
 The interaction between fuel prices, taxation and a wider shift away from fossil fuels is complex and a matter of tax policy which will be led by the Department of Finance. However, the Department of Transport is committed to exploring the possibility for greater differentiation in the tax treatment of biofuels as another lever to support decarbonising
 
-##### **Operational Improvements & Digitalisation**
+##### Operational Improvements & Digitalisation
 
 Innovation and digital technology will be a key influence in the sustainable transition of the transport sector. Improving operational efficiency will be essential to reduce emissions from freight transport.
 
 Digitally-driven operational improvements will also
 
-contribute to reaching emissions reduction goals. A recent ITF study examined *How Digitally Driven*  *Operational Improvements Can Reduce Global Freight*  *Emissions*19 across road, rail and maritime freight. For road freight, the study assumed a 10 percent increase in average load utilisation (load factor) of road freight by 2025, growing to 25 percent in 2050 and estimated that this could reduce the CO2 emissions of road freight by 14 percent and the whole freight sector by 7 percent by 2050, compared to the baseline scenario.
+contribute to reaching emissions reduction goals. A recent ITF study examined *How Digitally Driven Operational Improvements Can Reduce Global Freight Emissions*19 across road, rail and maritime freight. For road freight, the study assumed a 10 percent increase in average load utilisation (load factor) of road freight by 2025, growing to 25 percent in 2050 and estimated that this could reduce the CO2 emissions of road freight by 14 percent and the whole freight sector by 7 percent by 2050, compared to the baseline scenario.
 
 In the UK for example, a several years trial of Longer Semi-Trailers (LSTs) has recently completed. These LSTs are up to 15.65 metres long, enabling 30 standard pallets to be transported in a trailer as opposed to 26. At the end of 2019, the trial result indicated that on average, the use of LSTs reduced journey numbers by 1 in 12. With more than 54 million vehicle kilometres saved, 48,000 tonnes of CO2eq. and 241 tonnes of NOx were saved on a per kilometre basis.
 
@@ -1359,13 +1351,13 @@ Further improvements include adopting intelligent transport systems (see next se
 
 D/Transport, RSA, TII
 
-Launch a call to the private sector re specific transport operations which may be suitable for a Longer Semitrailer Trial
+Launch a call to the private sector re specific transport operations which may be suitable for a Longer Semi-trailer Trial
 
 D/Transport and Industry
 
 Examine policy options, including funding supports, to reduce carbon emissions through operational and digital efficiencies and assess how they will play a role in Ireland's journey to net zero
 
-19  How Digitally-driven Operational Improvements Can Reduce Global Freight Emissions | ITF (itf-oecd.org)
+<sup>19 </sup> How Digitally-driven Operational Improvements Can Reduce Global Freight Emissions | ITF (itf-oecd.org)
 
 ![](assets/p050-f01.webp)
 ![](assets/p050-f02.webp)
@@ -1384,15 +1376,15 @@ COLL-8 is an Irish start-up with aims to improve the e-commerce experience for c
 
 *Pages 50–56*
 
-##### **European Policy - Fit for 55**
+##### European Policy - Fit for 55
 
-The European Commission's proposed revision to the Alternative Fuels Infrastructure Regulation (AFIR) is part of the Fit for 55 legislative package to support the achievement of the EU's goal of carbon neutrality by 2050. As proposed, the AFIR seeks to ensure the availability and usability of a dense, widespread infrastructure network throughout the EU to facilitate a quicker transition to cleaner vehicles. The trilogue20 process to seek final agreement on the AFIR text has begun and it is expected that the Regulation will come into force next year. When finalised, the AFIR will mandate the rollout of alternative fuel infrastructure dedicated to HDV across the EU, with a strong focus on the TEN-T networks.
+The European Commission's proposed revision to the Alternative Fuels Infrastructure Regulation (AFIR) is part of the Fit for 55 legislative package to support the achievement of the EU's goal of carbon neutrality by 2050. As proposed, the AFIR seeks to ensure the availability and usability of a dense, widespread infrastructure network throughout the EU to facilitate a quicker transition to cleaner vehicles. The trilogue<sup>20</sup> process to seek final agreement on the AFIR text has begun and it is expected that the Regulation will come into force next year. When finalised, the AFIR will mandate the rollout of alternative fuel infrastructure dedicated to HDV across the EU, with a strong focus on the TEN-T networks.
 
 Deployment of EV recharging and hydrogen refuelling infrastructure for heavy-duty vehicles will be prioritised in the proposed regulation, in addition to an obligation under AFIR for Member States to update National Policy Frameworks on the use of Alternative Fuels in Transport by 2025.
 
 A minimum number of publicly accessible high powered charge points will be required to meet the future charging needs of heavy-duty electric vehicles such as large goods trucks. The Electric Vehicle Charging Infrastructure Strategy 2022-2025 is expected to set out actions regarding the creation of specific plan for delivering widescale infrastructure for charging, with an emphasis in the early years on private cars and infrastructure plans for charging for
 
-20 Trilogues are informal tripartite meetings on legislative proposals between representatives of the EU Parliament, the Council and the Commission. Their purpose is to reach a provisional agreement on a text acceptable to both the Council and the Parliament.
+<sup>20 </sup>Trilogues are informal tripartite meetings on legislative proposals between representatives of the EU Parliament, the Council and the Commission. Their purpose is to reach a provisional agreement on a text acceptable to both the Council and the Parliament.
 
 HGVs to follow; reflecting the expectation that HGVs will be slower to electrify than the car fleet.
 
@@ -1430,7 +1422,7 @@ D/Transport
 
 Continue to negotiate at EU level in support of an ambitious EU Green Deal and to ensure Ireland's interests are reflected in the EU Fit for 55 legislative package
 
-##### **Forthcoming Hydrogen Strategy**
+##### Forthcoming Hydrogen Strategy
 
 in Cork. Additionally, working with counterparts in the Northern Ireland Executive and as part of the Government's Shared Island initiative, the Department has commissioned research on the potential for cross-border cooperation to inform the approach to implement hydrogen refuelling infrastructure in both jurisdictions on the island of Ireland. The first phase of this research is underway and is assessing the options concerning safety regulation for possible future hydrogen refuelling infrastructure, including best practice and guidance on interoperability and delivery. A second phase of research (envisaged to be commenced next year) would involve a feasibility study concerning delivery of transport refuelling on a cross-border basis on the Island of Ireland, including the criteria for optimizing location and use.
 
@@ -1458,7 +1450,7 @@ The Department has also supported trials of three hydrogen powered double deck b
 
 Graphic from page 53
 
-##### **Vehicle Taxation**
+##### Vehicle Taxation
 
 commercial vehicles found that there was limited scope for behavioural change due to the lack of low-emission alternatives currently available. Future examinations will consider how to provide an emissions-based incentive while not disproportionately adding to the costs of commercial activity.
 
@@ -1478,15 +1470,15 @@ Continue to examine the scope for behavioural change through an emissions-based 
 
 D/Finance
 
-A 2022 Tax Strategy Group Paper21 published by the Department of Finance in September 2022 which assessed emissions-based options for taxation of
+A 2022 Tax Strategy Group Paper<sup>21</sup> published by the Department of Finance in September 2022 which assessed emissions-based options for taxation of
 
-##### **Whole of Government Circular Economy Strategy**
+##### Whole of Government Circular Economy Strategy
 
 The majority of the global economy as it currently functions is based on a linear model of production and consumption. This model, in which natural resources are extracted to make things that may only be consumed once before disposal, is not environmentally sustainable. The circular economy offers an alternative which promotes extending the life cycle of resources to extract the maximum value from them, then recover and repurpose products and materials at their end of life.
 
 individuals. It also seeks to identify barriers to the transition and provides for the development of sectoral Circular Economy Roadmaps for resource intensive economy sectors. The Transport sector was included in the Strategy's indicative list of sectors.
 
-*The Circular Economy and Miscellaneous Provisions*  *Act 2022* was enacted in July 2022 and provides a statutory basis for future iterations of the Circular Economy Strategy. The Act also includes a statutory requirement for the inclusions of sectoral targets and supporting actions in the Strategy. The Department of Environment, Climate and Communication is in the process of developing the necessary evidence base to underpin these sectoral targets in the second iteration of the Strategy, with a view to that document being published, on a statutory basis, towards the end of 2023.
+*The Circular Economy and Miscellaneous Provisions Act 2022* was enacted in July 2022 and provides a statutory basis for future iterations of the Circular Economy Strategy. The Act also includes a statutory requirement for the inclusions of sectoral targets and supporting actions in the Strategy. The Department of Environment, Climate and Communication is in the process of developing the necessary evidence base to underpin these sectoral targets in the second iteration of the Strategy, with a view to that document being published, on a statutory basis, towards the end of 2023.
 
 While this circular approach is already widespread in some industries, there remains significant opportunity within the automotive, freight and logistics sectors. Utilising approaches central to the philosophy of circular economy will be essential is ensuring that the expected growth in the volume of freight transport can be accompanied by the required overall reduction in emission levels to meet climate goals.
 
@@ -1498,9 +1490,9 @@ DECC, D/Transport
 
 Support the Whole of Government Circular Economy Strategy
 
-21 Budget 2023 Tax Strategy Group Papers
+<sup>21 </sup>Budget 2023 Tax Strategy Group Papers
 
-##### **Decarbonisation Roadmap**
+##### Decarbonisation Roadmap
 
 ![](assets/p055-f01.webp)
 ![](assets/p056-f01.webp)
@@ -1517,31 +1509,31 @@ This chapter focuses on road infrastructure and usage charging, covering the fol
 - 2. The ancillary infrastructure required for HGVs, including rest stops
 - 3. The possible role for and implications of road usage charging.
 
-#### **The Existing Road Network**
+#### The Existing Road Network
 
 The primary and secondary road network in Ireland is 5,306km long and is made up of motorways, dual carriageways, and single-lane roads. Approximately 320km of the 916km motorway network is operated by Public Private Partnerships (PPPs).
 
 ![](assets/p056-f02.webp)
 
-The remainder of the road network is managed by local authorities, who are responsible for urban and remote sections of dual carriageway, national secondary, regional, and local roads.22 There are almost 94,000km of regional and local roads in Ireland (2019 figures).23
+The remainder of the road network is managed by local authorities, who are responsible for urban and remote sections of dual carriageway, national secondary, regional, and local roads.<sup>22</sup> There are almost 94,000km of regional and local roads in Ireland (2019 figures).<sup>23</sup>
 
-Freight is heavily dependent on the road network, with 99 percent of freight being transported by road. TII estimates that 80-90 percent of freight transported is carried on the national primary and national secondary road network, with the remainder on regional and local roads.24 As discussed in the intermodal section, there may be scope for increasing the share of rail freight in Ireland. Nevertheless, given Ireland's dispersed population and relatively short route distances, it is expected that freight transportation by road will continue to be the most important mode in an Irish context. Freight traffic is particularly concentrated on certain roads, as can be seen in the accompanying maps.
+Freight is heavily dependent on the road network, with 99 percent of freight being transported by road. TII estimates that 80-90 percent of freight transported is carried on the national primary and national secondary road network, with the remainder on regional and local roads.<sup>24</sup> As discussed in the intermodal section, there may be scope for increasing the share of rail freight in Ireland. Nevertheless, given Ireland's dispersed population and relatively short route distances, it is expected that freight transportation by road will continue to be the most important mode in an Irish context. Freight traffic is particularly concentrated on certain roads, as can be seen in the accompanying maps.
 
 The maps present existing (2021) and projected future (2030) typical HGV daily traffic levels on National Roads. This is based on analysis using the TII National Transport Model. Existing HGV traffic levels in the model are validated to observed traffic levels using over 350 traffic sensors on National Roads.
 
-Projected HGV traffic levels in the model are based on an economic analysis of the links between HGV volumes, Value Added in the relevant sectors, and anticipated housing activity.25
+Projected HGV traffic levels in the model are based on an economic analysis of the links between HGV volumes, Value Added in the relevant sectors, and anticipated housing activity.<sup>25</sup>
 
-22 TII - Our Road Network
+<sup>22 </sup>TII - Our Road Network
 
-23 gov.ie - Regional and Local Roads (www.gov.ie)
+<sup>23 </sup>gov.ie - Regional and Local Roads (www.gov.ie)
 
-24 TII National Roads 2040 draft for public consultation, p. 20.
+<sup>24</sup> TII National Roads 2040 draft for public consultation, p. 20.
 
-25 Further detail on this process is included in Section 6 of the 'TII National Transport Model: Travel Demand Forecasting Report', available at https://www. tii.ie/tii-library/strategic-planning/national-transport-model/NTpM-Vol3-Travel-Demand-Forcasting-Report.pdf
+<sup>25 </sup>Further detail on this process is included in Section 6 of the 'TII National Transport Model: Travel Demand Forecasting Report', available at https://www. tii.ie/tii-library/strategic-planning/national-transport-model/NTpM-Vol3-Travel-Demand-Forcasting-Report.pdf
 
-The maps show the expected growth in HGV traffic across the country, particularly around Dublin, Cork, and Limerick and strategic links such as the M50 and connections to ports and airports.26
+The maps show the expected growth in HGV traffic across the country, particularly around Dublin, Cork, and Limerick and strategic links such as the M50 and connections to ports and airports.<sup>26</sup>
 
-across the EU.27 The scale of these losses can be partially attributed to the current lack of SSPAs across the bloc, with a 2019 study by the European Commission noting that only 2 per cent of the 300,000 parking spaces available for Heavy-Duty Vehicles in the EU were in certified secure areas.
+across the EU.<sup>27</sup> The scale of these losses can be partially attributed to the current lack of SSPAs across the bloc, with a 2019 study by the European Commission noting that only 2 per cent of the 300,000 parking spaces available for Heavy-Duty Vehicles in the EU were in certified secure areas.
 
 ![](assets/p057-f01.webp)
 
@@ -1556,9 +1548,9 @@ The standard is defined by the security of the
 
 In addition, in order to meet the standard, all SSPAs (irrespective of level) must have necessary facilities for drivers, such as gender-friendly sanitary facilities, facilities to purchase food and drinks, and internet connection.
 
-To ensure that the network of SSPAs is developed sufficiently, the Commission has proposed that SSPAs should be made available on the Core and Comprehensive TEN-T network, with a maximum distance of 100 km between each area.28 To encourage operators to develop SSPAs, funding has also been made available by the Commission through the Connecting Europe facility.
+To ensure that the network of SSPAs is developed sufficiently, the Commission has proposed that SSPAs should be made available on the Core and Comprehensive TEN-T network, with a maximum distance of 100 km between each area.<sup>28</sup> To encourage operators to develop SSPAs, funding has also been made available by the Commission through the Connecting Europe facility.
 
-#### **Ancillary road infrastructure**
+#### Ancillary road infrastructure
 
 In addition to the road network itself, delivering ancillary infrastructure such as rest stops, parking areas and refuelling/charging points is important in supporting an effective road freight sector.
 
@@ -1568,19 +1560,19 @@ In addition to other initiatives on labour market and skills, as discussed in se
 
 SSPAs are also essential for the security of the goods being transported, with cargo theft estimated to lead to losses of €8.2 billion annually
 
-26 For more on international connectivity, see NIFTI Background Paper 13, available here: gov.ie - National Investment Framework for Transport in Ireland (NIFTI) (www.gov.ie).
+<sup>26 </sup>For more on international connectivity, see NIFTI Background Paper 13, available here: gov.ie - National Investment Framework for Transport in Ireland (NIFTI) (www.gov.ie).
 
-27 Home (eu-parking.eu)
+<sup>27 </sup>Home (eu-parking.eu)
 
-28 https://transport.ec.europa.eu/news/efficient-and-green-mobility-2021-12-14\_en
+<sup>28</sup> https://transport.ec.europa.eu/news/efficient-and-green-mobility-2021-12-14\_en
 
-#### **Road Usage Charging**
+#### Road Usage Charging
 
 capacity to manage demand. Managing network demand is of benefit to all users, since public transport and private vehicles are also affected by an increase in road freight traffic.
 
 Road usage charging can contribute to two important goals: generating income that supports investment in infrastructure, and managing demand, which can optimise the use of infrastructure and contribute to decarbonisation efforts.
 
-Usage charging aligns with the principle of 'the user/polluter pays', contributing to the fight against pollution. An International Transport Forum review of road pricing simulations or schemes found that distance-based charges were generally estimated to reduce CO2 emissions by between 5 percent and 20 percent. Usage charging can also be calibrated towards specific road users to avoid adverse effects.29 Some of the options for the design of road usage charging, and their implications, are presented in the table below.30
+Usage charging aligns with the principle of 'the user/polluter pays', contributing to the fight against pollution. An International Transport Forum review of road pricing simulations or schemes found that distance-based charges were generally estimated to reduce CO2 emissions by between 5 percent and 20 percent. Usage charging can also be calibrated towards specific road users to avoid adverse effects.<sup>29</sup> Some of the options for the design of road usage charging, and their implications, are presented in the table below.<sup>30</sup>
 
 In relation to generating income, at present a small proportion comes from road usage charging sources including tolling. As Exchequer income from excise and other taxes related to internal combustion engines falls, road usage charging may form part of the funding for the continued maintenance of roads.
 
@@ -1601,9 +1593,9 @@ There is a challenge in designing road usage charging systems as both a demand m
 
 diverting freight traffic to non-tolled roads). Finally, there may be a real or perceived inequity in the charging system, depending on which roads may be subjected to usage charging.
 
-29 Road charging and tolls | ITF (itf-oecd.org)
+<sup>29</sup> Road charging and tolls | ITF (itf-oecd.org)
 
-30 NIFTI Background Paper 11: Interurban Connectivity, pp 40–41.
+<sup>30</sup> NIFTI Background Paper 11: Interurban Connectivity, pp 40–41.
 
 ### Road Infrastructure & Usage Charging
 
@@ -1615,13 +1607,13 @@ diverting freight traffic to non-tolled roads). Finally, there may be a real or 
 
 *Pages 59–60*
 
-#### **National Development Plan**
+#### National Development Plan
 
 in 2021, the National Roads programme will continue to provide for improved connectivity. Over the period 2021–25, the gross voted capital allocations for the Department of Transport are between €2.511 bn and €2.665 bn annually.
 
 The National Development Plan (NDP), under the National Strategic Objectives of 'Enhanced Regional Accessibility' and 'Strengthened Rural Economies and Communities', emphasises the importance of the protection and renewal of national, regional, and local roads. Under the revised NDP, published
 
-#### **NIFTI**
+#### NIFTI
 
 The National Investment Framework for Transport in Ireland (NIFTI) sets out four investment priorities for future investment in the land transport network:
 
@@ -1634,7 +1626,7 @@ on roads in the coming years. As highlighted in the maps above, there is particu
 
 Facilitating effective links with air, maritime and rail freight will also be important. This is discussed in greater detail in the intermodal chapter.
 
-Another cohort of roads that may require particular attention and which are not necessarily on the national primary and secondary network are lifeline roads. These are roads with few available alternatives, which means that failure of these roads brings a high social and economic cost. NIFTI states that maintenance of such roads may have to be considered separately to that of the general road network.31 TII's strategy, National Roads 2040, also identifies arterial roads – which cater for high travel demand and are in close proximity to large urban centres – as being important to the efficient movement of people and goods.32
+Another cohort of roads that may require particular attention and which are not necessarily on the national primary and secondary network are lifeline roads. These are roads with few available alternatives, which means that failure of these roads brings a high social and economic cost. NIFTI states that maintenance of such roads may have to be considered separately to that of the general road network.<sup>31</sup> TII's strategy, National Roads 2040, also identifies arterial roads – which cater for high travel demand and are in close proximity to large urban centres – as being important to the efficient movement of people and goods.<sup>32</sup>
 
 NIFTI also sets out an Intervention Hierarchy to inform intervention decisions and to ensure that investment is proportionate to the problem identified. It prioritises making best use of existing assets over the construction of new infrastructure, with the following order of priority:
 
@@ -1647,19 +1639,19 @@ In line with this hierarchy and these investment priorities, maintaining, improv
 
 NIFTI therefore outlines the priorities for transport investment, which will support an effective road haulage sector, as well as delivering on wider policy goals.
 
-#### **Road Tolling**
+#### Road Tolling
 
 Currently road charging in Ireland takes place at road tolls which are generally located on major interurban corridors. A charge is imposed on each vehicle passing through the toll gate. TII is responsible for overseeing the procurement and implementation of new tolling arrangements, and for monitoring and managing existing tolling arrangements on the national roads network.
 
 There are currently twelve pieces of tolled infrastructure in Ireland. The full list can be found here.
 
-As described fully in section 6.2, under the LEVTI Scheme which offers toll discounts for alternativelyfuelled vehicles, eligible vehicles can qualify for up to a 50 percent discount on tolls up to an annual cap of €1,000.
+As described fully in section 6.2, under the LEVTI Scheme which offers toll discounts for alternatively-fuelled vehicles, eligible vehicles can qualify for up to a 50 percent discount on tolls up to an annual cap of €1,000.
 
-31 National Investment Framework for Transport in Ireland (NIFTI), p. 39.
+<sup>31</sup> National Investment Framework for Transport in Ireland (NIFTI), p. 39.
 
-32 TII National Roads 2040 draft for public consultation, p. 37.
+<sup>32</sup> TII National Roads 2040 draft for public consultation, p. 37.
 
-#### **Intelligent Transport Systems**
+#### Intelligent Transport Systems
 
 of future M50 traffic growth on safety levels, as well as enhancing efficiency and improving journey time reliability by reducing the number of 'stop and starts' that take place along the M50. Real-time information from automatic incident detection loops in the road surface, CCTV cameras, and other communications and roadside equipment is used to determine the appropriate speed at which vehicles should travel. The speed is then communicated to road users through digital signs located above each lane. In the event of an incident on the M50, road works or at times of heavy traffic flow, the speeds displayed on the digital signs are lowered to slow traffic, reducing queuing and the associated risk of collisions as vehicles approach the back of queues.
 
@@ -1671,7 +1663,7 @@ In particular, ITS technology is being deployed by TII as part of the enhanced M
 
 *Pages 60–61*
 
-##### **National Roads 2040**
+##### National Roads 2040
 
 strategy, TII commits to working with the Department of Transport and partner agencies to explore traffic and demand management measures to improve the journey-time reliability required for the efficient movement of imports and exports.
 
@@ -1685,7 +1677,7 @@ Ensure the infrastructure strategy for the national road network, National Roads
 
 TII
 
-##### **Better Road User Charging Evaluation (BRUCE) study**
+##### Better Road User Charging Evaluation (BRUCE) study
 
 The Climate Action Plan commits to exploring the potential of road-user charging measures through the Better Road User Charging Evaluation (BRUCE) study, which is being undertaken by TII. BRUCE is a long term project, to prepare for the future expiry and handing back of existing PPP tolled road assets and to plan for the next generation of road user charging for Ireland post 2030.
 
@@ -1699,7 +1691,7 @@ elements of the road network and the need to give users notice of the change. BR
 
 This, combined with the need to deliver decarbonisation and manage demand, is the impetus behind BRUCE, which will explore the potential options for road usage charging in Ireland. BRUCE is a strategic decision-making process to determine future options for user charging, operation and maintenance of the National Road Network in Ireland.
 
-BRUCE will also reflect developments on road usage charging at the European level. An amended Eurovignette Directive entered into force in March 2022, which sets rules for user charging on the TEN-T network. It makes progress in the application of the 'polluter pays' and 'user pays' principles by gradually replacing time-based user charges with distancebased charges, which are considered fairer, more efficient, and more effective. Member States will also be required to set different road charging rates for lower carbon vehicles. Furthermore, Member States will be required to transpose the Directive into national law by March 2024, and so it will have to be factored into the BRUCE options.
+BRUCE will also reflect developments on road usage charging at the European level. An amended Eurovignette Directive entered into force in March 2022, which sets rules for user charging on the TEN-T network. It makes progress in the application of the 'polluter pays' and 'user pays' principles by gradually replacing time-based user charges with distance-based charges, which are considered fairer, more efficient, and more effective. Member States will also be required to set different road charging rates for lower carbon vehicles. Furthermore, Member States will be required to transpose the Directive into national law by March 2024, and so it will have to be factored into the BRUCE options.
 
 The Climate Action Plan 2021 included an action to produce a draft implementation plan for BRUCE, to be published in Q2 2023. This implementation plan will present a number of options for road usage charging in Ireland post-2030 and present an initial design and summary implementation schedule for each option including the key challenges and opportunities associated with that option. The implementation plan will be subject to public consultation to create awareness among key stakeholders and to begin to build consensus on a preferred option including pilots for further development. Following consultation, the project will aim to test options and measure their impact, and to ultimately roll out a future road user charging operating model as a component in delivering the transformational change required to meet transport emission reduction targets.
 
@@ -1713,7 +1705,7 @@ TII
 
 Advance Better Road User Charging Evaluation (BRUCE) - Draft implementation plan by Q2 2023
 
-##### **Parking & Rest stops**
+##### Parking & Rest stops
 
 infrastructure, enabling targeted interventions where appropriate, and be mapped onto the usage of the network. A study will be undertaken into the standards of the current infrastructure – especially on the TEN-T Core and Comprehensive Networks – to inform the future development of rest stops and safe parking infrastructure.
 
@@ -1731,7 +1723,7 @@ The Department will also support the development of a comprehensive mapping of a
 
 *Pages 62–63*
 
-##### **TEN-T**
+##### TEN-T
 
 ![](assets/p062-f01.webp)
 
@@ -1745,9 +1737,9 @@ Interactive maps of the network are also available at https://ec.europa.eu/trans
 
 | Urban Nodes | Airports (Core network) | Airports (Comprehensive network) | Ports (Core network) | Ports (Comprehensive network) |
 | --- | --- | --- | --- | --- |
-| Cork Dublin [Galway33] | Cork Dublin | Donegal Inis Mór Kerry Knock Shannon Waterford | Cork Dublin Port Shannon-Foynes | Rosslare Europort Waterford |
+| Cork Dublin [Galway<sup>33</sup>] | Cork Dublin | Donegal Inis Mór Kerry Knock Shannon Waterford | Cork Dublin Port Shannon-Foynes | Rosslare Europort Waterford |
 
-A revised TEN-T Regulation34 has been proposed by the European Commission and it is expected that this revision will be finalised and agreed in 2023 following trilogue negotiations between the Commission, European Parliament and European Council. This new proposal revises the network map, proposes updated standards for infrastructure on the network, and sets out deadlines by which infrastructure must be brought to the required standard.
+A revised TEN-T Regulation<sup>34</sup> has been proposed by the European Commission and it is expected that this revision will be finalised and agreed in 2023 following trilogue negotiations between the Commission, European Parliament and European Council. This new proposal revises the network map, proposes updated standards for infrastructure on the network, and sets out deadlines by which infrastructure must be brought to the required standard.
 
 #### Action 20
 
@@ -1755,7 +1747,7 @@ D/Transport, TII
 
 Fulfil the requirements of the future TEN-T Regulation including in relation to upgraded road infrastructure, safe and secure parking and recharging and refuelling infrastructure
 
-##### **Better Road User Charging Evaluation (BRUCE) study – Further Phases**
+##### Better Road User Charging Evaluation (BRUCE) study – Further Phases
 
 The implementation plan for BRUCE required under the Climate Action Pan 2021 will lay out the necessary steps for the first phase of the BRUCE project. A further phase, from the end of 2023, will include design of a preferred option, development of a business case, procurement of technology solutions, mobilisation and commencement, with further consultation as needed in each phase, in order to deliver a new system of road usage charging in Ireland in line with future demand management and user charging policy requirements
 
@@ -1779,7 +1771,7 @@ In addition to enabling the efficient movement of freight, this Strategy will su
 
 higher share than Ireland, do not have rail networks.
 
-Countries face different barriers when promoting intermodal transport and encouraging modal shift. These barriers are commonly due to their pre-existing infrastructure network and geography. For example, countries without navigable rivers cannot realistically aspire to develop inland waterway transport. Ireland lacks the necessary inland waterway network to generate significant modal shift and the distances between Ireland's ports are not sufficient to make coastal shipping a viable alternative to road freight. This means that the focus of promoting intermodal transport in Ireland rests on increasing the amount of goods transported using rail freight. This is also challenging however as rail freight often entails potentially higher costs and longer transit times compared to road-based freight, particularly as Ireland does not have a rail connection to continental Europe to enable longer, more cost-effective railbased journeys. Rail freight may struggle for viability at shorter distances, with 300km being frequently cited as the distance at which rail freight becomes competitive with road transport.35
+Countries face different barriers when promoting intermodal transport and encouraging modal shift. These barriers are commonly due to their pre-existing infrastructure network and geography. For example, countries without navigable rivers cannot realistically aspire to develop inland waterway transport. Ireland lacks the necessary inland waterway network to generate significant modal shift and the distances between Ireland's ports are not sufficient to make coastal shipping a viable alternative to road freight. This means that the focus of promoting intermodal transport in Ireland rests on increasing the amount of goods transported using rail freight. This is also challenging however as rail freight often entails potentially higher costs and longer transit times compared to road-based freight, particularly as Ireland does not have a rail connection to continental Europe to enable longer, more cost-effective railbased journeys. Rail freight may struggle for viability at shorter distances, with 300km being frequently cited as the distance at which rail freight becomes competitive with road transport.<sup>35</sup>
 
 As set out in Section 6.2, a key priority for the Strategy will also be to ensure that national decarbonisation commitments are met. While this will be enabled in part through changes in vehicle technology and refuelling infrastructure, transport planning also has a key role to play in promoting intermodal transport. Intermodal transport refers to the movement of goods by successive modes of transport without handling of the goods themselves when changing modes. There is a strong incentive for countries to promote intermodal transport and encourage shift away from road-based modes, as the overall negative impacts of road transport such as air pollution, climate change, noise, and congestion, are on average, at least twice those of rail or inland waterway transport (per tonnekilometre).
 
@@ -1793,13 +1785,13 @@ It is notable from the Figure below, which shows the share of road freight in al
 
 *Pages 63–63*
 
-#### 6.4 | **Integrated Transport Planning & Intermodal** **Transport**
+#### 6.4 | **Integrated Transport Planning & Intermodal Transport**
 
 ### What has already been achieved?
 
 *Pages 64–65*
 
-#### **Transport Network Planning**
+#### Transport Network Planning
 
 In addition to the investment priorities discussed above, NIFTI also introduces Modal and Intervention Hierarchies, to assist those proposing investments in considering the most sustainable and proportionate solution. Under the Modal Hierarchy model, sustainable mobility solutions should be considered prior to those based on private mobility. For haulage and road freight this could involve considering interventions which make use of rail freight or last-mile delivery services, such as cargo bikes, before considering traditional roads-based transport options. The Intervention Hierarchy requires those proposing investments to consider solutions based on the maintenance or upgrade of existing transport assets prior to the development of new infrastructure. For HGVs, this could entail the development of a new management strategy for an urban area prior to the consideration of new road infrastructure. NIFTI will be implemented through the ongoing update of the Department's Common Appraisal Framework, which should be completed in early 2023. In the interim, guidance on implementing NIFTI has been published on the Department's website. Additionally, NIFTI is supplemented by a series of regional and local planning documents.
 
@@ -1813,7 +1805,7 @@ The Transport Strategy for the GDA and the Galway Transport Strategy were both p
 
 Integrated transport planning is supported at the regional level through the development of Regional Spatial and Economic Strategies (RSESs). RSESs have been prepared by the Northern and Western, Eastern and Southern Regional Assemblies, and they provide a high-level development framework for each region which aligns with the objectives of the NPF. This includes a consideration of the transport sector and movement of goods within the region over the coming decades. While the precise policy objectives vary by region, a number of themes are common across the three RSESs, including the need to strengthen regional and rural connectivity through investment in key transport links, with an emphasis on ensuring landside access to ports and airports is maintained and that investment is made in critical road and rail infrastructure to facilitate the movement of people and goods.
 
-The MATS and RSESs are also underpinned by a series of Local Transport Plans, which consider the specific transport issues facing key local settlements and urban centres identified within the RSESs. These Local Transport Plans are prepared in line with Area Based Transport Assessment (ABTA) guidelines prepared by TII and the NTA, one of the primary aims of which is to plan for the efficient movement of people, goods, and services within, to, and from the plan area.36 Guidelines also state that the outcome of the ABTA should include a proposed future transport network organised by mode, with specific consideration given to routes for goods traffic, including HGVs.
+The MATS and RSESs are also underpinned by a series of Local Transport Plans, which consider the specific transport issues facing key local settlements and urban centres identified within the RSESs. These Local Transport Plans are prepared in line with Area Based Transport Assessment (ABTA) guidelines prepared by TII and the NTA, one of the primary aims of which is to plan for the efficient movement of people, goods, and services within, to, and from the plan area.<sup>36</sup> Guidelines also state that the outcome of the ABTA should include a proposed future transport network organised by mode, with specific consideration given to routes for goods traffic, including HGVs.
 
 Integrated transport planning is also supported by a series of Metropolitan Area Transport Strategies (MATS), which have been developed for the five cities in Ireland and their surrounding
 
@@ -1821,11 +1813,11 @@ As noted above, a number of Metropolitan Area Transport Strategies and TII's Nat
 
 required by this Management Strategy resulted in a 21 percent increase in CO2 emissions in the Dublin area. This demonstrates that, in order to avoid negative outcomes, there needs to be an integrated approach to transport planning. For example, the deployment of HGV management strategies may support the reduction of traffic congestion, but will have to be complemented by the deployment of zero- and low-carbon vehicles and refueling technology in order to achieve decarbonisation goals.
 
-strategy note the potential role of current HGV Management plans and their potential expansion to support the efficient handling of freight on the national roads network. Modelling for the Five Cities Demand Management Study has shown that the current HGV Management Strategy introduced by Dublin City Council in 2007 has resulted in a 91 percent reduction of HGV movements in designated areas, leading to in improvements in congestion and a reduction in local air pollutants.37 However, the Study also noted that the longer driving distances
+strategy note the potential role of current HGV Management plans and their potential expansion to support the efficient handling of freight on the national roads network. Modelling for the Five Cities Demand Management Study has shown that the current HGV Management Strategy introduced by Dublin City Council in 2007 has resulted in a 91 percent reduction of HGV movements in designated areas, leading to in improvements in congestion and a reduction in local air pollutants.<sup>37</sup> However, the Study also noted that the longer driving distances
 
-#### **Rail Network**
+#### Rail Network
 
-The current rail freight network is focused on a small number of customers moving specific goods such as zinc and lead from Tara Mines and pulpwood from Westport to Waterford. However, the potential of rail freight has recently been demonstrated by the opening of a new container train service between Ballina and Waterford Port. The service was opened in July 2021 and operates twice weekly. The logistics operator (XPO Logistics) and Waterford Port estimate that this service has the potential to take 5,000 truck movements off the roads every year, resulting in lower congestion and emissions savings.38 The main ports in Dublin, Cork, Shannon Foynes, Waterford and Rosslare all have existing rail line connections close to or onto the quays. The decarbonisation of the haulage system can benefit from the revival of rail freight and the road haulage system will have to be integrated and make best use of those rail assets.
+The current rail freight network is focused on a small number of customers moving specific goods such as zinc and lead from Tara Mines and pulpwood from Westport to Waterford. However, the potential of rail freight has recently been demonstrated by the opening of a new container train service between Ballina and Waterford Port. The service was opened in July 2021 and operates twice weekly. The logistics operator (XPO Logistics) and Waterford Port estimate that this service has the potential to take 5,000 truck movements off the roads every year, resulting in lower congestion and emissions savings.<sup>38</sup> The main ports in Dublin, Cork, Shannon Foynes, Waterford and Rosslare all have existing rail line connections close to or onto the quays. The decarbonisation of the haulage system can benefit from the revival of rail freight and the road haulage system will have to be integrated and make best use of those rail assets.
 
 the intermodal transfer locations between rail and road.
 
@@ -1837,9 +1829,9 @@ Rail Freight 2040 further notes the potential deployment of intermodal infrastru
 
 In support of this vision, in June 2022 Irish Rail was awarded €2.5m in European funding under CEF. This funding will assist Irish Rail in conducting studies for the development of a rail freight network connected to the busiest seaports and establishing
 
-37 Five Cities Demand Management Study (2021)
+<sup>37</sup> Five Cities Demand Management Study (2021)
 
-38 RTE News, New freight rail service between Waterford and Ballina
+<sup>38 </sup>RTE News, New freight rail service between Waterford and Ballina
 
 ### Short-term Priorities
 
@@ -1849,13 +1841,13 @@ As noted above, these proposals will be considered as part of the All-Island Str
 
 This strategy will be updated when the All-Island Strategic Rail Review is completed.
 
-##### **Ports Policy & Digitalisation in support of Intermodality**
+##### Ports Policy & Digitalisation in support of Intermodality
 
 The National Ports Policy 2013 provides the overarching policy framework for the governance and future development of Ireland's state port network. The need to facilitate access to the national road network is emphasised within the Ports Policy and in the master plans of the Tier 1 ports – Dublin, Cork and Shannon Foynes – and the Tier 2 ports of Waterford and Rosslare. National Roads 2040 notes two road projects, currently at the planning stage, that will help support access to the Tier 1 ports at Ringaskiddy and Foynes. The construction of these links is part of the TEN-T road network in Ireland and is to be completed by 2030, in line with EU TEN-T regulations. The Rosslare Europort Access Road, which was submitted for planning in July 2022, will also be a key project in ensuring continued access to Rosslare port.
 
 along the entire 42km route and renewal of road infrastructure at public road level crossings. These rehabilitation works are expected to be complete by the end of 2024 and, subject to funding and appropriate Public Spending Code approval, further investment could see the line reopen to freight traffic by the middle of the decade. The Port of Cork and Irish Rail are also examining the feasibility of rail services to the port facilities at Marino Point.
 
-Intermodality also requires smooth interconnection between modes. This can help to avoid excessive waiting times, congestion and missed connections. Digital interventions such as Port Community Systems can help in this regard.39 Examples of these digital systems include the Port Terminal Management System currently being developed at Rosslare Port. When implemented, this system will include facilities such as: improved freight and passenger check-in through Smart Gate technology, Real-time cloud-based reporting, and an improved traffic management system. The implementation programme commenced in June 2022 and full system roll-out is expected to be completed over the next 36 months.
+Intermodality also requires smooth interconnection between modes. This can help to avoid excessive waiting times, congestion and missed connections. Digital interventions such as Port Community Systems can help in this regard.<sup>39</sup> Examples of these digital systems include the Port Terminal Management System currently being developed at Rosslare Port. When implemented, this system will include facilities such as: improved freight and passenger check-in through Smart Gate technology, Real-time cloud-based reporting, and an improved traffic management system. The implementation programme commenced in June 2022 and full system roll-out is expected to be completed over the next 36 months.
 
 While there is direct rail access currently at Dublin Port, Waterford Port and Rosslare Europort, rail freight is presently only handled at Dublin Port and the Port of Waterford.
 
@@ -1863,21 +1855,21 @@ The proposal for a revised TEN-T regulation currently contains a requirement for
 
 Another example is the new container terminal in Ringaskiddy, which became operational in April 2021. It operates a new state-of-the-art booking system, allowing hauliers to book a timeslot for delivery and collection to make container movement in and out of the terminal as efficient and speedy as possible.
 
-##### **Aviation Policy & Access to Airports for Air Freight**
+##### Aviation Policy & Access to Airports for Air Freight
 
-The National Aviation Policy 2015 notes that while air freight accounts for a small percentage of the total freight by tonnage transported into Ireland (approximately 1 percent), it accounts for 35 percent40 of the value of all Irish freight.
+The National Aviation Policy 2015 notes that while air freight accounts for a small percentage of the total freight by tonnage transported into Ireland (approximately 1 percent), it accounts for 35 percent<sup>40</sup> of the value of all Irish freight.
 
 Airport where the vast majority of air freight is handled.
 
 Therefore, it will be important that future planning on the movement of goods ensures access is maintained to national airports, particularly Dublin
 
-39 ITF Mode Choice in Freight Transport Research Report 2022
+<sup>39</sup> ITF Mode Choice in Freight Transport Research Report 2022
 
-40 All-Island Airfreight Report, p. 14
+<sup>40 </sup>All-Island Airfreight Report, p. 14
 
-#### **Short-term Priorities**
+#### Short-term Priorities
 
-##### **All-Island Strategic Rail Review**
+##### All-Island Strategic Rail Review
 
 Among other things, an explicit goal of the Review is to identify opportunities for Ireland's ports and airports to be linked to the rail network, while the future use of the network by freight is another key consideration.
 
@@ -1889,7 +1881,7 @@ D/Transport
 
 Complete All-Island Strategic Rail Review and consider future strategic use of rail network for freight
 
-##### **Urban and Regional Strategies for Freight Distribution**
+##### Urban and Regional Strategies for Freight Distribution
 
 The preparation of strategies for sustainable freight distribution for all of the larger urban centres in Ireland – for the Greater Dublin Area and the metropolitan areas of the four regional cities – would provide a solid basis to achieve more effective management of goods movement. Stakeholder involvement would be important in the preparation of such strategies – NTA, TII, Local Authorities, Irish Rail, port and airport operators, the haulage sector and key freight generating sectors of the economy should be represented.
 
@@ -1921,7 +1913,7 @@ These should be consistent with the objectives of the RSESs, with a particular f
 
 *Pages 68–69*
 
-###### **Transport Appraisal and Strategy Documents**
+###### Transport Appraisal and Strategy Documents
 
 has changed since 2015 in terms of the overall challenges for the aviation sector in Ireland, with a focus on continued recovery from the pandemic, a need to meet decarbonisation goals and balanced regional development. For these reasons, the Department of Transport will be examining options for taking forward a review of the National Aviation Policy in 2023.
 
@@ -1935,7 +1927,7 @@ Ensure that the road freight sector and its importance for Ireland is considered
 
 To assist ports with the environmental, technological, demographic, and geopolitical challenges of the next decade, a review of National Ports Policy will commence in early 2023. The first stage in this review will be the drafting of an Issues Paper and it is anticipated that this will go to public consultation in early 2023. Similarly, while acknowledging that many of the objectives of the original National Aviation Policy remain valid, much
 
-##### **TEN-T Regulation – Multimodal Freight** **Terminals**
+##### TEN-T Regulation – Multimodal Freight Terminals
 
 #### Action 26
 
@@ -1955,7 +1947,7 @@ The EU TEN-T Regulation described in the previous section on road infrastructure
 
 ![](assets/p069-f02.webp)
 
-#### **Road Safety Strategy**
+#### Road Safety Strategy
 
 In 2021, the Government introduced Ireland's fifth Road Safety Strategy (RSS) to cover the period 2021-2030. The aim of the RSS is to make roads safer and to reduce deaths and serious injury on Irish roads by 50 per cent over the next 10 years. This is the first step in Ireland towards pursuing "Vision Zero", which seeks no road deaths or serious injuries by 2050. "Vision Zero" is a commitment in Ireland's Programme for Government 2020 and it is also embedded in the EU's Road Safety Policy Framework 2021-2030. The importance of aligning this Strategy with the RSS was a clear request from the Public Consultation.
 
@@ -1975,11 +1967,11 @@ Safe work-related road use involves the planned, systematic safety management of
 
 Each of the seven safe system priority areas (SSPAs) is important for road freight transport but the SSPA addressing safe work-related road use is of particular relevance.
 
-A number of high impact actions and support actions have been identified as key to improving safe workrelated road use. Several of the key suggestions made during the first public consultation on the haulage Strategy align with the high impact actions
+A number of high impact actions and support actions have been identified as key to improving safe work-related road use. Several of the key suggestions made during the first public consultation on the haulage Strategy align with the high impact actions
 
 and support actions of the Road Safety Strategy. The status of these actions, underway or in planning, is set out in the sections that follow.
 
-#### **Vulnerable Road Users**
+#### Vulnerable Road Users
 
 Road safety measures should consider the danger to vulnerable road users from HGVs. An increase in active travel can be of significant benefit to professional drivers. Each pedestrian and cyclist reduces the number of cars using road space and reduces the requirement for on street parking.
 
@@ -1989,9 +1981,9 @@ The standard requires operators of vehicles over 12 tonnes to obtain a safety pe
 
 However, measures are needed to reduce risk to vulnerable users and among those introduced in other jurisdictions include the 'Direct Vision Standard' in London City. 'Direct Vision Standard' is a rating system that measures a driver's ability to see from the cab of an HGV. The level of visibility
 
-#### **Feature Piece – Industry Road Safety Standards**
+#### Feature Piece – Industry Road Safety Standards
 
-#### **FTA Ireland TruckSafe™**
+#### FTA Ireland TruckSafe™
 
 FTAI has developed and implemented an industry standard which audits operational compliance in the areas of road safety, haulage operations, roadworthiness, working time and environmental efficiencies.'
 
@@ -2007,13 +1999,13 @@ This standard is achieved through an annual audit and is used to demonstrate com
 
 *Pages 70–71*
 
-#### **Campaign of Educational Measures for Professional Drivers**
+#### Campaign of Educational Measures for Professional Drivers
 
 awareness campaigns in respect of blind spots on HGVs and buses and of regarding vulnerable road users such as pedestrians and cyclists. The importance and promotion of good mental health and well-being for drivers was highlighted in many responses to the Public Consultation on this Strategy.
 
 On an ongoing basis, the RSA provides information to professional drivers on safe driving for work, in particular via the dedicated website drivingforwork. ie. This website provides information resources for both employers and professional drivers across a range of matters, including driver and vehicle management. In addition, specific education measures are also implemented annually such as
 
-##### **Commercial Vehicle Operator Advisory Panel**
+##### Commercial Vehicle Operator Advisory Panel
 
 From time to time, other support stakeholders, such as the NTA, the Health and Safety Authority (HSA) and the Chartered Institute of Logistics and Transport (CILT) are invited to attend for relevant topic discussions.
 
@@ -2023,7 +2015,7 @@ Future panel meetings will consider topics including commercial vehicle roadwort
 
 Members of the Panel include the RSA, An Garda Síochána and the Department of Transport, as well as industry representatives from the IRHA, FTAI and the Coach Tourism & Transport Council of Ireland.
 
-##### **Effective Enforcement by the Road Safety Authority – Additional RSA Resources**
+##### Effective Enforcement by the Road Safety Authority – Additional RSA Resources
 
 The RSA and An Garda Síochána (AGS) enforce compliance with EU and national road transport legislation. A large proportion of road transport legislation now flows from EU level. The RSA, in conjunction with AGS (and Customs where relevant), conduct a comprehensive programme of inspections at both the roadside and business premises on an annual basis. Compliance checks examine issues related to vehicle roadworthiness standards, drivers' hours and rest times, CPC requirements and tachograph infringements.
 
@@ -2059,7 +2051,7 @@ In recent years, Brexit has added a new dimension to the RSA's enforcement respo
 
 *Pages 72–74*
 
-###### **Work-Related Road Safety**
+###### Work-Related Road Safety
 
 Action 182 of the RSS sets out that the RSA will work on an ongoing basis with the HSA and AGS to promote the use of road traffic safety management systems and standards (for example ISO 39001) to assist employers in the integration of work-related road safety as a core business objective. To this end, the RSA had its first meeting with the National Standards Authority of Ireland in August 2022, which was aimed at advancing the working partnership between the organisations and exploring options on how best to promote use of the ISO standard among employers.
 
@@ -2073,11 +2065,11 @@ Draft and formulate a National Safe Work-Related Road Safety Code of Practice
 
 RSA, HSA
 
-###### **Reform of the Driver Certificate of Professional Competence (CPC)**
+###### Reform of the Driver Certificate of Professional Competence (CPC)
 
 Driver CPC is mandatory and a legal requirement for all professional truck drivers. The process of obtaining a CPC involves preparing for, and taking, a series of four tests (theory, case study, practical driving, vehicle walkaround) in order to obtain a CPC card. This card, together with the appropriate driver licence, is required before a person can work as a professional truck driver. Ireland has a robust CPC process in place, which is administered by the RSA. It is an essential tool in helping to ensure that those who seek to enter the truck driving profession have a sufficiently high level of understanding of road safety matters.
 
-that it covers the most recent road safety regulations and exposes drivers to up-to-date technologies and safety practices. For example, concepts such as ecodriving (which helps to reduce emissions and fuel costs, as well as improve road safety) could eventually be embedded within the Driver CPC curriculum in the future.
+that it covers the most recent road safety regulations and exposes drivers to up-to-date technologies and safety practices. For example, concepts such as eco-driving (which helps to reduce emissions and fuel costs, as well as improve road safety) could eventually be embedded within the Driver CPC curriculum in the future.
 
 Action 183 of the RSS provides that the RSA will, by Q2 2023, improve the accessibility of driver CPC training through the option of e-learning to provide for a blended learning approach for certain parts of the current Driver CPC Curriculum. The RSA is currently in the process of considering how to approach this action and what will be included in its scope.
 
@@ -2091,9 +2083,9 @@ Review the content of the driver CPC with a view to reforming the programme to e
 
 To ensure that Driver CPC remains effective and fit for purpose, it should be regularly reviewed and revised so
 
-##### **Consideration of Fixed Charge Penalties for Road Safety Infringements by** **Commercial Drivers**
+##### Consideration of Fixed Charge Penalties for Road Safety Infringements by Commercial Drivers
 
-One of the core objectives of RSA and AGS enforcement is to maximise voluntary compliance with road safety standards and to deter noncompliance.
+One of the core objectives of RSA and AGS enforcement is to maximise voluntary compliance with road safety standards and to deter non-compliance.
 
 The development of an enhanced and expanded enforcement toolkit (including fixed penalties) will strengthen the effectiveness of road transport enforcement and in particular will help to address limitations in the current system. It will better equip authorities to enforce standards and to deal with non-compliant operators and drivers in a more efficient and effective manner.
 
@@ -2109,7 +2101,7 @@ D/Transport, RSA
 
 Develop increased enforcement powers for both the RSA and AGS including the development of a proposal and public consultation regarding the introduction of fixed charge penalties for certain road transport offences.
 
-###### **Common Risk Rating Formula**
+###### Common Risk Rating Formula
 
 The RSA is the responsible authority in the State for the enforcement of EU rules relating to road transport activities, including drivers' hours rules, tachographs and working time of persons performing mobile road transport activities. To support enforcement of these EU rules, each Member State is required under Article 9 of Directive 2006/22/EC, as amended, to introduce a risk rating system for transport undertakings established in its territory. In Ireland, the RSA operates this system. The risk rating of each undertaking is based on the relative number and gravity of infringements of relevant EU rules detected in respect of that undertaking.
 
@@ -2131,7 +2123,7 @@ D/Transport, RSA
 
 Implement the common risk rating formula
 
-###### **Electronic Data Capture Solution for Recording Inspection Activity**
+###### Electronic Data Capture Solution for Recording Inspection Activity
 
 In 2023 the RSA will modernise the current arrangements for data capture at roadside and premises checks by replacing the current paperbased inspection process with an electronic interface that feeds data, such as inspection forms, photographs and scanned documentation, directly into the Enforcement database. In addition to the efficiency benefits to the RSA by removing the need to re-enter handwritten inspection data and the associated GDPR and data quality issues that can arise from time to time, the main benefit of the project for vehicle operators is that they will have real time access to inspection data as opposed to the current situation whereby they may have to
 
@@ -2169,7 +2161,7 @@ Mobility Package 1 comprised of four separate pieces of legislation all adopted 
 
 *Pages 75–77*
 
-#### **Mobility Package 1 - Regulation (EU) 2020/1054 (amended EU legislation on driver** **hours)**
+#### Mobility Package 1 - Regulation (EU) 2020/1054 (amended EU legislation on driver hours)
 
 The driving and rest times of commercial vehicles over a certain size have been closely regulated for many years for both road safety and social protection reasons. The original EU legislation dates back to the 1960s and EU legislation since the 1980s has mandated that certain vehicles use tachographs to record driving time. The rules are enforced throughout the EU using roadside checks by road transport authorities. In Ireland the RSA and An Garda Síochána are jointly responsible for
 
@@ -2183,7 +2175,7 @@ that the haulage employer must organise work in such a way that drivers are able
 
 Regulation 2020/1054 also provides for the mandatory introduction of an updated tachograph
 
-##### **Mobility Package 1 - Regulation (EU) 2020/1055 (amended EU legislation on road** **operator licencing)**
+##### Mobility Package 1 - Regulation (EU) 2020/1055 (amended EU legislation on road operator licencing)
 
 This Regulation makes changes to cabotage and licensing rules for road transport operators.
 
@@ -2191,13 +2183,13 @@ existing licensing regime for EU road transport operators, aimed primarily at ti
 
 With regard to cabotage, since February 2022 there has been a mandatory four-day cooling-off period following three permitted cabotage operations being performed within a seven-day period, during which the operator cannot perform cabotage again in the same EU country with the same vehicle. New functionality defined for the Smart Tachograph 2 is intended to assist with enforcement of cabotage rules over the coming years. Cabotage by Irish operators in the EU or by EU operators in Ireland is not extensive however, and as such these new rules will have only a limited impact in the Irish context.
 
-Since May 2022, LLCVs weighing between 2.5 tonnes and 3.5 tonnes which are engaged in international transport require an operating licence.41
+Since May 2022, LLCVs weighing between 2.5 tonnes and 3.5 tonnes which are engaged in international transport require an operating licence.<sup>41</sup>
 
 From 2026, these vehicles will be required to have a tachograph installed and to comply with drivers' hours regulations.
 
 A number of changes have also been made to the
 
-##### **Mobility Package 1 - Directive (EU) 2020/1057 (the posting of workers in the road** **transport sector)**
+##### Mobility Package 1 - Directive (EU) 2020/1057 (the posting of workers in the road transport sector)
 
 The EU Posted Worker regime has been in place since the first Posted Worker Directive in 1996. A "posted worker" is an employee who is sent by his or her employer to carry out a service in another EU Member State on a temporary basis. The Directive provides for the employment rights of such posted workers, including minimum wage, and is also designed to ensure a level playing field between domestic and foreign service providers.
 
@@ -2207,9 +2199,9 @@ The new legislation mixes elements of road transport law (driver hours and tacho
 
 Directive (EU) 2020/1057 is the so-called 'lex specialis' regarding the posting of workers in the road transport sector. This Directive sets out special regulations, separate to the main Posted Worker Directive, that apply only to commercial drivers in
 
-41 Applications can be made on the Road Transport Operator Licensing Online system - www.rtol.ie.
+<sup>41 </sup>Applications can be made on the Road Transport Operator Licensing Online system - www.rtol.ie.
 
-##### **The EU-UK Trade and Cooperation Agreement (TCA)**
+##### The EU-UK Trade and Cooperation Agreement (TCA)
 
 alignment between the EU and UK. This particularly applies to the road transportation of goods.
 
@@ -2247,7 +2239,7 @@ RTOL has responsibility for issuing road transport operator licences to those op
 
 *Pages 77–79*
 
-##### **Implementation of EU Mobility Package**
+##### Implementation of EU Mobility Package
 
 Along with introducing the new rules, a priority for the Department of Transport will be providing information for operators on the new EU rules. The Department will continue to engage with stakeholders regarding the proper implementation and effective enforcement of new EU rules relating to the haulage sector and will communicate with operators regarding their new responsibilities to ensure effective domestic enforcement.
 
@@ -2261,7 +2253,7 @@ D/Transport, RSA
 
 Implement the EU Mobility Package
 
-###### **Transport Manager Certificate of Professional Competence (TM CPC)**
+###### Transport Manager Certificate of Professional Competence (TM CPC)
 
 Every road transport undertaking must hold an Operator Licence in order to operate for hire or reward, and one of the conditions of the licence is that the operator must have a qualified Transport Manager. A Certificate of Professional Competence in Road Transport Management (TM CPC) is a qualification that allows the holder to act as transport manager in a road transport undertaking.
 
@@ -2289,7 +2281,7 @@ D/Transport
 
 Finalise the review of the Transport Managers CPC regime and establish an implementation plan based on its recommendations
 
-###### **New IT System for Road Transport Operator Licensing**
+###### New IT System for Road Transport Operator Licensing
 
 and awarding of a contract to replace the current RTOL IT Licensing System was completed at the end of 2022. Design and build of the new system will commence in early 2023.
 
@@ -2318,18 +2310,18 @@ Deliver a new IT system for the processing of road transport operator licenses t
 
 *Pages 79–80*
 
-##### **Taking an active role in formulation of EU Legislation**
+##### Taking an active role in formulation of EU Legislation
 
 The Department of Transport will maintain engagement with stakeholders to represent Ireland's interests on EU files and in respect of the TCA. For example, the Department is currently engaging with other Member States and sectoral representatives on the upcoming possible revision of the Combined Transport Directive which was originally adopted in 1992 to increase the share of rail, short sea shipping and inland waterways in total freight transport, thereby reducing GHG emissions as well as other negatives such as congestion and accidents by limiting the lengths of the road legs.
 
 the road transport sector which aim to accelerate the transition to low and zero emission vehicles and fight climate change. Some of the key changes proposed include the Clean Vehicles Directive and the possible revision of the Combined Transport Directive.
 
-Additionally, the Commission has committed to an evaluation of Directive 96/53/EC, as amended, which sets the maximum weights and dimensions of heavy-duty vehicles used in domestic and crossborder transport to ensure the free movement of goods within the single market. Under current EU rules, commercial vehicles carrying goods or passengers by road must adhere to the permitted maximum weights and dimensions. The evaluation will consider potential amendments with a view to:
+Additionally, the Commission has committed to an evaluation of Directive 96/53/EC, as amended, which sets the maximum weights and dimensions of heavy-duty vehicles used in domestic and cross-border transport to ensure the free movement of goods within the single market. Under current EU rules, commercial vehicles carrying goods or passengers by road must adhere to the permitted maximum weights and dimensions. The evaluation will consider potential amendments with a view to:
 
 Thirty years after the adoption of the Directive, an evaluation of this Directive found that the support measures and framework rules stimulated combined transport, but the impacts were insufficient to enable the achievement of the objectives of the Green Deal and the associated Sustainable and Smart Mobility Strategy.
 
 - Ӄ Clarifying and streamlining cross-border rules, taking account of new digitalisation and communication technologies;
-- Ӄ Supporting the uptake of low- and zeroemission fuels and technologies in the sector; and
+- Ӄ Supporting the uptake of low- and zero-emission fuels and technologies in the sector; and
 - Ӄ Safeguarding or improving road safety around the use of heavy-duty vehicles.
 
 The Department representing Ireland can contribute to updating the Directive and communicate the perspective of operators from island nations such as Ireland in terms of connectivity, whilst maintaining the central objective to shift to greener freight options to achieve the targets in the EU's Green Deal.
@@ -2368,13 +2360,13 @@ In the short term, recruitment of drivers from abroad can fill some part of this
 
 The Logistics and Supply Chain Skills Group (LSCSG) was established in 2019 to develop and deploy practical actions to address the skills needs of the logistics and supply chain sector – including road haulage – in a collaborative manner. The membership of the LSCSG includes haulage and logistics sector representatives, education and training providers and all relevant Government Departments and agencies. The Group is currently
 
-#### **Working Conditions of HGV Drivers**
+#### Working Conditions of HGV Drivers
 
-Some respondents to the public consultation on the development of this strategy highlighted current working conditions of drivers as a barrier to overcoming the HGV driver shortage, and one stakeholder suggested that the promotion of social dialogue and collective bargaining between the social partners in this sector is needed to comprehensively address these issues. An EU directive on minimum wages and collective bargaining was adopted by the European Council in October 2022 with a focus on strengthening collective bargaining structures in EU Member States. A report by the Labour Employer Economic Forum in Ireland42 to review collective
+Some respondents to the public consultation on the development of this strategy highlighted current working conditions of drivers as a barrier to overcoming the HGV driver shortage, and one stakeholder suggested that the promotion of social dialogue and collective bargaining between the social partners in this sector is needed to comprehensively address these issues. An EU directive on minimum wages and collective bargaining was adopted by the European Council in October 2022 with a focus on strengthening collective bargaining structures in EU Member States. A report by the Labour Employer Economic Forum in Ireland<sup>42</sup> to review collective
 
 bargaining and the industrial relations landscape was also published in October 2022. DETE is currently considering the report and consulting with stakeholders to develop proposals for the Government in respect of its implementation. These proposals will include an examination of whether the report recommendations need to be incorporated into legislation.
 
-#### **Feature Piece – Women in Transport**
+#### Feature Piece – Women in Transport
 
 The 2020 ITF Gender Dimension of the Transport Workforce publication noted that women remain underrepresented in most transport-related industries, with only 17 percent female employees on average across a sample of 46 countries. Both attracting and retaining women remains a challenge for governments and the private sector.
 
@@ -2389,7 +2381,7 @@ The report identified that a consistent approach to incorporating a gender dimen
 
 On 9 December 2020 the European Commission published the 'Sustainable and Smart Mobility Strategy'. Included under the heading 'Flagship 9 – Making Mobility Fair and Just For All' it notes that the ongoing digital transformation presents new opportunities, such as an improved working environment and quality jobs that could become more attractive for women and young people. Therefore, a credible path is needed for the just transition for transport workers. The Commission will issue recommendations for the transition to automation and digitalisation and on means to mitigate their impact on the transport workforce.
 
-Finally, in order to address the growing shortage of skilled workers, the Commission is calling on transport stakeholders and social partners to contribute to the implementation of the European Skills Agenda for sustainable competitiveness, social fairness and resilience and in particular to join the Pact for Skills43 - a shared engagement model for skills development in Europe for companies, workers, national, regional and local authorities, social partners, cross-industry and sectoral organisations, education and training providers, chambers of commerce and employment services.
+Finally, in order to address the growing shortage of skilled workers, the Commission is calling on transport stakeholders and social partners to contribute to the implementation of the European Skills Agenda for sustainable competitiveness, social fairness and resilience and in particular to join the Pact for Skills<sup>43</sup> - a shared engagement model for skills development in Europe for companies, workers, national, regional and local authorities, social partners, cross-industry and sectoral organisations, education and training providers, chambers of commerce and employment services.
 
 The Commission will duly apply equality mainstreaming to its transport-related policy initiatives and continue to support stakeholder cooperation and exchange of good practices on the "More Women in Transport – Platform for Change", to increase the number of women in transport professions. The objective of the Women in Transport - EU Platform for Change, launched on 27 November 2017, is to strengthen women's employment and equal opportunities for women and men in the transport sector thanks to the actions of Platform members. It will also serve as a forum to discuss and exchange good practices. The Platform will raise awareness on equality issues by setting up and supporting a network of Diversity Ambassadors. Any future proposal for transport will be compliant with the Commission's Gender Equality Strategy and Disability Strategy.
 
@@ -2403,7 +2395,7 @@ The Commission will duly apply equality mainstreaming to its transport-related p
 
 *Pages 83–84*
 
-##### **LSCSG Recommendations on Driver Shortage Published**
+##### LSCSG Recommendations on Driver Shortage Published
 
 In 2021, the LSCSG was asked to examine the HGV driver shortage and make recommendations with specific regard to actions that could be taken by Government and the industry. These recommendations were finalised at the end of 2021 and have been published on the gov.ie website. The recommendations are aimed at improving the supply issue, without undermining the working conditions and health and safety of drivers or other road users. Short-, medium- and long-term actions have been identified, and discussion on
 
@@ -2414,7 +2406,7 @@ The LSCSG has also finalised and published two Information Notes aimed at increa
 - Ӄ How to qualify as a HGV driver in Ireland
 - Ӄ Requirements for recruitment of HGV Drivers who are non-EEA citizens.
 
-#### **New Third Level Courses, Apprenticeships and Traineeships in Logistics and Supply** **Chain**
+#### New Third Level Courses, Apprenticeships and Traineeships in Logistics and Supply Chain
 
 This traineeship typically lasts 52 weeks and includes a minimum of 30 percent on-the-job training. Upon completion, trainees may receive a QQI-FE Level 6 in Supply Chain Logistics. The HGV Traineeship Programme was developed in conjunction with the IRHA with the purpose of increasing standards within the industry. The Programme is funded under the SOLAS Traineeship scheme (Shaping Skills, Building Careers) and is accredited by City & Guilds. The aim of the course is to provide learners with the skills and related knowledge in the rules of the road, driving a HGV – both rigid and articulated bodies – care and maintenance of the vehicle, loading and unloading the vehicle, customer care and documentation and to develop personal effectiveness and job-seeking skills. This traineeship course is currently offered by seven regional Education and Training Boards.
 
@@ -2422,19 +2414,19 @@ In response to the need identified for new educational programmes in logistics a
 
 Traineeships available include the Logistics and Distribution Traineeship, which provides the skills and knowledge to manage effective and efficient supply chain services. Content can include business and finance management, purchasing and procurement and inventory management.
 
-##### **Transport Operations and Commercial Driving Apprenticeship**
+##### Transport Operations and Commercial Driving Apprenticeship
 
 The Transport Operations and Commercial Driving Apprenticeship provides an academic qualification, practical training and work experience to apprentices looking to begin a career in the freight distribution and logistics sector. The apprenticeship, which is taught out of the Atlantic Technological University's Sligo campus, was developed by a consortium led by FTAI and featuring other key stakeholders such as SOLAS and the Higher Education Authority. This course is a direct response to the industry need for professionally trained drivers and is the first qualification on
 
 the national framework of qualifications (FETAC Level 6) linked with the profession of Commercial Driving. Launched in May 2022, it currently has 21 enrolled apprentices as part of its first intake and this number is expected to grow in future years.
 
-##### **Skillnet Ireland & CILT Mobility & Supply Chain Skillnet**
+##### Skillnet Ireland & CILT Mobility & Supply Chain Skillnet
 
 Skillnet Ireland is a business support agency of the Government of Ireland, responsible for advancing the competitiveness, productivity and innovation of Irish businesses through enterprise-led workforce development, facilitating increased participation in enterprise training and workforce learning in Ireland. Skillnet Ireland allocates funding to groups of businesses in the same industry sector (or region) which have similar training needs, so they can collaborate to deliver subsidised training for their teams. This funding is provided by the Department of Further and Higher Education, Research, Innovation and Science through the National Training Fund.
 
 One of these Business Networks is the CILT Mobility and Supply Chain Skillnet - a learning network for enterprises of all sizes within the transport, logistics and supply chain management sectors. Between 2020 and 2022, the CILT Mobility and Supply Chain Skillnet provided skills development opportunities and ongoing professional development to over 4,000 individuals from 953 FTDL companies. In addition to its regular training programmes, the CILT Skillnet also delivers the Clear Customs programme, which seeks to educate companies, including haulage operators, on the customs procedures that were put in place following the UK's departure from the European Union.
 
-#### **Information & Promotional Material re Careers, Education & Training in Logistics** **and Supply Chain**
+#### Information & Promotional Material re Careers, Education & Training in Logistics and Supply Chain
 
 In order to further promote careers in the Logistics and Supply Chain sector to students in second level education, the LSCSG has produced a careers brochure explaining what logistics and supply chain is, outlining the variety of roles on offer and highlighting the opportunities for career progression. The LSCSG has ongoing engagement with the Institute of Guidance Counsellors to encourage the use of these materials as part of career guidance programmes in secondary schools.
 
@@ -2444,7 +2436,7 @@ The LSCSG published a comprehensive 'Overview of Existing Education and Training
 
 *Pages 84–85*
 
-##### **Additional Driving Licence Exchange Agreements**
+##### Additional Driving Licence Exchange Agreements
 
 drive a truck or bus professionally in Ireland. The EU Regulation allows for recognition of Ukrainian CPCs, subject to the holder undergoing additional compulsory training. As of the end of 2022, the RSA is developing a compulsory training programme and legislation is being finalised to underpin this.
 
@@ -2456,7 +2448,7 @@ While discussions with Ukraine were put on hold following the outbreak of confli
 
 A person with C or D categories on their licence (trucks and buses) must have a driver CPC to
 
-##### **Logistics and Supply Chain Skills Week**
+##### Logistics and Supply Chain Skills Week
 
 The LSCSG is currently planning an inaugural Skills Week for the Logistics and Supply Chain sector, which is provisionally scheduled to take place from 27 March–1 April 2023. The Skills Week will feature numerous events across the country aimed at promoting careers in the sector and will include a national logistics recruitment event, as well as events organised in cooperation with stakeholders and representatives from Government, academia and industry. Events will be held both in person and online.
 
@@ -2470,7 +2462,7 @@ LSCSG
 
 *Pages 85–86*
 
-##### **Research Studies related to Logistics and Supply Chain**
+##### Research Studies related to Logistics and Supply Chain
 
 As one of the HGV Driver Shortage Recommendations, the LSCSG is currently looking to establish collaborative, funded and focused research workstreams, to provide input data that will help better understand and respond to the challenges facing the haulage industry.
 

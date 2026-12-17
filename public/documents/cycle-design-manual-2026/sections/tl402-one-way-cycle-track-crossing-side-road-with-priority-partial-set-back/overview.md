@@ -2,7 +2,7 @@
 
 ![](assets/p239-f01.webp)
 
-## **NOTES:**
+## NOTES:
 
 - 1. Crossing partially set back 1-5m from main road.
 - 2. Pedestrian and cyclist priority across side road achieved by implementing a continuous footpath and cycle track arrangement as shown or using a raised parallel zebra crossing (similar to layout TL 401 but with partial set back).
@@ -16,11 +16,11 @@
 - 10. Consider traffic calming measures to achieve slow motor vehicle speeds through junction.
 - 11. Ensure good visibility for all road users.
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
-## **KEY DIMENSIONS**
+## KEY DIMENSIONS
 
-## **KEY FEATURES**
+## KEY FEATURES
 
 - **a** 2m typically (refer to width calculator)
 - **b** 0.75m recommended (0.5m minimum)
@@ -29,11 +29,11 @@ Pole with Stop sign RUS 027 on side f1 **f1**
 
 Varies (RRM 002B shown) **A**
 
-RRM 023 RRM 001 **F** **G**
+RRM 023 RRM 001 **F G**
 
 RRM 036 RRM 004C RRM 006C
 
-RRM 017 **B** **C**
+RRM 017 **B C**
 
 ![](assets/p239-f02.webp)
 

@@ -4,7 +4,7 @@ Before you go out on the water, it is recommended that all recreational craft us
 
 Please note, however, that it is still the responsibility of your designated contact person ashore to report any
 
-concerns if your boat is overdue in returning from a voyage. **The Irish**  **Coast Guard will not initiate overdue**  **procedures based on Traffic Report**  **messages.**
+concerns if your boat is overdue in returning from a voyage. **The Irish Coast Guard will not initiate overdue procedures based on Traffic Report messages.**
 
 shore contact should raise an alarm from ashore if you fail to return as planned.
 
@@ -12,9 +12,9 @@ A TR can be created by VHF radio (Channel 16 or IRCG VHF working channels) or by
 
 In the event of an emergency, a TR will help rescue authorities know where to start looking and how many people are aboard your vessel. When you have completed your trip and have arrived at your destination, please remember to close the TR via VHF radio or phone to confirm that you have safely completed your voyage. Failing to close the TR will not initiate a search. Your
 
-- **+353 (0)1 662 0922 for MRCC**  **Dublin,**
-- **+353 (0)74 937 0103 for MRSC**  **Malin Head, or**
-- **+353 (0)66 947 6109 for MRSC**  **Valentia.**
+- **+353 (0)1 662 0922 for MRCC Dublin,**
+- **+353 (0)74 937 0103 for MRSC Malin Head, or**
+- **+353 (0)66 947 6109 for MRSC Valentia.**
 
 Information to create a TR should include the following:
 
@@ -36,7 +36,7 @@ knows what to do to raise the alarm if the need arises.
 
 It is most important to always ensure that a designated person ashore is aware of the intended voyage, departure and return times, and
 
-## **Shore-based Contact Person Template**
+## Shore-based Contact Person Template
 
 | Vessel name and description including Call Sign | Date |
 | --- | --- |

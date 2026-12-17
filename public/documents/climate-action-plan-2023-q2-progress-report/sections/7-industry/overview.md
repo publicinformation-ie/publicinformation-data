@@ -1,6 +1,6 @@
 # Industry
 
-## **7** **Industry**
+## 7 Industry
 
 Share of GHGs in Ireland in 2022 9.7%
 
@@ -61,13 +61,13 @@ Report on actions to decrease embodied carbon in construction
 
 \* Recalculated compared to the data provided in the Q1 2023 progress report.
 
-#### *High Impact Action Completed* *in Q2* *2023: Industry*
+### *High Impact Action Completed in Q2 2023: Industry*
 
 **Did You Know?** Decarbonised gases such as green hydrogen are a critical component for Ireland's energy transition. Hydrogen is envisioned to play an important role in decarbonising industrial processes, long duration storage of renewable energy, and as a transport fuel in hard-to-abate sectors such as heavy goods transport, maritime and aviation. CAP23 includes offshore wind targets of at least 5GW to be operational by 2030, with green hydrogen in production from surplus renewable electricity. 2GW of offshore wind is specifically targeted for green hydrogen production post-2030.
 
 **What's new?** The National Hydrogen Strategy was developed and submitted for government approval in Q2 2023. The Strategy covers the whole hydrogen value chain including production, transportation, storage, end uses, safety, markets, regulation, research, innovation and skills. The Strategy will provide clarity to the public and industry in respect of the long-term role that renewable hydrogen can play in our energy system out to 2050. It will also establish short-term actions that should be progressed to enable the industry to be established over the coming years.
 
-### *High Impact Action Completed* *in Q2* *2023: Industry*
+### *High Impact Action Completed in Q2 2023: Industry*
 
 **Did You Know?** While falling under the Electricity chapter, the support scheme for Small-Scale Generation aims to provide an easier route to market for community renewable energy projects, including for SMEs, farmers and industrial entities that may be seeking to electrify their manufacturing combustion processes. The scheme fills a gap in tariff-based supports between the smaller Micro-generation Support Scheme and the larger RESS auctions. Small-Scale Generation targets renewable electricity generation greater than 50kW, but smaller than typical commercial generators.
 

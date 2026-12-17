@@ -4,7 +4,7 @@ Developing the Strategy is achieved through the integration of spatial and econo
 
 ## Project Ireland 2040 - National Planning Framework and National Development Plan
 
-### **European Socio-Economic Policy**
+### European Socio-Economic Policy
 
 European spatial planning is closely interlinked with a number of trans-national, regional, economic and environmental policies and programmes. The European Union's cohesion policy is currently divided into 11 Thematic Objectives (TO) aimed at reducing disparities in the development of its territories and to contribute to the priorities of smart, sustainable and inclusive growth envisaged by the Strategy "Europe 2020". The European Regional Development Fund (ERDF) aims to strengthen economic and social cohesion in the European Union by correcting imbalances between its Regions. It is implemented at regional level through Regional Operational Programmes (ROPs) for the period 2014-2020.
 
@@ -37,7 +37,7 @@ The key elements of the growth strategy identified at the national level, which 
 
 ## Review of the National Spatial Strategy and the Regional Planning Guidelines
 
-### **Enterprise 2025**
+### Enterprise 2025
 
 The national vision is that the Country is best placed to succeed in business by delivering sustainable employment and higher standards of living for all. Policies re-assert an export-led growth strategy underpinned by talent and innovation. This national policy aims to deepen resilience in the enterprise base to support the creation of quality jobs throughout Ireland so that full employment is sustainable over the longer term.
 

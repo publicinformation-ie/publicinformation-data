@@ -45,10 +45,10 @@ Table 3 Delivery by Department on legacy actions due for reporting in Q2 & Q3 20
 | --- | --- | --- |
 | DCEE | 4 | 27 |
 | DAFM | 1 | 6 |
-| D/Transport | 2 | 101 |
+| D/Transport | 2 | 10<sup>1</sup> |
 | DHLGH | 2 | 5 |
 | DPER | 1 | 4 |
 | DETE | 0 | 2 |
 | TOTAL | 10 | 54 |
 
-1 Action JM/24/9 has been discontinued (see Annex for details) and will be removed from reporting from Q4 2025.
+<sup>1</sup> Action JM/24/9 has been discontinued (see Annex for details) and will be removed from reporting from Q4 2025.

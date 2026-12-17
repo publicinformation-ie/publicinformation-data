@@ -1,6 +1,6 @@
 # Converting Hard Shoulders
 
-## **R510,** **Limerick** **City and County** **Council**
+## R510, Limerick City and County Council
 
 ![](assets/p028-f01.webp)
 ![©Google Street View 2022](assets/p028-f02.webp)

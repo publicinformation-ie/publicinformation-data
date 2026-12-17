@@ -10,9 +10,9 @@ In 2019 we committed to ending the purchase of diesel-only buses for our subsidi
 
 The scope to electrify suburban rail services in the other cities is being considered in the context of their metropolitan area transport strategies. The Cork Metropolitan Area Transport Strategy envisages an electrified Cork suburban rail network and the Cork Area Commuter Rail Programme will support this future electrification. Phase one of the programme is being funded through the EU's Recovery and Resilience Facility and will address the existing rail bottleneck in the city centre, resignal the entire Mallow to Midleton/Cobh corridor and double-track a section of the corridor between Glounthaune and Midleton. Phase two of the programme will see the construction of additional stations and provision of additional fleet. Improvements are also planned for both Limerick and Galway commuter rail and the detailed delivery of those plans will be set out in their respective metropolitan area transport strategies, as to be published in the case of Limerick and revised in the case of Galway.
 
-In rail, our key focus is to expand electrification. Under the DART+ programme in the Greater Dublin Area (GDA)14, electric and batteryelectric fleet will be purchased to extend DART services to Drogheda in the north, Maynooth and M3 Parkway in the West, Hazelhatch in the Southwest, and to increase services to Greystones in the southeast. This will increase the length of the rail network with electrified services from 50km to 150 km by 2030.
+In rail, our key focus is to expand electrification. Under the DART+ programme in the Greater Dublin Area (GDA)<sup>14</sup>, electric and batteryelectric fleet will be purchased to extend DART services to Drogheda in the north, Maynooth and M3 Parkway in the West, Hazelhatch in the Southwest, and to increase services to Greystones in the southeast. This will increase the length of the rail network with electrified services from 50km to 150 km by 2030.
 
-14 The GDA covers the counties of Dublin, Kildare, Meath and Wicklow.
+<sup>14</sup> The GDA covers the counties of Dublin, Kildare, Meath and Wicklow.
 
 ![Figure 7: Timelines and approximate number of buses for the five cities](assets/p036-f01.webp)
 

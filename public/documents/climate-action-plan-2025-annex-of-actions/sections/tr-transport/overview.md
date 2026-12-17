@@ -10,7 +10,7 @@ Communications and Engagement
 
 Total Vehicle Kilometres, Fuel Usage, and Sustainable Transport Mode Share
 
-Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 Measure: Communications & Engagement
 
@@ -25,7 +25,7 @@ Theme:
 
 2025 KPI:
 
-Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 Communications and Engagement
 
@@ -47,7 +47,7 @@ Policy Pathways
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
-Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 ## **Measure:** Recalibrating Policy Pathways
 
@@ -65,7 +65,7 @@ Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainabl
 Sustainable Transport/
 Demand Management
 
-Measures: 0.7 Mt CO2eq.
+Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 **Measure:** Enhanced Governance & Accelerating Implementation
 
@@ -79,7 +79,7 @@ Measures: 0.7 Mt CO2eq.
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
-Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 **Measure:** Active Travel Infrastructure Programme
 
@@ -93,7 +93,7 @@ Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt 
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
-Measures: 0.7 Mt CO2eq.
+Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 Measure: Smart, Shared and Integrated Mobility
 
@@ -107,7 +107,7 @@ Measure: Smart, Shared and Integrated Mobility
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
-Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 **Measure:** Major Public Transport Infrastructure Programme
 
@@ -118,7 +118,7 @@ Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt 
 
 2025 KPI:
 
-2025 Abatement Potential: Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+2025 Abatement Potential: Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
@@ -138,7 +138,7 @@ Theme: Shift
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
-Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 **Measure:** Decarbonising Public Transport
 

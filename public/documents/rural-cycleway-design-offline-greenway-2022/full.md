@@ -23,7 +23,7 @@ Source: https://www.tii.ie/media/2lalnbms/dn-geo-03047-03.pdf
 
 *Pages 1–1*
 
-#### **Rural Cycleway Design** **(Offline & Greenway)**
+#### Rural Cycleway Design (Offline & Greenway)
 
 ## DN-GEO-03047
 
@@ -41,15 +41,15 @@ Source: https://www.tii.ie/media/2lalnbms/dn-geo-03047-03.pdf
 
 ![](assets/p001-f09.webp)
 
-#### **About TII**
+#### About TII
 
 Transport Infrastructure Ireland (TII) is responsible for managing and improving the country's national road and light rail networks.
 
-#### **About TII Publications**
+#### About TII Publications
 
 TII maintains an online suite of technical publications, which is managed through the TII Publications website. The contents of TII Publications is clearly split into 'Standards' and 'Technical' documentation. All documentation for implementation on TII schemes is collectively referred to as TII Publications (Standards), and all other documentation within the system is collectively referred to as TII Publications (Technical).
 
-#### **Document Attributes**
+#### Document Attributes
 
 Each document within TII Publications has a range of attributes associated with it, which allows for efficient access and retrieval of the document from the website. These attributes are also contained on the inside cover of each current document, for reference.
 
@@ -62,11 +62,11 @@ Each document within TII Publications has a range of attributes associated with 
 | Stream | Geometry (GEO) | Publication Date | August 2022 |
 | Document Number | 03047 | Historical Reference | NRA TD 300 |
 
-#### **TII Publications Website**
+#### TII Publications Website
 
 This document is part of the TII publications system all of which is available free of charge at http://www.tiipublications.ie. For more information on the TII Publications system or to access further TII Publications documentation, please refer to the TII Publications website.
 
-#### **TII Authorisation and Contact Details**
+#### TII Authorisation and Contact Details
 
 This document has been authorised by the Director of Professional Services, Transport Infrastructure Ireland. For any further guidance on the TII Publications system, please contact the following:
 
@@ -76,7 +76,7 @@ Telephone: +353 1 646 3600 Email: infoPUBS@tii.ie
 
 ![](assets/p003-f01.webp)
 
-#### **TII Publications**
+#### TII Publications
 
 **Activity:** Design (DN)
 
@@ -92,30 +92,21 @@ Telephone: +353 1 646 3600 Email: infoPUBS@tii.ie
 
 **Set:** Standards
 
-#### **Contents**
+#### Contents
 
 | Introduction 1 |  |
 | --- | --- |
-|  |  |
 | Nature and Form of Rural Cycleways (Offline & Greenway) | 14 |
 | Design Considerations |  |
 | Road / Cycleway Junctions & Crossings |  |
-|  |  |
-|  |  |
-|  |  |
 | Maintenance and Management |  |
-|  |  |
-|  |  |
 | Safety and Quality Audits |  |
-|  |  |
 | Qualitative Data Collection – Sample Data Fields |  |
-|  |  |
 | Pavement Construction Considerations82 |  |
-|  |  |
 | Cycleway Pavement Routine Maintenance |  |
 |  | Planning for Rural Cycleways (Offline & Greenway)9 19 44 Greenways Ancillary Infrastructure51 Pavement and Foundation Construction Details55 Rural Cycleway Monitoring & Evaluation60 68 References70 73 73 78 78 82 86 86 |
 
-#### **Updates to TII Publications** **resulting in changes to Rural Cycleway Design** **(Offline & Greenway)** **DN-GEO-03047**
+#### Updates to TII Publications resulting in changes to Rural Cycleway Design (Offline & Greenway) DN-GEO-03047
 
 **Date:** August 2022
 
@@ -134,7 +125,7 @@ This document supersedes DN-GEO-03047 published in October 2019 with the followi
   - e. Monitoring and evaluation; and
   - f. Quality auditing.
 
-#### **Contents Table**
+#### Contents Table
 
 | 1. | 1.1 | Introduction 1 Application 1 |  |
 | --- | --- | --- | --- |
@@ -209,21 +200,21 @@ This document supersedes DN-GEO-03047 published in October 2019 with the followi
 | 86 |  |
 | Cycleway Pavement Routine Maintenance 86 |  |
 
-#### **1.** **Introduction**
+#### 1. Introduction
 
-#### **1.1** **Application**
+##### 1.1 Application
 
 This Design Standard provides advice and requirements regarding the planning, design, and development of rural offline cycleways – including national and regional greenway infrastructure – which are funded through Transport Infrastructure Ireland (TII) and/or when TII is the Approving Authority, unless otherwise instructed by TII.
 
-#### **1.2** **General**
+##### 1.2 General
 
-The *TII* *Project Management Guidelines* (PE-PMG-02041) and associated *Project Manager's Manual*  *for Greenway Projects* (PE-PMG-02047) provide a framework for a phased approach to the management of the development and delivery of national and regional greenway projects from initiation through to delivery.
+The *TII Project Management Guidelines* (PE-PMG-02041) and associated *Project Manager's Manual for Greenway Projects* (PE-PMG-02047) provide a framework for a phased approach to the management of the development and delivery of national and regional greenway projects from initiation through to delivery.
 
 Rural offline cycleways and national and regional greenways necessarily integrate and interface with urban and rural transport infrastructure. Consequently, this standard requires interfacing and shall be read and applied in conjunction with complementary design documents including, but not limited to, the *National Cycle Manual*; the *Design Manual for Urban Roads and Streets*; Department of Transport Guidelines; and TII Publications (Standards and Technical).
 
 The Designer shall take account of design integration and interface requirements associated with the complementary design documents outlined above and within **Figure 1.1**.
 
-**Figure 1.1** **National** **Standards & Guidelines –** **Interfacing Requirements**
+**Figure 1.1 National Standards & Guidelines – Interfacing Requirements**
 
 The development of rural offline cycleways, including national and regional greenways, shall be plan and planning led, and the Designer needs to consider the level and extent of interventions to be provided for their particular location and context (e.g. demography, receiving environment, etc.).
 
@@ -231,7 +222,7 @@ Rural offline cycleways, including national and regional greenways, contribute a
 
 Rural offline cycleways, including national and regional greenways, can interact with areas of differing characteristics and contexts such as riversides, coastal, uplands, historical, and town and village transition zones and centres. This necessarily requires consideration to be afforded to determining design solutions appropriate to the environment.
 
-#### **1.3** **Scope**
+##### 1.3 Scope
 
 This standard applies to the development and delivery of new or improved rural offline cycleways, including national and regional greenways, which are funded through Transport Infrastructure Ireland (TII) and/or when TII is the Approving Authority, unless otherwise instructed by TII.
 
@@ -239,17 +230,17 @@ Where rural offline cycleways, including national and regional greenways, interf
 
 In relation to provision of cycle and pedestrian infrastructure adjacent to national road infrastructure:
 
-- Where the posted speed limit exceeds 60km/hr, the requirements of TII Publications (Standards and Technical) – including *DN-GEO-03031 –* *Rural Road Link Design*, *DN-GEO-03036 –* *Cross Sections and Headroom*, and *DN-GEO-03060* *–* *Geometric*  *Design of Junctions (priority junctions, direct accesses, roundabouts, grade*  *separated and compact grade separated junctions)* – shall apply.
-- Where the posted speed limit is 60 km/h or less, the requirements of *DN-GEO-**03084 -* *The Treatment of Transition Zones to Towns and Villages on National*  *Roads* – including the application of the *Design Manual for Urban Roads and*  *Streets* and *the National Cycle Manual* – apply, taking cognisance of the requirements of TII Publications with respect to national road works.
+- Where the posted speed limit exceeds 60km/hr, the requirements of TII Publications (Standards and Technical) – including *DN-GEO-03031 – Rural Road Link Design*, *DN-GEO-03036 – Cross Sections and Headroom*, and *DN-GEO-03060 – Geometric Design of Junctions (priority junctions, direct accesses, roundabouts, grade separated and compact grade separated junctions)* – shall apply.
+- Where the posted speed limit is 60 km/h or less, the requirements of *DN-GEO-03084 - The Treatment of Transition Zones to Towns and Villages on National Roads* – including the application of the *Design Manual for Urban Roads and Streets* and *the National Cycle Manual* – apply, taking cognisance of the requirements of TII Publications with respect to national road works.
 
-#### **1.4** **Definitions**
+##### 1.4 Definitions
 
-For definitions of general road elements referred to in this Standard, such as central reserve, grassed verge, hard shoulder, hard strip, etc., refer to *DN-GEO-03036 -* *Cross-sections and Headroom* and *DN-GEO-03031 -* *Road Link Design*. Particular definitions that apply to this standard are as follows:
+For definitions of general road elements referred to in this Standard, such as central reserve, grassed verge, hard shoulder, hard strip, etc., refer to *DN-GEO-03036 - Cross-sections and Headroom* and *DN-GEO-03031 - Road Link Design*. Particular definitions that apply to this standard are as follows:
 
-- a) **Active Travel:** Walking, wheeling, and cycling for all users for all trip purposes where walking, wheeling, and cycling mean:1
+- a) **Active Travel:** Walking, wheeling, and cycling for all users for all trip purposes where walking, wheeling, and cycling mean:<sup>1</sup>
   - i) **Walking and Wheeling**: Engaging in the typical act of walking plus jogging, using mobility aids (i.e., manual and electric wheelchairs as well as motorised mobility scooters), and using non-motorised scooters; and
 
-1 Walking and wheeling are of equal importance to cycling as they are much more commonly utilised modes; they form part of all trips, even those where the primary mode is the private vehicle or public transport.
+<sup>1</sup> Walking and wheeling are of equal importance to cycling as they are much more commonly utilised modes; they form part of all trips, even those where the primary mode is the private vehicle or public transport.
 
 - ii) **Cycling**: Cycling using any type of cycle, such as bicycles, electric cycles, adapted cycles, and cargo cycles. Cycles should, except for specific situations, be treated as 'vehicles', not as 'pedestrians'.
 - b) **People Walking, Wheeling, and Cycling:** Pedestrians and cyclists, and other users (e.g., people with luggage, with children and pushchairs, with disabilities).
@@ -275,12 +266,12 @@ For definitions of general road elements referred to in this Standard, such as c
 - j) **Express Road:** An Express Road is a legal category of road designed for motor traffic, which is accessible primarily from interchanges or controlled junctions and which:
   - i) Prohibits stopping and parking on the road pavement; and
   - ii) Does not cross at grade with any railway or tramway track.
-- k) **Code of Best Practice for National and Regional Greenways (Code of Practice)** **DoT, 2021:** The Code provides information on planning, designing, and constructing of Greenways. It includes an overview of the public consultation processes, constraints study, route selection and statutory processes. It also includes information on the use of State-owned lands and the acquisition of private lands for developing Greenways.
-- l) **'Five S' Criteria:** **Strategy for the Future Development of National and Regional**  **Greenways** The Five S criteria are outlined in the Government's Strategy for the Future Development of National and Regional Greenways. They are "Scenic, Sustainable, Substantially segregated & shared use, Offer lots to see and do and Strategic". Designers shall take cognisance of these criteria whilst undertaking project appraisal in line with TII Publications (Standards and Technical). However, these are not headline project appraisal criteria.
+- k) **Code of Best Practice for National and Regional Greenways (Code of Practice) DoT, 2021:** The Code provides information on planning, designing, and constructing of Greenways. It includes an overview of the public consultation processes, constraints study, route selection and statutory processes. It also includes information on the use of State-owned lands and the acquisition of private lands for developing Greenways.
+- l) **'Five S' Criteria: Strategy for the Future Development of National and Regional Greenways** The Five S criteria are outlined in the Government's Strategy for the Future Development of National and Regional Greenways. They are "Scenic, Sustainable, Substantially segregated & shared use, Offer lots to see and do and Strategic". Designers shall take cognisance of these criteria whilst undertaking project appraisal in line with TII Publications (Standards and Technical). However, these are not headline project appraisal criteria.
 - m) **Maintaining Organisation:** The organisation which will be responsible for the maintenance of the road or other after construction.
 - n) **Road Authority:** The authority responsible for the road construction or improvement scheme. For roads, the Road Authority is the Maintaining Organisation. Refer to GE-GEN-01005 which outlines who the Road Authority is for various projects.
 - o) **Rural Area**: an area outside of a built-up area which is generally controlled by speed limits greater than 60 km/h.
-- p) **Rural** **National Road:** A road, generally, outside of built-up areas with a speed limit of greater than 60km/h, including:
+- p) **Rural National Road:** A road, generally, outside of built-up areas with a speed limit of greater than 60km/h, including:
   - i) Single Carriageway roads.
   - ii) All-purpose Dual Carriageway roads; or
   - iii) Motorways.
@@ -289,51 +280,51 @@ For definitions of general road elements referred to in this Standard, such as c
 
 s) **Green Blue Infrastructure**: high quality natural and semi-natural areas with other environmental features, which is designed and managed to deliver a wide range of ecosystem services and protect biodiversity in both rural and urban settings. (European Union (2013): Building a Green Infrastructure for Europe.
 
-**Table 1.1** **Facility Cross Sections**
+**Table 1.1 Facility Cross Sections**
 
 ![](assets/p013-f01.webp)
 ![](assets/p013-f02.webp)
 
-###### **Footpath**
+###### Footpath
 
 A path, separated from the road / vehicular carriageway by a kerb, for use by pedestrians which does not form part of the road pavement.
 
 ![](assets/p013-f03.webp)
 ![](assets/p013-f04.webp)
 
-###### **Footway**
+###### Footway
 
 A path for use by pedestrians, separated from the road / vehicular carriageway by a verge, which does not form part of the road pavement.
 
 ![](assets/p013-f05.webp)
 ![](assets/p013-f06.webp)
 
-##### **Shared Active Travel** **Facility**
+##### Shared Active Travel Facility
 
 A cycleway, cycle track, or other that is provided for people walking, wheeling, and cycling.
 
 ![](assets/p014-f01.webp)
 ![](assets/p014-f02.webp)
 
-##### **Greenway**
+##### Greenway
 
 A cycleway, or other, that caters for people walking, wheeling and cycling in a mainly recreational environment.
 
 ![](assets/p014-f03.webp)
 ![](assets/p014-f04.webp)
 
-###### **Cycle Lane**
+###### Cycle Lane
 
 Part of the road pavement reserved for use by cycles. It is not a cycleway nor cycle track and therefore, generally not for the exclusive use of cycles (TII departure required).
 
-##### **Cycle Track**
+##### Cycle Track
 
 A part of the road cross section, separated from the road / vehicular carriageway by a verge, which is reserved for the use of cycles and from which all mechanically propelled vehicles, other than mechanically propelled wheelchairs and electric bikes, are prohibited from entering except for the purpose of maintenance and access.
 
 ![](assets/p014-f05.webp)
 ![](assets/p014-f06.webp)
 
-#### **1.5** **Departures from Standard**
+##### 1.5 Departures from Standard
 
 The requirements contained in this document represent the various criteria and levels of provision whose incorporation in the design would achieve a desirable level of performance in terms of safety, operability, economic impact, environmental integration, and sustainability return. Design parameters in excess of the requirements presented in this standard may, as appropriate, be considered by the Designer particularly where - by doing so - the project's development is enhanced serving to meet the requirements of cyclists, walkers, and other users.
 
@@ -341,25 +332,25 @@ With due care and regard, designs can be developed which meet the requirements o
 
 See GE-GEN-01005 - Departures from Standards for information, guidance, and requirements on Relaxations and Departures.
 
-#### **1.6** **Note**
+##### 1.6 Note
 
 Please note that all drawings and images in this standard are diagrammatic only. For example, no reliance should be placed upon them for road marking layouts for which reference should be made to the Traffic Signs Manual.
 
-#### **2.** **Planning for Rural Cycleways (Offline &** **Greenway)**
+#### 2. Planning for Rural Cycleways (Offline & Greenway)
 
 ![](assets/p016-f01.webp)
 ![](assets/p016-f02.webp)
 ![](assets/p016-f03.webp)
 
-#### **2.1** **Scope and Objectives**
+##### 2.1 Scope and Objectives
 
 Appropriate planning and design considerations need to be embedded in all stages of a rural offline cycleway project development from inception through to construction and operation. This is necessary to create environments where walking, wheeling, and cycling are feasible and attractive options facilitating a shift in the Irish population's mindset towards more sustainable transport modes. Moreover, appropriate planning and design considerations enable rural offline cycleways, including national and regional greenway infrastructure, to act as economic drivers in local areas – including enhancing tourism potential and the efficient movement of people and goods.
 
-#### **2.2** **National Transport Policy**
+##### 2.2 National Transport Policy
 
 The Department of Transport's *National Investment Framework for Transport in Ireland* provides the strategic framework for future investment decision making in land transport by communicating modal hierarchies and intervention hierarchies (maintain, optimise, improve, new).
 
-The Department of Transport's *National Sustainable Mobility Policy* sets out a strategic framework to 2030 for active travel (walking and cycling) and public transport journeys to help Ireland meet its climate obligations by centring upon safe, sustainable, green, and integrated mobility. The *Climate*  *Action Plan 2021* also details ambitious decisive actions to reduce greenhouse gas emissions and to create a greener economy.
+The Department of Transport's *National Sustainable Mobility Policy* sets out a strategic framework to 2030 for active travel (walking and cycling) and public transport journeys to help Ireland meet its climate obligations by centring upon safe, sustainable, green, and integrated mobility. The *Climate Action Plan 2021* also details ambitious decisive actions to reduce greenhouse gas emissions and to create a greener economy.
 
 Ireland's transport policy is centred around the efficient movement of people and goods and ensuring increased accessibility for all users of the transport network. A strong transport system enhances competitiveness, sustains economic progress, promotes balanced regional development, and contributes to social cohesion. This transport system should be inclusive of people walking, wheeling, and cycling and should place such users at the top of the hierarchy of road users as outlined within the aforementioned Irish Department of Transport publications.
 
@@ -367,9 +358,9 @@ The *'avoid-shift-improve'* approach will be central to transport and mobility i
 
 Necessarily, to encourage more sustainable travel patterns and safer road networks, the Designer must place people walking, wheeling, and cycling at the apex of consideration as part of transport and mobility infrastructure planning.
 
-#### **2.3** **Strategy for the Future Development of National and Regional** **Greenways**
+##### 2.3 Strategy for the Future Development of National and Regional Greenways
 
-The Department of Transport published the *Strategy for the Future Development of National and*  *Regional Greenways* in 2018. The objective of this strategy is to assist in the strategic development of nationally and regionally significant greenways in appropriate locations constructed to an appropriate standard to deliver a quality experience for all greenways users.
+The Department of Transport published the *Strategy for the Future Development of National and Regional Greenways* in 2018. The objective of this strategy is to assist in the strategic development of nationally and regionally significant greenways in appropriate locations constructed to an appropriate standard to deliver a quality experience for all greenways users.
 
 The delivery of 'a quality experience' of an appropriate standard should not be confused with the delivery of 'a standardised experience'. National and regional greenways should ultimately reflect the diversity of landscapes and places in which each project is uniquely set.
 
@@ -377,37 +368,37 @@ National and regional greenways funded under this strategy are required to be Sc
 
 ![Strategy for the Future Development of National and Regional Greenways, 2018.](assets/p017-f01.webp)
 
-#### **2.4** **Code of Best Practice –** **National and Regional Greenways**
+##### 2.4 Code of Best Practice – National and Regional Greenways
 
-Transport Infrastructure Ireland (TII), in combination with partner and stakeholder organisations, published the *Code of Best Practice –* *National and Regional Greenways* in 2021. This code applies to the delivery of national and regional greenways. The code acknowledges the important role of farmers / landowners in the development process and outlines the procedures to ensure that they are treated fairly and equitably.
+Transport Infrastructure Ireland (TII), in combination with partner and stakeholder organisations, published the *Code of Best Practice – National and Regional Greenways* in 2021. This code applies to the delivery of national and regional greenways. The code acknowledges the important role of farmers / landowners in the development process and outlines the procedures to ensure that they are treated fairly and equitably.
 
 The code provides information on the planning, designing, and constructing of national and regional greenways. It includes an overview of the public consultation processes, constraints study, route selection and statutory processes. It also includes information on - and objective to maximise - the use of State-owned lands and the acquisition of private lands for developing national and regional greenways.
 
-#### **2.5** **Project Appraisal**
+##### 2.5 Project Appraisal
 
 Transport Infrastructure Ireland's Project Appraisal Guidelines (PAG) incorporate the requirements of project appraisal which are set out in the Public Spending Code and transport sectoral specific guidelines.
 
-Rural offline cycleways, including national and regional greenways, shall undergo project appraisal in line with TII PAG *Unit 13.0 -* *Appraisal of Active Modes* and the broader suite of TII Project Appraisal Guidelines including, but not limited to, *PAG Unit 4.0 –* *Consideration of Alternatives and Options*.
+Rural offline cycleways, including national and regional greenways, shall undergo project appraisal in line with TII PAG *Unit 13.0 - Appraisal of Active Modes* and the broader suite of TII Project Appraisal Guidelines including, but not limited to, *PAG Unit 4.0 – Consideration of Alternatives and Options*.
 
-In relation to national and regional greenways, Designers shall take cognisance of the 'Five S' criteria outlined in the Government's *Strategy for the Future Development of National and Regional*  *Greenways* whilst undertaking project appraisal in line with TII Publications (Standards and Technical). However, the 'Five S' criteria are not headline project appraisal criteria (i.e. national and regional greenway options are developed in line with the Five S criteria, and appraised in line with TII Project Appraisal Guidelines).
+In relation to national and regional greenways, Designers shall take cognisance of the 'Five S' criteria outlined in the Government's *Strategy for the Future Development of National and Regional Greenways* whilst undertaking project appraisal in line with TII Publications (Standards and Technical). However, the 'Five S' criteria are not headline project appraisal criteria (i.e. national and regional greenway options are developed in line with the Five S criteria, and appraised in line with TII Project Appraisal Guidelines).
 
-#### **2.6** **Public Transport Integration**
+##### 2.6 Public Transport Integration
 
 Providing coherent and connected cycle infrastructure and interventions to service public transport plays a vital role in the attractiveness of both modes. Connectivity to public transport and associated ancillary infrastructure such as safe and secure cycle parking is important, as it may serve to encourage and enable people to travel further distances to get to where they need to go without depending on private cars.
 
 The integration of rural cycleways, including national and regional greenway infrastructure, to cater for linkages to and from public transport should be considered during their development, including integration with the National Transport Authority's (NTA) bus and rail transport plans.
 
-#### **2.7** **Park and Cycle**
+##### 2.7 Park and Cycle
 
 High density cycle parking may be appropriate at trailheads which connect with public transport interchanges or at particular locations along a route.
 
 Existing parking at major trailheads may be examined for suitability in terms of capacity and infrastructure – such as pavement, lighting, etc. The option to use existing car parking for cycleway parking such as existing parking in Park and Ride sites, edge of town employment areas, and tourist attraction parking may be considered.
 
-#### **2.8** **Villages, Town, and Cities Integration**
+##### 2.8 Villages, Town, and Cities Integration
 
 Many trip attractors and generators are located in urban centres (i.e. villages, towns, and cities) with many journeys to/from/within these areas. The provision of connectivity from such centres to rural offline cycleways, including national and regional greenway infrastructure, to cater for journeys in, to, and from villages, towns, and cities for multivarious purposes via connecting and integrating with urban transport plans (NTA, local authority) should be considered during the development of the project. In particular, such opportunity should be considered during the preparation of relevant land use and transport plans for these settlements and within the context of statutory development plans for the areas concerned.
 
-#### **2.9** **Everyday Journeys**
+##### 2.9 Everyday Journeys
 
 Rural cycle infrastructure can aid in servicing everyday journeys to and from trip attractors / generators including, but not limited to:
 
@@ -422,7 +413,7 @@ Rural cycle infrastructure can aid in servicing everyday journeys to and from tr
 - Public areas/parks;
 - Residential areas.
 
-#### **2.10** **Rural Cycleway (Offline & Greenway) Development Principles**
+##### 2.10 Rural Cycleway (Offline & Greenway) Development Principles
 
 In order to develop design standards for rural offline cycling facilities promoting design which can accommodate all users as an amenity for physical activity and daily activities and contribute to health and wellbeing, there are a number of core and commonly recognised design principles that need to be implemented. The principles include: Coherence, Convenience, Directness, Safety, Comfort, Attractiveness and Access. Necessarily, each rural offline cycleway design should be site-specific, and features should reflect local uses, needs, and culture.
 
@@ -440,16 +431,16 @@ In order to develop design standards for rural offline cycling facilities promot
 
 *Access:* Cycling routes should link trip origins and key destinations along convenient and comfortable routes. Cycling routes should be accessible to all types of cycles, including those with panniers and trailers as well as trikes and recumbents. They should be designed so that anybody who may want to cycle on the network can do so safely and comfortably taking cognisance of the context and location. The cycle route may be provided into and through areas normally inaccessible to motor vehicles, such as parks and other motorised vehicle restricted areas, if possible.
 
-#### **3.** **Nature and Form of Rural Cycleways (Offline &** **Greenway)**
+#### 3. Nature and Form of Rural Cycleways (Offline & Greenway)
 
 ![Waterford Greenway](assets/p021-f01.webp)
 
-#### **3.1** **General**
+##### 3.1 General
 
 The development of rural offline cycleways, including national and regional greenway infrastructure, may comprise a mixture of new infrastructure - greenfield or brownfield; existing infrastructure – requiring upgrading or enhancement; and existing local or undesignated road infrastructure (requiring departure approval) which may require measures to make the route more suitable for inexperienced cyclists. Consequently, rural offline cycleways may be made up of any, or all, of the following:
 
 - a) Cycleways, as outlined herein;
-- b) Utilisation of existing infrastructure 2 :
+- b) Utilisation of existing infrastructure <sup>2</sup> :
   - i) Existing cycle facilities;
   - ii) Existing road including unclassified roads infrastructure (which may require measures to make the route more suitable for inexperienced cyclists);
   - iii) Service roads, maintenance tracks, etc;
@@ -459,9 +450,9 @@ As highlighted, rural offline cycleways and national and regional greenways nece
 
 Moreover, when determining appropriate facilities, it is necessary to provide continuity with respect to level of provision. That is, for example, an offline shared facility cannot terminate via abrupt transition to a footway or to an existing road. Regard shall be had to providing coherence and connectivity for cycleway users at interaction points.
 
-2 Where existing infrastructure is part of a National Road Corridor, such infrastructure shall be designed in accordance with the TII geometry suite of publications as outlined within Section 1 herein.
+<sup>2</sup> Where existing infrastructure is part of a National Road Corridor, such infrastructure shall be designed in accordance with the TII geometry suite of publications as outlined within Section 1 herein.
 
-#### **3.2** **Utilising Existing** **Infrastructure**
+##### 3.2 Utilising Existing Infrastructure
 
 A range of existing infrastructure – be it abandoned, disused, redundant, or serving alternate functions at present – may be suitable for use as a rural offline cycleway subject to evaluation, enhancement, and engagement with landowners and stakeholders. Additionally, as required, it is necessary to consider legislative and heritage requirements (e.g. protected structure status, seeking Ministerial consents under National Monuments Act, etc). Such infrastructure includes, but is not limited to:
 
@@ -551,12 +542,12 @@ Moreover, design criteria shall be in accordance with the requirements of this s
 
 As noted, a quality audit report shall be prepared at the required intervals outlined summarising the issues raised. Items should be presented as a series of recommendations and considerations.
 
-#### **A5.1** **Cycleways Sample Questions**
+#### A5.1 Cycleways Sample Questions
 
 - 1. Are cycleway facilities appropriate to the operating environment, taking cognisance of intended users (for example, consistent level of provision across entire route – connected, safe, coherent, accessible)?
 - 2. Does the cycleway terminate at an appropriate location and in an appropriate manner?
 
-8 Design Manual for Urban Roads and Streets, Advice Note 4 – Quality Audits, Available at < f378bf\_18a49f74995940cfa97f2dc95226b7a8.pdf (dmurs.ie)>
+<sup>8</sup> Design Manual for Urban Roads and Streets, Advice Note 4 – Quality Audits, Available at < f378bf\_18a49f74995940cfa97f2dc95226b7a8.pdf (dmurs.ie)>
 
 - 3. Are the cycleway design, layout, and operating conditions clear to users so as to mitigate unintended conflicts and maximise the safety of intended users?
 - 4. Does the cycleway include segregation, between pedestrians and cyclists, at requisite locations / operating conditions?
@@ -572,14 +563,14 @@ As noted, a quality audit report shall be prepared at the required intervals out
 - 14. Is access control appropriate and proportionate?
 - 15. Is the overall route implementation consistent in terms of layout, legibility, interpretability, level of infrastructure provision (including width, junction layouts, regulatory signage layouts, road marking layouts, ancillary infrastructure, and so on)?
 
-#### **A5.2** **Walking Sample Questions**
+#### A5.2 Walking Sample Questions
 
 - 16. Does the cycleway adequately cater for the safe passage of existing pedestrian users after completion of the project by reinstating existing facilities or providing alternative new facilities?
 - 17. Is cycleway of adequate width to cater for the expected pedestrian numbers?
 - 18. Is the cycleway direct to points of interest without unnecessary diversions, loops etc?
 - 19. Are any areas of shared use suitably signed by way of change in environment from segregated routes to shared facilities (surface colour, texture, signage, furniture etc.)?
 
-#### **A5.3** **Accessibility Sample Questions**
+#### A5.3 Accessibility Sample Questions
 
 - 20. Is the cycleway clear of obstructions that would impede wheelchair users or be a trip hazard to sight impaired users?
 - 21. Are all surface water gullies / slot drains outside of the desire line or less than 13mm wide and set at right angles to the line of traffic?
@@ -602,7 +593,7 @@ As noted, a quality audit report shall be prepared at the required intervals out
 
 Qualitative Data Collection – Sample Data Fields
 
-#### **Appendix B: Qualitative Data Collection –** **Sample Data** **Fields** **(intercept survey –** **sample)**
+#### Appendix B: Qualitative Data Collection – Sample Data Fields (intercept survey – sample)
 
 Qualitative data collections are often undertaken to help agencies better understand the different types of users and their trip purpose. The format and scope of the qualitative surveys should be formulated by the Designer based on the specific project needs, objectives and targeted outcomes. As such, the information presented herein is for sample purposes only and further modification may be required.
 
@@ -674,7 +665,7 @@ As highlighted in the body of the document, a successful monitoring and evaluati
 
 Pavement Construction Considerations
 
-#### **Appendix C: Pavement Construction Considerations**
+#### Appendix C: Pavement Construction Considerations
 
 The majority of the requirements and guidance with respect to pavement material production and layer construction is provided in the relevant TII Publication Specification for Road Works document as listed in Section 7.3.1. Additional, cycleway specific considerations are provided in this Appendix.
 
@@ -727,7 +718,7 @@ Where a surface dressing is selected as the pavement surfacing a surface dressin
 
 Cycleway Pavement Routine Maintenance
 
-#### **Appendix D: Cycleway Pavement Routine Maintenance**
+#### Appendix D: Cycleway Pavement Routine Maintenance
 
 Both routine and periodic maintenance activities are important considerations in the management of the cycleway pavement asset and ensuring the long-term durability and achievement of the expected life of the asset.
 
@@ -796,7 +787,7 @@ The provision of cycleways along river navigation schemes may present for consid
 
 Whilst limited to the urban environment, Designers may have regard and reference to Inland Fisheries Ireland's guidance *Planning for Watercourses in the Urban Environment*. It must be reiterated that suitably qualified environmental experts shall be engaged when undertaking Design adjacent watercourses.
 
-Additionally, Designers shall refer to the requirements and guidelines available within TII's environmental and construction guidelines, including *Guidelines for the Crossing of Watercourses*  *During the Construction of National Road Schemes**3* .
+Additionally, Designers shall refer to the requirements and guidelines available within TII's environmental and construction guidelines, including *Guidelines for the Crossing of Watercourses During the Construction of National Road Schemes<sup>3</sup>* .
 
 ## Forest Roads, Bord Na Móna Infrastructure
 
@@ -826,31 +817,31 @@ The provision of cycleways as part of, or complementary to, flood relief schemes
 
 There may be opportunities during the design of a rural offline cycleway, including national and regional greenways, to utilise historic structures (e.g. bridges, viaducts and indeed archaeological and heritage sites). In such instances the Designer shall engage with the requisite authorities as early as possible in the process. For sites in state care the National Monuments Service and the Office of Public Works shall be contacted. For sites listed on the Record of Monuments and Places and the Sites and Monuments Record, the National Monuments Service shall be contacted. For bridges and other infrastructure included on the Record of Protected Structures, the local authority shall be engaged. Such sites and places may also provide interesting waypoints or indeed destinations.
 
-#### **3.3** **Rural Cycleways adjacent to National Road Infrastructure**
+##### 3.3 Rural Cycleways adjacent to National Road Infrastructure
 
 Rural cycleways, including national and regional greenway infrastructure, may interact with national road infrastructure in both rural areas (outside of a built-up area which is generally controlled by speed limits greater than 60km/h) and transition zones (generally element of national road within a 50 to 60km/h posted speed limit zone).
 
 The permissible form of cycle provisions are outlined in **Table 3.1** below.
 
-3 Available at https://www.tii.ie/technical-services/environment/.
+<sup>3</sup> Available at https://www.tii.ie/technical-services/environment/.
 
-**Table 3.1** **Minimum Provision for New Active Travel Infrastructure on Rural National Roads**
+**Table 3.1 Minimum Provision for New Active Travel Infrastructure on Rural National Roads**
 
 | Speed Limit (kph) | Motor Traffic Flow (AADT Average Annual Daily Traffic) | Active travel infrastructure on rural national roads |
 | --- | --- | --- |
 | 60 and over | All flows | Cycleway, greenway, shared use active travel facility, cycle track, Footway (refer Section 1 for definitions). |
 | 50 - 60 (transition zone areas) | All flows | Above plus requirements of DN-GEO-03084 – The Treatment of Transition Zones to Towns and Villages on National Roads. |
 
-*In interpreting* *Table 3.1**, the following shall also be noted.*
+*In interpreting Table 3.1, the following shall also be noted.*
 
 ###### *Notes:*
 
-- *1.* *Motorway or Express Road offline facilities* *shall be located outside lands adjoining the Motorway or Express Road in order to*  *prevent direct access to the Motorway or Express Road as required under the Roads Act, 1993.*
-- *2.* *Where adjacent facilities are not provided, provision may be remote from the road on a suitable new route in accordance with*  *the requirement of TII DN-GEO-03036, within the maintenance strip or verge* *of the road, or using a suitable existing alternative*  *route (the* *latter requires a departure from TII standards).*
-- *3.* *The* *utilisation of cycle lanes is limited to where they already exist, new cycle lane provision requires TII departure approval.*
-- *4.* *Appropriate horizontal separation* *from the edge of the running lane of National Roads in a rural context* *is required per* *Table*  *3.2* *below.*
+- *1. Motorway or Express Road offline facilities shall be located outside lands adjoining the Motorway or Express Road in order to prevent direct access to the Motorway or Express Road as required under the Roads Act, 1993.*
+- *2. Where adjacent facilities are not provided, provision may be remote from the road on a suitable new route in accordance with the requirement of TII DN-GEO-03036, within the maintenance strip or verge of the road, or using a suitable existing alternative route (the latter requires a departure from TII standards).*
+- *3. The utilisation of cycle lanes is limited to where they already exist, new cycle lane provision requires TII departure approval.*
+- *4. Appropriate horizontal separation from the edge of the running lane of National Roads in a rural context is required per Table 3.2 below.*
 
-**Table 3.2** **Minimum Horizontal Separation (Rural National Road Infrastructure)**
+**Table 3.2 Minimum Horizontal Separation (Rural National Road Infrastructure)**
 
 | Speed Limit (kph) | Desirable Minimum Horizontal Separation - Rural (m) |
 | --- | --- |
@@ -863,11 +854,11 @@ The permissible form of cycle provisions are outlined in **Table 3.1** below.
 
 ##### *Notes:*
 
-- *1.* *Utilisation of horizontal separation distances below the desirable minimum values are* *a departure from standard.*
-- *2.* *Horizontal separation* *may* *be planted to mitigate against noise, pollution and visual impact taking cognisance of the* *All-Ireland* *Pollinator Plan* *and maintenance considerations.*
-- *3.* *Horizontal separation may include screening fencing* *subject to geometric considerations (stopping sight distance), safety*  *barrier considerations (passive safety), and environmental or other considerations.*
+- *1. Utilisation of horizontal separation distances below the desirable minimum values are a departure from standard.*
+- *2. Horizontal separation may be planted to mitigate against noise, pollution and visual impact taking cognisance of the All-Ireland Pollinator Plan and maintenance considerations.*
+- *3. Horizontal separation may include screening fencing subject to geometric considerations (stopping sight distance), safety barrier considerations (passive safety), and environmental or other considerations.*
 
-#### **3.4** **Existing Local and Unclassified Road Infrastructure**
+##### 3.4 Existing Local and Unclassified Road Infrastructure
 
 In rural locations it may be necessary to use existing local or undesignated road infrastructure as part of the rural offline cycleway, including national and regional greenways. This may present in two principal guises; firstly, utilisation as part of the mainline cycleway (including national and regional greenway) corridor and secondly, utilisation to provide connectivity from the mainline cycleway corridor to the surrounding environs (e.g. link routes).
 
@@ -888,13 +879,13 @@ The Designer, when evaluating as to whether existing local or undesignated road 
 - Apt supporting interventions and infrastructure, such as lighting
 - Regard and reference shall be had to the Traffic Management Guidelines (https://assets.gov.ie/30277/e3faaeaef9f74832947150bd6de1fae2.pdf)
 
-#### **4.** **Design Considerations**
+#### 4. Design Considerations
 
 This chapter outlines the design criteria to be used when designing new or improved rural offline cycleways, including national and regional greenway infrastructure.
 
 Rural offline cycleways, including national and regional greenway infrastructure, do not exist in isolation and indeed many are – or will be - located in areas of high landscape value and sensitivity, culturally historic areas, etc. Design of rural offline cycleways should necessarily take account of local context, which will present opportunities for enhancing design, operation, and ultimately user experience.
 
-#### **4.1** **Segregation of Walking & Wheeling from Cycling**
+##### 4.1 Segregation of Walking & Wheeling from Cycling
 
 Shared use infrastructure will be provided as the default when rural offline cycleway need is identified - in particular where the volumes of pedestrians will be low (less than 100 people per hour per metre width of unsegregated shared facility) and/or where spatial constraints constrain provision.
 
@@ -908,9 +899,9 @@ The density of pedestrians (users/hr/m) metric is based on the CROW Design Manua
 | 101 – 199 | Segregation may be considered |
 | > 200 | Segregation should be considered |
 
-**Table 4.1** **Pedestrian flow density**
+**Table 4.1 Pedestrian flow density**
 
-\*Based on CROW, Design Manual for Bicycle Traffic, 2016.
+<sup>\*</sup>Based on CROW, Design Manual for Bicycle Traffic, 2016.
 
 Where separation of pedestrian and cyclist flows is deemed necessary and appropriate, a minimum level of separation should be provided through one of the following means:
 
@@ -920,7 +911,7 @@ Where separation of pedestrian and cyclist flows is deemed necessary and appropr
 
 Interaction of pedestrian and cyclist flows should be considered on links and at crossings. Where a route for pedestrians must cross a route for cycles, this crossing should be examined carefully to ensure that interfacing is safe for all users. Relating to the latter, it is necessary to reference and afford regard to the requirements of the National Cycle Manual.
 
-#### **4.2** **Safety and Quality Audits**
+##### 4.2 Safety and Quality Audits
 
 Delivery of projects that are suitable and safe is critical and it is important that safety audits and quality audits are undertaken to demonstrate that appropriate consideration has been given to all the relevant aspects of the design.
 
@@ -950,7 +941,7 @@ Depending on the nature of the project, focus areas for the quality audit of rur
 
 In relation to rural offline cycleways, quality audits shall be undertaken at the Stage 1, Stage 2, and Stage 3 road safety audit points. A quality audit report shall be prepared at these intervals summarising the issues raised. Items should be presented as a series of recommendations and considerations. Refer to **Appendix A** for quality audit requirements.
 
-#### **4.3** **Inclusive Design** **/** **Safety and Security**
+#### 4.3 Inclusive Design / Safety and Security
 
 ![](assets/p027-f01.webp)
 ![](assets/p027-f02.webp)
@@ -959,21 +950,21 @@ Safety and the perception of safety are shaped by the design (hard and soft desi
 
 Lighting and high visibility at crossings, terminations, and transition zones indirectly improves safety and the perception of safety. Judicious use of wayfinding and directional signage also serve to improve safety on cycleways. The perceived safety of users, however, extends beyond design and operation measures such as the inclusion of the foregoing or CCTV or other in an area, it is cumulatively about how a space feels to users in the context of design, sense of place, community, and passive surveillance. These, allied with design - although not an exhaustive list - are important to delivering inclusive design.
 
-Consideration is required during the development of rural cycleways to maximise safety and the perception of safety. In this regard, reference and regard may be had to the following recent TII documentation when developing rural offline cycleways, including national and regional greenways. These are *TII's Travelling in a Woman's Shoes* publication and *TII Publication GE-GEN-01007*  *Applying a Gender Lens to TII Public Transport Projects*. The latter contains design guidance that supports the implementation of a design that accommodates the needs of people with respect to enhancing personal security, better understanding of their travel needs (particularly, those who are responsible for care giving duties), and the inclusion of public life into the design.
+Consideration is required during the development of rural cycleways to maximise safety and the perception of safety. In this regard, reference and regard may be had to the following recent TII documentation when developing rural offline cycleways, including national and regional greenways. These are *TII's Travelling in a Woman's Shoes* publication and *TII Publication GE-GEN-01007 Applying a Gender Lens to TII Public Transport Projects*. The latter contains design guidance that supports the implementation of a design that accommodates the needs of people with respect to enhancing personal security, better understanding of their travel needs (particularly, those who are responsible for care giving duties), and the inclusion of public life into the design.
 
-#### **4.4** **Rural Cycleway (Offline & Greenway) Layout Design** **Requirements**
+#### 4.4 Rural Cycleway (Offline & Greenway) Layout Design Requirements
 
 As noted, this standard shall be read and applied in conjunction with complementary design documents – both external and internal to TII Publications (Standards and Technical).
 
-In relation to TII Publications (Standards and Technical), the Designer shall take account of integration and interface requirements associated with, including but not limited to, the documents outlined within **Figure 4.1**. Necessarily, these standards and guidelines shall be read and applied in conjunction with this standard (DN-GEO-03047) and the outline list of standards and guidelines outlined within **Figure**  **1.1** (for further guidelines, including environmental guidelines, refer to https://www.tiipublications.ie/ and https://www.tii.ie/technical-services/environment/).
+In relation to TII Publications (Standards and Technical), the Designer shall take account of integration and interface requirements associated with, including but not limited to, the documents outlined within **Figure 4.1**. Necessarily, these standards and guidelines shall be read and applied in conjunction with this standard (DN-GEO-03047) and the outline list of standards and guidelines outlined within **Figure 1.1** (for further guidelines, including environmental guidelines, refer to https://www.tiipublications.ie/ and https://www.tii.ie/technical-services/environment/).
 
-**Figure 4.1** **TII Publications (Standards & Guidelines)**
+**Figure 4.1 TII Publications (Standards & Guidelines)**
 
-#### **4.5** **Rural Cycleway (Offline & Greenway) Design Criteria**
+#### 4.5 Rural Cycleway (Offline & Greenway) Design Criteria
 
 This section provides design criteria for rural offline cycleways, including national and regional greenway infrastructure. **Table 4.2** tabulates key requirements with this expanded upon in the following subsections.
 
-**Table 4.2** **Rural Cycleway (Offline and Greenway) Design Requirements**
+**Table 4.2 Rural Cycleway (Offline and Greenway) Design Requirements**
 
 | Design Heading | Parameter | Requirement | Standard / Section Reference |
 | --- | --- | --- | --- |
@@ -1008,9 +999,6 @@ This section provides design criteria for rural offline cycleways, including nat
 | Junction Visibility | 'X' – Distance Desirable Min. | 4.0m | DN-GEO-03031 DN-GEO-03060 Refer to Table 4.12 of this document |
 | X' – Distance One Step Below Desirable Min. | 2.0m |  |
 | 'Y' – Distance. | Varies | DN-GEO-03031 DN-GEO-03060 |
-
-| Design Heading | Parameter | Requirement | Standard / Section Reference |
-| --- | --- | --- | --- |
 |  |  |  | Refer to Table 4.13 of this document |
 |  |  |  | Refer to Table 4.14 of this document |
 | Overbridge / Underbridge Requirements | Refer Section 4.5.5, Section 4.5.6, and Section 5.5.3. | |
@@ -1035,27 +1023,27 @@ Design speed requirements are provided below:
 
 *Pages 32–34*
 
-#### **4.5.2.1** **Dynamic Sight Distance (DSD)**
+#### 4.5.2.1 Dynamic Sight Distance (DSD)
 
 Desirable minimum values for Dynamic Sight Distance are shown in **Table 4.3** below. DSD is the advance distance a cyclist requires to see ahead, to make the task of riding feel safe and comfortable and to pass slower cyclists and pedestrians safely. The distances specified below are those covered by the cyclist in approximately eight seconds when travelling at the speeds shown.
 
 ![Figure 4.2 Dynamic Sight Distance Envelope](assets/p033-f01.webp)
 
-**Table 4.3** **Dynamic Sight Distance**
+**Table 4.3 Dynamic Sight Distance**
 
 |  | 10 km/h | 30 km/h | 50 km/h |
 | --- | --- | --- | --- |
 | DSD | 15 m | 65 m | 110 m |
 
-#### **4.5.2.2** **Stopping Sight Distance (SSD)**
+#### 4.5.2.2 Stopping Sight Distance (SSD)
 
-SSD is the distance required to perceive, react and stop safely in adverse conditions (i.e. the distance covered in the perception/ reaction time (two seconds) plus the actual braking distance (deceleration rate of 0.15g)). *Minimum SSDs should be increased by 50% on unbound* *surface tracks.* SSD shall be achieved in line with **Table 4.4**. Designers should ensure that an object at the minimum SSD is visible from a range of cyclist eye heights. SSD should be measured from a point 0.6m inside the edge of the cycle facility paving.
+SSD is the distance required to perceive, react and stop safely in adverse conditions (i.e. the distance covered in the perception/ reaction time (two seconds) plus the actual braking distance (deceleration rate of 0.15g)). *Minimum SSDs should be increased by 50% on unbound surface tracks.* SSD shall be achieved in line with **Table 4.4**. Designers should ensure that an object at the minimum SSD is visible from a range of cyclist eye heights. SSD should be measured from a point 0.6m inside the edge of the cycle facility paving.
 
 ![Figure 4.3 Stopping Sight Distance Envelope](assets/p033-f02.webp)
 
 Desirable minimum values for Stopping Sight Distance are shown in **Table 4.4** below.
 
-**Table 4.4** **Stopping Sight Distance**
+**Table 4.4 Stopping Sight Distance**
 
 |  | 10 km/h | 30 km/h | 50 km/h |
 | --- | --- | --- | --- |
@@ -1067,7 +1055,7 @@ Desirable minimum values for Stopping Sight Distance are shown in **Table 4.4** 
 
 *Pages 34–35*
 
-#### **4.5.3.1** **Horizontal Alignment**
+#### 4.5.3.1 Horizontal Alignment
 
 In order for a cyclist to achieve a safe and comfortable level of cycling sufficient horizontal radii are required. Horizontal radii below the values recommended may create difficulties for cyclists to keep their balance or lose momentum having to apply their brakes on approach to the bend. The provision of tight horizontal radii can compromise safety and the attractiveness of the cycleway.
 
@@ -1075,13 +1063,13 @@ On approach to obstacles and/or major junctions the introduction of tight horizo
 
 The desirable minimum horizontal radii for cycle facilities are outlined in **Table 4.5** below.
 
-**Table 4.5** **Desirable Minimum Horizontal Radii for Cycle Facilities**
+**Table 4.5 Desirable Minimum Horizontal Radii for Cycle Facilities**
 
 |  | 10 km/h | 30 km/h | 50 km/h |
 | --- | --- | --- | --- |
 | Minimum Horizontal Radius (m) | 4 m | 25 m | 94 m |
 
-#### **4.5.3.2** **Vertical Alignment**
+#### 4.5.3.2 Vertical Alignment
 
 The overall gradient along a cycle route is an important design consideration. Comfort and attractiveness of a cycleway will be greatly increased if the route follows a shallow gradient.
 
@@ -1089,7 +1077,7 @@ The gradient of a cycle facility impacts on two issues; the physical limitations
 
 Vertical alignment requirements for cycle facilities are summarised in **Table 4.6** below. The vertical profile allied with the horizontal alignment dictates the forward visibility.
 
-**Table 4.6** **Vertical Alignment Requirements**
+**Table 4.6 Vertical Alignment Requirements**
 
 | Requirement | Gradients |
 | --- | --- |
@@ -1146,7 +1134,7 @@ Other considerations in determining cycle width are:
 
 If vertical objects such as a wall, a fence or a safety barrier are located immediately adjacent to a cycleway the effective width of the cycleway will be reduced. It is, therefore, necessary to provide a lateral clearance / buffer between the object and the cycleway to avoid limiting the effective capacity of the cycleway. **Table 4.7** provides the minimum separation distance required where vertical objects are located adjacent to cycleways.
 
-**Table 4.7** **Mandatory Minimum Lateral Clearance**
+**Table 4.7 Mandatory Minimum Lateral Clearance**
 
 | Type of Edge Constraint | Desirable Min (m) |
 | --- | --- |
@@ -1156,7 +1144,7 @@ If vertical objects such as a wall, a fence or a safety barrier are located imme
 
 It is unusual for the dynamic envelope of any cycle to be any greater than 1.4m, and consequently, any one-way cycle lane or track should be at least 1.5m wide, or it will risk excluding some types of user. Additional width shall be provided if the expected flow of pedestrians and cyclists is high. Low volume facilities are those considered to attract less than 300 users an hour and high-volume facilities are those expected to attract greater than 300 users an hour.
 
-**Table 4.8** **Mandatory Minimum Widths for Cycle Facilities**
+**Table 4.8 Mandatory Minimum Widths for Cycle Facilities**
 
 | Cycleway Types | Volume | Minimum Width (m) |
 | --- | --- | --- |
@@ -1171,11 +1159,11 @@ For minimum dimensions at underbridges and subways the Designer will refer to **
 
 *Note:*
 
-*1.* *When determining minimum facility widths, the Designer shall take cognisance of operation and maintenance considerations*  *including access and emergency service access.*
+*1. When determining minimum facility widths, the Designer shall take cognisance of operation and maintenance considerations including access and emergency service access.*
 
-*That is, facility width in excess of those outlined within* *Table 4.8* *may be required where the facility must provide access for*  *emergency service providers, operation and maintenance equipment, local or farming access, continuity of level of provision, or*  *other. The Designer shall prepare an emergency access plan for the facility to ensure that emergency service access is*  *available to all areas of the cycleway.*
+*That is, facility width in excess of those outlined within Table 4.8 may be required where the facility must provide access for emergency service providers, operation and maintenance equipment, local or farming access, continuity of level of provision, or other. The Designer shall prepare an emergency access plan for the facility to ensure that emergency service access is available to all areas of the cycleway.*
 
-**Table 4.9** **Minimum Width Dimensions for subways** **and overbridges**
+**Table 4.9 Minimum Width Dimensions for subways and overbridges**
 
 | Type of Subway / overbridge | Width (m) |
 | --- | --- |
@@ -1193,15 +1181,15 @@ A desirable minimum clearance / headroom shall be provided for cycleway faciliti
 
 **Note:** When determining minimum facility clearances, the Designer shall take cognisance of operation and maintenance considerations including access and emergency service access (which are to be agreed with the appropriate representatives of the emergency services). That is, facility clearance in excess of those outlined within **Table 4.10** or **Table 4.11** may be required where the facility must provide access for emergency service providers, operation and maintenance equipment, local or farming access, or other. The Designer shall prepare an emergency access plan for the facility to ensure that emergency service access is available to all areas of the cycleway.
 
-**Table 4.10** **Minimum Height Dimensions for subways**
+**Table 4.10 Minimum Height Dimensions for subways**
 
 | Type of Subway | Length of Subway (m) | Height (m) |
 | --- | --- | --- |
 | All | Site and context dependent | 2.7 \* |
 
-*\** *Height dependent upon emergency access and maintenance requirements* *and site context –* *lighting, approach gradients, designing for*  *cyclist attractiveness, etc.*
+*<sup>\* </sup>Height dependent upon emergency access and maintenance requirements and site context – lighting, approach gradients, designing for cyclist attractiveness, etc.*
 
-**Table 4.11** **Minimum Height Dimensions for subways** **–** **pedestrian only / mixed**
+**Table 4.11 Minimum Height Dimensions for subways – pedestrian only / mixed**
 
 | Types of Subway | Minimum Headroom (m) inside enclosure |
 | --- | --- |
@@ -1220,7 +1208,7 @@ The appropriate visibility envelope 'Y' distance, depends on the design speed / 
 
 Downward deviations from the desirable minimum 'X' and 'Y' distances are departures from standard.
 
-**Table 4.12** **Values used as set-back distance (X) from edge of carriageway**
+**Table 4.12 Values used as set-back distance (X) from edge of carriageway**
 
 | X – distance (m) | Description of Use |
 | --- | --- |
@@ -1228,7 +1216,7 @@ Downward deviations from the desirable minimum 'X' and 'Y' distances are departu
 
 The 'X'-distance shall be measured back along the centre line of the cycle facility from the edge of the road.
 
-**Table 4.13** **'Y' Visibility** **distances from the minor road**
+**Table 4.13 'Y' Visibility distances from the minor road**
 
 | Design Speed / posted speed of major road (kph) | 'Y' Distance (m) |
 | --- | --- |
@@ -1241,7 +1229,7 @@ The 'X'-distance shall be measured back along the centre line of the cycle facil
 
 ![Figure 4.5 Visibility splays for junctions with roads and crossings of roads](assets/p040-f01.webp)
 
-#### **4.5.7.2** **Cycleway Visibility**
+#### 4.5.7.2 Cycleway Visibility
 
 Where a cycleway intersects with another cycleway, the required visibility splay is dependent on the design speed of the cycle facility and the 'Y' distance will be the stopping sight distance (SSD) as shown in **Table 4.14** below.
 
@@ -1249,7 +1237,7 @@ Where a cycleway intersects with another cycleway, the required visibility splay
 | --- | --- | --- | --- |
 | Minimum Stopping Sight Distance (m) | 60 | 35 | 15 |
 
-**Table 4.14** **Cycleway Stopping Sight Distance**
+**Table 4.14 Cycleway Stopping Sight Distance**
 
 ## Rural Cycleway Terminals
 
@@ -1261,7 +1249,7 @@ The termination of cycleways, including national and regional greenway infrastru
 
 - Provide safe and effective connectivity to the existing infrastructure, including where possible and appropriate other transport modes.
 - Clearly identify that the rural cycleway (including greenway) is terminating and that users are joining existing infrastructure and can do so in a safe manner.
-- At rural cycleway terminals, provide an area of minimum 25m2 to enable users to dismount and as appropriate reorient and plan onward journeys. This requirement also applies to terminals which serve as trailheads.
+- At rural cycleway terminals, provide an area of minimum 25m<sup>2</sup> to enable users to dismount and as appropriate reorient and plan onward journeys. This requirement also applies to terminals which serve as trailheads.
 
 • At rural cycleway terminals, where the rural offline cycleway (including greenway) terminates at existing road infrastructure, it is necessary for the rural offline cycleway to meet the existing road infrastructure at 90 degrees, whilst taking account of the foregoing.
 
@@ -1282,7 +1270,7 @@ Owing to the range of potential scenarios it is not possible to exhaustively out
 - In relation to national road transition areas, the requirements of DN-GEO-03084 The Treatment of Transition Zones to Towns and Villages on National Roads shall be considered.
 - Where rural cycleways integrate with TII Urban Renewal and Local Improvement Schemes, the requirements of DN-GEO-03030 – Design Phase Procedure for Road Safety Improvement Schemes, Urban Renewal Schemes and Local Improvement Schemes shall be considered.
 
-#### **4.6** **Access Control**
+#### 4.6 Access Control
 
 Where access control points are necessary, for example for safety reasons – such as controlling uncontrolled interface with vehicular traffic at local road crossings, they must be provided in a manner which ensures universal access (including for people with disabilities) and the free flow of cycling. When an access control point does not meet these requirements, it is not compliant and constitutes a departure from this standard.
 
@@ -1310,7 +1298,7 @@ The layouts presented in **Figure 4.9** and **Figure 4.10** may be adopted where
 
 In relation to this layout, it must be noted that this layout is most appropriate in instances where farmers need to cross the cycleway occasionally. They may not be suitable in areas where there is intense farming operations such as dairy farms which could involve the farmer having to cross the greenway a number of times daily which would result in the crossing points being heavily soiled by the farm animals. In this situation alternative interventions such as accommodation over/under passes shall be considered.
 
-#### **4.7** **Over the Edge Drainage**
+#### 4.7 Over the Edge Drainage
 
 Over-the-edge drainage is the preferred arrangement for a rural offline cycleway, where possible. Where over-the-edge drainage is used it is important to ensure that the surface water runoff flows off the cycleway towards the drainage ditch and does not pond. Suitable crossfall of between 1% and 3% should be provided on the cycleway pavement.
 
@@ -1322,7 +1310,7 @@ Design considerations shall be made at constrained locations such as transitions
 
 Further guidance on drainage infrastructure design for linear infrastructure is available within TII Publications. This includes guidance on vegetated systems, sustainable drainage systems, attenuation and pollution control, and catchment analysis.
 
-#### **4.8** **Signage and Road Markings**
+#### 4.8 Signage and Road Markings
 
 Appropriate signage and road markings are an integral and important part of any cycleway serving to enhance coherence, safety, and attractiveness. Appropriate signage gives clarity to the user as to where the cycleway starts/ends and provides warnings to potential risks that may be present. Beyond communicating operating requirements to users, the role of signage is important in the success of a route and is primarily to bring users to and along the route and inform them about the route.
 
@@ -1366,7 +1354,7 @@ The utilisation of cyclist dismount signage, as per Figure 4.12, is a departure 
 
 ![](assets/p047-f01.webp)
 
-**Figure 4.12** **Examples of TSM Cyclist Dismount**
+**Figure 4.12 Examples of TSM Cyclist Dismount**
 
 ## Branding / Wayfinding / Communication Signage and Line Marking
 
@@ -1374,7 +1362,7 @@ The utilisation of cyclist dismount signage, as per Figure 4.12, is a departure 
 
 *Pages 47–48*
 
-Branding guidelines for greenways in Ireland is provided in the *Greenway Design and Brand*  *Guidelines*. The use of this branding on a route must be approved by Transport Infrastructure Ireland. Approved greenways must use the branding guidelines.
+Branding guidelines for greenways in Ireland is provided in the *Greenway Design and Brand Guidelines*. The use of this branding on a route must be approved by Transport Infrastructure Ireland. Approved greenways must use the branding guidelines.
 
 Where Fáilte Ireland are engaged as a project partner or stakeholder, the Designer shall engage therewith whilst determining Branding / Wayfinding / Communication requirements. Similarly, engagement with the appropriate Sponsoring Agency personnel in this area shall be required (e.g. heritage locations, sites of interest, attractions, county networks, etc.). More broadly, route planning and wayfinding requirements for the project shall integrate with adjacent cycleways and infrastructure – such as route referencing and identification points.
 
@@ -1384,7 +1372,7 @@ Where forming part of a EuroVelo route the EuroVelo branding must also be incorp
 
 Details on this are provided in the document Si*gning of EuroVelo Cycle Routes* and the Traffic Signs Manual provides details on how the logo may be incorporated into on-road cycle route directional signs.
 
-#### **4.9** **Lighting**
+#### 4.9 Lighting
 
 Generally, cycleways will not be illuminated. However, lighting should be considered at road / cycleway crossings, close to and in built-up areas, and enclosed areas (e.g. tunnels). Furthermore, the requirement for lighting may be identified in areas outside built up areas and the aforementioned contexts - such as transition zones or to illuminate busy segments.
 
@@ -1396,7 +1384,7 @@ Design considerations such as locating lighting infrastructure adjacent to large
 
 Lighting design shall be undertaken early in project development taking cognizance of environmental constraints and requirements.
 
-#### **4.10** **Electrical and Information and Communication Technology**
+#### 4.10 Electrical and Information and Communication Technology
 
 ## Electrical Connections and Ducting
 
@@ -1416,7 +1404,7 @@ The Designer shall identify and agree any necessary Information and Communicatio
 
 During the development of rural offline cycleways, the Designer shall identify necessary ducting to accommodate the distribution of information and communication technology.
 
-#### **4.11** **Environmental Considerations, Landscaping, & Environmental** **Integration**
+##### 4.11 Environmental Considerations, Landscaping, & Environmental Integration
 
 ![](assets/p049-f01.webp)
 ![](assets/p049-f02.webp)
@@ -1424,7 +1412,7 @@ During the development of rural offline cycleways, the Designer shall identify n
 
 The preferred option for a rural cycleway, including national and regional greenways, will be determined following comprehensive option selection and evaluation taking account of environmental, engineering, and economic factors, amongst others.
 
-As noted, rural offline cycleways - including national and regional greenways, shall undergo project appraisal in line with TII PAG *Unit 13.0 -* *Appraisal of Active Modes* and the broader suite of TII Project Appraisal Guidelines including, but not limited to, *PAG Unit 4.0 –* *Consideration of Alternatives and*  *Options* and *PAG Unit 7.0 –* *Multi Criteria Analyses.* Appropriate consideration of environmental impacts and their elimination and mitigation is paramount to safeguard the receiving environment and ecosystems.
+As noted, rural offline cycleways - including national and regional greenways, shall undergo project appraisal in line with TII PAG *Unit 13.0 - Appraisal of Active Modes* and the broader suite of TII Project Appraisal Guidelines including, but not limited to, *PAG Unit 4.0 – Consideration of Alternatives and Options* and *PAG Unit 7.0 – Multi Criteria Analyses.* Appropriate consideration of environmental impacts and their elimination and mitigation is paramount to safeguard the receiving environment and ecosystems.
 
 Consequently, rural cycleway development shall advance in compliance with statutory and supranational planning and development requirements including environmental assessments.
 
@@ -1437,15 +1425,15 @@ Additionally, regard and reference shall be had to PE-ENV-01101 - Landscape Char
 
 The development of rural offline cycleways shall include the preparation of a Construction Environmental Operating Plan. This will consider measures required to construct the project (including construction compounds, drainage measures required during construction, e.g. silt control, dust or noise control, etc) and outline design and mitigation measures identified during project development.
 
-A range of environmental integration policy documents, planning guidelines, and construction guidelines are available for download from the Environment section of TII's website4 . This information shall be considered during the development of rural cycleways.
+A range of environmental integration policy documents, planning guidelines, and construction guidelines are available for download from the Environment section of TII's website<sup>4</sup> . This information shall be considered during the development of rural cycleways.
 
-Rural offline cycleways, including national and regional greenways, are subject to the *Code of Practice*  *for Archaeology* agreed between the Minister for Arts, Heritage, Regional, Rural and Gaeltacht Affairs and Transport Infrastructure Ireland. Should routes be designed in proximity to historic buildings or archaeological sites and monuments, then these will need to be addressed in the development approval process (whether 'Part 8', 'Section 177AE' or Environmental Impact Assessment), and care will be required to ensure that all necessary notifications are made to both the planning authority and the Department of Housing, Local Government and Heritage. Should the rural offline cycleway be in proximity to a national monument, then Ministerial Consents (Section 14) will be required, while Section 12 notifications will be required is in proximity to any sites published on the RMP/SMR.
+Rural offline cycleways, including national and regional greenways, are subject to the *Code of Practice for Archaeology* agreed between the Minister for Arts, Heritage, Regional, Rural and Gaeltacht Affairs and Transport Infrastructure Ireland. Should routes be designed in proximity to historic buildings or archaeological sites and monuments, then these will need to be addressed in the development approval process (whether 'Part 8', 'Section 177AE' or Environmental Impact Assessment), and care will be required to ensure that all necessary notifications are made to both the planning authority and the Department of Housing, Local Government and Heritage. Should the rural offline cycleway be in proximity to a national monument, then Ministerial Consents (Section 14) will be required, while Section 12 notifications will be required is in proximity to any sites published on the RMP/SMR.
 
-4 Available at: https://www.tii.ie/technical-services/environment/.
+<sup>4</sup> Available at: https://www.tii.ie/technical-services/environment/.
 
-#### **5.** **Road / Cycleway Junctions & Crossings**
+#### 5. Road / Cycleway Junctions & Crossings
 
-#### **5.1** **General**
+##### 5.1 General
 
 The interaction between rural offline cycleways and the public road is an important component of the overall design of such facilities. Drivers need to understand where to expect interactions with cyclists on the public road and cyclists need to understand the control measures in place when interacting with the public road.
 
@@ -1459,27 +1447,27 @@ At crossings it is important that there is adequate visibility between cyclists 
 
 The surface of the cycle facility shall have a colour contrast (red) treatment on the approach to crossings as a warning to cyclists of upcoming conflicts with vehicular traffic. In addition, the introduction of a chicane or an approach stagger may be considered to regulate the speed of cyclists on approach to intersections with the public road.
 
-#### **5.2** **Junction Stopping Sight Distances**
+##### 5.2 Junction Stopping Sight Distances
 
 As noted, downward deviations from the required stopping sight distances (based on design speed of cycleway and design speed / posted speed of the public road approaching the cycleway) are departures from standard. That is, desirable minimum stopping sight distances for the cycleway and the public road shall be maintained on the immediate approach to road / cycleway junctions and crossings.
 
-#### **5.3** **Junction Visibility**
+##### 5.3 Junction Visibility
 
 Refer to **Section 4.5.7** above.
 
-#### **5.4** **Cycleway Visibility**
+##### 5.4 Cycleway Visibility
 
 Refer to **Section 4.5.7** above.
 
-#### **5.5** **Road / Cycleway Junction and Crossing Types**
+##### 5.5 Road / Cycleway Junction and Crossing Types
 
-Rural offline cycleways, including national and regional greenways, which are to be designed in accordance with this design standard shall accommodate all users as an amenity for physical activity and daily activities and contribute to health and wellbeing in accordance with the *Strategy for the*  *Future Development of National and Regional Greenways*.
+Rural offline cycleways, including national and regional greenways, which are to be designed in accordance with this design standard shall accommodate all users as an amenity for physical activity and daily activities and contribute to health and wellbeing in accordance with the *Strategy for the Future Development of National and Regional Greenways*.
 
 Necessarily, the design of national and regional greenways shall seek to minimise direct user conflicts between cycleway users and high volume and high-speed vehicular trafficked roads. This is of particular consideration at interface points such as road / cycleway junctions and road / cycleway crossings.
 
 Consequently, where a rural offline cycleway, including a national and regional greenway, interfaces with a vehicular trafficked road the arrangements outlined within **Table 5.1** are permissible.
 
-**Table 5.1** **Possible Interventions for Road / Cycleway Junctions and Crossings**
+**Table 5.1 Possible Interventions for Road / Cycleway Junctions and Crossings**
 
 | Rural Conditions – outside urban areas (outside 60km/hr zone). | | | | | |
 | --- | --- | --- | --- | --- | --- |
@@ -1490,13 +1478,13 @@ Consequently, where a rural offline cycleway, including a national and regional 
 
 *Notes:*
 
-*1.* *Where it is not possible to implement the arrangements outlined within* *Table 5.1* *owing to site constraints or other, a departure*  *from standard will be required* *which* *shall detail the proposed design and any associated operating measures.*
+*<sup>1.</sup> Where it is not possible to implement the arrangements outlined within Table 5.1 owing to site constraints or other, a departure from standard will be required which shall detail the proposed design and any associated operating measures.*
 
-*2.* *Measures which may* *serve to make a junction / crossing more suitable for an inexperienced cyclist include, but are not limited*  *to, the items outlined at* *Section 3.4* *herein. The Designer shall take cognisance and due care in designing junction / crossing*  *layouts.*
+*<sup>2.</sup> Measures which may serve to make a junction / crossing more suitable for an inexperienced cyclist include, but are not limited to, the items outlined at Section 3.4 herein. The Designer shall take cognisance and due care in designing junction / crossing layouts.*
 
-5 Subject to implementation of special speed limit.
+<sup>5</sup> Subject to implementation of special speed limit.
 
-*3.* *Risks associated with road / cycleway and junction crossings are to be mitigated as much as possible. Given the higher risk for*  *collisions involving cyclists at junctions, particular attention should be paid to measures to reduce this risk.*
+*3. Risks associated with road / cycleway and junction crossings are to be mitigated as much as possible. Given the higher risk for collisions involving cyclists at junctions, particular attention should be paid to measures to reduce this risk.*
 
 ## Local & Regional Road Carriageway Crossings
 
@@ -1516,8 +1504,8 @@ Rural offline cycleway crossings shall include appropriate dwell areas on the ap
 
 #### *Notes:*
 
-- *1.* *Traffic Signs and Linemarkings shall* *be provided in accordance with TSM. Combination of signs and linemarkings may vary depending on layout of cycleway crossing.*
-- *2.* *The provision for access control measures is dependent on geometric alignment and existing constraints. Access Control measures to be placed from 5 to 10 meters from edge of pavement.*  *Bollards may be used as a deterrent for motorised users from accessing the cycleway when provision for access control is not required for cycleway traffic calming. Bollards are to be placed*  *in the proximity of the stop line when used as a deterrent measure.*
+- *1. Traffic Signs and Linemarkings shall be provided in accordance with TSM. Combination of signs and linemarkings may vary depending on layout of cycleway crossing.*
+- *2. The provision for access control measures is dependent on geometric alignment and existing constraints. Access Control measures to be placed from 5 to 10 meters from edge of pavement. Bollards may be used as a deterrent for motorised users from accessing the cycleway when provision for access control is not required for cycleway traffic calming. Bollards are to be placed in the proximity of the stop line when used as a deterrent measure.*
 
 ## Jug Handle Crossing
 
@@ -1535,8 +1523,8 @@ Where a cycle track (cycle route travelling adjacent to a vehicular road) is ter
 
 #### *Notes:*
 
-- *1.* *Traffic Signs and Linemarkings shall* *be provided in accordance with TSM. Combination of signs and linemarkings may vary depending on layout of cycleway crossing.*
-- *2.* *The provision for access control measures is dependent on geometric alignment and existing constraints.* *Access Control measures to be placed* *from* *5 to 10 meters from edge of pavement.*  *Bollards may be used as a deterrent for motorised users* *from accessing the cycleway when provision for access control is not required for cycleway traffic calming.* *Bollards are to be placed*  *in the proximity* *of* *the stop line when used as a deterrent measure.*
+- *1. Traffic Signs and Linemarkings shall be provided in accordance with TSM. Combination of signs and linemarkings may vary depending on layout of cycleway crossing.*
+- *2. The provision for access control measures is dependent on geometric alignment and existing constraints. Access Control measures to be placed from 5 to 10 meters from edge of pavement. Bollards may be used as a deterrent for motorised users from accessing the cycleway when provision for access control is not required for cycleway traffic calming. Bollards are to be placed in the proximity of the stop line when used as a deterrent measure.*
 
 ## Grade Separated Crossings
 
@@ -1544,7 +1532,7 @@ Where a cycle track (cycle route travelling adjacent to a vehicular road) is ter
 
 *Pages 57–57*
 
-The design of any grade separated cycle facility should be in accordance with *DN-STR-03005 -* *Design*  *Criteria for Footbridges*, *DN-GEO-03040 -* *Subways for Pedestrians and Pedal Cyclists*, and the requirements of this design standard. Grade separated crossings shall be designed taking cognisance of the development principles outlined at **Section 2.10** **–** in particular accounting for its attractiveness and safety for cyclists.
+The design of any grade separated cycle facility should be in accordance with *DN-STR-03005 - Design Criteria for Footbridges*, *DN-GEO-03040 - Subways for Pedestrians and Pedal Cyclists*, and the requirements of this design standard. Grade separated crossings shall be designed taking cognisance of the development principles outlined at **Section 2.10 –** in particular accounting for its attractiveness and safety for cyclists.
 
 ## Direct Accesses
 
@@ -1554,21 +1542,21 @@ The design of any grade separated cycle facility should be in accordance with *D
 
 A cycleway may need to cross direct accesses such as farm and house entrances. As a general objective, the priority at these crossings should lie with the cyclists and it is preferable that the alignment of the cycleway is retained past the entrance (including avoiding undulating vertical profile).
 
-Visibility requirements for motorised vehicles at direct entrances shall be in accordance with *DN-GEO-**03060*. The 'X' distance shall be measured from the nearside edge of the carriageway without the need to accommodate the cycleway.
+Visibility requirements for motorised vehicles at direct entrances shall be in accordance with *DN-GEO-03060*. The 'X' distance shall be measured from the nearside edge of the carriageway without the need to accommodate the cycleway.
 
-Additionally, at direct accesses, the access will require a visibility splay setback of 2.0 m ('X' distance) from the cycleway with a stopping sight distance based on the design speed of the cycleway (**Table**  **4.4**).
+Additionally, at direct accesses, the access will require a visibility splay setback of 2.0 m ('X' distance) from the cycleway with a stopping sight distance based on the design speed of the cycleway (**Table 4.4**).
 
-#### **6.** **Greenways Ancillary Infrastructure**
+#### 6. Greenways Ancillary Infrastructure
 
-#### **6.1** **General**
+##### 6.1 General
 
 Requirements within this section apply to the development of national and regional greenway infrastructure. These requirements may be used, or applied, to the development of other rural cycle infrastructure subject to agreement with the requisite Sponsoring Agency and ultimate maintaining organisation.
 
-The Department of Transport published the *Greenways and Cycle Routes Ancillary Infrastructure*  *Guidelines*. These guidelines highlight and recognise that route infrastructure is more than the linear path itself. These guidelines highlight that a greenway or cycle route is brought to life by the addition of 'ancillary infrastructure'. The *Greenways and Cycle Routes Ancillary Infrastructure Guidelines* outline information on the installation and creation of ancillary infrastructure intended to bring a route to life and make its utilisation an attractive and enjoyable experience.
+The Department of Transport published the *Greenways and Cycle Routes Ancillary Infrastructure Guidelines*. These guidelines highlight and recognise that route infrastructure is more than the linear path itself. These guidelines highlight that a greenway or cycle route is brought to life by the addition of 'ancillary infrastructure'. The *Greenways and Cycle Routes Ancillary Infrastructure Guidelines* outline information on the installation and creation of ancillary infrastructure intended to bring a route to life and make its utilisation an attractive and enjoyable experience.
 
-Within this section and this design standard, minimum ancillary infrastructure provision requirements are outlined. Regard and reference shall be had to the *Greenways and Cycle Routes Ancillary*  *Infrastructure Guidelines* for further context and illustration.
+Within this section and this design standard, minimum ancillary infrastructure provision requirements are outlined. Regard and reference shall be had to the *Greenways and Cycle Routes Ancillary Infrastructure Guidelines* for further context and illustration.
 
-#### **6.2** **Ancillary Infrastructure Provision**
+##### 6.2 Ancillary Infrastructure Provision
 
 Rural offline cycleways, in particular national and regional greenways will be of a scale and quality as outlined within the *Strategy for the Future Development of National and Regional Greenways* (minimum 20km, ideally 40km+). Necessarily, at this scale and such distances the requirement for appropriate ancillary infrastructure presents so as to ensure that the route is attractive and enjoyable for users.
 
@@ -1577,13 +1565,13 @@ Herein, distance is utilised as a proxy to identify level of provision or levels
 - Level of provision within **Table 6.1** outlines minimum requirements. Greater provision will be warranted in many situations. For example, where two settlements connected by a cycleway are within 15km of each other, Level 1 provision may be warranted at each location. Further, Level 1 provision may be warranted at each trailhead to the cycleway. Moreover, some sections of cycleway will include vantage points or attractions at close intervals or steeper inclines, warranting provision of Level 4 infrastructure at closer spacing.
 - The broader network requires consideration. It is inappropriate to omit ancillary infrastructure in anticipation or reliance on such infrastructure on adjacent cycleways. The need for ancillary infrastructure requires consideration on a projectby-project basis taking cognisance of adjacent infrastructure.
 
-Furthermore, and following from the ethos presented within the *Greenways and Cycle Routes*  *Ancillary Infrastructure Guidelines*, where possible the opportunity to take advantage of existing facilities (sanitary, bike repair services, etc.) at population settlements shall be seized.
+Furthermore, and following from the ethos presented within the *Greenways and Cycle Routes Ancillary Infrastructure Guidelines*, where possible the opportunity to take advantage of existing facilities (sanitary, bike repair services, etc.) at population settlements shall be seized.
 
 Additionally, the provision of ancillary infrastructure, and resultant operation and maintenance obligations, shall be carefully considered by the Sponsoring Agency in consultation – and in agreement – with the ultimate maintaining organisation – to ensure whole of life management and liabilities are considered and agreed.
 
 **Table 6.1** below presents minimum ancillary infrastructure provision requirements. Provision of greater levels of ancillary infrastructure shall be determined on a project basis.
 
-**Table 6.1** **Minimum** **requirements for 'ancillary infrastructure'**
+**Table 6.1 Minimum requirements for 'ancillary infrastructure'**
 
 |  | Minimum frequency / provision | | | | |
 | --- | --- | --- | --- | --- | --- |
@@ -1616,9 +1604,9 @@ Additionally, the provision of ancillary infrastructure, and resultant operation
 | Accommodation | Directional signage to the services to/from the Greenway, as appropriate. | - | - | - |
 | Connection to public transport | Directional signage to the services to/from the Greenway, as appropriate. | Directional signage to the services to/from the Greenway, as appropriate. | - | - |
 
-#### **7.** **Pavement and Foundation Construction Details**
+#### 7. Pavement and Foundation Construction Details
 
-#### **7.1** **General**
+##### 7.1 General
 
 A major function of a cycleway is the provision of a pavement structure which will provide good ride comfort and a safe cycleway surface for users throughout the life of the cycleway. A cycleway with a high-quality pavement will provide a safe, attractive, and comfortable environment for potential users. Cyclists can ride at speeds up to 50 km/h on downhill sections, and a rough surface or pothole can cause a cyclist to fall, leave the cycleway and crash, or come into conflict with other users of the facility.
 
@@ -1632,7 +1620,7 @@ The cycleway pavement design process will follow the following steps:
 
 Each of the steps in the pavement design process are detailed below.
 
-#### **7.2** **Design Scenario**
+##### 7.2 Design Scenario
 
 The significant design scenario aspects considered within cycleway pavement design are listed below. Each aspect needs to be considered and quantified in order to characterise the conditions within which the pavement structure will exist and provide adequate levels of service to the cycleway user.
 
@@ -1650,7 +1638,7 @@ The subgrade is the structure on which a cycleway pavement is required to be con
 
 For the cycleway pavement design process, a minimum subgrade condition is required to be achieved to ensure adequate pavement structure performance for the life of the cycleway.
 
-The minimum subgrade condition requirement is defined as a design California Bearing Ratio (CBR) of 2.5%. The determination of the design CBR for a particular subgrade material and as measured insitu is detailed in Pavement and Foundation Design (DN-PAV-03021).
+The minimum subgrade condition requirement is defined as a design California Bearing Ratio (CBR) of 2.5%. The determination of the design CBR for a particular subgrade material and as measured in-situ is detailed in Pavement and Foundation Design (DN-PAV-03021).
 
 Where subgrade design CBRs determined are less than 2.5%, subgrade treatment through cement stabilisation, geotextiles, or material replacement will be required. A capping layer may also be required where subgrade conditions are insufficient to carry construction traffic.
 
@@ -1679,7 +1667,7 @@ Environmental conditions have a significant impact on the long-term performance 
 
 Based on pavement design research conducted in Ireland it has been determined that environmental conditions do not vary sufficiently across the country to substantiate the inclusion of an environmental condition related design parameter.
 
-#### **7.3** **Pavement Type and Material Selection**
+#### 7.3 Pavement Type and Material Selection
 
 ## Pavement Type
 
@@ -1695,7 +1683,7 @@ A pavement structure type is defined based on the pavement material type specifi
 
 The selection of the most suitable pavement type is at the discretion of the Designer based on the particular requirements and conditions at the location of the cycleway. Guidance in terms of the most suitable pavement type selection is provided in Table 7.1 below. Notwithstanding, when determining the most appropriate pavement type provision regard shall be had to the receiving environment and context (e.g. using local materials and colours, environmental sensitivities – hydromorphological considerations, etc.).
 
-**Table 7.1** **Guidance** **on Pavement Type Selection**
+**Table 7.1 Guidance on Pavement Type Selection**
 
 | Type | Ride Quality | Skid Resistance | Maintenance Need | Construction Cost |
 | --- | --- | --- | --- | --- |
@@ -1717,7 +1705,7 @@ Additional guidance on the selection of an appropriate pavement type for a speci
 
 A number of pavement material types are available for consideration and inclusion within a cycleway pavement structure. These material types, relevant National Standards Authority of Ireland (NSAI) and TII Specification for Road Works publications and mixtures allowed for use within cycleway pavement structures are tabulated below.
 
-**Table 7.2** **Cycleway Pavement Materials and Mixtures**
+**Table 7.2 Cycleway Pavement Materials and Mixtures**
 
 | Material Type | TII SPW Publication | Mixtures |
 | --- | --- | --- |
@@ -1738,17 +1726,17 @@ Pavement materials, and related structures, other than those listed in **Table 7
 
 Additional cycleway specific considerations related to pavement construction, standard details and routine maintenance are provided in **Appendices C** and **D** respectively.
 
-#### **7.4** **Pavement Structural Design Catalogue**
+##### 7.4 Pavement Structural Design Catalogue
 
 Figure 7.1 below details the required pavement materials and layer thicknesses for each pavement type (Section 7.3.1) and traffic loading scenario (Section 7.2.2).
 
 ![Figure 7.1 Cycleway Pavement Design Catalogue](assets/p066-f01.webp)
 
-#### **8.** **Rural Cycleway Monitoring & Evaluation**
+#### 8. Rural Cycleway Monitoring & Evaluation
 
-#### **8.1** **General**
+##### 8.1 General
 
-The type of monitoring and evaluation undertaken for a rural offline cycleway project should be dependent upon the specific project needs, objectives, and targeted outcomes. At the beginning of each project, a project-specific Monitoring and Evaluation Plan shall be developed to identify the necessary data collection and interrogation requirements needed to advance the development of the design from project initiation to construction, as well as the physical infrastructure needed to fulfil these requirements (e.g. counters, power supplies, transmission infrastructure). The development of the Monitoring and Evaluation Plan shall take cognisance of the data required to meet these obligations, as well as the requirements set out in TII's Project Appraisal Guidelines, in particular *TII* *PAG* *Unit*  *13.0 –* *Appraisal of Active Modes.*
+The type of monitoring and evaluation undertaken for a rural offline cycleway project should be dependent upon the specific project needs, objectives, and targeted outcomes. At the beginning of each project, a project-specific Monitoring and Evaluation Plan shall be developed to identify the necessary data collection and interrogation requirements needed to advance the development of the design from project initiation to construction, as well as the physical infrastructure needed to fulfil these requirements (e.g. counters, power supplies, transmission infrastructure). The development of the Monitoring and Evaluation Plan shall take cognisance of the data required to meet these obligations, as well as the requirements set out in TII's Project Appraisal Guidelines, in particular *TII PAG Unit 13.0 – Appraisal of Active Modes.*
 
 ## The Need for Monitoring & Evaluation
 
@@ -1781,15 +1769,15 @@ When planning a new cycle route or improvements to an existing network, the Desi
 
 The form and extent of the Monitoring and Evaluation Plan will be dependent on the type and scale of the intervention. To ensure that it meets the intended project outcomes and objectives, the Designer should develop the Monitoring and Evaluation Plan in close consultation with the Sponsoring Agency and:
 
-• Set S.M.A.R.T.6 outcome targets (e.g. x% increase in active travel mode share at local trip attractors, y% annual improvement in user satisfaction, z% of utility trips along an active travel route)
+• Set S.M.A.R.T.<sup>6</sup> outcome targets (e.g. x% increase in active travel mode share at local trip attractors, y% annual improvement in user satisfaction, z% of utility trips along an active travel route)
 
-6 S.M.A.R.T = Specific, Measurable, Achievable, Relevant and Time-bound
+<sup>6</sup> S.M.A.R.T = Specific, Measurable, Achievable, Relevant and Time-bound
 
 - Identify appropriate Key Performance Indicators (KPIs) for the evaluation the selection of the KPIs should be informed by the information outlined in Section 8.2, the TII Project Appraisal Guidelines, the Public Spending Code, as well as the Common Appraisal Framework for Transport Projects and Programme
 - Establish a baseline for future benchmarking through the collection of existing, preintervention data
 - Measure and evaluate changes to the indicators on an annual or regular basis to capture any incremental changes that may occur over time
 
-#### **8.2** **Data Requirements**
+#### 8.2 Data Requirements
 
 Two main types of data are commonly used in the monitoring and evaluation of active travel projects – Quantitative and Qualitative data.
 
@@ -1801,12 +1789,12 @@ The selection of the appropriate datasets to be used for monitoring and evaluati
 
 **Table 8.1** provides a summary of some of the potential datasets to be used in the monitoring and evaluation of rural offline cycleway projects.
 
-**Table 8.1** **Potential Datasets** **for Monitoring and Evaluation**
+**Table 8.1 Potential Datasets for Monitoring and Evaluation**
 
 | Type | Dataset | Reason for Collection | Collection Methods |
 | --- | --- | --- | --- |
 |  | Volumes of people walking, wheeling and cycling | Understand, quantify and compare the usage of cycling facilities. Analyse the usage trends over different time periods (e.g. time of day, day of week, season, year over year). | Manual counting, automatic counters, video recording, crowd sourced datasets. |
-| Quantitative |  | Assess and evaluate the impact of an improvement/ intervention. |  | |
+| Quantitative |  | Assess and evaluate the impact of an improvement/ intervention. |  |
 |  | Cycle parking provisions and utilisation rates | Identify popular destinations (trip end data points) and prioritise locations for additional amenities. | Manual counting, video recording, usage data from cycle parking providers/operators. |
 | Qualitative | User profile | Understand the different types of users and their trip purpose. | On-site observations, surveys, demographics data from crowd sourced datasets (if available). |
 |  | User perceptions | Identify locations and areas for future improvements. | Surveys |
@@ -1817,11 +1805,11 @@ The selection of the appropriate datasets to be used for monitoring and evaluati
 
 The choice of datasets should take cognisance of the specific project needs, objectives and targeted outcomes, as well as the resources available.
 
-#### **8.3** **Data Collection Methods**
+#### 8.3 Data Collection Methods
 
 Before deciding on a data collection method, the Designer shall first review the list of existing national and local datasets to identify if any may be used for the project (e.g. Census of Anonymised Records (POWSCAR)). The method of data collection should be selected based on the remaining data requirements outlined in the project Monitoring and Evaluation Plan. **Table 8.2** provides a list of some common data collection methods.
 
-**Table 8.2** **Common Data Collection Methods** **for Monitoring and Evaluation**
+**Table 8.2 Common Data Collection Methods for Monitoring and Evaluation**
 
 | Type | Method | Advantage | Disadvantage |
 | --- | --- | --- | --- |
@@ -1846,7 +1834,7 @@ Before deciding on a data collection method, the Designer shall first review the
 |  | Interviews/ focus groups | Questions are tailored to the needs and objectives of the project. Opportunity for more detailed information/ more in-depth conversations. | Potentially challenging to collect a representative sample size.\* |
 |  | Central Statistics Office (CSO) data | Expansive dataset, including information on socio demographic indicators. | Questions may not be tailored to the needs of the project. |
 
-\*The appropriate sample size shall be identified in accordance with the project context, needs, and objectives.
+<sup>\*</sup>The appropriate sample size shall be identified in accordance with the project context, needs, and objectives.
 
 In addition to the methods listed above, there are also a number of emerging data sources, such as bike-share location data, that might be considered on a case-by-case basis for project monitoring and evaluation by the Designer.
 
@@ -1856,7 +1844,7 @@ In addition to the methods listed above, there are also a number of emerging dat
 
 *Pages 70–72*
 
-Data collection for quantitative data may be either automated or manual in nature, as seen in **Table**  **8.2**. The method, location, and number of data collection points required for the project shall be determined by the Designer in consultation with TII. Depending on the needs of the project, automatic counters can be used on either a temporary or permanent basis.
+Data collection for quantitative data may be either automated or manual in nature, as seen in **Table 8.2**. The method, location, and number of data collection points required for the project shall be determined by the Designer in consultation with TII. Depending on the needs of the project, automatic counters can be used on either a temporary or permanent basis.
 
 To help improve the quality of the quantitative data collected, a range of external factors, such as the usage profile of the infrastructure (e.g. tourist vs commuter), seasonal variations in usage, and any adjacent parallel roadway corridors for potential co-location of the counters, should be considered ahead of time. The following sections provide a summary of a few key factors for consideration when locating automatic data counters.
 
@@ -1924,7 +1912,7 @@ Survey time should be divided to cover both the high and quieter seasons, based 
 
 Unless a site has been observed to have a significant winter ridership, the surveys should only take place over the spring, summer, and autumn seasons. UK (Department for Transport) experience highlights spring to be the best season for surveys administration.
 
-In terms of the time of day, the survey duration should cover the period of time with the highest user traffic. A common time period for intercept surveys and counts is from 7:00 am to 22:00 pm but the exact time should be determined on a case-by-case basis using data from any nearby counters or onsite observations.
+In terms of the time of day, the survey duration should cover the period of time with the highest user traffic. A common time period for intercept surveys and counts is from 7:00 am to 22:00 pm but the exact time should be determined on a case-by-case basis using data from any nearby counters or on-site observations.
 
 On all occasions, the time and duration of the survey, such as the day of the week, weekend, on or off any holidays, during or outside of school-terms and working hours, should all be taken into account when designing and analysing the survey responses. For a more representative result, the experience from UK recommends that the surveys be carried out during school terms.
 
@@ -1947,10 +1935,10 @@ If selected, automatic counters installed on rural cycleways should be capable o
 | Mode Type | | | User Age | Traffic Count | | |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pedestrian | Cyclist\* | Car | Age | Count | Speed | Direction |
-| 秀 | **%** | **←** | **†** **†** | **₩** | 0 | 4 |
+| 秀 | **%** | **←** | **† †** | **₩** | 0 | 4 |
 | ✓ | ✓ |  |  | ✓ | ✓ | ✓ |
 
-**Figure 8.2** **Data Fields –** **Quantitative Data Collection (Automatic** **Methods)**
+**Figure 8.2 Data Fields – Quantitative Data Collection (Automatic Methods)**
 
 Depending on the needs of the project, qualitative data collection may be undertaken to augment and expand the range of information collected. **Figure 8.3** shows the fields of information that can potentially be collected using a combination of automatic counting units and qualitative surveys.
 
@@ -1960,11 +1948,11 @@ Depending on the needs of the project, qualitative data collection may be undert
 | 广 | **%** |  | **\*** \* | **##** | C/1 | 4 |
 | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ |
 
-**Figure 8.3** **Data Fields –** **Quantitative and Qualitative** **Data Collection (Automatic** **+** **Surveys)**
+**Figure 8.3 Data Fields – Quantitative and Qualitative Data Collection (Automatic + Surveys)**
 
 Data collected using automated technologies shall be stored in a format that is compatible with existing TII data platforms and readable using existing TII systems. Similarly, any manual or temporary counts shall be formatted in such a manner so it can be readily uploaded to existing TII systems. The Designer shall consult with TII to identify the necessary data format and specifications, as well as any data cleaning and quality assurance requirements prior to undertaking any data collection efforts.
 
-#### **8.4** **Data Analysis and Output**
+##### 8.4 Data Analysis and Output
 
 Once collected, the data shall be analysed in accordance with the requirements outlined in the Monitoring and Evaluation Plan and the output from the analysis shall be expressed in a clear and structured manner to enable its use and dissemination. The content and format of the output should be established at the outset of the project as a part of the development of the Monitoring and Evaluation Plan, but flexibility should be allowed for further improvements of the data presentation and/or analysis. Pre- and post-intervention comparisons should be carried out to quantify and assess the impact of the intervention.
 
@@ -1975,25 +1963,25 @@ Depending on the needs and objectives of the project, the outputs of the analysi
 - Perceptions of the cycleway overall, infrastructure and amenities, sense of safety, convenience, etc.
 - Economic, environmental and community benefits (e.g. increased spending in town centres, reduced cost of congestion, reduced cost to healthcare, increase in social cohesion and community pride)
 
-#### **9.** **Maintenance** **and Management**
+#### 9. Maintenance and Management
 
-#### **9.1** **General**
+##### 9.1 General
 
 When designing new or improved rural offline cycleways it is necessary to take account of requirements pertaining to their maintenance. This chapter provides guidance on items to be considered in relation to their maintenance and management.
 
 Of greatest significance during project development is identifying long term maintenance and management considerations, including the requisite maintaining organisation. Maintenance and management arrangements and requirements shall be agreed with the maintaining organisation.
 
-#### **9.2** **Designing with Maintenance in Mind**
+##### 9.2 Designing with Maintenance in Mind
 
 Maintenance should be considered as part of the route development process long before construction starts. It is essential that the Designer consider maintenance and management requirements in the project's development.
 
 The requirement for maintenance access, including associated equipment, shall be considered during the project's development. This is required so as to ensure adequate clear space and headroom for maintenance vehicles, or an alternative access route, is available.
 
-#### **9.3** **Maintenance Responsibilities**
+##### 9.3 Maintenance Responsibilities
 
 Ascertaining maintenance responsibilities of rural offline cycle infrastructure, including national and regional greenway infrastructure, requires careful consideration. Ascertaining, and allocation of responsibilities will require concerted communication and engagement between the Sponsoring Agency and landowners and corporate bodies, as necessary.
 
-#### **9.4** **General Maintenance Tasks**
+##### 9.4 General Maintenance Tasks
 
 The maintaining organisation will be required to maintain their cycleways and establish inspection regimes. Some of the considerations that affect walking, wheeling, and cycling network safety and serviceability include:
 
@@ -2011,13 +1999,13 @@ The maintaining organisation will be required to maintain their cycleways and es
 - Grassland mowing;
 - Cleanliness and weed growth.
 
-#### **9.5** **Winter Maintenance**
+##### 9.5 Winter Maintenance
 
 Walking, wheeling, and cycling routes are core tenets of a strong transport system and consequently should form part of regular and ongoing winter maintenance programmes. It is essential that the Designer consider winter maintenance and management requirements pertaining to the proposed rural offline cycleway during the project's development. Regard and reference may be had to Winter Service Manual – AM-PAV-06051.
 
-#### **10.** **References**
+#### 10. References
 
-#### **10.1** **TII Publication (Standards) References**
+##### 10.1 TII Publication (Standards) References
 
 AM-PAV-06051 - Winter Service Manual
 
@@ -2081,7 +2069,7 @@ PE-PMG-02042 - Project Manager's Manual for Major National Road Projects
 
 PE-PMG-02047 - Project Manager's Manual for Greenway Projects
 
-#### **10.2** **Other Relevant Publications**
+##### 10.2 Other Relevant Publications
 
 Design Manual for Urban Roads and Streets (Department of Transport Tourism and Sport and Department of Environment, Community and Local Government, Dublin 2019)
 
@@ -2131,7 +2119,7 @@ Roads Act, 1993 (as amended)
 
 Signing of EuroVelo Cycle Routes (EuroVelo, 2016)
 
-#### **10.3** **Other Reference Documents**
+##### 10.3 Other Reference Documents
 
 Design Manual for Bicycle Traffic (CROW, Netherlands, 2016)
 
@@ -2139,4 +2127,4 @@ Census of Anonymised Records (POWSCAR)
 
 Safety and Quality Audits
 
-#### **Appendix A: Safety and Quality Audits**
+#### Appendix A: Safety and Quality Audits

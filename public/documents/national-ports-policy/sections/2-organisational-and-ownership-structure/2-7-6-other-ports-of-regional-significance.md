@@ -18,7 +18,7 @@ Table 2.13: Wicklow Port Company overview
 | Profit after Interest and Tax (€'000) | 96 | -266 | -26 |
 | Employees | 3 | 3 | 3 |
 
-*\** *2003 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 2003 was the first full financial year as a commercial port company*
 
 **Image Credit:** Drogheda Port Company
 

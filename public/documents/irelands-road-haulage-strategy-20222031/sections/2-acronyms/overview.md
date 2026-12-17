@@ -36,9 +36,6 @@
 | CPC | Certificate of Professional Competence |
 | CSO | Central Statistics Office |
 | D/Transport | Department of Transport |
-
-| Acronym | Meaning |
-| --- | --- |
 | GDPR | General Data Protection Regulation |
 | GHG | Greenhouse Gas |
 | HDV | Heavy-Duty Vehicle |
@@ -73,9 +70,6 @@
 | OEMs | Original Equipment Manufacturers |
 | PCR | Polymerase Chain Reaction |
 | PPP | Public Private Partnership |
-
-| Acronym | Meaning |
-| --- | --- |
 | RED | Renewable Energy Directive |
 | RES-T | Renewable Energy Share in Transport |
 | RFNBO | Renewable Fuel of Non Biological Origin |

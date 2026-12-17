@@ -1,6 +1,6 @@
 # People Focused Mobility
 
-## **Goal 6: Take a whole of journey approach to** **mobility, promoting inclusive access for all**
+## Goal 6: Take a whole of journey approach to mobility, promoting inclusive access for all
 
 | CORE ACTIONS |  |  |  |
 | --- | --- | --- | --- |
@@ -23,7 +23,7 @@
 | 52. Develop and implement an equitable fares strategy for all applicable subsidised services. | NTA | Transport operators, DoT | 2022: Strategy developed. 2023: Implementation commenced. |
 | 53. Introduce Young Adult Card on a phased basis. (Complements CAP action 248) | NTA | DoT, DCEDIY | 2022: Card introduced. |
 
-## **Goal 7: Design infrastructure according to** **Universal Design Principles and Hierarchy of Road** **Users Model**
+## Goal 7: Design infrastructure according to Universal Design Principles and Hierarchy of Road Users Model
 
 | CORE ACTIONS | | | | |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@
 | 66. Conduct a pilot (with supporting infrastructure) to examine the feasibility of introducing a 'cyclist turning left on red' provision. Take into account best international practice around other cycling priority measures and make recommendations. (RSS action 57) | DoT |  | Q4 2022 |
 | 67. Provide training to designers, project managers, engineers and local authorities on the delivery of safe designs based on the Design Manual for Urban Roads and Streets (DMURS) and the National Cycle Manual (NCM). (RSS action 64) | DoT | CCMA/LAs, NTA, TII | Q4 2022 |
 
-### **Goal 8: Promote sustainable mobility through** **research and citizen engagement**
+### Goal 8: Promote sustainable mobility through research and citizen engagement
 
 | CORE ACTIONS | | | |
 | --- | --- | --- | --- |

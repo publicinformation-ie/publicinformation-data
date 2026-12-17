@@ -8,7 +8,7 @@ National Ports Policy also identifies a second tier of ports, **Ports of Nationa
 - have the clear, demonstrable potential to handle higher volumes of unitised traffic, and
 - have the existing transport links to serve a wider, national marketplace beyond their immediate region.
 
-## **The Government is committed to acting to ensure** **that both the Port of Waterford and Rosslare** **Europort achieve their full potential.**
+## The Government is committed to acting to ensure that both the Port of Waterford and Rosslare Europort achieve their full potential.
 
 Arising from consideration of the recently completed study of the Port of Waterford (see section 2.6.1), and the external advice commissioned by the Department in relation to Rosslare Europort (see section 2.6.2), the Government will publish a pathway for these two ports of Ports of National Significance (Tier 2) to achieve their full potential.
 

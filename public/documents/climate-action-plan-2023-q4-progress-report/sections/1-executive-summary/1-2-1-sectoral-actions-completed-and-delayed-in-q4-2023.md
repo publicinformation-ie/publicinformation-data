@@ -2,7 +2,7 @@
 
 Examples of high impact sectoral actions completed and delayed in Q4 2023 are detailed in Tables 4 and 5. With significant potential for direct emissions reduction, they are further expanded upon in sectoral chapters throughout this progress report. Information on every reportable action is detailed at Appendix 1.
 
-**Table 4** **Examples of high impact sectoral actions and sub-actions completed in Q4** **2023**
+**Table 4 Examples of high impact sectoral actions and sub-actions completed in Q4 2023**
 
 | Sector | Action / sub-action completed in Q4 2023 |
 | --- | --- |
@@ -14,7 +14,7 @@ Examples of high impact sectoral actions completed and delayed in Q4 2023 are de
 |  | BE/23/11: Deliver retrofits to c.2,400 Local Authority homes |
 | LULUCF | LU/23/15: Continue to rehabilitate former peatland production land |
 
-**Table 5** **Examples of high impact sectoral actions and sub-actions delayed in Q4** **2023**
+**Table 5 Examples of high impact sectoral actions and sub-actions delayed in Q4 2023**
 
 | Sector | Action / sub-action delayed in Q4 2023 |
 | --- | --- |

@@ -2,7 +2,7 @@
 
 ![](assets/p247-f01.webp)
 
-## **NOTES:**
+## NOTES:
 
 - 1. Two-way cycle track crossing adjacent to main road, set back between 0-1m.
 - 2. Recommended that the main road should have low traffic flows and be a traffic calmed environment. A one-way traffic calmed street is preferable.

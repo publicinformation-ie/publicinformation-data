@@ -13,11 +13,11 @@
 
 Gap in segregation for cyclists access to/from side road
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
 ![](assets/p249-f02.webp)
 
@@ -39,7 +39,7 @@ Optional protection wands/bollards
 ![](assets/p249-f03.webp)
 ![](assets/p249-f04.webp)
 
-## **TL411 Cycle Lane Crossing Side Road**
+## TL411 Cycle Lane Crossing Side Road
 
 Perspective view of set back side road crossing
 

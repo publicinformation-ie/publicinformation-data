@@ -3,7 +3,7 @@
 - ᴏ Shift car travel to more sustainable modes, where possible and practicable. Given that car captivity stems from a lack of transport alternatives, shift measures primarily focus on shortening the car portion of certain journey types by shifting part of a trip to more sustainable modes, recognising that for many captive car trips, a vehicle may still be required for the first or last mile.
 - ᴏ Improve the carbon emission per km for those who do not have an option but to travel by car.
 
-## **Introduction**
+## Introduction
 
 In the realm of demand management, implementing measures to address the needs of captive car users plays a pivotal role in ensuring a more inclusive and efficient transport system while advancing broader societal and environmental objectives. Captive car users are individuals who rely on their personal vehicles due to limited viable alternatives, often driven by factors such as lack of suitable public transport options, physical disabilities, various journey types, or specific job requirements. As cited in the CSO's National Travel Survey in 2021, for over three quarters (76.4%) of journeys to work by car as driver, there was no alternative mode of travel to using the car for going to work, suggesting that a significant portion of the Irish population find themselves to be captive car users for some or all trips.
 
@@ -13,21 +13,21 @@ As noted by the sub-group, it will be crucial that the just transition component
 
 "Avoid" measures should consider the impact on employment and community well-being. "Shift" measures, encouraging sustainable alternative transport modes, must prioritise equitable access and affordability. "Improve" measures, such as enhancing public transport and car emissions, should focus on preserving and creating jobs in the new markets, affordability of new technologies and accessibility to charging infrastructure. A just transition ensures that the benefits of reduced car dependence are shared inclusively, addressing potential challenges to employment, accessibility, and social cohesion. This approach not only promotes environmental sustainability but also fosters a fair and balanced evolution of the transportation system for all members of society.
 
-Representative cohorts of captive car users were considered by this sub-group to assess the potential impact of the potential demand management measures under consideration. The cohorts have been informed by sub-group discussions and insights from the NTA National Travel Survey. The NTA National Travel Survey provides insights into the purpose of journeys that are undertaken by car nationally. The survey results identify differences in the purpose of car usage across urban, suburban and rural areas, as well as across a range of demographic and socioeconomic categories.
+Representative cohorts of captive car users were considered by this sub-group to assess the potential impact of the potential demand management measures under consideration. The cohorts have been informed by sub-group discussions and insights from the NTA National Travel Survey. The NTA National Travel Survey provides insights into the purpose of journeys that are undertaken by car nationally. The survey results identify differences in the purpose of car usage across urban, suburban and rural areas, as well as across a range of demographic and socio-economic categories.
 
 It is recommended by the sub-group that additional analysis and quantification of captive car users is undertaken to better inform an assessment of all proposed demand management measures from a just transition perspective.
 
-## **Avoid**
+## Avoid
 
 The primary objective of "Avoid" measures is to reduce or avoid the overall amount of travel and, therefore, kilometres travelled by car, by supporting shorter distance trips or fewer trips. These measures promote compact, mixed-use, and transport-oriented development, as well as remote working, e-commerce, and other forms of digitalisation that can substitute physical trips. Moreover, measures that discourage the consumption of fossil fuels and carbon-intensive products, such as carbon taxes, also could encourage people to avoid unnecessary trips.
 
-## **Measures Considered**
+## Measures Considered
 
 In collaboration with various stakeholders, a comprehensive set of measures aimed at delivering the objectives of this Strategy was considered through the Avoid-Shift-Improve lens in order to:
 
 ᴏ Avoid the need for car travel and, therefore, the total kilometres travelled.
 
-## **Shift**
+## Shift
 
 Another key action will be to increase the share of low-emission vehicle kilometres for goods and public transport vehicles. The most intensely used (and most fossil fuel-consuming) motor vehicles should be the first to transition to low emission technology, including light and heavy goods vehicles and public transport vehicles.
 
@@ -35,11 +35,11 @@ The primary objective of "Shift" measures is to provide attractive and convenien
 
 When planning for this transition, it will be key to design the measures to be implemented from a just transition perspective in order to minimise disproportionate impacts on specific car dependent groups.
 
-## **Challenges**
+## Challenges
 
 To create a more sustainable and efficient transport system across both urban and rural Ireland, it is essential to develop targeted strategies and policies that not only address the unique challenges faced by captive car users but also encourage and facilitate the choice of more sustainable modes for those who have viable options already in place and lower emissions transport where this is not possible. By considering the diverse needs of the national car-dependent population, the country can promote more equitable and effective demand management solutions that benefit both individual car users and the transport ecosystem. In the context of just transition, it is critical to focus and target supports to the most vulnerable captive car users when considering transport demand management.
 
-## **Improve**
+## Improve
 
 The primary objective of "Improve" measures is to decrease the carbon emissions per kilometre travelled by enhancing the efficiency, sustainability, and overall quality of transport systems. These measures are targeted at improving the GHG efficiency of residual vehiclebased transport or the efficiency of the network itself. While less directly transformative than avoid and shift measures in terms of behaviour, fleet electrification and biofuels will continue to play a pivotal role in decarbonising transport, particularly for populations living in more isolated areas. Measures within this category will focus on preserving and creating new jobs, and the affordability of new technologies.
 
@@ -65,7 +65,7 @@ In terms of financial impacts, these include the risk of subsidising or providin
 
 Inadequate or unsafe infrastructure for pedestrians and cyclists is another critical issue, as the lack of well-designed paths and lanes can discourage individuals from choosing active modes. Additionally, the perceived time constraints associated with active travel, especially in comparison to the speed and efficiency of car travel, may dissuade individuals from making the shift. To provide convenient public transport alternatives to captive car users, CAP23 notes that the level of service enhancements needed to drive the required modal shift is significant (e.g. NTA modelling work applies a 3-fold increase in service frequency to drive modal shift). Not only will costs of existing services need to be met, but delivering the required modal shift to public transport is predicated on significant further expansion in services and frequency. Greater clarity as to the availability of current funding over
 
-## **Conclusion and** **Recommendations**
+## Conclusion and Recommendations
 
 In line with CAP23, a targeted communications strategy is being undertaken to promote action being taken by Government, and the citizen's role, in climate action in the transport sector. In the first instance, this sub-group recognised the need to challenge the deeply ingrained car-
 

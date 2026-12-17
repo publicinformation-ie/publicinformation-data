@@ -2,7 +2,7 @@
 
 In total, 161 actions were scheduled for delivery and reporting in Q4 2023. An implementation rate of 60% was achieved, with 96 actions completed on time. Delivery rates by responsible Department for actions due this quarter are detailed in Table 1. Table 2 outlines delivery rates by sector to date (combining delivery from Q1, Q2, Q3 and Q4 of CAP23), reflective of the whole-of-government effort required to reduce emissions across our economy and society.
 
-**Table 1** **Delivery rate by Department on Q4** **2023 measures**
+**Table 1 Delivery rate by Department on Q4 2023 measures**
 
 | Department | Q4 Complete actions | Q4 Delayed actions | No. of Q4 actions due | Delivery Rate |
 | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ In total, 161 actions were scheduled for delivery and reporting in Q4 2023. An i
 | Dept. of Social Protection (DSP) | 1 | 0 | 1 | 100% |
 | TOTAL | 96 | 65 | 161 | 60% |
 
-**Table 2** **Sectoral Delivery to date under CAP23 (combining Q1, Q2, Q3** **and Q4** **delivery)**
+**Table 2 Sectoral Delivery to date under CAP23 (combining Q1, Q2, Q3 and Q4 delivery)**
 
 | CAP23 Sector | No. of actions due | Complete | Delayed | Delivery Rate |
 | --- | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ In total, 161 actions were scheduled for delivery and reporting in Q4 2023. An i
 
 Overall CAP23 implementation stands at 65% to date (188 of 290 actions completed by year end). The breakdown of delivery by quarter is contained in Table 3.
 
-**Table 3** **CAP23 Implementation to end of Q4** **2023**
+**Table 3 CAP23 Implementation to end of Q4 2023**
 
 |  | Measures Completed in the Quarter | Measures Subsequently Delivered | Total Measures Delivered to Date | Measures still Delayed | Delivery Rate |
 | --- | --- | --- | --- | --- | --- |

@@ -12,7 +12,7 @@ Depending on the nature of the project, focus areas for the quality audit of rur
 
 In relation to rural offline cycleways, quality audits shall be undertaken at the Stage 1, Stage 2, and Stage 3 road safety audit points. A quality audit report shall be prepared at these intervals summarising the issues raised. Items should be presented as a series of recommendations and considerations. Refer to **Appendix A** for quality audit requirements.
 
-## **4.3** **Inclusive Design** **/** **Safety and Security**
+## 4.3 Inclusive Design / Safety and Security
 
 ![](assets/p027-f01.webp)
 ![](assets/p027-f02.webp)
@@ -21,21 +21,21 @@ Safety and the perception of safety are shaped by the design (hard and soft desi
 
 Lighting and high visibility at crossings, terminations, and transition zones indirectly improves safety and the perception of safety. Judicious use of wayfinding and directional signage also serve to improve safety on cycleways. The perceived safety of users, however, extends beyond design and operation measures such as the inclusion of the foregoing or CCTV or other in an area, it is cumulatively about how a space feels to users in the context of design, sense of place, community, and passive surveillance. These, allied with design - although not an exhaustive list - are important to delivering inclusive design.
 
-Consideration is required during the development of rural cycleways to maximise safety and the perception of safety. In this regard, reference and regard may be had to the following recent TII documentation when developing rural offline cycleways, including national and regional greenways. These are *TII's Travelling in a Woman's Shoes* publication and *TII Publication GE-GEN-01007*  *Applying a Gender Lens to TII Public Transport Projects*. The latter contains design guidance that supports the implementation of a design that accommodates the needs of people with respect to enhancing personal security, better understanding of their travel needs (particularly, those who are responsible for care giving duties), and the inclusion of public life into the design.
+Consideration is required during the development of rural cycleways to maximise safety and the perception of safety. In this regard, reference and regard may be had to the following recent TII documentation when developing rural offline cycleways, including national and regional greenways. These are *TII's Travelling in a Woman's Shoes* publication and *TII Publication GE-GEN-01007 Applying a Gender Lens to TII Public Transport Projects*. The latter contains design guidance that supports the implementation of a design that accommodates the needs of people with respect to enhancing personal security, better understanding of their travel needs (particularly, those who are responsible for care giving duties), and the inclusion of public life into the design.
 
-## **4.4** **Rural Cycleway (Offline & Greenway) Layout Design** **Requirements**
+## 4.4 Rural Cycleway (Offline & Greenway) Layout Design Requirements
 
 As noted, this standard shall be read and applied in conjunction with complementary design documents – both external and internal to TII Publications (Standards and Technical).
 
-In relation to TII Publications (Standards and Technical), the Designer shall take account of integration and interface requirements associated with, including but not limited to, the documents outlined within **Figure 4.1**. Necessarily, these standards and guidelines shall be read and applied in conjunction with this standard (DN-GEO-03047) and the outline list of standards and guidelines outlined within **Figure**  **1.1** (for further guidelines, including environmental guidelines, refer to https://www.tiipublications.ie/ and https://www.tii.ie/technical-services/environment/).
+In relation to TII Publications (Standards and Technical), the Designer shall take account of integration and interface requirements associated with, including but not limited to, the documents outlined within **Figure 4.1**. Necessarily, these standards and guidelines shall be read and applied in conjunction with this standard (DN-GEO-03047) and the outline list of standards and guidelines outlined within **Figure 1.1** (for further guidelines, including environmental guidelines, refer to https://www.tiipublications.ie/ and https://www.tii.ie/technical-services/environment/).
 
-**Figure 4.1** **TII Publications (Standards & Guidelines)**
+**Figure 4.1 TII Publications (Standards & Guidelines)**
 
-## **4.5** **Rural Cycleway (Offline & Greenway) Design Criteria**
+## 4.5 Rural Cycleway (Offline & Greenway) Design Criteria
 
 This section provides design criteria for rural offline cycleways, including national and regional greenway infrastructure. **Table 4.2** tabulates key requirements with this expanded upon in the following subsections.
 
-**Table 4.2** **Rural Cycleway (Offline and Greenway) Design Requirements**
+**Table 4.2 Rural Cycleway (Offline and Greenway) Design Requirements**
 
 | Design Heading | Parameter | Requirement | Standard / Section Reference |
 | --- | --- | --- | --- |
@@ -70,9 +70,6 @@ This section provides design criteria for rural offline cycleways, including nat
 | Junction Visibility | 'X' – Distance Desirable Min. | 4.0m | DN-GEO-03031 DN-GEO-03060 Refer to Table 4.12 of this document |
 | X' – Distance One Step Below Desirable Min. | 2.0m |  |
 | 'Y' – Distance. | Varies | DN-GEO-03031 DN-GEO-03060 |
-
-| Design Heading | Parameter | Requirement | Standard / Section Reference |
-| --- | --- | --- | --- |
 |  |  |  | Refer to Table 4.13 of this document |
 |  |  |  | Refer to Table 4.14 of this document |
 | Overbridge / Underbridge Requirements | Refer Section 4.5.5, Section 4.5.6, and Section 5.5.3. | |

@@ -1,6 +1,6 @@
 # Measures to Deliver Target Impact
 
-### 10.3.1 Public Sector Climate Action Mandate
+#### 10.3.1 Public Sector Climate Action Mandate
 
 The Public Sector Climate Action Mandate applies to all bodies covered by decarbonisation targets, except for Local Authorities, Commercial Semi-State Bodies, and the School Sector. The mandate highlights the main climate action objectives for public bodies and will be reviewed annually. All public sector bodies are encouraged to avail of the SEAI's Partnership Programme, irrespective of whether the mandate applies or not. Support is available for implementing the mandate and for climate action more generally.
 
@@ -62,7 +62,7 @@ The Public Sector Climate Action Mandate applies to all bodies covered by decarb
 - 4.4 The public sector will not install heating systems that use fossil fuels after 2023, in (1) new buildings, and (2) "major renovation" retrofit projects as defined in the Energy Performance of Buildings Directive (EPBD) unless at least one of the following exceptions applies:
   - ` The fossil-fuel use is only through using electricity from the grid.
   - ` There is no technically viable non-fossil alternative (generally only related to applications for a purpose other than space heating).
-  - ` The installation of a renewable space heating system would increase final CO2 emissions.
+  - ` The installation of a renewable space heating system would increase final CO<sup>2</sup> emissions.
   - ` The fossil-fuel use is provided for backup, peaking, or operational purposes (and makes up less than 10% of annual heating energy).
   - ` Where the direct replacement of existing fossil fuel heating is required for an emergency maintenance purpose.
 - 4.5. In relation to existing buildings:
@@ -74,15 +74,15 @@ The Public Sector Climate Action Mandate applies to all bodies covered by decarb
 - 4.6 Procure (purchase or lease) only zero-emissions vehicles from the end of 2022, enabling Ireland to go beyond the requirements of the EU Directive, amending Directive 2009/33/EC on the promotion of clean and energy-efficient road transport vehicles (EU Directive 2019/1161, the Clean Vehicle Directive) and act as an international leader in this area. An exception applies where the vehicle is exempt under European Communities (Clean and Energy-Efficient Road Transport Vehicles) (Amendment) Regulations (S.I. 381 of 2021). Public sector procurement contracts for delivery and haulage should specify zero-emissions vehicles where possible.
 - 4.6.1 As an enabler for the switch to zero-emissions vehicles and meeting Climate Action Plan targets, in 2024 public sector bodies with a vehicle fleet should develop a plan for installation of charging infrastructure in relevant locations. The plan should align installation of infrastructure with timelines for decarbonisation of the body's fleet. The plan should be included in the body's Climate Action Roadmap.
 
-### 10.3.2. Reporting
+#### 10.3.2. Reporting
 
 Progress on the implementation of the mandate will be tracked through the SEAI M&R system using a "comply and explain" approach. Each public sector body's Climate and Sustainability Champion has responsibility for reporting annually on the mandate, which can be viewed as an opportunity and mechanism for public sector bodies to demonstrate the exemplar nature of their climate action measures.
 
-### 10.3.3. Role of Energy Performance Officers
+#### 10.3.3. Role of Energy Performance Officers
 
 Since the 2017 Public Sector Energy Efficiency Strategy all public sector bodies are obliged to appoint an Energy Performance Officers (EPOs) from within their senior management team. EPOs lead on setting annual energy savings targets for their organisation, ensuring the implementation of required actions, as well as the timely and accurate reporting of data on the SEAI M&R system. The well-established EPO role remains in place and is a critical pillar in terms for the achievement of public sector energy efficiency and decarbonisation goals. The Public Sector Climate Action Mandate requires the appointment of a Climate and Sustainability Champion for each public sector body. It is for each public body to decide if the Champion and EPO are the same or a different member of the senior management team.
 
-### 10.3.4. Climate Action Roadmaps
+#### 10.3.4. Climate Action Roadmaps
 
 Each public sector body to which the mandate applies, will develop a Climate Action Roadmap, setting out how it will deliver on its energy efficiency and emissions reduction targets. The SEAI and the EPA have published guidance for preparing roadmaps.
 
@@ -98,33 +98,33 @@ From 2024 onwards, all Climate Action Roadmaps should be published. More detail 
 
 | Government Departments | Public Sector bodies | |
 | --- | --- | --- |
-| From 2024 onwards, Government Departments are required to submit their Climate Action Roadmaps to the Department of the Environment, Climate, and Communications,57 and to the Sustainable Energy Authority of Ireland. | Public sector bodies are required to submit their Climate Action Roadmaps to Climate and Sustainability Champions in parent Departments, and to the Sustainable Energy Authority of Ireland. |
+| From 2024 onwards, Government Departments are required to submit their Climate Action Roadmaps to the Department of the Environment, Climate, and Communications,<sup>57</sup> and to the Sustainable Energy Authority of Ireland. | Public sector bodies are required to submit their Climate Action Roadmaps to Climate and Sustainability Champions in parent Departments, and to the Sustainable Energy Authority of Ireland. |
 
-### 10.3.5. Reduce Your Use Campaign
+#### 10.3.5. Reduce Your Use Campaign
 
 The Reduce Your Use energy efficiency campaign is designed to target reductions in energy use. In 2023, all public sector bodies implemented and promoted energy saving actions, and the campaign will be continued over the 2023/24 winter period. There will be a focus on energy management action and impact evaluation and the implementation of building and operational control procedures that sustain energy savings through effective building management. The Reduce Your Use programme applies to all public sector bodies.
 
-57 Public Sector Roadmap Guidance 2024 will set out the arrangements for submission of Government Department Roadmaps to DECC.
+<sup>57</sup> Public Sector Roadmap Guidance 2024 will set out the arrangements for submission of Government Department Roadmaps to DECC.
 
 Box 10.4 – Public Sector Climate Strategy, Mandate and Roadmaps
 
 ### Climate Action Strategy Climate Action Mandate Climate Action Roadmaps The Public Sector Climate Action Strategy, published in March 2023, sets out the leadership and governance structures that are essential for the achievement of meaningful climate action in the public sector. It runs from 2023 to 2025 and supports the public sector to lead the way on climate action towards our 2030 targets. To support public sector bodies leading by example, the Climate Action Mandate applies to all bodies covered by decarbonisation targets, except for Local Authorities, Commercial Semi-State Bodies, and the School Sector. The mandate highlights what public sector bodies must do and how they must prioritise their climate action. The mandate requires that public sector bodies put in place a Climate Action Roadmap and update it annually. This roadmap is the path by which the public sector body will implement the mandate. Updated guidance is provided each year to support public sector bodies in developing their roadmaps.
 
-### 10.3.7. Public Sector Bodies to which the Public Sector Mandate does not apply
+#### 10.3.7. Public Sector Bodies to which the Public Sector Mandate does not apply
 
-The public sector climate action mandate does not apply to Commercial Semi-State Bodies (CSB), the School Sector, or Local Authorities.58
+The public sector climate action mandate does not apply to Commercial Semi-State Bodies (CSB), the School Sector, or Local Authorities.<sup>58</sup>
 
 ### *Commercial Semi-State Bodies*
 
 The Climate Action Framework for the Commercial Semi-State sector was introduced to assist each CSB with demonstrating its commitment to playing a leading role in assisting Ireland in meeting its climate ambitions. The framework was approved by Government in July 2022. In 2023, NewERA provided the Department of the Environment, Climate and Communications (DECC) with the first of its biannual monitoring reports, setting out implementation progress to date. The report notes a high level of adoption of the framework and its commitments. On behalf of the Minister for the Environment, Climate and Communications, NewERA intends to prepare guidance, where useful, and facilitate knowledge sharing workshops with CSBs and other key stakeholders, in relation to the implementation of certain framework commitments.
 
-58 Local authorities covered in chapter 19 of the Climate Action Plan.
+<sup>58 </sup>Local authorities covered in chapter 19 of the Climate Action Plan.
 
 ### *School Sector*
 
-The first School Sector Climate Action Mandate was published in 2023 and will be reviewed and published annually.59 The School Sector Technical Climate Action Roadmap 2023 to 2030 was also published in 2023.60 This sets out a trajectory and details the programmes that will contribute to 2030 and 2050 targets. The School Energy Retrofit Pathfinder Programme has already retrofitted 53 schools across Ireland, with work on an additional 11 schools currently underway. This programme is paving the way for a much larger national programme for the decarbonisation of schools built prior to 2008.
+The first School Sector Climate Action Mandate was published in 2023 and will be reviewed and published annually.<sup>59</sup> The School Sector Technical Climate Action Roadmap 2023 to 2030 was also published in 2023.<sup>60</sup> This sets out a trajectory and details the programmes that will contribute to 2030 and 2050 targets. The School Energy Retrofit Pathfinder Programme has already retrofitted 53 schools across Ireland, with work on an additional 11 schools currently underway. This programme is paving the way for a much larger national programme for the decarbonisation of schools built prior to 2008.
 
-### 10.3.8. Capacity of the Public Sector to Deliver Climate Action
+#### 10.3.8. Capacity of the Public Sector to Deliver Climate Action
 
 Due to the critical but complex nature of climate action, particularly on a whole of Government basis, it is imperative that the public sector has the ability to undertake such action. In 2022, the Climate Action Delivery Board (CADB) requested that a review be undertaken to assess the capacity and capability of the Civil Service to address the challenges of climate change and deliver on the Government's policy responses to it. The Institute of Public Administration was contracted by the Department of Public Expenditure, NDP Delivery and Reform to undertake the independent review. Throughout late 2022 and 2023, this included reviewing international best practice in this area and conducting in-depth interviews and focus groups with participation across all Government Departments, various Government Agencies, the Climate Change Advisory Council, research institutions, and local government to collate their experiences and ideas for improvement.
 
@@ -134,39 +134,39 @@ The final recommendations from this review are for presentation to the CADB for 
 
 Guidance was issued by the DECC in 2023 in relation to the provision of climate action leadership training for senior grades in Government Departments and public sector bodies. DECC will continue to work with OneLearning to develop centralised climate training available to civil servants of all grades to be rolled out in 2024.
 
-### 10.3.9. Circular Economy and Green Public Procurement
+#### 10.3.9. Circular Economy and Green Public Procurement
 
 The Whole of Government Circular Economy Strategy was published in December 2021. A key objective is to promote public sector leadership in adopting circular economy policies and practices. The public sector must be a driving force for Ireland's move to a circular economy, characterised by behaviours and business models that reduce consumption; design-out waste; ensure resource recycling; and deliver sustainable economic growth.
 
-59 School Sector Climate Action Mandate: https://www.gov.ie/en/publication/a1673-school-sector-climateaction-mandate/
+<sup>59 </sup>School Sector Climate Action Mandate: https://www.gov.ie/en/publication/a1673-school-sector-climateaction-mandate/
 
-60 School Sector Technical Climate Action Roadmap 2023 – 2030; https://www.gov.ie/en/ publication/4b730-school-sector-technical-climate-action-roadmap-2023-to-2030/
+<sup>60</sup> School Sector Technical Climate Action Roadmap 2023 – 2030; https://www.gov.ie/en/ publication/4b730-school-sector-technical-climate-action-roadmap-2023-to-2030/
 
 Green Public Procurement (GPP) policies will play a vital part in reducing our global carbon impact and protecting our natural resources and the environment.
 
 GPP is acknowledged as a vital policy lever in meeting environmental policy objectives. In Ireland public bodies spend an estimated €18.5 billion a year on goods, services and works. This provides Ireland's public sector with significant influence to stimulate and actively encourage the provision of more resource-efficient, low carbon, less polluting goods, services and works across the public sector. A new Green Public Procurement Strategy and Action Plan is currently being prepared and is expected to be finalised and published in early Q1 2024.
 
-### 10.3.10. Ambitious Cross-cutting Decarbonisation
+#### 10.3.10. Ambitious Cross-cutting Decarbonisation
 
 ### *Retrofitting and Improving the Energy Efficiency of Public Sector Buildings*
 
-There are between 12,500 and 13,700 buildings in the public sector, including approximately 4,000 schools in the school sector and 1,000 buildings in the commercial semi-State sector. Buildings account for 44-50%61 of the energy consumed by the public sector and almost half of total energy-related GHG emissions.
+There are between 12,500 and 13,700 buildings in the public sector, including approximately 4,000 schools in the school sector and 1,000 buildings in the commercial semi-State sector. Buildings account for 44-50%<sup>61</sup> of the energy consumed by the public sector and almost half of total energy-related GHG emissions.
 
-Analysis of data for 202162 reported to SEAI by 345 public bodies and 2,898 schools (representing 99% of the energy consumption of the sector) shows combined total primary energy consumption was 9,787 GWh, and total energy related GHGs were 1,782 KtCO2. Non-electricity GHG emissions had decreased by 2.7% from the greenhouse gas baseline, while total emissions had decreased by 14.1%. SEAI supports retrofitting and improving the energy efficiency and decarbonisation of public buildings.
+Analysis of data for 2021<sup>62</sup> reported to SEAI by 345 public bodies and 2,898 schools (representing 99% of the energy consumption of the sector) shows combined total primary energy consumption was 9,787 GWh, and total energy related GHGs were 1,782 KtCO2. Non-electricity GHG emissions had decreased by 2.7% from the greenhouse gas baseline, while total emissions had decreased by 14.1%. SEAI supports retrofitting and improving the energy efficiency and decarbonisation of public buildings.
 
 ### *Decarbonisation of Public Sector Fleet*
 
-Emissions from transport account for about 30% of the public sector's overall GHG emissions, the second largest portion after buildings. Electrifying the vehicle fleets of public sector organisations63 – those that are used for the performance of the functions of that organisation – and encouraging more sustainable commuting and businessrelated travel by public sector employees are key elements of public sector transport decarbonisation.
+Emissions from transport account for about 30% of the public sector's overall GHG emissions, the second largest portion after buildings. Electrifying the vehicle fleets of public sector organisations<sup>63</sup> – those that are used for the performance of the functions of that organisation – and encouraging more sustainable commuting and businessrelated travel by public sector employees are key elements of public sector transport decarbonisation.
 
 DECC and the Department of Transport have engaged with the SEAI in relation to the treatment of "emissions recognition" with respect to public sector 2030 GHG emissions reduction targets in the context of transport services. The framework for determining if a societal emissions reduction project(s) is/are eligible for recognition has been explored. The process for calculating GHG emission reductions from eligible projects is being developed by the SEAI in collaboration with DECC and in consultation with the Department of Transport. The processes by which public sector bodies can apply for an "emissions recognition" of a project(s) and for calculating wider societal GHG emissions reduction will be piloted in the transport sector.
 
-61 SEAI Annual Report on Public Sector Energy Performance, section 3.3.
+<sup>61 </sup>SEAI Annual Report on Public Sector Energy Performance, section 3.3.
 
-62 SEAI Public Sector Results: https://www.seai.ie/business-and-public-sector/public-sector/monitoringand-reporting/public-sector-results/
+<sup>62 </sup>SEAI Public Sector Results: https://www.seai.ie/business-and-public-sector/public-sector/monitoringand-reporting/public-sector-results/
 
-63 Public transport decarbonisation (e.g., bus, taxi, and rail), is dealt with in Chapter 16: Transport.
+<sup>63 </sup>Public transport decarbonisation (e.g., bus, taxi, and rail), is dealt with in Chapter 16: Transport.
 
-### 10.3.11. Financing and Funding
+#### 10.3.11. Financing and Funding
 
 It is a legal requirement that the Climate Action Plan represents the best possible value for money consistent with the sustainable management of the public finances. Estimation of the costs and effects of measures under consideration should, therefore, form a core element of each Department's work on annual updates to the Climate Action Plan. Furthermore, this work should be integrated with the annual budget cycle, so knowledge of the costs and value for money of proposed actions can feed into Department's financial planning and prioritisation for the year ahead, in line with agreed allocations.
 

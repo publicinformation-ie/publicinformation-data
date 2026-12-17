@@ -86,7 +86,6 @@ The Department of the Taoiseach oversees the reporting process that monitors the
 | DART | Dublin Area Rapid Transit |
 | DAFM | Department of Agriculture, Food and Marine |
 | D/Education | Department of Education |
-|  |  |
 | DEAP | Dwelling Energy Assessment Procedure |
 | DECC | Department of the Environment, Climate and Communications |
 | DESS | Decarbonised Electricity System Study |

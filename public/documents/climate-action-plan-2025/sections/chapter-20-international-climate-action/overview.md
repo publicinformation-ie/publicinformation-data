@@ -8,7 +8,7 @@ International 20 Climate Action
 
 ### State of Play
 
-- 2024 continues to see new global temperature records, with June marking a 12-month period in which each month was recorded as the hottest on record according to EU Copernicus Climate Change Service;45
+- 2024 continues to see new global temperature records, with June marking a 12-month period in which each month was recorded as the hottest on record according to EU Copernicus Climate Change Service;<sup>45</sup>
 - The first Global Stocktake (GST) which was completed at the UNFCCC COP28 meeting assessed that, on its current course, the world has not done enough to achieve the Paris Agreement temperature goal or to keep the 1.5°C limit in reach;
 - At COP29, the parties were able to agree on a new goal consisting of two parts: 'core' financing of at least USD 300 billion annually by 2035, and an 'additional layer' of up to USD 1.3 trillion primarily encompassing private financing.
 
@@ -21,7 +21,7 @@ International 20 Climate Action
 - Ireland's climate diplomacy will continue to promote the voices of those who are most vulnerable to climate change, championing a human rights-based and inclusive approach to global climate action;
 - Ireland will continue to scale up its international climate finance, maintaining our focus on support for climate resilience and adaptation, while also expanding to support other priorities such as responding to Loss and Damage and biodiversity protection and restoration.
 
-45 July was second warmest on record, ending record-breaking 13-month streak | Copernicus
+<sup>45</sup> July was second warmest on record, ending record-breaking 13-month streak | Copernicus
 
 ## 20.1 Introduction
 
@@ -77,7 +77,7 @@ Ireland continues to be a strong supporter of the work of the IPCC and promotes 
 
 ### 20.3.2 Gender, Youth and Climate Action
 
-There have been continuing developments in the increasingly prominent intersection between human rights and the environment and specifically the right to a clean, healthy and sustainable environment. In April 2024, the European Court of Human Rights (ECtHR) delivered its rulings on the cases of *Duarte Agostinho and Others v. Portugal and Others*  *('Duarte'), Verein KlimaSeniorinnen Schweiz and Others v. Switzerland* ('Swiss Case'), and *Carême*  *v. France*. Ireland was a respondent in Duarte and provided written observations and oral submissions as a third party in the Swiss Case. The rulings of the ECHR in these cases will be relevant in future case law regarding the right to a healthy environment and Ireland is considering their impact.
+There have been continuing developments in the increasingly prominent intersection between human rights and the environment and specifically the right to a clean, healthy and sustainable environment. In April 2024, the European Court of Human Rights (ECtHR) delivered its rulings on the cases of *Duarte Agostinho and Others v. Portugal and Others ('Duarte'), Verein KlimaSeniorinnen Schweiz and Others v. Switzerland* ('Swiss Case'), and *Carême v. France*. Ireland was a respondent in Duarte and provided written observations and oral submissions as a third party in the Swiss Case. The rulings of the ECHR in these cases will be relevant in future case law regarding the right to a healthy environment and Ireland is considering their impact.
 
 Continuing its support of gender-sensitive climate action, Ireland has partnered with the Global Alliance for Green and Gender Action (GAGGA), a women-led, Global-South focused consortium supporting gender-just climate activism. GAGGA works to strengthen local women's leadership in inclusive lobbying and advocacy for gender-just mitigation and adaptation processes. In line with Ireland's strong focus on locally-led development, GAGGA's funding mechanism operates in support of locally-led solutions, ensuring that funds reach organisations directly.
 

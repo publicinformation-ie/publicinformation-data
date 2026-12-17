@@ -3,7 +3,7 @@
 ![](assets/p215-f01.webp)
 ![](assets/p215-f02.webp)
 
-### **NOTES:**
+### NOTES:
 
 - 1. Part-time (off-peak) on-road loading facility adjacent to cycle track - for constrained locations only.
 - 2. Preferably stepped cycle track, 60mm below footpath level and 60mm above carriageway.
@@ -12,11 +12,11 @@
 - 5. Loading cage to be clearly marked, together with times of operation.
 - 6. Refer also to TL 102 for typical layout and details for stepped cycle track.
 
-### **ROAD MARKINGS** **(Refer to TSM Chapter 7)**
+### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-### **KEY DIMENSIONS**
+### KEY DIMENSIONS
 
-### **KEY FEATURES**
+### KEY FEATURES
 
 **f1** Pole with sign P 051 on side f1 (Locate 500mm from edge of cycle track)
 
@@ -40,7 +40,7 @@ RRM 009
 
 ![](assets/p215-f03.webp)
 
-## **TL113 Cycle Track behind in-line Loading Bay**
+## TL113 Cycle Track behind in-line Loading Bay
 
 Cyclist perspective view approaching on road loading facility
 

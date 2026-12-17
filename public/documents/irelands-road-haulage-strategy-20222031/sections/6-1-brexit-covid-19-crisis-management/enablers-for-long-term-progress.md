@@ -1,6 +1,6 @@
 # Enablers for Long-Term Progress
 
-### **Data Sharing for Improved Policymaking**
+### Data Sharing for Improved Policymaking
 
 Following the completion of the data project to map current data availability (Action 2), the next step will be to engage with stakeholders to identify data sources or data collection points which can be used to fill the data gaps. This will include the evaluation of a data repository for haulage and freight and explore the opportunities this might offer to inform evidence-based decision-making and to test different policy scenarios.
 

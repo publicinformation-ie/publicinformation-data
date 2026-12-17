@@ -1,6 +1,6 @@
 # Musters and Drills for Emergency Procedures
 
-- .1 The master and crew shall comply with the *Merchant Shipping (Musters) (Fishing Vessels)*  *Regulations, 1993* (S.I. No. 48 of 1993).
+- .1 The master and crew shall comply with the *Merchant Shipping (Musters) (Fishing Vessels) Regulations, 1993* (S.I. No. 48 of 1993).
 - .2 The master of a fishing vessel of 12 metres or more in length shall ensure that the crew are instructed, trained and drilled in the use of the life-saving and fire-fighting equipment on the vessel, and that each member of the crew is aware of the location on the vessel of such equipment.
 - .3 This aforesaid instruction and training shall be given before the vessel commences a voyage with a new crew, or new member of the crew, and thereafter at monthly intervals.
 - .4 Life-saving and fire-fighting equipment on a fishing vessel of 12 metres or more in length shall be inspected by the master at intervals of not more than one month.

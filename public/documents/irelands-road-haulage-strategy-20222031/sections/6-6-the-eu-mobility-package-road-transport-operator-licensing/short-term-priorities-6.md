@@ -1,6 +1,6 @@
 # Short-Term Priorities
 
-### **Implementation of EU Mobility Package**
+### Implementation of EU Mobility Package
 
 Along with introducing the new rules, a priority for the Department of Transport will be providing information for operators on the new EU rules. The Department will continue to engage with stakeholders regarding the proper implementation and effective enforcement of new EU rules relating to the haulage sector and will communicate with operators regarding their new responsibilities to ensure effective domestic enforcement.
 
@@ -14,7 +14,7 @@ D/Transport, RSA
 
 Implement the EU Mobility Package
 
-#### **Transport Manager Certificate of Professional Competence (TM CPC)**
+#### Transport Manager Certificate of Professional Competence (TM CPC)
 
 Every road transport undertaking must hold an Operator Licence in order to operate for hire or reward, and one of the conditions of the licence is that the operator must have a qualified Transport Manager. A Certificate of Professional Competence in Road Transport Management (TM CPC) is a qualification that allows the holder to act as transport manager in a road transport undertaking.
 
@@ -42,7 +42,7 @@ D/Transport
 
 Finalise the review of the Transport Managers CPC regime and establish an implementation plan based on its recommendations
 
-#### **New IT System for Road Transport Operator Licensing**
+#### New IT System for Road Transport Operator Licensing
 
 and awarding of a contract to replace the current RTOL IT Licensing System was completed at the end of 2022. Design and build of the new system will commence in early 2023.
 

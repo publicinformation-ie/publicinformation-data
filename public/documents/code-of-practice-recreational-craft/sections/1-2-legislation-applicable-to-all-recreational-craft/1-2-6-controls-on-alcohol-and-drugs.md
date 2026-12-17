@@ -1,6 +1,6 @@
 # Controls on alcohol and drugs
 
-**Be responsible – do not be under**  **the influence of alcohol or drugs**  **during a trip**
+**Be responsible – do not be under the influence of alcohol or drugs during a trip**
 
 More information on PFD/lifejackets is set out in Appendix 5.
 

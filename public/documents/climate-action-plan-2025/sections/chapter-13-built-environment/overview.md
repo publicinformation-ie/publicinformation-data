@@ -34,7 +34,7 @@ The first carbon budget allocates 36 MtCO2eq. for the two sectoral emissions cei
 
 #### *Standards and Regulations*
 
-The CCAC's 2024 review of the built environment noted an urgent need to reduce and ultimately phase out Ireland's fossil fuels and replace heating systems with lowcarbon alternatives such as heat pumps and district heating systems. In support of these goals, fossil fuel boilers have already been effectively phased out in new dwellings and Government has approved the General Scheme of the Heat (Networks and Miscellaneous Provisions) Bill 2024. Furthermore, a roadmap to phase out fossil fuel boilers in existing buildings is being prepared under the auspices of the Heat and Built Environment Taskforce to align with EPBD (Energy Performance of Buildings Directive) requirements. An embodied GHG emissions calculation methodology is under development for Q3 2025 by SEAI which will be aligned with EPBD embodied GHG reporting requirements.
+The CCAC's 2024 review of the built environment noted an urgent need to reduce and ultimately phase out Ireland's fossil fuels and replace heating systems with low-carbon alternatives such as heat pumps and district heating systems. In support of these goals, fossil fuel boilers have already been effectively phased out in new dwellings and Government has approved the General Scheme of the Heat (Networks and Miscellaneous Provisions) Bill 2024. Furthermore, a roadmap to phase out fossil fuel boilers in existing buildings is being prepared under the auspices of the Heat and Built Environment Taskforce to align with EPBD (Energy Performance of Buildings Directive) requirements. An embodied GHG emissions calculation methodology is under development for Q3 2025 by SEAI which will be aligned with EPBD embodied GHG reporting requirements.
 
 #### *EU Legislation and Standards*
 
@@ -50,7 +50,7 @@ The general scheme of the proposed Heat Bill has been approved by Government and
 
 The legislation will: support the development and expansion of district heating networks by public, private and utility actors; ensure price protections for new district heating customers and existing communal heating consumers; provide for a licencing regime for suppliers, builders and operators of district heating; provide pathway provisions for State ownership of privately developed heat networks; and provide for plan-led development of heat networks. Furthermore, building on the National Heat Study, a Heat Policy Statement will be published for public consultation and the terms and conditions for the Support Scheme for Renewable Heat are being updated to accommodate funding support for large scale district heating projects.
 
-To further support the decarbonisation of the heat sector, Government has agreed to the introduction of the Renewable Heat Obligation (RHO), with scheme parameters now being finalised for approval. The RHO will obligate suppliers over a certain threshold to ensure a proportion of the energy they supply is renewable, and it will incentivise the production of indigenously produced biomethane, in line with the *National Biomethane*  *Strategy* published in 2024.
+To further support the decarbonisation of the heat sector, Government has agreed to the introduction of the Renewable Heat Obligation (RHO), with scheme parameters now being finalised for approval. The RHO will obligate suppliers over a certain threshold to ensure a proportion of the energy they supply is renewable, and it will incentivise the production of indigenously produced biomethane, in line with the *National Biomethane Strategy* published in 2024.
 
 The Infrastructure, Climate and Nature Fund (ICNF) announced by the Government in Budget 2024 offers one potential funding source to support the delivery of measures to reduce emissions in the built environment sector.
 
@@ -60,35 +60,35 @@ The policies and measures introduced under the National Residential Retrofit Pla
 
 ![](assets/p106-f01.webp)
 
-#### *Developments under the National Residential Retrofit Plan during* *2024 include:*
+#### *Developments under the National Residential Retrofit Plan during 2024 include:*
 
 ### Pillar 1 Driving Demand and Activity
 
-**The Warmer Homes Scheme is delivering a greater volume of deeper and more complex**  **upgrades for households at risk of energy poverty with significantly shorter wait times.**
+**The Warmer Homes Scheme is delivering a greater volume of deeper and more complex upgrades for households at risk of energy poverty with significantly shorter wait times.**
 
-**New and enhanced supports were introduced for projects focused solely on residential**  **upgrades; retrofitting multi-unit developments; and area-based home retrofit projects.**
+**New and enhanced supports were introduced for projects focused solely on residential upgrades; retrofitting multi-unit developments; and area-based home retrofit projects.**
 
 **In October, SEAI launched a Pilot Scheme to retrofit traditional built homes.**
 
-**In July, SEAI launched a pilot scheme to deliver additional retrofits to households at risk of**  **energy poverty, leveraging private investment from the obligated parties under the Energy**  **Efficiency Obligation Scheme.**
+**In July, SEAI launched a pilot scheme to deliver additional retrofits to households at risk of energy poverty, leveraging private investment from the obligated parties under the Energy Efficiency Obligation Scheme.**
 
-**The final report on Government's Warmth and Wellbeing pilot scheme was published in July.**  **This report shows evidence of the benefits of home energy upgrades to both the physical and**  **mental health of participants over a three-year period following their energy efficiency upgrade.**
+**The final report on Government's Warmth and Wellbeing pilot scheme was published in July. This report shows evidence of the benefits of home energy upgrades to both the physical and mental health of participants over a three-year period following their energy efficiency upgrade.**
 
-**A number of changes to SEAI scheme rules were introduced to make the process of accessing**  **heat pump grants easier for homeowners.**
+**A number of changes to SEAI scheme rules were introduced to make the process of accessing heat pump grants easier for homeowners.**
 
-**The VAT rate for the installation of heat pumps will reduce to 9%, the lowest rate allowable**  **under the VAT Directive.**
+**The VAT rate for the installation of heat pumps will reduce to 9%, the lowest rate allowable under the VAT Directive.**
 
 ### Pillar 2 Funding and Financing
 
 **In 2024, a total of €527 million was allocated to support residental retrofit across Government.**
 
-**In April, the €500 million Home Energy Upgrade Loan Scheme was launched offering retrofit**  **loans from 3%.**
+**In April, the €500 million Home Energy Upgrade Loan Scheme was launched offering retrofit loans from 3%.**
 
 ### Pillar 3 Skills and Standards
 
-**Six Nearly Zero Energy Building (NZEB)/Retrofit Centres of Excellence are operational**  **expanding availability and uptake of NZEB and retrofit upskilling/reskilling courses.**
+**Six Nearly Zero Energy Building (NZEB)/Retrofit Centres of Excellence are operational expanding availability and uptake of NZEB and retrofit upskilling/reskilling courses.**
 
-**D/FHERIS has launched a Domestic Heat Pump Installation Incentivisation Scheme for**  **plumbers seeking to upskill as SEAI-registered heat pump installers accelerating the adoption**  **of heat pumps by boosting the supply chain's installation capacity.**
+**D/FHERIS has launched a Domestic Heat Pump Installation Incentivisation Scheme for plumbers seeking to upskill as SEAI-registered heat pump installers accelerating the adoption of heat pumps by boosting the supply chain's installation capacity.**
 
 #### *Rental Sector*
 
@@ -114,7 +114,7 @@ In June 2024, Government agreed and published the *National Adaptation Framework
 
 #### *Geothermal Energy*
 
-The continued implementation of the Government's *Policy Statement on Geothermal Energy for*  *a Circular Economy* supports the sustainable use of Ireland's geothermal energy through the development of a regulatory framework and a strategy to help decarbonise the heating and cooling of buildings and industrial processes and to reduce peak loads on the electricity grid during winter. The legislation and strategy will align with policy on district heating.
+The continued implementation of the Government's *Policy Statement on Geothermal Energy for a Circular Economy* supports the sustainable use of Ireland's geothermal energy through the development of a regulatory framework and a strategy to help decarbonise the heating and cooling of buildings and industrial processes and to reduce peak loads on the electricity grid during winter. The legislation and strategy will align with policy on district heating.
 
 ## 13.3 Actions for 2025
 

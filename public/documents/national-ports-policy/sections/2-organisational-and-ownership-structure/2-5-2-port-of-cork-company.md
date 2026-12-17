@@ -10,11 +10,11 @@ Shannon Foynes Port Company is the largest bulk port in the country and handles 
 
 The company has sought to diversify into other sectors through, for example, promoting the estuary as a specialist energy hub, in particular in the emerging, experimental ocean energy sector (offshore wind and wave energy).
 
-The Port of Cork's *Strategic Development Plan*  *Review*, published in 2010, outlined the company's intention over time to relocate commercial trade to the lower harbour area at Ringaskiddy. The Port of Cork is continuing to engage with relevant stakeholders with a view to a phased implementation of this review's recommendations.
+The Port of Cork's *Strategic Development Plan Review*, published in 2010, outlined the company's intention over time to relocate commercial trade to the lower harbour area at Ringaskiddy. The Port of Cork is continuing to engage with relevant stakeholders with a view to a phased implementation of this review's recommendations.
 
 Shannon Foynes Port Company is currently undertaking a master-planning exercise with a view to outlining its vision for its development over the next 30 years. In addition, it is working with other stakeholders in the Shannon estuary area on the completion of an Integrated Framework Plan for the estuary as a whole, as provided for in the Mid-West Regional Planning Guidelines.
 
-The Government endorses the core principles underpinning the company's *Strategic Development*  *Plan Review*, and the continued commercial development of the Port of Cork Company is a key strategic objective of National Ports Policy.
+The Government endorses the core principles underpinning the company's *Strategic Development Plan Review*, and the continued commercial development of the Port of Cork Company is a key strategic objective of National Ports Policy.
 
 National Ports Policy clearly identifies as a matter of reasonable priority the improvement of the road and rail freight connections to Shannon Foynes Port. In particular, it supports the re-opening of the rail freight connection, provided it is commercially viable.
 
@@ -30,7 +30,7 @@ Table 2.5: Port of Cork Company overview
 | Profit after Interest and Tax (€'000) | 5,543 | 2,114 | 1,197 |
 | Employees | 104 | 107 | 107 |
 
-*\** *1998 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 1998 was the first full financial year as a commercial port company*
 
 Table 2.6: Shannon Foynes Port Company overview
 
@@ -42,4 +42,4 @@ Table 2.6: Shannon Foynes Port Company overview
 | Profit after Interest and Tax (€'000) | -2,945 | 1,103 | 2,728 |
 | Employees | 55 | 44 | 42 |
 
-*\** *2001 was the first full financial year of the amalgamated Shannon Foynes Port Company*
+*<sup>\*</sup> 2001 was the first full financial year of the amalgamated Shannon Foynes Port Company*

@@ -8,7 +8,7 @@
 | --- |
 | Targets |
 
-### **Measure:**
+### Measure:
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |

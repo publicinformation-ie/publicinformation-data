@@ -12,7 +12,7 @@ Project Ireland
 
 2040
 
-## **Table of Contents**
+## Table of Contents
 
 | 1. | Executive Summary | 5 |
 | --- | --- | --- |

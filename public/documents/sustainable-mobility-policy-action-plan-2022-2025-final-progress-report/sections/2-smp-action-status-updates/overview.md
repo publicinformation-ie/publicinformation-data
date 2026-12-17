@@ -16,7 +16,7 @@ For ease of reference, the following explains the action status categories in li
 
 | Category | Description |
 | --- | --- |
-| Complete | The action and related outputs in the SMP Action Plan have been fully completed. | |
+| Complete | The action and related outputs in the SMP Action Plan have been fully completed. |
 | The original action in the SMP Action Plan has progressed but has diverged in scope and/or direction impacting timescales and output definitions. Modified This reflects the need for agility and adaptability. This was introduced as a new category in the Year Three Progress Report. | |
 | Delayed | The action and related outputs in the SMP Action Plan are past their scheduled date for delivery and have not yet been fully completed. |
 

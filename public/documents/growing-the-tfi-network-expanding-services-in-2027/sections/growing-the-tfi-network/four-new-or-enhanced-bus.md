@@ -8,13 +8,13 @@ What's planned for 2027?
 
 Enhanced flexible integrated services in West Mayo
 
-## **New Route 444**
+## New Route 444
 
 Castlebar — Ireland West Airport — Charlestown
 
-## **Enhanced Route 446**
+## Enhanced Route 446
 
-## **Enhanced Route 460b**
+## Enhanced Route 460b
 
 Ballina — Béal an Mhuirthead — An Fód Dubh Increased frequency.
 
@@ -22,9 +22,9 @@ Béal an Mhuirthead — Castlebar Increased frequency
 
 ## What has recently been delivered?
 
-## **Enhanced TFI Local Link Routes**
+## Enhanced TFI Local Link Routes
 
-## **Enhanced Rail Services**
+## Enhanced Rail Services
 
 TFI Anseo Service in Achill (2025)
 
@@ -34,11 +34,11 @@ Route 454: Ballina - Castlebar (2023)
 
 Route 431: Claremorris - An Cheathrú Rua (2022)
 
-## **Enhanced TFI Local Link Routes**
+## Enhanced TFI Local Link Routes
 
 TFI Route 460a/460b: Béal an Mhuirthead - Castlebar (2022)
 
-## **Enhanced TFI Bus Éireann Routes**
+## Enhanced TFI Bus Éireann Routes
 
 Route 458: Ballina - Sligo (2023) Route 423: Clifden - Westport (2023)
 

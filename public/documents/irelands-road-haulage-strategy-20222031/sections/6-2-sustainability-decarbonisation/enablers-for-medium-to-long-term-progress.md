@@ -1,14 +1,14 @@
 # Enablers for Medium to Long-Term Progress
 
-### **European Policy - Fit for 55**
+### European Policy - Fit for 55
 
-The European Commission's proposed revision to the Alternative Fuels Infrastructure Regulation (AFIR) is part of the Fit for 55 legislative package to support the achievement of the EU's goal of carbon neutrality by 2050. As proposed, the AFIR seeks to ensure the availability and usability of a dense, widespread infrastructure network throughout the EU to facilitate a quicker transition to cleaner vehicles. The trilogue20 process to seek final agreement on the AFIR text has begun and it is expected that the Regulation will come into force next year. When finalised, the AFIR will mandate the rollout of alternative fuel infrastructure dedicated to HDV across the EU, with a strong focus on the TEN-T networks.
+The European Commission's proposed revision to the Alternative Fuels Infrastructure Regulation (AFIR) is part of the Fit for 55 legislative package to support the achievement of the EU's goal of carbon neutrality by 2050. As proposed, the AFIR seeks to ensure the availability and usability of a dense, widespread infrastructure network throughout the EU to facilitate a quicker transition to cleaner vehicles. The trilogue<sup>20</sup> process to seek final agreement on the AFIR text has begun and it is expected that the Regulation will come into force next year. When finalised, the AFIR will mandate the rollout of alternative fuel infrastructure dedicated to HDV across the EU, with a strong focus on the TEN-T networks.
 
 Deployment of EV recharging and hydrogen refuelling infrastructure for heavy-duty vehicles will be prioritised in the proposed regulation, in addition to an obligation under AFIR for Member States to update National Policy Frameworks on the use of Alternative Fuels in Transport by 2025.
 
 A minimum number of publicly accessible high powered charge points will be required to meet the future charging needs of heavy-duty electric vehicles such as large goods trucks. The Electric Vehicle Charging Infrastructure Strategy 2022-2025 is expected to set out actions regarding the creation of specific plan for delivering widescale infrastructure for charging, with an emphasis in the early years on private cars and infrastructure plans for charging for
 
-20 Trilogues are informal tripartite meetings on legislative proposals between representatives of the EU Parliament, the Council and the Commission. Their purpose is to reach a provisional agreement on a text acceptable to both the Council and the Parliament.
+<sup>20 </sup>Trilogues are informal tripartite meetings on legislative proposals between representatives of the EU Parliament, the Council and the Commission. Their purpose is to reach a provisional agreement on a text acceptable to both the Council and the Parliament.
 
 HGVs to follow; reflecting the expectation that HGVs will be slower to electrify than the car fleet.
 
@@ -46,7 +46,7 @@ D/Transport
 
 Continue to negotiate at EU level in support of an ambitious EU Green Deal and to ensure Ireland's interests are reflected in the EU Fit for 55 legislative package
 
-### **Forthcoming Hydrogen Strategy**
+### Forthcoming Hydrogen Strategy
 
 in Cork. Additionally, working with counterparts in the Northern Ireland Executive and as part of the Government's Shared Island initiative, the Department has commissioned research on the potential for cross-border cooperation to inform the approach to implement hydrogen refuelling infrastructure in both jurisdictions on the island of Ireland. The first phase of this research is underway and is assessing the options concerning safety regulation for possible future hydrogen refuelling infrastructure, including best practice and guidance on interoperability and delivery. A second phase of research (envisaged to be commenced next year) would involve a feasibility study concerning delivery of transport refuelling on a cross-border basis on the Island of Ireland, including the criteria for optimizing location and use.
 
@@ -74,7 +74,7 @@ The Department has also supported trials of three hydrogen powered double deck b
 
 Graphic from page 53
 
-### **Vehicle Taxation**
+### Vehicle Taxation
 
 commercial vehicles found that there was limited scope for behavioural change due to the lack of low-emission alternatives currently available. Future examinations will consider how to provide an emissions-based incentive while not disproportionately adding to the costs of commercial activity.
 
@@ -94,15 +94,15 @@ Continue to examine the scope for behavioural change through an emissions-based 
 
 D/Finance
 
-A 2022 Tax Strategy Group Paper21 published by the Department of Finance in September 2022 which assessed emissions-based options for taxation of
+A 2022 Tax Strategy Group Paper<sup>21</sup> published by the Department of Finance in September 2022 which assessed emissions-based options for taxation of
 
-### **Whole of Government Circular Economy Strategy**
+### Whole of Government Circular Economy Strategy
 
 The majority of the global economy as it currently functions is based on a linear model of production and consumption. This model, in which natural resources are extracted to make things that may only be consumed once before disposal, is not environmentally sustainable. The circular economy offers an alternative which promotes extending the life cycle of resources to extract the maximum value from them, then recover and repurpose products and materials at their end of life.
 
 individuals. It also seeks to identify barriers to the transition and provides for the development of sectoral Circular Economy Roadmaps for resource intensive economy sectors. The Transport sector was included in the Strategy's indicative list of sectors.
 
-*The Circular Economy and Miscellaneous Provisions*  *Act 2022* was enacted in July 2022 and provides a statutory basis for future iterations of the Circular Economy Strategy. The Act also includes a statutory requirement for the inclusions of sectoral targets and supporting actions in the Strategy. The Department of Environment, Climate and Communication is in the process of developing the necessary evidence base to underpin these sectoral targets in the second iteration of the Strategy, with a view to that document being published, on a statutory basis, towards the end of 2023.
+*The Circular Economy and Miscellaneous Provisions Act 2022* was enacted in July 2022 and provides a statutory basis for future iterations of the Circular Economy Strategy. The Act also includes a statutory requirement for the inclusions of sectoral targets and supporting actions in the Strategy. The Department of Environment, Climate and Communication is in the process of developing the necessary evidence base to underpin these sectoral targets in the second iteration of the Strategy, with a view to that document being published, on a statutory basis, towards the end of 2023.
 
 While this circular approach is already widespread in some industries, there remains significant opportunity within the automotive, freight and logistics sectors. Utilising approaches central to the philosophy of circular economy will be essential is ensuring that the expected growth in the volume of freight transport can be accompanied by the required overall reduction in emission levels to meet climate goals.
 
@@ -114,9 +114,9 @@ DECC, D/Transport
 
 Support the Whole of Government Circular Economy Strategy
 
-21 Budget 2023 Tax Strategy Group Papers
+<sup>21 </sup>Budget 2023 Tax Strategy Group Papers
 
-### **Decarbonisation Roadmap**
+### Decarbonisation Roadmap
 
 ![](assets/p055-f01.webp)
 ![](assets/p056-f01.webp)

@@ -6,7 +6,7 @@ These Functional Urban Areas support and augment the Strategic Planning Areas (S
 
 The mapping of FUAs in the Region shows the relative dominance of Dublin but also highlights the importance of larger towns and county towns that play a key role in providing employment and services for a large catchment population.
 
-### **GROWTH ENABLERS FOR THE REGION**
+### GROWTH ENABLERS FOR THE REGION
 
 The key enablers for growth across the Region align with the Growth Strategy and state the priorities for each part of the Region to meet its potential.
 
@@ -26,7 +26,7 @@ The key enablers for growth across the Region align with the Growth Strategy and
 - Promote regeneration and revitalisation of small towns and villages and support local enterprise and employment opportunities to ensure their viability as service centres for their surrounding rural areas.
 - Support rural areas by harnessing natural resources to develop renewables, recreation and tourism opportunities including green infrastructure planning and the development of an integrated network of greenways, blueways and peatways.
 
-### **Dublin City and Metropolitan Area**
+### Dublin City and Metropolitan Area
 
 The wider Dublin Metropolitan Area (DMA) metropolitan area, home to 1.4 million people in 2016, covers the continuous built up city area and includes the highly urbanised settlements of Swords, Malahide, Maynooth, Leixlip, Celbridge, Bray and Greystones, which have strong connections with the city.
 
@@ -45,11 +45,11 @@ Dublin plays a key role in attracting internationally mobile talent and investme
 
 ![](assets/p034-f01.webp)
 
-### **The Dublin - Belfast Economic Corridor**
+### The Dublin - Belfast Economic Corridor
 
 The Dublin to Belfast Corridor is the largest economic agglomeration on the island of Ireland, with the cities and towns along the Corridor home to a population of around 2 million people. The Eastern Seaboard has seen the highest growth and highest internal migration of our population. The Corridor links the two largest cities and the large towns of Drogheda, Dundalk and Newry on the island by high-capacity road and national rail links and plays a critical role in supporting economic growth and competitiveness.
 
-## **Growth Enablers for the Dublin- Belfast** **Economic Corridor include;**
+## Growth Enablers for the Dublin- Belfast Economic Corridor include;
 
 - Compact and focused growth in the Regional Growth Centres of Drogheda and Dundalk to grow to city scale.
 - Drive in the linkage between Dundalk and Newry to strengthen a cross border synergy in services and functions.
@@ -59,13 +59,13 @@ The Corridor is also the national entry point to the island through its airports
 
 ![](assets/p035-f01.webp)
 
-### **The Core Region**
+### The Core Region
 
 The Core Region includes the peri-urban 'hinterlands' in the commuter catchment around Dublin, which covers the Mid-East counties of Louth, Meath, Kildare and Wicklow, extending down the East Coast and into parts of the Midlands. More than 550,000 people reside in the Core Region in 2016. The Mid-East has seen the highest ten year population growth to 2016 in the Region and contains some of the youngest and fastest growing towns in the state. The Core Region enjoys access to a high-quality environment, rich heritage and key tourism assets and attractions such as the coastline, the Royal and Grand Canals, the Boyne and Barrow Blueways, Tayto Park, UNESCO site at Bru na Boinne and Wicklow Mountains National Park.
 
 The Core Region contains a strong network of county and market towns that have a good level of local employment, services and amenities, which serve not just their resident populations but a wider catchment area. These include Arklow, Balbriggan, Drogheda, Navan, Naas, Newbridge and Wicklow. These towns have capacity for continued commensurate growth to become more self-sustaining and to attract high quality knowledge-based employment at strategic accessible locations.
 
-### **Growth Enablers for the Core Region include;**
+### Growth Enablers for the Core Region include;
 
 - To promote continued growth at more sustainable rates, while providing for increased employment and improved local economies, services and functions to allow towns become more self-sustaining and to create the quality of life to attract investment.
 - Drogheda to realise its potential to grow to city scale and secure investment to become a self-sustaining Regional Growth Centre on the Dublin-Belfast Economic Corridor, driving synergies between the Drogheda - Dundalk - Newry cross border network.
@@ -78,11 +78,11 @@ Some areas in the Core Region have emerged mainly as commuting towns, experienci
 
 ![](assets/p036-f01.webp)
 
-### **The Gateway Region**
+### The Gateway Region
 
 ![](assets/p037-f01.webp)
 
-### **Growth Enablers for the Gateway Region area include;**
+### Growth Enablers for the Gateway Region area include;
 
 The Gateway Region includes the midlands and border areas which act as interregional gateways to the rest of the island, and parts of southwest Wicklow. More than 370,000 people reside in the Gateway Region in 2016, which includes the Regional Growth Centres of Athlone and Dundalk, as well as an extensive network of county and sub county towns and small towns and villages, which support the wider rural and agricultural area where the population is more dispersed. The area contains many key natural resources and tourism assets under the Hidden Heartlands brand, including the River Shannon and inland waterways, Carlingford and the Cooley Peninsula, Slieve Blooms, Lakelands and midland peatlands including Lough Boora.
 
@@ -102,13 +102,13 @@ The location of the Midlands is strategically important, with an influence that 
 
 The northeast includes County Louth and parts of Meath, which are strategically located in proximity to the Dublin- Belfast cross-border network, focussed on Drogheda, Dundalk and Newry and which is the largest economic agglomeration on the island of Ireland, and will become more important post Brexit, acting as national entry point to the island through its airports and ports.
 
-### **Collaboration**
+### Collaboration
 
-### **Compact Growth**
+### Compact Growth
 
 The RSES identifies enablers for the Region, however it is recognised that to deliver on this strategy there is a need for collaboration and coordination, across boundaries, sectors and organisations. The Assembly will foster collaboration in the allocation of funds to maximise the value for money and delivery of RSES policy. Furthermore, the RSES will enable cross boundary collaboration between local and regional bodies in relation to enterprise and employment, transport, education, retail and service delivery.
 
-A key National Strategic Outcome (NSO 1) in the NPF and Regional Strategic Outcome (RSO 2) in the RSES is the need to achieve ambitious targets for compact growth in our urban areas. Urban regeneration and infill sites can contribute to sustainable compact growth and revitalisation of existing settlements of all scales. This will help to address National Policy Objective 3a, 3b and 3c of the NPF which targets the delivery of new homes within the footprint of existing settlements8.
+A key National Strategic Outcome (NSO 1) in the NPF and Regional Strategic Outcome (RSO 2) in the RSES is the need to achieve ambitious targets for compact growth in our urban areas. Urban regeneration and infill sites can contribute to sustainable compact growth and revitalisation of existing settlements of all scales. This will help to address National Policy Objective 3a, 3b and 3c of the NPF which targets the delivery of new homes within the footprint of existing settlements<sup>8</sup>.
 
 Cross boundary coordination is a significant element of the Strategy and will be even more so with the onset of Brexit which is likely to have a direct impact upon the border. This will affect movement of people and goods, will have direct economic impact upon the Region and will lead to environmental concerns. Post – Brexit consideration should be given to a process that can firmly establish protocols for environmental protection and trans-boundary communication. Further coordination will be fostered by the Assembly in the establishment of a relevant structure to address complex policy areas such as the preparation of a Maritime Spatial Plan for the Region.
 
@@ -120,22 +120,22 @@ More effective strategic planning and co-ordination of the future development of
 
 It is considered that a set of Guiding Principles are necessary to deal with the complexities of brownfield regeneration.
 
-8 NPO 3a Deliver at least 40% of all new homes nationally, within the built-up footprint of existing settlements.
+<sup>8 </sup>NPO 3a Deliver at least 40% of all new homes nationally, within the built-up footprint of existing settlements.
 NPO 3b Deliver at least half (50%) of all new homes that are targeted in the five Cities and suburbs of Dublin, Cork, Limerick, Galway and Waterford, within their existing built-up footprints.
 NPO 3c Deliver at least 30% of all new homes that are targeted in settlements other than the five Cities and their suburbs, within their existing built-up footprints.
 
-### **GUIDING PRINCIPLES**
+### GUIDING PRINCIPLES
 
-### **REGIONAL POLICY OBJECTIVES:**
+### REGIONAL POLICY OBJECTIVES:
 
 Local authorities, in the preparation of the core strategies of their development plans, shall consider the following Guiding Principles to deal with the complexities of brownfield and infill sites;
 
-### **Compact Growth**
+### Compact Growth
 
 RPO 3.2: Local authorities, in their core strategies shall set out measures to achieve compact urban development targets of at least 50% of all new homes within or contiguous to the built up area of Dublin city and suburbs and a target of at least 30% for other urban areas.
 
 - The establishment of a database of strategic brownfield and infill sites as part of the active land management process, that identifies the development capacity and any constraints on sites that are zoned for development including potential contamination and incorporating other relevant databases such as the Derelict Sites Register and the Vacant Sites Register. The database should be spatially referenced and searchable to allow for regular updating and monitoring and so that brownfield re-use can be managed and co-ordinated across multiple stakeholders.
-- Proposals for strategic brownfield and infill sites should be accompanied by a site brief and/or masterplan that sets out a phased programme for the regeneration of the site and demonstrates how the proposal will comply with National Guidelines that seek to achieve sustainable compact development and to integrate principles of good urban design and placemaking9.
+- Proposals for strategic brownfield and infill sites should be accompanied by a site brief and/or masterplan that sets out a phased programme for the regeneration of the site and demonstrates how the proposal will comply with National Guidelines that seek to achieve sustainable compact development and to integrate principles of good urban design and placemaking<sup>9</sup>.
 - Local authorities should liaise with the Regional Waste
   Management Office when considering proposals
   for the development of brownfield sites that require
@@ -150,7 +150,7 @@ RPO 3.2: Local authorities, in their core strategies shall set out measures to a
 
 RPO 3.3: Local authorities shall, in their core strategies, identify regeneration areas within existing urban settlements and set out specific objectives relating to the delivery of development on urban infill and brownfield regeneration sites in line with the Guiding Principles set out in the RSES and to provide for increased densities as set out in the 'Sustainable Residential Development in Urban Areas', 'Sustainable Urban Housing; Design Standards for new Apartments Guidelines' and the 'Urban Development and Building Heights Guidelines for Planning Authorities'.
 
-### **Environmental Assessment**
+### Environmental Assessment
 
 At the project level, all applications for development consents for projects emanating from any policies that may give rise to likely significant effects on the environment will need to be accompanied by one or more of the following, as relevant:
 
@@ -175,9 +175,9 @@ In line with RSO 9 EMRA supports the plans and projects for climate action from 
 
 Local authorities, in preparing their development plans, are required to include objectives for the promotion of sustainable settlement and transportation strategies in urban and rural areas. This is to include the promotion of measures to reduce energy demand in response to the likelihood of increases in energy and other costs due to long-term decline in non-renewable resources, reduce anthropogenic greenhouse gas emissions and address the necessity of adaptation to climate change.
 
-### **REGIONAL POLICY OBJECTIVE:**
+### REGIONAL POLICY OBJECTIVE:
 
-### **Sustainable Growth**
+### Sustainable Growth
 
 Guidelines, prepared by The Department of Housing, Planning and Local Government (DHPLG), will provide clarification around the development of a suitable methodology for measuring carbon emissions, appropriate to strategic land use designation and related transport infrastructure in the context of the preparation of city/county development plans.
 
@@ -185,9 +185,9 @@ RPO 3.7: Local authorities shall have regard to environmental and sustainability
 
 It is not the intention of the RSES to render approval of land use designation or transport infrastructure, conditional on consistency with GHG emissions reductions targets in the absence of an agreed methodology at national level. In the interim, the RSES will support the development of a methodology to assess the impact of city and county development plan strategies on carbon reduction targets.
 
-### **REGIONAL POLICY OBJECTIVES:**
+### REGIONAL POLICY OBJECTIVES:
 
-## **Environmental Assessment and Assessment of Greenhouse Gas (GHG) Emissions**
+## Environmental Assessment and Assessment of Greenhouse Gas (GHG) Emissions
 
 RPO 3.4: Ensure that all plans, projects and activities requiring consent arising from the Regional Spatial and Economic Strategy are subject to the relevant environmental assessment requirements including SEA, EIA and AA as appropriate. In addition the future strategic development of settlements throughout the Region will have full cognisance of the legal requirements pertaining to sites of International Nature Conservation Interest.
 

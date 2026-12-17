@@ -43,7 +43,6 @@ Source: https://www.nationaltransport.ie/wp-content/uploads/2023/01/2022-GDA-Cyc
 | Navan | 25 |
 | Newbridge & Kildare | 26 |
 | Swords, Malahide & Portmarnock |  |
-|  |  |
 | Wicklaw town Achford & Bathnow | 20 |
 
 ![](assets/p003-f01.webp)

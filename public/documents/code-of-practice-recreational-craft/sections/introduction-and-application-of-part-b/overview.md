@@ -8,7 +8,7 @@ Motor boats form a significant section of the recreational craft market. For the
 
 Part B contains recommendations rather than statutory requirements.
 
-## **Note:**
+## Note:
 
 For the purpose of Part B, sailing craft are considered to be craft primarily propelled by harnessing the power of the wind. This covers all forms of day boats, inshore and offshore cruisers, regardless of size, and incorporates competitive and non-competitive boats.
 

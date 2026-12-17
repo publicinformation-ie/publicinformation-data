@@ -11,7 +11,7 @@
 
 ### State of Play/Trends in the Sector
 
-Agriculture accounted for 34.3% of Ireland's greenhouse gas (GHG) emissions in 2022111. Between 2012 and 2022, emissions grew by 14%, to a provisional 23.34 MtCO2eq. in 2022. The 2022 figure represents a 1.2% decrease on the peak of 23.6 MtCO2eq. in 2021. This decrease was predominantly driven by reductions in fertiliser use.
+Agriculture accounted for 34.3% of Ireland's greenhouse gas (GHG) emissions in 2022<sup>111</sup>. Between 2012 and 2022, emissions grew by 14%, to a provisional 23.34 MtCO2eq. in 2022. The 2022 figure represents a 1.2% decrease on the peak of 23.6 MtCO2eq. in 2021. This decrease was predominantly driven by reductions in fertiliser use.
 
 To meet the total emissions in the first carbon budget, a steeper reduction in emissions is required for the remaining period. Existing and future policy measures must ensure that the decrease observed to date is not just sustained but accelerated to comply with the sector's carbon budget in the remaining time.
 
@@ -22,16 +22,13 @@ To meet the total emissions in the first carbon budget, a steeper reduction in e
 | Reducing chemical N use to a maximum of 300,000 tonnes | 0.4 – 0.45 | 0.1 – 0.2 | 0.5 – 0.65 |
 | Increased adoption of Inhibited urea | 0.35 – 0.45 | 0.08 – 0.12 | 0.43 – 0.57 |
 | Earlier finishing of beef cattle (3 – 3.5 months reduced finishing age) | 0.25 | 0.48 | 0.73 |
-
-111 Total is inclusive of land use, land use change and forestry
-
-| Targets | 2021 – 2025 MtCO eq. 2 | 2026 – 2030 MtCO eq. 2 | Total MtCO eq. 2 (2021-2030) |
-| --- | --- | --- | --- |
 | Reduce age at first calving of suckler beef cows | 0.03 | 0.07 | 0.1 |
 | Improved animal breeding by focusing on low methane traits | 0.0 | 0.3 – 0.5 | 0.3 – 0.5 |
 | Low emission animal feeding | 0.2 | 0.4 | 0.6 |
 | Miscellaneous measures, including extended grazing and acidification, amendments, aeration of manures and slurries. | 0.2 | 0.3 | 0.5 |
 | Total Core | 1.43 – 1.58 | 1.73 – 2.07 | 3.16 – 3.65 |
+
+<sup>111</sup> Total is inclusive of land use, land use change and forestry
 
 | Further Measures | 2021 - 2025 MtCO eq. 2 | 2026 - 2030 MtCO eq. 2 | Total MtCO eq. 2 (2021-2030) |
 | --- | --- | --- | --- |

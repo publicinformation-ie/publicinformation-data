@@ -17,7 +17,7 @@
 
 Safety cards are an acceptable way of providing the above information.
 
-## **2.4 Recommended safety** **equipment**
+## 2.4 Recommended safety equipment
 
 On sailboats and motor boats less than 13.7 metres in length, the safety equipment carried should reflect the boat's function and area of operation.
 

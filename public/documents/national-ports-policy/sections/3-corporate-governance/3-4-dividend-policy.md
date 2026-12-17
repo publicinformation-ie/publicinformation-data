@@ -2,7 +2,7 @@
 
 interests. To ensure that conflicts of interests do not arise, the Harbours (Amendment) 2009 Act prevents ports users from being appointed to port company boards. Furthermore, the previous practice of having local authority members directly appointed by right to the board of port companies was ended.
 
-The Report of the *Review Group on State Assets and*  *Liabilities* stated that, in respect of cash dividends from the commercial State bodies generally, financial returns were *"low and reliability is patchy"* (Review Group, 2011). The report also stated that the general financial performance of the ports had been disappointing since corporatisation, particularly in respect of the financial return to the State.
+The Report of the *Review Group on State Assets and Liabilities* stated that, in respect of cash dividends from the commercial State bodies generally, financial returns were *"low and reliability is patchy"* (Review Group, 2011). The report also stated that the general financial performance of the ports had been disappointing since corporatisation, particularly in respect of the financial return to the State.
 
 Under section 177 of the Local Government Act 2001, local authority members are obliged to withdraw from deliberations in which they may have any interest other than that of a public representative. In November 2008 for example, the three Dublin City councillors who then sat on the board of Dublin Port Company were forced to withdraw from a council discussion on the company's planning application to reclaim and develop 21 hectares of foreshore. Given such potential conflict of interest, it is proposed to appoint local authority members to the board of commercial port companies only in exceptional circumstances.
 

@@ -4,13 +4,13 @@ This Strategy has a two-fold focus in respect of business, and enterprise. It id
 
 The planning system is not the only delivery issue, however. Delays can arise due to a range of factors e.g., the cyclical nature of investment, multiple large-scale projects entering the system at the same time, capacity to deliver once approved, time taken to comply with the Infrastructure Guidelines, and that a level of prioritisation will be required in the future to
 
-14 final-ireland-s-competitiveness-scorecard-2023-pdf-copy.pdf
+<sup>14 </sup> final-ireland-s-competitiveness-scorecard-2023-pdf-copy.pdf
 
-15 White Paper on Enterprise, 2022 – 2030
+<sup>15 </sup> White Paper on Enterprise, 2022 – 2030
 
 Generators of Demand (Freight) provide some useful examples of how adjustments to the logistics model can make a significant impact on congestion and carbon emissions, as well as positively impacting the bottom-line.
 
-enable project delivery under the NDP given wider systems capacity issues, as highlighted in the ESRI's NDP Report16.
+enable project delivery under the NDP given wider systems capacity issues, as highlighted in the ESRI's NDP Report<sup>16</sup>.
 
 Such issues are often identified by the Department of Enterprise, Tourism and Employment who oversees the implementation of nine Regional Enterprise Plans (REPs). These Plans facilitate regional stakeholders to work collaboratively to identify growth opportunities, recognise vulnerabilities, and in response strengthen the regional enterprise ecosystem.These are bottom-up plans, developed by regional stakeholders including the Local Authorities, the enterprise agencies, local enterprise offices, regional skills forum and education and training institutes in each region. The Plans focus on undertaking collaborative initiatives that can help strengthen the regional enterprise ecosystem thereby realising enterprise growth and supporting job creation in each of the nine regions across Ireland. They are complementary to the ongoing work of the various bodies such as the IDA, Enterprise Ireland, Local Authorities, Local Enterprise Offices, Regional Assemblies, and could be leveraged to support the principles of this Strategy and the NPF.
 
@@ -26,4 +26,4 @@ The retail sector is also a significant generator of travel demand, both in term
 
 It is worth noting, however, that research in this area suggests remote working – despite the many benefits - may not have the impact on emissions that was initially anticipated. Trends in remote working will need to be closely monitored to fully appreciate the level of potential it could have – or otherwise – in reducing transport demand as reflected in research insights from the ESRI's NDP Report (2024).
 
-vehicles are also ICE vehicles meaning these journeys are contributing to our carbon emissions. In addition to car rental, approximately 600,000 holidaymakers use private coach hire as part of a package or group holiday. Government is already working with businesses to assist them in working to achieve more sustainable business practices. For example, Fáilte Ireland provided tourism businesses with the Carbon Calculator for Businesses19 while ZEVI are working with the car rental industry to support the move to zero-emissions vehicles, as well as working on destination charging at major tourist attractions.
+vehicles are also ICE vehicles meaning these journeys are contributing to our carbon emissions. In addition to car rental, approximately 600,000 holidaymakers use private coach hire as part of a package or group holiday. Government is already working with businesses to assist them in working to achieve more sustainable business practices. For example, Fáilte Ireland provided tourism businesses with the Carbon Calculator for Businesses<sup>19</sup> while ZEVI are working with the car rental industry to support the move to zero-emissions vehicles, as well as working on destination charging at major tourist attractions.

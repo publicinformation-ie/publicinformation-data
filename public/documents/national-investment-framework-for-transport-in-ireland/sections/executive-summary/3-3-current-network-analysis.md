@@ -1,6 +1,6 @@
 # Current Network Analysis
 
-A key determinant of investment in the land transport system is the annual cost of asset protection and renewal, or 'steady state'. This represents the minimum level of investment necessary to maintain existing assets, including any upgrades necessary for reasons of safety and accessibility, and meeting the costs arising from existing contractual commitments such as publicprivate partnerships (PPPs). Ensuring that assets are maintained in an adequate condition is crucial to realising the full benefits of past investment.
+A key determinant of investment in the land transport system is the annual cost of asset protection and renewal, or 'steady state'. This represents the minimum level of investment necessary to maintain existing assets, including any upgrades necessary for reasons of safety and accessibility, and meeting the costs arising from existing contractual commitments such as public-private partnerships (PPPs). Ensuring that assets are maintained in an adequate condition is crucial to realising the full benefits of past investment.
 
 This will optimise the efficiency of the road and improve emissions, road safety and journey time reliability for road users. Similar systems have been implemented and demonstrated to work in the UK and elsewhere.
 
@@ -21,9 +21,9 @@ Table 1: Estimated average annual funding requirement for asset protection and r
 
 renewal requirement is estimated to be €1.7bn in 2018 prices, though not all of this is met by the Department of Transport. A certain amount of asset protection and renewal is covered by TII reinvesting revenue generated through their tolling operations, Local Authorities contributing to the maintenance of regional and local roads from their own resources, and transport operators' revenue. Accounting for these factors, the estimated annual cost of asset protection and renewal attributable to the Department of Transport is €1.3bn—though it should be noted that funding from alternative sources may not always be available at present levels.
 
-requirements were not fully met for a number of years and this has led to the degradation of some assets and the operation of public transport vehicles beyond their normal working life. Constrained investment due to the fiscal consolidation effort has seen the perceived quality of Ireland's road and rail infrastructure deteriorate in recent years, based on the World Economic Forum's Executive Opinion Survey of business leaders, and Ireland's land transport infrastructure is now the lowest ranked in Western Europe.8 From an average of 1.44% of GDP being invested in land transport annually between 1999 and 2011, by 2015 just 0.44% was invested.
+requirements were not fully met for a number of years and this has led to the degradation of some assets and the operation of public transport vehicles beyond their normal working life. Constrained investment due to the fiscal consolidation effort has seen the perceived quality of Ireland's road and rail infrastructure deteriorate in recent years, based on the World Economic Forum's Executive Opinion Survey of business leaders, and Ireland's land transport infrastructure is now the lowest ranked in Western Europe.<sup>8</sup> From an average of 1.44% of GDP being invested in land transport annually between 1999 and 2011, by 2015 just 0.44% was invested.
 
-While the previous and revised NDPs represent a step change in transport investment, it is important to note that restoring degraded assets to an adequate condition now is likely to be more expensive than if they had been maintained in an adequate condition over the past decade. The World Bank estimates that, on average, repairing a neglected stretch of road is three times more expensive than prompt maintenance.9 Similarly, analysis carried out by TII suggests that underspending on pavement renewal by €100m annually will save €2bn on renewal costs over 20 years but the outstanding costs of restoration at the end of the period will be €3bn—i.e., shortterm savings on renewal cost 50% more in the long run.10
+While the previous and revised NDPs represent a step change in transport investment, it is important to note that restoring degraded assets to an adequate condition now is likely to be more expensive than if they had been maintained in an adequate condition over the past decade. The World Bank estimates that, on average, repairing a neglected stretch of road is three times more expensive than prompt maintenance.<sup>9</sup> Similarly, analysis carried out by TII suggests that underspending on pavement renewal by €100m annually will save €2bn on renewal costs over 20 years but the outstanding costs of restoration at the end of the period will be €3bn—i.e., short-term savings on renewal cost 50% more in the long run.<sup>10</sup>
 
 There are a number of caveats to note with this estimate. Firstly, implicit in the revised NDP is an increase in asset protection and renewal costs over time as new infrastructure is developed. In terms of infrastructure supply, the estimates above relate to the network as it currently exists. A number of significant new pieces of transport infrastructure are expected to be delivered by 2030 under the revised NDP and these will add maintenance and operation costs to the network. On the demand side, the population increase of one million by 2040 can be expected to place additional pressures on infrastructure also, perhaps necessitating increased protection and renewal spending.
 
@@ -33,11 +33,11 @@ Protection and renewal costs also face upward pressure in the years ahead from c
 
 Rising sea levels, more intense storm and rainfall events, and increased river and coastal flooding are all likely. Such events will have a significant impact on the transport network, with disruption to even small sections having potentially large effects.
 
-## **ADAPTING TO CLIMATE CHANGE**
+## ADAPTING TO CLIMATE CHANGE
 
 ![](assets/p036-f01.webp)
 
-**August 2017**  **flooding in**  **Donegal**
+**August 2017 flooding in Donegal**
 
 The National Adaptation Framework sets out the national strategy to reduce Ireland's vulnerability to the negative effects of climate change. In line with its requirements, the Department of Transport has prepared a Transport Climate Change Sectoral Adaptation Plan which was approved by Government in October 2019. As well as identifying the key sectoral risks and priorities, the Sectoral Plan recommends 21 adaptation actions. These will increase knowledge and understanding of the likely impacts of climate change on the sector, support stakeholders in identifying and prioritising risks, and assist in the implementation of adaptation measures to improve resilience across the sector.
 

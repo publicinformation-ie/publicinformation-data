@@ -14,8 +14,8 @@ Table 2.7: Port of Waterford Company overview
 | Profit after Interest and Tax (€'000) | -975 | -574 | -440 |
 | Employees | 15 | 38\*\* | 35\*\* |
 
-*\** *2000 was the first full financial year as a commercial port company*
+*<sup>\*</sup> 2000 was the first full financial year as a commercial port company*
 
-*\*\** *2010 and 2011 employee figures include those employed in Waterford Container Terminal Ltd. a wholly owned subsidiary of the Company since 2001.*
+*<sup>\*\*</sup> 2010 and 2011 employee figures include those employed in Waterford Container Terminal Ltd. a wholly owned subsidiary of the Company since 2001.*
 
 ![Figure 2.1: Port of Waterford – traffic share as a percentage of total market](assets/p026-f01.webp)

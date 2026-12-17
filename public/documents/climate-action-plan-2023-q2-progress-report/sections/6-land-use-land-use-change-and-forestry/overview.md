@@ -1,6 +1,6 @@
 # Land Use, Land Use Change and Forestry
 
-**6** **Land** **Use,** **Land** **Use** **Change** **and** **Forestry**
+**6 Land Use, Land Use Change and Forestry**
 
 Share of GHGs in Ireland in 2022 10.7%
 
@@ -10,7 +10,7 @@ The main emissions source reported in 2021 in LULUCF was from grasslands on drai
 
 ![Figure 11 Projected LULUCF emissions to 2030 (EPA, 2023)](assets/p023-f01.webp)
 
-Forestry on organic / peat soils can also create emissions, as can degraded wetlands (e.g. bogs that have been drained for peat extraction). Sources are offset somewhat by removals of CO2 from the atmosphere through forests on mineral soils, active (wet) bogs and Harvested Wood Products.
+Forestry on organic / peat soils can also create emissions, as can degraded wetlands (e.g. bogs that have been drained for peat extraction). Sources are offset somewhat by removals of CO<sup>2</sup> from the atmosphere through forests on mineral soils, active (wet) bogs and Harvested Wood Products.
 
 In the EPA projections, emissions from LULUCF are predicted to increase to 2030 as our forestry reaches harvesting age and changes to a carbon
 
@@ -76,13 +76,13 @@ NPWS restoration on protected raised and blanket bogs
 
 Land Use Review Interim Reporting
 
-### *High Impact Action Completed* *in Q2* *2023**: LULUCF*
+### *High Impact Action Completed in Q2 2023: LULUCF*
 
 **Did You Know?** As detailed in the Agriculture chapter, TAMS provide grants to farmers to help build and/or improve farm buildings and equipment, supporting climate action at farm level. The improved management of grasslands on mineral soils is an area jointly targeted by TAMS and CAP23. Soil type matters when it comes to determining if a grassland acts as a sink or source of emissions. Grasslands on mineral soils, which constitute 92% of grasslands, are currently estimated to sequester c.2Mt of carbon, acting as an important sink to partially offset emissions sources elsewhere, including from grasslands on organic soils.
 
 **What's new?** A range of pasture management equipment have now been included in the TAMS 3 investment list under Action LU/23/7A (e.g. soil aerators, mulchers, GPS fertiliser application and Precision Grass Measuring Equipment). These investments contribute to more efficient management of mineral soil grasslands which can improve carbon sequestration. This includes by avoiding soil compaction, increasing reseeding interval (thereby reducing the need for ploughing), the inclusion of clover/legumes to reduce fertiliser dependence and overall improving the efficiency of production.
 
-### *High Impact Action Delayed* *in Q2* *2023: LULUCF*
+### *High Impact Action Delayed in Q2 2023: LULUCF*
 
 **Did You Know?** A new €1.3bn Forestry Programme 2023-2027 as due to be adopted and launched in Q2 2023 under Action LU/23/1. It has been delayed subject to State Aid approval from the EU Commission, which was formally submitted to in April 2023. The Programme also remains subject to an ongoing Strategic Environmental Assessment.
 

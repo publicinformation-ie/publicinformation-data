@@ -19,9 +19,6 @@ Table 17.3 – Key Actions to Deliver Abatement in LULUCF for the period 2024-20
 | Implement mandatory requirements under the nitrates derogation to enhance carbon sequestration | Continue to impose mandatory requirements under the nitrates derogation to enhance carbon sequestration |
 |  | Implement carbon sequestration measures in the CSP | Continue to implement carbon sequestration measures in the CSP |
 |  | Complete a detailed mapping exercise, feasibility study and implementation plan for Teagasc MACC measures to include optimal management of grassland on an extra 300,000 ha of grassland on mineral soils, and manure to cropland on up to 112,000 ha |  |
-
-| Measure | 2024 Actions | 2025 Actions |
-| --- | --- | --- |
 | Increase Use of Cover Crops in Tillage to increase Soil Organic Carbon Levels | Continue to include a cover crop measure in the CSP | Continue to include a cover crop measure in the CSP |
 | Continue to support capital investments in the tillage sector in the CSP | Continue to support capital investments in the tillage sector in the CSP |
 | Increase the Incorporation of Straw in Cereal Area to Increase Soil Organic Carbon Levels | Continue to fund the Straw Incorporation Measure | Continue to fund the Straw Incorporation Measure |
@@ -30,9 +27,6 @@ Table 17.3 – Key Actions to Deliver Abatement in LULUCF for the period 2024-20
 | Continue to fund and manage the RePEAT Mapping project | Continue to fund and manage the RePEAT Mapping project |
 |  | Launch a call for a Midlands Carbon Catchment Study to reduce emissions from grasslands on drained organic soils | Continue to fund and manage the Midlands Carbon Catchment Study to reduce emissions from grasslands on drained organic soils |
 |  | Complete a detailed mapping exercise, feasibility study and implementation plan for Teagasc MACC measures to include altered water table management on 80,000 ha of grasslands on drained organic soils |  |
-
-| Measure | 2024 Actions | 2025 Actions |
-| --- | --- | --- |
 | Plant New Hedgerows | Fund the planting of new hedgerows under the CSP | Continue to fund the planting of new hedgerows under the CSP |
 | Complete a detailed mapping exercise, feasibility study and implementation plan for Teagasc MACC measures to include Incorporation of up to 40,000 kms of new hedgerow planting and improved hedgerow management on 75,000 kms |  |
 | Rehabilitate Peatlands as part of Bord na Móna EDRRS and LIFE People and Peatlands | Continue to restore and rehabilitate former peatland production lands | Continue to restore and rehabilitate former peatland production lands |

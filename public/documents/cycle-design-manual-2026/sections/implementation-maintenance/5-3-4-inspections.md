@@ -4,10 +4,10 @@ Faults and defects can also be detected by road users, especially cyclists and b
 
 The scheduled inspections noted in Table 5.2 should record the following:
 
-- **»** **Design flaws** lips, poor transitions and poor quality reinstatements;
-- **»** **Surface defects** longitudinal and transverse cracks, holes or general surface break-up;
-- **»** **Debris** grit, glass and leaves;
-- **»** **Height restrictions**  where trees or signage reduce the clear height below 2.4 m;
-- **»** **Width reductions** encroaching
+- **» Design flaws** lips, poor transitions and poor quality reinstatements;
+- **» Surface defects** longitudinal and transverse cracks, holes or general surface break-up;
+- **» Debris** grit, glass and leaves;
+- **» Height restrictions**  where trees or signage reduce the clear height below 2.4 m;
+- **» Width reductions** encroaching
 
 Defects such as potholes, uneven surfaces

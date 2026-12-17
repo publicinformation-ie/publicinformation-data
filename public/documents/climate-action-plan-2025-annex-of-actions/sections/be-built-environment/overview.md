@@ -4,7 +4,7 @@ Theme:
 
 ### 2025 KPI:
 
-**2026 Abatement Potential:** 0.3 Mt CO2eq.
+**2026 Abatement Potential:** 0.3 Mt CO<sub>2</sub>eq.
 
 Standards and Regulations
 
@@ -21,13 +21,13 @@ Measure: Standards and Regulations
 
 #### 2025 KPI:
 
-## **2026 Abatement Potential:**
+## 2026 Abatement Potential:
 
 Decarbonisation of Public and Commercial Heating
 
 Support the delivery of savings of 0.375MtCO\_2eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
 
-0.375 Mt CO2eq.
+0.375 Mt CO<sub>2</sub>eq.
 
 #### Note:
 
@@ -50,7 +50,7 @@ Support the delivery of savings of 0.375MtCO\_2eq. in public and commercial buil
 
 Decarbonisation of Public and Commercial Heating
 
-0.375 Mt CO2eq.
+0.375 Mt CO<sub>2</sub>eq.
 
 #### Note:
 

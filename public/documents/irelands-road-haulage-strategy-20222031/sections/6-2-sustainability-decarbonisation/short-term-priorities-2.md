@@ -1,6 +1,6 @@
 # Short-Term Priorities
 
-### **High ambition for EU CO****2** **Truck emissions standards and reducing regulatory barriers**
+### High ambition for EU CO<sup>2</sup> Truck emissions standards and reducing regulatory barriers
 
 While the ultimate ambition for the sector is for a shift to net-zero, as an interim measure Ireland will also advocate for and support EU regulations that promote more stringent HGV vehicle emission standards. The forthcoming EU negotiations will set out the trajectory and requirements for Original Equipment Manufacturers (OEMs) to produce and sell cleaner trucks and provide an important opportunity to ensure that voluntary statements made by major manufacturers are backed with regulatory safeguards.
 
@@ -10,13 +10,13 @@ Advocate for and support EU regulations that promote more stringent HGV vehicle 
 
 D/Transport,
 
-### **Certification of Eco-driving Schemes**
+### Certification of Eco-driving Schemes
 
 aspects of eco-driving. Although eco-driving is its own reward in terms of fuel efficiency for operators, as well as reduced emissions, the Department will consider the potential and feasibility of specific incentives that might work to encourage operators to adopt and maintain eco-driving practices.
 
 There are a number of existing eco-driving programmes in Ireland, such as the schemes run through FTA Ireland and the SOLAS-funded Smart Driving programme developed by Mayo, Sligo and Leitrim ETB and Waterford and Wexford ETB, in collaboration with the Irish Road Haulage Association (IRHA).
 
-In the first phase of implementation of the haulage Strategy, the Department of Transport will take steps to establish a national certification/accreditation system for these eco-driving programmes. This will set a standard for these courses to meet and validate their approach, which should encourage greater take up among operators. A recently published Department of Transport co-funded study18 found that eco-driving training should include driver behaviour, attitudes and knowledge of the strategic, tactical and operational
+In the first phase of implementation of the haulage Strategy, the Department of Transport will take steps to establish a national certification/accreditation system for these eco-driving programmes. This will set a standard for these courses to meet and validate their approach, which should encourage greater take up among operators. A recently published Department of Transport co-funded study<sup>18</sup> found that eco-driving training should include driver behaviour, attitudes and knowledge of the strategic, tactical and operational
 
 ## Action 05
 
@@ -24,7 +24,7 @@ Establish a national certification/accreditation system for eco-driving courses.
 
 D/Transport,
 
-### **Freight Consolidation Centres**
+### Freight Consolidation Centres
 
 An Post distribution centre at Port Laoise and the concentration of private sector freight consolidation centres adjacent to the N2 at Coldwaters and the N7 near Citywest and Naas shows the potential of these facilities.
 
@@ -51,7 +51,7 @@ D/Transport, TII
 
 Complete study examining the feasibility of Freight consolidation Centres to consolidate and rationalise freight transport & identify next steps
 
-### **Taxation of Fuel**
+### Taxation of Fuel
 
 Energy taxation is governed by the Energy Taxation Directive (ETD) which sets out excise duty rules covering all energy products in the EU used for heating and transport, as well as electricity. The Directive sets out minimum levels of taxation applicable to these energy products for specific fuel uses and provides for reduced levels of taxation for certain fuel uses under qualifying conditions.
 
@@ -69,13 +69,13 @@ Conduct a study to examine the role of biofuels tax and inform renewable transpo
 
 The interaction between fuel prices, taxation and a wider shift away from fossil fuels is complex and a matter of tax policy which will be led by the Department of Finance. However, the Department of Transport is committed to exploring the possibility for greater differentiation in the tax treatment of biofuels as another lever to support decarbonising
 
-### **Operational Improvements & Digitalisation**
+### Operational Improvements & Digitalisation
 
 Innovation and digital technology will be a key influence in the sustainable transition of the transport sector. Improving operational efficiency will be essential to reduce emissions from freight transport.
 
 Digitally-driven operational improvements will also
 
-contribute to reaching emissions reduction goals. A recent ITF study examined *How Digitally Driven*  *Operational Improvements Can Reduce Global Freight*  *Emissions*19 across road, rail and maritime freight. For road freight, the study assumed a 10 percent increase in average load utilisation (load factor) of road freight by 2025, growing to 25 percent in 2050 and estimated that this could reduce the CO2 emissions of road freight by 14 percent and the whole freight sector by 7 percent by 2050, compared to the baseline scenario.
+contribute to reaching emissions reduction goals. A recent ITF study examined *How Digitally Driven Operational Improvements Can Reduce Global Freight Emissions*19 across road, rail and maritime freight. For road freight, the study assumed a 10 percent increase in average load utilisation (load factor) of road freight by 2025, growing to 25 percent in 2050 and estimated that this could reduce the CO2 emissions of road freight by 14 percent and the whole freight sector by 7 percent by 2050, compared to the baseline scenario.
 
 In the UK for example, a several years trial of Longer Semi-Trailers (LSTs) has recently completed. These LSTs are up to 15.65 metres long, enabling 30 standard pallets to be transported in a trailer as opposed to 26. At the end of 2019, the trial result indicated that on average, the use of LSTs reduced journey numbers by 1 in 12. With more than 54 million vehicle kilometres saved, 48,000 tonnes of CO2eq. and 241 tonnes of NOx were saved on a per kilometre basis.
 
@@ -95,13 +95,13 @@ Further improvements include adopting intelligent transport systems (see next se
 
 D/Transport, RSA, TII
 
-Launch a call to the private sector re specific transport operations which may be suitable for a Longer Semitrailer Trial
+Launch a call to the private sector re specific transport operations which may be suitable for a Longer Semi-trailer Trial
 
 D/Transport and Industry
 
 Examine policy options, including funding supports, to reduce carbon emissions through operational and digital efficiencies and assess how they will play a role in Ireland's journey to net zero
 
-19  How Digitally-driven Operational Improvements Can Reduce Global Freight Emissions | ITF (itf-oecd.org)
+<sup>19 </sup> How Digitally-driven Operational Improvements Can Reduce Global Freight Emissions | ITF (itf-oecd.org)
 
 ![](assets/p050-f01.webp)
 ![](assets/p050-f02.webp)

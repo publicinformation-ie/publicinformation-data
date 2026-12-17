@@ -2,21 +2,21 @@
 
 Critical functions for local government in the coming years to advance the climate agenda include specific sectoral areas of delivery which are addressed in the relevant sectoral chapters of this Climate Action Plan, as previously outlined. The measures identified below relate to specific climate delivery programmes and structures (Local Authority Climate Action Plans, Decarbonising Zones, Climate Action Regional Offices, Climate Action Teams), the EU Climate-neutral and Smart Cities Mission, and capacity building measures in the local government sector.
 
-### 19.2.1 Local Authority Climate Action Plans 2024 – 2029
+## 19.2.1 Local Authority Climate Action Plans 2024 – 2029
 
 The requirement to prepare LA CAPs has given local authorities an expanded mandate in reducing local greenhouse gas emissions. The plans represent a new opportunity to further embed climate mitigation and adaptation in Local Authority Development Plans and will enhance Local Authorities' ability to lead, coordinate and become agents of change in response to the ongoing climate change crisis.
 
 Planning legislation requires Local Authorities to forge a strong link between spatial planning and positive climate action, ensuring that land-use planning and development integrate mitigation and adaptation considerations. LA CAPs will promote evidence-based and integrated climate action and will provide strategic direction at local and community levels on the delivery of the national climate objective.
 
-135 This list of services provided by local authorities which impact indirectly on climate is not exhaustive and these are provided as examples only. For all the services which local authorities are responsible for delivering see Local Government Services site here.
+<sup>135</sup> This list of services provided by local authorities which impact indirectly on climate is not exhaustive and these are provided as examples only. For all the services which local authorities are responsible for delivering see Local Government Services site here.
 
-Each Local Authority is responsible for reducing greenhouse gas emissions from across its own assets and infrastructure, while also taking on a broader role of working with others to reduce emissions within the Local Authority area. Local authorities can take their own approach to the style and structure of the LA CAP but it must be aligned with the key principles set out in the statutory guidelines; ambitious, action-focused, evidence-based, participative and transparent. 136
+Each Local Authority is responsible for reducing greenhouse gas emissions from across its own assets and infrastructure, while also taking on a broader role of working with others to reduce emissions within the Local Authority area. Local authorities can take their own approach to the style and structure of the LA CAP but it must be aligned with the key principles set out in the statutory guidelines; ambitious, action-focused, evidence-based, participative and transparent. <sup>136</sup>
 
 The LA CAPs will provide a strong emphasis on a place-based approach to climate action, promoting a better public understanding of climate-related risks at the local level and addressing context-specific conditions. Each LA CAP will set out the local framework for climate actions, stating a vision and mission and strategic goals, and setting out the Local Authority's objectives and actions.
 
 Commitment to delivering the LA CAP will be demonstrated through a structured process of implementation with ongoing monitoring and progress reporting. Local Authorities will devise an approach for the annual implementation of actions, track progress through KPIs, and report on progress at local and national levels. A monitoring and reporting system for the LA CAPs will be developed and best practice examples of LA CAPs will be identified and disseminated across the sector through peer-to-peer engagement.
 
-### 19.2.3 Decarbonising Zones
+## 19.2.3 Decarbonising Zones
 
 Each Local Authority is required to identify a Decarbonising Zone (DZ) in their jurisdiction within their LA CAP. DZs are a mechanism to harness a portfolio of actions, projects and technologies to deliver national and regional climate objective at local level. Their aim is to give Local Authorities the mandate to take risks, innovate and develop demonstrator projects which, where successful, can be replicated and scaled up nationally.
 
@@ -26,15 +26,15 @@ To advance DZs Local Authorities will augment their scope and use all levers ava
 
 A DZ action group will be formed to explore the strategic challenges and opportunities that the implementation of the DZs presents. It will consider the issues that arise from the process and consider bottlenecks in the system, whether regulatory, capacity, resourcing or
 
-136 The Local Authority Climate Action Plan Guidelines can be accessed here.
+<sup>136 </sup>The Local Authority Climate Action Plan Guidelines can be accessed here.
 
 other. The action group will comprise cross-departmental and agency representation and regional and local stakeholders.
 
-### 19.2.2 Climate Action Teams and Programmes
+## 19.2.2 Climate Action Teams and Programmes
 
 Delivering on national climate obligations and remaining within the statutory carbon budgets will require strengthened activity by Local Authorities. In recognition of this, Government has invested significantly in funding climate-related programmes and roles in each Local Authority to increase their capacity to respond. These new specialist resources form the nucleus of the local authority climate action teams.
 
-As climate change is a cross-cutting challenge, it requires involvement from across the entire range of Local Authority functions and cross-departmental working. Local Authority staff from across functional areas will support climate action policy development and will be responsible for the delivery of climate actions. Organisational support and governance are integral to the success of the actions put forward in the LA CAPs. Each Local Authority will take a multi-disciplinary approach to climate action by having in place a defined governance structure. Government is resourcing specific roles in Local Authorities to support climate delivery on the ground: 137
+As climate change is a cross-cutting challenge, it requires involvement from across the entire range of Local Authority functions and cross-departmental working. Local Authority staff from across functional areas will support climate action policy development and will be responsible for the delivery of climate actions. Organisational support and governance are integral to the success of the actions put forward in the LA CAPs. Each Local Authority will take a multi-disciplinary approach to climate action by having in place a defined governance structure. Government is resourcing specific roles in Local Authorities to support climate delivery on the ground: <sup>137</sup>
 
 - ` DECC is supporting the LA CAP process and broader climate delivery by funding Climate Action Coordinators and Officers in each local authority;
 - ` Strand 1 of the Community Climate Action Programme from DECC provides funding for Community Climate Action Officers in each local authority;
@@ -45,9 +45,9 @@ As climate change is a cross-cutting challenge, it requires involvement from acr
 
 Local Authorities play a vital role in ensuring the roll-out of public electric vehicles charging infrastructure to meet growing demand for destination and residential charging and are working closely with Zero Emission Vehicles Ireland (ZEVI) to support this in a coordinated and accelerated manner.
 
-137 This list gives examples of some funding streams and programmes by Departments and agencies to local authorities and is not intended to be exhaustive.
+<sup>137</sup> This list gives examples of some funding streams and programmes by Departments and agencies to local authorities and is not intended to be exhaustive.
 
-### 19.2.4 Climate Action Regional Offices
+## 19.2.4 Climate Action Regional Offices
 
 The Climate Action Regional Offices (CAROs) are a core component of climate delivery within the local government sector. In 2018, Government and the County and City Management Association (CCMA) established four CAROs in recognition of the need to build capacity within the local government sector to respond to climate change. They were initially set up to focus on adaptation, but their role has since expanded. The four CAROs and lead local authorities are:
 
@@ -64,7 +64,7 @@ A key role for the CAROs in 2024 will be to provide a support function to the Lo
 
 To assist Local Authorities with delivering actions identified in their LA CAPs and DZs, information sessions and learning material will be provided on national and European funding sources by the Climate Action Regional Offices and through the Local Authority Climate Action Training Programme.
 
-### 19.2.7 EU Climate-neutral and Smart Cities Mission
+## 19.2.7 EU Climate-neutral and Smart Cities Mission
 
 The cities of Cork and Dublin were selected to be part of the Climate-Neutral and Smart Cities Mission initiative which is supporting 112 cities across the EU and beyond to become climate neutral by 2030. The mission and associated opportunities through EU funding programmes will help the designated cities to accelerate their journeys to net zero carbon. This will develop solutions to arrive at systemic decarbonisation while also becoming places
 
@@ -76,7 +76,7 @@ DECC is supporting the cities and working alongside departments and agencies to 
 
 Local government will be supported to continue to use its initiative to engage directly with European support programmes and learn from their European peers on decarbonising practices being delivered in both urban and rural municipalities across Europe. This will be supported through seminars on European funding opportunities and sharing learning from the EU Climate-neutral and Smart Cities Mission.
 
-### 19.2.6 Local Authority Climate Capacity Building and Engagement
+## 19.2.6 Local Authority Climate Capacity Building and Engagement
 
 Government has been supporting capacity building in the local government sector. DECC funds the Local Authority Climate Action Training Programme which is delivered by the Eastern and Midlands CARO through the Local Authority Services National Training Group. Building climate action capacity in the Local Authorities is essential to support their leadership role in the fight against climate change and to build resilience.
 

@@ -1,6 +1,6 @@
 # Short-Term Priorities
 
-### **Communication between Government and Stakeholders**
+### Communication between Government and Stakeholders
 
 Although it is recognised that supply chains, for the most part, continued to function throughout theses global crises, communication by Government and pro-active engagement with stakeholders is considered vital in a time of continuing international uncertainty. The public consultation for this strategy underlined this importance of this aspect to the sector.
 
@@ -26,7 +26,7 @@ D/Transport
 
 Establish a Road Freight Forum with representatives from relevant Government Departments, agencies and the haulage, freight distribution and logistics sector
 
-### **Mapping Data Availability**
+### Mapping Data Availability
 
 The successive crises of Brexit, Covid and Ukraine not only demonstrated the need for improved communication among stakeholders, they also exposed the need for improved data collection and sharing in order to support evidence informed policy making. The Department recognises the need to improve in the area of data analytics. In the
 

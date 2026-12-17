@@ -6,6 +6,6 @@ The mitigation measures that address these issues are elaborated through TII's i
 
 ![Figure 3.1 NR2040 12 long term planning issues](assets/p021-f01.webp)
 
-**Network** **management** **Integrated** **mobility** **Customer** **Experience**
+**Network management Integrated mobility Customer Experience**
 
 ![](assets/p022-f01.webp)

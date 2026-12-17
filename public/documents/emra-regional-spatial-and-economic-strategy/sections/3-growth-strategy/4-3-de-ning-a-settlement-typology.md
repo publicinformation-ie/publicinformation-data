@@ -1,6 +1,6 @@
 # Deﬁning a Settlement Typology
 
-### 4.3 Defining a Settlement Typology
+## 4.3 Defining a Settlement Typology
 
 The NPF sets the policy parameters for the Region to better manage the growth of Dublin as a city of international scale supported by the growth of the key Regional Growth Centres of Athlone, Dundalk and Drogheda, which form the upper two tiers in the settlement hierarchy. To achieve effective regional development, Dublin and the Regional Growth Centres will be supported by the complementary development and regeneration of a small number of selected Key Towns.
 
@@ -22,9 +22,9 @@ Towns in the lower tiers should provide for commensurate population and employme
 - Environmental sensitivities, resources and assets
 - Current and planned infrastructure capacity
 
-### **GUIDING PRINCIPLES**
+### GUIDING PRINCIPLES
 
-### **Core Strategies**
+### Core Strategies
 
 Local authorities, in the preparation of their core strategies should have due regard to the settlement typology of towns in the Region and carefully consider the phasing of development lands to ensure that towns grow at a sustainable level appropriate to their position in the hierarchy. See Tables 4.2 and 4.3 for further guidance.
 
@@ -62,7 +62,7 @@ Local authorities, in developing their core strategies and settlement hierarchie
 
 ![](assets/p049-f01.webp)
 
-### **Taking Account of Existing Plans**
+### Taking Account of Existing Plans
 
 Proactive land management therefore requires realistic prioritisation, proper monitoring and effective co-ordination across regional, metropolitan, city and county levels.
 
@@ -70,7 +70,7 @@ Where there may not be an ideal fit between some current plans and the more up t
 
 For current planning purposes, the immediate short term will be regarded as the period to 2021, the short-medium term may be regarded as the period from 2021 to 2026, the medium term is the period from 2026 to 2031 and the long term is the period post-2031.
 
-For example, the consideration of development land prioritisation measures by local authorities rather than 'dezoning' of land, where there may be a surplus, would be more appropriate. The Department of Housing Planning and Local Government (DHPLG) will provide updated planning guidelines on their development plan functions to planning authorities in this regard. The NPF or the NPF Implementation Roadmap document, do not seek the downzoning of land, however.
+For example, the consideration of development land prioritisation measures by local authorities rather than 'de-zoning' of land, where there may be a surplus, would be more appropriate. The Department of Housing Planning and Local Government (DHPLG) will provide updated planning guidelines on their development plan functions to planning authorities in this regard. The NPF or the NPF Implementation Roadmap document, do not seek the downzoning of land, however.
 
 By the time the current Regional Spatial and Economic Strategies (RSESs) are complete and city and county development plans reviewed, the first round of post-RSES development period 2021-2026 will have become the short term.
 
@@ -100,11 +100,11 @@ Accordingly, sites with long-term development potential at priority locations sh
 
 ## Measuring Delivery through Active Land Management
 
-### **REGIONAL POLICY OBJECTIVES:**
+### REGIONAL POLICY OBJECTIVES:
 
 The population projections targeted in the NPF Roadmap are the current benchmark against which delivery may be measured. Planning authorities at regional and city/county level are expected to set out both the distribution and prioritisation of planning measures, including land zoning, required to deliver population growth.
 
-### **Settlement Strategy**
+### Settlement Strategy
 
 RPO 4.1: In preparing core strategies for development plans, local authorities shall determine the hierarchy of settlements in accordance with the hierarchy, guiding principles and typology of settlements in the RSES, within the population projections set out in the National Planning Framework to ensure that towns grow at a sustainable and appropriate level, by setting out a rationale for land proposed to be zoned for residential, employment and mixed-use development across the Region. Core strategies shall also be developed having regard to the infill/brownfield targets set out in the National Planning Framework, National Policy Objectives 3a-3c.
 

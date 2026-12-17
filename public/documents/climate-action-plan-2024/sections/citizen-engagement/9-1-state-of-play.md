@@ -14,7 +14,7 @@ The Climate Conversations 2022 demonstrated that while there is, at present, wid
 
 The EPA Climate Change in the Irish Minds study, supported by the NDCA, provides nationally representative data on the attitudes and behaviours of 4,000 members of the Irish public in response to climate change. It found that the vast majority of people in Ireland believe that climate change is happening and that it is caused by human activities. Most people say they are willing to take actions to reduce climate change and to support Government climate policy, yet intentions to change personal economic behaviours are not as strong overall.
 
-## Box 9.1 – Insights from Climate Conversations 2022 and Climate Change in the Irish Minds50
+## Box 9.1 – Insights from Climate Conversations 2022 and Climate Change in the Irish Minds<sup>50</sup>
 
 ## Insights from Climate Conversations 2022 and Climate Change in the Irish Minds
 
@@ -36,7 +36,7 @@ The EPA Climate Change in the Irish Minds study, supported by the NDCA, provides
 
 A comprehensive programme of engagement activities and research was delivered under the NDCA in 2023 as outlined in Box 9.2.
 
-50 Climate Conversations 2022 Short Report: https://assets.gov.ie/243537/f901a445-ff28-4fd5-9d36 a58c6a717bdd.pdf
+<sup>50 </sup>Climate Conversations 2022 Short Report: https://assets.gov.ie/243537/f901a445-ff28-4fd5-9d36 a58c6a717bdd.pdf
 
 Climate Change in the Irish Mind: https://www.epa.ie/publications/monitoring--assessment/climatechange/climate-change-in-the-irish-mind.php
 
@@ -57,7 +57,7 @@ Delegates at the 2023 National Youth Assembly on Climate (NYAC) called for a cli
 
 Across all levels of the education system, work is progressing under the Second National Strategy on Education for Sustainable Development: ESD to 2030, to ensure that all learners develop knowledge and skills to promote and advance sustainable development and improve their climate literacy. Through a whole of institution approach, learners will experience sustainability in action in their learning environments and contribute to actions to reduce carbon emissions. Informal and non-formal education programmes that promote climate literacy will also be supported in 2024.
 
-## Box 9.3 – Recommendations from CCAC Annual Review 202351
+## Box 9.3 – Recommendations from CCAC Annual Review 2023<sup>51</sup>
 
 ## Recommendations from CCAC Annual Review 2023
 
@@ -74,7 +74,7 @@ To date, a Whole of Government Climate Communications Strategy has been develope
 
 ` Developing an overarching climate communications and information campaign, which supports people in understanding climate change and the benefits of climate action;
 
-51 Climate Change Advisory Council 2023 Annual Review: https://www.climatecouncil.ie/ councilpublications/annualreviewandreport/CCAC-AR-2023-postfinal.pdf
+<sup>51</sup> Climate Change Advisory Council 2023 Annual Review: https://www.climatecouncil.ie/ councilpublications/annualreviewandreport/CCAC-AR-2023-postfinal.pdf
 
 - ` Developing a concurrent and co-ordinated interactive dialogue and engagement programme, nationally, locally and at the community/network level;
 - ` Providing specific engagement opportunities to those who are vulnerable to the transition to climate neutrality or who feel disenfranchised;

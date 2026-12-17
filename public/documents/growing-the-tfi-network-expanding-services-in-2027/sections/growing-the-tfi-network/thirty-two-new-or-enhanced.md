@@ -6,16 +6,16 @@
 
 Dublin will benefit from **32** public transport improvements, comprising **25** bus service improvements, **1** Luas enhancement and **6** rail enhancements by the end of 2027.
 
-### **New Routes - Phase 8 BusConnects**
+### New Routes - Phase 8 BusConnects
 
 Phase 8 (D-Spine) of the BusConnects Dublin Network Redesign will introduce the new high-frequency D1-D4 spine routes, providing upgraded public transport links between north-east Dublin, the city centre and south-west Dublin, including Tallaght and Grange Castle.
 The phase will simplify the existing network by replacing several current routes, increasing service frequency, improving connectivity through coordinated spine services, and enhancing access to major residential, employment and retail destinations such as Belmayne, Clare Hall, Omni Shopping Centre, Tallaght and Grange Castle.
 
-### **New Routes**
+### New Routes
 
-### **New Route**
+### New Route
 
-### **New Routes**
+### New Routes
 
 Clonburris Local Network (two new routes serving the Clonburris area)
 
@@ -23,11 +23,11 @@ Northern Orbital Route N8 Blanchardstown-Airport-Clongriffin
 
 Fingal Coastal Local Network including Route L86 and enhancements to Route L85
 
-### **Enhanced Route**
+### Enhanced Route
 
-### **Enhanced Route**
+### Enhanced Route
 
-### **Luas Enhancement**
+### Luas Enhancement
 
 Luas Red Line peak capacity improvements
 
@@ -35,7 +35,7 @@ Route 11 extension to Heuston Station
 
 C-Spine capacity enhancement
 
-### **Rail Enhancement**
+### Rail Enhancement
 
 ### Rail Enhancement
 
@@ -47,7 +47,7 @@ Weekend Phoenix Park Tunnel Services
 
 Western Commuter Line capacity enhancement
 
-### **Rail Enhancement**
+### Rail Enhancement
 
 ### Rail Enhancement
 

@@ -1,6 +1,6 @@
 # Recommended safety equipment
 
-## **2.4.2 Category B – Offshore**
+### 2.4.2 Category B – Offshore
 
 - with Collision Regulations (see Appendix 1) or local navigation bye-laws;
 - be capable of operating in seas of up to 0.3 metres in height with occasional waves of maximum height 0.5 metres, and wind force up to Beaufort 4.
@@ -11,11 +11,11 @@ Boats in this category would generally be expected to be in excess of 7 metres i
 - undertake offshore passages of between 50 and 500 miles,
 - be capable of sustaining seas up to 4 metres in height and wind force up to Beaufort 8.
 
-## **2.5 Safety Equipment Checklist**
+## 2.5 Safety Equipment Checklist
 
 Table E sets out the recommended type and quantity of equipment that should be carried for each category of craft. The levels of recommended equipment should be regarded as a minimum. Owners are encouraged to equip boats to a higher standard.
 
-## **2.4.3 Category C – Inshore**
+### 2.4.3 Category C – Inshore
 
 Boats in this category would generally be expected to be in excess of 5 metres in length and -
 
@@ -26,7 +26,7 @@ Mariners should stow fire extinguishers and a hand-held VHF in the cockpit, wher
 
 It is recommended that auxillary motors for sailing yachts should be suitably sized for the intended area of operation and the vessel in question.
 
-## **2.4.4 Category D – Sheltered** **waters**
+### 2.4.4 Category D – Sheltered waters
 
 Boats in this category would generally be expected to:
 
@@ -57,7 +57,7 @@ Sail boat and motorboat – Offshore/ Coastal
 | 1.10 | Buoyancy sling with floating line – can be fitted in lieu of one horseshoe lifebelt. | ✓ | ✓ | ✓ |  |
 | 1.11 | Boarding Ladder. | ✓ | ✓ | ✓ | ✓ |
 
-\*Category C craft engaged on overnight coastal passages.
+<sup>\*</sup>Category C craft engaged on overnight coastal passages.
 
 | 2. | Flares (all to be within expiry date and manufacturer's instructions to be followed - see Chapter 11) | A | B | C | D |
 | --- | --- | --- | --- | --- | --- |
@@ -97,11 +97,11 @@ Notice No. 37 of 2017.
 
 # If carrying cooking equipment
 
-**\* Do not deploy the bucket overboard while the boat is moving.**
+**<sup>\* </sup>Do not deploy the bucket overboard while the boat is moving.**
 
-✓\* In craft with enclosed accommodation.
+<sup>✓</sup>\* In craft with enclosed accommodation.
 
-\*\* Where gas is installed.
+<sup>\*\* </sup>Where gas is installed.
 
 | 5. | Navigation Equipment | A | B | C | D |
 | --- | --- | --- | --- | --- | --- |
@@ -132,7 +132,7 @@ Notice No. 37 of 2017.
 | 6.5 | Softwood tapered plugs, located adjacent to all through hull underwater fittings. | ✓ | ✓ | ✓ |  |
 | 6.6 | All through hull fittings to be fitted with isolation valves. | ✓ | ✓ | ✓ |  |
 
-**\* Do not deploy the bucket overboard while the boat is moving.**
+**<sup>\* </sup>Do not deploy the bucket overboard while the boat is moving.**
 
 | 7. | Anchors and Warps | A | B | C | D |
 | --- | --- | --- | --- | --- | --- |
@@ -145,9 +145,6 @@ Notice No. 37 of 2017.
 | 8.1 | Emergency steering means, i.e. tiller for vessels fitted with wheel steering as their primary means of steering. | ✓ | ✓ | ✓ | ✓ |
 | 8.2 | Waterproof torch, capable of also being used for signalling. | ✓ | ✓ | ✓ | ✓ |
 | 8.3 | An appropriate tool kit and spare parts for the type of craft being used. | ✓ | ✓ | ✓ | ✓ |
-
-| 8. | General Equipment | A | B | C | D |
-| --- | --- | --- | --- | --- | --- |
 | 8.4 | Suitable secondary means of engine starting including battery, hand start or suitable jump leads. | ✓ | ✓ | ✓ |  |
 | 8.5 | Suitable First Aid Kit including a First Aid manual. | ✓ | ✓ | ✓ | ✓ |
 | 8.6 | Storm sails which can be quickly rigged, or the facility to deep reef sails on yachts. | ✓ | ✓ | ✓ |  |

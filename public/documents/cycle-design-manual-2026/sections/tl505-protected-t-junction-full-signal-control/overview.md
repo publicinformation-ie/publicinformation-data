@@ -1,6 +1,6 @@
 # TL505 Protected T-Junction - Full Signal Control
 
-#### **NOTES:**
+#### NOTES:
 
 ![](assets/p268-f01.webp)
 
@@ -14,7 +14,7 @@
 - 8. Ensure enough stacking space is provided to cater for anticipated peak hour volumes of cyclists.
 - 9. Ensure push buttons are accessible to all cyclists (see section 4.4.5).
 
-#### RRM 001 RRM 036 **ROAD MARKINGS (Refer to TSM Chapter 7)** RRM 038 Elephant Feet Markings RRM 017 M 131 RRM 006C **A** **B** **C** **D** RRM 004C **KEY FEATURES** Red blister tactile
+#### RRM 001 RRM 036 **ROAD MARKINGS (Refer to TSM Chapter 7)** RRM 038 Elephant Feet Markings RRM 017 M 131 RRM 006C **A B C D** RRM 004C **KEY FEATURES** Red blister tactile
 
 ![](assets/p268-f02.webp)
 
@@ -33,7 +33,7 @@
 
 Push Button Unit
 
-## **TL505 Protected T-Junction - Full Signal Control**
+## TL505 Protected T-Junction - Full Signal Control
 
 ## Perspective view at the juntion
 
@@ -42,7 +42,7 @@ Push Button Unit
 ### Key Features:
 
 - **1** Protected cycle track.
-- **2** The pedestrian crossing is at the cycle track level. Pedestrians wait for green signal on the footpath.
+- **<sup>2</sup>** The pedestrian crossing is at the cycle track level. Pedestrians wait for green signal on the footpath.
 - **3** Right turn cycle pocket marked out in the cycle track.
 - **4** Traffic island with push button unit and seperate signlas for right turn cyclists.
 - **5** Dedicated cycle crossing with

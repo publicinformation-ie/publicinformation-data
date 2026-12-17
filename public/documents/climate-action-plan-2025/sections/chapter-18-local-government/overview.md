@@ -20,7 +20,7 @@ The Local Government sector has a critical role to play in implementing climate 
 
 ### 18.1.1 The Reach and Role of Local Government
 
-As set out in the Climate Action Plan 2024, the local government sector has a critical role to play in implementing measures to meet Ireland's national climate targets. Local authorities continue to be critical delivery bodies for a range of services on the ground. In 2022, local authorities invested almost €10.2 billion in the services they provide to the public, an increase of €0.7 billion compared to 202141.
+As set out in the Climate Action Plan 2024, the local government sector has a critical role to play in implementing measures to meet Ireland's national climate targets. Local authorities continue to be critical delivery bodies for a range of services on the ground. In 2022, local authorities invested almost €10.2 billion in the services they provide to the public, an increase of €0.7 billion compared to 2021<sup>41</sup>.
 
 ### 18.1.2 National Climate Policy and Legislation
 
@@ -34,7 +34,7 @@ Local authorities have a key role in facilitating the accelerated deployment of 
 
 The draft NPF includes regional onshore renewable electricity targets for commercial scale wind and solar which are allocated across the three Regional Assemblies. These will be distributed across local authorities by way of Regional Renewable Energy Strategies to be included in revised Regional Spatial and Economic Strategies. This will ensure greater alignment between regional and local plans and national renewable energy targets. Under the Planning and Development Act 2024, each of the Regional Spatial and Economic Strategies must also include a strategy relating to climate change adaptation and mitigation that is consistent with national policies, and a strategy relating to marine and coastal matters which facilitates the coordination of land-sea interactions for coastal planning authorities.
 
-41 Department of Housing, Local Government and Heritage (2022). Amalgamated Audited Annual Financial Statements. 31 Local Authorities for the year ended 31 December 2022. Available: https://www.gov.ie/ pdf/?file=https://assets.gov.ie/298160/72fe95fe-59cf-4a49-bd04-2598af2eb7d8.pdf#page=null
+<sup>41</sup> Department of Housing, Local Government and Heritage (2022). Amalgamated Audited Annual Financial Statements. 31 Local Authorities for the year ended 31 December 2022. Available: https://www.gov.ie/ pdf/?file=https://assets.gov.ie/298160/72fe95fe-59cf-4a49-bd04-2598af2eb7d8.pdf#page=null
 
 #### *Local Authority Renewable Energy Strategy Guidelines*
 
@@ -85,7 +85,7 @@ A Service Level Agreement was signed in 2018 between DECC and the host local aut
 
 In 2024, sanction was provided to local authorities to recruit staff for the roll-out of public EV charging infrastructure to meet growing demand for destination and residential charging. Local authorities are working closely with Zero Emission Vehicles Ireland (ZEVI) and the new capacity is expected to come to full fruition over 2025.
 
-Consultation on a new transport strategy, *Moving Together: A Strategic Approach to the*  *Improved Efficiency of the Transport System in Ireland*, took place in 2024. This involved engagement with local government staff and elected members given the role local government will play in reducing transport demand and emissions. The draft strategy proposes a range of supports to help local authorities with implementation.
+Consultation on a new transport strategy, *Moving Together: A Strategic Approach to the Improved Efficiency of the Transport System in Ireland*, took place in 2024. This involved engagement with local government staff and elected members given the role local government will play in reducing transport demand and emissions. The draft strategy proposes a range of supports to help local authorities with implementation.
 
 ### 18.3.4 EU Climate-Neutral and Smart Cities Mission
 
@@ -108,8 +108,8 @@ The Department of Transport is funding capacity building in local authorities th
 | Action Number | Action |
 | --- | --- |
 | LG/25/1 | Deliver Phase 2 of the Local Authority Climate Action Training Programme to ensure local authority staff and elected members can access relevant and practical climate training. |
-| LG/25/2 | Support local authorities in implementing their Decarbonising Zones (DZs) through the national DZ Advisory Group. | |
+| LG/25/2 | Support local authorities in implementing their Decarbonising Zones (DZs) through the national DZ Advisory Group. |
 | LG/25/3 | Develop Local Authority Climate Action Plan Stakeholder and Sectoral Reports. |
 | LG/25/4 | Implement the Local Authority Climate Action Plans. |
-| LG/25/5 | Roll out training for Regional Assembly and Local Authority staff under the revised Local Authority Renewable Energy Strategy (LARES) methodology. | |
+| LG/25/5 | Roll out training for Regional Assembly and Local Authority staff under the revised Local Authority Renewable Energy Strategy (LARES) methodology. |
 | LG/25/6 | Consider the recommendations from the CARO review with a view to implementing approved recommendations. |

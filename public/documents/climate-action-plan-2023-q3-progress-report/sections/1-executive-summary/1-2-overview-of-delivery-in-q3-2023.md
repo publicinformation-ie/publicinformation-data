@@ -1,8 +1,8 @@
 # Overview of delivery in Q3 2023
 
-In total, 42 actions were scheduled for delivery and reporting in Q3 2023. An implementation rate of 29% was achieved, with 12 actions completed on time. Delivery rates by responsible Department for actions due this quarter are detailed in Table 1. Table 2 outlines delivery rates by sector to date (combining delivery from Q1, Q2 and Q3), reflective of the whole-ofgovernment effort required to reduce emissions across our economy and society.
+In total, 42 actions were scheduled for delivery and reporting in Q3 2023. An implementation rate of 29% was achieved, with 12 actions completed on time. Delivery rates by responsible Department for actions due this quarter are detailed in Table 1. Table 2 outlines delivery rates by sector to date (combining delivery from Q1, Q2 and Q3), reflective of the whole-of-government effort required to reduce emissions across our economy and society.
 
-**Table 1** **Delivery rate by Department on Q3** **2023 measures**
+**Table 1 Delivery rate by Department on Q3 2023 measures**
 
 | Department | No. of Q3 actions due | Complete | Delayed | Delivery Rate |
 | --- | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ In total, 42 actions were scheduled for delivery and reporting in Q3 2023. An im
 | DPENDR | 3 | 1 | 2 | 33% |
 | TOTAL | 42 | 12 | 30 | 29% |
 
-**Table 2** **Sectoral Delivery to date under CAP23 (combining Q1, Q2** **and Q3)**
+**Table 2 Sectoral Delivery to date under CAP23 (combining Q1, Q2 and Q3)**
 
 | CAP23 Sector | No. of Q1, Q2 & Q3 actions due | Complete | Delayed | Delivery Rate |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ In total, 42 actions were scheduled for delivery and reporting in Q3 2023. An im
 
 Overall CAP23 implementation stands at 67% to date (87 of 129 actions completed so far). The breakdown of delivery by quarter is contained in Table 3. The 42 delayed actions will roll over for monitoring and reporting in Q4 to maintain accountability to their completion.
 
-**Table 3** **CAP23 Implementation to end of Q3** **2023**
+**Table 3 CAP23 Implementation to end of Q3 2023**
 
 |  | Measures Completed in the Quarter | Measures Subsequently Delivered | Total Measures Delivered to Date | Measures still Delayed | Delivery Rate |
 | --- | --- | --- | --- | --- | --- |

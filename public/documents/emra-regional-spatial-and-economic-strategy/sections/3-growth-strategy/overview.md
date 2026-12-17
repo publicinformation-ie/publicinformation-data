@@ -6,7 +6,7 @@ At the core of the RSES is the consideration of a settlement hierarchy for the R
 
 ## The Growth Strategy for the Eastern and Midland Region will;
 
-### **Growth Strategy**
+### Growth Strategy
 
 - Support the continued growth of Dublin as our national economic engine
 - Deliver sustainable growth of the Metropolitan Area through the Dublin Metropolitan Area Strategic Plan (MASP)

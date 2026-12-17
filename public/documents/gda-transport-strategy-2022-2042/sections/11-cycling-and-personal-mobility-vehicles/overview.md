@@ -1,22 +1,22 @@
 # Cycling and Personal Mobility Vehicles
 
-## **11.** **Cycling and Personal Mobility Vehicles**
+## 11. Cycling and Personal Mobility Vehicles
 
 ### 11.1 Introduction
 
-*"Nearly a quarter of adults cycle at least once a week in*  *the Dublin metropolitan area, with 11% cycling five days a*  *week or more."*
+*"Nearly a quarter of adults cycle at least once a week in the Dublin metropolitan area, with 11% cycling five days a week or more."*
 
 Since the publication of the prior transport strategy in 2016, cycling mode share has continued to grow steadily in line with trends evident since the mid-2000s. While the reasons for this growth are varied, cycling levels in the GDA and nationally are now higher than at any point in the past 30 years. The findings of the NTA / Sustrans Bike Life survey, conducted before the Covid-19 pandemic and available on the NTA website, illustrates clearly the prevailing patterns of cycling and attitudes of the public towards this mode and how it is served (see inset).
 
-*"69% would find more cycle tracks along roads, physically*  *separated from traffic and pedestrians useful to help them*  *cycle more."*
+*"69% would find more cycle tracks along roads, physically separated from traffic and pedestrians useful to help them cycle more."*
 
-*"84% of residents also support building more physically*  *separated on-road cycle tracks, even when this would*  *mean less space for other road traffic.*
+*"84% of residents also support building more physically separated on-road cycle tracks, even when this would mean less space for other road traffic.*
 
-*"Cycling in the Dublin area takes up to 60,000 cars off the*  *roads each day."*
+*"Cycling in the Dublin area takes up to 60,000 cars off the roads each day."*
 
 The notable growth and diversification in cycling in terms of the range of people cycling, their reasons for cycling, and bicycle type in the recent past requires a strong policy foundation and adequate funding to support the continuation of these trends.
 
-*"Cycling creates €258.5 million in economic benefits for*  *the individual and society annually."*
+*"Cycling creates €258.5 million in economic benefits for the individual and society annually."*
 
 Many challenges have emerged in providing the step-change in the quality of cycling infrastructure required to serve this growth. While there has been a number of high quality schemes delivered across the region, such as along sections of the canals and on some key radial routes, the requirement to deliver a coherent network linking origins and destinations and catering for trips within communities and to schools remains. The need to deliver this comprehensive network has become even more apparent during the Covid-19 pandemic.
 
@@ -50,7 +50,7 @@ The revised network forms a key component of the overall transport network for t
 
 In 2013 the NTA published the Greater Dublin Area Cycle Network Plan. The purpose of the Plan was to guide investment in cycle infrastructure by the NTA and other related agencies, by developing a network of cycle routes for the GDA. The route network comprises Primary, Secondary, Feeder, Greenway and Inter-urban routes for the region, including dedicated town networks for all settlements. The network also incorporates those elements of the Dublin-Galway Euro-Velo 2 route that are within the GDA.
 
-### **Measure CYC1 – GDA Cycle Network**
+### Measure CYC1 – GDA Cycle Network
 
 It is the intention of the NTA and the local authorities to deliver a safe, comprehensive, attractive and legible cycle network in accordance with the updated Greater Dublin Area Cycle Network.
 
@@ -70,13 +70,13 @@ Design standards change over time, however, and new approaches emerge internatio
 
 and its range broadens, different needs also emerge. As more women and girls cycle, for example, personal security needs may become more pronounced, in particular on off-road greenways. There has also been notable growth in electric bikes, cargo bicycles and tricycles, multi-seat family cycles, plus hand cycles and adapted cycles catering for users with a range of mobility limitations.
 
-### **Measure CYC2 – Cycle Infrastructure Design**
+### Measure CYC2 – Cycle Infrastructure Design
 
 It is the intention of the NTA to ensure that cycle infrastructure in the GDA provides an appropriate quality of service to all users, through the implementation of the design guidance contained in the latest version of the National Cycle Manual.
 
 All of these factors contribute to the manner in which cycle infrastructure is provided. As such, the NTA is in the process of reviewing and updating the National Cycle Manual to take account of these issues and developing international practice.
 
-#### **Measure CYC3 – Extended Hours of Operation** **of Cycle Infrastructure**
+#### Measure CYC3 – Extended Hours of Operation of Cycle Infrastructure
 
 One of the key aspects of cycle infrastructure provision is the period of time during which they are dedicated for the use of cyclists. As the number of cyclists grows and as their population and associated needs diversifies, the requirement to ensure that cyclists can travel unimpeded along their entire journeys becomes critical well outside the traditional traffic peak hours. This needs to be reflected in how cycle infrastructure is managed and in the associated management of traffic, loading and parking.
 
@@ -84,7 +84,7 @@ The NTA and local authorities will extend the operations of cycle infrastructure
 
 Similarly, the maintenance of the surface quality and markings associated with cycle infrastructure is important from a safety and attractiveness point of view and will need to be undertaken in a manner which reflects the objectives of all agencies in this regard.
 
-#### **Measure CYC4 – Maintenance of Cycle** **Infrastructure**
+#### Measure CYC4 – Maintenance of Cycle Infrastructure
 
 The local authorities will maintain the cycle network to a high standard, ensuring that it is safe, comfortable and attractive to cycle.
 
@@ -92,7 +92,7 @@ The local authorities will maintain the cycle network to a high standard, ensuri
 
 ### 11.5 Cycle Parking
 
-### **Measure CYC5 – Cycle Parking**
+### Measure CYC5 – Cycle Parking
 
 The availability of cycle parking at the beginning and end of a journey can greatly influence the decision to choose to cycle. Destination cycle parking can be provided in a range of locations, including privately at workplaces, as public cycle parking in urban areas either on-street or in larger off-street facilities, or at other destinations such as cultural, leisure or recreational facilities. Where public cycle parking is provided it must cater for the full spectrum of cycles.
 
@@ -100,7 +100,7 @@ It is the intention of the NTA to deliver, through the statutory planning proces
 
 A public cycle parking strategy should also be included by local authorities in Development Plans and Local Area Plans in tandem with workplace parking standards and residential cycle parking standards. In urban areas, public cycle parking is often occupied by workers from the locality who may park on street for the full day if they lack workplace parking, or by local residents without dedicated parking at home. By promoting workplace and residential parking provision, the demand for on-street parking may reduce. Existing on-street stands can then serve their primary purpose of catering for shorter-term retail, leisure or business use.
 
-#### **Measure CYC6 – Cycle Parking Strategies**
+#### Measure CYC6 – Cycle Parking Strategies
 
 Local authorities will prepare public cycle parking strategies in order to ensure that there is sufficient shortstay safe and secure cycle parking available on-street and/ or off-street, including spaces for cargo bikes and other non-standard bike designs, in city, town and village centres.
 
@@ -124,35 +124,35 @@ Accordingly, the NTA will seek the development of a structured network of coordi
 
 There are three main strands to plans for bike sharing over the lifetime of this strategy – expansion of bike sharing schemes across the region, provision of electric bike sharing and interoperability between different schemes.
 
-#### **Measure CYC7 – Bike Share Scheme Expansion**
+#### Measure CYC7 – Bike Share Scheme Expansion
 
 The NTA, in collaboration with the local authorities, will seek the development of a structured network of coordinated bike share schemes, appropriately serving key urban areas and operating on an integrated basis.
 
-### **11.6.1Expansion of Bike Share Schemes**
+### 11.6.1Expansion of Bike Share Schemes
 
 The *dublinbikes* scheme was introduced by Dublin City Council in 2009 and has undergone a number of expansions since
 
 ![](assets/p113-f01.webp)
 
-## **11.6.2 Electrification of Bike Rental Schemes**
+#### 11.6.2 Electrification of Bike Rental Schemes
 
 The provision of electric bikes can attract new users to bike sharing schemes and can extend the overall reach of a scheme. They offer the benefits of lower effort and potentially longer distances. However, as noted earlier, bike share schemes work best when they cater for shorter journeys in urban areas, and the potential for further electrification should be considered in the context of the operational limits of a bike share scheme. However, more and more schemes internationally offer electric bike options as part of their offering and customers have embraced the new potential offered by electric bikes.
 
 Accordingly, the NTA will support the provision of electric bike share schemes, appropriately integrated in the overall bike share scheme structure for the region.
 
-### **Measure CYC8 – Bike Share Scheme** **Electrification**
+### Measure CYC8 – Bike Share Scheme Electrification
 
 The NTA will support the provision of electric bike share schemes, appropriately integrated in the overall bike share scheme structure for the region.
 
 ![](assets/p114-f01.webp)
 
-### **11.6.3 Interoperability between Bike Share** **Schemes**
+#### 11.6.3 Interoperability between Bike Share Schemes
 
 The uncontrolled expansion of bike share schemes in an uncoordinated way is undesirable on several levels. Firstly, commercial realities mean that multiple schemes may focus on particularly lucrative areas but omit coverage of other less viable areas. Secondly, a multitude of singular schemes operating across the region, means that a user may need to be a member of, and subscriber to, multiple schemes in order to cover the spectrum of trips that he or she may wish to make.
 
 To address the latter point, achieving interoperability between different schemes is patently desirable from a customer perspective. The ability of a customer of Scheme A to be able to use the bikes of Scheme B when appropriate, extends the usefulness of the family of bike share schemes, and is a precursor to the concept of "mobility as a service".
 
-#### **Measure CYC9 – Interoperability between Bike** **Schemes**
+#### Measure CYC9 – Interoperability between Bike Schemes
 
 While this requires commercial and technical arrangements to be put in place between operators, the NTA intends to pursue a programme of interoperability between bike sharing schemes within the GDA.
 
@@ -162,7 +162,7 @@ The NTA will seek to put in place interoperability arrangements between bike sha
 
 ### 11.7 Bikes on Public Transport
 
-#### **Measure CYC10 – Bikes on Public Transport**
+#### Measure CYC10 – Bikes on Public Transport
 
 Folding bikes are permitted on all public transport vehicles. At present, there is limited space for bringing standard bicycles on public transport. Only Inter-City trains permit bicycles on all services, and DART trains permit them during off-peak hours. Standard bikes are not permitted on Luas or metropolitan bus services.
 
@@ -176,21 +176,21 @@ Luas, by virtue of its operating characteristics which include no storage space;
 
 ### 11.8 Emerging Personal Mobility Modes
 
-### **Measure CYC11 – Pedal Assisted E-Bikes**
+### Measure CYC11 – Pedal Assisted E-Bikes
 
 The NTA and local authorities will take into account the growing use of pedal-assisted E-bikes, and the benefits they may bring, in planning and designing the transport network in the GDA.
 
-### **11.8.1Electric Bikes**
+### 11.8.1Electric Bikes
 
 Electric bicycles or e-bikes are bicycles with an integrated electric motor used to assist propulsion. This means that they can extend the travel distance, or gradients traversed, well beyond the typical limits of a standard bicycle. They use rechargeable batteries and typically reach top speeds of 25km/h. E-bikes can be broken down into two broad categories, Pedelecs and S-Pedelecs.
 
-### **11.8.2 Electric Scooters**
+#### 11.8.2 Electric Scooters
 
 An electric scooter, or an e-scooter is similar to a two-wheeled manual scooter except it does not require any physical effort. It is propelled forward by an electric motor and is equipped with brakes. The e-scooter is rechargeable, and the electricity is stored on a battery within the scooter.
 
 Pedelecs are pedal-assisted e-bikes and are treated as bicycles under Irish law. S-pedelecs are fully mechanically propelled vehicles which reach speeds well above 25 km/h and are treated like mopeds under Irish law. As such, the latter is dealt with in Chapter 14.
 
-E-scooters are not currently legislated for use on public roads in Ireland, but upcoming legislation will seek to introduce a balance between encouraging uptake of scooters and other personal mobility vehicles while addressing user and public safety issues. Individually owned vehicles are already in use on Dublin streets, on footpaths, cycle tracks and lanes and onroad, and without specific speed limits.
+E-scooters are not currently legislated for use on public roads in Ireland, but upcoming legislation will seek to introduce a balance between encouraging uptake of scooters and other personal mobility vehicles while addressing user and public safety issues. Individually owned vehicles are already in use on Dublin streets, on footpaths, cycle tracks and lanes and on-road, and without specific speed limits.
 
 There is a significant opportunity for pedal-assisted E-Bikes to play a far greater role in the GDA's transport system, primarily by extending the range of "cycleable" trips to 10 km and beyond. There are challenges associated with E-bikes in terms of mixing vehicles of varying speeds and the desire for overtaking, as well as speed expectations of pedestrians and motorists –this point is linked to the requirement for enhanced cycle infrastructure. The NTA is of the view that this emerging trend will continue and that transport investment priorities will need to reflect the growth of pedal-assisted E-bikes.
 
@@ -198,7 +198,7 @@ E-scooters are highly transportable for the customer; various designs enable rap
 
 can be relatively cheap to build and maintain and their small footprint means otherwise unused spaces could be used productively.
 
-### **11.8.3 Other Emerging Personal Mobility Modes**
+#### 11.8.3 Other Emerging Personal Mobility Modes
 
 Beyond e-scooters and e-bikes, there is a plethora of emerging personal mobility modes coming to market. Improved overall safety and footfall in newly pedestrianised areas have encouraged the uptake of micro-mobility modes such as Segways, Folding Scooters, Electric Skateboards and Quadricycles. As people continue to find new modes of personal mobility and as their legal status is clarified, the available infrastructure may also need to evolve to support these new mobility modes and how they are used.
 
@@ -206,11 +206,11 @@ E-scooters present similar challenges to E-bikes in terms of the mixing of modes
 
 E-scooter trips may also be simply replacing cycling and walking trips, and in such a scenario they would not be contributing to reduced congestion or emissions. The NTA will respond as required to the legislation adopted in this area and will consider E-scooters as part of the implementation of the Transport Strategy.
 
-#### **Measure CYC13 – Other Emerging Personal** **Mobility Modes**
+#### Measure CYC13 – Other Emerging Personal Mobility Modes
 
 The NTA, local authorities and Government will monitor emerging trends in personal mobility and respond accordingly in terms of legislation, regulation and infrastructure design.
 
-### **Measure CYC12 – Electric Scooters**
+### Measure CYC12 – Electric Scooters
 
 Subsequent to the enactment of national legislation, the NTA and local authorities will take into account the growing use of E-scooters and the benefits they may bring, in planning and designing the transport network in the GDA.
 
@@ -227,7 +227,7 @@ In addition to the above, there are additional measures which support the cyclin
 
 As these areas are constantly growing in range and depth, the NTA will monitor any emerging technologies, infrastructure, policies and programmes which support cycling and other personal mobility modes.
 
-#### **Measure CYC14 – Supporting Measures for** **Cycling**
+#### Measure CYC14 – Supporting Measures for Cycling
 
 The NTA will monitor new developments related to supporting measures for cycling, including emerging technologies, infrastructure, policies and programmes, with a view to their implementation in the GDA.
 

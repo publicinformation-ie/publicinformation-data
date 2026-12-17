@@ -1,6 +1,6 @@
 # Enablers for Medium to Long-Term Progress
 
-### **Research Studies related to Logistics and Supply Chain**
+### Research Studies related to Logistics and Supply Chain
 
 As one of the HGV Driver Shortage Recommendations, the LSCSG is currently looking to establish collaborative, funded and focused research workstreams, to provide input data that will help better understand and respond to the challenges facing the haulage industry.
 

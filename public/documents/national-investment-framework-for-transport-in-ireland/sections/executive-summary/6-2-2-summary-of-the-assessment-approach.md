@@ -17,6 +17,6 @@ The assessment involved several steps:
 - ᴏ Assessment of the proposed NIFTI and consideration of reasonable alternatives
 - ᴏ Recommendations for the implementation of NIFTI in line with the SEA objectives
 
-*For further detail on the assessment of NIFTI, see*  *Section 8 of the Environmental Report.*
+*For further detail on the assessment of NIFTI, see Section 8 of the Environmental Report.*
 
-## 6.4 | **Strategic Flood Risk** **Assessment**
+## 6.4 | **Strategic Flood Risk Assessment**

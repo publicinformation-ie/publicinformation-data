@@ -10,13 +10,13 @@
 - Provide dedicated waiting area (1.5m wide) for right turning cyclists within the extents of the elephant's footprint markings as shown.
 - Directional cycle signals provided adjacent to waiting area for right-turning cyclists.
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
 ![](assets/p271-f02.webp)
 
-## **TRAFFIC SIGNAL HEADS**
+## TRAFFIC SIGNAL HEADS
 
-## **KEY FEATURES**
+## KEY FEATURES
 
 A RRM 001 RRM 004C
 B RRM 022 RRM 006C

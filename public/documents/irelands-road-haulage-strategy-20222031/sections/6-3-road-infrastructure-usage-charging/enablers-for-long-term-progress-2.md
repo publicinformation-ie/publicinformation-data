@@ -1,6 +1,6 @@
 # Enablers for Long-Term Progress
 
-### **TEN-T**
+### TEN-T
 
 ![](assets/p062-f01.webp)
 
@@ -14,9 +14,9 @@ Interactive maps of the network are also available at https://ec.europa.eu/trans
 
 | Urban Nodes | Airports (Core network) | Airports (Comprehensive network) | Ports (Core network) | Ports (Comprehensive network) |
 | --- | --- | --- | --- | --- |
-| Cork Dublin [Galway33] | Cork Dublin | Donegal Inis Mór Kerry Knock Shannon Waterford | Cork Dublin Port Shannon-Foynes | Rosslare Europort Waterford |
+| Cork Dublin [Galway<sup>33</sup>] | Cork Dublin | Donegal Inis Mór Kerry Knock Shannon Waterford | Cork Dublin Port Shannon-Foynes | Rosslare Europort Waterford |
 
-A revised TEN-T Regulation34 has been proposed by the European Commission and it is expected that this revision will be finalised and agreed in 2023 following trilogue negotiations between the Commission, European Parliament and European Council. This new proposal revises the network map, proposes updated standards for infrastructure on the network, and sets out deadlines by which infrastructure must be brought to the required standard.
+A revised TEN-T Regulation<sup>34</sup> has been proposed by the European Commission and it is expected that this revision will be finalised and agreed in 2023 following trilogue negotiations between the Commission, European Parliament and European Council. This new proposal revises the network map, proposes updated standards for infrastructure on the network, and sets out deadlines by which infrastructure must be brought to the required standard.
 
 ## Action 20
 
@@ -24,7 +24,7 @@ D/Transport, TII
 
 Fulfil the requirements of the future TEN-T Regulation including in relation to upgraded road infrastructure, safe and secure parking and recharging and refuelling infrastructure
 
-### **Better Road User Charging Evaluation (BRUCE) study – Further Phases**
+### Better Road User Charging Evaluation (BRUCE) study – Further Phases
 
 The implementation plan for BRUCE required under the Climate Action Pan 2021 will lay out the necessary steps for the first phase of the BRUCE project. A further phase, from the end of 2023, will include design of a preferred option, development of a business case, procurement of technology solutions, mobilisation and commencement, with further consultation as needed in each phase, in order to deliver a new system of road usage charging in Ireland in line with future demand management and user charging policy requirements
 

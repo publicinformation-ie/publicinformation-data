@@ -4,7 +4,7 @@ Quarter 4 2023 continued the proliferation of climate-related news and activity 
 
 Despite increased emission cut pledges, credibility remains a challenge. Lifetime emissions from existing oil, gas, and coal projects exceed carbon budgets, with countries calling on governments to speed up the transition away from fossil fuels to renewables. For some, this Q4 agreement signals the "beginning of the end" of the fossil fuel era.
 
-## **Urgency of Emission Reductions**
+## Urgency of Emission Reductions
 
 To meet the Paris Agreement, global greenhouse gas emissions need to be cut by 43% by 2030, compared to 2019 levels according to a new report from the United Nation's Intergovernmental Panel on Climate Change released this quarter. Current pledges indicate a mere 2% reduction. The imminent breach of the Paris Agreement's 1.5-degree target added further urgency to COP28, with the United Nations (UN) also warning of a potential 3°C warming based on countries' current reduction pledges.
 
@@ -12,19 +12,19 @@ Developing countries require $1 trillion annually in external financing for clim
 
 In Ireland, a report by the Irish Fiscal Advisory Council in Q4 estimates that the costs of climate change to the Government will rise to billions of euro a year by 2030 – including compliance costs, transition costs and costs associated with extreme weather events.
 
-## **Health Risks**
+## Health Risks
 
 The latest Lancet Countdown report highlights the severe health threats posed by climate change. It reveals that rising temperatures and increasing energy emissions are already causing fatalities, with projections indicating a fourfold increase in heat-related deaths by
 
 2050. The expansion of bacteria-friendly seas, the spread of infectious diseases by mosquitoes, a surge in food insecurity, and the strain on health systems pose further risks.
 
-## **Rising Sea Levels and Flooding**
+## Rising Sea Levels and Flooding
 
 Scientists warned in Q4 that the world could approach the 1.5-degree threshold within seven years. With an annual sea level rise of 4.4mm between 2013 and 2021, melting ice sheets and glaciers will further accelerate the rise experienced, threatening coastal communities.
 
 This quarter Ireland experienced the damage and personal devastation that flooding can bring to affected communities. Towns such as Midleton in East Cork were badly impacted by severe flooding during Storm Babet in mid-October. Adaptation to the risks of climate change including flooding has become an increasing focus.
 
-## **Sectoral** **Climate Action** **Developments** **in Q4 2023**
+## Sectoral Climate Action Developments in Q4 2023
 
 The International Renewable Energy Agency estimates that the shift from fossil fuels to renewables requires an annual growth of 1,000 gigawatts in renewable power capacity every year through 2030. The transition is currently deemed too slow, necessitating urgent action.
 

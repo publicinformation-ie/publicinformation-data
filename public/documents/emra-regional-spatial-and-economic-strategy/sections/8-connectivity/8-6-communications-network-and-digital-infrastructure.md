@@ -2,9 +2,9 @@
 
 Access to broadband in the Region is improving but remains incomplete. Many rural and peripheral areas of the Region are poorly served by broadband and there is a need to increase the rate of investment in broadband, in particular in rural areas.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Communications Networks and Digital Infrastructure**
+## Communications Networks and Digital Infrastructure
 
 RPO 8.25: Local authorities shall:
 

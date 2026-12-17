@@ -5,23 +5,23 @@
 
 What's planned for 2027?
 
-## **Extended Route 806**
+## Extended Route 806
 
-## **New Route 826**
+## New Route 826
 
 Portarlington — Monasterevin Service extended to Walsh Island
 
 Mullingar — Portarlington — Kildare
 
-## **Rail Enhancement**
+## Rail Enhancement
 
 South West Commuter Rail
 
 ## What has recently been delivered?
 
-## **New TFI Local Link Routes**
+## New TFI Local Link Routes
 
-## **Enhanced Rail Services**
+## Enhanced Rail Services
 
 Route 806: Portarlington - Monasterevin (2024)
 
@@ -29,9 +29,9 @@ Dublin Heuston - Portlaoise (2023) Limerick - Ballybrophy (2022), reduced journe
 
 Route 822: Mountrath - Carlow (2023) Route 897: Kilkenny - Athy (2023) Route 823: Birr - Portlaoise (2022)
 
-## **Enhanced TFI Local Link Routes**
+## Enhanced TFI Local Link Routes
 
-## **New Town Services**
+## New Town Services
 
 **Portlaoise Town Bus Service:**
 

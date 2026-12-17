@@ -2,7 +2,7 @@
 
 ![](assets/p232-f01.webp)
 
-## **CORE FEATURES**
+## CORE FEATURES
 
 - 1. The width of the landing zone should be maximised and designers should aim to provide as close to 2 metres as possible.
 - 2. Shared path must be flush with the buffer area.

@@ -11,6 +11,6 @@ All recreational craft must comply with the following requirements in relation t
 - (b) It is prohibited to dispose of cooking oil into the sea;
 - (c) The disposal into the sea of food wastes must be made as far away as practicable from the nearest land but is in any case prohibited if the distance from the nearest land is less than 12 nautical miles.
 
-Additionally, **recreational craft of 12**  **metres or more** in length overall must display placards which notify the crew of the requirements concerning the disposal of garbage.
+Additionally, **recreational craft of 12 metres or more** in length overall must display placards which notify the crew of the requirements concerning the disposal of garbage.
 
 Recreational craft users should be aware of and comply with port authority and local authority waste reception and handling plans. Attention is also drawn to the obligations under the EU Port Reception Facilities Regulations 2022

@@ -16,7 +16,7 @@ As the NSOs are embedded in NIFTI, future investment in accordance with these pr
 
 ## 2.3.2 NIFTI Modal and Intervention Hierarchies
 
-A well-managed National Roads network (now and into the future) will support the achievement of various Project Ireland 2040 NSOs, for example: enhancing regional accessibility by reducing congestion on National Roads, allowing people and goods to move freely between the five cities and five regional centres in Ireland (as defined in the NPF1). NIFTI also establishes Modal and Intervention Hierarchies to further guide transport investment; and ensure appropriate transport solutions are developed.
+A well-managed National Roads network (now and into the future) will support the achievement of various Project Ireland 2040 NSOs, for example: enhancing regional accessibility by reducing congestion on National Roads, allowing people and goods to move freely between the five cities and five regional centres in Ireland (as defined in the NPF<sup>1</sup>). NIFTI also establishes Modal and Intervention Hierarchies to further guide transport investment; and ensure appropriate transport solutions are developed.
 
 | NIFTI Intervention Hierarchy | NIFTI Modal Hierarchy |
 | --- | --- |

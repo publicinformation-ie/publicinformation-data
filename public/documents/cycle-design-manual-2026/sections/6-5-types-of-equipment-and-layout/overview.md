@@ -1,6 +1,6 @@
 # Types of Equipment and Layout
 
-## ¨ **6.5 Types of Equipment** **and Layout**
+## ¨ **6.5 Types of Equipment and Layout**
 
 The most common types of equipment used for cycle parking are:
 

@@ -2,7 +2,7 @@
 
 ![](assets/p003-f01.webp)
 
-## **Executive Summary**
+## Executive Summary
 
 ### *Our Sustainability Implementation Plan*
 

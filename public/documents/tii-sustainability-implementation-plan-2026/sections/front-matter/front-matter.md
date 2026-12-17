@@ -4,7 +4,7 @@
 
 **Transport Infrastructure Ireland**
 
-## **Sustainability** **Implementation Plan** *Our Future*
+## **Sustainability Implementation Plan** *Our Future*
 
 ![](assets/p001-f02.webp)
 ![](assets/p001-f03.webp)

@@ -4,23 +4,23 @@
 ![](assets/p025-f02.webp)
 ![](assets/p025-f03.webp)
 
-### **Rail Enhancement**
+### Rail Enhancement
 
 Longford - Sligo
 
 Early morning Longford to Sligo rail service for commuters into Sligo Town
 
-### **New Route 574**
+### New Route 574
 
-### **New Route 468**
+### New Route 468
 
 Roscommon — Athlone
 
 Roscommon — Carrick-on-Shannon
 
-### **Enhanced Route 426**
+### Enhanced Route 426
 
-## **Enhanced Athlone** **Town Service**
+## Enhanced Athlone Town Service
 
 Longford — Roscommon Increased frequency
 
@@ -28,13 +28,13 @@ Expansion of operating hours
 
 ### What has recently been delivered?
 
-### **New TFI Local Link Routes**
+### New TFI Local Link Routes
 
 Route 426: Longford - Roscommon (2023)
 
-### **Enhanced TFI Local Link Routes**
+### Enhanced TFI Local Link Routes
 
-### **Enhanced Rail Service**
+### Enhanced Rail Service
 
 Route 570: Boyle - Roscommon (2025) Route 548: Loughrea - Athlone (2025) Route 977: Castlerea - Sligo (2023) Route 572: Ballinamore - Sligo (2023)
 

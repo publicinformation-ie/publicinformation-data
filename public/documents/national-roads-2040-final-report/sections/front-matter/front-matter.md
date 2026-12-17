@@ -1,6 +1,6 @@
 # Front Matter
 
-## **National** **Roads 2040**
+## National Roads 2040
 
 Final Report
 
@@ -96,11 +96,9 @@ Table of Contents
 | --- | --- | --- |
 | 2 | 2 ( | \bigcirc |
 | 4 | ļ( | Ō |
-|  |  |  |
 
-|  |  |
-| --- | --- |
 | 4 NR2040 Vision and Key Objectives | 23 |
+| --- | --- |
 | 5 National Roads Investment Priorities and Portfolios | 25 |
 | 5.1 Decarbonisation | 26 |
 | 5.2 Protection and Renewal | 28 |

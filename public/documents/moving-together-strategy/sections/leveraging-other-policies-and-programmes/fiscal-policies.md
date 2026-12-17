@@ -10,11 +10,11 @@ Typically, vehicle taxes are levied on ownership while fuel excise and carbon ta
 
 The potential for fiscal measures to be deployed in a demand management context is explored
 
-11 Parliamentary Budget Office - An Overview of EVs and Their Impact on the Tax Base
+<sup>11</sup> Parliamentary Budget Office - An Overview of EVs and Their Impact on the Tax Base
 
-12 What-climate-change-means-for-Irelands-public-finances-Casey-and-Carroll-2023-Irish-Fiscal-Advisory-Council.pdf
+<sup>12</sup> What-climate-change-means-for-Irelands-public-finances-Casey-and-Carroll-2023-Irish-Fiscal-Advisory-Council.pdf
 
-13 Energy and Environmental Taxes - TSG 18/07
+<sup>13</sup> Energy and Environmental Taxes - TSG 18/07
 
 ![](assets/p052-f01.webp)
 

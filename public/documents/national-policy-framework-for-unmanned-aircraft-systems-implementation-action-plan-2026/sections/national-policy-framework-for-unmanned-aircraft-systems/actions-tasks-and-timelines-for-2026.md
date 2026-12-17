@@ -1,6 +1,6 @@
 # Actions, Tasks and Timelines for 2026
 
-## **Actions, Tasks and Timelines for 2026** **The Use of the Airspace and Planning: Actions 1-7**
+## Actions, Tasks and Timelines for 2026 The Use of the Airspace and Planning: Actions 1-7
 
 | Action | Owner | Support | Tasks | Timeline |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@
 | 6. National, regional and local planning policies & objectives will have due regard to new disruptive tech & IAM | Department of Housing, Local Government and Heritage | DoT | Linked to action 7 and ongoing. | Ongoing |
 | 7. IAA support training and capacity building of Local Authorities and planners | IAA | DoT, Dublin City Council, Local Government Management Agency, County and City Management Association | Engagement with planning • and local authorities experiencing immediate difficulties. • Engagement with local authorities. • Engage with Public Sector Drone Network. • Engagement with the National Strategic Planning Unit. • Agree support required. • Continued support. | Ongoing Ongoing Ongoing Q2 2026 Q2-Q4 2026 Ongoing |
 
-## **Compliance and Enforcement: Actions** **8-12**
+## Compliance and Enforcement: Actions 8-12
 
 | Action | Owner | Support | Tasks | Timeline |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@
 | 11. Introduce fixed charge offenses for infringement of UAS regs | DoT | IAA, Department of Justice, Home Affairs and Migration (DJHAM), An Garda Síochána (AGS) | • DoT to engage with IAA, DJHAM and AGS • Draft regulations | Q1-Q2 2026 Q3-Q4 2026 |
 | 12. Continue to publicise conviction and enforcement actions relating to infringements | IAA | DoT, Data Protection Commission, An Garda Síochána | IAA publicises all successful enforcement actions through press releases and /or social media channels | Ongoing |
 
-## **Enterprise and Innovation: Actions** **13-16**
+## Enterprise and Innovation: Actions 13-16
 
 | Action | Owner | Support |  | Tasks |  | Timeline |
 | --- | --- | --- | --- | --- | --- | --- |

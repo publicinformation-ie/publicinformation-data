@@ -1,8 +1,8 @@
 # UN Sustainable Development Goals and Renewable Energy – Amended Renewable Energy Directive
 
-## **UN Sustainable Development** **Goals**
+## UN Sustainable Development Goals
 
-## **Renewable Energy – Amended** **Renewable Energy Directive**
+## Renewable Energy – Amended Renewable Energy Directive
 
 The 2030 Agenda for Sustainable Development provides a shared blueprint for peace and prosperity for people and the planet, now and into the future. At its heart are 17 Sustainable Development Goals (SDGs), which reflect the need for all countries to urgently act as a global partnership.
 

@@ -1,12 +1,12 @@
 # Policy Review
 
-## **4.Policy Review**
+## 4.Policy Review
 
-### 4.1 Introduction
+## 4.1 Introduction
 
 In preparing this transport strategy, the NTA took into account a vast array of policies, guidelines, plans and programmes of a large number of international, national, regional and local government bodies and agencies. These included the UN Sustainable Development Goals, the Climate Action Plan 2021 and recent climate action legislation.
 
-*"Planning and transport policies are highly*  *interdependent. Establishment of the National Transport*  *Authority (NTA) in 2009 was intended to deliver a more*  *focused and integrated approach to the planning and*  *delivery of integrated transport infrastructure and services*  *both on a national basis generally and especially in the*  *Greater Dublin Area."*
+*"Planning and transport policies are highly interdependent. Establishment of the National Transport Authority (NTA) in 2009 was intended to deliver a more focused and integrated approach to the planning and delivery of integrated transport infrastructure and services both on a national basis generally and especially in the Greater Dublin Area."*
 
 This chapter focuses on a key input into the Transport Strategy – the Climate Action and Low Carbon Development (Amendment) Act 2021, which sets out emissions reduction targets on a statutory basis.
 
@@ -14,7 +14,7 @@ This chapter focuses on a key input into the Transport Strategy – the Climate 
 
 Detail is also provided on the two primary statutory policy documents which, from a policy and integrated planning perspective, have most directly framed the Transport Strategy:
 
-### 4.2 Climate Action Legislation
+## 4.2 Climate Action Legislation
 
 - y Project Ireland 2040; and
 - y The Eastern and Midland Regional Assembly's Regional Spatial and Economic Strategy.
@@ -31,7 +31,7 @@ To achieve that objective the Act sets out a number of actions.
 
 This is a highly significant and challenging target, which will fundamentally guide and direct transport provision and use in Ireland over the next decade. Achieving this target will require a major transformation in transport patterns, focused on increasing travel by sustainable modes and reducing travel by petrol/diesel powered vehicles.
 
-#### These include:
+### These include:
 
 - y The preparation of an annual update to the Climate Action Plan 2019;
 - y The preparation, not less frequently than once every 5 years, of a national long term climate action strategy (referred to as a 'national long term climate action strategy');
@@ -42,13 +42,13 @@ This is a highly significant and challenging target, which will fundamentally gu
 
 Chapter 16 of the Transport Strategy sets out a pathway for the achievement of a 50% reduction in CO2 emissions for travel in the GDA by 2030 through a combination of measures to be implemented by a range of actors, including government, local authorities and the private sector.
 
-### 4.3 Project Ireland 2040
+## 4.3 Project Ireland 2040
 
-#### **4.3.1** **National Planning Framework 2040 (NPF)**
+### 4.3.1 National Planning Framework 2040 (NPF)
 
 The NPF is a strategic development framework that sets out the long-term context for Ireland's physical development and associated progress in economic, social and environmental terms until 2040. These are set out under a number of National Strategic Outcomes and Priorities, as illustrated in Figure 4.1.
 
-#### **NPF National Policy Objectives**
+#### NPF National Policy Objectives
 
 The various policies within the NPF are structured under National Policy Objectives (NPOs). NPOs were developed following extensive analysis and consultation and set a new way forward for regional and local planning and sustainable development policy in Ireland.
 
@@ -61,7 +61,7 @@ The key NPOs relevant to the development of the Transport Strategy include:
 - y **NPO 1c:** 320,000 additional people in employment in the EMR (1.34 million in total);
 - y **NPO 2a:** A target of 50% of future population and employment growth will be focused in the existing five cities and their suburbs;
 - y **NPO 3a:** At least 40% of all new housing to be delivered nationally within the existing built-up areas of cities, towns and villages on infill and/or brownfield sites;
-- y **NPO 3b:** Deliver at least half (50%) of all new homes that are targeted in the five cities and suburbs of Dublin, Cork, Limerick, Galway and Waterford, within their existing builtup footprints;
+- y **NPO 3b:** Deliver at least half (50%) of all new homes that are targeted in the five cities and suburbs of Dublin, Cork, Limerick, Galway and Waterford, within their existing built-up footprints;
 - y **NPO 9:** Settlements outside of 'City and Suburbs' may be identified for significant (i.e. 30% or more) rates of population growth at regional and local planning stages. The NPF makes reference to the fact that these settlements may lie within the commuter catchment of the City or in areas that have potential for high sustainable mode shares. This would align with settlements along the existing rail lines and future high capacity transport corridors in the GDA;
 - y **NPO 27:** Ensure the integration of safe and convenient alternatives to the car into the design of our communities, by prioritising walking and cycling accessibility to both existing and proposed developments, and integrating physical activity facilities for all ages; and
 
@@ -78,20 +78,20 @@ Key future growth enablers directly related to transport include:
 - y Improving access to Dublin Airport, to include improved public transport access; and
 - y Facilitating the growth of Dublin Port through greater efficiency, limited expansion into Dublin Harbour and improved road access, particularly to/from the southern port area.
 
-#### **NSO 2 – Enhanced Regional Accessibility**
+#### NSO 2 – Enhanced Regional Accessibility
 
 - y Protection and Renewal Programme for National Roads;
 - y Investment in regional and commuter bus fleet;
 - y Various national road schemes; and
 - y Protection and renewal of the railway network.
 
-### **NSO 3 – Strengthened Rural Economies and** **Communities**
+### NSO 3 – Strengthened Rural Economies and Communities
 
 - y Greenways Strategy;
 - y Active Travel in towns and villages; and
 - y "Connecting Ireland" public transport programme.
 
-#### **NSO 4 – Sustainable Mobility**
+#### NSO 4 – Sustainable Mobility
 
 - y Metrolink;
 - y BusConnects Dublin;
@@ -99,7 +99,7 @@ Key future growth enablers directly related to transport include:
 - y Continued investment in bus and train fleets;
 - y Transition urban bus fleet to low emission, including electric buses;
 
-### **4.3.2National Development Plan 2021-2030** **(NDP)**
+### 4.3.2National Development Plan 2021-2030 (NDP)
 
 The NDP sets out the investment priorities that will underpin the successful implementation of the NPF up to 2030.
 
@@ -109,12 +109,12 @@ The NDP sets out the investment priorities that will underpin the successful imp
 - y Safe Routes to Schools Programme; and
 - y Undertake appraisal, planning and design of Luas network expansion to Bray, Finglas, Lucan, and Poolbeg.
 
-#### **NSO 6 - High-Quality International Connectivity**
+#### NSO 6 - High-Quality International Connectivity
 
 - y Completion of the new North Runway for Dublin Airport; and
 - y Further infrastructural investment at Dublin Port to accommodate larger sea-going vessels and increase capacity.
 
-### **NSO 8 – Transition to a Low-Carbon and** **Climate-Resilient Society**
+### NSO 8 – Transition to a Low-Carbon and Climate-Resilient Society
 
 - y Nearly one million electric vehicles on the road by 2030 with additional charging infrastructure to cater for growth
 - y An additional 500,000 sustainable mobility journeys per day by 2030;
@@ -125,13 +125,13 @@ Comprehensive integrated public transport network for Ireland's cities connectin
 
 the Intervention Hierarchy, maintaining the existing transport network will be given first priority, followed by maximising the value of the network through optimising its use. Infrastructural investments will only be considered after these two categories have been assessed as inappropriate for the identified problem, with upgrades to existing infrastructure to be considered before new infrastructure.
 
-### 4.4 National Investment Framework for Transport in Ireland
+## 4.4 National Investment Framework for Transport in Ireland
 
 The National Investment Framework for Transport in Ireland (NIFTI), published in 2021, translate the NPF's NSOs into a transport specific investment context. NIFTI will guide transport investment in the years ahead to enable the National Planning Framework, support the Climate Action Plan, and promote positive social, environmental and economic outcomes throughout Ireland.
 
 These hierarchies have been fully incorporated into the development of the Transport Strategy.
 
-### 4.5 Regional Spatial and Economic Strategy
+## 4.5 Regional Spatial and Economic Strategy
 
 It is within the context of NIFTI that the Transport Strategy has been developed and the Regional Spatial and Economic Strategy (RSES) will be reviewed.
 
@@ -188,7 +188,7 @@ Key transport policies which were developed in collaboration with NTA include Gu
 - y **RPO 5.3:** Future development in the Dublin Metropolitan Area shall be planned and designed in a manner that facilitates sustainable travel patterns, with a particular focus on increasing the share of active modes (walking and cycling) and public transport use and creating a safe attractive street environment for pedestrians and cyclists; and
 - y **RPO 5.8:** Support the promotion and development of greenway infrastructure and facilities in the Dublin metropolitan area and to support the expansion and connections between key strategic cycle routes and greenways as set out in the NTA Greater Dublin Area Cycle Network Plan.
 
-#### **Metropolitan Area Strategic Plan**
+### Metropolitan Area Strategic Plan
 
 The RSES also incorporates the Dublin Metropolitan Area Strategic Plan (MASP). This plan includes a number of guiding principles and identifies the strategic development corridors for accommodating future growth. It also sets out the enabling infrastructure, including transport. The MASP comprises a key input into the transport strategy by providing clear direction in terms of spatial planning policy at the Metropolitan level.
 
@@ -218,7 +218,7 @@ y **RPO 5.2:** Support the delivery of key sustainable transport projects includ
 
 A further set of RPOs detail the EMRA's support for the transport schemes and projects set out in the Transport Strategy for the GDA 2016-2035. The NTA has taken the above objectives, the population and employment forecasts, and the outcomes of our detailed liaison with the local authorities which translated the regional forecasts into local areas, and has prepared this Transport Strategy as a transportation response to the demand set out by the land use agencies. In this manner, the Transport Strategy has been developed to be consistent with the RSES, incorporating the MASP, in line with the relevant legislative requirements.
 
-### **4.6.1** **International/European**
+### 4.6.1 International/European
 
 - y Transforming our world: the 2030 Agenda for Sustainable Development (UN, 2015)
 - y The Paris Agreement (UN, 2015)
@@ -232,7 +232,7 @@ A further set of RPOs detail the EMRA's support for the transport schemes and pr
 - y United Nations Convention on the Rights of Persons with Disabilities (UN, 2006)
 - y Accessibility and Useability of the Built Environment (CEN, CENELEC, 2021)
 
-### 4.6 Other Policies
+## 4.6 Other Policies
 
 The following policies and plans have also been taken into account in a number of ways in preparing this Transport Strategy. They have assisted in crafting the strategy's aims and objectives, provided direction in terms of future land use patterns, set out overarching government policies; and provided detailed guidance on how best to deliver the transport strategy.
 
@@ -244,9 +244,9 @@ This is not intended to be an exhaustive list and there are many legislative and
 - y National Disability Inclusion Strategy 2017-2021 (Department of Children, Equality, Disability, Integration and Youth, 2017)
 - y EN 17478: Transport Services Customer communications for passenger transport services: A Universal Design approach (NSAI, 2021)
 
-### **4.6.2 National**
+### 4.6.2 National
 
-#### **Policies and Plans**
+#### Policies and Plans
 
 - y National Sustainable Mobility Plan (Dept. of Transport, 2022)
 - y Five Cities Demand Management Study (Department of Transport)
@@ -261,7 +261,7 @@ This is not intended to be an exhaustive list and there are many legislative and
 - y Climate Action Plan (Government of Ireland, 2021)
 - y Interim Climate Actions (Government of Ireland, 2021)
 
-#### **Guidance**
+#### Guidance
 
 - y Sustainable Residential Development in Urban Areas (Department of Environment, Heritage and Local Government, 2009)
 - y Guidelines for Planning Authorities on Sustainable Urban Housing: Design Standards for New Apartments (Department of Housing, Local Government and Heritage, 2020)
@@ -275,13 +275,13 @@ This is not intended to be an exhaustive list and there are many legislative and
 
 ![](assets/p037-f01.webp)
 
-### **4.6.3** **Regional**
+### 4.6.3 Regional
 
 - y Transport Strategy for the Greater Dublin Area 2016-2035 (NTA, 2016)
 - y Integrated Implementation Plan 2019-2024 (NTA, 2019)
 - y Greater Dublin Area Cycle Network Plan (NTA, 2013)
 
-### **4.6.4 County**
+### 4.6.4 County
 
 - y Dublin City Development Plan
 - y Fingal County Development Plan
@@ -292,7 +292,7 @@ This is not intended to be an exhaustive list and there are many legislative and
 - y Wicklow County Development Plan
 - y Emerging Draft Development Plans
 
-#### **4.6.5 Local**
+### 4.6.5 Local
 
 - y Local Area Plans (LAPs)
 - y Strategic Development Zone (SDZ) Planning Schemes
@@ -301,4 +301,4 @@ This is not intended to be an exhaustive list and there are many legislative and
 
 ![](assets/p038-f01.webp)
 
-## **5.Strategy Aim** **and Objectives**
+## 5.Strategy Aim and Objectives

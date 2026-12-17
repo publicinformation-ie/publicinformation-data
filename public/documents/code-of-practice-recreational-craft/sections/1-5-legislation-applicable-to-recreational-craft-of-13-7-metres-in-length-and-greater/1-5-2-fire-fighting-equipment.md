@@ -29,4 +29,4 @@ While there are different sets of Rules which may apply to a recreational craft 
 | Fire hose spray nozzle for machinery spaces |  |  | ✓ |
 | Fireman's axe |  |  | ✓ |
 
-\* Power driven fire pumps may be driven from the main engine. However, if this option is used, a second manual fire pump, external to the machinery spaces, must also be supplied. This additional manual pump must be able to supply a 6 metre jet of water through a 10 mm nozzle.
+<sup>\*</sup> Power driven fire pumps may be driven from the main engine. However, if this option is used, a second manual fire pump, external to the machinery spaces, must also be supplied. This additional manual pump must be able to supply a 6 metre jet of water through a 10 mm nozzle.

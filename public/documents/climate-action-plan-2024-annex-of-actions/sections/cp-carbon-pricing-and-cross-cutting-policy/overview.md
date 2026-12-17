@@ -2,7 +2,7 @@
 
 ## CP │Carbon Pricing and Cross-cutting Policies
 
-### **Measures: Expenditure and Taxation Policies**
+### Measures: Expenditure and Taxation Policies
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |

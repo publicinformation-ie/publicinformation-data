@@ -20,4 +20,3 @@
 | LEV | Low-emitting vehicles | UN | United Nations |
 | LGV | Light goods vehicle | VMS | Variable message sign |
 | MaaS | Mobility as a service |  |  |
-|  |  |  |  |

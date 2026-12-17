@@ -1,8 +1,8 @@
 # Electricity
 
-## **4** **Electricity**
+## 4 Electricity
 
-Energy industries (primarily power generation) accounted for 14.4% of national emissions in 2022. Electricity emissions decreased by 2% in 2022 due to an increase in renewable (e.g. wind and solar) generation, coupled with reductions in coal, oil, and peat use. In 2022, renewables accounted for 38.6% of electricity generation in Ireland, an increase from 35% in 2021. CAP23 committed to achieving 80% of electricity demand from renewable sources by 2030. The proposed pathway to achieve our renewable ambition in the electricity sector is detailed in EirGrid's *Shaping*  *our Electricity Future*.
+Energy industries (primarily power generation) accounted for 14.4% of national emissions in 2022. Electricity emissions decreased by 2% in 2022 due to an increase in renewable (e.g. wind and solar) generation, coupled with reductions in coal, oil, and peat use. In 2022, renewables accounted for 38.6% of electricity generation in Ireland, an increase from 35% in 2021. CAP23 committed to achieving 80% of electricity demand from renewable sources by 2030. The proposed pathway to achieve our renewable ambition in the electricity sector is detailed in EirGrid's *Shaping our Electricity Future*.
 
 14.4%
 

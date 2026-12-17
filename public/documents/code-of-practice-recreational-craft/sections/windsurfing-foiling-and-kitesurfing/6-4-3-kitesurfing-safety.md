@@ -4,14 +4,14 @@ It is recommended that a person should not participate in kitesurfing unless the
 
 The following is a summary of some important safety advice:
 
-## **Before you go out on the water –** **Always**
+## Before you go out on the water – Always
 
 - Wear a helmet, buoyancy aid and quick release harness.
 - Check your equipment thoroughly and regularly. Repair any damage.
 - Carry a flare or some other means of attracting attention.
 - Carry a knife that can cut your kite flying line.
 
-## **Other Safety Gear**
+## Other Safety Gear
 
 ▪ Helmet: A helmet will protect your head from any impacts from your board, hydrofoil, or anything that happens to be underwater.
 
@@ -20,7 +20,7 @@ The following is a summary of some important safety advice:
 - Use an effective kite leash and safety system
 - Act in a responsible manner.
 
-## **Never**
+## Never
 
 - risk the safety of others.
 - kitesurf in or near bathing areas, swimmers, boats, other craft, marked navigation channels, buoys or moorings.
@@ -29,13 +29,13 @@ The following is a summary of some important safety advice:
 
 Further information regarding Kitesurfing, including setting up, launching and landing, is available in the Kitesurfing Safety publication on www.safetyonthewater.ie.
 
-## **Never**
+## Never
 
 - Tether yourself to a kite in a closed system – only use a quick release harness system.
 - Sail in offshore winds.
 - Ride so far away from shore that you cannot swim back in an emergency.
 
-## **On the water – Always**
+## On the water – Always
 
 - give way to other water users near the seafront
 - retreat to a safe zone outside and any navigation channels when other craft approach

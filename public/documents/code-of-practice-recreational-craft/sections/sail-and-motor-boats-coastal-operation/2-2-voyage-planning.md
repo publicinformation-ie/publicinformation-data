@@ -8,4 +8,4 @@ All voyages, regardless of their purpose, duration or distance, require some ele
 - Capability of the crew on board take into account the experience and physical ability of the crew. Crews may be impacted by the cold, tiredness and seasickness and this could result in an overburdened skipper
 - Planned route utilising charts and pilotage information as required – make sure the crew is familiar
 
-**See Appendix 8 for an example of a**  **voyage/passage planning template.**
+**See Appendix 8 for an example of a voyage/passage planning template.**

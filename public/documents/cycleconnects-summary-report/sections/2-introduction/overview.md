@@ -1,6 +1,6 @@
 # Introduction
 
-## **2.** **Introduction**
+## 2. Introduction
 
 AECOM, as part of the NTA Cycle Design Office, have been requested by the NTA to develop a National Cycle Network Plan comprised of 22 networks for the 22 counties outside the Greater Dublin Area (GDA). The CycleConnects cycle network is intended to form a comprehensive cycle network for all cycle user types across Ireland and to develop on from the cycle network proposed for the GDA. As a significant portion of CycleConnects will be comprised of cycle links outside urban areas and sometimes in remote rural locations, a specific methodology was developed to allow consistent routing of these interurban links. Furthermore, many of these links will look to incorporate existing cycle routes such as greenways as part of forming a comprehensive cycle network for each county.
 
@@ -8,7 +8,7 @@ This network plan will not specify or prescribe any cycling infrastructure for t
 
 A review has also been conducted of existing cycle design standards/policies for cycle network development in Ireland and abroad. This helped to inform a methodology that was then applied for selected specific interurban link routes along the CycleConnects cycle network. This review is available as background information on the NTA Consultation webpage.
 
-### **Context for the plan**
+### Context for the plan
 
 The Government, Department of Transport, NTA and other State Agencies have commitments to enable and promote higher levels of sustainable transport and are therefore tasked with increasing active travel mode shares – supporting new cyclists, those transitioning from other non-sustainable modes and improving conditions for existing cyclists.
 
@@ -18,7 +18,7 @@ The NCPF's overarching initiative, Smarter Travel, A Sustainable Transport Futur
 
 The following is the report structure:
 
-### **Report Structure**
+### Report Structure
 
 - 1. Route Methodology
 - 2. Local Authority Engagement

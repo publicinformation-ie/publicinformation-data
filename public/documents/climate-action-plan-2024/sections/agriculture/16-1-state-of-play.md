@@ -2,7 +2,7 @@
 
 The agriculture sector is the largest contributor to Ireland's greenhouse gas (GHG) emissions. While challenging from an Irish perspective, and unusual in an international context, this fact reflects the economic and historical importance of agriculture, relative to other industries in the Irish economy. Reducing emissions in agriculture is not a uniquely Irish challenge – throughout Europe, reducing GHG emissions in agriculture has proven difficult. What sets Ireland apart from its EU counterparts is the scale of our beef and dairy primary production industries relative to our population and land size, and the lack of heavy industry in Ireland's economic make-up.
 
-Agriculture was a sector that reduced emissions in 2022 compared to 2021. Economywide, 25% of the 1.9% year-on-year reduction in total emissions can be attributed to the agriculture sector.
+Agriculture was a sector that reduced emissions in 2022 compared to 2021. Economy-wide, 25% of the 1.9% year-on-year reduction in total emissions can be attributed to the agriculture sector.
 
 There is a significant overlap between agriculture and the land use, land use change and forestry (LULUCF) sector; as the vast majority of land in the state is agricultural land, land use emissions and removals are strongly influenced by actions undertaken by farmers.
 
@@ -22,9 +22,9 @@ As shown above, the Environmental Protection Agency (EPA) has identified a gap t
 
 Regarding agriculture's path forward, the sector has made substantial progress on some of CAP23's KPIs in the past year. For example, the use of chemical nitrogen (N) has fallen to roughly 343,000 tonnes, which represents a 14% decrease in chemical N use on the previous year.
 
-112 A more detailed graphic regarding the Agriculture sector's emissions relative to Sectoral Emission Ceilings and EPA projections is available in Appendix 1
+<sup>112 </sup>A more detailed graphic regarding the Agriculture sector's emissions relative to Sectoral Emission Ceilings and EPA projections is available in Appendix 1
 
-113 Refinements to historical emissions data in 2022 means that the 2018 baseline changed from 22.97 \text{MtCO}\_2 eq. to 23.39 \, \text{MtCO}\_2 eq. The sectoral emissions ceilings will remain as those agreed by the Government in 2022.
+<sup>113 </sup>Refinements to historical emissions data in 2022 means that the 2018 baseline changed from 22.97 \text{MtCO}\_2 eq. to 23.39 \, \text{MtCO}\_2 eq. The sectoral emissions ceilings will remain as those agreed by the Government in 2022.
 
 This brings the agricultural sector close to its goal of reducing chemical N use to a maximum of 330,000 tonnes by 2025. Additionally, tillage increased to roughly 349 kha in 2022, up by 6% from 2021 and close to the target of 360 kha of tillage by 2025, although the area under tillage saw a small decrease in 2023. There is a risk of a rebound in chemical N use if prices fall, which will have to be managed through a continued focus at farm level on replacing chemical nitrogen with organic sources and improving nitrogen use efficiency, supported by knowledge transfer programmes.
 
@@ -52,7 +52,7 @@ The second most significant category of emissions (22.8%) is of Nitrous Oxide (N
 
 Smaller quantities of CO2 emissions are linked to the application of urea and lime to soils. Liming has seen an increase in recent years (87.5% increase in CO2 from liming in the 5 years 2017-2022), but the improved soil fertility associated with increased liming should result in decreased fertiliser use, leading to an overall reduction in emissions.
 
-Provisional figures suggest a 1.2% decrease in agricultural emissions year-on-year between 2021 and 2022114, predominantly driven by reductions in fertilizer use, a reflection of the recent substantial increase in fertilizer prices due to external events driving down its use. However, changes in farm nutrient management practices are also an underlying factor in this reduction. The realisation of greater reductions in emissions for this sector was offset by an increasing dairy herd.
+Provisional figures suggest a 1.2% decrease in agricultural emissions year-on-year between 2021 and 2022<sup>114</sup>, predominantly driven by reductions in fertilizer use, a reflection of the recent substantial increase in fertilizer prices due to external events driving down its use. However, changes in farm nutrient management practices are also an underlying factor in this reduction. The realisation of greater reductions in emissions for this sector was offset by an increasing dairy herd.
 
 ## 16.1.3 Long-term Trends in Agricultural Emissions
 
@@ -65,6 +65,6 @@ Provisional figures suggest a 1.2% decrease in agricultural emissions year-on-ye
 
 Technical improvements have led greater greenhouse gas-efficiencies in production but increases in the absolute number of bovine livestock has driven an overall rise in emissions as agricultural emissions are driven by cattle numbers.
 
-114 Absolute figures may vary from those referenced in previous climate action plans due to ongoing inventory revisions – please see p. 36
+<sup>114</sup> Absolute figures may vary from those referenced in previous climate action plans due to ongoing inventory revisions – please see p. 36
 
 The substantial increase in total cattle numbers took place between 2011 and 2017, since when total numbers have been stabilising, with a reduction of 1% in 2022. Historic changes in emissions are driven by economics, the expansion and contraction of demand for certain products, and the changes to the European Common Agricultural Policy. For example, the removal of EU quotas for milk production in 2015 has had a major impact in the expansion of the dairy sector.

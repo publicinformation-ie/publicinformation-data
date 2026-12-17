@@ -6,7 +6,7 @@ In total, 102 actions were delayed under CAP23 (c.35% of actions due by the end 
 - **Unexpected complexity**, often leading to the need for extra time for additional research or review before an action can be completed;
 
 - **Awaiting final approval or publication**, whereby actions are significantly advanced and expect completion early in 2024;
-- **Issues of** **sequencing** **and** **alignment**, whereby completion of some actions is reliant on the completion of other activity, negotiations or policy before they can progress;
+- **Issues of sequencing and alignment**, whereby completion of some actions is reliant on the completion of other activity, negotiations or policy before they can progress;
 - **Additional time required for further stakeholder engagement**, including public consultation and clearance with interdepartmental working groups; and
 - **Change of approach**, whereby an alternative method or pathway has been decided for an action since the publication of CAP23 with more time required to build consensus, achieve buy-in or establish new structures.
 

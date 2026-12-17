@@ -6,7 +6,7 @@ The urgency to curb climate change by cutting greenhouse gas (GHG) emissions is 
 
 The latest EPA data shows that Ireland's greenhouse gas emissions fell by 6.8% in 2023 (excluding LULUCF), compared with 2022. Reductions were seen in almost all sectors. While this downward trend is very welcome, we need to further intensify our efforts to drive emissions down at the scale and pace required to meet national and EU targets.
 
-## **Climate Change** **in Europe**
+## Climate Change in Europe
 
 The first half of 2024 saw the first European Climate Risk Assessment released by the EU Commission. It reported that Europe is unprepared for the climate risks it faces, including wildfires, extreme weather, and strain on public finances. Heat stress, floods, coastal ecosystems, and disaster recovery are the most pressing concerns, with the inadequacy of current adaptation efforts emphasised.
 
@@ -16,7 +16,7 @@ The EU Environment Council's approved the Nature Restoration Law in June. Irelan
 
 In February, the EU Commission presented its assessment of a 2040 climate target. It
 
-## **Pricing Emissions**
+## Pricing Emissions
 
 - was completed in Q1. It outlines Ireland's plan to achieve 20GW of offshore wind by 2040 and at least 37GW by 2050, working to secure Ireland's energy future, reduce GHGs, and boost economic growth.
 - Ireland's first National Biomethane Strategy was published in May. It aims to produce 5.7TWh of biomethane by 2030 and emphasises the role of farmers in producing renewable energy. Capital grants and the Renewable Heat Obligation will support industry growth.
@@ -25,11 +25,11 @@ In February, the EU Commission presented its assessment of a 2040 climate target
 
 Methane emissions received significant attention to date in 2024. In June, Denmark announced plans to introduce Europe's first carbon tax on agriculture. This tax aims to help reduce beef and dairy production by taxing emissions from livestock, thus incentivising farmers to switch to less emission-intensive activities including crops and pork production. The Danish government is also set to provide €5.3 billion to reforest agricultural land, set aside carbon-rich lowland soil, and buy out certain farms to reduce nitrogen emissions.
 
-## **Climate Change in the Irish Mind**
+## Climate Change in the Irish Mind
 
 In Q1, the EPA published the second wave of its 'Climate Change in the Irish Mind' (CCIM) project. Findings show strong majority support for climate action amongst the Irish public. 87% say that Ireland has responsibility to act on climate change and reduce GHGs. 9 in 10 say that the issue of climate change is personally important, with a large majority (79%) saying that climate change should be either a "very high" or "high" priority for Government. Support for specific sectoral policies is explored in chapters throughout this Progress Report.
 
-## **Action in Ireland**
+## Action in Ireland
 
 In addition to actions outlined in this Progress Report, 2024 to date has seen additional climate initiatives in Ireland, including:
 

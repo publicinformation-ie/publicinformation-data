@@ -12,7 +12,7 @@ Our statutory national climate objective and 2030 targets are aligned with Irela
 
 ## Ireland's EU Climate Targets
 
-EU Member States contribute collectively to their commitments under the Paris Agreement, which aims to keep global warming to well below 2 °C above preindustrial levels, and to make efforts to limit the increase to 1.5 °C above preindustrial levels.
+EU Member States contribute collectively to their commitments under the Paris Agreement, which aims to keep global warming to well below 2 °C above pre-industrial levels, and to make efforts to limit the increase to 1.5 °C above pre-industrial levels.
 
 The EU established an EU-wide Emissions Trading System (ETS) for certain highemitting sectors and separately set legally binding national targets for emissions reductions in non-ETS sectors.
 

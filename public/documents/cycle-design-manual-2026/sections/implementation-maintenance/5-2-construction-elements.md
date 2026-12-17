@@ -20,7 +20,7 @@ Table 5.1: Cycleway Pavement Materials and Mixtures.
 | Material Type | Publication | Mixtures |
 | --- | --- | --- |
 |  | NSAI Standard Recommendation S.R. 28 (2018) "Recommendation for the use and implementation of the I.S. EN 13108 series bituminous mixtures – material specifications" |  |
-|  | IS EN 13108-5 "Bituminous Mixtures – Material Specifications – Part 5: Stone | SMA 6 surf 65/100 (Red, Off-Road) | |
+|  | IS EN 13108-5 "Bituminous Mixtures – Material Specifications – Part 5: Stone | SMA 6 surf 65/100 (Red, Off-Road) |
 | Bituminous | Mastic Asphalt". | AC 6 close surf 70/100 |
 | Materials | NTA Specification of Red Surface | SMA 10 surf 70/100 |
 |  | Course for Use on Off-Road Urban Cycleways – Interim Technical Advice, April 2023. | AC 20 dense bin 70/100 |

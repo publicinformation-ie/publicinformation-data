@@ -4,6 +4,6 @@ The energy sector plays a fundamental part in the successful delivery of EV char
 
 ![](assets/p061-f02.webp)
 
-**ZEVI established a new multi****stakeholder Public-Private**  **Infrastructure Stakeholder Group to**  **provide a partnership approach to EV**  **infrastructure delivery.**
+**ZEVI established a new multistakeholder Public-Private Infrastructure Stakeholder Group to provide a partnership approach to EV infrastructure delivery.**
 
 Extensive and continuous engagement with external stakeholders, industry bodies, service providers, and consumers will be central to the Government's approach to delivering infrastructure. Best-practice examples in other jurisdictions are clear about the benefits of such engagement as a way of sharing information, addressing blockages, encouraging investment, ensuring stakeholder buy-in, and meeting the needs of citizens.

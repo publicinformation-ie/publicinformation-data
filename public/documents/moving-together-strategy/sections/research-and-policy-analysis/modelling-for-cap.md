@@ -6,7 +6,7 @@ In February 2021, the NTA and Department of Transport commissioned a detailed tr
 
 Measures modelled in the analysis included certain policies aimed at reducing travel demand, a broad range of measures to enhance public transport services, delivery of expanded active travel and public transport infrastructure, as well as measures to increase the share of biofuels and electrification in the transport sector.
 
-2023 (CAP23). The modelling and appraisal were undertaken over three phases and used purposebuilt modelling tools as well as the NTA's Regional Modelling System (RMS). Underpinned by a National Demand Forecasting Model (NDFM) that accounts for projected demographic growth and spatial planning data, the RMS is the most robust
+2023 (CAP23). The modelling and appraisal were undertaken over three phases and used purpose-built modelling tools as well as the NTA's Regional Modelling System (RMS). Underpinned by a National Demand Forecasting Model (NDFM) that accounts for projected demographic growth and spatial planning data, the RMS is the most robust
 
 ![Figure 14: Predicted Reduction in Carbon Emissions 2018 – 2030 (Pathway to 50% in 2030)](assets/p071-f01.webp)
 ![Figure 15: Outcome Carbon Emissions 2018 – 2030](assets/p072-f01.webp)

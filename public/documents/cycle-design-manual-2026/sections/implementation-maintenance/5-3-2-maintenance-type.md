@@ -21,10 +21,10 @@ Table 5.2: Typical Maintenance Delivery Plan for cycle routes.
 
 There are four different types of maintenance as follows:
 
-- **»** **Routine Maintenance:** this can include regular scheduled actions such as routine maintenance inspection checks to log baseline conditions, street cleaning, traffic sign cleaning, grass cutting and landscape maintenance;
-- **»** **Reactive Maintenance:** this can include responding to inspections (e.g. end of life treatment requirements following reports of poor performance indicators), complaints or emergencies;
-- **»** **Regulatory Maintenance:** this can include inspecting and regulating the activities of others; and
-- **»** **Seasonal Maintenance:** spring, summer, autumn, winter.
+- **» Routine Maintenance:** this can include regular scheduled actions such as routine maintenance inspection checks to log baseline conditions, street cleaning, traffic sign cleaning, grass cutting and landscape maintenance;
+- **» Reactive Maintenance:** this can include responding to inspections (e.g. end of life treatment requirements following reports of poor performance indicators), complaints or emergencies;
+- **» Regulatory Maintenance:** this can include inspecting and regulating the activities of others; and
+- **» Seasonal Maintenance:** spring, summer, autumn, winter.
 
 It is recommended that Local Authorities develop a Maintenance Delivery Plan (MDP), see example in Table 5.2, for their active travel networks which outlines how the network will maintain its functionality and safety for cyclists. An effective maintenance programme will identify faults in advance of their becoming a safety hazard and more costly to repair. The MDP should include a definitive inspection schedule. Consideration should be given to having the inspections carried out by cycle as this will more accurately identify the maintenance issues from a cycling perspective.
 

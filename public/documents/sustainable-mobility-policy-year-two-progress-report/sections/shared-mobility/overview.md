@@ -4,13 +4,13 @@ Two Actions set out in the SMP concern the expansion of shared mobility options:
 
 end of the process, circa 100 submissions were received by the Department. These submissions, along with outcomes from engagement with key interest groups, will help to inform overall direction on shared mobility, including the delivery of SMP Actions 18, 31 and 87, and to shape a new National Policy Statement on Shared Mobility Hubs which is due for completion later in 2024.
 
-Additionally, the Department and NTA are seeking to progress the delivery of an initial network of mobility hubs on a pilot basis. While still at an early stage, it is hoped that the project will help to inform a future operating model for mobility hubs and a national roll-out of such services, particularly in large urban centres. In advance of this work being concluded, and to coincide with the making of regulations and recent launch of e-scooters as a legal mode for use on Irish roads, the department also prepared and published an advice note for local authorities on the issue of shared micromobility services in July 2024.6
+Additionally, the Department and NTA are seeking to progress the delivery of an initial network of mobility hubs on a pilot basis. While still at an early stage, it is hoped that the project will help to inform a future operating model for mobility hubs and a national roll-out of such services, particularly in large urban centres. In advance of this work being concluded, and to coincide with the making of regulations and recent launch of e-scooters as a legal mode for use on Irish roads, the department also prepared and published an advice note for local authorities on the issue of shared micromobility services in July 2024.<sup>6</sup>
 
 In order to fulfil all of these actions and ambitions in a cohesive manner, the department launched a public consultation process on shared mobility hubs in March 2024 and published an Issues Paper to help elicit views on their development. By the
 
 ![](assets/p023-f01.webp)
 
-## **Case Study | Sligo Shared E-Bike Scheme**
+## Case Study | Sligo Shared E-Bike Scheme
 
 In 2023, as part of the Pathfinder Programme, Sligo County Council partnered with Bolt to extend a shared e-bike scheme which had initially commenced as a pilot project in July 2022. Part of the motivation for this project was to make Sligo a "3km Cycle Friendly Town". The trial scheme includes 40 designated bike parking areas around Sligo Town, with 75 bikes. It was highly successful and was expanded with additional charging stations, and more than 8,300 unique users recorded as of June 2024.
 

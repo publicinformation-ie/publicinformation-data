@@ -2,7 +2,7 @@
 
 ![](assets/p273-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. For temporary/interim improvement of existing streaming lanes only. Streaming lanes no longer recommended for new infrastructure.
 - 2. Bollards can be added to existing streaming lanes where appropriate to improve the separation between cyclists and motor traffic.
@@ -11,13 +11,13 @@
 - 5. ASLs not recommended in conjunction with streaming lanes.
 - 6. Where an improved right-turn facility for cyclists is desirable, two-stage right-turn layout (TL 507) can be implemented in conjunction with streaming lanes as an interim/temporary measure.
 
-### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
-#### **TRAFFIC SIGNAL HEADS**
+#### TRAFFIC SIGNAL HEADS
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
 ![](assets/p273-f02.webp)
 ![](assets/p273-f03.webp)
@@ -28,7 +28,7 @@ Bollard @ 1.75m to 2m spacing Red blister tactile
 
 ![](assets/p273-f04.webp)
 
-## **TL509 Cycle Streaming Lanes (legacy junctions only)**
+## TL509 Cycle Streaming Lanes (legacy junctions only)
 
 Cyclist perspective view approaching the junction
 

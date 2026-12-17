@@ -2,20 +2,20 @@
 
 When you are immersed in water, the skin and limbs cool rapidly. Then the heart, brain and internal organs cool. Hypothermia occurs when deep body temperature drops by at least 2°C. The rate of onset will depend on water temperature and the protective measures you have taken to reduce body cooling. Body build, body fat, fitness level and types of clothing worn all affect the rate of onset.
 
-## **Signs and Symptoms:**
+## Signs and Symptoms:
 
 - Initial deep gasping
 - Uncontrollable rapid breathing, with possible dizziness and pins and needles
 - Panic
 - A large increase in both heart rate and blood pressure
 
-## **Dangers:**
+## Dangers:
 
 - Inhalation of water
 - Drowning
 - Stroke or heart attack
 
-## **Signs and Symptoms:**
+## Signs and Symptoms:
 
 - Early dulling of sensation in hands and impaired muscle function
 - Violent shivering with blueness around the lips
@@ -25,7 +25,7 @@ When you are immersed in water, the skin and limbs cool rapidly. Then the heart,
 - Slow and laboured breathing
 - Pulse weakens but difficult to feel in any case because of cold
 
-## **Prevention:**
+## Prevention:
 
 - Use recognized 'man overboard' prevention equipment
 - Wear approved lifejackets
@@ -34,7 +34,7 @@ When you are immersed in water, the skin and limbs cool rapidly. Then the heart,
 - Hold on to some support and do not attempt to swim until symptoms have subsided (approx. 2-3 minutes)
 - Exit the water as soon as possible
 
-## **Dangers:**
+## Dangers:
 
 - Impaired sensation and muscle coordination may impair some early vital lifesaving actions involving hands
 - Loss of consciousness
@@ -42,7 +42,7 @@ When you are immersed in water, the skin and limbs cool rapidly. Then the heart,
 - Cardiac arrest
 - Death
 
-## **Follow up:**
+## Follow up:
 
 - Monitor airway, breathing and circulation
 - Prevent further loss of heat
@@ -51,7 +51,7 @@ When you are immersed in water, the skin and limbs cool rapidly. Then the heart,
 
 **Note:** Do not assume a person is dead. They may only be in hibernation.
 
-## **Prevention/Retention of Heat in** **water:**
+## Prevention/Retention of Heat in water:
 
 - Give warm sweet drinks if conscious, do not give alcohol.
 - Avoid rubbing the victim's body.
@@ -63,4 +63,4 @@ When you are immersed in water, the skin and limbs cool rapidly. Then the heart,
 
 See Water Safety Ireland website, www.watersafety.ie, for more information.
 
-**Note: If a person requires**  **immediate medical attention, call**  **the Coast Guard on VHF Channel**  **16 or ring 999 or 112.**
+**Note: If a person requires immediate medical attention, call the Coast Guard on VHF Channel 16 or ring 999 or 112.**

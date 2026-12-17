@@ -6,7 +6,7 @@ Ensuring adequate visibility splays where cycle facilities intersect with roads 
 
 Subsequently, appropriate visibility also has to be provided where the second facility is encountered. This is illustrated in Figure 4.4. This situation may arise on entry to shared use waiting areas and at continuous cycle tracks and footways.Where a cycle facility intersects with another cycle facility that has priority, the recommended 'X' distances are those stated in Table 4.4 and the desirable 'Y' distances are shown in Table 4.6.
 
-### 4.1.3.1 Visibility requirements at crossings
+## 4.1.3.1 Visibility requirements at crossings
 
 Where a cycle facility intersects a road at an uncontrolled or controlled crossing, the recommended X distances are given in Table 4.4. The visibility should be measured from an eye height range of 0.8 m to 2.2 m from this setback 'X' distance.
 

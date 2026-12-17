@@ -17,7 +17,7 @@ Q1 & Q2 2026 Progress Report on Legacy Actions
 
 ![](assets/p001-f03.webp)
 
-##### **Table of Contents**
+##### Table of Contents
 
 | 1 | Executive Summary | 3 |
 | --- | --- | --- |
@@ -139,15 +139,15 @@ Transport is also the second biggest contributor to GHGs after Agriculture under
 ![](assets/p010-f02.webp)
 ![Fuel Usage Data used as a proxy for Overall Transport GHG Emissions](assets/p010-f03.webp)
 
-#### **Legacy Actions**
+#### Legacy Actions
 
-- **Deliver 200km of walking and cycling infrastruc****ture over 2025**
-- **Commence new shared mobility operations in**  **four metropolitan areas**
-- **Deliver c.225 charging points in sports clubs,**  **with additional 60-80 charging points under the**  **Just Transition Fund**
-- **Submit nalised Alternative Fuels Infra****structure Regulation National Policy Framework**  **to EU Commission**
-- **Submit Memo for Government on Car Advertis****ing Proposals**
+- **Deliver 200km of walking and cycling infrastructure over 2025**
+- **Commence new shared mobility operations in four metropolitan areas**
+- **Deliver c.225 charging points in sports clubs, with additional 60-80 charging points under the Just Transition Fund**
+- **Submit nalised Alternative Fuels Infrastructure Regulation National Policy Framework to EU Commission**
+- **Submit Memo for Government on Car Advertising Proposals**
 - **Publish revised National Ports Policy**
-- **Implement Renewable Transport Fuel Policy**  **Statement 2023-2025**
+- **Implement Renewable Transport Fuel Policy Statement 2023-2025**
 - **Publish National Demand Management Strategy**
 
 ![](assets/p010-f04.webp)
@@ -162,7 +162,7 @@ Transport is also the second biggest contributor to GHGs after Agriculture under
 
 Did you know? Under CAP23, the Department of Transport were due to publish a National Demand Management Strategy for transport by the end of Q4 2024. The Strategy took a significant amount of additional work, analysis and stakeholder engagement to bring to completion and it was published in March 2026.
 
-Why is it important? Demand management is an essential pillar of emissions reductions in Transport in successive Climate Action Plans as part of the 'Avoid-Shift-Improve' framework. The newly published Demand Management Strategy, entitled '*Moving*  *Together: A Collaborative Approach to Systems Change in Transport 2026–* *2030',* critically addresses the 'Avoid' piece of the established climate action framework. In essence, it involves eliminating the creation of unnecessary transport emissions by reducing travel demand through better planning and carefully designed schemes that create more efficiency and less congestion across the transport system. In turn, it is expected to bring benefits not only for reduced transport emissions but improved safety through fewer road collisions, reduced economic and social costs of congestion and improved air quality, health and wellbeing.
+Why is it important? Demand management is an essential pillar of emissions reductions in Transport in successive Climate Action Plans as part of the 'Avoid-Shift-Improve' framework. The newly published Demand Management Strategy, entitled '*Moving Together: A Collaborative Approach to Systems Change in Transport 2026– 2030',* critically addresses the 'Avoid' piece of the established climate action framework. In essence, it involves eliminating the creation of unnecessary transport emissions by reducing travel demand through better planning and carefully designed schemes that create more efficiency and less congestion across the transport system. In turn, it is expected to bring benefits not only for reduced transport emissions but improved safety through fewer road collisions, reduced economic and social costs of congestion and improved air quality, health and wellbeing.
 
 The new Strategy aims to encourage collaboration across the public, private and community sectors and to find innovative ways for supporting this ambition. It will be implemented with four key principles in mind: Just Transition, Accessibility and Inclusion, Rural Recognition and Economic and Financial Sustainability. Rather than a prescriptive set of top-down actions, the Strategy lists 32 recommendations and is intended to provide the high-level direction required at a national level. It references a wide range of options that can be selected at national, regional and local level, aiming to guide, support and enable appropriate authorities in public and private domains to take ownership and shape their own actions in a coherent, evidence-based manner.
 
@@ -190,12 +190,12 @@ Emissions from energy industries are primarily governed by the Emissions Trading
 
 ![](assets/p012-f03.webp)
 
-#### **Powering Renewables**
+#### Powering Renewables
 
 ![](assets/p013-f01.webp)
 ![](assets/p013-f02.webp)
 
-##### **Implement Hybrid Connection Roadmap** **Implement enhanced electricity emissions** **reporting framework for large energy users** **Publish Regional Renewable Electricity** **Strategies** **Publish Long Duration Energy Storage** **Procurement paper** **Publish Ministerial Guidelines for Competent** **Authorities on Designated Maritime Area Plans** **Publish revised Wind Energy Development** **Guidelines**
+##### Implement Hybrid Connection Roadmap Implement enhanced electricity emissions reporting framework for large energy users Publish Regional Renewable Electricity Strategies Publish Long Duration Energy Storage Procurement paper Publish Ministerial Guidelines for Competent Authorities on Designated Maritime Area Plans Publish revised Wind Energy Development Guidelines
 
 ![](assets/p013-f03.webp)
 
@@ -266,7 +266,7 @@ In 2025, industrial emissions accounted for 11% of Ireland's total emissions. Ma
 ![Figure 9: Industry sector emissions share in 2025](assets/p018-f01.webp)
 ![Figure 10: Gap to Target - Industry](assets/p018-f02.webp)
 
-Similar to electricity, industry emissions are principally governed under the Emissions Trading System (ETS) at EU level. Launched in 2005, the ETS represents the world's first carbon market and remains one of the largest operating globally. The cap-andtrade design ensures that polluting industries internalise the cost of carbon by requiring them pay for each ton that they emit under a progressively decreasing 'cap' or limit set on the total amount of GHG that can be emitted by those covered in the system.
+Similar to electricity, industry emissions are principally governed under the Emissions Trading System (ETS) at EU level. Launched in 2005, the ETS represents the world's first carbon market and remains one of the largest operating globally. The cap-and-trade design ensures that polluting industries internalise the cost of carbon by requiring them pay for each ton that they emit under a progressively decreasing 'cap' or limit set on the total amount of GHG that can be emitted by those covered in the system.
 
 In 2025, Irish manufacturing industry emissions under the ETS decreased by 2.5% driven by the increased use of lower carbon fuels and a decrease in clinker production in cement.
 
@@ -274,7 +274,7 @@ There is 1 Legacy Industry Action, which continues to be delayed. This action co
 
 ![](assets/p018-f03.webp)
 
-#### **Greening Industry**
+#### Greening Industry
 
 ![](assets/p019-f01.webp)
 ![](assets/p019-f02.webp)
@@ -315,22 +315,22 @@ The EPA also reports that current and planned measures are unlikely to deliver t
 
 ![](assets/p021-f03.webp)
 
-#### **Changing Our Land Use**
+#### Changing Our Land Use
 
 ![](assets/p022-f01.webp)
 ![](assets/p022-f02.webp)
 
-##### **Legacy Actions**
+##### Legacy Actions
 
 ![](assets/p022-f03.webp)
 ![](assets/p022-f04.webp)
 ![](assets/p022-f05.webp)
 
-**Review progress towards 2030 KPI of an additional**  **30,000 ha of peatland rehabilitation and explore**  **potential to increase target**
+**Review progress towards 2030 KPI of an additional 30,000 ha of peatland rehabilitation and explore potential to increase target**
 
 ![](assets/p022-f06.webp)
 
-**Complete rehabilitation works on c.500ha of selected**  **wetlands sites and complete restoration plans for a**  **second phase**
+**Complete rehabilitation works on c.500ha of selected wetlands sites and complete restoration plans for a second phase**
 
 ##### Completed CAP24 Action LU/25/1
 
@@ -350,7 +350,7 @@ The report notes the importance of continued government leadership in leveraging
 
 *Pages 24–27*
 
-Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Several Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all crosscutting actions due for reporting is at Appendix 1.
+Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Several Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all cross-cutting actions due for reporting is at Appendix 1.
 
 In total, 2 of the 25 remaining cross-cutting legacy actions were completed this quarter. These include the publication of Ireland's second Whole of Government Circular Economy Strategy (see case study), and the publication of the Decarbonising Zones (DZs) Advisory Group annual report outlining progress, and opportunities and challenges faced by Local Authorities in implementing such activity.
 
@@ -371,7 +371,7 @@ To keep up to date with the Government's Climate Action Initiatives, subscribe t
 ![](assets/p024-f01.webp)
 ![](assets/p025-f01.webp)
 
-##### **Legacy Actions**
+##### Legacy Actions
 
 - Publish the Public Sector 2024 building decarbonisation roadmap
 - Publish a 2nd whole- of-Government Circular Economy Strategy
@@ -382,7 +382,7 @@ To keep up to date with the Government's Climate Action Initiatives, subscribe t
 - Enact legislation for Marine Protected Areas
 - Update climate action roadmaps by all public bodies
 
-#### **Total GHG emissions data** 10,000 20,000 30,000 40,000 50,000 60,000 70,000 80,000 1990 2005 2024 **Kilotonnes** **CO****2eq** Energy Industries Residen�al Manufacturing Combus�on Commercial Services Public Services Transport Industrial Processes F-Gases Agriculture Waste
+#### **Total GHG emissions data** 10,000 20,000 30,000 40,000 50,000 60,000 70,000 80,000 1990 2005 2024 **Kilotonnes CO2eq** Energy Industries Residen�al Manufacturing Combus�on Commercial Services Public Services Transport Industrial Processes F-Gases Agriculture Waste
 
 ![](assets/p025-f02.webp)
 ![](assets/p025-f03.webp)

@@ -2,7 +2,7 @@
 
 ## **Nottingham, UK:** Workplace Parking Levy
 
-#### **Measure Impact**
+#### Measure Impact
 
 Nottingham, UK, addressed carparking through the introduction of a workplace parking levy in 2011 which currently operates at 100% compliance. A lengthy process for the city, it took four years to get from business case to implementation. Nottingham prioritised public and industry engagement throughout the planning and development process and continued this through to implementation, providing access to supports for businesses in travel and transport planning.
 
@@ -17,7 +17,7 @@ As the Nottingham WPL was introduced as part of a wider strategy to reduce car u
 
 ![](assets/p146-f01.webp)
 
-### **Background**
+### Background
 
 Nottingham introduced a Workplace Parking Levy (WPL) in the city in 2011. WPL is a charge on the occupier of premises (typically the employer) for the number of parking spaces they provide that are used by employees, business customers, business visitors, and anyone parking in the course of their business or education (including students). A WPL is a pricing mechanism intended to help directly manage car demand and generate revenue streams that are often ringfenced to be invested in local sustainable transport. There is an incentive for employers who are subject to the levy to reduce the number of parking spaces they provide.
 
@@ -25,7 +25,7 @@ There is no evidence of any significant negative economic impact in Nottingham. 
 
 Multiple benefits are associated with WPL, including reduction in car trips and the associated air pollution, carbon emissions and traffic. These charges applied can generate funds that can be invested in sustainable transport and lower demand for car spaces providing opportunities for alternative land uses. Indirectly, a WPL can help manage the wider impacts of traffic on communities and the environment, such as air pollution and poor land utilisation.
 
-## **Recommendations and Lessons** **Learned**
+## Recommendations and Lessons Learned
 
 There are several takeaways regarding the Nottingham Workplace Parking Levy, including:
 
@@ -35,7 +35,7 @@ There are several takeaways regarding the Nottingham Workplace Parking Levy, inc
 
 design and the ability to grow active travel mode share while supporting economic development. Amsterdam also runs two on-demand transport services in AMLflex and Mokumflex and takes an economic approach to the allocation of urban space. Public space is described as holding more economic value than ever before. Streets, squares and parks are not only a location requirement for residents and companies, but also a production environment.
 
-## **Amsterdam**
+## Amsterdam
 
 Amsterdam's car and bicycle parking development standards encourage residents to own more bikes than cars, while their approach to the design of public spaces makes it simple and affordable to create high quality public spaces.
 
@@ -46,7 +46,7 @@ Parking standards in Amsterdam are divided into three zones:
 - ᴏ "A localities" (purple), have very good public transport accessibility and easy access to intercity train stations, so the municipality only prescribes a maximum parking standard.
 - ᴏ "B localities" (grey), have good public transport, but are further away from intercity stations. In these locations, the municipality applies both minimum and maximum parking standards.
 
-### **Background**
+### Background
 
 The Amsterdam metropolitan area offers a lot of lessons learned to Ireland with regards to urban
 
@@ -55,7 +55,7 @@ The Amsterdam metropolitan area offers a lot of lessons learned to Ireland with 
 
 ᴏ "C localities" (orange), are more rural areas that don't have good public transport options. Parking numbers in these areas are more customised – the municipality may require that parking is provided on private property, but parking on the street may also be allowed.
 
-## **Lessons Learned**
+## Lessons Learned
 
 The standardisation and simplification of urban design processes can improve the speed and quality of completed street redesigns. Framing sustainable transport and urban space developments from an economic perspective, attracting investment and young knowledge workers and encouraging retail and hospitality spending makes it easy to get stakeholders on board with changes to the status quo.
 
@@ -63,7 +63,7 @@ Bicycle parking standards similarly vary by area of the city, with Zones 1, 2, a
 
 Amsterdam's parking standards that encourage residents to own more bikes than cars and require developers to support the municipality's reduction of on-street car parking is a cost-effective way to reduce car usage and improve the quality of the public realm. These standards cost very little for the municipality to enforce, while allowing them to completely transform streetscapes without removing the net amount of parking in the city.
 
-#### **Measure Impact**
+#### Measure Impact
 
 On-demand transport may have its place in the more rural and peri-urban areas of Ireland, and the possibility of partnering with private operators may make this form of transport a cost-effective way of bringing public transport to areas where traditional public transport is infeasible.
 
@@ -77,15 +77,15 @@ Copenhagen has rolled out ambitious and extensive public transport and active tr
 
 The cycle superhighways in Copenhagen are a coherent network of cycle highways across the capital region, where the needs of cyclists are given the highest priority in the road hierarchy. A cycle superhighway is defined by its location and physical qualities. The highways connect work, study, and residential areas as well as public transportation hubs making it easy to combine a commute with public transport. The superhighway network ensures a safe, smooth ride with fewer stops and increased safety with the aim to increase the number of commuters who bike 5-30km daily.
 
-#### **Background**
+#### Background
 
 The expansion of the metro network and the development of cycle superhighways in Copenhagen have resulted in a significant shift from car use in the city, while encouraging a transport network which is sustainable, fast and safe for all ages, persons and abilities.
 
 ![Figure 25: Copenhagen metro line network map](assets/p149-f01.webp)
 
-#### **Lessons Learned**
+#### Lessons Learned
 
-#### **Measure Impact**
+#### Measure Impact
 
 Overall annual ridership of the metro system grew significantly between 2010 to 2019, from 52.5 million to 78.9 million. The expansion of the network, along with the existing network lines, has resulted in approximately 85% of citizens in Copenhagen having access to a metro or train station within 600 meters from their home, as well as being a part of the 75% of total resident journeys covered by foot, bicycle or public transport modes.
 
@@ -108,27 +108,27 @@ Outside of emissions reduction, wider benefits include reductions in hours spent
 
 ## **New Zealand** Road User Charging
 
-Road user charging apples to both heavy duty vehicles (HDVs) and light duty vehicles (LDVs) in NZ. Under the current system, operators of all vehicles that do not use a fuel that is charged Fuel Excise Duty (FED) are subject to paying road user charges (note Petrol vehicles pay FED). Therefore, diesel vehicles and most recently LDV Electric Vehicles (EVs) pay road user charges. Currently, road user charges for LDVs are NZ $76 per 1000 Km prepaid licence for a vehicle <3500 kg (€0.043 cents/km). NZ petrol excise duty is currently charged at $0.70 per litre43 (approx. €0.043). The cost of road user charging for HDVs is greater (from €82 - €1,087 per 1,000 km) and varies depending on vehicle type and weight)44.
+Road user charging apples to both heavy duty vehicles (HDVs) and light duty vehicles (LDVs) in NZ. Under the current system, operators of all vehicles that do not use a fuel that is charged Fuel Excise Duty (FED) are subject to paying road user charges (note Petrol vehicles pay FED). Therefore, diesel vehicles and most recently LDV Electric Vehicles (EVs) pay road user charges. Currently, road user charges for LDVs are NZ $76 per 1000 Km prepaid licence for a vehicle <3500 kg (€0.043 cents/km). NZ petrol excise duty is currently charged at $0.70 per litre<sup>43</sup> (approx. €0.043). The cost of road user charging for HDVs is greater (from €82 - €1,087 per 1,000 km) and varies depending on vehicle type and weight)<sup>44</sup>.
 
 New Zealand has long been a pioneer of road user charging (RUC). Introduced in 1978, RUC in New Zealand is mature and the ringfenced revenue is used to maintain the country's extensive road network and to fund the New Zealand Transport Program (NZTP).
 
-#### **Background**
+#### Background
 
-New Zealand (NZ) is one of the pioneers in road user charging having first introduced it in 197842. From its introduction which was initially driven by a need to generate revenue to fund road maintenance, the NZ road user charging system is now also a funding source for the land transport system. Its core concept is a road user charging approach based on vehicle's distance travelled (i.e. it does not vary by time and location) and contribution of these funds to transport investment, operations and maintenance.
+New Zealand (NZ) is one of the pioneers in road user charging having first introduced it in 1978<sup>42</sup>. From its introduction which was initially driven by a need to generate revenue to fund road maintenance, the NZ road user charging system is now also a funding source for the land transport system. Its core concept is a road user charging approach based on vehicle's distance travelled (i.e. it does not vary by time and location) and contribution of these funds to transport investment, operations and maintenance.
 
 NZ provides a number of key considerations and potential lessons learnt for other jurisdictions, such as Ireland, considering the implementation of a road user charging system.
 
-#### **Measure Impact**
+#### Measure Impact
 
 The NZ road user charging system generates a significant revenue stream ($NZD 2 billion, equivalent to €1.1 billion, in the 2020/21 financial year). This revenue supports (and is ringfenced for) investment in road maintenance,
 
 ![](assets/p151-f01.webp)
 
-42 First introduced via the Road User Charges Act ("RUC Act"), 1977
+<sup>42 </sup> First introduced via the Road User Charges Act ("RUC Act"), 1977
 
-43 Road user charges: light vehicles (Factsheet 38) | Waka Kotahi NZ Transport Agency (nzta.govt.nz), Rates of petrol excise duty and road user charges | Ministry of Transport
+<sup>43</sup> Road user charges: light vehicles (Factsheet 38) | Waka Kotahi NZ Transport Agency (nzta.govt.nz), Rates of petrol excise duty and road user charges | Ministry of Transport
 
-44 RUC rates and transaction fees | Waka Kotahi NZ Transport Agency (nzta.govt.nz)
+<sup>44</sup> RUC rates and transaction fees | Waka Kotahi NZ Transport Agency (nzta.govt.nz)
 
 subsidies in public transport, enforcement, and road safety. The NZ Road user charging system materially contributes to the funding for broader National Land Transport Program (NLTP) objectives including transport infrastructure investment, maintenance and road safety.
 
@@ -137,7 +137,7 @@ subsidies in public transport, enforcement, and road safety. The NZ Road user ch
 
 Furthermore, under the current system vehicles are charged according to their overall use of the road network and the associated costs they impose, this system has gained general public acceptance in terms of equity, and has now been in operation for almost 50 years.
 
-#### **Lessons Learned**
+#### Lessons Learned
 
 Case studies such as this one are important for Ireland to consider in the context of electrification and the implementation of other transport policies. Key lessons learned from the NZ case study include:
 

@@ -8,7 +8,7 @@ Source: https://www.tii.ie/media/zvypdolo/tii-nr2040-final-report-en-april-2023.
 
 *Pages 1–4*
 
-#### **National** **Roads 2040**
+#### National Roads 2040
 
 Final Report
 
@@ -104,11 +104,9 @@ Table of Contents
 | --- | --- | --- |
 | 2 | 2 ( | \bigcirc |
 | 4 | ļ( | Ō |
-|  |  |  |
 
-|  |  |
-| --- | --- |
 | 4 NR2040 Vision and Key Objectives | 23 |
+| --- | --- |
 | 5 National Roads Investment Priorities and Portfolios | 25 |
 | 5.1 Decarbonisation | 26 |
 | 5.2 Protection and Renewal | 28 |
@@ -132,7 +130,7 @@ Table of Contents
 
 *Pages 5–11*
 
-#### **Introduction**
+#### Introduction
 
 National Roads 2040 (NR2040) is TII's long-term strategy for planning, operating, and maintaining the National Roads network. NR2040 has been developed to support the delivery of Project Ireland 2040 objectives and to align with the Department of Transport's (DoT) National Investment Framework for Transport in Ireland (NIFTI, December 2021). NR2040 also aligns with commitments in wider policy including the Climate Action Plan and the DoT's National Sustainable Mobility policy.
 
@@ -142,13 +140,13 @@ The National Roads network consists of almost 5,300 km of roads: National Primar
 
 NR2040 is a framework for investment in the face of social and environmental change. NR2040 is also an opportunity to communicate TII's strategic perspective, providing guidance to Sponsoring Agencies and Local Authorities. It is important to note that as a framework, a list of national road projects is not included within the strategy and no specific future schemes are referenced. NR2040 will not be used as an internal operational plan or multi annual budget. However, it will influence the plans and development of schemes at a Sponsoring Agency/Local Authority level.
 
-#### **Supporting** **Policy**
+#### Supporting Policy
 
 NR2040 was prepared in succession to NIFTI to ensure alignment between the departmental investment framework and the operational and functional needs of National Roads. Collaboration has taken place between DoT and TII, ensuring a common understanding of the network function, current and future users' and infrastructure requirements on the network, to enable Project Ireland 2040.
 
 NR2040 will have a key role in supporting policy at a national, regional and local level. Recent Government policy including Climate Action Plan 2023 (CAP) identifies the importance of modal shift to support decarbonisation. CAP2023 sets out a roadmap of actions in various sectors, including transport, to reduce greenhouse gas emissions by 51% by 2030 (relative to 2018 levels) and reach net zero emissions no later than 2050. NR2040 will support such targets by implementing NIFTI Intervention and Modal Hierarchies (reviewed in section 2.3) influencing schemes to focus on sustainable transport interventions including public transport and active travel.
 
-#### **Long** **Term** **Strategic** **Issues** **for** **the** **National** **Roads**
+#### Long Term Strategic Issues for the National Roads
 
 To ensure that the future needs of the National Roads network and its customers are met, the context of how the network is used may change over the coming decades and must be understood. The following issues have been considered by TII in developing a strategy for National Roads.
 
@@ -169,7 +167,7 @@ To ensure that the future needs of the National Roads network and its customers 
 
 ![](assets/p007-f01.webp)
 
-#### **NR2040 Vision and Objectives**
+#### NR2040 Vision and Objectives
 
 NR2040 sets out Tll's long-term strategy for the maintenance, development, and management of Ireland's National Roads network. NR2040 is fully aligned with NIFTI and Project Ireland 2040 and focuses on strategic issues for National Roads identified by Tll.
 
@@ -202,7 +200,7 @@ National Roads must cater for all road users. Planning for the network must cons
 
 The National Roads network is a key national asset that has received significant investment over the years, primarily related to the maintenance, the improvement and expansion of the network. In light of national targets associated with supporting decarbonisation and climate action, TII stewardship will evolve to manage, improve and enhance the National Roads network in line with these ambitions and as a key public asset.
 
-#### **National Road Investment and Priorities**
+#### National Road Investment and Priorities
 
 ![](assets/p008-f01.webp)
 
@@ -248,7 +246,7 @@ The National Secondary Network must respond to a wide variety of needs, as it pe
 
 ![](assets/p010-f01.webp)
 
-#### **Implementing NR2040**
+#### Implementing NR2040
 
 Implementing NR2040 will be undertaken in collaboration with Sponsoring Agencies and Local Authorities. The Implementation chapter within the main report outlines:
 
@@ -297,7 +295,7 @@ TII conducted analysis to understand differing functions of the national roads n
 
 The provision of network improvements is still a key responsibility for TII. The management and operation of the National Roads network is expected to require greater resources into the future. The focus in the NR2040 strategy is on maintaining a functional, well-performing and evolving National Roads network, guiding the full range of TII's National Roads activities over a 20-year period. Through the strategy TII provides a framework for outlining priorities for future investment across National Roads, in the face of fiscal, social, and environmental change. NR2040 is a means to communicate TII's strategic perspective; providing guidance to sponsoring agencies and local authorities, as to types of investments and areas where these will be made.
 
-**TII** **has** **responsibility** **to** **secure** **the** **provision** **of** **a** **safe** **and** **efficient** **network** **of** **national** **roads....and** **in** **doing** **so** **must** **consider** **the** **needs** **of** **all** **roads** **users** Roads Act 1993
+**TII has responsibility to secure the provision of a safe and efficient network of national roads....and in doing so must consider the needs of all roads users** Roads Act 1993
 
 ### Scope and Role of National Roads
 
@@ -305,17 +303,17 @@ The provision of network improvements is still a key responsibility for TII. The
 
 The National Roads network consists of almost 5,300 km of roads: National Primary roads (including motorways) and National Secondary roads. The network forms vital transport infrastructure for all sectors of society. The network facilitates movement of people and goods and a wide range of trip purposes including health, education, employment, tourism and access to key services.
 
-##### **Role** **of** **National** **Roads**
+##### Role of National Roads
 
-**Providing** **opportunities** **to** **access** **jobs,** **education,** **leisure,** **and** **services,** **on** **foot,** **by** **bicycle,** **by** **car** **and** **public** **transport**
+**Providing opportunities to access jobs, education, leisure, and services, on foot, by bicycle, by car and public transport**
 
-**Permitting** **efficient** **movement** **of** **goods** **and** **services,** **and** **enabling** **economic** **activity**
+**Permitting efficient movement of goods and services, and enabling economic activity**
 
-**Connecting** **people** **and** **places** **and** **to** **develop** **communities**
+**Connecting people and places and to develop communities**
 
 ![](assets/p012-f01.webp)
 
-#### **3.5** **million**
+#### 3.5 million
 
 daily vehicular trips
 
@@ -426,7 +424,7 @@ As the NSOs are embedded in NIFTI, future investment in accordance with these pr
 
 #### 2.3.2 NIFTI Modal and Intervention Hierarchies
 
-A well-managed National Roads network (now and into the future) will support the achievement of various Project Ireland 2040 NSOs, for example: enhancing regional accessibility by reducing congestion on National Roads, allowing people and goods to move freely between the five cities and five regional centres in Ireland (as defined in the NPF1). NIFTI also establishes Modal and Intervention Hierarchies to further guide transport investment; and ensure appropriate transport solutions are developed.
+A well-managed National Roads network (now and into the future) will support the achievement of various Project Ireland 2040 NSOs, for example: enhancing regional accessibility by reducing congestion on National Roads, allowing people and goods to move freely between the five cities and five regional centres in Ireland (as defined in the NPF<sup>1</sup>). NIFTI also establishes Modal and Intervention Hierarchies to further guide transport investment; and ensure appropriate transport solutions are developed.
 
 | NIFTI Intervention Hierarchy | NIFTI Modal Hierarchy |
 | --- | --- |
@@ -443,7 +441,7 @@ The Modal and Intervention Hierarchies are also incorporated within NR2040. Futu
 
 The DoT's National Sustainable Mobility policy, published in April 2022, sets out a strategic framework to 2030 for active travel and public transport. The policy aims to support Ireland's overall requirement to achieve a 51 percent reduction in carbon emissions by the end of this decade. The policy targets at least 500,000 additional daily active travel and public transport journeys and a 10 percent reduction in kilometres driven by fossil fuelled cars by 2030, in line with targets for transport set out in the Climate Action Plan 2021. For TII, actions relating to National Roads focus on improving road safety and provision of infrastructure to support sustainable mobility. These are also set out in Appendix A.
 
-1 Cities – Dublin, Cork, Limerick, Galway and Waterford. Regional Centres – Athlone, Drogheda, Dundalk, Letterkenny and Sligo.
+<sup>1 </sup>Cities – Dublin, Cork, Limerick, Galway and Waterford. Regional Centres – Athlone, Drogheda, Dundalk, Letterkenny and Sligo.
 
 ### Trans-European Transport Network (TEN-T)
 
@@ -509,7 +507,7 @@ The NR2040 strategy has been developed in accordance with the OECD recommendatio
 
 *Pages 20–20*
 
-The National Ports Policy, published in 2013 2 by the Department of Transport, Tourism and Sport, establishes a broad set of principles to serve as the foundation for a policy framework that enables the port sector to grow in a sustainable way. The policies's primary objective is to promote a competitive and effective market for maritime transport services. The framework supports future decisions on port restructuring, designed in light of the economic issues that Ireland was facing at the time.
+The National Ports Policy, published in 2013 <sup>2</sup> by the Department of Transport, Tourism and Sport, establishes a broad set of principles to serve as the foundation for a policy framework that enables the port sector to grow in a sustainable way. The policies's primary objective is to promote a competitive and effective market for maritime transport services. The framework supports future decisions on port restructuring, designed in light of the economic issues that Ireland was facing at the time.
 
 To ensure that the ports sector continues to expand sustainably, the connection between the port sector and the planning and development system is crucial.
 
@@ -517,7 +515,7 @@ Integration between planning and policy for ports with the transport system shou
 
 Tll recognises the potential for greater alignment between planning and policy for ports with that of the National Roads network and will collaborate with the DoT and Irish Maritime Development Office in the development of the next National Ports Policy.
 
-2 Currently Undergoing Update
+<sup>2 </sup>Currently Undergoing Update
 
 ## Appendix A National Policy Actions for National Roads
 
@@ -532,8 +530,8 @@ Note: Any reference to individual projects is for illustrative purposes only, as
 |  |  |
 | --- | --- |
 | NSO | National Roads action |
-| NSO1 Compact Growth22 | Improving accessibility to and between centres of mass and scale and allowing better integration with their surrounding areas. |
-| NSO2 Enhanced Regional Accessibility23 | Inter-Urban Roads: |
+| NSO1 Compact Growth<sup>22</sup> | Improving accessibility to and between centres of mass and scale and allowing better integration with their surrounding areas. |
+| NSO2 Enhanced Regional Accessibility<sup>23</sup> | Inter-Urban Roads: |
 | Maintaining the strategic capacity and safety of National Roads including planning for future capacity enhancements; |
 | Improving average journey times targeting an average inter-urban speed of 90kph; |
 | Enabling more effective traffic management within and around cities and re-allocation of inner-city road-space in favour of bus-based public transport services and walking/cycling facilities; and |
@@ -542,18 +540,18 @@ Note: Any reference to individual projects is for illustrative purposes only, as
 | Upgrading northern sections of the N4 and N5 routes and sections of the N3/M3 National Primary route; and |
 |  | Public Transport: |
 |  | Strengthening public transport connectivity between cities and large growth towns in Ireland and Northern Ireland with improved services and reliable journey times. |
-| NSO3 Strengthened Rural Economies and Communities24 | Invest in and maintain regional and local roads and strategic road improvement projects in rural areas to ensure access to critical services such as education, healthcare, and employment. |
-| NSO4 Sustainable Mobility25 | Expand attractive public transport alternatives to car transport to reduce congestion and emissions and enable the transport sector to cater for the demands associated with longer term population and employment growth in a sustainable manner. |
+| NSO3 Strengthened Rural Economies and Communities<sup>24</sup> | Invest in and maintain regional and local roads and strategic road improvement projects in rural areas to ensure access to critical services such as education, healthcare, and employment. |
+| NSO4 Sustainable Mobility<sup>25</sup> | Expand attractive public transport alternatives to car transport to reduce congestion and emissions and enable the transport sector to cater for the demands associated with longer term population and employment growth in a sustainable manner. |
 
-22 Project Ireland 2040: National Planning Framework (February 2018), p. 139.
+<sup>22 </sup>Project Ireland 2040: National Planning Framework (February 2018), p. 139.
 
-23 Project Ireland 2040: National Planning Framework (February 2018), p. 140.
+<sup>23 </sup>Project Ireland 2040: National Planning Framework (February 2018), p. 140.
 
-24 Project Ireland 2040: National Planning Framework (February 2018), p. 141.
+<sup>24 </sup>Project Ireland 2040: National Planning Framework (February 2018), p. 141.
 
 | NSO | National Roads action |
 | --- | --- |
-| NSO6 High Quality International Connectivity26 | National roads serve this NSOunder the following criteria: |
+| NSO6 High Quality International Connectivity<sup>26</sup> | National roads serve this NSOunder the following criteria: |
 | Airports: |
 | Enhancing land-side access, particularly in public transport terms. |
 | Ports: |
@@ -564,18 +562,18 @@ Note: Any reference to individual projects is for illustrative purposes only, as
 
 | NSO | National Roads action |
 | --- | --- |
-| NSO1 Compact Growth | Improving accessibility to and between centres of mass and scale, and allowing better integration with their surrounding areas | |
-| NSO2 Enhanced Regional Accessibility | Investment will continue in new inter-urban roads, having regard to the potential for carrying public transport services and better integrating public transport and active travel networks on the approaches to urban areas. A key priority will be to maintain the existing national road network to a robust and safe standard and a significant percentage of National Roads expenditure over the course of this NDP will relate to maintenance works, in order to protect and renew existing assets.27 | |
-|  | The feasibility of bypasses will be considered for towns and villages throughout the country that are experiencing major congestion issues. While regional connectivity remains a NSOwhich the Government is committed to, there will be an increased focus on the delivery of infrastructure which facilitates compact growth in our towns and cities. This will allow for more compact urban and rural communities supported by jobs, houses and services by facilitating public transport and active travel options.28 |
-| NSO6 High Quality International Connectivity | Strengthening access routes to Ireland's ports through investment to upgrade and enhance the road and rail transport network to improve journey times is and remains a government priority. 29 | |
+| NSO1 Compact Growth | Improving accessibility to and between centres of mass and scale, and allowing better integration with their surrounding areas |
+| NSO2 Enhanced Regional Accessibility | Investment will continue in new inter-urban roads, having regard to the potential for carrying public transport services and better integrating public transport and active travel networks on the approaches to urban areas. A key priority will be to maintain the existing national road network to a robust and safe standard and a significant percentage of National Roads expenditure over the course of this NDP will relate to maintenance works, in order to protect and renew existing assets.<sup>27</sup> |
+|  | The feasibility of bypasses will be considered for towns and villages throughout the country that are experiencing major congestion issues. While regional connectivity remains a NSOwhich the Government is committed to, there will be an increased focus on the delivery of infrastructure which facilitates compact growth in our towns and cities. This will allow for more compact urban and rural communities supported by jobs, houses and services by facilitating public transport and active travel options.<sup>28</sup> |
+| NSO6 High Quality International Connectivity | Strengthening access routes to Ireland's ports through investment to upgrade and enhance the road and rail transport network to improve journey times is and remains a government priority. 29 |
 
-26 Project Ireland 2040: National Planning Framework (February 2018), p. 145.
+<sup>26 </sup>Project Ireland 2040: National Planning Framework (February 2018), p. 145.
 
-27 National Development Plan 2021-2030 (October, 2021), p.61.
+<sup>27 </sup>National Development Plan 2021-2030 (October, 2021), p.61.
 
-28 National Development Plan 2021-2030 (October, 2021), p.65.
+<sup>28 </sup>National Development Plan 2021-2030 (October, 2021), p.65.
 
-29 National Development Plan 2021-2030 (October, 2021), p.108.
+<sup>29 </sup>National Development Plan 2021-2030 (October, 2021), p.108.
 
 | NSO | National Roads action | | |
 | --- | --- | --- | --- |
@@ -589,7 +587,7 @@ Note: Any reference to individual projects is for illustrative purposes only, as
 | Strengthened road pavements and bridges which can resist the effects of increased rainfall and the effects of scour damage; |
 | Raising of roads in certain instances in order to prevent roads becoming impassable after heavy rainfall. |
 
-**Table A.3**National Sustainable Mobility Policy actions for TII30
+**Table A.3**National Sustainable Mobility Policy actions for TII<sup>30</sup>
 
 | National Sustainable Mobility Policy actions related to national Roads, where TII is owner (Excerpts from National Sustainable Mobility Policy: Action Plan) | | | | |
 | --- | --- | --- | --- | --- |
@@ -601,17 +599,16 @@ Note: Any reference to individual projects is for illustrative purposes only, as
 | Develop and publish a strategic national cycle network. (Complements CAP Action 232, RSS Action 39) |
 | Goal 4: Expand availability of sustainable mobility in regional and rural areas | Deliver public transport corridors providing prioritised bus lanes on national radial routes to the M50. (CAP Action 261) |
 
-30 National Sustainable Mobility Policy: Action Plan 2022-2025 (April, 2022)
+<sup>30 </sup>National Sustainable Mobility Policy: Action Plan 2022-2025 (April, 2022)
 
 ![](assets/p059-f01.webp)
 
 | National Sustainable Mobility Policy actions related to national Roads, where TII is owner (Excerpts |
 | --- |
-| from National Sustainable Mobility Policy: Action Plan) | | |
+| from National Sustainable Mobility Policy: Action Plan) |
 
-|  | | | | |
-| --- | --- | --- | --- | --- |
 | Goal | Actions |
+| --- | --- |
 | Goal 5: Encourage people to choose sustainable mobility over the private car | Explore potential of road-user charging measures through the Better Road User Charging Evaluation (BRUCE) study (CAP Action 259) |
 | Goal 7: Design infrastructure according to | Update national standards and project management guidelines to facilitate all road users on the national road network including the delivery of public transport facilities. |
 | Universal Design Principles and Hierarchy of Road Users Model | Deliver an average of 60 road safety improvement schemes and fund an average of four minor realignment schemes on National Roads per year, to create forgiving roadsides, self-explaining roads, and a safe environment for vulnerable road users |
@@ -630,7 +627,7 @@ The mitigation measures that address these issues are elaborated through TII's i
 
 ![Figure 3.1 NR2040 12 long term planning issues](assets/p021-f01.webp)
 
-**Network** **management** **Integrated** **mobility** **Customer** **Experience**
+**Network management Integrated mobility Customer Experience**
 
 ![](assets/p022-f01.webp)
 
@@ -638,7 +635,7 @@ The mitigation measures that address these issues are elaborated through TII's i
 
 *Pages 22–23*
 
-#### **Demographic** **growth** **poses** **a** **challenge** **to** **maintaining** **and** **improving** **levels** **of** **service** **in** **road** **transport**
+#### Demographic growth poses a challenge to maintaining and improving levels of service in road transport
 
 According to Project Ireland 2040, Ireland's population is expected to increase by up to 1.1 million people by the year 2040, increasing the population of Ireland upwards to approximately 5.9 million. It is anticipated that half of the future population and jobs growth will be focused on the five cities (Dublin, Cork, Galway, Limerick, and Waterford) and their suburbs. Additionally, it is expected that there will be a significant population increase in Ireland's towns and some rural areas.
 
@@ -646,13 +643,13 @@ According to Project Ireland 2040, Ireland's population is expected to increase 
 
 TII analysis shows that this targeted population increase has the potential, if current travel behaviour continues, to increase the number of trips travelled on the national road network by 2.7 million per day. This represents an increase of over 20 percent trips per day by 2040 above a baseline figures of 13.4 million. This is in addition to an increase in the number of journeys made on Ireland's local and regional roads.
 
-If current current development patterns and associated travel behaviour continues, demographic growth will not only increase the demand for travel but may also increase car dependency. Currently 82 percent of Irish households own at least one car, with 41 percent of households owning two or more cars3. Accordingly, 67 percent of trips are made in privately owned cars4. These journeys are often facilitated by National Roads.
+If current current development patterns and associated travel behaviour continues, demographic growth will not only increase the demand for travel but may also increase car dependency. Currently 82 percent of Irish households own at least one car, with 41 percent of households owning two or more cars<sup>3</sup>. Accordingly, 67 percent of trips are made in privately owned cars<sup>4</sup>. These journeys are often facilitated by National Roads.
 
 Demographic and employment growth pose a significant challenge in the effort to maintain and improve the level of service on the National Roads Network. Through the implementation of the Climate Action Plan, and the NR2040 investment priorities and mitigation measures, inter-urban demand for private vehicle trips can be mitigated.
 
-3 Census, 2016, Central Statistics Office
+<sup>3 </sup>Census, 2016, Central Statistics Office
 
-4 Source: TII analysis of CSO, 2020; Central Statistics Office, 'National Travel Survey 2019'
+<sup>4 </sup>Source: TII analysis of CSO, 2020; Central Statistics Office, 'National Travel Survey 2019'
 
 ![Figure 3.3 Population growth will increase demand on the national road network](assets/p023-f01.webp)
 
@@ -662,19 +659,19 @@ Demographic and employment growth pose a significant challenge in the effort to 
 
 #### Adherence to Ireland's decarbonisation goals poses a significant challenge for the road transport sector, including the National Roads network
 
-Ireland's Climate Action Plan has set an overall Greenhouse Gas (GHG) emissions reduction target of 51 percent by 2030, compared with 2018, and climate neutrality by 2050. In July 2022, the Government announced sectoral emissions ceilings where the overall target of 51 percent reduction by 2030 can only be met depending on the success of each sector of the Irish economy (electricity, transport, buildings, industry, and agriculture) meeting their individual ceiling targets. The transport sector's ceiling for GHG emissions till 2030 was set to 6 Mega tonne CO2 equivalent5.
+Ireland's Climate Action Plan has set an overall Greenhouse Gas (GHG) emissions reduction target of 51 percent by 2030, compared with 2018, and climate neutrality by 2050. In July 2022, the Government announced sectoral emissions ceilings where the overall target of 51 percent reduction by 2030 can only be met depending on the success of each sector of the Irish economy (electricity, transport, buildings, industry, and agriculture) meeting their individual ceiling targets. The transport sector's ceiling for GHG emissions till 2030 was set to 6 Mega tonne CO2 equivalent<sup>5</sup>.
 
-The transport sector must play a significant role in this reduction, with a specific 42 percent - 51 percent target reduction by 2030. In 2020, road transport GHG emissions made up 94 percent of transport emissions in Ireland6. Especially concerning is the evidence that lockdown measures in response to the COVID-19 pandemic in 2020 resulted in a 16 percent decrease in transport emissions, compared to 20197 TII traffic counts showing that 2021 travel trends largely returned to 2019 pre-Covid levels8. Emissions from the sector are estimated to reduce to 39 percent below 2018 levels by 2030 if additional measures in plans and policies are implemented, including significant EV share by 2030 and measures to support more sustainable transport9.
+The transport sector must play a significant role in this reduction, with a specific 42 percent - 51 percent target reduction by 2030. In 2020, road transport GHG emissions made up 94 percent of transport emissions in Ireland<sup>6</sup>. Especially concerning is the evidence that lockdown measures in response to the COVID-19 pandemic in 2020 resulted in a 16 percent decrease in transport emissions, compared to 2019<sup>7</sup> TII traffic counts showing that 2021 travel trends largely returned to 2019 pre-Covid levels<sup>8</sup>. Emissions from the sector are estimated to reduce to 39 percent below 2018 levels by 2030 if additional measures in plans and policies are implemented, including significant EV share by 2030 and measures to support more sustainable transport<sup>9</sup>.
 
-5 Source: Department of the Taoiseach, 2022; gov.ie, 'Government announces sectoral emissions ceilings, setting Ireland on a pathway to turn the tide on climate change'
+<sup>5 </sup>Source: Department of the Taoiseach, 2022; gov.ie, 'Government announces sectoral emissions ceilings, setting Ireland on a pathway to turn the tide on climate change'
 
-6 EPA Provisional Greenhouse Gas Emissions for Ireland, 2020 (October 2021)
+<sup>6 </sup>EPA Provisional Greenhouse Gas Emissions for Ireland, 2020 (October 2021)
 
-7 EPA Provisional Greenhouse Gas Emissions for Ireland, 2020 (October 2021)
+<sup>7 </sup>EPA Provisional Greenhouse Gas Emissions for Ireland, 2020 (October 2021)
 
-8 TII National Roads Network Indicators, 2021
+<sup>8 </sup>TII National Roads Network Indicators, 2021
 
-9 EPA Ireland's Greenhouse Gas Emissions Projections, 2021-2040 (June 2022)
+<sup>9 </sup>EPA Ireland's Greenhouse Gas Emissions Projections, 2021-2040 (June 2022)
 
 The NIFTI priorities around facilitating mobility of people and goods in urban areas and enhancing regional and rural connectivity must be achieved while minimising or reducing carbon emissions. Where we live, the places we travel to, the mode and frequency of travel, the occupancy levels of the vehicles in which we travel, the energy and technology underpinning our means of transport and traffic conditions, all contribute to GHG emissions. These factors must all be considered and understood when planning for a low carbon transport system. While TII has a limited role in behavioural change, the provision of high quality multi modal infrastructure has an important role in enabling and encouraging a modal shift to support a reduction in carbon emissions. The provision of multi-modal infrastructure in combination with improved public transport services will increase transport options on our road network, improving the mobility of people in urban areas and enhancing regional and rural connectivity in alignment with carbon reduction targets.
 
@@ -684,15 +681,15 @@ In an urban context, congestion causes inefficient vehicle engine performance an
 
 A shift to electric technology in the car fleet is a significant step towards decarbonisation of the road transport sector. This must be supported with provision of charging infrastructure along the National Roads network. The emissions from commercial and heavy vehicles must also be mitigated.
 
-TII analysis finds that across the National and Regional Roads networks a significant proportion of personal trips are short in nature, typically less than 15 minutes duration10. These shorter trips are associated with colder engines, which leads to higher emissions. Interventions promoting a shift to low carbon options for these trips, using for example active travel along or adjacent to the National Roads network, would support efforts to reduce both congestion and emissions.
+TII analysis finds that across the National and Regional Roads networks a significant proportion of personal trips are short in nature, typically less than 15 minutes duration<sup>10</sup>. These shorter trips are associated with colder engines, which leads to higher emissions. Interventions promoting a shift to low carbon options for these trips, using for example active travel along or adjacent to the National Roads network, would support efforts to reduce both congestion and emissions.
 
-10 TII National Roads Network Indicators (2012-2021)
+<sup>10 </sup>TII National Roads Network Indicators (2012-2021)
 
 ### Climate Adaptation & Resilience
 
 *Pages 25–25*
 
-#### **The** **road** **network,** **and** **the** **people** **who** **rely** **on** **it,** **are** **vulnerable** **to** **a** **range** **of** **possible** **climate** **change** **effects.**
+#### The road network, and the people who rely on it, are vulnerable to a range of possible climate change effects.
 
 Ireland's climate is changing, and the indications are that further and more profound changes are likely. Major recent weather events in Ireland include Storm Ophelia (2017), which caused major power outages, lifted roofs and coastal flooding; Storm Emma (2018), which brought sub-zero temperatures and heavy snow showers that caused disruption and closure of transport systems including roadblocks; as well as heatwaves and drought (2018).
 
@@ -706,7 +703,7 @@ Adaptation to the impacts of climate change requires action to both manage the r
 
 *Pages 25–26*
 
-#### **Striking** **the** **appropriate** **balance** **between** **investment** **in** **transport** **and** **sustainability** **impacts** **requires** **a** **continued** **effort.**
+#### Striking the appropriate balance between investment in transport and sustainability impacts requires a continued effort.
 
 Sustainable development is "development that meets the needs of the present without comprising the ability of future generations to meet their own needs" (Brundtland Commission).
 
@@ -716,7 +713,7 @@ adjoining the National Roads network. Striking an appropriate balance, between m
 
 This might mean that some projects may be more expensive up front but will likely have more benefits over the long-term particularly regarding emissions and social impacts.
 
-#### **TII Sustainability Implementation Plan**
+#### TII Sustainability Implementation Plan
 
 Through TII's Sustainability Implementation Plan a roadmap has been developed to apply the sustainability principles in developing and operating the National Roads network. We recognise that 'sustainability' is complex and far reaching but we are committed to integrating it into everything we do.
 
@@ -756,53 +753,53 @@ According to the World Health Organisation (WHO), noise is the second greatest e
 
 *Pages 27–27*
 
-#### **Road** **Safety** **is** **at** **the** **heart** **of** **every** **aspect** **of** **management** **of** **the** **National** **Roads** **network,** **on** **the** **way** **towards** **achieving** **Vision** **Zero**
+#### Road Safety is at the heart of every aspect of management of the National Roads network, on the way towards achieving Vision Zero
 
-Ireland's new Government Road Safety Strategy (2021-2030) 'Our Journey towards Vision Zero' has set an ambitious target for Ireland to reduce road traffic fatalities and serious injuries by 50 percent by 2030. Longer term, the strategy aims to eradicate road traffic deaths and serious injuries by 2050. In 2021, there were 58 fatalities on National Roads11, representing a declining trend but still an area for continuous improvement.
+Ireland's new Government Road Safety Strategy (2021-2030) 'Our Journey towards Vision Zero' has set an ambitious target for Ireland to reduce road traffic fatalities and serious injuries by 50 percent by 2030. Longer term, the strategy aims to eradicate road traffic deaths and serious injuries by 2050. In 2021, there were 58 fatalities on National Roads<sup>11</sup>, representing a declining trend but still an area for continuous improvement.
 
 An upturn in active travel modes and specifically in cycling, both for commuting and leisure, emphasises the need for a greater focus on prioritising the safety of vulnerable road users. Better cycling and walking provision are an important consideration for investment in the National Roads network and prioritisation of vulnerable road users aligns with the modal hierarchy set out in NIFTI.
 
 TII's statutory remit includes the provision of a safe and efficient National Roads network. The Vision Zero long-term goal and the Safe Systems approach must inform TII investment decisions.
 
-#### **Safe** **Systems** **approach** Places primary responsibility for road safety on system designers. Four principles identified are: Human life and health are paramount and take priority over mobility Providers & regulators share responsibility Road traffic systems should take account of human fallibility and resultant harm Providers and regulators must do their duty to support safe travel of all citizens
+#### **Safe Systems approach** Places primary responsibility for road safety on system designers. Four principles identified are: Human life and health are paramount and take priority over mobility Providers & regulators share responsibility Road traffic systems should take account of human fallibility and resultant harm Providers and regulators must do their duty to support safe travel of all citizens
 
 ### Movement of People
 
 *Pages 28–28*
 
-#### **The** **operation,** **maintenance,** **renewal,** **and** **development** **of** **National** **Roads** **must** **focus** **on** **the** **movement** **of** **people,** **rather** **than** **vehicles.**
+#### The operation, maintenance, renewal, and development of National Roads must focus on the movement of people, rather than vehicles.
 
 Project Ireland 2040's NSO4 relates to Sustainable Mobility, which supports social and economic activity, and the role of National Roads in a sustainable transport system is a key consideration.
 
 What constitutes efficient mobility differs between urban; rural; and inter-urban contexts as well as between users within each context: female/male; elderly/young; trip purpose- to work or for errands; etc. Availability of active travel infrastructure and public transport services will enable road users to choose the most convenient and efficient transport modes and routes for them.
 
-Nationally, bus (and coach) journeys increased by 60 percent from 2013 to 2019 (141 mil. trips to 226 mil.), accounting for 82 percent total public transport vehicle-km (2019)12. Figure 3.4 illustrates public transport services facilitated across the National Roads network13 , not accounting for service frequency which may vary across the network and time of day. Infrequent services, particularly during commuter periods, does not enable many road users to switch to an alternative mode from the car. Population growth along with national decarbonisation targets drives the need for more efficient use of road space. Re-allocation of road space is to be investigated, to promote
+Nationally, bus (and coach) journeys increased by 60 percent from 2013 to 2019 (141 mil. trips to 226 mil.), accounting for 82 percent total public transport vehicle-km (2019)<sup>12</sup>. Figure 3.4 illustrates public transport services facilitated across the National Roads network<sup>13</sup> , not accounting for service frequency which may vary across the network and time of day. Infrequent services, particularly during commuter periods, does not enable many road users to switch to an alternative mode from the car. Population growth along with national decarbonisation targets drives the need for more efficient use of road space. Re-allocation of road space is to be investigated, to promote
 
 and enable a sustainable modal-shift while minimising environmental impact. In line with the 1993 Roads Act (as amended), the needs of all road users must be considered. Public transport operators and customers will seek more capacity as well as increased speed and frequencies for reduced travel time and journey time reliability in years ahead. It is the role of the National Roads network to accommodate this. In relation to active travel, where national roads are too dangerous for active travel, meaningful interventions should be considered in cooperation with relevant stakeholders and partner agencies. **Figure 3.4**Bus service routes operating on National Roads (2022)
 
-12 NTA - Commercial Bus Services in Ireland - Statistical Bulletin: 01 / 2021
+<sup>12 </sup>NTA - Commercial Bus Services in Ireland - Statistical Bulletin: 01 / 2021
 
-13 Source: General Transit Feed Specification data (https://www.transportforireland.ie/transitData/PT\_Data.html)
+<sup>13 </sup>Source: General Transit Feed Specification data (https://www.transportforireland.ie/transitData/PT\_Data.html)
 
 ### Movement of Goods and Services
 
 *Pages 29–30*
 
-#### **On** **National** **Roads** **a** **balance** **must** **be** **found** **between** **the** **movement** **of** **people** **and** **the** **movement** **of** **goods.**
+#### On National Roads a balance must be found between the movement of people and the movement of goods.
 
 Ireland's economy is heavily dependent on the efficient movement of goods, both domestically as well as into and out of the country and is therefore dependent on efficient domestic and international transport networks. Freight dependent industries need high-quality transport connections to ensure certainty of arrival of incoming goods and outward shipping of products. Producers and retailers need efficient distribution systems for timely access to their markets and customers.
 
-Currently, the vast majority of internal trade freight in Ireland is carried on the road network14, in a variety of vehicles, from Heavy Goods Vehicles (HGVs) to smaller vans TII estimates that in the region of 80-90 percent of all freight transport occurs on National Roads 15. The movement of goods takes place throughout the entire country, and intensifies on National Primary roads, notably on the east coast, M50, and around Cork and Limerick, as illustrated in Figure 3.5. Along the M50, for example, goods vehicles (HGV/LGV) represent 25 percent of all vehicles and take up 33 percent of the available road space.
+Currently, the vast majority of internal trade freight in Ireland is carried on the road network<sup>14</sup>, in a variety of vehicles, from Heavy Goods Vehicles (HGVs) to smaller vans TII estimates that in the region of 80-90 percent of all freight transport occurs on National Roads <sup>15</sup>. The movement of goods takes place throughout the entire country, and intensifies on National Primary roads, notably on the east coast, M50, and around Cork and Limerick, as illustrated in Figure 3.5. Along the M50, for example, goods vehicles (HGV/LGV) represent 25 percent of all vehicles and take up 33 percent of the available road space.
 
 ![Figure 3.5 National weekday HGV movements, 201914 Central Statistics Office, Road Freight Transport Survey Quarter 4 and Year 2020.](assets/p029-f01.webp)
 
-15 Vehicle kilometers estimate based on CSO national freight travel estimates and TII's network of roadside traffic counters.
+<sup>15 </sup>Vehicle kilometers estimate based on CSO national freight travel estimates and TII's network of roadside traffic counters.
 
 ![](assets/p030-f01.webp)
 
-There is often limited flexibility in mode or time of travel associated with freight transport given its role in the movement of essential goods for society. The importance of facilitating efficient freight transport for society was highlighted during the COVID pandemic where, despite restrictions to movement of people, demand for goods movement remained constant – only 4 percent less in 2020 than 201916.
+There is often limited flexibility in mode or time of travel associated with freight transport given its role in the movement of essential goods for society. The importance of facilitating efficient freight transport for society was highlighted during the COVID pandemic where, despite restrictions to movement of people, demand for goods movement remained constant – only 4 percent less in 2020 than 2019<sup>16</sup>.
 
-Transport emissions reduction from goods vehicles represent a significant challenge, as, reflective of their size/engine types, they generate 5 to 6 times higher emissions than cars. In 2020, goods vehicles represented nearly 40 percent of the total CO2e emissions on National Roads17. While the car fleet is transitioning towards EV/LEVs there are currently no scaled alternatives for HGVs, though the Alternative Fuels Infrastructure Regulation is expected to place an emphasis on provision of electric vehicle charging for HGVs. The progression of technology and traffic management measures is therefore necessary..
+Transport emissions reduction from goods vehicles represent a significant challenge, as, reflective of their size/engine types, they generate 5 to 6 times higher emissions than cars. In 2020, goods vehicles represented nearly 40 percent of the total CO2e emissions on National Roads<sup>17</sup>. While the car fleet is transitioning towards EV/LEVs there are currently no scaled alternatives for HGVs, though the Alternative Fuels Infrastructure Regulation is expected to place an emphasis on provision of electric vehicle charging for HGVs. The progression of technology and traffic management measures is therefore necessary..
 
 Integration of road and rail freight is supported by TII and is important for reducing freight related congestion and emissions on the National Roads network. Iarnród Éireann has developed its strategy Rail Freight 2040, which envisions rail playing a key role in enhancing regional connectivity and supporting economic growth whilst meeting climate change objectives.
 
@@ -812,21 +809,21 @@ National Roads can be essential arteries for economic activity across the countr
 
 *Pages 30–31*
 
-**We** **cannot** **build** **our** **way** **out** **of** **urban** **congestion** **challenges** **-** **the** **management** **of** **National** **Roads** **must** **balance** **increasing** **mobility** **demands** **and** **finite** **road** **space.**
+**We cannot build our way out of urban congestion challenges - the management of National Roads must balance increasing mobility demands and finite road space.**
 
 Congestion has a significant impact on the well-being of people in our cities and urban communities. It detrimentally affects local, national, and international accessibility. Land use patterns and a shortage of meaningful alternatives, including public transport and high-quality cycling and walking facilities, have led to an over-reliance on car use, thus leading to congestion.
 
 Congestion is especially evident on national roads in the approaches to and in the environs of urban centres leading towards and around urban centres during peak periods. Thus, not only does congestion adversely affect personal travel experience, but it also hinders the use of the road as a well-functioning public asset.
 
-The economic cost of congestion is evident, as analysis for the Greater Dublin Area estimates- the cost of time lost due to aggravated congestion was €358 million in 2012. This is forecast to rise to €2.08 billion per year in 203318. The economic cost of congestion is especially relevant in respect to the transport of goods, which rely on the National Roads network for efficient access to ports and airports.
+The economic cost of congestion is evident, as analysis for the Greater Dublin Area estimates- the cost of time lost due to aggravated congestion was €358 million in 2012. This is forecast to rise to €2.08 billion per year in 2033<sup>18</sup>. The economic cost of congestion is especially relevant in respect to the transport of goods, which rely on the National Roads network for efficient access to ports and airports.
 
 Congestion also leads to increased carbon emissions and reductions in air quality, resulting
 
-16 TII Road Traffic Counts
+<sup>16 </sup>TII Road Traffic Counts
 
-17 TII Emissions Model
+<sup>17 </sup>TII Emissions Model
 
-18 The Costs of Congestion - An Analysis of the Greater Dublin Area, EFEU Research Report (July 2017)
+<sup>18 </sup>The Costs of Congestion - An Analysis of the Greater Dublin Area, EFEU Research Report (July 2017)
 
 from stop-start traffic conditions. However, this may be mitigated over time, thanks to car fleet electrification policies.
 
@@ -848,7 +845,7 @@ It is from this base that the technological future of the National Roads network
 
 *Pages 31–32*
 
-#### **The** **National** **Roads** **network** **is** **a** **valued** **state** **asset** **that** **requires** **extensive** **investment** **for** **ongoing** **management** **and** **operations.**
+#### The National Roads network is a valued state asset that requires extensive investment for ongoing management and operations.
 
 Past capital investment in National Roads, including motorways and dual carriageways, has delivered a valuable state asset. The management and operation of this asset represents TII's main expenditure item and will increase as the network, particularly the motorways sections, approaches an age where it requires major renewal investment. Overall ageing of the asset coupled with climate change will affect network resilience and put a further strain on the budget for the ongoing maintenance and operations of the National Roads network. If investment in protection and renewal is deferred, there will be a greater overall cost incurred as the asset deteriorates further.
 
@@ -862,7 +859,7 @@ TII's Project BRUCE (Better Road User Charging Evaluation) will help inform a fu
 
 *Pages 32–32*
 
-#### **Integrated** **mobility** **is** **key** **to** **an** **inclusive,** **well** **connected,** **and** **sustainable** **transport** **system** **and** **must** **be** **facilitated** **through** **the** **National** **Roads** **network.**
+#### Integrated mobility is key to an inclusive, well connected, and sustainable transport system and must be facilitated through the National Roads network.
 
 The most effective provision of sustainable mobility is through an efficient and well-integrated transport system, where each mode of transport has its own role to play, but also complements and provides resilience for the other modes within that system. The context for Ireland's transport system changes between rural and urban areas. Where there are high levels of trip demand, the case for the provision of public transport alternatives to car travel increases. Where there is dispersed population in rural areas it may not be sustainable to provide bus services that fully meet the mobility needs of all users.
 
@@ -872,7 +869,7 @@ The goal for transport agencies is to enhance accessibility and opportunities fo
 
 *Pages 32–33*
 
-#### **TII** **recognises** **the** **need** **for** **a** **customer-centric** **approach** **when** **planning** **for** **the** **National** **Roads** **network.**
+#### TII recognises the need for a customer-centric approach when planning for the National Roads network.
 
 A diverse range of customers use the National Roads in different ways and for different reasons. These include regular users of National Roads, and includes those who do not directly use it but benefit from it, e.g., a household receiving deliveries. It is important to understand evolving customer needs and acquire better insight into the wide spectrum of customer expectations, mode preferences and purposes.
 
@@ -944,11 +941,11 @@ Our vision is for the National Roads network to be
 
 NR2040 sets out a strong commitment to provide a National Roads network that is:
 
-#### **A** **network** **facilitating** **the** **safe** **and** **efficient** **movement** **of** **people** **and** **goods**
+#### A network facilitating the safe and efficient movement of people and goods
 
 TII sees road safety as an integral part of every aspect of maintenance, development, and management of the National Roads network, in line with Ireland's long-term goal of achieving Vision Zero by 2050. As the main conduit for economic productivity and social connectivity, the National Roads network must be maintained and managed, to cater for the efficient transport of people and goods.
 
-#### **Environmentally,** **socially,** **and** **economically** **sustainable**
+#### Environmentally, socially, and economically sustainable
 
 The three pillars of sustainability are considered in NR2040:
 
@@ -959,11 +956,11 @@ The three pillars of sustainability are considered in NR2040:
 
 »**Economic** TII will continue to support the economy through the provision and management of infrastructure along the National Roads network that enables the efficient and sustainable movement of people, goods and services.
 
-#### **Tailored** **for** **different** **customers** **in** **different** **places**
+#### Tailored for different customers in different places
 
 National Roads must cater for all road users. Planning for the network must consider the unique needs of different customers and provide a network that allows more people to travel conveniently using public transport and active travel modes, for some or all of their trips, while also recognising that some of these options will not be suitable or available for everyone everywhere. The network must also be maintained for personal travel, especially in rural areas where communities are highly dependent on them for basic accessibility to jobs and services.
 
-#### **Managed** **and** **improved** **as** **a** **key** **public** **asset**
+#### Managed and improved as a key public asset
 
 The National Roads network is a key national asset that has received significant investment over the years, primarily related to the maintenance, the improvement and expansion of the network. In light of national targets associated with supporting decarbonisation and climate action, TII stewardship will evolve to manage, improve and enhance the National Roads network in line with these ambitions and as a key public asset.
 
@@ -973,7 +970,7 @@ The National Roads network is a key national asset that has received significant
 
 *Pages 62–86*
 
-#### **Draft NR2040 Public Consultation**
+#### Draft NR2040 Public Consultation
 
 A public consultation for the Draft NR2040 strategy, and accompanying environmental reports, was launched for a period of ten weeks, from the 5th August till the 14th October 2022. The public consultation included a dedicated website (nr2040.consultation.ai), which visualised key components of the strategy and hosted links to the PDF versions of all Draft NR2040 documents. In addition, the website hosted a link to a feedback survey.
 
@@ -988,7 +985,7 @@ The following section summarises key comments collected in response to the Draft
 
 Section 4.2 of the SEA Statement summarises key comments collected in response to the NR2040 Environmental Reports.
 
-#### **Comments on Draft NR2040 Strategy**
+#### Comments on Draft NR2040 Strategy
 
 Overall, 65 submissions were collected in response to the NR2040 public consultation, from the general public and organisations at both a regional and a national level.
 
@@ -1021,19 +1018,10 @@ Table A.4 presents key stakeholder comments, grouped by the key themes identifie
 |  |  |  | One of the four investment priorities of NIFTI and NR2040 is Decarbonisation. "It encompasses three investment portfolio themes: Integrated Mobility; Electric Vehicle Charging; and Active Travel." No amendment has been made to the strategy in this respect at this time. |
 | Consider reprioritisation of road space in urban areas to support the implementation of Active Travel measures. | NR2040 addresses active travel, across the entire National Roads network, rural and urban, in: Section 5.1.3, as one of the Investment Portfolios under Decarbonisation "TII is committed to delivering improved active travel provision in all its projects…" |
 | Infrastructure Improvement | Active Travel | Request improvement of active travel modes in rural areas, as well as urban areas. | As well as in Section 6.1 Commitments, in relation to Sustainability (1), Movement of People (2), and Urban Congestion (3): 1. "TII will promote inter-modal solutions that maximise overall transport efficiency in terms of infrastructure and resource use. For example, facilitating high quality active travel along national road corridors that connect with rail and bus stations." 2. "TII will consider the needs of all road users for all projects. On urban dual carriageways and motorways approaching cities, TII will work with partner agencies to enable public transport and high-quality active travel alternatives for car users." 3. "TII will support the provision of segregated or offline active travel infrastructure adjacent to national roads." |
-
-| Theme |  | Comment | TII Response |
-| --- | --- | --- | --- |
 | Infrastructure Improvement | Active Travel | Request reduction of urban congestion and on street parking. | And in Section 6.2 Implementation Structure under the Decarbonisation Investment Priority which includes "an Active Travel programme". No amendment has been made to the strategy in this respect at this time. NR2040 addresses urban congestion in the Demand and Traffic Management Portfolio under the Movement of People and Goods in Urban Areas Investment Priority, Section 5.3.2 "TII will support travel demand management measures for National Roads in the five cities… TII will expand traffic management measures in congested sections of national roads to ensure optimal vehicle flow to minimise carbon emissions…" TII remit is limited to the National Roads only and does not generally include on-street parking. |
 |  |  | Request consideration of new approach to the design and / or management of some urban national roads. | No amendment has been made to the strategy in this respect at this time. NR2040 is TII's long-term strategy for planning, operating, and maintaining the National Roads network. Design guidelines are out of scope for the strategy. Design guidelines are developed in the Design Manual for Urban Roads and Streets (DMURS, 2019) and in TII's Design DN-GEO-03084 Treatment of transition zones to towns and villages on national roads (2021) DN-GEO-03084 (tiipublications.ie) No amendment has been made to the strategy in this respect at this time. |
-
-| Theme |  | Comment | TII Response |
-| --- | --- | --- | --- |
 | Infrastructure Improvement | Active Travel | Request to re-evaluate pedestrian phase timing and duration on junction crossing national roads. Request provision of safe crossing points for cyclists / pedestrians across the National Road Network. Request development of improved pedestrian and cycle crossing along National Roads to combat existing severance and enable better integration [specific project request] | NR2040 addresses vulnerable road users' safety in Section 5.1.3 Active Travel "TII is committed to delivering improved active travel provision in all its projects, such as improving the safety of National Roads for active travel users and reducing the severance caused by some National Roads in urban areas. As well as within Chapter 6. Implementation Section 6.1 NR2040 Commitments, in relation to the movement of people, "TII recognises that busy urban motorways, ring roads and town bypasses can be hostile environments for pedestrians and cyclists wishing to cross. TII will identify and remedy severance impacts from National Roads." Specific investments are not within the NR2040's scope and should be developed at a project level through existing processes, outlined in Section 6.3 Project Development Process. No amendment has been made to the strategy in this respect at this time. |
 | Integrated Transport | Suggest highlighting the role which the national road network can play in achieving greater inter-modality at key locations (e.g., strategic Park and Ride facilities), facilitating the use of sustainable modes of transport within urban areas. | NR2040 addresses integrated mobility Section 5.1.1 Integrated Mobility "TII will contribute to integrated mobility by investing in measures such as Park and Ride / Share and bus prioritisation, where appropriate along National Roads." As well as within Section 6.2 Implementation Structure, in relation to Decarbonisation, which "incorporates Integrated Mobility programme, including major projects such as: core bus corridors, bus and passenger facilities, Park & Ride and Park & Share" |
-
-| Theme |  | Comment | TII Response |
-| --- | --- | --- | --- |
 | Infrastructure Improvement | Integrated Transport | Request implementation and improvement of the public transport network infrastructure. | No amendment has been made to the strategy in this respect at this time. NR2040 addresses integrated mobility in Section 5.1.1 Integrated Mobility "TII will contribute to integrated mobility by investing in measures such as Park and Ride / Share and bus prioritisation, where appropriate along National Roads." As well as within Section 6.1 Commitments, in relation to (1) Future Demographic Growth Trends, and (2) Movement of People: 1. "TII will ensure that any future implementation of demand management proposals on the National Roads network aligns with the National Sustainability Mobility Policy as well as NIFTI Modal and Intervention Hierarchies." 2. "On urban dual carriageways and motorways approaching cities, TII will work with partner agencies to enable public transport and high-quality active travel alternatives for car users." No amendment has been made to the strategy in this |
 |  | Request increasing Park and Ride facilities. Support of EV charging infrastructure at Park & Ride locations served by the National Roads network | respect at this time. NR2040 addresses Park and Ride facilities in Section 5.1.1 Integrated Mobility "TII will contribute to integrated mobility by investing in measures such as Park and Ride / Share and bus prioritisation, where appropriate along National Roads." NR2040 addresses EV charging infrastructure at Park and Ride locations in Section 5.1.2 Electric Vehicle Charging "TII will work with the Department of Transport's Zero |
 |  |  | Emissions Vehicles office to support the delivery of the national EV charging infrastructure in line with its EV |
@@ -1047,16 +1035,13 @@ Table A.4 presents key stakeholder comments, grouped by the key themes identifie
 | --- | --- | --- | --- |
 | Infrastructure Improvement | Safety | Traffic noise can be a serious environmental and health issue for residents that are adjacent to high-speed roads. It is considered that the strategy should be supportive of measures to reduce the noise impact of existing roads on residential communities, particularly in the context of larger towns and cities. | 2. "A key priority for TII is to maintain the existing National Roads network to a robust and safe standard" 3. "There is need to ensure the road network is resilient to the effects of climate change…TII is continually maintaining and renewing road pavements and road assets such as signage, crash barriers and noise barriers. Adaptation to climate change is included in drainage designs by strengthening bridges and raising of roads…" No amendment has been made to the strategy in this respect at this time. NR2040 addresses road related noise in Section 5.2.3 Resilience and Climate Adaptation "TII is continually maintaining and renewing road pavements and road assets such as signage, crash barriers and noise barriers" and in Section 6.1 Commitments, in relation to Sustainability "In line with its legislative remit, TII will work with relevant bodies to support measures to reduce air quality and noise impacts from road transport." No amendment has been made to the strategy in this respect at this time. |
 | Request more investment in effective traffic calming on national roads in smaller towns and villages that have not been bypassed. | NR2040 is TII's long-term strategy for planning, operating, and maintaining the National Roads network. In Section 6.1 Commitments, in relation to the movement of people, "TII recognises that busy urban motorways, ring roads and town bypasses can be hostile environments for pedestrians and cyclists wishing to cross. TII will identify and remedy severance impacts from National Roads". |
-
-| Theme |  | Comment | TII Response |
-| --- | --- | --- | --- |
 | Infrastructure Improvement | Safety |  | Specific investments are not within NR2040's scope and should be developed at a project level through existing processes, outlined in Section 6.3 Project Development Process. No amendment has been made to the strategy in this respect at this time. |
 | Regional General Connectivity |  | Consider the upgrade of national roads in the [specific Region] as a priority. Request recognition of the strategic importance of [specific Region]. There is a need for positive discrimination when considering investment decisions relating to [specific Region]. | NR2040 does not suggest prioritisation of interventions or corridors, apart from NIFTI's Investment Priorities and its Modal and Intervention Hierarchies. Enhanced Regional and Rural Connectivity is one of NR2040's four Investment Priorities, as developed in Section 5.4 "The enhanced regional and rural connectivity investment priority encapsulates the social and economic importance of the National Roads network, in supporting and balancing the regional cities, key settlements, and rural areas' prosperity and growth, towards achieving Project Ireland 2040 goals" No amendment has been made to the strategy in this |
 |  | Request continued investment in the national road network between [specific areas] to maximise economic benefits. | respect at this time. NR2040 is TII's long-term strategy for planning, operating, and maintaining the National Roads network. Specific investments are not within NR2040's scope and should be developed at a project level through existing processes, outlined in Section 6.3 Project Development Process. No amendment has been made to the strategy in this respect at this time. |
 
 | Theme |  | Comment | TII Response |
 | --- | --- | --- | --- |
-| Regional Connectivity | General | Consider the re-classification of strategic regional roads as national routes. | TII analysis for NR2040 could inform decisions regarding reclassification from Regional to National and vice versa. Roads reclassification is a matter for the Minister, as laid out in the Roads Act, 1993 (as amended), Part II33, and is not within TII's remit. No amendment has been made to the strategy in this respect at this time. |
+| Regional Connectivity | General | Consider the re-classification of strategic regional roads as national routes. | TII analysis for NR2040 could inform decisions regarding reclassification from Regional to National and vice versa. Roads reclassification is a matter for the Minister, as laid out in the Roads Act, 1993 (as amended), Part II<sup>33</sup>, and is not within TII's remit. No amendment has been made to the strategy in this respect at this time. |
 | Request consideration of how potential new links on the NRN be accommodated and implications on investment priorities. | TII's investment priorities as developed through NR2040 will remain relevant for links that may be defined as part of the National Roads network in the future. |
 | Suggested that NR2040 should consider how potential new links on the National Roads network would be accommodated and how these would affect TII's investment priorities. Potential new links could include [specific corridors]. | No amendment has been made to the strategy in this respect at this time. |
 | Figure 5.1 Interurban Connectivity | Ambiguity as to the meaning of section 5.4 - Does a corridor where interventions support the NPF/NIFTI 90kph average inter-urban speed target have a higher | NR2040 does not suggest a ranking of interventions, apart from NIFTI's Investment Priorities and its Modal and Intervention Hierarchies. |
@@ -1064,7 +1049,7 @@ Table A.4 presents key stakeholder comments, grouped by the key themes identifie
 | Requests to include [specific corridors] in Figure 5.1 as corridors where interventions support NPF/ NIFTI 90kph target | Analysis has been re-examined and no amendment has been made to the identified corridors in Figure 5.1 at this time. |
 | Request more detailed information (with regular updates) regarding current average speeds on national roads be made available. | TII's National Roads Indicators report provides annual updates on the performance and use of the National Roads network. |
 
-33 The Government of Ireland, Roads Act, 1993 (as amended)
+<sup>33</sup> The Government of Ireland, Roads Act, 1993 (as amended)
 
 | Theme |  | Comment | TII Response |
 | --- | --- | --- | --- |
@@ -1081,23 +1066,14 @@ Table A.4 presents key stakeholder comments, grouped by the key themes identifie
 | Sustainability | Suggested that NR2040 takes account of upcoming and future requirements in relation to a net zero-carbon transport future in developing infrastructure projects. | No amendment has been made to the strategy in this respect at this time. NR2040 is in line with the National Policies, reviewed in Chapter 2 Policy Context, and sets Decarbonisation as an Investment Priority, in Section 5.1, and includes TII's commitment, in Section 6.1, to appraise all National Road projects "in the context of compliance with Ireland's climate change targets, in line with the Governments Climate Action Plan, NIFTI and in accordance with the Department of Transport's Common Appraisal Framework." No amendment has been made to the strategy in this respect at this time. |
 | Consider recognising to a greater extent, the impacts of transport on air quality and noise, as well as clarifying TII's role in environmental noise management. | The strategy has been updated in Section 3.4 to provide further detail on the impacts of transport on air quality and noise. TII's legislative remit is set down in the Roads Act 1993 (as amended), referenced in Section 1. No amendment has been made to the strategy in this respect at this time. |
 | Consider including a target for reducing the population exposed to environmental noise from national roads in the strategy commitments and outlining specific environmental objectives covering environmental noise, noise action plans, mitigations, and support for Local Authorities. | NR2040 is a high-level strategy. The commitments will influence projects on an ongoing basis. Continued noise monitoring and environmental impact assessments are an integral part of the project development and appraisal process and will inform impacts including those related to noise. No amendment has been made to the strategy in this respect at this time. |
-
-| Theme | Comment | TII Response |
-| --- | --- | --- |
 | Sustainability | Consider reviewing the effects of climate adaptation and resilience to a greater extent. | NR2040 addresses climate adaptation and resilience in Section 3.3. In addition, TII's Climate Adaptation Strategy 2022 includes further detail on the matter. No amendment has been made to the strategy in this respect at this time. |
 |  | Supportive of National Roads 2040, in providing a clear context for the national road network as it relates to key areas of Government policy, including the National Planning Framework, the National Development Plan and the Climate Action Plan | - |
 | Engagement with policies | Consider highlighting the potential for greater alignment between National Road Network planning and National Ports Policy. | The strategy has been updated to include review of the 'National Ports Policy' in Section 2.9 and mentions that 'Integration between planning and policy for ports with that of the transport system should be of high priority. TII recognises the potential for greater alignment between planning and policy for Ports with that of the National Roads network. No amendment has been made to the strategy in this |
 |  | Consider engaging with and responding to the 2022 OECD report entitled Redesigning Ireland's Transport for Net Zero: Towards Systems that Work for People and the Planet. | respect at this time. The strategy has been updated to include review of the OECD report 'Redesigning Ireland's Transport for Net Zero: Towards Systems that Work for People and the Planet' in Section 2.8 and mentions that 'The NR2040 strategy has been developed in accordance with the OECD recommendations presented above and recognises the issues of increasing car use and emissions. TII widely supports the mitigations measures that should be put in place to reduce these emissions and improve the well-being of Irish citizens, which have |
-
-| Theme | Comment | TII Response |
-| --- | --- | --- |
 |  |  | been broadly responded to and recognised by the NR2040 investment priorities and commitments.' |
 |  | Request clarity on how the NR2040 and its investment priorities will align with the aim of the Government's Climate Action Plan. | Decarbonisation is one of NR2040's four investment priorities, elaborated in Section 5.1. It encompasses three investment portfolio themes: Integrated Mobility; Electric Vehicle Charging; and Active Travel. These are meant to promote reduction of road transport emissions and promote achievement of Climate Action Goals. |
 | Engagement with Policies |  | In addition, Section 6.1 Commitments, details seven TII commitments for addressing the strategic long-term issue of Decarbonisation, including 'National Road projects will be appraised in the context of compliance with Ireland's climate change targets, in line with the Governments Climate Action Plan, NIFTI and in accordance with the Department of Transport's Common Appraisal Framework. Predicted changes and/or targets associated with the levels of usage of each mode (e.g., bicycle, car, public transport, truck, van) will inform this.' No amendment has been made to the strategy in this |
 |  | Consider the National Policy Objectives (NPOs) as well as the National Strategic Outcomes (NSOs). | respect at this time. NIFTI translated the National Planning Framework (project Ireland 2040), including its National Policy Objectives (NPOs), to a transport investment context and NR2040 in turn further develops NIFTI in the context of the National Roads network, as illustrated in Figure 2.1. NR2040 aligns with NPO2c where any interventions to improve regional connectivity will be developed in accordance with the NIFTI Investment Priorities and the Modal and Intervention Hierarchies. |
-
-| Theme | Comment | TII Response |
-| --- | --- | --- |
 | Engagement with Policies | Suggest regarding to the Avoid-Shift Improve framework in the Final Strategy. | NPO2c states: "Accessibility from the north-west of Ireland and between centres of scale separate from Dublin will be significantly improved, focused on cities and larger regionally distributed centres and on key east-west and north-south routes." No amendment has been made to the strategy in this respect at this time. The strategy has been updated in Section 2.2 with the review of the Climate Action Plan 2023 which, amongst others, refers to the Avoid-Shift-Improve framework. Additionally, the strategy was amended to incorporate Appendix B Assessment of Alternatives Summary, including reference to the Avoid-Shift-Improve framework. In Chapter 7 of the SEA environmental report, the Avoid Shift-Improve framework is addressed. |
 | The balance of priorities between achieving NIFTI Intervention Hierarchy and the NDP commitments and NSO of regional and rural connectivity is unclear. | NIFTI translated the Project Ireland 2040 NSOs to a transport investment context and NR2040 in turn further develops NIFTI in the context of the National Roads network, as illustrated in Figure 2.1. |
 |  |  | No amendment has been made to the strategy in this respect at this time. |
@@ -1106,51 +1082,31 @@ Table A.4 presents key stakeholder comments, grouped by the key themes identifie
 
 | Theme | Comment | TII Response |
 | --- | --- | --- |
-|  | Current form of strategy is not consistent with the Regional Spatial and Economic Strategy (RSES) for the [specific region]. | NR2040 is consistent with NIFTI, developing it in the context of the National Roads network, as illustrated in Figure 2.1. NIFTI Chapter 1 Overview, Section 1.4 Strategic Investment Framework for Land Transport outlines that:34 "Future transport investment projects and programmes as identified in investment |
+|  | Current form of strategy is not consistent with the Regional Spatial and Economic Strategy (RSES) for the [specific region]. | NR2040 is consistent with NIFTI, developing it in the context of the National Roads network, as illustrated in Figure 2.1. NIFTI Chapter 1 Overview, Section 1.4 Strategic Investment Framework for Land Transport outlines that:<sup>34</sup> "Future transport investment projects and programmes as identified in investment |
 |  | Consider amending the Strategy to clearly reflect the regional accessibility ambitions of the National Planning Framework, and the RSES for the [specific region]. | strategies – whether they are developed by the NTA in the case of public transport, TII in the case of the National Roads network, or Local Authorities in the case of regional and local roads and other projects of a local nature – will have to demonstrate their fit with NIFTI and, by extension, with the NPF and NSOs." |
 | Engagement with Policies |  | NR2040 addresses the importance of regional accessibility, as highlighted by the NPF, in Section 5.4.1.2 Regional Connectivity "Both the NPF and NIFTI indicate the importance of maintaining and improving accessibility to and between the more peripheral areas of the state…Any interventions brought forward will be developed in accordance with the NIFTI Investment Priorities and the Modal and Intervention Hierarchies." |
 |  | No amendment has been made to the strategy in this respect at this time. |
 | Development plans should be consistent with RPOs and RSES. | Development plans are the responsibility of Local Authorities and should be consistent with RPOs and RSES. |
-
-34 Government of Ireland, National Investment Framework for Transport in Ireland (2021)
-
-| Theme | Comment | TII Response |
-| --- | --- | --- |
 | Engagement with Policies |  | NR2040 is TII's long-term strategy for planning, operating, and maintaining the National Roads network. No amendment has been made to the strategy in this |
 | Consider addressing commitments in the NPF and the Regional Strategies. | respect at this time. The strategy has been updated to include in Section 6.5 Collaboration, "It is important that future transport investment is coordinated and integrated with other sectors including land-use planning to avoid the case of urban sprawl and promote NSOs such as compact urban growth." |
 |  | Consider aligning the strategy implementation, monitoring and reporting with the environmental monitoring required under the SEA legislation, and as set out in the SEA ER. | The strategy has been updated to include Section 7 Monitoring Framework, including reference to the SEA Environmental Monitoring. |
 |  | Request further engagement to clarify comments submitted and understand TII's intentions regarding its priorities and funding of interventions before NR2040 is finalised. | The Draft NR2040 strategy was presented to Local Authorities in the TII Conference in Sligo in October 2022, with an invitation for open discussion. |
 | Further Engagement | Request for further training for local authorities to become familiar with the content of the strategy and to translate its objectives into specific plans. | NR2040 provides guidance as to the Project Development Process in Section 6.3. The Draft NR2040 strategy was also presented to Local Authorities in the TII Conference in Sligo in October 2022. The slide deck presented was provided to all participants and will also be hosted on the nr2040.consultation.ai website alongside the Final Strategy and accompanying environmental reports. |
 | Mobility of People and Goods in Urban Areas | Consider placing a critical emphasis on the need to safeguard the primary | Two of the four investment priorities of NIFTI and NR2040 are Protection & Renewal and the Movement of People |
-
-| Theme | Comment | TII Response |
-| --- | --- | --- |
 |  | functions of the national road network in catering for strategic movement, through the protection and optimisation of existing assets. This is of particular importance in relation to the movement of freight and access to international gateways. | and Goods in Urban Areas. NR2040 addresses freight movement in Section 5.3.2 Movement of Goods "TII will work with the Department of Transport and partner agencies to explore traffic and demand management measures to improve the journey time reliability required for the efficient movement of imports and exports." |
 |  | As well as within Section 6.1 NR2040 Commitments, in relation to the Movement of Goods & Services "TII will provide/consider prioritisation measures such as dedicated freight lanes where such prioritisation results in greater transport efficiency." No amendment has been made to the strategy in this respect at this time. |
 | Mobility of People and Goods in Urban Areas | Consider highlighting the important role of the national road network in the provision of bus-based public transport services, both within urban areas and for inter-urban movements, through the application of appropriate design interventions, traffic management and demand management measures. | One of the four investment priorities of NIFTI and NR2040 is the Movement of People and Goods in Urban Areas. TII recognises the importance of the National Roads network in catering for public transport and in Section 6.1 commits to future actions to support the movement of people including 'Connecting Ireland and prioritisation measures such as dedicated bus lanes where such prioritisation results in greater transport efficiency.' No amendment has been made to the strategy in this respect at this time. |
 |  | Urban Traffic Demand Measures should also consider rationalising tolling arrangements. | The strategy has been updated to include a reference to TII's BRUCE project in Chapter 3. Long Term Strategic Issues for National Roads- Section 3.10 Asset Management and Operations |
 |  | Consider improving road access to [specific] ports | NR2040 addresses International Connectivity in Section 5.4.1.3 International Connectivity and identifies National |
-
-| Theme | Comment | TII Response |
-| --- | --- | --- |
 | Mobility of People and Goods in Urban Areas | Supportive of measures that will improve visitor access to the county through Cork, Shannon, and Kerry Regional airports via national roads. Consider optimised vehicle flow on sections of the National Roads network [specific section mentioned] for the benefit of all users. | Primary Roads with an International Connectivity predominant function as illustrated in Figure 5.2. No amendment has been made to the strategy in this respect at this time. - NR2040 addresses optimised vehicle flow in Section 5.3.3 Demand and Traffic Management "TII will support travel demand management measures for National Roads… and implement other government policy on demand management on national roads… TII will expand traffic management measures in congested sections of national roads to ensure optimal vehicle flow to minimise carbon emissions, particularly from freight." As well as within Section 6.1 NR2040 Commitments in relation to Urban Congestion "TII will promote traffic management interventions that help optimise traffic movement on urban National Roads. |
 |  |  | No amendment has been made to the strategy in this respect at this time. |
 | Other | Consider applying a weighting to the investment priorities, that will compensate for infrastructural deficiencies. | NR2040 does not suggest a weighting of investment priorities, apart from NIFTI's Investment Priorities and its Modal and Intervention Hierarchies. No amendment has been made to the strategy in this |
 |  |  | respect at this time. |
-
-| Theme | Comment | TII Response |
-| --- | --- | --- |
 | Other | Consider including a clear acknowledgement of the pronounced and widening gap in the key indicators of economic performance and prosperity and outline how enhanced Road connectivity is one key factor towards addressing the pronounced legacy of under investment in multiple modes across [specific region]. | Project Ireland 2040 provides the National Planning Framework (NPF) for enhancing regional development. The NPF provides three Regional Assemblies to "co-ordinate, promote and support the strategic planning and sustainable development of the regions." Whilst Project Ireland 2040 provides the framework for regional development, NR2040 will support Project Ireland 2040 in a transport context. No amendment has been made to the strategy in this |
 | Consider amending the Strategy to reflect the All-Island Dimension of Planning and Road Infrastructure | respect at this time. TII considers the NR2040 maps to represent the All Island dimension of planning and road infrastructure as presented in the Draft Strategy published for public consultation. No amendment has been made to the maps in this respect at this time. |
 | Consider codifying the commitments made in the Strategy, which will help assess the commitments against the Strategic Environmental Objectives of the SEA. | NR2040 is a high-level strategy. The commitments will influence projects on an ongoing basis. No amendment has been made to the strategy in this respect at this time. |
 | Consider providing more focus on the Integrated Mobility, Electric Vehicle Charging and Active Travel goals (part of the Decarbonisation Investment Priority) for counties of a rural and peninsular nature. | Section 5.1. Decarbonisation encompasses three investment portfolio themes: Integrated Mobility; Electric Vehicle Charging; and Active Travel. For Integrated Mobility, "TII will contribute to integrated mobility by investing in measures such as Park and Ride, Park and Share and bus prioritisation, where appropriate along National Roads." |
-
-| Theme | Comment | TII Response |
-| --- | --- | --- |
 | Other | Consider the rapid evolving nature of EVs as a strategic issue and driver-assist technology, have the potential to impact on the operating capacity of national roads. Therefore, consider potential long term implications for traffic on the national road networks from evolving vehicle design (including the design of road infrastructure both urban and inter urban). | As well as "Improving connections to major public transport hubs". TII is committed in supporting the Department for Transport and will "support the delivery of the national EV charging infrastructure in line with its EV Charging Infrastructure strategy, currently under development." TII will continue to deliver active travel projects, such as improving the safety of National Roads for active travel users and reducing the severance caused by some National Roads in urban areas. TII are currently developing Greenway schemes in rural areas. Section 5.1.3 Active Travel of the NR2040 addresses the NCN and Greenway network "TII will collaborate with other stakeholders to implement the National Cycle Network plan to cater for more active trips and expand the Greenway network nationwide, on behalf of the Department of Transport." No amendment has been made to the strategy in this respect at this time. NR2040 has and will continue to consider technological change as set out in Section 3.9 "TII is committed to the facilitation of Connected Driving on National Roads in collaboration with key stakeholders." As well as within Section 5.1.2 Electric Vehicle Charging "TII will work with the Department of Transport's Zero Emissions Vehicles office to support the delivery of the national EV charging infrastructure in line with its EV Charging Infrastructure strategy, currently under development." |
-
-| Theme | Comment | TII Response |
-| --- | --- | --- |
 | Other |  | No amendment has been made to the strategy in this respect at this time. |
 | Consider whether and how the interface of the national road network with relevant regional and local roads could be better be addressed at a strategic level to 2040 to help achieve the vision and objectives of TII for the national road network. | TII is cognisant that the National Road Network is not considered in isolation to local and regional solutions. TII supports holistic regional transport solutions and will continue to work in partnership with local authorities and the NTA to develop improvements at a local and regional level. |
 |  | No amendment has been made to the strategy in this respect at this time. |
@@ -1159,6 +1115,8 @@ Table A.4 presents key stakeholder comments, grouped by the key themes identifie
 |  | NR2040 also considers Technological Change in Section 3.9 |
 |  | "TII is committed to the facilitation of Connected Driving on National Roads in collaboration with key stakeholders." |
 |  | As part of NR2040, the development of autonomous vehicles will be monitored on a regular basis. The potential implications of autonomous freight movements will be considered in terms of possible interventions required on the National Road network. |
+
+<sup>34</sup> Government of Ireland, National Investment Framework for Transport in Ireland (2021)
 
 ![](assets/p084-f01.webp)
 
@@ -1211,7 +1169,7 @@ Tll will contribute to integrated mobility by investing in measures such as Park
 
 TII will ensure that the potential for induced travel demand will be estimated for all major projects such that the need for any future investments in the road network will align with decarbonisation objectives.
 
-##### **Project showcase - Park and Share Facility (M1)**
+##### Project showcase - Park and Share Facility (M1)
 
 Tll and Louth County Council opened, in October 2021, Ireland's first purpose-built Park and Share Facility on the Motorway Network, off junction 16 (formally the N52 Junction).
 
@@ -1223,7 +1181,7 @@ The project incorporates: Wiring for Electric Vehicles (EV); Flood Lighting CCTV
 
 ![](assets/p037-f01.webp)
 
-##### **5.1.2 Electric** **Vehicle** **Charging**
+#### 5.1.2 Electric Vehicle Charging
 
 The National Development Plan (2021-2030) Strategic Investment Priority for Transport includes the target of nearly one million electric vehicles on the road by 2030 with additional charging infrastructure to cater for growth. The Climate Action Plan requires a significant increase in the proportion of Electric Vehicles (EVs) in the car fleet to transition away from internal combustion engines. It is also likely that the sale of new vehicles with internal combustion engines will be banned during the 2030s, with the European Parliament having voted to mandate that all new car and van sales should be zero emissions from 2035. To achieve the required uptake, barriers must be addressed, particularly in the areas of range anxiety and the widespread availability of charging infrastructure.
 
@@ -1231,11 +1189,11 @@ TII will work with the Department of Transport's Zero Emissions Vehicles office 
 
 ![](assets/p037-f02.webp)
 
-##### **5.1.3 Active** **Travel**
+#### 5.1.3 Active Travel
 
 TII is committed to delivering improved active travel provision in all its projects, such as improving the safety of the National Roads network for active travel users and reducing the severance caused by some National Roads in urban areas. TII will collaborate with stakeholders to progress the National Cycle Network plan to cater for more active trips and expand the Greenway network nationwide, on behalf of the Department of Transport. Provision of safe, high quality active travel infrastructure will encourage modal shift and may result in reductions in carbon emissions.
 
-##### **Project** **showcase** **–** **TII** **Road** **Emissions** **Model**
+##### Project showcase – TII Road Emissions Model
 
 TII has developed and maintains a Road Emissions Model (REM) and can quantify and visualise the greenhouse gas emissions (CO2 and CO2e) of the National Roads network's vehicle users in the existing situation and the future.
 
@@ -1271,7 +1229,7 @@ Tll analysis indicated speeding in this area was cause for concern and safety ri
 
 ![](assets/p038-f02.webp)
 
-##### 5.2.2 Asset Management & Network Operations
+#### 5.2.2 Asset Management & Network Operations
 
 A key priority for TII is to maintain the existing National Roads network to a robust and safe standard. Essential maintenance at the optimal time will reduce safety risks and the overall cost. A significant percentage of National Roads annual expenditure will relate to the maintenance, protection, and renewal of existing national roads.
 
@@ -1279,9 +1237,9 @@ Strategies to prioritise protection and renewal were successfully implemented fo
 
 TII is investing in increased development and deployment of smart infrastructure, to improve road capacity, safety, efficiency, and performance. Emerging and mature technologies include C-ITS, variable speed limits, connected maintenance sensors, and weigh-in-motion technology. Integration of transport and smart infrastructure will also require telecommunication improvements to gain benefits from digitalisation and support decarbonisation.
 
-##### **Project** **showcase-** **Dynamic** **Traffic** **Management** **Enhancing** **Motorway** **Operation** **Services**
+##### Project showcase- Dynamic Traffic Management Enhancing Motorway Operation Services
 
-##### **Project** **showcase-** **C-ITS** **Cooperative** **Intelligent** **Transport** **Systems** **pilot**
+##### Project showcase- C-ITS Cooperative Intelligent Transport Systems pilot
 
 ![](assets/p039-f01.webp)
 
@@ -1307,7 +1265,7 @@ A national Cooperative Intelligent Transportation System (C-ITS) pilot project, 
 
 ![](assets/p040-f01.webp)
 
-##### **5.2.3 Resilience** **&** **Climate** **Adaptation**
+#### 5.2.3 Resilience & Climate Adaptation
 
 There is a need to ensure the road network is resilient to the effects of climate change, identified as a strategic issue for the National Road network and therefore a new portfolio theme in TII's scope of work.
 
@@ -1315,7 +1273,7 @@ TII is updating its 'Strategy for Adapting to Climate Change on Ireland's Light 
 
 TII is continually maintaining and renewing road pavements and road assets such as signage, crash barriers and noise barriers. Adaptation to climate change is included in drainage designs by strengthening bridges and raising of roads, allowing for future increases in rainfall intensities and volumes, preventing roads becoming impassable after heavy rainfall.
 
-##### **National** **Roads** **Operational** **Continuity** **during** **Storm** **Emma** **(2018)**
+##### National Roads Operational Continuity during Storm Emma (2018)
 
 ![National Motorway covered in snow](assets/p040-f02.webp)
 
@@ -1341,7 +1299,7 @@ The National Roads network should also be fit for the transport of heavy vehicle
 
 ![](assets/p041-f02.webp)
 
-##### 5.3.1 Movement of People
+#### 5.3.1 Movement of People
 
 The National Roads network should cater for the needs of all road users, including cyclists and pedestrians. Where sections of the network present a hostile or dangerous environment for cyclists and pedestrians, TII will work to provide segregated active travel facilities adjacent to National Roads. TII will identify and address severance associated with busy urban National Roads through provision of safe crossing infrastructure for cyclists and pedestrians.
 
@@ -1359,7 +1317,7 @@ The project was progressed in five sections and fully open to the public in 2022
 
 ![](assets/p042-f01.webp)
 
-##### **5.3.2 Movement** **of** **Goods**
+#### 5.3.2 Movement of Goods
 
 The National Roads network plays an important role in the carriage of goods and services in urban areas, in particular to and from airports and ports. The Department of Transport is currently developing its ten-year strategy for the haulage sector; TII will implement actions arising for the National Roads network.
 
@@ -1369,7 +1327,7 @@ Iarnród Éireann has identified potential routes suitable to rail, within an in
 
 ![](assets/p042-f02.webp)
 
-##### **Project** **showcase-** **Dublin** **Tunnel**
+##### Project showcase- Dublin Tunnel
 
 M50, M1 and Dublin Tunnel represent the most important elements of the national network for the domestic movement of goods.
 
@@ -1381,11 +1339,11 @@ Dublin Tunnel also benefits the city of Dublin and its residents, workers and vi
 
 ![](assets/p042-f03.webp)
 
-##### **5.3.3 Demand** **and** **Traffic** **Management**
+#### 5.3.3 Demand and Traffic Management
 
 TII will support travel demand management measures for National Roads in the five cities (Dublin, Cork, Galway, Limerick, and Waterford) and implement other government policy on demand management on national roads. TII will expand traffic management measures in congested sections of national roads to ensure optimal vehicle flow to minimise carbon emissions, particularly from freight.
 
-##### **Project showcase- M50 Demand Management Study (DMS)**
+##### Project showcase- M50 Demand Management Study (DMS)
 
 ![](assets/p043-f01.webp)
 
@@ -1407,31 +1365,31 @@ The enhanced regional and rural connectivity investment priority encapsulates th
 
 ![](assets/p043-f03.webp)
 
-#### **5.4.1 National Primary Network**
+#### 5.4.1 National Primary Network
 
-The NPF, under NSO2, highlights the need to improve accessibility to the South, North-West and North-East20; and identifies sections of the National Roads network that are prioritised for improvement.
+The NPF, under NSO2, highlights the need to improve accessibility to the South, North-West and North-East<sup>20</sup>; and identifies sections of the National Roads network that are prioritised for improvement.
 
-#### 5.4.1.1 Inter Urban Connectivity
+##### 5.4.1.1 Inter Urban Connectivity
 
 The NPF, under NSO-2, aims to reduce journey times between the five cities (Dublin, Cork, Galway, Limerick, and Waterford) and five centres of scale, Sligo, Letterkenny, Dundalk, Drogheda and Athlone. The NPF set a target for an average inter-urban speed of 90kph. Most of the inter-urban road travel on the existing motorway and dual carriageway network currently achieves or exceeds this target. On the existing motorway and dual carriageway network, the focus of investment will be on protection, renewal along with the provision of enhanced facilities for public transport on the approaches to cities.
 
-Tll analysis, using its National Transport Model21, has identified National Roads corridors where this target is not currently achieved and where additional interventions would support the achievement of an average inter-urban speed of approximately 90 kph, between the five cities and five centres of scale. These corridors are mainly National Primary roads as shown in Figure 5.3.
+Tll analysis, using its National Transport Model<sup>21</sup>, has identified National Roads corridors where this target is not currently achieved and where additional interventions would support the achievement of an average inter-urban speed of approximately 90 kph, between the five cities and five centres of scale. These corridors are mainly National Primary roads as shown in Figure 5.3.
 
-20 National Investment Framework for Transport in Ireland (December 2021), p. 38.
+<sup>20 </sup>National Investment Framework for Transport in Ireland (December 2021), p. 38.
 
-21 https://www.tii.ie/tii-library/strategic-planning/
+<sup>21 </sup>https://www.tii.ie/tii-library/strategic-planning/
 
 Targeted interventions along sections of these corridors may include road upgrades, enhancements and/or town bypasses. Any interventions proposed must be developed in accordance with NIFTI's Investment Priorities and its Modal and Intervention Hierarchies.
 
 ![Figure 5.3 Interurban Conectivity](assets/p044-f01.webp)
 
-#### **5.4.1.2 Regional** **Connectivity**
+##### 5.4.1.2 Regional Connectivity
 
 Both the NPF and NIFTI indicate the importance of maintaining and improving accessibility to and between the more peripheral areas of the state, for instance, the South and Northwest. The provision of a safe, efficient and reliable network under this classification is a priority; ensuring that the South, Northwest and Northeast regions as defined by the NPF, have a high degree of accessibility to Dublin and other urban centres.
 
-Any interventions brought forward will be developed in accordance with the NIFTI Investment Priorities and the Modal and Intervention Hierarchies. For example, provision of town bypasses on corridors shown in Figure 5.3, may remove traffic from towns and thus support the Government's 'T*own Centre*  *First'* policy.
+Any interventions brought forward will be developed in accordance with the NIFTI Investment Priorities and the Modal and Intervention Hierarchies. For example, provision of town bypasses on corridors shown in Figure 5.3, may remove traffic from towns and thus support the Government's 'T*own Centre First'* policy.
 
-#### **5.4.1.3 International** **Connectivity**
+##### 5.4.1.3 International Connectivity
 
 The NPF under NSO6 recognises that National Roads are an important element in ensuring high quality international connectivity to ports and airports. High quality international connectivity is particularly important for business and freight travel. Strengthening access routes to Ireland's ports through investment to upgrade and enhance the road and rail transport network to improve journey times remains a government priority in the NDP.
 
@@ -1442,23 +1400,23 @@ Aside from these projects, priority on the corridors shown in Figure 5.4 will be
 ![Figure 5.4 Dominant function of National Primary Roads](assets/p045-f01.webp)
 ![](assets/p046-f01.webp)
 
-#### **5.4.2 National** **Secondary** **Network**
+#### 5.4.2 National Secondary Network
 
 The National Secondary Network must respond to a wide variety of needs, as it performs different functions in different locations. Certain National Secondary Roads provide inter-urban connectivity to the five cities and five regional centres, as shown in Figure 5.5. Other Secondary Roads form key transport links for surrounding areas and have an important function for the community.
 
 Based on detailed analysis, conducted by TII, the National Secondary Road network has been categorised into three functions: Lifeline, Arterial and Collector, to guide investment.
 
-#### **5.4.2.1 Lifeline** **Roads**
+##### 5.4.2.1 Lifeline Roads
 
 Lifeline National Secondary roads carry limited traffic flows but form key transport links for the surrounding communities. They are primarily located in rural settings and in areas of complex topography with very few alternative routes. This type of road serves a lifeline function for its individual transport users. Availability and climate resilience are priorities for lifeline roads.
 
-#### **5.4.2.2 Arterial** **Roads**
+##### 5.4.2.2 Arterial Roads
 
 ![Figure 5.5 Dominant function of National Secondary Roads](assets/p046-f02.webp)
 
 Arterial National Secondary roads cater for high travel demand and are in close proximity to large urban centres. Arterial National Secondary Roads corridors have a similar role to certain National Primary corridors in terms of moving people and freight. Arterial roads are subject to increased demand for movement of people and goods and will likely require interventions.
 
-#### **5.4.2.3 Collector** **Roads**
+##### 5.4.2.3 Collector Roads
 
 Collector National Secondary roads cater for travel needs across much of the state. Collectors have some level of redundancy, meaning closures are only an inconvenience because alternative routes are available. Safety and route consistency is a priority for these roads.
 
@@ -1492,7 +1450,6 @@ Any interventions for National Secondary roads will be selected through applicat
 | LEV | Low-emitting vehicles | UN | United Nations |
 | LGV | Light goods vehicle | VMS | Variable message sign |
 | MaaS | Mobility as a service |  |  |
-|  |  |  |  |
 
 ## Implementation
 
@@ -1525,7 +1482,7 @@ Table 6.1 NR2040 Commitments
 
 ##### Addressing Issues NR2040 Commitments TII will continue to analyse possible growth in travel demand, reflecting Project Ireland 2040 population targets. TII will continue to develop and plan for multiple future demand scenarios that factor in possible behavioural and technological change. TII will ensure that the potential for induced travel demand will be estimated for all major projects. TII will implement government policy on demand management. NIFTI sets out the importance of the provision of alternative transport options, such **Future** as cycle infrastructure and public transport services before demand-side Demographic measures are implemented. TII will ensure that any future implementation **Growth Trends** of demand management proposals on the National Roads network aligns with the National Sustainability Mobility Policy as well as NIFTI Modal and Intervention Hierarchies. TII will explore the potential of road-user charging measures through the Better Road User Charging Evaluation (BRUCE) study
 
-#### **AddressingIssues** **NR2040** **Commitments**
+#### AddressingIssues NR2040 Commitments
 
 To reduce emissions, TII will prioritise traffic management investment in freight corridors and where congestion results in high levels of GHG emissions.
 
@@ -1593,21 +1550,21 @@ The NR2040 implementation structure consists of several portfolios under the fou
 
 The **Decarbonisation** Investment Priority is the National Roads network's greatest challenge. The Investment Priority incorporates Integrated Mobility programme, including major projects such as core bus corridors, bus and passenger facilities, Park & Ride and Park & Share; as well as an Active Travel programme, which includes the National Cycle Network (NCN) and Electric Vehicle Charging infrastructure development.
 
-The **Protection** **and** **Renewal** Investment Priority represents the largest area of expenditure on National Roads. It will continue to deliver Safety and Minor Works portfolios in addition to Network Resilience and Asset Management of infrastructure, including pavements; structures; motorways and tunnels; signs and lines; as well as Network Operations of motorways and tunnel operations; PPP; control centres and ITS; winter operations.
+The **Protection and Renewal** Investment Priority represents the largest area of expenditure on National Roads. It will continue to deliver Safety and Minor Works portfolios in addition to Network Resilience and Asset Management of infrastructure, including pavements; structures; motorways and tunnels; signs and lines; as well as Network Operations of motorways and tunnel operations; PPP; control centres and ITS; winter operations.
 
-**Movement** **of** **People** **and** **Goods** **in** **Urban** **Areas** will include programmes and projects encompassing traffic and demand management measures; technology solutions; and infrastructure interventions in and around cities and towns.
+**Movement of People and Goods in Urban Areas** will include programmes and projects encompassing traffic and demand management measures; technology solutions; and infrastructure interventions in and around cities and towns.
 
-The **Enhanced** **Regional** **and** **Rural** **Connectivity** Investment Priority focuses on enhancing Interurban Connectivity, Regional Connectivity and International Connectivity. Within this portfolio, there are sub-portfolios for National Primary and National Secondary Roads.
+The **Enhanced Regional and Rural Connectivity** Investment Priority focuses on enhancing Interurban Connectivity, Regional Connectivity and International Connectivity. Within this portfolio, there are sub-portfolios for National Primary and National Secondary Roads.
 
 Finally, TII recognises necessary supporting activities for investment that will address the changes to processes, technologies, and organisational needs. It will respond to NIFTI's request for long term planning and evolution of practices in the care and development of road infrastructure.
 
 These include, for example:
 
-- »**Customer** **engagement** **and** **understanding** developing and delivering practices and processes to improve TII's engagement with, and understanding of, all road customers;
-- »**Sustainability** **implementation** **plan** integrating sustainable practices and processes into every aspect of National Roads development and management, and ensuring sustainability is the bedrock of all decision-making, as articulated in *TII's Sustainability Implementation Plan*. The implementation plan requires new ways of thinking; reviewing all corporate policies, standards and specifications; engaging with the wider supply chain and construction industry; and extensive collaboration;
-- »**Innovation** **and** **continuous** **improvement** TII 's track record is one of continuous improvement, for example effective implementation of the motorways programme and innovation; early adopters of free flow tolling – M50 and interoperable tolling. TII's continuous improvement must be maintained in the new policy context of decarbonisation, multi-modality and technological change;
+- »**Customer engagement and understanding** developing and delivering practices and processes to improve TII's engagement with, and understanding of, all road customers;
+- »**Sustainability implementation plan** integrating sustainable practices and processes into every aspect of National Roads development and management, and ensuring sustainability is the bedrock of all decision-making, as articulated in *TII's Sustainability Implementation Plan*. The implementation plan requires new ways of thinking; reviewing all corporate policies, standards and specifications; engaging with the wider supply chain and construction industry; and extensive collaboration;
+- »**Innovation and continuous improvement** TII 's track record is one of continuous improvement, for example effective implementation of the motorways programme and innovation; early adopters of free flow tolling – M50 and interoperable tolling. TII's continuous improvement must be maintained in the new policy context of decarbonisation, multi-modality and technological change;
 - »**Digitalisation** including embedding a 'digital-by-design' philosophy, creating a digital twin of National Roads assets, C-ITS integration, and delivery of digital platforms. Digitalisation will improve NR2040's communication and interaction with stakeholders. It will involve changes to skills, resources, organisations and activities;
-- »**Monitoring** **and** **evaluation** of investment programmes and projects is a key requirement of the Public Spending Code for capital and operating expenditure. NR2040 and its supporting environmental assessments provides the framework for monitoring and evaluation activity;
+- »**Monitoring and evaluation** of investment programmes and projects is a key requirement of the Public Spending Code for capital and operating expenditure. NR2040 and its supporting environmental assessments provides the framework for monitoring and evaluation activity;
 
 ![](assets/p052-f01.webp)
 
@@ -1700,9 +1657,9 @@ The success of both 'Movement of People and Goods in Urban Areas' and 'Decarboni
 
 Monitoring of NR2040 will be led by TII and undertaken through three different aspects:
 
-- »**Project-level** **assessments** **and** **appraisals** through existing method of monitoring carried out by TII where the development, and appraisal process aligns with the TII PAG, DoT CAF, and DoT NIFTI investment priorities and hierarchies. Project-level assessments should highlight existing issues and those that may arise in the future as well as their underlying causes. This may include existing or potential future problems regarding safety, travel time, travel time reliability, accessibility and social inclusion, severance, connectivity, employment, and socio-economic factors. This will ensure that programmes and projects entering the implementation portfolios are aligned with NR2040. TII in its role of approving authority must ensure compliance with the PSC's requirements on monitoring during delivery and evaluation post-delivery.
-- »**Annual** **National** **Roads** **Indicators** **reports** Yearly key performance indicators and updates on the use of the National Roads network will be compiled and reported. Indicators include information on the road network, economy, road condition, safety, accessibility, and the environment.
-- »**Environmental** **monitoring** **of** **the** **Strategy** The SEA Directive requires the monitoring of the likely significant environmental effects of the implementation of plans or programmes. The SEA Monitoring programme developed for NR2040 is presented in the SEA Statement. The monitoring programme identifies targets and indicators, the source of information (including the lead agency or any stakeholders involved in data collection. The frequency of monitoring is also identified.
+- »**Project-level assessments and appraisals** through existing method of monitoring carried out by TII where the development, and appraisal process aligns with the TII PAG, DoT CAF, and DoT NIFTI investment priorities and hierarchies. Project-level assessments should highlight existing issues and those that may arise in the future as well as their underlying causes. This may include existing or potential future problems regarding safety, travel time, travel time reliability, accessibility and social inclusion, severance, connectivity, employment, and socio-economic factors. This will ensure that programmes and projects entering the implementation portfolios are aligned with NR2040. TII in its role of approving authority must ensure compliance with the PSC's requirements on monitoring during delivery and evaluation post-delivery.
+- »**Annual National Roads Indicators reports** Yearly key performance indicators and updates on the use of the National Roads network will be compiled and reported. Indicators include information on the road network, economy, road condition, safety, accessibility, and the environment.
+- »**Environmental monitoring of the Strategy** The SEA Directive requires the monitoring of the likely significant environmental effects of the implementation of plans or programmes. The SEA Monitoring programme developed for NR2040 is presented in the SEA Statement. The monitoring programme identifies targets and indicators, the source of information (including the lead agency or any stakeholders involved in data collection. The frequency of monitoring is also identified.
 
 ![](assets/p055-f01.webp)
 ![](assets/p056-f01.webp)

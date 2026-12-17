@@ -3,9 +3,9 @@
 ![](assets/p006-f01.webp)
 ![](assets/p006-f02.webp)
 
-## **New Route 866**
+## New Route 866
 
-## **Enhanced Route 862**
+## Enhanced Route 862
 
 **Longford** — **Cavan** Increased frequency
 
@@ -13,9 +13,9 @@ Cavan — Carrigallen — Longford
 
 ## What has recently been delivered?
 
-## **Enhanced Bus Éireann Routes**
+## Enhanced Bus Éireann Routes
 
-## **New TFI Local Link Routes**
+## New TFI Local Link Routes
 
 Route 178: Cootehill - Kells (2025) Route 172: Cootehill - Virginia (2025)
 
@@ -25,7 +25,7 @@ Route 186: Cavan - Kells (2024)
 
 Route 171: Cavan - Carrickmacross (2023)
 
-## **Enhanced TFI Local Link Routes**
+## Enhanced TFI Local Link Routes
 
 Route 564: Swanlinbar - Carrick-on-Shannon (2025)
 

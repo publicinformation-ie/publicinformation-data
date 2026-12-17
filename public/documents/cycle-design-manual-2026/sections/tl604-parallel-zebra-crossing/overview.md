@@ -13,11 +13,11 @@
 - Recommend that crossing is placed on a raised table.
 - Where an adjoining cycle facility is present (as shown) use continuous footpath on main road and cyclists yield to pedestrians at the crossover.
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
-### **KEY FEATURES**
+### KEY FEATURES
 
-### **KEY DIMENSIONS**
+### KEY DIMENSIONS
 
 - **a** 2m typically (refer to width calculator)
 - **b** 1m 2m

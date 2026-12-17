@@ -6,7 +6,7 @@ can fully participate in public and community life, while inclusion means that e
 
 The NPF also acknowledges that 'liveability' or quality of life is key to attracting people to live within compact cities, towns and villages.
 
-In this regard 'place-making' is central to the implementation of both the TCF policy and the Government's new housing action plan Delivering Homes, Building Communities, 2025. For places to be successful, they need to be well connected, ensuring all users can move about with ease by incorporating the principles of Universal Design22 and providing attractive spaces in which people can meet, shop, work and exercise.
+In this regard 'place-making' is central to the implementation of both the TCF policy and the Government's new housing action plan Delivering Homes, Building Communities, 2025. For places to be successful, they need to be well connected, ensuring all users can move about with ease by incorporating the principles of Universal Design<sup>22</sup> and providing attractive spaces in which people can meet, shop, work and exercise.
 
 Universal Design is the design and composition of an environment so that it can be accessed, understood and used to the greatest extent possible by all people, regardless of their age, size or disability. This includes public places in the built environment such as buildings, streets or spaces that the public have access to; products and services provided in those places; and systems that are available including information and communications technology (ICT). The Centre for Excellence in Universal Design is a state funded centre dedicated to promoting Universal Design with a wide range of design guidance information available on their website.
 

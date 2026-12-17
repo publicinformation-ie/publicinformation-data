@@ -2,13 +2,13 @@
 
 ![](assets/p001-f01.webp)
 
-## **Climate Action Plan**
+## Climate Action Plan
 
 Progress Report
 
 ![](assets/p001-f02.webp)
 
-## **Table of Contents**
+## Table of Contents
 
 | 1 | Exe | ecutive Summary | 3 |
 | --- | --- | --- | --- |
@@ -21,5 +21,5 @@ Progress Report
 | 3 | Tra | ansport | 13 |
 | 4 | Ele | ectricity | 16 |
 | 5 | Bui | ildings | 19 |
-| 6 | Lan | Land Use, Land Use Change and Forestry23 | | |
+| 6 | Lan | Land Use, Land Use Change and Forestry23 | |
 | 7 | Ind | dustry | 26 |

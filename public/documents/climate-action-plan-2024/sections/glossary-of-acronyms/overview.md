@@ -43,7 +43,6 @@
 | --- | --- |
 | COP27 | 27th Conference of the Parties |
 | COP28 COVID-19 | 28th Conference of the Parties SARS-CoV-2 / Coronavirus Disease 2019 |
-|  |  |
 | CPR | Construction Products Regulation |
 | CRMA | Critical Raw Materials Act |
 | CRU | Commission for the Regulation of Utilities |
@@ -75,7 +74,6 @@
 | EMAS | Eco Management and Audit Scheme |
 | EMRA | Eastern and Midland Regional Assembly |
 | ENGO | Environmental Non-Governmental Organisation |
-|  |  |
 | EPA | Environmental Protection Agency |
 
 | EPBD | Energy Performance of Buildings Directive |
@@ -117,7 +115,6 @@
 | HLPF | UN High-Level Political Forum on Sustainable Development |
 | HSE | Health Service Executive |
 | ICJ | International Court of Justice |
-|  |  |
 
 | ICNF | Infrastructure, Climate and Nature Fund |
 | --- | --- |
@@ -158,7 +155,6 @@
 | MARA | Marine Area Regulatory Authority |
 | MaREI | Research Centre for Energy, Climate, and Marine Research and Innovation |
 | MATS | Metropolitan Area Transport Strategies |
-|  |  |
 
 | MDBs | Multilateral Development Banks |
 | --- | --- |
@@ -200,47 +196,9 @@
 | NRRP | National Recovery and Resilience Plan |
 | NSAI | National Standards Authority of Ireland |
 | NTA | National Transport Authority |
-|  |  |
 
 | NWRA Northern & Western Regional Assembly NYAC National Youth Assembly on Climate NZEB Nearly Zero Energy Building OECD Organisation for Economic Cooperation and Development OPW Office of Public Works ORE Offshore Renewable Energy ORESS Offshore Renewable Electricity Support Scheme OSPAR Oslo and Paris Convention for the Protection of the Marine Environment of the North-East Atlantic PET Polyethylene Terephthalate PPTs Personal Powered Transporters PV Photovoltaic PSO Public Service Obligation QQI Quality and Qualifications Ireland R&I Research and Innovation RD&I Research, Development and Innovation REAP Resource Efficiency Action Plan RED Renewable Energy Directive RES-H Target for Renewable Heat RESS Renewable Electricity Support Scheme RHO Renewable Heat Obligation RHS Road Haulage Strategy RSA Road Safety Authority RTFO Renewable Transport Fuel Obligation SAC Special Areas of Conservation SCSGs Sustainable and Compact Settlement Guidelines SDGs Sustainable and Compact Settlement Guidelines SEA Strategic Environmental Assessment SEAI Sustainable Energy Authority of Ireland SEC Sectoral Emissions Ceiling SET Strategic Energy Technology SFI Science Foundation Ireland SFM Sustainable Forest Management SIDS Small Island Developing States SME Small and Medium-Sized Enterprise SMP Sustainable Mobility Policy SOLAS An tSeirbhís Oideachais Leanúnaigh agus Scileanna | NTMA | National Treasury Management Agency |
 | --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 
 |  |  |
 | --- | --- |
@@ -275,4 +233,3 @@
 | WMO | World Meteorological Organisation |
 | ZEB | Zero Emission Building |
 | ZEVI | Zero Emission Vehicles Ireland |
-|  |  |

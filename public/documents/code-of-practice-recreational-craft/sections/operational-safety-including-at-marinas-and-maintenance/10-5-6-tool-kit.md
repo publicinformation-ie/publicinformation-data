@@ -13,7 +13,7 @@ Failure of electrical components can result in a number of scenarios ranging fro
 - Pliers and vise grips.
 - Can of WD40 release oil, if relevant.
 
-## **The following recommendations for** **owners of pleasure craft should be** **noted:**
+## The following recommendations for owners of pleasure craft should be noted:
 
 ![](assets/p163-f02.webp)
 
@@ -39,7 +39,7 @@ Failure of electrical components can result in a number of scenarios ranging fro
 - 7. Sufficient spares should be carried onboard to enable repair of a vessel's essential systems in the event of failure.
 - 8. Any failure of critical systems should be investigated immediately to determine the cause, and any repairs should be carried out by a qualified individual.
 
-## **Additional reference material:**
+## Additional reference material:
 
 It is essential that all installation and any planned maintenance or repair work is undertaken by a qualified technician to an approved standard - (ISO 10239:2014 Small Craft – Liquefied Petroleum Gas (LPG) Systems), and in accordance with the manufacturer's instructions.
 

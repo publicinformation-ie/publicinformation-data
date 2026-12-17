@@ -1,6 +1,6 @@
 # Cathaoirleach’s Message
 
-## **Cathaoirleach's Message**
+## Cathaoirleach's Message
 
 It gives me great pleasure to introduce the first Regional Spatial and Economic Strategy for the Eastern and Midland Region, which has been made by the Regional Assembly. It marks the result of extensive consultation and work across the region and it demonstrates the importance and effectiveness of regional government.
 

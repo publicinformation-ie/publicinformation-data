@@ -12,6 +12,6 @@ After boarding a liferaft it is still possible to succumb to hypothermia. Indivi
 
 Survival at sea even for relatively short periods of time is dependent on suitable equipment, adequate preparation and knowledge of survival techniques.
 
-A number of recognised course providers offer a **one day Basic Sea**  **Survival Course** (see Appendix 9 for details of course providers) covering both the theoretical and practical aspects of sea survival techniques.
+A number of recognised course providers offer a **one day Basic Sea Survival Course** (see Appendix 9 for details of course providers) covering both the theoretical and practical aspects of sea survival techniques.
 
 ## **11.6.1.1** Cold Water Shock

@@ -2,7 +2,7 @@
 
 This *National Campaign of Communication and Engagement on Climate Action* will be delivered through two distinct but mutually reinforcing channels: 1) communications, which will be hardwired to 2) engagement channels, and it will be supported by clear governance structures, and a monitoring and evaluation framework. Communications and engagement are inter-related and will need to progress in lock step. Communications will help drive engagement, while engagement will inform communications.
 
-### 9.2.1 Pillar 1 - Communications
+## 9.2.1 Pillar 1 - Communications
 
 A cohesive and accessible communications campaign will facilitate a well-informed public national and local discourse that clearly identifies challenges and opportunities. It will assist the Government to build support for climate action and will demonstrate Government leadership. It will be an opportunity to promote available supports, particularly for those most vulnerable to the low carbon transition. It will also be an opportunity to communicate the wider benefits of climate action such as health, cost of living, and green jobs.
 
@@ -22,11 +22,11 @@ A cohesive and accessible communications campaign will facilitate a well-informe
 - ` The engagement campaign, set out below, will include opportunities to hear from people, building Government's understanding of key audiences, and utilising what people say and feel in future communications. It will allow Government to identify the best platforms, messengers and framing to use to deliver messages;
 - ` Outputs, results, and impacts will be measured and monitored against defined goals.
 
-### 9.2.2 Pillar 2 - Engagement
+## 9.2.2 Pillar 2 - Engagement
 
 Pillar 1 will be intrinsically linked to Pillar 2, Engagement. Ongoing communications will be informed by engagement activities, and delivered in a phased based approach.
 
-### *9.2.2.1 Phased approach to a National Programme of Engagement on Climate* *Action*
+### *9.2.2.1 Phased approach to a National Programme of Engagement on Climate Action*
 
 This will be comprised of three phases as set out in Figure 9.1.
 
@@ -90,7 +90,7 @@ The EPA hosts a series of annual engagement events, including its annual climate
 
 Drawing on a strong evidence base and best practice across Europe, the engagement campaign will enable peer-to-peer conversations about climate change – its causes, impacts and solutions – in workplaces and communities. It will support employers, membership associations and community organisations to tailor their own local communications around the needs and identity of their constituencies, and then build engagement within their own networks.
 
-### 9.2.3 Education for Sustainable Development and Climate Literacy
+## 9.2.3 Education for Sustainable Development and Climate Literacy
 
 The Second National Strategy on Education for Sustainable Development: ESD to 2030 provides a framework to steer and support the contribution that the education sector is making towards a sustainable future by 2030. Through a lifelong learning and whole of institution approach, the strategy seeks to place sustainability and inclusion at the heart of education, across teaching and learning, research, operational environments and engagement with local communities.
 
@@ -100,7 +100,7 @@ The annual National Forum on Education for Sustainable Development will engage s
 
 In 2024, work will continue with organisations delivering informal and nonformal education such as An Taisce Green Schools, GAA Green Clubs, ECO UNESCO Young Environmentalist and others which promote climate literacy by providing opportunities for young people across Ireland to take climate action and learn by doing.
 
-### 9.2.4 Supporting Structures
+## 9.2.4 Supporting Structures
 
 ### *9.2.4.1 Governance*
 

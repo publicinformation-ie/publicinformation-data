@@ -1,6 +1,6 @@
 # Conclusion
 
-## **9** **Conclusion**
+## 9 Conclusion
 
 Scheduled CAP24 actions, and delayed high impact CAP23 actions, must be urgently delivered to bridge gaps towards our national, EU and international targets. This is critical to reap the economic advantages of the transition, avoid potentially significant compliance costs and ensure that Ireland plays its full part in global efforts to protect from the further devastating impact that climate change is having worldwide.
 
@@ -12,7 +12,7 @@ The EPA Ireland's Climate Change Assessment (ICCA) released earlier this year, d
 
 Yet, the European Environment Agency reports that for 2022 Ireland ranked the highest in the EU when all GHGs are considered on a per capita basis, having recently overtaken Luxembourg. This highlights the immense transformation needed across Irish systems to lessen our disproportionate impact on the world's climate.
 
-### *What you can do* *for climate action* *with support from Government*
+### *What you can do for climate action with support from Government*
 
 Individuals and communities are at the heart of the green transition and the impact of climate change will be felt at every level. CAP24 aims to further empower individuals and communities so that positive choices can be made for the future that will bring long-term benefits across Ireland.
 
@@ -29,7 +29,7 @@ To keep up to date with the Government's Climate Action Initiatives, subscribe t
 
 The EPA projections released in May 2024 have also warned that Ireland is not on track to meet national or EU emissions reduction obligations despite the inclusion of most CAP24 measures.
 
-The EPA acknowledge that although *"a legal basis for deep, rapid and sustained national emissions*  *cuts now exists**…**current policy and action remain insufficient to meet these aims**" (p3)*. The pathways forward are reported as clearer for energy, transport and buildings, than for agriculture and land use. This must be rectified to achieve the deep and sustained mitigation required.
+The EPA acknowledge that although *"a legal basis for deep, rapid and sustained national emissions cuts now exists…current policy and action remain insufficient to meet these aims" (p3)*. The pathways forward are reported as clearer for energy, transport and buildings, than for agriculture and land use. This must be rectified to achieve the deep and sustained mitigation required.
 
 The outcomes of the Climate in the Irish Mind study detailed throughout this Progress Report illustrate that people are concerned about climate change and strongly support climate action. A majority believe that it will make our country more economically resilient and create jobs (56%) and that climate action will improve our quality of life (74%). The survey also found that nearly 80% of Irish people support climate change policies and believe that it should be a high priority for Government to act on it.
 

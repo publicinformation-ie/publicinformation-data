@@ -1,6 +1,6 @@
 # Safety Recommendations
 
-## **4.2 Safety Recommendations** **If you are dinghy sailing, you should** **adhere to the following practices.**
+## 4.2 Safety Recommendations If you are dinghy sailing, you should adhere to the following practices.
 
 - 1. Always wear a suitable PFD/ lifejacket when sailing. Buoyancy provided by a wet suit or dry suit is not sufficient (see Part A of this Code for statutory requirements).
 - 2. Wear suitable clothes, wetsuits or drysuits, particularly if there is potential to capsize.

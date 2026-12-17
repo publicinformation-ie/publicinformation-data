@@ -2,7 +2,7 @@
 
 ![](assets/p237-f01.webp)
 
-## **TL401 One-way Cycle Track Crossing Side Road with Priority - Full Set Back**
+## TL401 One-way Cycle Track Crossing Side Road with Priority - Full Set Back
 
 ## Perspective view of set back side road crossing
 

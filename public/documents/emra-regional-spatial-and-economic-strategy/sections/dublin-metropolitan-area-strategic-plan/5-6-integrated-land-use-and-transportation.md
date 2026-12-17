@@ -4,9 +4,9 @@ The principles underpinning the development of the MASP include the effective in
 
 To the extent practicable, development within the metropolitan area should be carried out sequentially, whereby lands which are, or will be, most accessible by walking, cycling and public transport – including infill and brownfield sites – are prioritised. The transport capacity of the strategic national road network should also be maintained and protected and larger scale, trip intensive developments, such as high employment density offices and retail, should primarily be focused in locations which are well served by existing or proposed high capacity public transport corridors.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **MASP Sustainable Transport**
+## MASP Sustainable Transport
 
 RPO 5.2: Support the delivery of key sustainable transport projects including Metrolink, DART and LUAS expansion programmes, BusConnects and the Greater Dublin Metropolitan Cycle Network and ensure that future development maximises the efficiency and protects the strategic capacity of the metropolitan area transport network, existing and planned.
 
@@ -16,9 +16,9 @@ RPO 5.3: Future development in the Dublin Metropolitan Area shall be planned and
 
 Key transport infrastructure investments in the metropolitan area as set out in national policy include;
 
-## **New and Enhanced Park and Ride**
+## New and Enhanced Park and Ride
 
-## **Dublin -Belfast Economic Corridor**
+## Dublin -Belfast Economic Corridor
 
 New Park and Ride locations at Swords, Finglas, Dunboyne, Liffey Valley, Naas Road, Carrickmines, Woodbrook, Greystones
 
@@ -48,9 +48,9 @@ Within the Dublin Metropolitan Area, investment in bus based public transport wi
 - N3 Clonee to M50
 - M50 Dublin Port South Access
 
-## **Walking and Cycling**
+## Walking and Cycling
 
-## **Metropolitan Greenway Network**
+## Metropolitan Greenway Network
 
 Facilitating modal shift to more sustainable transport options, including walking and cycling is a key element in promoting better traffic management and climate change strategies in the metropolitan area. The NTA Greater Dublin Area Cycle Network Plan sets out a strategy to enhance the urban network and develop the primary urban cycle arteries, which include the Royal Canal and Grand Canal ring and the Rivers Liffey, Tolka and Dodder, see Figure 5.3 (Primary urban cycle network shown in red).
 

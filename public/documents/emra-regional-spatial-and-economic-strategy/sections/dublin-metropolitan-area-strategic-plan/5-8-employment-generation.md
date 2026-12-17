@@ -36,8 +36,8 @@ See Section 6.3 (Chapter 6 Economy and Employment) for full list of Guiding Prin
 | Metrolink / LUAS Green line Corridor | South County Dublin (Cherrywood, Ballyogan and Sandyford) | Mixed-use districts with significant retail and people intensive employment to complement city centre and docklands |
 | Swords and Dublin Airport/South Fingal | Future employment locations and airport related and commercial facilities in Swords and Dublin Airport/South Fingal |
 
-## **REGIONAL POLICY OBJECTIVE:**
+## REGIONAL POLICY OBJECTIVE:
 
-## **MASP Employment lands**
+## MASP Employment lands
 
 RPO 5.6: The development of future employment lands in the Dublin Metropolitan Area shall follow a sequentia approach, with a focus on the re-intensification of employment lands within the M50 and at selected strategic development areas and provision of appropriate employment densities in tandem with the provision of high quality public transport corridors.

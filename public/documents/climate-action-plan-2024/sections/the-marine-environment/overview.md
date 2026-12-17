@@ -12,7 +12,7 @@
 ### Current and Future Action
 
 - ` We will support a State-led development management regime by adopting a statutory Marine Planning Policy Statement (MPPS), developing marine planning guidelines, and mapping all Irish offshore waters through the INFOMAR Programme
-- ` We will design and initiate the national process for achieving 30% MPA coverage by 2030 and adopt a statutory Ocean Environment Policy Statement to support decision-making and identify priorities for the designation of MPAs, including blue carbon. We will also designate further marine Special Areas of Conservation (SACs) and Special Protection Areas (SPAs). This includes the recently identified candidate North-West Irish Sea SPA which covers 2,334 kms2 of important marine waters
+- ` We will design and initiate the national process for achieving 30% MPA coverage by 2030 and adopt a statutory Ocean Environment Policy Statement to support decision-making and identify priorities for the designation of MPAs, including blue carbon. We will also designate further marine Special Areas of Conservation (SACs) and Special Protection Areas (SPAs). This includes the recently identified candidate North-West Irish Sea SPA which covers 2,334 kms<sup>2</sup> of important marine waters
 - ` We will continue to support transitional measures in the seafood sector and share our experiences and challenges with colleagues in Europe to help shape the policy that will apply for both fisheries and aquaculture into the future
 
 ### Expected Outcomes

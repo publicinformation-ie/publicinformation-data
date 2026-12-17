@@ -2,7 +2,7 @@
 
 ![](assets/p158-f01.webp)
 
-## **Introduction**
+## Introduction
 
 The estimates for the capital costs of the interventions included in this Report of the Review were developed in the first half of 2022 using prices from 2021. In March 2022, interest rates in Ireland were 0.25%, Consumer Price Index (CPI) inflation was 6.7%, and Tender Price Index inflation estimate published by the Society of Chartered Surveyor Ireland (SCIS) was 7%. At the same time, in the United Kingdom (UK) interest rates were 0.75%, CPI was 1%, and construction inflation (across all forms of construction) was estimated to be 1.9%.
 
@@ -14,21 +14,21 @@ Since the capital costs for these interventions were estimated, there were signi
 
 The sources used to inform this analysis are provided at the end of this note.
 
-## **Background**
+## Background
 
 The capital costs for the interventions outlined in the Review are estimated to be in the order of €32bn/£27bn in 2021 prices. This includes an allowance of 56% for optimism bias, which reflects UK guidance on the presentation of capital cost estimates for early stage schemes. Further details about how these costs were estimated are provided in Chapter 5 of this Report ("Benefits and Costs"), as well as in the accompanying Technical Note "Work Package 3: Appraisal and Definition".
 
-## **Revisions**
+## Revisions
 
 The Review's technical adviser team has reviewed seven published indicators from the UK and Ireland, which are summarised **Table D.1.**
 
-If these inflation indicators were applied to the cost estimates for the interventions presented in this Report, then the estimated total capital costs of all interventions would rise from circa **€32bn/£27bn** in 2021 prices to **€35bn/£29bn** **–** **€37bn/£31bn** in 2023 prices (reflecting the range of the lowest and highest estimates considered).
+If these inflation indicators were applied to the cost estimates for the interventions presented in this Report, then the estimated total capital costs of all interventions would rise from circa **€32bn/£27bn** in 2021 prices to **€35bn/£29bn – €37bn/£31bn** in 2023 prices (reflecting the range of the lowest and highest estimates considered).
 
 ![](assets/p159-f01.webp)
 
-## **Qualifications and caveats**
+## Qualifications and caveats
 
-## **Approximate split by jurisdiction**
+## Approximate split by jurisdiction
 
 - These estimates are based on recently published public data sets – data has not been sourced from procurement sources.
 - At the time of analysis, some datasets had only recently been published, and therefore could change in later revisions.
@@ -56,15 +56,15 @@ Furthermore, as stated earlier in this Report, the future development of all int
 | Ireland CPI | Mar-21 | 102.7 | Mar-23 | 118.0 | 14.9% |
 | Ireland Tender Price | 2021 (H1) | 171.7 | 2022 (H2) | 202.9 | 18.2% |
 
-### **Table D.1**
+### Table D.1
 
 Inflation indicator analysis (2021 – 23)
 
-## **Sources**
+## Sources
 
-### **United Kingdom**
+### United Kingdom
 
-### **I****reland**
+### Ireland
 
 • Interest Rates https://www.bankofengland.co.uk/monetary-policy/theinterest-rate-bank-rate
 

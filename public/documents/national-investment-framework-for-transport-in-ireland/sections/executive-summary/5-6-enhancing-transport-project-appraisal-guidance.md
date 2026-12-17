@@ -1,6 +1,6 @@
 # Enhancing Transport Project Appraisal Guidance
 
-## 5.7 | **Continuing to** **Develop the Evidence Base**
+## 5.7 | **Continuing to Develop the Evidence Base**
 
 Transport infrastructure will be a key enabler of the NSOs. It will also be more important than ever that value for money is achieved in public expenditure given the many competing priorities, both within transport and across other sectors. For these reasons, the approaches used to assess the strategic fit, costs, benefits and risks associated with schemes must be robust and fit for purpose.
 
@@ -24,7 +24,7 @@ To decarbonise the transport sector, it will not be sufficient to reduce emissio
 
 ## Implementation Action
 
-**The CAF will be updated to strengthen**  **the appraisal of proposed transport**  **expenditure and ensure that NIFTI and**  **the NPF are firmly embedded in the**  **appraisal process.**
+**The CAF will be updated to strengthen the appraisal of proposed transport expenditure and ensure that NIFTI and the NPF are firmly embedded in the appraisal process.**
 
 The supporting analysis has highlighted that annual protection and renewal costs to maintain the transport network are substantial.
 

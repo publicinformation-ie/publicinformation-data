@@ -11,7 +11,7 @@ factor for the rolling period (rolling coefficient) as given in paragraph 4;
 
 B breadth of the vessel in metres:
 
-Tr time for a full rolling period in seconds (i.e. for one oscillation "to and
+T<sub>r</sub> time for a full rolling period in seconds (i.e. for one oscillation "to and
 
 from" port - starboard - port, or vice versa).
 
@@ -24,7 +24,7 @@ from" port - starboard - port, or vice versa).
 | Deep-sea fishing boats | 0.80 |
 | Boats with a live fish well | 0.60 |
 
-\* The stated values are mean values. Generally, f values observed during the tests were within \pm 0.05 of those given above.
+<sup>\* </sup>The stated values are mean values. Generally, f values observed during the tests were within \pm 0.05 of those given above.
 
 - .5 It should be noted that the greater the distance of masses from the rolling axis, the greater the rolling coefficient will be. Therefore, it can be expected that:
   - a. the rolling coefficient for an unloaded vessel will be higher than that for a loaded vessel; and
@@ -43,7 +43,7 @@ from" port - starboard - port, or vice versa).
 - .12 The initial stability may also be more easily determined graphically by using the sample nomogram (fig.1) as described below:
   - a. The values for B and f are marked in the relevant scales and connected by a straight line (1)*.* This straight line intersects the vertical line mm at the point M.
 
-b. A second straight line (2) which connects this point M and the point on the Tr scale corresponding with the determined rolling period intersects the GM scale at the requested value.
+b. A second straight line (2) which connects this point M and the point on the T<sup>r</sup> scale corresponding with the determined rolling period intersects the GM scale at the requested value.
 
 ![Fig.1](assets/p062-f01.webp)
 
@@ -59,9 +59,9 @@ b. A second straight line (2) which connects this point M and the point on the T
   - .7 Care should be taken to ensure that there is a reasonable clearance of water under the keel and at the sides of the vessel.
   - .8 Weights of reasonable size which are liable to swing (e.g. a lifeboat), or liable to move (e.g. a drum), should be secured against such movement. The free surface effects of slack tanks should be kept as small as is practicable during the test.
 
-### *12.2.2* *Limitations on the use of this method*
+### *12.2.2 Limitations on the use of this method*
 
-- .1 A long period of roll, corresponding to a GMo of 0.20 m or below, indicates a condition of low stability. However, under such circumstances, accuracy in determination of the actual value of GMo is reduced.
+- .1 A long period of roll, corresponding to a GM<sup>o</sup> of 0.20 m or below, indicates a condition of low stability. However, under such circumstances, accuracy in determination of the actual value of GMo is reduced.
 - .2 If, for some reason, these rolling tests are carried out in open, deep but smooth waters, inducing the roll, for example, by putting over the helm, then the GMo calculated by using the method and coefficient of paragraph 1 above should be reduced by a figure to be estimated by the Administration to obtain the final answer.
 - .3 The determination of stability by means of the rolling test in disturbed waters should only be regarded as a very approximate estimation. If such a test is performed, care should be taken to discard readings, which depart appreciably from the majority of other observations. Forced oscillations corresponding to the sea period and differing from the natural period at which the vessel seems to move should be disregarded. In order to obtain satisfactory results, it may be necessary to select intervals when the sea action is least violent and it may be necessary to discard a considerable number of observations.
 

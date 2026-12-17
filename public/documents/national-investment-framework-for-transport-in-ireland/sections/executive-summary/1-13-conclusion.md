@@ -14,6 +14,6 @@ NIFTI establishes a common lens through which to consider potential investment i
 
 ![](assets/p021-f01.webp)
 
-**The purpose of the National Investment**  **Framework for Transport in Ireland is to**  **support the delivery of the National Planning**  **Framework. Transport is a key enabler**  **of the National Strategic Outcomes and**  **the appropriate transport investment can**  **facilitate these outcomes across a range of**  **areas, including the environment, society and**  **economy.**
+**The purpose of the National Investment Framework for Transport in Ireland is to support the delivery of the National Planning Framework. Transport is a key enabler of the National Strategic Outcomes and the appropriate transport investment can facilitate these outcomes across a range of areas, including the environment, society and economy.**
 
 ![](assets/p021-f02.webp)

@@ -80,7 +80,7 @@ Increased funding under the National Development Plan will allow us to improve a
 
 We have made a commitment to a 51% reduction in our carbon emissions by 2030 and to reach net zero by 2050. To garner permanent reductions in our emissions we must make changes in our everyday life to sustainable behaviours. This Policy has been developed to help us make those changes and, alongside the Climate Action Plan, will put in place measures to enable and encourage greater use of sustainable mobility and reduce private car journeys.
 
-This Policy also supports better integration of land use and transport planning through a transportorientated housing development approach. We can no longer afford to build communities that are predicated on car ownership. Better integrated planning will allow for a more effective public transport system, empowering people to move away from car dependency.
+This Policy also supports better integration of land use and transport planning through a transport-orientated housing development approach. We can no longer afford to build communities that are predicated on car ownership. Better integrated planning will allow for a more effective public transport system, empowering people to move away from car dependency.
 
 A collaborative approach has been taken by the Department in developing the Policy through public consultation and extensive stakeholder and cross-government engagement. It is aligned with international best practice and supports the strategic outcomes of the National Planning Framework particularly in relation to decarbonisation, compact growth and better balanced regional development.
 
@@ -99,25 +99,25 @@ Our three principles of safe and green mobility; people focused mobility; and be
 
 *Pages 10–12*
 
-#### **Purpose of Policy**
+#### Purpose of Policy
 
-*This National Sustainable Mobility Policy sets outs a framework to 2030 for active travel*  *and public transport to support Ireland's overall requirement to achieve a 51% reduction in*  *greenhouse gas emissions by 2030. Transport is responsible for around 18% of our greenhouse*  *gas emissions and it is vital that by 2030 we put in place the infrastructure, services and*  *measures that enable and encourage more people to make the switch to more sustainable*  *modes of travel.*
+*This National Sustainable Mobility Policy sets outs a framework to 2030 for active travel and public transport to support Ireland's overall requirement to achieve a 51% reduction in greenhouse gas emissions by 2030. Transport is responsible for around 18% of our greenhouse gas emissions and it is vital that by 2030 we put in place the infrastructure, services and measures that enable and encourage more people to make the switch to more sustainable modes of travel.*
 
 changes are forecast over this decade. Ireland has a growing population and an expanding workforce, and we need to cater for this growth in a sustainable manner.
 
-#### **What is Sustainable** **Mobility?**
+#### What is Sustainable Mobility?
 
 The Policy forms part of Ireland's climate action agenda with a number of complementary actions in the Climate Action Plan 2021, including actions focused on decarbonising the public transport fleet and enhancements across active travel and public transport. This Policy is primarily focused on measures to promote and facilitate active travel and public transport for all and, in doing so, encourage less private car usage nationally and particularly to, from, and within our towns and cities. The Climate Action Plan 2021 sets out additional measures to promote other complementary transport mitigation measures such as the switch over to electric car usage and greater use of renewable fuels for transport. The cumulative impact of all these measures will provide for a greener, cleaner transport system in Ireland.
 
 Connecting people and places in a sustainable way by supporting:
 
-- M Safe, accessible, comfortable and affordable journeys to and from home, work, education, shops and leisure.
-- M Travel by cleaner and greener public transport.
-- M A shift away from the private car to greater use of active travel and public transport.
+- <sup>M</sup> Safe, accessible, comfortable and affordable journeys to and from home, work, education, shops and leisure.
+- <sup>M</sup> Travel by cleaner and greener public transport.
+- <sup>M</sup> A shift away from the private car to greater use of active travel and public transport.
 
-#### **What** **is** **Active** **Travel?**
+#### What is Active Travel?
 
-However, promoting safe, green and more sustainable mobility is not just critical to meeting our climate change commitments, it also provides an opportunity to reorientate communities across the country so that they become more people focused, liveable places. Improved walking, cycling and public transport infrastructure and services can improve citizens' health and well-being, boost quality of life and enable economic growth. As such, the Policy also aligns closely with wider commitments in relation to the UN Sustainable Development Goals and Public Sector Duty2.
+However, promoting safe, green and more sustainable mobility is not just critical to meeting our climate change commitments, it also provides an opportunity to reorientate communities across the country so that they become more people focused, liveable places. Improved walking, cycling and public transport infrastructure and services can improve citizens' health and well-being, boost quality of life and enable economic growth. As such, the Policy also aligns closely with wider commitments in relation to the UN Sustainable Development Goals and Public Sector Duty<sup>2</sup>.
 
 Walking, wheeling, or cycling as a means of transport in order to get to a particular destination such as work, the shops or to visit family or friends. Active travel can be for complete journeys or parts of a journey.
 
@@ -125,7 +125,7 @@ The Policy builds on and replaces existing active travel and public transport po
 
 Better integration of transport and housing development can also support the Government's ambition in the area of housing delivery.
 
-2 www.ihrec.ie/our-work/public-sector-duty/
+<sup>2</sup> www.ihrec.ie/our-work/public-sector-duty/
 
 Transport-orientated development can unlock the potential of lands for large-scale housing delivery and maximise the value of our existing transport hubs. In addition, the construction of public transport infrastructure either in advance of, or parallel with, significant new housing development has been found to be an important driver of modal shift internationally which supports realisation of our climate change commitments.
 
@@ -133,24 +133,24 @@ It is important to note that improved sustainable mobility is not solely an urba
 
 **Figure 1:** *Benefits of Sustainable Mobility*
 
-##### **Social**
+##### Social
 
-##### **Environmental**
+##### Environmental
 
-- M Reduces levels of social isolation
-- M Supports connected and liveable communities
-- M Enables equitable access to services and amenities
+- <sup>M</sup> Reduces levels of social isolation
+- <sup>M</sup> Supports connected and liveable communities
+- <sup>M</sup> Enables equitable access to services and amenities
 
-- M Reduces greenhouse gas emissions
-- M Improves air quality
-- M Reduces noise pollution
+- <sup>M</sup> Reduces greenhouse gas emissions
+- <sup>M</sup> Improves air quality
+- <sup>M</sup> Reduces noise pollution
 
 ![](assets/p011-f01.webp)
 
 - active travel
-- M Creates safer roads and streets
+- <sup>M</sup> Creates safer roads and streets
 
-- M Provides access to employment opportunities
+- <sup>M</sup> Provides access to employment opportunities
 - M Reduces traffic congestion
 
 The alignment of these remote working hubs with walking and cycling infrastructure has the potential to support the regeneration of towns and the Town Centre First approach.
@@ -159,9 +159,9 @@ The alignment of these remote working hubs with walking and cycling infrastructu
 
 *Pages 12–12*
 
-The COVID-19 pandemic had a major impact on our travel patterns with lifestyles and working practices changing overnight. The introduction of severe travel restrictions and greater remote working in 2020 resulted in significant reductions in private cars on the road, particularly for commuting. Public transport numbers also declined sharply due to capacity restrictions and increased remote working. In parallel, the numbers of people walking and cycling increased as lower traffic on roads and restrictions on longer distance journeys encouraged more people to move around their local area in a different way. These changes in travel patterns are estimated to have resulted in a reduction of just 16%3 in transport emissions for 2020 compared to 2019 levels. This conveys some sense of the scale of the challenge we face in delivering a 51% reduction in transport emissions by 2030.
+The COVID-19 pandemic had a major impact on our travel patterns with lifestyles and working practices changing overnight. The introduction of severe travel restrictions and greater remote working in 2020 resulted in significant reductions in private cars on the road, particularly for commuting. Public transport numbers also declined sharply due to capacity restrictions and increased remote working. In parallel, the numbers of people walking and cycling increased as lower traffic on roads and restrictions on longer distance journeys encouraged more people to move around their local area in a different way. These changes in travel patterns are estimated to have resulted in a reduction of just 16%<sup>3</sup> in transport emissions for 2020 compared to 2019 levels. This conveys some sense of the scale of the challenge we face in delivering a 51% reduction in transport emissions by 2030.
 
-It is important however that remote working practices support compact growth in line with the objectives of the National Planning Framework (NPF) and does not lead to increased sprawl to areas which may be difficult to serve with effective sustainable mobility links. International research has found that remote working may not result in overall travel reductions, as it can increase non-commuting trips4, and may, in the long-term reduce the need to live close to work. The OECD has highlighted the importance of land use planning when considering remote working policy5. It considers that careful analysis of regulations for new developments can help avoid the expansion of low-density areas, which makes the development of dense and multi-modal transport networks difficult, and increase travel distances and car dependence.
+It is important however that remote working practices support compact growth in line with the objectives of the National Planning Framework (NPF) and does not lead to increased sprawl to areas which may be difficult to serve with effective sustainable mobility links. International research has found that remote working may not result in overall travel reductions, as it can increase non-commuting trips<sup>4</sup>, and may, in the long-term reduce the need to live close to work. The OECD has highlighted the importance of land use planning when considering remote working policy<sup>5</sup>. It considers that careful analysis of regulations for new developments can help avoid the expansion of low-density areas, which makes the development of dense and multi-modal transport networks difficult, and increase travel distances and car dependence.
 
 The long-term impacts of the pandemic on travel demand are unknown. However, it is likely that increased levels of remote working will remain, which will impact the traditional commuting patterns and possibly change the nature of future travel demand generally. The National Remote Work Strategy, Making Remote Work, aims to make remote working a permanent option for life after the pandemic and commits to make home and remote working the norm for 20% of public sector employees. Continued remote working practices may lead to a reduction in the daytime population of our cities and large towns as fewer workers commute to the main employment centres. Remote working could also impact on settlement patterns as it can facilitate workers across certain industries and sectors to avail of a greater range of locations to live. Making Remote Work commits to further invest in remote work hubs ensuring they are in locations that suit workers and are close to childcare care facilities.
 
@@ -173,19 +173,19 @@ The growth in online retail and the continuation of some form of online teaching
 
 Climate change is recognised as the world's foremost challenge. In line with EU ambition, Ireland has committed to achieve a 51% reduction in overall greenhouse gas emissions by 2030 compared to 2018 levels. With around 18% of
 
-3 www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/Irelands-Provisional-Greenhouse-Gas-Emissionsreport-1990-2020\_finalv2.pdf
+<sup>3</sup> www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/Irelands-Provisional-Greenhouse-Gas-Emissionsreport-1990-2020\_finalv2.pdf
 
-4 http://dx.doi.org/10.1016/j.trpro.2017.07.021
+<sup>4</sup> http://dx.doi.org/10.1016/j.trpro.2017.07.021
 
-5 www.oecd.org/environment/transport-strategies-for-net-zero-systems-by-design-0a20f779-en.htm
+<sup>5</sup> www.oecd.org/environment/transport-strategies-for-net-zero-systems-by-design-0a20f779-en.htm
 
-Irish greenhouse gas emissions attributable to transport6, the sector must play a key role in Ireland's decarbonisation efforts. Road transport accounted for 94% of transport emissions in 2020 and is directly responsible for a range of air pollutants that negatively impact both human health and the environment. Transport can contribute to increased levels of noise, collisions and congestion which in turn can reduce quality of life, deter active travel, and cost society hundreds of millions of euro per year in unproductive time.
+Irish greenhouse gas emissions attributable to transport<sup>6</sup>, the sector must play a key role in Ireland's decarbonisation efforts. Road transport accounted for 94% of transport emissions in 2020 and is directly responsible for a range of air pollutants that negatively impact both human health and the environment. Transport can contribute to increased levels of noise, collisions and congestion which in turn can reduce quality of life, deter active travel, and cost society hundreds of millions of euro per year in unproductive time.
 
 Our policy approach to achieve a more sustainable transport sector is based on the Avoid-Shift-Improve principle and implementing measures to:
 
-- M **Avoid:** Reduce the frequency and distance of trips.
-- M **Shift:** Move towards more environmentally friendly modes of transport, such as walking, cycling or using public transport.
-- M **Improve:** Promoting efficient fuel and vehicle technologies.
+- <sup>M</sup> **Avoid:** Reduce the frequency and distance of trips.
+- <sup>M</sup> **Shift:** Move towards more environmentally friendly modes of transport, such as walking, cycling or using public transport.
+- <sup>M</sup> **Improve:** Promoting efficient fuel and vehicle technologies.
 
 Private car use remains the dominant mode of transport, accounting for about 54% of road transport emissions in 2020. Emissions from the transport sector increased by 13% between 2012 and 2019 with emissions from road transport driving this growth. The transport sector tends to grow or reduce in line with economic growth. As the Irish economy has grown in recent years, transport use and emissions have increased as well, and we need to break the link between economic growth and increased car use.
 
@@ -193,7 +193,7 @@ We need to step up this approach if we are to address our climate change challen
 
 ![Figure 2: Climate statistics and targets](assets/p013-f01.webp)
 
-6 www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/Irelands-Provisional-Greenhouse-Gas-Emissionsreport-1990-2020\_finalv2.pdf
+<sup>6</sup> www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/Irelands-Provisional-Greenhouse-Gas-Emissionsreport-1990-2020\_finalv2.pdf
 
 ![Figure 3: Avoid-Shift-Improve Principle](assets/p014-f01.webp)
 
@@ -203,15 +203,15 @@ We need to step up this approach if we are to address our climate change challen
 
 The population of Ireland is projected to reach 5.7 million by 2040 from an estimated 5 million in 2021, with a projected need for at least 550,000 more homes and an economy supporting around 660,000 additional jobs. The NPF sets out targets to manage this population growth in a more balanced way across our three regions – Eastern and Midland; Northern and Western; and Southern - and our five cities of Cork, Dublin, Galway, Limerick and Waterford.
 
-#### **What is transport****orientated** **development?7**
+#### What is transportorientated development?7
 
-Transport-orientated development is a form of urban development that seeks to maximise the provision of housing, employment, public services and leisure space in close proximity to frequent, highquality transport services. It is a form of development that is friendlier to public transport users, cyclists and pedestrians, and seeks to convert car trips to public and active transport trips. This in turn improves mobility and environmental conditions, and delivers more efficient and sustainable urban development.
+Transport-orientated development is a form of urban development that seeks to maximise the provision of housing, employment, public services and leisure space in close proximity to frequent, high-quality transport services. It is a form of development that is friendlier to public transport users, cyclists and pedestrians, and seeks to convert car trips to public and active transport trips. This in turn improves mobility and environmental conditions, and delivers more efficient and sustainable urban development.
 
-The NPF recognises that significant investment is required in both active travel and public transport if these targets are to be achieved. As well as supporting the future growth of Dublin, the NPF sets ambitious growth targets for the four cities of Cork, Galway, Limerick and Waterford to ensure that they grow at twice the pace of Dublin. Improved sustainable mobility within the cities can act as a key growth enabler and support a better quality of life for all, as well as supporting the delivery of housing through a transportorientated development approach.
+The NPF recognises that significant investment is required in both active travel and public transport if these targets are to be achieved. As well as supporting the future growth of Dublin, the NPF sets ambitious growth targets for the four cities of Cork, Galway, Limerick and Waterford to ensure that they grow at twice the pace of Dublin. Improved sustainable mobility within the cities can act as a key growth enabler and support a better quality of life for all, as well as supporting the delivery of housing through a transport-orientated development approach.
 
-7 www.nesc.ie/work-programme/land-use-land-value-urban-development/transport-oriented-development/
+<sup>7</sup> www.nesc.ie/work-programme/land-use-land-value-urban-development/transport-oriented-development/
 
-Outside of the five cities, the NPF targets 50% of sustainable growth in the regional centres (Athlone, Drogheda, Dundalk, Letterkenny, and Sligo), towns, villages and rural areas. Around 37%8 of Ireland's population live in rural areas which play a key role in defining national identity, in supporting our economy, and our high-quality environment. The Central Statistics Office (CSO) defines a settlement of fewer than 1,500 people as rural. The NPF recognises the positive impact improved and connected sustainable mobility options can have on rural communities, particularly for older people living in more remote areas.
+Outside of the five cities, the NPF targets 50% of sustainable growth in the regional centres (Athlone, Drogheda, Dundalk, Letterkenny, and Sligo), towns, villages and rural areas. Around 37%<sup>8</sup> of Ireland's population live in rural areas which play a key role in defining national identity, in supporting our economy, and our high-quality environment. The Central Statistics Office (CSO) defines a settlement of fewer than 1,500 people as rural. The NPF recognises the positive impact improved and connected sustainable mobility options can have on rural communities, particularly for older people living in more remote areas.
 
 even before the COVID-19 pandemic, commuting to work represented less than 25% of all trips. In the context of our climate challenge, it is clear therefore that we need to focus on how best to meet citizens' travel needs across the day and for a wide range of reasons. This changed emphasis may in turn require new ways of looking at how, when and where we provide public transport services. It is important to note that the NTS does not include all journeys of the whole student population as the survey only samples persons aged 18 years and over. However, it includes companion journeys which may involve journeys to collect or escort somebody to their place of education.
 
@@ -227,25 +227,25 @@ We also have an ageing and diverse population. Along with supporting the NPF gro
 
 There are a number of data sources which identify transport trends such as how, why and when people travel, as well as the distance and duration of trips, and geographic variations. These help inform transport policy and provide a baseline for monitoring modal shift and sustainable mobility use.
 
-The CSO's National Travel Survey (NTS)9, which is carried out every three years, looks at all trips taken by people over the age of 18 and provides a rounded view of our travel needs rather than just focusing on commuting trips. It is noteworthy that the NTS demonstrates that,
+The CSO's National Travel Survey (NTS)<sup>9</sup>, which is carried out every three years, looks at all trips taken by people over the age of 18 and provides a rounded view of our travel needs rather than just focusing on commuting trips. It is noteworthy that the NTS demonstrates that,
 
 Figures are rounded to the nearest percent *Source: CSO National Travel Survey 2019*
 
-8 www.cso.ie/en/census/census2016reports/
+<sup>8</sup> www.cso.ie/en/census/census2016reports/
 
-9 www.cso.ie/en/releasesandpublications/ep/p-nts/nationaltravelsurvey2019/
+<sup>9</sup> www.cso.ie/en/releasesandpublications/ep/p-nts/nationaltravelsurvey2019/
 
 Private car use remains the most frequent mode of travel accounting for 74% of all journeys compared to 14% of journeys by walking, 2% by cycling and 7% by bus and rail. There are geographic variations to these national figures with pronounced differences in active travel and bus and rail journeys in urban and rural areas. Unsurprisingly, in urban areas private car use is lower and walking, cycling, bus and rail journeys are higher than the national average. Given our dispersed settlement patterns, the use of private car in rural areas is higher than the national average while active travel, bus and rail journeys are significantly lower.
 
 longer journeys, active travel and public transport may not always be a viable option and the Climate Action Plan 2021 includes measures to promote the uptake of electric and low-emission vehicles where car journeys are necessary.
 
-To provide a more complete picture of transport trends, it is also useful to consider the National Household Travel Survey (NHTS)10 which has been carried out by the National Transport Authority (NTA) every five years. The NHTS provides data to support the NTA's statutory responsibilities in strategic transport planning, to provide travel data for the update of their regional transport models, and for the development of additional transport modelling tools. The findings from the 2017 NHTS aligned with some of the key findings of the CSO's 2019 National Travel Survey including that Irish people use the car for 7 in 10 of all trips they take. Geographic variations were also similar, with the private car accounting for 62% of trips in the regional cities of Cork, Galway, Limerick and Waterford, compared to over 80% of trips by private car in rural areas.
+To provide a more complete picture of transport trends, it is also useful to consider the National Household Travel Survey (NHTS)<sup>10</sup> which has been carried out by the National Transport Authority (NTA) every five years. The NHTS provides data to support the NTA's statutory responsibilities in strategic transport planning, to provide travel data for the update of their regional transport models, and for the development of additional transport modelling tools. The findings from the 2017 NHTS aligned with some of the key findings of the CSO's 2019 National Travel Survey including that Irish people use the car for 7 in 10 of all trips they take. Geographic variations were also similar, with the private car accounting for 62% of trips in the regional cities of Cork, Galway, Limerick and Waterford, compared to over 80% of trips by private car in rural areas.
 
 In 2019, nearly 57% of journeys of less than two kilometres were by private car while walking or cycling accounted for only approximately 40% of journeys over the same distance. This highlights the challenge in changing travel behaviour and encouraging people to make journeys by active travel and public transport rather than by private car, particularly for shorter journeys. We recognise that for some remote rural areas and
 
 Figure 5: How we travel
 
-#### **Modes of Travel**
+#### Modes of Travel
 
 ![](assets/p016-f01.webp)
 
@@ -254,7 +254,7 @@ Figures are rounded to the nearest percent
 \*Lorry/motorcycle/other includes lorry, van, motorcycle and other modes of transport including electric personal mobility vehicles such as electric scooters, electric skateboards, Segways, hoverboards and electric unicycles.
 Source: CSO National Travel Survey 2019
 
-10 www.nationaltransport.ie/wp-content/uploads/2020/09/National\_Household\_Travel\_Survey\_2017\_Report\_-\_December\_2018. pdf
+<sup>10</sup> www.nationaltransport.ie/wp-content/uploads/2020/09/National\_Household\_Travel\_Survey\_2017\_Report\_-\_December\_2018. pdf
 
 The surveys differed in relation to the number of walking and cycling trips with the NHTS showing walking and cycling trips at 18% and 3% respectively compared to 14% and 1.5% in the National Travel Survey. The 2017 NHTS also showed a much higher proportion of education trips (23%) compared to 3% in the National Travel Survey. This arises from the exclusion of under-18s from the NTS and by the high proportion of companion trips (20%), many of which may involve accompanying a child to or from education.
 
@@ -268,13 +268,13 @@ When Smarter Travel was published in 2009, Ireland was undergoing an economic an
 
 *Pages 17–18*
 
-An Environmental Performance Review11 of Ireland was carried out by the OECD in 2021 to assess our progress towards our environmental and sustainable development objectives and to make policy recommendations to improve our performance. The Department of Transport requested the OECD include a special chapter on sustainable mobility to provide an international perspective and assist with the review of sustainable mobility policy generally. The OECD review concluded that mobility patterns and trends in Ireland are a source of rising environmental pressures. It recommended better enforcement of planning regulations to ensure that all developments promote settlements with easy access to transport links and include a network of safe walking and cycling routes. The review also considered that better incentives are needed to manage travel demand.
+An Environmental Performance Review<sup>11</sup> of Ireland was carried out by the OECD in 2021 to assess our progress towards our environmental and sustainable development objectives and to make policy recommendations to improve our performance. The Department of Transport requested the OECD include a special chapter on sustainable mobility to provide an international perspective and assist with the review of sustainable mobility policy generally. The OECD review concluded that mobility patterns and trends in Ireland are a source of rising environmental pressures. It recommended better enforcement of planning regulations to ensure that all developments promote settlements with easy access to transport links and include a network of safe walking and cycling routes. The review also considered that better incentives are needed to manage travel demand.
 
 The OECD review concluded that a lack of an effective implementation structure led to the failure to achieve the modal shift envisioned in Smarter Travel. It also considered that actions required to meet the targets were not put in place and there was no-coordination with relevant government departments to implement the policy. The review highlighted the importance of adopting a clear implementation plan, with intermediate and final targets, budgets and responsibilities, as well as a need to ensure that all governmental bodies apply the policy consistently to achieve any agreed policy targets. The expertise of the OECD and the review's recommendations have played an important part in the development of this Policy in terms of differentiating between the high-level goals as set out in the policy framework and the more
 
 The OECD review assessed the implementation of Smarter Travel: A Sustainable Transport Future, which was published in 2009, and which set out national policy in relation to transport over the period 2009-2020. Smarter Travel included 49 actions and identified a number of key targets to increase modal shift from private car use to
 
-11 www.oecd.org/ireland/oecd-environmental-performance-reviews-ireland-2021-9ef10b4f-en.htm
+<sup>11</sup> www.oecd.org/ireland/oecd-environmental-performance-reviews-ireland-2021-9ef10b4f-en.htm
 
 intermediate focus established through the development of the action (implementation) plan for delivery by 2025. The temporal horizons of the Policy and its action plan are aligned with those of the National Development Plan to provide a solid financial basis to delivering upon commitments. Ownership and supporting functions have also been clearly assigned to relevant departments and bodies, and a Leadership Group will be established to ensure consistent application of the Policy and oversee delivery.
 
@@ -307,60 +307,60 @@ A roundtable forum was held in 2018 which allowed for an initial exchange of vie
 
 *Pages 7–7*
 
-M To set out a strategic framework to 2030 for active travel and public transport to support Ireland's overall requirement to achieve a 51% reduction in carbon emissions by the end of this decade.
+<sup>M</sup> To set out a strategic framework to 2030 for active travel and public transport to support Ireland's overall requirement to achieve a 51% reduction in carbon emissions by the end of this decade.
 
 ### Targets
 
 *Pages 7–9*
 
-M To deliver at least 500,000 additional daily active travel and public transport journeys and a 10% reduction in kilometres driven by fossil fuelled cars by 2030 in line with metrics for transport set out in the Climate Action Plan 20211 .
+<sup>M</sup> To deliver at least 500,000 additional daily active travel and public transport journeys and a 10% reduction in kilometres driven by fossil fuelled cars by 2030 in line with metrics for transport set out in the Climate Action Plan 2021<sup>1</sup> .
 
-#### **We will support Safe and Green Mobility by**
+#### We will support Safe and Green Mobility by
 
-- M Continuing to protect and maintain the safety of existing walking, cycling and public transport networks and ensuring that new sustainable mobility infrastructure meets the highest safety standards.
-- M Continuing measures to address safety issues when travelling on public transport.
-- M Developing pedestrian enhancement plans and cycle network plans to guide investment in new active travel infrastructure and retrofitting of existing infrastructure.
-- M Expanding walking and cycling options across the country, including greenways.
-- M Rolling out the Safe Routes to School Programme.
-- M Transitioning the public transport fleets to low and zero emission vehicles.
-- M Expanding bus capacity and services through the BusConnects Programmes in the five cities of Cork, Dublin, Galway, Limerick and Waterford; improved town bus services; and the Connecting Ireland programme in rural areas.
-- M Developing an enhanced bus stop programme for regional and rural services.
+- <sup>M</sup> Continuing to protect and maintain the safety of existing walking, cycling and public transport networks and ensuring that new sustainable mobility infrastructure meets the highest safety standards.
+- <sup>M</sup> Continuing measures to address safety issues when travelling on public transport.
+- <sup>M</sup> Developing pedestrian enhancement plans and cycle network plans to guide investment in new active travel infrastructure and retrofitting of existing infrastructure.
+- <sup>M</sup> Expanding walking and cycling options across the country, including greenways.
+- <sup>M</sup> Rolling out the Safe Routes to School Programme.
+- <sup>M</sup> Transitioning the public transport fleets to low and zero emission vehicles.
+- <sup>M</sup> Expanding bus capacity and services through the BusConnects Programmes in the five cities of Cork, Dublin, Galway, Limerick and Waterford; improved town bus services; and the Connecting Ireland programme in rural areas.
+- <sup>M</sup> Developing an enhanced bus stop programme for regional and rural services.
 
-- M Improving rail infrastructure in the five cities.
-- M Improving journey times and reliability on the inter-urban and regional rail network.
-- M Expanding electrification of the rail network in the Greater Dublin Area under the DART+ programme.
-- M Commencing construction of MetroLink in Dublin.
-- M Continuing the design and development of other light rail projects in the Greater Dublin Area and Cork, and considering the feasibility of light rail in Galway.
-- M Rebalancing transport movement in metropolitan areas and other urban centres away from the private car and towards active travel and public transport.
-- M Identifying a pathway for the implementation of suitable demand management measures at national and local level to reduce reliance on the private car.
-- M Expanding behavioural change measures including the Smarter Travel Workplaces and Campus Programmes and Cycle Right training programme.
+- <sup>M</sup> Improving rail infrastructure in the five cities.
+- <sup>M</sup> Improving journey times and reliability on the inter-urban and regional rail network.
+- <sup>M</sup> Expanding electrification of the rail network in the Greater Dublin Area under the DART+ programme.
+- <sup>M</sup> Commencing construction of MetroLink in Dublin.
+- <sup>M</sup> Continuing the design and development of other light rail projects in the Greater Dublin Area and Cork, and considering the feasibility of light rail in Galway.
+- <sup>M</sup> Rebalancing transport movement in metropolitan areas and other urban centres away from the private car and towards active travel and public transport.
+- <sup>M</sup> Identifying a pathway for the implementation of suitable demand management measures at national and local level to reduce reliance on the private car.
+- <sup>M</sup> Expanding behavioural change measures including the Smarter Travel Workplaces and Campus Programmes and Cycle Right training programme.
 
-1 These metrics were set for sustainable mobility and demand management measures in the Climate Action Plan 2021 and may be subject to revision in further iterations of the plan once sectoral emissions ceilings have been settled.
+<sup>1</sup> These metrics were set for sustainable mobility and demand management measures in the Climate Action Plan 2021 and may be subject to revision in further iterations of the plan once sectoral emissions ceilings have been settled.
 
-#### **We will support** **Better Integrated** **Mobility by**
+#### We will support Better Integrated Mobility by
 
-#### **We will support** **People Focused** **Mobility by**
+#### We will support People Focused Mobility by
 
-- M Continuing to make existing and new walking, cycling and public transport networks more accessible for all users.
-- M Implementing a universal design approach in the design of walking, cycling and public transport infrastructure and in the retrofitting of older infrastructure.
-- M Introducing a more equitable fares structure.
-- M Reviewing, updating and developing existing guidelines, standards and supporting legislation, where necessary, to allow for a range of solutions to be developed for the reallocation of road space use to prioritise walking, cycling and public transport.
+- <sup>M</sup> Continuing to make existing and new walking, cycling and public transport networks more accessible for all users.
+- <sup>M</sup> Implementing a universal design approach in the design of walking, cycling and public transport infrastructure and in the retrofitting of older infrastructure.
+- <sup>M</sup> Introducing a more equitable fares structure.
+- <sup>M</sup> Reviewing, updating and developing existing guidelines, standards and supporting legislation, where necessary, to allow for a range of solutions to be developed for the reallocation of road space use to prioritise walking, cycling and public transport.
 
-- M Adopting a transport-orientated housing development approach.
-- M Identifying housing delivery areas within a 1 km distance of public transport stops with the best potential to grow.
-- M Delivering metropolitan area transport strategies in the five cities and preparing local transport plans for the regional growth centres and key towns.
-- M Expanding the transport planning remit of the National Transport Authority (NTA) to all of the five cities.
-- M Developing a governance framework for Mobility as a Service (MaaS).
+- <sup>M</sup> Adopting a transport-orientated housing development approach.
+- <sup>M</sup> Identifying housing delivery areas within a 1 km distance of public transport stops with the best potential to grow.
+- <sup>M</sup> Delivering metropolitan area transport strategies in the five cities and preparing local transport plans for the regional growth centres and key towns.
+- <sup>M</sup> Expanding the transport planning remit of the National Transport Authority (NTA) to all of the five cities.
+- <sup>M</sup> Developing a governance framework for Mobility as a Service (MaaS).
 
-#### **The Policy aims to improve the Delivery of** **Sustainable Mobility by**
+#### The Policy aims to improve the Delivery of Sustainable Mobility by
 
-- M Implementing the accompanying action plan to 2025 and a reviewed and updated action plan for 2026 to 2030.
-- M Establishing a Leadership Group to oversee and drive implementation of the Policy and delivery of the action plan, and agree a programme of "pathfinder" projects at local level.
-- M Introducing a new annual National Household Travel Survey to measure progress against the Policy's targets.
-- M Convening a new National Sustainable Mobility Forum to provide a platform for collaborative engagement with national, regional and local stakeholders.
-- M Increasing public engagement around the benefits of sustainable mobility and raising awareness of the availability of alternative options to the private car.
-- M Establishing a new National Transport Authority Advisory Council to engage with the NTA around the discharge of its functions.
-- M Developing a transport research network to support existing research programmes and draw on the sustainable mobility expertise available across academia and industry, both in Ireland and internationally.
+- <sup>M</sup> Implementing the accompanying action plan to 2025 and a reviewed and updated action plan for 2026 to 2030.
+- <sup>M</sup> Establishing a Leadership Group to oversee and drive implementation of the Policy and delivery of the action plan, and agree a programme of "pathfinder" projects at local level.
+- <sup>M</sup> Introducing a new annual National Household Travel Survey to measure progress against the Policy's targets.
+- <sup>M</sup> Convening a new National Sustainable Mobility Forum to provide a platform for collaborative engagement with national, regional and local stakeholders.
+- <sup>M</sup> Increasing public engagement around the benefits of sustainable mobility and raising awareness of the availability of alternative options to the private car.
+- <sup>M</sup> Establishing a new National Transport Authority Advisory Council to engage with the NTA around the discharge of its functions.
+- <sup>M</sup> Developing a transport research network to support existing research programmes and draw on the sustainable mobility expertise available across academia and industry, both in Ireland and internationally.
 
 ![](assets/p009-f01.webp)
 
@@ -374,7 +374,7 @@ M To deliver at least 500,000 additional daily active travel and public transpor
 
 #### Introduction
 
-*Sustainable mobility policy cannot be considered in isolation given its key role in meeting*  *climate change objectives, supporting housing delivery, as well as its economic, health*  *and social benefits. This Policy has been developed to align with, and complement, other*  *international, European and national policies and frameworks.*
+*Sustainable mobility policy cannot be considered in isolation given its key role in meeting climate change objectives, supporting housing delivery, as well as its economic, health and social benefits. This Policy has been developed to align with, and complement, other international, European and national policies and frameworks.*
 
 ![](assets/p020-f01.webp)
 
@@ -386,15 +386,15 @@ M To deliver at least 500,000 additional daily active travel and public transpor
 
 ![](assets/p020-f02.webp)
 
-The OECD has developed a process – the 'well-being lens' – to help governments achieve the transformational change needed to reach international climate goals while improving wider wellbeing outcomes. The OECD
+The OECD has developed a process – the 'well-being lens' – to help governments achieve the transformational change needed to reach international climate goals while improving wider well-being outcomes. The OECD
 
-*United Nations*  *Sustainable*  *Development Goals*
+*United Nations Sustainable Development Goals*
 
 ![](assets/p020-f03.webp)
 
 2030 Agenda for Sustainable Development. This is a plan of action for people, planet and prosperity and applies to both developed and developing countries. The focus of the 2030 Agenda is the 17 Sustainable Development Goals (SDGs) and their respective 169-sub targets. The goals are all interconnected and address environmental, economic and social challenges.
 
-2021 report – Transport Strategies for Net-Zero Systems by Design – applies the well-being process to the transport sector. It builds on the 2019 report - Accelerating Climate Action - and encourages countries to focus climate action on delivering systems that, by design, improve wellbeing while requiring less energy and materials and producing less emissions. The report identifies three dynamics at the source of car dependency and high emissions: induced demand, urban sprawl and the erosion of active and shared transport modes. The report also provides policy recommendations to reverse such dynamics and reduce emissions. These include street redesign and improved management of public space; spatial planning focused on creating proximity; and policies to mainstream shared mobility.
+2021 report – Transport Strategies for Net-Zero Systems by Design – applies the well-being process to the transport sector. It builds on the 2019 report - Accelerating Climate Action - and encourages countries to focus climate action on delivering systems that, by design, improve well-being while requiring less energy and materials and producing less emissions. The report identifies three dynamics at the source of car dependency and high emissions: induced demand, urban sprawl and the erosion of active and shared transport modes. The report also provides policy recommendations to reverse such dynamics and reduce emissions. These include street redesign and improved management of public space; spatial planning focused on creating proximity; and policies to mainstream shared mobility.
 
 There is alignment between the UN SDGs and the high-level goals of this Policy in areas such as SDG 3: Good Health and Well-Being; SDG 7: Affordable and Clean Energy; SDG 9: Industry, Innovation and Infrastructure; SDG 11: Sustainable Cities and Communities; SDG 12: Responsible Consumption and Production; and SDG 13 Climate Action.
 
@@ -408,15 +408,15 @@ The well-being lens will be applied to the passenger transport sector in Ireland
 
 sets out a global framework to avoid dangerous climate change by limiting global warming to well below 2°C and trying to limit it to 1.5°C. It also aims to strengthen countries' ability to deal with the impacts of climate change and support them in their efforts. Ireland signed up to the Paris Agreement in 2016. Achieving the goals of the agreement will require an intensive programme of decarbonisation across nations, including within the transport sector, as one of the largest contributors to carbon emissions. This Policy supports its goals through measures to decarbonise the public transport fleet and encourage modal shift to sustainable modes of travel.
 
-- M Make all transport modes more sustainable.
-- M Make sustainable alternatives widely available in a multi-modal transport system.
-- M Put in place the right incentives to drive the transition.
+- <sup>M</sup> Make all transport modes more sustainable.
+- <sup>M</sup> Make sustainable alternatives widely available in a multi-modal transport system.
+- <sup>M</sup> Put in place the right incentives to drive the transition.
 
 ### European
 
 *Pages 21–22*
 
-*European Green Deal and EU Sustainable*  *and Smart Mobility Strategy*
+*European Green Deal and EU Sustainable and Smart Mobility Strategy*
 
 ![](assets/p021-f01.webp)
 
@@ -469,7 +469,7 @@ healthcare, jobs growth and economic renewal. The NDP allocates €35 billion fo
 ![](assets/p023-f01.webp)
 ![](assets/p023-f02.webp)
 
-#### *Housing for All – A New* *Housing Plan for Ireland*
+#### *Housing for All – A New Housing Plan for Ireland*
 
 #### *Town Centre First*
 
@@ -479,13 +479,13 @@ Housing for All is the Government's housing plan to 2030 to improve Ireland's ho
 
 government, local authorities, public and private sector stakeholders, and especially communities, to put the health of town centres at the heart of decision-making processes. This will enable a coordinated approach across government to the delivery of commitments for town centre renewal in Ireland in a manner that will be both informed by and supportive of the wider policy framework. Providing citizens with reliable and realistic sustainable mobility options to enable better mobility choices is a key enabler of town centre regeneration.
 
-Ireland will need an average of 33,000 new homes to be provided each year from 2021 to 2030. Sustainable mobility infrastructure and services are a critical enabler of new housing supply and aligning land use planning with transportorientated development can support the delivery of large-scale housing development at key strategic locations.
+Ireland will need an average of 33,000 new homes to be provided each year from 2021 to 2030. Sustainable mobility infrastructure and services are a critical enabler of new housing supply and aligning land use planning with transport-orientated development can support the delivery of large-scale housing development at key strategic locations.
 
 In order to meet the twin NPF objectives of tackling climate change and delivering more compact growth, Housing for All recognises that there is a need for developments at scale in our cities, particularly close to public transport nodes and where walking and cycling can become the dominant form of mobility within our town centres.
 
 ![](assets/p023-f03.webp)
 
-#### *Road Safety Strategy* *2021-2030*
+#### *Road Safety Strategy 2021-2030*
 
 Underpinning the Road Safety Strategy 2021- 2030 is Ireland's long-term goal of achieving Vision Zero (zero road deaths or serious injuries) by 2050. Vision Zero was formally
 
@@ -511,11 +511,11 @@ Healthy Ireland and the National Physical Activity Plan feed into and play a vit
 
 ![](assets/p024-f01.webp)
 
-#### *Healthy Ireland: A* *Framework for Improved* *Health and Well-being* *2013-2025*
+#### *Healthy Ireland: A Framework for Improved Health and Well-being 2013-2025*
 
 ![](assets/p024-f02.webp)
 
-#### *Strategy for the Future* *Development of National* *and Regional Greenways*
+#### *Strategy for the Future Development of National and Regional Greenways*
 
 Healthy Ireland was launched in 2013 as a strategic framework to improve the health and well-being of the nation. The
 
@@ -535,7 +535,7 @@ The Well-Being Framework is a Programme for Government commitment to create a se
 
 ![](assets/p024-f04.webp)
 
-#### *National Physical Activity* *Plan for Ireland*
+#### *National Physical Activity Plan for Ireland*
 
 The National Physical Activity Plan for Ireland was published in 2016 following a commitment in the Healthy Ireland Framework. The key target of the plan is to
 
@@ -549,7 +549,7 @@ The first report on the development of the framework was approved by Government 
 
 ![](assets/p025-f01.webp)
 
-#### *National Investment* *Framework for Transport* *in Ireland*
+#### *National Investment Framework for Transport in Ireland*
 
 The National Investment Framework for Transport in Ireland (NIFTI) is the long-term sectoral strategy for investment in land transport and replaces
 
@@ -571,7 +571,7 @@ NIFTI also establishes a process to help decide the best solution to an identifi
 
 #### Introduction
 
-*This Policy sets out a strategic framework for sustainable mobility – active travel and*  *public transport - in Ireland to 2030. The primary focus is to cater for daily travel needs in a*  *more sustainable manner. We intend to achieve this by making sustainable modes the most*  *attractive choice.*
+*This Policy sets out a strategic framework for sustainable mobility – active travel and public transport - in Ireland to 2030. The primary focus is to cater for daily travel needs in a more sustainable manner. We intend to achieve this by making sustainable modes the most attractive choice.*
 
 ### Vision
 
@@ -581,7 +581,7 @@ Our vision for sustainable mobility in Ireland in 2030 is:
 
 ![](assets/p027-f01.webp)
 
-**To connect people and places with**  **sustainable mobility that is safe, green,**   **accessible** **and** **efficient.**
+**To connect people and places with sustainable mobility that is safe, green, accessible and efficient.**
 
 The Policy is guided by three key principles which are underpinned by 10 high-level goals.
 
@@ -597,9 +597,9 @@ The Policy is guided by three key principles which are underpinned by 10 high-le
 
 Learning from past experience, and as recommended by the OECD, the implementation of each action will be led by a named government department, state agency or other body with supporting stakeholders identified and timelines and outputs assigned against each action. In addition, the Policy is underpinned by a multi-annual investment programme under the NDP 2021-2030 to provide a platform for delivery. The timeline of the Policy is aligned with the timeline of the NDP which sets out the capital ceilings out to 2030 alongside five year rolling departmental capital ceilings and investment priorities.
 
-#### **Targets**
+#### Targets
 
-Our overarching targets are aligned with the transport target metrics in the Climate Action Plan 2021 of 500,000 additional active travel and public transport journeys per day and a 10% reduction in kilometres driven by fossil fuelled cars by 2030. It is estimated that this will deliver a reduction in greenhouse emissions of 1.4MtCO2eq by 2030. The process for settling carbon budgets and associated sectoral emissions ceilings under the Climate Act, which is currently underway, may impact the targets for the transport chapter in the next revision of the Climate Action Plan 2022. Such changes will need to be taken into account as part of the on-going review of targets and indicators for this Policy.
+Our overarching targets are aligned with the transport target metrics in the Climate Action Plan 2021 of 500,000 additional active travel and public transport journeys per day and a 10% reduction in kilometres driven by fossil fuelled cars by 2030. It is estimated that this will deliver a reduction in greenhouse emissions of 1.4MtCO<sub>2</sub>eq by 2030. The process for settling carbon budgets and associated sectoral emissions ceilings under the Climate Act, which is currently underway, may impact the targets for the transport chapter in the next revision of the Climate Action Plan 2022. Such changes will need to be taken into account as part of the on-going review of targets and indicators for this Policy.
 
 ![](assets/p028-f01.webp)
 
@@ -631,12 +631,12 @@ Over the period 2021 to 2030, approximately €35 billion in capital funding has
 
 In relation to current expenditure, the Department of Transport, in consultation with the Department of Public Expenditure and Reform, has engaged NewERA to carry out a review of the public transport Public Service Obligation programme. This will establish an agreed estimate of the core funding required to deliver the current range of services and, as a second phase of analysis, forecast the costs arising over and above that core funding to deliver the public transport services deemed necessary to fulfil this Policy's targets.
 
-- M Kilometres of active travel infrastructure developed annually.
-- M Kilometres of bus lanes/bus priority developed annually.
-- M Number of zero/low emission vehicles/ carriages in public transport fleet.
-- M Number of train stations with full platform accessibility.
-- M Overall satisfaction level with public transport.
-- M Annual number of public transport journeys.
+- <sup>M</sup> Kilometres of active travel infrastructure developed annually.
+- <sup>M</sup> Kilometres of bus lanes/bus priority developed annually.
+- <sup>M</sup> Number of zero/low emission vehicles/ carriages in public transport fleet.
+- <sup>M</sup> Number of train stations with full platform accessibility.
+- <sup>M</sup> Overall satisfaction level with public transport.
+- <sup>M</sup> Annual number of public transport journeys.
 
 A number of non-Exchequer related policy levers will also be applied including regulatory and demand management measures.
 
@@ -688,35 +688,6 @@ Implementation of the Policy will be funded through the capital expenditure allo
 
 | Notes |  |  |
 | --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 
 #### Notes
 
@@ -730,33 +701,33 @@ Implementation of the Policy will be funded through the capital expenditure allo
 
 #### Introduction
 
-*Sustainable mobility needs to be safe and accessible for all users. We will support the*  *commitment to achieve Vision Zero (zero road deaths or serious injuries) on our roads by 2050*  *by ensuring that our existing and new walking, cycling and public transport networks continue*  *to meet the highest safety standards. Safe road use by all road users will also be fostered*  *through education, training and enforcement measures.*
+*Sustainable mobility needs to be safe and accessible for all users. We will support the commitment to achieve Vision Zero (zero road deaths or serious injuries) on our roads by 2050 by ensuring that our existing and new walking, cycling and public transport networks continue to meet the highest safety standards. Safe road use by all road users will also be fostered through education, training and enforcement measures.*
 
-The design of walking and cycling infrastructure, as well as areas in the vicinity of public transport services, are important safety factors. Welldesigned, well-maintained, appropriately-lit, continuous and better integrated infrastructure can help people feel safe and encourage them to choose these options over the private car. We will also continue to support measures to address safety issues when travelling on public transport.
+The design of walking and cycling infrastructure, as well as areas in the vicinity of public transport services, are important safety factors. Well-designed, well-maintained, appropriately-lit, continuous and better integrated infrastructure can help people feel safe and encourage them to choose these options over the private car. We will also continue to support measures to address safety issues when travelling on public transport.
 
 to better facilitate walking, cycling and public transport is required. The overarching objective in urban centres should be to focus more on the movement of people rather than the movement of the private car.
 
 Modal shift will not be achieved if demand for transport is not managed effectively and we will put in place measures to support this. This Policy aims to make sure that active travel and public transport options are the preferred choice for as many people as possible.
 
-Expanding walking and cycling options to promote greater use of active travel can support our climate targets to reduce emissions as well as improving fitness levels and public health, and reducing congestion and private car use. Diverting short car trips to active modes will have a particular benefit in reducing air pollution to which short car trips disproportionately contribute due to the 'cold start' effect12.
+Expanding walking and cycling options to promote greater use of active travel can support our climate targets to reduce emissions as well as improving fitness levels and public health, and reducing congestion and private car use. Diverting short car trips to active modes will have a particular benefit in reducing air pollution to which short car trips disproportionately contribute due to the 'cold start' effect<sup>12</sup>.
 
 Five high-level goals have been developed to help us deliver this principle.
 
-#### **Safe and Green Mobility**
+#### Safe and Green Mobility
 
-#### **Goals**
+#### Goals
 
 Alongside this, expanding public transport capacity and services and moving our public transport fleets to low and zero emission vehicles will enable people to make the switch towards more sustainable modes of travel and reduce car dependency. Transport needs are not uniform across the country and we recognise that tailored solutions will be needed for both urban and rural areas.
 
 - **1. Improve mobility safety.**
 - **2. Decarbonise public transport.**
-- **3. Expand availability of sustainable**  **mobility in metropolitan areas.**
-- **4. Expand availability of sustainable**  **mobility in regional and rural areas.**
-- **5. Encourage people to choose sustainable**  **mobility over the private car.**
+- **3. Expand availability of sustainable mobility in metropolitan areas.**
+- **4. Expand availability of sustainable mobility in regional and rural areas.**
+- **5. Encourage people to choose sustainable mobility over the private car.**
 
 There is a need to rebalance transport movement in metropolitan areas and other urban centres away from the private car and towards active travel and public transport. This will require a greater allocation of available road/street space to be given to sustainable mobility. In addition, a rebalancing of traffic light signalling at junctions
 
-12 During the first minutes of starting a car, if engine block and coolant temperatures are low, incomplete combustion results in higher emissions than at ordinary operating temperatures.
+<sup>12</sup> During the first minutes of starting a car, if engine block and coolant temperatures are low, incomplete combustion results in higher emissions than at ordinary operating temperatures.
 
 ### Safety
 
@@ -772,7 +743,7 @@ We will continue to work to minimise risk through regulation and collaboration w
 
 Strategy 2021-2030 prioritises the safety of those who are most vulnerable to ensure their right to travel the roads safely is protected. The safety of people walking and cycling is a primary factor that needs to be considered carefully in the design of all transport schemes and services, and in retrofitting existing infrastructure if necessary.
 
-Ireland's road safety performance has improved considerably in recent years and the country was ranked as the second safest EU Member State in 2019, However, 147 lives were lost on the road and 1,111 people were seriously injured in 202013 and we need to do more to protect all road users and continue to work towards our Vision Zero commitment.
+Ireland's road safety performance has improved considerably in recent years and the country was ranked as the second safest EU Member State in 2019, However, 147 lives were lost on the road and 1,111 people were seriously injured in 2020<sup>13</sup> and we need to do more to protect all road users and continue to work towards our Vision Zero commitment.
 
 The Safe Routes to School Programme was developed in response to ongoing issues of safety and congestion at the school gate and on routes to school. Safer walking and cycling infrastructure within communities will be provided under the programme to make it easier for children, parents and teachers to safely walk, cycle and scoot to school every day.
 
@@ -822,9 +793,9 @@ In 2019 we committed to ending the purchase of diesel-only buses for our subsidi
 
 The scope to electrify suburban rail services in the other cities is being considered in the context of their metropolitan area transport strategies. The Cork Metropolitan Area Transport Strategy envisages an electrified Cork suburban rail network and the Cork Area Commuter Rail Programme will support this future electrification. Phase one of the programme is being funded through the EU's Recovery and Resilience Facility and will address the existing rail bottleneck in the city centre, resignal the entire Mallow to Midleton/Cobh corridor and double-track a section of the corridor between Glounthaune and Midleton. Phase two of the programme will see the construction of additional stations and provision of additional fleet. Improvements are also planned for both Limerick and Galway commuter rail and the detailed delivery of those plans will be set out in their respective metropolitan area transport strategies, as to be published in the case of Limerick and revised in the case of Galway.
 
-In rail, our key focus is to expand electrification. Under the DART+ programme in the Greater Dublin Area (GDA)14, electric and batteryelectric fleet will be purchased to extend DART services to Drogheda in the north, Maynooth and M3 Parkway in the West, Hazelhatch in the Southwest, and to increase services to Greystones in the southeast. This will increase the length of the rail network with electrified services from 50km to 150 km by 2030.
+In rail, our key focus is to expand electrification. Under the DART+ programme in the Greater Dublin Area (GDA)<sup>14</sup>, electric and batteryelectric fleet will be purchased to extend DART services to Drogheda in the north, Maynooth and M3 Parkway in the West, Hazelhatch in the Southwest, and to increase services to Greystones in the southeast. This will increase the length of the rail network with electrified services from 50km to 150 km by 2030.
 
-14 The GDA covers the counties of Dublin, Kildare, Meath and Wicklow.
+<sup>14</sup> The GDA covers the counties of Dublin, Kildare, Meath and Wicklow.
 
 ![Figure 7: Timelines and approximate number of buses for the five cities](assets/p036-f01.webp)
 
@@ -856,9 +827,9 @@ Bike share schemes can reduce reliance on the private car for shorter journeys, 
 
 Pedestrian enhancement plans will be developed for each of the five metropolitan areas. These will set out proposals for the enhancement of pedestrian movement and the improvement of the public realm, including the potential to achieve improvements through both retrofitting of existing infrastructure and the provision of new infrastructure. The plans should take account of other sustainable mobility requirements and the needs of all users, including people with disabilities.
 
-Recent years have seen increases in the use of public transport with over 290 million passenger journeys on subsidised bus and rail services in 201915. Prior to the COVID-19 pandemic, this resulted in some public transport routes operating at full capacity creating peak-time crowding. While the longer-term impact of COVID-19 on travel demand is unclear, the capacity issues
+Recent years have seen increases in the use of public transport with over 290 million passenger journeys on subsidised bus and rail services in 2019<sup>15</sup>. Prior to the COVID-19 pandemic, this resulted in some public transport routes operating at full capacity creating peak-time crowding. While the longer-term impact of COVID-19 on travel demand is unclear, the capacity issues
 
-15 www.nationaltransport.ie/wp-content/uploads/2021/12/PSO-Bus-and-Rail-Statistics-Bulletin-for-2019.pdf
+<sup>15</sup> www.nationaltransport.ie/wp-content/uploads/2021/12/PSO-Bus-and-Rail-Statistics-Bulletin-for-2019.pdf
 
 of improving people's accessibility and increasing modal shift. Improved and expanded bus services and infrastructure are a key priority, and in the five metropolitan areas, these improvements and expansions will be delivered through BusConnects programmes in each. BusConnects programmes comprise a number of different elements including the network redesign of bus services and the development of core bus corridors infrastructure, including segregated cycling facilities, on the busiest routes to make journeys faster, predictable and reliable. BusConnects will enhance the capacity and potential of the public transport system by increasing and replacing the bus fleets with low emission vehicles and
 
@@ -902,12 +873,12 @@ The Strategic Rail Review will examine all aspects of inter-urban and inter-regi
 
 Connecting Ireland is a five year plan which has been developed by the NTA to increase public transport connectivity for people living outside our major cities and towns. It seeks to make public transport for rural communities more useful for more people by:
 
-- M Ensuring public transport caters for a range of functions and not just focus on options for commuting to work or education.
-- M Better integrating timetables to make public transport more useful and connections between different public transport options easier.
+- <sup>M</sup> Ensuring public transport caters for a range of functions and not just focus on options for commuting to work or education.
+- <sup>M</sup> Better integrating timetables to make public transport more useful and connections between different public transport options easier.
 
-- M Improving existing services.
-- M Adding new services.
-- M Enhancing the current Demand Responsive Transport network which meets the transport needs of people who live in remote locations.
+- <sup>M</sup> Improving existing services.
+- <sup>M</sup> Adding new services.
+- <sup>M</sup> Enhancing the current Demand Responsive Transport network which meets the transport needs of people who live in remote locations.
 
 Connecting Ireland will be implemented collaboratively by the NTA, local authorities, other state agencies, the commercial bus sector, PSO operators and Local Link. Following analysis of feedback received through public consultation, the NTA will commence detailed planning and phased implementation of Connecting Ireland from 2022.
 
@@ -915,8 +886,8 @@ To get a better understanding of where improvements are needed, the NTA carried 
 
 ![](assets/p041-f01.webp)
 
-- M Addressing gaps in the network as two in five villages are not connected to their nearby big town.
-- M Improving connectivity between places as some areas are well connected while others are not well served.
+- <sup>M</sup> Addressing gaps in the network as two in five villages are not connected to their nearby big town.
+- <sup>M</sup> Improving connectivity between places as some areas are well connected while others are not well served.
 
 ### Behavioural change and demand management
 
@@ -955,23 +926,23 @@ In 2020, the NTA, in partnership with sustainable transport charity Sustrans, pu
 
 *Pages 44–47*
 
-**Principle 2: People**  **Focused Mobility**
+**Principle 2: People Focused Mobility**
 
 #### Introduction
 
-*Sustainable mobility options should be accessible to everyone. We will support a people*  *focused and rights-based approach in the delivery of this Policy to enable access to education,*  *health care, work, and cultural and public life. Universally accessible, affordable and reliable*  *sustainable mobility can make a big difference to quality of life, and public transport in particular*  *can play a big part in reducing social isolation and enabling people to go about their daily lives.*
+*Sustainable mobility options should be accessible to everyone. We will support a people focused and rights-based approach in the delivery of this Policy to enable access to education, health care, work, and cultural and public life. Universally accessible, affordable and reliable sustainable mobility can make a big difference to quality of life, and public transport in particular can play a big part in reducing social isolation and enabling people to go about their daily lives.*
 
 Under this Policy, we will continue to progressively make our walking, cycling and public transport systems more accessible for people with disabilities, people with reduced mobility and older people, using an integrated universal design approach. If we focus on the needs of our most vulnerable users, we can improve sustainable mobility options for everyone. An equality focus will be applied to the planning, design and operation of sustainable mobility projects to address issues such as safety, access, reliability, convenience and comfort.
 
 Three high-level goals have been developed to help us deliver this principle.
 
-#### **People Focused Mobility**
+#### People Focused Mobility
 
-#### **Goals**
+#### Goals
 
-- **6. Take a whole of journey approach to**  **mobility,** **promoting** **inclusive** **access** **for** **all.**
-  - **7. Design infrastructure according to**  **Universal Design Principles and the**  **Hierarchy of Road Users model.**
-- **8. Promote sustainable mobility through**  **research** **and** **citizen** **engagement.**
+- **6. Take a whole of journey approach to mobility, promoting inclusive access for all.**
+  - **7. Design infrastructure according to Universal Design Principles and the Hierarchy of Road Users model.**
+- **8. Promote sustainable mobility through research and citizen engagement.**
 
 Achieving the necessary shift to sustainable mobility will require both individual and collective effort. Public and stakeholder engagement is vital to achieve the principles and goals of this Policy. We will increase our engagement with the public around sustainable mobility and continue to work collaboratively with stakeholders at national, regional and local levels as the Policy is implemented.
 
@@ -979,15 +950,15 @@ Achieving the necessary shift to sustainable mobility will require both individu
 
 #### International perspective | People focused mobility
 
-The OECD Transport Strategies for Net-Zero Systems by Design report recommends a shift in transport policy to reverse car dependency and reduce emissions while improving wellbeing. This involves moving (i) from a focus on mobility towards accessibility; and (ii) from improving vehicles' performance in cardependent systems towards transforming the systems' functioning (i.e. a systemic mind-set) so that people can access places with ease without the need to travel long distances for every daily need.
+The OECD Transport Strategies for Net-Zero Systems by Design report recommends a shift in transport policy to reverse car dependency and reduce emissions while improving well-being. This involves moving (i) from a focus on mobility towards accessibility; and (ii) from improving vehicles' performance in car-dependent systems towards transforming the systems' functioning (i.e. a systemic mind-set) so that people can access places with ease without the need to travel long distances for every daily need.
 
 - people move daily. The report considers that the current design of city streets, with excessive and increasing road space granted to cars, fosters car dependency.
-- M **Spatial planning aimed at increasing**  **the proximity of people to places** to reverse urban sprawl. The report highlights the potential of the 15-minute city concept to guide and coordinate planning decisions so that people no longer need to travel long distances to meet their everyday needs and can get to many places by walking and cycling in less than 15 minutes.
-- M **Policies to mainstream shared**  **mobility** to accelerate the development of sustainable transport networks. The report considers that strengthening public transport networks is key to avoid the oftenobserved public transport low-cost, lowrevenue, low-quality trap. In parallel, the report identifies that support to mainstream shared bicycles and micro-mobility, and the expansion of on-demand micro-transit services is key to make these modes convenient options for daily trips.
+- <sup>M</sup> **Spatial planning aimed at increasing the proximity of people to places** to reverse urban sprawl. The report highlights the potential of the 15-minute city concept to guide and coordinate planning decisions so that people no longer need to travel long distances to meet their everyday needs and can get to many places by walking and cycling in less than 15 minutes.
+- <sup>M</sup> **Policies to mainstream shared mobility** to accelerate the development of sustainable transport networks. The report considers that strengthening public transport networks is key to avoid the oftenobserved public transport low-cost, lowrevenue, low-quality trap. In parallel, the report identifies that support to mainstream shared bicycles and micro-mobility, and the expansion of on-demand micro-transit services is key to make these modes convenient options for daily trips.
 
 It identifies the following policies with the potential to reverse car dependency:
 
-M **Street redesign and improved**  **management of public space** to reverse the trend of induced demand (i.e. increased vehicle ownership and use) by reallocating public space and investment to low carbon and space efficient modes, and balancing space use between transport and other uses. This can result in 'disappearing traffic' and make sustainable modes central to how
+<sup>M</sup> **Street redesign and improved management of public space** to reverse the trend of induced demand (i.e. increased vehicle ownership and use) by reallocating public space and investment to low carbon and space efficient modes, and balancing space use between transport and other uses. This can result in 'disappearing traffic' and make sustainable modes central to how
 
 ![](assets/p046-f01.webp)
 ![](assets/p047-f01.webp)
@@ -1060,10 +1031,10 @@ DMURS advocates the internationally recognised 'pedestrian first' Hierarchy of R
 
 ![](assets/p050-f02.webp)
 
-- M Highly connected streets which allow people to walk and cycle to key destinations in a direct and easy-to-find manner.
-- M A safe and comfortable street environment for pedestrians and cyclists of all ages.
-- M Streets that contribute to the creation of attractive and lively communities.
-- M Streets that calm traffic via a range of design measures that make drivers more aware of their environment.
+- <sup>M</sup> Highly connected streets which allow people to walk and cycle to key destinations in a direct and easy-to-find manner.
+- <sup>M</sup> A safe and comfortable street environment for pedestrians and cyclists of all ages.
+- <sup>M</sup> Streets that contribute to the creation of attractive and lively communities.
+- <sup>M</sup> Streets that calm traffic via a range of design measures that make drivers more aware of their environment.
 
 ![Figure 8: Hierarchy of Road Users model](assets/p051-f01.webp)
 
@@ -1071,9 +1042,9 @@ and safer streets. This model recognises that by prioritising design for pedestr
 
 The NTA's National Cycle Manual has guided the design of cycle infrastructure since 2011. An updated manual will be published to take account of changes to design standards and to complement the guidance in DMURS. It will also consider issues such as personal security needs which is particularly important for offroad infrastructure. Emerging personal mobility modes are another important factor to consider in the design of cycle infrastructure. In recent years there has been growth in the use of electric bikes, cargo bikes and tricycles, multiseat family cycles, plus hand cycles and adapted cycles catering for users with a range of mobility limitations. Cycling infrastructure, both old and new, should be capable of accommodating all users and bike types and infrastructure design should not unintentionally impede accessibility and dissuade greater uptake of active modes of travel. The updated manual will be complemented with a series of training sessions for relevant stakeholders.
 
-The Hierarchy of Road Users model prioritises cyclists after pedestrians. DMURS notes that trips by bicycle have the potential to replace motor vehicles as an alternative means of transport for short to medium range trips, and in some cases longer range trips. Electric bikes, which are an increasing share of the market, have been shown to extend the reach of active travel trips to longer distances17.
+The Hierarchy of Road Users model prioritises cyclists after pedestrians. DMURS notes that trips by bicycle have the potential to replace motor vehicles as an alternative means of transport for short to medium range trips, and in some cases longer range trips. Electric bikes, which are an increasing share of the market, have been shown to extend the reach of active travel trips to longer distances<sup>17</sup>.
 
-17 www.sciencedirect.com/science/article/pii/S0967070X21003401?via%3Dihub
+<sup>17</sup> www.sciencedirect.com/science/article/pii/S0967070X21003401?via%3Dihub
 
 Public transport is placed after cyclists in the road user hierarchy and should be prioritised over other motorised vehicles. By designing accessible walking and cycling infrastructure that easily connect to bus and rail options, we can support 'first' and 'last-mile' active travel journeys from public transport stops to education, workplaces, and for retail, leisure and recreational trips. We will review, develop and update existing guidelines, standards and supporting legislation, where necessary, to allow for a range of solutions to be developed for the reallocation or redesign of road space use to prioritise walking, cycling and public transport use.
 
@@ -1089,24 +1060,24 @@ It is also important to ensure that the right skills base is in place for urban 
 
 #### Case Study | Travelling in a Woman's Shoes
 
-The Travelling in a Woman's Shoes report18 was published by TII in 2020. It highlighted key insights and findings from a study to better understand women's travel patterns and needs in an Irish context, and to inform future sustainable transport policy and design.
+The Travelling in a Woman's Shoes report<sup>18</sup> was published by TII in 2020. It highlighted key insights and findings from a study to better understand women's travel patterns and needs in an Irish context, and to inform future sustainable transport policy and design.
 
 Further measures will be put in place to support many of the policy opportunities identified in the report including initiatives that support:
 
-- M a "15 minute city" that is accessible by walking and cycling
-- M safe cycling lanes and lessons
-- M better public transport coverage
-- M solutions for end-to-end mobility
-- M better real-time information
-- M joined-up solutions and partnering
-- M effective incident reporting
-- M safety audits
-- M design for range of disabilities and age and health related issues
-- M diversity and inclusion through communications
-- M local neighbourhood transport needs
-- M integrated approach to land use
-- M improved walking and cycling infrastructure and amenities
-- M multi-modal travel
+- <sup>M</sup> a "15 minute city" that is accessible by walking and cycling
+- <sup>M</sup> safe cycling lanes and lessons
+- <sup>M</sup> better public transport coverage
+- <sup>M</sup> solutions for end-to-end mobility
+- <sup>M</sup> better real-time information
+- <sup>M</sup> joined-up solutions and partnering
+- <sup>M</sup> effective incident reporting
+- <sup>M</sup> safety audits
+- <sup>M</sup> design for range of disabilities and age and health related issues
+- <sup>M</sup> diversity and inclusion through communications
+- <sup>M</sup> local neighbourhood transport needs
+- <sup>M</sup> integrated approach to land use
+- <sup>M</sup> improved walking and cycling infrastructure and amenities
+- <sup>M</sup> multi-modal travel
 
 The study found that women in Ireland rely heavily on car transport and highlighted significant caregiving responsibilities, safety concerns and equality of access as drivers of this car dependency. It found a strong desire among women to use more sustainable modes of transport and identified policy opportunities to support this modal shift.
 
@@ -1201,11 +1172,11 @@ The Department of Transport and its agencies are engaging in various research pr
 
 *Pages 58–59*
 
-**Principle** **3:** **Better** **Integrated Mobility**
+**Principle 3: Better Integrated Mobility**
 
 #### Introduction
 
-*How we lay out our cities, towns and villages and how we connect communities to our*  *transport system are key factors in increasing the use of sustainable mobility. Sustainable*  *mobility planning must be integrated at all stages of land use planning – at national, regional*  *and local level. Better integrated land use and transport planning and transport-orientated*  *development can help counteract dispersed settlements and organise the transport system*  *in a way that facilitates the conversion of car trips to active travel and public transport trips.*  *Compact communities will allow people to reach local amenities by a short walk or cycle.*  *Higher-density urban neighbourhoods located along frequent public transport routes can*  *facilitate longer journeys without reliance on a private car.*
+*How we lay out our cities, towns and villages and how we connect communities to our transport system are key factors in increasing the use of sustainable mobility. Sustainable mobility planning must be integrated at all stages of land use planning – at national, regional and local level. Better integrated land use and transport planning and transport-orientated development can help counteract dispersed settlements and organise the transport system in a way that facilitates the conversion of car trips to active travel and public transport trips. Compact communities will allow people to reach local amenities by a short walk or cycle. Higher-density urban neighbourhoods located along frequent public transport routes can facilitate longer journeys without reliance on a private car.*
 
 Private vehicles are the largest emitting segment of the transport fleet. Providing meaningful alternatives to everyday car journeys, especially in our cities, is fundamental to achieving our climate objectives. In tandem to promoting more sustainable travel modes we need to lessen car kilometres driven if we are to achieve the required 51% reduction in transport emissions. This is about reducing the need to travel and reducing the distance people are required to travel through the consolidation of development. Planning policy will continue to work to address low density/ suburban sprawl, which increases the distance people must travel and ultimately can lock in car-dependent patterns of behaviour. Reducing car journeys offers many co-benefits in terms of health, reducing congestion, and facilitating more accessible and vibrant communities.
 
@@ -1213,12 +1184,12 @@ align sustainable mobility services making them efficient, responsive and easy t
 
 Two high-level goals have been developed to help us deliver this principle.
 
-#### **Better Integrated** **Mobility**
+#### Better Integrated Mobility
 
-#### **Goals**
+#### Goals
 
-- **9.** **Better** **integrate** **land** **use** **and** **transport** **planning at all levels.**
-- **10. Promote smart and integrated mobility**  **through** **innovative** **technologies** **and** **development** **of** **appropriate** **regulation.**
+- **9. Better integrate land use and transport planning at all levels.**
+- **10. Promote smart and integrated mobility through innovative technologies and development of appropriate regulation.**
 
 Transport is inherently complex with new problems and solutions constantly emerging. Investment in innovative technologies will
 
@@ -1277,13 +1248,13 @@ for cities and towns providing the necessary empirical evidence to support fundi
 
 The Southern Regional Assembly's (SRA) Regional Spatial and Economic Strategy (RSES) and Metropolitan Area Strategic Plans for Cork, Limerick-Shannon, and Waterford, set a vision for the Southern Region to become one of Europe's most "Creative", "Innovative", "Liveable" and "Greenest" regions.
 
-Through Interreg Europe's MATCH-UP Project19, the SRA with ARUP developed a "10 Minute Towns Framework20" to implement the RSES's Regional Policy 176 "10-Minute Cities and Towns". The concept promotes permeable mobility where access to all essential services is within a 10-minute walk/cycle or public transport connection from people's homes with benefits including lower emissions, improved health, placemaking and quality of life. The framework provides a step-by-step methodology for local authorities to map their cities and towns, providing guidance for catchment mapping, modelling walking/cycling networks, identifying constraints and required infrastructure improvements. Local authorities can use the framework in sustainable planning
+Through Interreg Europe's MATCH-UP Project<sup>19</sup>, the SRA with ARUP developed a "10 Minute Towns Framework<sup>20</sup>" to implement the RSES's Regional Policy 176 "10-Minute Cities and Towns". The concept promotes permeable mobility where access to all essential services is within a 10-minute walk/cycle or public transport connection from people's homes with benefits including lower emissions, improved health, placemaking and quality of life. The framework provides a step-by-step methodology for local authorities to map their cities and towns, providing guidance for catchment mapping, modelling walking/cycling networks, identifying constraints and required infrastructure improvements. Local authorities can use the framework in sustainable planning
 
 The SRA continues disseminating the attributes of 10 Minute Cities and Towns, increasingly supported through city and county development plans. The SRA will host learning workshops, in association with the Department of Transport and the NTA, to increase knowledge of transport policy support, guidance tools including the 10 Minute Cities and Towns Framework and funding streams for sustainable mobility actions in 2022 in the Southern Region.
 
-19 www.southernassembly.ie/eu-projects/MATCH-UP
+<sup>19</sup> www.southernassembly.ie/eu-projects/MATCH-UP
 
-20 www.southernassembly.ie/regional-planning/rses-implementation/10-minute-towns
+<sup>20</sup> www.southernassembly.ie/regional-planning/rses-implementation/10-minute-towns
 
 ### Smart mobility
 

@@ -2,9 +2,9 @@
 
 It is the intention of the NTA to deliver the Transport Strategy in accordance with the high-level phasing shown in Figure 19.1. The planning and design stage of major projects takes several years and it is worth noting that significant progress has been made in the design and planning for MetroLink, the DART+ Programme, the BusConnects Core Bus Corridors and Luas Finglas. The implementation of the BusConnects New Dublin Area Bus Network has commenced and significant resources have now been allocated to the delivery of the GDA Cycle Network Plan across the local authorities.
 
-### **19. Next Steps**
+## 19. Next Steps
 
-#### 19.1 Phasing
+### 19.1 Phasing
 
 The pace of implementation of the Transport Strategy will be dictated by the level of available funding. While the planning process for schemes can be lengthy and complex, it is the budgetary environment which primarily determines the rate at which strategic infrastructure projects can be delivered. As such, the phasing of this strategy has been fully aligned with the National Development Plan 2021-30.
 
@@ -38,9 +38,9 @@ this investment will deliver the public transport infrastructure, cycling networ
 
 including the Eastern and Midlands Regional Assembly, and local authorities. It may be necessary to expand some of these data sources to ensure that they are appropriate to fully assess the identified indicators and to ensure that they can be provided in a timely manner to allow for interim reporting.
 
-#### 19.2 Monitoring
+### 19.2 Monitoring
 
-#### **19.2.1 Introduction**
+#### 19.2.1 Introduction
 
 To ensure that the policies and proposals of the Strategy are being implemented in a coordinated, effective and timely manner, it is essential that a robust monitoring programme is put in place. This section details the measures and indicators which will be used to undertake this task.
 
@@ -59,15 +59,15 @@ Examples of sources for monitoring the strategy include:
 
 Monitoring can demonstrate the positive effects facilitated by the Transport Strategy including those relating to improving sustainable transport and meeting our climate change obligations as they relate to transport. Likewise, monitoring can enable, at an early stage, the identification of unforeseen adverse effects which will allow the NTA to undertake appropriate remedial action if required.
 
-#### **19.2.2 Objectives and Indicators**
+#### 19.2.2 Objectives and Indicators
 
 Monitoring is based around the collation of available indicators which allow quantitative and qualitative measures of trends and progress over time relating to the achievement of the Strategy Objectives as set out in Chapter 5. Monitoring is an ongoing process and the programme will allow for flexibility and the further refinement of indicators.
 
 The NTA will continue its liaison and cooperation with the CSO on the methods and frequency of data collection to ensure that information is obtained in a timely and meaningful manner.
 
-#### **19.2.3 Sources**
+#### 19.2.3 Sources
 
-#### **19.2.4 Reporting**
+#### 19.2.4 Reporting
 
 Measurements for indicators generally come from existing sources. Existing sources include those maintained by the NTA, TII, Central Statistics Office and other relevant authorities
 
@@ -77,9 +77,9 @@ A Monitoring Report which assesses the implementation of the Strategy against th
 
 2025 in advance of the review of the Strategy. This document will be prepared in parallel to the Monitoring Report prepared for the Strategic Environmental Assessment.
 
-#### 19.3 Considerations for the Review of the RSES
+### 19.3 Considerations for the Review of the RSES
 
-#### **19.3.1 Introduction**
+#### 19.3.1 Introduction
 
 This Transport Strategy seeks to provide a transport system which greatly enhances the quality of life for residents, workers and visitors to the GDA, as well as meeting our climate change obligations. The land use policies and assumptions used are set out in the current RSES. The RSES is required to be reviewed periodically, and the next iteration will be required to address the recent updates to National climate change policy. In addition, as set out in legislation, the RSES must be consistent with the Transport Strategy, offering an opportunity to further align the policy direction and integration of land use and transport planning.
 
@@ -95,7 +95,7 @@ transport planning, there are still many instances in which transport has not be
 
 As such, there are zoned undeveloped lands across the GDA which are in locations that are not served by high quality public transport; and where walking and cycling for purposes such as commuting to work, college or retail are more challenging than in larger centres or Dublin City and Suburbs. Furthermore, even within Dublin City and Suburbs, there are some zoned areas that are sub-optimal in transport terms.
 
-#### **19.3.3 Accessibility Afforded by Public Transport** **Corridors**
+#### 19.3.3 Accessibility Afforded by Public Transport Corridors
 
 This section sets out one potential pathway towards land use patterns which avoid such development and towards a more consolidated and urbanised future for the GDA which would contribute to Ireland meeting its climate change targets as they relate to transport emissions; and in which less time and resources are expended on travel between homes and workplaces; retail and other uses.
 
@@ -105,7 +105,7 @@ The progress of the recommendations of this chapter will be a matter for EMRA, t
 
 This assessment was based on the Strategic Development Areas and Corridors, set out in Table 5.1 of the EMRA RSES, with a view to identifying key areas at scale with potential to grow, and which were within the catchment of the proposed 2042 strategic public transport network. It is noted that potential growth areas also exist outside the Metropolitan area, but this has not been included in the assessment. The output of this analysis is illustrated in Figure 19.2.
 
-#### **19.3.2 Challenges for Consolidation**
+#### 19.3.2 Challenges for Consolidation
 
 In the current RSES, a target of 50% of future population growth is to be located within Dublin City and suburbs. Outside of these locations, significant growth is provided for in regional growth centres, key large towns, smaller settlements and rural areas. Similar policies apply for other land uses such as employment and retail.
 
@@ -115,11 +115,11 @@ In the current RSES, a target of 50% of future population growth is to be locate
 
 y Restrictions on the development of peripheral sites zoned for employment to low-intensity uses only which demonstrate low dependency on the use of the private car.
 
-#### **19.3.4 Appropriate Locations for Development**
+#### 19.3.4 Appropriate Locations for Development
 
 Based on the above map, it is evident that in order to ensure that land use development complements investment in transport and acts as an enabler of the actions required to address climate change, further management of peripheral development is required. As such, and in accordance with the Planning and Development Act, Section 28 Ministerial Guidelines and Departmental Circulars, the NTA will recommend that the Eastern and Midland Regional Assembly, in the preparation of the next Regional Spatial and Economic Strategy, and the local authorities, in preparing their subsequent statutory plans, insofar as is practicable, seek greater levels of development consolidation in the following ways:
 
-#### **19.3.5 Potential Mechanisms for Delivery**
+#### 19.3.5 Potential Mechanisms for Delivery
 
 To assist in the delivery of integrated land use and transport planning in a manner which will assist in the move towards a low carbon region, the NTA recommends that the on-going review of the legislation, guidance, policies and plans which affect the development of land in the GDA, takes the provisions of the Transport Strategy into account.
 
@@ -132,13 +132,13 @@ This Transport Strategy has set out a major transport investment programme, the 
 - y Policies which ensure that school developments will take place within walking and cycling distance of its population catchment;
 - y A review of the potential for high intensity residential, employment and mixed use development at key locations within Metropolitan Dublin, where it has been identified that the existing land uses comprise an under-utilisation; and
 
-#### **19.3.6 Conclusion**
+#### 19.3.6 Conclusion
 
 This section sets out an approach that could be taken to further the integration of land use planning and transport planning in the GDA as well as ensuring that our climate change obligations with regard to transport are met. This will form the basis for the NTA's engagement with the EMRA in the preparation of the next RSES and with Government on the review of the NPF, as well as a framework for how the NTA will interact with Local Authorities in relation to new Development Plans and Local Area Plans.
 
 Changes to the planning system and legislative framework may be required to deliver this, and the NTA will cooperate with all relevant agencies in this regard.
 
-## **GLOSSARY**
+## GLOSSARY
 
 | Term | Definition |
 | --- | --- |
@@ -163,9 +163,8 @@ Changes to the planning system and legislative framework may be required to deli
 | NDP | National Development Plan |
 | NIFIT | National Investment Framework for Transport in Ireland |
 
-|  |  |
-| --- | --- |
 | NPF | National Planning Framework |
+| --- | --- |
 | NTA | National Transport Authority |
 | NTP | National Technology Park |
 | Passive Supervision | Informal Security provided by activity and overlooking |
@@ -184,7 +183,6 @@ Changes to the planning system and legislative framework may be required to deli
 | TfI | Transport for Ireland - the national transport brand |
 | TII | Transport Infrastructure Ireland - Agency responsible for National Roads |
 | TOD | Transit-Oriented Development - Development based on high levels of transport accessibility |
-|  |  |
 
 ![](assets/p243-f01.webp)
 

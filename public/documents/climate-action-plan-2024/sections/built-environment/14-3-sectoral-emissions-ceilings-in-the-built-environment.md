@@ -11,7 +11,7 @@ Table 14.3 – Required Level of Decarbonisation for Carbon Budgets 1 and 2
 
 To achieve these highly ambitious targets, we must significantly and urgently reduce the use of all fossil fuels (coal, natural gas, oil, and peat) and improve energy efficiency in our buildings. A continued expansion in retrofit activity will underpin this reduction, with resulting benefits for all householders in terms of efficiency, comfort, health and wellbeing. All buildings will need to switch to heat pumps, efficient district heating or other renewable sources by 2050 to meet our National Climate Objective. This will require, over time, the ending of new gas connections, and a restriction on the installation of new fossil fuel heating systems in new or refurbished buildings, as alternative heating sources become increasingly viable for consumers. The publication of a National Heat Policy Statement in 2024 will, drawing on the evidence of the National Heat Study, set out the overarching approach to decarbonising the heat sector in Ireland.
 
-93 https://www.cso.ie/en/releasesandpublications/ep/p-dber/ domesticbuildingenergyratingsquarter22023/#:~:text=The%20number%20of%20domestic%20 building,Table%20A%20and%20Table%209).
+<sup>93</sup> https://www.cso.ie/en/releasesandpublications/ep/p-dber/ domesticbuildingenergyratingsquarter22023/#:~:text=The%20number%20of%20domestic%20 building,Table%20A%20and%20Table%209).
 
 Table 14.4 – Required Level of Decarbonisation for Sector
 

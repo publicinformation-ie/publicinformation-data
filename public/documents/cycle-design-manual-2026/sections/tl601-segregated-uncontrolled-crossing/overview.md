@@ -2,7 +2,7 @@
 
 ![](assets/p275-f01.webp)
 
-## **NOTES:**
+## NOTES:
 
 - 1. Uncontrolled crossing of carriageways with low traffic speeds/volumes (refer to section 4.5.2).
 - 2. Preferred uncontrolled crossing layout as segregation between pedestrians and cyclists is maintained.
@@ -13,11 +13,11 @@
 - 7. Public lighting should be provided at the crossing.
 - 8. Bollards may be considered where access control is required.
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
-## **KEY DIMENSIONS**
+## KEY DIMENSIONS
 
-## **KEY FEATURES**
+## KEY FEATURES
 
 ![](assets/p275-f02.webp)
 
@@ -33,13 +33,13 @@
 
 RRM 036 M 115C
 
-RRM 001 RRM 022 **A** **B**
+RRM 001 RRM 022 **A B**
 
-RRM 021 RRM 018C **C** **D**
+RRM 021 RRM 018C **C D**
 
 ![](assets/p275-f03.webp)
 
-RPC 001B RRM 023 **E** **F**
+RPC 001B RRM 023 **E F**
 
 Lighting column
 

@@ -6,13 +6,13 @@ Established in 2009, the NTA oversees the development of the public transport ne
 
 The NTA has several functions when it comes to public transport:
 
-## **Public Service Obligation (PSO) Services**
+## Public Service Obligation (PSO) Services
 
 Each year NTA makes funding available to public transport operators for the provision of socially necessary public transport services in Ireland. Operators including Bus Éireann, larnród Éireann, Dublin Bus, Transdev and Go-Ahead Ireland provide these Public Service Obligation (PSO) services, under contract to the NTA.
 
 The NTA not only monitors the delivery of the PSO network, but pro-actively works with operators to improve the effectiveness of existing services and to introduce new ones to meet changing needs. The PSO network includes city and town bus services, longer distance routes connecting towns and villages, as well as local services linking rural areas to nearby towns and villages.
 
-## **Licensed Public Passenger Services**
+## Licensed Public Passenger Services
 
 Under the Public Transport Regulation Act 2009 (PTR Act 2009), the NTA is responsible for licensing of public bus passenger services. Licensed public bus passenger services are often called 'commercial bus services', as they are operated without any public subsidy from the NTA. Commercial bus services provide services on a significant proportion of the interurban and regional public transport network providing connections into cities and other major destinations such as large towns and airports. Commercial bus services also provide connections to rural towns and villages.
 

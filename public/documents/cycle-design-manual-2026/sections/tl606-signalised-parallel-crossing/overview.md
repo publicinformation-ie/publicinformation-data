@@ -15,9 +15,9 @@
 - Consider presence detection for cyclists and/or pedestrians
 - 10. Bollards may be considered where access control is required.
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
 #### TRAFFIC SIGNAL HEADS
 
@@ -59,7 +59,7 @@ Push Button Unit 📢 (facing cyclist)
 
 ![](assets/p282-f05.webp)
 
-## **TL606 Signalised Parallel Crossing**
+## TL606 Signalised Parallel Crossing
 
 ## Cyclist perspective view approaching road crossing
 
@@ -76,7 +76,7 @@ Push Button Unit 📢 (facing cyclist)
 
 ![](assets/p283-f02.webp)
 
-## **TL606 Signalised Parallel Crossing**
+## TL606 Signalised Parallel Crossing
 
 Crossing approach from driver perspective
 

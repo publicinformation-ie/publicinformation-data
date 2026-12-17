@@ -1,8 +1,8 @@
 # Agriculture
 
-## **2** **Agriculture**
+## 2 Agriculture
 
-### **Agriculture Emissions Context**
+### Agriculture Emissions Context
 
 Share of GHGs in Ireland in 2021 33.33%
 
@@ -72,8 +72,8 @@ Encourage extensive livestock farming practices through eco-schemes
 
 Proposal for a cow reduction or an exit scheme
 
-### *In Focus in Q1 2023:* *Agriculture*
+### *In Focus in Q1 2023: Agriculture*
 
 **Did You Know?** A number of payment and support schemes opened to farmers in Q1 2023 under Ireland's new Common Agricultural Policy Strategic Plan. This will continue supporting farm incomes in producing world class, safe and sustainable food, and help us achieve climate and environment ambitions. By structuring farm payments with climate action in mind, farmers can now apply to schemes that help to reduce emissions, limit pollution, restore biodiversity and sequester carbon.
 
-**What's** **new?** The €1.5billion Agri-Climate Rural Environment Scheme (ACRES) in particular (AG/23/11) will help to improve biodiversity, climate, air and water quality through both national and area-based actions. In Q1, 46,000 applications were received and approved by DAFM. This enabled the achievement of a number of related LULUCF actions in CAP23, allowing farmers to receive funding for, among other things, the planting of cover crops to help stop soil erosion (LU/23/4), improving carbon sequestration on mineral grasslands (LU/23/7), low input peat soils management (LU/23/10) and tree and hedgerow planting (LU/23/21).
+**What's new?** The €1.5billion Agri-Climate Rural Environment Scheme (ACRES) in particular (AG/23/11) will help to improve biodiversity, climate, air and water quality through both national and area-based actions. In Q1, 46,000 applications were received and approved by DAFM. This enabled the achievement of a number of related LULUCF actions in CAP23, allowing farmers to receive funding for, among other things, the planting of cover crops to help stop soil erosion (LU/23/4), improving carbon sequestration on mineral grasslands (LU/23/7), low input peat soils management (LU/23/10) and tree and hedgerow planting (LU/23/21).

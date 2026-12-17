@@ -1,6 +1,6 @@
 # Buildings
 
-## **5** **Buildings**
+## 5 Buildings
 
 Share of GHGs in Ireland in 2022
 
@@ -79,19 +79,19 @@ Rollout of solar panels on all schools
 
 Rollout of Pathfinder Programme for cost effective public sector retrofitting
 
-#### *High Impact Action Complete in Q4* *2023: Buildings*
+### *High Impact Action Complete in Q4 2023: Buildings*
 
 **Did You Know?** Under action BE/23/5 in CAP23, DECC committed to provide a record budget allocation for SEAI residential and community retrofit schemes in 2023. This was confirmed in Q4, with preliminary data showing significant growth in the delivery of home energy upgrades supported by SEAI grants. Across schemes, over 47,800 property upgrades were supported in 2023 - a 76% increase on 2022. Of which, over 17,400 were upgraded to a Building Energy Rating of B2 or better - a 106% increase on 2022.
 
 **What's new?** Completion and continuation of this action is important to drive retrofit demand and activity at scale and support homeowners, businesses, and community organisations in the climate neutral transition. This will help to reduce emissions from buildings and create a host of additional benefits for occupants including warmer, more comfortable places to live and work, as well as helping to lower energy bills. 64,300 applications for grant support were received by SEAI in 2023 equating to a 28% increase on 2022 levels. This indicates a strong pipeline of works for 2024.
 
-### *High Impact Action Delayed in Q4* *2023: Buildings*
+### *High Impact Action Delayed in Q4 2023: Buildings*
 
 **Did You Know?** A National Heat Policy Statement was due to publish in Q4 2023 under action BE/23/26. This Statement intended to build on findings of the National Heat Study conducted by SEAI that identified the options available to decarbonise Ireland's energy used for heating and cooling homes, businesses and industry. Screening on the Heat Policy Statement completed in Q4, and the outcome identified that a full Strategic Environmental Assessment (SEA) / Appropriate Assessment (AA) is required. Initial statutory consultations are progressing, but this delayed the finalisation of the Statement in Q4 as originally intended.
 
 **Why is it needed?** A National Heat Policy Statement is essential to provide clarity on planned pathways towards climate neutrality for Irish buildings. This includes, among other elements, decisions on the future use of fossil fuels in buildings, with implications for refurbishments, fuel purchases, renewable heat planning and planned boiler replacements. The publication of the Statement is essential to outline, to all stakeholders, the comprehensive approach to decarbonising the heat sector in Ireland.
 
-#### *High Impact Action Delayed in Q4 2023:* **Buildings** **(Commercial)**
+### *High Impact Action Delayed in Q4 2023:* **Buildings (Commercial)**
 
 **Did You Know?** In CAP23, under the action BE/23/31, DETE were to develop a detailed roadmap for long-term decarbonisation of commercial buildings. This action is delayed but is expected to publish shortly once approved by the Commercial Built Environment Working Group and presented to Government for information. This is expected by the end of Q1 2024.
 

@@ -2,7 +2,7 @@
 
 ![](assets/p186-f02.webp)
 
-## ¨ **6.4 Locating On-Street** **Short Stay Parking**
+## ¨ **6.4 Locating On-Street Short Stay Parking**
 
 The following should be taken into consideration when determining the location of on-street cycle parking.
 

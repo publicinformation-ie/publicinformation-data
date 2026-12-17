@@ -13,7 +13,7 @@
 | Foreword | | |
 | --- | --- | --- |
 | Glossary of Acronyms | 10 |
-| Executive Summary | | | |
+| Executive Summary | | |
 | 1. The Critical Nature of the Challenge | | |
 | 1.1 | Introduction | 25 |
 | 1.2 | Human Influence | 25 |

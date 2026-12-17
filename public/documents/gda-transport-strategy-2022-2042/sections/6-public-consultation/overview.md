@@ -1,20 +1,20 @@
 # Public Consultation
 
-## **6.Public Consultation**
+## 6.Public Consultation
 
-### 6.1 Pre-Draft Consultation
+## 6.1 Pre-Draft Consultation
 
-*"We should re-engineer our towns and cities for*  *public transport, cyclists and pedestrians and invest in*  *sustainable transport solutions that meet the needs of*  *rural and urban communities. For example, the concept*  *of the '15-minute city' is receiving greater attention as*  *a means to reduce congestion, enhance public spaces,*  *revitalise local economies, increase public transport*  *efficiency and improve quality of life.*
+*"We should re-engineer our towns and cities for public transport, cyclists and pedestrians and invest in sustainable transport solutions that meet the needs of rural and urban communities. For example, the concept of the '15-minute city' is receiving greater attention as a means to reduce congestion, enhance public spaces, revitalise local economies, increase public transport efficiency and improve quality of life.*
 
 The views and opinions of the public and stakeholders in the development of the draft Strategy was considered a central element of the process. Section 12 (8) of the Dublin Transport Authority Act sets out the requirement to engage with a number of stakeholders and members of the public at the outset during the preparation of the draft Strategy.
 
 To this end, the NTA prepared a Pre-Draft Issues Paper in November 2020. This Issues Paper highlighted some of the main considerations and opportunities for the new Transport Strategy, and sought public and stakeholder input into its development at the inception stage.
 
-*Furthermore, open public spaces in the GDA should be*  *realigned to apply more sustainable travel measures such*  *as additional pedestrian crossings, cycle facilities and bus*  *routes to increase sustainable accessibility and allow our*  *public spaces to be used in a more sustainable way."*
+*Furthermore, open public spaces in the GDA should be realigned to apply more sustainable travel measures such as additional pedestrian crossings, cycle facilities and bus routes to increase sustainable accessibility and allow our public spaces to be used in a more sustainable way."*
 
 A full Public Consultation then commenced from 23rd November 2020 to 22nd January 2021, and the public were asked to assist in the development of the strategy goals and objectives, and to help identify transport requirements and opportunities. Parallel to this a list of key stakeholders were contacted and asked for their views.
 
-*Engineers Ireland – Pre-draft Submission on the Transport*  *Strategy, January 2020*
+*Engineers Ireland – Pre-draft Submission on the Transport Strategy, January 2020*
 
 Paper were prepared, and direct contact was made with various Disability Groups.
 
@@ -41,7 +41,7 @@ In summary the main issues raised were as follows:
 
 All of the submissions were carefully considered and taken into account in the development of the Transport Strategy.
 
-### 6.2 Consultation on the Draft Strategy
+## 6.2 Consultation on the Draft Strategy
 
 - y Preliminary Equality Impact Assessment;
 - y Pre-Draft Public Consultation Report;
@@ -50,7 +50,7 @@ All of the submissions were carefully considered and taken into account in the d
 - y 5 Transport Scheme Studies; and
 - y 4 Studies of Specific Transport Sectors
 
-### **6.2.1** **The Consultation Exercise**
+### 6.2.1 The Consultation Exercise
 
 The Draft Transport Strategy was published on the 9th November for an 8 week consultation period. As another wave of the pandemic emerged at this time and work-from-home advice was reinstated, this consultation was undertaken on a virtual basis.
 
@@ -82,7 +82,7 @@ The strategy was available to view in the NTA's offices which were opened to the
 - **15.** Equality in Transport; and
 - **16.** Enforcement of Traffic Laws.
 
-### **6.2.2The Main Issues Raised**
+### 6.2.2The Main Issues Raised
 
 Clearly with over 1,000 submissions, a vast array of issues emerged. A number of campaigns emerged in a similar manner to the pre-draft stage, with a focus on individual project-level considerations.
 
@@ -104,7 +104,7 @@ The main issues raised were as follows:
 - **12.** New Rail Stations;
 - **13.** Accessibility and Catering for Disabled People;
 
-### **6.2.3NTA Response**
+### 6.2.3NTA Response
 
 The NTA Strategy Team reviewed each submission. The submissions were then summarised using the online portal, focussing on those elements of each submission which sought a specific change to the transport strategy. These suggested changes were considered and a response drafted to each.
 

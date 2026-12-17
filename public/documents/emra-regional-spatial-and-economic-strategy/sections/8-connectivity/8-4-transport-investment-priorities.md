@@ -3,7 +3,7 @@
 Major transport infrastructure investments, identified in the Project Ireland 2040
 - National Development Plan, have an important role in enabling the sustainable and balanced development of the Region over the period of the RSES.
 
-## **Table 8.2: Rail Projects for the Region**
+## Table 8.2: Rail Projects for the Region
 
 DART Expansion Programme - new infrastructure and electrification of existing lines, including provision of electrified services to Drogheda or further north on the Northern Line, Celbridge-Hazelhatch or further south on the Kildare Line, Maynooth and M3 Parkway on the Maynooth/Sligo Line, while continuing to improve DART services on the South-Eastern Line as far south as Greystones
 
@@ -29,11 +29,11 @@ Complete construction of Metrolink from Swords to Sandyford and consider undergr
 
 LUAS Green Line Capacity Enhancement in advance of Metrolink.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
 Undertake appraisal, planning and design of LUAS network expansion to Bray, Finglas, Lucan and Poolbeg.
 
-## **Rail Infrastructure**
+## Rail Infrastructure
 
 Undertake assessment, and, if appropriate, planning and design of LUAS network expansion to Hazelhatch and Booterstown.
 
@@ -43,7 +43,7 @@ In principle there is a need to carry out an evaluation of underground metro rou
 
 ![](assets/p190-f01.webp)
 
-## **Strategic Road Network**
+## Strategic Road Network
 
 ## Bus
 
@@ -51,27 +51,27 @@ Within the Dublin Metropolitan Area, investment in bus infrastructure and servic
 
 The quality of the strategic road network and connectivity to it, within the Region has been substantially improved over the last two decades, with many large-scale road schemes being completed and/or nearing completion. The NDP recognises the importance of achieving steady-state maintenance and safety of the National Roads network as a priority in order to ensure that the existing extensive transport networks, which have been greatly enhanced over the last two decades, are maintained to a high level to ensure high quality levels of service, accessibility and connectivity for transport users.
 
-## **REGIONAL POLICY OBJECTIVE:**
+## REGIONAL POLICY OBJECTIVE:
 
 The RSES recognises the importance of maintaining, improving and protecting the strategic function of the key transport corridors including the imperative to improve and protect the strategic function of the Dublin to Belfast road corridor, which forms part of the TEN-T core network.
 
-## **Bus Infrastructure**
+## Bus Infrastructure
 
 RPO 8.9: The RSES supports delivery of the bus projects set out in Table 8.3 subject to the outcome of appropriate environmental assessment and the planning process.
 
 It is not intended to establish an exhaustive list of schemes for development over the period of the RSES especially with regard to maintenance and management of the Region's roads network. Instead, it is intended that road schemes are developed in accordance with Guidelines on a Common Appraisal Framework for Transport Projects and Programmes for the Department of Transport, Tourism and Sport in accordance with the general objectives of the RSES and the NTA's Transport Strategy for the Greater Dublin Area.
 
-## **Table 8.3: Bus Projects for the Region**
+## Table 8.3: Bus Projects for the Region
 
 Core Bus Corridors comprising 16 radial routes and 3 orbital routes in Dublin
 
 Regional Bus Corridors connecting the major regional settlements to Dublin
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
 Dublin Metropolitan Bus Network Review
 
-## **Investment in Improved Strategic Road Connectivity**
+## Investment in Improved Strategic Road Connectivity
 
 Network reviews for the largest settlements across EMRA, with a view to providing local bus services
 
@@ -91,13 +91,13 @@ Improvements to bus waiting facilities
 
 Integrated timetabling of bus and rail into a coherent national and regional network.
 
-## **Table 8.4: Road Projects for the Region**
+## Table 8.4: Road Projects for the Region
 
-## **REGIONAL POLICY OBJECTIVE:**
+## REGIONAL POLICY OBJECTIVE:
 
 M7 Naas to Newbridge bypass widening, Osberstown Interchange and Sallins Bypass
 
-## **Dublin - Belfast Economic Corridor**
+## Dublin - Belfast Economic Corridor
 
 N2 Slane Bypass
 
@@ -115,7 +115,7 @@ M4 Mullingar to Longford (and Sligo)
 
 M11 from Jn 4 M50 to Kilmacanogue
 
-## **Rural Transport**
+## Rural Transport
 
 N3 Clonee to M50
 
@@ -140,27 +140,27 @@ In addition, long term protection shall remain for the Eastern Bypass and the Le
 - increase patronage among children and young people; and
 - encourage innovation in the service.
 
-## **Dublin - Belfast Economic Corridor**
+## Dublin - Belfast Economic Corridor
 
 The Dublin - Belfast Economic Corridor comprises an internationally important spine connecting the two largest settlements on the island of Ireland via the regional growth centres of Drogheda, Dundalk and Newry.
 
 The RSES will promote the strategic function of the Dublin to Belfast corridor as a driver for regional economic development within the Region. This needs to be supported through targeted investment in transport infrastructure and services in connecting major urban centres and international gateways, complementing and maintaining its function as part of the EU TEN-T core network. The EMRA is seeking to promote public transport-based development on the Dublin – Belfast Economic Corridor (see Chapter 6 Economy and Employment).
 
-## **REGIONAL POLICY OBJECTIVE:**
+## REGIONAL POLICY OBJECTIVE:
 
-## **Rural Transport Programme**
+## Rural Transport Programme
 
 RPO 8.13: Support the Local Link Rural Transport Programme throughout rural areas of the Region.
 
-## **Park and Ride**
+## Park and Ride
 
-## **Walking and Cycling**
+## Walking and Cycling
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
 The following walking and cycling objectives will guide investment in the EMRA:
 
-## **Park and Ride**
+## Park and Ride
 
 - Delivery of the cycle network set out in the NTA Greater Dublin Area Cycle Network Plan inclusive of key commuter routes and urban greenways on the canal, river and coastal corridors
 - Delivery of the National Cycle Plan within the Region inclusive of the Greenway and Blueway projects

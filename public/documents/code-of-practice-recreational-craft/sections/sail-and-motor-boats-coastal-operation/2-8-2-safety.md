@@ -1,6 +1,6 @@
 # Safety
 
-**Dive boat operators should be**  **competent in the following:**
+**Dive boat operators should be competent in the following:**
 
 - Be familiar with and experienced in "picking up divers", recovery of equipment procedure in the water, and relevant hand signals.
 - Be aware of procedures for missing diver and missing pair of divers on the surface.

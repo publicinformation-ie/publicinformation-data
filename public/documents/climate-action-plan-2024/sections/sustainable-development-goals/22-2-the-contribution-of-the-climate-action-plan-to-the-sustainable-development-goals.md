@@ -10,15 +10,14 @@ The findings of the assessment highlight that all 17 SDGs are being progressed b
 
 Where targets are not being progressed under CAP24, this is generally because:
 
-- ` They do not fall under the policy remit of CAP24 and are being progressed under other, more relevant national policies;141
-- ` They are international in focus and being progressed under Ireland's foreign or international development policies142 and/or through international agreements and/ or legislation.
+- ` They do not fall under the policy remit of CAP24 and are being progressed under other, more relevant national policies;<sup>141</sup>
+- ` They are international in focus and being progressed under Ireland's foreign or international development policies<sup>142</sup> and/or through international agreements and/ or legislation.
 
 The top 5 overall SDGs which CAP24 is contributing to include:
 
 | I | 3 : | CTION | E |  |
 | --- | --- | --- | --- | --- |
 |  |  | S. | 7 |  |
-|  |  |  |  |  |
 
 SDG 13 Climate Action The actions set out in CAP24 progress all 5 targets under SDG 13
 
@@ -49,9 +48,9 @@ The assessment also pointed to a number of key themes arising across chapters in
 - ` The integration of climate change measures into national policies, strategies and planning (target 13.2);
 - ` Building the resilience of the poor and those in vulnerable situations, and reducing their exposure and vulnerability to climate-related extreme events and other economic, social and environmental shocks and disasters (target 1.5);
 
-141 For example; access to sexual and greater access to reproductive health care under *The National Sexual*  *Health Strategy 2015-2020*; strengthening the prevention and treatment of substance abuse, through the national drugs strategy, *Reducing Harm, Supporting Recovery 2017 – 2025* and protection and conservation of biodiversity under the *National Biodiversity Action Plan*, etc.
+<sup>141</sup> For example; access to sexual and greater access to reproductive health care under *The National Sexual Health Strategy 2015-2020*; strengthening the prevention and treatment of substance abuse, through the national drugs strategy, *Reducing Harm, Supporting Recovery 2017 – 2025* and protection and conservation of biodiversity under the *National Biodiversity Action Plan*, etc.
 
-142 See for example: A Better World, Ireland's policy for international development; and The Global Island, Ireland's foreign policy
+<sup>142</sup> See for example: A Better World, Ireland's policy for international development; and The Global Island, Ireland's foreign policy
 
 - ` Sustaining per capita economic growth in accordance with national circumstances (target 8.1);
 - ` Improving education, awareness-raising and human and institutional capacity on climate change mitigation, adaption, impact reduction and early warning (target 13.3);

@@ -87,9 +87,8 @@ Light Blue 2024 High-Level Action
 
 ## Glossary of Acronyms
 
-|  |  |
-| --- | --- |
 | CRU | Commission for Regulation of Utilities |
+| --- | --- |
 | C&V | Community and Voluntary |
 | DART | Dublin Area Rapid Transit |
 | DAFM | Department of Agriculture, Food and Marine |
@@ -200,7 +199,7 @@ Graphic from page 6
 | LAWPRO | Local Authority Waters Programme |
 | LDA | Land Development Agency |
 | LEU | Large Energy User |
-| LGV | Large Goods Vehicle | | | |
+| LGV | Large Goods Vehicle |
 | MAC | Maritime Area Consent |
 | MACC | Marginal Abatement Cost Curve |
 | MCCS | Midlands Carbon Capture Study |

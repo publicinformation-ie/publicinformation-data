@@ -1,6 +1,6 @@
 # Agriculture
 
-## **2** **Agriculture**
+## 2 Agriculture
 
 Agriculture was responsible for 34% of national emissions in 2023 (percentage of total emissions, including LULUCF), making it the largest GHG emitting sector in Ireland. This figure excludes additional agriculture-related emissions from grasslands used for farming which is accounted for in the LULUCF sector. In 2023, agricultural emissions decreased to 20.78 MtCO2eq, driven by reductions in fertiliser use, liming and decreased milk
 
@@ -49,13 +49,13 @@ Industry agreement for tracking the use of methane reducing ingredients
 
 ![](assets/p014-f06.webp)
 
-#### **Agriculture** **–** **Delayed CAP24 Q2 Action**
+### Agriculture – Delayed CAP24 Q2 Action
 
 **Did you know?** A draft Carbon Farming Framework was due to publish for public consultation in Q2 2024 under AG/24/26. This action, while delayed, has repositioned its timeline in line with EU regulation publication. In December, the Carbon Removals and Carbon Farming (CRCF) Regulation was published, establishing the first-ever EU-wide voluntary framework for certifying carbon removals, carbon farming and carbon storage in products. The advanced draft of the principles required for the development of an Irish carbon farming framework will publish for consultation shortly. Consultation results will feed into the development of a National Carbon Farming Framework, now anticipated for delivery by Q3 2025.
 
-**Why is it needed?** With the correct methodologies, a successful carbon farming framework can enable sustainable farming practices. It could facilitate, measure and ultimately reward farmers for sequestering CO2 in soils, hedgerows and trees ('carbon farming') as well as for providing other natural benefits such as air and water filtration, biodiversity and flood protection, and climate regulation ('ecosystem services'). The EU anticipate that carbon farming has the potential to remove several hundred million tonnes of CO2 per annum by 2030 which will be critical to achieving climate neutrality across Member States. Finalising a policy position on what carbon farming could look like in Ireland is important to progress to its implementation in practice.
+**Why is it needed?** With the correct methodologies, a successful carbon farming framework can enable sustainable farming practices. It could facilitate, measure and ultimately reward farmers for sequestering CO<sup>2</sup> in soils, hedgerows and trees ('carbon farming') as well as for providing other natural benefits such as air and water filtration, biodiversity and flood protection, and climate regulation ('ecosystem services'). The EU anticipate that carbon farming has the potential to remove several hundred million tonnes of CO<sup>2</sup> per annum by 2030 which will be critical to achieving climate neutrality across Member States. Finalising a policy position on what carbon farming could look like in Ireland is important to progress to its implementation in practice.
 
-#### **Agriculture** **–** **Delayed CAP24 Q3 Action**
+### Agriculture – Delayed CAP24 Q3 Action
 
 **Did you know?** Under AG/24/10, DAFM were due to develop a detailed implementation plan to translate the Teagasc 2023 Marginal Abatement Cost Curve (MACC) and incorporate new actions into the Climate Action Plan. While some new actions from the MACC are drafted for inclusion in CAP25, DECC did not publish this document by the end of Q4 due to the change in Government. Provisional changes to the agricultural inventory in the EPA emissions projections of July 2024 have also resulted in the need for additional work to complete this action. The output of this will be incorporated into an updated emissions reduction pathway for the agriculture sector, and will be incorporated into CAP26.
 

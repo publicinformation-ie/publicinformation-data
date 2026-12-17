@@ -1,6 +1,6 @@
 # Customer Experience
 
-## **TII** **recognises** **the** **need** **for** **a** **customer-centric** **approach** **when** **planning** **for** **the** **National** **Roads** **network.**
+## TII recognises the need for a customer-centric approach when planning for the National Roads network.
 
 A diverse range of customers use the National Roads in different ways and for different reasons. These include regular users of National Roads, and includes those who do not directly use it but benefit from it, e.g., a household receiving deliveries. It is important to understand evolving customer needs and acquire better insight into the wide spectrum of customer expectations, mode preferences and purposes.
 

@@ -11,11 +11,11 @@
 - 5. Radii will depend on cycle design speed (see section 4.1.2).
 - 6. Ensure push buttons are accessible to all cyclists (see section 4.4.5).
 
-### **TRAFFIC SIGNAL HEADS**
+### TRAFFIC SIGNAL HEADS
 
-### **KEY DIMENSIONS**
+### KEY DIMENSIONS
 
-### **KEY FEATURES**
+### KEY FEATURES
 
 ## ROAD MARKINGS (Refer to TSM Chapter 7)
 

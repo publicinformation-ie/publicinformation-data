@@ -2,13 +2,13 @@
 
 Figure 9.2 Healthy Placemaking Stategy
 
-## **Recreation and Open Space**
+## Recreation and Open Space
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
 The focus on compact growth and increased densities in urban areas will require a greater alignment between the development of communities and the provision and planning of open space to provide for the recreational and amenity needs of communities. The RSES supports the preparation of open space and parks strategies by local authorities, and for enhanced cross boundary collaboration to provide for a hierarchy of open space provision including regional scale open space and recreational facilities.
 
-## **Healthy Placemaking**
+## Healthy Placemaking
 
 RPO 9.10 In planning for the creation of healthy and to the car and to prioritise and promote cycling and walking in the design of streets and public spaces. Local authorities shall have regard to the Guiding Principles for 'Healthy Placemaking' and 'Integration of Land Use and Transport' as set out in the RSES and to national policy as set out in 'Sustainable Residential Development in Urban Areas' and the 'Design Manual for Urban Roads and Streets (DMURS)'.
 
@@ -24,17 +24,17 @@ RPO 9.13: Local authorities and relevant agencies shall ensure that new social i
 
 ## CASE STUDY:
 
-## **GBI Health**
+## GBI Health
 
 Research has shown that people in areas with more GBI (Green and Blue Infrastructure) tend to be healthier. GBI Health is a research project by NUI Maynooth, University College Dublin and the Eastern and Midland Regional Assembly that applied a health led approach to examine the strength of the effect that different types of GBI e.g. rivers versus parks, can have on human health.
 
 This research carried out an audit of Irish health data to identify areas of low and high health outcomes and used GIS mapping to determine what types of GBI were present at multiple scales (neighbourhood to region). The results of the spatial analysis and statistical modelling confirmed associations of good health outcomes with the presence of GBI and associations of poor health outcomes with lower levels of GBI. The results found stronger associations with green rather than with blue space.
 
-## **GUIDING PRINCIPLES**
+## GUIDING PRINCIPLES
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Recreation and Open Space**
+## Recreation and Open Space
 
 In planning for recreation and open space local authorities should follow these Guiding Principles:
 

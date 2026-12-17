@@ -1,6 +1,6 @@
 # Buildings
 
-## **5** **Buildings**
+## 5 Buildings
 
 Share of GHGs in Ireland in 2022
 
@@ -20,7 +20,7 @@ For Commercial and Public Services, a decrease of 19 - 49% is projected (Figures
 ![Figure 10 Emissions projections for Commercial and Public Services, 2018 - 2030 (EPA, 2023)](assets/p020-f01.webp)
 ![Figure 9 Projected emissions from Commercial and Public Services (EPA, 2023)](assets/p020-f02.webp)
 
-#### *High Impact Action Completed* *in Q2* *2023: Buildings*
+### *High Impact Action Completed in Q2 2023: Buildings*
 
 **Did You Know?** The National Retrofit Plan sets ambitious targets to improve energy use in Irish housing and reduce residential sector emissions. Retrofitting will also improve the health and comfort of a home and reduce energy bills. However, it requires significant investment from both homeowners and the State to do this. This can be a challenge, particularly with the national target of upgrading at least 500,000 homes by 2030.
 
@@ -28,7 +28,7 @@ For Commercial and Public Services, a decrease of 19 - 49% is projected (Figures
 
 ![](assets/p021-f01.webp)
 
-#### Gap to Target
+### Gap to Target
 
 ![](assets/p021-f02.webp)
 
@@ -109,7 +109,7 @@ Rollout of solar panels on all schools
 
 Rollout of Pathfinder Programme for cost effective public sector retrofitting
 
-#### *High Impact Action Delayed* *in Q2* *2023: Buildings*
+### *High Impact Action Delayed in Q2 2023: Buildings*
 
 **Did You Know?** Action BE/23/31/B under CAP 23 aimed to launch a new non-domestic retrofit scheme aimed at small- and medium- sized enterprises (SMEs) to provide a tailored pathway to support retrofit activity in local businesses. This action has been delayed for Q2 due to the IT support system for the scheme not being complete on time.
 

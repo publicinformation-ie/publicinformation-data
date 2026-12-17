@@ -22,17 +22,17 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-## **Legacy Actions**
+## Legacy Actions
 
 **Q2**
 
-- **Publish National Demand Management**  **Strategy**
-- **Publish Policy Statement on Mobility**  **Hubs**
-- **Restore Shannon-Foynes to Limerick rail**  **freight line**
-- **Delivery of c.150 charging points under**  **the Destination Charge Point Scheme**
+- **Publish National Demand Management Strategy**
+- **Publish Policy Statement on Mobility Hubs**
+- **Restore Shannon-Foynes to Limerick rail freight line**
+- **Delivery of c.150 charging points under the Destination Charge Point Scheme**
 - **Progress renewable fuel legislation**
 
-**No new high impact reportable actions for**  **delivery this quarter**
+**No new high impact reportable actions for delivery this quarter**
 
 **Q3**
 
