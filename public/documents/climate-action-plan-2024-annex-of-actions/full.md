@@ -548,8 +548,6 @@ Increasing Use of Zero-emission Gas
 
 *Pages 39–51*
 
-#### BE │Built Environment (Residential)
-
 | Theme: Standards & Regulations | 2025 KPI: All new dwellings designed and constructed to Nearly Zero Energy Building (NZEB) standard 170,000 new dwellings using heat pumps | 2025 Abatement Potential: 0.3 MtCO eq. 2 |
 | --- | --- | --- |
 | Measure: Standards and Regulations |  |  |

@@ -1,0 +1,15 @@
+# Background
+
+The actions and objectives set out in this Climate Action Plan (CAP24) also contribute to the progression of Ireland's commitment to achieving the 2030 Agenda for Sustainable Development.
+
+In September 2015, all 193 UN Member States, including Ireland, adopted the Sustainable Development Goals (SDGs) to 'end poverty, protect the planet and ensure prosperity for all' as part of the new agenda — Transforming Our World: the 2030 Agenda for Sustainable Development. This framework is made up of 17 SDGs and 169 targets. Ireland had a significant role in its development and adoption, as co-facilitator, together with Kenya, of the intergovernmental negotiations in September 2015.
+
+The 2023 SDG Summit was held in September 2023 during the United Nations General Assembly High-Level Week, marking the mid-point of the implementation of the 2030 Agenda. Heads of State and Government undertook a comprehensive review of the state of the SDGs, responding to the impact of multiple and interlocking crises facing the world, and providing high-level political guidance on transformative and accelerated actions leading up to the target year of 2030 for achieving the SDGs. Ireland was honoured to cofacilitate the negotiations on the Political Declaration for the SDG Summit this September reinvigorating the ambitious, global action needed to rescue the Goals and deliver progress for people and the planet by 2030. The Political Declaration was adopted at the opening of the SDG Summit. Ireland, together with EU Member States and likeminded countries sought to preserve the strong language in the 2030 Agenda on human rights and gender equality and proposed stronger language on climate change.
+
+In July 2023, Ireland presented its second Voluntary National Review (VNR) on the Sustainable Development Goals at the High-level Political Forum on Sustainable Development at the United Nations.
+
+The VNR, entitled *Building Back Better while Leaving No One Behind*, outlines the progress that Ireland is making in achieving the SDGs, and the range of national policies introduced by Government to support this national effort, in particular in the areas of education, employment and social protection, health, community engagement and inclusion, housing, climate action and circular economy.
+
+Many actions to achieve the SDGs are embedded in overarching national policies for recovery from the pandemic, including the Economic Recovery Plan, and the National Recovery and Resilience Plan, as well as policies and frameworks such as the Well-being Framework, Ireland's Climate Action Plan and those on the green and digital transitions, such as the National Retrofit Plan and Harnessing Digital – The Digital Ireland Framework.
+
+Ireland has integrated the SDGs into overseas development policy. A Better World: Ireland's Policy for International Development (2019) sets out our priorities, including reducing humanitarian need, supporting climate action, promoting gender equality, and strengthening governance, while reaching the furthest behind first.

@@ -59,6 +59,8 @@ from documents import load_documents
 from lib.cli_utils import add_doc_arg
 from lib.file_utils import (IncrementalWriter, append_error, append_errors, read_json,
                             write_json, write_status)
+from steps.assemble_html.cut import html_text, html_word_counts
+from steps.detect_structure.process import is_artefact_title
 
 STEP_NAME = "publish_bundles"
 # Where each document's actions.json is built before packing (see _load_actions).
@@ -79,7 +81,10 @@ STEP_DIR = Path(__file__).parent
 # 3.2.0 (track-pending-companion-documents): meta.json and index.json gain
 # `companions`; index.json companions also carry `last_checked_at` and
 # `check_outcome`.
-CONTRACT_VERSION = "3.2.0"
+# 3.3.0 (document-toc-and-section-titles): toc.json joins the bundle and loose
+# files; meta.json gains titles' source/confidence, table_word_count, number
+# and md_file; loose per-section Markdown; word counts defined.
+CONTRACT_VERSION = "3.3.0"
 
 # The bundle stylesheet (contract §4): written byte-identically as the
 # bundle's `style.css` and embedded in `full.html`. Sections-only since
@@ -145,37 +150,317 @@ def _page_span(pages) -> list:
     return [min(pages), max(pages)] if pages else [0, 0]
 
 
-def _chapters(record: dict, nodes_by_slug: dict) -> list:
-    """Group assemble_html's flat, ordered section list into the chapter
-    tree. A chapter's `order` is its detect_structure node's (as in 1.x),
-    falling back to its first section's; `source_pages` spans its sections."""
-    order: list = []
-    members: dict = {}
+DOMINANCE_THRESHOLD = 0.90
+_HEADING_ELEMENT_RE = re.compile(r"<h([1-6])[^>]*>(.*?)</h\1>", re.IGNORECASE | re.DOTALL)
+_NUMBERED_HEADING_RE = re.compile(r"^\d+(?:\.\d+)*\s")
+
+
+def _heading_texts(html: str) -> list:
+    return [html_text(body) for _level, body in _HEADING_ELEMENT_RE.findall(html or "")]
+
+
+def _first_derived_title(html: str) -> str | None:
+    """The first non-artefact h2-h4 heading in the HTML, 120 characters or fewer."""
+    for _level, body in _HEADING_ELEMENT_RE.findall(html or ""):
+        text = html_text(body)
+        if (text and len(text) <= 120 and not is_artefact_title(text)):
+            return text
+    return None
+
+
+def _page_label(pages) -> str:
+    pages = [int(p) for p in pages]
+    if not pages:
+        return "Page 0"
+    first, last = min(pages), max(pages)
+    return f"Page {first}" if first == last else f"Pages {first}–{last}"
+
+
+def _numbered_heading_candidates(html: str) -> list:
+    found = []
+    for text in _heading_texts(html):
+        if _NUMBERED_HEADING_RE.match(text) and text not in found:
+            found.append(text)
+    return found
+
+
+def _resolve_titles(record: dict, nodes_by_slug: dict, section_bodies: dict | None,
+                    section_titles: dict | None, problems: list | None):
+    """Resolve every chapter and section title (design D5).
+
+    Returns ({chapter_slug: (title, source, confidence)},
+             {section_key: (title, source, confidence)}). Curated titles win;
+    a non-artefact tree title is kept as its tree source; an artefact or
+    absent title derives from the first real heading, then a page label. The
+    synthetic `overview` section inherits its chapter; `front-matter` keeps
+    its fixed pipeline label (`derived`, `high`)."""
+    curated = section_titles or {}
+    bodies = section_bodies or {}
+    issues = problems if problems is not None else []
+    used_slugs = set()
+    groups: dict[str, list] = {}
     for section in record["sections"]:
-        if section["chapter"] not in members:
-            order.append(section["chapter"])
-            members[section["chapter"]] = []
-        members[section["chapter"]].append(section)
+        groups.setdefault(section["chapter"], []).append(section)
+    for slug in groups:
+        used_slugs.add(slug)
+        for sec in groups[slug]:
+            used_slugs.add(sec["slug"])
+
+    chapter_titles: dict = {}
+    section_titles_out: dict = {}
+
+    for chapter_slug, secs in groups.items():
+        secs = sorted(secs, key=lambda s: (s["source_pages"][0] if s["source_pages"] else 0,
+                                           s.get("order", 0)))
+        node = nodes_by_slug.get(chapter_slug)
+        is_front_matter = (len(secs) == 1
+                           and secs[0].get("key") == "front-matter/front-matter")
+        tree_title = (node.get("title") if node and node.get("title")
+                      else secs[0].get("chapter_title"))
+        tree_source = node.get("title_source", "source") if node else "source"
+        tree_artefact = (bool(node.get("artefact_title"))
+                         if node and "artefact_title" in node
+                         else is_artefact_title(tree_title, node.get("number") if node else None))
+
+        if is_front_matter:
+            chapter_res = (secs[0].get("chapter_title") or "Front Matter", "derived", "high")
+        elif chapter_slug in curated:
+            if tree_source == "override":
+                issues.append({
+                    "error_type": "ConflictingTitleOverride",
+                    "error_message": (f"section_titles and override.json both set a title for "
+                                      f"{chapter_slug!r}; section_titles wins"),
+                    "context": {"slug": chapter_slug}})
+            chapter_res = (curated[chapter_slug], "override", "high")
+        elif tree_title and not tree_artefact:
+            chapter_res = (tree_title, tree_source, "high")
+        else:
+            first_html = bodies.get(secs[0]["file"], "")
+            derived = _first_derived_title(first_html)
+            pages = [p for s in secs for p in s["source_pages"]]
+            chapter_res = ((derived, "derived", "low") if derived
+                           else (_page_label(pages), "derived", "low"))
+        chapter_titles[chapter_slug] = chapter_res
+
+        for sec in secs:
+            key = sec["key"]
+            sec_slug = sec["slug"]
+            sec_node = nodes_by_slug.get(sec_slug)
+            if is_front_matter:
+                section_titles_out[key] = (sec.get("title") or "Front Matter", "derived", "high")
+                continue
+            if sec_slug == "overview":
+                section_titles_out[key] = chapter_res
+                continue
+            sec_tree_title = (sec_node.get("title") if sec_node and sec_node.get("title")
+                              else sec.get("title"))
+            sec_tree_source = sec_node.get("title_source", "source") if sec_node else "source"
+            sec_artefact = (bool(sec_node.get("artefact_title"))
+                            if sec_node and "artefact_title" in sec_node
+                            else is_artefact_title(sec_tree_title,
+                                                   sec_node.get("number") if sec_node else None))
+            if sec_slug in curated:
+                if sec_tree_source == "override":
+                    issues.append({
+                        "error_type": "ConflictingTitleOverride",
+                        "error_message": (f"section_titles and override.json both set a title for "
+                                          f"{sec_slug!r}; section_titles wins"),
+                        "context": {"slug": sec_slug}})
+                section_titles_out[key] = (curated[sec_slug], "override", "high")
+            elif sec_tree_title and not sec_artefact:
+                section_titles_out[key] = (sec_tree_title, sec_tree_source, "high")
+            else:
+                derived = _first_derived_title(bodies.get(sec["file"], ""))
+                section_titles_out[key] = ((derived, "derived", "low") if derived
+                                           else (_page_label(sec["source_pages"]), "derived", "low"))
+
+    for slug in curated:
+        if slug not in used_slugs:
+            issues.append({
+                "error_type": "UnknownSectionTitleSlug",
+                "error_message": (f"section_titles names slug {slug!r}, which the published tree "
+                                  "does not contain; ignored"),
+                "context": {"slug": slug}})
+    return chapter_titles, section_titles_out
+
+
+def _apply_dominance(chapters: list, section_bodies: dict | None, problems: list) -> None:
+    """Lower `title_confidence` for dominant unstructured nodes and report
+    them for re-split review (design D7). Never changes boundaries."""
+    total = sum(chapter["word_count"] for chapter in chapters)
+    if total <= 0:
+        return
+    for chapter in chapters:
+        share = chapter["word_count"] / total
+        strong_sections = [s for s in chapter["sections"]
+                           if s["title_source"] in ("source", "override")]
+        chapter_dominant = share >= DOMINANCE_THRESHOLD and len(strong_sections) < 2
+        if chapter_dominant:
+            chapter["title_confidence"] = "low"
+            for section in chapter["sections"]:
+                section["title_confidence"] = "low"
+            html = "\n".join((section_bodies or {}).get(s["file"], "")
+                             for s in chapter["sections"])
+            problems.append({
+                "error_type": "DominantUnstructuredNode",
+                "error_message": (f"Chapter {chapter['slug']!r} holds {share:.0%} of the document's "
+                                  "words with fewer than two structured sections; review for a "
+                                  "re-split (informational, boundaries unchanged)."),
+                "context": {"slug": chapter["slug"], "kind": "chapter",
+                            "word_share": round(share, 3),
+                            "candidates": _numbered_heading_candidates(html)}})
+        for section in chapter["sections"]:
+            sec_share = section["word_count"] / total
+            if sec_share >= DOMINANCE_THRESHOLD:
+                section["title_confidence"] = "low"
+                if not chapter_dominant:
+                    html = (section_bodies or {}).get(section["file"], "")
+                    problems.append({
+                        "error_type": "DominantUnstructuredNode",
+                        "error_message": (f"Section {section['slug']!r} holds {sec_share:.0%} of "
+                                          "the document's words; review for a re-split "
+                                          "(informational, boundaries unchanged)."),
+                        "context": {"slug": section["slug"], "kind": "section",
+                                    "word_share": round(sec_share, 3),
+                                    "candidates": _numbered_heading_candidates(html)}})
+
+
+def _chapters(record: dict, nodes_by_slug: dict, *, section_bodies: dict | None = None,
+              section_titles: dict | None = None, problems: list | None = None) -> list:
+    """Build the chapter tree in source page order, with resolved titles,
+    word counts and positional `order` from the detect_structure node. The
+    printing number (`number`) is the detect_structure printed number, not the
+    positional index."""
+    groups: dict[str, list] = {}
+    chapter_order: list = []
+    for section in record["sections"]:
+        if section["chapter"] not in groups:
+            groups[section["chapter"]] = []
+            chapter_order.append(section["chapter"])
+        groups[section["chapter"]].append(section)
+    chapter_titles, section_titles_out = _resolve_titles(
+        record, nodes_by_slug, section_bodies, section_titles, problems)
+    bodies = section_bodies or {}
     chapters = []
-    for slug in order:
-        secs = members[slug]
+    for slug in chapter_order:
+        secs = sorted(groups[slug], key=lambda s: (
+            s["source_pages"][0] if s["source_pages"] else 0, s.get("order", 0)))
         node = nodes_by_slug.get(slug)
+        title, title_source, title_confidence = chapter_titles[slug]
+        sections = []
+        for s in secs:
+            html = bodies.get(s["file"])
+            if html is not None:
+                words, table_words = html_word_counts(html)
+            else:
+                words, table_words = int(s.get("word_count") or 0), 0
+            sec_title, sec_source, sec_confidence = section_titles_out[s["key"]]
+            sections.append({
+                "slug": s["slug"], "title": sec_title,
+                "title_source": sec_source, "title_confidence": sec_confidence,
+                "order": s["order"],
+                "file": s["file"], "source_pages": _page_span(s["source_pages"]),
+                "word_count": words, "table_word_count": table_words,
+                "md_file": f"sections/{slug}/{s['slug']}.md",
+                "assets": list(s["assets"]),
+                # Only sections with machine-read (OCR) text carry the key.
+                **({"ocr_pages": list(s["ocr_pages"])} if s.get("ocr_pages") else {}),
+            })
         pages = [p for s in secs for p in s["source_pages"]]
         chapters.append({
             "slug": slug,
-            "title": secs[0]["chapter_title"],
+            "title": title,
+            "title_source": title_source,
+            "title_confidence": title_confidence,
             "order": int(node["order"]) if node and "order" in node else secs[0]["order"],
-            "source_pages": [min(pages), max(pages)] if pages else [0, 0],
-            "sections": [{
-                "slug": s["slug"], "title": s["title"], "order": s["order"],
-                "file": s["file"], "source_pages": _page_span(s["source_pages"]),
-                "word_count": s["word_count"], "assets": list(s["assets"]),
-                # Only sections with machine-read (OCR) text carry the key.
-                **({"ocr_pages": list(s["ocr_pages"])} if s.get("ocr_pages") else {}),
-            } for s in secs],
+            "number": node.get("number") if node else None,
+            "source_pages": ([sections[0]["source_pages"][0], sections[-1]["source_pages"][1]]
+                             if sections else ([min(pages), max(pages)] if pages else [0, 0])),
+            "word_count": sum(s["word_count"] for s in sections),
+            "table_word_count": sum(s["table_word_count"] for s in sections),
+            "sections": sections,
         })
     chapters.sort(key=lambda c: c["order"])
+    _apply_dominance(chapters, section_bodies, problems if problems is not None else [])
     return chapters
+
+
+def action_counts(actions_doc: dict | None, chapter_slug: str, section_slug: str):
+    """`(action_count, action_count_by_theme)` for one section from its
+    actions.json; both None when the document has no actions.json. Rows with
+    null slugs match no section; a null sector is counted in the count but not
+    in the theme map."""
+    if actions_doc is None:
+        return None, None
+    rows = [a for a in actions_doc.get("actions") or []
+            if a.get("chapter_slug") == chapter_slug
+            and a.get("section_slug") == section_slug]
+    themes: dict = {}
+    for action in rows:
+        sector = action.get("sector")
+        if sector:
+            themes[sector] = themes.get(sector, 0) + 1
+    return len(rows), dict(sorted(themes.items()))
+
+
+def build_toc(meta: dict, actions_doc: dict | None = None,
+              printed_contents: list | None = None) -> dict:
+    """The per-document `toc.json` (contract §4), derived from meta.json so the
+    two cannot disagree. Keys are fixed and there are no timestamps, so two
+    builds give identical bytes."""
+    chapters = []
+    for chapter in meta["chapters"]:
+        sections = []
+        for section in chapter["sections"]:
+            count, themes = action_counts(actions_doc, chapter["slug"], section["slug"])
+            sections.append({
+                "slug": section["slug"],
+                "title": section["title"],
+                "title_source": section["title_source"],
+                "title_confidence": section["title_confidence"],
+                "source_pages": list(section["source_pages"]),
+                "word_count": section["word_count"],
+                "table_word_count": section["table_word_count"],
+                "action_count": count,
+                "action_count_by_theme": themes,
+                "md_file": section["md_file"],
+            })
+        if actions_doc is None:
+            chapter_count, chapter_themes = None, None
+        else:
+            chapter_count = sum(s["action_count"] for s in sections)
+            aggregated: dict = {}
+            for section in sections:
+                for code, value in (section["action_count_by_theme"] or {}).items():
+                    aggregated[code] = aggregated.get(code, 0) + value
+            chapter_themes = dict(sorted(aggregated.items()))
+        chapters.append({
+            "slug": chapter["slug"],
+            "title": chapter["title"],
+            "title_source": chapter["title_source"],
+            "title_confidence": chapter["title_confidence"],
+            "number": chapter.get("number"),
+            "source_pages": list(chapter["source_pages"]),
+            "word_count": chapter["word_count"],
+            "table_word_count": chapter["table_word_count"],
+            "action_count": chapter_count,
+            "action_count_by_theme": chapter_themes,
+            "sections": sections,
+        })
+    return {
+        "doc_slug": meta["doc_slug"],
+        "title": meta["title"],
+        "page_count": meta["page_count"],
+        "contract_version": CONTRACT_VERSION,
+        "printed_contents": list(printed_contents or []),
+        "chapters": chapters,
+    }
+
+
+def toc_json_text(toc: dict) -> str:
+    # Compact JSON keeps toc.json smaller than meta.json even with the
+    # printed_contents list; sorted keys and no timestamps keep it reproducible.
+    return json.dumps(toc, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
 
 
 def expected_action_count(companion: dict, actions_doc: dict | None) -> int | None:
@@ -224,13 +509,24 @@ def index_companions(companions: list, check_record: dict | None) -> list:
 
 
 def contract_meta(record: dict, fetch_record: dict, structure_record: dict | None = None,
-                  companions: list | None = None) -> dict:
+                  companions: list | None = None, *, section_titles: dict | None = None,
+                  section_bodies: dict | None = None, actions_doc: dict | None = None,
+                  printed_contents: list | None = None, problems: list | None = None) -> dict:
     """The bundle's `meta.json` (contract §4): the per-document record plus
     the navigation tree. Section `file` paths are already bundle-relative.
-    `companions` is the output of meta_companions()."""
+    `companions` is the output of meta_companions(). Title resolution,
+    dominance confidence and word counts need the section HTML, so
+    `_write_document` passes `section_bodies`; the pure tests may omit it.
+    Any `UnknownSectionTitleSlug`, `ConflictingTitleOverride` or
+    `DominantUnstructuredNode` diagnostics are appended to `problems`."""
     structure_record = structure_record or {}
     nodes = {n["slug"]: n for n in structure_record.get("nodes") or []}
     coverage = record["coverage"]
+    issues: list = []
+    chapters = _chapters(record, nodes, section_bodies=section_bodies,
+                         section_titles=section_titles, problems=issues)
+    if problems is not None:
+        problems.extend(issues)
     return {
         "doc_slug": record["doc_slug"],
         "title": fetch_record.get("title") or record["doc_slug"],
@@ -246,7 +542,7 @@ def contract_meta(record: dict, fetch_record: dict, structure_record: dict | Non
         "converter": record.get("converter"),
         "converter_version": record.get("converter_version"),
         "converter_config_sha256": record.get("converter_config_sha256"),
-        "chapters": _chapters(record, nodes),
+        "chapters": chapters,
         "coverage": {
             "page_count": record["page_count"],
             "gaps": list(coverage["gaps"]),
@@ -456,11 +752,22 @@ def meta_json_text(meta: dict) -> str:
     return json.dumps(meta, indent=2, ensure_ascii=False, sort_keys=True) + "\n"
 
 
+def build_section_markdown(section: dict, body: str) -> str:
+    """Per-section Markdown: the resolved title as the heading plus that
+    section's HTML fragment converted exactly as `full.md` is. Loose only."""
+    fragment = f"<h1>{escape(section['title'])}</h1>\n{body}"
+    return html_to_markdown(fragment)
+
+
 def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict[str, bytes],
-                   llms_txt: str, full_html: str, full_md: str) -> list[tuple[str, bytes]]:
+                   llms_txt: str, full_html: str, full_md: str,
+                   toc: dict | None = None) -> list[tuple[str, bytes]]:
     """The bundle's file list, sorted by path (contract §7: reproducibility)."""
+    if toc is None:
+        toc = build_toc(meta)
     entries = {
         "meta.json": meta_json_text(meta).encode("utf-8"),
+        "toc.json": toc_json_text(toc).encode("utf-8"),
         "llms.txt": llms_txt.encode("utf-8"),
         "full.html": full_html.encode("utf-8"),
         "full.md": full_md.encode("utf-8"),
@@ -667,10 +974,39 @@ def _check_slug_set(meta: dict, public_root: Path, *, allow_slug_changes: bool) 
             meta["doc_slug"], sorted(candidate - existing), sorted(existing - candidate))
 
 
+def _write_section_markdowns(doc_root: Path, meta: dict,
+                              section_bodies: dict[str, str]) -> None:
+    """Write each section's loose Markdown and remove stale loose `.md` files
+    (for example after a slug change) under this document's `sections/`."""
+    expected = set()
+    for chapter in meta["chapters"]:
+        for section in chapter["sections"]:
+            rel = section["md_file"]
+            path = doc_root / rel
+            expected.add(path.resolve())
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(build_section_markdown(section, section_bodies[section["file"]]),
+                            encoding="utf-8")
+    sections_root = doc_root / "sections"
+    if sections_root.is_dir():
+        for old in sorted(sections_root.rglob("*.md")):
+            if old.resolve() not in expected:
+                old.unlink()
+        for directory in sorted((p for p in sections_root.rglob("*") if p.is_dir()),
+                                key=lambda p: len(p.parts), reverse=True):
+            try:
+                directory.rmdir()
+            except OSError:
+                pass
+
+
 def _write_document(record: dict, fetch_record: dict, structure_record: dict | None,
                     assemble_dir: Path, public_root: Path,
                     allow_slug_changes: bool = False,
-                    companions: list | None = None) -> dict:
+                    companions: list | None = None, *,
+                    section_titles: dict | None = None,
+                    actions_doc: dict | None = None,
+                    step_dir: Path | None = None) -> dict:
     """Build and write one document's bundle + loose files. Returns the
     index.json entry. Raises on any problem — the caller isolates failures
     per document. Raises SlugSetChangedError before writing anything when
@@ -682,26 +1018,43 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
     if not bundle_root.is_relative_to(assemble_dir.resolve()):
         raise ValueError(f"bundle_dir escapes the assemble_html step: {record['bundle_dir']!r}")
 
-    meta = contract_meta(record, fetch_record, structure_record, companions)
+    section_bodies = {}
+    for section in record["sections"]:
+        if not section["file"].endswith(".html"):
+            raise ValueError(f"section file is not .html: {section['file']!r}")
+        section_bodies[section["file"]] = (
+            bundle_root / section["file"]).read_text(encoding="utf-8")
+
+    structure_record = structure_record or {}
+    problems: list = []
+    meta = contract_meta(record, fetch_record, structure_record, companions,
+                         section_titles=section_titles, section_bodies=section_bodies,
+                         actions_doc=actions_doc,
+                         printed_contents=structure_record.get("printed_contents"),
+                         problems=problems)
     _check_slug_set(meta, public_root, allow_slug_changes=allow_slug_changes)
 
-    section_bodies = {}
-    for chapter in meta["chapters"]:
-        for section in chapter["sections"]:
-            if not section["file"].endswith(".html"):
-                raise ValueError(f"section file is not .html: {section['file']!r}")
-            section_bodies[section["file"]] = (
-                bundle_root / section["file"]).read_text(encoding="utf-8")
+    if step_dir is not None:
+        for problem in problems:
+            append_error(step_dir, {
+                "step": STEP_NAME,
+                "timestamp": datetime.now(timezone.utc).isoformat(),
+                "error_type": problem["error_type"],
+                "error_message": problem["error_message"],
+                "context": {"doc_slug": doc_slug, **problem["context"]},
+            })
 
     wanted_assets = sorted({asset for chapter in meta["chapters"]
                             for section in chapter["sections"] for asset in section["assets"]})
     asset_bytes = {name: (bundle_root / "assets" / name).read_bytes() for name in wanted_assets}
 
+    toc = build_toc(meta, actions_doc, structure_record.get("printed_contents"))
     llms_txt = build_llms_txt(meta)
     fragment = build_full_html(meta, section_bodies)
     full_md = build_full_md(fragment)
     full_html = wrap_full_html(fragment, meta)
-    entries = bundle_entries(meta, section_bodies, asset_bytes, llms_txt, full_html, full_md)
+    entries = bundle_entries(meta, section_bodies, asset_bytes, llms_txt, full_html, full_md,
+                             toc=toc)
     bundle = build_bundle_bytes(entries)
     bundle_sha256 = hashlib.sha256(bundle).hexdigest()
 
@@ -711,9 +1064,11 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
     doc_root.mkdir(parents=True, exist_ok=True)
     (doc_root / "bundle.tar.gz").write_bytes(bundle)
     (doc_root / "meta.json").write_text(meta_json_text(meta), encoding="utf-8")
+    (doc_root / "toc.json").write_text(toc_json_text(toc), encoding="utf-8")
     (doc_root / "llms.txt").write_text(llms_txt, encoding="utf-8")
     (doc_root / "full.html").write_text(full_html, encoding="utf-8")
     (doc_root / "full.md").write_text(full_md, encoding="utf-8")
+    _write_section_markdowns(doc_root, meta, section_bodies)
 
     return index_entry(fetch_record, meta,
                        bundle_rel_path=f"{doc_slug}/bundle.tar.gz",
@@ -778,13 +1133,14 @@ def _blocking_message(record: dict) -> str:
 def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
            step_dir, public_root, writer, doc_slug=None, verbose=False,
            allow_slug_changes=False, companions_by_doc=None, checks_by_doc=None,
-           actions_by_doc=None):
+           actions_by_doc=None, section_titles_by_doc=None):
     """Pack every publishable document into a bundle and (re)write
     `public/documents/index.json` from the full accumulated result set.
 
     `companions_by_doc` is each document's curated `companions` from
-    documents.yml, `checks_by_doc` the check_companions records and
-    `actions_by_doc` each document's parsed `actions.json` (absent: none)."""
+    documents.yml, `section_titles_by_doc` its curated `section_titles`,
+    `checks_by_doc` the check_companions records and `actions_by_doc` each
+    document's parsed `actions.json` (absent: none)."""
     step_dir = Path(step_dir)
     assemble_dir = Path(assemble_dir)
     public_root = Path(public_root)
@@ -872,10 +1228,14 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
             continue
 
         try:
-            entry = _write_document(record, fetch_record, structures_by_doc.get(slug),
-                                    assemble_dir, public_root,
-                                    allow_slug_changes=allow_slug_changes,
-                                    companions=wanted[slug])
+            entry = _write_document(
+                record, fetch_record, structures_by_doc.get(slug),
+                assemble_dir, public_root,
+                allow_slug_changes=allow_slug_changes,
+                companions=wanted[slug],
+                section_titles=(section_titles_by_doc or {}).get(slug),
+                actions_doc=actions_by_doc.get(slug),
+                step_dir=step_dir)
         except SlugSetChangedError as e:
             # Design D8: the existing published directory stays untouched.
             # Recording the document as failed (not merely unprocessed) keeps
@@ -985,7 +1345,9 @@ def main():
     # Companions come straight from documents.yml (not the fetch record), so
     # an edit reaches meta.json without a forced re-fetch; check results come
     # from check_companions, which runs just before this step.
-    companions_by_doc = {d["doc_slug"]: d["companions"] or [] for d in load_documents()}
+    documents = load_documents()
+    companions_by_doc = {d["doc_slug"]: d["companions"] or [] for d in documents}
+    section_titles_by_doc = {d["doc_slug"]: d.get("section_titles") or {} for d in documents}
     checks_by_doc = _index_by_doc(steps_dir / "check_companions" / "output.json")
     actions_by_doc = _load_actions(steps_dir, [r["doc_slug"] for r in records])
 
@@ -1010,7 +1372,8 @@ def main():
                 step_dir, public_root, writer, doc_slug=args.doc, verbose=args.verbose,
                 allow_slug_changes=args.allow_slug_changes,
                 companions_by_doc=companions_by_doc, checks_by_doc=checks_by_doc,
-                actions_by_doc=actions_by_doc)
+                actions_by_doc=actions_by_doc,
+                section_titles_by_doc=section_titles_by_doc)
     except PublishGuardError as e:
         # process() has already appended these to errors.json.
         _exit_refused(e.errors)

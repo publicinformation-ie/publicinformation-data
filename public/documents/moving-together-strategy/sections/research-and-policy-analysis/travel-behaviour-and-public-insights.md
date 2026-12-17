@@ -1,0 +1,3 @@
+# Travel Behaviour and Public Insights
+
+The source of trips was an important input to understanding and designing a Strategy that would support a reduction in demand for unsustainable journeys. For example, the above graphic is illustrative of the breakdown of national trips, showing some differences in patterns between weekdays and weekends as expected.In respect of trip lengths, the NHTS shows that 50% of trips are under 5km and 36% are under 3km. This underlines the clear potential to achieve a significant reduction in car kms for those shorter journeys through a variety of measures such as enhancing shared mobility provision, increased permeability, roadspace reallocation and active travel infrastructure, etc – across all journey types.

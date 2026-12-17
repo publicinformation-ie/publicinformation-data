@@ -1,0 +1,3 @@
+# Transport Orientated Development
+
+Transport Orientated Development is a form of urban development that seeks to maximise the provision of housing, employment, public services and leisure space in close proximity to frequent, high-quality transport services. It is a form of development that is friendlier to public transport users, cyclists and pedestrians, and seeks to convert car trips to public and active transport trips. This in turn improves mobility and environmental conditions and delivers more efficient and sustainable urban development. TOD can also be designed to provide a higher proportion of social and affordable housing. (National Economic and Social Council 2019 report)

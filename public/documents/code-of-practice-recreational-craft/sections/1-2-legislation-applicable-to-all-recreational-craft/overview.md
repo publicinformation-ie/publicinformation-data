@@ -1,0 +1,6 @@
+# Legislation applicable to all recreational craft
+
+- Recreational craft must as far as practicable be fitted with a radar reflector (i.e. if it can reasonably be fitted, it should be fitted with one).
+- Regulation 29 of Chapter V requires a boat to have access to an illustrated table of the recognised life saving signals, so that it can communicate with search and rescue services or other boats if it gets into trouble. This is also a legal requirement under the Merchant Shipping (Carriage of Nautical Charts and Publications) Regulations 2021 (S.I. No. 149 of 2021). An illustrated Table of Life Saving Signals must be carried on board. A copy is available on page 195 in Appendix 1 and can also be found in various nautical publications.
+- There is an obligation on the skipper of a recreational craft to report any dangers to navigation and respond to distress messages. This can be done by calling the Irish Coast Guard on VHF radio, if on board, or by contacting the Irish Coast Guard at 112 or 999 and reporting directly to them. Information on the Irish Coast Guard VHF channels can be found in Marine Notice No. 61 of 2020 and on page 163.
+- It is a requirement that distress signals are not misused.

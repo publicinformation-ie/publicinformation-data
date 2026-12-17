@@ -11,10 +11,6 @@
   - [Front Matter](sections/front-matter/front-matter.html) — pages 1–5
 - [Minister’s Foreword](sections/minister-s-foreword/) — pages 6–6
   - [Minister’s Foreword](sections/minister-s-foreword/overview.html) — pages 6–6
-- [Acronyms](sections/acronyms/) — pages 7–12
-  - [Acronyms](sections/acronyms/overview.html) — pages 7–12
-- [Executive Summary](sections/executive-summary/) — pages 13–16
-  - [Executive Summary](sections/executive-summary/overview.html) — pages 13–16
 - [Introduction](sections/introduction/) — pages 17–27
   - [Ambition](sections/introduction/ambition.html) — pages 17–18
   - [Emissions Trajectory](sections/introduction/emissions-trajectory.html) — pages 18–18
@@ -34,8 +30,12 @@
   - [Just Transition](sections/introduction/just-transition.html) — pages 25–26
   - [Economic and Financial Sustainability](sections/introduction/economic-and-financial-sustainability.html) — pages 26–26
   - [Oversight and Responsibility](sections/introduction/oversight-and-responsibility.html) — pages 26–27
+- [Acronyms](sections/acronyms/) — pages 7–12
+  - [Acronyms](sections/acronyms/overview.html) — pages 7–12
 - [Understanding the Challenge](sections/understanding-the-challenge/) — pages 28–33
   - [Understanding the Challenge](sections/understanding-the-challenge/overview.html) — pages 28–33
+- [Executive Summary](sections/executive-summary/) — pages 13–16
+  - [Executive Summary](sections/executive-summary/overview.html) — pages 13–16
 - [International and European Policy Drivers](sections/international-and-european-policy-drivers/) — pages 33–36
   - [International and European Policy Drivers](sections/international-and-european-policy-drivers/overview.html) — pages 33–34
   - [WHO – Air Quality and Health Impacts](sections/international-and-european-policy-drivers/who-air-quality-and-health-impacts.html) — pages 34–34
@@ -58,6 +58,10 @@
   - [National Roads 2040](sections/national-climate-and-transport-policy-drivers/national-roads-2040.html) — pages 42–42
   - [Road Safety Policy](sections/national-climate-and-transport-policy-drivers/road-safety-policy.html) — pages 43–44
   - [Speed Limits Review](sections/national-climate-and-transport-policy-drivers/speed-limits-review.html) — pages 44–45
+- [Appendix 1 Case Studies](sections/appendix-1-case-studies/) — pages 139–153
+  - [Appendix 1 Case Studies](sections/appendix-1-case-studies/overview.html) — pages 139–140
+  - [Sligo County Council:](sections/appendix-1-case-studies/1-sligo-county-council.html) — pages 140–146
+  - [International Case Studies](sections/appendix-1-case-studies/international-case-studies.html) — pages 146–153
 - [Leveraging Other Policies and Programmes](sections/leveraging-other-policies-and-programmes/) — pages 45–62
   - [Leveraging Other Policies and Programmes](sections/leveraging-other-policies-and-programmes/overview.html) — pages 45–46
   - [National Planning Framework](sections/leveraging-other-policies-and-programmes/national-planning-framework.html) — pages 46–46
@@ -72,14 +76,18 @@
   - [Sports Sector](sections/leveraging-other-policies-and-programmes/sports-sector.html) — pages 58–58
   - [Accessibility and Inclusion](sections/leveraging-other-policies-and-programmes/accessibility-and-inclusion-2.html) — pages 58–60
   - [Health-Related Policies](sections/leveraging-other-policies-and-programmes/health-related-policies.html) — pages 60–62
+- [Appendix 2 Ensuring a Just Transition through Investment](sections/appendix-2-ensuring-a-just-transition-through-investment/) — pages 153–160
+  - [Appendix 2 Ensuring a Just Transition through Investment](sections/appendix-2-ensuring-a-just-transition-through-investment/overview.html) — pages 153–160
 - [Communications and Engagement](sections/communications-and-engagement/) — pages 62–66
   - [Communications and Engagement](sections/communications-and-engagement/overview.html) — pages 62–66
+- [Appendix 3 Implementation Plan](sections/appendix-3-implementation-plan/) — pages 160–176
+  - [Appendix 3 Implementation Plan](sections/appendix-3-implementation-plan/overview.html) — pages 160–176
 - [Legislative Powers and Levers](sections/legislative-powers-and-levers/) — pages 67–68
   - [Legislative Powers and Levers](sections/legislative-powers-and-levers/overview.html) — pages 67–68
 - [Research and Policy Analysis](sections/research-and-policy-analysis/) — pages 69–77
-  - [Research and Policy Analysis](sections/research-and-policy-analysis/overview.html) — pages 69–69
   - [The Five Cities Demand Management Study](sections/research-and-policy-analysis/the-five-cities-demand-management-study.html) — pages 69–69
   - [International Transport Forum (ITF) Decarbonising Transport Initiative](sections/research-and-policy-analysis/international-transport-forum-itf-decarbonising-transport-initiative.html) — pages 69–70
+  - [Research and Policy Analysis](sections/research-and-policy-analysis/overview.html) — pages 69–69
   - [OECD Report](sections/research-and-policy-analysis/oecd-report.html) — pages 70–70
   - [Modelling for CAP](sections/research-and-policy-analysis/modelling-for-cap.html) — pages 71–73
   - [Better Road User Charging Evaluation](sections/research-and-policy-analysis/better-road-user-charging-evaluation.html) — pages 73–73
@@ -90,8 +98,8 @@
   - [National Householder Travel Survey](sections/research-and-policy-analysis/national-householder-travel-survey.html) — pages 75–75
   - [Public Attitudes to Demand Management Measures](sections/research-and-policy-analysis/public-attitudes-to-demand-management-measures.html) — pages 75–77
 - [Six Key Areas of Focus](sections/six-key-areas-of-focus/) — pages 78–123
-  - [Six Key Areas of Focus](sections/six-key-areas-of-focus/overview.html) — pages 78–78
   - [Integrated Land-Use and Transport Planning](sections/six-key-areas-of-focus/integrated-land-use-and-transport-planning.html) — pages 78–84
+  - [Six Key Areas of Focus](sections/six-key-areas-of-focus/overview.html) — pages 78–78
   - [Optimal Use of Space](sections/six-key-areas-of-focus/optimal-use-of-space.html) — pages 84–92
   - [Fiscal Measures](sections/six-key-areas-of-focus/fiscal-measures.html) — pages 92–102
   - [Generators of Demand (Education, Sport, Public Sector and Tourism)](sections/six-key-areas-of-focus/generators-of-demand-education-sport-public-sector-and-tourism.html) — pages 102–111
@@ -117,11 +125,3 @@
   - [Public Transport Accessibility Levels](sections/evaluation-and-review/public-transport-accessibility-levels.html) — pages 137–137
   - [Safety Indicators](sections/evaluation-and-review/safety-indicators.html) — pages 137–137
   - [Affordability Indicators](sections/evaluation-and-review/affordability-indicators.html) — pages 137–139
-- [Appendix 1 Case Studies](sections/appendix-1-case-studies/) — pages 139–153
-  - [Sligo County Council:](sections/appendix-1-case-studies/1-sligo-county-council.html) — pages 140–146
-  - [Appendix 1 Case Studies](sections/appendix-1-case-studies/overview.html) — pages 139–140
-  - [International Case Studies](sections/appendix-1-case-studies/international-case-studies.html) — pages 146–153
-- [Appendix 2 Ensuring a Just Transition through Investment](sections/appendix-2-ensuring-a-just-transition-through-investment/) — pages 153–160
-  - [Appendix 2 Ensuring a Just Transition through Investment](sections/appendix-2-ensuring-a-just-transition-through-investment/overview.html) — pages 153–160
-- [Appendix 3 Implementation Plan](sections/appendix-3-implementation-plan/) — pages 160–176
-  - [Appendix 3 Implementation Plan](sections/appendix-3-implementation-plan/overview.html) — pages 160–176

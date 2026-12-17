@@ -28,8 +28,8 @@
   - [Appeal against the Findings of a Survey](sections/1-5-compliance-procedures-survey-certification-and-maintenance/1-5-3-appeal-against-the-findings-of-a-survey.html) — pages 15–15
   - [Maintaining and Operating a Vessel](sections/1-5-compliance-procedures-survey-certification-and-maintenance/1-5-4-maintaining-and-operating-a-vessel.html) — pages 15–15
   - [Validity and cancellation of Declaration of Compliance](sections/1-5-compliance-procedures-survey-certification-and-maintenance/1-5-5-validity-and-cancellation-of-declaration-of-compliance.html) — pages 15–16
-- [CONSTRUCTION, STRUCTURAL STRENGTH AND WEATHERTIGHT INTEGRITY](sections/2-construction-structural-strength-and-weathertight-integrity/) — pages 17–22
-  - [CONSTRUCTION, STRUCTURAL STRENGTH AND WEATHERTIGHT INTEGRITY](sections/2-construction-structural-strength-and-weathertight-integrity/overview.html) — pages 17–17
+- [Construction, Structural Strength and Weathertight Integrity](sections/2-construction-structural-strength-and-weathertight-integrity/) — pages 17–22
+  - [Construction, Structural Strength and Weathertight Integrity](sections/2-construction-structural-strength-and-weathertight-integrity/overview.html) — pages 17–17
   - [Part A - Pre-2004 Fishing Vessels](sections/2-construction-structural-strength-and-weathertight-integrity/2-1-part-a-pre-2004-fishing-vessels.html) — pages 17–17
   - [General Requirements](sections/2-construction-structural-strength-and-weathertight-integrity/2-1-1-general-requirements.html) — pages 17–17
   - [Modifications and repairs](sections/2-construction-structural-strength-and-weathertight-integrity/2-1-2-modifications-and-repairs.html) — pages 17–17
@@ -54,15 +54,15 @@
   - [Weathertight Integrity](sections/2-construction-structural-strength-and-weathertight-integrity/2-2-2-weathertight-integrity.html) — pages 21–21
   - [Part C – all fishing vessels (Pre-2004 and Post-2004)](sections/2-construction-structural-strength-and-weathertight-integrity/2-3-part-c-all-fishing-vessels-pre-2004-and-post-2004.html) — pages 22–22
   - [Freeing Ports](sections/2-construction-structural-strength-and-weathertight-integrity/2-3-1-freeing-ports.html) — pages 22–22
-- [STABILITY](sections/3-stability/) — pages 23–24
-  - [STABILITY](sections/3-stability/overview.html) — pages 23–23
+- [Stability](sections/3-stability/) — pages 23–24
+  - [Stability](sections/3-stability/overview.html) — pages 23–23
   - [Part A – Pre-2004 fishing vessels](sections/3-stability/3-1-part-a-pre-2004-fishing-vessels.html) — pages 23–23
   - [Stability Standard](sections/3-stability/3-1-2-stability-standard.html) — pages 23–23
   - [Capsize Safety](sections/3-stability/3-1-3-capsize-safety.html) — pages 24–24
   - [Stability Book](sections/3-stability/3-1-4-stability-book.html) — pages 24–24
   - [Part B – Post-2004 fishing vessels](sections/3-stability/3-2-part-b-post-2004-fishing-vessels.html) — pages 24–24
-- [MACHINERY AND ELECTRICAL INSTALLATIONS](sections/4-machinery-and-electrical-installations/) — pages 25–32
-  - [MACHINERY AND ELECTRICAL INSTALLATIONS](sections/4-machinery-and-electrical-installations/overview.html) — pages 25–25
+- [Machinery and Electrical Installations](sections/4-machinery-and-electrical-installations/) — pages 25–32
+  - [Machinery and Electrical Installations](sections/4-machinery-and-electrical-installations/overview.html) — pages 25–25
   - [Machinery – General requirements and recommendations](sections/4-machinery-and-electrical-installations/4-1-1-machinery-general-requirements-and-recommendations.html) — pages 25–25
   - [Propulsion Machinery and Stern Gear](sections/4-machinery-and-electrical-installations/4-1-2-propulsion-machinery-and-stern-gear.html) — pages 25–26
   - [Engine Starting](sections/4-machinery-and-electrical-installations/4-1-3-engine-starting.html) — pages 26–26
@@ -77,8 +77,8 @@
   - [Steering Gear](sections/4-machinery-and-electrical-installations/4-2-5-steering-gear.html) — pages 31–31
   - [Electrical Systems](sections/4-machinery-and-electrical-installations/4-2-6-electrical-systems.html) — pages 31–31
   - [Anchors and Cables](sections/4-machinery-and-electrical-installations/4-3-1-anchors-and-cables.html) — pages 31–32
-- [FIRE PROTECTION, DETECTION AND EXTINCTION](sections/5-fire-protection-detection-and-extinction/) — pages 33–36
-  - [FIRE PROTECTION, DETECTION AND EXTINCTION](sections/5-fire-protection-detection-and-extinction/overview.html) — pages 33–33
+- [Fire Protection, Detection and Extinction](sections/5-fire-protection-detection-and-extinction/) — pages 33–36
+  - [Fire Protection, Detection and Extinction](sections/5-fire-protection-detection-and-extinction/overview.html) — pages 33–33
   - [Provision for Gas-Extinguishing System](sections/5-fire-protection-detection-and-extinction/5-1-1-provision-for-gas-extinguishing-system.html) — pages 33–33
   - [Fire Prevention](sections/5-fire-protection-detection-and-extinction/5-1-2-fire-prevention.html) — pages 33–33
   - [Furnishing Materials](sections/5-fire-protection-detection-and-extinction/5-2-3-furnishing-materials.html) — pages 33–33
@@ -87,8 +87,8 @@
   - [Fire Fighting Appliances](sections/5-fire-protection-detection-and-extinction/5-3-3-fire-fighting-appliances.html) — pages 34–35
   - [Open-Flame Gas Appliances (including Gas Refrigerators)](sections/5-fire-protection-detection-and-extinction/5-3-4-open-flame-gas-appliances-including-gas-refrigerators.html) — pages 36–36
   - [Cleanliness and Pollution Prevention](sections/5-fire-protection-detection-and-extinction/5-3-5-cleanliness-and-pollution-prevention.html) — pages 36–36
-- [PROTECTION OF THE CREW](sections/6-protection-of-the-crew/) — pages 37–37
-  - [PROTECTION OF THE CREW](sections/6-protection-of-the-crew/overview.html) — pages 37–37
+- [Protection of the Crew](sections/6-protection-of-the-crew/) — pages 37–37
+  - [Protection of the Crew](sections/6-protection-of-the-crew/overview.html) — pages 37–37
 - [General](sections/6-1-general/) — pages 37–39
   - [General](sections/6-1-general/overview.html) — pages 37–37
   - [Means of access](sections/6-1-general/6-2-means-of-access.html) — pages 37–37
@@ -97,9 +97,9 @@
   - [Surface of Working Decks](sections/6-1-general/6-5-surface-of-working-decks.html) — pages 37–38
   - [Personal Protective Equipment](sections/6-1-general/6-6-personal-protective-equipment.html) — pages 38–39
   - [Medical Training](sections/6-1-general/6-8-medical-training.html) — pages 39–39
-  - [Securing of Heavy Items of Equipment and Fishing Gear, etc.](sections/6-1-general/6-9-securing-of-heavy-items-of-equipment-and-fishing-gear-etc.html) — pages 39–39
-- [LIFE SAVING APPLIANCES](sections/7-life-saving-appliances/) — pages 40–42
-  - [LIFE SAVING APPLIANCES](sections/7-life-saving-appliances/overview.html) — pages 40–40
+  - [Securing of Heavy Items of Equipment and Fishing Gear, etc](sections/6-1-general/6-9-securing-of-heavy-items-of-equipment-and-fishing-gear-etc.html) — pages 39–39
+- [Life Saving Appliances](sections/7-life-saving-appliances/) — pages 40–42
+  - [Life Saving Appliances](sections/7-life-saving-appliances/overview.html) — pages 40–40
   - [Servicing](sections/7-life-saving-appliances/7-2-servicing.html) — pages 40–40
   - [Lifejackets](sections/7-life-saving-appliances/7-3-lifejackets.html) — pages 40–40
   - [Carriage of Inflatable Liferafts](sections/7-life-saving-appliances/7-4-carriage-of-inflatable-liferafts.html) — pages 40–41
@@ -108,8 +108,8 @@
   - [Loose Equipment](sections/7-life-saving-appliances/7-7-loose-equipment.html) — pages 42–42
   - [Distress Signals](sections/7-life-saving-appliances/7-8-distress-signals.html) — pages 42–42
   - [Means for Recovering Persons from the Water](sections/7-life-saving-appliances/7-9-means-for-recovering-persons-from-the-water.html) — pages 42–42
-- [MANNING, TRAINING, CERTIFICATION, EMERGENCY PROCEDURES AND ORGANISATION OF WORKING TIME](sections/8-manning-training-certification-emergency-procedures-and-organisation-of-working-time/) — pages 43–45
-  - [MANNING, TRAINING, CERTIFICATION, EMERGENCY PROCEDURES AND ORGANISATION OF WORKING TIME](sections/8-manning-training-certification-emergency-procedures-and-organisation-of-working-time/overview.html) — pages 43–43
+- [Manning, Training, Certification, Emergency Procedures and Organisation of Working Time](sections/8-manning-training-certification-emergency-procedures-and-organisation-of-working-time/) — pages 43–45
+  - [Manning, Training, Certification, Emergency Procedures and Organisation of Working Time](sections/8-manning-training-certification-emergency-procedures-and-organisation-of-working-time/overview.html) — pages 43–43
   - [Safety Training](sections/8-manning-training-certification-emergency-procedures-and-organisation-of-working-time/8-2-safety-training.html) — pages 43–43
   - [Standards of Competence](sections/8-manning-training-certification-emergency-procedures-and-organisation-of-working-time/8-3-standards-of-competence.html) — pages 43–43
   - [Operation and Maintenance of Propulsion Machinery](sections/8-manning-training-certification-emergency-procedures-and-organisation-of-working-time/8-4-operation-and-maintenance-of-propulsion-machinery.html) — pages 43–43

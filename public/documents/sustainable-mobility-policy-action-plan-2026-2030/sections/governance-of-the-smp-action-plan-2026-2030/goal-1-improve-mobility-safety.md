@@ -1,0 +1,11 @@
+# Goal 1: Improve mobility safety
+
+|  | ACTION | LEAD | SUPPORT | DEADLINE | OUTPUT | INTERIM MILESTONES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1. | Establish a Transport Security Force under the National Transport Authority to enhance safety for public transport users and staff. | DoT | NTA, PT operators | 2029 | A Transport Security Force established under the remit of the NTA with aligned bye-laws/powers, increased customer satisfaction, improved perception of safety and prevalence of anti social behaviour on PT modes. | Q2 2026 – Preferred organisational model identified and agreed Q3 2026 – Commencement of required legislative process. Q4 2027 – legislation to establish security force in place Q4 2028 – Commence the phased roll-out of Transport Security Force |
+| 2. | Work to enhance and support delivery of a skilled workforce to maintain and operate public transport vehicles. | DoT | NTA, PT operators, DoE, DETE, Solas, ETBI | 2030 | Delivery of a skilled workforce (drivers and craftworkers) to maintain and operate public transport vehicles to facilitate delivery of planned investments in public transport services. | Q2 2026 - Publication of Action Plan to create a pipeline of workers to address the driver/ craftworker shortages issues facing the sector, identify contributing factors, and recommend mitigation measures. |
+
+| ACTION | LEAD | SUPPORT | DEADLINE | OUTPUT | INTERIM MILESTONES |
+| --- | --- | --- | --- | --- | --- |
+| 3. Monitor implementation of Infrastructure Manager Multi Annual Contract (IMMAC) 2025- 2030 to protect and renew rail infrastructure. | DoT | CRR, IÉ, NTA | 2030 | Provide for a safe and secure railway network, where steady state maintenance needs are met. | Convene Quarterly Monitoring meetings with Iarnród Éireann and the Commission for Railway Regulation to monitor Iarnród Éireann's performance under agreed KPIs. |
+| 4. Review expenditure and prepare IMMAC for 2031-2035 period. | DoT | CRR, IÉ, NTA | 2030 | Commence a review of the Contract to inform the next contract period. Review IMMAC contract and KPIs to inform funding allocation for the next contract period. | Q1 2029 – Convene working group to review contract. Q3 2030 – Secure Ministerial sign-off on new contract in advance of the new contract period in 2031. |

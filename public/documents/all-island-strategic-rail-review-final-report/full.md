@@ -297,9 +297,9 @@ The Review held a second public consultation from July to September 2023. The te
 
 ![](assets/p017-f01.webp)
 
-## Chapter 1 | Purpose
+## Purpose
 
-### Chapter 1 | Purpose
+### Purpose
 
 *Pages 18–21*
 
@@ -352,9 +352,9 @@ Final versions of supporting documents that were produced for the Review, along 
 ![](assets/p020-f01.webp)
 ![](assets/p021-f01.webp)
 
-## Chapter 2 | The Railway Today
+## The Railway Today
 
-### Chapter 2 | The Railway Today
+### The Railway Today
 
 *Pages 22–33*
 
@@ -480,11 +480,11 @@ It is notable that areas of the island that are not served by the railway also h
 ![](assets/p032-f01.webp)
 ![](assets/p033-f01.webp)
 
-## Chapter 3 | The Case for Change
+## The Case for Change
 
-### Chapter 3 | The Case for Change
+### The Case for Change
 
-*Pages 34–43*
+*Pages 34–44*
 
 ![](assets/p034-f01.webp)
 
@@ -610,16 +610,13 @@ Review Goals and Objectives
 
 ![](assets/p042-f01.webp)
 ![](assets/p043-f01.webp)
-
-## Chapter 4 | Recommendations
-
-### Chapter 4 | Recommendations
-
-*Pages 44–48*
-
 ![](assets/p044-f01.webp)
 
-#### **Recommendations**
+## Recommendations
+
+### Recommendations
+
+*Pages 45–48*
 
 #### **Introduction**
 
@@ -1430,9 +1427,9 @@ This case study shows the benefits of delivering integrated public transport ser
 
 ![](assets/p089-f01.webp)
 
-## Chapter 5 | Benefits and Costs
+## Benefits and Costs
 
-### Chapter 5 | Benefits and Costs
+### Benefits and Costs
 
 *Pages 90–101*
 
@@ -1684,9 +1681,9 @@ Jim is a 73-year-old retiree living in Westport who often visits his children an
 ![Table 5 Personas and stories for a future transformed railway in the island of Ireland](assets/p100-f02.webp)
 ![](assets/p101-f01.webp)
 
-## Chapter 6 | Roadmap for Delivery
+## Roadmap for Delivery
 
-### Chapter 6 | Roadmap for Delivery
+### Roadmap for Delivery
 
 *Pages 102–107*
 

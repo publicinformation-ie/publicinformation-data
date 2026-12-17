@@ -1,0 +1,5 @@
+# Position of Lights
+
+- .1 The masthead light of vessels **12 metres or more L****oa** must be exhibited not less than 2.5 metres above the gunwale. However, on vessels **less than 12 metres L****oa** the masthead light may be carried less than 2.5 metres above the gunwale, providing there is at least one metre between the sidelights and the mast light.
+- .2 The lower of the two all-round fishing lights shall be at a height above the sidelights not less than twice the distance between the vertical lights. Sidelights must be positioned above the gunwale so as not to be so low as to be interfered with by deck lights. The stern light must be positioned where it can be clearly seen.
+- .3 Where an additional all-round white light is fitted to indicate the direction of outlying fishing gear, it must be shown at a horizontal distance of not less than 2 metres, and not more than 6 metres, away from the all-round red and white lights. It must be vertically displayed not higher than the all-round white light, and above the sidelights.

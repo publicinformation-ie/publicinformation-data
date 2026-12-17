@@ -4,6 +4,7 @@ Pure functions: converter blocks and the detect_structure tree in, per-section
 block lists out. Heading matching reuses detect_structure's normaliser.
 """
 import json
+import re
 from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from pathlib import Path
@@ -27,19 +28,62 @@ def is_heading(block: dict) -> bool:
 
 
 class _Text(HTMLParser):
-    def __init__(self):
+    def __init__(self, separate_tags: bool = False):
         super().__init__(convert_charrefs=True)
         self.parts: list = []
+        self.table_parts: list = []
+        self.table_depth = 0
+        self.separate_tags = separate_tags
 
     def handle_data(self, data):
         self.parts.append(data)
+        if self.table_depth > 0:
+            self.table_parts.append(data)
+
+    def _boundary(self):
+        if self.separate_tags:
+            self.parts.append(" ")
+            if self.table_depth > 0:
+                self.table_parts.append(" ")
+
+    def handle_starttag(self, tag, attrs):
+        if self.separate_tags and self.table_depth > 0:
+            self.table_parts.append(" ")
+        self._boundary()
+        if tag == "table":
+            self.table_depth += 1
+
+    def handle_startendtag(self, tag, attrs):
+        self._boundary()
+
+    def handle_endtag(self, tag):
+        if self.table_depth > 0 and tag == "table":
+            self.table_depth -= 1
+        self._boundary()
 
 
 def html_text(html: str) -> str:
+    """Plain text for heading matching / alt text. Tags are removed without
+    inserting spaces (an inline tag can split an entity or a word)."""
     parser = _Text()
     parser.feed(html or "")
     parser.close()
     return " ".join("".join(parser.parts).split())
+
+
+def html_word_counts(html: str) -> tuple[int, int]:
+    """(word_count, table_word_count) for a section HTML fragment.
+
+    `word_count` is the visible words of the section body, tables included,
+    with every tag boundary a word separator (`<th>Action<br>Number</th>`
+    yields `Action`, `Number`). `table_word_count` is the words inside
+    `<table>` elements, a subset of `word_count` (contract §4)."""
+    parser = _Text(separate_tags=True)
+    parser.feed(html or "")
+    parser.close()
+    words = len(" ".join("".join(parser.parts).split()).split())
+    table_words = len(" ".join("".join(parser.table_parts).split()).split())
+    return words, table_words
 
 
 def _match_text(text: str) -> str:
@@ -51,11 +95,17 @@ def _match_text(text: str) -> str:
     return normalize_heading_text(str(text).replace("|", " "))
 
 
+def _heading_key(text: str) -> str:
+    key = _match_text(text)
+    return re.sub(r"\s*\([^()]*\)\s*$", "", key).strip() or key
+
+
 def _titles(node: dict) -> set:
     title = str(node.get("title") or "")
     wanted = {_match_text(title)}
     if node.get("number"):
         wanted.add(_match_text(f"{node['number']} {title}"))
+    wanted |= {_heading_key(t) for t in list(wanted) if _heading_key(t)}
     wanted.discard("")
     return wanted
 
@@ -141,8 +191,10 @@ def cut_blocks(blocks: list, tree, *, doc_slug: str = "",
         match = None
         for i in sorted(set(candidates)):
             block = body[i][3]
+            heading = html_text(block.get("html", ""))
             if (i not in dropped and is_heading(block)
-                    and _match_text(html_text(block.get("html", ""))) in wanted):
+                    and (_match_text(heading) in wanted
+                         or _heading_key(heading) in wanted)):
                 match = i
                 break
         if match is None:

@@ -714,6 +714,12 @@ in general, affecting price and delivery timelines for new vehicles.
 
 While industry and Government were able to work closely together to identify issues and mitigate
 
+### Brexit, COVID-19 & Crisis management
+
+*Pages 25–25*
+
+#### 6.1 | **Brexit, COVID-19 & Crisis management**
+
 ### What has already been achieved?
 
 *Pages 26–29*
@@ -916,12 +922,6 @@ Following completion of the data audit; engage with stakeholders to identify dat
 ![](assets/p032-f01.webp)
 ![](assets/p033-f01.webp)
 
-### Brexit, COVID-19 & Crisis management
-
-*Pages 25–25*
-
-#### 6.1 | **Brexit, COVID-19 & Crisis management**
-
 ## Sustainability & Decarbonisation
 
 ### Context and Background
@@ -1063,6 +1063,12 @@ In the following section, a synopsis is provided of what is currently being done
 As set out in sections 6.3 & 6.4 – greater use of more sustainable modes, better transport planning and intermodal solutions will be important. While the current limitations of rail freight infrastructure and the absence of commercially viable inland waterways in Ireland restricts the overall potential to rely on mode shift from road haulage in the short to medium term, the All-Island Strategic Rail Review is examining all aspects of inter-urban and inter-regional rail connectivity on the island of Ireland, including an analysis of rail connections to the major sea
 
 As road infrastructure and intermodal freight are discussed in Sections 6.3 and 6.4 in greater levels of detail, consideration here is given to road haulage and freight only.
+
+### Sustainability & Decarbonisation
+
+*Pages 33–33*
+
+#### 6.2 | **Sustainability & Decarbonisation**
 
 ### What has already been achieved?
 
@@ -1499,12 +1505,6 @@ Support the Whole of Government Circular Economy Strategy
 ![](assets/p055-f01.webp)
 ![](assets/p056-f01.webp)
 
-### Sustainability & Decarbonisation
-
-*Pages 33–33*
-
-#### 6.2 | **Sustainability & Decarbonisation**
-
 ## Road Infrastructure & Usage Charging
 
 ### Context and Background
@@ -1604,6 +1604,12 @@ diverting freight traffic to non-tolled roads). Finally, there may be a real or 
 29 Road charging and tolls | ITF (itf-oecd.org)
 
 30 NIFTI Background Paper 11: Interurban Connectivity, pp 40–41.
+
+### Road Infrastructure & Usage Charging
+
+*Pages 56–56*
+
+#### 6.3 | **Road Infrastructure & Usage Charging**
 
 ### What has already been achieved?
 
@@ -1763,12 +1769,6 @@ Advance further phases of the Better Road User Charging Evaluation (BRUCE) proje
 
 ![](assets/p063-f01.webp)
 
-### Road Infrastructure & Usage Charging
-
-*Pages 56–56*
-
-#### 6.3 | **Road Infrastructure & Usage Charging**
-
 ## Integrated Transport Planning & Intermodal Transport
 
 ### Context and Background
@@ -1788,6 +1788,12 @@ This section will consider transport network planning at the national, regional,
 It is notable from the Figure below, which shows the share of road freight in all EU member states, that Ireland is particularly dependent on the road network, which accounts for 99 percent of freight movements, while the remaining 1 percent is made up of rail freight journeys. Cyprus and Malta, the only countries with a
 
 ![](assets/p063-f02.webp)
+
+### Integrated Transport Planning & Intermodal Transport
+
+*Pages 63–63*
+
+#### 6.4 | **Integrated Transport Planning & Intermodal** **Transport**
 
 ### What has already been achieved?
 
@@ -1940,12 +1946,6 @@ D/Transport
 The EU TEN-T Regulation described in the previous section on road infrastructure, currently includes a requirement on EU Member States to carry out a market and prospective analysis on multimodal freight terminals and to ensure the development of at least one multimodal freight terminal in the vicinity of each urban node.
 
 ![](assets/p069-f01.webp)
-
-### Integrated Transport Planning & Intermodal Transport
-
-*Pages 63–63*
-
-#### 6.4 | **Integrated Transport Planning & Intermodal** **Transport**
 
 ## Road Safety & Enforcement
 
@@ -2237,6 +2237,12 @@ In 2022, RTOL issued approximately 1,000 road haulage operator licences and 400 
 
 RTOL has responsibility for issuing road transport operator licences to those operating either road haulage or road passenger transport operations for hire or reward. Licences are typically issued for a five-year period to operators who satisfy the
 
+### The EU Mobility Package & Road Transport Operator Licensing
+
+*Pages 75–75*
+
+![](assets/p075-f01.webp)
+
 ### Short-Term Priorities
 
 *Pages 77–79*
@@ -2346,12 +2352,6 @@ The Package includes initiatives on CO2 standards for Heavy Duty Vehicles, the d
 
 ![](assets/p080-f01.webp)
 
-### The EU Mobility Package & Road Transport Operator Licensing
-
-*Pages 75–75*
-
-![](assets/p075-f01.webp)
-
 ## Labour Market & Skills
 
 ### Context and Background
@@ -2392,6 +2392,12 @@ On 9 December 2020 the European Commission published the 'Sustainable and Smart 
 Finally, in order to address the growing shortage of skilled workers, the Commission is calling on transport stakeholders and social partners to contribute to the implementation of the European Skills Agenda for sustainable competitiveness, social fairness and resilience and in particular to join the Pact for Skills43 - a shared engagement model for skills development in Europe for companies, workers, national, regional and local authorities, social partners, cross-industry and sectoral organisations, education and training providers, chambers of commerce and employment services.
 
 The Commission will duly apply equality mainstreaming to its transport-related policy initiatives and continue to support stakeholder cooperation and exchange of good practices on the "More Women in Transport – Platform for Change", to increase the number of women in transport professions. The objective of the Women in Transport - EU Platform for Change, launched on 27 November 2017, is to strengthen women's employment and equal opportunities for women and men in the transport sector thanks to the actions of Platform members. It will also serve as a forum to discuss and exchange good practices. The Platform will raise awareness on equality issues by setting up and supporting a network of Diversity Ambassadors. Any future proposal for transport will be compliant with the Commission's Gender Equality Strategy and Disability Strategy.
+
+### Labour Market & Skills
+
+*Pages 81–81*
+
+![](assets/p081-f01.webp)
 
 ### What has already been achieved?
 
@@ -2487,12 +2493,6 @@ The LSCSG will look to establish research workstreams on the attractiveness of t
 ![Graphic from page 86](assets/p086-g01.webp)
 
 Graphic from page 86
-
-### Labour Market & Skills
-
-*Pages 81–81*
-
-![](assets/p081-f01.webp)
 
 ## Delivering the Haulage Strategy
 

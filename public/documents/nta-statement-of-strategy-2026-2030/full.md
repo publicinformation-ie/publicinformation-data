@@ -397,37 +397,6 @@ In fulfilling our mission, our vision is to be:
 
 ## Strategic Objectives
 
-### Transport Planning
-
-*Pages 20–20*
-
-- 1. Foster and develop enhanced integration between transport provision and land use planning and practice, with a specific focus on supporting compact growth and transport-oriented development.
-- 2. Prepare Sustainable Urban Mobility Plans (SUMPs) for the urban nodes of Dublin, Cork, Galway and Limerick, and reviews of the existing Regional and Metropolitan Area Transport Strategies, in line with EU TEN-T regulations.
-- 3. Manage a programme of transport strategies and plans for other urban areas across the country, in collaboration with the local authorities and Regional Assemblies.
-- 4. Develop environmental monitoring and reporting systems to enhance sustainability in transport strategies and transport development.
-- 5. Monitor the implementation of the transport strategies through the relevant plans, programmes and projects to ensure alignment with the objectives set out in the strategies.
-- 6. Develop and maintain guidance and tools to support transport planning and transport investment decisions.
-
-### Transport Safety & Regulation
-
-*Pages 22–22*
-
-- 1. Actively engage with the Department of Transport and key stakeholders in developing a framework to strengthen security arrangements on public transport, including the establishment of a new Transport Security Force in line with the current Programme for Government.
-- 2. On an ongoing basis, consider and make appropriate interventions to enhance the safety and security of service users.
-- 3. Improve understanding of SPSV service levels and availability, including for those with accessibility needs, through further research, collaboration with stakeholders and increased use of technology.
-- 4. Enhance SPSV services including in rural areas and for Wheelchair Accessible Vehicle (WAV) users – and progress the decarbonisation of the SPSV fleet, through grant assistance, regulation and other measures.
-- 5. Maintain high levels of compliance and continue to develop the regulatory regimes around vehicle clamping, commercial bus services licensed by the NTA and the EU Passenger Rights Regulations.
-- 6. Rollout a new regulatory framework under the Critical Entities Resilience Directive, ensuring identification of essential services and critical entities, enhancing transport resilience in Ireland.
-
-#### Stakeholder Engagement
-
-- 1. Effectively communicate with the public on the NTA's programme of work.
-- 2. Build awareness of the NTA's role in delivering effective, sustainable transport solutions all around Ireland.
-- 3. Develop and maintain strong relationships with sector stakeholders.
-- 4. Ensure that the NTA is effective in addressing feedback received through public consultations, building trust with the public.
-- 5. Effectively facilitate and engage with the Transport Users Advisory Group and the Advisory Committee on Small Public Service Vehicles.
-- 6. Effectively respond to and proactively engage with elected representatives, including Oireachtas, Regional Assembly and local authority members.
-
 ### Strategic Objectives
 
 *Pages 19–19*
@@ -448,6 +417,17 @@ In the pursuit of delivering on the NTA's goals, each goal has been assigned sev
 - 8. Ensure an emphasis on accessibility so that infrastructure and services are available to all, with initiatives including the retrofit of ten additional railway stations to comply with accessibility requirements and the continuation of accessibility measures relating to bus and SPSV services.
 - 9. Maintain a constant focus on efficiency and effectiveness across all NTA activities, to help ensure value for money is achieved for customers and taxpayers.
 - 10. Enhance inclusivity, proactively engage with various user groups to inform improvements that meet their specific needs.
+
+### Transport Planning
+
+*Pages 20–20*
+
+- 1. Foster and develop enhanced integration between transport provision and land use planning and practice, with a specific focus on supporting compact growth and transport-oriented development.
+- 2. Prepare Sustainable Urban Mobility Plans (SUMPs) for the urban nodes of Dublin, Cork, Galway and Limerick, and reviews of the existing Regional and Metropolitan Area Transport Strategies, in line with EU TEN-T regulations.
+- 3. Manage a programme of transport strategies and plans for other urban areas across the country, in collaboration with the local authorities and Regional Assemblies.
+- 4. Develop environmental monitoring and reporting systems to enhance sustainability in transport strategies and transport development.
+- 5. Monitor the implementation of the transport strategies through the relevant plans, programmes and projects to ensure alignment with the objectives set out in the strategies.
+- 6. Develop and maintain guidance and tools to support transport planning and transport investment decisions.
 
 ### Climate & Environmental Action
 
@@ -482,6 +462,42 @@ In the pursuit of delivering on the NTA's goals, each goal has been assigned sev
 - 12. Aim to maximise the delivery of projects within the funding available, keeping a constant focus on achieving value for money.
 - 13. Support our delivery partners, transport providers, Regional Assemblies and local authorities, by developing and maintaining guidance and training to support infrastructure development and delivery.
 
+### Transport Services
+
+*Pages 21–22*
+
+- 1. Further develop the subsidised public transport services framework, setting out the key priorities as well as providing direction on the sustainable funding of these transport services in line with future developments.
+- 2. Enhance the delivery of licensed, commercial bus services through relevant interventions including regulatory changes, helping to improve accessibility, reliability, and integration of commercial bus services into the wider public transport network.
+- 3. Continue to enhance the network of public transport services, responding to customers' changing needs.
+- 4. Promote sustainability and innovation in licensed, commercial bus operations to support Ireland's climate and mobility goals.
+- 5. Complete the national fares strategy rollout.
+- 6. Complete the rollout of the BusConnects network redesign in Dublin, Cork, Limerick, Galway and Waterford.
+
+- 7. Complete the rollout of Connecting Ireland as well as implementing ten new or expanded town bus services.
+- 8. Procure high-quality and accessible, bus and rail services, through direct award and publicly tendered contracts, ensuring value for money.
+- 9. Effectively manage the delivery of contracted public transport services, taking steps to enhance the operational performance and service reliability of bus and rail networks.
+- 10. Leverage the latest technologies and data insights to continuously enhance services and customer experience.
+
+### Transport Safety & Regulation
+
+*Pages 22–22*
+
+- 1. Actively engage with the Department of Transport and key stakeholders in developing a framework to strengthen security arrangements on public transport, including the establishment of a new Transport Security Force in line with the current Programme for Government.
+- 2. On an ongoing basis, consider and make appropriate interventions to enhance the safety and security of service users.
+- 3. Improve understanding of SPSV service levels and availability, including for those with accessibility needs, through further research, collaboration with stakeholders and increased use of technology.
+- 4. Enhance SPSV services including in rural areas and for Wheelchair Accessible Vehicle (WAV) users – and progress the decarbonisation of the SPSV fleet, through grant assistance, regulation and other measures.
+- 5. Maintain high levels of compliance and continue to develop the regulatory regimes around vehicle clamping, commercial bus services licensed by the NTA and the EU Passenger Rights Regulations.
+- 6. Rollout a new regulatory framework under the Critical Entities Resilience Directive, ensuring identification of essential services and critical entities, enhancing transport resilience in Ireland.
+
+#### Stakeholder Engagement
+
+- 1. Effectively communicate with the public on the NTA's programme of work.
+- 2. Build awareness of the NTA's role in delivering effective, sustainable transport solutions all around Ireland.
+- 3. Develop and maintain strong relationships with sector stakeholders.
+- 4. Ensure that the NTA is effective in addressing feedback received through public consultations, building trust with the public.
+- 5. Effectively facilitate and engage with the Transport Users Advisory Group and the Advisory Committee on Small Public Service Vehicles.
+- 6. Effectively respond to and proactively engage with elected representatives, including Oireachtas, Regional Assembly and local authority members.
+
 ### People & Organisation
 
 *Pages 23–24*
@@ -498,22 +514,6 @@ In the pursuit of delivering on the NTA's goals, each goal has been assigned sev
 - 10. Ensure robust governance arrangements are maintained, including regular audits of governance practices and Board effectiveness.
 
 ![](assets/p024-f01.webp)
-
-### Transport Services
-
-*Pages 21–22*
-
-- 1. Further develop the subsidised public transport services framework, setting out the key priorities as well as providing direction on the sustainable funding of these transport services in line with future developments.
-- 2. Enhance the delivery of licensed, commercial bus services through relevant interventions including regulatory changes, helping to improve accessibility, reliability, and integration of commercial bus services into the wider public transport network.
-- 3. Continue to enhance the network of public transport services, responding to customers' changing needs.
-- 4. Promote sustainability and innovation in licensed, commercial bus operations to support Ireland's climate and mobility goals.
-- 5. Complete the national fares strategy rollout.
-- 6. Complete the rollout of the BusConnects network redesign in Dublin, Cork, Limerick, Galway and Waterford.
-
-- 7. Complete the rollout of Connecting Ireland as well as implementing ten new or expanded town bus services.
-- 8. Procure high-quality and accessible, bus and rail services, through direct award and publicly tendered contracts, ensuring value for money.
-- 9. Effectively manage the delivery of contracted public transport services, taking steps to enhance the operational performance and service reliability of bus and rail networks.
-- 10. Leverage the latest technologies and data insights to continuously enhance services and customer experience.
 
 ## Delivery Challenges & Key Risks
 

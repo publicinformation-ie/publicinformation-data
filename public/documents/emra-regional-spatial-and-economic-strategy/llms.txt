@@ -24,11 +24,11 @@
   - [Vision and Key Principles](sections/2-strategic-vision/2-2-vision-and-key-principles.html) — pages 23–23
   - [Regional Strategic Outcomes](sections/2-strategic-vision/2-3-regional-strategic-outcomes.html) — pages 24–26
 - [Growth Strategy](sections/3-growth-strategy/) — pages 26–103
-  - [Settlement Strategy](sections/3-growth-strategy/settlement-strategy.html) — pages 45–45
   - [Growth Strategy](sections/3-growth-strategy/overview.html) — pages 26–27
   - [Developing a Growth Strategy for the Region](sections/3-growth-strategy/3-1-developing-a-growth-strategy-for-the-region.html) — pages 27–32
   - [Growth Enablers for the Region](sections/3-growth-strategy/3-2-growth-enablers-for-the-region.html) — pages 33–42
   - [Introduction and context](sections/3-growth-strategy/4-1-introduction-and-context.html) — pages 42–45
+  - [Settlement Strategy](sections/3-growth-strategy/settlement-strategy.html) — pages 45–45
   - [Deﬁning a Settlement Typology](sections/3-growth-strategy/4-3-de-ning-a-settlement-typology.html) — pages 46–51
   - [Dublin City and Suburbs](sections/3-growth-strategy/4-4-dublin-city-and-suburbs.html) — pages 52–52
   - [Regional Growth Centres](sections/3-growth-strategy/4-5-regional-growth-centres.html) — pages 53–70
@@ -38,7 +38,6 @@
   - [Metropolitan Area Strategy](sections/3-growth-strategy/5-4-metropolitan-area-strategy.html) — pages 102–103
 - [Dublin Metropolitan Area Strategic Plan](sections/dublin-metropolitan-area-strategic-plan/) — pages 104–150
   - [Dublin Metropolitan Area Strategic Plan](sections/dublin-metropolitan-area-strategic-plan/overview.html) — pages 104–105
-  - [Rural Places: Towns, Villages and the Countryside](sections/dublin-metropolitan-area-strategic-plan/rural-places-towns-villages-and-the-countryside.html) — pages 133–135
   - [Enabling Infrastructure](sections/dublin-metropolitan-area-strategic-plan/5-5-enabling-infrastructure.html) — pages 106–106
   - [Integrated Land use and Transportation](sections/dublin-metropolitan-area-strategic-plan/5-6-integrated-land-use-and-transportation.html) — pages 107–111
   - [Housing Delivery](sections/dublin-metropolitan-area-strategic-plan/5-7-housing-delivery.html) — pages 112–113
@@ -47,7 +46,8 @@
   - [Proﬁle](sections/dublin-metropolitan-area-strategic-plan/6-2-pro-le.html) — pages 122–123
   - [Economic Strategy](sections/dublin-metropolitan-area-strategic-plan/6-3-economic-strategy.html) — pages 124–131
   - [The Region’s Economic Engines and their Sectoral Opportunities](sections/dublin-metropolitan-area-strategic-plan/6-4-the-region-s-economic-engines-and-their-sectoral-opportunities.html) — pages 132–133
-  - [Speciﬁc Sectors: Retail, Tourism, Marine, Low Carbon Economy and Agriculture](sections/dublin-metropolitan-area-strategic-plan/6-5-speci-c-sectors-retail-tourism-marine-low-carbon-economy-and-agriculture.html) — pages 136–141
+  - [Rural Places: Towns, Villages and the Countryside](sections/dublin-metropolitan-area-strategic-plan/rural-places-towns-villages-and-the-countryside.html) — pages 133–135
+  - [Speciﬁc sectors: Retail, Tourism, Marine, Low Carbon Economy and Agriculture](sections/dublin-metropolitan-area-strategic-plan/6-5-speci-c-sectors-retail-tourism-marine-low-carbon-economy-and-agriculture.html) — pages 136–141
   - [Drivers for Resilient, Sustainable and Inclusive Economic Growth](sections/dublin-metropolitan-area-strategic-plan/6-6-drivers-for-resilient-sustainable-and-inclusive-economic-growth.html) — pages 142–150
 - [People and Place](sections/4-people-and-place/) — pages 243–244
   - [People and Place](sections/4-people-and-place/overview.html) — pages 243–244
@@ -71,10 +71,10 @@
   - [International Connectivity](sections/8-connectivity/8-5-international-connectivity.html) — pages 194–196
   - [Communications Network and Digital Infrastructure](sections/8-connectivity/8-6-communications-network-and-digital-infrastructure.html) — pages 197–198
 - [Quality of Life](sections/9-quality-of-life/) — pages 198–218
-  - [Healthy Placemaking](sections/9-quality-of-life/healthy-placemaking.html) — pages 205–207
   - [Introduction](sections/9-quality-of-life/9-1-introduction.html) — pages 198–199
   - [Diverse and Inclusive Region](sections/9-quality-of-life/9-2-diverse-and-inclusive-region.html) — pages 199–200
   - [Housing and Regeneration](sections/9-quality-of-life/9-3-housing-and-regeneration.html) — pages 201–205
+  - [Healthy Placemaking](sections/9-quality-of-life/healthy-placemaking.html) — pages 205–207
   - [Social and Economic Opportunity](sections/9-quality-of-life/9-5-social-and-economic-opportunity.html) — pages 208–210
   - [Access to Childcare, Education and Health Services](sections/9-quality-of-life/9-6-access-to-childcare-education-and-health-services.html) — pages 211–213
   - [Access to Arts, Culture, Language and Heritage](sections/9-quality-of-life/9-7-access-to-arts-culture-language-and-heritage.html) — pages 214–218
