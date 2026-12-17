@@ -53,7 +53,7 @@ from steps.assemble_html.image_coverage import image_loss_pages
 from steps.assemble_html.recall import (
     margin_furniture_boxes, normalise_words, page_recall, published_text_by_page,
     reference_text)
-from steps.assemble_html.alternatives import apply_text_alternatives
+from steps.assemble_html.alternatives import apply_infographic_subset, apply_text_alternatives
 from steps.assemble_html.joins import join_split_tables
 from steps.assemble_html.repair import ALL_FLAGS, RepairContext
 from steps.assemble_html.sanitise import render_section
@@ -87,12 +87,16 @@ _CLEANUP_KINDS = {
     "heading_renumbered": ("HeadingRenumbered", "headings_renumbered"),
     "table_joined": ("TableJoined", "tables_joined"),
     "footnote_moved": ("FootnoteMoved", "footnotes_moved"),
+    "status_glyph_replaced": ("StatusGlyphReplaced", "status_glyphs_replaced"),
+    "unmapped_status_glyph": ("UnmappedStatusGlyph", "unmapped_status_glyphs"),
+    "kpi_cell_ambiguous": ("KpiCellAmbiguous", "kpi_cells_ambiguous"),
     "key_id_normalised": ("ActionIdNormalised", "key_ids_normalised"),
     "prose_id_normalised": ("ActionIdNormalised", "prose_ids_normalised"),
 }
 _NEW_COUNTERS = ("inline_merges", "empty_table_rows", "cell_spans_trimmed",
                  "footnote_markers_restored", "footnote_markers_skipped", "hyphens_restored",
-                 "tables_joined", "footnotes_moved", "headings_renumbered", "continuation_rows_merged", "key_ids_normalised", "prose_ids_normalised")
+                 "tables_joined", "footnotes_moved", "headings_renumbered", "continuation_rows_merged", "key_ids_normalised", "prose_ids_normalised",
+                 "status_glyphs_replaced", "unmapped_status_glyphs", "kpi_cells_ambiguous")
 # artefact context value per empty kind (EmptyArtefactRemoved errors)
 _EMPTY_ARTEFACT = {"empty_paragraph": "paragraph", "empty_table": "table",
                    "empty_list_item": "list_item", "empty_list": "list",
@@ -190,7 +194,9 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                    conversion_dir: Path, structure: dict, text_pages: dict, page_count: int,
                    page_sizes: dict, graphic_pages: list, ocr_declared, override: dict,
                    config: dict, force_ocr: bool = False, page_data: dict | None = None,
-                   text_alternatives: list | None = None) -> Built:
+                   text_alternatives: list | None = None,
+                   status_glyphs: dict | None = None,
+                   infographic_subset: dict | None = None) -> Built:
     """Pure assembly of one document (no filesystem writes; reads only
     `conversion_dir` to confirm referenced images, "images/<name>", exist)."""
     errors: list = []
@@ -276,6 +282,8 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
     # --- cut ---
     blocks = substitute_graphic_pages(blocks, graphic_pages)
     blocks, alt_errors = apply_text_alternatives(blocks, text_alternatives, page_count)
+    blocks, subset_errors = apply_infographic_subset(blocks, infographic_subset, page_count)
+    alt_errors = alt_errors + subset_errors
     for error_type, message, context in alt_errors:
         errors.append(_error(error_type, message, {**ctx, **context}))
     cut = cut_blocks(blocks, structure, doc_slug=slug,
@@ -308,7 +316,7 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
             if not b.get("furniture"):
                 page_text[int(b["page"])] = page_text.get(int(b["page"]), "") + " " + html_text(
                     b.get("html", ""))
-    repair_ctx = RepairContext(text_pages, page_text, config.get("repairs"))
+    repair_ctx = RepairContext(text_pages, page_text, config.get("repairs"), status_glyphs)
     # Design D5: each section is also rendered with every repair off, so a repair
     # that lowers a page's recall is caught. Skipped when nothing is switched on.
     any_repair = any(repair_ctx.on(f) for f in ALL_FLAGS)
@@ -337,6 +345,9 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                     "footnote_marker_skipped": "ambiguous footnote marker left unchanged",
                     "hyphen_restored": "hyphen restored at a line break",
                     "heading_renumbered": "heading level set from its printed number",
+                    "status_glyph_replaced": "status glyph written as text",
+                    "unmapped_status_glyph": "status glyph with no mapping in documents.yml",
+                    "kpi_cell_ambiguous": "KPI cell with two possible readings",
                     "table_joined": "table part joined across a page break",
                     "footnote_moved": "footnote moved after a joined table",
                     "continuation_row_merged": "wrapped table row merged into its action row",
@@ -619,7 +630,8 @@ def _graphic_pages(slug, detect, rasterised, declared_graphic) -> tuple:
 def process(slugs, *, converts, structures, extracts, detect, rasterised, declared_ocr,
             declared_graphic, override, config, store_root, pages_base_dir,
             rasterise_root, step_dir, writer, doc_slug=None, verbose=False,
-            read_blocks=read_conversion, force_ocr=None, text_alternatives=None) -> None:
+            read_blocks=read_conversion, force_ocr=None, text_alternatives=None,
+            status_glyphs=None, infographic_subset=None) -> None:
     """Assemble each document and write its bundle, record and errors."""
     step_dir = Path(step_dir)
     targets = [s for s in slugs if doc_slug is None or s == doc_slug]
@@ -677,7 +689,9 @@ def process(slugs, *, converts, structures, extracts, detect, rasterised, declar
                     graphic_pages=graphic,
                     ocr_declared=declared_ocr.get(slug), override=override.get(slug, {}),
                     config=config, force_ocr=bool((force_ocr or {}).get(slug)),
-                    text_alternatives=(text_alternatives or {}).get(slug))
+                    text_alternatives=(text_alternatives or {}).get(slug),
+                    status_glyphs=(status_glyphs or {}).get(slug),
+                    infographic_subset=(infographic_subset or {}).get(slug))
                 record, errors = built.record, built.errors
             write_bundle(step_dir, slug, built, graphic, rasterise_root)
         except Exception as e:
@@ -737,6 +751,10 @@ def main():
                        for d in documents if d.get("converter_options")},
             text_alternatives={d["doc_slug"]: d["text_alternatives"] for d in documents
                                if d.get("text_alternatives")},
+            status_glyphs={d["doc_slug"]: d["status_glyphs"] for d in documents
+                           if d.get("status_glyphs")},
+            infographic_subset={d["doc_slug"]: d["infographic_subset"] for d in documents
+                                if d.get("infographic_subset")},
             override=load_override(), config=load_config(), store_root=common.store_root(),
             pages_base_dir=steps_dir / "extract_pages",
             rasterise_root=steps_dir / "rasterise_graphic_pages" / "assets",

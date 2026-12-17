@@ -178,7 +178,8 @@ _CLEANUP_KEYS = ("empty_paragraphs", "empty_tables", "empty_list_items", "empty_
                  "inline_merges", "empty_table_rows", "cell_spans_trimmed",
                  "footnote_markers_restored", "footnote_markers_skipped", "hyphens_restored",
                  "tables_joined", "footnotes_moved", "headings_renumbered",
-                 "continuation_rows_merged", "key_ids_normalised", "prose_ids_normalised")
+                 "continuation_rows_merged", "key_ids_normalised", "prose_ids_normalised",
+                 "status_glyphs_replaced", "unmapped_status_glyphs", "kpi_cells_ambiguous")
 _EMPTY_ARTEFACT_COUNTERS = {"paragraph": "empty_paragraphs", "table": "empty_tables",
                             "table_row": "empty_table_rows",
                             "list_item": "empty_list_items", "list": "empty_lists",
@@ -196,6 +197,9 @@ _CLEANUP_ERROR_KEYS = {
     "FootnoteMoved": "footnotes_moved",
     "HeadingRenumbered": "headings_renumbered",
     "ContinuationRowMerged": "continuation_rows_merged",
+    "StatusGlyphReplaced": "status_glyphs_replaced",
+    "UnmappedStatusGlyph": "unmapped_status_glyphs",
+    "KpiCellAmbiguous": "kpi_cells_ambiguous",
     "ActionIdNormalised": "key_ids_normalised",  # prose variant split by context.where
 }
 

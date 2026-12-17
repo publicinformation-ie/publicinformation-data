@@ -105,7 +105,7 @@
   Implement and verify tests pass.
 - [ ] 10.3 Write failing tests for `status_glyphs`: a tick glyph cell becomes `[Delivered]` in HTML and `full.md`; inline glyph becomes text; an unmapped glyph logs `UnmappedStatusGlyph` and is unchanged; `documents.py` rejects malformed maps. Implement, verify pass, then curate the mappings for the progress reports whose status is glyph-only (from task 1.2 audit), using status words matching the action status vocabulary where equivalent. Owner reviews each map.
 - [ ] 10.4 Write failing tests for `infographic_subset`: the declared statement and count render as caption/text after the image and the first image `alt` includes the statement; an undeclared candidate is logged. Implement; verify pass. Curate the statement/count only where the document states them.
-- [ ] 10.5 Update `steps/assemble_html/README.md` and `compare_bundles.py` counters for the new repairs, and add all new counter keys to the comparison report test. Verify every new counter appears in the report.
+- [x] 10.5 Update `steps/assemble_html/README.md` and `compare_bundles.py` counters for the new repairs, and add all new counter keys to the comparison report test. Verify every new counter appears in the report.
 - [ ] 10.6 Re-run the baseline audit after all repairs and record before/after for each round-2 case. If the review's claims (Industry flattening, 97/125 unanchored IDs, KPI garbles, broken contents) do not reproduce, record the evidence and do not invent repairs.
 
 ## 11. Contract

@@ -76,3 +76,39 @@ def apply_text_alternatives(blocks: list, alternatives, page_count: int):
                     "html": alternative_table(alt), "images": [], "ocr": False,
                     "furniture": False, "level": None})
     return out, errors
+
+
+def apply_infographic_subset(blocks: list, subset, page_count: int):
+    """Render a declared high-impact subset statement for an infographic page.
+
+    `subset` is `{page, statement, count}` from documents.yml. The first image on
+    the page gets an `alt` that includes the statement, and a paragraph with the
+    statement (and the count when the statement does not already give it)
+    follows the page's last image. The words come from the declaration, never
+    from here. A page with no image is `TextAlternativeUnmatched`."""
+    if not subset:
+        return list(blocks), []
+    page = subset["page"]
+    out = list(blocks)
+    images = sorted(
+        [(i, b) for i, b in enumerate(out)
+         if int(b["page"]) == page and not b.get("furniture") and b.get("images")],
+        key=lambda t: (float(t[1]["bbox"][1]), t[0]))
+    if page > page_count or not images:
+        return out, [("TextAlternativeUnmatched",
+                      f"infographic_subset names page {page}, which has no image block to "
+                      "attach to. Check the page number.", {"page": page})]
+    statement = subset["statement"]
+    count = subset["count"]
+    caption = statement if str(count) in statement else f"{statement} (count: {count})"
+    i, first = images[0]
+    base = re.sub(r"<[^>]+>", " ", first.get("html") or "")
+    base = " ".join(_html.unescape(base).split())
+    out[i] = {**first, "alt_override": f"{base} {caption}".strip()}
+    last = max(images, key=lambda t: float(t[1]["bbox"][3]))[1]
+    x0, _top, x1, bottom = (float(v) for v in last["bbox"])
+    out.append({"id": f"infographic-subset-p{page:03d}", "page": page,
+                "bbox": [x0, bottom, x1, bottom + 0.01], "type": "Text",
+                "html": f"<p>{_esc(caption)}</p>", "images": [], "ocr": False,
+                "furniture": False, "level": None})
+    return out, []

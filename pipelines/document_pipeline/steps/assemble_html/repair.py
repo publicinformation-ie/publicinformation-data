@@ -182,7 +182,9 @@ def starts_in_non_key_column(spans: list, cell_text: str, key_x0: float) -> bool
 
 class RepairContext:
     """Per-document evidence for `render_section` repairs."""
-    def __init__(self, text_pages: dict, page_text: dict, flags: dict | None = None):
+    def __init__(self, text_pages: dict, page_text: dict, flags: dict | None = None,
+                 status_glyphs: dict | None = None):
+        self.status_glyphs = dict(status_glyphs or {})
         self.flags = {k: True for k in ALL_FLAGS}
         self.flags.update(flags or {})
         self.spans = text_pages
