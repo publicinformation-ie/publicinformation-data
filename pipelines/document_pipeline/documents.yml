@@ -413,6 +413,19 @@ documents:
     # 83-84, 93-94, 106-107) print 107 action rows. The printed BE sequence
     # skips BE/26/12; it is left absent rather than guessed.
     table_format: cap-further-actions
+    # Tables 5.4, 6.3, 7.4, 8.3, 9.4 and 10.4 (pages 51, 65, 76, 83, 93, 106)
+    # say "(Actions in bold appear in the Annex)", and gov.ie says "Once finalised, the Annex of Actions will be
+    # available for download here." Not released yet; check_companions
+    # watches the page. 2026-12-17: an automated fetch got HTTP 403; the
+    # owner checked the page by hand.
+    companions:
+      - kind: annex-of-actions
+        title: "Climate Action Plan 2026/2027 Annex of Actions"
+        landing_url: "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/climate-action-plan-20262027/"
+        status: pending
+        evidence: "(Actions in bold appear in the Annex)"
+        checked_on: 2026-12-17
+        expected_fields: [lead, deadline, output, kpi]
     expected_action_count: 107
 
   # Progress reports: Taoiseach listing page. Their status detail is published in
