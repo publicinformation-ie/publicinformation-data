@@ -105,3 +105,40 @@ def test_keyed_table_whose_first_row_is_promoted_to_th_still_joins():
     b = "<table><tr><th>EL/26/13</th><th>z</th></tr><tr><td>EL/26/14</td><td>w</td></tr><tr><td>EL/26/15</td><td>u</td></tr></table>"
     out, _ = run([blk("a", 51, a), blk("b", 52, b)])
     assert len([x for x in out if x["type"] == "Table"]) == 1
+
+
+def test_matching_multi_row_header_with_blank_top_left_joins_and_is_dropped():
+    head = ("<tr><th></th><th>  Option </th></tr>"
+            "<tr><th>SEA Theme</th><th>Summary</th></tr>")
+    a = f"<table>{head}<tr><td>Biodiversity</td><td>x</td></tr></table>"
+    b = (f"<table>{head.replace('Option', 'OPTION')}"
+         "<tr><td>Heritage</td><td>y</td></tr></table>")
+    out, _ = run([blk("a", 423, a), blk("b", 424, b)])
+    assert len(out) == 1
+    html = out[0]["html"]
+    assert html.count("SEA Theme") == 1 and "Heritage" in html
+
+
+def test_different_multi_row_header_with_blank_top_left_stays_separate():
+    a = "<table><tr><th></th><th>Option</th></tr><tr><th>SEA Theme</th><th>Corridor 77</th></tr><tr><td>B</td><td>x</td></tr></table>"
+    b = "<table><tr><th></th><th>Option</th></tr><tr><th>SEA Theme</th><th>Corridor 78</th></tr><tr><td>H</td><td>y</td></tr></table>"
+    out, _ = run([blk("a", 423, a), blk("b", 424, b)])
+    assert len(out) == 2
+
+
+def test_same_header_with_different_colspans_is_a_repeat():
+    a = ('<table><tr><th></th><th></th><th></th><th>Option</th></tr>'
+         '<tr><th>Theme</th><th>S</th><th>A</th><th>B</th></tr><tr><td>x</td><td>1</td><td>2</td><td>3</td></tr></table>')
+    b = ('<table><tr><th></th><th colspan="2"></th><th>Option</th></tr>'
+         '<tr><th>Theme</th><th>S</th><th>A</th><th>B</th></tr><tr><td>y</td><td>1</td><td>2</td><td>3</td></tr></table>')
+    out, _ = run([blk("a", 423, a), blk("b", 424, b)])
+    assert len(out) == 1 and out[0]["html"].count("Theme") == 1
+
+
+def test_header_whose_span_moved_is_still_a_repeat():
+    a = ('<table><tr><th colspan="2">Corridor</th><th>Sites</th></tr>'
+         '<tr><td>1</td><td>a</td><td>b</td></tr></table>')
+    b = ('<table><tr><th></th><th>Corridor</th><th>Sites</th></tr>'
+         '<tr><td>2</td><td>c</td><td>d</td></tr></table>')
+    out, _ = run([blk("a", 909, a), blk("b", 910, b)])
+    assert len(out) == 1 and out[0]["html"].count("Corridor") == 1
