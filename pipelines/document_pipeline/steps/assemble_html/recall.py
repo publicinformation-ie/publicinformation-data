@@ -27,6 +27,7 @@ _LIGATURES = {"ﬀ": "ff", "ﬁ": "fi", "ﬂ": "fl", "ﬃ": "ffi",
               "ﬄ": "ffl", "ﬅ": "st", "ﬆ": "st"}
 _WORD = re.compile(r"[^\W_]+")
 _HYPHEN_EOL = re.compile(r"(?<=\w)[-­‐]\s*\n\s*(?=\w)")
+
 _SPAN_GAP_PT = 1.0
 
 
@@ -113,31 +114,40 @@ def margin_furniture_boxes(pages: dict, *, band_share: float = 0.15,
 
 
 class _Pages(HTMLParser):
-    """Text of each top-level element, keyed by its `data-page`."""
+    """Text of each element, keyed by the nearest `data-page` (a top-level
+    block's page, or a table row's own page where a joined table spans pages)."""
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.depth = 0
-        self.page = None
+        self.stack: list = []          # page of each open element
         self.by_page: dict = {}
         self._void = {"br", "img"}
+
+    @property
+    def page(self):
+        return self.stack[-1] if self.stack else None
 
     def handle_starttag(self, tag, attrs):
         if tag == "br" and self.page is not None:
             self.by_page.setdefault(self.page, []).append(" ")
-        if self.depth == 0:
-            page = dict(attrs).get("data-page")
-            self.page = int(page) if page and page.isdigit() else None
-        if tag not in self._void:
-            self.depth += 1
+        if tag in self._void:
+            return
+        page = dict(attrs).get("data-page")
+        if page and page.isdigit():
+            own = int(page)
+        elif not self.stack:
+            own = None
+        else:
+            own = self.page
+        self.stack.append(own)
 
     def handle_endtag(self, tag):
-        if tag not in self._void:
-            self.depth = max(0, self.depth - 1)
-            if tag not in {"em", "strong", "sub", "sup"} and self.page is not None:
-                self.by_page.setdefault(self.page, []).append(" ")   # block boundary
+        if tag not in self._void and self.stack:
+            page = self.stack.pop()
+            if tag not in {"em", "strong", "sub", "sup"} and page is not None:
+                self.by_page.setdefault(page, []).append(" ")   # block boundary
 
     def handle_data(self, data):
-        if self.page is not None and self.depth > 0:
+        if self.page is not None:
             self.by_page.setdefault(self.page, []).append(data)
 
 
@@ -147,6 +157,47 @@ def published_text_by_page(rendered_html: list) -> dict:
         parser.feed(html)
     parser.close()
     return {p: "".join(parts) for p, parts in parser.by_page.items()}
+
+
+def _reconcile_hyphens(lost: Counter, extra: Counter) -> int:
+    """Hyphen-agnostic matching (design D5, narrowed by the task 2.2 corpus
+    check). A reference word joined at a line break (`climaterelated`) is found
+    when the published text has its two halves (`climate-related`), and the
+    reverse. Only reference words still lost and published words still unmatched
+    are paired, so the reference word count (the denominator) never changes.
+    Mutates `lost` and `extra`; returns the number of reference words recovered."""
+    recovered = 0
+    for word in sorted(lost):
+        while lost[word] > 0:
+            hit = None
+            for i in range(1, len(word)):
+                a, b = word[:i], word[i:]
+                if extra[a] > 0 and (extra[b] > (1 if a == b else 0)):
+                    hit = ("join", a, b)
+                    break
+            if hit is None:
+                break
+            _, a, b = hit
+            extra[a] -= 1
+            extra[b] -= 1
+            lost[word] -= 1
+            recovered += 1
+    for joined in sorted(extra):
+        while extra[joined] > 0:
+            hit = None
+            for i in range(1, len(joined)):
+                a, b = joined[:i], joined[i:]
+                if lost[a] > 0 and (lost[b] > (1 if a == b else 0)):
+                    hit = (a, b)
+                    break
+            if hit is None:
+                break
+            a, b = hit
+            lost[a] -= 1
+            lost[b] -= 1
+            extra[joined] -= 1
+            recovered += 2
+    return recovered
 
 
 def page_recall(reference: str, published: str, *, min_words: int,
@@ -159,6 +210,8 @@ def page_recall(reference: str, published: str, *, min_words: int,
     ref, pub = Counter(ref_list), Counter(normalise_words(published))
     found = sum((ref & pub).values())
     lost = ref - pub
+    found += _reconcile_hyphens(lost, pub - ref)
+    lost = +lost
     seen, missing = set(), []
     for w in ref_list:          # first-appearance order
         if w in lost and w not in seen:
