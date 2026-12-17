@@ -189,6 +189,11 @@ def _doc_metadata(doc: dict) -> dict:
         "policy_role": doc["policy_role"],
         "expected_action_count": doc.get("expected_action_count"),
         "expected_status_counts": doc.get("expected_status_counts"),
+        # Curated documents this one refers to (e.g. an unpublished Annex of
+        # Actions). Provenance only: publish_bundles reads companions from
+        # documents.yml directly, so an edit reaches meta.json and index.json
+        # without a forced re-fetch.
+        "companions": doc.get("companions"),
     }
 
 

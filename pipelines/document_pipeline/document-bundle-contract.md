@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-10
 **Status:** Authoritative. Both repos plan against this file. Current contract
-version: **3.1.0** (2026-12-11). Earlier versions are in section 8.
+version: **3.2.0** (2026-12-17). Earlier versions are in section 8.
 **Producer:** `publicinformation-data`, `pipelines/document_pipeline/steps/publish_bundles/`
 **Consumer:** `publicinformation-web`, a new `scripts/seed/documents.ts` stage
 
@@ -65,7 +65,7 @@ fail to build.
 
 ```json
 {
-  "version": "3.1.0",
+  "version": "3.2.0",
   "generated_at": "2026-08-10T09:14:22Z",
   "documents": [
     {
@@ -86,14 +86,30 @@ fail to build.
       "source_sha256": "a1d0c6e83f027327d8461063f4ac58a6",
       "built_at": "2026-08-10T09:12:07Z",
       "policy_id": "greater-dublin-area-transport-strategy",
-      "policy_role": "primary"
+      "policy_role": "primary",
+      "companions": [
+        {
+          "kind": "annex-of-actions",
+          "title": "Greater Dublin Area Transport Strategy Annex of Actions",
+          "landing_url": "https://www.nationaltransport.ie/.../gda-strategy/",
+          "status": "pending",
+          "doc_slug": null,
+          "evidence": "(Actions in bold appear in the Annex)",
+          "checked_on": "2026-12-17",
+          "expected_fields": ["lead", "deadline", "output", "kpi"],
+          "expected_action_count": null,
+          "last_checked_at": "2026-12-17T09:00:00+00:00",
+          "check_outcome": "unreachable"
+        }
+      ]
     }
   ],
   "failed": [
     {
       "doc_slug": "some-scanned-report",
       "reason": "no_text_layer",
-      "message": "Document appears to be scanned and has no listed ocr_pages."
+      "message": "Document appears to be scanned and has no listed ocr_pages.",
+      "companions": []
     }
   ]
 }
@@ -112,6 +128,9 @@ fail to build.
 | `source_sha256` | sha256 of the original PDF. Lets the site prove provenance. |
 | `policy_id` | Optional, nullable string. Slug of the policy this document belongs to in the `transport-policies` dataset. |
 | `policy_role` | Optional, nullable. One of `primary`, `action-plan`, `progress-report`: the document's capacity within its policy. |
+| `companions` | (3.2.0) Present on every `documents[]` and `failed[]` entry, possibly empty. Documents that this document refers to but that are separate documents, such as an Annex of Actions its publisher has not released yet. Each object has the `meta.json` companion fields (§4) plus `last_checked_at` and `check_outcome`. A held document still lists its companions in `failed[]`. |
+| companion `last_checked_at` | (3.2.0) Nullable ISO-8601 timestamp of the data side's latest automated check of `landing_url`, successful or not. Null when the companion was never checked or is `published`. Changes on most runs; it is **only** in `index.json`, never in `meta.json`, so it never changes `bundle_sha256`. |
+| companion `check_outcome` | (3.2.0) Nullable. `unchanged` (the page's set of document links is as last seen), `changed` (it differs; a maintainer is alerted and will curate), `unreachable` (the check failed, for example HTTP 403; the curated `checked_on` still dates the last human check), or null when never checked or `published`. A check never changes `status`. |
 | `failed` | Present but possibly empty. A document that fails is **omitted from `documents`**, never half-published. |
 
 The web seed must treat `documents` as the complete library for that build: a
@@ -206,7 +225,20 @@ title, order and pages live.
     "furniture_pages": [],
     "accepted_text_loss": [],
     "accepted_image_loss": []
-  }
+  },
+  "companions": [
+    {
+      "kind": "annex-of-actions",
+      "title": "Greater Dublin Area Transport Strategy Annex of Actions",
+      "landing_url": "https://www.nationaltransport.ie/.../gda-strategy/",
+      "status": "pending",
+      "doc_slug": null,
+      "evidence": "(Actions in bold appear in the Annex)",
+      "checked_on": "2026-12-17",
+      "expected_fields": ["lead", "deadline", "output", "kpi"],
+      "expected_action_count": null
+    }
+  ]
 }
 ```
 
@@ -227,6 +259,20 @@ across the whole document without parsing slugs. Chapters use `* 100 + 0`.
 
 Unchanged from 1.x: `slug`, `title`, `order`, `source_pages`, `word_count`, the
 `chapters` tree and `coverage.page_count`/`gaps`/`overlaps`.
+
+**New in 3.2.0**
+
+| Field | Meaning |
+|---|---|
+| `companions` | Document level, possibly empty. Present in every bundle built at 3.2.0 or later; a bundle built earlier and not rebuilt since lacks the key, which means the same as an empty list (`index.json` always carries the list). The curated list of separate documents this document refers to. These fields change only when a curator edits the registry, so they never make a bundle change on their own. Check results (`last_checked_at`, `check_outcome`) are in `index.json` only. |
+| companion `kind` | `annex-of-actions`, `appendix` or `other`. |
+| companion `title`, `landing_url` | The companion's title, and the http(s) page where its publisher has released it or will release it. |
+| companion `status` | `pending`: the publisher has not released it (or the data side has not curated it yet). `published`: it is curated as its own document. |
+| companion `doc_slug` | The companion's own `doc_slug` when `published`; null when `pending`. |
+| companion `evidence` | A short quote from the source that names the companion. |
+| companion `checked_on` | ISO-8601 date a curator last checked `landing_url` by hand. |
+| companion `expected_fields` | The action details the companion is expected to supply, from `lead`, `deadline`, `output`, `kpi`, `steps`, `stakeholders`, in curated order. Empty when not declared. The consumer turns the codes into words. |
+| companion `expected_action_count` | Nullable integer. For an `annex-of-actions` companion, the number of this document's actions recorded as appearing in the annex (`in_annex: true` in the document's `actions.json`). Null when the document has no `actions.json`, and for other kinds, whose membership no action records. Null means unknown, not zero. |
 
 ### Section HTML
 
@@ -482,6 +528,15 @@ OCR models are in scope: they are pinned and recorded in `meta.json` (section 4)
 
 Version history:
 
+- 3.2.0 (2026-12-17) — **non-breaking.** `meta.json` gains a document-level
+  `companions` list (curated fields plus `expected_action_count`), and every
+  `index.json` `documents[]` and `failed[]` entry gains `companions` with the
+  same fields plus `last_checked_at` and `check_outcome`. Layout, members,
+  section format and slugs are unchanged. `index.json` `version` is
+  `"3.2.0"`. A bundle gains `companions` in `meta.json` (and a new
+  `bundle_sha256`) when it is next rebuilt; bundles built before 3.2.0 are
+  not repacked just to add the key, so their `meta.json` lacks it until then.
+  `index.json` lists `companions` on every entry from 3.2.0.
 - 3.1.0 (2026-12-11) — **non-breaking.** `style.css` becomes sections-only:
   page-chrome rules (`body`, `body > p`, `a`, `code`) leave the bundle
   stylesheet; the standalone `body` frame rule is embedded only in
@@ -574,6 +629,16 @@ publish commit.
 - In loose/bundled `full.html` the embedded CSS is now `style.css` plus one
   trailing page-frame `body` rule; treat the first rules as the bundle
   stylesheet.
+
+**Migration notes for consumers (3.1.0 to 3.2.0)**
+
+- Accept `version` `"3.2.0"` (any 3.x check already passes) and ignore fields
+  you do not use; nothing was removed or retyped.
+- To show a pending companion, read `companions` from `index.json` (present
+  on every entry) or `meta.json` (treat a missing key as `[]`: bundles built
+  before 3.2.0 lack it until they are rebuilt). Read `last_checked_at` and `check_outcome` from `index.json`
+  only: they are never in `meta.json`, so that checks do not change bundles.
+- Treat `expected_action_count: null` as unknown, never as zero.
 
 **Release order for 3.0.0** (coordinated, as for 2.0.0):
 

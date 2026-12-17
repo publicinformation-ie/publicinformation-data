@@ -57,6 +57,7 @@ def test_load_documents_returns_one_normalised_record(tmp_path):
         "graphic_pages": None,
         "converter_options": None,
         "table_format": None,
+        "companions": None,
         "converter": "marker",
     }]
 
@@ -678,3 +679,176 @@ def test_table_format_is_carried_on_an_action_plan(tmp_path, fmt):
 def test_table_format_rejects_unknown_values_and_non_action_plans(tmp_path, role, fmt):
     with pytest.raises(ValueError, match="table_format"):
         _load(_write(tmp_path, _ACTION_PLAN.format(role=role, fmt=fmt)))
+
+
+# --- companions -----------------------------------------------------------
+
+_COMPANION = (
+    "    companions:\n"
+    "      - kind: {kind}\n"
+    '        title: "Annex of Actions"\n'
+    '        landing_url: "{landing_url}"\n'
+    "        status: {status}\n"
+    "        evidence: {evidence}\n"
+    "        checked_on: {checked_on}\n"
+)
+_COMPANION_DEFAULTS = {
+    "kind": "annex-of-actions",
+    "landing_url": "https://www.gov.ie/en/publication/a-plan/",
+    "status": "pending",
+    "evidence": '"(Actions in bold appear in the Annex)"',
+    "checked_on": "2026-12-17",
+}
+
+
+def _companion(extra="", **overrides):
+    return _COMPANION.format(**{**_COMPANION_DEFAULTS, **overrides}) + extra
+
+
+def test_valid_pending_companion_is_carried_normalised(tmp_path):
+    (record,) = _load(write_yaml(tmp_path, PLAN + _companion()))
+    assert record["companions"] == [{
+        "kind": "annex-of-actions",
+        "title": "Annex of Actions",
+        "landing_url": "https://www.gov.ie/en/publication/a-plan/",
+        "status": "pending",
+        "doc_slug": None,
+        "evidence": "(Actions in bold appear in the Annex)",
+        "checked_on": "2026-12-17",
+        "expected_fields": [],
+    }]
+
+
+def test_quoted_checked_on_is_accepted(tmp_path):
+    (record,) = _load(write_yaml(tmp_path, PLAN + _companion(checked_on='"2026-12-17"')))
+    assert record["companions"][0]["checked_on"] == "2026-12-17"
+
+
+def test_companions_default_to_none(tmp_path):
+    assert _load(write_yaml(tmp_path, PLAN))[0]["companions"] is None
+
+
+def test_unknown_companion_kind_is_fatal_and_lists_allowed_kinds(tmp_path):
+    with pytest.raises(ValueError, match=r"a-plan.*annexe.*annex-of-actions"):
+        _load(write_yaml(tmp_path, PLAN + _companion(kind="annexe")))
+
+
+def test_unknown_companion_status_is_fatal(tmp_path):
+    with pytest.raises(ValueError, match=r"a-plan.*status 'released'"):
+        _load(write_yaml(tmp_path, PLAN + _companion(status="released")))
+
+
+@pytest.mark.parametrize("url", ["ftp://example.ie/annex", "www.gov.ie/annex", ""])
+def test_companion_landing_url_must_be_http(tmp_path, url):
+    with pytest.raises(ValueError, match=r"a-plan.*landing_url"):
+        _load(write_yaml(tmp_path, PLAN + _companion(landing_url=url)))
+
+
+@pytest.mark.parametrize("evidence", ['""', '"   "', "null"])
+def test_empty_companion_evidence_is_fatal(tmp_path, evidence):
+    with pytest.raises(ValueError, match=r"a-plan.*evidence"):
+        _load(write_yaml(tmp_path, PLAN + _companion(evidence=evidence)))
+
+
+def test_missing_companion_evidence_is_fatal(tmp_path):
+    text = PLAN + _companion().replace(
+        '        evidence: "(Actions in bold appear in the Annex)"\n', "")
+    with pytest.raises(ValueError, match=r"a-plan.*evidence"):
+        _load(write_yaml(tmp_path, text))
+
+
+@pytest.mark.parametrize("bad", ['"17/12/2026"', '"2026-13-01"', '"yesterday"', "20261217"])
+def test_bad_companion_checked_on_is_fatal(tmp_path, bad):
+    with pytest.raises(ValueError, match=r"a-plan.*checked_on"):
+        _load(write_yaml(tmp_path, PLAN + _companion(checked_on=bad)))
+
+
+@pytest.mark.parametrize("bad", ['"annex"', "{kind: annex-of-actions}", "[]"])
+def test_companions_must_be_a_non_empty_list(tmp_path, bad):
+    with pytest.raises(ValueError, match=r"a-plan.*companions"):
+        _load(write_yaml(tmp_path, PLAN + f"    companions: {bad}\n"))
+
+
+def test_unknown_companion_key_is_fatal(tmp_path):
+    with pytest.raises(ValueError, match=r"a-plan.*companion"):
+        _load(write_yaml(tmp_path, PLAN + _companion("        owner: DECC\n")))
+
+
+def test_duplicate_companion_is_fatal(tmp_path):
+    text = PLAN + _companion() + _companion().replace("    companions:\n", "")
+    with pytest.raises(ValueError, match=r"a-plan.*duplicate companion"):
+        _load(write_yaml(tmp_path, text))
+
+
+# --- companions: cross-entry rules ------------------------------------------
+
+_ANNEX_DOC = """  - doc_slug: a-plan-annex
+    title: "A Plan Annex"
+    url: "https://example.ie/annex.pdf"
+    policy_id: greater-dublin-area-transport-strategy
+    policy_role: primary
+"""
+
+
+def test_published_companion_names_a_curated_document(tmp_path):
+    text = PLAN + _companion("        doc_slug: a-plan-annex\n", status="published") + _ANNEX_DOC
+    records = _load(write_yaml(tmp_path, text))
+    assert records[0]["companions"][0]["doc_slug"] == "a-plan-annex"
+    assert records[0]["companions"][0]["status"] == "published"
+
+
+def test_published_companion_may_name_a_later_entry_or_an_earlier_one(tmp_path):
+    text = ("documents:\n" + _ANNEX_DOC + PLAN.replace("documents:\n", "")
+            + _companion("        doc_slug: a-plan-annex\n", status="published"))
+    records = _load(write_yaml(tmp_path, text))
+    assert records[1]["companions"][0]["doc_slug"] == "a-plan-annex"
+
+
+def test_published_companion_without_doc_slug_is_fatal(tmp_path):
+    with pytest.raises(ValueError, match=r"a-plan.*published.*doc_slug"):
+        _load(write_yaml(tmp_path, PLAN + _companion(status="published")))
+
+
+def test_published_companion_with_unknown_doc_slug_is_fatal(tmp_path):
+    text = PLAN + _companion("        doc_slug: no-such-doc\n", status="published")
+    with pytest.raises(ValueError, match=r"a-plan.*no-such-doc"):
+        _load(write_yaml(tmp_path, text))
+
+
+def test_pending_companion_with_doc_slug_is_fatal(tmp_path):
+    text = PLAN + _companion("        doc_slug: a-plan-annex\n") + _ANNEX_DOC
+    with pytest.raises(ValueError, match=r"a-plan.*pending companion has no document yet"):
+        _load(write_yaml(tmp_path, text))
+
+
+# --- companions: expected_fields ---------------------------------------------
+
+def test_expected_fields_load_in_declared_order(tmp_path):
+    text = PLAN + _companion("        expected_fields: [lead, deadline, output, kpi]\n")
+    (record,) = _load(write_yaml(tmp_path, text))
+    assert record["companions"][0]["expected_fields"] == ["lead", "deadline", "output", "kpi"]
+
+
+@pytest.mark.parametrize("bad,match", [
+    ("[owner]", r"a-plan.*expected_fields.*owner.*lead"),
+    ("[lead, kpi, lead]", r"a-plan.*expected_fields"),
+    ("[]", r"a-plan.*expected_fields"),
+    ("lead", r"a-plan.*expected_fields"),
+])
+def test_bad_expected_fields_are_fatal(tmp_path, bad, match):
+    text = PLAN + _companion(f"        expected_fields: {bad}\n")
+    with pytest.raises(ValueError, match=match):
+        _load(write_yaml(tmp_path, text))
+
+
+def test_readme_companions_example_passes_validation(tmp_path):
+    from pathlib import Path
+    import re
+    readme = (Path(__file__).parent.parent / "README.md").read_text(encoding="utf-8")
+    m = re.search(r"<!-- companions-example -->\n```yaml\n(.*?)```", readme, re.S)
+    assert m, "README companions example block not found"
+    (record,) = _load(_write(tmp_path, m.group(1)))
+    (companion,) = record["companions"]
+    assert companion["status"] == "pending"
+    assert companion["doc_slug"] is None
+    assert companion["expected_fields"] == ["lead", "deadline", "output", "kpi"]
