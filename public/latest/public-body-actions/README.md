@@ -136,7 +136,7 @@ Not published, and logged for review: one `Discontinued` row (`AG/23/10`, 2024 Q
 
 ## Known limitations
 
-The current run has 998 observations: 279 from the four transport progress reports (Year One, Year Two, Year Three and Final) and 719 from the eight dated Climate Action Plan status annexes. Rows in a report whose status term is not in the published `action-status` vocabulary are omitted (`UnknownStatusValue`) rather than coerced to a nearest value; these are logged individually in the step's `errors.json`, so the gap is auditable rather than silent.
+The current run has 1,189 observations: 279 from the four transport progress reports (Year One, Year Two, Year Three and Final) and 910 from the ten Climate Action Plan progress reports. Rows in a report whose status term is not in the published `action-status` vocabulary are omitted (`UnknownStatusValue`) rather than coerced to a nearest value; these are logged individually in the step's `errors.json`, so the gap is auditable rather than silent.
 
 `parent_id` and `government_department_id` on the public body are different things: the first is the body's parent in the register hierarchy, the second the department that sponsors it. Do not use one as a substitute for the other.
 

@@ -4,6 +4,22 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [documents 3.3.0] - 2026-12-17
+
+Additive (MINOR) bundle-contract change: `index.json` `owl:versionInfo`/`version` 3.2.0 -> 3.3.0; 49 published documents and 2 held documents.
+
+### Added
+- Per-document `toc.json` (inside the bundle and loose) with printed contents, chapter/section titles, title provenance/confidence, page ranges, word counts, `table_word_count`, `md_file` and action counts (null until a document has `actions.json`).
+- Loose per-section Markdown at `documents/<doc-slug>/sections/<chapter-slug>/<section-slug>.md`, named by `md_file` in `meta.json` and `toc.json`.
+- `meta.json` fields: chapter `number`, `word_count`, `table_word_count`, `title_source`, `title_confidence`; section `title_source`, `title_confidence`, `table_word_count`, `md_file`.
+- Section `word_count` now uses the stated tokenisation (every HTML tag boundary is a word separator; tables included) and `table_word_count` counts the subset inside `<table>`.
+
+### Changed
+- Section order within a chapter follows source page order; chapter `number` is the printed chapter number while positional `order` and slugs are kept.
+- Titles resolve curated `section_titles` -> non-artefact printed/tree title -> first non-artefact heading -> page label; dominant unstructured nodes are reported for re-split review.
+- Printed-contents reconciliation re-cut `climate-action-plan-2026-q1-q2-legacy-progress-report`, `climate-action-plan-2025-q2-q3-progress-report`, `climate-action-plan-2025-q4-progress-report` and `climate-action-plan-2024`; `cycle-design-manual-2026` gained 9 section keys (no paths removed). Old-to-new redirect lists are in the archived change folder.
+- `assemble_html` and graphic-page outputs were refreshed for the corpus, fixing three previously accepted-loss pages.
+
 ## [documents, content only] - 2026-12-16
 
 ### Added
