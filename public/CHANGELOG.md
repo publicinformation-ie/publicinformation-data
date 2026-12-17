@@ -4,6 +4,21 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [documents 3.4.0] - 2026-12-17
+
+Additive (MINOR) bundle-contract change: `index.json` `owl:versionInfo`/`version` 3.3.0 -> 3.4.0; 49 published documents and 2 held documents. No slugs, section keys or paths change.
+
+### Added
+- Table rows carry `data-page` when a table continues across a page break.
+- Optional `documents.yml` keys `text_alternatives`, `status_glyphs` and `infographic_subset` (no entries curated yet).
+- `full.md` keeps `<sup>` and `<sub>` as inline HTML instead of flattening them.
+
+### Changed
+- Tables split by a page break are joined into one table; the repeated header rows are dropped (210 tables joined).
+- Footnote markers fused to words are restored as superscripts, hyphens at line breaks are restored (383), empty table rows and spans are removed, and inline fragments are merged.
+- Heading levels follow the printed numbering (4.1, 4.2.1 and so on).
+- Recall guard is hyphen-agnostic and adds a blocking `RepairLowersRecall` check; none fired on the published corpus.
+
 ## [documents 3.3.0] - 2026-12-17
 
 Additive (MINOR) bundle-contract change: `index.json` `owl:versionInfo`/`version` 3.2.0 -> 3.3.0; 49 published documents and 2 held documents.
