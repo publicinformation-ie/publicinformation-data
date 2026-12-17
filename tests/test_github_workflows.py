@@ -10,12 +10,26 @@ DEPLOY_YML = REPO_ROOT / ".github" / "workflows" / "deploy-pages.yml"
 
 def test_ci_workflow_has_lfs_checkout_and_check_sequence():
     text = CI_YML.read_text(encoding="utf-8")
-    assert "lfs: true" in text
+    # LFS objects come from a cache keyed on the LFS file list, then
+    # ``git lfs pull`` fetches only what the cache lacks.
+    assert "actions/cache@" in text and ".git/lfs/objects" in text
+    assert "git lfs ls-files --long" in text
+    assert "git lfs pull" in text
     assert "uv run pytest pipelines/foi_pipeline/tests -q" in text
     assert "uv run pytest pipelines/document_pipeline/tests -q" in text
     assert "uv run pytest tests -q" in text
     assert "uv run pyright" in text
     assert "generate_pipeline_docs.py --check" in text
+
+
+def test_ci_workflow_runs_once_per_change_and_cancels_superseded_runs():
+    text = CI_YML.read_text(encoding="utf-8")
+    # Branch pushes run through pull_request only: a push trigger on every
+    # branch ran the suite twice for each push to an open PR.
+    assert "push:\n    branches: [main]" in text
+    assert "pull_request:" in text and "workflow_dispatch:" in text
+    assert "cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}" in text
+    assert "\n  verify:\n" in text  # branch protection requires this check name
 
 
 def test_deploy_workflow_triggers_and_lfs():

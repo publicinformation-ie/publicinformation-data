@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 
 import jsonschema
+from jsonschema.validators import validator_for
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = REPO_ROOT / "public/schemas/datacatalogue-gov-ie-links.schema.json"
@@ -33,8 +34,10 @@ def test_schema_requires_the_core_fields():
 def test_every_published_record_validates_against_the_schema():
     published = records()
     assert published
+    s = schema()
+    validator = validator_for(s)(s)
     for record in published:
-        jsonschema.validate(record, schema())
+        validator.validate(record)
 
 
 def test_optional_fields_are_present_only_when_the_source_provided_them():
