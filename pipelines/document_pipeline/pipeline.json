@@ -16,6 +16,7 @@
     "assemble_sections",
     "assemble_html",
     "check_companions",
+    "build_action_files",
     "publish_bundles"
   ],
   "input_steps": {
@@ -31,13 +32,15 @@
     "rasterise_graphic_pages": "detect_graphic_pages",
     "assemble_html": "convert_pdfs",
     "publish_bundles": "assemble_html",
-    "check_companions": "fetch_pdfs"
+    "check_companions": "fetch_pdfs",
+    "build_action_files": "assemble_html"
   },
   "slow_steps": {
     "convert_pdfs": "local-compute"
   },
   "always_run": [
     "fetch_status_annexes",
-    "check_companions"
+    "check_companions",
+    "build_action_files"
   ]
 }
