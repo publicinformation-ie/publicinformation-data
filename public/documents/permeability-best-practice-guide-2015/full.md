@@ -125,8 +125,6 @@ A permeable district can contribute to a range of planning objectives related to
 
 *Pages 7–9*
 
-#### 1.1 Features of Permeability
-
 A permeable neighbourhood may be defined as a connected neighbourhood. Consider the images on the following page:
 
 ![Figure 1.1 – Impermeable Neighbourhood vs. Filtered Permeability](assets/p008-f01.webp)
@@ -145,15 +143,13 @@ In the second layout, (from Vauban, Freiburg, Germany) designed in a grid format
 ![Figure 1.3 – Managed Permeability in Central Dublin](assets/p009-f01.webp)
 ![](assets/p009-f02.webp)
 
+In addition to the provision of full 'roundthe-clock' filtered permeability, there is also the potential to create controlled links which are open for certain times of the day. This "managed permeability" approach would be most amenable in commercial areas which attract large numbers of pedestrians during business hours, but would be largely unused at other times. Figure 1.3 above shows two examples between Harcourt Street, Harcourt Road and Hatch Street in Dublin, which allow for mid-block pedestrian links between different workplace destinations and facilities such as the Iveagh Gardens and Harcourt Luas Stop.
+
 ### Importance of Permeability
 
 *Pages 9–14*
 
-In addition to the provision of full 'roundthe-clock' filtered permeability, there is also the potential to create controlled links which are open for certain times of the day. This "managed permeability" approach would be most amenable in commercial areas which attract large numbers of pedestrians during business hours, but would be largely unused at other times. Figure 1.3 above shows two examples between Harcourt Street, Harcourt Road and Hatch Street in Dublin, which allow for mid-block pedestrian links between different workplace destinations and facilities such as the Iveagh Gardens and Harcourt Luas Stop.
-
-##### 1.2 Importance of Permeability
-
-###### 1.2.1 Local Economic Wellbeing
+##### 1.2.1 Local Economic Wellbeing
 
 There are tangible local economic benefits to be gained from maintaining and creating pedestrian and cycle links in urban and suburban areas. This is very important in terms of maintaining local, traditional neighbourhood centres or corner shops. If people in a housing estate are discouraged from walking or cycling to their local shop for a quick purchase, they may choose to get in the car. They then may choose to go to an out-of-town centre to avail of a larger range. The pattern becomes one in which one longer car-trip which caters for a range of purchases replaces a number of walking or cycling trips for each purchase.
 
@@ -185,9 +181,9 @@ Additional residential units
 
 Graphic from page 11
 
-###### 1.2.2 Benefits for Public Transport
+##### 1.2.2 Benefits for Public Transport
 
-###### 1.2.4 Community Development and Social Capital
+##### 1.2.4 Community Development and Social Capital
 
 Residents of a neighbourhood may not be aware that if a very simple intervention was made, such as a gate being inserted in a wall, their doorto-door journey to their workplace by walking and public transport could be cut to less than their current journey by car. This time saving would likely be accompanied by an associated financial saving. This would help meet the objective of increased use of public transport, thereby maintaining current levels of service and even rendering further improvements viable. Personal stress linked to the daily commute may also reduce, as well as the proportion of income spent on transport.
 
@@ -197,7 +193,7 @@ Transport operators and providers have already seen the benefits of a more perme
 
 By increasing the levels of permeability, the opportunities for social interaction increase, and with it, the social capital necessary for successful neighbourhoods is also increased. If people have a higher tendency to walk and cycle around their neighbourhood, they are more likely to meet each other. Often it is these meetings which give a sense of community more than formal arrangements and a greater sense of community is often cited as a key requirement in addressing many anti-social behaviour problems in Irish urban areas.
 
-###### 1.2.3 Health
+##### 1.2.3 Health
 
 According to the World Health Organisation, "forms of transport that entail physical activity, such as cycling and walking, separately or in conjunction with public transport, offer significant positive health gains" 1 . Forms of urban and suburban development which 'design out' these modes as options should therefore be discouraged on health grounds in addition to the reasons set out above. As a corollary to this, by providing for these modes, we can 'design in' healthy activity and seek to instil healthy travel patterns into people's daily lives.
 
@@ -219,13 +215,11 @@ Related to the above discussion, it is vital that the affected communities are f
 
 #### Section 2 Issues and Challenges – The Legacy of Development Patterns to Date **2**
 
+Johnson's Court and Castle Market provide the southside of Dublin city centre with its vitality and viability. Likewise on the northside, Liffey Street, Capel Street and Henry Street play a similar role. In between these two centres, the fine-grained medieval street pattern of Temple Bar gives that area its character as a pedestrian dominated cultural, retail and nightlife quarter. In Cork city, the area bounded by South Mall to the south and Patrick Street to the north performs that function, where a grid of pedestrianised streets facilitates a high level of footfall which maintains economic activity.
+
 ### Urban Form
 
 *Pages 14–22*
-
-Johnson's Court and Castle Market provide the southside of Dublin city centre with its vitality and viability. Likewise on the northside, Liffey Street, Capel Street and Henry Street play a similar role. In between these two centres, the fine-grained medieval street pattern of Temple Bar gives that area its character as a pedestrian dominated cultural, retail and nightlife quarter. In Cork city, the area bounded by South Mall to the south and Patrick Street to the north performs that function, where a grid of pedestrianised streets facilitates a high level of footfall which maintains economic activity.
-
-##### 2.1 Urban Form
 
 The legacy of urban development in Ireland can be divided into two phases – the traditional and the more recent. While this is clearly a simplification, with several distinct periods of urban development having occurred, each with their own legacy, it may be useful to categorise them into one phase of development pre-motor car and another post-motor car. The former patterns can be seen in the centres of towns and cities all over Ireland, while the latter is more evident on the edges of these urban areas.
 
@@ -378,13 +372,15 @@ It is not the intention to replicate these here but to highlight further some of
 
 Further elaboration on these principles is provided in the following sections.
 
-### Design of Links
+### Link Origins to Destinations Directly
 
 *Pages 23–23*
 
 #### 3.1 Link Origins to Destinations Directly
 
-##### 3.3 Design of Links
+### Design of Links
+
+*Pages 23–23*
 
 A link needs to be designed in a manner that is fit for purpose and as such will be well used. At the outset it is therefore vital that the precise function of a link is defined based on the anticipated levels of usage and the types of users. This will determine, for example, whether it is a pedestrian-only link or a shared pedestrian and cycleway. In some cases, where usage is expected to be very high, a two-way cycleway and a separate footway may be deemed necessary. The following elements, which are elaborated on below, will determine how fit for purpose a link is:
 
@@ -403,9 +399,7 @@ The width of a link will determine the comfort and convenience for users, partic
 
 ### Priority for Pedestrians and Cyclists
 
-*Pages 23–24*
-
-#### 3.2 Priority for Pedestrians and Cyclists
+*Pages 23–25*
 
 The amount of time given to pedestrians in the signal phasing at traffic signals should allow for efficient and convenient movement between origins and destinations. In urban areas, the needs of pedestrians should be the primary consideration in this regard, rather than merely maximising the flow of vehicles. In many locations, the use of on-demand pedestrian crossings would be beneficial in terms of providing for permeability in as seamless a manner as possible. For cyclists, a similar principle applies for those locations where they must cross with pedestrians – generally from off-road routes. More details of signal timings can be found in the Traffic Management Guidelines.
 
@@ -416,14 +410,11 @@ Surface quality is a critical consideration. Good quality, even and well maintai
 Links should be well lit, particularly laneways and links through large open spaces, such as that shown in Figure 3.2. Vegetation must not be allowed to provide cover or hide the link from passers-by. Ideally all links would be overlooked somewhat by housing to allow passive supervision. Anti-social behaviour and crime are less likely in such an area.
 
 ![Figure 3.2: Good Quality Lighting on a Link](assets/p024-f02.webp)
+![Figure 3.3: The Slang River Greenway – Before and After](assets/p025-f01.webp)
 
 ### Junction Design
 
 *Pages 25–27*
-
-![Figure 3.3: The Slang River Greenway – Before and After](assets/p025-f01.webp)
-
-##### 3.4 Junction Design
 
 Permeability is not merely about maintaining and providing links. It is also about the treatment of the neighbourhood in terms of the road network. The design of junctions is therefore critical. If an entire residential block is permeable, it is essential that when leaving the block to access, for example, a neighbourhood centre, the pedestrian or cyclist is not confronted by severance caused by a poorly designed junction.
 
@@ -469,8 +460,6 @@ It may also not be possible to provide overlooking at all locations along a link
 
 *Pages 27–27*
 
-#### 4.1 Context
-
 - ` Reduced accessibility to public transport resulting in increased car use and congestion;
 - ` Associated impacts on the viability of the existing level of public transport service; and
 - ` Impacts on viability of local shops and services.
@@ -496,8 +485,6 @@ In terms of shops and other services, as set out in Section 1.1, the closure of 
 ### Hidden Costs of Link Closures
 
 *Pages 27–32*
-
-##### 4.2 Hidden Costs of Link Closures
 
 Related to the discussion in Section 1 on the importance of permeability, it would be useful at this point to set out some of the hidden costs that pertain to the closure of existing links. These may be summarised as follows:
 
@@ -576,13 +563,11 @@ The above steps are presented in more detail in the following sections. To illus
 
 ![](assets/p032-f02.webp)
 
+##### 6.1.1 Assessing Demand for Travel on Foot and by Bicycle
+
 ### Identifying suitable schemes
 
 *Pages 32–35*
-
-##### 6.1.1 Assessing Demand for Travel on Foot and by Bicycle
-
-#### 6.1 Identifying suitable schemes
 
 Identifying suitable schemes is a simple process of assessing travel demand in an area, identifying popular destinations within walking and cycling distance of people's homes, and then assessing if a route exists or if there is a blockage to the most obvious or direct route. Key destinations such as neighbourhood centres, schools and community facilities should be identified and the pedestrian and cycle network in the area analysed. Online mapping can assist in identifying possible pedestrian barriers as can direct consultation with local communities on their specific needs.
 
@@ -590,7 +575,7 @@ Local authorities can carry out analyses of various types – travel surveys, co
 
 Site visits should be undertaken to the catchment surrounding key destinations and initial outline designs carried out to establish whether a scheme would be viable and beneficial. This section provides some guidance on how potential schemes can be identified through:
 
-##### 6.1.2 Identifying Areas with Poor Permeability
+#### 6.1.2 Identifying Areas with Poor Permeability
 
 As referenced in Part I of this document and in the Design Manual for Urban Roads and Streets (DMURS) the design of housing estates throughout Ireland has caused major issues in relation to permeability. Cul-de-sacs were particularly popular road layouts for residential streets in the 1980s and 1990s as they were perceived to reduce traffic speeds and volumes through residential areas.
 
@@ -609,7 +594,7 @@ The identification of these types of residential developments and the study of t
 
 ![Figure 6.2 Photo from within Moy Glas towards local shopping centre (building on right of photo)](assets/p034-f01.webp)
 
-##### 6.1.3 Consider Current Usage Patterns
+#### 6.1.3 Consider Current Usage Patterns
 
 ![Figure 6.3: An informal desire line from a major cycle route into a housing estate](assets/p034-f02.webp)
 
@@ -659,11 +644,50 @@ The below indicates the level of design required for scheme assessment and consu
 
 ![](assets/p038-f02.webp)
 
+### The Assessment Process
+
+*Pages 38–38*
+
+#### 7.1 The Assessment Process
+
+### Overall Assessment
+
+*Pages 38–40*
+
+The recommended process for assessing permeability schemes is based upon two separate assessments:
+
+- ` GIS Analysis; and
+- ` On Site Audits.
+
+A number of key metrics are considered which collectively allow a rounded assessment of likely scheme benefits to be considered. The key metrics are listed overleaf.
+
+Table 7.1: Key Assessment Metrics
+
+| Source | Metric | Description |
+| --- | --- | --- |
+| GIS Analysis | Catchment Size | Calculation of the number of people within 800m (approximately a 10 minute walk) of the scheme through the road and path network | | |
+|  |  | Measurement of how the catchment network performs against its theoretical maximum by comparing crow flies and through the network catchment population sizes. |
+|  |  | The number of households / people who will benefit from the construction of the link in accessing local services. |
+|  | Walking and Cycling Journey Time Savings | The journey time savings to the most popular local destinations as a result of the scheme are calculated. (Aim to establish 5 key destinations for each project) |
+| On-site Audit | Directness | The directness of the scheme is assessed in terms of its alignment and ability to cater for observed desire lines. |
+|  | Personal Security | A range of factors influencing personal security are assessed with and without the proposed scheme to assess its benefits. |
+|  | Legibility | The legibility of the route is assessed in terms of its signage and surface. |
+|  | Quality of Environment | The quality of the local environment is assessed in terms of the landscape, noise and air quality. |
+|  | Maintenance | The level of maintenance of the landscape and infrastructure along the route. |
+|  | Road Safety | The impact of the scheme in terms of its likely safety benefits. |
+|  | Potential Usage | Current levels of use of the scheme site as an indicator of potential future demand. |
+
+The Permeability Assessment Toolkit (PAT) set out in the appendix provides an example of a detailed approach for analysing the above key metrics for the assessment and prioritisation of schemes. However this level of detail may not always be feasible or necessary. In these cases, Local Authorities can simply use the metrics above as a checklist and apply their own weightings and scorings to easily assess the change between existing and proposed schemes, and prioritise potential schemes.
+
+The PAT should be used, however, for large or costly schemes or in the case of contentious schemes, where the local authority feels it necessary to examine the case for implementation in detail, or demonstrate its necessity in the most comprehensive way possible.
+
+#### Section 8 Scheme Prioritisation **8**
+
+![](assets/p040-f01.webp)
+
 ### Cost Benefit Analysis
 
 *Pages 40–40*
-
-#### 8.3 Cost Benefit Analysis
 
 In addition to consideration of scheme benefits, it is also important to give consideration to the costs of a scheme as these can vary considerably between schemes. The (nonmonetised) benefits identified can be divided by the anticipated scheme costs to provide a basic assessment of the likely 'benefit/cost ratio' of the scheme. Comparisons of cost benefit analysis should be considered in the prioritisation of schemes.
 
@@ -671,15 +695,13 @@ In addition to consideration of scheme benefits, it is also important to give co
 
 *Pages 40–40*
 
-##### 8.1 Why Prioritise?
-
 #### 8.4 Deciding on the Priority List
 
 The metrics discussed in Section 7 provide an overall assessment of the benefits of each scheme under consideration, and allow schemes to be ranked by their anticipated level of benefits. This information can assist in decisions relating to which schemes should be prioritised for implementation in the short term, and which schemes have limited benefits, i.e. those which may need to be discounted or redesigned.
 
 The appraisal and audit process described in Section 7 and expanded above provides an indication of likely scheme priorities; however, there are other elements to consider, which are less easily included in a score that will also influence prioritisation.
 
-###### These include:
+##### These include:
 
 - ` Consultation feedback and levels of public support for each scheme;
 - ` The complexity of scheme design and potential need for mitigation – e.g. environmental impacts; and
@@ -693,8 +715,6 @@ A workshop event including all of the key stakeholders involved in implementing 
 
 *Pages 40–41*
 
-##### 8.2 Prioritisation Metrics
-
 The appraisal process described in Section 7 outlines a number of key metrics and how these can be combined into an overall assessment of the benefits of a scheme. These metrics can be plotted for all schemes to allow schemes to be ranked in terms of the benefits they provide.
 
 ![](assets/p041-f01.webp)
@@ -707,8 +727,6 @@ The appraisal process described in Section 7 outlines a number of key metrics an
 
 *Pages 41–41*
 
-#### 9.1 Why consult
-
 - ` Give information and receive responses;
 - ` Enable people to indicate their preferences;
 - ` Pre-empt, encourage and challenge;
@@ -720,8 +738,6 @@ It is imperative that consultation is worthwhile for both those being consulted 
 ### Who to consult
 
 *Pages 41–42*
-
-#### 9.2 Who to consult
 
 From the outset of the process, it is important to be clear why consultation is being undertaken. This requires clarity over the aims and objectives of the scheme, what is to be achieved and the role that people will have in the overall process. The reasons for consulting may be to:
 
@@ -741,7 +757,7 @@ For further information see 'REACHING OUT: Guidelines on Consultation for Public
 - ` Councillors; and
 - ` Local Authority Staff.
 
-##### 9.4.1 Quantitative and Qualitative Surveys
+#### 9.4.1 Quantitative and Qualitative Surveys
 
 Quantitative consultation techniques can be used where there is a requirement in quantifying the numbers of people who have a particular view or opinion. The most common costeffective methods are postal surveys, leaflet drops and face- to-face interviews. These are useful for obtaining factual information but they are not as effective for understanding issues in depth. Quantitative methods are useful for gaining an overall view of residents reactions to a scheme. The reliability of the information from sample surveys is dependent on the use of a good sampling method to ensure that the survey respondents are representative of the wider target community.
 
@@ -752,8 +768,6 @@ Qualitative work is useful for gaining a fuller picture of the reasons behind a 
 ### When to consult
 
 *Pages 42–44*
-
-##### 9.3 When to consult
 
 There are particular benefits garnered when consultation takes place at the earliest stage of the decision making process. In all cases the timing should be early enough to allow the findings to be considered before final decisions are made and enable consultees to be informed about other processes that will be used to inform the eventual decision. For example, the decision to proceed with a scheme may be subject to funding allocations.
 
@@ -807,8 +821,6 @@ When schemes are more complex or where there is a need to explore the feedback f
 ### Choosing the Right Consultation
 
 *Pages 44–50*
-
-##### 9.5 Choosing the Right Consultation
 
 Figure 9.1 below indicates the different types of consultation and when they should be undertaken in relation to the lifecycle of permeability projects.
 
@@ -933,13 +945,11 @@ The below text provided by the same local resident indicates how residents views
 
 ![](assets/p050-f02.webp)
 
+to learn from the implementation of previous schemes so the development, assessment, prioritisation and implementation of future permeability schemes are as effective and efficient as possible. Evaluation is an important part of the permeability scheme development timeline, and as such the Permeability Assessment process has been designed to assess schemes both before and after implementation.
+
 ### Why evaluate?
 
 *Pages 50–50*
-
-to learn from the implementation of previous schemes so the development, assessment, prioritisation and implementation of future permeability schemes are as effective and efficient as possible. Evaluation is an important part of the permeability scheme development timeline, and as such the Permeability Assessment process has been designed to assess schemes both before and after implementation.
-
-#### 11.1 Why evaluate?
 
 As permeability schemes of this nature are a relatively new concept, there is a need to ensure continuous improvement processes are in place and that best practice approaches are adopted in order to maximise the benefits of schemes once implemented. Continuous improvement can be achieved through two main processes:
 
@@ -948,9 +958,7 @@ As permeability schemes of this nature are a relatively new concept, there is a 
 
 ### Evaluation Methods and Techniques
 
-*Pages 50–50*
-
-#### 11.2 Evaluation Methods and Techniques
+*Pages 50–51*
 
 The techniques for undertaking an evaluation of a scheme should be the same as for appraising the benefits prior to implementation; the Permeability Assessment process can be used for both elements. The GIS elements of the pre-implementation assessment only need to be revisited if the design of the scheme has
 
@@ -958,13 +966,11 @@ This section will discuss how these two processes can be taken forward in the de
 
 Evaluation is the process of assessing the successes and failures of a scheme once it has been implemented. This is an important process
 
+changed significantly from that assessed prior to implementation. If the scheme design has not changed significantly then the GIS assessment should remain valid.
+
 ### Post Implementation Actions
 
 *Pages 51–53*
-
-changed significantly from that assessed prior to implementation. If the scheme design has not changed significantly then the GIS assessment should remain valid.
-
-#### 11.3 Post Implementation Actions
 
 The above evaluation techniques may highlight issues with a scheme in terms of how people are using (or choosing not to use) the scheme or identify ways of further maximising scheme benefits. Where solutions are identified and considered viable and affordable further modifications to the scheme should be implemented.
 
@@ -1322,44 +1328,3 @@ Appendix: Permeability Assessment Toolkit **64**
 National Transport Authorit y Dún Scéin e Harcourt Lane, Dublin 2
 
 t: +353 1 879 8300 f: +353 1 879 8333 www.nationaltransport.ie
-
-### The Assessment Process
-
-*Pages 38–38*
-
-#### 7.1 The Assessment Process
-
-### Overall Assessment
-
-*Pages 38–40*
-
-The recommended process for assessing permeability schemes is based upon two separate assessments:
-
-- ` GIS Analysis; and
-- ` On Site Audits.
-
-A number of key metrics are considered which collectively allow a rounded assessment of likely scheme benefits to be considered. The key metrics are listed overleaf.
-
-Table 7.1: Key Assessment Metrics
-
-| Source | Metric | Description |
-| --- | --- | --- |
-| GIS Analysis | Catchment Size | Calculation of the number of people within 800m (approximately a 10 minute walk) of the scheme through the road and path network | | |
-|  |  | Measurement of how the catchment network performs against its theoretical maximum by comparing crow flies and through the network catchment population sizes. |
-|  |  | The number of households / people who will benefit from the construction of the link in accessing local services. |
-|  | Walking and Cycling Journey Time Savings | The journey time savings to the most popular local destinations as a result of the scheme are calculated. (Aim to establish 5 key destinations for each project) |
-| On-site Audit | Directness | The directness of the scheme is assessed in terms of its alignment and ability to cater for observed desire lines. |
-|  | Personal Security | A range of factors influencing personal security are assessed with and without the proposed scheme to assess its benefits. |
-|  | Legibility | The legibility of the route is assessed in terms of its signage and surface. |
-|  | Quality of Environment | The quality of the local environment is assessed in terms of the landscape, noise and air quality. |
-|  | Maintenance | The level of maintenance of the landscape and infrastructure along the route. |
-|  | Road Safety | The impact of the scheme in terms of its likely safety benefits. |
-|  | Potential Usage | Current levels of use of the scheme site as an indicator of potential future demand. |
-
-The Permeability Assessment Toolkit (PAT) set out in the appendix provides an example of a detailed approach for analysing the above key metrics for the assessment and prioritisation of schemes. However this level of detail may not always be feasible or necessary. In these cases, Local Authorities can simply use the metrics above as a checklist and apply their own weightings and scorings to easily assess the change between existing and proposed schemes, and prioritise potential schemes.
-
-The PAT should be used, however, for large or costly schemes or in the case of contentious schemes, where the local authority feels it necessary to examine the case for implementation in detail, or demonstrate its necessity in the most comprehensive way possible.
-
-#### Section 8 Scheme Prioritisation **8**
-
-![](assets/p040-f01.webp)

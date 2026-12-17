@@ -22,7 +22,7 @@
   - [Modified](sections/2-smp-action-status-updates/2-2-modified.html) — pages 9–10
   - [Delayed](sections/2-smp-action-status-updates/2-3-delayed.html) — pages 10–15
   - [Further work on measurement](sections/2-smp-action-status-updates/3-1-further-work-on-measurement.html) — pages 15–16
-- [Annex 1 – Delivery to Date of SMP Actions](sections/annex-1-delivery-to-date-of-smp-actions/) — pages 18–50
-  - [Annex 1 – Delivery to Date of SMP Actions](sections/annex-1-delivery-to-date-of-smp-actions/overview.html) — pages 18–50
+- [Annex 1 – Delivery to date of SMP Actions](sections/annex-1-delivery-to-date-of-smp-actions/) — pages 18–50
+  - [Annex 1 – Delivery to date of SMP Actions](sections/annex-1-delivery-to-date-of-smp-actions/overview.html) — pages 18–50
 - [SMP Action Plan 2026-2030](sections/5-smp-action-plan-2026-2030/) — pages 17–17
   - [SMP Action Plan 2026-2030](sections/5-smp-action-plan-2026-2030/overview.html) — pages 17–17

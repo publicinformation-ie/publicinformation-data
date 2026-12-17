@@ -1,35 +1,27 @@
 # Climate Action Plan Q1 & Q2 2026 Progress Report on Legacy Actions
 
-> Department of the Taoiseach — 2 chapters, 24 sections, 27 source pages.
+> Department of the Taoiseach — 9 chapters, 9 sections, 27 source pages.
 > Source: https://assets.gov.ie/static/documents/e23ebb44/Climate_Action_Plan_Q1__Q2_2026_Progress_Report_on_Legacy_Actions.pdf
 > Full text: full.md (derived from full.html)
 > Converted with Marker 1.10.2. Keep this credit if you republish the text.
 
 ## Chapters
 
-- [260707 Front Cover v2](sections/260707-front-cover-v2/) — pages 1–1
-  - [260707 Front Cover v2](sections/260707-front-cover-v2/overview.html) — pages 1–1
-- [DRAFT 1](sections/draft-1/) — pages 2–27
-  - [Executive Summary](sections/draft-1/1-executive-summary.html) — pages 3–5
-  - [CAP Q1Q2 Progress Report_for website](sections/draft-1/cap-q1q2-progress-report-for-website.html) — pages 2–2
-  - [Agriculture](sections/draft-1/2-agriculture.html) — pages 6–6
-  - [260707 Q2 Climate Action Plan Infographics v2](sections/draft-1/260707-q2-climate-action-plan-infographics-v2.html) — pages 7–7
-  - [CAP Q1Q2 Progress Report_for website](sections/draft-1/cap-q1q2-progress-report-for-website-2.html) — pages 8–8
-  - [260707 Q2 Climate Action Plan Infographics v2](sections/draft-1/260707-q2-climate-action-plan-infographics-v2-2.html) — pages 10–10
-  - [CAP Q1Q2 Progress Report_for website](sections/draft-1/cap-q1q2-progress-report-for-website-3.html) — pages 11–11
-  - [260707 Q2 Climate Action Plan Infographics v2](sections/draft-1/260707-q2-climate-action-plan-infographics-v2-3.html) — pages 13–13
-  - [CAP Q1Q2 Progress Report_for website](sections/draft-1/cap-q1q2-progress-report-for-website-4.html) — pages 14–14
-  - [260707 Q2 Climate Action Plan Infographics v2](sections/draft-1/260707-q2-climate-action-plan-infographics-v2-4.html) — pages 16–16
-  - [CAP Q1Q2 Progress Report_for website](sections/draft-1/cap-q1q2-progress-report-for-website-5.html) — pages 17–17
-  - [260707 Q2 Climate Action Plan Infographics v2](sections/draft-1/260707-q2-climate-action-plan-infographics-v2-5.html) — pages 19–19
-  - [CAP Q1Q2 Progress Report_for website](sections/draft-1/cap-q1q2-progress-report-for-website-6.html) — pages 20–20
-  - [260707 Q2 Climate Action Plan Infographics v2](sections/draft-1/260707-q2-climate-action-plan-infographics-v2-6.html) — pages 22–22
-  - [CAP Q1Q2 Progress Report_for website](sections/draft-1/cap-q1q2-progress-report-for-website-7.html) — pages 23–23
-  - [260707 Q2 Climate Action Plan Infographics v2](sections/draft-1/260707-q2-climate-action-plan-infographics-v2-7.html) — pages 25–25
-  - [CAP Q1Q2 Progress Report_for website](sections/draft-1/cap-q1q2-progress-report-for-website-8.html) — pages 26–27
-  - [Transport](sections/draft-1/3-transport.html) — pages 9–9
-  - [Electricity](sections/draft-1/4-electricity.html) — pages 12–12
-  - [Buildings](sections/draft-1/5-buildings.html) — pages 15–15
-  - [Industry](sections/draft-1/6-industry.html) — pages 18–18
-  - [Land Use, Land Use Change and Forestry (LULUCF)](sections/draft-1/7-land-use-land-use-change-and-forestry-lulucf.html) — pages 21–21
-  - [Cross-cutting actions](sections/draft-1/8-cross-cutting-actions.html) — pages 24–24
+- [Front Matter](sections/front-matter/) — pages 1–2
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–2
+- [Executive Summary](sections/1-executive-summary/) — pages 3–5
+  - [Executive Summary](sections/1-executive-summary/overview.html) — pages 3–5
+- [Agriculture](sections/2-agriculture/) — pages 6–8
+  - [Agriculture](sections/2-agriculture/overview.html) — pages 6–8
+- [Transport](sections/3-transport/) — pages 9–11
+  - [Transport](sections/3-transport/overview.html) — pages 9–11
+- [Electricity](sections/4-electricity/) — pages 12–14
+  - [Electricity](sections/4-electricity/overview.html) — pages 12–14
+- [Buildings](sections/5-buildings/) — pages 15–17
+  - [Buildings](sections/5-buildings/overview.html) — pages 15–17
+- [Industry](sections/6-industry/) — pages 18–20
+  - [Industry](sections/6-industry/overview.html) — pages 18–20
+- [Land Use, Land Use Change and Forestry (LULUCF)](sections/7-land-use-land-use-change-and-forestry-lulucf/) — pages 21–23
+  - [Land Use, Land Use Change and Forestry (LULUCF)](sections/7-land-use-land-use-change-and-forestry-lulucf/overview.html) — pages 21–23
+- [Cross-cutting actions](sections/8-cross-cutting-actions/) — pages 24–27
+  - [Cross-cutting actions](sections/8-cross-cutting-actions/overview.html) — pages 24–27

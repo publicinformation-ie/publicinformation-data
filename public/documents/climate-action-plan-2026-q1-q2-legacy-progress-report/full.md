@@ -2,11 +2,11 @@
 
 Source: https://assets.gov.ie/static/documents/e23ebb44/Climate\_Action\_Plan\_Q1\_\_Q2\_2026\_Progress\_Report\_on\_Legacy\_Actions.pdf
 
-## 260707 Front Cover v2
+## Front Matter
 
-### 260707 Front Cover v2
+### Front Matter
 
-*Pages 1–1*
+*Pages 1–2*
 
 ![](assets/p001-f01.webp)
 ![](assets/p001-f02.webp)
@@ -17,7 +17,19 @@ Q1 & Q2 2026 Progress Report on Legacy Actions
 
 ![](assets/p001-f03.webp)
 
-## DRAFT 1
+##### **Table of Contents**
+
+| 1 | Executive Summary | 3 |
+| --- | --- | --- |
+| 2 | Agriculture | 6 |
+| 3 | Transport | 9 |
+| 4 | Electricity | 12 |
+| 5 | Buildings | 15 |
+| 6 | Industry | 18 |
+| 7 | Land Use, Land Use Change and Forestry (LULUCF) | 21 |
+| 8 | Cross-cutting actions | 24 |
+
+## Executive Summary
 
 ### Executive Summary
 
@@ -67,25 +79,11 @@ Table 3: Overall implementation of CAP23, CAP24 and CAP25 Legacy Actions
 | CAP24 | 23 | 2 | 21 |
 | CAP25 | 37 | 5 | 32 |
 
-### CAP Q1Q2 Progress Report\_for website
-
-*Pages 2–2*
-
-#### **Table of Contents**
-
-| 1 | Executive Summary | 3 |
-| --- | --- | --- |
-| 2 | Agriculture | 6 |
-| 3 | Transport | 9 |
-| 4 | Electricity | 12 |
-| 5 | Buildings | 15 |
-| 6 | Industry | 18 |
-| 7 | Land Use, Land Use Change and Forestry (LULUCF) | 21 |
-| 8 | Cross-cutting actions | 24 |
+## Agriculture
 
 ### Agriculture
 
-*Pages 6–6*
+*Pages 6–8*
 
 Agriculture was responsible for 37% of national emissions in 2025 (EPA provisional estimates), making it the largest GHG emitting sector in Ireland. There are also emissions from grasslands used for farming, which are accounted for within LULUCF emissions. In 2025, methane made up 70.1% of the emissions from Agriculture, originating mostly from enteric fermentation in cattle and sheep, and manure management.
 
@@ -101,20 +99,11 @@ While this signals some improvement on last year's projections (where emissions 
 In 2026, two Agriculture CAP actions remain incomplete: one from CAP25 related to feed access in the organic livestock sector; and a second from CAP24 on the publication of a carbon farming framework (see case study).
 
 ![](assets/p006-f03.webp)
-
-### 260707 Q2 Climate Action Plan Infographics v2
-
-*Pages 7–7*
-
 ![](assets/p007-f01.webp)
 ![](assets/p007-f02.webp)
 ![](assets/p007-f03.webp)
 ![](assets/p007-f04.webp)
 ![](assets/p007-f05.webp)
-
-### CAP Q1Q2 Progress Report\_for website
-
-*Pages 8–8*
 
 #### Delayed CAP24 Action AG/24/26
 
@@ -128,9 +117,23 @@ A National Carbon Farming Framework would help to facilitate, recognise and ulti
 
 ![](assets/p008-f01.webp)
 
-### 260707 Q2 Climate Action Plan Infographics v2
+## Transport
 
-*Pages 10–10*
+### Transport
+
+*Pages 9–11*
+
+Transport was responsible for 21% of total national emissions in 2025 (EPA provisional estimates). The emissions from this sector are the second biggest (after Agriculture) and have experienced the largest increase of all sectors since 1990 with population growth and increased travel demand. Despite the post-COVID rebound, Transport emissions in 2025 were 6.6% below pre-COVID levels. Figure 4 shows the expected rate at which transport emissions will decline by 2030, depending on the speed and scale of policy
+
+![](assets/p009-f01.webp)
+![Figure 4: Gap to Target – Transport](assets/p009-f02.webp)
+![Figure 3: Transport sector emissions share in 2025](assets/p009-f03.webp)
+
+Transport emissions are expected to decrease from 12.4Mt in 2018 to between 9 and 10.5Mt by 2030 in the latest EPA projections. This is an improvement on last year's projections and is largely attributed to faster battery electric vehicle uptake (see infographic). However, it is still short of the 6Mt national sectoral target for 2030.
+
+In total, 18 high impact legacy Transport actions carried over for delivery into 2026, of which 4 have completed to date. This includes the development of an additional 200km of cycling infrastructure; biofuel blend rates increasing and a National Demand Management Strategy published. Legacy transport actions remain from CAP24 and CAP25 include those relating to EV charging, a finalised ports policy and shared mobility.
+
+Transport is also the second biggest contributor to GHGs after Agriculture under the EU's Effort Sharing Regulation (responsible for 27.5% of ESR emissions in 2025). The ESR requires an overall 42% reduction on 2005 levels by 2030.
 
 ![](assets/p010-f01.webp)
 ![](assets/p010-f02.webp)
@@ -153,10 +156,6 @@ A National Carbon Farming Framework would help to facilitate, recognise and ulti
 
 ![](assets/p010-f05.webp)
 
-### CAP Q1Q2 Progress Report\_for website
-
-*Pages 11–11*
-
 #### Completed CAP23 Action TR/23/19
 
 #### Publication of National Demand Management Strategy
@@ -169,185 +168,11 @@ The new Strategy aims to encourage collaboration across the public, private and 
 
 ![](assets/p011-f01.webp)
 
-### 260707 Q2 Climate Action Plan Infographics v2
-
-*Pages 13–13*
-
-#### **Powering Renewables**
-
-![](assets/p013-f01.webp)
-![](assets/p013-f02.webp)
-
-##### **Implement Hybrid Connection Roadmap** **Implement enhanced electricity emissions** **reporting framework for large energy users** **Publish Regional Renewable Electricity** **Strategies** **Publish Long Duration Energy Storage** **Procurement paper** **Publish Ministerial Guidelines for Competent** **Authorities on Designated Maritime Area Plans** **Publish revised Wind Energy Development** **Guidelines**
-
-![](assets/p013-f03.webp)
-
-### CAP Q1Q2 Progress Report\_for website
-
-*Pages 14–14*
-
-#### Delayed CAP24 Action EL/24/4
-
-#### Publish Regional Renewable Electricity Strategies
-
-Did you know? A national methodology has now been completed to guide Regional Assemblies in producing coordinated, evidence-based and sustainable onshore renewable energy strategies. The Regional Assemblies will now initiate work on the required Regional Renewable Energy Strategies, as part of a review of their Regional Spatial and Economic Strategies.
-
-Why is it important? Regional Renewable Energy Strategies are essential for aligning renewable electricity development with regional planning policy. They will ensure that onshore renewable energy expansion is spread across counties in a coordinated and sustainable manner, in a way that is responsive to local needs while meeting national and EU targets. By embedding renewable electricity planning at regional and county levels, Ireland aims to improve delivery certainty, streamline decision-making, and support longterm climate and energy objectives under the Climate Action Plan and EU law.
-
-#### Delayed CAP24 Action EL/24/5
-
-#### Develop Revised Wind Energy Development Guidelines for onshore wind
-
-Did you know? A new National Planning Statement (NPS) on Onshore Wind Energy is being developed that will incorporate requirements of this action. The Statement will set out national policy direction on key issues such as noise, setback distances, shadow flicker, community benefit obligations, grid connections, and wider environmental considerations.
-
-Why is it important? The NPS is a key tool for standardising how onshore wind energy is planned across Ireland. By setting clear national policy on technical and environmental issues, it helps reduce uncertainty in planning decisions, supports compliance with EU energy and environmental law, and ensures that renewable energy development progresses in a way that balances energy and climate goals with community and environmental protections. The NPS will be shaped through a formal SEA process and public consultation before final Government approval, meaning that communities and stakeholders will have an opportunity to influence national rules on renewable energy installation.
-
-![](assets/p014-f01.webp)
-
-### 260707 Q2 Climate Action Plan Infographics v2
-
-*Pages 16–16*
-
-![](assets/p016-f01.webp)
-![](assets/p016-f02.webp)
-![](assets/p016-f03.webp)
-![](assets/p016-f04.webp)
-![](assets/p016-f05.webp)
-
-### CAP Q1Q2 Progress Report\_for website
-
-*Pages 17–17*
-
-#### Delayed CAP24 Action BE/24/12(TF)
-
-Provide a national level assessment of the size and location of potential candidate areas for district heating
-
-Did you know? Development of the National Level Assessment (NLA) commenced in 2025 and was originally scheduled for completion by Q4 2025. However, SEAI's focus on other priority initiatives, including the development of a pre-construction support fund and the design of a grant scheme for district heating project construction, resulted in a revised timeline. Completion of the NLA is now expected in Q2 2026, with publication to follow shortly afterwards.
-
-Why is it important? District heating offers a significant opportunity to decarbonise Ireland's heat supply while improving energy efficiency and energy security. By distributing heat from centralised sources to a network, district heating can make use of waste heat from, for example, industry and data centres. This enables more efficient use of energy resources, reduces reliance on fossil fuels and imported energy and can ultimately reduce emissions associated with the use of individual boilers.
-
-District heating is particularly well suited to urban areas and high-density developments, where it can support the transition to a low-carbon energy system while contributing to wider climate and energy objectives. It is a proven technology that operates successfully in many other European countries already. Progress must be made in this area to overcome the delays reported by the EPA this year in their emissions projections for 2025-2030.
-
-![](assets/p017-f01.webp)
-
-### 260707 Q2 Climate Action Plan Infographics v2
-
-*Pages 19–19*
-
-#### **Greening Industry**
-
-![](assets/p019-f01.webp)
-![](assets/p019-f02.webp)
-![](assets/p019-f03.webp)
-![](assets/p019-f04.webp)
-
-### CAP Q1Q2 Progress Report\_for website
-
-*Pages 20–20*
-
-#### Delayed CAP25 Action IN/25/3
-
-#### Publish a report on the work of the Carbon Capture, Utilisation and Storage Taskforce
-
-Did you know? The Carbon Capture, Utilisation and Storage (CCUS) Taskforce was established to develop recommendations to Government on the potential deployment of CCUS in Ireland. A report was due from the group by the end of Q4 2025. Under the joint leadership of DCEE and DETE, a CCUS Vision Statement is being developed and is now expected to publish Q4 2026.
-
-Why is it important? CCUS can help to eliminate emissions from hard-to-abate sectors where decarbonisation is particularly challenging, such as cement, chemicals and other energy intensive industries. It is understood internationally that such technology will form a key and necessary component of net-zero ambitions by 2050, with a need now to understand how it could be used in an Irish context to meet legally binding targets and help avoid further costs of compliance. By capturing carbon dioxide before it enters the atmosphere and either storing it or using it in industrial processes, CCUS can support Ireland's transition to net zero and help to protect industrial competitiveness. Projects are already developing in Norway, Denmark and the Netherlands further demonstrating its potential, including the development of offshore carbon stores with a mix of ship and pipeline carbon transport solutions.
-
-Feasibility and validation of CCUS in Ireland is essential to unlock those opportunities and could involve retrofitting existing cement, power plants, and waste-to-energy facilities with carbon capture capabilities, as well as building necessary compression, transport and storage infrastructure (e.g., creating dedicated port areas for international shipment of carbon for industrial use or geological storage elsewhere).
-
-### 260707 Q2 Climate Action Plan Infographics v2
-
-*Pages 22–22*
-
-#### **Changing Our Land Use**
-
-![](assets/p022-f01.webp)
-![](assets/p022-f02.webp)
-
-##### **Legacy Actions**
-
-![](assets/p022-f03.webp)
-![](assets/p022-f04.webp)
-![](assets/p022-f05.webp)
-
-**Review progress towards 2030 KPI of an additional**  **30,000 ha of peatland rehabilitation and explore**  **potential to increase target**
-
-![](assets/p022-f06.webp)
-
-**Complete rehabilitation works on c.500ha of selected**  **wetlands sites and complete restoration plans for a**  **second phase**
-
-### CAP Q1Q2 Progress Report\_for website
-
-*Pages 23–23*
-
-#### Completed CAP24 Action LU/25/1
-
-#### Publish report of Phase 2 of the Land Use Review
-
-Did you know? Under CAP25, the Department of Climate Energy and the Environment, in collaboration with other Departments, was due to publish Phase 2 of the Land Use Review by Q2 2025. While this complex legacy action experienced some delays, the report from Phase 2 was approved by Government in Q2 2026 and subsequently published online here.
-
-Why is it important? Publication of Phase 2 of the Land Use Review marks a significant milestone in consolidating evidence that will help to determine optimal use of land across Ireland in ways that improve socioeconomic, climate, biodiversity, water, and air quality outcomes. While not an adopted policy or strategy, 'A Living Land' provides an important evidence base for Government, supporting policymakers and landholders in decision making regarding competing demands for future land-use, including in the context of developing more resilience to climate change and achieving a climate neutral economy by 2050. In doing so, the review emphasises multifunctional land use in which a land parcel or landscape supports multiple objectives which can help ensure a balanced approach to numerous socioeconomic and environmental considerations.
-
-The report notes the importance of continued government leadership in leveraging state-owned lands to achieve integrated land use objectives, including for afforestation and peatland restoration. It also acknowledges however that c.80% of Irish land is in private ownership, and therefore decisions regarding potential uses is a matter for custodians of the land. Creative and inspiring community and farm-level projects are included in the report providing real world case studies that can be scaled to better deliver on environmental and socioeconomic objectives from land, including the investment in locally led agri-environmental schemes. Further geospatial mapping and data synthesis was also undertaken as part of Phase 2 to improve and refine decision making in this area. To take key recommendations forward, a new governance structure will be established in the form of a Land Use Taskforce, to be co-chaired by DCEE and DAFM at Assistant Secretary level.
-
-![](assets/p023-f01.webp)
-
-### 260707 Q2 Climate Action Plan Infographics v2
-
-*Pages 25–25*
-
-![](assets/p025-f01.webp)
-
-##### **Legacy Actions**
-
-- Publish the Public Sector 2024 building decarbonisation roadmap
-- Publish a 2nd whole- of-Government Circular Economy Strategy
-- Prepare Social Climate Plan for Ireland
-- Develop a standardised, evidence-based approach for assessing the climate impact of policy proposals
-- Publish Just Transition Policy Toolkit
-- Adopt a statutory Marine Planning Policy Statement and develop Marine Planning Guidelines
-- Enact legislation for Marine Protected Areas
-- Update climate action roadmaps by all public bodies
-
-#### **Total GHG emissions data** 10,000 20,000 30,000 40,000 50,000 60,000 70,000 80,000 1990 2005 2024 **Kilotonnes** **CO****2eq** Energy Industries Residen�al Manufacturing Combus�on Commercial Services Public Services Transport Industrial Processes F-Gases Agriculture Waste
-
-![](assets/p025-f02.webp)
-![](assets/p025-f03.webp)
-
-### CAP Q1Q2 Progress Report\_for website
-
-*Pages 26–27*
-
-#### Completed CAP23 Action CE/23/1
-
-#### Publish the second Whole-of-Government Circular Economy Strategy
-
-Did you know? The second Whole of Government Circular Economy Strategy 2026- 2028 was published in February 2026, completing an important outstanding CAP23 action. The Strategy positions circularity as central to Ireland's economic competitiveness, environmental sustainability, and social wellbeing, moving Ireland from a linear "take–make–waste" model to a regenerative, closed-loop system where materials are kept in use for as long as possible. It represents the next phase in Ireland's transition towards a resource-efficient, innovation-driven, and climate neutral economy and builds upon the first Circular Economy Strategy (2021–2023) published in 2021. The new Strategy sets actions and targets across key priority sectors that will deliver environmental, social and economic benefits.
-
-Why is it important? The second Circular Economy Strategy is important because it provides a framework for reducing Ireland's consumption of raw materials and minimising waste generation, and therefore lowering greenhouse gas emissions associated with both endeavours. It also presents many co-benefits. For example, the Strategy supports economic growth and business opportunities in a more sustainable way by promoting the reuse, repair, refurbishment and recycling of products and materials. The Strategy also works to reduce dependence on imported resources which will help to strengthen supply chain security and strengthen State and business resilience and competitiveness in the face of supply shocks, all the while creating new employment opportunities. Building out a circular economy supports Ireland's climate and environmental objectives by helping to reduce resource extraction and waste, while making more efficient use of resources.
-
-![](assets/p026-f01.webp)
-![](assets/p027-f01.webp)
-
-### Transport
-
-*Pages 9–9*
-
-Transport was responsible for 21% of total national emissions in 2025 (EPA provisional estimates). The emissions from this sector are the second biggest (after Agriculture) and have experienced the largest increase of all sectors since 1990 with population growth and increased travel demand. Despite the post-COVID rebound, Transport emissions in 2025 were 6.6% below pre-COVID levels. Figure 4 shows the expected rate at which transport emissions will decline by 2030, depending on the speed and scale of policy
-
-![](assets/p009-f01.webp)
-![Figure 4: Gap to Target – Transport](assets/p009-f02.webp)
-![Figure 3: Transport sector emissions share in 2025](assets/p009-f03.webp)
-
-Transport emissions are expected to decrease from 12.4Mt in 2018 to between 9 and 10.5Mt by 2030 in the latest EPA projections. This is an improvement on last year's projections and is largely attributed to faster battery electric vehicle uptake (see infographic). However, it is still short of the 6Mt national sectoral target for 2030.
-
-In total, 18 high impact legacy Transport actions carried over for delivery into 2026, of which 4 have completed to date. This includes the development of an additional 200km of cycling infrastructure; biofuel blend rates increasing and a National Demand Management Strategy published. Legacy transport actions remain from CAP24 and CAP25 include those relating to EV charging, a finalised ports policy and shared mobility.
-
-Transport is also the second biggest contributor to GHGs after Agriculture under the EU's Effort Sharing Regulation (responsible for 27.5% of ESR emissions in 2025). The ESR requires an overall 42% reduction on 2005 levels by 2030.
+## Electricity
 
 ### Electricity
 
-*Pages 12–12*
+*Pages 12–14*
 
 Energy industries (primarily electricity generation) accounted for 11% of national emissions in 2025 (EPA provisional estimates). Emissions from the sector decreased for the fourth consecutive year by 7.1% in 2025, to an all-time low of 6.6 Mt CO2eq. Some of this reduction is attributed to a growth in the use of imported electricity, whereby the emissions associated with the electricity generation is counted in the source country rather than in Ireland. Renewable provided 5.8% more electricity in 2025 according to the EPA, with an increase in the renewable share in electricity generation from 39.8% in
 
@@ -365,9 +190,38 @@ Emissions from energy industries are primarily governed by the Emissions Trading
 
 ![](assets/p012-f03.webp)
 
+#### **Powering Renewables**
+
+![](assets/p013-f01.webp)
+![](assets/p013-f02.webp)
+
+##### **Implement Hybrid Connection Roadmap** **Implement enhanced electricity emissions** **reporting framework for large energy users** **Publish Regional Renewable Electricity** **Strategies** **Publish Long Duration Energy Storage** **Procurement paper** **Publish Ministerial Guidelines for Competent** **Authorities on Designated Maritime Area Plans** **Publish revised Wind Energy Development** **Guidelines**
+
+![](assets/p013-f03.webp)
+
+###### Delayed CAP24 Action EL/24/4
+
+###### Publish Regional Renewable Electricity Strategies
+
+Did you know? A national methodology has now been completed to guide Regional Assemblies in producing coordinated, evidence-based and sustainable onshore renewable energy strategies. The Regional Assemblies will now initiate work on the required Regional Renewable Energy Strategies, as part of a review of their Regional Spatial and Economic Strategies.
+
+Why is it important? Regional Renewable Energy Strategies are essential for aligning renewable electricity development with regional planning policy. They will ensure that onshore renewable energy expansion is spread across counties in a coordinated and sustainable manner, in a way that is responsive to local needs while meeting national and EU targets. By embedding renewable electricity planning at regional and county levels, Ireland aims to improve delivery certainty, streamline decision-making, and support longterm climate and energy objectives under the Climate Action Plan and EU law.
+
+###### Delayed CAP24 Action EL/24/5
+
+###### Develop Revised Wind Energy Development Guidelines for onshore wind
+
+Did you know? A new National Planning Statement (NPS) on Onshore Wind Energy is being developed that will incorporate requirements of this action. The Statement will set out national policy direction on key issues such as noise, setback distances, shadow flicker, community benefit obligations, grid connections, and wider environmental considerations.
+
+Why is it important? The NPS is a key tool for standardising how onshore wind energy is planned across Ireland. By setting clear national policy on technical and environmental issues, it helps reduce uncertainty in planning decisions, supports compliance with EU energy and environmental law, and ensures that renewable energy development progresses in a way that balances energy and climate goals with community and environmental protections. The NPS will be shaped through a formal SEA process and public consultation before final Government approval, meaning that communities and stakeholders will have an opportunity to influence national rules on renewable energy installation.
+
+![](assets/p014-f01.webp)
+
+## Buildings
+
 ### Buildings
 
-*Pages 15–15*
+*Pages 15–17*
 
 In 2025, 12% of Ireland's emissions are estimated to have come from Buildings (mostly residential). Ireland is progressing a major transformation of its building stock, including ambitions to retrofit 500,000 homes by 2030, roll out large-scale district heating, and enhance the energy performance of commercial buildings. In 2025, residential emissions decreased by 5% since 2024, underpinned by a milder winter resulting in less heating degree days. Residential use of peat remained unchanged, but the consumption of coal, oil and natural gas decreased by 13.5%, 4.8% and 5.2% respectively. This reduced emissions per household to 2.7.t CO2eq, representing an all-time low since 1990.
 
@@ -383,10 +237,29 @@ All 10 of the legacy actions in the Buildings sector remained delayed by the end
 In terms of EU obligations, the residential sector is the third highest contributor of emissions under the ESR where a collective target of a 42% reduction in emissions on 2005 levels exists for key non-ETS sectors. Residential emissions were responsible for
 
 ![](assets/p015-f03.webp)
+![](assets/p016-f01.webp)
+![](assets/p016-f02.webp)
+![](assets/p016-f03.webp)
+![](assets/p016-f04.webp)
+![](assets/p016-f05.webp)
+
+#### Delayed CAP24 Action BE/24/12(TF)
+
+Provide a national level assessment of the size and location of potential candidate areas for district heating
+
+Did you know? Development of the National Level Assessment (NLA) commenced in 2025 and was originally scheduled for completion by Q4 2025. However, SEAI's focus on other priority initiatives, including the development of a pre-construction support fund and the design of a grant scheme for district heating project construction, resulted in a revised timeline. Completion of the NLA is now expected in Q2 2026, with publication to follow shortly afterwards.
+
+Why is it important? District heating offers a significant opportunity to decarbonise Ireland's heat supply while improving energy efficiency and energy security. By distributing heat from centralised sources to a network, district heating can make use of waste heat from, for example, industry and data centres. This enables more efficient use of energy resources, reduces reliance on fossil fuels and imported energy and can ultimately reduce emissions associated with the use of individual boilers.
+
+District heating is particularly well suited to urban areas and high-density developments, where it can support the transition to a low-carbon energy system while contributing to wider climate and energy objectives. It is a proven technology that operates successfully in many other European countries already. Progress must be made in this area to overcome the delays reported by the EPA this year in their emissions projections for 2025-2030.
+
+![](assets/p017-f01.webp)
+
+## Industry
 
 ### Industry
 
-*Pages 18–18*
+*Pages 18–20*
 
 In 2025, industrial emissions accounted for 11% of Ireland's total emissions. Manufacturing combustion and industrial processes are the key emission sources in this sector. Industry emissions are largely affected by cement production in Ireland, which in turn are impacted by economic cycles. Manufacturing combustion emissions decreased by 3.9% in 2025 due to declines in coal, oil and natural gas use in industry and renewable fuel use increasing by 7.9%. Total emissions from the cement sector decreased by 3.6% in 2025, though remain 44.6% higher than in 2011 during the economic recession.
 
@@ -401,9 +274,28 @@ There is 1 Legacy Industry Action, which continues to be delayed. This action co
 
 ![](assets/p018-f03.webp)
 
+#### **Greening Industry**
+
+![](assets/p019-f01.webp)
+![](assets/p019-f02.webp)
+![](assets/p019-f03.webp)
+![](assets/p019-f04.webp)
+
+##### Delayed CAP25 Action IN/25/3
+
+##### Publish a report on the work of the Carbon Capture, Utilisation and Storage Taskforce
+
+Did you know? The Carbon Capture, Utilisation and Storage (CCUS) Taskforce was established to develop recommendations to Government on the potential deployment of CCUS in Ireland. A report was due from the group by the end of Q4 2025. Under the joint leadership of DCEE and DETE, a CCUS Vision Statement is being developed and is now expected to publish Q4 2026.
+
+Why is it important? CCUS can help to eliminate emissions from hard-to-abate sectors where decarbonisation is particularly challenging, such as cement, chemicals and other energy intensive industries. It is understood internationally that such technology will form a key and necessary component of net-zero ambitions by 2050, with a need now to understand how it could be used in an Irish context to meet legally binding targets and help avoid further costs of compliance. By capturing carbon dioxide before it enters the atmosphere and either storing it or using it in industrial processes, CCUS can support Ireland's transition to net zero and help to protect industrial competitiveness. Projects are already developing in Norway, Denmark and the Netherlands further demonstrating its potential, including the development of offshore carbon stores with a mix of ship and pipeline carbon transport solutions.
+
+Feasibility and validation of CCUS in Ireland is essential to unlock those opportunities and could involve retrofitting existing cement, power plants, and waste-to-energy facilities with carbon capture capabilities, as well as building necessary compression, transport and storage infrastructure (e.g., creating dedicated port areas for international shipment of carbon for industrial use or geological storage elsewhere).
+
+## Land Use, Land Use Change and Forestry (LULUCF)
+
 ### Land Use, Land Use Change and Forestry (LULUCF)
 
-*Pages 21–21*
+*Pages 21–23*
 
 In 2024, Ireland's emissions from land use represented c.5% of total emissions, with 2025 figures to be confirmed taking into account the impact of Storms Darragh and Éowyn on forest stock. LULUCF has been an emissions source in Ireland since 1990. It has a challenging future profile for emissions generation due to continued low tree planting rates (c. 2,500ha per annum vs. 8,000ha target), the ageing profile of existing trees leading to harvesting and large areas of drained emissive peat soils used for
 
@@ -423,9 +315,40 @@ The EPA also reports that current and planned measures are unlikely to deliver t
 
 ![](assets/p021-f03.webp)
 
+#### **Changing Our Land Use**
+
+![](assets/p022-f01.webp)
+![](assets/p022-f02.webp)
+
+##### **Legacy Actions**
+
+![](assets/p022-f03.webp)
+![](assets/p022-f04.webp)
+![](assets/p022-f05.webp)
+
+**Review progress towards 2030 KPI of an additional**  **30,000 ha of peatland rehabilitation and explore**  **potential to increase target**
+
+![](assets/p022-f06.webp)
+
+**Complete rehabilitation works on c.500ha of selected**  **wetlands sites and complete restoration plans for a**  **second phase**
+
+##### Completed CAP24 Action LU/25/1
+
+##### Publish report of Phase 2 of the Land Use Review
+
+Did you know? Under CAP25, the Department of Climate Energy and the Environment, in collaboration with other Departments, was due to publish Phase 2 of the Land Use Review by Q2 2025. While this complex legacy action experienced some delays, the report from Phase 2 was approved by Government in Q2 2026 and subsequently published online here.
+
+Why is it important? Publication of Phase 2 of the Land Use Review marks a significant milestone in consolidating evidence that will help to determine optimal use of land across Ireland in ways that improve socioeconomic, climate, biodiversity, water, and air quality outcomes. While not an adopted policy or strategy, 'A Living Land' provides an important evidence base for Government, supporting policymakers and landholders in decision making regarding competing demands for future land-use, including in the context of developing more resilience to climate change and achieving a climate neutral economy by 2050. In doing so, the review emphasises multifunctional land use in which a land parcel or landscape supports multiple objectives which can help ensure a balanced approach to numerous socioeconomic and environmental considerations.
+
+The report notes the importance of continued government leadership in leveraging state-owned lands to achieve integrated land use objectives, including for afforestation and peatland restoration. It also acknowledges however that c.80% of Irish land is in private ownership, and therefore decisions regarding potential uses is a matter for custodians of the land. Creative and inspiring community and farm-level projects are included in the report providing real world case studies that can be scaled to better deliver on environmental and socioeconomic objectives from land, including the investment in locally led agri-environmental schemes. Further geospatial mapping and data synthesis was also undertaken as part of Phase 2 to improve and refine decision making in this area. To take key recommendations forward, a new governance structure will be established in the form of a Land Use Taskforce, to be co-chaired by DCEE and DAFM at Assistant Secretary level.
+
+![](assets/p023-f01.webp)
+
+## Cross-cutting actions
+
 ### Cross-cutting actions
 
-*Pages 24–24*
+*Pages 24–27*
 
 Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Several Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all crosscutting actions due for reporting is at Appendix 1.
 
@@ -446,3 +369,31 @@ Delayed legacy actions span topics and areas that impact across the six high imp
 To keep up to date with the Government's Climate Action Initiatives, subscribe to the monthly Climate Action Newsletter mailing list here.
 
 ![](assets/p024-f01.webp)
+![](assets/p025-f01.webp)
+
+##### **Legacy Actions**
+
+- Publish the Public Sector 2024 building decarbonisation roadmap
+- Publish a 2nd whole- of-Government Circular Economy Strategy
+- Prepare Social Climate Plan for Ireland
+- Develop a standardised, evidence-based approach for assessing the climate impact of policy proposals
+- Publish Just Transition Policy Toolkit
+- Adopt a statutory Marine Planning Policy Statement and develop Marine Planning Guidelines
+- Enact legislation for Marine Protected Areas
+- Update climate action roadmaps by all public bodies
+
+#### **Total GHG emissions data** 10,000 20,000 30,000 40,000 50,000 60,000 70,000 80,000 1990 2005 2024 **Kilotonnes** **CO****2eq** Energy Industries Residen�al Manufacturing Combus�on Commercial Services Public Services Transport Industrial Processes F-Gases Agriculture Waste
+
+![](assets/p025-f02.webp)
+![](assets/p025-f03.webp)
+
+###### Completed CAP23 Action CE/23/1
+
+###### Publish the second Whole-of-Government Circular Economy Strategy
+
+Did you know? The second Whole of Government Circular Economy Strategy 2026- 2028 was published in February 2026, completing an important outstanding CAP23 action. The Strategy positions circularity as central to Ireland's economic competitiveness, environmental sustainability, and social wellbeing, moving Ireland from a linear "take–make–waste" model to a regenerative, closed-loop system where materials are kept in use for as long as possible. It represents the next phase in Ireland's transition towards a resource-efficient, innovation-driven, and climate neutral economy and builds upon the first Circular Economy Strategy (2021–2023) published in 2021. The new Strategy sets actions and targets across key priority sectors that will deliver environmental, social and economic benefits.
+
+Why is it important? The second Circular Economy Strategy is important because it provides a framework for reducing Ireland's consumption of raw materials and minimising waste generation, and therefore lowering greenhouse gas emissions associated with both endeavours. It also presents many co-benefits. For example, the Strategy supports economic growth and business opportunities in a more sustainable way by promoting the reuse, repair, refurbishment and recycling of products and materials. The Strategy also works to reduce dependence on imported resources which will help to strengthen supply chain security and strengthen State and business resilience and competitiveness in the face of supply shocks, all the while creating new employment opportunities. Building out a circular economy supports Ireland's climate and environmental objectives by helping to reduce resource extraction and waste, while making more efficient use of resources.
+
+![](assets/p026-f01.webp)
+![](assets/p027-f01.webp)

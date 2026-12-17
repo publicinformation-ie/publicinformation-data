@@ -300,9 +300,9 @@ The Strategy seeks to encourage a collective and collaborative approach to behav
 
 The Strategy will now progress to the implementation phase, supported by a strong oversight mechanism to monitor the delivery of actions and assess the effectiveness of the measures outlined. This will complement and reinforce the significant investment being made in public transport services and active travel infrastructure, supporting a shift towards more sustainable modes such as walking, cycling, and public and shared transport.
 
-## Annex 1 – Delivery to Date of SMP Actions
+## Annex 1 – Delivery to date of SMP Actions
 
-### Annex 1 – Delivery to Date of SMP Actions
+### Annex 1 – Delivery to date of SMP Actions
 
 *Pages 18–50*
 

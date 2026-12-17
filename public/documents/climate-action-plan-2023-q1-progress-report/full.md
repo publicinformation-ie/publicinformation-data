@@ -42,6 +42,8 @@ Source: https://assets.gov.ie/static/documents/climate-action-plan-2023-first-pr
 
 *Pages 3–3*
 
+#### **1** **Executive** **Summary**
+
 This is the first Progress Report on Climate Action Plan (CAP) 2023, detailing progress on 36 actions due for delivery and reporting in Q1 2023. A **delivery rate of 75%** was achieved.
 
 Reflecting the six high impact areas identified in CAP23, the report is organised into sectoral chapters, in order of emissions impact (Agriculture, Transport, Electricity, LULUCF, Buildings and Industry). As a result of efforts to streamline the CAP23 Annex to focus on high impact actions, and given the smaller number of actions under consideration this quarter compared to previous progress reports, more attention is paid to the qualitative descriptions of actions and sectoral progress. This includes attention to Key Performance Indicators (KPIs) established under CAP23, state of play on emissions targets1 , recent emissions trends, action case studies and foresight on key actions due later in 2023.
@@ -172,7 +174,9 @@ Further detail on the sectoral measures due for delivery in Q1 2023 is provided 
 
 *Pages 9–11*
 
-#### **Agriculture Emissions Context**
+#### **2** **Agriculture**
+
+##### **Agriculture Emissions Context**
 
 Share of GHGs in Ireland in 2021 33.33%
 
@@ -191,7 +195,7 @@ CAP23 aims to reduce emissions in agriculture through reduced fertiliser use, fa
 ![Figure 2 Agriculture emissions trends 1990-2021 (EPA 2022)](assets/p009-f02.webp)
 ![](assets/p010-f01.webp)
 
-#### Gap to Target
+##### Gap to Target
 
 ![](assets/p010-f02.webp)
 ![](assets/p010-f03.webp)
@@ -242,7 +246,7 @@ Encourage extensive livestock farming practices through eco-schemes
 
 Proposal for a cow reduction or an exit scheme
 
-#### *In Focus in Q1 2023:* *Agriculture*
+##### *In Focus in Q1 2023:* *Agriculture*
 
 **Did You Know?** A number of payment and support schemes opened to farmers in Q1 2023 under Ireland's new Common Agricultural Policy Strategic Plan. This will continue supporting farm incomes in producing world class, safe and sustainable food, and help us achieve climate and environment ambitions. By structuring farm payments with climate action in mind, farmers can now apply to schemes that help to reduce emissions, limit pollution, restore biodiversity and sequester carbon.
 
@@ -254,7 +258,9 @@ Proposal for a cow reduction or an exit scheme
 
 *Pages 12–14*
 
-#### **Transport Emissions Context**
+#### **3** **Transport**
+
+##### **Transport Emissions Context**
 
 **Share of GHGs**  **in Ireland in**  **2021** **15.7%**
 
@@ -326,7 +332,7 @@ Increase electric bus fleet procurement, including depot charging upgrades
 
 \*Based on 2021 data, reflective of restricted travel from COVID period.
 
-#### *In Focus in Q1 2023: Transport*
+##### *In Focus in Q1 2023: Transport*
 
 **Did You Know?** Shifting away from petrol and diesel cars to electric vehicles (EVs) will greatly help reduce transport emissions and improve air quality. The sales of EVs have increased in Ireland in the last few years thanks to Government incentives, an increasing variety of models on the market, and improving infrastructure. 2022 saw an 81% increase in the registration of EVs compared to the previous year. 24% of all new cars sold in first quarter of 2023 were EVs, bypassing the sale of diesel cars for the first time. There are now 84,727 EVs registered in Ireland.
 
@@ -340,7 +346,9 @@ Earlier in Q1, Ireland's first EV charging infrastructure strategy was published
 
 *Pages 15–17*
 
-#### **Electricity Emissions Context**
+#### **4** **Electricity**
+
+##### **Electricity Emissions Context**
 
 14.4%
 
@@ -412,7 +420,7 @@ Electricity Demand Side strategy and action plan
 
 Enhanced reporting framework for large energy users
 
-#### *In Focus in Q1 2023: Electricity*
+##### *In Focus in Q1 2023: Electricity*
 
 **Did You Know?** In Climate Action Plan 2023, the action BE/23/9 called for the implementation of the Energy Efficiency Obligation Scheme. Under the Scheme, energy suppliers must support energy efficiency projects in businesses, public services and homes across Ireland, helping energy users save energy.
 
@@ -428,9 +436,11 @@ From 2014 - 2020 obligated parties supported energy efficiency in more than 290,
 
 *Pages 18–20*
 
+#### **5** **Land** **Use,** **Land** **Use** **Change** **and** **Forestry**
+
 ![](assets/p018-f01.webp)
 
-#### **LULUCF Emissions Context**
+##### **LULUCF Emissions Context**
 
 Land Use, Land Use Change and Forestry (LULUCF) has been an emissions source in Ireland since 1990. Land uses emitted 7.8Mt CO2 eq in 2021, roughly equivalent to emissions from the entire residential sector. Emissions from LULUCF are 25% higher than in 1990 (Figure 7).
 
@@ -493,7 +503,7 @@ NPWS restoration on protected raised and blanket bogs
 
 Land Use Review Interim Reporting
 
-#### *In Focus in Q1 2023: LULUCF*
+##### *In Focus in Q1 2023: LULUCF*
 
 **Did You Know?** Phase I of the Land Use Review published in Q1 2023 (LU/23/19). Originally committed to in the Programme for Government, the Land Use Review provides a strong evidence base for decision-making with the aim of ensuring that optimal land use options (including from environmental, economic, and social standpoints) inform relevant Government decisions. The work was carried out with the support of a Land Evidence Forum chaired by the EPA and the oversight of a Land Use Review Steering Committee co-chaired by DECC and DAFM.
 
@@ -507,7 +517,9 @@ Phase II will build on the evidence gathered and also commenced in Q1 2023 (LU/2
 
 *Pages 21–23*
 
-##### **Buildings Emissions Context**
+##### **6** **Buildings**
+
+###### **Buildings Emissions Context**
 
 Share of GHGs in Ireland in 2021 12.3%
 
@@ -530,7 +542,7 @@ Energy Building (NZEB) standard by 2025, and Zero Emission Building (ZEB) standa
 ![Figure 9 Residential emissions trends 1990-2021 (EPA, 2022)](assets/p021-f02.webp)
 ![Figure 10 Commercial and public building emissions trends 1990-2021 (EPA 2022)](assets/p022-f01.webp)
 
-##### *In Focus in Q1 2023: Buildings*
+###### *In Focus in Q1 2023: Buildings*
 
 **Did You Know?** In the residential rental sector, the incentives to invest in energy efficiency upgrades are misaligned between landlords and tenants, i.e. the benefits of retrofitting a house or apartment for warmer, more comfortable and cheaper-to-run homes do not primarily accrue to the person who pays for the transaction. This can impact negatively on the energy performance of the sector and in ensuring a Just Transition for those who rent.
 
@@ -538,7 +550,7 @@ Energy Building (NZEB) standard by 2025, and Zero Emission Building (ZEB) standa
 
 ![](assets/p023-f01.webp)
 
-##### Gap to Target
+###### Gap to Target
 
 ![](assets/p023-f02.webp)
 
@@ -622,7 +634,9 @@ Rollout of Pathfinder Programme for cost effective public sector retrofitting
 
 *Pages 24–26*
 
-#### **Industry Emissions Context**
+#### **7** **Industry**
+
+##### **Industry Emissions Context**
 
 Share of GHGs in Ireland in 2021
 
@@ -641,7 +655,7 @@ CAP23 also increases focus on reducing fossil fuel demand in industry including 
 ![Figure 12 Manufacturing combustion emissions 1990-2021 (EPA, 2022)](assets/p024-f02.webp)
 ![Figure 13 Industrial processes emissions 1990-2021 (EPA, 2022)](assets/p025-f01.webp)
 
-#### *In Focus in Q1 2023: Industry*
+##### *In Focus in Q1 2023: Industry*
 
 **Did You Know?** The Large Industry Energy Network (LIEN) is an organisation that aims to promote sustainable energy practices among large energy users. LIEN is made up of a network of companies across various industry sectors, including pharmaceuticals, food and drink, and data centres.
 
@@ -653,7 +667,7 @@ If you are interested in joining or have any queries about LIEN, please email bu
 
 ![](assets/p026-f01.webp)
 
-#### **Gap to Target**
+##### **Gap to Target**
 
 ![](assets/p026-f02.webp)
 

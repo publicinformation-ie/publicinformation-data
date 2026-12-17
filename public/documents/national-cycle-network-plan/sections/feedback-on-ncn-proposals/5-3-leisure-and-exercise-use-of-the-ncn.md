@@ -1,0 +1,3 @@
+# Leisure and Exercise Use of the NCN
+
+The primary expected uses for the network were identified as leisure and exercise. Many respondents stated that they would use the NCN for recreational activities such as cycling with their family, going for a leisurely bike ride, or as a way to stay active and healthy. Additionally, there was enthusiasm about the opportunity to explore new areas and scenic routes through the use of the NCN. This highlights the importance of developing a network that not only provides safe and accessible transportation but also promotes healthy lifestyles and outdoor activities.

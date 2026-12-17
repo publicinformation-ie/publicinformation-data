@@ -1,0 +1,9 @@
+# Measures to Deliver a Circular Economy
+
+The system level transition from a linear to a circular economy requires clear national strategic policy making, underpinned by statute, suitably resourced for implementation, and informed by listening to our stakeholders. The building blocks for Ireland's transition include:
+
+- ` The Waste Action Plan for a Circular Economy 2020-2025 (WAPCE) which commits to fully embracing the opportunities towards becoming a circular economy in the decade ahead;
+- ` The Whole-of-Government Circular Economy Strategy 2022 2023 which builds on the approach set out in the WAPCE and codifies Ireland's strategic goal to be a circular economy leader among EU Member States by 2030. The second version of the strategy will be developed in 2024, setting out key targets and metrics for the circular transition;
+- ` The enactment of the Circular Economy and Miscellaneous Provisions Act in 2022 which defined the circular economy in Irish law for the first time and has provided the legal basis for many of the new actions delivered or in development. One of these actions, a levy on disposable coffee cups, was due for delivery in quarter 2023 (CE/23/8/A) and has been delayed pending agreement with the Revenue Commissioners on a collection model for the levy;
+- ` The EPA's Circular Economy Programme 2021 2027 which incorporates and builds upon the previous National Waste Prevention Programme to support national-level, strategic programmes to prevent waste and drive the Circular Economy in Ireland;
+- ` In line with obligations under the Waste Management Act 1996, the local government sector has prepared the first National Waste Management Plan for a Circular Economy 2023 – 2029, which replaces previous regionally based plans. This plan sets out a framework for the prevention and management of waste across Ireland for the period 2023 to 2029.

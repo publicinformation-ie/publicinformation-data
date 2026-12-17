@@ -1,0 +1,9 @@
+# Environmental issues
+
+The planning and development of maritime transport infrastructure is unique in a number of ways. The most obvious is the fact that such infrastructure involves developments both on the land and on the foreshore. Also, most Irish ports have estuarial locations and tend to be either in or adjacent to protected natural habitats. This makes the planning and development of port infrastructure particularly complex.
+
+Where applicable, this dual consent process requires separate applications to both a planning authority under the Planning and Development Acts as well as the Minister for the Environment, Community and Local Government under the Foreshore Acts. A dual consent process, relating to the one proposed development, and relying upon the same supporting documentation (e.g. technical information, environmental reports, Environmental Impact Statement, Natura Impact Statement etc.) represents a substantial duplication of effort for all parties.
+
+Regulation 40 of the European Communities (Birds and Habitats) Regulations 2011 provide for such an engagement by allowing for administrative agreements between the Minister of Arts, Heritage and the Gaeltacht and public authorities, such as the port companies. Such an agreement could be a valuable tool in achieving clarity on the roles and responsibilities of the port companies in this important area. The Department has facilitated engagement on the matter between the Irish Ports Association and the Department of Arts, Heritage and the Gaeltacht. It is expected that this administrative agreement will be concluded during 2013.
+
+In addition to the duplication of effort described above, the current consent processes under the Foreshore Acts do not provide for specific timelines regarding decisions or appeals, which is at variance with the consent processes provided for by the Planning and Development Acts.

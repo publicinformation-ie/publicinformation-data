@@ -463,9 +463,9 @@ carry out a survey and sign the Intermediate Declaration, in addition to the own
 - .6 When a vessel is purchased, the new owner must apply to an Authorised Person for the issue of a new Declaration of Compliance.
 - .7 The Intermediate Declaration must be signed not less than 21 months, nor more than 27 months, after the initial survey date for the issue of the Declaration of Compliance. A copy of this Intermediate Declaration must be forwarded to the MSO. Failure to comply with this requirement may result in the Declaration of Compliance being cancelled and can be considered as grounds for the surveying of the vessel by the MSO.
 
-## CONSTRUCTION, STRUCTURAL STRENGTH AND WEATHERTIGHT INTEGRITY
+## Construction, Structural Strength and Weathertight Integrity
 
-### CONSTRUCTION, STRUCTURAL STRENGTH AND WEATHERTIGHT INTEGRITY
+### Construction, Structural Strength and Weathertight Integrity
 
 *Pages 17–17*
 
@@ -704,9 +704,9 @@ they should be fitted with a remote means of operation, i.e. by extended spindle
 - .8 Lift-up closing appliances fitted to freeing ports must be so arranged that they are secure in the open position and will not float off from the stowed positions.
 - .9 See also section 13.1.4.2 of **Annex 2** (Guidance on Capsize Safety), regarding freeing ports.
 
-## STABILITY
+## Stability
 
-### STABILITY
+### Stability
 
 *Pages 23–23*
 
@@ -772,11 +772,13 @@ For vessels with parameters outside of the above limits, the formula should be a
 - .5 Those on watch shall strictly observe instructions supplied in the Stability Information Book.
 - .6 The guidance notes for vessel operators, given in Annex 2, including the use of portable fish-hold divisions, should be studied and followed where practicable.
 
-## MACHINERY AND ELECTRICAL INSTALLATIONS
+## Machinery and Electrical Installations
 
-### MACHINERY AND ELECTRICAL INSTALLATIONS
+### Machinery and Electrical Installations
 
 *Pages 25–25*
+
+#### 4 MACHINERY AND ELECTRICAL INSTALLATIONS
 
 #### 4.1 Part A – Pre-2004 fishing vessels
 
@@ -1007,11 +1009,13 @@ Branch bilge pipes, all vessels - 30 mm inside diameter
 - .3 All parts of the running gear, including wires and chains and the like, must be of sufficient strength and safe working load to withstand foreseeable loads. All load-bearing parts must be regularly maintained and inspected for condition.
 - .4 See also Chapter 6 (Protection of the Crew) regarding protection of personnel, and **Annex 2** (Guidance on Capsize Safety), section 13.1.4.4 regarding vessel operation.
 
-## FIRE PROTECTION, DETECTION AND EXTINCTION
+## Fire Protection, Detection and Extinction
 
-### FIRE PROTECTION, DETECTION AND EXTINCTION
+### Fire Protection, Detection and Extinction
 
 *Pages 33–33*
+
+#### 5 FIRE PROTECTION, DETECTION AND EXTINCTION
 
 #### 5.1 Part A – Pre-2004 fishing vessels
 
@@ -1131,11 +1135,13 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 - .2 Containers carrying petrol for use in outboard engines should be carried in approved containers. The containers must be clearly marked and securely stowed in a protected position on the weather deck.
 - .3 Any oil spillage within the vessel must be collected and retained on board for discharge to collection facilities ashore.
 
-## PROTECTION OF THE CREW
+## Protection of the Crew
 
-### PROTECTION OF THE CREW
+### Protection of the Crew
 
 *Pages 37–37*
+
+#### 6 PROTECTION OF THE CREW
 
 *This chapter applies to all fishing vessels (pre-2004 and post-2004).*
 
@@ -1144,6 +1150,8 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 ### General
 
 *Pages 37–37*
+
+#### 6.1 General
 
 .1 The requirements set out below are generally applicable to the larger vessels covered by this Code, with deckhouses or exposed decks. For smaller vessels, where the same risks to personnel exist, it is recommended that the same measures be applied to the maximum extent practicable.
 
@@ -1213,7 +1221,7 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 - .1 The owner of a vessel must also ensure that the master or any other person designated to maintain and use medical supplies aboard the vessel, attends an approved medical training course relating to the category of vessel concerned, and undertakes an approved updated medical training course every five years.
 - .2 The owner must further ensure that the guide to the use of the medicines, medical equipment and antidotes, set out in Marine Notice No. 60 of 2021 – "Minimum Safety and Health Requirements for Improved Medical Treatment on Board Vessels", is in a language and format understood by a person who is required to attend an approved medical training course.
 
-### Securing of Heavy Items of Equipment and Fishing Gear, etc.
+### Securing of Heavy Items of Equipment and Fishing Gear, etc
 
 *Pages 39–39*
 
@@ -1221,11 +1229,13 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 - .2 Stowage lockers containing heavy items must have lids, or doors, with secure fastenings.
 - .3 See also section 11.13 (Securing of Equipment), and section 13.1.4.3 of **Annex 2** (Guidance on Capsize Safety), regarding stowage.
 
-## LIFE SAVING APPLIANCES
+## Life Saving Appliances
 
-### LIFE SAVING APPLIANCES
+### Life Saving Appliances
 
 *Pages 40–40*
+
+#### 7 LIFE SAVING APPLIANCES
 
 *This chapter applies to all fishing vessels (pre-2004 and post-2004).*
 
@@ -1334,11 +1344,13 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 - .3 Each vessel must carry a buoyant rescue quoit, fitted with 18 metres of buoyant heaving line.
 - .4 Additional information regarding these requirements can be found in Marine Notice No. 35 of 2013 – "Man Overboard Recovery Systems on Fishing Vessels".
 
-## MANNING, TRAINING, CERTIFICATION, EMERGENCY PROCEDURES AND ORGANISATION OF WORKING TIME
+## Manning, Training, Certification, Emergency Procedures and Organisation of Working Time
 
-### MANNING, TRAINING, CERTIFICATION, EMERGENCY PROCEDURES AND ORGANISATION OF WORKING TIME
+### Manning, Training, Certification, Emergency Procedures and Organisation of Working Time
 
 *Pages 43–43*
+
+#### 8 MANNING, TRAINING, CERTIFICATION, EMERGENCY PROCEDURES AND ORGANISATION OF WORKING TIME
 
 *This chapter applies to all fishing vessels (pre-2004 and post-2004).*
 
@@ -1424,6 +1436,8 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 ### RADIO COMMUNICATIONS
 
 *Pages 46–46*
+
+#### 9 RADIO COMMUNICATIONS
 
 *This chapter applies to all fishing vessels (pre-2004 and post-2004).*
 

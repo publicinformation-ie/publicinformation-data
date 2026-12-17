@@ -38,6 +38,8 @@ Progress Report
 
 *Pages 3–3*
 
+#### **1** **Executive** **Summary**
+
 This is the second Progress Report on Climate Action Plan (CAP) 2023, detailing progress on the 51 actions due for delivery and reporting in Q2 2023. A **delivery rate of 63%** is reported, with 32 of the Q2 actions completing on time.
 
 The progress of actions delayed from Q1 2023 is also included, with 4 of the 9 overdue Q1 actions completing in Q2. Combining delivery from Q1 and Q2 2023, this gives an overall implementation rate of 72% for the CAP23 to date (63 of 87 actions completed so far).
@@ -189,6 +191,8 @@ Further detail on the high impact sectoral measures due for delivery in Q2 2023 
 
 *Pages 10–12*
 
+#### **2** **Agriculture**
+
 Share of GHGs in Ireland in 2022
 
 Agriculture is the largest GHG emitting sector in Ireland. Additional agriculture-related emissions also arise in the LULUCF sector from organic soils drained for farming uses (grasslands). Combined, emissions from agriculture and LULUCF account for c.45% of Irish emissions. Methane from livestock (enteric fermentation and manure management) accounts for c.68% of Irish agricultural GHGs.
@@ -284,6 +288,8 @@ Proposal for a cow reduction or an exit scheme
 ### Transport
 
 *Pages 13–15*
+
+#### **3** **Transport**
 
 **Share of GHGs**  **in Ireland in**  **2022**
 
@@ -381,6 +387,8 @@ Increase electric bus fleet procurement, including depot charging upgrades
 
 *Pages 16–18*
 
+#### **4** **Electricity**
+
 Energy industries (primarily power generation) accounted for 14.4% of national emissions in 2022. Renewables accounted for 39% of electricity generated in 2022, a 4% increase on the previous year.
 
 14.4%
@@ -443,13 +451,13 @@ Electricity Demand Side strategy and action plan
 
 Enhanced reporting framework for large energy users
 
-##### *High Impact Action Completed* *in Q2* *2023: Electricity*
+###### *High Impact Action Completed* *in Q2* *2023: Electricity*
 
 **Did You Know?** The Offshore Renewable Electricity Support Scheme (ORESS) is an auction-based process which invites renewable energy projects to compete against each other, by bidding as low as possible, to win contracts to provide electricity for a twentyyear period. Dedicated auctions are initially required to support Offshore Renewable Energy technology in Ireland due to the scale and nature of offshore wind farms.
 
 **What's new?** Under Action EL/23/10B, final results of the ORESS 1 Auction were published on 14 June and Notices of Award issued on 21 June, as per the scheduled auction timetable. The outcome of the auction provides a route to market for in excess of 3GW from four offshore wind projects, to be operational by 2030 at the latest. This is equivalent to meet over a third of Ireland's entire electricity consumption this year and enough to power over 2.5 million homes. The next step for the 4 successful projects is to seek planning approval from An Bord Pleanála and then commence construction.
 
-#### *High Impact Action Delayed* *in Q2* *2023: Electricity*
+##### *High Impact Action Delayed* *in Q2* *2023: Electricity*
 
 **Did You Know?** There is strong Government support for increasing electricity interconnector capacity between Ireland and neighbouring markets. There are many benefits of interconnection including for Irish energy security, integration of variable renewables, competitiveness, and sustainability.
 
@@ -460,6 +468,8 @@ Enhanced reporting framework for large energy users
 ### Buildings
 
 *Pages 19–22*
+
+#### **5** **Buildings**
 
 Share of GHGs in Ireland in 2022
 
@@ -479,7 +489,7 @@ For Commercial and Public Services, a decrease of 19 - 49% is projected (Figures
 ![Figure 10 Emissions projections for Commercial and Public Services, 2018 - 2030 (EPA, 2023)](assets/p020-f01.webp)
 ![Figure 9 Projected emissions from Commercial and Public Services (EPA, 2023)](assets/p020-f02.webp)
 
-##### *High Impact Action Completed* *in Q2* *2023: Buildings*
+###### *High Impact Action Completed* *in Q2* *2023: Buildings*
 
 **Did You Know?** The National Retrofit Plan sets ambitious targets to improve energy use in Irish housing and reduce residential sector emissions. Retrofitting will also improve the health and comfort of a home and reduce energy bills. However, it requires significant investment from both homeowners and the State to do this. This can be a challenge, particularly with the national target of upgrading at least 500,000 homes by 2030.
 
@@ -487,11 +497,11 @@ For Commercial and Public Services, a decrease of 19 - 49% is projected (Figures
 
 ![](assets/p021-f01.webp)
 
-##### Gap to Target
+###### Gap to Target
 
 ![](assets/p021-f02.webp)
 
-#### Key Performance Indicators / 2030 Targets
+##### Key Performance Indicators / 2030 Targets
 
 ![](assets/p021-f03.webp)
 ![](assets/p021-f04.webp)
@@ -568,7 +578,7 @@ Rollout of solar panels on all schools
 
 Rollout of Pathfinder Programme for cost effective public sector retrofitting
 
-##### *High Impact Action Delayed* *in Q2* *2023: Buildings*
+###### *High Impact Action Delayed* *in Q2* *2023: Buildings*
 
 **Did You Know?** Action BE/23/31/B under CAP 23 aimed to launch a new non-domestic retrofit scheme aimed at small- and medium- sized enterprises (SMEs) to provide a tailored pathway to support retrofit activity in local businesses. This action has been delayed for Q2 due to the IT support system for the scheme not being complete on time.
 
@@ -674,6 +684,8 @@ Land Use Review Interim Reporting
 
 *Pages 26–28*
 
+#### **7** **Industry**
+
 Share of GHGs in Ireland in 2022 9.7%
 
 Industrial emissions accounted for 9.7% of Ireland's total emissions in 2022, with manufacturing combustion and industrial processes as the key emissions sources. These emissions are largely affected by cement production in Ireland, with emissions increasing, for example, in times of economic boom and when Covid-19 restrictions relaxed.
@@ -733,13 +745,13 @@ Report on actions to decrease embodied carbon in construction
 
 \* Recalculated compared to the data provided in the Q1 2023 progress report.
 
-##### *High Impact Action Completed* *in Q2* *2023: Industry*
+###### *High Impact Action Completed* *in Q2* *2023: Industry*
 
 **Did You Know?** Decarbonised gases such as green hydrogen are a critical component for Ireland's energy transition. Hydrogen is envisioned to play an important role in decarbonising industrial processes, long duration storage of renewable energy, and as a transport fuel in hard-to-abate sectors such as heavy goods transport, maritime and aviation. CAP23 includes offshore wind targets of at least 5GW to be operational by 2030, with green hydrogen in production from surplus renewable electricity. 2GW of offshore wind is specifically targeted for green hydrogen production post-2030.
 
 **What's new?** The National Hydrogen Strategy was developed and submitted for government approval in Q2 2023. The Strategy covers the whole hydrogen value chain including production, transportation, storage, end uses, safety, markets, regulation, research, innovation and skills. The Strategy will provide clarity to the public and industry in respect of the long-term role that renewable hydrogen can play in our energy system out to 2050. It will also establish short-term actions that should be progressed to enable the industry to be established over the coming years.
 
-#### *High Impact Action Completed* *in Q2* *2023: Industry*
+##### *High Impact Action Completed* *in Q2* *2023: Industry*
 
 **Did You Know?** While falling under the Electricity chapter, the support scheme for Small-Scale Generation aims to provide an easier route to market for community renewable energy projects, including for SMEs, farmers and industrial entities that may be seeking to electrify their manufacturing combustion processes. The scheme fills a gap in tariff-based supports between the smaller Micro-generation Support Scheme and the larger RESS auctions. Small-Scale Generation targets renewable electricity generation greater than 50kW, but smaller than typical commercial generators.
 

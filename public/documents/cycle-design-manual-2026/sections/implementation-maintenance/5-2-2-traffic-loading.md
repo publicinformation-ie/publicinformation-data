@@ -1,0 +1,3 @@
+# Traffic Loading
+
+The estimated traffic loading to the pavement structure needs to be assessed within the pavement design process. Vehicles with a gross vehicle mass greater than or equal to 3.5 tonnes are considered to structurally degrade a pavement structure under repeated load repetitions. Vehicles with a gross mass less than this are not considered to structurally deteriorate a pavement structure and environmental impacts on pavement long term performance take precedence. For off-line and fully segregated cycleways it is estimated that the pavement will carry less than 0.2 million standard axles (msa). Where the expected traffic is higher designers should undertake a full pavement design according to DN-PAV-03021.

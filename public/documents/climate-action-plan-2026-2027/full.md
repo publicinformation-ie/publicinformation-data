@@ -246,11 +246,13 @@ ZEVI Zero Emission Vehicles Ireland
 
 Graphic from page 7
 
-## Chapter 1 - Introduction
+## Introduction
 
-### Chapter 1 - Introduction
+### Introduction
 
 *Pages 8–13*
+
+#### **Chapter** **1** **-** **Introduction**
 
 ##### **1.1** **Context**
 
@@ -330,11 +332,13 @@ Building on the experience of delivery, the identification of barriers and oppor
 
 This update to the Plan is structured to move from the overall context for climate action and Ireland's current position to the priorities for the period ahead and the arrangements for delivery. Chapter 2 sets out the current state of play, Chapter 3 sets out the climate priorities identified for the Plan, and Chapter 4 sets out the climate governance and delivery arrangements. The remainder of the Plan addresses implementation across the principal sectors of the economy, including electricity, transport, the built environment, industry, agriculture and land use, together with relevant cross-cutting actions and the Public Sector Mandate.
 
-## Chapter 2 – State of Play
+## State of Play
 
-### Chapter 2 – State of Play
+### State of Play
 
 *Pages 14–23*
+
+#### **Chapter** **2** **–** **State** **of** **Play**
 
 ##### **2.1** **Overall** **Trends** **in** **Emissions**
 
@@ -483,9 +487,9 @@ The EPA's most recent projections show, however, that the second carbon budget p
 
 The challenge now, therefore, is to build on the initial progress and maintain momentum through this second carbon budget period, while continuing to address the practical barriers that can affect delivery.
 
-## Chapter 3 – Ireland’s Climate Priorities
+## Ireland’s Climate Priorities
 
-### Chapter 3 – Ireland’s Climate Priorities
+### Ireland’s Climate Priorities
 
 *Pages 24–32*
 
@@ -584,11 +588,13 @@ Sector-specific provision will also need to develop as projects move from planni
 
 5 For a detailed overview of national funding for climate and climate-related research and innovation, see the *Climate Research in Ireland 2024* report available at https://www.epa.ie/publications/research/reports/climate-research-in-ireland-2024.php
 
-## Chapter 4 – Climate Governance and Delivery
+## Climate Governance and Delivery
 
-### Chapter 4 – Climate Governance and Delivery
+### Climate Governance and Delivery
 
 *Pages 33–41*
+
+##### **Chapter** **4** **–** **Climate** **Governance** **and** **Delivery**
 
 ###### **4.1** **Context**
 
@@ -735,11 +741,13 @@ Ireland's domestic framework and its obligations under EU law are closely connec
 
 The adoption of the EU's 2040 climate target marks a further step towards climate neutrality by 2050. This will include the development and review of the EU legislation and governance arrangements needed to support delivery of the 2040 target. The detailed EU policy, legislative and governance framework for the period after 2030 continues to develop and will shape the next phase of climate action across Member States. Ireland will continue to take account of the evolving EU post-2030 climate governance framework in the development of longer-term national climate policy. The Government will also continue to consider how Ireland's national climate governance arrangements can best align with the evolving EU post-2030 framework, informed by experience of implementation to date, and benchmarking against approaches in other Member States.
 
-## Chapter 5 – Electricity
+## Electricity
 
-### Chapter 5 – Electricity
+### Electricity
 
 *Pages 42–52*
+
+#### **Chapter** **5** **–** **Electricity**
 
 ###### **Key Messages**
 
@@ -916,25 +924,27 @@ The White Paper will have a twenty-five-year horizon and will encompass the secu
 | EL/26/25 | Implement all requirements under the Price Review 6, |
 | EL/26/26 | Undertake a review of pathways to increase the uptake of diverse energy technologies on Irish farms and identify any barriers to deployment. |
 
-## Chapter 6 – Transport
+## Transport
 
-### Chapter 6 – Transport
+### Transport
 
 *Pages 53–66*
 
-##### **Key Messages**
+#### **Chapter** **6** **–** **Transport**
 
-##### **Sectoral Emission Ceiling**
+###### **Key Messages**
+
+###### **Sectoral Emission Ceiling**
 
 - Carbon Budget 2 (2026-2030): 37 MtCO2eq.
 - Emissions in 2025 (provisional): 11.6 MtCO2eq.
 - Annual emissions target for 2030: 6 MtCO2eq. (48.3% reduction from 2025)
 
-##### **State of Play/Trends in the Sector**
+###### **State of Play/Trends in the Sector**
 
 The Environmental Protection Agency's "Provisional Greenhouse Gas Emissions 1990 – 2025" report states that emissions from the Transport sector decreased by 1.5% in 2025, following a decrease of 1.2% in 2024. This was driven by increased use of biofuels and lower emissions from road transport.
 
-##### **Key Targets for 2030**
+###### **Key Targets for 2030**
 
 In order to achieve a 50% reduction in transport emissions by 2030, the following targets were set in CAP23:
 
@@ -943,7 +953,7 @@ In order to achieve a 50% reduction in transport emissions by 2030, the followin
 - 3. B20 (20% biodiesel equivalent) in diesel and E10 (10% ethanol) in petrol by 2030
 - 4. 20% reduction in total vehicle kms (relative to business-as-usual 2030 projections)
 
-##### **Policy Priorities**
+###### **Policy Priorities**
 
 *Based on refreshed modelling and analysis, the four policy priorities to advance the*  *achievement of these targets are:*
 
@@ -952,7 +962,7 @@ In order to achieve a 50% reduction in transport emissions by 2030, the followin
 - 3. Increase the proportion of renewable fuels in the transport sector
 - 4. Embed systemic approach to reducing travel demand across key sectors
 
-##### **Measures and Actions**
+###### **Measures and Actions**
 
 Based on the "Avoid, Shift, Improve" approach to decarbonising the transport sector, the four key policies, with associated implementation plans, are:
 
@@ -961,7 +971,7 @@ Based on the "Avoid, Shift, Improve" approach to decarbonising the transport sec
 - 3. Renewable Fuels for Transport Policy
 - 4. Moving Together (National Demand Management) Strategy 2026-2030
 
-##### **Expected Outcomes**
+###### **Expected Outcomes**
 
 Internationally, transport remains one of the most challenging sectors to decarbonise. Ireland is no exception. The EPA's "Ireland's Greenhouse Gas Emissions Projections 2025-2030", published in May 2026, indicates that under the With Additional Measures (WAM) scenario, the sector could achieve a 28%
 
@@ -969,19 +979,19 @@ reduction in emissions by 2030 relative to 2018 levels. The implementation of th
 
 In 2025, the Department commenced the Corrective Action Modelling project (CAMP) to identify potential pathways to further narrow the gap to the 2030 target, while also informing the development of additional measures required to achieve Carbon Budget 3 (2031-2035). Initial results from this work have informed the measures identified in the annex.
 
-#### **6.1** **Emissions** **Stocktake**
+##### **6.1** **Emissions** **Stocktake**
 
 Emissions in the Transport sector as of 2025 have decreased by 6.4% from the 2018 baseline figure of 12.4 MtCO2eq. In its latest emissions projections report, the EPA projects a decrease to 2030 of 28% under the With Additional Measures scenario and 16% under the With Existing Measures scenario. These projections have improved since last year in light of updated data regarding EV uptake and hybrid vehicle efficiency.
 
 Transport remains one of the most challenging sectors to decarbonise. While the reductions projected by the EPA fall significantly short of the 50% reduction target set out in CAP23, the implementation of the policies and measures outlined above will support continued progress in reducing greenhouse gas emissions, narrowing the gap to target, and laying a strong foundation for deeper emissions reductions beyond 2030. Furthermore, as noted above, the CAMP project will identify potential pathways to further narrow the gap to the 2030 target, while also informing the development of additional measures required to achieve Carbon Budget 3 (2031-2035).
 
-#### **6.2** **Existing** **&** **Planned** **Policy**
+##### **6.2** **Existing** **&** **Planned** **Policy**
 
-##### **6.2.1** **Policies** **to** **2030**
+###### **6.2.1** **Policies** **to** **2030**
 
 The key policies and measures to support the decarbonisation of the transport sector to 2030 are set out below.
 
-#### **National** **Development** **Plan** **Review** **2025** **Sectoral** **Investment** **Plan** **for** **Transport**
+##### **National** **Development** **Plan** **Review** **2025** **Sectoral** **Investment** **Plan** **for** **Transport**
 
 The Government's Transport Sectoral Plan sets out the funding envelope and rationale for the investment programme in transport to 2030, clearly identifying climate mitigation and adaptation measures6 .
 
@@ -1002,7 +1012,7 @@ Further Exchequer funding may become available in the years ahead.
 
 Some of the most impactful projects from an emissions perspective to 2030 are identified in the Actions below.
 
-##### **Zero** **Emission** **Vehicles** **Ireland** **(ZEVI)** **Policy**
+###### **Zero** **Emission** **Vehicles** **Ireland** **(ZEVI)** **Policy**
 
 The EV transition is the single most impactful mitigation action to reduce transport emissions by 2030, representing 60% of the total emissions reduction potential. Through ZEVI, Government will continue to provide EV incentives, increasingly targeted at specific cohorts to ensure a just transition with a clear focus on so-called "car captive" cohorts while also ensuring delivery of the necessary charging and enabling infrastructure at a national and local level.
 
@@ -1020,7 +1030,7 @@ Also critical in this domain from a regulatory perspective are: the Alternative 
 
 A number of the actions across the ZEVI policy domain are identified as Actions, given their potential impact to 2030.
 
-##### **National** **Sustainable** **Mobility** **Policy**
+###### **National** **Sustainable** **Mobility** **Policy**
 
 Modal shift is critical for emissions reduction but also for ensuring that wider well-being benefits are achieved, particularly health benefits. Through the implementation of the National Sustainable Mobility Policy Action Plan (SMP) (2026-2030), Government will continue to invest significantly in sustainable transport such as public transport infrastructure and services, shared mobility, and active travel. The 2022 SMP Policy has three key themes – safe and green mobility, people focused mobility and better integrated mobility. These remain relevant in 2026 and are reflected in the second SMP Action Plan 2026-2030 which contains 95 actions in support of 40 Programme for Government commitments in relation to sustainable mobility and climate action.
 
@@ -1032,7 +1042,7 @@ schemes nationally. It also identifies the need for a continued focus on public 
 
 Some actions are identified specifically in the actions table below as particularly impactful from an emissions reduction perspective to 2030.
 
-##### **Renewable** **Fuels** **for** **Transport** **Policy**
+###### **Renewable** **Fuels** **for** **Transport** **Policy**
 
 Renewable fuels have had a substantial impact on emissions reductions in the transport sector to date. Through further iterations of the Renewable Fuels for Transport Policy (2025- 27), Government will provide for a more ambitious trajectory for blending and widen the scope across the transport sector, in line with the EU targets set in the European Renewable Energy Directive and other EU regulations.
 
@@ -1042,7 +1052,7 @@ This latest iteration of the policy explores potential for further deployment of
 
 The annex of actions identifies the implementation of this policy and further iterations as critical and impactful to 2030.
 
-#### **Moving** **Together** **(National** **Demand** **Management)** **Strategy** **2026-2030**
+##### **Moving** **Together** **(National** **Demand** **Management)** **Strategy** **2026-2030**
 
 Addressing growing travel demand and car dependency is critical to emissions reduction but also congestion in urban centres and releasing the full potential of Government investment in public transport. Implementation of the strategy approved by Government in 2026 will support behavioural change initiatives across public, business and community sectors,
 
@@ -1052,7 +1062,7 @@ The Strategy is high level in nature and touches on a vast array of Government p
 
 The strategy includes an implementation plan across all 32 recommendations with ownership and timelines identified. While this is a medium to long term strategy, some of the most impactful measures to 2030 have been identified in the annex of actions.
 
-##### **Road** **Haulage** **Strategy** **2022-2031**
+###### **Road** **Haulage** **Strategy** **2022-2031**
 
 The national Road Haulage Strategy 2022-2031 is also critical in demonstrating the ambition for the decarbonisation of the road freight sector. Many of the existing planned actions and measures to decarbonise the road freight sector are captured in other policies. For example, ZEVI is supporting various initiatives to encourage the freight sector to transition to zero emission fuels, both vehicle and charging infrastructure wise. A recent report – the HDV Electrification Pathway9 sets out options for supporting electrification of the haulage sector. Similarly, work is underway to consider other zero emission fuel options including hydrogen – through for example the examination and assessment of a Dublin-Belfast Corridor Green Hydrogen Refuelling Demonstrator Project. The Moving Together Strategy also identifies the importance of freight efficiency and consideration of last mile delivery, logistic hubs and other options. Increased uptake in the use of biofuel under the Renewable Fuels for Transport policy above will further reduce emissions from this sector.
 
@@ -1060,7 +1070,7 @@ A planned mid-term review of "Ireland's Road Haulage Strategy 2022–2031" will 
 
 9 HDV-Electrification-Pathway-Report-Jan2026.pdf
 
-##### **Adaptation** **in** **Transport** **Policy**
+###### **Adaptation** **in** **Transport** **Policy**
 
 Aligned to National Climate Change Risk Assessment and National Adaptation Plan, the Transport Sectoral Adaptation Plan (T-SAP II) 2025-2030 contains 40 actions that respond to 49 priority risks identified across all transport modes and climate hazards. The objectives of the T-SAP II are to support capacity building and resilience of transport; enable prioritised adaptation action by transport stakeholders and embedded climate resilience in asset management; and resilience to weather extremes, with longer-term adaptation taken account in future investment and planning.
 
@@ -1070,7 +1080,7 @@ Climate adaptation and resilience are embedded in the broader transport investme
 
 The ongoing protection and renewal of road and rail assets are a key component of the Department's expenditure programme, ensuring that adequate provision is made to protect and maintain existing assets. Within the rail sector ongoing maintenance of the railway asset is delivered through the railway infrastructure manager multi annual contract (IMMAC). Expenditure administered by Transport Infrastructure Ireland (TII) for the motorway and national road network is guided by the published TII climate adaptation strategy and implementation plan. Expenditure administered by Local Authorities for ongoing protection and renewal of the regional and local road network, is supported by published guidance by the Department as well as a dedicated Climate Adaptation and Resilience Grant for Regional and Local Roads.
 
-##### **Aviation** **and** **Maritime** **policies**
+###### **Aviation** **and** **Maritime** **policies**
 
 While international aviation and maritime emissions are outside the scope of Climate Action Plan targets, both sectors are subject to extensive international and EU climate regulatory frameworks, including measures agreed through the International Civil Aviation Organization (ICAO) and the International Maritime Organization (IMO), as well as EU legislation such as the EU Emissions Trading System, ReFuelEU Aviation and FuelEU Maritime. Policy frameworks, such as Ireland's State Action Plan on the Reduction of CO₂ Emissions from Aviation (2025), will support the decarbonisation of the aviation sector and the increased use of Sustainable Aviation Fuels (SAFs) in line with EU emissions reduction obligations and targets.
 
@@ -1088,13 +1098,13 @@ The Department of Transport has identified 3 Maritime Ports on its TEN-T network
 
 To facilitate this, the Department of Transport established a working group in June 2026, bringing together key stakeholders, which will facilitate the planning and implementation of onshore power infrastructure in Irish ports. The purpose of the Onshore Power Supply Working Group is to provide a collaborative forum between Departments and relevant actors for sharing information and best practice, identification of barriers and discussion of relevant issues and potential solutions in the rollout of onshore power infrastructure in Irish ports. The group intends to produce a strategic roadmap for the development of OPS in Irish ports.
 
-##### **Approach** **to** **Delivery**
+###### **Approach** **to** **Delivery**
 
 Transport policy impacts many stakeholders and relies on many actors in society to work together. Decarbonisation of the sector is very challenging and requires significant behavioural and systems change. For this reason, it is vital that there is a strong focus on stakeholder and cross-sectoral collaboration to deliver all of the policies and plans mentioned here and to ensure public and political understanding and acceptance of the changes required.
 
 This is reflected in the structures in place to oversee the implementation of these policies including the ZEVI Task Force, the Leadership Group for the SMP, the Alternative Fuels for Transport Working Group and the National Steering Group for Moving Together. The four key policies / strategies identified include detailed implementation Plans which are monitored and overseen by the respective groups to ensure a coherent focus on delivery.
 
-#### **6.2.2** **Overview** **of** **Policies** **Beyond** **2030**
+##### **6.2.2** **Overview** **of** **Policies** **Beyond** **2030**
 
 There are various policies and projects which will have a significant impact on emissions reduction beyond 2030. As referenced, the Department is separately conducting modelling analysis under the CAMP which is looking at the next Carbon Budget period (2031-2035) with a view to determining what further measures will be required.
 
@@ -1119,7 +1129,7 @@ There are also a suite of EU and international policies that will influence the 
 - ReFuelEU aviation
 - FuelEU Maritime
 
-#### **6.3** **Further** **Actions**
+##### **6.3** **Further** **Actions**
 
 **Table 6.3** **–****New Actions to Support Delivery in Sector for the period 2026-2030** **(Actions in bold appear in the Annex)**
 
@@ -1148,11 +1158,13 @@ There are also a suite of EU and international policies that will influence the 
 | TR/26/12 | Further embed a "polluter pays" principle in taxation policy over medium to long term. | |
 | TR/26/13 | Work with key stakeholders to explore opportunities and collaborate on freight efficiency proposals. |
 
-## Chapter 7 – Built Environment
+## Built Environment
 
-### Chapter 7 – Built Environment
+### Built Environment
 
 *Pages 67–78*
+
+#### **Chapter** **7** **–** **Built** **Environment**
 
 ###### **Key Messages**
 
@@ -1389,39 +1401,41 @@ The recast EU Energy Efficiency Directive (EED) requires municipalities with ove
 |  | Strategy 2026-2028. |
 |  |  |
 
-## Chapter 8 – Industry
+## Industry
 
-### Chapter 8 – Industry
+### Industry
 
 *Pages 79–84*
 
-##### **Key Messages**
+#### **Chapter 8 – Industry**
 
-##### **Sectoral Emission Ceiling**
+###### **Key Messages**
+
+###### **Sectoral Emission Ceiling**
 
 - Carbon Budget 2 (2026-2030): 24 MtCO2eq.
 - Emissions in 2025 (provisional): 6 MtCO2eq.
 - Annual emissions target for 2030: 4 MtCO2eq. (33.3% reduction from 2025)
 
-##### **State of Play/Trends in the Sector**
+###### **State of Play/Trends in the Sector**
 
 To date the drive to electrification, renewable fuels, and greater energy efficiency has reduced Ireland's industrial emissions by 15.9% on 2018 levels. Emissions in the industry sector in 2025 provisionally stand at 6 MtCO2eq., accounting for 10.87% of total emissions.
 
 A key feature of Ireland's industrial emissions is that they are now decoupled from economic growth. Since industrial emissions peaked in 2021 Ireland's population and economy have grown significantly but industrial emissions have consistently declined.
 
-##### **Key Targets for 2030**
+###### **Key Targets for 2030**
 
 - Increase share of carbon neutral heating in industry to 70–75%
 - Decrease by at least 30% embodied carbon for construction materials produced and used in Ireland
 - Reduce fossil fuel demand by 10% through energy efficiency measures in manufacturing processes
 
-##### **Policy Priorities** (see chapter 3 for further details)
+###### **Policy Priorities** (see chapter 3 for further details)
 
 - 1. Sustain the increased pace of industrial decarbonisation
 - 2. Further decarbonise our construction materials sector
 - 3. Continue to embed decarbonisation as a driver of competitiveness
 
-##### **Measures and Actions**
+###### **Measures and Actions**
 
 - Increase the pace of decarbonisation of industrial heat by implementing all measures in the Roadmap for Decarbonisation of Industrial Heat, including through securing a pipeline of impactful investments and by overcoming structural barriers.
 - Work with system operators in the electricity sector to ensure it supports electrification of industrial heat whilst investing in the grid.
@@ -1430,13 +1444,13 @@ A key feature of Ireland's industrial emissions is that they are now decoupled f
 - Ensure future industrial growth embeds decarbonisation in the manufacturing sector.
 - Readiness to embrace future technologies that may be needed for net zero including Carbon Capture Utilisation and Storage (CCUS) and Hydrogen.
 
-##### **Adaptation**
+###### **Adaptation**
 
 The Department of Enterprise, Tourism and Employment (DETE) is establishing a Sustainability Stream to enhance coordination, collaboration and oversight of climate adaptation activities across the tourism sector. The Stream will support the implementation of the Tourism Sectoral Adaptation Plan (TSAP) and contribute to the objectives set out in A New Era for Irish Tourism, ensuring that the sector is equipped to respond to the risks and opportunities arising from climate change.
 
 In addition, the Department is considering how best to incentivise the wider enterprise sector to invest in climate adaptation measures, including by reviewing existing supports and integrating additional guidance into the climate toolkit 4 business. We will also consider the potential impacts of transboundary risks and identify vulnerable sectors through talking to stakeholders and following the progress of research the EPA has commissioned in this regard.
 
-#### **8.1** **Emissions** **Stocktake**
+##### **8.1** **Emissions** **Stocktake**
 
 Industry emissions have decreased by 15.9% from the baseline figure of 7.1 MtCO2eq. in 2018 to 6 MtCO2eq. in 2025. While the sector has an indicative 2030 reduction target of 35%, EPA projections currently estimate emissions reductions of 10.1% under the WEM scenario and 11.8% under the WAM scenario by 2030.
 
@@ -1452,7 +1466,7 @@ Based on 2025 ETS data, cement sector emissions reduced by 24.3% (-0.71 Mt CO2eq
 
 There is a clear appetite from industry to become more competitive and achieve greater energy security by switching to renewable fuels. However, several structural barriers to decarbonisation remain, including: the higher cost of electricity, which makes electrification expensive compared to using natural gas (the Spark Gap), delivery of electricity grid infrastructure, grid connection times and costs as well as the development of a biomethane sector and roll-out of district heating projects.
 
-#### **8.2** **Existing** **&** **Planned** **Policy**
+##### **8.2** **Existing** **&** **Planned** **Policy**
 
 - Roadmap for the Decarbonisation of Industrial Heat sets out the policy direction for manufacturers and industrial operators to accelerate decarbonisation up to the end of the decade.
 - Large Energy users Action Plan (LEAP) supports alignment of strategic energyintensive industry with decarbonisation and renewables deployment.
@@ -1462,7 +1476,7 @@ There is a clear appetite from industry to become more competitive and achieve g
 
 • Carbon Capture Utilisation and Storage (CCUS) – A CCUS Vision statement planned for publication in early 2027 by DCEE and DETE will provide a strategic vision for advancing industrial decarbonisation in Ireland and will outline the government's approach on the application of CCUS for 'hard to abate' sectors.
 
-#### **8.3** **Further** **Actions**
+##### **8.3** **Further** **Actions**
 
 **Table 8.3** **–****New Actions to Support Delivery in Sector for the period 2026-2030** **(Actions in bold appear in the Annex)**
 
@@ -1503,11 +1517,13 @@ There is a clear appetite from industry to become more competitive and achieve g
 | IN/26/14 | Assess transboundary climate risks for the enterprise sector. |
 | IN/26/15 | Publish a green growth strategy. |
 
-## Chapter 9 – Agriculture and the Marine
+## Agriculture and the Marine
 
-### Chapter 9 – Agriculture and the Marine
+### Agriculture and the Marine
 
 *Pages 85–94*
+
+#### **Chapter** **9** **–** **Agriculture** **and** **the** **Marine**
 
 ###### **Key Messages**
 
@@ -1676,9 +1692,9 @@ Future policy development is expected to include:
 | AG/26/14 | Participation in the Energy Transition Partnership for EU Fisheries & Aquaculture. |
 | AG/26/15 | Develop and implement a Seafood Energy and Emissions Reduction Pathway. |
 
-## Chapter 10 – Land Use, Land Use Change, and Forestry
+## Land Use, Land Use Change, and Forestry
 
-### Chapter 10 – Land Use, Land Use Change, and Forestry
+### Land Use, Land Use Change, and Forestry
 
 *Pages 95–108*
 

@@ -1413,7 +1413,7 @@ share, while pre- and post-intervention measurements aim to track the impact of 
 
 ### Metrics
 
-*Pages 67–192*
+*Pages 67–193*
 
 ##### **8.2** **Metrics**
 
@@ -4141,15 +4141,13 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
 - 4.13 In this respect, the plan is likely to set the framework for subsequent plans and projects which have the potential for significant effects on the environment. This includes, potentially, plans requiring an SEA process or projects requiring an EIA process.
 - 4.14 For this reason, it is concluded that a full SEA process is required to accompany the NCN Plan.
 
+#### Appendix G
+
 ## SEA Environmental Report (Updated)
 
 ### SEA Environmental Report (Updated)
 
 *Pages 193–494*
-
-#### Appendix G
-
-#### **SEA Environmental Report**
 
 ![](assets/p194-f01.webp)
 

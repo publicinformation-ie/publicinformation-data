@@ -108,24 +108,13 @@ The National Transport Authority invites you to make use of the material in this
 
 ### Introduction
 
-*Pages 5–5*
+*Pages 5–6*
 
 Introduction
 
-### Relationship with Other Design Standards and Guidelines
+### Use of Guidance
 
-*Pages 6–6*
-
-![](assets/p006-f01.webp)
-![](assets/p006-f02.webp)
-
-#### ¨ **1.1 General**
-
-##### ¨ **1.3 Relationship** **with Other Design** **Standards and** **Guidelines**
-
-Typical layout drawings are provided in the appendix to assist designers. The layouts are numbered TL101, TL102 etc. and have been cross referenced and hyperlinked throughout the manual in the relevant sections.
-
-This is the first update to the Cycle Design Manual, which was originally published by the National Transport Authority in 2023. The guidance has been updated based on the experience of delivering active travel infrastructure across Ireland since 2023. Valuable feedback from practitioners and users of cycle facilities has also helped inform the updated guidance. The manual has also been updated to reflect some recent changes in the Traffic Signs Manual and the associated Road Traffic Regulations. A list of key updates can be found at "www.nationaltransport.ie/publications/ cycle-design-manual".
+*Pages 6–7*
 
 ![](assets/p006-f03.webp)
 
@@ -145,23 +134,24 @@ It is particularly important to note that the design of cycle facilities on urba
 
 Designers should also be aware of the requirements to conduct Quality Audits and Road Safety Audits during the various stages of a project lifecycle. The exact requirements
 
-### Policy Context
+### Relationship with Other Design Standards and Guidelines
 
-*Pages 7–9*
+*Pages 6–6*
 
-![](assets/p007-f01.webp)
+![](assets/p006-f01.webp)
+![](assets/p006-f02.webp)
 
-#### ¨ **1.6 Policy Context**
+#### ¨ **1.1 General**
 
-for which are set out in the Department of Transport circular "NGS Circular 3 of 2022".
+##### ¨ **1.3 Relationship** **with Other Design** **Standards and** **Guidelines**
 
-then designers should look to provide the widest facility possible between 1.5 m and 2 m rather than simply reducing the width to 1.5 m.
+Typical layout drawings are provided in the appendix to assist designers. The layouts are numbered TL101, TL102 etc. and have been cross referenced and hyperlinked throughout the manual in the relevant sections.
 
-Tactile paving shall be provided as part of all Active Travel corridors to facilitate people who are blind or vision impaired. The layout of the tactile paving should be in accordance with the UK Department of Transport Guidance on the Use of Tactile Paving Surfaces unless otherwise stated. Additional guidance on the installation of tactile paving at bus stops is given in section 4.2.12.
+This is the first update to the Cycle Design Manual, which was originally published by the National Transport Authority in 2023. The guidance has been updated based on the experience of delivering active travel infrastructure across Ireland since 2023. Valuable feedback from practitioners and users of cycle facilities has also helped inform the updated guidance. The manual has also been updated to reflect some recent changes in the Traffic Signs Manual and the associated Road Traffic Regulations. A list of key updates can be found at "www.nationaltransport.ie/publications/ cycle-design-manual".
 
-The delivery of safe cycling infrastructure to encourage more people to cycle as a regular mode of transport is strongly supported by a number of national policies and plans. Promoters and designers of cycle facilities should be aware of the contents of all relevant documents. The following is a nonexhaustive list of some of the key national policies and plans to be considered.
+### Relaxations and Departures
 
-Where a proposed scheme or part thereof does not meet the requirements of this manual, a departure or derogation from standard should be sought and approved in accordance with the requirements stated in the Department of Transport circular "NGS Circular 2 of 2022" mentioned above, prior to the relevant design element being incorporated into the works.
+*Pages 7–7*
 
 #### ¨ **1.4 Relaxations** **and Departures**
 
@@ -175,6 +165,10 @@ Where a proposed scheme or part thereof does not meet the requirements of this m
 - **»** National Physical Activity Plan;
 - **»** CycleConnects: Ireland's Cycle Network (under development by NTA); and
 - **»** National Cycle Network (under development by TII).
+
+### Updates and Revisions
+
+*Pages 7–9*
 
 #### ¨ **1.5 Updates** **and Revisions**
 
@@ -204,17 +198,35 @@ At a regional and local level, the delivery of safe cycle infrastructure and inc
 ![](assets/p009-f01.webp)
 ![](assets/p009-f02.webp)
 
+### Policy Context
+
+*Pages 7–7*
+
+![](assets/p007-f01.webp)
+
+#### ¨ **1.6 Policy Context**
+
+for which are set out in the Department of Transport circular "NGS Circular 3 of 2022".
+
+then designers should look to provide the widest facility possible between 1.5 m and 2 m rather than simply reducing the width to 1.5 m.
+
+Tactile paving shall be provided as part of all Active Travel corridors to facilitate people who are blind or vision impaired. The layout of the tactile paving should be in accordance with the UK Department of Transport Guidance on the Use of Tactile Paving Surfaces unless otherwise stated. Additional guidance on the installation of tactile paving at bus stops is given in section 4.2.12.
+
+The delivery of safe cycling infrastructure to encourage more people to cycle as a regular mode of transport is strongly supported by a number of national policies and plans. Promoters and designers of cycle facilities should be aware of the contents of all relevant documents. The following is a nonexhaustive list of some of the key national policies and plans to be considered.
+
+Where a proposed scheme or part thereof does not meet the requirements of this manual, a departure or derogation from standard should be sought and approved in accordance with the requirements stated in the Department of Transport circular "NGS Circular 2 of 2022" mentioned above, prior to the relevant design element being incorporated into the works.
+
 ## Main Requirements & Design Principles
 
 ### Main Requirements & Design Principles
 
-*Pages 9–9*
+*Pages 9–10*
 
 Main Requirements & Design Principles
 
 ### Five Main Requirements for Cycle-friendly Infrastructure
 
-*Pages 10–13*
+*Pages 10–14*
 
 ![](assets/p010-f01.webp)
 
@@ -304,7 +316,7 @@ Cycle infrastructure should help to deliver public spaces that are well designed
 
 ### Key Design Principles
 
-*Pages 14–15*
+*Pages 14–16*
 
 ![](assets/p014-f01.webp)
 
@@ -370,7 +382,7 @@ Nowadays there are a wide variety of vehicles used for cycling. Figure 2.8 shows
 
 ### Universal Design Vehicle
 
-*Pages 16–17*
+*Pages 16–18*
 
 To ensure cycle facilities are accessible to all users, it follows that cycle facilities must be designed to cater for all the different types of cycle vehicles in use.
 
@@ -382,7 +394,7 @@ The dimensions of the Universal Design Cycle are 2.8 m long and 1.2 m wide. Desi
 
 ### Types of Cycle Links
 
-*Pages 18–21*
+*Pages 18–22*
 
 ![](assets/p018-f01.webp)
 
@@ -455,7 +467,7 @@ Greenways, particularly those in rural locations, may be primarily intended for 
 
 ### Choosing Appropriate Facilities
 
-*Pages 22–23*
+*Pages 22–24*
 
 ![](assets/p022-f01.webp)
 
@@ -631,13 +643,13 @@ It should be noted that a buffer is always required adjacent to a two-way cycle 
 
 ### Planning for Cycling
 
-*Pages 27–27*
+*Pages 27–28*
 
 Planning for Cycling
 
 ### Cycle Network Planning
 
-*Pages 28–30*
+*Pages 28–31*
 
 ![](assets/p028-f01.webp)
 
@@ -787,7 +799,7 @@ In industrial and commercial developments, the high percentage of HGV traffic, r
 
 ### Designing for Cycling
 
-*Pages 33–33*
+*Pages 33–34*
 
 Designing for Cycling
 
@@ -1029,7 +1041,7 @@ On existing roads and paths, gradients will generally have to follow existing to
 
 ### Headroom
 
-*Pages 39–40*
+*Pages 39–41*
 
 General recommendations on headroom clearances are given in Table 4.12. The recommendations for headroom at grade separated structures is given in Section 4.5.8.
 
@@ -1145,7 +1157,7 @@ Graphic from page 44
 
 The separator kerb between the cycle track and adjacent traffic lane may be:
 
-### Standard Cycle Tracks (TL101)
+### Standard Cycle Tracks
 
 *Pages 45–49*
 
@@ -1206,7 +1218,7 @@ Where trapezoidal delineator strips are used, designers should ensure that gaps 
 
 turning vehicle movements, as shown in Figure 4.15.
 
-### Stepped Cycle Tracks (TL102)
+### Stepped Cycle Tracks
 
 *Pages 49–50*
 
@@ -1226,7 +1238,7 @@ Stepped Cycle Tracks are generally not suitable for two-way cycling and should b
 
 facility. Thus, the effective width of the protected cycle lane will be reduced.
 
-### Protected Cycle Lanes (TL103)
+### Protected Cycle Lanes
 
 *Pages 50–55*
 
@@ -1332,7 +1344,7 @@ Edge line markings may be used on both sides of the segregation where a widened 
 
 ![Figure 4.21: Edge line markings on protected cycle lanes.](assets/p054-f02.webp)
 
-### Two-way Cycle Tracks (TL107)
+### Two-way Cycle Tracks
 
 *Pages 55–58*
 
@@ -1387,7 +1399,7 @@ Graphic from page 57
 
 Designers should also refer to TII Publication DN-GEO-03047 Rural Cycleway Design (Offline).
 
-### Greenways and Shared Active Travel Facilities (TL106)
+### Greenways and Shared Active Travel Facilities
 
 *Pages 58–64*
 
@@ -1507,7 +1519,7 @@ Designers should be realistic about cyclists wanting to make adequate progress a
 - **»** **Hours of operation** cycle lanes should operate 24 hours a day so that the facility is available to cyclists at all times during peak traffic periods, cyclists can use cycle lanes to filter past queuing traffic (see Figure 4.33); and
 - **»** **Lane width** the carriageway needs to be sufficiently wide to accommodate the cycle lane/s and vehicle running lane/s. The recommended width of 2.0 m allows space for overtaking within the lane. The minimum width of 1.5 m enables the use of the facility by larger cycles and trailers. Widths below 1.5 m are therefore not inclusive and can encourage 'close-passing' of cyclists by motorists, who tend to drive close to the lane edge marking.
 
-### Cycle Lanes (TL104)
+### Cycle Lanes
 
 *Pages 64–66*
 
@@ -1526,7 +1538,7 @@ Mandatory cycle lanes are marked by a continuous white edge line which prohibits
 ![Figure 4.33: Mandatory cycle lanes can help cycle traffic to filter past other slow-moving traffic, Grand Canal, Dublin.](assets/p065-f02.webp)
 ![Figure 4.34: Primary and secondary cycling positions.](assets/p066-f01.webp)
 
-### Cycling in Mixed Traffic (TL105)
+### Cycling in Mixed Traffic
 
 *Pages 66–75*
 
@@ -2294,7 +2306,7 @@ If the transition introduces cyclists into a shared (pedestrian-priority) facili
 
 ### Pedestrian Crossings of Cycle Tracks
 
-*Pages 103–105*
+*Pages 103–106*
 
 At uncontrolled crossings, the footpath is dished to the cycle track level and dropped kerbs and appropriate tactile paving are provided (see Figure 4.70). Uncontrolled crossings operate in a similar way to uncontrolled crossings of road carriageways. People using the cycle track have priority to proceed and pedestrians wait for a suitable gap to cross.
 
@@ -2501,7 +2513,7 @@ A protected priority junction layout should also be considered on schemes where 
 
 As mentioned in section 4.2, two-way cycle tracks can present additional challenges and risks which need to be considered. At side road crossings, the critical issue is that motorists entering/exiting the minor road may not anticipate cyclists travelling in the unexpected direction i.e. against the flow of the directly adjacent traffic.
 
-### Cycle lanes at priority junctions (TL411)
+### Cycle lanes at priority junctions
 
 *Pages 114–114*
 
@@ -2549,7 +2561,7 @@ not be dropped/dipped across entrances or driveways as shown in Figure 4.85.
 
 ### Entrances & Driveways
 
-*Pages 115–117*
+*Pages 115–118*
 
 Where standard or stepped cycle tracks cross entrances and driveways, continuous footpaths should be used for pedestrians, the level of the cycle track should remain constant and bevelled kerbs or short ramps should be provided for vehicles to cross over the footpath and cycle track. Corner radii should not be used, rather the kerb line should continue straight across the entrance.
 
@@ -2866,7 +2878,7 @@ At signal-controlled junctions where cyclists are mixed with general traffic and
 
 ### Traffic Signal Operations and Components
 
-*Pages 133–140*
+*Pages 133–141*
 
 ![](assets/p133-f01.webp)
 ![Figure 4.105: Examples of low level cycle signals attached to full height signal pole (left) and as standalone signal arrangement (right).](assets/p133-f02.webp)
@@ -3132,13 +3144,13 @@ Table 4.29: Crossing Suitability Guide
 
 \*\*\* Refuge island recommended
 
-### Uncontrolled crossing (TL601, TL602)
+### Uncontrolled crossing
 
 *Pages 144–144*
 
 #### 4.5.3 Uncontrolled crossing (TL601, TL602)
 
-### Cycle priority crossing (TL603)
+### Cycle priority crossing
 
 *Pages 144–145*
 
@@ -3282,7 +3294,7 @@ The ramp should have a maximum gradient of 5% (1:20) and should be a minimum of 
 
 ### Grade separated crossings
 
-*Pages 151–155*
+*Pages 151–156*
 
 Providing appropriate crossing facilities can be challenging across high speed roads, railways and watercourses, and a grade separated crossing via an overbridge or underbridge (underpass/tunnel) may need to be considered.
 
@@ -3529,7 +3541,7 @@ Cycle-only stages can be provided on signalised roundabouts using a 'hold the le
 
 Cyclists can typically mix with general traffic at shared roundabouts with a throughput of up to 2,000 pcu/day and where the vehicular speeds on the approach roads is 30 km/h or less. At higher motor traffic flows and, protected space for cycling is required.
 
-### Roundabouts for cycling in mixed traffic (TL704)
+### Roundabouts for cycling in mixed traffic
 
 *Pages 162–163*
 
@@ -3550,11 +3562,11 @@ At compact roundabouts where pedestrian priority is to be provided, raised zebra
 
 ### Implementation & Maintenance
 
-*Pages 163–163*
+*Pages 163–164*
 
 Implementation & Maintenance
 
-### Construction Elements
+### Introduction
 
 *Pages 164–164*
 
@@ -3564,7 +3576,7 @@ Implementation & Maintenance
 
 ### Sub-grade (formation)
 
-*Pages 164–165*
+*Pages 164–164*
 
 The sub-grade is the existing ground or native material below a constructed pavement. The top of the subgrade is termed the formation. Sub-grade is usually present within the carriageway already and should be designed to provide stable conditions on which the track can be formed.
 
@@ -3575,6 +3587,10 @@ Cyclists are more directly affected by hazardous surfaces so routine and winter 
 Off-carriageway this can be created by compacting the natural ground. Where the ground is contaminated or unstable, a capping material may be required. The stability can be increased by using geotextiles such as felt, polypropylenes or plastic grid systems.
 
 Cyclists and pedestrians do not create a high loading requirement, but where vehicles and machinery will be used for construction and maintenance, the sub grade must be able to support these. All vegetation must be removed with the topsoil. Voids and subsidence can be caused by decomposing matter. In places of ecological or archaeological significance 'no-dig' construction may be required (Figure 5.2).
+
+### Construction Elements
+
+*Pages 164–165*
 
 ![](assets/p164-f02.webp)
 
@@ -3707,7 +3723,7 @@ On adjacent cycle tracks, cross-fall away from the main carriageway is more comf
 
 ### Sustainable Urban Drainage Systems
 
-*Pages 169–170*
+*Pages 169–171*
 
 The provision of footpaths and cycle facilities can generate as much run-off as a standard carriageway. This must be taken into account in the design of the overall drainage network. Rather than increasing the capacity of the existing drainage network, designers should consider how Nature Based Solutions could accommodate the additional runoff. The Department of Housing, Local Government and Heritage have published an interim guidance note "Nature-based Solutions to the Management of Rainwater and Surface Water Runoff in Urban Areas" which should be referenced. Designers should also seek out individual Local Authorities Sustainable Drainage Systems (SUDs) Guides as requirements may differ between administrative areas.
 
@@ -3811,7 +3827,7 @@ Local Authorities should consider joint inspections with cyclists who are famili
 
 ### Inspections
 
-*Pages 173–173*
+*Pages 173–174*
 
 Faults and defects can also be detected by road users, especially cyclists and bus drivers, in advance of a scheduled inspection. A reporting mechanism should be put in place in each Local Authority to enable cyclists to report defects as soon as they arise. All defects (location, when reported, when it will be fixed) should be logged centrally. Ideally logging systems should be geo-referenced (map based) to help users accurately locate the defect when making a report. The results of all examinations and reports should be logged and prioritised as appropriate.
 
@@ -3907,7 +3923,7 @@ On the Portmarnock to Baldoyle Greenway, Fingal County Council used low level di
 
 ### Design Guidelines
 
-*Pages 176–176*
+*Pages 176–177*
 
 Public lighting should always be considered as part of the Road Design and Road Safety Audit processes. The design, installation and maintenance of public lighting measures should be carried outin accordance with the Codes of Practice and guidelines listed below. Any proposed deviations should be subject to consultation with, and agreement by, the relevant Local Authority Public Lighting Department.
 
@@ -4079,13 +4095,13 @@ The use of icons as an alternative to text is recommended as this facilitates un
 
 ### Cycle Parking
 
-*Pages 183–183*
+*Pages 183–184*
 
 Cycle Parking
 
-## Design Principles
+## Introduction
 
-### Design Principles
+### Introduction
 
 *Pages 184–184*
 
@@ -4107,6 +4123,12 @@ The availability of cycle parking facilities at either end of a trip will heavil
 
 Cycle parking is integral to the cycle network and can be introduced relatively quickly. Cycle parking is also important for integration with public transport for multi-modal journeys. As with other cycle infrastructure, cycle parking and access to it should be safe, direct, comfortable, coherent, and attractive. A proportion of cycle parking should be accessible to all with some provision for larger cycles as well as standard bicycles.
 
+## Design Principles
+
+### Design Principles
+
+*Pages 184–185*
+
 ![](assets/p184-f02.webp)
 
 #### ¨ **6.2 Design Principles**
@@ -4125,12 +4147,6 @@ For long stay parking, either overnight or where bikes are regularly parked for 
 
 Residential parking is mainly occupied overnight and therefore restricted access (locked compounds, individual lockers) is usually the primary theft deterrent. This is also the case for some town and
 
-## Universal Access
-
-### Universal Access
-
-*Pages 185–185*
-
 should be easy to operate when the cyclist is holding a bicycle with one hand. Space is required in front and alongside parking stands to enable cycles to be steered into the cycle parking and then securely locked in place.
 
 city centre railway stations where cycles are used by commuters for onward travel from the station and then left overnight on the return trip.
@@ -4138,6 +4154,12 @@ city centre railway stations where cycles are used by commuters for onward trave
 There is a limit to how far people will be prepared, or able, to walk to their final destination, so even in longer stay locations the secure parking should still be close to the main entrances and local cycle route network.
 
 The cycle parking should not inconvenience others. A tapping rail (Figure 6.2) across the bottom half of the stand (end stand in a row of stands), retro-reflective material and colour contrast will help blind and partially sighted users to detect stands that are in areas that people walk through. The rail may also be helpful for securing larger cycles to the end racks.
+
+## Universal Access
+
+### Universal Access
+
+*Pages 185–186*
 
 ![](assets/p185-f01.webp)
 
@@ -4150,13 +4172,14 @@ A proportion of the cycle parking (typically 1 space per 20 spaces or 5%) should
 
 All public cycle parking equipment should be easy to use, without the need to lift cycles other than to guide the wheels into parking equipment. Doors and locking mechanisms within secure compounds
 
+![Figure 6.3: Parklet created in public car park to accommodate cycle parking.](assets/p186-f01.webp)
+
 ## Locating On-Street Short Stay Parking
 
 ### Locating On-Street Short Stay Parking
 
-*Pages 186–186*
+*Pages 186–187*
 
-![Figure 6.3: Parklet created in public car park to accommodate cycle parking.](assets/p186-f01.webp)
 ![](assets/p186-f02.webp)
 
 #### ¨ **6.4 Locating On-Street** **Short Stay Parking**
@@ -4175,13 +4198,13 @@ Cycle parking stands may be placed on the carriageway, or on buildouts between p
 
 The cycle parking may also be integrated into the design of Parklets (see Figure 6.3) such as those introduced to provide outdoor seating as part of Covid measures.
 
+![Figure 6.4: Cycle parking in the carriageway, Meath Street, Dublin.](assets/p187-f01.webp)
+
 ## Types of Equipment and Layout
 
 ### Types of Equipment and Layout
 
 *Pages 187–189*
-
-![Figure 6.4: Cycle parking in the carriageway, Meath Street, Dublin.](assets/p187-f01.webp)
 
 #### ¨ **6.5 Types of Equipment** **and Layout**
 
@@ -4292,7 +4315,7 @@ Streets with terraced housing or houses in multiple occupation in older high-den
 
 ### Summary of Parking Layout Dimensions
 
-*Pages 192–193*
+*Pages 192–194*
 
 The critical dimensions for the layout of cycle parking are as follows (see Figure 6.11 also for illustration):
 
@@ -4310,11 +4333,11 @@ The critical dimensions for the layout of cycle parking are as follows (see Figu
 
 Graphic from page 193
 
-## Cycle Hubs
+## Additional Security Considerations
 
-### Cycle Hubs
+### Additional Security Considerations
 
-*Pages 194–195*
+*Pages 194–194*
 
 ![](assets/p194-f01.webp)
 
@@ -4335,6 +4358,12 @@ The design and installation of the bicycle parking equipment should not feature 
 On-street and outdoor cycle parking should be illuminated to the same standard as the surrounding highway. This may require additional lighting to remove any shadows cast by the cycle shelter itself. Where the cycle parking is inside a building the use of light coloured walls and floor can help to enhance the effectiveness of the lighting.
 
 ##### **CCTV**
+
+## Cycle Hubs
+
+### Cycle Hubs
+
+*Pages 194–196*
 
 CCTV monitoring can help to deter thieves and recordings may help with recovery of stolen bicycles and prosecution. It is unlikely to stop theft unless it is being actively monitored and security staff can immediately intervene.
 
@@ -4377,9 +4406,9 @@ Cycle hubs are common in other countries at railway stations but may also be pro
 
 Cycle parking has potential to fulfil a role as an intermodal option at rural and suburban bus stops where, in less densely settled locations, the bus routes may be further from people's homes or places of work. High-quality interurban bus routes, or limited stop express routes, may draw users from a further catchment than the traditional 5 or 10-minute walking distance hinterland normally assumed for bus services.
 
-## Quantity
+## Changing Rooms, Showers and Storage Lockers
 
-### Quantity
+### Changing Rooms, Showers and Storage Lockers
 
 *Pages 196–196*
 
@@ -4399,6 +4428,12 @@ Counts should be undertaken in good weather at a range of times during the day. 
 
 These facilities may be provided at a workplace or form part of the services at a dedicated cycle parking hub.
 
+## Larger cycles and E-bike parking
+
+### Larger cycles and E-bike parking
+
+*Pages 196–196*
+
 ![](assets/p196-f02.webp)
 
 #### ¨ **6.9 Larger cycles and E-bike** **parking**
@@ -4415,23 +4450,29 @@ E-bikes and adapted cycles are significantly more expensive than most bicycles a
 
 Cycle parking facilities may include provision of electrical points for charging the cycles. The typical range for a fully charged bicycle is 60 – 80 km so for most journeys the cycle does not need charging and provision for charging is a low priority. Operators should also consider potential fire risks and mitigation if charging facilities are provided.
 
+## Quantity
+
+### Quantity
+
+*Pages 196–197*
+
 ![](assets/p196-f03.webp)
 
 #### ¨ **6.10 Quantity**
 
 Regular counts of parked cycles at on-street locations and at public facilities such as stations will give an indication of any excess
 
-## Temporary Cycle Parking
-
-### Temporary Cycle Parking
-
-*Pages 197–200*
-
 warn that if the bicycle is not removed within 14 days it will be removed as abandoned.
 
 **»** Introducing temporary cycle parking stands as a trial measure and monitoring use.
 
 If there is anything about the bicycle that identifies the owner, an attempt to contact the owner should be made, and advise them that their bicycle is to be removed as abandoned.
+
+## Managing Abandoned Cycles
+
+### Managing Abandoned Cycles
+
+*Pages 197–197*
 
 ![](assets/p197-f01.webp)
 
@@ -4440,6 +4481,12 @@ If there is anything about the bicycle that identifies the owner, an attempt to 
 Bicycle that are removed should be stored for a short period, after which it will be recycled as scrap metal or donated to a bicycle recycling scheme.
 
 Cycles that have been vandalised, subject to attempted theft or simply abandoned may be left locked to cycle parking or other street furniture for many months. This reduces the available capacity and can give the impression that a location is unsafe.
+
+## Temporary Cycle Parking
+
+### Temporary Cycle Parking
+
+*Pages 197–200*
 
 A bicycle may be identified as abandoned if it meets one or more of the following criteria:
 
