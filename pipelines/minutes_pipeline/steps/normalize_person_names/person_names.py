@@ -213,6 +213,19 @@ def build_id_lookup(entries) -> dict:
             if slot in ids and ids[slot] != cid:
                 raise ValueError(f"conflicting councillor_id values for {slot}")
             ids[slot] = cid
+    # Second pass: a normalised record carries the entry's display, whose own
+    # key can differ from the entry key (display_change). Alias it so a second
+    # backfill pass keeps the ID. Never claims a key that any entry owns as
+    # its key or a merged_from key, with or without an ID.
+    owned = {(e["public_body_slug"], k)
+             for e in entries for k in [e["key"], *e.get("merged_from", [])]}
+    for entry in entries:
+        cid = entry.get("councillor_id")
+        if cid is None:
+            continue
+        slot = (entry["public_body_slug"], person_key(entry["display"]))
+        if slot[1] and slot not in owned:
+            ids.setdefault(slot, cid)
     return ids
 
 

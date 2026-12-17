@@ -478,3 +478,60 @@ def test_build_id_lookup_maps_merged_keys_and_validates_prefix():
                 "count": 1, "councillor_id": "x/other-kelly"}
     with pytest.raises(ValueError):
         build_id_lookup([e, conflict])
+
+
+def _backfill_registry():
+    return [
+        # display_change: the display's own key is not the entry key.
+        {"public_body_slug": "x", "key": "brady", "display": "Philip Brady",
+         "merged_from": [], "councillor_id": "x/philip-brady"},
+        # merge: initial key folded into the full name.
+        {"public_body_slug": "x", "key": "clifford kelly",
+         "display": "Clifford Kelly", "merged_from": ["c kelly"],
+         "councillor_id": "x/clifford-kelly"},
+    ]
+
+
+def _backfill_records():
+    base = {"public_body_id": 1, "public_body_slug": "x",
+            "meeting_date": "2026-05-01"}
+    return [
+        {**base, "proposer": "Brady", "seconder": "C. Kelly"},
+        {**base, "proposer": "Clifford Kelly", "seconder": "Philip Brady"},
+    ]
+
+
+def test_backfill_twice_is_idempotent_and_keeps_councillor_ids():
+    entries = _backfill_registry()
+    lookup, ids = build_lookup(entries), build_id_lookup(entries)
+    merged = {("x", "c kelly")}
+    once, _ = normalize_records(_backfill_records(), lookup, merged_keys=merged,
+                                id_lookup=ids)
+    twice, _ = normalize_records(once, lookup, merged_keys=merged, id_lookup=ids)
+    assert twice == once
+    assert once[0]["proposer_councillor_id"] == "x/philip-brady"
+    assert once[1]["seconder_councillor_id"] == "x/philip-brady"
+    assert twice[1]["seconder_councillor_id"] == "x/philip-brady"
+
+
+def test_display_alias_never_claims_a_key_owned_by_an_entry_without_id():
+    entries = _backfill_registry() + [
+        # A different person whose own key equals Brady's display key, with
+        # no councillor_id (e.g. outside the current term).
+        {"public_body_slug": "x", "key": "philip brady",
+         "display": "Philip Brady", "merged_from": [], "councillor_id": None},
+    ]
+    ids = build_id_lookup(entries)
+    assert ("x", "philip brady") not in ids
+    assert ids[("x", "brady")] == "x/philip-brady"
+
+
+def test_backfill_over_records_already_carrying_ids_keeps_them():
+    entries = _backfill_registry()
+    lookup, ids = build_lookup(entries), build_id_lookup(entries)
+    recs = [{"public_body_id": 1, "public_body_slug": "x",
+             "meeting_date": "2026-05-01", "proposer": "Philip Brady",
+             "proposer_councillor_id": "x/philip-brady", "seconder": None,
+             "seconder_councillor_id": None}]
+    out, _ = normalize_records(recs, lookup, id_lookup=ids)
+    assert out[0]["proposer_councillor_id"] == "x/philip-brady"
