@@ -1,5 +1,6 @@
-# Missingness and coverage states. DRAFT definitions: they need the user's review
-# (task 2.2) before `review:` below can be filled in and the scheme published.
+review:
+  reviewed_by: "PublicInformation.ie maintainer"
+  reviewed_on: "2026-12-17"
 scheme:
   id: missingness
   title: "Missingness and coverage states"
@@ -11,7 +12,7 @@ scheme:
   steward: "PublicInformation.ie"
   version: "1.0.0"
   issued: "2026-12-17"
-  status: draft
+  status: active
   changelog:
     - version: "1.0.0"
       date: "2026-12-17"

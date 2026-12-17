@@ -1,5 +1,7 @@
-# DRAFT definitions of the sixteen canonical FOI requester types; needs the user's review (task 3.4).
 # Membership and aliases come from src/lib/requester_type_map.py; only the meaning is written here.
+review:
+  reviewed_by: "PublicInformation.ie maintainer"
+  reviewed_on: "2026-12-17"
 scheme:
   id: foi-requester-type
   title: "FOI requester type"
@@ -12,7 +14,7 @@ scheme:
   steward: "PublicInformation.ie"
   version: "1.0.0"
   issued: "2026-12-17"
-  status: draft
+  status: active
   changelog:
     - version: "1.0.0"
       date: "2026-12-17"

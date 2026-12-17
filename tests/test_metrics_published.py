@@ -123,7 +123,6 @@ def test_metric_without_caveat_is_rejected(tmp_path, ctx):
         formula_case(tmp_path, ctx, edit)
 
 
-@pytest.mark.xfail(strict=True, reason="awaiting the user's review of the metric list (task 5.4); remove this marker once reviewed")
 def test_metrics_are_reviewed():
     for src in md.load_sources(REPO):
         assert (src.get("review") or {}).get("reviewed_by")

@@ -12,7 +12,7 @@
     dct:creator "PublicInformation.ie" ;
     dct:issued "2026-12-17"^^xsd:date ;
     owl:versionInfo "1.0.0" ;
-    pi:status "draft" ;
+    pi:status "active" ;
     skos:hasTopConcept <https://data.publicinformation.ie/ns/missingness#not_recorded>, <https://data.publicinformation.ie/ns/missingness#not_assessed>, <https://data.publicinformation.ie/ns/missingness#not_stated>, <https://data.publicinformation.ie/ns/missingness#unknown>, <https://data.publicinformation.ie/ns/missingness#unmatched>, <https://data.publicinformation.ie/ns/missingness#withheld>, <https://data.publicinformation.ie/ns/missingness#held>, <https://data.publicinformation.ie/ns/missingness#failed>, <https://data.publicinformation.ie/ns/missingness#not_applicable> .
 
 <https://data.publicinformation.ie/ns/missingness#not_recorded>

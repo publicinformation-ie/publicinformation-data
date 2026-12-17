@@ -1,4 +1,6 @@
-# Metric definitions for council motions. DRAFT: needs the user's review (task 5.4).
+review:
+  reviewed_by: "PublicInformation.ie maintainer"
+  reviewed_on: "2026-12-17"
 dataset: motions
 metrics:
   - id: motions.count

@@ -1,6 +1,8 @@
-# Metric definitions for active-travel allocations. DRAFT: needs the user's review (task 5.4).
 # Formulas are declarative (see src/lib/metric_eval.py); worked-example values are computed by
 # scripts/build_semantics.py, never typed here.
+review:
+  reviewed_by: "PublicInformation.ie maintainer"
+  reviewed_on: "2026-12-17"
 dataset: active-travel-allocations
 metrics:
   - id: active-travel.total-allocation-eur

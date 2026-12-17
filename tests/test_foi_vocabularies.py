@@ -115,8 +115,6 @@ def test_overlapping_requester_scope_notes(schemes):
     assert "Member of the Public" in i.scope_note
 
 
-@pytest.mark.xfail(strict=True, reason="awaiting the user's review of the FOI definitions (task 3.4); "
-                   "remove once review.reviewed_by/reviewed_on are recorded in all three FOI sources")
 def test_foi_schemes_are_reviewed():
     for sid in ("foi-decision-status", "foi-requester-type", "foi-known-issue"):
         vp.load_scheme(REPO / f"reference/semantics/schemes/{sid}.yml", hidden_labels=fvs.hidden_labels(sid))

@@ -278,7 +278,7 @@ Scheme `cofog-1999-x-transport`, [https://data.publicinformation.ie/ns/cofog-199
 
 ### FOI decision status
 
-Scheme `foi-decision-status`, [https://data.publicinformation.ie/ns/foi-decision-status](https://data.publicinformation.ie/ns/foi-decision-status), status draft.
+Scheme `foi-decision-status`, [https://data.publicinformation.ie/ns/foi-decision-status](https://data.publicinformation.ie/ns/foi-decision-status), status active.
 
 The nine canonical outcomes the pipeline assigns to the `decision_status` field of FOI disclosure logs. Each describes a category as public bodies report it, after the pipeline maps their wording to a canonical value; it is not a harmonised legal scale, and bodies differ in what they log under each outcome.
 
@@ -294,7 +294,7 @@ The nine canonical outcomes the pipeline assigns to the `decision_status` field 
 
 ### FOI known-issue type
 
-Scheme `foi-known-issue`, [https://data.publicinformation.ie/ns/foi-known-issue](https://data.publicinformation.ie/ns/foi-known-issue), status draft.
+Scheme `foi-known-issue`, [https://data.publicinformation.ie/ns/foi-known-issue](https://data.publicinformation.ie/ns/foi-known-issue), status active.
 
 The `issue_type` values in the `known_issues` entries of published FOI disclosure rows. Each entry is an extraction-confidence signal recorded where the pipeline could not map a cell to a canonical value or date; an empty list means none were flagged, not that the row is verified. The published schema declares `known_issues` as strings while the per-body files hold {field, issue_type, raw_value} objects; that mismatch is documented in the bindings and is not fixed here.
 
@@ -305,7 +305,7 @@ The `issue_type` values in the `known_issues` entries of published FOI disclosur
 
 ### FOI requester type
 
-Scheme `foi-requester-type`, [https://data.publicinformation.ie/ns/foi-requester-type](https://data.publicinformation.ie/ns/foi-requester-type), status draft.
+Scheme `foi-requester-type`, [https://data.publicinformation.ie/ns/foi-requester-type](https://data.publicinformation.ie/ns/foi-requester-type), status active.
 
 The sixteen canonical requester categories the pipeline assigns to the `requester_type` field of FOI disclosure logs. They are the categories public bodies use, not a harmonised scale: several overlap (Journalist and Media; Individual, Member of the Public and Public; Personal and Non-Personal), are not merged, and must not be summed as if they were distinct groups.
 
@@ -335,7 +335,7 @@ Scheme `foi-scope`, [https://data.publicinformation.ie/ns/foi](https://data.publ
 
 ### Missingness and coverage states
 
-Scheme `missingness`, [https://data.publicinformation.ie/ns/missingness](https://data.publicinformation.ie/ns/missingness), status draft.
+Scheme `missingness`, [https://data.publicinformation.ie/ns/missingness](https://data.publicinformation.ie/ns/missingness), status active.
 
 The ways a published value or row can be absent from a PublicInformation.ie dataset. Each state says whether the absence was verified at the source or whether the project could not determine the value. A value in any of these states is not a zero, a "no" or a negative outcome.
 

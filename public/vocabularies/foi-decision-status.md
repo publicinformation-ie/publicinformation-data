@@ -4,7 +4,7 @@ This vocabulary holds 9 terms. It is generated from `reference/semantics/schemes
 
 The nine canonical outcomes the pipeline assigns to the `decision_status` field of FOI disclosure logs. Each describes a category as public bodies report it, after the pipeline maps their wording to a canonical value; it is not a harmonised legal scale, and bodies differ in what they log under each outcome.
 
-- Version: 1.0.0 (draft); steward: PublicInformation.ie
+- Version: 1.0.0 (active); steward: PublicInformation.ie
 - Namespace: `https://data.publicinformation.ie/ns/foi-decision-status#`
 - JSON: [foi-decision-status.json](foi-decision-status.json)
 - CSV: [foi-decision-status.csv](foi-decision-status.csv) (CSVW metadata: [foi-decision-status.csv-metadata.json](foi-decision-status.csv-metadata.json))

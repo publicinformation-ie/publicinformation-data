@@ -45,7 +45,5 @@ def test_published_files_match_source():
     assert (REPO / "public/catalog/dataset-missingness.ttl").exists()
 
 
-@pytest.mark.xfail(strict=True, reason="awaiting the user's review of the missingness definitions (task 2.2); "
-                   "remove this marker once review.reviewed_by/reviewed_on are recorded")
 def test_scheme_is_reviewed():
     vp.load_scheme(REPO / "reference/semantics/schemes/missingness.yml", require_review=True)

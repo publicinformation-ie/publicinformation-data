@@ -4,7 +4,7 @@ This vocabulary holds 16 terms. It is generated from `reference/semantics/scheme
 
 The sixteen canonical requester categories the pipeline assigns to the `requester_type` field of FOI disclosure logs. They are the categories public bodies use, not a harmonised scale: several overlap (Journalist and Media; Individual, Member of the Public and Public; Personal and Non-Personal), are not merged, and must not be summed as if they were distinct groups.
 
-- Version: 1.0.0 (draft); steward: PublicInformation.ie
+- Version: 1.0.0 (active); steward: PublicInformation.ie
 - Namespace: `https://data.publicinformation.ie/ns/foi-requester-type#`
 - JSON: [foi-requester-type.json](foi-requester-type.json)
 - CSV: [foi-requester-type.csv](foi-requester-type.csv) (CSVW metadata: [foi-requester-type.csv-metadata.json](foi-requester-type.csv-metadata.json))

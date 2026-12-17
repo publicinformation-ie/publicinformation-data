@@ -12,7 +12,7 @@
     dct:creator "PublicInformation.ie" ;
     dct:issued "2026-12-17"^^xsd:date ;
     owl:versionInfo "1.0.0" ;
-    pi:status "draft" ;
+    pi:status "active" ;
     skos:hasTopConcept <https://data.publicinformation.ie/ns/foi-decision-status#granted>, <https://data.publicinformation.ie/ns/foi-decision-status#refused>, <https://data.publicinformation.ie/ns/foi-decision-status#part-granted>, <https://data.publicinformation.ie/ns/foi-decision-status#withdrawn>, <https://data.publicinformation.ie/ns/foi-decision-status#handled-outside-of-foi>, <https://data.publicinformation.ie/ns/foi-decision-status#transferred>, <https://data.publicinformation.ie/ns/foi-decision-status#deemed-refused>, <https://data.publicinformation.ie/ns/foi-decision-status#personal>, <https://data.publicinformation.ie/ns/foi-decision-status#unknown> .
 
 <https://data.publicinformation.ie/ns/foi-decision-status#granted>

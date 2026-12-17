@@ -12,7 +12,7 @@
     dct:creator "PublicInformation.ie" ;
     dct:issued "2026-12-17"^^xsd:date ;
     owl:versionInfo "1.0.0" ;
-    pi:status "draft" ;
+    pi:status "active" ;
     skos:hasTopConcept <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedRequesterType>, <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedDecisionStatus>, <https://data.publicinformation.ie/ns/foi-known-issue#UnparseableDate>, <https://data.publicinformation.ie/ns/foi-known-issue#TextInDateColumn> .
 
 <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedRequesterType>
