@@ -166,7 +166,7 @@ def test_index_json_matches_contract_shape_and_lists_one_document(
     _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
 
     index = json.loads((public_root / "index.json").read_text())
-    assert index["version"] == CONTRACT_VERSION == "3.3.0"
+    assert index["version"] == CONTRACT_VERSION == "3.4.0"
     assert "generated_at" in index
     assert [d["doc_slug"] for d in index["documents"]] == [DOC]
     assert index["failed"] == []

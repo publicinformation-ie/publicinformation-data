@@ -110,7 +110,7 @@
 
 ## 11. Contract
 
-- [ ] 11.1 Update `document-bundle-contract.md` for the minor version 3.4.0:
+- [x] 11.1 Update `document-bundle-contract.md` for the minor version 3.4.0:
   - §4 `data-page` on `tr`.
   - `full.md` inline `<sup>`/`<sub>`.
   - Text-alternative tables, status-as-text cells/inline text, infographic subset captions.
