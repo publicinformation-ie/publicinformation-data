@@ -79,10 +79,10 @@ def _signal(a_rows: list, b_rows: list) -> str | None:
         return None
     if _row_key(b_rows[0]) == _row_key(a_rows[0]) and _row_key(a_rows[0]).strip("|"):
         return "repeated_header"
-    if all(t.lower() == "th" for t, _a, _i in _cells(b_rows[0])):
-        return None     # a new table's own header, not a continuation row
+    # An all-`th` row is a new table's own header, not a continuation row.
+    all_th = all(t.lower() == "th" for t, _a, _i in _cells(b_rows[0]))
     first = _first_cell(b_rows[0])
-    if not first and any(_text(i) for _t, _a, i in _cells(b_rows[0])[1:]):
+    if not all_th and not first and any(_text(i) for _t, _a, i in _cells(b_rows[0])[1:]):
         return "continuation"
     pa, pb = _keyed_prefix(a_rows[1:]), _keyed_prefix(b_rows)
     if pa and pa == pb:
