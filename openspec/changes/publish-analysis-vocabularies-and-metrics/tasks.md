@@ -52,7 +52,7 @@
 
 ## 8. Root agent index
 
-- [ ] 8.1 Generate `public/llms.txt` from `status.json`, the catalogue, schemas, READMEs, registry, glossary, bindings and metrics, with the four analysis rules in the summary (design D8). Verify with `tests/test_llms_index.py`: every dataset in `status.json` is listed, every data-host or relative link maps to a file in `public/`, the four rules are present, and a removed fixture file fails the check.
+- [x] 8.1 Generate `public/llms.txt` from `status.json`, the catalogue, schemas, READMEs, registry, glossary, bindings and metrics, with the four analysis rules in the summary (design D8). Verify with `tests/test_llms_index.py`: every dataset in `status.json` is listed, every data-host or relative link maps to a file in `public/`, the four rules are present, and a removed fixture file fails the check.
 
 ## 9. README count accuracy
 

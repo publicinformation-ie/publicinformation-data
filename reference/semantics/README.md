@@ -9,6 +9,7 @@ This folder holds the reviewed sources for the semantics layer. The generator `s
 | `bindings.yml` | `public/semantics/bindings.json` |
 | `metrics/<dataset>.yml` | `public/semantics/metrics.json` |
 | all of the above | `public/vocabularies/registry.json`, `public/vocabularies/glossary.md` |
+| all of the above, and `public/status.json` | `public/llms.txt`, the index for LLM agents (the four analysis rules are fixed text in `src/lib/llms_index.py`) |
 
 ## Rules
 
