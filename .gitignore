@@ -61,6 +61,7 @@ pipelines/document_pipeline/steps/*/assets/
 pipelines/document_pipeline/steps/*/sections/
 pipelines/document_pipeline/steps/*/bundles/
 pipelines/document_pipeline/steps/*/contact-sheets/
+pipelines/document_pipeline/steps/build_action_files/*/
 pipelines/minutes_pipeline/steps/*/pdf_cache/
 
 # CSO website-resolution caches and experiment results (local, regenerable, paid-for — never commit)
