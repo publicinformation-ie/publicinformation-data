@@ -51,7 +51,7 @@ Each public body record contains:
 | `is_financial` | Boolean | Whether classified as a financial institution by the CSO | No |
 | `aegis` | String | Which government entity the body operates under the aegis of | No |
 | `legal_entity_type` | String | CSO legal entity type classification | No |
-| `website_url` | Object | `{url, status, verified?}` — crawl-status detail for the website URL | No — present only for the 229 crawled bodies |
+| `website_url` | Object | `{url, status, verified?}` — crawl-status detail for the website URL | No — present only for the 278 crawled bodies |
 | `foi_page` | Object | `{url, status, verified?}` — crawl-status detail for the FOI information page | No — present only for crawled bodies |
 | `foi_email` | Object | `{email, status, verified?}` — crawl-status detail for the FOI contact email | No — present only for crawled bodies |
 | `disclosures_page` | Object | `{url, status, verified?}` — crawl-status detail for the disclosure log page | No — present only for crawled bodies |
@@ -114,8 +114,8 @@ See [docs/body-hierarchy.md](https://github.com/publicinformation-ie/publicinfor
 ## Provenance
 
 1. **Immediate source:** [gov.ie Departments listing](https://www.gov.ie/en/departments/), scraped by the `find_public_bodies` pipeline step.
-2. **FOI-subject determination:** a curated 229-body allowlist (`find_public_bodies_subject_to_foi`), not a crawler heuristic.
-3. **Contact emails and crawl-status objects:** crawled from each body's published FOI page where that crawl succeeded (229 of 883 bodies were crawled; not all crawls succeed — `disclosure_files`/`foi_requests`/etc. are present only for these 229 bodies).
+2. **FOI-subject determination:** a curated 278-body allowlist (`find_public_bodies_subject_to_foi`), not a crawler heuristic.
+3. **Contact emails and crawl-status objects:** crawled from each body's published FOI page where that crawl succeeded (278 of 883 bodies were crawled; not all crawls succeed — `disclosure_files`/`foi_requests`/etc. are present only for these 278 bodies).
 4. **Sector, NACE classification, and parent/department relationships:** joined from Ireland's [CSO.ie Register of Public Sector Bodies](https://www.cso.ie/) via the `cso_pipeline`'s `resolve_website_urls` step, matched 1:1 by `public_body_id` against all 883 bodies (no orphans).
 
 ## Usage
@@ -202,7 +202,7 @@ curl -L https://data.publicinformation.ie/latest/public-bodies/public-bodies.csv
 - `foi_scope` is currently binary (`FullScope`/`NoScope`); finer-grained scopes (partial applicability, commercial/security exclusions) require a data source that doesn't exist yet.
 - One known upstream data quality issue: a corrupted FOI email address for one body, tracked separately as a `get_foi_emails` pipeline bug.
 - `parent_id`/`government_department_id` are omitted (not published as broken URIs) for any body whose CSO-sourced reference id has no matching `public_body_id` in this dataset. As of this release, 0 such cases were found across all 883 bodies (see the transform script's own run-time warning output for future regenerations, printed by `scripts/transform_public_bodies.py`'s `main()`).
-- Crawl-status objects (`website_url`, `foi_page`, `foi_email`, `disclosures_page`, `disclosure_files`, `foi_requests`) are present only for the 229 of 883 bodies that have been crawled at least once — the remaining 654 bodies have none of these six keys at all, not empty/default versions of them.
+- Crawl-status objects (`website_url`, `foi_page`, `foi_email`, `disclosures_page`, `disclosure_files`, `foi_requests`) are present only for the 278 of 883 bodies that have been crawled at least once — the remaining 605 bodies have none of these six keys at all, not empty/default versions of them.
 
 ## Conformance
 
