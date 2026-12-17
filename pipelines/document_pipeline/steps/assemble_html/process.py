@@ -53,6 +53,7 @@ from steps.assemble_html.image_coverage import image_loss_pages
 from steps.assemble_html.recall import (
     margin_furniture_boxes, normalise_words, page_recall, published_text_by_page,
     reference_text)
+from steps.assemble_html.repair import RepairContext
 from steps.assemble_html.sanitise import render_section
 
 STEP_NAME = "assemble_html"
@@ -76,7 +77,16 @@ _CLEANUP_KINDS = {
     "inline_merge": ("InlineMarkupMerged", "inline_merges"),
     "empty_table_row": ("EmptyArtefactRemoved", "empty_table_rows"),
     "cell_span_trimmed": ("CellSpanTrimmed", "cell_spans_trimmed"),
+    "footnote_marker_restored": ("FootnoteMarkerRestored", "footnote_markers_restored"),
+    "footnote_marker_skipped": ("FootnoteMarkerSkipped", "footnote_markers_skipped"),
+    "hyphen_restored": ("HyphenRestored", "hyphens_restored"),
+    "continuation_row_merged": ("ContinuationRowMerged", "continuation_rows_merged"),
+    "key_id_normalised": ("ActionIdNormalised", "key_ids_normalised"),
+    "prose_id_normalised": ("ActionIdNormalised", "prose_ids_normalised"),
 }
+_NEW_COUNTERS = ("inline_merges", "empty_table_rows", "cell_spans_trimmed",
+                 "footnote_markers_restored", "footnote_markers_skipped", "hyphens_restored",
+                 "continuation_rows_merged", "key_ids_normalised", "prose_ids_normalised")
 # artefact context value per empty kind (EmptyArtefactRemoved errors)
 _EMPTY_ARTEFACT = {"empty_paragraph": "paragraph", "empty_table": "table",
                    "empty_list_item": "list_item", "empty_list": "list",
@@ -164,7 +174,7 @@ def unpublishable_record(slug: str, errors: list, **extra) -> dict:
                              "empty_list_items": 0, "empty_lists": 0,
                              "empty_figures": 0,
                              "escaped_markup_repairs": 0, "captions_bound": 0,
-                      "inline_merges": 0, "empty_table_rows": 0, "cell_spans_trimmed": 0},
+                      **{k: 0 for k in _NEW_COUNTERS}},
             "recall": {}, "ocr_pages": [],
             "upstream_failed": any(e["error_type"] in UPSTREAM_FAILURES for e in errors),
             "publishable": False, "blocking_errors": blocking}
@@ -281,7 +291,14 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
     cleanup_counts = {"empty_paragraphs": 0, "empty_tables": 0,
                       "empty_list_items": 0, "empty_lists": 0, "empty_figures": 0,
                       "escaped_markup_repairs": 0, "captions_bound": 0,
-                      "inline_merges": 0, "empty_table_rows": 0, "cell_spans_trimmed": 0}
+                      **{k: 0 for k in _NEW_COUNTERS}}
+    page_text: dict = {}
+    for sblocks in cut.sections.values():
+        for b in sblocks:
+            if not b.get("furniture"):
+                page_text[int(b["page"])] = page_text.get(int(b["page"]), "") + " " + html_text(
+                    b.get("html", ""))
+    repair_ctx = RepairContext(text_pages, page_text, config.get("repairs"))
     for key, sblocks in cut.sections.items():
         chapter, section = key.split("/", 1)
         heading = cut.heading_blocks.get(key)
@@ -297,17 +314,23 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                     "caption_bound": "table caption",
                     "inline_merge": "split or empty inline element",
                     "empty_table_row": "empty table row",
-                    "cell_span_trimmed": "cell overhanging the table edge"}[kind]
+                    "cell_span_trimmed": "cell overhanging the table edge",
+                    "footnote_marker_restored": "footnote marker wrapped in superscript",
+                    "footnote_marker_skipped": "ambiguous footnote marker left unchanged",
+                    "hyphen_restored": "hyphen restored at a line break",
+                    "continuation_row_merged": "wrapped table row merged into its action row",
+                    "key_id_normalised": "action ID in a key cell without internal spaces",
+                    "prose_id_normalised": "action ID in prose without internal spaces"}[kind]
             errors.append(_error(
                 error_type,
                 f"{count} x {what} on page {page} in section {_key}. Informational: "
                 + ("removed before publishing." if kind.startswith("empty_")
-                   else "repaired while publishing." if kind in (
-                       "escaped_markup_repair", "inline_merge", "cell_span_trimmed")
+                   else "repaired while publishing." if kind not in ("caption_bound",)
                    else "bound to its table while publishing."),
                 {**ctx, "section": _key, "page": page, "count": count, **extra}))
 
-        html = render_section(sblocks, asset_src=asset_src, on_cleanup=on_cleanup)
+        html = render_section(sblocks, asset_src=asset_src, on_cleanup=on_cleanup,
+                              repair=repair_ctx)
         pages = {int(b["page"]) for b in sblocks if not b.get("furniture")}
         # A heading printed with nothing under it keeps its heading, so the
         # section (and its route) still exists.
@@ -315,7 +338,8 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
         if heading is not None:
             pages.add(int(heading["page"]))
             if not html.strip():
-                html = render_section([heading], asset_src=asset_src, on_cleanup=on_cleanup)
+                html = render_section([heading], asset_src=asset_src, on_cleanup=on_cleanup,
+                                      repair=repair_ctx)
                 heading_only = bool(html.strip())
             if not heading_only:  # a written heading is already in `rendered`
                 heading_text_by_page.setdefault(int(heading["page"]), []).append(

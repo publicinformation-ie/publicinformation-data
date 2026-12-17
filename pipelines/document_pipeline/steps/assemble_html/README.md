@@ -162,3 +162,14 @@ Logged to `errors.json`. Entries for documents this run does not touch are kept;
 ## Flags
 
 `--input` (required, `convert_pdfs/output.json`), `--output`, `--doc SLUG`, `--force`, `--verbose`.
+
+
+## Text-layer repairs (`repair.py`)
+
+Repairs that need the PDF text layer run while a block renders, in this fixed order: inline merge, footnote markers, hyphens, then the table repairs (empty rows, colspan trim, continuation rows, key IDs). Each is idempotent, counted in `html_cleanup`, logged as an informational error, and has a switch under `repairs` in `config.json` (`footnote_markers`, `hyphens`, `inline_merge`, `heading_numbering`, `continuation_rows`, `page_joins`, `empty_rows`, `colspan_trim`, `key_ids`; all on). The text layer is the evidence; where it is missing or ambiguous the text is left unchanged.
+
+- **Footnote markers** (`footnote_markers_restored`, `footnote_markers_skipped`). A 1-3 digit span counts as a marker when its size is at most 0.8 x the preceding span's (`MARKER_MAX_SIZE_RATIO`), its bottom is raised at least 1 pt (`MARKER_MIN_RAISE_PT`) above the preceding span's, and it directly follows a non-space character in the same line. The trailing digits of the published `token+digits` become `<sup>`, only when that string occurs exactly once in the page's published text; otherwise it is skipped and logged (`FootnoteMarkerSkipped`).
+- **Hyphens** (`hyphens_restored`). A per-document index records compounds the text layer prints hyphenated mid-line, and words joined at a line-end hyphen. A joined word gets its hyphen back only when the same document prints the hyphenated compound mid-line and never prints the joined word elsewhere (`accessi-`/`bility` stays). Surrounding punctuation is kept; URLs follow the same rule.
+- **Keyed tables** (D3). A table is keyed when at least 3 (`KEYED_MIN_CELLS`) non-empty first-column cells and at least 80% (`KEYED_MIN_SHARE`) match `^[A-Z]{2,4}\s?/\s?\d{2}\s?/\s?\d+[A-Za-z]?$`. Header rows are not counted. Glossary tables are not keyed.
+- **Continuation rows** (`continuation_rows_merged`). In a keyed table a row with an empty key cell is merged into the row above (same page, same cell count, text appended with a space, inline markup kept) when its first text line is found in the page's spans and starts more than 5 pt (`CONTINUATION_KEY_TOLERANCE_PT`) right of the key column's left edge. A row starting at the key column (a group heading), a row not found in the spans, or an ambiguous match stays.
+- **Action IDs** (`key_ids_normalised`, `prose_ids_normalised`). `IN/26/ 1` becomes `IN/26/1` in key cells of keyed tables and in prose outside tables; only tokens that contain a space change.

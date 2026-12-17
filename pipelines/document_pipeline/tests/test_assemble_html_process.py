@@ -514,8 +514,11 @@ def test_cleanup_events_logged_and_counted(tmp_path):
                                   "empty_list_items": 0, "empty_lists": 0,
                                   "empty_figures": 0,
                                   "escaped_markup_repairs": 1, "captions_bound": 1,
-                                      "inline_merges": 0, "empty_table_rows": 0,
-                                      "cell_spans_trimmed": 0}
+                                      **{k: 0 for k in (
+                                          "inline_merges", "empty_table_rows", "cell_spans_trimmed",
+                                          "footnote_markers_restored", "footnote_markers_skipped",
+                                          "hyphens_restored", "continuation_rows_merged",
+                                          "key_ids_normalised", "prose_ids_normalised")}}
     empty = next(x for x in errors if x["error_type"] == "EmptyArtefactRemoved")
     assert empty["context"]["page"] == 2 and empty["context"]["artefact"] == "paragraph"
     assert empty["context"]["section"] == "1-introduction/1-1-scope"
