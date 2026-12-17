@@ -55,7 +55,7 @@ from steps.assemble_html.recall import (
     reference_text)
 from steps.assemble_html.alternatives import apply_text_alternatives
 from steps.assemble_html.joins import join_split_tables
-from steps.assemble_html.repair import RepairContext
+from steps.assemble_html.repair import ALL_FLAGS, RepairContext
 from steps.assemble_html.sanitise import render_section
 
 STEP_NAME = "assemble_html"
@@ -66,7 +66,8 @@ BLOCKING = frozenset({
     "CoverageGap", "TextLoss", "ImageLoss", "UndeclaredOcrPage", "PageCountMismatch",
     "ConversionMissing", "StructureMissing", "StructureUnpublishable",
     "GraphicPagesUnpublishable", "GraphicPagesMissing", "ImageMissing",
-    "AssembleHtmlFailed", "TextAlternativeUnmatched"})
+    "AssembleHtmlFailed", "TextAlternativeUnmatched",
+    "RepairLowersRecall"})
 # render_section cleanup kinds -> (error_type, counter key in record["html_cleanup"])
 _CLEANUP_KINDS = {
     "empty_paragraph": ("EmptyArtefactRemoved", "empty_paragraphs"),
@@ -308,6 +309,12 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                 page_text[int(b["page"])] = page_text.get(int(b["page"]), "") + " " + html_text(
                     b.get("html", ""))
     repair_ctx = RepairContext(text_pages, page_text, config.get("repairs"))
+    # Design D5: each section is also rendered with every repair off, so a repair
+    # that lowers a page's recall is caught. Skipped when nothing is switched on.
+    any_repair = any(repair_ctx.on(f) for f in ALL_FLAGS)
+    repair_off = RepairContext(text_pages, page_text, {f: False for f in ALL_FLAGS})
+    rendered_off: list = []
+    repair_names = [f for f in ALL_FLAGS if repair_ctx.on(f)]
     for key, sblocks in cut.sections.items():
         chapter, section = key.split("/", 1)
         heading = cut.heading_blocks.get(key)
@@ -346,6 +353,8 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
             sblocks = join_split_tables(sblocks, on_cleanup)
         html = render_section(sblocks, asset_src=asset_src, on_cleanup=on_cleanup,
                               repair=repair_ctx)
+        html_off = (render_section(orig_sblocks, asset_src=asset_src, repair=repair_off)
+                    if any_repair and html.strip() else None)
         pages = {int(b["page"]) for b in orig_sblocks if not b.get("furniture")}
         # A heading printed with nothing under it keeps its heading, so the
         # section (and its route) still exists.
@@ -371,6 +380,7 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
                 {**ctx, "section": key}))
             continue
         rendered.append(html)
+        rendered_off.append(html if html_off is None or heading_only else html_off)
         node = cut.section_nodes.get(key, {})
         if key == FRONT_MATTER_KEY:
             title, order, chapter_title = FRONT_MATTER_TITLE, 0, FRONT_MATTER_TITLE
@@ -427,6 +437,11 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
     published = published_text_by_page(rendered)
     for page, texts in heading_text_by_page.items():
         published[page] = published.get(page, "") + " " + " ".join(texts)
+    published_off = None
+    if any_repair:
+        published_off = published_text_by_page(rendered_off)
+        for page, texts in heading_text_by_page.items():
+            published_off[page] = published_off.get(page, "") + " " + " ".join(texts)
     recall: dict = {}
     accepted_loss: list = []
     skip = gpages | ocr_pages_all
@@ -451,6 +466,19 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
         if res is None:
             continue
         recall[str(page)] = round(res["recall"], 4)
+        if published_off is not None:
+            before = page_recall(
+                reference_text(text_pages[page], boxes, config["furniture_margin_pt"]),
+                published_off.get(page, ""), min_words=config["recall_min_words"],
+                max_missing=config["recall_missing_words"])
+            if before is not None and res["recall"] < before["recall"] - 1e-9:
+                errors.append(_error(
+                    "RepairLowersRecall",
+                    f"Page {page}: recall is {res['recall']:.4f} with repairs on and "
+                    f"{before['recall']:.4f} with every repair off. A repair removed text. "
+                    "Switch repairs off one at a time in config.json to find it.",
+                    {**ctx, "page": page, "recall_before": round(before["recall"], 4),
+                     "recall_after": round(res["recall"], 4), "repairs": repair_names}))
         if res["recall"] < config["recall_threshold"]:
             ok = page in accepted
             tctx = {**ctx, "page": page, "recall": round(res["recall"], 4),
