@@ -3,7 +3,7 @@
 ## MODIFIED Requirements
 
 ### Requirement: Bundle layout 3.1.0
-A published bundle SHALL contain `meta.json`, `toc.json`, `llms.txt`, `full.html`, `full.md`, `style.css`, `sections/<chapter-slug>/<section-slug>.html` and `assets/<asset-id>.webp`, and nothing else. Per-section Markdown SHALL NOT be inside the bundle; it is published loose only. `index.json` SHALL declare the current 3.x contract `version`, no lower than `3.2.0`, the minor version that adds `toc.json`. A minor version SHALL only add files or fields. Paths SHALL be relative, with no leading `./` and no parent traversal. `<asset-id>` SHALL match `^p\d{3,4}-[ftg]\d{2}$`: `f` for a figure, `t` for a table image, `g` for a rasterised graphic page.
+A published bundle SHALL contain `meta.json`, `toc.json`, `llms.txt`, `full.html`, `full.md`, `style.css`, `sections/<chapter-slug>/<section-slug>.html` and `assets/<asset-id>.webp`, and nothing else. Per-section Markdown SHALL NOT be inside the bundle; it is published loose only. `index.json` SHALL declare the current 3.x contract `version`, no lower than `3.3.0`, the minor version that adds `toc.json` and loose per-section Markdown. A minor version SHALL only add files or fields. Paths SHALL be relative, with no leading `./` and no parent traversal. `<asset-id>` SHALL match `^p\d{3,4}-[ftg]\d{2}$`: `f` for a figure, `t` for a table image, `g` for a rasterised graphic page.
 
 #### Scenario: No Markdown sections
 
@@ -18,7 +18,7 @@ A published bundle SHALL contain `meta.json`, `toc.json`, `llms.txt`, `full.html
 #### Scenario: toc.json is an additive minor version
 
 - **WHEN** `index.json` is written after `toc.json` is added
-- **THEN** its `version` has major 3 and is at least `3.2.0`, and every file and field present under 3.1.0 is still present with the same meaning
+- **THEN** its `version` has major 3 and is at least `3.3.0`, and every file and field present under 3.1.0 is still present with the same meaning
 
 ### Requirement: Section metadata lives in meta.json
 
@@ -86,12 +86,12 @@ Each published document SHALL have a `toc.json` with `doc_slug`, `title`, `page_
 
 ### Requirement: Word counts are defined and reproducible
 
-`word_count` SHALL be the count of visible words in the section body, tables included. Tokenisation SHALL treat every HTML tag boundary as a word separator, so that `<th>Action<br>Number</th><th>Actions</th>` counts as four words, not three. `table_word_count` SHALL be the number of those words inside `<table>` elements. The bundle contract SHALL state this definition, that `full.md` adds its own titles, page labels and Markdown syntax, and that counts may change when the tokenisation is fixed.
+`word_count` SHALL be the count of visible words in the section body, tables included. Tokenisation SHALL treat every HTML tag boundary as a word separator, so that `<th>Action<br>Number</th><th>Actions</th>` counts as three words. `table_word_count` SHALL be the number of those words inside `<table>` elements. The bundle contract SHALL state this definition, that `full.md` adds its own titles, page labels and Markdown syntax, and that counts may change when the tokenisation is fixed.
 
 #### Scenario: Tag boundaries separate words
 
 - **WHEN** a heading cell contains `<th>Action<br>Number</th><th>Actions</th>`
-- **THEN** it contributes four words to `word_count`
+- **THEN** it contributes three words to `word_count`
 
 #### Scenario: Table words are a subset of section words
 
