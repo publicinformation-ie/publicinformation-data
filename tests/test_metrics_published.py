@@ -73,6 +73,11 @@ def test_check_fails_when_data_and_examples_diverge(tmp_path):
         shutil.copytree(REPO / rel, tmp_path / rel, ignore=shutil.ignore_patterns("latest", "__pycache__"))
     for ds in ("motions", "active-travel-allocations", "foi-disclosures", "public-bodies", "public-body-actions", "spc-meetings", "staff-numbers", "transport-raci"):
         shutil.copytree(REPO / "public/latest" / ds, tmp_path / "public/latest" / ds)
+    for d in json.loads((REPO / "public/status.json").read_text())["datasets"]:  # llms.txt links each README
+        readme = tmp_path / "public/latest" / d["id"] / "README.md"
+        if not readme.exists():
+            readme.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(REPO / "public/latest" / d["id"] / "README.md", readme)
     assert bs.check(tmp_path, require_review=False) == []
     csv_path = tmp_path / "public/latest/active-travel-allocations/active-travel-allocations.csv"
     rows = me.read_rows(csv_path)

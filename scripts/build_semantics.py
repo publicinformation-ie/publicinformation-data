@@ -28,10 +28,10 @@ for _p in (REPO_ROOT, REPO_ROOT / "src"):
     if str(_p) not in sys.path:
         sys.path.insert(0, str(_p))
 
-from src.lib import foi_vocab_sync, glossary, metric_defs, semantic_bindings as sb, vocab_registry as vr, vocabulary_publish as vp  # noqa: E402
+from src.lib import foi_vocab_sync, glossary, llms_index, metric_defs, semantic_bindings as sb, vocab_registry as vr, vocabulary_publish as vp  # noqa: E402
 
 SEMANTICS_DIR = "reference/semantics"
-GENERATED_FILES = ("semantics/bindings.json", "semantics/metrics.json", "vocabularies/registry.json", "vocabularies/glossary.md")
+GENERATED_FILES = ("semantics/bindings.json", "semantics/metrics.json", "vocabularies/registry.json", "vocabularies/glossary.md", "llms.txt")
 
 
 class SemanticsError(Exception):
@@ -85,6 +85,7 @@ def render_bindings(repo: Path, schemes: list[vp.Scheme], *, require_review: boo
     out["vocabularies/registry.json"] = (json.dumps(registry, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
     out["vocabularies/glossary.md"] = glossary.build_glossary(vocabs, doc_entries).encode("utf-8")
     out["semantics/metrics.json"] = (json.dumps(metrics, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    out["llms.txt"] = llms_index.build_llms(repo, {b["dataset"] for b in doc_entries}, {m["dataset"] for m in metrics["metrics"]}).encode("utf-8")
     return out
 
 
