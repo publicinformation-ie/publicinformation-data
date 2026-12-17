@@ -514,6 +514,18 @@ def test_backfill_twice_is_idempotent_and_keeps_councillor_ids():
     assert twice[1]["seconder_councillor_id"] == "x/philip-brady"
 
 
+def test_display_alias_never_claims_a_key_owned_by_an_entry_without_id():
+    entries = _backfill_registry() + [
+        # A different person whose own key equals Brady's display key, with
+        # no councillor_id (e.g. outside the current term).
+        {"public_body_slug": "x", "key": "philip brady",
+         "display": "Philip Brady", "merged_from": [], "councillor_id": None},
+    ]
+    ids = build_id_lookup(entries)
+    assert ("x", "philip brady") not in ids
+    assert ids[("x", "brady")] == "x/philip-brady"
+
+
 def test_backfill_over_records_already_carrying_ids_keeps_them():
     entries = _backfill_registry()
     lookup, ids = build_lookup(entries), build_id_lookup(entries)
