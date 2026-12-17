@@ -47,7 +47,10 @@ def _width(row: str) -> int:
 
 
 def _row_key(row: str) -> str:
-    return "|".join(_text(inner).casefold() for _t, _a, inner in _cells(row))
+    """The non-empty cell texts in order. A header repeated on the next page may
+    split its blank or spanned cells differently (the converter moves a span), so
+    only the texts are compared; the caller checks the widths match."""
+    return "|".join(t for t in (_text(inner).casefold() for _t, _a, inner in _cells(row)) if t)
 
 
 def _first_cell(row: str) -> str:
@@ -71,6 +74,15 @@ def _keyed_prefix(rows: list) -> str | None:
     return prefixes.pop() if len(prefixes) == 1 else None
 
 
+def _all_th(row: str) -> bool:
+    cells = _cells(row)
+    return bool(cells) and all(t.lower() == "th" for t, _a, _i in cells)
+
+
+def _blank_top_left_header(row: str) -> bool:
+    return _all_th(row) and not _first_cell(row)
+
+
 def _signal(a_rows: list, b_rows: list) -> str | None:
     """Which join signal holds, or None."""
     if not a_rows or not b_rows:
@@ -78,6 +90,17 @@ def _signal(a_rows: list, b_rows: list) -> str | None:
     if _width(a_rows[0]) != _width(b_rows[0]) or not _width(a_rows[0]):
         return None
     if _row_key(b_rows[0]) == _row_key(a_rows[0]) and _row_key(a_rows[0]).strip("|"):
+        if _blank_top_left_header(b_rows[0]):
+            # A multi-row header: every leading all-th row must repeat, or this
+            # is a new table that merely shares its first header row.
+            lead = 0
+            while lead < len(b_rows) and _all_th(b_rows[lead]):
+                lead += 1
+            head = 0
+            while head < len(a_rows) and _all_th(a_rows[head]):
+                head += 1
+            if _repeated_header_rows(a_rows, b_rows) < min(lead, head):
+                return None
         return "repeated_header"
     # An all-`th` row is a new table's own header, not a continuation row.
     all_th = all(t.lower() == "th" for t, _a, _i in _cells(b_rows[0]))
