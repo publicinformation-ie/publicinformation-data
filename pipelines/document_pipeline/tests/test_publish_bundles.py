@@ -166,7 +166,7 @@ def test_index_json_matches_contract_shape_and_lists_one_document(
     _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
 
     index = json.loads((public_root / "index.json").read_text())
-    assert index["version"] == CONTRACT_VERSION == "3.4.0"
+    assert index["version"] == CONTRACT_VERSION == "3.5.0"
     assert "generated_at" in index
     assert [d["doc_slug"] for d in index["documents"]] == [DOC]
     assert index["failed"] == []
@@ -1649,3 +1649,97 @@ def test_full_md_empty_sup_is_dropped_and_table_cell_keeps_sup():
 def test_full_md_keeps_bracketed_status_text():
     md = html_to_markdown("<table><tr><th>S</th></tr><tr><td>[Delivered]</td></tr></table>")
     assert "| [Delivered] |" in md
+
+
+# --- actions.json (contract 3.5.0) -----------------------------------------------
+
+ACTIONS_BYTES = (json.dumps({"doc_slug": DOC, "contract_version": CONTRACT_VERSION,
+                             "actions": [{"action_id": f"{DOC}#1", "chapter_slug": "1-first-chapter",
+                                          "section_slug": "1-1-introduction", "sector": "transport",
+                                          "in_annex": True}]},
+                            indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+
+
+def _publish_with_actions(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                          actions_bytes=ACTIONS_BYTES, **kw):
+    step_dir = tmp_path / "publish_bundles"
+    step_dir.mkdir(parents=True, exist_ok=True)
+    public_root = tmp_path / "public" / "documents"
+    writer = IncrementalWriter(step_dir / "output.json", "publish_bundles",
+                               key_field="doc_slug", force=kw.pop("force", True))
+    actions_by_doc = {DOC: json.loads(actions_bytes)} if actions_bytes else {}
+    bytes_by_doc = {DOC: actions_bytes} if actions_bytes else {}
+    process([record], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir, step_dir,
+            public_root, writer, actions_by_doc=actions_by_doc,
+            actions_bytes_by_doc=bytes_by_doc, **kw)
+    writer.finalize()
+    return step_dir, public_root
+
+
+def test_actions_json_is_in_the_tar_and_loose_with_identical_bytes(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish_with_actions(
+        tmp_path, record, fetch_record, structure_record, assemble_dir)
+    members = _read_bundle(public_root)
+    assert members["actions.json"] == ACTIONS_BYTES
+    assert (public_root / DOC / "actions.json").read_bytes() == ACTIONS_BYTES
+
+
+def test_a_document_without_actions_has_no_actions_json_anywhere(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish_with_actions(
+        tmp_path, record, fetch_record, structure_record, assemble_dir, actions_bytes=None)
+    assert "actions.json" not in _read_bundle(public_root)
+    assert not (public_root / DOC / "actions.json").exists()
+    toc = json.loads((public_root / DOC / "toc.json").read_text())
+    assert toc["chapters"][0]["action_count"] is None
+    assert toc["chapters"][0]["sections"][0]["action_count_by_theme"] is None
+
+
+def test_a_stale_loose_actions_json_is_removed_when_the_document_loses_its_actions(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _publish_with_actions(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    _s, public_root = _publish_with_actions(
+        tmp_path, record, fetch_record, structure_record, assemble_dir, actions_bytes=None)
+    assert not (public_root / DOC / "actions.json").exists()
+
+
+def test_toc_counts_follow_actions_json(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish_with_actions(
+        tmp_path, record, fetch_record, structure_record, assemble_dir)
+    toc = json.loads((public_root / DOC / "toc.json").read_text())
+    first, second = toc["chapters"]
+    assert first["action_count"] == 1
+    assert first["sections"][0]["action_count"] == 1
+    assert first["sections"][0]["action_count_by_theme"] == {"transport": 1}
+    assert second["action_count"] == 0
+
+
+def test_two_builds_of_the_same_inputs_give_identical_tar_bytes(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, first = _publish_with_actions(
+        tmp_path / "one", record, fetch_record, structure_record, assemble_dir)
+    _s, second = _publish_with_actions(
+        tmp_path / "two", record, fetch_record, structure_record, assemble_dir)
+    assert ((first / DOC / "bundle.tar.gz").read_bytes()
+            == (second / DOC / "bundle.tar.gz").read_bytes())
+
+
+def test_a_resumed_run_repacks_a_document_whose_actions_json_changed(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _publish_with_actions(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    changed = ACTIONS_BYTES.replace(b"transport", b"rail")
+    _s, public_root = _publish_with_actions(
+        tmp_path, record, fetch_record, structure_record, assemble_dir,
+        actions_bytes=changed, force=False)
+    assert (public_root / DOC / "actions.json").read_bytes() == changed
+    assert _read_bundle(public_root)["actions.json"] == changed
+
+
+def test_index_json_does_not_leak_the_resume_hash(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish_with_actions(
+        tmp_path, record, fetch_record, structure_record, assemble_dir)
+    entry = json.loads((public_root / "index.json").read_text())["documents"][0]
+    assert "actions_sha256" not in entry
