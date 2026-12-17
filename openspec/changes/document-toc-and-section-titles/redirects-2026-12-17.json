@@ -1,0 +1,900 @@
+{
+  "climate-action-plan-2026-q1-q2-legacy-progress-report": [
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/260707-front-cover-v2/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/",
+      "old_title": "260707 Front Cover v2",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/",
+      "old_title": "DRAFT 1",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/260707-front-cover-v2/overview/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/front-matter/front-matter/",
+      "old_title": "260707 Front Cover v2",
+      "new_title": "Front Matter",
+      "old_pages": [
+        1,
+        1
+      ],
+      "new_pages": [
+        1,
+        2
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/1-executive-summary/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/1-executive-summary/overview/",
+      "old_title": "Executive Summary",
+      "new_title": "Executive Summary",
+      "old_pages": [
+        3,
+        5
+      ],
+      "new_pages": [
+        3,
+        5
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/cap-q1q2-progress-report-for-website/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/front-matter/front-matter/",
+      "old_title": "CAP Q1Q2 Progress Report_for website",
+      "new_title": "Front Matter",
+      "old_pages": [
+        2,
+        2
+      ],
+      "new_pages": [
+        1,
+        2
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/2-agriculture/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/2-agriculture/overview/",
+      "old_title": "Agriculture",
+      "new_title": "Agriculture",
+      "old_pages": [
+        6,
+        6
+      ],
+      "new_pages": [
+        6,
+        8
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/260707-q2-climate-action-plan-infographics-v2/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/2-agriculture/overview/",
+      "old_title": "260707 Q2 Climate Action Plan Infographics v2",
+      "new_title": "Agriculture",
+      "old_pages": [
+        7,
+        7
+      ],
+      "new_pages": [
+        6,
+        8
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/cap-q1q2-progress-report-for-website-2/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/2-agriculture/overview/",
+      "old_title": "CAP Q1Q2 Progress Report_for website",
+      "new_title": "Agriculture",
+      "old_pages": [
+        8,
+        8
+      ],
+      "new_pages": [
+        6,
+        8
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/260707-q2-climate-action-plan-infographics-v2-2/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/3-transport/overview/",
+      "old_title": "260707 Q2 Climate Action Plan Infographics v2",
+      "new_title": "Transport",
+      "old_pages": [
+        10,
+        10
+      ],
+      "new_pages": [
+        9,
+        11
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/cap-q1q2-progress-report-for-website-3/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/3-transport/overview/",
+      "old_title": "CAP Q1Q2 Progress Report_for website",
+      "new_title": "Transport",
+      "old_pages": [
+        11,
+        11
+      ],
+      "new_pages": [
+        9,
+        11
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/260707-q2-climate-action-plan-infographics-v2-3/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/4-electricity/overview/",
+      "old_title": "260707 Q2 Climate Action Plan Infographics v2",
+      "new_title": "Electricity",
+      "old_pages": [
+        13,
+        13
+      ],
+      "new_pages": [
+        12,
+        14
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/cap-q1q2-progress-report-for-website-4/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/4-electricity/overview/",
+      "old_title": "CAP Q1Q2 Progress Report_for website",
+      "new_title": "Electricity",
+      "old_pages": [
+        14,
+        14
+      ],
+      "new_pages": [
+        12,
+        14
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/260707-q2-climate-action-plan-infographics-v2-4/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/5-buildings/overview/",
+      "old_title": "260707 Q2 Climate Action Plan Infographics v2",
+      "new_title": "Buildings",
+      "old_pages": [
+        16,
+        16
+      ],
+      "new_pages": [
+        15,
+        17
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/cap-q1q2-progress-report-for-website-5/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/5-buildings/overview/",
+      "old_title": "CAP Q1Q2 Progress Report_for website",
+      "new_title": "Buildings",
+      "old_pages": [
+        17,
+        17
+      ],
+      "new_pages": [
+        15,
+        17
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/260707-q2-climate-action-plan-infographics-v2-5/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/6-industry/overview/",
+      "old_title": "260707 Q2 Climate Action Plan Infographics v2",
+      "new_title": "Industry",
+      "old_pages": [
+        19,
+        19
+      ],
+      "new_pages": [
+        18,
+        20
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/cap-q1q2-progress-report-for-website-6/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/6-industry/overview/",
+      "old_title": "CAP Q1Q2 Progress Report_for website",
+      "new_title": "Industry",
+      "old_pages": [
+        20,
+        20
+      ],
+      "new_pages": [
+        18,
+        20
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/260707-q2-climate-action-plan-infographics-v2-6/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/7-land-use-land-use-change-and-forestry-lulucf/overview/",
+      "old_title": "260707 Q2 Climate Action Plan Infographics v2",
+      "new_title": "Land Use, Land Use Change and Forestry (LULUCF)",
+      "old_pages": [
+        22,
+        22
+      ],
+      "new_pages": [
+        21,
+        23
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/cap-q1q2-progress-report-for-website-7/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/7-land-use-land-use-change-and-forestry-lulucf/overview/",
+      "old_title": "CAP Q1Q2 Progress Report_for website",
+      "new_title": "Land Use, Land Use Change and Forestry (LULUCF)",
+      "old_pages": [
+        23,
+        23
+      ],
+      "new_pages": [
+        21,
+        23
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/260707-q2-climate-action-plan-infographics-v2-7/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/8-cross-cutting-actions/overview/",
+      "old_title": "260707 Q2 Climate Action Plan Infographics v2",
+      "new_title": "Cross-cutting actions",
+      "old_pages": [
+        25,
+        25
+      ],
+      "new_pages": [
+        24,
+        27
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/cap-q1q2-progress-report-for-website-8/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/8-cross-cutting-actions/overview/",
+      "old_title": "CAP Q1Q2 Progress Report_for website",
+      "new_title": "Cross-cutting actions",
+      "old_pages": [
+        26,
+        27
+      ],
+      "new_pages": [
+        24,
+        27
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/3-transport/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/3-transport/overview/",
+      "old_title": "Transport",
+      "new_title": "Transport",
+      "old_pages": [
+        9,
+        9
+      ],
+      "new_pages": [
+        9,
+        11
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/4-electricity/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/4-electricity/overview/",
+      "old_title": "Electricity",
+      "new_title": "Electricity",
+      "old_pages": [
+        12,
+        12
+      ],
+      "new_pages": [
+        12,
+        14
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/5-buildings/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/5-buildings/overview/",
+      "old_title": "Buildings",
+      "new_title": "Buildings",
+      "old_pages": [
+        15,
+        15
+      ],
+      "new_pages": [
+        15,
+        17
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/6-industry/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/6-industry/overview/",
+      "old_title": "Industry",
+      "new_title": "Industry",
+      "old_pages": [
+        18,
+        18
+      ],
+      "new_pages": [
+        18,
+        20
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/7-land-use-land-use-change-and-forestry-lulucf/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/7-land-use-land-use-change-and-forestry-lulucf/overview/",
+      "old_title": "Land Use, Land Use Change and Forestry (LULUCF)",
+      "new_title": "Land Use, Land Use Change and Forestry (LULUCF)",
+      "old_pages": [
+        21,
+        21
+      ],
+      "new_pages": [
+        21,
+        23
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/draft-1/8-cross-cutting-actions/",
+      "new_path": "/documents/climate-action-plan-2026-q1-q2-legacy-progress-report/8-cross-cutting-actions/overview/",
+      "old_title": "Cross-cutting actions",
+      "new_title": "Cross-cutting actions",
+      "old_pages": [
+        24,
+        24
+      ],
+      "new_pages": [
+        24,
+        27
+      ],
+      "kind": "section"
+    }
+  ],
+  "climate-action-plan-2025-q2-q3-progress-report": [
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251016-front-cover/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251016 Front Cover",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-q2q3-climate-action-plan-infographics-v3/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-2/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-q2q3-climate-action-plan-infographics-v3-2/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-3/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-q2q3-climate-action-plan-infographics-v3-3/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-4/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-q2q3-climate-action-plan-infographics-v3-4/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-5/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-q2q3-climate-action-plan-infographics-v3-5/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-6/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-q2q3-climate-action-plan-infographics-v3-6/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-7/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251103-cross-cutting-infographic-q2q3-v1/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251103 Cross Cutting Infographic Q2Q3 v1",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-8/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": null,
+      "kind": "chapter"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251016-front-cover/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/front-matter/front-matter/",
+      "old_title": "251016 Front Cover",
+      "new_title": "Front Matter",
+      "old_pages": [
+        1,
+        1
+      ],
+      "new_pages": [
+        1,
+        2
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2/1-executive-summary/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/1-executive-summary/overview/",
+      "old_title": "Executive Summary",
+      "new_title": "Executive Summary",
+      "old_pages": [
+        3,
+        4
+      ],
+      "new_pages": [
+        3,
+        4
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2/1-1-climate-change-news-and-activity-in-q2-and-q3-2025/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/1-executive-summary/1-1-climate-change-news-and-activity-in-q2-and-q3-2025/",
+      "old_title": "Climate change news and activity in Q2 and Q3 2025",
+      "new_title": "Climate change news and activity in Q2 and Q3 2025",
+      "old_pages": [
+        5,
+        6
+      ],
+      "new_pages": [
+        5,
+        6
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/front-matter/front-matter/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": "Front Matter",
+      "old_pages": [
+        2,
+        2
+      ],
+      "new_pages": [
+        1,
+        2
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2/2-agriculture/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/2-agriculture/overview/",
+      "old_title": "Agriculture",
+      "new_title": "Agriculture",
+      "old_pages": [
+        7,
+        7
+      ],
+      "new_pages": [
+        7,
+        9
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-q2q3-climate-action-plan-infographics-v3/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/2-agriculture/overview/",
+      "old_title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+      "new_title": "Agriculture",
+      "old_pages": [
+        8,
+        8
+      ],
+      "new_pages": [
+        7,
+        9
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-2/3-transport/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/3-transport/overview/",
+      "old_title": "Transport",
+      "new_title": "Transport",
+      "old_pages": [
+        10,
+        10
+      ],
+      "new_pages": [
+        10,
+        12
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-2/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/2-agriculture/overview/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": "Agriculture",
+      "old_pages": [
+        9,
+        9
+      ],
+      "new_pages": [
+        7,
+        9
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-q2q3-climate-action-plan-infographics-v3-2/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/3-transport/overview/",
+      "old_title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+      "new_title": "Transport",
+      "old_pages": [
+        11,
+        11
+      ],
+      "new_pages": [
+        10,
+        12
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-3/4-electricity/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/4-electricity/overview/",
+      "old_title": "Electricity",
+      "new_title": "Electricity",
+      "old_pages": [
+        13,
+        13
+      ],
+      "new_pages": [
+        13,
+        16
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-3/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/3-transport/overview/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": "Transport",
+      "old_pages": [
+        12,
+        12
+      ],
+      "new_pages": [
+        10,
+        12
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-q2q3-climate-action-plan-infographics-v3-3/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/4-electricity/overview/",
+      "old_title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+      "new_title": "Electricity",
+      "old_pages": [
+        14,
+        14
+      ],
+      "new_pages": [
+        13,
+        16
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-4/5-buildings/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/5-buildings/overview/",
+      "old_title": "Buildings",
+      "new_title": "Buildings",
+      "old_pages": [
+        17,
+        17
+      ],
+      "new_pages": [
+        17,
+        19
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-4/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/4-electricity/overview/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": "Electricity",
+      "old_pages": [
+        15,
+        16
+      ],
+      "new_pages": [
+        13,
+        16
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-q2q3-climate-action-plan-infographics-v3-4/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/5-buildings/overview/",
+      "old_title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+      "new_title": "Buildings",
+      "old_pages": [
+        18,
+        18
+      ],
+      "new_pages": [
+        17,
+        19
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-5/6-industry/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/6-industry/overview/",
+      "old_title": "Industry",
+      "new_title": "Industry",
+      "old_pages": [
+        20,
+        20
+      ],
+      "new_pages": [
+        20,
+        21
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-5/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/5-buildings/overview/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": "Buildings",
+      "old_pages": [
+        19,
+        19
+      ],
+      "new_pages": [
+        17,
+        19
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-q2q3-climate-action-plan-infographics-v3-5/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/6-industry/overview/",
+      "old_title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+      "new_title": "Industry",
+      "old_pages": [
+        21,
+        21
+      ],
+      "new_pages": [
+        20,
+        21
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-6/7-land-use-land-use-change-and-forestry-lulucf/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/7-land-use-land-use-change-and-forestry-lulucf/overview/",
+      "old_title": "Land Use, Land Use Change and Forestry (LULUCF)",
+      "new_title": "Land Use, Land Use Change and Forestry",
+      "old_pages": [
+        22,
+        22
+      ],
+      "new_pages": [
+        22,
+        25
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-q2q3-climate-action-plan-infographics-v3-6/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/7-land-use-land-use-change-and-forestry-lulucf/overview/",
+      "old_title": "251211 Q2Q3 Climate Action Plan Infographics v3",
+      "new_title": "Land Use, Land Use Change and Forestry",
+      "old_pages": [
+        23,
+        23
+      ],
+      "new_pages": [
+        22,
+        25
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-7/8-cross-cutting-actions/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/8-cross-cutting-actions/overview/",
+      "old_title": "Cross-cutting actions",
+      "new_title": "Cross-cutting actions",
+      "old_pages": [
+        26,
+        26
+      ],
+      "new_pages": [
+        26,
+        29
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-7/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/7-land-use-land-use-change-and-forestry-lulucf/overview/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": "Land Use, Land Use Change and Forestry",
+      "old_pages": [
+        24,
+        25
+      ],
+      "new_pages": [
+        22,
+        25
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251103-cross-cutting-infographic-q2q3-v1/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/8-cross-cutting-actions/overview/",
+      "old_title": "251103 Cross Cutting Infographic Q2Q3 v1",
+      "new_title": "Cross-cutting actions",
+      "old_pages": [
+        27,
+        27
+      ],
+      "new_pages": [
+        26,
+        29
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/251211-cap25-q2-q3-progress-report-draft-c-r-v2-8/overview/",
+      "new_path": "/documents/climate-action-plan-2025-q2-q3-progress-report/8-cross-cutting-actions/overview/",
+      "old_title": "251211 CAP25 Q2 Q3 Progress Report DRAFT_cór v2",
+      "new_title": "Cross-cutting actions",
+      "old_pages": [
+        28,
+        29
+      ],
+      "new_pages": [
+        26,
+        29
+      ],
+      "kind": "section"
+    }
+  ],
+  "climate-action-plan-2025-q4-progress-report": [],
+  "climate-action-plan-2024": [
+    {
+      "old_path": "/documents/climate-action-plan-2024/foreword/glossary-of-acronyms/",
+      "new_path": "/documents/climate-action-plan-2024/glossary-of-acronyms/overview/",
+      "old_title": "Glossary of Acronyms",
+      "new_title": "Glossary of Acronyms",
+      "old_pages": [
+        10,
+        16
+      ],
+      "new_pages": [
+        10,
+        16
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2024/foreword/executive-summary/",
+      "new_path": "/documents/climate-action-plan-2024/executive-summary/overview/",
+      "old_title": "Executive Summary",
+      "new_title": "Executive Summary",
+      "old_pages": [
+        17,
+        23
+      ],
+      "new_pages": [
+        17,
+        23
+      ],
+      "kind": "section"
+    },
+    {
+      "old_path": "/documents/climate-action-plan-2024/adaptation/appendix-1-sectoral-emissions-graphics/",
+      "new_path": "/documents/climate-action-plan-2024/appendix-1-sectoral-emissions-graphics/overview/",
+      "old_title": "Appendix 1 Sectoral Emissions Graphics",
+      "new_title": "Appendix 1 Sectoral Emissions Graphics",
+      "old_pages": [
+        402,
+        416
+      ],
+      "new_pages": [
+        402,
+        416
+      ],
+      "kind": "section"
+    }
+  ]
+}
