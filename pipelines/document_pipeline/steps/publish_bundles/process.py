@@ -641,7 +641,15 @@ def wrap_full_html(fragment: str, meta: dict) -> str:
 
 
 class _DocMarkdown(MarkdownConverter):
-    """Pipe-table cells must not contain a raw `|`."""
+    """Pipe-table cells must not contain a raw `|`. `sup` and `sub` stay as inline
+    HTML: Markdown has no superscript, and flattening `MtCO2eq.<sup>25</sup>`
+    to `MtCO2eq.25` loses the footnote marker."""
+
+    def convert_sup(self, el, text, parent_tags=None):
+        return f"<sup>{text}</sup>" if text.strip() else text
+
+    def convert_sub(self, el, text, parent_tags=None):
+        return f"<sub>{text}</sub>" if text.strip() else text
 
     def convert_td(self, el, text, parent_tags=None):
         return super().convert_td(el, text.replace("|", "\\|"), parent_tags)  # pyright: ignore[reportAttributeAccessIssue]
