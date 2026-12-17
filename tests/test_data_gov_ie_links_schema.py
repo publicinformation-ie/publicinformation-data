@@ -1,6 +1,7 @@
 import json
 
 import jsonschema
+from jsonschema.validators import validator_for
 
 SCHEMA_PATH = "public/schemas/data-gov-ie-links.schema.json"
 JSONLD_PATH = "public/v1.0.0/data-gov-ie-links/data-gov-ie-links.jsonld"
@@ -27,5 +28,6 @@ def test_all_published_records_validate_against_schema():
         doc = json.load(f)
     records = doc["@graph"]
     assert len(records) > 0
+    validator = validator_for(schema)(schema)
     for record in records:
-        jsonschema.validate(record, schema)
+        validator.validate(record)
