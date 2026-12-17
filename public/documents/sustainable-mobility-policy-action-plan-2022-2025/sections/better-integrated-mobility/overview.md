@@ -8,7 +8,6 @@
 | 75. Extend the statutory transport planning remit of the National Transport Authority to the metropolitan areas of Cork, Galway, Limerick and Waterford. | DoT | DHLGH, NTA | 2023: Legislation to extend remit introduced. |
 | 76. Ensure that the statutory reviews of the Regional Spatial and Economic Strategies include an analysis of land use development potential based on accessibility to each region's proposed core public transport network. | NTA, RAs | DHLGH, DoT | 2025: Review of RSES for the Eastern and Midland Region commenced. |
 | 77. Prepare and commence implementation of local transport plans for regional growth centres and key towns having regard to the Area Based Transport Assessment Guidance Note. | LAs, NTA | TII | 2025: Local transport plans for regional growth centres and key towns completed. |
-| ACTION | OWNER | SUPPORT | TIMELINE & OUTPUT |
 | 78. Deliver metropolitan area transport strategies in the cities. (Complements CAP actions 254 and 256) | NTA, LAs | DoT, TII | 2022: Limerick Shannon Metropolitan Area Transport Strategy published. Review of Transport Strategy for the Greater Dublin Area completed, Waterford Metropolitan Area Transport Strategy published. 2023: Review of Galway Transport Strategy completed. 2025: Review of Cork Metropolitan Area Transport Strategy commenced. |
 | COMPLEMENTARY ACTIONS IN HOUSING FOR ALL |  |  |  |
 | ACTION | OWNER | SUPPORT | TIMELINE & OUTPUT |

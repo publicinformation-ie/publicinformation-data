@@ -6657,7 +6657,6 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including Dooballagh Burn and Swilly Burn watercourses and the Swilly Estuary. The WFD status of these watercourses ranged between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranged from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including Dooballagh Burn and the River Finn and the Swilly Estuary. The WFD status of these watercourses ranged between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranged from 'at risk' to 'under review'. | = | = |
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Letterkenny and Strabane. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | = | = |
-|  |  | A | B |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 40905380), and bridge (Reg. No. 40905394). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a Church (Reg. No. 40905301), holy well (DG069-009) and a house (Kia Meua - Reg. No. 40907839). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
@@ -6716,7 +6715,6 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including the Ballysodare River, Unshin River, Drumfin River, Boyle River and the River Shannon. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the Unshin River, Owengar River, River Shannon, Drumshanbo stream, Lough Allen Canel, River Eslin and River Camlin. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = |
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Sligo town and Longford town. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. Option A, through linking additional settlements, will however bring additional benefits in relation to this element of climate change mitigation. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | 1 | 2 |
-| SEA Theme | Summary of the Potential Effects Associated with Corridor 8 Longford to Sligo | A | B |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a manse (Reg. No. 32011011), house (Reg. No. 32309007), ringfort (SL034-187), field system (RO006-195), ringfort (RO006-097) and house (Reg. No. 13008007). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a ringfort (SL020-211), Ringfort (LE014-017), house (Reg. No. 3080700), ringfort (LE020- 006), ringfort (LE031-051) and a bridge (LF013-026004-). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
@@ -6817,7 +6815,6 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including the Castlebar River, Trimoge River, Swinford River, Lung River and the Feorish River. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the Robe River, Suck River, Hind River and the River Shannon. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = |
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Castlebar and Longford town. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. Option B, through linking a larger population, will however bring additional benefits in relation to this element of climate change mitigation. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | 2 | 1 |
-| SEA Theme | Summary of the Potential Effects Associated with Corridor 13 Castlebar to Longford | A | B |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a house (Reg. No. 31307007), ringfort (MA070-157), enclosure (MA071-075) and a burnt mound MA063-064) and a bridge (Reg. No. 13401301). |  |  |
 |  | The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. |  |  |
 |  | Options B: A range of cultural heritage assets are present within the proposed corridor, such as a souterrain (MA078-031002-), enclosure (MA079-087), ringfort (MA102-033), record (MA093- 055), ritual site (MA103-010002-), burnt mound (RO025-033), ringfort (RO034-0260), Designed landscape – avenue (RO039-044) and a bridge (RO037-005). | = | = |
@@ -6838,7 +6835,6 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including the Hind River, Clooneigh River, River Shannon and the Royal Canal. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the Hind River and the River Shannon. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = |
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Roscommon town and Longford town. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | = | = |
-| SEA Theme | Summary of the Potential Effects Associated with Corridor 14 Roscommon to Longford | A | B |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a ringfort (RO040-024) and bridge (RO040-024). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a Catholic Church (Reg. No. 31940001), ritual site / holy well (RO036-048002-) and a bridge (RO040-024). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
@@ -7465,7 +7461,6 @@ qualities and intrinsic character of the landscape.
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including the River Slaney, Avoca Estuary, River Bann, River Banoge, River Inch, Ballyduff Stream, River Redcross and Rathnew Stream. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the River Slaney, Avoca Estuary, River Inch, Templerainy Stream and the Three-mile Water stream. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = |
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Enniscorthy and Wicklow town. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | = | = |
-| SEA Theme | Summary of the Potential Effects Associated with Corridor 51 Enniscorthy to Wicklow | A | B |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a fulacht fia (WX020-095), burial (WX020-001005-) and burnt mound (WI045-015). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a fulacht fia (WX020-095), burial (WX020-001005-) and a prehistoric site (WI036-027- ). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
@@ -16210,8 +16205,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | creating new | the water column and in river vegetation will not arise. Research suggests this would |
 |  |  | infrastructure in | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | the most | d. A noise impact assessment of bridge construction regarding SPA birds, salmon, |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | constrained | lamprey and otter will be required, and potentially mitigation (such as seasonal |
 |  |  | sections, or | restrictions on working, alternative construction methods or noise control techniques) |
 |  |  | using standard | to ensure no significant effect on the population of either species. |
@@ -16242,8 +16235,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | is potential for |  |
 |  |  | any new cycle |  |
 |  |  | route |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | construction to |  |
 |  |  | affect |  |
 |  |  | functionally |  |
@@ -16274,8 +16265,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | shifting dunes |  |
 |  |  | along the |  |
 |  |  | shoreline with |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | Ammophila |  |
 |  |  | arenaria (white |  |
 |  |  | dunes), fixed |  |
@@ -16511,7 +16500,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | salmon and |  |
 |  |  |  | otter. |  |
 |  |  |  | In all three |  |
-| and Name | | partially within the 4km NCN | of potential |  |
 |  | | Proposed Corridor | impacts |  |
 |  |  |  | cases it would |  |
 |  |  |  | not be possible |  |
@@ -16647,8 +16635,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | sections, or | e. Water quality protection measures will be required as well as a hydrological study to |
 |  |  | using standard | confirm any new construction would not affect special interest features that are |
 |  |  | mitigation | hydrologically sensitive (e.g. alluvial woodland). |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | methods). Parts | f. Lighting should be avoided in areas that are currently unlit unless it can be |
 |  |  | of the 4km | demonstrated that there would be no adverse effect on site integrity. |
 |  |  | corridor within |  |
@@ -16781,8 +16767,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Collooney the | far back from the bank top to ensure passage of otter along the banks is not prevented; |
 |  |  | entire 4km | c. The soffit of the bridge should be sufficiently high that significant shading impacts on |
 |  |  | corridor | the water column and in river vegetation will not arise. Research suggests this would |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | traverses the | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | Unshin River | d. A noise impact assessment of bridge construction regarding salmon and otter will be |
 |  |  | SAC. The SAC is | required, and potentially mitigation (such as seasonal restrictions on working, |
@@ -16882,8 +16866,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | of the 4km | confirm any new construction would not affect special interest features that are |
 |  |  | corridor lie | hydrologically sensitive (e.g. alluvial woodland). |
 |  |  | within 2km of | f. Lighting should be avoided in areas that are currently unlit unless it can be |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | Lough Conn and | demonstrated that there would be no adverse effect on site integrity. |
 |  |  | Lough Cullin |  |
 |  |  | SPA. Since | If detailed design work indicates that a new crossing of the River Moy SAC or Lough |
@@ -16914,8 +16896,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Lough Cullin |  |
 |  |  | SPA. The SAC is |  |
 |  |  | designated for |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | its lowland hay |  |
 |  |  | meadows, |  |
 |  |  | active raised |  |
@@ -17086,8 +17066,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | the most | the water column and in river vegetation will not arise. Research suggests this would |
 |  |  | constrained | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | sections, or | d. A noise impact assessment of bridge construction regarding salmon, lamprey and |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | using standard | otter will be required, and potentially mitigation (such as seasonal restrictions on |
 |  |  | mitigation | working, alternative construction methods or noise control techniques) to ensure no |
 |  |  | methods). The | significant effect on the population of either species. |
@@ -17268,8 +17246,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | rather than |  |
 |  |  | creating new |  |
 |  |  | infrastructure in |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | the most |  |
 |  |  | constrained |  |
 |  |  | sections, or |  |
@@ -17476,8 +17452,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | infrastructure in |  |
 |  |  | the most |  |
 |  |  | constrained |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | sections, or |  |
 |  |  | using standard |  |
 |  |  | mitigation |  |
@@ -17578,8 +17552,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | for its wet | demonstrated that there would be no adverse effect on site integrity. |
 |  |  | heaths with |  |
 |  |  | Erica tetralix, | If detailed design work indicates that any improvements to the existing road through |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | blanket bogs | the Slieve Bloom Mountains SAC/SPA or a new crossing of the River Nore would not be |
 |  |  | and alluvial | possible without an adverse effect on site integrity, the Corridor should be revised, such |
 |  |  | forests with | as to end before Portlaoise to demonstrate no adverse effect on site integrity. |
@@ -17712,8 +17684,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | boundary. At | alternative construction methods or noise control techniques) to ensure no significant |
 |  |  | Templedew the | effect on the population of either species. |
 |  |  | entire 4km | e. Water quality protection measures will be required as well as a hydrological study to |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | corridor crosses | confirm any new construction would not affect special interest features that are |
 |  |  | the River | hydrologically sensitive (e.g. alluvial woodland). |
 |  |  | Shannon | f. Lighting should be avoided in areas that are currently unlit unless it can be |
@@ -17948,8 +17918,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | designated for |  |
 |  |  |  | mobile species |  |
 |  |  |  | that may make |  |
-| and Name | | partially within the 4km NCN | of potential |  |
-|  |  | Proposed Corridor | impacts |  |
 |  |  |  | use of habitat |  |
 |  |  |  | outside the SPA |  |
 |  |  |  | boundary there |  |
@@ -18085,8 +18053,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Shanbally the | b. Any abutments must be located outside the river channel and must be set sufficiently |
 |  |  | entire 4km | far back from the bank top to ensure passage of otter along the banks is not prevented; |
 |  |  | corridor | c. The soffit of the bridge should be sufficiently high that significant shading impacts on |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | traverses the | the water column and in river vegetation will not arise. Research suggests this would |
 |  |  | Lower River | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | Shannon SAC. | d. A noise impact assessment of bridge construction regarding hen harrier, otter and |
@@ -18573,8 +18539,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | infrastructure |  |
 |  |  | rather than |  |
 |  |  | creating new |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | infrastructure in |  |
 |  |  | the most |  |
 |  |  | constrained |  |
@@ -19007,8 +18971,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | could arise if | habitats and loss of habitat is greater than trivial; this is relevant because very little land |
 |  |  |  | the final route | is required for a cycle route. In such a situation wintering bird surveys to determine use |
 |  |  |  | ran within | of the habitats by SPA birds may be required and, if necessary, appropriate mitigation |
-| and Name | | partially within the 4km NCN | of potential |  |
-|  |  | Proposed Corridor | impacts |  |
 |  |  |  | 200m of a | provided to ensure no adverse effect on the integrity of the European site before the |
 |  |  |  | European site, | works are consented. |
 |  |  |  | these impacts |  |
@@ -19039,7 +19001,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | River Shannon |  |
 |  |  |  | SAC and Lower |  |
 |  |  |  | River Suir SAC. |  |
-| and Name | | partially within the 4km NCN | of potential |  |
 |  | | Proposed Corridor | impacts |  |
 |  |  |  | However, any |  |
 |  |  |  | impact on |  |
@@ -19424,8 +19385,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | of the 4km |  |
 |  |  |  | corridor lies |  |
 |  |  |  | within 2km of |  |
-| and Name | | partially within the 4km NCN | of potential |  |
-|  |  | Proposed Corridor | impacts |  |
 |  |  |  | Tramore Back |  |
 |  |  |  | Strand SPA. |  |
 |  |  |  | Since this site is |  |
@@ -19561,8 +19520,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | cycle route will |  |
 |  |  | be created (e.g. |  |
 |  |  | utilising existing |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | infrastructure |  |
 |  |  | rather than |  |
 |  |  | creating new |  |
@@ -20441,8 +20398,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | cycle route will |  |
 |  |  | be created (e.g. |  |
 |  |  | utilising existing |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | infrastructure |  |
 |  |  | rather than |  |
 |  |  | creating new |  |
@@ -20613,7 +20568,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | Since this site is |  |
 |  |  |  | designated for |  |
 |  |  |  | mobile species |  |
-| and Name | | partially within the 4km NCN | of potential |  |
 | Proposed Corridor | impacts |  |
 |  |  |  | that may make |  |
 |  |  |  | use of habitat |  |
@@ -21374,8 +21328,6 @@ Graphic from page 1055
 |  |  | rather than |  |
 |  |  | creating new |  |
 |  |  | infrastructure in |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | the most |  |
 |  |  | constrained |  |
 |  |  | sections, or |  |

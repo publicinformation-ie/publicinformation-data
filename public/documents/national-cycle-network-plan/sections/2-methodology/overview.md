@@ -6802,8 +6802,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | creating new | the water column and in river vegetation will not arise. Research suggests this would |
 |  |  | infrastructure in | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | the most | d. A noise impact assessment of bridge construction regarding SPA birds, salmon, |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | constrained | lamprey and otter will be required, and potentially mitigation (such as seasonal |
 |  |  | sections, or | restrictions on working, alternative construction methods or noise control techniques) |
 |  |  | using standard | to ensure no significant effect on the population of either species. |
@@ -6834,8 +6832,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | is potential for |  |
 |  |  | any new cycle |  |
 |  |  | route |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | construction to |  |
 |  |  | affect |  |
 |  |  | functionally |  |
@@ -6866,8 +6862,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | shifting dunes |  |
 |  |  | along the |  |
 |  |  | shoreline with |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | Ammophila |  |
 |  |  | arenaria (white |  |
 |  |  | dunes), fixed |  |
@@ -7103,7 +7097,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | salmon and |  |
 |  |  |  | otter. |  |
 |  |  |  | In all three |  |
-| and Name | | partially within the 4km NCN | of potential |  |
 |  | | Proposed Corridor | impacts |  |
 |  |  |  | cases it would |  |
 |  |  |  | not be possible |  |
@@ -7239,8 +7232,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | sections, or | e. Water quality protection measures will be required as well as a hydrological study to |
 |  |  | using standard | confirm any new construction would not affect special interest features that are |
 |  |  | mitigation | hydrologically sensitive (e.g. alluvial woodland). |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | methods). Parts | f. Lighting should be avoided in areas that are currently unlit unless it can be |
 |  |  | of the 4km | demonstrated that there would be no adverse effect on site integrity. |
 |  |  | corridor within |  |
@@ -7373,8 +7364,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Collooney the | far back from the bank top to ensure passage of otter along the banks is not prevented; |
 |  |  | entire 4km | c. The soffit of the bridge should be sufficiently high that significant shading impacts on |
 |  |  | corridor | the water column and in river vegetation will not arise. Research suggests this would |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | traverses the | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | Unshin River | d. A noise impact assessment of bridge construction regarding salmon and otter will be |
 |  |  | SAC. The SAC is | required, and potentially mitigation (such as seasonal restrictions on working, |
@@ -7474,8 +7463,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | of the 4km | confirm any new construction would not affect special interest features that are |
 |  |  | corridor lie | hydrologically sensitive (e.g. alluvial woodland). |
 |  |  | within 2km of | f. Lighting should be avoided in areas that are currently unlit unless it can be |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | Lough Conn and | demonstrated that there would be no adverse effect on site integrity. |
 |  |  | Lough Cullin |  |
 |  |  | SPA. Since | If detailed design work indicates that a new crossing of the River Moy SAC or Lough |
@@ -7506,8 +7493,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Lough Cullin |  |
 |  |  | SPA. The SAC is |  |
 |  |  | designated for |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | its lowland hay |  |
 |  |  | meadows, |  |
 |  |  | active raised |  |
@@ -7678,8 +7663,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | the most | the water column and in river vegetation will not arise. Research suggests this would |
 |  |  | constrained | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | sections, or | d. A noise impact assessment of bridge construction regarding salmon, lamprey and |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | using standard | otter will be required, and potentially mitigation (such as seasonal restrictions on |
 |  |  | mitigation | working, alternative construction methods or noise control techniques) to ensure no |
 |  |  | methods). The | significant effect on the population of either species. |
@@ -7860,8 +7843,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | rather than |  |
 |  |  | creating new |  |
 |  |  | infrastructure in |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | the most |  |
 |  |  | constrained |  |
 |  |  | sections, or |  |
@@ -8068,8 +8049,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | infrastructure in |  |
 |  |  | the most |  |
 |  |  | constrained |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | sections, or |  |
 |  |  | using standard |  |
 |  |  | mitigation |  |
@@ -8170,8 +8149,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | for its wet | demonstrated that there would be no adverse effect on site integrity. |
 |  |  | heaths with |  |
 |  |  | Erica tetralix, | If detailed design work indicates that any improvements to the existing road through |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | blanket bogs | the Slieve Bloom Mountains SAC/SPA or a new crossing of the River Nore would not be |
 |  |  | and alluvial | possible without an adverse effect on site integrity, the Corridor should be revised, such |
 |  |  | forests with | as to end before Portlaoise to demonstrate no adverse effect on site integrity. |
@@ -8304,8 +8281,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | boundary. At | alternative construction methods or noise control techniques) to ensure no significant |
 |  |  | Templedew the | effect on the population of either species. |
 |  |  | entire 4km | e. Water quality protection measures will be required as well as a hydrological study to |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | corridor crosses | confirm any new construction would not affect special interest features that are |
 |  |  | the River | hydrologically sensitive (e.g. alluvial woodland). |
 |  |  | Shannon | f. Lighting should be avoided in areas that are currently unlit unless it can be |
@@ -8540,8 +8515,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | designated for |  |
 |  |  |  | mobile species |  |
 |  |  |  | that may make |  |
-| and Name | | partially within the 4km NCN | of potential |  |
-|  |  | Proposed Corridor | impacts |  |
 |  |  |  | use of habitat |  |
 |  |  |  | outside the SPA |  |
 |  |  |  | boundary there |  |
@@ -8677,8 +8650,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Shanbally the | b. Any abutments must be located outside the river channel and must be set sufficiently |
 |  |  | entire 4km | far back from the bank top to ensure passage of otter along the banks is not prevented; |
 |  |  | corridor | c. The soffit of the bridge should be sufficiently high that significant shading impacts on |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | traverses the | the water column and in river vegetation will not arise. Research suggests this would |
 |  |  | Lower River | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | Shannon SAC. | d. A noise impact assessment of bridge construction regarding hen harrier, otter and |
@@ -9165,8 +9136,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | infrastructure |  |
 |  |  | rather than |  |
 |  |  | creating new |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | infrastructure in |  |
 |  |  | the most |  |
 |  |  | constrained |  |
@@ -9599,8 +9568,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | could arise if | habitats and loss of habitat is greater than trivial; this is relevant because very little land |
 |  |  |  | the final route | is required for a cycle route. In such a situation wintering bird surveys to determine use |
 |  |  |  | ran within | of the habitats by SPA birds may be required and, if necessary, appropriate mitigation |
-| and Name | | partially within the 4km NCN | of potential |  |
-|  |  | Proposed Corridor | impacts |  |
 |  |  |  | 200m of a | provided to ensure no adverse effect on the integrity of the European site before the |
 |  |  |  | European site, | works are consented. |
 |  |  |  | these impacts |  |
@@ -9631,7 +9598,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | River Shannon |  |
 |  |  |  | SAC and Lower |  |
 |  |  |  | River Suir SAC. |  |
-| and Name | | partially within the 4km NCN | of potential |  |
 |  | | Proposed Corridor | impacts |  |
 |  |  |  | However, any |  |
 |  |  |  | impact on |  |
@@ -10016,8 +9982,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | of the 4km |  |
 |  |  |  | corridor lies |  |
 |  |  |  | within 2km of |  |
-| and Name | | partially within the 4km NCN | of potential |  |
-|  |  | Proposed Corridor | impacts |  |
 |  |  |  | Tramore Back |  |
 |  |  |  | Strand SPA. |  |
 |  |  |  | Since this site is |  |
@@ -10153,8 +10117,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | cycle route will |  |
 |  |  | be created (e.g. |  |
 |  |  | utilising existing |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | infrastructure |  |
 |  |  | rather than |  |
 |  |  | creating new |  |
@@ -11033,8 +10995,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | cycle route will |  |
 |  |  | be created (e.g. |  |
 |  |  | utilising existing |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | infrastructure |  |
 |  |  | rather than |  |
 |  |  | creating new |  |
@@ -11205,7 +11165,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | Since this site is |  |
 |  |  |  | designated for |  |
 |  |  |  | mobile species |  |
-| and Name | | partially within the 4km NCN | of potential |  |
 | Proposed Corridor | impacts |  |
 |  |  |  | that may make |  |
 |  |  |  | use of habitat |  |
@@ -11966,8 +11925,6 @@ Graphic from page 1055
 |  |  | rather than |  |
 |  |  | creating new |  |
 |  |  | infrastructure in |  |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | the most |  |
 |  |  | constrained |  |
 |  |  | sections, or |  |
