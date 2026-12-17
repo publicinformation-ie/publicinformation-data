@@ -21,11 +21,11 @@ A **three-way fan-in**, resolved by path — the shared runner passes exactly on
 |---|---|---|
 | `assemble_html/output.json` | `--input` (required) | Sections tree, `publishable`, `blocking_errors`, `coverage`, converter provenance, `bundle_dir` |
 | `assemble_html/bundles/<slug>/` | `record.bundle_dir` | Section `.html` files and `assets/*.webp` copied into the bundle |
-| `detect_structure/output.json` | sibling | `detection_method`, chapter `order` |
+| `detect_structure/output.json` | sibling | `detection_method`, chapter `order`/printed `number`, tree titles/`title_source`/`artefact_title`, `printed_contents` |
 | `fetch_pdfs/output.json` | sibling | `title`, `url`, `public_body_id`, `publisher`, `published_date`, `source_sha256`, `built_at` (`fetched_at`), `hold`, policy fields |
-| `documents.yml` | `load_documents()` | each document's curated `companions`, read directly so an edit takes effect without a forced re-fetch |
+| `documents.yml` | `load_documents()` | each document's curated `companions` and `section_titles`, read directly so an edit takes effect without a forced re-fetch |
 | `check_companions/output.json` | sibling | `last_checked_at`, `check_outcome` per pending companion, keyed by `(kind, landing_url)`; absent → null |
-| `build_action_files/<doc_slug>/actions.json` | sibling (`ACTIONS_STEP`) | `in_annex` flags for `expected_action_count`; absent → null. The step does not exist yet (change `publish-climate-action-plan-chapter-actions`), so the count is null for every document today |
+| `build_action_files/<doc_slug>/actions.json` | sibling (`ACTIONS_STEP`) | `in_annex` flags for companion `expected_action_count`, and `chapter_slug`/`section_slug`/`sector` for `toc.json` `action_count` `action_count_by_theme`; absent → null |
 
 A document `assemble_html` marked `publishable: false` is skipped and listed under `index.json`'s `failed` (`reason: "not_publishable"`, the blocking error types and pages in `message`). A `hold` in `documents.yml` wins over it (`reason: "held"`). Any other per-document build failure (a missing asset, a `bundle_dir` outside `assemble_html/`) logs `PublishBundlesFailed` and skips just that document.
 
@@ -49,14 +49,17 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 |---|---|
 | `bundle.tar.gz` | — |
 | `meta.json` | yes |
+| `toc.json` | yes (compact JSON) |
 | `llms.txt` | yes |
 | `full.html` | yes |
 | `full.md` | yes |
+| `sections/<chapter-slug>/<section-slug>.md` | no (loose only; stale `.md` files removed) |
 
-### Bundle interior (contract 3.2.0 §4)
+### Bundle interior (contract 3.3.0 §4)
 
 ```
 meta.json
+toc.json
 llms.txt
 full.html
 full.md
@@ -66,12 +69,15 @@ assets/<asset-id>.webp
 ```
 
 - `meta.json` is written with sorted keys. Document-level `converter`, `converter_version`, `converter_config_sha256` come from `assemble_html`; `coverage` is `{page_count, gaps, overlaps, furniture_pages, accepted_text_loss, accepted_image_loss}`. `companions` (3.2.0) is the curated list from `documents.yml` plus `expected_action_count`, with no check results, so a check never changes `bundle_sha256`. A resumed run rebuilds any document whose companions differ from its cached `output.json` entry. Section files carry no frontmatter.
+- Titles resolve in `contract_meta()`/`_resolve_titles()`: curated `section_titles` (`override`), then a non-artefact tree/printed title (`source`/`override`), then the first non-artefact `h2`–`h4` heading (`derived`), then a page label (`derived`). Synthetic `overview` sections inherit their chapter; `front-matter` is `derived`/`high`. `title_confidence` is `low` for derived titles and dominant unstructured nodes (>=90% of document words), which log informational `DominantUnstructuredNode` with numbered-heading candidates. Sections within a chapter are published in source-page order; chapters carry printed `number` and positional `order`.
 - `style.css` is the sections-only bundle stylesheet (`STYLESHEET` in `process.py`: bare element selectors from the section subset plus `h1`/`h5`/`h6` — no `body`/`a`/`code`, combinators, classes or pseudo-classes since 3.1.0), also embedded in `full.html`, followed there by the separate `FULL_PAGE_CSS` page-frame rule. The library `index.html` uses its own `INDEX_CSS` (document rules plus page chrome). Bundles carry `style.css`; loose files do not (the embedded copy makes loose `full.html` standalone).
+- `toc.json` is built from `meta.json` (`build_toc()`) so the two agree; it carries no assets, has fixed keys and no timestamps, and is written as compact sorted-key JSON so it stays smaller than `meta.json`. `printed_contents` comes from `detect_structure`. `action_count` and `action_count_by_theme` are null without `actions.json`.
+- `word_count` is the visible words in the section HTML with every tag boundary a separator (`html_word_counts` in `assemble_html/cut.py`); `table_word_count` is the subset inside `<table>`, and chapter totals sum their sections.
 - `full.html` is a complete standalone document (doctype, head with charset/title, the embedded bundle stylesheet and the separate frame rule) whose body is the sections concatenated: `h1` document, `h2` chapter, `h3` section title, section headings shifted down two levels (`h2`->`h4`, `h3`->`h5`, `h4`->`h6`). The wrapping happens at write time only; `full.md` is derived from the unwrapped fragment.
 - `full.md` is **derived** from `full.html` by the pinned `markdownify` (`requirements.txt`; its output is part of `bundle_sha256`, so bumping it changes every bundle). ATX headings, `-` bullets, pipe tables; a `colspan=N` cell keeps its text in the first column and is padded with N-1 empty cells, `rowspan` is not expressed, a literal `|` in a cell is escaped.
 - `llms.txt` links the section `.html` files and credits the converter by name and version ("Converted with Marker 1.10.2").
 - `figure_count` counts distinct `f` assets only. Only assets referenced by some section's `assets` list are copied.
-- `full.html`, `full.md`, `llms.txt` and `meta.json` are also written loose beside `bundle.tar.gz`.
+- `full.html`, `full.md`, `llms.txt`, `meta.json` and `toc.json` are also written loose beside `bundle.tar.gz`; each section's Markdown is written loose at its `md_file` path (`sections/<chapter-slug>/<section-slug>.md`).
 - Tar-entry names and `doc_slug` are validated against `..` and leading `/` before use.
 
 ## Guards
@@ -104,8 +110,11 @@ A refusal by the first run of the check changes neither `public/documents/` nor 
   |---|---|---|
   | `PublishBundlesFailed` | document | Missing referenced asset, or any other per-document build failure. The document is skipped and the rest of the batch still runs; not marked processed, so a later run retries it |
   | `PublishBundlesSlugChanged` | document | The candidate section slug set differs from the currently published bundle's (design D8). That document fails with reason `slug_changed`, its existing published directory is left untouched, and other documents still publish. Pass `--allow-slug-changes` only for an intentional restructure |
+  | `UnknownSectionTitleSlug` | document | `section_titles` names a slug the published tree does not contain; informational, the document publishes without that title |
+  | `ConflictingTitleOverride` | document | Both `section_titles` and `override.json` set a title for the same slug; `section_titles` wins, logged |
+  | `DominantUnstructuredNode` | document | Informational: a chapter/section holds 90% or more of the document's words without structure; reports its word share and numbered-heading re-split candidates; boundaries are unchanged |
 
-- `public/documents/` — generated, gitignored, local-only (not published).
+- `public/documents/` — generated bundle, meta, `toc.json` and loose section Markdown output published by Pages from `public/`; review the diff before merging to `main`.
 
 ## Flags
 
