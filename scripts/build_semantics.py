@@ -28,7 +28,7 @@ for _p in (REPO_ROOT, REPO_ROOT / "src"):
     if str(_p) not in sys.path:
         sys.path.insert(0, str(_p))
 
-from src.lib import foi_vocab_sync, semantic_bindings as sb, vocab_registry as vr, vocabulary_publish as vp  # noqa: E402
+from src.lib import foi_vocab_sync, metric_defs, semantic_bindings as sb, vocab_registry as vr, vocabulary_publish as vp  # noqa: E402
 
 SEMANTICS_DIR = "reference/semantics"
 
@@ -77,7 +77,18 @@ def render_bindings(repo: Path, schemes: list[vp.Scheme], *, require_review: boo
         raise SemanticsError("bindings.yml: " + "; ".join(problems[:10]) + (f" (+{len(problems) - 10} more)" if len(problems) > 10 else ""))
     doc = sb.build_bindings_doc(bindings, vocabs, reviewed_by=reviewed_by(raw, "bindings.yml", require_review=require_review),
                                 last_verified=str(raw["last_verified"]))
-    return {"semantics/bindings.json": (json.dumps(doc, indent=2, ensure_ascii=False) + "\n").encode("utf-8")}
+    out = {"semantics/bindings.json": (json.dumps(doc, indent=2, ensure_ascii=False) + "\n").encode("utf-8")}
+    metrics = metric_defs.build_metrics_doc(repo, bindings, vocabs, reviewed_by=metrics_reviewer(repo, require_review=require_review))
+    out["semantics/metrics.json"] = (json.dumps(metrics, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    return out
+
+
+def metrics_reviewer(repo: Path, *, require_review: bool) -> str | None:
+    """Every metrics source file needs a review record; the reviewer is the one named in all of them."""
+    names = set()
+    for src in metric_defs.load_sources(repo):
+        names.add(reviewed_by(src, f"metrics/{src['_file']}", require_review=require_review))
+    return sorted(n for n in names if n)[0] if any(names) else None
 
 
 def load_schemes(repo: Path, *, require_review: bool = True) -> list[vp.Scheme]:
@@ -118,7 +129,7 @@ def write(repo: Path, *, require_review: bool = True) -> list[str]:
     for scheme in load_schemes(repo, require_review=require_review):
         if vp.publish(repo / "public", scheme, bound_datasets=bound_datasets(repo, scheme.id)):
             written.append(scheme.id)
-    for rel in ("semantics/bindings.json",):
+    for rel in ("semantics/bindings.json", "semantics/metrics.json"):
         if rel in rendered:
             target = repo / "public" / rel
             if not target.exists() or target.read_bytes() != rendered[rel]:
