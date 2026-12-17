@@ -20,6 +20,7 @@
     dct:relation <https://data.publicinformation.ie/dataset/documents> ;
     dct:relation <https://data.publicinformation.ie/dataset/foi-disclosures> ;
     dct:relation <https://data.publicinformation.ie/dataset/motions> ;
+    dct:relation <https://data.publicinformation.ie/dataset/public-body-actions> ;
     dct:relation <https://data.publicinformation.ie/dataset/spc-meetings> ;
     dct:relation <https://data.publicinformation.ie/dataset/staff-numbers> ;
     dct:relation <https://data.publicinformation.ie/dataset/transport-raci> ;

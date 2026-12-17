@@ -496,7 +496,7 @@ documents:
       format: xlsx
       sha256: "223a97833251700db9926576033250841568cc5a76aa4961f4166d7fced9c5c2"
     expected_status_counts:   # post-exclusion, as published; enforced by transform_public_body_actions
-      Complete: 35
+      Complete: 36
       Delayed: 24
 
   - doc_slug: climate-action-plan-2023-q3-progress-report
@@ -516,7 +516,7 @@ documents:
       format: xlsx
       sha256: "1584197ab56913ed7ceda56647108ac6a32710bc8d7c69cf2a80b1f61fe9ad87"
     expected_status_counts:   # post-exclusion, as published; enforced by transform_public_body_actions
-      Complete: 23
+      Complete: 24
       Delayed: 42
 
   - doc_slug: climate-action-plan-2023-q4-progress-report

@@ -2,9 +2,67 @@
 
 ## MODIFIED Requirements
 
+### Requirement: Printed flags are separated from identity and preserved
+
+A reference printed with recognised flag suffixes SHALL be identified without them. The recognised flags are `*` and `(NR)` (non_reportable), `**` (duplicate), and `(TF)` or a bare `TF` after a space (taskforce), in any combination and order; spaces around the `/` separators are removed from the canonical identity. Every published action SHALL carry `action_reference_printed` (the reference as printed, whitespace-normalised) and `action_flags`, a list drawn from the closed set `non_reportable`, `duplicate`, `taskforce`. An unrecognised suffix SHALL NOT be stripped. Recognising a new flag is a reviewed change to this requirement.
+
+#### Scenario: Flagged reference
+
+- **WHEN** an annex prints `TR/23/46(TF)` or `TR/24/4 (TF)`
+- **THEN** the action is identified as `TR/23/46` (or `TR/24/4`), `action_reference_printed` is `TR/23/46(TF)` (or `TR/24/4 (TF)`), and `action_flags` is `[taskforce]`
+
+#### Scenario: Combined flags
+
+- **WHEN** an annex prints `RE/23/2*` or `TR/23/26**(TF)`
+- **THEN** the actions are identified as `RE/23/2` with `action_flags` `[non_reportable]` and `TR/23/26` with `action_flags` `[duplicate, taskforce]`
+
+#### Scenario: Unflagged reference
+
+- **WHEN** an action's reference carries no flag, including every ordinal reference
+- **THEN** its `action_flags` is empty
+
+#### Scenario: Same action printed both ways
+
+- **WHEN** one source prints `TR/23/46(TF)` and another prints `TR/23/46`, or the CAP 2024 Plan prints `TR/24/17 TF` and the annex prints `TR/24/17 (TF)`
+- **THEN** both resolve to the single actions `TR/23/46` and `TR/24/17`, and both printed forms appear in `id_variants` for the action in `actions.json`
+
+#### Scenario: Bare TF and NR flags
+
+- **WHEN** the CAP 2024 Plan prints `TR/24/8 (TF)` and `TR/24/23 (NR)`
+- **THEN** their canonical references are `TR/24/8` with `[taskforce]` and `TR/24/23` with `[non_reportable]`, and their `action_reference_printed` values keep the printed forms
+
+#### Scenario: Unrecognised suffix
+
+- **WHEN** a reference carries a parenthesised suffix other than a recognised flag, such as `EL/23/4(X)`
+- **THEN** it is not stripped, and the row is excluded and logged with the raw reference
+
+### Requirement: Sub-actions are actions in their own right
+
+A sub-action (a reference ending in a letter, as its own segment or attached to the final number) SHALL be published as its own action, distinct from its parent and any sibling letter. Attached and slashed spellings of one sub-action SHALL resolve to one action, with the identity taken from the form the edition's action source declares (`EL/23/10/A`, not `EL/23/10A`) and both spellings recorded as variants. Its parent is the reference with that letter removed. Where the parent is a published action of the same edition, the dataset SHALL record a `part_of` relationship from sub-action to parent; otherwise the sub-action publishes without one.
+
+#### Scenario: Parent published
+
+- **WHEN** both `EL/23/6` and `EL/23/6/A` are published actions of one edition
+- **THEN** a `part_of` relationship links `…#EL/23/6/A` to `…#EL/23/6`
+
+#### Scenario: Letter attached to the number
+
+- **WHEN** CAP 2023's action source prints `EL/23/10/A` and a progress-report annex prints `EL/23/10A`
+- **THEN** the action is `…#EL/23/10/A`, the observation joins it, `id_variants` lists both spellings, and a `part_of` relationship links it to `…#EL/23/10`
+
+#### Scenario: Distinct lettered actions
+
+- **WHEN** CAP 2023 prints `CP/23/4`, `CP/23/4/A` and `CP/23/4/B`
+- **THEN** three actions publish with those distinct identities and no action overwrites another
+
+#### Scenario: Parent not published
+
+- **WHEN** `EL/23/6/A` is published and `EL/23/6` is not
+- **THEN** `EL/23/6/A` is published and no `part_of` relationship is emitted for it
+
 ### Requirement: Existing editions are unaffected
 
-Adding a plan chapter action source SHALL NOT change the actions, status observations or relationships already published for any other edition, apart from the representation changes recorded in this contract: `action_number` becoming text, the addition of `action_reference_printed` and `action_flags`, the addition of `in_annex`, `in_annex_source`, `chapter_slug`, `section_slug`, `sector` and `recurring`, the correction of quarter-code deadlines such as "Q 4 2024", and the replacement of incorrect same-reference automatic `carried_forward_to` edges with `shares_reference_with` edges (listed in the changelog).
+Adding a plan chapter action source SHALL NOT change the actions, status observations or relationships already published for any other edition, apart from the representation changes recorded in this contract: `action_number` becoming text, the addition of `action_reference_printed` and `action_flags`, the addition of `in_annex`, `in_annex_source`, `chapter_slug`, `section_slug`, `sector` and `recurring`, the correction of quarter-code deadlines such as "Q 4 2024", the recovery of status observations whose attached sub-action spelling now resolves (`EL/23/10/A`, `EL/23/10/B`), and the replacement of incorrect same-reference automatic `carried_forward_to` edges with `shares_reference_with` edges (listed in the changelog).
 
 #### Scenario: Transport editions after the CAP editions are added
 
@@ -14,7 +72,7 @@ Adding a plan chapter action source SHALL NOT change the actions, status observa
 #### Scenario: Existing rows after chapter actions are added
 
 - **WHEN** the dataset is republished with the CAP25 Plan's chapter actions and the CAP26/27 actions added
-- **THEN** every row published by the previous release is present with the same values in every existing column, and only gains the four new columns
+- **THEN** every row published by the previous release is present with the same values in every existing column, and only gains the six new columns
 
 ## ADDED Requirements
 
@@ -112,28 +170,19 @@ A printed reference reused in two editions SHALL NOT automatically become a line
 - **WHEN** `action_relationships.yml` records one lineage edge with evidence
 - **THEN** that edge is published, and the six incorrect automatic edges are replaced as listed in the changelog
 
-### Requirement: Printed flags are recorded apart from the action ID
-
-Flags such as `(TF)`, bare `TF`, `(NR)`, `*` and `**` SHALL be recorded as action flags and SHALL NOT enter the canonical `id`. Attached and slashed sub-action letters SHALL be variants only when the declaring edition publishes one form; each printed lettered action stays distinct. Duplicate references across editions SHALL remain identifiable through plan-scoped `action_id`s, with no collision overwriting one another.
-
-#### Scenario: Trailing flag
-
-- **WHEN** a table prints `TR/24/17 TF`
-- **THEN** `action_flags` records the flag, `id` is `TR/24/17`, and `action_reference_printed` keeps `TR/24/17 TF`
-
-#### Scenario: Distinct lettered actions
-
-- **WHEN** CAP 2023 prints `CP/23/4`, `CP/23/4/A` and `CP/23/4/B`
-- **THEN** three actions are published with distinct `action_id`s and no action overwrites another
-
 ### Requirement: Quarter-code deadlines are normalised and recurring schedules marked
 
-Spaced quarter codes such as "Q 4 2024" SHALL be parsed as the stated quarter, not the whole year. Multi-quarter codes such as "Q1 and Q3" and annual schedules such as "Q2 and Q4 Annually" SHALL be parsed and marked `recurring: true`. Where two editions state different due dates for the same action, the disagreement SHALL be surfaced, not silently resolved.
+Spaced quarter codes such as "Q 4 2024" SHALL be parsed as the stated quarter, not the whole year. Multi-quarter codes such as "Q1 and Q3" and annual schedules such as "Q2 and Q4 Annually" SHALL be parsed as recurring schedules (precision `annual`, no date bounds) and marked `recurring: true`. Where two editions state different due dates for the same action, the disagreement SHALL be surfaced, not silently resolved.
 
 #### Scenario: Spaced quarter code
 
 - **WHEN** a table prints "Q 4 2024"
 - **THEN** `original_deadline_end` is quarter 4 of 2024, and `original_deadline_raw` keeps the printed text
+
+#### Scenario: Quarter schedule recurring
+
+- **WHEN** a table prints "Q1 and Q3" or "Q2 and Q4 Annually"
+- **THEN** the deadline has precision `annual` with no start or end, and `recurring` is true
 
 #### Scenario: Cross-edition due disagreement
 
@@ -142,7 +191,7 @@ Spaced quarter codes such as "Q 4 2024" SHALL be parsed as the stated quarter, n
 
 ### Requirement: Sector codes and recurring schedules are published on every action
 
-Every action SHALL carry `sector` (a code from `cap-sector-taxonomy`, or empty when unmapped) and `recurring` (true or false). `id_variants` SHALL list every distinct printed spelling of the action's reference when more than one appears across the corpus.
+Every action SHALL carry `sector` (a code from `cap-sector-taxonomy`, or empty when unmapped) and `recurring` (true or false). `recurring` SHALL be true only for a repeating schedule. Distinct printed spellings of an action's reference are published in the `id_variants` of its row in a published document's `actions.json` (`bundle-action-files`).
 
 #### Scenario: Sector code populated
 
@@ -157,4 +206,4 @@ Every action SHALL carry `sector` (a code from `cap-sector-taxonomy`, or empty w
 #### Scenario: Recurring schedule marked
 
 - **WHEN** a CAP action's deadline is printed "Q2 and Q4 Annually"
-- **THEN** its `recurring` is true and `id_variants` lists any other printed spellings of its reference
+- **THEN** its `recurring` is true

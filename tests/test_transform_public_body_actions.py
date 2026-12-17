@@ -255,7 +255,7 @@ def test_an_empty_reported_raw_may_have_a_null_precision():
 
 
 def test_the_new_columns_are_appended_in_order():
-    assert transform.ACTION_FIELDS[-5:] == [
+    assert transform.ACTION_FIELDS[-11:-6] == [
         "action_text_clean", "original_deadline_label",
         "original_deadline_milestones",
         "action_reference_printed", "action_flags"]
@@ -318,7 +318,7 @@ def test_an_observation_links_to_its_actions_uri():
 
 
 def test_output_lands_in_both_the_versioned_and_latest_directories():
-    assert transform.OUTPUT_DIR == "public/v3.3.0/public-body-actions"
+    assert transform.OUTPUT_DIR == "public/v3.4.0/public-body-actions"
     assert transform.LATEST_DIR == "public/latest/public-body-actions"
 
 
@@ -523,3 +523,167 @@ def test_merge_stated_deadlines_rejects_duplicate_stated_keys():
               "stated_deadline_end": "2026-12-31", "stated_deadline_quote": "Underway"}
     with pytest.raises(ValueError, match="duplicate stated-deadline key"):
         transform.merge_stated_deadlines([observation(1)], [record, dict(record)])
+
+
+# --- dataset 3.4.0: annex membership, placement, sector, recurring ------------
+
+NEW_FIELDS = ["in_annex", "in_annex_source", "chapter_slug", "section_slug",
+              "sector", "recurring"]
+
+
+def test_the_action_table_ends_with_the_six_new_columns():
+    assert transform.ACTION_FIELDS[-6:] == NEW_FIELDS
+
+
+def test_booleans_render_as_true_and_false_and_null_as_empty():
+    rows = transform.build_action_rows([
+        action(1, in_annex=True, recurring=False, sector="transport",
+               in_annex_source="annex-document", chapter_slug="c", section_slug="s"),
+        action(2, in_annex=None, recurring=None)])
+    assert rows[0]["in_annex"] == "true" and rows[0]["recurring"] == "false"
+    assert rows[1]["in_annex"] == "" and rows[1]["recurring"] == ""
+    assert rows[0]["sector"] == "transport"
+    assert rows[1]["chapter_slug"] == ""
+
+
+def test_the_csv_text_of_a_boolean_is_never_python_text():
+    text = transform.render_csv(transform.ACTION_FIELDS,
+                                transform.build_action_rows([action(1, in_annex=True)]))
+    text = text.decode("utf-8") if isinstance(text, bytes) else text
+    assert "True" not in text and "False" not in text
+
+
+def test_jsonld_keeps_booleans_as_booleans():
+    data = transform.transform_to_jsonld(
+        [action(1, in_annex=True, recurring=False)], [], [])
+    node = data["@graph"][0]
+    assert node["in_annex"] is True and node["recurring"] is False
+
+
+def test_the_dataset_directory_is_3_4_0():
+    assert transform.OUTPUT_DIR == "public/v3.4.0/public-body-actions"
+
+
+def actions_file(slug, *rows):
+    return {"doc_slug": slug, "actions": [dict(r) for r in rows]}
+
+
+def file_row(number, **overrides):
+    row = {"action_id": f"{PLAN}#{number}", "text": "Do a thing",
+           "in_annex": None, "in_annex_source": None, "chapter_slug": "ch",
+           "section_slug": "sec", "sector": None,
+           "original_due": {"start": "2024-10-01", "end": "2024-12-31",
+                            "precision": "quarter"},
+           "recurring": False}
+    row.update(overrides)
+    return row
+
+
+def test_placement_comes_from_the_own_rows_of_the_action_files():
+    files = {PLAN: actions_file(PLAN, file_row(1, chapter_slug="chapter-6", section_slug="overview"))}
+    placed = transform.attach_placement([action(1), action(2)], files)
+    assert (placed[0]["chapter_slug"], placed[0]["section_slug"]) == ("chapter-6", "overview")
+    assert (placed[1]["chapter_slug"], placed[1]["section_slug"]) == (None, None)
+
+
+def test_a_joined_row_never_places_the_annex_action():
+    annex = "smp-annex"
+    files = {PLAN: actions_file(PLAN, file_row(1, action_id=f"{annex}#1",
+                                               chapter_slug="plan-chapter"))}
+    placed = transform.attach_placement([action(1, plan_slug=annex, action_id=f"{annex}#1")],
+                                        files)
+    assert placed[0]["chapter_slug"] is None
+
+
+def test_attach_placement_does_not_change_its_input():
+    files = {PLAN: actions_file(PLAN, file_row(1))}
+    source = [action(1)]
+    transform.attach_placement(source, files)
+    assert "chapter_slug" not in source[0]
+
+
+def release(actions, files):
+    return transform.check_action_files(transform.attach_placement(actions, files), files)
+
+
+def test_a_matching_action_file_passes_the_release_check():
+    files = {PLAN: actions_file(PLAN, file_row(1, text="Do a thing"))}
+    assert release([action(1)], files) == []
+
+
+def test_an_action_file_row_with_no_release_action_is_an_orphan():
+    files = {PLAN: actions_file(PLAN, file_row(1), file_row(7))}
+    violations = release([action(1)], files)
+    assert len(violations) == 1 and "smp-2022-2025#7" in violations[0]
+
+
+def test_an_own_row_that_differs_from_the_release_is_reported_per_field():
+    files = {PLAN: actions_file(PLAN, file_row(
+        1, text="Other text", in_annex=True, sector="transport", recurring=True,
+        original_due=None))}
+    violations = release([action(1, in_annex=False, sector="energy")], files)
+    text = " ".join(violations)
+    for field in ("text", "in_annex", "sector", "recurring", "original_due"):
+        assert field in text, field
+
+
+def test_a_joined_row_is_only_checked_for_existence():
+    annex = "smp-annex"
+    row = file_row(1, action_id=f"{annex}#1", text="The Plan's own wording",
+                   chapter_slug="plan-chapter")
+    files = {PLAN: actions_file(PLAN, row)}
+    annex_action = action(1, plan_slug=annex, action_id=f"{annex}#1")
+    assert release([annex_action], files) == []
+    assert release([action(1)], files) != []
+
+
+def test_an_orphan_aborts_publication_and_writes_nothing(tmp_path):
+    files = {PLAN: actions_file(PLAN, file_row(9))}
+    with pytest.raises(transform.InvariantViolation, match="smp-2022-2025#9"):
+        transform.publish_all([action(1)], [], [], {}, VOCABULARIES["status"],
+                              VOCABULARIES["relationship"], output_dir=tmp_path / "out",
+                              ttl_path=tmp_path / "d.ttl", action_files=files)
+    assert not (tmp_path / "out").exists()
+
+
+def test_publish_all_writes_the_placed_slugs(tmp_path, monkeypatch):
+    files = {PLAN: actions_file(PLAN, file_row(1, chapter_slug="chapter-6"))}
+    ttl = tmp_path / "d.ttl"
+    ttl.write_text('dct:modified "2020-01-01"^^xsd:date ;\n')
+    transform.publish_all([action(1)], [], [], {}, VOCABULARIES["status"],
+                          VOCABULARIES["relationship"], output_dir=tmp_path,
+                          ttl_path=ttl, action_files=files)
+    rows = list(csv.DictReader((tmp_path / "actions.csv").open(encoding="utf-8")))
+    assert rows[0]["chapter_slug"] == "chapter-6"
+
+
+def test_the_due_date_disagreements_are_listed_for_the_release_check():
+    errors = [{"error_type": "DueDateDisagreement",
+               "error_message": "EL/24/3 original Q3 2024, stated Q2 2024",
+               "context": {"action_id": "cap#EL/24/3"}},
+              {"error_type": "OutOfEditionReference", "error_message": "x", "context": {}}]
+    lines = transform.due_date_disagreements(errors)
+    assert len(lines) == 1 and "EL/24/3" in lines[0]
+
+
+def test_jsonld_carries_the_new_membership_placement_sector_and_recurring_fields():
+    data = transform.transform_to_jsonld([action(
+        1, in_annex=True, in_annex_source="annex-document", chapter_slug="chapter-6",
+        section_slug="overview", sector="transport", recurring=True)], [], [])
+    node = data["@graph"][0]
+    assert node["in_annex"] is True
+    assert node["in_annex_source"] == "annex-document"
+    assert (node["chapter_slug"], node["section_slug"]) == ("chapter-6", "overview")
+    assert node["sector"] == "transport"
+    assert node["recurring"] is True
+
+
+def test_the_actions_csv_keeps_the_3_3_0_columns_as_a_prefix():
+    assert transform.ACTION_FIELDS[:23] == [
+        "action_id", "public_body_id", "plan_slug", "plan_title", "source_url",
+        "action_number", "action_text", "original_deadline_raw",
+        "original_deadline_start", "original_deadline_end",
+        "original_deadline_precision", "original_deadline_confidence",
+        "original_timeline_raw", "lead", "support", "output", "source_page",
+        "source_ref", "action_text_clean", "original_deadline_label",
+        "original_deadline_milestones", "action_reference_printed", "action_flags"]
