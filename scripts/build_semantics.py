@@ -27,7 +27,7 @@ for _p in (REPO_ROOT, REPO_ROOT / "src"):
     if str(_p) not in sys.path:
         sys.path.insert(0, str(_p))
 
-from src.lib import vocabulary_publish as vp  # noqa: E402
+from src.lib import foi_vocab_sync, vocabulary_publish as vp  # noqa: E402
 
 SEMANTICS_DIR = "reference/semantics"
 
@@ -42,7 +42,7 @@ def scheme_paths(repo: Path) -> list[Path]:
 
 def hidden_label_sources(scheme_id: str) -> dict[str, list[str]]:
     """Code-derived aliases per notation for schemes whose membership is checked against code maps."""
-    return {}
+    return foi_vocab_sync.hidden_labels(scheme_id)
 
 
 def bound_datasets(repo: Path, scheme_id: str) -> list[str]:
@@ -56,6 +56,8 @@ def load_schemes(repo: Path, *, require_review: bool = True) -> list[vp.Scheme]:
     for path, scheme in zip(scheme_paths(repo), schemes):
         if scheme.id != path.stem:
             raise vp.SchemeError(f"{path.name}: scheme id '{scheme.id}' must match the file name")
+        if scheme.id in (foi_vocab_sync.STATUS_SCHEME, foi_vocab_sync.REQUESTER_SCHEME):
+            foi_vocab_sync.check_canonical_agreement(scheme, foi_vocab_sync.canonical_values(scheme.id))
     return schemes
 
 

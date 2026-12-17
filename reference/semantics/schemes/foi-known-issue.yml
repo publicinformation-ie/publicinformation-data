@@ -1,0 +1,41 @@
+# DRAFT definitions of the FOI known-issue types; needs the user's review (task 3.4).
+# One concept per issue_type seen in published known_issues entries.
+scheme:
+  id: foi-known-issue
+  title: "FOI known-issue type"
+  scope_note: >-
+    The `issue_type` values in the `known_issues` entries of published FOI disclosure rows. Each entry
+    is an extraction-confidence signal recorded where the pipeline could not map a cell to a canonical
+    value or date; an empty list means none were flagged, not that the row is verified. The published
+    schema declares `known_issues` as strings while the per-body files hold {field, issue_type,
+    raw_value} objects; that mismatch is documented in the bindings and is not fixed here.
+  license: "https://creativecommons.org/licenses/by/4.0/"
+  steward: "PublicInformation.ie"
+  version: "1.0.0"
+  issued: "2026-12-17"
+  status: draft
+  changelog:
+    - version: "1.0.0"
+      date: "2026-12-17"
+      note: "First release: four issue types seen in published rows."
+concepts:
+  - notation: UnrecognizedRequesterType
+    label: "Unrecognized requester type"
+    status: active
+    definition: "The requester cell held text that the pipeline's requester-type map does not recognise; the raw text is kept in the entry's raw_value and `requester_type` carries no canonical value."
+    scope_note: "Occurs on the field requester_type."
+  - notation: UnrecognizedDecisionStatus
+    label: "Unrecognized decision status"
+    status: active
+    definition: "The decision cell held text that the pipeline's status map does not recognise; the raw text is kept in the entry's raw_value and `decision_status` carries no canonical value."
+    scope_note: "Occurs on the field decision_status."
+  - notation: UnparseableDate
+    label: "Unparseable date"
+    status: active
+    definition: "A date cell held a value with digits that the pipeline could not parse as a date; the date field is left blank and the raw text is kept in raw_value."
+    scope_note: "Occurs on the fields date_received and decision_date."
+  - notation: TextInDateColumn
+    label: "Text in date column"
+    status: active
+    definition: "A date cell held text with no digits, such as a header fragment or a description, which cannot be a date; the date field is left blank and the raw text is kept in raw_value."
+    scope_note: "Occurs on the fields date_received and decision_date."

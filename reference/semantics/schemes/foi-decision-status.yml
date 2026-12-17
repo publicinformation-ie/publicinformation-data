@@ -1,0 +1,61 @@
+# DRAFT definitions of the nine canonical FOI decision statuses; needs the user's review (task 3.4).
+# Membership and aliases come from src/lib/status_map.py; only the meaning is written here.
+scheme:
+  id: foi-decision-status
+  title: "FOI decision status"
+  scope_note: >-
+    The nine canonical outcomes the pipeline assigns to the `decision_status` field of FOI
+    disclosure logs. Each describes a category as public bodies report it, after the pipeline
+    maps their wording to a canonical value; it is not a harmonised legal scale, and bodies
+    differ in what they log under each outcome.
+  license: "https://creativecommons.org/licenses/by/4.0/"
+  steward: "PublicInformation.ie"
+  version: "1.0.0"
+  issued: "2026-12-17"
+  status: draft
+  changelog:
+    - version: "1.0.0"
+      date: "2026-12-17"
+      note: "First release: nine canonical decision statuses and their known raw spellings."
+concepts:
+  - notation: granted
+    label: "Granted"
+    status: active
+    definition: "The body reports that the request was granted in full: the records sought were released."
+  - notation: refused
+    label: "Refused"
+    status: active
+    definition: "The body reports that the request was refused: access to the records was denied, whether on an exemption, because no records exist, or because the request was invalid."
+    scope_note: "Bodies log refusals for different reasons under this one label, so a count of Refused does not measure any single ground."
+  - notation: part-granted
+    label: "Part-Granted"
+    status: active
+    definition: "The body reports that the request was granted in part: some records or parts of records were released and others withheld."
+  - notation: withdrawn
+    label: "Withdrawn"
+    status: active
+    definition: "The body reports that the request was withdrawn by the requester, or closed without a decision after the requester did not progress it."
+    scope_note: "Some bodies use this label when the request was withdrawn and dealt with outside FOI; the pipeline keeps those spellings under Withdrawn, and Handled outside of FOI is a separate category."
+  - notation: handled-outside-of-foi
+    label: "Handled outside of FOI"
+    status: active
+    definition: "The body reports that the request was dealt with outside the FOI process, for example because the information was provided informally or under another access regime."
+  - notation: transferred
+    label: "Transferred"
+    status: active
+    definition: "The body reports that the request was transferred to another public body, so this body made no decision on it."
+  - notation: deemed-refused
+    label: "Deemed Refused"
+    status: active
+    definition: "The body reports that the request is treated as refused because no decision was given within the statutory time limit, or a required fee was not paid."
+    scope_note: "A deemed refusal is a lapse of time, not a decision on the merits; it is counted separately from Refused."
+  - notation: personal
+    label: "Personal"
+    status: active
+    definition: "The body logs the request only as a personal request, for the requester's own records, without a published outcome."
+    scope_note: "Not a decision outcome: it records the type of request. The log carries no grant or refusal for these rows."
+  - notation: unknown
+    label: "Unknown"
+    status: active
+    definition: "No final outcome is available in the log: the request is still open, extended, queried, on hold, or the status cell was blank or unusable."
+    scope_note: "Unknown is not a refusal and not a grant. Exclude it from outcome rates, as with any missingness state."

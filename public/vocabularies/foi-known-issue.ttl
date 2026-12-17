@@ -1,0 +1,52 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pi: <https://data.publicinformation.ie/ns/terms#> .
+
+<https://data.publicinformation.ie/ns/foi-known-issue>
+    a skos:ConceptScheme ;
+    dct:title "FOI known-issue type"@en ;
+    skos:scopeNote "The `issue_type` values in the `known_issues` entries of published FOI disclosure rows. Each entry is an extraction-confidence signal recorded where the pipeline could not map a cell to a canonical value or date; an empty list means none were flagged, not that the row is verified. The published schema declares `known_issues` as strings while the per-body files hold {field, issue_type, raw_value} objects; that mismatch is documented in the bindings and is not fixed here."@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:creator "PublicInformation.ie" ;
+    dct:issued "2026-12-17"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    pi:status "draft" ;
+    skos:hasTopConcept <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedRequesterType>, <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedDecisionStatus>, <https://data.publicinformation.ie/ns/foi-known-issue#UnparseableDate>, <https://data.publicinformation.ie/ns/foi-known-issue#TextInDateColumn> .
+
+<https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedRequesterType>
+    a skos:Concept ;
+    skos:notation "UnrecognizedRequesterType" ;
+    skos:prefLabel "Unrecognized requester type"@en ;
+    skos:definition "The requester cell held text that the pipeline's requester-type map does not recognise; the raw text is kept in the entry's raw_value and `requester_type` carries no canonical value."@en ;
+    skos:scopeNote "Occurs on the field requester_type."@en ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-known-issue> .
+
+<https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedDecisionStatus>
+    a skos:Concept ;
+    skos:notation "UnrecognizedDecisionStatus" ;
+    skos:prefLabel "Unrecognized decision status"@en ;
+    skos:definition "The decision cell held text that the pipeline's status map does not recognise; the raw text is kept in the entry's raw_value and `decision_status` carries no canonical value."@en ;
+    skos:scopeNote "Occurs on the field decision_status."@en ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-known-issue> .
+
+<https://data.publicinformation.ie/ns/foi-known-issue#UnparseableDate>
+    a skos:Concept ;
+    skos:notation "UnparseableDate" ;
+    skos:prefLabel "Unparseable date"@en ;
+    skos:definition "A date cell held a value with digits that the pipeline could not parse as a date; the date field is left blank and the raw text is kept in raw_value."@en ;
+    skos:scopeNote "Occurs on the fields date_received and decision_date."@en ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-known-issue> .
+
+<https://data.publicinformation.ie/ns/foi-known-issue#TextInDateColumn>
+    a skos:Concept ;
+    skos:notation "TextInDateColumn" ;
+    skos:prefLabel "Text in date column"@en ;
+    skos:definition "A date cell held text with no digits, such as a header fragment or a description, which cannot be a date; the date field is left blank and the raw text is kept in raw_value."@en ;
+    skos:scopeNote "Occurs on the fields date_received and decision_date."@en ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-known-issue> .

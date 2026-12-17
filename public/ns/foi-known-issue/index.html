@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FOI known-issue type — PublicInformation.ie</title>
+<link rel="alternate" type="application/json" title="FOI known-issue type (JSON)" href="../../vocabularies/foi-known-issue.json">
+<link rel="alternate" type="text/csv" title="FOI known-issue type (CSV)" href="../../vocabularies/foi-known-issue.csv">
+<link rel="describedby" type="application/ld+json" title="FOI known-issue type (CSVW metadata)" href="../../vocabularies/foi-known-issue.csv-metadata.json">
+<link rel="alternate" type="text/turtle" title="FOI known-issue type (Turtle)" href="../../vocabularies/foi-known-issue.ttl">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         max-width: 64rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; line-height: 1.6; }
+  a { color: #0645ad; text-decoration: none; }
+  section.concept { border-top: 1px solid #ddd; padding-top: 0.5rem; }
+  section.concept:target { background: #fffbe0; }
+  code { background: #f2f2f2; padding: 0.1em 0.35em; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>FOI known-issue type</h1>
+<p class="lead">The `issue_type` values in the `known_issues` entries of published FOI disclosure rows. Each entry is an extraction-confidence signal recorded where the pipeline could not map a cell to a canonical value or date; an empty list means none were flagged, not that the row is verified. The published schema declares `known_issues` as strings while the per-body files hold {field, issue_type, raw_value} objects; that mismatch is documented in the bindings and is not fixed here.</p>
+<p>Version 1.0.0 (draft); steward: PublicInformation.ie; 4 terms. Every term has the URI <code>https://data.publicinformation.ie/ns/foi-known-issue#&lt;notation&gt;</code>.</p>
+<h2>Downloads</h2>
+<ul>
+  <li><a href="../../vocabularies/foi-known-issue.json">JSON</a></li>
+  <li><a href="../../vocabularies/foi-known-issue.csv">CSV</a> (<a href="../../vocabularies/foi-known-issue.csv-metadata.json">CSVW metadata</a>)</li>
+  <li><a href="../../vocabularies/foi-known-issue.ttl">Turtle (SKOS)</a></li>
+  <li><a href="../../vocabularies/foi-known-issue.md">Markdown</a></li>
+</ul>
+<h2>Terms</h2>
+<section class="concept" id="UnrecognizedRequesterType">
+<h3>Unrecognized requester type <code>UnrecognizedRequesterType</code></h3>
+<p>The requester cell held text that the pipeline&#x27;s requester-type map does not recognise; the raw text is kept in the entry&#x27;s raw_value and `requester_type` carries no canonical value.</p>
+<p><strong>Scope:</strong> Occurs on the field requester_type.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="UnrecognizedDecisionStatus">
+<h3>Unrecognized decision status <code>UnrecognizedDecisionStatus</code></h3>
+<p>The decision cell held text that the pipeline&#x27;s status map does not recognise; the raw text is kept in the entry&#x27;s raw_value and `decision_status` carries no canonical value.</p>
+<p><strong>Scope:</strong> Occurs on the field decision_status.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="UnparseableDate">
+<h3>Unparseable date <code>UnparseableDate</code></h3>
+<p>A date cell held a value with digits that the pipeline could not parse as a date; the date field is left blank and the raw text is kept in raw_value.</p>
+<p><strong>Scope:</strong> Occurs on the fields date_received and decision_date.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="TextInDateColumn">
+<h3>Text in date column <code>TextInDateColumn</code></h3>
+<p>A date cell held text with no digits, such as a header fragment or a description, which cannot be a date; the date field is left blank and the raw text is kept in raw_value.</p>
+<p><strong>Scope:</strong> Occurs on the fields date_received and decision_date.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+</body>
+</html>

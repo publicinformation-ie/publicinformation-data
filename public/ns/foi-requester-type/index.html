@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FOI requester type — PublicInformation.ie</title>
+<link rel="alternate" type="application/json" title="FOI requester type (JSON)" href="../../vocabularies/foi-requester-type.json">
+<link rel="alternate" type="text/csv" title="FOI requester type (CSV)" href="../../vocabularies/foi-requester-type.csv">
+<link rel="describedby" type="application/ld+json" title="FOI requester type (CSVW metadata)" href="../../vocabularies/foi-requester-type.csv-metadata.json">
+<link rel="alternate" type="text/turtle" title="FOI requester type (Turtle)" href="../../vocabularies/foi-requester-type.ttl">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         max-width: 64rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; line-height: 1.6; }
+  a { color: #0645ad; text-decoration: none; }
+  section.concept { border-top: 1px solid #ddd; padding-top: 0.5rem; }
+  section.concept:target { background: #fffbe0; }
+  code { background: #f2f2f2; padding: 0.1em 0.35em; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>FOI requester type</h1>
+<p class="lead">The sixteen canonical requester categories the pipeline assigns to the `requester_type` field of FOI disclosure logs. They are the categories public bodies use, not a harmonised scale: several overlap (Journalist and Media; Individual, Member of the Public and Public; Personal and Non-Personal), are not merged, and must not be summed as if they were distinct groups.</p>
+<p>Version 1.0.0 (draft); steward: PublicInformation.ie; 16 terms. Every term has the URI <code>https://data.publicinformation.ie/ns/foi-requester-type#&lt;notation&gt;</code>.</p>
+<h2>Downloads</h2>
+<ul>
+  <li><a href="../../vocabularies/foi-requester-type.json">JSON</a></li>
+  <li><a href="../../vocabularies/foi-requester-type.csv">CSV</a> (<a href="../../vocabularies/foi-requester-type.csv-metadata.json">CSVW metadata</a>)</li>
+  <li><a href="../../vocabularies/foi-requester-type.ttl">Turtle (SKOS)</a></li>
+  <li><a href="../../vocabularies/foi-requester-type.md">Markdown</a></li>
+</ul>
+<h2>Terms</h2>
+<section class="concept" id="journalist">
+<h3>Journalist <code>journalist</code></h3>
+<p>A requester the body records as a journalist.</p>
+<p><strong>Scope:</strong> Overlaps Media: bodies use either label for press requests. The two are not merged; do not treat them as disjoint or sum them as distinct groups.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="other">
+<h3>Other <code>other</code></h3>
+<p>A requester the body records as other, or simply as an applicant, without a more specific category.</p>
+<p><strong>Scope:</strong> A residual category whose content differs between bodies.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="member-of-the-public">
+<h3>Member of the Public <code>member-of-the-public</code></h3>
+<p>A requester the body records as a member of the public.</p>
+<p><strong>Scope:</strong> Overlaps Individual and Public. They are not merged; do not sum them as if disjoint.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="non-personal">
+<h3>Non-Personal <code>non-personal</code></h3>
+<p>A request the body records as non-personal: for information that is not about the requester.</p>
+<p><strong>Scope:</strong> Describes the kind of request rather than the kind of requester, and is the counterpart of Personal.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="client">
+<h3>Client <code>client</code></h3>
+<p>A requester the body records as a client of the body or of its services.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="business-interest-group">
+<h3>Business/Interest Group <code>business-interest-group</code></h3>
+<p>A requester the body records as a business, company or interest group.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="elected-oireachtas">
+<h3>Elected-Oireachtas <code>elected-oireachtas</code></h3>
+<p>A requester the body records as a member of the Oireachtas or a public representative acting through the Oireachtas.</p>
+<p><strong>Scope:</strong> Overlaps Elected-Unknown: some bodies record only &#x27;public representative&#x27;.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="elected-councillor">
+<h3>Elected-Councillor <code>elected-councillor</code></h3>
+<p>A requester the body records as a local authority councillor.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="elected-unknown">
+<h3>Elected-Unknown <code>elected-unknown</code></h3>
+<p>A requester the body records as an elected representative or politician without saying at which level.</p>
+<p><strong>Scope:</strong> May include Oireachtas members and councillors; do not add it to Elected-Oireachtas or Elected-Councillor.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="media">
+<h3>Media <code>media</code></h3>
+<p>A requester the body records as media, press or a reporter.</p>
+<p><strong>Scope:</strong> Overlaps Journalist. The two are not merged; do not treat them as disjoint or sum them as distinct groups.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="individual">
+<h3>Individual <code>individual</code></h3>
+<p>A requester the body records as an individual or private individual.</p>
+<p><strong>Scope:</strong> Overlaps Member of the Public and Public. They are not merged; do not sum them as if disjoint.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="personal">
+<h3>Personal <code>personal</code></h3>
+<p>A request the body records as personal: for information about the requester.</p>
+<p><strong>Scope:</strong> Describes the kind of request rather than the kind of requester, and is the counterpart of Non-Personal.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="staff">
+<h3>Staff <code>staff</code></h3>
+<p>A requester the body records as one of its own staff.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="public">
+<h3>Public <code>public</code></h3>
+<p>A requester the body records simply as the public.</p>
+<p><strong>Scope:</strong> Overlaps Member of the Public and Individual. They are not merged; do not sum them as if disjoint.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="solicitor">
+<h3>Solicitor <code>solicitor</code></h3>
+<p>A requester the body records as a solicitor or legal firm, including one acting for a client.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="appellant">
+<h3>Appellant <code>appellant</code></h3>
+<p>A person appealing a decision, such as a licensing decision, who is recorded by the body as an appellant.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+</body>
+</html>
