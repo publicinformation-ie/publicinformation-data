@@ -1,6 +1,8 @@
 import hashlib
 import socket
 import ssl
+import time
+import urllib.error
 import urllib.request
 
 import pytest
@@ -58,9 +60,34 @@ def _online() -> bool:
         return False
 
 
+def _get_meath_page(attempts: int = 3):
+    """Fetch the Meath page with verification on.
+
+    Only transient connection resets/timeouts are retried. A TLS/certificate
+    failure is never retried or turned into a skip: it fails the test
+    immediately, so a real certificate problem is not hidden.
+    """
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(MEATH_SPC_PAGE, context=build_ssl_context(),
+                                        timeout=30) as resp:
+                return resp.status, resp.read().decode("utf-8", "replace")
+        except urllib.error.URLError as exc:
+            transient = isinstance(exc.reason, (ConnectionResetError, ConnectionAbortedError,
+                                                socket.timeout, TimeoutError))
+            if not transient or attempt == attempts - 1:
+                raise
+            time.sleep(2 * (attempt + 1))
+        except (ConnectionResetError, ConnectionAbortedError,
+                socket.timeout, TimeoutError):
+            if attempt == attempts - 1:
+                raise
+            time.sleep(2 * (attempt + 1))
+    raise AssertionError("unreachable")
+
+
 @pytest.mark.skipif(not _online(), reason="offline: cannot reach www.meath.ie")
 def test_meath_page_fetches_with_verification_on():
-    with urllib.request.urlopen(MEATH_SPC_PAGE, context=build_ssl_context(), timeout=30) as resp:
-        assert resp.status == 200
-        body = resp.read().decode("utf-8", "replace")
+    status, body = _get_meath_page()
+    assert status == 200
     assert "Transportation and Urban Regeneration" in body
