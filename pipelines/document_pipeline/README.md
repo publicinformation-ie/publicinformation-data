@@ -169,6 +169,33 @@ documents:
       draft-1: Progress report
 ```
 
+- `text_alternatives`, `status_glyphs`, `infographic_subset` — optional, any document. Curated text for content that the converter publishes only as an image. Use the document's own wording and never paraphrase. `text_alternatives` is a list of `{page, caption, columns, rows, source_pages}`: a table that stands in for a diagram on `page`. Every row must have one cell per column, and an empty cell means the document does not say. `assemble_html` renders it as `<table data-page="N">` with a `<caption>` right after the page's last image, gives the first image the caption as `alt`, and turns OCR'd headings on that page into paragraphs. A page with no image, or beyond the page count, is the blocking error `TextAlternativeUnmatched`. `status_glyphs` maps a glyph name to a status word (for example `tick: Delivered`). `assemble_html` replaces a mapped glyph cell with bracketed text such as `[Delivered]`, and logs `UnmappedStatusGlyph` for a glyph with no mapping. `infographic_subset` is `{page, statement, count}` for a page that shows a subset of actions. The statement must be text that the document states. `assemble_html` renders it as a caption after the image and in the image `alt`. Do not declare it when the source does not state the subset. A curator must review each entry against the PDF. This block is validated by `tests/test_documents.py`:
+
+<!-- text-alternatives-example -->
+```yaml
+documents:
+  - doc_slug: example-plan-2026
+    title: "Example Plan 2026"
+    url: "https://example.org/example-plan-2026.pdf"
+    policy_id: greater-dublin-area-transport-strategy
+    policy_role: action-plan
+    text_alternatives:
+      - page: 35
+        caption: "Governance structure (Figure, Chapter 4)"
+        columns: [Body, Role]
+        rows:
+          - [Government, "Sets overall policy"]
+          - [Delivery Board, "Monitors progress"]
+        source_pages: [34, 35, 36]
+    status_glyphs:
+      tick: Delivered
+      cross: Delayed
+    infographic_subset:
+      page: 12
+      statement: "24 high impact actions"
+      count: 24
+```
+
 **`policy_id` and the policy inventory.** `policy_id` must resolve against the merged policy inventory: every `input_plans_<domain>.md` file in this directory (`input_plans_transport.md`, `input_plans_climate.md`) is parsed by `policies.py` and merged into one namespace, each record carrying its `domain`. A `policy_id` defined by two files is process-fatal, and `number` is row order *within its own file* — never an identifier across domains. Datasets built from the inventory filter to their own domain (`scripts/transform_transport_policies.py` publishes `domain == "transport"` only), so adding a domain does not change another domain's published dataset. Annual plans are editions of one policy: the single `climate-action-plan` policy holds the CAP23–CAP25 plan PDFs and their progress reports.
 
 **A `primary` plan document is not an action source.** Only `policy_role: action-plan` documents are read by `extract_actions`; a `primary` plan (such as each Climate Action Plan PDF) is bundled and published as a document but skipped with "not an action plan", so it contributes nothing to the actions dataset. Declaring a document `action-plan` is a deliberate, separate curation decision.

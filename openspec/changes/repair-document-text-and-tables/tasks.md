@@ -69,8 +69,8 @@
 
 ## 7. Curated text alternatives
 
-- [ ] 7.1 Add failing `test_documents.py` cases: `text_alternatives` is an allowed key; rows must match `columns` in length; `page` and `source_pages` must be within the page count. Implement the validation in `documents.py`. Verify the tests pass.
-- [ ] 7.2 Add failing render tests:
+- [x] 7.1 Add failing `test_documents.py` cases: `text_alternatives` is an allowed key; rows must match `columns` in length; `page` and `source_pages` must be within the page count. Implement the validation in `documents.py`. Verify the tests pass.
+- [x] 7.2 Add failing render tests:
   - The text alternative is rendered as `<table data-page="35">` with `<caption>` and `th scope="col"`, right after the page's last image.
   - The first image gets the caption as `alt`.
   - OCR'd headings on the page become `p`.
@@ -79,7 +79,7 @@
   Implement it. Verify the tests pass.
 - [ ] 7.3 Transcribe the CAP26/27 p.35 governance chart from the PDF into `documents.yml`, using the design D8 draft as a start. Check each cell against pp.34–37. Fill "Reports to" only where the chart or text shows it. Verify the owner reviews the entry, and that the bundle's chapter-4 section contains the table and `p035-f01` has a non-empty `alt`.
 - [ ] 7.4 Curate `text_alternatives` for the review's other named figures (Figs 5.1, 5.2, 15.1; "Gap to Target"): locate each figure page from `documents.yml`/the audit, transcribe its data from the PDF text layer or point to the adjacent published table, cite `source_pages`, and verify the owner reviews each entry. Do not add a wider sweep.
-- [ ] 7.5 Document `text_alternatives`, `status_glyphs` and `infographic_subset` in `pipelines/document_pipeline/README.md` (registry keys). Verify the examples there validate.
+- [x] 7.5 Document `text_alternatives`, `status_glyphs` and `infographic_subset` in `pipelines/document_pipeline/README.md` (registry keys). Verify the examples there validate.
 
 ## 8. Recall-neutral guard and switches
 
