@@ -5,6 +5,7 @@ loudly: a malformed entry here is the one condition in this pipeline that is
 process-fatal, because every downstream step is keyed on doc_slug and a bad
 slug would corrupt published URLs.
 """
+import datetime
 import json
 import re
 from pathlib import Path
@@ -24,7 +25,7 @@ _OPTIONAL = ("publisher", "public_body_id", "published_date", "role",
              "reports_on", "expected_action_count", "expected_status_counts",
              "status_source", "hold", "ocr_pages", "action_table_layout",
              "reference_corrections", "status_annex", "graphic_pages",
-             "converter_options", "table_format")
+             "converter_options", "table_format", "companions")
 
 VALID_ROLES = ("plan", "report")
 # Where a report's machine-readable status detail lives, when not in its PDF.
@@ -47,6 +48,15 @@ VALID_CONVERTERS = ("marker", "docling")
 # Converter options the pipeline sets itself; a document may not override them.
 MANAGED_CONVERTER_OPTIONS = ("output_format", "page_range")
 VALID_POLICY_ROLES = ("primary", "action-plan", "progress-report")
+# Companion documents: documents a source document refers to, which the
+# publisher may not have released yet (see README "companions").
+VALID_COMPANION_KINDS = ("annex-of-actions", "appendix", "other")
+VALID_COMPANION_STATUSES = ("pending", "published")
+# Action details a companion is expected to supply. The web turns these codes
+# into words; never add free text here.
+VALID_COMPANION_FIELDS = ("lead", "deadline", "output", "kpi", "steps", "stakeholders")
+_COMPANION_REQUIRED = ("kind", "title", "landing_url", "status", "evidence", "checked_on")
+_COMPANION_OPTIONAL = ("doc_slug", "expected_fields")
 
 
 class InvalidDocumentRole(ValueError):
@@ -84,6 +94,105 @@ def converter_option_keys(converter: str) -> set:
     except (OSError, ValueError) as exc:
         raise ValueError(f"{path} is unreadable: {exc}") from exc
     return set(config)
+
+
+def _iso_date(value) -> str | None:
+    """`value` as a YYYY-MM-DD string if it is a real calendar date, else None.
+
+    YAML reads an unquoted 2026-12-17 as a date object and a quoted one as a
+    string; both are accepted.
+    """
+    if isinstance(value, datetime.datetime):
+        return None
+    if isinstance(value, datetime.date):
+        return value.isoformat()
+    if isinstance(value, str) and DATE_RE.match(value):
+        try:
+            return datetime.date.fromisoformat(value).isoformat()
+        except ValueError:
+            return None
+    return None
+
+
+def _validate_companions(companions, name: str) -> list:
+    """Validate one entry's `companions` list and return it normalised.
+
+    Each companion becomes {kind, title, landing_url, status, doc_slug,
+    evidence, checked_on, expected_fields}: doc_slug None when absent,
+    checked_on a YYYY-MM-DD string, expected_fields [] when absent.
+    Cross-entry rules (a published companion's doc_slug exists) are checked
+    by the caller once every slug is known.
+    """
+    if not isinstance(companions, list) or not companions:
+        raise ValueError(f"{name} has companions {companions!r}; must be a non-empty list")
+    normalised = []
+    seen = set()
+    for item in companions:
+        if not isinstance(item, dict):
+            raise ValueError(f"{name} has companion {item!r}; must be a mapping")
+        unknown = set(item) - set(_COMPANION_REQUIRED) - set(_COMPANION_OPTIONAL)
+        if unknown:
+            raise ValueError(
+                f"{name} has companion with unknown key(s) {sorted(unknown)}; allowed: "
+                f"{list(_COMPANION_REQUIRED + _COMPANION_OPTIONAL)}")
+        if item.get("kind") not in VALID_COMPANION_KINDS:
+            raise ValueError(
+                f"{name} has companion kind {item.get('kind')!r}; must be one of "
+                f"{VALID_COMPANION_KINDS}")
+        status = item.get("status")
+        if status not in VALID_COMPANION_STATUSES:
+            raise ValueError(
+                f"{name} has companion status {status!r}; must be one of "
+                f"{VALID_COMPANION_STATUSES}")
+        for key in ("title", "evidence"):
+            value = item.get(key)
+            if not isinstance(value, str) or not value.strip():
+                raise ValueError(
+                    f"{name} has companion {key} {value!r}; must be a non-empty string"
+                    + (" quoting the source" if key == "evidence" else ""))
+        landing_url = item.get("landing_url")
+        if (not isinstance(landing_url, str)
+                or not landing_url.startswith(("http://", "https://"))):
+            raise ValueError(
+                f"{name} has companion landing_url {landing_url!r}; must be http(s)")
+        checked_on = _iso_date(item.get("checked_on"))
+        if checked_on is None:
+            raise ValueError(
+                f"{name} has companion checked_on {item.get('checked_on')!r}; must be "
+                f"an ISO date YYYY-MM-DD")
+        doc_slug = item.get("doc_slug")
+        if status == "pending" and doc_slug is not None:
+            raise ValueError(
+                f"{name} has companion doc_slug {doc_slug!r} with status pending; a "
+                f"pending companion has no document yet")
+        if status == "published" and (not isinstance(doc_slug, str) or not doc_slug):
+            raise ValueError(
+                f"{name} has a published companion with no doc_slug; a published "
+                f"companion must name its documents.yml entry")
+        expected = item.get("expected_fields", [])
+        if "expected_fields" in item and (
+                not isinstance(expected, list) or not expected
+                or any(f not in VALID_COMPANION_FIELDS for f in expected)
+                or len(set(expected)) != len(expected)):
+            raise ValueError(
+                f"{name} has companion expected_fields {expected!r}; must be a non-empty "
+                f"list of unique values from {VALID_COMPANION_FIELDS}")
+        key = (item["kind"], landing_url)
+        if key in seen:
+            raise ValueError(
+                f"{name} has duplicate companion {item['kind']} at {landing_url}")
+        seen.add(key)
+        normalised.append({
+            "kind": item["kind"],
+            "title": item["title"],
+            "landing_url": landing_url,
+            "status": status,
+            "doc_slug": doc_slug,
+            "evidence": item["evidence"],
+            "checked_on": checked_on,
+            "expected_fields": list(expected),
+        })
+    return normalised
 
 
 def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
@@ -336,6 +445,10 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
                         f"{where} has expected_status_counts entry "
                         f"{status!r}: {count!r}; must be str -> non-negative int")
 
+        if "companions" in entry:
+            entry["companions"] = _validate_companions(
+                entry["companions"], f"{where} ({entry.get('doc_slug')})")
+
         record = {field: entry[field] for field in _REQUIRED}
         record.update({field: entry.get(field) for field in _OPTIONAL})
         record["published_date"] = None if published is None else str(published)
@@ -361,5 +474,10 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
                 raise InvalidDocumentRole(
                     f"{path} entry {record['doc_slug']!r} reports on {target!r}, "
                     f"which is not a role: plan entry")
+        for companion in record["companions"] or []:
+            if companion["status"] == "published" and companion["doc_slug"] not in slugs:
+                raise ValueError(
+                    f"{path} entry {record['doc_slug']!r} has a published companion with "
+                    f"doc_slug {companion['doc_slug']!r}, which is not a doc_slug in this file")
 
     return records

@@ -23,7 +23,8 @@ The authoritative step order is defined in [`pipeline.json`](pipeline.json). Ste
 | 13 | [`rasterise_graphic_pages`](steps/rasterise_graphic_pages/) | Renders each declared graphic page to one WebP with its text layer as long description. |
 | 14 | [`assemble_sections`](steps/assemble_sections/) | Cuts cleaned blocks into per-section Markdown, interleaves figures, asserts page coverage. |
 | 15 | [`assemble_html`](steps/assemble_html/) | Cuts converter blocks into per-section sanitised HTML, gates publication on coverage, text recall, image coverage and OCR labelling. |
-| 16 | [`publish_bundles`](steps/publish_bundles/) | Packs each publishable document into a `bundle.tar.gz` (contract 3.1.0, incl. the sections-only `style.css`) and writes `public/documents/index.json`. |
+| 16 | [`check_companions`](steps/check_companions/) | Always runs. Fetches the landing page of each pending companion document once and raises `CompanionLandingChanged` when its set of document links changes. Never adds a document. |
+| 17 | [`publish_bundles`](steps/publish_bundles/) | Packs each publishable document into a `bundle.tar.gz` (contract 3.2.0, incl. the sections-only `style.css` and document `companions`) and writes `public/documents/index.json`. |
 
 `ocr_pages`, `detect_structure` and `extract_figures` consume `extract_pages/output.json`; `clean_text` consumes `ocr_pages/output.json`; `extract_action_status` and `assemble_sections` both consume `clean_text/output.json`; `fetch_status_annexes` is triggered by `fetch_pdfs` (it reads only `documents.yml`) and `extract_annex_status` consumes `fetch_status_annexes/output.json`. An annex is an attachment of its report: the PDF steps never see it. Their explicit fan-in dependencies are recorded in `pipeline.json` under `input_steps`; the shared runner uses those paths both for staleness checks and for the `--input` argument. Keep that mapping in sync when changing the pipeline order.
 
@@ -122,6 +123,36 @@ Don't use `public/latest/public-bodies/public-bodies.csv` for this lookup — it
 - `status_source` — optional, report documents only (rejected on a plan; the only valid value is `"annex"`). Declares that the report's machine-readable status detail is published in a companion spreadsheet, not in the PDF. `extract_action_status` then skips the report by declaration — no status record, no `UnknownReportFormat` error — while the PDF still publishes as a normal document bundle. A report *without* the marker whose layout is unrecognised still errors. The Climate Action Plan progress reports use it.
 
 - `hold` — optional, any document. A non-empty string giving the human reason the document is deliberately withheld. `publish_bundles` lists a held document under `index.json` `failed` with `reason: "held"` and this string as `message`, writes no bundle, and removes any stale one — whether or not `assemble_sections` says it is publishable (hold wins over `not_publishable`). Keep the entry if other documents `reports_on` it; remove `hold` to publish.
+
+- `companions` — optional, any document. A non-empty list of documents that this document refers to but that are separate documents, for example an Annex of Actions. Use it when the source says a companion exists or is coming but the publisher has not released it yet. It differs from `hold`: `hold` withholds a document **we have**, and puts it in `index.json` `failed`; `companions` describes a document **we do not have** (or have curated as its own entry), and changes nothing about whether this document publishes. A held document still lists its companions in `failed[]`. Each companion has:
+  - `kind`: `annex-of-actions`, `appendix` or `other`;
+  - `title`;
+  - `landing_url`: the http(s) page where the publisher will release it;
+  - `status`: `pending` (not released) or `published` (released and curated as its own `documents.yml` entry);
+  - `doc_slug`: required when `published`, and must be another entry in this file; forbidden when `pending`;
+  - `evidence`: a short quote from the source that names the companion;
+  - `checked_on`: the ISO date a curator last checked `landing_url` by hand;
+  - `expected_fields` (optional): the action details the companion will supply, a non-empty list of unique values from `lead`, `deadline`, `output`, `kpi`, `steps`, `stakeholders`.
+
+  Any violation is process-fatal. A companion is not the document-level `expected_action_count`: at publish time `publish_bundles` gives each companion its own `expected_action_count`, the number of actions in the document's `actions.json` with `in_annex: true` (null when there is no `actions.json`). The `check_companions` step fetches each pending companion's `landing_url` on every run and raises `CompanionLandingChanged` when the page's set of document links changes. It never adds a document or edits this file: when the annex appears, a curator adds its own entry and changes the companion to `status: published` with that `doc_slug`, in the same edit. Parts of a document, such as a progress report's "Appendix 1" published in its status spreadsheet, are not companions. This block is validated by `tests/test_documents.py`:
+
+<!-- companions-example -->
+```yaml
+documents:
+  - doc_slug: example-plan-2026
+    title: "Example Plan 2026"
+    url: "https://example.org/example-plan-2026.pdf"
+    policy_id: greater-dublin-area-transport-strategy
+    policy_role: action-plan
+    companions:
+      - kind: annex-of-actions
+        title: "Example Plan 2026 Annex of Actions"
+        landing_url: "https://example.org/publications/example-plan-2026/"
+        status: pending
+        evidence: "(Actions in bold appear in the Annex)"
+        checked_on: 2026-12-17
+        expected_fields: [lead, deadline, output, kpi]
+```
 
 **`policy_id` and the policy inventory.** `policy_id` must resolve against the merged policy inventory: every `input_plans_<domain>.md` file in this directory (`input_plans_transport.md`, `input_plans_climate.md`) is parsed by `policies.py` and merged into one namespace, each record carrying its `domain`. A `policy_id` defined by two files is process-fatal, and `number` is row order *within its own file* — never an identifier across domains. Datasets built from the inventory filter to their own domain (`scripts/transform_transport_policies.py` publishes `domain == "transport"` only), so adding a domain does not change another domain's published dataset. Annual plans are editions of one policy: the single `climate-action-plan` policy holds the CAP23–CAP25 plan PDFs and their progress reports.
 

@@ -100,7 +100,7 @@ Paid steps: `search_websites_apify` (apify), `search_websites_llm` (llm).
 | 2 | `match_public_bodies` |
 | 3 | `apply_overrides` |
 
-### `document_pipeline` (16 steps)
+### `document_pipeline` (17 steps)
 
 | # | Step |
 |---:|---|
@@ -119,9 +119,10 @@ Paid steps: `search_websites_apify` (apify), `search_websites_llm` (llm).
 | 13 | `rasterise_graphic_pages` |
 | 14 | `assemble_sections` |
 | 15 | `assemble_html` |
-| 16 | `publish_bundles` |
+| 16 | `check_companions` |
+| 17 | `publish_bundles` |
 
-Always-run steps: `fetch_status_annexes`.
+Always-run steps: `fetch_status_annexes`, `check_companions`.
 
 ### `foi_pipeline` (28 steps)
 
