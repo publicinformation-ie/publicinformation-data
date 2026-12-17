@@ -159,6 +159,12 @@ def published_text_by_page(rendered_html: list) -> dict:
     return {p: "".join(parts) for p, parts in parser.by_page.items()}
 
 
+# Known limits of the recall checks built on these functions:
+# - The RepairLowersRecall guard (process.py) compares per-page recall with all
+#   repairs on and off. It sees page totals only, so one repair's loss can be
+#   masked by another repair's gain on the same page.
+# - `_reconcile_hyphens` only pairs words that are otherwise unmatched, so it
+#   can raise recall but never lower it.
 def _reconcile_hyphens(lost: Counter, extra: Counter) -> int:
     """Hyphen-agnostic matching (design D5, narrowed by the task 2.2 corpus
     check). A reference word joined at a line break (`climaterelated`) is found

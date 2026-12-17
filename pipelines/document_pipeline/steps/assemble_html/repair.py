@@ -98,7 +98,7 @@ class HyphenIndex:
                 hyph = (_core(a + "-" + b)).casefold()
                 join = _core(a + b).casefold()
                 if hyph in mid and join not in joined:
-                    cut = len(_core(a + "-" + b).split("-")[0]) if False else len(_core(a))
+                    cut = len(_core(a))
                     found[join] = cut
             if found:
                 self.pairs[number] = found

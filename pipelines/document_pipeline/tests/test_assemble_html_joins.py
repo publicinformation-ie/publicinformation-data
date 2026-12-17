@@ -78,3 +78,23 @@ def test_dropped_repeated_header_text_is_reported_with_its_page():
     join_split_tables([blk("a", 20, table(("1", "x"))), blk("b", 21, table(("2", "y")))],
                       None, lambda page, text: dropped.append((page, text)))
     assert dropped == [(21, "Ref Action")]
+
+
+def test_new_table_with_blank_top_left_header_is_not_a_continuation():
+    a = "<table><tr><th>Ref</th><th>Action</th></tr><tr><td>1</td><td>x</td></tr></table>"
+    b = "<table><tr><th></th><th>2020</th></tr><tr><td>Total</td><td>5</td></tr></table>"
+    out, _ = run([blk("a", 20, a), blk("b", 21, b)])
+    assert len([x for x in out if x["type"] == "Table"]) == 2
+
+
+def test_all_leading_header_rows_of_a_repeat_are_dropped():
+    head = ('<tr><th rowspan="2">No.</th><th>Action</th></tr><tr><th>Output</th></tr>')
+    a = f"<table>{head}<tr><td>1</td><td>x</td></tr></table>"
+    b = f"<table>{head}<tr><td>2</td><td>y</td></tr></table>"
+    dropped = []
+    out, _ = run([blk("a", 31, a), blk("b", 32, b)])
+    html = out[0]["html"]
+    assert len(out) == 1 and html.count("Output") == 1 and html.count("<th") == 3
+    assert html.index("Output") < html.index("<td>1</td>") < html.index("<td>2</td>")
+    join_split_tables([blk("a", 31, a), blk("b", 32, b)], None, lambda p, t: dropped.append((p, t)))
+    assert dropped == [(32, "No. Action Output")]

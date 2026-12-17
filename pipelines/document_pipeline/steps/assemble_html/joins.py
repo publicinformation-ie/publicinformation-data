@@ -4,7 +4,8 @@ Runs on a section's ordered block list after the cut and before render. Two
 tables on consecutive pages join when only furniture and converter `Footnote`
 blocks stand between them, they have the same column count, and the second
 either repeats the first's header row, starts with an empty-key (continuation)
-row, or is keyed by the same identifier prefix. The repeated header is dropped.
+row, or is keyed by the same identifier prefix. The repeated header rows (all
+leading header rows of the first part) are dropped.
 Each row from a later page carries its own `data-page`; footnotes between the
 parts move after the joined table. Nothing else is touched.
 """
@@ -78,6 +79,8 @@ def _signal(a_rows: list, b_rows: list) -> str | None:
         return None
     if _row_key(b_rows[0]) == _row_key(a_rows[0]) and _row_key(a_rows[0]).strip("|"):
         return "repeated_header"
+    if all(t.lower() == "th" for t, _a, _i in _cells(b_rows[0])):
+        return None     # a new table's own header, not a continuation row
     first = _first_cell(b_rows[0])
     if not first and any(_text(i) for _t, _a, i in _cells(b_rows[0])[1:]):
         return "continuation"
@@ -85,6 +88,21 @@ def _signal(a_rows: list, b_rows: list) -> str | None:
     if pa and pa == pb:
         return "same_prefix"
     return None
+
+
+def _repeated_header_rows(a_rows: list, b_rows: list) -> int:
+    """How many leading rows of b repeat the header rows of a. A header spans
+    the leading rows of a that hold a `<th>`; at least the first row repeats."""
+    head = 0
+    while head < len(a_rows) and re.search(r"<th\b", a_rows[head], re.I):
+        head += 1
+    n = 0
+    for i in range(max(head, 1)):
+        if i < len(b_rows) and i < len(a_rows) and _row_key(b_rows[i]) == _row_key(a_rows[i]):
+            n += 1
+        else:
+            break
+    return n
 
 
 def _stamp_row(row: str, page: int) -> str:
@@ -116,9 +134,9 @@ def join_split_tables(blocks: list, on_event=None, on_dropped=None) -> list:
             b_rows = _rows(block["html"])
             signal = _signal(a_rows, b_rows)
             if signal:
-                drop = 1 if signal == "repeated_header" else 0
+                drop = _repeated_header_rows(a_rows, b_rows) if signal == "repeated_header" else 0
                 if drop and on_dropped:
-                    on_dropped(int(block["page"]), _text(b_rows[0]))
+                    on_dropped(int(block["page"]), " ".join(_text(r) for r in b_rows[:drop]))
                 add = "".join(_stamp_row(r, int(block["page"])) for r in b_rows[drop:])
                 html = a["html"]
                 cut = html.lower().rfind("</tbody>")
