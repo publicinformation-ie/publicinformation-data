@@ -4,13 +4,13 @@ Ireland's domestic and international road freight sector is an integral part of 
 
 The strategy has seven thematic sections. They are:
 
-- **1.** **Brexit, COVID-19 & Crisis Management**
-- **2.** **Sustainability & Decarbonisation**
-- **3.** **Road Infrastructure and Usage Charging**
-- **4.** **Integrated Transport Planning and Intermodal**  **Transport**
-- **5.** **Road Safety & Enforcement**
-- **6.** **The EU Mobility Package and Road Transport**  **Operator Licensing**
-- **7.** **Labour Market & Skills.**
+- **1. Brexit, COVID-19 & Crisis Management**
+- **2. Sustainability & Decarbonisation**
+- **3. Road Infrastructure and Usage Charging**
+- **4. Integrated Transport Planning and Intermodal Transport**
+- **5. Road Safety & Enforcement**
+- **6. The EU Mobility Package and Road Transport Operator Licensing**
+- **7. Labour Market & Skills.**
 
 Each section sets out the relevant background and context for that area and then goes on to outline the actions, initiatives and progress that have taken place in those areas in recent years. The strategy then introduces a series of proposed actions in each section. These are split into 'Short-term priorities' which are expected to be completed in a 2-3 year timeframe and 'Enablers for Medium- to Long-term progress' which will ensure the delivery of policy objectives over the full term of this strategy.
 
@@ -56,7 +56,7 @@ This Strategy will be formally reviewed in 2027 by the Road Freight Forum and th
 
 The European Union (EU) Mobility package and Road Transport Operator Licensing section outlines the background to the EU Mobility package – which aims to better balance the objectives of safety, social fairness, economic growth and sustainability
 
-### **Below is a tabular summary of the Strategy overall**
+### Below is a tabular summary of the Strategy overall
 
 ## What has already been achieved
 
@@ -64,7 +64,7 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 
 ## term Enablers
 
-### **Crisis Management**
+### Crisis Management
 
 - Brexit Stakeholder Group
 - National Contact Points & EU Green Lanes
@@ -79,7 +79,7 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 - Mapping of available Data
 - Identification of data sources of collection points to resolve recognised data gaps
 
-### **Sustainability & Decarbonisation**
+### Sustainability & Decarbonisation
 
 - CAP 21 Actions Established
 - Global Memorandum of Understanding (MoU) on Zero-Emission Mediumand Heavy-Duty Vehicles MHDVs)
@@ -110,7 +110,7 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 
 ## term Enablers
 
-### **Road Infrastructure & Usage Charging**
+### Road Infrastructure & Usage Charging
 
 - National Development Plan (NDP) – Significant investment in the national road network over the 10 years covered.
 - National Investment Framework for Transport in Ireland (NIFTI) investment priorities & hierarchy
@@ -120,7 +120,7 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 - Fulfil Trans-European Transport Network requirements
 - Advance further phases of BRUCE
 
-### **Integrated Transport Planning & Intermodal Transport**
+### Integrated Transport Planning & Intermodal Transport
 
 - All Island Strategic Rail Review
 - Strategies for Sustainable freight Distribution
@@ -136,7 +136,7 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 - Container Terminal Ringaskiddy
 - National Aviation Policy 2015
 
-### **Road Safety & Enforcement**
+### Road Safety & Enforcement
 
 - Road Safety Strategy
 - Education campaigns for Professional Drivers
@@ -150,9 +150,9 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 
 ## What has already been achieved
 
-## Short-term Priorities Medium to Longterm Enablers
+## Short-term Priorities Medium to Long-term Enablers
 
-### **EU Mobility Package & Road Transport Operator Licensing**
+### EU Mobility Package & Road Transport Operator Licensing
 
 - Licensing for Light Commercial Vehicles (LCVs)
 - Posted Drivers regime implemented and in operation
@@ -161,7 +161,7 @@ The European Union (EU) Mobility package and Road Transport Operator Licensing s
 - New Information Technology (IT) system for Road Transport Operator Licensing
 - Maintain active role in negotiations shaping EU Transport Legislation
 
-### **Labour Market & Skills**
+### Labour Market & Skills
 
 - Consideration of New License Exchange Agreements
 - Logistics and Supply Chain Skills week 2023

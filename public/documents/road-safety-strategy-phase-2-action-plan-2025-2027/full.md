@@ -14,7 +14,7 @@ Ireland's Government Road Safety Strategy 2021-2030
 
 ![](assets/p001-f02.webp)
 
-#### **Contents**
+#### Contents
 
 | Foreword | 2 |
 | --- | --- |
@@ -97,31 +97,31 @@ The Government Road Safety Strategy 2021-2030 has been developed in line with th
 
 Safe and healthy modes of travel acknowledges that there is a substantial difference in fatal and serious injury risks across different modes of travel. It involves the promotion of the safer modes (e.g., public transport, such as bus and rail travel), and the promotion and provision of safe road environments for otherwise healthy, active modes. This includes walking and cycling, where the risks in the event of a collision are more serious than for protected in-vehicle road users.
 
-**Safe and**  **Healthy**  **Modes of**  **Travel**
+**Safe and Healthy Modes of Travel**
 
 Safe roads and roadsides involves the planning, design and operation of roads and roadsides and provides the framework for safe road and vehicle use. The aim of this priority intervention area is to support correct road use through providing 'self-explaining' roads (i.e. roads that are easy to understand and use) and forgiving roadsides (i.e. roadsides that minimise the impact of collisions) so that if a collision occurs it does not lead to death or serious injury.
 
-**Safe**  **Roads and**  **Roadsides**
+**Safe Roads and Roadsides**
 
 The safe vehicles element of the Safe Systems approach addresses the safety of road users both inside and outside the vehicle through legislative standards, consumer information, public procurement and industry initiatives. It includes measures to help avoid a collision and to mitigate the severity of a collision before it occurs. It also involves measures to reduce injury in the event of a collision and to reduce the consequences of injury. Of particular relevance here is the EU General Safety Regulation (GSR) which introduces safety requirements for new vehicles coming into effect from 2022.
 
-**Safe**  **Vehicles**
+**Safe Vehicles**
 
 Safe speeds is a central element of the Safe System approach. It involves consideration of road and vehicle planning and design, the setting of injury-minimising speed limits, as well as public education and awareness, and the enforcement of these limits. Successful Safe System approaches ensure that the set speed limits on parts of the network are not higher than the built-in protection provided by roads, roadsides and vehicles. Although collisions may still occur, they should not lead to death or serious injury.
 
-**Safe**  **Speeds**
+**Safe Speeds**
 
 Safe road use incorporates a wide range of safety behaviours such as compliance with the posted speed limit, driving without impairment (due to alcohol, drugs, fatigue or distraction), helmet wearing, seat belt wearing and correct use of child restraints. It involves setting road user standards (e.g., driver training and licensing requirements), developing traffic legislation and implementing targeted enforcement. It also includes public education and awareness campaigns and harnessing the benefits of safety technologies so that we share our roads safely, mitigating the risk of fatalities and serious injuries.
 
-**Safe Road**  **Use**
+**Safe Road Use**
 
 Safe work-related road use involves the planned, systematic safety management of work journeys on the roads, aiming to reduce the risk of death and serious injuries. It includes journeys made using publicly or privately owned or leased motor vehicles (including motorcycles), as well as cycling or walking. It aims to ensure those driving for work have the training and resources to do so safely. It also involves the improvement of commercial vehicle enforcement measures and ensuring that employer road safety policies and vehicle safety standards are a key focus, including in procurement competitions.
 
-**Safe Work****related**  **Road Use**
+**Safe Workrelated Road Use**
 
 Post-crash response concerns the rescue, treatment and rehabilitation of survivors of road traffic collisions and aims to reduce the severity and consequences of injuries should a collision occur. This involves the use of efficient emergency notification systems, the safe and timely transportation of qualified medical personnel and the correct diagnosis and stabilisation of the patient at the scene. It also includes the safe transport of the patient to the most appropriate facility for treatment, quality emergency room and trauma care, access to specialised rehabilitation services and supports for casualties' families. Post crash response activities are supported by enhancing the collection, sharing, and analysis of collision data.
 
-**Post-crash**  **Response**
+**Post-crash Response**
 
 ![](assets/p008-f01.webp)
 
@@ -131,7 +131,7 @@ Post-crash response concerns the rescue, treatment and rehabilitation of survivo
 
 *Pages 9–9*
 
-#### **Ireland's Path to Vision Zero**
+#### Ireland's Path to Vision Zero
 
 ![](assets/p009-f01.webp)
 
@@ -196,7 +196,6 @@ It is important to note that the actions listed here are not the only measures b
 |  |  | Action 4 | |  | Action 6 | |  |
 |  |  |  |  | Action 7 |  |  |  |
 |  |  |  |  |  |  | Action 10 |  |
-|  |  |  |  |  |  |  |  |
 | Supporting Actions | 12 Supporting Actions | 17 Supporting Actions | 3 Supporting Actions | 1 Supporting Actions | 27 Supporting Actions | 9 Supporting Actions | 8 Supporting Actions |
 
 ## Phase 2 Action Plan – Primary Actions
@@ -224,9 +223,7 @@ Healthy Modes of **Travel** Support No. Action Lead Partner(s) Invest in safety 
 |  | A. Develop a national strategy to support the implementation of CAV, including bringing forward legislation and providing for vehicle testing and Type Approved Level 2 CAV vehicle deployment | DOT | NSAI, RSA, TII |
 |  | B. Develop an implementation plan for deployment measures necessary under the Intelligent Transport Systems Directive. | DOT | Local Authorities, NTA, TII |
 |  | C. Promote the uptake and understanding of driver assistance systems which apply under the General Safety Regulation (in force for new vehicles since 2024) as well as further adoption of technology such as speed limiters and CAV technology. | DOT | NSAI, RSA |
-
 |  | Safe and Safe Safe Safe Safe Healthy Roads and Vehicles Speeds Road Use Modes of Roadsides Travel | Safe Work related Road Use | Post-crash response |
-| --- | --- | --- | --- |
 | No. | Action | Lead | Support Partner(s) |
 | 5 | Progress implementation of the recommendations of the 2023 Speed Limit Review. |  |  |
 |  | A. Reduce the default speed limit on national secondary roads from 100km/h to 80km/h. | DOT | AGS, Local Authorities, TII |
@@ -238,11 +235,7 @@ Healthy Modes of **Travel** Support No. Action Lead Partner(s) Invest in safety 
 |  | A. Implement the National Safety Camera Strategy which was prepared during Phase 1. | TBC2 | TBC2 |
 |  | B. Consider the use of camera-based enforcement to automatically detect mobile phone use and non-wearing of seat belts. | DOT | AGS, DOJ |
 |  | C. Expand in a sustainable manner the use of cameras for traffic management improvements and enforcement of other offences where road safety is likely to also benefit. | NTA | AGS, Courts Service, Local Authorities, TII |
-
-*2 To be confirmed following the completion of the National Safety Camera Strategy*
-
 |  | Safe and Safe Safe Safe Safe Healthy Roads and Vehicles Speeds Road Use Modes of Roadsides Travel | Safe Work related Road Use | Post-crash response |
-| --- | --- | --- | --- |
 | No. | Action | Lead | Support Partner(s) |
 | 7 | Take measures to improve driver behaviour that will increase the safety of all road users. |  |  |
 |  | A. Enhance the learning to drive programme based on evidence from international best practice, in tandem with improvements in the driving test. | RSA | / |
@@ -252,9 +245,7 @@ Healthy Modes of **Travel** Support No. Action Lead Partner(s) Invest in safety 
 |  | Safe and Safe Safe Safe Safe Healthy Roads and Vehicles Speeds Road Use Modes of Roadsides Travel | Safe Work related Road Use | Post-crash response |
 | No. | Action | Lead | Support Partner(s) |
 | 8 | Use enhanced Garda access to the Department of Transport's NVDF database of all licenced drivers and registered vehicles to support evidence-based roads policing enforcement. | AGS | DOT |
-
 |  | Safe and Safe Safe Safe Safe Healthy Roads and Vehicles Speeds Road Use Modes of Roadsides Travel | Safe Work related Road Use | Post-crash response |
-| --- | --- | --- | --- |
 | No. | Action | Lead | Support Partner(s) |
 | 9 | Education is a key measure in addressing and improving driver behaviour and in achieving better safety outcomes for all road users. While education is important for road users of all ages, the focus of the Strategy is on drivers of the future to instil good behaviours from an early age. |  |  |
 |  | A. Map out the currently delivered road safety education initiatives (RSA, AGS, Local Authority led) across the country to ensure best use of resources and identify the gaps. | RSA | AGS, DOE, Local Authorities |
@@ -264,15 +255,13 @@ Healthy Modes of **Travel** Support No. Action Lead Partner(s) Invest in safety 
 | No. | Action | Lead | Support Partner(s) |
 | 10 | An Alcohol Ignition Interlock is a breathalyser fitted to a vehicle preventing it from starting until the driver provides a breath sample below a designated limit. The MBRS tested and approved a number of interlock products in Phase 1 of the Strategy, to support the voluntary uptake of these devices particularly by organisations with large vehicle fleets. In Phase 2, proposals will be brought forward, based on expert medical research, for the possible mandatory use of alcohol interlocks, alongside rehabilitation courses, as a sanction for drink driving in certain cases. This work will lay the groundwork for a further action on their deployment in Phase 3. | DOT | Courts Service, DOJ, HSE, MBRS, RSA |
 
-|  |  |  |  |
-| --- | --- | --- | --- |
+*<sup>2 </sup>To be confirmed following the completion of the National Safety Camera Strategy*
+
 |  |  | Safe Work- related Road Use | Post-crash response |
-|  |  |  |  |
+| --- | --- | --- | --- |
 | No. | Action | Lead | Support Partner(s) |
-|  |  |  |  |
 | 11 | Implement a multi-agency intervention programme on safe work-related road use, including education, evidence, engagement, and enforcement activities. | HSA | AGS, NTA, RSA |
 |  |  |  | Post-crash response |
-|  |  |  |  |
 | No. | Action | Lead | Support Partner(s) |
 | 12 | Investment in infrastructure improvements can greatly enhance road safety. Where possible such investments should be evidenced based. Improving the sharing and use of collision data can be used to better inform and enhance road safety interventions. |  |  |
 |  | A. Pass National Vehicle and Driver File Bill 2025 to allow Local Authorities to resume accepting and processing collision data. | DOT | LGMA, Local Authorities |
@@ -300,13 +289,12 @@ improvements based on this.
 
 The following pages outline the Supporting Actions being undertaken by each of the partners of the Government Road Safety Strategy. As noted earlier, the actions listed here are not the only measures being undertaken by the partners involved in the Strategy. Each of the partners has their own objectives and planning processes, which will include many actions contributing to improve road safety.
 
-###### **Department of Transport**
+###### Department of Transport
 
 Over the course of the Phase 2 Action Plan, the Department of Transport will:
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
-|  |  |  |  |
 | 1 | Safe roads and roadsides | Identify and implement the required legislation to strengthen the Road (Local) Authority role in the management of road openings and road reinstatements by other sectors seeking access to the road for services, utilities and other uses. | Local Authorities, TII |
 | 2 | Safe roads and roadsides | Establish a Road Safety Engineering Group to co-ordinate and optimise the identification and the delivery of road safety engineering interventions. | Local Authorities, NTA, TII |
 | 3 | Safe and healthy modes of travel | Revise secondary legislation to incorporate amendments required as a result of the new Cycle Design Manual and update Traffic Signs Manual. | NTA, RSA, TII |
@@ -320,7 +308,7 @@ Over the course of the Phase 2 Action Plan, the Department of Transport will:
 | 9 | Safe work related road use | Develop enhanced enforcement powers for An Garda Síochána and RSA Transport Officers to deal effectively with commercial vehicles including the adoption of fixed charges. | AGS, RSA |
 | 10 | Safe work related road use | Transpose the provisions of Article 13 of Directive 2014/47/ EU on the technical roadside inspection of the roadworthiness of commercial vehicles and national road traffic regulations and nominate competent authorities for roadside vehicles inspections for cargo securing practices. | RSA |
 
-##### **Road Safety Authority**
+##### Road Safety Authority
 
 Over the course of the Phase 2 Action Plan, the **Road Safety Authority** will:
 
@@ -349,7 +337,7 @@ Over the course of the Phase 2 Action Plan, the **Road Safety Authority** will:
 | 19 | Safe road use | The National Office of Traffic Medicine will review of certificates relating to Road Safety including: • Update the Certificate in Road Safety, Mobility and Health course and promote greater uptake by road safety stakeholders • Update the Certificate in Traffic Medicine and promote greater uptake by medical and healthcare professionals | AGS, DOT, NTA, TII |
 | 20 | Safe road use | Deliver the RSA communications, and awareness and partnership plan to motivate and encourage every Irish road user along their road safety journey, targeting particular audiences and topics including an increased focus on digital communications. | / |
 
-##### **Transport Infrastructure Ireland**
+##### Transport Infrastructure Ireland
 
 Over the course of the Phase 2 Action Plan, Transport Infrastructure Ireland will:
 
@@ -371,21 +359,20 @@ Over the course of the Phase 2 Action Plan, Transport Infrastructure Ireland wil
 | 12 | Safe and healthy modes of travel | Deliver safety improvements to national roads adjacent to schools to reduce speeds and improve active travel. | Local Authorities |
 | 13 | Safe work related road use | Co-ordinate the development and implementation of a driver education programme focused on preventing unsafe behaviours in road work zones. | DOT, Local Authorities, HSA, NTA, RSA |
 
-##### **National Transport Authority**
+##### National Transport Authority
 
 Over the course of the Phase 2 Action Plan, the National Transport Authority will:
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
-|  |  |  |  |
 | 1 | Safe roads and roadsides | Improve visibility, lighting and age-friendly seating at regional and local bus stops to enhance safety for those waiting for a bus. | BÉ, Local Authorities |
 | 2 | Safe roads and roadsides | Continue to provide training to designers, project managers, engineers and local authorities on the delivery of safe designs based on documents including the Design Manual for Urban Roads and Streets (DMURS) and the Cycle Design Manual (CDM). | TII |
 | 3 | Safe and healthy modes of travel | Promote safe use of new cycling infrastructure. | DOT, RSA, TII |
 | 4 | Safe and healthy modes of travel | Conduct a pilot (with supporting infrastructure) to examine the feasibility of introducing a 'cyclist turning left on red' provision. Take into account best international practice around other cycling priority measures and make recommendations. | DOT |
 
-##### **Public Transport Companies**
+##### Public Transport Companies
 
-###### **Bus Éireann**
+###### Bus Éireann
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
@@ -395,51 +382,49 @@ Over the course of the Phase 2 Action Plan, the National Transport Authority wil
 | 4 | Safe work related road use | Continue to leverage a fleet telematic system in the Bus Éireann fleet to enhance driver behaviour and skills. | / |
 | 5 | Safe work related road use | Continue to implement random alcohol and drug testing for Bus Éireann employees and school bus contract drivers. | / |
 
-###### **Iarnród Éireann**
+###### Iarnród Éireann
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
-|  |  |  |  |
 | 1 | Safe and healthy modes of travel | Deliver a programme of upgrades targeting 12 high-risk road/rail interfaces per annum with a particular focus on Level Crossing and bridge strike eliminations using technology improvements. | / |
 | 2 | Safe and healthy modes of travel | Deliver road safety improvements at level crossings: • Infrastructure (e.g. signs and lines) • Introduce six safety cameras | / |
 | 3 | Safe vehicles | Carry out a review of current road speeds at high-risk road/ rail infrastructure points (level crossings and bridges) on the rail network and make recommendations on appropriate speed limits. | / |
 | 4 | Safe work related road use | Work between Iarnród Éireann and the Commission for Railway Regulation to educate road users on the correct use of railway level crossings particularly unattended crossings and where road users are interfacing with Iarnród Éireann infrastructure. | / |
 
-##### **The Justice Sector**
+##### The Justice Sector
 
-###### **An Garda Síochána**
+###### An Garda Síochána
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
-|  |  |  |  |
 | 1 | Safe road use | Update on enforcement activity, including emerging trends. | / |
 | 2 | Safe road use | Continue to publish quarterly data on roads policing statistics on www.garda.ie. | / |
 | 3 | Safe road use | Promote and make maximum use of mobility applications. | / |
 | 4 | Safe road use | Continuous review of roads policing equipment to maximise capacity. | / |
 | 5 | Safe road use | Engage with key stakeholders to promote road safety. | / |
 
-###### **The Department of Justice**
+###### The Department of Justice
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
 | 1 | Safe road use | Identify and address matters relating to the high level of roads policing enforcement cases which end up in court. | AGS, Courts Service, DOT, RSA, TII |
 
-###### **The Education Sector**
+###### The Education Sector
 
-###### **Cycling Ireland**
+###### Cycling Ireland
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
 | 1 | Safe and healthy modes of travel | Expand, promote and support the existing Cycle Right Programme to include secondary schools and adult training. | DOT |
 
-###### **The Department of Education**
+###### The Department of Education
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
 | 1 | Safe road use | Support the development and introduction of road safety education provision in secondary schools building on the introduction of Road Safety Matters in 2024 to Transition Year. | RSA |
 | 2 | Safe road use | Examine the feasibility of providing Transition Year students with access to educational materials relating to the Driver Theory Test. | RSA |
 
-##### **Health and Safety Authority**
+##### Health and Safety Authority
 
 Over the course of the Phase 2 Action Plan, the Health and Safety Authority will:
 
@@ -447,7 +432,7 @@ Over the course of the Phase 2 Action Plan, the Health and Safety Authority will
 | --- | --- | --- | --- |
 | 1 | Safe work- related road use | Engage with the NSAI to explore the possibility of adopting and promoting ISO39001 accreditation standard or similar to assist employers' management of work-related road safety to enable employers to comply with legal obligations on managing road risk. | NSAI |
 
-###### **Fire Service**
+###### Fire Service
 
 Over the course of the Phase 2 Action Plan, the Fire Service will:
 
@@ -458,45 +443,45 @@ Over the course of the Phase 2 Action Plan, the Fire Service will:
 | 3 | Post-crash response | Implement recommendations from Phase 1 working group which reviewed potential improvements of standard operating procedures at emergency call centres aimed at improving the overall emergency service response time. | / |
 | 4 | Post-crash response | Establish training for first responders/emergency services on how to respond to incidents involving electric vehicles. | / |
 
-##### **The Health Sector**
+##### The Health Sector
 
-###### **Health Service Executive**
+###### Health Service Executive
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
 | 1 | Post-crash response | Provide emotional and psychological care and support to victims, families and emergency response team affected by a road traffic collision to ensure that they receive the appropriate care and support to recover from their traumatic experience that helps to lessen the impact of the event. | / |
 
-###### **National Ambulance Service**
+###### National Ambulance Service
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
 | 1 | Post-crash response | Implement and refresh the Trauma Triage and by-pass protocol to ensure road traffic collision trauma patients have a clear pathway to appropriate care in the trauma system. Ensure that patients with suspected major trauma are taken directly to a Major Trauma Centre where travel times are within 45 minutes or if travel times exceed this, to the nearest Trauma Unit for rapid stabilisation and subsequent transfer to the Major Trauma Centre if the complexity of their injuries exceeds the capability of the Trauma Unit. | HSE |
 
-###### **National Office of Clinical Audit**
+###### National Office of Clinical Audit
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
 | 1 | Post-crash response | Analyse and report on data from the major trauma audit and hospital data to establish the extent of trauma and serious injuries as a result of road traffic collisions and to work collaboratively to ensure that data can give a complete picture of the incidence, cause, management and outcomes of traumatic injury. | HSE, RSA |
 
-###### **National Office of Trauma Services**
+###### National Office of Trauma Services
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
 | 1 | Post-crash response | Ensure the appropriate specialist trauma care team is in place in the trauma receiving hospital to receive road traffic collision trauma patients, to provide specialist care and treatment in line with specific profiles of injury, to ensure the best possible outcome. | HSE |
 | 2 | Post-crash response | Ensure definitive trauma care and rehabilitation pathways are in place once the road traffic collision patient has been stabilised so that the appropriate care, rehabilitation and support is in place so they can lead as productive a life as possible post injury. | HSE |
 
-##### **Local Authorities**
+##### Local Authorities
 
 Over the course of the Phase 2 Action Plan, the Local Authorities (in collaboration with the CCMA and/or LGMA as appropriate) will:
 
 | No. | Safe System pillar | Supporting Actions | Supporting Stakeholders |
 | --- | --- | --- | --- |
 | 1 | Safe and healthy modes of travel | Establish a network across Local Authorities to share best practices for the implementation of active travel infrastructure. | LGMA, NTA, TII |
-| 2 | Safe road use | Review the effectiveness of the Road Safety Working Together Group (RSWTG) in each Local Authority to coordinate multiagency road safety policy and implementation at a local level, and implement any recommendations. | AGS, DOT, Fire Services, NAS, RSA, TII |
+| 2 | Safe road use | Review the effectiveness of the Road Safety Working Together Group (RSWTG) in each Local Authority to coordinate multi-agency road safety policy and implementation at a local level, and implement any recommendations. | AGS, DOT, Fire Services, NAS, RSA, TII |
 
 ![](assets/p034-f01.webp)
 
-#### **Abbreviations**
+#### Abbreviations
 
 |  |  |
 | --- | --- |
@@ -522,7 +507,6 @@ Over the course of the Phase 2 Action Plan, the Local Authorities (in collaborat
 | EIDC | Electronic Inspection Data Capture |
 | E-PTI | Electronic Periodic Technical Inspection |
 | EU | European Union |
-|  |  |
 | GSR | General Safety Regulation |
 | HCL | High Collision Location |
 | HGV | Heavy Commercial Vehicle |

@@ -10,13 +10,13 @@ Drawing upon the robust modelling, environmental and international evidence base
 
 It is important to note all these decarbonisation channels combine to form a mutually reinforcing basket of measures which can achieve carbon abatement and enable the development of a sustainable economy. The emphasis will remain on a more focused and accelerated approach to the implementation of actions, where possible, to achieve the required rates of emissions abatement.
 
-### 15.2.1 Horizontal/Cross-cutting
+## 15.2.1 Horizontal/Cross-cutting
 
 ### *15.2.1.1 Enhanced Governance and Accelerating Implementation*
 
 As set out in CAP23, Government has established a number of climate delivery taskforces in key sectoral areas. The Sustainable Mobility Policy Leadership Group established in May 2022 holds oversight over the majority of AVOID+SHIFT elements of the sector's decarbonisation pathway (i.e., 10 of the 15 work programmes) and acts as the taskforce for the transport sector.
 
-The active involvement of DHLGH, the Regional Assemblies, and Local Authorities as part of the SMP Leadership Group105 is critical to driving the required systems change aimed at better aligning transport and spatial and land use planning. A report on the first year of activity of the Leadership Group and implementation of the SMP Action Plan is summarised below.
+The active involvement of DHLGH, the Regional Assemblies, and Local Authorities as part of the SMP Leadership Group<sup>105</sup> is critical to driving the required systems change aimed at better aligning transport and spatial and land use planning. A report on the first year of activity of the Leadership Group and implementation of the SMP Action Plan is summarised below.
 
 ## National Sustainable Mobility Policy and Pathfinder Programme – Year One Update
 
@@ -28,7 +28,7 @@ The first year of action under the SMP also included the inaugural National Sust
 
 The SMP Year One Progress Report (link) provides details of progress made to end April 2023, including 19% of actions completed with a further 58% ongoing and on schedule. The SMP 'Year Two' Progress Report will be published in summer 2024.
 
-105 Membership of this taskforce is composed of the National Transport Authority (NTA), Transport Infrastructure Ireland (TII), the regional assemblies (SRA, NWRA, and EMRA), City and County Management Association (CCMA), Department of Housing, Local Government, and Heritage (DHLGH), Department of the Environment, Climate and Communications (DECC), Road Safety Authority (RSA), Sustainable Energy Authority of Ireland (SEAI), as well as several divisions of the Department of Transport.
+<sup>105 </sup>Membership of this taskforce is composed of the National Transport Authority (NTA), Transport Infrastructure Ireland (TII), the regional assemblies (SRA, NWRA, and EMRA), City and County Management Association (CCMA), Department of Housing, Local Government, and Heritage (DHLGH), Department of the Environment, Climate and Communications (DECC), Road Safety Authority (RSA), Sustainable Energy Authority of Ireland (SEAI), as well as several divisions of the Department of Transport.
 
 Similar collaborative cross-agency structures have been established to steer the other work programmes mentioned – including ZEVI, which is currently a Division of the Department of the Transport drawing on the combined expertise of the TII, NTA, ESBN and SEAI to deliver on the transport electrification targets in the CAP. A new interdepartmental group on Alternative Fuels for Transport will oversee the broad range of activities to encourage their use in the decarbonisation of the sector, acknowledging in particular the regulatory requirements arising from the EU 'Fit for 55' package of renewable energy and alternative fuel obligations – in land, aviation and maritime transport.
 
@@ -46,7 +46,7 @@ A key insight has been that there is no 'one size fits all' solution and that un
 
 There are four key workstreams underpinning the Strategy which are described below:
 
-` Public Communications and Engagement, including the multi-channel '*Your Journey*  *Counts*' National Advertising Campaign which commenced in 2023, alongside various community & stakeholder engagement initiatives;
+` Public Communications and Engagement, including the multi-channel '*Your Journey Counts*' National Advertising Campaign which commenced in 2023, alongside various community & stakeholder engagement initiatives;
 
 - ` Local Authority Communications, Engagement and Sustainable Mobility Project Acceptance Supports, comprising a full review of existing communications capabilities, delivery of Sustainable Mobility Policy Project Acceptance Comms & Engagement Supports, and supports for LA 5-year Climate Action Plans;
 - ` Car Advertising and Labelling review, to provide policy recommendations and support for delivery of key actions;
@@ -76,7 +76,7 @@ As outlined further below, under the Demand Management Strategy work programme, 
 
 These include recommendations to develop sustainable solutions for first/last mile rail freight access for Dublin Port, reduce track access charges for freight services; strengthen rail connectivity to the island's busiest ports; and to develop a network of inland terminals close to major cities on the rail network. Following finalisation of the SEA process, an implementation strategy to support agreed proposed recommendations of the Strategic Rail Review will be developed and submitted for approval to Government in the first half of 2024.
 
-### 15.2.2 Avoid
+## 15.2.2 Avoid
 
 ### *15.2.2.1 Enhanced Spatial and Land Use Planning*
 
@@ -84,15 +84,15 @@ Spatial planning and transport systems are fundamentally linked, with deeply emb
 
 CAP24 describes the planning policy hierarchy which is applied at national, regional and local level. The first revision to the National Planning Framework (NPF) will provide the opportunity to consider strategic transport planning priorities in the context of strengthening policy alignment with the National Climate Objective, in the first instance, and with this Climate Action Plan.
 
-The draft Sustainable and Compact Settlement Guidelines (SCSGs) for Planning Authorities106 sets a policy framework for the creation of sustainable and compact settlements comprising an integrated network of mixed-use neighbourhoods that offer improved access to services, amenities, and public transport in support of our transition to lower carbon living.
+The draft Sustainable and Compact Settlement Guidelines (SCSGs) for Planning Authorities<sup>106</sup> sets a policy framework for the creation of sustainable and compact settlements comprising an integrated network of mixed-use neighbourhoods that offer improved access to services, amenities, and public transport in support of our transition to lower carbon living.
 
 Parking policies play a key role in system design and influencing travel behaviours and these new guidelines have recommended a graduated approach to car parking for residential development that takes account of proximity to urban centres and sustainable transport options – with car parking ratios minimised, substantially reduced or wholly eliminated at locations that have good access to urban services and to public transport options.
 
 The SCSGs will supplement other relevant guidelines generally that seek to reduce/ minimise car parking rates. Broadly speaking, planning authorities should not require specific minimum levels of car parking with the exception of disabled parking for any type of development. At locations with good public transport, maximum levels for car parking provision should be applied. These principles are also being factored into the development of the National Demand Management Strategy. In addition, public authorities should transition towards market pricing of car parking which they provide to avoid subsidising car use.
 
-A working group led by the Department of Transport and DHLGH is also identifying sitespecific opportunities for Transport Oriented Development (TOD), which seeks to promote the siting, design and development of housing, employment and services in locations that can be well served by frequent and high-capacity public transport. The group has identified 14 optimum locations in Dublin that are proximate to existing or planned highcapacity public transport nodes and have the potential for comprehensive development or redevelopment.
+A working group led by the Department of Transport and DHLGH is also identifying site-specific opportunities for Transport Oriented Development (TOD), which seeks to promote the siting, design and development of housing, employment and services in locations that can be well served by frequent and high-capacity public transport. The group has identified 14 optimum locations in Dublin that are proximate to existing or planned high-capacity public transport nodes and have the potential for comprehensive development or redevelopment.
 
-106 The draft guidelines are currently being finalised with the intention to be published by the Minister for Housing, Local Government and Heritage in December 2023
+<sup>106 </sup>The draft guidelines are currently being finalised with the intention to be published by the Minister for Housing, Local Government and Heritage in December 2023
 
 The group is looking for similar opportunities in the wider eastern region and in Cork, Limerick, Galway and Waterford. The outputs from this work will inform Government policy and initiatives to support TOD in Ireland.
 
@@ -119,7 +119,7 @@ In line with these principles, our Transport Appraisal Framework (TAF) was updat
 
 Further modular updates to the TAF to enhance consideration of climate change within transport scheme appraisal (e.g., revisions to the shadow price of carbon) will be guided by the updated central Infrastructure Guidelines that are aimed to enhance project delivery for the National Development Plan.
 
-### 15.2.3 Avoid and Shift
+## 15.2.3 Avoid and Shift
 
 ### *15.2.3.1 Demand Management Strategy*
 
@@ -144,7 +144,7 @@ Subject to Government approval on the draft Strategy, there will be a public con
 
 Road space reallocation and a sustainable approach to parking policy are considered to form key measures to both reduce unsustainable private car demand and enhance placemaking, supporting improvements in the accessibility and air quality of our urban spaces. For local authorities, these are areas in which they have the capacity to directly influence in the short to medium term, and which are strongly recommended for consideration in the development of their 5-year Local Authority Climate Action Plans, i.e., setting out sustainable approaches to on-street and non-residential parking and to road space reallocation.
 
-Public authorities should work towards a reduction of on-street car parking spaces where it complements measures to prioritise active travel and public transport and to improve the public realm. Measures addressing car parking provision and management, both onstreet and off-street, are also being considered as part of the development of the National Demand Management Strategy.
+Public authorities should work towards a reduction of on-street car parking spaces where it complements measures to prioritise active travel and public transport and to improve the public realm. Measures addressing car parking provision and management, both on-street and off-street, are also being considered as part of the development of the National Demand Management Strategy.
 
 Here, the Design Manual for Urban Roads and Streets is the principal design standard for all urban roads and further work is underway in relation to guidance and advice notices for local authorities with regard to the reallocation of street-space and landscaping. This includes the issuing of Statutory Guidelines in accordance with Section 38 of the Road Traffic Act 1994, as amended, on traffic calming measures in respect of public roads under the charge of local authorities.
 
@@ -152,9 +152,9 @@ A trials procedure for traffic management measures that is intended to be suppor
 
 Statutory guidelines have also issued to local authorities with regard to the development of their 5-year Local Authority Climate Action Plans, and further engagement on the development of their LA CAPs is planned through the CCMA and through the Department of the Environment, Climate and Communications and the Department of Transport, to
 
-ensure that transport-related metrics are embedded in these plans insofar as relevant, that the relevant polices and supports from central government are clearly identified, and to assist in the delivery of transport actions set out in the plans.107
+ensure that transport-related metrics are embedded in these plans insofar as relevant, that the relevant polices and supports from central government are clearly identified, and to assist in the delivery of transport actions set out in the plans.<sup>107</sup>
 
-### 15.2.4 Shift
+## 15.2.4 Shift
 
 ### *15.2.4.1 Active Travel Infrastructure and Accessibility Work Programme*
 
@@ -168,7 +168,7 @@ CycleConnects will then represent the intra-urban cycling network, setting out r
 
 The updated Cycle Design Manual published in September 2023 which has drawn on the experience of delivering cycling infrastructure across Ireland over the last decade, as well as learning from international experience, will ensure that the roll-out of infrastructure provides safe cycle facilities for people of all ages and abilities.
 
-107 Chapter 11 (11.2.1) of this Plan outlines the approach to the annual implementation of actions in the LA CAPS, tracking of progress through KPIs and reporting at local and national levels.
+<sup>107 </sup>Chapter 11 (11.2.1) of this Plan outlines the approach to the annual implementation of actions in the LA CAPS, tracking of progress through KPIs and reporting at local and national levels.
 
 Priority will be given to Safe Routes to School, CycleConnects routes, the National Cycle Network and scenic greenways. Annual budgetary constraints may mean that some projects will need to be prioritised based on determining criteria, including particular local needs and opportunities, especially safety needs. In addition, quality walking and cycling infrastructure will be incorporated in all public infrastructure projects.
 
@@ -246,7 +246,7 @@ The legislation to provide the legal basis for Personal Powered Transporters (PP
 
 Policy underpinning the approach to shared mobility and mobility hubs on a national basis will be advanced in 2024 with plans to develop a Policy Statement on Mobility Hubs in the third quarter of 2024. Further expansion of shared mobility services and the continued promotion of shared mobility solutions will also take place in 2024.
 
-### 15.2.5 Improve
+## 15.2.5 Improve
 
 ### *15.2.5.1 Decarbonising Public Transport and School Transport Services*
 
@@ -254,11 +254,11 @@ In the context of fleet decarbonisation, the NTA is also progressing the transit
 
 The first of 120 double-deck battery-electric buses should enter passenger service in the Dublin area by early next year. These 120 buses are part of a framework to provide for the procurement of up to 800 fully electric buses over a period of five years. As fully electric buses, these vehicles will operate with zero tailpipe-emissions, which will contribute to a substantial improvement in air quality in cities and towns.
 
-Escort to education journeys undertaken by private car continue to represent a significant component of travel demand. The target of a 30% reduction in private car escort to education journeys will continue to be supported by measures including the Safe Routes to School (SRTS) Programme, and the introduction and take-up of local initiatives such as bike libraries and cycle buses. Census 2022 saw the percentage of primary school children being driven to school fall for the first time ever – from almost 60% in 2016 to 55%. Although we are still far below the cycle mode share of the 1980s, the trend has reversed sharply, with 88% more primary school children cycling to school than in 2016, with postprimary levels of cycling also up 79%, with growing demand for Safe Routes to School (SRTS) programme roll-out and expansion of School Transport Scheme (STS).
+Escort to education journeys undertaken by private car continue to represent a significant component of travel demand. The target of a 30% reduction in private car escort to education journeys will continue to be supported by measures including the Safe Routes to School (SRTS) Programme, and the introduction and take-up of local initiatives such as bike libraries and cycle buses. Census 2022 saw the percentage of primary school children being driven to school fall for the first time ever – from almost 60% in 2016 to 55%. Although we are still far below the cycle mode share of the 1980s, the trend has reversed sharply, with 88% more primary school children cycling to school than in 2016, with post-primary levels of cycling also up 79%, with growing demand for Safe Routes to School (SRTS) programme roll-out and expansion of School Transport Scheme (STS).
 
 With 275 schools currently within SRTS programme, and Phase 3 schools to be brought into the scheme in 2024, these efforts will be complemented by the Department of Education's School Transport Scheme (STS) review, which is nearing completion. The review has involved an in-depth analysis of the scheme and its broader effectiveness and sustainability and has built upon the commitments within the Programme for Government as they relate to school transport, including examining options to reduce car journeys and assessing how the School Transport Scheme can continue to work in liaison with the Safe Routes to Schools Programme. (cf. CCAC recommendation 6.6).
 
-### *15.2.5.2 Zero Emissions Vehicles Ireland Work Programme and Electrification* *Strategy*
+### *15.2.5.2 Zero Emissions Vehicles Ireland Work Programme and Electrification Strategy*
 
 As the measure expected to deliver the single largest amount of direct emissions abatement in the Climate Action Plan, improvements in vehicle technology and the electrification of our vehicle fleet form a critical component of our decarbonisation pathway.
 
@@ -296,7 +296,7 @@ In that context, the Department of Transport is establishing a Task Force in thi
 
 Conscious of the non-CO2 climate impacts of aviation, we will engage with the process already underway in relation to the potential integration of non-CO2 forcing into the EU ETS. We will also encourage the development of technical capacity in the relevant State aviation companies to support future work at EU level on this issue.
 
-### 15.2.6 Adaptation
+## 15.2.6 Adaptation
 
 Transport infrastructure and networks are critical to the operation of Irish society and, as set out in the Sectoral Adaptation Plan for the Transport sector, transport networks are increasingly exposed to the effects of climate change with increased storms, flooding and high temperatures posing challenges for the operation and resilience of roads, rail networks, ports, and airports.
 

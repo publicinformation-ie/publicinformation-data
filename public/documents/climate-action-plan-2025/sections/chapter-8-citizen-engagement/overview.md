@@ -27,7 +27,7 @@ Government will continue to engage, enable and empower everyone in Irish society
 
 Between 2021 and 2024 over 15,000 members of the public and over 1,000 stakeholders were engaged through the NDCA programme in an active dialogue on climate action and policy. The response was clear and conveyed a sense of urgency and enthusiasm to work with the government. The dialogue also helped identify a substantial number of people and communities (e.g. sports clubs, schools, biodiversity groups, volunteer groups) taking climate action, where people still lack information, knowledge, resources, or capacity to do so, and highlighted the need for 'joined up thinking' and 'ambitious policies' to be reflected at the local level.
 
-#### *8.1.1.1* *Climate Actions Work: a community led campaign of communication* *and engagement on Climate Action*
+#### *8.1.1.1 Climate Actions Work: a community led campaign of communication and engagement on Climate Action*
 
 These insights inspired the development of the 2024 CAW programme. This is a new, first of its kind national engagement and communications campaign to support and encourage action on climate and community resilience. The CAW programme focuses on hearing from, and working with, local communities, focusing on local people and places, encouraging, and supporting climate actions that these communities design and develop themselves. It empowers local communities to build on their work across three key areas:
 
@@ -35,7 +35,7 @@ These insights inspired the development of the 2024 CAW programme. This is a new
 - ` Promoting engagement: developing an engagement programme;
 - ` Supporting new activations: providing new opportunities and supporting those who are vulnerable to the transition to climate neutrality or who feel disenfranchised.
 
-#### *8.1.1.2* *Climate Actions Work: Communities of Place and Green Sports* *Club Programmes*
+#### *8.1.1.2 Climate Actions Work: Communities of Place and Green Sports Club Programmes*
 
 In 2024 the CAW programme delivered across two main programme areas:
 
@@ -47,7 +47,7 @@ The NDCA team held a series of pilot engagement events in a range of communities
 
 Modelled on the success of the GAA Green Club Programme, DECC worked with National Governing Bodies representing sporting organisations including the Football Association of Ireland, Irish Rugby Football Union, Athletics Ireland, Tennis Ireland, Golf Ireland, and the Federation of Irish Sport to cocreate a Green Club programme for each individual sport. The pilot involved five pilot clubs across Ireland in each sport. The programme supports clubs in taking simple and effective climate action in their grounds and activities in the areas of energy, biodiversity and water.
 
-#### *8.1.1.3* *Climate Actions Work: Resources and Supports*
+#### *8.1.1.3 Climate Actions Work: Resources and Supports*
 
 The programme focuses on encouraging and supporting climate actions that are designed and developed by communities themselves. The goal of the programme is to provide better supports for new and existing climate projects, organisations, and communities across Ireland on their climate journey to i) enhance the capacity of those taking climate action, and ii) support those who are not yet engaged. These supports include:
 
@@ -67,7 +67,7 @@ The main deliverables in 2024 under research and innovation included the publica
 - ` A behavioural study on barriers to climate action and persona development employing the MAPPS (Motivation Ability, Processing, Physical Social) behavioural change framework which identified barriers to taking specific climate action and understanding of means to overcoming these barriers.
 
 - ` Three new behavioural research studies including:
-  - *Gap Analysis on Behavioural Research Related to Climate Policy and*  *Interventions (UCD);*
+  - *Gap Analysis on Behavioural Research Related to Climate Policy and Interventions (UCD);*
   - *Encouraging Cooperation in Climate Collective Action Problems (ESRI)*; and
   - *Person Centred Attitudes to Climate Change (DCU)*.
 - ` In 2024 the NDCA team developed a KPI on a Power BI Dashboard to allow policy makers to incorporate social and behavioural research insights into policy design;
@@ -75,7 +75,7 @@ The main deliverables in 2024 under research and innovation included the publica
 
 ### 8.1.3 Measures to Deliver Targets in 2025
 
-#### *8.1.3.1* *National Dialogue on Climate Action (NDCA) 2025*
+#### *8.1.3.1 National Dialogue on Climate Action (NDCA) 2025*
 
 The NDCA team will continue to evolve the national engagement programme in 2025 across the following key deliverables:
 
@@ -83,7 +83,7 @@ The NDCA team will continue to evolve the national engagement programme in 2025 
 - ` In 2025, the 7th and 8th National Climate Stakeholder Forums (NCSF) will continue to apply a deliberative workshop approach and function as a consultative forum on climate issues. In 2025 it will continue to host one meeting in Dublin and one in a regional location;
 - ` EPA Climate Conference, Climate Lecture Series and Support Workshops will continue to host a series of annual engagement events.
 
-#### *8.1.3.2* *Climate Actions Work 2025*
+#### *8.1.3.2 Climate Actions Work 2025*
 
 Over the coming year, Climate Actions Work will expand in the following areas:
 
@@ -91,7 +91,7 @@ Over the coming year, Climate Actions Work will expand in the following areas:
 - ` Communities of Interest: employing learnings from the community programme to expand the CAW initiative to networks, businesses, and special interest groups;
 - ` Sports Programmes: expanding the Green Club Programme to more sporting organisations and clubs.
 
-### *8.1.3.3* *Research and Innovation Programme 2025*
+#### *8.1.3.3 Research and Innovation Programme 2025*
 
 The NDCA team will continue to evolve the National Research and Innovation Programme in 2025 across the following:
 

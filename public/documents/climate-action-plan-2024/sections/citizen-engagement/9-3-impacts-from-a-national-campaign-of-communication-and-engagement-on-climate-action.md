@@ -13,7 +13,7 @@ The development and implementation of a national campaign will allow the Governm
 - ` Communicate the wider benefits of climate action such as health/wellbeing, cost of living, and green jobs;
 - ` Enable knowledge sharing and capacity building across Government and policymakers.
 
-### 9.3.2 Build Support for Climate Action
+## 9.3.2 Build Support for Climate Action
 
 ### We will:
 
@@ -22,7 +22,7 @@ The development and implementation of a national campaign will allow the Governm
 - ` Demonstrate Government leadership on climate;
 - ` Co-create climate policy.
 
-### 9.3.3 Empower People to Act
+## 9.3.3 Empower People to Act
 
 ### We will:
 

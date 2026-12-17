@@ -9,7 +9,7 @@
 ### State of Play
 
 - Electricity accounted for 12.5% of Ireland's GHG emissions in 2023. Between 2018 and 2023, electricity emissions decreased by 26.2%, to a provisional ~7.6 MtCO2eq. in 2023.
-- The 2023 figure represents a 22% decrease on the 2021 emissions which had risen to 9.89 MtCO2eq.25
+- The 2023 figure represents a 22% decrease on the 2021 emissions which had risen to 9.89 MtCO2eq.<sup>25</sup>
 
 ### Trajectory
 
@@ -17,11 +17,11 @@ The 2023–2050 EPA Projections Report indicates that while annual emissions are
 
 ### Trends
 
-The 22% reduction in emissions in the electricity sector is due to an increase in the share of renewable electricity generation, from 38.6% to 40.7% from 2022 to 2023, with wind energy accounting for 33.7% of electricity supply (up from 33.1%), and an increase in net imports of electricity, rising from 1% in 2022 to 10% in 2023, resulting in a reduction in the use of coal-, oil-, and gas-fired plant for domestic generation.26
+The 22% reduction in emissions in the electricity sector is due to an increase in the share of renewable electricity generation, from 38.6% to 40.7% from 2022 to 2023, with wind energy accounting for 33.7% of electricity supply (up from 33.1%), and an increase in net imports of electricity, rising from 1% in 2022 to 10% in 2023, resulting in a reduction in the use of coal-, oil-, and gas-fired plant for domestic generation.<sup>26</sup>
 
-25 Environmental Protection Agency (EPA), *GHG Provisional Emissions Inventory 1990–2023*, July 2024.
+<sup>25</sup> Environmental Protection Agency (EPA), *GHG Provisional Emissions Inventory 1990–2023*, July 2024.
 
-26 For greater detail see, https://www.seai.ie/publications/Energy-Supply-and-Security-of-Supply-Part-A. pdf
+<sup>26</sup> For greater detail see, https://www.seai.ie/publications/Energy-Supply-and-Security-of-Supply-Part-A. pdf
 
 ### Actions
 
@@ -57,13 +57,13 @@ A DECC led subgroup of the Accelerating Renewable Electricity Taskforce was esta
 
 ### 11.1.1 Analysis of sectoral emissions
 
-Considerable progress has been made in decarbonising the electricity sector, which resulted in the reduction in electricity generation emissions of 22% in 202327, against an increase in electricity demand (+3%). This reduction was due to an increase in both the use of indigenous renewable electricity generation sources (over 6 GW installed capacity by end-2023) and electricity imports, allowing for a reduction in fossil-based domestic generation.
+Considerable progress has been made in decarbonising the electricity sector, which resulted in the reduction in electricity generation emissions of 22% in 2023<sup>27</sup>, against an increase in electricity demand (+3%). This reduction was due to an increase in both the use of indigenous renewable electricity generation sources (over 6 GW installed capacity by end-2023) and electricity imports, allowing for a reduction in fossil-based domestic generation.
 
-Ireland remains a world leader in both wind generation and the integration of nonsynchronous renewable electricity onto the grid. Wind energy accounted for 33.7% of electricity generation in Ireland in 2023, with a further 7% coming from other renewable sources, such as solar, hydro, and biomass.
+Ireland remains a world leader in both wind generation and the integration of non-synchronous renewable electricity onto the grid. Wind energy accounted for 33.7% of electricity generation in Ireland in 2023, with a further 7% coming from other renewable sources, such as solar, hydro, and biomass.
 
 Interconnection continues to increase in importance, helping us and our European partners balance electricity supply and demand between countries. Our interconnectivity is expanding, with the 500 MW Greenlink Interconnector to Great Britain due to come onstream in early 2025 and the 700 MW Celtic Interconnector to France in 2027.
 
-27 Environmental Protection Agency (EPA), *GHG Provisional Emissions Inventory 1990–2023*, July 2024.
+<sup>27</sup> Environmental Protection Agency (EPA), *GHG Provisional Emissions Inventory 1990–2023*, July 2024.
 
 ## 11.2 Actions and Updates
 

@@ -17,7 +17,7 @@ As of end-December 2025, Ireland fell short of its 2025 target, achieving 5.028G
 
 ![](assets/p012-f01.webp)
 
-### **Legacy Actions**
+### Legacy Actions
 
 Publish Long Duration Energy Storage (LDES) Procurement recommendations paper
 

@@ -10,7 +10,7 @@
 
 #### Kildare County Council
 
-### **Dublin City** **Council (DCC)**
+### Dublin City Council (DCC)
 
 Mick Cahill
 
@@ -28,7 +28,7 @@ Ivan Keatley Padraig McEvoy Martin Miley
 
 #### Dún Laoghaire -Rathdown County Council (DLR)
 
-#### **Louth County Council**
+#### Louth County Council
 
 #### Meath County Council
 

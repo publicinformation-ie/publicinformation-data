@@ -18,7 +18,7 @@ It will be important to consider the Intervention Hierarchy in the context of th
 
 ## Description Types of Measures
 
-## **'Maintain' refers specifically to** **measures which protect the** **existing transport network,** **and keep it at the standard** **or capability at which it** **was designed. This includes**
+## 'Maintain' refers specifically to measures which protect the existing transport network, and keep it at the standard or capability at which it was designed. This includes
 
 - All protection and renewal investment for road, rail and active travel
 - Drainage works
@@ -28,7 +28,7 @@ It will be important to consider the Intervention Hierarchy in the context of th
 
 MAINTAIN
 
-**all protection and renewal**  **investment, and investments**  **targeted at climate resilience.**
+**all protection and renewal investment, and investments targeted at climate resilience.**
 
 - Intelligent Transport Systems
 - Demand management, including user charging
@@ -39,7 +39,7 @@ MAINTAIN
 - Integrated ticketing
 - Improved real-time information
 
-**'Optimise' refers to measures**  **which are targeted at increasing**  **levels of service of transport**  **infrastructure through enabling**  **and encouraging more efficient**  **behaviour and sustainable use of**  **the network.**
+**'Optimise' refers to measures which are targeted at increasing levels of service of transport infrastructure through enabling and encouraging more efficient behaviour and sustainable use of the network.**
 
 OPTIMISE
 
@@ -50,7 +50,7 @@ OPTIMISE
 - Light/heavy rail station improvements to accommodate larger trains
 - Shifting modal shares of infrastructure through, e.g., dedicated bus corridors
 
-**'Improve' refers to measures**  **which increase the capability of**  **existing infrastructure, through**  **increasing the standards of that**  **infrastructure, or measures which**  **shift existing capacity to more**  **sustainable modes.**
+**'Improve' refers to measures which increase the capability of existing infrastructure, through increasing the standards of that infrastructure, or measures which shift existing capacity to more sustainable modes.**
 
 IMPROVE
 
@@ -58,7 +58,7 @@ IMPROVE
 - Major road capacity upgrades, including upgrading a road from single to dual carriageway
 - Major rail capacity upgrades such as upgrading from single to double track, or constructing infrastructure (e.g., loops) to accommodate greater frequency or speeds.
 
-**'New' encompasses all measures**  **which entail significant increases**  **to transport infrastructure**  **capacity.**
+**'New' encompasses all measures which entail significant increases to transport infrastructure capacity.**
 
 NEW
 

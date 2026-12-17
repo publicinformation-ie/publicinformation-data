@@ -20,10 +20,10 @@ DMURS advocates the internationally recognised 'pedestrian first' Hierarchy of R
 
 ![](assets/p050-f02.webp)
 
-- M Highly connected streets which allow people to walk and cycle to key destinations in a direct and easy-to-find manner.
-- M A safe and comfortable street environment for pedestrians and cyclists of all ages.
-- M Streets that contribute to the creation of attractive and lively communities.
-- M Streets that calm traffic via a range of design measures that make drivers more aware of their environment.
+- <sup>M</sup> Highly connected streets which allow people to walk and cycle to key destinations in a direct and easy-to-find manner.
+- <sup>M</sup> A safe and comfortable street environment for pedestrians and cyclists of all ages.
+- <sup>M</sup> Streets that contribute to the creation of attractive and lively communities.
+- <sup>M</sup> Streets that calm traffic via a range of design measures that make drivers more aware of their environment.
 
 ![Figure 8: Hierarchy of Road Users model](assets/p051-f01.webp)
 
@@ -31,9 +31,9 @@ and safer streets. This model recognises that by prioritising design for pedestr
 
 The NTA's National Cycle Manual has guided the design of cycle infrastructure since 2011. An updated manual will be published to take account of changes to design standards and to complement the guidance in DMURS. It will also consider issues such as personal security needs which is particularly important for offroad infrastructure. Emerging personal mobility modes are another important factor to consider in the design of cycle infrastructure. In recent years there has been growth in the use of electric bikes, cargo bikes and tricycles, multiseat family cycles, plus hand cycles and adapted cycles catering for users with a range of mobility limitations. Cycling infrastructure, both old and new, should be capable of accommodating all users and bike types and infrastructure design should not unintentionally impede accessibility and dissuade greater uptake of active modes of travel. The updated manual will be complemented with a series of training sessions for relevant stakeholders.
 
-The Hierarchy of Road Users model prioritises cyclists after pedestrians. DMURS notes that trips by bicycle have the potential to replace motor vehicles as an alternative means of transport for short to medium range trips, and in some cases longer range trips. Electric bikes, which are an increasing share of the market, have been shown to extend the reach of active travel trips to longer distances17.
+The Hierarchy of Road Users model prioritises cyclists after pedestrians. DMURS notes that trips by bicycle have the potential to replace motor vehicles as an alternative means of transport for short to medium range trips, and in some cases longer range trips. Electric bikes, which are an increasing share of the market, have been shown to extend the reach of active travel trips to longer distances<sup>17</sup>.
 
-17 www.sciencedirect.com/science/article/pii/S0967070X21003401?via%3Dihub
+<sup>17</sup> www.sciencedirect.com/science/article/pii/S0967070X21003401?via%3Dihub
 
 Public transport is placed after cyclists in the road user hierarchy and should be prioritised over other motorised vehicles. By designing accessible walking and cycling infrastructure that easily connect to bus and rail options, we can support 'first' and 'last-mile' active travel journeys from public transport stops to education, workplaces, and for retail, leisure and recreational trips. We will review, develop and update existing guidelines, standards and supporting legislation, where necessary, to allow for a range of solutions to be developed for the reallocation or redesign of road space use to prioritise walking, cycling and public transport use.
 
@@ -49,24 +49,24 @@ It is also important to ensure that the right skills base is in place for urban 
 
 ## Case Study | Travelling in a Woman's Shoes
 
-The Travelling in a Woman's Shoes report18 was published by TII in 2020. It highlighted key insights and findings from a study to better understand women's travel patterns and needs in an Irish context, and to inform future sustainable transport policy and design.
+The Travelling in a Woman's Shoes report<sup>18</sup> was published by TII in 2020. It highlighted key insights and findings from a study to better understand women's travel patterns and needs in an Irish context, and to inform future sustainable transport policy and design.
 
 Further measures will be put in place to support many of the policy opportunities identified in the report including initiatives that support:
 
-- M a "15 minute city" that is accessible by walking and cycling
-- M safe cycling lanes and lessons
-- M better public transport coverage
-- M solutions for end-to-end mobility
-- M better real-time information
-- M joined-up solutions and partnering
-- M effective incident reporting
-- M safety audits
-- M design for range of disabilities and age and health related issues
-- M diversity and inclusion through communications
-- M local neighbourhood transport needs
-- M integrated approach to land use
-- M improved walking and cycling infrastructure and amenities
-- M multi-modal travel
+- <sup>M</sup> a "15 minute city" that is accessible by walking and cycling
+- <sup>M</sup> safe cycling lanes and lessons
+- <sup>M</sup> better public transport coverage
+- <sup>M</sup> solutions for end-to-end mobility
+- <sup>M</sup> better real-time information
+- <sup>M</sup> joined-up solutions and partnering
+- <sup>M</sup> effective incident reporting
+- <sup>M</sup> safety audits
+- <sup>M</sup> design for range of disabilities and age and health related issues
+- <sup>M</sup> diversity and inclusion through communications
+- <sup>M</sup> local neighbourhood transport needs
+- <sup>M</sup> integrated approach to land use
+- <sup>M</sup> improved walking and cycling infrastructure and amenities
+- <sup>M</sup> multi-modal travel
 
 The study found that women in Ireland rely heavily on car transport and highlighted significant caregiving responsibilities, safety concerns and equality of access as drivers of this car dependency. It found a strong desire among women to use more sustainable modes of transport and identified policy opportunities to support this modal shift.
 

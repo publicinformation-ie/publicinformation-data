@@ -4,7 +4,7 @@
 
 ## National Development Plan Review 2025
 
-**Securing Ireland's Future** **Sectoral Investment Plan:** Transport
+**Securing Ireland's Future Sectoral Investment Plan:** Transport
 
 ![](assets/p001-f02.webp)
 
@@ -30,7 +30,7 @@ This sectoral plan sets out a bold and ambitious vision for transport in Ireland
 
 The transport sector is positioned to play a crucial role in achieving the policy goals set out in the latest Programme for Government and in the National Planning Framework. The National Development Plan Review offers an opportunity to address current transport infrastructure deficits, build on the progress made to-date, assess changing domestic and international economic conditions, and reprioritise capital ceilings and investment strategies accordingly, in line with continued ambition for the sector.
 
-### **Policy Background & Sectoral Strategy**
+### Policy Background & Sectoral Strategy
 
 Various national policies have informed the development of this sectoral investment plan, notably:
 
@@ -40,13 +40,13 @@ Various national policies have informed the development of this sectoral investm
 
 The National Planning Framework is the Government's high-level strategic plan for shaping the future growth and development of Ireland out to 2040. It sets out ten National Strategic Outcomes and related Strategic Investment Priorities, and National Policy Objectives, a number of which have direct relevance to the transport sector. The Sustainable Mobility Policy sets out a strategic framework to 2030 for active travel (walking and cycling) and public transport journeys to help Ireland meet its climate obligations, as well as its social and economic objectives. The transport chapters in successive Climate Action Plans set the strategic Avoid / Shift / Improve approach and high-level actions required to deliver Ireland's sectoral emissions reductions by 2030.
 
-The National Investment Framework for Transport in Ireland (NIFTI) is the high-level strategic framework to support the consideration and prioritisation of future investment in land transport; it helps to identify the most sustainable and cost-effective transport solution to a particular challenge. The main land transport investment agencies – the National Transport Authority and Transport Infrastructure Ireland – have long-standing track records in delivering infrastructure in often challenging and complex contexts. The Transport Appraisal Framework plays a crucial role in ensuring this is achieved by acting as a sectorspecific set of guidelines which provide appraisal and implementation guidance for investment in the transport system which fulfils strategic policy objectives and delivers value for money.
+The National Investment Framework for Transport in Ireland (NIFTI) is the high-level strategic framework to support the consideration and prioritisation of future investment in land transport; it helps to identify the most sustainable and cost-effective transport solution to a particular challenge. The main land transport investment agencies – the National Transport Authority and Transport Infrastructure Ireland – have long-standing track records in delivering infrastructure in often challenging and complex contexts. The Transport Appraisal Framework plays a crucial role in ensuring this is achieved by acting as a sector-specific set of guidelines which provide appraisal and implementation guidance for investment in the transport system which fulfils strategic policy objectives and delivers value for money.
 
-### **Demographic Pressure and Transport Orientated Development**
+### Demographic Pressure and Transport Orientated Development
 
 Population growth targets and projections are crucial evidentiary inputs for the National Planning Framework and National Development Plan; they play a significant role in planning and allocating resources efficiently and equitably. The transport sector is positioned to play a crucial role in achieving the policy goals set out in the latest Programme for Government and the National Planning Framework. The National Planning Framework acknowledges pent-up unmet housing demand and the need to plan for population growth above projections. Any progress in this regard would require additional transport investment in the context of existing policy commitments to Transport Orientated Development.
 
-### **Wider Economic Impacts of Transport Sector**
+### Wider Economic Impacts of Transport Sector
 
 The economic costs of congestion represent a significant negative drag on the Irish economy. The Department of Transport estimates congestion costs to be approximately €330m a year for the Greater Dublin Area; these costs are forecast to increase to €1.5bn per annum by 2040; the respective figures for Cork and Galway are approximately €100m per annum. These estimates have been reaffirmed by a 2024 international study which ranked Dublin as the third worst city in Europe for congestion. As noted by the National Competitiveness and Productivity Council, congestion also acts as a deterrent to external investment in Ireland.
 
@@ -54,11 +54,11 @@ A further rationale for continued investment in transport infrastructure relates
 
 The National Planning Framework recognises the importance of high-quality international connectivity to Ireland's overall competitiveness; investment in our ports and airports will be key to achieving this. Improving access to Dublin airport, our key international gateway, through strengthened public transport access and improved connections from the road network from the west and north will be critical to facilitating the further growth of the airport to underpin our competitiveness.
 
-### **Climate Ambitions**
+### Climate Ambitions
 
 Successful decarbonisation of the transport sector to meet Ireland's ambitious climate action commitments is another major priority that will require sustained investment. The emissions footprint of the transport sector is second after agriculture in terms of total national share. The transport sector is expected to contribute to the national targets by reducing transport emissions by 50% between 2018 and 2030.
 
-### **Funding Allocations 2026 to 2030**
+### Funding Allocations 2026 to 2030
 
 | Funding Allocations 2026 to 2030\* Department of Transport Capital Ceilings 2026 to 2030 | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -71,11 +71,11 @@ Successful decarbonisation of the transport sector to meet Ireland's ambitious c
 | Maritime Transport & Safety | €8m | €8m | €43m | €43m | €43m |
 | ICT etc. | €31m | €50m | €50m | €50m | €50m |
 
-\*Rounding affects totals. Multiannual commitments in principle are made to specific programmes in accordance with the specific requirements for each programme and in accordance with applicable decisions of the Minister and/or Government. The Department and Minister retain the option to reprioritise capital expenditure commitments to address emerging priorities within the overall capital ceilings for the Department set by the Government. All programme envelopes set out in this plan are therefore indicative and may be subject to future adjustment in line with programme expenditure and are subject to the annual Estimates process.
+<sup>\*</sup>Rounding affects totals. Multiannual commitments in principle are made to specific programmes in accordance with the specific requirements for each programme and in accordance with applicable decisions of the Minister and/or Government. The Department and Minister retain the option to reprioritise capital expenditure commitments to address emerging priorities within the overall capital ceilings for the Department set by the Government. All programme envelopes set out in this plan are therefore indicative and may be subject to future adjustment in line with programme expenditure and are subject to the annual Estimates process.
 
-\*\*Public transport allocations exclude €2bn from the Infrastructure, Nature and Climate Fund.
+<sup>\*\*</sup>Public transport allocations exclude €2bn from the Infrastructure, Nature and Climate Fund.
 
-### 1. Introduction
+## 1. Introduction
 
 The National Development Plan (NDP) outlines Ireland's strategic investment plan for public infrastructure, setting out a framework to guide and prioritise investment across sectors and to support the delivery of the National Strategic Outcomes set out in the National Planning Framework (NPF). The transport sector is positioned to play a crucial role in achieving the policy goals set out in the NDP and NPF. NDP funding will facilitate delivery of transport infrastructure across all regions of the State and expansion of capacity across all modes of travel in a sustainable manner to meet the needs of a growing population. The transport sector also works closely with other sectors and acts as a key enabler to many of the strategic objectives set out in the NPF, facilitating the expansion of housing supply by unlocking and improving access to developable land, contributing towards climate emissions targets by alleviating car dependency, and promoting better economic outcomes more generally via increased economic mobility and accessibility.
 
@@ -89,9 +89,9 @@ Expansion of public transport and active travel infrastructure, allied with impl
 
 This paper is structured as follows. Section 2 outlines the Transport Sectoral Strategy and Delivery Capability by outlining the achievements, delivery pipelines, and ambitions of various elements of the transport sector. Section 3 takes stock of latest demographic trends and discusses their implications for transport infrastructure investment and achievement of national strategic objectives. Section 4 outlines the broader economic benefits that transport infrastructure can deliver, with a view to strengthening the case for continued investment. Section 5 discusses Transport Orientated Development, and section 6 outlines the funding allocations for each programme area over 2026 to 2030.
 
-### 2. Policy Background, Sectoral Strategy & Delivery Capabilities
+## 2. Policy Background, Sectoral Strategy & Delivery Capabilities
 
-### **Policy Background**
+### Policy Background
 
 The revised NPF, introduced in April 2025, sets out a strategic vision for Ireland's development to 2040. It responds to significant demographic and policy changes since the original 2018 framework, aiming to accommodate a projected population of 6.1 million by 2040. Central to the revised NPF is the emphasis on compact urban growth, sustainable housing delivery, and the alignment of development with high-capacity public transport corridors. Transport plays a pivotal role in the framework, underpinning the strategy for spatial planning and economic development. The NPF promotes transport-oriented development (TOD), prioritising housing and infrastructure near existing and planned public transport hubs to reduce emissions, enhance connectivity, and support regional balance. This approach is integrated with national transport policies such as the National Investment Framework for Transport in Ireland (NIFTI) and the National Sustainable Mobility Policy (SMP), ensuring that transport infrastructure supports the framework's goals for climate action, accessibility, and inclusive growth.
 
@@ -105,7 +105,7 @@ Delivery of the SMP Action Plan is overseen by the Sustainable Mobility Leadersh
 
 Within this context, the Climate Action Plans 2023-2025 outlines the Government's roadmap to reduce greenhouse gas emissions by 51% by 2030 and achieve climate neutrality by 2050, as mandated by the Climate Action and Low Carbon Development Act 2021. It builds on previous plans and sets sectoral targets across energy, transport, agriculture, and industry. Transport plays a pivotal role in the Climate Action Plan by aiming to significantly reduce emissions from the second highest-emitting sector. The Plan sets ambitious targets in relation to electrification of private vehicle fleets, supported by an expanded EV charging network, as well as the increased use of alternative fuels, complemented by a significantly expanded investment programme in active travel and public transport.
 
-### **Sectoral Strategy**
+### Sectoral Strategy
 
 The National Investment Framework for Transport in Ireland (NIFTI) is the Department of Transport's high-level strategic framework to support the consideration and prioritisation of future investment in land transport. NIFTI establishes strategic investment priorities and a common lens through which to consider transport investment.
 
@@ -115,7 +115,7 @@ This approach, which helps to ensure that the most sustainable and cost-effectiv
 
 ![](assets/p008-f01.webp)
 
-### **Delivery Capability**
+### Delivery Capability
 
 Given the broader economic context, climate commitments, and the competing demands of multiple sectors on finite Exchequer resources in the context of population growth, as well as other delivery challenges such as planning delays, it is essential that capital expenditure is carefully managed. Delivering transport infrastructure projects depends on a highly integrated approach between the Department of Transport, the day-to-day approving authorities, and sponsoring agencies. As previously noted in the Supporting Excellence: Capital Project and Programme Delivery Capability Review, the National Transport Authority (NTA) and Transport Infrastructure Ireland (TII) as day-to-day approving authorities have a 'greater level of capability' and a 'high degree of experience and specialism' and bring a wealth of experience and a track record of delivery to their respective roles.
 
@@ -127,7 +127,7 @@ All public investment in capital infrastructure is subject to the requirements o
 
 The roles and responsibilities of the sponsoring agencies and the approving authorities of the various agencies is set out in detail in the Transport Appraisal Framework (TAF). The TAF is the sector-specific set of guidelines which provides appraisal and implementation guidance to promote effective investment in the transport system, and which helps to ensure that investments meet strategic policy objectives, while delivering value for money. The TAF draws from international best practice and promotes the application of mechanisms to help predict and manage costs (such as Reference Class Forecasting and independent verification of costs). Development of the TAF, coupled with experienced day-to-day approving authorities and sponsoring agencies with track-records of delivery, places the transport sector on a strong footing regarding ensuring transport projects align with national objectives and deliver value for money.
 
-### **Shared Island**
+### Shared Island
 
 The Government, through the Shared Island Initiative, is putting a sustained focus on building a shared, reconciled future for all communities on the island. In an expanded phase for the Shared Island Initiative, the Government is doubling the resourcing to the Shared Island Fund (SIF), now a €2 billion commitment out to 2035, to drive all-island investment to foster reconciliation, mutual respect, and growth.
 
@@ -135,9 +135,9 @@ Transport is an important sector which can support these objectives in a very vi
 
 The level of additional funding from SIF for new projects and programmes has yet to be determined by Government and is not included in the transport sectoral figures.
 
-### **NDP 2021: Delivery to-date**
+### NDP 2021: Delivery to-date
 
-#### **Active Travel**
+### Active Travel
 
 Since publication of NDP 2021, significant progress has been made on delivering active travel infrastructure, including:
 
@@ -147,7 +147,7 @@ Since publication of NDP 2021, significant progress has been made on delivering 
 
 The NTA has delivered over 120 comprehensive Safe Routes to Schools projects, with a further 24 at construction. Over 360 other schools have benefitted from walking and cycling infrastructure upgrades in their immediate vicinity since 2021. Building on these achievements, the NTA has developed CycleConnects to improve sustainable travel by providing the potential for more trips on a safe, accessible, and convenient cycling network. Draft proposals through this scheme envisage an extensive cycling network across 22 counties. In addition, TII launched the National Cycle Network plan, which identifies 85 corridors across approximately 3,500km and connects to over 200 settlements, with a combined population of over 2.8 million people with a commitment to deliver 1,000km by 2030. These projects will contribute to Ireland's inter urban connectivity, as well as to sustainability and decarbonisation commitments.
 
-#### **Decarbonisation of Private Car Fleet**
+### Decarbonisation of Private Car Fleet
 
 Zero Emission Vehicles Ireland (ZEVI) was established in 2022 as a division within the Department of Transport to provide leadership and coordinate across the Sustainable Energy Authority of Ireland (SEAI), NTA, TII, local authorities, and ESB in delivering Climate Action Plan targets for electrification of the private fleet. ZEVI is delivering several programmes to incentivise EV uptake and accelerate delivery of public EV charging infrastructure across the transport network in line with EU (Alternative Fuels Infrastructure Regulation, i.e. AFIR) requirements. These include grant incentives for the purchase of Battery Electric Vehicles, grant incentives for the installation of private charging infrastructure, and procurement and delivery of public charging infrastructure.
 
@@ -155,25 +155,25 @@ Investment in EVs and EV infrastructure has steadily increased over the lifetime
 
 Public investment in charging infrastructure has to-date leveraged almost matching investments by commercial operators for deployment on the motorway network. However, infrastructure for regional and local roads may require a higher level of Exchequer investment as it is currently less commercially viable. All public charging infrastructure in Ireland falls under the EU AFIR requirements, a conservative estimate of public charging capacity (to be clarified in 2025) suggests that Ireland is currently delivering 60% of the required power capacity on the public charging network for the number of EVs currently registered in Ireland. Significant additional deployment is therefore needed over the coming years to deliver AFIR requirements.
 
-#### **Public Transport**
+### Public Transport
 
 Public Transport delivery under the NDP to-date encompasses the rollout of the first seven phases of the BusConnects Dublin Network Redesign, implementation of the Connecting Ireland Rural Mobility Plan, Limerick Colbert Station redevelopment, 41 additional Intercity Railcars in service, and approximately 200 fully electric buses in service in Athlone, Dublin and Limerick, with associated charging infrastructure installed in depots. A range of projects are currently under construction such as the National Train Control Centre, Cork Area Commuter Rail Phase 1, Galway Ceannt Station redevelopment, and Waterford Plunkett Station redevelopment.
 
 Other major projects in the delivery pipeline are reflected in Railway Orders received in relation to DART+ West, DART+ Southwest and DART+ Coastal North. An Coimisiún Pleanála planning decisions have been received in relation to all 12 BusConnects Dublin Core Bus Corridors, with construction to commence on the first two shortly. The new DART+ fleet is currently in safety testing and is expected to start entering service in 2027 on the Northern Commuter Line. The Enterprise Fleet Replacement project is expected to reach Approval Gate 3 stage shortly. An Coimisiún Pleanála published its decision to grant a Railway Order for MetroLink in October 2025, marking a major milestone in progressing this project towards construction in the years ahead.
 
-#### **Roads**
+### Roads
 
 Road projects delivered to completion under the NDP to-date include: the Dunkettle Interchange, N4 Castlebaldwin/Collooney, N5 Westport/Turlough, N22 Baile Bhuirne/Macroom, N69 Listowel Bypass, N59 Moycullen Bypass, Athy Distributor Road, Edenderry Inner Relief Road, Sallins Bypass and M7 Naas Newbridge Bypass Upgrade, Portlaoise Southern Relief Road, Sligo Western Distributor Road, Grange Castle Business Park, Bettystown to Laytown link road, and Killaloe Bypass / Shannon Crossing / R494 Road Improvement.
 
 Many more road projects are currently under construction, including the N5 Ballaghdereen/Scramoge, the Adare Bypass section of Limerick/Foynes, Coonagh Knockalisheen Distributor Road in Limerick City, Tralee Northern Relief Road, and M28 Cork/Ringaskiddy. The Government has also approved the Donegal TEN-T scheme, and the scheme is at Approval Gate 1 stage, with a planning application to be lodged shortly.
 
-### 3. Drivers of Capital Need
+## 3. Drivers of Capital Need
 
-### **Climate**
+### Climate
 
 Ireland's climate ambition is anchored in the Climate Action and Low Carbon Development (Amendment) Act 2021, which sets a legally binding target to reduce greenhouse gas emissions by 51% by 2030 and achieve net-zero emissions by 2050. The Climate Action Plan sets out the policy pathway to achieve these emission reductions in transport and release wider societal and health benefits from the transition.
 
-The transport sector plays a pivotal role in meeting these national climate objectives. As one of the largest contributors to Ireland's emissions, transport must undergo a significant transformation. Successful decarbonisation of the transport sector to meet Ireland's commitments is a major priority that will require sustained investment. The emissions footprint of the transport sector is second after agriculture in terms of total national share. The EU's Green Deal and associated sectoral legislation under the EU Fit for 55 package place extremely onerous obligations directly and indirectly on Ireland's transport sector, and noncompliance costs are potentially very significant.
+The transport sector plays a pivotal role in meeting these national climate objectives. As one of the largest contributors to Ireland's emissions, transport must undergo a significant transformation. Successful decarbonisation of the transport sector to meet Ireland's commitments is a major priority that will require sustained investment. The emissions footprint of the transport sector is second after agriculture in terms of total national share. The EU's Green Deal and associated sectoral legislation under the EU Fit for 55 package place extremely onerous obligations directly and indirectly on Ireland's transport sector, and non-compliance costs are potentially very significant.
 
 Transport is widely acknowledged to be a challenging sector to decarbonise. Based on emissions between 2021 and 2024, and fuel usage in 2025, it is expected that the sector will overshoot its 54Mt sectoral emissions ceiling for 2021-2025 by around 4 Mt (or 7.5%). The following carbon budget period (2026- 2030) will be increasingly challenging. The EPA projects that, even with 'additional' policy measures as outlined in Climate Action Plans, the transport sector is likely to achieve a 21% reduction in its 2018 emissions by 2030 – well short of its target of a 50% reduction.
 
@@ -181,17 +181,17 @@ Despite continued economic and population growth, transport emissions have start
 
 The outputs of this work and the subsequent decisions about which policy pathways to pursue will be essential in informing the specific investment decisions needed to deliver on our legally-binding climate targets for transport. A degree of flexibility will be necessary around the prioritisation and allocation of funds until such time as this work is completed and decisions have been taken on the specific decarbonisation policy pathway to be pursued. This is particularly relevant across infrastructure for public transport and active travel, EV incentives and charging infrastructure, and other decarbonisation infrastructure. Given that transport makes up over a fifth of Ireland's greenhouse gas emissions, investment in transport infrastructure should be agile and responsive to meeting Ireland's climate goals.
 
-### **Congestion**
+### Congestion
 
 As population grows and travel demand increases, the costs of congestion on our transport network are increasing significantly, with impacts on quality of life as well as the economy. Various studies published recently by the Department have provided strong evidence supporting the urgency in addressing congestion in our cities in particular. Congested traffic makes public transport less reliable,
 
 often discouraging people from using it. It also makes the environment for vulnerable road users, such as pedestrians and cyclists, less safe, again leading people away from using active travel, particularly for shorter journeys.
 
-Implementation of demand management measures alongside investments in sustainable modes will ultimately serve to reduce congestion and drive more efficient utilisation of public transport and active travel modes. To this end, the Department of Transport is finalising a new 'Moving Together' strategy, which will support improved efficiencies in the transport system and enhanced cross-sectoral collaboration to alleviate the significant impacts of traffic congestion on our economy, the environment, and personal wellbeing. The Strategy was approved for consultation last year and will shortly be brought to Government for consideration and approval. The direct Exchequer cost for the measures identified are minimal. The benefits in terms of addressing congestion, releasing the full benefits from public transport and active travel investment and enhancing well-being, particularly in urban areas, will be significant.
+Implementation of demand management measures alongside investments in sustainable modes will ultimately serve to reduce congestion and drive more efficient utilisation of public transport and active travel modes. To this end, the Department of Transport is finalising a new 'Moving Together' strategy, which will support improved efficiencies in the transport system and enhanced cross-sectoral collaboration to alleviate the significant impacts of traffic congestion on our economy, the environment, and personal well-being. The Strategy was approved for consultation last year and will shortly be brought to Government for consideration and approval. The direct Exchequer cost for the measures identified are minimal. The benefits in terms of addressing congestion, releasing the full benefits from public transport and active travel investment and enhancing well-being, particularly in urban areas, will be significant.
 
 Implementation of Intelligent Transport Systems Technologies in a cohesive manner - including on connected and autonomous vehicles - will have many benefits in relation to safety, climate, efficiencies, and competitiveness. As much of this technology is already being implemented internationally it is important that Ireland is positioned that it can gain from these benefits and meets its obligations. Such solutions, if correctly adopted, have the potential to be transformative in terms of safety, transport, and competitiveness. Necessary measures to support these technologies include the implementation of advanced traffic management solutions that will also benefit congestion.
 
-### **Demographics**
+### Demographics
 
 Population growth and its geographic distribution are central to shaping transport demand in Ireland. As the population expands, projected to increase by 950,000 between 2022 and 2040, commuter activity and the movement of goods intensify, placing pressure on existing infrastructure. If transport systems fail to keep pace, consequences include congestion, longer travel times, higher emissions, and reduced economic competitiveness. The NPF sets out regional and city-level population targets to guide development. These targets are supported by CSO population projections, which estimate the population could reach between 5.7 and 7 million by 2057, depending on migration trends. Migration remains a volatile factor, influenced by global and domestic events. Migration has historically exceeded expectations, highlighting the need for flexible planning and potential revisions to capital allocations.
 
@@ -199,7 +199,7 @@ The NPF seeks to counteract the long-standing over-concentration of population a
 
 Ultimately, the challenge lies not in enforcing rigid population targets, but in ensuring that infrastructure planning and resource allocation are responsive to actual demographic trends. If growth continues to exceed expectations in certain regions, failure to adjust investment priorities could result in persistent transport infrastructure shortfalls, undermining economic resilience and social equity. Transport policy must therefore remain adaptive, using population data to guide strategic investment and support sustainable growth across the country.
 
-### 4. Wider Economic Impacts of Transport Investment
+## 4. Wider Economic Impacts of Transport Investment
 
 Transport infrastructure is a fundamental part of a country's capital stock and a key driver of economic competitiveness. While it plays a direct role in tackling challenges like congestion, emissions, and road safety, its broader impact extends across sectors such as housing, trade, and access to essential services like healthcare and education.
 
@@ -209,7 +209,7 @@ Transport infrastructure plays a crucial role in shaping economic growth by maki
 
 Beyond productivity, better transport links increase market access for businesses, reduce delivery costs, and enhance competition, all of which benefit consumers. They also make certain areas more attractive for investment and development, helping to balance growth between urban and rural regions. Overall, transport infrastructure is a powerful enabler of economic development, especially when it helps unlock the potential of underdeveloped or isolated regions.
 
-### 5. Transport Orientated Development
+## 5. Transport Orientated Development
 
 The NPF affirms a strong commitment to Transport Orientated Development (TOD), which is defined as a form of urban development that seeks to maximise the provision of housing, employment, public services, and leisure space near frequent, high quality transport services. TOD is to be achieved through a variety of targets that prioritise a certain amount of new housing development to occur within cities and the existing footprint of built-up settlements. Achieving these strategic objectives requires substantial investment in transport infrastructure to meet the associated increased demand in urban areas. Guiding these strategic objectives is a report prepared by ESRI which outlines annual regional housing targets based on demographic modelling.
 
@@ -231,6 +231,6 @@ In Cork, the Cork Area Commuter Rail Programme will support housing in Blackpool
 
 The redevelopment of Ceannt and Oranmore stations in Galway will enable the delivery of approximately 2,000 units, with Limerick's redeveloped Colbert and the new station at Moyross supporting up to 6,500 new homes, as well as student accommodation. Finally, the relocated Plunkett Station in Waterford, as well as the newly constructed sustainable transport bridge and supporting active travel and local road infrastructure, will enable the creation of a new city quarter on the North Quays.
 
-Together, these projects reflect a coordinated national effort to integrate transport investment with sustainable urban development, unlocking tens of thousands of new homes in well-connected, highcapacity corridors.
+Together, these projects reflect a coordinated national effort to integrate transport investment with sustainable urban development, unlocking tens of thousands of new homes in well-connected, high-capacity corridors.
 
-### 6. NDP Funding Allocations 2026-2030
+## 6. NDP Funding Allocations 2026-2030

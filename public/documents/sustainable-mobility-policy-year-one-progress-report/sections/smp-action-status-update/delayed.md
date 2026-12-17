@@ -10,7 +10,7 @@ An unavoidable delay arose in relation to Action 73. In this case, it was pruden
 
 Similarly, Action 22, which relates to BusConnects network redesign, laid out some specific deadlines for the finalisation of the Cork and Galway bus network redesigns. The Cork network redesign was finalised successfully in 2022 and work on implementation of this plan is ongoing in 2023. The design of the Galway network has been slightly delayed. The proposed redesigned Galway bus network was published for public consultation in April 2023. Taking into account submissions received, the Galway bus network redesign will be amended, and the proposed new network will be published in the coming months. However, it is important to note that this portion of the action is just one element of a large project which is otherwise progressing on schedule.
 
-## **National Household** **Travel Survey**
+## National Household Travel Survey
 
 The National Household Travel Survey is designed to provide a comprehensive picture of the daily travel patterns of Irish residents. The SMP (Action 69) commits to publishing this survey on annual basis so that we can track progress across SMP objectives. Details on the NTA's most recent National Household Travel Survey in 2022 is planned for release later in 2023. This will be complemented by Action 42 which commits to expanding the Walking and Cycling Index to Cork, Galway, Limerick and Waterford to assess infrastructure; travel behaviour; the impact of walking and cycling; and new initiatives in each city.
 

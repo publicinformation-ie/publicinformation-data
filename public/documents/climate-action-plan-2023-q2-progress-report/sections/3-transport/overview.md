@@ -1,8 +1,8 @@
 # Transport
 
-## **3** **Transport**
+## 3 Transport
 
-**Share of GHGs**  **in Ireland in**  **2022**
+**Share of GHGs in Ireland in 2022**
 
 Transport is the second biggest greenhouse gas emitting sector in Ireland, accounting for 17.1% of GHGs in 2022. Transport emissions overall have had the largest increase of all sectors since 1990.
 
@@ -80,13 +80,13 @@ Advance Local Authority Residential Charging Scheme
 
 Increase electric bus fleet procurement, including depot charging upgrades
 
-#### *High Impact Action Completed* *in Q2* *2023:* *Transport*
+### *High Impact Action Completed in Q2 2023: Transport*
 
 **Did You Know?** Although there is an increasing shift to electric vehicles in Ireland, it will take some time for the entire national transport fleet to move from fossil fuels. In the meantime, increasing the biofuel blend rates in diesel and petrol is one way of reducing emissions from this sector.
 
 **What's new?** Under Action TR/23/62, the move to E10 in petrol (meaning up to 10% is made up of bioethanol) took effect on 1 July 2023. This followed a consultative process and an extensive public awareness campaign. The Department of Transport launched the second phase of the public awareness and information campaign print, radio, digital, and social media advertising, as well as information displays at forecourts in Q1, referring consumers to www.gov.ie/E10 for further information. The tailpipe emission savings from different renewable energy sources in transport in 2022 is estimated at over 0.7Mt CO2eq savings relative to 2018. The biofuel policy measures implemented in 2023 are expected to deliver a further 0.2Mt CO2eq GHG emissions savings relative to 2018.
 
-### *High Impact Action Delayed* *in Q2* *2023: Transport*
+### *High Impact Action Delayed in Q2 2023: Transport*
 
 **Did You Know?** Action TR/23/30 under CAP23 sought the publication of a National Cycle and Greenway Network to help progress infrastructure rollout. The development of the National Cycle Network is substantially complete, but refinement of an accelerated delivery schedule is ongoing. This will require further consideration of the funding needed to enable the delivery schedule. This has impacted the Q2 delivery timeframe.
 

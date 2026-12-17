@@ -1,10 +1,10 @@
 # What does success look like
 
-## **Background on Sustainability**
+## Background on Sustainability
 
-### **The Climate Crisis**
+### The Climate Crisis
 
-### **Policy and Legislative Context**
+### Policy and Legislative Context
 
 Climate change remains a global concern, with projections from the Intergovernmental Panel on Climate Change (IPCC) indicating under current trajectories, global temperatures are expected to rise beyond 1.5°C in the early 2030s, crossing the threshold set by the Paris Agreement (2015) to stay below 2°C above pre-industrial levels. Exceeding these thresholds is expected to result in significant and widespread impacts for many regions. In response, the Government of Ireland and numerous other countries have pledged to achieve net-zero emissions by 2050, aiming to protect both our future and that of generations to come.
 
@@ -12,7 +12,7 @@ TII's organisational policies and commitments are shaped by global, European and
 
 The Climate Action and Low Carbon Development (Amendment) Act 2021 facilitates Governmentapproval of plans related to climate change, such as the Climate Action Plan 2025 (CAP25), which requires all public bodies to submit annual updates on the progress of climate change mitigation and adaptation measures. In response to this, TII reports on sustainability within its Annual Report and annual Climate Action Roadmap.
 
-### **TII Policy**
+### TII Policy
 
 Our 2024 Sustainability Statement commits TII to embedding sustainability across the development, operation and management of the National Road, light rail, and greenway networks. This commitment ensures TII delivers safe and resilient infrastructure, creates better accessibility and sustainable mobility for people and goods, enables economic efficiency, and enhances environmental systems for current and future generations.
 

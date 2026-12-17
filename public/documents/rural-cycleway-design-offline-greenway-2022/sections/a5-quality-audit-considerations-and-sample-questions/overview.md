@@ -18,12 +18,12 @@ Moreover, design criteria shall be in accordance with the requirements of this s
 
 As noted, a quality audit report shall be prepared at the required intervals outlined summarising the issues raised. Items should be presented as a series of recommendations and considerations.
 
-## **A5.1** **Cycleways Sample Questions**
+## A5.1 Cycleways Sample Questions
 
 - 1. Are cycleway facilities appropriate to the operating environment, taking cognisance of intended users (for example, consistent level of provision across entire route – connected, safe, coherent, accessible)?
 - 2. Does the cycleway terminate at an appropriate location and in an appropriate manner?
 
-8 Design Manual for Urban Roads and Streets, Advice Note 4 – Quality Audits, Available at < f378bf\_18a49f74995940cfa97f2dc95226b7a8.pdf (dmurs.ie)>
+<sup>8</sup> Design Manual for Urban Roads and Streets, Advice Note 4 – Quality Audits, Available at < f378bf\_18a49f74995940cfa97f2dc95226b7a8.pdf (dmurs.ie)>
 
 - 3. Are the cycleway design, layout, and operating conditions clear to users so as to mitigate unintended conflicts and maximise the safety of intended users?
 - 4. Does the cycleway include segregation, between pedestrians and cyclists, at requisite locations / operating conditions?
@@ -39,14 +39,14 @@ As noted, a quality audit report shall be prepared at the required intervals out
 - 14. Is access control appropriate and proportionate?
 - 15. Is the overall route implementation consistent in terms of layout, legibility, interpretability, level of infrastructure provision (including width, junction layouts, regulatory signage layouts, road marking layouts, ancillary infrastructure, and so on)?
 
-## **A5.2** **Walking Sample Questions**
+## A5.2 Walking Sample Questions
 
 - 16. Does the cycleway adequately cater for the safe passage of existing pedestrian users after completion of the project by reinstating existing facilities or providing alternative new facilities?
 - 17. Is cycleway of adequate width to cater for the expected pedestrian numbers?
 - 18. Is the cycleway direct to points of interest without unnecessary diversions, loops etc?
 - 19. Are any areas of shared use suitably signed by way of change in environment from segregated routes to shared facilities (surface colour, texture, signage, furniture etc.)?
 
-## **A5.3** **Accessibility Sample Questions**
+## A5.3 Accessibility Sample Questions
 
 - 20. Is the cycleway clear of obstructions that would impede wheelchair users or be a trip hazard to sight impaired users?
 - 21. Are all surface water gullies / slot drains outside of the desire line or less than 13mm wide and set at right angles to the line of traffic?
@@ -69,7 +69,7 @@ As noted, a quality audit report shall be prepared at the required intervals out
 
 Qualitative Data Collection – Sample Data Fields
 
-## **Appendix B: Qualitative Data Collection –** **Sample Data** **Fields** **(intercept survey –** **sample)**
+## Appendix B: Qualitative Data Collection – Sample Data Fields (intercept survey – sample)
 
 Qualitative data collections are often undertaken to help agencies better understand the different types of users and their trip purpose. The format and scope of the qualitative surveys should be formulated by the Designer based on the specific project needs, objectives and targeted outcomes. As such, the information presented herein is for sample purposes only and further modification may be required.
 
@@ -141,7 +141,7 @@ As highlighted in the body of the document, a successful monitoring and evaluati
 
 Pavement Construction Considerations
 
-## **Appendix C: Pavement Construction Considerations**
+## Appendix C: Pavement Construction Considerations
 
 The majority of the requirements and guidance with respect to pavement material production and layer construction is provided in the relevant TII Publication Specification for Road Works document as listed in Section 7.3.1. Additional, cycleway specific considerations are provided in this Appendix.
 

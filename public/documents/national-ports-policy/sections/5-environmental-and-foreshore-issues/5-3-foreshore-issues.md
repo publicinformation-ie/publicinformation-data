@@ -8,9 +8,9 @@ The commercial ports sector and other stakeholders have consistently raised issu
 
 While the legislation proposed to be published during 2013 will address many of the concerns expressed by the commercial ports sector about consent issues and general administrative processes, other legacy issues may require specific engagement between the sector and the Department of the Environment, Community and Local Government.
 
-A number of administrative improvements have been introduced in recent years to improve the consent process. Further business process improvements are planned for the period to 2014, as referred to in the recently published integrated marine plan *Harnessing*  *our Ocean Wealth*, to address identified issues with the current caseload.
+A number of administrative improvements have been introduced in recent years to improve the consent process. Further business process improvements are planned for the period to 2014, as referred to in the recently published integrated marine plan *Harnessing our Ocean Wealth*, to address identified issues with the current caseload.
 
-The Irish Ports Association has been requested to consider the issue and collectively draw up a document dealing with outstanding foreshorerelated issues, beyond the proposed legislative remit above, which may form the basis of future sectorspecific engagement with the Department of the Environment, Community and Local Government.
+The Irish Ports Association has been requested to consider the issue and collectively draw up a document dealing with outstanding foreshore-related issues, beyond the proposed legislative remit above, which may form the basis of future sector-specific engagement with the Department of the Environment, Community and Local Government.
 
 Additionally, both the Programme of Government and *Harnessing our Ocean Wealth* highlight the need for a new planning and consent architecture for development on the foreshore, if Ireland is to leverage maximum value from its marine resource.
 

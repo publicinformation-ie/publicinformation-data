@@ -13,7 +13,7 @@
 
 Reflective bollard
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
 7m Minimum. Accessible parking plans may include for tailgate
 
@@ -32,7 +32,7 @@ Reflective bollard
 
 Parking width 2.1m - 2.5m Loading width 2.1m - 2.7m
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
 Accessible parking width 3.6m
 (NOTE: Accessible parking is better located away from moving traffic
@@ -49,7 +49,7 @@ d located away from moving traffic streams, e.g. on a side street, nearest the m
 
 f1 (RUS 002)
 
-## **TL114 Cycle Lane behind Parking/Loading Bay**
+## TL114 Cycle Lane behind Parking/Loading Bay
 
 Perspective view of cyclist approaching parking
 
@@ -65,7 +65,7 @@ Perspective view of cyclist approaching parking
 
 ![](assets/p218-f02.webp)
 
-## **TL114 Cycle Lane behind Parking/Loading Bay**
+## TL114 Cycle Lane behind Parking/Loading Bay
 
 Perspective view of cyclist approaching parking
 

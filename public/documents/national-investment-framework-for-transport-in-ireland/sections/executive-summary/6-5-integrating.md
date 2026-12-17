@@ -1,10 +1,10 @@
 # Integrating
 
-## 6.5 | **Integrating** **Environmental** **Considerations into the** **Implementation of NIFTI**
+## 6.5 | **Integrating Environmental Considerations into the Implementation of NIFTI**
 
 The key issue with continuing with SIFLT is that its Investment Priorities are reflective of a different context. This is true both in terms of investment levels, with SIFLT developed during a period of fiscal constraint, and with regard to overarching Government policy, with the publication of the NPF and Climate Action Plan in the years since 2015.
 
-NIFTI sets the framework for future investment in transport infrastructure in Ireland. Any projectlevel developments which require consents that may give rise to likely significant effects on the environment will need to be accompanied by one or more of the following environmental assessments:
+NIFTI sets the framework for future investment in transport infrastructure in Ireland. Any project-level developments which require consents that may give rise to likely significant effects on the environment will need to be accompanied by one or more of the following environmental assessments:
 
 ## Alternative 2: With Plan – Update SIFLT
 
@@ -14,7 +14,7 @@ One solution to ensure that future investment reflects the changed context since
 - ᴏ Ecological Impact Assessment Report
 - ᴏ Natura Impact Statement, if deemed necessary under the relevant legislation
 - ᴏ Flood Risk Assessment Report
-- ᴏ Environmental Report.15
+- ᴏ Environmental Report.<sup>15</sup>
 
 - ᴏ Decarbonisation
 - ᴏ Protection and Renewal

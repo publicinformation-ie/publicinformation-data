@@ -1,6 +1,6 @@
 # RE │Research and Innovation
 
-## **Key Heading: Research and Innovation**
+## Key Heading: Research and Innovation
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |

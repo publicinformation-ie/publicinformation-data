@@ -31,7 +31,7 @@ healthcare, jobs growth and economic renewal. The NDP allocates €35 billion fo
 ![](assets/p023-f01.webp)
 ![](assets/p023-f02.webp)
 
-## *Housing for All – A New* *Housing Plan for Ireland*
+## *Housing for All – A New Housing Plan for Ireland*
 
 ## *Town Centre First*
 
@@ -41,13 +41,13 @@ Housing for All is the Government's housing plan to 2030 to improve Ireland's ho
 
 government, local authorities, public and private sector stakeholders, and especially communities, to put the health of town centres at the heart of decision-making processes. This will enable a coordinated approach across government to the delivery of commitments for town centre renewal in Ireland in a manner that will be both informed by and supportive of the wider policy framework. Providing citizens with reliable and realistic sustainable mobility options to enable better mobility choices is a key enabler of town centre regeneration.
 
-Ireland will need an average of 33,000 new homes to be provided each year from 2021 to 2030. Sustainable mobility infrastructure and services are a critical enabler of new housing supply and aligning land use planning with transportorientated development can support the delivery of large-scale housing development at key strategic locations.
+Ireland will need an average of 33,000 new homes to be provided each year from 2021 to 2030. Sustainable mobility infrastructure and services are a critical enabler of new housing supply and aligning land use planning with transport-orientated development can support the delivery of large-scale housing development at key strategic locations.
 
 In order to meet the twin NPF objectives of tackling climate change and delivering more compact growth, Housing for All recognises that there is a need for developments at scale in our cities, particularly close to public transport nodes and where walking and cycling can become the dominant form of mobility within our town centres.
 
 ![](assets/p023-f03.webp)
 
-## *Road Safety Strategy* *2021-2030*
+## *Road Safety Strategy 2021-2030*
 
 Underpinning the Road Safety Strategy 2021- 2030 is Ireland's long-term goal of achieving Vision Zero (zero road deaths or serious injuries) by 2050. Vision Zero was formally
 
@@ -73,11 +73,11 @@ Healthy Ireland and the National Physical Activity Plan feed into and play a vit
 
 ![](assets/p024-f01.webp)
 
-## *Healthy Ireland: A* *Framework for Improved* *Health and Well-being* *2013-2025*
+## *Healthy Ireland: A Framework for Improved Health and Well-being 2013-2025*
 
 ![](assets/p024-f02.webp)
 
-## *Strategy for the Future* *Development of National* *and Regional Greenways*
+## *Strategy for the Future Development of National and Regional Greenways*
 
 Healthy Ireland was launched in 2013 as a strategic framework to improve the health and well-being of the nation. The
 
@@ -97,7 +97,7 @@ The Well-Being Framework is a Programme for Government commitment to create a se
 
 ![](assets/p024-f04.webp)
 
-## *National Physical Activity* *Plan for Ireland*
+## *National Physical Activity Plan for Ireland*
 
 The National Physical Activity Plan for Ireland was published in 2016 following a commitment in the Healthy Ireland Framework. The key target of the plan is to
 
@@ -111,7 +111,7 @@ The first report on the development of the framework was approved by Government 
 
 ![](assets/p025-f01.webp)
 
-## *National Investment* *Framework for Transport* *in Ireland*
+## *National Investment Framework for Transport in Ireland*
 
 The National Investment Framework for Transport in Ireland (NIFTI) is the long-term sectoral strategy for investment in land transport and replaces
 

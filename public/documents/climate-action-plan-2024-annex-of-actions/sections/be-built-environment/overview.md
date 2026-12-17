@@ -3,7 +3,6 @@
 | Theme: Standards & Regulations | 2025 KPI: All new dwellings designed and constructed to Nearly Zero Energy Building (NZEB) standard 170,000 new dwellings using heat pumps | 2025 Abatement Potential: 0.3 MtCO eq. 2 |
 | --- | --- | --- |
 | Measure: Standards and Regulations |  |  |
-|  |  |  |
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,19 +12,19 @@
 
 ### 2025 Abatement Potential:
 
-### **Theme:**
+### Theme:
 
 Equivalent of 120,000 dwellings retrofitted to BER B2 cost optimal or carbon equivalent
 
 0.9 MtCO2eq.
 
-### **National Residential Retrofit Plan**
+### National Residential Retrofit Plan
 
 Note: abatement potential and KPIs are shared by all four measures
 
 45,000 existing dwellings using heat pumps
 
-### **Measure: Driving Demand and Activity**
+### Measure: Driving Demand and Activity
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -42,7 +41,7 @@ Note: abatement potential and KPIs are shared by all four measures
 
 ### 2025 Abatement Potential:
 
-### **Theme:**
+### Theme:
 
 Equivalent of 120,000 dwellings retrofitted to BER B2 cost optimal or carbon equivalent
 
@@ -54,7 +53,7 @@ Note: abatement potential and KPIs are shared by all four measures
 
 45,000 existing dwellings using heat pumps
 
-### **Measure: Supply Chain, Skills & Standards**
+### Measure: Supply Chain, Skills & Standards
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -64,7 +63,7 @@ Note: abatement potential and KPIs are shared by all four measures
 
 | Theme: Decarbonisation of Residential Heating | | | 2025 KPI: Reduction of demand due to energy efficiency responses to mitigate reliance on fossil fuels |  | 2025 Abatement Potential: 0.7 MtCO eq. 2 | |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Measure: Demand Reduction | | | | | | |
+|  | Measure: Demand Reduction | | | | | |
 | Actions |  |  |  |  |  |  |
 | Action Number | Actions | Steps Necessary for Delivery | Output Timeline | | Lead | Stakeholders |
 | BE/24/11 | Promotion of initiatives aimed at reducing residential energy consumption | Awareness campaigns | Dissemination of information on reducing home energy use including advice on optimum use of home heating systems and domestic appliances | Q4 2024 | DECC | - |
@@ -85,7 +84,7 @@ Up to 0.8 TWh of District Heating
 
 (Note: shared across Residential and Commercial sectors)
 
-### **Measure: District Heating**
+### Measure: District Heating
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -99,7 +98,7 @@ Up to 0.8 TWh of District Heating
 
 | Theme: Decarbonisation of Heating | | 2025 KPI: N/A | | 2025 Abatement Potential: N/A | |
 | --- | --- | --- | --- | --- | --- |
-|  | Measure: Geothermal | | | | | | |
+|  | Measure: Geothermal | | | | |
 | Actions |  |  |  |  |  |  |
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | BE/24/17 | Publish general scheme of a bill to provide the legislative basis for the regulation of geothermal energy | Detailed research and consultation, including with the Geothermal Energy Advisory Group (GEAG), Office of the Attorney General and Office of the Parliamentary Counsel (OPC) | Publication of the general scheme of a bill | Q4 2024 | DECC | GEAG, AGO, OPC |
@@ -110,7 +109,7 @@ Up to 0.8 TWh of District Heating
 
 ### 2025 Abatement Potential:
 
-### **Theme:**
+### Theme:
 
 Support the delivery of savings of 0.375MtCO2eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
 
@@ -120,7 +119,7 @@ Support the delivery of savings of 0.375MtCO2eq. in public and commercial buildi
 
 Note: abatement potential and KPIs are shared by all four measures (Commercial Sector, Public Sector Building Stock Plans, Public Sector Retrofit and Public Sector Leading by Example)
 
-### **Measure: Commercial Sector**
+### Measure: Commercial Sector
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -133,17 +132,17 @@ Annex of Actions
 
 ### 2025 Abatement Potential:
 
-### **Theme:**
+### Theme:
 
 Support the delivery of savings of 0.375 MtCO2eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
 
 0.375 MtCO2eq.
 
-**Decarbonisation of Public and Commercial**  **Heating**
+**Decarbonisation of Public and Commercial Heating**
 
 Note: abatement potential and KPIs are shared by all four measures (Commercial Sector, Public Sector Building Stock Plans, Public Sector Retrofit and Public Sector Leading by Example)
 
-### **Measure: Public Sector Building Stock Decarbonisation Implementation & Co-ordination Plan**
+### Measure: Public Sector Building Stock Decarbonisation Implementation & Co-ordination Plan
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -153,17 +152,17 @@ Note: abatement potential and KPIs are shared by all four measures (Commercial S
 
 ### 2025 Abatement Potential:
 
-### **Theme:**
+### Theme:
 
 Support the delivery of savings of 0.375MtCO2eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
 
 0.375 MtCO2eq.
 
-### **Decarbonisation of Public and Commercial Heating**
+### Decarbonisation of Public and Commercial Heating
 
 Note: abatement potential and KPIs are shared by all four measures (Commercial Sector, Public Sector Building Stock Plans, Public Sector Retrofit and Public Sector Leading by Example)
 
-### **Measure: Public Sector Retrofit**
+### Measure: Public Sector Retrofit
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -175,11 +174,11 @@ Note: abatement potential and KPIs are shared by all four measures (Commercial S
 
 ### Theme:
 
-Support the delivery of savings of 0.375 MtCO2eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
+Support the delivery of savings of 0.375 MtCO<sub>2</sub>eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
 
-0.375 MtCO2eq.
+0.375 MtCO<sub>2</sub>eq.
 
-## **Decarbonisation of Public and Commercial** **Heating**
+## Decarbonisation of Public and Commercial Heating
 
 Note: abatement potential and KPIs are shared by all four measures (Commercial Sector, Public Sector Building Stock Plans, Public Sector Retrofit and Public Sector Leading by Example)
 

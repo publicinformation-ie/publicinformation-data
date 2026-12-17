@@ -2,7 +2,7 @@
 
 To stay as close to the person in the water as possible:
 
-## **11.7.2.1 Craft without an engine**
+## 11.7.2.1 Craft without an engine
 
 A simple way to recover is to:
 
@@ -19,7 +19,7 @@ A simple way to recover is to:
 - 4. In a larger craft, it is easier to come alongside to windward of the person in the water and make the recovery over the leeward side.
 - 5. In a dinghy, come alongside to the leeward of the person in the water and make the recovery by the weather shroud.
 
-**Ensure there are no lines or sheets**  **lying loose on deck or overside**  **that could foul the propeller.**
+**Ensure there are no lines or sheets lying loose on deck or overside that could foul the propeller.**
 
 4. Motor to leeward of the person in the water and approach the person head to wind.
 
@@ -27,7 +27,7 @@ A simple way to recover is to:
 ![](assets/p186-f02.webp)
 ![](assets/p187-f01.webp)
 
-## **Other turning manoeuvres**
+## Other turning manoeuvres
 
 - 1. If you can see the person in the water clearly, a simple sight 180 degree turn is the quickest.
 - 2. If you lose sight of the casualty, due to poor visibility or heavy weather and sea state, the "Williamson Turn" is a good way to get to a reciprocal course which will take you back down your track. From the moment the skipper is aware of a "man overboard" situation, put the helm to starboard and adopt a course of "original course + 60 degrees". Then put the helm immediately to port until the vessel has completed a turn which brings the compass reading to "original course plus or minus 180 degrees". This will put you on a reciprocal course where you
@@ -40,7 +40,7 @@ A simple way to recover is to:
 
 - 5. The initial approach to the person in the water will vary depending on weather/sea conditions and the type of boat. Let the weather help rather than hinder. Stop upwind and drift down.
 - 6. If you are concerned about drifting onto the person in the water, bring your stern into the wind. If you are not confident with your boat handling skills or if it looks likely that the boat could come down on top of the person in the water, throw them the heaving line and pull them alongside to a position that is a safe place for recovery.
-- **7.** **Ensure the propeller is not**  **turning when you are alongside**  **the person in the water.**
+- **7. Ensure the propeller is not turning when you are alongside the person in the water.**
 
 - Use the most substantial and longest line available to you. Join several together using a bowline if necessary.
 - Use a light heaving line as the first line to be transferred between boats. The heavier towline can be passed across using this line.

@@ -30,10 +30,10 @@ Table 4.29: Crossing Suitability Guide
 | 80 km/h | Any |  |  |  |  |  |
 | >80 km/h | Any |  |  |  |  |  |
 
-\* Provision not recommended where more than one traffic lane per direction is to be crossed.
+<sup>\* </sup>Provision not recommended where more than one traffic lane per direction is to be crossed.
 
 ![](assets/p143-f01.webp)
 
-\*\* Consider providing a refuge island
+<sup>\*\* </sup>Consider providing a refuge island
 
-\*\*\* Refuge island recommended
+<sup>\*\*\* </sup>Refuge island recommended

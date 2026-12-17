@@ -22,7 +22,7 @@ Compared to the terrestrial environment, much uncertainty remains with regard to
 
 2024 has seen the delivery of key actions:
 
-- Finalisation of Ireland's *Marine Strategy Framework Directive Marine*  *Strategy Part 1;*
+- Finalisation of Ireland's *Marine Strategy Framework Directive Marine Strategy Part 1;*
 - Completion of an Ecological Sensitivity Analysis of the South Coast;
 - Publication of the South Coast Designated Maritime Area Plan (DMAP);
 - Progress on the designation of marine Special Protection Areas (SPAs) under the Birds Directive – particularly the designation of the Seas off Wexford SPA, the largest SPA in the history of the state at 305,000 hectares.
@@ -75,7 +75,7 @@ Research into 'blue carbon' seeks to better understand how marine ecosystems and
 
 ## 17.2 Progress on Actions
 
-#### *Development Framework for Offshore Energy*
+### *Development Framework for Offshore Energy*
 
 - ` The South Coast DMAP for Offshore Renewable Energy has been published [and laid before the Oireachtas]. The DMAP identifies four areas off the south coast that are considered suitable locations for future offshore renewable energy;
 - ` Following the ecological sensitivity analysis of the western Irish Sea supported by DHLGH and completed in June 2023, a further ecological sensitivity analysis of the Celtic Sea was undertaken in 2024 to examine suitable areas for potential protection off the south of Ireland, and to help inform processes around the potential siting of ORE infrastructure.
@@ -86,7 +86,7 @@ Research into 'blue carbon' seeks to better understand how marine ecosystems and
 - ` Provision for a statutory ocean environment policy statement, setting out the Government's policy objectives and related targets for Ireland's marine environment, is made in the draft Marine Protected Areas Bill, currently at an advanced stage of development. Timelines for the policy statement's adoption and periodic revision are envisaged in the draft MPA Bill;
 - ` Significant marine areas have been classified for designation as SPAs for marine bird conservation, in order to meet obligations in that regard, under the Birds Directive. These include the North-west Irish Sea SPA and the Seas off Wexford SPA. These areas are important for a wide range of bird species throughout the year. These designations increase the percentage of protected marine waters around Ireland to almost 10% in line with EU and international commitments.
 
-#### *Marine Climate Change Monitoring and Assessment*
+### *Marine Climate Change Monitoring and Assessment*
 
 - ` The identification of potential marine climate indicators to monitor and assess the effects of climate change on the marine environment (CAP23 Action MA/23/7) is considered a complementary step in the process of developing a coherent national marine climate change monitoring and assessment programme. A report identifying these potential indicators is being prepared by the Marine Institute;
 - ` Ireland delivered an initial assessment of the impacts of climate change on Ireland's marine environment to the European Commission under the MSFD (CAP24 Action MA/24/8). This development supports the integrated delivery of regional assessments under the OSPAR Convention for the Protection of the Marine Environment of the North-East Atlantic and will further inform the measures Ireland will need to address the effects of climate change in our seas and ocean;

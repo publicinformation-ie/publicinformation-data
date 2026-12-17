@@ -36,17 +36,17 @@ Image: *Wet Land in an Irish Turf Bog*
 
 ### 16.1.1 Progress and trajectory
 
-The LULUCF sector has been a net source of GHG emissions in all years from 1990 to 2022. The latest final inventory data shows that LULUCF emissions stood at 3.98 Mt CO2eq. in 202235, with a reported decline in emissions compared to the previous inventory owing to inventory refinements. LULUCF emissions are projected to increase and reach 7.9 MtCO2eq. by 2030 under the WEM scenario, driven mainly by the age and management profile of our forest stock as our 1990s era plantings mature and are harvested. The rate of increase is flatter under the WAM scenario, reaching approximately 5 Mt CO2eq.36
+The LULUCF sector has been a net source of GHG emissions in all years from 1990 to 2022. The latest final inventory data shows that LULUCF emissions stood at 3.98 Mt CO2eq. in 2022<sup>35</sup>, with a reported decline in emissions compared to the previous inventory owing to inventory refinements. LULUCF emissions are projected to increase and reach 7.9 MtCO2eq. by 2030 under the WEM scenario, driven mainly by the age and management profile of our forest stock as our 1990s era plantings mature and are harvested. The rate of increase is flatter under the WAM scenario, reaching approximately 5 Mt CO2eq.<sup>36</sup>
 
 ![Figure 3. Projected LULUCF emissions / removals to 2030 with coloured categories, for WEM and WAM scenarios.37](assets/p129-f01.webp)
 
 Work is ongoing to deliver phase 2 of the Land Use Review and it is due for completion in Q1 2025. This will further develop the knowledge, analysis, and shared understanding necessary for the consideration of how Ireland's land can be used in a way that meets the Government objectives of improving socioeconomic, climate, biodiversity, water, and air quality outcomes. As in phase one, this is a review of Ireland's land use, not formulation of a land use strategy, however its findings will feed into future policy.
 
-35 Ireland's National Inventory Report 2024 (EPA)
+<sup>35</sup> Ireland's National Inventory Report 2024 (EPA)
 
-36 Ireland's Greenhouse Gas Emissions Projections, 2030–2050 (EPA)
+<sup>36</sup> Ireland's Greenhouse Gas Emissions Projections, 2030–2050 (EPA)
 
-37 Greenhouse Gas Emissions and Removals from Land Use, Land Use Change and Forestry (EPA)
+<sup>37</sup> Greenhouse Gas Emissions and Removals from Land Use, Land Use Change and Forestry (EPA)
 
 ### 16.1.2 Baseline fluctuations and the new approach
 
@@ -54,17 +54,17 @@ As set out in CAP24, the sector now pursues an approach that is aligned to how t
 
 The LULUCF sector has binding and ambitious emissions-reduction targets, and actions that are updated annually, as with other sectors, with the Minister for Agriculture, Food and the Marine, coordinating with the Minister for Housing, Local Government and Heritage, having responsibility for its delivery.
 
-The baseline emissions for LULUCF have been refined each year since the carbon budgets were set. Notably in response to recent research38 39, major inventory refinements in 202440 include revisions to the drainage status and associated emissions factors for grassland on peat soils and peat extraction on peatlands (wetlands), reducing reported national emissions by 45% overall. Such inventory refinements have been and will continue to be a feature for this sector going forward as scientific knowledge improves. As set out in CAP24, activity levels will be reviewed ahead of the second carbon budget period, commencing no later than Q2 2025 and will include a consideration of latest inventory data, in order to ensure that targets remain ambitious and in line with objectives.
+The baseline emissions for LULUCF have been refined each year since the carbon budgets were set. Notably in response to recent research<sup>38 39</sup>, major inventory refinements in 2024<sup>40</sup> include revisions to the drainage status and associated emissions factors for grassland on peat soils and peat extraction on peatlands (wetlands), reducing reported national emissions by 45% overall. Such inventory refinements have been and will continue to be a feature for this sector going forward as scientific knowledge improves. As set out in CAP24, activity levels will be reviewed ahead of the second carbon budget period, commencing no later than Q2 2025 and will include a consideration of latest inventory data, in order to ensure that targets remain ambitious and in line with objectives.
 
 ### 16.1.3 Analysis of sectoral emissions
 
 Forest land contributed a removal of approx. 1.6 Mt CO2eq. in 2022, with an additional removal of approx. 0.9 Mt CO2eq. from harvested wood products (HWP) in the same year. The EPA's most up to date GHG projections indicate that the strength of CO2 removals from forest land (incl. HWP) is declining and will become a source of emissions by 2024 under the WEM scenario, or 2028 under the WAM scenario. This transition is associated with a reduction in the level of afforestation over a long period of time (since the 1990s), an increase in the level of harvest from the private sector, a decline in growth rates associated with age class legacy shifts and continued emissions from forests on organic soils.
 
-38 'Drainage status of grassland peat soils in Ireland', P. Tuohy & others (Journal of Environmental Management 2023)
+<sup>38</sup> 'Drainage status of grassland peat soils in Ireland', P. Tuohy & others (Journal of Environmental Management 2023)
 
-39 'A review of greenhouse gas emissions and removals from Irish peatlands', E. Aitova & others (Mires and Peat, 2023)
+<sup>39</sup> 'A review of greenhouse gas emissions and removals from Irish peatlands', E. Aitova & others (Mires and Peat, 2023)
 
-40 Ireland's National Inventory Report 2024 (EPA)
+<sup>40</sup> Ireland's National Inventory Report 2024 (EPA)
 
 Grasslands contributed an emission of approx. 2.5 MtCO2eq. in 2022. Grasslands have been a consistent source of emissions to the atmosphere, mainly due to the significant amount of CO2 released per hectare to the atmosphere from grasslands on drained organic (peat) soils. In Ireland's *National Inventory Report for 2024*, data taken from new research led to the 339,000 ha of grasslands on drained organic soils being disaggregated into a drained area of 141,000 ha and a rewetted area of 199,000 ha. The latter is assumed to have reverted to a rewetted status as a result of ineffective drainage rather than an intentional rewetting intervention. This rewetted area will still give rise to emissions, however at a much lower rate than its drained counterparts. In addition, country specific emission factors were incorporated. Initiatives such as the Teagasc D-TECT project and the National Agricultural Soil Carbon Observatory will also improve our understanding of carbon dynamics on grasslands and croplands.
 

@@ -35,7 +35,6 @@
 | Navan | 25 |
 | Newbridge & Kildare | 26 |
 | Swords, Malahide & Portmarnock |  |
-|  |  |
 | Wicklaw town Achford & Bathnow | 20 |
 
 ![](assets/p003-f01.webp)

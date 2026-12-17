@@ -1,6 +1,6 @@
 # Integrated Land-Use and Transport Planning
 
-## **Introduction**
+## Introduction
 
 Integrating land use and transport planning is key to ensuring that the built environment is connected in a way that reduces travel demand by private car sustainably. Planning is a system that is reliant on policy and investment decisions across Government. For example, the planning of homes, jobs, recreation, education, and other activities and services is complementary to the planning of transport infrastructure and services required to connect these activities. This approach to integrated planning can contribute significantly to reductions in transport-related emissions, as it requires a rethinking and reversal of decades of development patterns driven by the prioritisation of the private car as the primary form of transport. In practice, this means setting policies across Government that promote:
 
@@ -11,7 +11,7 @@ Not surprisingly, there was significant overlap in terms of the findings and rec
 
 ᴏ Coordinated land use and transport policy objectives to form complementary intervention measures.
 
-## **Measures focused on** **intensification and diversification**
+## Measures focused on intensification and diversification
 
 Densification measures focus on the increase of population and activity in an area through the intensification and diversification of underutilised land. Greater diversity of land use can contribute to more walkable neighbourhoods, thereby avoiding trips that otherwise would have been made by motorised transport. Rather than only equating densification with increases in building height, measures can look to intensify different activities in existing spaces by avoiding underutilisation at different times of the day and week to create consistency and diversity of use across time and place.
 
@@ -19,7 +19,7 @@ Ireland's national, regional, county, and local land use planning system led by 
 
 Measures incentivising densification through intensification and diversification should take into account how growth might contribute to negative impacts, to mitigate unintended consequences.
 
-## **Measures Discussed**
+## Measures Discussed
 
 A comprehensive set of measures for supporting the objectives of this Strategy were gathered and consolidated to address challenges and approaches to integrated land use and transport planning at various scales and locations across Ireland. The high-level measures that emerged address the following areas:
 
@@ -41,11 +41,11 @@ Considerations in respect of developing these studies to date has fed into the r
 
 centres and along public transport corridors and more compact and sustainable forms of development overall, noting that densities will be lower in areas where there may be higher levels. The guidelines also encourage the repurposing of car parks in highly accessible urban locations to support densification and make space available for other land uses.
 
-## **Measures focused on access to** **services**
+## Measures focused on access to services
 
 Linking land development with public transport nodes that connect areas through Transport Oriented Development (TOD) facilitates public and active transport use. This approach can avoid mobility deserts, or places with constrained mobility access. Further co-locating public transport stations with mobility hubs can facilitate sustainable, multimodal mobility and make the full door to door journey more convenient and competitive to the private vehicle alternative. In this context, universal design planning should be considered to assess the effective integration of public transport infrastructure with workplaces, healthcare facilities, education centres, retail facilities and social spaces.
 
-## **Measures focused on** **permeability**
+## Measures focused on permeability
 
 ![](assets/p081-f01.webp)
 
@@ -63,7 +63,7 @@ To deliver transport-oriented development (TOD), multi- department and agency co
 
 maximum parking requirements, physically distancing parking space access from urban centres and pedestrianised areas, introducing pricing for parking that varies spatially and temporarily, and incorporating city, town, and village centres with surrounding residential areas into parking demand management strategies.
 
-## **Measures focused on evaluating** **plan and policy efficacy**
+## Measures focused on evaluating plan and policy efficacy
 
 To ensure that integrated land use and transport policy and plans result in the desired outcomes related to this Strategy's objectives, measures that support monitoring and evaluation are essential to identifying issues, tracking progress and assessing outcomes. Evaluation of plan and policy efficacy can focus on one or more of the following areas: the alignment between the proposed plan and the policy goals, the extent to which the plan or policy has been implemented, and to what degree the plan or policy has achieved its desired outcomes.
 
@@ -73,11 +73,11 @@ To further encourage the use of new infrastructure that supports sustainable tra
 
 Co-designing plans with the input of stakeholder groups is a valuable way of designing a plan that meets the target group's objectives and adequately addresses their challenges. Aligning integrated planning and policy measures with climate action targets helps focus efforts and brings CO2 emissions reduction targets to the forefront of conceptualising how these measures are implemented. Setting performance metrics and measurable targets for determining the effectiveness of integrated land use and transport planning measures is valuable for identifying where and when implementation efforts may be falling short of policy aspirations. Baseline assessments are key to understanding current conditions and provide a basis for determining the outcomes and impact of each measure.
 
-## **Challenges**
+## Challenges
 
 Decades of development that prioritised the role of the private car led to policies that prioritise travel time savings over the need for proximity. Congestion was seen as the primary challenge, and road capacity expansion was seen as the solution, thereby compounding the increasing problem of underutilising space for other functions and thinking about ways to avoid the need for the private car through better integrated land use and transport planning. This has in turn segmented the responsibilities of transport and planning, often minimising the role that land-use and housing decisions play in the performance of transport systems, including in terms of greenhouse gas (GHG) emissions.
 
-## **Measures focused on behaviour** **change**
+## Measures focused on behaviour change
 
 To change attitudes and perceptions in favour of sustainable modes, integrated land use and transport planning should anticipate real-world complexity and account for how travel needs are driven by the types of locations that people may have a reason to access. Providing conveniently located sustainable alternatives, and increasing the availability of services at and between centres, can enable behavioural changes in favour of sustainable transport modes and support the successful outcomes of integrated land use and transport measures.
 
@@ -100,7 +100,7 @@ Measures aimed at ensuring further integration of land-use and transport plannin
 
 Additionally, communications and engagement will be essential to the delivery of these measures. Among other issues, opposition from local residents has complicated several initiatives in recent years and implementing authorities will need to work with local residents to alleviate any fears that they may have in relation to planned projects.
 
-## **Conclusion and** **Recommendations**
+## Conclusion and Recommendations
 
 Recommendation 1: Strengthen policy alignment and implementation mechanisms to deliver NPF National Strategic Outcome 1 'Compact Growth' and NSO 4 'Sustainable Mobility' given the critical role of compact growth in reducing travel demand and enhancing transport system efficiencies.
 

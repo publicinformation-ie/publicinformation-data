@@ -11,7 +11,7 @@ Source: https://assets.gov.ie/static/documents/9ea4ee83/Climate\_Action\_Plan\_2
 ![](assets/p001-f01.webp)
 ![](assets/p001-f02.webp)
 
-#### **Table of Contents**
+#### Table of Contents
 
 | Glossary of Acronyms | 3 |
 | --- | --- |
@@ -252,9 +252,9 @@ Graphic from page 7
 
 *Pages 8–13*
 
-#### **Chapter** **1** **-** **Introduction**
+#### Chapter 1 - Introduction
 
-##### **1.1** **Context**
+#### 1.1 Context
 
 The Government remains committed to Ireland's long-term objective of achieving a climate resilient, biodiversity rich, environmentally sustainable and climate-neutral economy by no later than 2050. Achieving this long-term transition will require sustained action across Government and society, supported by pathways that give people, communities and businesses the confidence to plan and invest for the future, while ensuring that the transition is just, fair and equitable.
 
@@ -274,7 +274,7 @@ The Government is committed to protecting Ireland's present and future generatio
 
 This update to the Climate Action Plan draws these strands together in a focused way that seeks to address emerging implementation challenges, while protecting affordability and mainstreaming core pillars of climate action such as the Just Transition and building the State's resilience to climate change.
 
-#### **1.2** **Focus** **on** **Delivery** **and** **Implementation**
+#### 1.2 Focus on Delivery and Implementation
 
 Decarbonisation works best when it supports broader societal goals, such as improving quality of life by offering more public transport options for workers, more comfortable buildings for their residents, and cleaner air for all of us to enjoy. The Climate Priorities set out in this Plan are intended to support that focus, helping sectors to concentrate efforts on those measures which are high-impact in terms of carbon reductions and quality of life benefits. Other policies and measures established through previous Climate Action Plans will continue to be progressed.
 
@@ -288,7 +288,7 @@ These structures for overseeing climate delivery have developed through successi
 
 Local government is also an increasingly important delivery partner for climate action, providing a key link with local communities. Early engagement with local authorities on relevant actions will support their integration, where appropriate, into local plans and programmes. The Plan also provides for further support to build local authority and community capacity to accelerate climate action delivery.
 
-##### **1.3** **Affordability,** **Energy** **Security** **and** **Just** **Transition**
+#### 1.3 Affordability, Energy Security and Just Transition
 
 Affordability, competitiveness and energy security are important considerations in the delivery of climate action. Even in the short number of years since the Climate Act was adopted, the world has changed significantly in respect of these issues. There is, therefore, a strong need to refocus on measures which improve Ireland's energy affordability and security.
 
@@ -300,7 +300,7 @@ The National Energy Affordability Taskforce (NEAT) was established in 2025 to id
 
 Ensuring a just, fair and equitable transition remains an important consideration across the Plan. Just Transition principles are incorporated throughout Climate Action Plan 2026/2027, with consideration given to the impacts and opportunities arising for individuals, households, workers, communities and regions. The Just Transition Framework introduced in Climate Action Plan 2021 continues to guide this approach, alongside further work to support the development of a Just Transition Strategy.
 
-##### **1.4** **Building** **on** **Previous** **Climate** **Action** **Plans**
+#### 1.4 Building on Previous Climate Action Plans
 
 The Climate Action and Low Carbon Development Act, 2015 (as amended; "the Climate Act") frames the series of Climate Action Plans as iterative in nature and subject to periodic updating, in light of ongoing progress in key areas. Previous updates to the Climate Action Plans focused on establishing the programmes and measures needed to reduce emissions across the economy and building the funding and capacity to achieve them. These major policy programmes are now in place across key sectors, and they provide the basis for continued and accelerated implementation.
 
@@ -318,7 +318,7 @@ The identification of "Climate Priorities" in this Plan does not diminish the St
 
 The transition to climate neutrality is not achieved by restricting or inhibiting any economic activity or project in isolation, rather it is best achieved through the delivery of an integrated series of policies and programmes that supports the achievement of Ireland's climate objectives while maintaining the State's competitiveness and delivering a just transition for all. Furthermore, climate action must also align with national objectives on affordability, security of energy supply and national competitiveness. Actions and measures in this plan form part of an overall Government policy framework, to be implemented across Government in an integrated manner.
 
-#### **1.5** **Developing** **Climate** **Action** **Plan** **2026/2027**
+#### 1.5 Developing Climate Action Plan 2026/2027
 
 Climate Action Plan 2026/2027 draws on analysis and extensive engagement across Government, public bodies, stakeholders and the public. The work of the CAPPB and CADB, together with advice and analysis from the Environmental Protection Agency (EPA) and the Climate Change Advisory Council (CCAC), has also contributed to the development of the Plan. In addition, the important work of the Joint Oireachtas Committee on Climate,
 
@@ -328,7 +328,7 @@ The public consultation on Climate Action Plan 2026/2027, held in 2026, received
 
 Building on the experience of delivery, the identification of barriers and opportunities from across Government, society and business, the resulting Plan places a strong emphasis on implementation, high-impact priorities, and targeted actions that address the conditions needed to support continued delivery.
 
-##### **1.6** **Structure** **of** **the** **Plan**
+#### 1.6 Structure of the Plan
 
 This update to the Plan is structured to move from the overall context for climate action and Ireland's current position to the priorities for the period ahead and the arrangements for delivery. Chapter 2 sets out the current state of play, Chapter 3 sets out the climate priorities identified for the Plan, and Chapter 4 sets out the climate governance and delivery arrangements. The remainder of the Plan addresses implementation across the principal sectors of the economy, including electricity, transport, the built environment, industry, agriculture and land use, together with relevant cross-cutting actions and the Public Sector Mandate.
 
@@ -338,29 +338,29 @@ This update to the Plan is structured to move from the overall context for clima
 
 *Pages 14–23*
 
-#### **Chapter** **2** **–** **State** **of** **Play**
+#### Chapter 2 – State of Play
 
-##### **2.1** **Overall** **Trends** **in** **Emissions**
+#### 2.1 Overall Trends in Emissions
 
-Ireland has made significant progress in reducing greenhouse gas emissions in recent years and now enters the second carbon budget period1 having established a sustained downward trend in emissions. The EPA's latest provisional inventory report2 indicates that emissions fell by 2.2% in 2025, equivalent to a reduction of approximately 1.2 Mt CO₂eq (million tonnes of carbon dioxide equivalent) compared with 2024, with reductions reported across all of the main sectors of the economy. This was the fourth consecutive year in which Ireland's emissions declined, falling to approximately 52.6 Mt CO₂eq, their lowest level since 19903 . This progress has been achieved while Ireland's economy and population have continued to grow, demonstrating a decoupling of economic growth from emissions increases and marking further progress in Ireland's transition to climate neutrality.
+Ireland has made significant progress in reducing greenhouse gas emissions in recent years and now enters the second carbon budget period<sup>1</sup> having established a sustained downward trend in emissions. The EPA's latest provisional inventory report<sup>2</sup> indicates that emissions fell by 2.2% in 2025, equivalent to a reduction of approximately 1.2 Mt CO₂eq (million tonnes of carbon dioxide equivalent) compared with 2024, with reductions reported across all of the main sectors of the economy. This was the fourth consecutive year in which Ireland's emissions declined, falling to approximately 52.6 Mt CO₂eq, their lowest level since 1990<sup>3</sup> . This progress has been achieved while Ireland's economy and population have continued to grow, demonstrating a decoupling of economic growth from emissions increases and marking further progress in Ireland's transition to climate neutrality.
 
 The EPA's latest inventory noted significant progress across key sectors in 2025:
 
-- emissions from energy industries fell for the fourth consecutive year, reaching an alltime low of 6.6 Mt CO₂eq;
+- emissions from energy industries fell for the fourth consecutive year, reaching an all-time low of 6.6 Mt CO₂eq;
 - renewable sources supplied 40.6% of electricity generation;
 - transport emissions fell for a second consecutive year, supported by increased biofuel use and growing electrification of road transport;
 - residential emissions reached their lowest level in more than three decades, with emissions per household falling from 7.5 tonnes CO₂eq in 1990 to 2.7 tonnes in 2025; and,
 - industry emissions decreased by 3.3%, reflecting lower consumption of coal, oil and gas in manufacturing and industrial processes.
 
-##### **2.2** **Progress** **against** **Carbon** **Budgets** **and** **2030** **Target**
+#### 2.2 Progress against Carbon Budgets and 2030 Target
 
 Ireland's first carbon budget set an overall, economy-wide, emissions limit of 295 Mt CO₂eq for the period 2021 to 2025. Based on the EPA's provisional 2025 inventory, cumulative
 
-1 https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/carbon-budgets/
+<sup>1</sup> https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/carbon-budgets/
 
-2 https://www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/irelandsprovisional-greenhouse-gas-emissions-1990-2025.php
+<sup>2</sup> https://www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/irelandsprovisional-greenhouse-gas-emissions-1990-2025.php
 
-3 1990 is widely recognised as the standard international reference year for tracking long-term greenhouse gas emissions
+<sup>3</sup> 1990 is widely recognised as the standard international reference year for tracking long-term greenhouse gas emissions
 
 emissions over this period were approximately 1.1 Mt CO₂eq below that limit, and Ireland has, therefore, provisionally met its first carbon budget. This represents an important national achievement and provides a strong foundation on which to build during the second budget period. Final confirmation will follow completion of the EPA's final inventory and reporting process.
 
@@ -372,7 +372,7 @@ The latest EPA projections underline the scale of the challenge. Under WEM, Irel
 
 The EPA's projections are updated annually to reflect progress in implementation and the latest available data. Projected emissions for the first carbon budget changed significantly over the course of the budget period as implementation has progressed and the inventories refined. The current projections, therefore, provide an important indication of the scale of the challenge, rather than a definitive forecast of emissions to 2030. Climate Action Plan 2026/2027 aims to support further progress during the second budget period by accelerating delivery of planned measures, including those reflected in the WAM scenario, and addressing barriers to implementation through more targeted actions.
 
-##### **2.3** **Sectoral** **Targets** **and** **Progress**
+#### 2.3 Sectoral Targets and Progress
 
 The economy-wide carbon budgets are supported by Sectoral Emissions Ceilings (SEC) which set limits on the emissions that may occur within individual sectors over each carbon budget period. The ceilings for the second carbon budget reflect the different contributions expected from each sector towards meeting Ireland's 2030 emissions reduction target. The
 
@@ -403,43 +403,43 @@ While there remains a gap that needs to be addressed, it is worth noting the sig
 - Home retrofitting is scaling up with supports improving to bring more people in especially those at risk of fuel poverty. From 2019 to September 2026, 300,000 home energy upgrades have been carried out across all SEAI schemes.
 - The Solar for Schools Programme is now being offered to every school in the country at no cost. As of September 2026, installations have been completed in over 2,600 schools.
 
-#### **2.4** **Sectoral** **barriers** **to** **delivery**
+#### 2.4 Sectoral barriers to delivery
 
 Progress differs across sectors, reflecting differences in the infrastructure, technologies, investment and behavioural changes involved. While substantial progress has been made in a number of areas, there remain practical barriers that can affect the pace and scale of further delivery. Understanding these barriers, and addressing them as implementation progresses, will be important in building on the progress already made and supporting further emissions reductions towards 2030 and beyond. Recent analysis by the Joint Committee on Climate, Environment and Energy (Joint Committee), the Climate Change
 
 Advisory Council (CCAC), and the EPA has contributed to a greater understanding of these factors across key sectors.
 
-###### **Electricity**
+##### Electricity
 
 Ireland has made significant progress in decarbonising electricity, with increasing levels of renewable generation playing an important role in reducing emissions. Notwithstanding this progress, a number of constraints continue to affect the pace at which further renewable generation can be delivered and integrated into the electricity system. Grid capacity and connection constraints can result in delays to projects, while limitations in electricity storage as well as planning and consenting timelines can also affect delivery. Constraints in the electricity system also contribute to the curtailment of renewable generation that is already available, meaning that not all of the renewable electricity that could be generated can be used. Addressing these challenges will require continued investment in the grid and storage capacity, alongside timely planning and consenting, and the continued development of infrastructure to support offshore renewable energy. This work will support further emissions reductions from electricity while also enabling increased electrification across transport, buildings and industry.
 
-###### **Transport**
+##### Transport
 
 Transport emissions reductions are being supported by increased biofuel blending, greater use of public transport and active travel, and the continued transition to electric vehicles. However, further emissions reductions will depend on making lower-emission transport options more accessible and practical for people and businesses. While Government has approved the largest-ever investment programme in public transport and active travel, there are significant lead-in times for delivery of infrastructure at this scale, despite efforts to accelerate planning processes. Access to frequent public transport remains challenging in some areas, particularly rural communities. The transition to electric vehicles also depends on the availability of charging infrastructure, relying on grid upgrades and electricity distribution. Haulage remains a challenging sector given the investment required to transition to low- and zero-emission technologies. Biofuels offer a more cost-effective transitional solution for existing ICE technologies, although stronger EU assurance mechanisms are needed to ensure feedstock sustainability. Demand-side solutions also require systemic change and public acceptance, making implementation challenging. Continued investment in public and sustainable transport, EV charging infrastructure, electrification, and measures to
 
 support sustainable biofuel uptake will help provide practical alternatives to fossil-fuelled transport.
 
-###### **Built** **Environment**
+##### Built Environment
 
 Progress has been made in decarbonising newer buildings, new build homes in Ireland are highly efficient and heated by electric heat pumps as a result of progressive building standards. Emissions reductions in buildings more generally are being supported by increasing levels of home energy upgrades and the deployment of technologies including heat pumps and solar PV. The Irish Retrofit programme has reached 300,000 homes through free and State-supported upgrades. This has been possible through certainty of State funding from carbon tax receipts which in turn facilitated the rapid growth of the indigenous retrofit industry.
 
 Maintaining and increasing this progress will require these measures to be delivered at greater scale and pace, alongside the development of district heating, a nascent technology in Ireland, and other low-carbon heating solutions. There are also barriers to making greater use of existing buildings and lower-carbon construction approaches. These include regulatory and financial considerations affecting reuse and refurbishment, approval processes for secondary construction materials, and the development of appropriate standards for emerging low-carbon materials.
 
-###### **Industry**
+##### Industry
 
 Businesses and industry are already investing in measures to improve energy efficiency and reduce emissions, but further decarbonisation will require changes in how energy is used, as well as in the technologies and materials used in industrial processes. Energy costs, the costs associated with investment in lower-carbon technologies and access to appropriate supports can affect the ability of businesses to make these changes. Some emerging technologies and lower-carbon materials also face practical constraints to wider deployment, including those associated with approval processes.
 
-###### **Agriculture**
+##### Agriculture
 
 Farmers make a unique contribution to Ireland's economy and social fabric and have already made an important contribution to climate action through the adoption of measures to
 
 improve efficiency and reduce emissions. Building on this progress will require wider uptake of existing measures alongside the continued development of new technologies and opportunities for emissions reduction. Providing farmers with practical information, advice and appropriate supports, while continuing to develop the technologies and infrastructure needed for further emissions reductions, will be important in accelerating progress across the sector, as will developing proofs of concept in the technologies that can be deployed in the sector.
 
-###### **Land** **Use,** **Land** **Use** **Change** **and** **Forestry**
+##### Land Use, Land Use Change and Forestry
 
 Forestry and land use have an important role in Ireland's longer-term transition, but increasing their contribution will require a significant increase in the scale and pace of delivery. The availability and design of supports, access to clear information and the practical and administrative requirements associated with changing land use can all influence participation in options including afforestation, native woodland, rewetting and other appropriate land-use changes
 
-##### **2.5** **Cross-cutting** **Barriers** **to** **Delivery**
+#### 2.5 Cross-cutting Barriers to Delivery
 
 While the particular circumstances differ across sectors, the evidence identifies a number of common areas where continued attention can support accelerated delivery. These include the timely provision of enabling infrastructure, effective planning and consenting, access to and effective deployment of funding and investment, workforce and skills capacity, and sufficient capacity within public bodies and other organisations responsible for implementation.
 
@@ -451,7 +451,7 @@ There are also opportunities to make implementation processes simpler and more a
 
 These themes were also strongly reflected in the public consultation on Climate Action Plan 2026/2027. Implementation and delivery were prominent themes across the consultation, with respondents highlighting the importance of enabling infrastructure, capable institutions, stable funding, workforce capacity, public participation, and transparent accountability. The consistency between the consultation feedback and the wider evidence base reinforces the importance of addressing the practical conditions that support delivery, alongside the continued implementation and development of climate policy.
 
-##### **2.6** **Investment** **in** **Climate** **Action**
+#### 2.6 Investment in Climate Action
 
 Climate progress has been enabled by significant investment by the Government in the transition to a climate neutral economy. The Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation carried out an assessment of the voted climate expenditure in the Revised Estimates Volume for Public Services 2026, in line with international best practice. It concluded that **€8,743 million** or 7% of Voted expenditure allocated in 2026 would have a probable favourable climate/environmental impact.
 
@@ -467,19 +467,19 @@ These figures do not include ancillary expenditure such as administrative expens
 
 establishment, including district heating, EVs, solar for schools, energy upgrades for public buildings, and 1,800 community projects. Taken as a whole, the continued investment by Government in climate action demonstrates the commitment it has to achieving its climate goals.
 
-##### **2.7** **Economic** **Activity** **and** **Emissions**
+#### 2.7 Economic Activity and Emissions
 
 The relationship between economic activity and greenhouse gas emissions differs significantly across sectors. Alongside the overall reduction in emissions described above, understanding these differences provides important context for the transition to a climate neutral economy and the different challenges involved in reducing emissions in the most cost-effective manner across sectors.
 
-Department of Finance analysis presented in the National Economic Dialogue climate and sustainability paper compared the distribution of greenhouse gas emissions with sectoral shares of employment, gross value added (GVA), and exports4 . Using 2023 data, the analysis shows that agriculture, forestry and fishing, together with the manufacture of food products, beverages and tobacco, accounted for approximately 41% of emissions, compared with 6% of employment, 3% of GVA and 11% of goods exports. Industry and services together accounted for approximately 89% of GVA, 75% of employment and 80% of goods exports, compared with 26% of emissions.
+Department of Finance analysis presented in the National Economic Dialogue climate and sustainability paper compared the distribution of greenhouse gas emissions with sectoral shares of employment, gross value added (GVA), and exports<sup>4</sup> . Using 2023 data, the analysis shows that agriculture, forestry and fishing, together with the manufacture of food products, beverages and tobacco, accounted for approximately 41% of emissions, compared with 6% of employment, 3% of GVA and 11% of goods exports. Industry and services together accounted for approximately 89% of GVA, 75% of employment and 80% of goods exports, compared with 26% of emissions.
 
 The differing contributions of sectors and households to emissions, employment and economic output underline the distributional challenges involved in the transition. Policies must deliver reductions where emissions are concentrated while ensuring that the associated costs and opportunities are shared fairly across sectors in a manner that ensures a just transition. Maintaining viable livelihoods, protecting households exposed to energy and transport costs, and enabling affected communities and businesses to participate in the transition will be essential to sustaining public support and achieving emissions reductions at the required pace.
 
-4 : Department of Finance (2026) paper: Decarbonisation, Energy, Agriculture and Sustainability: Transitioning to a Lower Carbon Economy - National Economic Dialogue 2026 Breakout Session Paper
+<sup>4</sup> : Department of Finance (2026) paper: Decarbonisation, Energy, Agriculture and Sustainability: Transitioning to a Lower Carbon Economy - National Economic Dialogue 2026 Breakout Session Paper
 
-(https://assets.gov.ie/static/documents/336b872b/6.\_Climate\_and\_Agriculture\_Breakout\_Session\_NE D\_2026.pdf)
+<sup>(</sup>https://assets.gov.ie/static/documents/336b872b/6.\_Climate\_and\_Agriculture\_Breakout\_Session\_NE D\_2026.pdf)
 
-##### **2.8** **Looking** **Ahead**
+#### 2.8 Looking Ahead
 
 Ireland enters the second carbon budget period with important progress to build on. Emissions have fallen for four consecutive years, the first carbon budget has provisionally been met, and programmes and measures to support further reductions are established and under way across all sectors.
 
@@ -493,9 +493,9 @@ The challenge now, therefore, is to build on the initial progress and maintain m
 
 *Pages 24–32*
 
-#### **Chapter** **3** **–** **Ireland's** **Climate** **Priorities**
+#### Chapter 3 – Ireland's Climate Priorities
 
-##### **3.1** **What** **are** **Climate** **Priorities?**
+#### 3.1 What are Climate Priorities?
 
 Current progress in reducing greenhouse gas emissions across the economy has largely been driven by a relatively small number of high-impact measures and actions, including changing how energy is produced and used, how transport and industry operate, and how land is managed. While climate policy encompasses a wide range of actions and initiatives, some areas have a particularly strong influence on the pace and scale of emissions reduction.
 
@@ -505,7 +505,7 @@ These Priorities are intended to provide a clear focus for delivery and a readil
 
 Climate action involves transition across society and industry at national, local and community level. This will continue and will be increasingly facilitated and supported by Government. Policies, programmes and measures established through previous Climate Action Plans will continue to be progressed. The identification of Climate Priorities provides an additional focus on the national level, high-impact areas that can make the greatest contribution to closing the projected gap to Ireland's 2030 targets and set us up to take on the future challenges of 2040 and 2050 emissions-reduction objectives.
 
-##### **3.2** **Determining** **the** **Priorities**
+#### 3.2 Determining the Priorities
 
 The process of determining the Climate Priorities was informed by a number of key inputs. The broad considerations included the potential scale of emissions reductions associated with an activity, particularly where measures influence major sources of emissions or enable
 
@@ -517,36 +517,36 @@ This analysis indicates that a large share of abatement can be achieved through 
 
 Determining what should be prioritised is not, however, a solely technical exercise. The public consultation undertaken as part of the development of this Climate Action Plan specifically sought stakeholders' views on the areas that should be prioritised. As set out above, particular emphasis was given to those measures which are deemed to serve broader societal and economic priorities. There was a high degree of alignment between the technical analysis and the priorities identified through the consultation, and both informed the final set of climate priorities agreed by Government and set out below.
 
-###### **Climate** **Priorities**
+##### Climate Priorities
 
-1. **Expanding, reinforcing** **and upgrading the electricity grid and related**  **supporting infrastructure:** The electrification of our energy, transport, heat, and other sectors is key to the achievement of our climate ambitions and strategically important for Ireland's wider societal and economic well-being. A strong electricity grid is vital to this and is critical for achieving our house building goals, ensuring a strong economy, and powering jobs across the country. We must continue to identify and remove barriers to grid development. In addition to strengthening the grid, increasing our electricity storage capacity, demand flexibility, sector coupling, and flexible gas generation will also allow us to maximise the output of our increasing levels of homegrown renewable electricity.
+1. **Expanding, reinforcing and upgrading the electricity grid and related supporting infrastructure:** The electrification of our energy, transport, heat, and other sectors is key to the achievement of our climate ambitions and strategically important for Ireland's wider societal and economic well-being. A strong electricity grid is vital to this and is critical for achieving our house building goals, ensuring a strong economy, and powering jobs across the country. We must continue to identify and remove barriers to grid development. In addition to strengthening the grid, increasing our electricity storage capacity, demand flexibility, sector coupling, and flexible gas generation will also allow us to maximise the output of our increasing levels of homegrown renewable electricity.
 
-- 2. **Accelerating** **the planning and deployment of electricity generation from**  **renewable sources:** Renewable electricity is our energy insurance policy against wider international events affecting fossil fuel supplies and the foundation upon which we will achieve our climate ambitions. Electrification is one of the strongest decarbonisation tools available to all sectors in Ireland. By accelerating and increasing the rollout of onshore renewable projects, particularly wind and solar, coupled with the introduction of regional renewable electricity allocations and renewable acceleration areas, we can lessen our reliance on those international markets and deliver electricity price stability in Ireland, as well as meeting our climate ambitions. In addition, we have significant potential for offshore renewable electricity. Delivering cross-Government support to minimise the barriers to the development of offshore wind projects will be critical to Ireland living up to that potential.
-- 3. **Accelerating** **the transition to electric vehicles:** The increased uptake of electric vehicles (EVs) is one of the most impactful measures on transport emissions to date. Accelerating the transition to EVs to achieve the target of EVs comprising 30% of the private vehicle fleet by 2030, supported by the delivery of the necessary charging and enabling infrastructure, is, therefore, one of the priorities of the Government in the transport sector.
-- 4. **Increasing** **the availability of public transport, walking,** **cycling and wheeling:** Encouraging a modal shift in necessary trips through the availability of alternative means can have long-lasting effects on emissions. This can be achieved through supports for walking, cycling, shared mobility services and public transport use, as well as encouraging collaboration across the public, private and community sectors and to identify innovative ways to support greater efficiency and reduce congestion across the transport system.
-- 5. **Increasing** **the proportion of renewable fuels that are used in the transport**  **sector:** Renewable fuels have had a substantive impact on emissions reductions in the transport sector, as identified by the Environmental Protection Agency. This priority, therefore, is to increase their use as set out in both previous Climate Action Plans and the European Renewable Energy Directive.
+- 2. **Accelerating the planning and deployment of electricity generation from renewable sources:** Renewable electricity is our energy insurance policy against wider international events affecting fossil fuel supplies and the foundation upon which we will achieve our climate ambitions. Electrification is one of the strongest decarbonisation tools available to all sectors in Ireland. By accelerating and increasing the rollout of onshore renewable projects, particularly wind and solar, coupled with the introduction of regional renewable electricity allocations and renewable acceleration areas, we can lessen our reliance on those international markets and deliver electricity price stability in Ireland, as well as meeting our climate ambitions. In addition, we have significant potential for offshore renewable electricity. Delivering cross-Government support to minimise the barriers to the development of offshore wind projects will be critical to Ireland living up to that potential.
+- 3. **Accelerating the transition to electric vehicles:** The increased uptake of electric vehicles (EVs) is one of the most impactful measures on transport emissions to date. Accelerating the transition to EVs to achieve the target of EVs comprising 30% of the private vehicle fleet by 2030, supported by the delivery of the necessary charging and enabling infrastructure, is, therefore, one of the priorities of the Government in the transport sector.
+- 4. **Increasing the availability of public transport, walking, cycling and wheeling:** Encouraging a modal shift in necessary trips through the availability of alternative means can have long-lasting effects on emissions. This can be achieved through supports for walking, cycling, shared mobility services and public transport use, as well as encouraging collaboration across the public, private and community sectors and to identify innovative ways to support greater efficiency and reduce congestion across the transport system.
+- 5. **Increasing the proportion of renewable fuels that are used in the transport sector:** Renewable fuels have had a substantive impact on emissions reductions in the transport sector, as identified by the Environmental Protection Agency. This priority, therefore, is to increase their use as set out in both previous Climate Action Plans and the European Renewable Energy Directive.
 - 6. **Making our homes more comfortable and cheaper to heat:** The decarbonisation of our built environment and, in particular, how we heat our homes is central to our climate strategy. New build homes in Ireland are to Nearly Zero Energy Building (NZEB) standards, A-Rated and heated by electric heat pumps, as a result of progressive building standards. The work in this space has significant co-benefits,
 
 such as reducing ongoing domestic heating costs and assisting families in meeting their energy costs. The Government will, therefore, prioritise more targeted measures to assist with ongoing energy costs, particularly for more vulnerable households, vacant buildings, and will continue the accelerated roll-out of retrofitting under the National Retrofit Plan and the Pathfinder programme. A range of pilot District Heating schemes will be supported to further penetrate the existing building stock with renewable heat sources.
 
-- 7. **Actively driving the uptake of climate mitigation technologies on Irish farms**  **and supporting farm diversification measures:** Emission reductions in agriculture are reliant on the combined effect of multiple measures, with the uptake of technologies such as low emission animal feeds and fertilisers being an integral part of the agricultural sector's mitigation pathway. Continued support for on-farm diversification options, such as tillage, biomethane, forestry and organic farming, will play a significant role in meeting the sectoral emissions ceiling for the agriculture sector.
+- 7. **Actively driving the uptake of climate mitigation technologies on Irish farms and supporting farm diversification measures:** Emission reductions in agriculture are reliant on the combined effect of multiple measures, with the uptake of technologies such as low emission animal feeds and fertilisers being an integral part of the agricultural sector's mitigation pathway. Continued support for on-farm diversification options, such as tillage, biomethane, forestry and organic farming, will play a significant role in meeting the sectoral emissions ceiling for the agriculture sector.
 - 8. **Establishing a Strategic Land Use framework:** Establishing a land use framework is a key recommendation from "A Living Land", the Final Report for Phase 2 of the national land use review. While the framework would not be a directional articulation of government policy, it should help to support the coordinated delivery of climate mitigation, carbon removals, biodiversity restoration and sustainable rural development objectives across Ireland's land sector, highlighting the opportunities, funding and supports available to land owners.
-- 9. **Accelerating** **sustainable land management:** Sustainable land management will reduce greenhouse gas emissions, enhance carbon storage and help restore degraded ecosystems. In alignment with the national climate objective and the forthcoming national Nature Restoration Plan, key strategies across both public and privately-owned lands include the implementation of Ireland's Forest Strategy (2023 – 2030) to urgently expand the national forest estate and the continued expansion of highly successful peatland rewetting programmes.
-- 10. **Sustaining** **the increased pace of industrial decarbonisation:** This priority will underpin the work undertaken by industry in recent years by ensuring that there is adequate funding, through the environmental aid scheme from Government, to incentivise private investment and address the horizontal barriers preventing companies from decarbonising, including narrowing the "spark gap" (the price
+- 9. **Accelerating sustainable land management:** Sustainable land management will reduce greenhouse gas emissions, enhance carbon storage and help restore degraded ecosystems. In alignment with the national climate objective and the forthcoming national Nature Restoration Plan, key strategies across both public and privately-owned lands include the implementation of Ireland's Forest Strategy (2023 – 2030) to urgently expand the national forest estate and the continued expansion of highly successful peatland rewetting programmes.
+- 10. **Sustaining the increased pace of industrial decarbonisation:** This priority will underpin the work undertaken by industry in recent years by ensuring that there is adequate funding, through the environmental aid scheme from Government, to incentivise private investment and address the horizontal barriers preventing companies from decarbonising, including narrowing the "spark gap" (the price
 
 - difference between electricity and gas), incentivising heat storage and supporting demand flexibility in the electricity system.
-- 11. **Further decarbonising** **our construction materials sector:** This priority will focus, in particular, on hard to abate industries such as cement and concrete. This will be achieved through continuation of existing work such as on procurement policy for public sector construction, supporting frameworks in standards to encourage the innovation and use of low carbon materials underpinned by appropriate and robust standards, and the establishment of an overarching policy framework for Carbon Capture Utilisation and Storage (CCUS).
-- 12. **Continuing** **to embed decarbonisation as a driver of competitiveness:** This priority will seek to ensure that future industrial strategy, including the forthcoming Enterprise 2035 Strategy, continues to mark Ireland as a place to do business in a way that both achieves our climate goals and increases our competitiveness on a global stage.
-- 13. **Ensuring that building resilience to climate change is embedded across our**  **mitigation response:** To ensure the success of climate action, it is essential that both adaptation and mitigation measures are aligned and coordinated. An integrated approach to climate action recognises the resource efficiency inherent in addressing adaptation and mitigation challenges simultaneously. Embedding resilience by design not only maximises the impact of climate investments, but also ensures that our infrastructure, policies and programmes are future-proofed for the projected impacts of our changing climate. The National Adaptation Framework, 13 Sectoral Adaptation Plans and Local Authority Climate Action Plans provide the basis for this, and the oversight of their implementation by the Climate Governance Structures will ensure that our adaptation response is coordinated with the State's mitigation plans.
+- 11. **Further decarbonising our construction materials sector:** This priority will focus, in particular, on hard to abate industries such as cement and concrete. This will be achieved through continuation of existing work such as on procurement policy for public sector construction, supporting frameworks in standards to encourage the innovation and use of low carbon materials underpinned by appropriate and robust standards, and the establishment of an overarching policy framework for Carbon Capture Utilisation and Storage (CCUS).
+- 12. **Continuing to embed decarbonisation as a driver of competitiveness:** This priority will seek to ensure that future industrial strategy, including the forthcoming Enterprise 2035 Strategy, continues to mark Ireland as a place to do business in a way that both achieves our climate goals and increases our competitiveness on a global stage.
+- 13. **Ensuring that building resilience to climate change is embedded across our mitigation response:** To ensure the success of climate action, it is essential that both adaptation and mitigation measures are aligned and coordinated. An integrated approach to climate action recognises the resource efficiency inherent in addressing adaptation and mitigation challenges simultaneously. Embedding resilience by design not only maximises the impact of climate investments, but also ensures that our infrastructure, policies and programmes are future-proofed for the projected impacts of our changing climate. The National Adaptation Framework, 13 Sectoral Adaptation Plans and Local Authority Climate Action Plans provide the basis for this, and the oversight of their implementation by the Climate Governance Structures will ensure that our adaptation response is coordinated with the State's mitigation plans.
 - 14. **Ensuring a Just Transition for all:** Mainstreaming the principles of a just transition across all climate actions to ensure a fair and equitable transition to a climate neutral economy is essential. Climate related mitigation policies should systematically integrate Just Transition Principles across all sectors. We will build on the extensive work already carried out to ensure the most vulnerable to the transition are supported, for example through the Warmer Homes Scheme, by setting out in detail what is meant by a "Just Transition", publishing the Just Transition Strategy and implementing associated strategic actions. Ensuring a just transition will continue to protect households and address energy poverty while simultaneously supporting
 
 - competitive and sustainable businesses and is a core pillar of the Government's climate action strategy.
 - 15. **Simplifying access to grants and supports related to climate action:** Funding and supports for citizens, businesses and institutions should be easier to access to ensure that all of society is supported to make the transition to climate neutrality. All arms of the State supporting climate action should ensure that their processes, and access to supports, are user friendly, faster and simpler for all.
 - 16. **Engaging with citizens to shape our pathway to 2040:** We are committed to understanding citizens' views, vision and capacities to contribute, as we move to the next phase of our transition to 2050 in line with our mandatory National and EU requirements. To shape our pathway to 2040, we will adopt a multi-dimensional approach to our climate engagements tailored to different audiences and including a key focus on seeking out voices as yet unheard. We will hold a National Climate Dialogue in 2027 to obtain the views of representatives from across Irish society as to how best to address our future climate reality.
-- 17. **Ensuring an** **efficient and optimum climate action legal framework**: A legal framework that is more closely aligned with the EU framework, simpler to understand and measure progress against, focused on driving climate action across key sectors and measures, and on aligning progress to 2030, 2040 and 2050 climate objectives. The existing framework, developed in parallel with the EU framework has been fundamental in establishing the core principles of sectoral climate action, but as we move beyond 2030 it is necessary to focus on wider, longer-term, alignment and sectoral implementation, rather than annual planning.
+- 17. **Ensuring an efficient and optimum climate action legal framework**: A legal framework that is more closely aligned with the EU framework, simpler to understand and measure progress against, focused on driving climate action across key sectors and measures, and on aligning progress to 2030, 2040 and 2050 climate objectives. The existing framework, developed in parallel with the EU framework has been fundamental in establishing the core principles of sectoral climate action, but as we move beyond 2030 it is necessary to focus on wider, longer-term, alignment and sectoral implementation, rather than annual planning.
 - 18. **An increased role for local authorities**: Local based climate action addressing mitigation and resilience is critical to achieving effective national objectives. Building on the increased funding allocated, and the associated certainty provided, to local authority climate staff, local authorities will continue to be supported at Mission City; Climate Action Regional Office, Local Authority Climate Office and Community level to deliver climate action at local level. This includes continued support for the development of Local Authority Climate Action Plans, which play a key role in progressing action on the ground in communities.
 
-##### **3.3** **Adaptation**
+#### 3.3 Adaptation
 
 Ireland will face increasingly substantial risks from climate change in the coming years due to the locked-in effects of past global emissions and it is vital that we prepare for these risks to minimise the impacts. Recent experiences of extreme weather such as the fodder supply issues, flooding, heatwaves, drought, and severe windstorms highlight the wide range of potential impacts of Ireland's changing climate. Climate change will also have a large number of "slow onset" impacts affecting key sectors such as forestry, agriculture, biodiversity, water, tourism and the built environment. These can impact on competitiveness, energy, food security and community wellbeing.
 
@@ -554,7 +554,7 @@ The National Adaptation Framework (NAF) outlines a whole-of-government and whole
 
 This update to the Climate Action Plan, therefore, does not contain a stand-alone section on adaptation. Rather, by identifying adaptation and resilience as a Climate Priority, the objective is to mainstream the State's adaptation response across climate policy more generally. The intent is to ensure that resilience is embedded by design across all policy areas, rather than treated as a distinct and separate policy area. This is a primary objective of the newly established Climate Adaptation Taskforce, which will monitor progress in this regard.
 
-##### **3.4** **The** **Circular** **Economy**
+#### 3.4 The Circular Economy
 
 Ireland's circular economy policy has developed significantly in recent years, building on the Waste Action Plan for a Circular Economy, the first Whole of Government Circular Economy Strategy and underpinned by the Circular Economy Act 2022. The second Whole of Government Circular Economy Strategy 2026-2028 (Accelerating Action), published in February 2026, builds on these foundations and provides the overarching national framework for accelerating Ireland's transition to a more circular, resource-efficient economy.
 
@@ -564,7 +564,7 @@ cross-government oversight and stakeholder engagement, with progress to be track
 
 The Climate Action Plan recognises the important contribution of the circular economy to the achievement of Ireland's climate objectives - Circularity is increasingly important not only for environmental and climate objectives but also for competitiveness, economic resilience and security of supply. Circular economy measures are, therefore, already being progressed through existing Climate Action Plan commitments, the Circular Economy Strategy and relevant national and EU policy and legislative frameworks and are, therefore, not duplicated in this Plan.
 
-##### **3.5** **Research** **&** **Innovation**
+#### 3.5 Research & Innovation
 
 Research and Innovation (R&I) has played a critical role in informing our understanding of climate change and its potential impact on Ireland. It has informed the development of climate policy including the Climate Act and annual Climate Action Plans. Continued investment in R&I will underpin the deployment of existing technologies and solutions as well as the development of new ones. It will also inform the policies and behavioural interventions required to mitigate the effects of climate change and adapt to its consequences.
 
@@ -572,13 +572,13 @@ The Department of Climate, Energy and the Environment has worked across Governme
 
 To further strengthen the contribution of R&I to climate action and evidence-informed policymaking, several measures will also be progressed by the Department of Further and Higher Education, Research, Innovation and Science (DFHERIS), through its aegis body Research Ireland, including the implementation of climate-relevant Research Challenges under the National Challenge Fund and the establishment of RINN Energy to accelerate research which supports energy system decarbonisation.
 
-Other national research funding bodies will also continue to invest in climate and climaterelated research. These include the Environmental Protection Agency, the Sustainable
+Other national research funding bodies will also continue to invest in climate and climate-related research. These include the Environmental Protection Agency, the Sustainable
 
-Energy Authority of Ireland, the Department of Agriculture, Food and the Marine, the Marine Institute, Met Éireann, Horizon Europe co-funded partnerships and others5 .
+Energy Authority of Ireland, the Department of Agriculture, Food and the Marine, the Marine Institute, Met Éireann, Horizon Europe co-funded partnerships and others<sup>5</sup> .
 
 Together, these investments will strengthen Ireland's climate research capability, support the development of new knowledge, and build a pipeline of expertise and evidence to address emerging climate challenges.
 
-##### **3.6** **Workforce** **and** **skills**
+#### 3.6 Workforce and skills
 
 Delivering climate action requires both specialist technical skills and the ability to apply sustainable practices across existing occupations, work practices and processes. The requirement for an appropriately skilled workforce has been a theme in previous updates to the Climate Action Plans and is something that has emerged during the consultations for this update. Skills planning must, therefore, be continuous and responsive to changing technologies, employer demand and regional needs. Further and higher education, apprenticeships, and work-based learning will provide accessible routes for people entering the workforce and for those seeking to upskill or move into new roles.
 
@@ -586,7 +586,7 @@ The implementation of SOLAS's Green Skills 2030 strategy, alongside its Creating
 
 Sector-specific provision will also need to develop as projects move from planning to delivery. In offshore wind, DFHERIS in collaboration with Skillnet Ireland, is progressing the development of the first iteration of the National Skills Hub for Offshore Wind which will support Offshore Renewable Energy careers, training and skills. Across the transition, attention to career pathways, transferable skills and access to training will help ensure that workforce shortages do not impede delivery and that the opportunities created are open to people in different sectors and regions.
 
-5 For a detailed overview of national funding for climate and climate-related research and innovation, see the *Climate Research in Ireland 2024* report available at https://www.epa.ie/publications/research/reports/climate-research-in-ireland-2024.php
+<sup>5</sup> For a detailed overview of national funding for climate and climate-related research and innovation, see the *Climate Research in Ireland 2024* report available at https://www.epa.ie/publications/research/reports/climate-research-in-ireland-2024.php
 
 ## Climate Governance and Delivery
 
@@ -594,9 +594,9 @@ Sector-specific provision will also need to develop as projects move from planni
 
 *Pages 33–41*
 
-##### **Chapter** **4** **–** **Climate** **Governance** **and** **Delivery**
+##### Chapter 4 – Climate Governance and Delivery
 
-###### **4.1** **Context**
+#### 4.1 Context
 
 Ireland is moving from a period of developing climate policy and planning towards a sustained focus on accelerating implementation at greater pace and scale. Building on the funding and capacity that has been built up and the programmes and measures already identified and under way, the focus is increasingly on addressing barriers to delivery and concentrating effort on the areas that can make the greatest contribution. Meeting Ireland's 2030 climate targets and putting the country on a pathway to climate neutrality by 2050 will require action across National, Regional (including the Regional Assemblies and the Climate Action Regional Offices) and Local Government, in partnership with businesses, communities and citizens, all of which play a critical role in delivery. In this context, affordability, security of energy supply and ensuring a fair and just transition for all are key considerations to ensure that collective action is achieved.
 
@@ -606,7 +606,7 @@ Local Authorities also have a key role in delivering climate action and are uniq
 
 The focus of climate governance, therefore, is on accelerating implementation at all levels, identifying and resolving barriers to delivery, monitoring progress, and ensuring that climate priorities are delivered across Government and society as a whole.
 
-###### **4.2** **Strengthening** **delivery** **across** **Government**
+#### 4.2 Strengthening delivery across Government
 
 The Programme for Government committed to strengthening the delivery structures necessary for implementing the Climate Action Plans through enhanced climate governance structures. These changes were made to ensure strategic direction and leadership in climate
 
@@ -614,7 +614,7 @@ action, appropriate oversight of climate action implementation, and that resolut
 
 The identification of a set of Climate Priorities presents a clear set of objectives against which progress will be tracked. While the Department of the Taoiseach will continue to have a role in overseeing the implementation of the actions set out in the Climate Action Plans, and the associated reporting obligations, the focus of the delivery structures will be to ensure that progress is being made in the priority areas. Where further actions are required to achieve progress in these areas, they will be identified and included in future Climate Action Plans as necessary. Ensuring coherence across Government will also be a focus, recognising the work in other areas, such as through the provisions of the recently enacted Critical Infrastructure Act, 2026, will also play a key role in accelerating the implementation of significant climate-related programmes.
 
-###### **4.2.1** **Overall** **Structure**
+##### 4.2.1 Overall Structure
 
 At the top of the governance structure is Government, which approves the annual Climate Action Plan updates and sets policy to achieve their objectives and targets. The enhanced climate governance delivery framework includes the Climate Action Delivery Board, the Climate Action Plan Programme Board, as well as the Senior Officials Group and the Cabinet Committee on Climate Action, Environment and Energy. These bodies work in coordination to assess climate policy, the CAP and delivery.
 
@@ -634,32 +634,32 @@ Provides cross-government leadership and oversight
 ![](assets/p035-f04.webp)
 ![](assets/p035-f05.webp)
 
-##### **Climate Action Delivery Board**
+##### Climate Action Delivery Board
 
 Monitors progress and drives delivery across Government
 
 ![](assets/p035-f06.webp)
 ![](assets/p035-f07.webp)
 
-##### **Climate Action Plan Programme Board**
+##### Climate Action Plan Programme Board
 
 Chaired by the Department of Climate, Energy and the Environment. Includes Task Force Chairs and the Department of the Taoiseach
 
 ![](assets/p035-f08.webp)
 ![](assets/p035-f09.webp)
 
-###### **Taskforces**
+###### Taskforces
 
 Develops and delivers sectoral actions and reports on progress
 
 ![](assets/p035-f10.webp)
 ![](assets/p035-f11.webp)
 
-###### **Delivery Agents**
+###### Delivery Agents
 
 State Agencies and permitting authorities, the wider Public Sector, Local Authorities and Communities, Private Sector/Industry
 
-###### **4.2.2** **Climate** **Action** **Delivery** **Board**
+##### 4.2.2 Climate Action Delivery Board
 
 The re-constituted Climate Action Delivery Board (CADB) provides a high-level forum for overseeing implementation across Government. As part of enhanced governance arrangements, the CADB is now chaired by the Minister for Climate, Energy and the Environment, and is made up of all the relevant Secretaries General across Government. CADB has a significant role in reviewing strategic progress across sectors, key programmes and projects, seeking assurance of delivery and resolving barriers, and ensuring that cross-Government issues are addressed.
 
@@ -669,13 +669,13 @@ A focused approach is being taken to areas where delivery requires particularly 
 
 Government will continue to use these mechanisms to ensure that climate action is treated as a delivery priority across Departments, with best practice programme management and governance principles in place.
 
-###### **4.2.3** **Climate** **Action** **Plan** **Programme** **Board**
+##### 4.2.3 Climate Action Plan Programme Board
 
 The Climate Action Plan Programme Board (CAPPB) was established in 2025. Chaired by DCEE and made up of Assistant Secretary taskforce chairs and Departmental and sectoral leads, the CAPPB provides senior level cross-Government support and drives implementation of the Climate Action Plan. It brings together the work of the major climate delivery Taskforces, monitors progress against climate targets, identifies systemic risks and cross-sectoral dependencies, and identifies areas where additional intervention is required. Where delivery is at risk, the Programme Board will identify corrective actions, including escalation to the CADB and through the wider governance structures.
 
 A key output of the work of the CAPPB will be to ensure Taskforces are alive to the climate priorities set out in this Plan, and these are appropriately incorporated into the future actions and work programmes of the groups and progress against their achievement is tracked.
 
-###### **4.2.4** **Climate** **Action** **Taskforces**
+##### 4.2.4 Climate Action Taskforces
 
 A range of key Climate Action delivery Taskforces were formed through actions set out in Climate Action Plan 2023. These Taskforces are responsible for delivering the critical high impact programmes under CAP – renewable electricity, offshore wind, heat and built environment, agriculture, land use and transport. These are the groups responsible for the implementation of CAP actions to meet emissions reduction targets and they will continue to provide the principal drive for delivery within the relevant sectors. The taskforces work with the relevant delivery agents, industry and other key stakeholders in each sector to maintain momentum and ensure that views from across the sectors are taken into account.
 
@@ -683,7 +683,7 @@ Taskforce work programmes are submitted annually to the CAPPB, and Taskforces wi
 
 The Taskforce model will continue to evolve in order to strengthen delivery across government. In particular, the Land Use, Land Use Change and Forestry (LULUCF) Taskforce will be realigned as a "Living Land Strategic Implementation Group", reflecting the broader and longer-term nature of land-use challenges and opportunities that must be addressed to meet Ireland's climate objectives and implementing the recommendation arising from the Land Use Review.
 
-##### **4.2.5** **Supporting** **Accelerated** **Local** **Authority** **and** **Community** **Climate** **Action**
+##### 4.2.5 Supporting Accelerated Local Authority and Community Climate Action
 
 Local Authorities provide a significant range of services that impact directly and indirectly on our work to reduce greenhouse gas emissions. They are developing active travel infrastructure, retrofitting social housing and their own facilities and are increasingly involved
 
@@ -705,7 +705,7 @@ Government is committed to accelerating local climate action and recognises that
 
 flexible investment at the local level to fund more innovative climate projects that directly benefit local communities and would provide a clear basis for the continued use of the NORA levy to support the Climate Action Fund and wider climate action. Over the next 12 months, further statutory guidance will be provided to Local Authorities with respect to their roles and responsibilities, in particular how they relate to the development of Local Authority Climate Action Plans.
 
-##### **4.4** **The** **Public** **Sector**
+#### 4.4 The Public Sector
 
 The role of the overall public sector in delivering on climate action has been expressed in previous Climate Action Plans. The first Public Sector Climate Action Mandate was included in Climate Action Plan 2021 and was approved by Government in July 2022. The subsequent Climate Action Plans have included updates to the Public Sector Climate Action Mandate to ensure that delivery is embedded across the sector as a whole and that it continues to lead by example. The Public Sector Climate Action Mandate applies to all public bodies covered by the Climate Action Plan decarbonisation targets, with the exception of local authorities, commercial semi state bodies, and schools.
 
@@ -713,7 +713,7 @@ The Mandate sets out the main climate action objectives for public bodies. These
 
 The current Public Sector Climate Action Mandate was reviewed and updated as part of the preparation of Climate Action Plan 2026/2027 and the updated Mandate is included as an Annex to this Plan. All public bodies that are covered by the Mandate should, therefore, ensure that they update their roadmaps to ensure consistency with the revised Mandate and this update to the Climate Action Plan.
 
-##### **4.5** **Accelerated** **Implementation**
+#### 4.5 Accelerated Implementation
 
 The enhanced governance arrangements described in this chapter are intended to further embed a culture of delivery and accountability across Government. Building on the policies, programmes and measures already in place, the focus is increasingly on implementation, addressing barriers to delivery, and ensuring that decisions, projects, policies and
 
@@ -723,7 +723,7 @@ Effective delivery requires coordinated action across Government, with Departmen
 
 The focus of these strengthened arrangements is to accelerate implementation and maintain sustained attention on delivery, while supporting the continued development of the policies, programmes and infrastructure needed over the longer term. This ensures that funding and other enabling conditions needed to support delivery are kept under review. The CAPPB and CADB, in particular, will continue to evolve and adapt on the basis of outcomes they generate, taking in self-reflective feedback in addition to feedback from the taskforces and delivery agents alike.
 
-###### **4.5.1** **Funding** **Climate** **Action** **to** **Support** **the** **Priorities**
+##### 4.5.1 Funding Climate Action to Support the Priorities
 
 To support further progress in the identified priority areas, a dynamic approach to funding of climate action measures will help ensure that programmes that are delivering, and capable of delivering by 2030, are adequately funded. The National Development Plan (NDP) review in 2025 prioritised investment in projects and programmes that assist in reaching the State's climate targets. The capital envelopes set out in the NDP and the relevant Sectoral Investment Plans already provide significant investment in key measures across transport, the built and natural environment, energy and industry. Building on this investment, further consideration will be given to how other measures that can be funded to accelerate progress towards 2030.
 
@@ -733,7 +733,7 @@ Outside of the regular budgetary processes, therefore, through which significant
 
 such innovative projects, initiatives and research that contribute to the achievement of Ireland's climate and energy targets. The CAF also supports initiatives that may not otherwise be possible to deliver without initial capital or seed funding. The CAPPB will provide guidance to this approach, supporting cross-Government collaboration on the identification of priority areas for intervention in line with the priorities identified in this Plan and in accordance with the principles of good governance in public spending.
 
-##### **4.6** **European** **Climate** **and** **Energy** **Framework**
+#### 4.6 European Climate and Energy Framework
 
 Ireland's national climate governance and delivery arrangements also operate within the wider European climate and energy framework. National climate action supports the delivery of Ireland's domestic climate objectives and Ireland's obligations as a Member State of the European Union. The European Green Deal and the legislation developed under the Fit for 55 package provide much of the framework for the EU's climate and energy objectives to 2030. The European Climate Law also provides for a 90% reduction in net greenhouse gas emissions by 2040, compared with 1990 levels, and for the EU to achieve climate neutrality by 2050.
 
@@ -747,21 +747,21 @@ The adoption of the EU's 2040 climate target marks a further step towards climat
 
 *Pages 42–52*
 
-#### **Chapter** **5** **–** **Electricity**
+#### Chapter 5 – Electricity
 
-###### **Key Messages**
+###### Key Messages
 
-###### **Sectoral Emission Ceiling**
+###### Sectoral Emission Ceiling
 
 - Carbon Budget 2 (2026-2030): 20 MtCO2eq.
 - Emissions in 2025 (provisional): 6.3 MtCO2eq.
 - Annual emissions target for 2030: 3 MtCO2eq. (52.4% reduction from 2025)
 
-###### **State of Play**
+###### State of Play
 
 Emissions in the Electricity sector are reported as 6.3 MtCO2eq. for 2025, or 11.4% of national total emissions (including LULUCF), according to the EPA's latest provisional GHG emissions inventory, published in July 2026. The sector narrowly exceeded its Sectoral Emissions Ceiling for the first carbon budget period - by 0.1 MtCO2eq. (approximately 3%).
 
-###### **Key Targets for 2030**
+###### Key Targets for 2030
 
 | National Target | 2030 |
 | --- | --- |
@@ -774,11 +774,11 @@ Emissions in the Electricity sector are reported as 6.3 MtCO2eq. for 2025, or 11
 
 While there is no EU target specifically for renewables in the electricity sector (RES-E), increasing the share of electricity from renewables will continue to be central to supporting Ireland's climate targets up to 2030 and Ireland's 2030 overall renewable energy target of 43%
 
-###### **Policy Priorities**
+###### Policy Priorities
 
 A renewables-led system is at the core of Ireland's plan to reduce emissions in both the electricity sector and those sectors utilising electrification as a key decarbonisation tool. Developing an electricity system which allows for the maximisation of output from our variable renewable generation fleet is key. Accelerating and increasing the deployment of renewable electricity generation capacity, strengthening our electricity grid, increasing electricity storage, and improving demand management are our key policies.
 
-###### **Measures and Actions**
+###### Measures and Actions
 
 There are a number of overarching policies and plans relating to the electricity sector setting out the key actions to be undertaken in the coming years:
 
@@ -793,19 +793,19 @@ There are a number of overarching policies and plans relating to the electricity
 
 Delivering the actions and measures set out in the above documents and below will reduce electricity sector emissions in line with the Carbon Budget, while ensuring Ireland's electricity security of supply and reducing our vulnerability to instability in the international fossil fuel markets.
 
-###### **Adaptation**
+###### Adaptation
 
 Implementation of the Electricity and Gas Networks Sectoral Adaptation Plan is strengthening the resilience of Ireland's electricity system to climate change and extreme weather events. Climate adaptation considerations are being embedded into network planning, investment and asset management, with a focus on addressing risks from severe storms, flooding and other climate hazards.
 
 EirGrid and ESB Networks are progressing measures to enhance network resilience, including flood protection for critical infrastructure, network reinforcement, vegetation management, increased automation and improved emergency response capabilities. As Ireland's electricity system continues to support greater renewable generation and electrification, these actions will help ensure a secure, reliable and climateresilient energy system while delivering adaptation and mitigation co-benefits.
 
-##### **5.1** **Emissions** **Stocktake**
+#### 5.1 Emissions Stocktake
 
 Emissions in the Electricity sector were approximately 6.3 MtCO2eq. in 2025, falling 8.5% from their 2024 level of 6.9 MtCO2eq. This reduction was attributed mainly to increases in both renewable electricity generation and imports of electricity. Electricity emissions across the first carbon budget period (2021-2025) are provisionally recorded as 40.1 MtCO2eq., narrowly in excess of the 40 MtCO2eq. ceiling for that period.
 
 As of 2025 emissions have decreased by 38% from the 2018 baseline of 10.2 MtCO2eq., roughly halfway towards the 2030 target of a 75% reduction. As of the EPA's latest projections, emissions are currently expected to decrease by 61% over the period from 2018 to 2030 (falling to 4 MtCO2eq.) under the With Additional Measures (WAM) scenario, and by 54.5% (falling to 4.7 MtCO2eq.) under the With Existing Measures (WEM) scenario.
 
-##### **5.2** **Existing** **&** **Planned** **Policy**
+#### 5.2 Existing & Planned Policy
 
 The Electricity Sector faces an immense challenge over the coming years and decades to continue to reduce emissions while ensuring the energy security of the State, meeting the increased levels of electricity demand required for our society and economy, and supporting those sectors which are decarbonising through electrification. Ireland has already made significant progress in this area by ending electricity generation from peat and coal in 2023 and 2025 respectively, and increasing our installed renewable electricity capacity by an additional 4 GW since 2022.
 
@@ -813,7 +813,7 @@ The variable nature of Ireland's renewable electricity generation fleet means di
 
 A State-led strategic gas emergency reserve, operating on a non-commercial basis for use only in the event of an emergency, will provide resilience to the energy system and mitigate against the major consequences for our society and our economy that would arise from a significant gas supply disruption in Ireland. The development of a State-led reserve in the form of a floating storage and regasification unit (FSRU) is consistent with Ireland's overall climate goals and climate policy as set out in successive Climate Action Plans. It is a transitional measure – reducing the risk of stranded fossil fuel assets, for emergency use only, and does not support increased gas demand.
 
-###### **Accelerating** **Renewable** **Electricity** **Generation**
+##### Accelerating Renewable Electricity Generation
 
 A renewables-led system is at the core of Ireland's plan to reduce emissions in the electricity sector, protect our energy security, and ensure our economic competitiveness. While we've made remarkable progress in expanding our renewable electricity generation fleet, with the near 9 GW currently installed representing a more than doubling of our installed capacity in the last ten years, work must continue to increase and accelerate the deployment of renewables.
 
@@ -835,7 +835,7 @@ A National Designated Marine Area Plan (N-DMAP) is also being developed. The N-D
 
 Renewable electricity dispatch down is an increasingly important issue as we expand our renewable electricity generation capacity. While some level of dispatch down is an expected feature of modern electricity systems, reducing curtailment and ensuring maximum use of indigenous renewable electricity is a key policy objective. A coordinated, whole-system approach, involving Government, regulators, system operators, and industry stakeholders, is being developed to document work already underway and to identify any additional actions which may be required.
 
-##### **Accelerate** **Flexibility**
+##### Accelerate Flexibility
 
 The electricity grid is central to meeting the housing needs of our citizens, to the continued growth of our economy, and to ensuring our security of energy supply.
 
@@ -855,7 +855,7 @@ Electricity storage can provide the system flexibility required to accommodate h
 
 Implementing the Hybrid Co-Located Sites with MEC Sharing roadmap and developing a longer-term roadmap on hybrid renewable storage projects that enables cross-charging will support the transition to a flexible, market response renewable-led power system.
 
-###### **Demand** **Management**
+##### Demand Management
 
 Increasing demand-side flexibility is key for an electricity system with high penetration of variable renewables. By empowering electricity customers to make electricity usage decisions, based on the most up-to-date information and their individual circumstances, the system allows for the increasing of electricity demand during periods of high renewables output and for the reduction of electricity demand during periods of high demand.
 
@@ -865,11 +865,11 @@ The Smart Energy Services Working Group is working to reduce technical, legal, a
 
 The over two million smart meters installed as part of the National Smart Meter Programme and the introduction of dynamic electricity tariffs in 2026 allow electricity customers to manage their electricity usage and participate in the market with even more granularity. Delivering increased demand management benefits, such as time of use tariffs, the integration of smart home devices, and incorporating low-carbon technologies is also underway.
 
-#### **5.3** **Overview** **of** **Policies** **Beyond** **2030**
+#### 5.3 Overview of Policies Beyond 2030
 
 Looking beyond the current carbon budget period, the below details two key policy developments which are in progress to provide direction to policymakers into the 2030s.
 
-###### **Decarbonised** **Electricity** **System** **Study**
+##### Decarbonised Electricity System Study
 
 The Decarbonised Electricity System Study (DESS) was established by the SEAI, as required under the Climate Action Plan, to provide Government with an evidence-based pathway, or choice of pathways, for decarbonising the Irish electricity system post-2030, in line with Government policy.
 
@@ -879,17 +879,17 @@ SEAI will submit a report of the Study, which will outline pathway options for G
 
 It is expected that the DESS will inform the sectoral carbon budget programme key measures for the electricity sector, to be set out in future Climate Action Plans.
 
-###### **Power** **Sector** **White** **Paper**
+##### Power Sector White Paper
 
-Over a decade after the publication of *Ireland's Transition to a Low Carbon Energy Future*  *2015-2030*, a new Power Sector White Paper is in development. With the aim of achieving Ireland's 2050 goal of climate neutrality while building an energy system based on clean, secure affordable energy, the White Paper will set out the strategic choices ahead and establish a framework to build on existing successes and anticipate challenges in the coming decades. The results of the DESS will be a key component of this work.
+Over a decade after the publication of *Ireland's Transition to a Low Carbon Energy Future 2015-2030*, a new Power Sector White Paper is in development. With the aim of achieving Ireland's 2050 goal of climate neutrality while building an energy system based on clean, secure affordable energy, the White Paper will set out the strategic choices ahead and establish a framework to build on existing successes and anticipate challenges in the coming decades. The results of the DESS will be a key component of this work.
 
 The need for a cohesive energy strategy, which focuses on policy development, determines potential trade-offs, and identifies future risks and opportunities, was a key finding of a number of external assessments on Ireland's energy sector in recent years.
 
 The White Paper will have a twenty-five-year horizon and will encompass the security, sustainability, competitiveness, and affordability of Ireland's power sector to 2050. It will take a whole-of-sector approach, addressing supply, demand, and infrastructure, evaluating all options to ensure a transition to a cleaner, secure, affordable energy future. It is expected that a Green Paper will be prepared for public consultation, followed by the White Paper being finalised in Q4 2027.
 
-##### **5.4** **Further** **Actions**
+#### 5.4 Further Actions
 
-###### **Table 5.4** **–****New Actions to Support Delivery in Sector for the period 2026-2030**
+##### Table 5.4 –New Actions to Support Delivery in Sector for the period 2026-2030
 
 **(Actions in bold appear in the Annex)**
 
@@ -907,9 +907,7 @@ The White Paper will have a twenty-five-year horizon and will encompass the secu
 | EL/26/10 | Address Fault Ride Through in the updated Operational Policy Roadmap to 2035. |
 | EL/26/11 | Procure Long Duration Energy Storage (LDES). |
 | EL/26/12 | Enable Maximum Export Capacity (MEC) Sharing for Hybrid Co-located Sites. |
-
 | EL/26/13 | Publish Assessment and Roadmap to Delivery of Integrated/Cross-charging Hybrid Units. |
-| --- | --- |
 | EL/26/14 | Energise the Celtic Interconnector. |
 | EL/26/15 | Introduce legislation to allow for privately owned electricity wires. |
 | EL/26/16 | Submit to Government a delivery plan to develop a regulatory framework and supporting policy measures for privately owned electricity wires for approval. |
@@ -930,21 +928,21 @@ The White Paper will have a twenty-five-year horizon and will encompass the secu
 
 *Pages 53–66*
 
-#### **Chapter** **6** **–** **Transport**
+#### Chapter 6 – Transport
 
-###### **Key Messages**
+###### Key Messages
 
-###### **Sectoral Emission Ceiling**
+###### Sectoral Emission Ceiling
 
 - Carbon Budget 2 (2026-2030): 37 MtCO2eq.
 - Emissions in 2025 (provisional): 11.6 MtCO2eq.
 - Annual emissions target for 2030: 6 MtCO2eq. (48.3% reduction from 2025)
 
-###### **State of Play/Trends in the Sector**
+###### State of Play/Trends in the Sector
 
 The Environmental Protection Agency's "Provisional Greenhouse Gas Emissions 1990 – 2025" report states that emissions from the Transport sector decreased by 1.5% in 2025, following a decrease of 1.2% in 2024. This was driven by increased use of biofuels and lower emissions from road transport.
 
-###### **Key Targets for 2030**
+###### Key Targets for 2030
 
 In order to achieve a 50% reduction in transport emissions by 2030, the following targets were set in CAP23:
 
@@ -953,16 +951,16 @@ In order to achieve a 50% reduction in transport emissions by 2030, the followin
 - 3. B20 (20% biodiesel equivalent) in diesel and E10 (10% ethanol) in petrol by 2030
 - 4. 20% reduction in total vehicle kms (relative to business-as-usual 2030 projections)
 
-###### **Policy Priorities**
+###### Policy Priorities
 
-*Based on refreshed modelling and analysis, the four policy priorities to advance the*  *achievement of these targets are:*
+*Based on refreshed modelling and analysis, the four policy priorities to advance the achievement of these targets are:*
 
 - 1. Accelerate EV transition
 - 2. Continue to enhance the availability of sustainable travel options
 - 3. Increase the proportion of renewable fuels in the transport sector
 - 4. Embed systemic approach to reducing travel demand across key sectors
 
-###### **Measures and Actions**
+###### Measures and Actions
 
 Based on the "Avoid, Shift, Improve" approach to decarbonising the transport sector, the four key policies, with associated implementation plans, are:
 
@@ -971,7 +969,7 @@ Based on the "Avoid, Shift, Improve" approach to decarbonising the transport sec
 - 3. Renewable Fuels for Transport Policy
 - 4. Moving Together (National Demand Management) Strategy 2026-2030
 
-###### **Expected Outcomes**
+###### Expected Outcomes
 
 Internationally, transport remains one of the most challenging sectors to decarbonise. Ireland is no exception. The EPA's "Ireland's Greenhouse Gas Emissions Projections 2025-2030", published in May 2026, indicates that under the With Additional Measures (WAM) scenario, the sector could achieve a 28%
 
@@ -979,21 +977,21 @@ reduction in emissions by 2030 relative to 2018 levels. The implementation of th
 
 In 2025, the Department commenced the Corrective Action Modelling project (CAMP) to identify potential pathways to further narrow the gap to the 2030 target, while also informing the development of additional measures required to achieve Carbon Budget 3 (2031-2035). Initial results from this work have informed the measures identified in the annex.
 
-##### **6.1** **Emissions** **Stocktake**
+#### 6.1 Emissions Stocktake
 
 Emissions in the Transport sector as of 2025 have decreased by 6.4% from the 2018 baseline figure of 12.4 MtCO2eq. In its latest emissions projections report, the EPA projects a decrease to 2030 of 28% under the With Additional Measures scenario and 16% under the With Existing Measures scenario. These projections have improved since last year in light of updated data regarding EV uptake and hybrid vehicle efficiency.
 
 Transport remains one of the most challenging sectors to decarbonise. While the reductions projected by the EPA fall significantly short of the 50% reduction target set out in CAP23, the implementation of the policies and measures outlined above will support continued progress in reducing greenhouse gas emissions, narrowing the gap to target, and laying a strong foundation for deeper emissions reductions beyond 2030. Furthermore, as noted above, the CAMP project will identify potential pathways to further narrow the gap to the 2030 target, while also informing the development of additional measures required to achieve Carbon Budget 3 (2031-2035).
 
-##### **6.2** **Existing** **&** **Planned** **Policy**
+#### 6.2 Existing & Planned Policy
 
-###### **6.2.1** **Policies** **to** **2030**
+##### 6.2.1 Policies to 2030
 
 The key policies and measures to support the decarbonisation of the transport sector to 2030 are set out below.
 
-##### **National** **Development** **Plan** **Review** **2025** **Sectoral** **Investment** **Plan** **for** **Transport**
+##### National Development Plan Review 2025 Sectoral Investment Plan for Transport
 
-The Government's Transport Sectoral Plan sets out the funding envelope and rationale for the investment programme in transport to 2030, clearly identifying climate mitigation and adaptation measures6 .
+The Government's Transport Sectoral Plan sets out the funding envelope and rationale for the investment programme in transport to 2030, clearly identifying climate mitigation and adaptation measures<sup>6</sup> .
 
 The Plan commits €22.3 billion to a diverse range of transport options, including public transport, active travel, roads, maritime, and aviation, over the next five years. An additional allocation of €2 billion from the Infrastructure, Climate and Nature Fund will support the development of MetroLink, bringing the total NDP Exchequer investment in transport to €24.3 billion between 2026 and 2030. Furthermore, in "Budget 2027" an additional €6 billion was announced in funding for MetroLink development from 2027 to 2030.
 
@@ -1003,7 +1001,7 @@ Examples of investment directly supporting reductions in overall emissions inclu
 - As part of BusConnects and wider bus investment, the electrified Public Service Obligation bus fleet will continue to grow from its current level of approximately 300 buses, the first Core Bus Corridors will be delivered in Dublin, and construction works will commence in Cork and Galway.
 - €1.8 billion to be invested in the delivery of 1,000km of new and upgraded walking and cycling infrastructure by 2030 including projects such the Sustainable Transport Bridge in Waterford, the Glanmire Urban Greenway in Cork City, and the South Circular Road Active Travel Scheme in Limerick City.
 
-6 https://www.gov.ie/en/department-of-transport/publications/national-development-plan-review-2025 sectoral-investment-plan/
+<sup>6</sup> https://www.gov.ie/en/department-of-transport/publications/national-development-plan-review-2025 sectoral-investment-plan/
 
 - Investment in the road network will support the rollout and deployment of both private and publicly accessible EV charging infrastructure, coupled with vehicle purchase incentive grants, improving accessibility and enabling acceleration in the uptake of EVs.
 - Adaptation funding will be provided for the existing road and rail networks through funding mechanisms outlined in the Transport Sectoral Adaptation Plan 2025 - 2030
@@ -1012,17 +1010,17 @@ Further Exchequer funding may become available in the years ahead.
 
 Some of the most impactful projects from an emissions perspective to 2030 are identified in the Actions below.
 
-###### **Zero** **Emission** **Vehicles** **Ireland** **(ZEVI)** **Policy**
+###### Zero Emission Vehicles Ireland (ZEVI) Policy
 
 The EV transition is the single most impactful mitigation action to reduce transport emissions by 2030, representing 60% of the total emissions reduction potential. Through ZEVI, Government will continue to provide EV incentives, increasingly targeted at specific cohorts to ensure a just transition with a clear focus on so-called "car captive" cohorts while also ensuring delivery of the necessary charging and enabling infrastructure at a national and local level.
 
-Various measures and strategies have been put in place to deliver on this ambition under ZEVI - including a new National EV Charging Infrastructure Strategy 2026-2028. This Strategy outlines a planned and phased approach to delivering a comprehensive national charging network to 2030, with detailed actions focused on the period to 2028. Under this strategy, various complementary plans are in place including a Regional and Local EV Charging Network Plan 2024-20307 which is supporting vital neighbourhood and destination charging at local authority level. So-called LDV (light-duty vehicle) schemes are also being rolled out to significantly ramp up fast and ultra fast charging on our motorway, national and regional road network8 .
+Various measures and strategies have been put in place to deliver on this ambition under ZEVI - including a new National EV Charging Infrastructure Strategy 2026-2028. This Strategy outlines a planned and phased approach to delivering a comprehensive national charging network to 2030, with detailed actions focused on the period to 2028. Under this strategy, various complementary plans are in place including a Regional and Local EV Charging Network Plan 2024-2030<sup>7</sup> which is supporting vital neighbourhood and destination charging at local authority level. So-called LDV (light-duty vehicle) schemes are also being rolled out to significantly ramp up fast and ultra fast charging on our motorway, national and regional road network<sup>8</sup> .
 
 Home charging will continue to provide for 80% of private charging needs. The programme for supporting the installation of home charging capacity is continually reviewed to ensure it
 
-7 https://www.zevi.ie/sites/default/files/2024-10/Regional-and-Local-EV-Charging-Network-Plan-Fulldocument-English-version.pdf
+<sup>7</sup> https://www.zevi.ie/sites/default/files/2024-10/Regional-and-Local-EV-Charging-Network-Plan-Fulldocument-English-version.pdf
 
-8 https://www.tii.ie/en/roads-tolling/alt-fuel-projects-unit/ldv-national-road-grant-scheme/).
+<sup>8</sup> https://www.tii.ie/en/roads-tolling/alt-fuel-projects-unit/ldv-national-road-grant-scheme/).
 
 is fit for purpose. For example, a new "cross-pavement charging solutions" working group has been established with the purpose of examining options for a regulated permitting / licensing regime and, in support of this, an accompanying initiative will be rolled out in 2027 to provide supports for safe solutions for many additional EV owners who do not have a driveway.
 
@@ -1030,7 +1028,7 @@ Also critical in this domain from a regulatory perspective are: the Alternative 
 
 A number of the actions across the ZEVI policy domain are identified as Actions, given their potential impact to 2030.
 
-###### **National** **Sustainable** **Mobility** **Policy**
+###### National Sustainable Mobility Policy
 
 Modal shift is critical for emissions reduction but also for ensuring that wider well-being benefits are achieved, particularly health benefits. Through the implementation of the National Sustainable Mobility Policy Action Plan (SMP) (2026-2030), Government will continue to invest significantly in sustainable transport such as public transport infrastructure and services, shared mobility, and active travel. The 2022 SMP Policy has three key themes – safe and green mobility, people focused mobility and better integrated mobility. These remain relevant in 2026 and are reflected in the second SMP Action Plan 2026-2030 which contains 95 actions in support of 40 Programme for Government commitments in relation to sustainable mobility and climate action.
 
@@ -1042,7 +1040,7 @@ schemes nationally. It also identifies the need for a continued focus on public 
 
 Some actions are identified specifically in the actions table below as particularly impactful from an emissions reduction perspective to 2030.
 
-###### **Renewable** **Fuels** **for** **Transport** **Policy**
+###### Renewable Fuels for Transport Policy
 
 Renewable fuels have had a substantial impact on emissions reductions in the transport sector to date. Through further iterations of the Renewable Fuels for Transport Policy (2025- 27), Government will provide for a more ambitious trajectory for blending and widen the scope across the transport sector, in line with the EU targets set in the European Renewable Energy Directive and other EU regulations.
 
@@ -1052,7 +1050,7 @@ This latest iteration of the policy explores potential for further deployment of
 
 The annex of actions identifies the implementation of this policy and further iterations as critical and impactful to 2030.
 
-##### **Moving** **Together** **(National** **Demand** **Management)** **Strategy** **2026-2030**
+##### Moving Together (National Demand Management) Strategy 2026-2030
 
 Addressing growing travel demand and car dependency is critical to emissions reduction but also congestion in urban centres and releasing the full potential of Government investment in public transport. Implementation of the strategy approved by Government in 2026 will support behavioural change initiatives across public, business and community sectors,
 
@@ -1062,15 +1060,15 @@ The Strategy is high level in nature and touches on a vast array of Government p
 
 The strategy includes an implementation plan across all 32 recommendations with ownership and timelines identified. While this is a medium to long term strategy, some of the most impactful measures to 2030 have been identified in the annex of actions.
 
-###### **Road** **Haulage** **Strategy** **2022-2031**
+###### Road Haulage Strategy 2022-2031
 
-The national Road Haulage Strategy 2022-2031 is also critical in demonstrating the ambition for the decarbonisation of the road freight sector. Many of the existing planned actions and measures to decarbonise the road freight sector are captured in other policies. For example, ZEVI is supporting various initiatives to encourage the freight sector to transition to zero emission fuels, both vehicle and charging infrastructure wise. A recent report – the HDV Electrification Pathway9 sets out options for supporting electrification of the haulage sector. Similarly, work is underway to consider other zero emission fuel options including hydrogen – through for example the examination and assessment of a Dublin-Belfast Corridor Green Hydrogen Refuelling Demonstrator Project. The Moving Together Strategy also identifies the importance of freight efficiency and consideration of last mile delivery, logistic hubs and other options. Increased uptake in the use of biofuel under the Renewable Fuels for Transport policy above will further reduce emissions from this sector.
+The national Road Haulage Strategy 2022-2031 is also critical in demonstrating the ambition for the decarbonisation of the road freight sector. Many of the existing planned actions and measures to decarbonise the road freight sector are captured in other policies. For example, ZEVI is supporting various initiatives to encourage the freight sector to transition to zero emission fuels, both vehicle and charging infrastructure wise. A recent report – the HDV Electrification Pathway<sup>9</sup> sets out options for supporting electrification of the haulage sector. Similarly, work is underway to consider other zero emission fuel options including hydrogen – through for example the examination and assessment of a Dublin-Belfast Corridor Green Hydrogen Refuelling Demonstrator Project. The Moving Together Strategy also identifies the importance of freight efficiency and consideration of last mile delivery, logistic hubs and other options. Increased uptake in the use of biofuel under the Renewable Fuels for Transport policy above will further reduce emissions from this sector.
 
 A planned mid-term review of "Ireland's Road Haulage Strategy 2022–2031" will highlight further actions that can be taken that will inform future iterations of CAP of actions that can be taken to accelerate decarbonisation of the overall fleet of freight vehicles.
 
-9 HDV-Electrification-Pathway-Report-Jan2026.pdf
+<sup>9</sup> HDV-Electrification-Pathway-Report-Jan2026.pdf
 
-###### **Adaptation** **in** **Transport** **Policy**
+###### Adaptation in Transport Policy
 
 Aligned to National Climate Change Risk Assessment and National Adaptation Plan, the Transport Sectoral Adaptation Plan (T-SAP II) 2025-2030 contains 40 actions that respond to 49 priority risks identified across all transport modes and climate hazards. The objectives of the T-SAP II are to support capacity building and resilience of transport; enable prioritised adaptation action by transport stakeholders and embedded climate resilience in asset management; and resilience to weather extremes, with longer-term adaptation taken account in future investment and planning.
 
@@ -1080,7 +1078,7 @@ Climate adaptation and resilience are embedded in the broader transport investme
 
 The ongoing protection and renewal of road and rail assets are a key component of the Department's expenditure programme, ensuring that adequate provision is made to protect and maintain existing assets. Within the rail sector ongoing maintenance of the railway asset is delivered through the railway infrastructure manager multi annual contract (IMMAC). Expenditure administered by Transport Infrastructure Ireland (TII) for the motorway and national road network is guided by the published TII climate adaptation strategy and implementation plan. Expenditure administered by Local Authorities for ongoing protection and renewal of the regional and local road network, is supported by published guidance by the Department as well as a dedicated Climate Adaptation and Resilience Grant for Regional and Local Roads.
 
-###### **Aviation** **and** **Maritime** **policies**
+###### Aviation and Maritime policies
 
 While international aviation and maritime emissions are outside the scope of Climate Action Plan targets, both sectors are subject to extensive international and EU climate regulatory frameworks, including measures agreed through the International Civil Aviation Organization (ICAO) and the International Maritime Organization (IMO), as well as EU legislation such as the EU Emissions Trading System, ReFuelEU Aviation and FuelEU Maritime. Policy frameworks, such as Ireland's State Action Plan on the Reduction of CO₂ Emissions from Aviation (2025), will support the decarbonisation of the aviation sector and the increased use of Sustainable Aviation Fuels (SAFs) in line with EU emissions reduction obligations and targets.
 
@@ -1098,13 +1096,13 @@ The Department of Transport has identified 3 Maritime Ports on its TEN-T network
 
 To facilitate this, the Department of Transport established a working group in June 2026, bringing together key stakeholders, which will facilitate the planning and implementation of onshore power infrastructure in Irish ports. The purpose of the Onshore Power Supply Working Group is to provide a collaborative forum between Departments and relevant actors for sharing information and best practice, identification of barriers and discussion of relevant issues and potential solutions in the rollout of onshore power infrastructure in Irish ports. The group intends to produce a strategic roadmap for the development of OPS in Irish ports.
 
-###### **Approach** **to** **Delivery**
+###### Approach to Delivery
 
 Transport policy impacts many stakeholders and relies on many actors in society to work together. Decarbonisation of the sector is very challenging and requires significant behavioural and systems change. For this reason, it is vital that there is a strong focus on stakeholder and cross-sectoral collaboration to deliver all of the policies and plans mentioned here and to ensure public and political understanding and acceptance of the changes required.
 
 This is reflected in the structures in place to oversee the implementation of these policies including the ZEVI Task Force, the Leadership Group for the SMP, the Alternative Fuels for Transport Working Group and the National Steering Group for Moving Together. The four key policies / strategies identified include detailed implementation Plans which are monitored and overseen by the respective groups to ensure a coherent focus on delivery.
 
-##### **6.2.2** **Overview** **of** **Policies** **Beyond** **2030**
+##### 6.2.2 Overview of Policies Beyond 2030
 
 There are various policies and projects which will have a significant impact on emissions reduction beyond 2030. As referenced, the Department is separately conducting modelling analysis under the CAMP which is looking at the next Carbon Budget period (2031-2035) with a view to determining what further measures will be required.
 
@@ -1114,7 +1112,7 @@ The following are some examples of national policies and projects that will impa
 - Shared Mobility expansion and integration with wider public transport system
 - Renewable Transport Fuels Policy with increased focus on advanced biofuels, hydrogen and other synthetic fuels
 - Transport Oriented Development initiatives through planning system
-- Taxation measures embedding polluter pays principle further and ensuring longerterm fiscal sustainability
+- Taxation measures embedding polluter pays principle further and ensuring longer-term fiscal sustainability
 - Freight decarbonisation elements of Road Haulage Strategy 2022–2031
 - Maritime decarbonisation elements of the National Ports policy
 - Aviation Delivery of Sustainable Aviation Fuel (SAF) Policy Roadmap
@@ -1129,9 +1127,9 @@ There are also a suite of EU and international policies that will influence the 
 - ReFuelEU aviation
 - FuelEU Maritime
 
-##### **6.3** **Further** **Actions**
+#### 6.3 Further Actions
 
-**Table 6.3** **–****New Actions to Support Delivery in Sector for the period 2026-2030** **(Actions in bold appear in the Annex)**
+**Table 6.3 –New Actions to Support Delivery in Sector for the period 2026-2030 (Actions in bold appear in the Annex)**
 
 | Action Number | Action | |
 | --- | --- | --- |
@@ -1149,13 +1147,12 @@ There are also a suite of EU and international policies that will influence the 
 |  |  |
 | --- | --- |
 |  | • Extend electrified DART services to Drogheda and Wicklow Town using battery-electric fleet • Conclude Phase 1 of the Cork Area Commuter Rail Programme and commence Phase 2, including the delivery of new stations at Dunkettle and Blackpool/Kilbarry by 2030 • Commence construction on Luas Finglas • Commence construction on MetroLink Increase the proportion of renewable fuels in the transport sector |
-|  |  | | |
 | TR/26/8 | Implement annual increases in the Renewable Transport Fuel Obligation rate to achieve the Climate Action Plan biofuel blending target of E10/B20 by 2030, including implementation of any trajectory adjustments arising from the review of additional certificates, informed by NORA analysis and modelling. |
 | TR/26/9 | Develop and implement further iterations of the Renewable Transport Fuel Policy to increase take-up of renewable fuels. |
 |  | Embed systemic approach to reducing travel demand across key sectors |
 | TR/26/10 | Support behavioural change initiatives across public, business and community sectors. |
-| TR/26/11 | Strengthen implementation of transport-oriented development across the planning system. | |
-| TR/26/12 | Further embed a "polluter pays" principle in taxation policy over medium to long term. | |
+| TR/26/11 | Strengthen implementation of transport-oriented development across the planning system. |
+| TR/26/12 | Further embed a "polluter pays" principle in taxation policy over medium to long term. |
 | TR/26/13 | Work with key stakeholders to explore opportunities and collaborate on freight efficiency proposals. |
 
 ## Built Environment
@@ -1164,11 +1161,11 @@ There are also a suite of EU and international policies that will influence the 
 
 *Pages 67–78*
 
-#### **Chapter** **7** **–** **Built** **Environment**
+#### Chapter 7 – Built Environment
 
-###### **Key Messages**
+###### Key Messages
 
-###### **Sectoral Emissions**
+###### Sectoral Emissions
 
 ###### Residential Buildings:
 
@@ -1182,7 +1179,7 @@ There are also a suite of EU and international policies that will influence the 
 - Emissions in 2025 (provisional): 1.4 MtCO2eq.
 - Annual emissions target for 2030: 1 MtCO2eq. (28.2% reduction from 2025)
 
-###### **State of Play**
+###### State of Play
 
 The Built Environment accounted for 12.5% of Ireland's GHG emissions in 2025 (excluding LULUCF). Emissions in the Residential Buildings sector decreased by 5% to 5.21 MtCO2eq., compared to 2024. Emissions in the Commercial and Public Buildings sector decreased by 3.5% to 1.39 MtCO2eq.
 
@@ -1192,7 +1189,7 @@ CO2eq. emissions per household were at an all-time low since 1990 in 2025, drive
 
 The deployment of district heating at scale is a key Government objective under the Climate Action Plan and a component of meeting the built environment sectoral emissions ceiling.
 
-###### **Key Targets** **for 2030**
+###### Key Targets for 2030
 
 Remain within the sectoral emissions ceilings for 2030 through measures including the following targets:
 
@@ -1203,7 +1200,7 @@ Remain within the sectoral emissions ceilings for 2030 through measures includin
 - Under the recast Renewable Energy Directive (RED III), Ireland is subject to a binding target for renewables in the heating and cooling sector (RES-H). For Ireland, this target equates to achieving a 15.8% share of renewable energy in the heating and cooling sector by 2030.
 - Deliver up to 2.7 terawatt-hours (TWh) per year of heating through district heating networks by 2030.
 
-###### **Policy Priorities**
+###### Policy Priorities
 
 - Continue to implement the National Residential Retrofit Plan.
 - Address energy poverty through the National Energy Affordability Plan, which includes a focus on residential energy efficiency and renewable energy supports.
@@ -1212,18 +1209,18 @@ Remain within the sectoral emissions ceilings for 2030 through measures includin
 - Continue to leverage the Heat and Built Environment Taskforce to accelerate and drive delivery on retrofitting, renewable heat, district heat and decarbonisation of Ireland's building stock.
 - Finalise and implement the Circularity for the Construction Sector roadmap with a priority focus on strengthening demand for secondary materials.
 
-###### **Measures and Actions**
+###### Measures and Actions
 
 - Implement the new measures introduced under the National Residential Retrofit Plan 2026
 - Continue to implement the 2026 Residential Retrofit Working Group actions under the Heat in the Built Environment Taskforce.
 - Implement the Energy Efficiency and Renewable Energy Supports actions as developed by the National Energy Affordability Taskforce.
 - Support the establishment of the district heating market through the publication of the Heat (Networks and Miscellaneous Provisions) Bill and the launch of a district heating pre-construction fund and a project grant scheme.
 
-###### **Adaptation**
+###### Adaptation
 
 The Built and Archaeological Heritage sector is identified as a key sector in the National Adaptation Framework (2024). Actions implemented through the Built and Archaeological Heritage Sectoral Adaptation Plan (B&AH SAP) include the continuation of the conservation grant schemes provided by the Department of Housing, Local Government and Heritage (Community Monuments Fund, Historic Structures Fund and Built Heritage Investment Scheme). These schemes are continuing to build resilience in our heritage assets and in many cases improve their energy performance. The Department's Conservation Advice Scheme continues to assist owners of traditional buildings who are availing of, or considering, the Vacant Property Refurbishment Grant by providing grants for expert advice.
 
-##### **7.1** **Emissions** **Stocktake**
+#### 7.1 Emissions Stocktake
 
 Emissions in the Residential Buildings sector have decreased by 23.6% since 2018. Provisionally, emissions in this sector remained below the sectoral ceiling, using 97.4% of the 29 MtCO2eq. limit over the five-year period to 2025.
 
@@ -1233,9 +1230,9 @@ Total emissions from residential buildings are projected to decrease by 13.1% ov
 
 Total emissions from commercial and public buildings are projected to increase by 6.8% over the period 2018-2030 to 1.6 Mt CO2eq in 2030 under the With Existing Measures scenario. Under the With Additional Measures scenario, emissions are projected to increase by 2.7% over the period 2018 to 2030. The sector has an emissions reduction target of 45% by 2030 compared to 2018.
 
-##### **7.2** **Existing** **&** **Planned** **Policy**
+#### 7.2 Existing & Planned Policy
 
-###### **National** **Residential** **Retrofit** **Plan**
+##### National Residential Retrofit Plan
 
 Under the Programme for Government, Ireland is committed to providing warmer, more comfortable and energy-efficient homes while reducing energy bills, cutting emissions and lowering reliance on fossil fuels. The National Residential Retrofit Plan (NRRP 2026), supports this commitment by helping homeowners and communities upgrade their homes with insulation, heat pumps, solar energy and deep retrofits.
 
@@ -1247,27 +1244,27 @@ A further package of enhanced renewable energy and retrofit grants designed to h
 
 The package, developed through the work of the National Energy Affordability Taskforce, includes a range of improvements to the schemes administered by the Sustainable Energy Authority of Ireland (SEAI) that will make it easier and more affordable for households and businesses to improve energy efficiency, install renewable energy technologies and switch to cleaner heating systems.
 
-##### **Social** **Housing** **Retrofit**
+##### Social Housing Retrofit
 
 The Social Housing Retrofit Programme continues to support local authorities in improving the energy performance of social homes through a range of measures, including insulation upgrades, window and door replacement, heat pump installation and associated works. Retrofitted properties are required to achieve an energy performance of 125 kWh/m²/yr, equivalent to the previous post works Building Energy Rating (BER) of B2, while also contributing to national heat pump deployment targets. Since its enhancement in 2021, the
 
 programme has delivered significant energy efficiency improvements across the social housing stock, with over 11,000 local authority-owned homes upgraded. Building on this progress, funding of €140 million has been provided for 2026 to support the retrofit of approximately 3,500 additional homes, contributing to the overall target of retrofitting 36,500 local authority-owned homes by 2030.
 
-#### **Tackling** **Energy** **Poverty:** **Energy** **Affordability** **Action** **Plan** **(developed** **by** **the** **National** **Energy** **Affordability** **Taskforce)**
+#### Tackling Energy Poverty: Energy Affordability Action Plan (developed by the National Energy Affordability Taskforce)
 
 Notwithstanding the substantial resources provided by Government and the significant progress made in retrofitting homes in the residential sector, the National Energy Affordability Taskforce examined how to further support increased uptake of home energy efficiency upgrades, in particular for lower-income households at risk of energy poverty, with a focus on measures that will improve affordability for these households. Although the actions and measures under the Energy Affordability Action Plan focus on reducing the impact of energy costs, they will also make a positive impact in terms of reducing GHG emissions.
 
 A range of these actions are included in this update to the Climate Action Plan.
 
-##### **Ongoing** **Funding** **for** **the** **Vacant** **Property** **Refurbishment** **Grant**
+##### Ongoing Funding for the Vacant Property Refurbishment Grant
 
 The Department of Housing, Heritage and Local Government provides ongoing funding via the Croí Cónaithe Towns Fund for the Vacant Property Refurbishment Grant, which supports individual property owners to bring vacant and derelict properties, including vacant spaces above shops, into use as homes, with both schemes being monitored to assess their impact. Grant supported properties can be used as a Principal Private Residence by the owner or made available for long-term rent. Applicants are made aware of their responsibilities to comply with all statutory / legal requirements and regulations in relation to carrying out works to their buildings. Rental properties must comply with rental standards. The Department aims to have 20,000 vacant and derelict buildings and space brought into residential use by 2030 through the Vacant Property Refurbishment Grant and the newly introduced Vacant Above the Shop Grant.
 
-###### **Ongoing** **Funding** **for** **the** **Repair** **and** **Lease** **Scheme**
+##### Ongoing Funding for the Repair and Lease Scheme
 
 The Department of Housing, Heritage and Local Government provides ongoing funding for the Repair and Lease Scheme, which supports private property owners to bring vacant properties up to rental standard, subject to making the property available to local authorities or approved housing bodies for social housing for a period. This is a demand-led scheme.
 
-###### **District** **Heating**
+##### District Heating
 
 The rollout of district heating is an important Government objective, as outlined in previous national Climate Action Plans.
 
@@ -1275,7 +1272,7 @@ The District Heating Steering Group Report, approved by Government in 2023, cont
 
 The State is currently supporting efficient district heating projects through the Climate Action Fund (CAF) and is planning further support through funding allocations under the Infrastructure, Climate and Nature Fund (ICNF). This initiative plays a crucial role in achieving the emissions ceiling for the built environment sector. In tandem, DCEE is working on the Heat (Networks and Miscellaneous Provisions) Bill to introduce a regulatory framework for district heating. The legislation will mandate that public sector buildings connect to available district heating networks (where technically and economically feasible). The Bill will also introduce consumer protections for both existing and future district heating and communal heating customers. Under the Bill, the Commission for Regulation of Utilities (CRU) will be empowered to regulate the sector, ensuring that providers consider the needs of vulnerable customers and operate effective customer complaints procedures. The CRU will also be granted a range of sanctions to pursue heat undertakings that fail to comply with the conditions of their licence.
 
-###### **Renewable** **Heat** **Obligation** **(RHO)**
+##### Renewable Heat Obligation (RHO)
 
 To further support the decarbonisation of the heat sector, Government has agreed to the introduction of the Renewable Heat Obligation (RHO). Priority drafting of the Renewable Heat Obligation Bill is now at an advanced stage and nearing completion. The RHO will obligate suppliers of fuel for heating purposes to ensure that a proportion of what they supply
 
@@ -1283,7 +1280,7 @@ comes from a renewable source. The obligation will be placed on gaseous, liquid 
 
 The purpose of the RHO is to increase Ireland's renewable share in heating and cooling (RES-H). An additional objective is to support the delivery of Government's commitment for 5.7 TWh of indigenous biomethane to be produced in Ireland per annum by 2030.
 
-###### **National** **Biomethane** **Strategy**
+##### National Biomethane Strategy
 
 To assist in the achievement of Ireland's national and EU climate and energy targets, Government has committed to support the ambitious delivery of 5.7 TWh of indigenously produced biomethane per annum by 2030. In response, the Department of Climate, Energy and the Environment (DCEE) in partnership with the Department of Agriculture, Food and the Marine, published the National Biomethane Strategy in May 2024.
 
@@ -1293,7 +1290,7 @@ Delivery of the Government's indigenous biomethane production target and its use
 
 Funding of up to €200 million for a second round of capital grants has been secured through the updated National Development Plan. This funding will aid the development of anaerobic digestion plants via a grant scheme.
 
-###### **Heat** **and** **Built** **Environment** **Taskforce**
+##### Heat and Built Environment Taskforce
 
 The Heat and Built Environment Taskforce (HBET) was established in 2023 to accelerate and drive delivery on retrofitting, renewable heat, district heat and decarbonisation of Ireland's building stock.
 
@@ -1301,13 +1298,13 @@ The Taskforce comprises 12 Government Departments and State Agencies and meets r
 
 Under the HBET, a Residential Retrofit Working Group has been established involving relevant stakeholders. This Working Group prioritises the implementation of the National Retrofit Plan to ensure that CAP targets are met.
 
-###### **HBET** **and** **Biomethane**
+##### HBET and Biomethane
 
 The Biomethane Implementation Group has been established to oversee implementation of the National Biomethane Strategy and delivery of the 25 key strategic actions to ensure the necessary infrastructure and supports are in place to underpin development of an indigenous biomethane industry of scale.
 
 Chaired by DCEE, with close support from the Department of Agriculture, Food and the Marine, the Group reports directly to the Heat and Built Environment Taskforce on ongoing progress and comprises a number of focused sub-groups, namely Industry, Sustainability, Infrastructure and Economic Issues. Membership of the Group includes key Government Departments and Agencies, and industry representatives.
 
-#### **7.3** **Overview** **of** **Policies** **Beyond** **2030** **District** **Heating**
+#### 7.3 Overview of Policies Beyond 2030 District Heating
 
 As per the recommendation of the District Heating Steering Group Report, DCEE and the SEAI are working with the European Investment Bank's advisory arm to undertake a comprehensive advisory project, drawing on best practice across Europe, to help define the optimal approach for the large-scale development of district heating in Ireland beyond 2030. This will build on current measures of initial project development and introduction of legislation for the sector.
 
@@ -1317,89 +1314,42 @@ support policy and regulations, offering standardised data for developers and fa
 
 The recast EU Energy Efficiency Directive (EED) requires municipalities with over 45,000 inhabitants to create local heating and cooling plans. Article 26 of the EED requires that data centres with a total rated energy input exceeding 1 MW utilise the waste heat or other waste heat recovery applications unless they can show that it is not technically or economically feasible after conducting a cost-benefit analysis.
 
-##### **7.4** **Further** **Actions**
+#### 7.4 Further Actions
 
-**Table 7.4** **–****New Actions to Support Delivery in Sector for the period 2026-2030** **(Actions in bold appear in the Annex)**
+**Table 7.4 –New Actions to Support Delivery in Sector for the period 2026-2030 (Actions in bold appear in the Annex)**
 
 | Action Number | Action |
 | --- | --- |
-| BE/26/1 | Deliver fully funded solar PV and battery systems under the | |
-|  | Warmer Homes Scheme. |
-| BE/26/2 | Introduce grants for solar PV and battery systems for |
-|  | households in receipt of certain Department of Social |
-|  | Protection (DSP) payments. |
-| BE/26/3 | Introduce a pilot scheme to provide grants for solar PV and |
-|  | battery systems for homes participating in the existing |
-|  | Dublin Rental Accommodation Scheme (RAS) pilot. |
-|  |  |
-| BE/26/4 | Introduce enhanced grants for attic insulation for homes in |
-|  | Housing Assistance Payment (HAP)/Rental Accommodation |
-|  | Scheme (RAS) tenancies. |
-| BE/26/5 | Introduce enhanced grants for cavity wall insulation for |
-|  | homes in HAP/RAS tenancies. |
-| BE/26/6 | Continue the Warmer Homes Scheme Energy Efficiency |
-|  | Obligation Pilot. |
+| BE/26/1 | Deliver fully funded solar PV and battery systems under the Warmer Homes Scheme. |
+| BE/26/2 | Introduce grants for solar PV and battery systems for households in receipt of certain Department of Social Protection (DSP) payments. |
+| BE/26/3 | Introduce a pilot scheme to provide grants for solar PV and battery systems for homes participating in the existing Dublin Rental Accommodation Scheme (RAS) pilot. |
+| BE/26/4 | Introduce enhanced grants for attic insulation for homes in Housing Assistance Payment (HAP)/Rental Accommodation Scheme (RAS) tenancies. |
+| BE/26/5 | Introduce enhanced grants for cavity wall insulation for homes in HAP/RAS tenancies. |
+| BE/26/6 | Continue the Warmer Homes Scheme Energy Efficiency Obligation Pilot. |
 | BE/26/7 | Introduce a grant for home battery energy storage systems. |
 | BE/26/8 | Undertake a review of the Warmer Homes Scheme. |
 
 | BE/26/9 | Update the relevant standards and legislation to enable |
 | --- | --- |
 |  | plug-in solar to be safely deployed in Irish homes. |
-| BE/26/10 | Consider options to accelerate the safe deployment of plug | |
-|  | in batteries in Irish homes. |
-| BE/26/11 | Incentivise energy audits and take up of the associated | |
-|  | most impactful and cost-effective recommendations. |
-| BE/26/13 | Enact legislation and develop regulatory policy and market |
-|  | design of an energy sharing solution in the electricity retail |
-|  | market. |
-| BE/26/14 | Extend eligibility for solar PV and solar thermal to more |
-|  | homes. |
-| BE/26/15 | Progress implementation and governance of the DCEE |
-|  | Public Sector Pathfinder Programme 2026-2030. |
-| BE/26/16 | Public Sector Climate Action Mandate to be implemented by |
-|  | all relevant public sector bodies. All relevant public sector |
-|  | bodies should continue to update their Roadmap to |
-|  | implement the CAP Mandate and subsequent mandates. |
-| BE/26/17 | Publish a long-term strategy beyond 2030 to support the |
-|  | rollout for large-scale development of district heating in |
-|  | Ireland. |
-| BE/26/18 | Introduce a designated pilot fund to support project |
-|  | sponsors seeking to construct district heating |
-|  | infrastructure. |
-| BE/26/19 | Establish and implement a fund to support the early phase |
-|  | development (pre-construction) of pilot efficient district |
-|  | heating projects in Ireland. |
-| BE/26/20 | Enact the Heat (Networks and Miscellaneous Provisions) |
-|  | Bill in 2027 so investment in highly efficient and low-carbon |
-|  | district heating technologies is enabled in Ireland. |
-| BE/26/21 | Bring back into use 20,000 vacant and derelict properties |
-|  | for use as homes. |
-|  |  |
-
-|  |  |
-| --- | --- |
-| BE/26/22 | Continue to expand output under the Social Housing |
-|  | National Retrofitting Programme with retrofitted properties |
-|  | required to reach 125 kWh/m2/year and incorporating heat |
-|  | pump deployment targets. |
-| BE/26/23 | Develop a support document to aid local authorities when |
-|  | assessing AD planning applications. |
-| BE/26/24 | Launch the 1st round of calls for capital grant support for |
-|  | the development of anaerobic digestion plants for |
-|  | biomethane production. |
-| BE/26/25 | Finalise drafting of the Renewable Heat Obligation Bill and |
-|  | publish for enactment. |
-| BE/26/26 | Introduce a boiler scrappage scheme for fossil fuel heating |
-|  | systems (in houses built pre-2021) to further promote the |
-|  | adoption of heat pump and other renewable heating |
-|  | systems. |
-| BE/26/27 | Implement new measures introduced under the National |
-|  | Residential Retrofit Plan 2026. |
-| BE/26/28 | Ensure implementation and monitoring of the Construction |
-|  | Sector Roadmap, to be published as an action arising from |
-|  | the second Whole of Government Circular Economy |
-|  | Strategy 2026-2028. |
-|  |  |
+| BE/26/10 | Consider options to accelerate the safe deployment of plug in batteries in Irish homes. |
+| BE/26/11 | Incentivise energy audits and take up of the associated most impactful and cost-effective recommendations. |
+| BE/26/13 | Enact legislation and develop regulatory policy and market design of an energy sharing solution in the electricity retail market. |
+| BE/26/14 | Extend eligibility for solar PV and solar thermal to more homes. |
+| BE/26/15 | Progress implementation and governance of the DCEE Public Sector Pathfinder Programme 2026-2030. |
+| BE/26/16 | Public Sector Climate Action Mandate to be implemented by all relevant public sector bodies. All relevant public sector bodies should continue to update their Roadmap to implement the CAP Mandate and subsequent mandates. |
+| BE/26/17 | Publish a long-term strategy beyond 2030 to support the rollout for large-scale development of district heating in Ireland. |
+| BE/26/18 | Introduce a designated pilot fund to support project sponsors seeking to construct district heating infrastructure. |
+| BE/26/19 | Establish and implement a fund to support the early phase development (pre-construction) of pilot efficient district heating projects in Ireland. |
+| BE/26/20 | Enact the Heat (Networks and Miscellaneous Provisions) Bill in 2027 so investment in highly efficient and low-carbon district heating technologies is enabled in Ireland. |
+| BE/26/21 | Bring back into use 20,000 vacant and derelict properties for use as homes. |
+| BE/26/22 | Continue to expand output under the Social Housing National Retrofitting Programme with retrofitted properties required to reach 125 kWh/m2/year and incorporating heat pump deployment targets. |
+| BE/26/23 | Develop a support document to aid local authorities when assessing AD planning applications. |
+| BE/26/24 | Launch the 1st round of calls for capital grant support for the development of anaerobic digestion plants for biomethane production. |
+| BE/26/25 | Finalise drafting of the Renewable Heat Obligation Bill and publish for enactment. |
+| BE/26/26 | Introduce a boiler scrappage scheme for fossil fuel heating systems (in houses built pre-2021) to further promote the adoption of heat pump and other renewable heating systems. |
+| BE/26/27 | Implement new measures introduced under the National Residential Retrofit Plan 2026. |
+| BE/26/28 | Ensure implementation and monitoring of the Construction Sector Roadmap, to be published as an action arising from the second Whole of Government Circular Economy Strategy 2026-2028. |
 
 ## Industry
 
@@ -1407,23 +1357,23 @@ The recast EU Energy Efficiency Directive (EED) requires municipalities with ove
 
 *Pages 79–84*
 
-#### **Chapter 8 – Industry**
+#### Chapter 8 – Industry
 
-###### **Key Messages**
+###### Key Messages
 
-###### **Sectoral Emission Ceiling**
+###### Sectoral Emission Ceiling
 
 - Carbon Budget 2 (2026-2030): 24 MtCO2eq.
 - Emissions in 2025 (provisional): 6 MtCO2eq.
 - Annual emissions target for 2030: 4 MtCO2eq. (33.3% reduction from 2025)
 
-###### **State of Play/Trends in the Sector**
+###### State of Play/Trends in the Sector
 
 To date the drive to electrification, renewable fuels, and greater energy efficiency has reduced Ireland's industrial emissions by 15.9% on 2018 levels. Emissions in the industry sector in 2025 provisionally stand at 6 MtCO2eq., accounting for 10.87% of total emissions.
 
 A key feature of Ireland's industrial emissions is that they are now decoupled from economic growth. Since industrial emissions peaked in 2021 Ireland's population and economy have grown significantly but industrial emissions have consistently declined.
 
-###### **Key Targets for 2030**
+###### Key Targets for 2030
 
 - Increase share of carbon neutral heating in industry to 70–75%
 - Decrease by at least 30% embodied carbon for construction materials produced and used in Ireland
@@ -1435,7 +1385,7 @@ A key feature of Ireland's industrial emissions is that they are now decoupled f
 - 2. Further decarbonise our construction materials sector
 - 3. Continue to embed decarbonisation as a driver of competitiveness
 
-###### **Measures and Actions**
+###### Measures and Actions
 
 - Increase the pace of decarbonisation of industrial heat by implementing all measures in the Roadmap for Decarbonisation of Industrial Heat, including through securing a pipeline of impactful investments and by overcoming structural barriers.
 - Work with system operators in the electricity sector to ensure it supports electrification of industrial heat whilst investing in the grid.
@@ -1444,21 +1394,21 @@ A key feature of Ireland's industrial emissions is that they are now decoupled f
 - Ensure future industrial growth embeds decarbonisation in the manufacturing sector.
 - Readiness to embrace future technologies that may be needed for net zero including Carbon Capture Utilisation and Storage (CCUS) and Hydrogen.
 
-###### **Adaptation**
+###### Adaptation
 
 The Department of Enterprise, Tourism and Employment (DETE) is establishing a Sustainability Stream to enhance coordination, collaboration and oversight of climate adaptation activities across the tourism sector. The Stream will support the implementation of the Tourism Sectoral Adaptation Plan (TSAP) and contribute to the objectives set out in A New Era for Irish Tourism, ensuring that the sector is equipped to respond to the risks and opportunities arising from climate change.
 
 In addition, the Department is considering how best to incentivise the wider enterprise sector to invest in climate adaptation measures, including by reviewing existing supports and integrating additional guidance into the climate toolkit 4 business. We will also consider the potential impacts of transboundary risks and identify vulnerable sectors through talking to stakeholders and following the progress of research the EPA has commissioned in this regard.
 
-##### **8.1** **Emissions** **Stocktake**
+#### 8.1 Emissions Stocktake
 
 Industry emissions have decreased by 15.9% from the baseline figure of 7.1 MtCO2eq. in 2018 to 6 MtCO2eq. in 2025. While the sector has an indicative 2030 reduction target of 35%, EPA projections currently estimate emissions reductions of 10.1% under the WEM scenario and 11.8% under the WAM scenario by 2030.
 
 Continued monitoring of sectoral performance and periodic updating of assumptions will be important to ensure projections reflect the latest evidence and progress in industrial decarbonisation.
 
-Ireland's Roadmap for the Decarbonisation of Industrial Heat sets out the policy direction for manufacturers and industrial operators to accelerate decarbonisation up to the end of the decade. Current funding to support implementation of the Roadmap includes the €300 million Environmental Aid Fund and €141 million through agency supports for energy efficiency, renewable energy and related industrial decarbonisation measures. Including some projects which began prior to the introduction of the €300m Fund, these have an expected emissions savings of 132,167 tonnes of CO2 equivalent.
+Ireland's Roadmap for the Decarbonisation of Industrial Heat sets out the policy direction for manufacturers and industrial operators to accelerate decarbonisation up to the end of the decade. Current funding to support implementation of the Roadmap includes the €300 million Environmental Aid Fund and €141 million through agency supports for energy efficiency, renewable energy and related industrial decarbonisation measures. Including some projects which began prior to the introduction of the €300m Fund, these have an expected emissions savings of 132,167 tonnes of CO<sup>2</sup> equivalent.
 
-Many of these investment commitments will be completed in the latter half of the decade, which means that the removal of more than 346,377 tonnes of CO2 equivalent from industry
+Many of these investment commitments will be completed in the latter half of the decade, which means that the removal of more than 346,377 tonnes of CO<sup>2</sup> equivalent from industry
 
 is not yet captured in the EPA's projections and progress reports on the reduction of industrial emissions.
 
@@ -1466,7 +1416,7 @@ Based on 2025 ETS data, cement sector emissions reduced by 24.3% (-0.71 Mt CO2eq
 
 There is a clear appetite from industry to become more competitive and achieve greater energy security by switching to renewable fuels. However, several structural barriers to decarbonisation remain, including: the higher cost of electricity, which makes electrification expensive compared to using natural gas (the Spark Gap), delivery of electricity grid infrastructure, grid connection times and costs as well as the development of a biomethane sector and roll-out of district heating projects.
 
-##### **8.2** **Existing** **&** **Planned** **Policy**
+#### 8.2 Existing & Planned Policy
 
 - Roadmap for the Decarbonisation of Industrial Heat sets out the policy direction for manufacturers and industrial operators to accelerate decarbonisation up to the end of the decade.
 - Large Energy users Action Plan (LEAP) supports alignment of strategic energyintensive industry with decarbonisation and renewables deployment.
@@ -1476,39 +1426,24 @@ There is a clear appetite from industry to become more competitive and achieve g
 
 • Carbon Capture Utilisation and Storage (CCUS) – A CCUS Vision statement planned for publication in early 2027 by DCEE and DETE will provide a strategic vision for advancing industrial decarbonisation in Ireland and will outline the government's approach on the application of CCUS for 'hard to abate' sectors.
 
-##### **8.3** **Further** **Actions**
+#### 8.3 Further Actions
 
-**Table 8.3** **–****New Actions to Support Delivery in Sector for the period 2026-2030** **(Actions in bold appear in the Annex)**
+**Table 8.3 –New Actions to Support Delivery in Sector for the period 2026-2030 (Actions in bold appear in the Annex)**
 
 | Action Number | Action |
 | --- | --- |
-|  |  |
-| IN/26/ 1 | Secure a sustainable investment framework to support |
-|  | industrial decarbonisation through 2030 and beyond. |
+| IN/26/1 | Secure a sustainable investment framework to support industrial decarbonisation through 2030 and beyond. |
 | IN/26/2 | Implement the Large Energy Users Action Plan (LEAP). |
-| IN/26/3 | Deliver an e-Heat Flexible Grid Connection Pilot for |
-|  | Industrial heat customers. |
-| IN/26/4 | Accelerate the move towards a flexible integrated |
-|  | electricity and heat system in Ireland in line with SEAI's |
-|  | Flexible Electric Heating Technologies Report. |
-| IN/26/5 | Implement energy affordability action plan actions as |
-|  | they relate to business to narrow the spark gap. |
+| IN/26/3 | Deliver an e-Heat Flexible Grid Connection Pilot for Industrial heat customers. |
+| IN/26/4 | Accelerate the move towards a flexible integrated electricity and heat system in Ireland in line with SEAI's Flexible Electric Heating Technologies Report. |
+| IN/26/5 | Implement energy affordability action plan actions as they relate to business to narrow the spark gap. |
 | IN/26/6 | Incentivise improved energy efficiency in industry. |
-| IN/26/7 | Work across Government to ensure that policies under |
-|  | development can further incentivise industrial |
-|  | decarbonisation. |
-| IN/26/8 | Introduce Carbon Capture, Utilisation and Storage |
-|  | (CCUS) frameworks to progress its development in |
-|  | hard-to-abate sectors. |
-| IN/26/9 | Review and if necessary, update the procurement |
-|  | guidance for public bodies on 'Reducing embodied |
+| IN/26/7 | Work across Government to ensure that policies under development can further incentivise industrial decarbonisation. |
+| IN/26/8 | Introduce Carbon Capture, Utilisation and Storage (CCUS) frameworks to progress its development in hard-to-abate sectors. |
+| IN/26/9 | Review and if necessary, update the procurement guidance for public bodies on 'Reducing embodied |
 |  | carbon in construction' |
-| IN/26/10 | Enable a pathway for the approval of low carbon |
-|  | concretes and binders within our national standards. |
-| IN/26/11 | Promote the role of the Single Point of Contact (SPC) |
-|  | under NZIA to facilitate the permit-granting process for |
-|  | Net-Zero Technology Manufacturing Projects (to include |
-|  | Energy Intensive Industry Decarbonisation Projects) |
+| IN/26/10 | Enable a pathway for the approval of low carbon concretes and binders within our national standards. |
+| IN/26/11 | Promote the role of the Single Point of Contact (SPC) under NZIA to facilitate the permit-granting process for Net-Zero Technology Manufacturing Projects (to include Energy Intensive Industry Decarbonisation Projects) |
 
 |  | and Net-Zero Strategic Projects. These projects can benefit from the co-ordinating role of the SPC and faster permitting times based on size and type of project. |
 | --- | --- |
@@ -1523,17 +1458,17 @@ There is a clear appetite from industry to become more competitive and achieve g
 
 *Pages 85–94*
 
-#### **Chapter** **9** **–** **Agriculture** **and** **the** **Marine**
+#### Chapter 9 – Agriculture and the Marine
 
-###### **Key Messages**
+###### Key Messages
 
-###### **Sectoral Emission Ceiling**
+###### Sectoral Emission Ceiling
 
-- *Carbon Budget 2 (2026**-2030): 96 MtCO2eq.*
+- *Carbon Budget 2 (2026-2030): 96 MtCO2eq.*
 - *Emissions in 2025 (provisional): 20.4 MtCO2eq.*
 - *Annual emissions target for 2030: 17.25 MtCO2eq. (15.4% reduction from 2025)*
 
-###### **State of Play**
+###### State of Play
 
 Agriculture accounted for 38.7% of Ireland's GHG emissions in 2025 (excluding LULUCF). In 2025, emissions in the agriculture sector decreased by 0.2% to 20.4 MtCO2eq, this reduction builds on a 1.3% reduction in 2024 and a 4.8% reduction in 2023.
 
@@ -1541,7 +1476,7 @@ While the total poultry population increased by 6.3%, livestock numbers in gener
 
 2025 followed 2024 with a second annual decrease in dairy cow numbers (after 13 consecutive years of increases up to 2023). There was a notable increase in milk output per cow of 5.6% in 2025 and an overall increase in milk production of 4.8%, despite the 0.9% decrease in dairy cow population.
 
-###### **Key Targets for 2030**
+###### Key Targets for 2030
 
 | Theme | 2030 KPI | 2030 abatement MtCO2 eq. |
 | --- | --- | --- |
@@ -1554,7 +1489,6 @@ While the total poultry population increased by 6.3%, livestock numbers in gener
 |  | 2030 |  |
 | Reduce age at first calving of suckler |  | 0.1 |
 | beef cows |  |  |
-|  |  |  |
 | Improved animal breeding by focusing |  | 0.3–0.5 |
 | on low methane traits |  |  |
 | Low emission animal feeding |  | 0.6 |
@@ -1562,7 +1496,6 @@ While the total poultry population increased by 6.3%, livestock numbers in gener
 | extended grazing and acidification, |  |  |
 | amendments, aeration of manures and |  |  |
 | slurries |  |  |
-|  |  |  |
 | Addition of a slow-release pasture |  | 0.6 |
 | based feed additive/ methane inhibitor |  |  |
 | Mobilise recommendations of the Food |  | 1.5 |
@@ -1573,23 +1506,23 @@ While the total poultry population increased by 6.3%, livestock numbers in gener
 | Organic farming (75k ha to 450k ha) |  | 0.3 |
 | Total Estimated Abatement Potential |  | 5.56–6.05 |
 
-The targets in the table above set out the pathway to achieve our climate targets within the agricultural sector. Emission reduction in the agriculture sector is particularly challenging as it is a biological system; as long as we produce food, fuel or fibre there will be residual emissions. Actions to reduce emissions from agriculture do have significant positive cobenefits such as the development of our domestic bioeconomy, enhancing ecosystem services such as water and air quality, biodiversity, and providing nature-based solutions for climate change adaptation.
+The targets in the table above set out the pathway to achieve our climate targets within the agricultural sector. Emission reduction in the agriculture sector is particularly challenging as it is a biological system; as long as we produce food, fuel or fibre there will be residual emissions. Actions to reduce emissions from agriculture do have significant positive co-benefits such as the development of our domestic bioeconomy, enhancing ecosystem services such as water and air quality, biodiversity, and providing nature-based solutions for climate change adaptation.
 
 Similar to other sectors, agriculture will need to go further in progressing measures that will allow it to meet the sectoral emissions ceiling and stay within carbon budgets.
 
-###### **Policy Priorities**
+###### Policy Priorities
 
 • Actively driving the uptake of climate mitigation technologies on Irish farms and supporting farm diversification measures. Emission reductions in agriculture are reliant on the combined effect of multiple measures with the uptake of technologies such as low emission animal feeds and fertilisers being an integral part of the agricultural sector's mitigation pathway. Continued support for on farm diversification options, such as Tillage, Biomethane, Forestry and Organic farming, will play a significant role towards meeting the sectoral ceiling.
 
-###### **Adaptation**
+###### Adaptation
 
 Implementation of the Department of Agriculture Food and Marine's Sectoral Adaptation Plan (SAP) 2025–2030 has progressed from the development phase to active implementation across Agriculture, Forestry and Seafood. Work is now focused on advancing the plan's actions, embedding climate adaptation across relevant departmental policies, strategies, schemes and programmes, and progressing specific adaptation initiatives to strengthen the resilience of the sectors.
 
-Implementation is being supported by ongoing engagement with action owners and a range of stakeholders, including through meetings and exchanges spanning individual sectors, crosssectoral policy areas and transboundary issues. This engagement is important in supporting a coordinated approach to climate adaptation, recognising that climate risks and their impacts extend beyond individual sectors and administrative boundaries.
+Implementation is being supported by ongoing engagement with action owners and a range of stakeholders, including through meetings and exchanges spanning individual sectors, cross-sectoral policy areas and transboundary issues. This engagement is important in supporting a coordinated approach to climate adaptation, recognising that climate risks and their impacts extend beyond individual sectors and administrative boundaries.
 
 Work is also underway to consolidate information on progress achieved during 2025 and 2026. Updates are being sought from SAP action owners, with internal digital dashboards being used to support the tracking of implementation. This work will provide a stronger evidence base on progress to date, support the identification of areas requiring further consideration, and inform ongoing oversight and reporting on delivery of the Plan.
 
-##### **9.1** **Emissions** **Stocktake**
+#### 9.1 Emissions Stocktake
 
 Emissions in the agriculture sector have decreased by 4.7% since 2018. Provisionally, emissions in the agriculture sector remained below the sectoral ceiling, using 99.3% of the
 
@@ -1599,25 +1532,25 @@ Reducing emissions in agriculture is not a uniquely Irish challenge – througho
 
 Total emissions from agriculture are projected to decrease by 4% over the period 2018-2030 to 20.5 Mt CO2eq in 2030 under the EPA's *With Existing Measures* scenario. Under the EPA's *With Additional Measures* scenario emissions are projected to decrease to approximately 17.3 Mt CO2eq by 2030 which is a 19% reduction over the period 2018 to 2030. The sector has an emissions reduction target of 25% by 2030 compared to 2018.
 
-##### **9.2** **Existing** **&** **Planned** **Policy**
+#### 9.2 Existing & Planned Policy
 
 The agriculture sector is undergoing a significant transformation to deliver on climate targets which will continue to impact the way our farmers produce food. Guided by the Food Vision 2030 Strategy, Irish farmers and food producers will further prioritise delivery of environmental, social and economic sustainability. The sector is doing this through actions in the following areas: reducing nitrous oxide emissions; reducing methane emissions; increasing carbon capture; providing diversification options for livestock farmers; investing in research to develop mitigation technologies; and enhancing climate adaptation and resilience.
 
-#### **Challenges**
+#### Challenges
 
 Reducing agricultural emissions requires the widespread adoption of multiple complementary measures rather than reliance on any single technology. While many mitigation actions are technically proven and some are already in use, their effectiveness depends on consistent uptake across Irish farms. Challenges remain, several measures that offer emissions reduction potential face practical barriers. Feed additives, for example, while promising in controlled settings, are currently affected by consumer confidence within food markets. Changes in fertiliser use, including the shift toward Inhibited Urea are influenced by cost and challenging supply conditions, which have become more uncertain due to recent geopolitical events.
 
 However, action is ongoing across many areas of agriculture as listed below to address these multiple challenges to delivery in the agricultural sector.
 
-###### **Inputs** **and** **Additives**
+##### Inputs and Additives
 
 Actions in this area focus on lowering chemical nitrogen use and increasing the uptake of low-emission fertilisers and technologies. In 2025, a 60% grant-aided Nutrient Storage Scheme was launched to reduce reliance on chemical fertiliser, while a legislative restriction was placed on the use of uninhibited urea fertiliser. In 2026 over 800 accredited Farm Advisory System advisors received in-person mandatory training on water quality including nutrient use efficiency and completion of AgNav assessments. In relation to technologies to mitigate Methane emissions on Irish farms; Methane reducing feed additives and slurry amendments are in various stages of research and implementation within Ireland's food system. Strong participation in schemes such as the Agri-Climate Rural Environment Scheme (ACRES), ECO-Schemes, Protein Aid, the Organic Farming Scheme and the Low Emission Slurry Spreading Scheme continues to support reductions in agricultural emissions.
 
-###### **Livestock** **Emissions**
+##### Livestock Emissions
 
 Sustainable ruminant breeding programs continue to play a key role in improving our agricultural carbon footprint and enabling the reduction of methane from the Irish cattle herd through animal genetics. DAFM is supporting improved animal breeding through the Suckler Carbon Efficiency Programme and National Genotyping Programme. The Suckler Carbon Efficiency Programme is designed specifically to improve the environmental sustainability and genetic merit of the suckler herd with €256m allocated for 2026, while the National Genotyping Programme is a hugely ambitious and world-first voluntary genotyping programme for both dairy and beef herd owners. The accurate data available from genotyping generated through these schemes will contribute to breeding strategies for the low emission animals of the future and contribute to enhanced integration between the dairy and beef sectors in Ireland.
 
-###### **Diversification**
+##### Diversification
 
 Support for organic farming has resulted in 248,000ha currently being farmed organically in Ireland. Since 2021, the number of farmers in the Organic Farming Scheme has tripled to 5,500. The National Organic Strategy has identified significant potential to grow organic horticulture and tillage. As committed to under the National Biomethane Strategy, DAFM launched the first capital grant scheme for the industry in 2024. In July 2026, payments worth
 
@@ -1625,11 +1558,11 @@ almost €19 million were made to successful projects. These projects alone have
 
 Meanwhile, the tillage area remains broadly stable and is being supported through the implementation of the 2024 report of the Food Vision Tillage Group. In implementing actions and recommendations of the report, considerable work has been undertaken to achieve greater recognition of the sustainability of Irish grain. This work includes the development in 2025 of a tillage module for AgNav to allow growers to showcase the low-carbon footprint of Irish grain and ongoing work to develop a Pilot Sustainability Assurance Scheme for tillage aligned with Origin Green. Work has also progressed to secure new and expanded valueadded opportunities for Irish grain through investment in pilot-scale production facilities, including the National Centre for Brewing and Distilling at Oak Park, Co Carlow, which opened in 2025, and the announcement in January 2026 of an Enterprise Ireland scheme to support the establishment of new flour milling projects in Ireland. DAFM also continues to support the sustainable development of the tillage sector through targeted schemes such as Protein Aid, the straw incorporation measure and the National Tillage Sustainability Support Scheme.
 
-###### **CAP** **Strategic** **Plan** **(CSP)**
+##### CAP Strategic Plan (CSP)
 
 Ireland's CAP Strategic Plan (CSP) is helping farmers to embrace more sustainable practices while supporting farm incomes, with a budget of €9.8bn. Ireland's flagship agri-environment scheme, ACRES, currently has 54,000 participating farmers and to date, the scheme has resulted in the planting of 574,000 trees and 2,500 kilometres of new hedgerows. The ECOscheme supports farmers with undertaking actions beneficial to the climate, environment, water quality and biodiversity, with over 100,000 farmers participating annually. The Protein Aid Scheme provides support to tillage farmers in establishing nitrogen-fixing crops, which in addition to reducing chemical nitrogen inputs reduces the dependency on imported protein for use in animal feeds.
 
-###### **Low** **Emission** **Feed** **and** **Fertiliser**
+##### Low Emission Feed and Fertiliser
 
 Key to delivery of our climate targets in the agri-sector will be the provision of low emission animal feeds and low emission fertilisers in collaboration with industry, farming organisations, suppliers and farmers. Significant resources are currently employed to advance these technologies to the point that they can be deployed on Irish farms. Low emission animal feed that includes ingredients such as lipids, methane inhibitors and halides offer significant potential in reducing enteric methane emissions. Food and feed safety will always come first
 
@@ -1637,21 +1570,21 @@ with all feed ingredients needing to meet regulatory, safety and necessary resea
 
 Also key to reducing emissions will be the increased use on Irish farms of low emission fertilisers such as inhibited urea. There is also increasing potential for the use of bio-fertilisers and digestate coming from a developing biomethane industry to replace chemical nitrogen combined with more efficient use of existing animal slurries through nutrient management planning and low-emission slurry spreading. There will be a need to focus also on enhancing biological pathways of nitrogen incorporation into soil through incorporation and improved management of grass-clover swards.
 
-###### **Development** **of** **Carbon** **Farming**
+##### Development of Carbon Farming
 
 Carbon farming has the potential to make a significant contribution to achieving climate neutrality by 2050 by removing carbon from the atmosphere and reducing emissions. The overall objective is to support policy development, facilitate the adoption and scaling of management practices through carbon farming within agriculture's primary production and land use systems that will contribute towards Ireland achieving its climate, biodiversity and water quality targets. DAFM published a report on the second national public consultation on carbon farming in May 2026. A key action identified through this public consultation was the development of initiatives to demonstrate how carbon farming might work in Ireland and to learn how it can be scaled. DAFM is working to ensure cohesion between the development of a national Carbon Farming Framework that delivers in an Irish context while also aligning with progress at EU level.
 
-###### **Food** **Vision** **2030**
+##### Food Vision 2030
 
 Food Vision 2030 aims for Ireland to be "A World Leader in Sustainable Food Systems". It was designed using a food systems approach, recognising the requirement to have greater policy coherence across agriculture, food, and the environment. A new Food Vision 2030 dashboard has been developed and is available online. The aim of this new dashboard is to monitor progress against the key indicators set out in the Food Vision 2030 strategy. The dashboard is available to the public online here: Gov.ie | Food Vision 2030. The Food Vision
 
 Annual Report 2025 detailing progress was published in September 2026 and is available here: Gov.ie | Food Vision 2030. A mid-term review of Food Vision 2030 is completed. Stakeholders were invited to input into Food Vision 2030, by way of a comprehensive consultation process. This is vital, to ensure that Food Vision remains as a stakeholder-led strategy and responsive to emerging challenges and opportunities.
 
-###### **Bioeconomy** **Strategy**
+##### Bioeconomy Strategy
 
 The National Bioeconomy Strategy 2026–2030 is now published. The new strategy will move the policy framework increasingly from research, capacity-building and demonstration towards deployment and scale-up, with particular emphasis on sustainable biomass value chains, biorefining and biomanufacturing infrastructure, market demand for biobased products, skills, investment and circular nutrients. The new strategy proposes to make the bioeconomy a more explicit delivery mechanism for climate action rather than treating it primarily as an innovation activity. The strategy provides for the integration of bioeconomy solutions including anaerobic digestion, biomethane, green biorefining, carbon farming, valorisation of agricultural and foodprocessing residues and nutrient recovery into climate action.
 
-##### **9.3** **Overview** **of** **Policies** **Beyond** **2030**
+#### 9.3 Overview of Policies Beyond 2030
 
 The Food Vision 2030 Strategy sets out a vision for a sustainable food system and agri-food sector that is profitable, has broad-based benefits for society and has a positive impact on the natural environment.
 
@@ -1668,9 +1601,9 @@ Future policy development is expected to include:
 - 8. Enhanced systems for Monitoring, Reporting and Verification (MRV) and increased data capture for translation into the national agricultural inventory, supported by the National Fertiliser Database and data platforms such as AgNav.
 - 9. On farm diversification through supports for the tillage, biomethane, forestry and organic sectors.
 
-##### **9.4** **Further** **Actions**
+#### 9.4 Further Actions
 
-**Table 9.4** **–****New Actions to Support Delivery in Sector for the period 2026-2030** **(Actions in bold appear in the Annex)**
+**Table 9.4 –New Actions to Support Delivery in Sector for the period 2026-2030 (Actions in bold appear in the Annex)**
 
 | Action Number | Action |
 | --- | --- |
@@ -1698,11 +1631,11 @@ Future policy development is expected to include:
 
 *Pages 95–108*
 
-**Chapter** **10** **–** **Land** **Use,** **Land** **Use** **Change,** **and** **Forestry**
+**Chapter 10 – Land Use, Land Use Change, and Forestry**
 
-###### **Key Messages**
+###### Key Messages
 
-###### **State of Play/Trends in the Sector**
+###### State of Play/Trends in the Sector
 
 Emissions in the Land Use, Land Use Change, and Forestry (LULUCF) sector are provisionally reported as 2.51 MtCO2eq. for 2025, or 4.6% of national total emissions (including LULUCF). This figure is taken from the EPA's 1990-2024 final inventory data, as the full consequences of forest loss resulting from Storm Darragh (December 2024) and Storm Éowyn (January 2025) are not yet known.
 
@@ -1710,7 +1643,7 @@ CAP25 reaffirmed Ireland's commitment to reducing net LULUCF emissions by 0.626 
 
 The sector plays a critical role in achieving Ireland's climate objectives while also delivering biodiversity, water quality and ecosystem resilience benefits. Ireland continues to face significant challenges in the sector, including declining forest removals, emissions from drained organic soils, and the need to scale up peatland restoration, afforestation and land management measures in line with existing legislation and the forthcoming National Restoration Plan under the EU Nature Restoration Regulation.
 
-###### **Key Targets for 2030**
+###### Key Targets for 2030
 
 - Afforestation rates of 8,000 ha/year.
 - Establish 75,000 ha of cover crops, and incorporate 85,000 ha of straw into soils.
@@ -1721,32 +1654,32 @@ The sector plays a critical role in achieving Ireland's climate objectives while
 
 A number of the Key Targets outlined above also provide Nature Based Solutions. Afforestation, reduced management intensity of grasslands on drained organic soils and peatland rehabilitation will assist to slow the flow of runoff following intense rainfall events which are expected to occur more often as the impact of climate change grows. These can assist in both protecting against flooding and also reduce the impact of drought. These Nature Based Solutions can reduce the volume and speed of water entering river systems, reduce peak flows, increase water storage, assist to improve water quality and ultimately reduce pressure on downstream grey defences.
 
-###### **Policy Priorities**
+###### Policy Priorities
 
 - ⦁ Develop business cases and identify appropriate public, private and blended sources of finance to fund projects aimed at reducing land use emissions and increase sequestration across afforestation, grasslands and peatland rehabilitation and restoration.
 - ⦁ Improved policy coherence and opportunities for synergies via climate action governance structures, including the Land Use Taskforce which is to be established.
 
-###### **Adaptation**
+###### Adaptation
 
 The LULUCF sector has a central role in the State's adaptation response to climate change. As climate impacts increase, we need to consider how we make best use of our land and identify the functions it can have in reducing risks and building climate resilience. Key measures such as the roll-out of Nature Based Solutions (including rewetting), increased afforestation, reduced management intensity of grasslands on drained organic soils and peatland rehabilitation will assist to slow the flow of runoff following intense rainfall events, which are expected to occur more often as the impact of climate change grows. These can assist in both protecting against flooding and also reduce the impact of drought. These key interventions can reduce the volume and speed of water entering river systems, reduce peak flows, increase water storage, assist to improve water quality and ultimately reduce pressure on downstream grey defences. The measures and actions of the National Adaptation Framework and Sectoral Adaptation Plans for Water Quality and Water
 
 Services, Biodiversity, Agriculture Forestry and Seafood and Flood Risk Management are, therefore, inexorably interlinked with the mitigation measures for this sector and will result in co-benefits for both adaptation and mitigation.
 
-##### **10.1** **Emissions** **Stocktake**
+#### 10.1 Emissions Stocktake
 
 Emissions in the LULUCF sector have decreased by 16.2% since 2018. However, total emissions from LULUCF are projected to increase by 72.2% over the period 2018-2030 to 5.2 Mt CO2eq in 2030. (under the With Existing Measures scenario). Under the With Additional Measures scenario emissions are projected to increase to approximately 3.1 Mt CO2eq by 2030 which is a 4.1% increase over the period 2018 to 2030. The projected increases in emissions are largely attributable to projected forest harvesting given a maturing forest estate.
 
-##### **10.2** **Existing** **&** **Planned** **Policy**
+#### 10.2 Existing & Planned Policy
 
 A broad suite of national and EU policies already supports the delivery of LULUCF objectives. These policies target emissions reductions from peatlands and organic soils, increased carbon sequestration through forestry and hedgerows, and improved carbon management across agricultural landscapes.
 
-###### **Forestry Programme 2023-2027**
+##### Forestry Programme 2023-2027
 
 Progress towards the afforestation target of 8,000 ha annually has improved since the introduction of the Forestry Programme 2023-2027, increasing from 1,573 hectares in 2024 to 2,527 hectares in 2025. Forestry licensing timelines have also improved significantly. The Forestry Programme provides financial support for afforestation, forest management, reconstitution, certification and ecosystem services. The programme continues to expand, with 14 schemes and 12 measures launched to date and an additional €5 million Government allocation bringing total forestry investment to approximately €93 million in 2026. A Mid-Term Review of the Forestry Programme was undertaken during 2025 in conjunction with the Forest Strategy Consultative Committee to identify improvements that will support achievement of national forestry policy objectives and enhance programme performance over the remainder of the programme period.
 
 Forestry resilience and adaptation to climate has become increasingly important following Storm Éowyn (January 2025), which resulted in significant windblow damage across approximately 27,000 hectares of forests. In response, a Forest Windblow Taskforce was established, and Government approved a new €55 million Reconstitution Scheme to support the restoration and replanting of damaged private forests. These measures will help safeguard the long-term carbon sink capacity of Ireland's forest estate and maintain confidence in forestry as a climate mitigation solution.
 
-###### **Forest** **Strategy,** **Certification** **and** **Timber** **Use**
+##### Forest Strategy, Certification and Timber Use
 
 The Forest Strategy provides the long-term framework for sustainable forest development and is supported through implementation structures including the Forest Strategy Consultative Committee. Extensive stakeholder engagement and forestry promotion initiatives, including the national "Let's Talk Trees" events and forestry awareness campaigns, are supporting greater participation in afforestation and sustainable forest management.
 
@@ -1754,19 +1687,19 @@ Forest certification is an increasingly important component of sustainable fores
 
 The Timber in Construction Steering Group and the planned Timber Knowledge Development and Innovation Facility support increased use of wood products within the construction sector. Greater use of timber can contribute to long-term carbon storage, displacement of more carbon-intensive building materials and wider decarbonisation objectives within the built environment.
 
-###### **Land** **Use** **Review**
+##### Land Use Review
 
-The Land Use Review Phase 2 titled "A Living Land" was published in July 2026 and provides an evidence base to inform and support landholders and policymakers in their future decisions for land-use in the context of achieving Ireland's agricultural, socioeconomic, climate and environmental objectives. The report is not an articulation of government policy or strategy in relation to land use, given that there are many economic, environmental, and social considerations to be balanced in considering land use. Rather,
+The Land Use Review Phase 2 titled "A Living Land" was published in July 2026 and provides an evidence base to inform and support landholders and policymakers in their future decisions for land-use in the context of achieving Ireland's agricultural, socio-economic, climate and environmental objectives. The report is not an articulation of government policy or strategy in relation to land use, given that there are many economic, environmental, and social considerations to be balanced in considering land use. Rather,
 
 this report will help to inform and support future considerations in this complex area including for example, leadership in leveraging the role of State-owned lands to achieve integrated land use objectives. A key next step involves the establishment of a "Land Use Coordination Group" to examine how the State can encourage optimal use of land to meet a variety of societal needs including socio-economic, restoring nature, improving water quality, enhancing climate adaptation and mitigation.
 
-###### **Peatland** **Restoration** **Programmes**
+##### Peatland Restoration Programmes
 
 Peatland actions within the LULUCF sector can be categorised into four distinct but complementary approaches: rehabilitation of industrially exploited peatlands, focused on rewetting and emissions reduction on cutaway bogs; restoration of peatland habitats, aimed at achieving favourable conservation status and peat-forming ecological function; forest-tobog restoration, involving the conversion of afforested peatlands back to functioning peatland ecosystems; and management of agricultural peat soils, where emissions reductions are achieved through reduced management intensity, water table management and other sustainable farming practices while maintaining agricultural production. Wetland restoration continues to represent one of the most significant climate mitigation opportunities within the LULUCF sector. To date, approximately 24,500 hectares of Bord na Móna peatlands have been rehabilitated under the Enhanced Decommissioning, Rehabilitation and Restoration Scheme (EDRRS). A further 8,500 hectares of rehabilitation activity is currently planned before 2030, providing a strong foundation for continued progress towards Ireland's peatland rehabilitation ambitions. In addition to the progress made under EDRRS, approximately 13,000 hectares of peatland have already been restored, including 8,000 hectares by the National Parks and Wildlife Service (NPWS), approximately 4,000 hectares by Bord na Móna and around 1,000 hectares through smaller public and private restoration projects.
 
 In addition to climate benefits, peatland rehabilitation projects have contributed to a 7% overall increase in active raised bog recorded at national level, the first increase reported since Ireland commenced assessing the conservation status of this habitat in 2007.
 
-##### **Redesign** **of** **Peatland** **Forests**
+##### Redesign of Peatland Forests
 
 Coillte has extensive practical experience of peatland restoration, having restored approximately 3,200 hectares of forest to blanket and raised bog habitats through EU LIFE
 
@@ -1778,7 +1711,7 @@ Coillte has 10,000 hectares of peatland forests in the pipeline for redesign wit
 
 In parallel, Coillte is identifying a broader pipeline of peatland redesign opportunities across its estate. Delivery at scale will require both public and private funding to enable investment through a blended finance approach. Coillte is working with government agencies and other stakeholders to develop a green finance initiative that can support the redesign and restoration of forested and unproductive peatlands. The proposed initiative aims to generate measurable climate and nature outcomes through reduced greenhouse gas emissions from degraded peatlands, enhanced carbon storage, improved water regulation and biodiversity restoration. Such an approach has the potential to generate climate, biodiversity and waterquality benefits while creating a pathway to attract long-term investment into nature-based solutions.
 
-###### **ACRES** **and** **Agri-Environment** **Measures**
+##### ACRES and Agri-Environment Measures
 
 The Agri-Climate Rural Environment Scheme (ACRES) supports peatland conservation, biodiversity enhancement, hedgerow establishment and improved management practices. The scheme has demonstrated strong uptake across peatland landscapes and is playing a significant role in supporting restoration and reduced management intensity on organic soils. ACRES currently supports almost 53,300 participating farmers, covering approximately 1.5 million hectares of agricultural land on which a broad range of environmental and climatefocused actions are being implemented.
 
@@ -1788,27 +1721,27 @@ ACRES also supports the planting and restoration of hedgerows, which will contin
 
 In addition, 3,378 farmers participated in the Straw Incorporation Measure during 2025, resulting in approximately 72,000 hectares of straw being incorporated into soils. These measures contribute to enhanced soil carbon retention, improved soil structure and reduced emissions from agricultural land management.
 
-###### **Carbon** **Farming** **and** **Carbon** **Market** **Development**
+##### Carbon Farming and Carbon Market Development
 
 Ireland is actively contributing to development of the EU Carbon Removal Certification Framework (CRCF) and is progressing the establishment of a national carbon farming framework. This work aims to diversify farmer and landowner income streams while supporting verified carbon removals, peatland restoration and broader ecosystem services. The Department of Agriculture Food and the Marine published a report on the second national public consultation on carbon farming in May 2026.
 
-###### **Grassland** **Management**
+##### Grassland Management
 
 Progress towards the grassland targets is being delivered through a range of complementary programmes promoting sustainable grassland management. The National Soil Sampling Programme, National Liming Programme, and actions required under the Nitrates Derogation Regulations have helped to improve soil fertility, optimise nutrient use efficiency and reduce reliance on chemical nitrogen fertilisers across substantial areas of agricultural land. These measures support carbon sequestration and climate resilience while maintaining productive grassland systems. Exploratory work is ongoing to investigate ways of delivering reduced management intensity outcomes on drained organic soils in support of the objectives of the Climate Action Plan and the National Restoration Plan.
 
-##### **Organic** **Soil** **Flexibility**
+##### Organic Soil Flexibility
 
 An organic soil flexibility was introduced in the 2023 LULUCF Amending Regulation (EU) 2018/841. The aim of the flexibility is to give Member States that are severely disadvantaged because of the effects of an exceptionally high proportion of organic soils in their land base a
 
 better chance of meeting their EU LULUCF Regulation target obligations. The flexibility also recognises that the impact of restoration measures is often realised only over the long term and that such measures may initially result in increased emissions, for example due to a methane spike, before delivering significant long-term climate benefits. There is a total of 50 Mt available under the flexibility; however, its implementation is subject to the EU reaching its 310 Mt removal target as set out in the 2023 LULUCF Amending Regulation (EU) 2018/841. The EU is currently not on course to achieve this target.
 
-###### **National** **Restoration** **Plan**
+##### National Restoration Plan
 
 The EU Nature Restoration Regulation (NRR) sets out a framework for EU Member States to restore nature, with binding targets for a wide range of ecosystems including rivers, forests, oceans, urban and agricultural areas in public and private ownership, as well as protected habitats and species throughout the State. It requires Ireland to finalise a National Restoration Plan (NRP) by September 2027 setting out how the NRR targets will be achieved. The NRP presents significant opportunities to support the achievement of nature, water and climate objectives since it will set out Ireland's restoration ambition for a broad range of habitats such as raised bogs, blanket bogs, grasslands, forests as well as rivers and adjacent floodplains. It will capitalize on existing programmes of measures in the short term but – since the NRP is a 25-year plan designed to meet legally binding targets in 2030, 2040 and 2050 – significant upscaling of existing programmes and additional mechanisms to deliver nature restoration will be required in the longer term. A first draft has been submitted to the European Commission on 1 September 2026 and it is expected that a final draft will be submitted to Government for approval in Q2 2027.
 
-##### **Soil** **Monitoring** **and** **Resilience** **Directive** **(SML)**
+##### Soil Monitoring and Resilience Directive (SML)
 
-The EU Soil Monitoring and Resilience Directive ((EU) 2025/2360) entered into force on December 16th 2025, and is now moving into its implementation phase. The Directive must be transposed into national law by December 2028. The main objective of the Directive is to put in place a coherent monitoring framework for all soils across the EU with the overarching goal of achieving healthy soils by 2050. Ireland is actively engaging in this process through participation in the EU Soil Expert Group and through an Irish working group established to coordinate and progress implementation of the SML at national level. This is a crossgovernment process led by, the Department of Climate, Energy and the Environment, involving the Department of Agriculture, Food and the Marine, the Department of Housing,
+The EU Soil Monitoring and Resilience Directive ((EU) 2025/2360) entered into force on December 16th 2025, and is now moving into its implementation phase. The Directive must be transposed into national law by December 2028. The main objective of the Directive is to put in place a coherent monitoring framework for all soils across the EU with the overarching goal of achieving healthy soils by 2050. Ireland is actively engaging in this process through participation in the EU Soil Expert Group and through an Irish working group established to coordinate and progress implementation of the SML at national level. This is a cross-government process led by, the Department of Climate, Energy and the Environment, involving the Department of Agriculture, Food and the Marine, the Department of Housing,
 
 Local Government and Heritage, the National Parks and Wildlife Service, Teagasc, the EPA and other relevant bodies.
 
@@ -1816,7 +1749,7 @@ The DAFM funded "Stratum" project, led by Teagasc is bringing together existing 
 
 Although several policy instruments for soil protection are already in place, the recent adoption and entry into force of the EU legislation on soil represents a significant development in establishing a common framework for soil monitoring and protection across the EU. Soils host approximately 25% of the biodiversity on the planet, are a known store of carbon and good soil health is the foundation of productive and resilient agricultural systems. Nevertheless, it is estimated that about 60-70% of soils in the EU are unhealthy. The unsustainable use of natural resources, in particular the degradation and pollution of soils, is one of the major drivers of the climate and biodiversity crisis. This is why sustainable soil management is so important, not just for food but for climate mitigation, water protection, biodiversity, and the long-term viability of agricultural systems. Existing soil monitoring systems at Member State level remain fragmented, incomplete and not fully harmonised, highlighting the importance of this new soil directive. Healthy soils are considered by the Commission as vital for attaining climate neutrality, halting and reversing biodiversity loss, achieving zero pollution, food and water security, and circular economy.
 
-#### **10.3** **Overview** **of** **Policies** **Beyond** **2030**
+#### 10.3 Overview of Policies Beyond 2030
 
 Beyond 2030, policy development in the LULUCF sector will increasingly focus on supporting Ireland's contribution to national climate targets, while simultaneously delivering the objectives of the Nature Restoration Regulation, the EU Climate Law and future revisions of the EU LULUCF framework. Ireland's long-term approach will require a transformational shift towards multifunctional land use that balances food production, carbon sequestration, biodiversity restoration and water quality improvement.
 
@@ -1836,9 +1769,9 @@ Future policy development is expected to include:
 
 Continued expansion of afforestation, sustainable forest management, forest certification and timber utilisation policies to strengthen carbon sequestration, improve climate resilience and increase carbon storage in harvested wood products.
 
-##### **10.4** **Further** **Actions**
+#### 10.4 Further Actions
 
-**Table 10.4** **–****New Actions to Support Delivery in Sector for the period 2026-2030** **(Actions in bold appear in the Annex)**
+**Table 10.4 –New Actions to Support Delivery in Sector for the period 2026-2030 (Actions in bold appear in the Annex)**
 
 | Action Number | Action |
 | --- | --- |
@@ -1849,9 +1782,7 @@ Continued expansion of afforestation, sustainable forest management, forest cert
 | LU/26/5 | Implement the Windblow Reconstitution Scheme to provide financial assistance to private forest owners to replant their damaged forests and restore the carbon sinks. |
 | LU/26/6 | Deliver a Forestry Communications and Engagement Strategy 2026-2030 to support the implementation of the forestry programme and wider forestry policy objectives. |
 | LU/26/7 | Increase participation in the Planting on Public Lands Afforestation Initiative. |
-
 | LU/26/8 | Develop a green finance mechanism to fund the redesign of unproductive forested peatland on Coillte lands, supporting reduced emissions, carbon storage and nature restoration. |
-| --- | --- |
 | LU/26/9 | Establish a Land Use Coordination Group to examine how the State can encourage optimal use of land to meet a variety of societal needs including socio-economic, restoring nature, improving water quality, enhancing climate adaptation and mitigation. |
 | LU/26/10 | Finalise the development of the National Restoration Plan and implement the 2030 targets of the EU Nature Restoration Regulation. |
 | LU/26/11 | Publish the fourth-cycle River Basin Management Plan, the Water Action Plan 2028-2033. |
@@ -1864,11 +1795,11 @@ Continued expansion of afforestation, sustainable forest management, forest cert
 
 *Pages 108–117*
 
-#### **Appendix 1: Public** **Sector** **Climate** **Action** **Mandate** Climate Action Plan 2026/2027
+#### **Appendix 1: Public Sector Climate Action Mandate** Climate Action Plan 2026/2027
 
 Prepared by the Department of Climate, Energy and the Environment **Gov.ie/DCEE**
 
-##### **Table of Contents**
+##### Table of Contents
 
 | Table of Contents | 2 |
 | --- | --- |
@@ -1878,28 +1809,28 @@ Prepared by the Department of Climate, Energy and the Environment **Gov.ie/DCEE*
 | 3. Our Way of Working | 4 |
 | 4. Our Buildings and Vehicles | 8 |
 
-##### **Public** **Sector** **Climate** **Action Mandate**
+##### Public Sector Climate Action Mandate
 
 The Public Sector Climate Action Mandate applies to all bodies covered by decarbonisation targets, except for Local Authorities, Commercial Semi-State Bodies, and the School Sector. The mandate highlights the main climate action objectives for public bodies and will be reviewed annually. All public sector bodies are encouraged to avail of the SEAI's Partnership Programme, irrespective of whether the mandate applies or not. Support is available for implementing the mandate and for climate action more generally.
 
-##### **1. Our** **Targets**
+#### 1. Our Targets
 
-- 1.1 Reduce energy related GHG emissions by 51% in 2030.1
+- 1.1 Reduce energy related GHG emissions by 51% in 2030.<sup>1</sup>
 - 1.2 Improve energy efficiency in the public sector by 50% by 2030.
 - 1.3 Update Climate Action Roadmaps annually within 6 months of the publication of the Climate Action Plan. Develop Climate Action Roadmaps if none are in place.
 
-##### **2.** **Our** **People**
+#### 2. Our People
 
 - 2.1 Establish and resource Green Teams, reporting to senior management, to become integrated drivers of sustainability in every public sector body.
 - 2.2 Nominate a member of the Management Board as the Climate and Sustainability Champion with responsibility for implementing and reporting on the mandate.
 - 2.3 Incorporate appropriate climate action and sustainability training (technical and behavioral, including green procurement training) into learning and development strategies for staff.
 - 2.4 Organise staff workshops (at least annually) to engage in climate issues, including a focus on decreasing the organisation's carbon footprint.
 
-1 Target related to energy-related emissions
+<sup>1</sup> Target related to energy-related emissions
 
-2.5 Ensure all senior management (P.O. level or equivalent and above) and members of State Boards2 , complete a climate action leadership training course.
+2.5 Ensure all senior management (P.O. level or equivalent and above) and members of State Boards<sup>2</sup> , complete a climate action leadership training course.
 
-###### **3.** **Our** **Way** **of** **Working**
+#### 3. Our Way of Working
 
 - 3.1 Report on the following in the Annual Report of the public sector body:
   - GHG emissions;
@@ -1911,37 +1842,37 @@ The Public Sector Climate Action Mandate applies to all bodies covered by decarb
   - 3.3.1. All public sector bodies with an energy spend greater than €2 million per annum to achieve ISO 50001 certification by end-2024;
   - 3.3.2. All remaining public bodies to implement energy management programmes as per SEAI's energy management guidance (S.I. 426 of 2014) and report to SEAI annually on its M&R system.
 
-2 Members of state boards of state bodies that are subject to the Public Sector Climate Action Mandate.
+<sup>2</sup> Members of state boards of state bodies that are subject to the Public Sector Climate Action Mandate.
 
-###### 3.4 Green Public Procurement
+##### 3.4 Green Public Procurement
 
 - 3.4.1 Implement Green Public Procurement in accordance with the Green Public Procurement Implementation Mandate set out in Buying Greener: Green Public Procurement Strategy and Action Plan 2024-2027, using the EPA Green Public Procurement Guidance and criteria/Office of Government Procurement's online Green Public Procurement Criteria Search tool as resources.
 - 3.4.2 Adhere to the Circular to be published by the Department of Public Expenditure, NDP Delivery and Reform regarding new Green Public Procurement obligations.
 
-###### 3.5 Construction
+##### 3.5 Construction
 
 - 3.5.1. Specify low carbon construction methods and low carbon cement material as far as practicable as per guidance issued by Department of Enterprise, Trade and Employment for directly procured or supported construction projects from 2024.
-- 3.5.2. Adhere to the best practice guidelines for the preparation of Resource and Waste Management Plans for construction and demolition projects for directly procured or supported construction projects from 2024.3
-- 3.5.3. A minimum proportion of construction materials procured by public bodies under new contract arrangements to comprise recycled materials.4
+- 3.5.2. Adhere to the best practice guidelines for the preparation of Resource and Waste Management Plans for construction and demolition projects for directly procured or supported construction projects from 2024.<sup>3</sup>
+- 3.5.3. A minimum proportion of construction materials procured by public bodies under new contract arrangements to comprise recycled materials.<sup>4</sup>
 
-3 EPA Best Practice Guidelines for the preparation of resource & waste management plans for construction and demolition projects: https://www.epa.ie/publications/circular-economy/resources/CDWasteGuidelines.pdf
+<sup>3</sup> EPA Best Practice Guidelines for the preparation of resource & waste management plans for construction and demolition projects: https://www.epa.ie/publications/circular-economy/resources/CDWasteGuidelines.pdf
 
-4 This target will be updated following further data analysis, and publication of the 2nd Whole of Government Circular Economy Strategy which will include sectoral targets in relation to the construction sector.
+<sup>4</sup> This target will be updated following further data analysis, and publication of the 2nd Whole of Government Circular Economy Strategy which will include sectoral targets in relation to the construction sector.
 
-###### 3.6 Organic Food
+##### 3.6 Organic Food
 
 3.6.1. A minimum of 10% by value (€) of food sought under new contract arrangements (including via contractors such as canteen service providers), is to be certified organic in each of the following categories of Cereals, fresh Beef, Lamb, Pork, Poultry, Fish, Vegetables and Dairy products, where possible.
 
-###### 3.7 Food Waste
+##### 3.7 Food Waste
 
 - 3.7.1. Measure and monitor the food waste generated on premises from 2024, using a standardised approach to food waste measurement set out in the EPA public sector guidance.
 - 3.7.2. All new contract arrangements related to canteen or food services, including events and conferences, to include measures that are targeted at addressing food waste (with a specific focus on food waste prevention and food waste segregation, taking into account Ireland's commitment to reduce food waste by 50% by 2030.
 
-###### 3.8 ICT Equipment
+##### 3.8 ICT Equipment
 
 3.8.1. A minimum of 80% of ICT end user products (desktop computers, portable computers and mobile phones) procured by public sector bodies under new contract arrangements are certified to EPEAT Gold Standard (or equivalent), TCO Certified (or equivalent) or will have been remanufactured.
 
-###### 3.9 Paper
+##### 3.9 Paper
 
 3.9.1. Review any paper-based processes and evaluate the possibilities for
 
@@ -1949,25 +1880,25 @@ digitisation so it becomes the default approach. Eliminate paper-based processes
 
 3.9.2. Measure and monitor paper consumption.
 
-###### 3.10 Water
+##### 3.10 Water
 
 - 3.10.1. Provide suitable drinking water refill points for all staff and in any premises accessed by the public and
 - 3.10.2. Measure and monitor usage of the organisation as a whole.
 
-###### 3.11 Single Use
+##### 3.11 Single Use
 
 - 3.11.1. Cease using disposable cups, plates and cutlery in any public sector canteen or closed facility, excluding clinical (i.e., non-canteen healthcare) environments, and in publicly funded advertising or broadcasting.
 - 3.11.2. Eliminate all single use items within the organisation and from events organised, funded, or sponsored.
 
-###### 3.12 Other Materials
+##### 3.12 Other Materials
 
-3.12.1. Support Ireland's Producer Responsibility Initiatives in the collection and recycling of products including the Deposit Return Scheme5 .
+3.12.1. Support Ireland's Producer Responsibility Initiatives in the collection and recycling of products including the Deposit Return Scheme<sup>5</sup> .
 
 3.12.2. Contract waste collection services that are segregated into a minimum of 3 streams – residual/general waste, recycling waste and organic/biowaste and monitor weights collected.
 
 Extended Producer Responsibility (EPR): https://www.gov.ie/en/publication/63441-extended-producer-responsibility/
 
-###### **4.** **Our** **Buildings** **and** **Vehicles**
+#### 4. Our Buildings and Vehicles
 
 - 4.1 Promote the use of bicycles (including push bikes, electric bikes, and cargo bikes) and shared mobility options as an alternative to car use among employees and visitors by creating and maintaining facilities (both inside and outside of buildings) that support such options, including secure and accessible bicycle parking, shared mobility parking, and charging stations, as appropriate, with a view to achieving the National Transport Authority's Smarter Travel Mark.
 - 4.2 Phase out the use of parking in buildings that have access to a range of public transport services and active/shared mobility options for the majority of staff/visitors, while providing that sufficient accessible parking is maintained for those with physical mobility issues.
@@ -1984,17 +1915,17 @@ product comes to the end of life, that consider environmental sustainability, in
 
 4.6 All tenders for the public procurement of indoor cleaning services to include a requirement for tenderers to specify the training that will be put in place to ensure that all staff involved in delivery of the contract have the knowledge and skills to apply cleaning methods, which will reduce the environmental impact of the services.
 
-###### 4.7 Buildings
+##### 4.7 Buildings
 
 - 4.7.1 Building stock plans all public bodies that have not yet completed a stage 1 Building Stock Plan should do so and submit to SEAI. Public bodies that have completed a BSP should update it regularly, minimum every two years. Public bodies are encouraged to include their BSPs in their Climate Action Roadmaps
 - 4.7.2 National Estate Portfolio Leads are accountable for energy targets within their sectors and for developing pathways to achieve these targets. e.g., in relation to the Civil Service, the OPW will plan the deep retrofit of Government Departments' building stock. The specific sectors are outlined in stage 1 Building Stock Guidance. These National Estate Portfolio leads (NEPLs) will undertake Stage 2 Building Stock plans for their respective sectors. They shall develop plans and roadmaps of how they & their respective sectors will address national and upcoming EU EPBD and EED directive targets, considering both the short-term actions (towards 2030 targets) and long-term vision (to 2050 net zero).
 - 4.7.3 SEAIs Monitoring and Reporting system will be enhanced to track national and relevant EU directive targets at NEPL level.
 - 4.7.4. Small public sector bodies should include a basic building stock analysis or statement as part of their Climate Action Roadmap, in line with the guidance published by SEAI.
 
-###### 4.8 Vehicles
+##### 4.8 Vehicles
 
-Procure (purchase or lease) only zero-emissions vehicles from the end of 2022, enabling Ireland to go beyond the requirements of the EU Directive, amending Directive 2009/33/EC on the promotion of clean and energy-efficient road transport vehicles (EU Directive 2019/1161, the Clean Vehicle Directive) and act as an international leader in this area. An exception applies where the vehicle is exempt under European Communities (Clean and Energy-Efficient Road Transport Vehicles) (Amendment) Regulations (S.I. 381 of 2021)6 . Public sector procurement contracts for delivery and haulage should specify zero-emissions vehicles where possible.
+Procure (purchase or lease) only zero-emissions vehicles from the end of 2022, enabling Ireland to go beyond the requirements of the EU Directive, amending Directive 2009/33/EC on the promotion of clean and energy-efficient road transport vehicles (EU Directive 2019/1161, the Clean Vehicle Directive) and act as an international leader in this area. An exception applies where the vehicle is exempt under European Communities (Clean and Energy-Efficient Road Transport Vehicles) (Amendment) Regulations (S.I. 381 of 2021)<sup>6</sup> . Public sector procurement contracts for delivery and haulage should specify zero-emissions vehicles where possible.
 
 4.8.1. As an enabler for the switch to zero-emissions vehicles and meeting Climate Action Plan targets, public sector bodies with a vehicle fleet should develop a plan for installation of charging infrastructure in relevant locations. The plan should align installation of infrastructure with timelines for decarbonisation of the body's fleet. The plan should be included in the body's Climate Action Roadmap.
 
-6 Major manufacturers have indicated their commitment to increasing the availability of e-trucks to the market by mid-decade. However, it is acknowledged that it may not be possible to procure the desired number or variety of zero emission heavy-duty vehicles until the second carbon budgetary period (2026-2030). Depending on market developments, public sector bodies should, at the least, ensure to procure (purchase or lease) 'Clean Vehicles,' in accordance with the EU Clean Vehicles Directive, to meet their heavy-duty vehicle targets.
+<sup>6</sup> Major manufacturers have indicated their commitment to increasing the availability of e-trucks to the market by mid-decade. However, it is acknowledged that it may not be possible to procure the desired number or variety of zero emission heavy-duty vehicles until the second carbon budgetary period (2026-2030). Depending on market developments, public sector bodies should, at the least, ensure to procure (purchase or lease) 'Clean Vehicles,' in accordance with the EU Clean Vehicles Directive, to meet their heavy-duty vehicle targets.

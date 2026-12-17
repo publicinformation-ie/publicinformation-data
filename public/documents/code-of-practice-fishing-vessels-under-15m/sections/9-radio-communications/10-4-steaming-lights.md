@@ -10,6 +10,6 @@
 | 1 Port light | 1 mile | 2 miles |
 | 1 Stern light | 2 miles | 2 miles |
 
-.2 A power-driven vessel of **less than 12 metres L****oa** may, in lieu of the above lights, exhibit an allround white light and sidelights.
+.2 A power-driven vessel of **less than 12 metres Loa** may, in lieu of the above lights, exhibit an all-round white light and sidelights.
 
-.3 A power-driven vessel of **less than 7 metres L****oa** with a maximum speed not exceeding 7 knots may, in lieu of the above requirements, exhibit an all-round white light of visibility 2 miles and, if practicable, side lights.
+.3 A power-driven vessel of **less than 7 metres Loa** with a maximum speed not exceeding 7 knots may, in lieu of the above requirements, exhibit an all-round white light of visibility 2 miles and, if practicable, side lights.

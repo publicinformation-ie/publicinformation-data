@@ -7,11 +7,11 @@
 | Bus stop pole required | No | provide a separate footway, cycle track |
 | Departure required for use | No | and island is not available. Preferably, there should be no accesses along the link where used. |
 
-## **TL206 Combined Footway/** **Island Bus Stop**
+## TL206 Combined Footway/ Island Bus Stop
 
 ![](assets/p229-f01.webp)
 
-### **CORE FEATURES**
+### CORE FEATURES
 
 - **1** Cycle track raised to footpath level with delineator strip in between
 - **2** Cycle track surfaced red

@@ -147,21 +147,21 @@ Electric Vehicle Charging Infrastructure
 | V2H | Vehicle-to-House |
 | ZEVI | Zero Emission Vehicles Ireland |
 
-#### **'Avoid, Shift, Improve' Approach1**
+#### 'Avoid, Shift, Improve' Approach1
 
 The 'Avoid, Shift, Improve' approach presents a framework for structuring policy measures. Inspired by the principles of sustainability, the approach seeks to achieve significant carbon emission reductions, reduced energy consumption, and less congestion, with the final objective of creating more liveable cities. The approach entails three pillars:
 
-**Avoid:** This refers to the need to improve the efficiency of the transport system. Through integrated landuse planning and transport demand management, the trip length (and even the need to travel at all) may be reduced.
+**Avoid:** This refers to the need to improve the efficiency of the transport system. Through integrated land-use planning and transport demand management, the trip length (and even the need to travel at all) may be reduced.
 
 **Shift:** The 'shift' instruments seek to improve trip efficiency. A shift from the most energy-consuming urban transport mode (i.e. cars) towards more environmentally-friendly modes (such as active travel or public transport) is highly desirable.
 
 **Improve:** The 'improve' component focuses on vehicle and fuel efficiency as well as on the optimisation and innovation of transport infrastructure. It aims to improve the energy efficiency of transport modes and related vehicle technology. Furthermore, it acknowledges the potential of alternative energy use.
 
-#### **Charge Point**
+#### Charge Point
 
 A charge point is a fixed or mobile interface that allows for the transfer of electricity to an electric vehicle. It is only capable of charging one electric vehicle at a time, although it may have multiple outlets in order to accommodate different connector types.
 
-#### **Charge Point Categories**
+#### Charge Point Categories
 
 | Category | Sub-category | Maximum Power Output | Definition |
 | --- | --- | --- | --- |
@@ -173,41 +173,41 @@ A charge point is a fixed or mobile interface that allows for the transfer of el
 | Level 1 - Ultra-fast DC charging point | 150 kW ≤ P < 350 kW |
 | Level 2 - Ultra-fast DC charging point | P ≥ 350 kW |
 
-1 https://www.transformative-mobility.org/assets/publications/ASI\_TUMI\_SUTP\_iNUA\_No-9\_April-2019.pdf
+<sup>1</sup> https://www.transformative-mobility.org/assets/publications/ASI\_TUMI\_SUTP\_iNUA\_No-9\_April-2019.pdf
 
-#### **Charging Pool**
+#### Charging Pool
 
 A charging pool consists of one or more charging stations at a specific location, including (in some instances) the dedicated parking spaces adjacent to them.
 
-#### **Charging Station**
+#### Charging Station
 
 A charging station is a physical installation for the charging of electric vehicles. Every station has a theoretical maximum power output, expressed in kW. Every station has at least one charge point that can serve only one vehicle at a time. The number of charge points at a charging station determines the number of vehicles that can be charged at that station at any given time. Where more than one vehicle charges simultaneously at a charging station, the maximum power output is distributed to the different charge points. As a result, the power provided at each individual charge point is lower than the overall power output of that station.
 
-#### **Connector**
+#### Connector
 
 EV Charging Connectors are the end-point physical interfaces that are fixed on the charging cable and get attached to the electric vehicle to facilitate charging.
 
-#### **Disability Act 2005**
+#### Disability Act 2005
 
 The Disability Act 2005 provides a statutory basis for accessible public services. Sections 26, 27, 28, and 29 place obligations on public bodies to make their services and information accessible to people with disabilities. Under the Disability Act 2005, local authorities must consider how the services they provide impact on people with disabilities. The impact of these services can be evaluated as follows:
 
-- M Access to quality customer services
-- M Access to the built environment
-- M Access to services delivered via information and communication technology
+- <sup>M</sup> Access to quality customer services
+- <sup>M</sup> Access to the built environment
+- <sup>M</sup> Access to services delivered via information and communication technology
 
-#### **Just Transition****2**
+#### Just Transition<sup>2</sup>
 
 Just Transition is a vision-led set of principles, processes, and practices that seeks to ensure that the substantial benefits of a green economy transition are shared widely, while also supporting those who stand to lose economically – be they countries, regions, industries, communities, workers or consumers.
 
-#### **Just Transition Fund****3**
+#### Just Transition Fund<sup>3</sup>
 
 The Just Transition Fund is a financial instrument within the Cohesion Policy which aims to provide support to territories facing serious socio-economic challenges arising from the transition towards climate neutrality.
 
-2 https://climatejusticealliance.org/just-transition/
+<sup>2</sup> https://climatejusticealliance.org/just-transition/
 
-3 https://www.europarl.europa.eu/factsheets/en/sheet/214/just-transition-fund
+<sup>3</sup> https://www.europarl.europa.eu/factsheets/en/sheet/214/just-transition-fund
 
-#### **Publicly-Accessible Charging Station**
+#### Publicly-Accessible Charging Station
 
 Publicly-accessible charging stations are charging stations that are available to all (or a specific public grouping of) EV drivers. This includes charging stations that are privately-owned but accessible to the public. Publicly-accessible charging stations can be located on either public properties (such as public car parks) or private properties (such as supermarket car parks).
 
@@ -217,13 +217,13 @@ However, if a charging station (located on private property) is only available t
 
 Charging stations for car-sharing schemes should only be considered accessible to the public if they explicitly allow access for third-party users.
 
-#### **Universal Design Principles**
+#### Universal Design Principles
 
 In Ireland, Universal Design is defined in the Disability Act 2005, and is summarised by the Centre for Excellence in Universal Design as:
 
 'The design and composition of an environment so that it can be accessed, understood and used to the greatest extent possible by all people, regardless of their age, size or disability. This includes public places in the built environment such as buildings, streets or spaces that the public have access to; products and services provided in those places; and systems that are available including information and communications technology.'
 
-#### **Interoperability**
+#### Interoperability
 
 Interoperability, in its widest sense, is the ability of computer systems or software to exchange and make use of information. In the case of the electric vehicle charging infrastructure, achieving an interoperable ecosystem means that the available information and payment options allow any user to easily charge any model of electric vehicle at any charging station.
 
@@ -233,7 +233,7 @@ Interoperability, in its widest sense, is the ability of computer systems or sof
 
 *Pages 17–17*
 
-**The United Nations has identified climate change as the defining crisis of our time****4 and in**  **2019, Ireland became the second country in the world to declare a climate emergency5****.**  **Science tells us that through human actions, particularly the burning of fossil fuels, our**  **world is heating. This is leading to rapid changes in weather patterns, with many negative**  **impacts on connected natural and human environments6****. Nationally and internationally,**  **fast and meaningful action to reduce global warming has been identified as a priority, with a**  **focus on limiting emissions of the greenhouse gases that cause global warming.**
+**The United Nations has identified climate change as the defining crisis of our time4 and in 2019, Ireland became the second country in the world to declare a climate emergency<sup>5</sup>. Science tells us that through human actions, particularly the burning of fossil fuels, our world is heating. This is leading to rapid changes in weather patterns, with many negative impacts on connected natural and human environments<sup>6</sup>. Nationally and internationally, fast and meaningful action to reduce global warming has been identified as a priority, with a focus on limiting emissions of the greenhouse gases that cause global warming.**
 
 Council of the Houses of the Oireachtas) was formally adopted. These carbon budgets placed legally-binding limits on the level of emissions that may be released during a specific time period. This was the first time such limits had been introduced.
 
@@ -241,40 +241,40 @@ Council of the Houses of the Oireachtas) was formally adopted. These carbon budg
 
 *Pages 17–17*
 
-#### **1.1 National and international** **policy context**
+#### 1.1 National and international policy context
 
 ### Climate Action Plan
 
 *Pages 17–18*
 
-In Ireland, where climate change and its impacts are a key concern of citizens7, the Government is firmly committed to action. This has been shown clearly over the last number of years, leading up to the Climate Action Plan 2023.
+In Ireland, where climate change and its impacts are a key concern of citizens<sup>7</sup>, the Government is firmly committed to action. This has been shown clearly over the last number of years, leading up to the Climate Action Plan 2023.
 
-- M **July 2022:** The Government established sectoral emission ceilings for relevant sectors of the economy. Under these ceilings, the transport sector is obligated to achieve a 50% reduction in emissions by 2030.
-- M **December 2022:** Publication of the Climate Action Plan 2023. This will be the first statutory Climate Action Plan to take the legally-binding carbon budget programme and sectoral emissions ceilings into account, and each sector must set out a clear action plan and pathway to meeting its emissions abatement targets.
+- <sup>M</sup> **July 2022:** The Government established sectoral emission ceilings for relevant sectors of the economy. Under these ceilings, the transport sector is obligated to achieve a 50% reduction in emissions by 2030.
+- <sup>M</sup> **December 2022:** Publication of the Climate Action Plan 2023. This will be the first statutory Climate Action Plan to take the legally-binding carbon budget programme and sectoral emissions ceilings into account, and each sector must set out a clear action plan and pathway to meeting its emissions abatement targets.
 
-- M **June 2019:** The first all-of-Government Climate Action Plan was published, setting out a pathway to reducing key greenhouse gas carbon emissions from all sectors.
-- M **June 2020:** The Programme for Government (2020) committed to achieving a 7% average annual carbon emissions reduction to 20308.
-- M **July 2021:** The Climate Action and Low Carbon Development (Amendment) Act 20219 came into effect. Ireland's ultimate objective of achieving carbon neutrality by 2020 (through a just transition) was made legally-binding through this act.
-- M **November 2021:** A new Climate Action Plan was published in 202110 to reflect increased climate action ambitions. It also mapped out (on a sector-by-sector basis) the actions to be taken to achieve a 51% reduction in overall greenhouse gas emissions by 2030.
-- M **April 2022:** The carbon budget programme (proposed by the Climate Change Advisory
+- <sup>M</sup> **June 2019:** The first all-of-Government Climate Action Plan was published, setting out a pathway to reducing key greenhouse gas carbon emissions from all sectors.
+- <sup>M</sup> **June 2020:** The Programme for Government (2020) committed to achieving a 7% average annual carbon emissions reduction to 2030<sup>8</sup>.
+- <sup>M</sup> **July 2021:** The Climate Action and Low Carbon Development (Amendment) Act 2021<sup>9</sup> came into effect. Ireland's ultimate objective of achieving carbon neutrality by 2020 (through a just transition) was made legally-binding through this act.
+- <sup>M</sup> **November 2021:** A new Climate Action Plan was published in 2021<sup>10</sup> to reflect increased climate action ambitions. It also mapped out (on a sector-by-sector basis) the actions to be taken to achieve a 51% reduction in overall greenhouse gas emissions by 2030.
+- <sup>M</sup> **April 2022:** The carbon budget programme (proposed by the Climate Change Advisory
 
-Transport is closely tied to economic growth as well as being heavily reliant on fossil fuels. As a result, it has a key role to play in the fight against climate change. In Ireland, transport is responsible for about a fifth of our total national carbon emissions, with passenger cars accounting for nearly half of the transport total11. Because of this, transitioning the Irish transport sector away from the use of fossil fuels and towards sustainable forms of travel is a key objective in the achievement of Ireland's climate goals.
+Transport is closely tied to economic growth as well as being heavily reliant on fossil fuels. As a result, it has a key role to play in the fight against climate change. In Ireland, transport is responsible for about a fifth of our total national carbon emissions, with passenger cars accounting for nearly half of the transport total<sup>11</sup>. Because of this, transitioning the Irish transport sector away from the use of fossil fuels and towards sustainable forms of travel is a key objective in the achievement of Ireland's climate goals.
 
-4 https://www.un.org/en/un75/climate-crisis-race-we-can-win, accessed 04/03/2022.
+<sup>4</sup> https://www.un.org/en/un75/climate-crisis-race-we-can-win, accessed 04/03/2022.
 
-5 https://www.rte.ie/news/environment/2019/0509/1048525-climate-emergency/, accessed 04/03/2022.
+<sup>5</sup> https://www.rte.ie/news/environment/2019/0509/1048525-climate-emergency/, accessed 04/03/2022.
 
-6 https://www.ipcc.ch/report/sixth-assessment-report-working-group-i/, accessed 04/03/2022.
+<sup>6</sup> https://www.ipcc.ch/report/sixth-assessment-report-working-group-i/, accessed 04/03/2022.
 
-7 For example, see Leiserowitz, A. et al. (2021) Climate Change in the Irish Mind, New Haven, CT: Yale Program on Climate Change Communication; see also https://www.epa.ie/news-releases/news-releases-2022/epa-survey-shows-climate-change-remains-themost-pressing-environmental-issuefacing-ireland.php; accessed 04/03/2022.
+<sup>7</sup> For example, see Leiserowitz, A. et al. (2021) Climate Change in the Irish Mind, New Haven, CT: Yale Program on Climate Change Communication; see also https://www.epa.ie/news-releases/news-releases-2022/epa-survey-shows-climate-change-remains-themost-pressing-environmental-issuefacing-ireland.php; accessed 04/03/2022.
 
-8 https://assets.gov.ie/130911/fe93e24e-dfe0-40ff-9934-def2b44b7b52.pdf; accessed 04/03/2022.
+<sup>8</sup> https://assets.gov.ie/130911/fe93e24e-dfe0-40ff-9934-def2b44b7b52.pdf; accessed 04/03/2022.
 
-9 https://www.irishstatutebook.ie/eli/2021/act/32/enacted/en/print; accessed 21/11/2022.
+<sup>9</sup> https://www.irishstatutebook.ie/eli/2021/act/32/enacted/en/print; accessed 21/11/2022.
 
-10 Climate Action Plan 2021
+<sup>10</sup> Climate Action Plan 2021
 
-11 In 2019, transport was responsible for 20.4% of national greenhouse gas emissions, with a drop of 15.7% in 2020 due to the impacts of Covid restrictions on travel. With the lifting of restrictions, transport emissions have once again started to climb towards pre-pandemic levels, with increases across the whole road network in the first quarter of 2022.
+<sup>11</sup> In 2019, transport was responsible for 20.4% of national greenhouse gas emissions, with a drop of 15.7% in 2020 due to the impacts of Covid restrictions on travel. With the lifting of restrictions, transport emissions have once again started to climb towards pre-pandemic levels, with increases across the whole road network in the first quarter of 2022.
 
 The 'Avoid, Shift, Improve' approach prioritises sustainable mobility. As part of the 'Improve' element, electrification has been identified as having a key role in decarbonising transport. Together with increasing walking and cycling (active travel), expanding the use of public transport, and reducing the number of fossilfuelled trips, replacing internal combustion engines with renewable electric technologies will contribute to a significant reduction in greenhouse gases. As well as lowering carbon emissions, electrification of the vehicle fleet offers a pathway to zero tailpipe air-pollutant emissions. Benefits include improved air quality and reduced noise pollution, particularly in our cities and towns.
 
@@ -282,11 +282,11 @@ by 2030. The Fit for 55 package was submitted to the European Council in July 20
 
 Within the Fit for 55 package, the EU Commission proposed to revise rules on CO2 emissions for cars and vans. The proposal introduces increased EU-wide reduction targets for 2030 and sets a new target of 100% for 2035. In practice, this means that from 2035 it will no longer be possible to place cars or vans with an internal combustion engine on the market in the EU. The Council adopted its general approach on the proposal in June 2022, and an agreement with the European Parliament was reached in October 2022. The agreement will now have to be formally adopted by the two institutions.
 
-Under the National Development Plan12, the electrification of the vehicle fleet has been identified as a strategic investment priority for transport, with an aim to have approximately 30% of the vehicle fleet electrified by 2030.
+Under the National Development Plan<sup>12</sup>, the electrification of the vehicle fleet has been identified as a strategic investment priority for transport, with an aim to have approximately 30% of the vehicle fleet electrified by 2030.
 
-In Ireland, our national EV infrastructure systems will also be shaped by updated EU legal structures and new guidelines that will be drawn up as part of the Fit for 5516 package to help member states reach their carbon emissions reduction targets.
+In Ireland, our national EV infrastructure systems will also be shaped by updated EU legal structures and new guidelines that will be drawn up as part of the Fit for 55<sup>16</sup> package to help member states reach their carbon emissions reduction targets.
 
-Having an effective and reliable charging network is an essential part of enabling drivers to make the switch to electric vehicles. It is also an essential part of ensuring just and equal access to EVs across Ireland, including in rural areas13. This strategy is intended as a tool to deliver this infrastructure, and its remit is clearly set out in Action 27114 of the Climate Action Plan, which is to:
+Having an effective and reliable charging network is an essential part of enabling drivers to make the switch to electric vehicles. It is also an essential part of ensuring just and equal access to EVs across Ireland, including in rural areas<sup>13</sup>. This strategy is intended as a tool to deliver this infrastructure, and its remit is clearly set out in Action 271<sup>14</sup> of the Climate Action Plan, which is to:
 
 ### Alternative Fuels Infrastructure Regulation
 
@@ -302,25 +302,25 @@ At an EU level, the upcoming Alternative Fuels Infrastructure Regulation (AFIR) 
 
 #### 1.1.2 EU 'Fit for 55'
 
-National targets for infrastructure provision will be set through the proposed AFIR17, and through refuelling requirements mandated for the EU's
+National targets for infrastructure provision will be set through the proposed AFIR<sup>17</sup>, and through refuelling requirements mandated for the EU's
 
 'Fit for 55'15 refers to the EU's target of reducing net greenhouse gas emissions by at least 55%
 
-12 Govt of Ireland (2021) National Development Plan 2021-2030, p. 130.
+<sup>12</sup> Govt of Ireland (2021) National Development Plan 2021-2030, p. 130.
 
-13 gov.ie - Our Rural Future: Rural Development Policy 2021-2025 (www.gov.ie) Page 16
+<sup>13</sup> gov.ie - Our Rural Future: Rural Development Policy 2021-2025 (www.gov.ie) Page 16
 
-14 Climate Action Plan 2021
+<sup>14</sup> Climate Action Plan 2021
 
-15 https://www.consilium.europa.eu/en/policies/green-deal/fit-for-55-the-eu-plan-for-a-green-transition/
+<sup>15</sup> https://www.consilium.europa.eu/en/policies/green-deal/fit-for-55-the-eu-plan-for-a-green-transition/
 
-16 https://www.consilium.europa.eu/en/policies/green-deal/eu-plan-for-a-green-transition/
+<sup>16</sup> https://www.consilium.europa.eu/en/policies/green-deal/eu-plan-for-a-green-transition/
 
-17 The Alternative Fuels Infrastructure Regulation (AFIR) has been proposed as a revision of the in-force Alternative Fuels Infrastructure Directive (2014/94/EU). The European Council proposal: https://www.consilium.europa.eu/en/press/press-releases/2022/06/02/fit-for-55-package-counciladopts-its-position-on-three-texts-relating-to-the-transport-sector/ & European Parliament proposal: https://www.europarl.europa.eu/doceo/ document/TA-9-2022-0368\_EN.html
+<sup>17</sup> The Alternative Fuels Infrastructure Regulation (AFIR) has been proposed as a revision of the in-force Alternative Fuels Infrastructure Directive (2014/94/EU). The European Council proposal: https://www.consilium.europa.eu/en/press/press-releases/2022/06/02/fit-for-55-package-counciladopts-its-position-on-three-texts-relating-to-the-transport-sector/ & European Parliament proposal: https://www.europarl.europa.eu/doceo/ document/TA-9-2022-0368\_EN.html
 
 in the period to 2025 to support investment in EV charging infrastructure.
 
-main transport corridor network, the Trans-European Transport Network (TEN-T)18.
+main transport corridor network, the Trans-European Transport Network (TEN-T)<sup>18</sup>.
 
 Both the AFIR and the aligned associated targets for total publicly-accessible charging power output and TEN-T targets are currently being negotiated. When agreement is reached, these frameworks will specify national EV charge point targets for Ireland, including the numbers and types of charge points required and the types of places in which these charge points are to be located. This strategy is intended to provide the framework through which these obligations, once settled, can be delivered.
 
@@ -332,7 +332,7 @@ Securing an early transition to zero/low-emission vehicles in the private and pu
 
 *Pages 19–19*
 
-The National Sustainable Mobility Policy20 (published in April 2022) sets out a strategic framework to 2030 for active travel and public transport. The framework supports Ireland's overall requirement to achieve a 51% reduction in carbon emissions by the end of this decade.
+The National Sustainable Mobility Policy<sup>20</sup> (published in April 2022) sets out a strategic framework to 2030 for active travel and public transport. The framework supports Ireland's overall requirement to achieve a 51% reduction in carbon emissions by the end of this decade.
 
 ### Renewable Energy Directive
 
@@ -342,7 +342,7 @@ The Renewable Energy Directive is the legal framework for the development of ren
 
 While this policy does not directly cover the provision of public charging infrastructure, it is key that the EV Charging Infrastructure Strategy aligns with its principles and targets. These include shifting away from the private car to greater use of active travel and public transport as part of the overall 'Avoid, Shift, Improve' principle.
 
-Since its introduction in 2009, the ambition and measures in the directive have been reviewed several times in order to deliver the urgent emission cuts required. The latest proposed revision is now being considered by the European Council and the European Parliament, and it is expected to be adopted by first quarter 202319.
+Since its introduction in 2009, the ambition and measures in the directive have been reviewed several times in order to deliver the urgent emission cuts required. The latest proposed revision is now being considered by the European Council and the European Parliament, and it is expected to be adopted by first quarter 2023<sup>19</sup>.
 
 The scale of behavioural change required to achieve these targets is transformational and unprecedented. Therefore, it will be key to understand how the implementation of the National Sustainable Mobility Policy will impact on accelerating trends, urban development, user behaviours, and, consequently, on public charging infrastructure needs.
 
@@ -356,35 +356,35 @@ Some plans are already under consideration, such as the provision of e-Mobility 
 
 In the National Development Plan 2021, funding for vehicle electrification has been included in the €1bn that has been allocated to specific carbon-reduction measures. It allows for €100m
 
-18 The EU's Trans-European Transport Network (TEN-T) policy aims to build an effective, multimodal transport network across the EU. The development of the TEN-T is based on identifying the transport infrastructure in Member States that has 'high added value at the European level and that should be part of the TEN-T network'.
+<sup>18</sup> The EU's Trans-European Transport Network (TEN-T) policy aims to build an effective, multimodal transport network across the EU. The development of the TEN-T is based on identifying the transport infrastructure in Member States that has 'high added value at the European level and that should be part of the TEN-T network'.
 
-19 https://energy.ec.europa.eu/topics/renewable-energy/renewable-energy-directive-targets-and-rules/renewable-energy-directive\_en
+<sup>19</sup> https://energy.ec.europa.eu/topics/renewable-energy/renewable-energy-directive-targets-and-rules/renewable-energy-directive\_en
 
-20 Ireland's new Sustainable Mobility Policy is a Priority in our Climate and Energy Use Plans For the Future - MerrionStreet
+<sup>20</sup> Ireland's new Sustainable Mobility Policy is a Priority in our Climate and Energy Use Plans For the Future - MerrionStreet
 
-Climate Action and Low Carbon Development (Amendment) Act 202123. These will include both mitigation and adaptation measures and will be updated every five years. Local Authority Development Plans must be aligned with their Climate Action Plans.
+Climate Action and Low Carbon Development (Amendment) Act 2021<sup>23</sup>. These will include both mitigation and adaptation measures and will be updated every five years. Local Authority Development Plans must be aligned with their Climate Action Plans.
 
 ### Public Sector Leadership
 
 *Pages 20–20*
 
-The public sector will lead by example in meeting EV targets under the CAP by promoting the delivery of EV charging infrastructure through Green Public Procurement, through climate mandates (underpinned by national public sector energy-efficiency obligations)21, and through the recast Clean Vehicles Directive, which was transposed into Irish law in 202122. A Public Procurement Framework for charging infrastructure for public sector fleets will also be developed.
+The public sector will lead by example in meeting EV targets under the CAP by promoting the delivery of EV charging infrastructure through Green Public Procurement, through climate mandates (underpinned by national public sector energy-efficiency obligations)<sup>21</sup>, and through the recast Clean Vehicles Directive, which was transposed into Irish law in 2021<sup>22</sup>. A Public Procurement Framework for charging infrastructure for public sector fleets will also be developed.
 
 ### Shared Island
 
 *Pages 20–21*
 
-As part of the Shared Island initiative, and supported through the Shared Island Fund, the Government will work through all-island partnerships to explore and implement the provision of targeted EV charging infrastructure. This will benefit communities and increase access to EVs across the island of Ireland, with cobenefits across other sectors such as tourism and heritage.
+As part of the Shared Island initiative, and supported through the Shared Island Fund, the Government will work through all-island partnerships to explore and implement the provision of targeted EV charging infrastructure. This will benefit communities and increase access to EVs across the island of Ireland, with co-benefits across other sectors such as tourism and heritage.
 
-As part of its Climate Action Mandate, a public body will be required to procure only zeroemission vehicles from the end of 2022. This will enable Ireland to go beyond the requirements of the Clean Vehicles Directive and act as an international leader in this area. Public sector procurement contracts for delivery and haulage should specify zero emissions vehicles where possible.
+As part of its Climate Action Mandate, a public body will be required to procure only zero-emission vehicles from the end of 2022. This will enable Ireland to go beyond the requirements of the Clean Vehicles Directive and act as an international leader in this area. Public sector procurement contracts for delivery and haulage should specify zero emissions vehicles where possible.
 
 The Government will also work to promote the parallel development of aligned standards and the use of interoperable technologies and digital systems on the island. This will help to capture and exploit benefits arising from expected renewable energy alignment on both sides of the border. In border regions and along major transport corridors, it will also deliver efficiencies in meeting the requirement for EV charge points.
 
 At local level, local authorities will also need to prepare individual Climate Action Plans (to be in place by March 2024) as part of the
 
-21 https://www.seai.ie/business-and-public-sector/public-sector/public-sector-energy-programme/obligations-and-targets/
+<sup>21</sup> https://www.seai.ie/business-and-public-sector/public-sector/public-sector-energy-programme/obligations-and-targets/
 
-22 https://www.irishstatutebook.ie/eli/2021/si/381/made/en/pdf
+<sup>22</sup> https://www.irishstatutebook.ie/eli/2021/si/381/made/en/pdf
 
 ![23 Climate Action and Low Carbon Development (Amendment) Act 2021 (irishstatutebook.ie) amendment 16](assets/p020-f01.webp)
 ![](assets/p021-f01.webp)
@@ -397,7 +397,7 @@ At local level, local authorities will also need to prepare individual Climate A
 
 #### Minister's Foreword
 
-**The Government is deeply committed to its efforts to decarbonise private transport. I firmly believe that**  **through our collective efforts, we can deliver on our climate objectives. The National Development Plan**  **dedicates €1bn towards decarbonisation of transport in the period up to 2030. This funding will assist**  **the transport sector to reduce its carbon emissions and to transform our communities into healthier**  **places to live.**
+**The Government is deeply committed to its efforts to decarbonise private transport. I firmly believe that through our collective efforts, we can deliver on our climate objectives. The National Development Plan dedicates €1bn towards decarbonisation of transport in the period up to 2030. This funding will assist the transport sector to reduce its carbon emissions and to transform our communities into healthier places to live.**
 
 In doing so, we welcome the opportunity to work alongside the public sector, industry, and the private citizen in the shared delivery of a publicly-accessible infrastructure network. Given the current strong rates of EV adoption in the Irish market, it is clear that the next three years will be pivotal, with a rapid expansion of the charging network needed to match increasing demand. This will bring significant investment opportunities within the Irish market as work begins to expand the existing network and new technologies are embraced.
 
@@ -421,7 +421,7 @@ Through initiatives such as the Shared Island Fund and the Just Transition Fund,
 
 **Principles**
 
-**This strategy is based on a set of fundamental principles that underpin the rollout of EV**  **charging infrastructure over the coming decade. These principles exist against the backdrop**  **of climate change, the urgent need to decarbonise the Irish transport system, and the**  **opportunity to maximise the benefits of the electric mobility transition for all citizens.**  **They aim to make EV charging possible for everyone, regardless of income, age, health, or**  **location.**
+**This strategy is based on a set of fundamental principles that underpin the rollout of EV charging infrastructure over the coming decade. These principles exist against the backdrop of climate change, the urgent need to decarbonise the Irish transport system, and the opportunity to maximise the benefits of the electric mobility transition for all citizens. They aim to make EV charging possible for everyone, regardless of income, age, health, or location.**
 
 infrastructure is undertaken in a way that considers the wider sustainable-transport system. The Government's new Sustainable Mobility Policy will set out a roadmap for the transition to sustainable transport systems and technologies in the coming decade.
 
@@ -429,17 +429,17 @@ infrastructure is undertaken in a way that considers the wider sustainable-trans
 
 *Pages 22–23*
 
-As part of the 'Avoid, Shift, Improve' approach24, it is key that for those journeys where the only option is to travel by private car, their carbon footprint can be improved by using an electric vehicle. Electric vehicles will have an important part to play in transforming the Irish transport system into one that is clean, green, and sustainable. This improved system will support communities and economic growth as we move towards a net zero carbon future.
+As part of the 'Avoid, Shift, Improve' approach<sup>24</sup>, it is key that for those journeys where the only option is to travel by private car, their carbon footprint can be improved by using an electric vehicle. Electric vehicles will have an important part to play in transforming the Irish transport system into one that is clean, green, and sustainable. This improved system will support communities and economic growth as we move towards a net zero carbon future.
 
 The provision of electric vehicle charging infrastructure will align with this roadmap, recognising that sustainable mobility will not be a one-size-fits-all model. Instead, it will develop and evolve to reflect local needs and circumstances. These will include whether vehicle users live in rural or urban settings, whether they live in houses or apartments, what access they have to public transport options, and whether they can use active travel to move around.
 
 The projected increase in the number of EVs (alongside the rollout of associated infrastructure) will not occur in isolation. It will happen as part of a wider transformation that will see more people walking and cycling to their destinations. This transformation should also involve more use of public transport and new shared car initiatives (such as car clubs) in preference to car ownership.
 
-#### **2.2. Principle 2: EV charging** **infrastructure will work for** **everyone, regardless of age,** **health, income, or other needs**
+#### 2.2. Principle 2: EV charging infrastructure will work for everyone, regardless of age, health, income, or other needs
 
 A fully-inclusive EV charging infrastructure network will work for everyone, regardless of age, health, income, or other needs. This will ensure a fair and equitable transition to large-scale EV use.
 
-To support this mobility transformation, the ways in which our cities, towns, and transport networks are designed, built, and used will change. This will happen as part of a wider prioritisation of sustainability and climate-friendly policies. With sustainability will come co-benefits such as improved air quality, lower noise pollution, and healthier environments. These will support progress towards achieving a better life for all as set out in the United Nations Sustainable Development Goals (SDGs)25.
+To support this mobility transformation, the ways in which our cities, towns, and transport networks are designed, built, and used will change. This will happen as part of a wider prioritisation of sustainability and climate-friendly policies. With sustainability will come co-benefits such as improved air quality, lower noise pollution, and healthier environments. These will support progress towards achieving a better life for all as set out in the United Nations Sustainable Development Goals (SDGs)<sup>25</sup>.
 
 To ensure access for all citizens, a set of Accessibility Standards, specifically focused on EV charging infrastructure, will be developed. These standards will ensure that principles of universal access and universal design are considered at all stages of EV infrastructure development, from planning and design stages to operation and use.
 
@@ -447,15 +447,15 @@ It will be important that both the planning of and investment in electric vehicl
 
 Additionally, EV charging infrastructure needs to be accessible, safe, and secure for all members
 
-24 https://www.transformative-mobility.org/assets/publications/ASI\_TUMI\_SUTP\_iNUA\_No-9\_April-2019.pdf
+<sup>24</sup> https://www.transformative-mobility.org/assets/publications/ASI\_TUMI\_SUTP\_iNUA\_No-9\_April-2019.pdf
 
-25 Particularly UN SDG 3 'Good health and well-being', SDG 7 'Affordable and clean energy', SDG 9 'Industry, Innovation and infrastructure', SDG 11 'Sustainable cities and communities' and SDG 13 'Climate action'; for more information on the SDGs see https://sdgs.un.org/goals and https:// irelandsdg.geohive.ie/.
+<sup>25</sup> Particularly UN SDG 3 'Good health and well-being', SDG 7 'Affordable and clean energy', SDG 9 'Industry, Innovation and infrastructure', SDG 11 'Sustainable cities and communities' and SDG 13 'Climate action'; for more information on the SDGs see https://sdgs.un.org/goals and https:// irelandsdg.geohive.ie/.
 
 of the population. This means that decisions around the siting and location of EV charging infrastructure should always take into account the potential impact on users and the wider public. Issues such as seclusion, lighting, and safety, together with the potential creation of new hazards to other road users such as pedestrians or cyclists, should be carefully considered at all the stages of the decision-making process.
 
-to that seen in other European countries such as Norway27, the Netherlands28, or the United Kingdom29. In these countries, most early-adopter charging is done at home.
+to that seen in other European countries such as Norway<sup>27</sup>, the Netherlands<sup>28</sup>, or the United Kingdom<sup>29</sup>. In these countries, most early-adopter charging is done at home.
 
-Approximately three quarters of Irish car owners have access to private off-street parking with the option of installing lower-power charge points (c. 3.4 kW-7 kW) that can be connected to domestic electricity supplies30. Home charging allows electric vehicles to be parked, plugged in, and left to charge overnight, with the possibility of benefitting from lower night-rate electricity prices.
+Approximately three quarters of Irish car owners have access to private off-street parking with the option of installing lower-power charge points (c. 3.4 kW-7 kW) that can be connected to domestic electricity supplies<sup>30</sup>. Home charging allows electric vehicles to be parked, plugged in, and left to charge overnight, with the possibility of benefitting from lower night-rate electricity prices.
 
 The strategic siting of rural EV charge points will support the transition to electric car use in areas of low population density. Moreover, the strategic planning of EV schemes will be extended, both nationally and on an all-island basis, in order to calibrate the provision of charging infrastructure from a just transition perspective. This will not only include rural areas or locations where making the business case for investment is more challenging, but also other underserved areas lacking public transport provision or other travel alternatives.
 
@@ -471,31 +471,31 @@ The need for a reliable EV infrastructure to support the tourism industry will a
 
 *Pages 23–24*
 
-Home-charging solutions will also offer opportunities to help balance demand on the grid. For example31, dynamic power-management systems will allow existing power to be shared across more charging points. This will enable more
+Home-charging solutions will also offer opportunities to help balance demand on the grid. For example<sup>31</sup>, dynamic power-management systems will allow existing power to be shared across more charging points. This will enable more
 
-Home charging is the most cost-effective and convenient way of charging electric vehicles in Ireland. It currently accounts for c. 80% of EV charging sessions26, a pattern comparable
+Home charging is the most cost-effective and convenient way of charging electric vehicles in Ireland. It currently accounts for c. 80% of EV charging sessions<sup>26</sup>, a pattern comparable
 
-26 Dept of Transport (2021) Electric Vehicle Policy Pathway Working Group Report, p 20.
+<sup>26</sup> Dept of Transport (2021) Electric Vehicle Policy Pathway Working Group Report, p 20.
 
-27 Govt of Ireland (2019) Low Emission Vehicle Taskforce Phase 2 Report, pp. 57-59.
+<sup>27</sup> Govt of Ireland (2019) Low Emission Vehicle Taskforce Phase 2 Report, pp. 57-59.
 
-28 Netherlands Ministry of Economic Affairs (2017) Vision on the charging infrastructure for electric transport, pp. 9-10.
+<sup>28</sup> Netherlands Ministry of Economic Affairs (2017) Vision on the charging infrastructure for electric transport, pp. 9-10.
 
-29 ICCT (2020) Fulfilling electric vehicle charging infrastructure needs in Greater London and its boroughs, p. 3, p. 6.
+<sup>29</sup> ICCT (2020) Fulfilling electric vehicle charging infrastructure needs in Greater London and its boroughs, p. 3, p. 6.
 
-30 Govt of Ireland (2017) National policy framework for alternative fuels infrastructure for transport in Ireland 2017-2030, p. 40
+<sup>30</sup> Govt of Ireland (2017) National policy framework for alternative fuels infrastructure for transport in Ireland 2017-2030, p. 40
 
-31 https://blog.wallbox.com/en-ie/benefits-of-smart-charging/
+<sup>31</sup> https://blog.wallbox.com/en-ie/benefits-of-smart-charging/
 
-benefits as the home-charging option. Residential charge points should replicate the home-charging pattern of charging vehicles at night, during offpeak periods, and at a lower cost. There is an onus on national and local government to facilitate the provision of these charging solutions for citizens who do not have access to a home charge point.
+benefits as the home-charging option. Residential charge points should replicate the home-charging pattern of charging vehicles at night, during off-peak periods, and at a lower cost. There is an onus on national and local government to facilitate the provision of these charging solutions for citizens who do not have access to a home charge point.
 
 vehicles to charge simultaneously at a slower pace, without having to install additional charging points. There is also the possibility of Vehicle-to-Grid (V2G) energy-management systems. These allow plugged-in EVs to act as back-up battery storage and feed energy back into the grid at certain times to balance demand.
 
-- M **Residential on-street charge points:** It is expected that as growing numbers of people switch to EVs, there will be an increased need for publicly-accessible and on-street (c. 7 kW) charge points to cater for those who do not have access to private off-street parking and cannot charge their vehicles at home33.
-- M **Shared Charging:** Shared-charging solutions, whereby EV owners can rent out the use of their personal home charge point, can provide a low-cost, easy-to-deliver charging solution for EV owners without access to a driveway.
-- M **Destination charge points:** The provision of EV charge points at destinations such as sports
+- <sup>M</sup> **Residential on-street charge points:** It is expected that as growing numbers of people switch to EVs, there will be an increased need for publicly-accessible and on-street (c. 7 kW) charge points to cater for those who do not have access to private off-street parking and cannot charge their vehicles at home<sup>33</sup>.
+- <sup>M</sup> **Shared Charging:** Shared-charging solutions, whereby EV owners can rent out the use of their personal home charge point, can provide a low-cost, easy-to-deliver charging solution for EV owners without access to a driveway.
+- <sup>M</sup> **Destination charge points:** The provision of EV charge points at destinations such as sports
 
-Similarly, for commercial vehicles such as electric vans and light trucks (as well as heavier, battery– fuelled electric trucks when these become more commonly available32), private charging in depots will remain the most cost-effective and common form of charging.
+Similarly, for commercial vehicles such as electric vans and light trucks (as well as heavier, battery– fuelled electric trucks when these become more commonly available<sup>32</sup>), private charging in depots will remain the most cost-effective and common form of charging.
 
 ### Principle 4: Options will be provided for those who cannot charge at home
 
@@ -511,9 +511,9 @@ investment and assets. It will allow employment and economic opportunities to be
 
 As EV uptake increases and becomes more mainstream in Ireland, it is anticipated that there will be a collective shift in public understanding about how private vehicles are refuelled. The existing model of visiting petrol forecourts will shift to one where refuelling (or, in fact, charging) is primarily done at home. Depending on individual travel needs, only a small amount of top-up charging may be required. In effect, EV drivers can depart their place of residence with the equivalent of a 'full tank' daily, without ever needing to visit a public charge point.
 
-- M **En-route charge points:** Increased provision of publicly-accessible high-powered (c. > 100 kW) charge points will also be needed to cater for drivers making longer journeys, such as between cities or along the National Roads Network.
-- M **Fast Taxi-Charging Hubs:** To support the greening of the taxi fleet, a number of dedicated fast taxi-charging hubs will be required to enable drivers to quickly charge and go.
-- M **Publicly-accessible heavy-duty-vehicle**  **charge points:** A minimum number of publiclyaccessible high-powered charge points will also be required to meet the future charging needs of heavy-duty electric vehicles such as large goods trucks. This number will be set out in the revised Alternative Fuels Infrastructure Regulation and will be dictated by Irelandspecific market needs and freight transport patterns.
+- <sup>M</sup> **En-route charge points:** Increased provision of publicly-accessible high-powered (c. > 100 kW) charge points will also be needed to cater for drivers making longer journeys, such as between cities or along the National Roads Network.
+- <sup>M</sup> **Fast Taxi-Charging Hubs:** To support the greening of the taxi fleet, a number of dedicated fast taxi-charging hubs will be required to enable drivers to quickly charge and go.
+- <sup>M</sup> **Publicly-accessible heavy-duty-vehicle charge points:** A minimum number of publicly-accessible high-powered charge points will also be required to meet the future charging needs of heavy-duty electric vehicles such as large goods trucks. This number will be set out in the revised Alternative Fuels Infrastructure Regulation and will be dictated by Ireland-specific market needs and freight transport patterns.
 
 At present, research into perceptions about the existing charging network indicates that, for the most part, private citizens consider there to be an insufficient supply of publicly-accessible charge points to meet the current level of demand. One of the key objectives of this strategy is to address the possible range and charger anxiety of early EV adopters and to provide confidence to potential users regarding their charging options. This is particularly important for those who cannot charge at home. With this shift to private refuelling/charging behaviour as EVs become more mainstream, there will be an equivalent shift in public perceptions regarding the frequency of recharging and dependence on public charging points.
 
@@ -521,9 +521,9 @@ At present, research into perceptions about the existing charging network indica
 
 *Pages 25–27*
 
-#### **2.5 Principle 5: Across the EV** **charging network, EV charging** **systems will be interoperable and** **as simple as possible to use**
+#### 2.5 Principle 5: Across the EV charging network, EV charging systems will be interoperable and as simple as possible to use
 
-To cater for this range of needs, and to ensure that the solutions are as cost-effective as possible, varying business cases and models will apply34. These will be supported by analysis of locations, demand, grid capacity, local planning, housing, and fleet ownership conditions. Future development policies will also be considered.
+To cater for this range of needs, and to ensure that the solutions are as cost-effective as possible, varying business cases and models will apply<sup>34</sup>. These will be supported by analysis of locations, demand, grid capacity, local planning, housing, and fleet ownership conditions. Future development policies will also be considered.
 
 Ensuring interoperability and simple charging interfaces will be a crucial part of developing a fast, reliable, and easy-to-use charging network, facilitating market growth.
 
@@ -531,11 +531,11 @@ Provision of publicly-accessible charging infrastructure will also respond to te
 
 At an EU level, the upcoming Alternative Fuels Infrastructure Regulation will lay down common technical specifications and requirements
 
-34 Publications Office of the EU (2020) State of the art on alternative fuels transport systems in the European Union, p. 262; Ryan et al. (2018) The state of play in electric vehicle charging services: global trends with insight for Ireland, UCD Energy Institute Report.
+<sup>34</sup> Publications Office of the EU (2020) State of the art on alternative fuels transport systems in the European Union, p. 262; Ryan et al. (2018) The state of play in electric vehicle charging services: global trends with insight for Ireland, UCD Energy Institute Report.
 
 regarding transparent user information, data provision and sharing, and payment requirements. Once in force, these will ensure a seamless and easy charging experience.
 
-can communicate with each other. Ireland-specific studies in this area35 have identified certain key elements that can maximise interoperability. These include the selection of standard connectors (which have now also been adopted at EU level) and charge points, and the development of interoperable hardware and software solutions. The simpler and easier to use these systems are, the more people will be able to use them.
+can communicate with each other. Ireland-specific studies in this area<sup>35</sup> have identified certain key elements that can maximise interoperability. These include the selection of standard connectors (which have now also been adopted at EU level) and charge points, and the development of interoperable hardware and software solutions. The simpler and easier to use these systems are, the more people will be able to use them.
 
 On the island of Ireland, interoperability of charging infrastructure and systems is also a significant consideration. This is due to the integrated all-island nature of the energy sectors both north and south of the border, and the significant cross-border movement of people and freight.
 
@@ -543,9 +543,9 @@ Interoperability will therefore be a key requirement in the development and roll
 
 In practice, interoperability involves developing and applying common standards for physical connection points, and ensuring that digital interfaces and operating systems recognise and
 
-##### **Principle 1:** EV infrastructure will form part of a wider sustainable transport network **Electric** **Mobility** **Transition for** **All Citizens** **Principle 2:** EV charging infrastructure will work for everyone, regardless of age, health, income, or other needs **Principle 3:** For the majority of EV users, home charging will remain the main solution **Principle 4:** Options will be provided for those who cannot charge at home **Principle 5:** Across the EV charging network, EV charging systems will be interoperable and as simple as possible to use
+##### **Principle 1:** EV infrastructure will form part of a wider sustainable transport network **Electric Mobility Transition for All Citizens Principle 2:** EV charging infrastructure will work for everyone, regardless of age, health, income, or other needs **Principle 3:** For the majority of EV users, home charging will remain the main solution **Principle 4:** Options will be provided for those who cannot charge at home **Principle 5:** Across the EV charging network, EV charging systems will be interoperable and as simple as possible to use
 
-35 E.g. ESB Networks (2018) Preparing for electric vehicles on the Irish distribution system. Pilot study report. CRU18220-ESB-Networks-EV-Pilot-Project-Summary-Report-2.pdf
+<sup>35</sup> E.g. ESB Networks (2018) Preparing for electric vehicles on the Irish distribution system. Pilot study report. CRU18220-ESB-Networks-EV-Pilot-Project-Summary-Report-2.pdf
 
 ![](assets/p027-f01.webp)
 
@@ -555,9 +555,9 @@ In practice, interoperability involves developing and applying common standards 
 
 *Pages 11–12*
 
-#### **What will this Strategy do?**
+#### What will this Strategy do?
 
-**This strategy is a pathway for delivery of electric vehicle (EV) charge point infrastructure. Such**  **infrastructure will support the delivery of the Climate Action Plan ambition of almost a million EVs on**  **Irish roads by 2030. The strategy will also help to ensure that EV charge point infrastructure provision**  **remains ahead of demand.**
+**This strategy is a pathway for delivery of electric vehicle (EV) charge point infrastructure. Such infrastructure will support the delivery of the Climate Action Plan ambition of almost a million EVs on Irish roads by 2030. The strategy will also help to ensure that EV charge point infrastructure provision remains ahead of demand.**
 
 This strategy reflects the urgent need for action to address climate change and the need for a strategic and just transition to sustainable ways of travelling. It considers the different charging needs of urban and rural communities. It also takes into account the current trajectory of EV uptake and the increasing demand that will be placed on electricity distribution networks as more car users switch to electric options.
 
@@ -565,7 +565,7 @@ to meet the needs of citizens to 2030, the finer detail is mainly focused on the
 
 The Government, through the National Development Plan, has allocated €100m in the period to 2025 to support investment in EV charging infrastructure. It is anticipated that this will leverage multiples of that figure in private funding, all of which will help to deliver the strategy.
 
-In the coming years, as EVs become mainstream, we expect to see increasing uptake of homecharging solutions for EV owners, as well as an increased demand for a seamless public charging network.
+In the coming years, as EVs become mainstream, we expect to see increasing uptake of home-charging solutions for EV owners, as well as an increased demand for a seamless public charging network.
 
 In order to coordinate and oversee the delivery of the strategy, the Zero Emission Vehicles Ireland (ZEVI) office was established in July 2022. This office sits within the Department of Transport and reports regularly to the Minister.
 
@@ -588,7 +588,7 @@ by 2025. Collaboration and engagement with the haulage sector and other key stak
 - Home/apartment charging AC, off-peak charging to be encouraged.
 - Residential neighbourhood charging AC, replicating off-peak charging options for people without access to a home charge point.
 - Destination charging AC or DC, depending on the type of destination.
-- Motorway/en-route charging DC highpowered charging at highest charge power capacities.
+- Motorway/en-route charging DC high-powered charging at highest charge power capacities.
 
 ### What will be delivered
 
@@ -596,7 +596,7 @@ by 2025. Collaboration and engagement with the haulage sector and other key stak
 
 Currently, the majority of EV charging (c.80%) is done at home, and access to and installation of home-charging infrastructure is relatively well established in Ireland. A more significant gap exists in relation to the provision of publicly-accessible charging infrastructure. The demand for this will grow as EV uptake increases in Ireland.
 
-The strategy focuses on the provision of publiclyaccessible charging infrastructure for electric cars and light-duty vehicles. The strategy also addresses the needs of heavy-duty vehicles as required by EU regulations. It identifies four main categories
+The strategy focuses on the provision of publicly-accessible charging infrastructure for electric cars and light-duty vehicles. The strategy also addresses the needs of heavy-duty vehicles as required by EU regulations. It identifies four main categories
 
 ![](assets/p012-f01.webp)
 
@@ -606,13 +606,13 @@ The strategy focuses on the provision of publiclyaccessible charging infrastruct
 
 *Pages 28–31*
 
-**The widespread use of electric vehicles will place more pressure than ever on Ireland's**  **electricity network. Nonetheless, this is a challenge that must be faced in order to meet our**  **country's climate goals. In-depth planning will be needed as well as detailed consultation**  **with energy providers and network operators. However, a range of smart technological**  **advancements will also play a part in making sure the grid can cope with the surge in**  **charging demand.**
+**The widespread use of electric vehicles will place more pressure than ever on Ireland's electricity network. Nonetheless, this is a challenge that must be faced in order to meet our country's climate goals. In-depth planning will be needed as well as detailed consultation with energy providers and network operators. However, a range of smart technological advancements will also play a part in making sure the grid can cope with the surge in charging demand.**
 
 #### Current Charging Network
 
-where up to 42% of citizens do not have the facility to access a home charger39.
+where up to 42% of citizens do not have the facility to access a home charger<sup>39</sup>.
 
-With a charging network of approximately 1,700 publicly-available charge points36, Ireland is currently behind the EU average in infrastructure provision. Across the EU, there is an average of 73 charging points per 100,000 inhabitants. However, this is very unevenly distributed and only 8 countries surpass this ratio: Austria, Belgium, Denmark, Finland, Germany, Luxembourg, the Netherlands, and Sweden37.
+With a charging network of approximately 1,700 publicly-available charge points<sup>36</sup>, Ireland is currently behind the EU average in infrastructure provision. Across the EU, there is an average of 73 charging points per 100,000 inhabitants. However, this is very unevenly distributed and only 8 countries surpass this ratio: Austria, Belgium, Denmark, Finland, Germany, Luxembourg, the Netherlands, and Sweden<sup>37</sup>.
 
 Based on the rapidly-growing number of EVs in Ireland, we are also behind EU averages when looking at the number of EVs per charge point installed. However, there are other valid ways to compare. The gap is narrower, for example, when comparing the number of EVs per DC rapid charge point (>50 kW). The European average is 147, while in Ireland we have 207 EVs per DC rapid charge point (>50 kW).
 
@@ -620,10 +620,10 @@ Based on the rapidly-growing number of EVs in Ireland, we are also behind EU ave
 
 Ireland has a range of unique geographical and socioeconomic characteristics. These characteristics frame both the challenges and opportunities of improving our charging network. They include:
 
-- M Relatively short distances between major Irish cities and towns, and a relatively short geographical distance on the island;
-- M A temperate climate;
-- M A high amount of and potential for renewable electricity;
-- M A high percentage of homes with driveways.
+- <sup>M</sup> Relatively short distances between major Irish cities and towns, and a relatively short geographical distance on the island;
+- <sup>M</sup> A temperate climate;
+- <sup>M</sup> A high amount of and potential for renewable electricity;
+- <sup>M</sup> A high percentage of homes with driveways.
 
 Overall, these factors make Ireland an ideal location for successful widespread use of electric vehicle technology.
 
@@ -631,13 +631,13 @@ While it is important to benchmark ourselves against other markets, it is also k
 
 Part of the reason for Ireland having fewer charge points in comparison to the European average is likely to be the greater access to home charging solutions in Ireland than across Europe,
 
-36 European Alternative Fuels Observatory/Ireland/Infrastructure (September 22)
+<sup>36</sup> European Alternative Fuels Observatory/Ireland/Infrastructure (September 22)
 
-37 ChargeUp Europe, State of the Industry Insights into the Electric Vehicle Charging Infrastructure Ecosystem
+<sup>37</sup> ChargeUp Europe, State of the Industry Insights into the Electric Vehicle Charging Infrastructure Ecosystem
 
-38 European Alternative Fuels Observatory. Battery Electric Vehicles or BEVs licensed, last update 30 Sept 2022.
+<sup>38</sup> European Alternative Fuels Observatory. Battery Electric Vehicles or BEVs licensed, last update 30 Sept 2022.
 
-39 McKinsey Article: Europe's EV opportunity—and the charging infrastructure needed to meet it
+<sup>39</sup> McKinsey Article: Europe's EV opportunity—and the charging infrastructure needed to meet it
 
 - BEVs/PHEVs (1 kW of charging per BEV and 0.66 kW per PHEV). This is to incentivise the uptake of light-duty electric vehicles.
 - **2.** A minimum coverage of publicly-accessible charging points (dedicated to light-duty vehicles) is in place on the national motorway network by the end of 2025. For example, charging pools with over 300 kW charging capacity, including an ultra-rapid (over 150 kW) charger, will be required at least on the Ten-T Core Network, every 60 km in each direction.
@@ -650,7 +650,7 @@ The coming decade will present the significant challenge of delivering sufficien
 
 As well as Government action to increase the investment in the EV Charging network (with €100m pledged over the three years to 2025), the EU Alternative Fuels Infrastructure Regulation (AFIR) will increase the ambition of EV charging provision in Ireland. The AFIR is currently being negotiated at EU level and expected to come into force in 2023.
 
-The EU, through the AFIR, will require a minimum deployment of public charging infrastructure to be established for each state in the EU. Member States are expected to be mandated by law40 to ensure that, at least:
+The EU, through the AFIR, will require a minimum deployment of public charging infrastructure to be established for each state in the EU. Member States are expected to be mandated by law<sup>40</sup> to ensure that, at least:
 
 **1.** Publicly-accessible charging stations are deployed, commensurate to the number of
 
@@ -664,9 +664,9 @@ By 2025 Ireland is expected to have 195,000 light-duty electric vehicles. The am
 
 The number of publicly-accessible chargers required under AFIR depends on several factors such as:
 
-- M EV uptake in the years to 2025;
-- M The level of BEV uptake versus PHEV uptake;
-- M The mix of slow/fast/rapid/ultra-fast chargers. This will be driven by the charging behaviour of users and the availability of new technologies that enable faster charging.
+- <sup>M</sup> EV uptake in the years to 2025;
+- <sup>M</sup> The level of BEV uptake versus PHEV uptake;
+- <sup>M</sup> The mix of slow/fast/rapid/ultra-fast chargers. This will be driven by the charging behaviour of users and the availability of new technologies that enable faster charging.
 
 The key target will be to deliver the overall power required with an optimal mix of charger types to address the three categories of need: residential/ neighbourhood charging, destination charging, and en-route charging.
 
@@ -685,35 +685,35 @@ As seen from Table 1, while each scenario shows
 | Scenario 4 | 2,660 | 1,180 | 3,840 | 169,000 |
 | Scenario 5 | 4,070 | 780 | 4,850 | 169,000 |
 
-top-up charging will increase41. When sited at motorway service locations, these will have the added benefit of supporting and enabling longer-distance emission-free travel. The siting of higher-powered, faster charge points will be dictated by two key factors: the consumer demand for particular charge points as well as the local electricity grid's ability to accommodate them in a timely fashion.
+top-up charging will increase<sup>41</sup>. When sited at motorway service locations, these will have the added benefit of supporting and enabling longer-distance emission-free travel. The siting of higher-powered, faster charge points will be dictated by two key factors: the consumer demand for particular charge points as well as the local electricity grid's ability to accommodate them in a timely fashion.
 
 The NNLC studies also showed that if EV charging can be done in smarter ways, the existing local network could accommodate much of this new load, and investment could be minimised or deferred. One of the cornerstone aspects of this programme is the rollout of grid demand-response services. These will help to engage households (as one customer cohort) to adjust demand based on signals sent by the grid operator and to get rewarded for providing this service.
 
 ##### Impacts on the Grid
 
-EirGrid's latest All-Island Generation Capacity Statement 2022-2031 provides an EV energy-demand forecast up to 203143. It accounts for the number of vehicles, vehicle efficiency, and average distance per vehicle (Figure 2). It assumes that 100% of the CAP21 targets will be met with 845,000 passenger vehicles and 95,000 commercial vehicles by 2030. From the graph, we can see that electricity demand due to EV charging is expected to grow considerably in the next decade, particularly between 2025 and 2031.
+EirGrid's latest All-Island Generation Capacity Statement 2022-2031 provides an EV energy-demand forecast up to 2031<sup>43</sup>. It accounts for the number of vehicles, vehicle efficiency, and average distance per vehicle (Figure 2). It assumes that 100% of the CAP21 targets will be met with 845,000 passenger vehicles and 95,000 commercial vehicles by 2030. From the graph, we can see that electricity demand due to EV charging is expected to grow considerably in the next decade, particularly between 2025 and 2031.
 
 As electric vehicle uptake increases, EV charging is expected to have a significant impact on the local (low and medium voltage) electricity grid.
 
-ESB Networks studies, as part of their National Network Local Connections Programme (NNLC)42, have shown that EV charging could result in different localised peaks at different times in different places. This would require significant investment in new and reinforced electrical networks to accommodate this additional electrical load.
+ESB Networks studies, as part of their National Network Local Connections Programme (NNLC)<sup>42</sup>, have shown that EV charging could result in different localised peaks at different times in different places. This would require significant investment in new and reinforced electrical networks to accommodate this additional electrical load.
 
 ![Figure 2: EV Energy Demand - Median Scenario](assets/p031-f01.webp)
 
 OECD/IEA; Nordic EV Outlook 2018: Insights from leaders in electric mobility | READ online (oecd-ilibrary.org)
 
-42 National Network, Local Connections Programme (esbnetworks.ie)
+<sup>42</sup> National Network, Local Connections Programme (esbnetworks.ie)
 
-43 EirGrid and SONI - Ireland Capacity Outlook 2022-2031
+<sup>43</sup> EirGrid and SONI - Ireland Capacity Outlook 2022-2031
 
 ### Managing Energy Demand and Grid Capacity
 
 *Pages 32–32*
 
-**As EV numbers increase on Irish roads, how and when people charge will become critical**  **for the effective management of the wider electricity system. Technological developments,**  **such as smart, integrated electric-charging solutions, will help manage the impact and**  **maximise the renewable energy used to supply this new load.**
+**As EV numbers increase on Irish roads, how and when people charge will become critical for the effective management of the wider electricity system. Technological developments, such as smart, integrated electric-charging solutions, will help manage the impact and maximise the renewable energy used to supply this new load.**
 
-The path towards electric mobility may not only change the overall demand volume but also the shape of the hourly load curve of the power system. This will entail significant challenges for electricity generation and transmission as well as for distribution infrastructure44. However, there is potential for reducing the impact on peak load by coordinating the charging sessions to make the demand more flexible. ESB Networks is advancing options in this space. With the rollout of smart meters and smart home chargers, people will have access to at-home technology with the ability to receive pricing signals. These signals will guide EV owners to charge at times that are more favourable. Furthermore, this load - if charging takes place at times when renewable generation is high - would increase the level of renewable generation that can be accommodated on the electricity network. This would minimise or defer the required investments in infrastructure upgrades.
+The path towards electric mobility may not only change the overall demand volume but also the shape of the hourly load curve of the power system. This will entail significant challenges for electricity generation and transmission as well as for distribution infrastructure<sup>44</sup>. However, there is potential for reducing the impact on peak load by coordinating the charging sessions to make the demand more flexible. ESB Networks is advancing options in this space. With the rollout of smart meters and smart home chargers, people will have access to at-home technology with the ability to receive pricing signals. These signals will guide EV owners to charge at times that are more favourable. Furthermore, this load - if charging takes place at times when renewable generation is high - would increase the level of renewable generation that can be accommodated on the electricity network. This would minimise or defer the required investments in infrastructure upgrades.
 
-management systems, where plugged-in EVs can act as back-up batteries and feed energy back into the grid at certain times to help balance demand45. Another possibility is microgeneration, where homes and businesses generate renewable energy for their own consumption46. Microgeneration, where installed, can potentially allow EVs to be charged at home (or at a local level), off-grid. This would reduce demand on the national electricity network and facilitate EVs to be powered by 100% carbon-neutral, renewable energy.
+management systems, where plugged-in EVs can act as back-up batteries and feed energy back into the grid at certain times to help balance demand<sup>45</sup>. Another possibility is microgeneration, where homes and businesses generate renewable energy for their own consumption<sup>46</sup>. Microgeneration, where installed, can potentially allow EVs to be charged at home (or at a local level), off-grid. This would reduce demand on the national electricity network and facilitate EVs to be powered by 100% carbon-neutral, renewable energy.
 
 Potentially, EV owners can financially benefit from smart and flexible charging options in two ways:
 
@@ -728,9 +728,9 @@ Other initiatives also have the potential to offset increased EV energy demands.
 
 *Pages 33–33*
 
-**Destination, en-route, and other fast-charging infrastructure is important for the continued**  **uptake of electric vehicles. Therefore, it is essential for the electricity grid to have the**  **capacity and resilience to support such demand. The grid must be supported by a smart and**  **equally-resilient charging network. Zero Emission Vehicles Ireland will intensively engage**  **with ESBN, EirGrid, CRU, and energy suppliers, as well as charge point and forecourt**  **operators, to ensure a timely and coordinated approach to energy provision and grid**  **management.**
+**Destination, en-route, and other fast-charging infrastructure is important for the continued uptake of electric vehicles. Therefore, it is essential for the electricity grid to have the capacity and resilience to support such demand. The grid must be supported by a smart and equally-resilient charging network. Zero Emission Vehicles Ireland will intensively engage with ESBN, EirGrid, CRU, and energy suppliers, as well as charge point and forecourt operators, to ensure a timely and coordinated approach to energy provision and grid management.**
 
-Even with off-peak overnight charging (AC 7 kW) as the baseline default charging option for most EV users, there remains a need for provision of higher-speed top-up charging at trip destinations or en route. In practice, this would involve higherspeed DC charging at power levels ranging from 50 kW up to 350 kW.
+Even with off-peak overnight charging (AC 7 kW) as the baseline default charging option for most EV users, there remains a need for provision of higher-speed top-up charging at trip destinations or en route. In practice, this would involve higher-speed DC charging at power levels ranging from 50 kW up to 350 kW.
 
 on AFIR requirements, this number will need to increase to between 780-1,320 rapid-charging points.
 
@@ -750,7 +750,7 @@ This strategy envisages a supporting role for Government in providing initial se
 
 #### En-Route Charging
 
-Ultra-rapid, high-speed, on-the-go charging will encourage the transition to electric vehicles. Such charging infrastructure must be fast and highpowered (100 kW or more) to make the charging experience as similar as possible to taking a quick comfort break while driving an ICE vehicle.
+Ultra-rapid, high-speed, on-the-go charging will encourage the transition to electric vehicles. Such charging infrastructure must be fast and high-powered (100 kW or more) to make the charging experience as similar as possible to taking a quick comfort break while driving an ICE vehicle.
 
 Government's role is to work as a facilitator, supporting and enabling investment in the ultra-rapid, en-route charging infrastructure. An example of this will be the development of a National EV Charging Network plan. The plan will define the EV charger rollout requirements and consider these in the context of the electricity grid's readiness to meet the projected EV public charge-point demand between 2023 and 2025.
 
@@ -764,47 +764,47 @@ Currently, in Ireland, there are approximately 375 publicly-accessible charge po
 
 *Pages 13–14*
 
-**Understanding the user experience has been of paramount importance in the development**  **of this strategy. It continues to be a key part of the implementation phase. In order to put**  **users at the centre of EV infrastructure planning, we have developed seven characters**  **and their user journeys to show how people may interact with the future EV public**  **charging network. The development of these personas has been supported by feedback**  **received during the consultation process. The profiles begin to explore the users' specific**  **requirements and how EV charging provision will need to evolve over the coming years to**  **respond to context, scale, and opportunity. An in-depth exploration of each persona's key**  **moments and user journey is included as an appendix. Here is a brief overview of each:**
+**Understanding the user experience has been of paramount importance in the development of this strategy. It continues to be a key part of the implementation phase. In order to put users at the centre of EV infrastructure planning, we have developed seven characters and their user journeys to show how people may interact with the future EV public charging network. The development of these personas has been supported by feedback received during the consultation process. The profiles begin to explore the users' specific requirements and how EV charging provision will need to evolve over the coming years to respond to context, scale, and opportunity. An in-depth exploration of each persona's key moments and user journey is included as an appendix. Here is a brief overview of each:**
 
 ![](assets/p013-f01.webp)
 
-#### **Caroline, the Car Sharer**
+#### Caroline, the Car Sharer
 
 When Caroline rents an EV from a car-sharing app at weekends, she wants to make sure the car has a full charge or that there are fast-charging facilities along the way or at her destination.
 
 ![](assets/p013-f02.webp)
 
-#### **Tara, the Taxi Driver**
+#### Tara, the Taxi Driver
 
 When Tara is working as a taxi driver in West Cork, she wants to be sure she always has a full charge. She doesn't want to have to turn down potential fares because her car doesn't have enough range.
 
 ![](assets/p013-f03.webp)
 
-#### **Ruairí, the Rural Commuter**
+#### Ruairí, the Rural Commuter
 
 When Ruairí commutes to work, he wants to feel confident that he will have enough charge to comfortably drive the long distance there and back. He also wants to be able to bring his daughter to camogie training when he gets home.
 
 ![](assets/p013-f04.webp)
 
-#### **Anna, the Apartment Dweller**
+#### Anna, the Apartment Dweller
 
 When Anna wants to charge her car in her apartment block, she wants to have access to an available charger (or know when they will be readily available). She doesn't want to have to worry about charger hogging or queueing endlessly for an available charger.
 
 ![](assets/p014-f01.webp)
 
-#### **Mike, the HGV Driver**
+#### Mike, the HGV Driver
 
 When Mike is driving across the country in his HGV, he needs to be able to top up his battery en route. This needs to be in a safe location so that he can rest while his HGV charges.
 
 ![](assets/p014-f02.webp)
 
-#### **Rachel, the Retired Urban Dweller**
+#### Rachel, the Retired Urban Dweller
 
 When Rachel is charging her car on the go, she wants to be able to check in advance that the charger will be accessible to her. Rachel has limited mobility, so she wants to know that her chosen charger will be suitable for her needs.
 
 ![](assets/p014-f03.webp)
 
-#### **The Jacksons,** **a Tourist Family**
+#### The Jacksons, a Tourist Family
 
 When the Jackson family travel in Ireland, they want to have a seamless EV experience. They want to be able to rent an EV and have charging facilities available at each of their destinations (including the remote ones). They don't want to worry about being stranded or lost on their holiday in Ireland.
 
@@ -816,9 +816,9 @@ When the Jackson family travel in Ireland, they want to have a seamless EV exper
 
 **Technologies**
 
-**Mass-market adoption of electric vehicles is still at an early stage. The sector is constantly**  **seeking new innovations to improve the experience of EV owners and to enable the**  **transition from ICEs to EVs. In this chapter, we look at innovative initiatives and pilot**  **schemes that are taking place in Ireland and across Europe. By learning from these, diverse**  **user needs can be accommodated. In addition, every user's experience of EVs and charging**  **infrastructure will be on a continuous path to improvement.**
+**Mass-market adoption of electric vehicles is still at an early stage. The sector is constantly seeking new innovations to improve the experience of EV owners and to enable the transition from ICEs to EVs. In this chapter, we look at innovative initiatives and pilot schemes that are taking place in Ireland and across Europe. By learning from these, diverse user needs can be accommodated. In addition, every user's experience of EVs and charging infrastructure will be on a continuous path to improvement.**
 
-for heavy-duty buses, as well as pilot electric road system (ERS)48.
+for heavy-duty buses, as well as pilot electric road system (ERS)<sup>48</sup>.
 
 ### Innovating for the Future: EV Charging for Local Conditions and Diverse User Needs
 
@@ -828,7 +828,7 @@ In the near future, it is expected that new market offerings and solutions in al
 
 Widespread innovation is ongoing across the full spectrum of the EV ecosystem. This can be seen in areas such as vehicle development, charging technology development, and infrastructure planning. All these changes have a view to improving the EV owner and driver experience, and enabling the transition from fossil fuel to EVs.
 
-**Business model innovation** is also being trialled, with a view to reducing the need for car ownership and moving towards more sustainable towns and cities. The provision of dedicated EV charging infrastructure for e-car clubs and at taxi ranks, as well as in strategic rural locations, is key. It will support the transition to electric and sustainable mobility in communities with low car ownership or population densities, and where demand for publicly-accessible charge points may be limited. In all instances, decisions about charge point locations and types require a strategic and data-driven approach. This should focus on understanding local conditions and user concerns as well as national network coverage and electricity grid requirements49. In practice, this will mean the monitoring and analysis of local and national data, continuous stakeholder engagement, flexible approaches to technologies and infrastructure, and a user-centred approach. These approaches will ensure that Irish EV charging infrastructure meets future needs.
+**Business model innovation** is also being trialled, with a view to reducing the need for car ownership and moving towards more sustainable towns and cities. The provision of dedicated EV charging infrastructure for e-car clubs and at taxi ranks, as well as in strategic rural locations, is key. It will support the transition to electric and sustainable mobility in communities with low car ownership or population densities, and where demand for publicly-accessible charge points may be limited. In all instances, decisions about charge point locations and types require a strategic and data-driven approach. This should focus on understanding local conditions and user concerns as well as national network coverage and electricity grid requirements<sup>49</sup>. In practice, this will mean the monitoring and analysis of local and national data, continuous stakeholder engagement, flexible approaches to technologies and infrastructure, and a user-centred approach. These approaches will ensure that Irish EV charging infrastructure meets future needs.
 
 In the **light vehicle sector,** charge point types are being developed to respond to accelerating research and development in vehicles. An example of this is the improvement in battery capacities and technologies, enabling faster charging. Different types of charge points are also being explored to consider even easier charging experiences such as wireless and battery swap technologies, and multifunctional charging platforms. Chargers and EV battery systems are also being developed to provide new controls and services such as mobile and automated EV charging systems. These will enable charging points to automatically respond to price signals or to availability of renewable energy. New technologies will allow vehicles to provide services to the home or electricity grid through Vehicle-to-Grid (V2G) or Vehicle-to-House (V2H) systems.
 
@@ -838,40 +838,40 @@ In the **light vehicle sector,** charge point types are being developed to respo
 
 #### In the **heavy goods and buses sectors,**
 
-technologies being trialled include high-powered EV charge points (e.g. 350 kW to 2 MW capacity charging points for trucks47). These build on technological breakthroughs and lessons learned during the development of charging infrastructure
+technologies being trialled include high-powered EV charge points (e.g. 350 kW to 2 MW capacity charging points for trucks<sup>47</sup>). These build on technological breakthroughs and lessons learned during the development of charging infrastructure
 
 In the following seven case studies, we explore charging technologies that may potentially help us in Ireland in the coming decade. We also include future-thinking initiatives that have already been rolled out in Ireland.
 
-47 Earl, T. et al. (2018) Analysis of long haul battery electric trucks in EU also Industry Develops 3.75 MW Charging System For EV Trucks
+<sup>47</sup> Earl, T. et al. (2018) Analysis of long haul battery electric trucks in EU also Industry Develops 3.75 MW Charging System For EV Trucks
 
-48 For example, RI.SE: Research and Innovation Platform for Electric Roads
+<sup>48</sup> For example, RI.SE: Research and Innovation Platform for Electric Roads
 
-49 AVERE-discussion-paper-full.pdf
+<sup>49</sup> AVERE-discussion-paper-full.pdf
 
 ![](assets/p036-f01.webp)
 
 - European Cities
   - This looks at how residential and neighbourhood charging is being deployed in Europe. It looks at how these technologies fit into their settings and how they might be used in the future.
-- M Case Study 2: Vehicle-to-Grid Charging
+- <sup>M</sup> Case Study 2: Vehicle-to-Grid Charging
   - This looks at an example in Oslo where managed car parking at large electric vehicle hubs with V2G technology can lead to extra savings at times of peak demand.
-- M Case Study 3: Wireless Charging
+- <sup>M</sup> Case Study 3: Wireless Charging
   - Plugless wireless charging offers many advantages in terms of ease of use and satisfactory charging experience. This case study looks at a trial in Rotterdam.
-- M Case Study 4: Planning for Dublin's EV Needs: The Dublin Local Authority EV Infrastructure Strategy
+- <sup>M</sup> Case Study 4: Planning for Dublin's EV Needs: The Dublin Local Authority EV Infrastructure Strategy
   - The development of this strategy points the way towards locally-specific EV infrastructure planning and provision. This provision harnesses and leverages international best practice to serve the Local Authority area and the needs of its citizens.
-- M Case Study 5: Rural EV Infrastructure and Innovation: The Dingle Project
+- <sup>M</sup> Case Study 5: Rural EV Infrastructure and Innovation: The Dingle Project
   - In rural areas, longer driving distances, combined with less access to public transport, lead to higher use of fossil fuels.
 
 are enabled to transition to EVs. The Dingle Project shows how communities engage with this transition. It also presents some factors that encourage people to adopt new technologies.
 
-- M Case Study 6: Fingal County Council Launch First 'e-Mobility Hub'
-  - This hub comprises five parking bays with specific, colour-coordinated purposes including age-friendly, disabled, electricvehicle charging, bike rack (bike share and public), and car sharing.
-- M Case Study 7: Ultra-Fast Charging Pools in Ireland
+- <sup>M</sup> Case Study 6: Fingal County Council Launch First 'e-Mobility Hub'
+  - This hub comprises five parking bays with specific, colour-coordinated purposes including age-friendly, disabled, electric-vehicle charging, bike rack (bike share and public), and car sharing.
+- <sup>M</sup> Case Study 7: Ultra-Fast Charging Pools in Ireland
   - The first eight-bay, high-power EV charging hub (located at Junction 14, Mayfield on the M7, Monasterevin, Co Kildare) went live in 2021.
   - The first high-power 350 kW charging points rolled out on Ireland's highest traffic motorways.
 
 As will be seen in the seven case studies, innovation is fundamental to the delivery of EV infrastructure at a strategic working level, as well as being a technological prerequisite. It may take time to bring some of these new technologies to the market, due to their costs. However, harnessing innovation and pushing certain boundaries will enable efficient delivery of EV infrastructure to all citizens. These moves should always ensure safety, and enhance customer experience at an affordable cost.
 
-50 Case Studies 1 and 3 are based on the case studies outlined in Element Energy (2022) Ireland's National EV Strategy Input: On-street and innovation report.
+<sup>50</sup> Case Studies 1 and 3 are based on the case studies outlined in Element Energy (2022) Ireland's National EV Strategy Input: On-street and innovation report.
 
 ![](assets/p037-f01.webp)
 
@@ -881,7 +881,7 @@ As will be seen in the seven case studies, innovation is fundamental to the deli
 
 As can be seen from Table 2 below, the main considerations for kerbside charge point installation are how much space they take up, how they relate to and can be integrated with existing street furniture, and whether they require extensive groundworks and technology to allow them to connect to the electricity supply network. These considerations can help to guide the choice of the most appropriate kerbside charging technology for a particular location. Accessibility impacts are also a key consideration for kerbside charging technologies. Such charge points should not impact negatively on the mobility and access of the wider public.
 
-On-street charging is generally deployed in residential areas. It offers EV users without offstreet charge points the closest alternative to home charging. It allows drivers who park on the street near their residence to charge overnight. With more people buying EVs and seeking to charge them at home, at work, and on the go, kerbside charge points will become an increasingly familiar part of our streetscapes. A range of different on-street charge point technologies is emerging to meet different user needs and to fit into a range of streetscapes and spaces. Of these, lamppost and bollard charge points are the most commonly available, with other innovative kerbside charge point solutions emerging.
+On-street charging is generally deployed in residential areas. It offers EV users without off-street charge points the closest alternative to home charging. It allows drivers who park on the street near their residence to charge overnight. With more people buying EVs and seeking to charge them at home, at work, and on the go, kerbside charge points will become an increasingly familiar part of our streetscapes. A range of different on-street charge point technologies is emerging to meet different user needs and to fit into a range of streetscapes and spaces. Of these, lamppost and bollard charge points are the most commonly available, with other innovative kerbside charge point solutions emerging.
 
 **Table 2:** *Summary of On-Street Charging Technologies (Source: Element Energy)*
 
@@ -899,21 +899,21 @@ On-street charging is generally deployed in residential areas. It offers EV user
 
 However, bollard charge points do pose accessibility challenges. Where they are installed, the project must be appropriately designed to mitigate these impacts.
 
-For example, lamppost charge points (such as those installed in the London boroughs of Hackney51 and Westminster52) allow all charging hardware to be installed within the lamppost column without any extra groundworks such as ducting or cabling (so long as the ducting is of sufficient quality). This means that rather than having to install an extra piece of street furniture on already-crowded urban streets, charge points can be inserted into existing features that are already present in large numbers and connected to the electricity distribution network.
+For example, lamppost charge points (such as those installed in the London boroughs of Hackney<sup>51</sup> and Westminster<sup>52</sup>) allow all charging hardware to be installed within the lamppost column without any extra groundworks such as ducting or cabling (so long as the ducting is of sufficient quality). This means that rather than having to install an extra piece of street furniture on already-crowded urban streets, charge points can be inserted into existing features that are already present in large numbers and connected to the electricity distribution network.
 
 ![Photo: Connected Kerb bollard charge points in Kent, United Kingdom](assets/p038-f01.webp)
 
 Bollard charge points are also becoming an increasingly familiar sight in cities across Europe. They offer higher charging speeds than lamppost charge points but require more space for installation.
 
-Many different operators have developed their own proprietary versions of these types of charge points, each with a different design and size of their above-ground hardware53. As bollard charge points can be relatively bulky, manufacturers have focused on reducing their size and diameter, with most of the hardware deployed underground. For example, Connected Kerb offers one of the smallest bollard designs and is in the early deployment phase in Kent in the United Kingdom. This design offers the possibility of 7-22 kW AC charging from single or paired charge-point sockets, with a smart-grid trial underway54.
+Many different operators have developed their own proprietary versions of these types of charge points, each with a different design and size of their above-ground hardware<sup>53</sup>. As bollard charge points can be relatively bulky, manufacturers have focused on reducing their size and diameter, with most of the hardware deployed underground. For example, Connected Kerb offers one of the smallest bollard designs and is in the early deployment phase in Kent in the United Kingdom. This design offers the possibility of 7-22 kW AC charging from single or paired charge-point sockets, with a smart-grid trial underway<sup>54</sup>.
 
-51 https://news.hackney.gov.uk/over-182-new-electric-vehicle-charging-points-to-be-installed-in-hackney/
+<sup>51</sup> https://news.hackney.gov.uk/over-182-new-electric-vehicle-charging-points-to-be-installed-in-hackney/
 
-53 https://www.westminster.gov.uk/parking/electric-vehicles
+<sup>53</sup> https://www.westminster.gov.uk/parking/electric-vehicles
 
-53 For example, Vattenfall Amsterdam, Amsterdam City.
+<sup>53</sup> For example, Vattenfall Amsterdam, Amsterdam City.
 
-54 Connected Kerb Kent, Agile Streets project,
+<sup>54</sup> Connected Kerb Kent, Agile Streets project,
 
 ![](assets/p039-f01.webp)
 
@@ -925,23 +925,23 @@ Many different operators have developed their own proprietary versions of these 
 
 As the number of EVs connected to the electricity distribution network increases, the potential for EVs to act as back-up electricity storage, allowing demand to be spread across the grid, also increases. Innovative technology such as bidirectional cabling is being piloted to test the future feasibility of Vehicle-to-Grid (V2G) charging.
 
-In Oslo, the possibility that larger electric vehicle hubs with V2G technology could balance local55 peak electricity demand was examined through a pilot project. This was carried out by the municipality in partnership with a local real estate company56 and a charging service provider57. Support for the pilot, which started in 2017, was provided by the European Regional Development Fund (Interreg North Sea Region). The project involved building an electric-car charging facility of over 100 flexible 22 kW charge points at the Vulkan parking garage in central Oslo. A battery reserve was installed in the garage to balance power loads. This avoided straining the power grid during times of high usage. The trial examined the feasibility of setting up large EV charging facilities in garages without having to make expensive and time-consuming upgrades to their power grid58.
+In Oslo, the possibility that larger electric vehicle hubs with V2G technology could balance local<sup>55</sup> peak electricity demand was examined through a pilot project. This was carried out by the municipality in partnership with a local real estate company<sup>56</sup> and a charging service provider<sup>57</sup>. Support for the pilot, which started in 2017, was provided by the European Regional Development Fund (Interreg North Sea Region). The project involved building an electric-car charging facility of over 100 flexible 22 kW charge points at the Vulkan parking garage in central Oslo. A battery reserve was installed in the garage to balance power loads. This avoided straining the power grid during times of high usage. The trial examined the feasibility of setting up large EV charging facilities in garages without having to make expensive and time-consuming upgrades to their power grid<sup>58</sup>.
 
-garage during the day. Parking charges relating to the use of the facility are paid separately from EV charging, with further differences in charging for residents at off-peak times59. This also supports the city's policy of removing a number of onstreet parking spaces in the neighbourhood.
+garage during the day. Parking charges relating to the use of the facility are paid separately from EV charging, with further differences in charging for residents at off-peak times<sup>59</sup>. This also supports the city's policy of removing a number of on-street parking spaces in the neighbourhood.
 
 A number of interesting findings emerged from the pilot. For example, the battery electric storage system (BESS) did appear to reduce the grid demand within a given month. In addition, the pilot discovered that this reduction could have been improved by also using smart charging. This addition could provide extra savings at times of peak demand. The trial allowed the development of commercial charging products and technology, and provided access to residential-type charging opportunities for local EV owners. It also provided the Oslo municipal authority and commercial partners with data and insights to feed into the future possible deployment of V2G charging.
 
 By 2019, the numbers of charging sessions from the 100 flexible 22 kW charging stations had tripled since the project launch in February 2017, with use and turnover increasing by the day. EV charging is free at night-time for residential parking, with Oslo City Council paying Aspelin Ramm to provide this service. This relieves the pressure on on-street public EV charging stations. Several car-sharing companies, an EV-to-go provision, some van-based logistics service companies, and electric taxis also use the parking
 
-55 For example, Roks et al. (2019) Vehicle-to-everything (V2X) in the Netherlands, Utrecht University report for the Netherlands Enterprise Agency.
+<sup>55</sup> For example, Roks et al. (2019) Vehicle-to-everything (V2X) in the Netherlands, Utrecht University report for the Netherlands Enterprise Agency.
 
-56 https://www.polisnetwork.eu/news/seev4-city-newsflash-latest-round-of-updates-on-vehicle-to-grid-in-amsterdam-and-oslo/
+<sup>56</sup> https://www.polisnetwork.eu/news/seev4-city-newsflash-latest-round-of-updates-on-vehicle-to-grid-in-amsterdam-and-oslo/
 
-57 https://www.fortum.com/media/2017/11/innovative-charging-facility-electric-vehicles-oslo-norway.
+<sup>57</sup> https://www.fortum.com/media/2017/11/innovative-charging-facility-electric-vehicles-oslo-norway.
 
-58 https://www.seev4-city.eu/wp-content/uploads/2020/09/SEEV4-City-Oslo-Operational-Pilot\_Final-Report.pdf.
+<sup>58</sup> https://www.seev4-city.eu/wp-content/uploads/2020/09/SEEV4-City-Oslo-Operational-Pilot\_Final-Report.pdf.
 
-59 Dai et al (2020) European Regional Development Fund Interreg North Sea Region SEEV4-City: Final report – Oslo operational pilot.
+<sup>59</sup> Dai et al (2020) European Regional Development Fund Interreg North Sea Region SEEV4-City: Final report – Oslo operational pilot.
 
 ![](assets/p040-f01.webp)
 
@@ -955,11 +955,11 @@ was also found that the charging infrastructure had a very low impact on street 
 
 ![Photo: Char.gy wireless charging, Marlow, Buckinghamshire, United Kingdom](assets/p040-f02.webp)
 
-In 2016, for example, the city of Rotterdam carried out pilot trials of wireless charging, with three city companies participating in the trial. The scheme required two years of preparatory work and the use of speciallyconverted vehicles60. During the trial, several potential benefits of wireless charge points were identified61. These included increased ease of use for drivers, as there was no need to connect or pack up cables at the start and end of charging (with possible increased benefits for drivers with limited mobility and for taxis). It
+In 2016, for example, the city of Rotterdam carried out pilot trials of wireless charging, with three city companies participating in the trial. The scheme required two years of preparatory work and the use of speciallyconverted vehicles<sup>60</sup>. During the trial, several potential benefits of wireless charge points were identified<sup>61</sup>. These included increased ease of use for drivers, as there was no need to connect or pack up cables at the start and end of charging (with possible increased benefits for drivers with limited mobility and for taxis). It
 
-60 Dutch News - no-strings-attached-rotterdam-trials-wireless-electric-car-charging.
+<sup>60</sup> Dutch News - no-strings-attached-rotterdam-trials-wireless-electric-car-charging.
 
-61 Rotterdam-electrical-innovation-wireless-charging-in-practice
+<sup>61</sup> Rotterdam-electrical-innovation-wireless-charging-in-practice
 
 ![](assets/p041-f01.webp)
 
@@ -969,30 +969,30 @@ In 2016, for example, the city of Rotterdam carried out pilot trials of wireless
 
 #### **4.2.4 Case Study 4:** Planning for Dublin's EV Needs: The Dublin Local Authority EV Infrastructure Strategy
 
-four local authorities65. The strategy examines existing EV provision within the Dublin region. Projected future demand is estimated based on climate action targets, population growth, and a range of current and future electric vehicle types. Projections also include high levels of private investment, an assumed mix of existing and new technologies, and lessons drawn from best -practice EV infrastructure programmes in other countries and cities.
+four local authorities<sup>65</sup>. The strategy examines existing EV provision within the Dublin region. Projected future demand is estimated based on climate action targets, population growth, and a range of current and future electric vehicle types. Projections also include high levels of private investment, an assumed mix of existing and new technologies, and lessons drawn from best -practice EV infrastructure programmes in other countries and cities.
 
-While countries like the Netherlands and Norway are at the global forefront of EV adoption and infrastructure provision, initiatives closer to home have started to take similarly integrated and innovative approaches to EV infrastructure rollout. One such approach has been taken by the Smart Dublin initiative, which was launched by the four Dublin local authorities in 2016. Its goal is to future-proof the Dublin region by trialling and scaling innovative solutions to address a wide range of local challenges. It aims to bring together technology providers, academics, and citizens to transform public services and enhance quality of life. The initiative was founded on the principle that, through collaboration and innovation, issues such as the climate crisis and digital divide can be tackled to build a better and more resilient Dublin62.
+While countries like the Netherlands and Norway are at the global forefront of EV adoption and infrastructure provision, initiatives closer to home have started to take similarly integrated and innovative approaches to EV infrastructure rollout. One such approach has been taken by the Smart Dublin initiative, which was launched by the four Dublin local authorities in 2016. Its goal is to future-proof the Dublin region by trialling and scaling innovative solutions to address a wide range of local challenges. It aims to bring together technology providers, academics, and citizens to transform public services and enhance quality of life. The initiative was founded on the principle that, through collaboration and innovation, issues such as the climate crisis and digital divide can be tackled to build a better and more resilient Dublin<sup>62</sup>.
 
 The strategy has now been published and work on implementing its findings is underway. The strategy provides a helpful example of localityspecific EV infrastructure planning and provision that aims to:
 
-- M Harness and leverage international best practice;
-- M Bring together planning processes, pilot schemes, and the development of revenuegenerating concession models;
-- M Promote collaboration across government and with stakeholders;
-- M Be flexible, allowing local aims to be achieved within wider collective goals;
-- M Promote interoperability and consistency across local government areas;
-- M Future-proof charging infrastructure.
+- <sup>M</sup> Harness and leverage international best practice;
+- <sup>M</sup> Bring together planning processes, pilot schemes, and the development of revenuegenerating concession models;
+- <sup>M</sup> Promote collaboration across government and with stakeholders;
+- <sup>M</sup> Be flexible, allowing local aims to be achieved within wider collective goals;
+- <sup>M</sup> Promote interoperability and consistency across local government areas;
+- <sup>M</sup> Future-proof charging infrastructure.
 
-The Climate Action Regional Offices collaborated with representatives of each of the local authorities and Smart Dublin to set up the Dublin Regional EV Charging Working Group63. As in Rotterdam, key aims of the group included collaborative stakeholder engagement and a commitment to implementing broad-based charging provision for all citizens64. Following meetings and market soundings with EV service providers and other stakeholders, the working group identified several possible EV charging infrastructure types and locations that local authorities could target for development. These included on-street-parking charge points, public car parks, local authority facilities and depots, locations owned by community or charitable organisations, and multi-storey car-parking facilities.
+The Climate Action Regional Offices collaborated with representatives of each of the local authorities and Smart Dublin to set up the Dublin Regional EV Charging Working Group<sup>63</sup>. As in Rotterdam, key aims of the group included collaborative stakeholder engagement and a commitment to implementing broad-based charging provision for all citizens<sup>64</sup>. Following meetings and market soundings with EV service providers and other stakeholders, the working group identified several possible EV charging infrastructure types and locations that local authorities could target for development. These included on-street-parking charge points, public car parks, local authority facilities and depots, locations owned by community or charitable organisations, and multi-storey car-parking facilities.
 
 The analysis and engagement carried out by the working group led to the commissioning of an EV charging infrastructure strategy for the
 
-62 https://smartdublin.ie/about/
+<sup>62</sup> https://smartdublin.ie/about/
 
-63 https://www.caro.ie/dublin-ev-project
+<sup>63</sup> https://www.caro.ie/dublin-ev-project
 
-64 https://smartdublin.ie/the-dublin-region-ev-charging-working-group-supporting-dublins-transition-to-low-emission-mobility/
+<sup>64</sup> https://smartdublin.ie/the-dublin-region-ev-charging-working-group-supporting-dublins-transition-to-low-emission-mobility/
 
-65 https://councilmeetings.dublincity.ie/mgConvert2PDF.aspx?ID=33248
+<sup>65</sup> https://councilmeetings.dublincity.ie/mgConvert2PDF.aspx?ID=33248
 
 ![](assets/p042-f01.webp)
 
@@ -1000,18 +1000,18 @@ The analysis and engagement carried out by the working group led to the commissi
 
 *Pages 42–43*
 
-This strategy document focuses on providing a national EV charging network that caters for all of Ireland's citizens and that allows everyone, no matter where they live, to grasp the opportunities and benefits that electric-vehicle technologies can offer. In Dublin, EV infrastructure provision is supported by large populations, short travel distances, easier access to the electricity grid, and the presence of businesses and universities. Although the range of electric vehicles is increasing, the provision and availability of charging infrastructure is seen as a key concern for EV drivers in rural areas66. In rural areas, Government development policy is focused on the installation of public charging points at remote working hubs, community centres, and enterprise centres67.
+This strategy document focuses on providing a national EV charging network that caters for all of Ireland's citizens and that allows everyone, no matter where they live, to grasp the opportunities and benefits that electric-vehicle technologies can offer. In Dublin, EV infrastructure provision is supported by large populations, short travel distances, easier access to the electricity grid, and the presence of businesses and universities. Although the range of electric vehicles is increasing, the provision and availability of charging infrastructure is seen as a key concern for EV drivers in rural areas<sup>66</sup>. In rural areas, Government development policy is focused on the installation of public charging points at remote working hubs, community centres, and enterprise centres<sup>67</sup>.
 
 part of a rural electricity transmission grid. It also demonstrated the effectiveness of EVs over longer distances and across more challenging rural landscapes. The EV trial also fed into wider questions of how communities engage with the low-carbon energy transition. MaREI researched how energy citizenship behaviours can spread across communities and the factors that encourage people to adopt new technologies.
 
 Some of the key findings were:
 
-- M Retrofitting (as well as the deployment of heat pumps, solar PV panels, and electric vehicles) can lead to significant emissions reductions (up to 50%) for homes, businesses, and transport.
-- M Electric vehicles can be used for daily driving in rural communities without disruption to normal patterns.
-- M Range, cost to charge, and performance are perceived more positively following the users' experiences.
-- M For long-distance driving, EVs are deemed to be less practical than internal combustion engine alternatives.
+- <sup>M</sup> Retrofitting (as well as the deployment of heat pumps, solar PV panels, and electric vehicles) can lead to significant emissions reductions (up to 50%) for homes, businesses, and transport.
+- <sup>M</sup> Electric vehicles can be used for daily driving in rural communities without disruption to normal patterns.
+- <sup>M</sup> Range, cost to charge, and performance are perceived more positively following the users' experiences.
+- <sup>M</sup> For long-distance driving, EVs are deemed to be less practical than internal combustion engine alternatives.
 
-In Ireland, one of the most innovative projects to address the urban/rural divide is the ESB Networks Dingle Project68, which arose out of the pioneering work of the Corca Dhuibhne/Dingle Peninsula 2030 initiative. The initiative is a multipartner project partnership that was established in 2018 by four organisations: Dingle Creativity and Innovation Hub, ESB Networks, North East West Kerry Development (NEWKD), and MaREI (the SFI Centre for Energy, Climate and Marine)69. The overall goal of the initiative is to transition the Dingle Peninsula into a low-carbon society with a more environmentally and economicallysustainable future70.
+In Ireland, one of the most innovative projects to address the urban/rural divide is the ESB Networks Dingle Project<sup>68</sup>, which arose out of the pioneering work of the Corca Dhuibhne/Dingle Peninsula 2030 initiative. The initiative is a multipartner project partnership that was established in 2018 by four organisations: Dingle Creativity and Innovation Hub, ESB Networks, North East West Kerry Development (NEWKD), and MaREI (the SFI Centre for Energy, Climate and Marine)<sup>69</sup>. The overall goal of the initiative is to transition the Dingle Peninsula into a low-carbon society with a more environmentally and economicallysustainable future<sup>70</sup>.
 
 The project recommended that the successful national rollout of EVs requires an increase in public charging facilities.
 
@@ -1019,13 +1019,13 @@ The project recommended that the successful national rollout of EVs requires an 
 
 Part of the initiative's work was to deploy and assess a range of new technologies to develop a resilient, low-carbon electricity network. Over the course of three years, ESB Networks worked with local people to trial renewable and clean-energyenabling technologies at their properties. These included EVs and 15 smart EV charge points, five of which were replaced with bidirectional (V2G) charge points. The trial allowed the impact of V2G to be assessed as a possible tool to balance
 
-67 Govt of Ireland (2021) Our rural future: rural development policy 2021-2025, p. 71
+<sup>67</sup> Govt of Ireland (2021) Our rural future: rural development policy 2021-2025, p. 71
 
-68 ESB Networks' Dingle Project
+<sup>68</sup> ESB Networks' Dingle Project
 
-69 https://dinglepeninsula2030.com/wp-content/uploads/2020/07/Dingle-Peninsula-2030-Brochure\_Final.pdf
+<sup>69</sup> https://dinglepeninsula2030.com/wp-content/uploads/2020/07/Dingle-Peninsula-2030-Brochure\_Final.pdf
 
-70 https://dinglepeninsula2030.com/
+<sup>70</sup> https://dinglepeninsula2030.com/
 
 ![](assets/p043-f01.webp)
 
@@ -1033,9 +1033,9 @@ Part of the initiative's work was to deploy and assess a range of new technologi
 
 *Pages 43–44*
 
-EV drivers right across Dublin and further afield. The charging pool consists of a 75 kW Rapid DC charger and a 22 kW Fast AC charger. The site will also host electric vehicles for car- share clubs, as well as an electric bicycle station. There is also the option to tap and pay by card on the stateof-the-art Tritium 75 kW rapid charger. This site can be scaled up to facilitate more EV charging and parking as demand increases. It is hoped that it will be a model for other civic sites and locations72.
+EV drivers right across Dublin and further afield. The charging pool consists of a 75 kW Rapid DC charger and a 22 kW Fast AC charger. The site will also host electric vehicles for car- share clubs, as well as an electric bicycle station. There is also the option to tap and pay by card on the stateof-the-art Tritium 75 kW rapid charger. This site can be scaled up to facilitate more EV charging and parking as demand increases. It is hoped that it will be a model for other civic sites and locations<sup>72</sup>.
 
-In 2020, Fingal County Council became the first local authority to put in place an e-mobility hub71. The hub comprises five parking bays with specific, colour-coordinated functions. These include agefriendly, disabled drivers, electric vehicle charging, bike rack (bike share and public), and car sharing.
+In 2020, Fingal County Council became the first local authority to put in place an e-mobility hub<sup>71</sup>. The hub comprises five parking bays with specific, colour-coordinated functions. These include age-friendly, disabled drivers, electric vehicle charging, bike rack (bike share and public), and car sharing.
 
 The aim of the hub is to encourage varied and sustainable types of transport in areas that are close to existing public transport links and have a high concentration of employment, housing, shopping, amenities, and recreation.
 
@@ -1043,7 +1043,7 @@ The aim of the hub is to encourage varied and sustainable types of transport in 
 
 Building on this initiative (and in line with the Dublin Local Authority Electric Vehicle Charging Strategy), in 2022, Dublin City Council collaborated with EasyGo charge point operators to install a neighbourhood EV charging pool. This new, publicly-accessible charging pool is located at a leisure centre close to Finglas Civic Centre. This is a key location that will appeal to
 
-71 Fingal County Council launch first 'Mobility Hub' on Main Street, Blanchardstown
+<sup>71</sup> Fingal County Council launch first 'Mobility Hub' on Main Street, Blanchardstown
 
 ![72 Dublin City Council EV-olve Sustainable Transport in Finglas](assets/p043-f03.webp)
 ![](assets/p044-f01.webp)
@@ -1058,19 +1058,19 @@ Motorway/en-route charging (ultra-rapid charging) is one of the four key categor
 
 From 2019-2021, charge-point operator, Ionity, joined forces with the forecourt and convenience retailer, Circle K, to install ultra-fast charge points at six strategically-located Circle K sites across the country.
 
-The sites include Gorey on the M11, Athlone on the M6, Kill North and Kill South on the N7, Cashel on the M8, and City North on the M1. Each charging point is equipped with an average of four 350 kW chargers which use the leading European- standard Combined Charging System (CCS). These installations were partly funded by European funds through the Connecting Europe Facility74.
+The sites include Gorey on the M11, Athlone on the M6, Kill North and Kill South on the N7, Cashel on the M8, and City North on the M1. Each charging point is equipped with an average of four 350 kW chargers which use the leading European- standard Combined Charging System (CCS). These installations were partly funded by European funds through the Connecting Europe Facility<sup>74</sup>.
 
 #### ESB Ecars & Climate Action Fund: High-Power Charge Pools
 
 ![Photo: https://www.circlek.ie/sustainability/ research2021](assets/p044-f02.webp)
 
-Infrastructure supported by the Government's Climate Action Fund is being rolled out by ESB ecars. In July 2021, the first eight-bay high-power charging hub73 (including a mix of 150 kW and 50 kW charge points) was installed at Junction 14 on the M7 Motorway. ESB ecars plans to roll out over 50 charging hubs throughout Ireland. These will charge 3-8 vehicles simultaneously.
+Infrastructure supported by the Government's Climate Action Fund is being rolled out by ESB ecars. In July 2021, the first eight-bay high-power charging hub<sup>73</sup> (including a mix of 150 kW and 50 kW charge points) was installed at Junction 14 on the M7 Motorway. ESB ecars plans to roll out over 50 charging hubs throughout Ireland. These will charge 3-8 vehicles simultaneously.
 
 ![Photo: https://fleet.ie/investment-improvements-toirelands-ev-charging-network/](assets/p044-f03.webp)
 
-73 Charging forward in the EV market (esb.ie)
+<sup>73</sup> Charging forward in the EV market (esb.ie)
 
-74 https://europ-e.eu/assets/20190425\_europ-e\_press\_release.pdf
+<sup>74</sup> https://europ-e.eu/assets/20190425\_europ-e\_press\_release.pdf
 
 ![](assets/p045-f01.webp)
 
@@ -1110,10 +1110,10 @@ This strategy reflects the urgent need for action to address climate change and 
 
 *Pages 46–46*
 
-**This chapter sets out the landscape of public EV charging infrastructure in the medium**  **term. It explores the standards that will apply, as well as the existing and planned**  **Government supports and funding instruments. These supports will target and address**  **identified gaps in the EV infrastructure market. The chapter also sets out the objective for**  **delivery of charge point infrastructure by 2025. This will support increasing EV uptake and**  **ensure that charging infrastructure provision stays ahead of demand.**
+**This chapter sets out the landscape of public EV charging infrastructure in the medium term. It explores the standards that will apply, as well as the existing and planned Government supports and funding instruments. These supports will target and address identified gaps in the EV infrastructure market. The chapter also sets out the objective for delivery of charge point infrastructure by 2025. This will support increasing EV uptake and ensure that charging infrastructure provision stays ahead of demand.**
 
 - need for top-up charging where required.
-- M **En-route charging**, involving higher-speed, higher-power charge points at strategic locations, will become increasingly important to cater for charging on the go. This will facilitate the quicker transition of high-mileage vehicle fleets to EV technology. It will also address range anxiety.
+- <sup>M</sup> **En-route charging**, involving higher-speed, higher-power charge points at strategic locations, will become increasingly important to cater for charging on the go. This will facilitate the quicker transition of high-mileage vehicle fleets to EV technology. It will also address range anxiety.
 
 ### Infrastructure Designed for Users
 
@@ -1127,7 +1127,7 @@ Ultimately, there is no one charging solution for EV users: each type of charge-
 
 *Pages 46–46*
 
-#### **5.3 Risks and Dependencies**
+#### 5.3 Risks and Dependencies
 
 ### What Will Be Delivered
 
@@ -1137,9 +1137,9 @@ Delivery of the EV Charging Infrastructure Strategy (particularly the AFIR infra
 
 The ambition of this strategy is to deliver an EV charging network that will meet and be ahead of EV users' needs. Underpinned by the strategy's fundamental principles, and the understanding of consumer needs, delivery of EV charging infrastructure will be guided by the following understandings:
 
-- M **Home charging** should be the main form of charging for most electric vehicle owners. Actions will be taken to prioritise the installation of smart home chargers and to encourage the deployment of V2G technologies where feasible.
-- M **Residential neighbourhood charging** will provide a similar solution to home charging for EV owners without access to a driveway.
-- M **Destination charging** will bridge the gap between home and local charging and meet the
+- <sup>M</sup> **Home charging** should be the main form of charging for most electric vehicle owners. Actions will be taken to prioritise the installation of smart home chargers and to encourage the deployment of V2G technologies where feasible.
+- <sup>M</sup> **Residential neighbourhood charging** will provide a similar solution to home charging for EV owners without access to a driveway.
+- <sup>M</sup> **Destination charging** will bridge the gap between home and local charging and meet the
 
 **Table 3:** *Risks and Dependencies for Delivering EV Infrastructure*
 
@@ -1159,15 +1159,14 @@ The ambition of this strategy is to deliver an EV charging network that will mee
 
 mandated through European regulations, the Alternative Fuel Infrastructure Regulation (AFIR), and Irish legislation and regulations. The following standards will apply for publicly-accessible charging points:
 
-#### **5.4. EV Infrastructure Standards**
+#### 5.4. EV Infrastructure Standards
 
 Ensuring that EV charging infrastructure works for everyone is a key aim of this strategy, and one that will uphold the principles outlined in Chapter 2. EV infrastructure standards will be
 
 **Table 4:** *Required Standards*
 
-|  | | |
-| --- | --- | --- |
 | User Needs | Required Standards |
+| --- | --- |
 | Ease of Payment | All new public charge points installed after the Alternative Fuels M Infrastructure Regulation comes into force (expected to be in 2023), will be required to accept card payments by means of a contactless facility. This will enable ad-hoc transactions. |
 |  | From 1 January 2027 onwards, charge point operators shall ensure that all M publicly-accessible charging points operated by them (and that have a power output equal to or more than 50 kW) can accept card payments. |
 |  | Charge point operators will clearly display their prices, as well as comparison M costs for other fuels. As a result, this information is known to end users before they initiate a charging session. Pricing will be non-discriminatory. |
@@ -1178,7 +1177,7 @@ Ensuring that EV charging infrastructure works for everyone is a key aim of this
 | Sustainability Tracking | In tracking the progress made under this strategy (and in alignment with M other relevant strategies such as the Sustainable Mobility Strategy), we will be tracking sustainability benefits. |
 | Reliability and Reporting | Reliable infrastructure is critical to mass-market rollout. ZEVI will consider M options for ensuring reliability of service for EV users, with reference to actions in other jurisdictions. It will implement such options if appropriate or required. |
 
-With an estimated number of 195,000 plug-in EVs on the road by 2025, this target could be achieved through a number of different chargepoint scenarios. The table below outlines five example possibilities. The optimum mix of charge points will depend on driver needs, and the ability to deliver the charge points in a timely manner. The most likely outcome is scenario 2, 3, or 4 below. The amount of charge points and kW power required to meet this target will be finalised in 2023.
+With an estimated number of 195,000 plug-in EVs on the road by 2025, this target could be achieved through a number of different charge-point scenarios. The table below outlines five example possibilities. The optimum mix of charge points will depend on driver needs, and the ability to deliver the charge points in a timely manner. The most likely outcome is scenario 2, 3, or 4 below. The amount of charge points and kW power required to meet this target will be finalised in 2023.
 
 ### National Publicly-Accessible Infrastructure Targets
 
@@ -1188,8 +1187,8 @@ In addition to addressing each of the four main categories of infrastructure abo
 
 Each one of these new charge points will have to overcome challenges of site availability, planning, electrical connections, resources, and funding.
 
-- M 1 kW of charging infrastructure for each BEV and
-- M 0.66 kW of charging infrastructure for each PHEV
+- <sup>M</sup> 1 kW of charging infrastructure for each BEV and
+- <sup>M</sup> 0.66 kW of charging infrastructure for each PHEV
 
 **Table 5:** *Charge Point Rollout Scenarios*
 
@@ -1206,7 +1205,7 @@ Each one of these new charge points will have to overcome challenges of site ava
 
 *Pages 50–50*
 
-#### **Electric Vehicle Apartment Charging Grant****76**
+#### Electric Vehicle Apartment Charging Grant<sup>76</sup>
 
 Since July 2022, the Electric Vehicle Home Charger Grant has been expanded to include shared parking in apartment blocks and similar developments.
 
@@ -1218,7 +1217,7 @@ Currently, Exchequer funding is available for the following types of EV charging
 
 The Apartment Charging Grant is administered by the SEAI and assists residents and owners of apartments and other multi-unit developments who want to install a home charger for their EV. The grant is designed for bulk installation of chargers at a single location, and provides up to 80% supports for cabling, infrastructure, labour, and construction costs. Owners, management companies, housing bodies, local authorities, and commercial and private landlords can apply.
 
-#### **Electric Vehicle Home Charger Grant75**
+#### Electric Vehicle Home Charger Grant<sup>75</sup>
 
 Established in 2018 and administered by the SEAI, this grant provides up to €600 towards the installation cost of a domestic charge point.
 
@@ -1226,7 +1225,7 @@ Since July 2022, the grant is now open to all homeowners, whether they own an el
 
 Under building regulations, a building (containing one or more dwellings) undergoing major renovations, which has more than 10 car-parking spaces, shall install ducting infrastructure for each space. This enables the subsequent installation of charging points for electric vehicles.
 
-Since September 2022, the Electric Vehicle Home Charger Grant only supports smart chargers. Applied systematically, smart charging can maximise efficiencies and cost savings for EV users and across the electricity distribution network. It can also maximise the use of renewable electricity on the electricity grid through service provision to networks. For example, this can be done by designating nighttime hours as the default charging time, or using Vehicle-to-Grid technologies.
+Since September 2022, the Electric Vehicle Home Charger Grant only supports smart chargers. Applied systematically, smart charging can maximise efficiencies and cost savings for EV users and across the electricity distribution network. It can also maximise the use of renewable electricity on the electricity grid through service provision to networks. For example, this can be done by designating night-time hours as the default charging time, or using Vehicle-to-Grid technologies.
 
 ![](assets/p050-f01.webp)
 
@@ -1242,7 +1241,7 @@ How might we support users and landlords to install home chargers to make home c
 
 *Pages 50–52*
 
-#### **Electric Vehicle Public Charge Point Grant****77**
+#### Electric Vehicle Public Charge Point Grant<sup>77</sup>
 
 How might we enable users to avail of lower-cost electricity for charging?
 
@@ -1254,11 +1253,11 @@ How might we encourage users to install clean energy at home?
 
 The main focus of the scheme is to provide
 
-75 https://www.seai.ie/grants/electric-vehicle-grants/electric-vehicle-home-charger-grant/
+<sup>75</sup> https://www.seai.ie/grants/electric-vehicle-grants/electric-vehicle-home-charger-grant/
 
-76 Apartment Charging Grant | EV Grants | SEAI
+<sup>76</sup> Apartment Charging Grant | EV Grants | SEAI
 
-77 https://www.seai.ie/grants/electric-vehicle-grants/public-charge-point/
+<sup>77</sup> https://www.seai.ie/grants/electric-vehicle-grants/public-charge-point/
 
 support for the installation of infrastructure for EV owners who don't have access to a private parking space. Funding is provided for the installation of 22 kWh standard charge points.
 
@@ -1270,11 +1269,11 @@ As part of a review of this scheme, ZEVI have reviewed supports for local author
 
 ![](assets/p051-f01.webp)
 
-How might we ensure that those who don't have a private charger can rely on public onstreet chargers?
+How might we ensure that those who don't have a private charger can rely on public on-street chargers?
 
-- M Government delivery and operation of charge points;
-- M Government funding of the enabling capital works, with installation and operation of charge points delivered through the private sector;
-- M The full outsourcing of capital works, charge point installation, and operations.
+- <sup>M</sup> Government delivery and operation of charge points;
+- <sup>M</sup> Government funding of the enabling capital works, with installation and operation of charge points delivered through the private sector;
+- <sup>M</sup> The full outsourcing of capital works, charge point installation, and operations.
 
 How might we provide safe, convenient, and accessible chargers and information to those who need it?
 
@@ -1286,9 +1285,9 @@ How might we support those who are unfamiliar with EV chargers to confidently fi
 
 ![](assets/p051-f03.webp)
 
-#### **eSPSV Infrastructure Grant Scheme**
+#### eSPSV Infrastructure Grant Scheme
 
-#### **The FASTER Project79**
+#### The FASTER Project<sup>79</sup>
 
 The FASTER Project is an international joint initiative that aims to support the installation of 50 kW capacity in 73 EV charging stations on the island of Ireland and in Scotland. The project, which is a partnership between regional and local authorities and academic institutions in all three jurisdictions, has been awarded over €6.4 million from the European Union's INTERREG VA Programme.
 
@@ -1316,24 +1315,24 @@ ZEVI will work with the private sector to incentivise and popularise the use of 
 
 *Pages 52–52*
 
-#### **Climate Action Fund: EV Infrastructure Delivery78**
+#### Climate Action Fund: EV Infrastructure Delivery<sup>78</sup>
 
 In 2018, €10 million was committed from the Climate Action Fund to support ESB investment in the charging network. This has leveraged a further €10 million investment from the ESB. This intervention will result in:
 
 ![](assets/p052-f02.webp)
 ![](assets/p052-f03.webp)
 
-- M 90 additional high-power charge points, each capable of charging two vehicles;
-- M 52 additional fast charge points, which may replace existing standard charge points;
-- M 264 replacement standard charge points, with more modern technology and with each consisting of two charge points.
+- <sup>M</sup> 90 additional high-power charge points, each capable of charging two vehicles;
+- <sup>M</sup> 52 additional fast charge points, which may replace existing standard charge points;
+- <sup>M</sup> 264 replacement standard charge points, with more modern technology and with each consisting of two charge points.
 
 How might we encourage and support owners of home chargers to rent their personal chargers when not in use?
 
 This project is ongoing and will contribute to the provision of EV infrastructure within the timeframe of this strategy, with an expected completion date of 2023.
 
-78 https://esb.ie/ecars/our-network/network-upgrades
+<sup>78</sup> https://esb.ie/ecars/our-network/network-upgrades
 
-79 https://www.fasterevcharge.com/
+<sup>79</sup> https://www.fasterevcharge.com/
 
 ### Residential Charging
 
@@ -1355,12 +1354,12 @@ To support local authorities, ZEVI will launch a comprehensive new suite of co-f
 
 A multifaceted scheme is proposed to fund the installation of charge points by the public and private sectors at trip-generating locations or destinations. These will support EV users in making top-up charges while out and about. Traditionally, destination charging has occurred at visitor and tourist attractions, retail outlets, car parks, public amenities, hotels, leisure facilities, etc.
 
-- M Planning and designing an EV charging network at local and regional levels, along with an implementation plan for delivery. These will comprise both on-street charging in areas where residents do not have access to home charging solutions, and destination charge points at local authority facilities.
-- M Development of business cases for funding.
-- M Support for procurement of services.
-- M Funding of at least 75% for EV charge points that have been identified.
+- <sup>M</sup> Planning and designing an EV charging network at local and regional levels, along with an implementation plan for delivery. These will comprise both on-street charging in areas where residents do not have access to home charging solutions, and destination charge points at local authority facilities.
+- <sup>M</sup> Development of business cases for funding.
+- <sup>M</sup> Support for procurement of services.
+- <sup>M</sup> Funding of at least 75% for EV charge points that have been identified.
 
-Installing fast EV infrastructure at these locations will provide a reliable network of publiclyaccessible charge points that can also be accessed by the surrounding community, tourists, and others who visit these areas.
+Installing fast EV infrastructure at these locations will provide a reliable network of publicly-accessible charge points that can also be accessed by the surrounding community, tourists, and others who visit these areas.
 
 A new Residential Neighbourhood Charging Scheme will be launched by ZEVI to provide EV charging for residents without access to off-street parking. This type of charging will be designed to mimic home charging, and will incentivise off-peak charging in a location convenient to the resident's home. It is envisaged that this scheme will provide significant co-funding of at least 75%.
 
@@ -1370,18 +1369,18 @@ Residential charging points delivered under the new scheme would have a charging
 
 ZEVI is pursuing a number of strands for this scheme including:
 
-- M Main Destination Charging Scheme including a Visitor Sites Scheme
-- M Sports Centres Scheme
-- M Community Centres Scheme (Just Transition Fund Scheme)
-- M Car Clubs
+- <sup>M</sup> Main Destination Charging Scheme including a Visitor Sites Scheme
+- <sup>M</sup> Sports Centres Scheme
+- <sup>M</sup> Community Centres Scheme (Just Transition Fund Scheme)
+- <sup>M</sup> Car Clubs
 
 Local charging can also support car-sharing e-mobility solutions, which in turn support wider access to EVs where access to sustainable mobility options is limited. ZEVI will work with the car-sharing sector and local authorities to pilot the provision of charging infrastructure to support e-car clubs.
 
-- M **The Main Destination Charging Scheme** will be open for applications from the public and private sectors, organisations such as hospitals, leisure facilities such as municipal swimming pools, cultural centres, hotels, cinemas, and shopping centres.
-- M Through the **Visitor Sites Scheme**, ZEVI will also launch new grant schemes to support the rollout of publicly-accessible electric vehicle charging infrastructure at both state-owned and commercial visitor locations nationwide. Community centres will also be included in these schemes.
-- M Through the **Shared Island initiative**, ZEVI is developing a scheme to fund a network of publicly-accessible fast charge points in local sports clubs across the island. The **Sports**  **Centres Scheme** will build on the successful Government initiative of the Sports Capital Grants, which greatly improved sports facilities and communities in recent years.
-- M ZEVI will pursue funding through the Just Transition Fund to fund a **Community Centre**  **Scheme**. It is envisaged that, in particular, the provision of destination charge points at visitor locations, sports clubs, and community centres in rural areas, the Gaeltacht, and the Islands will support the transition to EVs in these communities.
-- M **EV Car clubs** offer a significant opportunity for avoiding car ownership, enabling more use of public transport while still having access to sustainable motoring when other sustainable mobility options are not available. Destination charging can support car-sharing e-mobility solutions. ZEVI will work with the car-sharing sector and local authorities to pilot the provision of charging infrastructure to support e-car clubs.
+- <sup>M</sup> **The Main Destination Charging Scheme** will be open for applications from the public and private sectors, organisations such as hospitals, leisure facilities such as municipal swimming pools, cultural centres, hotels, cinemas, and shopping centres.
+- <sup>M</sup> Through the **Visitor Sites Scheme**, ZEVI will also launch new grant schemes to support the rollout of publicly-accessible electric vehicle charging infrastructure at both state-owned and commercial visitor locations nationwide. Community centres will also be included in these schemes.
+- <sup>M</sup> Through the **Shared Island initiative**, ZEVI is developing a scheme to fund a network of publicly-accessible fast charge points in local sports clubs across the island. The **Sports Centres Scheme** will build on the successful Government initiative of the Sports Capital Grants, which greatly improved sports facilities and communities in recent years.
+- <sup>M</sup> ZEVI will pursue funding through the Just Transition Fund to fund a **Community Centre Scheme**. It is envisaged that, in particular, the provision of destination charge points at visitor locations, sports clubs, and community centres in rural areas, the Gaeltacht, and the Islands will support the transition to EVs in these communities.
+- <sup>M</sup> **EV Car clubs** offer a significant opportunity for avoiding car ownership, enabling more use of public transport while still having access to sustainable motoring when other sustainable mobility options are not available. Destination charging can support car-sharing e-mobility solutions. ZEVI will work with the car-sharing sector and local authorities to pilot the provision of charging infrastructure to support e-car clubs.
 
 operation of EV infrastructure. Alternatively, they could operate the charge points themselves.
 
@@ -1407,21 +1406,21 @@ How might we enable people who only need a car a few times a year to avoid car o
 
 *Pages 54–56*
 
-There are already many private charge point operators that serve Irish consumers, providing both fast and high-powered charge points. Most of these charge points are stand-alone or set in groups of two to four. They are found in a range of different locations, such as petrol station forecourts, hotels, and streets80. It is expected (as in other countries) that as EV growth continues, an increasing demand will be placed on high-
+There are already many private charge point operators that serve Irish consumers, providing both fast and high-powered charge points. Most of these charge points are stand-alone or set in groups of two to four. They are found in a range of different locations, such as petrol station forecourts, hotels, and streets<sup>80</sup>. It is expected (as in other countries) that as EV growth continues, an increasing demand will be placed on high-
 
 In all destination charge point schemes, it is anticipated that ZEVI would provide funding for civil and electrics works, to enable the installation of EV charge points. Landowners could then consider leasing facilities to a charge point operator for installation, maintenance, and
 
-80 https://www.zap-map.com/live/
+<sup>80</sup> https://www.zap-map.com/live/
 
 ![](assets/p055-f01.webp)
 
 speed charging infrastructure across the strategic road network.
 
-Patterns of charge point use in countries with high EV uptake also suggest that demand for higher-speed top-up charging is likely to increase with greater numbers of EVs on the roads81. It is also anticipated that more private operators will enter the market for this high-speed charging provision.
+Patterns of charge point use in countries with high EV uptake also suggest that demand for higher-speed top-up charging is likely to increase with greater numbers of EVs on the roads<sup>81</sup>. It is also anticipated that more private operators will enter the market for this high-speed charging provision.
 
 En-route charging will be at the highest power, typically ultra-fast chargers with a minimum of 150 kW and up to 350 kW. This will enable users to stop and top up their vehicle charge within 10 minutes before continuing their journey.
 
-ZEVI will place a renewed strategic focus on delivering highpowered public charge points in heavily-trafficked areas and along key parts of the national road network to reduce queuing time, reduce range and charger anxiety, and improve the EV driver experience.
+ZEVI will place a renewed strategic focus on delivering high-powered public charge points in heavily-trafficked areas and along key parts of the national road network to reduce queuing time, reduce range and charger anxiety, and improve the EV driver experience.
 
 Strong feedback to our draft consultation shows that a major increase in high-power charging infrastructure will be required to stay ahead of EV demand.
 
@@ -1431,7 +1430,7 @@ This is also indicated by the Alternative Fuels Infrastructure Regulation. In ad
 
 **1.** By the end of 2025, there will be at least one charging pool with at least 300 kW of charging capacity (including at least one rapid-charge point of 150 kW), every 60 km on the TEN-T Core Network. This network is coloured yellow on the map and includes the following motorways and national routes: N7, N69, N8, M1, N28, N40, and M50.
 
-81 OECD/IEA (2018), Nordic EV outlook 2018: insights from leaders in electric mobility, p. 44 of 105.
+<sup>81</sup> OECD/IEA (2018), Nordic EV outlook 2018: insights from leaders in electric mobility, p. 44 of 105.
 
 **2.** By 2030, this level of cover will be deployed throughout the full TEN-T Comprehensive Network and the capacity on the Core Network will be doubled to 600 kW.
 
@@ -1439,7 +1438,7 @@ This is also indicated by the Alternative Fuels Infrastructure Regulation. In ad
 
 *Pages 56–58*
 
-The transition of heavy-duty vehicles from fossil fuel to electricity has been slower than in the light-vehicle industry. However, truck manufacturers have either already started or are about to start series production of their new zero-emission trucks82. The transition to electric buses is also significant across Europe, particularly in the city-bus sector, where 21% of all new registrations were electric in 202183.
+The transition of heavy-duty vehicles from fossil fuel to electricity has been slower than in the light-vehicle industry. However, truck manufacturers have either already started or are about to start series production of their new zero-emission trucks<sup>82</sup>. The transition to electric buses is also significant across Europe, particularly in the city-bus sector, where 21% of all new registrations were electric in 2021<sup>83</sup>.
 
 Following the publication of this Electric Vehicle Charging Infrastructure Strategy, ZEVI, in conjunction with TII, ESBN, and private operators, will develop a National EV Charging Network Plan (En-Route Charging). This will consider the charging infrastructure needs for en-route charging along with the dedicated infrastructure requirements for heavy goods vehicles. Pending the final agreement of the AFIR regulation, this implementation strategy should be delivered in Q2 2023.
 
@@ -1465,7 +1464,7 @@ It is estimated that by end of 2025, at least 8 charging pools, dedicated to inf
 
 ![](assets/p056-f02.webp)
 
-How might we ensure that the number and power of enroute chargers is adequate to minimise queuing?
+How might we ensure that the number and power of en-route chargers is adequate to minimise queuing?
 
 In addition to this, by 2025, a dedicated HDV charging pool of at least 600 kW will be present at each of Dublin, Cork, and Shannon airports.
 
@@ -1475,9 +1474,9 @@ How might we provide accessible chargers and information for those who need them
 
 In order to enable the delivery of this infrastructure, ZEVI will work with private
 
-82 Getting zero-emission trucks on the road - ACEA - European Automobile Manufacturers' Association
+<sup>82</sup> Getting zero-emission trucks on the road - ACEA - European Automobile Manufacturers' Association
 
-83 Cities are buying more electric buses, but an EU deadline is needed (transportenvironment.org)
+<sup>83</sup> Cities are buying more electric buses, but an EU deadline is needed (transportenvironment.org)
 
 ![](assets/p057-f01.webp)
 
@@ -1487,7 +1486,7 @@ How might we ensure that charging requirements don't unnecessarily delay HGV dri
 
 How might we design forecourts in a way that gives HGV drivers access to dedicated HGV chargers and spaces to rest?
 
-#### **Sustainable Transport Hierarchy**
+#### Sustainable Transport Hierarchy
 
 ![](assets/p057-f02.webp)
 ![](assets/p058-f01.webp)
@@ -1500,7 +1499,7 @@ How might we design forecourts in a way that gives HGV drivers access to dedicat
 
 **Implementation**
 
-**This final chapter contains information on the ZEVI structures, the high-level actions,**  **funding streams, and supports that have been implemented since the publication of the**  **draft strategy in March 2022. It also presents an overview of the Implementation Plan. The**  **draft version of this strategy underwent a public consultation process. Details from that**  **process have been incorporated into this final strategy.**
+**This final chapter contains information on the ZEVI structures, the high-level actions, funding streams, and supports that have been implemented since the publication of the draft strategy in March 2022. It also presents an overview of the Implementation Plan. The draft version of this strategy underwent a public consultation process. Details from that process have been incorporated into this final strategy.**
 
 maximising cooperation, the Government will work with the Northern Ireland Executive to promote and support EV charging infrastructure deployment. This will happen through initiatives such as the Shared Island Fund, as well as through other international collaborative and funding opportunities. This collaborative approach will help integrate and standardise public charge point networks on the island, to ensure ease of use and application for cross-border travel.
 
@@ -1514,10 +1513,10 @@ In July 2022, the Government established a new office within the Department of T
 
 The delivery of this EV Charging Infrastructure Strategy will be achieved by a wide range of actors and stakeholders acting together to:
 
-- M Share knowledge and best practice;
-- M Accommodate planning and regulatory structures;
-- M Drive investment;
-- M Identify optimal charge point locations and technologies.
+- <sup>M</sup> Share knowledge and best practice;
+- <sup>M</sup> Accommodate planning and regulatory structures;
+- <sup>M</sup> Drive investment;
+- <sup>M</sup> Identify optimal charge point locations and technologies.
 
 This chapter gives more detail on ZEVI and on the composition and purpose of the collaborative delivery groups that will be formed to support it.
 
@@ -1529,7 +1528,7 @@ Achieving successful infrastructure delivery will involve addressing key consume
 
 ![](assets/p059-f01.webp)
 
-**The Government has established the**  **Zero Emission Vehicles Ireland office.**  **ZEVI will co-ordinate and deliver**  **the policy pathway for low-emission**  **vehicles.**
+**The Government has established the Zero Emission Vehicles Ireland office. ZEVI will co-ordinate and deliver the policy pathway for low-emission vehicles.**
 
 ZEVI will draw on international best practice and will leverage expertise from across a number of organisations that deliver EV policy measures and support services. It will be responsible for the strategic coordination of EV policy and strategy, management of EV grants and incentives, and
 
@@ -1541,27 +1540,27 @@ ZEVI has four pillars of focus: Policy & Strategy, Infrastructure, Vehicles, and
 
 the Implementation Plan for this EV Charging Infrastructure Strategy.
 
-ZEVI will bring together the various vehicle grant schemes that are currently in place. These grants are a crucial part of addressing gaps in the market and ensuring early-adopter EV uptake. This is especially important until the lifetime costs of electric vehicles are priced similarly to fossil-fuel vehicles. As this price parity moves closer, such supports will be gradually phased out84, and it is expected that Government funds will focus on the delivery of charging infrastructure.
+ZEVI will bring together the various vehicle grant schemes that are currently in place. These grants are a crucial part of addressing gaps in the market and ensuring early-adopter EV uptake. This is especially important until the lifetime costs of electric vehicles are priced similarly to fossil-fuel vehicles. As this price parity moves closer, such supports will be gradually phased out<sup>84</sup>, and it is expected that Government funds will focus on the delivery of charging infrastructure.
 
 The ZEVI Assurance Board and Progress Board bring together the key enablers for the delivery of this strategy (ZEVI, SEAI, NTA, TII, and ESB Networks) with other key stakeholders such as the CCMA and the CRU.
 
 In addition to the Assurance and Progress Boards, there is a wide range of stakeholders who will contribute to the objectives of the strategy and without whom, the strategy could not be delivered successfully. To facilitate this wider collaboration, ZEVI established three infrastructure stakeholder groups and one vehicles stakeholder group to share knowledge and best practice, and to identify barriers and potential solutions.
 
-ZEVI will coordinate and support the development and rollout of publicly-accessible charging infrastructure. It will collaborate with the public and private sectors, as well as service providers, to deliver destination charging, residential neighborhood charging, and Alternative Fuel Infrastructure Regulation (AFIR) infrastructure targets (particularly along the TEN-T Network)85.
+ZEVI will coordinate and support the development and rollout of publicly-accessible charging infrastructure. It will collaborate with the public and private sectors, as well as service providers, to deliver destination charging, residential neighborhood charging, and Alternative Fuel Infrastructure Regulation (AFIR) infrastructure targets (particularly along the TEN-T Network)<sup>85</sup>.
 
-- M Group 1: Public Sector Energy Delivery Group
-- M Group 2: Public Sector EV Infrastructure Delivery Group
-- M Group 3: Public-Private Infrastructure Stakeholder Group
+- <sup>M</sup> Group 1: Public Sector Energy Delivery Group
+- <sup>M</sup> Group 2: Public Sector EV Infrastructure Delivery Group
+- <sup>M</sup> Group 3: Public-Private Infrastructure Stakeholder Group
 
 The ZEVI office sits within the Department of Transport. The organisation and governance of the office is outlined in Figure 3, above.
 
-84 Dept of Transport (2021) Electric Vehicle Policy Pathway Working Group report, pp. 10-11, p. 21.
+<sup>84</sup> Dept of Transport (2021) Electric Vehicle Policy Pathway Working Group report, pp. 10-11, p. 21.
 
-85 See proposed Alternative Fuels Infrastructure Regulation and proposed TEN-T Regulation revision.
+<sup>85</sup> See proposed Alternative Fuels Infrastructure Regulation and proposed TEN-T Regulation revision.
 
 representatives from a range of organisations.
 
-M Group 4: Public-Private Vehicles Stakeholder Group
+<sup>M</sup> Group 4: Public-Private Vehicles Stakeholder Group
 
 The delivery group will provide expertise to support the delivery of a comprehensive national EV charging network. At an early stage, it will identify issues and challenges emerging in the implementation of this strategy and provide solutions and guidance where appropriate. The group will work to integrate EV infrastructure provision into the planning framework, while considering local energy provision. The group will also consider whether new regulations are required to facilitate the provision and installation of EV infrastructure.
 
@@ -1573,7 +1572,7 @@ In addition to engaging with stakeholders through these formal groups, ZEVI will
 
 ![](assets/p061-f01.webp)
 
-**The Public Sector Energy Delivery**  **Group will bring transport and energy**  **expertise to inform the delivery of EV**  **infrastructure.**
+**The Public Sector Energy Delivery Group will bring transport and energy expertise to inform the delivery of EV infrastructure.**
 
 ### Public-Private Infrastructure Stakeholder Group
 
@@ -1583,7 +1582,7 @@ The energy sector plays a fundamental part in the successful delivery of EV char
 
 ![](assets/p061-f02.webp)
 
-**ZEVI established a new multi****stakeholder Public-Private**  **Infrastructure Stakeholder Group to**  **provide a partnership approach to EV**  **infrastructure delivery.**
+**ZEVI established a new multistakeholder Public-Private Infrastructure Stakeholder Group to provide a partnership approach to EV infrastructure delivery.**
 
 Extensive and continuous engagement with external stakeholders, industry bodies, service providers, and consumers will be central to the Government's approach to delivering infrastructure. Best-practice examples in other jurisdictions are clear about the benefits of such engagement as a way of sharing information, addressing blockages, encouraging investment, ensuring stakeholder buy-in, and meeting the needs of citizens.
 
@@ -1593,21 +1592,21 @@ Extensive and continuous engagement with external stakeholders, industry bodies,
 
 ![](assets/p061-f03.webp)
 
-**The Public Sector EV Infrastructure**  **Delivery Group will bring together**  **public bodies active in the delivery of**  **EV infrastructure.**
+**The Public Sector EV Infrastructure Delivery Group will bring together public bodies active in the delivery of EV infrastructure.**
 
 ZEVI has convened a new Public-Private Infrastructure Stakeholder Group, drawing together representatives from the EV ecosystem, public sector, industry, and academia. Its focus will be on identifying optimal policy levers, funding sources, and innovations to support EV infrastructure delivery. It will be transparent, responsive to market shifts and technological developments, and will facilitate best practice and knowledge sharing.
 
-ZEVI will collaborate closely with other Government departments, public sector bodies, and local and regional authorities to develop integrated policy and implementation approaches to EV infrastructure delivery86.
+ZEVI will collaborate closely with other Government departments, public sector bodies, and local and regional authorities to develop integrated policy and implementation approaches to EV infrastructure delivery<sup>86</sup>.
 
 To this end, ZEVI has convened an interdepartmental and inter-agency Public Sector Infrastructure Delivery Group, drawing together
 
 In countries with high levels of EV uptake and EV charging infrastructure provision, such as
 
-86 https://www.caro.ie/
+<sup>86</sup> https://www.caro.ie/
 
 Alternative Fuel Infrastructure Regulation. The AFIR will require operators of charge points to provide static and dynamic data to a National Data Point which in turn will share it with the industry.
 
-the Netherlands or Germany, the creation of a supportive environment for innovation has been identified as one of the factors that contribute to increased EV adoption87. Innovation can involve synergies and linkages between stakeholders, as well as between energy, transport, and digital technology systems. Business-model innovation has also been identified as a potential contributor to increased infrastructure provision, allowing the development of new types of commercial relationships between stakeholders, local authorities, and service providers. It also allows the integration of different types of sustainable mobility88.
+the Netherlands or Germany, the creation of a supportive environment for innovation has been identified as one of the factors that contribute to increased EV adoption<sup>87</sup>. Innovation can involve synergies and linkages between stakeholders, as well as between energy, transport, and digital technology systems. Business-model innovation has also been identified as a potential contributor to increased infrastructure provision, allowing the development of new types of commercial relationships between stakeholders, local authorities, and service providers. It also allows the integration of different types of sustainable mobility<sup>88</sup>.
 
 This group will also consider how best to ensure a wider public awareness of EV technologies and charge-point networks. The group will support the work of ZEVI in this area.
 
@@ -1619,7 +1618,7 @@ The group will also consider how best to implement the data-sharing provisions o
 
 ![87 For example the Dutch 'Formula E-Team' or 'Living Lab Smart Charging' initiatives, Netherlands Enterprise Agency (2019) Mission Zero: powered by Holland, pp. 13-14; see also German targeted EV R&D funding, https://www.bmwi.de/Redaktion/EN/Artikel/Industry/electric-mobility-r-d-funding.html.](assets/p062-f01.webp)
 
-88 S. Hall et al. (n.d.) The innovation interface: business model innovation for electric vehicle futures, report funded by Future Cities Catapult, EPSRC and University of Leeds, UK.
+<sup>88</sup> S. Hall et al. (n.d.) The innovation interface: business model innovation for electric vehicle futures, report funded by Future Cities Catapult, EPSRC and University of Leeds, UK.
 
 Public infrastructure will be designed to meet driver needs. EV drivers' charging needs are considerably influenced by the design and capability of their vehicles, and the purpose of their journeys. For example:
 
@@ -1629,11 +1628,11 @@ Public infrastructure will be designed to meet driver needs. EV drivers' chargin
 
 ![](assets/p063-f01.webp)
 
-**ZEVI established a Public-Private**  **Vehicles Stakeholder Group with**  **expertise to support and inform**  **electric vehicle rollout.**
+**ZEVI established a Public-Private Vehicles Stakeholder Group with expertise to support and inform electric vehicle rollout.**
 
-- M Vehicle battery size
-- M Vehicle on-board charging capacity dictating how quickly the battery can be charged
-- M EV taxi drivers drivers will have different charging needs to car rental organisatons or car clubs.
+- <sup>M</sup> Vehicle battery size
+- <sup>M</sup> Vehicle on-board charging capacity dictating how quickly the battery can be charged
+- <sup>M</sup> EV taxi drivers drivers will have different charging needs to car rental organisatons or car clubs.
 
 The Public-Private Vehicles Stakeholder Group will bring together representatives from the car industry and car user groups. These will include the taxi industry, car-rental groups, car-sharing groups, tourism groups, HGV representatives and EV and motoring associations. While this group will be focused on the vehicular issues associated with encouraging the transition to EVs, it is an important user group to contribute to the EV infrastructure strategy.
 
@@ -1646,14 +1645,14 @@ This framework for strategy delivery will allow for prompt stakeholder engagemen
 *Pages 64–66*
 
 - share knowledge, and to integrate industry and private sector investment with innovation and consumer needs;
-- M **Government funding supports** to stimulate targeted EV charge point rollout, to address gaps in EV provision, and to ensure a comprehensive network for all as the EV market develops.
+- <sup>M</sup> **Government funding supports** to stimulate targeted EV charge point rollout, to address gaps in EV provision, and to ensure a comprehensive network for all as the EV market develops.
 
-#### **6.3 What's Been Achieved Since** **Publication of the Draft Strategy**
+#### 6.3 What's Been Achieved Since Publication of the Draft Strategy
 
 Chapter 7 of the Draft EV Charging Infrastructure Strategy identified high-level actions to drive delivery and to stimulate EV infrastructure availability. These fall under three broad areas:
 
-- M **Public sector actions** to coordinate the delivery of infrastructure across all levels of Government and to facilitate the development of a comprehensive mixed-type EV charge point network serving the needs of all citizens;
-- M **Integrated EV delivery and stakeholder**  **engagement** to leverage existing expertise,
+- <sup>M</sup> **Public sector actions** to coordinate the delivery of infrastructure across all levels of Government and to facilitate the development of a comprehensive mixed-type EV charge point network serving the needs of all citizens;
+- <sup>M</sup> **Integrated EV delivery and stakeholder engagement** to leverage existing expertise,
 
 Several of the initial actions identified have been completed. These are outlined in the tables below. Any actions that have not been completed will be carried through to the implementation plan that will be published along with this strategy.
 
@@ -1669,9 +1668,9 @@ Several of the initial actions identified have been completed. These are outline
 | 3. Update and publish final Electric Vehicle Charging Infrastructure Strategy before end of 2022 | This document, the final Electric Vehicle Charging Infrastructure Stategy M (reflecting feedback from the public consultation process) will be published in January 2023. |
 | 4. Publish detailed Implementation Plan before end of 2022 | An action plan for EV infrastructure delivery was developed. This will be M published in January 2023. |
 
-##### **Integrated EV Delivery and Stakeholder Engagement**
+##### Integrated EV Delivery and Stakeholder Engagement
 
-###### **Objectives**
+##### Objectives
 
 Coordinate and support EV infrastructure delivery across the EV ecosystem and on a strategic and comprehensive national basis
 
@@ -1686,9 +1685,9 @@ Support private-sector investment and technological innovations to meet consumer
 | (Groups established with first workshops convened in October 2022) |  |
 | 9. Engagement and collaboration with Northern Ireland Executive and UK OZEV - ongoing | Facilitation of a comprehensive and optimised EV network on both sides M of the border. This network will reflect the integrated and all-island nature of the energy sector and transport infrastructure. |
 
-##### **Government Funding Supports**
+##### Government Funding Supports
 
-###### **Objectives**
+##### Objectives
 
 Increased provision of targeted EV charging infrastructure for all citizens
 
@@ -1709,7 +1708,7 @@ Incentivise consumer action and stimulate EV demand
 
 ![](assets/p067-f01.webp)
 
-M **Communications and Reporting:** This section details the reports and communications that ZEVI will be making to the public, to the Government, and to the European Union in relation to the progress being made on expanding the charging infrastructure nationally.
+<sup>M</sup> **Communications and Reporting:** This section details the reports and communications that ZEVI will be making to the public, to the Government, and to the European Union in relation to the progress being made on expanding the charging infrastructure nationally.
 
 ### Overview of Implementation Plan
 
@@ -1725,9 +1724,9 @@ As explained in Chapter 1, the strategy and Implementation Plan are part of a co
 
 The Implementation Plan includes actions and deliverables across the following categories:
 
-- M **National EV Charging Network Plan:** The focus of this framework is on producing a national EV-charging-infrastructure demand plan and a related demand-supply assessment based on the electricity grid's readiness to meet projected demand between 2023 and 2025. The framework will provide for the necessary standards, processes, metrics, and governance needed to create a structured process for planning, tracking, and communicating Ireland's progress under the AFIR regulations.
-- M **Schemes:** This section contains the planned deliverables for enabling the charging infrastructure schemes to be installed and go live.
-- M **Policy & Strategy:** This section of the plan includes deliverables and related milestones for delivering the necessary policies in support of the expansion of the EV charging infrastructure. These policies cover topics such as interoperability, accessibility, measures to improve ease of use for the customer, and governance of the implementation of the AFIR regulations in Ireland.
+- <sup>M</sup> **National EV Charging Network Plan:** The focus of this framework is on producing a national EV-charging-infrastructure demand plan and a related demand-supply assessment based on the electricity grid's readiness to meet projected demand between 2023 and 2025. The framework will provide for the necessary standards, processes, metrics, and governance needed to create a structured process for planning, tracking, and communicating Ireland's progress under the AFIR regulations.
+- <sup>M</sup> **Schemes:** This section contains the planned deliverables for enabling the charging infrastructure schemes to be installed and go live.
+- <sup>M</sup> **Policy & Strategy:** This section of the plan includes deliverables and related milestones for delivering the necessary policies in support of the expansion of the EV charging infrastructure. These policies cover topics such as interoperability, accessibility, measures to improve ease of use for the customer, and governance of the implementation of the AFIR regulations in Ireland.
 
 The outcomes of the Implementation Plan will be supported by complementary actions from other relevant national policies and strategies, and will support delivery of the Climate Action Plan goals.
 
@@ -1739,27 +1738,27 @@ The Implementation Plan will be reviewed on an annual basis up to 2025 to measur
 
 ![The Car Sharer](assets/p070-f01.webp)
 
-#### **Key Moments - Caroline, the Car** **Sharer**
+#### Key Moments - Caroline, the Car Sharer
 
 ![](assets/p070-f02.webp)
 
-###### **Motivation**
+###### Motivation
 
 Caroline is money savvy. She doesn't want the burden or expense of owning her own car. She prefers to cycle or take public transport where possible, but there are some journeys for which a car is essential. Car sharing is the perfect alternative.
 
-#### **Background**
+#### Background
 
 ![](assets/p070-f03.webp)
 
 Age Location Family Income Status
 
-###### **Usage**
+###### Usage
 
 28 Dublin Single Low
 
 Caroline typically relies on cycling or public transport. She uses the car a few times a year - mostly for going out to retail parks, for a weekend away, or for specific circumstances such as moving apartments.
 
-##### **Travel Habits**
+##### Travel Habits
 
 ###### How Often Does She Travel?
 
@@ -1767,7 +1766,7 @@ Caroline typically relies on cycling or public transport. She uses the car a few
 
 She commutes to work 2-3 times a week and makes shorter local trips on days she works from home.
 
-###### **Support**
+###### Support
 
 Caroline needs to be able to get to and from the e-mobility hub easily via public transport. She is not familiar with the charging network, so needs easy-to-find information about where and how to charge.
 
@@ -1781,7 +1780,7 @@ Travelling to work, to meet friends in town, to the shops.
 
 Peak commuting times in the morning and the evening. Lunchtime trips when she works from home.
 
-###### **Activity**
+###### Activity
 
 As she doesn't have an at-home charger, she usually charges when out and about. Having destination charging at retail parks is ideal because she can do her shopping while her car charges.
 
@@ -1795,7 +1794,7 @@ I learned to drive when I lived at home and used my parents' car. But now I try 
 
 She is worried that she won't be able to find chargers or use them properly. She also needs to return the car with a full charge, and she will get fined if she doesn't.
 
-#### **Customer Journey - The Car Sharer**
+#### Customer Journey - The Car Sharer
 
 |  |  | Planning | | The Journey |  | The Way Home |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1805,7 +1804,7 @@ She is worried that she won't be able to find chargers or use them properly. She
 
 ![The Taxi Driver](assets/p072-f01.webp)
 
-#### **Key Moments - Tara, the Taxi** **Driver**
+#### Key Moments - Tara, the Taxi Driver
 
 ![](assets/p072-f02.webp)
 
@@ -1813,25 +1812,25 @@ She is worried that she won't be able to find chargers or use them properly. She
 
 Tara has an at-home charger installed so that she always has a reliable place to charge. Having a full charge at the start of the night is essential.
 
-#### **Background**
+#### Background
 
 ![](assets/p072-f03.webp)
 
 Age Location Family Income Status
 
-###### **Usage**
+###### Usage
 
 55 Skibbereen, Married, Medium Cork 3 kids
 
 On a busy night out, Tara might need to quickly top up her charge and wants to be able to do so between bookings.
 
-##### **Travel Habits**
+##### Travel Habits
 
 How Often Does She Travel? Daily for work.
 
 ![](assets/p072-f04.webp)
 
-##### **Support**
+##### Support
 
 Journey Purpose
 Providing taxi journeys.
@@ -1844,7 +1843,7 @@ Tries to work during the day, but at busy periods she picks up a few night shift
 
 ![](assets/p072-f05.webp)
 
-###### **Activity**
+###### Activity
 
 Tara drives for work, and needs to take a break to rest, if possible, between bookings. She needs to have safe facilities to grab some food or take some calls.
 
@@ -1857,7 +1856,7 @@ I don't want to let anyone down because I don't have enough charge in my car to 
 
 She is worried about being stranded in a remote area with unhappy passengers. On any given night, she never knows what delays might come up or how long she'll be out for.
 
-#### **Customer Experience – The Taxi Driver**
+#### Customer Experience – The Taxi Driver
 
 |  | Planning | The First Journey - Going Out | |  | The Second Journey - Coming Home |
 | --- | --- | --- | --- | --- | --- |
@@ -1875,7 +1874,7 @@ She is worried about being stranded in a remote area with unhappy passengers. On
 
 Ruairí typically commutes by bus to Dublin for work. Occasionally, he needs to get home early to be able to bring his daughter to camogie training. On those days, he drives to make sure he will get home on time.
 
-#### **Background**
+#### Background
 
 ![](assets/p074-f03.webp)
 
@@ -1885,11 +1884,11 @@ Ruairí typically commutes by bus to Dublin for work. Occasionally, he needs to 
 |  | Cavan | Dad, 1 |  |
 |  |  | daughter |  |
 
-###### **Usage**
+###### Usage
 
 He usually drives to work twice a week and either works from home or takes the bus on days where he doesn't need to be home early.
 
-##### **Travel Habits**
+##### Travel Habits
 
 How Often Does He Travel?
 
@@ -1897,7 +1896,7 @@ How Often Does He Travel?
 
 Daily, usually at peak travel times.
 
-##### **Support**
+##### Support
 
 Journey Purpose
 
@@ -1911,7 +1910,7 @@ Usually at peak travel times in the morning and the evening.
 
 ![](assets/p074-f05.webp)
 
-#### **Activity**
+#### Activity
 
 Destination charging is really important to Ruairí. He spends enough time on the road and doesn't want to spend extra time away from home while waiting for his car to charge.
 
@@ -1921,11 +1920,11 @@ My commute is quite long but I want to be there for my daughter after work and n
 
 ![](assets/p074-f07.webp)
 
-###### **Concerns**
+###### Concerns
 
 He is worried about not being around in the evenings for his daughter and running out of charge on his commute.
 
-#### **Customer Journey - The Rural Commuter**
+#### Customer Journey - The Rural Commuter
 
 |  | Leaving in the Morning | | Arriving to Work | | On the Way Home | |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1939,15 +1938,15 @@ He is worried about not being around in the evenings for his daughter and runnin
 
 ![](assets/p076-f02.webp)
 
-###### **Motivation**
+###### Motivation
 
 Growing up in a rural area, Anna has always wanted to be independent in her travel. She recently purchased her first EV so that she can visit her family home in the countryside or go for spontaneous trips with friends.
 
 ![](assets/p076-f03.webp)
 
-#### **Background**
+#### Background
 
-##### **Usage**
+##### Usage
 
 | Age | Location | Family Status | Income |
 | --- | --- | --- | --- |
@@ -1957,9 +1956,9 @@ Anna lives in a residential development with shared parking facilities. Anna usu
 
 ![](assets/p076-f04.webp)
 
-###### **Travel Habits**
+###### Travel Habits
 
-###### **Support**
+###### Support
 
 How Often Does She Travel?
 
@@ -1977,9 +1976,9 @@ Work, shops, visiting friends, weekend activities
 
 Usually peak travel times in the morning and the evening. Weekends out to the countryside.
 
-###### **Activity**
+###### Activity
 
-As most of Anna's trips are at the weekend or are spontaneous, Anna likes to avail of athome charging so that she isn't wasting her limited travel time at a forecourt, waiting for the car to charge.
+As most of Anna's trips are at the weekend or are spontaneous, Anna likes to avail of at-home charging so that she isn't wasting her limited travel time at a forecourt, waiting for the car to charge.
 
 ![](assets/p076-f06.webp)
 ![](assets/p076-f07.webp)
@@ -1990,7 +1989,7 @@ I don't use my car every day, but when I do need to, I want to have a good charg
 
 Anna is worried about having to queue excessively, as there are limited chargers in her apartment complex. There are some residents who hog the chargers, which seem to always be in use.
 
-#### **Customer Journey - The Apartment Dweller**
+#### Customer Journey - The Apartment Dweller
 
 |  |  | Saturday Afternoon | Saturday Evening |
 | --- | --- | --- | --- |
@@ -2014,9 +2013,9 @@ Mike drives a HGV for work. At night, it's parked up in a depot, so he doesn't h
 
 ![](assets/p078-f03.webp)
 
-#### **Background**
+#### Background
 
-##### **Usage**
+##### Usage
 
 Age Location Family Income Status
 
@@ -2030,7 +2029,7 @@ children
 
 ![](assets/p078-f04.webp)
 
-###### **Support**
+###### Support
 
 How Often Does He Travel?
 
@@ -2048,7 +2047,7 @@ Peak travel times.
 
 ![](assets/p078-f05.webp)
 
-###### **Activity**
+###### Activity
 
 At charging stations, Mike would like to be able to take a break, rest, and eat while he tops up the charge on his lorry.
 
@@ -2134,7 +2133,7 @@ Customer Journey – The HGV Driver
 
 Rachel has an EV that she uses for small trips around town. She mainly goes to the shops, to visit family, and to medical appointments. She doesn't have a driveway, so she relies on neighbourhood or destination charging.
 
-#### **Background**
+#### Background
 
 ![](assets/p080-f03.webp)
 
@@ -2145,7 +2144,7 @@ Age Location Family Income Status
 
 Rachel needs to use chargers which meet her accessibility requirements. For example, there needs to be space around the car so that she can move comfortably with her wheelchair.
 
-###### **Travel Habits**
+###### Travel Habits
 
 How Often Does She Travel?
 
@@ -2153,7 +2152,7 @@ How Often Does She Travel?
 
 Once or twice a week.
 
-###### **Support**
+###### Support
 
 ###### Journey Purpose
 
@@ -2167,20 +2166,20 @@ Early afternoons.
 
 ![](assets/p080-f05.webp)
 
-###### **Activity**
+###### Activity
 
 If the neighbourhood charger isn't available, Rachel usually charges at her destination - whether it's at the doctor's office or the supermarket.
 
 ![](assets/p080-f06.webp)
 ![](assets/p080-f07.webp)
 
-###### **Concerns**
+###### Concerns
 
 It's so frustrating when I can't tell if the charge point will be accessible when I get there – it makes me anxious about my journey.
 
 She is worried about not knowing how much charge is left in her car. As well as this, she gets anxious about not knowing what to expect when she gets to a charger: will there be an accessible spot and will there be enough signage to help her find it?
 
-#### **Customer Journey – The Retired Urban Dweller**
+#### Customer Journey – The Retired Urban Dweller
 
 |  | Planning | | | | Charging | The Way Home |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2190,15 +2189,15 @@ She is worried about not knowing how much charge is left in her car. As well as 
 
 ![The Tourist Family](assets/p082-f01.webp)
 
-#### **Key Moments - The Jacksons,** **Tourist Family**
+#### Key Moments - The Jacksons, Tourist Family
 
 ![](assets/p082-f02.webp)
 
-###### **Motivation**
+###### Motivation
 
 John and his wife Janet are very conscious of the environment and the impact they have. However, having two small kids can sometimes make it difficult to choose the most sustainable option. Convenience now has to come first.
 
-#### **Background**
+#### Background
 
 ![](assets/p082-f03.webp)
 
@@ -2210,13 +2209,13 @@ Age Location Family Income Status
 
 Driving around the Wild Atlantic Way for 10 days. They are going to see different scenic routes and spots along the way.
 
-###### **Travel Habits**
+###### Travel Habits
 
 ![](assets/p082-f04.webp)
 
 ##### How Often Do They Travel?
 
-###### **Support**
+###### Support
 
 They are driving every day during their trip.
 
@@ -2230,7 +2229,7 @@ Travelling to scenic sites, to local towns, and to their accommodation.
 
 ###### When Do They Travel?
 
-###### **Activity**
+###### Activity
 
 Throughout the day, but mostly in the morning.
 
@@ -2245,7 +2244,7 @@ We have always wanted to camp along the west coast of Ireland as a family. With 
 
 They aren't too familiar with the system here, so they are worried about not being able to find a charger if their first choice isn't available.
 
-#### **Customer Journey - The Tourist Family**
+#### Customer Journey - The Tourist Family
 
 |  |  | Planning |  | The Journey |  | Charging |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2255,15 +2254,15 @@ They aren't too familiar with the system here, so they are worried about not bei
 
 ![](assets/p084-f01.webp)
 
-#### **What is an EV Charge Point?**
+#### What is an EV Charge Point?
 
-**At its simplest, an electric vehicle charging point is a piece of interface equipment that**  **connects a single electric vehicle to an electricity supply, allowing the vehicle's battery to be**  **charged****89. This battery provides the power to propel the vehicle, which can be fully electric**  **or a plug-in hybrid90****. The term 'charge point' is often used interchangeably with 'charging**  **point'.**
+**At its simplest, an electric vehicle charging point is a piece of interface equipment that connects a single electric vehicle to an electricity supply, allowing the vehicle's battery to be charged89. This battery provides the power to propel the vehicle, which can be fully electric or a plug-in hybrid<sup>90</sup>. The term 'charge point' is often used interchangeably with 'charging point'.**
 
 Charging points can be stand-alone interfaces (as is the case with most home charge points) or can be arranged in various combinations or clusters at particular locations. These combined charging points form hubs where more than one electric vehicle can charge at a time.
 
 the electricity supplied to the charge point can be drawn from conventional domestic supply arrangements, or whether a higher connective capacity is required.
 
-#### **How Does EV Charging Work?**
+#### How Does EV Charging Work?
 
 To charge an EV, the vehicle is parked and attached to the charging point connection or socket by a charge point cable.
 
@@ -2273,13 +2272,13 @@ EV charge points generally fall into two categories: standard charging and fast 
 
 ![Figure B1: AC vs DC charging89 https://www.seai.ie/technologies/electric-vehicles/what-is-an-electric-vehicle/, accessed 09/02/2022.](assets/p085-f01.webp)
 
-When EV technologies were at an early stage, different manufacturers developed different types of connection points and sockets. This meant that vehicle owners had limited options when it came to where and how they could charge their EVs. As the EV market has developed, standard, interoperable connection points have become more common, particularly in the EU91.
+When EV technologies were at an early stage, different manufacturers developed different types of connection points and sockets. This meant that vehicle owners had limited options when it came to where and how they could charge their EVs. As the EV market has developed, standard, interoperable connection points have become more common, particularly in the EU<sup>91</sup>.
 
 With more standardised connection points and charge point sockets, EV charging is now mainly differentiated by power and vehicle battery capacity. Another key factor is whether
 
-90 The EU's Alternative Fuels Infrastructure Directive (2014/94/EU; currently in force and undergoing revision) expands this definition to also include an interface that is capable of 'exchanging a battery of one electric vehicle at a time', i.e. battery-swap technology. This battery-swap charging point is not currently included in this strategy. This may change in future iterations of the strategy as battery swap technology becomes more widely available and more commercially feasible. Electric vehicles are also defined as set out in the Alternative Fuels Infrastructure Directive.
+<sup>90</sup> The EU's Alternative Fuels Infrastructure Directive (2014/94/EU; currently in force and undergoing revision) expands this definition to also include an interface that is capable of 'exchanging a battery of one electric vehicle at a time', i.e. battery-swap technology. This battery-swap charging point is not currently included in this strategy. This may change in future iterations of the strategy as battery swap technology becomes more widely available and more commercially feasible. Electric vehicles are also defined as set out in the Alternative Fuels Infrastructure Directive.
 
-91 Annex II of the Alternative Fuels Infrastructure Directive requires that normal-power and high-power AC recharging points be supplied with socket outlets or vehicle connectors of Type 2 as described in standard EN 62196-2:2017. Direct current high-power charging points are to be equipped with connectors of the combined charging system 'Combo 2' as described in standard EN 62196-3:2014; see also ECA (2021) Infrastructure for charging electric vehicles, special report, p. 24.
+<sup>91</sup> Annex II of the Alternative Fuels Infrastructure Directive requires that normal-power and high-power AC recharging points be supplied with socket outlets or vehicle connectors of Type 2 as described in standard EN 62196-2:2017. Direct current high-power charging points are to be equipped with connectors of the combined charging system 'Combo 2' as described in standard EN 62196-3:2014; see also ECA (2021) Infrastructure for charging electric vehicles, special report, p. 24.
 
 ###### Alternating Current (AC)
 
@@ -2306,21 +2305,21 @@ The power level (in kW) of a charge point indicates the maximum amount of energy
 
 ![](assets/p086-f01.webp)
 
-given charge level on commencement of charge, the battery cooling system, etc. Also, with top-up charging (particularly when using higher-powered fast charge points), EV users often do not need to fully charge their EVs. Instead, they can plug in and charge the battery just enough to get them to their destinations92.
+given charge level on commencement of charge, the battery cooling system, etc. Also, with top-up charging (particularly when using higher-powered fast charge points), EV users often do not need to fully charge their EVs. Instead, they can plug in and charge the battery just enough to get them to their destinations<sup>92</sup>.
 
 the most effective types of charge points are the lower wattage 7 kW-11 kW charge points that work best over longer charging timeframes, such as overnight. AC charge points also tend to be more compact in size, meaning that they fit better in domestic contexts where space for charging infrastructure may be limited.
 
-AC electricity can be used by all speeds of charge points, while DC electricity can only be used by fast or high-powered charge points. In most residential areas, single-phase AC electrical power supplies are most common, as this type of supply system is suited to relatively low electrical loads (such as lighting and heating), with a few large electric motors. For larger industrial or commercial buildings, a higher-power three-phase AC system is often used. The type of available AC supply determines the type of charge point that can be installed, as charge points that supply electricity significantly above 7 kW (such as 11 kW to 22 kW) generally require a three-phase AC supply93.
+AC electricity can be used by all speeds of charge points, while DC electricity can only be used by fast or high-powered charge points. In most residential areas, single-phase AC electrical power supplies are most common, as this type of supply system is suited to relatively low electrical loads (such as lighting and heating), with a few large electric motors. For larger industrial or commercial buildings, a higher-power three-phase AC system is often used. The type of available AC supply determines the type of charge point that can be installed, as charge points that supply electricity significantly above 7 kW (such as 11 kW to 22 kW) generally require a three-phase AC supply<sup>93</sup>.
 
-#### **Types of Connectors**
+#### Types of Connectors
 
-EVs also have different types of connectors for different speeds of charge94, and can only be plugged in to charge points with the same type of connector unless an adaptor is used.
+EVs also have different types of connectors for different speeds of charge<sup>94</sup>, and can only be plugged in to charge points with the same type of connector unless an adaptor is used.
 
 **Type 2 connectors:** For AC charging (standard/ fast), European EVs typically use a Type 2 connector. Type 2 connector technologies are more common in newer EVs, and the use of this charge point type has been supported as a way to achieve standardised, interoperable charging across the EU.
 
 Additionally, most electric cars currently on the market are either unable to accommodate more than c. 7 kW on a single-phase AC supply, or (if they can take higher AC charges of up to 11 kW) have been designed so that if a single-phase AC electricity supply is involved, they will not charge above 7 kW. This means that in residential areas,
 
-**Combined Charging Standard (CCS) or**  **CHAdeMO connector types:** Some charging stations contain more than one connector type (e.g. both CCS and CHAdeMO), allowing the charging of a range of different EV models. In practice, this means that most EVs will be able to use most publicly-accessible charge points.
+**Combined Charging Standard (CCS) or CHAdeMO connector types:** Some charging stations contain more than one connector type (e.g. both CCS and CHAdeMO), allowing the charging of a range of different EV models. In practice, this means that most EVs will be able to use most publicly-accessible charge points.
 
 ![Figure B2: Typical European connectors](assets/p087-f01.webp)
 ![](assets/p087-f02.webp)
@@ -2338,104 +2337,20 @@ This connector is used to charge Nissan Leaf and Mitsubishi vehicles.
 
 Type 2 is the connector found at all standard chargers. The AC43 connector is used to charge EVs such as the Renault Zoe.
 
-92 For example, instead of using a fast charge point to fully charge the battery in c. 50 minutes, it might be enough to charge up to 80% in maybe 30-40 minutes. The speed and level of charge varies from EV model to EV model, but an average new EV would generally take c. an hour to charge on a 50 kW fast charge point. Electric Ireland suggest that 'For a 40 kW battery, a typical 7 kW home charging station will charge an electric car from 0-100% over the course of around 3-5 hours'.
+<sup>92</sup> For example, instead of using a fast charge point to fully charge the battery in c. 50 minutes, it might be enough to charge up to 80% in maybe 30-40 minutes. The speed and level of charge varies from EV model to EV model, but an average new EV would generally take c. an hour to charge on a 50 kW fast charge point. Electric Ireland suggest that 'For a 40 kW battery, a typical 7 kW home charging station will charge an electric car from 0-100% over the course of around 3-5 hours'.
 
-93 https://www.ukfrs.com/promos/17145, accessed 09/03/2022. https://www.smarthomecharge.co.uk/guides/22kw-three-phase-charging-is-itworth-it/, accessed 09/03/2022. https://www.which.co.uk/news/2021/03/5-problems-with-electric-car-charging-and-how-to-fix-them/, accessed 09/03/2022.
+<sup>93</sup> https://www.ukfrs.com/promos/17145, accessed 09/03/2022. https://www.smarthomecharge.co.uk/guides/22kw-three-phase-charging-is-itworth-it/, accessed 09/03/2022. https://www.which.co.uk/news/2021/03/5-problems-with-electric-car-charging-and-how-to-fix-them/, accessed 09/03/2022.
 
-94 Gov. UK (2021) Electric vehicle charging market study: final report, p. 20
+<sup>94</sup> Gov. UK (2021) Electric vehicle charging market study: final report, p. 20
 
 | Notes |  |
 | --- | --- |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 
 | Notes |  |  |
 | --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 
 | Notes |  |
 | --- | --- |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 
 ![](assets/p092-f01.webp)
 ![](assets/p092-f02.webp)

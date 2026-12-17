@@ -12,7 +12,7 @@ The Eastern and Midland Region is the economic engine of the State and is on the
 
 Our built heritage includes historic and walled towns, world class museums and attractions such as the Guinness Storehouse, the Book of Kells and the UNESCO World Heritage site of Bru na Boinne, the medieval monasteries of Clonmacnoise and Glendalough and a number of historic castles, houses and demesne landscapes.
 
-## **A Growing Region**
+## A Growing Region
 
 From 2006 to 2016 the Region grew by 15% - an increase of over 300,000 people - exceeding the state average growth rate of 12% over the same period. The Region contains some of the fastest growing communities in the Country which increases demand for housing, infrastructure and services in those areas.
 
@@ -22,13 +22,13 @@ In line with a prevailing state-wide trend of urbanisation, the Region saw the c
 
 ![Fig 1.6 Population Change (%) 2006-2016](assets/p015-f01.webp)
 
-## **Young and Diverse**
+## Young and Diverse
 
 It is important to understand the age breakdown and demographic profile of our population if we are to plan for the long-term housing, transport, education and employment needs of our young, yet ageing population and to attract and retain our highly skilled and multi-cultural labour force.
 
 ![](assets/p016-f01.webp)
 
-## **EMRA Age Profile (CSO, 2016)**
+## EMRA Age Profile (CSO, 2016)
 
 ![Figure 1.7 Age structure - EMRA and State, CSO 2016](assets/p016-f02.webp)
 
@@ -40,7 +40,7 @@ It is important to understand the age breakdown and demographic profile of our p
 
 Labour force: There are over one and a half million people of working age (15 – 64 years) in the Region, a key human capital asset with nearly 1 in 3 of the population in Dublin alone between 25 and 44 years. Labour force growth is set to continue and although its relative share is to decrease, the overall size of the working age population is projected to rise, with increases in the cohorts between 15-29 years and 45-64 years. Accordingly, there will be continued demand for ongoing skills development and also for family homes as well as smaller and one-person households.
 
-## **Quality of Life**
+## Quality of Life
 
 Placemaking is an essential link between spatial planning, improved quality of life and creating places that are attractive to live, work, visit and invest in. Along with demographic change here are a number of issues to consider when seeking to promote and create healthier places including access to services, housing, sustainable transport and social and economic opportunities.
 
@@ -54,27 +54,27 @@ Deprivation; The Trutz Haase deprivation index identifies areas of affluence and
 
 ![Fig 1.8 Resident Workers and Local Jobs, CSO 2016](assets/p017-f01.webp)
 
-## **Functional Urban Areas (FUAs)**
+## Functional Urban Areas (FUAs)
 
 Urban and rural areas can be interconnected to each other through many different social and economic interactions. As the places where people live, work and socialise often extend across local and regional administrative boundaries, an understanding of these cross boundary 'functional' areas is needed to help better plan for the provision of infrastructure, transport, housing, services and amenities in our Region.
 
 The National Planning Framework identifies an urban structure for the Region based on commuting patterns, with reference to the EU/OECD definition of 'functional urban areas' (FUAs)¹ which is used to identify areas with different sub-regional interdependencies and influence in the region. The FUAs support and augment the Strategic Planning Areas (SPAs), which provide for a sub-regional planning remit, through recognising spatial, social and economic similarities and differences within each SPA. These FUAs are;
 
-While the influence of Dublin extends across much of the Region, it is important to recognise that the Region also contains an extensive network of large economically active towns, which provide key services and employment functions for their own hinterlands or 'Functional Urban Areas' (FUAs). The size of the FUA, relative to the urban core, shows the influence of these urban centres over their surrounding hinterlands. See Figure 1.9 which shows those large towns4 in the Region that have an identifiable FUA.
+While the influence of Dublin extends across much of the Region, it is important to recognise that the Region also contains an extensive network of large economically active towns, which provide key services and employment functions for their own hinterlands or 'Functional Urban Areas' (FUAs). The size of the FUA, relative to the urban core, shows the influence of these urban centres over their surrounding hinterlands. See Figure 1.9 which shows those large towns<sup>4</sup> in the Region that have an identifiable FUA.
 
 See also Appendix E for definition of Functional Urban Areas in the Region.
 
 - The Dublin Metropolitan Area (DMA), home to 1.4 million people in 2016, is the main international gateway to Ireland and includes the continuous built up city area and a number of highly urbanised surrounding settlements within a polycentric metropolitan area. The Metropolitan Area Strategic Plan (MASP) in Chapter 5 identifies a number of large-scale strategic residential and economic development areas, that will deliver significant development in an integrated and sustainable manner in the metropolitan area.
-- The Core Region; which is the peri-urban 'hinterlands'2 within the commuter catchment around Dublin, which covers the Eastern counties and extends into the Midlands, north into Louth and south beyond the Region into Wexford. The Core Region is home to over 550,000 people with some of the youngest and fastest growing towns in the Region and the State.
-- The Gateway Region3; includes the Midlands and north east border areas, outside the Core Region, which are strategically located as inter-regional portals to the Northern and Western and Southern Regions, where over 400,000 people reside. The Gateway Region also includes the Regional Growth Centres of Athlone and Dundalk, a number of large county towns as well as smaller towns and villages which support the wider rural and agricultural area where the population is more dispersed.
+- The Core Region; which is the peri-urban 'hinterlands'<sup>2</sup> within the commuter catchment around Dublin, which covers the Eastern counties and extends into the Midlands, north into Louth and south beyond the Region into Wexford. The Core Region is home to over 550,000 people with some of the youngest and fastest growing towns in the Region and the State.
+- The Gateway Region<sup>3</sup>; includes the Midlands and north east border areas, outside the Core Region, which are strategically located as inter-regional portals to the Northern and Western and Southern Regions, where over 400,000 people reside. The Gateway Region also includes the Regional Growth Centres of Athlone and Dundalk, a number of large county towns as well as smaller towns and villages which support the wider rural and agricultural area where the population is more dispersed.
 
 ![1 The standardised EU/OECD definition of a city region or urban 'hinterlands' is the commuter catchment from which are least 15% of the relevant 'urban core' workforce is drawn](assets/p018-f01.webp)
 
-2 The functional urban 'hinterland' of the Dublin Metropolitan Area includes all Electoral Districts (EDs) where at least 15% of their employed residents are working in the Dublin Metropolitan Area based on Place of Work (POWCAR) 2016 census data.
+<sup>2 </sup>The functional urban 'hinterland' of the Dublin Metropolitan Area includes all Electoral Districts (EDs) where at least 15% of their employed residents are working in the Dublin Metropolitan Area based on Place of Work (POWCAR) 2016 census data.
 
-3 The urban core for this analysis are based on NTA/TII delineations of settlements which are modifications of CSO settlement boundaries to allow for additional local jobs locations outside residential areas.
+<sup>3 </sup>The urban core for this analysis are based on NTA/TII delineations of settlements which are modifications of CSO settlement boundaries to allow for additional local jobs locations outside residential areas.
 
-4\quad \text{`Large towns' in the Region are towns with a population over 10,000 people or 2,500 local jobs.}
+<sup>4\</sup>quad \text{`Large towns' in the Region are towns with a population over 10,000 people or 2,500 local jobs.}
 
 ![Figure 1.9 Functional Urban Areas, Dublin and Large Towns CSO 2016](assets/p019-f01.webp)
 ![](assets/p020-f01.webp)

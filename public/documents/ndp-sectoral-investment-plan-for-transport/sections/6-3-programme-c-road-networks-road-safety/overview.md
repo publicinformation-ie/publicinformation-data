@@ -1,19 +1,19 @@
 # Programme C - Road Networks & Road Safety
 
-**High Level Goal: To deliver an accessible, efficient, safe and sustainable Road networks system that**  **supports communities, households, and businesses.**
+**High Level Goal: To deliver an accessible, efficient, safe and sustainable Road networks system that supports communities, households, and businesses.**
 
 ![](assets/p024-f01.webp)
 
-### **Road Networks & Road Safety Indicative Annual Allocations**
+### Road Networks & Road Safety Indicative Annual Allocations
 
 | Programme Area C- Road Networks & Road Safety\* | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026 | 2027 2028 2029 2030 | | | | | | | |
+| 2026 | 2027 2028 2029 2030 | | | | | | |
 | €1.6bn | €1.6bn | €1.7bn | €2.1bn | €2.7bn |
 
-\*All funding is indicative and subject to annual Estimates process; rounding may affect totals.
+<sup>\*</sup>All funding is indicative and subject to annual Estimates process; rounding may affect totals.
 
-### **Investment Strategies**
+### Investment Strategies
 
 ### *Roads Network*
 
@@ -33,9 +33,9 @@ ZEVI has also developed strategies for a planned roll out of national EV chargin
 
 ### *HDV*
 
-For heavy duty vehicles, targeted grants are essential to address both technological and cost barriers. HDVs contribute approximately 20% of transport emissions, and supporting their transition to zeroemission will be significant to achieving Ireland's overall emissions goals. Maintaining schemes like the ZEHDV Grant, ZEHDV-I/P Grant, and the Fleet Assessment Grant, supports operator's transition and the delivery of infrastructure required along key routes. ZEVI is developing a framework for the decarbonisation of the HDV fleet, in collaboration with industry, to demonstrate a pathway for the electrification of this more challenging sector.
+For heavy duty vehicles, targeted grants are essential to address both technological and cost barriers. HDVs contribute approximately 20% of transport emissions, and supporting their transition to zero-emission will be significant to achieving Ireland's overall emissions goals. Maintaining schemes like the ZEHDV Grant, ZEHDV-I/P Grant, and the Fleet Assessment Grant, supports operator's transition and the delivery of infrastructure required along key routes. ZEVI is developing a framework for the decarbonisation of the HDV fleet, in collaboration with industry, to demonstrate a pathway for the electrification of this more challenging sector.
 
-### **Programme Summary**
+### Programme Summary
 
 Our road network is approximately 102,000km in length. Of this, 5,300km consists of national roads and motorways, with the remainder forming the regional and local road network. Taken together, this network is a critical national asset, facilitating the movement of people and goods across the country. It facilitates business, education, tourism, healthcare, agriculture, and the provision of critical services and activities.
 
@@ -61,7 +61,7 @@ The 'Avoid, Shift, Improve' approach presents a framework for structuring policy
 
 This NDP will see EV charging infrastructure deployed along our National Primary and Secondary roads, as well as the delivery of a public Regional and Local EV recharging network at destination and neighbourhood areas through Local Authorities to maximise electric mobility transition for all citizens, as well as supports for citizens and businesses to switch to electric vehicles .
 
-### **Delivery Structures**
+### Delivery Structures
 
 National Road projects are delivered by TII as the day-to-day Approving Authority working in consultation with relevant local authorities as the Sponsoring Agencies. The Department sets policy and funds the roads programme while retaining oversight of TII. The Governance arrangements include quarterly Governance meetings, quarterly National Roads and Greenways Monitoring Group meetings, and regular ongoing communications between the Department, TII, and Local Authorities.
 
@@ -73,7 +73,7 @@ This move reflects the growing integration of EV policy with broader transport i
 
 The transition will also support more cohesive planning across urban and regional mobility, helping accelerate the shift to zero-emission transport in line with climate targets. Governance arrangements, vehicle grants, certain data functions, and some communications functions will remain in the Department, with Regional and Local plan related infrastructure work transferring to TII in 2026. New governance mechanisms are being established as part of the transition working groups key activities.
 
-## **List of of Major National Roads Projects (>€200m) Scheduled to Commence Construction /** **Procurement by 2030 2**
+## List of of Major National Roads Projects (>€200m) Scheduled to Commence Construction / Procurement by 2030 2
 
 | Project | Approving Authority | Sponsoring Agency | Current Stage of Project Lifecycle | Next Approval Gate | Procurement Timeline \* | Construction Timeline | Successful Tenderer | Cost Range |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -84,7 +84,7 @@ The transition will also support more cohesive planning across urban and regiona
 | N3 Virginia Bypass | TII | Cavan County Council | Strategic Assessment & Preliminary Business Case | AG1 | By 2028 | Commence By 2029 | Not yet awarded | €250m- €500m |
 | N4 Carrick on Shannon Bypass and Traffic Management Project | TII | Leitrim County Council | Strategic Assessment & Preliminary Business Case | AG1 | By 2027 | Commence By 2028 | Not yet awarded | €250m- €500m |
 
-2 Progression of all individual projects remains subject to compliance with the Infrastructure Guidelines, statutory planning and procurement requirements, as relevant.
+<sup>2 </sup>Progression of all individual projects remains subject to compliance with the Infrastructure Guidelines, statutory planning and procurement requirements, as relevant.
 
 | Project | Approving Authority | Sponsoring Agency | Current Stage of Project Lifecycle | Next Approval Gate | Procurement Timeline \* | Construction Timeline | Successful Tenderer | Cost Range |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

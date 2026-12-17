@@ -12,7 +12,7 @@ The drivers for this chapter are the key principles of healthy placemaking and c
 
 ![](assets/p151-f01.webp)
 
-## **Strategic Environmental Assessment (SEA)**
+## Strategic Environmental Assessment (SEA)
 
 The European Directive on the Assessment of the Effects of Certain Plans and Programmes on the Environment (the SEA Directive), sets out the requirements for an environmental assessment to be carried out for all plans and programmes prepared by authorities at a national, regional or local level. The SEA process of the Regional Spatial and Economic Strategy (RSES) is informed by a Regional Flood Risk Appraisal (RFRA), which provides an assessment of all types of flood risk to inform the strategic planning and development of the region and to inform the location of development and growth areas.
 

@@ -6,10 +6,10 @@ In July 2022, the Government established a new office within the Department of T
 
 The delivery of this EV Charging Infrastructure Strategy will be achieved by a wide range of actors and stakeholders acting together to:
 
-- M Share knowledge and best practice;
-- M Accommodate planning and regulatory structures;
-- M Drive investment;
-- M Identify optimal charge point locations and technologies.
+- <sup>M</sup> Share knowledge and best practice;
+- <sup>M</sup> Accommodate planning and regulatory structures;
+- <sup>M</sup> Drive investment;
+- <sup>M</sup> Identify optimal charge point locations and technologies.
 
 This chapter gives more detail on ZEVI and on the composition and purpose of the collaborative delivery groups that will be formed to support it.
 

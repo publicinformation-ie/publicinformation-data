@@ -2,7 +2,7 @@
 
 It should be noted that the various outcomes presented in this section do not include the final demand management measures that will be developed and implemented under the Demand Management Scheme referenced in Measure CLIMATE2. The subsequent inclusion of those demand management measures will further increase the proportion of transport by sustainable modes.
 
-## **17. Strategy Outcomes**
+## 17. Strategy Outcomes
 
 ### 17.1 Introduction
 
@@ -10,7 +10,7 @@ The Transport Strategy has been analysed and tested using the NTA's Strategic Tr
 
 ### 17.2 How the Strategy Contributes to an Enhanced Natural and Built Environment
 
-### **17.2.1 Consolidated Development**
+#### 17.2.1 Consolidated Development
 
 The Transport Strategy sets out a number of policies and objectives that directly benefit the policy of development consolidation. Chapter 8 contains a number of planning principles which the NTA will endeavour to ensure are incorporated into Development Plans and other planning policy documents, and are applied to development proposals, via our role as a prescribed body for planning matters.
 
@@ -24,9 +24,9 @@ The impact of the strategy is measured against 2016 primarily. This is the last 
 
 The Transport Strategy therefore facilitates the growth and development of the GDA in a manner which reduces urban sprawl; land take; damage to habitats; protects biodiversity; and avoids potential adverse effects on protected sites.
 
-### **17.2.2 Public Realm and Placemaking**
+#### 17.2.2 Public Realm and Placemaking
 
-### **17.2.4 Carbon Emissions**
+#### 17.2.4 Carbon Emissions
 
 In terms of contributing to a better built environment, the measures outlined in Chapters 8, 10 and 14 in particular place a great emphasis on the creation of people-centred urban areas – the transformation of streets as thoroughfares into places people wish to congregate and where movement on foot and by bicycle is safer and more convenient.
 
@@ -36,11 +36,11 @@ The Transport Strategy, in combination with other Government policies and progra
 
 The development of the walking and cycling network, as well as the development of high-quality public transport across the GDA, including the reallocation of roadspace from private car to sustainable modes, will foster the development of Dublin's urban villages and other towns, as well as maintaining and enhancing the role of Dublin City Centre. This placemaking approach will contribute to an enhanced urban environment.
 
-### **17.2.3 Reduced Impacts of Traffic**
+#### 17.2.3 Reduced Impacts of Traffic
 
 Linked to the previous point, the reorientation of transport and land use planning away from the facilitation of the private car may contribute to this environmental objective by rebalancing the needs of this mode with those of the other modes across the settlements of the GDA. This would lead to improved air quality; greater roadspace reallocation to sustainable modes, and the improvement of the visual environment by reducing the effects of cars parked – both on-street and in off-street car parks – which can dominate urban environments.
 
-### **17.2.5 Air Quality**
+#### 17.2.5 Air Quality
 
 The Transport Strategy, in combination with other Government policies and programmes is forecast to lead to a significant reduction in air polluting emissions compared to 2016. (Table 17.1).
 
@@ -57,9 +57,9 @@ taken as a panacea for all noise issues as friction between tyres and the road s
 
 Overall the Transport Strategy, in combination with other Government policies and developing technologies, is forecast to lead to a reduction in the numbers of people in the GDA being exposed to high noise levels from transport.
 
-### **17.2.6 Noise**
+#### 17.2.6 Noise
 
-### **17.2.7 Mode Share**
+#### 17.2.7 Mode Share
 
 The Transport Strategy leads to a significant reduction in the use of the private car for trips for all purposes (see following section). This is forecast to reduce the numbers of people exposed to unacceptable noise levels from traffic, in particular within urban areas.
 
@@ -73,7 +73,7 @@ The electrification of the public transport fleet, in addition to the private ca
 
 14.6% to 17.5%. In the Metropolitan Area, these figures are 17.0% and 19.7% respectively.
 
-#### **24 Hour Period**
+## 24 Hour Period
 
 The Transport Strategy is forecast to lead to a significant reduction in car mode share for the GDA from 57.7% in 2016 to 48.6% in 2042 for all trip purposes throughout the day. The Cycling mode share for all trips over the 24 hour period is forecast to increase from 3.7% in 2016 to 11.5% in 2042 (Figure 17.2).
 
@@ -89,7 +89,7 @@ The numbers using public transport in the GDA over a 24 hour period increase by 
 ![](assets/p216-f02.webp)
 ![](assets/p217-f01.webp)
 
-#### **AM Peak Period**
+### AM Peak Period
 
 In the AM Peak Period (7-10am) the mode share for car is forecast to drop from 54.8% to 43.8% in the GDA, with increases in public transport and cycling. (Figure 17.4).
 
@@ -110,11 +110,11 @@ In Metropolitan Dublin in the AM Peak Period, the mode share for car is forecast
 
 ### 17.3 How the Strategy Leads to More Connected Communities and Better Quality of Life
 
-#### **17.3.1 Enhancing Community Interaction**
+#### 17.3.1 Enhancing Community Interaction
 
 The Transport Strategy sets out how all parts of the GDA can be brought closer together by sustainable transport investment. The ability of people to travel locally to district and neighbourhood centres and town and village centres by walking, cycling and public transport will be enhanced. The potential for greater levels of travel for social reasons across the city, suburbs, and within and between settlements across the GDA, will also increase as the full and integrated public transport network develops. The maintenance and growth of Local Link will reduce the effects of rural isolation.
 
-### **17.2.8 Vehicle Kilometres**
+#### 17.2.8 Vehicle Kilometres
 
 The Transport Strategy is forecast to lead to an 18% reduction in the number of vehicle-kilometres travelled to work compared to 2016 and an 8% reduction for business trips. These are shown in Table 17.2. Vehicle kilometres travelled is forecast to reduce by 10% for all trips including commercial vehicles, Heavy Goods Vehicles and Taxis in 2042 with the strategy in place compared to without the strategy.
 
@@ -125,7 +125,7 @@ spontaneous, personal interactions than travel by private car. The reorientation
 - y Better reliability and associated reduced travel stress; and
 - y Reduced rural isolation as a result of increased coverage and frequency of services.
 
-### **17.3.3 Travel Time to Major Destinations**
+#### 17.3.3 Travel Time to Major Destinations
 
 With the Transport Strategy in place in 2042, the number of people living within 30 minutes journey time to major destinations in the AM Peak increases significantly. 31% more residents of the GDA will be able to reach the City Centre in that time by public transport compared to a 2042 scenario without the transport strategy in place, and 45% more will be within 30 minutes of a major hospital. (Table 17.3 and Figure 17.6)
 
@@ -140,7 +140,7 @@ Social interactions are also more frequent on residential roads and streets with
 | University | 468,349 | 677,554 | 792,486 | 69% | 17% |
 | Hospital | 408,610 | 572,253 | 737,066 | 80% | 29% |
 
-### **17.3.2 High Quality Public Transport Coverage**
+#### 17.3.2 High Quality Public Transport Coverage
 
 The level of public transport service on offer to an individual and the quality of that service is a major factor in that person's quality of life. The Transport Strategy sets out a wide range of public transport measures which, in combination, would provide the people of the GDA with a significantly enhanced quality of life in this regard, in the following ways:
 
@@ -153,13 +153,13 @@ This reduction in casualties is due primarily to a reduction in car use, but doe
 
 In terms of cycling and walking modes specifically, the rollout of segregated cycle routes on all the main corridors and elsewhere across the GDA, as well as the greenway network, will make this mode significantly safer and more accessible to people of all ages and cycling abilities. Additionally, improvements to the pedestrian environment, including better crossing facilities and footpaths, are likely to reduce collisions.
 
-The Transport Strategy sets out a number of measures which will seek to ensure that the transport system is safe from a personal security point of view. This relates to security onboard public transport as well as ensuring that walking routes are safe at night with lighting, CCTV etc., as well as ensuring that people can get home safely throughout the night by expanding the amount of late night services including those operating 24hr a day.
+The Transport Strategy sets out a number of measures which will seek to ensure that the transport system is safe from a personal security point of view. This relates to security on-board public transport as well as ensuring that walking routes are safe at night with lighting, CCTV etc., as well as ensuring that people can get home safely throughout the night by expanding the amount of late night services including those operating 24hr a day.
 
-### **17.3.4 Safety**
+#### 17.3.4 Safety
 
 The implementation of the Transport Strategy is forecast to save 86 lives over its appraisal period and 333 serious casualties when compared to a scenario without the Transport Strategy, using available transport modelling and appraisal methods. For this indicator, the appraisal period is 30 years beyond the strategy end-year of 2042.
 
-#### **17.3.5 Access to Education**
+#### 17.3.5 Access to Education
 
 The Transport Strategy will be a factor, via the planning process, in ensuring that transport is a central consideration in the decisions around the location and design of new and extended schools in the GDA.
 
@@ -169,7 +169,7 @@ For existing schools, the Transport Strategy provides a range of public transpor
 
 By proposing a comprehensive and integrated transport network that serves all trip purposes by all modes at all times of the day, the Transport Strategy ensures that the value of the maximum range of activities will be harnessed and that the economic costs of congestion and suppressed demand due to inconvenience are reduced.
 
-### **17.3.6 Promoting Culture and the Night-Time** **Economy**
+#### 17.3.6 Promoting Culture and the Night-Time Economy
 
 The implementation of the Transport Strategy will contribute significantly to the promotion of the cultural, hospitality and night-time economy of the GDA.
 
@@ -179,11 +179,11 @@ By providing high-quality public transport services on a 24hr basis in Metropoli
 
 ### 17.4 How the Strategy Contributes to a Strong and Sustainable Economy
 
-### **17.4.2 Business Trips**
+#### 17.4.2 Business Trips
 
 The Transport Strategy is forecast to facilitate a greater level of business travel, and a much greater amount of this travel is forecast to be undertaken by sustainable transport, with these modes accounting for 38% of business trips in 2042 with the strategy in place, compared to 26% in 2016. However there will be a slight increase in journey time effecting businesses still dependent on the car.
 
-### **17.4.1 Fostering Economic Activity**
+#### 17.4.1 Fostering Economic Activity
 
 The transport system is a critical factor in the economic health of city regions. It is essential that all trip purposes at all times are facilitated in an efficient manner as almost every journey has an
 
@@ -202,9 +202,9 @@ Figure 17.7: Trips to Work 2016 and 2042 With Strategy AM Peak
 ![](assets/p222-f01.webp)
 ![](assets/p222-f02.webp)
 
-### **17.4.4 Goods Vehicles**
+#### 17.4.4 Goods Vehicles
 
-### **17.4.6 Travel to Dublin Airport**
+#### 17.4.6 Travel to Dublin Airport
 
 While the modelling is focussed on movement of people, there are a number of outputs related to goods vehicles and freight movement generally.
 
@@ -216,7 +216,7 @@ The Transport Strategy sets out an ambitious programme of engagement between all
 
 Travel time to Dublin Airport by car decreases by 13% in the AM Peak as a result of the Transport Strategy and by 21% by Public Transport compared to a scenario without the strategy in place in 2042. This primarily reflects the impact of Metrolink and the Core Bus Corridors. As more people use bus and light rail, the reduced numbers travelling by car also benefit from reduced congestion. While the time travelled by car increases relative to 2016, this must be viewed in the context of the significant shift to sustainable modes that the strategy enables.
 
-### **17.4.5 Travel to Dublin Port**
+#### 17.4.5 Travel to Dublin Port
 
 The Transport Strategy facilitates more than double the amount of vehicles accessing Dublin Port in the AM Peak compared to 2016. While the travel time increases, this clearly demonstrates that the strategy protects the strategic function of Dublin Port by ensuring that the radical interventions required across the GDA to meet climate change targets,
 
@@ -242,7 +242,7 @@ do not adversely affect the movement of essential goods traffic to and from Dubl
 
 ### 17.5 How the Strategy Fosters an Inclusive Transport System
 
-### **17.5.1 Equality**
+#### 17.5.1 Equality
 
 The Transport Strategy places great emphasis on inclusion and equality and it will be subject to a full Equality Impact Assessment prior to finalisation.
 
@@ -260,7 +260,7 @@ In relation to the 9 grounds of discrimination referenced in section 9.11, while
   - y increasing the frequency and capacity of public transport services; and
   - y the expansion of the Travel Assistance Scheme.
 
-### **17.5.2 Health**
+#### 17.5.2 Health
 
 The implementation of the transport strategy will foster a healthier transport culture in the following ways:
 
@@ -270,7 +270,7 @@ The implementation of the transport strategy will foster a healthier transport c
 
 The measures set out above will also contribute in a significant positive manner in addressing matters of socio-economic inequality, in particular by providing affordable alternatives to the private car, including serving rural areas by Connecting Ireland and Local Link.
 
-#### **17.5.3 Access to Jobs**
+#### 17.5.3 Access to Jobs
 
 The Transport Strategy is forecast to increase the numbers of jobs accessible to people living in the GDA by 30 minutes public transport journey time by 5%.
 
@@ -278,13 +278,13 @@ As such, the Transport Strategy, within its statutory remit, and in combination 
 
 This, coupled with the improvements to the walking and cycling environment, demonstrates the manner in which the Transport Strategy will make it easier for people to access the workplace by sustainable modes without the need to own a car. Disadvantaged Areas.
 
-### **17.5.4 Access to Jobs for those Living in** **Disadvantaged Areas**
+#### 17.5.4 Access to Jobs for those Living in Disadvantaged Areas
 
 The Transport Strategy is forecast to increase the numbers of jobs accessible to people living in Disadvantaged Areas in the GDA by 30 minutes public transport journey time by 57%.
 
 Car ownership rates are significantly lower in disadvantaged areas and as such, this is an important metric which demonstrates the impact of the strategy in facilitating access to the labour market for those with limited travel options.
 
-### **17.5.5 Accessibility to High Frequency Public** **Transport**
+#### 17.5.5 Accessibility to High Frequency Public Transport
 
 The number of people forecast to be living within a 800m catchment of a rail, light rail or high frequency bus service will grow by 182% between 2016 and 2042 with the strategy in place.
 

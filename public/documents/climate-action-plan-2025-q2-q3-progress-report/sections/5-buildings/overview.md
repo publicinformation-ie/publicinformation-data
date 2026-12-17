@@ -22,14 +22,14 @@ By the end of Q3, 76,871 retrofits to B2 were completed, achieving 64% of the 20
 
 ## **Legacy Actions** Q1
 
-- **Publish a roadmap to phase out fossil**  **fuel heating systems in all buildings**
+- **Publish a roadmap to phase out fossil fuel heating systems in all buildings**
 - **Publish a National Heat Policy Statement**
-- **Publish report on the split incentive for**  **rental properties**
-- **Publish roadmap for long-term**  **decarbonisation of commercial buildings**
-- **Provide a national level assessment of**  **potential candidate areas for district**  **heating**
-- **Implement the SEAI Business Energy**  **Upgrades Scheme**
-- **Develop regulations to effectively ban**  **fossil fuel boilers in new dwellings**
-- **Provide the legislative basis for the**  **regulation of geothermal energy**
+- **Publish report on the split incentive for rental properties**
+- **Publish roadmap for long-term decarbonisation of commercial buildings**
+- **Provide a national level assessment of potential candidate areas for district heating**
+- **Implement the SEAI Business Energy Upgrades Scheme**
+- **Develop regulations to effectively ban fossil fuel boilers in new dwellings**
+- **Provide the legislative basis for the regulation of geothermal energy**
 
 No new high impact reportable actions for delivery this quarter
 
@@ -39,8 +39,8 @@ No new high impact reportable actions for delivery this quarter
 
 **Q3**
 
-- **Publication of the Public Sector 2025 building**  **decarbonisation Roadmap**
-- **Publish bill to transpose Energy Performance**  **of Buildings Directive**
+- **Publication of the Public Sector 2025 building decarbonisation Roadmap**
+- **Publish bill to transpose Energy Performance of Buildings Directive**
 
 \*This KPI shows the number of B2s delivered but does not include the impact of non-B2 retrots. For more information please refer to the SEAI Home Energy Upgrades annual report
 

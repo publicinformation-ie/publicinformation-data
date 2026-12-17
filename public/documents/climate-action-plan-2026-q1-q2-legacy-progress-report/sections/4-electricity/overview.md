@@ -16,12 +16,12 @@ Emissions from energy industries are primarily governed by the Emissions Trading
 
 ![](assets/p012-f03.webp)
 
-## **Powering Renewables**
+## Powering Renewables
 
 ![](assets/p013-f01.webp)
 ![](assets/p013-f02.webp)
 
-### **Implement Hybrid Connection Roadmap** **Implement enhanced electricity emissions** **reporting framework for large energy users** **Publish Regional Renewable Electricity** **Strategies** **Publish Long Duration Energy Storage** **Procurement paper** **Publish Ministerial Guidelines for Competent** **Authorities on Designated Maritime Area Plans** **Publish revised Wind Energy Development** **Guidelines**
+### Implement Hybrid Connection Roadmap Implement enhanced electricity emissions reporting framework for large energy users Publish Regional Renewable Electricity Strategies Publish Long Duration Energy Storage Procurement paper Publish Ministerial Guidelines for Competent Authorities on Designated Maritime Area Plans Publish revised Wind Energy Development Guidelines
 
 ![](assets/p013-f03.webp)
 

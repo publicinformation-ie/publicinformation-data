@@ -1,6 +1,6 @@
 # Heavy-Duty Vehicle Charging Hubs
 
-The transition of heavy-duty vehicles from fossil fuel to electricity has been slower than in the light-vehicle industry. However, truck manufacturers have either already started or are about to start series production of their new zero-emission trucks82. The transition to electric buses is also significant across Europe, particularly in the city-bus sector, where 21% of all new registrations were electric in 202183.
+The transition of heavy-duty vehicles from fossil fuel to electricity has been slower than in the light-vehicle industry. However, truck manufacturers have either already started or are about to start series production of their new zero-emission trucks<sup>82</sup>. The transition to electric buses is also significant across Europe, particularly in the city-bus sector, where 21% of all new registrations were electric in 2021<sup>83</sup>.
 
 Following the publication of this Electric Vehicle Charging Infrastructure Strategy, ZEVI, in conjunction with TII, ESBN, and private operators, will develop a National EV Charging Network Plan (En-Route Charging). This will consider the charging infrastructure needs for en-route charging along with the dedicated infrastructure requirements for heavy goods vehicles. Pending the final agreement of the AFIR regulation, this implementation strategy should be delivered in Q2 2023.
 
@@ -26,7 +26,7 @@ It is estimated that by end of 2025, at least 8 charging pools, dedicated to inf
 
 ![](assets/p056-f02.webp)
 
-How might we ensure that the number and power of enroute chargers is adequate to minimise queuing?
+How might we ensure that the number and power of en-route chargers is adequate to minimise queuing?
 
 In addition to this, by 2025, a dedicated HDV charging pool of at least 600 kW will be present at each of Dublin, Cork, and Shannon airports.
 
@@ -36,9 +36,9 @@ How might we provide accessible chargers and information for those who need them
 
 In order to enable the delivery of this infrastructure, ZEVI will work with private
 
-82 Getting zero-emission trucks on the road - ACEA - European Automobile Manufacturers' Association
+<sup>82</sup> Getting zero-emission trucks on the road - ACEA - European Automobile Manufacturers' Association
 
-83 Cities are buying more electric buses, but an EU deadline is needed (transportenvironment.org)
+<sup>83</sup> Cities are buying more electric buses, but an EU deadline is needed (transportenvironment.org)
 
 ![](assets/p057-f01.webp)
 
@@ -48,7 +48,7 @@ How might we ensure that charging requirements don't unnecessarily delay HGV dri
 
 How might we design forecourts in a way that gives HGV drivers access to dedicated HGV chargers and spaces to rest?
 
-## **Sustainable Transport Hierarchy**
+## Sustainable Transport Hierarchy
 
 ![](assets/p057-f02.webp)
 ![](assets/p058-f01.webp)

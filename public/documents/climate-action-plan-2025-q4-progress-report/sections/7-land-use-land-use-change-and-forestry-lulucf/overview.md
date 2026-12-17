@@ -17,7 +17,7 @@ There were 2 delayed CAP25 LULUCF Actions: Review progress towards 2030 KPI of a
 
 ## (g)
 
-### **Changing Our Land Use**
+### Changing Our Land Use
 
 ![](assets/p020-f01.webp)
 
@@ -25,7 +25,7 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-#### **Legacy Actions**
+#### Legacy Actions
 
 Review proposed Teagasc MACC measures to determine which actions are possible to deliver sustainably across all land use types and provide a detailed mapping exercise to achieve the EU LULUCF regulation target
 

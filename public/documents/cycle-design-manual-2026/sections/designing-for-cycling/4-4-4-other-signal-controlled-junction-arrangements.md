@@ -1,6 +1,6 @@
 # Other signal-controlled junction arrangements
 
-### 4.4.4.1 General
+## 4.4.4.1 General
 
 Whilst a protected junction should be the preferred solution for signal-controlled junctions in most circumstances, it is acknowledged that a protected junction layout may not be implementable or necessary in all locations. In such circumstances the options presented in the following sections may be considered.
 
@@ -17,9 +17,9 @@ It should be noted however that some of the options may be perceived as less att
 - **»** as part of interim/temporary schemes; and
 - **»** where new junction layouts are being implemented in exceptionally constrained environments.
 
-**If any layouts in this section are being proposed for use in**  **circumstances outside of the above two scenarios, e.g. new**  **developments or locations that are not heavily constrained,**  **a departure from standards should be sought and approved**  **prior to implementation.**
+**If any layouts in this section are being proposed for use in circumstances outside of the above two scenarios, e.g. new developments or locations that are not heavily constrained, a departure from standards should be sought and approved prior to implementation.**
 
-### 4.4.4.2 Dedicated cycle phase
+## 4.4.4.2 Dedicated cycle phase
 
 Separate cycle phases can be used to provide protection for cyclists through a signal controlled junction where a full protected layout is not being implemented. In this arrangement, cyclists are provided
 
@@ -45,7 +45,7 @@ only be used in exceptionally constrained environments or as part of an interim 
 
 Shared use crossings should be a minimum of 4.0 m wide to provide adequate width for both pedestrians and cyclists. Where toucan crossings are included within signal-controlled junctions, it is recommended that they are configured using the conventional crossing method with three-aspect signals (RPC 004 and RTS 007).
 
-### 4.4.4.4 Two-stage right-turns (TL507)
+## 4.4.4.4 Two-stage right-turns (TL507)
 
 A two-stage right turn layout, see Figure 4.101, can be used to facilitate right-turning cyclists at signalised junctions where a protected layout is not being implemented. The layout incorporates a marked waiting area for right-turning cyclists on the side road which is located between the pedestrian crossing and the main road alignment. The pedestrian crossing may need to be set back slightly to accommodate the waiting area. The vehicular stop line is also set back to improve visibility of waiting cyclists and to allow cyclists to advance ahead of motorists.
 
@@ -62,7 +62,7 @@ Where an early start is being provided for cyclists, a secondary cycle signal ma
 ![Figure 4.102: Example of waiting area for cyclists in a two-stage right-turn layout in Amsterdam.](assets/p130-f01.webp)
 ![Figure 4.103: Typical layout of Advanced Stop Lines.](assets/p130-f02.webp)
 
-### 4.4.4.5 Advanced Stop Lines (ASLs) (TL508)
+## 4.4.4.5 Advanced Stop Lines (ASLs) (TL508)
 
 Advanced stop lines (ASLs) can be used at signal-controlled junctions to provide a reservoir for cyclists to wait ahead of motor traffic when stopped at a red light. See typical layout in Figure 4.103. ASLs are primarily intended to allow cyclists to commence their
 
@@ -72,7 +72,7 @@ Where streaming lanes currently exist, interim measures may be considered to imp
 
 An alternative option could be to remove the streaming lane and rearrange the lanes markings so that all cyclists are brought up to the junction on the inside of the traffic lanes. To provide an appropriate provision for right-turning cyclists, a two-stage right-turn layout or a separate cycle phase could be implemented.
 
-**In line with the principles of this manual to provide safe,**  **high-quality cycle facilities for people of all ages and**  **abilities, new ASLs should therefore only be considered in**  **exceptional circumstances and only on junction approaches**  **where the traffic conditions are suitable for a mixed cycling**  **environment as per the criteria specified in Table 2.1. They**  **should also only be provided on single lane approaches.**  **ASLs over multi-lane approaches are not recommended.**
+**In line with the principles of this manual to provide safe, high-quality cycle facilities for people of all ages and abilities, new ASLs should therefore only be considered in exceptional circumstances and only on junction approaches where the traffic conditions are suitable for a mixed cycling environment as per the criteria specified in Table 2.1. They should also only be provided on single lane approaches. ASLs over multi-lane approaches are not recommended.**
 
 ![Figure 4.104: Flexible bollards installed as an interim measure at a streaming lane on Newtownpark Avenue, Dublin.](assets/p131-f01.webp)
 
@@ -84,7 +84,7 @@ It is also recommended that cyclists are given an early start in the signal stag
 
 Streaming lanes are cycle lanes located between two traffic lanes, typically between a left turning lane and a straight-ahead lane. They have been used previously to reinforce priority for straight ahead cyclists over traffic entering the turning lane. However streaming lanes can place cyclists in a precarious position between two live traffic streams which may give rise to actual or perceived safety risks therefore:
 
-**Streaming lanes are no longer recommended for use in new**  **scheme designs.**
+**Streaming lanes are no longer recommended for use in new scheme designs.**
 
 ![130](assets/p132-g01.webp)Text on this page
 

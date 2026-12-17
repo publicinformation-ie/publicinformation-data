@@ -14,11 +14,11 @@
 - B. Consider if advance warning for cyclists is required.
 - Consider pedestrian desire lines on main road and if the provision of a crossing(s) is required.
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
-## **KEY FEATURES**
+## KEY FEATURES
 
-## **KEY DIMENSIONS**
+## KEY DIMENSIONS
 
 ![](assets/p252-f02.webp)
 

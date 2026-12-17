@@ -17,5 +17,4 @@ It is important to note that the actions listed here are not the only measures b
 |  |  | Action 4 | |  | Action 6 | |  |
 |  |  |  |  | Action 7 |  |  |  |
 |  |  |  |  |  |  | Action 10 |  |
-|  |  |  |  |  |  |  |  |
 | Supporting Actions | 12 Supporting Actions | 17 Supporting Actions | 3 Supporting Actions | 1 Supporting Actions | 27 Supporting Actions | 9 Supporting Actions | 8 Supporting Actions |

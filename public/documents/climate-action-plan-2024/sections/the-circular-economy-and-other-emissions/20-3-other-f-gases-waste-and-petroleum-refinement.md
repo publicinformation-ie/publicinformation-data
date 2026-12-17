@@ -8,7 +8,7 @@ Sources of waste emissions include solid waste disposal, composting, waste incin
 
 Petroleum refining emissions arise from the conversion process for turning crude oil into other products such as kerosene, light gas oil, heavy fuel oil, liquid petroleum gas, and propane.
 
-### 20.3.1 State of Play
+## 20.3.1 State of Play
 
 These emissions sources accounted for around 2.8% of Ireland's greenhouse gases in 2022. Waste is the largest of the three emissions sources in the sector, with the breakdown for 2022 as follows:
 
@@ -51,7 +51,7 @@ Table 20.4 – Required Level of Decarbonisation for 'Other Emissions'
 
 Emissions from F-gases were stable between 2021 and 2022. However, this follows sustained decreases since 2016. F-gas emissions in 2021 are 40% below their 2016 peak. These decreases are mainly due to changes in the refrigeration and air-conditioning sector where high global warming potential (GWP) hydrofluorocarbons (HFCs) are being phased out in favour of low-GWP alternatives. This phase-out is taking place at EU level and is the main measure introduced by Regulation (EU) No. 517/2014 to tackle F-gas emissions. This regulation is currently under review, and it is expected that the level of ambition for HFC phasedown will increase substantially from 2024 onwards. A temporary increase in F-gas demand may be experienced as we ramp up our ambition for the installation of heat pumps across the economy to decarbonise domestic and industrial heating. Any such increase will be within the measures introduced in the EU Regulation and will reduce as new technology is brought to the market, resulting in an almost complete phaseout of F-gases in new refrigeration, air-conditioning and heat pump equipment. This will facilitate Ireland, and the EU, in meeting our climate commitments in the coming years.
 
-### 20.3.2 Waste
+## 20.3.2 Waste
 
 The GHG emissions from waste come from waste treatment and are reported under the waste sector. These are predominantly methane emissions as a result of disposal to landfill. The gains in reducing material use, and substituting virgin material with recycled material, will be credited back up the supply chain. Minimising waste generation, and improving segregation, reuse and recycling will lead to less emissions associated with waste transport and treatment.
 
@@ -77,11 +77,11 @@ A number of waste-related measures in the Waste Action Plan for a Circular Econo
 - ` Regulations requiring every household in the State on a waste collection service to be provided with a separate bio-waste collection service by end 2023;
 - ` From 1 September 2023, the introduction of a Waste Recovery Levy of €10 per tonne, along with a corresponding increase of €10 per tonne to be applied to the existing Landfill Levy, to encourage higher value waste management practices, including reuse and recycling.
 
-### 20.3.3 Petroleum Refining
+## 20.3.3 Petroleum Refining
 
 Petroleum refining processes are the chemical engineering processes and other facilities used in petroleum refineries (also referred to as oil refineries) to transform crude oil into useful products such as liquefied petroleum gas, gasoline or petrol, kerosene, jet fuel, diesel oil and fuel oils. The majority of emissions from petroleum refining processes are carbon dioxide emissions and are covered by the EU Emissions Trading System.
 
-### 20.3.4 2025 and 2030 KPIs
+## 20.3.4 2025 and 2030 KPIs
 
 Table 20.5 – Key Metrics to Deliver Abatement in 'Other Emissions'
 
@@ -97,7 +97,7 @@ Table 20.5 – Key Metrics to Deliver Abatement in 'Other Emissions'
 | Recycle 70% of packaging 0.4 Reduce the amount of waste municipal waste landfilled to 10% by 2035 Recycle 55% of plastic waste Recycle 65% of municipal waste Reduce food waste by 50% by 2035 90% collection of plastic drinks containers by 2029 Ensure all plastic packaging is reusable or recyclable by 2030 |  |
 | Energy and process efficiencies 0.2 Energy and process efficiencies |  |
 
-### 20.3.5 Measures to Deliver Sectoral Emissions Ceilings
+## 20.3.5 Measures to Deliver Sectoral Emissions Ceilings
 
 The following measures will be critical to success.:
 

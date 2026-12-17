@@ -1,6 +1,6 @@
 # NCN Plan Objectives
 
-## **3.2** **NCN Plan Objectives**
+## 3.2 NCN Plan Objectives
 
 The NCN Plan has been developed in the context of a set of project objectives agreed by TII and key stakeholders including the DoT, NTA and CCMA.
 

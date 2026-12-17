@@ -1,6 +1,6 @@
 # Citizen Engagement
 
-*Image: Launch of the Report from the 2023 National Youth Assembly on*  *Climate at the National Climate Stakeholder Forum.*
+*Image: Launch of the Report from the 2023 National Youth Assembly on Climate at the National Climate Stakeholder Forum.*
 
 ## Key Messages
 

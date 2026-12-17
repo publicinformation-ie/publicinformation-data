@@ -1,6 +1,6 @@
 # Electricity
 
-### **4** **Electricity**
+## 4 Electricity
 
 Energy industries (primarily electricity generation) accounted for 13% of national emissions in 2023. Increases in renewable electricity (e.g. wind and solar) and reductions in coal, oil, and peat use drive emissions reduction in the sector. In 2024, renewables accounted for 40.1% of electricity generation in Ireland. CAP24 re-commits to achieving 80% of electricity demand from renewable sources by 2030.
 
@@ -21,16 +21,16 @@ The 2024 EPA State of the Environment Report highlights the established technolo
 
 ![](assets/p020-f01.webp)
 
-## **Powering Renewables**
+## Powering Renewables
 
-## **Key Performance Indicators / 2030 Targets**
+## Key Performance Indicators / 2030 Targets
 
 ![](assets/p020-f02.webp)
 ![](assets/p020-f03.webp)
 
 Q1
 
-#### Legacy CAP23 Actions
+### Legacy CAP23 Actions
 
 - Publish the South Coast Offshore Renewable Energy
   Management Plan
@@ -73,13 +73,13 @@ Implement Hybrid Connection Roadmap
 
 Adopt Electricity Storage Policy Framework
 
-#### **Electricity** **–** **Completed** **Legacy CAP23** **Q3 Action**
+### Electricity – Completed Legacy CAP23 Q3 Action
 
 **Did you know?** Under EL/23/24 of CAP23, DECC was due to publish an Electricity Demand Side Strategy and Implementation Plan. This action completed in Q3 2024. The goal of the new National Energy Demand Strategy (NEDS) is to support Ireland's transition to net zero emissions by 2050, ensuring a sustainable, reliable, and cost-efficient energy system. The strategy aims to align electricity and gas demand with Ireland's sectoral emissions ceilings and enhance demand flexibility in line with Climate Action Plan commitments.
 
-**What's new****?** The Commission for Regulation of Utilities (CRU) published the NEDS Decision Paper on 25 July 2024. It sets out a programme of time-bound actions to be carried out by the CRU and System Operators EirGrid, ESB Networks, and Gas Networks Ireland. The delivery of these actions will allow for the full range of energy system users to participate in a more flexible energy system. This will facilitate the development of a more reliable, sustainable, and efficient energy system, while also minimising costs for energy customers. A review and update to the NEDS is anticipated for 2026/2027 to allow for further learning and progress.
+**What's new?** The Commission for Regulation of Utilities (CRU) published the NEDS Decision Paper on 25 July 2024. It sets out a programme of time-bound actions to be carried out by the CRU and System Operators EirGrid, ESB Networks, and Gas Networks Ireland. The delivery of these actions will allow for the full range of energy system users to participate in a more flexible energy system. This will facilitate the development of a more reliable, sustainable, and efficient energy system, while also minimising costs for energy customers. A review and update to the NEDS is anticipated for 2026/2027 to allow for further learning and progress.
 
-#### **Electricity** **-** **Delayed CAP24 Q3 (and Q4)** **Action**
+### Electricity - Delayed CAP24 Q3 (and Q4) Action
 
 **Did you know?** Under EL/24/3, a revised National Planning Framework (NPF) was due to publish in Q3. It was set to include capacities for the allocation of national renewable energy targets at a regional level with the aim of informing local development plans, including the Regional Renewable Electricity Strategies that were due in Q4 under EL/24/4. Revision of the NPF continued to be delayed by the end of Q4, though a draft was published on 10 July for a 9-week public consultation. On 5 November 2024, prior to the General Election being called, Government agreed to publish a draft schedule of amendments to the First Revision to the NPF arising from the consultation process. The new Government will now be required to approve a final revised NPF which can then be submitted to the Houses of the Oireachtas for approval.
 

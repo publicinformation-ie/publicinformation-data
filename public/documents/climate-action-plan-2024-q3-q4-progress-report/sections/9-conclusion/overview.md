@@ -1,6 +1,6 @@
 # Conclusion
 
-## **9** **Conclusion**
+## 9 Conclusion
 
 To reap the economic advantages of the transition to a climate neutral society, reduce significant compliance costs for missing EU targets and ensure that Ireland plays its full part in global efforts in limiting climate change, all CAP24 actions, and delayed high impact CAP23 actions, must be delivered. Delivery of committed actions, as well as identification of new ones, is essential to bridge known gaps towards meeting Ireland's national, EU and international commitments.
 
@@ -16,7 +16,7 @@ Such transformation, the State of the Environment report concludes, will bring t
 
 Legacy actions from CAP23 and CAP24 will carry forward for delivery and reporting with new actions from CAP25. This legacy process seeks to maintain accountability, commitment and whole-of-government attention to the delivery of successive CAP actions in the pursuit of Ireland's ambitious and legally-binding emissions reduction targets.
 
-### **What you can do** **for climate action** **with support from Government**
+### What you can do for climate action with support from Government
 
 Launched in September 2024, the Climate Actions Work campaign and fund is a new national programme of engagement on climate action, enabling people and communities across Ireland to be part of the conversation about climate change.
 

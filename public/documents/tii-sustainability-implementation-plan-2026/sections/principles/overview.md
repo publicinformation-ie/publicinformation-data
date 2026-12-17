@@ -1,6 +1,6 @@
 # Principles
 
-## **TII's Sustainability Principles**
+## TII's Sustainability Principles
 
 TII established six Sustainability Principles to reflect our organisational ambitions and the future we aim to deliver through the SIP. The principles, carefully curated in alignment with the UN SDGs, focus on key priority areas for sustainable development and are built on two overarching principles (Figure 5). Collectively, these principles guide the work undertaken in TII and are the foundation of sustainable project delivery. The principles' alignment with the UN SDGs is captured in 'Our Sustainability Principles' where the relevant UN SDG is tagged to each applicable principle.
 
@@ -21,7 +21,7 @@ Figure 5: TII Sustainability Principles 1-6 (numbered above) and TII Overarching
 
 #### **Principle 3** Collaborate for a holistic approach
 
-#### **Principle 1**
+#### Principle 1
 
 #### Principle 2
 

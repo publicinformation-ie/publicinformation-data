@@ -11,7 +11,7 @@ Owing to the range of potential scenarios it is not possible to exhaustively out
 - In relation to national road transition areas, the requirements of DN-GEO-03084 The Treatment of Transition Zones to Towns and Villages on National Roads shall be considered.
 - Where rural cycleways integrate with TII Urban Renewal and Local Improvement Schemes, the requirements of DN-GEO-03030 – Design Phase Procedure for Road Safety Improvement Schemes, Urban Renewal Schemes and Local Improvement Schemes shall be considered.
 
-## **4.6** **Access Control**
+## 4.6 Access Control
 
 Where access control points are necessary, for example for safety reasons – such as controlling uncontrolled interface with vehicular traffic at local road crossings, they must be provided in a manner which ensures universal access (including for people with disabilities) and the free flow of cycling. When an access control point does not meet these requirements, it is not compliant and constitutes a departure from this standard.
 
@@ -39,7 +39,7 @@ The layouts presented in **Figure 4.9** and **Figure 4.10** may be adopted where
 
 In relation to this layout, it must be noted that this layout is most appropriate in instances where farmers need to cross the cycleway occasionally. They may not be suitable in areas where there is intense farming operations such as dairy farms which could involve the farmer having to cross the greenway a number of times daily which would result in the crossing points being heavily soiled by the farm animals. In this situation alternative interventions such as accommodation over/under passes shall be considered.
 
-## **4.7** **Over the Edge Drainage**
+## 4.7 Over the Edge Drainage
 
 Over-the-edge drainage is the preferred arrangement for a rural offline cycleway, where possible. Where over-the-edge drainage is used it is important to ensure that the surface water runoff flows off the cycleway towards the drainage ditch and does not pond. Suitable crossfall of between 1% and 3% should be provided on the cycleway pavement.
 
@@ -51,7 +51,7 @@ Design considerations shall be made at constrained locations such as transitions
 
 Further guidance on drainage infrastructure design for linear infrastructure is available within TII Publications. This includes guidance on vegetated systems, sustainable drainage systems, attenuation and pollution control, and catchment analysis.
 
-## **4.8** **Signage and Road Markings**
+## 4.8 Signage and Road Markings
 
 Appropriate signage and road markings are an integral and important part of any cycleway serving to enhance coherence, safety, and attractiveness. Appropriate signage gives clarity to the user as to where the cycleway starts/ends and provides warnings to potential risks that may be present. Beyond communicating operating requirements to users, the role of signage is important in the success of a route and is primarily to bring users to and along the route and inform them about the route.
 

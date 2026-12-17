@@ -2,7 +2,7 @@
 
 Any future funding associated with this Strategy will be contingent on compliance with the appropriate expenditure, legislative and value for money frameworks including the Public Financial Procedures, Regulatory Impact Analysis Requirements, and the Infrastructure Guidelines.
 
-The European Commission's website provides a useful tool, the Taxonomy Compass, which sets out Taxonomy conditions by sector including for transport36.
+The European Commission's website provides a useful tool, the Taxonomy Compass, which sets out Taxonomy conditions by sector including for transport<sup>36</sup>.
 
 To comply with the Taxonomy, an economic activity must:
 
@@ -22,9 +22,9 @@ As part of this Strategy, the Department will work closely with relevant stakeho
 
 Given that reporting on Taxonomy alignment will become increasingly widespread in the EU
 
-36 https://ec.europa.eu/sustainable-finance-taxonomy/sectors/sector/6/view
+<sup>36 </sup> https://ec.europa.eu/sustainable-finance-taxonomy/sectors/sector/6/view
 
-37 In line with the EU Taxonomy for Sustainable Activities, the CSO are building Ecosystem Accounts that follow the United Nations System of Environmental Economic Accounting (UN SEEA) framework and ongoing work to develop a monetary valuation of the accounts which will connect with the System of National Accounts
+<sup>37 </sup> In line with the EU Taxonomy for Sustainable Activities, the CSO are building Ecosystem Accounts that follow the United Nations System of Environmental Economic Accounting (UN SEEA) framework and ongoing work to develop a monetary valuation of the accounts which will connect with the System of National Accounts
 
 over the next few years, companies and financial services firms are expected to develop systems to comply with these requirements efficiently. This could propel the Taxonomy into becoming a leading-standard setter in sustainability in the Irish and European economies.
 

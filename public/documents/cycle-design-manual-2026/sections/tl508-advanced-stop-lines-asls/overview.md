@@ -2,7 +2,7 @@
 
 ![](assets/p272-f01.webp)
 
-## **NOTES:**
+## NOTES:
 
 - 1. ASLs are primarily intended to allow cyclists to commence their movement ahead of traffic.
 - 2. Should only be used where mixed traffic is a suitable provision (see Table 2.1) or as an interim/temporary measure to improve cycle provision at existing junctions.
@@ -12,13 +12,13 @@
 - 6. Mandatory cycle lane recommended on approach to ASLs to enable cyclists to enter the reservoir.
 - 7. Early start recommended for cyclists.
 
-## **TRAFFIC SIGNAL HEADS**
+## TRAFFIC SIGNAL HEADS
 
-## **KEY FEATURES**
+## KEY FEATURES
 
-## **KEY DIMENSIONS**
+## KEY DIMENSIONS
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
 RTS 001 Primary RTS 001 Secondary RPC 004 Pedestrian Head Push Button Unit RTS 007 Primary C
 

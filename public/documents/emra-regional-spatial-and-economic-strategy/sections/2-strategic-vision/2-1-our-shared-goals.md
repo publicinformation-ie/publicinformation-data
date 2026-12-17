@@ -8,7 +8,7 @@ The shared vision and set of outcomes for the RSES have been informed by an exte
 
 There is significant policy alignment between the UN SDGs and the National Planning Framework's National Strategic Outcomes (NSOs). The development of Regional Strategic Outcomes in the RSES is also closely aligned and supportive of the NSOs.
 
-### **INCLUSIVE** **SMART** SUSTAINABLE Combating Research and climate change Information and source efficiency Sustainable Better education, of SMEs transport training Better public administration European Union Development Fund
+### **INCLUSIVE SMART** SUSTAINABLE Combating Research and climate change Information and source efficiency Sustainable Better education, of SMEs transport training Better public administration European Union Development Fund
 
 ![](assets/p021-f01.webp)
 
@@ -33,8 +33,8 @@ There is significant policy alignment between the UN SDGs and the National Plann
 ![](assets/p021-f18.webp)
 ![](assets/p021-f19.webp)
 
-Figure 2.2 UN Sustainable Development Goals5
+Figure 2.2 UN Sustainable Development Goals<sup>5</sup>
 
-5\ https://www.un.org/sustainabledevelopment/sustainable-development-goals/
+<sup>5\ </sup>https://www.un.org/sustainabledevelopment/sustainable-development-goals/
 
 ![Figure 2.3 National Strategic Outcomes. Source: Ireland 2040 - National Planning Framework (NPF)6](assets/p022-f01.webp)

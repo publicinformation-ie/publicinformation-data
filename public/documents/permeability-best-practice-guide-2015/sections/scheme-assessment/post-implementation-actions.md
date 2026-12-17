@@ -2,7 +2,7 @@
 
 The above evaluation techniques may highlight issues with a scheme in terms of how people are using (or choosing not to use) the scheme or identify ways of further maximising scheme benefits. Where solutions are identified and considered viable and affordable further modifications to the scheme should be implemented.
 
-The main element of the evaluation consists of completing the post-implementation onsite audit. This audit is the same as the preimplementation audit, but includes additional questions relating to the path width and quality and durability of materials for any new infrastructure. To maintain as much consistency as possible it is preferable if the same person who completed the previous audit also completes the post implementation audit. Comparison of the pre and post implementation site audits provides an indication of the benefits achieved by the scheme. These can be compared to the predicted benefits and the reasons for any discrepancies should be considered to identify lessons for the future schemes and scheme design.
+The main element of the evaluation consists of completing the post-implementation on-site audit. This audit is the same as the pre-implementation audit, but includes additional questions relating to the path width and quality and durability of materials for any new infrastructure. To maintain as much consistency as possible it is preferable if the same person who completed the previous audit also completes the post implementation audit. Comparison of the pre and post implementation site audits provides an indication of the benefits achieved by the scheme. These can be compared to the predicted benefits and the reasons for any discrepancies should be considered to identify lessons for the future schemes and scheme design.
 
 Examples of ways SDCC has sought to maximise the usage of routes include:
 
@@ -30,7 +30,7 @@ An official opening of the Dargle Wood was held on the 21st of September 2012 at
 
 Following the implementation of the Dargle Wood scheme the lines of communication developed at the consultation stage between local residents, the community Gardai and SDCC were maintained. A post construction survey was carried out on the route both to see what usage was occurring along the route and also to assess whether the projected value of the route was being realised. Valuable survey feedback was also received from a local school (See quote below):
 
-*"Did you know? 18% of our pupils use Dargle Wood to get to St. Colmcilles SNS. That's 124 out of*  *676 pupils*"
+*"Did you know? 18% of our pupils use Dargle Wood to get to St. Colmcilles SNS. That's 124 out of 676 pupils*"
 
 Survey results indicated that the route was extremely popular with school goers in particular. Following this feedback the Council applied to the National Transport Authority and received funding to install two Toucan crossings at either side of the route, one at Knocklyon Road and one on Templeroan Road. These were installed towards the end of 2012 and further enhanced the route making it safer and more attractive to vulnerable users in particular.
 

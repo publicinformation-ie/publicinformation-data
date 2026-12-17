@@ -1,6 +1,6 @@
 # Operational Safety, including at Marinas, and Maintenance
 
-**Operational Safety,**  **including at marinas,**  **and maintenance**
+**Operational Safety, including at marinas, and maintenance**
 
 Chapter 10 provides basic guidance on safety and maintenance.
 

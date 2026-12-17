@@ -75,7 +75,6 @@ It should be noted that a buffer is always required adjacent to a two-way cycle 
 | Kerbs 61 mm to 150 mm high above the cycling surface | 0.20 |
 | Vertical feature from 151 mm to 600 mm high | 0.25 |
 | Vertical feature above 600 mm high | 0.50 |
-|  |  |
 
 | D. Buffer Width | One-way cycle track | | Two-way cycle track/Shared Active Travel Facility | |
 | --- | --- | --- | --- | --- |
@@ -86,13 +85,13 @@ It should be noted that a buffer is always required adjacent to a two-way cycle 
 | 80 | 2.00[3] | 1.50[3] | 2.00[3] | 1.50[3] |
 | 100 | 3.50[4] | 1.50[4] | 3.50[4] | 1.50[4] |
 
-[1]May not cater for comfortable overtaking or cycling two abreast
+<sup>[1]</sup>May not cater for comfortable overtaking or cycling two abreast
 
-[2]2.50 m may be sufficient in rural locations with low flows of pedestrians and cyclists
+<sup>[2]</sup>2.50 m may be sufficient in rural locations with low flows of pedestrians and cyclists
 
-[3]Including any hard strip
+<sup>[3]</sup>Including any hard strip
 
-[4]Excluding any hard strip/shoulder
+<sup>[4]</sup>Excluding any hard strip/shoulder
 
 ![](assets/p027-f01.webp)
 ![](assets/p027-f02.webp)

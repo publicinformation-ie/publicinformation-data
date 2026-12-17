@@ -1,6 +1,6 @@
 # What has already been achieved?
 
-## **Brexit**
+## Brexit
 
 In responding to Brexit the key objective of the Department of Transport was to minimise, as far as possible, the impacts on the transport sector and, in particular on international transport connectivity. In doing so, the Department worked with other Government Departments, the European Commission, Task Force UK and with national sectoral stakeholders across the aviation, haulage and road freight, maritime and public transport sectors on both policy and operational levels.
 
@@ -10,7 +10,7 @@ In the initial post-Brexit period, the new customs and sanitary and phytosanitar
 
 As well as the general Brexit stakeholder forum, there was regular engagement between Department of Transport officials and haulage and road freight stakeholders at Brexit stakeholder meetings, including participation from the Revenue Commissioners and the Department of Agriculture, Food and the Marine. Additionally, the Revenue Commissioners held a technical workshop with the Irish Road Haulage Association (IRHA) in January 2021 to provide assistance and training on new Revenue systems.
 
-As transport operators became more familiar with new systems these problems eased. The table below from the Revenue Commissioners5 shows key statistics on the facilitation of trade with Great Britain (GB) in the post Brexit period.
+As transport operators became more familiar with new systems these problems eased. The table below from the Revenue Commissioners<sup>5</sup> shows key statistics on the facilitation of trade with Great Britain (GB) in the post Brexit period.
 
 A significant amount of preparedness for Brexit was in place in advance of March 2019 for a potential no-deal Brexit. This included vital contingency measures at EU level to ensure continued connectivity for international road haulage.
 
@@ -43,13 +43,13 @@ be added. That this market continues to provide uninterrupted connectivity to in
 
 Roll-on Roll-off (RoRo) traffic on these services rose by 94 percent compared to 2020. This demand was driven largely by a reduction in the use of the UK Landbridge. Direct EU traffic now represents one third of all RoRo volume, compared to 17 percent in recent years.
 
-The extract below from the Irish Maritime Development Office Unitised Traffic Report6 shows the changes overall in roll on roll off traffic from Ireland to GB and EU –
+The extract below from the Irish Maritime Development Office Unitised Traffic Report<sup>6</sup> shows the changes overall in roll on roll off traffic from Ireland to GB and EU –
 
 This reorganisation of Ireland's supply chains was greatly assisted by the response of the shipping industry in terms of increasing capacity to match market demand. Operators in both RoRo and Load-on Load-off (LoLo) markets responded to this demand in late 2020 by adding an unprecedented amount of capacity to these direct services. In 2019 Ireland had about 30 direct sailings to and from European ports. Today, there are over 60 direct sailings to the continent and capacity continues to
 
 ![](assets/p027-f01.webp)
 
-## **COVID-19**
+## COVID-19
 
 between Government and sectoral representatives from the early stages of the COVID-19 crisis. Measures put in place to help support the continued functioning of the haulage and freight sector included:
 
@@ -79,7 +79,7 @@ The SMEI proposal will be progressed through the normal EU legislative procedure
 
 At EU level there has also been recognition of the need to ensure the normal function of the
 
-## **Ukraine Crisis**
+## Ukraine Crisis
 
 Ireland remains resolute in its solidarity and support for Ukraine and the Government is committed to helping Ukrainians who have been displaced by war. Work is ongoing with European and international partners to address the humanitarian crisis and accommodate Ukrainian nationals now living in the EU, including in Ireland.
 
@@ -93,11 +93,11 @@ Soon after the conflict began, the Department of the Environment, Climate and Co
 
 The Framework sets out the government's action in response to these issues under key headings:
 
-increase in the wholesale price of oil and knockon increases in the retail price of oil products for consumers and businesses. Central Statistics Office (CSO) figures showed an increase in the price of diesel of 17.3 percent from February to March 2022. In response to this sudden peak, on 9 March 20228, the Minister for Finance announced a temporary reduction on the excise duties charged on petrol, diesel and marked gas oil, reducing excise duty by 20 cent per litre of petrol and 15 cent per litre of diesel. This offset some of the increase in fuel costs for all citizens and businesses.
+increase in the wholesale price of oil and knock-on increases in the retail price of oil products for consumers and businesses. Central Statistics Office (CSO) figures showed an increase in the price of diesel of 17.3 percent from February to March 2022. In response to this sudden peak, on 9 March 2022<sup>8</sup>, the Minister for Finance announced a temporary reduction on the excise duties charged on petrol, diesel and marked gas oil, reducing excise duty by 20 cent per litre of petrol and 15 cent per litre of diesel. This offset some of the increase in fuel costs for all citizens and businesses.
 
 - Ӄ Managing the impact on consumers and businesses;
 - Ӄ Ensuring security of energy supply in the nearterm;
-- Ӄ Reducing dependency on imported fossil fuels;7
+- Ӄ Reducing dependency on imported fossil fuels;<sup>7</sup>
 
 Ireland is reasonably well insulated overall from direct supply shocks, as few imports of crude oil and a comparatively small proportion of Ireland's refined product originate in Russia. In the time since the conflict began, Irish importers have voluntarily moved away from imports of oil originating in Russia.
 
@@ -117,6 +117,6 @@ Government will continue to monitor fuel prices and the impacts on haulage and f
 
 The most immediate impact of the war in Ukraine on Ireland's energy supply was a rapid and significant increase in the price of energy. There was a sharp
 
-7 More information on the National Energy Security Framework is available here - gov.ie - National Energy Security Framework (www.gov.ie)
+<sup>7 </sup>More information on the National Energy Security Framework is available here - gov.ie - National Energy Security Framework (www.gov.ie)
 
-8 https://www.cso.ie/en/releasesandpublications/er/cpi/consumerpriceindexmarch2022/
+<sup>8 </sup>https://www.cso.ie/en/releasesandpublications/er/cpi/consumerpriceindexmarch2022/

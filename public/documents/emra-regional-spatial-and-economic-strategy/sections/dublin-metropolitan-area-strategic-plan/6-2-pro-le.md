@@ -2,21 +2,21 @@
 
 ## 6.2 Profile
 
-## **Regional Context: Jobs and Enterprise Base Profile**
+## Regional Context: Jobs and Enterprise Base Profile
 
 With employment levels nearly back to peak levels before the last economic crisis, the Region's enterprise base is well diversified with a strong proportion in services. These range from internationally traded financial and global businesses, to retail, locally traded, tourism, and public sector. Although its share in manufacturing is relatively low, it still employs more than 90,000 people.
 
 The Region has strong concentrations and/or large employers in Biopharma, ICT, Food and Engineering sectors. There is a cohort of internationally successful Irish owned enterprises involved in engineering, serving a range of markets such as automotive, medical devices, and agri-tech. From records of state enterprise development agencies, a number of sectors displaying high levels of productivity can be identified, such as ICT related (services, facilities and consultancy), Machinery and Equipment, Electrical Equipment and Chemicals. However, overall in the Region, Services are the dominant sector.
 
-The classification of economic activity into goods (manufacturing) and services facilitates provides an insight into the infrastructure requirements of these sectors for the RSES. Manufacturing has specific requirements for transportation infrastructure which is particularly relevant to the movement of physical goods to their markets. In the case of services, it is more about the type of infrastructure that enhances quality of life, and placemaking that attracts and retains the talent needed to operate these services. The following graph demonstrates the economic composition profile for each SPA, local authority and analytical areas21.
+The classification of economic activity into goods (manufacturing) and services facilitates provides an insight into the infrastructure requirements of these sectors for the RSES. Manufacturing has specific requirements for transportation infrastructure which is particularly relevant to the movement of physical goods to their markets. In the case of services, it is more about the type of infrastructure that enhances quality of life, and placemaking that attracts and retains the talent needed to operate these services. The following graph demonstrates the economic composition profile for each SPA, local authority and analytical areas<sup>21</sup>.
 
 ![Figure 6.1 Eastern & Midland Region Total Employment Source: DBEI](assets/p122-f01.webp)
 
-21 While the greatest concentration of jobs related to ICT, Finance and Science occur in Dublin City with more than 120,000 jobs, in contrast Longford hosts less than 1,000 of this type of jobs.
+<sup>21 </sup>While the greatest concentration of jobs related to ICT, Finance and Science occur in Dublin City with more than 120,000 jobs, in contrast Longford hosts less than 1,000 of this type of jobs.
 
 ![Figure 6.2 Percentage of Local Jobs by Industry](assets/p123-f01.webp)
 
-## Strengths and Opportunities22 for the EMR
+## Strengths and Opportunities<sup>22</sup> for the EMR
 
 The Dublin Strategic Planning Area (SPA) enjoys features that are very attractive to enterprises to locate and operate, such as its population size, a varied enterprise base, access and connectivity to national and international markets, available skills and talent pool, and sophisticated consumers as a testbed. Nevertheless, Dublin faces capacity constraints that undermine its functionality in areas such as housing and infrastructure.
 

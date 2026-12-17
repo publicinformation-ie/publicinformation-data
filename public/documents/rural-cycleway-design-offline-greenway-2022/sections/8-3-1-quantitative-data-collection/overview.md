@@ -1,6 +1,6 @@
 # Quantitative Data Collection
 
-Data collection for quantitative data may be either automated or manual in nature, as seen in **Table**  **8.2**. The method, location, and number of data collection points required for the project shall be determined by the Designer in consultation with TII. Depending on the needs of the project, automatic counters can be used on either a temporary or permanent basis.
+Data collection for quantitative data may be either automated or manual in nature, as seen in **Table 8.2**. The method, location, and number of data collection points required for the project shall be determined by the Designer in consultation with TII. Depending on the needs of the project, automatic counters can be used on either a temporary or permanent basis.
 
 To help improve the quality of the quantitative data collected, a range of external factors, such as the usage profile of the infrastructure (e.g. tourist vs commuter), seasonal variations in usage, and any adjacent parallel roadway corridors for potential co-location of the counters, should be considered ahead of time. The following sections provide a summary of a few key factors for consideration when locating automatic data counters.
 

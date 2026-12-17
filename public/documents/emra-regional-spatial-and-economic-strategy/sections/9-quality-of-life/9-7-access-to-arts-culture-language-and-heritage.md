@@ -2,7 +2,7 @@
 
 Culture, language and heritage are an integral part of Irish life. Their importance in society remains undiminished, from their deep intrinsic value, to their wider social import and benefit, and their economic potential in terms of creative industries and cultural tourism.
 
-## **Cultural Heritage**
+## Cultural Heritage
 
 The Region's rich cultural offer includes visual and performing arts, music, spectator sports, festivals and carnivals and a diverse and innovative food scene. It also includes a unique natural and built heritage including National Parks and nature reserves, National Monuments and Cultural Institutions, historic cities, towns and villages. (see Chapter 7 Environment & Climate for more information on Natural Heritage). The Region also benefits from a growing community of Irish speakers, particularly in Dublin, which, with all of these other elements contributes to the Region's opportunities to support and enhance cultural tourism.
 
@@ -16,15 +16,15 @@ Additionally, arts and culture have a key role to play in highlighting the disti
 
 Local authorities provide a key link in the relationship between national policies and the cultural experience of people in their everyday lives.
 
-## **CASE STUDY:**
+## CASE STUDY:
 
 ## South Eastern Creative Corridor
 
-The South Eastern Creative Corridor74 is is an initiative of the Local Enterprise Offices (LEOs) in Wicklow and the South East which aims to support the development and growth of enterprises in the creative audio visual sector, including the animation and film industry, with the aim of job creation as well as the development of a sustainable creative industry cluster in the region.
+The South Eastern Creative Corridor<sup>74</sup> is is an initiative of the Local Enterprise Offices (LEOs) in Wicklow and the South East which aims to support the development and growth of enterprises in the creative audio visual sector, including the animation and film industry, with the aim of job creation as well as the development of a sustainable creative industry cluster in the region.
 
 The year long business development programme was launched in Wicklow County Campus in 2016 and offered enterprise owners an intensive programme of training, mentoring, networking and access to finance in order to assist participating businesses to increase sales, improve profitability, explore new markets and take full advantage of the opportunities in the sector. Funding for the initiative, which was led by the Wicklow LEO, was provided by Enterprise Ireland under the Regional Action Plan for Jobs competitive fund.
 
-## **Archaeological Heritage**
+## Archaeological Heritage
 
 ## Language
 
@@ -40,21 +40,21 @@ The Region is home to the world renowned UNESCO World Heritage Site at Brú na B
 
 There are two Gaeltacht districts within the Region, both in rural County Meath – Ráth Cairn and Baile Ghib. According to 2016 census returns, these Irish speaking communities have a population of 1,776 representing approximately 1.85% of the national Gaeltacht population. A Language Plan will be prepared for the Limistéir Pleanála Teanga (Language Planning District) for Ráth Chairn and Baile Ghib in accordance with the Gaeltacht Act 2012.
 
-## **CASE STUDY:**
+## CASE STUDY:
 
-These Gaeltacht districts are endowed with a unique linguistic and cultural heritage and demonstrate significant capacity and capability in terms of its highly developed forms of social capital and community resilience. These dynamic social and communal features represent at once an important socioeconomic and sociolinguistic differentiator and also act as a key regional development asset which can contribute to efforts in achieving effective regional development objectives75.
+These Gaeltacht districts are endowed with a unique linguistic and cultural heritage and demonstrate significant capacity and capability in terms of its highly developed forms of social capital and community resilience. These dynamic social and communal features represent at once an important socioeconomic and sociolinguistic differentiator and also act as a key regional development asset which can contribute to efforts in achieving effective regional development objectives<sup>75</sup>.
 
 ## CHERISH
 
-The CHERISH project76 (Climate, Heritage and Environments of Reefs, Islands and Headlands), funded by the EU's Ireland-Wales Programme, will employ new technologies to analyse coastal and island archaeology and heritage sites most affected by climate change.
+The CHERISH project<sup>76</sup> (Climate, Heritage and Environments of Reefs, Islands and Headlands), funded by the EU's Ireland-Wales Programme, will employ new technologies to analyse coastal and island archaeology and heritage sites most affected by climate change.
 
 The project aims to raise awareness and understanding of the past, present and near future impacts of climate change, storminess and extreme weather events on the rich cultural heritage of the regional seas and coast, with Skerries Islands as one of the case studies.
 
-75 The NPF supports the implementation of language plans in Galetacht Language Planning Areas, Gaeltacht Service Towns and Irish Language Networks (National Planning Objective 29). 76 http://www.discoveryprogramme.ie/
+<sup>75 </sup>The NPF supports the implementation of language plans in Galetacht Language Planning Areas, Gaeltacht Service Towns and Irish Language Networks (National Planning Objective 29). 76 http://www.discoveryprogramme.ie/
 
-## **Architectural Heritage**
+## Architectural Heritage
 
-## **Heritage Led Regeneration**
+## Heritage Led Regeneration
 
 Planning for the regeneration of a historic town needs an integrated approach that balances the protection of the built heritage and the sustainable development of historic urban areas with the needs of modern living and takes account of the concerns and aspirations of the community and key stakeholders. This requires the coordination and management of sometimes conflicting demands and interests of different stakeholders. However, the development of a common vision for the town, supported by a coordinated and integrated series of objectives and a programme of realistic, achievable actions, will balance the conservation of the heritage with the needs of those who live in and use the historic town.
 
@@ -74,9 +74,9 @@ Many of our historic towns retain fragmentary remnants of their former medieval 
 
 ![](assets/p217-f01.webp)
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Arts, Culture, Language and Heritage**
+## Arts, Culture, Language and Heritage
 
 RPO 9.24: Promote and facilitate the role of arts and culture in recognition of its importance to people's identity and the potential for economic development through a unique cultural tourism offering throughout the Region.
 

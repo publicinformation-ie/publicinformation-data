@@ -7,11 +7,11 @@
 ![](assets/p002-f01.webp)
 ![](assets/p002-f02.webp)
 
-## **Cycle Design Manual**
+## Cycle Design Manual
 
 The Cycle Design Manual has been prepared by the National Transport Authority (NTA) and overseen by the Department of Transport. This version 1.1 replaces the previous version 1.0 published in September 2023.
 
-### **Copyright**
+### Copyright
 
 The National Transport Authority invites you to make use of the material in this manual as published, including the images and graphics. All material, unless otherwise acknowledged, is the property of the National Transport Authority, and any re-use should acknowledge the National Transport Authority. The material must not be edited or amended without the permission of the National Transport Authority.
 
@@ -19,8 +19,6 @@ The National Transport Authority invites you to make use of the material in this
 | --- | --- | --- |
 | 1.0 | First publication of Cycle Design Manual replacing previous National Cycle Manual (2011) | September 2023 |
 | 1.1 | Updated publication of the Cycle Design Manual. For list of updates refer to www.nationaltransport.ie/publications/cycle-design-manual | |
-|  |  |  |
-|  |  |  |
 
 | Table of Contents |  | 4.2 Cycle Links | 39 |
 | --- | --- | --- | --- |
@@ -55,7 +53,6 @@ The National Transport Authority invites you to make use of the material in this
 | 4.1.6 Surface Crossfall | 36 | 4.5.1 Introduction | 139 |
 | 4.1.7 Clearances | 36 | 4.5.2 Crossing selection | 140 |
 | 4.1.8 Headroom | 37 | 4.5.3 Uncontrolled crossing | 142 |
-|  |  |  |  |
 
 | 4.5.4 Cycle priority crossing | 142 | 5.4.3 Key Issues to be Considered | 172 |
 | --- | --- | --- | --- |

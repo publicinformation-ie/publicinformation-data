@@ -1,6 +1,6 @@
 # Future funding
 
-The National Pensions Framework, published in 2010, recognised that there are *"significant problems with*  *the typical current design for funded defined benefit*  *schemes"*, while stating that any changes to schemes remain *"a matter for negotiation at scheme level*  *between employees, unions, trustees and employers"*.
+The National Pensions Framework, published in 2010, recognised that there are *"significant problems with the typical current design for funded defined benefit schemes"*, while stating that any changes to schemes remain *"a matter for negotiation at scheme level between employees, unions, trustees and employers"*.
 
 The policy outlined in the 2005 *Ports Policy Statement* that the ports sector should receive no further Exchequer funding for infrastructure development or otherwise will be maintained.
 

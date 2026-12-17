@@ -25,14 +25,14 @@
 |  |  | 2.7.5 Wicklow Port Company | 33 |
 |  |  | 2.7.6 Other ports of regional significance | 33 |
 |  |  | 2.7.7 Legislative amendments required for ports of regional significance | 33 |
-| 3. | Corporate Governance | | | |
+| 3. | Corporate Governance | | |
 |  | 3.1 | Introduction | 37 |
 |  | 3.2 | The Code of Practice for the Governance of State Bodies | 38 |
 |  | 3.3 | Port company boards | 38 |
 |  | 3.4 | Dividend policy | 39 |
 |  | 3.5 | Future funding | 40 |
 |  | 3.6 | Port company pensions | 40 |
-| 4. | Ports Policy and the Planning and Development System | | | | |
+| 4. | Ports Policy and the Planning and Development System | | |
 |  | 4.1 | Introduction | 43 |
 |  | 4.2 | Future capacity requirements | 43 |
 |  | 4.3 | Port master-planning | 45 |

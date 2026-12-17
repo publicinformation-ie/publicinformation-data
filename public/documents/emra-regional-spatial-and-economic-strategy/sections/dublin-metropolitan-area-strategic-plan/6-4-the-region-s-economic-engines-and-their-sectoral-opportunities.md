@@ -1,10 +1,10 @@
 # The Region’s Economic Engines and their Sectoral Opportunities
 
-### 6.4 The Region's Economic Engines and their Sectoral Opportunities
+## 6.4 The Region's Economic Engines and their Sectoral Opportunities
 
 In alignment with the Growth Strategy for the Region in Chapter 3, and in conjunction with the Settlement Strategy expressed in Chapter 4, it is an aim of the RSES that there is a convergence between where people live and work and that settlements improve the quality of life of their people.
 
-### **Dublin Metropolitan Area**
+### Dublin Metropolitan Area
 
 As Ireland's Capital with international visibility, Dublin plays a key role as a location of choice for mobile investment. Dublin competes with other cities based throughout Europe and internationally. It is a competitive, world class city of scale that provides access to a multilingual skills base, that facilitates mobility of people and international access.
 
@@ -19,7 +19,7 @@ Furthermore, there are place-specific needs from particular industries, such as 
 
 We can be, and should be, ambitious for our Capital City as we deliver on Project Ireland 2040. A coordinated and strategic approach to deliver on a truly smart city would not only elevate Ireland's visibility internationally, but also provide a seed-bed for start-ups and a test bed for the deployment of disruptive technologies.
 
-### **Sectoral Opportunities Dublin and Eastern SPAs**
+### Sectoral Opportunities Dublin and Eastern SPAs
 
 The pervasiveness of digitisation across all sectors compounds the complexity of sector development, and it provides for constant and rapid evolution of emerging technologies including artificial intelligence, machine learning, robotics and virtual reality.
 
@@ -27,7 +27,7 @@ Having regard to the strengths of its own enterprise base, Dublin should explore
 
 Based on information from REPs, LECPs, localised enterprise strategies and other stakeholders with regards to the presence of strong sectors in their localities and considering sectoral growth trends, a list of sectoral opportunities has been identified for Dublin, Dublin-Belfast Economic corridor, Regional Growth Centres, towns and villages. These sectoral opportunities should be considered by all enterprise development stakeholders, including REPs and local authorities, giving due regard to the sectoral strategies envisaged at national level. This list is not exhaustive and should not be viewed as a limitation.
 
-### **Dublin - Belfast Economic Corridor**
+### Dublin - Belfast Economic Corridor
 
 ### Sectoral Opportunities Midlands (including Athlone)
 
@@ -37,7 +37,7 @@ The Dublin-Belfast Economic Corridor is a key element in the development of the 
 
 The Corridor has the capacity to provide the only potential paired city growth pole of scale on the Island- reaching a European benchmark 5 million population target to compete with similar city regions in the EU. The imperative to counteract BREXIT with a proactive spatial economic policy adds to the international significance of the Corridor. It also provides opportunities to further Foreign Direct Investment (FDI), for example with the Louth Pharma hub at the centre of the Corridor, and the e-payments cluster. By increasing its critical mass, population and jobs growth will take place in a sustainable growth pattern focused on clusters and smart specialisation, in line with the Region's Economic and Settlement Strategy. The Corridor also offers extended strategic connections throughout the Island through links with the TEN-T network and the Dublin- Rosslare route.
 
-## **Key Towns, Self- Sustaining Growth** **Towns and Self- Sustaining Towns**
+## Key Towns, Self- Sustaining Growth Towns and Self- Sustaining Towns
 
 The RSES Growth Strategy set out in Chapter 3 and settlement hierarchy in Chapter 4 identifies Key Towns, Self- Sustaining Growth Towns and Self- Sustaining Towns, the latter categories being defined at county development plan stage.
 

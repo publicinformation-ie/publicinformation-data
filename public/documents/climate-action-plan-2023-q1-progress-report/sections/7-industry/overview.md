@@ -1,8 +1,8 @@
 # Industry
 
-## **7** **Industry**
+## 7 Industry
 
-### **Industry Emissions Context**
+### Industry Emissions Context
 
 Share of GHGs in Ireland in 2021
 
@@ -33,7 +33,7 @@ If you are interested in joining or have any queries about LIEN, please email bu
 
 ![](assets/p026-f01.webp)
 
-### **Gap to Target**
+### Gap to Target
 
 ![](assets/p026-f02.webp)
 

@@ -2,7 +2,7 @@
 
 ![](assets/p230-f02.webp)
 
-## **CORE FEATURES**
+## CORE FEATURES
 
 - Ensure good intervisibility between bus passengers and cyclists is provided.
 - 2. Ensure accessible routes and all required clearances are provided.

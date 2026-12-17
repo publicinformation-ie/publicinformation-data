@@ -28,7 +28,7 @@ Compliance with the sectoral emissions ceiling for the industry sector will be c
 - ` Industrial Use of Zero Emissions Gas;
 - ` Industrial Energy Efficiency.
 
-75 A more detailed graphic regarding the Industry sector's emissions relative to Sectoral Emission Ceilings and EPA projections is available in Appendix 1
+<sup>75</sup> A more detailed graphic regarding the Industry sector's emissions relative to Sectoral Emission Ceilings and EPA projections is available in Appendix 1
 
 It is acknowledged that a number of measures within this chapter are reliant on the development of new technologies and approaches, with uncertainty around the development of these technologies being a risk in the delivery of the associated climate goals. However, given the necessity to move away from the use of fossil fuels in industry, it is believed that the deployment of these new technologies is essential in decarbonising the industry sector.
 
@@ -56,12 +56,12 @@ Table 13.2 – Trends in Industry GHG Emissions 2022 relative to 2018
 
 Under the EPA inventories, industry emissions are categorised under two main activities: combustion for heat required during manufacturing, including combined heat and power plants, in the case of heat produced for own use; and process emissions. Process emissions are those generated during the manufacturing process, the majority coming from the release of carbon dioxide from limestone during cement clinker production. In 2022, combustion for heat was the main source of industry's 6.6 MtCO2eq emissions, at 4.3 MtCO2eq. with process emissions of 2.3 MtCO2eq. making up the balance.
 
-Historically industrial emissions have aligned broadly with economic activity. There was a decrease in emissions following the 2008-09 recession and a steady increase with economic recovery from 2012. However, there is growing evidence of a decoupling of manufacturing combustion emissions from economic growth with emissions having decreased by 7.1% in 2022 relative to 2021 and overall, by 9.1% relative to 2018. Fuel switching from more carbon intensive oil and coal to lower carbon natural gas has been one of the drivers for the reduction in this area to date,76 and further low and net zero carbon shifts will be needed to deliver on the national targets. Industrial process emissions fell by 7.5% in 2022, but emissions remain equivalent to 2018 levels and represent a key challenge for the sector.
+Historically industrial emissions have aligned broadly with economic activity. There was a decrease in emissions following the 2008-09 recession and a steady increase with economic recovery from 2012. However, there is growing evidence of a decoupling of manufacturing combustion emissions from economic growth with emissions having decreased by 7.1% in 2022 relative to 2021 and overall, by 9.1% relative to 2018. Fuel switching from more carbon intensive oil and coal to lower carbon natural gas has been one of the drivers for the reduction in this area to date,<sup>76</sup> and further low and net zero carbon shifts will be needed to deliver on the national targets. Industrial process emissions fell by 7.5% in 2022, but emissions remain equivalent to 2018 levels and represent a key challenge for the sector.
 
 ## *13.1.3 The Scale of the Challenge*
 
 The sectoral emissions ceilings and carbon budgets detailed in section 13.2 below demonstrate the scale of the challenge for the sector. In addition, there are also broader pressures. The proposed EU Renewable Energy Directive contains a target to increase the share of renewables for energy and non-energy purposes in the industry sector by a minimum average annual increase of at least 1.1 percentage points for renewables for the periods 2021 to 2025, and 2026 to 2030. In March 2023, a provisional agreement was reached for a binding target of at least 42.5% renewable energy and non-energy share in industry for 2030. The Corporate Sustainability Reporting Directive also entered into force in 2023. This directive modernises and strengthens the rules on social and environmental information that companies must report. A greater number of large companies, as well as listed small and medium-sized enterprises (SMEs), will now be required to routinely report in a rigorous way on sustainability.
 
-76 https://www.seai.ie/publications/Energy-in-Ireland-2022.pdf
+<sup>76</sup> https://www.seai.ie/publications/Energy-in-Ireland-2022.pdf
 
 These directives, coupled with the national targets and existing market frameworks such as the European Emissions Trading Scheme, will require substantive coordinated action for this sector.

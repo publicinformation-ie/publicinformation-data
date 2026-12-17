@@ -6,11 +6,11 @@ Connecting Ireland is underpinned by a range of National Polices and will make a
 
 An urgent response to Climate Change is at the core of the current suite of National Strategies and Policies published by the Government. First amongst these is the Climate Action Plan, which sets ambitious targets for decarbonising the transport sector, with a commitment to achieving a 50% reduction in emissions by 2030. It also calls for an additional 500,000 trips per week to be made by sustainable modes by 2035. These twin commitments cannot be met without also improving access to better public transport across Ireland.
 
-## **National Planning Framework**
+## National Planning Framework
 
 The National Planning Framework Project Ireland 2040 (NPF) provides the strategic framework which sets a range of regional and local plans in motion. Ireland 2040 has shaped our approach to Connecting Ireland and implementing the plan will help to meet the NPF's strategic outcomes of 'Sustainable mobility', Enhanced Regional Connectivity and Strengthened Rural Economies and Communities.
 
-## **Programme for Government**
+## Programme for Government
 
 Amongst the commitments within the current Programme for Government involves the development and implementation of a sustainable rural mobility plan. Such a plan would introduce a public transport service standard under which all settlements over a certain population will have adequate access to the Transport for Ireland (TFI) public transport network. This would include travel for work and educational purposes but also for shopping, visiting friends and family, participating in community and leisure activities, accessing healthcare services, and all sorts of other journeys that people want to make.
 
@@ -24,19 +24,19 @@ Our Rural Future places a strong emphasis on remote working hubs as a catalyst t
 
 ![](assets/p008-f02.webp)
 
-## **National Planning Framework**
+## National Planning Framework
 
 ![](assets/p008-f03.webp)
 
 National Strategic Outcomes: Sustainable Mobility, Enhanced Regional Accessibility, Strengthened Rural Economies and Communities
 
-## **National Development Plan**
+## National Development Plan
 
 ![](assets/p008-f04.webp)
 
 Investment Priorities: Environmentally Sustainable Public Transport, Climate Action, Rural Development
 
-## **Climate Action Plan**
+## Climate Action Plan
 
 ![](assets/p008-f05.webp)
 
@@ -64,7 +64,7 @@ Covid-19 has presented one of the largest challenges faced by public transport i
 
 From 2012 to 2019 patronage on public transport services grew by 40%. Additional patronage growth also occurred on Rural Transport services known as TFI Local Link, which carried 2.5m passengers at its peak.
 
-## **Annual Patronage on Public Transport (millions)**
+## Annual Patronage on Public Transport (millions)
 
 ![](assets/p009-f01.webp)
 
@@ -88,7 +88,7 @@ Some examples of recent success include...
 
 Route 363, Tallow to Dungarvan is the most used route in the entire Local Link network. Connecting Tallow, Lismore and Cappoquin to Dungarvan the service carried over 67,000 passengers in 2019. The route continues to be grow in popularity with usage recovering following the relaxation of Covid restrictions on public transport this year.
 
-#### **Cavan Town Routes**
+### Cavan Town Routes
 
 ![](assets/p011-f01.webp)
 
@@ -106,11 +106,11 @@ While the Connecting Ireland service improvements will be led by the NTA, local 
 
 ## 6 Identifying the Gaps in the Network
 
-## **Approach to Measuring Connectivity**
+## Approach to Measuring Connectivity
 
 To measure the connectivity provided by the existing public transport network we used a simple approach.
 
-## **Understanding Different Settlement Functions**
+## Understanding Different Settlement Functions
 
 Effective public transport must provide adequate connections between places people want to go. To measure connectivity, we devised a settlement typology of six different types itemised below. We placed every settlement, as defined by the Central Statistics Office in Census 2016, into a category in the typology, based on the range of services on offer in each type of place. This provides a clear way to understand at what level connections are provided by current public transport services, and where gaps may exist. The settlement types we identified are:
 
@@ -122,7 +122,7 @@ Effective public transport must provide adequate connections between places peop
 
 The sixth category we have termed 'dispersed development' which includes all other housing situated outside established settlements for example small clusters of housing and one off houses in the countryside. We analysed the public transport network to see if it provided good connections to where people want to go.
 
-#### **Measuring the Level of Service**
+### Measuring the Level of Service
 
 Just because a bus route passes through a place does not necessarily mean it provides a good level of service. The travelling public has many different requirements. While it is next to impossible to meet every single requirement, we devised a method to ensure that a much higher proportion of total need can be met by defining connectivity and by measuring changes in that under different service scenarios.
 
@@ -149,7 +149,7 @@ Do I have to change somewhere else to get there? Can I make a connection without
 
 Is my connection guaranteed?
 
-#### Cost
+### Cost
 
 ![](assets/p013-f04.webp)
 
@@ -161,9 +161,9 @@ We estimated acceptable journey times for trips between different types of settl
 
 Times shown include interchange waiting time based on one interchange per trip or 2 per return journey
 
-## **Insights So Far**
+## Insights So Far
 
-### There are Gaps in the Network1
+### There are Gaps in the Network<sup>1</sup>
 
 The current TFI public transport network provides a good level of spatial coverage outside of the cities. 41% of the population live within 400 metres of a route or service that allows a minimum of at least 3 return trips every weekday allowing people to get somewhere by public transport at different times of the day for a range of reasons, and not just for work and education purposes.
 
@@ -182,7 +182,7 @@ The results for villages are more mixed with 2 in 5 villages not connected to th
 ![](assets/p014-f05.webp)
 ![](assets/p014-f06.webp)
 
-1 Analysis based on the 2019 Public Transport Network
+<sup>1 </sup>Analysis based on the 2019 Public Transport Network
 
 ## **External Factors influence the level of connectivity the Network can** provide
 
@@ -204,7 +204,7 @@ Lack of weekend, evening and mid-day services within the existing network can le
 
 The transport sector is one of the largest contributors to Ireland's carbon emissions. Our reliance on the car to get around is the key reason for this. 7 out of every 10 trips undertaken in Ireland is by car, to make matters worse, half of short trips under 2km in length are made by car. We need to change our habitual travel behaviour, leave the car at home more often and commute by alternative means. Without a change in the right direction we will continue to experience traffic congestion on journeys to, from and within our towns and cities and all the associated damaging impacts on our rapidly changing climate.
 
-#### **Impact of COVID-19**
+### Impact of COVID-19
 
 COVID-19 has impacted all aspects of Irish society. It has presented an unprecedented challenge to public transport. During different phases of the pandemic, capacity of all services were effectively halved for long periods to adhere to guidance on social distancing. Despite this, public transport played an important role to ensure essential workers in particular continued to get to work.
 
@@ -212,11 +212,11 @@ In some areas, the service was re-purposed to transport food and supplies to rem
 
 While we can't predict the future, we know societal changes are underway. There are fundamental changes predicted to the pattern of attendance at work, which in turn may stimulate relocation decisions for some. Demand for transport is linked to economic activity, and as Ireland's economy recovers, we must make sure public transport is front and centre in our investment decisions to ensure that the recovery is sustainable.
 
-## **Engaging with our partners**
+## Engaging with our partners
 
 To supplement our own analysis, a series of workshops were held with Local Authorities and national agencies. The workshops were held online or 'virtually' because of restrictions imposed by the pandemic. The focus of these workshops was to gain a better understanding of the factors influencing demand for travel at a local, regional and national level. These took place during late 2020 and early 2021. In total, 45 sessions were held over the period. Some of the key themes that emerged from this workshops are listed below...
 
-#### The function of a settlement influences the demand to access it
+### The function of a settlement influences the demand to access it
 
 Settlements have different functions and these drive the level of demand for travel to and from them. Some towns are 'destinations' with local, regional and national catchments and are more 'self-sustaining' such as Clifden or Killarney. Others are more dormitory in nature, for example Dunmore East or Dunboyne, with residents reliant on travel to other 'destination' towns to access a greater range of services. Understanding these functions and how they are planned to change in the future is an essential component in public transport network design.
 

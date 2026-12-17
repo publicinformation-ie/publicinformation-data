@@ -6,7 +6,7 @@ guidelines
 
 Permeability schemes of this nature are a relatively new concept in Ireland. This document provides an initial summary of the current best practice approach to identifying, assessing and implementing these types of schemes based primarily upon experience and scheme examples from South Dublin County Council. As this guidance is used by different authorities in Ireland and as further schemes are implemented and evaluated, additional examples of good practice and relevant experiences may be added to these guidelines, which are intended as a 'living document', with regular updates helping to ensure it remains useful and relevant.
 
-#### 11.5 Working groups and frequency
+## 11.5 Working groups and frequency
 
 It is recommended that those involved in the implementation of permeability schemes across Ireland form a working group to discuss the effectiveness and limitations of schemes, to allow dissemination of further examples of best practice and to provide mutual support. It is initially recommended that these groups meet at six monthly intervals to allow time between meetings for recommendations from previous meetings to be implemented.
 
@@ -14,11 +14,11 @@ It is recommended that those involved in the implementation of permeability sche
 
 Audit processes are discussed individually in the following pages, before outlining how these two elements can be combined to form an overall assessment of scheme benefits.
 
-#### A.1 Permeability Assessment Toolkit (PAT)
+### A.1 Permeability Assessment Toolkit (PAT)
 
 Once potential permeability schemes have been identified the Permeability Assessment Toolkit (PAT) designed by AECOM on behalf of South Dublin County Council provides an example of a logical and consistent methodology for assessing the schemes taking account of a number of different characteristics of the scheme, including:
 
-#### Case Study: Dargle Wood, Knocklyon, Rathfarnham
+### Case Study: Dargle Wood, Knocklyon, Rathfarnham
 
 To illustrate the Permeability Assessment Toolkit (PAT), the results from the scheme at Dargle Wood are presented for each step of the analysis to demonstrate the nature of the outputs provided for the scheme.
 
@@ -27,7 +27,7 @@ To illustrate the Permeability Assessment Toolkit (PAT), the results from the sc
 - ` The quality, safety and security of the existing environment and the likely benefits of the scheme; and
 - ` Current levels of walking and cycling in the area.
 
-#### A.2 GIS Analysis
+### A.2 GIS Analysis
 
 To enable assessment of the permeability schemes, a GIS pedestrian network model is built to allow routing analysis to be undertaken. There are a number of packages available, but as part of the development of PAT, AECOM used the ArcGIS software alongside the Network Analyst extension for the South Dublin County Council examples. A digital roads and paths layer, such as the OpenStreet Map data is brought into the software and built into a navigable pedestrian network. The proposed schemes are then manually coded into this network following the alignments indicated in initial designs. The locations of key destinations, such as Schools, Shopping Centres, Parks, Business Parks and Healthcare facilities, which residents might wish to access, are then included.
 
@@ -54,7 +54,7 @@ In addition to 'crow flies' catchment areas tools such as ArcGIS Network Analyst
 
 Figure 7.1 shows an example of this type of catchment mapping for the Dargle Wood Scheme. Here the blue and red ovals show the theoretical 'crow flies' 400m and 800m catchments of the scheme. The blue and red filled shapes show the 400m and 800m catchments for journeys through the road and path network.
 
-#### A.2.1 Catchment Analysis
+### A.2.1 Catchment Analysis
 
 To establish the number of people who could potentially benefit from a scheme, buffers are created around the area of proposed schemes at 400m and 800m intervals to represent a likely 'crow flies' catchment on foot or by bike.
 
@@ -91,7 +91,6 @@ The table below shows these key statistics for the catchment areas identified fo
 | Households with No Car (South Dublin = 14%) |  | 70 | (5%) |
 | Destinations (by community need) |  |  |  |
 | 1 | School |  |  |
-|  |  |  |  |
 
 2 School Complex
 
@@ -99,9 +98,9 @@ The table below shows these key statistics for the catchment areas identified fo
 
 4 Bus stop (West) 5 Bus stop (East)
 
-#### Case Study: Journey time statistics: Dargle Wood, Knocklyon
+### Case Study: Journey time statistics: Dargle Wood, Knocklyon
 
-#### A.2.2 Access to Key Destinations
+### A.2.2 Access to Key Destinations
 
 The demographic information discussed above is useful in helping to understand the character of an area and aids the identification of destinations which may be important to the local population considering the local demographic patterns identified. For example, an area with a high number of primary school aged children may consider access to primary schools important; an area with an ageing population may consider access to community centres or health facilities particularly important. All services should be linked to residential areas as a principle as set out in Section 3.
 
@@ -111,11 +110,11 @@ Following the identification of the key destinations in the catchment area, the 
 
 The difference between these two sets of journey times provides an estimate of the likely 'journey time benefits' of the scheme. In the calculation of the overall benefits of the scheme, the average journey time benefit for all of the destinations is used to provide a 'journey time benefit' score as part of the wider assessment of benefits.
 
-### **Permeability** **Assessment** **Toolkit**
+### Permeability Assessment Toolkit
 
-#### Quantitative Assessment
+### Quantitative Assessment
 
-#### Scheme Details
+### Scheme Details
 
 | Scheme ID and Name: DW |  | Shared route at Dargle Wood, Knocklyon |
 | --- | --- | --- |
@@ -123,7 +122,7 @@ The difference between these two sets of journey times provides an estimate of t
 | Scheme Cost | € - |  |
 | Scheme Length | 349.59m |  |
 
-#### Destinations (by community need)
+### Destinations (by community need)
 
 - 1 School
 - 2 School Complex
@@ -131,7 +130,7 @@ The difference between these two sets of journey times provides an estimate of t
 - 4 Bus stop (West)
 - 5 Bus stop (East)
 
-#### Calculated Walking and Cycling Distances (and times) to Key Destinations
+### Calculated Walking and Cycling Distances (and times) to Key Destinations
 
 |  | Prior Conditions |  |  | Anticipated Impact |  | Time Saving | |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -142,7 +141,7 @@ The difference between these two sets of journey times provides an estimate of t
 | Bus stop (West) | 709.4 | 2.7 | 8.9 | 317.2 | 1.2 | 4.0 | 1.5 | 4.9 |
 | Bus stop (East) | 1,103.2 | 4.1 | 13.8 | 830.8 | 3.1 | 10.4 | 1.0 | 3.4 |
 
-#### A.3 On Site Audit
+### A.3 On Site Audit
 
 Further analysis of the type set out in Section 1.2 of this document could then be carried out in order to assess the impact of the scheme on the number of residential units within walking distance before and after implementation. In the Knocklyon case, before the link was developed, 1,699 units were within a kilometre of the local centre by walking. After the link opened there were 2,089. Taking average household size in this area from the 2011 Census of 2.9, this equates to more than 1,100 extra potential customers for the shops and services at this location now living within walking distance. The link has had a similar impact on the numbers within cycling distance. This is a very important measure in the assessment of a proposed link in terms of local economic well-being.
 
@@ -166,43 +165,19 @@ Figure 7.2: Example of a Site Audit form for Dargle Wood, Knocklyon
 
 |  |  |  |
 | --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 |  |  | What type of |
-|  |  |  |
 |  |  | scheme is it? |
-|  |  |  |
-|  |  |  |
 |  |  | How direct and obstruction |
 |  |  | free are any current routes? |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 |  |  | How secure does |
-|  |  |  |
 |  |  | the area feel? |
-|  |  |  |
-|  |  |  |
 |  |  | Is the current route |
 |  |  | legible to follow? |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 |  |  | How nice is the |
 |  |  | environment? |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 |  |  | How well maintained is the |
 |  |  | route and environment? |
-|  |  |  |
-|  |  |  |
 |  |  | How safe does it feel? |
-|  |  |  |
-|  |  |  |
 |  |  | How well used is it? |
 
 ![](assets/p060-f01.webp)
@@ -242,9 +217,6 @@ For the Dargle Wood scheme the audit results indicate that the scheme does overc
 | Background Noise | 3 | 3 | LOW 3 | MEDIUM 2 | HIGH 1 |  |
 | Perceived air quality | 3 | 3 | GOOD 3 | AVERAGE 2 | BAD 1 |  |
 | Maintenance |  |  |  |  |  |  |
-
-| Permeability Assessment Toolkit |  | Qualitative Assessment | | | | | |
-| --- | --- | --- | --- | --- | --- | --- | --- |
 | Cleanliness | 2 | 3 | GOOD 3 | AVERAGE 2 | BAD 1 |  |
 | Drainage - evidence of ponding? | 2 | 2 | GOOD 2 | BAD 1 |  |  |
 | Evidence of neglect - e.g poor maintenance | 2 | 2 | Y 1 | N 2 |  |  |
@@ -273,10 +245,10 @@ The table overleaf shows the overall assessment of the benefits of the Dargle Wo
 | Assessment Toolkit |  |  |  |  |  |  |  |
 | Scheme Details |  |  |  |  |  |  |  |
 | Scheme ID and Name: | DW Shared route at Dargle Wood, Knocklyon | | | | | | |
-| Scheme | Creation of new east/west pedestrian and cycle link through green space connecting to | | | | | | | |
-| Description existing pedestrian routes. | | | | | | | | |
+| Scheme | Creation of new east/west pedestrian and cycle link through green space connecting to | | | | | | |
+| Description existing pedestrian routes. | | | | | | | |
 | Catchment Size |  | SCORE: 5/10 | | | | | |
-| Population within 800m (through network) |  | 4,508 | | | | | | |
+| Population within 800m (through network) |  | 4,508 | | | | | |
 | Performance against theoretical maximum |  |  | 47% |  |  |  | 2 |
 | Socio - Demographic Profile of population within 800m of the scheme (through network) |  |  |  |  |  |  | SCORE: 8/15 |
 |  |  | Value |  | Percentage |  |  |  |
@@ -304,7 +276,7 @@ The table overleaf shows the overall assessment of the benefits of the Dargle Wo
 | Road safety | 5 | 5 | 0 |  |
 | Overall Qualitative Score | 58% | 88% | 29% | 29% |
 
-#### Contribution to Objectives (aligned to national and local policy objectives) **Text based upon interpretation of wider assessment** Encourage the use of walking and cycling for local trips; encouraging modal shift away from car use. This scheme would benefit a large catchment area of people with a relatively high propensity to walk and cycle. The likely journey time benefits of the scheme are moderately high. Provide safe and secure walking and cycling routes which have a positive impact upon the public realm. The area is already considered fairly safe and secure, with a relatively high quality environment, which will be improved by the scheme Provide routes which more directly serve key local education, employment, health, retail and community destinations. The scheme will provide more direct access to a local shopping centre, schools and bus stops. Provide more direct connections to the wider walking, cycling and public transport networks. The scheme would slightly improve access to bus routes on main distributor roads.
+### Contribution to Objectives (aligned to national and local policy objectives) **Text based upon interpretation of wider assessment** Encourage the use of walking and cycling for local trips; encouraging modal shift away from car use. This scheme would benefit a large catchment area of people with a relatively high propensity to walk and cycle. The likely journey time benefits of the scheme are moderately high. Provide safe and secure walking and cycling routes which have a positive impact upon the public realm. The area is already considered fairly safe and secure, with a relatively high quality environment, which will be improved by the scheme Provide routes which more directly serve key local education, employment, health, retail and community destinations. The scheme will provide more direct access to a local shopping centre, schools and bus stops. Provide more direct connections to the wider walking, cycling and public transport networks. The scheme would slightly improve access to bus routes on main distributor roads.
 
 Appendix: Permeability Assessment Toolkit **64**
 

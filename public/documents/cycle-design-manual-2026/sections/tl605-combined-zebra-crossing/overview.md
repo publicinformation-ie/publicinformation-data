@@ -2,7 +2,7 @@
 
 ![](assets/p281-f01.webp)
 
-## **NOTES:**
+## NOTES:
 
 - 1. Suitable in speed limits up to 50 km/h, depending on traffic volumes (refer to section 4.5.2)
 - 2. Provides shared controlled crossing of carriageway.
@@ -14,9 +14,9 @@
 - 8. Corduroy tactile paving should be provided on footpaths approaching shared space.
 - 9. Bollards may be considered where access control is required.
 
-## **KEY FEATURES**
+## KEY FEATURES
 
-## **KEY DIMENSIONS**
+## KEY DIMENSIONS
 
 - Optional bollard with sign RUS 058 on side f1 **f1**
 - Optional bollard with sign RUS 001 on side f2 **f2**
@@ -25,17 +25,17 @@
 - **f4** Sign Pole with sign RUS 058CR on side f4
 - Shared area
 - Zebra crossing beacon or sign (Refer to Traffic Signs Manual)
-- Red blister tactile **F**
+- Red blister tactile **<sup>F</sup>**
 
-- **a** Minimum 1.5m spacing between bollards. Preferably, edge bollards are just off paved area
-- **b** 5m minimum level approach to road (maximum longitudinal gradient of 2.5%)
+- **<sup>a</sup>** Minimum 1.5m spacing between bollards. Preferably, edge bollards are just off paved area
+- **<sup>b</sup>** 5m minimum level approach to road (maximum longitudinal gradient of 2.5%)
 - **c** 2m typically (refer to width calculator)
 - **d** 1m 2m
-- **e** Distance determined by 5% max. gradient of ramp
+- **<sup>e</sup>** Distance determined by 5% max. gradient of ramp
 - **f** 0.5m
 - **g** 4m minimum
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
 - RRM 001 **A**
 - RRM 022 **B**

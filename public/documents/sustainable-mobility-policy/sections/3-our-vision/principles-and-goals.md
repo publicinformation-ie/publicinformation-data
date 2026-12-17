@@ -8,9 +8,9 @@
 
 Learning from past experience, and as recommended by the OECD, the implementation of each action will be led by a named government department, state agency or other body with supporting stakeholders identified and timelines and outputs assigned against each action. In addition, the Policy is underpinned by a multi-annual investment programme under the NDP 2021-2030 to provide a platform for delivery. The timeline of the Policy is aligned with the timeline of the NDP which sets out the capital ceilings out to 2030 alongside five year rolling departmental capital ceilings and investment priorities.
 
-## **Targets**
+## Targets
 
-Our overarching targets are aligned with the transport target metrics in the Climate Action Plan 2021 of 500,000 additional active travel and public transport journeys per day and a 10% reduction in kilometres driven by fossil fuelled cars by 2030. It is estimated that this will deliver a reduction in greenhouse emissions of 1.4MtCO2eq by 2030. The process for settling carbon budgets and associated sectoral emissions ceilings under the Climate Act, which is currently underway, may impact the targets for the transport chapter in the next revision of the Climate Action Plan 2022. Such changes will need to be taken into account as part of the on-going review of targets and indicators for this Policy.
+Our overarching targets are aligned with the transport target metrics in the Climate Action Plan 2021 of 500,000 additional active travel and public transport journeys per day and a 10% reduction in kilometres driven by fossil fuelled cars by 2030. It is estimated that this will deliver a reduction in greenhouse emissions of 1.4MtCO<sub>2</sub>eq by 2030. The process for settling carbon budgets and associated sectoral emissions ceilings under the Climate Act, which is currently underway, may impact the targets for the transport chapter in the next revision of the Climate Action Plan 2022. Such changes will need to be taken into account as part of the on-going review of targets and indicators for this Policy.
 
 ![](assets/p028-f01.webp)
 

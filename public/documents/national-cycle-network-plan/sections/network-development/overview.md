@@ -2,7 +2,7 @@
 
 ![](assets/p035-f01.webp)
 
-## **4** **Network Development**
+## 4 Network Development
 
 Development of the NCN corridors was based on an iterative process, summarised in Figure 4.1 and outlined in detail in this section.
 
@@ -33,43 +33,43 @@ Table 4.1: Primary NCN Nodes
 
 | Primary NCN Nodes | Basis for inclusion |
 | --- | --- |
-| Armagh | NI connection point close to border (may depend on NI greenway strategy) | |
-| Athlone | >20,000 population | |
-| Balbriggan | >20,000 population | |
+| Armagh | NI connection point close to border (may depend on NI greenway strategy) |
+| Athlone | >20,000 population |
+| Balbriggan | >20,000 population |
 | Ballina | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
-| Bray | >20,000 population | |
+| Bray | >20,000 population |
 | Carlow | >20,000 population |
 | Castlebar | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
 | Cavan | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
-| Celbridge | >20,000 population | |
-| Cork | >20,000 population | |
-| Derry | NI connection point close to border (may depend on NI greenway strategy) | |
-| Drogheda | >20,000 population | |
-| Dublin | >20,000 population | |
-| Dundalk | >20,000 population | |
-| Ennis | >20,000 population | |
-| Enniskillen | NI connection point close to border (may depend on NI greenway strategy) | |
-| Galway | >20,000 population | |
-| Kilkenny | >20,000 population | |
+| Celbridge | >20,000 population |
+| Cork | >20,000 population |
+| Derry | NI connection point close to border (may depend on NI greenway strategy) |
+| Drogheda | >20,000 population |
+| Dublin | >20,000 population |
+| Dundalk | >20,000 population |
+| Ennis | >20,000 population |
+| Enniskillen | NI connection point close to border (may depend on NI greenway strategy) |
+| Galway | >20,000 population |
+| Kilkenny | >20,000 population |
 
 | Primary NCN Nodes | Basis for inclusion |
 | --- | --- |
 | Letterkenny | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
-| Limerick | >20,000 population | |
+| Limerick | >20,000 population |
 | Longford | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
-| Mullingar | >20,000 population | |
-| Naas | >20,000 population | |
-| Navan | >20,000 population | |
-| Newbridge | >20,000 population | |
-| Newry | NI connection point close to border (may depend on NI greenway strategy) | |
-| Omagh | NI connection point close to border (may depend on NI greenway strategy) | |
-| Portlaoise | >20,000 population | |
+| Mullingar | >20,000 population |
+| Naas | >20,000 population |
+| Navan | >20,000 population |
+| Newbridge | >20,000 population |
+| Newry | NI connection point close to border (may depend on NI greenway strategy) |
+| Omagh | NI connection point close to border (may depend on NI greenway strategy) |
+| Portlaoise | >20,000 population |
 | Sligo | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
-| Strabane | NI connection point close to border (may depend on NI greenway strategy) | |
-| Swords | >20,000 population | |
-| Tralee | >20,000 population | |
-| Waterford | >20,000 population | |
-| Wexford | >20,000 population | |
+| Strabane | NI connection point close to border (may depend on NI greenway strategy) |
+| Swords | >20,000 population |
+| Tralee | >20,000 population |
+| Waterford | >20,000 population |
+| Wexford | >20,000 population |
 | Wicklow | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
 
 ![](assets/p037-f01.webp)
@@ -79,50 +79,50 @@ Table 4.1: Primary NCN Nodes
 | Secondary | Basis for inclusion |
 | --- | --- |
 | Nodes |  |
-| MacDonagh Station Kilkenny | Rail transport hub | | |
-| Malahide | >10,000 population | | |
-| Mallow | >10,000 population | | |
-| Maynooth | >10,000 population | | |
-| Middleton | >10,000 population | | |
-| Monaghan | >5000 but less than 10,000 population but largest town in the region | |
-| Mullingar station | Rail transport hub | |
-| Sallins & Naas station | Rail transport hub | |
-| Newbridge station | Rail transport hub | |
-| O Hanrahan Station Wexford | Rail transport hub | |
-| Plunkett Station Waterford | Rail transport hub | |
-| Port of Cork | Facilitates passenger ferries / cruise ships | |
+| MacDonagh Station Kilkenny | Rail transport hub |
+| Malahide | >10,000 population |
+| Mallow | >10,000 population |
+| Maynooth | >10,000 population |
+| Middleton | >10,000 population |
+| Monaghan | >5000 but less than 10,000 population but largest town in the region |
+| Mullingar station | Rail transport hub |
+| Sallins & Naas station | Rail transport hub |
+| Newbridge station | Rail transport hub |
+| O Hanrahan Station Wexford | Rail transport hub |
+| Plunkett Station Waterford | Rail transport hub |
+| Port of Cork | Facilitates passenger ferries / cruise ships |
 | Port of Waterford | Facilitates passenger ferries / cruise ships |
-| Portlaoise Station | Rail transport hub | |
-| Roscommon | >5,000 but less than 10,000 population but largest town in the region | |
-| Rosslare Europort | Facilitates passenger ferries / cruise ships | |
+| Portlaoise Station | Rail transport hub |
+| Roscommon | >5,000 but less than 10,000 population but largest town in the region |
+| Rosslare Europort | Facilitates passenger ferries / cruise ships |
 | Shannon Airport | Transport hub |
 | Skerries | >10,000 population |
-| Thurles | >5,000 but less than 10,000 population but largest town in a sparsely populated region | |
-| Tramore | >10,000 population | | |
+| Thurles | >5,000 but less than 10,000 population but largest town in a sparsely populated region |
+| Tramore | >10,000 population |
 | Tullamore | >10,000 population |
-| Westport Station | Rail transport hub | |
-| Wicklow station | Rail transport hub | |
+| Westport Station | Rail transport hub |
+| Wicklow station | Rail transport hub |
 
 | Secondary Nodes | Basis for inclusion |
 | --- | --- |
 | Arklow | >10,000 population |
-| Ashbourne | >10,000 population | |
-| Athlone station | Rail transport hub | |
-| Balbriggan station | Rail transport hub | |
-| Ballina Station | Rail transport hub | | |
-| Bettystown | >10,000 population | |
-| Carlow station | Rail transport hub | |
-| Carrigaline | >10,000 population | |
-| Castlebar station | Rail transport hub | |
-| Ceannt Station Galway | Rail transport hub | |
-| Clonmel | >10,000 population | |
+| Ashbourne | >10,000 population |
+| Athlone station | Rail transport hub |
+| Balbriggan station | Rail transport hub |
+| Ballina Station | Rail transport hub |
+| Bettystown | >10,000 population |
+| Carlow station | Rail transport hub |
+| Carrigaline | >10,000 population |
+| Castlebar station | Rail transport hub |
+| Ceannt Station Galway | Rail transport hub |
+| Clonmel | >10,000 population |
 | Cobh | >10,000 population |
-| Connolly Station | Rail transport hub | |
+| Connolly Station | Rail transport hub |
 | Cork Airport | Transport hub |
 | Dublin Airport | Transport hub |
-| Dublin Port | Facilitates passenger ferries / cruise ships | |
-| Dun Laoghaire Harbour | Facilitates passenger ferries / cruise ships | | |
-| Ennis station | Rail transport hub | |
+| Dublin Port | Facilitates passenger ferries / cruise ships |
+| Dun Laoghaire Harbour | Facilitates passenger ferries / cruise ships |
+| Ennis station | Rail transport hub |
 | Enniscorthy | >10,000 population |
 | Galway Harbour | Facilitates passenger ferries / cruise ships |
 | Greystones | >10,000 population |
@@ -132,7 +132,7 @@ Table 4.1: Primary NCN Nodes
 | Leixlip | >10,000 population |
 | Longford Station | Rail transport hub |
 | MacBride Station Drogheda | Rail transport hub |
-| MacDiarmada Station Sligo | Rail transport hub | |
+| MacDiarmada Station Sligo | Rail transport hub |
 
 ![](assets/p038-f01.webp)
 

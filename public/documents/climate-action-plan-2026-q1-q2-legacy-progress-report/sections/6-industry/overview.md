@@ -5,7 +5,7 @@ In 2025, industrial emissions accounted for 11% of Ireland's total emissions. Ma
 ![Figure 9: Industry sector emissions share in 2025](assets/p018-f01.webp)
 ![Figure 10: Gap to Target - Industry](assets/p018-f02.webp)
 
-Similar to electricity, industry emissions are principally governed under the Emissions Trading System (ETS) at EU level. Launched in 2005, the ETS represents the world's first carbon market and remains one of the largest operating globally. The cap-andtrade design ensures that polluting industries internalise the cost of carbon by requiring them pay for each ton that they emit under a progressively decreasing 'cap' or limit set on the total amount of GHG that can be emitted by those covered in the system.
+Similar to electricity, industry emissions are principally governed under the Emissions Trading System (ETS) at EU level. Launched in 2005, the ETS represents the world's first carbon market and remains one of the largest operating globally. The cap-and-trade design ensures that polluting industries internalise the cost of carbon by requiring them pay for each ton that they emit under a progressively decreasing 'cap' or limit set on the total amount of GHG that can be emitted by those covered in the system.
 
 In 2025, Irish manufacturing industry emissions under the ETS decreased by 2.5% driven by the increased use of lower carbon fuels and a decrease in clinker production in cement.
 
@@ -13,7 +13,7 @@ There is 1 Legacy Industry Action, which continues to be delayed. This action co
 
 ![](assets/p018-f03.webp)
 
-## **Greening Industry**
+## Greening Industry
 
 ![](assets/p019-f01.webp)
 ![](assets/p019-f02.webp)

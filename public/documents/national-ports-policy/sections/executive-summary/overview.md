@@ -10,7 +10,7 @@
 
 The port governance model in Ireland is broadly in line with that elsewhere in Europe. This model is one of publicly controlled port authorities with high levels of private-sector involvement in the provision of infrastructure and services.
 
-The core objective of National Ports Policy is to facilitate a competitive and effective market for maritime transport services. The long-term international trend in ports and shipping is toward increased consolidation of resources in order to achieve optimum efficiencies of scale. This has knockon effects in terms of vessel size, the depths of water required at ports and the type and scale of port hinterland transport connections.
+The core objective of National Ports Policy is to facilitate a competitive and effective market for maritime transport services. The long-term international trend in ports and shipping is toward increased consolidation of resources in order to achieve optimum efficiencies of scale. This has knock-on effects in terms of vessel size, the depths of water required at ports and the type and scale of port hinterland transport connections.
 
 Two ports fulfil these criteria: the Port of Waterford Company and Rosslare Europort.
 
@@ -45,11 +45,11 @@ The Department intends to monitor the on-going development of port performance i
 
 The provision of adequate and efficient capacity into the future remains a crucial strategic objective; however, ports policy is not prescriptive as regards the location of future port capacity.
 
-It is clear that there is no short-term pressure on national port capacity; however, the planning and development of large-scale infrastructure such as commercial port development demands a longterm vision.
+It is clear that there is no short-term pressure on national port capacity; however, the planning and development of large-scale infrastructure such as commercial port development demands a long-term vision.
 
-It is important that the boards of the State commercial port companies be comprised of individuals with the appropriate mix of commercial, legal and accountancy skills required of any commercial company. In line with the recommendations of the *Code of Practice for*  *the Governance of State Bodies*, the boards of the State commercial port companies should identify any gaps in competencies at board level and advise the Minister in due time ahead of any vacancies arising.
+It is important that the boards of the State commercial port companies be comprised of individuals with the appropriate mix of commercial, legal and accountancy skills required of any commercial company. In line with the recommendations of the *Code of Practice for the Governance of State Bodies*, the boards of the State commercial port companies should identify any gaps in competencies at board level and advise the Minister in due time ahead of any vacancies arising.
 
-The planning, financing and development of largescale infrastructure projects, such as major port capacity proposals, require significant organisational, operational and financial resources. It is important that, in the State commercial ports sector, bodies bringing forward significant port capacity developments have the resources required to ensure that the State's and the public's interest is protected and enhanced.
+The planning, financing and development of large-scale infrastructure projects, such as major port capacity proposals, require significant organisational, operational and financial resources. It is important that, in the State commercial ports sector, bodies bringing forward significant port capacity developments have the resources required to ensure that the State's and the public's interest is protected and enhanced.
 
 All Ports of National Significance are expected to establish a clear financial dividend policy in line with broader Government policy. Where the Minister is not satisfied with the dividend policy adopted by a port company, consideration may be given to a Ministerial direction pursuant to section 41(4)(b) of the Harbours Act 1996.
 
@@ -61,7 +61,7 @@ The policy outlined in the 2005 *Ports Policy Statement* that the ports sector s
 
 Shareholder support for major port capacity developments designed to address national capacity requirements will only be considered within this framework.
 
-Ports are frequently located in estuaries or coastal zones which are recognised as being *"among the*  *most dynamic and complex ecosystems in the world"* (Commission of the European Communities, 2011a). Development within such complex and sensitive areas is subject to stringent oversight at both a national and European level.
+Ports are frequently located in estuaries or coastal zones which are recognised as being *"among the most dynamic and complex ecosystems in the world"* (Commission of the European Communities, 2011a). Development within such complex and sensitive areas is subject to stringent oversight at both a national and European level.
 
 A number of our Ports of National Significance have completed or commenced port masterplanning exercises. These companies should engage with the relevant planning authorities to ensure that port masterplans and relevant planning and development strategies are complementary and consistent.
 

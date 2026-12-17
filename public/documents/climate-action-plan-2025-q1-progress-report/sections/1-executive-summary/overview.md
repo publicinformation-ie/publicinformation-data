@@ -12,7 +12,7 @@ To provide more detail on these risks and delivery profiles, this report is orga
 
 Information on each reportable action from the CAP25 Annex of Actions is contained at Appendix 1.
 
-**Table 1** **Delivery by Department on new Q1 2025** **actions**
+**Table 1 Delivery by Department on new Q1 2025 actions**
 
 | Department | Completed Q1 actions | Total new actions due |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ Information on each reportable action from the CAP25 Annex of Actions is contain
 | D/Transport | 1 | 1 |
 | TOTAL | 4 | 6 |
 
-**Table 2** **Delivery by Department on legacy actions due for reporting in Q1** **2025**
+**Table 2 Delivery by Department on legacy actions due for reporting in Q1 2025**
 
 | Department | Legacy actions completed | Total legacy actions due |
 | --- | --- | --- |

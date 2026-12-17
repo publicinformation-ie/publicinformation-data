@@ -2,7 +2,7 @@
 
 ![](assets/p001-f01.webp)
 
-## **Climate Action Plan**
+## Climate Action Plan
 
 ## Progress Report
 
@@ -10,7 +10,7 @@ Q3 & Q4 2024
 
 ![](assets/p001-f02.webp)
 
-## **Table of Contents**
+## Table of Contents
 
 | 1 | Intro | duction | 3 |
 | --- | --- | --- | --- |
@@ -21,8 +21,8 @@ Q3 & Q4 2024
 | 2 | Agric | culture | 13 |
 | 3 | Trans | sport | 16 |
 | 4 | Elect | ricity | 19 |
-| 5 | Buildings | | | |
+| 5 | Buildings | | |
 | 6 | Indus | stry | 25 |
-| 7 | Land Use, Land Use Change and Forestry | | | |
-| 8 | Cross | Cross-cutting actions | | | |
+| 7 | Land Use, Land Use Change and Forestry | | |
+| 8 | Cross | Cross-cutting actions | |
 | 9 | Conc | dusion | 35 |

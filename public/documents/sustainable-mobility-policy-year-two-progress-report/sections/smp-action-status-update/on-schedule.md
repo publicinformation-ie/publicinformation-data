@@ -4,7 +4,7 @@ As outlined in Figure 1, 26% of actions remain on schedule. These include a vari
 
 With regard to Metrolink, the Railway Order was submitted on schedule to An Bord Pleanála in September 2022, and an oral hearing on the project was concluded on 28 March 2024. Work is progressing on the development of the required procurement strategy, design and tender documents and in June 2024 TII announced the selection of a Project Director to lead the project in the coming years. Notwithstanding these positive developments, the project is currently rated as 'at risk of delay' in recognition of the time
 
-5. https://www.nationaltransport.ie/publications/national-household-travel-survey-2022/
+<sup>5.</sup> https://www.nationaltransport.ie/publications/national-household-travel-survey-2022/
 
 Amendments arising from related consultation processes delayed the publishing of the Cycle Network plans (Action 28). However, following a statutory consultation in respect of a Strategic Environmental Assessment, it is now expected to publish relevant Cycle Network plans in Q3 2024. There have also been some delays with the development of a demand management scheme for the Greater Dublin Area (Action 40) which is linked to progress on the wider national 'Moving Together' strategy. The GDA strategy is expected to be published for public consultation following the finalisation of the national strategy.
 
@@ -12,7 +12,7 @@ elapsed since lodgement of the Railway Order and the time taken in relation to s
 
 Overall, the SMP Leadership Group and its Delivery Team will continue to monitor actions which are 'At Risk' to ensure they are brought on schedule as soon as possible, and to prioritise those actions which will have a direct and tangible impact in shifting journeys from private cars to more sustainable modes of transport.
 
-## **Delayed**
+## Delayed
 
 Out of the 13 total actions that were delayed from the first year, nine were completed (Actions 7, 29, 58, 64, 68, 73, 79, 82, 89 and 91) and one has been moved to ongoing (Action 46). Although 16 further actions are delayed in addition to the three carried over from the first year, most of these are expected to be completed shortly – during Q3 and Q4 of 2024.
 
@@ -27,7 +27,7 @@ which had consequent impacts on the original timeline for Action 87 under the SM
 
 The DART+ Coastal South was delayed due to a change of scope and is now being progressed through a phased approach (Action 12). However, the DART+ West and DART+ South West Railway Order applications have already been submitted, and the DART+ Coastal North Railway Order was also recently submitted in July 2024. Permission was granted by An Bord Pleanála to the DART+ West line in July 2024.
 
-## **Ongoing**
+## Ongoing
 
 Several SMP actions relate to areas of work which take place annually or on an ongoing basis, which are monitored via quarterly updates. These include the provision of training and annual work programmes to improve road infrastructure.
 

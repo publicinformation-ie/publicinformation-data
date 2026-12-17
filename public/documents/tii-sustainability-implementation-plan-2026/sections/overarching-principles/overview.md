@@ -14,7 +14,7 @@ Figure 6: TII’s Overarching Principles
 
 TII’s Overarching Principles
 
-### **Sustainability Ambitions**
+### Sustainability Ambitions
 
 This section outlines TII Sustainability Ambitions to 2030, 2040 and 2050, together with a sample of workstreams that will support their achievement. These sustainability ambitions are aligned to the TII Statement of Strategy 2026-2030, work towards the achievement of the National Climate Objective and provide a direction of travel for sustainability implementation at TII. Achievement of these ambitions will be supported by this implementation plan and through the delivery of a wide range of projects and initiatives (e.g. climate adaptation, biodiversity, circular economy, and social impact) that cut across a number of these workstreams
 
@@ -76,7 +76,7 @@ Advancing safe, efficient and sustainable transport infrastructure and services 
 
 Figure 7: Sustainability Ambitions
 
-## **Working Together**
+## Working Together
 
 We recognise that to achieve the ambition of the SIP, and to deliver holistically upon the SIP, we must collectively work with stakeholders across different organisations within the transport ecosystem. Figure 8 below illustrates some of the key transport entities, highlighting the importance of integrating coordination across entities for a safe, efficient and equitable transport network.
 
@@ -85,9 +85,9 @@ The successful delivery of our ambition is underpinned by our two overarching pr
 ![Figure 8: TII Stakeholders](assets/p015-f01.webp)
 ![](assets/p015-f02.webp)
 
-## **Roles and Responsibilities**
+## Roles and Responsibilities
 
-#### **Sustainability: A responsibility for us ALL**
+#### Sustainability: A responsibility for us ALL
 
 To deliver on the outcomes outlined in our SIP we must all work together. We have a wealth of expertise across all divisions within TII, and we are supported by expertise provided by our industry partners. Some of us may contribute directly to achieving Sustainability Outcomes, while others may contribute indirectly through supporting the work of colleagues or influencing the work of other parties outside of TII. We need to ensure that our staff is trained, empowered and skilled in integrating sustainability into all TII's activities. This section sets out roles and responsibilities which are not prescriptive or exhaustive but intended as a guide to identify how everyone in TII can support the delivery of Sustainability Outcomes.
 
@@ -104,21 +104,21 @@ To deliver on the outcomes outlined in our SIP we must all work together. We hav
 
 ![](assets/p017-f01.webp)
 
-## **Embedding Sustainability**
+## Embedding Sustainability
 
 ![](assets/p017-f02.webp)
 
-#### **Building Relationships and Collaborating:**
+#### Building Relationships and Collaborating:
 
 Seek opportunities to collaborate with colleagues from different teams, divisions, and external partners. Working together is crucial to achieving a sustainable future.
 
 ![](assets/p017-f03.webp)
 
-#### **Communicating the Benefits:**
+#### Communicating the Benefits:
 
 Articulate the positive impacts of your sustainability efforts to others. Inspire and influence others to make positive contributions as well.
 
-#### **Pausing to Consider Sustainable Action:**
+#### Pausing to Consider Sustainable Action:
 
 ![](assets/p017-f04.webp)
 
@@ -126,17 +126,17 @@ Take a moment to consider the sustainability implications of your actions. This 
 
 ![](assets/p017-f05.webp)
 
-#### **Sharing Innovative Ideas:**
+#### Sharing Innovative Ideas:
 
 Contribute your innovative ideas for sustainability. Engage in conversations with colleagues to spark fresh ideas.
 
 ![](assets/p017-f06.webp)
 
-#### **Respectful Challenge and Support:**
+#### Respectful Challenge and Support:
 
 Embrace new ideas and diverse perspectives, even if they challenge your current practices. Support colleagues being challenged by changing practices.
 
-#### **Staying Informed:**
+#### Staying Informed:
 
 ![](assets/p017-f07.webp)
 
@@ -144,11 +144,11 @@ Engage with communications including updates on new processes, policies, and sta
 
 ![](assets/p017-f08.webp)
 
-#### **Taking Action to Embed Sustainability in Processes, Programmes & Projects:**
+#### Taking Action to Embed Sustainability in Processes, Programmes & Projects:
 
 Embed sustainability across all initiatives by integrating consistent standards, tools and governance at each stage of delivery, from planning through to operation.
 
-## **Sustainability Outcomes**
+## Sustainability Outcomes
 
 The Sustainability Principles act as a guide to steer TII activities. Sustainability Outcomes have been developed in accordance with Figure 9 to ensure we deliver on our commitments, representing the tangible results TII aims to achieve through our activities in response to national policy actions and our own sustainability priorities. The Sustainability Outcomes translate high‑level government objectives into measurable, deliverable activities which are embedded across TII programmes and projects. National Targets and Actions are mapped to SIP principles and consolidated into TII specific targets, and delivery is supported by clear metrics and KPIs, enabling TII to track progress and embed sustainable delivery across its activities, determining a Sustainability Outcome. Progress against the Sustainability Outcomes is being monitored on a quarterly basis, with further detail on current activities set out in the Appendix B.
 

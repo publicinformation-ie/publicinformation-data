@@ -2,11 +2,11 @@
 
 Signal-controlled junction design is a complex task, often influenced by many site specific factors particularly in a retrofit scenario e.g. existing geometry and land constraints.
 
-## **Safety**
+## Safety
 
 Junctions represent a particular risk for cyclists as almost half of serious collisions involving cyclists occur at junctions. Designers should adopt a safe system approach so that the potential for conflict is minimised and that if collisions do occur, that outcomes are as benign as possible. Key aspects in this regard will include:
 
-## **Coherence**
+## Coherence
 
 Cycle facilities on the approaches to and through signal controlled junctions should be continuous, legible and easy to understand. Coloured surfacing and road markings as recommended in this manual should be used to assist cycle traffic to navigate through junctions.
 
@@ -21,7 +21,7 @@ Where a number of signal controlled junctions are present on a cycle route, simi
 
 The full junction arrangements presented in the manual should typically be achievable in new 'greenfield' developments however in retrofit situations, designers will typically need to tailor the junction layouts appropriately to cater for site specific
 
-## **Comfort**
+## Comfort
 
 Cycle facilities through junctions should be comfortable to use. They should
 

@@ -1,6 +1,6 @@
 # Environmental Assessment
 
-## **18. Environmental Assessment**
+## 18. Environmental Assessment
 
 ### 18.3 Lower-level Decision Making
 
@@ -67,7 +67,7 @@ All projects and plans arising from this Strategy will be screened for the need 
 
 In implementing the Strategy, the Authority will support relevant provisions contained in the National Energy and Climate Plan, the Climate Adaptation Strategies of planning authorities within the Greater Dublin Area, the Climate Action Plan, National Climate Change Adaptation Framework (2018), the National Mitigation Plan (2017), the Department of Transport's Sectoral Adaptation Plan for Transport Infrastructure, which builds on the 2017 "Adaptation Planning – Developing Resilience to Climate Change in the Irish Transport Sector", and the sectoral adaptation plans of local authorities.
 
-### **18.5.1 Protection of Natura 2000 Sites**
+#### 18.5.1 Protection of Natura 2000 Sites
 
 No projects giving rise to adverse effects on the integrity of European sites (cumulatively, directly or indirectly) arising from their size or scale, land take, proximity, resource requirements, emissions (disposal to land, water or air), transportation requirements, duration of construction, operation, decommissioning or from any other effects shall be permitted on the basis of this Strategy (either individually or in combination with other plans or projects)1, 2.
 

@@ -6,9 +6,9 @@ Temperatures in Ireland have increased by about 0.9°C during the period 1900 to
 
 Climate change is expected to have diverse and wide-ranging impacts on Ireland's environment, society, and economic development, including on managed and natural ecosystems, water resources, agriculture and food security, the built environment, human health, and coastal zones. The most immediate risks to Ireland from climate change are predominantly those associated with changes in extremes, such as floods, droughts, and storms.
 
-Ireland's primary adaptation policy response to these challenges is set out in our first statutory five-year NAF148, which was published in January 2018. As noted, the NAF identifies 12 key sectors requiring Sectoral Adaptation Plans. These plans were approved by Government and published in October 2019. The Sectoral Adaptation Plans are grouped under four themes as set out in Table 23.1.
+Ireland's primary adaptation policy response to these challenges is set out in our first statutory five-year NAF<sup>148</sup>, which was published in January 2018. As noted, the NAF identifies 12 key sectors requiring Sectoral Adaptation Plans. These plans were approved by Government and published in October 2019. The Sectoral Adaptation Plans are grouped under four themes as set out in Table 23.1.
 
-Table 23.1 – Adaptation Sectors at National Level and Lead Department149
+Table 23.1 – Adaptation Sectors at National Level and Lead Department<sup>149</sup>
 
 | Theme | Sector Level | Lead Department for Sectoral Adaptation Plans |
 | --- | --- | --- |
@@ -16,9 +16,9 @@ Table 23.1 – Adaptation Sectors at National Level and Lead Department149
 | Agriculture | Department of |
 | Forestry | Agriculture, Food and the Marine |
 
-148 gov.ie - National Adaptation Framework (NAF) (www.gov.ie)
+<sup>148</sup> gov.ie - National Adaptation Framework (NAF) (www.gov.ie)
 
-149 As included in the 2018 National Adaptation Framework
+<sup>149 </sup>As included in the 2018 National Adaptation Framework
 
 | Theme | Sector Level | Lead Department for Sectoral Adaptation Plans |
 | --- | --- | --- |
@@ -32,9 +32,9 @@ Table 23.1 – Adaptation Sectors at National Level and Lead Department149
 | Water Services Infrastructure |  |
 | Public Health | Health | Department of Health |
 
-The completed sectoral plans150 describe and assess the extent of the risks presented by climate change to a sector, and present contingency plans to address these risks and ensure climate resilience. They include actions to mainstream adaptation into policy and administration at sectoral level to improve the resilience of existing and planned critical infrastructure, systems and procedures, to the effects and variability of climate change, as well as to improve cooperation and coherence within and across sectors.
+The completed sectoral plans<sup>150</sup> describe and assess the extent of the risks presented by climate change to a sector, and present contingency plans to address these risks and ensure climate resilience. They include actions to mainstream adaptation into policy and administration at sectoral level to improve the resilience of existing and planned critical infrastructure, systems and procedures, to the effects and variability of climate change, as well as to improve cooperation and coherence within and across sectors.
 
-150 gov.ie - Sectoral Adaptation Planning (www.gov.ie)
+<sup>150 </sup>gov.ie - Sectoral Adaptation Planning (www.gov.ie)
 
 ### Box 23.1 – Summary of Potential Impacts of Climate Change on Ireland
 
@@ -54,9 +54,9 @@ Following the 2022 statutory review of the 2018 NAF, a new NAF to update Ireland
 
 Following a statutory consultation period, the new NAF will be submitted for approval by Government early in 2024. Adaptation measures to be included in the new NAF are currently being examined.
 
-The new NAF and the revision of guidelines for sectors will underpin the development of a new cycle of Sectoral Adaptation Plans. The development of new and/or revised sectoral plans covering the priority sectors identified in the NAF will commence in 2024. The new iteration of Sectoral Adaptation Plans developed by sectors will take into account research, reports and climate data available since 2019, and will incorporate the findings, where appropriate, of publications including Uisce Éireann's *National Water Resources Adaptation*  *Framework*, flood risk management plans, river basin management plans, and water resource management plans; and the *Climate Adaptation Strategy for Regional and Local*  *Roads*.
+The new NAF and the revision of guidelines for sectors will underpin the development of a new cycle of Sectoral Adaptation Plans. The development of new and/or revised sectoral plans covering the priority sectors identified in the NAF will commence in 2024. The new iteration of Sectoral Adaptation Plans developed by sectors will take into account research, reports and climate data available since 2019, and will incorporate the findings, where appropriate, of publications including Uisce Éireann's *National Water Resources Adaptation Framework*, flood risk management plans, river basin management plans, and water resource management plans; and the *Climate Adaptation Strategy for Regional and Local Roads*.
 
-### 23.3.1 Whole of Government Response
+## 23.3.1 Whole of Government Response
 
 The NAF recognises the importance of a whole of Government response to climate adaptation. While "climate proofing" Ireland is a collective responsibility for both Government and civil society, Government will:
 

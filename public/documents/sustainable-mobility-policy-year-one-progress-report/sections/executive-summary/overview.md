@@ -10,7 +10,7 @@ The following highlights some of the key progress achieved during the first year
 
 - Ӄ Established a new division the Sustainable Mobility Management and Implementation Division (SMMID) - within the Department of Transport (DoT) to focus resources on demand management, shared mobility, and delivery of actions under the SMP, including the establishment of a Portfolio Management Office (PMO).
 - Ӄ Established a taskforce, referred to as the SMP Leadership Group (LG), to oversee and drive the implementation of Policy.
-- Ӄ Established a Delivery Team (DT) to support the LG and to develop and oversee the delivery of a Pathfinder Programme.2
+- Ӄ Established a Delivery Team (DT) to support the LG and to develop and oversee the delivery of a Pathfinder Programme.<sup>2</sup>
 - Ӄ Launched a new Pathfinder Programme consisting of 35 sustainable mobility projects, which are aligned to the SMP. Pathfinder branding also developed and deployed.
 - Ӄ Planned and delivered workshops to assist with the mitigation of identified risks in the implementation of the SMP.
 

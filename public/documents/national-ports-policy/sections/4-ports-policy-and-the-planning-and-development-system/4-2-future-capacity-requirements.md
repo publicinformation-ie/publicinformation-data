@@ -2,7 +2,7 @@
 
 National Ports Policy is not prescriptive as regards the specific location of future port capacity. Locational indications regarding the specific location of future port capacity developments are incorporated within the existing planning and development hierarchy. The role of National Ports Policy is to establish a framework for setting out the likely requirements in the future, to highlight the strategic importance of providing for the continued development of the commercial port network, and to set out the bodies tasked with developing this additional capacity.
 
-The provision of adequate and efficient capacity into the future is a crucial Government strategic objective. The policy review consultation document listed a number of emerging trends in global maritime transportation, which provide important indicators as to what may be required to ensure *"adequate and*  *efficient capacity"* (Department of Transport, 2010) at Irish ports into the future.
+The provision of adequate and efficient capacity into the future is a crucial Government strategic objective. The policy review consultation document listed a number of emerging trends in global maritime transportation, which provide important indicators as to what may be required to ensure *"adequate and efficient capacity"* (Department of Transport, 2010) at Irish ports into the future.
 
 ![Figure 4.1: Average gross tonnage of vessels calling at Irish ports](assets/p041-f01.webp)
 
@@ -18,17 +18,17 @@ As can be seen in Table 4.1, the Department has previously commissioned several 
 
 Shareholder support for major port capacity developments designed to address national capacity requirements will only be considered within the framework established above.
 
-The most recent report was the *Dublin Port National*  *Development Plan Study*, conducted in 2009. It referred to the need for significant additional unitised port capacity within the Greater Dublin Area emerging in the 2020–2030 period. This was incorporated into the most recent Regional Planning Guidelines for the area.
+The most recent report was the *Dublin Port National Development Plan Study*, conducted in 2009. It referred to the need for significant additional unitised port capacity within the Greater Dublin Area emerging in the 2020–2030 period. This was incorporated into the most recent Regional Planning Guidelines for the area.
 
 In light of the importance of the planning for future capacity, the Department of Transport, Tourism and Sport intends to instigate a more formalised approach toward capacity forecasting through commissioning independent analyses at regular intervals from 2018 onwards.
 
-Since publication of that report, the unitised market sectors have experienced fluctuating and differing fortunes; LoLo traffic in the State fell by 8% in the period 2009–2011 while RoRo traffic increased by 8% in the same period. However, recent analysis by both Dublin and Cork port companies indicates that the conclusions of the *Dublin Port National Development*  *Plan Study* remain largely valid and the State will require additional significant unitised capacity in the post-2030 period.
+Since publication of that report, the unitised market sectors have experienced fluctuating and differing fortunes; LoLo traffic in the State fell by 8% in the period 2009–2011 while RoRo traffic increased by 8% in the same period. However, recent analysis by both Dublin and Cork port companies indicates that the conclusions of the *Dublin Port National Development Plan Study* remain largely valid and the State will require additional significant unitised capacity in the post-2030 period.
 
 As part of broader Departmental work on freight policy, the Department will establish a format for regular, on-going origin and destination surveys in order to independently establish freight flows to/ from the ports. The Irish Maritime Development Office (IMDO) has conducted research on this matter and is expected to report shortly to the Department.
 
 In addition to the above, there are other emerging capacity requirements and opportunities in other areas, including cruise tourism and the offshore energy market.
 
-The planning, financing and development of largescale infrastructure projects, such as major port capacity proposals, requires significant organisational, operational and financial resources. It is important that, in the State commercial ports sector, bodies bringing forward significant port capacity developments have the resources required to ensure that the State's and the public's interest is protected and enhanced.
+The planning, financing and development of large-scale infrastructure projects, such as major port capacity proposals, requires significant organisational, operational and financial resources. It is important that, in the State commercial ports sector, bodies bringing forward significant port capacity developments have the resources required to ensure that the State's and the public's interest is protected and enhanced.
 
 Table 4.1: Capacity reports
 

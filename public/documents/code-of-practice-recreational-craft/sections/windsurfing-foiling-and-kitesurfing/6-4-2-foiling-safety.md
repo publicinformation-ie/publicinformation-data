@@ -8,7 +8,7 @@ As with all water-based activities, it is important to get the right training. I
 
 If you get caught in a rip do not try to paddle against it, paddle across it. If you find yourself in difficulty, stay calm, do not discard your board, wave one arm in the air and shout to attract attention. Do not panic.
 
-## **Before you go on the water:**
+## Before you go on the water:
 
 - It is recommended to take a training course from a qualified instructor.
 - Check all foot straps and that the hydrofoil is in good condition.
@@ -31,7 +31,7 @@ Be aware of other water users and always show respect to other craft.
 - Boots/water shoes: Water boots are recommended to keep your feet safe from the hydrofoil wings or anything sharp on the seafloor.
 - Dress appropriately, wear a wetsuit. Immersion in cold water can result in a life-threatening drop in body temperature. Hypothermia can also be caused by wind chill, rain and perspiration. Wearing your PFD/lifejacket affords additional protection against the cold.
 
-## **On the water:**
+## On the water:
 
 - Stay clear of commercial traffic and shipping channels.
 - Ensure you are off the water well before sunset.

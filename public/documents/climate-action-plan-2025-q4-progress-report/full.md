@@ -11,7 +11,7 @@ Source: https://assets.gov.ie/static/documents/997e4afc/Climate\_Action\_Plan\_2
 ![](assets/p001-f01.webp)
 ![](assets/p001-f02.webp)
 
-#### **Climate Action Plan**
+#### Climate Action Plan
 
 2025
 
@@ -19,7 +19,7 @@ Source: https://assets.gov.ie/static/documents/997e4afc/Climate\_Action\_Plan\_2
 
 ![](assets/p001-f03.webp)
 
-#### **Table of Contents**
+#### Table of Contents
 
 | 1 | Executive Summary | 3 |
 | --- | --- | --- |
@@ -104,9 +104,9 @@ Agriculture was responsible for 36.2% of national emissions in 2024, making it t
 
 At the end of Q4, one CAP25 Agriculture Action remains outstanding in relation to the challenge of securing access to, and cost of, feed in the organic livestock sector' (see case study).
 
-One Agricultural Action from CAP24 has yet to be completed: *Development of ecosystem*  *services through the creation of a carbon*  *farming framework*. While delayed, significant work has been done in this area, and its publication is expected in Q2 2026.
+One Agricultural Action from CAP24 has yet to be completed: *Development of ecosystem services through the creation of a carbon farming framework*. While delayed, significant work has been done in this area, and its publication is expected in Q2 2026.
 
-CAP25 Q2 Action AG/25/4, *Publish Action*  *Plan on Reducing Age of Slaughter*, has been completed. Minister Heydon launched the 'Improved Liveweight Performance Action Plan,' to enhance economic and environmental sustainability across Ireland's beef sector.
+CAP25 Q2 Action AG/25/4, *Publish Action Plan on Reducing Age of Slaughter*, has been completed. Minister Heydon launched the 'Improved Liveweight Performance Action Plan,' to enhance economic and environmental sustainability across Ireland's beef sector.
 
 As in Q3, the total tillage crop area remains at 335,266 hectares, 24,734 hectares short of the 2025 target of 360,000 hectares. Organic farming also remained at 248,000 hectares, with a 2025 target of 250,000.
 
@@ -116,7 +116,7 @@ As in Q3, the total tillage crop area remains at 335,266 hectares, 24,734 hectar
 
 Q1
 
-##### **Legacy Actions**
+##### Legacy Actions
 
 Launch a 60% grant-aided Nutrient Storage
 Scheme to support reduced reliance on chemical fertiliser
@@ -173,9 +173,9 @@ The Transport sector was responsible for 20.9% of total greenhouse gas emissions
 
 10 new Transport Actions were due for completion in Q4 2025. Of these, 4 were completed on time, including a targeted follow-up advertising campaign encouraging a switch to sustainable transport modes, as well commencing the construction of the Liffey Valley core Bus Corridor scheme in December 2025 with an expected completion date of 2028.
 
-None of the 7 outstanding Transport Actions from CAP23 and CAP24 were completed in Q4. Key legacy Actions that will require prompt delivery include *Publication of a National Demand*  *Management Strategy* and *Complete first*  *public consultation on a draft national ports*  *policy.*
+None of the 7 outstanding Transport Actions from CAP23 and CAP24 were completed in Q4. Key legacy Actions that will require prompt delivery include *Publication of a National Demand Management Strategy* and *Complete first public consultation on a draft national ports policy.*
 
-Of the 5 delayed CAP25 Q3 Transport Actions, only one was completed this quarter – commencement of work to develop a new *Sustainable Mobility Policy*  *Action Plan for 2026 to 2030.*
+Of the 5 delayed CAP25 Q3 Transport Actions, only one was completed this quarter – commencement of work to develop a new *Sustainable Mobility Policy Action Plan for 2026 to 2030.*
 
 By the end of Q4, the total number of EVs registered was 204,874, now far surpassing the 2025 target of 175,000 passenger EVs.
 
@@ -186,7 +186,7 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-#### **Legacy Actions**
+#### Legacy Actions
 
 - Publish National Demand Management Strategy
 - Publish Policy Statement on Mobility
@@ -257,7 +257,7 @@ As of end-December 2025, Ireland fell short of its 2025 target, achieving 5.028G
 
 ![](assets/p012-f01.webp)
 
-##### **Legacy Actions**
+##### Legacy Actions
 
 Publish Long Duration Energy Storage (LDES) Procurement recommendations paper
 
@@ -311,15 +311,15 @@ By the end of Q4, 87,756 retrofits to B2 were completed, achieving 73% of the 20
 
 None of the 3 delayed CAP25 Q3 Buildings Sector Actions were completed in Q4.
 
-Similarly, none of the 10 outstanding Buildings Sector Actions from CAP23 and CAP24 were completed in Q4. Key legacy Actions that require prompt delivery include *Develop and publish a roadmap, to phase out*  *fossil fuel heating systems in all buildings*, and *Publish a National Heat Policy Statement.*
+Similarly, none of the 10 outstanding Buildings Sector Actions from CAP23 and CAP24 were completed in Q4. Key legacy Actions that require prompt delivery include *Develop and publish a roadmap, to phase out fossil fuel heating systems in all buildings*, and *Publish a National Heat Policy Statement.*
 
-#### **Building Better**
+#### Building Better
 
 ![](assets/p015-f01.webp)
 
 Q1
 
-##### **Legacy Actions**
+##### Legacy Actions
 
 - Publish a roadmap to phase out fossil fuel heating systems in all buildings
 - Publish a National Heat Policy Statement
@@ -346,7 +346,7 @@ Develop first draft of National Building Renovation Plan in line with Energy Per
 ![](assets/p015-f02.webp)
 ![](assets/p015-f03.webp)
 
-##### **Delayed CAP25 Action BE/25/5**
+##### Delayed CAP25 Action BE/25/5
 
 Develop first draft of National Building Renovation Plan in line with Energy Performance of Buildings Directive
 
@@ -370,9 +370,9 @@ can be impacted by economic cycles.
 
 ![Figure 9: Industry sector emissions share in 2024](assets/p017-f02.webp)
 
-CAP23 Industry Action EN/23/6, *Conduct*  *feasibility assessment on carbon capture*  *storage*, was original due in Q4 2023 and has now also been completed. The final report is being considered by DCEE and DETE with a view to considering next steps.
+CAP23 Industry Action EN/23/6, *Conduct feasibility assessment on carbon capture storage*, was original due in Q4 2023 and has now also been completed. The final report is being considered by DCEE and DETE with a view to considering next steps.
 
-2 new Industry Actions were due for completion in Q4, of which 1 was completed on time: *Publish annual spending by enterprise*  *agencies on client decarbonisation projects*  *under Environmental Aid* *Programme and*  *Green Transition Fund*. The spending details can be found in this report's Annex of Actions.
+2 new Industry Actions were due for completion in Q4, of which 1 was completed on time: *Publish annual spending by enterprise agencies on client decarbonisation projects under Environmental Aid Programme and Green Transition Fund*. The spending details can be found in this report's Annex of Actions.
 
 While final 2025 KPI figures are not available yet, at the end 2024 the reduction in fossil fuel use in the Industry Sector is 63.7%, far short of the 2025 target of 45%.
 
@@ -383,7 +383,7 @@ Q1
 
 No new high impact reportable actions for delivery this quarter % \left( 1\right) =\left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left( 1\right) \left(
 
-#### **Legacy Actions**
+#### Legacy Actions
 
 - Conduct feasibility assessment on carbon capture and storage
 - Publish the implemention plan for the National Hydrogen Strategy
@@ -425,7 +425,7 @@ There were 2 delayed CAP25 LULUCF Actions: Review progress towards 2030 KPI of a
 
 #### (g)
 
-##### **Changing Our Land Use**
+##### Changing Our Land Use
 
 ![](assets/p020-f01.webp)
 
@@ -433,7 +433,7 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-###### **Legacy Actions**
+###### Legacy Actions
 
 Review proposed Teagasc MACC measures to determine which actions are possible to deliver sustainably across all land use types and provide a detailed mapping exercise to achieve the EU LULUCF regulation target
 
@@ -480,22 +480,22 @@ Satellite imagery assessments are indicating that just over 26,000 hectares of f
 
 Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Several Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all cross-cutting actions due for reporting is at Appendix 1.
 
-18 new Cross-Cutting Actions were due for completion in Q4. Of these 9 were completed on time, including key Actions such as *Provide business supports to Small and Medium-sized Enterprises*  *(SMEs)* *in the tourism outdoor and recreation sector* and *Develop 'green budgeting' analysis of*  *expenditure allocations to align with performance reporting*.
+18 new Cross-Cutting Actions were due for completion in Q4. Of these 9 were completed on time, including key Actions such as *Provide business supports to Small and Medium-sized Enterprises (SMEs) in the tourism outdoor and recreation sector* and *Develop 'green budgeting' analysis of expenditure allocations to align with performance reporting*.
 
 As featured in the CAP25 Q2 & Q3 Progress Report, the Sectoral Adaptation Plans (SAPs) were approved by Government in Q4 at a Government Meeting on 7 November 2025. The 13 sectors are grouped according to the themes of Natural Environment, Built Environment and Infrastructure, Human, and Economy. Further information on the SAPs is available here.
 
-4 delayed CAP25 Cross-Cutting Actions were also due for reporting in Q4, of which 0 were completed. These actions included; *Publish SEAI's Energy Research Strategy* (under the Research and Innovation Chapter) and *Development of a National Exploration Programme for Critical Raw*  *Materials* *(*under the Circular Economy Chapter).
+4 delayed CAP25 Cross-Cutting Actions were also due for reporting in Q4, of which 0 were completed. These actions included; *Publish SEAI's Energy Research Strategy* (under the Research and Innovation Chapter) and *Development of a National Exploration Programme for Critical Raw Materials (*under the Circular Economy Chapter).
 
 2 out of 16 outstanding Cross-Cutting Actions from CAP23 and CAP24 were completed in Q4.
 
-One such completed Action under the Adaptation Chapter was to *Improve the resilience of*  *Ireland's water infrastructure through implementation of a Nature Based Solutions (NBS) Programme.*  Completion of this Action led to the planting of 53,925 native trees over 2024 and 2025, surpassing the target of 50,000 native trees. Uisce Éireann has completed 6 Drainage Area Plans and installed 3 Sludge Drying Reed Beds (SDRB's) as per this Action's output.
+One such completed Action under the Adaptation Chapter was to *Improve the resilience of Ireland's water infrastructure through implementation of a Nature Based Solutions (NBS) Programme.*  Completion of this Action led to the planting of 53,925 native trees over 2024 and 2025, surpassing the target of 50,000 native trees. Uisce Éireann has completed 6 Drainage Area Plans and installed 3 Sludge Drying Reed Beds (SDRB's) as per this Action's output.
 
-Key legacy Actions that remain outstanding include *Develop MPPS and Marine Planning Guidelines*; *Develop comprehensive legislation for the identification, designation and management of Marine*  *Protected Areas* and *Unallocated savings allocated across sectoral emissions ceilings and approved by*  *Government*.
+Key legacy Actions that remain outstanding include *Develop MPPS and Marine Planning Guidelines*; *Develop comprehensive legislation for the identification, designation and management of Marine Protected Areas* and *Unallocated savings allocated across sectoral emissions ceilings and approved by Government*.
 
 ![](assets/p022-f01.webp)
 ![](assets/p023-f01.webp)
 
-#### **Legacy Actions**
+#### Legacy Actions
 
 - Nevelop Marine Planning Policy Statement and Marine Planning Guidelines
 - Enact Marine Protected Areas legislation

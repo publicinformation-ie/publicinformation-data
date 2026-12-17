@@ -1,6 +1,6 @@
 # What has already been achieved?
 
-## **Transport Network Planning**
+## Transport Network Planning
 
 In addition to the investment priorities discussed above, NIFTI also introduces Modal and Intervention Hierarchies, to assist those proposing investments in considering the most sustainable and proportionate solution. Under the Modal Hierarchy model, sustainable mobility solutions should be considered prior to those based on private mobility. For haulage and road freight this could involve considering interventions which make use of rail freight or last-mile delivery services, such as cargo bikes, before considering traditional roads-based transport options. The Intervention Hierarchy requires those proposing investments to consider solutions based on the maintenance or upgrade of existing transport assets prior to the development of new infrastructure. For HGVs, this could entail the development of a new management strategy for an urban area prior to the consideration of new road infrastructure. NIFTI will be implemented through the ongoing update of the Department's Common Appraisal Framework, which should be completed in early 2023. In the interim, guidance on implementing NIFTI has been published on the Department's website. Additionally, NIFTI is supplemented by a series of regional and local planning documents.
 
@@ -14,7 +14,7 @@ The Transport Strategy for the GDA and the Galway Transport Strategy were both p
 
 Integrated transport planning is supported at the regional level through the development of Regional Spatial and Economic Strategies (RSESs). RSESs have been prepared by the Northern and Western, Eastern and Southern Regional Assemblies, and they provide a high-level development framework for each region which aligns with the objectives of the NPF. This includes a consideration of the transport sector and movement of goods within the region over the coming decades. While the precise policy objectives vary by region, a number of themes are common across the three RSESs, including the need to strengthen regional and rural connectivity through investment in key transport links, with an emphasis on ensuring landside access to ports and airports is maintained and that investment is made in critical road and rail infrastructure to facilitate the movement of people and goods.
 
-The MATS and RSESs are also underpinned by a series of Local Transport Plans, which consider the specific transport issues facing key local settlements and urban centres identified within the RSESs. These Local Transport Plans are prepared in line with Area Based Transport Assessment (ABTA) guidelines prepared by TII and the NTA, one of the primary aims of which is to plan for the efficient movement of people, goods, and services within, to, and from the plan area.36 Guidelines also state that the outcome of the ABTA should include a proposed future transport network organised by mode, with specific consideration given to routes for goods traffic, including HGVs.
+The MATS and RSESs are also underpinned by a series of Local Transport Plans, which consider the specific transport issues facing key local settlements and urban centres identified within the RSESs. These Local Transport Plans are prepared in line with Area Based Transport Assessment (ABTA) guidelines prepared by TII and the NTA, one of the primary aims of which is to plan for the efficient movement of people, goods, and services within, to, and from the plan area.<sup>36</sup> Guidelines also state that the outcome of the ABTA should include a proposed future transport network organised by mode, with specific consideration given to routes for goods traffic, including HGVs.
 
 Integrated transport planning is also supported by a series of Metropolitan Area Transport Strategies (MATS), which have been developed for the five cities in Ireland and their surrounding
 
@@ -22,11 +22,11 @@ As noted above, a number of Metropolitan Area Transport Strategies and TII's Nat
 
 required by this Management Strategy resulted in a 21 percent increase in CO2 emissions in the Dublin area. This demonstrates that, in order to avoid negative outcomes, there needs to be an integrated approach to transport planning. For example, the deployment of HGV management strategies may support the reduction of traffic congestion, but will have to be complemented by the deployment of zero- and low-carbon vehicles and refueling technology in order to achieve decarbonisation goals.
 
-strategy note the potential role of current HGV Management plans and their potential expansion to support the efficient handling of freight on the national roads network. Modelling for the Five Cities Demand Management Study has shown that the current HGV Management Strategy introduced by Dublin City Council in 2007 has resulted in a 91 percent reduction of HGV movements in designated areas, leading to in improvements in congestion and a reduction in local air pollutants.37 However, the Study also noted that the longer driving distances
+strategy note the potential role of current HGV Management plans and their potential expansion to support the efficient handling of freight on the national roads network. Modelling for the Five Cities Demand Management Study has shown that the current HGV Management Strategy introduced by Dublin City Council in 2007 has resulted in a 91 percent reduction of HGV movements in designated areas, leading to in improvements in congestion and a reduction in local air pollutants.<sup>37</sup> However, the Study also noted that the longer driving distances
 
-## **Rail Network**
+## Rail Network
 
-The current rail freight network is focused on a small number of customers moving specific goods such as zinc and lead from Tara Mines and pulpwood from Westport to Waterford. However, the potential of rail freight has recently been demonstrated by the opening of a new container train service between Ballina and Waterford Port. The service was opened in July 2021 and operates twice weekly. The logistics operator (XPO Logistics) and Waterford Port estimate that this service has the potential to take 5,000 truck movements off the roads every year, resulting in lower congestion and emissions savings.38 The main ports in Dublin, Cork, Shannon Foynes, Waterford and Rosslare all have existing rail line connections close to or onto the quays. The decarbonisation of the haulage system can benefit from the revival of rail freight and the road haulage system will have to be integrated and make best use of those rail assets.
+The current rail freight network is focused on a small number of customers moving specific goods such as zinc and lead from Tara Mines and pulpwood from Westport to Waterford. However, the potential of rail freight has recently been demonstrated by the opening of a new container train service between Ballina and Waterford Port. The service was opened in July 2021 and operates twice weekly. The logistics operator (XPO Logistics) and Waterford Port estimate that this service has the potential to take 5,000 truck movements off the roads every year, resulting in lower congestion and emissions savings.<sup>38</sup> The main ports in Dublin, Cork, Shannon Foynes, Waterford and Rosslare all have existing rail line connections close to or onto the quays. The decarbonisation of the haulage system can benefit from the revival of rail freight and the road haulage system will have to be integrated and make best use of those rail assets.
 
 the intermodal transfer locations between rail and road.
 
@@ -38,6 +38,6 @@ Rail Freight 2040 further notes the potential deployment of intermodal infrastru
 
 In support of this vision, in June 2022 Irish Rail was awarded €2.5m in European funding under CEF. This funding will assist Irish Rail in conducting studies for the development of a rail freight network connected to the busiest seaports and establishing
 
-37 Five Cities Demand Management Study (2021)
+<sup>37</sup> Five Cities Demand Management Study (2021)
 
-38 RTE News, New freight rail service between Waterford and Ballina
+<sup>38 </sup>RTE News, New freight rail service between Waterford and Ballina

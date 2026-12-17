@@ -5,10 +5,10 @@ If selected, automatic counters installed on rural cycleways should be capable o
 | Mode Type | | | User Age | Traffic Count | | |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pedestrian | Cyclist\* | Car | Age | Count | Speed | Direction |
-| 秀 | **%** | **←** | **†** **†** | **₩** | 0 | 4 |
+| 秀 | **%** | **←** | **† †** | **₩** | 0 | 4 |
 | ✓ | ✓ |  |  | ✓ | ✓ | ✓ |
 
-**Figure 8.2** **Data Fields –** **Quantitative Data Collection (Automatic** **Methods)**
+**Figure 8.2 Data Fields – Quantitative Data Collection (Automatic Methods)**
 
 Depending on the needs of the project, qualitative data collection may be undertaken to augment and expand the range of information collected. **Figure 8.3** shows the fields of information that can potentially be collected using a combination of automatic counting units and qualitative surveys.
 
@@ -18,11 +18,11 @@ Depending on the needs of the project, qualitative data collection may be undert
 | 广 | **%** |  | **\*** \* | **##** | C/1 | 4 |
 | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ |
 
-**Figure 8.3** **Data Fields –** **Quantitative and Qualitative** **Data Collection (Automatic** **+** **Surveys)**
+**Figure 8.3 Data Fields – Quantitative and Qualitative Data Collection (Automatic + Surveys)**
 
 Data collected using automated technologies shall be stored in a format that is compatible with existing TII data platforms and readable using existing TII systems. Similarly, any manual or temporary counts shall be formatted in such a manner so it can be readily uploaded to existing TII systems. The Designer shall consult with TII to identify the necessary data format and specifications, as well as any data cleaning and quality assurance requirements prior to undertaking any data collection efforts.
 
-## **8.4** **Data Analysis and Output**
+### 8.4 Data Analysis and Output
 
 Once collected, the data shall be analysed in accordance with the requirements outlined in the Monitoring and Evaluation Plan and the output from the analysis shall be expressed in a clear and structured manner to enable its use and dissemination. The content and format of the output should be established at the outset of the project as a part of the development of the Monitoring and Evaluation Plan, but flexibility should be allowed for further improvements of the data presentation and/or analysis. Pre- and post-intervention comparisons should be carried out to quantify and assess the impact of the intervention.
 
@@ -33,25 +33,25 @@ Depending on the needs and objectives of the project, the outputs of the analysi
 - Perceptions of the cycleway overall, infrastructure and amenities, sense of safety, convenience, etc.
 - Economic, environmental and community benefits (e.g. increased spending in town centres, reduced cost of congestion, reduced cost to healthcare, increase in social cohesion and community pride)
 
-## **9.** **Maintenance** **and Management**
+## 9. Maintenance and Management
 
-## **9.1** **General**
+### 9.1 General
 
 When designing new or improved rural offline cycleways it is necessary to take account of requirements pertaining to their maintenance. This chapter provides guidance on items to be considered in relation to their maintenance and management.
 
 Of greatest significance during project development is identifying long term maintenance and management considerations, including the requisite maintaining organisation. Maintenance and management arrangements and requirements shall be agreed with the maintaining organisation.
 
-## **9.2** **Designing with Maintenance in Mind**
+### 9.2 Designing with Maintenance in Mind
 
 Maintenance should be considered as part of the route development process long before construction starts. It is essential that the Designer consider maintenance and management requirements in the project's development.
 
 The requirement for maintenance access, including associated equipment, shall be considered during the project's development. This is required so as to ensure adequate clear space and headroom for maintenance vehicles, or an alternative access route, is available.
 
-## **9.3** **Maintenance Responsibilities**
+### 9.3 Maintenance Responsibilities
 
 Ascertaining maintenance responsibilities of rural offline cycle infrastructure, including national and regional greenway infrastructure, requires careful consideration. Ascertaining, and allocation of responsibilities will require concerted communication and engagement between the Sponsoring Agency and landowners and corporate bodies, as necessary.
 
-## **9.4** **General Maintenance Tasks**
+### 9.4 General Maintenance Tasks
 
 The maintaining organisation will be required to maintain their cycleways and establish inspection regimes. Some of the considerations that affect walking, wheeling, and cycling network safety and serviceability include:
 
@@ -69,13 +69,13 @@ The maintaining organisation will be required to maintain their cycleways and es
 - Grassland mowing;
 - Cleanliness and weed growth.
 
-## **9.5** **Winter Maintenance**
+### 9.5 Winter Maintenance
 
 Walking, wheeling, and cycling routes are core tenets of a strong transport system and consequently should form part of regular and ongoing winter maintenance programmes. It is essential that the Designer consider winter maintenance and management requirements pertaining to the proposed rural offline cycleway during the project's development. Regard and reference may be had to Winter Service Manual – AM-PAV-06051.
 
-## **10.** **References**
+## 10. References
 
-## **10.1** **TII Publication (Standards) References**
+### 10.1 TII Publication (Standards) References
 
 AM-PAV-06051 - Winter Service Manual
 
@@ -139,7 +139,7 @@ PE-PMG-02042 - Project Manager's Manual for Major National Road Projects
 
 PE-PMG-02047 - Project Manager's Manual for Greenway Projects
 
-## **10.2** **Other Relevant Publications**
+### 10.2 Other Relevant Publications
 
 Design Manual for Urban Roads and Streets (Department of Transport Tourism and Sport and Department of Environment, Community and Local Government, Dublin 2019)
 
@@ -189,7 +189,7 @@ Roads Act, 1993 (as amended)
 
 Signing of EuroVelo Cycle Routes (EuroVelo, 2016)
 
-## **10.3** **Other Reference Documents**
+### 10.3 Other Reference Documents
 
 Design Manual for Bicycle Traffic (CROW, Netherlands, 2016)
 
@@ -197,4 +197,4 @@ Census of Anonymised Records (POWSCAR)
 
 Safety and Quality Audits
 
-## **Appendix A: Safety and Quality Audits**
+## Appendix A: Safety and Quality Audits

@@ -2,7 +2,7 @@
 
 A significant amount of road space is required to accommodate all of these elements, therefore the space requirements need to be carefully considered when providing, or retrofitting, bus stops on cycle routes.
 
-### 4.2.12.1 Introduction
+## 4.2.12.1 Introduction
 
 Bus stops adjacent to cycle facilities can present a challenging environment for many users. For users of the cycle facility, there is a considerable safety risk if buses need to cross their path to access the bus stop. For bus passengers, if they need to cross a cycle facility to access the bus stop, this introduces additional complexity and interaction with users of the cycle facility, which can present challenges for some bus users, particularly persons with disabilities.
 
@@ -14,7 +14,7 @@ At a scheme specific level, options might include consideration of using a two-w
 
 An integrated design for all users is required which should address safety, comfort, directness, and avoid unnecessary delays. Some of the key components of high-quality bus stop infrastructure includes:
 
-### *4.2.12.2 Key Design Considerations*
+## *4.2.12.2 Key Design Considerations*
 
 - **»** Having an island that is sufficiently wide enough and fully accessible for all bus passengers;
 - **»** Having a bus shelter or seating for waiting passengers;
@@ -42,14 +42,14 @@ Table 4.16: Options to consider achieving a minimum 2 metre wide island
 - **»** frequency of buses servicing the stop, and
 - **»** site specific spatial constraints.
 
-**The preferred solution is to provide an island of a minimum width**  **of 3 m wherever possible**, with a shelter located on the island. Where a 3 m wide island cannot be achieved, a reduced-width island of between 2 m and 3 m wide may be considered however every effort should be made to provide the widest island possible in such circumstances. Note, at bus stops where provision for high-floor coaches to pick up wheelchair passengers is required, 3.4m wide landing pads are necessary. Designers should consult with the NTA for further details as required.
+**The preferred solution is to provide an island of a minimum width of 3 m wherever possible**, with a shelter located on the island. Where a 3 m wide island cannot be achieved, a reduced-width island of between 2 m and 3 m wide may be considered however every effort should be made to provide the widest island possible in such circumstances. Note, at bus stops where provision for high-floor coaches to pick up wheelchair passengers is required, 3.4m wide landing pads are necessary. Designers should consult with the NTA for further details as required.
 
 If all options have been explored and it is not considered possible to provide a 2 m minimum island at any given bus stop, there will be two main options for designers to consider.
 
-Irish Standard Recommendation CEN/TR 17621:2021 – Accessibility and usability of the built environment - Technical performance criteria and specifications, which sets out the technical specifications to meet Irish Standard IS EN 17210 Accessibility and usability of the built environment – Functional requirements, recommends that a minimum unobstructed boarding area of 2.0 m x 2.0 m is provided at bus stops. Therefore, the **recommended minimum width for an**  **island is 2.0 m**.
+Irish Standard Recommendation CEN/TR 17621:2021 – Accessibility and usability of the built environment - Technical performance criteria and specifications, which sets out the technical specifications to meet Irish Standard IS EN 17210 Accessibility and usability of the built environment – Functional requirements, recommends that a minimum unobstructed boarding area of 2.0 m x 2.0 m is provided at bus stops. Therefore, the **recommended minimum width for an island is 2.0 m**.
 
 - **»** One option would be to provide an in-line bus stop (TL204) where the bus stop is located on the footway, and the cycle track is discontinued through the bus stop area. However, as the layout mixes cyclists and buses, it should only be considered at at quieter bus stops, for example if there are no more than 4 buses in the peak hour servicing the stop.
-- **»** The other option would be to provide a Shared Bus Stop Landing Zone (TL202A/B) with a buffer area between the cycle track and carriageway. **However, as a 2 m minimum island won't be**  **provided, a departure from standards will be required for the**
+- **»** The other option would be to provide a Shared Bus Stop Landing Zone (TL202A/B) with a buffer area between the cycle track and carriageway. **However, as a 2 m minimum island won't be provided, a departure from standards will be required for the**
 
 When retrofitting island bus stops on existing roads and street, space can often be constrained and achieving even a minimum 2 m wide island may appear challenging. However, designers must strive to achieve a 2 m minimum island wherever possible and should
 
@@ -68,7 +68,7 @@ Table 4.18: Recommended minimum footway widths at bus stops
 | Frequent two-way pedestrian traffic | 2.0 m | 1.5 m\* |
 | In-frequent two-way pedestrian traffic | 1.8 m | 1.5 m\* |
 
-\* The use of 1.5 m footways should be agreed by the relevant Approving Authority. Where sections of 1.5 m footways are used they should be clear of all obstructions such as poles, bins, lighting columns, utility cabinets etc. so that a clear unobstructed width of 1.5 m is provided.
+<sup>\* </sup>The use of 1.5 m footways should be agreed by the relevant Approving Authority. Where sections of 1.5 m footways are used they should be clear of all obstructions such as poles, bins, lighting columns, utility cabinets etc. so that a clear unobstructed width of 1.5 m is provided.
 
 A clear zone for passengers boarding and alighting should be provided at all bus stops and this zone must be kept clear of all obstructions e.g. bins, seating, landscaping, poles, lighting columns and overground utility infrastructure. The size of the clear zone will depend on whether the buses serving the stop have one or two doors. The recommended dimensions for clear zones are shown in Table 4.17.
 
@@ -107,7 +107,7 @@ Table 4.19: Recommended and absolute minimum cycle track widths at island bus st
 | One-way cycle track | 1.5 m | 1.3 m |
 | Two-way cycle track | 2.5 m | 2.0 m |
 
-## *4.2.12.2.5 Shelters and Seating*
+### *4.2.12.2.5 Shelters and Seating*
 
 Shelters can offer superior comfort and protection for bus passengers from adverse weather conditions, so it is preferable to provide shelters at island bus stops wherever feasible. Ideally, the shelter would be located on the island, and the island would be 3 metres wide minimum, with the boarding point located in front of the shelter. However, it may be possible to provide shelters on reduced-width islands of 2.5 m or narrower, but in such case the shelter should be positioned downstream of the boarding point so as not to impede the required unobstructed boarding area. Where shelters cannot be accommodated on an island, consideration should be given to providing a shelter on the adjacent footway, if there is sufficient space available. Where shelters are not being provided, seating should be provided as a minimum, either on the island or footway as appropriate, depending on space constraints.
 
@@ -119,9 +119,9 @@ Where shelters or seating are provided on the adjacent footway, designers should
 
 The design and installation of shelters and seating should comply with the requirements of Irish Standard Recommendation S.R. CEN/
 
-**2**https://www.gov.uk/government/publications/inclusive-mobility-using-tactile-paving-surfaces
+**<sup>2</sup>**https://www.gov.uk/government/publications/inclusive-mobility-using-tactile-paving-surfaces
 
-**3**https://www.nationaltransport.ie/publications/nta-off-road-urban-cycleways/
+**<sup>3</sup>**https://www.nationaltransport.ie/publications/nta-off-road-urban-cycleways/
 
 - **»** Horizontal deflection on the approach to the crossing and/or alternative speed control measures such as rumble strips or ramps (Max. gradient 1:12 or 8%).
 - **»** Narrowing the cycle track through the bus stop area (refer to Section 4.2.12.2.4)
@@ -170,7 +170,7 @@ The guidance path surface can be made of any material suitable for and with slip
 
 The guidance path should be 800mm wide where laid perpendicular to the direction of travel on footways and island bus stops, and 400mm wide where laid parallel to the direction of travel on island bus stops. See typical layouts drawings in the Appendix for further details.
 
-#### **CORE FEATURES** **OPTIONAL FEATURES**
+#### CORE FEATURES OPTIONAL FEATURES
 
 - Height differential between footpath and cycle track
 - Cycle track surfaced red
@@ -197,11 +197,11 @@ Figure 4.53: Common features for island bus stops. (refer to the **Typical Layou
 
 The recommended tactile paving to be used at bus stops adjacent to cycle facilities is as follows:
 
-**»** **Guidance Path Tactile** – Guidance Path Surface, in accordance with the UK Guidance on the Use of Tactile Paving Surfaces, should be used to guide vision impaired people from the footway to the cycle track crossing, where present, and to the boarding
+**» Guidance Path Tactile** – Guidance Path Surface, in accordance with the UK Guidance on the Use of Tactile Paving Surfaces, should be used to guide vision impaired people from the footway to the cycle track crossing, where present, and to the boarding
 
-**»** **Boarding point tactile** – it is recommended that Platform edge (off street) warning surface, as per UK Guidance on the Use of Tactile Paving Surfaces, should be used to define designated boarding points at bus stops. The tactile profile consists of offset rows of flat-topped domes 5mm (±0.5mm) high, spaced 66.5mm apart from the centre of one dome to the centre of the next, as shown in Figure 4.55 below.
+**» Boarding point tactile** – it is recommended that Platform edge (off street) warning surface, as per UK Guidance on the Use of Tactile Paving Surfaces, should be used to define designated boarding points at bus stops. The tactile profile consists of offset rows of flat-topped domes 5mm (±0.5mm) high, spaced 66.5mm apart from the centre of one dome to the centre of the next, as shown in Figure 4.55 below.
 
-**»** **Pedestrian crossing tactile** – Red blister surface tactile paving, in accordance with the UK Guidance on the Use of Tactile Paving Surfaces, should be used at zebra crossings to island bus stops. The profile of the blister surface comprises rows of flat-topped 'blisters', 5mm (±0.5mm) high, 25mm wide and spaced 66.8mm apart, arranged in straight lines, as shown in Figure 4.56 below.
+**» Pedestrian crossing tactile** – Red blister surface tactile paving, in accordance with the UK Guidance on the Use of Tactile Paving Surfaces, should be used at zebra crossings to island bus stops. The profile of the blister surface comprises rows of flat-topped 'blisters', 5mm (±0.5mm) high, 25mm wide and spaced 66.8mm apart, arranged in straight lines, as shown in Figure 4.56 below.
 
 The tactile should be red in colour and is typically available in 400mm x 400mm concrete units but is also available in larger slabs and smaller block paviours.
 
@@ -218,7 +218,7 @@ Figure 4.55: Profile and plan of the boarding point tactile
 
 ![Figure 4.57: Island Bus Stop, Limerick (Note: Example is for illustrative purposes only and may not contain all recommended design features. Refer to the typical layout drawing in the appendix for full details)](assets/p091-f01.webp)
 
-### 4.2.12.3 Bus stops adjacent to cycle facilities
+## 4.2.12.3 Bus stops adjacent to cycle facilities
 
 The recommended layouts for bus stops adjacent to cycle facilities are listed below and discussed in the following sections. Typical layout drawings for each are included in the appendix. Note, some arrangements have more than one typical layout drawing to cater for both one and two-way cycle facilities.
 
@@ -231,11 +231,11 @@ The recommended layouts for bus stops adjacent to cycle facilities are listed be
 
 ### *4.2.12.3.1 Island Bus Stop (*TL201A*,* TL201B*)*
 
-### *4.2.12.3.2 Shared Bus Stop Landing Zone* *(*TL202A*,* TL202B*)*
+### *4.2.12.3.2 Shared Bus Stop Landing Zone (*TL202A*,* TL202B*)*
 
 At an Island Bus Stop, the cycle track is taken around the rear of the stop adjacent to the footpath, thus creating an island platform for passengers to wait, board and alight from buses (see Figure 4.57). The island should be 3 metres wide minimum and a shelter should be provided on the island, with the boarding point located in front of the shelter. The bus stop sign/flag will typically be located on the shelter therefore a bus stop pole wont generally be required.
 
-**Note: An approved departure from standards from the**  **relevant authority is required for the use of this layout.**
+**Note: An approved departure from standards from the relevant authority is required for the use of this layout.**
 
 Where space constraints do not allow for the provision of an island bus stop, or a reduced-width island bus stop (see section 4.2.12.3.5), a shared bus stop landing zone may be considered (see Figure 4.58) however a departure from standards is required for its use. Designers should refer to the guidance in section 4.2.12.2 above on island width and explore all possible options to provide a 2 metre minimum wide island before considering a shared bus stop landing zone.
 
@@ -251,7 +251,7 @@ The typical layout of an island bus stop including the core and optional feature
 
 deflect cycle track users away from the bus door area. The width of the landing zone should be maximised, with the aim of achieving as close to 2 metres as possible.
 
-### *4.2.12.3.3 Island Bus Stop with Bus Layby* *(*TL203A*,* TL203B*)*
+### *4.2.12.3.3 Island Bus Stop with Bus Layby (*TL203A*,* TL203B*)*
 
 This layout is very similar to a traditional island bus stop layout however it is combined with a bus layby in this instance. Bus laybys should generally only be used in urban locations where there is a specific need for buses to dwell for longer periods for example where coaches regularly stop to pick up large volumes of passengers or passengers with luggage etc. or at busier interchange points with other bus services or transport modes.
 
@@ -289,7 +289,7 @@ Figure 4.60 shows an example of a reduced-width island bus stop.
 
 ![Figure 4.60: Example of a reduced-width island bus stop (Note: Example is for illustrative purposes only and may not contain all recommended design features. Refer to the typical layout drawing in the appendix for full details)](assets/p093-f02.webp)
 
-## *4.2.12.3.5 Reduced-width Island Bus Stop* *(*TL205A*,* TL205B*)*
+### *4.2.12.3.5 Reduced-width Island Bus Stop (*TL205A*,* TL205B*)*
 
 Where the provision of a 3m wide island is not feasible, designers may consider implementing a reduced-width island bus stop. This layout is similar in many respects to a traditional island bus stop however there are some key differences as follows:
 
@@ -298,7 +298,7 @@ Where the provision of a 3m wide island is not feasible, designers may consider 
 
 Where implemented, it would be preferable to switch the alignment of the footway and cycle track at a junction and continue this arrangement until at least the next junction on the route, where they may revert back to a more conventional layout, as illustrated in Figure 4.61 above.
 
-## *4.2.12.3.6 Combined Footway/Island Bus Stop* *(*TL206*)*
+### *4.2.12.3.6 Combined Footway/Island Bus Stop (*TL206*)*
 
 In a combined footway/island bus stop layout, the positions of the cycle track and footway are reversed. The footway is located adjacent to the carriageway, while the cycle track runs behind it. The footway effectively doubles as an elongated island bus stop and passengers access the bus stop directly from the footway. See Figure 4.61 below.
 
@@ -334,13 +334,13 @@ Table 4.20: Summary of Bus Stops adjacent to cycle facilities
 | Reduced-width Island Bus Stop (TL205A/B) | ≥ 2 < 3 m | 1.5 – 2.0 m | 1.5 m | 2.0 m | 5.0 – 6.0 m | 5.5 – 6.5 m |
 | Combined Footway/Island Bus Stop (TL206) | 3 m | N/A | 2.0 m | 3.0 m | 5.0 m | 6.0 m |
 
-**1.** Footway width should be based on pedestrian activity levels, see Table 4.18. Minimum widths may need to be increased in areas of higher pedestrian activity.
+**<sup>1.</sup>** Footway width should be based on pedestrian activity levels, see Table 4.18. Minimum widths may need to be increased in areas of higher pedestrian activity.
 
-**2.** The use of 1.5 m footways through the bus stop area may be considered where there is infrequent two-way pedestrian traffic however their use should be approved by the relevant Approving Authority and where used they should be clear of all obstructions such as poles, bins, lighting columns, utility cabinets etc. so that a clear unobstructed width of 1.5 m is provided.
+**<sup>2.</sup>** The use of 1.5 m footways through the bus stop area may be considered where there is infrequent two-way pedestrian traffic however their use should be approved by the relevant Approving Authority and where used they should be clear of all obstructions such as poles, bins, lighting columns, utility cabinets etc. so that a clear unobstructed width of 1.5 m is provided.
 
-### *4.2.12.4 Bus stops adjacent to shared-use paths*
+## *4.2.12.4 Bus stops adjacent to shared-use paths*
 
-## *4.2.12.4.1 Width of shared-use paths through the* *bus stop zone*
+### *4.2.12.4.1 Width of shared-use paths through the bus stop zone*
 
 The layouts in this section are intended for use where bus stops are located adjacent to shared-use paths only e.g. greenways. It is not intended that these layouts will be used where walking and cycling facilities are segregated on the approach to a bus stop. The use of any of these layouts in such scenarios would require an approved departure from standards.
 
@@ -354,11 +354,11 @@ The principles for bus stops adjacent to shared-use paths are broadly similar to
 
 If it is necessary to reduce the width of a shared path through the bus stop zone, the use of keep left/right flexible bollards should be considered at the start of the tapers to safely deflect the path users.
 
-Designers should also refer to the guidance on the design of shareduse facilities in general in Section 4.2.7.5.
+Designers should also refer to the guidance on the design of shared-use facilities in general in Section 4.2.7.5.
 
-## *4.2.12.4.2 Common features for bus stops* *adjacent to shared-use paths*
+### *4.2.12.4.2 Common features for bus stops adjacent to shared-use paths*
 
-## *4.2.12.4.3 Island Bus Stop adjacent to Shared Path* *(*TL207*)*
+### *4.2.12.4.3 Island Bus Stop adjacent to Shared Path (*TL207*)*
 
 This is the preferred solution for bus stops adjacent to shared paths. In this layout, a dedicated island is provided so there is no interaction between bus passengers and users of the shared path whilst boarding or alighting from buses (see Figure 4.63). The island should be a minimum of 3 metres wide with a shelter provided on the island, and the boarding point located in front of the shelter.
 
@@ -375,15 +375,15 @@ The typical layouts for bus stops adjacent to shared paths are detailed below an
 
 ![Figure 4.64: Example of Shared Bus Stop Landing Zone adjacent to a shared path, Dublin (Note: Example is for illustrative purposes only and may not contain all recommended design features. Refer to the typical layout drawing in the appendix for full details)](assets/p098-f01.webp)
 
-## *4.2.12.4.4 Reduced-width Island Bus Stop* *adjacent to Shared Path (*TL208*)*
+### *4.2.12.4.4 Reduced-width Island Bus Stop adjacent to Shared Path (*TL208*)*
 
 Where space for a 3 metre wide island is not feasible, or considered justified, designers may consider implementing a reduced-width island layout with an island width of between 2-3 metres. The minimum island width should be 2 m however designers should seek to provide the widest island possible rather than defaulting to 2 m.
 
 A shelter on the island may or may not be possible depending on the island width. The minimum island width to accommodate a shelter will depend on the type of shelter and its dimensions, and clearance requirements etc. however the minimum width is likely to be approximately 2.5 m. If a shelter is provided, it must be located on the downstream side of the boarding point so that it does not obstruct the 2 m x 2 m boarding area.
 
-## *4.2.12.4.5 Shared Bus Stop Landing Zone* *adjacent to Shared Path (*TL209*)*
+### *4.2.12.4.5 Shared Bus Stop Landing Zone adjacent to Shared Path (*TL209*)*
 
-**Note: An approved departure from standards from the**  **relevant authority is required for the use of this layout.**
+**Note: An approved departure from standards from the relevant authority is required for the use of this layout.**
 
 Where there is insufficient space to provide an island bus stop of 2 metres minimum, a shared bus stop landing zone arrangement with a buffer may be considered adjacent to a shared path (see Figure 4.64) however a departure from standards should be approved for its use.
 

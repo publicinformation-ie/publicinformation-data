@@ -1,6 +1,6 @@
 # TL414 Two-way Cycle Track crossing side road without priority - No Set Back
 
-### **NOTES:**
+### NOTES:
 
 ![](assets/p253-f01.webp)
 
@@ -14,11 +14,11 @@
 - 8. Ensure good inter-visibility between all road users at the junction and crossing point.
 - 9. Consider pedestrian desire lines on main road and if the provision of a crossing(s) is required.
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
-### **KEY DIMENSIONS**
+### KEY DIMENSIONS
 
-### **KEY FEATURES**
+### KEY FEATURES
 
 ![](assets/p253-f02.webp)
 ![](assets/p253-f03.webp)
@@ -39,9 +39,9 @@ RRM 017
 
 **f2** Pole with sign RUS 026 on side f2
 
-M 114 RRM 023 **B** **C**
+M 114 RRM 023 **B C**
 
-**b** 1m minimum recommended
+**<sup>b</sup>** 1m minimum recommended
 
 M 112
 

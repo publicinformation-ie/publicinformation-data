@@ -1,6 +1,6 @@
 # Short-term Priorities
 
-### **National Roads 2040**
+### National Roads 2040
 
 strategy, TII commits to working with the Department of Transport and partner agencies to explore traffic and demand management measures to improve the journey-time reliability required for the efficient movement of imports and exports.
 
@@ -14,7 +14,7 @@ Ensure the infrastructure strategy for the national road network, National Roads
 
 TII
 
-### **Better Road User Charging Evaluation (BRUCE) study**
+### Better Road User Charging Evaluation (BRUCE) study
 
 The Climate Action Plan commits to exploring the potential of road-user charging measures through the Better Road User Charging Evaluation (BRUCE) study, which is being undertaken by TII. BRUCE is a long term project, to prepare for the future expiry and handing back of existing PPP tolled road assets and to plan for the next generation of road user charging for Ireland post 2030.
 
@@ -28,7 +28,7 @@ elements of the road network and the need to give users notice of the change. BR
 
 This, combined with the need to deliver decarbonisation and manage demand, is the impetus behind BRUCE, which will explore the potential options for road usage charging in Ireland. BRUCE is a strategic decision-making process to determine future options for user charging, operation and maintenance of the National Road Network in Ireland.
 
-BRUCE will also reflect developments on road usage charging at the European level. An amended Eurovignette Directive entered into force in March 2022, which sets rules for user charging on the TEN-T network. It makes progress in the application of the 'polluter pays' and 'user pays' principles by gradually replacing time-based user charges with distancebased charges, which are considered fairer, more efficient, and more effective. Member States will also be required to set different road charging rates for lower carbon vehicles. Furthermore, Member States will be required to transpose the Directive into national law by March 2024, and so it will have to be factored into the BRUCE options.
+BRUCE will also reflect developments on road usage charging at the European level. An amended Eurovignette Directive entered into force in March 2022, which sets rules for user charging on the TEN-T network. It makes progress in the application of the 'polluter pays' and 'user pays' principles by gradually replacing time-based user charges with distance-based charges, which are considered fairer, more efficient, and more effective. Member States will also be required to set different road charging rates for lower carbon vehicles. Furthermore, Member States will be required to transpose the Directive into national law by March 2024, and so it will have to be factored into the BRUCE options.
 
 The Climate Action Plan 2021 included an action to produce a draft implementation plan for BRUCE, to be published in Q2 2023. This implementation plan will present a number of options for road usage charging in Ireland post-2030 and present an initial design and summary implementation schedule for each option including the key challenges and opportunities associated with that option. The implementation plan will be subject to public consultation to create awareness among key stakeholders and to begin to build consensus on a preferred option including pilots for further development. Following consultation, the project will aim to test options and measure their impact, and to ultimately roll out a future road user charging operating model as a component in delivering the transformational change required to meet transport emission reduction targets.
 
@@ -42,7 +42,7 @@ TII
 
 Advance Better Road User Charging Evaluation (BRUCE) - Draft implementation plan by Q2 2023
 
-### **Parking & Rest stops**
+### Parking & Rest stops
 
 infrastructure, enabling targeted interventions where appropriate, and be mapped onto the usage of the network. A study will be undertaken into the standards of the current infrastructure – especially on the TEN-T Core and Comprehensive Networks – to inform the future development of rest stops and safe parking infrastructure.
 

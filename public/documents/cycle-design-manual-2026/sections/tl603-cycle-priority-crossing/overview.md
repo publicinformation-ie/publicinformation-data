@@ -2,7 +2,7 @@
 
 ![](assets/p279-f01.webp)
 
-## **NOTES:**
+## NOTES:
 
 - 1. Arrangement where busy cycle route crosses a quiet road/street and cyclists are given priority over motor traffic e.g. where a primary cycle route crosses a quiet access street.
 - 2. Only suitable for low speed (≤50 km/h) and low trafficked (≤ 2000 PCU/peak hour) carriageways.
@@ -11,15 +11,15 @@
 - 5. Additional cycle warning signs (W 143) with supplementary plate (P005) to warn motorists of two-way cycle traffic.
 - 6. Ensure good visibility for all road users.
 
-## **KEY FEATURES**
+## KEY FEATURES
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
-## **KEY DIMENSIONS**
+## KEY DIMENSIONS
 
 Sign Pole with sign W 143 with P 005 on side f1
 
-- **a** **f1** 1 2m
+- **a f1** 1 2m
 - **b** 3 4m
 
 - RRM 001 **A**
@@ -27,7 +27,7 @@ Sign Pole with sign W 143 with P 005 on side f1
 - RPC 001 **C**
   - with Elephant Feet Marking (D)
 - RRM 038
-- Elephant Feet Markings **D**
+- Elephant Feet Markings **<sup>D</sup>**
 
 ![](assets/p279-f02.webp)
 

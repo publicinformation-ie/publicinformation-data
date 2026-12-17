@@ -20,7 +20,7 @@ aecom.com
 
 This document has been prepared by AECOM Limited ("AECOM") for sole use of our client (the "Client") in accordance with generally accepted consultancy principles, the budget for fees and the terms of reference agreed between AECOM and the Client. Any information provided by third parties and referred to herein has not been checked or verified by AECOM, unless otherwise expressly stated in the document. No third party may rely upon this document without the prior and express written agreement of AECOM.
 
-## **Table of Contents**
+## Table of Contents
 
 | 1. | Introduction | 5 |
 | --- | --- | --- |
@@ -61,12 +61,11 @@ This document has been prepared by AECOM Limited ("AECOM") for sole use of our c
 |  | lopment |  |
 |  | endix C Detailed Appropriate Assessment of each NCN Corridor |  |
 | Appe | endix D European Sites and NCN Corridors | 607 |
-|  |  |  |
 | Plat |  |  |
 
 Plate 1. Generalised model of traffic contribution to concentrations of pollutants at different distances from a road ....................................
 
-### **Tables**
+### Tables
 
 | Table 1. Staff member details and experience 7 |  |
 | --- | --- |
@@ -77,20 +76,20 @@ Plate 1. Generalised model of traffic contribution to concentrations of pollutan
 | Table 6. Republic of Ireland European sites relevant to the NCN Plan and proposed 4km wide corridors 75 |  |
 | Table 7. Northern Ireland European sites relevant to the NCN Plan and proposed 4km wide corridors 400 |  |
 
-## **1.** **Introduction**
+## 1. Introduction
 
-## **Background** **to the National Cycle Network Plan**
+## Background to the National Cycle Network Plan
 
 - 1.1 Transport Infrastructure Ireland (TII) worked with key stakeholders to prepare the National Cycle Network Plan ('NCN Plan'). The NCN Plan focuses on linking cities and towns of over 5,000 people with a safe, connected and inviting cycle network. It includes plans to create cycle routes to destinations such as transport hubs, centres of education, centres of employment, leisure and tourist destinations. It aims to optimise the potential for people to cycle as part of their daily activities, such as work or educational commuting. It also integrates with existing and proposed cycle infrastructure.
 - 1.2 The NCN builds on previous work completed by TII and aligns with the work being undertaken by the National Transport Authority (NTA) in developing urban and county level cycle networks. It integrates with other cycle routes and networks in various stages of development, including the EuroVelo routes, greenways and the Strategic Plan for Greenways in Northern Ireland. The NCN plan complements these other cycling development projects and will provide a core spine that other networks and routes can connect to.
-- 1.3 The NCN Plan sets out to: *"Develop a safe, connected, and inviting cycle network between urban areas and*  *key destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce the*  *carbon impact of transport and promote a healthy and inclusive society."*
+- 1.3 The NCN Plan sets out to: *"Develop a safe, connected, and inviting cycle network between urban areas and key destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce the carbon impact of transport and promote a healthy and inclusive society."*
 - 1.4 The NCN will guide the development of cycle infrastructure in Ireland over the coming years. In setting out a proposed national cycle network, the current phase in the development of the NCN Plan focusses on the establishment of broad corridors approximately 4km wide within which interventions should subsequently be targeted. As such, the NCN Plan identifies a series of corridors which it is intended will form the NCN. In identifying these corridors, a range of options were considered as potential corridors. The corridor options have regard to the NCN objectives and feasible connections between two nodes (defined destinations). Specifically, the options were assessed based on estimated demand, safety, integration with existing and planned cycle infrastructure, environment and biodiversity, social inclusion, and connectivity to smaller settlements, transport modes and tourist attractions.
 - 1.5 The NCN Plan also defines a high standard of infrastructure provision to provide safe, comfortable and inviting cycle routes for users. The standards are informed by a number of different guidelines and include various infrastructure types (e.g., greenways, segregated cycle tracks, shared road). It does not prescribe a specific infrastructure type for each corridor or section of the NCN, this will be determined at the project level as each section is brought forward.
 - 1.6 The NCN will be delivered via a series of rolling, five-year phases. An initial assessment will identify corridors to be delivered in each implementation phase, the first implementation phase will run from 2023-2025 with subsequent phases running every five years – starting in 2026-2030.
 - 1.7 To support the consideration of the network, the proposed corridors have been assessed through both the Appropriate Assessment (AA) and Strategic Environmental Assessment (SEA) processes. The purpose of these exercises is to identify, at a high level, any potential impacts that may arise and document, at a general level, appropriate strategic mitigation measures that could be used in future stages (e.g., route selection, planning, design and implementation) to avoid adverse effects on the integrity of European sites if a potential corridor was subsequently taken forward as part of the NCN. The NCN Plan is not necessary for the management of any European sites and is therefore not exempt from AA Screening or Appropriate Assessment.
 - 1.8 The NCN Plan has been updated and amended based on input from both the AA and SEA processes and includes a framework to identify and mitigate for any potential significant effects on European sites, as well as an SEA adoption statement. The Natura Impact Statement and its conclusions have informed not only the plan but also the SEA report accompanying the plan, specifically informing the biodiversity assessment of the final SEA report.
 
-## **Purpose of this Appropriate Assessment** **Screening** **and Appropriate Assessment**
+## Purpose of this Appropriate Assessment Screening and Appropriate Assessment
 
 - 1.9 This Natura Impact Statement (NIS) has been prepared to provide evidence for the Appropriate Assessment Screening and Appropriate Assessment (AA) of the proposed NCN Plan and to inform the development of the proposed corridors making up the NCN. It will also provide a point of reference for future stages of the NCN (e.g., route selection, planning, design and implementation) which will be carried out by Transport Infrastructure Ireland (TII) and/ or other relevant entities when identified potential corridors are taken forward.
 - 1.10 This strategic assessment does not provide consent for any future projects arising from the NCN Plan but demonstrates that the protection for the European site network has been considered and is achievable.
@@ -106,14 +105,14 @@ Plate 1. Generalised model of traffic contribution to concentrations of pollutan
   - Appendix C Detailed Appropriate Assessment of each NCN Corridor
   - Appendix D European Sites and NCN Corridors
 
-## **Legislative Context**
+## Legislative Context
 
 - 1.12 Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora, which is more commonly known as 'the Habitats Directive', requires Member States of the European Union (EU) to take measures to maintain or restore, at favourable conservation status, natural habitats and wild species of fauna and flora of Community interest. The provisions of the Habitats Directive require that Member States designate SACs for habitats listed in Annex I and for species listed in Annex II. Similarly, Directive 2009/147/EC on the conservation of wild birds (more commonly known as 'the Birds Directive') provides a framework for the conservation and management of wild birds. It also requires Member States to identify and classify SPAs for rare or vulnerable species listed in Annex I of the Birds Directive, as well as for all regularly occurring migratory species. Collectively, SACs and SPAs are known as 'European sites'.
 - 1.13 Under article 6(3) of the Habitats Directive, any plan or project which is not directly connected with or necessary to the management of a European site but would be likely to have a significant effect on such a site, either individually or in combination with other plans or projects, must be subject to an Appropriate Assessment (AA) of its implications for the SAC / SPA in view of the site's conservation objectives. The process of determining whether likely significant effects exist is called AA Screening.
 - 1.14 In the Republic of Ireland, the requirements of Article 6(3) are transposed into national law through Part XAB of the Planning and Development Act 2000 (as amended) for planning matters, and by the European Communities (Birds and Natural Habitats) Regulations 2011 (as amended) in relation to other relevant approvals/consents.
 - 1.15 The competent authority responsible for carrying out the AA is the relevant consenting body for a particular plan or project, which in this case is Transport Infrastructure Ireland (TII).
 
-## **Quality Assurance**
+## Quality Assurance
 
 - 1.16 This NIS has been prepared in accordance with the AECOM Integrated Management System (IMS). Our IMS places emphasis on professionalism, technical excellence, quality, as well as covering health, safety, environment and sustainability management. All AECOM staff members are committed to maintaining our accreditation to those parts of BS EN ISO 9001:2015 and 14001:2015, as well as BS OHSAS 18001:2007 that are relevant to a consultancy service.
 - 1.17 All ecologists and other specialists involved in the production of the NIS for the Proposed National Cycle Network Plan are members, at the appropriate level, of the Chartered Institute of Ecology and Environmental Management (CIEEM) and adhere to their strict Code of Professional Conduct. Further details are provided in Table 1.
@@ -125,23 +124,23 @@ Plate 1. Generalised model of traffic contribution to concentrations of pollutan
 | Amelia Kent Senior Ecologist | BSc (Hon); ACIEEM | Amelia has 8 years' experience in ecological consultancy. For the last 4 years her work has focused on undertaking complex AAs of development documents in the UK. She has been involved in a wide range of projects, ranging from individual planning applications, Local Plans (in England) and strategic planning documents (e.g., Strategic Transport Projects Review 2 for Transport Scotland). Amelia has gained expertise in many emerging and important impact pathways, including nutrient neutrality, and disturbance impacts on birds along the coast. |
 | Dr James Riley, Technical Director | PhD; CEnv; MCIEEM | James has seventeen years' experience in ecological consultancy following his doctorate in habitat restoration and has led AECOM's Appropriate Assessment business since 2010. He has worked on Appropriate Assessments throughout the UK, at both a local and national level and including both major developments and infrastructure projects and land use plans, including the Scottish National Planning Framework 4, national and regional transport plans and Local Plans for dozens of local planning authorities. He has also worked on numerous Irish Appropriate Assessments and Natura Impact Statements and Reports in an advisory and technical review capacity. |
 
-## **2.** **Methodology**
+## 2. Methodology
 
-## **Sources of Guidance**
+## Sources of Guidance
 
-- 2.1 This Report has been prepared in accordance with the European Commission (EC) guidance document *Assessment of Plans and Projects in Relation to Natura 2000 Sites –* *Methodological Guidance on Article*  *6(3) and 6(4) of the Habitats Directive 92/43/EEC* (European Commission, 2021).
+- 2.1 This Report has been prepared in accordance with the European Commission (EC) guidance document *Assessment of Plans and Projects in Relation to Natura 2000 Sites – Methodological Guidance on Article 6(3) and 6(4) of the Habitats Directive 92/43/EEC* (European Commission, 2021).
 - 2.2 In addition, the following sources of guidance were also used when carrying out the appropriate assessment:
   - Appropriate Assessment of Plans and Projects in Ireland (DoEHLG, 2010);
   - Managing Natura 2000 Sites: the provisions of Article 6 of the 'Habitats' Directive 92/43/EEC (European Commission, 2019); and,
   - Appropriate Assessment under Article 6 of the Habitats Directive: Guidance for Planning Authorities. Circular Letter NPWS 1/10 & PSSP 2/10 (NPWS, 2010).
 
-## **Relevant Case Law**
+## Relevant Case Law
 
 2.3 A series of rulings of the Court of Justice of the European Union (CJEU) are relevant and are considered throughout this document. These rulings and their implications for this Appropriate Assessment are summarised in Table 2.
 
 **Table 2. Case law relevant to the Appropriate Assessment of the Proposed National Cycle Network Plan**
 
-**Case** **Ruling** **Relevance to the AA of the Proposed National**  **Cycle Network Plan**
+**Case Ruling Relevance to the AA of the Proposed National Cycle Network Plan**
 
 The ruling of the CJEU in this case requires that any conclusion of 'no likely significant effect' on a European site must be made prior to any consideration of measures to avoid or reduce harm to the European site. The determination of LSE should not, in the opinion of the CJEU, constitute an attempt at detailed technical analyses. This should be conducted as part of the AA.
 
@@ -159,7 +158,7 @@ The test of significance of effects has been conducted with reference to the con
 
 The Waddenzee ruling also provided clarity on the definition of 'significant effect', which would be any effect from a plan or project which is likely to undermine the conservation objectives of any European site.
 
-The opinion of Advocate-General Kokott of 9th June 2005 in this case clarified that, while there must be no reasonable scientific doubt in the conclusions of Appropriate Assessment, "*it*  *would… hardly be proper to require a greater level*  *of detail in preceding plans [rather than planning*  *applications] or the abolition of multi-stage planning*  *and approval procedures so that the assessment of*  *implications can be concentrated at one point in the*  *procedure. Rather, adverse effects on areas of*  *conservation must be assessed at every relevant*  *stage of the procedure to the extent possible on the*  *basis of the precision of the plan. This assessment*  *is to be updated with increasing specificity in*  *subsequent stages of the procedure*".
+The opinion of Advocate-General Kokott of 9th June 2005 in this case clarified that, while there must be no reasonable scientific doubt in the conclusions of Appropriate Assessment, "*it would… hardly be proper to require a greater level of detail in preceding plans [rather than planning applications] or the abolition of multi-stage planning and approval procedures so that the assessment of implications can be concentrated at one point in the procedure. Rather, adverse effects on areas of conservation must be assessed at every relevant stage of the procedure to the extent possible on the basis of the precision of the plan. This assessment is to be updated with increasing specificity in subsequent stages of the procedure*".
 
 Commission of the European Communities v UK (C-6/04) (CJEU, 2005)
 
@@ -171,7 +170,7 @@ The conclusions of the Court in this case were that consideration must be given 
 
 This relates to the concept of 'functionally-linked habitat', also known as 'supporting habitat' i.e., areas outside of the boundary of a European site
 
-which supports its qualifying feature(s). In addition, consideration must be given to nonqualifying features upon which qualifying habitats and/or species rely.
+which supports its qualifying feature(s). In addition, consideration must be given to non-qualifying features upon which qualifying habitats and/or species rely.
 
 • effects on qualifying habitats and/or species of a SAC or SPA, even when occurring outside of the boundary of a European site, if these are relevant to the site meeting its conservation objectives; and,
 
@@ -187,11 +186,11 @@ T.C Briels and Others v Minister van Infrastructuur en Milieu (C-521/12) (CJEU, 
 
 integrity.
 
-## **Overview of the Process** **from Screening to** **Appropriate Assessment**
+## Overview of the Process from Screening to Appropriate Assessment
 
 2.4 The process required by Articles 6(3) and 6(4) of the Habitats Directive is stepwise and must be followed in sequence. The term 'Appropriate Assessment' is regularly used to describe both the overall process and a particular stage of that process. However, for clarity the term Appropriate Assessment (AA) Screening is used for the stage of determining whether likely significant effects will arise. When referring to the specific stage of Appropriate Assessment, it is referred to as the 'stage of Appropriate Assessment'.
 
-## **Evidence Gathering**
+## Evidence Gathering
 
 - 2.5 The first task is to gather all of the information needed to inform the subsequent stages of the AA process. This includes collecting data on relevant European sites, as well their conservation objectives and any identified existing pressures upon them.
 - 2.6 It is a legal requirement that the impacts of any land use plan being assessed are not considered in isolation but in combination with other plans and/or projects that may affect the European site(s) in question. One of the key activities in the evidence gathering stage is therefore to identify plans and/or projects which could act in combination with the NCN Plan to result in adverse effects on a European site.
@@ -200,18 +199,18 @@ integrity.
   - Information on individual European sites provided on the National Parks and Wildlife Service (NPWS) website (https://www.npws.ie/protected-sites); and,
   - Information on individual European sites in Northern Ireland provided on the Department of Agriculture, Environment and Rural Affairs (DAERA) website (https://www.daera-ni.gov.uk/landingpages/protected-areas).
 
-## **Stage 1** **–** **Appropriate Assessment Screening**
+## Stage 1 – Appropriate Assessment Screening
 
 - 2.8 Following evidence gathering, the first stage of an AA is a Likely Significant Effects (LSEs) test. This is essentially a risk assessment to decide whether the full stage of 'Appropriate Assessment', documented in a Natura Impact Statement (called a Natura Impact Report when applied to plans) is required. This first stage is commonly referred to as 'Appropriate Assessment Screening'.
 - 2.9 The objective is to 'screen out' those plans and projects that can, without any detailed appraisal, be concluded to be unlikely to result in significant adverse effects upon European sites, usually because there is no mechanism for an adverse interaction. This stage is undertaken in Chapter 3 of this report. European sites are provided in Appendix A.
 
-## **Stage 2** **–** **Appropriate Assessment**
+## Stage 2 – Appropriate Assessment
 
 - 2.10 Where it is determined that a conclusion of 'no LSEs' cannot be drawn, the analysis must proceed to the stage of Appropriate Assessment. Case law has established that Appropriate Assessment is not a technical term. It refers to whatever level of assessment is appropriate to form a conclusion regarding effects on the integrity (coherence of structure and function) of European sites. As such, it has no pre-ordained methodology. The work involved is essentially identical to that of the Appropriate Assessment Screening stage but involves more detail and the methodology is tailored specifically to the impact pathways and the European sites being assessed.
 - 2.11 The purpose of the stage of Appropriate Assessment is to further explore the potential impacts and effects and to determine whether a conclusion of no adverse effects on integrity can be drawn for any of the 'screened in' European sites. One of the key considerations during this stage is whether there is available mitigation that would entirely address potential effects.
 - 2.12 The stage of Appropriate Assessment must also consider the potential effect(s) on European site integrity from the target plan or project alone and in-combination with other extant or forthcoming plans or projects. The Appropriate Assessment is undertaken in Chapter 4 of the document based on the information available at this early stage of developing the NCN (i.e., 4km wide corridors) to identify, at a high level, any potential effects and document, at a general level, appropriate strategic mitigation measures that could be used in future stages (e.g., route selection, planning, design and implementation).
 
-## **Stages 3 and 4 –** **No Alternatives and Imperative Reasons of** **Overriding Public Importance** **(IROPI)**
+## Stages 3 and 4 – No Alternatives and Imperative Reasons of Overriding Public Importance (IROPI)
 
 - 2.13 In the circumstances that the impacts of a plan or project on a European site cannot be mitigated, Article 6(4) of the Habitats Directive provides a derogation that enables their approval, provided that three tests are met. These tests must be interpreted strictly, and competent authorities are recommended to undertake early engagement with statutory nature conservation bodies to ensure that the tests are adequately addressed and documented. The following three tests must be met in full:
   - No feasible alternative solutions to deliver the objectives of the plan or project exist that would be less damaging;
@@ -222,7 +221,7 @@ integrity.
 - 2.16 If the No Alternatives and IROPI tests are met, a plan or project must provide for adequate compensation (in agreement with statutory nature conservation bodies) to ensure the coherent ecological network of protected sites is safeguarded. In most cases compensatory measures would involve the re-creation of comparable habitat, either as an extension to an existing European site or with the potential to be designated in the future. A range of factors should be considered in identifying compensation, including distance to the affected site, time to full ecological functioning, technical feasibility and the time lag associated with the compensation delivery (i.e. compensation measures should be delivered before the adverse effect occurs).
 - 2.17 Note that, although Stages 3 and 4 are included within this method section, TII confirms that no project contained within, or which falls results from, the NCN Plan will be progressed if an adverse effect on the integrity of any European site would arise.
 
-## **In Combination Scope of the Assessment**
+## In Combination Scope of the Assessment
 
 - 2.18 It is a requirement of the Habitats Regulations that the impact of any land use plan being assessed is not considered in isolation but in-combination with other plans and projects that may also affect the European site(s) in question.
 - 2.19 For example, in the context of the NCN Plan, a reasonable question might be whether the Local Area Plans of local authorities that fall within the spatial coverage of the NCN Plan, might have an in combination effect with the NCN Plan. This synergistic effect may potentially lead to higher recreational pressure in European sites.
@@ -271,9 +270,9 @@ not simply dismissed on that basis but are evaluated for any cumulative contribu
 - Greater Dublin Area Draft Cycle Network Plan (2021)
 - 2.22 As the NCN Plan is focused on providing a national level strategy (as per the National Development Plan) to develop an inter-urban cycle infrastructure, no specific projects have yet been identified for assessment 'in combination'. The AA of the NCN Plan will similarly provide guidance for future specific projects as they are progressed and are subject to the relevant environmental processes.
 
-## **3.** **Appropriate Assessment Screening**
+## 3. Appropriate Assessment Screening
 
-## **Potential Impacts from the National Cycle Network**
+## Potential Impacts from the National Cycle Network
 
 3.1 Development of a particular type could give rise to various categories of impact. The broad categories of impact are set out in Table 3. Some of these impact pathways may only arise during a particular phase of NCN roll out. For example, airborne pollution impacts are only likely to occur during construction and may not arise even then depending on what is involved in creating a given stretch of the NCN.
 
@@ -290,7 +289,7 @@ not simply dismissed on that basis but are evaluated for any cumulative contribu
 
 3.2 Each of the impact pathways are described fully within the Chapter 4 (Appropriate Assessment Screening)
 
-## **European Sites Relevant** **to the Plan** **and Zone of** **Influence**
+## European Sites Relevant to the Plan and Zone of Influence
 
 3.3 There are no standard criteria applicable in all circumstances for determining the ultimate physical scope of an Appropriate Assessment Screening Report. Rather, the source-pathway-receptor model should be used to determine whether there is any potential pathway connecting development to European sites. The source-
 
@@ -300,7 +299,7 @@ pathway-receptor approach is a standard tool in environmental assessment (OPR, 2
   - a. The potential for the final route alignment to run through a European site, thus potentially involving direct landtake or recreational pressure impacts, is accounted for;
   - b. The potential for the final route alignment to lie sufficiently close to a sensitive European site to result in potential visual or noise disturbance (judged in this report to be 200m) is accounted for; and
   - c. Where the European site in question is designated for mobile species such as birds and bats that use land beyond the European site boundary, the potential for the final route alignment to run through functionally-linked land of particular importance in maintaining site integrity is accounted for.
-- 3.5 There are 173 European sites overlapping with the eighty-five 4km wide NCN corridors. At this early stage of the NCN development, the identification of European sites overlapping with NCN corridors provides a high-level overview of restrictions or requirements on any future develop within each of the 4km wide corridors and indicates those parts of the NCN with the greatest risk of affecting European sites (depending on subsequent detailed design). This is entirely appropriate when a plan constitutes the highest possible tier in a multi-stage planning process. Due to the 4km width of the proposed corridors there is only one European site (Mouds Bog SAC) which lies close to a corridor (within 200m) but does not overlap with it. It should be noted that while a 2km zone of influence is considered highly precautionary in this case, the use of a 2km distance in this AA should not be taken to categorically rule out any impacts beyond 2km once detailed design and planning is undertaken, but merely that impact zones over 2km are unable to be defined at a strategic level. **All future** **NCN routes will be** **assessed on a case-by-case basis at the project**  **level where detailed design and location allows greater specificity over** **zones of impact.**
+- 3.5 There are 173 European sites overlapping with the eighty-five 4km wide NCN corridors. At this early stage of the NCN development, the identification of European sites overlapping with NCN corridors provides a high-level overview of restrictions or requirements on any future develop within each of the 4km wide corridors and indicates those parts of the NCN with the greatest risk of affecting European sites (depending on subsequent detailed design). This is entirely appropriate when a plan constitutes the highest possible tier in a multi-stage planning process. Due to the 4km width of the proposed corridors there is only one European site (Mouds Bog SAC) which lies close to a corridor (within 200m) but does not overlap with it. It should be noted that while a 2km zone of influence is considered highly precautionary in this case, the use of a 2km distance in this AA should not be taken to categorically rule out any impacts beyond 2km once detailed design and planning is undertaken, but merely that impact zones over 2km are unable to be defined at a strategic level. **All future NCN routes will be assessed on a case-by-case basis at the project level where detailed design and location allows greater specificity over zones of impact.**
 - 3.6 The European sites included within the Scope of this NIS are presented in Table 6 in Appendix A and are discussed with regards to the impact pathways within the Appropriate Assessment (Chapter 4). They are discussed in relation to each relevant corridor in Appendix C.
 - 3.7 The special conservation interests or qualifying interests listed are taken from the NPWS website for each individual European site. In Ireland, the designation features of SPAs are referred to as Special Conservation Interests (SCI), and these comprise bird species, as well as wetland bird habitats. The designation features of SACs are referred to as Qualifying Interests (QI), and these comprise both species (excluding birds), and habitats.
 - 3.8 Reviewing the proposed NCN corridors and the reasons for designation of European sites, and taking into account what might be involved in creating a cycle path the following impact pathways were identified as having potential to create a significant effect upon European sites:
@@ -312,9 +311,9 @@ pathway-receptor approach is a standard tool in environmental assessment (OPR, 2
   - Direct loss of habitat
   - Loss of functionally-linked habitat
 
-## **Appropriate Assessment Screening** **Conclusion**
+## Appropriate Assessment Screening Conclusion
 
-- 3.9 The previous sections of this report have identified and described the European sites and the potential impact pathways to the National Cycle Network (NCN) Plan. Next the NCN Plan was 'screened' for likely significant effects on European sites. The NCN Plan has a series of objectives presented in Appendix B, which include '*Support connectivity and economic growth of regional urban areas of 5,000+ population as*  *well as priority tourist destinations'*. This involves connecting identified urban areas of 5,000+ population and those urban areas listed in the NTA's urban cycle network strategy, connecting to strategic destinations outside of urban areas (including transport hubs and tourist destinations), as appropriate, integrating with existing and proposed cycling infrastructure (including greenways, safe routes to schools, the EuroVelo network, Interreg projects), as appropriate and integrating with existing and proposed cycling infrastructure in Northern Ireland, as appropriate.
+- 3.9 The previous sections of this report have identified and described the European sites and the potential impact pathways to the National Cycle Network (NCN) Plan. Next the NCN Plan was 'screened' for likely significant effects on European sites. The NCN Plan has a series of objectives presented in Appendix B, which include '*Support connectivity and economic growth of regional urban areas of 5,000+ population as well as priority tourist destinations'*. This involves connecting identified urban areas of 5,000+ population and those urban areas listed in the NTA's urban cycle network strategy, connecting to strategic destinations outside of urban areas (including transport hubs and tourist destinations), as appropriate, integrating with existing and proposed cycling infrastructure (including greenways, safe routes to schools, the EuroVelo network, Interreg projects), as appropriate and integrating with existing and proposed cycling infrastructure in Northern Ireland, as appropriate.
 - 3.10 The NCN has a spatial element in it that sets out 4km wide corridors within which interventions should subsequently be targeted. At this strategic stage these corridors are intentionally wide to enable detailed design work to be undertaken to capture the most appropriate route. However, as the corridors are 4km wide and covering the entirety of the Republic of Ireland, there are a substantial number of sensitive sites within them. Given this and the typical works associated with updating existing cycle routes or constructing new , it is impossible to draw a conclusion of 'no likely significant effect' in relation to the NCN Plan. Therefore, it is necessary to proceed to the next stage of Appropriate Assessment.
 - 3.11 All potential NCN corridors are screened in for the Appropriate Assessment because likely significant effects cannot be dismissed alone, except for corridors 11 (Westport to Castlebar), 26 (Newcastle West to Tralee/Limerick), 57 (Newbridge to Naas) and 68 (Naas to Dublin). These four corridors could be screened out of AA at the Plan level because there are no European sites within the 4km corridors and taking into account the very limited zone of influence cycleways will have beyond their immediate vicinity. The closest European sites for these four corridors are:
   - Corridor 11 (Westport to Castlebar) A very small part of the western-most part of the corridor at Westport lies within 2km of Clew Bay Complex SAC but constitutes an area of open water that is a very small part of the overall corridor and this SAC is not designated for mobile species that would use the land around the cycle route. The nearest SPA is Lough Conn & Lough Cullin SPA but this is located over 12km from the corridor at its closest point.
@@ -323,16 +322,16 @@ pathway-receptor approach is a standard tool in environmental assessment (OPR, 2
   - Corridor 68 (Naas to Dublin) Wicklow Mountains SAC is 14km away. It is designated for sedentary habitats and species. There is no overlap between the corridor and the SAC. The nearest SPA is Poulaphouca Reservoir SPA, located 20km away. This SPA is designated for greylag goose and lesser black backed gull. According to published guidance (see the Appropriate Assessment) core functionally linked habitat for greylag goose is within 2km of its roosts and breeding sites. Lesser black-backed gull may range further but its core habitat is likely to be close to the SPA.
 - 3.12 In all four cases, the absence of any impact pathway linking to a European site means that there will be no likely significant effect on any European site, either alone or 'in combination' with other plans or projects.
 
-## **4.** **Natura Impact Statement:** **Appropriate Assessment**
+## 4. Natura Impact Statement: Appropriate Assessment
 
 - 4.1 The NCN Plan is a strategic guide for future investment in cycle infrastructure, which proposes 4km wide corridors rather than specific routes or particular activities or interventions for each segment. As such, it is not possible at this stage to be definitive regarding the pathways of impact or zones of influence that will apply to the final routes but they can both be assessed at a high level now and further reviewed at the project level when such details are available. Each of the following impact pathways (see Table 3 for reference) have been identified as having a potential likely significant effect upon one or more European sites in relation to the proposed NCN corridors: airborne pollution, disturbance of qualifying interests, recreational pressure, waterborne pollution, direct loss of habitat, and loss of functionally-linked habitat. The likely Zone of Influence of construction and operation of new and/ or existing public cycle routes have been identified using information from published documents and the peer-reviewed literature applicable to Ireland, where available, and the UK. In other words, consideration has been given to the potential pathway via which impact could act upon the special conservation or qualifying interests of European sites.
 - 4.2 This assessment does not provide consent for any future projects arising from the NCN Plan. Each future NCN project will adhere to all required environmental assessments at the design and implementation stages and will also consider the specific measures included in this Appropriate Assessment for each of the NCN corridors. The NCN Plan includes a commitment that no project that has an adverse effect on the integrity of a European site will be progressed.
-- 4.3 As a general principle, the NCN Plan has included a criterion that ensures all routes should be located outside the boundary of any European site (SAC or SPA) unless it can be demonstrated through projectlevel AA Screening (or Appropriate Assessment where necessary) that the ability of that site to achieve its conservation objectives, and that of its qualifying interests to achieve favourable conservation status, would not be impaired. With such a requirement included in the plan it can be concluded that future cycle routes will be designed in a way that avoids direct loss of habitat and would not result in an adverse effect on the integrity of on any European sites.
+- 4.3 As a general principle, the NCN Plan has included a criterion that ensures all routes should be located outside the boundary of any European site (SAC or SPA) unless it can be demonstrated through project-level AA Screening (or Appropriate Assessment where necessary) that the ability of that site to achieve its conservation objectives, and that of its qualifying interests to achieve favourable conservation status, would not be impaired. With such a requirement included in the plan it can be concluded that future cycle routes will be designed in a way that avoids direct loss of habitat and would not result in an adverse effect on the integrity of on any European sites.
 - 4.4 Based on this approach, and because the corridors as defined are sufficiently flexible that any conflicts with European sites can be designed out, it is possible to conclude no adverse effects on the integrity of European sites from the NCN Plan
 - 4.5 It is important to consider the NCN Plan as a whole regarding the identified impact pathways which is done in this section of the report. Here each of the impact pathways are reviewed, as well as potential impacts based on the NCN Plan and possible mitigation measures are included.
 - 4.6 A corridor-by-corridor assessment of the proposed NCN is contained within Appendix C. This identifies all European sites overlapping each 4km wide corridor. It also identifies any corridors where the entire 4km width overlaps with a European site which is important for consideration of impact pathways such as direct land take or recreational pressure. The implications for each corridor are discussed, as well as measures to take into account during the design stage to mitigate or avoid any adverse effects on the integrity of European sites.
 
-## **Mitigation Principles**
+## Mitigation Principles
 
 - 4.7 In broad terms the following approach should be followed to avoid or identify the need for mitigation at European sites when providing the final design for each NCN route:
   - i. Route identification
@@ -348,7 +347,7 @@ pathway-receptor approach is a standard tool in environmental assessment (OPR, 2
 
 ### iii. Project implementation
 
-- 1. Where engineering works are required on existing infrastructure, identify and utilise standard well-established mitigation to reduce any potential impact due to engineering or construction works, such as documented noise or dust control techniques 1
+- 1. Where engineering works are required on existing infrastructure, identify and utilise standard well-established mitigation to reduce any potential impact due to engineering or construction works, such as documented noise or dust control techniques <sup>1</sup>
 - 2. Aim to avoid new construction within 200m of a European site in order to avoid impacts from construction noise or construction related air quality impacts, or operational lighting or visual disturbance impacts on site integrity. If such construction is required, identify whether any negative effects would actually arise (such as through modelling) and, if so, utilise standard well-established mitigation to reduce any potential impact due to engineering or construction works, such as seasonal restrictions where needed, or physical controls;
 - 3. Produce a Construction Environment Management Plan (CEMP) to ensure compliance with all relevant legislation, utilise an ecological clerk of works where necessary.
 - 4.8 For the seventeen corridors whose entire width overlaps with at least one European site, Appendix C sets out the detailed approach to final route design and mitigation. The overlap is generally due to the need to traverse a riverine European site in order to complete the route. The approach is slightly different depending on the interest features of the European sites involved but in broad terms the approach should be:
@@ -357,21 +356,21 @@ pathway-receptor approach is a standard tool in environmental assessment (OPR, 2
   - iii. If a new bridge crossing is required, the following general requirements must be followed in designing and assessing the structure:
     - 1. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat, or supporting habitat for SPA birds;
     - 2. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented;
-    - 3. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above2 ;
+    - 3. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above<sup>2</sup> ;
     - 4. A noise impact assessment of bridge construction sensitive receptors will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of relevant species;
 
-1 Such as ensuring works are timed to take place outside the sensitive season, or implementing noise mitigation (such as cowling or shielding or use of a temporary noise fence) to reduce noise emissions to non-disturbing levels, or implementing air quality mitigation measures such as hose listed in Institute of Air Quality Management Guidance: http://iaqm.co.uk/text/guidance/construction-dust-2014.pdf
+<sup>1</sup> Such as ensuring works are timed to take place outside the sensitive season, or implementing noise mitigation (such as cowling or shielding or use of a temporary noise fence) to reduce noise emissions to non-disturbing levels, or implementing air quality mitigation measures such as hose listed in Institute of Air Quality Management Guidance: http://iaqm.co.uk/text/guidance/construction-dust-2014.pdf
 
-2 Broome, S.W., Craft, C.B., Struck, S.D. and M. San Clements. 2005. Effects of Shading from Bridges on Estuarine Wetlands. [pdf] Available at: https://connect.ncdot.gov/projects/planning/RNAProjDocs/2001-12FinalReport.pdf. A study undertaken by AECOM for a new bypass in the UK also investigated this issue, considering various different bridge types and dimensions across the country and the effect it had on riverine vegetation. This supported a preferred height:width ratio of 0.7 or above.
+<sup>2</sup> Broome, S.W., Craft, C.B., Struck, S.D. and M. San Clements. 2005. Effects of Shading from Bridges on Estuarine Wetlands. [pdf] Available at: https://connect.ncdot.gov/projects/planning/RNAProjDocs/2001-12FinalReport.pdf. A study undertaken by AECOM for a new bypass in the UK also investigated this issue, considering various different bridge types and dimensions across the country and the effect it had on riverine vegetation. This supported a preferred height:width ratio of 0.7 or above.
 
 - 5. Water quality protection measures will be required;
 - 6. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity.
 - iv. If detailed design work indicates that a new crossing is required but it is not possible to deliver such a crossing without an adverse effect on site integrity, the identified potential alternative solutions should be taken forward, or the corridor otherwise revised so that adverse effects on the integrity of European sites are avoided.
 
-## **Airborne Pollution**
+## Airborne Pollution
 
-- 4.9 The principal pollutant of concern to habitats is oxides of nitrogen (NOx) emitted from combustion and particularly vehicle exhausts. According to the World Health Organisation, the critical NOx concentration (critical threshold) for the protection of vegetation is 30 µgm 3 . More recent evidence indicates that some vehicles (notably petrol cars) also emit ammonia, which makes a disproportionately large contribution to nitrogen deposition where it is emitted. Reflecting its greater toxicity ammonia has a much lower critical load than NOx of 1 µgm 3 for sites in which lichens and bryophytes are a significant part of the interest, to 3 µgm 3 for all other vegetation. In addition, ecological studies have determined 'critical loads' of atmospheric nitrogen deposition (that is, NOx combined with ammonia NH3) for key habitats within the European sites in the study area. The critical load is the rate of deposition beyond which research indicates that adverse effects can reasonably be expected to occur.
-- 4.10 Clearly in this case the emission of vehicle exhaust pollutants would only be (potentially) appropriate during construction of the NCN where actual new construction was required. With regard to pollution from road traffic, Institute of Air Quality Management Guidance states that, "*Beyond 200 m, the contribution of vehicle*  *emissions from the roadside to local pollution levels is not significant"* (Holman, et al., 2020) See Plate 2 below.
+- 4.9 The principal pollutant of concern to habitats is oxides of nitrogen (NOx) emitted from combustion and particularly vehicle exhausts. According to the World Health Organisation, the critical NOx concentration (critical threshold) for the protection of vegetation is 30 µgm <sup>3</sup> . More recent evidence indicates that some vehicles (notably petrol cars) also emit ammonia, which makes a disproportionately large contribution to nitrogen deposition where it is emitted. Reflecting its greater toxicity ammonia has a much lower critical load than NOx of 1 µgm <sup>3</sup> for sites in which lichens and bryophytes are a significant part of the interest, to 3 µgm <sup>3</sup> for all other vegetation. In addition, ecological studies have determined 'critical loads' of atmospheric nitrogen deposition (that is, NOx combined with ammonia NH3) for key habitats within the European sites in the study area. The critical load is the rate of deposition beyond which research indicates that adverse effects can reasonably be expected to occur.
+- 4.10 Clearly in this case the emission of vehicle exhaust pollutants would only be (potentially) appropriate during construction of the NCN where actual new construction was required. With regard to pollution from road traffic, Institute of Air Quality Management Guidance states that, "*Beyond 200 m, the contribution of vehicle emissions from the roadside to local pollution levels is not significant"* (Holman, et al., 2020) See Plate 2 below.
 
 ![Plate 1. Generalised model of traffic contribution to concentrations of pollutants at different distances from a road](assets/p512-f01.webp)
 
@@ -379,44 +378,44 @@ pathway-receptor approach is a standard tool in environmental assessment (OPR, 2
 - 4.12 All terrestrial European sites shown within Table 6 Appendix A lie within one or more of the proposed NCN corridors and therefore could (pending detailed route planning and design) lie within 200m of at least one NCN cycle route, all of which are sensitive to atmospheric nitrogen deposition to varying degrees. Although there are no details regarding specific measures planned or required for each cycle route, work could include improvements to the standard of existing roads, widening existing roads to include a cycle lane and/ or construction of a new cycleway. There is thus the potential for impacts during the construction stage from construction vehicles within the proposed cycle network sites, or along roads leading up to the sites, as well
 
 - as any generators that may be needed for the works. Operationally cycle networks would not impact European sites with regards to air quality once any construction has been completed.
-- 4.13 Depending on the nature of the construction works and the substrates and materials involved there is also some potential for limited localised dust generation that may require inclusion of standard dust dispersion control methods, although this is likely to affect a much smaller zone even than exhaust pollutants. For the purposes of assessment, according to guidance from the Institute of Air Quality Management3 , with respect to possible effects due to dust, *"an assessment will normally be required where there is…an 'ecological*  *receptor' within: 50m of the boundary* *of the site; or 50m of the route(s) used by construction vehicles on*  *the public highway, up to 500m from the site entrance(s)".*
-- 4.14 As identified in Appendix C, 65 of the 85 proposed NCN corridors overlap with at least one European site. Since the actual potential for any effects depends on the final route alignment within the proposed corridor and details of the individual works and interventions required for each cycle route as it progresses through planning and design stages, no traffic or air quality modelling can be undertaken at this stage to quantify the impact of the construction of potential cycle routes on European sites. However, it also means that within the proposed NCN corridors there is considerable flexibility for individual routes to be selected and designed to minimise any impact to an insignificant level, either through ensuring any construction work involving emissions is located at least 200m (50 m for dust emissions), from the nearest SAC or SPA, and/or by ensuring that standard well-established mitigation (such as that used to control dust generation and dispersal4 ) is utilised to remove emissions or reduce them to an insignificant level.
-- 4.15 Even for the seventeen corridors that lie entirely within a European site it may be possible to avoid new construction (such as by using existing bridge crossings of rivers) and even if new construction cannot be avoided, only some areas of the SACs involved are sensitive to atmospheric nitrogen deposition. For example, most of the SACs involved are riverine sites and 'in river' features are more typically phosphatelimited rather than nitrogen-limited. In other words, phosphorus is the principal nutrient controlling eutrophication and this does not stem from atmosphere. While most of these riverine habitats also include wetland terrestrial habitats as interest features (such as wet heathland or alluvial woodland) these are not distributed the entire length of the river, and some (such as alluvial woodland) are not identified on the Air Pollution Information System as being vulnerable to atmospheric nitrogen deposition. Moreover, research has indicated that long-term exposure to nitrogen sources (which will not arise from the NCN Plan or any of its cycleways) is more important to short-term exposure from activities such as construction. For example, '*critical loads relate to the potential effects over periods of decades… critical loads provide the long-term*  *deposition* [emphasis added] *below which we are sure that adverse ecosystem effects will not occur'**5* .
-- 4.16 In Appendix C it is identified for all corridors that overlap with a European site that '*The final route alignment*  *should aim to avoid any new construction within 200m of any European sites and if any* *new construction*  *within 200m is needed to create the cycle route an air quality assessment (and potentially air quality*  *mitigation) will be required to ensure there is no air pollution impacts on sensitive habitats'.* A paragraph is included within the NCN Plan to reflect the above quoted text from Appendix C. It states that initiatives brought forward under each of the proposed routes will need scrutiny to determine whether potential for significant effects on European sites exist, and if so should undertake a project level Appropriate Assessment to determine whether the initiative/route would have a significant effect, or adverse effect on the integrity of European sites either alone or in combination with other plans and projects.
+- 4.13 Depending on the nature of the construction works and the substrates and materials involved there is also some potential for limited localised dust generation that may require inclusion of standard dust dispersion control methods, although this is likely to affect a much smaller zone even than exhaust pollutants. For the purposes of assessment, according to guidance from the Institute of Air Quality Management<sup>3</sup> , with respect to possible effects due to dust, *"an assessment will normally be required where there is…an 'ecological receptor' within: 50m of the boundary of the site; or 50m of the route(s) used by construction vehicles on the public highway, up to 500m from the site entrance(s)".*
+- 4.14 As identified in Appendix C, 65 of the 85 proposed NCN corridors overlap with at least one European site. Since the actual potential for any effects depends on the final route alignment within the proposed corridor and details of the individual works and interventions required for each cycle route as it progresses through planning and design stages, no traffic or air quality modelling can be undertaken at this stage to quantify the impact of the construction of potential cycle routes on European sites. However, it also means that within the proposed NCN corridors there is considerable flexibility for individual routes to be selected and designed to minimise any impact to an insignificant level, either through ensuring any construction work involving emissions is located at least 200m (50 m for dust emissions), from the nearest SAC or SPA, and/or by ensuring that standard well-established mitigation (such as that used to control dust generation and dispersal<sup>4</sup> ) is utilised to remove emissions or reduce them to an insignificant level.
+- 4.15 Even for the seventeen corridors that lie entirely within a European site it may be possible to avoid new construction (such as by using existing bridge crossings of rivers) and even if new construction cannot be avoided, only some areas of the SACs involved are sensitive to atmospheric nitrogen deposition. For example, most of the SACs involved are riverine sites and 'in river' features are more typically phosphatelimited rather than nitrogen-limited. In other words, phosphorus is the principal nutrient controlling eutrophication and this does not stem from atmosphere. While most of these riverine habitats also include wetland terrestrial habitats as interest features (such as wet heathland or alluvial woodland) these are not distributed the entire length of the river, and some (such as alluvial woodland) are not identified on the Air Pollution Information System as being vulnerable to atmospheric nitrogen deposition. Moreover, research has indicated that long-term exposure to nitrogen sources (which will not arise from the NCN Plan or any of its cycleways) is more important to short-term exposure from activities such as construction. For example, '*critical loads relate to the potential effects over periods of decades… critical loads provide the long-term deposition* [emphasis added] *below which we are sure that adverse ecosystem effects will not occur'<sup>5</sup>* .
+- 4.16 In Appendix C it is identified for all corridors that overlap with a European site that '*The final route alignment should aim to avoid any new construction within 200m of any European sites and if any new construction within 200m is needed to create the cycle route an air quality assessment (and potentially air quality mitigation) will be required to ensure there is no air pollution impacts on sensitive habitats'.* A paragraph is included within the NCN Plan to reflect the above quoted text from Appendix C. It states that initiatives brought forward under each of the proposed routes will need scrutiny to determine whether potential for significant effects on European sites exist, and if so should undertake a project level Appropriate Assessment to determine whether the initiative/route would have a significant effect, or adverse effect on the integrity of European sites either alone or in combination with other plans and projects.
 - 4.17 Based on the inclusion of this paragraph within the final NCN Plan, it is considered that a sufficient framework exists to ensure that the proposed routes within the NCN Plan could be designed and delivered in such a way as to avoid an adverse effect on European sites with regards to air pollution.
 
-## **Disturbance of Qualifying Interests**
+## Disturbance of Qualifying Interests
 
 4.18 With regards to the NCN, noise and visual disturbance would only be considered an issue if they are affecting sites designated for vulnerable animal interest (particularly birds and bats) rather than their habitats and would represent a net change in the current exposure. This potentially applies to any European site
 
-3 IAQM. (2016) *Guidance on the assessment of dust from demolition and construction*. The Institute of Air Quality Management. Version 1.1.
+<sup>3</sup> IAQM. (2016) *Guidance on the assessment of dust from demolition and construction*. The Institute of Air Quality Management. Version 1.1.
 
-4 Such as those listed in Institute of Air Quality Management Guidance: http://iaqm.co.uk/text/guidance/construction-dust-2014.pdf
+<sup>4</sup> Such as those listed in Institute of Air Quality Management Guidance: http://iaqm.co.uk/text/guidance/construction-dust-2014.pdf
 
-5 source: page 220, World Health Organization. 2000. Air Quality Guidelines for Europe. WHO Regional Publications, European Series, No. 91. Second Edition
+<sup>5</sup> source: page 220, World Health Organization. 2000. Air Quality Guidelines for Europe. WHO Regional Publications, European Series, No. 91. Second Edition
 
 within 200m of a cycle route on the basis that unlikely significant noise or lighting disturbance would arise at greater distances. The rationale for the use of a 200m distance is cited below. All European sites within the proposed 4km corridors are therefore included within the analysis of this pathway on the basis that subsequent to final routing decisions (to be determined during the planning and design stages) they could ultimately lie within 200m of part of an NCN corridor.
 
-## **Noise Disturbance during Construction and Operation**
+## Noise Disturbance during Construction and Operation
 
 - 4.19 The factors that influence a species response to a noise disturbance are numerous, but key factors are species sensitivity, the scale of the impact (e.g., the noise loudness), proximity of disturbance sources and timing/duration of the potentially disturbing activity. Regarding construction noise impacts on waterfowl and waders, AECOM's professional experience is that in broad terms (to be confirmed by noise modelling for individual schemes) noise impacts from conventional construction techniques are unlikely to arise from noise-generating activities located more than c. 200m from the qualifying bird species. Studies indicate that noise levels in excess of 84dB(A) typically elicit a flight response in birds (Cutts & Allan, 1999) while those below 55dB elicit no response. The same research recommends that construction noise levels should generally be kept below 70dB at the boundary of the European sites/functionally linked land to avoid excessive disturbance of birds (Cutts, et al., 2009).
 - 4.20 The noisiest construction activity is generally impact piling, where a hammer is dropped on the pile. This has a typical maximum noise level of 100-110dB at 1m from source. Noise attenuates by 6dB for every doubling of distance, such that impact piling typically results in noise levels below 70dB at distances of more than 100m from source. Therefore, a 200m separation between construction activity and a European site should generally ensure no disturbance arises through this pathway. This does not obviate the need for project-level Appropriate Assessment for individual applications (not least because the difference between the baseline and future noise levels may also be relevant) but aids in determining whether the proposed corridors pose a risk of conflict with SPAs through the pathway of construction-related noise. If, during detailed routing decisions, it is not possible or desirable to route an area of cycleway requiring construction work 200m or more away from a sensitive European site, then it will be necessary to undertake noise modelling for any significant construction works and, if the modelling indicates it is required, either implement seasonal avoidance where appropriate (for example, ensuring works are timed to take place outside the sensitive season, such as the September to March period for sites designated for wintering birds) or implement noise mitigation (such as cowling or shielding or use of a temporary noise fence) to reduce noise emissions to non-disturbing levels.
 - 4.21 Underwater noise can also be a concern where in river works may be needed (such as for construction of a new cycle bridge over a river) and the site in question is designated for noise-sensitive receptors such as salmon. In Table 6 and Appendix C there are sixteen European sites designated for this species that lie within a 4km corridor of the NCN. At this stage of the NCN development where 4km corridors are included, routing and constructions methods have not yet been determined. However, there are several methods of minimising or avoiding underwater noise disturbance or harm to fish species such as through use of 'silent' piling techniques or seasonal separation between the works and the sensitive qualifying interests.
 - 4.22 With regards to operational traffic, as the proposed corridors are cycle networks the noise created by the network is likely to be de minimis.
 
-## **Visual Disturbance during Construction and Operation**
+## Visual Disturbance during Construction and Operation
 
 - 4.23 Some species of birds and other wildlife (such as bats) are also sensitive to lighting or other visual disturbances such as human presence. The concern regarding the effects of visual disturbance on birds stems from the birds expending more energy than is necessary and spending an increased amount of time responding to the disturbance rather than feeding (Riddington, et al., 1996). Disturbance therefore risks increasing energetic output while reducing energetic input, which can adversely affect the 'condition' and ultimately survival of the birds. In addition, displacement of birds from one feeding site to others can increase the pressure on the resources available within the remaining sites, as they have to sustain a greater number of birds (Gill, et al., 1998). Moreover, the more time a breeding bird spends disturbed from its nest, the more its eggs are likely to cool and the more vulnerable they, or any nestlings, are to predators.
 - 4.24 The distance at which a species takes flight when approached by a disturbing stimulus is known as the 'tolerance distance' (also called the 'escape flight distance') and differs between species to the same stimulus and within a species to different stimuli. For instance, a DTI study of birds of the northwest coast
 
-- of England noted that: "*Divers and scoters were absent from the mouths of some busier estuaries, notably*  *the Mersey... Both species are known to be susceptible to disturbance from boats, and their relative scarcity*  *in these areas... may in part reflect the volume of boat traffic in these areas*" (Department for Trade and Industry, 2006).
+- of England noted that: "*Divers and scoters were absent from the mouths of some busier estuaries, notably the Mersey... Both species are known to be susceptible to disturbance from boats, and their relative scarcity in these areas... may in part reflect the volume of boat traffic in these areas*" (Department for Trade and Industry, 2006).
 - 4.25 Disturbance from visual intrusion such as lighting is likely to be most relevant if the cycle infrastructure is immediately adjacent to an SPA or certain SACs (e.g., those designated for bat species) as cycle networks can result in an increase in path-side lighting. Lighting is only likely to be an issue if the NCN Plan results in the introduction of street lighting to pathways/roads within close proximity of these European sites which are currently unlit.
 - 4.26 Many of the Europeans sites that overlap with the proposed corridors are very large and the length of the proposed corridor may be within a small section; this may mean that even if noise or light is generated to a level that could cause an impact, the impact would not affect a significant area of the European site (SAC & SPA), or a significant proportion (>1%) of an SPA population. Moreover, construction works could potentially be timed to avoid sensitive periods (such as night, when many waterfowl and waders forage undisturbed, or, for sites designated for non-breeding birds, the winter season).
-- 4.27 Taking into account the potential for noise, lighting and other visual disturbance during construction and operation, Appendix C identifies for all corridors that overlap with a European site that '*The final route*  *alignment should* *avoid any new construction within 200m of any European sites and within 200m of any*  *European sites there should be no new lighting introduced in currently unlit areas* *unless it can be*  *demonstrated that there would be no adverse effect on site integrity. If any new construction within 200m is*  *needed to create the cycle route a noise assessment (and potentially visual mitigation* *or seasonal*  *restrictions on works) will be required to ensure there is no construction-related disturbance that could*  *significantly affect SPA birds'.*
+- 4.27 Taking into account the potential for noise, lighting and other visual disturbance during construction and operation, Appendix C identifies for all corridors that overlap with a European site that '*The final route alignment should avoid any new construction within 200m of any European sites and within 200m of any European sites there should be no new lighting introduced in currently unlit areas unless it can be demonstrated that there would be no adverse effect on site integrity. If any new construction within 200m is needed to create the cycle route a noise assessment (and potentially visual mitigation or seasonal restrictions on works) will be required to ensure there is no construction-related disturbance that could significantly affect SPA birds'.*
 - 4.28 Even for the seventeen corridors that lie entirely within a European site it may be possible to avoid new construction (such as by using existing bridge crossings of rivers). If new construction cannot be avoided, Appendix C identifies that a noise impact assessment of bridge construction will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of qualifying species. Appendix C also identifies that lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity.
 - 4.29 Based on the inclusion of this approach to route finalisation and associated pre-consent impact assessment within the final NCN Plan, it is considered that a sufficient framework exists to ensure that future routes within the NCN Plan could be designed and delivered in such a way as to avoid an adverse effect on European sites with regards to disturbance.
 
-## **Recreational Pressure**
+## Recreational Pressure
 
 - 4.30 Recreational use of a European site has the potential to:
   - Cause disturbance to sensitive species, particularly ground-nesting birds and (where relevant) wintering wildfowl;
@@ -440,7 +439,7 @@ the seasons in relation to a number of very specific factors, for example the wi
 
 understorey and one with a low shrub understorey). Horse traffic was found to cause the largest reduction in vegetation cover. The forb-dominated vegetation suffered greatest disturbance but recovered rapidly. Higher trampling intensities caused more disturbance.
 
-- 4.36 The most recent National Parks and Wildlife Report on European protected habitats and species in Ireland6 identified recreational infrastructure and leisure activities as a substantial threat and pressure to a large number of European sites. The report identifies the following habitats as having inadequate or bad overall status due to recreation, among other activities: drift lines, vegetated shingle, marram dunes (white dunes), embryonic shifting dunes, decalcified *Empetrum* dunes, fixed dunes (grey dunes), decalcified dune heath and calaminariam grassland. 'Development, construction and use of residential, commercial, industrial and recreational infrastructure and areas' is identified as a pressure in 41% of habitats. The report identifies that the main pressures on habitats are ecologically unsuitable grazing levels – which can be undergrazing (or even abandonment) as well as overgrazing; pollution of freshwaters and coastal marine waters; drainage and/or cutting of peatlands; invasive species; and recreational pressures.
+- 4.36 The most recent National Parks and Wildlife Report on European protected habitats and species in Ireland<sup>6</sup> identified recreational infrastructure and leisure activities as a substantial threat and pressure to a large number of European sites. The report identifies the following habitats as having inadequate or bad overall status due to recreation, among other activities: drift lines, vegetated shingle, marram dunes (white dunes), embryonic shifting dunes, decalcified *Empetrum* dunes, fixed dunes (grey dunes), decalcified dune heath and calaminariam grassland. 'Development, construction and use of residential, commercial, industrial and recreational infrastructure and areas' is identified as a pressure in 41% of habitats. The report identifies that the main pressures on habitats are ecologically unsuitable grazing levels – which can be undergrazing (or even abandonment) as well as overgrazing; pollution of freshwaters and coastal marine waters; drainage and/or cutting of peatlands; invasive species; and recreational pressures.
 - 4.37 Forty-nine European sites listed in Table 6 overlap with at least one proposed 4km wide NCN corridor and are designated for at least one of the habitats listed above. Those corridors where the entire 4km width traverses a European site and where it has the potential to introduce new access into an SAC or SPA pose the greatest potential for recreational impacts and are the subject of detailed discussion below.
 - 4.38 Using existing infrastructure through European sites (e.g. existing routes or greenways) for sections of the NCN may not materially alter the exposure of those European sites to disturbance above the existing baseline level. Even new infrastructure may not increase recreational disturbance risk if, for example, public access to the site is already well managed, the features are not particularly disturbance sensitive, and/or the new infrastructure is located such that it would not materially increase exposure of the qualifying interests of the site to disturbance. However, improving and creating new cycle routes past European sites could create easier access to the site and its sensitive features, and therefore cause greater pressure, with regards to both trampling by foot, erosion by bike and disturbance to sensitive species, on European sites in close proximity to the proposed cycle routes.
 - 4.39 Appendix C identifies the 4km wide NCN corridors that overlap with a European site and the European sites involved. In the vast majority of cases the nature of the 4km wide corridor is such that the final design of the cycle way could enable sensitive European sites to be avoided if required; site sensitivity would need to be considered during detailed design. As a general principle any new construction for a cycleway should remain at least 200m from European sites and this will generally work to restrict any potential increase in recreational access. If existing infrastructure through a European site (such as an existing road) is to be used to carry the cycle way then there should be an assessment of the implications for recreational pressure of providing the cycle way. If the implications are deemed unacceptable then the corridor is sufficiently wide the cycleway can be rerouted for that section. In developing the NCN three corridors were identified which entirely overlapped with European sites meaning that the final cycle route would have to traverse the European site(s) in some form:
@@ -450,7 +449,7 @@ understorey and one with a low shrub understorey). Horse traffic was found to ca
 - 4.40 For these three corridors it was identified that relatively limited amendments to the corridors would mean that the corridor would avoid entirely occupying European sites thus allowing for the possibility for the final cycle way to be located entirely outside European sites if required to avoid adverse effects on integrity. The version of all three corridors in the final NCN Plan thus incorporates this change.
 - 4.41 Notwithstanding these amendments, there remain seventeen instances of the entire width of the 4km wide corridor overlapping with a European site meaning that in these locations it would not be possible to determine a final routing within the corridor that entirely avoided the European site. In all instances this is due to the need for bridge crossings of rivers, either using existing infrastructure or new infrastructure, and
 
-6 The Status of EU Protected Habitats and Species in Ireland, 2019. https://www.npws.ie/publications/article-17-reports
+<sup>6</sup> The Status of EU Protected Habitats and Species in Ireland, 2019. https://www.npws.ie/publications/article-17-reports
 
 avoidance of the European site would entail significant rerouting of the corridor; in some cases even rerouting would be difficult because some of the destination settlements cannot be reached from the origin settlement without traversing an SAC or SPA:
 
@@ -480,16 +479,16 @@ avoidance of the European site would entail significant rerouting of the corrido
 - 4.44 In all three cases there is an existing road through the SPA so access already exists. If any works to the existing route, or any new route construction, were required, a study would need to be undertaken in detailed route design to confirm that there would be no material change in accessibility to affect nesting hen harrier.
 - 4.45 With this approach to design of the final routes it is considered that a framework exists at this NCN Plan level to avoid or adequately mitigate adverse effects on the integrity of European sites through recreational pressure.
 
-## **Waterborne Pollution**
+## Waterborne Pollution
 
 - 4.46 The quality of the water that feeds European sites is an important determinant of the nature of their habitats and the species they support. Poor water quality can have a range of environmental impacts: At high levels, toxic chemicals and metals can result in immediate death of aquatic life, and can have detrimental effects even at lower levels, including increased vulnerability to disease and changes in wildlife behaviour.
 - 4.47 Cycle routes in general operation would not increase pollution risk due to their nature e.g., non-motorised travel. However, any maintenance of these cycle routes once in operation would require further assessment when details on operational maintenance activities are developed. During construction, there is a risk of accidental pollution (such as runoff of sediment, chemicals, hydrocarbons and salt spray from de-icing) of aquatic, marine and riverine European sites during construction or the creation of new hard surfaces increasing surface water runoff, if they occur within close proximity of a sensitive European site.
 - 4.48 Depending on the nature and location of the works, impacts could occur at varying distances from the proposed cycle routes. As the NCN Plan includes 4km wide corridors within which a final route could be developed, all European sites within the proposed corridors are included within the analysis of this pathway.
-- 4.49 The proposed cycle corridors are likely to involve some construction such as improving the standards of the roads or widening to include a cycle lane which could cause a waterborne pollution event to occur. However, it is an offence to pollute the water environment in Ireland. This is legislated through the Local Government (Water Pollution) Act, 1977 (Office of the Attorney General, 1977) and the 1990 Amendment Act (Office of the Attorney General, 1990) where it states: "*a person shall not cause or permit any polluting matter to enter*  *waters* (3(1))". Waters within this definition includes: "*(a) any (or any part of any) river, stream, lake, canal,*  *reservoir, aquifer, pond, watercourse or other inland waters whether natural or artificial;* *(b) any tidal waters*  *and, (c)* *where the context permits, any* *beach, riverbank, salt marsh or other area which is contiguous to*  [anything previously mentioned]*"*.
+- 4.49 The proposed cycle corridors are likely to involve some construction such as improving the standards of the roads or widening to include a cycle lane which could cause a waterborne pollution event to occur. However, it is an offence to pollute the water environment in Ireland. This is legislated through the Local Government (Water Pollution) Act, 1977 (Office of the Attorney General, 1977) and the 1990 Amendment Act (Office of the Attorney General, 1990) where it states: "*a person shall not cause or permit any polluting matter to enter waters* (3(1))". Waters within this definition includes: "*(a) any (or any part of any) river, stream, lake, canal, reservoir, aquifer, pond, watercourse or other inland waters whether natural or artificial; (b) any tidal waters and, (c) where the context permits, any beach, riverbank, salt marsh or other area which is contiguous to*  [anything previously mentioned]*"*.
 - 4.50 Therefore, every project must have a duty of care to the water environment and produce and implement plans and procedures to prevent discharge from works entering surface, groundwater, wetlands or coastal waters. This is usually undertaken in the form of a Construction Environment Management Plan (CEMP) which includes measures for the protection of ground and surface waters, pollution prevention measures and emergency response plan for pollution events.
 - 4.51 As such it is regarded that the proposed cycle routes can be designed in a way to prevent pollution to the water environment to ensure no adverse effects from water pollution on any European site. The NCN Plan states that each project bought forward through the Plan is required to produce a CEMP to ensure compliance with the Water Pollution Act.
 
-## **Direct Loss of Habitat**
+## Direct Loss of Habitat
 
 4.52 Direct loss of habitat may occur where existing infrastructure is widened or where new cycle routes are constructed away from previous infrastructure through a European site. Removing land from European sites may affect the structure and function of a European site in several ways including reducing qualifying habitats or habitats upon which qualifying species rely, removal of food sources and nesting/roosting
 
@@ -527,7 +526,7 @@ opportunities or shelter. A reduction in the land available within the European 
 
 ## Corridor 5 (Letterkenny to Sligo)
 
-### **Route** **Assessment** **Mitigation or avoidance measure** **to be included in NCN Plan**
+### Route Assessment Mitigation or avoidance measure to be included in NCN Plan
 
 At Sligo, the entire 4km corridor traverses either the Cummeen Strand SPA and Cummeen Strand/Drumcliff Bay (Sligo Bay) SAC, or Lough Gill SAC. Cummeen Strand SAC is designated for its estuaries, mudflats and sandflats not covered by seawater at low tide, embryonic shifting dunes, shifting dunes along the shoreline with Ammophila arenaria (white dunes), fixed coastal dunes with herbaceous vegetation (grey dunes), *Juniperus communis* formations on heaths or calcareous grasslands and calcareous grassland. Lough Gill SAC is designated for its natural eutrophic lakes with Magnopotamion or Hydrocharition - type vegetation, calcareous grassland, oak woodland, alluvial forest, and populations of white-clawed crayfish, sea lamprey, brook lamprey, river lamprey, salmon and otter. The SPA is designated for its light-bellied brent goose, oystercatcher, redshank and wetland and waterbirds.
 
@@ -553,38 +552,20 @@ If detailed design work indicates that a new crossing of either Cummeen Strand S
 | --- | --- | --- |
 | Corridor 6 (Sligo to Enniskillin) Corridor 8 (Longford to Sligo) Corridor 9 (Sligo to Ballina) | At Ballisodare and again at Collooney the entire 4km corridor for all three routes traverses the Unshin River SAC. The SAC is designated for its water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation, its semi-natural dry grasslands and scrubland facies on calcareous substrates (\* important orchid sites), its Molinia meadows on calcareous, peaty or clayey-silt-laden soils, its alluvial forests with Alnus glutinosa and Fraxinus excelsior and its populations of salmon and otter. In all three cases it would not be possible to make the connection to Sligo from the south without crossing the Unshin River SAC due to the length of the river. | The approach to delivering this corridor should be as follows: 1. Where feasible the crossing will be made using existing road bridges; 2. Where engineering works to a road bridge would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or salmon population; 3. If a new bridge crossing the Unshin River SAC is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding salmon and otter will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of either species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. If detailed design work indicates that a new crossing of the Unshin River is required but it is not possible to deliver such a crossing over the SAC without an adverse effect on site integrity, the |
 |  |  | Corridor should be revised (such as to not to connect to Sligo) to demonstrate no adverse effect on site integrity. |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 | Corridor 10 (Ballina to Castlebar) | West of Foxford the entire 4km corridor traverses the River Moy SAC/ Lough Conn and Lough Cullin SPA. The SAC is designated for its lowland hay meadows, active raised bogs, degraded raised bogs still capable of natural regeneration, depressions on peat substrates of the Rhynchosporion, alkaline fens, old sessile oak woods with Ilex and Blechnum in the British Isles, alluvial forests with Alnus glutinosa and Fraxinus excelsior and its populations of white clawed crayfish, sea lamprey, brook lamprey, salmon and otter. It would be possible to divert around the SPA but due to the length and large area covered by the River Moy it would not be possible to deliver this corridor without a crossing of the River Moy SAC without a c. 20km detour and back. | The approach to delivering this corridor should be as follows: 1. Where feasible the crossing will be made using one of existing road bridges across the River Moy; 2. Where engineering works to a road bridge would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or white-clawed crayfish, salmon or lamprey populations; 3. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC/SPA boundaries and/or must involve no loss of qualifying SAC habitat or supporting habitat for SPA birds; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding SPA birds, salmon, lamprey and otter will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of either species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. If detailed design work indicates that a new crossing of the River Moy SAC or Lough Conn and Lough Cullin SPA would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to make the 20km eastwards detour to avoid the River Moy to demonstrate no adverse effect on site integrity. |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 | Corridor 12 (Galway to Castlebar) Corridor 13 (Castlebar to Longford) | In the vicinity of Lakeland Lower the entire 4km corridor for both routes traverses the River Moy SAC. Due to the length and large area covered by the River Moy it would not be possible to deliver this corridor without a crossing of the River Moy SAC without a c. 20km detour and back. | The approach to delivering this corridor should be as follows: 1. Where feasible the crossing will be made using one of existing road bridges across the River Moy; 2. Where engineering works to a road bridge would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or white-clawed crayfish, salmon or lamprey populations; 3. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding salmon, lamprey and otter will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of either species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. If detailed design work indicates that a new crossing of the River Moy SAC would not be possible |
 |  |  | without an adverse effect on site integrity, the Corridor should be revised, such as to make the 20km |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 | Corridor 19 (Limerick to Portlaoise) | Between Ballyduff and Carrowreagh the entire 4km corridor lies within Slieve Bloom Mountains SPA for at least 5km and it also passes through the SAC at Lacka. At Lacka the 4km buffer also crosses the River Barrow And River Nore SAC. The Slieve Bloom Mountains SAC is designated for its wet heaths with Erica tetralix, blanket bogs and alluvial forests with Alnus glutinosa and Fraxinus excelsior. The SPA is designated for its hen harrier population. The River Barrow and Nore SAC is designated for its estuaries, mudflats and sandflats not covered by seawater at low tide, reefs, Salicornia and other annuals colonising mud and sand, Atlantic salt meadows, Mediterranean salt meadows, Water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation, European dry heaths, Hydrophilous tall herb fringe communities of plains and of the montane to alpine levels, Petrifying springs with tufa formation, Old sessile oak woods with Ilex and Blechnum in the British Isles, Alluvial forests with Alnus glutinosa and Fraxinus excelsior, Desmoulin's Whorl Snail, Freshwater Pearl Mussel, White-clawed Crayfish, Sea Lamprey, Brook Lamprey, River Lamprey, Twaite Shad, Salmon, Otter, Killarney Fern and Nore Pearl Mussel. There is no way to make the connection to Portlaoise without traversing the River Barrow & River Nore SAC and/or the River Nore SPA. | The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow the existing road through the SAC/SPA; 2. Where engineering works to the road would be required to render it suitable, there must be no loss of SAC habitat and an assessment would be required to ensure there was no loss of functionally-linked habitat that might affect the ability of the SPA to support its hen harrier population. Construction must be timed to avoid the sensitive season for hen harrier. 3. Where engineering works to a road bridge across the River Barrow & River Nore SAC would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. They must be situated so that no loss of SAC plant species would arise. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or Desmoulin's Whorl Snail, Freshwater Pearl Mussel, White-clawed Crayfish, Sea Lamprey, Brook Lamprey, River Lamprey, Twaite Shad, Salmon, Otter, Killarney Fern and Nore Pearl Mussel populations; 4. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC/SPA boundaries and/or must involve no loss of qualifying SAC habitat or supporting habitat for SPA birds; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding hen harrier, otter and qualifying fish species will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of any species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 |  |  | f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. |
 |  |  | If detailed design work indicates that any improvements to the existing road through the Slieve Bloom Mountains SAC/SPA or a new crossing of the River Nore would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to end before Portlaoise to demonstrate no adverse effect on site integrity. |
 | Corridor 20 (Limerick to Athlone) | At Templedew the entire 4km corridor crosses the River Shannon Callows SAC and Middle Shannon Callows SPA. The SAC is designated for Molinia meadows on calcareous, peaty or clayey-silt-laden soils, lowland hay meadows, alkaline fens, limestone pavements, alluvial forests with Alnus glutinosa and Fraxinus excelsior and its population of otter. The SPA is designated for whooper swan, wigeon, corncrake, golden plover, lapwing, back-tailed godwit, black-headed gull and its wetland and waterbird assemblage. There is no way to make the connection to Athlone without crossing the River Shannon and thus traversing the SAC and/or SPA or crossing the River Suck Callows SPA. | The approach to delivering this corridor should be as follows: 1. Where feasible the crossing will be made one of the existing road bridges across the River Shannon; 2. Where engineering works to a road bridge would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks; 3. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC/SPA boundaries and/or must involve no loss of qualifying SAC habitat or supporting habitat for SPA birds; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding SPA birds and otter will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of either species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 |  |  | If detailed design work indicates that a new crossing of the River Shannon would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to end south of the River Shannon to demonstrate no adverse effect on site integrity. |
 | Corridor 21 (Galway to Athlone) | At Ballinasloe the entire 4km corridor traverses the River Suck Callows SPA. The SPA is designated for its population of whooper swan, wigeon, golden plover, lapwing, Greenland white fronted goose and its wetland and waterbird assemblage. There is no way to make the connection to Athlone without crossing the River Suck Callows SPA or crossing the River Shannon (and its European sites). | The approach to delivering this corridor should be as follows: 1. Where feasible the crossing will be made one of the existing road bridges across the River Suck; 2. Where engineering works to a road bridge would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity; 3. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SPA boundaries and/or must involve no loss of supporting habitat for SPA birds; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure that no damage to banks occurs; c. A noise impact assessment of bridge construction regarding SPA birds will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population. d. Water quality protection measures will be required. e. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. If detailed design work indicates that a new crossing of the River Suck would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to end south of the River Suck to demonstrate no adverse effect on site integrity. |
 | Corridor 25 (Tralee to Limerick) | At Ballynageragh, Ballyhorgan East and Shanbally the entire 4km corridor traverses the Lower River Shannon SAC. The SAC is designated for sandbanks which are slightly covered by sea water all the time, estuaries, mudflats and sandflats not covered by seawater at low tide, coastal lagoons, large shallow inlets and bays, reefs, perennial vegetation of stony banks, vegetated sea cliffs of the Atlantic and Baltic coasts, Salicornia and other annuals colonising mud and sand, Atlantic salt meadows, Mediterranean salt meadows, water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation, Molinia meadows on calcareous, peaty or clayey-silt-laden soils, alluvial forests with Alnus glutinosa and | The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow existing roads through the SPA and across the SAC river; 2. Where engineering works to the road would be required to render it suitable, an assessment would be required to ensure there was no loss of functionally-linked habitat that might affect the ability of the SPA to support its hen harrier population. Construction must be timed to avoid the sensitive season for hen harrier. 3. Where engineering works to a road bridge across the Lower River Shannon SAC would be required to render it suitable, any permanent works must remain out of the water column, |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 |  | Fraxinus excelsior and its populations of freshwater pearl mussel, sea lamprey, brook lamprey, river lamprey, salmon, otter and bottlenose dolphin. Between Doonakenna and Glendarragh much of the 4km corridor lies across Stack's to Mullaghareirk Mountains, West Limerick Hills and Mount Eagle SPA. The SPA is designated for its population of hen harrier. It would be possible to make the connection to Limerick without traversing the SPA by moving the corridor south of the SPA but it is not possible to make the connection to Limerick without traversing either the Lower River Shannon SAC or the Blackwater River SAC. | unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. They must be situated so that no loss of SAC plant species would arise. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or qualifying fish and dolphin populations; 4. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC/SPA boundaries and/or must involve no loss of qualifying SAC habitat or supporting habitat for SPA birds; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding hen harrier, otter and qualifying fish and dolphin species will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of any species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. If detailed design work indicates that any improvements to existing roads through the Stack's to Mullaghareirk Mountains, West Limerick Hills and Mount Eagle SPA, or a new crossing of the River Shannon, would not be possible without an adverse effect on site integrity, the Corridor should be |
 | Corridor 36 (Cork to Waterford) | Between Muckridge and Tinnabinna the entire 4km corridor traverses the Blackwater Estuary SPA and Blackwater River (Cork/Waterford) SAC and at Killongford it traverses Dungarvan Harbour SPA. | revised, such as to end before Limerick to demonstrate no adverse effect on site integrity. The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow existing roads through the SPA and across the SAC; 2. Where engineering works to the bridge and roads through the SAC/SPAs would be required to render it suitable, an assessment would be required to ensure there was no |
 
-## **Route** **Assessment** **Mitigation or avoidance measure** **to be included in NCN Plan** Blackwater River SAC is designated for its estuaries, mudflats and sandflats not covered by seawater at low tide, perennial vegetation of stony banks, Salicornia and other annuals colonising mud and sand, Atlantic salt meadows, Mediterranean salt meadows, water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation, old sessile oak woods with Ilex and Blechnum in the British Isles, alluvial forests with Alnus glutinosa and Fraxinus excelsior, freshwater pearl mussel, white-clawed crayfish, sea lamprey, brook lamprey, river lamprey, twaite shad, salmon, otter and Killarney fern. Dungarvan Harbour SPA is designated for its great crested grebe, light-bellied brent goose, shelduck, red-breasted merganser, oystercatcher, golden plover, grey plover, lapwing, knot, dunlin, black-tailed godwit, bar-tailed godwit, curlew, redshank, turnstone and its population of wetland and waterbirds. It would not be possible to make the connection to Waterford without traversing the River Blackwater SAC.
+## **Route Assessment Mitigation or avoidance measure to be included in NCN Plan** Blackwater River SAC is designated for its estuaries, mudflats and sandflats not covered by seawater at low tide, perennial vegetation of stony banks, Salicornia and other annuals colonising mud and sand, Atlantic salt meadows, Mediterranean salt meadows, water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation, old sessile oak woods with Ilex and Blechnum in the British Isles, alluvial forests with Alnus glutinosa and Fraxinus excelsior, freshwater pearl mussel, white-clawed crayfish, sea lamprey, brook lamprey, river lamprey, twaite shad, salmon, otter and Killarney fern. Dungarvan Harbour SPA is designated for its great crested grebe, light-bellied brent goose, shelduck, red-breasted merganser, oystercatcher, golden plover, grey plover, lapwing, knot, dunlin, black-tailed godwit, bar-tailed godwit, curlew, redshank, turnstone and its population of wetland and waterbirds. It would not be possible to make the connection to Waterford without traversing the River Blackwater SAC.
 
 - loss of SAC habitat or of functionally-linked habitat that might affect the ability of the SPA to support its bird population. Construction must be timed to avoid the winter period.
 - 3. Where engineering works to a road bridge across the Blackwater River SAC would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. They must be situated so that no loss of SAC plant species would arise. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or qualifying fish populations;
@@ -602,28 +583,16 @@ If detailed design work indicates that any improvements to existing roads throug
 | --- | --- | --- |
 | Corridor 37 (Cork to Fermoy) | At Ballinterry the entire 4km route corridor traverses the Blackwater River (Cork/Waterford) SAC. It would be possible to route around the SAC with a c. 12km diversion to the west. | The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow existing road bridges across the SAC; 2. Where engineering works to any bridge across the SAC would be required to render it suitable, an assessment would be required to ensure there was no loss of SAC habitat. 3. Where engineering works to a road bridge across the Blackwater River SAC would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. They must be situated so that no loss of SAC plant species would arise. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or qualifying fish populations; 4. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding hen harrier, otter and qualifying fish species will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of any species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. |
 |  |  | If detailed design work indicates that a new crossing of the Blackwater River, would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to divert to west around the SAC to demonstrate no adverse effect on site integrity. |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 | Corridor 38 (Cork to Limerick) | The entire 4km corridor traverses the Blackwater River (Cork/Waterford) SAC at Mallow. It would be possible to route around the SAC with a c. 12km diversion to the west. | The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow existing road bridges across the SAC; 2. Where engineering works to any bridge across the SAC would be required to render it suitable, an assessment would be required to ensure there was no loss of SAC habitat. 3. Where engineering works to a road bridge across the Blackwater River SAC would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. They must be situated so that no loss of SAC plant species would arise. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or qualifying fish populations; 4. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding otter and qualifying fish species will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of any species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. |
 |  |  | If detailed design work indicates that a new crossing of the Blackwater River, would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to divert to west around the SAC to demonstrate no adverse effect on site integrity. |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 | Corridor 40 (Limerick to Kilkenny) | Between Newport and Kilcommon the entire 4km corridor encompasses the Slievefelim to Silvermines Mountains SPA and Lower River Shannon SAC. The SPA is designated for its hen harrier population. The reasons for SAC designation have already been given. At Birchhill the entire 4km corridor traverses the Lower River Suir SAC. The SAC is designated for Atlantic salt meadows, Mediterranean salt meadows, water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation, Hydrophilous tall herb fringe communities of plains and of the montane to alpine levels, old sessile oak woods with Ilex and Blechnum in the British Isles, alluvial forests with Alnus glutinosa and Fraxinus excelsior, Taxus baccata woods of the British Isles and its populations of freshwater pearl mussel, white clawed crayfish, sea lamprey, brook lamprey, river lamprey, twaite shad, salmon and otter. It would be possible to route the corridor south of the SPA and north of the Lower River Suir SAC. However, it would not be possible to make the connection with Kilkenny without traversing the Lower River Shannon. | The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow existing roads through the SPA and across the SAC river; 2. Where engineering works to the road would be required to render it suitable, an assessment would be required to ensure there was no loss of functionally-linked habitat that might affect the ability of the SPA to support its hen harrier population. Construction must be timed to avoid the sensitive season for hen harrier. 3. Where engineering works to a road bridge across the Lower River Shannon SAC or Lower River Suir SAC would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. They must be situated so that no loss of SAC plant species would arise. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or qualifying fish and dolphin populations; 4. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC/SPA boundaries and/or must involve no loss of qualifying SAC habitat or supporting habitat for SPA birds; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding hen harrier, otter and qualifying fish and dolphin species will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of any species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 |  |  | If detailed design work indicates that any improvements to existing roads through the Slievefelim to Silvermines Mountains SPA, or a new crossing of the River Shannon or Suir, would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to divert south of the SPA and north of the River Suir to demonstrate no adverse effect on site integrity. |
 | Corridor 49 (Enniscorthy to Wicklow) | At Enniscorthy, Clovass and Clonhenret the entire 4km corridor traverses the Slaney River Valley SAC. The SAC is designated for estuaries, mudflats and sandflats not covered by seawater at low tide, Atlantic salt meadows, Mediterranean salt meadows, water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho Batrachion vegetation, old sessile oak woods with Ilex and Blechnum in the British Isles, alluvial forests with Alnus glutinosa and Fraxinus excelsior and its populations of freshwater pearl mussel, sea lamprey, brook lamprey, river lamprey, twaite shad, salmon, otter and harbour seal. It would be possible to avoid any crossings of the SAC by moving the corridor approximately 4km to the east. | The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow existing road bridges across the SAC; 2. Where engineering works to any bridge across the SAC would be required to render it suitable, an assessment would be required to ensure there was no loss of SAC habitat. 3. Where engineering works to a road bridge across the Slaney River would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or qualifying fish or seal populations; 4. If any new bridges are required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding otter and qualifying fish and seal species will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of any species. |
 |  |  | e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 |  |  | f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. |
 |  |  | If detailed design work indicates that a new crossing of the Blackwater River, would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to divert east around the SAC to demonstrate no adverse effect on site integrity. |
 
-## **Loss of Functionally Linked Habitat**
+## Loss of Functionally Linked Habitat
 
 4.56 This is defined as the loss of habitat which is outside of the boundary of a European site, but which is critical to its functioning. For example, the loss of habitat outside of an SPA which is used for foraging purposes by qualifying bird species for which the SPA is designated, is regarded as loss of functionally-linked habitat. The distance related to loss of functionally-linked habitat is dependent on the species in question and can vary greatly. A variety of species specific buffers are listed within Table 5 below to give an overview of distances that may need to be considered. This is not intended to be a comprehensive list of all mobile species for which European sites in Ireland are designated.
 
@@ -632,7 +601,7 @@ If detailed design work indicates that any improvements to existing roads throug
 | SPECIES | BUFFER DISTANCE | | | | |
 | --- | --- | --- | --- | --- | --- |
 | Invertebrates |  |
-| Freshwater pearl mussel Margaritifera margaritifera | Use of a screening buffer not appropriate for this species. The possibility of an impact pathway for freshwater pearl mussel relies on there being hydrological connectivity to a development, rather than being located within a certain distance. | | | | | |
+| Freshwater pearl mussel Margaritifera margaritifera | Use of a screening buffer not appropriate for this species. The possibility of an impact pathway for freshwater pearl mussel relies on there being hydrological connectivity to a development, rather than being located within a certain distance. | | | | |
 | Fish |  |
 | Sea lamprey Petromyzon marinus Brook lamprey Lampetra planeri River lamprey Lampetra fluviatilis Atlantic salmon Salmo salar | Use of a screening buffer not appropriate for fish species. Pathway for impacts depends largely on there being a hydrological connection between the development and the qualifying fish species of a given SAC. The source-pathway-receptor approach must therefore be adopted, and distances over which effects could occur will vary accordingly. | | | | |
 | Mammals |  |
@@ -645,11 +614,11 @@ If detailed design work indicates that any improvements to existing roads throug
 | Whooper swan Cygnus cygnus | 5km (Scottish Natural Heritage, 2016) |
 | Greylag goose Anser anser | 2km (Scottish Natural Heritage, 2016) |
 | Golden plover Pluvialis apricaria and lapwing Vanellus vanellus | 20km (Natural England, 2019) | | | | |
-| Merlin Falco columbarius | 5km (Scottish Natural Heritage, 2016) | | | | | |
+| Merlin Falco columbarius | 5km (Scottish Natural Heritage, 2016) | | | | |
 | Hen harrier Circus cyaneaus | 2km (Scottish Natural Heritage, 2016) |
-| Peregrine falcon Falco peregrinus | 2km (Scottish Natural Heritage, 2016) | | | | | |
+| Peregrine falcon Falco peregrinus | 2km (Scottish Natural Heritage, 2016) | | | | |
 
-7 https://www.bats.org.uk/our-work/landscapes-for-bats/core-sustenance-zones
+<sup>7</sup> https://www.bats.org.uk/our-work/landscapes-for-bats/core-sustenance-zones
 
 | Pink-footed goose Anser brachyrhncus | 20km (Scottish Natural Heritage, 2016) | | | |
 | --- | --- | --- | --- | --- |
@@ -662,14 +631,14 @@ If detailed design work indicates that any improvements to existing roads throug
 
 - simply of adopting and designating existing cycleways), it would be speculative to discuss specific European sites any further afield.
 - 4.61 The considerable width of the 4km wide NCN corridors compared to the narrow nature of the final cycle route that will be identified within each corridor, and that parts of any route could utilise existing infrastructure and will do so where feasible, mean that it will be possible to design final routes in a way that the individual initiatives could avoid functionally-linked habitat or avoid having a likely significant effect on such habitat. As such a paragraph in the NCN Plan states that each proposed cycle route should undertake a project level Appropriate Assessment, to determine whether any interventions would have an adverse effect with regards to loss of functionally linked habitat for mobile SAC or SPA features. More detailed advice is provided for each of the NCN Corridors in Appendix C where possible.
-- 4.62 For example, in Appendix C a version of the following recommendation is made for each relevant corridor: *'Since a large part of the* *corridor* *either overlaps with, or lies within 2km of, Lough Swilly SPA, there will*  *need to be consideration of any potential for loss of functionally-linked habitat for SPA birds once the actual*  *cycle route is determined. This will only be required if new construction is required within natural habitats.*  *In such a situation wintering bird surveys to determine use of the habitats by SPA birds may be required*  *and, if necessary, appropriate mitigation provided to ensure no adverse effect on the integrity of the*  *European site before the works are consented'.*
+- 4.62 For example, in Appendix C a version of the following recommendation is made for each relevant corridor: *'Since a large part of the corridor either overlaps with, or lies within 2km of, Lough Swilly SPA, there will need to be consideration of any potential for loss of functionally-linked habitat for SPA birds once the actual cycle route is determined. This will only be required if new construction is required within natural habitats. In such a situation wintering bird surveys to determine use of the habitats by SPA birds may be required and, if necessary, appropriate mitigation provided to ensure no adverse effect on the integrity of the European site before the works are consented'.*
 - 4.63 With the inclusion of this text in the NCN Plan, it is considered that a sufficient framework exists to ensure that the recommendations could be designed and delivered in such a way as to avoid an adverse effect on the integrity of European sites and the NCN Plan could be concluded not to have an adverse effects on the integrity of any European sites.
 
-## **5.** **In Combination Assessment**
+## 5. In Combination Assessment
 
 5.1 The Plans which have been considered within the in-combination assessment are listed within Chapter 2 (Methodology).
 
-## **National and Regional Plans**
+## National and Regional Plans
 
 - 5.2 The Climate Action Plan follows the Climate Act 2021, which commits Ireland to a legally binding target of net-zero greenhouse gas emissions no later than 2050, and a reduction of 51% by 2030. These targets are a key pillar of the Programme for Government. The plan sets out indicative ranges of emissions reductions for each sector of the economy. It also sets out the actions needed to deliver on these climate targets. The plan calls for a significant reduction in transport emissions by 2030. (Following on from this, a target of a 50% reduction has been set). Measures will be aimed at enabling 500,000 extra walking, cycling and public transport journeys per day by 2030. An Annex to the plan outlines 493 actions to be taken to meet the targets outlined in the plan. Several actions are related to delivering cycling and walking infrastructure and encouraging an increased level of modal shift towards active travel and away from private car use, while Action 232 specifically calls for the development of a coherent and connected National Cycle Network Plan. The NCN Plan will therefore be key to delivering objectives of the Climate Action Plan but the Action Plan is an intentionally high level document and does not set out or commit to detailed specific schemes. As such it will not have in combination effects with the NCN Plan.
 - 5.3 Cycling and walking has been given a high level of prominence and ongoing importance in the October 2020 Programme for Government (PfG) Statement. Significant funding is earmarked to improve the facilities and functions to enable people to travel by bicycle (and foot), ultimately improving people's quality of life, air quality, as well as Ireland's commitments to sustainability and decarbonisation. The PfG mandates that every local authority, with assistance from the National Transport Authority (NTA), adopts a high-quality cycling policy, carries out an assessment of their roads network and develops cycle network plans, which will be implemented with the help of a suitably qualified Cycling Officer with clear powers and roles. Development of the NCN will take cognisance of the county-level cycle network plans and the need for appropriate interface between networks. As well as the mandated development of cycle network planning, delivery and positioning of qualified personnel, the PfG seeks more cycling to schools, widening of cycling incentives for employment (Bike to Work) and ongoing enhancement of safety through policy and legislation review. Development of the NCN is consistent with the ambitions outlined in the Programme for Government. The Programme for Government does not itself set out any specific schemes but rather provides direction to lower-tier authorities when they are developing their plans and schemes. As such the Programme for Government will not have in combination effects with the NCN Plan.
@@ -687,25 +656,25 @@ national, regional and local planning and investment decisions in Ireland over t
 - 5.8 The Outdoor Recreational Plan (ORP) sets out a strategy to revolutionise the provision of outdoor recreational facilities and services on public owned land. The plan sets out to deliver world-class outdoor infrastructure and services in Ireland by taking advantage of the potential of resources the state already owns. Chapter 2.5 of the Plan, "Healthy Ireland", outlines a framework for improved health and well-being and notes that goals outlined in this framework could be met by increasing the amount of public recreational space available. These goals include: increasing the proportion of people who are healthy at all stages of life, reducing health inequalities and providing opportunities for healthy outdoor recreation, close to people and in all parts of the country. Development of the NCN will contribute to achieving these goals by providing increased facilities for active modes. As with the other strategies and national plans discussed up to this point, the ORP is a very high-level declaration of policy and does not detail specific schemes or imply consent for particular plans or schemes. Therefore, it will not have in combination effects with the NCN Plan.
 - 5.9 The 2021 GDA Cycle Network Plan aims to strengthen access and local permeability within Dublin and GDA towns and cycling connectivity between them. The 2021 GDA Cycle Network Plan covers the entire Greater Dublin Area and therefore includes proposals for improvements within district centres and county towns throughout Dublin, Meath, Kildare and Wicklow. The updated plan also outlines a new classification system for cycle routes, which represents a step change towards more tailored cycling environments. The revised classification differentiates between 'utility' movements and 'leisure' movements, acknowledging that different types of cycling facilities are appropriate for different intended uses, although it may sometimes be the case that a single route corridor would be appropriate for both uses. These proposals and the potential for overlap / interface with the NCN were considered during the NCN Plan development. There is clearly potential for specific cycle routes in the Cycle Network Plan to be developed at approximately the same time as those in the Dublin area for the NCN Plan (51 Bray to Dublin, 67 Dublin to Leixlip, 68 Naas to Dublin, 69 Swords to Dublin Airport, 70 Celbridge to Dublin, 71 Grand Canal Greenway, 72 Dublin Port to Heuston Station via Connolly Station and 73 Swords to Dublin) and for in combination effects to result either during construction (e.g. noise and air quality impacts) or operation (increased recreational accessibility to sensitive European sites). However, the mitigation hierarchy and strategy set out within the NCN Plan and this NIS will ensure that any contribution of the NCN Plan to in combination effects will be avoided or adequately mitigated. As with the NCN Plan the GDA Cycle Network Plan will require its own AA Screening and NIS (where necessary) and to detail required mitigation.
 
-## **County Development Plans**
+## County Development Plans
 
 - 5.10 Development Plans are the most likely plans to affect the NCN in combination as the main source of additional recreational pressure is associated with increased housing and an increased residential population. Recreation is likely to be the main impact that could arise in-combination with the proposed NCN Corridors if the final routes do not take account of potential to increase recreational access to European sites where that does not already exist. The County Development Plans reviewed set out the housing needed for the plan period. In total the County Development Plans allocate over 247,131 net new dwellings over the plan periods. This may work in combination with the NCN if the proposed cycle corridors created access to recreationally sensitive areas of European sites to more visitors.
-- 5.11 However, many County Development Plans have policies within them to ensure that the plan itself does not cause adverse impacts alone or in-combination, such as the adopted Wicklow County Development Plan 2016-2022 (Wicklow County Council, 2016) which states "*NH2 –* *No projects giving rise to significant*
+- 5.11 However, many County Development Plans have policies within them to ensure that the plan itself does not cause adverse impacts alone or in-combination, such as the adopted Wicklow County Development Plan 2016-2022 (Wicklow County Council, 2016) which states "*NH2 – No projects giving rise to significant*
 
-*cumulative, direct, indirect, or secondary impacts on Natura 2000 sites arising from their size or scale, land*  *take, proximity, resource requirements, emissions (disposal to land, water or air), transportation*  *requirements, duration of construction, operation, decommissioning or from any other effects shall be*  *permitted on the basis of this plan (either* *individually or in combination with other plans or projects**8* *)"*.
+*cumulative, direct, indirect, or secondary impacts on Natura 2000 sites arising from their size or scale, land take, proximity, resource requirements, emissions (disposal to land, water or air), transportation requirements, duration of construction, operation, decommissioning or from any other effects shall be permitted on the basis of this plan (either individually or in combination with other plans or projects<sup>8</sup> )"*.
 
-5.12 Additionally, each of the Development Plans are required to have an Appropriate Assessment to assess their own contribution to impacts such as recreational pressure, as well as recreational pressure in combination, and would only be adopted where there was no adverse impact on European sites. For example: the conclusion of the adopted (2016-2022) Wicklow County Development Plan Appropriate Assessment (Wicklow County Council & CAAS Ltd, 2016) states: *"Stage 1 screening and Stage 2*  *appropriate assessment of the Wicklow County Development Plan 2016 -* *2022 have been carried out.*  *Implementation of the Plan has the potential to result in impacts to the integrity of the Natura 2000 network,*  *if unmitigated.*
+5.12 Additionally, each of the Development Plans are required to have an Appropriate Assessment to assess their own contribution to impacts such as recreational pressure, as well as recreational pressure in combination, and would only be adopted where there was no adverse impact on European sites. For example: the conclusion of the adopted (2016-2022) Wicklow County Development Plan Appropriate Assessment (Wicklow County Council & CAAS Ltd, 2016) states: *"Stage 1 screening and Stage 2 appropriate assessment of the Wicklow County Development Plan 2016 - 2022 have been carried out. Implementation of the Plan has the potential to result in impacts to the integrity of the Natura 2000 network, if unmitigated.*
 
-*The risks to the safeguarding and integrity of the qualifying interests and conservation objectives of the*  *Natura 2000 network have been addressed by the inclusion of mitigation measures that will prioritise the*  *avoidance of impacts in the first place and mitigate impacts where these cannot be avoided. In addition, all*  *lower level plans and projects arising through the implementation of the Plan will themselves be subject to*  *AA when further details of design and location* *are known.*
+*The risks to the safeguarding and integrity of the qualifying interests and conservation objectives of the Natura 2000 network have been addressed by the inclusion of mitigation measures that will prioritise the avoidance of impacts in the first place and mitigate impacts where these cannot be avoided. In addition, all lower level plans and projects arising through the implementation of the Plan will themselves be subject to AA when further details of design and location are known.*
 
-*Having incorporated mitigation measures, it* *is considered that the Plan will not have a significant adverse*  *effect on the integrity of the Natura 2000 network."*
+*Having incorporated mitigation measures, it is considered that the Plan will not have a significant adverse effect on the integrity of the Natura 2000 network."*
 
-- 5.13 At this strategic stage of the NCN the assessment has focussed on the 4km wide NCN corridors which are discussed collectively in sections 4 and 5 of this report and are detailed corridor by corridor in Appendix C. The work required to create future routes of the NCN in each corridor is also undetermined at this stage which means it is unknown where specific activities will be carried out and what they may be. However, this allows the cycle routes to be designed in a way to avoid adverse impact upon European sites. To ensure no adverse effect on European sites a paragraph similar to the above NH2 Policy from the Wicklow County Development Plan 2016-2022 will be incorporated into the NCN Plan with the addition of a sentence which provides for down the line assessment of each project for example: *"each project bought forward under the*  *NCN Plan should be subject to a project level appropriate assessment screening**2* *"*. Moreover, a series of specific recommendations have been provided in this report which will guide delivery of the final NCN Corridors. This includes a specific recommendation regarding careful routing to avoid recreational pressure effects: *'Where the cycle route will traverse a European site there will also need to be consideration at the*  *project level of any detailed design requirements (such as prevention of access) that will assess the potential*  *impact of any possible* *net increase in recreational access to, or pressure within, the European site* *and*  *determine if it is considered acceptable'.* This will be a general requirement within the NCN Plan. It also provides other specific restrictions including ensuring any new construction is kept at least 200m from any European sites where possible, using existing infrastructure where possible and appropriate, particularly regarding any roads and bridges to carry the cycle route over riverine European sites, and ensuring no new lighting is introduced in currently unlit areas unless it can be demonstrated that there would be no adverse effect on site integrity.
+- 5.13 At this strategic stage of the NCN the assessment has focussed on the 4km wide NCN corridors which are discussed collectively in sections 4 and 5 of this report and are detailed corridor by corridor in Appendix C. The work required to create future routes of the NCN in each corridor is also undetermined at this stage which means it is unknown where specific activities will be carried out and what they may be. However, this allows the cycle routes to be designed in a way to avoid adverse impact upon European sites. To ensure no adverse effect on European sites a paragraph similar to the above NH2 Policy from the Wicklow County Development Plan 2016-2022 will be incorporated into the NCN Plan with the addition of a sentence which provides for down the line assessment of each project for example: *"each project bought forward under the NCN Plan should be subject to a project level appropriate assessment screening<sup>2</sup> "*. Moreover, a series of specific recommendations have been provided in this report which will guide delivery of the final NCN Corridors. This includes a specific recommendation regarding careful routing to avoid recreational pressure effects: *'Where the cycle route will traverse a European site there will also need to be consideration at the project level of any detailed design requirements (such as prevention of access) that will assess the potential impact of any possible net increase in recreational access to, or pressure within, the European site and determine if it is considered acceptable'.* This will be a general requirement within the NCN Plan. It also provides other specific restrictions including ensuring any new construction is kept at least 200m from any European sites where possible, using existing infrastructure where possible and appropriate, particularly regarding any roads and bridges to carry the cycle route over riverine European sites, and ensuring no new lighting is introduced in currently unlit areas unless it can be demonstrated that there would be no adverse effect on site integrity.
 - 5.14 These measures will give a robust framework to the NCN Plan for projects brought forward under the plan in order to ensure they can be delivered in such a way as to have no adverse effect on European sites during construction or operation. If the delivery of each corridor can avoid adverse effects on European sites entirely then it will also address its contribution to any 'in combination' effect. With the approach and measures included in the NCN Plan, it can be concluded that the NCN Plan will not adversely affect any European site either alone or in combination with other plans and projects.
 
-*8* *Except as provided for in Section 6(4) of the Habitats Directive, viz. There must be:* *a) no alternative solution available, b)*  *imperative reasons of overriding public interest for the project to proceed; and c) adequate compensatory measures in place*.
+*<sup>8</sup> Except as provided for in Section 6(4) of the Habitats Directive, viz. There must be: a) no alternative solution available, b) imperative reasons of overriding public interest for the project to proceed; and c) adequate compensatory measures in place*.
 
-## **6.** **Conclusions**
+## 6. Conclusions
 
 - 6.1 An Appropriate Assessment Screening, and an Appropriate Assessment have been undertaken for the 4km wide cycle corridors identified in the NCN Plan. A total of 173 European sites were located within the network. These are shown in Table 6 of Appendix A.
 - 6.2 Taking into consideration each European site's qualifying features and their vulnerabilities as well as potential impacts the following impact pathways were identified as having potential to create a significant effect upon European sites:
@@ -717,14 +686,14 @@ national, regional and local planning and investment decisions in Ireland over t
   - Direct loss of habitat
   - Loss of functionally-linked habitat
 - 6.3 Each of these pathways has been discussed within the Appropriate Assessment (Chapter 4). At this stage the 4km wide corridors provide the ability for all final cycle routes to be designed in such a way as to minimise and potentially avoid impacts rendering them non-significant. However, to ensure a robust framework to capture any significant effects the following measures are included in the NCN Plan:
-  - i. The following text is included in the NCN Plan to provide a framework of protection for European sites: "*No projects giving rise to significant cumulative, direct, indirect, or secondary impacts on*  *Natura 2000 sites arising from their size or scale, land take, proximity, resource requirements,*  *emissions (disposal to land, water or air), transportation requirements, duration* *of construction,*  *operation, decommissioning or from any other effects shall be permitted on the basis of this plan*  *(either individually or in combination with other plans or projects**9* *)* *and each project brought forward*  *under the NCN Plan should be subject* *to a project level appropriate assessment screening*".;
+  - i. The following text is included in the NCN Plan to provide a framework of protection for European sites: "*No projects giving rise to significant cumulative, direct, indirect, or secondary impacts on Natura 2000 sites arising from their size or scale, land take, proximity, resource requirements, emissions (disposal to land, water or air), transportation requirements, duration of construction, operation, decommissioning or from any other effects shall be permitted on the basis of this plan (either individually or in combination with other plans or projects<sup>9</sup> ) and each project brought forward under the NCN Plan should be subject to a project level appropriate assessment screening*".;
   - ii. The NCN Plan includes a commitment that no project that has an adverse effect on the integrity of a European site will be progressed;
   - iii. The NCN Plan states that each project bought forward through the Plan will be required to produce a CEMP to ensure compliance with all relevant legislation;
-  - iv. The following text is included in the NCN Plan which will apply to all routes except the seventeen corridors where the entire corridor overlaps with at least one European site: '*In determining the*  *final route alignment, there will be a general principle of avoiding* *any new construction within 200m*  *of any European sites* *as a first preference. Where European sites are to be traversed existing*  *roads and bridges should be used to carry the cycle route,* *where feasible,* *and there should be no*  *new lighting introduced in currently unlit areas* *unless it can be demonstrated that there would be*  *no adverse effect on site integrity. Where the cycle route will traverse a European site there will*  *also be* *a need for* *consideration at the project level of any detailed design requirements (such as*  *prevention of access) that will assess the potential impact of any possible* *net increase in*  *recreational access to, or pressure within,* *the European site* *and determine if it is considered*  *acceptable. If any new construction within 200m is required* *to develop* *the cycle route a noise and* *air quality assessment (and potentially noise and air quality mitigation) will be required to ensure*  *there is no construction-related disturbance that could significantly affect SPA birds* *or significant*  *air pollution impacts on sensitive habitats. There will need to be consideration of any potential for*  *loss of functionally-linked habitat for SPA birds once the actual cycle route is determined. This will*  *only be required if new construction is required within natural habitats and loss of habitat is greater*  *than trivial; this is relevant because very little land is required for a cycle route. In such a situation*  *wintering bird surveys to determine use of the habitats by SPA birds may be required,* *followed by*
+  - iv. The following text is included in the NCN Plan which will apply to all routes except the seventeen corridors where the entire corridor overlaps with at least one European site: '*In determining the final route alignment, there will be a general principle of avoiding any new construction within 200m of any European sites as a first preference. Where European sites are to be traversed existing roads and bridges should be used to carry the cycle route, where feasible, and there should be no new lighting introduced in currently unlit areas unless it can be demonstrated that there would be no adverse effect on site integrity. Where the cycle route will traverse a European site there will also be a need for consideration at the project level of any detailed design requirements (such as prevention of access) that will assess the potential impact of any possible net increase in recreational access to, or pressure within, the European site and determine if it is considered acceptable. If any new construction within 200m is required to develop the cycle route a noise and air quality assessment (and potentially noise and air quality mitigation) will be required to ensure there is no construction-related disturbance that could significantly affect SPA birds or significant air pollution impacts on sensitive habitats. There will need to be consideration of any potential for loss of functionally-linked habitat for SPA birds once the actual cycle route is determined. This will only be required if new construction is required within natural habitats and loss of habitat is greater than trivial; this is relevant because very little land is required for a cycle route. In such a situation wintering bird surveys to determine use of the habitats by SPA birds may be required, followed by*
 
-*9* *Except as provided for in Section 6(4) of the Habitats Directive, viz. There must be: a) no alternative solution available, b)*  *imperative reasons of overriding public interest for the project to proceed; and c) adequate compensatory measures in place*.
+*<sup>9</sup> Except as provided for in Section 6(4) of the Habitats Directive, viz. There must be: a) no alternative solution available, b) imperative reasons of overriding public interest for the project to proceed; and c) adequate compensatory measures in place*.
 
-*micro-design adjustments to ensure the route results in no material loss,* *or, if necessary,*  *appropriate mitigation provided to ensure no adverse effect on the integrity of the European site*  *before the works are consented'*.
+*micro-design adjustments to ensure the route results in no material loss, or, if necessary, appropriate mitigation provided to ensure no adverse effect on the integrity of the European site before the works are consented'*.
 
 - 6.4 For each of the seventeen corridors whose entire width overlaps with at least one European site, Appendix C sets out the detailed approach to final route design and mitigation. The overlap is generally due to the need to traverse a riverine European site in order to complete the route. The approach is slightly different depending on the interest features of the European sites involved but in broad terms the approach is:
   - i. Where feasible the crossing will be made using the existing road bridges;
@@ -732,7 +701,7 @@ national, regional and local planning and investment decisions in Ireland over t
   - iii. If a new bridge crossing is required, the following general requirements should be followed in designing and assessing the structure:
     - 1. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat;
     - 2. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented;
-    - 3. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above10 .
+    - 3. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above<sup>10</sup> .
     - 4. A noise impact assessment of bridge construction regarding salmon and otter will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of relevant species.
     - 5. Water quality protection measures will be required.
     - 6. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity.
@@ -741,49 +710,49 @@ national, regional and local planning and investment decisions in Ireland over t
 - 6.6 Given the flexibility of design of the proposed cycle corridors and the measures outlined above to guide and influence final route selection and outlining the detailed work that would be needed to inform the AA for each final route it can be concluded that the NCN would not have an adverse effect European sites alone.
 - 6.7 An in combination assessment was also undertaken of relevant plans and projects, which are listed in the Methodology (Chapter 2), which includes the County Development Plans of the Republic of Ireland. Given that each of the land use plans provide a policy for European site protection and each will have undergone their own appropriate assessment alone and in combination and would have concluded no adverse effects before the plans could become adopted, as well as the flexibility in design of the proposed NCN corridors and finally the measures outlined above, it can be concluded that the NCN Plan and the proposed cycle
 
-10 Broome, S.W., Craft, C.B., Struck, S.D. and M. San Clements. 2005. Effects of Shading from Bridges on Estuarine Wetlands. [pdf] Available at: https://connect.ncdot.gov/projects/planning/RNAProjDocs/2001-12FinalReport.pdf. A study undertaken by AECOM for a new bypass in the UK also investigated this issue, considering various different bridge types and dimensions across the country and the effect it had on riverine vegetation. This supported a preferred height:width ratio of 0.7 or above.
+<sup>10</sup> Broome, S.W., Craft, C.B., Struck, S.D. and M. San Clements. 2005. Effects of Shading from Bridges on Estuarine Wetlands. [pdf] Available at: https://connect.ncdot.gov/projects/planning/RNAProjDocs/2001-12FinalReport.pdf. A study undertaken by AECOM for a new bypass in the UK also investigated this issue, considering various different bridge types and dimensions across the country and the effect it had on riverine vegetation. This supported a preferred height:width ratio of 0.7 or above.
 
 corridors would not have an adverse effect on the integrity of European sites, either alone or in combination with other plans and projects.
 
-## **7.** **References**
+## 7. References
 
 Bright, J. et al., 2008. Map of bird sensitivities to wind farms in Scotland: A tool to aid planning and conservation. *Biological Conservation,* 141( ), pp. 2342-2356..
 
-Carlow County Council, 2015. *Carlow County Development Plan 2015 -* *2021.* [Online] Available at: https://www.carlow.ie/wp-content/uploads/2015/08/carlow-county-dev-plan-2015-2021.pdf [Accessed 26 May 2022].
+Carlow County Council, 2015. *Carlow County Development Plan 2015 - 2021.* [Online] Available at: https://www.carlow.ie/wp-content/uploads/2015/08/carlow-county-dev-plan-2015-2021.pdf [Accessed 26 May 2022].
 
-Carlow County Council, 2022. *Carlow Country Development Plan 2022 -* *2028.* [Online] Available at: https://consult.carlow.ie/system/files/materials/5/Carlow%20County%20Development%20Plan%202022%20%E2 %80%93%202028%20Issues%20Paper.pdf [Accessed 26 May 2022].
+Carlow County Council, 2022. *Carlow Country Development Plan 2022 - 2028.* [Online] Available at: https://consult.carlow.ie/system/files/materials/5/Carlow%20County%20Development%20Plan%202022%20%E2 %80%93%202028%20Issues%20Paper.pdf [Accessed 26 May 2022].
 
-Cavan County Council, 2021. *Cavan County Development Plan 2022 -* *2028.* [Online] Available at: https://www.cavancoco.ie/file-library/planning/draft\_writtenstatement\_web.pdf [Accessed 26 May 2022].
+Cavan County Council, 2021. *Cavan County Development Plan 2022 - 2028.* [Online] Available at: https://www.cavancoco.ie/file-library/planning/draft\_writtenstatement\_web.pdf [Accessed 26 May 2022].
 
-CJEU, 2004. *Judgment of the Court (Grand Chamber) of 7 September 2004. Landelijke Vereniging tot Behoud van*  *de Waddenzee and Nederlandse Vereniging tot Bescherming van Vogels v Staatssecretaris van Landbouw,*  *Natuurbeheer en Visserij..* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62002CJ0127 [Accessed 14 December 2021].
+CJEU, 2004. *Judgment of the Court (Grand Chamber) of 7 September 2004. Landelijke Vereniging tot Behoud van de Waddenzee and Nederlandse Vereniging tot Bescherming van Vogels v Staatssecretaris van Landbouw, Natuurbeheer en Visserij..* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62002CJ0127 [Accessed 14 December 2021].
 
-CJEU, 2005. *Judgment of the Court (Second Chamber) of 20 October 2005. Commission of the European*  *Communities v United Kingdom of Great Britain and Northern Ireland..* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62004CJ0006 [Accessed 14 December 2021].
+CJEU, 2005. *Judgment of the Court (Second Chamber) of 20 October 2005. Commission of the European Communities v United Kingdom of Great Britain and Northern Ireland..* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62004CJ0006 [Accessed 14 December 2021].
 
-CJEU, 2014. *Judgment of the Court (Second Chamber) of 15 May 2014. T.C. Briels and Others v Minister van*  *Infrastructuur en Milieu.* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CA0521 [Accessed 14 December 2021].
+CJEU, 2014. *Judgment of the Court (Second Chamber) of 15 May 2014. T.C. Briels and Others v Minister van Infrastructuur en Milieu.* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CA0521 [Accessed 14 December 2021].
 
-CJEU, 2018. *Judgment of the Court (Second Chamber) of 7 November 2018. Brian Holohan and Others v An Bord*  *Pleanála..* [Online] Available at: https://eur-lex.europa.eu/legal-content/GA/TXT/?uri=CELEX:62017CJ0461 [Accessed 14 December 2021].
+CJEU, 2018. *Judgment of the Court (Second Chamber) of 7 November 2018. Brian Holohan and Others v An Bord Pleanála..* [Online] Available at: https://eur-lex.europa.eu/legal-content/GA/TXT/?uri=CELEX:62017CJ0461 [Accessed 14 December 2021].
 
-CJEU, 2018. *Judgment of the Court (Seventh Chamber) of 12 April 2018. People Over Wind and Peter Sweetman*  *v Coillte Teoranta.* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62017CJ0323 [Accessed 14 December 2021].
+CJEU, 2018. *Judgment of the Court (Seventh Chamber) of 12 April 2018. People Over Wind and Peter Sweetman v Coillte Teoranta.* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62017CJ0323 [Accessed 14 December 2021].
 
-Clare County Council, 2021. *Clare County Development Plan 2023 -* *2029.* [Online] Available at: https://clarecdp2023-2029.clarecoco.ie/stage2-draft/display/volume-1-written-statement-45158.pdf [Accessed 26 May 2022].
+Clare County Council, 2021. *Clare County Development Plan 2023 - 2029.* [Online] Available at: https://clarecdp2023-2029.clarecoco.ie/stage2-draft/display/volume-1-written-statement-45158.pdf [Accessed 26 May 2022].
 
 Cole, D. N., 1995. Experimental trampling of vegetation. I. Relationship between trampling intensity and vegetation response. *Journal of Applied Ecology,* 32(1), pp. 203-214.
 
-Cole, D. N., 1995. Experimental Trampling of Vegetation. II. Predictors of Resistance and Resilience. *Journal of*  *Applied Ecology,* 32(1), pp. 215-224.
+Cole, D. N., 1995. Experimental Trampling of Vegetation. II. Predictors of Resistance and Resilience. *Journal of Applied Ecology,* 32(1), pp. 215-224.
 
 Cole, D. N. & Spildie, D. R., 1998. Hiker, horse and llama trampling effects on native vegetation in Montana, USA. *Journal of Environmental Management,* 53(1), pp. 61-71.
 
-Cork County Council, 2022. *Cork County Development Plan 2022 -* *2028.* [Online] Available at: https://www.corkcoco.ie/sites/default/files/2022- 01/Part%201a%20Combined%20Amendments%20Vol%201%20Ch%201- 10%20for%2018th%20Jan\_V2%20margins%20with%20covers.%20amended.pdf [Accessed 26 May 2022].
+Cork County Council, 2022. *Cork County Development Plan 2022 - 2028.* [Online] Available at: https://www.corkcoco.ie/sites/default/files/2022- 01/Part%201a%20Combined%20Amendments%20Vol%201%20Ch%201- 10%20for%2018th%20Jan\_V2%20margins%20with%20covers.%20amended.pdf [Accessed 26 May 2022].
 
 Cutts, N. & Allan, J., 1999. *Avifaunal Disturbance Assessment. Flood Defence Works: Salt End.,* s.l.: Environment Agency.
 
-Cutts, N., Phelps, A. & Burdon D, 2009. *Construction and waterfowl: defining sensitivity, response, impacts and*  *guidance,* s.l.: Humber INCA, Institute of Estuarine and Coastal Studies, University of Hull.
+Cutts, N., Phelps, A. & Burdon D, 2009. *Construction and waterfowl: defining sensitivity, response, impacts and guidance,* s.l.: Humber INCA, Institute of Estuarine and Coastal Studies, University of Hull.
 
 Department for Trade and Industry, 2006. *Aerial surveys of waterbirds in strategic wind farm areas: 2004/05,*  London: HMSO.
 
 DoEHLG, 2010. *Appropriate Assessment of Plans and Projects in Ireland; Guidance for Planning Authorities,* s.l.: Department of Environment, Heritage and Local Government.
 
-Donegal County Council, 2018. *Donegal County Development Plan 2018 -* *2024.* [Online] Available at:
+Donegal County Council, 2018. *Donegal County Development Plan 2018 - 2024.* [Online] Available at:
 
 https://www.donegalcoco.ie/media/donegalcountyc/planning/pdfs/viewdevelopmentplans/countydonegaldevelopm entplan2018-
 
@@ -791,55 +760,55 @@ https://www.donegalcoco.ie/media/donegalcountyc/planning/pdfs/viewdevelopmentpla
 
 [Accessed 26 May 2022].
 
-Dublin City Council, 2022. *Dublin City Development Plan 2022 -* *2028.* [Online] Available at: https://www.dublincity.ie/sites/default/files/2021-12/volume-1-draft-dublin-city-development-plan-2022-2028-low-res.pdf [Accessed 26 May 2022].
+Dublin City Council, 2022. *Dublin City Development Plan 2022 - 2028.* [Online] Available at: https://www.dublincity.ie/sites/default/files/2021-12/volume-1-draft-dublin-city-development-plan-2022-2028-low-res.pdf [Accessed 26 May 2022].
 
-Dún Laoghaire–Rathdown County Council, 2022. *Dún Laoghaire–Rathdown County Development Plan 2022 -* *2028.* [Online] Available at: https://www.dlrcoco.ie/sites/default/files/atoms/files/chapter\_02\_-\_core\_strategy.pdf [Accessed 26 May 2022].
+Dún Laoghaire–Rathdown County Council, 2022. *Dún Laoghaire–Rathdown County Development Plan 2022 - 2028.* [Online] Available at: https://www.dlrcoco.ie/sites/default/files/atoms/files/chapter\_02\_-\_core\_strategy.pdf [Accessed 26 May 2022].
 
-European Commission, 2019. *Managing Natura 2000 site: The provisions of Article 6 of the Habitats Directive*  *92/43/EEC (2019/C 33/01),* s.l.: European Comission.
+European Commission, 2019. *Managing Natura 2000 site: The provisions of Article 6 of the Habitats Directive 92/43/EEC (2019/C 33/01),* s.l.: European Comission.
 
-European Commission, 2021. *Commission notice Assessment of plans and projects in relation to Natura 2000 sites*  *–* *Methodological guidance on the provisions of Article 6(3) and (4) of the Habitats Directive 92/43/EEC 2021/C*  *437/01.* Luxembourg: Office of Official Publications of the European Communities.
+European Commission, 2021. *Commission notice Assessment of plans and projects in relation to Natura 2000 sites – Methodological guidance on the provisions of Article 6(3) and (4) of the Habitats Directive 92/43/EEC 2021/C 437/01.* Luxembourg: Office of Official Publications of the European Communities.
 
-Fingal County Council , 2022. *Draft Fingal County Development Plan 2023 -* *2029.* [Online] Available at: https://www.fingal.ie/sites/default/files/2022-03/fingal-development-plan-14.03.22-web.pdf [Accessed 26 May 2022].
+Fingal County Council , 2022. *Draft Fingal County Development Plan 2023 - 2029.* [Online] Available at: https://www.fingal.ie/sites/default/files/2022-03/fingal-development-plan-14.03.22-web.pdf [Accessed 26 May 2022].
 
-Galway County Council, 2022. *Galway County Development Plan 2022 -* *2028.* [Online] Available at: https://consult.galway.ie/en/consultation/draft-galway-county-development-plan-2022- 2028/chapter/chapter-2-core-strategy-settlement-strategy-and-housing-strategy [Accessed 26 May 2022].
+Galway County Council, 2022. *Galway County Development Plan 2022 - 2028.* [Online] Available at: https://consult.galway.ie/en/consultation/draft-galway-county-development-plan-2022- 2028/chapter/chapter-2-core-strategy-settlement-strategy-and-housing-strategy [Accessed 26 May 2022].
 
-Gill, J. A., Sutherland , W. J. & Norris, K., 1998. The consequences of human disturbance for estuarine birds. *RSPB*  *Conservation Review,* Volume 12, pp. 67-72.
+Gill, J. A., Sutherland , W. J. & Norris, K., 1998. The consequences of human disturbance for estuarine birds. *RSPB Conservation Review,* Volume 12, pp. 67-72.
 
-High Court, Ireland, 2019. *High Court Judicial Review; Eoin Kelly V An Bord Pleanala & Aldi Stores (Ireland) Limited*  *(2017 No. 883 J.R.).* s.l.:s.n.
+High Court, Ireland, 2019. *High Court Judicial Review; Eoin Kelly V An Bord Pleanala & Aldi Stores (Ireland) Limited (2017 No. 883 J.R.).* s.l.:s.n.
 
 Holman, C. et al., 2020. *A guide to the assessment of air quality impacts on designated nature conservation sites,*  London: Institute of Air Quality Management.
 
-Kerry County Council, 2022. *Kerry County Development Plan 2022 -* *2028.* [Online] Available at: https://consult.kerrycoco.ie/en/consultation/draft-kerry-county-development-plan-2022- 2028/chapter/chapter-3-core-settlement-strategy#3.10 [Accessed 27 May 2022].
+Kerry County Council, 2022. *Kerry County Development Plan 2022 - 2028.* [Online] Available at: https://consult.kerrycoco.ie/en/consultation/draft-kerry-county-development-plan-2022- 2028/chapter/chapter-3-core-settlement-strategy#3.10 [Accessed 27 May 2022].
 
-Kildare County Council, 2022. *Kildare County Development Plan 2023 -* *2029.* [Online] Available at: https://draftkildarecdp2023-2029.ie/ [Accessed 27 May 2022].
+Kildare County Council, 2022. *Kildare County Development Plan 2023 - 2029.* [Online] Available at: https://draftkildarecdp2023-2029.ie/ [Accessed 27 May 2022].
 
-Kilkenny County Council, 2021. *Kilkenny City and County Development Plan 2021 -* *2027.* [Online] Available at: https://www.kilkennycoco.ie/eng/services/planning/development-plans/city-and-county-developmentplan/vol1-master-ccdp-2-11-2021.pdf [Accessed 27 May 2022].
+Kilkenny County Council, 2021. *Kilkenny City and County Development Plan 2021 - 2027.* [Online] Available at: https://www.kilkennycoco.ie/eng/services/planning/development-plans/city-and-county-developmentplan/vol1-master-ccdp-2-11-2021.pdf [Accessed 27 May 2022].
 
-Laois County Council, 2022. *Laois County Development Plan 2021 -* *2027.* [Online] Available at: https://laois.ie/wp-content/uploads/Volume-1-Written-Statement-of-Adopted-LCDP-2021-2027.pdf [Accessed 27 May 2022].
+Laois County Council, 2022. *Laois County Development Plan 2021 - 2027.* [Online] Available at: https://laois.ie/wp-content/uploads/Volume-1-Written-Statement-of-Adopted-LCDP-2021-2027.pdf [Accessed 27 May 2022].
 
-Leitrim County Council, 2022. *Leitrim County Development Plan 2023 -* *2027.* [Online] Available at: https://leitrimcoco.ie/eng/Services\_A-Z/Planning-and-Development/Development-Plans/Leitrim-County-Development-Plan-2023-%E2%80%93-2029/Volume-I-Written-Statement.pdf [Accessed 27 May 2022].
+Leitrim County Council, 2022. *Leitrim County Development Plan 2023 - 2027.* [Online] Available at: https://leitrimcoco.ie/eng/Services\_A-Z/Planning-and-Development/Development-Plans/Leitrim-County-Development-Plan-2023-%E2%80%93-2029/Volume-I-Written-Statement.pdf [Accessed 27 May 2022].
 
-Limerick City and County Council, 2022. *Draft Limerick County Development Plan 2022 -* *2028.* [Online] Available at: https://www.limerick.ie/council/services/planning-and-property/limerick-development-plan/draft-plan [Accessed 27 May 2022].
+Limerick City and County Council, 2022. *Draft Limerick County Development Plan 2022 - 2028.* [Online] Available at: https://www.limerick.ie/council/services/planning-and-property/limerick-development-plan/draft-plan [Accessed 27 May 2022].
 
-Longford County Council, 2021. *Longford County Development Plan 2021 -* *2027.* [Online] Available at: https://www.longfordcoco.ie/services/planning/longford-county-development-plan-2021- 2027/volume-1-written-statement-compressed.pdf [Accessed 27 May 2022].
+Longford County Council, 2021. *Longford County Development Plan 2021 - 2027.* [Online] Available at: https://www.longfordcoco.ie/services/planning/longford-county-development-plan-2021- 2027/volume-1-written-statement-compressed.pdf [Accessed 27 May 2022].
 
-Louth County Council, 2021. *Louth County Development Plan 2021 -* *2027.* [Online] Available at: https://www.louthcoco.ie/en/publications/development-plans/louth-county-development-plan-2021- 2027/chapter-3-web-.pdf [Accessed 27 May 2022].
+Louth County Council, 2021. *Louth County Development Plan 2021 - 2027.* [Online] Available at: https://www.louthcoco.ie/en/publications/development-plans/louth-county-development-plan-2021- 2027/chapter-3-web-.pdf [Accessed 27 May 2022].
 
-Mayo County Council, 2022. *Mayo County Development Plan 2021 -* *2027.* [Online] Available at: https://www.mayo.ie/getmedia/aae4ebe0-808a-40ac-a306-01d849cd1fa0/Vol-1-Draft-Mayo-County-Development-Plan-2021-2027-FINAL.pdf [Accessed 27 May 2022].
+Mayo County Council, 2022. *Mayo County Development Plan 2021 - 2027.* [Online] Available at: https://www.mayo.ie/getmedia/aae4ebe0-808a-40ac-a306-01d849cd1fa0/Vol-1-Draft-Mayo-County-Development-Plan-2021-2027-FINAL.pdf [Accessed 27 May 2022].
 
-Meath County Council, 2019. *Meath County Development Plan 2019 -* *2025.* [Online] Available at: https://monaghan.ie/planning/wp-content/uploads/sites/4/2019/04/Monaghan-County-Development-Plan-2019-2025-%E2%80%93-Written-Statement.pdf [Accessed 27 May 2022].
+Meath County Council, 2019. *Meath County Development Plan 2019 - 2025.* [Online] Available at: https://monaghan.ie/planning/wp-content/uploads/sites/4/2019/04/Monaghan-County-Development-Plan-2019-2025-%E2%80%93-Written-Statement.pdf [Accessed 27 May 2022].
 
-Meath County Council, 2021. *Meath County Development Plan 2021 -* *2027.* [Online] Available at: https://consult.meath.ie/en/consultation/meath-adopted-county-development-plan/chapter/02-corestrategy
+Meath County Council, 2021. *Meath County Development Plan 2021 - 2027.* [Online] Available at: https://consult.meath.ie/en/consultation/meath-adopted-county-development-plan/chapter/02-corestrategy
 
 [Accessed 27 May 2022].
 
-National Roads Authority, 2008. *Guidelines for the treatment of otters prior to the construction of national road*  *schemes.* [Online]
+National Roads Authority, 2008. *Guidelines for the treatment of otters prior to the construction of national road schemes.* [Online]
 
 Available at: https://www.tii.ie/tii-library/environment/construction-guidelines/guidelines-for-the-treatmentof=otters-prior-to-the-construction-of-national-road-schemes.pdf [Accessed 19 January 2022].
 
-Natural England, 2019. *Impact Risk Zones Guidance Summary -* *Sites of Special Scientific Interest Notified for*  *Birds. Natural England Guidance Note.,* s.l.: Natural England.
+Natural England, 2019. *Impact Risk Zones Guidance Summary - Sites of Special Scientific Interest Notified for Birds. Natural England Guidance Note.,* s.l.: Natural England.
 
-NPWS, 2010. *Appropriate Assessment under Article 6 of the Habitats Directive; guidance for Planning Authorities.*  *Circular NPW 1/10 & PSSP 2/10,* s.l.: National Parks and Wildlife Services; Department of Environment, Heritage and Local Government.
+NPWS, 2010. *Appropriate Assessment under Article 6 of the Habitats Directive; guidance for Planning Authorities. Circular NPW 1/10 & PSSP 2/10,* s.l.: National Parks and Wildlife Services; Department of Environment, Heritage and Local Government.
 
 | NPWS, 2022. Askeaton Fen Available at: https://www.npws.ie/protected-sites/sac/002279 | Complex | SAC. | [Online] |
 | --- | --- | --- | --- |
@@ -891,7 +860,7 @@ NPWS, 2010. *Appropriate Assessment under Article 6 of the Habitats Directive; g
 | NPWS, 2022. Cregganna Available at: https://www.npws.ie/protected-sites/spa/004142 |  | Marsh |  | SPA. |  | [Online] |
 | NPWS, 2022. Croaghonagh Available at: https://www.npws.ie/protected-sites/sac/000129 |  | Bog |  | SAC. |  | [Online] |
 | NPWS, 2022. Crosswood Available at: https://www.npws.ie/protected-sites/sac/002337 |  | Bog |  | SAC. |  | [Online] |
-| NPWS, 2022. Cummeen Available at: https://www.npws.ie/protected-sites/spa/004035 |  | Strand |  | SPA. |  | |
+| NPWS, 2022. Cummeen Available at: https://www.npws.ie/protected-sites/spa/004035 |  | Strand |  | SPA. |  |
 | NPWS, 2022. Cummeen Strand/Drumcliff Available at: https://www.npws.ie/protected-sites/sac/000627 |  | Bay | (Sligo | Bay) | SAC. | [Online] |
 | NPWS, 2022. Dalkey Available at: https://www.npws.ie/protected-sites/spa/004172 |  | Islands |  | SPA. |  | [Online] |
 | NPWS, 2022. Donegal Available at: https://www.npws.ie/protected-sites/sac/000133 | Bay |  | (Murvagh) | SAC. |  | [Online] |
@@ -900,9 +869,9 @@ NPWS, 2010. *Appropriate Assessment under Article 6 of the Habitats Directive; g
 | NPWS, 2022. Drumcliff Available at: https://www.npws.ie/protected-sites/spa/004013 |  | Bay |  | SPA. |  | [Online] |
 | NPWS, 2022. Dundalk Available at: https://www.npws.ie/protected-sites/sac/000455 |  | Bay |  | SAC. |  | [Online] |
 | NPWS, 2022. Dundalk Available at: https://www.npws.ie/protected-sites/spa/004026 |  | Bay SPA. | |  | [Online] |
-| NPWS, 2022. Dungarvan Available at: https://www.npws.ie/protected-sites/spa/004032 |  | Harbour | | SPA. |  | [Online] |
-| NPWS, 2022. Dunmuckrum Available at: https://www.npws.ie/protected-sites/sac/002303 |  | Turloughs | | SAC. | | [Online] |
-| NPWS, 2022. Durnesh Available at: https://www.npws.ie/protected-sites/sac/000138 |  | Lough | | SAC. |  | [Online] |
+| NPWS, 2022. Dungarvan Available at: https://www.npws.ie/protected-sites/spa/004032 |  | Harbour | SPA. |  | [Online] |
+| NPWS, 2022. Dunmuckrum Available at: https://www.npws.ie/protected-sites/sac/002303 |  | Turloughs | | SAC. | [Online] |
+| NPWS, 2022. Durnesh Available at: https://www.npws.ie/protected-sites/sac/000138 |  | Lough | SAC. |  | [Online] |
 | NPWS, 2022. East Available at: https://www.npws.ie/protected-sites/sac/001926 | Burren |  | Complex | SAC. |  | [Online] |
 | NPWS, 2022. Fin Available at: https://www.npws.ie/protected-sites/sac/000576 | Lough |  | (Offaly) | SAC. |  | [Online] |
 
@@ -991,7 +960,6 @@ NPWS, 2010. *Appropriate Assessment under Article 6 of the Habitats Directive; g
 | NPWS, 2022. Available at: https://www.npws.ie/protected-sites/sac/001398 | Rye |  | Water | Valley/Carton |  | SAC. | [Online] |
 | NPWS, 2022. Available at: https://www.npws.ie/protected-sites/sac/000382 |  | Sheheree | (Ardagh) |  | Bog | SAC. | [Online] |
 | NPWS, Available at: https://www.npws.ie/protected-sites/spa/004122 | 2022. | Skerries |  | Islands |  | SPA. | [Online] |
-|  |  |  |  |  |  |  |  |
 | NPWS, 2022. Available at: https://www.npws.ie/protected-sites/sac/000781 |  | Slaney | River |  | Valley | SAC. | [Online] |
 
 | NPWS, 2022. Available at: https://www.npws.ie/protected-sites/sac/000412 | Slieve Bloom | Mountains | SAC. | [Online] |
@@ -1022,305 +990,305 @@ NPWS, 2022. *Wooddown Bog SAC.* [Online]
 
 Available at: https://www.npws.ie/protected-sites/sac/002205
 
-Offaly County Council, 2021. *Offaly County Development Plan 2021 -* *2027.* [Online] Available at: https://www.offaly.ie/eng/Services/Planning/County-Development-Plan-2021-2027/Stage-4-Final-Plan/Final-Plan.html [Accessed 27 May 2022].
+Offaly County Council, 2021. *Offaly County Development Plan 2021 - 2027.* [Online] Available at: https://www.offaly.ie/eng/Services/Planning/County-Development-Plan-2021-2027/Stage-4-Final-Plan/Final-Plan.html [Accessed 27 May 2022].
 
 Office of the Attorney General, 1977. *Local Government (Water Pollution) Act.* [Online] Available at: https://www.irishstatutebook.ie/eli/1977/act/1/enacted/en/print.html [Accessed 26 May 2022].
 
 Office of the Attorney General, 1990. *Local Government (Water Pollution) (Ammendment) Act.* [Online] Available at: https://www.irishstatutebook.ie/eli/1990/act/21/enacted/en/print [Accessed 26 May 2022].
 
-Office of the Attorney General, 2010. *S.I. No. 212/2010 -* *European Communities (Conservation of Wild Birds (South*  *Dublin Bay and River Tolka Estuary Special Protection Area 004024)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/212/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 212/2010 - European Communities (Conservation of Wild Birds (South Dublin Bay and River Tolka Estuary Special Protection Area 004024)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/212/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 236/2010 -* *European Communities (Conservation of Wild Birds*  *(Coole-Garryland Special Protection Area 004107)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/236/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 236/2010 - European Communities (Conservation of Wild Birds (Coole-Garryland Special Protection Area 004107)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/236/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 238/2010 -* *European Communities (Conservation of Wild Birds*  *(Dalkey Islands Special Protection Area 004172)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/238/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 238/2010 - European Communities (Conservation of Wild Birds (Dalkey Islands Special Protection Area 004172)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/238/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 245/2010 -* *European Communities (Conservation of Wild Birds*  *(Skerries Islands Special Protection Area 004122)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/245/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 245/2010 - European Communities (Conservation of Wild Birds (Skerries Islands Special Protection Area 004122)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/245/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 271/2010 -* *European Communities (Conservation of Wild Birds*  *(Rogerstown Estuary Special Protection Area 004015)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/271/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 271/2010 - European Communities (Conservation of Wild Birds (Rogerstown Estuary Special Protection Area 004015)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/271/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 72/2010 -* *European Communities (Conservation of Wild Birds (Lough*  *Rea Special Protection Area 004134)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/72/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 72/2010 - European Communities (Conservation of Wild Birds (Lough Rea Special Protection Area 004134)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/72/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 73/2010 -* *European Communities (Conservation of Wild Birds*  *(Poulaphouca Reservoir Special Protection Area 004063)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/73/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 73/2010 - European Communities (Conservation of Wild Birds (Poulaphouca Reservoir Special Protection Area 004063)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/73/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 75/2010 -* *European Communities (Conservation of Wild Birds*  *(Sligo/Leitrim Uplands Special Protection Area 004187)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/75/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 75/2010 - European Communities (Conservation of Wild Birds (Sligo/Leitrim Uplands Special Protection Area 004187)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/75/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 285/2011 -* *European Communities (Conservation of Wild Birds*  *(Malahide Estuary Special Protection Area 004025)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/285/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 285/2011 - European Communities (Conservation of Wild Birds (Malahide Estuary Special Protection Area 004025)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/285/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 286/2011 -* *European Communities (Conservation of Wild Birds*  *(Tramore Back Strand Special Protection Area 004027))* *Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/286/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 286/2011 - European Communities (Conservation of Wild Birds (Tramore Back Strand Special Protection Area 004027)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/286/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 289/2011 -* *European Communities (Conservation of Wild Birds (Lough*  *Arrow Special Protection Area 004050)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/289/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 289/2011 - European Communities (Conservation of Wild Birds (Lough Arrow Special Protection Area 004050)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/289/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 295/2011 -* *European Communities (Conservation of Wild Birds*  *(Donegal Bay Special Protection Area 004151)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/295/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 295/2011 - European Communities (Conservation of Wild Birds (Donegal Bay Special Protection Area 004151)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/295/made/en/print
 
-Office of the Attorney general, 2011. *S.I. No. 298/2011 -* *European Communities (Conservation of Wild Birds (The*  *Murrough Special Protection Area 004186)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/298/made/en/print
+Office of the Attorney general, 2011. *S.I. No. 298/2011 - European Communities (Conservation of Wild Birds (The Murrough Special Protection Area 004186)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/298/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 376/2011 -* *European Communities (Conservation of Wild Birds*  *(Cummeen Strand Special Protection Area 004035)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/376/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 376/2011 - European Communities (Conservation of Wild Birds (Cummeen Strand Special Protection Area 004035)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/376/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 558/2011 -* *European Communities (Conservation of Wild Birds (Mid-**Waterford Coast Special Protection Area 004193)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/558/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 558/2011 - European Communities (Conservation of Wild Birds (Mid-Waterford Coast Special Protection Area 004193)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/558/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 587/2011 -* *European Communities (Conservation of Wild Birds*  *(Slievefelim to Silvermines Mountains Special Protection Area 004165)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/587/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 587/2011 - European Communities (Conservation of Wild Birds (Slievefelim to Silvermines Mountains Special Protection Area 004165)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/587/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 590/2011 -* *European Communities (Conservation of Wild Birds Lough*  *Conn and Lough Cullin Special Protection Area 004228)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/590/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 590/2011 - European Communities (Conservation of Wild Birds Lough Conn and Lough Cullin Special Protection Area 004228)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/590/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 618/2011 -* *European Communities (Conservation of Wild Birds (Lough*  *Ennell Special Protection Area 004044)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/618/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 618/2011 - European Communities (Conservation of Wild Birds (Lough Ennell Special Protection Area 004044)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/618/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 626/2011 -* *European Communities (Conservation of Wild Birds*  *(Boyne Estuary Special Protection Area 004080)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/626/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 626/2011 - European Communities (Conservation of Wild Birds (Boyne Estuary Special Protection Area 004080)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/626/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 627/2011 -* *European Communities (Conservation of Wild Birds*  *(Mullaghanish to Musheramore Mountains Special Protection Area 004162)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/627/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 627/2011 - European Communities (Conservation of Wild Birds (Mullaghanish to Musheramore Mountains Special Protection Area 004162)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/627/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 652/2011 -* *European Communities (Conservation of Wild Birds (River*  *Little Brosna Callows Special Protection Area 004086)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/652/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 652/2011 - European Communities (Conservation of Wild Birds (River Little Brosna Callows Special Protection Area 004086)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/652/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 140/2012 -* *European Communities (Conservation of Wild Birds (River*  *Nanny Estuary and Shore SPA 004158)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/140/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 140/2012 - European Communities (Conservation of Wild Birds (River Nanny Estuary and Shore SPA 004158)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/140/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 184/2012 -* *European Communities (Conservation of Wild Birds*  *(Slieve Bloom Mountains Special Protection Area 004160)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/184/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 184/2012 - European Communities (Conservation of Wild Birds (Slieve Bloom Mountains Special Protection Area 004160)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/184/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 191/2012 -* *European Communities (Conservation of Wild Birds*  *(Blackwater Callows Special Protection Area 004094)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/191/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 191/2012 - European Communities (Conservation of Wild Birds (Blackwater Callows Special Protection Area 004094)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/191/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 193/2012 -* *European Communities (Conservation of Wild Birds (River*  *Nore Special Protection Area 004233)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/193/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 193/2012 - European Communities (Conservation of Wild Birds (River Nore Special Protection Area 004233)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/193/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 194/2012 -* *European Communities (Conservation of Wild Birds*  *(Wexford Harbour and Slobs Special Protection Area 004076)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/194/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 194/2012 - European Communities (Conservation of Wild Birds (Wexford Harbour and Slobs Special Protection Area 004076)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/194/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 310/2012 -* *European Communities (Conservation of Wild Birds*  *(Dundalk Bay Special Protection Area 004026)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/310/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 310/2012 - European Communities (Conservation of Wild Birds (Dundalk Bay Special Protection Area 004026)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/310/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 311/2012 -* *European Communities (Conservation of Wild Birds*  *(Rahasane Turlough Special Protection Area 004089)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/311/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 311/2012 - European Communities (Conservation of Wild Birds (Rahasane Turlough Special Protection Area 004089)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/311/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 397/2012 -* *European Communities (Conservation of Wild Birds (River*  *Suck Callows Special Protection Area 004097)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/397/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 397/2012 - European Communities (Conservation of Wild Birds (River Suck Callows Special Protection Area 004097)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/397/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 40/2012 -* *European Communities (Conservation of Wild Birds*  *(Drumcliff Bay Special Protection Area 004013)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/40/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 40/2012 - European Communities (Conservation of Wild Birds (Drumcliff Bay Special Protection Area 004013)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/40/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 41/2012 -* *European Communities (Conservation of Wild Birds (Middle*  *Shannon Callows Special Protection Area 004096)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/41/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 41/2012 - European Communities (Conservation of Wild Birds (Middle Shannon Callows Special Protection Area 004096)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/41/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 456/2012 -* *European Communities (Conservation of Wild Birds*  *(Lough Ree Special Protection Area 004064)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/456/made/en
+Office of the Attorney General, 2012. *S.I. No. 456/2012 - European Communities (Conservation of Wild Birds (Lough Ree Special Protection Area 004064)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/456/made/en
 
-Office of the Attorney General, 2012. *S.I. No. 462/2012 -* *European Communities (Conservation of Wild Birds (River*  *Boyne and River Blackwater Special Protection Area 004232)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/462/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 462/2012 - European Communities (Conservation of Wild Birds (River Boyne and River Blackwater Special Protection Area 004232)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/462/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 464/2012 -* *European Communities (Conservation of Wild Birds*  *(Carlingford Lough Special Protection Area 004078)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/464/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 464/2012 - European Communities (Conservation of Wild Birds (Carlingford Lough Special Protection Area 004078)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/464/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 585/2012 -* *European Communities (Conservation of Wild Birds*  *(Lough Oughter Complex Special Protection Area 004049)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/585/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 585/2012 - European Communities (Conservation of Wild Birds (Lough Oughter Complex Special Protection Area 004049)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/585/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 590/2012 -* *European Communities (Conservation of Wild Birds*  *(Blackwater Estuary Special Protection Area 004028)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/590/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 590/2012 - European Communities (Conservation of Wild Birds (Blackwater Estuary Special Protection Area 004028)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/590/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 591/2012 -* *European Communities (Conservation of Wild Birds*  *(Stack's to Mullaghareirk Mountains, West Limerick Hills and Mount Eagle Special Protection Area 004161))*  *Regulations 2012..* [Online]
+Office of the Attorney General, 2012. *S.I. No. 591/2012 - European Communities (Conservation of Wild Birds (Stack's to Mullaghareirk Mountains, West Limerick Hills and Mount Eagle Special Protection Area 004161)) Regulations 2012..* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2012/si/591/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 592/2012 -* *European Communities (Conservation of Wild Birds*  *(Lough Swilly Special Protection Area 004075)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/592/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 592/2012 - European Communities (Conservation of Wild Birds (Lough Swilly Special Protection Area 004075)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/592/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 94/2012 -* *European Communities (Conservation of Wild Birds*  *(Rockabill Special Protection Area 004014)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/94/made/en
+Office of the Attorney General, 2012. *S.I. No. 94/2012 - European Communities (Conservation of Wild Birds (Rockabill Special Protection Area 004014)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/94/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 178/2016 -* *European Union Habitats (Lisbigney Bog Special Area of*  *Conservation 000869) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/178/made/en
+Office of the Attorney General, 2016. *S.I. No. 178/2016 - European Union Habitats (Lisbigney Bog Special Area of Conservation 000869) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/178/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 191/2016 -* *European Union Habitats (The Loughans Special Area of*  *Conservation 000407) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/191/made/en
+Office of the Attorney General, 2016. *S.I. No. 191/2016 - European Union Habitats (The Loughans Special Area of Conservation 000407) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/191/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 197/2016 -* *European Union Habitats (Ballyseedy Wood Special Area*  *of Conservation 002112) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/197/made/en
+Office of the Attorney General, 2016. *S.I. No. 197/2016 - European Union Habitats (Ballyseedy Wood Special Area of Conservation 002112) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/197/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 200/2016 -* *European Union Habitats (Glendine Wood Special Area*  *of Conservation 002324) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/200/made/en
+Office of the Attorney General, 2016. *S.I. No. 200/2016 - European Union Habitats (Glendine Wood Special Area of Conservation 002324) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/200/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 249/2016 -* *European Union Habitats (Glenloughaun Esker Special*  *Area of Conservation 002213) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/249/made/en
+Office of the Attorney General, 2016. *S.I. No. 249/2016 - European Union Habitats (Glenloughaun Esker Special Area of Conservation 002213) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/249/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 256/2016 -* *European Union Habitats (Ballintra Special Area of*  *Conservation 000115) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/256/made/en
+Office of the Attorney General, 2016. *S.I. No. 256/2016 - European Union Habitats (Ballintra Special Area of Conservation 000115) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/256/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 265/2016 -* *European Union Habitats (Kilroosky Lough Cluster Special*  *Area of Conservation 001786) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/265/made/en
+Office of the Attorney General, 2016. *S.I. No. 265/2016 - European Union Habitats (Kilroosky Lough Cluster Special Area of Conservation 001786) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/265/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 294/2016 -* *European Union Habitats (St. Gobnets Wood Special*  *Area of Conservation 000106) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/294/made/en
+Office of the Attorney General, 2016. *S.I. No. 294/2016 - European Union Habitats (St. Gobnets Wood Special Area of Conservation 000106) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/294/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 297/2016 -* *European Union Habitats (Tory Hill Special Area of*  *Conservation 000439) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/297/made/en
+Office of the Attorney General, 2016. *S.I. No. 297/2016 - European Union Habitats (Tory Hill Special Area of Conservation 000439) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/297/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 298/2016 -* *European Union Habitats (Clare Glen Special Area of*  *Conservation 000930) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/298/made/en
+Office of the Attorney General, 2016. *S.I. No. 298/2016 - European Union Habitats (Clare Glen Special Area of Conservation 000930) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/298/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 528/2016 -* *European Union Habitats (The Long Derries, Edenderry*  *Special Area of Conservation 000925) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/528/made/en
+Office of the Attorney General, 2016. *S.I. No. 528/2016 - European Union Habitats (The Long Derries, Edenderry Special Area of Conservation 000925) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/528/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 530/2016 -* *European Union Habitats (Carnsore Point Special Area*  *of Conservation 002269) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/530/made/en
+Office of the Attorney General, 2016. *S.I. No. 530/2016 - European Union Habitats (Carnsore Point Special Area of Conservation 002269) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/530/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 648/2016 -* *European Union Habitats (Carn Park Bog Special Area of*  *Conservation 002336) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/648/made/en
+Office of the Attorney General, 2016. *S.I. No. 648/2016 - European Union Habitats (Carn Park Bog Special Area of Conservation 002336) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/648/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 92/2016 -* *European Union Habitats (Old Farm Buildings,*  *Ballymacrogan Special Area of Conservation 002245) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/92/made/en
+Office of the Attorney General, 2016. *S.I. No. 92/2016 - European Union Habitats (Old Farm Buildings, Ballymacrogan Special Area of Conservation 002245) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/92/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 141/2017 -* *European* *Union Habitats (Ballynafagh Bog Special Area*  *of Conservation 000391) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/141/made/en
+Office of the Attorney General, 2017. *S.I. No. 141/2017 - European Union Habitats (Ballynafagh Bog Special Area of Conservation 000391) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/141/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 223/2017 -* *European Union Habitats (Fin Lough (Offaly) Special Area*  *of Conservation 000576) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/223/made/en
+Office of the Attorney General, 2017. *S.I. No. 223/2017 - European Union Habitats (Fin Lough (Offaly) Special Area of Conservation 000576) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/223/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 224/2017 -* *European Union Habitats (Moyclare Bog Special Area of*  *Conservation 000581) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/224/made/en
+Office of the Attorney General, 2017. *S.I. No. 224/2017 - European Union Habitats (Moyclare Bog Special Area of Conservation 000581) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/224/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 227/2017 -* *European Union Habitats (Union Wood Special Area of*  *Conservation 000638) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/227/made/en
+Office of the Attorney General, 2017. *S.I. No. 227/2017 - European Union Habitats (Union Wood Special Area of Conservation 000638) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/227/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 284/2017 -* *European Union Habitats (Newhall and Edenvale Complex*  *Special Area of Conservation 002091) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/284/made/en
+Office of the Attorney General, 2017. *S.I. No. 284/2017 - European Union Habitats (Newhall and Edenvale Complex Special Area of Conservation 002091) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/284/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 447/2017 -* *European Union Habitats (Lough Rea Special Area of*  *Conservation 000304) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/447/made/en
+Office of the Attorney General, 2017. *S.I. No. 447/2017 - European Union Habitats (Lough Rea Special Area of Conservation 000304) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/447/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 448/2017 -* *European Union Habitats (Mongan Bog Special Area of*  *Conservation 000580) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/448/made/en
+Office of the Attorney General, 2017. *S.I. No. 448/2017 - European Union Habitats (Mongan Bog Special Area of Conservation 000580) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/448/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 452/2017 -* *European Union Habitats (Lough Forbes Complex Special*  *Area of Conservation 001818) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/452/made/en
+Office of the Attorney General, 2017. *S.I. No. 452/2017 - European Union Habitats (Lough Forbes Complex Special Area of Conservation 001818) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/452/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 503/2017 -* *European Union Habitats (Rahasane Turlough Special*  *Area of Conservation 000322) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/503/made/en
+Office of the Attorney General, 2017. *S.I. No. 503/2017 - European Union Habitats (Rahasane Turlough Special Area of Conservation 000322) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/503/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 612/2017 -* *European Union Habitats (Ballymacoda (Clonpriest and*  *Pillmore) Special Area of Conservation 000077) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/612/made/en
+Office of the Attorney General, 2017. *S.I. No. 612/2017 - European Union Habitats (Ballymacoda (Clonpriest and Pillmore) Special Area of Conservation 000077) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/612/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 617/2017 -* *European Union Habitats (Askeaton Fen Complex Special*  *Area of Conservation 002279) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/617/made/en
+Office of the Attorney General, 2017. *S.I. No. 617/2017 - European Union Habitats (Askeaton Fen Complex Special Area of Conservation 002279) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/617/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 620/2017 -* *European Union Habitats (Bray Head Special Area of*  *Conservation 000714) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/620/made/en
+Office of the Attorney General, 2017. *S.I. No. 620/2017 - European Union Habitats (Bray Head Special Area of Conservation 000714) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/620/made/en
 
-Appropriate Assessment Screening and Natura Impact Statement Transport Infrastructure Ireland Office of the Attorney General, 2017. *S.I. No. 621/2017 -* *European Union Habitats (Mount Hevey Bog Special Area*  *of Conservation 002342) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/621/made/en Office of the Attorney General, 2017. *S.I. No. 622/2017 -* *European Union Habitats (The Murrough Wetlands Special*  *Area of Conservation 002249) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/622/made/en Office of the Attorney General, 2018. *S.I. No. 284/2018 -* *European Union Habitats (Killyconny Bog (Cloghbally)*  *Special Area of Conservation 000006) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/284/made/en Office of the Attorney General, 2018. *S.I. No. 286/2018 -* *European Union Habitats (Rogerstown Estuary Special*  *Area of Conservation 000208) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/286/made/en Office of the Attorney General, 2018. *S.I. No. 288/2018 -* *European Union Habitats (Brown Bog Special Area of*  *Conservation 002346) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/288/made/en Office of the Attorney General, 2018. *S.I. No. 289/2018 -* *European Union Habitats (Carlingford Shore Special Area*  *of Conservation 002306) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/289/made/en Office of the Attorney General, 2018. *S.I. No. 415/2018 -* *European Union Habitats (Durnesh Lough Special Area*  *of Conservation 000138) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/415/made/en Office of the Attorney General, 2018. *S.I. No. 418/2018 -* *European Union Habitats (Lough Swilly Special Area of*  *Conservation 002287) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/418/made/en Office of the Attorney General, 2018. *S.I. No. 493/2018 -* *European Union Habitats (Ballynafagh Lake Special Area*  *of Conservation 001387) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/493/made/en Office of the Attorney General, 2018. *S.I. No. 494/2018 -* *European Union Habitats (Rye Water Valley/Carton*  *Special Area of Conservation 001398) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/494/made/en Available at: https://www.irishstatutebook.ie/eli/2018/si/496/made/en
+Appropriate Assessment Screening and Natura Impact Statement Transport Infrastructure Ireland Office of the Attorney General, 2017. *S.I. No. 621/2017 - European Union Habitats (Mount Hevey Bog Special Area of Conservation 002342) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/621/made/en Office of the Attorney General, 2017. *S.I. No. 622/2017 - European Union Habitats (The Murrough Wetlands Special Area of Conservation 002249) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/622/made/en Office of the Attorney General, 2018. *S.I. No. 284/2018 - European Union Habitats (Killyconny Bog (Cloghbally) Special Area of Conservation 000006) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/284/made/en Office of the Attorney General, 2018. *S.I. No. 286/2018 - European Union Habitats (Rogerstown Estuary Special Area of Conservation 000208) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/286/made/en Office of the Attorney General, 2018. *S.I. No. 288/2018 - European Union Habitats (Brown Bog Special Area of Conservation 002346) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/288/made/en Office of the Attorney General, 2018. *S.I. No. 289/2018 - European Union Habitats (Carlingford Shore Special Area of Conservation 002306) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/289/made/en Office of the Attorney General, 2018. *S.I. No. 415/2018 - European Union Habitats (Durnesh Lough Special Area of Conservation 000138) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/415/made/en Office of the Attorney General, 2018. *S.I. No. 418/2018 - European Union Habitats (Lough Swilly Special Area of Conservation 002287) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/418/made/en Office of the Attorney General, 2018. *S.I. No. 493/2018 - European Union Habitats (Ballynafagh Lake Special Area of Conservation 001387) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/493/made/en Office of the Attorney General, 2018. *S.I. No. 494/2018 - European Union Habitats (Rye Water Valley/Carton Special Area of Conservation 001398) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/494/made/en Available at: https://www.irishstatutebook.ie/eli/2018/si/496/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 496/2018 -* *European Union Habitats (Balla Turlough Special Area of*  *Conservation 000463) Regulations 2018.* [Online]
+Office of the Attorney General, 2018. *S.I. No. 496/2018 - European Union Habitats (Balla Turlough Special Area of Conservation 000463) Regulations 2018.* [Online]
 
-Office of the Attorney General, 2018. *S.I. No. 541/2018 -* *European Union Habitats (Lough Eske and Ardnamona*  *Wood Special Area of Conservation 000163) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/541/made/en
+Office of the Attorney General, 2018. *S.I. No. 541/2018 - European Union Habitats (Lough Eske and Ardnamona Wood Special Area of Conservation 000163) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/541/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 542/2018 -* *European Union Habitats (Pollardstown Fen Special Area*  *of Conservation 000396) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/542/made/en
+Office of the Attorney General, 2018. *S.I. No. 542/2018 - European Union Habitats (Pollardstown Fen Special Area of Conservation 000396) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/542/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 545/2018 -* *European Union Habitats (Lough Arrow Special Area of*  *Conservation 001673) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/545/made/en
+Office of the Attorney General, 2018. *S.I. No. 545/2018 - European Union Habitats (Lough Arrow Special Area of Conservation 001673) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/545/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 546/2018 -* *European Union Habitats (Tramore Dunes and Backstrand*  *Special Area of Conservation 000671) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/546/made/en
+Office of the Attorney General, 2018. *S.I. No. 546/2018 - European Union Habitats (Tramore Dunes and Backstrand Special Area of Conservation 000671) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/546/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 71/2018 -* *European Union Habitats (Ballyallia Lake Special Area of*  *Conservation 000014) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/71/made/en
+Office of the Attorney General, 2018. *S.I. No. 71/2018 - European Union Habitats (Ballyallia Lake Special Area of Conservation 000014) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/71/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 72/2018 -* *European Union* *Habitats (Lough Gash Turlough Special*  *Area of Conservation 000051) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/72/made/en
+Office of the Attorney General, 2018. *S.I. No. 72/2018 - European Union Habitats (Lough Gash Turlough Special Area of Conservation 000051) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/72/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 74/2018 -* *European Union Habitats (Lough Derg, Northeast Shore*  *Special Area of Conservation 002241) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/74/made/en
+Office of the Attorney General, 2018. *S.I. No. 74/2018 - European Union Habitats (Lough Derg, Northeast Shore Special Area of Conservation 002241) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/74/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 76/2018 -* *European Union Habitats (Red Bog, Kildare Special Area*  *of Conservation 000397) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/76/made/en
+Office of the Attorney General, 2018. *S.I. No. 76/2018 - European Union Habitats (Red Bog, Kildare Special Area of Conservation 000397) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/76/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 78/2018 -* *European Union Habitats (Bricklieve Mountains and*  *Keishcorran Special Area of Conservation 001656) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/78/made/en
+Office of the Attorney General, 2018. *S.I. No. 78/2018 - European Union Habitats (Bricklieve Mountains and Keishcorran Special Area of Conservation 001656) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/78/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 79/2018 -* *European Union Habitats (Streedagh Point Dunes Special*  *Area of Conservation 001680) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/79/made/en
+Office of the Attorney General, 2018. *S.I. No. 79/2018 - European Union Habitats (Streedagh Point Dunes Special Area of Conservation 001680) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/79/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 175/2019 -* *European Union Conservation of Wild Birds (Tralee Bay*  *Complex Special Protection Area 004188) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/175/made/en
+Office of the Attorney General, 2019. *S.I. No. 175/2019 - European Union Conservation of Wild Birds (Tralee Bay Complex Special Protection Area 004188) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/175/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 206/2019 -* *European Union Habitats (Great Island Channel Special*  *Area of Conservation 001058) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/206/made/en
+Office of the Attorney General, 2019. *S.I. No. 206/2019 - European Union Habitats (Great Island Channel Special Area of Conservation 001058) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/206/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 293/2019 -* *European Union Habitats (Donegal Bay (Murvagh) Special*  *Area Of Conservation 000133) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/293/made/en
+Office of the Attorney General, 2019. *S.I. No. 293/2019 - European Union Habitats (Donegal Bay (Murvagh) Special Area Of Conservation 000133) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/293/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 329/2019 -* *European Union Conservation Of Wild Birds (River*  *Shannon And River Fergus Estuaries Special Protection Area 004077) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/329/made/en
+Office of the Attorney General, 2019. *S.I. No. 329/2019 - European Union Conservation Of Wild Birds (River Shannon And River Fergus Estuaries Special Protection Area 004077) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/329/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 330/2019 -* *European Union Conservation Of Wild Birds (Dungarvan*  *Harbour Special Protection Area 004032) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/330/made/en
+Office of the Attorney General, 2019. *S.I. No. 330/2019 - European Union Conservation Of Wild Birds (Dungarvan Harbour Special Protection Area 004032) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/330/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 331/2019 -* *European Union Conservation Of Wild Birds (Lough Derg*  *(Shannon) Special Protection Area 004058) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/331/made/en
+Office of the Attorney General, 2019. *S.I. No. 331/2019 - European Union Conservation Of Wild Birds (Lough Derg (Shannon) Special Protection Area 004058) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/331/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 514/2019 -* *European Union Conservation of Wild* *Birds (Cregganna*  *Marsh Special Protection Area 004142) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/514/made/en
+Office of the Attorney General, 2019. *S.I. No. 514/2019 - European Union Conservation of Wild Birds (Cregganna Marsh Special Protection Area 004142) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/514/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 515/2019 -* *European Union Conservation of Wild Birds (Inner Galway*  *Bay Special Protection Area 004031) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/515/made/en
+Office of the Attorney General, 2019. *S.I. No. 515/2019 - European Union Conservation of Wild Birds (Inner Galway Bay Special Protection Area 004031) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/515/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 523/2019 -* *European Union Habitats (The GearaghSpecial Area of*  *Conservation 000108) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/523/made/en
+Office of the Attorney General, 2019. *S.I. No. 523/2019 - European Union Habitats (The GearaghSpecial Area of Conservation 000108) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/523/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 525/2019 -* *European Union Habitats (South Dublin Bay Special Area*  *of Conservation 000210) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/525/made/en Office of the Attorney General, 2019. *S.I. No. 609/2019 -* *European Union Habitats (Dundalk Bay Special Area of*  *Conservation 000455) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/609/made/en
+Office of the Attorney General, 2019. *S.I. No. 525/2019 - European Union Habitats (South Dublin Bay Special Area of Conservation 000210) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/525/made/en Office of the Attorney General, 2019. *S.I. No. 609/2019 - European Union Habitats (Dundalk Bay Special Area of Conservation 000455) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/609/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 610/2019 -* *European Union Habitats (Clogher Head Special Area of*  *Conservation 001459) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/610/made/en
+Office of the Attorney General, 2019. *S.I. No. 610/2019 - European Union Habitats (Clogher Head Special Area of Conservation 001459) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/610/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 651/2019 -* *European Union Habitats (Moyree River System Special*  *Area of Conservation 000057) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/651/made/en
+Office of the Attorney General, 2019. *S.I. No. 651/2019 - European Union Habitats (Moyree River System Special Area of Conservation 000057) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/651/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 654/2019 -* *European Union Habitats (Croaghonagh Bog Special*  *Area of Conservation 000129) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/654/made/en
+Office of the Attorney General, 2019. *S.I. No. 654/2019 - European Union Habitats (Croaghonagh Bog Special Area of Conservation 000129) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/654/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 658/2019 -* *European Union Habitats (Charleville Wood Special Area*  *of Conservation 000571) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/658/made/en
+Office of the Attorney General, 2019. *S.I. No. 658/2019 - European Union Habitats (Charleville Wood Special Area of Conservation 000571) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/658/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 659/2019 -* *European Union Habitats (Lough Nabrickkeagh Bog*  *Special Area of Conservation 000634) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/659/made/en
+Office of the Attorney General, 2019. *S.I. No. 659/2019 - European Union Habitats (Lough Nabrickkeagh Bog Special Area of Conservation 000634) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/659/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 660/2019 -* *European Union Habitats (Split Hills and Long Hill Esker*  *Special Area of Conservation 001831) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/660/made/en
+Office of the Attorney General, 2019. *S.I. No. 660/2019 - European Union Habitats (Split Hills and Long Hill Esker Special Area of Conservation 001831) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/660/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 90/2019 -* *European Union Habitats (Blackstairs Mountains Special*  *Area Of Conservation 000770) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/90/made/en
+Office of the Attorney General, 2019. *S.I. No. 90/2019 - European Union Habitats (Blackstairs Mountains Special Area Of Conservation 000770) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/90/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 91/2019 -* *European Union Habitats (Malahide Estuary Special Area*  *Of Conservation 000205) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/91/made/en
+Office of the Attorney General, 2019. *S.I. No. 91/2019 - European Union Habitats (Malahide Estuary Special Area Of Conservation 000205) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/91/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 92/2019 -* *European Union Habitats (Ballyman Glen Special Area Of*  *Conservation 000713) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/92/made/en
+Office of the Attorney General, 2019. *S.I. No. 92/2019 - European Union Habitats (Ballyman Glen Special Area Of Conservation 000713) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/92/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 94/2019 -* *European Union Habitats (Rockabill To Dalkey Island*  *Special Area Of Conservation 003000) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/94/made/en
+Office of the Attorney General, 2019. *S.I. No. 94/2019 - European Union Habitats (Rockabill To Dalkey Island Special Area Of Conservation 003000) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/94/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 99/2019 -* *European Union Habitats (Unshin River Special Area Of*  *Conservation 001898) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/99/made/en
+Office of the Attorney General, 2019. *S.I. No. 99/2019 - European Union Habitats (Unshin River Special Area Of Conservation 001898) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/99/made/en
 
-Office of the Attorney General, 2020. *S.I. No. 114/2020 -* *European Union Habitats (Dromore Woods and Loughs*  *Special Area of Conservation 000032) Regulations 2020.* [Online] Available at: https://www.irishstatutebook.ie/eli/2020/si/114/made/en
+Office of the Attorney General, 2020. *S.I. No. 114/2020 - European Union Habitats (Dromore Woods and Loughs Special Area of Conservation 000032) Regulations 2020.* [Online] Available at: https://www.irishstatutebook.ie/eli/2020/si/114/made/en
 
-Office of the Attorney General, 2020. *S.I. No. 117/2020 -* *European Union Habitats (Killala Bay/Moy Estuary Special*  *Area of Conservation 000458) Regulations 2020.* [Online] Available at: https://www.irishstatutebook.ie/eli/2020/si/117/made/en
+Office of the Attorney General, 2020. *S.I. No. 117/2020 - European Union Habitats (Killala Bay/Moy Estuary Special Area of Conservation 000458) Regulations 2020.* [Online] Available at: https://www.irishstatutebook.ie/eli/2020/si/117/made/en
 
 OPR, 2021. *Approprite Assessment Screening for Development; OPR Practice Note PN01,* s.l.: Office of the Planning Regulator.
 
 Reijnen, R., Foppen, R., Braak, C. T. & Thissen, J., 1995. The effects of car traffic on breeding bird populations in woodland. III. Reduction of density in relation to the proximity of main roads.. *Applied Ecology,* Volume 23, pp. 187- 202.
 
-Riddington, R. et al., 1996. The impact of disturbance on the behaviour and energy budgets of brent geese.. *Bird*  *Study,* Volume 43, pp. 269-279.
+Riddington, R. et al., 1996. The impact of disturbance on the behaviour and energy budgets of brent geese.. *Bird Study,* Volume 43, pp. 269-279.
 
 Riley, J., 2003. *Review of Recreational Disturance Research on Selected Wildlife in Scotland,* s.l.: Scotish Natural Heritage.
 
-Roscommon County Council, 2022. *Roscommon County Development Plan 2022 -* *2028.* [Online] Available at: https://www.rosdevplan.ie/stage-3-amendments/stage-3-adoption-of-plan/ [Accessed 27 May 2022].
+Roscommon County Council, 2022. *Roscommon County Development Plan 2022 - 2028.* [Online] Available at: https://www.rosdevplan.ie/stage-3-amendments/stage-3-adoption-of-plan/ [Accessed 27 May 2022].
 
-Scottish Natural Heritage, 2016. *Assessing connectivity with Special Protection Areas (SPA). Guidance Note*  *Version 3.* [Online] Available at: https://www.nature.scot/doc/assessing-connectivity-special-protection-areas [Accessed 07 July 2022].
+Scottish Natural Heritage, 2016. *Assessing connectivity with Special Protection Areas (SPA). Guidance Note Version 3.* [Online] Available at: https://www.nature.scot/doc/assessing-connectivity-special-protection-areas [Accessed 07 July 2022].
 
-Sligo County Council, 2017. *Sligo County Development Plan 2017 -* *2023.* [Online] Available at: https://www.sligococo.ie/cdp/Volume1\_MainWrittenStatement.pdf [Accessed 27 May 2022].
+Sligo County Council, 2017. *Sligo County Development Plan 2017 - 2023.* [Online] Available at: https://www.sligococo.ie/cdp/Volume1\_MainWrittenStatement.pdf [Accessed 27 May 2022].
 
-South Dublin County Council, 2022. *South Dublin County Development Plan 2022 -* *2028.* [Online] Available at: https://www.sdcc.ie/en/devplan2022/stage-2-draft-plan/chapter-2-core-strategy-and-settlementstrategy/ [Accessed 26 May 2022].
+South Dublin County Council, 2022. *South Dublin County Development Plan 2022 - 2028.* [Online] Available at: https://www.sdcc.ie/en/devplan2022/stage-2-draft-plan/chapter-2-core-strategy-and-settlementstrategy/ [Accessed 26 May 2022].
 
-The Stationery Office, 2021. *European Union Conservation Of Wild Birds (Cork Harbour Special Protection Area*  *004030) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/391/made/en/pdf
+The Stationery Office, 2021. *European Union Conservation Of Wild Birds (Cork Harbour Special Protection Area 004030) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/391/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Ballyogan Lough Special Area of Conservation 000019)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Ballyogan Lough Special Area of Conservation 000019) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/547/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Corliskea/Trien/Cloonfelliv Bog Special Area of*  *Conservation 002110) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/654/made/en/pdf
+The Stationery Office, 2021. *European Union Habitats (Corliskea/Trien/Cloonfelliv Bog Special Area of Conservation 002110) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/654/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Corratirrim Special Area of Conservation 000979)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Corratirrim Special Area of Conservation 000979) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/469/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Crosswood Bog Special Area of Conservation 002337)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Crosswood Bog Special Area of Conservation 002337) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/767/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Galway Bay Complex Special Area of Conservation*  *000268) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/548/made/en/pdf
+The Stationery Office, 2021. *European Union Habitats (Galway Bay Complex Special Area of Conservation 000268) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/548/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Kilcarren-Firville Bog Special Area of Conservation 000647)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Kilcarren-Firville Bog Special Area of Conservation 000647) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/556/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Lough Hoe Bog Special Area of Conservation 000633)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Lough Hoe Bog Special Area of Conservation 000633) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/761/made/en/pdf
 
-The Stationery Office, 2021. *European* *Union Habitats (Lough Melvin Special Area of Conservation 000428)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Lough Melvin Special Area of Conservation 000428) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/520/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Ox Mountains Bogs Special Area of* *Conservation 002006)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Ox Mountains Bogs Special Area of Conservation 002006) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/552/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Redwood Bogs Special Area of Conservation 002353)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Redwood Bogs Special Area of Conservation 002353) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/657/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (River Shannon Callows Special Area of Conservation*  *000216) Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (River Shannon Callows Special Area of Conservation 000216) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/473/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Slieve Mish Mountains Special Area of Conservation*  *002185) Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Slieve Mish Mountains Special Area of Conservation 002185) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/352/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Spahill and Clomantagh Hill Special Area of Conservation*  *000849) Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Spahill and Clomantagh Hill Special Area of Conservation 000849) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/346/made/en/pdf
 
-The Stationery Office, 2021. *European Union* *Habitats (Tralee Bay and Magharees Peninsula, West to Cloghane*  *Special Area of Conservation 002070) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/550/made/en/pdf
+The Stationery Office, 2021. *European Union Habitats (Tralee Bay and Magharees Peninsula, West to Cloghane Special Area of Conservation 002070) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/550/made/en/pdf
 
-Tipperary County Council , 2022. *Tipperary Council Development Plan 2022 -* *2028.* [Online] Available at: https://consultations.tipperarycoco.ie/sites/default/files/2021-07/Volume%201- Written%20Statement\_0.pdf [Accessed 27 May 2022].
+Tipperary County Council , 2022. *Tipperary Council Development Plan 2022 - 2028.* [Online] Available at: https://consultations.tipperarycoco.ie/sites/default/files/2021-07/Volume%201- Written%20Statement\_0.pdf [Accessed 27 May 2022].
 
 Tuite, C. H., Owen, M. & Paynter, D., 1983. Interaction between wildfowl and recreation at Llangorse Lake and Talybont Reservoir, South Wales. *Wildfowl,* Volume 34, pp. 48-63.
 
-Underhill et al., 1993. *Use of waterbodies in South West London by Waterfowl. An Investigation of the Factors*  *Affecting Distribution, Abundance and Community Structure.,* Wetland Advisory Service, Slimbridge: Report to Thames Water Utilities Ltd. and Natural England.
+Underhill et al., 1993. *Use of waterbodies in South West London by Waterfowl. An Investigation of the Factors Affecting Distribution, Abundance and Community Structure.,* Wetland Advisory Service, Slimbridge: Report to Thames Water Utilities Ltd. and Natural England.
 
-Waterford City and County Council, 2022. *Draft Waterford City and County Development Plan 2022 -* *2028.* [Online] Available at: https://consult.waterfordcouncil.ie/en/system/files/materials/805/Chapter%207.pdf [Accessed 27 May 2022].
+Waterford City and County Council, 2022. *Draft Waterford City and County Development Plan 2022 - 2028.* [Online] Available at: https://consult.waterfordcouncil.ie/en/system/files/materials/805/Chapter%207.pdf [Accessed 27 May 2022].
 
-Westmeath County Council, 2021. *Westmeath County Development Plan 2021 -* *2028.* [Online] Available at: https://consult.westmeathcoco.ie/en/consultation/draft-westmeath-county-development-plan-2021- 2027/chapter/03-housing [Accessed 27 May 2022].
+Westmeath County Council, 2021. *Westmeath County Development Plan 2021 - 2028.* [Online] Available at: https://consult.westmeathcoco.ie/en/consultation/draft-westmeath-county-development-plan-2021- 2027/chapter/03-housing [Accessed 27 May 2022].
 
-Wexford County Council, 2021. *Wexford County Development Plan 2021 -* *2027.* [Online] Available at: https://consult.wexfordcoco.ie/en/consultation/draft-wexford-county-development-plan-2021- 2027/chapter/chapter-4-sustainable-housing [Accessed 27 May 2022].
+Wexford County Council, 2021. *Wexford County Development Plan 2021 - 2027.* [Online] Available at: https://consult.wexfordcoco.ie/en/consultation/draft-wexford-county-development-plan-2021- 2027/chapter/chapter-4-sustainable-housing [Accessed 27 May 2022].
 
-Wicklow County Council & CAAS Ltd, 2016. *Natura Impact Report In Support of the Appropriate Assessment of*  *the Wicklow County Development Plan 2016-2022.* [Online]
+Wicklow County Council & CAAS Ltd, 2016. *Natura Impact Report In Support of the Appropriate Assessment of the Wicklow County Development Plan 2016-2022.* [Online]
 
 Available at: https://www.wicklow.ie/Portals/0/Documents/Planning/Development-Plans-Strategies/Nat%20Reg%20County%20Plans/Wicklow%20County%20Dev%20Plan/CDP%202016%202022/v3/V olume\_3\_-\_Appendix\_10\_-\_Appropriate\_Assessment\_Natura\_Impact\_Report\_and\_Determination.pdf [Accessed 31 May 2022].
 
-Wicklow County Council, 2016. *Wicklow County Development Plan* *2016 -* *2022.* [Online] Available at: https://www.wicklow.ie/Portals/0/Documents/Planning/Development-Plans-Strategies/Nat%20Reg%20County%20Plans/Wicklow%20County%20Dev%20Plan/Wicklow%20County%20Dev %20Plan%202016%202022/v1/Chapter\_10\_-\_\_Heritage.pdf [Accessed 31 May 2022].
+Wicklow County Council, 2016. *Wicklow County Development Plan 2016 - 2022.* [Online] Available at: https://www.wicklow.ie/Portals/0/Documents/Planning/Development-Plans-Strategies/Nat%20Reg%20County%20Plans/Wicklow%20County%20Dev%20Plan/Wicklow%20County%20Dev %20Plan%202016%202022/v1/Chapter\_10\_-\_\_Heritage.pdf [Accessed 31 May 2022].
 
-Wicklow County Council, 2021. *Wicklow County Development Plan 2021 -* *2027.* [Online] Available at: https://consult.wicklow.ie/en/system/files/materials/6/Chapter%203%20Core%20Strategy.pdf [Accessed 27 May 2022].
+Wicklow County Council, 2021. *Wicklow County Development Plan 2021 - 2027.* [Online] Available at: https://consult.wicklow.ie/en/system/files/materials/6/Chapter%203%20Core%20Strategy.pdf [Accessed 27 May 2022].
 
 Wilson, J. P. & Seney, J. P., 1994. Erosional impact of hikers, horses, motorcycles and off-road bicycles on mountain trails in Montana. *Mountain Research and Development,* Volume 14, pp. 77-88.
 
-## **Appendix A** **Background to European** **sites**
+## Appendix A Background to European sites
 
 **Table 6. Republic of Ireland European sites relevant to the NCN Plan and proposed 4km wide corridors**
 
@@ -1415,7 +1383,7 @@ Ballintra SAC (000115) Ballintra SAC Conservation Objectives
 
 • Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 
-• Planting of trees or multiannual bioenergy crops.
+• Planting of trees or multi-annual bioenergy crops.
 
 • Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
@@ -1473,7 +1441,7 @@ Conservation Objectives
 - Extracting water for irrigation or other purposes.
 - Planting of trees.
 - Reclamation or infilling.
-- Introduction (or reintroduction) into the wild of plants or animals not currently found in the area.
+- Introduction (or re-introduction) into the wild of plants or animals not currently found in the area.
 - Any activity which destroys habitat, except normal maintenance activities as defined in approved farm plans.
 - Reclaiming land for agriculture purposes, including spraying or burning vegetation, clearing
 
@@ -1501,7 +1469,7 @@ walls, hedgerows, banks or any field boundary other than
 - unless notice has been given that a lower percentage is applicable to a particular site.]
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Harvesting marine invertebrate species in intertidal areas.
 - Driving mechanically propelled vehicles in intertidal areas, except over prescribed access routes.
@@ -1528,7 +1496,7 @@ Conservation Objectives
 
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing rock, minerals, mud, sand, gravel or other sediment.
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 
 2022) (Office of the Attorney General, 2013)
 
@@ -1563,7 +1531,7 @@ Ballyman Glen SAC (000713) Ballyman Glen SAC Conservation Objectives • Petrify
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Ballynafagh Bog SAC (000391) Ballynafagh Bog SAC Conservation Objectives
@@ -1600,7 +1568,7 @@ floodplain; or greater than 50m from a wetland, lake, turlough or pond.]
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Reclamation, including infilling. • Stocking or re-stocking with fish.
@@ -1703,7 +1671,7 @@ other sediment. • Cutting, uprooting or otherwise removing plants. [Consent is
 reseeding. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 20m from a river, stream or floodplain; or greater than 50m from a wetland, lake, turlough or pond.]
 
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Any activity intended to disturb birds, including by mechanical, air, gas, wind powered or audible means.
 - Developing or allowing the development or operation of recreational/ visitor facilities or activities, at a commercial scale.
 - Harvesting marine invertebrate species in intertidal areas.
@@ -1948,7 +1916,7 @@ Balbriggan
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone
 
@@ -1974,7 +1942,7 @@ established reseeded grassland. [Consent is not required for changes of less tha
 
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 and Bricklieve Mountains and Keishcorran SAC Conservation Objectives
@@ -2074,7 +2042,7 @@ Brown Bog SAC (002346) Brown Bog SAC Conservation Objectives
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Buckroney-Brittas Dunes and Fen SAC (000729) Buckroney-Brittas Dunes and Fen SAC Conservation Objectives
@@ -2228,7 +2196,7 @@ Water abstraction, sinking of boreholes and wells.
 
 Felling of trees or removing timber, including dead wood.
 
-Planting of trees or multiannual bioenergy crops.
+Planting of trees or multi-annual bioenergy crops.
 
 Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
@@ -2591,7 +2559,7 @@ than 20% in livestock density unless notice has been given that a lower percenta
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Sligo to Enniskillen County
@@ -2625,7 +2593,7 @@ changes in livestock type or grazing season, other than on established reseeded 
 - Changing of agricultural use from hay meadow to any other use.
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Cregganna Marsh SPA (004142) • • Greenland white-
@@ -2654,7 +2622,7 @@ fronted goose
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or
+- Introduction, or re-introduction, of plants or
 
 Croaghonagh Bog SAC (000129)
 
@@ -2697,7 +2665,7 @@ Croaghonagh Bog SAC (000129)
   - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
   - All activities relating to turf cutting and/or peat extraction.
   - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-  - Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+  - Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
   - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
   - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 50m from a river, stream, floodplain, wetland, lake, turlough or pond.]
   - Applying inorganic or organic fertiliser, including slurry and farmyard manure. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 20m
@@ -2884,7 +2852,7 @@ Dromore Woods And Loughs SAC (000032)
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 
 2022) (Office of the Attorney General,
 
@@ -3103,7 +3071,7 @@ No supplementary conservation advice available • Galway to Ennis County Clare 
 
 East Burren Complex SAC (001926)
 
-- • Hard oligomesotrophic waters with benthic vegetation of Chara spp.
+- • Hard oligo-mesotrophic waters with benthic vegetation of Chara spp.
   - Turloughs
   - Water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation
   - Alpine and Boreal heaths
@@ -3128,7 +3096,7 @@ Fin Lough (Offaly) SAC (000576) • • Alkaline fens
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or
@@ -3206,7 +3174,7 @@ County Offaly (NPWS, 2022)
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Undertaking active acoustic surveys in the marine environment.
 - Harvesting marine invertebrate species in intertidal areas.
@@ -3252,7 +3220,7 @@ Glenloughaun Esker SAC (002213)
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it
@@ -3274,7 +3242,7 @@ Glenloughaun Esker SAC (002213)
 - Changing of agricultural use from hay meadow to any other use.
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Great Island Channel SAC (001058)
@@ -3312,7 +3280,7 @@ Cork
 - Significant changes in livestock density (including introduction of grazing), changes in livestock type or grazing season, other than on established reseeded grassland. [Consent is not required for changes of less than 20% in livestock density unless notice has been given that a lower percentage is applicable to a particular site.]
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Harvesting marine invertebrate species in intertidal areas.
 - Driving mechanically propelled vehicles in intertidal areas, except over prescribed access routes.
@@ -3384,7 +3352,7 @@ not required for these activities
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
 
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Sligo to Ballina • Ballina to County Mayo (NPWS,
@@ -3393,7 +3361,7 @@ not required for these activities
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Undertaking scientific research involving the collection and removal of biological material.
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than
@@ -3448,7 +3416,7 @@ Castlebar
 | --- | --- | --- |
 | Killarney National Park, • Macgillycuddy's Reeks and Caragh River Catchment SAC (000365) | No supplementary conservation County Kerry • • Oligotrophic Cork to Tralee advice available waters containing very few minerals of sandy plains • Oligotrophic to mesotrophic standing waters with vegetation of the Littorelletea uniflorae and/or Isoeto Nanojuncetea • Water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho Batrachion vegetation • Northern Atlantic wet heaths with Erica tetralix • European dry heaths • Alpine and Boreal heaths • Juniperus communis formations on heaths or calcareous grasslands • Calaminarian grasslands of the Violetalia calaminariae | (NPWS, 2022) |
 
-- Molinia meadows on calcareous, peaty or clayeysilt-laden soils
+- Molinia meadows on calcareous, peaty or clayey-silt-laden soils
 - Blanket bogs (\* if active bog)
 - Depressions on peat substrates of the Rhynchosporion
 - Old sessile oak woods with Ilex and Blechnum in the British Isles
@@ -3538,7 +3506,7 @@ species of the Caricion davallianae Alkaline fens White-clawed Crayfish
 disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 50m from a river, stream, floodplain, wetland, lake, turlough or pond.]
@@ -3555,7 +3523,7 @@ disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Kilkenny to Portlaoise
@@ -3566,7 +3534,7 @@ disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing.
 
@@ -3589,19 +3557,19 @@ County Laois (NPWS,
 
 - or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 - Reclamation, including infilling.
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 
 • Longford to Sligo County Roscommon, County Sligo
 
-Lough Arrow SAC (001673) • • Hard oligomesotrophic waters with benthic vegetation of Chara spp.
+Lough Arrow SAC (001673) • • Hard oligo-mesotrophic waters with benthic vegetation of Chara spp.
 
 (NPWS, 2022) (Office of the Attorney General, 2018)
 
@@ -3619,7 +3587,7 @@ Lough Arrow SAC (001673) • • Hard oligomesotrophic waters with benthic veget
 
 - or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Longford to Sligo County Sligo (NPWS, 2022) (Office of the Attorney General,
@@ -3653,7 +3621,7 @@ Lough Conn and Lough Cullin SPA (004228)
 - • Tufted duck
   - Common scoter
   - Common gull
-  - Greenland whitefronted goose
+  - Greenland white-fronted goose
   - Wetland and waterbirds
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing rock, minerals, mud, sand, gravel or other sediment.
@@ -3672,7 +3640,7 @@ Lough Conn and Lough Cullin SPA (004228)
 
 - Lough Corrib SAC (000297) • Oligotrophic waters containing very few minerals of sandy plains
   - Oligotrophic to mesotrophic standing waters with vegetation of the Littorelletea uniflorae and/or Isoeto-Nanojuncetea
-  - Hard oligomesotrophic waters with benthic vegetation of Chara spp.
+  - Hard oligo-mesotrophic waters with benthic vegetation of Chara spp.
   - Water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation
   - Semi-natural dry grasslands and scrubland facies on calcareous substrates
 
@@ -3742,7 +3710,7 @@ Lough Derg (Shannon) SPA (004058)
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on
@@ -3768,7 +3736,7 @@ County Galway. County Tipperary
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 | Lough Ennell SAC (000685) | • | • Hard oligo mesotrophic waters with benthic vegetation of Chara spp. • Alkaline fens | No supplementary conservation • advice available • • | Athlone Mullingar Mullingar Tullamore Longford Mullingar | County to Westmeath to to | (NPWS, 2022) |
@@ -4032,7 +4000,7 @@ disturbing fossils, rock, minerals, mud, sand, gravel or other sediment. • Cut
 2019)
 
 - [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - All activities relating to turf cutting and/or peat extraction. [Consent is not required to continue domestic turf cutting from existing turf banks.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone
@@ -4054,7 +4022,7 @@ established reseeded grassland. [Consent is not required for changes of less tha
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 No supplementary conservation advice available
@@ -4207,7 +4175,7 @@ Lough Swilly SAC (002287) • • Estuaries
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on
 
 (NPWS, 2022) (Office of the Attorney General, 2018)
 
@@ -4376,7 +4344,7 @@ County Tipperary (NPWS, 2022)
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Undertaking scientific research involving the collection and removal of biological material.
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 
@@ -4402,7 +4370,7 @@ grassland. [Consent is not required for changes of less than 20% in livestock de
 
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Using or permitting the use of land for car parking where it may damage the vegetation, soil or substrate.
 - Harvesting marine invertebrate species in intertidal areas.
@@ -4542,7 +4510,7 @@ Mount Hevey Bog SAC (002342) • • Active raised bogs
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 | Mount Jessop Bog SAC • (002202) | • • | Degraded raised bogs still capable of natural regeneration Bog woodland |  | No supplementary conservation advice available |  | • | Longford Mullingar | County to Longford | (NPWS, 2022) |
@@ -4556,7 +4524,7 @@ Mount Hevey Bog SAC (002342) • • Active raised bogs
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - All activities relating to turf cutting and/or peat extraction.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 50m from a river, stream, floodplain, wetland, lake, turlough or pond.]
 - Applying inorganic or organic fertiliser, including slurry and farmyard manure. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 20m from a river, stream or floodplain; or
@@ -4640,7 +4608,7 @@ Mullaghanish to Musheramore Mountains SPA (004162)
   - Lesser Horseshoe Bat
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Storage, burial, disposal or recovery of any materials. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 20m from a river, stream or floodplain; or greater than 50m from a wetland, lake, turlough or pond.]
@@ -4665,7 +4633,7 @@ required for these activities on established reseeded grassland or cultivated la
 
 Old Farm Buildings, Ballymacrogan SAC (002245)
 
-- • Lesser Horseshoe Bat Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- • Lesser Horseshoe Bat Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
   - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
   - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
   - Burning, topping, clearing scrub or rough vegetation or reseeding. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 20m from a river, stream or floodplain; or greater than 50m from a wetland, lake, turlough or pond.]
@@ -4674,7 +4642,7 @@ Old Farm Buildings, Ballymacrogan SAC (002245)
 
 2016)
 
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Alteration, renovation or removal of buildings, ruins or other structures.
 - Lighting up caves, buildings or other places used by bats for roosts.
@@ -4809,7 +4777,7 @@ Rahasane Turlough SAC (000322) • • Turloughs • Reclamation, including
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Rahasane Turlough SPA (004089)
@@ -4882,7 +4850,7 @@ Redwood Bog SAC (002353) • • Active raised bogs
 - sediment.
 - All activities relating to turf cutting and/or peat extraction.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 50m from a river, stream, floodplain, wetland, lake, turlough or pond.]
 - Applying inorganic or organic fertiliser, including slurry and farmyard manure. [Consent is not required for these activities on established reseeded grassland or
@@ -4912,7 +4880,7 @@ Redwood Bog SAC (002353) • • Active raised bogs
 | --- | --- | --- |
 |  | the development or operation |  |
 |  | of | commercial |
-|  | recreational/visitor facilities or | | | | | | | |
+|  | recreational/visitor facilities or | |
 |  | organised | recreational |
 |  | activities. |  |
 
@@ -4979,7 +4947,7 @@ annuals colonising mud and sand
 
 • Black-headed gull
 
-- Greenland whitefronted goose
+- Greenland white-fronted goose
 - crops on established reseeded grassland or cultivated land.]
 - Wetland and waterbirds
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
@@ -5115,7 +5083,7 @@ Limerick
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 
 River Shannon Callows SAC (000216)
@@ -5155,7 +5123,7 @@ changes in livestock type or grazing season, other than on established reseeded 
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 River Suck Callows SPA (004097)
@@ -5176,9 +5144,8 @@ County Roscommon
 
 • Athlone to Tulamore
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 |  | • Greenland fronted goose • Wetland waterbirds | crops on established reseeded white grassland or cultivated land.] • Construction or alteration of and tracks, paths, roads, bridges, culverts or access routes. • Burning, topping, clearing scrub or rough vegetation or reseeding. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 20m from a river, stream or floodplain; or greater than 50m from a wetland, lake, turlough or pond] • Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody. • Water abstraction, sinking of boreholes and wells. • Planting of trees or multi-annual bioenergy crops. • Any activity intended to disturb birds, including by mechanical, air, gas, wind powered or audible means. • Developing or consenting to the development or operation of commercial recreational/visitor facilities or activities. |  | General, 2012) |
+| --- | --- | --- | --- | --- |
 | Rockabill SPA (004014) • | • Purple Sandpiper • Roseate tern • Common tern • Arctic tern | • • Blasting, drilling, dredging or otherwise removing or disturbing rock, minerals, mud, sand, gravel or other sediment. • Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not | County Balbrigan to Dublin Swords | (NPWS, 2022) (Office of the Attorney General, 2012) |
 
 required for the planting of
@@ -5198,7 +5165,7 @@ County
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Undertaking scientific research involving the collection and removal of biological material.
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded
@@ -5223,7 +5190,7 @@ the Attorney General, 2019)
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Undertaking scientific research involving the collection and removal of biological material.
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
@@ -5251,7 +5218,7 @@ Estuaries Mudflats and sandflats not covered by seawater at low tide Salicornia 
 - that a lower percentage is applicable to a particular site.]
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Using or permitting the use of land for car parking where it may damage the vegetation, soil or substrate.
 - Harvesting marine invertebrate species in intertidal areas.
@@ -5341,7 +5308,7 @@ other sediment. • Cutting, uprooting or otherwise removing plants.
 • Maynooth to Leixlip
 
 - harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 50m from a river, stream, floodplain, wetland, lake, turlough or pond.]
@@ -5357,7 +5324,7 @@ other sediment. • Cutting, uprooting or otherwise removing plants.
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Sheheree (Ardagh) Bog SAC (000382)
@@ -5482,7 +5449,7 @@ Slieve Mish Mountains SAC (002185)
 
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - All activities relating to turf cutting and/or peat extraction. [Consent is not required to continue domestic turf cutting from existing turf banks.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
@@ -5505,7 +5472,7 @@ Office, 2021)
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 - • Hen harrier Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
@@ -5587,7 +5554,7 @@ South Dublin Bay SAC (000210) • • Mudflats and sandflats
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Undertaking scientific research involving the collection and removal of biological material.
 
 (NPWS, 2022) (Office of the Attorney General, 2019)
@@ -5658,7 +5625,7 @@ County Westmeath
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it
@@ -5682,7 +5649,7 @@ County Westmeath
 - Changing of agricultural use from hay meadow to any other use.
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Cork to Tralee County Cork (NPWS,
@@ -5816,7 +5783,7 @@ from a wetland, lake, turlough or pond.]
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 The Gearagh SPA (004109) • • Wigeon
@@ -5860,7 +5827,7 @@ The Long Derries, Edenderry SAC (000925)
 - Drainage works including digging, deepening, widening
 
 - or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 - infilling.
@@ -5876,7 +5843,7 @@ The Loughans SAC (000407) • • Turloughs • Reclamation, including
 
 other sediment.
 
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 
@@ -5894,7 +5861,7 @@ other sediment.
 
 - or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 - Reclamation, including infilling.
@@ -5988,7 +5955,7 @@ infilling.
 
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 50m from a river, stream,
@@ -6011,14 +5978,14 @@ Calcareous fens with Cladium mariscus and species of the Caricion davallianae Al
 - drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 - Reclamation, including infilling.
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 
 Tralee Bay and Magharees Peninsula, West to Cloghane SAC (002070)
 
@@ -6070,7 +6037,7 @@ Tralee Bay and Magharees Peninsula, West to Cloghane SAC (002070)
 
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Using or permitting the use of land for car parking where it may damage the vegetation, soil or substrate.
 - Harvesting marine invertebrate species in intertidal areas.
@@ -6218,7 +6185,7 @@ Tramore Dunes and Backstrand SAC (000671)
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone
 
@@ -6243,7 +6210,7 @@ established reseeded grassland. [Consent is not required for changes of less tha
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Sligo to Enniskillen County Sligo (NPWS,
@@ -6257,7 +6224,7 @@ Unshin River SAC (001898) • • Water courses of plain to montane levels with 
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or
+- Introduction, or re-introduction, of plants or
 
 • Sligo to Ballina • Longford to Sligo
 
@@ -6289,7 +6256,7 @@ from a river, stream or floodplain; or greater than 50m from a wetland, lake, tu
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Wexford Harbour and Slobs SPA (004076)
@@ -6350,7 +6317,7 @@ Wicklow
 - Black-headed gull
 - Lesser black-backed gull
 - Little tern
-- Greenland whitefronted goose
+- Greenland white-fronted goose
 
 • Waterford to
 
@@ -6362,33 +6329,24 @@ Wicklow
 | Wicklow Head SPA (004127) • | • | Kittiwake | No supplementary conservation advice available | • • | Enniscorthy Wicklow Wicklow to Bray | County to Wicklow | (NPWS, 2022) |
 | Wooddown Bog SAC (002205) • | • | Degraded raised bogs still capable of natural regeneration | No supplementary conservation advice available | • • • | Navan to Mullingar Mullingar Edenderry Mullingar Maynooth | County Westmeath to to | (NPWS, 2022) |
 
-**Table 7.** **Northern Ireland European sites relevant to the NCN Plan and proposed 4km wide corridors**
+**Table 7. Northern Ireland European sites relevant to the NCN Plan and proposed 4km wide corridors**
 
 | European site | Link to Conservation Objectives | Qualifying Interests | Vulnerabilities to Structure and Function of Site | NCN Corridor Name | County | Reference |
 | --- | --- | --- | --- | --- | --- | --- |
 | Upper Lough erne Ramsar Site (UK12024) | https://jncc.gov.uk/jncc assets/RIS/UK12024.pdf | • Ramsar criterion 1 The site is a particularly good representative example of a eutrophic lake and associated swamp, fen and wet grassland. • Ramsar criterion 2 The site supports an appreciable assemblage of rare, vulnerable, or endangered species or subspecies of plant and animal. • Ramsar criterion 3 The site is of special value for maintaining the genetic and ecological diversity of | No further conservation advice | • Enniskillen to Cavan • Armagh to Cavan | Northern Ireland | (JNCC, 2008) |
-
-| European site | Link to Conservation Objectives | Qualifying Interests | Vulnerabilities to Structure and Function of Site | NCN Corridor Name | County | Reference |
-| --- | --- | --- | --- | --- | --- | --- |
 |  |  | Northern Ireland because of the quality and peculiarities of its flora and fauna. • Ramsar criterion 6 The site regular supports internationally important numbers of wintering Whopper Swan (Cygnus cygnus). |  |  |  |  |
 | Carlingford Lough Ramsar Site (UK12004) | https://rsis.ramsar.org/RISa pp/files/RISrep/GB936RIS.p df | • Ramsar criterion 2 Supports an important assemblage of vulnerable and endangered Irish Red Data Book bird species. The site supports nationally important breeding populations of common tern Sterna hirundo. Roseate terns Sterna dougallii returned to the site after an absence of six years with 2 breeding pairs recorded in 1997. In the recent past the site has also supported nationally important numbers of Arctic tern Sterna paradisaea. | No further conservation advice | • Newry to Dundalk | Northern Ireland | (JNCC, 2005) |
 | Magheraveeley Marl Loughs Ramsar Site (UK12017) | https://jncc.gov.uk/jncc assets/RIS/UK12017.pdf | • Magheraveely Marl Loughs qualify under Criterion 1 because they represent a rare wetland type in Northern Ireland. • Magheraveely Marl Loughs qualify under Criterion 2 because they support vulnerable vegetation communities and species | No further conservation advice | • Armagh to Cavan • Enniskillen to Cavan • Dundalk to Monaghan | Northern Ireland | (JNCC, 2007) |
 | Upper Lough Erne SAC (UK0016614) | https://www.daera ni.gov.uk/sites/default/files/ publications/doe/land information-upper-lough erne-conservation objectives-2015.pdf | • Alluvial forests with Alnus glutinosa and Fraxinus excelsior (Alno-Padion, Alnion incanae, Salicion albae) • Lutra lutra • Natural eutrophic lakes with Magnopotamion or Hydrocharition - type vegetation • Old sessile oak woods with Ilex and Blechnum in the British Isles | No additional information | • Enniskillen to Cavan | Northern Ireland | (DAERA, 2022) |
-
-| European site | Link to Conservation Objectives | Qualifying Interests | Vulnerabilities to Structure and Function of Site | NCN Corridor Name | County | Reference |
-| --- | --- | --- | --- | --- | --- | --- |
 | Magheraveely Marl Loughs SAC (UK0016621) | https://www.daera ni.gov.uk/sites/default/files/ publications/doe/land information-magheraveely marl-loughs-conservation objectives-2015.pdf | • Calcareous fens with Cladium mariscus and species of the Caricion davallianae • Austropotamobius pallipes • Hard oligo-mesotrophic waters with benthic vegetation of Chara spp. • Alkaline fens | No additional information | • Armagh to Cavan • Enniskillen to Cavan • Dundalk to Monaghan | Northern Ireland | (DAERA, 2022) |
 | River Foyle and Tributaries SAC (UK0030320) | https://www.daera ni.gov.uk/sites/default/files/ publications/doe/Conservati on%20Objectives%20%282 017%29.%20%20River%20 Foyle%20%26%20Tributari es%20SAC.%20%20Versio npdf | • Lutra lutra • Salmo salar • Water courses of plain to montane levels with the Ranunculion fluitantis and • Callitricho-Batrachion vegetation | No additional information | • Derry to Strabane • Letterkenny to Strabane | Northern Ireland | (DAERA, 2022) |
 | Upper Lough Erne SPA (UK9020071) | https://www.daera ni.gov.uk/sites/default/files/ publications/doe/upper lough-erne-spa conservation-objectives 2015.pdf | • The site qualifies under Article 4.1 of EC Directive 79/409 on the Conservation of Wild Birds by regularly supporting internationally important numbers of wintering Whooper Swan Cygnus cygnus • Upper Lough Erne contributes to the maintenance of the geographic range of the Annex 1 Greenland White-fronted Goose Anser albifrons flavirostris population of Northern Ireland through supporting regionally important numbers. • Upper Lough Erne also supports an important assemblage of breeding birds which includes Common Tern Sterna hirundo and has in the past supported breeding Corncrake Crex crex • Nationally important wintering wildfowl species, many of which are migratory, include Great Crested Grebe Podiceps cristatus, Cormorant Phalacrocorax carbo, Mute Swan Cygnus olor, Tufted | No additional information | • Armagh to Cavan • Enniskillen to Cavan | Northern Ireland | (DAERA, 2022) |
-
-| European site | Link to Conservation Objectives | Qualifying Interests | Vulnerabilities to Structure and Function of Site | NCN Corridor Name | County | Reference |
-| --- | --- | --- | --- | --- | --- | --- |
 |  |  | Duck Aythya fuligula, Wigeon Anas penelope, Teal Anas crecca, Goldeneye Bucephala clangula, Coot Fulica atra, Mallard Anas platyrhynchos, Snipe Gallinago gallinago, Curlew Numenius arquata and Redshank Tringa totanus. |  |  |  |  |
 | Carlingford Lough SPA (UK9020161) | https://www.daera ni.gov.uk/sites/default/files/ publications/doe/carlingford -lough-SPA-conservation objectives-2015.pdf | • The site qualifies under Article 4.1 of EC Directive 79/409 on the Conservation of Wild Birds by supporting internationally important breeding populations of Sandwich Tern Stema sandvicensis • The site also qualifies under Article 4.2 of the Directive for supporting nationally important breeding populations of Common Tern Stema hirundo • The site forms part of an extended cross-border site which supports internationally important numbers of overwintering Light-bellied Brent Geese Branta bemicla hrota. • The extended site also supports nationally important numbers of the following wader species: Oystercatcher Haematopus ostralegus, Ringed Plover Charadrius hiaticula, Grey Plover Pluvialis squatarola, Dunlin Calidris alpina and Redshank Tringa totanus | No additional information | • Newry to Dundalk | Northern Ireland | (DAERA, 2022) |
 
-## **Appendix B** **National Cycle** **Network (NCN) Plan -** **Objectives for** **NCN Plan** **development**
+## Appendix B National Cycle Network (NCN) Plan - Objectives for NCN Plan development
 
-*Vision Statement:* *Develop a safe, connected, and inviting* *cycle* *network between urban areas* *and* *key*  *destinations to achieve accessible, sustainable,* *and high-quality routes that will help to reduce the carbon*  *impact of transport* *and promote* *a healthy and inclusive society.*
+*Vision Statement: Develop a safe, connected, and inviting cycle network between urban areas and key destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce the carbon impact of transport and promote a healthy and inclusive society.*
 
 The plan will focus on the inter-urban network with a priority on connectivity between urban areas of 5,000+ population, as well as to strategic destinations outside of urban areas (including transport hubs, centres of education, centres of employment, leisure destinations, and tourist destinations). It will aim to maximise the number of users and encourage modal shift. Where possible, the network will also optimise the potential for daily activities via active travel (e.g., school and work commutes) and integrate with existing and proposed cycling infrastructure. Both road safety and the safety and security of users will be considered when planning network routes.
 
@@ -6398,14 +6356,11 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 | --- | --- | --- |
 | Combat climate change & improve air quality (NPF, CAP, NIFTI, & RSES). | Reduce emissions from transportation by supporting a modal shift from private vehicles to cycling and walking. | 1. Increase the number of cycle trips by improving the provision of safe and attractive cycling infrastructure. 2. Enhance local environments and biodiversity where possible (e.g., pollinator plans, green corridors). |
 | Healthy living (NPF & SRTS). | Encourage active travel for daily activities and recreation. | 1. Connect to strategic destinations outside of urban areas as appropriate (including centres of education, centres of employment, and leisure destinations). 2. Support the development of cycling and walking culture in Ireland. |
-
-| National policies | Policy objective | NCN plan objective |
-| --- | --- | --- |
 | Regional accessibility and economic development (NPF & RSES). | Support connectivity and economic growth of regional urban areas of 5,000+ population as well as priority tourist destinations. | 1. Connect identified urban areas of 5,000+ population and those urban areas listed in the NTA's urban cycle network strategy. 2. Connect to strategic destinations outside of urban areas as appropriate (including transport hubs and tourist destinations), as appropriate. 3. Integrate with existing and proposed cycling infrastructure (including greenways, safe routes to schools, the EuroVelo network, Interreg projects), as appropriate. 4. Integrate with existing and proposed cycling infrastructure in Northern Ireland, as appropriate. |
 | Safety & accessibility (RSS & NPF & SRTS). | Propose safe and accessible infrastructure that encourages modal shift and limits interactions with other vehicles. | 1. Encourage use of off-road infrastructure, where appropriate. 2. Where efficient and effective, encourage routes that use 'quiet', low traffic volume roads. 3. Promote the design of cycling infrastructure that is fully accessible to all users, regardless of age or ability. 4. Promote the design of cycling infrastructure that meets safety requirements. 5. Promote the design of cycling infrastructure that provides a safe and secure environment for all users. |
 | Prudent use of public funds (PSC). | Ensure appropriate balance between value for money and quality of outcome, in terms of potential impact on mode shift. | 1. Propose corridors to maximise the number of users. 2. Incorporate existing greenways, disused railways, canals, bypassed national roads, regional and local roads, long distance trails, as appropriate. 3. Maximise the use of publicly owned land, where possible. 4. Provide a framework to support the targeted investment in associated active travel projects. 5. Take lessons from best practice internationally in development of national cycle networks, particularly the UK and EU high-cycling countries. 6. Future-proof cycle route capacity, taking account of population growth and additional demand from modal shift. |
 
-## **Appendix C** **Detailed Appropriate Assessment of each NCN** **Corridor**
+## Appendix C Detailed Appropriate Assessment of each NCN Corridor
 
 |  | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
 | --- | --- | --- | --- | --- |
@@ -6766,7 +6721,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | the River Finn |  |
 |  |  |  | SAC for c. |  |
 |  |  |  | 100m. |  |
-|  |  |  |  |  |
 |  |  |  | The River Finn |  |
 |  |  |  | SAC is |  |
 |  |  |  | designated for |  |
@@ -6781,12 +6735,9 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | populations of |  |
 |  |  |  | salmon and |  |
 |  |  |  | otter. |  |
-
 |  | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and | Name | partially within the 4km NCN | of potential |  |
 |  |  | Proposed Corridor | impacts |  |
-|  |  |  |  |  |
 |  |  |  | Unless it stops |  |
 |  |  |  | at Lifford, there |  |
 |  |  |  | is no way the |  |
@@ -6851,11 +6802,8 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | creating new | the water column and in river vegetation will not arise. Research suggests this would |
 |  |  | infrastructure in | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | the most | d. A noise impact assessment of bridge construction regarding SPA birds, salmon, |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  | |
+|  | Proposed Corridor | impacts |  |
 |  |  | constrained | lamprey and otter will be required, and potentially mitigation (such as seasonal |
 |  |  | sections, or | restrictions on working, alternative construction methods or noise control techniques) |
 |  |  | using standard | to ensure no significant effect on the population of either species. |
@@ -6886,9 +6834,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | is potential for |  |
 |  |  | any new cycle |  |
 |  |  | route |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | construction to |  |
@@ -6921,9 +6866,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | shifting dunes |  |
 |  |  | along the |  |
 |  |  | shoreline with |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | Ammophila |  |
@@ -7160,11 +7102,7 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | populations of |  |
 |  |  |  | salmon and |  |
 |  |  |  | otter. |  |
-|  |  |  |  |  |
 |  |  |  | In all three |  |
-
-| Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and Name | | partially within the 4km NCN | of potential |  |
 |  | | Proposed Corridor | impacts |  |
 |  |  |  | cases it would |  |
@@ -7301,9 +7239,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | sections, or | e. Water quality protection measures will be required as well as a hydrological study to |
 |  |  | using standard | confirm any new construction would not affect special interest features that are |
 |  |  | mitigation | hydrologically sensitive (e.g. alluvial woodland). |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | methods). Parts | f. Lighting should be avoided in areas that are currently unlit unless it can be |
@@ -7387,7 +7322,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | populations of |  |
 |  |  |  | salmon and |  |
 |  |  |  | otter. |  |
-|  |  |  |  |  |
 |  |  |  | It would not be |  |
 |  |  |  | possible to |  |
 |  |  |  | make the |  |
@@ -7439,9 +7373,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Collooney the | far back from the bank top to ensure passage of otter along the banks is not prevented; |
 |  |  | entire 4km | c. The soffit of the bridge should be sufficiently high that significant shading impacts on |
 |  |  | corridor | the water column and in river vegetation will not arise. Research suggests this would |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | traverses the | require a soffit height: deck width ratio of 0.7 or above. |
@@ -7481,7 +7412,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Proposed Corridor | impacts |  |
 |  |  |  | salmon and |  |
 |  |  |  | otter. |  |
-|  |  |  |  |  |
 |  |  |  | It would not be |  |
 |  |  |  | possible to |  |
 |  |  |  | make the |  |
@@ -7544,9 +7474,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | of the 4km | confirm any new construction would not affect special interest features that are |
 |  |  | corridor lie | hydrologically sensitive (e.g. alluvial woodland). |
 |  |  | within 2km of | f. Lighting should be avoided in areas that are currently unlit unless it can be |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | Lough Conn and | demonstrated that there would be no adverse effect on site integrity. |
@@ -7579,9 +7506,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Lough Cullin |  |
 |  |  | SPA. The SAC is |  |
 |  |  | designated for |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | its lowland hay |  |
@@ -7754,9 +7678,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | the most | the water column and in river vegetation will not arise. Research suggests this would |
 |  |  | constrained | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | sections, or | d. A noise impact assessment of bridge construction regarding salmon, lamprey and |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | using standard | otter will be required, and potentially mitigation (such as seasonal restrictions on |
@@ -7939,9 +7860,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | rather than |  |
 |  |  | creating new |  |
 |  |  | infrastructure in |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | the most |  |
@@ -8150,9 +8068,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | infrastructure in |  |
 |  |  | the most |  |
 |  |  | constrained |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | sections, or |  |
@@ -8255,9 +8170,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | for its wet | demonstrated that there would be no adverse effect on site integrity. |
 |  |  | heaths with |  |
 |  |  | Erica tetralix, | If detailed design work indicates that any improvements to the existing road through |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | blanket bogs | the Slieve Bloom Mountains SAC/SPA or a new crossing of the River Nore would not be |
@@ -8338,7 +8250,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | Killarney Fern |  |
 |  |  |  | and Nore Pearl |  |
 |  |  |  | Mussel. |  |
-|  |  |  |  |  |
 |  |  |  | There is no way |  |
 |  |  |  | to make the |  |
 |  |  |  | connection to |  |
@@ -8393,9 +8304,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | boundary. At | alternative construction methods or noise control techniques) to ensure no significant |
 |  |  | Templedew the | effect on the population of either species. |
 |  |  | entire 4km | e. Water quality protection measures will be required as well as a hydrological study to |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | corridor crosses | confirm any new construction would not affect special interest features that are |
@@ -8441,7 +8349,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | wetland and |  |
 |  |  |  | waterbird |  |
 |  |  |  | assemblage. |  |
-|  |  |  |  |  |
 |  |  |  | There is no way |  |
 |  |  |  | to make the connection to |  |
 |  |  |  | Athlone |  |
@@ -8633,9 +8540,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | designated for |  |
 |  |  |  | mobile species |  |
 |  |  |  | that may make |  |
-
-| Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and Name | | partially within the 4km NCN | of potential |  |
 |  |  | Proposed Corridor | impacts |  |
 |  |  |  | use of habitat |  |
@@ -8773,9 +8677,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Shanbally the | b. Any abutments must be located outside the river channel and must be set sufficiently |
 |  |  | entire 4km | far back from the bank top to ensure passage of otter along the banks is not prevented; |
 |  |  | corridor | c. The soffit of the bridge should be sufficiently high that significant shading impacts on |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | traverses the | the water column and in river vegetation will not arise. Research suggests this would |
@@ -9264,9 +9165,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | infrastructure |  |
 |  |  | rather than |  |
 |  |  | creating new |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | infrastructure in |  |
@@ -9578,7 +9476,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | shad, salmon, |  |
 |  |  | otter and |  |
 |  |  | Killarney fern. |  |
-|  |  |  |  |
 |  |  | Dungarvan |  |
 |  |  | Harbour SPA is |  |
 |  |  | designated for |  |
@@ -9672,7 +9569,7 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 | Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
 | --- | --- | --- | --- | --- |
 | and Name | | partially within the 4km NCN | of potential |  |
-|  |  | Proposed Corridor | impacts |  | |
+|  |  | Proposed Corridor | impacts |  |
 |  |  |  |  | significant effect on the population of any species. |
 |  |  |  |  | e. Water quality protection measures will be required as well as a hydrological study to |
 |  |  |  |  | confirm any new construction would not affect special interest features that are |
@@ -9702,9 +9599,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | could arise if | habitats and loss of habitat is greater than trivial; this is relevant because very little land |
 |  |  |  | the final route | is required for a cycle route. In such a situation wintering bird surveys to determine use |
 |  |  |  | ran within | of the habitats by SPA birds may be required and, if necessary, appropriate mitigation |
-
-| Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and Name | | partially within the 4km NCN | of potential |  |
 |  |  | Proposed Corridor | impacts |  |
 |  |  |  | 200m of a | provided to ensure no adverse effect on the integrity of the European site before the |
@@ -9737,9 +9631,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | River Shannon |  |
 |  |  |  | SAC and Lower |  |
 |  |  |  | River Suir SAC. |  |
-
-| Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and Name | | partially within the 4km NCN | of potential |  |
 |  | | Proposed Corridor | impacts |  |
 |  |  |  | However, any |  |
@@ -9861,7 +9752,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | lamprey, twaite |  |
 |  |  | shad, salmon |  |
 |  |  | and otter. |  |
-|  |  |  |  |
 |  |  | It would be |  |
 |  |  | possible to |  |
 |  |  | route the |  |
@@ -10023,9 +9913,7 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 | Corridor Number and Name | European Sites wholly or partially within the 4km NCN Proposed Corridor | Consideration of potential impacts | Mitigation approach for Corridor | |
 | --- | --- | --- | --- | --- |
 |  |  | could arise if the final route ran within 200m of a European site, these impacts are avoidable through either routing decisions or decisions regarding how the relevant sections of cycle route will be created (e.g. utilising existing infrastructure rather than creating new infrastructure in the most constrained sections, or using standard mitigation methods). Part of the 4km corridor lies within 2km of | habitats and loss of habitat is greater than trivial; this is relevant because very little land is required for a cycle route. In such a situation wintering bird surveys to determine use of the habitats by SPA birds may be required and, if necessary, appropriate mitigation provided to ensure no adverse effect on the integrity of the European site before the works are consented. |
-
 |  | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and Name | | partially within the 4km NCN | of potential |  |
 |  |  | Proposed Corridor | impacts |  |
 |  |  |  | River Nore SPA |  |
@@ -10128,9 +10016,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | of the 4km |  |
 |  |  |  | corridor lies |  |
 |  |  |  | within 2km of |  |
-
-| Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and Name | | partially within the 4km NCN | of potential |  |
 |  |  | Proposed Corridor | impacts |  |
 |  |  |  | Tramore Back |  |
@@ -10268,9 +10153,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | cycle route will |  |
 |  |  | be created (e.g. |  |
 |  |  | utilising existing |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | infrastructure |  |
@@ -10625,7 +10507,7 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
 | --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  | |
+|  | Proposed Corridor | impacts |  |
 |  |  | Therefore, | construction within 200m is needed to create the cycle route a noise and air quality |
 |  |  | while noise and | assessment (and potentially noise and air quality mitigation) will be required to ensure |
 |  |  | visual | there is no construction-related disturbance that could significantly affect SPA birds or |
@@ -11151,9 +11033,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | cycle route will |  |
 |  |  | be created (e.g. |  |
 |  |  | utilising existing |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | infrastructure |  |
@@ -11326,9 +11205,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | Since this site is |  |
 |  |  |  | designated for |  |
 |  |  |  | mobile species |  |
-
-| Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and Name | | partially within the 4km NCN | of potential |  |
 | Proposed Corridor | impacts |  |
 |  |  |  | that may make |  |
@@ -11709,9 +11585,7 @@ Graphic from page 1055
 | --- | --- | --- | --- | --- |
 |  | Proposed Corridor | impacts (if construction was required) could arise if the final route ran within 200m of a European site, these impacts are avoidable through either routing decisions or decisions regarding how the relevant sections of cycle route will be created (e.g. utilising existing infrastructure | wintering bird surveys to determine use of the habitats by SPA birds may be required and, if necessary, appropriate mitigation provided to ensure no adverse effect on the integrity of the European site before the works are consented. |
 |  |  | rather than creating new infrastructure in the most constrained sections, or using standard mitigation methods). |  |
-
 |  | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and | Name | partially within the 4km NCN | of potential |  |
 |  |  | Proposed Corridor | impacts |  |
 | 7 | Grand Canal | N/A | The 4km | There are no European sites within the corridor. However, South Dublin Bay SAC and |
@@ -11849,9 +11723,7 @@ Graphic from page 1055
 |  |  |  | can be avoided | project level of any detailed design requirements (such as prevention of access) that |
 |  |  |  | if necessary. | will ensure no net increase in recreational pressure within the European site. If any new |
 |  |  |  | Therefore, | construction within 200m is needed to create the cycle route a noise and air quality |
-
 |  | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and | Name | partially within the 4km NCN | of potential |  |
 |  |  | Proposed Corridor | impacts |  |
 |  |  |  | while noise and | assessment (and potentially noise and air quality mitigation) will be required to ensure |
@@ -12094,9 +11966,6 @@ Graphic from page 1055
 |  |  | rather than |  |
 |  |  | creating new |  |
 |  |  | infrastructure in |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
 |  | Proposed Corridor | impacts |  |
 |  |  | the most |  |
@@ -12414,9 +12283,7 @@ Graphic from page 1055
 |  |  |  | construction in |  |
 |  |  |  | this location to |  |
 |  |  |  | affect |  |
-
 |  | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and | Name | partially within the 4km NCN Proposed Corridor | of potential impacts |  |
 |  |  |  | functionally linked land for SPA birds outside the SPA boundary. |  |
 | 8 1 | Armagh to Cavan | Lough Oughter And Associated Loughs SAC, Kilroosky Lough Cluster SAC, Lough Oughter SPA | The 4km corridor is sufficiently wide that direct impacts on any European sites can be avoided if necessary. Therefore, while noise and visual disturbance impacts, and air quality impacts (if construction was required) could arise if the final route ran within 200m of a European site, these impacts are avoidable through either routing | The final route alignment should avoid any new construction within 200m of any European sites as a first preference. Where European sites are to be traversed existing roads and bridges should be used to carry the cycle route where feasible and there should be no new lighting introduced in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. Where the cycle route will traverse a European site there will also be a need for consideration at the project level of any detailed design requirements (such as prevention of access) that will assess the potential impact of any possible net increase in recreational access to, or pressure within, the European site and determine if it is considered acceptable. If any new construction within 200m is needed to create the cycle route a noise and air quality assessment (and potentially noise and air quality mitigation) will be required to ensure there is no construction-related disturbance that could significantly affect SPA birds or significant air pollution impacts on sensitive habitats. Parts of the 4km corridor lie within 2km of an SPA. There will therefore need to be consideration of any potential for loss of functionally-linked habitat for SPA birds once the actual cycle route is determined. This will only be required if new construction is required within natural habitats and loss of habitat is greater than trivial; this is relevant because very little land is required for a cycle route. In such a situation wintering bird surveys to determine use of the habitats by SPA birds may be required and, if necessary, appropriate mitigation provided to ensure no adverse effect on the integrity of the European site before the works are consented. |
@@ -12753,7 +12620,7 @@ Graphic from page 1055
 |  |  |  | outside the SPA |  |
 |  |  |  | boundary. |  |
 
-## **Appendix D** **European Sites and NCN Corridors**
+## Appendix D European Sites and NCN Corridors
 
 ![](assets/p1101-f01.webp)
 ![](assets/p1102-f01.webp)

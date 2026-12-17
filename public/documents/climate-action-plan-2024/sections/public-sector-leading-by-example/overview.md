@@ -1,6 +1,6 @@
 # Public Sector Leading by Example
 
-*Image: Minister for Education Norma Foley and Minister of State at the Department of the*  *Environment, Climate and Communications, Ossian Smyth, with students from St Paul's CBS*  *Secondary School, North Brunswick Street, Dublin at the launch of the Schools Photovoltaic*  *Programme - November 2023*
+*Image: Minister for Education Norma Foley and Minister of State at the Department of the Environment, Climate and Communications, Ossian Smyth, with students from St Paul's CBS Secondary School, North Brunswick Street, Dublin at the launch of the Schools Photovoltaic Programme - November 2023*
 
 ## Key Messages
 

@@ -2,7 +2,7 @@
 
 Persons involved in recreational towed activities such as waterskiing, wakeboarding and the towing of inflatable doughnuts, etc., should be aware of the following:
 
-## **5.10.1 Powerboat Race Training**
+## 5.10.1 Powerboat Race Training
 
 - A suitable PFD/lifejacket must be worn.
 - There should always be an observer in addition to the boat driver aboard the towing craft.

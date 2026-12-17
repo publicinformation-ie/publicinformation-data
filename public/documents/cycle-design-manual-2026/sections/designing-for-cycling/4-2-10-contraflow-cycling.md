@@ -6,7 +6,7 @@ Contraflow cycle facilities should be legible to all road users. There may be co
 
 One-way streets can present a significant barrier to cyclists by reducing permeability and making journeys longer. Cyclists may risk cycling against oncoming traffic or use footpaths to avoid detouring around a one-way street. Therefore, one-way streets can encourage risky behaviour, negatively impact the quality of service, and may discourage cycling.
 
-The introduction of contraflow cycle facilities within an urban oneway system can significantly improve the directness of a route and make the journey safer and more attractive for cyclists. Contraflow cycling can create a dense network by ensuring as many streets are usable for two-way cycling as possible.
+The introduction of contraflow cycle facilities within an urban one-way system can significantly improve the directness of a route and make the journey safer and more attractive for cyclists. Contraflow cycling can create a dense network by ensuring as many streets are usable for two-way cycling as possible.
 
 ![Figure 4.44: Contraflow protected cycle lane using bolt-down rubber kerbs and flexible bollards, Blackrock, Dublin.](assets/p075-f01.webp)
 
@@ -24,9 +24,9 @@ Table 4.15: Appropriate contraflow cycling facilities.
 
 The key issues to be considered when designing Contraflow Cycle Tracks include:
 
-### 4.2.10.1 Contraflow Cycle Tracks (TL108)
+## 4.2.10.1 Contraflow Cycle Tracks (TL108)
 
-Fully kerbed contraflow (or two-way) cycle tracks offer cyclists a high level of comfort and protection from oncoming traffic on oneway streets. The design of the physical protection should be based on the intended traffic conditions. Similar segregation options to those provided for Standard Cycle Tracks and Protected Cycle Lanes can be used. An example layout is shown in Figure 4.45.
+Fully kerbed contraflow (or two-way) cycle tracks offer cyclists a high level of comfort and protection from oncoming traffic on one-way streets. The design of the physical protection should be based on the intended traffic conditions. Similar segregation options to those provided for Standard Cycle Tracks and Protected Cycle Lanes can be used. An example layout is shown in Figure 4.45.
 
 - **»** The facility should be legible to all road users. The contraflow arrangements should be clearly identified and self-evident. Consideration should be given to the entry and exit treatments at the start and end of the contraflow cycle facility;
 - **»** At side roads and accesses, the contraflow cycle track should have priority over traffic turning in and out. The design of the facility across a side road junction should include warning signs and road markings to increase driver awareness of cyclists travelling in a contraflow direction;
@@ -37,7 +37,7 @@ Fully kerbed contraflow (or two-way) cycle tracks offer cyclists a high level of
 
 The type of segregation used needs to take account of pedestrian crossing demands. Appropriately located gaps in the segregation and accessible crossings should be incorporated into the design. Where low-height segregation is used, designers should consider increasing legibility by having a strong colour contrast at interfaces between the carriageway, segregation, and footpath.
 
-### 4.2.10.2 Contraflow Cycle Lanes (TL109)
+## 4.2.10.2 Contraflow Cycle Lanes (TL109)
 
 ## 4.2.10.3 Contraflow Cycling on Shared Streets (TL110)
 
@@ -70,7 +70,7 @@ Where traffic conditions allow, the gate can be provided by light segregation, s
 
 ![Figure 4.48: Contraflow entry treatment on a shared street, Leinster Street North, Dublin.](assets/p078-f02.webp)
 
-### 4.2.10.4 Contraflow Entry and Exit Treatments
+## 4.2.10.4 Contraflow Entry and Exit Treatments
 
 A traffic island, refuge or other kerbed feature should be used at the start and end of the contraflow cycle facility to provide an entry/ exit cycle gate. The cycle gate assists drivers and cyclists to observe the rules of the road (i.e. cyclists keep to the left and oncoming traffic passes to their right) and gives protection to cyclists against encroachment by turning vehicles. Cycle gates should always be
 
@@ -78,7 +78,7 @@ Where a contraflow cycle facility enters a signal-controlled junction, cyclists 
 
 ![Figure 4.49 Contraflow exit treatment at signal-controlled junction, Bull Alley Street, Dublin.](assets/p079-f01.webp)
 
-### 4.2.10.5 Contraflow Bus Lanes
+## 4.2.10.5 Contraflow Bus Lanes
 
 Shared bus and cycle lanes can be used in the contraflow direction. The desirable width is 4.5 m wide or greater to allow buses to comfortably overtake cyclists. A cycle lane may be marked within this space.
 

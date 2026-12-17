@@ -8,7 +8,7 @@ CCTV monitoring can help to deter thieves and recordings may help with recovery 
 
 Many journeys are short, particularly in urban areas, and can be made by walking or cycling alone. For longer journeys, combining cycling with public transport provides important links to more distant destinations.
 
-### **Shelters and Compounds**
+### Shelters and Compounds
 
 The cycle parking equipment can be placed within a locked shelter or compound (Figure 6.12) that adds an extra layer of security. This is commonly used within railway stations, school, residential and workplace situations where users must register for a key or access
 

@@ -1,6 +1,6 @@
 # Recommended minimum safety equipment – Inland Waters
 
-## **3.3 Safety Equipment Checklist**
+## 3.3 Safety Equipment Checklist
 
 Boat owners should be aware of the category that applies to their vessel, based on its intended usage and area of operation, and ensure it is equipped with the required safety equipment. The following paragraphs provide a description of two vessel categories. Table F recommends the type and quantity of equipment that each category of craft should carry in the respective operating areas.
 
@@ -37,11 +37,11 @@ It is recommended that auxillary motors for sailing boats should be suitably siz
 |  | 3.5 Smoke Alarm. | ✓ |  |
 |  | 3.6 Carbon Monoxide Alarm. | ✓\* |  |
 
-**\* Do not deploy the bucket overboard while the boat is moving.**
+**<sup>\* </sup>Do not deploy the bucket overboard while the boat is moving.**
 
-**\*\* Where gas is installed.**
+**<sup>\*\* </sup>Where gas is installed.**
 
-✓**\* In craft with enclosed accommodation.**
+<sup>✓</sup>**\* In craft with enclosed accommodation.**
 
 | 4. | Navigation Equipment | E | F |
 | --- | --- | --- | --- |

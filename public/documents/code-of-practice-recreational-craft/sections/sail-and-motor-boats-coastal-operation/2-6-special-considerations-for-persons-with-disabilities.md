@@ -1,8 +1,8 @@
 # Special considerations for persons with disabilities and Competitive use – Yachts
 
-## **2.6 Special considerations for** **persons with disabilities**
+## 2.6 Special considerations for persons with disabilities
 
-## **2.7 Competitive use – Yachts**
+## 2.7 Competitive use – Yachts
 
 The Irish Sailing Association, now known as Irish Sailing, is the national authority for sailboat racing in Ireland. All vessel owners/skippers participating competitively must be members of Irish Sailing and all such racing must comply with World
 

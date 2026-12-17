@@ -4,9 +4,9 @@ Waste Management Policy for the Region is contained in the Eastern and Midlands 
 
 Waste is defined as anything that is discarded. A circular economy is one where materials are retained in use at their highest value for as long as possible and are then re-used or recycled, leaving a minimum of residual waste. This Strategy supports the move to a more circular economy as this will save resources, increase resource efficiency, and help to reduce carbon emissions. The successful implementation of circular economy principles will help to reduce the volume of waste that the Region produces and has to manage and will assist in delivering the resource efficiency ambition of the Europe 2020 Strategy.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Waste Management**
+## Waste Management
 
 RPO 10.25: Development plans shall identify how waste will be reduced, in line with the principles of the circular economy, facilitating the use of materials at their highest value for as long as possible and how remaining quantums of waste will be managed and shall promote the inclusion in developments of adequate and easily accessible storage space that supports the separate collection of dry recyclables and food and shall take account of the requirements of the Eastern and Midlands Region Waste Management Plan.
 

@@ -2,15 +2,15 @@
 
 The form and extent of the Monitoring and Evaluation Plan will be dependent on the type and scale of the intervention. To ensure that it meets the intended project outcomes and objectives, the Designer should develop the Monitoring and Evaluation Plan in close consultation with the Sponsoring Agency and:
 
-• Set S.M.A.R.T.6 outcome targets (e.g. x% increase in active travel mode share at local trip attractors, y% annual improvement in user satisfaction, z% of utility trips along an active travel route)
+• Set S.M.A.R.T.<sup>6</sup> outcome targets (e.g. x% increase in active travel mode share at local trip attractors, y% annual improvement in user satisfaction, z% of utility trips along an active travel route)
 
-6 S.M.A.R.T = Specific, Measurable, Achievable, Relevant and Time-bound
+<sup>6</sup> S.M.A.R.T = Specific, Measurable, Achievable, Relevant and Time-bound
 
 - Identify appropriate Key Performance Indicators (KPIs) for the evaluation the selection of the KPIs should be informed by the information outlined in Section 8.2, the TII Project Appraisal Guidelines, the Public Spending Code, as well as the Common Appraisal Framework for Transport Projects and Programme
 - Establish a baseline for future benchmarking through the collection of existing, preintervention data
 - Measure and evaluate changes to the indicators on an annual or regular basis to capture any incremental changes that may occur over time
 
-## **8.2** **Data Requirements**
+## 8.2 Data Requirements
 
 Two main types of data are commonly used in the monitoring and evaluation of active travel projects – Quantitative and Qualitative data.
 
@@ -22,12 +22,12 @@ The selection of the appropriate datasets to be used for monitoring and evaluati
 
 **Table 8.1** provides a summary of some of the potential datasets to be used in the monitoring and evaluation of rural offline cycleway projects.
 
-**Table 8.1** **Potential Datasets** **for Monitoring and Evaluation**
+**Table 8.1 Potential Datasets for Monitoring and Evaluation**
 
 | Type | Dataset | Reason for Collection | Collection Methods |
 | --- | --- | --- | --- |
 |  | Volumes of people walking, wheeling and cycling | Understand, quantify and compare the usage of cycling facilities. Analyse the usage trends over different time periods (e.g. time of day, day of week, season, year over year). | Manual counting, automatic counters, video recording, crowd sourced datasets. |
-| Quantitative |  | Assess and evaluate the impact of an improvement/ intervention. |  | |
+| Quantitative |  | Assess and evaluate the impact of an improvement/ intervention. |  |
 |  | Cycle parking provisions and utilisation rates | Identify popular destinations (trip end data points) and prioritise locations for additional amenities. | Manual counting, video recording, usage data from cycle parking providers/operators. |
 | Qualitative | User profile | Understand the different types of users and their trip purpose. | On-site observations, surveys, demographics data from crowd sourced datasets (if available). |
 |  | User perceptions | Identify locations and areas for future improvements. | Surveys |
@@ -38,11 +38,11 @@ The selection of the appropriate datasets to be used for monitoring and evaluati
 
 The choice of datasets should take cognisance of the specific project needs, objectives and targeted outcomes, as well as the resources available.
 
-## **8.3** **Data Collection Methods**
+## 8.3 Data Collection Methods
 
 Before deciding on a data collection method, the Designer shall first review the list of existing national and local datasets to identify if any may be used for the project (e.g. Census of Anonymised Records (POWSCAR)). The method of data collection should be selected based on the remaining data requirements outlined in the project Monitoring and Evaluation Plan. **Table 8.2** provides a list of some common data collection methods.
 
-**Table 8.2** **Common Data Collection Methods** **for Monitoring and Evaluation**
+**Table 8.2 Common Data Collection Methods for Monitoring and Evaluation**
 
 | Type | Method | Advantage | Disadvantage |
 | --- | --- | --- | --- |
@@ -67,6 +67,6 @@ Before deciding on a data collection method, the Designer shall first review the
 |  | Interviews/ focus groups | Questions are tailored to the needs and objectives of the project. Opportunity for more detailed information/ more in-depth conversations. | Potentially challenging to collect a representative sample size.\* |
 |  | Central Statistics Office (CSO) data | Expansive dataset, including information on socio demographic indicators. | Questions may not be tailored to the needs of the project. |
 
-\*The appropriate sample size shall be identified in accordance with the project context, needs, and objectives.
+<sup>\*</sup>The appropriate sample size shall be identified in accordance with the project context, needs, and objectives.
 
 In addition to the methods listed above, there are also a number of emerging data sources, such as bike-share location data, that might be considered on a case-by-case basis for project monitoring and evaluation by the Designer.

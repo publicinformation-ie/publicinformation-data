@@ -4,7 +4,7 @@ High impact cross-cutting actions support the delivery of sectoral climate actio
 
 Examples of high impact cross-cutting actions completed and delayed in Q4 2023 are detailed in Tables 6 and 7. Information on all cross-cutting actions due for reporting are contained in Appendix 1.
 
-**Table 6** **Examples of high impact cross-cutting** **actions and sub-actions completed in Q4** **2023**
+**Table 6 Examples of high impact cross-cutting actions and sub-actions completed in Q4 2023**
 
 | Cross Cutting Policy Area | Action / sub-action completed in Q4 2023 |
 | --- | --- |
@@ -15,11 +15,10 @@ Examples of high impact cross-cutting actions completed and delayed in Q4 2023 a
 | Adaptation | AD/23/20: Complete first draft of new National Adaptation Framework |
 | Circular Economy | CE/23/8/B: Introduce a new Waste Recovery levy |
 
-**Table 7** **Examples of high impact cross-cutting actions and sub-actions delayed** **in Q4** **2023**
+**Table 7 Examples of high impact cross-cutting actions and sub-actions delayed in Q4 2023**
 
-|  |  |
-| --- | --- |
 | Cross Cutting Policy Area | Action / sub-action delayed in Q4 2023 |
+| --- | --- |
 | Governance | CN/23/1: Finalise Ireland's Long-term Climate Strategy |
 | Carbon Pricing | GV/23/4: Develop proposals on how individual sectors could bear European Union (EU) compliance costs |
 |  | CP/23/4/A: Update shadow price of carbon (delayed from Q1) |

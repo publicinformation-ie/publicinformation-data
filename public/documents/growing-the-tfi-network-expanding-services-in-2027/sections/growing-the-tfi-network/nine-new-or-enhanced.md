@@ -7,9 +7,9 @@
 
 ### Rail Enhancement
 
-### **New Route 598**
+### New Route 598
 
-### **New Route 597**
+### New Route 597
 
 **Dublin — Cork/ Limerick**New evening rail service
 
@@ -17,11 +17,11 @@ Abbeyfeale - Newcastle West
 
 **Broadford** — Limerick
 
-## **Enhanced** **Route 323**
+## Enhanced Route 323
 
-## **Enhanced** **Route 320**
+## Enhanced Route 320
 
-### **New Route 326**
+### New Route 326
 
 Galbally — Thurles
 
@@ -29,11 +29,11 @@ Charleville — Limerick Increased frequency
 
 Nenagh — Limerick Increased frequency
 
-## **Enhanced** **Route 391**
+## Enhanced Route 391
 
-## **Enhanced** **Route 595**
+## Enhanced Route 595
 
-## **Enhanced** **Route 596**
+## Enhanced Route 596
 
 Thurles — Limerick Increased frequency
 
@@ -45,7 +45,7 @@ Ballyhahill — Croom Increased frequency
 
 ### New TFI Bus Éireann Route
 
-### **New TFI Local Link Route**
+### New TFI Local Link Route
 
 Route 310: Sarsfield - IDA National Technology
 
@@ -59,15 +59,15 @@ Route 316: Sixmilebridge - Shannon (2024)
 
 Route 317: Limerick - Ennis (2024)
 
-### **Enhanced TFI Local Link Route**
+### Enhanced TFI Local Link Route
 
 **Route 521:** Newcastle West - Charleville (2023)
 
-### **Enhanced TFI Bus Éireann Route**
+### Enhanced TFI Bus Éireann Route
 
 Route 304a: Mungret Park - UL (2025)
 
-### **Enhanced Rail Services**
+### Enhanced Rail Services
 
 Route 343: Limerick - Shannon Airport (2024)
 

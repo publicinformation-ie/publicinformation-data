@@ -8,7 +8,7 @@ The Programme for Government commits €1.5 billion funding from carbon tax rece
 
 ## The Right Skills
 
-The National Economic and Social Council's report on *Just Transition in Agriculture*  *and Land Use* (2023) notes that the transition journey must be underpinned by a commitment to continuous learning. The agri-food and forestry workforce will need new skills, requiring identification of the existing and emerging competences and skills. Emerging areas such as bioeconomy (including supply chains), biodiversity, nature-based solutions and renewables would be particularly relevant, in agri-food as well as other related sectors.
+The National Economic and Social Council's report on *Just Transition in Agriculture and Land Use* (2023) notes that the transition journey must be underpinned by a commitment to continuous learning. The agri-food and forestry workforce will need new skills, requiring identification of the existing and emerging competences and skills. Emerging areas such as bioeconomy (including supply chains), biodiversity, nature-based solutions and renewables would be particularly relevant, in agri-food as well as other related sectors.
 
 ## Equitable Impact
 

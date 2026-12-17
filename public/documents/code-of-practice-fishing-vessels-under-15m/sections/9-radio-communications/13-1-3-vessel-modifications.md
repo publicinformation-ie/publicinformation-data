@@ -8,25 +8,25 @@
 - .6 Never remove any ballast in an attempt to improve the rolling behaviour of a stiff vessel (that is a boat with high initial stability, and therefore a short roll period), without the express professional advice of a fully qualified naval architect.
 - .7 Investigate the possibilities for increasing reserve buoyancy; both to limit the chance of capsize for decked vessels, and to increase the survivability of open boats in the event of swamping.
 
-### *13.1.4* *Actions at Sea*
+## *13.1.4 Actions at Sea*
 
-#### *13.1.4.1* *Watertight Integrity*
+### *13.1.4.1 Watertight Integrity*
 
 .1 Whenever practicable, especially during bad weather or when undertaking fishing operations, care should be taken to maintain watertight integrity. For instance, it is prudent to close and secure hatch covers, companionways etc., and to keep wheelhouse doors and windows closed whenever possible. Any hatch required to be opened at sea should be opened for as short a time as practicable. However, vessel operators should take care not to close ventilators to engine compartments or accommodation spaces, except when necessary in emergency situations.
 
-#### *13.1.4.2* *Freeing Ports (See also: Chapter 2, section 2.3)*
+### *13.1.4.2 Freeing Ports (See also: Chapter 2, section 2.3)*
 
 - .1 Operators of decked vessels must ensure that freeing ports are of adequate dimensions and are correctly positioned so that they drain any water from the deck quickly and effectively. If fitted with flaps or slides, these should be regularly maintained and lubricated, and secured open at sea, if appropriate. Chapter 2 (section 2.3) gives technical advice on this subject.
 - .2 Care should be taken to ensure that freeing ports are not obstructed by fishing gear, catch, etc., and that deck pound arrangements do not have the potential to trap water on deck.
 
-#### *13.1.4.3* *Stowage*
+### *13.1.4.3 Stowage*
 
 - .1 As little equipment as possible should be stowed at any time on the deck or in any other high location, i.e. in deckhouses, forecastles, etc.
 - .2 Where practicable, on decked boats, spare fishing gear, fuel, water, ice and boxes should be securely stowed below deck, as should the catch, as soon as possible after taking it on board.
 - .3 All stowage must be secure. Care should be taken that fishing gear, catch, ice or boxes, cannot shift as a result of vessel motion.
 - .4 The catch should be properly secured against shifting, which could cause dangerous trim or heel of the vessel. The scantlings of portable fish-hold divisions, if fitted, should be to the satisfaction of the Authorised Person.
 
-#### *13.1.4.4* *Vessel Operation*
+### *13.1.4.4 Vessel Operation*
 
 - .1 When working with gear such as trawls or dredges, arrange the towing blocks or other attachment to the vessel, as low as possible and near to the centreline.
 - .2 If towed gear comes fast on a seabed or other obstruction -reduce engine power immediately.

@@ -4,7 +4,7 @@
 
 ### Overview
 
-Agriculture accounted for 34.3% of Ireland's greenhouse gas (GHG) emissions in 202333. Agriculture emissions decreased by 4.6% or 1.0 MtCO2eq. to 20.782 MtCO2eq. in 2023, compared to 2022.
+Agriculture accounted for 34.3% of Ireland's greenhouse gas (GHG) emissions in 2023<sup>33</sup>. Agriculture emissions decreased by 4.6% or 1.0 MtCO2eq. to 20.782 MtCO2eq. in 2023, compared to 2022.
 
 ### Trajectory
 
@@ -18,7 +18,7 @@ Much of the reduction in emissions since 2021 can be attributed to the drop in n
 
 In addition to the delivery of multi-annual programmes, 2024 saw the publication of the *National Biomethane Strategy* and the launch of grant aid towards development of the sector. This is expected to drive expansion of the anaerobic digestion sector towards the target of 5.7 TWh by 2030. The reopening of the Organic Farming Scheme and the implementation of the Forestry Strategy have significant potential to create opportunities for Irish farmers to diversify their farming enterprises.
 
-33 Total is inclusive of Land Use, Land Use Change and Forestry
+<sup>33</sup> Total is inclusive of Land Use, Land Use Change and Forestry
 
 ### Key Targets
 
@@ -47,7 +47,7 @@ Although agricultural emissions have decreased, they remain above the proposed p
 
 Agriculture emissions decreased by 4.6% or 1.0 MtCO2eq. to 20.782 MtCO2eq. in 2023, compared to 2022. This was primarily due to an 18% reduction in fertiliser nitrogen use, leading to -0.43 MtCO2eq. fewer emissions from agricultural soils. A 26.6% decrease in liming and a 2.1% reduction in methane from enteric fermentation in livestock in combination represent a further -0.46 MtCO2eq. However, the total reduction from the 2018 baseline to 2023 is provisionally 2.9%, making the achievement of the 2030 target of a 25% reduction a significant challenge.
 
-The EPA identified a gap in agriculture's expected emissions target34. It suggests that, under planned GHG reduction measures, emissions will decrease to 19 MtCO2eq. by 2030 rather than the 17.25 MtCO2eq. required. Much of this projected gap is due to the lack of sufficient data to allow the EPA to model CAP23's diversification measures, responsible for up to 1.5 MtCO2eq. of mitigation. To achieve these reductions, it is necessary to ensure that farmers continue to take up diversification opportunities. Furthermore, appropriate data capture needs to be put in place so that these diversification measures can be properly evaluated.
+The EPA identified a gap in agriculture's expected emissions target<sup>34</sup>. It suggests that, under planned GHG reduction measures, emissions will decrease to 19 MtCO2eq. by 2030 rather than the 17.25 MtCO2eq. required. Much of this projected gap is due to the lack of sufficient data to allow the EPA to model CAP23's diversification measures, responsible for up to 1.5 MtCO2eq. of mitigation. To achieve these reductions, it is necessary to ensure that farmers continue to take up diversification opportunities. Furthermore, appropriate data capture needs to be put in place so that these diversification measures can be properly evaluated.
 
 The sector is based on biological systems and as such inventory refinements are expected along the road to 2030. 2023 saw a substantial refinement in the methodology used by the EPA to calculate agricultural emissions, with a greater level of detail regarding non-dairy cattle. This led to a reduction in the 2018 baseline emissions associated with agriculture, from 23.18 MtCO2eq. to 21.39 MtCO2eq. It should be noted that this represents a change in the accuracy for specific elements of the system, driven by improved scientific knowledge, rather than an actual reduction of emissions.
 
@@ -57,7 +57,7 @@ In 2023, methane accounted for 72.1% of agriculture sector, decreasing by 2.1% s
 
 In 2024 there were 310,411 tonnes of chemical nitrogen sold, which means that the 2025 interim target of 330,000 tonnes has already been achieved.
 
-34 https://www.epa.ie/our-services/monitoring--assessment/climate-change/ghg/agriculture/
+<sup>34</sup> https://www.epa.ie/our-services/monitoring--assessment/climate-change/ghg/agriculture/
 
 Sales of straight nitrogen from inhibited urea were 47,315 tonnes, which was a 39% increase on 2023 sales (34,006 tonnes). Sales of inhibited urea have been steadily increasing since 2018. In 2024, 57% of total urea sales were from straight inhibited urea products.
 
@@ -99,7 +99,7 @@ Carbon farming is a core principle of diversification, and a policy document wil
 
 Carbon farming has the potential to make a significant contribution to achieving climate neutrality by 2050 by removing carbon from the atmosphere and reducing emissions. In December 2024, the EU adopted to the Carbon Removal Certification Framework Regulation, which will provide a structure to certify these activities. In line with this development, finalising a first policy position on what this would look like in Ireland is important to inform implementation in practice.
 
-Building on developments in 2024 and to further build knowledge, Ireland is hosting the 2nd European Carbon Farming Summit in March 2025. This event will support highlevel stakeholder engagement to develop robust carbon farming markets and policies. It represents a space for sharing knowledge and experiences and will provide a dynamic platform to take forward the outcomes of public consultation for implementation in terms of a carbon farming framework for Ireland.
+Building on developments in 2024 and to further build knowledge, Ireland is hosting the 2nd European Carbon Farming Summit in March 2025. This event will support high-level stakeholder engagement to develop robust carbon farming markets and policies. It represents a space for sharing knowledge and experiences and will provide a dynamic platform to take forward the outcomes of public consultation for implementation in terms of a carbon farming framework for Ireland.
 
 ## 15.3 Actions for 2025 (actions in bold appear in the Annex)
 
@@ -111,15 +111,11 @@ Building on developments in 2024 and to further build knowledge, Ireland is host
 | AG/25/4 | Develop an Action Plan on Reducing Age of Slaughter. |
 | AG/25/5 | Tackle the challenge of securing access to and cost of feed in the organic livestock sector, particularly in relation to organic milling. |
 | AG/25/6 | Monitor progress of biomethane capital grant projects and ensure successful delivery of funds. |
-| AG/25/7 | Continue to research the efficacy of GHG-reducing feed ingredients under development for pasture-based systems (including their assessment over the lifetimes of animals), including methods of administering at pasture. |
-|  | Begin consideration of options and issues relating to the eventual use of approved feed additives and ingredients by farmers. |
+| AG/25/7 | Continue to research the efficacy of GHG-reducing feed ingredients under development for pasture-based systems (including their assessment over the lifetimes of animals), including methods of administering at pasture. Begin consideration of options and issues relating to the eventual use of approved feed additives and ingredients by farmers. |
 | AG/25/8 | Progress phase 2 of the Carbon Farming Framework consultation process. |
 | AG/25/9 | Double the area devoted to organic crops and vegetables to 14,000 hectares by 2030. |
 | AG/25/10 | Roll out a wider pilot programme for the incorporation of methane reducing additives (enteric and manure) within the Signpost dairy farms. |
 | AG/25/11 | Develop a mechanism to assess the abatement credentials of the Common Agricultural Policy Strategic Plan (CSP) schemes. |
-
-| Action Number | Action |
-| --- | --- |
 | AG/25/12 | Encourage lime application and support nutrient management planning. |
 | AG/25/13 | Monitor the use of Chemical Nitrogen. |
 | AG/25/14 | Continue to support and expand establishment of multi-species and clover swards to reduce N dependence. |

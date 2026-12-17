@@ -8,7 +8,6 @@ https://www.gov.ie/en/consultation/e3c08-second-public-consultation-on-ten-year-
 
 | Submission Party |
 | --- |
-|  |
 | Submissions Received during First Consultation |
 | Authentic Energy Management Services (AEMS) |
 | Bridgestone Ireland |

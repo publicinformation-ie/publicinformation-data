@@ -55,7 +55,7 @@ Wednesday is the busiest day for HGVs, with an average of 59,000 HGV journeys re
 
 Source: FTAI 'Managers Guide to Distribution Costs Report 2022'
 
-\*\* &quot;Own account" operators self-provide transport as part of their wider business, eg. in manufacture, retail, and construction
+<sup>\*\* &</sup>quot;Own account" operators self-provide transport as part of their wider business, eg. in manufacture, retail, and construction
 
 ![Graphic from page 17](assets/p017-g01.webp)Text on this page
 

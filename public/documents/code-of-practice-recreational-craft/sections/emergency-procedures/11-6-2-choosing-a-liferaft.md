@@ -2,9 +2,9 @@
 
 When selecting a liferaft, it is recommended that you seek advice from the chandler and be aware of what equipment is included.
 
-## **Follow up:**
+## Follow up:
 
-## **ORC Pack**
+## ORC Pack
 
 - Prevent further heat loss.
 - Monitor airway, breathing and circulation.
@@ -27,7 +27,7 @@ When selecting a liferaft, it is recommended that you seek advice from the chand
 
 It is recommended that additional equipment is carried in a suitable grab bag.
 
-## **World Sailing Pack**
+## World Sailing Pack
 
 - Torch (with spare batteries and bulb)
 - Seasickness tablets (6 per person)
@@ -65,7 +65,7 @@ It is recommended that additional equipment is carried in a suitable grab bag.
 - 'Wet' notebook and pencil
 - Rescue quoit and line (30 m floating)
 
-## **SOLAS A Pack**
+## SOLAS A Pack
 
 As SOLAS B Pack plus:
 
@@ -78,7 +78,7 @@ As SOLAS B Pack plus:
 - Rations (10,000 kilojoules per person; non thirst provoking)
 - Tin-opener
 
-## **SOLAS B Pack**
+## SOLAS B Pack
 
 - Bailer
 - Sponges (2)
@@ -89,9 +89,9 @@ As SOLAS B Pack plus:
 - Signal card
 - Instruction leaflets
 
-**There are a number of essential**  **points to consider when selecting a**  **liferaft:**
+**There are a number of essential points to consider when selecting a liferaft:**
 
-▪ **Two Compartment Buoyancy**  **Chambers** – allows one chamber to be damaged without compromising the buoyancy of the raft.
+▪ **Two Compartment Buoyancy Chambers** – allows one chamber to be damaged without compromising the buoyancy of the raft.
 
 - ▪ **Canopy** – protects the crew from the elements, reduces risk of exposure and improves the chances of the raft avoiding total inversion if capsized by a wave or inflating upside down.
 - **Inflatable Floor** offers improved insulation against the cold.

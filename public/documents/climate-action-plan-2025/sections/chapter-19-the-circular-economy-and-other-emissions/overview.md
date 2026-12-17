@@ -13,7 +13,7 @@ The Circular Economy 19 and Other Emissions
 
 ## 19.1 State of Play – the Circular Economy
 
-Ireland's first circular economy strategy: *The Whole of Government Circular Economy Strategy*  *2022–2023*, was launched in December 2021 and is being implemented on an ongoing basis. The Strategy sets out an overall approach to circular economy policy; identifies key objectives; and indicates the direction of future policy development. The second Strategy, due to be published by 2024, is to be developed on a statutory basis, as established under the Circular Economy Miscellaneous Provisions Act 2022.
+Ireland's first circular economy strategy: *The Whole of Government Circular Economy Strategy 2022–2023*, was launched in December 2021 and is being implemented on an ongoing basis. The Strategy sets out an overall approach to circular economy policy; identifies key objectives; and indicates the direction of future policy development. The second Strategy, due to be published by 2024, is to be developed on a statutory basis, as established under the Circular Economy Miscellaneous Provisions Act 2022.
 
 To provide a robust evidence-base for the second Strategy, a national Circularity Gap Report was commissioned in early 2024, looking at key sectors within the circular economy, including the built environment, consumables, textiles and agriculture and the bioeconomy.
 
@@ -21,20 +21,20 @@ This Circularity Gap Report provides the required evidence base and technical an
 
 In 2024, the following actions were delivered:
 
-#### *Innovation*
+### *Innovation*
 
 ` The Circular Economy Innovation Grant Scheme reopened in 2024 with funding of €650,000 available for projects.
 
-#### *Waste Recovery, Recycling and Re-use*
+### *Waste Recovery, Recycling and Re-use*
 
 - ` The roll-out of a national Deposit Return Scheme for the collection of plastic drinks bottles and aluminium/steel cans, as part of action to increase our recycling rate of this type of material from 55% to 90% by 2029;
 - ` The publication of the local government sector's first National Waste Management Plan for a Circular Economy 2024–2030, replacing previous regionally based plans;
 - ` Commencement of phasing out levy exemptions for construction and demolition (C&D) waste from the existing Waste Recovery Levy and Landfill Levy;
-- ` EPA's introduction of a national by-product decision for greenfield soil and stone.42
+- ` EPA's introduction of a national by-product decision for greenfield soil and stone.<sup>42</sup>
 
-42 National-By-Product-greenfield-stone--Criteria-Ref.-No.-BP-N002.2024.pdf (epa.ie)
+<sup>42</sup> National-By-Product-greenfield-stone--Criteria-Ref.-No.-BP-N002.2024.pdf (epa.ie)
 
-#### *Strategies, Plans and Roadmaps*
+### *Strategies, Plans and Roadmaps*
 
 - ` The publication of the Government's Buying Greener: Green Public Procurement Strategy and Action Plan 2024–2027, which recognises the role of the public sector's purchasing decisions on driving and supporting a circular economy (see also to Chapter 10: Public Sector Leading by Example);
 - ` Continued work on the development of roadmaps for circularity in the textiles and construction sectors respectively, along with the publication of a national policy statement on textiles;
@@ -43,11 +43,11 @@ In 2024, the following actions were delivered:
 - ` The development of a national circular economy platform to provide an authoritative source of information about the circular economy by the Rediscovery Centre which will go live early in 2025;
 - ` Progress has been made on the establishment of a national centre of excellence for circular manufacturing and innovation.
 
-#### *Consultation and Communication*
+### *Consultation and Communication*
 
 ` A communications campaign to raise awareness of circular economy principles and practices was developed in 2022 and has been presented in media bursts across print, radio and digital, up to and including 2024. A further campaign focusing on textiles and launched exclusively on social/digital platforms went live in October 2024. The 'Reverse the Trend' campaign encourages reuse, re-wear and sharing habits amongst young high-frequency clothes purchasers.
 
-#### *Regulations and legislation*
+### *Regulations and legislation*
 
 - ` New regulations for the provision of an organic waste bin for food waste and light garden waste to all households were implemented, to support reaching the targets for recycling Municipal Solid Waste (MSW) of 55% by 2025, 60% by 2030, and 65% by 2035;
 - ` Completion of negotiations on the Packaging and Packaging Waste Regulation, implementation of which will be key to driving circularity within the packaging sector;
@@ -75,9 +75,9 @@ Petroleum refining emissions arise from the conversion process for turning crude
 
 ### 19.3.1 State of Play
 
-These emissions sources accounted for around 3% of Ireland's greenhouse gases in 2023. Waste is the largest of the three emissions sources in the sector, with the breakdown for 202343 as: Waste 0.85 MtCO2eq., Petroleum Refining 0.29 MtCO2 eq., and F-gases 0.7 MtCO2eq.
+These emissions sources accounted for around 3% of Ireland's greenhouse gases in 2023. Waste is the largest of the three emissions sources in the sector, with the breakdown for 2023<sup>43</sup> as: Waste 0.85 MtCO2eq., Petroleum Refining 0.29 MtCO2 eq., and F-gases 0.7 MtCO2eq.
 
-Emissions from the sector have decreased by around 14% on 2018 levels, driven mainly by reductions in waste and F-gas emissions as EU regulations are implemented. Projections for emissions for waste, petroleum refining and f-gases published in 2024 show a slight increase over the sectoral carbon budgets 1 and 2 by 203044.
+Emissions from the sector have decreased by around 14% on 2018 levels, driven mainly by reductions in waste and F-gas emissions as EU regulations are implemented. Projections for emissions for waste, petroleum refining and f-gases published in 2024 show a slight increase over the sectoral carbon budgets 1 and 2 by 2030<sup>44</sup>.
 
 ### 19.3.2 F-gases
 
@@ -94,9 +94,9 @@ Waste emissions in Ireland fell 9.4% in 2023 from 2018 figures and are projected
 
 To achieve our targets, all these areas need improvement, particularly developing better prevention strategies; improving capture rates; and reducing both contamination and the amount of non-recyclable materials.
 
-43 Ireland's Provisional Greenhouse Gas Emissions 1990-2023 as of July 2024, available at Ireland's Provisional Greenhouse Gas Emissions 1990-2023 | Environmental Protection Agency (epa.ie)
+<sup>43</sup> Ireland's Provisional Greenhouse Gas Emissions 1990-2023 as of July 2024, available at Ireland's Provisional Greenhouse Gas Emissions 1990-2023 | Environmental Protection Agency (epa.ie)
 
-44 Latest EPA Inventory and Projections data as of May 2024, available at Greenhouse gas emissions and projections | Environmental Protection Agency (epa.ie)
+<sup>44</sup> Latest EPA Inventory and Projections data as of May 2024, available at Greenhouse gas emissions and projections | Environmental Protection Agency (epa.ie)
 
 Ireland met the 2010, 2013 and 2020 targets under the Landfill Directive (1999/31/EC). Ireland's success in diverting waste from landfill is underpinned by two key levers: increases in the levy for disposal of waste to landfill; and requirements to divert BMW from disposal to landfill under the Landfill Directive targets.
 

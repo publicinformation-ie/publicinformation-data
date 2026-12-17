@@ -11,15 +11,15 @@ By the end of Q4, 87,756 retrofits to B2 were completed, achieving 73% of the 20
 
 None of the 3 delayed CAP25 Q3 Buildings Sector Actions were completed in Q4.
 
-Similarly, none of the 10 outstanding Buildings Sector Actions from CAP23 and CAP24 were completed in Q4. Key legacy Actions that require prompt delivery include *Develop and publish a roadmap, to phase out*  *fossil fuel heating systems in all buildings*, and *Publish a National Heat Policy Statement.*
+Similarly, none of the 10 outstanding Buildings Sector Actions from CAP23 and CAP24 were completed in Q4. Key legacy Actions that require prompt delivery include *Develop and publish a roadmap, to phase out fossil fuel heating systems in all buildings*, and *Publish a National Heat Policy Statement.*
 
-## **Building Better**
+## Building Better
 
 ![](assets/p015-f01.webp)
 
 Q1
 
-### **Legacy Actions**
+### Legacy Actions
 
 - Publish a roadmap to phase out fossil fuel heating systems in all buildings
 - Publish a National Heat Policy Statement
@@ -46,7 +46,7 @@ Develop first draft of National Building Renovation Plan in line with Energy Per
 ![](assets/p015-f02.webp)
 ![](assets/p015-f03.webp)
 
-### **Delayed CAP25 Action BE/25/5**
+### Delayed CAP25 Action BE/25/5
 
 Develop first draft of National Building Renovation Plan in line with Energy Performance of Buildings Directive
 

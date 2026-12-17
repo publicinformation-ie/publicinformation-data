@@ -1,6 +1,6 @@
 # Oversight of Government
 
-The Environmental Protection Agency's (EPA) annual greenhouse gas (GHG) inventory37 and projections reports, and the Climate Change Advisory Council's (CCAC) annual report,38 inform monitoring of compliance with our carbon budget programme and sectoral emissions ceilings.
+The Environmental Protection Agency's (EPA) annual greenhouse gas (GHG) inventory<sup>37</sup> and projections reports, and the Climate Change Advisory Council's (CCAC) annual report,<sup>38</sup> inform monitoring of compliance with our carbon budget programme and sectoral emissions ceilings.
 
 Since late 2023, the EPA are also providing quarterly emissions reports (6 months in arrears) which offer a further evidence base to track progress and inform policy. While these reports do not have the status of official inventories, they are a valuable resource for policy makers, supplementing the annual publication the emissions inventory, and allowing for earlier identification of the impact of policies, measures, and actions.
 
@@ -8,9 +8,9 @@ The CCAC is an independent advisory body tasked with assessing and advising on h
 
 The annual revision to the Climate Action Plan provides an opportunity to adjust and/or refocus actions to ensure Government remains on course to deliver our climate targets.
 
-37 Monitoring & Assessment: Climate Change: Air emissions Publications | Environmental Protection Agency (epa.ie)
+<sup>37</sup> Monitoring & Assessment: Climate Change: Air emissions Publications | Environmental Protection Agency (epa.ie)
 
-38 Annual Review and Report | Climate Change Advisory Council (climatecouncil.ie)
+<sup>38</sup> Annual Review and Report | Climate Change Advisory Council (climatecouncil.ie)
 
 ### Box 6.1 – Climate Change Advisory Council Annual Review 2023 – Overall Recommendations
 
@@ -23,6 +23,6 @@ The annual revision to the Climate Action Plan provides an opportunity to adjust
 - ` The establishment of a Just Transition Commission is recommended to ensure that Ireland achieves its climate objectives in a way that is fair and equitable and protects vulnerable people and communities;
 - ` The Government should support opportunities that reduce emissions and make Ireland better prepared for the impacts of climate change.
 
-The overall and sector-specific recommendations in the CCAC annual review are addressed in the relevant chapters of this Climate Action Plan, and have been incorporated into policies, measures, and actions in so far as it is possible to do so.39
+The overall and sector-specific recommendations in the CCAC annual review are addressed in the relevant chapters of this Climate Action Plan, and have been incorporated into policies, measures, and actions in so far as it is possible to do so.<sup>39</sup>
 
-39 CCAC recommendations addressed in the following chapters: Electricity recommendations addressed in Chapter 13 Electricity; Transport recommendations addressed in Chapter 16 Transport; Enterprise and Waste recommendations addressed in Chapter 14 Industry and Chapter 20 The Circular Economy; Built Environment recommendations addressed in Chapter 15 Built Environment; Agriculture and LULUCF recommendations dealt with in Chapter 17 Agriculture and Chapter 18 LULUCF; Adapting to the Impacts of Climate Change recommendations dealt with in Chapter 23 Adaptation.
+<sup>39</sup> CCAC recommendations addressed in the following chapters: Electricity recommendations addressed in Chapter 13 Electricity; Transport recommendations addressed in Chapter 16 Transport; Enterprise and Waste recommendations addressed in Chapter 14 Industry and Chapter 20 The Circular Economy; Built Environment recommendations addressed in Chapter 15 Built Environment; Agriculture and LULUCF recommendations dealt with in Chapter 17 Agriculture and Chapter 18 LULUCF; Adapting to the Impacts of Climate Change recommendations dealt with in Chapter 23 Adaptation.

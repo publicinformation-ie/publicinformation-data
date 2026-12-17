@@ -17,7 +17,7 @@ Where the cycle facility is being shifted to the right, a physical barrier such 
 ![Figure 4.67: Transition from carriageway to cycle track.](assets/p101-f01.webp)
 ![Figure 4.66: Shuttle transition to mixed traffic street.](assets/p101-f02.webp)
 
-### 4.2.13.2 Carriageway to cycle track transitions
+## 4.2.13.2 Carriageway to cycle track transitions
 
 Transitions from a carriageway to a cycle track usually present fewer safety problems for cyclists but need to be designed to avoid the need for any sharp turns, steep ramps or kerb upstands. This may be achieved with a kerb build out that is preceded by a section of mandatory cycle lane or taper markings. The build-out may need a bollard to ensure that it is visible to road users (see Figure 4.67).
 
@@ -32,4 +32,4 @@ There are various situations where separate cycle tracks and footpaths merge int
 
 If the transition introduces cyclists into a shared (pedestrian-priority) facility, it is important that the correct tactile paving type (ladder and tramline, as shown in Figure 4.69) and layout is used so that visually impaired people are aware that they are sharing the space with cyclists, and that this is also clear to the cyclist. Refer to Guidance on the Use of Tactile Paving Surfaces.
 
-### 4.2.14.1 Uncontrolled Pedestrian Crossings
+## 4.2.14.1 Uncontrolled Pedestrian Crossings

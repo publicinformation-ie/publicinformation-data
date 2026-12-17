@@ -8,7 +8,7 @@ A pavement structure type is defined based on the pavement material type specifi
 
 The selection of the most suitable pavement type is at the discretion of the Designer based on the particular requirements and conditions at the location of the cycleway. Guidance in terms of the most suitable pavement type selection is provided in Table 7.1 below. Notwithstanding, when determining the most appropriate pavement type provision regard shall be had to the receiving environment and context (e.g. using local materials and colours, environmental sensitivities – hydromorphological considerations, etc.).
 
-**Table 7.1** **Guidance** **on Pavement Type Selection**
+**Table 7.1 Guidance on Pavement Type Selection**
 
 | Type | Ride Quality | Skid Resistance | Maintenance Need | Construction Cost |
 | --- | --- | --- | --- | --- |

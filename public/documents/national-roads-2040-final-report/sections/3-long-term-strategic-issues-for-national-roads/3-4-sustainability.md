@@ -1,6 +1,6 @@
 # Sustainability
 
-## **Striking** **the** **appropriate** **balance** **between** **investment** **in** **transport** **and** **sustainability** **impacts** **requires** **a** **continued** **effort.**
+## Striking the appropriate balance between investment in transport and sustainability impacts requires a continued effort.
 
 Sustainable development is "development that meets the needs of the present without comprising the ability of future generations to meet their own needs" (Brundtland Commission).
 
@@ -10,7 +10,7 @@ adjoining the National Roads network. Striking an appropriate balance, between m
 
 This might mean that some projects may be more expensive up front but will likely have more benefits over the long-term particularly regarding emissions and social impacts.
 
-## **TII Sustainability Implementation Plan**
+## TII Sustainability Implementation Plan
 
 Through TII's Sustainability Implementation Plan a roadmap has been developed to apply the sustainability principles in developing and operating the National Roads network. We recognise that 'sustainability' is complex and far reaching but we are committed to integrating it into everything we do.
 

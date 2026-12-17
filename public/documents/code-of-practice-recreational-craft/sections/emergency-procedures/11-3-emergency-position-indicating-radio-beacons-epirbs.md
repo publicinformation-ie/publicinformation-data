@@ -2,7 +2,7 @@
 
 There is one model of Distress Beacon - the '406 MHz'.
 
-## **406 beacon**
+## 406 beacon
 
 This is a digital signal and covers the entire globe. 406 beacons have a **unique identification code** which is part of its signal. When properly registered, the unique code provides information about the boat carrying the beacon. This includes the owner's emergency contact and the country of registration. The 406 signal may be received within seconds by geostationary satellites.
 

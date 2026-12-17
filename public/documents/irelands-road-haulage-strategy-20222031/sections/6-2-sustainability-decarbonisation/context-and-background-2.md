@@ -1,6 +1,6 @@
 # Context and Background
 
-The transport sector overall emitted approximately 10.9 megatonnes (Mt) of carbon dioxide equivalent in 20219 , equivalent to 17.7 percent of Ireland's overall greenhouse gas (GHG) emissions. The main source of GHG emissions from Ireland's transport sector is from road transport —accounting for approximately 94 percent of all transport emissions in 2021. This includes emissions from private cars, buses and heavy goods and light goods vehicles as shown in the pie chart below.
+The transport sector overall emitted approximately 10.9 megatonnes (Mt) of carbon dioxide equivalent in 2021<sup>9</sup> , equivalent to 17.7 percent of Ireland's overall greenhouse gas (GHG) emissions. The main source of GHG emissions from Ireland's transport sector is from road transport —accounting for approximately 94 percent of all transport emissions in 2021. This includes emissions from private cars, buses and heavy goods and light goods vehicles as shown in the pie chart below.
 
 ![](assets/p033-f02.webp)
 
@@ -10,17 +10,17 @@ Even with the impact of COVID-19 and widespread travel restrictions, private car
 
 Goods Vehicles (LGVs) accounted for 18 percent of total emissions.
 
-The chart below shows the evolution of transport CO2 emissions by mode since 1990 based on figures from the SEAI10.
+The chart below shows the evolution of transport CO2 emissions by mode since 1990 based on figures from the SEAI<sup>10</sup>.
 
 ![9 EPA - Ireland's Provisional Greenhouse Gas Emissions](assets/p033-f03.webp)
 
-10 It should be noted that SEAI and EPA use different methodologies for counting emissions - therefore the two data sets are not directly comparable.
+<sup>10 </sup>It should be noted that SEAI and EPA use different methodologies for counting emissions - therefore the two data sets are not directly comparable.
 
 Energy use in the road haulage and logistics sector is strongly influenced by the overall level of commercial and economic activity. Economic activities with high levels of road transport energy use include construction, import/export activity and the delivery of goods to wholesalers and retail. Decoupling growth in freight and emissions growth will be crucial to meet sectoral targets.
 
-### **Climate Action Plan & Sectoral Ceilings**
+### Climate Action Plan & Sectoral Ceilings
 
-Under the *Climate Action and Low-Carbon*  *Development (Amendment)* Act 2021 ('the Act'), by 2030, Ireland is legally obliged to reduce its greenhouse gas emissions by 51 percent relative to its 2018 emissions baseline. The Act also outlines Ireland's National Climate Objective to work towards a climate resilient, biodiversity rich, and climate neutral economy, which will be realised by no later than 2050.
+Under the *Climate Action and Low-Carbon Development (Amendment)* Act 2021 ('the Act'), by 2030, Ireland is legally obliged to reduce its greenhouse gas emissions by 51 percent relative to its 2018 emissions baseline. The Act also outlines Ireland's National Climate Objective to work towards a climate resilient, biodiversity rich, and climate neutral economy, which will be realised by no later than 2050.
 
 target numbers for low emission vehicles. While the CAP21 target of 3,500 Low emission vehicles remains in CAP23, a further complementary target of 30 percent of sales of new Medium- and Heavy-Duty Vehicles (MHDVs) to be zero emission by 2030 is also set. Further details on the 30 percent target, which covers trucks and buses, can be found on page 42. While this is an ambitious target, it recognises that in 2030 the majority of sales of new HGVs will likely still be internal combustion engine ICE vehicles.
 
@@ -28,7 +28,7 @@ The Climate Action Plan 2021 set an indicative range of emissions reductions for
 
 In terms of the sectoral ceiling for transport, it was agreed by Government that the transport sector as a whole would be required to deliver a 50 percent reduction in emissions from the 2018 baseline of 12.2 Mt per annum, to reach an emissions level of approximately 6 Mt per annum by 2030. This legally binding target thus requires a reduction in transport emissions in a manner that is consistent with a sectoral emissions ceiling of 54 Mt for the first carbon budget period (2021-2025), and a further reduced sectoral emissions ceiling of 37 Mt over the second carbon budget period (2026-2030). Modelling work completed for CAP23 has demonstrated that a 50 percent decarbonisation pathway for the transport sector is possible by 2030. It is clear that compliance with the sectoral ceiling for transport will require a truly transformative level of behavioural and systems change, and a fundamental rethink of how both people and goods move across the transport network.
 
-In April 2022, based on recommendations submitted by the Climate Change Advisory Council, the Government adopted a carbon budget programme, covering three five-year periods11, which mapped out a trajectory to meet emissions reduction targets through the setting of economy-wide emissions ceilings. In July 2022, Government further established the level of emissions abatement to be borne by various sectors of the economy, termed 'sectoral emissions ceilings', under the first two of these carbon budgets. These sectoral ceilings place a maximum cap on the volume of greenhouse gas emissions that are permitted by different sectors of the economy in each budget period. Under the Act, relevant Ministers are obligated to ensure that the sectors for which they are responsible pursue policies that are consistent with these sectoral ceilings and are underpinned by actions and measures set out in annual Climate Action Plans (CAPs).
+In April 2022, based on recommendations submitted by the Climate Change Advisory Council, the Government adopted a carbon budget programme, covering three five-year periods<sup>11</sup>, which mapped out a trajectory to meet emissions reduction targets through the setting of economy-wide emissions ceilings. In July 2022, Government further established the level of emissions abatement to be borne by various sectors of the economy, termed 'sectoral emissions ceilings', under the first two of these carbon budgets. These sectoral ceilings place a maximum cap on the volume of greenhouse gas emissions that are permitted by different sectors of the economy in each budget period. Under the Act, relevant Ministers are obligated to ensure that the sectors for which they are responsible pursue policies that are consistent with these sectoral ceilings and are underpinned by actions and measures set out in annual Climate Action Plans (CAPs).
 
 Responses to the public consultation for this strategy demonstrated that there is a high degree of acceptance of the need to decarbonise. However, respondents also emphasised that road freight is a sector which will be harder to abate and requested realistic transition deadlines in which to make the necessary changes. Therefore, it is also important to note that the CAP23 modelling shows, that while the scale of emissions reduction required by the heavy goods sector is significant in the medium term to
 
@@ -53,7 +53,7 @@ changes. Fuel price increase will form an element of those measures in the perio
 
 Demand side measures will also be necessary to induce the necessary volume of behavioural
 
-### **EU Green Deal and Fit for 55 Package**
+### EU Green Deal and Fit for 55 Package
 
 alternatives to diesel powertrains are not yet widely available.
 
@@ -63,7 +63,7 @@ Though in recent years, there has been a high level of uncertainty as to the lik
 
 Road freight will be impacted by a number of the Fit for 55 proposals, including revisions to the Renewable Energy Directive (RED III), CO2 emissions performance standards for heavy duty vehicles, and most notably the proposed Alternative Fuels Infrastructure Regulation (AFIR). AFIR aims to ensure that the public has access to a sufficient infrastructure network for recharging or refuelling road vehicles or ships with alternative fuels. AFIR contains provisions for the construction of recharging points for electric HDVs and refuelling stations for hydrogen HGVs along the Trans-European Transport Network (TEN-T), which it aims to have completed by 2030. These proposals are still being negotiated at EU level so the precise implications for Ireland are not yet known.
 
-Strong public commitments have been made by major original equipment manufacturers (OEMs) to increase the availability and supply of electric trucks to the market by mid-decade.12 These announcements include, for example, Scania's targets of 10 percent of truck sales to be electric in 2025 and increasing to 50 percent in 2030, Renault Trucks' prediction that 10 percent of their sales volume will be electric by 2025 and 35 percent by 2030 and Daimler's expectation that 60 percent of its truck sales will be zero-emission by 2030. In addition, major OEMs have also announced their commitment to sell 100 percent renewably powered trucks by 2040. Analysis by the European Federation for Transport and Environment of the various announcements made by European truck makers suggests a worst-case scenario of 480,000 Zero Emission Vehicles (ZEVs) on the road in 2030 with a best-case scenario of 630,000.
+Strong public commitments have been made by major original equipment manufacturers (OEMs) to increase the availability and supply of electric trucks to the market by mid-decade.<sup>12</sup> These announcements include, for example, Scania's targets of 10 percent of truck sales to be electric in 2025 and increasing to 50 percent in 2030, Renault Trucks' prediction that 10 percent of their sales volume will be electric by 2025 and 35 percent by 2030 and Daimler's expectation that 60 percent of its truck sales will be zero-emission by 2030. In addition, major OEMs have also announced their commitment to sell 100 percent renewably powered trucks by 2040. Analysis by the European Federation for Transport and Environment of the various announcements made by European truck makers suggests a worst-case scenario of 480,000 Zero Emission Vehicles (ZEVs) on the road in 2030 with a best-case scenario of 630,000.
 
 The Commission is also expected to publish a review of CO2 emissions standards for HDVs (truck and bus) by the end of 2022. Current standards for HDVs require most new trucks to reduce their emissions by 15 percent in 2025, and 30 percent in 2030. More stringent standards will be necessary to align HDVs with the European Climate Law.
 
@@ -72,16 +72,15 @@ While a relatively clear pathway has been identified in CAP23 for the decarbonis
 | Scenarios – EU27 | 2025 | 2030 | |
 | --- | --- | --- | --- |
 |  | Sales shares ZEVs on the road | Sales shares ZEVs on the road |
-|  |  |  |
 
 | Worst-case scenario | 4.2 percent | 50,000 | 40.8 percent | 480,000 |
 | --- | --- | --- | --- | --- |
 | Intermediate scenario | 6.9 percent | 80,000 | 43.3 percent | 560,000 |
 | Best-case scenario | 9.2 percent | 106,000 | 46.5 percent | 630,000 |
 
-12 202108\_truck\_CO2\_report - clean copy (transportenvironment.org
+<sup>12 </sup>202108\_truck\_CO2\_report - clean copy (transportenvironment.org
 
-The European Automobile Manufacturers' Association (ACEA) estimate that there are more than €6.2 million trucks in circulation in the European Union13. Therefore, under the best-case scenario with new sales volumes at 46.5 percent electric trucks in 2030, this represents approximately 10 percent of the total fleet.
+The European Automobile Manufacturers' Association (ACEA) estimate that there are more than €6.2 million trucks in circulation in the European Union<sup>13</sup>. Therefore, under the best-case scenario with new sales volumes at 46.5 percent electric trucks in 2030, this represents approximately 10 percent of the total fleet.
 
 Since there is now good consensus that Battery Electric Vehicles will play a key role in decarbonising heavy goods freight, it is important that the right mix of policy, regulatory and incentive measures are put in place to support this.
 
@@ -93,7 +92,7 @@ LASH FIRE is an international research project, running from September 2019 to A
 
 Just as there are systems in place to deal with fires in conventional vehicles, there is a need to learn how best to deal with fires in battery electric vehicles and adapt systems. As needed in this regard. The LASH FIRE project has identified a number of work packages towards the achievement of this goal – cooperation and communication, formal safety assessment, ship integration, effective manual operations, inherently safe design, ignition prevention, detection, extinguishment and containment.
 
-*For more see* *lashfire.eu* *| Legislative Assessment for Safety Hazards of Fire and Innovations in Ro-Ro Ship Environment*
+*For more see lashfire.eu | Legislative Assessment for Safety Hazards of Fire and Innovations in Ro-Ro Ship Environment*
 
 It will take time for Battery Electric Vehicles to become widely available and affordable across Europe. Irelands' peripheral status, as well as the requirement for right hand drive vehicles, could lead to a slower uptake in Ireland. Given the additional impetus to decarbonising the sector provided by the high levels of ambition set out in national targets and the time it will take for battery electric trucks to become available and affordable, interim non-technological solutions and complementary measures will need to be implemented in the shortto medium-term to meet the required emissions abatement targets. Biofuel blending, where renewable fuels are mixed into liquid fossil fuels, will play a large role as a transitional measure in the short term that will help to reduce emissions in both passenger transport and road haulage. Improving logistical efficiency through reducing congestion and overall demand, and via more sustainable practices, such as eco-driving, mode shift and better integrated delivery services will all be key to reducing emissions and fuel costs.
 
@@ -105,7 +104,7 @@ The increase in biofuels is currently one of the main pillars of land transport 
 
 Similarly, while biomethane has the potential to be used up to 100 percent in road transport vehicles, there are also availability and affordability issues associated with this, given wider cross-sectoral demand. To support the wider availability of biomethane and its decarbonisation potential, the Climate Action Plan in setting out alternative pathways for the agriculture sector, is seeking to increase Ireland's capacity for anaerobic digestion to 5.7 Terawatthours by 2030. This could have benefits for the production and supply of biomethane available for road transport. To maximise these benefits, the Department is seeking to incentivise supply of biomethane through multiplier renewable transport fuel certificates that can be awarded in the future for its supply in the transport sector, subject to legislation.
 
-HVO in particular is in high demand as a globally traded commodity on the open energy market. As indicated by the recently published Department of Transport biofuel study report on the sustainability and availability of renewable transport fuels, one of the key challenges for increasing the supply of biofuels, including HVO, is ensuring sustainability and availability. The study projected an estimated consumption of biodiesel, including HVO, of between 570- 730m litres under a 20percent biodiesel (B20) by 2030 blending scenario. There is potential for indigenous production to scale up to between 435m and 735m litres of biodiesel/HVO in 2030, but with low recoverable feedstock supplies14 reliance on imported feedstocks (used cooking oil and tallow) will continue to be high. Therefore, while it is currently possible for a transport operator to rely upon 100 percent HVO, there are affordability and availability issues including competition from other sectors for the same renewable fuels, as well as fluctuations in global feedstock prices and demand.
+HVO in particular is in high demand as a globally traded commodity on the open energy market. As indicated by the recently published Department of Transport biofuel study report on the sustainability and availability of renewable transport fuels, one of the key challenges for increasing the supply of biofuels, including HVO, is ensuring sustainability and availability. The study projected an estimated consumption of biodiesel, including HVO, of between 570- 730m litres under a 20percent biodiesel (B20) by 2030 blending scenario. There is potential for indigenous production to scale up to between 435m and 735m litres of biodiesel/HVO in 2030, but with low recoverable feedstock supplies<sup>14</sup> reliance on imported feedstocks (used cooking oil and tallow) will continue to be high. Therefore, while it is currently possible for a transport operator to rely upon 100 percent HVO, there are affordability and availability issues including competition from other sectors for the same renewable fuels, as well as fluctuations in global feedstock prices and demand.
 
 Improving logistical efficiency through reducing congestion and overall demand, and via more sustainable practices, such as eco-driving, mode shift and better integrated delivery services will also be key to reducing emissions and fuel costs.
 
@@ -120,7 +119,7 @@ Examples of interventions which are being made to reduce this effect include the
 
 an EU database for all biofuel supply. In this regard, the Department of Transport is engaged with the European Commission on an ongoing basis, including through the working group on sustainability, set up under the Renewable Energy Directive.
 
-14 There is the potential for 70 million litres of biodiesel from indigenous feedstock
+<sup>14 </sup>There is the potential for 70 million litres of biodiesel from indigenous feedstock
 
 key to ensure car drivers, who currently share roads with goods vehicle traffic, have alternative transport options such as safe active travel infrastructure and public transport. This could help reduce congestion which in turn would reduce emissions from HGVs. This approach is particularly important for the sections of national road network with the greatest volumes of goods vehicles.
 

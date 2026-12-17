@@ -15,9 +15,6 @@ Table 13.6 – Key Actions to Deliver Abatement in Industry for the period 2024-
 | Implement actions to promote timber use in construction arising from Working Group on Timber in Construction, led by DAFM | Develop a database for all building materials and their embodied emissions and ensure that DOPCs issued under the CPR are reviewed and kept up to date |
 | Develop and finalise an official, standardised, calculation methodology for estimating building emissions, including overall embodied carbon |  |
 | Fossil Fuel Demand Reduction through Energy Efficiency Measures | Determine the best energy efficiency measures through additional requirements in energy audits and the Large Industry Energy Network | Determine the best energy efficiency measures through additional requirements in energy audits and the Large Industry Energy Network |
-
-| Measure | 2024 Actions | 2025 Actions |
-| --- | --- | --- |
 | Increasing Use of Zero emission Gas | Enterprise development agencies will support their clients in implementing the use of zero-emission gas | Enterprise development agencies to support their clients to implement the use of zero-emission gas |
 |  | Adopt EU standards for renewable and low carbon hydrogen and develop a national certification scheme to provide clarity to end users as to the origin and sustainability of their hydrogen |
 | Develop a work programme for implementing the National Hydrogen Strategy, and ensure appropriate governance arrangements are in place for its delivery, including a review and update the terms of reference of the Interdepartmental Hydrogen Working Group to recognise its role in implementation of the strategy | Undertake further work to assess the role that integrated energy parks could play in our future energy system, including their potential benefits and the possible barriers (market, legal or other) that may exist |

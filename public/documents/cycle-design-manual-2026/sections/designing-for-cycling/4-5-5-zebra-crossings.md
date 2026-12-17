@@ -10,7 +10,7 @@ As with other crossings, pedestrians and cyclists can be segregated or shared at
 
 The main advantage of a parallel zebra crossing, compared to a combined zebra crossing, is that segregation between pedestrians and cyclists can be maintained thus avoiding the need for shared space. The main disadvantage of the layout is that it typically requires more space to implement, although this may be less of an issue at mid-block locations. It also may be slightly more expensive to implement than a combined zebra crossing.
 
-### 4.5.5.1 Parallel zebra crossing (TL604)
+## 4.5.5.1 Parallel zebra crossing (TL604)
 
 In a parallel zebra crossing layout, pedestrians and cyclists have their own dedicated space to cross the carriageway. The pedestrian crossing space is delineated by the standard black and white stripes, and a separate cycle crossing is delineated parallel to this using red surfacing and elephant's footprint, as shown in Figure 4.113, with a 1 m gap between the two crossings.
 

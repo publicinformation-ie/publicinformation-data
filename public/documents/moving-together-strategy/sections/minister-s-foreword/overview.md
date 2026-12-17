@@ -1,6 +1,6 @@
 # Minister’s Foreword
 
-## **Minister's Foreword**
+## Minister's Foreword
 
 An efficient transport system plays a critical role in economic growth, environmental sustainability, and overall quality of life. Our Programme for Government (PfG) commits to implementing actions that optimise mobility, reduce congestion, and ensure that transportation works seamlessly for everyone. This Strategy sets out a clear vision and outlines the key steps that we will need to take together to deliver on those commitments.
 

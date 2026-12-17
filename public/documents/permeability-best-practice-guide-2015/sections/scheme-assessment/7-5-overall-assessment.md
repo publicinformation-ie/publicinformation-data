@@ -11,7 +11,7 @@ Table 7.1: Key Assessment Metrics
 
 | Source | Metric | Description |
 | --- | --- | --- |
-| GIS Analysis | Catchment Size | Calculation of the number of people within 800m (approximately a 10 minute walk) of the scheme through the road and path network | | |
+| GIS Analysis | Catchment Size | Calculation of the number of people within 800m (approximately a 10 minute walk) of the scheme through the road and path network |
 |  |  | Measurement of how the catchment network performs against its theoretical maximum by comparing crow flies and through the network catchment population sizes. |
 |  |  | The number of households / people who will benefit from the construction of the link in accessing local services. |
 |  | Walking and Cycling Journey Time Savings | The journey time savings to the most popular local destinations as a result of the scheme are calculated. (Aim to establish 5 key destinations for each project) |

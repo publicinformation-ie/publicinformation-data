@@ -3,8 +3,6 @@
 |  |  |  |
 | --- | --- | --- |
 | Theme: Adaptation |  |  |
-|  |  |  |
-|  |  |  |
 
 **Measure: Update national adaptation policy in line with Climate legislation and NAF Review**
 
@@ -12,26 +10,26 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | AD/24/1 | Develop a new National Adaptation Framework | Statutory Public Consultation and Final NAF approved by Government | Publish National Adaptation Framework | Q2 2024 | DECC | Sectors required to provide input, Public consultation, NASC members to provide observations, CCAC to advise |
 
-## **Theme: Adaptation**
+## Theme: Adaptation
 
-## **Measure: Ensure climate resilience of flood risk management policies**
+## Measure: Ensure climate resilience of flood risk management policies
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
 | AD/24/2 | Complete a review of the national Preliminary Flood Risk Assessment to assess the potential impacts of climate change on flooding and flood risk across Ireland | Complete predictive assessment of current and potential future flood risk Complete consultation with local authorities and the public | National assessment of current and potential future flood risk published | Q4 2024 | OPW (Reporting lead: DPENDR) | Local Authorities, Waterways Ireland, ESB, Uisce Éireann |
 | AD/24/3 | Develop options for the delivery of a National Implementation Strategy for Nature Based Solutions for the management of rainwater and surface water runoff in urban areas | Engagement with key stakeholders and subject matter experts and draft and publish scoping document for the delivery of a National Implementation Strategy | Publication of a National Implementation Strategy for nature based solutions | Q4 2024 | DHLGH | EPA to provide technical support and advice, LAWPRO to coordinate work at local authority level |
 
-## **Theme: Adaptation**
+## Theme: Adaptation
 
-## **Measure: Develop climate services and improve climate data availability**
+## Measure: Develop climate services and improve climate data availability
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
 | AD/24/4 | Publish sectoral technical guidance | Co-ordinate the development and implementation of an approach to sectoral and local government climate change risk assessment to incorporate the consistent use of National Climate Services information | Publish Technical guidance for adaptation sectors based on the NCCRA method and an agreed set of climate scenarios | Q2 2024 | EPA (Reporting lead: DECC | Met Éireann, DHLGH, OPR |
 
-## **Theme: Adaptation**
+## Theme: Adaptation
 
-## **Measure: Improve the climate resilience of infrastructure**
+## Measure: Improve the climate resilience of infrastructure
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |

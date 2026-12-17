@@ -4,7 +4,7 @@
 
 The SEA assessment documented in the SEA Environmental Report has highlighted a number of potential impacts associated with the outcomes, Investment Priorities and Hierarchies proposed by NIFTI.
 
-The purpose of an SEA is to incorporate environmental considerations into decisionmaking at an early stage and throughout the planmaking process. SEA aims to:
+The purpose of an SEA is to incorporate environmental considerations into decision-making at an early stage and throughout the planmaking process. SEA aims to:
 
 - ᴏ Identify, evaluate and describe the potential significant effects of NIFTI on the environment
 - ᴏ Communicate effects and mitigation, and provide a framework for the effective monitoring of mitigation

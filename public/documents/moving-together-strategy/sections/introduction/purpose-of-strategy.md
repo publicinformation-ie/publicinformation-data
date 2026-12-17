@@ -10,7 +10,7 @@ In 2022, to encourage and facilitate greater uptake of public transport services
 
 The approach set out in the Strategy is threefold - 1) to identify and leverage the potential of existing Government policies and programmes to impact travel demand (by optimising their positive impacts and mitigating their potential to generate travel demand); 2) to identify and address impediments to policy measures that reduce travel demand and/or increase transport system efficiencies; and 3) to enable and empower initiatives to be taken at national, local and community level that will help deliver the objectives of the Strategy in a coherent and collaborative manner.
 
-While the recent CSO Census 2022 data5 has highlighted that levels of transport demand have increased, it shows encouraging changes in behavioural trends and an appetite to respond when the right type of investments and decisions are made at local and national level, most notably with a reversing of the trend in total share of children and young people being driven to school.
+While the recent CSO Census 2022 data<sup>5</sup> has highlighted that levels of transport demand have increased, it shows encouraging changes in behavioural trends and an appetite to respond when the right type of investments and decisions are made at local and national level, most notably with a reversing of the trend in total share of children and young people being driven to school.
 
 ![](assets/p019-f01.webp)
 

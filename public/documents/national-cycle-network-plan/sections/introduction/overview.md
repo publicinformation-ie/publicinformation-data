@@ -2,7 +2,7 @@
 
 ![](assets/p013-f01.webp)
 
-## **1** **Introduction**
+## 1 Introduction
 
 In 2021, following request from the Minister for Transport, Transport Infrastructure Ireland (TII), on behalf of the Department of Transport, initiated a project to develop a plan for a new National Cycle Network (NCN). TII's remit included the development of a plan for an inter-urban cycle network (incorporating the regional and national greenways network, as appropriate), with a view to facilitating greater cycling and walking amongst leisure users, tourists, and commuters. The development of a national-scale cycle network has taken on greater significance in the context of national policies which recognise Ireland's declaration of a Climate Emergency in 2019. In particular, the State's legally binding commitment under the Climate Action and Low Carbon Development (Amendment) Act 2021 to pursue and achieve a target of net-zero greenhouse gas emissions no later than 2050 (i.e. our National Climate Objective). This is further emphasised by the carbon budget programme and sectoral emissions ceilings established by Government to ensure 51% GHG emissions abatement by 2030.
 
@@ -10,7 +10,7 @@ In line with these national commitments, the Climate Action Plan 2023 highlights
 
 To support these targets, the NCN Plan has been designed to connect urban areas to each other and to strategic destinations (including transport hubs, centres of education, centres of employment, leisure destinations, and tourist destinations). Its development has been informed by an understanding of future users needs through an iterative process of consultation and collaboration with relevant stakeholders and delivery partners; particularly the Department of Transport (DoT), the National Transport Authority (NTA), and local authorities, and through consultation with other key stakeholders and with the public.
 
-## **1.1** **NCN Scoping Study**
+### 1.1 NCN Scoping Study
 
 A National Cycle Network Scoping Study undertaken by the National Roads Authority (now TII) in 2010 identified and mapped a proposed national cycle network. The study involved detailed engagement with numerous stakeholders and local authorities nationally and proposed national cycling route corridors. The approach and findings of this study provide valuable insights which are still applicable.
 
@@ -18,7 +18,7 @@ As part of the development of the NCN Plan, a review of the 2010 National Cycle 
 
 The purpose of the 2010 Scoping Study was to outline the reasoning behind selecting specific route corridors in the 2010 proposed NCN. The study included a route corridor assessment and proposed network, illustrated in Figure 1.1. The study outlined the following vision for a National Cycling Network:
 
-"*Develop a National Cycle Network that will allow users to cycle between the main urban areas* *throughout the country. The network will be built to best practice standard, follow routes that maximise* *the number of potential users and its attractiveness to users, facilitate access for all, and ensure that* *short and long trips can be engaged in. The routes will, where possible, avail of existing routes and State**owned lands, share use with walking and form the basis for linkages to more comprehensive rural and* *urban local networks*".
+"*Develop a National Cycle Network that will allow users to cycle between the main urban areas throughout the country. The network will be built to best practice standard, follow routes that maximise the number of potential users and its attractiveness to users, facilitate access for all, and ensure that short and long trips can be engaged in. The routes will, where possible, avail of existing routes and Stateowned lands, share use with walking and form the basis for linkages to more comprehensive rural and urban local networks*".
 
 Although the scope and structure of the NCN Scoping Study and the NCN Plan do not match precisely, many of the elements from the Scoping Study have an equivalent element in the NCN Plan, as summarised in Table 1.1. Comparison between the various elements illustrates a high-level of compatibility between the 2010 Scoping Study and the current NCN Plan. Both aim to attract as many leisure cyclists and commuters as possible, maximising the extent of off-road facilities, while utilising as much existing infrastructure as possible.
 

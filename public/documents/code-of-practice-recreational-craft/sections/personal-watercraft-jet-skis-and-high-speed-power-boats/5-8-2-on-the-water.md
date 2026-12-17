@@ -9,6 +9,6 @@
 - Do not overload the craft these craft are designed for a maximum number of persons. If the boat is CE marked, this number will be indicated on the CE plate on the transom;
 - Secure all boat equipment correctly;
 
-**A person under the age of 12**  **years should not operate or**  **control a craft with an engine**  **rating of more than 5 hp (3.7 kW).**
+**A person under the age of 12 years should not operate or control a craft with an engine rating of more than 5 hp (3.7 kW).**
 
 Attention is also drawn to the recommended minimum safety equipment to be carried on boats as set out in Table E to Chapter 2 of this Code. Owners are encouraged to equip boats to a higher standard.

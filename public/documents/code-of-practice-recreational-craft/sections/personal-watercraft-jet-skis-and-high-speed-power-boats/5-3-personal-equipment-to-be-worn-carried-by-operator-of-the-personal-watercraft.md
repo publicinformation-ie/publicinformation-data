@@ -6,4 +6,4 @@
 - A suitable helmet, preferably fitted with facial protection, if operating offshore or involved in wave jumping.
 - Goggles are recommended, especially for salt water riding.
 
-**All persons on board a jet ski must**  **wear a personal flotation device**  **(PFD) or a lifejacket.**
+**All persons on board a jet ski must wear a personal flotation device (PFD) or a lifejacket.**

@@ -23,8 +23,6 @@ February 2023
 | Rev. | Status | Date | Author | Reviewed By | Approved By |
 | --- | --- | --- | --- | --- | --- |
 | 1 |  | 08/02/2023 | FO'D, NF | JS | HC |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
 
 ![](assets/p002-f01.webp)
 

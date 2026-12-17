@@ -2,7 +2,7 @@
 
 The vision for the Region is a growth that is sustainable, competitive, inclusive and resilient. This requires the development of a strong economic base that is supported by enterprise, innovation and skills. The aim is for a vibrant and diversified enterprise base with strong and healthy clusters bringing disruptive technology innovations to national and global markets, with a responsive and efficient labour market.
 
-**Clustering:** These are initiatives that create, maintain, or upgrade an economic stronghold, by strengthening linkages or facilitating collective action to improve the cluster-specific business environment. Modern cluster policies aim to put in place a favourable business ecosystem for innovation and entrepreneurship in which new players can emerge and thus support the development of new industrial value chains and emerging industries. Clusters are more a reflection of cross-industry linkages and 'related diversification' than of narrow specialisation23. Clusters in the vast majority of cases are not 'created', rather they emerge, because different locations provide different types of opportunities for specific companies to invest, succeed and grow. Clusters are the result of a cumulative process, take a long time to develop and are inherently unpredictable. Nevertheless, the State can play a facilitative and supportive role. There is potential to further strengthen collaboration and clustering activities between foreign and Irish owned enterprises, and between enterprises, Higher Education Institutions (HEIs), and the research base.
+**Clustering:** These are initiatives that create, maintain, or upgrade an economic stronghold, by strengthening linkages or facilitating collective action to improve the cluster-specific business environment. Modern cluster policies aim to put in place a favourable business ecosystem for innovation and entrepreneurship in which new players can emerge and thus support the development of new industrial value chains and emerging industries. Clusters are more a reflection of cross-industry linkages and 'related diversification' than of narrow specialisation<sup>23</sup>. Clusters in the vast majority of cases are not 'created', rather they emerge, because different locations provide different types of opportunities for specific companies to invest, succeed and grow. Clusters are the result of a cumulative process, take a long time to develop and are inherently unpredictable. Nevertheless, the State can play a facilitative and supportive role. There is potential to further strengthen collaboration and clustering activities between foreign and Irish owned enterprises, and between enterprises, Higher Education Institutions (HEIs), and the research base.
 
 With immediate challenges emerging such as global issues and potential vulnerabilities within Ireland's enterprise base, this RSES adopts a threefold approach:
 
@@ -18,7 +18,7 @@ Orderly Growth: Though the identification of locations for strategic employment 
 
 Smart specialisation focuses on boosting productivity, regaining lost competitiveness, increasing export intensity and diversity of markets, taking measures to improve our attractiveness as a location for investment either national or foreign, and to increase our entrepreneurial activity. Smart specialisation also recognises that supporting strong and dynamic enterprises and investing in Science, Technology and Innovation will accelerate the economic and societal return on investment. Strengthening enterprise engagement with academic research and driving more commercialisation of publicly performed research is an essential component of supporting an innovative and enterprising economy.
 
-23 Smart Guide to Cluster Policy, Guidebook Series - How to support SME Policy from Structural Funds, European Commission, 2016. Much of the dynamism of clusters derives from 'economies of scope' rather than static 'economies of scale'.
+<sup>23 </sup>Smart Guide to Cluster Policy, Guidebook Series - How to support SME Policy from Structural Funds, European Commission, 2016. Much of the dynamism of clusters derives from 'economies of scope' rather than static 'economies of scale'.
 
 Placemaking: From an enterprise development perspective, investment in the creation of place is key to realising regional potential. Business leaders and entrepreneurs make the decision about where to establish, invest or expand. Internationally, and in Ireland, the trend is increasingly toward urban areas of scale and concentrations of economic activity. The global environment has become increasingly competitive - not only in terms of attracting Foreign Direct Investment (FDI), but also in terms of the challenges facing our Irish owned enterprises as they aim to gain a foot-hold in, or diversify their export markets. Entrepreneurs and Irish owned enterprises are increasingly mobile and they are making location choices in a global context. Indeed, many now face international competition on their doorstep, reinforcing the imperative to innovate and to invest in areas of the business that improve competitiveness. In addition and in line with RSO 2 of Compact Growth and Urban Regeneration, there is a need to reduce consistent poverty rates and deprivation indices in the Region and to avoid depopulation of the smaller towns and rural areas. Similarly, region-wide unemployment blackspots require attention by identifying and addressing their causes.
 
@@ -29,11 +29,11 @@ In general, companies are attracted to invest in locations where they can access
 ![](assets/p125-f01.webp)
 ![Figure 6.3. The Economic Strategy](assets/p126-f01.webp)
 
-### **Spatial Enterprise Strategy**
+### Spatial Enterprise Strategy
 
-## **Developing a Competitive and Resilient Economic Base**
+## Developing a Competitive and Resilient Economic Base
 
-### **Quality of Places: Creating the Right Environment**
+### Quality of Places: Creating the Right Environment
 
 Enterprise 2025 sets out a portfolio approach to sectoral development – recognising that sectors contribute in different ways in the economy, delivering value added, export growth and quality of employment throughout Ireland, see Figure 6.4.
 
@@ -53,9 +53,9 @@ The RSES will seek to encourage collaboration between industry and local stakeho
 ![Figure 6.5 EMRA's Enterprise Development and Innovation Assets Map](assets/p128-f01.webp)
 ![Figure 6.6 Dublin SPA's Enterprise Development and Innovation Assets Map](assets/p129-f01.webp)
 
-### **GUIDING PRINCIPLES**
+### GUIDING PRINCIPLES
 
-### **GUIDING PRINCIPLES**
+### GUIDING PRINCIPLES
 
 Guiding Principles for Investment Prioritisation in Placemaking for Enterprise Development
 
@@ -63,7 +63,7 @@ Guiding Principles for Investment Prioritisation in Placemaking for Enterprise D
 
 These considerations were used as principles to identify the locations for strategic employment development as set out in Chapter 4 People and Place and Chapter 5 for the MASP. Local authorities in development plans and through LECPs should apply the same principles.
 
-- Local authorities, REPs, and LECPs in their preparation of projects to bid for funds, shall give due regard to factors already identified as enablers of enterprise development24, that is availability of human capital, proximity to a third level institution, transport infrastructure; broadband infrastructure; and, a diverse local sectoral mix.
+- Local authorities, REPs, and LECPs in their preparation of projects to bid for funds, shall give due regard to factors already identified as enablers of enterprise development<sup>24</sup>, that is availability of human capital, proximity to a third level institution, transport infrastructure; broadband infrastructure; and, a diverse local sectoral mix.
 - Capacity of places needs to be considered, having regard to implications of commuting on quality of life.
 - Align to national strategy and approach for data centres – right location for use and energy demand.
 - There is opportunity for the health / wellbeing sector with new hospitals, for instance St James.
@@ -90,9 +90,9 @@ Planning to accommodate strategic employment growth at regional, metropolitan an
   particularly in metropolitan areas and large towns.
 - Within large urban areas where significant job location can be catered for through infrastructure servicing and proximity to public transport corridors.
 
-### **REGIONAL POLICY OBJECTIVES:**
+### REGIONAL POLICY OBJECTIVES:
 
-### **Competitive and Resilient Economic Base**
+### Competitive and Resilient Economic Base
 
 RPO 6.1: Support the national economic agencies, Local Enterprises Offices, Regional Enterprise Plan Steering Committees, local authorities and other relevant stakeholders, with their plans for job creation and enterprise development with an emphasis on:
 

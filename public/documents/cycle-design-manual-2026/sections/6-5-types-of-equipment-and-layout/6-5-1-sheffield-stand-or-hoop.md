@@ -28,9 +28,9 @@ Table 6.1 Layout dimensions for simple cycle stands.
 
 The advantages of a tubular stand are security, relative costeffectiveness, and stability for locked bikes. Two-point locking enables both wheels and the frame to be secured to the stand, increasing the amount of time required to steal a bike and thus decreasing the chances of a quick, opportunistic theft. Two-point locking also reduces the risk of single components being stolen, e.g. a wheel, as both wheels, and the frame, can be secured more easily.
 
-#### **Common Use**
+#### Common Use
 
-### **Layout of Sheffield stands**
+### Layout of Sheffield stands
 
 All types of location from individual on-street parking stands through to larger external and internal cycle parking areas.
 
@@ -43,8 +43,8 @@ Sheffield stands require at least 0.6 m clearance to walls/kerbs because the bic
 
 Two-tier racks as shown in Figure 6.8 offer around a third more cycle parking capacity within the same footprint. Two-tier cycle racks are suitable only for two-wheeled bicycles so alternatives for larger bicycles should also be provided. Some users will find it difficult to lift their bike from the floor onto the tray of the upper tier, although the mechanisms to lift and slide the stands into position are spring loaded or gas-assisted. The stands can be noisy in operation, which may be of concern in residential areas.
 
-#### **Layout of two-tier stands**
+### Layout of two-tier stands
 
 A clear space of about 2.0 m - 2.5 m (varies with design of the stand pivot) is needed in front of the stand to enable the cycle to be lined up and placed in the stand. Most designs allow for stands to be placed either at 90 degrees or 45 degrees to the aisle, so a minimum aisle width of 2.0 m to 2.5 m is acceptable. Two-tier stands require a ceiling height of at least 2.7 m, so may not fit in all older buildings or basement parking.
 
-### **Layout of lockers**
+### Layout of lockers

@@ -6,13 +6,13 @@ CAP21 sets out the initial pathway to decarbonising transport, and the publicati
 
 Comparing these targets relative to December 2021 fleet data, when there were 385,099 goods vehicles on the road, approximately 1,980 light goods vehicles were fully battery electric (BEV), or plug-in hybrid vehicles (PHEV) while there were around 90 low-emission HGVs on Irish roads. In both cases, these levels account for just 2 percent of the 2030 targets and significant uptake will be required over the coming years.
 
-### **Biofuels Obligation Scheme and Renewable & Advanced Fuels for Transport Policy** **Statement**
+### Biofuels Obligation Scheme and Renewable & Advanced Fuels for Transport Policy Statement
 
 Renewable transport fuels represent an important transitional measure on the pathway to a fully decarbonised fleet, and can help to deliver emissions abatement in road haulage, while improved technology options develop. The deployment of biofuels has been the primary mechanism used to date to increase the share of renewable energy in the transport sector. It has made a significant contribution to reducing emissions. In 2020, 239 million litres of biofuels replaced about 209 million litres of fossil fuels, avoiding approximately 520 KtCO2eq. of emissions.
 
 in CAP21 and under European obligations for renewable energy supply and use in transport.
 
-Commitments contained in the policy refer to increases in the supply of biofuels commencing in 2022, which for the haulage sector will relate to increases in the level of biodiesel use from approximately 7 percent (B7) to 20 percent (B20) levels by 2030; as well as a commitment to ensuring the maintenance of the highest standards of sustainability of the biofuel supply from source, and incentives to develop and supply a wider range of renewable fuels. The Policy Statement also provides a framework for an ongoing process of consultation and review regarding the longerterm changes proposed. HVO will be essential in meeting the B20 blending target in diesel, as it is a biofuel that can be blended in diesel beyond the B7 blend wall for biodiesel.
+Commitments contained in the policy refer to increases in the supply of biofuels commencing in 2022, which for the haulage sector will relate to increases in the level of biodiesel use from approximately 7 percent (B7) to 20 percent (B20) levels by 2030; as well as a commitment to ensuring the maintenance of the highest standards of sustainability of the biofuel supply from source, and incentives to develop and supply a wider range of renewable fuels. The Policy Statement also provides a framework for an ongoing process of consultation and review regarding the longer-term changes proposed. HVO will be essential in meeting the B20 blending target in diesel, as it is a biofuel that can be blended in diesel beyond the B7 blend wall for biodiesel.
 
 The Biofuels Obligation Scheme, administered by NORA, has been in place since 2010. Under the scheme, suppliers of certain fuels to the road transport market are required to include a certain proportion of biofuels, which must meet strict sustainability criteria, as part of their fuel mix. The scheme has been the primary policy measure used to increase the share of renewable energy in the transport sector and has also made a significant contribution to reducing greenhouse gas emissions. The current biofuel obligation rate (which will be renamed the renewable transport fuel obligation in 2023) for the 2022 obligation period is 13 percent by volume.
 
@@ -24,23 +24,23 @@ The Renewable Fuels for Transport Policy Statement, which was published by the M
 
 The continued contribution of biofuels towards Ireland's commitment to reduce greenhouse gas emissions will continue to be subject to analysis and review.
 
-### **Eco-Driving**
+### Eco-Driving
 
 Eco-driving is an important transitional measure to help to reduce emissions and fuel costs, as well as improving road safety and providing upskilling opportunities for HGV drivers. ICE engines are expected to make up the majority of the fleet until at least 2030 and soft measures such as eco-driving will play an important role in reducing emissions in the medium term. Stakeholder consultation carried out during a Department of Transport and TII cosponsored freight decarbonisation study also
 
-identified eco-driving as a possible way of reducing carbon emissions from Irish HDVs. Eco-driving is the practice of driving in a way that minimises fuel consumption and the emission of carbon dioxide. Fuel costs are a significant expense, accounting for between 35-40 percent of operating costs for vehicles16, with lower fuel burn also helping businesses and private motorists to reduce running costs. the HGV sector, it is implemented through driver training, supported by the use of telematics
+identified eco-driving as a possible way of reducing carbon emissions from Irish HDVs. Eco-driving is the practice of driving in a way that minimises fuel consumption and the emission of carbon dioxide. Fuel costs are a significant expense, accounting for between 35-40 percent of operating costs for vehicles<sup>16</sup>, with lower fuel burn also helping businesses and private motorists to reduce running costs. the HGV sector, it is implemented through driver training, supported by the use of telematics
 
-15 Review of Requirements and Constraints on Biofuels in Ireland
+<sup>15 </sup>Review of Requirements and Constraints on Biofuels in Ireland
 
-16 FTAI - Managers Guide to Distribution Costs 2022
+<sup>16</sup> FTAI - Managers Guide to Distribution Costs 2022
 
 implemented and on the adoption of eco-driving techniques by individual drivers. Eco-driving is among the climate mitigation measures being supported by the Climate Action Fund through the Three County Energy Agency's 'Greener HGVs' project which offers a grant of up to 30 percent of the cost of installing smart telematics hardware and software in eligible vehicles.
 
 to track vehicle speeds, stop-start patterns, and fuel consumption.
 
-As well as cost efficiency and roads safety cobenefits, international research, and a recently published Department of Transport co-funded study17 indicate that eco-driving can generate possible carbon savings of between 2 percent and 15 percent, depending on the types of programmes
+As well as cost efficiency and roads safety co-benefits, international research, and a recently published Department of Transport co-funded study<sup>17</sup> indicate that eco-driving can generate possible carbon savings of between 2 percent and 15 percent, depending on the types of programmes
 
-## **Incentivising Fleet Transition – the Alternative Fuels Heavy Duty Vehicle Grant** **Scheme**
+## Incentivising Fleet Transition – the Alternative Fuels Heavy Duty Vehicle Grant Scheme
 
 While the public consultation on this Strategy saw calls for Government to support the replacement of older, more polluting vehicles in the current commercial fleet with more modern EURO VI (and future EURO VII) diesel alternatives, it must be noted that Ireland is subject to strict European mandates on the elimination and phase-out of fossil fuel subsidies. The clear direction of European policy is away from supports for diesel powered vehicles and any proposed schemes would be highly unlikely to be approved under recently revised State Aid Guidelines. However, the transition to electric vehicles is expected to take time in the Heavy Goods Freight sector and ICE vehicles will continue to make up the majority of the fleet in the medium term.
 
@@ -54,17 +54,17 @@ It should be noted that due to expected changes in European Commission 'State Ai
 
 In 2022, grant support was available for the purchase of AFHDVs of the following fuel types
 
-### **The Low Emission Vehicle Toll Incentive or 'LEVTI' Scheme**
+### The Low Emission Vehicle Toll Incentive or 'LEVTI' Scheme
 
 The Low Emission Vehicle Toll Incentive or 'LEVTI' Scheme, which offers toll discounts for alternatively-fuelled vehicles, was introduced in July 2018. It is expected to run until 31 December 2022, or up until it has supported a maximum of 50,000 Low Emission Vehicles. Alternatively-
 
 fuelled heavy-duty vehicle technologies eligible for support under the Scheme in 2022 included CNG, FCEV and battery electric technologies. Eligible vehicles can qualify for up to a 50 percent discount on tolls up to an annual cap of €1,000.
 
-### **Zero Emission Vehicles Ireland**
+### Zero Emission Vehicles Ireland
 
-- Ӄ Vehicles: incentivising uptake of electric cars, taxis, light goods vehicles and low- and zeroemission heavy goods vehicles.
+- Ӄ Vehicles: incentivising uptake of electric cars, taxis, light goods vehicles and low- and zero-emission heavy goods vehicles.
 - Ӄ Infrastructure: delivering the infrastructure to support the uptake of EVs.
-- Ӄ Engagement: leading on public and stakeholder engagement in relation to electric and zeroemission vehicles.
+- Ӄ Engagement: leading on public and stakeholder engagement in relation to electric and zero-emission vehicles.
 
 The Zero Emission Vehicles Ireland (ZEVI) office was launched in July 2022 and will have an important role in facilitating the haulage sector's transition to a low-carbon future.
 
@@ -74,11 +74,11 @@ Key mechanisms that can help to decarbonise road freight are already being imple
 
 Ӄ Strategy and policy: overall ZEVI strategy, crossdepartmental working groups such as the Electric Vehicle Policy Pathway Group, coordinating activity in relation to regulation and taxation for EVs, coordination and monitoring of EV targets, input to Climate Action Plans, management of EU files.
 
-### **Global Memorandum of Understanding on Zero Emission Medium and Heavy-Duty** **Vehicles**
+### Global Memorandum of Understanding on Zero Emission Medium and Heavy-Duty Vehicles
 
 Accelerating the replacement of older, more polluting ICE vehicles in the commercial fleet will be key to the sector's decarbonisation. An important aspect of this, as indicated in the feedback received during the public consultation for this Strategy, is for Government to set out a clear policy signal to both industry and the major OEMs regarding the level of future demand and supports that can be expected.
 
-100 percent by 2040. Average sales of MHDV over the period 2014-2021 (weights >3,500 kg) suggest an average of 2,700 new registrations per annum. An assumption of 10 percent growth in sales to 2030 would see new registrations of approximately 3,000 per year, approximately 900 of MHDVs sold in 2030 would therefore be required to be zeroemission in order to comply with the MoU's 30 percent target. It is important to note that the target figure of 900 would include sales of new buses.
+100 percent by 2040. Average sales of MHDV over the period 2014-2021 (weights >3,500 kg) suggest an average of 2,700 new registrations per annum. An assumption of 10 percent growth in sales to 2030 would see new registrations of approximately 3,000 per year, approximately 900 of MHDVs sold in 2030 would therefore be required to be zero-emission in order to comply with the MoU's 30 percent target. It is important to note that the target figure of 900 would include sales of new buses.
 
 Building on similar declarations that were made at COP26 on achieving an accelerated deployment of zero-emission passenger and light-duty vehicles, Ireland joined like-minded states at COP27 in the signing of a Global Memorandum of Understanding (MoU) on Zero-Emission Medium and Heavy-Duty Vehicles.
 
@@ -86,7 +86,7 @@ This signal gives Irish haulage and logistics operators greater clarity for thei
 
 This MoU sets out a global commitment to achieve a minimum of 30 percent of all new MHDV sales (bus and truck) to be zero-emission by 2030 and
 
-### **Improving Urban Logistics and Last-Mile Delivery**
+### Improving Urban Logistics and Last-Mile Delivery
 
 As in passenger transport, enabling the freight sector and businesses to avail of cleaner and more efficient delivery alternatives will be necessary to reduce Ireland's transport emissions and meet climate goals as well as meeting industry concerns about unnecessary delays and providing certainty
 
@@ -102,7 +102,7 @@ A number of local authorities have also initiated e-cargo bike pilot schemes and
 
 Electrification is already a commercially viable option for last-mile deliveries in towns and urban centres and An Post has demonstrated the benefits that can be realised by businesses who make this shift. Recognised as the first postal service in the world to attain zero-emission delivery status in
 
-### **Project SENATOR**
+### Project SENATOR
 
 The schemes aim to provide a framework for cities to follow to ensure that urban freight logistics are sustainable in the long run.
 
@@ -110,7 +110,7 @@ Dublin has been chosen as one of two 'Urban Living Lab' cities for the SENATOR U
 
 Within Dublin, the project partners aim to improve the liveability of the city by dealing with traffic congestion due to commercial vehicles, inefficient use of loading bays and an inefficient urban logistics system. The trial will take place in retail and commercial districts in Dublin city centre where space for deliveries and commercial vehicles is limited and at a premium.
 
-### **CountEmissions EU**
+### CountEmissions EU
 
 initiative aims to provide a common framework for calculating GHG emissions of transport operations in the freight and passenger transport sectors.
 
@@ -122,7 +122,7 @@ Door-to-door transport and logistics operations are usually very complex due to 
 
 One such instrument is greenhouse gas (GHG) emissions accounting, which generates, shares and compares emissions data of both unimodal and multimodal transport activities and operations. This can incentivise companies, customers, and passengers to take up more environmentally friendly and efficient transport solutions. This
 
-### **Feature Piece – Decarbonisation in Practice**
+### Feature Piece – Decarbonisation in Practice
 
 Many freight decarbonisation technologies and innovations are being trialled across Ireland, Europe, and further afield. Examples of some of the technologies introduced and their trials are detailed below.
 

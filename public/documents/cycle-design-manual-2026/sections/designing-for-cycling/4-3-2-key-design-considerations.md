@@ -1,6 +1,6 @@
 # Key design considerations
 
-## **Safety**
+## Safety
 
 The recommended layouts are divided into three categories based on the crossing set back distance from the main road as shown in Table 4.22:
 
@@ -11,7 +11,7 @@ Table 4.22: Types of crossing set backs.
 | Crossing Type | Description |
 | --- | --- |
 | Full Set Back (TL401) | Crossing is set back 5 meters from the road edge |
-| Partial Set Back (TL402) | Crossing is set back 1-5 meters from the road edge | |
+| Partial Set Back (TL402) | Crossing is set back 1-5 meters from the road edge |
 | No Set Back (TL403 and TL405) | Crossing is located within 1 m of the road edge |
 
 - **»** the potential for conflict is minimised, and
@@ -19,7 +19,7 @@ Table 4.22: Types of crossing set backs.
 
 Importantly, junction layouts should also feel safe to use for cyclists of all ages and abilities. If junctions are not perceived to be safe, this will likely be a barrier to new and less confident cyclists. Minimising the exposure to vehicular traffic will be a key aspect in this regard.
 
-## **Directness**
+## Directness
 
 Figures 4.73 to 4.75 illustrate the different types of crossing set back.
 

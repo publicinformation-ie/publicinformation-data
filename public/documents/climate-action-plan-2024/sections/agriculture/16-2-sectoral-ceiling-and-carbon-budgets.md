@@ -1,6 +1,6 @@
 # Sectoral Ceiling and Carbon Budgets
 
-The first carbon budget allocates 106 MtCO2eq. for the agriculture sector over the fiveyear period of 2021 to 2025. Provisional data from the EPA indicates that 46.96 MtCO2eq. of this budget has already been used in 2021-22. Therefore, the sector now needs to reduce emissions by, on average, 8.3% annually for 2023, 2024 and 2025 in order to remain within the first carbon budget allocation.
+The first carbon budget allocates 106 MtCO2eq. for the agriculture sector over the five-year period of 2021 to 2025. Provisional data from the EPA indicates that 46.96 MtCO2eq. of this budget has already been used in 2021-22. Therefore, the sector now needs to reduce emissions by, on average, 8.3% annually for 2023, 2024 and 2025 in order to remain within the first carbon budget allocation.
 
 Table 16.3 – Required Level of Decarbonisation for Carbon Budgets 1 and 2
 

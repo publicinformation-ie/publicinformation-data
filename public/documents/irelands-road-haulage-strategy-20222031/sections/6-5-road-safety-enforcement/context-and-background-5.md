@@ -2,7 +2,7 @@
 
 ![](assets/p069-f02.webp)
 
-## **Road Safety Strategy**
+## Road Safety Strategy
 
 In 2021, the Government introduced Ireland's fifth Road Safety Strategy (RSS) to cover the period 2021-2030. The aim of the RSS is to make roads safer and to reduce deaths and serious injury on Irish roads by 50 per cent over the next 10 years. This is the first step in Ireland towards pursuing "Vision Zero", which seeks no road deaths or serious injuries by 2050. "Vision Zero" is a commitment in Ireland's Programme for Government 2020 and it is also embedded in the EU's Road Safety Policy Framework 2021-2030. The importance of aligning this Strategy with the RSS was a clear request from the Public Consultation.
 
@@ -22,11 +22,11 @@ Safe work-related road use involves the planned, systematic safety management of
 
 Each of the seven safe system priority areas (SSPAs) is important for road freight transport but the SSPA addressing safe work-related road use is of particular relevance.
 
-A number of high impact actions and support actions have been identified as key to improving safe workrelated road use. Several of the key suggestions made during the first public consultation on the haulage Strategy align with the high impact actions
+A number of high impact actions and support actions have been identified as key to improving safe work-related road use. Several of the key suggestions made during the first public consultation on the haulage Strategy align with the high impact actions
 
 and support actions of the Road Safety Strategy. The status of these actions, underway or in planning, is set out in the sections that follow.
 
-## **Vulnerable Road Users**
+## Vulnerable Road Users
 
 Road safety measures should consider the danger to vulnerable road users from HGVs. An increase in active travel can be of significant benefit to professional drivers. Each pedestrian and cyclist reduces the number of cars using road space and reduces the requirement for on street parking.
 
@@ -36,9 +36,9 @@ The standard requires operators of vehicles over 12 tonnes to obtain a safety pe
 
 However, measures are needed to reduce risk to vulnerable users and among those introduced in other jurisdictions include the 'Direct Vision Standard' in London City. 'Direct Vision Standard' is a rating system that measures a driver's ability to see from the cab of an HGV. The level of visibility
 
-## **Feature Piece – Industry Road Safety Standards**
+## Feature Piece – Industry Road Safety Standards
 
-## **FTA Ireland TruckSafe™**
+## FTA Ireland TruckSafe™
 
 FTAI has developed and implemented an industry standard which audits operational compliance in the areas of road safety, haulage operations, roadworthiness, working time and environmental efficiencies.'
 

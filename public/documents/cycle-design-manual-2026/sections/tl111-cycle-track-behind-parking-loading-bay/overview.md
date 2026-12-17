@@ -2,7 +2,7 @@
 
 ![](assets/p213-f01.webp)
 
-## **NOTES:**
+## NOTES:
 
 - 1. Applies to standard or stepped cycle tracks.
 - 2. Cycle track width as per width calculator.
@@ -18,9 +18,9 @@
 
 ![](assets/p213-f02.webp)
 
-## **KEY DIMENSIONS**
+## KEY DIMENSIONS
 
-## **KEY FEATURES**
+## KEY FEATURES
 
 **d** Accessible parking width 3.6m (NOTE: Accessible parking is better located away from moving traffic streams, e.g. on a side street, nearest the main destinations)
 
@@ -32,7 +32,7 @@ d
 
 Red blister tactile
 
-## **ROAD MARKINGS** **(Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
 a b c
 

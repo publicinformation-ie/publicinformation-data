@@ -5,7 +5,7 @@
 
 ## ¨ **1.1 General**
 
-### ¨ **1.3 Relationship** **with Other Design** **Standards and** **Guidelines**
+### ¨ **1.3 Relationship with Other Design Standards and Guidelines**
 
 Typical layout drawings are provided in the appendix to assist designers. The layouts are numbered TL101, TL102 etc. and have been cross referenced and hyperlinked throughout the manual in the relevant sections.
 

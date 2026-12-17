@@ -4,11 +4,11 @@ The NCN Plan has been developed to aid the coordination and consistency of the N
 
 ![](assets/p062-f01.webp)
 
-### **7.5** **NCN Implementation Risks**
+## 7.5 NCN Implementation Risks
 
 There is a range of potential issues that could either delay implementation of the NCN Plan, drive up programme cost, or ultimately compromise the prospects of implementation completely. Whichever entity is ultimately given responsibility for implementation of the NCN Plan will need to ensure that wider risks to the overall delivery programme are managed centrally. Furthermore, that each individual project should also have its own risk register, which will identify project-specific risks and associated mitigation measures.
 
-## **7.6** **Environmental Assessment**
+## 7.6 Environmental Assessment
 
 All future NCN projects will be subject to the planning and environmental processes before advancing to construction. In this regard, specific points identified in the SEA / AA for inclusion in the NCN Plan are outlined below.
 

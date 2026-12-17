@@ -19,6 +19,6 @@
 | Compass |  |
 | Chart of sea area |  |
 
-## **5.6 National Association**
+## 5.6 National Association
 
 Irish Sailing is the national governing body for PWCs in Ireland (see Appendix 10 for contact details).

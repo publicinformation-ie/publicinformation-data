@@ -1,6 +1,6 @@
 # Inboard engine operation and maintenance
 
-## **The following maintenance** **of a vessel's rigging should be** **undertaken:**
+## The following maintenance of a vessel's rigging should be undertaken:
 
 On craft fitted with inboard engines, prior to proceeding to sea the following procedures should be undertaken:
 

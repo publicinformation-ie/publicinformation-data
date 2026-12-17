@@ -4,4 +4,4 @@ The utilisation of cyclist dismount signage, as per Figure 4.12, is a departure 
 
 ![](assets/p047-f01.webp)
 
-**Figure 4.12** **Examples of TSM Cyclist Dismount**
+**Figure 4.12 Examples of TSM Cyclist Dismount**

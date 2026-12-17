@@ -15,7 +15,7 @@ EPA projections indicate that sector will achieve in the range of 6.4 to 7.1 Mt 
 ![](assets/p017-f01.webp)
 ![](assets/p017-f02.webp)
 
-## **Legacy Actions**
+## Legacy Actions
 
 - Publish a roadmap to phase out fossil fuel heating systems in all buildings
 - Publish a National Heat Policy Statement

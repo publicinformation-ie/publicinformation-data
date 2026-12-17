@@ -94,7 +94,6 @@ The Department of the Taoiseach oversees the reporting process that monitors the
 | DART | Dublin Area Rapid Transit |
 | DAFM | Department of Agriculture, Food and Marine |
 | D/Education | Department of Education |
-|  |  |
 | DEAP | Dwelling Energy Assessment Procedure |
 | DECC | Department of the Environment, Climate and Communications |
 | DESS | Decarbonised Electricity System Study |
@@ -297,7 +296,7 @@ Theme:
 
 ##### 2025 KPI:
 
-**2026 Abatement Potential:** 0.3 Mt CO2eq.
+**2026 Abatement Potential:** 0.3 Mt CO<sub>2</sub>eq.
 
 Standards and Regulations
 
@@ -314,13 +313,13 @@ Measure: Standards and Regulations
 
 ###### 2025 KPI:
 
-#### **2026 Abatement Potential:**
+#### 2026 Abatement Potential:
 
 Decarbonisation of Public and Commercial Heating
 
 Support the delivery of savings of 0.375MtCO\_2eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
 
-0.375 Mt CO2eq.
+0.375 Mt CO<sub>2</sub>eq.
 
 ###### Note:
 
@@ -343,7 +342,7 @@ Support the delivery of savings of 0.375MtCO\_2eq. in public and commercial buil
 
 Decarbonisation of Public and Commercial Heating
 
-0.375 Mt CO2eq.
+0.375 Mt CO<sub>2</sub>eq.
 
 ###### Note:
 
@@ -367,9 +366,8 @@ Measure: Driving Demand and Activity
 
 #### **Theme:** Carbon Pricing and Cross-Cutting Policies
 
-|  |  | | | | | | |
-| --- | --- | --- | --- | --- | --- | --- | --- |
 | Action Number | Action | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
+| --- | --- | --- | --- | --- | --- | --- |
 | CP/25/1 | Prepare Social Climate Plan for Ireland in line with EU Social Climate Fund Regulation | Government approval | Submission of Plan to Commission for review | Q2 2025 | DECC | All relevant Departments |
 | CP/25/2 | Expand the Department of Finance's green budgeting methodology from a tax perspective to include all six EU Taxonomy for Sustainable Activities based on the EU Green Budgeting Reference Framework and the OECD Green Budgeting Framework | As per Headline Action | Updated green budgeting analysis as part of Budget 2026 | Q4 2025 | DFIN | DFIN, Revenue Commissioners, CSO |
 | CP/25/3 | Develop 'green budgeting' analysis of expenditure allocations to align with performance reporting | As per Headline Action | Publication of green budgeting analysis in the Revised Estimates Volume and integration of systems of budgetary allocation, climate and environmental expenditure identification, and performance reporting | Q4 2025 | DPENDR | All Departments |
@@ -419,9 +417,9 @@ Measure: Driving Demand and Activity
 
 Theme:
 
-50-55% share of carbon neutral heating in total fuel demand1
+50-55% share of carbon neutral heating in total fuel demand<sup>1</sup>
 
-0.6 MtCO2eq.
+0.6 MtCO<sub>2</sub>eq.
 
 Carbon-neutral Heating
 
@@ -432,13 +430,12 @@ Measure: Carbon-neutral Heating
 | IN/25/1 | Enterprise agencies to focus on and prioritise high impact projects with higher decarbonisation potential as part of their ongoing engagement strategy with clients | As per headline action | Publish annual spending by enterprise agencies on client decarbonisation projects under Environmental Aid Programme and Green Transition Fund | Q4 2025 | DETE | EI, IDA |
 | IN/25/2 | Analyse the price differential between the price of fossil fuels and the price of renewables, examining options that may incentivise electrification of heat | As per headline action | Raise topic and progress potential solutions through the Heat and Built Environment Taskforce | Q3 2025 | DETE | DECC |
 
-1 Carbon neutral heating includes substitution of fossil-fuel heating (e.g., electrification and biomass) and excludes the use of zero-emission gas (e.g., biomethane blending). The abatement figure is updated as a correction to the CAP23 abatement potential to reflect the abatement potential related to a 50-55% share of carbon neutral heating in total fuel demand.
+<sup>1 </sup>Carbon neutral heating includes substitution of fossil-fuel heating (e.g., electrification and biomass) and excludes the use of zero-emission gas (e.g., biomethane blending). The abatement figure is updated as a correction to the CAP23 abatement potential to reflect the abatement potential related to a 50-55% share of carbon neutral heating in total fuel demand.
 
 | Theme: | 2025 KPI: | 2026 Abatement Potential: |
 | --- | --- | --- |
 | Construction Materials | Decrease embodied carbon in construction materials produced | 0.4 MtCO₂eq. |
 |  | and used in Ireland by 10% through product substitution |  |
-|  |  |  |
 
 **Measure:** Construction Materials
 
@@ -484,7 +481,7 @@ Communications and Engagement
 
 Total Vehicle Kilometres, Fuel Usage, and Sustainable Transport Mode Share
 
-Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 Measure: Communications & Engagement
 
@@ -499,7 +496,7 @@ Theme:
 
 2025 KPI:
 
-Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 Communications and Engagement
 
@@ -521,7 +518,7 @@ Policy Pathways
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
-Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 #### **Measure:** Recalibrating Policy Pathways
 
@@ -539,7 +536,7 @@ Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainabl
 Sustainable Transport/
 Demand Management
 
-Measures: 0.7 Mt CO2eq.
+Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 **Measure:** Enhanced Governance & Accelerating Implementation
 
@@ -553,7 +550,7 @@ Measures: 0.7 Mt CO2eq.
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
-Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 **Measure:** Active Travel Infrastructure Programme
 
@@ -567,7 +564,7 @@ Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt 
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
-Measures: 0.7 Mt CO2eq.
+Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 Measure: Smart, Shared and Integrated Mobility
 
@@ -581,7 +578,7 @@ Measure: Smart, Shared and Integrated Mobility
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
-Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 **Measure:** Major Public Transport Infrastructure Programme
 
@@ -592,7 +589,7 @@ Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt 
 
 2025 KPI:
 
-2025 Abatement Potential: Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+2025 Abatement Potential: Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
@@ -612,7 +609,7 @@ Theme: Shift
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
-Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO2eq.
+Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 Mt CO<sub>2</sub>eq.
 
 **Measure:** Decarbonising Public Transport
 

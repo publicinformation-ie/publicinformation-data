@@ -10,7 +10,7 @@ A single closure may not appear to have these impacts but the cumulative effects
 
 In the same manner, overgrowth is a deterrent to users. Vegetation can hide the link from public view, cause darkness and provide cover for antisocial behaviour to go undetected. A person entering a laneway, for example, who cannot see into the space, may be deterred as they do not know what or who is in there. The removal of overgrowth which does this, or its reduction to beneath eye level, should be considered in all instances.
 
-### 4.3 Alternative Approach
+## 4.3 Alternative Approach
 
 Allied to the provision of lighting and removal of overgrowth, the widening of the entrances to the link, if the link is a laneway, helps with visibility and passive supervision, as more passers-by will be able to see into the link, deterring anti-social behaviour.
 
@@ -26,7 +26,7 @@ In extreme cases, CCTV may also be considered as a measure to promote a link as 
 - ` Upgrade of existing surface materials; and
 - ` Action against littering and dumping.
 
-The overarching measure, however, relates to community engagement and the type of "buyin" referred to in Section 6.1.4. The advantages of permeability must be placed to the fore in any consultations in advance of a link closure. These may be described as follows:
+The overarching measure, however, relates to community engagement and the type of "buy-in" referred to in Section 6.1.4. The advantages of permeability must be placed to the fore in any consultations in advance of a link closure. These may be described as follows:
 
 - ` Access to local services will remain easier for those without cars, helping to overcome a key element of social exclusion;
 - ` Those with access to cars may be more likely to walk and cycle if a link is maintained and enhanced;
@@ -51,7 +51,7 @@ If the community supports a link and sees the benefits of its maintenance, the u
 
 This guide sets out each step in the process of implementing permeability schemes in existing urban areas, under the following headings, elaborated upon below:
 
-Part II of this document comprises a step-bystep guide devised in partnership between AECOM and South Dublin County Council for the implementation of permeability schemes. This approach is complemented by a toolkit set out in the appendix. While the NTA has incorporated this approach into this guidance, it should be regarded as one of a number of ways in which to assess a scheme. There are alternative approaches, particularly in the area of GIS analysis and the NTA will collaborate with implementing agencies in order to devise the most appropriate method of analysis for a particular project.
+Part II of this document comprises a step-by-step guide devised in partnership between AECOM and South Dublin County Council for the implementation of permeability schemes. This approach is complemented by a toolkit set out in the appendix. While the NTA has incorporated this approach into this guidance, it should be regarded as one of a number of ways in which to assess a scheme. There are alternative approaches, particularly in the area of GIS analysis and the NTA will collaborate with implementing agencies in order to devise the most appropriate method of analysis for a particular project.
 
 - ` Scheme Identification
 - ` Scheme Appraisal

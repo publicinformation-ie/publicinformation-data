@@ -2,7 +2,7 @@
 
 ![](assets/p049-f01.webp)
 
-now. The proposed approach to decarbonising the island's railway is therefore based on **proven, available**  **solutions.** At the time of writing, the strategic options available for decarbonising the island's railways that appear to be most viable are:
+now. The proposed approach to decarbonising the island's railway is therefore based on **proven, available solutions.** At the time of writing, the strategic options available for decarbonising the island's railways that appear to be most viable are:
 
 Both jurisdictions on the island of Ireland are committed to achieving net-zero carbon emissions by 2050. Rail has
 
@@ -22,25 +22,25 @@ There is a wide range of emerging technologies under development that could, in 
 
 Based on the opportunities and limitations presented by the technological options outlined above, the Review has attempted to define which sections of the railway network are best suited to electrification, battery electric, hydrogen, and multiple options.
 
-- **Hybrid trains are likely to be needed**  **while the network electrifies.** Hybrid trains can operate on electric and nonelectric railways, whereas electric only vehicles can only operate when endto-end routes are electrified. Most hybrid trains produced today run under diesel and electric traction, but future trains may include hydrogen traction. Ultimately, the goal should be to eliminate diesel altogether. Hybrid trains are in high demand globally, so the market should be able to provide these for the island.
-- **OHLE Alternating Current (AC)**  **voltage is desirable for high-speed**  **operations.** The expanding DART network is powered by 1500V Direct Current (DC) OHLE and, while there are advantages in rolling out DART traction beyond Dublin, there are drawbacks to this approach. It is likely to cost more and may not deliver enough power to support 200km/h services, so it is likely that DART will operate to a different traction system to electric intercity services.
+- **Hybrid trains are likely to be needed while the network electrifies.** Hybrid trains can operate on electric and non-electric railways, whereas electric only vehicles can only operate when end-to-end routes are electrified. Most hybrid trains produced today run under diesel and electric traction, but future trains may include hydrogen traction. Ultimately, the goal should be to eliminate diesel altogether. Hybrid trains are in high demand globally, so the market should be able to provide these for the island.
+- **OHLE Alternating Current (AC) voltage is desirable for high-speed operations.** The expanding DART network is powered by 1500V Direct Current (DC) OHLE and, while there are advantages in rolling out DART traction beyond Dublin, there are drawbacks to this approach. It is likely to cost more and may not deliver enough power to support 200km/h services, so it is likely that DART will operate to a different traction system to electric intercity services.
 
-In general, it appears that OHLE is needed to deliver long-distance, highspeed passenger services, whereas alternative traction options may be more viable for slower and/or shorter journeys. This suggests OHLE should be considered the leading option for decarbonising corridors used by intercity services, while alternatives could be considered elsewhere. **Figure 9** shows how this approach might look if it were rolled out across the whole island.
+In general, it appears that OHLE is needed to deliver long-distance, high-speed passenger services, whereas alternative traction options may be more viable for slower and/or shorter journeys. This suggests OHLE should be considered the leading option for decarbonising corridors used by intercity services, while alternatives could be considered elsewhere. **Figure 9** shows how this approach might look if it were rolled out across the whole island.
 
 ### Further considerations
 
 There are further issues to consider, which will ultimately shape the island's approach to decarbonising the railway:
 
-- **The island will need a green**  **electricity grid to deliver a truly net****zero carbon railway.** The rail industry could support this process by investing in renewable power sources on their estates, switching to "green" energy providers, investing in low carbon vehicles (road, plant, and rail), and reducing the consumption of resources through moving to a circular economy.
-- **Delivering electrification will take**  **time** **and investment.** A rolling programme of electrification will require skills, capacity, robust supply chains, and certainty of long-term investment. Experience from overseas suggests a "stop-start" approach to electrification yields significantly higher unit costs than a steady, rolling programme.
+- **The island will need a green electricity grid to deliver a truly netzero carbon railway.** The rail industry could support this process by investing in renewable power sources on their estates, switching to "green" energy providers, investing in low carbon vehicles (road, plant, and rail), and reducing the consumption of resources through moving to a circular economy.
+- **Delivering electrification will take time and investment.** A rolling programme of electrification will require skills, capacity, robust supply chains, and certainty of long-term investment. Experience from overseas suggests a "stop-start" approach to electrification yields significantly higher unit costs than a steady, rolling programme.
 
 ![](assets/p050-f01.webp)
 
-### **Recommendations**
+### Recommendations
 
-- **Develop and implement an All-****Island** **Rail Decarbonisation**  **Strategy** **that, as a minimum,**  **includes an electrified intercity**  **network.** This should determine which decarbonisation solutions should be adopted for each part of the railway, recommend a common set of standards to be applied across the whole island, and provide a roadmap for decarbonising the railway by 2050.
-- **Develop plans to invest in the skills,**  **supply chains, and rolling stock to**  **deliver decarbonisation**. This will help control the costs of what is likely to be a significant long-term investment in the island's railways.
-- **Procure hybrid and electric rolling**  **stock in the medium term.** Given the long lead in times for the procurement and delivery of rolling stock, and its relatively long operational life, it is recommended that planning for electric and hybrid traction across the island should start soon.
+- **Develop and implement an All-Island Rail Decarbonisation Strategy that, as a minimum, includes an electrified intercity network.** This should determine which decarbonisation solutions should be adopted for each part of the railway, recommend a common set of standards to be applied across the whole island, and provide a roadmap for decarbonising the railway by 2050.
+- **Develop plans to invest in the skills, supply chains, and rolling stock to deliver decarbonisation**. This will help control the costs of what is likely to be a significant long-term investment in the island's railways.
+- **Procure hybrid and electric rolling stock in the medium term.** Given the long lead in times for the procurement and delivery of rolling stock, and its relatively long operational life, it is recommended that planning for electric and hybrid traction across the island should start soon.
 
 In summary, to achieve the decarbonisation Goals and Objectives of this Review, governments in both jurisdictions should:
 

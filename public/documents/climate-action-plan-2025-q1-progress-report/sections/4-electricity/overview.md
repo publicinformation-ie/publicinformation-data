@@ -18,9 +18,9 @@ Ireland's Final Greenhouse Gas Emissions in 2023 showed reductions in coal (-44%
 ![](assets/p013-f03.webp)
 ![](assets/p014-f01.webp)
 
-## **Powering Renewables**
+## Powering Renewables
 
-## **Key Performance Indicators / 2030 Targets**
+## Key Performance Indicators / 2030 Targets
 
 ![](assets/p014-f02.webp)
 ![](assets/p014-f03.webp)
@@ -63,7 +63,7 @@ All onshore and offshore RESS 2025 auctions completed and future RESS auction ca
 
 Develop consumer-led flexible demand processes
 
-### **Delayed CAP25 Q1 Action -** **EL/25/2**
+### Delayed CAP25 Q1 Action - EL/25/2
 
 ### Publish Long Duration Energy Storage (LDES) Procurement recommendations paper
 

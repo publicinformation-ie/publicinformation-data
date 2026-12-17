@@ -10,9 +10,9 @@ The main disadvantage of grade separated crossings are they tend to be more expe
 
 The required width for grade separated facilities will be primarily influenced by whether pedestrians and cyclists have their own designated space or whether the facility is shared.
 
-### **Segregated facilities**
+### Segregated facilities
 
-## **Shared facilities**
+## Shared facilities
 
 On busier urban routes with higher volumes of pedestrians and cyclists, the preference should be to maintain segregation between pedestrians and cyclists, similar to example shown in Figure 4.122.
 
@@ -28,7 +28,7 @@ surveillance. Meandering horizontal alignments like the example in Figure 4.124 
 
 ![Figure 4.124: Meandering access ramp to Dafne Schippers Bridge, Utrecht, Netherlands (Image: www.consultancy.uk).](assets/p152-f02.webp)
 
-### **Width of underpasses**
+### Width of underpasses
 
 At underpasses, widths greater than desirable minimums should be considered to increase the attractiveness of the facility and the amount of natural light in the structure.
 

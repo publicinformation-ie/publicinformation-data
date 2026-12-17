@@ -28,19 +28,19 @@ It is an ambition of the RSES to stimulate a greater number of start-ups, more e
 
 The Partnership Companies, Local Community Development Committees (LCDCs), Local Enterprise Centres and LECPs in rural areas should prioritise regeneration of town and village cores, promotion of local industry and enable the ambition of all places and enhance quality of life.
 
-## **CASE STUDY:**
+## CASE STUDY:
 
-## **Irish Rural Link Programme**
+## Irish Rural Link Programme
 
 Irish Rural Link (IRL), is a national network of organisations and individuals campaigning for sustainable rural development in Ireland and Europe. IRL, a non-profit organisation directly represents over 600 community groups and is a member of the Community and Voluntary Pillar of Social Partnership.
 
 While the RSES seeks to anticipate and plan for jobs growth and economic development, new and unexpected opportunities for enterprise development are likely to arise for particular locational reasons, such as local resources, skills, assets, innovation or quality of life.
 
-The network provides a structure through which rural groups and individuals, representing disadvantaged rural communities, can articulate their common needs and priorities, share their experiences and present their case to policy-makers at local, national and European Level. Projects include the Farm Safety Programme, National Rural Network and Local Public Banking and a number of EU funded projects.25
+The network provides a structure through which rural groups and individuals, representing disadvantaged rural communities, can articulate their common needs and priorities, share their experiences and present their case to policy-makers at local, national and European Level. Projects include the Farm Safety Programme, National Rural Network and Local Public Banking and a number of EU funded projects.<sup>25</sup>
 
-## **CASE STUDY:**
+## CASE STUDY:
 
-## **Boyne Valley Food Hub**
+## Boyne Valley Food Hub
 
 The Boyne Valley region has been synonymous with food production and trade as far back as 10,000 years ago. The Boyne Valley Food Hub is a flagship project of Boyne Valley Food Innovation District in partnership with local authorities and LEOs, Enterprise Ireland, Bord Bia, IDA, Teagasc and with leading universities and industry. The aim is to accelerate the growth of the agri-food sector through collaboration, innovation, and clustering to support scalable, sustainable and profitable food businesses in Meath, Louth, Kildare and Wicklow.
 
@@ -48,25 +48,25 @@ Local authorities should enable the identification of regeneration and rural dev
 
 Boyne Valley Food Hub packages a number of industry deliverables including food units for start-up and scaling food business, a community kitchen, a Food Innovation and Research Lab and onsite food technologist and business development manager, to support food innovation programmes.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
 RPO 6.7: Support local authorities to develop sustainable and economically efficient rural economies through initiatives to enhance sectors such as agricultural and food, forestry, fishing and aquaculture, energy and extractive industries, the bioeconomy, tourism, and diversification into alternative on-farm and off-farm activities, while at the same time noting the importance of maintaining and protecting the natural landscape and built heritage.
 
-## **Unexpected Opportunities for Enterprise Development**
+## Unexpected Opportunities for Enterprise Development
 
 RPO 6.2: Support local authorities to ensure their LECPs and city and county development plans are sufficiently agile to account for unexpected opportunities, to accommodate valid propositions for enterprise development that may emerge and for which there are strong locational drivers that do not apply to the same extent elsewhere.
 
 RPO 6.8: To support the sustainable development of tourism in the Region in line with the strategic objectives of both Ireland's Ancient East and Ireland's Hidden Heartlands experience brand propositions.
 
-## **REGIONAL POLICY OBJECTIVE:**
+## REGIONAL POLICY OBJECTIVE:
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Dublin - Belfast Economic Corridor**
+## Dublin - Belfast Economic Corridor
 
 RPO 6.3: Support the effective planning and development of large centres of population and employment along the main economic corridor, in particular Drogheda and Dundalk.
 
-## **Regional Enterprise Plans**
+## Regional Enterprise Plans
 
 RPO 6.9: The Regional Assembly supports the Regional Enterprise Plans to focus on;
 
@@ -77,12 +77,12 @@ RPO 6.9: The Regional Assembly supports the Regional Enterprise Plans to focus o
 - Increase enterprise engagement in innovation, research and development to ensure Dublin's continued competitiveness and productivity.
 - Build a pipeline of sustainable and scalable startups in Dublin and provide quality support.
 - Develop the Mid-East as a hub for the Screen Content Creation Sector.
-- Build an ecosystem framework to support the financial services, payments and agrifood sectors throughout the Region.
+- Build an ecosystem framework to support the financial services, payments and agri-food sectors throughout the Region.
 - Develop a network of innovative co-working spaces in the region to mitigate long commuting times, promote remote working opportunities and life-style benefits.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Rural Economy**
+## Rural Economy
 
 RPO 6.4: Local authorities shall identify measures in LECPs for regeneration in small towns and villages cores.
 

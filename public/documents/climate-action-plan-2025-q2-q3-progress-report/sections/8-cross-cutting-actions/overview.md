@@ -1,6 +1,6 @@
 # Cross-cutting actions
 
-Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Several Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all crosscutting actions due for reporting is at Appendix 1.
+Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Several Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all cross-cutting actions due for reporting is at Appendix 1.
 
 Ireland is experiencing first-hand the growing impacts of climate change. Within the last 12 months, Storms Éowyn and Daragh brought power outages and extensive damage to infrastructure. Investing in climate change adaptation measures now will help support communities and businesses into the future.
 
@@ -13,7 +13,7 @@ The CCAC's Annual Review on Preparing for Ireland's Changing Climate emphasised 
 ![](assets/p026-f01.webp)
 ![](assets/p027-f01.webp)
 
-## **Legacy Actions**
+## Legacy Actions
 
 - **Develop Marine Planning Policy Statement and Marine Planning Guidelines**
 - **Enact Marine Protected Areas legislation**
@@ -34,15 +34,15 @@ Q1
 
 Q4
 
-**Support the implementation of projects under the Local and**  **Regional Economic Strategies Support Scheme**
+**Support the implementation of projects under the Local and Regional Economic Strategies Support Scheme**
 
 **All Sectoral Adaptation Plans approved and published**
 
 Completed on Time Completed subsequently
 
-**Develop 'green budgeting' analysis of expenditure allocations to**  **align with performance reporting**
+**Develop 'green budgeting' analysis of expenditure allocations to align with performance reporting**
 
-**Deliver Phase 2 of the Local Authority Climate Action Training**  **Programme to ensure local authority staff and elected members**  **can access relevant and practical climate training**
+**Deliver Phase 2 of the Local Authority Climate Action Training Programme to ensure local authority staff and elected members can access relevant and practical climate training**
 
 Delayed
 
@@ -56,7 +56,7 @@ Under JT/25/3, the Skillnet Offshore Wind Academy (SOWA) was expanded with new e
 
 SOWA provides upskilling opportunities to facilitate labour market mobility for professionals seeking to work in this sector. These opportunities include flexible training, mentorship, onthe-job project work and a suite of stackable, interchangeable micro-credential programmes. It delivers targeted, accredited and stackable micro-credentials that offer flexible training formats to support labour market mobility and career progression.
 
-The newly launched www.skillnetoffshorewindacademy.ie showcases the 2025/26 microcredential offering. To date, 12 micro-credential courses have been developed, focusing on priority roles aligned with Ireland's development stages of offshore wind, including Ornithologists, Geophysicists, GIS Technicians, Resource Analysts, Offshore Project Managers, EIA Managers, and HV Technicians.
+The newly launched www.skillnetoffshorewindacademy.ie showcases the 2025/26 micro-credential offering. To date, 12 micro-credential courses have been developed, focusing on priority roles aligned with Ireland's development stages of offshore wind, including Ornithologists, Geophysicists, GIS Technicians, Resource Analysts, Offshore Project Managers, EIA Managers, and HV Technicians.
 
 ![](assets/p028-f01.webp)
 ![](assets/p028-f02.webp)

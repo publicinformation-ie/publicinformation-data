@@ -1,8 +1,8 @@
 # Transport
 
-## **3** **Transport**
+## 3 Transport
 
-**Share of GHGs**  **in Ireland in**  **2022**
+**Share of GHGs in Ireland in 2022**
 
 At 17.1%, transport is the second biggest greenhouse gas emitting sector in Ireland in 2022. Transport emissions overall have had the largest increase of all sectors since 1990.
 
@@ -84,13 +84,13 @@ Advance Local Authority Residential Charging Scheme
 
 Increase electric bus fleet procurement, including depot charging upgrades
 
-### *High Impact Action Completed in Q3* *2023:* *Transport*
+### *High Impact Action Completed in Q3 2023: Transport*
 
 **Did You Know?** A variety of measures have been introduced in CAP23 to reduce emissions from the transport sector. Among them is the greater use of renewable energy, including renewable transport fuels (RTF), across the sector. Examples include biofuels, biogas, biomethane and green hydrogen.
 
 **What's new?** Under Action TR/23/63, the Minister for Transport published the Renewable Transport Fuel Policy Statement 2023-2025 in June 2023. The policy sets out a pathway to incentivise the supply of renewable transport fuel through annual increases in the renewable transport fuel obligation rate to 2030. It will also ensure European sustainability and greenhouse gas reduction criteria are adhered to and provide policy certainty for commercial operators who are responsible for implementing the changes.
 
-### *High Impact Action Delayed in Q3* *2023: Transport*
+### *High Impact Action Delayed in Q3 2023: Transport*
 
 **Did You Know?** Under action TR/23/51 in CAP23, regulations setting down technical standards for the use of personal powered transporters on public roads were due to be published in Q3. The new Road Traffic and Roads Act 2023 under which these regulations will be made was enacted in June 2023. These regulations are required to be notified to the European Commission for review under Directive 2015/1535 for at least 12 weeks and thus experienced delays in completing in Q3.
 

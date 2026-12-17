@@ -32,11 +32,8 @@ Table 16.7– 2024 Actions
 | AG/24/2 | Encourage farmers to apply lime where necessary to correct soil pH |
 | AG/24/3 | Encourage farmers to reduce use of Chemical Nitrogen |
 | AG/24/4 | Encourage, and where appropriate, require farmers to take soil samples to establish soil nutrient status and soil pH |
-
-| Action Number | Action |
-| --- | --- |
 | AG/24/5 | Implementation of the ACRES scheme |
-| AG/24/6 | Provide support for the Protein Aid Scheme to support the production of legumes, which play an important role in fixing nitrogen from the atmosphere resulting in reduced chemical nitrogen fertiliser usage | | |
+| AG/24/6 | Provide support for the Protein Aid Scheme to support the production of legumes, which play an important role in fixing nitrogen from the atmosphere resulting in reduced chemical nitrogen fertiliser usage |
 | AG/24/7 | Review maximum N allowances |
 | AG/24/8 | Deliver a range of knowledge transfer activities promoting the importance and benefits to farmers of optimising nutrient management strategies as a key contributor to reduced gaseous emissions |
 | AG/24/9 | Explore policy options and industry incentives to increase the usage of inhibited urea (including protected urea with a nitrification inhibitor) by Irish farmers |
@@ -48,9 +45,6 @@ Table 16.7– 2024 Actions
 | AG/24/15 | Develop technologies to reduce Methane from stored animal slurries and manures |
 | AG/24/16 | Develop a system for the monitoring and reporting of methane reducing feed ingredients |
 | AG/24/17 | Increase the functionality and both the analytical and reporting capabilities of AgNav |
-
-| Action Number | Action |
-| --- | --- |
 | AG/24/18 | Develop a pilot programme for the incorporation of methane reducing additives (enteric and manure) within the Signpost dairy farms |
 | AG/24/19 | Ongoing emphasis through knowledge transfer activities on the importance and benefits to farmers of optimised animal breeding and feeding strategies for overall animal performance, including reduced finishing age and reduced age at first calving in suckler heifers |
 | AG/24/20 | Promote improved animal breeding through focusing on low methane traits |

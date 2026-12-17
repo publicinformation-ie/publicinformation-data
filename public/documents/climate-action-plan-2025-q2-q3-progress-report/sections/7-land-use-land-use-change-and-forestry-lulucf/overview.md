@@ -15,7 +15,7 @@ By the end of Q3, 2,266 hectares of afforestation had been achieved, short of th
 
 ![](assets/p022-f03.webp)
 
-## **Changing Our Land Use**
+## Changing Our Land Use
 
 ![](assets/p023-f01.webp)
 
@@ -23,15 +23,15 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-## **Legacy Actions**
+## Legacy Actions
 
 **Q2**
 
-**Review proposed Teagasc MACC**  **measures to determine which actions are**  **possible to deliver sustainably across all**  **land use types and provide a detailed**  **mapping exercise to achieve the EU**  **LULUCF regulation target**
+**Review proposed Teagasc MACC measures to determine which actions are possible to deliver sustainably across all land use types and provide a detailed mapping exercise to achieve the EU LULUCF regulation target**
 
 **Deliver Phase 2 of the Land Use Review**
 
-**No new high impact reportable actions for**  **Q3**
+**No new high impact reportable actions for Q3**
 
 ![](assets/p023-f02.webp)
 
