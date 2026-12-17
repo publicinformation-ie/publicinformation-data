@@ -1,0 +1,60 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+
+<https://data.publicinformation.ie/dataset/missingness>
+    a dcat:Dataset ;
+    dct:title "Missingness and coverage states"@en ;
+    dct:description "The ways a published value or row can be absent from a PublicInformation.ie dataset. Each state says whether the absence was verified at the source or whether the project could not determine the value. A value in any of these states is not a zero, a \"no\" or a negative outcome."@en ;
+    dct:publisher <https://www.publicinformation.ie/> ;
+    dct:creator <https://www.publicinformation.ie/> ;
+    dct:issued "2026-12-17"^^xsd:date ;
+    dct:modified "2026-12-17"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core#> ;
+    dct:relation <https://data.publicinformation.ie/dataset/active-travel-allocations> ;
+    dct:relation <https://data.publicinformation.ie/dataset/documents> ;
+    dct:relation <https://data.publicinformation.ie/dataset/foi-disclosures> ;
+    dct:relation <https://data.publicinformation.ie/dataset/motions> ;
+    dct:relation <https://data.publicinformation.ie/dataset/spc-meetings> ;
+    dct:relation <https://data.publicinformation.ie/dataset/staff-numbers> ;
+    dct:relation <https://data.publicinformation.ie/dataset/transport-raci> ;
+    dcat:keyword "vocabulary", "SKOS", "open data"@en ;
+    dcat:theme <http://data.europa.eu/m8g/GOVERNMENT> ;
+    dcat:contactPoint [
+        a vcard:Organization ;
+        vcard:fn "PublicInformation.ie" ;
+        vcard:hasEmail <mailto:dave@publicinformation.ie> ;
+    ] ;
+    dcat:distribution [
+        a dcat:Distribution ;
+        dct:title "Missingness and coverage states (JSON)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+        dcat:accessURL <https://data.publicinformation.ie/vocabularies/missingness.json> ;
+        dcat:downloadURL <https://data.publicinformation.ie/vocabularies/missingness.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "application/json" ;
+    ] , [
+        a dcat:Distribution ;
+        dct:title "Missingness and coverage states (CSV)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+        dcat:accessURL <https://data.publicinformation.ie/vocabularies/missingness.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/vocabularies/missingness.csv> ;
+        dct:conformsTo <http://www.w3.org/ns/csvw> ;
+        dct:conformsTo <https://data.publicinformation.ie/vocabularies/missingness.csv-metadata.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/csv" ;
+    ] , [
+        a dcat:Distribution ;
+        dct:title "Missingness and coverage states (Turtle)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/TTL> ;
+        dcat:accessURL <https://data.publicinformation.ie/vocabularies/missingness.ttl> ;
+        dcat:downloadURL <https://data.publicinformation.ie/vocabularies/missingness.ttl> ;
+        dct:conformsTo <http://www.w3.org/2004/02/skos/core#> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/turtle" ;
+    ] .

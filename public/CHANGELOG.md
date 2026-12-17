@@ -19,6 +19,23 @@ Additive (MINOR) bundle-contract change: `index.json` `owl:versionInfo`/`version
 - Heading levels follow the printed numbering (4.1, 4.2.1 and so on).
 - Recall guard is hyphen-agnostic and adds a blocking `RepairLowersRecall` check; none fired on the published corpus.
 
+## [semantics, status 2] - 2026-12-17
+
+Additive change. No dataset row, field value or concept URI changed, and no dataset version changed. Definitions are drafts until the steward review recorded in each source file is complete.
+
+### Added
+- Four SKOS vocabularies under `vocabularies/` and `ns/`, each with Turtle, JSON, CSV, CSVW metadata and Markdown: `missingness`, `foi-decision-status`, `foi-requester-type` and `foi-known-issue`. Each has a DCAT record in `catalog/`.
+- `semantics/bindings.json`: which dataset fields and values map to which vocabulary concept, with match level, evidence and caveat.
+- `semantics/metrics.json`: declarative metric definitions for Motions and Active Travel Allocations, with worked examples stamped with the dataset `content_sha256`.
+- `vocabularies/registry.json`: a registry of every vocabulary, with steward, status and known gaps.
+- `vocabularies/glossary.md`: a generated glossary that warns where the same field name means different things.
+- `llms.txt`: a generated index for LLM agents that lists every dataset and states four analysis rules.
+- `schemas/status.schema.json` and `status-errors/<dataset>.json`: a JSON Schema for `status.json` and sanitised error summaries (counts by step and error type only).
+
+### Changed
+- `status.json` `schema_version` is now 2. This is additive: every version 1 field keeps its name and type. Each dataset gains `coverage` and `known_limitations`, and `errors` gains an optional `summary_url`.
+- The `public-bodies` and `public-body-actions` READMEs mark their count claims, and the public-bodies website count is corrected from 376 to 394.
+
 ## [documents 3.3.0] - 2026-12-17
 
 Additive (MINOR) bundle-contract change: `index.json` `owl:versionInfo`/`version` 3.2.0 -> 3.3.0; 49 published documents and 2 held documents.

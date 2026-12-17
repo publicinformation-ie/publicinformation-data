@@ -1,0 +1,187 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pi: <https://data.publicinformation.ie/ns/terms#> .
+
+<https://data.publicinformation.ie/ns/foi-decision-status>
+    a skos:ConceptScheme ;
+    dct:title "FOI decision status"@en ;
+    skos:scopeNote "The nine canonical outcomes the pipeline assigns to the `decision_status` field of FOI disclosure logs. Each describes a category as public bodies report it, after the pipeline maps their wording to a canonical value; it is not a harmonised legal scale, and bodies differ in what they log under each outcome."@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:creator "PublicInformation.ie" ;
+    dct:issued "2026-12-17"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    pi:status "active" ;
+    skos:hasTopConcept <https://data.publicinformation.ie/ns/foi-decision-status#granted>, <https://data.publicinformation.ie/ns/foi-decision-status#refused>, <https://data.publicinformation.ie/ns/foi-decision-status#part-granted>, <https://data.publicinformation.ie/ns/foi-decision-status#withdrawn>, <https://data.publicinformation.ie/ns/foi-decision-status#handled-outside-of-foi>, <https://data.publicinformation.ie/ns/foi-decision-status#transferred>, <https://data.publicinformation.ie/ns/foi-decision-status#deemed-refused>, <https://data.publicinformation.ie/ns/foi-decision-status#personal>, <https://data.publicinformation.ie/ns/foi-decision-status#unknown> .
+
+<https://data.publicinformation.ie/ns/foi-decision-status#granted>
+    a skos:Concept ;
+    skos:notation "granted" ;
+    skos:prefLabel "Granted"@en ;
+    skos:definition "The body reports that the request was granted in full: the records sought were released."@en ;
+    skos:hiddenLabel "2017-09-01 Decision - Granted in full" ;
+    skos:hiddenLabel "Access Granted" ;
+    skos:hiddenLabel "Access: Granted" ;
+    skos:hiddenLabel "Admin Access" ;
+    skos:hiddenLabel "Affirm (Internal Review)" ;
+    skos:hiddenLabel "Final" ;
+    skos:hiddenLabel "Fully Released" ;
+    skos:hiddenLabel "G r a n t e d" ;
+    skos:hiddenLabel "GGrraanntteedd" ;
+    skos:hiddenLabel "Grant" ;
+    skos:hiddenLabel "Grant - FOI Non Personal" ;
+    skos:hiddenLabel "Granted in Full" ;
+    skos:hiddenLabel "Gtant" ;
+    skos:hiddenLabel "Gtrant" ;
+    skos:hiddenLabel "Issued" ;
+    skos:hiddenLabel "Released" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
+
+<https://data.publicinformation.ie/ns/foi-decision-status#refused>
+    a skos:Concept ;
+    skos:notation "refused" ;
+    skos:prefLabel "Refused"@en ;
+    skos:definition "The body reports that the request was refused: access to the records was denied, whether on an exemption, because no records exist, or because the request was invalid."@en ;
+    skos:scopeNote "Bodies log refusals for different reasons under this one label, so a count of Refused does not measure any single ground."@en ;
+    skos:hiddenLabel "37(1)" ;
+    skos:hiddenLabel "Access Refused" ;
+    skos:hiddenLabel "INVALID" ;
+    skos:hiddenLabel "Invalid Request" ;
+    skos:hiddenLabel "No" ;
+    skos:hiddenLabel "Not Valid" ;
+    skos:hiddenLabel "R e f u s e d" ;
+    skos:hiddenLabel "Refusal" ;
+    skos:hiddenLabel "Refusal - FOI Non Personal" ;
+    skos:hiddenLabel "Refuse" ;
+    skos:hiddenLabel "Refuse (record does not exist)" ;
+    skos:hiddenLabel "Refused (not answered within time period)" ;
+    skos:hiddenLabel "Refused under" ;
+    skos:hiddenLabel "Refused under the provisions of Schedule 1, Part 1(d)" ;
+    skos:hiddenLabel "Request not Valid" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
+
+<https://data.publicinformation.ie/ns/foi-decision-status#part-granted>
+    a skos:Concept ;
+    skos:notation "part-granted" ;
+    skos:prefLabel "Part-Granted"@en ;
+    skos:definition "The body reports that the request was granted in part: some records or parts of records were released and others withheld."@en ;
+    skos:hiddenLabel "Part" ;
+    skos:hiddenLabel "Part -Grant" ;
+    skos:hiddenLabel "Part Grant" ;
+    skos:hiddenLabel "Part Grant - FOI Non Personal" ;
+    skos:hiddenLabel "Part grant - non personal" ;
+    skos:hiddenLabel "Part Granted" ;
+    skos:hiddenLabel "Part Release" ;
+    skos:hiddenLabel "Part Released" ;
+    skos:hiddenLabel "Part- Granted" ;
+    skos:hiddenLabel "PART-GRAN" ;
+    skos:hiddenLabel "Part-Grant" ;
+    skos:hiddenLabel "Partial Grant" ;
+    skos:hiddenLabel "Partial Release" ;
+    skos:hiddenLabel "Partially Granted" ;
+    skos:hiddenLabel "Partly Granted" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
+
+<https://data.publicinformation.ie/ns/foi-decision-status#withdrawn>
+    a skos:Concept ;
+    skos:notation "withdrawn" ;
+    skos:prefLabel "Withdrawn"@en ;
+    skos:definition "The body reports that the request was withdrawn by the requester, or closed without a decision after the requester did not progress it."@en ;
+    skos:scopeNote "Some bodies use this label when the request was withdrawn and dealt with outside FOI; the pipeline keeps those spellings under Withdrawn, and Handled outside of FOI is a separate category."@en ;
+    skos:hiddenLabel "Case Closed" ;
+    skos:hiddenLabel "Not Progressed" ;
+    skos:hiddenLabel "Request Withdrawn" ;
+    skos:hiddenLabel "sought refinement" ;
+    skos:hiddenLabel "WITHDRA WN/OUT" ;
+    skos:hiddenLabel "Withdraw" ;
+    skos:hiddenLabel "Withdraw and handle outside FOI" ;
+    skos:hiddenLabel "Withdrawn and dealt with outside of FOI" ;
+    skos:hiddenLabel "Withdrawn and Handled Outside of FOI" ;
+    skos:hiddenLabel "Withdrawn/ ha" ;
+    skos:hiddenLabel "Withdrew" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
+
+<https://data.publicinformation.ie/ns/foi-decision-status#handled-outside-of-foi>
+    a skos:Concept ;
+    skos:notation "handled-outside-of-foi" ;
+    skos:prefLabel "Handled outside of FOI"@en ;
+    skos:definition "The body reports that the request was dealt with outside the FOI process, for example because the information was provided informally or under another access regime."@en ;
+    skos:hiddenLabel "Dealt with out" ;
+    skos:hiddenLabel "Dealt with outside FOI" ;
+    skos:hiddenLabel "dealt with outside of F" ;
+    skos:hiddenLabel "Dealt with outside of the FOI Act" ;
+    skos:hiddenLabel "Directed to NMI website" ;
+    skos:hiddenLabel "Handled O/S FOI" ;
+    skos:hiddenLabel "Handled Outside" ;
+    skos:hiddenLabel "Handled Outside FOI" ;
+    skos:hiddenLabel "Information provided outside of the FOI Act." ;
+    skos:hiddenLabel "Non FOI" ;
+    skos:hiddenLabel "O/s FOI" ;
+    skos:hiddenLabel "Outside AIE" ;
+    skos:hiddenLabel "Outside FOI" ;
+    skos:hiddenLabel "outside of FOI" ;
+    skos:hiddenLabel "outside of FOI Act" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
+
+<https://data.publicinformation.ie/ns/foi-decision-status#transferred>
+    a skos:Concept ;
+    skos:notation "transferred" ;
+    skos:prefLabel "Transferred"@en ;
+    skos:definition "The body reports that the request was transferred to another public body, so this body made no decision on it."@en ;
+    skos:hiddenLabel "Redirected" ;
+    skos:hiddenLabel "RETURNED" ;
+    skos:hiddenLabel "Transfer" ;
+    skos:hiddenLabel "Transfered" ;
+    skos:hiddenLabel "Transferred to another body" ;
+    skos:hiddenLabel "Transferred to DoD" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
+
+<https://data.publicinformation.ie/ns/foi-decision-status#deemed-refused>
+    a skos:Concept ;
+    skos:notation "deemed-refused" ;
+    skos:prefLabel "Deemed Refused"@en ;
+    skos:definition "The body reports that the request is treated as refused because no decision was given within the statutory time limit, or a required fee was not paid."@en ;
+    skos:scopeNote "A deemed refusal is a lapse of time, not a decision on the merits; it is counted separately from Refused."@en ;
+    skos:hiddenLabel "Deemed Refused No records found" ;
+    skos:hiddenLabel "Deemed to be refused as reply not sent within timeframes" ;
+    skos:hiddenLabel "Deemed-Refused" ;
+    skos:hiddenLabel "lapsed - S & R fee not received" ;
+    skos:hiddenLabel "S & R" ;
+    skos:hiddenLabel "S & R Exceed" ;
+    skos:hiddenLabel "Time limit expired" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
+
+<https://data.publicinformation.ie/ns/foi-decision-status#personal>
+    a skos:Concept ;
+    skos:notation "personal" ;
+    skos:prefLabel "Personal"@en ;
+    skos:definition "The body logs the request only as a personal request, for the requester's own records, without a published outcome."@en ;
+    skos:scopeNote "Not a decision outcome: it records the type of request. The log carries no grant or refusal for these rows."@en ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
+
+<https://data.publicinformation.ie/ns/foi-decision-status#unknown>
+    a skos:Concept ;
+    skos:notation "unknown" ;
+    skos:prefLabel "Unknown"@en ;
+    skos:definition "No final outcome is available in the log: the request is still open, extended, queried, on hold, or the status cell was blank or unusable."@en ;
+    skos:scopeNote "Unknown is not a refusal and not a grant. Exclude it from outcome rates, as with any missingness state."@en ;
+    skos:hiddenLabel "Active" ;
+    skos:hiddenLabel "Awaiting decision" ;
+    skos:hiddenLabel "Blank Error" ;
+    skos:hiddenLabel "Ext of time" ;
+    skos:hiddenLabel "In Progress" ;
+    skos:hiddenLabel "N/A" ;
+    skos:hiddenLabel "NA" ;
+    skos:hiddenLabel "On Hold" ;
+    skos:hiddenLabel "Queried" ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .

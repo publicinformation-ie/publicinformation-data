@@ -1,0 +1,106 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pi: <https://data.publicinformation.ie/ns/terms#> .
+
+<https://data.publicinformation.ie/ns/missingness>
+    a skos:ConceptScheme ;
+    dct:title "Missingness and coverage states"@en ;
+    skos:scopeNote "The ways a published value or row can be absent from a PublicInformation.ie dataset. Each state says whether the absence was verified at the source or whether the project could not determine the value. A value in any of these states is not a zero, a \"no\" or a negative outcome."@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:creator "PublicInformation.ie" ;
+    dct:issued "2026-12-17"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    pi:status "active" ;
+    skos:hasTopConcept <https://data.publicinformation.ie/ns/missingness#not_recorded>, <https://data.publicinformation.ie/ns/missingness#not_assessed>, <https://data.publicinformation.ie/ns/missingness#not_stated>, <https://data.publicinformation.ie/ns/missingness#unknown>, <https://data.publicinformation.ie/ns/missingness#unmatched>, <https://data.publicinformation.ie/ns/missingness#withheld>, <https://data.publicinformation.ie/ns/missingness#held>, <https://data.publicinformation.ie/ns/missingness#failed>, <https://data.publicinformation.ie/ns/missingness#not_applicable> .
+
+<https://data.publicinformation.ie/ns/missingness#not_recorded>
+    a skos:Concept ;
+    skos:notation "not_recorded" ;
+    skos:prefLabel "Not recorded"@en ;
+    skos:definition "The source document was checked and does not record this value, for example a council minute that names a motion but not its outcome."@en ;
+    skos:scopeNote "Exclude from totals and averages; never count as zero, false or a negative outcome. A motion with this status must not be counted as carried or as not carried."@en ;
+    pi:absenceVerified true ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/missingness> .
+
+<https://data.publicinformation.ie/ns/missingness#not_assessed>
+    a skos:Concept ;
+    skos:notation "not_assessed" ;
+    skos:prefLabel "Not assessed"@en ;
+    skos:definition "The project has not yet assessed this item, so no judgement exists, for example a transport RACI cell no reviewer has examined."@en ;
+    skos:scopeNote "Exclude from totals and averages; never count as zero, or read as \"no role\", \"no evidence\" or any negative finding. The value may exist once the item is assessed."@en ;
+    pi:absenceVerified false ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/missingness> .
+
+<https://data.publicinformation.ie/ns/missingness#not_stated>
+    a skos:Concept ;
+    skos:notation "not_stated" ;
+    skos:prefLabel "Not stated"@en ;
+    skos:definition "The source was checked and does not state this value, for example an SPC agenda that gives no attendance mode."@en ;
+    skos:scopeNote "Exclude from totals and averages; never count as zero, false or a negative outcome. It differs from not_recorded in that the source gives no value rather than no outcome."@en ;
+    pi:absenceVerified true ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/missingness> .
+
+<https://data.publicinformation.ie/ns/missingness#unknown>
+    a skos:Concept ;
+    skos:notation "unknown" ;
+    skos:prefLabel "Unknown"@en ;
+    skos:definition "The value is blank and the project could not determine why, or what the value is. Used for a blank field where the dataset documentation does not say the field is inapplicable."@en ;
+    skos:scopeNote "Exclude from totals and averages; never count as zero, false or a negative outcome. Do not assume the source lacked the value: it may have been lost in extraction or never reported."@en ;
+    pi:absenceVerified false ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/missingness> .
+
+<https://data.publicinformation.ie/ns/missingness#unmatched>
+    a skos:Concept ;
+    skos:notation "unmatched" ;
+    skos:prefLabel "Unmatched"@en ;
+    skos:definition "The project's linkage to another record failed, for example a staff-numbers row that could not be matched to a public body. It says the link failed, not that no matching entity exists."@en ;
+    skos:scopeNote "Exclude from totals and averages computed over the linked attribute; never count as zero, false or \"no such body\". Counting unmatched rows as absent entities understates coverage."@en ;
+    pi:absenceVerified false ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/missingness> .
+
+<https://data.publicinformation.ie/ns/missingness#withheld>
+    a skos:Concept ;
+    skos:notation "withheld" ;
+    skos:prefLabel "Withheld"@en ;
+    skos:definition "The source withheld the value, or the value in the source was unreadable. The project recorded that this value exists but is not available to it."@en ;
+    skos:scopeNote "Exclude from totals and averages; never count as zero. Totals that omit withheld values are lower bounds, so state that when reporting them."@en ;
+    pi:absenceVerified true ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/missingness> .
+
+<https://data.publicinformation.ie/ns/missingness#held>
+    a skos:Concept ;
+    skos:notation "held" ;
+    skos:prefLabel "Held"@en ;
+    skos:definition "The project holds the item back from publication pending review, for example a motion or a document that failed a quality or scope check. The source has the item; this dataset does not yet publish it."@en ;
+    skos:scopeNote "Exclude from totals and averages; never count as zero or as an item that does not exist. Held items are absent from the published rows, so counts omit them until release."@en ;
+    pi:absenceVerified false ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/missingness> .
+
+<https://data.publicinformation.ie/ns/missingness#failed>
+    a skos:Concept ;
+    skos:notation "failed" ;
+    skos:prefLabel "Failed"@en ;
+    skos:definition "A pipeline step tried to produce this value and failed, so it is empty because of a processing error rather than because of the source."@en ;
+    skos:scopeNote "Exclude from totals and averages; never count as zero, false or a negative outcome. The value may be recoverable by fixing and re-running the step."@en ;
+    pi:absenceVerified false ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/missingness> .
+
+<https://data.publicinformation.ie/ns/missingness#not_applicable>
+    a skos:Concept ;
+    skos:notation "not_applicable" ;
+    skos:prefLabel "Not applicable"@en ;
+    skos:definition "The field does not apply to this record, as the dataset documentation states, so no value is expected."@en ;
+    skos:scopeNote "Exclude from totals and averages of that field; never count as zero or false. Use it only where the documentation says the field does not apply; otherwise use unknown."@en ;
+    pi:absenceVerified true ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/missingness> .

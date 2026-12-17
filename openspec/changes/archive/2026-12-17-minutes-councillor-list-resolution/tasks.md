@@ -57,7 +57,7 @@
 }
 ```
 
-- [ ] **Step 1: Capture fixtures.** Fetch `https://www.contactyourtd.ie/councillors`, `/councillors/council/cavan-county-council` and the three Cavan LEA pages (`/councillors/district/lea/<slug>`) into a scratch dir. Redact them with a small scratch script (not committed) that rewrites:
+- [x] **Step 1: Capture fixtures.** Fetch `https://www.contactyourtd.ie/councillors`, `/councillors/council/cavan-county-council` and the three Cavan LEA pages (`/councillors/district/lea/<slug>`) into a scratch dir. Redact them with a small scratch script (not committed) that rewrites:
   - every `mailto:…` to `mailto:redacted@example.invalid`,
   - every `tel:…` to `tel:0000000000`,
   - phone numbers in visible text (`on 086-2458490`) to `on 000-0000000`,
@@ -65,7 +65,7 @@
 
   Copy `ballyjamesduff.html` to `ballyjamesduff-mismatch.html` and delete the `Trevor,Smith,…` CSV row only, so the CSV has 5 rows and there are 6 cards. `fixtures/README.md` records the fetch date, the source URLs, the redaction rule and the doctoring.
 
-- [ ] **Step 2: Write the redaction test**
+- [x] **Step 2: Write the redaction test**
 
 ```python
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
@@ -78,9 +78,9 @@ def test_fixtures_are_redacted():
         assert PHONE.findall(text) == [], path.name
 ```
 
-- [ ] **Step 3: Run it.** `uv run pytest pipelines/councillors_pipeline/tests -q`. Expected: PASS. If it fails, fix the redaction, not the test.
+- [x] **Step 3: Run it.** `uv run pytest pipelines/councillors_pipeline/tests -q`. Expected: PASS. If it fails, fix the redaction, not the test.
 
-- [ ] **Step 4: Commit.** `git commit -m "feat(councillors): pipeline skeleton and redacted contactyourtd fixtures"`
+- [x] **Step 4: Commit.** `git commit -m "feat(councillors): pipeline skeleton and redacted contactyourtd fixtures"`
 
 ### Task 2: Page parsers
 
@@ -96,7 +96,7 @@ def test_fixtures_are_redacted():
   - `parse_council_page(html: str) -> dict`, returning `{"last_update": str | None, "leas": [{"lea_slug": str, "lea_name": str, "count": int}]}`. LEAs come from `a[href^="/councillors/district/lea/"]` cards. The name is the `span.text-xl`, and the count comes from the `"N councillors"` span.
   - `parse_lea_page(html: str) -> dict`, returning `{"csv_rows": [{"first_name": str, "last_name": str}], "cards": [{"name": str, "party_code": str | None}]}`. CSV rows come from `textarea#csvData` (read with `csv.DictReader`, with HTML entities decoded; the email column is discarded here). Each card is an `h2.text-2xl.text-gov-blue` with its `<small>Cllr.</small>` removed. `party_code` is the text of the first inner `span` of the card's `span.rounded-full` badge, or None.
 
-- [ ] **Step 1: Write the failing tests**
+- [x] **Step 1: Write the failing tests**
 
 ```python
 def test_index_lists_31_councils():
@@ -133,10 +133,10 @@ def test_lea_page_decodes_entities_and_keeps_printed_names():
 
 (Correct the expected names, counts and party code if the captured fixture differs: the fixture is the ground truth, and these values were read from the site on 2026-12-15.)
 
-- [ ] **Step 2: Run.** `uv run pytest pipelines/councillors_pipeline/tests/test_parsing.py -q`. Expected: FAIL (import error).
-- [ ] **Step 3: Implement `parsing.py`** to the interfaces above. Use `html.parser` with BeautifulSoup; `html.unescape` is implicit in bs4 text and must be explicit for the textarea CSV.
-- [ ] **Step 4: Run.** Expected: PASS.
-- [ ] **Step 5: Commit.** `feat(councillors): contactyourtd page parsers`
+- [x] **Step 2: Run.** `uv run pytest pipelines/councillors_pipeline/tests/test_parsing.py -q`. Expected: FAIL (import error).
+- [x] **Step 3: Implement `parsing.py`** to the interfaces above. Use `html.parser` with BeautifulSoup; `html.unescape` is implicit in bs4 text and must be explicit for the textarea CSV.
+- [x] **Step 4: Run.** Expected: PASS.
+- [x] **Step 5: Commit.** `feat(councillors): contactyourtd page parsers`
 
 ### Task 3: `fetch_councillor_roster` step
 
@@ -164,7 +164,7 @@ Per-council: `LastUpdateMissing` when `last_update` is None (records are still e
 
 `main()` follows `find_spc_minutes_files/process.py:102` (`add_common_args`, reset `errors.json`, `append_error`, `write_status`). Output is `{"metadata": {"step", "completed_at", "source": "contactyourtd.ie", "official": false}, "results": [...]}`. On a scoped run (`--public-body`), replace that body's records in the existing output with `lib.cli_utils.merge_replacing_body`.
 
-- [ ] **Step 1: Write the failing tests.** A fake fetcher maps `BASE + path` to fixture HTML and raises `requests.HTTPError` for anything else. Authorities are built from `minutes_pipeline/steps/find_local_authorities/local_authorities.json` slugs with fake ids (cavan = 1). All tests use `public_body=1` unless stated.
+- [x] **Step 1: Write the failing tests.** A fake fetcher maps `BASE + path` to fixture HTML and raises `requests.HTTPError` for anything else. Authorities are built from `minutes_pipeline/steps/find_local_authorities/local_authorities.json` slugs with fake ids (cavan = 1). All tests use `public_body=1` unless stated.
 
 ```python
 def test_cavan_roster(): records, errors = run(...); assert len(records) == 18 and errors == []
@@ -186,11 +186,11 @@ def test_committed_map_covers_all_authorities():
 def test_scoped_run_preserves_other_councils(tmp_path):  # Review Focus 3, via main() or the merge helper
 ```
 
-- [ ] **Step 2: Run.** `uv run pytest pipelines/councillors_pipeline/tests/test_fetch_councillor_roster.py -q`. Expected: FAIL.
-- [ ] **Step 3: Write `council_map.json`** from the 31 index slugs and `local_authorities.json`, by hand and in full. Then implement `process.py` to the interfaces. Fetch order: index, then each mapped council (only the scoped one if `public_body` is set), then its LEAs.
-- [ ] **Step 4: Run.** Expected: PASS.
-- [ ] **Step 5: Write the step `README.md`:** inputs, outputs, error types, and the caveat verbatim.
-- [ ] **Step 6: Commit.** `feat(councillors): fetch_councillor_roster step`
+- [x] **Step 2: Run.** `uv run pytest pipelines/councillors_pipeline/tests/test_fetch_councillor_roster.py -q`. Expected: FAIL.
+- [x] **Step 3: Write `council_map.json`** from the 31 index slugs and `local_authorities.json`, by hand and in full. Then implement `process.py` to the interfaces. Fetch order: index, then each mapped council (only the scoped one if `public_body` is set), then its LEAs.
+- [x] **Step 4: Run.** Expected: PASS.
+- [x] **Step 5: Write the step `README.md`:** inputs, outputs, error types, and the caveat verbatim.
+- [x] **Step 6: Commit.** `feat(councillors): fetch_councillor_roster step`
 
 ### Task 4: `canonicalize_roster` step
 
@@ -215,7 +215,7 @@ def test_scoped_run_preserves_other_councils(tmp_path):  # Review Focus 3, via m
   ```
 - Errors: `DuplicateCouncillorId` (both records dropped until an override settles them), `ExistingIdMissing` (an existing id whose council appears in the roster but which matches no roster id), `ExistingNameDiffers` (same id, different `name`), `OverrideTargetMissing` (a pin or remove whose `printed_name` isn't in the roster).
 
-- [ ] **Step 1: Write the failing tests**
+- [x] **Step 1: Write the failing tests**
 
 ```python
 @pytest.mark.parametrize("printed,key", [
@@ -237,10 +237,10 @@ def test_override_target_missing(): ...
 def test_existing_ignored_for_councils_absent_from_roster(): ...  # scoped run: no Meath records → no ExistingIdMissing
 ```
 
-- [ ] **Step 2: Run.** `uv run pytest pipelines/councillors_pipeline/tests/test_canonicalize_roster.py -q`. Expected: FAIL.
-- [ ] **Step 3: Implement** `canonical.py` and `process.py` (the same `main()` pattern as Task 3; output metadata carries `source`, `official: false` and `caveat`). Overrides apply first (remove, then pin, then add), then the duplicate check, then the existing-id comparison.
-- [ ] **Step 4: Run.** Expected: PASS.
-- [ ] **Step 5: Step README** (overrides and their shape, error types, caveat). **Commit:** `feat(councillors): canonicalize_roster step`
+- [x] **Step 2: Run.** `uv run pytest pipelines/councillors_pipeline/tests/test_canonicalize_roster.py -q`. Expected: FAIL.
+- [x] **Step 3: Implement** `canonical.py` and `process.py` (the same `main()` pattern as Task 3; output metadata carries `source`, `official: false` and `caveat`). Overrides apply first (remove, then pin, then add), then the duplicate check, then the existing-id comparison.
+- [x] **Step 4: Run.** Expected: PASS.
+- [x] **Step 5: Step README** (overrides and their shape, error types, caveat). **Commit:** `feat(councillors): canonicalize_roster step`
 
 ### Task 5: Wire-up, docs, CI and the first live run
 
@@ -248,11 +248,11 @@ def test_existing_ignored_for_councils_absent_from_roster(): ...  # scoped run: 
 - Create: `pipelines/councillors_pipeline/README.md`
 - Modify: `AGENTS.md` (the Tests table: add `| Councillors pipeline | uv run pytest pipelines/councillors_pipeline/tests -q |`; the Repository Structure block; then regenerate the generated section), `.github/workflows/ci.yml` (add a "Councillors pipeline tests" step after "Actions pipeline tests")
 
-- [ ] **Step 1: Pipeline README:** purpose (settling proposer/seconder names, current term only), the caveat verbatim, the run command with `--stop-on-error`, overrides, "nothing is published", and "temporary source pending the official per-council source".
-- [ ] **Step 2:** `uv run python scripts/generate_pipeline_docs.py` then `uv run python scripts/generate_pipeline_docs.py --check`. Expected: the check exits 0 and AGENTS.md shows a `councillors_pipeline (3 steps)` table.
-- [ ] **Step 3: All suites green:** `uv run pytest pipelines/councillors_pipeline/tests -q && uv run pytest tests -q && uv run pyright`. Expected: PASS and 0 errors.
-- [ ] **Step 4: Live run (network, about 200 polite requests, free).** `find_local_authorities` needs CSO output that is gitignored, so copy `pipelines/minutes_pipeline/steps/find_local_authorities/output.json` from the main checkout into the worktree (a read-only copy). Then run `uv run python pipelines/councillors_pipeline/process.py pipelines/councillors_pipeline --from fetch_councillor_roster --force --stop-on-error`. Expected: about 947 records and a short `errors.json`. Report the error counts by type and the Meath `ExistingIdMissing` list to the maintainer. **Do not** write override entries without their go-ahead.
-- [ ] **Step 5: Commit** (code and docs only; outputs are gitignored): `docs(councillors): README, AGENTS wiring and CI suite`
+- [x] **Step 1: Pipeline README:** purpose (settling proposer/seconder names, current term only), the caveat verbatim, the run command with `--stop-on-error`, overrides, "nothing is published", and "temporary source pending the official per-council source".
+- [x] **Step 2:** `uv run python scripts/generate_pipeline_docs.py` then `uv run python scripts/generate_pipeline_docs.py --check`. Expected: the check exits 0 and AGENTS.md shows a `councillors_pipeline (3 steps)` table.
+- [x] **Step 3: All suites green:** `uv run pytest pipelines/councillors_pipeline/tests -q && uv run pytest tests -q && uv run pyright`. Expected: PASS and 0 errors.
+- [x] **Step 4: Live run (network, about 200 polite requests, free).** `find_local_authorities` needs CSO output that is gitignored, so copy `pipelines/minutes_pipeline/steps/find_local_authorities/output.json` from the main checkout into the worktree (a read-only copy). Then run `uv run python pipelines/councillors_pipeline/process.py pipelines/councillors_pipeline --from fetch_councillor_roster --force --stop-on-error`. Expected: about 947 records and a short `errors.json`. Report the error counts by type and the Meath `ExistingIdMissing` list to the maintainer. **Do not** write override entries without their go-ahead.
+- [x] **Step 5: Commit** (code and docs only; outputs are gitignored): `docs(councillors): README, AGENTS wiring and CI suite`
 
 ---
 
@@ -282,7 +282,7 @@ All files are in `pipelines/minutes_pipeline/steps/normalize_person_names/`. Tes
     ```
 - Rules: design D6, D7 and the three target cases. The `reason` values are exactly `spans_earlier_term`, `no_roster_match`, `multiple_roster_matches`, `registry_name_differs` and `confirmed_distinct`. A source key already in any registry entry's `merged_from` is skipped (Review Focus 5). The "initial compatible" test reuses `generate_persons._compatible_full` against the roster key.
 
-- [ ] **Step 1: Write the failing tests.** Use a synthetic corpus, registry, review and roster for one council `"x"`, one test per row:
+- [x] **Step 1: Write the failing tests.** Use a synthetic corpus, registry, review and roster for one council `"x"`, one test per row:
   - `c kelly` with one roster Kelly whose first name starts with C, plus registry `clifford kelly` → a merge to `clifford kelly`.
   - Two roster C. Kellys → `multiple_roster_matches`.
   - `brady` with one roster Brady → a suggestion. With no roster Brady → `no_roster_match`.
@@ -294,10 +294,10 @@ All files are in `pipelines/minutes_pipeline/steps/normalize_person_names/`. Tes
   - A current-term registry key absent from the roster → `not_on_roster`.
   - A key already in `merged_from` → absent from suggestions and from unsettled.
   - `doc["caveat"]` equals the roster's `provenance.caveat`.
-- [ ] **Step 2: Run.** `uv run pytest pipelines/minutes_pipeline/tests/test_roster_suggest.py -q`. Expected: FAIL.
-- [ ] **Step 3: Implement** to the interfaces.
-- [ ] **Step 4: Run.** Expected: PASS.
-- [ ] **Step 5: Commit.** `feat(minutes): roster-backed merge suggestions (core)`
+- [x] **Step 2: Run.** `uv run pytest pipelines/minutes_pipeline/tests/test_roster_suggest.py -q`. Expected: FAIL.
+- [x] **Step 3: Implement** to the interfaces.
+- [x] **Step 4: Run.** Expected: PASS.
+- [x] **Step 5: Commit.** `feat(minutes): roster-backed merge suggestions (core)`
 
 ### Task 7: CLI, digest and apply script
 
@@ -309,14 +309,14 @@ All files are in `pipelines/minutes_pipeline/steps/normalize_person_names/`. Tes
 
   `reason` = `f"roster (contactyourtd.ie, unofficial, list dated {council_last_update}): sole current {council name or slug} councillor matching '{source_key}' is {roster name}"`. Write `persons.json` in its existing order and format. A suggestion whose source or target is no longer in the registry is reported and skipped, never forced.
 
-- [ ] **Step 1: Write the failing tests.** Apply a merge and a display change to a synthetic registry and check the resulting entries, including the `reason` text and the unofficial wording. Unapproved suggestions are untouched, and a stale suggestion is reported.
-- [ ] **Step 2: Run.** Expected: FAIL. **Step 3: Implement.** **Step 4: Run.** Expected: PASS.
-- [ ] **Step 5: Commit.** `feat(minutes): roster suggestion CLI and apply script`
+- [x] **Step 1: Write the failing tests.** Apply a merge and a display change to a synthetic registry and check the resulting entries, including the `reason` text and the unofficial wording. Unapproved suggestions are untouched, and a stale suggestion is reported.
+- [x] **Step 2: Run.** Expected: FAIL. **Step 3: Implement.** **Step 4: Run.** Expected: PASS.
+- [x] **Step 5: Commit.** `feat(minutes): roster suggestion CLI and apply script`
 
 ### Task 8: Regeneration survival, docs and the first review round
 
-- [ ] **Step 1: Write the failing test.** Build a synthetic corpus and run `build_entries`. Apply one approved merge and one display change, then call `merge_with_existing(build_entries(records), applied)`. Assert that both changes survive and that `removed_keys` is empty.
-- [ ] **Step 2: Run it.** If it fails, stop and report: the design assumes PR #77's regeneration preserves these fields.
-- [ ] **Step 3: Add a "Roster-backed suggestions" section** to `normalize_person_names/README.md`: the commands, the approval workflow, the current-term rule and the caveat.
-- [ ] **Step 4: Run** `uv run pytest pipelines/minutes_pipeline/tests -q` and `uv run pyright`. Expected: PASS.
-- [ ] **Step 5: Commit.** Then generate `roster-review.json` and `roster-review.md` against the real roster, corpus and registry into `.cache/` (gitignored), and hand the digest to the maintainer. Applying waits for their approval.
+- [x] **Step 1: Write the failing test.** Build a synthetic corpus and run `build_entries`. Apply one approved merge and one display change, then call `merge_with_existing(build_entries(records), applied)`. Assert that both changes survive and that `removed_keys` is empty.
+- [x] **Step 2: Run it.** If it fails, stop and report: the design assumes PR #77's regeneration preserves these fields.
+- [x] **Step 3: Add a "Roster-backed suggestions" section** to `normalize_person_names/README.md`: the commands, the approval workflow, the current-term rule and the caveat.
+- [x] **Step 4: Run** `uv run pytest pipelines/minutes_pipeline/tests -q` and `uv run pyright`. Expected: PASS.
+- [x] **Step 5: Commit.** Then generate `roster-review.json` and `roster-review.md` against the real roster, corpus and registry into `.cache/` (gitignored), and hand the digest to the maintainer. Applying waits for their approval.
