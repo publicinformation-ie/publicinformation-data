@@ -184,6 +184,10 @@ def _doc_metadata(doc: dict) -> dict:
         # Opt-in document-specific action parser that replaces the generic
         # table reading in extract_actions.
         "table_format": doc.get("table_format"),
+        # A Plan's anchor annex and the font that marks its annex references;
+        # read by extract_actions and resolve_action_identity.
+        "action_anchor": doc.get("action_anchor"),
+        "annex_marker_font": doc.get("annex_marker_font"),
         "reference_corrections": doc.get("reference_corrections"),
         "policy_id": doc["policy_id"],
         "policy_role": doc["policy_role"],

@@ -7,8 +7,8 @@ published identity of the action, so reading it is a named, tested transform
 rather than an incidental regex, and it fails closed: a reference that cannot
 be read confidently is rejected with a typed error, never repaired.
 
-Recognised flags (`*`, `**`, `(TF)`) are printed on the reference by the
-Climate Action Plan annexes. They are not part of identity: they are stripped
+Recognised flags (`*`, `**`, `(TF)`, bare `TF`, `(NR)`) are printed on the
+reference by the Climate Action Plan annexes and chapter tables. They are not part of identity: they are stripped
 here and reported separately, and the reference as printed is kept too.
 """
 import re
@@ -19,6 +19,10 @@ FLAG_ORDER = ("non_reportable", "duplicate", "taskforce")
 
 _FLAG_TOKENS = (
     (re.compile(r"\(\s*TF\s*\)\s*$"), "taskforce"),
+    # A bare `TF` is a flag only when it follows a space; `TR/24/17TF` stays
+    # unreadable rather than guessed (a letter plus `F` is not a sub-action).
+    (re.compile(r"\s+TF\s*$"), "taskforce"),
+    (re.compile(r"\(\s*NR\s*\)\s*$"), "non_reportable"),
     (re.compile(r"\*\*\s*$"), "duplicate"),
     (re.compile(r"\*\s*$"), "non_reportable"),
 )
@@ -27,7 +31,7 @@ _ORDINAL_RE = re.compile(r"^\d{1,3}$")
 _CODE_RE = re.compile(r"^[A-Z]{2}/(\d{2})/\d+(?:/[A-Z]|[A-Z])?$")
 _SUB_ACTION_RE = re.compile(r"^([A-Z]{2}/\d{2}/\d+)(?:/[A-Z]|[A-Z])$")
 _SLUG_YEAR_RE = re.compile(
-    r"^climate-action-plan-(20\d{2})(?:-annex-of-actions|-(20\d{2}))$")
+    r"^climate-action-plan-(20\d{2})(?:-annex-of-actions|-(20\d{2}))?$")
 _BEL = "\x07"
 
 
@@ -108,7 +112,8 @@ class InvalidEditionSlug(ValueError):
 
 def edition_year(plan_slug: str) -> int:
     """The edition's year, from the slug pattern
-    `climate-action-plan-<year>-annex-of-actions` or
+    `climate-action-plan-<year>-annex-of-actions`,
+    `climate-action-plan-<year>` (a Plan document) or
     `climate-action-plan-<start-year>-<end-year>`. Any other slug raises
     `InvalidEditionSlug`, because guessing a year would silently mis-sort or
     mis-exclude actions."""
@@ -116,7 +121,8 @@ def edition_year(plan_slug: str) -> int:
     if not match:
         raise InvalidEditionSlug(
             f"plan slug {plan_slug!r} does not match "
-            f"'climate-action-plan-<year>-annex-of-actions' or "
+            f"'climate-action-plan-<year>-annex-of-actions', "
+            f"'climate-action-plan-<year>' or "
             f"'climate-action-plan-<start-year>-<end-year>', so its edition "
             f"year cannot be read; rename the document or extend the pattern")
     start = int(match.group(1))
