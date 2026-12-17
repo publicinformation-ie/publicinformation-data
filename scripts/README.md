@@ -23,9 +23,12 @@ Writes `public/status.json`, the published per-dataset report of data age, refre
 Every `transform_*.py` calls it when it finishes (a failure only warns). CI cannot regenerate it, because step outputs are untracked, so `tests/test_status_json.py` verifies that the committed file still matches the dataset files in `public/`.
 
 ```bash
-uv run python scripts/build_status.py          # write public/status.json
-uv run python scripts/build_status.py --check  # exit 1 if it no longer matches public/
+uv run python scripts/build_status.py          # write public/status.json and public/status-errors/
+uv run python scripts/build_status.py --check  # exit 1 if they no longer match public/
+uv run python scripts/build_status.py --pipelines-root /path/to/main/checkout  # read untracked outputs from another checkout
 ```
+
+Version 2 of the file (`public/schemas/status.schema.json`) adds a `coverage` block and a `known_limitations` list to each dataset, and `errors.summary_url`. Coverage numbers come from named counters in `build_status.py` that read committed files only, so `--check` recomputes them in CI. A number that cannot be computed is `null` with a reason, never `0`. `public/status-errors/<dataset>.json` holds error counts by step and error type only, never messages, values, paths or URLs. Every dataset in `status_datasets.yml` must declare `coverage` (a denominator with a counter and a source, or a `null_reason`) and `known_limitations`.
 
 Targets live in each `pipeline.json` as `refresh_target_days`. Add a new dataset to `status_datasets.yml`; `pipelines: []` marks a curated dataset.
 
