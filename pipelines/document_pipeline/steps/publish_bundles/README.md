@@ -55,11 +55,15 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 | `full.md` | yes |
 | `sections/<chapter-slug>/<section-slug>.md` | no (loose only; stale `.md` files removed) |
 
-### Bundle interior (contract 3.4.0 §4)
+### Bundle interior (contract 3.6.0 §4)
 
 ```
 meta.json
 toc.json
+actions.json        (only when the document prints actions)
+targets.json        (only when target rows exist)
+glossary.json       (only when a glossary section exists)
+term-aliases.json   (newest Plan edition only)
 llms.txt
 full.html
 full.md

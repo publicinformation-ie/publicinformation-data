@@ -166,7 +166,7 @@ def test_index_json_matches_contract_shape_and_lists_one_document(
     _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
 
     index = json.loads((public_root / "index.json").read_text())
-    assert index["version"] == CONTRACT_VERSION == "3.5.0"
+    assert index["version"] == CONTRACT_VERSION == "3.6.0"
     assert "generated_at" in index
     assert [d["doc_slug"] for d in index["documents"]] == [DOC]
     assert index["failed"] == []
@@ -1743,3 +1743,110 @@ def test_index_json_does_not_leak_the_resume_hash(
         tmp_path, record, fetch_record, structure_record, assemble_dir)
     entry = json.loads((public_root / "index.json").read_text())["documents"][0]
     assert "actions_sha256" not in entry
+
+
+# --- targets.json, glossary.json and term-aliases.json (contract 3.6.0) -------
+
+TARGETS_BYTES = (json.dumps({
+    "doc_slug": DOC, "contract_version": CONTRACT_VERSION,
+    "targets": [{"metric": "Heat pumps", "metric_key": "heat-pumps",
+                 "sector": "electricity", "year": 2030, "value": 280000,
+                 "unit": "dwellings", "baseline_year": 2025,
+                 "baseline_value": 170000, "source_cell": "Heat pumps · Value",
+                 "source_table": "Table 3.1", "source_page": 40,
+                 "confidence": "high"}]},
+    indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+GLOSSARY_BYTES = (json.dumps({
+    "doc_slug": DOC, "contract_version": CONTRACT_VERSION,
+    "terms": [{"term": "AA", "definition": "Appropriate Assessment",
+               "source_page": 10}]},
+    indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+TERM_ALIASES_BYTES = (json.dumps({
+    "series": "climate-action-plan", "contract_version": CONTRACT_VERSION,
+    "reviewed_on": "2026-12-17",
+    "aliases": [{"key": "private-wires", "kind": "term", "metric_key": None,
+                 "terms": [{"doc_slug": DOC, "term": "Private wires", "note": ""}]}]},
+    indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+
+
+def _publish_with_optional(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                           *, targets_bytes=TARGETS_BYTES, glossary_bytes=GLOSSARY_BYTES,
+                           term_aliases_bytes=TERM_ALIASES_BYTES, force=True):
+    step_dir = tmp_path / "publish_bundles"
+    step_dir.mkdir(parents=True, exist_ok=True)
+    public_root = tmp_path / "public" / "documents"
+    writer = IncrementalWriter(step_dir / "output.json", "publish_bundles",
+                               key_field="doc_slug", force=force)
+    process([record], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir,
+            step_dir, public_root, writer,
+            targets_bytes_by_doc={DOC: targets_bytes} if targets_bytes else {},
+            glossary_bytes_by_doc={DOC: glossary_bytes} if glossary_bytes else {},
+            term_aliases_bytes_by_doc=({DOC: term_aliases_bytes}
+                                       if term_aliases_bytes else {}))
+    writer.finalize()
+    return step_dir, public_root
+
+
+def test_optional_files_are_in_the_tar_and_loose_with_identical_bytes(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish_with_optional(
+        tmp_path, record, fetch_record, structure_record, assemble_dir)
+    members = _read_bundle(public_root)
+    for name, wanted in (("targets.json", TARGETS_BYTES),
+                         ("glossary.json", GLOSSARY_BYTES),
+                         ("term-aliases.json", TERM_ALIASES_BYTES)):
+        assert members[name] == wanted
+        assert (public_root / DOC / name).read_bytes() == wanted
+
+
+def test_a_document_without_optional_files_has_none_anywhere(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish_with_optional(
+        tmp_path, record, fetch_record, structure_record, assemble_dir,
+        targets_bytes=None, glossary_bytes=None, term_aliases_bytes=None)
+    members = _read_bundle(public_root)
+    for name in ("targets.json", "glossary.json", "term-aliases.json"):
+        assert name not in members
+        assert not (public_root / DOC / name).exists()
+
+
+def test_stale_loose_optional_files_are_removed(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _publish_with_optional(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    _s, public_root = _publish_with_optional(
+        tmp_path, record, fetch_record, structure_record, assemble_dir,
+        targets_bytes=None, glossary_bytes=None, term_aliases_bytes=None)
+    for name in ("targets.json", "glossary.json", "term-aliases.json"):
+        assert not (public_root / DOC / name).exists()
+
+
+def test_resumed_run_repacks_when_an_optional_file_changes(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _publish_with_optional(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    changed = TARGETS_BYTES.replace(b"280000", b"300000")
+    _s, public_root = _publish_with_optional(
+        tmp_path, record, fetch_record, structure_record, assemble_dir,
+        targets_bytes=changed, force=False)
+    assert (public_root / DOC / "targets.json").read_bytes() == changed
+    assert _read_bundle(public_root)["targets.json"] == changed
+
+
+def test_index_json_does_not_leak_optional_resume_hashes(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish_with_optional(
+        tmp_path, record, fetch_record, structure_record, assemble_dir)
+    entry = json.loads((public_root / "index.json").read_text())["documents"][0]
+    for key in ("targets_sha256", "glossary_sha256", "term_aliases_sha256"):
+        assert key not in entry
+
+
+def test_optional_files_do_not_change_toc_counts_or_builds_are_reproducible(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, first = _publish_with_optional(
+        tmp_path / "one", record, fetch_record, structure_record, assemble_dir)
+    _s, second = _publish_with_optional(
+        tmp_path / "two", record, fetch_record, structure_record, assemble_dir)
+    assert ((first / DOC / "bundle.tar.gz").read_bytes()
+            == (second / DOC / "bundle.tar.gz").read_bytes())
+    toc = json.loads((first / DOC / "toc.json").read_text())
+    assert toc["chapters"][0]["action_count"] is None

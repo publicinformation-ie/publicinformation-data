@@ -15,7 +15,7 @@ It depends on `repair-document-text-and-tables` for unambiguous table-cell repai
 - New per-bundle `glossary.json`, in bundle and loose at `/documents/{doc_slug}/glossary.json`: `{doc_slug, contract_version, terms:[{term, definition, source_page}]}` from each edition's glossary/defined-terms sections, with curated overrides where needed. Terms keep the edition's own wording.
 - New curated `pipelines/document_pipeline/term_aliases.yml`, published as `term-aliases.json` on the newest edition's bundle and loose: `{series, contract_version, reviewed_on, aliases:[{key, kind: term|metric, metric_key, terms:[{doc_slug, term, note}]}]}`. Each alias entry links the wording used by each edition in edition order. Metric wording drift uses `kind: metric` and `metric_key`; term drift uses `kind: term`. Validation checks doc slugs, `kind`, non-empty terms, and that a metric alias's `metric_key` exists in at least one edition's `targets.json`.
 - Initial curated examples: the round-2 term drift pairs and the metric wording drift pair(s); initial target extraction covers the KPI/target tables the review names (CAP24 Tables 14.5/14.6/15.5; CAP26/27 KPI targets) with coverage recorded by the audit.
-- Additive minor bump of the bundle contract (next minor, 3.2.0 if it lands first). Consumers ignore unknown fields.
+- Additive minor bump of the bundle contract (next minor, 3.6.0 in this landing). Consumers ignore unknown fields.
 
 Out of scope: rewriting source wording; the web targets/term comparison display (web change `2026-12-17-climate-action-plan-series`); the edition changelog (change `climate-action-plan-crosswalk-and-legacy-register`); automatic NLP inference of aliases (curated with evidence); re-running the converter.
 

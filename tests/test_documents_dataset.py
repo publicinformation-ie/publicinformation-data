@@ -81,3 +81,53 @@ def test_held_documents_are_listed_as_held_in_index_failed():
     for doc in held:
         assert failed[doc["doc_slug"]]["reason"] == "held"
         assert failed[doc["doc_slug"]]["message"] == doc["hold"]
+
+
+def test_published_plan_targets_and_glossary_files_match_bundle_and_rules():
+    import tarfile
+
+    docs = INDEX.parent
+    expected = {
+        "climate-action-plan-2024": ["targets.json", "glossary.json"],
+        "climate-action-plan-2025": ["targets.json", "glossary.json"],
+        "climate-action-plan-2026-2027": [
+            "targets.json", "glossary.json", "term-aliases.json"],
+    }
+    found = {}
+    for doc_dir in sorted(p for p in docs.iterdir() if p.is_dir()):
+        names = [n for n in ("targets.json", "glossary.json", "term-aliases.json")
+                 if (doc_dir / n).is_file()]
+        found[doc_dir.name] = names
+    assert {slug: names for slug, names in found.items() if names} == expected
+
+    for slug, names in expected.items():
+        with tarfile.open(docs / slug / "bundle.tar.gz") as tar:
+            members = {m.name: tar.extractfile(m).read()
+                       for m in tar.getmembers() if m.isfile()}
+        for name in names:
+            loose = (docs / slug / name).read_bytes()
+            assert members[name] == loose
+        targets = json.loads((docs / slug / "targets.json").read_text())
+        assert targets["contract_version"] == "3.6.0"
+        assert all(row["value"] is None for row in targets["targets"]
+                   if row["confidence"] == "low")
+
+    cap24 = json.loads(
+        (docs / "climate-action-plan-2024" / "targets.json").read_text())["targets"]
+    sample = next(r for r in cap24
+                  if r["source_table"] == "Table 14.5" and r["source_page"] == 209
+                  and r["metric"] == "Up to 2.5 TWh of district heating")
+    assert (sample["value"], sample["unit"], sample["confidence"]) == (2.5, "TWh", "high")
+    assert sample["metric_key"] == "district-heating-capacity"
+
+    cap26 = json.loads(
+        (docs / "climate-action-plan-2026-2027" / "targets.json").read_text())
+    assert cap26["targets"] and any(
+        r["year"] == 2030 and r["value"] == 80 and r["unit"] == "%"
+        and r["confidence"] == "high" for r in cap26["targets"])
+    aliases = json.loads(
+        (docs / "climate-action-plan-2026-2027" / "term-aliases.json").read_text())
+    assert len(aliases["aliases"]) == 5
+    assert {a["key"] for a in aliases["aliases"]} >= {
+        "private-wires", "microgeneration", "zero-emission-gas",
+        "inhibited-urea-replacement", "district-heating-capacity-words"}

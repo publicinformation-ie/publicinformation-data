@@ -4,6 +4,20 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [documents 3.6.0] - 2026-12-17
+
+Additive (MINOR) bundle-contract change: `index.json` `version` 3.5.0 -> 3.6.0; 49 published documents and 2 held documents. No slug, section path or section HTML changes.
+
+### Added
+- `targets.json` at the root of the bundle and loose at `documents/<doc-slug>/targets.json` for the three published Climate Action Plan editions: `climate-action-plan-2024` (30 rows, 8 high-confidence), `climate-action-plan-2025` (16 rows, 5 high-confidence) and `climate-action-plan-2026-2027` (14 rows, 9 high-confidence). Each row carries `metric` (the edition's printed wording), stable `metric_key`, `sector`, `year`, `value`, `unit`, `baseline_year`, `baseline_value`, `source_cell`, `source_table`, `source_page` and `confidence`; a garbled, ranged or ambiguous cell keeps `value: null` and `confidence: low`. Curated table selections, metric aliases and review dates are in `pipelines/document_pipeline/plan_targets.yml`; fallback keys are listed in the step audit.
+- `glossary.json` at the root of the bundle and loose for each edition with a glossary section: CAP 2024 252 terms, CAP 2025 167 terms and CAP 2026/2027 119 terms, each with `term`, `definition` and `source_page` in source order with the edition's own wording.
+- `term-aliases.json` (curated `pipelines/document_pipeline/term_aliases.yml`) on the newest edition `climate-action-plan-2026-2027` only, inside its bundle and loose with identical bytes: five alias entries linking the reviewed term drift (`Private Wires`, `micro-generation`, `zero-emission gas`, `inhibited urea` and district-heating capacity wording) with edition slugs and notes. Source wording is never rewritten.
+- New step `extract_targets_glossary` before `publish_bundles`, reading the published section HTML and PDF text layer; no converter re-run and no upstream file rewritten. A document without target tables or a glossary section publishes no corresponding file.
+
+### Changed
+- `actions.json` files carry `contract_version` 3.6.0 and bundles whose `toc.json` carries the new contract version gain a new `bundle_sha256`; all 49 published bundles are repacked under contract 3.6.0.
+- `document-bundle-contract.md` documents contract 3.6.0: the optional file URLs and bundle members, the three file shapes and the consumer migration note (accept the minor version, ignore unknown files/fields, treat a missing file as none published, and never infer a low-confidence target value).
+
 ## [documents 3.5.0] - 2026-12-17
 
 Additive (MINOR) bundle-contract change: `index.json` `version` 3.4.0 -> 3.5.0; 49 published documents and 2 held documents. No slug, section path or section HTML changes.
