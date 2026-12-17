@@ -36,5 +36,5 @@ An action's canonical `id` SHALL be `<SECTOR>/<YY>/<N>` with no internal spaces.
 
 #### Scenario: Prose references match the canonical form
 
-- **WHEN** a reference in running text is printed with a space such as `IN/26/ 1`
-- **THEN** the published text normalises the ID to `IN/26/1` while keeping the printed form in `id_printed` (the prose text repair is in change `repair-document-text-and-tables`)
+- **WHEN** a reference in a table cell is printed with a space such as `IN/26/ 1`
+- **THEN** the action's canonical `id` is `IN/26/1` and its printed reference is whitespace-normalised to `IN/26/1` (the prose text repair is in change `repair-document-text-and-tables`)

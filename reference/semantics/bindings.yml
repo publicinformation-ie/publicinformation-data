@@ -75,6 +75,14 @@ bindings:
      caveat: "A reported progress status of an action in one progress report, not the state of the action today."}
   - {dataset: public-body-actions, field: relationship, file: action-relationships.csv, match: scheme, target: {scheme: action-relationship},
      caveat: "A relationship between two actions across plans or reports."}
+  - {dataset: public-body-actions, field: sector, file: actions.csv, match: scheme, target: {scheme: cap-sectors},
+     caveat: "The sector the Climate Action Plan prints for the action's reference prefix. Empty for actions with no coded reference, such as the Sustainable Mobility Policy and Road Safety Strategy plans."}
+  - {dataset: public-body-actions, field: sector, value: "", file: actions.csv, match: close, target: {concept: "missingness:not_applicable"},
+     evidence: "public/latest/public-body-actions/README.md: sector is a Climate Action Plan code; it is empty for plans with ordinal references and no coded sector prefix.",
+     caveat: "Not a missing sector: the plan does not use sector-coded references."}
+  - {dataset: public-body-actions, field: in_annex_source, value: not-applicable, match: exact, target: {concept: "missingness:not_applicable"},
+     evidence: "public/latest/public-body-actions/README.md: in_annex_source is not-applicable when the plan has no annex (the Sustainable Mobility Policy and Road Safety Strategy plans).",
+     caveat: "Not a missing annex: the plan has no Annex of Actions."}
   - {dataset: spc-meetings, field: text_source, file: meetings.csv, match: scheme, target: {scheme: spc-text-source}}
   - {dataset: spc-meetings, field: category, file: attendance.csv, match: scheme, target: {scheme: spc-attendee-category}}
   - {dataset: spc-meetings, field: status, file: attendance.csv, match: scheme, target: {scheme: spc-attendance-status},

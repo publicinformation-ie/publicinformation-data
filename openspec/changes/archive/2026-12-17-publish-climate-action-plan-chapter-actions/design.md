@@ -16,7 +16,7 @@ A font probe of `steps/fetch_pdfs/pdfs/*.pdf` (PyMuPDF `get_text("dict")`) and a
 | Claim | Result |
 |---|---|
 | CAP25 annex "truncated" | **Complete.** 96 pages, 82 distinct `/25/` references matching the published 82. The "missing" AG/25/6–21 etc. are printed only in the Plan's chapter tables. |
-| CAP24 annex "truncated" | **Complete.** Its PDF prints 126 references, all published. TR/24/8, 10, 23, 26 are printed only in the CAP24 Plan's chapter tables; the plan's 14 of 60 sector actions in the annex are joined rows. |
+| CAP24 annex "truncated" | **Complete.** Its PDF prints 126 references, all published. TR/24/8, 10, 23, 26 are printed only in the CAP24 Plan's chapter tables; the Plan's 118 rows that repeat an annex action are joined rows (227 printed rows: 109 plan-only + 118 joined). |
 | Loss counts by source | CAP24 Plan 109 plan-only references, CAP25 Plan 85, CAP26/27 Plan 107. |
 | EL/24/5 and IN/24/3 "in chapters, not Annex" | The other way round: both are annex-only. |
 | CAP25 annex ends in "image placeholders" | A blank page and the back cover, not lost actions. |
@@ -86,7 +86,7 @@ A curated `cap_sectors.yml` vocabulary maps every edition's prefixes (22, includ
 
 ### D5. Deadlines: quarter codes, recurring, disagreements
 
-`stated_deadlines.py` and `resolve_action_identity` normalise spaced quarter codes (`Q 4 2024` → Q4 2024), parse multiple quarters (`Q1 and Q3`) into start/end, and set `recurring: true` for multi-quarter and annual schedules (`Q2 and Q4 Annually`). `original_due`/`stated_due`/`due_raw` expose the parsed and printed forms. When a reprint states a different due date for an existing action (for example CAP24 annex "Q3 2024" vs CAP25 annex reprint "Q2 2024" for `EL/24/3`), the reprint is kept as a joined row with its own stated date and the disagreement is listed in the release check output, never silently resolved. The web `action-deadlines` capability reads the normalised values.
+`stated_deadlines.py` and `resolve_action_identity` normalise spaced quarter codes (`Q 4 2024` → Q4 2024), parse multiple quarters (`Q1 and Q3`) as an annual recurring schedule with no date bounds, and set `recurring: true` for multi-quarter and annual schedules (`Q2 and Q4 Annually`). `original_due`/`stated_due`/`due_raw` expose the parsed and printed forms. When a reprint states a different due date for an existing action (for example CAP24 annex "Q3 2024" vs CAP25 annex reprint "Q2 2024" for `EL/24/3`), the reprint is kept as a joined row with its own stated date and the disagreement is listed in the release check output, never silently resolved. The web `action-deadlines` capability reads the normalised values.
 
 ### D6. Same-reference edges and curation
 
@@ -114,7 +114,7 @@ New columns, new rows and the corrected deadline values make a MINOR release, 3.
 
 ### D9. Contract: additive minor bump
 
-`CONTRACT_VERSION` goes to the next minor (3.2.0 if this lands first). The contract gets §2 (URLs for `actions.json`, loose section files), §4 (bundle interior, `actions.json` schema, new fields), and §8 (changelog and consumer migration note: accept the minor, ignore unknown files and fields). Several data changes bump the same version; the last to archive restates the union of the file lists (`toc.json`, `actions.json`, `crosswalk.json`, `changelog.json`, `action-register.json`, `targets.json`, `glossary.json`, `term-aliases.json`, `coverage.json`) and the contract version they reach together.
+`CONTRACT_VERSION` goes to the next minor: 3.5.0, since 3.4.0 shipped before this change landed. The contract gets §2 (URLs for `actions.json`, loose section files), §4 (bundle interior, `actions.json` schema, new fields), and §8 (changelog and consumer migration note: accept the minor, ignore unknown files and fields). Later data changes that add bundle files bump the minor again; the last to archive restates the union of the file lists and the contract version they reach together.
 
 ## Risks / Trade-offs
 

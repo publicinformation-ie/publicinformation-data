@@ -52,7 +52,7 @@ def test_each_vocabulary_has_a_matching_csvw_descriptor():
             assert next(csv.reader(f)) == declared
 
 
-CSVW_PATH = REPO_ROOT / "public" / "v3.3.0" / "public-body-actions" / "public-body-actions.csv-metadata.json"
+CSVW_PATH = REPO_ROOT / "public" / "v3.4.0" / "public-body-actions" / "public-body-actions.csv-metadata.json"
 SCHEMA_PATH = REPO_ROOT / "public" / "schemas" / "public-body-actions.schema.json"
 TTL_PATH = REPO_ROOT / "public" / "catalog" / "dataset-public-body-actions.ttl"
 
@@ -103,11 +103,12 @@ def test_the_ttl_has_a_stampable_dct_modified():
     assert len(re.findall(r'(dct:modified\s+")[^"]*("\^\^xsd:date\s*;)', text)) == 1
 
 
-def test_the_ttl_declares_version_3_3_0_and_points_at_the_v3_3_0_files():
+def test_the_ttl_declares_version_3_4_0_and_points_at_the_v3_4_0_files():
     ttl = TTL_PATH.read_text()
-    assert 'owl:versionInfo "3.3.0"' in ttl
+    assert 'owl:versionInfo "3.4.0"' in ttl
     assert "v2.0.0/public-body-actions" not in ttl
-    assert "v3.3.0/public-body-actions/actions.csv" in ttl
+    assert "v3.3.0/public-body-actions" not in ttl
+    assert "v3.4.0/public-body-actions/actions.csv" in ttl
 
 
 def test_the_schema_action_properties_include_the_display_columns():
@@ -153,3 +154,260 @@ def test_the_schema_defines_the_stated_deadline_properties():
     assert props["stated_deadline_end"]["format"] == "date"
     assert props["stated_deadline_precision"]["enum"] == ["day", "month", "quarter", "year", "range", None]
     assert props["stated_deadline_quote"]["type"] == ["string", "null"]
+
+
+NEW_ACTION_COLUMNS = ["in_annex", "in_annex_source", "chapter_slug", "section_slug",
+                      "sector", "recurring"]
+
+
+def test_the_action_table_ends_with_the_six_new_columns_in_order():
+    tables = {t["url"]: t for t in csvw()["tables"]}
+    names = [c["name"] for c in tables["actions.csv"]["tableSchema"]["columns"]]
+    assert names[-6:] == NEW_ACTION_COLUMNS
+
+
+def test_the_csvw_matches_the_transform_column_order():
+    import transform_public_body_actions as transform
+    tables = {t["url"]: t for t in csvw()["tables"]}
+    names = [c["name"] for c in tables["actions.csv"]["tableSchema"]["columns"]]
+    assert names == transform.ACTION_FIELDS
+
+
+def test_the_boolean_columns_are_declared_boolean_and_nullable():
+    tables = {t["url"]: t for t in csvw()["tables"]}
+    columns = {c["name"]: c for c in tables["actions.csv"]["tableSchema"]["columns"]}
+    for name in ("in_annex", "recurring"):
+        assert columns[name]["datatype"] == "boolean", name
+        assert columns[name].get("required") is False, name
+    assert columns["in_annex_source"]["datatype"] == "string"
+
+
+def test_the_schema_declares_the_new_action_properties():
+    schema = json.loads(SCHEMA_PATH.read_text())
+    props = schema["$defs"]["Action"]["properties"]
+    for name in NEW_ACTION_COLUMNS:
+        assert name in props, name
+    assert props["in_annex"]["type"] == ["boolean", "null"]
+    assert props["recurring"]["type"] == ["boolean", "null"]
+    assert set(props["in_annex_source"]["enum"]) == {
+        "annex-document", "bold-marker", "not-applicable", None}
+    for name in ("chapter_slug", "section_slug", "sector"):
+        assert props[name]["type"] == ["string", "null"], name
+
+
+def test_the_schema_sector_codes_equal_the_sector_vocabulary():
+    schema = json.loads(SCHEMA_PATH.read_text())
+    props = schema["$defs"]["Action"]["properties"]
+    codes = {r["notation"] for r in read_vocabulary("cap-sectors.csv")}
+    assert set(props["sector"]["enum"]) == codes | {None}
+
+
+def test_the_sector_vocabulary_is_generated_from_the_curated_file():
+    import subprocess
+    import sys
+    result = subprocess.run(
+        [sys.executable, str(REPO_ROOT / "scripts" / "build_cap_sectors_vocabulary.py"),
+         "--check"], capture_output=True, text=True)
+    assert result.returncode == 0, result.stderr
+
+
+def test_the_sector_vocabulary_has_a_descriptor_and_a_description_for_every_term():
+    descriptor = json.loads((VOCAB_DIR / "cap-sectors.csv-metadata.json").read_text())
+    declared = [c["name"] for c in descriptor["tableSchema"]["columns"]]
+    with (VOCAB_DIR / "cap-sectors.csv").open(newline="", encoding="utf-8") as f:
+        assert next(csv.reader(f)) == declared
+    for row in read_vocabulary("cap-sectors.csv"):
+        assert row["description"].strip(), row["notation"]
+
+
+def test_the_registry_lists_the_sector_vocabulary():
+    registry = json.loads((VOCAB_DIR / "registry.json").read_text())
+    ids = {v["id"] for v in registry["vocabularies"]}
+    assert "cap-sectors" in ids
+
+
+# --- dataset 3.4.0: new columns, count pins and corrections ------------------
+
+PUBLISHED_DIR = REPO_ROOT / "public" / "v3.4.0" / "public-body-actions"
+PREVIOUS_DIR = REPO_ROOT / "public" / "v3.3.0" / "public-body-actions"
+
+
+def _read_dir(directory, name):
+    with (directory / name).open(newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def test_the_actions_table_has_the_six_new_columns_at_the_end():
+    with (PUBLISHED_DIR / "actions.csv").open(newline="", encoding="utf-8") as f:
+        header = next(csv.reader(f))
+    assert header[-6:] == NEW_ACTION_COLUMNS
+    assert len(header) == 29
+
+
+def test_jsonld_actions_carry_the_new_columns_with_typed_values():
+    data = json.loads((PUBLISHED_DIR / "public-body-actions.jsonld").read_text(encoding="utf-8"))
+    actions = [node for node in data["@graph"] if node.get("@type") == "act:Action"]
+    assert len(actions) == 1169
+    codes = {row["notation"] for row in read_vocabulary("cap-sectors.csv")}
+    for node in actions:
+        for name in NEW_ACTION_COLUMNS:
+            assert name in node, (node.get("action_id"), name)
+        assert node["in_annex"] in (True, False, None)
+        assert node["recurring"] in (True, False, None)
+        assert node["sector"] in codes | {None}
+        assert node["in_annex_source"] in (
+            "annex-document", "bold-marker", "not-applicable", None)
+
+
+def test_every_3_3_0_row_keeps_its_existing_columns_apart_from_the_listed_corrections():
+    old = {r["action_id"]: r for r in _read_dir(PREVIOUS_DIR, "actions.csv")}
+    new = {r["action_id"]: r for r in _read_dir(PUBLISHED_DIR, "actions.csv")}
+    assert len(old) == 839
+    assert set(old) <= set(new)
+    corrections = {
+        "climate-action-plan-2023-annex-of-actions#PS/23/5": {
+            "original_deadline_precision": "annual",
+            "original_deadline_confidence": "stated"},
+        "climate-action-plan-2023-annex-of-actions#CP/23/6/A": {
+            "original_deadline_precision": "annual",
+            "original_deadline_confidence": "stated"},
+        "climate-action-plan-2024-annex-of-actions#PS/24/5": {
+            "original_deadline_precision": "annual",
+            "original_deadline_confidence": "stated"},
+        "climate-action-plan-2024-annex-of-actions#JM/24/1": {
+            "original_deadline_start": "2024-10-01",
+            "original_deadline_precision": "quarter",
+            "original_deadline_label": "Q 4 2024",
+            "original_deadline_milestones": ""},
+    }
+    changed = set()
+    for action_id, old_row in old.items():
+        new_row = new[action_id]
+        expected_changes = corrections.get(action_id, {})
+        if expected_changes:
+            changed.add(action_id)
+        for column in old_row:
+            expected = expected_changes.get(column, old_row[column])
+            assert new_row[column] == expected, (
+                action_id, column, old_row[column], new_row[column])
+
+
+def test_the_action_source_and_total_count_pins_hold():
+    rows = _read_dir(PUBLISHED_DIR, "actions.csv")
+    counts = {}
+    for row in rows:
+        counts[row["plan_slug"]] = counts.get(row["plan_slug"], 0) + 1
+    assert len(rows) == 1169
+    assert counts["climate-action-plan-2025-annex-of-actions"] == 82
+    assert counts["climate-action-plan-2025"] == 85
+    assert counts["climate-action-plan-2024-annex-of-actions"] == 126
+    assert counts["climate-action-plan-2024"] == 109
+    assert counts["climate-action-plan-2026-2027"] == 107
+    cap_slugs = [slug for slug in counts if slug.startswith("climate-action-plan")]
+    assert sum(counts[slug] for slug in cap_slugs) == 954
+    assert counts["sustainable-mobility-policy-action-plan-2022-2025"] == 91
+    assert counts["sustainable-mobility-policy-action-plan-2026-2030"] == 95
+    assert (counts["sustainable-mobility-policy-action-plan-2022-2025"]
+            + counts["sustainable-mobility-policy-action-plan-2026-2030"]) == 186
+    assert counts["road-safety-strategy-phase-2-action-plan-2025-2027"] == 29
+
+
+def test_the_two_recovered_sub_action_observations_are_the_only_observation_additions():
+    old = {(r["action_id"], r["report_slug"]): r
+           for r in _read_dir(PREVIOUS_DIR, "action-status-observations.csv")}
+    new = {(r["action_id"], r["report_slug"]): r
+           for r in _read_dir(PUBLISHED_DIR, "action-status-observations.csv")}
+    assert len(old) == 1189 and len(new) == 1191
+    assert set(old) <= set(new)
+    for key, row in old.items():
+        assert new[key] == row
+    assert sorted(set(new) - set(old)) == [
+        ("climate-action-plan-2023-annex-of-actions#EL/23/10/A",
+         "climate-action-plan-2023-q3-progress-report"),
+        ("climate-action-plan-2023-annex-of-actions#EL/23/10/B",
+         "climate-action-plan-2023-q2-progress-report"),
+    ]
+
+
+def test_relationships_replace_automatic_lineage_with_reference_family_edges():
+    old = _read_dir(PREVIOUS_DIR, "action-relationships.csv")
+    new = _read_dir(PUBLISHED_DIR, "action-relationships.csv")
+    assert len(old) == 156 and len(new) == 164
+    old_carried = [r for r in old if r["relationship"] == "carried_forward_to"]
+    assert len(old_carried) == 7
+    assert all(r["method"] == "extracted" for r in old_carried)
+    new_carried = [r for r in new if r["relationship"] == "carried_forward_to"]
+    assert [(r["from_action_id"], r["to_action_id"], r["method"]) for r in new_carried] == [(
+        "climate-action-plan-2023-annex-of-actions#LU/25/1",
+        "climate-action-plan-2025-annex-of-actions#LU/25/1", "curated")]
+    assert not [r for r in new if r["family"] == "lineage" and r["method"] != "curated"]
+    shares = [r for r in new if r["relationship"] == "shares_reference_with"]
+    assert len(shares) == 14
+    assert all(r["family"] == "reference" for r in shares)
+    assert {r["to_action_id"].split("#")[1] for r in shares} == {
+        "AD/25/1", "AD/25/2", "AG/24/1", "AG/24/2", "LU/25/1", "MA/24/1",
+        "RE/24/1", "RE/24/2", "RE/24/3", "RE/25/1"}
+    old_other = {tuple(r.items()) for r in old
+                 if r["relationship"] != "carried_forward_to"}
+    new_other = {tuple(r.items()) for r in new
+                 if r["relationship"] not in ("carried_forward_to", "shares_reference_with")}
+    assert old_other == new_other
+
+
+def test_the_sector_and_annex_membership_columns_are_populated_as_pinned():
+    rows = _read_dir(PUBLISHED_DIR, "actions.csv")
+    codes = {row["notation"] for row in read_vocabulary("cap-sectors.csv")}
+    cap = [r for r in rows if r["plan_slug"].startswith("climate-action-plan")]
+    other = [r for r in rows if not r["plan_slug"].startswith("climate-action-plan")]
+    assert len(cap) == 954 and len(other) == 215
+    assert all(r["sector"] in codes for r in cap)
+    assert all(r["sector"] == "" and r["in_annex"] == ""
+               and r["in_annex_source"] == "not-applicable" for r in other)
+    membership = {}
+    for row in cap:
+        key = (row["in_annex"], row["in_annex_source"])
+        membership[key] = membership.get(key, 0) + 1
+    assert membership == {
+        ("true", "annex-document"): 653,
+        ("false", "annex-document"): 194,
+        ("true", "bold-marker"): 103,
+        ("false", "bold-marker"): 4,
+    }
+    recurring = {r["action_id"] for r in rows if r["recurring"] == "true"}
+    assert recurring == {
+        "sustainable-mobility-policy-action-plan-2026-2030#40",
+        "sustainable-mobility-policy-action-plan-2026-2030#64",
+        "sustainable-mobility-policy-action-plan-2022-2025#2",
+        "sustainable-mobility-policy-action-plan-2022-2025#62",
+        "climate-action-plan-2023-annex-of-actions#PS/23/5",
+        "climate-action-plan-2023-annex-of-actions#CP/23/6/A",
+        "climate-action-plan-2023-annex-of-actions#CE/23/10",
+        "climate-action-plan-2024-annex-of-actions#PS/24/5",
+    }
+    assert all(r["recurring"] in ("true", "false") for r in rows)
+
+
+def test_published_action_files_match_the_document_bundles_and_release():
+    documents = REPO_ROOT / "public" / "documents"
+    index = json.loads((documents / "index.json").read_text(encoding="utf-8"))
+    published = {d["doc_slug"] for d in index["documents"]}
+    with_files = {p.parent.name for p in documents.glob("*/actions.json")}
+    assert with_files == {
+        "climate-action-plan-2024", "climate-action-plan-2024-annex-of-actions",
+        "climate-action-plan-2025", "climate-action-plan-2025-annex-of-actions",
+        "climate-action-plan-2026-2027",
+        "road-safety-strategy-phase-2-action-plan-2025-2027",
+        "sustainable-mobility-policy-action-plan-2022-2025",
+        "sustainable-mobility-policy-action-plan-2026-2030"}
+    assert with_files <= published
+    toc = json.loads((documents / "climate-action-plan-2025" / "toc.json").read_text(encoding="utf-8"))
+    agriculture = next(c for c in toc["chapters"] if c["slug"] == "chapter-15-agriculture")
+    assert agriculture["action_count"] == 21
+    assert agriculture["action_count_by_theme"] == {"agriculture": 21}
+    cap25 = json.loads((documents / "climate-action-plan-2025" / "actions.json").read_text(encoding="utf-8"))
+    assert len(cap25["actions"]) == 167
+    annex = json.loads((documents / "climate-action-plan-2025-annex-of-actions" / "actions.json").read_text(encoding="utf-8"))
+    lu = next(a for a in annex["actions"] if a["id"] == "LU/25/1")
+    assert lu["replaces"] == ["climate-action-plan-2023-annex-of-actions#LU/25/1"]
+    ad = next(a for a in annex["actions"] if a["id"] == "AD/25/1")
+    assert ad["replaces"] == []
