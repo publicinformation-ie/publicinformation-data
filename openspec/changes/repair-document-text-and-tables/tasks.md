@@ -26,15 +26,15 @@
 
 ## 4. Text-layer repairs (repair.py)
 
-- [ ] 4.1 Add failing tests with page-span fixtures:
+- [x] 4.1 Add failing tests with page-span fixtures:
   - CAP25 p.120 `2023` + raised 6.41pt `33` gives `2023<sup>33</sup>`.
   - CAP26/27 p.57 `2024-2030` + `7` gives `2024-2030<sup>7</sup>`.
   - A non-raised `20307` is left alone.
   - A duplicated fused string on one page is left alone, and the skip is logged.
 
   Implement footnote-marker restoration (`footnote_markers_restored`). Verify the tests pass.
-- [ ] 4.2 Add failing tests: `climaterelated` with a mid-line `climate-related` elsewhere in the document restores the hyphen; `accessibility` from `accessi-`/`bility` is unchanged; a URL `epa.ie/ourservices/` with `our-services` printed mid-line is restored. Implement the per-document hyphen index (`hyphens_restored`). Verify the tests pass.
-- [ ] 4.3 Add failing tests for keyed-table detection:
+- [x] 4.2 Add failing tests: `climaterelated` with a mid-line `climate-related` elsewhere in the document restores the hyphen; `accessibility` from `accessi-`/`bility` is unchanged; a URL `epa.ie/ourservices/` with `our-services` printed mid-line is restored. Implement the per-document hyphen index (`hyphens_restored`). Verify the tests pass.
+- [x] 4.3 Add failing tests for keyed-table detection:
   - CAP26/27 tables 5.4–10.4 are keyed.
   - A glossary table is not.
 
@@ -44,8 +44,8 @@
   - A row that cannot be located in the spans stays.
 
   Implement both (`continuation_rows_merged`). Verify the tests pass.
-- [ ] 4.4 Add failing tests: key cell `IN/26/ 1` becomes `IN/26/1` (`key_ids_normalised`), and a prose token "see IN/26/ 1" becomes "see IN/26/1" (`prose_ids_normalised`) with surrounding text unchanged. Implement both (owner decision); verify tests pass.
-- [ ] 4.5 Add a `repair.py` section to `steps/assemble_html/README.md` with the evidence rules (D2) and thresholds. Verify the README names every threshold used in code.
+- [x] 4.4 Add failing tests: key cell `IN/26/ 1` becomes `IN/26/1` (`key_ids_normalised`), and a prose token "see IN/26/ 1" becomes "see IN/26/1" (`prose_ids_normalised`) with surrounding text unchanged. Implement both (owner decision); verify tests pass.
+- [x] 4.5 Add a `repair.py` section to `steps/assemble_html/README.md` with the evidence rules (D2) and thresholds. Verify the README names every threshold used in code.
 
 ## 5. Page-split tables
 

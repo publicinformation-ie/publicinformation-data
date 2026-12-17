@@ -13,5 +13,16 @@
   "image_full_page_fraction": 0.75,
   "image_min_side_fraction": 0.02,
   "image_match_fraction": 0.5,
-  "vector_min_drawings": 50
+  "vector_min_drawings": 50,
+  "repairs": {
+    "footnote_markers": true,
+    "hyphens": true,
+    "inline_merge": true,
+    "heading_numbering": true,
+    "continuation_rows": true,
+    "page_joins": true,
+    "empty_rows": true,
+    "colspan_trim": true,
+    "key_ids": true
+  }
 }
