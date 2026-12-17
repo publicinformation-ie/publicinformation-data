@@ -71,3 +71,10 @@ def test_continuation_row_signal_and_same_prefix_signal():
 def test_non_consecutive_pages_not_joined():
     out, _ = run([blk("a", 20, table(("1", "x"))), blk("b", 22, table(("2", "y")))])
     assert len(out) == 2
+
+
+def test_dropped_repeated_header_text_is_reported_with_its_page():
+    dropped = []
+    join_split_tables([blk("a", 20, table(("1", "x"))), blk("b", 21, table(("2", "y")))],
+                      None, lambda page, text: dropped.append((page, text)))
+    assert dropped == [(21, "Ref Action")]

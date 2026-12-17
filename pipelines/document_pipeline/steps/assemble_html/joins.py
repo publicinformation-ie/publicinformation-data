@@ -91,9 +91,12 @@ def _stamp_row(row: str, page: int) -> str:
     return re.sub(r"^<tr\b", f'<tr data-page="{page}"', row, count=1, flags=re.I)
 
 
-def join_split_tables(blocks: list, on_event=None) -> list:
+def join_split_tables(blocks: list, on_event=None, on_dropped=None) -> list:
     """The block list with split tables joined. `on_event(kind, page, count)`
-    reports `table_joined` / `footnote_moved` (page = the first part's page)."""
+    reports `table_joined` / `footnote_moved` (page = the first part's page).
+    `on_dropped(page, text)` gets the text of a dropped repeated header row, with
+    the page it was printed on, so recall can credit it: the words are published
+    once, on the first part's page."""
     out: list = []
     pending: list = []          # footnotes held between the current table and what follows
     last: dict | None = None    # index into `out` of the table being extended
@@ -114,6 +117,8 @@ def join_split_tables(blocks: list, on_event=None) -> list:
             signal = _signal(a_rows, b_rows)
             if signal:
                 drop = 1 if signal == "repeated_header" else 0
+                if drop and on_dropped:
+                    on_dropped(int(block["page"]), _text(b_rows[0]))
                 add = "".join(_stamp_row(r, int(block["page"])) for r in b_rows[drop:])
                 html = a["html"]
                 cut = html.lower().rfind("</tbody>")

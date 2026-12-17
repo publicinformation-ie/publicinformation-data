@@ -144,7 +144,9 @@ def audit_bundle(bundle: Path, pages: dict | None = None) -> dict:
     if pages is None:
         out.update(fused_markers=None, marker_total=None, joined_compounds=None)
     else:
-        by_page = published_text_by_page(sections)
+        # A marker already in <sup> is not fused: separate it from the word first.
+        by_page = published_text_by_page(
+            [re.sub(r"<sup\b[^>]*>.*?</sup>", " ", h, flags=re.S) for h in sections])
         total = fused = 0
         for number, spans in pages.items():
             for token, digits in repair.find_footnote_markers(spans):
@@ -154,8 +156,10 @@ def audit_bundle(bundle: Path, pages: dict | None = None) -> dict:
         idx = repair.HyphenIndex(pages)
         joined = 0
         for number, found in idx.pairs.items():
-            words = {re.sub(r"\W", "", w.casefold()) for w in by_page.get(number, "").split()}
-            joined += sum(1 for k in found if re.sub(r"\W", "", k) in words)
+            # Keep in-word hyphens: "climate-related" is the repaired form and
+            # must not count as the joined "climaterelated".
+            words = {re.sub(r"[^\w-]", "", w.casefold()) for w in by_page.get(number, "").split()}
+            joined += sum(1 for k in found if re.sub(r"[^\w-]", "", k) in words)
         out.update(fused_markers=fused, marker_total=total, joined_compounds=joined)
     return out
 

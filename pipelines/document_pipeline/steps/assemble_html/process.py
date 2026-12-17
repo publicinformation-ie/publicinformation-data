@@ -306,6 +306,7 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
     graphic_ids = {p["asset_id"] for p in graphic_pages}
     graphic_used: set = set()
     heading_text_by_page: dict = {}
+    dropped_text_by_page: dict = {}   # repeated table headers dropped by a join
     cleanup_counts = {"empty_paragraphs": 0, "empty_tables": 0,
                       "empty_list_items": 0, "empty_lists": 0, "empty_figures": 0,
                       "escaped_markup_repairs": 0, "captions_bound": 0,
@@ -363,7 +364,9 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
 
         orig_sblocks = sblocks
         if repair_ctx.on("page_joins"):
-            sblocks = join_split_tables(sblocks, on_cleanup)
+            sblocks = join_split_tables(
+                sblocks, on_cleanup,
+                lambda page, text: dropped_text_by_page.setdefault(page, []).append(text))
         html = render_section(sblocks, asset_src=asset_src, on_cleanup=on_cleanup,
                               repair=repair_ctx)
         html_off = (render_section(orig_sblocks, asset_src=asset_src, repair=repair_off)
@@ -449,6 +452,8 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
     # --- recall ---
     published = published_text_by_page(rendered)
     for page, texts in heading_text_by_page.items():
+        published[page] = published.get(page, "") + " " + " ".join(texts)
+    for page, texts in dropped_text_by_page.items():
         published[page] = published.get(page, "") + " " + " ".join(texts)
     published_off = None
     if any_repair:

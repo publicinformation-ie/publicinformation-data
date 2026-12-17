@@ -106,7 +106,7 @@
 - [ ] 10.3 Write failing tests for `status_glyphs`: a tick glyph cell becomes `[Delivered]` in HTML and `full.md`; inline glyph becomes text; an unmapped glyph logs `UnmappedStatusGlyph` and is unchanged; `documents.py` rejects malformed maps. Implement, verify pass, then curate the mappings for the progress reports whose status is glyph-only (from task 1.2 audit), using status words matching the action status vocabulary where equivalent. Owner reviews each map.
 - [ ] 10.4 Write failing tests for `infographic_subset`: the declared statement and count render as caption/text after the image and the first image `alt` includes the statement; an undeclared candidate is logged. Implement; verify pass. Curate the statement/count only where the document states them.
 - [x] 10.5 Update `steps/assemble_html/README.md` and `compare_bundles.py` counters for the new repairs, and add all new counter keys to the comparison report test. Verify every new counter appears in the report.
-- [ ] 10.6 Re-run the baseline audit after all repairs and record before/after for each round-2 case. If the review's claims (Industry flattening, 97/125 unanchored IDs, KPI garbles, broken contents) do not reproduce, record the evidence and do not invent repairs.
+- [x] 10.6 Re-run the baseline audit after all repairs and record before/after for each round-2 case. If the review's claims (Industry flattening, 97/125 unanchored IDs, KPI garbles, broken contents) do not reproduce, record the evidence and do not invent repairs.
 
 ## 11. Contract
 
@@ -120,12 +120,12 @@
 
 ## 12. Whole-corpus verification
 
-- [ ] 12.1 Run `assemble_html --force` over every curated document, then `compare_bundles.py` against `public/documents/`. Verify all of the following:
+- [x] 12.1 Run `assemble_html --force` over every curated document, then `compare_bundles.py` against `public/documents/`. Verify all of the following:
   - 0 `RepairLowersRecall`.
   - 0 new `TextLoss` or `ImageLoss`.
   - 0 slug-set changes.
   - Every held or failed document is still listed.
-- [ ] 12.2 Re-run the 1.1 audit on the candidate bundles and save the result in `baseline.md` beside the baseline. Verify these concrete results:
+- [x] 12.2 Re-run the 1.1 audit on the candidate bundles and save the result in `baseline.md` beside the baseline. Verify these concrete results:
   - CAP26/27 `full.md` has no `IN/26/ 1`, no `climaterelated`, no `**–****`, and no `|  |  |` rows.
   - `BE/26/2` is one row.
   - CAP25 `full.md` reads `2023<sup>33</sup>` and `MtCO2eq.<sup>25</sup>`.
@@ -133,7 +133,7 @@
   - Fused markers fall from 182 to at most the number logged as ambiguous.
   - Empty rows fall from 69 to 0.
   - Heading jumps fall from 53. Each one left is explained as a source gap.
-- [ ] 12.3 Spot-check 10 joined tables and 10 restored hyphens listed by the report against the PDFs. Record the slugs, pages and outcome in `baseline.md`. Verify there are no false joins or false hyphens. If there are any, tighten the rule and repeat 12.1.
+- [x] 12.3 Spot-check 10 joined tables and 10 restored hyphens listed by the report against the PDFs. Record the slugs, pages and outcome in `baseline.md`. Verify there are no false joins or false hyphens. If there are any, tighten the rule and repeat 12.1.
 
 ## Workflow follow-up
 
