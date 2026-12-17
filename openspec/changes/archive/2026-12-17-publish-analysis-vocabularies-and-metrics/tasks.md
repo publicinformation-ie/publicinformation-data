@@ -48,7 +48,7 @@
 - [x] 7.2 Implement the named coverage counters in `scripts/build_status.py`, reading committed files only. Use `held_back.json` for held motions, the public-bodies records for the local-authority and FOI-in-scope denominators, and the documents index for held documents. A counter that cannot compute returns `null` with a reason. Verify with `tests/test_build_status.py` cases for the motions coverage values and a missing hold list producing `null`.
 - [x] 7.3 Write the sanitised `public/status-errors/<dataset>.json` summaries (`{step, error_type, count}` only) and the `errors.summary_url` links. Extend `verify_status()` to check that the summaries are consistent with `errors.total`. Verify with a test that a fixture error record holding a raw value produces a summary with no raw value, message, path or URL.
 - [x] 7.4 Add `public/schemas/status.schema.json`, set `schema_version: 2`, and keep every v1 field. Verify with `tests/test_status_json.py`: the file validates against the schema, every v1 field is present with the same type, and every `known_limitations` URL under the data host maps to a file in `public/`.
-- [ ] 7.5 Have the user review the coverage denominators and `null_reason` texts. Then regenerate `public/status.json` and confirm `uv run python scripts/build_status.py --check` exits 0.
+- [x] 7.5 Have the user review the coverage denominators and `null_reason` texts. Then regenerate `public/status.json` and confirm `uv run python scripts/build_status.py --check` exits 0.
 
 ## 8. Root agent index
 
@@ -68,7 +68,7 @@
   - `uv run pytest tests/ -q`
   - `cd pipelines/foi_pipeline && uv run pytest tests/ -q`
   - `uv run pyright`
-- [ ] 10.3 Review the generated `public/` diff with the user before merge, confirming no existing dataset row, field value or concept URI changed. Verify with `git diff --stat main -- public/`, and check that the only existing files touched under `public/` are `status.json`, the two dataset READMEs and the CHANGELOG.
+- [x] 10.3 Review the generated `public/` diff with the user before merge, confirming no existing dataset row, field value or concept URI changed. Verify with `git diff --stat main -- public/`, and check that the only existing files touched under `public/` are `status.json`, the two dataset READMEs and the CHANGELOG.
 
 ## Workflow follow-up
 
