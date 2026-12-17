@@ -29,7 +29,7 @@ Start at [`public/README.md`](public/README.md) — the data hub, with one entry
 
 #### Curated Linked Data datasets
 
-Thirteen datasets are published as versioned Linked Data under `public/latest/<dataset>/` (always the newest release) and `public/vX.Y.Z/<dataset>/` (immutable per-version snapshots), each with its own JSON-LD, CSV, and CSV metadata (Transport Policies is the exception: CSV and CSV metadata only, no JSON-LD), plus a dataset-specific `README.md`:
+Fifteen datasets are published as versioned Linked Data under `public/latest/<dataset>/` (always the newest release) and `public/vX.Y.Z/<dataset>/` (immutable per-version snapshots), each with its own README, CSV and CSV metadata, and JSON-LD where the dataset provides it (Transport Policies is CSV/CSVW only; SPC Meetings publishes per-table JSON-LD; Transport RACI publishes CSV/CSVW, JSON and TTL variants):
 
 | Dataset | Version | Records | Docs |
 |---------|---------|---------|------|
@@ -44,8 +44,10 @@ Thirteen datasets are published as versioned Linked Data under `public/latest/<d
 | Consultation Feeds | v1.0.0 | 26 | [`public/latest/consultation-feeds/README.md`](public/latest/consultation-feeds/README.md) |
 | Staff Numbers | v1.0.0 | 220 | [`public/latest/staff-numbers/README.md`](public/latest/staff-numbers/README.md) |
 | Public Body Actions | v3.3.0 | 839 | [`public/latest/public-body-actions/README.md`](public/latest/public-body-actions/README.md) |
-| Motions | v3.0.0 | 53,519 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |
+| Motions | v3.1.0 | 53,519 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |
 | Active Travel Allocations | v1.0.0 | 5,060 | [`public/latest/active-travel-allocations/README.md`](public/latest/active-travel-allocations/README.md) |
+| SPC Meetings | v2.0.0 | 17 | [`public/latest/spc-meetings/README.md`](public/latest/spc-meetings/README.md) |
+| Transport RACI | v0.16.0 | 613 | [`public/latest/transport-raci/README.md`](public/latest/transport-raci/README.md) |
 
 `public-bodies` is regenerated automatically by the FOI pipeline's `export_status` step on every full run (logic in `src/lib/publish_public_bodies.py`), so it always stays in lockstep with `pipeline-data.json`; the other datasets are produced by standalone `scripts/transform_*.py` — one standalone `scripts/transform_*.py` script per dataset (`ls scripts/transform_*.py`).
 
@@ -307,7 +309,7 @@ All files in the `public/` directory are safe for direct use. There are two tier
 
 ### Curated Linked Data datasets
 
-The curated datasets — Public Bodies, FOI Disclosures, FOI Request Files, Who Does What, data.gov.ie Links, lobbying.ie Links, Consultation Feeds, Staff Numbers, Public Body Actions, Motions, and Transport Policies — implement 3-4 star Linked Data best practices and are published as JSON-LD + CSV (Transport Policies is the exception: CSV only) under `public/latest/<dataset>/` (always the newest release) and `public/vX.Y.Z/<dataset>/` (immutable per-version snapshots). Each dataset has its own `README.md` documenting its data model, versioning, and provenance — see the table in [Get the Data](#get-the-data) above. Shared technical-reference files:
+The curated datasets — Public Bodies, FOI Disclosures, FOI Request Files, Who Does What, data.gov.ie Links, datacatalogue.gov.ie Links, lobbying.ie Links, Consultation Feeds, Staff Numbers, Public Body Actions, Motions, Active Travel Allocations, SPC Meetings, Transport RACI, and Transport Policies — implement 3-4 star Linked Data best practices and are published as JSON-LD + CSV where applicable (Transport Policies is CSV only) under `public/latest/<dataset>/` (always the newest release) and `public/vX.Y.Z/<dataset>/` (immutable per-version snapshots). Each dataset has its own `README.md` documenting its data model, versioning, and provenance — see the table in [Get the Data](#get-the-data) above. Shared technical-reference files:
 
 - **`public/catalog/`**: DCAT-AP 3.0 compliant dataset metadata (RDF/Turtle), one `.ttl` per dataset
 - **`public/schemas/`**: JSON Schema for validation, one per dataset
