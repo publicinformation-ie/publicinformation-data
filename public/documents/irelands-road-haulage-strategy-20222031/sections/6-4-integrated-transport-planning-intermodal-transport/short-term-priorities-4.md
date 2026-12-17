@@ -4,13 +4,13 @@ As noted above, these proposals will be considered as part of the All-Island Str
 
 This strategy will be updated when the All-Island Strategic Rail Review is completed.
 
-### **Ports Policy & Digitalisation in support of Intermodality**
+### Ports Policy & Digitalisation in support of Intermodality
 
 The National Ports Policy 2013 provides the overarching policy framework for the governance and future development of Ireland's state port network. The need to facilitate access to the national road network is emphasised within the Ports Policy and in the master plans of the Tier 1 ports – Dublin, Cork and Shannon Foynes – and the Tier 2 ports of Waterford and Rosslare. National Roads 2040 notes two road projects, currently at the planning stage, that will help support access to the Tier 1 ports at Ringaskiddy and Foynes. The construction of these links is part of the TEN-T road network in Ireland and is to be completed by 2030, in line with EU TEN-T regulations. The Rosslare Europort Access Road, which was submitted for planning in July 2022, will also be a key project in ensuring continued access to Rosslare port.
 
 along the entire 42km route and renewal of road infrastructure at public road level crossings. These rehabilitation works are expected to be complete by the end of 2024 and, subject to funding and appropriate Public Spending Code approval, further investment could see the line reopen to freight traffic by the middle of the decade. The Port of Cork and Irish Rail are also examining the feasibility of rail services to the port facilities at Marino Point.
 
-Intermodality also requires smooth interconnection between modes. This can help to avoid excessive waiting times, congestion and missed connections. Digital interventions such as Port Community Systems can help in this regard.39 Examples of these digital systems include the Port Terminal Management System currently being developed at Rosslare Port. When implemented, this system will include facilities such as: improved freight and passenger check-in through Smart Gate technology, Real-time cloud-based reporting, and an improved traffic management system. The implementation programme commenced in June 2022 and full system roll-out is expected to be completed over the next 36 months.
+Intermodality also requires smooth interconnection between modes. This can help to avoid excessive waiting times, congestion and missed connections. Digital interventions such as Port Community Systems can help in this regard.<sup>39</sup> Examples of these digital systems include the Port Terminal Management System currently being developed at Rosslare Port. When implemented, this system will include facilities such as: improved freight and passenger check-in through Smart Gate technology, Real-time cloud-based reporting, and an improved traffic management system. The implementation programme commenced in June 2022 and full system roll-out is expected to be completed over the next 36 months.
 
 While there is direct rail access currently at Dublin Port, Waterford Port and Rosslare Europort, rail freight is presently only handled at Dublin Port and the Port of Waterford.
 
@@ -18,21 +18,21 @@ The proposal for a revised TEN-T regulation currently contains a requirement for
 
 Another example is the new container terminal in Ringaskiddy, which became operational in April 2021. It operates a new state-of-the-art booking system, allowing hauliers to book a timeslot for delivery and collection to make container movement in and out of the terminal as efficient and speedy as possible.
 
-### **Aviation Policy & Access to Airports for Air Freight**
+### Aviation Policy & Access to Airports for Air Freight
 
-The National Aviation Policy 2015 notes that while air freight accounts for a small percentage of the total freight by tonnage transported into Ireland (approximately 1 percent), it accounts for 35 percent40 of the value of all Irish freight.
+The National Aviation Policy 2015 notes that while air freight accounts for a small percentage of the total freight by tonnage transported into Ireland (approximately 1 percent), it accounts for 35 percent<sup>40</sup> of the value of all Irish freight.
 
 Airport where the vast majority of air freight is handled.
 
 Therefore, it will be important that future planning on the movement of goods ensures access is maintained to national airports, particularly Dublin
 
-39 ITF Mode Choice in Freight Transport Research Report 2022
+<sup>39</sup> ITF Mode Choice in Freight Transport Research Report 2022
 
-40 All-Island Airfreight Report, p. 14
+<sup>40 </sup>All-Island Airfreight Report, p. 14
 
-## **Short-term Priorities**
+## Short-term Priorities
 
-### **All-Island Strategic Rail Review**
+### All-Island Strategic Rail Review
 
 Among other things, an explicit goal of the Review is to identify opportunities for Ireland's ports and airports to be linked to the rail network, while the future use of the network by freight is another key consideration.
 
@@ -44,7 +44,7 @@ D/Transport
 
 Complete All-Island Strategic Rail Review and consider future strategic use of rail network for freight
 
-### **Urban and Regional Strategies for Freight Distribution**
+### Urban and Regional Strategies for Freight Distribution
 
 The preparation of strategies for sustainable freight distribution for all of the larger urban centres in Ireland – for the Greater Dublin Area and the metropolitan areas of the four regional cities – would provide a solid basis to achieve more effective management of goods movement. Stakeholder involvement would be important in the preparation of such strategies – NTA, TII, Local Authorities, Irish Rail, port and airport operators, the haulage sector and key freight generating sectors of the economy should be represented.
 

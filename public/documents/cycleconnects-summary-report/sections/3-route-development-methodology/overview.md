@@ -1,6 +1,6 @@
 # Route Development Methodology
 
-## **3.** **Route Development Methodology**
+## 3. Route Development Methodology
 
 Following a review of both national and international cycle policy and networks, the following methodology has been developed as part of developing Cycleconnects in Ireland. The primary objective of this will be to ensure all relevant communities are connected in each county forming part of the Overall National Plan.
 
@@ -23,7 +23,7 @@ Link Classification
 
 **Figure 3.1: Interurban route selection methodology**
 
-### **Step 1: Population Centres**
+### Step 1: Population Centres
 
 For each county, populations centres and urban settlements defined by the CSO were identified. This would allow initial connection points to be established between each major town and identify potential cycle desire lines. To better categorise these locations, there population areas were broken into the following tranches.
 
@@ -33,7 +33,7 @@ For each county, populations centres and urban settlements defined by the CSO we
 
 This has resulted in 57 towns and cities with at least 5,000 inhabitants being identified outside the GDA. At least 150 towns with a population of at least 1,000 were also identified. Priority was given to connections between towns and cities of at least 1,000 inhabitants. This would allow a sufficiently dense network of connections to be established in each county as part of developing the CCN.
 
-### **Step 2: Link Selection**
+### Step 2: Link Selection
 
 Once the base populations in each county have been established, the route between each town was selected. On the routes chosen outside urban areas, there are roads with speed limits of more than 60kph, where cyclists are likely to mix with traffic, the selection of interurban links looked to prioritise safety. Based on previous research, a hierarchy for link selection was established whereby safety was the priority when selecting the preferred link with subsequent
 
@@ -51,7 +51,7 @@ criteria of directness, connectivity and accessibility used to refine the specif
 
 ![Figure 3.3: Example of flatter yet slightly longer route being selected ( ©Google 2022)](assets/p007-f01.webp)
 
-### **Step 3: Link Coherence & Classification**
+### Step 3: Link Coherence & Classification
 
 Once the specific interurban link has been selected, it will then be given a classification. Table 3.1 below outlines the four cycle route classifications considered for the CycleConnects cycle network. Urban Primary and Secondary routes will be confined to large urban areas with a population greater than 5,000 people. The interurban links will form the majority of route types outside these urban areas. Any feeder links used to connect to mainline interurban links will also be classified as an interurban link. Any existing or proposed greenways/blueways will also be considered when developing the interurban links and if they are connected as part of a coherent network. This mirrors the classifications in the GDA Cycle Network.
 
@@ -60,11 +60,11 @@ Once the specific interurban link has been selected, it will then be given a cla
 | Name | Function | | | |
 | --- | --- | --- | --- | --- |
 | Urban Primary | High quality cycle route that can accommodate a high volume of cyclists typical in most urban areas. These will look to feature on major desire lines in town centres and form distinctive radial and orbital cycle routes in the major towns and cities. These primary routes should also form a cohesive and connected network within the urban area that will be simple for all types of cyclists to navigate. |
-| Urban Secondary | Second tier cycle route in major urban areas to link with urban primary network to add greater route density and options on the network. These will typically be passing through residential areas, school and employment areas | | | | |
+| Urban Secondary | Second tier cycle route in major urban areas to link with urban primary network to add greater route density and options on the network. These will typically be passing through residential areas, school and employment areas | | | |
 | Interurban | On-road cycle route to link all key settlements and destinations outside urban areas. These may have potential to provide off-road/segregated routes parallel to the existing road in later years. | | | |
 | Greenway | Off-road cycle route with no adjacent traffic for the majority of its route. These are typically located on old rail trails or Blueways (routes along rivers, lakes and canals) with cyclists sharing the route with pedestrians. |
 
-### **GIS Network**
+### GIS Network
 
 Prior to developing the Cycle Networks for each county, a GIS model was established for each county. This model included the existing information available for the county, supplied by various bodies such as including the NTA, CSO, Department for Transport, Department for Education and various County Councils. The data collected includes:
 

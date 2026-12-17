@@ -1,6 +1,6 @@
 # Ireland’s Path to Vision Zero
 
-## **Ireland's Path to Vision Zero**
+## Ireland's Path to Vision Zero
 
 ![](assets/p009-f01.webp)
 

@@ -6,9 +6,9 @@ The NPF sets out ambitious targets to achieve compact growth with 50% of housing
 
 The Naas Road lands are a significant landbank straddling the Dublin City Council and South Dublin County Council boundary, with long-term potential to become a major district centre but which require significant investment and site assembly efforts to enable their activation. Other long-term opportunities include the development of Dunsink, a major greenfield landbank inside the M50 ring, that requires requisite investment in infrastructure and public transport links.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Consolidation and Re-Intensification**
+## Consolidation and Re-Intensification
 
 RPO 4.3: Support the consolidation and re-intensification of infill/brownfield sites to provide high density and people intensive uses within the existing built up area of Dublin City and suburbs and ensure that the development of future development areas is co-ordinated with the delivery of key water infrastructure and public transport projects.
 

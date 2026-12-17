@@ -2,7 +2,7 @@
 
 ![](assets/p010-f01.webp)
 
-## ¨ **2.1 Five Main** **Requirements for** **Cycle-friendly** **Infrastructure**
+## ¨ **2.1 Five Main Requirements for Cycle-friendly Infrastructure**
 
 An appropriate type of facility should be chosen in accordance with Table 2.1. For on-line cycle facilities (i.e. facilities within road boundaries), the type of provision will primarily depend upon vehicular traffic speeds and volumes. On roads and streets with very low traffic speeds and volumes, it will generally be safe to cycle on the carriageway therefore no specific cycle infrastructure may be required, although traffic calming may be necessary to ensure low vehicular speeds. Such streets might include residential or access streets. As traffic speeds and volumes increase, cycle facilities will generally need to be segregated from vehicular traffic to provide safe facilities for all users.
 
@@ -57,7 +57,7 @@ longer but more convenient and easier to use.
 
 Cycle facilities should be designed and maintained so that they are comfortable to use. Anything that causes unnecessary discomfort or delay is likely to reduce the comfortableness and therefore the attractiveness of the facility. There are a number of factors that influence the comfortableness of a facility including:
 
-To make cycling an attractive alternative to driving short distances, cycle routes should be at least as direct – and preferably more direct – than those available for private motor vehicles. Permitting cyclists to make movements prohibited to motor traffic, allowing contraflow cycling on oneway streets, and creating links between cul-de-sacs to enable cyclists to take the shortest route, should be the default approach in traffic management schemes and new road networks. Area-wide schemes and new developments can enable filtered permeability, allowing cyclists and pedestrians to take more direct routes than motorised traffic. See example in Figure 2.4.
+To make cycling an attractive alternative to driving short distances, cycle routes should be at least as direct – and preferably more direct – than those available for private motor vehicles. Permitting cyclists to make movements prohibited to motor traffic, allowing contraflow cycling on one-way streets, and creating links between cul-de-sacs to enable cyclists to take the shortest route, should be the default approach in traffic management schemes and new road networks. Area-wide schemes and new developments can enable filtered permeability, allowing cyclists and pedestrians to take more direct routes than motorised traffic. See example in Figure 2.4.
 
 - **»** Width ensure the width is sufficient for the number and type of users;
 - **»** Gradients ensure gradients are not excessive;

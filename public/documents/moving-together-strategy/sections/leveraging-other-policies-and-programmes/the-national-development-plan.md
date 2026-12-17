@@ -1,6 +1,6 @@
 # The National Development Plan
 
-## **Regional Spatial and Economic** **Strategies**
+## Regional Spatial and Economic Strategies
 
 ![](assets/p047-f01.webp)
 

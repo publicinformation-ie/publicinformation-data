@@ -2,7 +2,7 @@
 
 ![](assets/p001-f01.webp)
 
-## **Acknowledgments**
+## Acknowledgments
 
 The Irish Maritime Administration would like to thank the following for their assistance in the preparation of the Code of Practice for the Safe Operation of Recreational Craft:
 
@@ -14,72 +14,70 @@ First Print Edition: 2006 Revised: 2008, 2017
 
 This revised edition: 2024
 
-## **Important Contact Information**
+## Important Contact Information
 
 ## Irish Coast Guard
 
 **In an emergency** ring 999 **or** 112 **or** use VHF Channel 16 **and ask for the Coast Guard.**
 
-### **Irish Coast Guard HQ**
+### Irish Coast Guard HQ
 
-**Email:** **admin@irishcoastguard.ie**
-
-**Department of Transport**
-
-**Leeson Lane** **Dublin 2**  **D02 TR60** **Ireland**
-
-**Website:** **www.gov.ie/transport**
-
-### **Marine Survey Office**
-
-**Telephone:** **+353 (0)1 678 3400** **Email:** **mso@transport.gov.ie**
+**Email: admin@irishcoastguard.ie**
 
 **Department of Transport**
 
-**Leeson Lane** **Dublin 2**  **D02 TR60** **Ireland**
+**Leeson Lane Dublin 2 D02 TR60 Ireland**
 
-**Website:** **www.gov.ie/transport**
+**Website: www.gov.ie/transport**
 
-### **Maritime Safety Policy Division**
+### Marine Survey Office
 
-**Telephone:** **+353 (0)1 678 3434**
+**Telephone: +353 (0)1 678 3400 Email: mso@transport.gov.ie**
 
 **Department of Transport**
 
-**Leeson Lane** **Dublin 2**  **D02 TR60** **Ireland**
+**Leeson Lane Dublin 2 D02 TR60 Ireland**
 
-**Email:** **marineleisuresafety@transport.gov.ie**
+**Website: www.gov.ie/transport**
 
-**Website:** **www.gov.ie/transport**
+### Maritime Safety Policy Division
 
-## **Contents**
+**Telephone: +353 (0)1 678 3434**
+
+**Department of Transport**
+
+**Leeson Lane Dublin 2 D02 TR60 Ireland**
+
+**Email: marineleisuresafety@transport.gov.ie**
+
+**Website: www.gov.ie/transport**
+
+## Contents
 
 | Foreword | | | 1 |
 | --- | --- | --- | --- |
 |  |  |  | General Introduction and Safety Checklists | 3 |
-|  | Think and Prepare – Checklist of Basic Requirements and Advice | | | 7 |
-|  | Think and Prepare – Identify and Assess Hazards and Risks | | | 10 |
-|  | Think and Prepare – Fatigue | | | 17 |
+|  | Think and Prepare – Checklist of Basic Requirements and Advice | | 7 |
+|  | Think and Prepare – Identify and Assess Hazards and Risks | | 10 |
+|  | Think and Prepare – Fatigue | | 17 |
 |  |  |  | Think and Prepare – Traffic Report Messages – Let the Coast Guard know | 18 |
 |  |  |  | Think and Prepare – Designate a Shore-based Contact Person | 20 |
 | Part A |  | Recreational Craft | Statutory requirements for the Safe Operation of | 21 |
 |  | Chapter 1 | Legislation |  | 22 |
 | 1.1 |  |  | Statutory requirements for recreational craft | 23 |
 |  | 1.1.1 |  | Marine Notices – Get on the List! | 23 |
-| 1.2 | Legislation applicable to all recreational craft | | | 27 |
+| 1.2 | Legislation applicable to all recreational craft | | 27 |
 |  | 1.2.1 |  | Collision Regulations | 27 |
 |  | 1.2.2 |  | SOLAS Chapter V - safety of navigation | 27 |
-|  | 1.2.3 |  | The International Convention for the prevention of pollution from ships (MARPOL) | |
+|  | 1.2.3 |  | The International Convention for the prevention of pollution from ships (MARPOL) |
 |  |  | 1.2.3.1 | Prevention of pollution by garbage from ships – Annex V of MARPOL | 28 |
 |  |  | 1.2.3.2 | Obligations under the Port Reception Facilities Directive | 28 |
 |  |  | 1.2.3.3 | Prevention of pollution by oil from ships - Annex I of MARPOL | 28 |
 |  | 1.2.4 |  | Wearing of Personal Flotation Devices/Lifejackets | 29 |
 |  |  | 1.2.4.1 | Lifejacket regulations on recreational craft other than personal watercraft (PWC) | 30 |
-|  |  |  |  |  |
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 |  |  | 1.2.4.2 | Lifejacket regulations on personal watercraft (PWC), e.g. Jet Skis | 30 |
+| --- | --- | --- | --- | --- |
 |  |  | 1.2.4.3 | Lifejacket regulations for Waterskiing, Wake Boarding, Parasailing and other towed rides | 31 |
 |  | 1.2.5 |  | Operation of recreational craft - minimum age levels | 31 |
 |  | 1.2.6 |  | Controls on alcohol and drugs | 31 |
@@ -159,8 +157,8 @@ This revised edition: 2024
 
 | 3.3 | Safety Equipment Checklist | 84 |
 | --- | --- | --- |
-| 3.4 | Boat Angling – Inland Waters | | |
-| 3.5 | Communications | | |
+| 3.4 | Boat Angling – Inland Waters | |
+| 3.5 | Communications | |
 | 3.6 | Spread of invasive species by boats on inland waters | 89 |
 |  | Chapter 4 Sailing Dinghies | 91 |
 |  | Think and Prepare – Checklist of Basic Requirements and Advice | 92 |
@@ -203,7 +201,7 @@ This revised edition: 2024
 |  | Think and Prepare – Checklist of Basic Requirements and Advice | 118 |
 | 7.1 | Training | 121 |
 | 7.2 | Prior to entering the water | 121 |
-| 7.3 | Personal Safety Equipment | | | |
+| 7.3 | Personal Safety Equipment | | |
 | 7.4 | Sea Kayaking | | |
 | 7.5 | River Kayaking/Canoeing | 124 |
 | 7.6 | National Association for canoe and kayak activities | 126 |
@@ -277,7 +275,6 @@ This revised edition: 2024
 | 11.10 | Flares | 179 |
 |  | 11.10.1 Disposal of expired pyrotechnics | 180 |
 | 11.11 | Mobile Devices | 181 |
-|  |  |  |
 |  | Appendices | 182 |
 |  | Appendix 1 The International Regulations for Preventing Collisions at Sea (COLREGS) | 183 |
 |  | Appendix 2 Guidance notes on Radiocommunications | 196 |
@@ -305,11 +302,11 @@ Significant numbers of recreational craft of all types operate on our coastal wa
 
 I encourage all persons who use recreational craft to read this Code of Practice and to follow the safety advice and guidance contained in the Code.
 
-**Eamon Ryan T.D.** **Minister for Transport**
+**Eamon Ryan T.D. Minister for Transport**
 
 ![](assets/p014-f01.webp)
 
-## **Foreword** **Minister Lawless**
+## Foreword Minister Lawless
 
 This updated Code of Practice contains a number of "Think and Prepare" safety reminders, recommendations and checklists that are designed to underline the importance of thought and preparation before individuals decide to start a journey on the water. By taking simple basic steps, you can improve your situation and be better prepared in the event of changing circumstances. Know fully the craft you are setting out in. As well as wearing a personal flotation device or lifejacket, checking weather forecasts and telling someone shore-based about your plans, all owners and users of recreational craft are encouraged to let the Coast Guard know about their planned journey by logging a Traffic Report message with the nearest Coast Guard station. This will help the rescue authorities in the event of a need for search and rescue.
 
@@ -325,31 +322,31 @@ I urge all users of recreational craft to familiarise themselves with this Code 
 
 "Think and Prepare" is a short but important consideration that should be integral to any decision to use a recreational craft. Much of this is common sense but it is essential to reiterate the basic rules and think ahead before any outing.
 
-**James Lawless T.D.** **Minister of State at the Department of**  **Transport**
+**James Lawless T.D. Minister of State at the Department of Transport**
 
 ![](assets/p015-f01.webp)
 
-## **General Introduction and Safety** **Checklists**
+## General Introduction and Safety Checklists
 
-### **Background**
+### Background
 
 Revised editions were published in 2008 and 2017. This new and revised Code of Practice represents the culmination of a review and stakeholder consultation process undertaken in 2022 and 2023.
 
 The vision of the Irish Maritime Directorate Strategy 2021 – 2025 is to have a safe, sustainable maritime transport sector and to facilitate competitive maritime transport services and safe use of the marine environment. One of the Core Objectives of the Strategy is to "Enhance Maritime Safety" and this objective underlies the work of the Irish Maritime Directorate in relation to the safety of recreational craft. In accordance with the Department of Transport Statement of Strategy 2023 – 2025, safety is at the heart of transport policy. The approach to maritime safety involves a combination of policy development, statutory regulation, safety awareness promotion and enforcement.
 
-### **Who is the Code for?**
+### Who is the Code for?
 
 This Code of Practice for the Safe Operation of Recreational Craft is intended for use by owners, operators and users of recreational craft. Recreational craft are vessels used for leisure or sport purposes, regardless of their means of propulsion. They are also sometimes referred to as pleasure craft.
 
 This Code applies to all recreational craft operating in Irish waters, including:
 
 - , **Sailing craft**
-- , **Boats used for recreational**  **angling**
-- , **Personal watercraft**  **(e.g. jet skis)**
+- , **Boats used for recreational angling**
+- , **Personal watercraft (e.g. jet skis)**
 - , **Rowing boats**
 - , **Canoes, kayaks**
-- , **Stand-Up Paddleboards (when**  **used for navigation)**
-- , **Motor boats, ski boats,**  **powerboats, sports boats and**  **dive boats**
+- , **Stand-Up Paddleboards (when used for navigation)**
+- , **Motor boats, ski boats, powerboats, sports boats and dive boats**
 - , **Windsurfers**
 - , **Non-powered craft.**
 
@@ -375,9 +372,9 @@ The Irish Maritime Administration encourages all those engaged in leisure pursui
 
 In the tables, all rows that contain a tick mark or number indicate a mandatory and/or recommended requirement for the type of craft indicated. Any mention of 'miles' in the Code of Practice is a reference to nautical miles.
 
-### **Are you serious about your safety** **on the water? Make time for** **Maritime Safety.**
+### Are you serious about your safety on the water? Make time for Maritime Safety.
 
-### **Amendments**
+### Amendments
 
 The Code of Practice will be kept under review to ensure that it remains up to date. Revisions will be posted from time to time on the website of the Department of Transport (https://www.gov.ie/en/ publication/66ff7e-safe-operationof-recreational-craft/) and on www.safetyonthewater.ie.
 
@@ -391,7 +388,7 @@ Persons engaged in water based activities are encouraged to learn to swim and to
 
 Ph: + 353 1 678 3434 Email: marineleisuresafety@transport.gov.ie
 
-### **Think and Prepare Safety** **Reminders**
+### Think and Prepare Safety Reminders
 
 The following pages present important safety recommendations, checklists and information to be considered each time you plan to take to the water.
 
@@ -402,11 +399,11 @@ The following pages present important safety recommendations, checklists and inf
 
 ### Checklist of Basic Requirements and Advice
 
-**It is recommended that all owners and users of recreational craft**  **should follow this Checklist of Basic Requirements and Advice both before**  **going on the water and while on the water:**
+**It is recommended that all owners and users of recreational craft should follow this Checklist of Basic Requirements and Advice both before going on the water and while on the water:**
 
 - **Get training** from an approved training provider in the correct use of the type of craft you wish to use (See Appendix 9);
 - **Wear a Personal Flotation Device/Lifejacket:** Know about the legal requirements in relation to the wearing and carrying of Personal Flotation Devices/Lifejackets and the need for the proper care and maintenance of such devices. These requirements are dealt with in Part A of the Code of Practice;
-- **Check current weather forecasts and sea/lake/river conditions prior to**  **departure** and plan your voyage accordingly (see Appendix 6, Weather, Sea States and Tides);
+- **Check current weather forecasts and sea/lake/river conditions prior to departure** and plan your voyage accordingly (see Appendix 6, Weather, Sea States and Tides);
 - **Check for any Hazards and Risks and Prepare a Passage Plan** See Appendix 8 of the Code of Practice for an example of a passage planning template and note the information on hazards and risk assessment on pages 10 – 16. Assess the hazards and risks before leaving shore but continue to be aware during your trip as the conditions can change;
 - **Avoid operating alone:** Be aware of the additional risks involved with single person operation when there is nobody else on board or nearby to help you or to raise the alarm. Make sure you have an effective means of quickly re-boarding your craft in the event that you fall overboard;
 - **Carry out Pre-Departure Safety Checks and Briefing**  Check your craft and safety equipment. All persons on board should know what to do in the event of an emergency, where the safety/emergency equipment is on board, e.g. flares, radio equipment, lifejackets, etc., and how to use the equipment;
@@ -418,8 +415,8 @@ The following pages present important safety recommendations, checklists and inf
 - **Tell someone about the plans for your trip a designated person ashore** should know your departure and return times, where you are going, and what to do to raise the alarm if necessary. See page 20 for a suggested information template;
 - **Let the Coast Guard know:** Before you go out on the water, it is recommended that all recreational craft users log a Traffic Report message via the nearest Coast Guard Radio Station – see page 18 for further information;
 - **Bring a dependable means of communication.** VHF radio equipment is the recommended method of communication and craft users should be familiar with its use. Mobile phones should not be relied on and should only be considered as a back up means of communication. Where mobile phone use is proposed, the phone should be in a waterproof pouch with a lanyard, be fully charged at all times and the signal strength and charge indicator should be regularly checked while the vessel is underway;
-- **Consider bringing an appropriate Personal Locator Beacon (PLB) or**  **Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert – See sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including the registration of such devices;
-- **Be responsible do not be under the influence of alcohol or drugs**  **during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
+- **Consider bringing an appropriate Personal Locator Beacon (PLB) or Emergency Position Indicating Radio Beacon (EPIRB)** as these provide an effective means to send a distress alert – See sections 1.2.12.1, 11.3 and Appendix 2 of the Code for further information, including the registration of such devices;
+- **Be responsible do not be under the influence of alcohol or drugs during a trip:** when operating a recreational craft, a person must not be under the influence of alcohol or drugs or any combination of drugs or of drugs and alcohol to such an extent as to be incapable of having proper control of the craft;
 - **Be aware of and recognise the symptoms of fatigue** get proper sleep and rest before your journey;
 - **Wear suitable clothing and footwear;**
 
@@ -430,16 +427,16 @@ The following pages present important safety recommendations, checklists and inf
 ### Checklist of Basic Requirements and Advice
 
 - **Float to live:** If you unexpectedly fall into the water, the initial cold shock can cause you to gasp, breathe uncontrollably, breathe in water and panic. If you are not wearing a Personal Flotation Device or lifejacket, lay your head back with ears submerged. Stay calm, try to relax and breath normally. Try to float or tread water while you catch your breath. A properly fitted lifejacket will keep your head above water, ensuring you gasp air. Once the cold shock has passed, try to get hold of something that will help you float and get as much of your body out of the water as possible. To lessen heat escape, keep your legs together with arms and elbows by your side. Once you are calm, call for help;
-- **In a marine emergency**, raise the alarm on **VHF Channel 16** or **call 999** **or 112** and **ask for the Coast Guard**.
+- **In a marine emergency**, raise the alarm on **VHF Channel 16** or **call 999 or 112** and **ask for the Coast Guard**.
 
 ![](assets/p021-f02.webp)
 ![](assets/p022-f01.webp)
 
-### **What is a Hazard?**
+### What is a Hazard?
 
 A Hazard is something that could cause harm to you or others.
 
-### **What is a Risk?**
+### What is a Risk?
 
 A Risk is the likelihood of harm being caused if you are exposed to a Hazard.
 
@@ -458,7 +455,7 @@ It is recommended that before you go out on the water, you carry out a hazard id
 
 ![](assets/p023-f01.webp)
 
-**Risk**  **Assessment** **Risks**  **Associated**  **with** **Hazards** **Control**  **Measures in**  **Place** **Evaluate**  **and Monitor**  **Control**  **Measures** **Identify**  **Hazards**
+**Risk Assessment Risks Associated with Hazards Control Measures in Place Evaluate and Monitor Control Measures Identify Hazards**
 
 Identifying hazards will depend on the type of recreational craft activity you are taking part in. A common hazard for all users is adverse weather conditions or forecast. Weather plays a big role in safety on the water.
 
@@ -486,7 +483,7 @@ Below is an example of a template that could be used to assist with conducting a
 
 **It is important to remain aware of your situation on the water.**
 
-### **Assess the hazards and risks** *before* **leaving shore but continue to be** **aware** *during* **your trip as the conditions can change.**
+### **Assess the hazards and risks** *before* **leaving shore but continue to be aware** *during* **your trip as the conditions can change.**
 
 There are many types of hazards and associated risks and these can vary depending on a range of factors that present themselves both before and during a trip. The following Table lists some possible hazards. The list is not exhaustive but is presented to provoke and encourage thought before a trip is commenced and during a trip.
 
@@ -515,9 +512,8 @@ There are many types of hazards and associated risks and these can vary dependin
 
 ![](assets/p027-f01.webp)
 
-|  | | | |
-| --- | --- | --- | --- |
 | Possible Hazard | Risk associated with the Hazard | Control Measure/Mitigation |
+| --- | --- | --- |
 | Lack of Knowledge of Local Hazards, e.g. rough water, fast flowing water, areas of shallow water, flooded river, debris in the water | Dangerous sea/water conditions. Unknown obstacles/ dangers. | Plan your voyage. |
 | Tides | Fast flowing tide. Being swept out to sea. | Check tide times. Avoid having to return against a fast-flowing tide. Carry enough fuel for your journey plus some reserve. |
 | Lack of Training. Unqualified coaches/persons Age and level of experience of those on board. Lack of Knowledge re. how to use equipment such as VHF radio, rescue equipment. | Lack of Knowledge regarding what to do in an emergency. | Get appropriate training from an approved training provider. |
@@ -539,7 +535,7 @@ It is important to be aware of and to recognise the symptoms of fatigue, which c
 - Stress
 - Over-estimating your abilities.
 
-### **Symptoms of fatigue include**
+### Symptoms of fatigue include
 
 - Mental confusion or judgement errors
 - Inability to focus
@@ -548,7 +544,7 @@ It is important to be aware of and to recognise the symptoms of fatigue, which c
 - Increased irritability
 - Reduced concern for safety.
 
-### **Some precautions**
+### Some precautions
 
 - Proper Sleep and Rest before the journey
 - Dress appropriately for the weather
@@ -562,7 +558,7 @@ It is important to be aware of and to recognise the symptoms of fatigue, which c
 
 Before you go out on the water, it is recommended that all recreational craft users log a Traffic Report message (TR) via the nearest Coast Guard Radio Station. Marine Notice No. 61 of 2020 provides information regarding Irish Coast Guard VHF working channels. There is no charge for this service.
 
-Please note, however, that it is still the responsibility of your designated contact person ashore to report any concerns if your boat is overdue in returning from a voyage. **The Irish Coast Guard will not initiate overdue**  **procedures based on Traffic Report messages.**
+Please note, however, that it is still the responsibility of your designated contact person ashore to report any concerns if your boat is overdue in returning from a voyage. **The Irish Coast Guard will not initiate overdue procedures based on Traffic Report messages.**
 
 In the event of an emergency, a TR will help rescue authorities know where to start looking and how many people are aboard your vessel. When you have completed your trip and have arrived at your destination, please remember to close the TR via VHF radio or phone to confirm that you have safely completed your voyage. Failing to close the TR will not initiate a search. Your shore contact should raise an alarm from ashore if you fail to return as planned.
 
@@ -580,9 +576,8 @@ A TR can be created by VHF radio (Channel 16 or IRCG VHF working channels) or by
 
 Information to create a TR should include the following:
 
-|  |
-| --- |
 | Traffic Report Message (TR) | |
+| --- | --- |
 | Date: |
 | Vessel Name (and Call Sign): |
 | Vessel Type: | |
@@ -599,7 +594,7 @@ It is most important to always ensure that a designated person ashore is aware o
 
 The following is a suggested information template for your Shore-based Contact Person:
 
-### **Shore-based Contact Person Template**
+### Shore-based Contact Person Template
 
 | Vessel name and description including Call Sign | Date |
 | --- | --- |
@@ -616,7 +611,7 @@ The following is a suggested information template for your Shore-based Contact P
 
 whether it applies to all recreational craft or to particular types of craft depending on the size of the craft.
 
-### **1.1 Statutory requirements for** **recreational craft**
+## 1.1 Statutory requirements for recreational craft
 
 Part A of the Code lists and explains the legislation that applies to recreational craft operating within Irish waters. Owners and operators of such craft must comply with the legislation. Statutory requirements arise from Irish maritime legislation, European Union Directives and the State's obligations under various international maritime conventions adopted by the International Maritime Organization (IMO) and other international maritime bodies.
 
@@ -624,19 +619,19 @@ In addition, a local authority, harbour authority and Waterways Ireland have pow
 
 Legislation comprises primary legislation such as the Merchant Shipping Acts 1894 to 2022 and associated secondary legislation in the form of Statutory Instruments (Merchant Shipping Rules and Regulations).
 
-### **1.1.1 Marine Notices – Get on the** **List!**
+### 1.1.1 Marine Notices – Get on the List!
 
 Marine Notices are published by the Department of Transport throughout the year to publicise important safety, regulatory and other information relating to the maritime sector in Ireland, including construction works or surveys at sea that affect navigation.
 
-**You can see the detail of Irish**  **Maritime Legislation on the Irish**  **Statute Book at**
+**You can see the detail of Irish Maritime Legislation on the Irish Statute Book at**
 
-**www.irishstatutebook.ie**  **or**  **https://www.irishstatutebook.ie**
+**www.irishstatutebook.ie or https://www.irishstatutebook.ie**
 
 Marine Notices from current and past years that continue to apply are available on the Department of Transport webpage at www.gov.ie.
 
 While much of the national maritime law is mainly directed at commercial shipping, there are certain parts of it that apply to recreational craft and this is set out in Table A. Table A lists the relevant legislation and indicates
 
-**If you would like to be added to**  **the email circulation list for new**  **Marine Notices, send a request to**  **marinenotices@transport.gov.ie.**
+**If you would like to be added to the email circulation list for new Marine Notices, send a request to marinenotices@transport.gov.ie.**
 
 The Commissioners of Irish Lights, Waterways Ireland, harbour and local authorities also issue marine notices or notices to mariners from time to time for waters under their jurisdiction. For example, the Waterways Ireland Special Marine
 

@@ -30,7 +30,7 @@ Table 1.1: Ports, ownership structure, vessel arrivals, 2011
 | Wicklow | Port Company | 56 |
 | Youghal | Local Authority | 82 |
 
-*\** *In July 2011 Dundalk Port Company was dissolved and its functions transferred to Dublin Port Company.*
+*<sup>\*</sup> In July 2011 Dundalk Port Company was dissolved and its functions transferred to Dublin Port Company.*
 
 One harbour authority, Bantry Bay, operates under the aegis of the Department of Transport, Tourism and Sport, while local authorities run four ports. Finally, there are two fisheries centres where commercial freight traffic is incidental to their primary purposes, and one privately owned commercial port, Greenore.
 

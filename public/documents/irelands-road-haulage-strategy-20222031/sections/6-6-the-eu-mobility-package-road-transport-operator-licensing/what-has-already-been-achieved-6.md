@@ -1,6 +1,6 @@
 # What has already been achieved?
 
-## **Mobility Package 1 - Regulation (EU) 2020/1054 (amended EU legislation on driver** **hours)**
+## Mobility Package 1 - Regulation (EU) 2020/1054 (amended EU legislation on driver hours)
 
 The driving and rest times of commercial vehicles over a certain size have been closely regulated for many years for both road safety and social protection reasons. The original EU legislation dates back to the 1960s and EU legislation since the 1980s has mandated that certain vehicles use tachographs to record driving time. The rules are enforced throughout the EU using roadside checks by road transport authorities. In Ireland the RSA and An Garda Síochána are jointly responsible for
 
@@ -14,7 +14,7 @@ that the haulage employer must organise work in such a way that drivers are able
 
 Regulation 2020/1054 also provides for the mandatory introduction of an updated tachograph
 
-### **Mobility Package 1 - Regulation (EU) 2020/1055 (amended EU legislation on road** **operator licencing)**
+### Mobility Package 1 - Regulation (EU) 2020/1055 (amended EU legislation on road operator licencing)
 
 This Regulation makes changes to cabotage and licensing rules for road transport operators.
 
@@ -22,13 +22,13 @@ existing licensing regime for EU road transport operators, aimed primarily at ti
 
 With regard to cabotage, since February 2022 there has been a mandatory four-day cooling-off period following three permitted cabotage operations being performed within a seven-day period, during which the operator cannot perform cabotage again in the same EU country with the same vehicle. New functionality defined for the Smart Tachograph 2 is intended to assist with enforcement of cabotage rules over the coming years. Cabotage by Irish operators in the EU or by EU operators in Ireland is not extensive however, and as such these new rules will have only a limited impact in the Irish context.
 
-Since May 2022, LLCVs weighing between 2.5 tonnes and 3.5 tonnes which are engaged in international transport require an operating licence.41
+Since May 2022, LLCVs weighing between 2.5 tonnes and 3.5 tonnes which are engaged in international transport require an operating licence.<sup>41</sup>
 
 From 2026, these vehicles will be required to have a tachograph installed and to comply with drivers' hours regulations.
 
 A number of changes have also been made to the
 
-### **Mobility Package 1 - Directive (EU) 2020/1057 (the posting of workers in the road** **transport sector)**
+### Mobility Package 1 - Directive (EU) 2020/1057 (the posting of workers in the road transport sector)
 
 The EU Posted Worker regime has been in place since the first Posted Worker Directive in 1996. A "posted worker" is an employee who is sent by his or her employer to carry out a service in another EU Member State on a temporary basis. The Directive provides for the employment rights of such posted workers, including minimum wage, and is also designed to ensure a level playing field between domestic and foreign service providers.
 
@@ -38,9 +38,9 @@ The new legislation mixes elements of road transport law (driver hours and tacho
 
 Directive (EU) 2020/1057 is the so-called 'lex specialis' regarding the posting of workers in the road transport sector. This Directive sets out special regulations, separate to the main Posted Worker Directive, that apply only to commercial drivers in
 
-41 Applications can be made on the Road Transport Operator Licensing Online system - www.rtol.ie.
+<sup>41 </sup>Applications can be made on the Road Transport Operator Licensing Online system - www.rtol.ie.
 
-### **The EU-UK Trade and Cooperation Agreement (TCA)**
+### The EU-UK Trade and Cooperation Agreement (TCA)
 
 alignment between the EU and UK. This particularly applies to the road transportation of goods.
 

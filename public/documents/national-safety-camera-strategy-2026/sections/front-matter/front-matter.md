@@ -37,7 +37,7 @@ With regard to the first decision, Option 5 is as documented in this Strategy. I
 
 With regard to the second decision point, a Camera Enforcement Oversight Group will be established, composed of senior leaders from AGS, NTA, TII, RSA, the Courts Service and the Local Authority sector. It will take overall responsibility for progressing the Strategy. The detail of both TII and the NTA's expanded roles will be scoped with the assistance of the Camera Enforcement Oversight Group, and resourcing requirements will be considered for AGS, and TII and NTA in conjunction with their parent departments (of Transport and of Justice respectively).
 
-## **Table of Contents**
+## Table of Contents
 
 | Executive Summary | 2 |
 | --- | --- |

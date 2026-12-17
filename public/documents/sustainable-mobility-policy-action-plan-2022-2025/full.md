@@ -16,7 +16,7 @@ Source: https://assets.gov.ie/static/documents/sustainable-mobility-policy-actio
 
 *Pages 3–12*
 
-#### **Goal 1: Improve mobility safety**
+#### Goal 1: Improve mobility safety
 
 | CORE ACTIONS | | | | |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Source: https://assets.gov.ie/static/documents/sustainable-mobility-policy-actio
 | 6. Conduct a review of road traffic policy and legislation to prioritise the safety of walking and cycling. (RSS action 43) | DoT | NTA | Q4 2023 |
 | 7. Further develop camera-based enforcement by the Gardaí, including at junctions and for management of bus/ cycle lanes, building on existing and recent legislation through establishing suitable cross-agency administrative arrangements; and, where any legislative issues are identified, to consider and develop agreed proposals to remedy them. (RSS action 67) | DoT | AGS, CCMA/ LAs, NTA, TII | Q4 2022 |
 
-#### **Goal 2: Decarbonise public transport**
+#### Goal 2: Decarbonise public transport
 
 | CORE ACTIONS | | | |
 | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Source: https://assets.gov.ie/static/documents/sustainable-mobility-policy-actio
 | 15. Transition town and Local Link bus services to low/zero emission bus fleet. (Complements CAP actions 270 and 271) | NTA | DoT, Local Link, transport operators | 2022: First town transitioned to fully electric public bus service. 2025: Three additional towns transitioned to electrified bus services and 10% of Local Link services electrified. |
 | 16. Complete Strategic Rail Review to, inter alia, identify a pathway to appropriate decarbonisation of interurban rail services. (Complements CAP action 285) | DoT | DfI NI, IÉ, NTA | 2022: Review completed. |
 
-##### **Goal 3: Expand availability of sustainable mobility** **in metropolitan areas**
+##### Goal 3: Expand availability of sustainable mobility in metropolitan areas
 
 | CORE ACTIONS | | | | |
 | --- | --- | --- | --- | --- |
@@ -62,18 +62,14 @@ Source: https://assets.gov.ie/static/documents/sustainable-mobility-policy-actio
 | 19. Deliver additional cycling infrastructure projects in the five cities. (Complements CAP action 233, RSS action 5) | LAs, NTA | DoT, TII | 2025: 400 km GDA Network completed or under construction. 200 km Regional Cities Network completed or under construction. |
 | 20. Expand rail fleet capacity. | NTA | IÉ | 2023: 41 additional carriages placed into passenger service. 2025 95 DART+ carriages delivered. |
 | 21. Continue appraisal and planning for new light rail in Dublin and Cork, and consider the feasibility of light rail in Galway. | NTA | DoT, LAs, TII | 2022: Emerging Preferred Route for Luas Cork identified. 2023: Planning application documentation completed for Luas Finglas. 2023: Assessment of light rail for Galway completed as part of review of Galway Transport Strategy. |
-
-| CORE ACTIONS | | | | |
-| --- | --- | --- | --- | --- |
-| ACTION | OWNER | SUPPORT | TIMELINE & OUTPUT |
 | 22. Commence delivery of BusConnects network redesign in the five cities. (Complements CAP actions 239, 240) | NTA | DoT, LAs, TII | 2022: Network of Cork and Galway services finalised. 2023: Network of Limerick and Waterford services finalised. 2025: Dublin BCNR Phases 1-11 implemented (phased implementation on an annual basis). Cork BCNR fully implemented. Galway BCNR fully implemented. |
 | 23. Commence delivery of BusConnects Core Bus Corridor Infrastructure Works in the five cities. (Complements CAP actions 241, 242, 243, 244) | NTA | DoT, LAs, TII | 2022: Construction of Salmon Weir cycling and pedestrian bridge commenced as part of BusConnects Galway. Planning process for Cross City Link commenced as part of BusConnects Galway. 2023: Planning process for Dublin Road scheme commenced as part of BusConnects Galway. On-street construction of Radial Core Bus Corridor Schemes commenced as part of BusConnects Dublin. |
 | 24. Commence delivery of MetroLink. (Complements CAP action 247) | TII | DoT, NTA | 2022: Railway Order application submitted. 2025: MetroLink enabling works contracts commenced (subject to Government approval and planning consent). |
-| COMPLEMENTARY ACTION IN CLIMATE ACTION PLAN 2021 | | | | | |
+| COMPLEMENTARY ACTION IN CLIMATE ACTION PLAN 2021 | | | | |
 | ACTION | OWNER | SUPPORT | TIMELINE & OUTPUT |
 | 25. Increase provision of park and ride/share at transport interchanges. (CAP action 260) | NTA, TII | DoT, IÉ, LAs, transport operators | 2022: Implementation of GDA Park and Ride Strategy commenced. |
 
-##### **Goal 4: Expand availability of sustainable mobility** **in regional and rural areas**
+##### Goal 4: Expand availability of sustainable mobility in regional and rural areas
 
 | CORE ACTIONS | | | |
 | --- | --- | --- | --- |
@@ -103,7 +99,7 @@ Source: https://assets.gov.ie/static/documents/sustainable-mobility-policy-actio
 | ACTION | OWNER | SUPPORT | TIMELINE & OUTPUT |
 | 38. Deliver public transport corridors providing prioritised bus lanes on national radial routes to the M50. (CAP action 261) | TII | NTA | 2025: Rollout of corridors commenced. |
 
-###### **Goal 5: Encourage people to choose sustainable** **mobility over the private car**
+###### Goal 5: Encourage people to choose sustainable mobility over the private car
 
 | CORE ACTIONS | | | |
 | --- | --- | --- | --- |
@@ -138,7 +134,7 @@ National Sustainable Mobility Policy
 
 *Pages 13–17*
 
-#### **Goal 6: Take a whole of journey approach to** **mobility, promoting inclusive access for all**
+#### Goal 6: Take a whole of journey approach to mobility, promoting inclusive access for all
 
 | CORE ACTIONS |  |  |  |
 | --- | --- | --- | --- |
@@ -161,7 +157,7 @@ National Sustainable Mobility Policy
 | 52. Develop and implement an equitable fares strategy for all applicable subsidised services. | NTA | Transport operators, DoT | 2022: Strategy developed. 2023: Implementation commenced. |
 | 53. Introduce Young Adult Card on a phased basis. (Complements CAP action 248) | NTA | DoT, DCEDIY | 2022: Card introduced. |
 
-#### **Goal 7: Design infrastructure according to** **Universal Design Principles and Hierarchy of Road** **Users Model**
+#### Goal 7: Design infrastructure according to Universal Design Principles and Hierarchy of Road Users Model
 
 | CORE ACTIONS | | | | |
 | --- | --- | --- | --- | --- |
@@ -187,7 +183,7 @@ National Sustainable Mobility Policy
 | 66. Conduct a pilot (with supporting infrastructure) to examine the feasibility of introducing a 'cyclist turning left on red' provision. Take into account best international practice around other cycling priority measures and make recommendations. (RSS action 57) | DoT |  | Q4 2022 |
 | 67. Provide training to designers, project managers, engineers and local authorities on the delivery of safe designs based on the Design Manual for Urban Roads and Streets (DMURS) and the National Cycle Manual (NCM). (RSS action 64) | DoT | CCMA/LAs, NTA, TII | Q4 2022 |
 
-##### **Goal 8: Promote sustainable mobility through** **research and citizen engagement**
+##### Goal 8: Promote sustainable mobility through research and citizen engagement
 
 | CORE ACTIONS | | | |
 | --- | --- | --- | --- |
@@ -206,7 +202,7 @@ National Sustainable Mobility Policy
 
 *Pages 18–24*
 
-##### **Goal 9: Better integrate land use and** **transport planning at all levels**
+##### Goal 9: Better integrate land use and transport planning at all levels
 
 | CORE ACTIONS | | | | |
 | --- | --- | --- | --- | --- |
@@ -214,17 +210,13 @@ National Sustainable Mobility Policy
 | 75. Extend the statutory transport planning remit of the National Transport Authority to the metropolitan areas of Cork, Galway, Limerick and Waterford. | DoT | DHLGH, NTA | 2023: Legislation to extend remit introduced. |
 | 76. Ensure that the statutory reviews of the Regional Spatial and Economic Strategies include an analysis of land use development potential based on accessibility to each region's proposed core public transport network. | NTA, RAs | DHLGH, DoT | 2025: Review of RSES for the Eastern and Midland Region commenced. |
 | 77. Prepare and commence implementation of local transport plans for regional growth centres and key towns having regard to the Area Based Transport Assessment Guidance Note. | LAs, NTA | TII | 2025: Local transport plans for regional growth centres and key towns completed. |
-
-| CORE ACTIONS | | | | |
-| --- | --- | --- | --- | --- |
-| ACTION | OWNER | SUPPORT | TIMELINE & OUTPUT |
 | 78. Deliver metropolitan area transport strategies in the cities. (Complements CAP actions 254 and 256) | NTA, LAs | DoT, TII | 2022: Limerick Shannon Metropolitan Area Transport Strategy published. Review of Transport Strategy for the Greater Dublin Area completed, Waterford Metropolitan Area Transport Strategy published. 2023: Review of Galway Transport Strategy completed. 2025: Review of Cork Metropolitan Area Transport Strategy commenced. |
 | COMPLEMENTARY ACTIONS IN HOUSING FOR ALL |  |  |  |
 | ACTION | OWNER | SUPPORT | TIMELINE & OUTPUT |
 | 79. Develop section 28 Guidelines for Planning Authorities on Sustainable and Compact Settlement Guidance (SCSG) including guidance on housing typologies to facilitate innovative approaches to medium and higher densities. (HfA Policy Objective 11.2) | DHLGH | DoT | 2022: Guidelines developed. |
 | 80. Establish a working group of the DHLGH, the D/Transport, NTA and LDA to consider opportunities for transport led development in our major urban centres. (HfA Policy Objective 26.1) | DHLGH, DoT | LDA, NTA | Q4 2021 |
 
-#### **Goal 10: Promote smart and integrated mobility** **through innovative technologies and development** **of appropriate regulation**
+#### Goal 10: Promote smart and integrated mobility through innovative technologies and development of appropriate regulation
 
 | CORE ACTIONS | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- |

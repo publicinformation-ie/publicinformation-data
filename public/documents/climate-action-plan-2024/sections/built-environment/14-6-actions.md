@@ -43,11 +43,11 @@ Table 14.9 – 2024 Actions Built Environment (Residential)
 
 | Action Number | Action |
 | --- | --- |
-| BE/24/1 | Development of regulations and DEAP to effectively ban fossil fuel boilers in new dwellings and those undergoing major renovation where practical | |
-| BE/24/2 | Provide a record budget allocation for SEAI residential and community energy upgrade schemes in 2024 | |
+| BE/24/1 | Development of regulations and DEAP to effectively ban fossil fuel boilers in new dwellings and those undergoing major renovation where practical |
+| BE/24/2 | Provide a record budget allocation for SEAI residential and community energy upgrade schemes in 2024 |
 | BE/24/3 | Increase the number of registered One Stop Shops |
-| BE/24/4 | Increase the number of Sustainable Energy Communities | |
-| BE/24/5 | Increase the number of BER assessors to 950 | |
+| BE/24/4 | Increase the number of Sustainable Energy Communities |
+| BE/24/5 | Increase the number of BER assessors to 950 |
 | BE/24/6 | Support those least able to afford retrofit |
 | BE/24/7 | Continue rollout of Social Housing National Retrofitting Programme with retrofitted properties required to reach BER B2 or equivalent and incorporating heat pump deployment targets |
 | BE/24/8 | Support and accelerate the design, development and implementation of apprenticeships meeting green skills needs for the future |

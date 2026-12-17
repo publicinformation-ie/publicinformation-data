@@ -1,10 +1,10 @@
 # Appendix 1: Public Sector Climate Action Mandate
 
-## **Appendix 1: Public** **Sector** **Climate** **Action** **Mandate** Climate Action Plan 2026/2027
+## **Appendix 1: Public Sector Climate Action Mandate** Climate Action Plan 2026/2027
 
 Prepared by the Department of Climate, Energy and the Environment **Gov.ie/DCEE**
 
-### **Table of Contents**
+### Table of Contents
 
 | Table of Contents | 2 |
 | --- | --- |
@@ -14,28 +14,28 @@ Prepared by the Department of Climate, Energy and the Environment **Gov.ie/DCEE*
 | 3. Our Way of Working | 4 |
 | 4. Our Buildings and Vehicles | 8 |
 
-### **Public** **Sector** **Climate** **Action Mandate**
+### Public Sector Climate Action Mandate
 
 The Public Sector Climate Action Mandate applies to all bodies covered by decarbonisation targets, except for Local Authorities, Commercial Semi-State Bodies, and the School Sector. The mandate highlights the main climate action objectives for public bodies and will be reviewed annually. All public sector bodies are encouraged to avail of the SEAI's Partnership Programme, irrespective of whether the mandate applies or not. Support is available for implementing the mandate and for climate action more generally.
 
-### **1. Our** **Targets**
+## 1. Our Targets
 
-- 1.1 Reduce energy related GHG emissions by 51% in 2030.1
+- 1.1 Reduce energy related GHG emissions by 51% in 2030.<sup>1</sup>
 - 1.2 Improve energy efficiency in the public sector by 50% by 2030.
 - 1.3 Update Climate Action Roadmaps annually within 6 months of the publication of the Climate Action Plan. Develop Climate Action Roadmaps if none are in place.
 
-### **2.** **Our** **People**
+## 2. Our People
 
 - 2.1 Establish and resource Green Teams, reporting to senior management, to become integrated drivers of sustainability in every public sector body.
 - 2.2 Nominate a member of the Management Board as the Climate and Sustainability Champion with responsibility for implementing and reporting on the mandate.
 - 2.3 Incorporate appropriate climate action and sustainability training (technical and behavioral, including green procurement training) into learning and development strategies for staff.
 - 2.4 Organise staff workshops (at least annually) to engage in climate issues, including a focus on decreasing the organisation's carbon footprint.
 
-1 Target related to energy-related emissions
+<sup>1</sup> Target related to energy-related emissions
 
-2.5 Ensure all senior management (P.O. level or equivalent and above) and members of State Boards2 , complete a climate action leadership training course.
+2.5 Ensure all senior management (P.O. level or equivalent and above) and members of State Boards<sup>2</sup> , complete a climate action leadership training course.
 
-#### **3.** **Our** **Way** **of** **Working**
+## 3. Our Way of Working
 
 - 3.1 Report on the following in the Annual Report of the public sector body:
   - GHG emissions;
@@ -47,37 +47,37 @@ The Public Sector Climate Action Mandate applies to all bodies covered by decarb
   - 3.3.1. All public sector bodies with an energy spend greater than €2 million per annum to achieve ISO 50001 certification by end-2024;
   - 3.3.2. All remaining public bodies to implement energy management programmes as per SEAI's energy management guidance (S.I. 426 of 2014) and report to SEAI annually on its M&R system.
 
-2 Members of state boards of state bodies that are subject to the Public Sector Climate Action Mandate.
+<sup>2</sup> Members of state boards of state bodies that are subject to the Public Sector Climate Action Mandate.
 
-#### 3.4 Green Public Procurement
+### 3.4 Green Public Procurement
 
 - 3.4.1 Implement Green Public Procurement in accordance with the Green Public Procurement Implementation Mandate set out in Buying Greener: Green Public Procurement Strategy and Action Plan 2024-2027, using the EPA Green Public Procurement Guidance and criteria/Office of Government Procurement's online Green Public Procurement Criteria Search tool as resources.
 - 3.4.2 Adhere to the Circular to be published by the Department of Public Expenditure, NDP Delivery and Reform regarding new Green Public Procurement obligations.
 
-#### 3.5 Construction
+### 3.5 Construction
 
 - 3.5.1. Specify low carbon construction methods and low carbon cement material as far as practicable as per guidance issued by Department of Enterprise, Trade and Employment for directly procured or supported construction projects from 2024.
-- 3.5.2. Adhere to the best practice guidelines for the preparation of Resource and Waste Management Plans for construction and demolition projects for directly procured or supported construction projects from 2024.3
-- 3.5.3. A minimum proportion of construction materials procured by public bodies under new contract arrangements to comprise recycled materials.4
+- 3.5.2. Adhere to the best practice guidelines for the preparation of Resource and Waste Management Plans for construction and demolition projects for directly procured or supported construction projects from 2024.<sup>3</sup>
+- 3.5.3. A minimum proportion of construction materials procured by public bodies under new contract arrangements to comprise recycled materials.<sup>4</sup>
 
-3 EPA Best Practice Guidelines for the preparation of resource & waste management plans for construction and demolition projects: https://www.epa.ie/publications/circular-economy/resources/CDWasteGuidelines.pdf
+<sup>3</sup> EPA Best Practice Guidelines for the preparation of resource & waste management plans for construction and demolition projects: https://www.epa.ie/publications/circular-economy/resources/CDWasteGuidelines.pdf
 
-4 This target will be updated following further data analysis, and publication of the 2nd Whole of Government Circular Economy Strategy which will include sectoral targets in relation to the construction sector.
+<sup>4</sup> This target will be updated following further data analysis, and publication of the 2nd Whole of Government Circular Economy Strategy which will include sectoral targets in relation to the construction sector.
 
-#### 3.6 Organic Food
+### 3.6 Organic Food
 
 3.6.1. A minimum of 10% by value (€) of food sought under new contract arrangements (including via contractors such as canteen service providers), is to be certified organic in each of the following categories of Cereals, fresh Beef, Lamb, Pork, Poultry, Fish, Vegetables and Dairy products, where possible.
 
-#### 3.7 Food Waste
+### 3.7 Food Waste
 
 - 3.7.1. Measure and monitor the food waste generated on premises from 2024, using a standardised approach to food waste measurement set out in the EPA public sector guidance.
 - 3.7.2. All new contract arrangements related to canteen or food services, including events and conferences, to include measures that are targeted at addressing food waste (with a specific focus on food waste prevention and food waste segregation, taking into account Ireland's commitment to reduce food waste by 50% by 2030.
 
-#### 3.8 ICT Equipment
+### 3.8 ICT Equipment
 
 3.8.1. A minimum of 80% of ICT end user products (desktop computers, portable computers and mobile phones) procured by public sector bodies under new contract arrangements are certified to EPEAT Gold Standard (or equivalent), TCO Certified (or equivalent) or will have been remanufactured.
 
-#### 3.9 Paper
+### 3.9 Paper
 
 3.9.1. Review any paper-based processes and evaluate the possibilities for
 
@@ -85,25 +85,25 @@ digitisation so it becomes the default approach. Eliminate paper-based processes
 
 3.9.2. Measure and monitor paper consumption.
 
-#### 3.10 Water
+### 3.10 Water
 
 - 3.10.1. Provide suitable drinking water refill points for all staff and in any premises accessed by the public and
 - 3.10.2. Measure and monitor usage of the organisation as a whole.
 
-#### 3.11 Single Use
+### 3.11 Single Use
 
 - 3.11.1. Cease using disposable cups, plates and cutlery in any public sector canteen or closed facility, excluding clinical (i.e., non-canteen healthcare) environments, and in publicly funded advertising or broadcasting.
 - 3.11.2. Eliminate all single use items within the organisation and from events organised, funded, or sponsored.
 
-#### 3.12 Other Materials
+### 3.12 Other Materials
 
-3.12.1. Support Ireland's Producer Responsibility Initiatives in the collection and recycling of products including the Deposit Return Scheme5 .
+3.12.1. Support Ireland's Producer Responsibility Initiatives in the collection and recycling of products including the Deposit Return Scheme<sup>5</sup> .
 
 3.12.2. Contract waste collection services that are segregated into a minimum of 3 streams – residual/general waste, recycling waste and organic/biowaste and monitor weights collected.
 
 Extended Producer Responsibility (EPR): https://www.gov.ie/en/publication/63441-extended-producer-responsibility/
 
-#### **4.** **Our** **Buildings** **and** **Vehicles**
+## 4. Our Buildings and Vehicles
 
 - 4.1 Promote the use of bicycles (including push bikes, electric bikes, and cargo bikes) and shared mobility options as an alternative to car use among employees and visitors by creating and maintaining facilities (both inside and outside of buildings) that support such options, including secure and accessible bicycle parking, shared mobility parking, and charging stations, as appropriate, with a view to achieving the National Transport Authority's Smarter Travel Mark.
 - 4.2 Phase out the use of parking in buildings that have access to a range of public transport services and active/shared mobility options for the majority of staff/visitors, while providing that sufficient accessible parking is maintained for those with physical mobility issues.
@@ -120,17 +120,17 @@ product comes to the end of life, that consider environmental sustainability, in
 
 4.6 All tenders for the public procurement of indoor cleaning services to include a requirement for tenderers to specify the training that will be put in place to ensure that all staff involved in delivery of the contract have the knowledge and skills to apply cleaning methods, which will reduce the environmental impact of the services.
 
-#### 4.7 Buildings
+### 4.7 Buildings
 
 - 4.7.1 Building stock plans all public bodies that have not yet completed a stage 1 Building Stock Plan should do so and submit to SEAI. Public bodies that have completed a BSP should update it regularly, minimum every two years. Public bodies are encouraged to include their BSPs in their Climate Action Roadmaps
 - 4.7.2 National Estate Portfolio Leads are accountable for energy targets within their sectors and for developing pathways to achieve these targets. e.g., in relation to the Civil Service, the OPW will plan the deep retrofit of Government Departments' building stock. The specific sectors are outlined in stage 1 Building Stock Guidance. These National Estate Portfolio leads (NEPLs) will undertake Stage 2 Building Stock plans for their respective sectors. They shall develop plans and roadmaps of how they & their respective sectors will address national and upcoming EU EPBD and EED directive targets, considering both the short-term actions (towards 2030 targets) and long-term vision (to 2050 net zero).
 - 4.7.3 SEAIs Monitoring and Reporting system will be enhanced to track national and relevant EU directive targets at NEPL level.
 - 4.7.4. Small public sector bodies should include a basic building stock analysis or statement as part of their Climate Action Roadmap, in line with the guidance published by SEAI.
 
-#### 4.8 Vehicles
+### 4.8 Vehicles
 
-Procure (purchase or lease) only zero-emissions vehicles from the end of 2022, enabling Ireland to go beyond the requirements of the EU Directive, amending Directive 2009/33/EC on the promotion of clean and energy-efficient road transport vehicles (EU Directive 2019/1161, the Clean Vehicle Directive) and act as an international leader in this area. An exception applies where the vehicle is exempt under European Communities (Clean and Energy-Efficient Road Transport Vehicles) (Amendment) Regulations (S.I. 381 of 2021)6 . Public sector procurement contracts for delivery and haulage should specify zero-emissions vehicles where possible.
+Procure (purchase or lease) only zero-emissions vehicles from the end of 2022, enabling Ireland to go beyond the requirements of the EU Directive, amending Directive 2009/33/EC on the promotion of clean and energy-efficient road transport vehicles (EU Directive 2019/1161, the Clean Vehicle Directive) and act as an international leader in this area. An exception applies where the vehicle is exempt under European Communities (Clean and Energy-Efficient Road Transport Vehicles) (Amendment) Regulations (S.I. 381 of 2021)<sup>6</sup> . Public sector procurement contracts for delivery and haulage should specify zero-emissions vehicles where possible.
 
 4.8.1. As an enabler for the switch to zero-emissions vehicles and meeting Climate Action Plan targets, public sector bodies with a vehicle fleet should develop a plan for installation of charging infrastructure in relevant locations. The plan should align installation of infrastructure with timelines for decarbonisation of the body's fleet. The plan should be included in the body's Climate Action Roadmap.
 
-6 Major manufacturers have indicated their commitment to increasing the availability of e-trucks to the market by mid-decade. However, it is acknowledged that it may not be possible to procure the desired number or variety of zero emission heavy-duty vehicles until the second carbon budgetary period (2026-2030). Depending on market developments, public sector bodies should, at the least, ensure to procure (purchase or lease) 'Clean Vehicles,' in accordance with the EU Clean Vehicles Directive, to meet their heavy-duty vehicle targets.
+<sup>6</sup> Major manufacturers have indicated their commitment to increasing the availability of e-trucks to the market by mid-decade. However, it is acknowledged that it may not be possible to procure the desired number or variety of zero emission heavy-duty vehicles until the second carbon budgetary period (2026-2030). Depending on market developments, public sector bodies should, at the least, ensure to procure (purchase or lease) 'Clean Vehicles,' in accordance with the EU Clean Vehicles Directive, to meet their heavy-duty vehicle targets.

@@ -1,6 +1,6 @@
 # Generators of Demand (Retail, Industry, and Freight)
 
-## **Introduction**
+## Introduction
 
 Ireland's domestic and international freight sector is an integral part of the economy. Most domestic freight movements take place by road whilst international movements (including those between Northern Ireland and Ireland) include more significant multimodal elements covering road, air, sea and rail freight. The freight sector has faced many overlapping challenges in recent years including Brexit, COVID-19 and the war in Ukraine. These challenges have highlighted the importance of the freight sector and have also demonstrated how complex international supply chains have become. This underlines the importance of all stakeholders working together – industry, Government and international partners to ensure the resilience of Ireland's supply chains.
 
@@ -25,13 +25,13 @@ Additionally, the need for a certain level of infrastructure provision was requi
 
 This sub-group considered the impact and management of goods demand on haulage and road freight and associated aspects of the wider transportation system, and how we may best collectively work to support growth while reducing the environmental impact in a sustainable way.
 
-## **Measures Considered**
+## Measures Considered
 
 Discussions related to modal shift focused on two main areas: large scale bulk movements and disaggregated light movements. Bulk movement such as construction materials, quarried aggregates etc. are dominant by tonnes per kilometre (TKM). However, light vehicle fleet numbers and kms travelled have increased significantly over the past decade. Bulk movements internationally arrive or leave the island of Ireland via its ports. Support was given to the development of port facilities, including the additional space allowances and the potential extension of rail links as indicated within the All-Island Strategic Rail Review, and Iarnród Éireann Rail Freight Strategy. While it was anticipated that bulk movements will continue to be via HDVs in the main with a focus on developing these movements on the TEN-T network, positive sentiment was held towards the continued development of rail freight where possible. It was noted also that the benefits of the ongoing National Roads 2040 Strategy will accrue in part to the alleviation of congestion for road freight haulage. Continued investment in infrastructure to support freight haulage is necessary to ensure that the growth demands of road freight do not exceed the constraints of the road network.
 
 When considering measures, the sub-group grouped them into national, regional and local measures. Measures implemented at a national scale include those related to policy, centrally administered subsidies, industry standards and certification, cross-industry engagement, large infrastructure interventions and measures related to the interface between national and international interests such as port administration requirements. Regional measures included regional infrastructure networks and hubs, county level and regional economic planning forums, hinterland access networks, and sub-national consolidation programmes. Local measures discussed related to implementation and included micro consolidation, load sharing, access control and emissions zones, local land use planning and urban multimodality.
 
-## **National Measures**
+## National Measures
 
 Planning and the delivery of infrastructure were identified as being essential to the sustainable movement of goods around Ireland. The subgroup felt that the freight sector is an afterthought when it comes to the delivery of new land-use policies and that going forward the needs of the sector must be incorporated more completely into policy planning. Particularly, integrated planning both between ports (regarding forward balance planning), industry forecasting and signalling for hauliers and also in terms of hinterland access
 
@@ -39,7 +39,7 @@ Smaller, disaggregated goods delivered via LDVs and vans in urban areas are cons
 
 by up to 16-fold. Additional implementation considerations for consolidation hubs included feedback on the reality of collaboration across commercial delivery entities. In this case, focus was given to creating partnership agreements including government partners. National level measures also included support and pathfinding projects for urban mode shift including loadsharing hubs facilitated via public transport operators and subsidies for active mode systems such as cargo bikes. Specific discussions were had about the role of consignor liability and procurement standards, and what role liability has in procurement relationships between demand generators and hauliers. Sustainable procurement measures should include the consideration by representatives such as the Office of Government Procurement to set a baseline of consignor liability expectations and potentially to legislate minimum safety and sustainability practices associated with consignor liability and related practices.
 
-## **Regional Measures**
+## Regional Measures
 
 Measures practically implemented at a regional scale held valid aspects of national considerations also, but received specific feedback relating to the delivery of interventions at sub-national levels.
 
@@ -57,7 +57,7 @@ TII continue to work on implementation of multi-point tolling initiatives and fe
 
 In addition to the previous noted feedback on port infrastructure planning, regional integration planning particularly at Dublin Port and Port of Cork were considered as being beneficial to improve flow and access with the potential to also support multimodality including hinterland access via rail freight links and dry-dock infrastructure.
 
-## **Local Measures**
+## Local Measures
 
 The scale and implementation of local measures was given specific consideration, in particular the constraints, challenges and needs of logistics, freight and goods supply in urban areas. A number of key themes were raised with an overall message of ensuring the needs of the essential deliveries to businesses, places of work, education centres
 
@@ -71,7 +71,7 @@ As noted in previous sections, the potential use of active modes and public tran
 
 Kerbside management and loading bay access was discussed at length, particularly with regard to parking, access restrictions and potential pedestrianisation initiatives. Key insights for implementation focused on planning requirements for adequately sized loading bays, smart-loading bay solutions, loading bays that can facilitate just in time delivery, enforcement of parking around loading bays and the encouragement of planning requirements for logistics plans and adequate loading bay infrastructure.
 
-## **Challenge**
+## Challenge
 
 The freight sector poses a unique challenge as it is expected to significantly grow in the coming years and the upfront costs for alternative technologies are significantly higher than for diesel HDVs.
 
@@ -81,9 +81,9 @@ Additionally, as an island our ability to transport goods long distances by trai
 
 It was raised that an interfacing suite of city and regional freight management strategies should be developed on a coordinated and collaborative basis with industry, to enable forward planning of freight management in urban, peri-urban and regional-rural areas. Sharing the approach between jurisdictions will create a network of best practice and will allow for transport, ports, energy and other related national agencies to sufficiently plan for the future.
 
-## **Conclusion and** **Recommendations**
+## Conclusion and Recommendations
 
-### **National Measures**
+### National Measures
 
 Planning processes that require construction management should be coordinated across similarly linked projects. Submissions should be site- specific and not generic, and focus on the breakdown of material types, delivery types, labour types and the mode of transport to be used and its management. Where possible and on larger projects, labour in urban areas should use public transport and provide secure storage for tools and equipment for contractors that have a critical
 
@@ -99,7 +99,7 @@ Recommendation 10: Continue to enhance rail freight capacity and explore potenti
 
 Recommendation 27: Raising consumer awareness on vehicle buying and ownership.
 
-## **Regional Measures**
+## Regional Measures
 
 As outlined in the Road Haulage Strategy, the preparation of strategies for sustainable freight distribution for the Greater Dublin Area and the metropolitan areas of the four regional cities would provide a solid basis to achieve more effective management of goods movement.
 
@@ -118,11 +118,11 @@ The Greater Dublin Area Transport Strategy 2022- 2042, includes a Measure 'FREIG
 
 connections from the ports at Foynes and the Port of Cork to the rail network, direct rail connections to industrial facilities and increasing the market share of rail freight in line with other European countries. Of the AISRR recommendations, the policy could consider the potential for accelerating a reduction in rail access charges.
 
-Another national level intervention would involve the ongoing implementation of measures related to energy efficiency, for example widespread eco-driving training and practice for HGVs– in line with the Department of Transport national standard, recently established. Also of importance in this area is the potential role of vehicle fuelefficiency labelling (VFEL). This would help to raise consciousness about the fuel efficiency of the vehicles on sale, based on the assumption that properly informed consumers/ businesses will be more likely to purchase vehicles that are more fuel efficient. Intelligent Transport Systems (ITS) technologies can also help to progress energy efficiency, providing drivers with real-time feedback to directly control vehicle speed to improve traffic flow and reduce the incidence and severity of collisions.
+Another national level intervention would involve the ongoing implementation of measures related to energy efficiency, for example widespread eco-driving training and practice for HGVs– in line with the Department of Transport national standard, recently established. Also of importance in this area is the potential role of vehicle fuel-efficiency labelling (VFEL). This would help to raise consciousness about the fuel efficiency of the vehicles on sale, based on the assumption that properly informed consumers/ businesses will be more likely to purchase vehicles that are more fuel efficient. Intelligent Transport Systems (ITS) technologies can also help to progress energy efficiency, providing drivers with real-time feedback to directly control vehicle speed to improve traffic flow and reduce the incidence and severity of collisions.
 
 Consistent with GDA Strategy Measure 'FREIGHT 1', a consultant team appointed by the NTA has developed a framework for the future development of a Sustainable Freight Distribution Strategy, in consultation with key stakeholders. This work has now been completed and is intended to inform how the GDA Strategy's freight-related objectives are progressed. The NTA will also consider the applicability of this framework to the regional cities' metropolitan areas as part of the implementation of their respective transport strategies.
 
-## **Local Measures**
+## Local Measures
 
 In addition to the five largest urban centres, consideration of goods movement at regional level via Regional Freight Strategies would add value.
 

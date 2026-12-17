@@ -1,6 +1,6 @@
 # Updates and Revisions
 
-## ¨ **1.5 Updates** **and Revisions**
+## ¨ **1.5 Updates and Revisions**
 
 ![](assets/p007-f03.webp)
 

@@ -1,6 +1,6 @@
 # Intro
 
-## **Executive Summary**
+## Executive Summary
 
 Figure 2 illustrates the drivers of the Sustainability Implementation Plan (SIP). In updating this plan, TII considers public need, delivering a better quality of life, government policy, alignment with current and emerging legislation and national targets, and its Statement of Strategy (2026-2030). We have established Sustainability Principles to guide our operations and deliver Sustainability Outcomes. TII embeds the SIP principles into our organisational frameworks and processes which guide our Sustainable Infrastructure and Service Delivery and monitors this progress to ensure our sustainable ambitions can be achieved.
 
@@ -10,7 +10,7 @@ Figure 2 illustrates the drivers of the Sustainability Implementation Plan (SIP)
 
 Figure 2: Sustainability Implementation Plan Summary
 
-## **Our Sustainability Implementation Plan**
+## Our Sustainability Implementation Plan
 
 ![](assets/p005-f01.webp)
 ![](assets/p005-f02.webp)
@@ -24,11 +24,11 @@ Since 2021, the SIP has guided TII in delivering measurable and lasting impact. 
 
 This is a living plan, which evolves in response to changing public need, government targets, and our own sustainable strategic goals. This plan builds upon frameworks such as Avoid-Shift-Improve, prioritising actions that reduce resource use and promote more sustainable movement of people and goods. As we address these issues, we recognise that government policies, priorities, international and national best practice and guidance are evolving. This plan reflects our response to the updated policy landscape and TII's growing ambition to provide sustainable services that contribute to public need and the achievement of national targets.
 
-## **Introduction**
+## Introduction
 
-### **Table of Contents**
+### Table of Contents
 
-*Our plan is to continue to*  *embed sustainability into*  *everything we do, with a focus*  *on delivering key outcomes.*
+*Our plan is to continue to embed sustainability into everything we do, with a focus on delivering key outcomes.*
 
 Foreword
 
@@ -68,7 +68,7 @@ Governance and Engagement
 
 Our Future
 
-#### **Appendix**
+#### Appendix
 
 - A. Policy Review
 - B. Sustainability Outcomes
@@ -82,7 +82,7 @@ Guided by our vision to support a connected and sustainable future, we aim to pr
 
 ![](assets/p007-f01.webp)
 
-## **Introduction**
+## Introduction
 
 Central to this ambition is the principle that transport must benefit everyone equally. Our approach prioritises inclusive design, addressing barriers to mobility and promoting social equity across the network. By embedding sustainability into decision-making, TII seeks to deliver transport systems that are safer, more attractive, and more accessible, supporting thriving communities and enabling people to move efficiently within and between places.
 
@@ -90,6 +90,6 @@ The SIP enables sustainability to be embedded in all aspects of our work. This r
 
 Figure 3 demonstrates how TII's Statement of Strategy shapes the SIP, which is built on six core sustainability principles and framed by two overarching principles. The principles provide a structured foundation for decision-making. The SIP principles inform corporate delivery, shaping sustainability activities across engagement, leadership and continuous improvement, which in turn feeds into the strategic management of projects and programmes.
 
-## **Introduction**
+## Introduction
 
 Figure 3: Implementation and embedment structure for TII's Sustainability Implementation Plan

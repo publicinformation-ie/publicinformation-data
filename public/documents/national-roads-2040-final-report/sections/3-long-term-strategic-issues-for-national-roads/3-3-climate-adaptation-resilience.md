@@ -1,6 +1,6 @@
 # Climate Adaptation & Resilience
 
-## **The** **road** **network,** **and** **the** **people** **who** **rely** **on** **it,** **are** **vulnerable** **to** **a** **range** **of** **possible** **climate** **change** **effects.**
+## The road network, and the people who rely on it, are vulnerable to a range of possible climate change effects.
 
 Ireland's climate is changing, and the indications are that further and more profound changes are likely. Major recent weather events in Ireland include Storm Ophelia (2017), which caused major power outages, lifted roofs and coastal flooding; Storm Emma (2018), which brought sub-zero temperatures and heavy snow showers that caused disruption and closure of transport systems including roadblocks; as well as heatwaves and drought (2018).
 

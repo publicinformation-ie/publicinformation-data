@@ -2,7 +2,7 @@
 
 ![](assets/p254-f01.webp)
 
-## **TL501A Protected Junction**
+## TL501A Protected Junction
 
 ## Cyclist perspective view crossing the road
 
@@ -20,7 +20,7 @@
 
 ![](assets/p255-f02.webp)
 
-## **TL501A Protected Junction**
+## TL501A Protected Junction
 
 ## Cyclist perspective view approaching the junction
 

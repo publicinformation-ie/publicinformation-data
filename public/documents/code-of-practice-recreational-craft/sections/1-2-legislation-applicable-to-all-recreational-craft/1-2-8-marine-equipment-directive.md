@@ -10,13 +10,13 @@ Directive 2014/90/EU sets the performance and testing standards for marine safet
 - Propulsion engines installed or specifically intended for installation in or on watercraft, or subject to major engine modification;
 - Watercraft subject to major craft conversion.
 
-**When purchasing marine equipment**  **other than PFDs, ensure it always**  **carries the approval wheel mark**  **shown below as required by**  **legislation.**
+**When purchasing marine equipment other than PFDs, ensure it always carries the approval wheel mark shown below as required by legislation.**
 
 ![](assets/p045-f01.webp)
 
-*Marine Equipment*  *Directive approval*  *Wheelmark*
+*Marine Equipment Directive approval Wheelmark*
 
-**In the case of a**  **PFD, ensure it**  **always carries the**  **approval CE mark**  **shown opposite or**  **the approval wheel**  **mark shown above.**
+**In the case of a PFD, ensure it always carries the approval CE mark shown opposite or the approval wheel mark shown above.**
 
 ![](assets/p045-f02.webp)
 

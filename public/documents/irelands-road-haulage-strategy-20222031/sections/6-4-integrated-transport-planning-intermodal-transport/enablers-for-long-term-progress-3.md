@@ -1,6 +1,6 @@
 # Enablers for Long-term Progress
 
-#### **Transport Appraisal and Strategy Documents**
+#### Transport Appraisal and Strategy Documents
 
 has changed since 2015 in terms of the overall challenges for the aviation sector in Ireland, with a focus on continued recovery from the pandemic, a need to meet decarbonisation goals and balanced regional development. For these reasons, the Department of Transport will be examining options for taking forward a review of the National Aviation Policy in 2023.
 
@@ -14,7 +14,7 @@ Ensure that the road freight sector and its importance for Ireland is considered
 
 To assist ports with the environmental, technological, demographic, and geopolitical challenges of the next decade, a review of National Ports Policy will commence in early 2023. The first stage in this review will be the drafting of an Issues Paper and it is anticipated that this will go to public consultation in early 2023. Similarly, while acknowledging that many of the objectives of the original National Aviation Policy remain valid, much
 
-### **TEN-T Regulation – Multimodal Freight** **Terminals**
+### TEN-T Regulation – Multimodal Freight Terminals
 
 ## Action 26
 

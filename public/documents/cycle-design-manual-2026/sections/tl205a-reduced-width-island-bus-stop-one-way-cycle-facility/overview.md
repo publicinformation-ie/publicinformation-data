@@ -1,6 +1,6 @@
 # TL205A Reduced-width Island Bus Stop – One-way cycle facility
 
-## **TL205A Reduced-width** **Island Bus Stop**
+## TL205A Reduced-width Island Bus Stop
 
 Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can typically cater for high flows of Indicative total layout width 50-60m pedestrians, cyclists and bus passengers. Shelter / Seating Location On island preferably, however, where narrower islands are used adjacent to boarding it may not be as comfortable for bus point passengers, particularly at busier bus Boarding point location stops. In line with zebra crossing as shown Generally suitable in most locations and Bus stop pole required Yes contexts. Departure required for use
 
@@ -8,7 +8,7 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 
 ![](assets/p227-f01.webp)
 
-### **CORE FEATURES**
+### CORE FEATURES
 
 - 1 Height differential between footpath and cycle track
 - Cycle track surfaced red
@@ -34,7 +34,7 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 - The minimum radii required to allow a universal design vehicle to navigate the chicane should be used as a speed control measure.
 - 7. Refer to Section 4.2.12.2 for guidance on tactile paving.
 
-### **OPTIONAL FEATURES**
+### OPTIONAL FEATURES
 
 - (5) Detectable bookends (if landscaped, ensure low height vegetation and good maintenance regime)
 - Edge treatments to channelise pedestrians to zebra crossing

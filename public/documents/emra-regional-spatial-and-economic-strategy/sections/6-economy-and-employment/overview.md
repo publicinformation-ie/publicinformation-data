@@ -1,6 +1,6 @@
 # Economy and Employment
 
-## **List of Figures EMRA RSES**
+## List of Figures EMRA RSES
 
 | 1. Introduction | | 6. Economy and Employment | | |
 | --- | --- | --- | --- | --- |

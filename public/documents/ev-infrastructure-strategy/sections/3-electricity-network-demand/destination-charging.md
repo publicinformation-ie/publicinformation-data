@@ -10,7 +10,7 @@ This strategy envisages a supporting role for Government in providing initial se
 
 ## En-Route Charging
 
-Ultra-rapid, high-speed, on-the-go charging will encourage the transition to electric vehicles. Such charging infrastructure must be fast and highpowered (100 kW or more) to make the charging experience as similar as possible to taking a quick comfort break while driving an ICE vehicle.
+Ultra-rapid, high-speed, on-the-go charging will encourage the transition to electric vehicles. Such charging infrastructure must be fast and high-powered (100 kW or more) to make the charging experience as similar as possible to taking a quick comfort break while driving an ICE vehicle.
 
 Government's role is to work as a facilitator, supporting and enabling investment in the ultra-rapid, en-route charging infrastructure. An example of this will be the development of a National EV Charging Network plan. The plan will define the EV charger rollout requirements and consider these in the context of the electricity grid's readiness to meet the projected EV public charge-point demand between 2023 and 2025.
 

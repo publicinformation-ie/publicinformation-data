@@ -2,7 +2,7 @@
 
 ## Research and 4 Innovation
 
-*Image:The Climate Action Modelling Group (CAMG) is a technical modelling and research group managed by*  *the Department of the Environment, Climate and Communications - University College Dublin. The CAMG*  *provide research and modelling support to the Department to inform and support the development and*  *management of evidence-based national climate and energy policy.*
+*Image:The Climate Action Modelling Group (CAMG) is a technical modelling and research group managed by the Department of the Environment, Climate and Communications - University College Dublin. The CAMG provide research and modelling support to the Department to inform and support the development and management of evidence-based national climate and energy policy.*
 
 ### Key Messages
 

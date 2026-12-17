@@ -1,6 +1,6 @@
 # Electricity
 
-## **4** **Electricity**
+## 4 Electricity
 
 Energy industries (primarily power generation) accounted for 14.4% of national emissions in 2022. Renewables accounted for 39% of electricity generated in 2022, a 4% increase on the previous year.
 
@@ -64,13 +64,13 @@ Electricity Demand Side strategy and action plan
 
 Enhanced reporting framework for large energy users
 
-#### *High Impact Action Completed* *in Q2* *2023: Electricity*
+### *High Impact Action Completed in Q2 2023: Electricity*
 
 **Did You Know?** The Offshore Renewable Electricity Support Scheme (ORESS) is an auction-based process which invites renewable energy projects to compete against each other, by bidding as low as possible, to win contracts to provide electricity for a twentyyear period. Dedicated auctions are initially required to support Offshore Renewable Energy technology in Ireland due to the scale and nature of offshore wind farms.
 
 **What's new?** Under Action EL/23/10B, final results of the ORESS 1 Auction were published on 14 June and Notices of Award issued on 21 June, as per the scheduled auction timetable. The outcome of the auction provides a route to market for in excess of 3GW from four offshore wind projects, to be operational by 2030 at the latest. This is equivalent to meet over a third of Ireland's entire electricity consumption this year and enough to power over 2.5 million homes. The next step for the 4 successful projects is to seek planning approval from An Bord Pleanála and then commence construction.
 
-### *High Impact Action Delayed* *in Q2* *2023: Electricity*
+### *High Impact Action Delayed in Q2 2023: Electricity*
 
 **Did You Know?** There is strong Government support for increasing electricity interconnector capacity between Ireland and neighbouring markets. There are many benefits of interconnection including for Irish energy security, integration of variable renewables, competitiveness, and sustainability.
 

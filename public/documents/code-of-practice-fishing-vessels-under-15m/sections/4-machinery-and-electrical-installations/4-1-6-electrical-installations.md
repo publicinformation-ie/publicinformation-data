@@ -1,6 +1,6 @@
 # Electrical Installations
 
-## *4.1.6.1* *General*
+## *4.1.6.1 General*
 
 - .1 The design and installation of electrical systems shall be such that the risk of fire and electrical shock to operating personnel is minimised.
 - .2 Detailed guidance on the design and installation of electrical equipment is given in the following documents. Where practicable, these regulations should be followed when rewiring or fitting additional circuits and equipment:
@@ -23,7 +23,7 @@
   - e) When selecting cables, particular attention should be given to environmental factors such as temperature and contact with substances, e.g., polystyrene, which degrades P.V.C. insulation.
 - .10 Vessels should be fitted with an adequate cathodic protection system. Anodes should be efficiently connected to the system and the hull, and not painted over.
 
-## *4.1.6.2* *D.C. Systems Up To 24 volts*
+## *4.1.6.2 D.C. Systems Up To 24 volts*
 
 - .1 Systems should be two wire.
 - .2 Existing earthing systems will be accepted provided that the system is sound and efficient and that no danger to the system or vessel may occur. Hull earth plates, if fitted, must be efficiently connected and not painted over.
@@ -33,7 +33,7 @@ and the battery installation and ventilation should be in accordance with IEE Re
 
 .4 A battery cut-off switch double pole type should be fitted at each battery or bank. Systems such as automatic bilge pumps or alarms for when the vessel is unattended should be connected before the cut-off switch.
 
-## *4.1.6.3* *A.C. Systems*
+## *4.1.6.3 A.C. Systems*
 
 - .1 Cables for A.C. systems must be kept separate from D.C. systems and must be run in separate trays and conduits.
 - .2 Switchgear for A.C. systems must be fitted in switchboards and panels which are separate from those containing D.C. systems. Systems and equipment must be clearly marked.

@@ -4,8 +4,8 @@ In addition to addressing each of the four main categories of infrastructure abo
 
 Each one of these new charge points will have to overcome challenges of site availability, planning, electrical connections, resources, and funding.
 
-- M 1 kW of charging infrastructure for each BEV and
-- M 0.66 kW of charging infrastructure for each PHEV
+- <sup>M</sup> 1 kW of charging infrastructure for each BEV and
+- <sup>M</sup> 0.66 kW of charging infrastructure for each PHEV
 
 **Table 5:** *Charge Point Rollout Scenarios*
 

@@ -2,7 +2,7 @@
 
 Extreme weather events continue to ravage various parts of the world, causing significant damage and loss of life. In January, severe flooding occurred in Indonesia, while in February, the United States experienced a polar vortex that caused freezing temperatures
 
-1 This includes attention to published Sectoral Emission Ceilings as well as EPA emissions projections under WEM (with existing measures) and WAM (with additional measures) scenarios. The WEM scenario includes policies and measures already in place when projections were compiled (in this case, to the end of 2020, including from CAP19). The WAM scenario assumes implementation of planned government policies and measures and models their predicted impact on GHGs (in this case, planned measures from CAP21).
+<sup>1</sup> This includes attention to published Sectoral Emission Ceilings as well as EPA emissions projections under WEM (with existing measures) and WAM (with additional measures) scenarios. The WEM scenario includes policies and measures already in place when projections were compiled (in this case, to the end of 2020, including from CAP19). The WAM scenario assumes implementation of planned government policies and measures and models their predicted impact on GHGs (in this case, planned measures from CAP21).
 
 and power outages in several states. March saw wildfires breaking out in Australia and California. A European heatwave, likely "supercharged" from climate change, meant much of mainland Europe experienced jarringly mild summer temperatures in the depths of winter.
 

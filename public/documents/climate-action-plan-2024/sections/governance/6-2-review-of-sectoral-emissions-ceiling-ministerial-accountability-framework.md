@@ -1,6 +1,6 @@
 # Review of Sectoral Emissions Ceiling Ministerial Accountability Framework
 
-Emissions from public sector buildings are currently included under the Commercial Built Environment sectoral emissions ceiling. Public sector buildings typically account for around 45% of the emissions in this sector, and 1.136%.of total national emissions. A separate sectoral emissions ceiling will be introduced for public sector buildings for the second carbon budgetary period (2026-2030), along some further revisions to the Sectoral Emissions Ceiling Ministerial Accountability Framework from 2026 to better align accountability with relevant Ministerial sectoral responsibilities. Suggested revisions are set out in Table 6.1 below.
+Emissions from public sector buildings are currently included under the Commercial Built Environment sectoral emissions ceiling. Public sector buildings typically account for around 45% of the emissions in this sector, and 1.1<sup>36</sup>%.of total national emissions. A separate sectoral emissions ceiling will be introduced for public sector buildings for the second carbon budgetary period (2026-2030), along some further revisions to the Sectoral Emissions Ceiling Ministerial Accountability Framework from 2026 to better align accountability with relevant Ministerial sectoral responsibilities. Suggested revisions are set out in Table 6.1 below.
 
 Table 6.1 – Proposed Revisions to the Sectoral Emissions Ceiling Ministerial Accountability Framework
 
@@ -13,7 +13,7 @@ Table 6.1 – Proposed Revisions to the Sectoral Emissions Ceiling Ministerial A
 | Public Sector Buildings (including 2030 51% reduction target) | Individual Sectoral Ministers (e.g., Minister for Health hospitals; Minister for Education – schools, etc.) |
 | Transport | Minister for Transport |
 
-36 https://www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/2023-EPA-Provisional-GHG-Report\_Final\_v3.pdf
+<sup>36</sup> https://www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/2023-EPA-Provisional-GHG-Report\_Final\_v3.pdf
 
 | Sector | Minister with Responsibility |
 | --- | --- |

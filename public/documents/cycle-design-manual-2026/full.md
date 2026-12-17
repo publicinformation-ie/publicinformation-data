@@ -15,11 +15,11 @@ Source: https://www.nationaltransport.ie/wp-content/uploads/2026/08/Cycle-Design
 ![](assets/p002-f01.webp)
 ![](assets/p002-f02.webp)
 
-#### **Cycle Design Manual**
+#### Cycle Design Manual
 
 The Cycle Design Manual has been prepared by the National Transport Authority (NTA) and overseen by the Department of Transport. This version 1.1 replaces the previous version 1.0 published in September 2023.
 
-##### **Copyright**
+##### Copyright
 
 The National Transport Authority invites you to make use of the material in this manual as published, including the images and graphics. All material, unless otherwise acknowledged, is the property of the National Transport Authority, and any re-use should acknowledge the National Transport Authority. The material must not be edited or amended without the permission of the National Transport Authority.
 
@@ -27,8 +27,6 @@ The National Transport Authority invites you to make use of the material in this
 | --- | --- | --- |
 | 1.0 | First publication of Cycle Design Manual replacing previous National Cycle Manual (2011) | September 2023 |
 | 1.1 | Updated publication of the Cycle Design Manual. For list of updates refer to www.nationaltransport.ie/publications/cycle-design-manual | |
-|  |  |  |
-|  |  |  |
 
 | Table of Contents |  | 4.2 Cycle Links | 39 |
 | --- | --- | --- | --- |
@@ -63,7 +61,6 @@ The National Transport Authority invites you to make use of the material in this
 | 4.1.6 Surface Crossfall | 36 | 4.5.1 Introduction | 139 |
 | 4.1.7 Clearances | 36 | 4.5.2 Crossing selection | 140 |
 | 4.1.8 Headroom | 37 | 4.5.3 Uncontrolled crossing | 142 |
-|  |  |  |  |
 
 | 4.5.4 Cycle priority crossing | 142 | 5.4.3 Key Issues to be Considered | 172 |
 | --- | --- | --- | --- |
@@ -126,7 +123,7 @@ This manual provides guidance on the design of both on-road and off-road cycle f
 
 In this regard, designers should refer to the Department of Transport National (Infrastructure) Guidelines and Standards Group circular "NGS Circular 2 of 2022" for a comprehensive list of the approved standards and guidelines for works on public roads in Ireland.
 
-Increasing the number of people cycling as a regular mode of transport remains firmly embedded in national policy including in our National Planning Framework, National Sustainable Mobility Policy and the Climate Action Plan. Providing safe, connected, highquality cycle facilities are key to achieving this aim. In particular, research has shown that safety, including road safety and personal safety, is the single largest barrier discouraging many people from cycling. The guidance in the CDM therefore continues to be guided by the need to deliver safe cycle facilities for people of all ages and abilities.
+Increasing the number of people cycling as a regular mode of transport remains firmly embedded in national policy including in our National Planning Framework, National Sustainable Mobility Policy and the Climate Action Plan. Providing safe, connected, high-quality cycle facilities are key to achieving this aim. In particular, research has shown that safety, including road safety and personal safety, is the single largest barrier discouraging many people from cycling. The guidance in the CDM therefore continues to be guided by the need to deliver safe cycle facilities for people of all ages and abilities.
 
 This guide outlines the context of designing cycle facilities in Ireland and the increased emphasis on segregation of facilities from motor traffic and pedestrians, provides information on what designers need to be aware of in regard to every aspect of cycle infrastructure design and is followed, in the Appendix, by Typical Layouts (TL) for most types of cycling infrastructure.
 
@@ -143,7 +140,7 @@ Designers should also be aware of the requirements to conduct Quality Audits and
 
 #### ¨ **1.1 General**
 
-##### ¨ **1.3 Relationship** **with Other Design** **Standards and** **Guidelines**
+##### ¨ **1.3 Relationship with Other Design Standards and Guidelines**
 
 Typical layout drawings are provided in the appendix to assist designers. The layouts are numbered TL101, TL102 etc. and have been cross referenced and hyperlinked throughout the manual in the relevant sections.
 
@@ -153,7 +150,7 @@ This is the first update to the Cycle Design Manual, which was originally publis
 
 *Pages 7–7*
 
-#### ¨ **1.4 Relaxations** **and Departures**
+#### ¨ **1.4 Relaxations and Departures**
 
 ![](assets/p007-f02.webp)
 
@@ -170,7 +167,7 @@ This is the first update to the Cycle Design Manual, which was originally publis
 
 *Pages 7–9*
 
-#### ¨ **1.5 Updates** **and Revisions**
+#### ¨ **1.5 Updates and Revisions**
 
 ![](assets/p007-f03.webp)
 
@@ -212,7 +209,7 @@ then designers should look to provide the widest facility possible between 1.5 m
 
 Tactile paving shall be provided as part of all Active Travel corridors to facilitate people who are blind or vision impaired. The layout of the tactile paving should be in accordance with the UK Department of Transport Guidance on the Use of Tactile Paving Surfaces unless otherwise stated. Additional guidance on the installation of tactile paving at bus stops is given in section 4.2.12.
 
-The delivery of safe cycling infrastructure to encourage more people to cycle as a regular mode of transport is strongly supported by a number of national policies and plans. Promoters and designers of cycle facilities should be aware of the contents of all relevant documents. The following is a nonexhaustive list of some of the key national policies and plans to be considered.
+The delivery of safe cycling infrastructure to encourage more people to cycle as a regular mode of transport is strongly supported by a number of national policies and plans. Promoters and designers of cycle facilities should be aware of the contents of all relevant documents. The following is a non-exhaustive list of some of the key national policies and plans to be considered.
 
 Where a proposed scheme or part thereof does not meet the requirements of this manual, a departure or derogation from standard should be sought and approved in accordance with the requirements stated in the Department of Transport circular "NGS Circular 2 of 2022" mentioned above, prior to the relevant design element being incorporated into the works.
 
@@ -230,7 +227,7 @@ Main Requirements & Design Principles
 
 ![](assets/p010-f01.webp)
 
-#### ¨ **2.1 Five Main** **Requirements for** **Cycle-friendly** **Infrastructure**
+#### ¨ **2.1 Five Main Requirements for Cycle-friendly Infrastructure**
 
 An appropriate type of facility should be chosen in accordance with Table 2.1. For on-line cycle facilities (i.e. facilities within road boundaries), the type of provision will primarily depend upon vehicular traffic speeds and volumes. On roads and streets with very low traffic speeds and volumes, it will generally be safe to cycle on the carriageway therefore no specific cycle infrastructure may be required, although traffic calming may be necessary to ensure low vehicular speeds. Such streets might include residential or access streets. As traffic speeds and volumes increase, cycle facilities will generally need to be segregated from vehicular traffic to provide safe facilities for all users.
 
@@ -285,7 +282,7 @@ longer but more convenient and easier to use.
 
 Cycle facilities should be designed and maintained so that they are comfortable to use. Anything that causes unnecessary discomfort or delay is likely to reduce the comfortableness and therefore the attractiveness of the facility. There are a number of factors that influence the comfortableness of a facility including:
 
-To make cycling an attractive alternative to driving short distances, cycle routes should be at least as direct – and preferably more direct – than those available for private motor vehicles. Permitting cyclists to make movements prohibited to motor traffic, allowing contraflow cycling on oneway streets, and creating links between cul-de-sacs to enable cyclists to take the shortest route, should be the default approach in traffic management schemes and new road networks. Area-wide schemes and new developments can enable filtered permeability, allowing cyclists and pedestrians to take more direct routes than motorised traffic. See example in Figure 2.4.
+To make cycling an attractive alternative to driving short distances, cycle routes should be at least as direct – and preferably more direct – than those available for private motor vehicles. Permitting cyclists to make movements prohibited to motor traffic, allowing contraflow cycling on one-way streets, and creating links between cul-de-sacs to enable cyclists to take the shortest route, should be the default approach in traffic management schemes and new road networks. Area-wide schemes and new developments can enable filtered permeability, allowing cyclists and pedestrians to take more direct routes than motorised traffic. See example in Figure 2.4.
 
 - **»** Width ensure the width is sufficient for the number and type of users;
 - **»** Gradients ensure gradients are not excessive;
@@ -320,18 +317,18 @@ Cycle infrastructure should help to deliver public spaces that are well designed
 
 ![](assets/p014-f01.webp)
 
-#### ¨ **2.2 Key Design** **Principles**
+#### ¨ **2.2 Key Design Principles**
 
 is rolled out across the country. As many of the new design elements in the manual stem from international best practice, particularly from The Netherlands, Denmark and the UK, designers are also encouraged where possible to gain user experience of such facilities abroad.
 
-- **»** *Cycling requires more physical effort*  *than walking* – particularly on steep gradients and taking off from a stationary position.
-- **»** *Cyclists often have to share the road*  *with motor traffic* – the only way to appreciate what it feels like to cycle on road with motor traffic is to experience it first-hand. It is worth remembering that mixed traffic environments can provide a suitable provision for cycling but only when vehicular traffic speeds and volumes are at an appropriate level (see Table 2.1)
+- **»** *Cycling requires more physical effort than walking* – particularly on steep gradients and taking off from a stationary position.
+- **»** *Cyclists often have to share the road with motor traffic* – the only way to appreciate what it feels like to cycle on road with motor traffic is to experience it first-hand. It is worth remembering that mixed traffic environments can provide a suitable provision for cycling but only when vehicular traffic speeds and volumes are at an appropriate level (see Table 2.1)
 
 The principles below should be adhered to when designing cycle facilities.
 
-##### 1. Safe system approach
+#### 1. Safe system approach
 
-###### 3. Network approach
+#### 3. Network approach
 
 The safe system approach, which is a key component of Ireland's Road Safety Strategy 2021-2030, should be adopted in the design of cycle infrastructure. The Safe System approach recognises that human bodies are fragile and that human error cannot be eliminated. The approach aims to reduce the likelihood of a collision occurring and, if one does occur, to ensure that those involved will not be killed or seriously injured. A key consideration of the safe system approach for cycle infrastructure will be to ensure designs are as forgiving as possible.
 
@@ -339,29 +336,29 @@ Focus on the delivery of coherent and connected cycle networks i.e. a series of 
 
 To have a greater understanding and appreciation of the main needs of cyclists, it is strongly recommended that everyone involved in the promotion and delivery of cycle infrastructure should have recent experience of utility cycling, i.e. cycling for transport purposes, on various types of infrastructure in Ireland. This includes engineers, technicians, planners, senior management in Local Authorities and elected representatives.
 
-##### 4. Segregation
+#### 4. Segregation
 
 Pedestrian and cycle facilities on roads and streets, other than quiet streets (i.e. those with low vehicular speeds and volumes), should be segregated from traffic and from each other. There is a growing body of evidence which shows that the provision of segregated, safe cycle infrastructure is crucial to attract people to switch to cycling as a regular mode of transport.
 
-##### 2. Promoters of cycle facilities should cycle
+#### 2. Promoters of cycle facilities should cycle
 
 Designing cycling infrastructure is quite different to designing infrastructure for motorists or pedestrians. Cyclists have a particular set of requirements as outlined above, which are similar to those for pedestrians in some respects, but differ in a number of key ways:
 
 Designers of cycle facilities should also cycle each route they are designing to experience the cycling environment first-hand and gain an appreciation for how the route fits in to the overall cycle network.
 
-##### 5. Everyday mobility
+#### 5. Everyday mobility
 
 Focus on delivering cycle infrastructure that caters for everyday cycle trips to schools, shops, services etc. as well as commuting trips. Some rural cycle facilities e.g. greenways, may be more focused on recreational cycling, however such facilities
 
 It is also recommended that designers gain first-hand experience of the new types of cycle infrastructure promoted in this manual e.g. protected junctions, as the infrastructure
 
-**»** *Cyclists travel at greater speeds*  *than pedestrians.*
+**»** *Cyclists travel at greater speeds than pedestrians.*
 
 ![Figure 2.6: Person using a mobility scooter on cycle track in the Netherlands.](assets/p015-f01.webp)
 
 can also provide important transport corridors so it is important that this is factored into such scheme designs.
 
-###### 6. Universal Design and Inclusive Mobility
+#### 6. Universal Design and Inclusive Mobility
 
 Cycle facilities should be designed to be useable by people of all ages and abilities using a variety of different types of cycles and wheeling equipment. It is worth noting that there has been a noticeable increase in recent years in the use of non-standard cycle equipment such as cargo bikes, tricycles, electric bicycles etc. and it is anticipated that their popularity will continue to increase as our cycle networks become more developed.
 
@@ -406,7 +403,7 @@ This section provides a high-level overview of various types of cycle links that
 ![](assets/p019-f01.webp)
 ![](assets/p019-f02.webp)
 
-##### **Standard Cycle Track**
+##### Standard Cycle Track
 
 Segregated cycle facilities that are separated from vehicular traffic by a full height kerb. A buffer may be located between the carriageway and cycle track.
 
@@ -417,7 +414,7 @@ Can be either one-way or two-way cycle facilities.
 ![](assets/p019-f03.webp)
 ![](assets/p019-f04.webp)
 
-##### **Stepped Cycle Track**
+##### Stepped Cycle Track
 
 Segregated cycle facilities that are raised by 60-75 mm above the carriageway surface. Generally no buffer between cycle track and carriageway
 
@@ -428,7 +425,7 @@ Only suitable as one-way cycle facilities. Two-way stepped cycle tracks should n
 ![](assets/p020-f01.webp)
 ![](assets/p020-f02.webp)
 
-##### **Protected Cycle Lane**
+##### Protected Cycle Lane
 
 At-grade (carriageway level) cycle facilities that are physically separated from vehicular traffic. Separation is typically achieved via light segregation devices e.g. bollards, planters or modular units, or achieved by locating cycle lanes behind parking bays.
 
@@ -439,7 +436,7 @@ Suitable on urban roads with speed limits up to 50 km/h (depending on traffic vo
 ![](assets/p020-f03.webp)
 ![](assets/p020-f04.webp)
 
-##### **Mandatory Cycle Lane**
+##### Mandatory Cycle Lane
 
 Mandatory Cycle lanes are marked on carriageways by a continuous white line and not physically separated from motor traffic. Motor traffic is legally prohibited from entering mandatory cycle lanes, except for access purposes.
 
@@ -450,7 +447,7 @@ Only suitable as one-way cycle facilities. Also suitable to provide contra-flow 
 ![](assets/p021-f01.webp)
 ![](assets/p021-f02.webp)
 
-##### **Mixed Traffic**
+##### Mixed Traffic
 
 Cyclists share the carriageway with vehicular traffic. Only suitable for roads with low traffic speeds and volumes such as quiet residential or access streets. Traffic management or calming measures are likely required to ensure low traffic speeds and/or volumes.
 
@@ -459,7 +456,7 @@ Cycle streets can be considered on residential access streets where the volume o
 ![](assets/p021-f03.webp)
 ![](assets/p021-f04.webp)
 
-##### **Shared Active Travel Facility** **/ Greenway**
+##### Shared Active Travel Facility / Greenway
 
 Two way cycle route, typically shared with pedestrians, but segregation is also possible. Typically located off-line (away from vehicular carriageway) or sometimes adjacent to a rural roads.
 
@@ -471,13 +468,13 @@ Greenways, particularly those in rural locations, may be primarily intended for 
 
 ![](assets/p022-f01.webp)
 
-#### ¨ **2.5 Choosing** **Appropriate** **Facilities**
+#### ¨ **2.5 Choosing Appropriate Facilities**
 
 - speed and volume conditions are met?
 - **»** Does the presence of kerbside activity such as loading, parking and bus stops increase the risk to cyclists?
 - **»** Are there any other site specific issues that could increase the risk to cyclists and warrant greater protection from motor traffic?
 
-##### **How to use Table 2.1**
+##### How to use Table 2.1
 
 Table 2.1 can be used in two ways as follows:
 
@@ -487,7 +484,7 @@ Table 2.1 shall be used to guide designers in the selection of suitable cycle fa
 
 This manual advocates for cycle facilities that are inclusive and suitable for users of differing ages and abilities therefore the default position should be that facilities that are suitable for most users (green category) should be provided.
 
-*For example, if the existing speed limit*  *is 50 km/h and traffic volumes are >600*  *pcu/peak hour and these are likely to*  *remain the same, a stepped cycle track*  *or a standard cycle track would be*  *considered suitable provision.*
+*For example, if the existing speed limit is 50 km/h and traffic volumes are >600 pcu/peak hour and these are likely to remain the same, a stepped cycle track or a standard cycle track would be considered suitable provision.*
 
 | Provision suitable for most users. |
 | --- |
@@ -499,7 +496,7 @@ ii. Choose the type of cycle facility that is desirable and adapt the vehicular 
 
 The provision of facilities that may not be, or are not, suitable for a range of users, i.e. amber or pink categories, shall be a departure from standard and should only be implemented with the written approval of the relevant approving authority.
 
-*For example, if a mixed traffic street is*  *desirable but current traffic speeds are*  *too high (e.g. 50 km/h) for this to be a*  *suitable provision for most users, for a*  *mixed street to be suitable, the scheme*  *must be designed so that traffic speeds*  *and volumes are reduced to a level that*  *complies with the relevant thresholds in*  *the table.*
+*For example, if a mixed traffic street is desirable but current traffic speeds are too high (e.g. 50 km/h) for this to be a suitable provision for most users, for a mixed street to be suitable, the scheme must be designed so that traffic speeds and volumes are reduced to a level that complies with the relevant thresholds in the table.*
 
 In addition to motor traffic speeds and volumes, designers should also consider the following when selecting the most appropriate type of cycle facility:
 
@@ -510,7 +507,7 @@ The dark grey category is used to indicate where facilities are not suitable bas
 
 **Table 2.1 - Cycle facilities selection guide**
 
-| Speed Limit1 | Two-way traffic flow (peak hour PCUs)2 | Remote Cycleway/ Greenway | Standard cycle track (incl. two-way tracks) | Stepped cycle track | Protected Cycle Lane | Mandatory Cycle Lane | Mixed Traffic |
+| Speed Limit<sup>1</sup> | Two-way traffic flow (peak hour PCUs)<sup>2</sup> | Remote Cycleway/ Greenway | Standard cycle track (incl. two-way tracks) | Stepped cycle track | Protected Cycle Lane | Mandatory Cycle Lane | Mixed Traffic |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20 km/h | < 200 |  |  |  |  |  |  |
 | 200-400 |  |  |  |  |  |  |
@@ -617,7 +614,6 @@ It should be noted that a buffer is always required adjacent to a two-way cycle 
 | Kerbs 61 mm to 150 mm high above the cycling surface | 0.20 |
 | Vertical feature from 151 mm to 600 mm high | 0.25 |
 | Vertical feature above 600 mm high | 0.50 |
-|  |  |
 
 | D. Buffer Width | One-way cycle track | | Two-way cycle track/Shared Active Travel Facility | |
 | --- | --- | --- | --- | --- |
@@ -628,13 +624,13 @@ It should be noted that a buffer is always required adjacent to a two-way cycle 
 | 80 | 2.00[3] | 1.50[3] | 2.00[3] | 1.50[3] |
 | 100 | 3.50[4] | 1.50[4] | 3.50[4] | 1.50[4] |
 
-[1]May not cater for comfortable overtaking or cycling two abreast
+<sup>[1]</sup>May not cater for comfortable overtaking or cycling two abreast
 
-[2]2.50 m may be sufficient in rural locations with low flows of pedestrians and cyclists
+<sup>[2]</sup>2.50 m may be sufficient in rural locations with low flows of pedestrians and cyclists
 
-[3]Including any hard strip
+<sup>[3]</sup>Including any hard strip
 
-[4]Excluding any hard strip/shoulder
+<sup>[4]</sup>Excluding any hard strip/shoulder
 
 ![](assets/p027-f01.webp)
 ![](assets/p027-f02.webp)
@@ -657,7 +653,7 @@ Planning for Cycling
 
 network of routes connecting towns, cities and destinations across Ireland. This network will complement the 22 network plans in CycleConnects and is anticipated that the final plan will be published during 2023 also.
 
-##### 3.1.1 Introduction
+###### 3.1.1 Introduction
 
 ![Figure 3.1: Extract of Draft Laois Cycle Network from CycleConnects.](assets/p028-f02.webp)
 
@@ -669,7 +665,7 @@ A number of Cycle Network Plans have been developed in recent years and more are
 
 In 2022, the NTA published a draft National Cycle Network Plan, CycleConnects: Irelands Cycle Network, comprised of 22 networks for the 22 counties outside of the GDA (see extract in Figure 3.1). These regional networks, which were developed in collaboration with the respective local authorities, are a combination of urban networks for larger towns and interurban routes connecting settlements and key destinations at a county and intercountry level. It is anticipated that the final CycleConnects Network will be published during 2023.
 
-##### 3.1.2 Hierarchy of routes
+###### 3.1.2 Hierarchy of routes
 
 In order to make cycling an attractive and feasible mode of transport for as many people as possible, at a basic level the aim should be to make as many roads, streets and paths as possible suitable for cycling.
 
@@ -677,9 +673,9 @@ However, it is useful for cycle network plans to classify individual cycle route
 
 Separately, Transport Infrastructure Ireland (TII) are currently developing a National Cycle Network to act as the national
 
-###### 2. Network density
+#### 2. Network density
 
-##### 3.1.3 Developing the network
+###### 3.1.3 Developing the network
 
 the network, similar to how our roads are classified. In Ireland the following classifications for cycle routes are typically used:
 
@@ -687,24 +683,24 @@ A cycle network should be sufficiently dense so that all potential origins and d
 
 As mentioned above, a significant number of cycle networks plans have been, or are currently being, developed in Ireland at the time of publication of this manual, including cycle network plans for all towns with a population of 5,000 or more under the NTA's CycleConnects Plan. Once these network plans are completed, it is not envisaged that many other cycle network plans will be required in the short-medium term in Ireland. However, should the need arise to develop a cycle network plan e.g. for a large development scheme, it is recommended that the following approach is taken.
 
-- **»** **Primary routes**: Main cycle arteries connecting main origins and destinations. Typically the highest quality routes that carry the highest volume of cyclists;
-- **»** **Secondary routes**: Cycle links providing connections between primary cycle route and connecting local zones to primary routes;
-- **»** **Feeder routes**: Cycle routes within local zones, and/or connections from zones to the network levels above;
-- **»** **Greenways**: Off-line routes typically through green spaces or adjacent to watercourses. Typically developed for leisure purposes however they can also provide key transport links, particularly in urban areas;
-- **»** **Interurban routes**: Rural routes connecting settlements to each other and to other key destinations such as schools and services; and
-- **»** **Basic network**: All other roads and streets that are suitable for cycling. These are not generally identified on cycle network plans because of the volume of them, however they play a crucial role in enabling local cycling trips and connecting local areas to the cycle network.
+- **» Primary routes**: Main cycle arteries connecting main origins and destinations. Typically the highest quality routes that carry the highest volume of cyclists;
+- **» Secondary routes**: Cycle links providing connections between primary cycle route and connecting local zones to primary routes;
+- **» Feeder routes**: Cycle routes within local zones, and/or connections from zones to the network levels above;
+- **» Greenways**: Off-line routes typically through green spaces or adjacent to watercourses. Typically developed for leisure purposes however they can also provide key transport links, particularly in urban areas;
+- **» Interurban routes**: Rural routes connecting settlements to each other and to other key destinations such as schools and services; and
+- **» Basic network**: All other roads and streets that are suitable for cycling. These are not generally identified on cycle network plans because of the volume of them, however they play a crucial role in enabling local cycling trips and connecting local areas to the cycle network.
 
-###### 3. Determine origins and destinations
+#### 3. Determine origins and destinations
 
 A detailed analysis should be undertaken to identify all the key origins and destinations where people will need to cycle to/from. Key origins and destinations will likely include where people live, work, shop, educational facilities, access healthcare, recreational facilities, public transport hubs and a variety of local/community services. The use of digital mapping systems and tools can assist in this regard. Engagement with local communities and interested stakeholders will also assist in identifying both existing and future origins and destinations.
 
-###### 1. Decide and provide
+#### 1. Decide and provide
 
 Traditionally, transport planning in Ireland, including cycle network planning, was based on analysing historic trends and using those to forecast what is likely to happen in the future – a business as usual or "predict and provide" methodology.
 
 A more recently developed approach sets out an alternative process of deciding, on a policy basis, what the most desirable future might be, and then providing the infrastructure and services to deliver that scenario i.e. "Decide and Provide". It is recommended that this approach should be applied to the development of any future cycle networks.
 
-###### 4. Route selection
+#### 4. Route selection
 
 Once all origins and destinations have been established, key desire lines linking the origins and destinations can be developed. The most optimum routes that best cater for the desire lines must then be identified through a suitable assessment process. These routes should be categorised using the classification
 
@@ -727,9 +723,9 @@ Table 3.1: Typical measures to reduce the volume and speed of motor traffic.
 
 ![](assets/p030-f01.webp)
 
-##### 3.1.4 Low traffic neighbourhoods
+###### 3.1.4 Low traffic neighbourhoods
 
-Low traffic neighbourhoods are areawide schemes which control motor traffic movements and speeds and make travelling through the neighbourhood by sustainable modes safer, more convenient and more direct than car based travel. They generally comprise of groups of residential streets, bordered by distributor roads, where residents can still drive to their house and deliveries can still be made etc. but through traffic ("rat-running") is restricted. Figure 3.2 illustrates a simple low traffic neighbourhood layout.
+Low traffic neighbourhoods are area-wide schemes which control motor traffic movements and speeds and make travelling through the neighbourhood by sustainable modes safer, more convenient and more direct than car based travel. They generally comprise of groups of residential streets, bordered by distributor roads, where residents can still drive to their house and deliveries can still be made etc. but through traffic ("rat-running") is restricted. Figure 3.2 illustrates a simple low traffic neighbourhood layout.
 
 Low traffic neighbourhoods can be an effective way of delivering a dense network of quiet streets in urban areas without the need for protected cycle infrastructure. These quiet streets can provide the basic level of a cycle network referred to above, to enable local cycling trips and provide connections to the surrounding cycle network. They can also form important parts of higher level routes in the cycle network e.g. a secondary route may traverse through a low traffic neighbourhood to provide a connection to cycle tracks on the boundary roads.
 
@@ -747,11 +743,11 @@ By removing through traffic, low traffic neighbourhoods can also provide a numbe
 
 *Pages 31–33*
 
-#### ¨ **3.2 Planning for Cycling in** **Private Developments and Other** **Public Infrastructure Projects**
+#### ¨ **3.2 Planning for Cycling in Private Developments and Other Public Infrastructure Projects**
 
 ![](assets/p031-f01.webp)
 
-##### 3.2.1 Large scale developments
+#### 3.2.1 Large scale developments
 
 Where new large scale developments (residential/commercial/ industrial) are being planned that are not governed by existing cycle network plans, it will be necessary to plan a network of cycle routes that connect all parts of the development to each other and also routes that connect the overall development into existing and planned cycle networks.
 
@@ -774,7 +770,7 @@ If the provision of cycle facilities is not deemed appropriate by the planning a
 
 Many larger developments also provide significant areas of new open space for the benefit of residents. These areas provide opportunities to create new cycling and walking routes between different parts of the development and to the areas beyond the site, unbundling walking and cycling from motor traffic (see example in Figure 3.4). Traffic free routes should be reasonably direct and form a connected part of the overall network, with a cross-section that meets the level of use that is expected. Designers should consider the personal security issues that may be associated with cycle routes away from buildings, and routes should be designed with lighting, surfacing and drainage that ensures they are useable at all times and in all seasons.
 
-##### 3.2.2 Urban regeneration/public realm schemes
+#### 3.2.2 Urban regeneration/public realm schemes
 
 Urban regeneration and public realm schemes are typically located in city/town centre environments with many key destinations therefore appropriate cycle facilities should be provided for within such schemes.
 
@@ -782,7 +778,7 @@ It is recognised that in town centre environments in particular there are likely
 
 ![Figure 3.4: Cruagh Greenway, Stepaside, Dublin delivered as part of a large residential development.](assets/p032-f01.webp)
 
-##### 3.2.3 New/improved capital transport projects
+#### 3.2.3 New/improved capital transport projects
 
 The provision of active travel facilities including cycle facilities should be considered for all new/improved capital transport projects e.g. road and public transport projects.
 
@@ -848,7 +844,7 @@ Table 4.1: Recommended Design Speeds.
 
 *Pages 34–35*
 
-##### 4.1.2.2 Stopping Sight Distance
+#### 4.1.2.2 Stopping Sight Distance
 
 #### 4.1.2.1 Dynamic Sight Distance
 
@@ -889,7 +885,7 @@ Ensuring adequate visibility splays where cycle facilities intersect with roads 
 
 Subsequently, appropriate visibility also has to be provided where the second facility is encountered. This is illustrated in Figure 4.4. This situation may arise on entry to shared use waiting areas and at continuous cycle tracks and footways.Where a cycle facility intersects with another cycle facility that has priority, the recommended 'X' distances are those stated in Table 4.4 and the desirable 'Y' distances are shown in Table 4.6.
 
-##### 4.1.3.1 Visibility requirements at crossings
+#### 4.1.3.1 Visibility requirements at crossings
 
 Where a cycle facility intersects a road at an uncontrolled or controlled crossing, the recommended X distances are given in Table 4.4. The visibility should be measured from an eye height range of 0.8 m to 2.2 m from this setback 'X' distance.
 
@@ -1080,8 +1076,8 @@ and exiting junctions.
 
 Links are the physical cycling infrastructure that join origins to destinations. They can take a variety of forms depending on the road conditions. They fall into two broad categories:
 
-- **»** **Segregated cycle facilities** cycling on dedicated facilities that are separated from the general traffic by a physical barrier or located away from the road corridor. Options include Cycle Tracks, Protected Cycle Lanes, Greenways and Shared Active Travel Facilities.
-- **»** **Integrated cycle facilities** cycling with the general traffic, with or without delineated lanes. Options include Cycle Lanes and cycling in mixed traffic.
+- **» Segregated cycle facilities** cycling on dedicated facilities that are separated from the general traffic by a physical barrier or located away from the road corridor. Options include Cycle Tracks, Protected Cycle Lanes, Greenways and Shared Active Travel Facilities.
+- **» Integrated cycle facilities** cycling with the general traffic, with or without delineated lanes. Options include Cycle Lanes and cycling in mixed traffic.
 
 As well as separation from motor traffic, the space for cycling along links should be separate from pedestrian space, where possible, (such as the cycle track layout shown in Figure 4.6). Designers need to consider how to define the space for each mode and how to manage conflict where pedestrians need to cross or where there is kerbside activity.
 
@@ -1108,15 +1104,15 @@ The segregation can be continuous or intermittent (light segregation), with vary
 Links on residential streets with low traffic
 
 - should be legible to all road users. Access and egress arrangements, crossing locations, user priority, and interfaces/thresholds should be clearly identified and self-evident;
-- **»** **Pedestrian interactions**  interactions between pedestrians and cyclists should be minimised with each having their own space, to the greatest extent practicable, ideally separated by a change in level. Designers should examine pedestrian desire lines and behaviours and, where segregation is provided between the cycle lane/track and the traffic lanes, incorporate appropriately located gaps in the segregation and accessible crossings into the design. Designers should consider increasing legibility by having a strong colour contrast at interfaces/thresholds;
-- **»** **Two-way cycling**  facilities for twoway cycling should be protected with a verge, raised kerb or other suitable vertical elements. Two-way cycle facilities are likely to place cyclists adjacent to oncoming traffic lanes and therefore a physical buffer is required. Stepped Cycle Tracks (i.e. segregation with low-height 60 mm kerbs) are not suitable for two-way cycling;
-- **»** **Cycling surface** all new segregated cycle facilities should have a red coloured surface. Where an alternative colour is proposed, a departure should be sought in accordance with the requirements
+- **» Pedestrian interactions**  interactions between pedestrians and cyclists should be minimised with each having their own space, to the greatest extent practicable, ideally separated by a change in level. Designers should examine pedestrian desire lines and behaviours and, where segregation is provided between the cycle lane/track and the traffic lanes, incorporate appropriately located gaps in the segregation and accessible crossings into the design. Designers should consider increasing legibility by having a strong colour contrast at interfaces/thresholds;
+- **» Two-way cycling**  facilities for two-way cycling should be protected with a verge, raised kerb or other suitable vertical elements. Two-way cycle facilities are likely to place cyclists adjacent to oncoming traffic lanes and therefore a physical buffer is required. Stepped Cycle Tracks (i.e. segregation with low-height 60 mm kerbs) are not suitable for two-way cycling;
+- **» Cycling surface** all new segregated cycle facilities should have a red coloured surface. Where an alternative colour is proposed, a departure should be sought in accordance with the requirements
 
 - stated in the Department of Transport circular "NGS Circular 2 of 2022" (See Section 1.3 regarding relaxations and departues). In the case of retrofit schemes, the existing surface should be milled down and inlayed with a new red asphalt surface course;
-- **»** **Drainage** The drainage of a cycle facility must aim to remove surface water quickly and efficiently to avoid ponding. The cycle track should have a sufficient crossfall to allow for adequate drainage;
-- **»** **Parking and loading** where there is a risk of persistent loading or parking on the cycle facility, the use of full-height kerb upstands or bollards should be considered. Where carriageway space is available, parking protected cycle facilities could be used;
-- **»** **Visual impact** appropriate materials should be chosen to fit in with the aesthetics of the surrounding streetscape; and
-- **»** **Maintenance** the width of the cycle facility and the type of segregation used will impact on the maintenance operations. Usually access to the road edge/kerb will be required for road sweeping, gully cleaning, lighting repairs, etc. The need for ongoing maintenance can be minimised at design stage by careful consideration of the type of segregation, materials and drainage.
+- **» Drainage** The drainage of a cycle facility must aim to remove surface water quickly and efficiently to avoid ponding. The cycle track should have a sufficient crossfall to allow for adequate drainage;
+- **» Parking and loading** where there is a risk of persistent loading or parking on the cycle facility, the use of full-height kerb upstands or bollards should be considered. Where carriageway space is available, parking protected cycle facilities could be used;
+- **» Visual impact** appropriate materials should be chosen to fit in with the aesthetics of the surrounding streetscape; and
+- **» Maintenance** the width of the cycle facility and the type of segregation used will impact on the maintenance operations. Usually access to the road edge/kerb will be required for road sweeping, gully cleaning, lighting repairs, etc. The need for ongoing maintenance can be minimised at design stage by careful consideration of the type of segregation, materials and drainage.
 
 on the material and the horizontal (buffer width) and vertical separation.
 
@@ -1126,10 +1122,10 @@ This section provides guidance on the key design considerations for the differen
 
 The following should be considered when designing segregated cycle facilities:
 
-- **»** **Type of segregation**  the design of the segregation between the cycle track/lane and the vehicular traffic lane influences the level of comfort experienced by cyclists. For example, a kerbed buffer with infill paving or landscaping provides higher levels of comfort than bollards;
-- **»** **Widths**  the width requirements for segregated cycle facilities are covered in Section 2.6. On retrofit schemes, where practicable, the space required for the cycle facility should generally be reallocated from the carriageway and not taken from the footpath;
-- **»** **Movement and place**  the context of the road should inform the design of the appropriate type of cycle facility and type of segregation to be used (see DMURS, Section 3.2);
-- **»** **Legibility** segregated cycle facilities
+- **» Type of segregation**  the design of the segregation between the cycle track/lane and the vehicular traffic lane influences the level of comfort experienced by cyclists. For example, a kerbed buffer with infill paving or landscaping provides higher levels of comfort than bollards;
+- **» Widths**  the width requirements for segregated cycle facilities are covered in Section 2.6. On retrofit schemes, where practicable, the space required for the cycle facility should generally be reallocated from the carriageway and not taken from the footpath;
+- **» Movement and place**  the context of the road should inform the design of the appropriate type of cycle facility and type of segregation to be used (see DMURS, Section 3.2);
+- **» Legibility** segregated cycle facilities
 
 may be appropriate include:
 
@@ -1250,9 +1246,9 @@ They can be an effective option for retrofit schemes to provide protection to un
 
 At side roads it is important to have tight corner radii and to allow a gap for access in the segregation opposite the side road.
 
-##### 4.2.5.2 Continuous Separator Kerbs
+#### 4.2.5.2 Continuous Separator Kerbs
 
-##### 4.2.5.1 Design Features and Considerations
+#### 4.2.5.1 Design Features and Considerations
 
 A continuous separator kerb typically comprises an extruded, or cast in-situ, concrete kerb raised above carriageway, such as the example shown in Figure 4.16. level. Ideally the separator kerb width should be 250 mm or wider but may be reduced in width on physically constrained routes. A wider kerb is more visible to cyclists and pedestrians. It can also be used as a refuge by pedestrians crossing the road (who tend to step up, onto, and over the kerb). Wider separation can be achieved using precast kerbs infilled with concrete, paving setts, or planting.
 
@@ -1272,7 +1268,7 @@ The provision of gaps in the segregation should be designed to optimise protecti
 
 The existing road drainage can be utilised by providing gaps in the separator kerb to allow surface water to flow from the carriageway.
 
-##### 4.2.5.3 Modular Islands and Separators
+#### 4.2.5.3 Modular Islands and Separators
 
 Modular separators comprise a single-piece unit of concrete, reconstituted stone, or rubber material. They are suitable for rapid deployment or interim schemes. This option has great flexibility in terms of design layout and can easily be modified during, or after, construction.
 
@@ -1298,7 +1294,7 @@ Similar to permanent separator kerbs, modular units may not be suitable for rout
 
 As with any vertical element used to segregate cyclists, the height of the bollard will impact on the effective width of the cycle facility. Where bollards are above 600 mm high it is desirable to provide an additional outside clearance of 500 mm (refer to the Width Calculator in Section 2.6).
 
-##### 4.2.5.4 Discrete Vertical Elements
+#### 4.2.5.4 Discrete Vertical Elements
 
 Vertical elements such as flexible bollards (as shown in Figure 4.18) and delineators provide intermittent (light) segregation from traffic. They can be a quick and cost-effective means of providing a protected cycle lane; however, they do have ongoing costs resulting from the need to frequently replace damaged bollards.
 
@@ -1328,7 +1324,7 @@ A buffer (0.75 m recommended width) should be provided between the cycle lane an
 
 Planters are typically raised above the carriageway on feet to allow for drainage; however, additional breaks can be provided at intervals to suit the drainage requirements of the road and allow access for maintenance.
 
-##### 4.2.5.6 Parking Protected Cycle Lanes
+#### 4.2.5.6 Parking Protected Cycle Lanes
 
 Parking bays should be sufficiently wide to reduce encroachment of vehicles into the buffer zone.
 
@@ -1354,10 +1350,10 @@ Table 4.13: Opportunities and challenges of two-way cycle tracks
 
 #### 4.2.6.1 Design Considerations
 
-- **»** Require less overall width than oneway tracks;
+- **»** Require less overall width than one-way tracks;
 - **»** Allows more flexible use of space where cycle flows are tidal;
 - **»** Can provide a higher level of service when provided on the side of the road with significantly less kerbside activity and/or junctions; and
-- **»** Where width allows, providing twoway track on both sides of a busy road can reduce the need for people to cross.
+- **»** Where width allows, providing two-way track on both sides of a busy road can reduce the need for people to cross.
 
 - **»** Transitions between the cycle track and the carriageway are more difficult for cyclists travelling against the flow of traffic;
 - **»** The interface between the cycle track and major junctions along the route can be more complex, typically resulting in more delay for all users;
@@ -1369,10 +1365,10 @@ Two-way cycle tracks (as shown in Figure 4.22) can be well suited to inter-urban
 
 Situations where two-way tracks may be more appropriate than one-way cycle tracks in urban areas include:
 
-- **»** **Constrained routes** two-way cycle tracks require less overall width than one-way tracks. For example, a 2.0 m wide one-way cycle track will be needed on both sides of the road to enable safe overtaking and side-by-side cycling but a 3.0 m wide two-way track can cater for a significant flow of cycle traffic with space for faster cyclists to overtake slower cyclists;
-- **»** **Routes with tidal flows** where cycle flows are tidal (with significantly larger flows in one direction during the peak periods), two-way tracks can represent a more flexible use of space than one-way tracks as cyclists can move out into the 'opposing lane' within the cycle track to overtake. Two-way cycle tracks also allow for side-by-side cycling when flows in the opposite direction are low;
-- **»** **Routes with kerbside activity predominately on only one side** – two-way tracks can be useful when there are greater levels of kerbside activity and side roads on one side than the other (such as promenades and riversides). The two-way cycle track can be located on the side with less activity and conflict; and
-- **»** **Alongside busy roads** providing two-way cycle tracks on both sides of busy roads with destinations on both sides has the advantage that it reduces the need for people to cross the road.
+- **» Constrained routes** two-way cycle tracks require less overall width than one-way tracks. For example, a 2.0 m wide one-way cycle track will be needed on both sides of the road to enable safe overtaking and side-by-side cycling but a 3.0 m wide two-way track can cater for a significant flow of cycle traffic with space for faster cyclists to overtake slower cyclists;
+- **» Routes with tidal flows** where cycle flows are tidal (with significantly larger flows in one direction during the peak periods), two-way tracks can represent a more flexible use of space than one-way tracks as cyclists can move out into the 'opposing lane' within the cycle track to overtake. Two-way cycle tracks also allow for side-by-side cycling when flows in the opposite direction are low;
+- **» Routes with kerbside activity predominately on only one side** – two-way tracks can be useful when there are greater levels of kerbside activity and side roads on one side than the other (such as promenades and riversides). The two-way cycle track can be located on the side with less activity and conflict; and
+- **» Alongside busy roads** providing two-way cycle tracks on both sides of busy roads with destinations on both sides has the advantage that it reduces the need for people to cross the road.
 
 ![Figure 4.22: Two-way cycle track, Wilton Terrace, Dublin.](assets/p055-f01.webp)
 
@@ -1407,7 +1403,7 @@ Designers should also refer to TII Publication DN-GEO-03047 Rural Cycleway Desig
 
 Greenways and Shared Active Travel Facilities offer the greatest protection for cyclists and pedestrians from motor traffic as they are typically mostly offline, away from road corridors. Facilities along waterways, shorelines and disused railway lines, and paths through parks and other public open spaces can provide important links for everyday trips away from motorised traffic. These facilities may be shared between pedestrians and cyclists or have separate space for each mode.
 
-The surface should be sealed, and machine laid to offer the same quality and comfort as other urban cycle routes. Lighting will help users to access the route at all times of day throughout the year. Frequent access points connecting to adjacent roads can help improve connectivity and feelings of safety to ensure motor trafficfree routes provide a high level of service for utility cycling. Routes that provide direct connections between journey attractors with good connectivity to other parts of the network will achieve high usage.
+The surface should be sealed, and machine laid to offer the same quality and comfort as other urban cycle routes. Lighting will help users to access the route at all times of day throughout the year. Frequent access points connecting to adjacent roads can help improve connectivity and feelings of safety to ensure motor traffic-free routes provide a high level of service for utility cycling. Routes that provide direct connections between journey attractors with good connectivity to other parts of the network will achieve high usage.
 
 The key design considerations for these facilities include:
 
@@ -1419,7 +1415,7 @@ The key design considerations for these facilities include:
 - **»** Reduce the need to slow down/stop; and
 - **»** Design with maintenance in mind.
 
-##### 4.2.7.1 Segregation
+#### 4.2.7.1 Segregation
 
 Shared-use facilities (see Figure 4.25) are often suitable where:
 
@@ -1444,7 +1440,7 @@ Table 4.14: Pedestrian Densities (Source: TII PE-PMG-02045).
 
 ![Figure 4.26: Baldoyle Greenway, Dublin.](assets/p059-f02.webp)
 
-##### 4.2.7.2 Width
+#### 4.2.7.2 Width
 
 The width of shared greenways and active travel facilities should be determined using the width calculator in Table 2.2. For shared facilities in busy urban locations, designers should aim to achieve at least desirable minimum values. In more rural locations, absolute minimum values may be appropriate.
 
@@ -1452,7 +1448,7 @@ Where the walking and cycling surfaces are segregated, the footway width should 
 
 ![Figure 4.28 Signage on the used to remind users to keep left to minimise conflict, Cork to Passage West Greenway.](assets/p060-f01.webp)
 
-##### 4.2.7.3 Speed Control Measures
+#### 4.2.7.3 Speed Control Measures
 
 Speed control measures can be uncomfortable and difficult to navigate for disabled cyclists and people using non-standard cycles. They should only be proposed where excessive speeds have been shown to be an issue, where gradients or bends prevent minimum stopping sight distances being provided or where there is the potential for conflict such as junctions where these issues cannot be addressed in another way.
 
@@ -1462,7 +1458,7 @@ Deliberately restricting space, introducing staggered barriers or blind bends to
 
 Signage reminding users to keep left and pass on the right can also help minimise conflict (see Figure 4.28)
 
-##### 4.2.7.4 Access Controls
+#### 4.2.7.4 Access Controls
 
 Access controls to shared active travel facilities and Greenways should only be provided where necessary to prevent inappropriate vehicular access. Where they are required, the controls should be suitable to achieve consistent universal access to all such active travel facilities.
 
@@ -1513,11 +1509,11 @@ However, shared facilities in urban areas may be acceptable in the following sit
 
 Designers should be realistic about cyclists wanting to make adequate progress and shared facilities should ideally provide enough space for cyclists to overtake groups of pedestrians and slower cyclists.
 
-- **»** **Traffic Conditions** cyclists are not physically protected, so it is important that traffic speed and volume is appropriate for all potential cyclists to use the carriageway. Designers should refer to Section 2.5 to determine the suitability of cycle lanes on a particular link;
-- **»** **Turning movements** the design of cycle lanes needs to consider the turning movements of both cyclists and other traffic;
-- **»** **Kerbside activity** cycle lanes may conflict with other kerbside activities such as parking, loading, taxi ranks and bus stops. Careful attention to this design issue is required particularly on busy retail streets and around school entrances;
-- **»** **Hours of operation** cycle lanes should operate 24 hours a day so that the facility is available to cyclists at all times during peak traffic periods, cyclists can use cycle lanes to filter past queuing traffic (see Figure 4.33); and
-- **»** **Lane width** the carriageway needs to be sufficiently wide to accommodate the cycle lane/s and vehicle running lane/s. The recommended width of 2.0 m allows space for overtaking within the lane. The minimum width of 1.5 m enables the use of the facility by larger cycles and trailers. Widths below 1.5 m are therefore not inclusive and can encourage 'close-passing' of cyclists by motorists, who tend to drive close to the lane edge marking.
+- **» Traffic Conditions** cyclists are not physically protected, so it is important that traffic speed and volume is appropriate for all potential cyclists to use the carriageway. Designers should refer to Section 2.5 to determine the suitability of cycle lanes on a particular link;
+- **» Turning movements** the design of cycle lanes needs to consider the turning movements of both cyclists and other traffic;
+- **» Kerbside activity** cycle lanes may conflict with other kerbside activities such as parking, loading, taxi ranks and bus stops. Careful attention to this design issue is required particularly on busy retail streets and around school entrances;
+- **» Hours of operation** cycle lanes should operate 24 hours a day so that the facility is available to cyclists at all times during peak traffic periods, cyclists can use cycle lanes to filter past queuing traffic (see Figure 4.33); and
+- **» Lane width** the carriageway needs to be sufficiently wide to accommodate the cycle lane/s and vehicle running lane/s. The recommended width of 2.0 m allows space for overtaking within the lane. The minimum width of 1.5 m enables the use of the facility by larger cycles and trailers. Widths below 1.5 m are therefore not inclusive and can encourage 'close-passing' of cyclists by motorists, who tend to drive close to the lane edge marking.
 
 ### Cycle Lanes
 
@@ -1548,7 +1544,7 @@ Traffic management or calming techniques may be used to reduce traffic speed and
 
 "Defensive riding" in the primary position can be safe, but children and more risk-averse, less experienced people are likely to feel vulnerable in the primary position and some drivers can react aggressively if they misinterpret the actions of the cyclist. Mixed traffic streets should therefore aim to offer conditions where most people would feel confident and comfortable enough to use the primary position when necessary.
 
-##### 4.2.9.1 Cycling Positions
+#### 4.2.9.1 Cycling Positions
 
 #### 4.2.9.2 Reducing the Speed of Motor Traffic
 
@@ -1561,7 +1557,7 @@ Designers need to be aware of these riding positions and design on-carriageway c
 - **»** Primary position Cyclists will move into a primary position (i.e. "take the lane") on narrow roads, at pinch points such as pedestrian refuges, and when passing side roads on their left. The intention of this position is to make overtaking drivers aware that they will either need to move out of the traffic lane to overtake or wait until there is space to overtake safely; and
 - **»** Secondary position In the secondary position, cyclists are between 0.5 m-1.0 m from the kerb, a position that ensures they are far enough out to be able to avoid drains or debris but can also move in either direction to avoid surface hazards.
 
-###### **»** **Lower speed limits**
+##### » Lower speed limits
 
 Reducing the actual speed of traffic to 30 km/h or less can provide benefits in terms of safety, comfort and attractiveness, and reduce the difference in travel time between driving and cycling. This is
 
@@ -1571,7 +1567,7 @@ not just a matter of applying lower speed limits. When considering how to effect
 
 All Local Authorities are required to use and adhere to The Guidelines for Setting and Managing Speed Limits in Ireland (Department of Transport) when setting Speed Limits in their Administrative areas.
 
-###### **»** **Carriageway widths**
+##### » Carriageway widths
 
 Narrow carriageways are one of the most effective design measures that calm traffic. Reallocation of carriageway space can be used to reduce carriageway and traffic lane widths, helping to reduce traffic speeds and freeing up additional space for cycle tracks and/ or widened footpaths. Designers should minimise the width of the carriageway.
 
@@ -1579,29 +1575,29 @@ Cycle bypasses may be provided alongside horizontal measures such as chicanes or
 
 Arterial and link streets should have traffic lane widths in the range of 2.75 m to 3.5, with preferred values of 3.0 m and 3.25 m. The standard carriageway width on local streets should be between 5.0 m and 5.5 m. (Refer to DMURS Section 4.4.1)
 
-###### **»** **Horizontal deflections**
+##### » Horizontal deflections
 
 Kerb build outs, parking bays and bus stops can be used to create chicanes and deflections in straight sections of carriageway to help reduce speed (see Figure 4.34). They should have a tapered approach to reduce the risk of cyclists moving suddenly into the path of following vehicles. Build outs can also create space for cycle parking, street trees and rain gardens that can increase the sense of place and help lower vehicle speeds.
 
 ![Figure 4.35: Cycle Bypass at road narrowing, Kilmacud, Dublin.](assets/p068-f01.webp)
 
-##### **»** **Side road entrances**
+##### » Side road entrances
 
 Tight kerb radii and entry treatments such as raised tables and continuous footpaths across the mouth of the side road will help reduce turning vehicle speeds, making it safer for cyclists passing through the junction and pedestrians crossing the side road and should be the default on cycle routes. Further details on recommended layouts at priority junctions are given in Section 4.3.
 
-##### **»** **Surface treatments**
+##### » Surface treatments
 
 Textured surfaces such as block paving can be used on low traffic streets to provide a visual and audible reminder that the section of carriageway is a low-speed environment. They need to be laid and maintained to a high standard to ensure they are comfortable for all users. In heritage areas, stone setts have a similar effect but can be more uneven and uncomfortable for cycling on.
 
 An alternative approach is to use distinctive coloured surfacing (for example, red coloured asphalt) to convey to drivers that they are entering a street environment in which cyclists have priority.
 
-##### **»** **Vertical deflections**
+##### » Vertical deflections
 
 On asphalt carriageways, applying a median strip with contrasting colour and/or texture that is flush with the carriageway can provide cost-effective visual narrowing of the carriageway and still allow for larger vehicles to overrun if required.
 
 Raised tables and platforms may be used to reduce traffic speeds, slow turning vehicles at junctions and enable pedestrians to cross at carriageway level. Raised tables are recommended at zebra crossings, and on minor side roads and property accesses in conjunction with a continuous footpath.
 
-##### **»** **Centre line removal**
+##### » Centre line removal
 
 Where speed ramps are required, a sinusoidal shaped ramp should be used. These are more comfortable for cyclists to ride over due to the smooth transition profile on both sides of the hump. Speed cushions should be avoided because the cyclist may not be able to choose their preferred riding position in the carriageway.
 
@@ -1613,7 +1609,7 @@ This arrangement is only suitable on residential streets or local roads with low
 
 #### 4.2.9.3 Reducing the Volume of Motor Traffic
 
-Reducing motor traffic volumes enable cycling in mixed traffic streets can be achieved through a range of measures involving areawide treatments across a neighbourhood, village or town centre. Motor traffic is directed onto main roads, reducing traffic volumes (and often speeds) on local and residential streets. It also gives an advantage to cycling and walking over driving through the creation of short connections only available to cyclists and pedestrians.
+Reducing motor traffic volumes enable cycling in mixed traffic streets can be achieved through a range of measures involving area-wide treatments across a neighbourhood, village or town centre. Motor traffic is directed onto main roads, reducing traffic volumes (and often speeds) on local and residential streets. It also gives an advantage to cycling and walking over driving through the creation of short connections only available to cyclists and pedestrians.
 
 Traffic management measures that can reduce traffic volumes include:
 
@@ -1624,9 +1620,9 @@ Traffic management measures that can reduce traffic volumes include:
 - **•** Parking controls; and
 - **•** Car-free streets (pedestrianised areas).
 
-##### **»** **Bus gates**
+##### » Bus gates
 
-##### **»** **Modal filters**
+##### » Modal filters
 
 Where traffic volumes are an issue on bus routes, bus gates can be used to prevent access by general traffic (see Figure 4.37). Bus gates can improve the reliability and journey times of bus services by exclusion of other vehicles which also improves conditions for cycling. If bus traffic signals are used, they must also be able to detect cyclists, or a cycle bypass should be provided.
 
@@ -1636,17 +1632,17 @@ Bollards and planters can be used to quickly and cost effectively introduce poin
 
 for cycling (including cycle parking) and other sustainable transport modes. Parking control can also be used to support workplace travel plans or to protect residential areas from excessive traffic by removing long-stay commuter parking.
 
-##### **»** **Traffic-free streets (pedestrianised areas)**
+##### » Traffic-free streets (pedestrianised areas)
 
 Streets and places where motor vehicles are excluded for some or all of the time, often referred to as 'pedestrianised' streets, can create high quality environments for pedestrians and cyclists (see Figure 4.38). The main purpose of traffic-free streets is to provide an environment where pedestrians can move around freely without fear and intimidation from motor vehicles. Pedestrian Zones are indicated by appropriate traffic signs.
 
 Traffic-free streets are often important destinations for access to shops and services by cyclists, and for through cycle traffic so it is important that cyclists are exempted from the restrictions unless there is good evidence that this would cause significant safety problems. Pedestrian and cyclist flows, street widths, the availability and safety of alternative cycle routes and the demand for cycling through the area should be considered when deciding whether including cyclists in the restrictions is justified.
 
-##### **»** **Turning bans and one-way streets**
+##### » Turning bans and one-way streets
 
 There should be a presumption to exempt cyclists from any restrictions including turning bans and one-way restrictions unless there are overriding safety reasons for not doing so. Permitting contraflow cycling in one-way streets and using point closures to remove motor vehicle through traffic from certain streets will generally provide a more direct route for cyclists and should always be considered. On quiet, low speed streets, contraflow cycling without a dedicated cycle lane has been found to be successful even on narrow streets with on-street parking.
 
-##### **»** **Parking controls**
+##### » Parking controls
 
 Controlling car parking through charges, limiting capacity and/or duration of stay can be an important element in reducing private car traffic in town centres and other urban areas to free up space
 
@@ -1655,7 +1651,7 @@ Controlling car parking through charges, limiting capacity and/or duration of st
 
 Cycle streets are access-only streets for motor vehicles which also serve as a primary route within the cycle network. A cycle street should have a two-way traffic flow of less than 400 pcus in the peak hour and, ideally, volumes of cycling should exceed motor traffic levels, to provide cyclists with a level of comfort comparable to that provided by a traffic-free route.
 
-##### 4.2.9.4 Shared Streets and Cycle Streets
+#### 4.2.9.4 Shared Streets and Cycle Streets
 
 Shared streets are suitable in low traffic single lane environments where cyclists take precedence over vehicular traffic. The key feature from a cycling perspective is that cyclists "take the lane" in line with vehicles.
 
@@ -1669,7 +1665,7 @@ provided within bus lanes where the overall width available is 4.5 m or more. Bu
 
 ![Figure 4.41: Shared bus lane, Merrion Road, Dublin.](assets/p072-f02.webp)
 
-##### 4.2.9.5 Shared Bus Lanes
+#### 4.2.9.5 Shared Bus Lanes
 
 Cyclists are usually permitted to use with-flow and contraflow bus lanes. Whilst not specifically a cycle facility, bus lanes can offer some degree of protection for cyclists as they significantly reduce the amount of interaction with motor traffic. However, not all users will feel comfortable sharing space with bus traffic. Bus lanes also allow taxis to use them, which can significantly increase traffic flows, increasing the risk of conflict.
 
@@ -1677,7 +1673,7 @@ Where cyclists are sharing bus lanes with buses, the lane should, preferably, be
 
 ![Figure 4.42: Cyclist sharing carriageway with tram, Nassau Street, Dublin.](assets/p073-f01.webp)
 
-##### 4.2.9.6 On-street Tramways (Shared Running)
+#### 4.2.9.6 On-street Tramways (Shared Running)
 
 Where tram routes have on-street sections, cyclists often have to cross the tram lines or share the carriageway with trams and general traffic (see Figure 4.42).
 
@@ -1709,7 +1705,7 @@ Contraflow cycle facilities should be legible to all road users. There may be co
 
 One-way streets can present a significant barrier to cyclists by reducing permeability and making journeys longer. Cyclists may risk cycling against oncoming traffic or use footpaths to avoid detouring around a one-way street. Therefore, one-way streets can encourage risky behaviour, negatively impact the quality of service, and may discourage cycling.
 
-The introduction of contraflow cycle facilities within an urban oneway system can significantly improve the directness of a route and make the journey safer and more attractive for cyclists. Contraflow cycling can create a dense network by ensuring as many streets are usable for two-way cycling as possible.
+The introduction of contraflow cycle facilities within an urban one-way system can significantly improve the directness of a route and make the journey safer and more attractive for cyclists. Contraflow cycling can create a dense network by ensuring as many streets are usable for two-way cycling as possible.
 
 ![Figure 4.44: Contraflow protected cycle lane using bolt-down rubber kerbs and flexible bollards, Blackrock, Dublin.](assets/p075-f01.webp)
 
@@ -1727,9 +1723,9 @@ Table 4.15: Appropriate contraflow cycling facilities.
 
 The key issues to be considered when designing Contraflow Cycle Tracks include:
 
-##### 4.2.10.1 Contraflow Cycle Tracks (TL108)
+#### 4.2.10.1 Contraflow Cycle Tracks (TL108)
 
-Fully kerbed contraflow (or two-way) cycle tracks offer cyclists a high level of comfort and protection from oncoming traffic on oneway streets. The design of the physical protection should be based on the intended traffic conditions. Similar segregation options to those provided for Standard Cycle Tracks and Protected Cycle Lanes can be used. An example layout is shown in Figure 4.45.
+Fully kerbed contraflow (or two-way) cycle tracks offer cyclists a high level of comfort and protection from oncoming traffic on one-way streets. The design of the physical protection should be based on the intended traffic conditions. Similar segregation options to those provided for Standard Cycle Tracks and Protected Cycle Lanes can be used. An example layout is shown in Figure 4.45.
 
 - **»** The facility should be legible to all road users. The contraflow arrangements should be clearly identified and self-evident. Consideration should be given to the entry and exit treatments at the start and end of the contraflow cycle facility;
 - **»** At side roads and accesses, the contraflow cycle track should have priority over traffic turning in and out. The design of the facility across a side road junction should include warning signs and road markings to increase driver awareness of cyclists travelling in a contraflow direction;
@@ -1740,7 +1736,7 @@ Fully kerbed contraflow (or two-way) cycle tracks offer cyclists a high level of
 
 The type of segregation used needs to take account of pedestrian crossing demands. Appropriately located gaps in the segregation and accessible crossings should be incorporated into the design. Where low-height segregation is used, designers should consider increasing legibility by having a strong colour contrast at interfaces between the carriageway, segregation, and footpath.
 
-##### 4.2.10.2 Contraflow Cycle Lanes (TL109)
+#### 4.2.10.2 Contraflow Cycle Lanes (TL109)
 
 #### 4.2.10.3 Contraflow Cycling on Shared Streets (TL110)
 
@@ -1773,7 +1769,7 @@ Where traffic conditions allow, the gate can be provided by light segregation, s
 
 ![Figure 4.48: Contraflow entry treatment on a shared street, Leinster Street North, Dublin.](assets/p078-f02.webp)
 
-##### 4.2.10.4 Contraflow Entry and Exit Treatments
+#### 4.2.10.4 Contraflow Entry and Exit Treatments
 
 A traffic island, refuge or other kerbed feature should be used at the start and end of the contraflow cycle facility to provide an entry/ exit cycle gate. The cycle gate assists drivers and cyclists to observe the rules of the road (i.e. cyclists keep to the left and oncoming traffic passes to their right) and gives protection to cyclists against encroachment by turning vehicles. Cycle gates should always be
 
@@ -1781,7 +1777,7 @@ Where a contraflow cycle facility enters a signal-controlled junction, cyclists 
 
 ![Figure 4.49 Contraflow exit treatment at signal-controlled junction, Bull Alley Street, Dublin.](assets/p079-f01.webp)
 
-##### 4.2.10.5 Contraflow Bus Lanes
+#### 4.2.10.5 Contraflow Bus Lanes
 
 Shared bus and cycle lanes can be used in the contraflow direction. The desirable width is 4.5 m wide or greater to allow buses to comfortably overtake cyclists. A cycle lane may be marked within this space.
 
@@ -1835,16 +1831,16 @@ On narrow streets where a cycle track behind a standard loading bay cannot be ac
 
 The buffer between the parking bay and cycle track should be made wide enough to facilitate comfortable movement for wheelchair users to travel along the buffer to a suitable crossing location to access the footpath. Localised narrowing of the cycle track/lane may be required to provide a widened buffer (see Figure 4.52). Dropped kerbs should be provided at crossing locations to allow access to the footpath. If a raised buffer is used, the cycle facility should be raised
 
-**»** **Loading Island (**TL112**)** – A loading island may be considered in urban centres where daytime deliveries are required but space is restricted. The island allows delivery vehicles to park off the carriageway and allows cyclist to retain the right of way. The
+**» Loading Island (**TL112**)** – A loading island may be considered in urban centres where daytime deliveries are required but space is restricted. The island allows delivery vehicles to park off the carriageway and allows cyclist to retain the right of way. The
 
 loading bays hours of operation should be off-peak to avoid conflict with cyclists during the busiest traffic periods.
 
 #### 4.2.11.4 Cycle Lanes on the Traffic Side of Parking
 
-- **»** **Partial Loading Island (**TL112**)** In some circumstances, where a full-width loading island cannot be accommodated and traffic volumes are low, a reduced-width partial loading island may be considered. It requires delivery vehicles to park partially on the carriageway. The loading bay should be clearly marked to allow drivers to correctly position the vehicle. The cycle track should be raised to the same level as the footpath and the partial loading island to allow cyclists to get around parked delivery vehicles that may encroach onto the cycle track. The cycle track, footpath and loading island should have strong colour contrast and use different materials to minimise conflict between the different users of the space. The kerb between the partial loading island and the carriageway should have a splayed profile to facilitate rolling of hand trucks onto the footpath.
-- **»** **On-Road Loading Bay (**TL113**)**  The loading bay must be clearly marked on the carriageway adjacent to the cycle track. Good intervisibility between cyclists and people undertaking loading activity is required. Dropped or splayed kerbs should be provided on both sides of the cycle track to facilitate rolling of hand trucks onto the footpath and to allow potential evasion routes for cyclists. Stepped cycle tracks are more suitable for on road loading bays due to the lower level difference between the carriageway and track compared to standard cycle tracks. Motor traffic must pass the loading vehicle in the opposing traffic lane; therefore, this layout is suitable only on streets with low speeds and traffic volumes.
+- **» Partial Loading Island (**TL112**)** In some circumstances, where a full-width loading island cannot be accommodated and traffic volumes are low, a reduced-width partial loading island may be considered. It requires delivery vehicles to park partially on the carriageway. The loading bay should be clearly marked to allow drivers to correctly position the vehicle. The cycle track should be raised to the same level as the footpath and the partial loading island to allow cyclists to get around parked delivery vehicles that may encroach onto the cycle track. The cycle track, footpath and loading island should have strong colour contrast and use different materials to minimise conflict between the different users of the space. The kerb between the partial loading island and the carriageway should have a splayed profile to facilitate rolling of hand trucks onto the footpath.
+- **» On-Road Loading Bay (**TL113**)**  The loading bay must be clearly marked on the carriageway adjacent to the cycle track. Good intervisibility between cyclists and people undertaking loading activity is required. Dropped or splayed kerbs should be provided on both sides of the cycle track to facilitate rolling of hand trucks onto the footpath and to allow potential evasion routes for cyclists. Stepped cycle tracks are more suitable for on road loading bays due to the lower level difference between the carriageway and track compared to standard cycle tracks. Motor traffic must pass the loading vehicle in the opposing traffic lane; therefore, this layout is suitable only on streets with low speeds and traffic volumes.
 
-**In exceptional circumstances, a cycle lane may be**  **positioned on the traffic side of parking bays however in**  **such circumstances, a departure from standards should be**  **sought and approved prior to implementation.**
+**In exceptional circumstances, a cycle lane may be positioned on the traffic side of parking bays however in such circumstances, a departure from standards should be sought and approved prior to implementation.**
 
 Situations where this layout may be preferable include where the parking bays have numerous buildouts making construction of a parking protected facility impractical or too costly; where electric car charging points are located; or if there are particular requirements for disabled persons parking.
 
@@ -1862,7 +1858,7 @@ Graphic from page 83
 
 A significant amount of road space is required to accommodate all of these elements, therefore the space requirements need to be carefully considered when providing, or retrofitting, bus stops on cycle routes.
 
-##### 4.2.12.1 Introduction
+#### 4.2.12.1 Introduction
 
 Bus stops adjacent to cycle facilities can present a challenging environment for many users. For users of the cycle facility, there is a considerable safety risk if buses need to cross their path to access the bus stop. For bus passengers, if they need to cross a cycle facility to access the bus stop, this introduces additional complexity and interaction with users of the cycle facility, which can present challenges for some bus users, particularly persons with disabilities.
 
@@ -1874,7 +1870,7 @@ At a scheme specific level, options might include consideration of using a two-w
 
 An integrated design for all users is required which should address safety, comfort, directness, and avoid unnecessary delays. Some of the key components of high-quality bus stop infrastructure includes:
 
-##### *4.2.12.2 Key Design Considerations*
+#### *4.2.12.2 Key Design Considerations*
 
 - **»** Having an island that is sufficiently wide enough and fully accessible for all bus passengers;
 - **»** Having a bus shelter or seating for waiting passengers;
@@ -1902,14 +1898,14 @@ Table 4.16: Options to consider achieving a minimum 2 metre wide island
 - **»** frequency of buses servicing the stop, and
 - **»** site specific spatial constraints.
 
-**The preferred solution is to provide an island of a minimum width**  **of 3 m wherever possible**, with a shelter located on the island. Where a 3 m wide island cannot be achieved, a reduced-width island of between 2 m and 3 m wide may be considered however every effort should be made to provide the widest island possible in such circumstances. Note, at bus stops where provision for high-floor coaches to pick up wheelchair passengers is required, 3.4m wide landing pads are necessary. Designers should consult with the NTA for further details as required.
+**The preferred solution is to provide an island of a minimum width of 3 m wherever possible**, with a shelter located on the island. Where a 3 m wide island cannot be achieved, a reduced-width island of between 2 m and 3 m wide may be considered however every effort should be made to provide the widest island possible in such circumstances. Note, at bus stops where provision for high-floor coaches to pick up wheelchair passengers is required, 3.4m wide landing pads are necessary. Designers should consult with the NTA for further details as required.
 
 If all options have been explored and it is not considered possible to provide a 2 m minimum island at any given bus stop, there will be two main options for designers to consider.
 
-Irish Standard Recommendation CEN/TR 17621:2021 – Accessibility and usability of the built environment - Technical performance criteria and specifications, which sets out the technical specifications to meet Irish Standard IS EN 17210 Accessibility and usability of the built environment – Functional requirements, recommends that a minimum unobstructed boarding area of 2.0 m x 2.0 m is provided at bus stops. Therefore, the **recommended minimum width for an**  **island is 2.0 m**.
+Irish Standard Recommendation CEN/TR 17621:2021 – Accessibility and usability of the built environment - Technical performance criteria and specifications, which sets out the technical specifications to meet Irish Standard IS EN 17210 Accessibility and usability of the built environment – Functional requirements, recommends that a minimum unobstructed boarding area of 2.0 m x 2.0 m is provided at bus stops. Therefore, the **recommended minimum width for an island is 2.0 m**.
 
 - **»** One option would be to provide an in-line bus stop (TL204) where the bus stop is located on the footway, and the cycle track is discontinued through the bus stop area. However, as the layout mixes cyclists and buses, it should only be considered at at quieter bus stops, for example if there are no more than 4 buses in the peak hour servicing the stop.
-- **»** The other option would be to provide a Shared Bus Stop Landing Zone (TL202A/B) with a buffer area between the cycle track and carriageway. **However, as a 2 m minimum island won't be**  **provided, a departure from standards will be required for the**
+- **»** The other option would be to provide a Shared Bus Stop Landing Zone (TL202A/B) with a buffer area between the cycle track and carriageway. **However, as a 2 m minimum island won't be provided, a departure from standards will be required for the**
 
 When retrofitting island bus stops on existing roads and street, space can often be constrained and achieving even a minimum 2 m wide island may appear challenging. However, designers must strive to achieve a 2 m minimum island wherever possible and should
 
@@ -1928,7 +1924,7 @@ Table 4.18: Recommended minimum footway widths at bus stops
 | Frequent two-way pedestrian traffic | 2.0 m | 1.5 m\* |
 | In-frequent two-way pedestrian traffic | 1.8 m | 1.5 m\* |
 
-\* The use of 1.5 m footways should be agreed by the relevant Approving Authority. Where sections of 1.5 m footways are used they should be clear of all obstructions such as poles, bins, lighting columns, utility cabinets etc. so that a clear unobstructed width of 1.5 m is provided.
+<sup>\* </sup>The use of 1.5 m footways should be agreed by the relevant Approving Authority. Where sections of 1.5 m footways are used they should be clear of all obstructions such as poles, bins, lighting columns, utility cabinets etc. so that a clear unobstructed width of 1.5 m is provided.
 
 A clear zone for passengers boarding and alighting should be provided at all bus stops and this zone must be kept clear of all obstructions e.g. bins, seating, landscaping, poles, lighting columns and overground utility infrastructure. The size of the clear zone will depend on whether the buses serving the stop have one or two doors. The recommended dimensions for clear zones are shown in Table 4.17.
 
@@ -1967,7 +1963,7 @@ Table 4.19: Recommended and absolute minimum cycle track widths at island bus st
 | One-way cycle track | 1.5 m | 1.3 m |
 | Two-way cycle track | 2.5 m | 2.0 m |
 
-#### *4.2.12.2.5 Shelters and Seating*
+##### *4.2.12.2.5 Shelters and Seating*
 
 Shelters can offer superior comfort and protection for bus passengers from adverse weather conditions, so it is preferable to provide shelters at island bus stops wherever feasible. Ideally, the shelter would be located on the island, and the island would be 3 metres wide minimum, with the boarding point located in front of the shelter. However, it may be possible to provide shelters on reduced-width islands of 2.5 m or narrower, but in such case the shelter should be positioned downstream of the boarding point so as not to impede the required unobstructed boarding area. Where shelters cannot be accommodated on an island, consideration should be given to providing a shelter on the adjacent footway, if there is sufficient space available. Where shelters are not being provided, seating should be provided as a minimum, either on the island or footway as appropriate, depending on space constraints.
 
@@ -1979,9 +1975,9 @@ Where shelters or seating are provided on the adjacent footway, designers should
 
 The design and installation of shelters and seating should comply with the requirements of Irish Standard Recommendation S.R. CEN/
 
-**2**https://www.gov.uk/government/publications/inclusive-mobility-using-tactile-paving-surfaces
+**<sup>2</sup>**https://www.gov.uk/government/publications/inclusive-mobility-using-tactile-paving-surfaces
 
-**3**https://www.nationaltransport.ie/publications/nta-off-road-urban-cycleways/
+**<sup>3</sup>**https://www.nationaltransport.ie/publications/nta-off-road-urban-cycleways/
 
 - **»** Horizontal deflection on the approach to the crossing and/or alternative speed control measures such as rumble strips or ramps (Max. gradient 1:12 or 8%).
 - **»** Narrowing the cycle track through the bus stop area (refer to Section 4.2.12.2.4)
@@ -2030,7 +2026,7 @@ The guidance path surface can be made of any material suitable for and with slip
 
 The guidance path should be 800mm wide where laid perpendicular to the direction of travel on footways and island bus stops, and 400mm wide where laid parallel to the direction of travel on island bus stops. See typical layouts drawings in the Appendix for further details.
 
-###### **CORE FEATURES** **OPTIONAL FEATURES**
+###### CORE FEATURES OPTIONAL FEATURES
 
 - Height differential between footpath and cycle track
 - Cycle track surfaced red
@@ -2057,11 +2053,11 @@ Figure 4.53: Common features for island bus stops. (refer to the **Typical Layou
 
 The recommended tactile paving to be used at bus stops adjacent to cycle facilities is as follows:
 
-**»** **Guidance Path Tactile** – Guidance Path Surface, in accordance with the UK Guidance on the Use of Tactile Paving Surfaces, should be used to guide vision impaired people from the footway to the cycle track crossing, where present, and to the boarding
+**» Guidance Path Tactile** – Guidance Path Surface, in accordance with the UK Guidance on the Use of Tactile Paving Surfaces, should be used to guide vision impaired people from the footway to the cycle track crossing, where present, and to the boarding
 
-**»** **Boarding point tactile** – it is recommended that Platform edge (off street) warning surface, as per UK Guidance on the Use of Tactile Paving Surfaces, should be used to define designated boarding points at bus stops. The tactile profile consists of offset rows of flat-topped domes 5mm (±0.5mm) high, spaced 66.5mm apart from the centre of one dome to the centre of the next, as shown in Figure 4.55 below.
+**» Boarding point tactile** – it is recommended that Platform edge (off street) warning surface, as per UK Guidance on the Use of Tactile Paving Surfaces, should be used to define designated boarding points at bus stops. The tactile profile consists of offset rows of flat-topped domes 5mm (±0.5mm) high, spaced 66.5mm apart from the centre of one dome to the centre of the next, as shown in Figure 4.55 below.
 
-**»** **Pedestrian crossing tactile** – Red blister surface tactile paving, in accordance with the UK Guidance on the Use of Tactile Paving Surfaces, should be used at zebra crossings to island bus stops. The profile of the blister surface comprises rows of flat-topped 'blisters', 5mm (±0.5mm) high, 25mm wide and spaced 66.8mm apart, arranged in straight lines, as shown in Figure 4.56 below.
+**» Pedestrian crossing tactile** – Red blister surface tactile paving, in accordance with the UK Guidance on the Use of Tactile Paving Surfaces, should be used at zebra crossings to island bus stops. The profile of the blister surface comprises rows of flat-topped 'blisters', 5mm (±0.5mm) high, 25mm wide and spaced 66.8mm apart, arranged in straight lines, as shown in Figure 4.56 below.
 
 The tactile should be red in colour and is typically available in 400mm x 400mm concrete units but is also available in larger slabs and smaller block paviours.
 
@@ -2078,7 +2074,7 @@ Figure 4.55: Profile and plan of the boarding point tactile
 
 ![Figure 4.57: Island Bus Stop, Limerick (Note: Example is for illustrative purposes only and may not contain all recommended design features. Refer to the typical layout drawing in the appendix for full details)](assets/p091-f01.webp)
 
-##### 4.2.12.3 Bus stops adjacent to cycle facilities
+#### 4.2.12.3 Bus stops adjacent to cycle facilities
 
 The recommended layouts for bus stops adjacent to cycle facilities are listed below and discussed in the following sections. Typical layout drawings for each are included in the appendix. Note, some arrangements have more than one typical layout drawing to cater for both one and two-way cycle facilities.
 
@@ -2091,11 +2087,11 @@ The recommended layouts for bus stops adjacent to cycle facilities are listed be
 
 ##### *4.2.12.3.1 Island Bus Stop (*TL201A*,* TL201B*)*
 
-##### *4.2.12.3.2 Shared Bus Stop Landing Zone* *(*TL202A*,* TL202B*)*
+##### *4.2.12.3.2 Shared Bus Stop Landing Zone (*TL202A*,* TL202B*)*
 
 At an Island Bus Stop, the cycle track is taken around the rear of the stop adjacent to the footpath, thus creating an island platform for passengers to wait, board and alight from buses (see Figure 4.57). The island should be 3 metres wide minimum and a shelter should be provided on the island, with the boarding point located in front of the shelter. The bus stop sign/flag will typically be located on the shelter therefore a bus stop pole wont generally be required.
 
-**Note: An approved departure from standards from the**  **relevant authority is required for the use of this layout.**
+**Note: An approved departure from standards from the relevant authority is required for the use of this layout.**
 
 Where space constraints do not allow for the provision of an island bus stop, or a reduced-width island bus stop (see section 4.2.12.3.5), a shared bus stop landing zone may be considered (see Figure 4.58) however a departure from standards is required for its use. Designers should refer to the guidance in section 4.2.12.2 above on island width and explore all possible options to provide a 2 metre minimum wide island before considering a shared bus stop landing zone.
 
@@ -2111,7 +2107,7 @@ The typical layout of an island bus stop including the core and optional feature
 
 deflect cycle track users away from the bus door area. The width of the landing zone should be maximised, with the aim of achieving as close to 2 metres as possible.
 
-##### *4.2.12.3.3 Island Bus Stop with Bus Layby* *(*TL203A*,* TL203B*)*
+##### *4.2.12.3.3 Island Bus Stop with Bus Layby (*TL203A*,* TL203B*)*
 
 This layout is very similar to a traditional island bus stop layout however it is combined with a bus layby in this instance. Bus laybys should generally only be used in urban locations where there is a specific need for buses to dwell for longer periods for example where coaches regularly stop to pick up large volumes of passengers or passengers with luggage etc. or at busier interchange points with other bus services or transport modes.
 
@@ -2149,7 +2145,7 @@ Figure 4.60 shows an example of a reduced-width island bus stop.
 
 ![Figure 4.60: Example of a reduced-width island bus stop (Note: Example is for illustrative purposes only and may not contain all recommended design features. Refer to the typical layout drawing in the appendix for full details)](assets/p093-f02.webp)
 
-#### *4.2.12.3.5 Reduced-width Island Bus Stop* *(*TL205A*,* TL205B*)*
+##### *4.2.12.3.5 Reduced-width Island Bus Stop (*TL205A*,* TL205B*)*
 
 Where the provision of a 3m wide island is not feasible, designers may consider implementing a reduced-width island bus stop. This layout is similar in many respects to a traditional island bus stop however there are some key differences as follows:
 
@@ -2158,7 +2154,7 @@ Where the provision of a 3m wide island is not feasible, designers may consider 
 
 Where implemented, it would be preferable to switch the alignment of the footway and cycle track at a junction and continue this arrangement until at least the next junction on the route, where they may revert back to a more conventional layout, as illustrated in Figure 4.61 above.
 
-#### *4.2.12.3.6 Combined Footway/Island Bus Stop* *(*TL206*)*
+##### *4.2.12.3.6 Combined Footway/Island Bus Stop (*TL206*)*
 
 In a combined footway/island bus stop layout, the positions of the cycle track and footway are reversed. The footway is located adjacent to the carriageway, while the cycle track runs behind it. The footway effectively doubles as an elongated island bus stop and passengers access the bus stop directly from the footway. See Figure 4.61 below.
 
@@ -2194,13 +2190,13 @@ Table 4.20: Summary of Bus Stops adjacent to cycle facilities
 | Reduced-width Island Bus Stop (TL205A/B) | ≥ 2 < 3 m | 1.5 – 2.0 m | 1.5 m | 2.0 m | 5.0 – 6.0 m | 5.5 – 6.5 m |
 | Combined Footway/Island Bus Stop (TL206) | 3 m | N/A | 2.0 m | 3.0 m | 5.0 m | 6.0 m |
 
-**1.** Footway width should be based on pedestrian activity levels, see Table 4.18. Minimum widths may need to be increased in areas of higher pedestrian activity.
+**<sup>1.</sup>** Footway width should be based on pedestrian activity levels, see Table 4.18. Minimum widths may need to be increased in areas of higher pedestrian activity.
 
-**2.** The use of 1.5 m footways through the bus stop area may be considered where there is infrequent two-way pedestrian traffic however their use should be approved by the relevant Approving Authority and where used they should be clear of all obstructions such as poles, bins, lighting columns, utility cabinets etc. so that a clear unobstructed width of 1.5 m is provided.
+**<sup>2.</sup>** The use of 1.5 m footways through the bus stop area may be considered where there is infrequent two-way pedestrian traffic however their use should be approved by the relevant Approving Authority and where used they should be clear of all obstructions such as poles, bins, lighting columns, utility cabinets etc. so that a clear unobstructed width of 1.5 m is provided.
 
-##### *4.2.12.4 Bus stops adjacent to shared-use paths*
+#### *4.2.12.4 Bus stops adjacent to shared-use paths*
 
-#### *4.2.12.4.1 Width of shared-use paths through the* *bus stop zone*
+##### *4.2.12.4.1 Width of shared-use paths through the bus stop zone*
 
 The layouts in this section are intended for use where bus stops are located adjacent to shared-use paths only e.g. greenways. It is not intended that these layouts will be used where walking and cycling facilities are segregated on the approach to a bus stop. The use of any of these layouts in such scenarios would require an approved departure from standards.
 
@@ -2214,11 +2210,11 @@ The principles for bus stops adjacent to shared-use paths are broadly similar to
 
 If it is necessary to reduce the width of a shared path through the bus stop zone, the use of keep left/right flexible bollards should be considered at the start of the tapers to safely deflect the path users.
 
-Designers should also refer to the guidance on the design of shareduse facilities in general in Section 4.2.7.5.
+Designers should also refer to the guidance on the design of shared-use facilities in general in Section 4.2.7.5.
 
-#### *4.2.12.4.2 Common features for bus stops* *adjacent to shared-use paths*
+##### *4.2.12.4.2 Common features for bus stops adjacent to shared-use paths*
 
-#### *4.2.12.4.3 Island Bus Stop adjacent to Shared Path* *(*TL207*)*
+##### *4.2.12.4.3 Island Bus Stop adjacent to Shared Path (*TL207*)*
 
 This is the preferred solution for bus stops adjacent to shared paths. In this layout, a dedicated island is provided so there is no interaction between bus passengers and users of the shared path whilst boarding or alighting from buses (see Figure 4.63). The island should be a minimum of 3 metres wide with a shelter provided on the island, and the boarding point located in front of the shelter.
 
@@ -2235,15 +2231,15 @@ The typical layouts for bus stops adjacent to shared paths are detailed below an
 
 ![Figure 4.64: Example of Shared Bus Stop Landing Zone adjacent to a shared path, Dublin (Note: Example is for illustrative purposes only and may not contain all recommended design features. Refer to the typical layout drawing in the appendix for full details)](assets/p098-f01.webp)
 
-#### *4.2.12.4.4 Reduced-width Island Bus Stop* *adjacent to Shared Path (*TL208*)*
+##### *4.2.12.4.4 Reduced-width Island Bus Stop adjacent to Shared Path (*TL208*)*
 
 Where space for a 3 metre wide island is not feasible, or considered justified, designers may consider implementing a reduced-width island layout with an island width of between 2-3 metres. The minimum island width should be 2 m however designers should seek to provide the widest island possible rather than defaulting to 2 m.
 
 A shelter on the island may or may not be possible depending on the island width. The minimum island width to accommodate a shelter will depend on the type of shelter and its dimensions, and clearance requirements etc. however the minimum width is likely to be approximately 2.5 m. If a shelter is provided, it must be located on the downstream side of the boarding point so that it does not obstruct the 2 m x 2 m boarding area.
 
-#### *4.2.12.4.5 Shared Bus Stop Landing Zone* *adjacent to Shared Path (*TL209*)*
+##### *4.2.12.4.5 Shared Bus Stop Landing Zone adjacent to Shared Path (*TL209*)*
 
-**Note: An approved departure from standards from the**  **relevant authority is required for the use of this layout.**
+**Note: An approved departure from standards from the relevant authority is required for the use of this layout.**
 
 Where there is insufficient space to provide an island bus stop of 2 metres minimum, a shared bus stop landing zone arrangement with a buffer may be considered adjacent to a shared path (see Figure 4.64) however a departure from standards should be approved for its use.
 
@@ -2287,7 +2283,7 @@ Where the cycle facility is being shifted to the right, a physical barrier such 
 ![Figure 4.67: Transition from carriageway to cycle track.](assets/p101-f01.webp)
 ![Figure 4.66: Shuttle transition to mixed traffic street.](assets/p101-f02.webp)
 
-##### 4.2.13.2 Carriageway to cycle track transitions
+#### 4.2.13.2 Carriageway to cycle track transitions
 
 Transitions from a carriageway to a cycle track usually present fewer safety problems for cyclists but need to be designed to avoid the need for any sharp turns, steep ramps or kerb upstands. This may be achieved with a kerb build out that is preceded by a section of mandatory cycle lane or taper markings. The build-out may need a bollard to ensure that it is visible to road users (see Figure 4.67).
 
@@ -2302,7 +2298,7 @@ There are various situations where separate cycle tracks and footpaths merge int
 
 If the transition introduces cyclists into a shared (pedestrian-priority) facility, it is important that the correct tactile paving type (ladder and tramline, as shown in Figure 4.69) and layout is used so that visually impaired people are aware that they are sharing the space with cyclists, and that this is also clear to the cyclist. Refer to Guidance on the Use of Tactile Paving Surfaces.
 
-##### 4.2.14.1 Uncontrolled Pedestrian Crossings
+#### 4.2.14.1 Uncontrolled Pedestrian Crossings
 
 ### Pedestrian Crossings of Cycle Tracks
 
@@ -2376,7 +2372,7 @@ Where cycle tracks cross the mouth of side roads at priority junctions, there ar
 
 *Pages 106–114*
 
-#### **Safety**
+#### Safety
 
 The recommended layouts are divided into three categories based on the crossing set back distance from the main road as shown in Table 4.22:
 
@@ -2387,7 +2383,7 @@ Table 4.22: Types of crossing set backs.
 | Crossing Type | Description |
 | --- | --- |
 | Full Set Back (TL401) | Crossing is set back 5 meters from the road edge |
-| Partial Set Back (TL402) | Crossing is set back 1-5 meters from the road edge | |
+| Partial Set Back (TL402) | Crossing is set back 1-5 meters from the road edge |
 | No Set Back (TL403 and TL405) | Crossing is located within 1 m of the road edge |
 
 - **»** the potential for conflict is minimised, and
@@ -2395,7 +2391,7 @@ Table 4.22: Types of crossing set backs.
 
 Importantly, junction layouts should also feel safe to use for cyclists of all ages and abilities. If junctions are not perceived to be safe, this will likely be a barrier to new and less confident cyclists. Minimising the exposure to vehicular traffic will be a key aspect in this regard.
 
-#### **Directness**
+#### Directness
 
 Figures 4.73 to 4.75 illustrate the different types of crossing set back.
 
@@ -2588,11 +2584,11 @@ Graphic from page 117
 
 ![](assets/p118-f01.webp)
 
-#### ¨ **4.4 Signal-controlled** **Junctions**
+#### ¨ **4.4 Signal-controlled Junctions**
 
 circumstances. Also in certain circumstances, different approaches may need to be considered for different arms of a junction e.g. providing protected facilities on the main road but a lesser provision on the side road with low traffic volumes and no dedicated cycle facilities. Designers should be guided by the main requirements below when tailoring junction layout.
 
-##### **Directness**
+##### Directness
 
 Minimising delay is also an important aspect to ensure cycle routes through junctions are as direct as possible. Measures that can help reduce diversion and delay to cycle traffic should be integrated into the design where appropriate, such as:
 
@@ -2613,11 +2609,11 @@ Signal-controlled junctions can be used to control traffic flows between interse
 
 Signal-controlled junction design is a complex task, often influenced by many site specific factors particularly in a retrofit scenario e.g. existing geometry and land constraints.
 
-#### **Safety**
+#### Safety
 
 Junctions represent a particular risk for cyclists as almost half of serious collisions involving cyclists occur at junctions. Designers should adopt a safe system approach so that the potential for conflict is minimised and that if collisions do occur, that outcomes are as benign as possible. Key aspects in this regard will include:
 
-#### **Coherence**
+#### Coherence
 
 Cycle facilities on the approaches to and through signal controlled junctions should be continuous, legible and easy to understand. Coloured surfacing and road markings as recommended in this manual should be used to assist cycle traffic to navigate through junctions.
 
@@ -2632,7 +2628,7 @@ Where a number of signal controlled junctions are present on a cycle route, simi
 
 The full junction arrangements presented in the manual should typically be achievable in new 'greenfield' developments however in retrofit situations, designers will typically need to tailor the junction layouts appropriately to cater for site specific
 
-#### **Comfort**
+#### Comfort
 
 Cycle facilities through junctions should be comfortable to use. They should
 
@@ -2656,29 +2652,29 @@ To date a small number of protected junction layouts have been implemented in Ir
 
 Table 4.24: Key features of protected junctions.
 
-###### Orbital Cycle Track
+##### Orbital Cycle Track
 
 ![](assets/p120-f02.webp)
 
 An orbital cycle track around the junction provides a dedicated space for cyclists, segregated from both pedestrians and motor traffic. The orbital track is typically level with the adjoining carriageway so if the cycle track is raised on the approach road it will be ramped down to carriageway level in advance of the junction.
 
-###### Protected Corner Islands
+##### Protected Corner Islands
 
 ![](assets/p120-f03.webp)
 
 Raised islands, typically elliptical in shape, located at junction corners that provide cyclists protection from turning vehicles and a safe space whilst waiting to cross. The islands also help to control motor vehicle turning speeds.
 
-###### Set Back Crossings
+##### Set Back Crossings
 
 ![](assets/p120-f04.webp)
 
 The crossing is set back from the edge of the main road. This can improve visibility between straight-ahead cyclists and turning motorists at the conflict point, helping to reduce blind spots. Set back crossings can also help create stacking space for cyclists waiting to cross the junction.
 
-**In order to provide junction layouts that can safely cater**  **for all cycle movements and are suitable for use by cyclists**  **of all ages and abilities, protected junction layouts are the**  **preferred arrangements for signal-controlled junctions on**  **cycle routes.**
+**In order to provide junction layouts that can safely cater for all cycle movements and are suitable for use by cyclists of all ages and abilities, protected junction layouts are the preferred arrangements for signal-controlled junctions on cycle routes.**
 
-###### Parallel Crossings
+##### Parallel Crossings
 
-##### 4.4.3.2 Key features of protected junctions
+#### 4.4.3.2 Key features of protected junctions
 
 ![](assets/p120-f05.webp)
 
@@ -2686,7 +2682,7 @@ Cyclists and pedestrians cross the junction in their own dedicated space, avoidi
 
 There are a number of variations of protected junction layouts presented in this manual to suit different circumstances and conditions. These are described in the following sections with typical layouts presented in the Appendix. However, there are a number of key features applicable to all the protected junction layouts as detailed in Table 4.24 below.
 
-##### 4.4.3.3 Protected Junction (TL501A, TL501B)
+#### 4.4.3.3 Protected Junction (TL501A, TL501B)
 
 Both pedestrians and cyclists then cross the junction under signal control, either in separate stages or in one combined 'wrap around' stage, depending on the volume of turning traffic (refer to section 4.4.4 for guidance on signal staging).
 
@@ -2762,7 +2758,7 @@ In terms of signal staging, generally the layout should enable pedestrians and c
 
 This layout can provide an optimum solution at signalised T-Junctions for all road users by reducing delays, maintaining full segregation between all modes and minimising the potential for serious conflict between motorists and pedestrians and cyclists. However a potential disadvantage is that it can require more space to implement compared to other signal controlled T-Junction layouts owing primarily to the use of pedestrian landing areas. In constrained locations, designers could consider the alternative pedestrian crossing solution discussed in section 4.4.2.2. Refer to Typical Layout TL504B also.
 
-##### 4.4.3.6 Protected T-Junction (TL504A, TL504B)
+#### 4.4.3.6 Protected T-Junction (TL504A, TL504B)
 
 Where two roads with cycle tracks intersect at a signal controlled T-junction, the preferred arrangement is for a protected signal controlled T-Junction, as illustrated in Figure 4.96, to be implemented. This layout contains the same features and uses the same principles as the protected junction, with zebra crossings of the cycle track layout in section 4.4.2.2, e.g. mini zebra crossings of the cycle track and landing areas for pedestrians, only in this instance applied to a three arm T-Junction Layout.
 
@@ -2780,7 +2776,7 @@ with a dedicated cycle only phase, which can be demand dependent called by autom
 
 *Pages 127–133*
 
-##### 4.4.4.1 General
+#### 4.4.4.1 General
 
 Whilst a protected junction should be the preferred solution for signal-controlled junctions in most circumstances, it is acknowledged that a protected junction layout may not be implementable or necessary in all locations. In such circumstances the options presented in the following sections may be considered.
 
@@ -2797,9 +2793,9 @@ It should be noted however that some of the options may be perceived as less att
 - **»** as part of interim/temporary schemes; and
 - **»** where new junction layouts are being implemented in exceptionally constrained environments.
 
-**If any layouts in this section are being proposed for use in**  **circumstances outside of the above two scenarios, e.g. new**  **developments or locations that are not heavily constrained,**  **a departure from standards should be sought and approved**  **prior to implementation.**
+**If any layouts in this section are being proposed for use in circumstances outside of the above two scenarios, e.g. new developments or locations that are not heavily constrained, a departure from standards should be sought and approved prior to implementation.**
 
-##### 4.4.4.2 Dedicated cycle phase
+#### 4.4.4.2 Dedicated cycle phase
 
 Separate cycle phases can be used to provide protection for cyclists through a signal controlled junction where a full protected layout is not being implemented. In this arrangement, cyclists are provided
 
@@ -2825,7 +2821,7 @@ only be used in exceptionally constrained environments or as part of an interim 
 
 Shared use crossings should be a minimum of 4.0 m wide to provide adequate width for both pedestrians and cyclists. Where toucan crossings are included within signal-controlled junctions, it is recommended that they are configured using the conventional crossing method with three-aspect signals (RPC 004 and RTS 007).
 
-##### 4.4.4.4 Two-stage right-turns (TL507)
+#### 4.4.4.4 Two-stage right-turns (TL507)
 
 A two-stage right turn layout, see Figure 4.101, can be used to facilitate right-turning cyclists at signalised junctions where a protected layout is not being implemented. The layout incorporates a marked waiting area for right-turning cyclists on the side road which is located between the pedestrian crossing and the main road alignment. The pedestrian crossing may need to be set back slightly to accommodate the waiting area. The vehicular stop line is also set back to improve visibility of waiting cyclists and to allow cyclists to advance ahead of motorists.
 
@@ -2842,7 +2838,7 @@ Where an early start is being provided for cyclists, a secondary cycle signal ma
 ![Figure 4.102: Example of waiting area for cyclists in a two-stage right-turn layout in Amsterdam.](assets/p130-f01.webp)
 ![Figure 4.103: Typical layout of Advanced Stop Lines.](assets/p130-f02.webp)
 
-##### 4.4.4.5 Advanced Stop Lines (ASLs) (TL508)
+#### 4.4.4.5 Advanced Stop Lines (ASLs) (TL508)
 
 Advanced stop lines (ASLs) can be used at signal-controlled junctions to provide a reservoir for cyclists to wait ahead of motor traffic when stopped at a red light. See typical layout in Figure 4.103. ASLs are primarily intended to allow cyclists to commence their
 
@@ -2852,7 +2848,7 @@ Where streaming lanes currently exist, interim measures may be considered to imp
 
 An alternative option could be to remove the streaming lane and rearrange the lanes markings so that all cyclists are brought up to the junction on the inside of the traffic lanes. To provide an appropriate provision for right-turning cyclists, a two-stage right-turn layout or a separate cycle phase could be implemented.
 
-**In line with the principles of this manual to provide safe,**  **high-quality cycle facilities for people of all ages and**  **abilities, new ASLs should therefore only be considered in**  **exceptional circumstances and only on junction approaches**  **where the traffic conditions are suitable for a mixed cycling**  **environment as per the criteria specified in Table 2.1. They**  **should also only be provided on single lane approaches.**  **ASLs over multi-lane approaches are not recommended.**
+**In line with the principles of this manual to provide safe, high-quality cycle facilities for people of all ages and abilities, new ASLs should therefore only be considered in exceptional circumstances and only on junction approaches where the traffic conditions are suitable for a mixed cycling environment as per the criteria specified in Table 2.1. They should also only be provided on single lane approaches. ASLs over multi-lane approaches are not recommended.**
 
 ![Figure 4.104: Flexible bollards installed as an interim measure at a streaming lane on Newtownpark Avenue, Dublin.](assets/p131-f01.webp)
 
@@ -2864,7 +2860,7 @@ It is also recommended that cyclists are given an early start in the signal stag
 
 Streaming lanes are cycle lanes located between two traffic lanes, typically between a left turning lane and a straight-ahead lane. They have been used previously to reinforce priority for straight ahead cyclists over traffic entering the turning lane. However streaming lanes can place cyclists in a precarious position between two live traffic streams which may give rise to actual or perceived safety risks therefore:
 
-**Streaming lanes are no longer recommended for use in new**  **scheme designs.**
+**Streaming lanes are no longer recommended for use in new scheme designs.**
 
 ![130](assets/p132-g01.webp)Text on this page
 
@@ -2883,13 +2879,13 @@ At signal-controlled junctions where cyclists are mixed with general traffic and
 ![](assets/p133-f01.webp)
 ![Figure 4.105: Examples of low level cycle signals attached to full height signal pole (left) and as standalone signal arrangement (right).](assets/p133-f02.webp)
 
-##### 4.4.5.1 General
+#### 4.4.5.1 General
 
 Chapter 9 of the Traffic Signs Manual (TSM), provides details of the requirements for traffic signals for use both at new installations or when replacing equipment at existing locations. The layout, symbols and the circumstances in which each signal may be used are specified. Chapter 9 should be read in conjunction with other relevant chapters of the Traffic Signs Manual.
 
 The following sections presents some guidance on cycle provisions at signal-controlled junctions based on TSM requirements however designers should always refer to TSM for the most up-to-date guidance.
 
-##### 4.4.5.2 Signal heads
+#### 4.4.5.2 Signal heads
 
 Cycle-only phases at signal-controlled junctions are controlled by three-aspect cycle signals RTS 007, which have red, amber and green cycle symbols. Two sizes of signals to RTS 007 are permitted as detailed in Table 4.25 below.
 
@@ -2900,7 +2896,7 @@ Table 4.25: Permitted types of three-aspect cycle signals RTS 007.
 | High Level Cycle Signals | 200 mm | 2.1 m to 3.05 m |
 | Low Level Cycle Signals | 80 - 110 mm | 1.5 m to 1.7 m |
 
-#### 4.4.5.2.1. Alternative low level cycle signal for optional use at zebra crossings of cycle tracks
+##### 4.4.5.2.1. Alternative low level cycle signal for optional use at zebra crossings of cycle tracks
 
 Low level cycle signals can be attached to full height traffic signal poles or may be installed as standalone signals on shorter poles, like the examples shown in Figure 4.105.
 
@@ -2918,17 +2914,17 @@ A new single aspect low level cycle signal, see Figure 4.106, is being trialled 
 
 Loop detectors need accurate positioning and calibrating to ensure they reliably detect cycle traffic. In a mixed traffic junction, loops for general traffic may not pick up cyclists, who tend to ride across the extremity of the loop, therefore the position of the loop in the lane relative to the path of the cycle traffic should be considered. Similar considerations will be needed for loop detectors within cycle lanes and Advanced Stop Lines (ASLs). The maintenance of loop detectors is important in order to ensure that the cycle provision through the junction is supported and that the relevant phase is demanded when a cyclists rolls over the detector. Faults should be reported, inspected and repaired by the relevant persons.
 
-The use of on crossing detection should be considered where necessary to automatically extending crossing times at signalcontrolled junctions and signalised crossings when needed.
+The use of on crossing detection should be considered where necessary to automatically extending crossing times at signal-controlled junctions and signalised crossings when needed.
 
-##### **Push Button Units**
+##### Push Button Units
 
 Push button units (PBUs) may also be used as a means of detecting cyclists at junctions. Were PBUs are used they must be located in such a way that they are accessible to all people cycling, including those using non-standard cycles such as cargo bikes or handcycles. Where cyclists approach a signalised crossing perpendicular to the carriageway, they should be able to safely access the PBU without their cycle vehicle encroaching onto the carriageway.
 
-##### 4.4.5.3 Cycle detection
+#### 4.4.5.3 Cycle detection
 
 Detection for cyclists needs careful consideration. Well positioned detector equipment with suitable sensitivity settings should
 
-##### 4.4.5.4 Signal timings
+#### 4.4.5.4 Signal timings
 
 It is therefore recommended that PBUs should be located a minimum of 1.5 m from the edge of the carriageway. This may mean that the PBU is located on a standalone pole in advance of the cycle signal head as shown in Figure 4.107.
 
@@ -2982,26 +2978,26 @@ An all-red period before and after the pedestrian crossing phase shall be a mini
 
 accordingly. After the flashing amber stage, cyclists get a short separate green stage to ensure they can safely cross if pedestrian flows are high. The typical sequence is illustrated in Figure 4.109 .
 
-##### 4.4.5.5 Staging and Phasing
+#### 4.4.5.5 Staging and Phasing
 
-In line with the principles of a safe system approach, signalcontrolled junctions should be staged appropriately to minimise the risk of conflict between cyclists and other road users. The optimum staging for each junction will be determined by the required junction operational parameters and local site conditions. Notwithstanding this, the following staging arrangements are recommended to minimise the risk of conflict between cyclists and other road users.
+In line with the principles of a safe system approach, signal-controlled junctions should be staged appropriately to minimise the risk of conflict between cyclists and other road users. The optimum staging for each junction will be determined by the required junction operational parameters and local site conditions. Notwithstanding this, the following staging arrangements are recommended to minimise the risk of conflict between cyclists and other road users.
 
 ![Figure 4.109: Typical sequence for a nested pelican arrangement.](assets/p137-f01.webp)
 
-##### **Minimising conflict with pedestrians**
+##### Minimising conflict with pedestrians
 
 Generally, cycle phases should not run in conflict across pedestrian crossings i.e. cyclists should not cross pedestrian crossings during the pedestrian phase in a signal-controlled junction.
 
 In exceptional circumstances, where specific conditions exist, a nested pelican arrangement like that used on the Grand Canal Cycle Route in Dublin may be considered. The specific conditions result from taking into consideration the cumulative impact of the competing interests and space constraints in the surrounding environment as presented below. Where the following conditions exist a nested pelican may be considered:
 
-##### **Minimising conflict with turning motor traffic**
+##### Minimising conflict with turning motor traffic
 
 - **»** Very constrained space i.e. old street network and a pinch point like a bridge.
 - **»** On a Public Tansport Corridor with a bus priority system in effiect where there is a key focus to maintain bus time reliability.
 - **»** Competing demands for different movements/modes.
 - **»** The need to keep cycle lengths to a minimum to maintain linkages to other junctions on the Urban Traffic Control system.
 
-One of the key considerations in the design of signalised junctions from a cycling perspective is the conflict between turning motor traffic and straight-ahead cyclists. The following are the recommended arrangements for dealing with this conflict for rightturning and left-turning motor traffic.
+One of the key considerations in the design of signalised junctions from a cycling perspective is the conflict between turning motor traffic and straight-ahead cyclists. The following are the recommended arrangements for dealing with this conflict for right-turning and left-turning motor traffic.
 
 ##### *Right-turning motor traffic*
 
@@ -3019,7 +3015,7 @@ In this type of arrangement, pedestrians get a short green stage first, followed
 
 Preferably, left-turning motor traffic and straight-ahead cyclists will also be separately staged to eliminate the conflict risk.
 
-However, at signal-controlled junctions with lower volumes of leftturning motor traffic, to achieve optimum operational effectiveness including the efficient movement of cyclists, consideration can be given to permitting straight-ahead cyclists and left-turning motor traffic to proceed at the same time in a partial conflict arrangement. Partial conflicts are strongly discouraged if:
+However, at signal-controlled junctions with lower volumes of left-turning motor traffic, to achieve optimum operational effectiveness including the efficient movement of cyclists, consideration can be given to permitting straight-ahead cyclists and left-turning motor traffic to proceed at the same time in a partial conflict arrangement. Partial conflicts are strongly discouraged if:
 
 ![Figure 4.110: Example of flashing amber LED studs at a protected junction.7](assets/p138-f01.webp)
 
@@ -3040,7 +3036,7 @@ Table 4.28: Thresholds for partial conflict based on volume of left-turning moto
 
 Where partial conflicts between left-turning motor traffic and straight-ahead cyclists are being implemented, the following additional features are recommended:
 
-##### 4.4.5.6 Early start
+#### 4.4.5.6 Early start
 
 In an early start arrangement, a low level cycle signal can be used to give cyclists a green signal in advance of the main traffic phase where cycle traffic and motor traffic are not separately staged. This enables cyclists to establish themselves within the junction ahead of the release of general traffic, in order to reduce the risk of potential conflicts between cyclists and turning motor traffic.
 
@@ -3136,13 +3132,13 @@ Table 4.29: Crossing Suitability Guide
 | 80 km/h | Any |  |  |  |  |  |
 | >80 km/h | Any |  |  |  |  |  |
 
-\* Provision not recommended where more than one traffic lane per direction is to be crossed.
+<sup>\* </sup>Provision not recommended where more than one traffic lane per direction is to be crossed.
 
 ![](assets/p143-f01.webp)
 
-\*\* Consider providing a refuge island
+<sup>\*\* </sup>Consider providing a refuge island
 
-\*\*\* Refuge island recommended
+<sup>\*\*\* </sup>Refuge island recommended
 
 ### Uncontrolled crossing
 
@@ -3190,7 +3186,7 @@ As with other crossings, pedestrians and cyclists can be segregated or shared at
 
 The main advantage of a parallel zebra crossing, compared to a combined zebra crossing, is that segregation between pedestrians and cyclists can be maintained thus avoiding the need for shared space. The main disadvantage of the layout is that it typically requires more space to implement, although this may be less of an issue at mid-block locations. It also may be slightly more expensive to implement than a combined zebra crossing.
 
-##### 4.5.5.1 Parallel zebra crossing (TL604)
+#### 4.5.5.1 Parallel zebra crossing (TL604)
 
 In a parallel zebra crossing layout, pedestrians and cyclists have their own dedicated space to cross the carriageway. The pedestrian crossing space is delineated by the standard black and white stripes, and a separate cycle crossing is delineated parallel to this using red surfacing and elephant's footprint, as shown in Figure 4.113, with a 1 m gap between the two crossings.
 
@@ -3306,9 +3302,9 @@ The main disadvantage of grade separated crossings are they tend to be more expe
 
 The required width for grade separated facilities will be primarily influenced by whether pedestrians and cyclists have their own designated space or whether the facility is shared.
 
-##### **Segregated facilities**
+##### Segregated facilities
 
-#### **Shared facilities**
+#### Shared facilities
 
 On busier urban routes with higher volumes of pedestrians and cyclists, the preference should be to maintain segregation between pedestrians and cyclists, similar to example shown in Figure 4.122.
 
@@ -3324,7 +3320,7 @@ surveillance. Meandering horizontal alignments like the example in Figure 4.124 
 
 ![Figure 4.124: Meandering access ramp to Dafne Schippers Bridge, Utrecht, Netherlands (Image: www.consultancy.uk).](assets/p152-f02.webp)
 
-##### **Width of underpasses**
+##### Width of underpasses
 
 At underpasses, widths greater than desirable minimums should be considered to increase the attractiveness of the facility and the amount of natural light in the structure.
 
@@ -3436,7 +3432,7 @@ Mini-roundabouts have a flush or slightly raised central disc between 1 m and 4 
 
 ![Figure 4.127: Compact Roundabout, Railway Street, Navan, Co. Meath.](assets/p157-f01.webp)
 
-crossings can be at-grade priority, signal-controlled, or fully gradeseparated.
+crossings can be at-grade priority, signal-controlled, or fully grade-separated.
 
 ### Improving Existing Roundabouts
 
@@ -3515,7 +3511,7 @@ This type of layout is suitable in urban areas only i.e. on roads/streets with s
 
 The design includes shared areas (with pedestrian priority throughout) around the roundabout for pedestrians and cyclists and combined zebra crossings of the carriageway (see Figure 4.131). As shared facilities are disliked by both pedestrians and cyclists, other protected roundabout layouts (TL701, TL702) that maintain segregation between pedestrians and cyclists are preferred. This layout is also not appropriate for new development schemes with segregated cycle infrastructure. In such schemes, space should be
 
-##### **Crossing to central island**
+##### Crossing to central island
 
 ### Signal-controlled roundabouts
 
@@ -3612,7 +3608,7 @@ Table 5.1: Cycleway Pavement Materials and Mixtures.
 | Material Type | Publication | Mixtures |
 | --- | --- | --- |
 |  | NSAI Standard Recommendation S.R. 28 (2018) "Recommendation for the use and implementation of the I.S. EN 13108 series bituminous mixtures – material specifications" |  |
-|  | IS EN 13108-5 "Bituminous Mixtures – Material Specifications – Part 5: Stone | SMA 6 surf 65/100 (Red, Off-Road) | |
+|  | IS EN 13108-5 "Bituminous Mixtures – Material Specifications – Part 5: Stone | SMA 6 surf 65/100 (Red, Off-Road) |
 | Bituminous | Mastic Asphalt". | AC 6 close surf 70/100 |
 | Materials | NTA Specification of Red Surface | SMA 10 surf 70/100 |
 |  | Course for Use on Off-Road Urban Cycleways – Interim Technical Advice, April 2023. | AC 20 dense bin 70/100 |
@@ -3638,10 +3634,10 @@ Designers are encouraged to consider using recycled materials in the makeup of p
 
 ![Figure 5.3: Typical make-up of off-road cycle track.](assets/p166-f01.webp)
 
-- **»** **Comfort and attractiveness**  clear and visually distinguishable cycle facilities will provide greater confidence to new and less confident cycle users that the network is fully joined-up and encourage them to use these facilities more.
-- **»** **Safety priorities**  where cost is a constraint, Local Authorities, with the agreement of the Approving Authority, may choose to focus the application of coloured surfacing to locations where the greatest safety risks lie, such as at junctions and on approach to crossings and areas of kerbside activity (parking, loading and bus stops).
-- **»** **Visual Impact** in locations with cultural heritage value or high visual amenity characteristics the use of a red coloured surfacing may not be appropriate. Subject to Approving Authority agreement, alternative surface colour can be considered in such locations.
-- **»** **Maintenance**  like-for-like repairs to cycle link surfaces will be important for user comfort for the reasons set out above. The ability to repair and maintain coloured surfacing without creating gaps in the coloured surface will be important.
+- **» Comfort and attractiveness**  clear and visually distinguishable cycle facilities will provide greater confidence to new and less confident cycle users that the network is fully joined-up and encourage them to use these facilities more.
+- **» Safety priorities**  where cost is a constraint, Local Authorities, with the agreement of the Approving Authority, may choose to focus the application of coloured surfacing to locations where the greatest safety risks lie, such as at junctions and on approach to crossings and areas of kerbside activity (parking, loading and bus stops).
+- **» Visual Impact** in locations with cultural heritage value or high visual amenity characteristics the use of a red coloured surfacing may not be appropriate. Subject to Approving Authority agreement, alternative surface colour can be considered in such locations.
+- **» Maintenance**  like-for-like repairs to cycle link surfaces will be important for user comfort for the reasons set out above. The ability to repair and maintain coloured surfacing without creating gaps in the coloured surface will be important.
 
 ### Coloured Surfacing
 
@@ -3655,7 +3651,7 @@ For this reason it is recommended that all dedicated cycle facilities, with the 
 
 For cycle lanes at carriageway level through junctions, the red colour should be provided using High Friction Surfacing with approved PrTrait in Accordance with Road Pavements – Bituminous Materials (CC-SPW-00900). Where cycle tracks are raised across side roads, and at entrances with higher traffic flows e.g. entrances to garages and retail/business parks, the same recommendations apply. In high traffic flow locations this may need replacing every 5 years to maintain impact.
 
-**»** **Legibility** – the more that a consistent surface colour is applied, the greater the level of understanding and appreciation will be for its purposes from all user groups.
+**» Legibility** – the more that a consistent surface colour is applied, the greater the level of understanding and appreciation will be for its purposes from all user groups.
 
 ### Laying Materials
 
@@ -3745,13 +3741,13 @@ Graphic from page 170
 
 #### ¨ **5.3 Maintenance**
 
-- **»** **Planting:** Sympathetic and appropriate planning should be designed to incorporate slow-growing vegetation where overgrowth can be addressed at frequent intervals that are not excessive.
-- **»** **Trees:** The design and construction of a new route should address trees that are likely to cause problems in the future. This could include removal or where appropriate, the installation of root barriers.
-- **»** **Ancillary features such as signage and**  **artwork:** Consideration should be given to how they will be maintained and whether it is appropriate to provide them at all where there are concerns of potential for anti-social behaviour, which could lead to reoccurring damage of such features.
-- **»** **Maintenance Access:** The requirements for maintenance access should be considered during the planning and design stage. It is important at the design stage to evaluate road and footpath loading/ end use and to design robust paving. The design of any access points should take this, as well as the turning requirements of maintenance vehicles into consideration. Or alternatively, restrict vehicle access to paved areas via control measures (for example removable bollards, complete with lockable integrated sockets, imposing weight restrictions, imposing bye-laws, etc.).
+- **» Planting:** Sympathetic and appropriate planning should be designed to incorporate slow-growing vegetation where overgrowth can be addressed at frequent intervals that are not excessive.
+- **» Trees:** The design and construction of a new route should address trees that are likely to cause problems in the future. This could include removal or where appropriate, the installation of root barriers.
+- **» Ancillary features such as signage and artwork:** Consideration should be given to how they will be maintained and whether it is appropriate to provide them at all where there are concerns of potential for anti-social behaviour, which could lead to reoccurring damage of such features.
+- **» Maintenance Access:** The requirements for maintenance access should be considered during the planning and design stage. It is important at the design stage to evaluate road and footpath loading/ end use and to design robust paving. The design of any access points should take this, as well as the turning requirements of maintenance vehicles into consideration. Or alternatively, restrict vehicle access to paved areas via control measures (for example removable bollards, complete with lockable integrated sockets, imposing weight restrictions, imposing bye-laws, etc.).
 
-- **»** **Implementation of Circular Economy**  **Principles:** It is important to minimise resource consumption during all stages of cycle scheme development.
-- **»** **Improved Aesthetics or Environmental**  **Impact:** To design and promote schemes that balance aesthetics and the visual amenity of a place and that are sympathetic to the receiving environment and furthermore seek to enhance the existing heritage.
+- **» Implementation of Circular Economy Principles:** It is important to minimise resource consumption during all stages of cycle scheme development.
+- **» Improved Aesthetics or Environmental Impact:** To design and promote schemes that balance aesthetics and the visual amenity of a place and that are sympathetic to the receiving environment and furthermore seek to enhance the existing heritage.
 
 Potholes, debris, fallen leaves, overhanging branches, poor drainage or snow and ice can all increase the likelihood of a collision or fall and put people off cycling altogether. Maintenance is important to keep cycling infrastructure safe and in good condition.
 
@@ -3761,14 +3757,14 @@ Considering the following principles will ensure the functionality and safety of
 
 *Pages 171–172*
 
-- **»** **Minimisation of Whole Life Cost (WLC):** It is important to promote and incorporate the WLC philosophy at the early stages of the design of new cycle schemes, that considers the expected remediation and maintenance costs, particularly in relation to pavements and surfaces;
-- **»** **Provision of a Safe and Comfortable**  **Facility for all Users:** Promoting the design and construction of schemes that are as safe as is reasonably practicable, utilising the Best Available Technology (BAT), where possible;
-- **»** **Enhanced Durability and Service Life:** The design team's focus should be to minimise construction waste, by means of Resource and Waste Management Plans and to design a scheme that is robust and durable using materials with low carbon footprints and that are easily sourced and preferably from local suppliers;
+- **» Minimisation of Whole Life Cost (WLC):** It is important to promote and incorporate the WLC philosophy at the early stages of the design of new cycle schemes, that considers the expected remediation and maintenance costs, particularly in relation to pavements and surfaces;
+- **» Provision of a Safe and Comfortable Facility for all Users:** Promoting the design and construction of schemes that are as safe as is reasonably practicable, utilising the Best Available Technology (BAT), where possible;
+- **» Enhanced Durability and Service Life:** The design team's focus should be to minimise construction waste, by means of Resource and Waste Management Plans and to design a scheme that is robust and durable using materials with low carbon footprints and that are easily sourced and preferably from local suppliers;
 
 Design decisions have a large impact on the level of maintenance required through the life of an Active Travel project or network. Maintenance considerations should be an integral part of the design process. For example:
 
-- **»** **Surface and Road Marking Type:** When evaluating the selection of surface materials and road markings, the design team should place a strong emphasis on specification, quality control, the quality of workmanship, the design life and the maintenance burden imposed by the selection;
-- **»** **Drainage:** The application of positive drainage will significantly reduce the damage caused by surface water run-off if designed and maintained correctly;
+- **» Surface and Road Marking Type:** When evaluating the selection of surface materials and road markings, the design team should place a strong emphasis on specification, quality control, the quality of workmanship, the design life and the maintenance burden imposed by the selection;
+- **» Drainage:** The application of positive drainage will significantly reduce the damage caused by surface water run-off if designed and maintained correctly;
 
 ### Maintenance Type
 
@@ -3795,10 +3791,10 @@ Table 5.2: Typical Maintenance Delivery Plan for cycle routes.
 
 There are four different types of maintenance as follows:
 
-- **»** **Routine Maintenance:** this can include regular scheduled actions such as routine maintenance inspection checks to log baseline conditions, street cleaning, traffic sign cleaning, grass cutting and landscape maintenance;
-- **»** **Reactive Maintenance:** this can include responding to inspections (e.g. end of life treatment requirements following reports of poor performance indicators), complaints or emergencies;
-- **»** **Regulatory Maintenance:** this can include inspecting and regulating the activities of others; and
-- **»** **Seasonal Maintenance:** spring, summer, autumn, winter.
+- **» Routine Maintenance:** this can include regular scheduled actions such as routine maintenance inspection checks to log baseline conditions, street cleaning, traffic sign cleaning, grass cutting and landscape maintenance;
+- **» Reactive Maintenance:** this can include responding to inspections (e.g. end of life treatment requirements following reports of poor performance indicators), complaints or emergencies;
+- **» Regulatory Maintenance:** this can include inspecting and regulating the activities of others; and
+- **» Seasonal Maintenance:** spring, summer, autumn, winter.
 
 It is recommended that Local Authorities develop a Maintenance Delivery Plan (MDP), see example in Table 5.2, for their active travel networks which outlines how the network will maintain its functionality and safety for cyclists. An effective maintenance programme will identify faults in advance of their becoming a safety hazard and more costly to repair. The MDP should include a definitive inspection schedule. Consideration should be given to having the inspections carried out by cycle as this will more accurately identify the maintenance issues from a cycling perspective.
 
@@ -3809,9 +3805,9 @@ and defects pose a much greater risk to cyclists than they do to other road user
 *Pages 173–173*
 
 - vegetation, poorly placed signage and road works;
-- **»** **Signs and Lines** signs are damage or removed, or line markings have deteriorated and become less visible;
-- **»** **Ironmongery** gullies are sunken or proud, or lids have become loose; and
-- **»** **Drainage** evidence of ponding on the cycle facility or blocked drains causing flooding and splashing on the carriageway.
+- **» Signs and Lines** signs are damage or removed, or line markings have deteriorated and become less visible;
+- **» Ironmongery** gullies are sunken or proud, or lids have become loose; and
+- **» Drainage** evidence of ponding on the cycle facility or blocked drains causing flooding and splashing on the carriageway.
 
 Snow and ice are a serious problem for many cyclists and if cyclists are to continue cycling during the winter months, it is crucial that they can expect cleared cycle tracks when they go back and forth for their everyday trips. In addition, cyclists should never be tempted to use busy carriageways instead of cycle tracks during poor weather conditions. Consequently keeping cycle lanes clear of snow and ice should form part of regular and ongoing winter maintenance programmes. Local Authorities must therefore consider how key cycle routes, especially primary and secondary routes in urban areas, can be integrated into the existing Winter Service Planning programmes.
 
@@ -3833,11 +3829,11 @@ Faults and defects can also be detected by road users, especially cyclists and b
 
 The scheduled inspections noted in Table 5.2 should record the following:
 
-- **»** **Design flaws** lips, poor transitions and poor quality reinstatements;
-- **»** **Surface defects** longitudinal and transverse cracks, holes or general surface break-up;
-- **»** **Debris** grit, glass and leaves;
-- **»** **Height restrictions**  where trees or signage reduce the clear height below 2.4 m;
-- **»** **Width reductions** encroaching
+- **» Design flaws** lips, poor transitions and poor quality reinstatements;
+- **» Surface defects** longitudinal and transverse cracks, holes or general surface break-up;
+- **» Debris** grit, glass and leaves;
+- **» Height restrictions**  where trees or signage reduce the clear height below 2.4 m;
+- **» Width reductions** encroaching
 
 Defects such as potholes, uneven surfaces
 
@@ -4001,9 +3997,9 @@ Details on the design of Cycle Network Signs can be found in Chapter 4 of the Tr
 
 The decision points can be categorised into 3 subcategories:
 
-- **»** **Primary Decision Point** principally located at large crossings, multiple footway systems, and often where there are multiple route options;
-- **»** **Secondary Decision Point** The secondary decision point is principally located along a defined routes where there is often more than one option to continue along the route; and
-- **»** **Tertiary Decision Point** The tertiary decision point is principally located along a route where users need minor guidance.
+- **» Primary Decision Point** principally located at large crossings, multiple footway systems, and often where there are multiple route options;
+- **» Secondary Decision Point** The secondary decision point is principally located along a defined routes where there is often more than one option to continue along the route; and
+- **» Tertiary Decision Point** The tertiary decision point is principally located along a route where users need minor guidance.
 
 ![Figure 5.11: Active Travel Directional Signing in Dun Laoghaire.](assets/p178-f01.webp)
 
@@ -4182,7 +4178,7 @@ All public cycle parking equipment should be easy to use, without the need to li
 
 ![](assets/p186-f02.webp)
 
-#### ¨ **6.4 Locating On-Street** **Short Stay Parking**
+#### ¨ **6.4 Locating On-Street Short Stay Parking**
 
 The following should be taken into consideration when determining the location of on-street cycle parking.
 
@@ -4206,7 +4202,7 @@ The cycle parking may also be integrated into the design of Parklets (see Figure
 
 *Pages 187–189*
 
-#### ¨ **6.5 Types of Equipment** **and Layout**
+#### ¨ **6.5 Types of Equipment and Layout**
 
 The most common types of equipment used for cycle parking are:
 
@@ -4257,9 +4253,9 @@ Table 6.1 Layout dimensions for simple cycle stands.
 
 The advantages of a tubular stand are security, relative costeffectiveness, and stability for locked bikes. Two-point locking enables both wheels and the frame to be secured to the stand, increasing the amount of time required to steal a bike and thus decreasing the chances of a quick, opportunistic theft. Two-point locking also reduces the risk of single components being stolen, e.g. a wheel, as both wheels, and the frame, can be secured more easily.
 
-###### **Common Use**
+###### Common Use
 
-##### **Layout of Sheffield stands**
+##### Layout of Sheffield stands
 
 All types of location from individual on-street parking stands through to larger external and internal cycle parking areas.
 
@@ -4272,11 +4268,11 @@ Sheffield stands require at least 0.6 m clearance to walls/kerbs because the bic
 
 Two-tier racks as shown in Figure 6.8 offer around a third more cycle parking capacity within the same footprint. Two-tier cycle racks are suitable only for two-wheeled bicycles so alternatives for larger bicycles should also be provided. Some users will find it difficult to lift their bike from the floor onto the tray of the upper tier, although the mechanisms to lift and slide the stands into position are spring loaded or gas-assisted. The stands can be noisy in operation, which may be of concern in residential areas.
 
-###### **Layout of two-tier stands**
+##### Layout of two-tier stands
 
 A clear space of about 2.0 m - 2.5 m (varies with design of the stand pivot) is needed in front of the stand to enable the cycle to be lined up and placed in the stand. Most designs allow for stands to be placed either at 90 degrees or 45 degrees to the aisle, so a minimum aisle width of 2.0 m to 2.5 m is acceptable. Two-tier stands require a ceiling height of at least 2.7 m, so may not fit in all older buildings or basement parking.
 
-##### **Layout of lockers**
+##### Layout of lockers
 
 ### Cycle Lockers
 
@@ -4286,15 +4282,15 @@ A clear space of 2.0 m in front of the locker is needed for the bicycle to be tu
 
 Cycle lockers are a secure metal box into which an individual bicycle is placed and locked (Figure 6.9). The lock may be integral to the design or provided by the user. Some lockers are vertical, where the front wheel is lifted onto a hook within the locker to save space. Some users will find it difficult to lift the front of the cycle. Lockers are usually only designed to accommodate standard bicycles.
 
-#### **Common use**
+#### Common use
 
 Railway stations, public buildings, hospitals, workplace parking.
 
-#### **Common use**
+#### Common use
 
 Railway stations, commercial developments, workplace, educational establishments and larger residential blocks.
 
-#### **Layout of hangars**
+#### Layout of hangars
 
 ### Cycle Hangars or Bunkers
 
@@ -4306,7 +4302,7 @@ Cycle hangars are usually provided on-street within residential areas to provide
 
 A hangar is broadly similar in size to a standard parking space (dimensions vary by manufacturer) but the footprint is larger than a vehicle and may overhang the adjacent footway or carriageway, see Figure 6.10.
 
-#### **Common Use**
+#### Common Use
 
 Streets with terraced housing or houses in multiple occupation in older high-density residential areas.
 
@@ -4341,7 +4337,7 @@ Graphic from page 193
 
 ![](assets/p194-f01.webp)
 
-#### ¨ **6.6 Additional Security** **Considerations**
+#### ¨ **6.6 Additional Security Considerations**
 
 fob/code/smartcard. In residential settings the compound is often located in a basement car park. The facility is normally managed by the building owner/operator.
 
@@ -4349,15 +4345,15 @@ fob/code/smartcard. In residential settings the compound is often located in a b
 
 The following additional security measures for cycle parking should be considered.
 
-##### **Equipment Specification**
+##### Equipment Specification
 
 The design and installation of the bicycle parking equipment should not feature fixings that could easily be removed with simple hand tools. Tamper proof nuts and bolts should be fitted. The depth of construction and security of fittings should be sufficient to prevent stands being loosened and lifted out of the ground. Security features such as locking bars and hasps should offer resistance to cutting and twisting.
 
-##### **Lighting**
+##### Lighting
 
 On-street and outdoor cycle parking should be illuminated to the same standard as the surrounding highway. This may require additional lighting to remove any shadows cast by the cycle shelter itself. Where the cycle parking is inside a building the use of light coloured walls and floor can help to enhance the effectiveness of the lighting.
 
-##### **CCTV**
+##### CCTV
 
 ## Cycle Hubs
 
@@ -4373,7 +4369,7 @@ CCTV monitoring can help to deter thieves and recordings may help with recovery 
 
 Many journeys are short, particularly in urban areas, and can be made by walking or cycling alone. For longer journeys, combining cycling with public transport provides important links to more distant destinations.
 
-##### **Shelters and Compounds**
+##### Shelters and Compounds
 
 The cycle parking equipment can be placed within a locked shelter or compound (Figure 6.12) that adds an extra layer of security. This is commonly used within railway stations, school, residential and workplace situations where users must register for a key or access
 
@@ -4414,7 +4410,7 @@ Cycle parking has potential to fulfil a role as an intermodal option at rural an
 
 ![](assets/p196-f01.webp)
 
-#### ¨ **6.8 Changing Rooms, Showers** **and Storage Lockers**
+#### ¨ **6.8 Changing Rooms, Showers and Storage Lockers**
 
 demand or spare capacity. Spare capacity is required so that users can be confident of finding a space. If a location is regularly almost full (circa 95% occupancy of capacity) the provision should be increased.
 
@@ -4436,7 +4432,7 @@ These facilities may be provided at a workplace or form part of the services at 
 
 ![](assets/p196-f02.webp)
 
-#### ¨ **6.9 Larger cycles and E-bike** **parking**
+#### ¨ **6.9 Larger cycles and E-bike parking**
 
 Ways to help plan the quantity and location of cycle parking investments may include:
 
@@ -4547,7 +4543,7 @@ Graphic from page 199
 
 #### **LEGEND:** Footpath Cycletrack Cycle Lane Shared Greenway Carriageway Verge
 
-#### **Typical layouts for cycle infrastructure**
+#### Typical layouts for cycle infrastructure
 
 This appendix contains the typical layouts for cycle infrastructure referred to throughout the manual. The layouts should be read in conjunction with the relevant text within the manual. Each layout also contains important notes which need to be considered when designing the relevant infrastructure.
 
@@ -4576,7 +4572,6 @@ The legend opposite indicates the colours used for recurring elements throughout
 | TL201A Island Bus Stop – One-way cycle facility | 218 |
 | TL201B Island Bus Stop – Two-way cycle facility | 219 |
 | TL202A Shared Bus Stop Landing Zone – One-way cycle facility | 220 |
-|  |  |
 
 TL201A Island Bus Stop – One-way cycle facility 218 TL201B Island Bus Stop – Two-way cycle facility 219 TL202A Shared Bus Stop Landing Zone – One-way cycle facility 220 TL202B Shared Bus Stop Landing Zone – Two-way cycle facility 221
 
@@ -4884,7 +4879,7 @@ Typical Layout 3D Visualisation
 
 ![](assets/p213-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. Applies to standard or stepped cycle tracks.
 - 2. Cycle track width as per width calculator.
@@ -4900,9 +4895,9 @@ Typical Layout 3D Visualisation
 
 ![](assets/p213-f02.webp)
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
 **d** Accessible parking width 3.6m (NOTE: Accessible parking is better located away from moving traffic streams, e.g. on a side street, nearest the main destinations)
 
@@ -4914,7 +4909,7 @@ d
 
 Red blister tactile
 
-#### **ROAD MARKINGS** **(Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
 a b c
 
@@ -4946,9 +4941,9 @@ Section X-X
 
 ![](assets/p214-f01.webp)
 
-##### **KEY DIMENSIONS**
+##### KEY DIMENSIONS
 
-##### **KEY FEATURES**
+##### KEY FEATURES
 
 #### ROAD MARKINGS (Refer to TSM Chapter 7)
 
@@ -4991,7 +4986,7 @@ RRM 009
 ![](assets/p215-f01.webp)
 ![](assets/p215-f02.webp)
 
-##### **NOTES:**
+##### NOTES:
 
 - 1. Part-time (off-peak) on-road loading facility adjacent to cycle track - for constrained locations only.
 - 2. Preferably stepped cycle track, 60mm below footpath level and 60mm above carriageway.
@@ -5000,11 +4995,11 @@ RRM 009
 - 5. Loading cage to be clearly marked, together with times of operation.
 - 6. Refer also to TL 102 for typical layout and details for stepped cycle track.
 
-##### **ROAD MARKINGS** **(Refer to TSM Chapter 7)**
+##### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-##### **KEY DIMENSIONS**
+##### KEY DIMENSIONS
 
-##### **KEY FEATURES**
+##### KEY FEATURES
 
 **f1** Pole with sign P 051 on side f1 (Locate 500mm from edge of cycle track)
 
@@ -5028,7 +5023,7 @@ RRM 009
 
 ![](assets/p215-f03.webp)
 
-#### **TL113 Cycle Track behind in-line Loading Bay**
+#### TL113 Cycle Track behind in-line Loading Bay
 
 Cyclist perspective view approaching on road loading facility
 
@@ -5063,7 +5058,7 @@ Cyclist perspective view approaching on road loading facility
 
 Reflective bollard
 
-###### **KEY DIMENSIONS**
+###### KEY DIMENSIONS
 
 7m Minimum. Accessible parking plans may include for tailgate
 
@@ -5082,7 +5077,7 @@ Reflective bollard
 
 Parking width 2.1m - 2.5m Loading width 2.1m - 2.7m
 
-###### **KEY FEATURES**
+###### KEY FEATURES
 
 Accessible parking width 3.6m
 (NOTE: Accessible parking is better located away from moving traffic
@@ -5099,7 +5094,7 @@ d located away from moving traffic streams, e.g. on a side street, nearest the m
 
 f1 (RUS 002)
 
-#### **TL114 Cycle Lane behind Parking/Loading Bay**
+#### TL114 Cycle Lane behind Parking/Loading Bay
 
 Perspective view of cyclist approaching parking
 
@@ -5115,7 +5110,7 @@ Perspective view of cyclist approaching parking
 
 ![](assets/p218-f02.webp)
 
-#### **TL114 Cycle Lane behind Parking/Loading Bay**
+#### TL114 Cycle Lane behind Parking/Loading Bay
 
 Perspective view of cyclist approaching parking
 
@@ -5137,7 +5132,7 @@ Perspective view of cyclist approaching parking
 
 *Pages 220–220*
 
-#### **TL201A Island Bus Stop**
+#### TL201A Island Bus Stop
 
 ![](assets/p220-f01.webp)
 
@@ -5145,9 +5140,9 @@ Perspective view of cyclist approaching parking
 
 ![](assets/p220-f02.webp)
 
-##### **CORE FEATURES**
+##### CORE FEATURES
 
-##### **Design Notes:**
+##### Design Notes:
 
 - 100mm wide vellow line (chlorinated rubber with applied glass beads) behind bus stop kerbs. Back of line to be 0.5m from kerb face
 - 9 Bus stop kerb
@@ -5170,7 +5165,7 @@ Perspective view of cyclist approaching parking
 - 4. The minimum radii required to allow a universal design vehicle to navigate the chicane should be used as a speed control measure.
 - 5. Refer to Section 4.2.12.2 for guidance on tactile
 
-##### **OPTIONAL FEATURES**
+##### OPTIONAL FEATURES
 
 14 Detectable bookends (if landscaped, ensure low height vegetation and good maintenance regime)
 
@@ -5195,15 +5190,15 @@ Edge treatments to channelise pedestrians to zebra crossing
 | Bus stop pole required | Yes | and contexts. |
 | Departure required for use | No |  |
 
-#### **TL201B Island Bus Stop**
+#### TL201B Island Bus Stop
 
 - Two-way cycle facility
 
 ![](assets/p221-f01.webp)
 
-##### **Design Notes:**
+##### Design Notes:
 
-##### **CORE FEATURES**
+##### CORE FEATURES
 
 - 9 Bus stop kerb
 - 8.5m x 2m clear zone free from poles & street furniture
@@ -5229,7 +5224,7 @@ Edge treatments to channelise pedestrians to zebra crossing
 - Raised zebra pedestrian crossing (3 stripes minimum)
 - (8) 100mm wide yellow line (chlorinated rubber with applied glass beads) behind bus stop kerbs. Back of line to be 0.5m from kerb face
 
-##### **OPTIONAL FEATURES**
+##### OPTIONAL FEATURES
 
 ![](assets/p221-f02.webp)
 
@@ -5245,13 +5240,13 @@ Edge treatments to channelise pedestrians to zebra crossing
 
 Recommended that layout is only considered where no other island bus stop layouts are feasible, and where mixing buses and cyclists is not considered a suitable option. Should only be considered at quieter bus stops with lower flows of cyclists and bus passengers. Layout characteristics: General applicability: Island width ≥1m <2m (See notes) Shelter / Seating Location On footway Boarding point location In line with zebra crossing as shown Bus stop pole required Yes Departure required for use Yes Indicative total layout width 4.0 - 5.0m
 
-#### **TL202A Shared Bus Stop** **Landing Zone**
+#### TL202A Shared Bus Stop Landing Zone
 
 **– One-way cycle facility**
 
 ![](assets/p222-f01.webp)
 
-##### **CORE FEATURES**
+##### CORE FEATURES
 
 - 100mm wide yellow line (chlorinated rubber with applied glass beads) behind bus stop kerbs. Back of line to be 0.5m from kerb face **8**
 - **9** Bus stop kerb
@@ -5278,7 +5273,7 @@ Recommended that layout is only considered where no other island bus stop layout
 - 6. The minimum radii required to allow a universal design vehicle to navigate the chicane should be used as a speed control measure.
 - 7. Refer to Section 4.2.12.2 for guidance on tactile paving.
 
-##### **OPTIONAL FEATURES**
+##### OPTIONAL FEATURES
 
 - **16** Detectable bookends (if landscaped, **17** ensure low height vegetation and good maintenance regime)
   - Edge treatments to channelise pedestrians to zebra crossing
@@ -5301,15 +5296,15 @@ Recommended that layout is only considered where no other island bus stop layout
 | Bus stop pole required | Yes | Should only be considered at quieter bus |
 | Departure required for use | Yes | stops with lower flows of cyclists and bus passengers. |
 
-#### **TL202B Shared Bus Stop** **Landing Zone**
+#### TL202B Shared Bus Stop Landing Zone
 
 - Two-way cycle facility
 
 ![](assets/p223-f01.webp)
 
-##### **CORE FEATURES**
+##### CORE FEATURES
 
-##### **Design Notes:**
+##### Design Notes:
 
 - 9 Bus stop kerb
 - 8.5m x 2m clear zone free from poles & street furniture
@@ -5337,7 +5332,7 @@ Recommended that layout is only considered where no other island bus stop layout
 - 6. The minimum radii required to allow a universal design vehicle to navigate the chicane should be used as a speed control measure.
 - 7. Refer to Section 4.2.12.2 for guidance on tactile paving.
 
-##### **OPTIONAL FEATURES**
+##### OPTIONAL FEATURES
 
 ![](assets/p223-f02.webp)
 
@@ -5357,9 +5352,9 @@ General applicability:
 
 ![](assets/p224-f01.webp)
 
-##### **CORE FEATURES**
+##### CORE FEATURES
 
-##### **Design Notes:**
+##### Design Notes:
 
 - (8) 100mm wide yellow line (chlorinated rubber with applied glass beads) behind bus stop kerbs. Back of line to be 0.5m from kerb face
 - 9 Bus stop kerb
@@ -5408,13 +5403,13 @@ General applicability:
 | Bus stop pole required | Yes | pedestrians, cyclists and bus bus |
 | Departure required for use | No | passengers. |
 
-#### **TL203B Island Bus Stop** **with Bus Layby**
+#### TL203B Island Bus Stop with Bus Layby
 
 **– Two-way cycle facility**
 
 ![](assets/p225-f01.webp)
 
-##### **CORE FEATURES**
+##### CORE FEATURES
 
 - 100mm wide yellow line (chlorinated rubber with applied glass beads) behind bus stop kerbs. Back of line to be 0.5m from kerb face **8**
 - **9** Bus stop kerb
@@ -5430,7 +5425,7 @@ General applicability:
 - Horizontal deflection of the cycle track or other speed control measures **3**
 - Cycle track narrows through bus stop area **4**
 - **5** Keep left sign RUS 001
-- Zebra pedestrian crossing sign RUS 066 (on island only) **6** **12**
+- Zebra pedestrian crossing sign RUS 066 (on island only) **6 12**
 - Raised zebra pedestrian crossing (3 stripes minimum) **7**
 
 - 1. Ensure accessible routes and all required clearances are provided
@@ -5448,7 +5443,7 @@ General applicability:
 
 *Pages 226–226*
 
-#### **TL204 Cycle Lane & In-line** **Bus Stop**
+#### TL204 Cycle Lane & In-line Bus Stop
 
 | Layout characteristics: |  | General applicability: |
 | --- | --- | --- |
@@ -5460,7 +5455,7 @@ General applicability:
 
 ![](assets/p226-f01.webp)
 
-##### **CORE FEATURES**
+##### CORE FEATURES
 
 - **1** Height differential between footpath and cycle lane
 - Cycle lane surfaced red
@@ -5484,7 +5479,7 @@ General applicability:
 
 *Pages 227–227*
 
-#### **TL205A Reduced-width** **Island Bus Stop**
+#### TL205A Reduced-width Island Bus Stop
 
 Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can typically cater for high flows of Indicative total layout width 50-60m pedestrians, cyclists and bus passengers. Shelter / Seating Location On island preferably, however, where narrower islands are used adjacent to boarding it may not be as comfortable for bus point passengers, particularly at busier bus Boarding point location stops. In line with zebra crossing as shown Generally suitable in most locations and Bus stop pole required Yes contexts. Departure required for use
 
@@ -5492,7 +5487,7 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 
 ![](assets/p227-f01.webp)
 
-##### **CORE FEATURES**
+##### CORE FEATURES
 
 - 1 Height differential between footpath and cycle track
 - Cycle track surfaced red
@@ -5518,7 +5513,7 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 - The minimum radii required to allow a universal design vehicle to navigate the chicane should be used as a speed control measure.
 - 7. Refer to Section 4.2.12.2 for guidance on tactile paving.
 
-##### **OPTIONAL FEATURES**
+##### OPTIONAL FEATURES
 
 - (5) Detectable bookends (if landscaped, ensure low height vegetation and good maintenance regime)
 - Edge treatments to channelise pedestrians to zebra crossing
@@ -5531,7 +5526,7 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 
 *Pages 228–228*
 
-#### **TL205B Reduced-width** **Island Bus Stop**
+#### TL205B Reduced-width Island Bus Stop
 
 ![](assets/p228-f01.webp)
 
@@ -5539,7 +5534,7 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 
 ![](assets/p228-f02.webp)
 
-##### **CORE FEATURES**
+##### CORE FEATURES
 
 - 100mm wide yellow line (chlorinated rubber with applied glass beads) behind bus stop kerbs. Back of line to be 0.5m from kerb face **8**
 - **9** Bus stop kerb
@@ -5555,7 +5550,7 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 - Cycle track narrows through bus stop area **4**
 - **5** Keep left sign RUS 001
 - Zebra pedestrian crossing sign RUS 066 (on island only) **6**
-- Raised zebra pedestrian crossing (3 stripes minimum) **7** **13**
+- Raised zebra pedestrian crossing (3 stripes minimum) **7 13**
 
 - 1. Island width 2m minimum.
 - 2. Ensure accessible routes and all required clearances are provided.
@@ -5564,7 +5559,7 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 - 5. The minimum radii required to allow a universal design vehicle to navigate the chicane should be used as a speed control measure.
 - 6. Refer to Section 4.2.12.2 for guidance on tactile paving.
 
-##### **OPTIONAL FEATURES**
+##### OPTIONAL FEATURES
 
 - **15** Detectable bookends (if landscaped, **16** ensure low height vegetation and good maintenance regime)
 - Edge treatments to channelise pedestrians to zebra crossing
@@ -5584,11 +5579,11 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 | Bus stop pole required | No | provide a separate footway, cycle track |
 | Departure required for use | No | and island is not available. Preferably, there should be no accesses along the link where used. |
 
-#### **TL206 Combined Footway/** **Island Bus Stop**
+#### TL206 Combined Footway/ Island Bus Stop
 
 ![](assets/p229-f01.webp)
 
-##### **CORE FEATURES**
+##### CORE FEATURES
 
 - **1** Cycle track raised to footpath level with delineator strip in between
 - **2** Cycle track surfaced red
@@ -5616,7 +5611,7 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 
 ![](assets/p230-f02.webp)
 
-#### **CORE FEATURES**
+#### CORE FEATURES
 
 - Ensure good intervisibility between bus passengers and cyclists is provided.
 - 2. Ensure accessible routes and all required clearances are provided.
@@ -5652,7 +5647,7 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 
 ![](assets/p231-f01.webp)
 
-#### **CORE FEATURES**
+#### CORE FEATURES
 
 - 1. Island width 2m minimum.
 - 2. Narrow roof bus shelter may be necessary on reduced width islands.
@@ -5692,7 +5687,7 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 
 ![](assets/p232-f01.webp)
 
-#### **CORE FEATURES**
+#### CORE FEATURES
 
 - 1. The width of the landing zone should be maximised and designers should aim to provide as close to 2 metres as possible.
 - 2. Shared path must be flush with the buffer area.
@@ -5733,9 +5728,9 @@ Lavout characteristics: General applicability: Island width ≥2 < 3m Layout can
 
 ![](assets/p233-f02.webp)
 
-###### **KEY FEATURES**
+###### KEY FEATURES
 
-###### **KEY DIMENSIONS**
+###### KEY DIMENSIONS
 
 ###### ROAD MARKINGS (Refer to TSM Chapter 7)
 
@@ -5764,7 +5759,7 @@ Varies (RRM 003B Shown)
 
 **E** RRM 021
 
-#### **TL301 Shifting Bicycles to Right**
+#### TL301 Shifting Bicycles to Right
 
 #### Perspective view of lateral transition
 
@@ -5780,7 +5775,7 @@ Varies (RRM 003B Shown)
 
 ![](assets/p234-f02.webp)
 
-#### **TL301 Shifting Bicycles to Right**
+#### TL301 Shifting Bicycles to Right
 
 Perspective view of lateral transition
 
@@ -5803,7 +5798,7 @@ Perspective view of lateral transition
 
 ![](assets/p236-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. For transitioning cyclists from dedicated cycle facility to a mixed traffic/shared street environment.
 - 2. Recommended that shuttle traffic system is implemented in adjacent to the transition point to control motor traffic flows/speeds.
@@ -5814,11 +5809,11 @@ Perspective view of lateral transition
 - 7. Provide cyclists warning sign (W 143) to alert motor traffic that cyclists are joining the road/to be expected.
 - 8. Ensure good visibility between all road users.
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
 - **f1** Reflective bollard with sign RUS 001 on side f1
 - **f2** Reflective bollard with sign RUS 002 on side f2
@@ -5830,13 +5825,13 @@ RRM 036
 
 RRM 001 **A**
 
-RRM 018 M 115 **D** **E**
+RRM 018 M 115 **D E**
 
 RRM 022 RRM 023
 
 **b** Refer to DMURS
 
-**B** **C**
+**B C**
 
 **c** 3.25m to 3.5m
 
@@ -5861,7 +5856,7 @@ f2 (RUS 002)
 
 ![](assets/p237-f01.webp)
 
-#### **TL401 One-way Cycle Track Crossing Side Road with Priority - Full Set Back**
+#### TL401 One-way Cycle Track Crossing Side Road with Priority - Full Set Back
 
 #### Perspective view of set back side road crossing
 
@@ -5885,7 +5880,7 @@ f2 (RUS 002)
 
 ![](assets/p239-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. Crossing partially set back 1-5m from main road.
 - 2. Pedestrian and cyclist priority across side road achieved by implementing a continuous footpath and cycle track arrangement as shown or using a raised parallel zebra crossing (similar to layout TL 401 but with partial set back).
@@ -5899,11 +5894,11 @@ f2 (RUS 002)
 - 10. Consider traffic calming measures to achieve slow motor vehicle speeds through junction.
 - 11. Ensure good visibility for all road users.
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
 - **a** 2m typically (refer to width calculator)
 - **b** 0.75m recommended (0.5m minimum)
@@ -5912,11 +5907,11 @@ Pole with Stop sign RUS 027 on side f1 **f1**
 
 Varies (RRM 002B shown) **A**
 
-RRM 023 RRM 001 **F** **G**
+RRM 023 RRM 001 **F G**
 
 RRM 036 RRM 004C RRM 006C
 
-RRM 017 **B** **C**
+RRM 017 **B C**
 
 ![](assets/p239-f02.webp)
 
@@ -5940,7 +5935,7 @@ Optional flexible bollard to delineate junction
 
 ![](assets/p240-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. Crossing adjacent to main road, set back between 0-1m.
 - 2. Pedestrian and cyclist priority across side road achieved by implementing a continuous footpath and cycle track arrangement (as shown) or using raised parallel zebra crossing (similar to layout TL 401 but with no set back).
@@ -5952,9 +5947,9 @@ Optional flexible bollard to delineate junction
 - 8. Consider traffic calming measures to achieve slow motor vehicle speeds through junction.
 - 9. Ensure good visibility for all road users.
 
-#### **KEY DIMENSIONS** **KEY FEATURES**
+#### KEY DIMENSIONS KEY FEATURES
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
 ![](assets/p240-f02.webp)
 
@@ -5968,7 +5963,7 @@ RRM 023
 
 RRM 036 RRM 006C
 
-**F** **G**
+**F G**
 
 RRM 017 **B**
 
@@ -5982,7 +5977,7 @@ RRM 004C
 
 M 112
 
-M 116 **D** **E**
+M 116 **D E**
 
 Buff blister tactile
 
@@ -6018,9 +6013,9 @@ Optional flexible bollard to delineate junction
 
 #### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
 - 2m typically (refer to width calculator)
 - b by 5% max. gradient of ramp
@@ -6068,7 +6063,7 @@ Buff blister tactile
 
 ![](assets/p242-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. For situations where a stepped cycle track (60-75mm above road level) crosses a side road with priority.
 - 2. Cycle track typically 60mm below footpath level on approach and level remains constant through the junction (no dipping).
@@ -6080,9 +6075,9 @@ Buff blister tactile
 - 8. Stop line on side road located at rear of footpath. Motorists exit in two stages.
 - 9. Ensure good visibility for all road users.
 
-###### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+###### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-###### **KEY DIMENSIONS** **KEY FEATURES**
+###### KEY DIMENSIONS KEY FEATURES
 
 - **a** 2m typically (refer to DMURS)
 - **b** 2m typically (refer to width calculator)
@@ -6093,7 +6088,7 @@ Pole with Stop sign RUS 027 on side f1 **f1**
 
 - Varies (RRM 002B shown) **A**
 - RRM 023 **B**
-- RRM 117 M 116 **C** **D**
+- RRM 117 M 116 **C D**
 - RRM 001 **E**
 
 RRM 036
@@ -6108,7 +6103,7 @@ Buff blister tactile
 
 ![](assets/p242-f03.webp)
 
-#### **TL405 Stepped Cycle Track Crossing Side Road with Priority**
+#### TL405 Stepped Cycle Track Crossing Side Road with Priority
 
 Perspective view of set back side road crossing
 
@@ -6133,7 +6128,7 @@ Perspective view of set back side road crossing
 
 ![](assets/p244-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. Protected layout for priority junction with cycle facilities on both approach roads.
 - 2. Also suitable if side road does not have dedicated cycle infrastructure but there is a desire to provide protected cycle movements in all directions at the junction or to future-proof the junction for future cycle scheme on the side road.
@@ -6142,7 +6137,7 @@ Perspective view of set back side road crossing
 - 5. Segregated uncontrolled crossings of the main road may be sufficient for a priority junction, depending on traffic volumes (refer to section 4.5.2).
 - 6. Provision of refuge islands is recommended where space permits.
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
 ![](assets/p244-f02.webp)
 
@@ -6159,9 +6154,9 @@ SLOW M 106C
 
 M 112
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
 - Red blister tactile
 - Zebra crossing beacon or sign (Refer to Traffic Signs Manual)
@@ -6287,7 +6282,7 @@ f2 (RUS 027)
 
 ![](assets/p247-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. Two-way cycle track crossing adjacent to main road, set back between 0-1m.
 - 2. Recommended that the main road should have low traffic flows and be a traffic calmed environment. A one-way traffic calmed street is preferable.
@@ -6329,11 +6324,11 @@ RRM 036
 - 3. Single lane approach on side road should be used
 - 9. Ensure good intervisibility between all road users at the crossing point.
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
 ![](assets/p248-f02.webp)
 ![](assets/p248-f03.webp)
@@ -6396,11 +6391,11 @@ F RRM 001
 
 Gap in segregation for cyclists access to/from side road
 
-###### **KEY DIMENSIONS**
+###### KEY DIMENSIONS
 
-###### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+###### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-###### **KEY FEATURES**
+###### KEY FEATURES
 
 ![](assets/p249-f02.webp)
 
@@ -6422,7 +6417,7 @@ Optional protection wands/bollards
 ![](assets/p249-f03.webp)
 ![](assets/p249-f04.webp)
 
-#### **TL411 Cycle Lane Crossing Side Road**
+#### TL411 Cycle Lane Crossing Side Road
 
 Perspective view of set back side road crossing
 
@@ -6448,7 +6443,7 @@ Perspective view of set back side road crossing
 
 ![](assets/p251-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. May be suitable for side road junctions in urban areas where it is considered necessary for cyclists to lose priority. Refer to Section 4.3.3.2 for guidance on cycle priority at side roads.
 - 2. Raised crossing of side road is preferable.
@@ -6460,9 +6455,9 @@ Perspective view of set back side road crossing
 - 8. Consider if advance warning for cyclists is required.
 - 9. Consider pedestrian desire lines on main road and if the provision of a crossing(s) is required.
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY DIMENSIONS** **KEY FEATURES**
+#### KEY DIMENSIONS KEY FEATURES
 
 ![](assets/p251-f02.webp)
 
@@ -6478,7 +6473,7 @@ RRM 017 **E**
 
 M 112
 
-M 114 **B** **C** RRM 001
+M 114 **B C** RRM 001
 
 **f3** Pole with sign RUS 027 on side f3
 
@@ -6517,11 +6512,11 @@ SLOW M 106C
 - B. Consider if advance warning for cyclists is required.
 - Consider pedestrian desire lines on main road and if the provision of a crossing(s) is required.
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
 ![](assets/p252-f02.webp)
 
@@ -6573,7 +6568,7 @@ f3 (RUS 027)
 
 *Pages 253–253*
 
-##### **NOTES:**
+##### NOTES:
 
 ![](assets/p253-f01.webp)
 
@@ -6587,11 +6582,11 @@ f3 (RUS 027)
 - 8. Ensure good inter-visibility between all road users at the junction and crossing point.
 - 9. Consider pedestrian desire lines on main road and if the provision of a crossing(s) is required.
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-##### **KEY DIMENSIONS**
+##### KEY DIMENSIONS
 
-##### **KEY FEATURES**
+##### KEY FEATURES
 
 ![](assets/p253-f02.webp)
 ![](assets/p253-f03.webp)
@@ -6612,9 +6607,9 @@ RRM 017
 
 **f2** Pole with sign RUS 026 on side f2
 
-M 114 RRM 023 **B** **C**
+M 114 RRM 023 **B C**
 
-**b** 1m minimum recommended
+**<sup>b</sup>** 1m minimum recommended
 
 M 112
 
@@ -6642,7 +6637,7 @@ SLOW M 106C
 
 ![](assets/p254-f01.webp)
 
-#### **TL501A Protected Junction**
+#### TL501A Protected Junction
 
 #### Cyclist perspective view crossing the road
 
@@ -6660,7 +6655,7 @@ SLOW M 106C
 
 ![](assets/p255-f02.webp)
 
-#### **TL501A Protected Junction**
+#### TL501A Protected Junction
 
 #### Cyclist perspective view approaching the junction
 
@@ -6693,7 +6688,7 @@ SLOW M 106C
 
 ![](assets/p258-f01.webp)
 
-#### **TL502 Protected Junction - CYCLOPS Layout**
+#### TL502 Protected Junction - CYCLOPS Layout
 
 #### Cyclist perspective view at the junction
 
@@ -6710,7 +6705,7 @@ SLOW M 106C
 
 ![](assets/p259-f02.webp)
 
-#### **TL502 Protected Junction - CYCLOPS Layout**
+#### TL502 Protected Junction - CYCLOPS Layout
 
 Cyclist perspective view crossing the road
 
@@ -6735,7 +6730,7 @@ Cyclist perspective view crossing the road
 ![](assets/p261-f01.webp)
 ![](assets/p261-f02.webp)
 
-#### **TL503 Protected Junction - Full Signal Control**
+#### TL503 Protected Junction - Full Signal Control
 
 Cyclist perspective view approaching the junction
 
@@ -6751,7 +6746,7 @@ Cyclist perspective view approaching the junction
 
 ![](assets/p262-f02.webp)
 
-#### **TL503 Protected Junction - Full Signal Control**
+#### TL503 Protected Junction - Full Signal Control
 
 Cyclist perspective view approaching the junction
 
@@ -6784,11 +6779,11 @@ Cyclist perspective view approaching the junction
 - Overrun areas on corners recommended to reduce speed of turning vehicles.
 - Inner corner radii can be up to 9m in urban areas where frequent larger vehicles are expected.
 
-###### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+###### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-###### **KEY DIMENSIONS**
+###### KEY DIMENSIONS
 
-###### **KEY FEATURES**
+###### KEY FEATURES
 
 ###### TRAFFIC SIGNAL HEADS
 
@@ -6827,7 +6822,7 @@ RTS 007 Primary
 
 Unit (facing cyclist) Push Button Unit
 
-#### **TL504A Protected T-Junction**
+#### TL504A Protected T-Junction
 
 #### Cyclist perspective view approaching the junction
 
@@ -6844,7 +6839,7 @@ Unit (facing cyclist) Push Button Unit
 
 ![](assets/p265-f02.webp)
 
-#### **TL504A Protected T-Junction**
+#### TL504A Protected T-Junction
 
 #### Cyclist perspective view at the junction
 
@@ -6877,7 +6872,7 @@ Unit (facing cyclist) Push Button Unit
 
 ![](assets/p267-f01.webp)
 
-#### **TRAFFIC SIGNAL HEADS**
+#### TRAFFIC SIGNAL HEADS
 
 RTS 001 Primary
 RTS 001 Secondary
@@ -6896,7 +6891,7 @@ Push Button Unit
 
 *Pages 268–270*
 
-###### **NOTES:**
+###### NOTES:
 
 ![](assets/p268-f01.webp)
 
@@ -6910,7 +6905,7 @@ Push Button Unit
 - 8. Ensure enough stacking space is provided to cater for anticipated peak hour volumes of cyclists.
 - 9. Ensure push buttons are accessible to all cyclists (see section 4.4.5).
 
-###### RRM 001 RRM 036 **ROAD MARKINGS (Refer to TSM Chapter 7)** RRM 038 Elephant Feet Markings RRM 017 M 131 RRM 006C **A** **B** **C** **D** RRM 004C **KEY FEATURES** Red blister tactile
+###### RRM 001 RRM 036 **ROAD MARKINGS (Refer to TSM Chapter 7)** RRM 038 Elephant Feet Markings RRM 017 M 131 RRM 006C **A B C D** RRM 004C **KEY FEATURES** Red blister tactile
 
 ![](assets/p268-f02.webp)
 
@@ -6929,7 +6924,7 @@ Push Button Unit
 
 Push Button Unit
 
-#### **TL505 Protected T-Junction - Full Signal Control**
+#### TL505 Protected T-Junction - Full Signal Control
 
 #### Perspective view at the juntion
 
@@ -6938,7 +6933,7 @@ Push Button Unit
 ##### Key Features:
 
 - **1** Protected cycle track.
-- **2** The pedestrian crossing is at the cycle track level. Pedestrians wait for green signal on the footpath.
+- **<sup>2</sup>** The pedestrian crossing is at the cycle track level. Pedestrians wait for green signal on the footpath.
 - **3** Right turn cycle pocket marked out in the cycle track.
 - **4** Traffic island with push button unit and seperate signlas for right turn cyclists.
 - **5** Dedicated cycle crossing with
@@ -6970,13 +6965,13 @@ Push Button Unit
 - Provide dedicated waiting area (1.5m wide) for right turning cyclists within the extents of the elephant's footprint markings as shown.
 - Directional cycle signals provided adjacent to waiting area for right-turning cyclists.
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
 ![](assets/p271-f02.webp)
 
-#### **TRAFFIC SIGNAL HEADS**
+#### TRAFFIC SIGNAL HEADS
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
 A RRM 001 RRM 004C
 B RRM 022 RRM 006C
@@ -7021,7 +7016,7 @@ f2 (P 065)
 
 ![](assets/p272-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. ASLs are primarily intended to allow cyclists to commence their movement ahead of traffic.
 - 2. Should only be used where mixed traffic is a suitable provision (see Table 2.1) or as an interim/temporary measure to improve cycle provision at existing junctions.
@@ -7031,13 +7026,13 @@ f2 (P 065)
 - 6. Mandatory cycle lane recommended on approach to ASLs to enable cyclists to enter the reservoir.
 - 7. Early start recommended for cyclists.
 
-#### **TRAFFIC SIGNAL HEADS**
+#### TRAFFIC SIGNAL HEADS
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
 RTS 001 Primary RTS 001 Secondary RPC 004 Pedestrian Head Push Button Unit RTS 007 Primary C
 
@@ -7071,7 +7066,7 @@ M 131 **E**
 
 ![](assets/p273-f01.webp)
 
-###### **NOTES:**
+###### NOTES:
 
 - 1. For temporary/interim improvement of existing streaming lanes only. Streaming lanes no longer recommended for new infrastructure.
 - 2. Bollards can be added to existing streaming lanes where appropriate to improve the separation between cyclists and motor traffic.
@@ -7080,13 +7075,13 @@ M 131 **E**
 - 5. ASLs not recommended in conjunction with streaming lanes.
 - 6. Where an improved right-turn facility for cyclists is desirable, two-stage right-turn layout (TL 507) can be implemented in conjunction with streaming lanes as an interim/temporary measure.
 
-##### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+##### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-###### **KEY DIMENSIONS**
+###### KEY DIMENSIONS
 
-###### **TRAFFIC SIGNAL HEADS**
+###### TRAFFIC SIGNAL HEADS
 
-###### **KEY FEATURES**
+###### KEY FEATURES
 
 ![](assets/p273-f02.webp)
 ![](assets/p273-f03.webp)
@@ -7097,7 +7092,7 @@ Bollard @ 1.75m to 2m spacing Red blister tactile
 
 ![](assets/p273-f04.webp)
 
-#### **TL509 Cycle Streaming Lanes (legacy junctions only)**
+#### TL509 Cycle Streaming Lanes (legacy junctions only)
 
 Cyclist perspective view approaching the junction
 
@@ -7121,7 +7116,7 @@ Cyclist perspective view approaching the junction
 
 ![](assets/p275-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. Uncontrolled crossing of carriageways with low traffic speeds/volumes (refer to section 4.5.2).
 - 2. Preferred uncontrolled crossing layout as segregation between pedestrians and cyclists is maintained.
@@ -7132,11 +7127,11 @@ Cyclist perspective view approaching the junction
 - 7. Public lighting should be provided at the crossing.
 - 8. Bollards may be considered where access control is required.
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
 ![](assets/p275-f02.webp)
 
@@ -7152,13 +7147,13 @@ Cyclist perspective view approaching the junction
 
 RRM 036 M 115C
 
-RRM 001 RRM 022 **A** **B**
+RRM 001 RRM 022 **A B**
 
-RRM 021 RRM 018C **C** **D**
+RRM 021 RRM 018C **C D**
 
 ![](assets/p275-f03.webp)
 
-RPC 001B RRM 023 **E** **F**
+RPC 001B RRM 023 **E F**
 
 Lighting column
 
@@ -7174,7 +7169,7 @@ Buff blister tactile
 
 ![](assets/p276-f01.webp)
 
-###### **NOTES:**
+###### NOTES:
 
 - 1. Uncontrolled crossing of carriageways with low traffic speeds/volumes (refer to section 4.5.2).
 - 2. Pedestrians and cyclists cross in a shared crossing.
@@ -7186,11 +7181,11 @@ Buff blister tactile
 - 8. Public lighting should be provided at the crossing.
 - 9. Bollards may be considered where access control is required.
 
-###### **KEY DIMENSIONS**
+###### KEY DIMENSIONS
 
-###### **KEY FEATURES**
+###### KEY FEATURES
 
-###### **ROAD MARKINGS** **(Refer to TSM Chapter 7)**
+###### ROAD MARKINGS (Refer to TSM Chapter 7)
 
 - **a** 3m (2m minimum)
 - **b** 5m minimum level approach to road (maximum longitudinal gradient of 2.5%)
@@ -7221,7 +7216,7 @@ Buff blister tactile
 
 Shared area
 
-#### **TL602 Shared Uncontrolled Crossing**
+#### TL602 Shared Uncontrolled Crossing
 
 Perspective view approaching road crossing
 
@@ -7239,7 +7234,7 @@ Perspective view approaching road crossing
 
 ![](assets/p277-f02.webp)
 
-#### **TL602 Shared Uncontrolled Crossing**
+#### TL602 Shared Uncontrolled Crossing
 
 #### Crossing approach from driver perspective
 
@@ -7264,7 +7259,7 @@ Perspective view approaching road crossing
 
 ![](assets/p279-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. Arrangement where busy cycle route crosses a quiet road/street and cyclists are given priority over motor traffic e.g. where a primary cycle route crosses a quiet access street.
 - 2. Only suitable for low speed (≤50 km/h) and low trafficked (≤ 2000 PCU/peak hour) carriageways.
@@ -7273,15 +7268,15 @@ Perspective view approaching road crossing
 - 5. Additional cycle warning signs (W 143) with supplementary plate (P005) to warn motorists of two-way cycle traffic.
 - 6. Ensure good visibility for all road users.
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
 Sign Pole with sign W 143 with P 005 on side f1
 
-- **a** **f1** 1 2m
+- **a f1** 1 2m
 - **b** 3 4m
 
 - RRM 001 **A**
@@ -7289,7 +7284,7 @@ Sign Pole with sign W 143 with P 005 on side f1
 - RPC 001 **C**
   - with Elephant Feet Marking (D)
 - RRM 038
-- Elephant Feet Markings **D**
+- Elephant Feet Markings **<sup>D</sup>**
 
 ![](assets/p279-f02.webp)
 
@@ -7331,11 +7326,11 @@ M 106
 - Recommend that crossing is placed on a raised table.
 - Where an adjoining cycle facility is present (as shown) use continuous footpath on main road and cyclists yield to pedestrians at the crossover.
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-##### **KEY FEATURES**
+##### KEY FEATURES
 
-##### **KEY DIMENSIONS**
+##### KEY DIMENSIONS
 
 - **a** 2m typically (refer to width calculator)
 - **b** 1m 2m
@@ -7388,7 +7383,7 @@ Red blister tactile
 
 ![](assets/p281-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. Suitable in speed limits up to 50 km/h, depending on traffic volumes (refer to section 4.5.2)
 - 2. Provides shared controlled crossing of carriageway.
@@ -7400,9 +7395,9 @@ Red blister tactile
 - 8. Corduroy tactile paving should be provided on footpaths approaching shared space.
 - 9. Bollards may be considered where access control is required.
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
 - Optional bollard with sign RUS 058 on side f1 **f1**
 - Optional bollard with sign RUS 001 on side f2 **f2**
@@ -7411,17 +7406,17 @@ Red blister tactile
 - **f4** Sign Pole with sign RUS 058CR on side f4
 - Shared area
 - Zebra crossing beacon or sign (Refer to Traffic Signs Manual)
-- Red blister tactile **F**
+- Red blister tactile **<sup>F</sup>**
 
-- **a** Minimum 1.5m spacing between bollards. Preferably, edge bollards are just off paved area
-- **b** 5m minimum level approach to road (maximum longitudinal gradient of 2.5%)
+- **<sup>a</sup>** Minimum 1.5m spacing between bollards. Preferably, edge bollards are just off paved area
+- **<sup>b</sup>** 5m minimum level approach to road (maximum longitudinal gradient of 2.5%)
 - **c** 2m typically (refer to width calculator)
 - **d** 1m 2m
-- **e** Distance determined by 5% max. gradient of ramp
+- **<sup>e</sup>** Distance determined by 5% max. gradient of ramp
 - **f** 0.5m
 - **g** 4m minimum
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
 - RRM 001 **A**
 - RRM 022 **B**
@@ -7461,9 +7456,9 @@ M 115C
 - Consider presence detection for cyclists and/or pedestrians
 - 10. Bollards may be considered where access control is required.
 
-###### **KEY DIMENSIONS**
+###### KEY DIMENSIONS
 
-###### **KEY FEATURES**
+###### KEY FEATURES
 
 ###### TRAFFIC SIGNAL HEADS
 
@@ -7505,7 +7500,7 @@ Push Button Unit 📢 (facing cyclist)
 
 ![](assets/p282-f05.webp)
 
-#### **TL606 Signalised Parallel Crossing**
+#### TL606 Signalised Parallel Crossing
 
 #### Cyclist perspective view approaching road crossing
 
@@ -7522,7 +7517,7 @@ Push Button Unit 📢 (facing cyclist)
 
 ![](assets/p283-f02.webp)
 
-#### **TL606 Signalised Parallel Crossing**
+#### TL606 Signalised Parallel Crossing
 
 Crossing approach from driver perspective
 
@@ -7548,7 +7543,7 @@ Crossing approach from driver perspective
 
 ![](assets/p285-f01.webp)
 
-###### **NOTES:**
+###### NOTES:
 
 - 1. Shared crossing facility refer to section 4.5 for guidance on suitable locations for use.
 - 2. Suitable for carriageways with speed limits up to 60 km/h.
@@ -7560,11 +7555,11 @@ Crossing approach from driver perspective
 - 8. Presence detection for pedestrians and cyclists is recommended.
 - 9. Bollards may be considered where access control is required.
 
-###### **KEY DIMENSIONS**
+###### KEY DIMENSIONS
 
-###### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+###### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-###### **KEY FEATURES**
+###### KEY FEATURES
 
 - **a** 2m typically (refer to width calculator)
 - **b** 5m minimum level approach to road (maximum longitudinal gradient of 2.5%)
@@ -7582,7 +7577,7 @@ Crossing approach from driver perspective
 - **f2** Optional bollard with sign RUS 001 on side f2
 - Sign pole with sign RUS 058 on side f1 **f1**
 
-###### **TRAFFIC SIGNAL HEADS**
+###### TRAFFIC SIGNAL HEADS
 
 ![](assets/p285-f03.webp)
 ![](assets/p285-f04.webp)
@@ -7593,7 +7588,7 @@ Shared area
 
 Red blister tactile
 
-#### **TL607 Toucan Crossing**
+#### TL607 Toucan Crossing
 
 #### Perspective view approaching road crossing
 
@@ -7610,7 +7605,7 @@ Red blister tactile
 
 ![](assets/p286-f02.webp)
 
-#### **TL607 Toucan Crossing**
+#### TL607 Toucan Crossing
 
 #### Crossing approach from driver perspective
 
@@ -7643,11 +7638,11 @@ Red blister tactile
 - 5. Radii will depend on cycle design speed (see section 4.1.2).
 - 6. Ensure push buttons are accessible to all cyclists (see section 4.4.5).
 
-##### **TRAFFIC SIGNAL HEADS**
+##### TRAFFIC SIGNAL HEADS
 
-##### **KEY DIMENSIONS**
+##### KEY DIMENSIONS
 
-##### **KEY FEATURES**
+##### KEY FEATURES
 
 #### ROAD MARKINGS (Refer to TSM Chapter 7)
 
@@ -7687,7 +7682,7 @@ Elephant Feet Markings
 
 287
 
-#### **TL701 Protected Roundabout with Cycle Priority**
+#### TL701 Protected Roundabout with Cycle Priority
 
 Cyclist perspective view approaching roundabout
 
@@ -7704,7 +7699,7 @@ Cyclist perspective view approaching roundabout
 ![](assets/p290-f01.webp)
 ![](assets/p290-f02.webp)
 
-#### **TL701 Protected Roundabout with Cycle Priority**
+#### TL701 Protected Roundabout with Cycle Priority
 
 Cyclist perspective view approaching roundabout crossing
 
@@ -7730,7 +7725,7 @@ Cyclist perspective view approaching roundabout crossing
 
 ![](assets/p292-f01.webp)
 
-#### **TL702 Protected Roundabout without Cycle Priority**
+#### TL702 Protected Roundabout without Cycle Priority
 
 #### Cyclist perspective view approaching roundabout
 
@@ -7748,7 +7743,7 @@ Cyclist perspective view approaching roundabout crossing
 ![](assets/p293-f01.webp)
 ![](assets/p293-f02.webp)
 
-#### **TL702 Protected Roundabout without Cycle Priority**
+#### TL702 Protected Roundabout without Cycle Priority
 
 Cyclist perspective view at uncontrolled crossing
 
@@ -7782,7 +7777,7 @@ Cyclist perspective view at uncontrolled crossing
 
 ![](assets/p296-f01.webp)
 
-#### **TL704 Compact Roundabout with Mixed Traffic**
+#### TL704 Compact Roundabout with Mixed Traffic
 
 #### Cyclist perspective view approaching roundabout
 
@@ -7799,7 +7794,7 @@ Cyclist perspective view at uncontrolled crossing
 
 ![](assets/p297-f02.webp)
 
-#### **TL704 Compact Roundabout with Mixed Traffic**
+#### TL704 Compact Roundabout with Mixed Traffic
 
 #### Perspective view at the roundabout
 

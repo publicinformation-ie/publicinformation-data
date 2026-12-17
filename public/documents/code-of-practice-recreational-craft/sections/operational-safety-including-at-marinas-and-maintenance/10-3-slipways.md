@@ -13,7 +13,7 @@
 
 ![](assets/p158-f01.webp)
 
-## **10.3 Slipways**
+## 10.3 Slipways
 
 - Report any safety concerns regarding the condition of the slipway to the owners.
 - Keep slipways clear of obstruction for other users by removing vehicles, trailers, trolleys, dinghies and other gear.

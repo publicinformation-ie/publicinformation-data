@@ -38,7 +38,6 @@
 | LASNTG | Local Authority Services National Training Group |
 | LGMA | Local Government Management Agency |
 | MATS | Metropolitan Area Transport Plan |
-|  |  |
 
 | NDP | National Development Plan |
 | --- | --- |

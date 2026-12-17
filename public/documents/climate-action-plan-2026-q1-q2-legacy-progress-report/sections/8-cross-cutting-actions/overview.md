@@ -1,6 +1,6 @@
 # Cross-cutting actions
 
-Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Several Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all crosscutting actions due for reporting is at Appendix 1.
+Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Several Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all cross-cutting actions due for reporting is at Appendix 1.
 
 In total, 2 of the 25 remaining cross-cutting legacy actions were completed this quarter. These include the publication of Ireland's second Whole of Government Circular Economy Strategy (see case study), and the publication of the Decarbonising Zones (DZs) Advisory Group annual report outlining progress, and opportunities and challenges faced by Local Authorities in implementing such activity.
 
@@ -21,7 +21,7 @@ To keep up to date with the Government's Climate Action Initiatives, subscribe t
 ![](assets/p024-f01.webp)
 ![](assets/p025-f01.webp)
 
-### **Legacy Actions**
+### Legacy Actions
 
 - Publish the Public Sector 2024 building decarbonisation roadmap
 - Publish a 2nd whole- of-Government Circular Economy Strategy
@@ -32,7 +32,7 @@ To keep up to date with the Government's Climate Action Initiatives, subscribe t
 - Enact legislation for Marine Protected Areas
 - Update climate action roadmaps by all public bodies
 
-## **Total GHG emissions data** 10,000 20,000 30,000 40,000 50,000 60,000 70,000 80,000 1990 2005 2024 **Kilotonnes** **CO****2eq** Energy Industries Residen�al Manufacturing Combus�on Commercial Services Public Services Transport Industrial Processes F-Gases Agriculture Waste
+## **Total GHG emissions data** 10,000 20,000 30,000 40,000 50,000 60,000 70,000 80,000 1990 2005 2024 **Kilotonnes CO2eq** Energy Industries Residen�al Manufacturing Combus�on Commercial Services Public Services Transport Industrial Processes F-Gases Agriculture Waste
 
 ![](assets/p025-f02.webp)
 ![](assets/p025-f03.webp)

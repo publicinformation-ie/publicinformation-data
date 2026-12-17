@@ -27,9 +27,9 @@ Everyone on board should know where the flares are stored and how to use them.
 ![](assets/p192-f01.webp)
 ![](assets/p192-f02.webp)
 
-**Operating Instructions**  **are printed on all flares**  **- always read them**  **prior to firing!**
+**Operating Instructions are printed on all flares - always read them prior to firing!**
 
-**Do not operate**  **flares when a Rescue**  **Helicopter is in the**  **immediate vicinity**  **always follow the pilot's**  **instructions.**
+**Do not operate flares when a Rescue Helicopter is in the immediate vicinity always follow the pilot's instructions.**
 
 ![](assets/p192-f03.webp)
 ![](assets/p192-f04.webp)

@@ -17,7 +17,7 @@
 - Navigation Lights (if operating during darkness or after sunset).
 - Suitable lifejackets/PFDs should be worn at all times.
 
-## **Recommended Equipment:**
+## Recommended Equipment:
 
 - Navigation Lights (for operation during darkness).
 - A bailer.
@@ -34,7 +34,7 @@
 - Life buoys.
 - Ample fuel to cover the voyage.
 
-## **Rowing Equipment and fittings:**
+## Rowing Equipment and fittings:
 
 - Oars should be well maintained and structurally sound.
 - Tillers/rudders should be structurally sound, including fixings and rope or tiller handle.
@@ -42,7 +42,7 @@
 - Hatch covers, where required, must be fitted, sealed and secured.
 - Foot and heel restraints should be structurally sound and fitted with a quick release mechanism in case of an emergency.
 
-## **Safety Boats should:**
+## Safety Boats should:
 
 ▪ Be quick, manoeuvrable, and stable and should never create an excessive wash which will impact on
 
@@ -57,7 +57,7 @@ The Irish Coastal Rowing Federation is a governing body for coastal rowing in Ir
 - Boat Launching and Recovery, including how to launch and recover a boat in unfavourable or deteriorating conditions
 - Crew Changeovers.
 
-## **8.6 National Associations**
+## 8.6 National Associations
 
 Rowing Ireland is the National Governing Body for rowing in Ireland and represents over 100 Clubs across Ireland (See Appendix 10 for contact details).
 

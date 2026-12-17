@@ -75,9 +75,6 @@ Table 15.7 – 2024 Actions
 | TR/24/19 (TF) | Advance PSO electric bus fleet procurement, including depot charging upgrades |
 | TR/24/20 (TF) | Identify measures to improve sustainability of School Transport Scheme, informed by Phase 3 review |
 | TR/24/21 | Ongoing delivery of Destination Charge Point Scheme, including sports clubs and community facilities. |
-
-| Action Number | Action |
-| --- | --- |
 | TR/24/22 | Roll out of key elements of EV Infrastructure Strategy |
 | TR/24/23 (NR) | Review financial and taxation incentives to further the transition of energy efficient vehicle fleets, considering actions to support and deliver a just and equitable EV transition |
 | TR/24/24 | Implement the measures in the Renewable Transport Fuel Policy Statement 2023-2025 |

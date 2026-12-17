@@ -95,9 +95,8 @@ Light Blue 2024 High-Level Action
 
 #### Glossary of Acronyms
 
-|  |  |
-| --- | --- |
 | CRU | Commission for Regulation of Utilities |
+| --- | --- |
 | C&V | Community and Voluntary |
 | DART | Dublin Area Rapid Transit |
 | DAFM | Department of Agriculture, Food and Marine |
@@ -208,7 +207,7 @@ Graphic from page 6
 | LAWPRO | Local Authority Waters Programme |
 | LDA | Land Development Agency |
 | LEU | Large Energy User |
-| LGV | Large Goods Vehicle | | | |
+| LGV | Large Goods Vehicle |
 | MAC | Maritime Area Consent |
 | MACC | Marginal Abatement Cost Curve |
 | MCCS | Midlands Carbon Capture Study |
@@ -264,7 +263,7 @@ Graphic from page 6
 
 *Pages 10–13*
 
-#### **Key Heading: Research and Innovation**
+#### Key Heading: Research and Innovation
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -285,7 +284,7 @@ Graphic from page 6
 
 *Pages 13–14*
 
-#### **Key Heading: Unallocated Emissions Savings**
+#### Key Heading: Unallocated Emissions Savings
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -325,7 +324,7 @@ Graphic from page 6
 
 **Theme: Delivering a Just Transition in the Midlands Region**
 
-##### **Measures: Tailored Funding Interventions**
+##### Measures: Tailored Funding Interventions
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -337,9 +336,7 @@ Graphic from page 6
 | JM/24/4 | Support the restoration and rehabilitation of degraded peatlands | Identify interventions to support the restoration and rehabilitation of degraded peatland sites including fens, raised and blanket bogs and other wetland types | Engagement with stakeholders to support preparation of restoration and rehabilitation plans | Q4 2024 | NPWS | Landowners, farmers, SMEs, Local community development groups, amenity users, former peat communities |
 | JM/24/5 | Support research, knowledge transfer and monitoring activities on rewetting measures for farmed peat soils through the Midlands Carbon Catchment Study | Midlands Carbon Catchment Study consortium appointment process | Consortium appointed to deliver on the objectives of the MCCS | Q4 2024 | DAFM | Landowners, farmers |
 | JM/24/6 | Support regeneration, repurposing and sustainable development of walking and cycling tracks and trails, and waterways | Design, ensure regulatory compliance and implement schemes | Completion of the 'development phase' across a number of potential locations and submission of applications for evaluations for the delivery phase of trails | Q4 2024 | Fáilte Ireland (Reporting lead: DTCAGSM) | DECC, EMRA, DTCAGSM |
-
 | JM/24/7 | Support decarbonisation of public local bus routes | Identification of new electric charging infrastructure in key location(s) in the Territory for the provision of new electric buses | Assessment of potential routes, buses and charging locations to determine the optimal arrangement for decarbonisation | Q4 2024 | D/Transport, NTA | Bus operators, transport users, former peat communities |
-| --- | --- | --- | --- | --- | --- | --- |
 | JM/24/8 | Support decarbonisation of fleet for private bus operators | Provide supports for the decarbonisation of private bus fleets in the EUJTF territory to move to electric vehicles | Engage with private bus operators in the provision of expert advice and potential supports for specific aspects of electrification | Q4 2024 | D/Transport, NTA | Owners and operators of private bus services, former peat communities and transport users |
 | JM/24/9 | Provide publicly accessible vehicle charge point infrastructure at community facilities in the region | Provide the infrastructure works (civil and electrical work) and the installation of the electric vehicle charging points at selected locations | Community facility sites approved for infrastructure works and installation of charge point infrastructure | Q4 2024 | D/Transport, ZEVI | Owners, operators and users of community buildings |
 
@@ -362,9 +359,9 @@ Measure: Delivering an inclusive programme of engagement at the national, region
 | CZ/24/1 | Support climate literacy through formal education (primary and post-primary education) | Commence phased introduction of a new Leaving Certificate (Established) subject–Climate Action and Sustainable Development | Climate Action and Sustainable Development as a Leaving Certificate (Established) subject | Q4 2024 | D/Education | DECC, An Taisce |
 | CZ/24/2 | Support climate literacy through formal education (higher education courses) | Embed learning for sustainability/ climate in higher education courses through relevant HCI Pillar 3 projects | New courses and microcredentials in sustainability established in 2023/24 academic year | Q4 2024 | HEA (Reporting lead: DFHERIS) | DFHERIS, HEIs |
 
-##### **Theme: Research and Evaluation**
+##### Theme: Research and Evaluation
 
-##### **Measure: Delivering robust system to measure climate action at all levels**
+##### Measure: Delivering robust system to measure climate action at all levels
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -391,7 +388,7 @@ Measure: Delivering an inclusive programme of engagement at the national, region
 
 **Measures: Increase climate literacy in the public sector as key driver of public sector leadership**
 
-#### **Actions**
+#### Actions
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -415,7 +412,7 @@ Measure: Delivering an inclusive programme of engagement at the national, region
 
 #### CP │Carbon Pricing and Cross-cutting Policies
 
-##### **Measures: Expenditure and Taxation Policies**
+##### Measures: Expenditure and Taxation Policies
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -441,7 +438,7 @@ Measure: Delivering an inclusive programme of engagement at the national, region
 
 50% renewable electricity share of demand.
 
-1.3 MtCO2eq.
+1.3 MtCO<sub>2</sub>eq.
 
 **Accelerate Renewable Energy Generation**
 
@@ -481,7 +478,7 @@ plus) in place
 
 | Theme: | 2025 KPI: | 2025 Abatement Potential: |
 | --- | --- | --- |
-| Demand Management | Demand side flexibility 15-20% | 0.86 MtCO2eq. | |
+| Demand Management | Demand side flexibility 15-20% | 0.86 MtCO<sub>2</sub>eq. |
 | Demand Management | Zero carbon demand growth |  |
 
 #### Measure: Demand Management
@@ -501,21 +498,21 @@ plus) in place
 
 *Pages 35–37*
 
-**Theme:**  **Carbon-neutral Heating**  2025 KPI: 50-55% share of carbon neutral heating in total fuel demand1 2025 Abatement Potential: 0.6 MtCO2eq.  **Measure: Carbon-neutral Heating** **Actions** Action Number Actions Steps necessary for delivery Output Timeline Lead Stakeholders **IN/24/2** **Implement the**  **Decarbonisation**  **Roadmap for Industrial**  **Heat based on the**  **recommendations of**  **the SEAI National Heat**  **Study, including actions**  **to accelerate and drive**  **system-wide delivery**  **of industrial heat**  **decarbonisation** As per headline Action Implementation of roadmap actions Q3 2024 DETE DECC, SEAI
+**Theme: Carbon-neutral Heating**  2025 KPI: 50-55% share of carbon neutral heating in total fuel demand<sup>1</sup> 2025 Abatement Potential: 0.6 MtCO2eq.  **Measure: Carbon-neutral Heating Actions** Action Number Actions Steps necessary for delivery Output Timeline Lead Stakeholders **IN/24/2 Implement the Decarbonisation Roadmap for Industrial Heat based on the recommendations of the SEAI National Heat Study, including actions to accelerate and drive system-wide delivery of industrial heat decarbonisation** As per headline Action Implementation of roadmap actions Q3 2024 DETE DECC, SEAI
 
-1 Carbon neutral heating includes substitution of fossil-fuel heating (e.g., electrification and biomass) and excludes the use of zero-emission gas (e.g., biomethane blending). The abatement figure is updated as a correction to the CAP23 abatement potential to reflect the abatement potential related to a 50-55% share of carbon neutral heating in total fuel demand.
+<sup>1</sup> Carbon neutral heating includes substitution of fossil-fuel heating (e.g., electrification and biomass) and excludes the use of zero-emission gas (e.g., biomethane blending). The abatement figure is updated as a correction to the CAP23 abatement potential to reflect the abatement potential related to a 50-55% share of carbon neutral heating in total fuel demand.
 
 ##### 2025 KPI:
 
 ##### 2025 Abatement Potential:
 
-#### **Theme:** **Construction Materials**
+#### Theme: Construction Materials
 
 Decrease embodied carbon in construction materials produced and used in Ireland by 10%
 
 0.4 MtCO2eq.
 
-##### **Measure: Construction Materials**
+##### Measure: Construction Materials
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -527,9 +524,9 @@ Decrease embodied carbon in construction materials produced and used in Ireland 
 
 Theme:
 
-At least 1 TWh consumption of zero emission gas for industrial heating2
+At least 1 TWh consumption of zero emission gas for industrial heating<sup>2</sup>
 
-0.2 MtCO2eq.
+0.2 MtCO<sub>2</sub>eq.
 
 Increasing Use of Zero-emission Gas
 
@@ -540,7 +537,7 @@ Increasing Use of Zero-emission Gas
 | IN/24/7 | Enterprise agencies will support their clients in implementing the use of zero-emission gas | As per headline Action | Range of supports e.g. provision of funding provided for renewable gas projects in the manufacturing sector | Q4 2024 | EI, IDA, (Reporting lead: DETE) | DETE |
 | IN/24/8 | Develop a work programme for\nimplementing the National Hydrogen Strategy, and ensure appropriate governance arrangements are in place for its delivery | Develop implementation plan for green hydrogen | Implementation Plan published and Governance Arrangements in place | Q2 2024 | DECC | Hydrogen Working Group Members |
 
-2 KPI is updated since publication of CAP23 to reflect new targets set by the biomethane strategy from 1.2 TWh in CAP23 to 1.0 TWh in CAP24.
+<sup>2 </sup>KPI is updated since publication of CAP23 to reflect new targets set by the biomethane strategy from 1.2 TWh in CAP23 to 1.0 TWh in CAP24.
 
 ## BE │Built Environment
 
@@ -551,7 +548,6 @@ Increasing Use of Zero-emission Gas
 | Theme: Standards & Regulations | 2025 KPI: All new dwellings designed and constructed to Nearly Zero Energy Building (NZEB) standard 170,000 new dwellings using heat pumps | 2025 Abatement Potential: 0.3 MtCO eq. 2 |
 | --- | --- | --- |
 | Measure: Standards and Regulations |  |  |
-|  |  |  |
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -561,19 +557,19 @@ Increasing Use of Zero-emission Gas
 
 ##### 2025 Abatement Potential:
 
-##### **Theme:**
+##### Theme:
 
 Equivalent of 120,000 dwellings retrofitted to BER B2 cost optimal or carbon equivalent
 
 0.9 MtCO2eq.
 
-##### **National Residential Retrofit Plan**
+##### National Residential Retrofit Plan
 
 Note: abatement potential and KPIs are shared by all four measures
 
 45,000 existing dwellings using heat pumps
 
-##### **Measure: Driving Demand and Activity**
+##### Measure: Driving Demand and Activity
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -590,7 +586,7 @@ Note: abatement potential and KPIs are shared by all four measures
 
 ##### 2025 Abatement Potential:
 
-##### **Theme:**
+##### Theme:
 
 Equivalent of 120,000 dwellings retrofitted to BER B2 cost optimal or carbon equivalent
 
@@ -602,7 +598,7 @@ Note: abatement potential and KPIs are shared by all four measures
 
 45,000 existing dwellings using heat pumps
 
-##### **Measure: Supply Chain, Skills & Standards**
+##### Measure: Supply Chain, Skills & Standards
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -612,7 +608,7 @@ Note: abatement potential and KPIs are shared by all four measures
 
 | Theme: Decarbonisation of Residential Heating | | | 2025 KPI: Reduction of demand due to energy efficiency responses to mitigate reliance on fossil fuels |  | 2025 Abatement Potential: 0.7 MtCO eq. 2 | |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Measure: Demand Reduction | | | | | | |
+|  | Measure: Demand Reduction | | | | | |
 | Actions |  |  |  |  |  |  |
 | Action Number | Actions | Steps Necessary for Delivery | Output Timeline | | Lead | Stakeholders |
 | BE/24/11 | Promotion of initiatives aimed at reducing residential energy consumption | Awareness campaigns | Dissemination of information on reducing home energy use including advice on optimum use of home heating systems and domestic appliances | Q4 2024 | DECC | - |
@@ -633,7 +629,7 @@ Up to 0.8 TWh of District Heating
 
 (Note: shared across Residential and Commercial sectors)
 
-##### **Measure: District Heating**
+##### Measure: District Heating
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -647,7 +643,7 @@ Up to 0.8 TWh of District Heating
 
 | Theme: Decarbonisation of Heating | | 2025 KPI: N/A | | 2025 Abatement Potential: N/A | |
 | --- | --- | --- | --- | --- | --- |
-|  | Measure: Geothermal | | | | | | |
+|  | Measure: Geothermal | | | | |
 | Actions |  |  |  |  |  |  |
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | BE/24/17 | Publish general scheme of a bill to provide the legislative basis for the regulation of geothermal energy | Detailed research and consultation, including with the Geothermal Energy Advisory Group (GEAG), Office of the Attorney General and Office of the Parliamentary Counsel (OPC) | Publication of the general scheme of a bill | Q4 2024 | DECC | GEAG, AGO, OPC |
@@ -658,7 +654,7 @@ Up to 0.8 TWh of District Heating
 
 ##### 2025 Abatement Potential:
 
-##### **Theme:**
+##### Theme:
 
 Support the delivery of savings of 0.375MtCO2eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
 
@@ -668,7 +664,7 @@ Support the delivery of savings of 0.375MtCO2eq. in public and commercial buildi
 
 Note: abatement potential and KPIs are shared by all four measures (Commercial Sector, Public Sector Building Stock Plans, Public Sector Retrofit and Public Sector Leading by Example)
 
-##### **Measure: Commercial Sector**
+##### Measure: Commercial Sector
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -681,17 +677,17 @@ Annex of Actions
 
 ##### 2025 Abatement Potential:
 
-##### **Theme:**
+##### Theme:
 
 Support the delivery of savings of 0.375 MtCO2eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
 
 0.375 MtCO2eq.
 
-**Decarbonisation of Public and Commercial**  **Heating**
+**Decarbonisation of Public and Commercial Heating**
 
 Note: abatement potential and KPIs are shared by all four measures (Commercial Sector, Public Sector Building Stock Plans, Public Sector Retrofit and Public Sector Leading by Example)
 
-##### **Measure: Public Sector Building Stock Decarbonisation Implementation & Co-ordination Plan**
+##### Measure: Public Sector Building Stock Decarbonisation Implementation & Co-ordination Plan
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -701,17 +697,17 @@ Note: abatement potential and KPIs are shared by all four measures (Commercial S
 
 ##### 2025 Abatement Potential:
 
-##### **Theme:**
+##### Theme:
 
 Support the delivery of savings of 0.375MtCO2eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
 
 0.375 MtCO2eq.
 
-##### **Decarbonisation of Public and Commercial Heating**
+##### Decarbonisation of Public and Commercial Heating
 
 Note: abatement potential and KPIs are shared by all four measures (Commercial Sector, Public Sector Building Stock Plans, Public Sector Retrofit and Public Sector Leading by Example)
 
-##### **Measure: Public Sector Retrofit**
+##### Measure: Public Sector Retrofit
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -723,11 +719,11 @@ Note: abatement potential and KPIs are shared by all four measures (Commercial S
 
 ##### Theme:
 
-Support the delivery of savings of 0.375 MtCO2eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
+Support the delivery of savings of 0.375 MtCO<sub>2</sub>eq. in public and commercial buildings and enable switch to alternative sources of heating such as district heating and renewable gases
 
-0.375 MtCO2eq.
+0.375 MtCO<sub>2</sub>eq.
 
-#### **Decarbonisation of Public and Commercial** **Heating**
+#### Decarbonisation of Public and Commercial Heating
 
 Note: abatement potential and KPIs are shared by all four measures (Commercial Sector, Public Sector Building Stock Plans, Public Sector Retrofit and Public Sector Leading by Example)
 
@@ -750,7 +746,7 @@ Note: abatement potential and KPIs are shared by all four measures (Commercial S
 
 ##### 2025 Abatement Potential:
 
-##### **Theme:**
+##### Theme:
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
@@ -758,7 +754,7 @@ Included in Basket of Sustainable Transport/Demand Management Measures: 0.7 MtCO
 
 **Horizontal/Cross-cutting**
 
-##### **Measure: Enhanced Governance & Accelerating Implementation**
+##### Measure: Enhanced Governance & Accelerating Implementation
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -772,15 +768,15 @@ Included in Basket of Sustainable Transport/Demand Management Measures: 0.7 MtCO
 
 ##### 2025 Abatement Potential:
 
-##### **Theme:**
+##### Theme:
 
 ##### Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
 Included in Basket of Sustainable Transport/Demand Management Measures: 0.7 MtCO2eq.
 
-##### **Horizontal/Cross-cutting**
+##### Horizontal/Cross-cutting
 
-##### **Measure: Communications Strategy**
+##### Measure: Communications Strategy
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -790,15 +786,15 @@ Included in Basket of Sustainable Transport/Demand Management Measures: 0.7 MtCO
 
 ##### 2025 Abatement Potential:
 
-##### **Theme:**
+##### Theme:
 
 ##### Reduction in Total Vehicle Kilometres and Fuel Usage, Commercial Vehicle Targets
 
 Abatement is distributed across all key decarbonisation channels: HGV + LGV combined: 0.14 MtCO2eq.
 
-##### **Horizontal/Cross-Cutting**
+##### Horizontal/Cross-Cutting
 
-##### **Measure: Haulage and Logistics**
+##### Measure: Haulage and Logistics
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -808,7 +804,7 @@ Abatement is distributed across all key decarbonisation channels: HGV + LGV comb
 | cert syst cou med for d and | establish a national ertification/accreditation ystem for eco-driving ourses and consider echanisms and incentives or operators to adopt and maintain eco-driving cractises | Completion of procurement for qualified supplier to prepare standard. Acceptance of that standard by the Department | National Certification/ Accreditation system established | Q3 2024 | D/Transport | RSA, FTAI, IRHA |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
-| Theme: Avoid | | | 2025 KPI: Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips | | 2025 Abatement Potential: Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 MtCO2eq. | |
+| Theme: Avoid | | | 2025 KPI: Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips | | 2025 Abatement Potential: Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 MtCO<sub>2</sub>eq. | |
 | --- | --- | --- | --- | --- | --- | --- |
 | Measure: S | Measure: Strategic Transport Planning | | | | | |
 | Actions | | |  |  |  |  |
@@ -829,7 +825,7 @@ Included in Basket of Sustainable Transport /
 
 Shift
 
-Demand Management Measures: 0.7 MtCO2eq.
+Demand Management Measures: 0.7 MtCO<sub>2</sub>eq.
 
 #### Measure: Active Travel Infrastructure Programme
 
@@ -841,7 +837,7 @@ Demand Management Measures: 0.7 MtCO2eq.
 
 ##### 2025 KPI:
 
-##### **Theme:**
+##### Theme:
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
@@ -851,7 +847,7 @@ Included in Basket of Sustainable Transport
 
 Demand Management Measures: 0.7 MtCO2eq.
 
-##### **Measure: Major Public Transport Infrastructure Programme**
+##### Measure: Major Public Transport Infrastructure Programme
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -862,9 +858,9 @@ Demand Management Measures: 0.7 MtCO2eq.
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Rail Review (SRR) |  |  |  |  |  |
 
-##### **Theme:** **Shift** 2025 KPI: Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips 2025 Abatement Potential: Included in Basket of Sustainable Transport / Demand Management Measures: 0.7 MtCO2eq.
+##### **Theme: Shift** 2025 KPI: Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips 2025 Abatement Potential: Included in Basket of Sustainable Transport / Demand Management Measures: 0.7 MtCO2eq.
 
-##### **Measure: Public Transport Services and Escort to Education Journeys**
+##### Measure: Public Transport Services and Escort to Education Journeys
 
 | Actions |  | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -896,7 +892,7 @@ Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 MtC
 
 **Shift**
 
-##### **Measure: Smart, Shared and Integrated Mobility**
+##### Measure: Smart, Shared and Integrated Mobility
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -909,7 +905,6 @@ Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 MtC
 
 | Theme: |
 | --- |
-|  |
 
 Increasing Biofuels Blend Rates to E10/B12
 
@@ -917,7 +912,7 @@ Increasing Biofuels Blend Rates to E10/B12
 
 **Improve**
 
-##### **Measure: Decarbonising Public Transport & School Transport Services**
+##### Measure: Decarbonising Public Transport & School Transport Services
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -932,7 +927,7 @@ Increasing Biofuels Blend Rates to E10/B12
 |  | 300 PSO bus EVs, |  |
 |  | expansion of electrified rail services |  |
 
-##### **Measure: EV Charging Infrastructure Strategy & ZEVI work programme**
+##### Measure: EV Charging Infrastructure Strategy & ZEVI work programme
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -945,7 +940,7 @@ Increasing Biofuels Blend Rates to E10/B12
 | --- | --- | --- |
 | Improve | Increasing Biofuels Blend Rates to E10/ B12 | 0.53 MtCO eq. 2 |
 
-##### **Measure: Renewable Fuels for Transport**
+##### Measure: Renewable Fuels for Transport
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -968,7 +963,7 @@ Increasing Biofuels Blend Rates to E10/B12
 
 Measure: Reducing chemical N use and use of low emission chemical fertilisers
 
-2025 Abatement Potential for Measure: 0.75-0.9 MtCO2eq.
+2025 Abatement Potential for Measure: 0.75-0.9 MtCO<sub>2</sub>eq.
 
 Reduce Chemical N Use to a maximum of 330,000 tonnes
 
@@ -983,13 +978,13 @@ Target 80 - 90 % uptake of inhibited urea on grassland farms
 | --- | --- | --- | --- | --- | --- | --- |
 | AG/24/12 | Implementation of the Common Agricultural Policy Strategic Plan (CSP) | Establishment of multispecies and clover swards Continue to enforce requirements under the Nitrates Action Programme Continue to enforce requirements under ACRES Provide support for the production of legumes, which play an important role in fixing nitrogen from the atmosphere resulting in reduced chemical nitrogen fertiliser usuage | Funding through the Eco-Scheme, ACRES Scheme and Protein Aid Scheme | Q4 2024 | DAFM | Teagasc, DHLGH, Ag. Consultants, Industry |
 
-##### **Theme: Husbandry Practices**
+##### Theme: Husbandry Practices
 
 ##### 2025 KPI:
 
 2025 Abatement Potential for Measure: 0.68 MTCO2eq.
 
-**Measure: Reduce Greenhouse Gas Emissions from the**  **bovine herd**
+**Measure: Reduce Greenhouse Gas Emissions from the bovine herd**
 
 Target Finishing Age of 24-25 Months
 
@@ -1003,13 +998,13 @@ Reduce age at first calving of suckler beef cows
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Arrange appropriate knowledge transfer activities around the demonstrations |  |  |  |  |  |
 
-##### **Theme: Diversification**
+##### Theme: Diversification
 
 ##### 2025 KPI:
 
 2025 Abatement Potential for Measure: 1.4 MTCO2eq.
 
-**Measure: Expanding the indigenous biomethane sector through**  **anaerobic digestion, increasing the area under tillage and**  **increasing the level of Organic Farming**
+**Measure: Expanding the indigenous biomethane sector through anaerobic digestion, increasing the area under tillage and increasing the level of Organic Farming**
 
 Production of 1 TWh of Biomethane by 2025
 
@@ -1019,7 +1014,7 @@ Target up to 360,000 ha of tillage
 
 Target of up to 250kha of Organic Farming
 
-##### **2023 – 2025 Actions**
+##### 2023 – 2025 Actions
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1045,7 +1040,7 @@ Target of up to 250kha of Organic Farming
 | --- |
 | Targets |
 
-##### **Measure:**
+##### Measure:
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1063,7 +1058,6 @@ Target of up to 250kha of Organic Farming
 |  |  |  |
 | --- | --- | --- |
 |  | Theme: Marine Environment |  |
-|  |  |  |
 
 **Measures: Support the new state-led consenting system for the Maritime Area and the development of ORE**
 
@@ -1071,21 +1065,20 @@ Target of up to 250kha of Organic Farming
 | --- | --- | --- | --- | --- | --- | --- |
 | MA/24/2 | Publish the South Coast Offshore Renewable Energy DMAP | Following on from the publication of the South Coast ORE DMAP Proposal, a draft DMAP has been prepared. The draft DMAP shall be reviewed by the Minister for Housing, Local Government and Heritage and then shall be laid before the Houses of the Oireachtas for approval | Publication of South Coast ORE DMAP | Q1 2024 | DECC | DHLGH, DAFM |
 
-#### **Theme: Marine Environment**
+#### Theme: Marine Environment
 
-#### **Measure: Identify, designate and manage Marine Protected Areas (MPAs)**
+#### Measure: Identify, designate and manage Marine Protected Areas (MPAs)
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
 | MA/24/5 | Design and initiate the national process for achieving 30% MPA coverage by 2030 | Develop the process for identifying, describing and designating MPAs Build national capacity to deliver MPAs Build the scientific and economic evidence base to support implementation | The new MPA designation process has been developed; and the capacity and evidence base are in place to support this process | Q4 2024 | DHLGH | DECC, DAFM, MI, D/Taoiseach, other relevant government Departments and agencies, ENGOs, the public |
 
-#### **Theme: Marine Environment**
+#### Theme: Marine Environment
 
-#### **Measure: Marine climate change monitoring and assessment**
+#### Measure: Marine climate change monitoring and assessment
 
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
+| --- | --- | --- | --- | --- | --- | --- |
 | MA/24/20 | Improve assessments of climate impacts in Ireland's coastal and marine waters | Establish a reference laboratory for Marine Biogeochemistry Essential Climate Variables Integrate remote sensing into ecosystem change and marine management processes. Develop Irish climate projections and decision support tools for use in aquaculture and fisheries management. Establish and run sentinel observing sites for essential ocean variables in Irish Coastal waters | Set up and deployment of climate coastal observation system to initiate the development of Irish climate projections and services for use in aquaculture and fisheries management | Q4 2024 | MI (Reporting lead: DAFM) | DAFM, NPWS |
 
 ![](assets/p079-f01.webp)
@@ -1159,8 +1152,6 @@ Target of up to 250kha of Organic Farming
 |  |  |  |
 | --- | --- | --- |
 | Theme: Adaptation |  |  |
-|  |  |  |
-|  |  |  |
 
 **Measure: Update national adaptation policy in line with Climate legislation and NAF Review**
 
@@ -1168,26 +1159,26 @@ Target of up to 250kha of Organic Farming
 | --- | --- | --- | --- | --- | --- | --- |
 | AD/24/1 | Develop a new National Adaptation Framework | Statutory Public Consultation and Final NAF approved by Government | Publish National Adaptation Framework | Q2 2024 | DECC | Sectors required to provide input, Public consultation, NASC members to provide observations, CCAC to advise |
 
-#### **Theme: Adaptation**
+#### Theme: Adaptation
 
-#### **Measure: Ensure climate resilience of flood risk management policies**
+#### Measure: Ensure climate resilience of flood risk management policies
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
 | AD/24/2 | Complete a review of the national Preliminary Flood Risk Assessment to assess the potential impacts of climate change on flooding and flood risk across Ireland | Complete predictive assessment of current and potential future flood risk Complete consultation with local authorities and the public | National assessment of current and potential future flood risk published | Q4 2024 | OPW (Reporting lead: DPENDR) | Local Authorities, Waterways Ireland, ESB, Uisce Éireann |
 | AD/24/3 | Develop options for the delivery of a National Implementation Strategy for Nature Based Solutions for the management of rainwater and surface water runoff in urban areas | Engagement with key stakeholders and subject matter experts and draft and publish scoping document for the delivery of a National Implementation Strategy | Publication of a National Implementation Strategy for nature based solutions | Q4 2024 | DHLGH | EPA to provide technical support and advice, LAWPRO to coordinate work at local authority level |
 
-#### **Theme: Adaptation**
+#### Theme: Adaptation
 
-#### **Measure: Develop climate services and improve climate data availability**
+#### Measure: Develop climate services and improve climate data availability
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
 | AD/24/4 | Publish sectoral technical guidance | Co-ordinate the development and implementation of an approach to sectoral and local government climate change risk assessment to incorporate the consistent use of National Climate Services information | Publish Technical guidance for adaptation sectors based on the NCCRA method and an agreed set of climate scenarios | Q2 2024 | EPA (Reporting lead: DECC | Met Éireann, DHLGH, OPR |
 
-#### **Theme: Adaptation**
+#### Theme: Adaptation
 
-#### **Measure: Improve the climate resilience of infrastructure**
+#### Measure: Improve the climate resilience of infrastructure
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |

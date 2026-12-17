@@ -8,7 +8,7 @@ Source: https://assets.gov.ie/static/documents/90a72c5c/20260326\_National\_Poli
 
 *Pages 1–1*
 
-#### **National Policy Framework for** **Unmanned Aircraft Systems**
+#### National Policy Framework for Unmanned Aircraft Systems
 
 ### Implementation Action Plan 2026
 
@@ -28,13 +28,13 @@ The Policy Framework seeks to strike a balance between realising the benefits fr
 
 The Policy Framework is a living document that will continue to evolve to keep pace with the evolution of the UAS sector internationally and be responsive to emerging challenges and opportunities.
 
-##### **The Policy Framework focuses on three main areas**
+##### The Policy Framework focuses on three main areas
 
 - 1. The Use of the Airspace and Planning
 - 2. Compliance and Enforcement
 - 3. Enterprise and Innovation
 
-#### **The Policy Framework** **is underpinned by the following policy positions:**
+#### The Policy Framework is underpinned by the following policy positions:
 
 - ➢ Ireland is committed to ensuring that safe low-level airspace management for UAS operations is delivered with due consideration for cost and efficiency, and the impact on society, manned aviation, and the transport industry as a whole.
 - ➢ Safety and security remain Ireland's first priority in the aviation sector. Compliance in UAS operations will be managed and efficient enforcement will be enabled.
@@ -46,17 +46,17 @@ The Policy Framework is a living document that will continue to evolve to keep p
 
 The Policy Framework sets out 16 initial actions that will support the delivery of the policy positions.
 
-#### **The Use of the Airspace and Planning**
+#### The Use of the Airspace and Planning
 
 - 1. The Irish Aviation Authority will collate relevant UAS operational data in order to build trend analyses and provide an evidential base for policy development over time.
 - 2. A National Working Group on UAS Geographical Zones, led by the Irish Aviation Authority, will be established to develop transparent processes and procedures for the designation of UAS Geographical Zones.
 - 3. Relevant State agencies, government departments and local government will determine and request UAS Geographical Zones through the Irish Aviation Authority in line with the processes and procedures developed through the National Working Group on UAS Geographical Zones.
-- 4. The Irish Aviation Authority will identify the requirements, timeline, and costs of a Uspace delivery programme.
+- 4. The Irish Aviation Authority will identify the requirements, timeline, and costs of a U-space delivery programme.
 - 5. A National U-space Steering Group, led by the Department of Transport, will be established to develop and effectively implement U-space capabilities and technologies in the State.
 - 6. National, regional, and local planning policies and objectives will have due regard to new disruptive technology and Advanced/Innovative Air Mobility.
 - 7. The Irish Aviation Authority will support the training and capacity building of local authorities and planners.
 
-##### **Compliance and Enforcement**
+##### Compliance and Enforcement
 
 - 8. A collaborative approach will be fostered between local authorities, the Irish Aviation Authority and the UAS sector on education and awareness campaigns.
 - 9. The Irish Aviation Authority, An Garda Síochána and the Data Protection Commission will work together to establish an operative inter-agency mechanism for the coordination of appropriate investigation of offences related to UAS.
@@ -64,7 +64,7 @@ The Policy Framework sets out 16 initial actions that will support the delivery 
 - 11. The Department of Transport will introduce fixed charge offences for infringement of UAS regulations.
 - 12. The Irish Aviation Authority, An Garda Síochána and the Data Protection Commission will continue, where practicable, to publicise conviction and enforcement actions relating to infringements.
 
-#### **Enterprise and Innovation**
+#### Enterprise and Innovation
 
 - 13. The Minister for Transport will establish a UAS Enterprise and Innovation Leadership Group to foster the development of a robust ongoing policy on innovation and commercialisation, and to ensure the existence of pathways for industry (indigenous and FDI) and researchers.
 - 14. The Department of Transport, in collaboration with other government departments and agencies, will establish an integrated platform for all stakeholders to share information relevant to the UAS sector.
@@ -81,7 +81,7 @@ To support the delivery of actions under the Use of the Airspace and Planning fo
 
 Implementation of the Policy Framework relies on strong cross-government structures and ongoing engagement and support from various government departments, agencies, the UAS sector and the public. As a priority, a National UAS Policy Framework Monitoring Group will be established to support and monitor progress of the implementation of the Policy Framework and the delivery of actions.
 
-#### **National UAS Policy Framework Monitoring Group**
+#### National UAS Policy Framework Monitoring Group
 
 ##### The purpose of the Monitoring Group is:
 
@@ -116,13 +116,13 @@ The Department of Transport will report on progress made in implementing the Use
 
 The tasks and timelines for 2026 associated with the implementation of actions are set out in the next section.
 
-**1** DoT – The Department of Transport, IAA – The Irish Aviation Authority.
+**<sup>1</sup>** DoT – The Department of Transport, IAA – The Irish Aviation Authority.
 
 ### Actions, Tasks and Timelines for 2026
 
 *Pages 7–11*
 
-#### **Actions, Tasks and Timelines for 2026** **The Use of the Airspace and Planning: Actions 1-7**
+#### Actions, Tasks and Timelines for 2026 The Use of the Airspace and Planning: Actions 1-7
 
 | Action | Owner | Support | Tasks | Timeline |
 | --- | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ The tasks and timelines for 2026 associated with the implementation of actions a
 | 6. National, regional and local planning policies & objectives will have due regard to new disruptive tech & IAM | Department of Housing, Local Government and Heritage | DoT | Linked to action 7 and ongoing. | Ongoing |
 | 7. IAA support training and capacity building of Local Authorities and planners | IAA | DoT, Dublin City Council, Local Government Management Agency, County and City Management Association | Engagement with planning • and local authorities experiencing immediate difficulties. • Engagement with local authorities. • Engage with Public Sector Drone Network. • Engagement with the National Strategic Planning Unit. • Agree support required. • Continued support. | Ongoing Ongoing Ongoing Q2 2026 Q2-Q4 2026 Ongoing |
 
-#### **Compliance and Enforcement: Actions** **8-12**
+#### Compliance and Enforcement: Actions 8-12
 
 | Action | Owner | Support | Tasks | Timeline |
 | --- | --- | --- | --- | --- |
@@ -161,7 +161,7 @@ The tasks and timelines for 2026 associated with the implementation of actions a
 | 11. Introduce fixed charge offenses for infringement of UAS regs | DoT | IAA, Department of Justice, Home Affairs and Migration (DJHAM), An Garda Síochána (AGS) | • DoT to engage with IAA, DJHAM and AGS • Draft regulations | Q1-Q2 2026 Q3-Q4 2026 |
 | 12. Continue to publicise conviction and enforcement actions relating to infringements | IAA | DoT, Data Protection Commission, An Garda Síochána | IAA publicises all successful enforcement actions through press releases and /or social media channels | Ongoing |
 
-#### **Enterprise and Innovation: Actions** **13-16**
+#### Enterprise and Innovation: Actions 13-16
 
 | Action | Owner | Support |  | Tasks |  | Timeline |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -176,22 +176,22 @@ The tasks and timelines for 2026 associated with the implementation of actions a
 
 The Department of Transport, in collaboration with the Irish Aviation Authority, the UAS Enterprise and Innovation Leadership Group and the National UAS Policy Framework Monitoring Group, will prepare an Annual Progress Report, charting the status and progress of actions.
 
-##### **Actions in 2025**
+##### Actions in 2025
 
 Following Government approval and subsequent publication of the Policy Framework in August of 2025, the Department of Transport and the Irish Aviation Authority commenced its implementation.
 
-#### **The Use of the Airspace and Planning**
+#### The Use of the Airspace and Planning
 
 The IAA has been engaging in ongoing work providing support, training and capacity building to Local Authorities and planners. This engagement has centered around local authorities experiencing more immediate difficulties.
 
 Work has been underway to review UAS geographical zones ahead of the establishment of the National Working Group on UAS Geographical Zones.
 
-The IAA has been contributing its technical advice to the development of the National Uspace implementation plan, ahead of the establishment of the National U-space Steering Group.
+The IAA has been contributing its technical advice to the development of the National U-space implementation plan, ahead of the establishment of the National U-space Steering Group.
 
-##### **Compliance and Enforcement**
+##### Compliance and Enforcement
 
 The IAA has a number of actions underway to foster a collaborative approach to education and awareness campaigns between local authorities and the UAS sector. A European Union Aviation Safety Agency (EASA) Pioneer Cities workshop was held in Dublin November 2025. In attendance were local authorities, planners and State agencies. A discussion surrounding societal acceptance challenges took place.
 
-#### **Enterprise and Innovation**
+#### Enterprise and Innovation
 
 The IAA has been engaging with the UAS sector to establish and promote relevant test sites. Test sites for AtechSYN in Co. Clare and Kitepower in Bangor Erris. The IAA have also engaged with the South East Technological University (SETU) and Waterford Airport on the proposed National Aviation Academy (NAA) test site.

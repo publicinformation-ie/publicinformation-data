@@ -1,8 +1,8 @@
 # Electricity
 
-## **4** **Electricity**
+## 4 Electricity
 
-Energy industries (primarily power generation) accounted for 13% of national emissions in 2023. Increases in renewable generation (e.g. wind and solar) and reductions in coal, oil, and peat use drive emissions reduction in the sector. In 2023, renewables accounted for 42% of electricity generation in Ireland, an increase from 38.6% in 2022. CAP24 recommits to achieving 80% of electricity demand from renewable sources by 2030.
+Energy industries (primarily power generation) accounted for 13% of national emissions in 2023. Increases in renewable generation (e.g. wind and solar) and reductions in coal, oil, and peat use drive emissions reduction in the sector. In 2023, renewables accounted for 42% of electricity generation in Ireland, an increase from 38.6% in 2022. CAP24 re-commits to achieving 80% of electricity demand from renewable sources by 2030.
 
 ![Figure 10: Gap to Target – Electricity](assets/p018-f01.webp)
 ![Figure 9: Electricity sector emissions share](assets/p018-f02.webp)
@@ -49,13 +49,13 @@ Implement Hybrid Connection Roadmap
 
 Adopt Electricity Storage Policy Framework
 
-### **Electricity** **–** **Complete CAP24 Action**
+### Electricity – Complete CAP24 Action
 
 **Did You Know?** Under EL/24/17, the number of large fossil-fuel electricity generators that must operate on Ireland's grid has been reduced. EirGrid is now able to operate the grid with just four large conventional fossil-fuelled generators (down from five) when there is sufficient power available from renewable generators such as wind and solar. The new operational policy came into place on 7 April 2024.
 
-**What's new****?** The reduction in fossil fuel generators in the Republic of Ireland means that the allisland electricity grid can now operate with seven large conventional fossil-fuelled generators in total, four in the State (down from five) and three in Northern Ireland (unchanged). This is important to facilitate higher levels of renewables on the system and reduce carbon emissions from non-renewable generation that would otherwise use fossil fuels like coal, oil or gas. EirGrid is aiming to further reduce the minimum requirement for conventional fossil-fuelled generation over the coming years.
+**What's new?** The reduction in fossil fuel generators in the Republic of Ireland means that the allisland electricity grid can now operate with seven large conventional fossil-fuelled generators in total, four in the State (down from five) and three in Northern Ireland (unchanged). This is important to facilitate higher levels of renewables on the system and reduce carbon emissions from non-renewable generation that would otherwise use fossil fuels like coal, oil or gas. EirGrid is aiming to further reduce the minimum requirement for conventional fossil-fuelled generation over the coming years.
 
-### **Electricity -** **Delayed CAP23 Legacy Action**
+### Electricity - Delayed CAP23 Legacy Action
 
 **Did You Know?** CRU conducted an extensive public consultation in Q1 2024 to support the development of a National Energy Demand Strategy and Implementation Plan. This is a legacy action from CAP23 (EL/23/24) and, due to extended consultation timelines, is now expected to finalise in Q3 2024.
 

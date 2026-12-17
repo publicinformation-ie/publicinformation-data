@@ -1,10 +1,10 @@
 # Overview of delivery in Q1 and Q2 2024
 
-In total, 20 of the 33 new actions due to date under CAP24 have been completed. The progress of high impact actions delayed from CAP 2023 is also included in this Report, with 21 of 47 reportable legacy actions3 completing in the first half of 2024.
+In total, 20 of the 33 new actions due to date under CAP24 have been completed. The progress of high impact actions delayed from CAP 2023 is also included in this Report, with 21 of 47 reportable legacy actions<sup>3</sup> completing in the first half of 2024.
 
 Delivery by responsible Department for new actions due in the first half of 2024 is detailed in Table 1. Table 2 outlines Departmental delivery on legacy CAP23 actions. Table 3 details action implementation by sector to date, reflective of the whole-of-government effort required to reduce emissions across our economy and society.
 
-**Table 1** **Delivery by Department on new Q1** **and Q2** **2024 actions**
+**Table 1 Delivery by Department on new Q1 and Q2 2024 actions**
 
 | Department | Completed Q1 and Q2 actions | Total no. of new actions due |
 | --- | --- | --- |
@@ -15,7 +15,7 @@ Delivery by responsible Department for new actions due in the first half of 2024
 | DFHERIS | 3 | 3 |
 | TOTAL | 20 | 33 |
 
-**Table 2** **Delivery by Department on legacy CAP23 actions due for reporting in 2024**
+**Table 2 Delivery by Department on legacy CAP23 actions due for reporting in 2024**
 
 | Department | CAP23 Legacy actions complete | Discontinued Legacy Action | On Schedule Legacy Action | Total Legacy actions due |
 | --- | --- | --- | --- | --- |
@@ -29,11 +29,11 @@ Delivery by responsible Department for new actions due in the first half of 2024
 | DFA | 1 | 0 | 0 | 1 |
 | TOTAL | 21 | 1 | 1 | 49 |
 
-3 Note, as per Table 2, that one additional legacy action published in Q4 2023 from D/Transport is considered to be 'on schedule' in keeping with EU negotiations, and will thus be removed from the legacy exercise next quarter and reported on instead later in the year. Another legacy action has been discontinued by DAFM and so could not be attributed as 'complete' or 'delayed' in progress reporting and will also be removed from reporting in Q3.
+<sup>3</sup> Note, as per Table 2, that one additional legacy action published in Q4 2023 from D/Transport is considered to be 'on schedule' in keeping with EU negotiations, and will thus be removed from the legacy exercise next quarter and reported on instead later in the year. Another legacy action has been discontinued by DAFM and so could not be attributed as 'complete' or 'delayed' in progress reporting and will also be removed from reporting in Q3.
 
 **8**
 
-**Table 3** **Delivery by Sector by end of Q2** **2024** **(including delayed high impact CAP23 actions)**
+**Table 3 Delivery by Sector by end of Q2 2024 (including delayed high impact CAP23 actions)**
 
 | Sector | Complete | Total actions due |
 | --- | --- | --- |

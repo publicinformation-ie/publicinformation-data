@@ -1,8 +1,8 @@
 # Land Use, Land Use Change and Forestry
 
-### **7** **Land** **Use,** **Land** **Use** **Change** **and** **Forestry**
+## 7 Land Use, Land Use Change and Forestry
 
-Using provisional estimates, land use has net emissions of c.5.6Mt CO2 eq in 2023, more than the emissions from residential buildings (5.3Mt CO2 eq). The Land Use, Land Use Change and Forestry (LULUCF) sector has been an emissions source in Ireland since 1990. It has a challenging future profile for emissions generation due to the ageing profile of existing trees, continued low planting rates and large areas of drained emissive peat soils used for farming,
+Using provisional estimates, land use has net emissions of c.5.6Mt CO<sup>2</sup> eq in 2023, more than the emissions from residential buildings (5.3Mt CO<sup>2</sup> eq). The Land Use, Land Use Change and Forestry (LULUCF) sector has been an emissions source in Ireland since 1990. It has a challenging future profile for emissions generation due to the ageing profile of existing trees, continued low planting rates and large areas of drained emissive peat soils used for farming,
 
 ![Figure 12: Expected LULUCF Emissions Figure 11: LULUCF sector emissions share](assets/p028-f01.webp)
 
@@ -24,7 +24,7 @@ Under existing measures (WEM) in the EPA projections, emissions from LULUCF are 
 
 ![](assets/p029-f01.webp)
 
-## **Changing Our Land Use**
+## Changing Our Land Use
 
 ## Key Performance Indicators / 2030 Targets
 
@@ -43,7 +43,7 @@ Reduced management Intensity of 80,000 ha of Grasslands on Drained organic soils
 Implement the new Forest Strategy and
 Implementation Plan
 
-#### Legacy CAP23 Actions
+### Legacy CAP23 Actions
 
 - Interim report on Phase 2 of the Land Use Review
 - Establish the National Agricultural Soil Carbon Observatory
@@ -68,13 +68,13 @@ Q4
 
 No new high impact reportable actions for delivery this quarter
 
-#### **LULUCF** **–** **Completed** **CAP24** **Q1** **Action**
+### LULUCF – Completed CAP24 Q1 Action
 
 **Did you know?** As part of the implementation of the new Forestry Strategy and Programme 2023-2027, a forestry consultative committee and new communications plan was developed under CAP24 to promote activity in the sector. Increased tree planting and enhanced forest management is crucial to achieving both climate and dedicated LULUCF targets established at national and EU level. Significant costs for non-compliance are predicted to arise in the case of the EU LULUCF Regulation, with increased afforestation critical to improving Ireland's carbon sink in the longer term.
 
-**What's new****?** A comprehensive communications plan has now been put in place involving direct messaging, print, radio and social media channels to promote the benefits of the Forestry Programme 2023-2027. This includes distribution of a Farm Forestry Booklet, leaflets on the Native Tree Area scheme, focussed information campaigns on Ash Dieback and the Climate Action Performance Payment, forestry town halls and intense advertising in advance of the new planting season. Further, a new Forest Strategy Consultative Committee formed in January 2024 to contribute to the implementation of the new Forest Strategy, with sub-groups on afforestation and Ash Dieback already meeting quarterly.
+**What's new?** A comprehensive communications plan has now been put in place involving direct messaging, print, radio and social media channels to promote the benefits of the Forestry Programme 2023-2027. This includes distribution of a Farm Forestry Booklet, leaflets on the Native Tree Area scheme, focussed information campaigns on Ash Dieback and the Climate Action Performance Payment, forestry town halls and intense advertising in advance of the new planting season. Further, a new Forest Strategy Consultative Committee formed in January 2024 to contribute to the implementation of the new Forest Strategy, with sub-groups on afforestation and Ash Dieback already meeting quarterly.
 
-#### **LULUCF** **–** **Delayed CAP24** **Q4** **Action**
+### LULUCF – Delayed CAP24 Q4 Action
 
 **Did you know?** Under JM/24/5, a consortium was due to be appointed to deliver on the Midlands Carbon Catchment Study (MCCS). The study is a key part of the research, knowledge transfer and monitoring activities required to inform the development of rewetting measures for farmed (drained) peat soils. The project commencement suffered delays due to funding issues, whereby the original intention to utilise funds under the Just Transition Fund Framework was deemed not feasible. An appropriate delivery and funding framework is being considered within DAFM and proposals will now be brought forward in 2025 to support delivery of the MCCS.
 

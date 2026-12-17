@@ -6,11 +6,11 @@ Designing a consultation exercise that incorporates both quantitative and qualit
 
 Informing consultees of other opportunities that may be available to influence the decision is also useful; for example, the scheme may be the subject of a Part 8 planning process during which statutory consultation will be undertaken.
 
-### 9.4 Consultation techniques
+## 9.4 Consultation techniques
 
 Several consultation techniques are available. There are various techniques available to consult and involve stakeholders, which also contributes to a range of responses. As such, it is best to consider a variety of techniques - time, resources and skills permitting.
 
-4 http://www.taoiseach.ie/eng/Publications/Publications\_Archive/ Publications\_2011/Reaching\_Out\_-\_Guidelines\_on\_Consultation\_ for\_Public\_Sector\_Bodies.doc
+<sup>4</sup> http://www.taoiseach.ie/eng/Publications/Publications\_Archive/ Publications\_2011/Reaching\_Out\_-\_Guidelines\_on\_Consultation\_ for\_Public\_Sector\_Bodies.doc
 
 ## Case Study: Consultation Approach: Dargle Wood, Knocklyon
 
@@ -32,11 +32,11 @@ A number of 'Door to Door' meetings and on-site meetings with residents in the a
 
 representative as they initially claim and often information provided is not statistically robust. These meetings also tend to focus on specific local issues, rather than the general principles of the project. For these reasons, meetings with community organisations are a useful way of collecting views, but are best not used in isolation.
 
-#### 9.4.2 Face to Face Meetings
+### 9.4.2 Face to Face Meetings
 
 Face to face meetings can be a useful way of obtaining the views of organisations that represent groups within the wider community; they can also be useful in providing residents with a 'face' for the organisation. These meetings can be a relatively rapid way of gathering viewpoints, but it is important to note that community organisations may not be as
 
-#### 9.4.3 Public Meetings
+### 9.4.3 Public Meetings
 
 The following bullet points outline a typical public consultation strategy for a scheme:
 

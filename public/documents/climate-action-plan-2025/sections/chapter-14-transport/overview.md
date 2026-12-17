@@ -24,7 +24,7 @@ Actions for 2025 reflect continuation of, and are in line with, agreed policies 
 
 ### Key Targets
 
-No change has been made to the key performance indictors provided in Table 15.5 of CAP24, to set out the level of change required to meet a 50% compliant pathway. Key targets include: 20% reduction in total vehicle kilometres travelled relative to business-asusual, 50% reduction in fuel usage, and significant increases to sustainable transport trips and modal share. Fleet electrification and biofuels are expected to provide the greatest share of emissions abatement in the medium term.
+No change has been made to the key performance indictors provided in Table 15.5 of CAP24, to set out the level of change required to meet a 50% compliant pathway. Key targets include: 20% reduction in total vehicle kilometres travelled relative to business-as-usual, 50% reduction in fuel usage, and significant increases to sustainable transport trips and modal share. Fleet electrification and biofuels are expected to provide the greatest share of emissions abatement in the medium term.
 
 ## 14.1 State of Play
 
@@ -88,9 +88,9 @@ Connecting Ireland services continue to see an increase in patronage and a total
 
 #### *Zero Emissions Vehicles Ireland (ZEVI) programme initiatives*
 
-In 2024, a range of policies were published, including the *National En-Route EV Charging*  *Plan and the Regional and Local EV Charging Network Plan 2024–2030*.
+In 2024, a range of policies were published, including the *National En-Route EV Charging Plan and the Regional and Local EV Charging Network Plan 2024–2030*.
 
-The vision set out in these documents, and in the overarching *National EV Charging*  *Infrastructure Strategy*, envisages a 300% increase in charging capacity by 2025. It will see fast recharging stations established for cars and vans every 60 km along the main transport corridors, as well as dedicated HGV charging facilities on the Trans-European Transport Network (TEN-T) network and at key urban nodes, will bolster public confidence in transitioning to electric vehicles, and is in line with the recent adoption of the EU Alternative Fuels Infrastructure Regulation (AFIR).
+The vision set out in these documents, and in the overarching *National EV Charging Infrastructure Strategy*, envisages a 300% increase in charging capacity by 2025. It will see fast recharging stations established for cars and vans every 60 km along the main transport corridors, as well as dedicated HGV charging facilities on the Trans-European Transport Network (TEN-T) network and at key urban nodes, will bolster public confidence in transitioning to electric vehicles, and is in line with the recent adoption of the EU Alternative Fuels Infrastructure Regulation (AFIR).
 
 Two new infrastructure schemes in 2024 will accelerate the development of high-powered EVs along Ireland's motorway and dual carriageway network and the primary and secondary national road network. At local level, other schemes such as the Shared Island Sport Scheme will see public charging installed at sports clubs and community facilities.
 
@@ -130,9 +130,6 @@ The revised National Ports policy will endeavour to follow the CCAC's recommenda
 | TR/25/12 | Advance the Enterprise Replacement Fleet project to provide new trains on the cross-border intercity rail service between Dublin and Belfast, allowing for increased service frequency and faster journey times. |
 | TR/25/13 | Review of the National Ports Policy to set a policy framework to contribute to the decarbonisation of maritime transport and the wider logistics chain and to support the development of Offshore Renewable Energy (ORE). |
 | TR/25/14 | Ongoing delivery of Destination Charge Point Scheme including sports clubs and community facilities. |
-
-| Action Number | Action |
-| --- | --- |
 | TR/25/15 | Roll out of key elements of electric vehicle (EV) Infrastructure Strategy. |
 | TR/25/16 | Procurement Strategy for Shared Ireland Fund (SIF) Eastern Green Hydrogen Corridor Demonstrator Project. |
 | TR/25/17 | Submit Finalised Alternative Fuels Infrastructure Regulation National Policy Framework to EU Commission (incl. Strategic Environmental Assessment/Appropriate Assessment). |

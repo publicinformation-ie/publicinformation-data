@@ -15,15 +15,15 @@ What's planned for 2027?
 
 Early morning Longford to Sligo rail service for commuters into Sligo Town
 
-## **Enhanced TFI Route 977**
+## Enhanced TFI Route 977
 
 Castlerea — Sligo Enhanced peak services
 
 ## What has recently been delivered?
 
-## **Enhanced TFI Bus Éireann Routes**
+## Enhanced TFI Bus Éireann Routes
 
-## **Enhanced TFI Local Link Routes**
+## Enhanced TFI Local Link Routes
 
 Route 572: Sligo - Ballinamore (2023) Route 981: Sligo - Coolaney (2023) Route 563: Sligo - Dromahair (2023) Route 566: Dowra - Sligo (2023)
 

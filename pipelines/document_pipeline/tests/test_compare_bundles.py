@@ -55,14 +55,26 @@ def tree(tmp_path):
         err("EmptyArtefactRemoved", {"page": 1, "section": "ch/a", "artefact": "paragraph", "count": 2}),
         err("EmptyArtefactRemoved", {"page": 1, "section": "ch/a", "artefact": "table", "count": 1}),
         err("EscapedMarkupRepaired", {"page": 2, "section": "ch/c", "count": 3}),
-        err("CaptionBound", {"page": 2, "section": "ch/c", "count": 1})])
+        err("CaptionBound", {"page": 2, "section": "ch/c", "count": 1}),
+        err("EmptyArtefactRemoved", {"page": 1, "section": "ch/a", "artefact": "table_row",
+                                     "count": 4}),
+        err("HyphenRestored", {"page": 2, "section": "ch/c", "count": 5}),
+        err("ActionIdNormalised", {"page": 2, "section": "ch/c", "count": 2, "where": "prose"}),
+        err("RepairLowersRecall", {"page": 3, "recall_before": 0.97, "recall_after": 0.96,
+                                   "repairs": ["hyphens"]})])
     _w(asm / "output.json", {"metadata": {"step": "assemble_html"}, "results": [
         {"doc_slug": "doc-ok", "recall": {"1": 1.0, "2": 0.5, "3": 0.96, "4": 0.94},
          "html_cleanup": {"empty_paragraphs": 2, "empty_tables": 1, "empty_list_items": 0,
                           "empty_lists": 0, "empty_figures": 0,
-                          "escaped_markup_repairs": 3, "captions_bound": 1}}]})
+                          "escaped_markup_repairs": 3, "captions_bound": 1,
+                          "empty_table_rows": 4, "hyphens_restored": 5, "prose_ids_normalised": 2}}]})
     docs = load_documents(yml, policy_ids={POLICY})
     return tmp_path, yml, pub, cand, asm, docs
+
+
+EXPECTED_CLEANUP = {k: 0 for k in compare_bundles._CLEANUP_KEYS} | {
+    "empty_paragraphs": 2, "empty_tables": 1, "escaped_markup_repairs": 3, "captions_bound": 1,
+    "empty_table_rows": 4, "hyphens_restored": 5, "prose_ids_normalised": 2}
 
 
 def _snap(*roots):
@@ -99,16 +111,21 @@ def test_report_lists_everything_and_is_read_only(tree, tmp_path_factory):
     assert ok["errors"]["recall_below"] == 2 and ok["errors"]["recall_pages"] == 4
     assert ok["errors"]["recall_min"] == 0.5 and ok["errors"]["gaps"] == [4]
     assert ok["errors"]["by_type"] == {"TextLoss": 1, "CoverageGap": 1, "ImageLoss": 2,
-                                       "EmptyArtefactRemoved": 2, "EscapedMarkupRepaired": 1,
-                                       "CaptionBound": 1}
+                                       "EmptyArtefactRemoved": 3, "EscapedMarkupRepaired": 1,
+                                       "CaptionBound": 1, "HyphenRestored": 1,
+                                       "ActionIdNormalised": 1, "RepairLowersRecall": 1}
     assert ok["errors"]["image_loss_pages"] == [3]
     assert ok["errors"]["accepted_image_loss_pages"] == [2]
     assert ok["candidate"]["accepted_image_loss_pages"] == [2]
-    assert ok["errors"]["html_cleanup"] == {"empty_paragraphs": 2, "empty_tables": 1, "empty_list_items": 0,
-                                            "empty_lists": 0, "empty_figures": 0,
-                                            "escaped_markup_repairs": 3, "captions_bound": 1}
+    assert ok["errors"]["html_cleanup"] == EXPECTED_CLEANUP
     assert "Image coverage: unaccepted ImageLoss pages [3]" in md
     assert "captions bound 1" in md
+    for key in compare_bundles._CLEANUP_KEYS[7:]:
+        assert key.replace("_", " ") in md
+    assert "empty table rows 4" in md and "hyphens restored 5" in md
+    assert "p.3 0.97 -> 0.96" in md
+    assert ok["errors"]["recall_lowered"] == [
+        {"page": 3, "before": 0.97, "after": 0.96, "repairs": ["hyphens"]}]
     assert len(data["documents"]) == 3
 
 
@@ -134,7 +151,5 @@ def test_recall_from_errors_only_without_output_json(tree):
     ok = next(r for r in rep["documents"] if r["doc_slug"] == "doc-ok")
     assert ok["errors"]["recall_below"] == 1 and ok["errors"]["recall_min"] == 0.5
     # without output.json the cleanup counters fall back to the error entries
-    assert ok["errors"]["html_cleanup"] == {"empty_paragraphs": 2, "empty_tables": 1, "empty_list_items": 0,
-                                            "empty_lists": 0, "empty_figures": 0,
-                                            "escaped_markup_repairs": 3, "captions_bound": 1}
+    assert ok["errors"]["html_cleanup"] == EXPECTED_CLEANUP
     assert ok["errors"]["image_loss_pages"] == [3]

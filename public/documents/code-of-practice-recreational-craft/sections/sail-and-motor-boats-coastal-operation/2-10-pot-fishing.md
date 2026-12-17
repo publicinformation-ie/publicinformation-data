@@ -11,9 +11,9 @@
 
 Boats engaged in non-commercial potting should have a suitable means of re-boarding in the event of a crew member falling overboard.
 
-Operators of boats engaged in noncommercial potting should be aware of a number of associated dangers including:
+Operators of boats engaged in non-commercial potting should be aware of a number of associated dangers including:
 
-**Attention is also drawn to Marine**  **Notice No. 31 of 2023, Advice re.**  **Use of appropriate Marker Buoys/** **Ropes when engaged in Pot Fishing**  **for lobster, crab or other fish or**  **shellfish, and the annexed Good**  **Practice Guide to Pot Marker Buoys.**  Persons who carry out pot fishing (whether commercially or noncommercially) are reminded of their obligations to other users of the sea. The use of too long a line of rope can result in a situation where even vessels that have taken a wide berth around marker buoys could have their propellers fouled by the rope. Do not use unsuitable 'floats' such as empty drink cans, plastic bottles and dark-coloured floats, which offer poor visibility and can be mistaken for floating debris.
+**Attention is also drawn to Marine Notice No. 31 of 2023, Advice re. Use of appropriate Marker Buoys/ Ropes when engaged in Pot Fishing for lobster, crab or other fish or shellfish, and the annexed Good Practice Guide to Pot Marker Buoys.**  Persons who carry out pot fishing (whether commercially or noncommercially) are reminded of their obligations to other users of the sea. The use of too long a line of rope can result in a situation where even vessels that have taken a wide berth around marker buoys could have their propellers fouled by the rope. Do not use unsuitable 'floats' such as empty drink cans, plastic bottles and dark-coloured floats, which offer poor visibility and can be mistaken for floating debris.
 
 - adverse effects on a vessel's handling or stability characteristics due to incorrect stowage of potting equipment or retro-fitting or poor installation of non-design items such as hydraulic pot haulers;
 - risk of becoming trapped in potting lines when shooting;

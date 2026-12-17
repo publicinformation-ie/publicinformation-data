@@ -12,7 +12,7 @@
 
 **Measures: Increase climate literacy in the public sector as key driver of public sector leadership**
 
-## **Actions**
+## Actions
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -12,11 +12,11 @@
 - Overrun areas on corners recommended to reduce speed of turning vehicles.
 - Inner corner radii can be up to 9m in urban areas where frequent larger vehicles are expected.
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
 #### TRAFFIC SIGNAL HEADS
 
@@ -55,7 +55,7 @@ RTS 007 Primary
 
 Unit (facing cyclist) Push Button Unit
 
-## **TL504A Protected T-Junction**
+## TL504A Protected T-Junction
 
 ## Cyclist perspective view approaching the junction
 
@@ -72,7 +72,7 @@ Unit (facing cyclist) Push Button Unit
 
 ![](assets/p265-f02.webp)
 
-## **TL504A Protected T-Junction**
+## TL504A Protected T-Junction
 
 ## Cyclist perspective view at the junction
 

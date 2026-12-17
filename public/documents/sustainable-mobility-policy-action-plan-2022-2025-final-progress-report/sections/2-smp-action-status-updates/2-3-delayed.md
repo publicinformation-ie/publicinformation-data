@@ -33,7 +33,6 @@ There were three actions that were moved from 'On Schedule' to 'Delayed'. One of
 | Action 34. Develop and implement a programme of improved town bus services. | SMP Action Plan 2026-2030 |
 | Action 37. Upgrade regional rail lines. | SMP Action Plan 2026-2030 |
 | Action 38. Deliver public transport corridors providing prioritised bus lanes on national radial routes to the M50. (CAP action 261) | This action is being followed up through various bus priority measures. |
-|  |  |
 
 **Table 2** *Policies where delayed actions are being addressed*
 
@@ -52,7 +51,6 @@ There were three actions that were moved from 'On Schedule' to 'Delayed'. One of
 | Actin 82. Define a governance framework for the implementation and operation of Mobility as a Service (MaaS) to encompass all transport modes nationally. | SMP Action Plan 2026-2030 |
 | Action 83. Rollout of Next Generation Ticketing (NGT) on all PSO bus services operating in Dublin. | SMP Action Plan 2026-2030 |
 | Action 85. Rollout Next Generation Bus Automated Vehicle Location System (AVL). | SMP Action Plan 2026-2030 |
-|  |  |
 
 ## 3.Measuring SMP Outcomes: Targets and Key Performance Indicator Delivery to Date
 

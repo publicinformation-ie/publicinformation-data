@@ -17,13 +17,13 @@
 | Bus stop pole required | Yes | pedestrians, cyclists and bus bus |
 | Departure required for use | No | passengers. |
 
-## **TL203B Island Bus Stop** **with Bus Layby**
+## TL203B Island Bus Stop with Bus Layby
 
 **– Two-way cycle facility**
 
 ![](assets/p225-f01.webp)
 
-### **CORE FEATURES**
+### CORE FEATURES
 
 - 100mm wide yellow line (chlorinated rubber with applied glass beads) behind bus stop kerbs. Back of line to be 0.5m from kerb face **8**
 - **9** Bus stop kerb
@@ -39,7 +39,7 @@
 - Horizontal deflection of the cycle track or other speed control measures **3**
 - Cycle track narrows through bus stop area **4**
 - **5** Keep left sign RUS 001
-- Zebra pedestrian crossing sign RUS 066 (on island only) **6** **12**
+- Zebra pedestrian crossing sign RUS 066 (on island only) **6 12**
 - Raised zebra pedestrian crossing (3 stripes minimum) **7**
 
 - 1. Ensure accessible routes and all required clearances are provided

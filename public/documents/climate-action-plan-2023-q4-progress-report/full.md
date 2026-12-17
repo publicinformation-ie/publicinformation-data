@@ -11,7 +11,7 @@ Source: https://assets.gov.ie/static/documents/climate-action-plan-2023-fourth-p
 ![](assets/p001-f01.webp)
 ![](assets/p001-f02.webp)
 
-#### **Table of Contents**
+#### Table of Contents
 
 | 1 | Exe | xecutive Summary | 3 |
 | --- | --- | --- | --- |
@@ -33,19 +33,19 @@ Source: https://assets.gov.ie/static/documents/climate-action-plan-2023-fourth-p
 
 *Pages 3–3*
 
-#### **1** **Executive** **Summary**
+#### 1 Executive Summary
 
 This is the fourth and final Progress Report on Climate Action Plan (CAP) 2023. It details progress on the 161 new actions due for completion in Q4 2023. A **delivery rate of 60%** is reported (96 actions completed on time).
 
-The progress of actions delayed from Q1, Q2 and Q3 2023 is also included in this report, with just 12% of overdue actions completing in 2023 (5 of 42 actions). Combining delivery from Q1 to Q4 2023 results in a final implementation rate of **65%** **for CAP23** (188 of 290 actions completed)**.**
+The progress of actions delayed from Q1, Q2 and Q3 2023 is also included in this report, with just 12% of overdue actions completing in 2023 (5 of 42 actions). Combining delivery from Q1 to Q4 2023 results in a final implementation rate of **65% for CAP23** (188 of 290 actions completed)**.**
 
-This report is organised into sectoral chapters in order of emissions impact (Agriculture, Transport, Electricity, Buildings, Land Use, Land-use Change and Forestry (LULUCF), and Industry). Attention is given to Key Performance Indicators (KPIs) in each sector, emissions estimates and projections1 , new detail from the draft CAP24 that was published this quarter and action case studies.
+This report is organised into sectoral chapters in order of emissions impact (Agriculture, Transport, Electricity, Buildings, Land Use, Land-use Change and Forestry (LULUCF), and Industry). Attention is given to Key Performance Indicators (KPIs) in each sector, emissions estimates and projections<sup>1</sup> , new detail from the draft CAP24 that was published this quarter and action case studies.
 
 Building on progress made in CAP23, an effort was made in drafting CAP24 to further limit reportable actions, eg those to be included in quarterly progress reports by the Department of the Taoiseach, to actions that introduce new initiatives or are significant steps towards achieving the Government's climate ambitions. The continued implementation of lower impact and already established activities ('non-reportable' actions from the CAP23 Annex of Actions) do not fall for centralised reporting. High-impact activity is detailed in this Q4 2023 Progress Report, with information on every reportable action due contained at **Appendix 1**.
 
 A legacy exercise on actions that were not completed during 2023 (approx.100) was also undertaken this quarter and is at **Appendix 2**. In keeping with the high impact principles established in the draft Annex of Actions for CAP24, the legacy exercise removes, with explanation from Departments, any low impact, delayed actions from centralised progress reporting. Delayed actions considered to be of higher impact will be retained for progress reporting in Q1 2024 and beyond until they are completed, alongside any new CAP24 actions. This ensures departmental accountability for delayed actions with successive iterations of the Climate Action Plan.
 
-1 This includes the Q2 published EPA emissions projections under WEM (with existing measures) and WAM (with additional measures) scenarios. The WEM scenario includes policies and measures committed to and being implemented by the end of 2021. WAM assumes implementation of planned policies and models their predicted impact on GHGs (e.g. some ambitious measures from CAP23).
+<sup>1</sup> This includes the Q2 published EPA emissions projections under WEM (with existing measures) and WAM (with additional measures) scenarios. The WEM scenario includes policies and measures committed to and being implemented by the end of 2021. WAM assumes implementation of planned policies and models their predicted impact on GHGs (e.g. some ambitious measures from CAP23).
 
 ### Climate change news and activity in Q4 2023
 
@@ -55,7 +55,7 @@ Quarter 4 2023 continued the proliferation of climate-related news and activity 
 
 Despite increased emission cut pledges, credibility remains a challenge. Lifetime emissions from existing oil, gas, and coal projects exceed carbon budgets, with countries calling on governments to speed up the transition away from fossil fuels to renewables. For some, this Q4 agreement signals the "beginning of the end" of the fossil fuel era.
 
-#### **Urgency of Emission Reductions**
+#### Urgency of Emission Reductions
 
 To meet the Paris Agreement, global greenhouse gas emissions need to be cut by 43% by 2030, compared to 2019 levels according to a new report from the United Nation's Intergovernmental Panel on Climate Change released this quarter. Current pledges indicate a mere 2% reduction. The imminent breach of the Paris Agreement's 1.5-degree target added further urgency to COP28, with the United Nations (UN) also warning of a potential 3°C warming based on countries' current reduction pledges.
 
@@ -63,19 +63,19 @@ Developing countries require $1 trillion annually in external financing for clim
 
 In Ireland, a report by the Irish Fiscal Advisory Council in Q4 estimates that the costs of climate change to the Government will rise to billions of euro a year by 2030 – including compliance costs, transition costs and costs associated with extreme weather events.
 
-#### **Health Risks**
+#### Health Risks
 
 The latest Lancet Countdown report highlights the severe health threats posed by climate change. It reveals that rising temperatures and increasing energy emissions are already causing fatalities, with projections indicating a fourfold increase in heat-related deaths by
 
 2050. The expansion of bacteria-friendly seas, the spread of infectious diseases by mosquitoes, a surge in food insecurity, and the strain on health systems pose further risks.
 
-#### **Rising Sea Levels and Flooding**
+#### Rising Sea Levels and Flooding
 
 Scientists warned in Q4 that the world could approach the 1.5-degree threshold within seven years. With an annual sea level rise of 4.4mm between 2013 and 2021, melting ice sheets and glaciers will further accelerate the rise experienced, threatening coastal communities.
 
 This quarter Ireland experienced the damage and personal devastation that flooding can bring to affected communities. Towns such as Midleton in East Cork were badly impacted by severe flooding during Storm Babet in mid-October. Adaptation to the risks of climate change including flooding has become an increasing focus.
 
-#### **Sectoral** **Climate Action** **Developments** **in Q4 2023**
+#### Sectoral Climate Action Developments in Q4 2023
 
 The International Renewable Energy Agency estimates that the shift from fossil fuels to renewables requires an annual growth of 1,000 gigawatts in renewable power capacity every year through 2030. The transition is currently deemed too slow, necessitating urgent action.
 
@@ -97,7 +97,7 @@ Finally, in Ireland in Q4, the Government approved the Climate Action Plan 2024 
 
 In total, 161 actions were scheduled for delivery and reporting in Q4 2023. An implementation rate of 60% was achieved, with 96 actions completed on time. Delivery rates by responsible Department for actions due this quarter are detailed in Table 1. Table 2 outlines delivery rates by sector to date (combining delivery from Q1, Q2, Q3 and Q4 of CAP23), reflective of the whole-of-government effort required to reduce emissions across our economy and society.
 
-**Table 1** **Delivery rate by Department on Q4** **2023 measures**
+**Table 1 Delivery rate by Department on Q4 2023 measures**
 
 | Department | Q4 Complete actions | Q4 Delayed actions | No. of Q4 actions due | Delivery Rate |
 | --- | --- | --- | --- | --- |
@@ -118,7 +118,7 @@ In total, 161 actions were scheduled for delivery and reporting in Q4 2023. An i
 | Dept. of Social Protection (DSP) | 1 | 0 | 1 | 100% |
 | TOTAL | 96 | 65 | 161 | 60% |
 
-**Table 2** **Sectoral Delivery to date under CAP23 (combining Q1, Q2, Q3** **and Q4** **delivery)**
+**Table 2 Sectoral Delivery to date under CAP23 (combining Q1, Q2, Q3 and Q4 delivery)**
 
 | CAP23 Sector | No. of actions due | Complete | Delayed | Delivery Rate |
 | --- | --- | --- | --- | --- |
@@ -133,7 +133,7 @@ In total, 161 actions were scheduled for delivery and reporting in Q4 2023. An i
 
 Overall CAP23 implementation stands at 65% to date (188 of 290 actions completed by year end). The breakdown of delivery by quarter is contained in Table 3.
 
-**Table 3** **CAP23 Implementation to end of Q4** **2023**
+**Table 3 CAP23 Implementation to end of Q4 2023**
 
 |  | Measures Completed in the Quarter | Measures Subsequently Delivered | Total Measures Delivered to Date | Measures still Delayed | Delivery Rate |
 | --- | --- | --- | --- | --- | --- |
@@ -149,7 +149,7 @@ Overall CAP23 implementation stands at 65% to date (188 of 290 actions completed
 
 Examples of high impact sectoral actions completed and delayed in Q4 2023 are detailed in Tables 4 and 5. With significant potential for direct emissions reduction, they are further expanded upon in sectoral chapters throughout this progress report. Information on every reportable action is detailed at Appendix 1.
 
-**Table 4** **Examples of high impact sectoral actions and sub-actions completed in Q4** **2023**
+**Table 4 Examples of high impact sectoral actions and sub-actions completed in Q4 2023**
 
 | Sector | Action / sub-action completed in Q4 2023 |
 | --- | --- |
@@ -161,7 +161,7 @@ Examples of high impact sectoral actions completed and delayed in Q4 2023 are de
 |  | BE/23/11: Deliver retrofits to c.2,400 Local Authority homes |
 | LULUCF | LU/23/15: Continue to rehabilitate former peatland production land |
 
-**Table 5** **Examples of high impact sectoral actions and sub-actions delayed in Q4** **2023**
+**Table 5 Examples of high impact sectoral actions and sub-actions delayed in Q4 2023**
 
 | Sector | Action / sub-action delayed in Q4 2023 |
 | --- | --- |
@@ -187,7 +187,7 @@ High impact cross-cutting actions support the delivery of sectoral climate actio
 
 Examples of high impact cross-cutting actions completed and delayed in Q4 2023 are detailed in Tables 6 and 7. Information on all cross-cutting actions due for reporting are contained in Appendix 1.
 
-**Table 6** **Examples of high impact cross-cutting** **actions and sub-actions completed in Q4** **2023**
+**Table 6 Examples of high impact cross-cutting actions and sub-actions completed in Q4 2023**
 
 | Cross Cutting Policy Area | Action / sub-action completed in Q4 2023 |
 | --- | --- |
@@ -198,11 +198,10 @@ Examples of high impact cross-cutting actions completed and delayed in Q4 2023 a
 | Adaptation | AD/23/20: Complete first draft of new National Adaptation Framework |
 | Circular Economy | CE/23/8/B: Introduce a new Waste Recovery levy |
 
-**Table 7** **Examples of high impact cross-cutting actions and sub-actions delayed** **in Q4** **2023**
+**Table 7 Examples of high impact cross-cutting actions and sub-actions delayed in Q4 2023**
 
-|  |  |
-| --- | --- |
 | Cross Cutting Policy Area | Action / sub-action delayed in Q4 2023 |
+| --- | --- |
 | Governance | CN/23/1: Finalise Ireland's Long-term Climate Strategy |
 | Carbon Pricing | GV/23/4: Develop proposals on how individual sectors could bear European Union (EU) compliance costs |
 |  | CP/23/4/A: Update shadow price of carbon (delayed from Q1) |
@@ -224,7 +223,7 @@ In total, 102 actions were delayed under CAP23 (c.35% of actions due by the end 
 - **Unexpected complexity**, often leading to the need for extra time for additional research or review before an action can be completed;
 
 - **Awaiting final approval or publication**, whereby actions are significantly advanced and expect completion early in 2024;
-- **Issues of** **sequencing** **and** **alignment**, whereby completion of some actions is reliant on the completion of other activity, negotiations or policy before they can progress;
+- **Issues of sequencing and alignment**, whereby completion of some actions is reliant on the completion of other activity, negotiations or policy before they can progress;
 - **Additional time required for further stakeholder engagement**, including public consultation and clearance with interdepartmental working groups; and
 - **Change of approach**, whereby an alternative method or pathway has been decided for an action since the publication of CAP23 with more time required to build consensus, achieve buy-in or establish new structures.
 
@@ -240,7 +239,7 @@ Further detail on high impact actions due in Q4 is provided next through sectora
 
 *Pages 12–15*
 
-#### **2** **Agriculture**
+#### 2 Agriculture
 
 Share of GHGs in Ireland in 2022
 
@@ -260,19 +259,19 @@ CAP24 commits to implement specific and targeted actions to drive the delivery o
 
 ![](assets/p013-f01.webp)
 
-##### *High Impact Action Completed* *in Q4* *2023:* *Agriculture*
+##### *High Impact Action Completed in Q4 2023: Agriculture*
 
 **Did You Know?** Climate action advisory services to farmers are essential to transfer knowledge and skills from national research and policy to action on the ground. Supporting farmers with the right information, demonstration farms, data and online tools can help to build capacity for the implementation of climate action in the sector.
 
 **What's new?** Under Action RE/23/1/A in CAP23, Teagasc has established a Signpost Advisory Programme, with 21 Climate Advisors now actively engaging with farmers throughout the country. By the end of October, over 7,000 farmers had signed up to participate in this new advisory programme through 420 workshops. A new sustainability digital platform (AgNav) has also launched and is operating as a closed pilot for Bord Bia Quality Assured beef and dairy farmers. This tool will help individual farmers engage with the emissions profile for their farm and plan necessary actions to reduce them.
 
-##### *High Impact Action Delayed* *in Q4* *2023: Agriculture*
+##### *High Impact Action Delayed in Q4 2023: Agriculture*
 
 **Did You Know?** Under Action AG/23/13, DAFM were due to deliver Ireland's first National Biomethane Strategy in Q3 2023. This action remained delayed in Q4 2023. It was published for public consultation at the end of January, ahead of consideration of the Plan by Government to allow for its finalisation.
 
 **Why is it needed?** Biomethane provides an income and land use diversification opportunity for farmers by using grass and other farm wastes (e.g. slurry) to produce renewable gas. A national strategy will help to identify actionable recommendations to stimulate a biomethane industry in Ireland and mobilise the 5.7 TWh target established in CAP23. With the aim of leading to voluntary reductions in livestock numbers on farm, biomethane, in turn, will also provide for emissions reductions in the transport and industry sectors as fossil fuels are displaced.
 
-##### *High Impact Action Delayed* *in Q4* *2023: Agriculture*
+##### *High Impact Action Delayed in Q4 2023: Agriculture*
 
 **Did You Know?** Under Action AG/23/10, DAFM were due to publish a proposal for a cow reduction or an exit scheme. It did not complete in Q4 2023 and will carry forward for delivery and reporting under CAP24 as a high impact action for the sector.
 
@@ -284,9 +283,9 @@ CAP24 commits to implement specific and targeted actions to drive the delivery o
 
 *Pages 16–18*
 
-#### **3** **Transport**
+#### 3 Transport
 
-**Share of GHGs**  **in Ireland in**  **2022** **17.1%**
+**Share of GHGs in Ireland in 2022 17.1%**
 
 At 17.1%, transport was the second biggest greenhouse gas emitting sector in Ireland in 2022, experiencing the largest increase of all sectors since 1990. In its projections, the EPA estimates that emissions from transport will reduce by 1 - 35% between 2021 and 2030 depending on the speed and scale of measures implemented (Figure 2).
 
@@ -372,13 +371,13 @@ Based on Fuel Excise Clearances data which provide a proxy for sales and the ass
 
 ![](assets/p017-f11.webp)
 
-###### *High Impact Action Completed in Q4* *2023:* *Transport*
+##### *High Impact Action Completed in Q4 2023: Transport*
 
 **Did You Know?** Providing more sustainable transport options for rural communities is key to achieving emissions reductions in the transport sector. Connecting Ireland, a major public transport initiative developed by the National Transport Authority (NTA), prioritises public transport projects that enhance regional and rural connectivity, improving the alternatives to private car use.
 
 **What's new?** Under Action TR/23/41(TF) in CAP23, Connecting Ireland Phase 2 introduced 24 new and 41 enhanced public transport services connecting approximately 194 towns nationwide. 94% of Carlow town's population is now within an 800-metre walk of a bus stop on the new town service network. In addition, the new Clonmel town service launched in December 2023 and has supported over 10,000 passenger journeys in its first month of operation. This expansion and increased frequency of public transport services in rural Ireland is an essential step towards the reduction in fossil-fuelled vehicle kilometres travelled by private cars.
 
-###### *High Impact Action Delayed in Q4* *2023: Transport*
+##### *High Impact Action Delayed in Q4 2023: Transport*
 
 **Did You Know?** Under Action TR/23/19 in CAP23, a National Demand Management Strategy (DMS) was due to publish in Q4 2023. Strategy development is at an advanced stage, with a draft expected to be submitted to Government for approval to publish for public consultation in Q1 2024.
 
@@ -390,9 +389,9 @@ Based on Fuel Excise Clearances data which provide a proxy for sales and the ass
 
 *Pages 19–22*
 
-#### **4** **Electricity**
+#### 4 Electricity
 
-Energy industries (primarily power generation) accounted for 14.4% of national emissions in 2022. Electricity emissions decreased by 2% in 2022 due to an increase in renewable (e.g. wind and solar) generation, coupled with reductions in coal, oil, and peat use. In 2022, renewables accounted for 38.6% of electricity generation in Ireland, an increase from 35% in 2021. CAP23 committed to achieving 80% of electricity demand from renewable sources by 2030. The proposed pathway to achieve our renewable ambition in the electricity sector is detailed in EirGrid's *Shaping*  *our Electricity Future*.
+Energy industries (primarily power generation) accounted for 14.4% of national emissions in 2022. Electricity emissions decreased by 2% in 2022 due to an increase in renewable (e.g. wind and solar) generation, coupled with reductions in coal, oil, and peat use. In 2022, renewables accounted for 38.6% of electricity generation in Ireland, an increase from 35% in 2021. CAP23 committed to achieving 80% of electricity demand from renewable sources by 2030. The proposed pathway to achieve our renewable ambition in the electricity sector is detailed in EirGrid's *Shaping our Electricity Future*.
 
 14.4%
 
@@ -436,7 +435,7 @@ The electricity sector continues to face significant challenges, particularly gi
 
 *Pages 23–26*
 
-#### **5** **Buildings**
+#### 5 Buildings
 
 Share of GHGs in Ireland in 2022
 
@@ -515,19 +514,19 @@ Rollout of solar panels on all schools
 
 Rollout of Pathfinder Programme for cost effective public sector retrofitting
 
-###### *High Impact Action Complete in Q4* *2023: Buildings*
+##### *High Impact Action Complete in Q4 2023: Buildings*
 
 **Did You Know?** Under action BE/23/5 in CAP23, DECC committed to provide a record budget allocation for SEAI residential and community retrofit schemes in 2023. This was confirmed in Q4, with preliminary data showing significant growth in the delivery of home energy upgrades supported by SEAI grants. Across schemes, over 47,800 property upgrades were supported in 2023 - a 76% increase on 2022. Of which, over 17,400 were upgraded to a Building Energy Rating of B2 or better - a 106% increase on 2022.
 
 **What's new?** Completion and continuation of this action is important to drive retrofit demand and activity at scale and support homeowners, businesses, and community organisations in the climate neutral transition. This will help to reduce emissions from buildings and create a host of additional benefits for occupants including warmer, more comfortable places to live and work, as well as helping to lower energy bills. 64,300 applications for grant support were received by SEAI in 2023 equating to a 28% increase on 2022 levels. This indicates a strong pipeline of works for 2024.
 
-##### *High Impact Action Delayed in Q4* *2023: Buildings*
+##### *High Impact Action Delayed in Q4 2023: Buildings*
 
 **Did You Know?** A National Heat Policy Statement was due to publish in Q4 2023 under action BE/23/26. This Statement intended to build on findings of the National Heat Study conducted by SEAI that identified the options available to decarbonise Ireland's energy used for heating and cooling homes, businesses and industry. Screening on the Heat Policy Statement completed in Q4, and the outcome identified that a full Strategic Environmental Assessment (SEA) / Appropriate Assessment (AA) is required. Initial statutory consultations are progressing, but this delayed the finalisation of the Statement in Q4 as originally intended.
 
 **Why is it needed?** A National Heat Policy Statement is essential to provide clarity on planned pathways towards climate neutrality for Irish buildings. This includes, among other elements, decisions on the future use of fossil fuels in buildings, with implications for refurbishments, fuel purchases, renewable heat planning and planned boiler replacements. The publication of the Statement is essential to outline, to all stakeholders, the comprehensive approach to decarbonising the heat sector in Ireland.
 
-###### *High Impact Action Delayed in Q4 2023:* **Buildings** **(Commercial)**
+##### *High Impact Action Delayed in Q4 2023:* **Buildings (Commercial)**
 
 **Did You Know?** In CAP23, under the action BE/23/31, DETE were to develop a detailed roadmap for long-term decarbonisation of commercial buildings. This action is delayed but is expected to publish shortly once approved by the Commercial Built Environment Working Group and presented to Government for information. This is expected by the end of Q1 2024.
 
@@ -539,11 +538,11 @@ Rollout of Pathfinder Programme for cost effective public sector retrofitting
 
 *Pages 27–29*
 
-**6** **Land** **Use,** **Land** **Use** **Change** **and** **Forestry**
+**6 Land Use, Land Use Change and Forestry**
 
 Share of GHGs in Ireland in 2022 10.7%
 
-Using current estimates, land uses had net emissions of c.7.3Mt CO2 eq in 2022, more than the emissions from residential buildings. The Land Use, Land Use Change and Forestry (LULUCF) sector has been an emissions source in Ireland since 1990 and has a challenging profile for future emissions creation. Science continues to evolve to better estimate emissions from the sector, which may lead to future inventory changes.
+Using current estimates, land uses had net emissions of c.7.3Mt CO<sup>2</sup> eq in 2022, more than the emissions from residential buildings. The Land Use, Land Use Change and Forestry (LULUCF) sector has been an emissions source in Ireland since 1990 and has a challenging profile for future emissions creation. Science continues to evolve to better estimate emissions from the sector, which may lead to future inventory changes.
 
 LULUCF
 
@@ -551,7 +550,7 @@ The main emissions source in 2021 in LULUCF was from grasslands on drained organ
 
 ![Figure 6 Projected LULUCF emissions to 2030 (EPA, 2023)](assets/p027-f01.webp)
 
-Forestry on peat soils also creates emissions, as do degraded wetlands (e.g. bogs drained for peat extraction). These sources are offset somewhat by removals of CO2 through forests on mineral soils, active (wet) bogs and Harvested Wood Products which can act as carbon sinks. An urgency remains to re-balance emissions in the sector in favour of carbon sinks.
+Forestry on peat soils also creates emissions, as do degraded wetlands (e.g. bogs drained for peat extraction). These sources are offset somewhat by removals of CO<sup>2</sup> through forests on mineral soils, active (wet) bogs and Harvested Wood Products which can act as carbon sinks. An urgency remains to re-balance emissions in the sector in favour of carbon sinks.
 
 The EPA projects that emissions from LULUCF will increase to 2030 as our forestry reaches harvesting age and changes to a carbon source.
 
@@ -563,13 +562,13 @@ CAP24 acknowledges that it will be necessary to review and amend LULUCF activity
 
 ![](assets/p028-f01.webp)
 
-#### *High Impact Action Completed* *in Q4* *2023**: LULUCF*
+#### *High Impact Action Completed in Q4 2023: LULUCF*
 
 **Did You Know?** Under Action LU/23/15, CAP23 committed to an on-going programme to restore and rehabilitate former Bord na Móna peatlands. 11,000ha had already been rehabilitated by the end of December 2022, with a remaining 22,000ha scheduled for rehabilitation by end of 2026 in over 80 Bord na Móna bogs. Rehabilitating bogs where turf has been extracted for use is essential to reduce emissions from this source and begin converting these areas back into carbon sinks. Re-wetting is a common practice to achieve this goal.
 
 **What's new?** 16,090 hectares (TBC) of former Bord na Móna lands have been rehabilitated by the end of Q4 2023 under their 'Enhanced Decommissioning, Rehabilitation and Restoration Scheme'. Monitoring and data collection for the scheme is ongoing and the first Monitoring and Verification Report is now available online. As well as helping to reduce and store emissions, this activity will also benefit biodiversity, water quality, catchment management and provide space for local communities and people to enjoy the outdoors.
 
-#### *High Impact Action Delayed in Q4* *2023: LULUCF*
+#### *High Impact Action Delayed in Q4 2023: LULUCF*
 
 **Did You Know?** Completing a Land Use Review was a key commitment in the Programme for Government 2020. Phase 1 of the Review published in Q1 2023 (LU/23/19) and provided a scientific assessment of the environmental, ecological and economic characteristics of land types across Ireland. Phase 2 thereafter commenced with interim reporting due to Government in Q4 2023. This did not complete on time, though a status report issued to relevant Ministers on 20 December.
 
@@ -581,7 +580,7 @@ CAP24 acknowledges that it will be necessary to review and amend LULUCF activity
 
 *Pages 30–32*
 
-#### **7** **Industry**
+#### 7 Industry
 
 Share of GHGs in Ireland in 2022 9.7%
 

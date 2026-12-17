@@ -1,10 +1,10 @@
 # Cross-cutting actions completed and delayed in Q1 2023
 
-In addition to headline sectoral actions, it is important to acknowledge a number of crosscutting actions completed and delayed in Q1 2023 that support the delivery of climate action from finance, planning, research, engagement, resilience, and leadership standpoints. This includes a range of actions across CAP23 chapters dedicated to Just Transition, Citizen Engagement, Research & Innovation, Governance, Carbon Pricing, Adaptation, International and Public Sector Leading by Example.
+In addition to headline sectoral actions, it is important to acknowledge a number of cross-cutting actions completed and delayed in Q1 2023 that support the delivery of climate action from finance, planning, research, engagement, resilience, and leadership standpoints. This includes a range of actions across CAP23 chapters dedicated to Just Transition, Citizen Engagement, Research & Innovation, Governance, Carbon Pricing, Adaptation, International and Public Sector Leading by Example.
 
 While more difficult to quantify and attribute direct emissions reductions, these actions provide an important enabling framework for individual, household, community, public sector, and business-level climate action. Examples of high impact cross-cutting actions completed and delayed in Q1 2023 are detailed in Table 4 and Table 5. Detail on all cross-cutting actions due for reporting are contained in Appendix 1.
 
-**Table 4** **Examples of high impact cross-cutting** **actions and sub-actions completed in Q1 2023**
+**Table 4 Examples of high impact cross-cutting actions and sub-actions completed in Q1 2023**
 
 | Cross-Cutting Policy Area | Action / sub-action completed in Q1 2023 | | |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ While more difficult to quantify and attribute direct emissions reductions, thes
 | Adaptation | AD/23/6: Finalise scoping report on coastal change management |
 | International | IC/23/3: Conclusion of an ambitious legally binding instrument on marine conservation in the high seas |
 
-**Table 5** **Examples of high impact cross-cutting actions and sub-actions delayed** **in Q1 2023**
+**Table 5 Examples of high impact cross-cutting actions and sub-actions delayed in Q1 2023**
 
 | Cross-Cutting Policy Area | Action / sub-action completed in Q1 2023 | | |
 | --- | --- | --- | --- |

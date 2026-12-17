@@ -23,15 +23,15 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-## **Legacy Actions**
+## Legacy Actions
 
-**Conduct feasibility assessment on carbon**  **capture and storage**
+**Conduct feasibility assessment on carbon capture and storage**
 
 **Q2**
 
 ![](assets/p021-f02.webp)
 
-**Publish the implemention plan for the**  **National Hydrogen Strategy**
+**Publish the implemention plan for the National Hydrogen Strategy**
 
 **No new high impact reportable actions for delivery this quarter**
 
@@ -45,7 +45,7 @@ Completed on Time Completed subsequently Delayed
 
 ![](assets/p021-f04.webp)
 
-**Propose tax measures to incentivise the installation of energy**  **efficient equipment**
+**Propose tax measures to incentivise the installation of energy efficient equipment**
 
 Q4
 

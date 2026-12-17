@@ -1,6 +1,6 @@
 # TL205B Reduced-width Island Bus Stop – Two-way cycle facility
 
-## **TL205B Reduced-width** **Island Bus Stop**
+## TL205B Reduced-width Island Bus Stop
 
 ![](assets/p228-f01.webp)
 
@@ -8,7 +8,7 @@
 
 ![](assets/p228-f02.webp)
 
-### **CORE FEATURES**
+### CORE FEATURES
 
 - 100mm wide yellow line (chlorinated rubber with applied glass beads) behind bus stop kerbs. Back of line to be 0.5m from kerb face **8**
 - **9** Bus stop kerb
@@ -24,7 +24,7 @@
 - Cycle track narrows through bus stop area **4**
 - **5** Keep left sign RUS 001
 - Zebra pedestrian crossing sign RUS 066 (on island only) **6**
-- Raised zebra pedestrian crossing (3 stripes minimum) **7** **13**
+- Raised zebra pedestrian crossing (3 stripes minimum) **7 13**
 
 - 1. Island width 2m minimum.
 - 2. Ensure accessible routes and all required clearances are provided.
@@ -33,7 +33,7 @@
 - 5. The minimum radii required to allow a universal design vehicle to navigate the chicane should be used as a speed control measure.
 - 6. Refer to Section 4.2.12.2 for guidance on tactile paving.
 
-### **OPTIONAL FEATURES**
+### OPTIONAL FEATURES
 
 - **15** Detectable bookends (if landscaped, **16** ensure low height vegetation and good maintenance regime)
 - Edge treatments to channelise pedestrians to zebra crossing

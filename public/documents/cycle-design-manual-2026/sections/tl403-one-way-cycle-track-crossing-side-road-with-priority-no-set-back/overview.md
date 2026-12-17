@@ -2,7 +2,7 @@
 
 ![](assets/p240-f01.webp)
 
-## **NOTES:**
+## NOTES:
 
 - 1. Crossing adjacent to main road, set back between 0-1m.
 - 2. Pedestrian and cyclist priority across side road achieved by implementing a continuous footpath and cycle track arrangement (as shown) or using raised parallel zebra crossing (similar to layout TL 401 but with no set back).
@@ -14,9 +14,9 @@
 - 8. Consider traffic calming measures to achieve slow motor vehicle speeds through junction.
 - 9. Ensure good visibility for all road users.
 
-## **KEY DIMENSIONS** **KEY FEATURES**
+## KEY DIMENSIONS KEY FEATURES
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
 ![](assets/p240-f02.webp)
 
@@ -30,7 +30,7 @@ RRM 023
 
 RRM 036 RRM 006C
 
-**F** **G**
+**F G**
 
 RRM 017 **B**
 
@@ -44,7 +44,7 @@ RRM 004C
 
 M 112
 
-M 116 **D** **E**
+M 116 **D E**
 
 Buff blister tactile
 

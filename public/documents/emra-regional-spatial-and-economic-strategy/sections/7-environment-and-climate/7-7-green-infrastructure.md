@@ -1,8 +1,8 @@
 # Green Infrastructure
 
-Green Infrastructure (GI) can be broadly defined as a strategically planned network of high quality natural and semi-natural areas with other environmental features, which is designed and managed to deliver a wide range of ecosystem services and protect biodiversity in both rural and urban settings50.
+Green Infrastructure (GI) can be broadly defined as a strategically planned network of high quality natural and semi-natural areas with other environmental features, which is designed and managed to deliver a wide range of ecosystem services and protect biodiversity in both rural and urban settings<sup>50</sup>.
 
-### **Placemaking and Green Infrastructure**
+### Placemaking and Green Infrastructure
 
 GI can include areas of high biodiversity value grasslands, wetlands, waterways, peatlands, woodlands and uplands. It can also refer to landscape elements at all spatial scales down to trees, hedgerows, gardens, parks and open space. Blue infrastructure refers to a network of assets which are linked to water such as rivers, canals, lakes, reservoirs, ponds and wetlands. Together they are sometimes referred to as Green and Blue Infrastructure. For the purposes of the RSES, the term Green Infrastructure is used, which seeks to enhance the interrelationships between green (ecology) and blue (hydrology) ecosystems.
 
@@ -31,13 +31,13 @@ The EPA 2016 report 'Health Benefits from Biodiversity and Green Infrastructure'
 | Heritage sites | Bru na Boinne-Boyne Valley UNESCO World Heritage Site, Dublin Bay UNESCO biosphere, Proposed; Historic city of Dublin, Monastic sites at Clonmacnoise, Durrow, Kells, Monasterboice and Glendalough. Royal sites of Ireland at Dun Aillne, Hill of Uisneach and Tara Complex. Curragh Plains, Baltinglass cluster of hillforts, Clondalkin (Clondalkin Round Tower), and Rathfarnham (Rathfarnham Castle). |
 |  | See also Record of National monuments |
 
-\*under development
+<sup>\*</sup>under development
 
-\*\*proposed
+<sup>\*\*</sup>proposed
 
 ![Figure 7.3 Navigational map of the Region's main Green/Blueway routes51](assets/p166-f01.webp)
 
-### **GUIDING PRINCIPLES**
+### GUIDING PRINCIPLES
 
 In the preparation of Green Infrastructure Strategies, local authorities shall follow these Guiding Principles;
 
@@ -52,7 +52,7 @@ In the preparation of Green Infrastructure Strategies, local authorities shall f
   reduce the impact on the natural environment.
 - Integrate an ecosystem services approach addressing biodiversity protection, water management and climate action in the planning and management of green spaces, for example provision of street trees, roadside hedges, planting wildflower meadows, introducing wildlife underand over-passes, permeable surfaces and SuDS along connecting routes and green walls and roofs on buildings.
 - Design GI strategies that function at different scales and across boundaries – to this end local authorities should work with their neighbouring authorities to co-ordinate GI strategies and with infrastructure providers to seek out opportunities to develop GI along strategic infrastructure corridors.
-- Carbon Sequestration local authorities should consider the potential for carbon sequestration in GI Strategies, whereby certain areas can be considered as strategic and integral mechanism for the longterm storage of carbon to mitigate the contribution of fossil fuels emissions and combat climate change.
+- Carbon Sequestration local authorities should consider the potential for carbon sequestration in GI Strategies, whereby certain areas can be considered as strategic and integral mechanism for the long-term storage of carbon to mitigate the contribution of fossil fuels emissions and combat climate change.
 - Integrate built and natural heritage provide links
   between walking and cycling routes particularly in areas
   of high amenity, uplands, lake shores, river banks, forests
@@ -62,13 +62,13 @@ In the preparation of Green Infrastructure Strategies, local authorities shall f
   but may require the creation of new rights of way either
   by agreement or by the use of compulsory powers.
 
-### **REGIONAL POLICY OBJECTIVES:**
+### REGIONAL POLICY OBJECTIVES:
 
-### **Development of Greenways, Blueways and Peatways**
+### Development of Greenways, Blueways and Peatways
 
 The Strategy for the Future Development of National and Regional Greenways Strategy 2018 by the Department of Transport, Tourism, and Sport sets out how National and Regional Greenways in Ireland should be planned and constructed and sets out a framework for funding of Greenway projects.
 
-### **Green Infrastructure**
+### Green Infrastructure
 
 RPO 7.22: Local authority development plan and local area plans, shall identify, protect, enhance, provide and manage Green Infrastructure in an integrated and coherent manner and should also have regard to the required targets in relation to the conservation of European sites, other nature conservation sites, ecological networks, and protected species.
 
@@ -78,11 +78,11 @@ RPO 7.23: Support the further development of Green Infrastructure policies and c
 
 ![](assets/p167-f01.webp)
 
-### **REGIONAL POLICY OBJECTIVE:**
+### REGIONAL POLICY OBJECTIVE:
 
 ## There are significant opportunities to develop a number of flagship greenways in the Region;
 
-### **Greenways, Blueways and Peatways**
+### Greenways, Blueways and Peatways
 
 **Greenways;** The Dublin - Galway greenway offers potential to link the marketing of the Wild Atlantic Way, Ireland's Ancient East and the Hidden Heartlands and connect to the EuroVelo network of long-distance European cycling trails. Other regional greenways under development include the East Coast trail with potential to extend cross border to the Newry to Carlingford Greenway and the Old Rail Trail between Athlone to Mullingar, which highlights the potential to develop disused railway lines in the Region. The Blessington Greenway – approved extension around Blessington Lake, taking in the surrounding villages of Lackan and Ballyknockan and offers the potential to attract people to work and visit the area and surrounding villages. The Wicklow Way hiking route from Dublin to the Blackstairs Mountains would benefit from improved facilities and connections into the informal mountain walks in Wicklow Mountains National Park.
 
@@ -90,7 +90,7 @@ RPO 7.24: Promote the development of a sustainable Strategic Greenway Network of
 
 RPO 7.25: Support local authorities and state agencies in the delivery of sustainable strategic greenways, blueways, and peatways projects in the Region under the Strategy for the Future Development of National and Regional Greenways.
 
-### **REGIONAL POLICY OBJECTIVE:**
+### REGIONAL POLICY OBJECTIVE:
 
 Blueways; The development of navigable inland waterways in collaboration with Waterways Ireland including; the Shannon and Shannon-Erne connecting the islands of Lough Ree, Clonmacmoise and Shannon harbour; linking the Royal Canal with the Grand Canal along the River Shannon; the Barrow Way from Lowtown to Graiguecullen / Carlow; and the emerging Boyne Blueway. There is further potential to position the Dublin Docklands as a significant water-focussed amenity and develop the Grand Canal and Spencer Docks as the urban gateways to the Grand and Royal Canals. Blueways are particularly important for water quality, fisheries and ecological habitats, and for activities such as kayaking and snorkelling.
 

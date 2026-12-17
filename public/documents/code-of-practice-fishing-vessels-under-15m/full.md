@@ -10,11 +10,11 @@ Source: https://assets.gov.ie/static/documents/code-of-practice-for-fishing-vess
 
 ![](assets/p001-f01.webp)
 
-#### **Code of Practice**
+#### Code of Practice
 
 Design, Construction, Equipment, and Operation of Small Fishing Vessels of less than 15 metres Length overall
 
-##### **Code of Practice, Design, Construction, Equipment and Operation of Small Fishing Vessels of less** **than 15 metres in length overall**
+##### Code of Practice, Design, Construction, Equipment and Operation of Small Fishing Vessels of less than 15 metres in length overall
 
 | 1 | General7 |  |
 | --- | --- | --- |
@@ -78,7 +78,6 @@ Design, Construction, Equipment, and Operation of Small Fishing Vessels of less 
 |  | 4.1.6 | Electrical Installations | 25 |
 |  | 4.1.7 | Pumping and Piping Systems | 27 |
 | 4. | 2 | Part B – Post-2004 fishing vessels | 28 |
-|  |  |  |  |
 
 | Machinery | 28 |
 | --- | --- |
@@ -212,12 +211,12 @@ Design, Construction, Equipment, and Operation of Small Fishing Vessels of less 
 *Pages 8–10*
 
 - .1 This version of the Code of Practice, Revision 3 dated 1 March 2022, updates and replaces Revision 2 of the Code (dated 20 January 2014), and comes into effect from 1 May 2022. All previous versions of the Code of Practice are hereby withdrawn.
-- .2 This Code of Practice sets the standards of safety and protection for all persons on board small fishing vessels, of less than 15 metres length overall, which are required to have a sea-fishing boat licence. The Code has been prepared to serve as the relevant Code of Practice for section 4(9)(c) of the *Fisheries (Amendment) Act 2003* (No. 21 of 2003) (as inserted by section 97 of the *Sea-**Fisheries and Maritime Jurisdiction Act 2006* (No. 8 of 2006)).
+- .2 This Code of Practice sets the standards of safety and protection for all persons on board small fishing vessels, of less than 15 metres length overall, which are required to have a sea-fishing boat licence. The Code has been prepared to serve as the relevant Code of Practice for section 4(9)(c) of the *Fisheries (Amendment) Act 2003* (No. 21 of 2003) (as inserted by section 97 of the *Sea-Fisheries and Maritime Jurisdiction Act 2006* (No. 8 of 2006)).
 - .3 There are many differing designs, materials and methods of construction of small fishing vessels. Equally, methods of fishing, duration of voyages, operating distances and operational procedures also vary greatly.
 - .4 The Code of Practice, therefore, deals specifically with the vessel construction, its machinery, equipment and stability, and its correct operation, so that safety standards are maintained.
 - .5 The Code of Practice contains mandatory requirements, in addition to recommendations. Mandatory requirements are described by the use of the words *shall* or *must*, and recommendations are described by the use of the word *should*.
 - .6 The Code of Practice contains provisions relating to all fishing vessels of less than 15 metres length overall, i.e., existing vessels and vessels under construction, or yet to be constructed.
-- .7 In the first version (and Revision 1) of the Code of Practice, the terms "existing fishing vessel" and "new fishing vessel" were used, defined in relation to whether the keel was laid, or lay-up was started, before or after the date of **1st** **May 2004**. This date was related to the enactment of the *Fisheries (Amendment) Act 2003,* referred to in paragraph 1.1.2.
+- .7 In the first version (and Revision 1) of the Code of Practice, the terms "existing fishing vessel" and "new fishing vessel" were used, defined in relation to whether the keel was laid, or lay-up was started, before or after the date of **1st May 2004**. This date was related to the enactment of the *Fisheries (Amendment) Act 2003,* referred to in paragraph 1.1.2.
 - .8 From Revision 2 and continuing in this Revision 3 of the Code of Practice the terms "Pre-2004 fishing vessel" and "Post-2004 fishing vessel" are used with reference to the date of 1st May 2004 (see definitions in section 1.3 below).
 - .9 In previous versions, up to and including Revision 2, the Code of Practice contained an **Annex 7** ("Post-2004 Fishing Vessel Construction"), which set out provisions relating to the construction of post-2004 fishing vessels.
 - .10 This present Revision 3 of the Code of Practice incorporates Annex 7 information into the main text of the relevant chapters below, and distinguishes between the different provisions, where necessary, by dividing the chapters into "Part A – Pre-2004 fishing vessels", "Part B – Post-2004 fishing vessels" and "Part C – all fishing vessels (Pre-2004 and Post-2004)".
@@ -232,7 +231,7 @@ Design, Construction, Equipment, and Operation of Small Fishing Vessels of less 
   - d. traditional procedures of manufacture of a Member State of the European Union where these are the subject of a written technical description sufficiently detailed to permit the assessment of the goods or materials for the use specified; or
   - e. a specification sufficiently detailed to permit assessment for goods or materials of an innovative nature (or subject to innovative processes of manufacture such that they cannot comply with a recognised standard or specification) and which fulfil the purpose provided by the specified standard;
   - f. provided that the proposed standard, code of practice, specification or technical description provides, in use, equivalent levels of safety, suitability and fitness for purpose.
-- .15 It is important to stress that absolute safety at sea can never be guaranteed. As a consequence, it is strongly recommended that the owner of a vessel should take out a **policy of insurance** for the vessel, as well as for all persons who are part of the vessel's complement from time to time, and Third-Party liability. This should include liability for **damage to property** and/or **injury to third**  **parties**, including particularly in relation to **pollution incidents and salvage**. This cover is widely available in the insurance market. Such insurance should provide cover which is reasonable for claims which might arise. If a policy of insurance is in force, it is recommended that a copy of the certificate of insurance is either displayed or available for inspection.
+- .15 It is important to stress that absolute safety at sea can never be guaranteed. As a consequence, it is strongly recommended that the owner of a vessel should take out a **policy of insurance** for the vessel, as well as for all persons who are part of the vessel's complement from time to time, and Third-Party liability. This should include liability for **damage to property** and/or **injury to third parties**, including particularly in relation to **pollution incidents and salvage**. This cover is widely available in the insurance market. Such insurance should provide cover which is reasonable for claims which might arise. If a policy of insurance is in force, it is recommended that a copy of the certificate of insurance is either displayed or available for inspection.
 - .16 Masters, owners and crew must comply with any Marine Notices published by the Department of Transport, as they pertain to fishing vessels and crew.
 
 - .17 Local rules and regulations, such as port bye-laws or local Marine Notices, should be followed, for example in relation to checklists and procedures for refuelling/bunkering operations of vessels in port.
@@ -452,7 +451,7 @@ e-mail: MSO@transport.gov.ie telephone: +353 (0)1 678 3400.
 
 *Pages 15–16*
 
-.1 A **Declaration** **of Compliance** will normally be valid for not more than four years from the date of completion of a satisfactory survey, subject to an **Intermediate Declaration** from the owner, after two years, that the vessel arrangements, fittings and equipment have been maintained in accordance with the Code. It is recommended that the owner engages an Authorised Person to
+.1 A **Declaration of Compliance** will normally be valid for not more than four years from the date of completion of a satisfactory survey, subject to an **Intermediate Declaration** from the owner, after two years, that the vessel arrangements, fittings and equipment have been maintained in accordance with the Code. It is recommended that the owner engages an Authorised Person to
 
 carry out a survey and sign the Intermediate Declaration, in addition to the owner's selfdeclaration.
 
@@ -550,7 +549,7 @@ carry out a survey and sign the Intermediate Declaration, in addition to the own
 - .1 Hatchway covers fitted in the weather deck must be provided with efficient means of weathertight closure.
 - .2 The securing arrangements may include lashing and eyeplates.
 
-#### *2.1.11* *Flush Hatches and Scuttles*
+#### *2.1.11 Flush Hatches and Scuttles*
 
 .1 Ice scuttles, where fitted, must be of metal construction, with screw or bayonet type clamp fastening, and with the loose cover permanently attached to the structure with chain.
 
@@ -742,7 +741,7 @@ Where:
 The formula is applicable for vessels having:
 
 - .1 f/B between 0.02 and 0.20;
-- .2 ls/L smaller than 0.60;
+- .2 l<sub>s</sub>/L smaller than 0.60;
 - .3 B/D between 1.75 and 2.15.
 
 For vessels with parameters outside of the above limits, the formula should be applied with special care.
@@ -763,11 +762,11 @@ For vessels with parameters outside of the above limits, the formula should be a
 
 *Pages 24–24*
 
-#### *3.2.1* *Stability*
+#### *3.2.1 Stability*
 
 - .1 It is the responsibility of the builder and designer to ensure that adequate margins of freeboard and stability are provided for the safe operation of the vessel.
 - .2 All vessels should be provided with a Stability Information Book.
-- .3 Stability standards to be applied are those of Acceptable Construction Rules (see definition in section 1.3). As an alternative, the stability standards of the "*IMO Code on Intact Stability* *(1993)*" (also reproduced in Appendix 7 of the "*Code of Safety for Fishermen and Fishing* *Vessels, 2005* *(Part B)*"), or the "*PrEN ISO 12217: Small Craft* *–* *Stability and Buoyancy* *–* *Methods of Assessment*  *and Categorisation*" may be used.
+- .3 Stability standards to be applied are those of Acceptable Construction Rules (see definition in section 1.3). As an alternative, the stability standards of the "*IMO Code on Intact Stability (1993)*" (also reproduced in Appendix 7 of the "*Code of Safety for Fishermen and Fishing Vessels, 2005 (Part B)*"), or the "*PrEN ISO 12217: Small Craft – Stability and Buoyancy – Methods of Assessment and Categorisation*" may be used.
 - .4 The master shall take the precautionary measures necessary to maintain the stability of the vessel in accordance with the Stability Information Book supplied.
 - .5 Those on watch shall strictly observe instructions supplied in the Stability Information Book.
 - .6 The guidance notes for vessel operators, given in Annex 2, including the use of portable fish-hold divisions, should be studied and followed where practicable.
@@ -780,7 +779,7 @@ For vessels with parameters outside of the above limits, the formula should be a
 
 #### 4 MACHINERY AND ELECTRICAL INSTALLATIONS
 
-#### 4.1 Part A – Pre-2004 fishing vessels
+##### 4.1 Part A – Pre-2004 fishing vessels
 
 ### Machinery – General requirements and recommendations
 
@@ -833,7 +832,7 @@ suitable for the power being transmitted. Inboard-mounted stern glands must be a
 
 *Pages 26–28*
 
-#### *4.1.6.1* *General*
+#### *4.1.6.1 General*
 
 - .1 The design and installation of electrical systems shall be such that the risk of fire and electrical shock to operating personnel is minimised.
 - .2 Detailed guidance on the design and installation of electrical equipment is given in the following documents. Where practicable, these regulations should be followed when rewiring or fitting additional circuits and equipment:
@@ -856,7 +855,7 @@ suitable for the power being transmitted. Inboard-mounted stern glands must be a
   - e) When selecting cables, particular attention should be given to environmental factors such as temperature and contact with substances, e.g., polystyrene, which degrades P.V.C. insulation.
 - .10 Vessels should be fitted with an adequate cathodic protection system. Anodes should be efficiently connected to the system and the hull, and not painted over.
 
-#### *4.1.6.2* *D.C. Systems Up To 24 volts*
+#### *4.1.6.2 D.C. Systems Up To 24 volts*
 
 - .1 Systems should be two wire.
 - .2 Existing earthing systems will be accepted provided that the system is sound and efficient and that no danger to the system or vessel may occur. Hull earth plates, if fitted, must be efficiently connected and not painted over.
@@ -866,7 +865,7 @@ and the battery installation and ventilation should be in accordance with IEE Re
 
 .4 A battery cut-off switch double pole type should be fitted at each battery or bank. Systems such as automatic bilge pumps or alarms for when the vessel is unattended should be connected before the cut-off switch.
 
-#### *4.1.6.3* *A.C. Systems*
+#### *4.1.6.3 A.C. Systems*
 
 - .1 Cables for A.C. systems must be kept separate from D.C. systems and must be run in separate trays and conduits.
 - .2 Switchgear for A.C. systems must be fitted in switchboards and panels which are separate from those containing D.C. systems. Systems and equipment must be clearly marked.
@@ -876,13 +875,13 @@ and the battery installation and ventilation should be in accordance with IEE Re
 
 *Pages 28–29*
 
-##### *4.1.7.1* *Fuel Oil Installations*
+###### *4.1.7.1 Fuel Oil Installations*
 
 - .1 Tanks will generally be accepted, provided that they are of sound and efficient construction and safe in operation. Glass contents gauges, where fitted, must have self-closing valves at the base. Metal rods, or slotted covers, must protect sight gauges.
 - .2 Piping systems should be of sound construction, in a good state of repair and suitable for the service intended. Flexible connections should be of an appropriate armoured fire-resistant metallic hose with screwed fittings and kept as short as practicable.
-- .3 Where any existing fuel and hydraulic lines are replaced, they shall be constructed out of fireresistant material.
+- .3 Where any existing fuel and hydraulic lines are replaced, they shall be constructed out of fire-resistant material.
 
-##### *4.1.7.2* *Cooling Water Systems*
+###### *4.1.7.2 Cooling Water Systems*
 
 - .1 Provided that the piping and fittings are of sound construction and efficient in operation, the cooling water system fitted in pre-2004 fishing vessels will be accepted until such time as the system is renewed, or the vessel is re-engined, when the following requirements are to be met:
   - a) Cooling water inlets for main and auxiliary machinery must be kept to a minimum and comply with the requirements of sections 2.1.18 and 2.1.19 above.
@@ -895,13 +894,13 @@ emergency supply of cooling water from a bilge or general service pump may be in
 
 .2 Owners and Masters of vessels fitted with Refrigerated Sea Water Systems should ensure that notices are displayed onboard highlighting the dangers of the inhalation of toxic gases from refrigerated seawater. Further information can be found in Marine Notice No. 43 of 2016 – "Fatal Incident Caused by the Inhalation of Toxic Gases Onboard a Fishing Vessel".
 
-##### *4.1.7.3* *Bilge Pumping Systems*
+###### *4.1.7.3 Bilge Pumping Systems*
 
 - .1 Vessels must have an efficient bilge pumping arrangement fitted, with the number of pumps as required by paragraph 4.1.7.4.1 below.
 - .2 Where applicable, each watertight compartment must have a bilge suction and each suction must be fitted with a strum (filter).
 - .3 Routine cleaning of bilges is recommended.
 
-##### *4.1.7.4* *Bilge Pumps*
+###### *4.1.7.4 Bilge Pumps*
 
 - .1 Decked vessels of 7m Loa and over must have 1 hand and 1 power-driven bilge pump fitted. All other vessels must have at least 1 hand bilge pump.
 - .2 The power-driven pump referred to in paragraph 4.1.7.4.1 may be the general service/deckwash pump, provided that any sea connection to the pump is isolated from the bilge suction main by a switch cock or interlocked valve system, such that sea water cannot drain into the bilge main.
@@ -938,7 +937,7 @@ emergency supply of cooling water from a bilge or general service pump may be in
 *Pages 30–30*
 
 - .1 Fuel oil and cooling water systems and valves are to be fitted in accordance with Acceptable Construction Rules. Vessels of Loa ≥ 7m are to be fitted with a means of providing an alternative engine cooling water supply in the event of blockage of the engine sea inlet.
-- .2 Where any existing fuel and hydraulic lines are replaced, they shall be constructed out of fireresistant material.
+- .2 Where any existing fuel and hydraulic lines are replaced, they shall be constructed out of fire-resistant material.
 - .3 Owners and Skippers of vessels fitted with Refrigerated Sea Water Systems should ensure that notices are displayed onboard highlighting the dangers of the inhalation of toxic gases from refrigerated seawater. Further information can be found in Marine Notice No. 43 of 2016 - "Fatal Incident Caused by the Inhalation of Toxic Gases Onboard a Fishing Vessel".
 
 ### Shafting and Stern Gear
@@ -983,26 +982,26 @@ Branch bilge pipes, all vessels - 30 mm inside diameter
 
 *Pages 31–32*
 
-#### *4.3.1.1* *General*
+#### *4.3.1.1 General*
 
 .1 All vessels must have an efficient means of anchoring. The recommendations given in the Anchors and Cables Table at Annex 5 are for a vessel of displacement mono-hull form, which may be expected to ride out storms while at anchor, and when seabed conditions are favourable.
 
-#### *4.3.1.2* *Anchors*
+#### *4.3.1.2 Anchors*
 
 - .1 The anchor sizes shown are for high holding power types (H.H.P).
 - .2 When a fisher type anchor is provided, the weight given in the table should be increased by 25%, but the diameter of the anchor cable need not be increased.
 - .3 When a vessel has an unusual hull form and an unusually high windage area, due to its high freeboard or large superstructure, the weight of the anchor should be increased to take account of the increase in wind loading. The diameter of the anchor cable should be appropriate for the increase in weight of the anchor.
 - .4 The recommended weight of anchors is given in the Table at **Annex 5**.
 
-#### *4.3.1.3* *Cables*
+#### *4.3.1.3 Cables*
 
 .1 The length of the anchor cable attached to the anchor should be appropriate to the holding ground and depth of water in the area of the operation of the vessel. (See Table at **Annex 5**).
 
-#### *4.3.1.4* *Towline*
+#### *4.3.1.4 Towline*
 
 .1 All vessels must be provided with a means of being towed.
 
-#### *4.3.1.5* *Fishing and Handling Equipment*
+#### *4.3.1.5 Fishing and Handling Equipment*
 
 - .1 Every vessel provided with winches, tackles and lifting gear must have this equipment efficiently and safely installed, having regard to the intended service of the vessel. All parts of lifting gear and similar equipment, whether fixed or movable, and items used in connection with such equipment, must be of solid construction, designed and built to withstand foreseeable loads. They must be appropriately and suitably secured, supported, or hung in relation to the purposes for which they are intended. There must be easy access for maintenance purposes.
 - .2 The lifting gear onboard fishing vessels must be inspected by a competent person in accordance with the *Safety, Health and Welfare at Work (General Application) Regulations 2007* (S.I. No. 299 of 2007).
@@ -1017,7 +1016,7 @@ Branch bilge pipes, all vessels - 30 mm inside diameter
 
 #### 5 FIRE PROTECTION, DETECTION AND EXTINCTION
 
-#### 5.1 Part A – Pre-2004 fishing vessels
+##### 5.1 Part A – Pre-2004 fishing vessels
 
 ### Provision for Gas-Extinguishing System
 
@@ -1033,15 +1032,15 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 - .2 Fire hazardous items, such as petrol tanks and gas containers, must not be stowed in machinery spaces.
 - .3 Exhaust pipes and ducts must be adequately insulated to avoid igniting combustible materials and must be protected from damage.
 - .4 Areas surrounding stoves and cooking appliances must be adequately protected with noncombustible materials.
-- .5 A suitable fire extinguisher must be provided adjacent to any compartment containing a permanent fuel oil tank. Petrol engines must be fitted in an enclosure with a suitable fireextinguishing system or portable fire extinguisher.
+- .5 A suitable fire extinguisher must be provided adjacent to any compartment containing a permanent fuel oil tank. Petrol engines must be fitted in an enclosure with a suitable fire-extinguishing system or portable fire extinguisher.
 
 #### 5.2 Part B – Post-2004 fishing vessels
 
-##### *5.2.1* *General*
+##### *5.2.1 General*
 
 .1 In addition to the requirements of Acceptable Construction Rules, vessels must be constructed to avoid the risk of fire occurring and to mitigate the effects of any fire by giving appropriate attention to the choice of materials, equipment, and layout.
 
-##### *5.2.2* *Fire Prevention*
+##### *5.2.2 Fire Prevention*
 
 - .1 Fire hazardous materials such as petrol, gas and paint must not be stowed within the boundaries of engine spaces.
 - .2 Vessels with permanent fuel oil tanks must have a suitable fire extinguisher fitted closely adjacent to the fuel tank compartment and to the engine, whether inboard or outboard.
@@ -1062,9 +1061,9 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 
 #### 5.3 Part C – all fishing vessels (Pre-2004 and Post-2004)
 
-##### *5.3.1* *General*
+##### *5.3.1 General*
 
-.1 Curtains, or any other suspended textile materials, must not be fitted within 600mm of any openflame cooking, heating or other appliance.
+.1 Curtains, or any other suspended textile materials, must not be fitted within 600mm of any open-flame cooking, heating or other appliance.
 
 ### Emergency Action
 
@@ -1080,41 +1079,41 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 
 *Pages 34–35*
 
-#### *5.3.3.1* *General*
+#### *5.3.3.1 General*
 
 - .1 All fire appliances must be adequate for the expected fire risk. Where appropriate appliances must comply with Directive 2014/90/EU on Marine Equipment, as amended.
 - .2 Multi-purpose fire extinguishers can deal with both category A fires (involving solid materials) and category B fires (involving liquids or liquefiable solids), and are marked with the multi-purpose rating, e.g., 13A/113B (see paragraphs 5.3.3.2.3, 5.3.3.3.1 and 5.3.3.4.1 below) and 5A/34B (see paragraphs 5.3.3.2.4 and 5.3.3.3.2 below). A wide variety of extinguisher types and sizes are available to meet the fire rating requirements, and advice on suitability should be sought from suppliers.
 - .3 Fire extinguishers must be regularly serviced as recommended by the manufacturers and be fitted in ready accessible positions, mounted vertically and adequately secured.
-- .4 The use of halons is prohibited, in accordance with Regulation (EC) No 1005/2009 (as amended) on substances that deplete the ozone layer. New fixed or portable fire extinguishers containing halons must not be used, and existing fixed or portable halon fire extinguishers are to be decommissioned and replaced with halon-free alternatives. The use of CO2 fire extinguishers in accommodation spaces should be avoided.
+- .4 The use of halons is prohibited, in accordance with Regulation (EC) No 1005/2009 (as amended) on substances that deplete the ozone layer. New fixed or portable fire extinguishers containing halons must not be used, and existing fixed or portable halon fire extinguishers are to be decommissioned and replaced with halon-free alternatives. The use of CO<sup>2</sup> fire extinguishers in accommodation spaces should be avoided.
 - .5 Fire buckets may be of metal, plastic or other suitable material and must be sufficiently robust for the intended purpose.
 
 .6 In a decked vessel, an efficient smoke/fire detection system must be fitted in the machinery space at the next renewal survey.
 
-#### *5.3.3.2* *Requirements for decked vessels of 9.0m to less than 15.0m Length overall*
+#### *5.3.3.2 Requirements for decked vessels of 9.0m to less than 15.0m Length overall*
 
 - .1 One jet of water to reach any part of the vessel. This is to be demonstrated using a self-priming hand fire pump fitted above deck level, with the sea suction outside the machinery space. If the self-priming hand pump is also used for bilge pumping duties, a change-over valve must be fitted at the pump position outside the machinery space. One hose with a 10mm spray/jet nozzle must be provided.
-- .2 In vessels constructed of wood, a CO2 or water spray fire extinguishing system is to be fitted in the machinery space.
+- .2 In vessels constructed of wood, a CO<sup>2</sup> or water spray fire extinguishing system is to be fitted in the machinery space.
 - .3 Two portable multi-purpose fire extinguishers with minimum fire rating of 13A/113B, suitable for extinguishing oil-based machinery space fires.
 - .4 In addition, two portable multi-purpose fire extinguishers with a minimum fire rating of 5A/34B suitable for extinguishing electrical or accommodation fires.
 - .5 One fire bucket and lanyard.
 
-#### *5.3.3.3* *Requirements for decked vessels of 6.0m to less than 9.0m Length overall*
+#### *5.3.3.3 Requirements for decked vessels of 6.0m to less than 9.0m Length overall*
 
 - .1 Two portable multi-purpose fire extinguishers with a minimum fire rating of 13A/113B, suitable for extinguishing oil-based machinery room fires.
 - .2 In addition, for a vessel fitted with accommodation spaces, one portable multi-purpose fire extinguisher with a minimum fire rating of 5A/34B, suitable for extinguishing electrical or accommodation fires.
 - .3 One fire bucket and lanyard.
 
-#### *5.3.3.4* *Requirements for decked vessels of less than 6.0m Length overall*
+#### *5.3.3.4 Requirements for decked vessels of less than 6.0m Length overall*
 
 - .1 One portable multi-purpose fire extinguisher with a minimum fire rating of 13A/113B, suitable for extinguishing oil-based machinery room fires.
 - .2 One fire bucket and lanyard.
 
-#### *5.3.3.5* *Requirements for open boats*
+#### *5.3.3.5 Requirements for open boats*
 
 - .1 One portable multi-purpose fire extinguisher with a minimum fire rating of 13A/113B. When an inboard/outboard engine is fitted, the extinguisher must be suitable for extinguishing oil/petrolbased fires.
 - .2 One fire bucket and lanyard.
 
-#### *5.3.3.6* *Requirements for all vessels*
+#### *5.3.3.6 Requirements for all vessels*
 
 .1 Means of closing all skylights, doorways, vents and funnel openings to machinery spaces and remote controls, operable from outside the machinery space, to fuel tank outlet valves shall be provided.
 
@@ -1209,7 +1208,7 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 
 - Harbour vessels, boats and craft staying within 30 nautical miles of the shore, or with no cabin accommodation other than a wheelhouse, and
 - lifeboats and liferafts.
-- .3 The requirements for medical supplies and equipment applicable to the three categories of vessel are detailed in the *European Union (Minimum Safety And Health Requirements For Improved*  *Medical Treatment On Board Vessels) Regulations, 2021* (S.I. No. 591 of 2021), which sets out the minimum safety and health requirements for improved medical treatment on board vessels of all kinds. The owner and master should reference the list of medicines and appropriate dosages, as well as required medical equipment for the type of vessel being used, to ensure compliance with the legislation. This list, along with an appropriate checklist, can be found in Marine Notice No. 60 of 2021 – "Minimum Safety and Health Requirements for Improved Medical Treatment on Board Vessels".
+- .3 The requirements for medical supplies and equipment applicable to the three categories of vessel are detailed in the *European Union (Minimum Safety And Health Requirements For Improved Medical Treatment On Board Vessels) Regulations, 2021* (S.I. No. 591 of 2021), which sets out the minimum safety and health requirements for improved medical treatment on board vessels of all kinds. The owner and master should reference the list of medicines and appropriate dosages, as well as required medical equipment for the type of vessel being used, to ensure compliance with the legislation. This list, along with an appropriate checklist, can be found in Marine Notice No. 60 of 2021 – "Minimum Safety and Health Requirements for Improved Medical Treatment on Board Vessels".
 
 - .4 The provision and replenishment of the medical supplies on any vessel is the owner's responsibility. The master is responsible for the use and maintenance of the medical supplies, but he or she may delegate this function to one or more competent members of the crew.
 - .5 Crew should also be made aware of the assistance available from **MEDICO Cork** as the designated Radio Medical Consultation Centre for Ireland. The unit is available to provide vessels at sea with free medical advice by radio on a 24-hour basis. Further details are provided in Marine Notice No. 60 of 2021.
@@ -1239,7 +1238,7 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 
 *This chapter applies to all fishing vessels (pre-2004 and post-2004).*
 
-#### 7.1 General
+##### 7.1 General
 
 - .1 Life-saving appliances must be provided in accordance with this Code.
 - .2 Life-saving appliances must be of types acceptable to the MSO and, where appropriate, must comply with the Marine Equipment Directive (MED): Directive 2014/90/EU, as amended.
@@ -1256,7 +1255,7 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 
 - .1 All vessels must carry at least one lifejacket for each person on board (see also paragraph 7.6.1 below).
 - .2 Lifejackets must be stowed in an easily accessible position.
-- .3 Lifejackets must be of a MED/SOLAS-approved type1 and be fitted with a signalling whistle, light, and retro-reflective tape. Lifejacket donning notices should be displayed, where practicable, in the wheelhouse or other prominent positions.
+- .3 Lifejackets must be of a MED/SOLAS-approved type<sup>1</sup> and be fitted with a signalling whistle, light, and retro-reflective tape. Lifejacket donning notices should be displayed, where practicable, in the wheelhouse or other prominent positions.
 
 ### Carriage of Inflatable Liferafts
 
@@ -1266,9 +1265,9 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 
 | Length | No Persons | Plying Limits | Carriage requirement and type required |
 | --- | --- | --- | --- |
-|  | |  | One or more SOLAS/MED approved | | |
-| 12m Loa or more | Any number | For All Plying Limits | liferaft(s) with sufficient capacity to | | |
-| but less than 15m | of persons |  | accommodate all on board the fishing | | |
+|  | |  | One or more SOLAS/MED approved |
+| 12m Loa or more | Any number | For All Plying Limits | liferaft(s) with sufficient capacity to |
+| but less than 15m | of persons |  | accommodate all on board the fishing |
 | Loa |  |  | vessel (see note 1). |
 |  | More than 4 |  | One or more SOLAS/MED approved |
 |  | persons |  | liferaft(s) with sufficient capacity to |
@@ -1283,14 +1282,14 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 |  | persons on | from safe haven | Liferaft recommended (See note 4). |
 |  | board |  |  |
 
-1 SOLAS is the "International Convention for the Safety of Life at Sea (1974)" of the International Maritime Organization. Chapter III of SOLAS includes requirements for life-saving appliances and arrangements, including requirements for life boats, rescue boats and life jackets according to type of ship.
+<sup>1</sup> SOLAS is the "International Convention for the Safety of Life at Sea (1974)" of the International Maritime Organization. Chapter III of SOLAS includes requirements for life-saving appliances and arrangements, including requirements for life boats, rescue boats and life jackets according to type of ship.
 
 #### Table Notes:
 
-- *.1* *Compliance with the requirements in Table 1 also satisfy the statutory obligations which apply to*  *fishing vessels of Loa 40 feet or more but less than Loa 15m. Liferafts referred to in Table 1* *must* *be fitted with a Hydrostatic Release Unit and be stowed in a position which is the most practical*  *for quick and easy launching on either side of the vessel. Liferafts must be serviced at an*  *approved liferaft servicing station at intervals not exceeding 12 months. Carriage of Inflatable*  *Liferafts On-Board Small Fishing Vessels of Less Than 15 Metres in Length Overall (Loa).*
-- *.2* *The Department recognises that the smallest available approved SOLAS/MED inflatable liferafts*  *are for six persons. To ensure an adequate standard of safety, for fishing vessels carrying 4*  *persons or* *less and which are operating 5 miles or more from a safe haven, non-SOLAS/non-MED*  *inflatable liferafts of the types listed in Note 3 below are accepted for compliance with this* *Code.*  *Such liferafts must be fitted with a Hydrostatic Release Unit and be* *stowed in a position which is*  *the most practical for quick and easy launching on either side of the vessel.* *Such* *liferafts must be* *serviced at an approved liferaft servicing station at intervals not exceeding 12 months.*
-- *.3* *Refer* *to* *Marine Notice No. 33 of 2016* *–* *"Carriage of Inflatable Liferafts On**-Board Small Fishing*  *Vessels of Less Than 15 Metres in Length Overall* *(Loa)**"**.*
-- *.4* *Fishing vessels operating less than 5 miles from a safe haven and with 4 persons or less onboard,*  *are not required to carry a liferaft for compliance with this* *Code. The Department strongly*  *recommends that a liferaft is voluntarily carried onboard such vessels. It is also recommended*  *that such voluntarily carried liferafts are of either the SOLAS/MED type or one of the non-**SOLAS/non-MED types specified in Note 3* *above and that these are serviced at an approved*  *liferaft servicing station at intervals not exceeding 12 months.*
+- *.1 Compliance with the requirements in Table 1 also satisfy the statutory obligations which apply to fishing vessels of Loa 40 feet or more but less than Loa 15m. Liferafts referred to in Table 1 must be fitted with a Hydrostatic Release Unit and be stowed in a position which is the most practical for quick and easy launching on either side of the vessel. Liferafts must be serviced at an approved liferaft servicing station at intervals not exceeding 12 months. Carriage of Inflatable Liferafts On-Board Small Fishing Vessels of Less Than 15 Metres in Length Overall (Loa).*
+- *.2 The Department recognises that the smallest available approved SOLAS/MED inflatable liferafts are for six persons. To ensure an adequate standard of safety, for fishing vessels carrying 4 persons or less and which are operating 5 miles or more from a safe haven, non-SOLAS/non-MED inflatable liferafts of the types listed in Note 3 below are accepted for compliance with this Code. Such liferafts must be fitted with a Hydrostatic Release Unit and be stowed in a position which is the most practical for quick and easy launching on either side of the vessel. Such liferafts must be serviced at an approved liferaft servicing station at intervals not exceeding 12 months.*
+- *.3 Refer to Marine Notice No. 33 of 2016 – "Carriage of Inflatable Liferafts On-Board Small Fishing Vessels of Less Than 15 Metres in Length Overall (Loa)".*
+- *.4 Fishing vessels operating less than 5 miles from a safe haven and with 4 persons or less onboard, are not required to carry a liferaft for compliance with this Code. The Department strongly recommends that a liferaft is voluntarily carried onboard such vessels. It is also recommended that such voluntarily carried liferafts are of either the SOLAS/MED type or one of the non-SOLAS/non-MED types specified in Note 3 above and that these are serviced at an approved liferaft servicing station at intervals not exceeding 12 months.*
 
 ### Lifebuoys
 
@@ -1354,7 +1353,7 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 
 *This chapter applies to all fishing vessels (pre-2004 and post-2004).*
 
-#### 8.1 General
+##### 8.1 General
 
 - .1 This chapter provides information on manning, safety training and qualifications relating to the operation of small commercial fishing vessels.
 - .2 Furthermore, this chapter sets out requirements in relation to musters and drills, regarding emergency procedures on vessels, as well as the regulation of work/rest time.
@@ -1412,7 +1411,7 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 
 *Pages 44–44*
 
-- .1 The master and crew shall comply with the *Merchant Shipping (Musters) (Fishing Vessels)*  *Regulations, 1993* (S.I. No. 48 of 1993).
+- .1 The master and crew shall comply with the *Merchant Shipping (Musters) (Fishing Vessels) Regulations, 1993* (S.I. No. 48 of 1993).
 - .2 The master of a fishing vessel of 12 metres or more in length shall ensure that the crew are instructed, trained and drilled in the use of the life-saving and fire-fighting equipment on the vessel, and that each member of the crew is aware of the location on the vessel of such equipment.
 - .3 This aforesaid instruction and training shall be given before the vessel commences a voyage with a new crew, or new member of the crew, and thereafter at monthly intervals.
 - .4 Life-saving and fire-fighting equipment on a fishing vessel of 12 metres or more in length shall be inspected by the master at intervals of not more than one month.
@@ -1426,8 +1425,8 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 *Pages 45–45*
 
 - .1 The master and owner shall comply, if applicable, with:
-  - a) The *European Union (International Labour Organisation Work in Fishing Convention)*  *(Working Hours) Regulations 2019* (S.I. No. 672 of 2019) – applicable to registered fishing vessels with one or more crew onboard employed under contract.
-  - b) The *European Union (Workers on Board Seagoing Fishing Vessels) (Organisation of Working*  *Time) (Share Fishermen) Regulations 2020* (S.I. No. 585 of 2020) – applicable to all Irish fishing vessels with where crew is made up entirely of share fishers.
+  - a) The *European Union (International Labour Organisation Work in Fishing Convention) (Working Hours) Regulations 2019* (S.I. No. 672 of 2019) – applicable to registered fishing vessels with one or more crew onboard employed under contract.
+  - b) The *European Union (Workers on Board Seagoing Fishing Vessels) (Organisation of Working Time) (Share Fishermen) Regulations 2020* (S.I. No. 585 of 2020) – applicable to all Irish fishing vessels with where crew is made up entirely of share fishers.
 - .2 For vessels falling outside the above-mentioned legislation, the requirements of the regulations are recommended to be complied with.
 - .3 The aforementioned regulations prescribe the maximum hours of work and minimum hours of rest for workers on board sea-going fishing vessels, as well as the requirement for records to be kept of their hours of work or rest.
 
@@ -1469,9 +1468,9 @@ In a vessel with a gas-extinguishing system, the boundary of the machinery space
 
 *Pages 46–46*
 
-- .1 Every vessel must comply with the requirements of the *Fishing Vessel (Radio Installations)*  *Regulations, 1998* (S.I. No. 544 of 1998), as amended by the *Fishing Vessel (Radio Installations)*  *(Amendment) Regulations, 2002* (S.I. No. 472 of 2002).
-- .2 The following sections of this Chapter are an amalgam (abridged and edited for the purposes of this Code) of the radio installations regulations for vessels of **less than 12m L****oa**, and for vessels of **L****oa** **greater than or equal to 12m** but less than 17m.
-- .3 All vessels are required to have on board a ship radio licence issued by the Department for the sea area of operation, installed radiocommunication equipment and to have on board the appropriate radio operator holding the required certificate of competency. Any EPIRB or PLB devices must be registered with the EPIRB and PLB registry. The following legislation applies: the *Wireless*  *Telegraphy (Ship Station Radio Licence) Regulations, 2006* (S.I. No. 414 of 2006) and the *Wireless*  *Telegraphy Act, 1926 (Section 3) (Exemption of 406MHz Personal Locator Beacons) Order, 2010* (S.I. No. 290 of 2010). The Radio Regulations of the International Telecommunications Union (ITU) apply in Ireland and the relevant Articles, Appendices, Resolutions and Recommendations apply on board all Irish vessels.
+- .1 Every vessel must comply with the requirements of the *Fishing Vessel (Radio Installations) Regulations, 1998* (S.I. No. 544 of 1998), as amended by the *Fishing Vessel (Radio Installations) (Amendment) Regulations, 2002* (S.I. No. 472 of 2002).
+- .2 The following sections of this Chapter are an amalgam (abridged and edited for the purposes of this Code) of the radio installations regulations for vessels of **less than 12m Loa**, and for vessels of **Loa greater than or equal to 12m** but less than 17m.
+- .3 All vessels are required to have on board a ship radio licence issued by the Department for the sea area of operation, installed radiocommunication equipment and to have on board the appropriate radio operator holding the required certificate of competency. Any EPIRB or PLB devices must be registered with the EPIRB and PLB registry. The following legislation applies: the *Wireless Telegraphy (Ship Station Radio Licence) Regulations, 2006* (S.I. No. 414 of 2006) and the *Wireless Telegraphy Act, 1926 (Section 3) (Exemption of 406MHz Personal Locator Beacons) Order, 2010* (S.I. No. 290 of 2010). The Radio Regulations of the International Telecommunications Union (ITU) apply in Ireland and the relevant Articles, Appendices, Resolutions and Recommendations apply on board all Irish vessels.
 
 ### Functional Requirements
 
@@ -1492,7 +1491,7 @@ h. of transmitting and receiving signals for locating,
 
 as set forth in the International Convention for the Safety of Life at Sea (SOLAS), 1974, as amended.
 
-#### *9.2.3* *Installation, Location and Control of Radio Equipment*
+#### *9.2.3 Installation, Location and Control of Radio Equipment*
 
 - .1 Every vessel shall be provided with radio installations, capable of complying with the functional requirements prescribed by section 9.2.2 above, throughout its intended voyage unless exempted under Regulation 3 of the *Fishing Vessels (Radio Installations) Regulations, 1998* (S.I. No. 544 of 1998).
 - .2 Where, in the opinion of the Minister, it is feasible to comply with the functional requirements, prescribed by section 9.2.2 above, by means of a fixed installation, every radio installation shall:
@@ -1500,11 +1499,11 @@ as set forth in the International Convention for the Safety of Life at Sea (SOLA
   - b. be so located as to ensure the greatest possible degree of safety and operational availability;
   - c. be protected against harmful effects of water, extremes of temperature and other adverse environmental conditions; and
   - d. be clearly marked with the call sign, the ship station identity and other codes as applicable for the use of the radio installation.
-- .3 In addition, on vessels of **greater than 12 m L****oa**, every radio installation shall be provided with reliable, permanently arranged electrical lighting, independent of the main and emergency sources of electrical power, for the adequate illumination of the radio controls and for operating the radio installation.
+- .3 In addition, on vessels of **greater than 12 m Loa**, every radio installation shall be provided with reliable, permanently arranged electrical lighting, independent of the main and emergency sources of electrical power, for the adequate illumination of the radio controls and for operating the radio installation.
 - .4 Control of the VHF radiotelephone channels, required for navigational safety, shall be immediately available in the wheelhouse, convenient to the conning position.
 - .5 Every radio transmitter and receiver fitted in accordance with the Regulations shall be provided with a suitable antenna or antennas. The antennas shall be so constructed and sited to enable each radio installation to perform effectively its intended communication function.
 
-- .6 On vessels of **greater than 12 m L****oa**, where wire antennas are provided as part of a radio installation they shall be fitted with suitable insulators and, if suspended between supports liable to whipping, be protected against breakage.
+- .6 On vessels of **greater than 12 m Loa**, where wire antennas are provided as part of a radio installation they shall be fitted with suitable insulators and, if suspended between supports liable to whipping, be protected against breakage.
 - .7 Where, in the opinion of the Minister, it is not feasible to comply with the functional requirements, prescribed by section 9.2.2 above, by means of a fixed installation, every radio installation shall:
   - a. be an approved portable waterproof transmitter and receiver;
   - b. be provided with a suitable antenna; and
@@ -1514,7 +1513,7 @@ as set forth in the International Convention for the Safety of Life at Sea (SOLA
 
 *Pages 48–49*
 
-- .1 Every fishing vessel of **less than 12 m L****oa** shall be provided with:
+- .1 Every fishing vessel of **less than 12 m Loa** shall be provided with:
   - a. a VHF radio installation capable of transmitting and receiving radiotelephony on the frequencies 156.300 MHz (channel 6), 156.650 MHz (channel 13), and 156.800 MHz (channel 16); and
   - b. a satellite emergency position-indicating radio beacon (satellite EPIRB), which shall be:
     - i. capable of transmitting a distress alert either through the polar orbiting satellite service operating on the 406 MHz and 121.5 MHz bands, or the 1.6 GHz band;
@@ -1523,7 +1522,7 @@ as set forth in the International Convention for the Safety of Life at Sea (SOLA
     - iv. capable of floating free if the vessel sinks and of being automatically activated when afloat; and
     - v. capable of being activated manually.
 - .2 The EPIRB must be correctly programmed, registered and licensed as per Marine Notice No. 8 of 2006 - "Registration and Care of COSPAS-SARSAT 406 MHz EPIRB's Installed on Irish Vessels", and Marine Notice No. 13 of 2012 - "Irish Ship Radio Licence and EPIRB Databases".
-- .3 Every fishing vessel of **12 m L****oa** **and greater** shall be provided with:
+- .3 Every fishing vessel of **12 m Loa and greater** shall be provided with:
   - a. a VHF radio installation capable of transmitting and receiving:
     - i. DSC on the frequency 156.525 MHz (channel 70). It shall be possible to initiate the transmission of distress alerts on channel 70 from the position from which the vessel is normally navigated; and
     - ii. radiotelephony on the frequencies 156.300 MHz (channel 6), 156.650 MHz (channel 13), and 156.800 MHz (channel 16);
@@ -1545,7 +1544,7 @@ as set forth in the International Convention for the Safety of Life at Sea (SOLA
 
 *Pages 49–50*
 
-- .1 In addition to meeting the requirements of paragraphs 9.2.4.1 and 9.2.4.2 above, every fishing vessel of **less than 12 m L****oa** engaged on voyages beyond Sea Area A1, but remaining within Sea Area A2, shall be provided with:
+- .1 In addition to meeting the requirements of paragraphs 9.2.4.1 and 9.2.4.2 above, every fishing vessel of **less than 12 m Loa** engaged on voyages beyond Sea Area A1, but remaining within Sea Area A2, shall be provided with:
   - a. a VHF radio installation capable of transmitting and receiving:
     - i. DSC on the frequency 156.525 MHz (Channel 70). It shall be possible to initiate the transmission of distress alerts on channel 70 from the position from which the vessel is normally navigated; and
     - ii. radiotelephony on the frequencies 156.300 MHz (Channel 6), 156.650 MHz (Channel 13), and 156.800 MHz (Channel 16);
@@ -1555,7 +1554,7 @@ as set forth in the International Convention for the Safety of Life at Sea (SOLA
   - i. 2187.5 kHz (assigned frequency) using DSC; and
   - ii. 2182 kHz using radiotelephony; and
 - d. a radio installation capable of maintaining a continuous DSC watch on the frequency 2187.5 kHz (assigned frequency) which may be separate from, or combined with, that required by subparagraph (c)(i).
-- .2 In addition to meeting the requirements of paragraph 9.2.4.3 above, every fishing vessel of **12 m**  **L****oa** **and greater** engaged on occasional voyages beyond Sea Area A1, but remaining within Sea Area A2, shall be provided with:
+- .2 In addition to meeting the requirements of paragraph 9.2.4.3 above, every fishing vessel of **12 m Loa and greater** engaged on occasional voyages beyond Sea Area A1, but remaining within Sea Area A2, shall be provided with:
   - a. an MF radio installation capable of transmitting and receiving, for distress and safety purposes, on the frequencies:
     - i. 2187.5 kHz (assigned frequency) using DSC; and
     - ii. 2182 kHz using radiotelephony;
@@ -1613,7 +1612,7 @@ as set forth in the International Convention for the Safety of Life at Sea (SOLA
 - .1 Equipment shall be so designed that the main units can be replaced readily, without elaborate recalibration or readjustment.
 - .2 Where applicable, equipment shall be so constructed and installed that is readily accessible for inspection and on-board maintenance purposes.
 - .3 Adequate information shall be provided to enable the equipment to be properly operated and maintained.
-- .4 On every fishing vessel of **12 m L****oa** **and greater**, a member of the crew, nominated by the master shall, while the vessel is at sea, carry out the appropriate tests and checks specified in **Annex 3** (Radio Equipment Tests and Reserve Power Checks). If any of the radio installations required by the Radio Regulations is not in a working order, the master shall be informed and the details recorded in the Radio Log.
+- .4 On every fishing vessel of **12 m Loa and greater**, a member of the crew, nominated by the master shall, while the vessel is at sea, carry out the appropriate tests and checks specified in **Annex 3** (Radio Equipment Tests and Reserve Power Checks). If any of the radio installations required by the Radio Regulations is not in a working order, the master shall be informed and the details recorded in the Radio Log.
 
 ### Radio Personnel
 
@@ -1624,17 +1623,17 @@ as set forth in the International Convention for the Safety of Life at Sea (SOLA
 - .3 In the case of fishing vessels complying with the requirements of paragraph 9.2.4.3 above, the personnel shall be holders of at least the Radio Operator's Short-Range Certificate granted by the Department, or an equivalent certificate recognised by the Department as being equivalent.
 - .4 In the case of fishing vessels complying with the additional requirements of paragraphs 9.2.5.1 and 9.2.5.2 above, the personnel shall be holders of at least the Radio Operator's Long-Range Certificate granted by the Department, or an equivalent certificate recognised by the Department as being equivalent.
 
-##### *9.2.11* *Radio Records*
+###### *9.2.11 Radio Records*
 
-.1 On every fishing vessel of **12 m L****oa** **and greater**, a record shall be kept, as specified in **Annex 4** (Radio Log), and as required by the Radio Regulations, of all incidents connected with the radiocommunication service which appear to be of importance to safety of life at sea.
+.1 On every fishing vessel of **12 m Loa and greater**, a record shall be kept, as specified in **Annex 4** (Radio Log), and as required by the Radio Regulations, of all incidents connected with the radiocommunication service which appear to be of importance to safety of life at sea.
 
 #### 10 NAVIGATION EQUIPMENT, LIGHTS, SHAPES & SOUND SIGNALS
 
 *This chapter applies to all fishing vessels (pre-2004 and post-2004).*
 
-#### 10.1 General
+##### 10.1 General
 
-.1 All fishing vessels must comply with the *International Regulations for Preventing Collisions at Sea* (COLREGS), which are implemented in Irish law by the *Merchant Shipping (Collision Regulations)*  *(Ships and Water Craft on the Water) Order 2012* (S.I. No. 507 of 2012), and the *Signals of Distress*  *(Ships) Rules 2012* (S.I. No.170 of 2012). Further information can be found in Marine Notice No. 06 of 2013.
+.1 All fishing vessels must comply with the *International Regulations for Preventing Collisions at Sea* (COLREGS), which are implemented in Irish law by the *Merchant Shipping (Collision Regulations) (Ships and Water Craft on the Water) Order 2012* (S.I. No. 507 of 2012), and the *Signals of Distress (Ships) Rules 2012* (S.I. No.170 of 2012). Further information can be found in Marine Notice No. 06 of 2013.
 
 ### Navigation Equipment
 
@@ -1667,9 +1666,9 @@ as set forth in the International Convention for the Safety of Life at Sea (SOLA
 | 1 Port light | 1 mile | 2 miles |
 | 1 Stern light | 2 miles | 2 miles |
 
-.2 A power-driven vessel of **less than 12 metres L****oa** may, in lieu of the above lights, exhibit an allround white light and sidelights.
+.2 A power-driven vessel of **less than 12 metres Loa** may, in lieu of the above lights, exhibit an all-round white light and sidelights.
 
-.3 A power-driven vessel of **less than 7 metres L****oa** with a maximum speed not exceeding 7 knots may, in lieu of the above requirements, exhibit an all-round white light of visibility 2 miles and, if practicable, side lights.
+.3 A power-driven vessel of **less than 7 metres Loa** with a maximum speed not exceeding 7 knots may, in lieu of the above requirements, exhibit an all-round white light of visibility 2 miles and, if practicable, side lights.
 
 ### Fishing Lights
 
@@ -1701,7 +1700,7 @@ One all-round red light over one all-round white light, one metre apart; both wi
 
 *Pages 55–55*
 
-- .1 The masthead light of vessels **12 metres or more L****oa** must be exhibited not less than 2.5 metres above the gunwale. However, on vessels **less than 12 metres L****oa** the masthead light may be carried less than 2.5 metres above the gunwale, providing there is at least one metre between the sidelights and the mast light.
+- .1 The masthead light of vessels **12 metres or more Loa** must be exhibited not less than 2.5 metres above the gunwale. However, on vessels **less than 12 metres Loa** the masthead light may be carried less than 2.5 metres above the gunwale, providing there is at least one metre between the sidelights and the mast light.
 - .2 The lower of the two all-round fishing lights shall be at a height above the sidelights not less than twice the distance between the vertical lights. Sidelights must be positioned above the gunwale so as not to be so low as to be interfered with by deck lights. The stern light must be positioned where it can be clearly seen.
 - .3 Where an additional all-round white light is fitted to indicate the direction of outlying fishing gear, it must be shown at a horizontal distance of not less than 2 metres, and not more than 6 metres, away from the all-round red and white lights. It must be vertically displayed not higher than the all-round white light, and above the sidelights.
 
@@ -1721,14 +1720,14 @@ One all-round red light over one all-round white light, one metre apart; both wi
 
 *Pages 56–56*
 
-.1 All vessels must be provided with the means of making an efficient sound signal. Vessels of **12**  **metres or more L****oa** must be provided with an approved whistle with a frequency between 250 and 700 Hz, which is audible for a distance of 0.5 miles, and a bell with a diameter of at least 200mm.
+.1 All vessels must be provided with the means of making an efficient sound signal. Vessels of **12 metres or more Loa** must be provided with an approved whistle with a frequency between 250 and 700 Hz, which is audible for a distance of 0.5 miles, and a bell with a diameter of at least 200mm.
 
 ### Charts and Nautical Publications
 
 *Pages 56–56*
 
 - .1 Fishers should be aware of the contents of important 'fishing related' Marine Notices, which are a source of valuable safety advice. Copies of individual Marine Notices are available from the Department's Marine Notice webpage, or from the MSO.
-- .2 In line with the requirements of the *Merchant Shipping (Carriage of Nautical Charts and*  *Publications) Regulations 2021* (S.I. No. 149 of 2021), vessels should carry an up to date copy of the Illustrated Table of Life Saving Signals.
+- .2 In line with the requirements of the *Merchant Shipping (Carriage of Nautical Charts and Publications) Regulations 2021* (S.I. No. 149 of 2021), vessels should carry an up to date copy of the Illustrated Table of Life Saving Signals.
 
 ### Signalling Lamp
 
@@ -1746,9 +1745,9 @@ One all-round red light over one all-round white light, one metre apart; both wi
 
 *Pages 56–57*
 
-.1 Where electrical power supply is provided, and where practicable, all vessels of **7m L****oa** **and over** should carry an efficient fixed and/or portable searchlight suitable for use in man overboard search and recovery operations.
+.1 Where electrical power supply is provided, and where practicable, all vessels of **7m Loa and over** should carry an efficient fixed and/or portable searchlight suitable for use in man overboard search and recovery operations.
 
-#### 10.15 Navigation Safety
+##### 10.15 Navigation Safety
 
 - .1 Before departure, Masters must take steps to plan for any intended voyage, including all stages of the voyage, taking into account weather forecasts, tidal information, navigation and pilotage, and any other factor that may affect the safe navigation of their vessel.
 - .2 The voyage plan shall be from berth to berth, and with contingency plans in place. Further details can be found in Marine Notice No. 41 of 2020.
@@ -1757,13 +1756,13 @@ One all-round red light over one all-round white light, one metre apart; both wi
 
 *This chapter applies to all fishing vessels (pre-2004 and post-2004)*
 
-#### 11.1 General
+##### 11.1 General
 
 - .1 The provisions within this chapter, except for those referred to in paragraph.2 below, represent *recommendations* that owners may wish to use for guidance, when optionally upgrading their vessels.
-- .2 The following provisions, which are safety-related, *must be* *complied with*, taking into account the size of the vessel and range of operation:
+- .2 The following provisions, which are safety-related, *must be complied with*, taking into account the size of the vessel and range of operation:
   - a. *flooding danger where a toilet is fitted* (section 11.6),
   - b. *escapes* (section 11.7),
-  - *c.* *safety ventilation* (section 11.8), and
+  - *c. safety ventilation* (section 11.8), and
   - d. *lighting* (section 11.10).
 - .3 Accommodation and working spaces should be kept clear and, as far as possible, protected from the sea and provide adequate protection for crew against falls on the vessel or from falling overboard.
 
@@ -1867,7 +1866,7 @@ factor for the rolling period (rolling coefficient) as given in paragraph 4;
 
 B breadth of the vessel in metres:
 
-Tr time for a full rolling period in seconds (i.e. for one oscillation "to and
+T<sub>r</sub> time for a full rolling period in seconds (i.e. for one oscillation "to and
 
 from" port - starboard - port, or vice versa).
 
@@ -1880,7 +1879,7 @@ from" port - starboard - port, or vice versa).
 | Deep-sea fishing boats | 0.80 |
 | Boats with a live fish well | 0.60 |
 
-\* The stated values are mean values. Generally, f values observed during the tests were within \pm 0.05 of those given above.
+<sup>\* </sup>The stated values are mean values. Generally, f values observed during the tests were within \pm 0.05 of those given above.
 
 - .5 It should be noted that the greater the distance of masses from the rolling axis, the greater the rolling coefficient will be. Therefore, it can be expected that:
   - a. the rolling coefficient for an unloaded vessel will be higher than that for a loaded vessel; and
@@ -1899,7 +1898,7 @@ from" port - starboard - port, or vice versa).
 - .12 The initial stability may also be more easily determined graphically by using the sample nomogram (fig.1) as described below:
   - a. The values for B and f are marked in the relevant scales and connected by a straight line (1)*.* This straight line intersects the vertical line mm at the point M.
 
-b. A second straight line (2) which connects this point M and the point on the Tr scale corresponding with the determined rolling period intersects the GM scale at the requested value.
+b. A second straight line (2) which connects this point M and the point on the T<sup>r</sup> scale corresponding with the determined rolling period intersects the GM scale at the requested value.
 
 ![Fig.1](assets/p062-f01.webp)
 
@@ -1915,9 +1914,9 @@ b. A second straight line (2) which connects this point M and the point on the T
   - .7 Care should be taken to ensure that there is a reasonable clearance of water under the keel and at the sides of the vessel.
   - .8 Weights of reasonable size which are liable to swing (e.g. a lifeboat), or liable to move (e.g. a drum), should be secured against such movement. The free surface effects of slack tanks should be kept as small as is practicable during the test.
 
-##### *12.2.2* *Limitations on the use of this method*
+##### *12.2.2 Limitations on the use of this method*
 
-- .1 A long period of roll, corresponding to a GMo of 0.20 m or below, indicates a condition of low stability. However, under such circumstances, accuracy in determination of the actual value of GMo is reduced.
+- .1 A long period of roll, corresponding to a GM<sup>o</sup> of 0.20 m or below, indicates a condition of low stability. However, under such circumstances, accuracy in determination of the actual value of GMo is reduced.
 - .2 If, for some reason, these rolling tests are carried out in open, deep but smooth waters, inducing the roll, for example, by putting over the helm, then the GMo calculated by using the method and coefficient of paragraph 1 above should be reduced by a figure to be estimated by the Administration to obtain the final answer.
 - .3 The determination of stability by means of the rolling test in disturbed waters should only be regarded as a very approximate estimation. If such a test is performed, care should be taken to discard readings, which depart appreciably from the majority of other observations. Forced oscillations corresponding to the sea period and differing from the natural period at which the vessel seems to move should be disregarded. In order to obtain satisfactory results, it may be necessary to select intervals when the sea action is least violent and it may be necessary to discard a considerable number of observations.
 
@@ -1959,25 +1958,25 @@ Applies to all fishing vessels (Pre-2004 and Post-2004)
 - .6 Never remove any ballast in an attempt to improve the rolling behaviour of a stiff vessel (that is a boat with high initial stability, and therefore a short roll period), without the express professional advice of a fully qualified naval architect.
 - .7 Investigate the possibilities for increasing reserve buoyancy; both to limit the chance of capsize for decked vessels, and to increase the survivability of open boats in the event of swamping.
 
-##### *13.1.4* *Actions at Sea*
+#### *13.1.4 Actions at Sea*
 
-###### *13.1.4.1* *Watertight Integrity*
+##### *13.1.4.1 Watertight Integrity*
 
 .1 Whenever practicable, especially during bad weather or when undertaking fishing operations, care should be taken to maintain watertight integrity. For instance, it is prudent to close and secure hatch covers, companionways etc., and to keep wheelhouse doors and windows closed whenever possible. Any hatch required to be opened at sea should be opened for as short a time as practicable. However, vessel operators should take care not to close ventilators to engine compartments or accommodation spaces, except when necessary in emergency situations.
 
-###### *13.1.4.2* *Freeing Ports (See also: Chapter 2, section 2.3)*
+##### *13.1.4.2 Freeing Ports (See also: Chapter 2, section 2.3)*
 
 - .1 Operators of decked vessels must ensure that freeing ports are of adequate dimensions and are correctly positioned so that they drain any water from the deck quickly and effectively. If fitted with flaps or slides, these should be regularly maintained and lubricated, and secured open at sea, if appropriate. Chapter 2 (section 2.3) gives technical advice on this subject.
 - .2 Care should be taken to ensure that freeing ports are not obstructed by fishing gear, catch, etc., and that deck pound arrangements do not have the potential to trap water on deck.
 
-###### *13.1.4.3* *Stowage*
+##### *13.1.4.3 Stowage*
 
 - .1 As little equipment as possible should be stowed at any time on the deck or in any other high location, i.e. in deckhouses, forecastles, etc.
 - .2 Where practicable, on decked boats, spare fishing gear, fuel, water, ice and boxes should be securely stowed below deck, as should the catch, as soon as possible after taking it on board.
 - .3 All stowage must be secure. Care should be taken that fishing gear, catch, ice or boxes, cannot shift as a result of vessel motion.
 - .4 The catch should be properly secured against shifting, which could cause dangerous trim or heel of the vessel. The scantlings of portable fish-hold divisions, if fitted, should be to the satisfaction of the Authorised Person.
 
-###### *13.1.4.4* *Vessel Operation*
+##### *13.1.4.4 Vessel Operation*
 
 - .1 When working with gear such as trawls or dredges, arrange the towing blocks or other attachment to the vessel, as low as possible and near to the centreline.
 - .2 If towed gear comes fast on a seabed or other obstruction -reduce engine power immediately.
@@ -2015,7 +2014,7 @@ Radio tests should be noted in the RADIO LOG – see Annex 4.
 - .1 The proper operation of the DSC facilities shall be tested at least once each week by means of a test call, when within communication range of a coast radio station fitted with DSC equipment.
 - .2 Where a ship has been out of communication range of a coast radio station fitted with DSC equipment for a period of longer than one week, a test call shall be made on the first occasion that the ship is within communication range of such a coast radio station.
 
-###### *14.1.3* *Monthly*
+#### *14.1.3 Monthly*
 
 - .1 Each EPIRB and satellite EPIRB shall be tested at least once each month to determine its capability to operate properly using the means provided on the device and without using the satellite system.
 - .2 Each search and rescue radar transponder shall be checked at least once each month for security and signs of damage.
@@ -2032,7 +2031,7 @@ Radio tests should be noted in the RADIO LOG – see Annex 4.
   - c. the position of the vessel at, at least, one given time each day.
 - .2 The recording shall be made during or as soon as practicable after the event concerned.
 
-###### **ANNEX 5 - ANCHORS AND CABLES**
+##### ANNEX 5 - ANCHORS AND CABLES
 
 (Referred to in Chapter 4)
 
@@ -2064,7 +2063,7 @@ B = Beam in Metres (Maximum -Outside planking or plating)
 
 D = Depth in Metres (Maximum -Deck at side to top of keel)
 
-###### Example:
+##### Example:
 
 GRP Potter:- L = 11.34 m; Beam = 4.08 m; Depth = 2.12 m
 

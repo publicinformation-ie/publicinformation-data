@@ -45,7 +45,7 @@ The total amount committed to selected projects from the Ireland's EU Just Trans
 
 ### 7.3.1 Priority 1: Generating employment for former peat communities by investing in the diversification of the local economy
 
-#### *Supporting the economic diversification of the local economy through the* *development of the regenerative tourism sector*
+#### *Supporting the economic diversification of the local economy through the development of the regenerative tourism sector*
 
 Fáilte Ireland is supporting the development of regenerative tourism in the Midlands to diversify local economies and strengthen the appeal of the Midlands as a tourist destination.
 
@@ -79,11 +79,11 @@ Through Fáilte Ireland, Bord Na Móna were awarded €3.6 million in June 2024 
 
 ### 7.3.3 Priority 3: Providing former peat communities with smart and sustainable mobility options to enable them to benefit directly from the green transition
 
-#### *Support decarbonisation of fleet for private bus operators and public* *local bus routes*
+#### *Support decarbonisation of fleet for private bus operators and public local bus routes*
 
 This action will progress during 2025, including the provision of expert advice and supports for specific aspects of electrification. Key stakeholders providing advice include ESB Networks, civil engineering designers, electric bus manufacturers, and planning experts. Electrification consultancy and electrification grants will be made available, while at the same time progressing the electrification of an existing diesel Local Link route.
 
-#### *Installation of publicly available charge point infrastructure at community* *centre sites*
+#### *Installation of publicly available charge point infrastructure at community centre sites*
 
 Zero Emissions Vehicles Ireland are supporting the delivery of Destination Charge Point infrastructure across the designated Territory via the EU Just Transition Fund. More detail on this can be found in chapter 14, 14.2.4 'Zero Emissions Vehicles Ireland (ZEVI) programme initiatives'.
 

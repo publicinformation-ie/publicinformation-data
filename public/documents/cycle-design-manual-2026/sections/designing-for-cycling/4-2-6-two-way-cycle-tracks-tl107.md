@@ -6,10 +6,10 @@ Table 4.13: Opportunities and challenges of two-way cycle tracks
 
 ## 4.2.6.1 Design Considerations
 
-- **»** Require less overall width than oneway tracks;
+- **»** Require less overall width than one-way tracks;
 - **»** Allows more flexible use of space where cycle flows are tidal;
 - **»** Can provide a higher level of service when provided on the side of the road with significantly less kerbside activity and/or junctions; and
-- **»** Where width allows, providing twoway track on both sides of a busy road can reduce the need for people to cross.
+- **»** Where width allows, providing two-way track on both sides of a busy road can reduce the need for people to cross.
 
 - **»** Transitions between the cycle track and the carriageway are more difficult for cyclists travelling against the flow of traffic;
 - **»** The interface between the cycle track and major junctions along the route can be more complex, typically resulting in more delay for all users;
@@ -21,10 +21,10 @@ Two-way cycle tracks (as shown in Figure 4.22) can be well suited to inter-urban
 
 Situations where two-way tracks may be more appropriate than one-way cycle tracks in urban areas include:
 
-- **»** **Constrained routes** two-way cycle tracks require less overall width than one-way tracks. For example, a 2.0 m wide one-way cycle track will be needed on both sides of the road to enable safe overtaking and side-by-side cycling but a 3.0 m wide two-way track can cater for a significant flow of cycle traffic with space for faster cyclists to overtake slower cyclists;
-- **»** **Routes with tidal flows** where cycle flows are tidal (with significantly larger flows in one direction during the peak periods), two-way tracks can represent a more flexible use of space than one-way tracks as cyclists can move out into the 'opposing lane' within the cycle track to overtake. Two-way cycle tracks also allow for side-by-side cycling when flows in the opposite direction are low;
-- **»** **Routes with kerbside activity predominately on only one side** – two-way tracks can be useful when there are greater levels of kerbside activity and side roads on one side than the other (such as promenades and riversides). The two-way cycle track can be located on the side with less activity and conflict; and
-- **»** **Alongside busy roads** providing two-way cycle tracks on both sides of busy roads with destinations on both sides has the advantage that it reduces the need for people to cross the road.
+- **» Constrained routes** two-way cycle tracks require less overall width than one-way tracks. For example, a 2.0 m wide one-way cycle track will be needed on both sides of the road to enable safe overtaking and side-by-side cycling but a 3.0 m wide two-way track can cater for a significant flow of cycle traffic with space for faster cyclists to overtake slower cyclists;
+- **» Routes with tidal flows** where cycle flows are tidal (with significantly larger flows in one direction during the peak periods), two-way tracks can represent a more flexible use of space than one-way tracks as cyclists can move out into the 'opposing lane' within the cycle track to overtake. Two-way cycle tracks also allow for side-by-side cycling when flows in the opposite direction are low;
+- **» Routes with kerbside activity predominately on only one side** – two-way tracks can be useful when there are greater levels of kerbside activity and side roads on one side than the other (such as promenades and riversides). The two-way cycle track can be located on the side with less activity and conflict; and
+- **» Alongside busy roads** providing two-way cycle tracks on both sides of busy roads with destinations on both sides has the advantage that it reduces the need for people to cross the road.
 
 ![Figure 4.22: Two-way cycle track, Wilton Terrace, Dublin.](assets/p055-f01.webp)
 

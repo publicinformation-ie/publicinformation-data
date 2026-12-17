@@ -2,11 +2,11 @@
 
 ![](assets/p001-f01.webp)
 
-## **Code of Practice**
+## Code of Practice
 
 Design, Construction, Equipment, and Operation of Small Fishing Vessels of less than 15 metres Length overall
 
-### **Code of Practice, Design, Construction, Equipment and Operation of Small Fishing Vessels of less** **than 15 metres in length overall**
+### Code of Practice, Design, Construction, Equipment and Operation of Small Fishing Vessels of less than 15 metres in length overall
 
 | 1 | General7 |  |
 | --- | --- | --- |
@@ -70,7 +70,6 @@ Design, Construction, Equipment, and Operation of Small Fishing Vessels of less 
 |  | 4.1.6 | Electrical Installations | 25 |
 |  | 4.1.7 | Pumping and Piping Systems | 27 |
 | 4. | 2 | Part B – Post-2004 fishing vessels | 28 |
-|  |  |  |  |
 
 | Machinery | 28 |
 | --- | --- |

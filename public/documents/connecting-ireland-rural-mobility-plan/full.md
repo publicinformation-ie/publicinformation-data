@@ -21,7 +21,7 @@ November 2021
 
 ![](assets/p002-f01.webp)
 
-#### **Contents**
+#### Contents
 
 | 1 | Introduction | 2 |
 | --- | --- | --- |
@@ -68,13 +68,13 @@ Established in 2009, the NTA oversees the development of the public transport ne
 
 The NTA has several functions when it comes to public transport:
 
-#### **Public Service Obligation (PSO) Services**
+#### Public Service Obligation (PSO) Services
 
 Each year NTA makes funding available to public transport operators for the provision of socially necessary public transport services in Ireland. Operators including Bus Éireann, larnród Éireann, Dublin Bus, Transdev and Go-Ahead Ireland provide these Public Service Obligation (PSO) services, under contract to the NTA.
 
 The NTA not only monitors the delivery of the PSO network, but pro-actively works with operators to improve the effectiveness of existing services and to introduce new ones to meet changing needs. The PSO network includes city and town bus services, longer distance routes connecting towns and villages, as well as local services linking rural areas to nearby towns and villages.
 
-#### **Licensed Public Passenger Services**
+#### Licensed Public Passenger Services
 
 Under the Public Transport Regulation Act 2009 (PTR Act 2009), the NTA is responsible for licensing of public bus passenger services. Licensed public bus passenger services are often called 'commercial bus services', as they are operated without any public subsidy from the NTA. Commercial bus services provide services on a significant proportion of the interurban and regional public transport network providing connections into cities and other major destinations such as large towns and airports. Commercial bus services also provide connections to rural towns and villages.
 
@@ -110,11 +110,11 @@ Connecting Ireland is underpinned by a range of National Polices and will make a
 
 An urgent response to Climate Change is at the core of the current suite of National Strategies and Policies published by the Government. First amongst these is the Climate Action Plan, which sets ambitious targets for decarbonising the transport sector, with a commitment to achieving a 50% reduction in emissions by 2030. It also calls for an additional 500,000 trips per week to be made by sustainable modes by 2035. These twin commitments cannot be met without also improving access to better public transport across Ireland.
 
-#### **National Planning Framework**
+#### National Planning Framework
 
 The National Planning Framework Project Ireland 2040 (NPF) provides the strategic framework which sets a range of regional and local plans in motion. Ireland 2040 has shaped our approach to Connecting Ireland and implementing the plan will help to meet the NPF's strategic outcomes of 'Sustainable mobility', Enhanced Regional Connectivity and Strengthened Rural Economies and Communities.
 
-#### **Programme for Government**
+#### Programme for Government
 
 Amongst the commitments within the current Programme for Government involves the development and implementation of a sustainable rural mobility plan. Such a plan would introduce a public transport service standard under which all settlements over a certain population will have adequate access to the Transport for Ireland (TFI) public transport network. This would include travel for work and educational purposes but also for shopping, visiting friends and family, participating in community and leisure activities, accessing healthcare services, and all sorts of other journeys that people want to make.
 
@@ -128,19 +128,19 @@ Our Rural Future places a strong emphasis on remote working hubs as a catalyst t
 
 ![](assets/p008-f02.webp)
 
-#### **National Planning Framework**
+#### National Planning Framework
 
 ![](assets/p008-f03.webp)
 
 National Strategic Outcomes: Sustainable Mobility, Enhanced Regional Accessibility, Strengthened Rural Economies and Communities
 
-#### **National Development Plan**
+#### National Development Plan
 
 ![](assets/p008-f04.webp)
 
 Investment Priorities: Environmentally Sustainable Public Transport, Climate Action, Rural Development
 
-#### **Climate Action Plan**
+#### Climate Action Plan
 
 ![](assets/p008-f05.webp)
 
@@ -168,7 +168,7 @@ Covid-19 has presented one of the largest challenges faced by public transport i
 
 From 2012 to 2019 patronage on public transport services grew by 40%. Additional patronage growth also occurred on Rural Transport services known as TFI Local Link, which carried 2.5m passengers at its peak.
 
-#### **Annual Patronage on Public Transport (millions)**
+#### Annual Patronage on Public Transport (millions)
 
 ![](assets/p009-f01.webp)
 
@@ -192,7 +192,7 @@ Some examples of recent success include...
 
 Route 363, Tallow to Dungarvan is the most used route in the entire Local Link network. Connecting Tallow, Lismore and Cappoquin to Dungarvan the service carried over 67,000 passengers in 2019. The route continues to be grow in popularity with usage recovering following the relaxation of Covid restrictions on public transport this year.
 
-###### **Cavan Town Routes**
+##### Cavan Town Routes
 
 ![](assets/p011-f01.webp)
 
@@ -210,11 +210,11 @@ While the Connecting Ireland service improvements will be led by the NTA, local 
 
 #### 6 Identifying the Gaps in the Network
 
-#### **Approach to Measuring Connectivity**
+#### Approach to Measuring Connectivity
 
 To measure the connectivity provided by the existing public transport network we used a simple approach.
 
-#### **Understanding Different Settlement Functions**
+#### Understanding Different Settlement Functions
 
 Effective public transport must provide adequate connections between places people want to go. To measure connectivity, we devised a settlement typology of six different types itemised below. We placed every settlement, as defined by the Central Statistics Office in Census 2016, into a category in the typology, based on the range of services on offer in each type of place. This provides a clear way to understand at what level connections are provided by current public transport services, and where gaps may exist. The settlement types we identified are:
 
@@ -226,7 +226,7 @@ Effective public transport must provide adequate connections between places peop
 
 The sixth category we have termed 'dispersed development' which includes all other housing situated outside established settlements for example small clusters of housing and one off houses in the countryside. We analysed the public transport network to see if it provided good connections to where people want to go.
 
-###### **Measuring the Level of Service**
+##### Measuring the Level of Service
 
 Just because a bus route passes through a place does not necessarily mean it provides a good level of service. The travelling public has many different requirements. While it is next to impossible to meet every single requirement, we devised a method to ensure that a much higher proportion of total need can be met by defining connectivity and by measuring changes in that under different service scenarios.
 
@@ -253,7 +253,7 @@ Do I have to change somewhere else to get there? Can I make a connection without
 
 Is my connection guaranteed?
 
-###### Cost
+##### Cost
 
 ![](assets/p013-f04.webp)
 
@@ -265,9 +265,9 @@ We estimated acceptable journey times for trips between different types of settl
 
 Times shown include interchange waiting time based on one interchange per trip or 2 per return journey
 
-#### **Insights So Far**
+#### Insights So Far
 
-##### There are Gaps in the Network1
+##### There are Gaps in the Network<sup>1</sup>
 
 The current TFI public transport network provides a good level of spatial coverage outside of the cities. 41% of the population live within 400 metres of a route or service that allows a minimum of at least 3 return trips every weekday allowing people to get somewhere by public transport at different times of the day for a range of reasons, and not just for work and education purposes.
 
@@ -286,7 +286,7 @@ The results for villages are more mixed with 2 in 5 villages not connected to th
 ![](assets/p014-f05.webp)
 ![](assets/p014-f06.webp)
 
-1 Analysis based on the 2019 Public Transport Network
+<sup>1 </sup>Analysis based on the 2019 Public Transport Network
 
 #### **External Factors influence the level of connectivity the Network can** provide
 
@@ -308,7 +308,7 @@ Lack of weekend, evening and mid-day services within the existing network can le
 
 The transport sector is one of the largest contributors to Ireland's carbon emissions. Our reliance on the car to get around is the key reason for this. 7 out of every 10 trips undertaken in Ireland is by car, to make matters worse, half of short trips under 2km in length are made by car. We need to change our habitual travel behaviour, leave the car at home more often and commute by alternative means. Without a change in the right direction we will continue to experience traffic congestion on journeys to, from and within our towns and cities and all the associated damaging impacts on our rapidly changing climate.
 
-###### **Impact of COVID-19**
+##### Impact of COVID-19
 
 COVID-19 has impacted all aspects of Irish society. It has presented an unprecedented challenge to public transport. During different phases of the pandemic, capacity of all services were effectively halved for long periods to adhere to guidance on social distancing. Despite this, public transport played an important role to ensure essential workers in particular continued to get to work.
 
@@ -316,11 +316,11 @@ In some areas, the service was re-purposed to transport food and supplies to rem
 
 While we can't predict the future, we know societal changes are underway. There are fundamental changes predicted to the pattern of attendance at work, which in turn may stimulate relocation decisions for some. Demand for transport is linked to economic activity, and as Ireland's economy recovers, we must make sure public transport is front and centre in our investment decisions to ensure that the recovery is sustainable.
 
-#### **Engaging with our partners**
+#### Engaging with our partners
 
 To supplement our own analysis, a series of workshops were held with Local Authorities and national agencies. The workshops were held online or 'virtually' because of restrictions imposed by the pandemic. The focus of these workshops was to gain a better understanding of the factors influencing demand for travel at a local, regional and national level. These took place during late 2020 and early 2021. In total, 45 sessions were held over the period. Some of the key themes that emerged from this workshops are listed below...
 
-###### The function of a settlement influences the demand to access it
+##### The function of a settlement influences the demand to access it
 
 Settlements have different functions and these drive the level of demand for travel to and from them. Some towns are 'destinations' with local, regional and national catchments and are more 'self-sustaining' such as Clifden or Killarney. Others are more dormitory in nature, for example Dunmore East or Dunboyne, with residents reliant on travel to other 'destination' towns to access a greater range of services. Understanding these functions and how they are planned to change in the future is an essential component in public transport network design.
 
@@ -363,13 +363,13 @@ A collaborative, partnership approach to public transport network planning is a 
 
 The above principles will help guide improvements to fixed route bus services. In sparsely populated, dispersed settlements fixed routes will not be an appropriate solution and we will therefore need to tailor our approach. This can be achieved in several ways including expansion of the DRT network and utilising innovative approaches to improve public transport connectivity in these areas. The overall aim is to connect outlying areas with their nearest town at times of the day and week that are useful to most residents.
 
-#### **Connecting Ireland Case Study**
+#### Connecting Ireland Case Study
 
 We have included the example of the Iveragh Peninsula in Co Kerry to explain how we have analysed the network and propose to improve it during our Connecting Ireland programme of work.
 
 The 'before' map helps to show the connections the current network provides. It shows how well connected the key town of Killarney is. Rail and bus links the town to a wide area including Kenmare and Cahersiveen. It also shows where the network gaps are. For example the villages of Portmagee and Sneem on the Ring of Kerry are not connected by regular public transport services. Similarly there are a string of villages to the north east of Killarney which do not have a regular service. This means people who live here or wish to visit here have no option to travel there by public transport.
 
-#### **Example - Before...**
+#### Example - Before...
 
 Figure 7.1: Current Network on the Iveragh Peninsula, Co. Kerry The below map represents services as of October 2020
 
@@ -418,7 +418,7 @@ On the following pages you will find more information on the Connecting Ireland 
 ![](assets/p024-f01.webp)
 ![](assets/p025-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Carlow**
+#### Proposed Public Transport Improvements in County Carlow
 
 |  | Proposal | Connecting | | Serving\* | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -441,15 +441,15 @@ On the following pages you will find more information on the Connecting Ireland 
 | E | 873 | Carlow | Kilkenny | Leignlinbridge, Muine Bheag, Paulstown and other places en route |
 |  | Train | Dublin | Waterford | Carlow, Muine Bheag, Kilkenny and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at morae useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -459,7 +459,7 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p028-f01.webp)
 ![](assets/p029-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Cavan**
+#### Proposed Public Transport Improvements in County Cavan
 
 |  |  |  |  |  | |
 | --- | --- | --- | --- | --- | --- |
@@ -489,15 +489,15 @@ No significant changes are planned to these routes. As the public transport netw
 |  | C2 | Cavan | Ballinagh | Other places en route |
 |  | СЗ | Redhills | Cavan | Ballyhaise and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -507,7 +507,7 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p032-f01.webp)
 ![](assets/p033-f01.webp)
 
-##### **Proposed Public Transport Improvements in County Clare**
+##### Proposed Public Transport Improvements in County Clare
 
 |  | Proposal Connecting | | Serving\* | Description |
 | --- | --- | --- | --- | --- |
@@ -515,7 +515,7 @@ No significant changes are planned to these routes. As the public transport netw
 |  |  | · |  |  |  |
 |  | 313 | Ballycannon | Limerick | Other places en route | We propose an increase in frequency of route 313 from Ballycannon to Limerick. Minimum service of 3 return trips a day. |
 |  | 333 | Ennis | Kilkee | Corofin, Ennistymon, Miltown Malbay and other places en route | We propose an increase in frequency of route 333 from Kilkee to Ennis. Minimum service of 4 return trip Monday to Saturday, 3 return trips on Sunday. |
-| sals | 334 | Ennis | Milltown Malbay | Kilmaley and other places en route | We propose a new route from Ennis to Miltown Malbay via Kilmaley. Minimum service of 3 return trips a day. | |
+| sals | 334 | Ennis | Milltown Malbay | Kilmaley and other places en route | We propose a new route from Ennis to Miltown Malbay via Kilmaley. Minimum service of 3 return trips a day. |
 | Proposals | 337 | Ennis | Kilrush | Kiladysert, Killimer and other places en route | We propose an increase in frequency of route 337 from Ennis to Kilrush. Minimum service of 3 return trips a day. |
 | ocal Route | 345 | Scariff | Limerick | Killaloe, O'Briensbridge-Montpelier, Ardnacrusha and other places en route | We propose an increase in frequency of route 345 from Scarriff to Limerick. Minimum service of 3 return trips a day. |
 | Lo | 547 | Ballinasloe | Ennis | Portumna, Whitegate, Scariff, Feakle and other places en route | We propose an extension of route 547 from Portumna to Ennis via Whitegate, Scarriff and Feakle. Minimum service of 4 return trips a day. |
@@ -532,15 +532,15 @@ No significant changes are planned to these routes. As the public transport netw
 | 343X | Limerick | Ennis | Newmarket-on- Fergus and other places en route |
 | Train | Limerick | Galway | Sixmilebridge, Ennis, Gort, Athenry, Oranmore and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -550,7 +550,7 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p036-f01.webp)
 ![](assets/p037-f01.webp)
 
-###### **Proposed Public Transport Improvements in County Cork** Proposal Connecting Serving\* Description This corridor is currently served by route 40. We propose more frequent services on this Tralee Cork corridor. Minimim service frequency of 30 minute **Proposed Regional Corridors** Clonakilty, Bandon and other places This corridor is currently served by routes 230 and 237. We propose more frequent services on this 2 Skibbereen Cork Kenmare, Glengarriff, Bantry and other This is a new corridor. Parts of this corridor are currently served by routes 236 and 270. 2A Killarney Skibbereen places en route We propose the integration of these routes with a minimum service frequency of 2 hours This corridor is currently served by routes 40, 260, 362 and 600. We propose more Midleton, Youghal, Dungarvan and 6 Cork Waterford frequent services on this corridor and better integration of existing services. Minimum other places en route service frequency of 30 minutes. This corridor is currently served by routes 245X, 707 and 704X, a mix of express and Fermoy, Mitchelstown, Cahir, Cashel all-stop services . We propose a better integration of all existing services and more Dublin and other places en route frequent all-stop services. Minimum service frequency of 2 hours on all-stop service This corridor is currently served by routes 51 and 251. We propose more frequent services Oranmore, Ennis, Shannon, Limerick 8 Galway Cork Mallow and other places en route and better integration of existing services. Minimum service frequency of 30 minutes. This is a new corridor. Parts of this corridor are currently served by routes 363 and 364. Fermoy, Tallow, Lismore and other Mallow Dungarvan Tower, Courtbrack and other places We propose to increase the frequency of existing route 235 from Cork to Rylane 235 Cork Rylane Minimum service of 3 return trips a day. en route Mogeely / We propose a new route from Midleton to Mogeely and Ladysbridge, replacing existing 242 Midleton Castlemartyr and other places en route Ladysbridge variants of route 260. Minimum service of 3 return trips a day. Carrignavar, Whitechurch, Glenville and 248 We propose to improve the frequency on route 248. Minimum service of 3 return trips a day other places en route Clonakilty, Courtmacsharry, Kilbrittain We propose to extend route 253 from Clonakilty to Dunmanway 253 Dunmanway Kinsale Ballinspittle and other places en route Minimum service of 5 return trips Monday to Saturday and 3 return trips on Sunday Millstreet, Macroom, Bandon and We propose to extend route 257 from Macroom to Kinsale 257 Killarnev Kinsale Minimum service of 3 return trips a day. Caherconlish, Ballylanders, Galbally We propose to increase the frequency of existing route 328 from Limerick to Mitchelstown. 328 Limerick Mitchelstown and other places en route Dromcolliher, Charleville, Kilmallock, Proposals We propose to extend route 521 from Charleville to Limerick Junction via Kilmallock and Newcastle Limerick 521 Ballylanders, Tipperary and other West Tipperary, Minimum service of 6 return trips Monday to Saturday and 3 return trips on Sunday, Junction places en route Castletownbere, Glengarriff, Bantry, We propose a new route from Dursey Sound to Kilcrohane, replacing an existing 236A Kilcrohane Dursev Durrus and other places en route variant of route 236. Minimum service of 3 return trips a day Goleen, Schull, Ballydehob, Skibbereen We propose a new route from Mizen Head to Castletownshend, replacing existing Route Castletown-237A Mizen and other places en route variant of route 237. Minimum service of 3 return trips a day. We propose a new route from Baltimore to Union Hall, replacing an existing variant of route 237. 237B **Baltimore** **Union Hall** Skibbereen and other places en route finimum level of service of 5 return trips Monday to Friday, 3 return trips on Saturday and Sunday Cloyne, Shanagarry and other places We propose a new route from Midleton to Ballycotton, replacing existing route 240 240A Midleton Ballycotton en route Minimum service of 4 return trips Monday to Saturday and 3 return trips on Sunday Saleen, Aghada, Whitegate and other We propose a new route from Midleton to Whitegate and Trabolgan, replacing an existing route 240B Midleton Trabolgan places en route 241. Minimum service of 9 return trips Monday to Saturday and 3 return trips on Sunday Bweeng, Dromohane and other places We propose a new route from Grenagh to Mallow via Bweeng, replacing an existing 243A Grenagh Mallow variant of route 243. Minimum service of 3 return trips a day Doneraile, Buttevant, Churchtown We propose a new route from Mallow to Charleville via Doneraile and Freemount. 243B Mallow Charleville Freemount, Domina and other places replacing an existing variant of route 243. Minimum service of 3 return trips a day. en route We propose a new route from Killarney to Mallow via Rathmore and Kanturk. Kilcummin, Rathmore, Boherbue A51 Killarnev Kanturk and other places en route Minimum service of 3 return trips a day. Shanballymore, Kildorrery and other We propose a new route from Mallow to Mitchelstown. A84 Mallow Mitchelstown places en route Minimum service of 3 return trips a day. **Proposed Regional Corridors** Route Connecting Serving' Regional Corridors generally operate along main roads, connecting cities and Cork Airport, Riverstick, Belgooly and other places Cork Kinsale large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some Drimoleague, Dunmanway, Bandon and other run the full length of the corridor between places, and some, only on sections. Cork Bantry Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing Glengariff, Castletownbere, Eyeries and other Cork Ardgroom service providers. New services may be added, or existing services improved. places en route Kilumney, Cloghduy, Crookstown and other places **Local Route Proposals** 233 Cork Macroom en route Local routes connect smaller towns and villages and their rural catchments with Bandon, Dunmanway, Drimoleague, Bantry and 236 nearby larger towns. This will improve access to the range of services available in Cork Glengariff other places en route larger centres, at more useful times of the day and week, for those living in rural Bandon, Timoleague, Courtmacsharry and other areas and smaller villages. It will also permit transfer to Regional Services to travel Cork Lislevane onwards, with timed reliable connections. places en route Cork Newmarket Mallow, Kanturk and other places en route No significant changes are planned to these routes. As the public transport Clogheen, Mitchelstown, Fermoy, Rathcormac Clonmel network develops, and as more people travel more often and more widely by and other places en route public transport, we will continue to review their usage and take steps to ensure Innishannon, Kinsale, Ballinspittle, Kilbrittain and their continued fitness-for-purpose. 254 Bandon Bandon other places en route 520 Kilmallock, Charleville and other places en route Ballyorgan Doneraile Serving: The map shows the main alignments of our planned routes and services. Most journeys will take that route. However, there may be a need to deviate 2450 Mitchelstown Fermov Kildorrery, Glanworth and other places en route from that route to provide connectivity to smaller settlements or areas located off the main alignment, but which also require a level of service. Distinctions Mallow, Charleville, Limerick Junction, Thurles, Train Cork may be drawn in the passenger information that we prepare, as support to the Portlaoise and other places en route maps shown. Connecting Ireland proposes a step-change in public transport Little Island, Glounthaune, Carrigtwohill / Fota and connectivity. The minimum level of service we have identified is a strating point Cork Midleton/Cobh other places en route in many cases. Where our analysis demonstrates a warrant for levels of service
+###### **Proposed Public Transport Improvements in County Cork** Proposal Connecting Serving\* Description This corridor is currently served by route 40. We propose more frequent services on this Tralee Cork corridor. Minimim service frequency of 30 minute **Proposed Regional Corridors** Clonakilty, Bandon and other places This corridor is currently served by routes 230 and 237. We propose more frequent services on this 2 Skibbereen Cork Kenmare, Glengarriff, Bantry and other This is a new corridor. Parts of this corridor are currently served by routes 236 and 270. 2A Killarney Skibbereen places en route We propose the integration of these routes with a minimum service frequency of 2 hours This corridor is currently served by routes 40, 260, 362 and 600. We propose more Midleton, Youghal, Dungarvan and 6 Cork Waterford frequent services on this corridor and better integration of existing services. Minimum other places en route service frequency of 30 minutes. This corridor is currently served by routes 245X, 707 and 704X, a mix of express and Fermoy, Mitchelstown, Cahir, Cashel all-stop services . We propose a better integration of all existing services and more Dublin and other places en route frequent all-stop services. Minimum service frequency of 2 hours on all-stop service This corridor is currently served by routes 51 and 251. We propose more frequent services Oranmore, Ennis, Shannon, Limerick 8 Galway Cork Mallow and other places en route and better integration of existing services. Minimum service frequency of 30 minutes. This is a new corridor. Parts of this corridor are currently served by routes 363 and 364. Fermoy, Tallow, Lismore and other Mallow Dungarvan Tower, Courtbrack and other places We propose to increase the frequency of existing route 235 from Cork to Rylane 235 Cork Rylane Minimum service of 3 return trips a day. en route Mogeely / We propose a new route from Midleton to Mogeely and Ladysbridge, replacing existing 242 Midleton Castlemartyr and other places en route Ladysbridge variants of route 260. Minimum service of 3 return trips a day. Carrignavar, Whitechurch, Glenville and 248 We propose to improve the frequency on route 248. Minimum service of 3 return trips a day other places en route Clonakilty, Courtmacsharry, Kilbrittain We propose to extend route 253 from Clonakilty to Dunmanway 253 Dunmanway Kinsale Ballinspittle and other places en route Minimum service of 5 return trips Monday to Saturday and 3 return trips on Sunday Millstreet, Macroom, Bandon and We propose to extend route 257 from Macroom to Kinsale 257 Killarnev Kinsale Minimum service of 3 return trips a day. Caherconlish, Ballylanders, Galbally We propose to increase the frequency of existing route 328 from Limerick to Mitchelstown. 328 Limerick Mitchelstown and other places en route Dromcolliher, Charleville, Kilmallock, Proposals We propose to extend route 521 from Charleville to Limerick Junction via Kilmallock and Newcastle Limerick 521 Ballylanders, Tipperary and other West Tipperary, Minimum service of 6 return trips Monday to Saturday and 3 return trips on Sunday, Junction places en route Castletownbere, Glengarriff, Bantry, We propose a new route from Dursey Sound to Kilcrohane, replacing an existing 236A Kilcrohane Dursev Durrus and other places en route variant of route 236. Minimum service of 3 return trips a day Goleen, Schull, Ballydehob, Skibbereen We propose a new route from Mizen Head to Castletownshend, replacing existing Route Castletown-237A Mizen and other places en route variant of route 237. Minimum service of 3 return trips a day. We propose a new route from Baltimore to Union Hall, replacing an existing variant of route 237. 237B **Baltimore Union Hall** Skibbereen and other places en route finimum level of service of 5 return trips Monday to Friday, 3 return trips on Saturday and Sunday Cloyne, Shanagarry and other places We propose a new route from Midleton to Ballycotton, replacing existing route 240 240A Midleton Ballycotton en route Minimum service of 4 return trips Monday to Saturday and 3 return trips on Sunday Saleen, Aghada, Whitegate and other We propose a new route from Midleton to Whitegate and Trabolgan, replacing an existing route 240B Midleton Trabolgan places en route 241. Minimum service of 9 return trips Monday to Saturday and 3 return trips on Sunday Bweeng, Dromohane and other places We propose a new route from Grenagh to Mallow via Bweeng, replacing an existing 243A Grenagh Mallow variant of route 243. Minimum service of 3 return trips a day Doneraile, Buttevant, Churchtown We propose a new route from Mallow to Charleville via Doneraile and Freemount. 243B Mallow Charleville Freemount, Domina and other places replacing an existing variant of route 243. Minimum service of 3 return trips a day. en route We propose a new route from Killarney to Mallow via Rathmore and Kanturk. Kilcummin, Rathmore, Boherbue A51 Killarnev Kanturk and other places en route Minimum service of 3 return trips a day. Shanballymore, Kildorrery and other We propose a new route from Mallow to Mitchelstown. A84 Mallow Mitchelstown places en route Minimum service of 3 return trips a day. **Proposed Regional Corridors** Route Connecting Serving' Regional Corridors generally operate along main roads, connecting cities and Cork Airport, Riverstick, Belgooly and other places Cork Kinsale large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some Drimoleague, Dunmanway, Bandon and other run the full length of the corridor between places, and some, only on sections. Cork Bantry Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing Glengariff, Castletownbere, Eyeries and other Cork Ardgroom service providers. New services may be added, or existing services improved. places en route Kilumney, Cloghduy, Crookstown and other places **Local Route Proposals** 233 Cork Macroom en route Local routes connect smaller towns and villages and their rural catchments with Bandon, Dunmanway, Drimoleague, Bantry and 236 nearby larger towns. This will improve access to the range of services available in Cork Glengariff other places en route larger centres, at more useful times of the day and week, for those living in rural Bandon, Timoleague, Courtmacsharry and other areas and smaller villages. It will also permit transfer to Regional Services to travel Cork Lislevane onwards, with timed reliable connections. places en route Cork Newmarket Mallow, Kanturk and other places en route No significant changes are planned to these routes. As the public transport Clogheen, Mitchelstown, Fermoy, Rathcormac Clonmel network develops, and as more people travel more often and more widely by and other places en route public transport, we will continue to review their usage and take steps to ensure Innishannon, Kinsale, Ballinspittle, Kilbrittain and their continued fitness-for-purpose. 254 Bandon Bandon other places en route 520 Kilmallock, Charleville and other places en route Ballyorgan Doneraile Serving: The map shows the main alignments of our planned routes and services. Most journeys will take that route. However, there may be a need to deviate 2450 Mitchelstown Fermov Kildorrery, Glanworth and other places en route from that route to provide connectivity to smaller settlements or areas located off the main alignment, but which also require a level of service. Distinctions Mallow, Charleville, Limerick Junction, Thurles, Train Cork may be drawn in the passenger information that we prepare, as support to the Portlaoise and other places en route maps shown. Connecting Ireland proposes a step-change in public transport Little Island, Glounthaune, Carrigtwohill / Fota and connectivity. The minimum level of service we have identified is a strating point Cork Midleton/Cobh other places en route in many cases. Where our analysis demonstrates a warrant for levels of service
 
 above the minimum, we will plan to provide that, where funding can be identified.
 
@@ -588,7 +588,7 @@ Improvements may be delivered in stages as the project proceeds
 |  | 290 | Ballybofey | Letterkenny | Killygordon, Castlefin, Raphoe and other places en route |
 |  | 292 | Donegal | Ballyshannon | Laghey, Ballintra, Rossnowlagh and other places en route |
 |  | 300 | Fanad | Letterkenny | Portsalon, Carrowkeel, Rathmullan, Ramelton and other places en route |
-|  | 480 | Derry / Londonderry | Sligo | Letterkenny, Ballybofey / Stranorlar, Donegal Town, Ballyshannon, Bundoran and other places en route | | |
+|  | 480 | Derry / Londonderry | Sligo | Letterkenny, Ballybofey / Stranorlar, Donegal Town, Ballyshannon, Bundoran and other places en route |
 |  | 491 | Letterkenny | Ballybofey | Drumkeen and other places en route |
 |  | 492 | Donegal | Dungloe | Killybegs, Ardara, Glenties and other places en route |
 |  | 494 | Strabane | Ballybofey | Lifford, Castlefin, Killygordon and other places en route |
@@ -600,7 +600,7 @@ Improvements may be delivered in stages as the project proceeds
 |  | 954 | Carndonagh | Malin Head | Malin Town and other places en route |
 |  | 955 | Buncrana | Carndonagh | Clonmany, Ballyliffin and other places en route |
 |  | 957 | Greencastle | Derry / Londonderry | Moville, Quigleys Point, Muff and other places en route |
-|  | 961 | Crolly | Letterkenny | Annagry, Keadue, Burtonport, Dungloe and other places en route | | |
+|  | 961 | Crolly | Letterkenny | Annagry, Keadue, Burtonport, Dungloe and other places en route |
 |  | 964 | Crolly | Galway | Letterkenny, Donegal, Sligo, Claremorris and other places en route |
 |  | 965 | Meenlaragh | Letterkenny | Falcarragh, Dunfanaghy, Creeslough, Kilmacrennan and other places en route |
 |  | 966 | Falcarragh | Dungloe | Gortahork, Brinlack, Bunbeg, Crolly, Loughnaure and other places en route |
@@ -613,15 +613,15 @@ Improvements may be delivered in stages as the project proceeds
 |  | 1426 | Stranorlar | Derry / Londonderry | Convoy, Raphoe, St. Johnston and other places en route |
 |  | 1a | Derry / Londonderry | Muff | Troy Park, Heathfield, Culmore Road and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-forpurpose
+No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-fo-rpurpose
 
 ![](assets/p043-f01.webp)
 ![](assets/p044-f01.webp)
@@ -656,11 +656,11 @@ No significant changes are planned to these routes. As the public transport netw
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -670,7 +670,7 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p048-f01.webp)
 ![](assets/p049-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Galway**
+#### Proposed Public Transport Improvements in County Galway
 
 |  | Proposal | osal Connecting | | Serving\* | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -707,15 +707,15 @@ No significant changes are planned to these routes. As the public transport netw
 | Train | Dublin | Galway | Tullamore, Athlone, Ballinasloe and other places en route |
 |  | Train | Galway | Limerick | Oranmore, Athenry, Gort, Ennis, Sixmilebridge and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -725,7 +725,7 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p052-f01.webp)
 ![](assets/p053-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Kerry**
+#### Proposed Public Transport Improvements in County Kerry
 
 |  | Proposal | Connecting | | Serving\* Description | |
 | --- | --- | --- | --- | --- | --- |
@@ -753,15 +753,15 @@ No significant changes are planned to these routes. As the public transport netw
 | Existing Routes | 277 Dingle | | Dunquin | Ventry, Ballyferriter and other places en route |
 | Train | Tralee | Dublin / Cork | Farranfore, Killarney, Rathmore, Mallow and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -774,8 +774,8 @@ No significant changes are planned to these routes. As the public transport netw
 | Proposed Public Transport Improvements in County Kildare | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Proposal |  | | Description | | |
-|  | 7 | Cork | **Dublin** Mitchelstown, Cahir, Cashel ar places en route | | l and other | This corridor is currently served by routes 245X, 707 and 704X, a mix of express and all-stop services. We propose a better integration of all existing services and more frequent all-stop services. Minimum service frequency of 2 hours on all-stop services. | | |
-| als | 12 | Portlaoise Wexford Stradbally, Athy , Carlow, Ballon Enniscorthy and other places of | |  |  | | |
+|  | 7 | Cork | **Dublin** Mitchelstown, Cahir, Cashel ar places en route | | l and other | This corridor is currently served by routes 245X, 707 and 704X, a mix of express and all-stop services. We propose a better integration of all existing services and more frequent all-stop services. Minimum service frequency of 2 hours on all-stop services. |
+| als | 12 | Portlaoise Wexford Stradbally, Athy , Carlow, Ballon Enniscorthy and other places of | |  |  | |
 | sodo | 13 | Dublin | Waterford | Carlow, Muine Bheag, Thon and other places en route | nastown | This corridor is currently served by routes 4, X4, 600 and 73 We propose more frequent all-stop services on this corridor services. A minimum service frequency of 2 hours on all-stop | and better integration of the existing |
 | r Pr | 14 | Dublin | Clonmel | Kilkenny, Callan and other proute | places en | This corridor is currently served by route 600 and 717. We corridor with a minimum service frequency of 2 hours betw | propose more frequent services on this |
 | Regional Corridor Proposals | 17 | Limerick | Dublin | Nenagh, Roscrea, Portlaois places en route | e and other | This corridor is currently served by routes 300, 712X and services. We propose a better integration of all existing services. Minimum service frequency of 2 hours on all-sto | 735, a mix of express and all-stop ervices and more frequent all-stop |
@@ -783,42 +783,42 @@ No significant changes are planned to these routes. As the public transport netw
 | egio | 27A | Ballina | Dublin | Foxford, Charlestown, Long Mullingar and other places |  | This corridor is currently served by routes 22 and 23. We proporting integration of routes along this corridor. A minimum service free | ose more frequent services and a better |
 | ă | 27B | Sligo | Dublin | Boyle, Carrick-on-Shannon Mullingar and other places | n, Longford, | Ballina and Dublin and between Sligo and Dublin. In our propo provide an hourly frequency between Longford and Dublin. |  |
 |  | 183 | Sallins | Arklow | Naas, Blessington, Wicklow and other places en route |  | We propose a new route from Sallins to Arklow via Naas, and Rathdrum, replacing routes 183 and 133L. Minimum se Monday to Saturday, 3 return trips on Sunday. |  |
-| onte | A31 Mullingar P | | Portlaoise | Kinnegad, Edenderry, Moun and other places en route | ntmellick | We propose a new route from Portlaoise to Mullingar via Nand Kinnegad. Minimum service frequency of 3 return trip |  |
+| onte | A31 Mullingar P | Portlaoise | Kinnegad, Edenderry, Moun and other places en route | ntmellick | We propose a new route from Portlaoise to Mullingar via Nand Kinnegad. Minimum service frequency of 3 return trip |  |
 | Local Route | 0 0 A33 | Newbridge | Naas | Milltown, Kilmeague, Prospe Caragh and other places en |  | We propose a new route from Newbridge to Naas via Kilmeas Minimum service frequency of 3 return trips a day. |  |
 | Loo | 880 | Carlow | Naas | Castledermot, Calverstown, and other places en route |  | We propose to alter route 880 to serve Narraghmore and Minimum service of 3 return trips a day. | Calverstown. |
-|  | 884 | 884 Sallins Carlo | | Blessington, Ballymore Eustace, Baltinglass and other places en route | | We propose a new route from Carlow to Sallins via Castledermot, Baltinglass, Blessington and Naas. Minimum service frequency of 3 return trips a day. | |
+|  | 884 | 884 Sallins Carlo | | Blessington, Ballymore Eustace, Baltinglass and other places en route | | We propose a new route from Carlow to Sallins via Castledermot, Baltinglass, Blessington and Naas. Minimum service frequency of 3 return trips a day. |
 |  | Route | Connectin | a | J. L. L. L. Pidoco | Serving' |  | Regional Corridor Proposals |
 |  | 65 | Dublin |  | ckan/Ballymore Eustace |  | essington and other places en route | Regional Corridors generally operate |
 |  | 115 | Mullingar | Dublin | Rail/ Ballymore Eustace |  | Enfield, Kilcock, Maynooth and other places en route | along main roads, connecting cities and large towns and any settlements |
 |  | 120 | Edenderry | Dublin |  |  | other places en route | en route. Corridors can consist of several routes, some provided commercially and some by the State |
-|  | 120C | Tullamore | - | | Edenderry and other places en route | | using financial support. Some run the full length of the corridor between |
-|  | 120X | Edenderry | Dublin |  | | other places en route | places, and some, only on sections. Connecting Ireland will improve |
-|  | 125 | Newbridge | Dublin |  | | stown and other places en route | the level of service during the core day, evenings and on weekends |
-|  | 126 | Rathangan | Dublin | | Kildare, Newbridge, Naas and other places en route | | on Regional Corridors. We will do this by liaising with existing service |
-|  | 129 | Newbridge | Kilcullen |  | | and other places en route | providers. New services may be added, or existing services improved. |
-|  | 130 | Athy Dublin | | Kilmead, Kil | | cullen, Twomilehouse, Naas and other places en route | Local Route Proposals Local routes connect smaller |
-|  | 139 | Blanchardstown Naas | | Ongar, Leixli | | p, Maynooth, Clane, Sallins and other places en route | towns and villages and their rural catchments with nearby larger |
-| Routes | 717 | Clonmel Dublin | | Callan, Kilke | | nny, Naas and other places en route | towns. This will improve access to the range of services available in larger centres, at more useful times |
-|  | 726 | Portlaoise Dublin | | Monasterev | | in, Kildare, Newbridge, Naas and other places en route | of the day and week, for those living in rural areas and smaller villages. It |
+|  | 120C | Tullamore | - | | Edenderry and other places en route | using financial support. Some run the full length of the corridor between |
+|  | 120X | Edenderry | Dublin |  | other places en route | places, and some, only on sections. Connecting Ireland will improve |
+|  | 125 | Newbridge | Dublin |  | stown and other places en route | the level of service during the core day, evenings and on weekends |
+|  | 126 | Rathangan | Dublin | | Kildare, Newbridge, Naas and other places en route | on Regional Corridors. We will do this by liaising with existing service |
+|  | 129 | Newbridge | Kilcullen |  | and other places en route | providers. New services may be added, or existing services improved. |
+|  | 130 | Athy Dublin | | Kilmead, Kil | cullen, Twomilehouse, Naas and other places en route | Local Route Proposals Local routes connect smaller |
+|  | 139 | Blanchardstown Naas | | Ongar, Leixli | p, Maynooth, Clane, Sallins and other places en route | towns and villages and their rural catchments with nearby larger |
+| Routes | 717 | Clonmel Dublin | | Callan, Kilke | nny, Naas and other places en route | towns. This will improve access to the range of services available in larger centres, at more useful times |
+|  | 726 | Portlaoise Dublin | | Monasterev | in, Kildare, Newbridge, Naas and other places en route | of the day and week, for those living in rural areas and smaller villages. It |
 | ting | 737 | Naas | Dublin |  | Other place | es en route | will also permit transfer to Regional Services to travel onwards, with |
 | Existing | 816 | Portarlington | Kildare |  | Monasterevir | n and other places en route | timed reliable connections. |
-|  | 817 | Kilkenny | lkenny Dublin | | Castlecomer, Ballylinan, Athy, Naas and other places en route | | Existing Routes No significant changes are planned |
-|  | 820 | Edenderry | Enfield |  | Carbury and other places en route | | to these routes. As the public transport network develops, and as |
-|  | 826 | Monasterevin | vin Naas | | Kildare, Newbridge and other places en route | | more people travel more often and more widely by public transport, we will continue to review their |
-|  | 842 | Center Parcs | Dublin | Dublin | | cown, Rathowen, Ballinalack, Mullingar and other places en route | usage and take steps to ensure their continued fitness-for-purpose. |
-|  | 846 | Clane | Naas |  | Sallins and other places en route | | Notes |
-|  | 883 | Athy | Newbridg | je | Kildangan, Walterstown, Kildare Village, Kildare and other places en route | | \*Serving: The map shows the main alignments of our planned routes and |
-|  | 115C | Mullingar | Kilcock |  | Ballivor, Summerhill and other places en route | | services. Most journeys will take that route. However, there may be a need to deviate from that route to provide |
-|  | 120B 120F | Newbridge | Dublin |  | Milltown, Clane, Straffan and other places en route | | to deviate from that route to provide connectivity to smaller settlements or areas located off the main |
-|  | 126X | Dublin | Rathanga | ın | Newbridge, Curragh, Milltown and other places en route | | alignment, but which also require a level of service. Distinctions may be |
-|  | 845 847 | Portumna/Bi | irr Dublin | Dublin | | Kinnegad, Enfield, Maynooth and other places en route | drawn in the passenger information that we prepare, as support to the |
-|  | RN02 | Rathangan | Newbridg | Newbridge | | other places en route | maps shown. Connecting Ireland proposes a step-change in public |
-|  | Train | Dublin | Waterford | Waterford | | Kilkenny and other places en route | transport connectivity. The minimum level of service we have identified |
+|  | 817 | Kilkenny | lkenny Dublin | | Castlecomer, Ballylinan, Athy, Naas and other places en route | Existing Routes No significant changes are planned |
+|  | 820 | Edenderry | Enfield |  | Carbury and other places en route | to these routes. As the public transport network develops, and as |
+|  | 826 | Monasterevin | vin Naas | | Kildare, Newbridge and other places en route | more people travel more often and more widely by public transport, we will continue to review their |
+|  | 842 | Center Parcs | Dublin | Dublin | cown, Rathowen, Ballinalack, Mullingar and other places en route | usage and take steps to ensure their continued fitness-for-purpose. |
+|  | 846 | Clane | Naas |  | Sallins and other places en route | Notes |
+|  | 883 | Athy | Newbridg | je | Kildangan, Walterstown, Kildare Village, Kildare and other places en route | \*Serving: The map shows the main alignments of our planned routes and |
+|  | 115C | Mullingar | Kilcock |  | Ballivor, Summerhill and other places en route | services. Most journeys will take that route. However, there may be a need to deviate from that route to provide |
+|  | 120B 120F | Newbridge | Dublin |  | Milltown, Clane, Straffan and other places en route | to deviate from that route to provide connectivity to smaller settlements or areas located off the main |
+|  | 126X | Dublin | Rathanga | ın | Newbridge, Curragh, Milltown and other places en route | alignment, but which also require a level of service. Distinctions may be |
+|  | 845 847 | Portumna/Bi | irr Dublin | Dublin | Kinnegad, Enfield, Maynooth and other places en route | drawn in the passenger information that we prepare, as support to the |
+|  | RN02 | Rathangan | Newbridg | Newbridge | other places en route | maps shown. Connecting Ireland proposes a step-change in public |
+|  | Train | Dublin | Waterford | Waterford | Kilkenny and other places en route | transport connectivity. The minimum level of service we have identified |
 |  | Train | Train Dublin Galway | | Kildare, Mor | nasterevin, Tullamore and other places en route | is a starting point in many cases. Where our analysis demonstrates a |
-|  | Train | Dublin | Portlaoise | e | Newbridge, Kildare, Monasterevin and other places en route | | warrant for levels of service above the minimum, we will plan to provide |
-|  | Train | Dublin | Westport | / Ballina Tullamor | | Athlone, Roscommon and other places en route | that, where funding can be identified. Improvements may be delivered in stages as the project proceeds. |
+|  | Train | Dublin | Portlaoise | e | Newbridge, Kildare, Monasterevin and other places en route | warrant for levels of service above the minimum, we will plan to provide |
+|  | Train | Dublin | Westport | / Ballina Tullamor | Athlone, Roscommon and other places en route | that, where funding can be identified. Improvements may be delivered in stages as the project proceeds. |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 ###### Local Route Proposals
 
@@ -826,7 +826,7 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p060-f01.webp)
 ![](assets/p061-f01.webp)
 
-###### **Proposed Public Transport Improvements in County Kilkenny**
+###### Proposed Public Transport Improvements in County Kilkenny
 
 |  | Proposal | al Connecting | | Serving\* | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -863,15 +863,15 @@ No significant changes are planned to these routes. As the public transport netw
 | Train | Dublin | Waterford | Newbridge, Kilkenny, Thomastown and other places en route |
 | Train | Waterford | Limerick Junction | Carrick-on-Suir, Clonmel, Cahir, Tipperary and other places en route |
 
-###### **Regional Corridor Proposal**
+###### Regional Corridor Proposal
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -881,7 +881,7 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p064-f01.webp)
 ![](assets/p065-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Laois**
+#### Proposed Public Transport Improvements in County Laois
 
 |  | Proposal | Proposal Connecting | | Serving\* | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -889,7 +889,6 @@ No significant changes are planned to these routes. As the public transport netw
 | orridor Pro | 12 | Portlaoise | Wexford | Stradbally, Athy , Carlow, Ballon, Bunclody, Enniscorthy and other places en route | This is a new corridor, parts of this corridor are currently served by routes 73 and 376. We propose the better integration of these routes with a minimum service frequency of 2 hours. |
 | Ü | 15 | Athlone | Kilkenny | Tullamore, Mountmellick, Portlaoise, Abbeyleix, Durrow and other places en route | This corridor is currently served by routes 73, 818 and 830. We propose increased services and the better integration of routes along this corridor to provide a minimum service frequency of 2 hours. |
 | Regional | 17 | Limerick | Dublin | Nenagh, Roscrea, Portlaoise and other places en route | This corridor is currently served by routes 300, 712X and 735, a mix of express and all-stop services. We propose a better integration of all existing services and more frequent all-stop services. Minimum service frequency of 2 hours on all-stop services. |
-|  |  | | | |  |
 | ate . | A30 | Birr | Portlaoise | Kinnitty, Clonaslee, Mountmellick and other places en route | We propose a new route from Birr to Portlaoise via Kinnitty, Clonaslee and Mountmellick. Minimum service of 3 return trips a day. |
 | ocal Route | A31 | Mullingar | Portlaoise | Kinnegad, Edenderry, Portarlington, Mountmellick and other places en route | We propose a new route from Portlaoise to Mullingar via Mountmellick, Portarlington, Edenderry and Kinnegad. Minimum service of 3 return trips a day. |
 |  | A82 | Abbeyleix | Carlow | Ballinakill, The Swan, Clogh and other places en route | We propose a new route from Abbeyleix to Carlow. Minimum service of 3 return trips a day. |
@@ -913,15 +912,15 @@ No significant changes are planned to these routes. As the public transport netw
 |  | Train | Ballybrophy | Limerick | Serving: Roscrea, Nenagh and other places en route |
 |  | Train | Dublin | Portlaoise | Newbridge, Kildare, Monasterevin, Portarlington and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -931,14 +930,13 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p068-f01.webp)
 ![](assets/p069-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Leitrim**
+#### Proposed Public Transport Improvements in County Leitrim
 
 |  | Proposal Connecting | | Serving\* | Description | |
 | --- | --- | --- | --- | --- | --- |
 | idor | 26 | Ballina | Enniskillen | Enniscrone, Sligo, Manorhamilton and other places en route | This corridor is currently served by route 458. We propose maintaining the existing level of service and providing a minimum service frequency of 2 hours. |
 | Regional Corridor Proposals | 27B Sligo Dublin | | Boyle, Carrick-on-Shannon, Longford, Mullingar and other places en route | This corridor is currently served by route 23. We propose increased services on this corridor to provide a minimum service frequency of 2 hours. |
 | Region | 34 | Sligo | Derry / Londonderry | Bundoran, Ballyshannon, Donegal, Ballybofey, Letterkenny and other places en route | This corridor is currently served by routes 64, 480 and 964. We propose increased services and the integration of routes along the corridor to provide a minimum service frequency of 1 hour. |
-|  |  |  |  |  |  |
 |  | 462 | Manorhamilton | Sligo | Dromahair, Ballygawley, Collooney and other places en route | We propose to extend route 462 from Dromahair to Manorhamilton, with an increase in frequency. Minimum service frequency of 3 return trips a day. |
 | als | 564 | Carrick-on- Shannon | Enniskillen | Dromod, Mohill, Ballinamore, Swanlinbar and other places en route | We propose to extend route 564 from Ballinamore to Enniskillen via Swanlinbar. Minimum service frequency of 5 return trips Monday to Saturday, 3 return trips on Sunday. |
 | Proposals | 566 | Dowra Sligo | | Drumkeeran, Dromahair and other places en route | We propose to increase the frequency on route 566. Minimum service frequency of 3 return trips a day. |
@@ -981,23 +979,23 @@ Minimum service frequency of 3 return trips a day.
 | Exis | 982 | Sligo | Ballyshannon | Cliffoney, Mullaghmore, Bundoran and other places en route |
 | Train | Dublin | Sligo | Maynooth, Mullingar, Longford, Carrick-on- Shannon, Boyle and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitnessfor-purpose.
+No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitnes-sfor-purpose.
 
-###### **Notes**
+###### Notes
 
 ![](assets/p071-f01.webp)
 ![](assets/p072-f01.webp)
 ![](assets/p073-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Limerick**
+#### Proposed Public Transport Improvements in County Limerick
 
 |  |  | | | | | |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1033,15 +1031,15 @@ No significant changes are planned to these routes. As the public transport netw
 | Train | Ballybrophy | Limerick | Roscrea, Nenagh, Castleconnell and other places en route |
 |  | Train | Limerick | Waterford | Limerick Junction, Cahir, Clonmel, Carrick-on-Suir and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -1051,17 +1049,15 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p076-f01.webp)
 ![](assets/p077-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Longford**
+#### Proposed Public Transport Improvements in County Longford
 
-|  |  |  | | | | |
-| --- | --- | --- | --- | --- | --- | --- |
 |  | Proposal | Proposal Connecting | |  | Serving\* | Description |
+| --- | --- | --- | --- | --- | --- | --- |
 | Proposals | 25 | Athlone Belfast | | fast | Longford, Edgeworthstown, Cavan, Monaghan and other places en route | This corridor is currently served by routes 24, 65, 70, 175, 270, 271 and 466. We propose more frequent services on this corridor and the integration of routes along the corridor to provide a minimum service frequency of 2 hours. |
 | Corridor Pr | 27A | Ballina Dublin | | blin | Foxford, Charlestown, Longford, Mullingar and other places en route | This corridor is currently served by routes 22 and 23. We propose more frequent services and a better integration of routes along this corridor. A minimum service frequency of 2 hours is proposed |
 | Regional Co | 27B Sligo Dublin | | Boyle, Carrick-on-Shannon, Longford, Mullingar and other places en route | between Ballina and Dublin and between Sligo and Dublin. In our proposal, routes 27A and 27B combine to provide an hourly frequence between Longford and Dublin. | |
 | Regi | 40 Galway Longfo | | gford | Claregalway, Mountbellew, Roscommon, Lanesborough and other places en route | This corridor is currently served by routes 425, 433 and 467. We propose increased services along this corridor with a minimum service frequency of 2 hours. |
-|  |  | | | | |  |
-| osals | Mullingar | | ar Cavan | | Delvin, Granard, Ballinagh and other places en route | We propose to extend route 111A from Delvin to Mullingar. Minimum service of 4 return trips Monday to Friday, 3 return trips on Sunday. | |
+| osals | Mullingar | | ar Cavan | | Delvin, Granard, Ballinagh and other places en route | We propose to extend route 111A from Delvin to Mullingar. Minimum service of 4 return trips Monday to Friday, 3 return trips on Sunday. |
 | e Prop | 865 | Longford Cav | | Cavan | Granard, Aughnacliffe, Lough Gowna and other places en route | We propose to extend route 865 from Granard to Cavan Town via Aughnacliffe and Lough Gowna. Minimum service of 3 return trips a day, additional evening services on Friday and Saturday. |
 | Rout | 975 Longford | |  | Cavan | Drumlish, Arva and other places en route | We propose to alter route 975 to serve Melview. Minimum service of 5 return trips Monday to Saturday, 3 return trips on Sunday. |
 | Local |  | | Mullingar | Legan, Ballynacargy, Ballinalack, Multyfarnham and other places en route | We propose a new route from Edgeworthstown to Mullingar via Legan, Ballynacargy and Multyfarnham. Minimum service of 3 return trips a day. |
@@ -1071,15 +1067,15 @@ No significant changes are planned to these routes. As the public transport netw
 | **Existing Routes** | 842 | Center Parcs | Dublin | Ballymahon, Edgeworthstown, Ballinalack, Mullingar and other places en route |
 | Train | Dublin | Sligo | Maynooth, Mullingar, Longford, Carrick-on- Shannon, Boyle and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -1089,7 +1085,7 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p080-f01.webp)
 ![](assets/p081-f01.webp)
 
-##### **Proposed Public Transport Improvements in County Louth**
+##### Proposed Public Transport Improvements in County Louth
 
 |  | Proposal | Connecting | | Serving\* Description | |
 | --- | --- | --- | --- | --- | --- |
@@ -1121,15 +1117,15 @@ No significant changes are planned to these routes. As the public transport netw
 |  | Train | Belfast | Dublin | Newry, Dundalk, Drogheda and other places en route |
 |  | Х4 | Derry / Londonderry | Dublin | Dungiven, Cookstown, Dungannon, Armagh, Dublin Airport and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -1139,16 +1135,15 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p084-f01.webp)
 ![](assets/p085-f01.webp)
 
-##### **Proposed Public Transport Improvements in County Mayo**
+##### Proposed Public Transport Improvements in County Mayo
 
 | Proposal | Connecting | | Serving\* | Description |
 | --- | --- | --- | --- | --- |
-| 21 | Castlebar | Galway | Westport, Ballinrobe, Headford, Corrandulla, Cloonboo and other places en route | This corridor is currently served by route 456. We propose more frequent services on this corridor with a minimum service frequency of 2 hours. | |
+| 21 | Castlebar | Galway | Westport, Ballinrobe, Headford, Corrandulla, Cloonboo and other places en route | This corridor is currently served by route 456. We propose more frequent services on this corridor with a minimum service frequency of 2 hours. |
 | 22A | Ballina | Galway | Castlebar, Milltown, Tuam, Claregalway and other places en route | This corridor is currently served by routes 52, 64, 430 and 964. We propose more frequent services and a better integration of |
 | 22A Ballina Galway 22B Sligo Galway | | Galway | Tobercurry, Ireland West Airport Knock, Ballyhaunis / Claremorris, Tuam and other places en route | routes along this corridor. A minimum service frequency of 1 hour is proposed between Ballina and Galway and between Sligo and Galway In our proposal routes 22A and 22B will combine to provide a 30 minute frequency between Tuam and Galway. |
-| 22B Sligo Galway 26 Ballina Enniskillen | | Enniskillen | Enniscrone, Dromore West, Sligo, Manorhamilton and other places en route | This corridor is currently served by route 458. We propose to main the existing level of service with a minimum service frequency of 2 hours. | |
+| 22B Sligo Galway 26 Ballina Enniskillen | | Enniskillen | Enniscrone, Dromore West, Sligo, Manorhamilton and other places en route | This corridor is currently served by route 458. We propose to main the existing level of service with a minimum service frequency of 2 hours. |
 | 27A Ballina Dublin | | Foxford, Charlestown, Longford, Mullingar and other places en route | d, This corridor is currently served by route 22. We propose more frequent services on this corridor with a minimum service frequency of 2 hours. | |
-|  | | | |  |
 | Westport Clitden | | Leenane, Kylemore, Letterfrack and other places en route | We propose to increase the frequency on route 423 from Clifton to Westport. Minimum service of 5 return trips a day. |
 | 440 | Athlone | Westport | Roscommon, Castlerea, Ireland West Airport Knock, Charlestown, Castlebar and other places en route | We propose to alter route 440 to serve Turlough. Minimum service of 4 return trips Monday to Saturday, 3 return trips on Sunday. |
 | 445 | Ballina, Killala and o en route | | Ballina, Killala and other places en route | We propose a new route from Bunnyconnelan to Ballycastle, replacing existing infrequent routes 444 and 445. Minimum service of 3 return trips a day. |
@@ -1169,15 +1164,15 @@ No significant changes are planned to these routes. As the public transport netw
 | Train | Westport | Dublin | Castlebar, Roscommon, Athlone, Tullamore, Portarlington and other places en route |
 |  | Train | Ballina | Dublin | Foxford, Manulla Junction and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -1187,17 +1182,17 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p088-f01.webp)
 ![](assets/p089-f01.webp)
 
-##### **Proposed Public Transport Improvements in County Meath**
+##### Proposed Public Transport Improvements in County Meath
 
 | Proposal | Proposal Connecting | | Serving\* | Description |
 | --- | --- | --- | --- | --- |
-| 23 | Galway | Dublin | Oranmore, Loughrea, Ballinasloe, Athlone and other places en route | This corridor is currently served by routes 660, 706X, 720, 760, 761 and 763, a mix of express and all-stop services. We propose more frequent services and a better integration of routes along this corridor. Minimum service frequency of 2 hours on all-stop services. | |
+| 23 | Galway | Dublin | Oranmore, Loughrea, Ballinasloe, Athlone and other places en route | This corridor is currently served by routes 660, 706X, 720, 760, 761 and 763, a mix of express and all-stop services. We propose more frequent services and a better integration of routes along this corridor. Minimum service frequency of 2 hours on all-stop services. |
 | v 27A | Ballina | Dublin | Foxford, Charlestown, Longford, Mullingar and other places en route | This corridor is currently served by routes 22 and 23. We propose more frequent services and a better integration of routes along this corridor. A minimum service frequency of 2 hours is proposed between |
 | 27A 00 27B | Sligo | Dublin | Boyle, Carrick-on-Shannon, Longford, Mullingar and other places en route | Ballina and Dublin and between Sligo and Dublin. In our proposal, routes 27A and 27B combine to provide an hourly frequency between Longford and Dublin. |
 |  | Athlone | Drogheda | Mullingar, Navan, Slane and other places en route | This is a new corridor. Parts of this corridor are currently served by routes 70 and 190. We propose the integration of these routes with a minimum service frequency of 60 minutes. |
 | Corridor | Donegal Town | Dublin | Ballyshannon, Enniskillen, Cavan, Kells, Navan and other places en route | This corridor is currently served by routes 30, X30, 109X and NX. We propose to maintain the existing level of service and better integrate routes along the corridor to provide a minimum service frequency of 2 hours between Donegal and Dublin, 60 minutes between Cavan and Dublin and 30 minutes between Navan and Dublin. |
 | 36A 36B | Letterkenny | Dublin | Strabane, Omagh, Monaghan, Ardee and other places en route | This corridor is currently served by routes X3, 32, 932 and 933. We propose more frequent services and a better integration of routes along this corridor. A minimum service frequency of 2 hours is proposed |
-| 36B | Derry/ Londonderry | Dublin | Strabane, Omagh, Monaghan, Ardee and other places en route | between Letterkenny and Dublin and between Derry/Londonderry and Dublin. In our proposal rou 36A and 36B will combine to provide a 60 minute frequency between Strabane and Dublin. | |
+| 36B | Derry/ Londonderry | Dublin | Strabane, Omagh, Monaghan, Ardee and other places en route | between Letterkenny and Dublin and between Derry/Londonderry and Dublin. In our proposal rou 36A and 36B will combine to provide a 60 minute frequency between Strabane and Dublin. |
 | 39 | Belfast | Dublin | Newry, Dundalk, Drogheda and other places en route | This corridor is currently served by routes X1, X2A, X5, 100X, 400, 705X and 900 to 904, all of which are express services. We propose to better integrate routes along the corridor. |
 | 41 | Mullingar | Dundalk | Clonmellon, Kells, Carlanstown, Ardee and other places en route | This is a new corridor. Part of this corridor is currently served by route 167. We propose the integration of this route with a minimum service frequency of 2 hours. |
 | 108 | Kells | Cootehill | Moynalty, Mullagh, Bailieborough and other places en route | We propose to extend route 108 from Bailieborough to Cootehill. Minimum service of 4 return trips a day. |
@@ -1231,17 +1226,16 @@ No significant changes are planned to these routes. As the public transport netw
 |  | 109A | Dublin Airport | Kells | Ashbourne, Dunshaughlin, Navan and other places en route |
 |  | 109B | Dublin | Trim | Dunshaughlin, Kilmessan and other places en route |
 |  | 111X | Dublin | Clonmellon | Trim, Athboy, Delvin and other places en route |
-|  |  |  |  |  |
 
 ###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -1270,7 +1264,7 @@ and other places en route
 ![](assets/p092-f01.webp)
 ![](assets/p093-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Monaghan**
+#### Proposed Public Transport Improvements in County Monaghan
 
 | L |  | |  | | |
 | --- | --- | --- | --- | --- | --- |
@@ -1279,8 +1273,7 @@ and other places en route
 |  | 30 | Cavan | Dundalk | Bailieborough, Kingscourt, Carrickmacross, Inniskeen and other places en route | This corridor is currently served by route 166. We propose more frequent services on this corridor with a minimum service frequency of 2 hours. |
 | al Corridor | 33 | Enniskillen | Dundalk | Clones, Smithborough, Monaghan, Castleblaney and other places en route | This is a new corridor. Parts of this corridor are currently served by routes 65, 95, 162, 180, 270 and 271. We propose the integration of these routes with a minimum service frequency of 2 hours. |
 | Regional | 36A | Letterkenny Dublin | |  | This corridor is currently served by routes X3, 32, 180, 932, 933 and 980A. We propose more frequent services and a better integration of routes along this corridor. A minimum service |
-|  | Derry/ Londonderry Dubli | | Dublin | Strabane, Omagh, Monaghan, Ardee and other places en route | frequency of 2 hours is proposed between Letterkenny and Dublin and between Derry/Londonderry and Dublin. In our proposal routes 36A and 36B will combine to provide a 60 minute frequency between Strabane and Dublin. | |
-|  |  |  |  |  |  |
+|  | Derry/ Londonderry Dubli | | Dublin | Strabane, Omagh, Monaghan, Ardee and other places en route | frequency of 2 hours is proposed between Letterkenny and Dublin and between Derry/Londonderry and Dublin. In our proposal routes 36A and 36B will combine to provide a 60 minute frequency between Strabane and Dublin. |
 | Proposals | 166A | Cavan | Carrickmacross | Cootehill, Shercock and other places en route | We propose a new route from Cavan to Carrickmacross via Cootehill and Shercock, to replace a current infrequent variant of route 166. Minimum service frequency of 3 return trips a day. |
 | Route Pro | A74 Clones Oram | | Newbliss, Ballybay, Doohamlet, Castleblaney and other places en route | We propose a new route from Clones to Oram via Ballybay and Castleblayney. Minimum service frequency of 3 return trips a day. |
 | Local Ro | A75 | Carrickmacross | Castleblaney | Lough Egish Food Park and other places en route | We propose a new route from Carrickmacross to Castleblayney via Lough Egish Food Park. Minimum service frequency of 3 return trips a day. |
@@ -1294,15 +1287,15 @@ and other places en route
 |  | M1 | Knockatallon | Monaghan | Tydavnet, Scotstown, Ballinode and other places en route |
 |  | M2 | Castleblaney | Monaghan | Doohamlet, Ballybay and other places en route |
 
-##### **Regional Corridor Proposals**
+##### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -1312,7 +1305,7 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p096-f01.webp)
 ![](assets/p097-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Offaly**
+#### Proposed Public Transport Improvements in County Offaly
 
 |  | Proposal | Connecting | | Serving\* | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -1345,15 +1338,15 @@ No significant changes are planned to these routes. As the public transport netw
 | Train | Dublin | Galway | Tullamore, Athlone, Ballinasloe, Athenry, Oranmore and other places en route |
 |  | Train Dublin | | Ballina / Westport | Tullamore, Athlone, Manulla Junction, Castlebar / Foxford and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -1363,16 +1356,15 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p100-f01.webp)
 ![](assets/p101-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Roscommon**
+#### Proposed Public Transport Improvements in County Roscommon
 
 | Proposal | Connecting | | Serving\* | Description | |
 | --- | --- | --- | --- | --- | --- |
 | 22B | Sligo | Galway | Tobercurry, Ireland West Airport Knock, Ballyhaunis / Claremorris, Tuam and other places en route | This corridor is currently served by routes 64 and 964. We propose more frequent services on this corridor with a minimum service frequenc of 60 minutes. |
-| 23 | Galway | Dublin | Oranmore, Loughrea, Ballinasloe, Athlone and other places en route | This corridor is currently served by routes 660, 706X, 720, 760, 761 and 763, a mix of express and all-stop services. We propose more frequent services and a better integration of routes along this corridor. Minimum service frequency of 2 hours on all-stop services. | | |
+| 23 | Galway | Dublin | Oranmore, Loughrea, Ballinasloe, Athlone and other places en route | This corridor is currently served by routes 660, 706X, 720, 760, 761 and 763, a mix of express and all-stop services. We propose more frequent services and a better integration of routes along this corridor. Minimum service frequency of 2 hours on all-stop services. | |
 | 27A 27B | Ballina | Dublin | Foxford, Charlestown, Longford, Mullingar and other places en route | This corridor is currently served by routes 22 and 23. We propose more frequent services and a better integration of routes along this corridor. A minimum service frequency of 2 hours is proposed between Ballina and |
 | 27B | Sligo | Dublin | Boyle, Carrick-on-Shannon, Longford, Mullingar and other places en route | Dublin and between Sligo and Dublin. In our proposal, routes 27A and combine to provide an hourly frequency between Longford and Dublin. | |
 | 40 | Galway | Longford | Claregalway, Moylough, Mountbellew, Roscommon, Lanesborough and other places en route | This corridor is currently served by routes 425, 433 and 467. We propose more frequent services and a better integration of routes along this corridor. A minimum service frequency of 2 hours is proposed. |
-|  |  |  |  |  |
 | 440 | Athlone | Westport | Roscommon, Castlerea, Ireland West Airport Knock, Charlestown, Castlebar and other places en route | We propose to alter route 440 to serve Turlough. Minimum service of 4 return trips Monday to Saturday, 3 return trips on Sunday. |
 | 572 | Sligo | Cavan | Ballygawley, Keadue, Drumshanbo, Killashandra and other places en route | We propose to integrate routes 572 and 929 to create a new route from Sligo to Cavan via Drumshanbo. Minimum service of 4 return trips Monda to Saturday and 3 return trips on Sunday. |
 | 977 | Sligo | Castlerea | Collooney, Ballymote, Gorteen, Ballaghderreen and other places en route | We propose to extend route 977 from Ballaghderreen to Castlerea. Minimum service of 3 return trips a day. |
@@ -1412,15 +1404,15 @@ and other places en route
 |  | Train | Dublin | Ballina / Westport | Tullamore, Athlone, Manulla Junction, Castlebar / Foxford and other places en route |
 | Train | Dublin | Galway | Tullamore, Athlone, Ballinasloe, Athenry, Oranmore and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Route**
+###### Existing Route
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -1430,7 +1422,7 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p104-f01.webp)
 ![](assets/p105-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Sligo**
+#### Proposed Public Transport Improvements in County Sligo
 
 | Proposal | Connecting | Serving\* | | Description | |
 | --- | --- | --- | --- | --- | --- |
@@ -1438,7 +1430,6 @@ No significant changes are planned to these routes. As the public transport netw
 |  | Ballina | Enniskillen | Enniscrone, Dromore West, Sligo, Manorhamilton and other places en route | This corridor is currently served by route 458. We propose to maintain the existing level of service with a minimum service frequency of 2 hours. |
 | 26 27B | Sligo | Dublin | Collooney, Carrick-on-Shannon, Longford, Mullingar and other places en route | This corridor is currently served by route 23. We propose more frequent services on this corridor with a minimum service frequency of 2 hours. |
 | 34 | Sligo | Derry / Londonderry | Bundoran, Ballyshannon, Donegal, Ballybofey, Letterkenny and other places en route | This corridor is currently served by routes 64, 480 and 964. We propose more frequent services on this corridor and a better integration of existing services. A minimum service frequency of 1 hour is proposed. |
-|  |  |  |  |  |
 | 462 | Manorhamilton | Sligo | Dromahair, Ballygawley, Collooney and other places en route | We propose to extend route 462 from Dromahair to Manorhamiltor with an increase in frequency. Minimum service frequency of 3 return trips a day. |
 | 474 | Maugherow | Coolaney | Carney, Ballincar, Sligo and other places en route | We propose to amalgamate routes 474 and 475 to create a new route from Maugherow to Coolaney via Sligo and Collooney. Minimum service frequency of 4 return trips Monday to Friday and 3 return trips on Saturday and Sunday. |
 | 566 | Dowra | Sligo | Drumkeeran, Dromahair and other places en route | We propose a new route from Dowra to Sligo via Dromahair. Minimum service frequency of 3 return trips a day. |
@@ -1454,15 +1445,15 @@ No significant changes are planned to these routes. As the public transport netw
 |  | 52 | Rosses Point | Strandhill | Sligo and other places en route |
 |  | Train | Sligo | Dublin | Collooney, Ballymote, Longford, Mullingar, Maynooth and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -1472,7 +1463,7 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p108-f01.webp)
 ![](assets/p109-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Tipperary**
+#### Proposed Public Transport Improvements in County Tipperary
 
 | Proposal | oosal Connecting | | Serving\* | Description | |
 | --- | --- | --- | --- | --- | --- |
@@ -1482,7 +1473,6 @@ No significant changes are planned to these routes. As the public transport netw
 | 16 | Athlone | Clonmel | Birr, Nenagh, Thurles, Cashel, Cahir and other places en route | This is a new corridor. Part of this corridor is currently served by route 72. We propose more frequent services and a better integration of routes along this corridor. Minimum service frequency of 2 hours. |
 | 14 16 17 | Limerick | Dublin | Nenagh, Roscrea, Portlaoise and other places en route | This corridor is currently served by routes 300, 712X and 735, a mix of express and all-stop services. We propose a better integration of all existing services and more frequent all-stop services. Minimum service frequency of 2 hours on all-stop services. |
 | 42 | Limerick | Kilkenny | Newport, Thurles, Urlingford, Freshford and other places en route | This is a new corridor. Parts of this corridor are currently served by routes 391 and 871. We propose more frequent services and a better integration of routes along this corridor. Minimum service frequency of 2 hours. |
-|  |  |  |  |  |
 | 332 | Limerick | Cashel | Newport, Murroe, Cappamore and other places en route | We propose to extend route 332 from Dundrum to Cashel, with an increase in frequency. Minimum service of 3 return trips a day. |
 | 393 | Thurles | Clonmel | Twomileborris, Urlingford, Fethard, Lisronagh and other places en route | We propose to increase the frequency of route 393 from Thurles to Clonmel via Fethard. Minimum service of 3 return trips a day. |
 | 394 | Thurles | Clonmel | Holycross, Boherlahan, Cashel and other places en route | We propose to increase the frequency of route 394 from Thurles to Clonmel via Cashel. Minimum service of 3 return trips a day. |
@@ -1511,15 +1501,15 @@ No significant changes are planned to these routes. As the public transport netw
 | Train | Limerick | Ballybrophy | Castleconnell, Nenagh, Cloughjordan, Roscrea and other places en route |
 |  | Train | Waterford | Limerick Junction | Carrick-on-Suir, Clonmel, Cahir, Tipperary and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -1529,7 +1519,7 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p112-f01.webp)
 ![](assets/p113-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Waterford**
+#### Proposed Public Transport Improvements in County Waterford
 
 |  | Proposal | posal Connecting | | Serving\* | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -1542,7 +1532,7 @@ No significant changes are planned to these routes. As the public transport netw
 |  | 361 | Youghal | Dungarvan | Ardmore, Ring and other places en route | We propose to extend route 361 from Ardmore to Youghal, to replace an existing variant of route 260. Minimum service of 7 return trips Monday to Saturday and 5 return trips on Sunday. |
 | --- | --- | --- | --- | --- | --- |
 | sals | A57 | Lismore | Youghal | Villierstown, Aglish, Clashmore and other places en route | We propose a new route from Youghal to Lismore. Minimum service of 3 return trips a day. |
-| Propo | A59 | Clonmel | Dungarvan | Ballymacarbry and other places en route | We propose a new route from Dungarvan to Clonmel. Minimum service of 3 return trips a day. | |
+| Propo | A59 | Clonmel | Dungarvan | Ballymacarbry and other places en route | We propose a new route from Dungarvan to Clonmel. Minimum service of 3 return trips a day. |
 | oute l | A60 | Kilkenny | Waterford | Carrick-on-Suir, Piltown, Portlaw and other places en route | We propose a new route from Kilkenny to Waterford via Portlaw. Minimum service of 3 return trips a day. |
 | ocal R | A61 | Waterford | Cheekpoint | Other places en route | We propose a new route from Cheekpoint to Waterford. Minimum service of 3 return trips a day. |
 | ٦ | A90 | Kilkenny | Waterford | Stoneyford, Knocktopher, Mullinavat and other places en route | We propose a new route from Kilkenny to Waterford via Knocktopher. Minimum service of 3 return trips a day. |
@@ -1570,7 +1560,7 @@ Regional Corridors generally operate along main roads, connecting cities and lar
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Route**
+###### Existing Route
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -1644,30 +1634,29 @@ Geoghegan. Minimum service frequency of 3 return trips a day
 | Train | Dublin | Galway | Tullamore, Athlone, Ballinasloe, Athenry, Oranmore and other places en route |
 |  | Train | Dublin | Ballina / Westport | Tullamore, Athlone, Manulla Junction, Castlebar / Foxford and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
-###### **Notes**
+###### Notes
 
 ![](assets/p119-f01.webp)
 ![](assets/p120-f01.webp)
 ![](assets/p121-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Wexford**
+#### Proposed Public Transport Improvements in County Wexford
 
 |  | Proposal | oposal Connecting | | Serving\* | Description |
 | --- | --- | --- | --- | --- | --- |
 | rridor Is | 10 | Waterford | Rosslare Harbour | New Ross, Wexford and other places en route | This corridor is currently served by routes X4, 40, 340 and 372. We propose more frequent services on this corridor and better integration of existing services. Minimum service frequency of 1 hour between Waterford and Wexford and of 2 hours between Wexford and Rosslare. |
 | Regional Corridor Proposals | 11 | Wexford | Dublin | Enniscorthy, Gorey, Arklow, Wicklow and other places en route | This corridor is currently served by routes 2, 133, 133B, 133X, 740 and 740A. We propose a better integration of routes along this corridor. A minimum service frequency of 30 minutes is proposed between Wexford and Dublin and between Wicklow and Dublin. |
 | Rec | 12 | Portlaoise | Wexford | Athy, Carlow, Bunclody, Enniscorthy and other places en route | This is a new corridor, parts of this corridor are currently served by route 73 and route 376. A better integration of these routes is proposed with a minimum service frequency of 2 hours. |
-|  |  |  |  |  |  |
 |  | 369 | Bunclody | Wexford | Kilmyshall, Enniscorthy, Bree, Ballyhogue and other places en route | We propose to extend route 369 from Enniscorthy to Wexford via Ballyhogue, with an increase in frequency. Minimum service frequency of 3 return trips a day. |
 |  | 379 | Gorey | Wexford | Kilmuckridge, Blackwater, Castlebridge and other places en route | We propose a new route from Wexford to Gorey via Courtown, replacing existing infrequent route 379. Minimum service frequency of 3 return trips a day. |
 | sle | 380 | Gorey | Wexford | Ballycanew, Ballyedmond, Ballymurn and other places en route | We propose a new route from Wexford to Gorey via Oulart. Minimum service frequency of 3 return trips a day. |
@@ -1694,15 +1683,15 @@ No significant changes are planned to these routes. As the public transport netw
 | 879 | Gorey | Gorey | Ballycanew, Riverchapel, Courtown, Ballymoney and other places en route |
 |  | Train | Dublin | Rosslare | Gorey, Wexford and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 
@@ -1712,12 +1701,11 @@ No significant changes are planned to these routes. As the public transport netw
 ![](assets/p124-f01.webp)
 ![](assets/p125-f01.webp)
 
-#### **Proposed Public Transport Improvements in County Wicklow**
+#### Proposed Public Transport Improvements in County Wicklow
 
 |  | Proposal | Connecting | | Serving\* | Description |
 | --- | --- | --- | --- | --- | --- |
 | Regional Corridor Proposals | 11 | Wexford | Dublin | Enniscorthy, Gorey, Arklow, Wicklow and other places en route | This corridor is currently served by routes 2, 133, 133B, 133X, 740 and 740A. We propose a better integration of routes along this corridor. A minimum service frequency of 30 minutes is proposed between Wexford and Dublin and between Wicklow and Dublin. |
-|  |  |  |  |  |  |
 
 | L |  | | | | |
 | --- | --- | --- | --- | --- | --- |
@@ -1736,15 +1724,15 @@ No significant changes are planned to these routes. As the public transport netw
 |  | 800 | Carlow | Arklow | Tullow, Shillelagh, Tinahely, Aughrim and other places en route |
 |  | Train | Dublin | Rosslare | Bray, Greystones, Gorey and other places en route |
 
-###### **Regional Corridor Proposals**
+###### Regional Corridor Proposals
 
 Regional Corridors generally operate along main roads, connecting cities and large towns and any settlements en route. Corridors can consist of several routes, some provided commercially and some by the State using financial support. Some run the full length of the corridor between places, and some, only on sections. Connecting Ireland will improve the level of service during the core day, evenings and on weekends on Regional Corridors. We will do this by liaising with existing service providers. New services may be added, or existing services improved.
 
-###### **Local Route Proposals**
+###### Local Route Proposals
 
 Local routes connect smaller towns and villages and their rural catchments with nearby larger towns. This will improve access to the range of services available in larger centres, at more useful times of the day and week, for those living in rural areas and smaller villages. It will also permit transfer to Regional Services to travel onwards, with timed reliable connections.
 
-###### **Existing Routes**
+###### Existing Routes
 
 No significant changes are planned to these routes. As the public transport network develops, and as more people travel more often and more widely by public transport, we will continue to review their usage and take steps to ensure their continued fitness-for-purpose.
 

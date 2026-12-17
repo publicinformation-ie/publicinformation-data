@@ -1,6 +1,6 @@
 # Electricity
 
-*Image: Mountlucas Windfarm, Sensory Garden and Playground -*  *Provided by Bord na Móna*
+*Image: Mountlucas Windfarm, Sensory Garden and Playground - Provided by Bord na Móna*
 
 ## Key Messages
 

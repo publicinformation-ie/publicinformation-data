@@ -2,7 +2,7 @@
 
 ![](assets/p236-f01.webp)
 
-## **NOTES:**
+## NOTES:
 
 - 1. For transitioning cyclists from dedicated cycle facility to a mixed traffic/shared street environment.
 - 2. Recommended that shuttle traffic system is implemented in adjacent to the transition point to control motor traffic flows/speeds.
@@ -13,11 +13,11 @@
 - 7. Provide cyclists warning sign (W 143) to alert motor traffic that cyclists are joining the road/to be expected.
 - 8. Ensure good visibility between all road users.
 
-## **ROAD MARKINGS (Refer to TSM Chapter 7)**
+## ROAD MARKINGS (Refer to TSM Chapter 7)
 
-## **KEY FEATURES**
+## KEY FEATURES
 
-## **KEY DIMENSIONS**
+## KEY DIMENSIONS
 
 - **f1** Reflective bollard with sign RUS 001 on side f1
 - **f2** Reflective bollard with sign RUS 002 on side f2
@@ -29,13 +29,13 @@ RRM 036
 
 RRM 001 **A**
 
-RRM 018 M 115 **D** **E**
+RRM 018 M 115 **D E**
 
 RRM 022 RRM 023
 
 **b** Refer to DMURS
 
-**B** **C**
+**B C**
 
 **c** 3.25m to 3.5m
 

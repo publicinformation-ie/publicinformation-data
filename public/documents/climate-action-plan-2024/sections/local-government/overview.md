@@ -2,7 +2,7 @@
 
 19 Local Government
 
-*Image: Minister for the Environment, Climate and Communications at Cavan Urban*  *Greenway for the official launch of Expressions of Interest for strand 1/a of the Community*  *Climate Action Programme in Cavan. People in photo from left to right are: Tara Smith,*  *Community Climate Action Officer, Helen Smith, Climate Action Officer, Minister Eamon*  *Ryan Cathaoirleach of Cavan County Council, Cllr Philip Brady*
+*Image: Minister for the Environment, Climate and Communications at Cavan Urban Greenway for the official launch of Expressions of Interest for strand 1/a of the Community Climate Action Programme in Cavan. People in photo from left to right are: Tara Smith, Community Climate Action Officer, Helen Smith, Climate Action Officer, Minister Eamon Ryan Cathaoirleach of Cavan County Council, Cllr Philip Brady*
 
 ## Key Messages
 

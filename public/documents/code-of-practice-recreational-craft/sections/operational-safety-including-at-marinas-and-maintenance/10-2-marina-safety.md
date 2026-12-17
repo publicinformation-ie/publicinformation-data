@@ -12,7 +12,7 @@ While the use of a marina facility offers benefits of increased convenience and 
 
 Take note of speed limits and "no wake areas" in harbours, approaching marinas or near swimming areas.
 
-**Users are encouraged to observe**  **the following precautions when**  **using and moving about on marina**  **installations:**
+**Users are encouraged to observe the following precautions when using and moving about on marina installations:**
 
 - Wear suitable non-slip footwear.
 - Be aware of the surface condition of decks, particularly if wet.

@@ -1,6 +1,6 @@
 # Minimum spare parts
 
-## **For Inboard Engine**
+## For Inboard Engine
 
 ![10.5.4 Annual engine maintenance](assets/p162-f01.webp)
 
@@ -10,4 +10,4 @@
 - Spare change of engine oil.
 - Spare jubilee clips to suit hoses on board.
 
-## **For Outboard Engine**
+## For Outboard Engine

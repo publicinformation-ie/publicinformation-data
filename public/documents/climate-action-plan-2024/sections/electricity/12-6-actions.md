@@ -25,9 +25,6 @@ Table 12.6 – Key Actions to Deliver Abatement in Electricity sector for the pe
 | Reduce the minimum number of conventional synchronous generation units from 8 to 7 to facilitate higher levels of renewables on the system and a reduction in carbon emissions from non-renewable generation |
 | Issue suite of recommendations papers on market options to incentivise low/no carbon flexible demand from the electricity sector |  |
 | Develop and publish data sets showing the likely locations, volumes, and load profile of surplus renewable generation on our electricity grid |  |
-
-| Measure | 2024 Actions | 2025 Actions |
-| --- | --- | --- |
 | Demand Management | Implementation of CRU Energy Demand Strategy | Implementation of Demand Side Strategy, focusing on targeted measures to manage demand across all sectors of the economy |
 | Decision on Dynamic Green Electricity tariffs |  |
 | Implement enhanced emissions reporting framework for electricity emissions for large energy users and the system operators dispatch actions |  |
@@ -36,9 +33,6 @@ Table 12.6 – Key Actions to Deliver Abatement in Electricity sector for the pe
 | Develop a methodology to incentivise and enable industrial heating facilities to participate in flexible demand initiatives |  |
 | Undertake a review of energy grant schemes to assess level of flexibility/ smart ready technology opportunities |  |
 | Enable distributed flexible customers to participate in wholesale and system services markets |  |
-
-| Measure | 2024 Actions | 2025 Actions |
-| --- | --- | --- |
 |  | Establish a national programme of consumer communications, educational and behavioural initiatives based on research relevant to demand side flexibility |  |
 | Complete a stakeholder consultation for an evidence-based decarbonisation pathway for the electricity system |  |
 | Identify Smart Energy pilot schemes and skills training options to assess potential for smart energy and technology integration solutions in homes/ communities |  |

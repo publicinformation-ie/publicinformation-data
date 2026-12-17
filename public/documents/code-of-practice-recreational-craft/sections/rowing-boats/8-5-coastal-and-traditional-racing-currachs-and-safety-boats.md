@@ -7,9 +7,9 @@
 - Coaching/Rescue boats that are in attendance should be suitably equipped and be operated by competent operators.
 - Unescorted outings are not encouraged and, if undertaken, a designated person ashore should know the departure times, destinations and return times. It is also important that a person reports back advising the designated person of their safe return.
 
-## **Coastal Rowing Boats and** **Equipment**
+## Coastal Rowing Boats and Equipment
 
-## **Boats should:**
+## Boats should:
 
 - Be suitable for the waters and conditions in which they are to be used.
 - Be maintained and in good condition.

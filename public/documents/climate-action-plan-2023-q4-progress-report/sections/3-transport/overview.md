@@ -1,8 +1,8 @@
 # Transport
 
-## **3** **Transport**
+## 3 Transport
 
-**Share of GHGs**  **in Ireland in**  **2022** **17.1%**
+**Share of GHGs in Ireland in 2022 17.1%**
 
 At 17.1%, transport was the second biggest greenhouse gas emitting sector in Ireland in 2022, experiencing the largest increase of all sectors since 1990. In its projections, the EPA estimates that emissions from transport will reduce by 1 - 35% between 2021 and 2030 depending on the speed and scale of measures implemented (Figure 2).
 
@@ -88,13 +88,13 @@ Based on Fuel Excise Clearances data which provide a proxy for sales and the ass
 
 ![](assets/p017-f11.webp)
 
-#### *High Impact Action Completed in Q4* *2023:* *Transport*
+### *High Impact Action Completed in Q4 2023: Transport*
 
 **Did You Know?** Providing more sustainable transport options for rural communities is key to achieving emissions reductions in the transport sector. Connecting Ireland, a major public transport initiative developed by the National Transport Authority (NTA), prioritises public transport projects that enhance regional and rural connectivity, improving the alternatives to private car use.
 
 **What's new?** Under Action TR/23/41(TF) in CAP23, Connecting Ireland Phase 2 introduced 24 new and 41 enhanced public transport services connecting approximately 194 towns nationwide. 94% of Carlow town's population is now within an 800-metre walk of a bus stop on the new town service network. In addition, the new Clonmel town service launched in December 2023 and has supported over 10,000 passenger journeys in its first month of operation. This expansion and increased frequency of public transport services in rural Ireland is an essential step towards the reduction in fossil-fuelled vehicle kilometres travelled by private cars.
 
-#### *High Impact Action Delayed in Q4* *2023: Transport*
+### *High Impact Action Delayed in Q4 2023: Transport*
 
 **Did You Know?** Under Action TR/23/19 in CAP23, a National Demand Management Strategy (DMS) was due to publish in Q4 2023. Strategy development is at an advanced stage, with a draft expected to be submitted to Government for approval to publish for public consultation in Q1 2024.
 

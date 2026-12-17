@@ -12,9 +12,9 @@
 
 ![](assets/p233-f02.webp)
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
 #### ROAD MARKINGS (Refer to TSM Chapter 7)
 
@@ -43,7 +43,7 @@ Varies (RRM 003B Shown)
 
 **E** RRM 021
 
-## **TL301 Shifting Bicycles to Right**
+## TL301 Shifting Bicycles to Right
 
 ## Perspective view of lateral transition
 
@@ -59,7 +59,7 @@ Varies (RRM 003B Shown)
 
 ![](assets/p234-f02.webp)
 
-## **TL301 Shifting Bicycles to Right**
+## TL301 Shifting Bicycles to Right
 
 Perspective view of lateral transition
 

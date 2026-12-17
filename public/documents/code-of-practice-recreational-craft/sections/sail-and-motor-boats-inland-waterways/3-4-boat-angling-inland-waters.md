@@ -2,7 +2,7 @@
 
 While inland water conditions are different to those of coastal or sea areas, they can be equally as dangerous to small craft due to rapid local deterioration of weather and surface conditions that can occur. There have been many fatalities among users of small boats on our inland waters over the years.
 
-**Anglers and operators of boats**  **should always be aware of their**  **stability limitations. Never overload**  **or overpower such boats and always**  **exercise the following best practice**  **in their use:**
+**Anglers and operators of boats should always be aware of their stability limitations. Never overload or overpower such boats and always exercise the following best practice in their use:**
 
 Fishing from small boats on larger rivers and inland lakes is a popular past time. Craft used are predominantly of a small, narrow beamed, low freeboard design, propelled by either oars or outboard engines. Historically these boats were wooden boats of clinker type construction. In latter years they have been replaced by fiberglass replicas.
 
@@ -16,7 +16,7 @@ Fishing from small boats on larger rivers and inland lakes is a popular past tim
 
 Fibreglass boats constructed after 1998 must comply with the Recreational Craft Directive (RCD) and each hull must have a CE marking and plate fitted.
 
-**It is essential that owners do not**  **modify or alter boats from their**  **original design.** Doing so may compromise the stability, handling characteristics or sea keeping qualities of a boat. Examples of such modifications are:
+**It is essential that owners do not modify or alter boats from their original design.** Doing so may compromise the stability, handling characteristics or sea keeping qualities of a boat. Examples of such modifications are:
 
 - Modification of seating arrangements by fitting of swivel seating for anglers on thwarts or directly to gunwales;
 - Fitting of permanent launching wheels to the transom;
@@ -26,7 +26,7 @@ an outboard engine in excess of the boat's maximum power design rating;
 owners should also consider carrying an EPIRB or PLB on-board. (See Radiocommunications section 1.2.12 for more information on EPIRBs and PLBs).
 
 - Carry sufficient anchoring equipment and have it readily available to anchor the boat quickly in an emergency. Practice regularly!
-- If operating single handed, make sure a means of quickly reboarding the boat is available in the event of a person overboard situation occurring;
+- If operating single handed, make sure a means of quickly re-boarding the boat is available in the event of a person overboard situation occurring;
 - Pre-plan prior to departure, to deal with possible rapid deterioration of conditions on the water, for example:
   - Identify alternative safe landing points;
   - Check radio/phone coverage in the area of operation;

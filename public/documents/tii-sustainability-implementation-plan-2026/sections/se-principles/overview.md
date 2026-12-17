@@ -1,11 +1,11 @@
 # SE Principles
 
-## **Delivery**
+## Delivery
 
 ![](assets/p019-f01.webp)
 ![](assets/p019-f02.webp)
 
-**To achieve our ambitions, we will continue**  **pursuing outcome-driven actions across TII,**  **embedding sustainability into our daily operations**  **in transport infrastructure and services.**
+**To achieve our ambitions, we will continue pursuing outcome-driven actions across TII, embedding sustainability into our daily operations in transport infrastructure and services.**
 
 Sustainability-related activities now span every part of the organisation and involve collaboration with our stakeholders and partners. This plan represents a pathway for us to achieve our sustainability ambition and create a positive influence on areas outside our direct control.
 
@@ -15,11 +15,11 @@ The six sustainability principles act as the framework for the implementation of
 ![](assets/p019-f04.webp)
 ![](assets/p019-f05.webp)
 
-## **Social Impact**
+## Social Impact
 
 TII works to improve the quality of life for communities across Ireland through providing sustainable transport, supporting economic growth, respecting the environment, and creating positive social impact on communities. We strive to create equitable transport systems which enable the following:
 
-#### **Examples of how TII is integrating Social Impact into our processes,** **programmes and projects**
+#### Examples of how TII is integrating Social Impact into our processes, programmes and projects
 
 | TII Processes | TII Programmes | TII Projects |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ TII works to improve the quality of life for communities across Ireland through 
 
 Transport infrastructure should be safe, attractive and accessible for all users, including people with reduced mobility and other minority and vulnerable groups. We work in partnership with local authorities, government departments and agencies to align transport delivery with wider social policy and needs, integrated planning across land use, transport and services to support inclusive communities. We also carry out ongoing engagement with stakeholders to ensure equity, accessibility and community needs are reflected throughout project lifecycles. Continuing to gather and analyse data will be critical in ensuring we understand, monitor and respond to the impacts of our services and activities on communities across Ireland, enabling evidence-based decision making and continuous improvement.
 
-### **Sample of TII's Sustainability Activities**
+### Sample of TII's Sustainability Activities
 
 Our six Sustainability Principles have been developed to reflect our organisational ambitions and the future we envision delivering with our Sustainability Implementation Plan.
 
@@ -42,7 +42,7 @@ Our six Sustainability Principles have been developed to reflect our organisatio
 - 5. Transition to net zero
 - 6. Create total value for society
 
-#### **Circular Economy**
+#### Circular Economy
 
 - **Transport & Mobility** Circular Economy Policy and Strategy
   - Reused and recycled road construction materials and components
@@ -58,7 +58,7 @@ Our six Sustainability Principles have been developed to reflect our organisatio
 - Luas Finglas
 - Metrolink
 
-#### **Social Impact**
+#### Social Impact
 
 - Population and Human Health
 - Ireland's Supply Chain
@@ -83,7 +83,7 @@ Our six Sustainability Principles have been developed to reflect our organisatio
 
 ![](assets/p021-f02.webp)
 
-#### **Carbon**
+#### Carbon
 
 - TII Carbon Tool
 - Road Emissions Model
@@ -99,7 +99,7 @@ Our six Sustainability Principles have been developed to reflect our organisatio
 ![](assets/p021-f03.webp)
 ![](assets/p021-f04.webp)
 
-#### **Nature & Biodiversity**
+#### Nature & Biodiversity
 
 - Biodiversity Metric Tool
 - Biodiversity design standards
@@ -116,15 +116,15 @@ Our six Sustainability Principles have been developed to reflect our organisatio
 
 TII's Sustainability Implementation Plan is underpinned by TII's Statement of Strategy and the Climate Action and Low Carbon Development (Amendment) Act 2021
 
-## **Measuring Progress**
+## Measuring Progress
 
 TII has made significant progress in delivering on the original SIP. Details are set out in Appendix D and E. Progress is currently assessed qualitatively but where possible TII is capturing quantitative metrics. TII has created management processes, engagement platforms and reporting lines that have resulted in a higher level of awareness and accountability for delivery progress across the organisation.
 
-#### **Sustainability Outcomes**
+#### Sustainability Outcomes
 
-#### **SIP review**
+#### SIP review
 
-#### **Enhancing Reporting**
+#### Enhancing Reporting
 
 Through the establishment of a clear Sustainability Outcomes Framework, TII has put in place a structured approach for translating national policy objectives into measurable, organisation wide outcomes. These outcomes support prioritisation of key sustainability activities, government commitments and guide the development of business activities towards more sustainable deliverables for TII overall. The Sustainability Outcomes for each Sustainability Principle are set out in Appendix B and illustrate the progress TII is making towards applying the Sustainability Principles in all of our work.
 
@@ -132,15 +132,15 @@ The SIP will be reviewed on a periodic basis as appropriate. This will enable us
 
 Tracking sustainability progress is critical to ensuring TII delivers on the SIP and embeds the six Sustainability Principles in all its activities. Regular meetings of, and reporting to, the Assurance Board, have been supplemented with annual Highlights Reports, quarterly reports on the Sustainability Outcomes, contributions to the TII Annual Report and an annual Climate Action Roadmap all capturing the tangible progress achieved.
 
-#### **Metrics**
+#### Metrics
 
-Existing TII KPIs are used to measure TII's progress towards delivering each of its key national targets, as set out in each of the Sustainability Outcomes tables found in Appendix B. These metrics are used to support the internal tracking of TII's strategic objectives. Building on this foundation, further development of KPI based measurement will enable TII to monitor progress, ensure data quality and accountability, and support evidencebased decision making across its programmes and projects. It will provide confidence that sustainability commitments are being embedded consistently and effectively throughout the organisation and across the asset life cycle.
+Existing TII KPIs are used to measure TII's progress towards delivering each of its key national targets, as set out in each of the Sustainability Outcomes tables found in Appendix B. These metrics are used to support the internal tracking of TII's strategic objectives. Building on this foundation, further development of KPI based measurement will enable TII to monitor progress, ensure data quality and accountability, and support evidence-based decision making across its programmes and projects. It will provide confidence that sustainability commitments are being embedded consistently and effectively throughout the organisation and across the asset life cycle.
 
 Robust measurement and reporting also underpin transparent communication, strengthening assurance to stakeholders, supporting collaboration across the transport sector, and maintaining public trust.
 
 By prioritising outcomes led measurement, TII demonstrates leadership in sustainable infrastructure delivery, aligns with EU and national requirements, and supports contribution to the UN Sustainable Development Goals and wider climate objectives.
 
-#### **Embedding sustainability**
+#### Embedding sustainability
 
 Sustainability underpins the strategic objectives set out in our Statement of Strategy 2026 - 2030. Sustainability is a priority at Executive and Board level. Sustainability is included in annual staff performance reviews to further empower and enable staff.
 
@@ -148,7 +148,7 @@ TII is developing enhanced reporting to document progress towards the SIP ambiti
 
 ![](assets/p023-f01.webp)
 
-## **Governance** **Engagement**
+## Governance Engagement
 
 TII recognises that embedding sustainability across all of its work, both internally and externally, requires ongoing and proportionate engagement with stakeholders. This engagement drives shared understanding, collaboration and effective delivery.
 
@@ -167,7 +167,7 @@ We are committed to clear and consistent communication on sustainability, commun
 ![](assets/p023-f02.webp)
 ![](assets/p024-f01.webp)
 
-## **Our Future**
+## Our Future
 
 Our people are crucial to delivering our Sustainability Outcomes. Everyone has a role to play in delivering change.
 
@@ -175,7 +175,7 @@ We deliver societal impact through our projects and programmes. This is achieved
 
 Delivering change requires thinking creatively, adapting the way we work, and re-evaluating what success looks like for TII where necessary. We have made significant progress on embedding sustainability across TII, and we will continue to focus on the delivery of the Sustainability Outcomes.
 
-*Creating positive*  *change for all and*  *building a better future*  *needs all of us to act.*
+*Creating positive change for all and building a better future needs all of us to act.*
 
 ![](assets/p025-f01.webp)
 
@@ -183,15 +183,15 @@ Delivering change requires thinking creatively, adapting the way we work, and re
 
 ![](assets/p025-f02.webp)
 
-### **Policy Context and Framework**
+### Policy Context and Framework
 
-#### **Policy scope and objectives**
+#### Policy scope and objectives
 
-#### **Policy hierarchy and governance**
+#### Policy hierarchy and governance
 
 Within each theme, policies are organised according to their scale and level of influence, distinguishing between international and European level frameworks, national policies and strategies, and relevant regional and local policies and plans. This hierarchical approach recognises the way in which high-level international and national policy commitments are translated into sector-specific, regional and local requirements that directly affect TII's planning, investment and project delivery. It also provides transparency on how governance responsibilities and policy obligations influence different levels of government, ensuring that TII's sustainability actions are aligned with overarching policy objectives while remaining responsive to regional and local contexts.
 
-This Policy Review provides a comprehensive overview of the international, national, regional and local policies, plans and strategies that are relevant to Transport Infrastructure Ireland (TII) and that influence the delivery of sustainable transport infrastructure in Ireland. The purpose of the review is to capture all current and applicable sustainability related policy and legislative drivers affecting TII, and to demonstrate how TII is actively embedding sustainability considerations into its projects, programmes and dayto-day operations in response to these requirements.
+This Policy Review provides a comprehensive overview of the international, national, regional and local policies, plans and strategies that are relevant to Transport Infrastructure Ireland (TII) and that influence the delivery of sustainable transport infrastructure in Ireland. The purpose of the review is to capture all current and applicable sustainability related policy and legislative drivers affecting TII, and to demonstrate how TII is actively embedding sustainability considerations into its projects, programmes and day-to-day operations in response to these requirements.
 
 The policies included in this review are structured to reflect the hierarchy and governance arrangements that influence sustainability outcomes for transport infrastructure in Ireland. Policies are grouped under the following key sustainability themes to provide a clear and coherent framework for assessment;
 
@@ -210,23 +210,23 @@ The review is structured to support the implementation of TII's Sustainability I
 ![](assets/p026-f05.webp)
 ![](assets/p026-f06.webp)
 
-### **Policy Review**
+### Policy Review
 
-The **EU Action Plan: 'Towards Zero Pollution for**  **Air, Water and Soil' to 2050 (2021)** has a zeropollution vision for 2050 for air, water and soil pollution to be reduced to levels no longer considered harmful to health and natural ecosystems.
+The **EU Action Plan: 'Towards Zero Pollution for Air, Water and Soil' to 2050 (2021)** has a zeropollution vision for 2050 for air, water and soil pollution to be reduced to levels no longer considered harmful to health and natural ecosystems.
 
-The revision of the **EU Energy Efficiency Directive**  **(2023)** significantly raised EU ambitious targets on energy efficiency, giving it legal-standing for the first time, meaning energy efficiency must be considered by EU member states in policy development and investments put forward in the energy and non-energy sectors. The **EU Renewable Energy Directive** aims to increase renewable energy in the EU energy mix, raising the target to 42.5% for 2030, compared to the previous target of 32%.
+The revision of the **EU Energy Efficiency Directive (2023)** significantly raised EU ambitious targets on energy efficiency, giving it legal-standing for the first time, meaning energy efficiency must be considered by EU member states in policy development and investments put forward in the energy and non-energy sectors. The **EU Renewable Energy Directive** aims to increase renewable energy in the EU energy mix, raising the target to 42.5% for 2030, compared to the previous target of 32%.
 
-#### **Environment**
+#### Environment
 
 The following policies are shaping the environmental performance of the transport sector by driving decarbonisation, advancing circular economy principles, improving energy efficiency, and promoting the protection and enhancement of biodiversity.
 
 The **EU Water Framework Directive (WFD)** is the main law for water protection in Europe and ensures an integrated approach to water management, respecting the integrity of whole ecosystems, including by regulating individual pollutants and setting corresponding regulatory standards.
 
-#### **European policies**
+#### European policies
 
-The **European Green Deal (2019)** recognises the importance of multimodal transport and commits to increasing the efficiency of the transport system and reduce GHG emissions. The European Commission under the EU Green Deal has proposed new CO2 emissions targets for heavy-duty vehicles from 2030 onwards, with all new city buses being zero-emission by 2030, contributing to the EU's climate and zero pollution objectives, and providing benefits for transport operators and users, aiming to 'accelerate the shift to sustainable and smart mobility'. The **EU's**  **Fit for 55** is a package of policy proposals that aim to reduce the EU's greenhouse gas emissions by 55% by 2030, relative to 1990 levels, responding specifically to the second objective of the European Climate Law (55% greenhouse gas emission reduction by 2030). The Fit for 55 package has been adopted and begun implementation across multiple directives. It requires increased emission reduction targets for all Member States across sectors by 2030, which will further impact requirements of emission reductions required by the transport sector.
+The **European Green Deal (2019)** recognises the importance of multimodal transport and commits to increasing the efficiency of the transport system and reduce GHG emissions. The European Commission under the EU Green Deal has proposed new CO2 emissions targets for heavy-duty vehicles from 2030 onwards, with all new city buses being zero-emission by 2030, contributing to the EU's climate and zero pollution objectives, and providing benefits for transport operators and users, aiming to 'accelerate the shift to sustainable and smart mobility'. The **EU's Fit for 55** is a package of policy proposals that aim to reduce the EU's greenhouse gas emissions by 55% by 2030, relative to 1990 levels, responding specifically to the second objective of the European Climate Law (55% greenhouse gas emission reduction by 2030). The Fit for 55 package has been adopted and begun implementation across multiple directives. It requires increased emission reduction targets for all Member States across sectors by 2030, which will further impact requirements of emission reductions required by the transport sector.
 
-The EU revised the **Ambient Air Quality Directives**  **(2022)**, including closer alignment to World Health Organisation recommendations, and aims to achieve zero air pollution by 2050.
+The EU revised the **Ambient Air Quality Directives (2022)**, including closer alignment to World Health Organisation recommendations, and aims to achieve zero air pollution by 2050.
 
 At EU level, controls on per- and polyfluoroalkyl substances (PFAS) in water have been significantly strengthened through Directive (EU) 2026/805, which entered into force in May 2026 and updates the Water Framework Directive, Groundwater Directive and Environmental Quality Standards Directive. The Directive introduces groups of PFAS into the EU's regulated pollutant framework, strengthens monitoring requirements, and provides the basis for future environmental quality standards for groups of PFAS in surface water and groundwater. While the Directive requires transposition into Irish law by December 2027, it signals a clear tightening of regulatory expectations for emissions and runoff management.
 
@@ -234,17 +234,17 @@ The **EU Circular Economy Action Plan (2020)** outlines a number of key actions 
 
 The **EU Nature Restoration Law (2024)** establishes legally binding obligations to restore degraded ecosystems and improve ecological resilience, requiring Member States to implement effective restoration measures to restore 20-30% of degraded ecosystems by 2030, and restore all degraded ecosystems by 2050.
 
-#### **National Policies**
+#### National Policies
 
 decarbonisation measures, with progress reporting as part of ongoing implementation.
 
 incorporating 50 strategic aims and 75 success metrics with progress monitored and reported annually. This framework reinforces the importance of biodiversitysupportive land and roadside management practices, including those relevant to transport infrastructure and corridor management.
 
-The C**limate and Low Carbon Development**  **(Amendment) Act (2021)** establishes a legally binding pathway to net-zero emissions by 2050. The act aims to transition to a climate-resilient, biodiversity-rich, and climate-neutral economy by 2050. Under this Act, annual Climate Action Plans are published to outline a pathway towards meeting Ireland's international obligations in reducing greenhouse gas emissions and improving energy efficiency. The Plans include a wide range of actions at a national level, whilst also mandating specific targets and actions for public sector bodies such as TII. The **Climate Action Plan 2025**  **(CAP25)** is Ireland's roadmap to reduce greenhouse gas emissions by 51% by 2030 and achieve climate neutrality by 2050. It is the final plan of the first carbon-budget period and explicitly positions Ireland for transition into the second carbon-budget period (2026-2030), where emissions reductions must accelerate significantly. Within this framework, the transport sector is required to reduce emissions by 50% by 2030, relative to 2018 baseline. Under this act, Local Authorities are also required to develop **Local**  **Authority Climate Action Plans (LACAP)**.
+The C**limate and Low Carbon Development (Amendment) Act (2021)** establishes a legally binding pathway to net-zero emissions by 2050. The act aims to transition to a climate-resilient, biodiversity-rich, and climate-neutral economy by 2050. Under this Act, annual Climate Action Plans are published to outline a pathway towards meeting Ireland's international obligations in reducing greenhouse gas emissions and improving energy efficiency. The Plans include a wide range of actions at a national level, whilst also mandating specific targets and actions for public sector bodies such as TII. The **Climate Action Plan 2025 (CAP25)** is Ireland's roadmap to reduce greenhouse gas emissions by 51% by 2030 and achieve climate neutrality by 2050. It is the final plan of the first carbon-budget period and explicitly positions Ireland for transition into the second carbon-budget period (2026-2030), where emissions reductions must accelerate significantly. Within this framework, the transport sector is required to reduce emissions by 50% by 2030, relative to 2018 baseline. Under this act, Local Authorities are also required to develop **Local Authority Climate Action Plans (LACAP)**.
 
-Ireland's **National Biodiversity Action Plan (NBAP)**  **(2023–2030)**, sets the national biodiversity agenda and promotes a "whole of government, whole of society" approach to conservation and restoration; it also strengthens expectations on public bodies to incorporate biodiversity considerations into their activities and decision-making. The **All-Ireland**  **Pollinator Plan (2026-2030)** provides a coordinated, all-island programme of actions to address pollinator decline through improved habitat management across Ireland. This iteration of the plan promotes the creation of 'pockets of nature' every 200 metres across Ireland's landscapes, supporting biodiversity, climate resilience, ecological connectivity and enhancing health benefits. Delivery is structured around 10 work packages,
+Ireland's **National Biodiversity Action Plan (NBAP) (2023–2030)**, sets the national biodiversity agenda and promotes a "whole of government, whole of society" approach to conservation and restoration; it also strengthens expectations on public bodies to incorporate biodiversity considerations into their activities and decision-making. The **All-Ireland Pollinator Plan (2026-2030)** provides a coordinated, all-island programme of actions to address pollinator decline through improved habitat management across Ireland. This iteration of the plan promotes the creation of 'pockets of nature' every 200 metres across Ireland's landscapes, supporting biodiversity, climate resilience, ecological connectivity and enhancing health benefits. Delivery is structured around 10 work packages,
 
-The **Waste Action Plan for a Circular Economy**  **(2020-2025)** is Ireland's roadmap for waste planning and management, embedding circular practises and climate action into processes and focuses on preserving resources; aligned with a zero-waste future. Complementing this plan is the **Whole of Government**  **Circular Economy Strategy 2026-2028: Accelerating**  **Action** incorporates circular practices into economic competitiveness, social wellbeing and environmental sustainability, as well as supporting decarbonisation targets and protecting natural resources.
+The **Waste Action Plan for a Circular Economy (2020-2025)** is Ireland's roadmap for waste planning and management, embedding circular practises and climate action into processes and focuses on preserving resources; aligned with a zero-waste future. Complementing this plan is the **Whole of Government Circular Economy Strategy 2026-2028: Accelerating Action** incorporates circular practices into economic competitiveness, social wellbeing and environmental sustainability, as well as supporting decarbonisation targets and protecting natural resources.
 
 | European Green Deal (2019) | EU's Fit for 55 | European Climate Law (2021) | EU Energy Efficiency Directive (2023) |
 | --- | --- | --- | --- |
@@ -256,7 +256,7 @@ The **Waste Action Plan for a Circular Economy**  **(2020-2025)** is Ireland's r
 
 **European**
 
-The **National Energy and Climate Plan 2021–2030**  **(NECP)** is the framework within which Ireland must notify their climate and energy objectives, targets, policies, and measures to the European Commission. The NECP brings together the information relating to climate and energy obligations under various EU Regulations and Directives into one document for all of the public sector. Within its transport section, it contains actions to make growth less transport intensive through better planning, remote working and modal shift towards sustainable mobility by 2030.
+The **National Energy and Climate Plan 2021–2030 (NECP)** is the framework within which Ireland must notify their climate and energy objectives, targets, policies, and measures to the European Commission. The NECP brings together the information relating to climate and energy obligations under various EU Regulations and Directives into one document for all of the public sector. Within its transport section, it contains actions to make growth less transport intensive through better planning, remote working and modal shift towards sustainable mobility by 2030.
 
 **National**
 
@@ -268,7 +268,7 @@ Figure 11: Policies reviewed under environment
 
 as expanding shared mobility options, improving permeability, reallocating road space, and enhancing active travel infrastructure across all types of journeys, thus reducing carbon emissions and providing healthier, more sustainable choice of travel.
 
-#### **Transport**
+#### Transport
 
 #### National Sustainable Mobility Policy Action Plan (2026–2030) Programme for Government: Securing Ireland's Future (2025) National Sustainable Mobility Policy (2022–2030) Project Ireland 2040 – National Planning Framework (NPF) (2025) Statement of Strategy (2025–2028) – Department of Transport, Tourism and Sport National Development Plan (NDP) (2021–2030) **National**
 
@@ -276,7 +276,7 @@ The following transport frameworks play a central role in advancing sustainable 
 
 The Programme for Government: Securing Ireland's Future (2025) prioritises public transport projects that enhance regional and rural connectivity supported by infrastructure investment , in line with the Project Ireland 2040 National Planning Framework (NPF) (2025), and the National Development Plan (NDP) (2021-2030). The revised NPF (2025) reinforces this approach by prioritising the accelerated delivery of transport‑oriented development at both greenfield and brownfield locations in proximity to major public transport hubs across Ireland's cities including Dublin, Cork, Limerick, Galway and Waterford, as well as key suburban and metropolitan towns. The revised framework strengthens the focus on climate neutrality and renewable energy development, supporting Ireland's target of a 51% reduction in greenhouse gas emissions by 2030. Similar to the Moving Together Strategy, it emphasises the application of the Avoid– Shift–Improve model, with particular attention to enhanced network permeability, the promotion of active travel, and measures to reduce transport emissions in parallel with the rollout of the EV Charging Network Plan and the expansion of shared and sustainable mobility options.
 
-#### **National policies**
+#### National policies
 
 The National Sustainable Mobility Policy Action Plan (2026–2030), published under the National Sustainable Mobility Policy (2022-2030), provides the strategic direction for developing sustainable transport infrastructure which prioritises active travel and public transport. The policy outlines 95 actions to transform Ireland's current mobility landscape, prioritising active travel and public transport. This approach is reinforced by the Statement of Strategy (2025-2028) Department of Transport, Tourism and Sport, which sets out departmental priorities to deliver a safer, inclusive and more sustainable transport system through targeted investment, policy reform and coordinated delivery across both urban and rural areas.
 
@@ -294,17 +294,17 @@ Our Rural Future: Rural Development Policy 2021– 2025 outlines key deliverable
 
 The National Sustainable Mobility Policy and the Moving Together Strategy both support the strategic framework to 2030 for developing active travel infrastructure. The report assessed travel behaviour and identified that educational and social activities are the primary reasons for journeys taken after work or business reasons. It emphasised the potential for substantial reductions in car kilometres, particularly for shorter trips, by implementing measures such
 
-Active travel and local connectivity are increasingly positioned as core enablers of sustainable mobility outcomes. **The National Physical Activity**  **Framework (2024-2040)** is a cross-sectoral approach that promotes physical activity. This framework is supported by a series of action plans, including the **National Physical Activity Action Plan (2024-** **2029)** outlining a number of goals and actions to increase physical activity as part of everyday routine. Furthermore, active travel infrastructure development is supported in the **Strategy for the**  **Future Development of National and Regional**  **Greenways (2018).** It establishes a strategic approach to developing a segregated off-road experience linking places of interest, recognising their value as transport and recreation corridors that can strengthen connectivity in rural areas and contribute to health and wellbeing outcomes.
+Active travel and local connectivity are increasingly positioned as core enablers of sustainable mobility outcomes. **The National Physical Activity Framework (2024-2040)** is a cross-sectoral approach that promotes physical activity. This framework is supported by a series of action plans, including the **National Physical Activity Action Plan (2024- 2029)** outlining a number of goals and actions to increase physical activity as part of everyday routine. Furthermore, active travel infrastructure development is supported in the **Strategy for the Future Development of National and Regional Greenways (2018).** It establishes a strategic approach to developing a segregated off-road experience linking places of interest, recognising their value as transport and recreation corridors that can strengthen connectivity in rural areas and contribute to health and wellbeing outcomes.
 
-### **Social**
+### Social
 
-sets out Government commitments to reduce poverty and social exclusion by improving access to essential services, including transport, particularly for disadvantaged and marginalised groups. This is reinforced by the **Sustainable, Inclusive and**  **Empowered Communities Strategy (2019–2024),** a five-year plan which promotes community development and highlights the importance of accessible transport in strengthening community participation, connectivity and resilience, especially in disadvantaged urban and rural areas.
+sets out Government commitments to reduce poverty and social exclusion by improving access to essential services, including transport, particularly for disadvantaged and marginalised groups. This is reinforced by the **Sustainable, Inclusive and Empowered Communities Strategy (2019–2024),** a five-year plan which promotes community development and highlights the importance of accessible transport in strengthening community participation, connectivity and resilience, especially in disadvantaged urban and rural areas.
 
 The following policies are shaping the social outcomes of the transport sector by increasing active travel, improving transport safety, promoting an accessible, equitable and inclusive mobility system, and enhancing community wellbeing. The UN Sustainable Development Goals shape social, environmental and governance development providing a global framework of targets. The Sustainable Development Goals Report (2025) is a progress report towards assessing all 17 goals for 2030 and the current global status. The assessment reports while notable progress has been achieved since the 2015 baseline, advancement still remains insufficient. The stark reality of SDG progress underscores the need for accelerated action, international cooperation and continued investment in the remaining years of the agenda.
 
-**The National Disability Inclusion Strategy (2017–** **2021)** further underpins this agenda by setting out actions to improve accessibility and remove barriers for people with disabilities, including the provision of accessible transport services and infrastructure that enable independent travel and equal participation in society. Furthermore, the **Framework Policy for**  **Local and Community Development in Ireland**  **(2015)** provides the overarching policy context for community-led development, emphasising integrated service delivery and the role of transport in supporting social inclusion, local economic opportunity and quality of life.
+**The National Disability Inclusion Strategy (2017– 2021)** further underpins this agenda by setting out actions to improve accessibility and remove barriers for people with disabilities, including the provision of accessible transport services and infrastructure that enable independent travel and equal participation in society. Furthermore, the **Framework Policy for Local and Community Development in Ireland (2015)** provides the overarching policy context for community-led development, emphasising integrated service delivery and the role of transport in supporting social inclusion, local economic opportunity and quality of life.
 
-#### **European policies**
+#### European policies
 
 **The Healthy Ireland Framework (2013–2025)**  supports improving population health and reducing health inequalities, explicitly promoting environments that support active living, reduced sedentary behaviour and healthier travel choices.
 
@@ -319,45 +319,45 @@ The European Commission's latest progress report on the **European Declaration o
 
 Figure 13: Policies reviewed under social
 
-#### **National policies**
+#### National policies
 
-Safety is a core consideration of sustainable infrastructure delivery, with Ireland's commitment to **Vision Zero 2050** articulated through **Our Journey**  **Towards Vision Zero: Ireland's Government**  **Road Safety Strategy 2020–2030,** which adopts a safe systems approach and places responsibility on infrastructure design, speed management and network operation to reduce fatalities and serious injuries.
+Safety is a core consideration of sustainable infrastructure delivery, with Ireland's commitment to **Vision Zero 2050** articulated through **Our Journey Towards Vision Zero: Ireland's Government Road Safety Strategy 2020–2030,** which adopts a safe systems approach and places responsibility on infrastructure design, speed management and network operation to reduce fatalities and serious injuries.
 
 ![](assets/p031-f01.webp)
 
-The **National Investment Framework for Transport**  **in Ireland (NIFTI) (2021)** is a strategic framework designed to guide land transport investment decisions for the Department of Transport. It forms part of the Department of Transport's role in Project Ireland 2040 National Planning Framework, which aims to build a more sustainable and inclusive Ireland, facilitating a growing population whilst striving to achieve climate and decarbonisation targets. The framework emphasises the importance of investing in regional and local road network to ensure transport can continue to provide vibrancy and connection to Ireland's towns, villages and rural areas.
+The **National Investment Framework for Transport in Ireland (NIFTI) (2021)** is a strategic framework designed to guide land transport investment decisions for the Department of Transport. It forms part of the Department of Transport's role in Project Ireland 2040 National Planning Framework, which aims to build a more sustainable and inclusive Ireland, facilitating a growing population whilst striving to achieve climate and decarbonisation targets. The framework emphasises the importance of investing in regional and local road network to ensure transport can continue to provide vibrancy and connection to Ireland's towns, villages and rural areas.
 
-#### **Economic**
+#### Economic
 
 The following policies are shaping the economic outcomes of the transport sector by addressing congestion costs, enhancing connectivity to support local businesses and regional growth, and guiding strategic investment in transport infrastructure.
 
-#### **European policies**
+#### European policies
 
 The **EU Cohesion Policy (2021-2027)** is the EU's main investment policy and targets all regions and cities in the European Union in order to support job creation, business competitiveness, economic growth, sustainable development, and improve citizens' quality of life.
 
-The Government of Ireland's **Infrastructure**  **Guidelines (2023)** sets out the State's value for money framework for the evaluation planning and management of public investment projects in Ireland, including capital works, asset purchases and acquisitions of shareholdings. They replace the Public Spending Code for capital expenditure and apply to all public bodies and agencies in receipt of Exchequer funding, ensuring that investment decisions are evidence-based, proportionate and aligned with national policy objectives.
+The Government of Ireland's **Infrastructure Guidelines (2023)** sets out the State's value for money framework for the evaluation planning and management of public investment projects in Ireland, including capital works, asset purchases and acquisitions of shareholdings. They replace the Public Spending Code for capital expenditure and apply to all public bodies and agencies in receipt of Exchequer funding, ensuring that investment decisions are evidence-based, proportionate and aligned with national policy objectives.
 
 EU Cohesion Policy contributes to strengthening economic, social and territorial cohesion in the European Union. It aims to correct imbalances between countries and regions. It delivers on the Union's political priorities, especially the green and digital transition.
 
 The **Trans-European Transport Network (TEN-T)** policy promotes multimodal, efficient and sustainable transport across the EU. The network involves rail, inland waterways, short sea shipping routes and roads that link urban nodal points, ports, airports and terminals.
 
-The Government of Ireland's **Transport Appraisal**  **Framework (TAF) (2025)** provides appraisal and implementation guidance for investment in transport infrastructure, fulfilling the needs of society, align with strategic policy objectives, and deliver value for money through a streamlined framework for appraising transport investments in accordance with the Infrastructure Guidelines (2023).
+The Government of Ireland's **Transport Appraisal Framework (TAF) (2025)** provides appraisal and implementation guidance for investment in transport infrastructure, fulfilling the needs of society, align with strategic policy objectives, and deliver value for money through a streamlined framework for appraising transport investments in accordance with the Infrastructure Guidelines (2023).
 
-#### **National policies**
+#### National policies
 
-The **Planning, Land Use and Transport Outlook**  **2040** considers how fiscal, environmental and technological developments might impact on transport investment; and identifies strategic priorities for future investment to ensure land transport infrastructure provision facilitates the objectives of Project Ireland 2040.
+The **Planning, Land Use and Transport Outlook 2040** considers how fiscal, environmental and technological developments might impact on transport investment; and identifies strategic priorities for future investment to ensure land transport infrastructure provision facilitates the objectives of Project Ireland 2040.
 
 ![](assets/p032-f01.webp)
 
-#### **Regional policies**
+#### Regional policies
 
-#### **Local policies**
+#### Local policies
 
 The **Sectoral Investment Plan (2026-2030)** allocated €22.3 billion for various modes of transport including -public transport, active travel, roads, maritime, and aviation over the next five years. This funding will both maintain and enhance current transport infrastructure, and support new projects aimed at boosting connectivity in urban and rural areas and promoting sustainable development.
 
-The **Economic Cost of Congestion in the Greater**  **Dublin Area (2022–2040)** provides an updated long-term assessment of the economic impacts of congestion, demonstrating how increasing delays on strategic corridors affect labour productivity, business costs and regional competitiveness, while also undermining quality of life. Alongside this, the **Transport Strategy for the Greater Dublin Area**  **(2022-2042)** establishes a long-term framework for sustainable land-use and transport integration, directing infrastructure investment towards compact growth, high-capacity public transport corridors and enhanced active travel networks.
+The **Economic Cost of Congestion in the Greater Dublin Area (2022–2040)** provides an updated long-term assessment of the economic impacts of congestion, demonstrating how increasing delays on strategic corridors affect labour productivity, business costs and regional competitiveness, while also undermining quality of life. Alongside this, the **Transport Strategy for the Greater Dublin Area (2022-2042)** establishes a long-term framework for sustainable land-use and transport integration, directing infrastructure investment towards compact growth, high-capacity public transport corridors and enhanced active travel networks.
 
-The **Regional Economic and Spatial Strategies**  **(RSES)** provide a long-term, strategic development framework for the future physical, economic and social development of Ireland's regions.
+The **Regional Economic and Spatial Strategies (RSES)** provide a long-term, strategic development framework for the future physical, economic and social development of Ireland's regions.
 
 ![Figure 14: Policies reviewed under economic](assets/p032-f02.webp)
 
@@ -371,7 +371,7 @@ The following policies are shaping climate adaptation and resilience of the tran
 
 In 2024, we reviewed existing policy documents. and categorised policies by alignment to the relevant SIP Principles. This updated review restructures that approach. We reviewed newly published policies and systematically structured all under thematic categories to which we assigned the SIP principles to, as indicated by the icons above.
 
-#### **European policies**
+#### European policies
 
 This policy review demonstrates how evolving European, national, regional and local policy landscape continues to strengthen and clarify expectations places on Transport Infrastructure Ireland in delivering sustainable transport infrastructure. Since the previous review, significant policy developments - particularly in areas of transport and sectoral adaptation plans - have reinforced the need for accelerated action. across planning, investment and project delivery. By aligning these policy drivers with TII's Sustainability Implementation Plan and its six sustainability principles, the review provides a clear and up-to-date framework to guide decision-making, ensure regulatory compliance and support consistent implementation of sustainability across TII's activities over the 2026-2030 period, and meet EU and national 2050 targets.
 
@@ -383,7 +383,7 @@ EU Adaptation Strategy (2021) sets out how the European Union can adapt to the u
 | National Adaptation Framework (2024) | EU Adaptation Strategy (2021) |
 | Second National Implementation Plan for the Sustainable Development Goals (SDGs) (2022–2024) |  |
 
-#### **National policies**
+#### National policies
 
 **Transport Climate Change Sectoral Adaptation** Plan (T-SAP II) 2025 is Ireland's primary policy for climate adaptation in the transport sector, setting out how Ireland's transport systems will become more resilient to extreme climate events. The comprehensive risk assessment and set of strategic actions included in the Plan focus on policy reform, infrastructure upgrades, nature-based solutions, and improved asset management.
 
@@ -400,7 +400,7 @@ investment and asset management.
 ![](assets/p034-f01.webp)
 ![](assets/p034-f02.webp)
 
-### **Sustainability Outcomes**
+### Sustainability Outcomes
 
 Sustainability Outcomes have been developed to ensure delivery against our commitments, setting out a clear pathway from activities to results and demonstrating how we will achieve our targets in response to national policy and TII's sustainability priorities.
 
@@ -409,7 +409,7 @@ The Sustainability Outcomes tables map National Targets and Actions to the SIP P
 ![Figure 16: The development process of Sustainability Outcomes, starting from the six Sustainability Principles](assets/p035-f01.webp)
 ![](assets/p036-f01.webp)
 
-### **Relevant Policy Abbreviations**
+### Relevant Policy Abbreviations
 
 | National Policies Abbreviations | |
 | --- | --- |
@@ -446,7 +446,7 @@ RSS Action 39 - Develop a National Cycle Network plan for interurban rural cycli
 
 MTS Action 3a - Develop local DM strategies in line with guidance provided by DoT/ NTA (see Recommendation 4) that facilitate compact growth targets outlined in the NPF and the Regional Spatial and Economic Strategies.
 
-### **TII Targets**
+### TII Targets
 
 **C**ontribute to accessibility from the north-west of Ireland and between centres of scale separate from Dublin will be significantly improved, focused on cities and larger regionally distributed centres and on key east- west and north-south routes. (National Planning Framework 2025)
 
@@ -454,11 +454,11 @@ Contribute to the creation of attractive, liveable, well designed, high quality 
 
 Contribute to designing infrastructure according to Universal Design Principles and the Hierarchy of Road Users model. (Sustainable Mobility Policy 2026-2030)
 
-#### **TII Outcomes**
+#### TII Outcomes
 
 National road, light rail and active travel infrastructure that contributes to compact growth, sustainable mobility, enhanced regional accessibility and the transition to a low-carbon future.
 
-#### **Metrics**
+#### Metrics
 
 % of major roads capital projects on or ahead of 2026 milestone target (at construction).
 
@@ -476,7 +476,7 @@ Luas complaints (per 100,000 passenger journeys)
 
 M50 Toll compliance rate (quarterly)
 
-### **Sample of TII Ongoing Activities**
+### Sample of TII Ongoing Activities
 
 TII is expanding the greenway network establishing linkages with towns and villages in line with the strategic national cycle network.
 
@@ -528,17 +528,17 @@ RSS Action 3 SRR - Deliver on average four Minor Safety Improvement Schemes on N
 
 T-SAP II Action LR1 - Digitalise asset data for the Luas system.
 
-### **TII Targets**
+### TII Targets
 
 Contribute to the Road Safety Strategy's target to reduce fatalities and serious injuries by 50% by 2030 (compared to a baseline of the average for 2017-2019). (RSS 2025-2030).
 
 Implement the adaptation actions and measures outlined within the Climate Adaptation Implementation Plans within 5 years of development. (Climate Adaptation Strategy)
 
-#### **TII Outcomes**
+#### TII Outcomes
 
 Safe transport infrastructure that is resilient to the impacts of future change, delivering better accessibility and sustainable mobility for people and goods. A reduction in the risk and number of collisions, injuries and deaths on TII's transport infrastructure.
 
-### **Metrics**
+### Metrics
 
 Fatalities on the National Roads Network (YTD) (Same Period Last Year)
 
@@ -548,7 +548,7 @@ No. of major injuries and fatalities per 1,000,000 km light rail operated
 
 Luas anti-social behaviour complaints M50 incident response (avg time).
 
-### **Sample of TII Ongoing Activities**
+### Sample of TII Ongoing Activities
 
 TII is developing a bus-based park and share at Junction 4 of the M1at Lissenhall. It has over 800 car parking spaces.
 
@@ -564,7 +564,7 @@ TII Climate Adaptation National Roads Implementation Plan.
 
 TII Specific
 
-#### **National Actions**
+#### National Actions
 
 MTS Action 5a - The co-ordination and implementation of demand management measures will be supported through the existing National Guidelines and Standards Group with the aim of revisiting and prioritising space for transport modes that are less carbon and space intensive; as well as for reallocation of destinations to promote proximity.
 
@@ -582,7 +582,7 @@ RHS Action 2 - Commission a study to establish current data availability and qua
 
 RHS Action 3 - Following completion of the data audit; engage with stakeholders to identify data sources or collection points which can be used to fill the identified data gaps.
 
-#### **TII Targets**
+#### TII Targets
 
 Contribute to regenerating and rejuvenating cities, towns and villages of all types and scale as environmental assets that can accommodate changing roles and functions, increased residential population and employment activity, enhanced levels of amenity and design and placemaking quality, in order to sustainably influence and support their surrounding area to ensure progress toward national achievement of the UN Sustainable Development Goals (National Planning Framework 2025)
 
@@ -590,17 +590,17 @@ Contribute to promoting smart and integrated mobility through innovative technol
 
 Contribute to promoting sustainable mobility through research and citizen engagement. (Sustainable Mobility Policy 2026-2030)
 
-#### **TII Outcomes**
+#### TII Outcomes
 
 The achievement of TII's Statement of Strategy's goals and strategic objectives through engagement and collaboration, partnering effectively with external parties, both nationally and internationally.
 
-#### **Metrics**
+#### Metrics
 
 Number of employees (FTE)
 
 eFlow user customer satisfaction (ease of use reported).
 
-### **Sample of TII Ongoing Activities**
+### Sample of TII Ongoing Activities
 
 TII is a Partner and Board Member of Ireland's Supply Chain Sustainability School. The school and its partners are working to enable a world class sustainable built environment through knowledge and collaboration.
 
@@ -641,15 +641,15 @@ RSS Action 4 SRR (Safe Roads and Roadsides - Sustainability Pillar) - Continue t
 
 SMP Action 31 - Continue the delivery of the National Cycle Network plan (to include greenways, road space reallocation and quiet roads initiatives) to ensure establishing linkages with towns and villages.
 
-### **TII Targets**
+### TII Targets
 
 Contribute to active participation, across sectors, on the All-Island Circular Economy Forum to maximise opportunities in developing an All-Island Circular Economy. (Whole of Government Circular Economy Plan: Accelerating Action)
 
-### **TII Outcomes**
+### TII Outcomes
 
 The achievement of TII's circular economy vision.
 
-#### **Metrics**
+#### Metrics
 
 % of major roads capital projects on or ahead of 2026 milestone target (planning and design or proceeding to application)
 
@@ -659,7 +659,7 @@ The achievement of TII's circular economy vision.
 
 % of Scheduled Service Kilometres delivered % of greenway projects on or ahead of 2026 milestone target
 
-### **Sample of TII Ongoing Activities**
+### Sample of TII Ongoing Activities
 
 The TII Circular Economy External Collaboration Committee continues to meet to promote implementation of circularity and adoption of TII's Sustainability Implementation Plan.
 
@@ -685,7 +685,7 @@ RHS Action 2 - Commission a study to establish current data availability and qua
 
 connections to active travel networks and Greenways. Develop an implementation plan for delivery in Phases 2 & 3 of the Road Safety Strategy.
 
-### **TII Targets**
+### TII Targets
 
 **I**mprove energy efficiency by 50% by 2030 compared to 2009. (Public Sector Climate Action Mandate 2025).
 
@@ -695,15 +695,15 @@ Reduce greenhouse gas (GHG) emissions associated with energy from TII's operatio
 
 Contribute to a 50% reduction in GHG emissions in the transport Sector by 2030 compared to 2018 (CAP23)
 
-#### **TII Outcomes**
+#### TII Outcomes
 
 Decarbonisation of transport and contribution to sustainable mobility achieved by supporting the use of emerging technologies while extending the life and optimising the use of transport infrastructure.
 
-### **Metrics**
+### Metrics
 
 Thermal final energy (kWh / tonnes of CO2eq) Electricity final energy (kWh / tonnes of CO2eq) Transport final energy (kWh / tonnes of CO2eq) CO2 emissions from blacktop used in TII's pavement programme (per km)
 
-### **Sample of TII Ongoing Activities**
+### Sample of TII Ongoing Activities
 
 TII has now received certification for ISO 1400:2015 Environmental Management System for its Dublin head office.
 
@@ -731,7 +731,7 @@ SMP Action 77 - Commission study to assess potential for policy measures to ince
 
 BCCSAP Action 3.8.10 - Local Authorities, Transport Infrastructure Ireland (TII), NPWS and OPW will encourage a more reliable supply and use native species, varieties, and landraces from appropriate native sources in their landscaping works, where possible.
 
-#### **TII Targets**
+#### TII Targets
 
 TII Biodiversity Plan Medium- and Long-term goals.
 
@@ -745,15 +745,15 @@ Identification and mitigation, where feasible, of priority species collision hot
 
 Address legacy impacts on biodiversity through the implementation of targeted research, mitigation and, where applicable, compensation.
 
-#### **TII Outcomes**
+#### TII Outcomes
 
 To have demonstrated leadership in the delivery and operation of sustainable transport infrastructure and services, delivering a better quality of life.
 
-#### **Metrics**
+#### Metrics
 
 eFlow user customer satisfaction (ease of use reported) Percentage of staff that would recommend TII as an employer Senior leadership representation - by gender %
 
-#### **Sample of TII Ongoing Activities**
+#### Sample of TII Ongoing Activities
 
 Participation in ongoing Local Transport Plans and metropolitan area transport strategies with Local Authorities and the NTA.
 
@@ -779,13 +779,13 @@ What success looks like for a sustainable transport sector
 
 ### Advancing the 5-year scenario
 
-#### **Progress to date** **Project examples**
+#### Progress to date Project examples
 
 #### Standards/ Guidance
 
 5 year scenario (by 2026)
 
-#### **Greenway Asset Renewal Programme**
+#### Greenway Asset Renewal Programme
 
 - National greenways network
 - €2.8 million invested in 2025 across 8 greenways and 7 local authorities
@@ -805,7 +805,7 @@ across National Roads, light rail and greenways.
 
 TII is delivering and funding multi-modal transport infrastructure across the network, improving connectivity within and between
 
-### **N3 Virginia Bypass**
+### N3 Virginia Bypass
 
 - Co. Cavan / Meath
 - Approx. 14.5 km transport scheme.
@@ -835,7 +835,7 @@ TII is leading the programme management of the National
 
 Cycle Network (NCN) in collaboration with local authorities and
 
-#### **Letterkenny Urban Active Travel Scheme**
+#### Letterkenny Urban Active Travel Scheme
 
 **Expanded access to active** travel infrastructure, including cycle lanes, footpaths, and greenways, with segregation from other transport modes where feasible.
 
@@ -881,7 +881,7 @@ This enables on-site electricity generation. This reduces TII's reliance on the 
 
 Luas Red & Green Lines carry approximately 55 million passenger journeys per year. Over 650 million journeys delivered since opening.
 
-#### **Zero Emission Vehicles Ireland (ZEVI)**
+#### Zero Emission Vehicles Ireland (ZEVI)
 
 ZEVI is continuing to support the delivery of Electric Vehicle (EV) recharging infrastructure across Ireland's National Road Network by incentivising private sector involvement through the EV Recharging Infrastructure LDV Grant Scheme.
 
@@ -898,12 +898,9 @@ Appendix C | Five Year Scenario Progress to Date
 | What success looks like for a sustainable transport sector | Advancing the 5-year scenario | | | | |
 | --- | --- | --- | --- | --- | --- |
 | 5 year scenario (by 2026) | Progress to date | Project examples | Standards/ Guidance |
-|  |  |  |  |
 | More efficient corridors moving the greatest number of people while supporting economic growth | - TII has published a standard to allow for the consideration of Bus Priority Measures on Type 2 Dual Carriageways and Motorways - The maintenance of the National Road network to a high standard enables the safe and efficient movement of goods and services | - M4 Eastbound Bus Priority Measures - Pilot lane between J6 Celbridge to J5 Leixlip - This project was completed in 2026 and is now open and operational. | Hard Shoulder Bus Priority Measures on Motorways and Type 1 Dual Carriages (DN-GEO-03087) 2022 |
-|  |  |  |  |
 | Restoration of degraded ecosystems and protect and enhance biodiversity | - TII Biodiversity Plan published (2023). - TII Landscape Plan published (2023). - Proactive, policy-aligned biodiversity delivery across assets. | - Biodiversity Metric Tool (2025) - Bespoke metric for roads, greenways and light rail. - Quantifies biodiversity loss and gain using standardised units. - Supports planning and detailed project assessment. | - TII Biodiversity Plan (2023) and TII Landscape Plan (2023) - Overarching Technical Document 'Design and Delivery of Soft Landscape Treatments in Urban Transport Environments' (GE-ENV-03002) (2024) - Guide for the Implementation of Soft Landscape in Towns and Villages on National Roads (GE-ENV-03001) (2024) |
-|  |  |  |  |
-| Improved procurement models to reflect sustainability and circular economy principles | - Sustainable Procurement Steering Group. - Sustainability criteria embedded across applicable TII procurements. - Central tracking of Green Public Procurement (GPP) criteria implemented. - Sustainable Procurement Guide | - CO2 Performance Ladder (Pilot) - Won Best Green Procurement Award 2025 - Now influencing national procurement policy. - Embedded into major contract procurements in 2025 |  |
+| Improved procurement models to reflect sustainability and circular economy principles | - Sustainable Procurement Steering Group. - Sustainability criteria embedded across applicable TII procurements. - Central tracking of Green Public Procurement (GPP) criteria implemented. - Sustainable Procurement Guide | - CO<sub>2</sub> Performance Ladder (Pilot) - Won Best Green Procurement Award 2025 - Now influencing national procurement policy. - Embedded into major contract procurements in 2025 |  |
 | Supporting sustainable transport choices through community and stakeholder engagement | - Active role in Local Transport Plans (LTPs). - Support to local authorities on active travel and place-making. - Sustainability embedded at early project design stages. - Considering the socio-economic benefits of Luas Finglas in the design, construction and operation. - Undertook a Jan Gehl survey for Luas Finglas to understand local communities needs. | This is an ongoing initiative supported by TII, through which we promote educational outreach by sponsoring school science programmes and the Biodiversity Schools Competition. |  |
 | Significant expansion of LDV en-route EV charging and delivery of national charging initiatives | - TII designated lead agency for Alternative Fuel Infrastructure Regulations en-route charging on TEN-T network. - Responsible for delivery of a safe, efficient national charging network. | - Electric Vehicle Charging - The Department of Transport announced the sites of 90 new recharging hubs under the National Road Electric Vehicle (EV) Charging Network. - Working with Zero Emission Vehicles Ireland (ZEVI), TII launched several Government-funded EV Recharging Infrastructure Grant Schemes to encourage private-sector delivery. |  |
 
@@ -919,7 +916,7 @@ Appendix C | Five Year Scenario Progress to Date
 | 3-5 years actions | Completed activities | 6-10+ years actions | Significantly advanced activities |
 | Continue to launch initiatives and pilots aligned with SIP Principles and TII Targets, in partnership with internal and external collaborators | - Multiple pilot schemes delivered aligned with SIP Principles, including: - Bio based Asphalt Pavement Binder and Rejuvenator pilot. - Biodiversity Metric Tool for road, greenway and light rail projects (with User Guide Document). - Strategic salt storage depot in Sligo progressed with the Department of Transport; operational in the 2027–2028 winter maintenance season. | Capture learning from SIP communication to inform future development | Regular SIP reviews undertaken to assess progress, challenges and lessons learned: • SIP Review 2024 • SIP Review 2026 |
 | Build stakeholder learning and industry knowledge into sustainability initiatives | - Sustained internal and external collaboration embedding sustainability as business as usual: - Delivered of Transport Research Arena at the RDS in Dublin (attracted over 4,200+ delegates globally), showcasing Ireland's commitment to sustainable mobility. - Engagement with wider industry to provide useful tools such as the TII Carbon Tool, and strive to achieve industry-wide sustainable results. | Ensure stakeholders are actively engaged in evolving initiatives | - Ongoing engagement with external stakeholders on sustainability initiatives: - Collaboration with the Association of Young Irish Archaeologists, supporting early career researchers at the national Heritage Week seminar at the Royal Irish Academy. - Ongoing participation in Conference of European Directors of Roads (CEDR) |
-| Identify policy gaps and develop new approaches where required | - Ongoing activity to strengthen sustainable procurement models. - CO2 Performance Ladder pilot delivered, achieving a 21% emissions reduction and winning Best Green Procurement Award; now influencing national procurement policy. | Share knowledge and develop integrated standards and guidance across providers | TII has demonstrated external influence through ongoing updates to TII standards. These are listed in Appendix B. | |
+| Identify policy gaps and develop new approaches where required | - Ongoing activity to strengthen sustainable procurement models. - CO<sub>2</sub> Performance Ladder pilot delivered, achieving a 21% emissions reduction and winning Best Green Procurement Award; now influencing national procurement policy. | Share knowledge and develop integrated standards and guidance across providers | TII has demonstrated external influence through ongoing updates to TII standards. These are listed in Appendix B. | |
 | Continue research to inform standards, guidance and policy updates | - Ongoing policy horizon scanning and engagement with the Department of Transport. - Input to the development of the Transport Sectoral Adaptation Plan II (2025–2030). - Biodiversity and Environmental standards developed through research and external engagement. | Shape and influence emerging national policy | - TII participates in The International Association of Public Transport   (UITP) Global Public Transport Summit showcasing TII research.   Targeted training and capability building delivered: - TII Standards Roadshow (June 2025) delivered across three regional centres, engaging 200+ participants on updated and forthcoming standards. |
 | Incorporate continual updates to standards and guidance documents and roll out communication and training | - Regular reviews and updates to standards: - In 2025, TII published 4 new standard documents and updated 14 standard documents, alongside publishing 11 new technical documents and updated 8 technical documents, resulting in a total number of 616 standard documents and 156 technical documents published overall. - All new and updated publications are recorded in TII's Annual Report. | Review and refine research needs to improve standards and guidance documents | Standards and guidance updated to reflect sustainability research, including: • Biodiversity Impact Assessment literature review • Biodiversity accounting methodology for linear infrastructure • Biodiversity Metric Tool – Technical Report | |
 | Carry out research and identify new areas of research | - TII's Research Programme participates with the Conference of European Directors of Roads and other bodies, supporting innovation and best practice. - Research commissioning coordinated with technical experts to support implementation through TII standards and guidance. - Participation in Transport Research Arena bi-annual conference | Build research outcomes into standards and expand future research | - New research projects selected (Vehicle Restraint Systems; environmental factors). - Findings from Empowering Women to Cycle project made available across TII. |
@@ -932,9 +929,9 @@ Appendix C | Five Year Scenario Progress to Date
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SIP Plan Timeline 2021-2026 | | | | | | | | | |
 | Activity Example | 2021-2022 |  | 2023-2024 |  | 2025-2026 |
-| Bio based Asphalt Pavement Binder and Rejuvenator pilot | TII developed the Irish Analytical Pavement Design Method |  | TII embedded **environmental and carbon KPIs** in pavement renewal, alongside trialling **bio-based asphalt** **binders** for use in network repair and renewal schemes |  | The bio-based asphalt binder project progressed, reaching Technology Readiness Level (TRL) 4 with a target of TRL 6. Workshops with industry partners occurred in 2025. |
+| Bio based Asphalt Pavement Binder and Rejuvenator pilot | TII developed the Irish Analytical Pavement Design Method |  | TII embedded **environmental and carbon KPIs** in pavement renewal, alongside trialling **bio-based asphalt binders** for use in network repair and renewal schemes |  | The bio-based asphalt binder project progressed, reaching Technology Readiness Level (TRL) 4 with a target of TRL 6. Workshops with industry partners occurred in 2025. |
 | TII Carbon Tool | The **TII Carbon Tool** was developed |  | TII Carbon Tool- now a web-based application- supports early identification of carbon savings |  | Tool supported a **detailed assessment** of N22 Ballyvourney to Macroom project, completed using granular material data |
-| Sustainable Procurement | The Sustainability Procurement Steering Group was established on a pilot basis |  | TII is expanding use of the CO2 Performance Ladder in 2024 tenders |  | CO2 Performance Ladder successfully piloted on €8m M7 Kildare Bypass scheme (2024), achieving a 21% emissions reduction and Level 4 certification |
+| Sustainable Procurement | The Sustainability Procurement Steering Group was established on a pilot basis |  | TII is expanding use of the CO<sub>2</sub> Performance Ladder in 2024 tenders |  | CO<sub>2</sub> Performance Ladder successfully piloted on €8m M7 Kildare Bypass scheme (2024), achieving a 21% emissions reduction and Level 4 certification |
 | Biodiversity and Environmental Standards | TII co-authored guidance on pollinator-friendly transport corridors with the National Biodiversity Data Centre under the All-Ireland Pollinator Action Plan |  | - Published: - Biodiversity Plan and Landscape Plan; - Design and Delivery of Soft Landscape   Treatments in Urban Transport Environments; - Guide for the Implementation of Soft Landscape   in Towns and Villages on National Roads |  | TII published the **Biodiversity Metric Tool** for road, greenway and light rail projects (with User Guide Document). |
 | Continually updating and providing new standards within sustainability | - Published: - Air Quality Assessment of Proposed National Roads (PE-ENV-01107) – Standard; - TII Road Emissions Model (REM): Model Development Report (GE-ENV-01107) – Technical |  | - Published: - Environmental Planning of National Road and Greenway Projects (RE-ENV-07008) – Technical; - Guide to the Implementation of Sustainability for TII Projects (GE-GEN-01101) – Technical; - Population and Human Health Assessment of Proposed National Roads (PE-ENV-01108) – Standard |  | Updated **TII Road Emissions Model (REM):** Model Development Report (GE-ENV-01107) – Technical |
 | TII Research Strategy and Research Advancements | TI published **Research strategy 2022-2026** |  | Research to develop guidance on sustainable earthworks for peatland restoration Transport Research Arena (TRA) 2024 in Dublin featured 44 TII programme and project papers |  | Advancing **circular economy research** |

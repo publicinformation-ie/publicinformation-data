@@ -7,8 +7,8 @@ Note: Any reference to individual projects is for illustrative purposes only, as
 |  |  |
 | --- | --- |
 | NSO | National Roads action |
-| NSO1 Compact Growth22 | Improving accessibility to and between centres of mass and scale and allowing better integration with their surrounding areas. |
-| NSO2 Enhanced Regional Accessibility23 | Inter-Urban Roads: |
+| NSO1 Compact Growth<sup>22</sup> | Improving accessibility to and between centres of mass and scale and allowing better integration with their surrounding areas. |
+| NSO2 Enhanced Regional Accessibility<sup>23</sup> | Inter-Urban Roads: |
 | Maintaining the strategic capacity and safety of National Roads including planning for future capacity enhancements; |
 | Improving average journey times targeting an average inter-urban speed of 90kph; |
 | Enabling more effective traffic management within and around cities and re-allocation of inner-city road-space in favour of bus-based public transport services and walking/cycling facilities; and |
@@ -17,18 +17,18 @@ Note: Any reference to individual projects is for illustrative purposes only, as
 | Upgrading northern sections of the N4 and N5 routes and sections of the N3/M3 National Primary route; and |
 |  | Public Transport: |
 |  | Strengthening public transport connectivity between cities and large growth towns in Ireland and Northern Ireland with improved services and reliable journey times. |
-| NSO3 Strengthened Rural Economies and Communities24 | Invest in and maintain regional and local roads and strategic road improvement projects in rural areas to ensure access to critical services such as education, healthcare, and employment. |
-| NSO4 Sustainable Mobility25 | Expand attractive public transport alternatives to car transport to reduce congestion and emissions and enable the transport sector to cater for the demands associated with longer term population and employment growth in a sustainable manner. |
+| NSO3 Strengthened Rural Economies and Communities<sup>24</sup> | Invest in and maintain regional and local roads and strategic road improvement projects in rural areas to ensure access to critical services such as education, healthcare, and employment. |
+| NSO4 Sustainable Mobility<sup>25</sup> | Expand attractive public transport alternatives to car transport to reduce congestion and emissions and enable the transport sector to cater for the demands associated with longer term population and employment growth in a sustainable manner. |
 
-22 Project Ireland 2040: National Planning Framework (February 2018), p. 139.
+<sup>22 </sup>Project Ireland 2040: National Planning Framework (February 2018), p. 139.
 
-23 Project Ireland 2040: National Planning Framework (February 2018), p. 140.
+<sup>23 </sup>Project Ireland 2040: National Planning Framework (February 2018), p. 140.
 
-24 Project Ireland 2040: National Planning Framework (February 2018), p. 141.
+<sup>24 </sup>Project Ireland 2040: National Planning Framework (February 2018), p. 141.
 
 | NSO | National Roads action |
 | --- | --- |
-| NSO6 High Quality International Connectivity26 | National roads serve this NSOunder the following criteria: |
+| NSO6 High Quality International Connectivity<sup>26</sup> | National roads serve this NSOunder the following criteria: |
 | Airports: |
 | Enhancing land-side access, particularly in public transport terms. |
 | Ports: |
@@ -39,18 +39,18 @@ Note: Any reference to individual projects is for illustrative purposes only, as
 
 | NSO | National Roads action |
 | --- | --- |
-| NSO1 Compact Growth | Improving accessibility to and between centres of mass and scale, and allowing better integration with their surrounding areas | |
-| NSO2 Enhanced Regional Accessibility | Investment will continue in new inter-urban roads, having regard to the potential for carrying public transport services and better integrating public transport and active travel networks on the approaches to urban areas. A key priority will be to maintain the existing national road network to a robust and safe standard and a significant percentage of National Roads expenditure over the course of this NDP will relate to maintenance works, in order to protect and renew existing assets.27 | |
-|  | The feasibility of bypasses will be considered for towns and villages throughout the country that are experiencing major congestion issues. While regional connectivity remains a NSOwhich the Government is committed to, there will be an increased focus on the delivery of infrastructure which facilitates compact growth in our towns and cities. This will allow for more compact urban and rural communities supported by jobs, houses and services by facilitating public transport and active travel options.28 |
-| NSO6 High Quality International Connectivity | Strengthening access routes to Ireland's ports through investment to upgrade and enhance the road and rail transport network to improve journey times is and remains a government priority. 29 | |
+| NSO1 Compact Growth | Improving accessibility to and between centres of mass and scale, and allowing better integration with their surrounding areas |
+| NSO2 Enhanced Regional Accessibility | Investment will continue in new inter-urban roads, having regard to the potential for carrying public transport services and better integrating public transport and active travel networks on the approaches to urban areas. A key priority will be to maintain the existing national road network to a robust and safe standard and a significant percentage of National Roads expenditure over the course of this NDP will relate to maintenance works, in order to protect and renew existing assets.<sup>27</sup> |
+|  | The feasibility of bypasses will be considered for towns and villages throughout the country that are experiencing major congestion issues. While regional connectivity remains a NSOwhich the Government is committed to, there will be an increased focus on the delivery of infrastructure which facilitates compact growth in our towns and cities. This will allow for more compact urban and rural communities supported by jobs, houses and services by facilitating public transport and active travel options.<sup>28</sup> |
+| NSO6 High Quality International Connectivity | Strengthening access routes to Ireland's ports through investment to upgrade and enhance the road and rail transport network to improve journey times is and remains a government priority. 29 |
 
-26 Project Ireland 2040: National Planning Framework (February 2018), p. 145.
+<sup>26 </sup>Project Ireland 2040: National Planning Framework (February 2018), p. 145.
 
-27 National Development Plan 2021-2030 (October, 2021), p.61.
+<sup>27 </sup>National Development Plan 2021-2030 (October, 2021), p.61.
 
-28 National Development Plan 2021-2030 (October, 2021), p.65.
+<sup>28 </sup>National Development Plan 2021-2030 (October, 2021), p.65.
 
-29 National Development Plan 2021-2030 (October, 2021), p.108.
+<sup>29 </sup>National Development Plan 2021-2030 (October, 2021), p.108.
 
 | NSO | National Roads action | | |
 | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ Note: Any reference to individual projects is for illustrative purposes only, as
 | Strengthened road pavements and bridges which can resist the effects of increased rainfall and the effects of scour damage; |
 | Raising of roads in certain instances in order to prevent roads becoming impassable after heavy rainfall. |
 
-**Table A.3**National Sustainable Mobility Policy actions for TII30
+**Table A.3**National Sustainable Mobility Policy actions for TII<sup>30</sup>
 
 | National Sustainable Mobility Policy actions related to national Roads, where TII is owner (Excerpts from National Sustainable Mobility Policy: Action Plan) | | | | |
 | --- | --- | --- | --- | --- |
@@ -76,17 +76,16 @@ Note: Any reference to individual projects is for illustrative purposes only, as
 | Develop and publish a strategic national cycle network. (Complements CAP Action 232, RSS Action 39) |
 | Goal 4: Expand availability of sustainable mobility in regional and rural areas | Deliver public transport corridors providing prioritised bus lanes on national radial routes to the M50. (CAP Action 261) |
 
-30 National Sustainable Mobility Policy: Action Plan 2022-2025 (April, 2022)
+<sup>30 </sup>National Sustainable Mobility Policy: Action Plan 2022-2025 (April, 2022)
 
 ![](assets/p059-f01.webp)
 
 | National Sustainable Mobility Policy actions related to national Roads, where TII is owner (Excerpts |
 | --- |
-| from National Sustainable Mobility Policy: Action Plan) | | |
+| from National Sustainable Mobility Policy: Action Plan) |
 
-|  | | | | |
-| --- | --- | --- | --- | --- |
 | Goal | Actions |
+| --- | --- |
 | Goal 5: Encourage people to choose sustainable mobility over the private car | Explore potential of road-user charging measures through the Better Road User Charging Evaluation (BRUCE) study (CAP Action 259) |
 | Goal 7: Design infrastructure according to | Update national standards and project management guidelines to facilitate all road users on the national road network including the delivery of public transport facilities. |
 | Universal Design Principles and Hierarchy of Road Users Model | Deliver an average of 60 road safety improvement schemes and fund an average of four minor realignment schemes on National Roads per year, to create forgiving roadsides, self-explaining roads, and a safe environment for vulnerable road users |

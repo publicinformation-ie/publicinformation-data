@@ -10,7 +10,7 @@
 
 50% renewable electricity share of demand.
 
-1.3 MtCO2eq.
+1.3 MtCO<sub>2</sub>eq.
 
 **Accelerate Renewable Energy Generation**
 
@@ -50,7 +50,7 @@ plus) in place
 
 | Theme: | 2025 KPI: | 2025 Abatement Potential: |
 | --- | --- | --- |
-| Demand Management | Demand side flexibility 15-20% | 0.86 MtCO2eq. | |
+| Demand Management | Demand side flexibility 15-20% | 0.86 MtCO<sub>2</sub>eq. |
 | Demand Management | Zero carbon demand growth |  |
 
 ## Measure: Demand Management

@@ -49,13 +49,13 @@ A core recommendation of the Working Group was to establish a central body to op
 
 The National Safety Camera Strategy looks to address two key challenges.
 
-First, speeding remains a serious safety concern on Irish roads. RSA research shows that 77% of all drivers speed on Irish roads. RSA research in 2023 also shows that 54% of drivers found it acceptable to exceed speed limits up to 10km over the limit, and 28% of drivers found it acceptable to exceed the limit by more than 10km.1 This behaviour leads to dangerous collisions that result in fatalities and serious injuries. Cameras are proven to be effective in changing this behaviour (see Section 3).
+First, speeding remains a serious safety concern on Irish roads. RSA research shows that 77% of all drivers speed on Irish roads. RSA research in 2023 also shows that 54% of drivers found it acceptable to exceed speed limits up to 10km over the limit, and 28% of drivers found it acceptable to exceed the limit by more than 10km.<sup>1</sup> This behaviour leads to dangerous collisions that result in fatalities and serious injuries. Cameras are proven to be effective in changing this behaviour (see Section 3).
 
-Furthermore, the State needs to efficiently and appropriately use the depth of skills and expertise within its agencies. In the case of AGS in particular, a considerable amount of AGS time is spent on management of the road camera system. These tasks constitute non-core policing work, which the Future of Policing in Ireland report strongly recommended be carried out by other state agencies.2
+Furthermore, the State needs to efficiently and appropriately use the depth of skills and expertise within its agencies. In the case of AGS in particular, a considerable amount of AGS time is spent on management of the road camera system. These tasks constitute non-core policing work, which the Future of Policing in Ireland report strongly recommended be carried out by other state agencies.<sup>2</sup>
 
-1 The Road Safety Authority, Driver Attitude and Behaviour Survey 2023, https://www.rsa.ie/docs/defaultsource/road-safety/r4.1-research-reports/safe-road-use/driver-attitudes-and-behaviour-survey-2023.pdf?sfvrsn=80ae03e6\_5
+<sup>1</sup> The Road Safety Authority, Driver Attitude and Behaviour Survey 2023, https://www.rsa.ie/docs/defaultsource/road-safety/r4.1-research-reports/safe-road-use/driver-attitudes-and-behaviour-survey-2023.pdf?sfvrsn=80ae03e6\_5
 
-2 The Future of Policing in Ireland(web).pdf, Chapter 9, https://policereform.ie/en/POLREF/The%20Future%20of%20Policing%20in%20Ireland(web).pdf/Files/The%20Future %20of%20Policing%20in%20Ireland(web).pdf
+<sup>2</sup> The Future of Policing in Ireland(web).pdf, Chapter 9, https://policereform.ie/en/POLREF/The%20Future%20of%20Policing%20in%20Ireland(web).pdf/Files/The%20Future %20of%20Policing%20in%20Ireland(web).pdf
 
 Accordingly, the National Safety Camera Strategy looks to bring clarity to the structures, partnerships and responsibilities associated with the road camera system across Ireland, and suggests more appropriate public bodies to be tasked with certain responsibilities.
 

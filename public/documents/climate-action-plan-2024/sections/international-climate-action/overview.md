@@ -1,6 +1,6 @@
 # International Climate Action
 
-*Image: Yunus Chanzi, a Sorghum farmer in Nyabu village, is a beneficiary of the Irish Aid*  *funded Climate Smart Agriculture project that supports farmers to improve resilience,*  *income and nutrition in the drought-prone region of Dodoma, Tanzania.*
+*Image: Yunus Chanzi, a Sorghum farmer in Nyabu village, is a beneficiary of the Irish Aid funded Climate Smart Agriculture project that supports farmers to improve resilience, income and nutrition in the drought-prone region of Dodoma, Tanzania.*
 
 ## Key Messages
 

@@ -6,6 +6,6 @@
 
 ## 5.3 Part C – all fishing vessels (Pre-2004 and Post-2004)
 
-### *5.3.1* *General*
+### *5.3.1 General*
 
-.1 Curtains, or any other suspended textile materials, must not be fitted within 600mm of any openflame cooking, heating or other appliance.
+.1 Curtains, or any other suspended textile materials, must not be fitted within 600mm of any open-flame cooking, heating or other appliance.

@@ -2,7 +2,7 @@
 
 The RSES recognises the important place of landscape considerations, including in terms of placemaking, culture and attractiveness. The diverse range of scenic landscapes of the Region stretch from the Irish Sea and the eastern seaboard with its islands, seascapes, waterscapes, beaches, bays and estuaries westwards to the River Shannon and its callows; and to the lakes, wetlands, fens, eskers, bogs and agricultural lands in between. The Region is home to the Slieve Bloom and the Wicklow Mountains and significant natural and built watercourses such as the Royal and Grand canals and the rolling riverine landscapes of the Boyne, Liffey, Barrow and Nore River Valleys and a number of historic and demesne landscapes, planned estates and gardens.
 
-## **Landscape Character Assessment**
+## Landscape Character Assessment
 
 Landscape means an area, as perceived by people, whose character is the result of the action and interaction of natural and/or human factors (Article 1a of the European Landscape Convention). Ireland signed and ratified the Council of Europe's European Landscape Convention (ELC) which promotes a wider concept of the landscape as defined by the interaction of both human and natural, covering urban, peri-urban and rural areas as well as land, inland waters, coastal and marine areas.
 
@@ -16,7 +16,7 @@ The National Landscape Strategy for Ireland (NLS) provides a high-level policy f
 
 ## Soils
 
-## **Peatlands**
+## Peatlands
 
 The main pressures on soil resources in Ireland arise from intensive agriculture and organic waste disposal, inappropriately located forestry, industry, peat extraction, urbanisation and infrastructure development.
 
@@ -26,7 +26,7 @@ Soil sealing - covering the ground with an impermeable material - is one of the 
 
 The National Peatland's Strategy produced by the Department of Arts, Heritage and the Gaeltacht and the NPWS aims to provide a long-term management framework to optimise the social, environmental and economic contribution of all peatlands within the State, setting out supports, structures, funding mechanisms and regulatory frameworks to promote a partnership approach to their sustainable development. Bord na Mona, as one of largest peatland landowners, is an important stakeholder in the future use of peatlands. Its Strategic Framework for the Future Use of Peatlands indicates that sites that have been cutaway will be made available for alternative uses including alternative energy (wind, biomass), agriculture & horticulture, forestry, biodiversity and ecosystem services, amenity and tourism.
 
-## **Farming**
+## Farming
 
 Traditional farm landscapes are a highly valued asset in the Region, varying from horticultural produce in Dublin and Eastern counties, beef and dairy in the Midlands, and sheep grazing in the Region's uplands.
 
@@ -38,7 +38,7 @@ Agriculture also faces political, environmental and climatic issues. Brexit and 
 
 The Lough Boora Discovery park in Co Offaly is a Bord na Móna cutaway bog, which has been developed as an outdoor amenity area with restored wetland and woodland habitats that provide important habitats for a wide diversity of animals birds and plants. It includes a sculpture park, angling and bird watching facilities and extensive walking routes. There is potential to develop a regional peatway connecting natural and cultural attractions and the Mesolithic (Iron age) bog trails and to develop a National Park based on the raised bog peatlands of the Midlands area, see also Section 7.7 Green Infrastructure.
 
-## **CASE STUDY:**
+## CASE STUDY:
 
 ![](assets/p171-f01.webp)
 
@@ -46,11 +46,11 @@ The Lough Boora Discovery park in Co Offaly is a Bord na Móna cutaway bog, whic
 
 Peatland ecosystems are arguably the most effective carbon capture machines on the planet when fully functional. In Ireland we burn peat to create electricity or heating and we drain it for agriculture or forestry. Care Peat examines the potential of reducing Ireland's carbon emissions by up to 5% through re-wetting our peatland habitats, restoring biodiversity and capturing carbon.
 
-Care Peat aims to create new economic models that are advantageous to all stakeholders looking at the potentials of carbon credits and sphagnum farming for example to try and find a green solution that will also enhance income for landowners. The project will support collaboration between local authorities, the Bord na Móna Transition Team and relevant stakeholders. It will incorporate relevant policies such as the Bord na Móna Biodiversity Plan 2016-2021 and the national Climate Mitigation and Adaptation Plans52.
+Care Peat aims to create new economic models that are advantageous to all stakeholders looking at the potentials of carbon credits and sphagnum farming for example to try and find a green solution that will also enhance income for landowners. The project will support collaboration between local authorities, the Bord na Móna Transition Team and relevant stakeholders. It will incorporate relevant policies such as the Bord na Móna Biodiversity Plan 2016-2021 and the national Climate Mitigation and Adaptation Plans<sup>52</sup>.
 
-## **GUIDING PRINCIPLES**
+## GUIDING PRINCIPLES
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
 ## Landscape
 

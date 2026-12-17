@@ -59,6 +59,9 @@ def test_load_documents_returns_one_normalised_record(tmp_path):
         "table_format": None,
         "companions": None,
         "section_titles": None,
+        "text_alternatives": None,
+        "status_glyphs": None,
+        "infographic_subset": None,
         "converter": "marker",
     }]
 
@@ -381,6 +384,70 @@ def test_ocr_pages_must_be_a_non_empty_list_of_unique_positive_ints(tmp_path, ba
     path = write_yaml(tmp_path, PLAN + f"    ocr_pages: {bad}\n")
     with pytest.raises(ValueError, match="ocr_pages"):
         _load(path)
+
+
+# --- text_alternatives -------------------------------------------------------
+
+ALT = """    text_alternatives:
+      - page: 35
+        caption: "Governance"
+        columns: [Body, Role]
+        rows:
+          - [Government, "Sets policy"]
+          - [Board, ""]
+        source_pages: [36, 34]
+"""
+
+
+def test_text_alternatives_accepted_and_normalised(tmp_path):
+    (rec,) = _load(write_yaml(tmp_path, PLAN + ALT))
+    (alt,) = rec["text_alternatives"]
+    assert alt["page"] == 35 and alt["source_pages"] == [34, 36]
+    assert alt["rows"][1] == ["Board", ""]
+    assert _load(write_yaml(tmp_path, PLAN))[0]["text_alternatives"] is None
+
+
+@pytest.mark.parametrize("old,new", [
+    ("[Government, \"Sets policy\"]", "[Government]"),
+    ("page: 35", "page: 0"),
+    ("page: 35", "page: x"),
+    ("columns: [Body, Role]", "columns: []"),
+    ("caption: \"Governance\"", "caption: \"\""),
+    ("source_pages: [36, 34]", "source_pages: [34, 34]"),
+    ("source_pages: [36, 34]", "extra: 1"),
+])
+def test_text_alternatives_rejects_malformed(tmp_path, old, new):
+    with pytest.raises(ValueError, match="text_alternatives"):
+        _load(write_yaml(tmp_path, PLAN + ALT.replace(old, new)))
+
+
+def test_text_alternatives_one_per_page(tmp_path):
+    two = ALT + ALT.split("text_alternatives:\n")[1]
+    with pytest.raises(ValueError, match="two items for page 35"):
+        _load(write_yaml(tmp_path, PLAN + two))
+
+
+# --- status_glyphs / infographic_subset ---------------------------------------
+
+def test_status_glyphs_and_infographic_subset_accepted(tmp_path):
+    body = (PLAN + "    status_glyphs:\n      tick: Delivered\n      cross: Delayed\n"
+            "    infographic_subset:\n      page: 12\n"
+            "      statement: 'There are 24 high impact actions'\n      count: 24\n")
+    (rec,) = _load(write_yaml(tmp_path, body))
+    assert rec["status_glyphs"] == {"cross": "Delayed", "tick": "Delivered"}
+    assert rec["infographic_subset"] == {"page": 12, "count": 24,
+                                         "statement": "There are 24 high impact actions"}
+
+
+@pytest.mark.parametrize("bad", [
+    "    status_glyphs: {}\n", "    status_glyphs: {tick: ''}\n",
+    "    status_glyphs: {tick: '[Delivered]'}\n", "    status_glyphs: [tick]\n",
+    "    infographic_subset: {page: 1, statement: x}\n",
+    "    infographic_subset: {page: 0, statement: x, count: 1}\n",
+    "    infographic_subset: {page: 1, statement: '', count: 1}\n"])
+def test_status_glyphs_and_infographic_subset_reject_malformed(tmp_path, bad):
+    with pytest.raises(ValueError, match="status_glyphs|infographic_subset"):
+        _load(write_yaml(tmp_path, PLAN + bad))
 
 
 # --- action_table_layout --------------------------------------------------------
@@ -895,3 +962,15 @@ def test_readme_section_titles_example_passes_validation(tmp_path):
     (record,) = _load(_write(tmp_path, m.group(1)))
     assert record["section_titles"] == {
         "260707-front-cover-v2": "Cover", "draft-1": "Progress report"}
+
+
+def test_readme_text_alternatives_example_passes_validation(tmp_path):
+    from pathlib import Path
+    import re
+    readme = (Path(__file__).parent.parent / "README.md").read_text(encoding="utf-8")
+    m = re.search(r"<!-- text-alternatives-example -->\n```yaml\n(.*?)```", readme, re.S)
+    assert m, "README text_alternatives example block not found"
+    (record,) = _load(_write(tmp_path, m.group(1)))
+    assert record["text_alternatives"][0]["page"] == 35
+    assert record["status_glyphs"] == {"cross": "Delayed", "tick": "Delivered"}
+    assert record["infographic_subset"]["count"] == 24

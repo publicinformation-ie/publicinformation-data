@@ -3,7 +3,7 @@
 ![](assets/p261-f01.webp)
 ![](assets/p261-f02.webp)
 
-## **TL503 Protected Junction - Full Signal Control**
+## TL503 Protected Junction - Full Signal Control
 
 Cyclist perspective view approaching the junction
 
@@ -19,7 +19,7 @@ Cyclist perspective view approaching the junction
 
 ![](assets/p262-f02.webp)
 
-## **TL503 Protected Junction - Full Signal Control**
+## TL503 Protected Junction - Full Signal Control
 
 Cyclist perspective view approaching the junction
 

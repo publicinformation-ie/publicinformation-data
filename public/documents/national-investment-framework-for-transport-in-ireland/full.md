@@ -213,7 +213,7 @@ National Investment Framework for Transport in Ireland Intervention Hierarchy
 
 ![](assets/p013-f01.webp)
 
-**The National Investment Framework**  **for Transport in Ireland is the strategic**  **framework for future investment decision**  **making in land transport. It will guide**  **transport investment in the years ahead to**  **enable the National Planning Framework,**  **support the Climate Action Plan, and**  **promote positive social, environmental and**  **economic outcomes throughout Ireland.**
+**The National Investment Framework for Transport in Ireland is the strategic framework for future investment decision making in land transport. It will guide transport investment in the years ahead to enable the National Planning Framework, support the Climate Action Plan, and promote positive social, environmental and economic outcomes throughout Ireland.**
 
 ![](assets/p013-f02.webp)
 
@@ -280,7 +280,7 @@ Future transport investment projects and programmes as identified in investment 
 
 *Pages 15–15*
 
-#### 1.4 | **Strategic Investment** **Framework for Land** **Transport**
+#### 1.4 | **Strategic Investment Framework for Land Transport**
 
 ### Sustainable Mobility Policy Review
 
@@ -314,7 +314,7 @@ The first set of carbon budgets was proposed by the CCAC in October 2021. The pr
 
 *Pages 16–17*
 
-#### 1.6 | **The Climate** **Action and Low Carbon** **Development (Amendment)** **Act 2021**
+#### 1.6 | **The Climate Action and Low Carbon Development (Amendment) Act 2021**
 
 To achieve the national emission reduction targets, the Act also requires the development of annual Climate Action Plans that set out detailed mitigation actions for each sector.
 
@@ -362,7 +362,7 @@ Air pollution is one of the leading causes of premature death in Europe. Besides
 
 If poorly implemented, transport infrastructure investment can damage the natural world and lead to losses in connectivity and habitat fragmentation. To mitigate these risks, a Strategic Environmental Assessment (SEA), Appropriate Assessment (AA), and Strategic Flood Risk Assessment (SFRA) have been carried out alongside NIFTI to identify potential negative environmental outcomes of the framework for protected sites and designated species. This analysis is discussed further in Section 6.
 
-In July 2020, Transport Infrastructure Ireland published the Travelling in a Woman's Shoes report which investigates the needs and travel behaviours of women, and is the first study of its kind conducted in Ireland.1 The report found that women in Ireland rely heavily on car transport infrastructure and identified significant caregiving responsibilities, safety concerns and equality of access as drivers of car dependency for women. The full realisation of the National Strategic Outcomes set out by the NPF requires that future transport investment address the barriers that women face in the access and use of our transport system.
+In July 2020, Transport Infrastructure Ireland published the Travelling in a Woman's Shoes report which investigates the needs and travel behaviours of women, and is the first study of its kind conducted in Ireland.<sup>1</sup> The report found that women in Ireland rely heavily on car transport infrastructure and identified significant caregiving responsibilities, safety concerns and equality of access as drivers of car dependency for women. The full realisation of the National Strategic Outcomes set out by the NPF requires that future transport investment address the barriers that women face in the access and use of our transport system.
 
 ### United Nations Sustainable Development Goals
 
@@ -406,7 +406,7 @@ NIFTI establishes a common lens through which to consider potential investment i
 
 ![](assets/p021-f01.webp)
 
-**The purpose of the National Investment**  **Framework for Transport in Ireland is to**  **support the delivery of the National Planning**  **Framework. Transport is a key enabler**  **of the National Strategic Outcomes and**  **the appropriate transport investment can**  **facilitate these outcomes across a range of**  **areas, including the environment, society and**  **economy.**
+**The purpose of the National Investment Framework for Transport in Ireland is to support the delivery of the National Planning Framework. Transport is a key enabler of the National Strategic Outcomes and the appropriate transport investment can facilitate these outcomes across a range of areas, including the environment, society and economy.**
 
 ![](assets/p021-f02.webp)
 
@@ -472,7 +472,7 @@ The following sections set out in more detail the types of outcomes that transpo
 
 *Pages 23–24*
 
-#### 2.4 | **Delivering Clean, Low****carbon and Environmentally** **Sustainable Mobility**
+#### 2.4 | **Delivering Clean, Lowcarbon and Environmentally Sustainable Mobility**
 
 A sustainable transport system is one that can meet the needs of the population today without compromising its ability to meet the needs of the population tomorrow. In terms of environmental sustainability, the reduction in greenhouse gas emissions is a foremost priority. This is reflected in National Strategic Outcome 8, which is the transition to a low-carbon and climate resilient society. It is also a national objective to achieve
 
@@ -502,7 +502,7 @@ On the interurban network, besides providing people with more opportunities to t
 
 *Pages 25–26*
 
-#### 2.6 | **Facilitating Safe,** **Accessible, Reliable and** **Efficient Travel on the** **Network**
+#### 2.6 | **Facilitating Safe, Accessible, Reliable and Efficient Travel on the Network**
 
 To support the continued vibrancy of rural Ireland, rural areas must be attractive places to live and work. This will mean ensuring reliable access to services and amenities, particularly for communities that are highly dependent on a small number of regionally important transport links. Given that transport in rural Ireland largely does not face capacity constraints, a key focus will be meeting maintenance requirements for existing infrastructure to provide a guaranteed level of connectivity to centres of scale. This will be supplemented by the targeted provision of new infrastructure and services where necessary.
 
@@ -514,7 +514,7 @@ Moreover, many of Ireland's strategic links are part of either the core or compr
 
 Enhancing regional and rural accessibility, with improved services and reliable journey times to centres of scale, and pursuing compact growth are essential to ensuring that economic development and opportunity is distributed across the regions, with conditions that attract investment and foster opportunities for indigenous employment and enterprise growth.
 
-On the interurban network, an objective of the NPF is to deliver average journey time speeds of 90km/h or better between all of Ireland's cities and regional centres.2 In some instances this will mean the development of new infrastructure or upgrading of existing infrastructure, though addressing congestion on the key strategic links surrounding our cities will also be necessary to improve reliability. Investment in interurban bus and rail services can ensure accessibility to centres of scale for those who are unable to travel by car, while meeting asset protection and renewal requirements can help to ensure the safety of the network.
+On the interurban network, an objective of the NPF is to deliver average journey time speeds of 90km/h or better between all of Ireland's cities and regional centres.<sup>2</sup> In some instances this will mean the development of new infrastructure or upgrading of existing infrastructure, though addressing congestion on the key strategic links surrounding our cities will also be necessary to improve reliability. Investment in interurban bus and rail services can ensure accessibility to centres of scale for those who are unable to travel by car, while meeting asset protection and renewal requirements can help to ensure the safety of the network.
 
 ### Promoting a Strong and Balanced Economy
 
@@ -529,7 +529,7 @@ As a small, open economy, Ireland is dependent on high-quality international con
 
 ![](assets/p029-f01.webp)
 
-**The National Investment Framework for**  **Transport in Ireland is informed by a broad**  **range of supporting analysis which has**  **identified key transport challenges across the**  **network, both today and in the future. The**  **framework has been developed to address**  **these challenges and ensure that transport**  **investment enables and facilitates the**  **National Strategic Outcomes in the coming**  **years and decades.**
+**The National Investment Framework for Transport in Ireland is informed by a broad range of supporting analysis which has identified key transport challenges across the network, both today and in the future. The framework has been developed to address these challenges and ensure that transport investment enables and facilitates the National Strategic Outcomes in the coming years and decades.**
 
 ![](assets/p029-f02.webp)
 ![](assets/p029-f03.webp)
@@ -583,7 +583,7 @@ From comprising around a third of all land transport expenditure in the mid-2000
 
 is set to continue, with the revised NDP stating that prioritisation of projects will be in line with the Programme for Government commitment that investment in new public transport and new roads will be at a ratio of 2:1. It is also worth noting that investing in roads supports bus-based transport, which is the predominant mode of public transport in much of the country.
 
-measure also peaked in 2008, at 2.23%, before declining steeply to just 0.64% in 2013. Under the revised NDP, gross investment in transport will increase in the next five years, but still fall short of historical levels as a share of GNI\*, with projected investment ranging between 1.00% and 1.15% between 2021 and 2025. Figure 4 shows the annual capital allocation for transport between 2021 and 2025 as set out in the revised NDP.3
+measure also peaked in 2008, at 2.23%, before declining steeply to just 0.64% in 2013. Under the revised NDP, gross investment in transport will increase in the next five years, but still fall short of historical levels as a share of GNI\*, with projected investment ranging between 1.00% and 1.15% between 2021 and 2025. Figure 4 shows the annual capital allocation for transport between 2021 and 2025 as set out in the revised NDP.<sup>3</sup>
 
 While the NDP 2018-2027 represented a step change in public capital investment, which has since been maintained by the NDP 2021-2030, it is nevertheless important to note that as a share of national income investment in transport will be below historical levels in the coming years. Taking a long-run average, between 1953 and 2011 an estimated 1.13% of GDP was invested in land transport annually—though this average disguises the peaks and troughs which occurred over that period. The most significant of these peaks took place between 1999 and 2011, when land transport investment averaged 1.44% of GDP annually, reaching 1.86% in 2008.
 
@@ -601,15 +601,15 @@ Climate change and climate breakdown represent another central piece of the cont
 
 #### Key Transport Challenge
 
-**Decarbonising the transport**  **sector while facilitating**  **increased travel demand**
+**Decarbonising the transport sector while facilitating increased travel demand**
 
-This challenge is underlined by the fact that transport emissions have risen by a disproportionate amount in recent decades. Between 1990 and 2016 Irish greenhouse gas emissions rose by 10.5%, while the equivalent increase in the transport sector was over 13 times greater at 138.9%.4
+This challenge is underlined by the fact that transport emissions have risen by a disproportionate amount in recent decades. Between 1990 and 2016 Irish greenhouse gas emissions rose by 10.5%, while the equivalent increase in the transport sector was over 13 times greater at 138.9%.<sup>4</sup>
 
 Brexit and its potential impact on Ireland's connectivity is another challenge that NIFTI considers. Following the June 2016 vote to exit the European Union, the United Kingdom officially ceased to be an EU Member State on 31 January 2020. Following a transition period during which the future relationship between the EU and UK was negotiated, from 1 January 2021 new trading arrangements are in place between the two. The long-term impact of this new relationship on trade will become clear over time, but adjustment to freight transport patterns can already be observed compared to previous decades.
 
-The Environmental Protection Agency projects an increase in transport energy demand of 23% by 2035 compared to 2015 levels and, in the absence of additional policy interventions, an increase in sectoral emissions of 11.3% between 2020 and 2035.5 Given these projections, there is an urgent need to break the historic correlation between transport emissions on the one hand and travel demand and economic growth on the other.
+The Environmental Protection Agency projects an increase in transport energy demand of 23% by 2035 compared to 2015 levels and, in the absence of additional policy interventions, an increase in sectoral emissions of 11.3% between 2020 and 2035.<sup>5</sup> Given these projections, there is an urgent need to break the historic correlation between transport emissions on the one hand and travel demand and economic growth on the other.
 
-Ireland is one of the most peripheral countries in the EU, particularly west of Dublin, and the departure of the United Kingdom has increased this peripherality. Prior to Brexit, large volumes of Irish trade with the rest of the EU travelled via UK ports. A 2018 study carried out by the Irish Maritime Development Office estimates that the total value of this 'landbridge' trade was €21.4bn in 2016, representing 30.9% of total Irish trade with the EU valued at €69.4bn.6 While some of this trade has moved to direct sailings to the EU, for time sensitive goods in exposed sectors disruption to the landbridge poses an acute challenge.
+Ireland is one of the most peripheral countries in the EU, particularly west of Dublin, and the departure of the United Kingdom has increased this peripherality. Prior to Brexit, large volumes of Irish trade with the rest of the EU travelled via UK ports. A 2018 study carried out by the Irish Maritime Development Office estimates that the total value of this 'landbridge' trade was €21.4bn in 2016, representing 30.9% of total Irish trade with the EU valued at €69.4bn.<sup>6</sup> While some of this trade has moved to direct sailings to the EU, for time sensitive goods in exposed sectors disruption to the landbridge poses an acute challenge.
 
 There are actions which can be taken to prevent carbon emissions rising while facilitating increased transport demand. Encouraging modal shift to sustainable modes, promoting cleaner fuel technologies, demand management, and improved integration between transport, planning and land use will all be crucial.
 
@@ -623,13 +623,13 @@ Brexit also sees a realignment of the Trans-European Transport Network, the EU-w
 
 allowing them to choose the one that suits them best. Individuals do not need to possess their own means of transport but instead access transport services on demand. This concept is well-established in cycling in the form of public bike share schemes, such as those in Dublin, Cork, Galway and Limerick. Combined with mobile technology, if such schemes came to cover private cars and public transport it is conceivable that on-demand services delivered by shared taxi type vehicles could be an important part of the future public transport offering, in both rural and urban areas.
 
-Demonstrating the potential of MaaS, in 2018 the International Transport Forum (ITF) published a study that simulated the impact of widespread, shared taxi-type mobility in Dublin. The study estimates that just 2% of the current number of private vehicles could deliver the existing volume of trips within the Greater Dublin Area with substantial reductions in emissions and congestion, more cheaply and with increased social equity.7 Even if just a fifth of private car trips were replaced by shared modes, the study estimates that emissions would fall by 22% and congestion by 7%. These simulations suggest taxi-type shared mobility could play an important role in decarbonising the transport sector in the coming years.
+Demonstrating the potential of MaaS, in 2018 the International Transport Forum (ITF) published a study that simulated the impact of widespread, shared taxi-type mobility in Dublin. The study estimates that just 2% of the current number of private vehicles could deliver the existing volume of trips within the Greater Dublin Area with substantial reductions in emissions and congestion, more cheaply and with increased social equity.<sup>7</sup> Even if just a fifth of private car trips were replaced by shared modes, the study estimates that emissions would fall by 22% and congestion by 7%. These simulations suggest taxi-type shared mobility could play an important role in decarbonising the transport sector in the coming years.
 
 In terms of cross-border connectivity, the Withdrawal Agreement reached between the UK and the EU in November 2019 has seen Northern Ireland adopt Single Market regulations on goods and act as an entry point to the Customs Union. This protocol prevents a hard border being imposed between the two jurisdictions which, among other things, would have a substantial negative impact on connectivity in the North West
 
 A related innovation that could significantly impact the transport sector in the coming years is connected and autonomous vehicles (CAVs). Legal, regulatory, policy and technological factors will determine how soon CAVs become commonplace on roads, but their potential impacts include improved safety, reduced congestion and large economic benefits as road capacity is used more efficiently, transport costs are reduced and productivity increases. Developments in CAVs could support the NPF National Policy Objectives of making stronger urban places and supporting people, homes and communities—though there is also a risk that they might encourage urban sprawl if people become more willing to travel longer commutes.
 
-Key Transport Challenge **Supporting Ireland's**  **international connectivity**  **through appropriate**  **surface investment** **03**
+Key Transport Challenge **Supporting Ireland's international connectivity through appropriate surface investment 03**
 
 A final contextual consideration for NIFTI is technological development in the transport sector, particularly innovations facilitated by the internet and advances in communications technology.
 
@@ -639,11 +639,11 @@ Mobility as a service (MaaS) is about providing travellers with a range of mobil
 
 developments, and the avoidance of costly errors through premature commitment to regulatory or physical infrastructure which ultimately becomes inefficient or obsolete.
 
-#### **INTEGRATING TECHNOLOGY**
+#### INTEGRATING TECHNOLOGY
 
 ![](assets/p034-f01.webp)
 
-**Enhanced**  **Motorway**  **Operation**  **Services**
+**Enhanced Motorway Operation Services**
 
 Finally, while NIFTI supporting analysis focused predominantly on emerging transport technologies, transport planning cannot be considered in isolation; rather, it should be considered in relation to society's accessibility needs. This means we need to consider the relationship between transport, the built environment and digital connectivity. For example, the rollout of the National Broadband Plan and Making Remote Work: National Remote Working Strategy, combined with the development of technologies which help facilitate remote working has the potential to change working habits and associated travel demand.
 
@@ -655,7 +655,7 @@ One such initiative is the enhancing Motorway Operation Services (eMOS) framewor
 
 #### Key Transport Challenge
 
-**Incorporating innovative**  **and emerging technologies**  **within the future transport**  **system**
+**Incorporating innovative and emerging technologies within the future transport system**
 
 Real-time data from automatic incident detection, number plate recognition cameras, and other communications and roadside infrastructure will be processed and communicated to road users through electronic signs or in-vehicle systems. This will provide a dynamic management system that proactively works to smooth traffic flow and reduce the number of 'shockwaves' caused by turbulent vehicle movements, such as heavy braking and lane weaving.
 
@@ -663,7 +663,7 @@ Real-time data from automatic incident detection, number plate recognition camer
 
 *Pages 34–37*
 
-A key determinant of investment in the land transport system is the annual cost of asset protection and renewal, or 'steady state'. This represents the minimum level of investment necessary to maintain existing assets, including any upgrades necessary for reasons of safety and accessibility, and meeting the costs arising from existing contractual commitments such as publicprivate partnerships (PPPs). Ensuring that assets are maintained in an adequate condition is crucial to realising the full benefits of past investment.
+A key determinant of investment in the land transport system is the annual cost of asset protection and renewal, or 'steady state'. This represents the minimum level of investment necessary to maintain existing assets, including any upgrades necessary for reasons of safety and accessibility, and meeting the costs arising from existing contractual commitments such as public-private partnerships (PPPs). Ensuring that assets are maintained in an adequate condition is crucial to realising the full benefits of past investment.
 
 This will optimise the efficiency of the road and improve emissions, road safety and journey time reliability for road users. Similar systems have been implemented and demonstrated to work in the UK and elsewhere.
 
@@ -684,9 +684,9 @@ Table 1: Estimated average annual funding requirement for asset protection and r
 
 renewal requirement is estimated to be €1.7bn in 2018 prices, though not all of this is met by the Department of Transport. A certain amount of asset protection and renewal is covered by TII reinvesting revenue generated through their tolling operations, Local Authorities contributing to the maintenance of regional and local roads from their own resources, and transport operators' revenue. Accounting for these factors, the estimated annual cost of asset protection and renewal attributable to the Department of Transport is €1.3bn—though it should be noted that funding from alternative sources may not always be available at present levels.
 
-requirements were not fully met for a number of years and this has led to the degradation of some assets and the operation of public transport vehicles beyond their normal working life. Constrained investment due to the fiscal consolidation effort has seen the perceived quality of Ireland's road and rail infrastructure deteriorate in recent years, based on the World Economic Forum's Executive Opinion Survey of business leaders, and Ireland's land transport infrastructure is now the lowest ranked in Western Europe.8 From an average of 1.44% of GDP being invested in land transport annually between 1999 and 2011, by 2015 just 0.44% was invested.
+requirements were not fully met for a number of years and this has led to the degradation of some assets and the operation of public transport vehicles beyond their normal working life. Constrained investment due to the fiscal consolidation effort has seen the perceived quality of Ireland's road and rail infrastructure deteriorate in recent years, based on the World Economic Forum's Executive Opinion Survey of business leaders, and Ireland's land transport infrastructure is now the lowest ranked in Western Europe.<sup>8</sup> From an average of 1.44% of GDP being invested in land transport annually between 1999 and 2011, by 2015 just 0.44% was invested.
 
-While the previous and revised NDPs represent a step change in transport investment, it is important to note that restoring degraded assets to an adequate condition now is likely to be more expensive than if they had been maintained in an adequate condition over the past decade. The World Bank estimates that, on average, repairing a neglected stretch of road is three times more expensive than prompt maintenance.9 Similarly, analysis carried out by TII suggests that underspending on pavement renewal by €100m annually will save €2bn on renewal costs over 20 years but the outstanding costs of restoration at the end of the period will be €3bn—i.e., shortterm savings on renewal cost 50% more in the long run.10
+While the previous and revised NDPs represent a step change in transport investment, it is important to note that restoring degraded assets to an adequate condition now is likely to be more expensive than if they had been maintained in an adequate condition over the past decade. The World Bank estimates that, on average, repairing a neglected stretch of road is three times more expensive than prompt maintenance.<sup>9</sup> Similarly, analysis carried out by TII suggests that underspending on pavement renewal by €100m annually will save €2bn on renewal costs over 20 years but the outstanding costs of restoration at the end of the period will be €3bn—i.e., short-term savings on renewal cost 50% more in the long run.<sup>10</sup>
 
 There are a number of caveats to note with this estimate. Firstly, implicit in the revised NDP is an increase in asset protection and renewal costs over time as new infrastructure is developed. In terms of infrastructure supply, the estimates above relate to the network as it currently exists. A number of significant new pieces of transport infrastructure are expected to be delivered by 2030 under the revised NDP and these will add maintenance and operation costs to the network. On the demand side, the population increase of one million by 2040 can be expected to place additional pressures on infrastructure also, perhaps necessitating increased protection and renewal spending.
 
@@ -696,11 +696,11 @@ Protection and renewal costs also face upward pressure in the years ahead from c
 
 Rising sea levels, more intense storm and rainfall events, and increased river and coastal flooding are all likely. Such events will have a significant impact on the transport network, with disruption to even small sections having potentially large effects.
 
-#### **ADAPTING TO CLIMATE CHANGE**
+#### ADAPTING TO CLIMATE CHANGE
 
 ![](assets/p036-f01.webp)
 
-**August 2017**  **flooding in**  **Donegal**
+**August 2017 flooding in Donegal**
 
 The National Adaptation Framework sets out the national strategy to reduce Ireland's vulnerability to the negative effects of climate change. In line with its requirements, the Department of Transport has prepared a Transport Climate Change Sectoral Adaptation Plan which was approved by Government in October 2019. As well as identifying the key sectoral risks and priorities, the Sectoral Plan recommends 21 adaptation actions. These will increase knowledge and understanding of the likely impacts of climate change on the sector, support stakeholders in identifying and prioritising risks, and assist in the implementation of adaptation measures to improve resilience across the sector.
 
@@ -741,19 +741,19 @@ The final element of NIFTI supporting analysis considers the potential needs and
 
 Extensive modelling exercises have been conducted for a variety of future scenarios across the network, the most important of which is the 2040 Do-Minimum scenario. In this scenario, it is assumed that the population of Ireland will grow in accordance with NPF population and settlement projections out to 2040, with all the associated increase in travel demand that comes from that growth. To develop a sense of future infrastructure supply, it is also assumed that proposed transport investment under the NDP 2018-2027 is delivered. This excludes projects that received a commitment for pre-appraisal or consideration within the NDP 2018-2027. The purpose of these modelling exercises is to identify where there may be gaps in the future provision of transport to inform investment decisions and NIFTI. Effectively, the modelling indicates where additional interventions may be required, beyond those set out in the NDP, between now and 2040 to enable the NPF.
 
-Unlike capital investment for which a mediumterm plan exists through the revised NDP, current allocations are subject to the annual Budgetary Estimates process. As such, while the revised NDP commits significant capital investment to protection and renewal, it is uncertain when the current expenditure component of asset protection and renewal will be restored to its precrisis levels.
+Unlike capital investment for which a medium-term plan exists through the revised NDP, current allocations are subject to the annual Budgetary Estimates process. As such, while the revised NDP commits significant capital investment to protection and renewal, it is uncertain when the current expenditure component of asset protection and renewal will be restored to its precrisis levels.
 
 **05**
 
 #### Key Transport Challenge
 
-**Maintaining existing**  **transport infrastructure**  **and ensuring the resilience**  **of the most strategically**  **important parts of the**  **network**
+**Maintaining existing transport infrastructure and ensuring the resilience of the most strategically important parts of the network**
 
 It is important to note that this scenario is not necessarily realistic. It assumes that the population continues to grow until 2040 but that
 
 there is no additional transport provision to cater for rising travel demand beyond the 2030 time horizon of the current NDP. In reality, some form of response from the transport sector would be inevitable, and in the absence of this response the actual population would not live in the modelled areas.
 
-#### **ENHANCING URBAN MOBILITY**
+#### ENHANCING URBAN MOBILITY
 
 ![](assets/p038-f01.webp)
 
@@ -765,7 +765,7 @@ Over 150m journeys were taken on Dublin Bus services in 2019. However, the netwo
 
 At present, there is a lack of continuous dedicated bus lanes in the city, with buses often sharing road space with other traffic. This results in poor journey time reliability and service quality for passengers. The existing structure of bus routes also largely provides connections on a radial basis, from suburbs to the city centre. This means there is a lack of direct services between the suburbs and results in multiple bus routes serving a single area. Finally, the existing fare structure needs to be simplified with an upgraded ticketing system that can accommodate modern contactless payment technology.
 
-A consistent issue identified in the modelling for the five cities is congestion. This is especially widespread for Dublin and Cork, while Galway, Limerick and Waterford are projected to experience significant pressures on specific links. Congestion is a substantial drain on the economy, with research estimating that congestion in the Greater Dublin Area could cost more than €2bn annually by 2033—albeit in the absence of intervention.11 It also has significant adverse impacts on quality of life for the residents of cities.
+A consistent issue identified in the modelling for the five cities is congestion. This is especially widespread for Dublin and Cork, while Galway, Limerick and Waterford are projected to experience significant pressures on specific links. Congestion is a substantial drain on the economy, with research estimating that congestion in the Greater Dublin Area could cost more than €2bn annually by 2033—albeit in the absence of intervention.<sup>11</sup> It also has significant adverse impacts on quality of life for the residents of cities.
 
 Given space constraints, urban congestion will primarily have to be addressed by encouraging modal shift to sustainable modes. The provision of park and ride at strategic locations beyond the cities can increase the catchment of public transport and provide an alternative means of reaching the city centre. Within the cities, frequent and reliable public transport of sufficient capacity and high-quality active travel infrastructure can incentivise people to travel using sustainable modes rather than by car.
 
@@ -779,11 +779,11 @@ While Dublin is the first city to implement a BusConnects programme, all five ci
 
 capacity issues in the modelling are adjacent to public transport hubs, such as train stations, or are at locations with few alternative links available, such as roundabouts and bridges.
 
-#### **ENCOURAGING COMPACT GROWTH**
+#### ENCOURAGING COMPACT GROWTH
 
 ![](assets/p039-f01.webp)
 
-**Transport****orientated**  **development**
+**Transportorientated development**
 
 Investment beyond the cities can help address pressures on urban infrastructure if traffic is diverted from entering the city centre, creating more space for sustainable mobility solutions. For example, the modelling suggests that this will be a result of the proposed Galway City Ring Road, by diverting east-west traffic which currently has to travel through the city around the city instead. As far as possible, infrastructure investment should take trips out of cities and towns which do not inherently need to be there, such as heavy goods vehicles travelling to ports via urban areas.
 
@@ -797,19 +797,19 @@ Dún Laoghaire also has a high proportion of households without a car. Crucially
 
 Combined with competitive journey times to the city centre when compared with the private car, the comprehensive provision of sustainable mobility likely contributes to the modal split of the Dún Laoghaire Local Electoral Area, in which 46% of people commuted using a sustainable mode according to 2016 Census figures.
 
-A number of sites have been identified within the existing footprints of our cities for special development. Transport-orientated development is an approach that seeks to maximise the amount of new housing, employment and services provided in close proximity to highquality transport connections. In this way, the transport sector can facilitate compact growth and improved quality of life.
+A number of sites have been identified within the existing footprints of our cities for special development. Transport-orientated development is an approach that seeks to maximise the amount of new housing, employment and services provided in close proximity to high-quality transport connections. In this way, the transport sector can facilitate compact growth and improved quality of life.
 
 Interventions to encourage modal shift have been found to be much more effective in a brief window just after someone moves home. Many areas earmarked for development are located adjacent to existing rail links but in others there may be an opportunity to encourage modal shift by ensuring that high-quality sustainable mobility services and infrastructure are in place when the first residents move in. Again, the appropriate sequencing of interventions will be a foremost consideration for future investment.
 
 issues also affect travellers in the North West and North East. Significant delays will also be a problem on the radial routes into and out of Ireland's cities. It will therefore be necessary for some investment in improved interurban connectivity. Where appropriate, this should include improvements to public transport services, both rail- and road-based.
 
-The National Strategic Outcomes point to a number of priorities for the interurban network. Improving capacity and capability will support successful communities, deliver high-quality transport and promote balanced economic development, particularly as investment would necessarily be primarily focused outside the Eastern region on the basis of the needs identified. To ensure that interurban travel is clean and low-carbon, it will also be necessary to encourage modal shift to public transport through improved services and to transition away from fossil fuel vehicles and towards alternative fuels and technologies. The transition to low-emission vehicles will also require the development of lowcarbon energy sources and a national network of charging infrastructure.
+The National Strategic Outcomes point to a number of priorities for the interurban network. Improving capacity and capability will support successful communities, deliver high-quality transport and promote balanced economic development, particularly as investment would necessarily be primarily focused outside the Eastern region on the basis of the needs identified. To ensure that interurban travel is clean and low-carbon, it will also be necessary to encourage modal shift to public transport through improved services and to transition away from fossil fuel vehicles and towards alternative fuels and technologies. The transition to low-emission vehicles will also require the development of low-carbon energy sources and a national network of charging infrastructure.
 
 **06**
 
 #### Key Transport Challenge
 
-**Increasing sustainable**  **mode share to reduce**  **emissions and address**  **urban congestion**
+**Increasing sustainable mode share to reduce emissions and address urban congestion**
 
 Balanced regional development is another of the central outcomes of the NPF. Improved accessibility between regions and between urban areas will be crucial in achieving this NSO. To support this objective, the NPF sets a target of improving interurban journey times by increasing average speeds to 90km/h between the five cities and five regional centres.
 
@@ -825,15 +825,15 @@ As well as enabling balanced and sustainable regional development, improved inte
 
 NIFTI supporting analysis indicates that there will be challenges on the National Roads network by 2040 in the Do-Minimum scenario, particularly on the links connecting urban centres other than Dublin. The southern cities of Cork, Limerick and Waterford are projected to have disproportionately long journey times between each other given geographical distances. Similar
 
-**Improving interurban**  **connectivity, particularly in**  **the South, North West and**  **North East**
+**Improving interurban connectivity, particularly in the South, North West and North East**
 
 While half of the population growth over coming decades is targeted at the cities and towns, it is worth reiterating that the other half is targeted at smaller urban and rural areas. If the NPF is to be achieved, rural Ireland must be an attractive place to live and work, with reasonable access to services and amenities.
 
-#### **ENSURING ACCESSIBILITY**
+#### ENSURING ACCESSIBILITY
 
 ![](assets/p041-f01.webp)
 
-**Lifeline roads**  **on the Dingle**  **peninsula**
+**Lifeline roads on the Dingle peninsula**
 
 Rural communities rely on urban areas for accessing certain services. The development of the national transport network will therefore be vital to enhancing access to services for people in rural Ireland. Continued investment in urban transport networks will aid those living in rural areas as well.
 
@@ -863,13 +863,13 @@ MetroLink will be crucial to maintaining adequate surface access and ensuring su
 
 Key Transport Challenge
 
-**Ensuring the future**  **capacity of key strategic**  **links to Ireland's**  **international gateways**
+**Ensuring the future capacity of key strategic links to Ireland's international gateways**
 
 **08**
 
 Key Transport Challenge
 
-**Safeguarding accessibility**  **for rural Ireland by**  **protecting and renewing**  **existing infrastructure**
+**Safeguarding accessibility for rural Ireland by protecting and renewing existing infrastructure**
 
 A final area considered in NIFTI supporting analysis is how unanticipated shocks or accelerations of existing trends, such as the disruption caused by the COVID-19 pandemic, can result in different travel demands, patterns and behaviours than those projected in the existing transport models. It is possible that short-term changes to travel patterns brought about by such shocks may develop into long-term, permanent features of the transport landscape, affecting key transport investment considerations such as commuting patterns and modal choice.
 
@@ -891,7 +891,7 @@ planning process, which can lead to enhanced adaptability and help guard against
 
 #### Key Transport Challenge
 
-**Ensuring that transport**  **investment decisions are**  **robust to unanticipated**  **shocks and uncertainty**
+**Ensuring that transport investment decisions are robust to unanticipated shocks and uncertainty**
 
 ### Conclusion
 
@@ -909,7 +909,7 @@ There are a range of challenges that threaten to undermine the transport sector'
 
 #### Investment Priorities
 
-**For future transport investment to support**  **the delivery of the National Planning**  **Framework and address the challenges we**  **face, it will be necessary to give priority to**  **certain types of investment over others. The**  **NIFTI Investment Priorities identify the types**  **of transport interventions that will be given**  **precedence under the framework. These**  **priorities are supplemented by Modal and**  **Intervention Hierarchies, which will ensure**  **that the most appropriate solution to a given**  **problem or opportunity is deployed.**
+**For future transport investment to support the delivery of the National Planning Framework and address the challenges we face, it will be necessary to give priority to certain types of investment over others. The NIFTI Investment Priorities identify the types of transport interventions that will be given precedence under the framework. These priorities are supplemented by Modal and Intervention Hierarchies, which will ensure that the most appropriate solution to a given problem or opportunity is deployed.**
 
 ![](assets/p045-f01.webp)
 ![](assets/p045-f02.webp)
@@ -962,7 +962,7 @@ under the revised NDP, there is also a need to repair parts of the network that 
 
 *Pages 47–47*
 
-#### 4.2.3 | **NIFTI Investment** **Priority: Mobility of People** **and Goods in Urban Areas**
+#### 4.2.3 | **NIFTI Investment Priority: Mobility of People and Goods in Urban Areas**
 
 ### NIFTI Investment Priority: Protection and Renewal
 
@@ -970,7 +970,7 @@ under the revised NDP, there is also a need to repair parts of the network that 
 
 To make our towns and cities more vibrant and sustainable places to live and work, a key outcome of the NPF is compact growth. Specifically, a target has been set that half of population growth in the next twenty years is accommodated in the five cities.
 
-Given its extent and value, protecting and renewing the existing land transport network is a key priority for transport investment. This is consistent with the recommendations of the Public Investment Management Assessment carried out for Ireland by the International Monetary Fund in 2017.12
+Given its extent and value, protecting and renewing the existing land transport network is a key priority for transport investment. This is consistent with the recommendations of the Public Investment Management Assessment carried out for Ireland by the International Monetary Fund in 2017.<sup>12</sup>
 
 There are already acute congestion issues in certain parts of our cities today, and the modelling conducted as part of NIFTI supporting analysis indicates that these problems will considerably worsen in the 2040 Do-Minimum scenario. While the population can be assumed to live in certain locations for the purposes of modelling, in the presence of severe congestion and long journey times it is likely that our cities would continue to sprawl in reality. Given spatial constraints within our cities, it is essential that urban congestion is tackled through measures such as improved and expanded walking and cycling infrastructure and the provision of better and more comprehensive public transport services. These measures must be designed with the needs of a diverse range of users in mind so that sustainable mobility alternatives are accessible to all residents of urban areas.
 
@@ -988,13 +988,13 @@ Enhancing connectivity supports regional and rural accessibility and a strong an
 
 infrastructure and optimising existing transport capacity, mitigating the need to travel and ensuring that the most sustainable modes are encouraged. The sequencing of investment will also be important in certain instances, such as ensuring that the provision of public transport infrastructure such as train stations precedes residential development in a given location to facilitate transport-orientated development.
 
-The principles of compact growth and improving sustainable urban mobility are not confined to the five cities. There are over 200 towns in Ireland, and a consistent focus of transport development in all of these settlements should be to provide high-quality alternatives to the private car wherever possible.13 Improvements to urban mobility in these smaller centres, in particular, will also be of benefit to people living in rural Ireland who depend on local towns to access certain goods and services.
+The principles of compact growth and improving sustainable urban mobility are not confined to the five cities. There are over 200 towns in Ireland, and a consistent focus of transport development in all of these settlements should be to provide high-quality alternatives to the private car wherever possible.<sup>13</sup> Improvements to urban mobility in these smaller centres, in particular, will also be of benefit to people living in rural Ireland who depend on local towns to access certain goods and services.
 
 ### Investment Hierarchies
 
 *Pages 48–48*
 
-#### 4.3 | **Investment** **Hierarchies**
+#### 4.3 | **Investment Hierarchies**
 
 ### NIFTI Investment Priority: Enhanced Regional and Rural Connectivity
 
@@ -1060,7 +1060,7 @@ It will be important to consider the Intervention Hierarchy in the context of th
 
 #### Description Types of Measures
 
-#### **'Maintain' refers specifically to** **measures which protect the** **existing transport network,** **and keep it at the standard** **or capability at which it** **was designed. This includes**
+#### 'Maintain' refers specifically to measures which protect the existing transport network, and keep it at the standard or capability at which it was designed. This includes
 
 - All protection and renewal investment for road, rail and active travel
 - Drainage works
@@ -1070,7 +1070,7 @@ It will be important to consider the Intervention Hierarchy in the context of th
 
 MAINTAIN
 
-**all protection and renewal**  **investment, and investments**  **targeted at climate resilience.**
+**all protection and renewal investment, and investments targeted at climate resilience.**
 
 - Intelligent Transport Systems
 - Demand management, including user charging
@@ -1081,7 +1081,7 @@ MAINTAIN
 - Integrated ticketing
 - Improved real-time information
 
-**'Optimise' refers to measures**  **which are targeted at increasing**  **levels of service of transport**  **infrastructure through enabling**  **and encouraging more efficient**  **behaviour and sustainable use of**  **the network.**
+**'Optimise' refers to measures which are targeted at increasing levels of service of transport infrastructure through enabling and encouraging more efficient behaviour and sustainable use of the network.**
 
 OPTIMISE
 
@@ -1092,7 +1092,7 @@ OPTIMISE
 - Light/heavy rail station improvements to accommodate larger trains
 - Shifting modal shares of infrastructure through, e.g., dedicated bus corridors
 
-**'Improve' refers to measures**  **which increase the capability of**  **existing infrastructure, through**  **increasing the standards of that**  **infrastructure, or measures which**  **shift existing capacity to more**  **sustainable modes.**
+**'Improve' refers to measures which increase the capability of existing infrastructure, through increasing the standards of that infrastructure, or measures which shift existing capacity to more sustainable modes.**
 
 IMPROVE
 
@@ -1100,7 +1100,7 @@ IMPROVE
 - Major road capacity upgrades, including upgrading a road from single to dual carriageway
 - Major rail capacity upgrades such as upgrading from single to double track, or constructing infrastructure (e.g., loops) to accommodate greater frequency or speeds.
 
-**'New' encompasses all measures**  **which entail significant increases**  **to transport infrastructure**  **capacity.**
+**'New' encompasses all measures which entail significant increases to transport infrastructure capacity.**
 
 NEW
 
@@ -1126,17 +1126,17 @@ assist, at both the project and budgetary levels, to identify the most appropria
 
 The priorities also recognise the urgency of decarbonising the transport sector. Addressing urban congestion through sustainable mobility measures will contribute to decarbonisation and an improved natural environment, quality of life and, alongside securing the use of strategic links for goods of high importance, support balanced economic development. Finally, targeted enhancements to connectivity can support positive outcomes relating to society, the environment, levels of service and the economy.
 
-The NIFTI Investment Priorities are reflected in the Modal and Investment Hierarchies. Whereas the Investment Priorities identify the types of investment we will undertake, the Hierarchies establish how we will do so. Both Hierarchies are principles-based tools rather than strict rules. Investment planning will continue to be needsbased and objectives-led, and the Hierarchies will
+The NIFTI Investment Priorities are reflected in the Modal and Investment Hierarchies. Whereas the Investment Priorities identify the types of investment we will undertake, the Hierarchies establish how we will do so. Both Hierarchies are principles-based tools rather than strict rules. Investment planning will continue to be needs-based and objectives-led, and the Hierarchies will
 
 ![](assets/p054-f01.webp)
 
-#### **Implementation**
+#### Implementation
 
 #### Implementation
 
 ![](assets/p055-f01.webp)
 
-**To ensure the success of NIFTI, sectoral**  **appraisal guidance will be updated so that**  **the framework is reflected at the level of**  **individual projects. Strategic Assessment**  **Reports will be a key new output to**  **demonstrate alignment with NIFTI, both at**  **the level of individual schemes and when**  **capital planning across schemes. To further**  **inform future policy development, we will**  **continue building the evidence base in**  **priority areas.**
+**To ensure the success of NIFTI, sectoral appraisal guidance will be updated so that the framework is reflected at the level of individual projects. Strategic Assessment Reports will be a key new output to demonstrate alignment with NIFTI, both at the level of individual schemes and when capital planning across schemes. To further inform future policy development, we will continue building the evidence base in priority areas.**
 
 ![](assets/p055-f02.webp)
 ![](assets/p055-f03.webp)
@@ -1175,7 +1175,7 @@ The latest version of the Public Spending Code was published in December 2019. I
 
 #### Implementation Action
 
-**Sponsoring agencies will be**  **required to demonstrate project**  **alignment with NIFTI within**  **Strategic Assessment Reports to**  **proceed to the Preliminary Business**  **Case stage. This analysis will be**  **revised and updated throughout the**  **project and programme lifecycles.**
+**Sponsoring agencies will be required to demonstrate project alignment with NIFTI within Strategic Assessment Reports to proceed to the Preliminary Business Case stage. This analysis will be revised and updated throughout the project and programme lifecycles.**
 
 Schemes that are identified as priorities within strategic plans may be given approval to proceed to the first stage of project development, the Strategic Assessment Stage. At this stage, scheme sponsors are required to set out the strategic case for projects. This includes the need for the scheme, the scheme objectives, and its alignment with policy. This information is brought together in a Strategic Assessment Report, alongside the preliminary identification of options and costs and an appraisal plan. To be approved to proceed to the next phases of project development, Strategic Assessment Reports will have to demonstrate that the scheme aligns with NIFTI and, by extension, the NPF more generally.
 
@@ -1195,7 +1195,7 @@ for the necessary infrastructure to be developed efficiently and sustainably.
 
 As well as ensuring we invest in the right things, it is important to ensure that transport planning is integrated with spatial planning, and that transport investment is correctly sequenced. Developing a sustainable transport network and delivering compact growth are complementary objectives. Limited urban space means public transport and active travel are necessary to deliver compact growth. Conversely, higher densities of people increase the viability of these types of transport modes.
 
-**The Department of Transport will**  **develop strengthened requirements**  **around spatial and land use**  **considerations as part of updated**  **sectoral appraisal guidance**
+**The Department of Transport will develop strengthened requirements around spatial and land use considerations as part of updated sectoral appraisal guidance**
 
 ### Developing Investment Plans
 
@@ -1213,13 +1213,13 @@ An NPF National Policy Objective is that the statutory arrangements between spat
 
 #### Implementation Action
 
-**Strategic Assessment Reports will**  **be developed at a sufficiently early**  **stage to inform project prioritisation**  **in long-term capital planning.**
+**Strategic Assessment Reports will be developed at a sufficiently early stage to inform project prioritisation in long-term capital planning.**
 
 ### Enhancing Transport Project Appraisal Guidance
 
 *Pages 58–59*
 
-#### 5.7 | **Continuing to** **Develop the Evidence Base**
+#### 5.7 | **Continuing to Develop the Evidence Base**
 
 Transport infrastructure will be a key enabler of the NSOs. It will also be more important than ever that value for money is achieved in public expenditure given the many competing priorities, both within transport and across other sectors. For these reasons, the approaches used to assess the strategic fit, costs, benefits and risks associated with schemes must be robust and fit for purpose.
 
@@ -1243,7 +1243,7 @@ To decarbonise the transport sector, it will not be sufficient to reduce emissio
 
 #### Implementation Action
 
-**The CAF will be updated to strengthen**  **the appraisal of proposed transport**  **expenditure and ensure that NIFTI and**  **the NPF are firmly embedded in the**  **appraisal process.**
+**The CAF will be updated to strengthen the appraisal of proposed transport expenditure and ensure that NIFTI and the NPF are firmly embedded in the appraisal process.**
 
 The supporting analysis has highlighted that annual protection and renewal costs to maintain the transport network are substantial.
 
@@ -1310,7 +1310,7 @@ At the Strategic Assessment Stage of the project lifecycle, sponsoring agencies 
 
 ![](assets/p063-f01.webp)
 
-**Several environmental assessments have**  **been conducted in support of NIFTI to**  **identify the potential environmental impacts**  **of future investment made in accordance with**  **the framework. We will ensure that future**  **proposed transport projects take account of**  **the environmental issues identified through**  **our updated sectoral appraisal guidance, and**  **we will monitor the impacts of NIFTI on the**  **environment over time.**
+**Several environmental assessments have been conducted in support of NIFTI to identify the potential environmental impacts of future investment made in accordance with the framework. We will ensure that future proposed transport projects take account of the environmental issues identified through our updated sectoral appraisal guidance, and we will monitor the impacts of NIFTI on the environment over time.**
 
 ![](assets/p063-f02.webp)
 ![](assets/p063-f03.webp)
@@ -1328,7 +1328,7 @@ The preparation of NIFTI has been an iterative process. A number of environmenta
 
 *Pages 63–64*
 
-Investments in transport networks and services, and the policies that drive these investments, can impact on the environment. Since NIFTI will set the framework for future development consent of projects listed in the Environmental Impact Assessment (EIA) Directive,14 it requires an SEA under the EU Council Directive 2001/42/EC on the Assessment of the Effects of Certain Plans and Programmes on the Environment (SEA Directive).
+Investments in transport networks and services, and the policies that drive these investments, can impact on the environment. Since NIFTI will set the framework for future development consent of projects listed in the Environmental Impact Assessment (EIA) Directive,<sup>14</sup> it requires an SEA under the EU Council Directive 2001/42/EC on the Assessment of the Effects of Certain Plans and Programmes on the Environment (SEA Directive).
 
 ![](assets/p063-f06.webp)
 
@@ -1336,14 +1336,14 @@ Table 5: Strategic Environmental Assessment Objectives
 
 | Description | Types of Measures |
 | --- | --- |
-| Population, Human Health and Economy | Protect and enhance human health and quality of life in relation to increasing accessibility to economic, employment and community facilities through enhanced transport infrastructure and contributing to reduced transport emissions. | |
-| Tourism and Recreation | Protect recreation areas and amenity facilities and support and enhance access for tourism and recreation. | |
+| Population, Human Health and Economy | Protect and enhance human health and quality of life in relation to increasing accessibility to economic, employment and community facilities through enhanced transport infrastructure and contributing to reduced transport emissions. |
+| Tourism and Recreation | Protect recreation areas and amenity facilities and support and enhance access for tourism and recreation. |
 | Biodiversity, Flora and Fauna | Protect and, where appropriate, enhance terrestrial, aquatic and soil biodiversity, particularly EU and national designated sites and protected species, and associated ecological corridors. |
 | Landscape and Visual Amenity | Safeguard the character and diversity of the Irish landscape and minimise the visual effects on sensitive, designated landscapes and public views. |
 | Cultural Heritage | Protect cultural heritage resources and their settings. |
 | Geology and Soils | Protect geological sites of value and contribute towards the appropriate management of soil resources and quality. |
 | Air Quality | Contribute to the reduction of air pollution (and improvement of air quality) resulting from transport. |
-| Noise and Vibration | Contribute to mitigation of noise pollution issues resulting from transport. | |
+| Noise and Vibration | Contribute to mitigation of noise pollution issues resulting from transport. |
 | Water Environment | Support the achievement of Water Framework Directive objectives and avoid increasing flood risk. |
 | Land Use and Material Assets | Promote the sustainable use of natural resources (including land), encourage energy efficiency, materials reuse and recycling and the effective use of existing infrastructure. |
 | Climate Change (Mitigation) | Minimise contributions to climate change (through reducing greenhouse gas emissions and decarbonisation of the transport fleet) as a result of construction of new and/or upgraded transport infrastructure or operation of existing and new transport networks and fleets. |
@@ -1357,7 +1357,7 @@ Table 5: Strategic Environmental Assessment Objectives
 
 The SEA assessment documented in the SEA Environmental Report has highlighted a number of potential impacts associated with the outcomes, Investment Priorities and Hierarchies proposed by NIFTI.
 
-The purpose of an SEA is to incorporate environmental considerations into decisionmaking at an early stage and throughout the planmaking process. SEA aims to:
+The purpose of an SEA is to incorporate environmental considerations into decision-making at an early stage and throughout the planmaking process. SEA aims to:
 
 - ᴏ Identify, evaluate and describe the potential significant effects of NIFTI on the environment
 - ᴏ Communicate effects and mitigation, and provide a framework for the effective monitoring of mitigation
@@ -1392,9 +1392,9 @@ The assessment involved several steps:
 - ᴏ Assessment of the proposed NIFTI and consideration of reasonable alternatives
 - ᴏ Recommendations for the implementation of NIFTI in line with the SEA objectives
 
-*For further detail on the assessment of NIFTI, see*  *Section 8 of the Environmental Report.*
+*For further detail on the assessment of NIFTI, see Section 8 of the Environmental Report.*
 
-#### 6.4 | **Strategic Flood Risk** **Assessment**
+#### 6.4 | **Strategic Flood Risk Assessment**
 
 ### Appropriate Assessment
 
@@ -1458,11 +1458,11 @@ In the absence of NIFTI, the 2015 Strategic Investment Framework for Land Transp
 
 *Pages 67–68*
 
-#### 6.5 | **Integrating** **Environmental** **Considerations into the** **Implementation of NIFTI**
+#### 6.5 | **Integrating Environmental Considerations into the Implementation of NIFTI**
 
 The key issue with continuing with SIFLT is that its Investment Priorities are reflective of a different context. This is true both in terms of investment levels, with SIFLT developed during a period of fiscal constraint, and with regard to overarching Government policy, with the publication of the NPF and Climate Action Plan in the years since 2015.
 
-NIFTI sets the framework for future investment in transport infrastructure in Ireland. Any projectlevel developments which require consents that may give rise to likely significant effects on the environment will need to be accompanied by one or more of the following environmental assessments:
+NIFTI sets the framework for future investment in transport infrastructure in Ireland. Any project-level developments which require consents that may give rise to likely significant effects on the environment will need to be accompanied by one or more of the following environmental assessments:
 
 #### Alternative 2: With Plan – Update SIFLT
 
@@ -1472,7 +1472,7 @@ One solution to ensure that future investment reflects the changed context since
 - ᴏ Ecological Impact Assessment Report
 - ᴏ Natura Impact Statement, if deemed necessary under the relevant legislation
 - ᴏ Flood Risk Assessment Report
-- ᴏ Environmental Report.15
+- ᴏ Environmental Report.<sup>15</sup>
 
 - ᴏ Decarbonisation
 - ᴏ Protection and Renewal
@@ -1591,22 +1591,22 @@ UK United Kingdom
 
 *Pages 71–72*
 
-- 1 Cahill, R. et al. (2020). Travelling in a Woman's Shoes: Understanding Women's Travel Needs in Ireland to Inform the Future of Sustainable Transport Policy and Design. Dublin: Transport Infrastructure Ireland.
-- 2 As well as the five cities, the National Planning Framework defines Athlone, Drogheda, Dundalk, Letterkenny and Sligo as important regional centres.
-- 3 As well as land transport, this allocation includes funding for aviation, maritime transport, sports and tourism. Historically, however, land transport is by far the largest area of capital expenditure within this group, averaging 94% of the total from 2010 to 2019.
-- 4 Duffy, P., Black, K., Ryan, A. M., Ponzi, J. and Alam, S. (2018). National Inventory Report 2018. Wexford: Environmental Protection Agency.
-- 5 EPA (2017). Ireland's Greenhouse Gas Emission Projections 2016-2035. Wexford: European Protection Agency.
-- 6 Breen, B., Brewster, P., O' Driscoll, C., Tsakiridis, A. (2018). The Implications of Brexit on the Use of the Landbridge. Dublin: Irish Maritime Development Office.
-- 7 ITF (2018). Shared Mobility Simulations for Dublin. Paris: International Transport Forum Policy Papers.
-- 8 Schwab, K. and Sala-i-Martín, X. (2017). Global Competitiveness Report 2017-2018. Geneva: World Economic Forum.
-- 9 Burningham, S. and Stankevich, N. (2005). Why Road Maintenance is Important and How to Get it Done. Washington, DC: World Bank.
-- 10 Feighan, K. and Finnegan, J. (2017). National Roads Pavement Renewals Programme: Business Case. Dublin: Transport Infrastructure Ireland.
-- 11 Department of Transport, Tourism and Sport (2017). The Costs of Congestion: An Analysis of the Greater Dublin Area. Dublin: Government Publications.
+- <sup>1</sup> Cahill, R. et al. (2020). Travelling in a Woman's Shoes: Understanding Women's Travel Needs in Ireland to Inform the Future of Sustainable Transport Policy and Design. Dublin: Transport Infrastructure Ireland.
+- <sup>2</sup> As well as the five cities, the National Planning Framework defines Athlone, Drogheda, Dundalk, Letterkenny and Sligo as important regional centres.
+- <sup>3</sup> As well as land transport, this allocation includes funding for aviation, maritime transport, sports and tourism. Historically, however, land transport is by far the largest area of capital expenditure within this group, averaging 94% of the total from 2010 to 2019.
+- <sup>4</sup> Duffy, P., Black, K., Ryan, A. M., Ponzi, J. and Alam, S. (2018). National Inventory Report 2018. Wexford: Environmental Protection Agency.
+- <sup>5</sup> EPA (2017). Ireland's Greenhouse Gas Emission Projections 2016-2035. Wexford: European Protection Agency.
+- <sup>6</sup> Breen, B., Brewster, P., O' Driscoll, C., Tsakiridis, A. (2018). The Implications of Brexit on the Use of the Landbridge. Dublin: Irish Maritime Development Office.
+- <sup>7</sup> ITF (2018). Shared Mobility Simulations for Dublin. Paris: International Transport Forum Policy Papers.
+- <sup>8</sup> Schwab, K. and Sala-i-Martín, X. (2017). Global Competitiveness Report 2017-2018. Geneva: World Economic Forum.
+- <sup>9</sup> Burningham, S. and Stankevich, N. (2005). Why Road Maintenance is Important and How to Get it Done. Washington, DC: World Bank.
+- <sup>10</sup> Feighan, K. and Finnegan, J. (2017). National Roads Pavement Renewals Programme: Business Case. Dublin: Transport Infrastructure Ireland.
+- <sup>11</sup> Department of Transport, Tourism and Sport (2017). The Costs of Congestion: An Analysis of the Greater Dublin Area. Dublin: Government Publications.
 
-- 12 Renteria, C., Harris, J., Allen, R. and Groom, S. (2017). Ireland: Public Investment Management Assessment. Washington, D.C.: International Monetary Fund.
-- 13 The Central Statistics Office defines a town as an urban area with a population exceeding 1,500 people.
-- 14 EU Council Directive 2011/92/EU on the assessment of the effects of certain public and private projects on the environment.
-- 15 An Environmental Report is undertaken on a specific environmental issue when EIA is not required.
+- <sup>12</sup> Renteria, C., Harris, J., Allen, R. and Groom, S. (2017). Ireland: Public Investment Management Assessment. Washington, D.C.: International Monetary Fund.
+- <sup>13</sup> The Central Statistics Office defines a town as an urban area with a population exceeding 1,500 people.
+- <sup>14</sup> EU Council Directive 2011/92/EU on the assessment of the effects of certain public and private projects on the environment.
+- <sup>15</sup> An Environmental Report is undertaken on a specific environmental issue when EIA is not required.
 
 #### Photo Credits:
 

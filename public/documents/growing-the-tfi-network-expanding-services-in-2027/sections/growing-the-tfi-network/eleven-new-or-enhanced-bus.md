@@ -6,11 +6,11 @@ Eleven new or enhanced bus services for Kerry
 
 What's planned for 2027?
 
-### **Enhanced Route 268**
+### Enhanced Route 268
 
-### **New Route 515**
+### New Route 515
 
-### **New Route 598**
+### New Route 598
 
 Killarney - Kanturk - Mallow
 
@@ -18,11 +18,11 @@ Abbeyfeale — Newcastle West
 
 Daingean Uí Chúis-Baile na nGall New evening service
 
-### **Enhanced Route 274**
+### Enhanced Route 274
 
 ### Enhanced Route 273
 
-### **Enhanced Route 275**
+### Enhanced Route 275
 
 Tarbert — Tralee New evening service
 
@@ -30,11 +30,11 @@ Tralee — Daingean Uí Chúis Additional evening service
 
 Castlegregory — Tralee Extension and enhancement
 
-### **Enhanced Route 277**
+### Enhanced Route 277
 
-## **Enhanced** **Route 280**
+## Enhanced Route 280
 
-### **Enhanced Route 276**
+### Enhanced Route 276
 
 Dingle Peninsula / Corca Dhuibhne New evening service
 
@@ -44,7 +44,7 @@ Waterville — Killarney More services to Killarney
 
 ### Enhanced Route 287/287b
 
-### **Enhanced Route 281**
+### Enhanced Route 281
 
 Waterville — Kenmare New evening service
 
@@ -52,9 +52,9 @@ Valentia — Cahersiveen Increased frequency
 
 ### What has recently been delivered?
 
-### **New TFI Local Link Routes**
+### New TFI Local Link Routes
 
-### **Enhanced TFI Local Links Routes**
+### Enhanced TFI Local Links Routes
 
 TFI Anseo Service in Killarney (2025)
 
@@ -88,7 +88,7 @@ Route 283: Currans - Tralee (2022)
 
 Route 595: Athea - Newcastle West (2022)
 
-### **Enhanced Bus Éireann route**
+### Enhanced Bus Éireann route
 
 Route 272: Tralee - Ballybunion (2023)
 

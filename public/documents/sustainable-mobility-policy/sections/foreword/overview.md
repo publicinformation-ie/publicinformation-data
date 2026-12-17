@@ -8,7 +8,7 @@ Increased funding under the National Development Plan will allow us to improve a
 
 We have made a commitment to a 51% reduction in our carbon emissions by 2030 and to reach net zero by 2050. To garner permanent reductions in our emissions we must make changes in our everyday life to sustainable behaviours. This Policy has been developed to help us make those changes and, alongside the Climate Action Plan, will put in place measures to enable and encourage greater use of sustainable mobility and reduce private car journeys.
 
-This Policy also supports better integration of land use and transport planning through a transportorientated housing development approach. We can no longer afford to build communities that are predicated on car ownership. Better integrated planning will allow for a more effective public transport system, empowering people to move away from car dependency.
+This Policy also supports better integration of land use and transport planning through a transport-orientated housing development approach. We can no longer afford to build communities that are predicated on car ownership. Better integrated planning will allow for a more effective public transport system, empowering people to move away from car dependency.
 
 A collaborative approach has been taken by the Department in developing the Policy through public consultation and extensive stakeholder and cross-government engagement. It is aligned with international best practice and supports the strategic outcomes of the National Planning Framework particularly in relation to decarbonisation, compact growth and better balanced regional development.
 

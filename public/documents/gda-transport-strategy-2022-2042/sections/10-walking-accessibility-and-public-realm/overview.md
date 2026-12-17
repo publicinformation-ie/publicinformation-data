@@ -1,16 +1,16 @@
 # Walking, Accessibility and Public Realm
 
-## **10. Walking, Accessibility and Public Realm**
+## 10. Walking, Accessibility and Public Realm
 
 ### 10.1 Introduction
 
-*"A permeable district can contribute to a range of*  *planning objectives related to design, social integration*  *and transport.*
+*"A permeable district can contribute to a range of planning objectives related to design, social integration and transport.*
 
 This chapter refers to those parts of the transport network where walking and other forms of personal mobility (other than bicycles, motorcycles and E-scooters) are the primary modes. This relates to the environment for pedestrians, wheelchair users, those using mobility aids, and also to those walking with buggies and strollers. Walking, as defined by the Census, is an important mode of travel, accounting for 18% of trips to work and education in the GDA in 2016, and 13% of trips to work in Dublin. In addition, most people who travel are pedestrians for some part of their journey, and adequate provision for pedestrians is therefore a matter of general relevance. A high quality network of footpaths and crossings should be safe, coherent, direct, attractive and comfortable. However, in both urban and rural areas, it is often not of a standard that meets the needs of all users.
 
-*Permeability can enhance the attractiveness of a*  *neighbourhood through the provision of additional*  *useable open space; can increase social interactions by*  *facilitating more activity in the public realm, and can*  *maximise the potential for walking and cycling to a range*  *of services."*
+*Permeability can enhance the attractiveness of a neighbourhood through the provision of additional useable open space; can increase social interactions by facilitating more activity in the public realm, and can maximise the potential for walking and cycling to a range of services."*
 
-*Permeability: A Best Practice Guide, National Transport*  *Authority, 2013*
+*Permeability: A Best Practice Guide, National Transport Authority, 2013*
 
 ### 10.2 The Message from the Covid-19 Pandemic
 
@@ -28,7 +28,7 @@ The NTA and local authorities implemented a large number of schemes to provide f
 
 ![](assets/p096-f01.webp)
 
-#### **Measure WALK1 – Steady State Maintenance of** **Footpaths**
+#### Measure WALK1 – Steady State Maintenance of Footpaths
 
 Development Plans in the GDA will include objectives to maintain footpaths to a high standard across the GDA.
 
@@ -44,7 +44,7 @@ Footpaths are also places of congregation and recreation,
 
 and often accommodate a wide array of street furniture and other items such as bins, cycle parking, benches, planting and street lighting. When determining the required width it will be necessary to take account of, and plan for, the full spectrum of uses in order to provide adequately for all needs. Inappropriate uses such as car parking, advertising boards and encroachment by unregulated outdoor seating, must also be controlled to ensure footpaths serve their primary functions adequately.
 
-### **Measure WALK3 – Decluttering Footpaths**
+### Measure WALK3 – Decluttering Footpaths
 
 Local authorities in the GDA will rationalise street furniture, poles and signs, and remove redundant poles, signs or other clutter in Dublin city centre and other town centres and their approaches, to allow for easier people movement.
 
@@ -54,7 +54,7 @@ The requirements of rural footpaths are less complex than in urban areas. In man
 
 While the provision of high quality footpaths is an essential component of a good walking network, it is most often the case that the manner in which junctions in urban areas are designed causes the most issues for pedestrians. Traditionally designed to cater for the maximum throughput of motorised traffic, many junctions in urban areas are characterised by multiple vehicle lanes; wide entry and exit flares; lack of formalised crossings and slip lanes.
 
-### **Measure WALK2 – Improved Footpaths**
+### Measure WALK2 – Improved Footpaths
 
 The NTA, in conjunction with local authorities, will implement footpath improvement schemes across the GDA where required throughout the period of the Transport Strategy in order to ensure that they are of sufficient width, adequately lit, serve both sides of the road in urban areas (in most cases), are of good quality surfacing, provide for seating at appropriate locations, and are free of unnecessary clutter.
 
@@ -68,7 +68,7 @@ These types of junctions are not conducive to the promotion and facilitation of 
 
 trips, with the design of such junctions being too focused on maximising vehicle throughput rather than people throughput. It is essential that the NTA and local authorities continue to address these deficiencies and seek to rebalance the operation of many of these junctions to reflect the needs of the nonmotorised modes. Actions that can be taken include the creation of more compact junctions through the removal of slip lanes and/or the narrowing of carriageway entries / exits. The introduction of more single stage crossings can also be considered in addition to the potential inclusion of an "all movements" pedestrian phase, enabling parallel, perpendicular and diagonal pedestrian movement.
 
-### **Measure WALK4 – Improved Junctions**
+### Measure WALK4 – Improved Junctions
 
 The NTA, in conjunction with local authorities, will implement junction improvements across the GDA as follows:
 
@@ -87,17 +87,17 @@ and can improve the crossing experience for all users. More green time for pedes
 
 In some instances, zebra crossings may be the most appropriate solution, and these will be provided in those cases.
 
-### **Measure WALK5 – Crossing Times**
+### Measure WALK5 – Crossing Times
 
 The NTA, with the cooperation of the local authorities, will address identified deficiencies in pedestrian crossing times at signalised junctions, in particular at locations where demand for pedestrian movements is likely to be high.
 
-#### **Measure WALK6 – Crossing Points**
+#### Measure WALK6 – Crossing Points
 
 The NTA, with the cooperation of the local authorities, will install additional pedestrian crossing points where requirements are identified.
 
 ### 10.7 Additional Crossing Points
 
-Junctions in the road and street network generate demand for pedestrian crossings. However, existing crossings are not always on pedestrian desire lines, and the requirements to maintain traffic flow can compromise the delivery of a street network that provides adequately for pedestrians. Specific land uses or trip generators, such as schools, bus stops and park entrances, also generate crossing demand that can be midblock, i.e. not associated with junctions.
+Junctions in the road and street network generate demand for pedestrian crossings. However, existing crossings are not always on pedestrian desire lines, and the requirements to maintain traffic flow can compromise the delivery of a street network that provides adequately for pedestrians. Specific land uses or trip generators, such as schools, bus stops and park entrances, also generate crossing demand that can be mid-block, i.e. not associated with junctions.
 
 ### 10.8 Wayfinding Information
 
@@ -113,7 +113,7 @@ signage, but also incorporates other technical means such as audio assistance an
 
 These options should be considered in the order above. In all cases, arrangements for goods delivery will require to be considered.
 
-#### **Measure WALK7 - Wayfinding**
+#### Measure WALK7 - Wayfinding
 
 The NTA, with the cooperation of the local authorities, will support the delivery of new, and the expansion and improvement of existing, wayfinding systems particularly in Dublin City Centre, Metropolitan centres and towns and villages across the GDA and their integration into journey planning apps.
 
@@ -136,7 +136,7 @@ required to enforce the modal restrictions in place.
 
 Trials and pilot pedestrianisation schemes could form part of the approach to implement such schemes.
 
-#### **Measure WALK8 – Traffic-Free Streets and** **Pedestrianisation**
+#### Measure WALK8 – Traffic-Free Streets and Pedestrianisation
 
 The NTA will support local authorities in the provision of traffic-free streets and pedestrianised streets in town centres where there are benefits to transport and/or the local environment and/or the local economy.
 
@@ -148,7 +148,7 @@ The needs of persons with disabilities, including wheelchair users and those who
 
 Above all else, the presence of street clutter is an issue which affects walkers with visual impairments and persons with disabilities most seriously relative to other users. Excessive street clutter or the presence of parked vehicles on footpaths can prevent movement by wheelchairs and buggies and will present a particular hazard for visually impaired pedestrians.
 
-### **Measure WALK9 – Disabled People**
+### Measure WALK9 – Disabled People
 
 Local authorities in the GDA and the NTA will take full account of disabled people and pedestrians with mobility impairments when delivering transport schemes which affect the pedestrian environment; and will implement improvements to existing facilities where appropriate and encourage the enforcement of the Road Traffic Laws in this regard.
 

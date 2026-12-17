@@ -2,7 +2,7 @@
 
 ![](assets/p296-f01.webp)
 
-## **TL704 Compact Roundabout with Mixed Traffic**
+## TL704 Compact Roundabout with Mixed Traffic
 
 ## Cyclist perspective view approaching roundabout
 
@@ -19,7 +19,7 @@
 
 ![](assets/p297-f02.webp)
 
-## **TL704 Compact Roundabout with Mixed Traffic**
+## TL704 Compact Roundabout with Mixed Traffic
 
 ## Perspective view at the roundabout
 

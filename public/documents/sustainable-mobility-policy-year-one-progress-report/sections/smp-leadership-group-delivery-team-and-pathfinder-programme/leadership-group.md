@@ -1,8 +1,8 @@
 # Leadership Group and Delivery Team
 
-## **Leadership Group**
+## Leadership Group
 
-## **Delivery Team**
+## Delivery Team
 
 The SMP included a commitment to agree a mechanism for the delivery of a programme of 'pathfinder' projects which would seek to highlight a broad variety of innovative projects with the potential to transform sustainable mobility options in our cities, towns, and rural areas, and to deliver these projects by 2025. It was envisaged in that this programme would bring increased momentum to the delivery of projects at a local level, providing templates for replication and scaling up elsewhere.
 

@@ -8,7 +8,7 @@
 
 - ` Review the Public Sector Climate Action Mandate annually and update Climate Action Roadmaps in line with the updated mandate
 - ` Procure only zero-emissions vehicles unless the vehicle is exempt under the European Communities (Clean and Energy-Efficient Road Transport Vehicles) (Amendment) Regulations (S.I. 381 of 2021)
-- ` Act towards achieving our buildings and retrofitting targets56
+- ` Act towards achieving our buildings and retrofitting targets<sup>56</sup>
 
 ### By 2030
 
@@ -48,7 +48,7 @@ The emissions reduction target will be achieved through energy efficiency measur
 
 If an increase in a public sector body's operations can be demonstrated to lead to a significant overall net economy-wide emissions reduction an "emissions recognition" can apply. An "emissions recognition" will apply only where the relevant projects have a wider societal benefit by reducing overall emissions. The net societal emissions savings must be additional.
 
-Approval must be given by the Minister for the Environment, Climate, and Communications for an "emissions recognition". This will be dealt with on a caseby-case basis. A general approach to "emissions recognition" has been developed and will be piloted in the transport sector. SEAI will update its M&R methodology in order to take into consideration this "emissions recognition" and how it will operate.
+Approval must be given by the Minister for the Environment, Climate, and Communications for an "emissions recognition". This will be dealt with on a case-by-case basis. A general approach to "emissions recognition" has been developed and will be piloted in the transport sector. SEAI will update its M&R methodology in order to take into consideration this "emissions recognition" and how it will operate.
 
 ### Governance
 

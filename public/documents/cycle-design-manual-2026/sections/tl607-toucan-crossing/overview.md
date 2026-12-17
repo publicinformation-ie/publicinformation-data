@@ -2,7 +2,7 @@
 
 ![](assets/p285-f01.webp)
 
-#### **NOTES:**
+#### NOTES:
 
 - 1. Shared crossing facility refer to section 4.5 for guidance on suitable locations for use.
 - 2. Suitable for carriageways with speed limits up to 60 km/h.
@@ -14,11 +14,11 @@
 - 8. Presence detection for pedestrians and cyclists is recommended.
 - 9. Bollards may be considered where access control is required.
 
-#### **KEY DIMENSIONS**
+#### KEY DIMENSIONS
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY FEATURES**
+#### KEY FEATURES
 
 - **a** 2m typically (refer to width calculator)
 - **b** 5m minimum level approach to road (maximum longitudinal gradient of 2.5%)
@@ -36,7 +36,7 @@
 - **f2** Optional bollard with sign RUS 001 on side f2
 - Sign pole with sign RUS 058 on side f1 **f1**
 
-#### **TRAFFIC SIGNAL HEADS**
+#### TRAFFIC SIGNAL HEADS
 
 ![](assets/p285-f03.webp)
 ![](assets/p285-f04.webp)
@@ -47,7 +47,7 @@ Shared area
 
 Red blister tactile
 
-## **TL607 Toucan Crossing**
+## TL607 Toucan Crossing
 
 ## Perspective view approaching road crossing
 
@@ -64,7 +64,7 @@ Red blister tactile
 
 ![](assets/p286-f02.webp)
 
-## **TL607 Toucan Crossing**
+## TL607 Toucan Crossing
 
 ## Crossing approach from driver perspective
 

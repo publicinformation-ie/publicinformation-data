@@ -12,7 +12,7 @@ At the Strategic Assessment Stage of the project lifecycle, sponsoring agencies 
 
 ![](assets/p063-f01.webp)
 
-**Several environmental assessments have**  **been conducted in support of NIFTI to**  **identify the potential environmental impacts**  **of future investment made in accordance with**  **the framework. We will ensure that future**  **proposed transport projects take account of**  **the environmental issues identified through**  **our updated sectoral appraisal guidance, and**  **we will monitor the impacts of NIFTI on the**  **environment over time.**
+**Several environmental assessments have been conducted in support of NIFTI to identify the potential environmental impacts of future investment made in accordance with the framework. We will ensure that future proposed transport projects take account of the environmental issues identified through our updated sectoral appraisal guidance, and we will monitor the impacts of NIFTI on the environment over time.**
 
 ![](assets/p063-f02.webp)
 ![](assets/p063-f03.webp)

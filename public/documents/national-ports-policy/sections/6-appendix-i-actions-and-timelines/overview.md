@@ -1,6 +1,6 @@
 # Appendix I – Actions and Timelines
 
-### 6. Appendix I – Actions and Timelines
+## 6. Appendix I – Actions and Timelines
 
 | Section Ref. | Action | Timeline |
 | --- | --- | --- |

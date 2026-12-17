@@ -5,15 +5,15 @@
 
 What's planned for 2027?
 
-### **Enhanced Route 161**
+### Enhanced Route 161
 
 **Dundalk** — **Newry** Introduction of a new Sunday service
 
 ### Enhanced Dundalk Town Service
 
-## **Enhanced Drogheda** **Town Service**
+## Enhanced Drogheda Town Service
 
-### **Route 177**
+### Route 177
 
 Kells — Ardee Route restructure
 
@@ -21,9 +21,9 @@ Enhanced local town bus services in Drogheda
 
 Expansion of local town bus services in Dundalk
 
-## **Enhanced Northern** **Line Rail Capacity**
+## Enhanced Northern Line Rail Capacity
 
-### **Enhanced Route 162**
+### Enhanced Route 162
 
 Clones — Dundalk Increased frequency
 
@@ -33,7 +33,7 @@ Additional rail capacity on the Northern Line serving Louth
 
 ### New Bus Éireann Route
 
-### **New TFI Local Link Routes**
+### New TFI Local Link Routes
 
 **Route 170:** Cavan - Dundalk (2023)
 
@@ -41,7 +41,7 @@ Route 163: Donore - Drogheda (2024)
 
 Route 177: Kells - Ardee (2024)
 
-### **Enhanced Bus Éireann Route**
+### Enhanced Bus Éireann Route
 
 Route 188: Athboy - Drogheda (2023) Route 171: Shercock - Dundalk (2023)
 
@@ -49,7 +49,7 @@ Route 105: Drogheda - Blanchardstown
 
 (2025)
 
-### **Enhanced TFI Local Link Route**
+### Enhanced TFI Local Link Route
 
 Route 100: Drogheda - Dundalk (2023) Route 167: Dundalk - Ardee (2022) Route 190: Drogheda - Athlone (2022)
 
@@ -57,9 +57,9 @@ Route 105: Drogheda - Blanchardstown (2025)
 
 Route 100: Dundalk - Drogheda (2024)
 
-### **Enhanced Rail Services**
+### Enhanced Rail Services
 
-### **Enhanced Town Services**
+### Enhanced Town Services
 
 Enhanced Enterprise service (2024) Enhanced Northern commuter line services (2022).
 

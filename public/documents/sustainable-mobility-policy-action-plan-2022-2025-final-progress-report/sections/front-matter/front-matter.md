@@ -25,4 +25,3 @@ National Sustainable Mobility Policy Action Plan 2022-2025
 | Complete | 16 |
 | Modified | 33 |
 | Delayed | 35 |
-|  |  |

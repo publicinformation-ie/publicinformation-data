@@ -1,6 +1,6 @@
 # Category E
 
-## **3.1 Training**
+## 3.1 Training
 
 It is recommended that persons participating in sail and motorboat craft activities undertake appropriate training. A number of training schemes and approved courses are available and information can be obtained directly from course providers.
 

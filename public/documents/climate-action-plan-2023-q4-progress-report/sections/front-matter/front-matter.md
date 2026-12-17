@@ -3,7 +3,7 @@
 ![](assets/p001-f01.webp)
 ![](assets/p001-f02.webp)
 
-## **Table of Contents**
+## Table of Contents
 
 | 1 | Exe | xecutive Summary | 3 |
 | --- | --- | --- | --- |

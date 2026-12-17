@@ -12,29 +12,29 @@ To date a small number of protected junction layouts have been implemented in Ir
 
 Table 4.24: Key features of protected junctions.
 
-#### Orbital Cycle Track
+### Orbital Cycle Track
 
 ![](assets/p120-f02.webp)
 
 An orbital cycle track around the junction provides a dedicated space for cyclists, segregated from both pedestrians and motor traffic. The orbital track is typically level with the adjoining carriageway so if the cycle track is raised on the approach road it will be ramped down to carriageway level in advance of the junction.
 
-#### Protected Corner Islands
+### Protected Corner Islands
 
 ![](assets/p120-f03.webp)
 
 Raised islands, typically elliptical in shape, located at junction corners that provide cyclists protection from turning vehicles and a safe space whilst waiting to cross. The islands also help to control motor vehicle turning speeds.
 
-#### Set Back Crossings
+### Set Back Crossings
 
 ![](assets/p120-f04.webp)
 
 The crossing is set back from the edge of the main road. This can improve visibility between straight-ahead cyclists and turning motorists at the conflict point, helping to reduce blind spots. Set back crossings can also help create stacking space for cyclists waiting to cross the junction.
 
-**In order to provide junction layouts that can safely cater**  **for all cycle movements and are suitable for use by cyclists**  **of all ages and abilities, protected junction layouts are the**  **preferred arrangements for signal-controlled junctions on**  **cycle routes.**
+**In order to provide junction layouts that can safely cater for all cycle movements and are suitable for use by cyclists of all ages and abilities, protected junction layouts are the preferred arrangements for signal-controlled junctions on cycle routes.**
 
-#### Parallel Crossings
+### Parallel Crossings
 
-### 4.4.3.2 Key features of protected junctions
+## 4.4.3.2 Key features of protected junctions
 
 ![](assets/p120-f05.webp)
 
@@ -42,7 +42,7 @@ Cyclists and pedestrians cross the junction in their own dedicated space, avoidi
 
 There are a number of variations of protected junction layouts presented in this manual to suit different circumstances and conditions. These are described in the following sections with typical layouts presented in the Appendix. However, there are a number of key features applicable to all the protected junction layouts as detailed in Table 4.24 below.
 
-### 4.4.3.3 Protected Junction (TL501A, TL501B)
+## 4.4.3.3 Protected Junction (TL501A, TL501B)
 
 Both pedestrians and cyclists then cross the junction under signal control, either in separate stages or in one combined 'wrap around' stage, depending on the volume of turning traffic (refer to section 4.4.4 for guidance on signal staging).
 
@@ -118,7 +118,7 @@ In terms of signal staging, generally the layout should enable pedestrians and c
 
 This layout can provide an optimum solution at signalised T-Junctions for all road users by reducing delays, maintaining full segregation between all modes and minimising the potential for serious conflict between motorists and pedestrians and cyclists. However a potential disadvantage is that it can require more space to implement compared to other signal controlled T-Junction layouts owing primarily to the use of pedestrian landing areas. In constrained locations, designers could consider the alternative pedestrian crossing solution discussed in section 4.4.2.2. Refer to Typical Layout TL504B also.
 
-### 4.4.3.6 Protected T-Junction (TL504A, TL504B)
+## 4.4.3.6 Protected T-Junction (TL504A, TL504B)
 
 Where two roads with cycle tracks intersect at a signal controlled T-junction, the preferred arrangement is for a protected signal controlled T-Junction, as illustrated in Figure 4.96, to be implemented. This layout contains the same features and uses the same principles as the protected junction, with zebra crossings of the cycle track layout in section 4.4.2.2, e.g. mini zebra crossings of the cycle track and landing areas for pedestrians, only in this instance applied to a three arm T-Junction Layout.
 

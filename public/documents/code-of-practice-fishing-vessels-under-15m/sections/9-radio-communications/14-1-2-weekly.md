@@ -3,7 +3,7 @@
 - .1 The proper operation of the DSC facilities shall be tested at least once each week by means of a test call, when within communication range of a coast radio station fitted with DSC equipment.
 - .2 Where a ship has been out of communication range of a coast radio station fitted with DSC equipment for a period of longer than one week, a test call shall be made on the first occasion that the ship is within communication range of such a coast radio station.
 
-#### *14.1.3* *Monthly*
+## *14.1.3 Monthly*
 
 - .1 Each EPIRB and satellite EPIRB shall be tested at least once each month to determine its capability to operate properly using the means provided on the device and without using the satellite system.
 - .2 Each search and rescue radar transponder shall be checked at least once each month for security and signs of damage.
@@ -20,7 +20,7 @@
   - c. the position of the vessel at, at least, one given time each day.
 - .2 The recording shall be made during or as soon as practicable after the event concerned.
 
-#### **ANNEX 5 - ANCHORS AND CABLES**
+### ANNEX 5 - ANCHORS AND CABLES
 
 (Referred to in Chapter 4)
 
@@ -52,7 +52,7 @@ B = Beam in Metres (Maximum -Outside planking or plating)
 
 D = Depth in Metres (Maximum -Deck at side to top of keel)
 
-#### Example:
+### Example:
 
 GRP Potter:- L = 11.34 m; Beam = 4.08 m; Depth = 2.12 m
 

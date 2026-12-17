@@ -1,8 +1,8 @@
 # Strategy Challenges
 
-## **3.** **Strategy Challenges**
+## 3. Strategy Challenges
 
-*"We want to make sure that we provide good public*  *transport, cycling and walking infrastructure, so people*  *are less reliant on their cars, and we can cut congestion.*  *We have already committed to an additional 500,000*  *public transport and active travel journeys daily by 2035.* *Policies need to be better aligned to achieve more*  *ambitious targets for modal shift, involving building*  *supporting infrastructures."*
+*"We want to make sure that we provide good public transport, cycling and walking infrastructure, so people are less reliant on their cars, and we can cut congestion. We have already committed to an additional 500,000 public transport and active travel journeys daily by 2035. Policies need to be better aligned to achieve more ambitious targets for modal shift, involving building supporting infrastructures."*
 
 ### 3.1 Introduction
 
@@ -42,13 +42,13 @@ As we move into the final phases of the Covid-19 Pandemic, the debate has shifte
 
 This approach provides a spectrum of potential transport
 
-patterns against which the Strategy can be validated. The NTA is satisfied that this approach fully accounts for the potential longterm impacts of the Covid-19 pandemic in line with the best information available at present.
+patterns against which the Strategy can be validated. The NTA is satisfied that this approach fully accounts for the potential long-term impacts of the Covid-19 pandemic in line with the best information available at present.
 
 Metropolitan Area. Similar patterns are evident for trips to education.
 
 Addressing this legacy, and ensuring it is not compounded, is a major challenge for the Transport Strategy and for the planning authorities.
 
-In terms of the implementation of the Transport Strategy, travel patterns and trends will continue to be constantly monitored by the NTA and our partner agencies, and this information will be used as an input into the planning and design of major transport investment schemes As the immediate transport impacts of Covid-19 through 2020 and 2021 settle into medium and longterm impacts, the NTA will respond and ensure our monitoring and analysis remains up-to-date.
+In terms of the implementation of the Transport Strategy, travel patterns and trends will continue to be constantly monitored by the NTA and our partner agencies, and this information will be used as an input into the planning and design of major transport investment schemes As the immediate transport impacts of Covid-19 through 2020 and 2021 settle into medium and long-term impacts, the NTA will respond and ensure our monitoring and analysis remains up-to-date.
 
 ### 3.5 Revitalisation of the City Centre and Town Centres
 
@@ -64,7 +64,7 @@ Development patterns in the Greater Dublin Area have historically provided signi
 
 During various phases of growth, development has tended to the periphery; to greenfield lands, remote from existing or proposed transport infrastructure; and at densities too low to support public transport or facilitate walking and cycling. In many cases, development also leapfrogged the urban area to edge of town sites in various settlements across Leinster.
 
-This pattern of growth created a whole new group of highly cardependent commuters across the region. According to the 2016 Census, 55% of residents of the GDA travel to work by car. This masks spatial variations whereby the figure for those living in the inner suburbs is 47%, but rises to 70% for those outside the
+This pattern of growth created a whole new group of highly car-dependent commuters across the region. According to the 2016 Census, 55% of residents of the GDA travel to work by car. This masks spatial variations whereby the figure for those living in the inner suburbs is 47%, but rises to 70% for those outside the
 
 The implementation of the Transport Strategy will need to respond to these challenges by providing higher levels of accessibility by sustainable modes to Dublin City Centre and other key urban centres; by expanding night-time and off-peak services; and by ensuring that towns and villages across the GDA are provided with safe and convenient cycling and walking facilities.
 

@@ -8,13 +8,13 @@ Figure 17.5 sets out target activity levels to deliver LULUCF emissions reductio
 - ` Meeting Ireland's commitments as part of wider EU goals for the LULUCF sector under the Fit for 55 package;
 - ` Substantially contributing to the longer-term national forest cover target of 18% of land area.
 
-These activity levels are based on abatement levers from established research and the recent LULUCF MACC published by Teagasc,126 and will provide abatement levels that will allow Ireland to comply with its existing commitments under the Revised EU LULUCF Regulation (see section 17.2). The activity levels required are those set out in the Teagasc LULUCF MACC for what is referred to in the Teagasc MACC 2023 report as "Pathway 2", with some further refinements as noted in the footnotes below, plus rewetting of peatland that was not included in the Teagasc MACC. They build on and go further than the measures identified in CAP23. A detailed mapping exercise, feasibility study and implementation plan for the sector will be a key deliverable in 2024.
+These activity levels are based on abatement levers from established research and the recent LULUCF MACC published by Teagasc,<sup>126</sup> and will provide abatement levels that will allow Ireland to comply with its existing commitments under the Revised EU LULUCF Regulation (see section 17.2). The activity levels required are those set out in the Teagasc LULUCF MACC for what is referred to in the Teagasc MACC 2023 report as "Pathway 2", with some further refinements as noted in the footnotes below, plus rewetting of peatland that was not included in the Teagasc MACC. They build on and go further than the measures identified in CAP23. A detailed mapping exercise, feasibility study and implementation plan for the sector will be a key deliverable in 2024.
 
-126 Teagasc (2023), Marginal Abatement Cost Curve 2023
+<sup>126 </sup>Teagasc (2023), Marginal Abatement Cost Curve 2023
 
-Figure 17.5 – Pathway 2 from the Teagasc MACC 2023 plus wetland rewetting127
+Figure 17.5 – Pathway 2 from the Teagasc MACC 2023 plus wetland rewetting<sup>127</sup>
 
-6.3 7.3 9.7 2018 (Revised baseline) 2030 (EPA WEM) Mitigation 2030 annual emissions **Annual** **LULUCF** **GHG** **Emissions, MtCO2e A. Teagasc** **MACC** **2023** **Pathway** **2** **plus** **wetland** **rewetting** 0.140 0.890 0.087 0.095 0.556 1.616 0.379 Total 4.552 -0.002 2030 KPI 2030Abatement, MtCO2e Wetland Forestry Cropland Grassland Hedgerows 2030Abatement, Mt CO2e Additional 30 kha exploited peat rewettedb Afforestation: Afforest 8 kha/yra Preventing deforestation on 495 ha/yr Afforestation: 2 kha agroforestry Cover Crops: 75 khac Straw Incorporation: 85 khac Manure to cropland: 112 khac Optimal mgmt of grassland of 750 kha grassland on mineral soilsc Altered water-table mgmt on 80 kha/yr of peat-based grassland Extend rotation: 31% of forests Hedgerows: 40k km new, 75k km existing under management c,d Woodland conversion to birch in raised bogs: 17.9 kha
+6.3 7.3 9.7 2018 (Revised baseline) 2030 (EPA WEM) Mitigation 2030 annual emissions **Annual LULUCF GHG Emissions, MtCO2e A. Teagasc MACC 2023 Pathway 2 plus wetland rewetting** 0.140 0.890 0.087 0.095 0.556 1.616 0.379 Total 4.552 -0.002 2030 KPI 2030Abatement, MtCO2e Wetland Forestry Cropland Grassland Hedgerows 2030Abatement, Mt CO2e Additional 30 kha exploited peat rewettedb Afforestation: Afforest 8 kha/yra Preventing deforestation on 495 ha/yr Afforestation: 2 kha agroforestry Cover Crops: 75 khac Straw Incorporation: 85 khac Manure to cropland: 112 khac Optimal mgmt of grassland of 750 kha grassland on mineral soilsc Altered water-table mgmt on 80 kha/yr of peat-based grassland Extend rotation: 31% of forests Hedgerows: 40k km new, 75k km existing under management c,d Woodland conversion to birch in raised bogs: 17.9 kha
 
 2030 EU target: 5.62 MtCO2e
 
@@ -22,7 +22,7 @@ These activity levels provide biologically feasible and ambitious targets for 20
 
 Roughly 4.6 MtCO2eq. of emissions in 2030 are abated against the projected WEM scenario emissions of 9.7 MtCO2eq. to give annual emissions of 5.1 MtCO2eq. in 2030, below the current EU 2030 target of 5.62 MtCO2eq.. This provides an approximate 1.1 MtCO2eq. reduction against the current EU 2016-18 baseline of 6.246 MtCO2eq., compared with the 0.626 MtCO2eq. reduction in emissions required. However, this apparent overshoot on the 2030 target keeps emissions for 2026-29 to a total of roughly 24.8 MtCO2eq., the currently estimated budget for this period. It therefore represents a pathway to meet the EU LULUCF binding targets that Ireland has committed to, including both the 2030 delta target and the current estimates of the 2026-29 EU carbon budget.
 
-127 Source: Teagasc (2023), MACC 2023; EPA (2023), Ireland's Greenhouse Gas Emissions Projections, 2022- 2040
+<sup>127</sup> Source: Teagasc (2023), MACC 2023; EPA (2023), Ireland's Greenhouse Gas Emissions Projections, 2022- 2040
 
 Footnote a. Afforestation abatement remodelled to reflect 50/50 split of broadleaf/commercial as per new Forestry Programme. Source of modelling: FERS Ltd, data funded by DECC under Foresight project. Methods used outlined in NFAP, 2020, Black et al., 2023, NIR 2022. 2023 afforestation rate equals 2022 rate, with subsequent rate ramp-up by +4 kha year-on-year until target rate is reached. Abatement potential measured relative to EPA WEM afforestation of 2.5 kha/yr to 2030
 
@@ -38,7 +38,7 @@ These activity levels replicate the abatement pathway provided by Teagasc in the
 
 Regarding the national goals outlined previously, these activity levels:
 
-- ` Are ambitious and feasible: The KPIs are ambitious and feasible. The non-forestry levers presented in Figure 17.5 are currently believed to be at their biophysical limits128 and the afforestation rates are also ambitious;
+- ` Are ambitious and feasible: The KPIs are ambitious and feasible. The non-forestry levers presented in Figure 17.5 are currently believed to be at their biophysical limits<sup>128</sup> and the afforestation rates are also ambitious;
 - ` Meet Ireland's EU LULUCF commitments: The 2030 KPIs and estimated pathways meet both the EU 2030 target of 0.626 MtCO2eq. and the current estimate for the 2026-29 EU carbon budget;
 - ` Contribute to Ireland's expansion of national forest cover: The proposed afforestation rates contribute to the national forest cover target by 2030 as envisioned by Ireland's Forestry Strategy (2023-2030).
 
@@ -52,7 +52,7 @@ This will be realised through:
 - ` Continued funding to the Bord na Móna's Enhanced Decommissioning, Rehabilitation and Restoration Scheme (EDRRS) for 33,000 ha of post-production peatlands across the Midlands. To date 15,000 ha have been rehabilitated;
 - ` Seeking opportunities for further peatland rehabilitation such as with People and
 
-128 Based on Teagasc expert review, drawing on sources including Tuohy et al. (2023), O'Sullivan et al. (2023).
+<sup>128 </sup>Based on Teagasc expert review, drawing on sources including Tuohy et al. (2023), O'Sullivan et al. (2023).
 
 Peatlands and other funding schemes;
 
@@ -72,7 +72,7 @@ Peatlands and other funding schemes;
 Forests and forest products play an important role in mitigating climate change. Sustainably managed forests are a net absorber of carbon. Afforestation is one of the largest land-based, long-term climate change mitigation measures available to Ireland. Management of our existing forests also provides opportunities to increase carbon stores. DAFM will oversee the implementation of the new Forest Strategy 2023-2030 and the recently approved Forestry Programme 2023-2027, which will bring multiple benefits that forests provide, focusing on climate, nature, wood, people and the economy. We will:
 
 - ` Incentivise increased afforestation to 8,000 ha per annum, This will start the process of having planting rates consistent with realising our 2030 ambition and contributing to achieving climate neutrality no later than 2050;
-- ` Implement the Forestry Programme which is focuses on the importance of climatesmart forestry:
+- ` Implement the Forestry Programme which is focuses on the importance of climate-smart forestry:
   - The Forestry Programme provides for significantly increased premiums and grants for planting trees and extends the premium period from 15 to 20 years depending on the forest type;
   - Provides for a broad range of planting options, including agroforestry;
 - ` Develop, assess, and adopt as appropriate Coillte's Strategic Vision which aims to capture additional CO2 in its forests, soils and wood products by 2050;

@@ -8,11 +8,6 @@
 
 | Expand Walking and Cycling Index to Cork, Galway, Walking and Cycling Index Limerick and has been rolled out to the Waterford to assess regional cities and surveys Survey expanded to 42 infrastructure; 2023 Q4 Complete are underway. Following Shift regional cities. travel behaviour; the surveys, individual the impact of reports will be prepared and walking and cycling; published in early 2024. and new initiatives in each city. Ensure all transport operators are contractually obliged to put in All PSO contracts have place operational been updated to include 51 procedures to Contracts updated 2022 Q4 Complete Shift a requirement for these assist people with operational procedures. mobility difficulties in event of unplanned service disruptions. Following initial rollout on Introduce Young PSO services, Young Adult Adult Card on Leap Card implemented on 53 a phased basis. Card introduced 2022 Q4 Complete all services in September Shift (Complements CAP 2022 and now moved action 248) to Business-as-Usual Operations. Fund the establishment of units within local authorities to implement active Units have been established 54 Units established 2022 Q4 Complete Shift travel schemes in in all 31 local authorities. accordance with best practice and national design guidance. Establish an infrastructure audit team to review compliance with Arrangements have been national design Audit team put in place allowing for 55 2022 Q4 Complete Shift guidance and established appropriate reviews and assess value for assessments. money approaches in design and construction. |  |  |  |  |
 | --- | --- | --- | --- | --- |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
 
 | 59 | Update national standards and project management guidelines to facilitate all road users on the national road network including the delivery of public transport facilities. | Standards and guidelines updated | 2022 Q4 | Complete | Workstream coordinated by National Guidelines and Standards Group (related to Action 63). Significant work has been done to update standards on national roads around cycling, bus priority measures, and other measures. | Avoid |
 | --- | --- | --- | --- | --- | --- | --- |

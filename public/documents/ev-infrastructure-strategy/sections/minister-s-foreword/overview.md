@@ -2,7 +2,7 @@
 
 ## Minister's Foreword
 
-**The Government is deeply committed to its efforts to decarbonise private transport. I firmly believe that**  **through our collective efforts, we can deliver on our climate objectives. The National Development Plan**  **dedicates €1bn towards decarbonisation of transport in the period up to 2030. This funding will assist**  **the transport sector to reduce its carbon emissions and to transform our communities into healthier**  **places to live.**
+**The Government is deeply committed to its efforts to decarbonise private transport. I firmly believe that through our collective efforts, we can deliver on our climate objectives. The National Development Plan dedicates €1bn towards decarbonisation of transport in the period up to 2030. This funding will assist the transport sector to reduce its carbon emissions and to transform our communities into healthier places to live.**
 
 In doing so, we welcome the opportunity to work alongside the public sector, industry, and the private citizen in the shared delivery of a publicly-accessible infrastructure network. Given the current strong rates of EV adoption in the Irish market, it is clear that the next three years will be pivotal, with a rapid expansion of the charging network needed to match increasing demand. This will bring significant investment opportunities within the Irish market as work begins to expand the existing network and new technologies are embraced.
 

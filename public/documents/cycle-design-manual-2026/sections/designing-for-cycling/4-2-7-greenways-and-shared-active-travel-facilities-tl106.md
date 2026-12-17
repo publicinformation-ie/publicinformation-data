@@ -4,7 +4,7 @@
 
 Greenways and Shared Active Travel Facilities offer the greatest protection for cyclists and pedestrians from motor traffic as they are typically mostly offline, away from road corridors. Facilities along waterways, shorelines and disused railway lines, and paths through parks and other public open spaces can provide important links for everyday trips away from motorised traffic. These facilities may be shared between pedestrians and cyclists or have separate space for each mode.
 
-The surface should be sealed, and machine laid to offer the same quality and comfort as other urban cycle routes. Lighting will help users to access the route at all times of day throughout the year. Frequent access points connecting to adjacent roads can help improve connectivity and feelings of safety to ensure motor trafficfree routes provide a high level of service for utility cycling. Routes that provide direct connections between journey attractors with good connectivity to other parts of the network will achieve high usage.
+The surface should be sealed, and machine laid to offer the same quality and comfort as other urban cycle routes. Lighting will help users to access the route at all times of day throughout the year. Frequent access points connecting to adjacent roads can help improve connectivity and feelings of safety to ensure motor traffic-free routes provide a high level of service for utility cycling. Routes that provide direct connections between journey attractors with good connectivity to other parts of the network will achieve high usage.
 
 The key design considerations for these facilities include:
 
@@ -16,7 +16,7 @@ The key design considerations for these facilities include:
 - **»** Reduce the need to slow down/stop; and
 - **»** Design with maintenance in mind.
 
-### 4.2.7.1 Segregation
+## 4.2.7.1 Segregation
 
 Shared-use facilities (see Figure 4.25) are often suitable where:
 
@@ -41,7 +41,7 @@ Table 4.14: Pedestrian Densities (Source: TII PE-PMG-02045).
 
 ![Figure 4.26: Baldoyle Greenway, Dublin.](assets/p059-f02.webp)
 
-### 4.2.7.2 Width
+## 4.2.7.2 Width
 
 The width of shared greenways and active travel facilities should be determined using the width calculator in Table 2.2. For shared facilities in busy urban locations, designers should aim to achieve at least desirable minimum values. In more rural locations, absolute minimum values may be appropriate.
 
@@ -49,7 +49,7 @@ Where the walking and cycling surfaces are segregated, the footway width should 
 
 ![Figure 4.28 Signage on the used to remind users to keep left to minimise conflict, Cork to Passage West Greenway.](assets/p060-f01.webp)
 
-### 4.2.7.3 Speed Control Measures
+## 4.2.7.3 Speed Control Measures
 
 Speed control measures can be uncomfortable and difficult to navigate for disabled cyclists and people using non-standard cycles. They should only be proposed where excessive speeds have been shown to be an issue, where gradients or bends prevent minimum stopping sight distances being provided or where there is the potential for conflict such as junctions where these issues cannot be addressed in another way.
 
@@ -59,7 +59,7 @@ Deliberately restricting space, introducing staggered barriers or blind bends to
 
 Signage reminding users to keep left and pass on the right can also help minimise conflict (see Figure 4.28)
 
-### 4.2.7.4 Access Controls
+## 4.2.7.4 Access Controls
 
 Access controls to shared active travel facilities and Greenways should only be provided where necessary to prevent inappropriate vehicular access. Where they are required, the controls should be suitable to achieve consistent universal access to all such active travel facilities.
 
@@ -110,8 +110,8 @@ However, shared facilities in urban areas may be acceptable in the following sit
 
 Designers should be realistic about cyclists wanting to make adequate progress and shared facilities should ideally provide enough space for cyclists to overtake groups of pedestrians and slower cyclists.
 
-- **»** **Traffic Conditions** cyclists are not physically protected, so it is important that traffic speed and volume is appropriate for all potential cyclists to use the carriageway. Designers should refer to Section 2.5 to determine the suitability of cycle lanes on a particular link;
-- **»** **Turning movements** the design of cycle lanes needs to consider the turning movements of both cyclists and other traffic;
-- **»** **Kerbside activity** cycle lanes may conflict with other kerbside activities such as parking, loading, taxi ranks and bus stops. Careful attention to this design issue is required particularly on busy retail streets and around school entrances;
-- **»** **Hours of operation** cycle lanes should operate 24 hours a day so that the facility is available to cyclists at all times during peak traffic periods, cyclists can use cycle lanes to filter past queuing traffic (see Figure 4.33); and
-- **»** **Lane width** the carriageway needs to be sufficiently wide to accommodate the cycle lane/s and vehicle running lane/s. The recommended width of 2.0 m allows space for overtaking within the lane. The minimum width of 1.5 m enables the use of the facility by larger cycles and trailers. Widths below 1.5 m are therefore not inclusive and can encourage 'close-passing' of cyclists by motorists, who tend to drive close to the lane edge marking.
+- **» Traffic Conditions** cyclists are not physically protected, so it is important that traffic speed and volume is appropriate for all potential cyclists to use the carriageway. Designers should refer to Section 2.5 to determine the suitability of cycle lanes on a particular link;
+- **» Turning movements** the design of cycle lanes needs to consider the turning movements of both cyclists and other traffic;
+- **» Kerbside activity** cycle lanes may conflict with other kerbside activities such as parking, loading, taxi ranks and bus stops. Careful attention to this design issue is required particularly on busy retail streets and around school entrances;
+- **» Hours of operation** cycle lanes should operate 24 hours a day so that the facility is available to cyclists at all times during peak traffic periods, cyclists can use cycle lanes to filter past queuing traffic (see Figure 4.33); and
+- **» Lane width** the carriageway needs to be sufficiently wide to accommodate the cycle lane/s and vehicle running lane/s. The recommended width of 2.0 m allows space for overtaking within the lane. The minimum width of 1.5 m enables the use of the facility by larger cycles and trailers. Widths below 1.5 m are therefore not inclusive and can encourage 'close-passing' of cyclists by motorists, who tend to drive close to the lane edge marking.

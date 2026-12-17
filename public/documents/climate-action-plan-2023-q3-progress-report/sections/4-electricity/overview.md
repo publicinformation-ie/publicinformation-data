@@ -1,6 +1,6 @@
 # Electricity
 
-## **4** **Electricity**
+## 4 Electricity
 
 14.4%
 
@@ -69,7 +69,7 @@ Electricity Demand Side strategy and action plan
 
 Enhanced reporting framework for large energy users
 
-#### *High Impact Action Completed in Q3 2023: Electricity*
+### *High Impact Action Completed in Q3 2023: Electricity*
 
 **Did You Know?** CAP23 commits to increasing the share of electricity demand generated from renewable sources in Ireland to 80% and reaching 8GW of solar and 9GW of onshore wind by 2030. Renewable energy projects will help to protect Irish households and businesses from high fossil fuel prices and increase energy security, while enabling us to achieve our climate targets. The Renewable Electricity Support Scheme (RESS) 3 is the third of a minimum of five envisaged onshore auctions to occur between 2020 and 2025 to deliver 2030 targets. These auctions will provide pathways for renewable developers, including solar and onshore wind projects.
 
@@ -81,7 +81,7 @@ Enhanced reporting framework for large energy users
 
 **What's new?** The Maritime Area Regulatory Authority (MARA) was established on 17 July 2023. This significant announcement marks the transition to the new and enabling maritime consenting regime. The new agency is responsible for assessing applications for Maritime Area Consents (MACs) which will be required before offshore renewable developers can make a planning application. Please see https://www.maritimeregulator.ie/ for more information.
 
-#### *High Impact Action Delayed in Q3 2023: Electricity*
+### *High Impact Action Delayed in Q3 2023: Electricity*
 
 **Did You Know?** Electricity storage refers to a broad array of technologies that capture energy and store it for use when required. It will play an essential role in the decarbonisation of the electricity sector. The Programme for Government 2020 included a commitment to strengthen the policy framework to incentivise electricity storage. This policy framework should explore the deployment of electricity storage technologies and examine the role that various forms of storage can play in supporting the transition.
 

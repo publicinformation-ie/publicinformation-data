@@ -1,6 +1,6 @@
 # Safe and Green Mobility
 
-## **Goal 1: Improve mobility safety**
+## Goal 1: Improve mobility safety
 
 | CORE ACTIONS | | | | |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@
 | 6. Conduct a review of road traffic policy and legislation to prioritise the safety of walking and cycling. (RSS action 43) | DoT | NTA | Q4 2023 |
 | 7. Further develop camera-based enforcement by the Gardaí, including at junctions and for management of bus/ cycle lanes, building on existing and recent legislation through establishing suitable cross-agency administrative arrangements; and, where any legislative issues are identified, to consider and develop agreed proposals to remedy them. (RSS action 67) | DoT | AGS, CCMA/ LAs, NTA, TII | Q4 2022 |
 
-## **Goal 2: Decarbonise public transport**
+## Goal 2: Decarbonise public transport
 
 | CORE ACTIONS | | | |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@
 | 15. Transition town and Local Link bus services to low/zero emission bus fleet. (Complements CAP actions 270 and 271) | NTA | DoT, Local Link, transport operators | 2022: First town transitioned to fully electric public bus service. 2025: Three additional towns transitioned to electrified bus services and 10% of Local Link services electrified. |
 | 16. Complete Strategic Rail Review to, inter alia, identify a pathway to appropriate decarbonisation of interurban rail services. (Complements CAP action 285) | DoT | DfI NI, IÉ, NTA | 2022: Review completed. |
 
-### **Goal 3: Expand availability of sustainable mobility** **in metropolitan areas**
+### Goal 3: Expand availability of sustainable mobility in metropolitan areas
 
 | CORE ACTIONS | | | | |
 | --- | --- | --- | --- | --- |
@@ -46,18 +46,14 @@
 | 19. Deliver additional cycling infrastructure projects in the five cities. (Complements CAP action 233, RSS action 5) | LAs, NTA | DoT, TII | 2025: 400 km GDA Network completed or under construction. 200 km Regional Cities Network completed or under construction. |
 | 20. Expand rail fleet capacity. | NTA | IÉ | 2023: 41 additional carriages placed into passenger service. 2025 95 DART+ carriages delivered. |
 | 21. Continue appraisal and planning for new light rail in Dublin and Cork, and consider the feasibility of light rail in Galway. | NTA | DoT, LAs, TII | 2022: Emerging Preferred Route for Luas Cork identified. 2023: Planning application documentation completed for Luas Finglas. 2023: Assessment of light rail for Galway completed as part of review of Galway Transport Strategy. |
-
-| CORE ACTIONS | | | | |
-| --- | --- | --- | --- | --- |
-| ACTION | OWNER | SUPPORT | TIMELINE & OUTPUT |
 | 22. Commence delivery of BusConnects network redesign in the five cities. (Complements CAP actions 239, 240) | NTA | DoT, LAs, TII | 2022: Network of Cork and Galway services finalised. 2023: Network of Limerick and Waterford services finalised. 2025: Dublin BCNR Phases 1-11 implemented (phased implementation on an annual basis). Cork BCNR fully implemented. Galway BCNR fully implemented. |
 | 23. Commence delivery of BusConnects Core Bus Corridor Infrastructure Works in the five cities. (Complements CAP actions 241, 242, 243, 244) | NTA | DoT, LAs, TII | 2022: Construction of Salmon Weir cycling and pedestrian bridge commenced as part of BusConnects Galway. Planning process for Cross City Link commenced as part of BusConnects Galway. 2023: Planning process for Dublin Road scheme commenced as part of BusConnects Galway. On-street construction of Radial Core Bus Corridor Schemes commenced as part of BusConnects Dublin. |
 | 24. Commence delivery of MetroLink. (Complements CAP action 247) | TII | DoT, NTA | 2022: Railway Order application submitted. 2025: MetroLink enabling works contracts commenced (subject to Government approval and planning consent). |
-| COMPLEMENTARY ACTION IN CLIMATE ACTION PLAN 2021 | | | | | |
+| COMPLEMENTARY ACTION IN CLIMATE ACTION PLAN 2021 | | | | |
 | ACTION | OWNER | SUPPORT | TIMELINE & OUTPUT |
 | 25. Increase provision of park and ride/share at transport interchanges. (CAP action 260) | NTA, TII | DoT, IÉ, LAs, transport operators | 2022: Implementation of GDA Park and Ride Strategy commenced. |
 
-### **Goal 4: Expand availability of sustainable mobility** **in regional and rural areas**
+### Goal 4: Expand availability of sustainable mobility in regional and rural areas
 
 | CORE ACTIONS | | | |
 | --- | --- | --- | --- |
@@ -87,7 +83,7 @@
 | ACTION | OWNER | SUPPORT | TIMELINE & OUTPUT |
 | 38. Deliver public transport corridors providing prioritised bus lanes on national radial routes to the M50. (CAP action 261) | TII | NTA | 2025: Rollout of corridors commenced. |
 
-#### **Goal 5: Encourage people to choose sustainable** **mobility over the private car**
+#### Goal 5: Encourage people to choose sustainable mobility over the private car
 
 | CORE ACTIONS | | | |
 | --- | --- | --- | --- |

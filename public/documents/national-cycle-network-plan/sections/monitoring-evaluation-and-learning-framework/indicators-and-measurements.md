@@ -1,6 +1,6 @@
 # Indicators and Measurements
 
-## **8.1** **Indicators and Measurements**
+## 8.1 Indicators and Measurements
 
 Cycle networks and development agencies / authorities use various metrics to measure progress and identify success. Table 8.1 highlights some of these metrics that are published in various reports related to both cycle infrastructure and cycling trends. The purpose of this is to incorporate international best practices to inform the NCN KPIs. Common ongoing metrics include measuring total trips and modal
 

@@ -4,7 +4,7 @@ The 91 actions in the SMP Action Plan are grouped under 10 high-level goals, all
 
 ![](assets/p005-f01.webp)
 
-## **Safe and Green Mobility**
+## Safe and Green Mobility
 
 - **1.** Improve Mobility Safety.
 - **2.** Decarbonise Public Transport.
@@ -14,7 +14,7 @@ The 91 actions in the SMP Action Plan are grouped under 10 high-level goals, all
 
 ![](assets/p005-f02.webp)
 
-## **People-Focused Mobility**
+## People-Focused Mobility
 
 - **6.** Take a whole of journey approach to mobility, promoting inclusive access for all.
 - **7.** Design infrastructure according to Universal Design Principles and the Hierarchy of Road Users model.
@@ -22,7 +22,7 @@ The 91 actions in the SMP Action Plan are grouped under 10 high-level goals, all
 
 ![](assets/p005-f03.webp)
 
-## **Better-Integrated Mobility**
+## Better-Integrated Mobility
 
 - **9.** Better integrate land use and transport planning at all levels.
 - **10.** Promote smart and integrated mobility through innovative technologies and development of appropriate regulation.

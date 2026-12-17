@@ -1,6 +1,6 @@
 # Foreword
 
-## **Minister Ryan**
+## Minister Ryan
 
 In the meantime, biofuels will play an important transitional role for existing vehicle types. Ireland has already set a trajectory to achieve a 20 percent mix of renewable fuel in biodiesel by 2030 via the Biofuels Obligation Scheme and there may be potential for greater use of biofuels, biomethane and green hydrogen in heavy goods road transport if sustainability credentials can be properly verified and production capacity for these new fuels is increased. Vehicle technology and fuel changes will still need to be complemented by other measures however. Here the circular economy concept can be applied to freight transport – digital and operational changes can maximise the efficiency of existing operations and routings, for example through greater load sharing and the establishment of freight consolidation centres. While this strategy is focused on road freight, it also includes a section on integrated and intermodal transport which highlights the importance of network planning across modes at the national, regional, and local levels. It also looks forward to the All-Island Strategic Rail Review, which explicitly includes a goal to identify opportunities for Ireland's ports and airports to be linked with the rail network. These linkages will be key to our ambition of integrating road and rail freight in order to reduce congestion and emissions.
 
@@ -18,7 +18,7 @@ At the recent COP27 in Egypt, Ireland was proud to become a signatory to the Glo
 
 *Minister for Transport*
 
-## **Minister Naughton**
+## Minister Naughton
 
 ![](assets/p005-f01.webp)
 
@@ -36,7 +36,7 @@ The publication of this Strategy was a commitment in the Programme for Governmen
 
 ## Hildegarde Naughton TD,
 
-*Minister of State at the Department of Transport*  *with special responsibility for International and Road*  *Transport and Logistics*
+*Minister of State at the Department of Transport with special responsibility for International and Road Transport and Logistics*
 
 ![](assets/p005-f02.webp)
 

@@ -1,19 +1,19 @@
 # Programme F – Information Technology, Engagement and Research Delivery, Organisation requirements
 
-**High Level Goal: To provide essential support for the delivery of the Department's strategic**  **objectives.**
+**High Level Goal: To provide essential support for the delivery of the Department's strategic objectives.**
 
 ![](assets/p033-f01.webp)
 
-**Information Technology, Engagement and Research Delivery, Organisation Indicative Annual**  **Allocations**
+**Information Technology, Engagement and Research Delivery, Organisation Indicative Annual Allocations**
 
 | Programme F- Information Technology, Engagement and Research Delivery, Organisation requirements \* | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026 | 2027 | 2028 | 2029 | 2030 |
 | €31m €50m €50m €50m €50m | | | | | | | |
 
-\*All funding is indicative and subject to annual Estimates process; rounding may affect totals.
+<sup>\*</sup>All funding is indicative and subject to annual Estimates process; rounding may affect totals.
 
-### **Programme Summary**
+### Programme Summary
 
 ### *Advanced Traffic Management*
 
@@ -68,7 +68,7 @@ ITS delivery under the NDP is not only based on implementation of the ITS Direct
 | Cork Southern Ring Road (TEN-T) | TII | Cork City Council | Pre-AG1 | AG1 |
 | Shannon Airport Access Road | TII | Clare County Council | Pre-AG1 | AG1 |
 
-## **Appendix B –List of Acronyms**
+## Appendix B –List of Acronyms
 
 |  |  |
 | --- | --- |
@@ -97,7 +97,6 @@ ITS delivery under the NDP is not only based on implementation of the ITS Direct
 | Pavement Condition Survey Indicator | PCSI |
 | Public Service Obligation | PSO |
 | Shared Island Fund | SIF |
-|  |  |
 
 | Sustainable Mobility Policy | SMP |
 | --- | --- |

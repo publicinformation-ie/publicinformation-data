@@ -2,9 +2,9 @@
 
 ## 2.3 Projections for Ireland's Emissions
 
-The EPA's latest GHG emissions' projections for the period 2022-20406 show that, when only accounting for the impact of implemented and existing policies, Ireland's total emissions are expected to decrease by 11% in 2030, compared to 2018 levels. This is known as the *With Existing Measures* scenario and illustrates the level of potential abatement before including the additional impact of many of the planned measures outlined in Climate Action Plan 2021 (CAP21), Climate Action Plan 2023 (CAP23) and this new Climate Action Plan.
+The EPA's latest GHG emissions' projections for the period 2022-2040<sup>6</sup> show that, when only accounting for the impact of implemented and existing policies, Ireland's total emissions are expected to decrease by 11% in 2030, compared to 2018 levels. This is known as the *With Existing Measures* scenario and illustrates the level of potential abatement before including the additional impact of many of the planned measures outlined in Climate Action Plan 2021 (CAP21), Climate Action Plan 2023 (CAP23) and this new Climate Action Plan.
 
-Factoring in the additional measures from CAP21 and CAP23, under the EPA's *With*  *Additional Measures* (WAM) scenario, results in a projected decrease in GHG emissions of 29% in 2030 relative to 2018 levels. Under the WAM scenario, the projections assume significant emissions reductions in key sectors such as electricity generation, residential buildings, transport, commercial and public services, and agriculture, with full and early implementation of existing policy commitments by 2030, including:
+Factoring in the additional measures from CAP21 and CAP23, under the EPA's *With Additional Measures* (WAM) scenario, results in a projected decrease in GHG emissions of 29% in 2030 relative to 2018 levels. Under the WAM scenario, the projections assume significant emissions reductions in key sectors such as electricity generation, residential buildings, transport, commercial and public services, and agriculture, with full and early implementation of existing policy commitments by 2030, including:
 
 - ` Achieving 80% of electricity demand from renewable sources;
 - ` Retrofitting 500,000 homes to a BER B2 or cost optimal equivalent standard;
@@ -20,9 +20,9 @@ Factoring in the additional measures from CAP21 and CAP23, under the EPA's *With
 
 Under the EPA's projections, emissions in the first two carbon budgetary periods (2021- 2025 and 2026-2030) are expected to exceed their limits by a margin of 24%-34%, with the sectoral emissions ceilings for both budgetary periods projected to be exceeded in almost all sectors including: electricity; industry; transport; and agriculture. An overshoot in one carbon budgetary period will require an equivalent reduction in the emissions allowed in the following period, making the level of abatement to be reached in the subsequent period more challenging.
 
-6 https://www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/irelandsgreenhouse-gas-emissions-projections-2022-2040.php
+<sup>6</sup> https://www.epa.ie/publications/monitoring--assessment/climate-change/air-emissions/irelandsgreenhouse-gas-emissions-projections-2022-2040.php
 
-It should be noted that under the WAM scenario, the EPA excludes several CAP23 measures from its analysis as it could not yet identify a clear and feasible implementation pathway to allow it account for the associated abatement potential7. DECC is working with relevant sectors and the EPA to ensure that future Climate Action Plans contain sufficient detail to allow measures to be accounted for in the WAM scenario.
+It should be noted that under the WAM scenario, the EPA excludes several CAP23 measures from its analysis as it could not yet identify a clear and feasible implementation pathway to allow it account for the associated abatement potential<sup>7</sup>. DECC is working with relevant sectors and the EPA to ensure that future Climate Action Plans contain sufficient detail to allow measures to be accounted for in the WAM scenario.
 
 However, the EPA's projections report also indicates that if all the unmodelled measures in CAP23, and the yet unallocated emissions savings, were accounted for, the projected emissions reduction in 2030 would be 42%, 9 percentage points below our 2030 target. This is a significant residual gap that must be addressed if Ireland is to achieve our legally binding, emissions reduction targets.
 
@@ -46,7 +46,7 @@ This Climate Action Plan sets out further policies, measures and actions to clos
 
 ` Develop a work programme for implementing the National Hydrogen Strategy and ensure appropriate governance arrangements are in place to ensure its delivery.
 
-7 See Chapter 5 'Choosing the Pathways' for further information regarding the excluded policies and measures.
+<sup>7</sup> See Chapter 5 'Choosing the Pathways' for further information regarding the excluded policies and measures.
 
 ### Transport
 

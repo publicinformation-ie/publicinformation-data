@@ -1,20 +1,20 @@
 # Electricity
 
-## **Chapter** **5** **–** **Electricity**
+## Chapter 5 – Electricity
 
-#### **Key Messages**
+#### Key Messages
 
-#### **Sectoral Emission Ceiling**
+#### Sectoral Emission Ceiling
 
 - Carbon Budget 2 (2026-2030): 20 MtCO2eq.
 - Emissions in 2025 (provisional): 6.3 MtCO2eq.
 - Annual emissions target for 2030: 3 MtCO2eq. (52.4% reduction from 2025)
 
-#### **State of Play**
+#### State of Play
 
 Emissions in the Electricity sector are reported as 6.3 MtCO2eq. for 2025, or 11.4% of national total emissions (including LULUCF), according to the EPA's latest provisional GHG emissions inventory, published in July 2026. The sector narrowly exceeded its Sectoral Emissions Ceiling for the first carbon budget period - by 0.1 MtCO2eq. (approximately 3%).
 
-#### **Key Targets for 2030**
+#### Key Targets for 2030
 
 | National Target | 2030 |
 | --- | --- |
@@ -27,11 +27,11 @@ Emissions in the Electricity sector are reported as 6.3 MtCO2eq. for 2025, or 11
 
 While there is no EU target specifically for renewables in the electricity sector (RES-E), increasing the share of electricity from renewables will continue to be central to supporting Ireland's climate targets up to 2030 and Ireland's 2030 overall renewable energy target of 43%
 
-#### **Policy Priorities**
+#### Policy Priorities
 
 A renewables-led system is at the core of Ireland's plan to reduce emissions in both the electricity sector and those sectors utilising electrification as a key decarbonisation tool. Developing an electricity system which allows for the maximisation of output from our variable renewable generation fleet is key. Accelerating and increasing the deployment of renewable electricity generation capacity, strengthening our electricity grid, increasing electricity storage, and improving demand management are our key policies.
 
-#### **Measures and Actions**
+#### Measures and Actions
 
 There are a number of overarching policies and plans relating to the electricity sector setting out the key actions to be undertaken in the coming years:
 
@@ -46,19 +46,19 @@ There are a number of overarching policies and plans relating to the electricity
 
 Delivering the actions and measures set out in the above documents and below will reduce electricity sector emissions in line with the Carbon Budget, while ensuring Ireland's electricity security of supply and reducing our vulnerability to instability in the international fossil fuel markets.
 
-#### **Adaptation**
+#### Adaptation
 
 Implementation of the Electricity and Gas Networks Sectoral Adaptation Plan is strengthening the resilience of Ireland's electricity system to climate change and extreme weather events. Climate adaptation considerations are being embedded into network planning, investment and asset management, with a focus on addressing risks from severe storms, flooding and other climate hazards.
 
 EirGrid and ESB Networks are progressing measures to enhance network resilience, including flood protection for critical infrastructure, network reinforcement, vegetation management, increased automation and improved emergency response capabilities. As Ireland's electricity system continues to support greater renewable generation and electrification, these actions will help ensure a secure, reliable and climateresilient energy system while delivering adaptation and mitigation co-benefits.
 
-### **5.1** **Emissions** **Stocktake**
+## 5.1 Emissions Stocktake
 
 Emissions in the Electricity sector were approximately 6.3 MtCO2eq. in 2025, falling 8.5% from their 2024 level of 6.9 MtCO2eq. This reduction was attributed mainly to increases in both renewable electricity generation and imports of electricity. Electricity emissions across the first carbon budget period (2021-2025) are provisionally recorded as 40.1 MtCO2eq., narrowly in excess of the 40 MtCO2eq. ceiling for that period.
 
 As of 2025 emissions have decreased by 38% from the 2018 baseline of 10.2 MtCO2eq., roughly halfway towards the 2030 target of a 75% reduction. As of the EPA's latest projections, emissions are currently expected to decrease by 61% over the period from 2018 to 2030 (falling to 4 MtCO2eq.) under the With Additional Measures (WAM) scenario, and by 54.5% (falling to 4.7 MtCO2eq.) under the With Existing Measures (WEM) scenario.
 
-### **5.2** **Existing** **&** **Planned** **Policy**
+## 5.2 Existing & Planned Policy
 
 The Electricity Sector faces an immense challenge over the coming years and decades to continue to reduce emissions while ensuring the energy security of the State, meeting the increased levels of electricity demand required for our society and economy, and supporting those sectors which are decarbonising through electrification. Ireland has already made significant progress in this area by ending electricity generation from peat and coal in 2023 and 2025 respectively, and increasing our installed renewable electricity capacity by an additional 4 GW since 2022.
 
@@ -66,7 +66,7 @@ The variable nature of Ireland's renewable electricity generation fleet means di
 
 A State-led strategic gas emergency reserve, operating on a non-commercial basis for use only in the event of an emergency, will provide resilience to the energy system and mitigate against the major consequences for our society and our economy that would arise from a significant gas supply disruption in Ireland. The development of a State-led reserve in the form of a floating storage and regasification unit (FSRU) is consistent with Ireland's overall climate goals and climate policy as set out in successive Climate Action Plans. It is a transitional measure – reducing the risk of stranded fossil fuel assets, for emergency use only, and does not support increased gas demand.
 
-#### **Accelerating** **Renewable** **Electricity** **Generation**
+### Accelerating Renewable Electricity Generation
 
 A renewables-led system is at the core of Ireland's plan to reduce emissions in the electricity sector, protect our energy security, and ensure our economic competitiveness. While we've made remarkable progress in expanding our renewable electricity generation fleet, with the near 9 GW currently installed representing a more than doubling of our installed capacity in the last ten years, work must continue to increase and accelerate the deployment of renewables.
 
@@ -88,7 +88,7 @@ A National Designated Marine Area Plan (N-DMAP) is also being developed. The N-D
 
 Renewable electricity dispatch down is an increasingly important issue as we expand our renewable electricity generation capacity. While some level of dispatch down is an expected feature of modern electricity systems, reducing curtailment and ensuring maximum use of indigenous renewable electricity is a key policy objective. A coordinated, whole-system approach, involving Government, regulators, system operators, and industry stakeholders, is being developed to document work already underway and to identify any additional actions which may be required.
 
-### **Accelerate** **Flexibility**
+### Accelerate Flexibility
 
 The electricity grid is central to meeting the housing needs of our citizens, to the continued growth of our economy, and to ensuring our security of energy supply.
 
@@ -108,7 +108,7 @@ Electricity storage can provide the system flexibility required to accommodate h
 
 Implementing the Hybrid Co-Located Sites with MEC Sharing roadmap and developing a longer-term roadmap on hybrid renewable storage projects that enables cross-charging will support the transition to a flexible, market response renewable-led power system.
 
-#### **Demand** **Management**
+### Demand Management
 
 Increasing demand-side flexibility is key for an electricity system with high penetration of variable renewables. By empowering electricity customers to make electricity usage decisions, based on the most up-to-date information and their individual circumstances, the system allows for the increasing of electricity demand during periods of high renewables output and for the reduction of electricity demand during periods of high demand.
 
@@ -118,11 +118,11 @@ The Smart Energy Services Working Group is working to reduce technical, legal, a
 
 The over two million smart meters installed as part of the National Smart Meter Programme and the introduction of dynamic electricity tariffs in 2026 allow electricity customers to manage their electricity usage and participate in the market with even more granularity. Delivering increased demand management benefits, such as time of use tariffs, the integration of smart home devices, and incorporating low-carbon technologies is also underway.
 
-## **5.3** **Overview** **of** **Policies** **Beyond** **2030**
+## 5.3 Overview of Policies Beyond 2030
 
 Looking beyond the current carbon budget period, the below details two key policy developments which are in progress to provide direction to policymakers into the 2030s.
 
-#### **Decarbonised** **Electricity** **System** **Study**
+### Decarbonised Electricity System Study
 
 The Decarbonised Electricity System Study (DESS) was established by the SEAI, as required under the Climate Action Plan, to provide Government with an evidence-based pathway, or choice of pathways, for decarbonising the Irish electricity system post-2030, in line with Government policy.
 
@@ -132,17 +132,17 @@ SEAI will submit a report of the Study, which will outline pathway options for G
 
 It is expected that the DESS will inform the sectoral carbon budget programme key measures for the electricity sector, to be set out in future Climate Action Plans.
 
-#### **Power** **Sector** **White** **Paper**
+### Power Sector White Paper
 
-Over a decade after the publication of *Ireland's Transition to a Low Carbon Energy Future*  *2015-2030*, a new Power Sector White Paper is in development. With the aim of achieving Ireland's 2050 goal of climate neutrality while building an energy system based on clean, secure affordable energy, the White Paper will set out the strategic choices ahead and establish a framework to build on existing successes and anticipate challenges in the coming decades. The results of the DESS will be a key component of this work.
+Over a decade after the publication of *Ireland's Transition to a Low Carbon Energy Future 2015-2030*, a new Power Sector White Paper is in development. With the aim of achieving Ireland's 2050 goal of climate neutrality while building an energy system based on clean, secure affordable energy, the White Paper will set out the strategic choices ahead and establish a framework to build on existing successes and anticipate challenges in the coming decades. The results of the DESS will be a key component of this work.
 
 The need for a cohesive energy strategy, which focuses on policy development, determines potential trade-offs, and identifies future risks and opportunities, was a key finding of a number of external assessments on Ireland's energy sector in recent years.
 
 The White Paper will have a twenty-five-year horizon and will encompass the security, sustainability, competitiveness, and affordability of Ireland's power sector to 2050. It will take a whole-of-sector approach, addressing supply, demand, and infrastructure, evaluating all options to ensure a transition to a cleaner, secure, affordable energy future. It is expected that a Green Paper will be prepared for public consultation, followed by the White Paper being finalised in Q4 2027.
 
-### **5.4** **Further** **Actions**
+## 5.4 Further Actions
 
-#### **Table 5.4** **–****New Actions to Support Delivery in Sector for the period 2026-2030**
+### Table 5.4 –New Actions to Support Delivery in Sector for the period 2026-2030
 
 **(Actions in bold appear in the Annex)**
 
@@ -160,9 +160,7 @@ The White Paper will have a twenty-five-year horizon and will encompass the secu
 | EL/26/10 | Address Fault Ride Through in the updated Operational Policy Roadmap to 2035. |
 | EL/26/11 | Procure Long Duration Energy Storage (LDES). |
 | EL/26/12 | Enable Maximum Export Capacity (MEC) Sharing for Hybrid Co-located Sites. |
-
 | EL/26/13 | Publish Assessment and Roadmap to Delivery of Integrated/Cross-charging Hybrid Units. |
-| --- | --- |
 | EL/26/14 | Energise the Celtic Interconnector. |
 | EL/26/15 | Introduce legislation to allow for privately owned electricity wires. |
 | EL/26/16 | Submit to Government a delivery plan to develop a regulatory framework and supporting policy measures for privately owned electricity wires for approval. |

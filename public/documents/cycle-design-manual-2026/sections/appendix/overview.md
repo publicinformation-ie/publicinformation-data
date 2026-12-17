@@ -2,7 +2,7 @@
 
 ## **LEGEND:** Footpath Cycletrack Cycle Lane Shared Greenway Carriageway Verge
 
-## **Typical layouts for cycle infrastructure**
+## Typical layouts for cycle infrastructure
 
 This appendix contains the typical layouts for cycle infrastructure referred to throughout the manual. The layouts should be read in conjunction with the relevant text within the manual. Each layout also contains important notes which need to be considered when designing the relevant infrastructure.
 
@@ -31,7 +31,6 @@ The legend opposite indicates the colours used for recurring elements throughout
 | TL201A Island Bus Stop – One-way cycle facility | 218 |
 | TL201B Island Bus Stop – Two-way cycle facility | 219 |
 | TL202A Shared Bus Stop Landing Zone – One-way cycle facility | 220 |
-|  |  |
 
 TL201A Island Bus Stop – One-way cycle facility 218 TL201B Island Bus Stop – Two-way cycle facility 219 TL202A Shared Bus Stop Landing Zone – One-way cycle facility 220 TL202B Shared Bus Stop Landing Zone – Two-way cycle facility 221
 

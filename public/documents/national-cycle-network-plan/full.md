@@ -11,14 +11,14 @@ Source: https://assets.gov.ie/static/documents/national-cycle-network-plan-repor
 ![](assets/p001-f01.webp)
 ![](assets/p001-f02.webp)
 
-#### **National Cycle Network Plan**
+#### National Cycle Network Plan
 
 Report 2023
 
 ![](assets/p001-f03.webp)
 ![](assets/p002-f01.webp)
 
-#### **Acknowledgements**
+#### Acknowledgements
 
 The National Cycle Network (NCN) Plan was prepared by Transport Infrastructure Ireland (TII), supported by AECOM Ltd, on behalf of the Department of Transport.
 
@@ -28,7 +28,7 @@ The project team would also like to acknowledge the inputs from the various stak
 
 ![](assets/p003-f01.webp)
 
-#### **Foreword**
+#### Foreword
 
 ![](assets/p003-f02.webp)
 
@@ -100,7 +100,7 @@ Eamon Ryan TD, Minister for Transport
 
 ![](assets/p005-f01.webp)
 
-#### **Executive Summary**
+#### Executive Summary
 
 ##### Background
 
@@ -110,7 +110,7 @@ The development of a national-scale cycle network has taken on greater significa
 
 ##### NCN Plan
 
-The planned NCN, presented below, links cities and towns of over 5,000 people with a safe, connected and inviting cycle network. One of the most ambitious and wide-reaching infrastructure plans in the history of the State, the proposed cycle network of approximately 3,500km will connect more than 200 settlements and 2.8m1 people. The NCN will link to destinations such as transport hubs, centres of education, centres of employment, leisure, and tourist destinations with the intention of facilitating greater cycling and walking amongst students, leisure users, tourists, and commuters alike.
+The planned NCN, presented below, links cities and towns of over 5,000 people with a safe, connected and inviting cycle network. One of the most ambitious and wide-reaching infrastructure plans in the history of the State, the proposed cycle network of approximately 3,500km will connect more than 200 settlements and 2.8m<sup>1</sup> people. The NCN will link to destinations such as transport hubs, centres of education, centres of employment, leisure, and tourist destinations with the intention of facilitating greater cycling and walking amongst students, leisure users, tourists, and commuters alike.
 
 As well as contributing to Ireland's commitments to sustainability and decarbonisation, successful implementation of the NCN Plan will provide many benefits for cyclists and communities across Ireland, including:
 
@@ -125,7 +125,7 @@ The NCN aligns with the NTA's CycleConnects programme of urban and county-level 
 
 The NCN Plan complements other networks and establishes a core spine of infrastructure to encourage further development of cycling projects in the future, thereby optimising the potential for people to cycle as part of their daily activities, such as travel to work or education.
 
-1 Based on the 2016 Census
+<sup>1</sup> Based on the 2016 Census
 
 ![](assets/p006-f01.webp)
 ![](assets/p006-f02.webp)
@@ -149,7 +149,7 @@ Successful delivery of the NCN will rely on clear governance over its implementa
 
 At the outset of the plan development, a vision and set of key objectives were developed, informed by a comprehensive policy review and stakeholder consultation.
 
-The vision of the NCN Plan is to "*Develop a safe, connected, and inviting cycle network between urban* *areas and key destinations to achieve accessible, sustainable, and high-quality routes that will help to* *reduce the carbon impact of transport and promote a healthy and inclusive society.*"
+The vision of the NCN Plan is to "*Develop a safe, connected, and inviting cycle network between urban areas and key destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce the carbon impact of transport and promote a healthy and inclusive society.*"
 
 The NCN Plan objectives, presented below, were developed to deliver the vision of the NCN, ensure consistency with national and regional policy objectives and provide a framework for assessing network corridor options and the impact of the NCN.
 
@@ -249,7 +249,7 @@ A preliminary framework has been developed to provide a structure to monitor the
 
 ![](assets/p013-f01.webp)
 
-#### **1** **Introduction**
+#### 1 Introduction
 
 In 2021, following request from the Minister for Transport, Transport Infrastructure Ireland (TII), on behalf of the Department of Transport, initiated a project to develop a plan for a new National Cycle Network (NCN). TII's remit included the development of a plan for an inter-urban cycle network (incorporating the regional and national greenways network, as appropriate), with a view to facilitating greater cycling and walking amongst leisure users, tourists, and commuters. The development of a national-scale cycle network has taken on greater significance in the context of national policies which recognise Ireland's declaration of a Climate Emergency in 2019. In particular, the State's legally binding commitment under the Climate Action and Low Carbon Development (Amendment) Act 2021 to pursue and achieve a target of net-zero greenhouse gas emissions no later than 2050 (i.e. our National Climate Objective). This is further emphasised by the carbon budget programme and sectoral emissions ceilings established by Government to ensure 51% GHG emissions abatement by 2030.
 
@@ -257,7 +257,7 @@ In line with these national commitments, the Climate Action Plan 2023 highlights
 
 To support these targets, the NCN Plan has been designed to connect urban areas to each other and to strategic destinations (including transport hubs, centres of education, centres of employment, leisure destinations, and tourist destinations). Its development has been informed by an understanding of future users needs through an iterative process of consultation and collaboration with relevant stakeholders and delivery partners; particularly the Department of Transport (DoT), the National Transport Authority (NTA), and local authorities, and through consultation with other key stakeholders and with the public.
 
-#### **1.1** **NCN Scoping Study**
+##### 1.1 NCN Scoping Study
 
 A National Cycle Network Scoping Study undertaken by the National Roads Authority (now TII) in 2010 identified and mapped a proposed national cycle network. The study involved detailed engagement with numerous stakeholders and local authorities nationally and proposed national cycling route corridors. The approach and findings of this study provide valuable insights which are still applicable.
 
@@ -265,7 +265,7 @@ As part of the development of the NCN Plan, a review of the 2010 National Cycle 
 
 The purpose of the 2010 Scoping Study was to outline the reasoning behind selecting specific route corridors in the 2010 proposed NCN. The study included a route corridor assessment and proposed network, illustrated in Figure 1.1. The study outlined the following vision for a National Cycling Network:
 
-"*Develop a National Cycle Network that will allow users to cycle between the main urban areas* *throughout the country. The network will be built to best practice standard, follow routes that maximise* *the number of potential users and its attractiveness to users, facilitate access for all, and ensure that* *short and long trips can be engaged in. The routes will, where possible, avail of existing routes and State**owned lands, share use with walking and form the basis for linkages to more comprehensive rural and* *urban local networks*".
+"*Develop a National Cycle Network that will allow users to cycle between the main urban areas throughout the country. The network will be built to best practice standard, follow routes that maximise the number of potential users and its attractiveness to users, facilitate access for all, and ensure that short and long trips can be engaged in. The routes will, where possible, avail of existing routes and Stateowned lands, share use with walking and form the basis for linkages to more comprehensive rural and urban local networks*".
 
 Although the scope and structure of the NCN Scoping Study and the NCN Plan do not match precisely, many of the elements from the Scoping Study have an equivalent element in the NCN Plan, as summarised in Table 1.1. Comparison between the various elements illustrates a high-level of compatibility between the 2010 Scoping Study and the current NCN Plan. Both aim to attract as many leisure cyclists and commuters as possible, maximising the extent of off-road facilities, while utilising as much existing infrastructure as possible.
 
@@ -316,7 +316,7 @@ The Project Management Team was led by TII and supported by AECOM in day-to-day 
 ![](assets/p017-f01.webp)
 ![Figure 1.2: Project Governance Structure](assets/p017-f02.webp)
 
-#### **1.3** **Methodology**
+#### 1.3 Methodology
 
 The methodology for developing the NCN Plan consisted of a five-stage process, summarised in Figure 1.3 and outlined in further detail in Table 1.2. The approach incorporated multiple elements to provide key inputs, reference points and evidence to inform the development of the final plan, including:
 
@@ -359,7 +359,7 @@ Proactive and early engagement with stakeholders is a vital aspect of strategic 
 Stakeholder mapping incorporates steps one and two above. Following the identification of appropriate stakeholders, their respective needs were catalogued within a stakeholder register. Stakeholders were categorised as shown in Table 1.3 to reflect the different levels of engagement, as follows:
 
 - Delivery partners These stakeholders will be instrumental in the development of the NCN through direct approval, funding, oversight and/or implementation. These stakeholders are included in the project governance structure and were engaged in monthly meetings.
-  - *Note: The Department of Transport was represented in both the Project Board and the Advisory*  *Group. Due to its role in funding the NCN and developing various active travel policies, it was both the*  *Project Approver and a Delivery Partner.*
+  - *Note: The Department of Transport was represented in both the Project Board and the Advisory Group. Due to its role in funding the NCN and developing various active travel policies, it was both the Project Approver and a Delivery Partner.*
 - Engaged parties These stakeholders had a specific role or interest in the development of cycling infrastructure and were critically important in developing the plan. Engagement commenced during the data collection phase of the project through stakeholder workshops and continued throughout the project. Engagement with this group initially focused on sharing approaches to project delivery and project objectives, as well as receiving data and information regarding existing and planned cycle and other relevant infrastructure from stakeholders. A series of workshops were also held during the network development phase of the project to solicit input and feedback at key stages (see Section 4, Network Development for further information regarding these workshops).
 - Interested parties These stakeholders were identified as having an interest in the outcome of the NCN Plan and cycle infrastructure in Ireland more broadly. Engagement was primarily done during Stage 4 Public Consultation, via written notifications and submissions.
 
@@ -453,7 +453,7 @@ Both assessments were prepared and submitted to the relevant authorities for rev
 
 ![](assets/p024-f01.webp)
 
-#### **2** **Background Research**
+#### 2 Background Research
 
 The development of the NCN Plan was underpinned by a comprehensive data collection exercise. This section summarises the data collection, background research and analysis undertaken to inform development of the NCN Plan including:
 
@@ -471,15 +471,15 @@ The development of the NCN Plan was underpinned by a comprehensive data collecti
 The literature review also revealed key insights about recent cycling trends in Ireland, as summarised below.
 
 - The volume of people walking and cycling in Ireland has increased dramatically in recent years due to a combination of improved infrastructure (43km of new protected cycle routes added between 2019-2021 in Dublin alone), peoples increased awareness of the health and environmental benefits and as a result of the uptake in these modes following the 'enforced' introduction to new users during COVID-19.
-- Between 2019 and 2021 the number of annual cycling trips in Dublin increased from 86.6 million to 90.2 million (4%). Combined with walking trips this takes 330,000 cars off the road every day in the Dublin Metropolitan Area across Dublin, according to the 2021 Walking and Cycling Index 2
-- 64% of adult residents walk 5 or more days a week and 25% of adults cycle at least once a week.3
-- Approximately 3% of commuters cycled to work in 20163 , although cycling to work has become more popular increasing by 43% from 2011 to 2016.
-- 57,000 people commuted via a cycle in Ireland in 2016, with a further 10,700 cycling to third level institutions. There is likely potential for increased levels of cycle commuting as nearly 75% of people surveyed as part of one of the research papers above said they would consider cycling to a new job if 'off road' cycle spaces were available (Caulfield, Brick et. al, 2012). Recent surveys suggest that 71% of residents support building cycle tracks physically separated from traffic and pedestrians even where that means less room for other traffic3
+- Between 2019 and 2021 the number of annual cycling trips in Dublin increased from 86.6 million to 90.2 million (4%). Combined with walking trips this takes 330,000 cars off the road every day in the Dublin Metropolitan Area across Dublin, according to the 2021 Walking and Cycling Index <sup>2</sup>
+- 64% of adult residents walk 5 or more days a week and 25% of adults cycle at least once a week.<sup>3</sup>
+- Approximately 3% of commuters cycled to work in 2016<sup>3</sup> , although cycling to work has become more popular increasing by 43% from 2011 to 2016.
+- 57,000 people commuted via a cycle in Ireland in 2016, with a further 10,700 cycling to third level institutions. There is likely potential for increased levels of cycle commuting as nearly 75% of people surveyed as part of one of the research papers above said they would consider cycling to a new job if 'off road' cycle spaces were available (Caulfield, Brick et. al, 2012). Recent surveys suggest that 71% of residents support building cycle tracks physically separated from traffic and pedestrians even where that means less room for other traffic<sup>3</sup>
 - The distance travelled to work also influences a person's ability or willingness to switch to a cycle commute. In 2016, the average commute was 15km, an increase of 0.3km from 2011. Between 2011 and 2016, there was a rise of 10% of people that commuted 25km or more to work.
 - Although only 3% of people in Ireland use cycling as their main form of transport (less than the EU average of 14%), 10% cycle regularly (Sport Ireland, 2019). This figure includes recreational cyclists who generally cycle longer distances than commuters.
-- The Walking and Cycling Index 2021 survey found that 65% of people would find traffic-free routes away from roads useful to help them cycle more, 63% would find cycle tracks, physically separated from traffic and pedestrians useful to help them cycle more, 64% would like more signposted local cycle routes along quieter streets and 57% want better links with public transport3 . 71% of
+- The Walking and Cycling Index 2021 survey found that 65% of people would find traffic-free routes away from roads useful to help them cycle more, 63% would find cycle tracks, physically separated from traffic and pedestrians useful to help them cycle more, 64% would like more signposted local cycle routes along quieter streets and 57% want better links with public transport<sup>3</sup> . 71% of
 
-2 https://www.nationaltransport.ie/planning-and-investment/transport-investment/active-travel-investmentprogramme/walking-and-cycling-index-2021/
+<sup>2</sup> https://www.nationaltransport.ie/planning-and-investment/transport-investment/active-travel-investmentprogramme/walking-and-cycling-index-2021/
 
 CSO Census data, 2016
 
@@ -488,7 +488,7 @@ CSO Census data, 2016
 ![](assets/p025-f01.webp)
 
 - residents supported building more physically separated on-road cycle tracks, even when this would mean less space for other road traffic.
-- In the same survey, people were asked that type of support would encourage them to cycle more: 59% cited improved access to shared cycle schemes, 28% cited improved access to a cargo bike, 36% mentioned improved access to electric bikes and 53% cited better access to bicycles3 . These all point towards the need to provide continued support to residents for the purchase of bicycles but also the need to enhance our shared micromobility networks.
+- In the same survey, people were asked that type of support would encourage them to cycle more: 59% cited improved access to shared cycle schemes, 28% cited improved access to a cargo bike, 36% mentioned improved access to electric bikes and 53% cited better access to bicycles<sup>3</sup> . These all point towards the need to provide continued support to residents for the purchase of bicycles but also the need to enhance our shared micromobility networks.
 
 ### Policy Review
 
@@ -527,7 +527,7 @@ As such, support and investment in sustainable mobility is a common action / pol
 
 ![](assets/p026-f01.webp)
 
-Sustainable Mobility Policy, the latter of which specifically notes that "*a strategic national cycle network* *will be identified, providing key inter-urban links and enabling the continued development and delivery* *of that network*".
+Sustainable Mobility Policy, the latter of which specifically notes that "*a strategic national cycle network will be identified, providing key inter-urban links and enabling the continued development and delivery of that network*".
 
 The importance of cycling in realising sustainable mobility targets/goals is reflected in many policy documents, including the Programme for Government (2020), Regional Spatial and Economic Strategies and Greater Dublin Area (and other regional cities) Transport Strategies. It is also reflected in the National Investment Framework for Transport Infrastructure (NIFTI) (2021), which places active travel at the top of its modal hierarchy. The objectives of the NCN Plan support and align with European, national, regional and local objectives.
 
@@ -581,27 +581,27 @@ The project team undertook a review of cycle network planning at a national leve
 
 #### Denmark
 
-Denmark has multiple types of cycle networks that were developed separately, with different purposes in mind, but which combine to create a comprehensive overall network. Two in particular are of interest to the NCN. National Cycle Routes are long routes (each over 200km) crossing the country north-south and east-west and primarily aimed at tourist and recreational cyclists. The Super Cycle Highways (Super Cykelstier), on the other hand, are primarily aimed at shorter trips and, in particular, commuters across the wider Copenhagen Region. The success of the Danish cycle networks is reflected in the fact that cycling accounts for 26% of trips under 5km and 16% of all trips throughout Denmark4 .
+Denmark has multiple types of cycle networks that were developed separately, with different purposes in mind, but which combine to create a comprehensive overall network. Two in particular are of interest to the NCN. National Cycle Routes are long routes (each over 200km) crossing the country north-south and east-west and primarily aimed at tourist and recreational cyclists. The Super Cycle Highways (Super Cykelstier), on the other hand, are primarily aimed at shorter trips and, in particular, commuters across the wider Copenhagen Region. The success of the Danish cycle networks is reflected in the fact that cycling accounts for 26% of trips under 5km and 16% of all trips throughout Denmark<sup>4</sup> .
 
 Key takeaways from a review of the planning of both networks were incorporated into the development of the NCN Plan, including:
 
 Complementary Networks – the examples from Denmark show how two separate cycle networks, the National Cycle Routes and the Super Cycle Highways, can combine to create a comprehensive network that caters for a variety of different trip lengths purposes, and integrate with wider networks, including quiet, rural etc.
 
-4 (Cycling Embassy of Denmark, 2018)
+<sup>4</sup> (Cycling Embassy of Denmark, 2018)
 
 14
 
 ![](assets/p028-f01.webp)
 
-*In a similar way, although* *the NCN has been developed to cater predominantly for longer-distance* *inter-urban travel, it will integrate with urban networks. As such, cooperation with the NTA's* *CycleConnects team was an ongoing feature of the Plans development, to ensure that both* *networks complemented each other.*
+*In a similar way, although the NCN has been developed to cater predominantly for longer-distance inter-urban travel, it will integrate with urban networks. As such, cooperation with the NTA's CycleConnects team was an ongoing feature of the Plans development, to ensure that both networks complemented each other.*
 
 - Stakeholder Cooperation several organisations contribute to the planning and delivery of the Danish cycle networks, including the Danish Cyclists' Federation, Cycling Embassy of Denmark, Danish Cycling Tourism, and the Municipal Cycling Council.
-  - *Similarly, the development of the NCN Plan has included regular engagement with a range of* *stakeholders (outlined previously in Section 1.4). Close engagement with a range of stakeholders* *will be a key element in the delivery of the network.*
+  - *Similarly, the development of the NCN Plan has included regular engagement with a range of stakeholders (outlined previously in Section 1.4). Close engagement with a range of stakeholders will be a key element in the delivery of the network.*
 - Use of and Integration with Existing Cycle Infrastructure Many parts of the Super Cycle Highway network were based on existing infrastructure which was upgraded. The first step was identifying what infrastructure was already in place, followed by identifying the gaps in infrastructure.
-  - *This approach was incorporated into the NCN Plan development, in particular through the inclusion* *of Objective 5.2 (as outlined in Section 3.2). Similar to the Danish example, a comprehensive* *inventory of existing cycling facilities in Ireland was also undertaken at the outset of the project* *(further detail is provided in Section 2.5).*
+  - *This approach was incorporated into the NCN Plan development, in particular through the inclusion of Objective 5.2 (as outlined in Section 3.2). Similar to the Danish example, a comprehensive inventory of existing cycling facilities in Ireland was also undertaken at the outset of the project (further detail is provided in Section 2.5).*
 - Integration with Transport Hubs Many of the Cycle Superhighways were built in coordination with the S-Train Network to give easy access to its stations. This allows users to cycle out and take the train home or cycle to another station if they don't want to change trains.
 
-*The proposed NCN incorporates rail transport hubs as secondary nodes (as outlined in Section 4).* *Connectivity with public transport was also a key consideration of the corridor options* *identification and assessment process.*
+*The proposed NCN incorporates rail transport hubs as secondary nodes (as outlined in Section 4). Connectivity with public transport was also a key consideration of the corridor options identification and assessment process.*
 
 #### UK
 
@@ -612,26 +612,26 @@ In the mid-90's, a renewed impetus and significant funding saw a push to vastly 
 Key takeaways from a review of the planning and implementation of the UK NCN were incorporated into the development of the NCN Plan, including:
 
 - Safety and Accessibility In 2018 Sustrans completed a detailed review of the entire network (Paths for Everyone). This review concluded that vast sections of the network were of 'poor' or 'very poor' standard. Following this, two strategic priorities were identified. Strategic Priority 1 aims to make the NCN safer for everyone by making more of the NCN traffic-free. Strategic Priority 2 aims to make the NCN accessible for everyone.
-  - *These lessons learned show the importance of safety and universal design, concepts which have* *been incorporated into both the vision and objectives of the NCN Plan (outlined in Section 3).*
+  - *These lessons learned show the importance of safety and universal design, concepts which have been incorporated into both the vision and objectives of the NCN Plan (outlined in Section 3).*
 - Prioritise Quality over Quantity Although the UK NCN expanded significantly from the mid-90s, the 2018 Sustrans review highlighted that significant proportions of the network were of 'poor' or 'very poor' quality. This was attributed to a 'rush for miles' that occurred as a result of a fresh impetus around network development and funding. This led to Sustrans removing the NCN classification from significant proportions of the network due to them not reaching the new standards set by the 2018 review.
 
-*The development of the NCN Plan has therefore placed an emphasis on providing high quality* *infrastructure, with standards for the type of infrastructure considered appropriate investigated and* *determined, as summarised in Section 7.3.*
+*The development of the NCN Plan has therefore placed an emphasis on providing high quality infrastructure, with standards for the type of infrastructure considered appropriate investigated and determined, as summarised in Section 7.3.*
 
 ![](assets/p029-f01.webp)
 
 Integration with Local Networks - Although the UK NCN spans the entire length of the country, there is a lack of integration with local networks. For example, the 'Bee Network' (Greater Manchester's cycle network) has no connections with the greater NCN*.*
 
-*As outlined previously, the NCN has been developed to integrate with urban networks, to ensure* *connectivity from urban centre to urban centre, as well as route continuity.*
+*As outlined previously, the NCN has been developed to integrate with urban networks, to ensure connectivity from urban centre to urban centre, as well as route continuity.*
 
 #### Hungary
 
 Hungary's cycle infrastructure was previously developed on an ad hoc basis with isolated developments across the country. The recently developed Cycle Route Network (CRN) plan aims to provide a more coherent network across four specific route types: European, National, Regional and Local. Although the specific route types differ, the goal of producing a coherent network from dispersed ad hoc facilities mirrors that of the NCN Plan. Key takeaways from a review of the planning and implementation (to date) of the CRN were incorporated into the development of the NCN Plan, including:
 
 - Corridor Development the element of Hungary's CRN of most relevance to the Irish NCN is the national core network. This network is identified at a corridor level – corridors are 25km wide bands within which the final route must adhere.
-  - *A similar approach has been taken to the development of the NCN, although the corridors used for* *the NCN are not nearly as wide with final route subject to design and environmental assessment.*
+  - *A similar approach has been taken to the development of the NCN, although the corridors used for the NCN are not nearly as wide with final route subject to design and environmental assessment.*
 - Monitoring The CRN is constantly being upgraded and improved. Fifty-one automatic counters are set up in Hungary in the countryside alone with more being implemented in urban areas. Manual counting is also conducted annually at 100-150 points throughout the country. The counters help indicate trends and aid in route selection for urban planners.
 
-*The establishment of a framework for ongoing monitoring, evaluation and learning has been* *identified as essential to measuring the success of the NCN, and to identify areas that may require* *improvement.*
+*The establishment of a framework for ongoing monitoring, evaluation and learning has been identified as essential to measuring the success of the NCN, and to identify areas that may require improvement.*
 
 ### Market Research
 
@@ -653,19 +653,19 @@ A nationally representative survey was undertaken to gain a better understanding
 
 ![](assets/p031-f01.webp)
 
-#### **3** **NCN Plan - Vision and Objectives**
+#### 3 NCN Plan - Vision and Objectives
 
 ### NCN Plan Vision
 
 *Pages 31–32*
 
-#### **3.1** **NCN Plan Vision**
+#### 3.1 NCN Plan Vision
 
 Developing a coherent and connected NCN has the potential to improve people's health and reduce the negative environmental impacts associated with private car use. By encouraging more people to choose active travel options, such as walking, cycling, and wheeling, it can help to reduce greenhouse gas emissions, air pollution, and traffic congestion. These benefits can result in a cleaner, healthier, and more sustainable environment for everyone. Therefore, the need for the development of a coherent and connected NCN Plan is identified as a way to promote active travel and improve the environment.
 
 The vision of the NCN Plan is to:
 
-"*Develop a safe, connected, and inviting cycle network between urban areas and key destinations to*  *achieve accessible, sustainable, and high-quality routes that will help to reduce the carbon impact of*  *transport and promote a healthy and inclusive society.*"
+"*Develop a safe, connected, and inviting cycle network between urban areas and key destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce the carbon impact of transport and promote a healthy and inclusive society.*"
 
 The NCN will link cities and towns of over 5,000 people with a safe, connected and inviting cycle network. The plan will also see the creation of cycle routes to destinations such as transport hubs, centres of education, centres of employment, leisure, and tourist destinations. Where possible, it will optimise the potential for people to cycle as part of their daily activities, such as work or educational commuting. It will also integrate with existing and proposed cycle infrastructure. Both road safety, and the safety and security of users, will be central to the development of the NCN.
 
@@ -680,7 +680,7 @@ The NCN will help to facilitate Action 232 of CAP 2021, which specifically calls
 
 *Pages 32–34*
 
-#### **3.2** **NCN Plan Objectives**
+#### 3.2 NCN Plan Objectives
 
 The NCN Plan has been developed in the context of a set of project objectives agreed by TII and key stakeholders including the DoT, NTA and CCMA.
 
@@ -725,7 +725,7 @@ Table 3.1: NCN Plan Objectives
 
 ![](assets/p035-f01.webp)
 
-#### **4** **Network Development**
+#### 4 Network Development
 
 Development of the NCN corridors was based on an iterative process, summarised in Figure 4.1 and outlined in detail in this section.
 
@@ -756,43 +756,43 @@ Table 4.1: Primary NCN Nodes
 
 | Primary NCN Nodes | Basis for inclusion |
 | --- | --- |
-| Armagh | NI connection point close to border (may depend on NI greenway strategy) | |
-| Athlone | >20,000 population | |
-| Balbriggan | >20,000 population | |
+| Armagh | NI connection point close to border (may depend on NI greenway strategy) |
+| Athlone | >20,000 population |
+| Balbriggan | >20,000 population |
 | Ballina | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
-| Bray | >20,000 population | |
+| Bray | >20,000 population |
 | Carlow | >20,000 population |
 | Castlebar | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
 | Cavan | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
-| Celbridge | >20,000 population | |
-| Cork | >20,000 population | |
-| Derry | NI connection point close to border (may depend on NI greenway strategy) | |
-| Drogheda | >20,000 population | |
-| Dublin | >20,000 population | |
-| Dundalk | >20,000 population | |
-| Ennis | >20,000 population | |
-| Enniskillen | NI connection point close to border (may depend on NI greenway strategy) | |
-| Galway | >20,000 population | |
-| Kilkenny | >20,000 population | |
+| Celbridge | >20,000 population |
+| Cork | >20,000 population |
+| Derry | NI connection point close to border (may depend on NI greenway strategy) |
+| Drogheda | >20,000 population |
+| Dublin | >20,000 population |
+| Dundalk | >20,000 population |
+| Ennis | >20,000 population |
+| Enniskillen | NI connection point close to border (may depend on NI greenway strategy) |
+| Galway | >20,000 population |
+| Kilkenny | >20,000 population |
 
 | Primary NCN Nodes | Basis for inclusion |
 | --- | --- |
 | Letterkenny | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
-| Limerick | >20,000 population | |
+| Limerick | >20,000 population |
 | Longford | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
-| Mullingar | >20,000 population | |
-| Naas | >20,000 population | |
-| Navan | >20,000 population | |
-| Newbridge | >20,000 population | |
-| Newry | NI connection point close to border (may depend on NI greenway strategy) | |
-| Omagh | NI connection point close to border (may depend on NI greenway strategy) | |
-| Portlaoise | >20,000 population | |
+| Mullingar | >20,000 population |
+| Naas | >20,000 population |
+| Navan | >20,000 population |
+| Newbridge | >20,000 population |
+| Newry | NI connection point close to border (may depend on NI greenway strategy) |
+| Omagh | NI connection point close to border (may depend on NI greenway strategy) |
+| Portlaoise | >20,000 population |
 | Sligo | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
-| Strabane | NI connection point close to border (may depend on NI greenway strategy) | |
-| Swords | >20,000 population | |
-| Tralee | >20,000 population | |
-| Waterford | >20,000 population | |
-| Wexford | >20,000 population | |
+| Strabane | NI connection point close to border (may depend on NI greenway strategy) |
+| Swords | >20,000 population |
+| Tralee | >20,000 population |
+| Waterford | >20,000 population |
+| Wexford | >20,000 population |
 | Wicklow | >10,000 but less than 20,000 population but largest town in a sparsely populated region |
 
 ![](assets/p037-f01.webp)
@@ -802,50 +802,50 @@ Table 4.1: Primary NCN Nodes
 | Secondary | Basis for inclusion |
 | --- | --- |
 | Nodes |  |
-| MacDonagh Station Kilkenny | Rail transport hub | | |
-| Malahide | >10,000 population | | |
-| Mallow | >10,000 population | | |
-| Maynooth | >10,000 population | | |
-| Middleton | >10,000 population | | |
-| Monaghan | >5000 but less than 10,000 population but largest town in the region | |
-| Mullingar station | Rail transport hub | |
-| Sallins & Naas station | Rail transport hub | |
-| Newbridge station | Rail transport hub | |
-| O Hanrahan Station Wexford | Rail transport hub | |
-| Plunkett Station Waterford | Rail transport hub | |
-| Port of Cork | Facilitates passenger ferries / cruise ships | |
+| MacDonagh Station Kilkenny | Rail transport hub |
+| Malahide | >10,000 population |
+| Mallow | >10,000 population |
+| Maynooth | >10,000 population |
+| Middleton | >10,000 population |
+| Monaghan | >5000 but less than 10,000 population but largest town in the region |
+| Mullingar station | Rail transport hub |
+| Sallins & Naas station | Rail transport hub |
+| Newbridge station | Rail transport hub |
+| O Hanrahan Station Wexford | Rail transport hub |
+| Plunkett Station Waterford | Rail transport hub |
+| Port of Cork | Facilitates passenger ferries / cruise ships |
 | Port of Waterford | Facilitates passenger ferries / cruise ships |
-| Portlaoise Station | Rail transport hub | |
-| Roscommon | >5,000 but less than 10,000 population but largest town in the region | |
-| Rosslare Europort | Facilitates passenger ferries / cruise ships | |
+| Portlaoise Station | Rail transport hub |
+| Roscommon | >5,000 but less than 10,000 population but largest town in the region |
+| Rosslare Europort | Facilitates passenger ferries / cruise ships |
 | Shannon Airport | Transport hub |
 | Skerries | >10,000 population |
-| Thurles | >5,000 but less than 10,000 population but largest town in a sparsely populated region | |
-| Tramore | >10,000 population | | |
+| Thurles | >5,000 but less than 10,000 population but largest town in a sparsely populated region |
+| Tramore | >10,000 population |
 | Tullamore | >10,000 population |
-| Westport Station | Rail transport hub | |
-| Wicklow station | Rail transport hub | |
+| Westport Station | Rail transport hub |
+| Wicklow station | Rail transport hub |
 
 | Secondary Nodes | Basis for inclusion |
 | --- | --- |
 | Arklow | >10,000 population |
-| Ashbourne | >10,000 population | |
-| Athlone station | Rail transport hub | |
-| Balbriggan station | Rail transport hub | |
-| Ballina Station | Rail transport hub | | |
-| Bettystown | >10,000 population | |
-| Carlow station | Rail transport hub | |
-| Carrigaline | >10,000 population | |
-| Castlebar station | Rail transport hub | |
-| Ceannt Station Galway | Rail transport hub | |
-| Clonmel | >10,000 population | |
+| Ashbourne | >10,000 population |
+| Athlone station | Rail transport hub |
+| Balbriggan station | Rail transport hub |
+| Ballina Station | Rail transport hub |
+| Bettystown | >10,000 population |
+| Carlow station | Rail transport hub |
+| Carrigaline | >10,000 population |
+| Castlebar station | Rail transport hub |
+| Ceannt Station Galway | Rail transport hub |
+| Clonmel | >10,000 population |
 | Cobh | >10,000 population |
-| Connolly Station | Rail transport hub | |
+| Connolly Station | Rail transport hub |
 | Cork Airport | Transport hub |
 | Dublin Airport | Transport hub |
-| Dublin Port | Facilitates passenger ferries / cruise ships | |
-| Dun Laoghaire Harbour | Facilitates passenger ferries / cruise ships | | |
-| Ennis station | Rail transport hub | |
+| Dublin Port | Facilitates passenger ferries / cruise ships |
+| Dun Laoghaire Harbour | Facilitates passenger ferries / cruise ships |
+| Ennis station | Rail transport hub |
 | Enniscorthy | >10,000 population |
 | Galway Harbour | Facilitates passenger ferries / cruise ships |
 | Greystones | >10,000 population |
@@ -855,7 +855,7 @@ Table 4.1: Primary NCN Nodes
 | Leixlip | >10,000 population |
 | Longford Station | Rail transport hub |
 | MacBride Station Drogheda | Rail transport hub |
-| MacDiarmada Station Sligo | Rail transport hub | |
+| MacDiarmada Station Sligo | Rail transport hub |
 
 ![](assets/p038-f01.webp)
 
@@ -960,7 +960,7 @@ Feedback from public consultation was incorporated during finalisation of the NC
 
 ![](assets/p044-f01.webp)
 
-#### **5** **Feedback on NCN Proposals**
+#### 5 Feedback on NCN Proposals
 
 As outlined in Section 4, a five-week public consultation process was undertaken on the emerging NCN to determine the public view on the identified nodes and corridors. The overall sentiment of feedback received was supportive of the proposed NCN and the development of additional cycle infrastructure. The main points raised by the submissions received, which were used to finalise the proposed network, are outlined below.
 
@@ -1026,13 +1026,13 @@ The feedback received validated both the approach taken to developing the networ
 
 ![](assets/p047-f01.webp)
 
-#### **6** **National Cycle Network**
+#### 6 National Cycle Network
 
-##### **6.1** **Overview**
+##### 6.1 Overview
 
-The final network after the consideration of the public consultation feedback is presented in Figure 6.1. The network is composed of 85 corridors across a network of approximately 3,500km in length and connects to over 200 settlements with a combined population of over 2.8million people5 . With 80% of houses and 89% of jobs located within 5km of the network6 the network provides an excellent level of connectivity nationally.
+The final network after the consideration of the public consultation feedback is presented in Figure 6.1. The network is composed of 85 corridors across a network of approximately 3,500km in length and connects to over 200 settlements with a combined population of over 2.8million people<sup>5</sup> . With 80% of houses and 89% of jobs located within 5km of the network<sup>6</sup> the network provides an excellent level of connectivity nationally.
 
-Figure 6.2 shows the final NCN integrated with both existing and planned cycle networks and infrastructure including: planned national and regional greenways7 , Eurovelo 1, Eurovelo 2 and Planned Northern Ireland greenways.
+Figure 6.2 shows the final NCN integrated with both existing and planned cycle networks and infrastructure including: planned national and regional greenways<sup>7</sup> , Eurovelo 1, Eurovelo 2 and Planned Northern Ireland greenways.
 
 The current status of the network is as follows:
 
@@ -1049,11 +1049,11 @@ Table 6.1: Length of NCN by Current Status
 | Remaining (i.e., neither existing cycle infrastructure nor proposed / planned greenway) | 2,150 |
 | Total length | 3,500 |
 
-5 Based 2016 Census
+<sup>5</sup> Based 2016 Census
 
 6 Based on GeoDirectory Q4 2021 and 2016 POWSCAR respectively
 
-7 Note: Illustrated routes are indicative. Final Greenway routes have not yet been determined.
+<sup>7</sup> Note: Illustrated routes are indicative. Final Greenway routes have not yet been determined.
 
 ![](assets/p048-f01.webp)
 ![Figure 6.1 Preferred Corridors for NCN Post Public Consultation](assets/p048-f02.webp)
@@ -1086,14 +1086,14 @@ Investing in cycling infrastructure offers a high return on investment. For exam
 
 ![](assets/p051-f01.webp)
 
-delivers benefits of 13 to 35 times the cost8 . In New Zealand, transport planners estimate that money spent of cycling infrastructure delivers benefits of between 10 to 25 times the costs9 .
+delivers benefits of 13 to 35 times the cost<sup>8</sup> . In New Zealand, transport planners estimate that money spent of cycling infrastructure delivers benefits of between 10 to 25 times the costs<sup>9</sup> .
 
-- Cycle tourism will add to the economic benefits of cycling. As an Irish precedent, a survey of users of the Waterford Greenway showed that 68% of the respondents that lived outside of Waterford said that the Greenway was the main reason for their visit, while a further 20% said it was "somewhat important". Of the respondents who had accommodation costs, it averaged €106 per night, while the average spend on food drink and bike hire of users sampled was €16.90 per day11. This expenditure will support local businesses that are likely to develop around the NCN providing services for users such as coffee shops, restaurants, bicycle rental and bicycle repair, all of which will contribute to the local economy.
-- The European Cycling Federation estimates that cycling tourism is worth approximately €44 million to the European economy, higher than that of the cruise ship tourism12. International cycle tourism represents only a small proportion of tourism in Ireland at present, however, this sector may grow particularly with growth of the cycle network facilitating movement between key nodes and tourism destinations.
-- Encouraging more active modes of travel using safe infrastructure has benefits including reducing the risk of disease and enhancing mental health. The health benefits from cycling have also been associated with increased productivity. In Copenhagen, residents who cycle have requested 1.1 million fewer sick days which is approximately 2 fewer sick days per resident. Similarly, children travelling to school by bicycle are likely to have greater concentration13 .
-- Environmental benefits can be achieved even for small changes in behaviour. A study of 2,000 urban dwellers across Europe has shown that switching from car to bike for one trip, just one day per week, resulted in a reduced carbon footprint of about 0.5 tonnes over the year14. Therefore, investing in the NCN to provide safer connections between amenities and urban settings, has the potential to result in small, but cumulatively significant, changes in behaviour of the 2.8 million people that will be living close by.
+- Cycle tourism will add to the economic benefits of cycling. As an Irish precedent, a survey of users of the Waterford Greenway showed that 68% of the respondents that lived outside of Waterford said that the Greenway was the main reason for their visit, while a further 20% said it was "somewhat important". Of the respondents who had accommodation costs, it averaged €106 per night, while the average spend on food drink and bike hire of users sampled was €16.90 per day<sup>11</sup>. This expenditure will support local businesses that are likely to develop around the NCN providing services for users such as coffee shops, restaurants, bicycle rental and bicycle repair, all of which will contribute to the local economy.
+- The European Cycling Federation estimates that cycling tourism is worth approximately €44 million to the European economy, higher than that of the cruise ship tourism<sup>12</sup>. International cycle tourism represents only a small proportion of tourism in Ireland at present, however, this sector may grow particularly with growth of the cycle network facilitating movement between key nodes and tourism destinations.
+- Encouraging more active modes of travel using safe infrastructure has benefits including reducing the risk of disease and enhancing mental health. The health benefits from cycling have also been associated with increased productivity. In Copenhagen, residents who cycle have requested 1.1 million fewer sick days which is approximately 2 fewer sick days per resident. Similarly, children travelling to school by bicycle are likely to have greater concentration<sup>13</sup> .
+- Environmental benefits can be achieved even for small changes in behaviour. A study of 2,000 urban dwellers across Europe has shown that switching from car to bike for one trip, just one day per week, resulted in a reduced carbon footprint of about 0.5 tonnes over the year<sup>14</sup>. Therefore, investing in the NCN to provide safer connections between amenities and urban settings, has the potential to result in small, but cumulatively significant, changes in behaviour of the 2.8 million people that will be living close by.
 
-#### **6.3** **NCN Infrastructure Requirements**
+#### 6.3 NCN Infrastructure Requirements
 
 Safety was highlighted as a key concern during public and stakeholder consultation. While the NCN Plan does not include design for specific routes, the provision of a safe and attractive network that is fully accessible is included in the plan's vision statement. Design principles for the NCN to meet its objectives in relation to safety and accessibility were developed based on an assessment of both international and national standards and approaches.
 
@@ -1103,17 +1103,17 @@ In the development of the NCN Plan, cycle network design guidelines / requiremen
 
 Each of the policies and design guidelines examined include overarching goals, objectives and / or principles to assist planners / designers in their work. While the segregation of modes is prioritised in each country as a key element of providing safe cycle infrastructure, it is acknowledged that this is not
 
-*8*  *Transport for London, Economic Benefits of walking and Cycling.*
+*<sup>8</sup> Transport for London, Economic Benefits of walking and Cycling.*
 
-*9*  *Macmillian, A, Connors, J., Witten,. K, Kearns,. Rees, D., & Woodward, Alistair. (2014). The societal costs and benefits of* *commuter bicycling: Simulating the effects of specific policies under system dynamic modelling. Environmental Health* *Perspectives. 122(4).*
+*<sup>9</sup> Macmillian, A, Connors, J., Witten,. K, Kearns,. Rees, D., & Woodward, Alistair. (2014). The societal costs and benefits of commuter bicycling: Simulating the effects of specific policies under system dynamic modelling. Environmental Health Perspectives. 122(4).*
 
-*11* *AECOM,(2017). Waterford Greenway Intercept Survey 201. Baseline Survey Report.*
+*<sup>11</sup> AECOM,(2017). Waterford Greenway Intercept Survey 201. Baseline Survey Report.*
 
-*12* *Cycling worth €150 billion a year to the EU economy, says new report | road.cc*
+*<sup>12</sup> Cycling worth €150 billion a year to the EU economy, says new report | road.cc*
 
-*13* *The Danish cycling culture | Read why Danes bike everywhere (denmark.dk)*
+*<sup>13</sup> The Danish cycling culture | Read why Danes bike everywhere (denmark.dk)*
 
-*14* *Brand, C., Götschi, T., Dons, E., Gerike, R., Anaya-Boig, E., Avila-Palencia, I., ... & Nieuwenhuijsen, M. J. (2021). The climate change* *mitigation impacts of active travel: Evidence from a longitudinal panel study in seven European cities. Global environmental* *change, 67, 102224.*
+*<sup>14</sup> Brand, C., Götschi, T., Dons, E., Gerike, R., Anaya-Boig, E., Avila-Palencia, I., ... & Nieuwenhuijsen, M. J. (2021). The climate change mitigation impacts of active travel: Evidence from a longitudinal panel study in seven European cities. Global environmental change, 67, 102224.*
 
 ![](assets/p052-f01.webp)
 
@@ -1132,8 +1132,8 @@ The findings from the design case studies helped to inform the design principles
 A review to determine suitable cycle infrastructure types for the NCN also looked at approved cycle infrastructure in Ireland based on the following national guidance documents:
 
 - The NTA National Cycle Manual (cyclemanual.ie).
-- TII Design Standard "Rural Cycle way Design (Offline & Greenway).15
-- TII Advice Note "Provisions for Cyclists and Pedestrians on Type 2 and Type 3 single carriageway National Roads in rural areas".16
+- TII Design Standard "Rural Cycle way Design (Offline & Greenway).<sup>15</sup>
+- TII Advice Note "Provisions for Cyclists and Pedestrians on Type 2 and Type 3 single carriageway National Roads in rural areas".<sup>16</sup>
 
 The infrastructure types were considered in the context of the objectives of the NCN Plan and the findings of the design case studies to determine their suitability for use in the NCN. At this stage, a number of infrastructure types were deemed unsuitable and removed from consideration.
 
@@ -1144,9 +1144,9 @@ The infrastructure types, summarised in Table 6.2, are classified as:
 
 As well as traditional cycle infrastructure types, consideration has also been given to the potential use of "quiet" roads as part of the proposed network – existing roads where traffic volume and speed could be managed to provide a cycle friendly environment for cyclists. A separate study is being undertaken to produce a recommendation in regard to incorporating existing shared road space (i.e., "quiet" roads) into the proposed NCN and detailing the standard of potential interventions required for this type of facility, particularly in rural settings.
 
-15 https://www.tiipublications.ie/library/DN-GEO-03047-03.pdf
+<sup>15</sup> https://www.tiipublications.ie/library/DN-GEO-03047-03.pdf
 
-*16* *Although this advice note has been withdrawn, it is considered applicable for identifying the types of cycle infrastructure* *typically found on national roads in rural areas.*
+*<sup>16</sup> Although this advice note has been withdrawn, it is considered applicable for identifying the types of cycle infrastructure typically found on national roads in rural areas.*
 
 ![](assets/p053-f01.webp)
 
@@ -1199,9 +1199,9 @@ Safety was highlighted as a major issue by both stakeholders and members of the 
 
 *Pages 58–58*
 
-#### **7** **Implementation of the NCN Plan**
+#### 7 Implementation of the NCN Plan
 
-##### **7.1** **Overview**
+##### 7.1 Overview
 
 Throughout development of the NCN Plan, particularly in relation to benchmarking and stakeholder engagement, a number of key factors were identified which would support successful delivery of the NCN, as follows:
 
@@ -1312,11 +1312,11 @@ The NCN Plan has been developed to aid the coordination and consistency of the N
 
 ![](assets/p062-f01.webp)
 
-##### **7.5** **NCN Implementation Risks**
+#### 7.5 NCN Implementation Risks
 
 There is a range of potential issues that could either delay implementation of the NCN Plan, drive up programme cost, or ultimately compromise the prospects of implementation completely. Whichever entity is ultimately given responsibility for implementation of the NCN Plan will need to ensure that wider risks to the overall delivery programme are managed centrally. Furthermore, that each individual project should also have its own risk register, which will identify project-specific risks and associated mitigation measures.
 
-#### **7.6** **Environmental Assessment**
+#### 7.6 Environmental Assessment
 
 All future NCN projects will be subject to the planning and environmental processes before advancing to construction. In this regard, specific points identified in the SEA / AA for inclusion in the NCN Plan are outlined below.
 
@@ -1344,7 +1344,7 @@ In determining the final route alignment, new construction within 200m of Europe
 
 ![](assets/p064-f01.webp)
 
-#### **8** **Monitoring, Evaluation and Learning Framework**
+#### 8 Monitoring, Evaluation and Learning Framework
 
 Establishing a framework for ongoing NCN monitoring, evaluation and learning is essential to measuring the success of a cycle network and to identify areas that may require improvement. It is equally important to identify the most suitable monitoring methods.
 
@@ -1373,7 +1373,7 @@ The framework will contain the measures set out in the SEA Adoption Statement (A
 
 *Pages 64–67*
 
-#### **8.1** **Indicators and Measurements**
+#### 8.1 Indicators and Measurements
 
 Cycle networks and development agencies / authorities use various metrics to measure progress and identify success. Table 8.1 highlights some of these metrics that are published in various reports related to both cycle infrastructure and cycling trends. The purpose of this is to incorporate international best practices to inform the NCN KPIs. Common ongoing metrics include measuring total trips and modal
 
@@ -1415,7 +1415,7 @@ share, while pre- and post-intervention measurements aim to track the impact of 
 
 *Pages 67–193*
 
-##### **8.2** **Metrics**
+##### 8.2 Metrics
 
 Explicit measurable KPIs will be defined at the outset of each implementation phase. This section outlines a number of potential measures that could be considered, based on the Policy Objectives used in the development of the NCN Plan.
 
@@ -1431,25 +1431,25 @@ Explicit measurable KPIs will be defined at the outset of each implementation ph
 | Propose safe and accessible infrastructure that encourages modal shift and limits interactions with other vehicles. | Make-up of NCN: Percentage off-road, on-road, segregated, shared, etc. |
 | Percentage of NCN deemed to be fully accessible Demographic breakdown of users on routes focusing on accessibility |
 
-#### **Appendices**
+#### Appendices
 
-#### **Contents**
+#### Contents
 
-**Appendix A** **Policy & Literature Review** **Appendix B** **International Case Studie****s**
+**Appendix A Policy & Literature Review Appendix B International Case Studies**
 
-**Appendix C** **Public & Stakeholder Feedbac****k**
+**Appendix C Public & Stakeholder Feedback**
 
-**Appendix D** **Market Research Finding****s**
+**Appendix D Market Research Findings**
 
-**Appendix E** **Corridor Assessmen****t** **Appendix F** **SEA Screening Repor****t**
+**Appendix E Corridor Assessment Appendix F SEA Screening Report**
 
-**Appendix G** **SEA Environmental Repor****t** **Appendix H** **SEA Adoption Statemen****t** **Appendix I** **Natura Impact Statemen****t**
+**Appendix G SEA Environmental Report Appendix H SEA Adoption Statement Appendix I Natura Impact Statement**
 
 #### Appendix A
 
-#### **Policy and Literature Review**
+#### Policy and Literature Review
 
-##### **International Policy**
+##### International Policy
 
 ##### 2030 Agenda for Sustainable Development
 
@@ -1467,7 +1467,7 @@ The development of the NCN Plan strongly aligns with five SDGs, highlighted in F
 
 ![Figure A.1 : United Nations, Sustainable Development Goals (Source: www.un.org)](assets/p071-f01.webp)
 
-#### **European Policy**
+#### European Policy
 
 ##### European Union Sustainable and Smart Mobility Strategy (2020)
 
@@ -1479,9 +1479,9 @@ The Sustainable and Smart Mobility Strategy is structured around three key objec
 - Smart mobility: supporting sustainable choices by taking advantage of digitalisation and automation to achieve seamless, safe and efficient connectivity.
 - Resilient mobility: bouncing back from the COVID-19 pandemic by creating a Single European Transport Area that is affordable and accessible for all citizens and businesses with resilience against future crises and safety and security challenges.
 
-Implementation of a National Cycle Network is in line with a key element of the Strategy to make alternative sustainable mode choices available, as well as proposals to promote zero-emission mobility and to increase and improve public transport and infrastructure for walking and cycling along the TEN-T network.1
+Implementation of a National Cycle Network is in line with a key element of the Strategy to make alternative sustainable mode choices available, as well as proposals to promote zero-emission mobility and to increase and improve public transport and infrastructure for walking and cycling along the TEN-T network.<sup>1</sup>
 
-##### **National Policy**
+##### National Policy
 
 ##### Climate Action Plan 2023
 
@@ -1491,7 +1491,7 @@ Previous Climate Action Plan 2021 targets have been revised to meet this higher 
 
 An Annex to the plan outlines the specific actions to be taken to meet the targets outlined in the plan. Several actions are related to delivering cycling and walking infrastructure and encouraging an increased level of modal shift towards active travel and away from private car use, while Action TR/23/30 specifically calls for the advance rollout of the National Cycle and Greenway Networks. .
 
-1 Trans-European Transport Network (TEN-T) https://transport.ec.europa.eu/transport-themes/infrastructure-andinvestment/trans-european-transport-network-ten-t\_en
+<sup>1</sup> Trans-European Transport Network (TEN-T) https://transport.ec.europa.eu/transport-themes/infrastructure-andinvestment/trans-european-transport-network-ten-t\_en
 
 ##### Project Ireland 2040 National Planning Framework (NPF)
 
@@ -1510,8 +1510,8 @@ The Framework outlines a policy objective to improve accessibility between centr
 
 Development of the NCN Plan is also consistent with
 
-- National Policy Objective 27 (Pg. 82): "*Ensure the integration of safe and convenient alternatives to* *the car into the design of our communities, by prioritising walking and cycling accessibility to both* *existing and proposed developments and integrating physical activity facilities for all age*".
-- National Policy Objective 64 (129): "*Improve air quality and help prevent people being exposed to* *unacceptable levels of pollution in our urban and rural areas through integrated land use and spatial* *planning that supports public transport, walking and cycling as more favourable modes of transport* *to the private car*".
+- National Policy Objective 27 (Pg. 82): "*Ensure the integration of safe and convenient alternatives to the car into the design of our communities, by prioritising walking and cycling accessibility to both existing and proposed developments and integrating physical activity facilities for all age*".
+- National Policy Objective 64 (129): "*Improve air quality and help prevent people being exposed to unacceptable levels of pollution in our urban and rural areas through integrated land use and spatial planning that supports public transport, walking and cycling as more favourable modes of transport to the private car*".
 
 ##### Project Ireland 2040 National Development Plan 2021-2030
 
@@ -1521,7 +1521,7 @@ The NDP has been developed with a strong focus on climate action and the environ
 
 The NDP outlines a total public investment of €165 billion over the period 2021-2030. In a step-change in the approach towards funding active travel in Ireland, over the next 10 years, approximately €360 million per annum has been earmarked by the Government for investment in walking and cycling infrastructure in cities, towns and villages across the country, including Greenways.
 
-The NDP references the NCN Plan and highlights its role as a "*valuable resource in relation to active* *travel connectivity around Ireland*" (Pg. 84).
+The NDP references the NCN Plan and highlights its role as a "*valuable resource in relation to active travel connectivity around Ireland*" (Pg. 84).
 
 ##### Programme for Government: Our Shared Future (Programme for Government, 2020)
 
@@ -1539,7 +1539,7 @@ The National Sustainable Mobility Policy sets out a strategic framework to 2030 
 
 In line with the targets of the Climate Action Plan, the policy aims to deliver at least 500,000 additional daily active travel and public transport journeys by 2030 and a 10% reduction in the number of kilometres driven by emission producing cars.
 
-The overall vision outlined in the Policy is "*to connect people and places with sustainable mobility that* *is safe, green, accessible and efficient*". To this end, the policy is guided by three key principles, which are underpinned by ten high-level goals, as summarised in Figure A.3.
+The overall vision outlined in the Policy is "*to connect people and places with sustainable mobility that is safe, green, accessible and efficient*". To this end, the policy is guided by three key principles, which are underpinned by ten high-level goals, as summarised in Figure A.3.
 
 The NCN Plan is therefore consistent with the principles of the sustainable mobility policy and in particular, the following goals:
 
@@ -1557,7 +1557,7 @@ The NCN Plan is therefore consistent with the principles of the sustainable mobi
 
 Figure A.3 : National Sustainable Mobility Policy – Principles and Goals
 
-With specific reference to Goal 4, the policy notes that "*a strategic national cycle network will be* *identified, providing key inter-urban links and enabling the continued development and delivery of that* *network*". Development of the strategic NCN is Core Action 29 in the associated Action Plan.
+With specific reference to Goal 4, the policy notes that "*a strategic national cycle network will be identified, providing key inter-urban links and enabling the continued development and delivery of that network*". Development of the strategic NCN is Core Action 29 in the associated Action Plan.
 
 ##### National Investment Framework for Transport in Ireland (NIFTI) (2021)
 
@@ -1581,7 +1581,7 @@ The NCN Plan aligns in particular, with the Decarbonisation and Enhanced Regiona
 
 ![Figure A.5: NIFTI Modal Hierarchy and Intervention Hierarchy](assets/p076-f01.webp)
 
-Another key consideration for the NCN as outlined in NIFTI is the need for transport infrastructure to be "*accessible by design, so that it accounts for and serves the needs of all members of our society. The* *United Nations Sustainable Development Goals stress the importance of providing access to safe,* *affordable, accessible and sustainable transport systems for all by 2030, referencing in particular the* *needs of women, children, persons with disabilities and older persons*".
+Another key consideration for the NCN as outlined in NIFTI is the need for transport infrastructure to be "*accessible by design, so that it accounts for and serves the needs of all members of our society. The United Nations Sustainable Development Goals stress the importance of providing access to safe, affordable, accessible and sustainable transport systems for all by 2030, referencing in particular the needs of women, children, persons with disabilities and older persons*".
 
 ##### Outdoor Recreational Plan for Public Lands and Waters in Ireland (2017-2021) (Department of Transport, Tourism and Sport, 2016)
 
@@ -1603,21 +1603,21 @@ The primary aim of the government's road safety strategy is to reduce the number
 
 The Road Safety Strategy will feature three phases of action plans, the first of which will run from 2021- 2024 and includes two types of road safety actions: high-impact actions and support actions. Two of the high-impact actions in the Phase 1 Action Plan are:
 
-*"During 2021–2025, construct 1,000 km of segregated walking and cycling facilities to provide safe* *cycling and walking arrangements for users of all ages".*
+*"During 2021–2025, construct 1,000 km of segregated walking and cycling facilities to provide safe cycling and walking arrangements for users of all ages".*
 
-*"Develop a National Cycle Network plan for interurban rural cycling and walking, and an* *implementation plan for delivery in Phases 2 & 3".*
+*"Develop a National Cycle Network plan for interurban rural cycling and walking, and an implementation plan for delivery in Phases 2 & 3".*
 
 The NCN Plan will therefore play a significant role in supporting the goals of the Strategy.
 
 ##### Ireland's 4th National Biodiversity Plan (2023-2027)
 
-The 4thNational Biodiversity Action Plan (NBAP) will set the national biodiversity agenda for the period 2023-2027. The Plan will aim to improve the governance of biodiversity in Ireland so that we can better respond to the biodiversity crisis.
+The 4t<sup>h</sup>National Biodiversity Action Plan (NBAP) will set the national biodiversity agenda for the period 2023-2027. The Plan will aim to improve the governance of biodiversity in Ireland so that we can better respond to the biodiversity crisis.
 
 The Plan has been in development since October 2021, with a second draft of the Plan due to be issued for public consultation in the second half of 2022. The final version of the Plan will be published in early 2023.
 
 The 4th NBAP is supported by a set of objectives, outcomes, targets, actions, and indicators which are interdependent and set out how Ireland will achieve its vision for biodiversity. These elements of NBAP will be considered in the delivery of the NCN.
 
-##### **Regional & Local Policy**
+##### Regional & Local Policy
 
 ##### Regional Spatial and Economic Strategies
 
@@ -1672,7 +1672,7 @@ All the regional city transport strategies include proposals for cycle networks.
 
 ##### Area-Based Transport Assessments (ABTAs)
 
-The Climate Action Plan notes that "*Outside of the cities, local transport plans for the regional growth* *centres and key towns will allow for local implementation of national and regional level land use and* *transport policies. These plans will be prepared based on the Area Based Transport Assessment* *Guidance produced by the NTA and TII*".
+The Climate Action Plan notes that "*Outside of the cities, local transport plans for the regional growth centres and key towns will allow for local implementation of national and regional level land use and transport policies. These plans will be prepared based on the Area Based Transport Assessment Guidance produced by the NTA and TII*".
 
 Work on a number of these ABTAs has already commenced, with more planned in the near future. Where relevant, the NCN Plan takes account of the need for interface between the NCN and any local cycle networks developed as part of the ABTAs.
 
@@ -1680,9 +1680,9 @@ Work on a number of these ABTAs has already commenced, with more planned in the 
 
 The recent trends in national policy towards recognising the role of cycling in facilitating a shift towards sustainable mobility and a low carbon, climate resilient and sustainable society has started to be reflected in recent County Development Plans and Local Area Plans. By way of examples:
 
-- The Kildare County Development Plan 2017-2023 notes that "*The Council recognises the* *importance of both walking and cycling to the overall well being and quality of life of residents", and* *that "It is policy of the Council to support green and blueway projects that promote walking and* *cycling in conjunction with the relevant organisations and bodies*".
-- The Galway County Development Plan 2022-2028 contains a Policy Objective (WC4 Modern Network of Walking and Cycling Infrastructure) "*To continue to work and engage with the National* *Transport Authority, the Department of Transport, Tourism, and Sport and other agencies in* *developing a modern network of walking and cycling infrastructure in the County*".
-- The County Donegal Development Plan 2018-2024 notes that "*It is a policy of the Council to ensure* *that large scale development proposals provide walking and cycling infrastructure*".
+- The Kildare County Development Plan 2017-2023 notes that "*The Council recognises the importance of both walking and cycling to the overall well being and quality of life of residents", and that "It is policy of the Council to support green and blueway projects that promote walking and cycling in conjunction with the relevant organisations and bodies*".
+- The Galway County Development Plan 2022-2028 contains a Policy Objective (WC4 Modern Network of Walking and Cycling Infrastructure) "*To continue to work and engage with the National Transport Authority, the Department of Transport, Tourism, and Sport and other agencies in developing a modern network of walking and cycling infrastructure in the County*".
+- The County Donegal Development Plan 2018-2024 notes that "*It is a policy of the Council to ensure that large scale development proposals provide walking and cycling infrastructure*".
 
 While this presents examples from a small number of plans, this trend is becoming prevalent across all county and local development plans and, as such, development of the NCN Plan is in line with County and local level policy.
 
@@ -1698,7 +1698,7 @@ School mobility management (BC03) plans are also outlined in the document. In 20
 
 Development of the NCN Plan is therefore consistent with the goals and recommendations of the Study.
 
-#### **Cycling Network and Design Standards**
+#### Cycling Network and Design Standards
 
 ##### TII Rural Cycleway Design (2022)
 
@@ -1746,11 +1746,11 @@ The guidance outlined in the Strategy was considered in the development of the N
 
 ##### TII Sustainability Implementation Plan (2021)
 
-TII's Sustainability Implementation Plan outlines their commitment "*to becoming a leader in delivering* *and operating sustainable transport infrastructure in line with Project Ireland 2040, the Programme for* *Government, the UN Sustainable Development Goals and the European Green Deal*".
+TII's Sustainability Implementation Plan outlines their commitment "*to becoming a leader in delivering and operating sustainable transport infrastructure in line with Project Ireland 2040, the Programme for Government, the UN Sustainable Development Goals and the European Green Deal*".
 
 The document establishes core sustainability principles, which are derived from national policy. The NCN Plan aligns with many of these principles, including 'providing effective, efficient and equitable mobility', and 'enabling safe and resilient networks'.
 
-#### **Academic Literature Review**
+#### Academic Literature Review
 
 The academic review was undertaken as part of the process of developing a clear understanding of potential NCN users and their needs. The review included a range of research papers, articles, data sets. A summary of the publications included in the academic review is provided in Table A.2 below.
 
@@ -1819,13 +1819,13 @@ One of the reasons for this difference is the lack of 'social safety' on cyclewa
 
 #### Appendix B
 
-#### **International Case Studies**
+#### International Case Studies
 
-##### **B.1** **Network Planning Case Studies**
+##### B.1 Network Planning Case Studies
 
 As part of the development of the NCN Plan, a review was undertaken of international best practices. A detailed assessment of cycle networks currently in place in Denmark, the United Kingdom (UK), and Hungary was completed. These case studies include relevant details regarding the development of cycle infrastructure, implementation, and impact where available, as well as lessons learnt that may be applicable to the NCN Plan.
 
-#### **Denmark**
+#### Denmark
 
 Denmark was selected as an example of 'best in class' for both cycle culture (cycling accounts for 26% of trips under 5km) and the quality of cycle infrastructure provided, while also being of a comparable geographic size to Ireland.
 
@@ -1885,7 +1885,7 @@ with the estimated cost of €295m for development of the complete network of su
 
 ![Figure B.4 : Inner Ring Route C94](assets/p089-f01.webp)
 
-There are plans to further upgrade the network of Super Cycle Highways. A total of 45 cycle highways are expected to be built by 2045 in response to the increasing levels of congestion experienced in Copenhagen, particularly during weekdays (C40, 2019). The capital region of Denmark covers over 2,500km2 and comprises of 29 individual municipalities. Currently, the cycle highways link 19 of these municipalities. However, with the introduction of the new cycle highways all 29 municipalities will be linked. The network will then total more than 750km. The total cost of building these new routes is projected to cost €295 million (C40, 2019). The new routes are also expected to facilitate 6 million new cycling trips annually and replace 1 million car journeys. 70% of funding of the cycle highways comes from the Government of the Capital Region of Denmark with the remaining 30% coming from the neighbouring municipalities.
+There are plans to further upgrade the network of Super Cycle Highways. A total of 45 cycle highways are expected to be built by 2045 in response to the increasing levels of congestion experienced in Copenhagen, particularly during weekdays (C40, 2019). The capital region of Denmark covers over 2,500km<sup>2</sup> and comprises of 29 individual municipalities. Currently, the cycle highways link 19 of these municipalities. However, with the introduction of the new cycle highways all 29 municipalities will be linked. The network will then total more than 750km. The total cost of building these new routes is projected to cost €295 million (C40, 2019). The new routes are also expected to facilitate 6 million new cycling trips annually and replace 1 million car journeys. 70% of funding of the cycle highways comes from the Government of the Capital Region of Denmark with the remaining 30% coming from the neighbouring municipalities.
 
 ##### Lessons Learnt: Use of and Integration with Existing Cycle Infrastructure
 
@@ -1901,7 +1901,7 @@ The 11 National Cycle Routes were designed with the requirements of recreational
 
 In the case of the Super Cycle Highways, traffic engineers from each individual municipality discussed which routes they wanted to implement in their locality. These were all combined in one map and resulted in cycle superhighways being placed through nearly every municipality. From this, a heat map was created to identify the most popular segments and routes were selected. Site visits were undertaken including a comprehensive analysis of current cycle infrastructure (from YouTube video WEBINAR: Cycle Superhighways, Lessons from Copenhagen (September 2021))
 
-##### **UK**
+##### UK
 
 The UK was selected as a case study based on planned integration with the NCN (with the Northern Ireland network), as well as having similar weather, geography, pre-existing infrastructure, and propensity to cycle.
 
@@ -1974,7 +1974,7 @@ As previously mentioned, the 2018 Sustrans report identified 46% of the Network 
 
 ![Figure B.6 : Reclassified Routes of the UK NCN in Northern Ireland](assets/p093-f01.webp)
 
-##### **Hungary**
+##### Hungary
 
 Hungary was selected as an example of a network currently in development and being developed at a stage marginally ahead of Ireland.
 
@@ -2021,15 +2021,15 @@ The cycle network is constantly being upgraded and improved. Fifty-one automatic
 
 Safety is a concern for the Hungarian NCN as it is aimed to appeal to as many users as possible. Route lighting is obligatory on national, regional, and local cycle spaces in urban areas. Reducing car speeds is considered the most impactful safety element when the cycle paths are integrated with roads. Within the guidelines produced, it was discussed that low traffic roads (roads with less than 500 vehicles per day and with a maximum speed limit of 50kmph) are suited to cycle usage. Roads above this threshold must segregate cyclists from traffic. The width of the cycle lane is important and must be kept over 2.5m.
 
-#### **B.2** **Network Design Case Studies**
+#### B.2 Network Design Case Studies
 
 In the development of the NCN Plan, cycle network design guidelines / requirements currently in place in Germany, the United Kingdom (UK), and the Netherlands were reviewed. These case studies include relevant details regarding existing cycle infrastructure and cycle trips, cycle policy, and examples of specific design requirements (focusing on link types), as well as lessons learnt that may be applicable to the NCN Plan.
 
-##### **Germany**
+##### Germany
 
-Germany was selected as an example of successfully providing cycle infrastructure at a national level and promoting a modal shift. There are some 72 million cycles and 2.5 million e-cycles in Germany – 30% of households in German cities use cycling as their sole means of transport (deutschalnd.de, 2017). Many German cities offer segregated cycle paths and / or ensure safety standards are met on mixedmotor traffic streets. In rural areas, the two types of long-distance cycling routes are *Radnetz* *Deutschland* (the German Cycling Network) and *Radschnellwegen* (cycle highways).
+Germany was selected as an example of successfully providing cycle infrastructure at a national level and promoting a modal shift. There are some 72 million cycles and 2.5 million e-cycles in Germany – 30% of households in German cities use cycling as their sole means of transport (deutschalnd.de, 2017). Many German cities offer segregated cycle paths and / or ensure safety standards are met on mixedmotor traffic streets. In rural areas, the two types of long-distance cycling routes are *Radnetz Deutschland* (the German Cycling Network) and *Radschnellwegen* (cycle highways).
 
-*Radnetz Deutschland* (the German Cycling Network) comprises of 12 long-distance cycle routes, called D-Routes, and the *'*Germany Unity Cycle Route', connecting all regions of Germany (Radnetz Deutschland - the German Cycle Network, 2022). These cycling routes existed prior to being designated as D-Routes over a ten-year period from 2002-2012. The routes are primarily intended for tourism purposes, are well signposted and have the D-Route logo painted at intervals throughout the network. Some of these routes overlap with the EuroVelo network 2 .
+*Radnetz Deutschland* (the German Cycling Network) comprises of 12 long-distance cycle routes, called D-Routes, and the *'*Germany Unity Cycle Route', connecting all regions of Germany (Radnetz Deutschland - the German Cycle Network, 2022). These cycling routes existed prior to being designated as D-Routes over a ten-year period from 2002-2012. The routes are primarily intended for tourism purposes, are well signposted and have the D-Route logo painted at intervals throughout the network. Some of these routes overlap with the EuroVelo network <sup>2</sup> .
 
 ![Figure B.9 : Map of D- Routes (Red) and the Germany Unity Cycle Route (Blue)](assets/p097-f01.webp)
 
@@ -2092,13 +2092,13 @@ The Research Society for Roads and Traffic (FGSV) is a non-profit research group
 
 ##### The Directives for the Design of Urban Roads (RASt)
 
-The Directives for the Design of Urban Roads (RASt) is a set of guidelines produced by the FGSV. A full chapter in this document has been dedicated to aiding federal states and local authorities in designing infrastructure for cyclists. These guidelines have been adopted and integrated into the StVO3 (Road Traffic Regulations in Germany) by the German Ministry for Transport and Technology as minimum standards throughout most federal states in Germany. In some federal states, such as North Rhine-Westphalia, the application of the RASt is a mandatory requirement for financial support from the Federal Government.
+The Directives for the Design of Urban Roads (RASt) is a set of guidelines produced by the FGSV. A full chapter in this document has been dedicated to aiding federal states and local authorities in designing infrastructure for cyclists. These guidelines have been adopted and integrated into the StVO<sup>3</sup> (Road Traffic Regulations in Germany) by the German Ministry for Transport and Technology as minimum standards throughout most federal states in Germany. In some federal states, such as North Rhine-Westphalia, the application of the RASt is a mandatory requirement for financial support from the Federal Government.
 
 General Administrative Regulation on road traffic regulations (VwV-StVO) (verwaltungsvorschriften-im-internet.de)
 
 The RASt gives basic considerations when designing for cycle traffic. Firstly, a decision must be made on what type of cycling infrastructure should be installed. Possible design interventions are listed in Table B.2 and described in more detail below.
 
-Table B.2 : Design Standards of Varying Cycling Infrastructures*4*
+Table B.2 : Design Standards of Varying Cycling Infrastructures*<sup>4</sup>*
 
 | Cycle Route Type | Motor Speed (km/h) | Direction | Peak hour cycle flow (either one way or two-way depending on cycle route type) | Desirable minimum width\* (m) | Absolute minimum at constraints (m) |
 | --- | --- | --- | --- | --- | --- |
@@ -2119,7 +2119,7 @@ In lower-traffic roads (under 500 vehicles per hour during peak times) and on ro
 
 hour). They are separated from the main road by a lane edge marking, usually 0.25m wide. These lanes should have a colour and / or material differentiation from the main road. It is mandatory for cyclists to use these lanes when they are available. Suitable parameters for the main road are carriageway widths
 
-4 https://www.fgsv-verlag.de/pub/media/pdf/200\_E\_PDF.v.pdf
+<sup>4</sup> https://www.fgsv-verlag.de/pub/media/pdf/200\_E\_PDF.v.pdf
 
 up to 6.0m in traffic volumes up to 500 vehicles per hour and carriageway widths of 7.0m in traffic volumes up to 1,000 vehicles per hour to allow for safe overtaking for cars without endangering cyclists.
 
@@ -2146,7 +2146,7 @@ The German National Cycling Plan incorporates many aspects other than just infra
 
 Longer inter-urban routes will incorporate varying levels of demand depending on where each section is (e.g., urban, suburban, rural). Defining the link type requirement based on anticipated demand allows a single corridor to include multiple link types, however, where underlying demand is difficult to determine (or potentially supressed due to poor existing infrastructure) this could result in the development of suboptimal links.
 
-##### **United Kingdom**
+##### United Kingdom
 
 The UK was selected as a case study based on having a similar governance structure with regards to road policy and management, as well as having similar geography and pre-existing cycle infrastructure to Ireland. The UK's cycle infrastructure is made up of national, regional and local networks. While the National Cycle Network is overseen by a single entity, Sustrans, and is relatively comprehensive, consisting of over 20,000km of sign-posted routes across the country, regional and local networks are administered by separate authorities. For example, Transport for London (TfL) oversees the Cycleways network (formerly Cycle Superhighways and Quietways) which are routes that link communities, businesses, and destinations (TfL, 2022). Similar networks are found in many of the major cities throughout the UK and are designated by the local governing body.
 
@@ -2158,20 +2158,20 @@ Over the course of 2020/21, over £220m was provided to local authorities in Eng
 
 ##### Cycle Infrastructure Design Manual
 
-The *Cycle Infrastructure Design* manual5 published by DfT in 2020 is a comprehensive document of guidelines that aims to support the delivery of high-quality cycling infrastructure. The document succeeds the *Cycling and Walking Investment Strategy 1* that secured over £1Bn in funding for active travel between 2016 and 2021 (Hawkes, 2021). Inclusive cycling is the underlying theme of the document 'so that people of all ages and abilities are considered'. The manual provides a recommended basis for design standards based on five overarching design principles and 22 summary principles.
+The *Cycle Infrastructure Design* manual<sup>5</sup> published by DfT in 2020 is a comprehensive document of guidelines that aims to support the delivery of high-quality cycling infrastructure. The document succeeds the *Cycling and Walking Investment Strategy 1* that secured over £1Bn in funding for active travel between 2016 and 2021 (Hawkes, 2021). Inclusive cycling is the underlying theme of the document 'so that people of all ages and abilities are considered'. The manual provides a recommended basis for design standards based on five overarching design principles and 22 summary principles.
 
 This manual provides guidance for local authorities and defines the minimum criteria for funding. Schemes that do not meet these minimum criteria may still apply but require additional justification (DfT, 2020).
 
 To promote the five overarching design principles of coherence, directness, safety, comfort and attractiveness, the manual includes a table that summarises the traffic conditions when protected spaces for cycling (fully kerbed cycle tracks, stepped cycle tracks, and light segregation), marked cycle lanes without physical features, and cycling in mixed traffic are appropriate. For example, a cycle lane with a speed limit of 20mph (approximately 30kph) and a motor flow of 2500pcus (passenger car units) per day is defined as a 'provision suited for most people', whereas a cycle route integrated with traffic
 
-5https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment\_data/file/951074/cycle-infrastructuredesign-ltn-1-20.pdf
+<sup>5</sup>https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment\_data/file/951074/cycle-infrastructuredesign-ltn-1-20.pdf
 
 (mixed traffic) with a speed limit of 30mph (approximately 50kph) and a motor flow of 3500pcus per day is a 'provision suited for a few people and will exclude most potential users' (DfT, 2020).
 
-| Speed Limit1 Motor Traffic Flow (pcu/24 hour)2 | The second second | Protected Space for Cycling | | | Cycle Lane | Mixed Traffic |
+| Speed Limit<sup>1</sup> Motor Traffic Flow (pcu/24 hour)<sup>2</sup> | The second second | Protected Space for Cycling | | | Cycle Lane | Mixed Traffic |
 | --- | --- | --- | --- | --- | --- | --- |
 | Fully Kerbed Cycle Track | Stepped Cycle Track | Light Segregation | (mandatory/ advisory) |  |
-| 20 mph3 | 0 2000 4000 6000+ |  |  |  |  |  |
+| 20 mph<sup>3</sup> | 0 2000 4000 6000+ |  |  |  |  |  |
 |  |  |  |  |  |  |  |
 | 30 mph | 0 2000 4000 6000+ |  |  |  |  |  |
 |  |  |  |  | 1 |  |  |
@@ -2221,7 +2221,7 @@ Table B.3 : Cycle Lane and Track Widths (extract from *Cycle Infrastructure Desi
 |  | >1000 | 4.0 | 3.0 |
 | Cycle lane | 1 way | All – cyclists able to use carriageway to overtake | 2.0 | 1.5 |
 
-\*Based on a saturation flow of 1 cyclist per second per metre of space. For user comfort a lower density is generally desirable.
+<sup>\*</sup>Based on a saturation flow of 1 cyclist per second per metre of space. For user comfort a lower density is generally desirable.
 
 Table B.4 : Minimum Recommended Horizontal Separation between Carriageway and Cycle Tracks\* (extract from *Cycle Infrastructure Design* manual)
 
@@ -2233,11 +2233,11 @@ Table B.4 : Minimum Recommended Horizontal Separation between Carriageway and Cy
 | 60 [approximately 95kph] | 2.5 | 2.0 |
 | 70 [approximately 110kph] | 3.5 | 3.0 |
 
-\*Separation strip should be at least 0.5m alongside kerbside parking and 1.5m where wheelchair access is required.
+<sup>\*</sup>Separation strip should be at least 0.5m alongside kerbside parking and 1.5m where wheelchair access is required.
 
 ##### Regional Design Manuals
 
-Many regional or local authorities publish their own design standards for application on cycle infrastructure under their authority. A frequently cited and referenced manual is that produced by Transport for London (TfL), the London Cycling Design Standards (LCDS)6 published in 2019.
+Many regional or local authorities publish their own design standards for application on cycle infrastructure under their authority. A frequently cited and referenced manual is that produced by Transport for London (TfL), the London Cycling Design Standards (LCDS)<sup>6</sup> published in 2019.
 
 The LCDS details guiding principles and detailed design requirements. It does not carry a legal obligation, but 'any decision to depart from its advice should be accompanied by a reasoned justification for doing so' (Transport for London, 2019). It specifies six core design outcomes, similar to those of the *Cycle Infrastructure Design* manual: Safety, Directness, Comfort, Coherence, Attractiveness and Adaptability.
 
@@ -2247,7 +2247,7 @@ It also specifies 20 guiding principles (also like those of the *Cycle Infrastru
 - 2. Facilities must be designed for larger numbers of users.
 - 3. Cycles must be treated as vehicles, not as pedestrians.
 
-6https://bicycleinfrastructuremanuals.com/manuals1/London%20Cycling%20Design%20Standards%202016\_UK%20London.pd f
+<sup>6</sup>https://bicycleinfrastructuremanuals.com/manuals1/London%20Cycling%20Design%20Standards%202016\_UK%20London.pd f
 
 - 4. Cyclists need space separated from volume motor traffic.
 - 5. Where full segregation is not possible, semi-segregation may be the answer.
@@ -2294,11 +2294,11 @@ The Traffic-free Routes and Greenways Design Guide is more detailed and does pro
 
 ##### Accessibility
 
-Although the design and implementation of cycling infrastructure is addressed by local authorities, Sustrans have published guidelines to promote safe and accessible cycling infrastructure which can be accessed online7 . One of these is the self-published *Cycling for Everyone Report* that takes inspiration from the *Equality ACT 2010* placing 'a duty upon the public sector to protect people from discrimination in wider society' (Sustrans, 2020).
+Although the design and implementation of cycling infrastructure is addressed by local authorities, Sustrans have published guidelines to promote safe and accessible cycling infrastructure which can be accessed online<sup>7</sup> . One of these is the self-published *Cycling for Everyone Report* that takes inspiration from the *Equality ACT 2010* placing 'a duty upon the public sector to protect people from discrimination in wider society' (Sustrans, 2020).
 
 To make cycling more accessible for all people and different cycle types, Sustrans recommends several actions that can be taken to design new and adjust existing cycle infrastructure. Firstly, removing or adjusting barriers on existing cycle infrastructure including gates, access barriers, and steps should be a priority. This includes widening existing routes and designing routes to provide adequate turning space for all cycles. Another action includes ensuring inclusive cycle design infrastructures are set and followed. Sustrans advocate for inclusive design standards developed as part of a wider set of cycling infrastructure standards. This includes improving the consistency of routes (colour, signage, surface materials, etc.) and giving priority to cyclists and pedestrians at junctions. Sustrans recommends introducing continuing professional development (CPD) training for engineers on inclusive cycling including experiential training where transport professionals meet a whole range of users to other perspectives and try-out adoptive cycles. Finally, Sustrans recommends prioritising cycling infrastructure where public transport is poor.
 
-7 Walking and cycling infrastructure design guidance - Sustrans.org.uk, https://www.sustrans.org.uk/forprofessionals/infrastructure/walking-and-cycling-infrastructure-design-guidance
+<sup>7</sup> Walking and cycling infrastructure design guidance - Sustrans.org.uk, https://www.sustrans.org.uk/forprofessionals/infrastructure/walking-and-cycling-infrastructure-design-guidance
 
 ##### Lessons Learnt
 
@@ -2310,7 +2310,7 @@ Allowing each authority to determine their own set of design standards provides 
 
 The Design Principles of the Cycle Infrastructure Design Manual provide a purpose or desired outcome while the Summary Principles (or Guiding Principles of the London Cycling Design Standards) provide suggestions on how the outcomes might be achieved. Both are important to include as guidance to designers / planners as part of the design process.
 
-#### **Netherlands**
+#### Netherlands
 
 The Netherlands was selected as an example of 'best in class' for both cycle culture, the quality of cycle infrastructure and providing international leadership in cycle design standards. The Netherlands is widely regarded as the world's most successful cycle nation with over 35,000km of segregated cycle lanes (Dutch Cycling Embassy, 2021). Over one quarter (28%) of all journeys are made by cycling, covering over 17.6 billion kilometres per annum. Cycling in the Netherlands is also considered to be very safe, with less than one fatality per 100 million kilometres cycled.
 
@@ -2376,7 +2376,7 @@ The CROW design manual also recommends that the ratio of the volume of motor veh
 
 ![Figure B.16 : Suggested Solutions for Profile Choice when Mixing Motorised Traffic and Bicycle Traffic (CROW)](assets/p113-f01.webp)
 
-8 CROW – Design Manual for Bicycle Traffic
+<sup>8</sup> CROW – Design Manual for Bicycle Traffic
 
 Table B.5 : Recommended Standards for Varying Types of Cycling Infrastructure (CROW)
 
@@ -2401,7 +2401,7 @@ The explicit focus of designing from a cyclist's point of view – including vul
 
 #### Appendix C
 
-#### **Public and Stakeholder Feedback**
+#### Public and Stakeholder Feedback
 
 ##### C.1 Written Submissions
 
@@ -2440,13 +2440,13 @@ A series of 1-on-1 meetings or workshops were held with engaged parties at vario
 
 ##### C.6 Public Survey Feedback
 
-The respondents to the survey cycled more frequently compared to a nationally representative sample9 (as might be expected based on engagement with and promotion by cycle advocacy groups).
+The respondents to the survey cycled more frequently compared to a nationally representative sample<sup>9</sup> (as might be expected based on engagement with and promotion by cycle advocacy groups).
 
 ![Figure C.1: Cycle Trip Frequency](assets/p117-f01.webp)
 
 The vast majority of respondents agreed that they would like to cycle more than they do now and that the provision of safe, connected and inviting cycle infrastructure would encourage them to do so.
 
-9 As capture via market research, see Appendix D
+<sup>9</sup> As capture via market research, see Appendix D
 
 ![Figure C.2 : Desire to Cycle More and the NCN Plan Vision](assets/p118-f01.webp)
 
@@ -2496,7 +2496,7 @@ both accessibility and the implementation of the NCN Plan. These categories are 
 
 ![Figure C.10 : Implementation Sub-Categories](assets/p123-f01.webp)
 
-#### **C.7** **Feedback on Proposed Corridors**
+#### C.7 Feedback on Proposed Corridors
 
 Feedback received from the public consultation was analysed, as summarised below, and taken into consideration before a review and finalisation of the NCN.
 
@@ -2513,97 +2513,73 @@ Table C.2: Proposed Changes on the NCN from Public Consultation
 | 3 | NA | Bandon to Bantry | 15 | Incorporates proposed greenway along existing abandoned railway to attract tourists and provide commuting option in West Cork | Proposed greenway assessed and advanced separately to NCN. Proposed greenway does not connect with any towns >5k population – and thus does not meet the core NCN requirement - no adjustment required to proposed NCN. |  |
 | 4 | NA | Carlow to Enniscorthy | 10 | Connects Bunclody and 60,000 residents along this coast to midlands corridor with the NCN, will encourage both tourism and daily commuting trips along the route | Bunclody population < 2k (2016 census), no other towns > 1k along proposed route – no adjustment required to proposed NCN. |  |
 | 5 | NA | Cahir to Cashel | 7 | Inclusion of a proposed greenway will provide a connection between tourist areas and will connect Cashel, a town of over 4,000 people | Proposed greenway assessed and advanced separately to NCN. Cashel <5k population (2016 census) and tourist destinations determined to not be NCN nodes in and of themselves – no adjustment required to proposed NCN. |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 | 6 | 12A | Galway to Castlebar | 6 | Cycle paths along this corridor without existing cycle infrastructure will encourage a modal shift for commuters in towns surrounding Galway with this alternate corridor option. | NCN Corridor 12B performed better than 12A in Corridor Assessment, especially regarding connecting settlements, schools and sports facilities – no adjustment required to proposed NCN. | Galway Cycling Campaign |
 | 7 | NA | Westport to Leenane | 5 | Attractive for leisure cyclists, can make use of existing infrastructure to provide coastal access | Leenane population <1k (2016 census), tourist offering better suited to potential greenway network – no adjustment required to proposed NCN. | Galway Cycling Campaign |
 | 8 | NA | Rosslare to Waterford | 4 | Redesignating the current railway into a greenway by removing the rail infrastructure would provide a more direct connection through the southern areas of County Wexford. Opposition to the removal of the railway was also voiced. | Potential use of existing rail corridor pending Irish Rail strategic review – no adjustment required to proposed NCN. |  |
 | 9 | NA | Naas to Carlow | 4 | NCN cycleway through this corridor would connect smaller towns (like Brannockstown and Grangecon) with insufficient public transport access to larger population centres. | Both towns listed <1k population (2016 census) – no adjustment required to proposed NCN. |  |
 | 10 | NA | Clonmel to Thurles | 3 | Existing railways can be repurposed into a tourist connection between large population centres in County Tipperary through underserved midlands region. | NCN connects secondary nodes to primary nodes (or to secondary nodes if that is the most appropriate link to the primary node). Suggested link | Tipperary County Council |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | better suited to county cycle network – no adjustment required to proposed NCN. |  |
 | 11 | NA | Belleek, Rossnowlagh and Bundoran with Ballyshannon | 3 | Proposed cycleways to connect County Donegal to Northern Ireland via local amenities to increase tourist and leisure activity in the region that aligns with NI Strategic Greenways proposal. | NI Strategic Greenway will be integrated with the NCN – Sligo-Donegal corridor could be adjusted in future based on progress of suggested greenway; no adjustment required to proposed NCN at present. |  |
 | 12 | NA | Great Western Greenway | 2 | Inclusion of the Great Western Greenway will increase access to western parts of the country for tourists and residents alike, emphasising Irelands focus on environmental sustainability. | Great Western Greenway already established and functioning successfully. No settlement >5k (2016 census) west of Westport along the greenway – no adjustment required to proposed NCN. |  |
 | 13 | NA | Buncrana to Inishowen | 2 | Incorporation of this proposed greenway would increase access to beginning of Wild Atlantic Way cycle route in an area underserved by public transport. | Proposed greenway provides connection, no settlement >5k (2016 census) north of Buncrana – no adjustment required to proposed NCN. |  |
 | 14 | NA | Tralee to Dingle | 2 | Current cycleway development lacks segregation and is therefore unsafe for cyclists. | Tourist destination better suited to greenway solution – no adjustment required to proposed NCN. |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 | 15 | NA | Athenry to Loughrea | 2 | Existing railway corridor between these two population centres can be leveraged to create this connection for leisure and commuting trips. The proposed route would travel north from Loughrea on the existing rail corridor and then west to Athenry. | Minor refinement required to Galway-Athlone corridor to include Athenry. |  |
 | 16 | NA | Middleton to Whitegate | 2 | Cycleway along the harbour would connect various existing cycleways, increasing accessibility in County Cork for tourist and leisure cyclists. | Tourist destination better suited to greenway solution – no adjustment required to proposed NCN. |  |
 | 17 | NA | Dublin to Blessington | 2 | Increases access to iconic cycle route, Wicklow Way, allowing for tourists and commuters a comfortable journey along a corridor currently without segregated cycleways. | Blessington-Naas corridor included in proposed NCN which then connects onto Dublin. Direct Dublin-Blessington connection via Dodder Greenway included in proposed GDA network – no adjustment required to proposed NCN. |  |
 | 18 | 56A | Tullamore to Portaloise | 2 | Proposed revision to provide more direct link between Portlaoise and Tullamore via Mountmellick increasing connectivity between rural regions and providing commuter access to cyclists in Mountmellick | NCN corridor 56B incorporates secondary nodes of Portarlington town and train station so is preferred route – no adjustment to proposed NCN. |  |
 | 19 | NA | Trim to Kilcock | 2 | Proposed revision to provide more direct link between Trim and Kilcock adding cycle infrastructure onto an | Trim connected to Royal Canal Greenway via Ballynakill. Proposed GDA network |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | already heavily used cycle corridor and increasing access to the Royal Canal Greenway in Kilcock. | provides link from Trim to Kilcock – no adjustment required to proposed NCN. |  |
 | 20 | NA | Farranfore to Caherciveen | 2 | Farranfore, a transportation hub, lacks connection to growing midsized towns in County Kerry. | Proposed greenway covers rural connection – no adjustment required to proposed NCN. |  |
 | 21 | NA | Galway to Spiddal | 2 | No details provided; suggested expansion of network. | No settlement >5k (2016 census), better suited to county cycle network – no adjustment required to proposed NCN. | Galway Cycling Campaign |
 | 22 | NA | Wexford to New Ross | 2 | Suggested as a contingency route for County Wexford if other routes are not feasible. Proposed to run alongside the N25. | Proposed Wexford-New Ross corridor aligns with other regional corridors and reduces potential parallel / duplicate sections – no adjustment required to proposed NCN. | Wexford Bicycle User Group, Cyclist.ie |
 | 23 | NA | Navan to Clonee | 2 | Proposed additional corridor connecting Navan more directly with Dublin via Clonee (rather than via Swords). No details provided; suggested expansion of network. | Proposed GDA cycle network provides suggested link – no adjustment required to proposed NCN. | Meath County Council, Navan Cycling Initiative |
 | 24 | NA | Carrickmacross to Longford | 1 | Network south of border deemed to be light, suggestion of increasing density by connecting Carrickmacross to Longford. | Additional East / West route would connect Bailieborough (2.7k) and Ballyjamesduff (2.7k). Very long connection of secondary node to nonadjacent primary node – no |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | adjustment required to proposed NCN. |  |
 | 25 | NA | Ballybofey to Glenties | 1 | Access to central County Donegal can be increased by developing cycle path along this corridor's abandoned railway. | No settlements > 1k (2016 census) connected – no adjustment required to proposed NCN. |  |
 | 26 | 85A | Longford to Cavan | 1 | Proposed revision to provide more direct link between Longford and Cavan by choosing this alternative corridor option, providing access to inland rural towns. | While NCN corridor 85A is the most direct connection between the two nodes, it performed the poorest amongst the three options – no adjustment required to proposed NCN. |  |
 | 27 | NA | Boyle to Ballaghaderreen | 1 | No details provided; suggested expansion of network. | Boyle is included on the Longford-Sligo corridor. Ballaghaderreen is settlement of approximately 2k (2016 census) with no other settlements > 1k between it and Boyle – no adjustment required to proposed NCN. |  |
 | 28 | NA | Waterford to Kerry via Mallow and Fermoy | 1 | No details provided; suggested expansion of network to include a planned greenway and extension west from Mallow. | Proposed greenway connects Dungarven to Mallow (via Fermoy). All suggested connections are between secondary nodes. No primary node included – no adjustment required to proposed NCN. |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 | 29 | NA | Carnew to Gorey | 1 | Provide safe cycle access to busy commuter corridor. | Carnew town of approximately 1k (2016 census), connection to Gorey better aligned to county network – no adjustment required to proposed NCN. |  |
 | 30 | 50A | Enniscorthy to Wexford | 1 | Route option A on this corridor can use the existing Macmine rail line and wide shoulders on N11 for fully segregated cycleway. | NCN corridor 50A scored well in the Options Assessment, but corridor 50B aligns with other corridors and reduces potential parallel / duplicate sections – no adjustment required to proposed NCN. | Wexford Bicycle User Group |
 | 31 | NA | Roscrea to Birr | 1 | Connection between the heritage site of Birr and Roscrea would facilitate active transport and access to larger cities for residents along this corridor. | Birr settlement of approximately 4.4k (2016 census), Roscrea included on NCN as a secondary node. Connection within 20km trip distance, but better aligned to county network – no adjustment required to proposed NCN. |  |
 | 32 | 83B | Drogheda to Dundalk | 1 | No details provided; suggested revision of network to alternative corridor option. | NCN corridor 83B performed well in the Options Assessment, but the selected corridor 83C aligns with a GDA cycle network proposed coastal greenway project – no adjustment required to proposed NCN. |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 | 33 | 73B | Dublin to Naas | 1 | Existing roadway in poor condition resulting in cycle tire punctures. | NCN corridor 73B performed well in the Options Assessment, but the selected corridor 73B aligns with the planned Grand Canal Greenway project. A parallel corridor via the Dodder Greenway is included in proposed GDA network – no adjustment required to proposed NCN. |  |
 | 34 | NA | Wicklow to Rathdrum | 1 | Cycleways along this corridor would increase interconnectivity between NCN and regional rail network through connection with Rathdrum train station on Connolly-Rosslare line. | Rathdrum settlement of approximately 1.6k (2016 census), Wicklow included on NCN as a secondary node. Connection within 20km trip distance, but better aligned to county network – no adjustment required to proposed NCN. |  |
 | 35 | NA | Wicklow to Roundwood | 1 | Connections within Wicklow can increase cycle accessibility for tourists to various attractions. | Roundwood settlement of <1k (2016 census), Wicklow included on NCN as a secondary node. Connection within 20km trip distance, but better aligned to county network – no adjustment required to proposed NCN. |  |
-
-| Reference | Corridor ID | Corridor Name | No. of Submissions | Rationale | Response | Written Submissions |
-| --- | --- | --- | --- | --- | --- | --- |
 | 36 | NA | Wicklow to Laragh | 1 | Connections within Wicklow can increase cycle accessibility for tourists to various attractions. | Laragh settlement of <1k (2016 census), Wicklow\nincluded on NCN as a secondary node. Connection within 20km trip distance, but better aligned to county network – no adjustment required to proposed NCN. |  |
 | 37 | 13A | Castlebar to Longford | 1 | Existing railway corridor can be leveraged to include Swinford into the NCN by choosing this alternative corridor option. | NCN corridor 13B scored better than 13A in the Options Assessment, particularly regarding settlements. It also aligns better with other proposed corridors reducing duplicate infrastructure – no adjustment required to proposed NCN. |  |
 | 38 | NA | Integration with Liffey Tolka Project | 1 | Incorporation of these planned cycleways along Dublin Port will create more widespread access to the larger NCN network for cyclists in this area of the city and vice versa. | Dublin Port included as secondary node on NCN. Integration with planned Tolka Project could be included as part of Connolly-Dublin Port corridor, but NCN would not incorporate entire route of proposed Liffey Tolka Project. | Dublin Port Company |
 
 #### Appendix D
 
-#### **Market Research Findings**
+#### Market Research Findings
 
 ##### Findings and Insights from Response to Nationally Representative Survey
 
 | Question / Theme | Findings | Insights |
 | --- | --- | --- |
-| Who Cycles? |  Those who cycle more are generally more confident cyclists  Those aged 55+ are over-represented in non cyclists and those aged 35-44 are over represented in Enthusiastic Cyclists  Female representation decreases with trip frequency ABC1 socio-economic group10 is over  represented in Enthusiastic Cyclists  Those living in larger settlements tend to cycle more frequently  E-cycle ownership increases with frequency of trips, although Enthusiastic Cyclists are less likely than Daily Cyclists to own e-cycle (38% compared to 43%)  E-cycle owners tend to cycle more frequently, than non-motorised cycle owners  While the vast majority of respondents would like to cycle more (80%), desire to cycle aligns more with current cycling confidence level |  There is a large cohort of the population currently not cycling who want to cycle (approximately 20% of the general population)  The more confident a person is on a cycle, the more they want to cycle and the more frequently they cycle – increasing general cycling confidence should increase both the number of active cyclists and cycle trips  Campaigns to increase cycling may need to target differing needs of segments; women, those aged 55+ and more rural residents are all less likely to cycle |
+| Who Cycles? |  Those who cycle more are generally more confident cyclists  Those aged 55+ are over-represented in non cyclists and those aged 35-44 are over represented in Enthusiastic Cyclists  Female representation decreases with trip frequency ABC1 socio-economic group<sup>10</sup> is over  represented in Enthusiastic Cyclists  Those living in larger settlements tend to cycle more frequently  E-cycle ownership increases with frequency of trips, although Enthusiastic Cyclists are less likely than Daily Cyclists to own e-cycle (38% compared to 43%)  E-cycle owners tend to cycle more frequently, than non-motorised cycle owners  While the vast majority of respondents would like to cycle more (80%), desire to cycle aligns more with current cycling confidence level |  There is a large cohort of the population currently not cycling who want to cycle (approximately 20% of the general population)  The more confident a person is on a cycle, the more they want to cycle and the more frequently they cycle – increasing general cycling confidence should increase both the number of active cyclists and cycle trips  Campaigns to increase cycling may need to target differing needs of segments; women, those aged 55+ and more rural residents are all less likely to cycle |
 | Where do they Cycle? |  While lower in rural areas, the majority of people own or have access to a cycle  Large town and small town residents show the highest desire to own / access a cycle  Respondents less likely to commute by cycle than take a trip by cycle for visiting, recreation or exercise  Most cyclists make trips of <5km, except for recreational (non-family) and exercise trips which are on average longer (54% and 53% respectively)  E-cycles increase the percentage of cyclists making 5-20km commuting trips, but not those making >20km trips. |  Cycle access / ownership programs might be beneficially targeted at rural and small town residents  More people cycle for recreational purposes than commuting purposes, although commuting trips may represent a large proportion of total trips  Longer distance trips (>10km) should cater more towards recreational and exercise use / preferences  Significant increase in >20km commutes potentially limited with increased adoption of e cycles |
 | Infrastructure Preferences |  Safety is the top factor influencing a person's decision to make a trip by cycle  Enthusiastic Cyclists rank safety and security lower, but adjacent traffic volume and speed higher than other groups as well as the need to transport people / items  Women rank safety and security higher than men, but this decreases with age – "None of |  Even those with no confidence cycling in general feel some level of confidence, on average, on a greenway or cycleway  Providing safe segregated cycle infrastructure should increase general cycling confidence and be the |
 
-10 CSO classification to represent 'Professional workers'
+<sup>10</sup> CSO classification to represent 'Professional workers'
 
 | Question / Theme | Findings | Insights |
 | --- | --- | --- |
-|  | the above" is top ranked in 55+ age group11 Men consistently rank safety and security as top factor, but similar to women "None of the above" also increases with age.  Segregated cycle infrastructure (greenways and cycle tracks) is preferred for >60% of respondents across all trip types. Regional / local roads and grey ways score highest for exercise use (7%).  The more frequently you cycle, the more confident a cyclist you are  Cycling confidence is impacted by infrastructure; average confidence on greenways and cycle tracks increases even for those with no confidence  Women are less confident cyclists than men across all age groups and appear to lose confidence with age | preferred option for most cyclists across all trip types  Safety should be the top priority for infrastructure design  Ingrained behaviour / preferences may limit change to cycling behaviour in older age groups |
+|  | the above" is top ranked in 55+ age group<sup>11</sup> Men consistently rank safety and security as top factor, but similar to women "None of the above" also increases with age.  Segregated cycle infrastructure (greenways and cycle tracks) is preferred for >60% of respondents across all trip types. Regional / local roads and grey ways score highest for exercise use (7%).  The more frequently you cycle, the more confident a cyclist you are  Cycling confidence is impacted by infrastructure; average confidence on greenways and cycle tracks increases even for those with no confidence  Women are less confident cyclists than men across all age groups and appear to lose confidence with age | preferred option for most cyclists across all trip types  Safety should be the top priority for infrastructure design  Ingrained behaviour / preferences may limit change to cycling behaviour in older age groups |
 | Route Preferences |  Most people are willing to divert commuting trips for segregated cycle infrastructure  Preference between using a regional road or national road (with cycle lane) is not clear cut, with exception of Enthusiastic Cyclists who strongly prefer using a regional road  More direct long-distance trips are slightly preferred in general (44% compared to 37%), with the exception of Enthusiastic Cyclists who have a strong preference for longer greenway routes (48% compared to (28%)  There is general agreement that pedestrians should share space with cyclists on greenways (53% agree, 27% disagree) |  Cyclists will take a longer route to use safer infrastructure  Enthusiastic Cyclists have preferences distinct to other cyclist segments, but are a small proportion of cyclists overall  Greenways should continue to facilitate both pedestrians and cyclists |
 
-11 The response options to the question "What factors influence your decision to make a trip by cycle?" were: i) Safety and Security, ii) Need to transport other people or items, iii) Bicycle parking at destination, iv) Landscape/ scenery, v) Adjacent traffic speed, vi) Adjacent traffic volume, vii) Gradient, viii) Number of junctions, ix) Other (option to specify), and x) None of the above.
+<sup>11</sup> The response options to the question "What factors influence your decision to make a trip by cycle?" were: i) Safety and Security, ii) Need to transport other people or items, iii) Bicycle parking at destination, iv) Landscape/ scenery, v) Adjacent traffic speed, vi) Adjacent traffic volume, vii) Gradient, viii) Number of junctions, ix) Other (option to specify), and x) None of the above.
 
 #### Appendix E
 
-#### **Corridor Assessment**
+#### Corridor Assessment
 
 This Appendix outlines the Assessment Framework developed to determine the best performing Corridor, where multiple Corridor Options between two nodes had been identified.
 
 It also includes a series of tables presenting the assessment of the corridor options considered for the NCN and a summary of the preferred corridor options.
 
-#### **E.1** **Approach**
+#### E.1 Approach
 
 Where multiple options for NCN Corridors had been identified, the performance of each option was determined by consideration against a range of assessment criteria as described below. The assessment of Corridor Options against these criteria was informed by a series of specific data sets.
 
@@ -2620,15 +2596,12 @@ Where multiple options for NCN Corridors had been identified, the performance of
 | number of users. Future-proof cycle route capacity, taking account of population growth and additional demand from modal shift. | Integration with Tourist Attractions | Fáilte Ireland database of tourist attractions with visitor numbers <200k total visitors in 2019. |
 | Scenery and Route Attractiveness | ESRI Basemap |
 | Connect to strategic destinations outside of urban areas as appropriate (including centres of education, centres of employment, and leisure destinations). |  |  |
-
-| NCN Plan Objectives | NCN Assessment Criteria | Data Set |
-| --- | --- | --- |
 | Enhance local environments and biodiversity where possible (e.g., pollinator plans, green corridors). Support the development of cycling and walking culture in Ireland. | Impact on sensitive areas | Database of Special Protection Areas, Special Areas of Conservations and Proposed National Heritage Areas / National Heritage Areas and architectural conservation areas – Developed by AECOM. |
 | Connect to strategic destinations outside of urban areas (including | Social Inclusion | Pobal deprivation index - Developed by AECOM |
 | transport hubs and tourist destinations), as appropriate. | Integration with Smaller Settlements | Database of smaller settlements between the 1,000 and 5,000 population (Other Nodes) |
 |  | Gradient | ESRI Contour Maps |
 
-##### **E.2** **Assessment Methodology**
+##### E.2 Assessment Methodology
 
 Geospatial analysis of multiple datasets was central to the assessment of options. ArcGIS was used extensively to undertake the assessment of corridor options. A 2km buffer was applied from the centre line of indicative routes to give a 4km assessment zone along each of the NCN Corridors. Within these 4km corridors key assessment criteria as describe above were calculated to inform a multi criteria analysis of options.
 
@@ -2644,15 +2617,15 @@ The existing level of commuting demand was estimated for each Corridor Option ba
 
 ##### Leisure Trips
 
-To assess how each Corridor Option promotes the use of active modes for leisure trips a database of leisure locations was compiled, containing the location of sporting clubs, off-road cycle trails and other leisure facilities. Corridor Options were then buffered12 in ArcGIS and intersected with leisure facility locations. The number of locations within the Corridor buffer was counted and compared across Corridor Options to highlight the best performing Option.
+To assess how each Corridor Option promotes the use of active modes for leisure trips a database of leisure locations was compiled, containing the location of sporting clubs, off-road cycle trails and other leisure facilities. Corridor Options were then buffered<sup>12</sup> in ArcGIS and intersected with leisure facility locations. The number of locations within the Corridor buffer was counted and compared across Corridor Options to highlight the best performing Option.
 
 ##### School Trips
 
-A database of all primary and secondary school locations in the country was compiled and plotted in ArcGIS. Corridor Options were then buffered13 in ArcGIS either side of the Option and intersected with the location of schools. The number of schools within the Corridor Option buffer was counted and compared across Corridor Options to highlight the best performing Option.
+A database of all primary and secondary school locations in the country was compiled and plotted in ArcGIS. Corridor Options were then buffered<sup>13</sup> in ArcGIS either side of the Option and intersected with the location of schools. The number of schools within the Corridor Option buffer was counted and compared across Corridor Options to highlight the best performing Option.
 
-12 2km buffer is applied in all areas
+<sup>12</sup> 2km buffer is applied in all areas
 
-13 2km buffer is applied in all areas
+<sup>13</sup> 2km buffer is applied in all areas
 
 ##### Safety
 
@@ -2720,7 +2693,7 @@ In developing Corridor Options emphasis was placed on making connections with ex
 
 Severe gradients have a negative impact on the likelihood of people switching to cycling. This element informed the scoring and ranking of Corridors in terms of their demand. Options were ranked based on their route through contour maps with the route with the least amount of gradient change being more favourable.
 
-#### **E.3** **Scoring System**
+#### E.3 Scoring System
 
 A 5-point Likert scale was used to analyse the different corridor options. The highest rank given showing major advantages compared to the other option(s) and the lowest rank given showing major disadvantages compared to other option(s). This is outlined below. The scores were assigned manually based on a review of the output from the GIS analysis of each option.
 
@@ -2731,7 +2704,7 @@ A 5-point Likert scale was used to analyse the different corridor options. The h
 | Minor disadvantages over other option(s) | -1 |
 | Major disadvantages over other option(s) | -2 |
 
-#### **E.4** **Assessment Summary**
+#### E.4 Assessment Summary
 
 Following the analysis and options assessment outlined in the method above, the preferred corridor options are listed below. Full details of the assessment for each corridor are provided in Section E.5.
 
@@ -2760,7 +2733,7 @@ Following the analysis and options assessment outlined in the method above, the 
 | Enniscorthy to Waterford | 47 | B | Newry to Dundalk | 90 | B |
 | Enniscorthy to Wexford | 50 | B |  |  |  |
 
-#### **E.5** **Assessment Details**
+#### E.5 Assessment Details
 
 Options assessments are detailed here. Specifically, the options were assessed based on estimated demand, safety, integration with existing and planned cycle infrastructure, environmental impacts, social inclusion, and connectivity to smaller settlements, transport modes and tourist attractions.
 
@@ -3939,7 +3912,7 @@ Option B is the preferred option due to its existing alignments, scenery and rou
 
 #### Appendix F
 
-#### **SEA Screening Report**
+#### SEA Screening Report
 
 ![](assets/p180-f01.webp)
 
@@ -3948,15 +3921,12 @@ Option B is the preferred option due to its existing alignments, scenery and rou
 | Prepared by | Checked by | Verified by | Approved by |
 | --- | --- | --- | --- |
 | Nick Chisholm-Batten Associate Director | Alastair Peattie Associate Director | Ben Green Associate Director | Ben Green Associate Director |
-|  |  |  |  |
 
 ##### Revision History
 
 | Revision | Revision date | Details | Authorized | Name | Position |
 | --- | --- | --- | --- | --- | --- |
 | V2.0 | th November 12 2021 | Draft for client comment | th November 12 2021 | Nick Chisholm Batten | Associate Director |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
 
 ##### Prepared for:
 
@@ -3972,7 +3942,7 @@ T: +353 1 238 3100 aecom.com
 
 This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use of our client (the "Client") in accordance with generally accepted consultancy principles, the budget for fees and the terms of reference agreed between AECOM and the Client. Any information provided by third parties and referred to herein has not been checked or verified by AECOM, unless otherwise expressly stated in the document. No third party may rely upon this document without the prior and express written agreement of AECOM.
 
-##### **Table of Contents**
+##### Table of Contents
 
 | 1. | Introduction1 |  |
 | --- | --- | --- |
@@ -3992,40 +3962,40 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
 |  | Setting the framework for plans and projects 8 |  |
 |  | Conclusions 9 |  |
 
-*This* *page* *is* *intentionally* *blank.*
+*This page is intentionally blank.*
 
-#### **1.** **Introduction**
+#### 1. Introduction
 
-#### **Purpose of this SEA** **Screening Report**
+#### Purpose of this SEA Screening Report
 
 - 1.1 This Strategic Environmental Assessment (SEA) Screening Report has been prepared in relation to the National Cycle Network Plan by AECOM.
 - 1.2 The purpose of the Screening Report is to set out a screening opinion with regards to whether a full SEA process is required to accompany the development of the National Cycle Network Plan. The screening opinion is to be presented to the statutory consultation bodies for SEA, the Environmental Protection Agency (EPA) and the Minister for the Environment, Climate and Communications for their comment.
 
-#### **Strategic Environmental Assessment** **and screening**
+#### Strategic Environmental Assessment and screening
 
 - 1.3 Directive 2001/42/EC 'The SEA Directive' requires certain plans and programmes to undergo a SEA process. An SEA is the formal, systematic evaluation of the likely significant environmental effects of implementing a plan or programme, or variation to a plan or programme before a decision is made to adopt it.
 - 1.4 The requirement for SEA in Ireland was introduced by European Communities (Environmental Assessment of Certain Plans and Programmes) Regulations 2004 (S.I. 435 of 2004) and The Planning and Development Strategic Environmental Assessment (SEA) Regulations 2004 (S.I. 436 of 2004). These Regulations have since been amended by the European Communities (Environmental Assessment of Certain Plans and Programmes) (Amendment) Regulations 2011 (S.I. No. 200 of 2011) and the Planning and Development (SEA) (Amendment) Regulations 2011 (S.I. No. 201 of 2011). These transposed the SEA Directive into Irish law.
 - 1.5 Section 9 (4) of SI No. 435/2004 requires the screening of individual plans or programmes, based on the criteria in Schedule 1 of the SEA Regulations, which will support a determination as to whether or not significant effects on the environment would be likely to arise.
 
-#### **Structure of this SEA Screening Report**
+#### Structure of this SEA Screening Report
 
 - 1.6 This Screening Report provides a screening opinion as to whether the National Cycle Network Plan is likely to lead to significant environment effects, and as such requires an SEA process. In this context it presents the following:
   - Details and context of the National Cycle Network Plan, including its scope and likely content, its relationship with national, regional and local plans and strategies and the key environmental constraints in the vicinity of the areas affected by the National Cycle Network Plan (**Chapter 2**)
   - A discussion of the potential significant environmental effects of the National Cycle Network Plan and their significance (**Chapter 3**); and
   - A summary of the screening opinion (**Chapter 4**).
 
-#### **2.** **Overview of the National Cycle** **Network** **Plan**
+#### 2. Overview of the National Cycle Network Plan
 
-#### **The National Cycle Network Plan**
+#### The National Cycle Network Plan
 
 - 2.1 Transport Infrastructure Ireland (TII) are currently working with key stakeholders to prepare a new National Cycle Network (NCN) Plan. This will map existing cycling infrastructure and identify gaps where future investment could be focused in order to establish a comprehensive and connected cycling network around Ireland.
 - 2.2 The NCN Plan will focus on the inter-urban network with a priority on connectivity between urban areas of 5,000+ population, as well as to strategic destinations outside of urban areas (including transport hubs, centres of education, centres of employment, leisure destinations, and tourist destinations). It will aim to maximise the number of users and encourage modal shift. Where possible, the network will also optimise the potential for daily activities via active travel (e.g. school and work commutes) and integrate with existing and proposed active travel infrastructure.
 - 2.3 The plan continues the previous work of TII's National Cycle Network Scoping Study (2010) which proposed a high-level route corridor connecting urban centres of 10,000+ population. It also aligns with the ongoing work of the National Transport Authority (NTA) in developing urban cycle networks in areas of 5,000+ population. As such, the NCN Plan aims to compliment the various active travel infrastructure projects currently under development, and in planning, by providing a core spine that other networks and routes can connect to and expand upon.
 - 2.4 The vision for the NCN Plan is as follows:
 
-*Develop a safe, connected, and inviting cycle network between urban areas and key*  *destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce*  *the carbon impact of transport and promote a healthy and inclusive society.*
+*Develop a safe, connected, and inviting cycle network between urban areas and key destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce the carbon impact of transport and promote a healthy and inclusive society.*
 
-#### **Scope** **/** **geographical coverage of the NCN Plan**
+#### Scope / geographical coverage of the NCN Plan
 
 - 2.5 The NCN Plan will set out a proposed national cycle network connecting settlements with 5,000 inhabitants or more along identified corridors (**Figure 2.1**). It will also seek to connect key strategic destinations, (e.g. top tourist attractions, transport hubs, centres of education, centres of employment and others).
 - 2.6 The likely corridors identified through the NCN Plan will mainly cover non-urban areas. This is given urban cycle networks are being covered by work currently being undertaken by the NTA.
@@ -4033,7 +4003,7 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
 
 ![Figure 2.1: Settlements of over 5,000 inhabitants in the Republic of Ireland](assets/p186-f01.webp)
 
-#### **Wider policy framework associated with the NCN** **Plan**
+#### Wider policy framework associated with the NCN Plan
 
 - 2.8 The National Development Plan 2021-2030 highlights that the NCN Plan will provide a framework for a comprehensive and connecting cycling network and serve to inform future planning and project delivery decisions in relation to walking and cycling infrastructure. In this respect the National Development Plan highlights that it will be a valuable resource in relation to active travel connectivity around Ireland.
 - 2.9 The NCN Plan is also being prepared in close conjunction with the NTA's various initiatives on local cycle networks and in association with the provisions of the following:
@@ -4046,14 +4016,14 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
   - Public Spending Code (PSC).
 - 2.10 The NCN Plan is not specifically required by legislative, regulatory or administrative provisions. It is however being progressed as a key component of the development of a National Cycle Network in Ireland.
 
-#### **Key environmental constraints potentially affected** **by the NCN Plan**
+#### Key environmental constraints potentially affected by the NCN Plan
 
 - 2.11 As highlighted above, the NCN Plan will focus on key inter-urban routes. Whilst still to be determined, the corridors to be identified have the potential to pass through or close to key environmental designations in Ireland, focus on sensitive locations such as disused railway lines and canal corridors, and affect key habitats such as bogs or heathlands.
 - 2.12 The designations with the potential to be affected include: National Parks; Special Areas of Conservation, Special Protection Areas and Ramsar sites; and Natural Heritage Areas. They also have the potential to affect features recorded on the Site and Monuments Record and National Inventory of Architectural Heritage.
 
-#### **3.** **Screening determination**
+#### 3. Screening determination
 
-#### **Screening criteria**
+#### Screening criteria
 
 - 3.1 Schedule 1 of S.I. No. 435/2004 European Communities (Environmental Assessment of Certain Plans and Programmes) Regulations 2004 (as amended) sets out the criteria for determining the likely significant effects of implementing the plan on the environment. The criteria are based on those set out in Annex II of the SEA Directive.
 - 3.2 These criteria are as follows:
@@ -4076,13 +4046,13 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
     - the effects on areas or landscapes which have a recognised national, European Union or international protection status.
 - 3.3 The following section of this Screening Report therefore assesses the proposed NCN Plan against the criteria set out above.
 
-#### **Screening assessment**
+#### Screening assessment
 
 3.4 **Table 3.1** and **Table 3.2** below presents the screening assessment using the criteria for determining the likely significance of effects as set out in the Annex II of the SEA Directive and Schedule 1 of the SEA Regulations.
 
-**Table 3.1: Screening assessment relating to Schedule 1 (1)** **of the SEA Regulations**
+**Table 3.1: Screening assessment relating to Schedule 1 (1) of the SEA Regulations**
 
-**The characteristics of the plan, having due regard, in particular,** **to the following criteria**
+**The characteristics of the plan, having due regard, in particular, to the following criteria**
 
 |  |  |
 | --- | --- |
@@ -4095,7 +4065,7 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
 
 **Table 3.2: Screening assessment relating to Schedule 1 (2) of the SEA Regulations**
 
-##### **Characteristics of the effects and of the area likely to be affected, having regard, in** **particular, to**
+##### Characteristics of the effects and of the area likely to be affected, having regard, in particular, to
 
 | Criteria | Screening assessment |
 | --- | --- |
@@ -4111,30 +4081,30 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
 | The effects on areas or landscapes which have a recognised national, European Union or international protection status. | Heritage Areas. These corridors are also likely to be in locations in proximity to features recorded on the Site and Monuments Record and National Inventory of Architectural Heritage. Whilst the NCN Plan has the potential to take forward corridors within areas of significant environmental sensitivity, the plan will not propose specific schemes within these corridors. However, within these corridors, the plan will set |
 |  | the framework for plans and projects which have the potential to have significant environment effects. These could include short, medium and long-term effects, direct and indirect effects, and cumulative effects. |
 
-#### **4.** **Summary and conclusions**
+#### 4. Summary and conclusions
 
 4.1 The NCN Plan has been screened against the criteria set out in the SEA Directive and implementing SEA Regulations. The below summary discusses the two overarching considerations on whether the NCN Plan should be screened in as requiring a full SEA process.
 
-#### **Legislative, regulatory or administrative provisions**
+#### Legislative, regulatory or administrative provisions
 
 - 4.2 Article 2 of the SEA Directive and Schedule 2 2.(3) of S.I. No 435/2004 suggests that SEA may only be required for plans and programmes which are required by "legislative, regulatory or administrative provisions".
-- 4.3 Whilst the NCN Plan is not specifically required by legislative, regulatory or administrative provisions, case law in Ireland suggests that this is not a reason to screen out the plan for SEA. In this respect European Commission guidance1 on the issue suggests that, relating to nonmandatory plans and programmes:
-  - *"Where there is any doubt, the distinction between plans* *and programmes and other measures*  *should be drawn by referring to the specific objective laid down in Article 1 of the SEAD [SEA*  *Directive], namely that plans and programmes which are likely to have significant effects on the*  *environment are subject to an* *environmental assessment."*
+- 4.3 Whilst the NCN Plan is not specifically required by legislative, regulatory or administrative provisions, case law in Ireland suggests that this is not a reason to screen out the plan for SEA. In this respect European Commission guidance<sup>1</sup> on the issue suggests that, relating to nonmandatory plans and programmes:
+  - *"Where there is any doubt, the distinction between plans and programmes and other measures should be drawn by referring to the specific objective laid down in Article 1 of the SEAD [SEA Directive], namely that plans and programmes which are likely to have significant effects on the environment are subject to an environmental assessment."*
 - 4.4 In light of these considerations, the NCN Plan should not be screened out for SEA due to it not being a mandatory plan required by legislative, regulatory or administrative provisions.
 
-#### **Setting the framework** **for plans and projects**
+#### Setting the framework for plans and projects
 
-- 4.5 Schedule 2 2.(9) of SI No 435/2004 highlights that an SEA "*shall be carried out for all plans and*  *programmes…which are prepared for agriculture, forestry, fisheries, energy, industry, transport,*  *waste management, water management, telecommunications and tourism, and which set the*  *framework for future development consent of projects listed in Annexes I and II to the*  *Environmental Impact Assessment Directive*".
+- 4.5 Schedule 2 2.(9) of SI No 435/2004 highlights that an SEA "*shall be carried out for all plans and programmes…which are prepared for agriculture, forestry, fisheries, energy, industry, transport, waste management, water management, telecommunications and tourism, and which set the framework for future development consent of projects listed in Annexes I and II to the Environmental Impact Assessment Directive*".
 - 4.6 A key consideration is therefore whether the NCN Plan sets the framework for projects which require Environmental Impact Assessment.
 - 4.7 In this regard the NCN Plan will identify, at a strategic-level, key corridors for interventions. Detailed proposals for these corridors will then be implemented through subsequent plans and projects. In terms of whether these projects are likely to require EIA, this depends on whether they meet the criteria set out by provisions relating to the classes set out in Annex I or II of the EIA Directive, specifically in Schedule 5, Part 2 of the Planning and Development Regulations 2001, as amended.
 - 4.8 Whilst cycling infrastructure is not specifically highlighted in Schedule 5, Part 2, there is some potential for projects which subsequently come forward within the identified corridors to require EIA. As such, the determination of whether such projects would require an EIA is dependent on the outcome of EIA screening on these projects.
 - 4.9 The NCN Plan may also set the framework for plans which cover smaller elements of the National Cycle Network. Whilst these would not be plans deemed as mandatory under legislative, regulatory or administrative provisions, these plans could potentially include proposals which have the potential to have significant effects on the environment. These plans may therefore themselves require SEA.
 
-1 European Commission 2017 REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT under Article 12(3) of Directive 2001/42/EC on the assessment of the effects of certain plans and programmes on the environment https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52017DC0234&from=EN
+<sup>1</sup> European Commission 2017 REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT under Article 12(3) of Directive 2001/42/EC on the assessment of the effects of certain plans and programmes on the environment https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52017DC0234&from=EN
 
 4.10 In this respect the NCN Plan has the potential to set the framework for plans and projects which have the potential to lead to significant effects on the environment.
 
-#### **Conclusions**
+#### Conclusions
 
 - 4.11 In conclusion, the NCN Plan will identify, at a national level, key strategic corridors for interventions. It will comprise a proposed national network connecting settlements of over 5,000 inhabitants along identified corridors, including key strategic destinations. Detailed proposals for these corridors will then be taken forward and implemented through subsequent plans and projects.
 - 4.12 Whilst the NCN Plan will itself not propose detailed interventions within the identified corridors, it will influence the location of new strategic active travel infrastructure, particularly outside urban areas. This infrastructure has the potential to take place in locations with significant environmental sensitivity, including in terms of landscape, historic environment and biodiversity designations.
@@ -4165,7 +4135,6 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
 | --- | --- | --- | --- | --- | --- |
 | V1.0 | th May 2022 6 | Consultation version | th May 2022 6 | Nick Chisholm-Batten | Associate Director |
 | V2.0 | 28th July 2022 | Draft Final (Updated) | 28th July 2022 | Nick Chisholm-Batten | Associate Director |
-|  |  |  |  |  |  |
 
 ##### Prepared for:
 
@@ -4181,7 +4150,7 @@ T: +353 1 238 3100 aecom.com
 
 This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use of our client (the "Client") in accordance with generally accepted consultancy principles, the budget for fees and the terms of reference agreed between AECOM and the Client. Any information provided by third parties and referred to herein has not been checked or verified by AECOM, unless otherwise expressly stated in the document. No third party may rely upon this document without the prior and express written agreement of AECOM.
 
-#### **Table of Contents**
+#### Table of Contents
 
 | 1. | Intro | ductionduction | 1 |
 | --- | --- | --- | --- |
@@ -4240,9 +4209,9 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
 | Submissions | 93 |
 | Appendix B: Corridor Options Assessment Tables | 104 |
 
-#### **1.** **Introduction**
+#### 1. Introduction
 
-#### **1.1** **Overview**
+##### 1.1 Overview
 
 AECOM were commissioned to undertake an independent strategic environmental assessment of the National Cycle Network Plan (referred to hereafter as the 'NCN Plan').
 
@@ -4250,7 +4219,7 @@ Strategic environmental assessment (SEA) is a systematic process of predicting a
 
 This document updates the draft SEA Environmental Report which was published alongside the NCN Plan for public consultation in May 2022. The Environmental Report was the main output of the SEA process and provided stakeholders with an overview of the likely significant effects of the NCN Plan and reasonable alternatives.
 
-#### **1.2** **Background to the National Cycle Network** **(NCN)** **Plan**
+##### 1.2 Background to the National Cycle Network (NCN) Plan
 
 Transport Infrastructure Ireland (TII) worked with key stakeholders to prepare a new National Cycle Network Plan ('NCN Plan'). The NCN Plan maps existing cycling infrastructure and identifies gaps where future investment could be focused to establish a comprehensive and connected cycling network around Ireland.
 
@@ -4258,7 +4227,7 @@ The NCN Plan focuses on linking cities and towns of over 5,000 people with a saf
 
 The NCN builds on previous work completed by TII and aligns with the work being undertaken by the National Transport Authority (NTA) in developing urban and county level cycle networks. It integrates with other cycle routes and networks in various stages of development, including the EuroVelo routes, greenways and the Strategic Plan for Greenways in Northern Ireland. The NCN plan will complement these other cycling development projects and will provide a core spine that other networks and routes can connect to.
 
-#### **1.3** **Scope / Geographical Coverage of the NCN Plan**
+##### 1.3 Scope / Geographical Coverage of the NCN Plan
 
 The NCN Plan sets out a coherent and coordinated network of cycle corridors connecting settlements with 5,000 inhabitants or more. It integrates with and complements other existing and proposed cycle routes and networks.
 
@@ -4268,17 +4237,17 @@ Whilst the NCN Plan does not include specific or detailed routes, it does identi
 
 **Figure 1.1** highlights the potential nodes that were focussed on through the development of the NCN Plan.
 
-It is an objective of the NCN Plan to *'integrate with existing and proposed cycling infrastructure*  *in Northern Ireland, as appropriate'*.
+It is an objective of the NCN Plan to *'integrate with existing and proposed cycling infrastructure in Northern Ireland, as appropriate'*.
 
 Both the Department for Infrastructure and Sustrans Northern Ireland have been consulted in relation to the development of the NCN Plan with ongoing engagement planned to ensure integration of planned cycle networks across the border.
 
 ![Figure 1.1: Map of the Nodes Focussed on Through the Development of the NCN Plan](assets/p200-f01.webp)
 
-#### **1.4** **Vision and Aims for** **the** **NCN Plan**
+##### 1.4 Vision and Aims for the NCN Plan
 
 The vision statement of the NCN Plan is to:
 
-*"Develop a safe, connected, and inviting cycle network between urban areas and key*  *destinations to achieve accessible, sustainable, and high-quality routes that will help to*  *reduce the carbon impact of transport and promote a healthy and inclusive society."*
+*"Develop a safe, connected, and inviting cycle network between urban areas and key destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce the carbon impact of transport and promote a healthy and inclusive society."*
 
 The NCN aims to link towns, cities and destinations across Ireland with a safe, connected and inviting cycle network; encouraging more people away from their cars and onto their cycles. In this context the NCN aims to generate benefits for cyclists and communities across Ireland, including:
 
@@ -4290,7 +4259,7 @@ The NCN aims to link towns, cities and destinations across Ireland with a safe, 
 - Providing high-quality cycle infrastructure to promote safety, comfort and increased participation in cycling. Minimum design standards will be developed for how the network will be built.
 - Clearly signposting the network to identify and distinguish it from other cycle facilities.
 
-#### **1.5** **Development Process for the NCN Plan**
+##### 1.5 Development Process for the NCN Plan
 
 The approach to the Plan is structured around a five-stage process outlined in **Figure 1.2**. The current stage in plan development is Stage 5 - Finalisation.
 
@@ -4298,30 +4267,30 @@ The approach to the Plan is structured around a five-stage process outlined in *
 
 Following consultation on the draft NCN Plan (which was undertaken in May 2022), responses were analysed, and the NCN proposals were updated to reflect feedback received. Detailed plans for the roll out of the NCN over the coming years will then be developed.
 
-#### **2.** **Approach to the SEA**
+#### 2. Approach to the SEA
 
-#### **2.1** **Introduction**
+##### 2.1 Introduction
 
 Strategic Environmental Assessment (SEA) is a process for evaluating, at the earliest appropriate stage, the potential environmental implications of plans or programmes (P/Ps). The SEA process involves appraisal and reporting, proposing mitigation measures and monitoring environmental effects of plans, programmes, and strategies.
 
 The purpose is to ensure that the environmental consequences of P/Ps are assessed both during their preparation and prior to their adoption. The SEA process also gives specified 'environmental authorities', interested parties and the general public, an opportunity to comment on the environmental impacts of the proposed P/P and reasonable alternatives, and to be kept informed during the decision-making process.
 
-SEA derives from the Directive 2001/42/EC - *Assessment of Effects of Certain Plans and*  *Programmes on the Environment* (the '*SEA Directive*'). Article 1 of the SEA Directive states that:
+SEA derives from the Directive 2001/42/EC - *Assessment of Effects of Certain Plans and Programmes on the Environment* (the '*SEA Directive*'). Article 1 of the SEA Directive states that:
 
-*"The objective of this directive is to provide for a* *high level of protection of the environment*  *and to contribute to the integration of environmental considerations into the preparation*  *and adoption of plans and programmes with a view to promoting sustainable*  *development, by ensuring that, in accordance with this directive, an environmental*  *assessment is carried out of certain plans and programmes which are likely to have*  *significant effects on the environment."*
+*"The objective of this directive is to provide for a high level of protection of the environment and to contribute to the integration of environmental considerations into the preparation and adoption of plans and programmes with a view to promoting sustainable development, by ensuring that, in accordance with this directive, an environmental assessment is carried out of certain plans and programmes which are likely to have significant effects on the environment."*
 
 The requirement for SEA in Ireland was introduced by:
 
 - European Communities (Environmental Assessment of Certain Plans and Programmes) Regulations 2004 (S.I. No. 435 of 2004); as amended by European Communities (Environmental Assessment of Certain Plans and Programmes) (Amendment) Regulations 2011, (S.I. No. 200 of 2011); and
 - Planning and Development Strategic Environmental Assessment (SEA) Regulations 2004 (S.I. No. 436 of 2004), as amended by the Planning and Development (Strategic Environmental Assessment) (Amendment) Regulations 2011 (S.I. No. 201 of 2011).
 
-Schedule 2 (9) of S.I. No. 435 of 2004 highlights that an SEA "*shall be carried out for all plans*  *and programmes…which are prepared for agriculture, forestry, fisheries, energy, industry,*  *transport, waste management, water management, telecommunications* *and tourism, and*  *which set the framework for future development consent of projects listed in Annexes I and II*  *to the Environmental Impact Assessment Directiv*e". 1 The SEA for the NCN Plan has therefore
+Schedule 2 (9) of S.I. No. 435 of 2004 highlights that an SEA "*shall be carried out for all plans and programmes…which are prepared for agriculture, forestry, fisheries, energy, industry, transport, waste management, water management, telecommunications and tourism, and which set the framework for future development consent of projects listed in Annexes I and II to the Environmental Impact Assessment Directiv*e". <sup>1</sup> The SEA for the NCN Plan has therefore
 
-1 Section 9(1) of S.I. No. 435 of 2004 as amended by S.I. No. 200 of 2011
+<sup>1</sup> Section 9(1) of S.I. No. 435 of 2004 as amended by S.I. No. 200 of 2011
 
 been undertaken to meet the requirements S.I. No. 435 (as amended), referred to in this Environmental Report as the 'SEA Regulations'.
 
-#### **2.2** **Hierarchy** **of Planning and Environmental** **Assessment**
+##### 2.2 Hierarchy of Planning and Environmental Assessment
 
 The hierarchy of planning and environmental assessment in which the NCN Plan is situated is detailed on **Figure 2.1** below.
 
@@ -4331,15 +4300,15 @@ The National Planning Framework 2040 (NPF) was subject to a full SEA and Stage 2
 
 The priorities and objectives of the NCN Plan align with the objectives and priorities set out in the NPF and transport strategies focused on providing a safe and connected cycle network across Ireland.
 
-#### **2.3** **Overview of SEA Process and Stages**
+##### 2.3 Overview of SEA Process and Stages
 
 SEA is a systematic process for evaluating the environmental consequences of proposed plans or programmes to ensure environmental issues are fully integrated and addressed at
 
 the earliest appropriate stage of decision making, with a view to promoting sustainable development. The central focus of SEA is to enable environmental issues, and in particular '*likely significant environmental effects'* of a Plans or Programmes (P/Ps), to be taken into consideration during the plan or programme making process.
 
-The key phases in the SEA process as outlined in the Environmental Protection Agency's (EPA's) *SEA Process Checklist**2* are outlined in **Table 2.1**.
+The key phases in the SEA process as outlined in the Environmental Protection Agency's (EPA's) *SEA Process Checklist<sup>2</sup>* are outlined in **Table 2.1**.
 
-**Table 2.1:** **Overview of SEA Process**
+**Table 2.1: Overview of SEA Process**
 
 | Phase | Description | Status |
 | --- | --- | --- |
@@ -4348,7 +4317,7 @@ The key phases in the SEA process as outlined in the Environmental Protection Ag
 | 3. Environmental Assessment | The purpose of this stage of the process is to assess the likely significant impacts on the environment as a result of implementation of the P/P and consideration of reasonable alternatives. The output from this stage is an Environmental Report which accompanies the draft P/P for consultation. Transboundary consultation, was undertaken with the relevant authorities in Northern Ireland. | Complete (May 2022) |
 | 4. SEA Statement | Completion/adoption of the P/P taking account of likely significant environmental effects, any submissions or observations received from consultations and integration of mitigation and monitoring measures within the Plan. The Environmental Report was updated to reflect consultation comments, and an SEA Statement was prepared, summarising: • How environmental considerations have been integrated into the P/P; • How the environmental report, and any submissions or consultations have been taken into account in the preparation of the P/P; • The reasons for choosing the P/P; and • The measures decided for monitoring the significant environmental effects of implementation of the P/P. | Current Stage (Final) |
 
-2 EPA (2013).
+<sup>2</sup> EPA (2013).
 
 In the context of the SEA process for the NCN Plan, the key stages (following SEA screening) are set out in **Figure 2.2**.
 
@@ -4356,15 +4325,15 @@ In the context of the SEA process for the NCN Plan, the key stages (following SE
 
 A more detailed overview of the SEA process for the NCN Plan is presented below.
 
-#### **2.4** **SEA Screening** **(Stage 1)**
+##### 2.4 SEA Screening (Stage 1)
 
 An SEA Screening Report was prepared by AECOM for the NCN Plan in November 2021. The screening sought to determine whether a full SEA process was required for the NCN Plan. The report concluded the following:
 
-"... *the plan is likely to set the framework for subsequent plans and projects which have the*  *potential for significant effects on the environment. This includes, potentially, plans*  *requiring an SEA process or projects requiring an EIA process. For this reason, it is*  *concluded that a full SEA process is required to accompany the NCN Plan"*
+"... *the plan is likely to set the framework for subsequent plans and projects which have the potential for significant effects on the environment. This includes, potentially, plans requiring an SEA process or projects requiring an EIA process. For this reason, it is concluded that a full SEA process is required to accompany the NCN Plan"*
 
 Given the plan timescales, and the strong likelihood of the NCN Plan requiring SEA, a separate consultation on the SEA Screening Report was not undertaken for the Plan. The SEA instead progressed to the next steps of the process, scoping.
 
-#### **2.5** **SEA Scoping (Stage 2)**
+##### 2.5 SEA Scoping (Stage 2)
 
 Article 5 of the SEA Directive requires that the competent authority responsible for the plan or programme in question consult with 'environmental authorities' regarding the scope and level of detail to be included in the environmental report.
 
@@ -4378,7 +4347,7 @@ Reflecting the requirements of the SEA Regulations, the following information wa
 
 Drawing on the evidence base established and key issues identified through the above process, the Scoping Report presented an SEA Framework of objectives and assessment questions which would be used to assess plan proposals and alternatives.
 
-##### **2.5.1** **SEA Scoping Consultation**
+###### 2.5.1 SEA Scoping Consultation
 
 Statutory consultation on the SEA Scoping Report was undertaken with the 'environmental authorities' for SEA in Ireland in March 2022.
 
@@ -4403,11 +4372,11 @@ The submissions provided information on sources of guidance, useful resources an
 
 **Appendix A** provides a summary of the submissions received from the environmental authorities and transboundary consultees at scoping and provides an overview of how these comments have been considered and addressed.
 
-#### **2.6** **SEA Environmental Report** **(Stage 3)**
+##### 2.6 SEA Environmental Report (Stage 3)
 
 Stage 3 comprises the preparation of the main output of the SEA process: the SEA Environmental Report.
 
-The SEA Regulations require that an environmental report is published for consultation alongside the draft plan that shall "*identify, describe and evaluate the likely significant effects*  *on the environment of implementing the plan…and reasonable alternatives taking account of*  *the objectives and the geographical scope of the plan*". The report must then be taken into account, alongside consultation responses, when finalising the plan.
+The SEA Regulations require that an environmental report is published for consultation alongside the draft plan that shall "*identify, describe and evaluate the likely significant effects on the environment of implementing the plan…and reasonable alternatives taking account of the objectives and the geographical scope of the plan*". The report must then be taken into account, alongside consultation responses, when finalising the plan.
 
 This SEA Environmental Report therefore assesses and evaluates the likely significant effects of the NCN Plan and the alternatives. This is with a view to providing TII, stakeholders and the public with a clear understanding of the likely environmental consequences of implementing the NCN Plan.
 
@@ -4419,7 +4388,7 @@ Northern Ireland's statutory stakeholders and environmental authorities were als
 
 Submissions made on the draft NCN Plan and associated documents, including the SEA, have resulted in an update to this Environmental Report, in order to take account of consultation responses and in order to take account of the minor changes that were made to the NCN Plan following consultation.
 
-#### **2.7** **SEA Adoption Statement (Stage 4, Final** **Stage)**
+##### 2.7 SEA Adoption Statement (Stage 4, Final Stage)
 
 During this final stage of the SEA process (Stage 4), TII will publish an SEA Adoption Statement alongside the final adopted NCN Plan.
 
@@ -4427,7 +4396,7 @@ The SEA Adoption Statement includes how the SEA Environmental Report and consult
 
 The SEA Adoption Statement also includes the measures decided upon to monitor the significant environmental effects of implementing of the plan.
 
-#### **2.8** **Appropriate Assessment (AA)**
+##### 2.8 Appropriate Assessment (AA)
 
 Under the EU Habitats Directive Member States are required to ensure the protection, conservation, and management of the habitats and species of conservation in all European sites.
 
@@ -4435,13 +4404,13 @@ The Habitats Directive (92/43/EEC) was transposed into Irish law by both the Pla
 
 Appropriate Assessment (AA) screening is required for any project in Ireland (Article 6(3) of the Habitats Directive) with the potential to have a significant effect on a designated European site. AA is the assessment of the implications of a plan, alone and in-combination with other plans and projects, on the integrity of a Natura 2000 site, in view of its conservation objectives. There is an overlap between both the SEA and AA processes as both assessment regimes consider the potential impacts of a plan on biodiversity.
 
-The Draft NCN Plan has undergone AA screening during its preparation. The conclusion of the AA Screening3 was:
+The Draft NCN Plan has undergone AA screening during its preparation. The conclusion of the AA Screening<sup>3</sup> was:
 
-*"At this strategic stage these corridors are intentionally wide to enable detailed design work*  *to be undertaken to capture the most appropriate route.*
+*"At this strategic stage these corridors are intentionally wide to enable detailed design work to be undertaken to capture the most appropriate route.*
 
-3 AECOM (2022).
+<sup>3</sup> AECOM (2022).
 
-*Given this is and the multiple potential impacts associated with constructing new or*  *updating existing cycle routes, it is impossible to draw a conclusion of 'no likely significant*  *effect' in relation to the NCN Plan. Therefore, it is necessary to proceed to the next stage*  *of Appropriate Assessment. All potential NCN route corridors are screened in for the*  *Appropriate Assessment. "*
+*Given this is and the multiple potential impacts associated with constructing new or updating existing cycle routes, it is impossible to draw a conclusion of 'no likely significant effect' in relation to the NCN Plan. Therefore, it is necessary to proceed to the next stage of Appropriate Assessment. All potential NCN route corridors are screened in for the Appropriate Assessment. "*
 
 The Draft Plan was subject to a "Stage 2 AA" as required by Article 6(3) of the Habitats Directive (92/43/EEC) and a Natura Impact Report (NIR) was prepared and put on public display.
 
@@ -4449,49 +4418,49 @@ The preparation of the Draft Plan, SEA and AA has taken place concurrently and t
 
 ##### The NIR concluded:
 
-*"Given the flexibility of design of the proposed cycle routes it can be concluded that the*  *NCN would not have an adverse effect European sites alone."*
+*"Given the flexibility of design of the proposed cycle routes it can be concluded that the NCN would not have an adverse effect European sites alone."*
 
-*"Additionally, an in-combination assessment was also undertaken of relevant plans and*  *projects…*
+*"Additionally, an in-combination assessment was also undertaken of relevant plans and projects…*
 
-*Given that each of the land use plans provide a policy for European site protection and*  *each will have undergone their own Appropriate Assessment alone and in-combination and*  *would have concluded no adverse effects before the plans could become adopted…*
+*Given that each of the land use plans provide a policy for European site protection and each will have undergone their own Appropriate Assessment alone and in-combination and would have concluded no adverse effects before the plans could become adopted…*
 
-*It can be concluded that the NCN Plan would not have an adverse effect on the integrity of*  *European sites, either alone or in combination with other plans and projects."*
+*It can be concluded that the NCN Plan would not have an adverse effect on the integrity of European sites, either alone or in combination with other plans and projects."*
 
 The NIR also provided recommendations that should be included in the Final NCN Plan.
 
-#### **2.9** **SEA Guidance**
+##### 2.9 SEA Guidance
 
-The SEA process has been undertaken to meet the requirements of Directive 2001/42/EC *on*  *the Assessment of the Effects of Certain Plans and Programmes on the Environment* (the SEA Directive) and the national implementing legislation, S.I. No. 435 of 2004, as amended by Regulations S.I. No. 200 of 2011.
+The SEA process has been undertaken to meet the requirements of Directive 2001/42/EC *on the Assessment of the Effects of Certain Plans and Programmes on the Environment* (the SEA Directive) and the national implementing legislation, S.I. No. 435 of 2004, as amended by Regulations S.I. No. 200 of 2011.
 
 The following principal sources of guidance were identified during the SEA process, including in the preparation of the Environmental Report:
 
 - Department of Communications, Climate Action & Environment (DCCAE) (2019). Climate Action Plan 2019, To Tackle Climate Breakdown.
-- Department of Environment, Community and Local Government (DECLG) (2013). *Integrated Biodiversity Impact Assessment –* *Streamlining AA, SEA and EIA*
+- Department of Environment, Community and Local Government (DECLG) (2013). *Integrated Biodiversity Impact Assessment – Streamlining AA, SEA and EIA*
 
-- *Processes: Practitioner's Manual. EPA Strive Programme 2007-2013. Strive Report*  *Series No. 106*.
-- Department of Environment, Community and Local Government (DECLG) (2013). *Circular Letter PL 9/2013: Article 8 (Decision Making) of EU Directives 2001/42/EC on*  *Strategic Environmental Assessment (SEA) as amended*.
-- Department of Environment, Community and Local Government (DECLG) (2013). *Circular Letter PSSP 6/2011: Further Transposition of EU Directive 2001/42/EC on*  *Strategic Environmental Assessment (SEA*).
-- Department of Environment, Heritage and Local Government (DEHLG) (2014). *Implementation of SEA Directive (2001/42/EC): Assessment of the Effects of Certain*  *Plans and Programmes on the Environment*.
-- Environmental Protection Agency (EPA) (2003)*. SEA Methodologies for Plans and*  *Programmes in Ireland –* *Synthesis Report*.
+- *Processes: Practitioner's Manual. EPA Strive Programme 2007-2013. Strive Report Series No. 106*.
+- Department of Environment, Community and Local Government (DECLG) (2013). *Circular Letter PL 9/2013: Article 8 (Decision Making) of EU Directives 2001/42/EC on Strategic Environmental Assessment (SEA) as amended*.
+- Department of Environment, Community and Local Government (DECLG) (2013). *Circular Letter PSSP 6/2011: Further Transposition of EU Directive 2001/42/EC on Strategic Environmental Assessment (SEA*).
+- Department of Environment, Heritage and Local Government (DEHLG) (2014). *Implementation of SEA Directive (2001/42/EC): Assessment of the Effects of Certain Plans and Programmes on the Environment*.
+- Environmental Protection Agency (EPA) (2003)*. SEA Methodologies for Plans and Programmes in Ireland – Synthesis Report*.
 - Environmental Protection Agency (EPA) (2008)*. SEA Process Checklist, 2008.*
-- Environmental Protection Agency (EPA) (2013)*. SEA Resource Manual for Local and*  *Regional Planning Authorities*.
-- Environmental Protection Agency (EPA) (2015)*. Developing and Assessing*  *Alternatives in Strategic Environmental Assessment -* *Good Practice Guidance*.
+- Environmental Protection Agency (EPA) (2013)*. SEA Resource Manual for Local and Regional Planning Authorities*.
+- Environmental Protection Agency (EPA) (2015)*. Developing and Assessing Alternatives in Strategic Environmental Assessment - Good Practice Guidance*.
 - Environmental Protection Agency (EPA) (2015)*. SEA Scoping Guidance Document*.
-- Environmental Protection Agency (EPA) (2017)*. GISEA Manual -* *Improving the*  *Evidence Base in SEA*.
-- Environmental Protection Agency (EPA) (2019 updated)*. Integrating Climate Change*  *into Strategic Environmental Assessment in Ireland -* *A Guidance Note*.
-- Environmental Protection Agency (EPA) (2019)*.* *Tiering of Environmental Assessment*  *-* *The Influence of Strategic Environmental Assessment on Project-level Environmental*  *Impact Assessment.*
-- Environmental Protection Agency (EPA) (2020)*.* *Good Practice Guidance on*  *Cumulative Effects Assessment in Strategic Environmental Assessment.*
-- Environmental Protection Agency (EPA) (2020)*. Guidance on Strategic Environmental*  *Assessment (SEA) Statements and Monitoring*.
-- Environmental Protection Agency (EPA) (2020)*. Ireland's Environment -* *An Integrated*  *Assessment 2020*.
-- Environmental Protection Agency (EPA) (2020)*. Second Review of SEA Effectiveness*  *in Ireland*.
+- Environmental Protection Agency (EPA) (2017)*. GISEA Manual - Improving the Evidence Base in SEA*.
+- Environmental Protection Agency (EPA) (2019 updated)*. Integrating Climate Change into Strategic Environmental Assessment in Ireland - A Guidance Note*.
+- Environmental Protection Agency (EPA) (2019)*. Tiering of Environmental Assessment - The Influence of Strategic Environmental Assessment on Project-level Environmental Impact Assessment.*
+- Environmental Protection Agency (EPA) (2020)*. Good Practice Guidance on Cumulative Effects Assessment in Strategic Environmental Assessment.*
+- Environmental Protection Agency (EPA) (2020)*. Guidance on Strategic Environmental Assessment (SEA) Statements and Monitoring*.
+- Environmental Protection Agency (EPA) (2020)*. Ireland's Environment - An Integrated Assessment 2020*.
+- Environmental Protection Agency (EPA) (2020)*. Second Review of SEA Effectiveness in Ireland*.
 - Environmental Protection Agency (EPA) (2021)*. SEA Pack*, September 2021.
-- Environmental Protection Agency (EPA) (2022)*. SEA Spatial Information Sources*  *inventory*, January 2022.
+- Environmental Protection Agency (EPA) (2022)*. SEA Spatial Information Sources inventory*, January 2022.
 
 - European Communities (EC) (1992). *DIRECTIVE 92/43/EEC.*
-- European Communities (EC) (2001)*. Directive 2001/42/EC on the assessment of*  *Certain Plans and Programmes on the Environment*.
-- European Communities (EC) (2004)*.* *Guidance on Implementation of Directive*  *2001/42/EC.*
-- European Communities (EC) (2013)*.* *Guidance on Integrating Climate Change and*  *Biodiversity into Strategic Environmental Assessment*.
-- European Communities (EC). (2002)*. Assessment of plans and projects significantly*  *affecting Natura 2000 sites -* *Methodological guidance on the provisions of Article 6(3)*  *and (4) of the Habitats Directive 92/43/EEC*.
+- European Communities (EC) (2001)*. Directive 2001/42/EC on the assessment of Certain Plans and Programmes on the Environment*.
+- European Communities (EC) (2004)*. Guidance on Implementation of Directive 2001/42/EC.*
+- European Communities (EC) (2013)*. Guidance on Integrating Climate Change and Biodiversity into Strategic Environmental Assessment*.
+- European Communities (EC). (2002)*. Assessment of plans and projects significantly affecting Natura 2000 sites - Methodological guidance on the provisions of Article 6(3) and (4) of the Habitats Directive 92/43/EEC*.
 - European Communities (EC). S.I. No. 200 of 2011 European Communities (Environmental Assessment of Certain Plans and Programmes) (Amendment) Regulations 2011.
 - European Communities (EC). S.I. No. 435 of 2004 Environmental Assessment of Certain Plans and Programmes) Regulations 2004*.*
 - EPA **AA GeoTool**: https://gis.epa.ie/EPAMaps/AAGeoTool
@@ -4503,39 +4472,39 @@ The following principal sources of guidance were identified during the SEA proce
 - EPA **WFD Application**: www.catchments.ie
 - GEOHIV*E Environmental Sensitivity Mapping* (2022).
 - Department for Communities (DfC) (2022). *Historic Environment Map Viewer.* Available at: https://www.communities-ni.gov.uk/services/historic-environment-mapviewer
-- Department for Infrastructure (DfI) (2015). *Strategic Planning Policy Statement* *for*  *Northern Ireland.*
+- Department for Infrastructure (DfI) (2015). *Strategic Planning Policy Statement for Northern Ireland.*
 - Department of Agriculture, Environment and Rural Affairs (DAERA) (2015). *Biodiversity Strategy for Northern Ireland to 2020*.
-- Department of Agriculture, Environment and Rural Affairs (DAERA) (2021). *Draft*  *Environment Strategy for Northern Ireland.*
-- Department of Agriculture, Environment and Rural Affairs (DAERA) (2013). *Northern*  *Ireland* S*tate of* *the Environment Report.* Available at: https://www.daerani.gov.uk/publications/state-environment-report-2013
+- Department of Agriculture, Environment and Rural Affairs (DAERA) (2021). *Draft Environment Strategy for Northern Ireland.*
+- Department of Agriculture, Environment and Rural Affairs (DAERA) (2013). *Northern Ireland* S*tate of the Environment Report.* Available at: https://www.daera-ni.gov.uk/publications/state-environment-report-2013
 
-- Department of Agriculture, Environment and Rural Affairs (DAERA) (2022). *Designated Scientific Sites.* Available at: www.daera-ni.gov.uk/landingpages/protected-areas
-- Department of Agriculture, Environment and Rural Affairs (DAERA) (2022). *Regional*  *Landscape Character Map viewer.* Available at: https://www.daerani.gov.uk/services/regional-landscape-character-areas-map-viewer
-- Department of Agriculture, Environment and Rural Affairs (DAERA) (2022). *Map*  *browser for NI protected sites and known priority habitat*. Available at: www.daerani.gov.uk/services/natural-environment-map-viewer
-- Department of Agriculture, Environment and Rural Affairs (DAERA) (2022). *Natural*  *Environment Datasets.* Available at: https://www.daera-ni.gov.uk/contacts/naturalenvironment-related-datasets
-- NI Heritage (2019). *Archaeology 2030 -* *A Strategic Approach for Northern Ireland*. Available at: niheritagedelivers.org
-- Northern Ireland Environment Agency (NIEA) (2013). *A Second Assessment of the*  *State of Northern Ireland's Environment.*
-- Northern Ireland Environment Agency (NIEA) (2021). *Water Framework Directive*  *Statistics Report.*
-- Department of Agriculture, Environment and Rural Affairs (DAERA) (2020). *Air*  *Pollution in Northern Ireland 2020.* Available at: https://www.airqualityni.co.uk/documents/technicalreports/Air\_Pollution\_in\_Northern\_Ireland\_2020\_Issue1-screen-optimised.pdf
-- Department of Agriculture, Environment and Rural Affairs (DAERA) *(2022).*  *Landscape Character of Northern Ireland.* Available at: *https://www.daera**ni.gov.uk/articles/landscape-character-northern-ireland*
-- Department of Finance (2022). *Northern Ireland Statistics and Research Agency*  *(NISRA*). Available at: https://www.nisra.gov.uk/
+- Department of Agriculture, Environment and Rural Affairs (DAERA) (2022). *Designated Scientific Sites.* Available at: www.daera-ni.gov.uk/landing-pages/protected-areas
+- Department of Agriculture, Environment and Rural Affairs (DAERA) (2022). *Regional Landscape Character Map viewer.* Available at: https://www.daerani.gov.uk/services/regional-landscape-character-areas-map-viewer
+- Department of Agriculture, Environment and Rural Affairs (DAERA) (2022). *Map browser for NI protected sites and known priority habitat*. Available at: www.daerani.gov.uk/services/natural-environment-map-viewer
+- Department of Agriculture, Environment and Rural Affairs (DAERA) (2022). *Natural Environment Datasets.* Available at: https://www.daera-ni.gov.uk/contacts/naturalenvironment-related-datasets
+- NI Heritage (2019). *Archaeology 2030 - A Strategic Approach for Northern Ireland*. Available at: niheritagedelivers.org
+- Northern Ireland Environment Agency (NIEA) (2013). *A Second Assessment of the State of Northern Ireland's Environment.*
+- Northern Ireland Environment Agency (NIEA) (2021). *Water Framework Directive Statistics Report.*
+- Department of Agriculture, Environment and Rural Affairs (DAERA) (2020). *Air Pollution in Northern Ireland 2020.* Available at: https://www.airqualityni.co.uk/documents/technicalreports/Air\_Pollution\_in\_Northern\_Ireland\_2020\_Issue1-screen-optimised.pdf
+- Department of Agriculture, Environment and Rural Affairs (DAERA) *(2022). Landscape Character of Northern Ireland.* Available at: *https://www.daerani.gov.uk/articles/landscape-character-northern-ireland*
+- Department of Finance (2022). *Northern Ireland Statistics and Research Agency (NISRA*). Available at: https://www.nisra.gov.uk/
 
-#### **3.** **Review of Relevant Plans, Polices and** **Programmes**
+#### 3. Review of Relevant Plans, Polices and Programmes
 
-#### **3.1** **Introduction**
+##### 3.1 Introduction
 
 This chapter sets out how the NCN Plan interacts with other key relevant plans, policies and programmes and their environmental protection objectives. A review of other plans, policies and programmes and the legislative framework is an important part of setting the context for the SEA and the NCN Plan.
 
 The SEA Directive states in Article 5(1) of Annex 1 that the environmental assessment must identify:
 
-"*the environmental protection objectives, established at International, European Union or*  *national level, which are relevant to the plan or programme, or modification to the plan or*  *programme, and the way those objectives and any environmental considerations have*  *been taken into account during its preparation*".
+"*the environmental protection objectives, established at International, European Union or national level, which are relevant to the plan or programme, or modification to the plan or programme, and the way those objectives and any environmental considerations have been taken into account during its preparation*".
 
 Therefore, the NCN Plan is part of a larger picture of overall national policies that must work towards a single set of overall objectives. Policies and objectives around issues such as land use, development, population distribution, sustainability and climate action, for example, are determined by other government agencies and authorities, but must be fully reflected in the NCN Plan.
 
 This appendix is not intended to represent a comprehensive list of all legislation / plans / programmes / guidelines, but rather a collation of the most relevant all legislation / plans / programmes / guidelines.
 
-##### **3.1.1** **UN Sustainable Development Goals**
+###### 3.1.1 UN Sustainable Development Goals
 
-Since 2015, Ireland has been a signatory to the United Nations (UN) Sustainable Development Goals (SDGs), which frame national agendas and policies to 2030. There are 17 SDGs which form part of the 2030 Agenda, which sets out a 15-year plan to achieve these goals (**Figure**  **3.1**). These goals are mirrored through EU strategies such as Europe 2020 and the European Regional Development Fund which emphasise smart, sustainable and inclusive growth.
+Since 2015, Ireland has been a signatory to the United Nations (UN) Sustainable Development Goals (SDGs), which frame national agendas and policies to 2030. There are 17 SDGs which form part of the 2030 Agenda, which sets out a 15-year plan to achieve these goals (**Figure 3.1**). These goals are mirrored through EU strategies such as Europe 2020 and the European Regional Development Fund which emphasise smart, sustainable and inclusive growth.
 
 Key priorities are to halt biodiversity loss, protect and improve the environment, and enable the transition to a circular economy. As sustainability is at the heart of long-term energy planning, it is important that the SDGs are integrated into Irish policymaking from the top tier down.
 
@@ -4553,43 +4522,43 @@ The development of the NCN Plan aligns with the following five UN SDGs, which ar
 
 The NCN Plan is consistent with these SDGs, in that it will develop a safe, connected, and cycle network between urban areas and key destinations. The NCN Plan will also achieve accessible, sustainable, and high-quality routes that will help to reduce the carbon impact of transport and promote a healthy and inclusive society.
 
-#### **3.2** **EU and National Legislation**
+##### 3.2 EU and National Legislation
 
 There is a legislative framework for the protection of the environment and our natural resources. Where relevant these are referenced in the plan-making process for the development plan and the NCN Plan includes relevant objectives for integration with key aims and requirements.
 
-4 United Nations (UN) (2022).
+<sup>4</sup> United Nations (UN) (2022).
 
 **Table 3.1** and **Table 3.2** provide a list of the principal EU and national legislation and EU frameworks respectively. These are not intended to be a register of all legislation / plans / programmes / guidelines, but rather an examination of the key environmental protection objectives relevant to the NCN Plan.
 
 **Table 3.1: Principal EU and National Legislation**
 
-##### **EU Legislation National Legislation**
+##### EU Legislation National Legislation
 
 | Strategic Environmental Assessment (SEA) Directive (2001/42/EEC) | Planning and Development Acts 2000, as amended |
 | --- | --- |
-| Environmental Impact Assessment Directive (2011/92/EU) as amended by (2014/52/EU) | Planning and Development Regulations 2001, as amended | |
-| Habitats Directive (92/43/EEC) | European Communities (Birds and Natural Habitats Regulations) 2011 (S.I. No. 477 of 2011) | |
+| Environmental Impact Assessment Directive (2011/92/EU) as amended by (2014/52/EU) | Planning and Development Regulations 2001, as amended |
+| Habitats Directive (92/43/EEC) | European Communities (Birds and Natural Habitats Regulations) 2011 (S.I. No. 477 of 2011) |
 | Birds Directive (2009/147/EC) on the Conservation of Wild Birds, 1979 | Wildlife Act 1976, as amended |
 | Water Framework Directive (WFD) (2000/60/EC) | Planning and Development (Strategic Environmental Assessment) Regulations 2004 (S.I. 435 of 2004) as amended by S.I. 200 of 2011 |
-| Groundwater Directive (2006/118/EC) | The Water Services Act (2007 & 2013) | |
-| Marine Strategy Framework Directive | Climate Action and Low Carbon Development Act 2015 | |
-| Floods Directive (2007/60/EC) | Climate Action and Low Carbon Development (Amendment) Act 2021 | |
-| Urban Wastewater Treatment Directive (91/271/EEC) | Roads Act 1993, as amended | |
-| Drinking Water Directive (98/83/EC) | Waste Management Act 1996 as amended | |
-| EU Landfill Directive (1999/31/EC) | National Monuments Act 1930-2004 | |
+| Groundwater Directive (2006/118/EC) | The Water Services Act (2007 & 2013) |
+| Marine Strategy Framework Directive | Climate Action and Low Carbon Development Act 2015 |
+| Floods Directive (2007/60/EC) | Climate Action and Low Carbon Development (Amendment) Act 2021 |
+| Urban Wastewater Treatment Directive (91/271/EEC) | Roads Act 1993, as amended |
+| Drinking Water Directive (98/83/EC) | Waste Management Act 1996 as amended |
+| EU Landfill Directive (1999/31/EC) | National Monuments Act 1930-2004 |
 | Waste Framework Directive (2008/98/EC) as amended by Directive (EU) 2018/851 | Heritage Act |
 | Environmental Noise Directive (2002/49/EC) | Architectural Heritage and Historic Monuments Act |
 | Environmental Liability Directive (2004/35/EC) | Transposing Regulation for Directives |
 | Air Quality Fourth Daughter Directive (2004/107/EC) |  |
-| Air Quality Clean Air for Europe (CAFÉ) Directive (2008/50/EC) | | |
+| Air Quality Clean Air for Europe (CAFÉ) Directive (2008/50/EC) | |
 | Revisited National Emissions Ceilings Directive (EU 2016/2284) |  |
-| Noise Directive (2002/49/EC) | | |
+| Noise Directive (2002/49/EC) | |
 
 Governance of the Energy Union and Climate Action Regulation (EU) 2018/1999
 
-##### **Table 3.2:** **EU Frameworks**
+##### Table 3.2: EU Frameworks
 
-##### **EU Frameworks**
+##### EU Frameworks
 
 | EU Biodiversity Strategy 2030 | A New Circular Economy Action Plan for a Cleaner More Competitive Europe (2020) |
 | --- | --- |
@@ -4598,71 +4567,70 @@ Governance of the Energy Union and Climate Action Regulation (EU) 2018/1999
 
 EU 2030 Climate and Energy Package
 
-#### **3.3** **Relevant National & Regional Plans, Programmes** **and Guidelines**
+##### 3.3 Relevant National & Regional Plans, Programmes and Guidelines
 
 **Table 3.3** presents a list of some of the main national and regional plans, programmes and guidelines influencing the Plan.
 
-**Table 3.3:** **National & Regional Plans, Programmes and Guidelines**
+**Table 3.3: National & Regional Plans, Programmes and Guidelines**
 
-##### **National & Regional Plans, Programmes and Guidelines**
+##### National & Regional Plans, Programmes and Guidelines
 
 |  |  |
 | --- | --- |
 | National Planning Framework (NPF) | National Policy Framework for Alternative Fuel Infrastructure in Transport in Ireland (2017-2030) |
 | National Development Plan (NDP) 2021-2030 | National Investment Framework for Transport in Ireland (2021) |
 | National Mitigation Plan 2017 | Integrated Implementation Plan (2019-2024) (Transport) |
-| National Adaptation Framework 2018 | Architectural Heritage Protection Guidelines for Planning Authorities (2011) | |
-| Regional Spatial and Economic Strategies | Heritage Ireland 2030 | |
+| National Adaptation Framework 2018 | Architectural Heritage Protection Guidelines for Planning Authorities (2011) |
+| Regional Spatial and Economic Strategies | Heritage Ireland 2030 |
 | County and City Development Plans | County Heritage Plans |
-| Climate Action Plan 2021 | National Landscape Strategy 2015-2025 | |
-| National Energy and Climate Plan 2021-2030 | County Landscape Character Assessments | |
-| National Climate Change Adaptation Framework including the Sectoral Adaptation Plans | National Peatland Strategy Forestry Programme 2014-2020 | |
-| National Policy Position on Climate Action and Low Carbon Development (2014) | National Countryside Recreation Strategy (2018) | |
+| Climate Action Plan 2021 | National Landscape Strategy 2015-2025 |
+| National Energy and Climate Plan 2021-2030 | County Landscape Character Assessments |
+| National Climate Change Adaptation Framework including the Sectoral Adaptation Plans | National Peatland Strategy Forestry Programme 2014-2020 |
+| National Policy Position on Climate Action and Low Carbon Development (2014) | National Countryside Recreation Strategy (2018) |
 | Capital Investment Plan 2016-2021 | Regional / County based waste management strategies |
-| Ireland's Environment - An Assessment (2020) | Healthy Ireland: A Framework for Improved Health and Wellbeing 2019-2025 | |
-| Draft River Basin Management Plan for Ireland 2022-2027 | Healthy Cities and Counties (2019) | |
-| National CFRAMS Programme (2011) | National Physical Activity Plan 2016 | |
+| Ireland's Environment - An Assessment (2020) | Healthy Ireland: A Framework for Improved Health and Wellbeing 2019-2025 |
+| Draft River Basin Management Plan for Ireland 2022-2027 | Healthy Cities and Counties (2019) |
+| National CFRAMS Programme (2011) | National Physical Activity Plan 2016 |
 | Flood Risk Management Plans | Sport Ireland Participation Plan 2021-2024 |
 | The Planning System and Flood Risk Management for Planning Authorities (2009) | Creating Green Infrastructure for Ireland: Enhancing Natural Capital for Human Wellbeing |
 
-##### **National & Regional Plans, Programmes and Guidelines**
+##### National & Regional Plans, Programmes and Guidelines
 
 |  |  |
 | --- | --- |
 | National Biodiversity Action Plan 2017-2021 (NBAP for 2021-2025 pending) | Food Wise 2025 |
-| County Biodiversity Action Plans | Food Harvest 2020 | |
-| Management Plans for Natura 2000 sites | Tourism Action Plan 2019-2021 | |
-| All-Ireland Pollinator Plan 2021-2025 | Tourism Policy Statement | |
+| County Biodiversity Action Plans | Food Harvest 2020 |
+| Management Plans for Natura 2000 sites | Tourism Action Plan 2019-2021 |
+| All-Ireland Pollinator Plan 2021-2025 | Tourism Policy Statement |
 | Irish Water National Water Resources Plan Framework Plan (2021) | Our Sustainable Future - A Framework for Sustainable Development for Ireland (2012) and Progress Report 2015 |
-| Water Services Strategic Plan. A Plan for the Future of Water Services (2015) (Irish Water) | TII's Sustainability Implementation Plan (2021) | |
+| Water Services Strategic Plan. A Plan for the Future of Water Services (2015) (Irish Water) | TII's Sustainability Implementation Plan (2021) |
 | Irish Water Services Policy Statement 2018- Outdoor Recreational Plan for Public Lands and 2025 Waters in Ireland (2017-2021) | |
-| National Air Pollution Control Programme (NAPCP) (2019) | Greater Dublin Area Draft Cycle Network Plan (2021) | |
-| Draft National Clean Air Strategy for Ireland (2022) (Consultation) | Other Regional City Transport Strategies | |
-| Draft Statutory Climate Change Adaptation Plan for the Transport Sector (2019) | Fáilte Ireland Visitor Experience Development | |
-| Draft National Sustainable Mobility Policy | Metropolitan Area Transport Plans | |
+| National Air Pollution Control Programme (NAPCP) (2019) | Greater Dublin Area Draft Cycle Network Plan (2021) |
+| Draft National Clean Air Strategy for Ireland (2022) (Consultation) | Other Regional City Transport Strategies |
+| Draft Statutory Climate Change Adaptation Plan for the Transport Sector (2019) | Fáilte Ireland Visitor Experience Development |
+| Draft National Sustainable Mobility Policy | Metropolitan Area Transport Plans |
 | Smarter Travel - A Sustainable Transport Future - Transport Policy for Ireland 2009-2020 | Regional Tourism Plans (currently being developed by Fáilte Ireland) |
 | Whole of Government Circular Economy Strategy 2022-2023 | Development of new Solid Fuel Regulations for Ireland (Public Consultation) (2021) |
 | The Greenway Strategy - Strategy for the Future Development of National and Regional Greenways (2018) | Dublin Region Air Quality Plan 2021 (Four Dublin Local Authorities) |
-| National Investment Framework for Transportation in Ireland | WHO Global Air Quality Guidelines 2021 | |
-| Traffic and Transport Assessment Guidelines (2014) | Urban Transport-Related Air Pollution (UTRAP) Working Group (2021) | |
+| National Investment Framework for Transportation in Ireland | WHO Global Air Quality Guidelines 2021 |
+| Traffic and Transport Assessment Guidelines (2014) | Urban Transport-Related Air Pollution (UTRAP) Working Group (2021) |
 | Transport 21, as superseded by the Department of Public Expenditure and Reform document titled Infrastructure and Capital Investment (2012-2016) |  |
-|  |  |
 
-#### **3.4** **Transboundary Policies. Plans, Programmes and** **Guidelines**
+##### 3.4 Transboundary Policies. Plans, Programmes and Guidelines
 
 **Table 3.4** presents a list of some of the main transboundary (Northern Ireland) polices, plans, programmes and guidelines influencing the Plan.
 
-**Table 3.4:** **Transboundary Policies,** **Plans, Programmes and Guidelines**  **Transboundary Policies,** **Plans, Programmes and Guidelines**
+**Table 3.4: Transboundary Policies, Plans, Programmes and Guidelines Transboundary Policies, Plans, Programmes and Guidelines**
 
-|  |  |
-| --- | --- |
+|  |  |  |
+| --- | --- | --- |
 | Wildlife (NI) Order 1985 (as amended) | Convention for the Protection of the Architectural Heritage of Europe (Granada, 1985) | |
 | Wildlife and Natural Environment Act (NI) 2011 | Convention for the Protection of the Archaeological Heritage of Europe (Valletta, 1992) | |
 | Conservation (Natural Habitats, etc.) Regulations (Northern Ireland) 1995 (as amended) | Historic Monuments and Archaeological Objects (Northern Ireland) Order 1995 |
 | The Environment (NI) Order 2002 | Protection of Wrecks Act 1973 | |
 | Planning (Environmental Impact Assessment) Regulations (Northern Ireland) 2017 | Regional Development Strategy 2035 | |
 | Strategic Planning Policy Statement (SPPS) for Northern Ireland | Archaeology 2030 - A Strategic Approach for Northern Ireland | |
-| Planning Policy Statements (PPS – in particular PPS2 and PPS185 | Strategic Planning Policy Statement for Northern Ireland |
+| Planning Policy Statements (PPS – in particular PPS2 and PPS18<sup>5</sup> | Strategic Planning Policy Statement for Northern Ireland |
 | Biodiversity Strategy for Northern Ireland to 2020 | Marine and Coastal Access Act 2009 |
 | Draft Environment Strategy for Northern Ireland | Marine Act (Northern Ireland) 2013 | |
 | Climate Change Bill (NI) 2022 | UK Marine Policy Statement (MPS) (2011) | |
@@ -4671,19 +4639,18 @@ EU 2030 Climate and Energy Package
 | Northern Ireland Energy Strategy 2050 | NI Water (2020) Our Strategy 2021-2046 |
 | Planning Act (Northern Ireland) 2011 | The Water Environment (Floods Directive) Regulations (Northern Ireland) 2009 |
 | Fisheries Act 2020 |  |
-|  |  |
 
 It should be noted that the PPS's will be superseded by Local Development Plans when they are adopted.
 
-#### **4.** **Environmental** **Baseline**
+#### 4. Environmental Baseline
 
-#### **4.1** **Introduction**
+##### 4.1 Introduction
 
 Presented below is a description of the present state of the environment, and a description of how the baseline is likely develop should the plan not be implemented.
 
 The baseline description is focused in the first instance on the Republic of Ireland (ROI) however given that Ireland shares a land boundary with Northern Ireland (NI), there is potential for environmental impact on population and human health, biodiversity, land and soils, water, air quality, climatic factors, cultural heritage and landscape which are transboundary, and potential for transboundary impacts are noted where relevant.
 
-As highlighted in **Section** **2.3**, the Scoping Report presented a context review which explored the environmental and sustainability 'context' for the SEA / NCN Plan, the baseline information for the SEA and a series of key issues which identified particular problems or opportunities that should be a focus of the SEA. Drawing on this scoping work, the SEA subsequently presented an SEA Framework of objectives and assessment questions against which the draft plan and alternatives could be appraised.
+As highlighted in **Section 2.3**, the Scoping Report presented a context review which explored the environmental and sustainability 'context' for the SEA / NCN Plan, the baseline information for the SEA and a series of key issues which identified particular problems or opportunities that should be a focus of the SEA. Drawing on this scoping work, the SEA subsequently presented an SEA Framework of objectives and assessment questions against which the draft plan and alternatives could be appraised.
 
 This scoping information (and the information presented in this Environmental Report) has been presented through the following themes:
 
@@ -4696,17 +4663,17 @@ This scoping information (and the information presented in this Environmental Re
 - 7. Cultural Heritage (including architecture and archaeology).
 - 8. Landscape.
 
-The selected SEA themes incorporate the 'SEA topics' suggested by Annex I (f) of the SEA Directive6 . These were refined to reflect a broad understanding of the anticipated scope of NCN Plan effects.
+The selected SEA themes incorporate the 'SEA topics' suggested by Annex I (f) of the SEA Directive<sup>6</sup> . These were refined to reflect a broad understanding of the anticipated scope of NCN Plan effects.
 
 A summary of the key issues and the full SEA Framework is presented below. The context review and baseline data, have been updated to reflect comments received on the Scoping Report consultation and Draft Environmental Report.
 
-6 The SEA Directive is 'of a procedural nature' (para 9 of the Directive preamble) and does not set out to prescribe particular issues that should and should not be a focus, beyond requiring a focus on *'the environment, including on issues such as*  *biodiversity, population, human health, fauna, flora, soil, water, air, climatic factors, material assets, cultural heritage including*  *architectural and archaeological heritage, landscape and the interrelationship between the above factors*' [our emphasis]
+<sup>6</sup> The SEA Directive is 'of a procedural nature' (para 9 of the Directive preamble) and does not set out to prescribe particular issues that should and should not be a focus, beyond requiring a focus on *'the environment, including on issues such as biodiversity, population, human health, fauna, flora, soil, water, air, climatic factors, material assets, cultural heritage including architectural and archaeological heritage, landscape and the interrelationship between the above factors*' [our emphasis]
 
-##### **4.1.1** **Ireland's Environment -** **An Integrated Assessment 2020**
+###### 4.1.1 Ireland's Environment - An Integrated Assessment 2020
 
-The seventh State of the Environment Report published by the EPA (2020) - *Ireland's*  *Environment -* *An Integrated Assessment 2020,* indicates that the overall quality of Ireland's environment is not what it should be.
+The seventh State of the Environment Report published by the EPA (2020) - *Ireland's Environment - An Integrated Assessment 2020,* indicates that the overall quality of Ireland's environment is not what it should be.
 
-As highlighted by the report, the environmental challenges that are currently facing Ireland cut across different environmental topics, such as climate, air, soil, water, biodiversity and waste, and across organisations and sectors, business and all levels of society. Unspoilt areas are being squeezed out and Ireland is losing pristine waters and the habitats that provide vital spaces for biodiversity. Climate change is also impacting the established economic, social and natural structures of our world7 .
+As highlighted by the report, the environmental challenges that are currently facing Ireland cut across different environmental topics, such as climate, air, soil, water, biodiversity and waste, and across organisations and sectors, business and all levels of society. Unspoilt areas are being squeezed out and Ireland is losing pristine waters and the habitats that provide vital spaces for biodiversity. Climate change is also impacting the established economic, social and natural structures of our world<sup>7</sup> .
 
 There are 13 key State of the Environment messages identified by the report that require vision and full implementation to be successful in order to protect the environment, health, and wellbeing.
 
@@ -4714,13 +4681,13 @@ The State of the Environment Report highlights that high-quality green and blue 
 
 The relevant recommendations, key issues and challenges described in the EPA's State of the Environment Report will be taken into account during the development of the Draft NCN Plan and SEA.
 
-#### **4.2** **List of Datasets for the SEA**
+##### 4.2 List of Datasets for the SEA
 
 The datasets identified in the **Table 4.1** below will be utilised throughout the SEA process.
 
-7 EPA (2020). *Ireland's Environment* *-* *An Integrated Assessment 2020.*
+<sup>7</sup> EPA (2020). *Ireland's Environment - An Integrated Assessment 2020.*
 
-##### **Table 4.1:** **List of Datasets for the SEA**
+##### Table 4.1: List of Datasets for the SEA
 
 | SEA Theme | Potential Data Sources |
 | --- | --- |
@@ -4730,29 +4697,26 @@ The datasets identified in the **Table 4.1** below will be utilised throughout t
 | Water | • EPA GIS datasets • Catchments.ie • National Catchment Flood Risk Management Programme (CFRAM) • Office Public Works (OPW) • Geological Survey Ireland (GSI) • DAERA • Northern Ireland Environment Agency • Morphological Quality Index / River Hydromorphology Assessment Technique |
 | Air Quality | • EPA Air Quality in Ireland reports • EPA datasets • World Health Organisation (WHO) • Northern Ireland Environment Agency (NIEA) • DAERA – Air Pollution in NI |
 | Climate Change | • CSO datasets • EPA datasets • Flood Risk Management Plans • Met Éireann • Sectoral Climate Change Adaptation Plans • UNFCC • Geological Survey Ireland (GSI) • Climate Change Committee • Northern Ireland Environment Agency (NIEA) • Northern Ireland Climate Change Adaptation Program |
-
-| SEA Theme | Potential Data Sources |
-| --- | --- |
 | Cultural Heritage | • National Monuments Service / Record of Monuments and Places (RMP) • National Inventory of Architectural Heritage (NIAH) • UNESCO World Heritage Sites • Department of Heritage • Built Heritage at Risk in Northern Ireland (BHARNI) database • Historic Map Viewer (DFI) • Historic Environment Division (HED) • NI Heritage |
 | Landscape | • CORINE Land cover Database • EPA datasets • National Landscape Strategy 2015-2025 • DAERA - Regional Landscape Character Map viewer • DAERA - Landscape Character of Northern Ireland |
 
-#### **4.3** **Biodiversity**
+##### 4.3 Biodiversity
 
-##### **4.3.1** **Introduction**
+###### 4.3.1 Introduction
 
 Biodiversity is a measurement of the variety and variability of flora and fauna in an area and any associated habitats. The importance of preserving biodiversity is recognised from an international to a local level. There is an intrinsic value to biodiversity while also having value in terms of quality of life and amenity.
 
-Ireland has a rich diversity of ecosystems and wildlife in its terrestrial, freshwater and marine environments. However, over the last number of decades, human impacts on biodiversity have accelerated, which has resulted in increased damage and loss of habitats and species, the diversification of wildlife and the degradation of our environment8 . On a global scale, biodiversity loss has been identified as one of the biggest threats facing humanity in the next decade.
+Ireland has a rich diversity of ecosystems and wildlife in its terrestrial, freshwater and marine environments. However, over the last number of decades, human impacts on biodiversity have accelerated, which has resulted in increased damage and loss of habitats and species, the diversification of wildlife and the degradation of our environment<sup>8</sup> . On a global scale, biodiversity loss has been identified as one of the biggest threats facing humanity in the next decade.
 
 Under EU law, Ireland is obligated to protect and preserve biodiversity. This protection covers species and habitats both within and outside designated sites. The Habitats Directive seeks to ensure the appropriate conservation of natural habitats and of wild fauna and flora. The Birds Directive (2009/147/EC) ensures the appropriate protection of Special Protection Areas (SPAs) (sites which are classified for rare and vulnerable birds listed in Annex I of the Directive).
 
 The *National Biodiversity Action Plan* (NBAP) for Ireland provides a framework for government, civil society and private sectors to track and assess progress towards Ireland's Vision for Biodiversity over a five-year timeframe from 2017 to 2021. The NBAP seeks to address current issues and halt loss of biodiversity, in line with international commitments. The goal was to reduce biodiversity loss and degradation by 2016 and progress toward a
 
-8 Department of Culture, Heritage and the Gaeltacht (DCHG) (2017). *National Biodiversity Action Plan* *2017-2021.*
+<sup>8</sup> Department of Culture, Heritage and the Gaeltacht (DCHG) (2017). *National Biodiversity Action Plan 2017-2021.*
 
-substantial recovery be made by 2020. This follows the European Commission *EU Biodiversity* *Strategy to 2020* and the recent 8th Environmental Action Programme to 2030, to protect biodiversity, pursing zero pollution to air water and soil, and reducing climate pressures. At the time of writing this report the NBAP for 2021-2025 has not been released.
+substantial recovery be made by 2020. This follows the European Commission *EU Biodiversity Strategy to 2020* and the recent 8<sup>th</sup> Environmental Action Programme to 2030, to protect biodiversity, pursing zero pollution to air water and soil, and reducing climate pressures. At the time of writing this report the NBAP for 2021-2025 has not been released.
 
-##### 4.3.2 Designated Sites
+###### 4.3.2 Designated Sites
 
 To protect its biodiversity resources, Ireland has designated numerous sites and species of conservation value and / or concern. These are outlined in **Table 4.2** below.
 
@@ -4760,21 +4724,21 @@ To protect its biodiversity resources, Ireland has designated numerous sites and
 
 | Designation Type | Description | Number of Sites |
 | --- | --- | --- |
-| UNESCO Biosphere Reserve | Biosphere reserves promote solutions reconciling the conservation of biodiversity with its sustainable use. They are learning areas for sustainable development under diverse ecological, social and economic contexts, touching the lives of more than 250 million people9. In Ireland these sites comprise Dublin Bay and Killarney National Park. | |
+| UNESCO Biosphere Reserve | Biosphere reserves promote solutions reconciling the conservation of biodiversity with its sustainable use. They are learning areas for sustainable development under diverse ecological, social and economic contexts, touching the lives of more than 250 million people<sup>9</sup>. In Ireland these sites comprise Dublin Bay and Killarney National Park. | |
 | OSPAR Marine Protected Area (MPA) | Within OSPAR, MPAs are identified as areas for which protective, conservation, restorative or precautionary measures have been instituted for the purpose of protecting and conserving species, habitats, ecosystems or ecological processes of the marine environment. They may include existing SACs and SPAs, as well as other areas | 19 |
-|  | established under international or regional agreements (e.g., OSPAR, Helsinki Commission [HELCOM]). |  | | |
-| Ramsar | The Convention on Wetlands, called the RAMSAR Convention, is an intergovernmental treaty that provides the framework for national action and international cooperation for the conservation and wise use of wetlands and their resources10. Wetlands are important ecosystems, which improve water quality, | 45 | |
+|  | established under international or regional agreements (e.g., OSPAR, Helsinki Commission [HELCOM]). |  |
+| Ramsar | The Convention on Wetlands, called the RAMSAR Convention, is an intergovernmental treaty that provides the framework for national action and international cooperation for the conservation and wise use of wetlands and their resources<sup>10</sup>. Wetlands are important ecosystems, which improve water quality, | 45 |
 |  | provide storm protection, flood mitigation, stabilise shorelines and maintain biodiversity. Ireland presently has 45 no. RAMSAR sites. |  |
 | Important Bird | The Important Bird Areas (IBA) Programme is a BirdLife International initiative aimed at identifying and protecting a network of critical sites for the conservation of the world's birds. | 140 |
-| Area | BirdWatch Ireland is responsible for promoting and updating the status of Ireland's birds and their key sites11. |  |
+| Area | BirdWatch Ireland is responsible for promoting and updating the status of Ireland's birds and their key sites<sup>11</sup>. |  |
 | Special Areas of Conservation (SAC) | Special Areas of Conservation (SAC) are designated under the EU Habitats Directive (92/43/EEC). | 439 (6 are offshore) SACs\* |
 | Special Protection Area (SPA) | Special Protection Areas (SPAs) are designated under the Birds Directive (2009/147/EC). | 165\* |
 
-9 UNESCO (2022). Biosphere Reserves.
+<sup>9</sup> UNESCO (2022). Biosphere Reserves.
 
-10 RAMSAR (2022).
+<sup>10</sup> RAMSAR (2022).
 
-11 Bird Life (2022). Data Zone.
+<sup>11</sup> Bird Life (2022). Data Zone.
 
 | Designation Type | Description | Number of Sites |
 | --- | --- | --- |
@@ -4783,57 +4747,57 @@ To protect its biodiversity resources, Ireland has designated numerous sites and
 | National Nature Reserve | A Nature Reserve is an area of importance to wildlife, which is protected under Ministerial order (Wildlife Acts 1976 and 2000). | 80\*\* |
 | National Park | National Parks are areas that exist to conserve natural plant and animal communities and scenic landscapes, and which facilitate public access. | 6\* |
 | Refuge for Fauna | Refuges for Fauna are designated by ministerial order under Section 17 of the Wildlife Act 1976 as amended by Section 28 of the Wildlife (Amendment) Act 2000. | 7 |
-| Wildfowl Sanctuary | Wildfowl sanctuaries are areas that have been excluded from the 'Open Season Order' so that game birds can rest and feed undisturbed. There are 68 no. sanctuaries in the State12. | 68\* |
+| Wildfowl Sanctuary | Wildfowl sanctuaries are areas that have been excluded from the 'Open Season Order' so that game birds can rest and feed undisturbed. There are 68 no. sanctuaries in the State<sup>12</sup>. | 68\* |
 
-\* Source: www.NWPS.ie
+<sup>\* </sup>Source: www.NWPS.ie
 
-\*\* Source: https://data.gov.ie/dataset/nature-reserves-points-of-interest
+<sup>\*\* </sup>Source: https://data.gov.ie/dataset/nature-reserves-points-of-interest
 
-##### 4.3.3 Natural Habitats and Protected Species
+###### 4.3.3 Natural Habitats and Protected Species
 
 Under the EU Habitats Directive (92/43/EEC), Member States are obliged to undertake surveillance of the conservation status of their natural habitats and species in the Annexes and under Article 17, to report to the European Commission (EC) every six years on their status and on the implementation of the measures taken under the Directive.
 
-The 2019 submission of Ireland's *Article 17 Report*13 found 15% of habitats as '*favourable*': 46% as '*inadequate*' and 39% as '*bad*'. Some of the key findings to the report include:
+The 2019 submission of Ireland's *Article 17 Report*<sup>13</sup> found 15% of habitats as '*favourable*': 46% as '*inadequate*' and 39% as '*bad*'. Some of the key findings to the report include:
 
 - Many Irish habitats are in unfavourable status. Although there are positive actions underway, many habitats are still declining.
 - The primary perturbations to Irish habitats are from pollution of watercourses, drainage
   / cutting of peat and wetlands, grazing, invasive species, recreation, urbanisation,
   fertilizer application and the construction of roads.
 
-12 NPWS (2021). Wildfowl sanctuaries.
+<sup>12</sup> NPWS (2021). Wildfowl sanctuaries.
 
-13 NPWS (2019). *Ireland's Article 17 Report*.
+<sup>13</sup> NPWS (2019). *Ireland's Article 17 Report*.
 
 - Nutrient loading is a major pressure for freshwater habitats with many considered unfavourable. Some marine habitats are considered to be improving.
 - Raised bogs in Ireland have a 'bad' status and they are in a trend of ongoing decline.
 
-##### **4.3.4** **The Wildlife Act (Flora and Fauna) and Flora Protection Order (Plant** **Species)**
+###### 4.3.4 The Wildlife Act (Flora and Fauna) and Flora Protection Order (Plant Species)
 
 The Wildlife Act 1976 to 2010 (as amended) is the principal national legislation underpinning the protection of fauna and flora and nature conservation in Ireland. All bird species, and a number of animals and flora are afforded protection under the Act. The Act also provides statutory protection for Natural Heritage Areas (NHAs).
 
 The making of a Flora Protection Order under the Wildlife Act provides protection for nationally important sites for protected plants.
 
-##### **4.3.5** **Salmonid Rivers and Shellfish Areas**
+###### 4.3.5 Salmonid Rivers and Shellfish Areas
 
 Inland Fisheries Ireland (IFI) is the primary body responsible for management of fish habitats, which is a national resource that needs to be protected.
 
-The Salmonid Regulations (S.I. No. 293 of 1988) designate the waters capable of supporting salmon (*Salmo* *salar*), trout (*Salmo trutta*), char *(Salvelinus*) and whitefish (*Coregonu*s) as protected. In order to sustain these species, rivers must have 'good' water quality, allow upstream movement and provide suitable habitat for spawning.
+The Salmonid Regulations (S.I. No. 293 of 1988) designate the waters capable of supporting salmon (*Salmo salar*), trout (*Salmo trutta*), char *(Salvelinus*) and whitefish (*Coregonu*s) as protected. In order to sustain these species, rivers must have 'good' water quality, allow upstream movement and provide suitable habitat for spawning.
 
 Shellfish growing areas are found around the coasts of Ireland. These were designated by the then Minister for the Environment, Community and Local Government, having responsibility for making the most recent shellfish water sites in 2009 (S.I. No. 55 of 2009).
 
-##### **4.3.6** **Invasive Species**
+###### 4.3.6 Invasive Species
 
 Invasive species constitute a threat to biodiversity and ecosystems and can have economic costs.
 
-In Ireland, there are currently 377 no. recorded non-native species and 342 no. non-native '*potential Invaders'*, 66% are considered to have a low impact risk, 21% to have a medium impact risk and 13% have a high impact risk. The majority of invasive species in Ireland are plants, however, there is potential for rising trends of invasive vertebrate and invertebrate species14 .
+In Ireland, there are currently 377 no. recorded non-native species and 342 no. non-native '*potential Invaders'*, 66% are considered to have a low impact risk, 21% to have a medium impact risk and 13% have a high impact risk. The majority of invasive species in Ireland are plants, however, there is potential for rising trends of invasive vertebrate and invertebrate species<sup>14</sup> .
 
 Landowners are responsible for preventing the spread of Japanese Knotweed on their own land and vigilance is required by all landowners as invasive species can spread quickly across boundaries.
 
-14 O'Flynn, C., Kelly,J. and Lysaght,L. (2014).
+<sup>14</sup> O'Flynn, C., Kelly,J. and Lysaght,L. (2014).
 
 Invasive species (including aquatic species) in Ireland are controlled under Regulations 49 and 50 of the European Communities (Birds and Natural Habitats) Regulations 2011.
 
-##### **4.3.7** **Summary of Future Baseline**
+###### 4.3.7 Summary of Future Baseline
 
 - Habitats and species will potentially face increasing pressures from future development within Ireland, with the potential for negative impacts on the wider ecological network. This may include a loss of habitats and impacts on biodiversity networks. The potential impacts on biodiversity from climate change are likely to include changes in habitat, changes in species distribution, changes in hydrology, changes in ecosystem functioning and a range of others.
 - Internationally and nationally designated sites are particularly sensitive to air quality issues. The nature, scale, timing, and duration of some human activities can result in the disturbance of species at a level that may substantially affect their behaviour, and consequently affect the long-term viability of their populations.
@@ -4875,71 +4839,71 @@ Figure 5.3
 
 60657618
 
-#### **4.4** **Population and Human Health**
+##### 4.4 Population and Human Health
 
-##### **4.4.1** **Introduction**
+###### 4.4.1 Introduction
 
 Population and human health cover a wide array of topics and consider the presence of people, their activities, their use of the receiving environment and their wellbeing. Population growth forecasts and distribution are important to the theme as they indicate pressure on infrastructure and resources, and potential exposure to pollution and risk. The health and wellbeing of a population can be affected by any number of environmental pathways, emissions to air and water being two prime examples. International and national standards of safety in doses, exposure and risk are adhered to regarding these emissions.
 
-##### **4.4.2** **Overview of Population Baseline**
+###### 4.4.2 Overview of Population Baseline
 
 According to the National Planning Framework (NPF), there will be roughly an extra one million people living in Ireland by 2040.
 
-The last census in Ireland was in 201615. The 2016 Census recorded the population of Ireland to be just over 4.2 million. The population of Ireland has been rising continuously since the 1960's, resulting in a constant increase in housing, infrastructure, services and facilities. This is attributed to increasing birth rates, decreasing death rates, an increase in life expectancy and a decrease in net migration16 .
+The last census in Ireland was in 2016<sup>15</sup>. The 2016 Census recorded the population of Ireland to be just over 4.2 million. The population of Ireland has been rising continuously since the 1960's, resulting in a constant increase in housing, infrastructure, services and facilities. This is attributed to increasing birth rates, decreasing death rates, an increase in life expectancy and a decrease in net migration<sup>16</sup> .
 
 Population density is continually increasing in Ireland, but the biggest growth occurring in urban areas as the shift from rural to urban continues. Approximately 80% of the population increase, between 2011 and 2016, was in urban areas.
 
-In April 2021, Ireland's population surpassed five million people (in April 2021 it was recorded at 5,011,500, compared to 4,757,976 in 2016)17 .
+In April 2021, Ireland's population surpassed five million people (in April 2021 it was recorded at 5,011,500, compared to 4,757,976 in 2016)<sup>17</sup> .
 
-In the 2018 Central Statistics Office (CSO) report *'Population and Labour Force Projections*  *2017-2051'**18* the report stated the total population of Ireland is predicted to grow somewhere between 4.74 and 5.6 million amid 2017-2051. The average annual population growth rate for this period will be between 0.69 and 0.8%, down from the 1.6% growth rate observed during 2006 and 2011 and 0.7% between 2011 and 2016.
+In the 2018 Central Statistics Office (CSO) report *'Population and Labour Force Projections 2017-2051'<sup>18</sup>* the report stated the total population of Ireland is predicted to grow somewhere between 4.74 and 5.6 million amid 2017-2051. The average annual population growth rate for this period will be between 0.69 and 0.8%, down from the 1.6% growth rate observed during 2006 and 2011 and 0.7% between 2011 and 2016.
 
-Social trends in Ireland also show a rise in the number of private households, with 1,029,084 households in 1991 increasing to 1,195,467 in 2016. In that same period, the average household size decreased from 3.3 persons per household to 2.75, driven by a fall in family sizes and a growth in one person households19 .
+Social trends in Ireland also show a rise in the number of private households, with 1,029,084 households in 1991 increasing to 1,195,467 in 2016. In that same period, the average household size decreased from 3.3 persons per household to 2.75, driven by a fall in family sizes and a growth in one person households<sup>19</sup> .
 
-15 The most recent Census in Ireland was April 2022; however, the results are still being processed.
+<sup>15</sup> The most recent Census in Ireland was April 2022; however, the results are still being processed.
 
-16 CSO (2016). *Census of Population 2016*.
+<sup>16</sup> CSO (2016). *Census of Population 2016*.
 
-17 CSO (2021). *Population and Migration Estimates, April 2021.*
+<sup>17</sup> CSO (2021). *Population and Migration Estimates, April 2021.*
 
-18 CSO (2018). *Population and Labour Force Projections 2017-2051.*
+<sup>18</sup> CSO (2018). *Population and Labour Force Projections 2017-2051.*
 
-19 CSO (2018). *Population and Labour Force Projections 2017-2051.*
+<sup>19</sup> CSO (2018). *Population and Labour Force Projections 2017-2051.*
 
-The CSO 2019 *National Travel Survey* (NTS)20 is a household survey on the travel behaviour of respondents, carried out using the General Household Survey (GHS) in the fourth quarter21 of 2019.
+The CSO 2019 *National Travel Survey* (NTS)<sup>20</sup> is a household survey on the travel behaviour of respondents, carried out using the General Household Survey (GHS) in the fourth quarter<sup>21</sup> of 2019.
 
 Nearly seven in every ten (68.5%) persons aged 18 years and over, walk a number of times a week, with 38.5% walking at least 5 times a week*.* Cycling is less frequent with 6.8% of persons surveyed cycling a number of times a week.
 
-When asked what factors would encourage them to cycle more, 'improved health' would encourage one in five (20.5%) to cycle more. Safer cycling routes was a factor cited by over three in ten (31.7%) persons who would like to cycle more in the future22 .
+When asked what factors would encourage them to cycle more, 'improved health' would encourage one in five (20.5%) to cycle more. Safer cycling routes was a factor cited by over three in ten (31.7%) persons who would like to cycle more in the future<sup>22</sup> .
 
-##### **4.4.2.1** **Tourism and Recreation**
+###### 4.4.2.1 Tourism and Recreation
 
 Tourism has been identified as one of the country's most important economic sectors and is credited with playing a significant role in the economic recovery in recent years. Tourism is particularly important in that it can assist in providing business and employment opportunities across regions and leads to jobs across the spectrum of skills requirements.
 
-In 2015 the national policy framework for the tourism sector '*People, Place and Policy:*  *Growing Tourism to 2025**23* *'*, was published with a strong focus on developing the sector to attract ten million overseas visitors, create a range of direct and indirect enterprise opportunities and to grow employment in the sector to 250,000 persons by 2025.
+In 2015 the national policy framework for the tourism sector '*People, Place and Policy: Growing Tourism to 2025<sup>23</sup> '*, was published with a strong focus on developing the sector to attract ten million overseas visitors, create a range of direct and indirect enterprise opportunities and to grow employment in the sector to 250,000 persons by 2025.
 
 Tourism and recreation are important to the health and wellbeing of people but also contribute to the economy at a local and national level.
 
-Cycling is the second biggest activity market in Ireland, with numbers more than trebling over the last eight-year period. Mainland Europe has always been the most important market for cycling in Ireland, it's this market that's also behind the significant growth seen over the last number of years24 .
+Cycling is the second biggest activity market in Ireland, with numbers more than trebling over the last eight-year period. Mainland Europe has always been the most important market for cycling in Ireland, it's this market that's also behind the significant growth seen over the last number of years<sup>24</sup> .
 
-Data from Sports Ireland25 indicates there was approximately 259km of greenways in Ireland in November 2020 with a further 240km of greenway under construction.
+Data from Sports Ireland<sup>25</sup> indicates there was approximately 259km of greenways in Ireland in November 2020 with a further 240km of greenway under construction.
 
-In 2018 the Irish Government launched the *Strategy for the* *Future Development of National*  *and Regional Greenways**26* .
+In 2018 the Irish Government launched the *Strategy for the Future Development of National and Regional Greenways<sup>26</sup>* .
 
-20 CSO (2019). *National Travel Survey.*
+<sup>20</sup> CSO (2019). *National Travel Survey.*
 
-21 October to December.
+<sup>21</sup> October to December.
 
-22 CSO (2019). *National Travel Survey.*
+<sup>22</sup> CSO (2019). *National Travel Survey.*
 
-23 DTTS (2019). *People, Place and Policy: Growing Tourism to 2025*.
+<sup>23</sup> DTTS (2019). *People, Place and Policy: Growing Tourism to 2025*.
 
-24 Fáilte Ireland (2022). *Cycling.*
+<sup>24</sup> Fáilte Ireland (2022). *Cycling.*
 
-25 DTTS (2021). *Transport Trends 2020.* *An Overview of Ireland's Transport Sector.*
+<sup>25</sup> DTTS (2021). *Transport Trends 2020. An Overview of Ireland's Transport Sector.*
 
-26 DTTS (2018). *Strategy for the Future Development of National and Regional Greenways.*
+<sup>26</sup> DTTS (2018). *Strategy for the Future Development of National and Regional Greenways.*
 
-##### **4.4.3** **Human Health**
+###### 4.4.3 Human Health
 
 The health and well-being of Ireland's population depend on many different factors such as environmental, individual, social and economic aspects.
 
@@ -4949,20 +4913,20 @@ There are strong links between income and health, as it is recognised that the s
 
 External factors, e.g., Covid-19, can also have a major impact on human health - both physical and mental.
 
-The 2020 EPA report '*Covid-19 and Sheer Wellbeing 2020 -* *Access to and Use of Blue / Green*  *Spaces in Ireland during a Pandemic**27*' highlighted the socio-economic inequalities in access to and uses of blue / green spaces in Ireland. Notably, there are significant differences between socio-economic groups in relation to the numbers of days spent outdoors in the previous week - the lowest income group reported the lowest average number of days (2.6) spent outdoors in blue / green spaces.
+The 2020 EPA report '*Covid-19 and Sheer Wellbeing 2020 - Access to and Use of Blue / Green Spaces in Ireland during a Pandemic<sup>27</sup>*' highlighted the socio-economic inequalities in access to and uses of blue / green spaces in Ireland. Notably, there are significant differences between socio-economic groups in relation to the numbers of days spent outdoors in the previous week - the lowest income group reported the lowest average number of days (2.6) spent outdoors in blue / green spaces.
 
-In 2019 the CSO released their second publication of the '*Irish Health Survey*', the data for which was collected in 2019 and early 2020 (pre-pandemic). The survey is based on selfreported data from persons aged 15 years and over and outlines their view of their health status28 .
+In 2019 the CSO released their second publication of the '*Irish Health Survey*', the data for which was collected in 2019 and early 2020 (pre-pandemic). The survey is based on self-reported data from persons aged 15 years and over and outlines their view of their health status<sup>28</sup> .
 
-The publication of the 'main results' provides data and insights on various aspects of health in Ireland. Some key findings from the survey include29:
+The publication of the 'main results' provides data and insights on various aspects of health in Ireland. Some key findings from the survey include<sup>29</sup>:
 
 - Affluent people are more likely to feel their health status is 'Very good' or 'good' than people who are disadvantaged - 92% of very affluent persons compared to 78% of persons who are very disadvantaged.
 - Over a quarter of persons aged 15 years and over report having a long-lasting condition, with older persons reporting higher levels.
 
-27 EPA (2020). *Covid-19 and Sheer Wellbeing 2020 Access to and Use of Blue/Green Spaces in Ireland during a Pandemic.*
+<sup>27</sup> EPA (2020). *Covid-19 and Sheer Wellbeing 2020 Access to and Use of Blue/Green Spaces in Ireland during a Pandemic.*
 
-28 CSO (2022). *Irish Health Survey 2019 -* *Main Results*.
+<sup>28</sup> CSO (2022). *Irish Health Survey 2019 - Main Results*.
 
-29 CSO (2022). *Irish Health Survey 2019 -* *Main Results*.
+<sup>29</sup> CSO (2022). *Irish Health Survey 2019 - Main Results*.
 
 - Majority of persons (82%) report no limitations in everyday activities due to a health problem.
 - Over a fifth (21%) of unemployed persons report some form of mental ill-health compared to 9% of those in employment.
@@ -4972,7 +4936,7 @@ The publication of the 'main results' provides data and insights on various aspe
 - Younger persons more likely to drink six or more units of alcohol in one sitting.
 - Over half of persons aged 15 years and over in the State are overweight or obese.
 
-##### **4.4.4** **Summary of Future Baseline**
+###### 4.4.4 Summary of Future Baseline
 
 - There will be roughly an extra one million people living in Ireland by 2040 National Planning Framework (NPF).
 - Population density is continually increasing in Ireland, with the biggest growth occurring in urban areas.
@@ -4982,27 +4946,27 @@ The publication of the 'main results' provides data and insights on various aspe
 - Tourism is an important economic sector in Ireland and is credited with playing a significant role in the economic recovery in recent years.
 - Cycling is the second biggest activity market in Ireland, with numbers more than trebling over the last eight-year period, with potential for growth if supported by infrastructure.
 
-#### **4.5** **Land, Soils and Geology**
+##### 4.5 Land, Soils and Geology
 
-##### **4.5.1** **Introduction**
+###### 4.5.1 Introduction
 
-**Land** is a limited resource with competition for use, including agriculture, forestry, and other uses. Land degradation is a global problem, often caused by a combination of factors such as poor land management and unsustainable development. Land degradation can exacerbate the impacts of natural disasters30 .
+**Land** is a limited resource with competition for use, including agriculture, forestry, and other uses. Land degradation is a global problem, often caused by a combination of factors such as poor land management and unsustainable development. Land degradation can exacerbate the impacts of natural disasters<sup>30</sup> .
 
-The upper most layer of the earth's surface is generally termed '**soil'**. Soil is composed of mineral particles, organic matter, water, air and living organisms31 .
+The upper most layer of the earth's surface is generally termed '**soil'**. Soil is composed of mineral particles, organic matter, water, air and living organisms<sup>31</sup> .
 
 **Geology** encompasses the understanding and study of the solid and liquid matter that constitutes the earth and the processes by which they are formed, moved and changed.
 
-##### **4.5.2** **Land**
+###### 4.5.2 Land
 
 The main source of national-scale information on land cover in Ireland is the EPA CORINE land cover data series, which is an EU-wide inventory of land cover in 44 no. classes categorised from satellite photography. The first CORINE dataset was produced in 1990, thereafter updated by the European Environment Agency (EEA) every six years.
 
-The most recent assessment (CORINE 2018) shows that agriculture is the primary Land-use Land Cover (LULC) type within Ireland (67.6%), followed by wetlands (14.9%) and forestry (11%)32 . The figure below presents a land cover map of Ireland.
+The most recent assessment (CORINE 2018) shows that agriculture is the primary Land-use Land Cover (LULC) type within Ireland (67.6%), followed by wetlands (14.9%) and forestry (11%)<sup>32</sup> . The figure below presents a land cover map of Ireland.
 
-30 European Commission (2022). *Soil and Land*.
+<sup>30</sup> European Commission (2022). *Soil and Land*.
 
-31 European Commission (2022). *Soil and Land*.
+<sup>31</sup> European Commission (2022). *Soil and Land*.
 
-32 EPA (2022). *Land-use and Cover*.
+<sup>32</sup> EPA (2022). *Land-use and Cover*.
 
 ![](assets/p234-f01.webp)
 
@@ -5037,49 +5001,49 @@ Corine Land Cover
 
 Figure 5.5
 
-##### **4.5.2.1** **Agriculture** **Land, Peatlands, Wetlands and Forestry**
+###### 4.5.2.1 Agriculture Land, Peatlands, Wetlands and Forestry
 
-As noted above, the main land cover type in Ireland is agricultural land (67.6%). The main agricultural class is pasture (55.1% national land cover), followed by land occupied by agriculture (primarily pasture), which is scattered with areas of natural vegetation (6.9%), and arable land (4.5%)33 .
+As noted above, the main land cover type in Ireland is agricultural land (67.6%). The main agricultural class is pasture (55.1% national land cover), followed by land occupied by agriculture (primarily pasture), which is scattered with areas of natural vegetation (6.9%), and arable land (4.5%)<sup>33</sup> .
 
 Peatlands and wetlands are the second most widespread land cover type, covering almost one-fifth (about 17%) of the country, while forested areas cover about 11% of the country.
 
-Peatlands provide a range of functions, including maintaining biodiversity and water quality, carbon storage and sequestration, agriculture, forestry, water regulation, recreation and flood attenuation34 .
+Peatlands provide a range of functions, including maintaining biodiversity and water quality, carbon storage and sequestration, agriculture, forestry, water regulation, recreation and flood attenuation<sup>34</sup> .
 
 The classes for '*artificial surfaces and built ground'* encompass features such as urban fabric, ports, road / rail networks and extraction sites etc. and account for just 2.4% of the country.
 
-##### **4.5.2.2** **Coastal Zone and Coastal Protection**
+###### 4.5.2.2 Coastal Zone and Coastal Protection
 
 The coastal zone is a sensitive and valuable resources, in terms of natural and cultural heritage, scenic beauty and recreation and is an important economic resource, for the fishing, leisure and tourism industries. The coastal zone is subject to growing pressures from increasing population and sometimes conflicting social, economic and recreational uses.
 
-In 2003, the Irish Coastal Protection Strategy Study (ICPSS) was commissioned, with the aim of providing information to support decision making about how best to manage risks associated with coastal flooding and coastal erosion. The study was completed in 2013 and provides strategic current scenario and future scenario (up to 2100) coastal flood hazard maps and strategic coastal erosion maps35 .
+In 2003, the Irish Coastal Protection Strategy Study (ICPSS) was commissioned, with the aim of providing information to support decision making about how best to manage risks associated with coastal flooding and coastal erosion. The study was completed in 2013 and provides strategic current scenario and future scenario (up to 2100) coastal flood hazard maps and strategic coastal erosion maps<sup>35</sup> .
 
 GSI is undertaking a new coastal vulnerability mapping initiative. Currently the project is being carried out on the east coast and will be rolled out nationally. The output will provide for indexbased mapping / visual representation of sensitive areas. Coastal development must take account of the changing and dynamic nature of the coast and the need for coastal protection.
 
-##### **4.5.3** **Soils**
+###### 4.5.3 Soils
 
 There are many ecosystem services that are owed to soils: such as the production of food, production of biomass, storage, filtration and transformation of nutrients and water, carbon storage, and contribution to the landscape and cultural environment.
 
 However, land-use change is a major pressure impacting soils. During development, soils can be disturbed, moved, sealed-in, compacted (*e.g.,* from heavy machinery operations), eroded
 
-33 EPA (2022). *Land-use and Cover*.
+<sup>33</sup> EPA (2022). *Land-use and Cover*.
 
-34 EPA (2022). *Land-use and Cover.*
+<sup>34</sup> EPA (2022). *Land-use and Cover.*
 
-35 OPW (2019). *Irish Coastal Protection Strategy Study.*
+<sup>35</sup> OPW (2019). *Irish Coastal Protection Strategy Study.*
 
 or lost to water as a result of the siting of hazardous waste facilities and related infrastructure, such as road access.
 
 Soil quality in Ireland is considered generally 'good 'and Teagasc have indicated that 57% of soil samples had a pH at or above 6.3, considered optimal for agricultural use while reducing the need for fertilisers.
 
-The Irish **Soil Information System** (SIS) is a five-year programme, supported by the EPA36 and Teagasc, to develop a 1:250,000 scale national soil map37. The Irish Soil Information System adopted a unique methodology combining digital soil mapping techniques with traditional soil survey application. The figure below presents the SIS map of Ireland.
+The Irish **Soil Information System** (SIS) is a five-year programme, supported by the EPA<sup>36</sup> and Teagasc, to develop a 1:250,000 scale national soil map<sup>37</sup>. The Irish Soil Information System adopted a unique methodology combining digital soil mapping techniques with traditional soil survey application. The figure below presents the SIS map of Ireland.
 
-##### **4.5.3.1** **Contaminated Soils**
+###### 4.5.3.1 Contaminated Soils
 
 In the absence of mitigation, contaminated materials have the potential to adversely impact upon human health, water quality and biodiversity including habitats and species. There is potential for contamination at sites, especially where land-use (such as landfills and Seveso sites) occurred in the past in the absence of environmental protection legislation.
 
-36 STRIVE Research Programme 2007-2013.
+<sup>36</sup> STRIVE Research Programme 2007-2013.
 
-37 EPA (2022). *Irish Soil Information System.*
+<sup>37</sup> EPA (2022). *Irish Soil Information System.*
 
 ##### CLIENT
 
@@ -5121,7 +5085,7 @@ Strategic Environmental Assessment (SEA) for the draft National Cycle Network Pl
 
 Figure 5.4
 
-##### **4.5.4** **Geology**
+###### 4.5.4 Geology
 
 Geological Survey, Ireland (GSI) provides information on bedrock, subsoil, aquifer classifications and vulnerability. There are many natural factors that influence the composition of soils, notably bedrock, climate and topography. Geological understanding and interpretation are best achieved on the ground at sites where rocks and landforms are displayed.
 
@@ -5133,7 +5097,7 @@ Bedrock in the south of Ireland is comprised of Devonian Old Red Sandstones, whe
 
 Bedrock in the north-west is comprised of much older Precambrian quartzites, gneisses, schists and granites, and other igneous intrusive rocks.
 
-##### **4.5.4.1** **Geological Heritage**
+###### 4.5.4.1 Geological Heritage
 
 The Irish Geological Heritage (IGH) Programme is a partnership between the GSI and the National Parks and Wildlife Services (NPWS), that is currently identifying / selecting the best national sites for Natural Heritage Area (NHA) designation, to represent the country's geology.
 
@@ -5141,21 +5105,21 @@ In Ireland, geological heritage is assessed under a framework of 16 themes which
 
 The IGH also identifies many sites of national or local geological heritage importance, which are classed as County Geological Sites (CGS). CGS do not receive statutory protection like NHA but receive an effective protection from their inclusion in the planning system. Some of these sites overlap with SACs and some are already proposed Natural Heritage Areas (pNHAs).
 
-Across Ireland there are currently 1,247 Geological Heritage Sites (includes both audited and unaudited site boundaries). These sites can be viewed online via the GSI's dedicated heritage map viewer38 .
+Across Ireland there are currently 1,247 Geological Heritage Sites (includes both audited and unaudited site boundaries). These sites can be viewed online via the GSI's dedicated heritage map viewer<sup>38</sup> .
 
-##### **4.5.4.2** **Landslides**
+###### 4.5.4.2 Landslides
 
 Landslide describes a wide variety of processes that result in the downward and outward movement of materials such as rock, earth, mud and peat under the force of gravity. The
 
-38 Available at:
+<sup>38</sup> Available at:
 
 https://dcenr.maps.arcgis.com/apps/webappviewer/index.html?id=b245c2bd11a64162a1632ad6bccf8e34&scale=0
 
 potential impacts of landslides include injury / loss of human life, flooding and pollution to watercourses and impacts upon aquatic biodiversity.
 
-According to GSI *landslide susceptibility mapping*, the majority of the country has a *low*  *landslide susceptibility,* with the risk rising of *moderate* to *high* *landslide susceptibility* along the west coast of Ireland and Dublin and Wicklow Mountains. Many landslide events are associated with coastal, upland and peatland areas.
+According to GSI *landslide susceptibility mapping*, the majority of the country has a *low landslide susceptibility,* with the risk rising of *moderate* to *high landslide susceptibility* along the west coast of Ireland and Dublin and Wicklow Mountains. Many landslide events are associated with coastal, upland and peatland areas.
 
-##### **4.5.4.3** **Minerals and Aggregates**
+###### 4.5.4.3 Minerals and Aggregates
 
 Minerals (e.g., iron and copper) and aggregates (e.g., sand and gravel) occur throughout the country. The GSI have a suite of data sources available that are useful in planning and assessing individual projects with regard to the environmental topic(s) of soil and / or material assets. These include:
 
@@ -5164,34 +5128,34 @@ Minerals (e.g., iron and copper) and aggregates (e.g., sand and gravel) occur th
 - National Aquifer and Recharge mapping.
 - Bedrock mapping.
 
-##### **4.5.5** **Summary of Future Baseline**
+###### 4.5.5 Summary of Future Baseline
 
-- Agriculture is the primary Land-use Land Cover (LULC) type within Ireland (67.6%), followed by wetlands (14.9%) and forestry (11%)39 .
-- Land-use change is a major pressure impacting soils. Currently, there is no legislation which is specific to the protection of soil resources. The EU Soil Strategy for 203040 sets out a framework and concrete measures to protect and restore soils and ensure that they are used sustainably.
+- Agriculture is the primary Land-use Land Cover (LULC) type within Ireland (67.6%), followed by wetlands (14.9%) and forestry (11%)<sup>39</sup> .
+- Land-use change is a major pressure impacting soils. Currently, there is no legislation which is specific to the protection of soil resources. The EU Soil Strategy for 2030<sup>40</sup> sets out a framework and concrete measures to protect and restore soils and ensure that they are used sustainably.
 - There is pressure on land and soils for development and new infrastructure within the undeveloped areas.
 - Soil sealing is the covering of the ground by an impermeable material. Soil sealing can potentially put biodiversity at risk, increase the risk of flooding and prevents natural drainage.
 - Impacts on soil erosion and contamination from intensive land-uses, such as agriculture and quarrying activities.
 - Geological heritage sites need to be protected from development.
 
-39 EPA (2022). *Land-use and Cover*.
+<sup>39</sup> EPA (2022). *Land-use and Cover*.
 
-40 European Commission (EC) (2022). *Soil strategy for 2030*.
+<sup>40</sup> European Commission (EC) (2022). *Soil strategy for 2030*.
 
 • Carbon stored in soils plays an important role in maintaining soil functionality, in water and air quality and in climate change.
 
-#### **4.6** **Water**
+##### 4.6 Water
 
-##### **4.6.1** **Introduction**
+###### 4.6.1 Introduction
 
-Water is fundamental to all life; for humans, plants and animals alike. Water is a hugely important national resource that provides a multitude of benefits to the people of Ireland41 . Ireland's rivers, lakes, estuaries and coastal waters are home to thousands of plant and animal species ranging from river insects and marine invertebrates to birds and animals42. In Ireland, there are 3,192 no. rivers, 818 no. lakes, 195 no. transitional waterbodies, 111 no. coastal waterbodies and 513 no. ground waterbodies classified as Water Framework Directive waterbodies43 .
+Water is fundamental to all life; for humans, plants and animals alike. Water is a hugely important national resource that provides a multitude of benefits to the people of Ireland<sup>41</sup> . Ireland's rivers, lakes, estuaries and coastal waters are home to thousands of plant and animal species ranging from river insects and marine invertebrates to birds and animals<sup>42</sup>. In Ireland, there are 3,192 no. rivers, 818 no. lakes, 195 no. transitional waterbodies, 111 no. coastal waterbodies and 513 no. ground waterbodies classified as Water Framework Directive waterbodies<sup>43</sup> .
 
-##### **4.6.2** **Water Framework Directive (WFD)**
+###### 4.6.2 Water Framework Directive (WFD)
 
 Trends in water quality in Ireland are mixed, and Ireland faces some considerable challenges to meet the requirements of the EU Water Framework Directive (WFD). The main mechanism for addressing water quality and meeting WFD objectives is the National River Basin Management Plan (RBMP) and its associated Programme of Measures.
 
-Nearly half of the surface waters in Ireland are failing to meet the legally binding water quality objectives set by the WFD because of pollution and human disturbance44 . The WFD goal is to maintain 'high' and 'good' status waters and prevent the deterioration of waterbodies.
+Nearly half of the surface waters in Ireland are failing to meet the legally binding water quality objectives set by the WFD because of pollution and human disturbance<sup>44</sup> . The WFD goal is to maintain 'high' and 'good' status waters and prevent the deterioration of waterbodies.
 
-The 2021 EPA (*Water Quality in 2020, An Indicators Report*) assessment of water quality in Ireland, finds that surface waters and groundwater's continue to be under pressure from human activity; particularly from nitrogen and phosphorous from urban wastewater discharges and agriculture45 .
+The 2021 EPA (*Water Quality in 2020, An Indicators Report*) assessment of water quality in Ireland, finds that surface waters and groundwater's continue to be under pressure from human activity; particularly from nitrogen and phosphorous from urban wastewater discharges and agriculture<sup>45</sup> .
 
 The WFD is transposed into Irish law by the following regulations:
 
@@ -5199,24 +5163,24 @@ The WFD is transposed into Irish law by the following regulations:
 - European Communities Environmental Objectives (**Surface Waters**) Regulations, 2009 (S.I. No. 272 of 2009 as amended by S.I. No. 77 of 2019).
 - European Communities Environmental Objectives (**Groundwater**) Regulations, 2010 (S.I. No. 9 of 2010 as amended by S.I. No. 366 of 2016).
 
-41 EPA (2020). *Ireland's Environment* *-* *An Integrated Assessment 2020.*
+<sup>41</sup> EPA (2020). *Ireland's Environment - An Integrated Assessment 2020.*
 
-42 EPA (2020). *Ireland's Environment* *-* *An Integrated Assessment 2020.*
+<sup>42</sup> EPA (2020). *Ireland's Environment - An Integrated Assessment 2020.*
 
-43 DHPLG (2018). *River Basin Management Plan for Ireland 2018-2021*.
+<sup>43</sup> DHPLG (2018). *River Basin Management Plan for Ireland 2018-2021*.
 
-44 EPA (2020). *Ireland's Environment* *-* *An Integrated Assessment 2020.*
+<sup>44</sup> EPA (2020). *Ireland's Environment - An Integrated Assessment 2020.*
 
-45 EPA (2021). *Water Quality in 2020, An Indicators Report.*
+<sup>45</sup> EPA (2021). *Water Quality in 2020, An Indicators Report.*
 
 - European Communities (**Good Agricultural Practice for Protection of Waters**) Regulations, 2010 (S.I. No. 610 of 2010).
 - European Communities (Technical Specifications for the Chemical Analysis and Monitoring of Water Status) Regulations, 2011 (S.I. No. 489 of 2011).
 - European Communities (**Water Policy**) Regulations 2014 (S.I. No. 350 of 2014).
 - European Communities (**Drinking Water**) Regulations 2014 (S.I. No. 122 of 2014).
 - European Communities (**Marine Strategy Framework**) Regulations (S.I. No. 249 of 2011).
-- Statutory Rules of Northern Ireland. *The Private Water Supplies Regulations (Northern*  *Ireland) 2017, No. 211 of 2017.*
+- Statutory Rules of Northern Ireland. *The Private Water Supplies Regulations (Northern Ireland) 2017, No. 211 of 2017.*
 
-##### **4.6.2.1** **Water Framework Directive Protected Areas**
+###### 4.6.2.1 Water Framework Directive Protected Areas
 
 Article 6 of the WFD requires that Registers of Protected Areas (RPAs) are compiled for a number of waterbodies or part of waterbodies which must have extra controls on their quality by virtue of how their waters are used by people and by wildlife. This register is split into five categories as outlined by the EPA:
 
@@ -5226,7 +5190,7 @@ Article 6 of the WFD requires that Registers of Protected Areas (RPAs) are compi
 - **Nutrient-sensitive areas**, including areas designated as vulnerable zones under Directive 91/676/EEC and areas designated as sensitive areas under Directive 91/271/EEC; and
 - Areas designated for the **protection of habitats or species** where the maintenance or improvement of the status of water is an important factor in their protection, including relevant European sites (Natura 2000) designated under Directive 92/43/EEC and Directive 79/409/EEC (see **Figure 5.3**).
 
-##### **4.6.3** **River Basin Management Plan**
+###### 4.6.3 River Basin Management Plan
 
 The second cycle of the River Basin Management Plan (RBMP) ran from 2018 to 2021. Public consultation for the draft River Basin Management Plan 2022-2027 closed on 31st March 2022. This draft plan sets out how Ireland will manage its water resources and catchments between
 
@@ -5238,34 +5202,34 @@ In Ireland water quality data is also collected by the EPA to provide an overall
 
 Hydromorphological modification has emerged in Ireland as being the second most common significant pressure on surface waterbodies. Overall, it is acknowledged that while the measures for hydromorphology are broadly positive, much of the focus is on barriers, which is an important aspect but mainly from the perspective of fish status. This is one of many biological quality elements which together contribute to overall WFD ecological status.
 
-##### **4.6.4** **Water Quality Status**
+###### 4.6.4 Water Quality Status
 
-The WFD defines '*overall surface water status'* as the general status of a body of surface water, determined by the poorer of its ecological status46 and its chemical status47. In order to achieve 'good surface water status' both the ecological status and the chemical status of a surface waterbody need to be at least 'good'.
+The WFD defines '*overall surface water status'* as the general status of a body of surface water, determined by the poorer of its ecological status<sup>46</sup> and its chemical status<sup>47</sup>. In order to achieve 'good surface water status' both the ecological status and the chemical status of a surface waterbody need to be at least 'good'.
 
 The 2021 EPA report '*Water Quality in 2020, An Indicators Report*' has the most recent assessment of water quality in Ireland. The following information was collected between 2013 and 2018:
 
 - 53% of surface waters were in satisfactory ecological status; and
 - 47% of surface waters were in moderate, poor or bad ecological status.
 
-This means that nearly half of the surface waterbodies in Ireland are failing to meet the objectives of the WFD, because of pollution and other human disturbance. Coastal waters had the highest percentage of waters in good or better ecological status (80%) followed by rivers (53%), lakes (50.5%) and estuaries (38%), which have the worst water quality48 .
+This means that nearly half of the surface waterbodies in Ireland are failing to meet the objectives of the WFD, because of pollution and other human disturbance. Coastal waters had the highest percentage of waters in good or better ecological status (80%) followed by rivers (53%), lakes (50.5%) and estuaries (38%), which have the worst water quality<sup>48</sup> .
 
-46 **Ecological status** is an expression of the structure and functioning of aquatic ecosystems associated with surface waters. 47 **Chemical Status** is a pass/fail assignment with a failure defined by a face-value exceedance of an Environmental Quality Standards (EQS) for one or more Priority Action Substances (PAS) listed in Annex X of the Water Framework Directive (WFD). 48 EPA (2021). *Water Quality in 2020, An Indicators Report.*
+<sup>46</sup> **Ecological status** is an expression of the structure and functioning of aquatic ecosystems associated with surface waters. <sup>47</sup> **Chemical Status** is a pass/fail assignment with a failure defined by a face-value exceedance of an Environmental Quality Standards (EQS) for one or more Priority Action Substances (PAS) listed in Annex X of the Water Framework Directive (WFD). <sup>48</sup> EPA (2021). *Water Quality in 2020, An Indicators Report.*
 
-The latest water quality assessment (2013-2018) shows that there is a continuing decline in high status waterbodies, and an increase in the number of waterbodies in poor ecological health49. The loss of high-status waterbodies has implications for the survival of certain protected species sensitive to small changes in water quality such as the freshwater pearl mussel (*Margaritifera margaritifera*)50.
+The latest water quality assessment (2013-2018) shows that there is a continuing decline in high status waterbodies, and an increase in the number of waterbodies in poor ecological health<sup>49</sup>. The loss of high-status waterbodies has implications for the survival of certain protected species sensitive to small changes in water quality such as the freshwater pearl mussel (*Margaritifera margaritifera*)<sup>50</sup>.
 
-The number of bad status waterbodies has slightly fallen over each assessment period, but there are still 27 no. waterbodies in this category. These include nine rivers, 11 no. lakes and seven estuarine waterbodies51.
+The number of bad status waterbodies has slightly fallen over each assessment period, but there are still 27 no. waterbodies in this category. These include nine rivers, 11 no. lakes and seven estuarine waterbodies<sup>51</sup>.
 
-Groundwater quality in Ireland is good, with 92% of groundwater waterbodies having good chemical status. Waterbodies that fail to meet these objectives (38 no. waterbodies) are typically associated with historical contamination from industrial sites52.
+Groundwater quality in Ireland is good, with 92% of groundwater waterbodies having good chemical status. Waterbodies that fail to meet these objectives (38 no. waterbodies) are typically associated with historical contamination from industrial sites<sup>52</sup>.
 
 The figure below highlights the WFD River Waterbody Status for Ireland.
 
-49 EPA (2021). Water Quality in 2020, An Indicators Report.
+<sup>49</sup> EPA (2021). Water Quality in 2020, An Indicators Report.
 
-50 EPA (2021). Water Quality in 2020, An Indicators Report.
+<sup>50</sup> EPA (2021). Water Quality in 2020, An Indicators Report.
 
-51 EPA (2021). Water Quality in 2020, An Indicators Report.
+<sup>51</sup> EPA (2021). Water Quality in 2020, An Indicators Report.
 
-52 EPA (2021). Water Quality in 2020, An Indicators Report.
+<sup>52</sup> EPA (2021). Water Quality in 2020, An Indicators Report.
 
 AECOM Ireland Limited 4th Floor, Adelphi Plaza Georges Street Upper Dun Laoghaire, Co. Dublin A96 T927, Ireland T. +353 1 238 3100 www.aecom.com
 
@@ -5294,7 +5258,7 @@ River Waterbody WFD Status 2013-2018
 
 Figure 5.6
 
-##### **4.6.5** **Flood Risk**
+###### 4.6.5 Flood Risk
 
 Floods are caused by a combination of events including overflowing riverbanks, heavy rains, coastal storms or blocked or overloaded drainage systems and an increase in development and impermeable surfacing. Floods are a natural and inevitable part of life that pose a risk to human life and well-being, property and the environment, but climate change is contributing to increased events such as rising sea levels, coastal erosion, storm surges, etc.
 
@@ -5302,27 +5266,27 @@ In the *'Planning System and Flood Risk Management', Guidelines for Planning Aut
 
 The National *Catchment Flood Risk Assessment and Management* (CFRAM) Programme has been the principle vehicle to deliver on Ireland's commitments under the EU Floods Directive (2007/60/EC). Each CFRAM study has produced flood maps, flood risk management objectives and Flood Risk Management Plans (FRMPs). The OPW's national flood information portal (floodinfo.ie), provides location specific access to flood risk and flood management information. This flood portal will be used to identify any potential flood risk areas, as the Draft NCN Plan develops.
 
-Groundwater flooding can also be a serious issue and occurs when the water table rises above the level of the land, which results from the natural subsurface drainage system being unable to drain away rainfall quickly enough. The GSI53 has initiated a new project called GWClimate54. This project aims to improve the national capacity to understand how groundwater resources may respond to climate change and support scientifically informed decision making in the groundwater sector. Climate change will play a major role in shaping Ireland's water resources and natural environment in coming decades. Monitoring and early detection of these pressures is key to informing successful adaptation strategies to minimize adverse impacts.
+Groundwater flooding can also be a serious issue and occurs when the water table rises above the level of the land, which results from the natural subsurface drainage system being unable to drain away rainfall quickly enough. The GSI<sup>53</sup> has initiated a new project called GWClimate<sup>54</sup>. This project aims to improve the national capacity to understand how groundwater resources may respond to climate change and support scientifically informed decision making in the groundwater sector. Climate change will play a major role in shaping Ireland's water resources and natural environment in coming decades. Monitoring and early detection of these pressures is key to informing successful adaptation strategies to minimize adverse impacts.
 
-##### **4.6.6** **Summary of Future Baseline**
+###### 4.6.6 Summary of Future Baseline
 
 - Nearly half of the surface waterbodies in Ireland are failing to meet the objectives of the WFD, because of pollution and other human disturbance.
 - The latest water quality assessment (2013-2018) shows that there is a continuing decline in high status waterbodies, and an increase in the number of waterbodies in poor ecological health.
 
-53 GSI, in collaboration with the Institute of Technology Carlow.
+<sup>53</sup> GSI, in collaboration with the Institute of Technology Carlow.
 
-54 Available at: https://www.gsi.ie/en-ie/programmes-and-projects/groundwater/projects/gwclimate/Pages/default.aspx
+<sup>54</sup> Available at: https://www.gsi.ie/en-ie/programmes-and-projects/groundwater/projects/gwclimate/Pages/default.aspx
 
 - Population growth, development, and climate change will likely increase pressure on the WFD objectives and water resources.
 - Surface water and groundwater contamination arising through poor working practices, and leakages.
 - Hydromorphological modification is the second most common significant pressure on surface waterbodies. Hydromorphological issues were identified as a pressure in 28% of '*at risk'* waterbodies; of these 86% were due to channelisation and land drainage.
 - Climate change will likely increase flooding which could lead to adverse effects on water quality from overflowing of storm water drains and leaching of contaminated soils into surface waters.
 
-#### **4.7** **Air Quality**
+##### 4.7 Air Quality
 
-##### **4.7.1** **Introduction**
+###### 4.7.1 Introduction
 
-Air quality legislation in Ireland highlights the need '*to avoid, prevent or reduce harmful effects*  *on human health and the environment as a whole*'.
+Air quality legislation in Ireland highlights the need '*to avoid, prevent or reduce harmful effects on human health and the environment as a whole*'.
 
 Air quality impacts can be on a local scale or a regional / national scale. Local air quality impacts can have significant health impacts.
 
@@ -5359,65 +5323,65 @@ FIGURE NUMBER
 
 Figure 5.7
 
-##### **4.7.2** **Air Quality Standards**
+###### 4.7.2 Air Quality Standards
 
 The framework for the EU clean air policy aims to protect EU citizens from adverse health effects of poor air quality, as well as protect ecosystems. This framework uses a combination of standards and directives to regulate sources of air pollutants, to reduce national emission quantities and set limit values for levels of air pollutants in ambient air.
 
 The applicable standards in Ireland include the *Air Quality Standards Regulations 2011*, which incorporate EU Directive 2008/50/EC, which has set limit values for NO2, PM10, PM2.5, benzene and CO.
 
-The 2013 EU *Clean Air Programme for Europe (CAFE)* provided a comprehensive review of emissions-related elements. As a result, the new National Emission Ceilings (NEC) Directive (2016/2284/EU) replaced the earlier NEC Directive (2001/81/EC)55 . The NEC Directive set emissions reduction commitments for 2020 and 2030 based on a reduction from 2005 emissions. The reduction commitments are designed to reduce the health impacts of air pollution by half compared with 2005.
+The 2013 EU *Clean Air Programme for Europe (CAFE)* provided a comprehensive review of emissions-related elements. As a result, the new National Emission Ceilings (NEC) Directive (2016/2284/EU) replaced the earlier NEC Directive (2001/81/EC)<sup>55</sup> . The NEC Directive set emissions reduction commitments for 2020 and 2030 based on a reduction from 2005 emissions. The reduction commitments are designed to reduce the health impacts of air pollution by half compared with 2005.
 
 The NEC Directive also requires that Member States draw up a National Air Pollution Control Programme (NAPCP) to help implement air quality plans established under the Ambient Air Quality Directives (2008/50/EC and 2004/107/EC).
 
-##### **4.7.2.1** **Ambient Air Quality**
+###### 4.7.2.1 Ambient Air Quality
 
 The EPA's *National Ambient Air Quality Monitoring Programme* (AAMP) was established in 2017. The EPA has worked with local authorities and other public bodies, to establish 96 air monitoring stations, 18 of which were installed in 2020.
 
-The 2021 EPA report '*Air Quality in Ireland 2020'* states that Ireland was compliant with EU legal limits in 2020, largely due to the reduction in traffic due to COVID-19 restrictions, however monitored levels were above the WHO air quality guideline values at 52 monitoring stations, due to the burning of solid fuels for home heating56. Solid fuels (*e.g*., coal, peat and wood) produce fine particulate matter emissions when burned in open fires or stoves. Fine particulate matter in the air greatly impacts respiratory and cardiovascular health57 .
+The 2021 EPA report '*Air Quality in Ireland 2020'* states that Ireland was compliant with EU legal limits in 2020, largely due to the reduction in traffic due to COVID-19 restrictions, however monitored levels were above the WHO air quality guideline values at 52 monitoring stations, due to the burning of solid fuels for home heating<sup>56</sup>. Solid fuels (*e.g*., coal, peat and wood) produce fine particulate matter emissions when burned in open fires or stoves. Fine particulate matter in the air greatly impacts respiratory and cardiovascular health<sup>57</sup> .
 
-Monitored nitrogen dioxide levels were reduced in 2020 when compared to previous years. Reductions of up to 50% compared to 2019 were observed at many traffic monitoring stations58. Recent figures from the CSO show that traffic volumes have yet to return to pre-COVID-19 levels. However, 2021 traffic levels are not significantly lower than 2019 levels59 .
+Monitored nitrogen dioxide levels were reduced in 2020 when compared to previous years. Reductions of up to 50% compared to 2019 were observed at many traffic monitoring stations<sup>58</sup>. Recent figures from the CSO show that traffic volumes have yet to return to pre-COVID-19 levels. However, 2021 traffic levels are not significantly lower than 2019 levels<sup>59</sup> .
 
-55 EPA (2020). *Ireland's Environment* *-* *An Integrated Assessment 2020.*
+<sup>55</sup> EPA (2020). *Ireland's Environment - An Integrated Assessment 2020.*
 
-56 EPA (2021). *Air Quality in Ireland 2020.*
+<sup>56</sup> EPA (2021). *Air Quality in Ireland 2020.*
 
-57 EPA (2021). *Air Quality in Ireland 2020.*
+<sup>57</sup> EPA (2021). *Air Quality in Ireland 2020.*
 
-58 EPA (2021). *Air Quality in Ireland 2020.*
+<sup>58</sup> EPA (2021). *Air Quality in Ireland 2020.*
 
-59 EPA (2021). *Air Quality in Ireland 2020.*
+<sup>59</sup> EPA (2021). *Air Quality in Ireland 2020.*
 
 Key to improving air quality in Ireland is to reduce transport pollution by reducing traffic volumes.
 
 Below is a summary of results for 2020, from the 2021 EPA report - *Air Quality in Ireland 2020':*
 
-- **PM****10** was measured at 67 no. monitoring stations in 2020 and there were no exceedances of the EU limit values (annual or daily).
-- The World Health Organisation (WHO) **PM****10**air quality guideline annual value was exceeded at one monitoring station.
-- The WHO **PM****10**air quality guideline daily value was exceeded at 14 no. monitoring stations.
-- A WHO **PM****10**air quality guideline value (either daily or annual) was exceeded at a total of 14 no. monitoring stations.
-- **PM****2.5** was measured at 64 monitoring stations in 2020 and there were no exceedances of the EU annual limit.
-- The WHO **PM****2.5** air quality guideline annual value was exceeded at nine monitoring stations.
-- The WHO **PM****2.5** air quality guideline daily value was exceeded at 34 no. monitoring stations.
-- A WHO **PM****2.5** air quality guideline value (either daily or annual) was exceeded at a total of 34 no. monitoring stations.
+- **PM<sup>10</sup>** was measured at 67 no. monitoring stations in 2020 and there were no exceedances of the EU limit values (annual or daily).
+- The World Health Organisation (WHO) **PM10**air quality guideline annual value was exceeded at one monitoring station.
+- The WHO **PM10**air quality guideline daily value was exceeded at 14 no. monitoring stations.
+- A WHO **PM10**air quality guideline value (either daily or annual) was exceeded at a total of 14 no. monitoring stations.
+- **PM2.5** was measured at 64 monitoring stations in 2020 and there were no exceedances of the EU annual limit.
+- The WHO **PM2.5** air quality guideline annual value was exceeded at nine monitoring stations.
+- The WHO **PM2.5** air quality guideline daily value was exceeded at 34 no. monitoring stations.
+- A WHO **PM2.5** air quality guideline value (either daily or annual) was exceeded at a total of 34 no. monitoring stations.
 
-##### **4.7.3** **Summary of Future Baseline**
+###### 4.7.3 Summary of Future Baseline
 
 - New development and infrastructure provision has the potential to increase the amount of traffic on the key routes in Ireland, with the potential for increasing pollutants.
 - Cleaner vehicles, including the update of electric vehicles have the potential to lead to improvements in air quality over the longer term. The implementation of EV charging points across Ireland will likely lead to positive effects in terms of addressing EV challenges, including through increasing public confidence in charging infrastructure.
 
-#### **4.8** **Climate Change**
+##### 4.8 Climate Change
 
-##### **4.8.1** **Introduction**
+###### 4.8.1 Introduction
 
 Climate change refers to a long-term, large-scale change in global or regional climate patterns. In recent years, global temperatures have been rising. Urgent action is needed to address climate change and to move Ireland towards a low carbon, climate resilient economy and society.
 
 Human activity has had a pronounced effect on the level of greenhouse gases (GHG) in the atmosphere. Activities such as the burning of fossil fuels for heating, energy and transport, in addition to other activities such as agriculture, construction and waste, have caused a rise in the levels of GHGs in the atmosphere.
 
-In Ireland, the expected effects of climate change are increased frequency of extreme weather events. This will include a 20%-30% increase in precipitation, greater rainfall and an average annual temperature increase of ∼2°C. The potential impacts of climate change could have serious consequences for both people and infrastructure along Ireland's coastal areas as well as its rivers60 .
+In Ireland, the expected effects of climate change are increased frequency of extreme weather events. This will include a 20%-30% increase in precipitation, greater rainfall and an average annual temperature increase of ∼2°C. The potential impacts of climate change could have serious consequences for both people and infrastructure along Ireland's coastal areas as well as its rivers<sup>60</sup> .
 
-##### **4.8.2** **Ireland's Policy Context**
+###### 4.8.2 Ireland's Policy Context
 
-In 1994, Ireland ratified the United Nations Framework Convention on Climate Change (UNFCCC) and the *Kyoto Protocol* (1997) formally in 200261. In 2012, Ireland agreed to limit the net growth of the six GHGs under the *Kyoto Protocol* to 20% below the 2005 level over the period 2013 to 202062, for the purposes of the EU burden sharing agreement.
+In 1994, Ireland ratified the United Nations Framework Convention on Climate Change (UNFCCC) and the *Kyoto Protocol* (1997) formally in 2002<sup>61</sup>. In 2012, Ireland agreed to limit the net growth of the six GHGs under the *Kyoto Protocol* to 20% below the 2005 level over the period 2013 to 2020<sup>62</sup>, for the purposes of the EU burden sharing agreement.
 
 The most recent Conference of the Parties to the Convention (COP26) summit took place in Glasgow, Scotland in November 2021. The COP summit brings parties together to accelerate action towards the goals of the Paris Agreement and the UFCCC.
 
@@ -5425,66 +5389,66 @@ In Ireland, the National Policy Position on Climate Action and Low Carbon Develo
 
 The National Policy Position provides a high-level policy direction for the adoption and implementation by Government of plans to enable the State to pursue the transition to a low carbon, climate resilient and environmentally sustainable economy by 2050.
 
-The Climate Action and Low Carbon Development Act 2015*63* seeks to address the issue of climate changes and establishes the national goal to move to a low carbon, climate resilient
+The Climate Action and Low Carbon Development Act 2015*<sup>63</sup>* seeks to address the issue of climate changes and establishes the national goal to move to a low carbon, climate resilient
 
-60 GOI (2019). *Flood Risk Management Climate Adaptation Plan.*
+<sup>60</sup> GOI (2019). *Flood Risk Management Climate Adaptation Plan.*
 
-61 UNFCC (1997) *Kyoto Protocol*. UNFCC (1999). *Doha Climate Change Conference.*
+<sup>61</sup> UNFCC (1997) *Kyoto Protocol*. UNFCC (1999). *Doha Climate Change Conference.*
 
-62 UNFCC (2012). *Doha Climate Change*.
+<sup>62</sup> UNFCC (2012). *Doha Climate Change*.
 
-63 Government of Ireland (2015).
+<sup>63</sup> Government of Ireland (2015).
 
-and environmentally sustainable economy. Under this Act the National Mitigation Plan*64* and the National Adaptation Framework65 were established. The Climate Action and Low Carbon Development (Amendment) Act 2021 was signed into law in 2021. This Act aims to amend the 2015 Act in order to strengthen the governance framework on climate action by the State through the introduction of a legally binding interim target of 51% reduction by 2030 relative to a baseline of 2018.
+and environmentally sustainable economy. Under this Act the National Mitigation Plan*<sup>64</sup>* and the National Adaptation Framework<sup>65</sup> were established. The Climate Action and Low Carbon Development (Amendment) Act 2021 was signed into law in 2021. This Act aims to amend the 2015 Act in order to strengthen the governance framework on climate action by the State through the introduction of a legally binding interim target of 51% reduction by 2030 relative to a baseline of 2018.
 
-Ireland's long-term climate policy framework was set out in the National Mitigation Plan (2017). The National Mitigation Plan66 set out the initial steps to achieve the level of decarbonisation required, with a key focus to reduce emissions from its largest contributing sectors: agriculture, transport and energy. However, in July 2020 the Supreme Court held that the plan does not comply with Ireland's obligations under the Climate Action and Low Carbon Development Act 2015 to give sufficient detail about achieving the national transition objective of a low carbon economy by the end of 2050.
+Ireland's long-term climate policy framework was set out in the National Mitigation Plan (2017). The National Mitigation Plan<sup>66</sup> set out the initial steps to achieve the level of decarbonisation required, with a key focus to reduce emissions from its largest contributing sectors: agriculture, transport and energy. However, in July 2020 the Supreme Court held that the plan does not comply with Ireland's obligations under the Climate Action and Low Carbon Development Act 2015 to give sufficient detail about achieving the national transition objective of a low carbon economy by the end of 2050.
 
-##### **4.8.3** **Ireland's Greenhouse Gas** **(GHG) Overview**
+###### 4.8.3 Ireland's Greenhouse Gas (GHG) Overview
 
-Since 2011, emissions in Ireland have trended upwards again with an overall peak in emissions reported in 2018. The 2020 European Environment Agency (EEA) report *'Trends*  *and Projections in Europe 2020'* outlines that as of 2020, Ireland has the 4th highest per capita GHG emissions in the EU67 .
+Since 2011, emissions in Ireland have trended upwards again with an overall peak in emissions reported in 2018. The 2020 European Environment Agency (EEA) report *'Trends and Projections in Europe 2020'* outlines that as of 2020, Ireland has the 4th highest per capita GHG emissions in the EU<sup>67</sup> .
 
-The agricultural sector is the single largest contributor of the Ireland's GHG emissions at 37.1% in total (in 2020). The transport and energy sectors are the second and third at 17.9% and 15% largest respectively, with the transport sector the fastest growing source of GHG emissions. The residential and manufacturing combustion sectors account for 12.3% and 7.8% respectively. The remainder includes Industrial processes at 3.7%, F-Gases at 1.4%, Commercial services at 1.6%, Public services at 1.6% and waste at 1.6%68 .
+The agricultural sector is the single largest contributor of the Ireland's GHG emissions at 37.1% in total (in 2020). The transport and energy sectors are the second and third at 17.9% and 15% largest respectively, with the transport sector the fastest growing source of GHG emissions. The residential and manufacturing combustion sectors account for 12.3% and 7.8% respectively. The remainder includes Industrial processes at 3.7%, F-Gases at 1.4%, Commercial services at 1.6%, Public services at 1.6% and waste at 1.6%<sup>68</sup> .
 
 During 2020, GHG emissions in Ireland decreased by only 3.6%, despite the economic and social impact of the COVID-19 pandemic. A few key drivers of the recent reductions in GHG emissions include the reduced use of peat and the increased power generation from renewable sources in the electricity sector, reduced transport emissions (due to COVID-19 restrictions) and decreases in combustion and process emissions due to reduced cement production (due to the extended closures of cement plants during COVID-19 restrictions).
 
-64 The Plan was quashed by the Supreme Court on 31 July 2020 (Appeal No. 205/10).
+<sup>64</sup> The Plan was quashed by the Supreme Court on 31 July 2020 (Appeal No. 205/10).
 
-65 DCCAE (2017) *National Mitigation Plan*. DCCAE (2018). *National Adaptation Framework.*
+<sup>65</sup> DCCAE (2017) *National Mitigation Plan*. DCCAE (2018). *National Adaptation Framework.*
 
-66 The Plan sets out the Government's approach to reducing greenhouse gas emissions.
+<sup>66</sup> The Plan sets out the Government's approach to reducing greenhouse gas emissions.
 
-67 EEA (2020). *Trends and Projections in Europe 2020*.
+<sup>67</sup> EEA (2020). *Trends and Projections in Europe 2020*.
 
-68 DECC (2021). *Climate Action Plan 2021*
+<sup>68</sup> DECC (2021). *Climate Action Plan 2021*
 
 In 2020, there were increased emissions in the residential sector driven by an increased number of heating days in 2020 (associated with a colder winter) and increased working from home.
 
-##### **4.8.3.1** **Climate Change -** **Emissions in Ireland**
+###### 4.8.3.1 Climate Change - Emissions in Ireland
 
-The European Commission's (EC) *2050 Low-Carbon Economy Roadmap*69 determined that all sectors must contribute towards the EU 2050 target of an 80% reduction in GHG emissions, but the relative contribution of individual sectors will be limited according to their technological and economic potential.
+The European Commission's (EC) *2050 Low-Carbon Economy Roadmap*<sup>69</sup> determined that all sectors must contribute towards the EU 2050 target of an 80% reduction in GHG emissions, but the relative contribution of individual sectors will be limited according to their technological and economic potential.
 
-At the end of 2018, there were over 2.71 million licensed70 vehicles on Irish roads. Private cars accounted for the majority of these vehicles (over 77%); goods vehicles accounted for 13%, with agricultural vehicles and motorcycles collectively representing a further 4.3%71 .
+At the end of 2018, there were over 2.71 million licensed<sup>70</sup> vehicles on Irish roads. Private cars accounted for the majority of these vehicles (over 77%); goods vehicles accounted for 13%, with agricultural vehicles and motorcycles collectively representing a further 4.3%<sup>71</sup> .
 
-##### **4.8.4** **Summary of Future Baseline**
+###### 4.8.4 Summary of Future Baseline
 
 - Climate change has the potential to increase the occurrence of extreme weather events in Ireland, with increases in mean summer and winter temperatures, increases in mean precipitation in winter and decreases in mean precipitation in summer. This is likely to increase the risks associated with climate change, with an increased need for resilience and adaptation.
 - In terms of climate change mitigation, per capita emissions are likely to continue to decrease as energy efficiency measures, renewable energy production and new technologies become more widely adopted. In particular, an ongoing increase in the use of electric and plug-in hybrid vehicles has the potential to reduce emissions from transport.
 - Ireland is also failing to meet EU targets on ammonia emissions under the National Emissions Ceiling (NEC) Directive. Agriculture is the main source of national ammonia emissions.
 - The COVID-19 pandemic has highlighted the need to accelerate a shift to active travel with an upscaling in infrastructure provisions for pedestrians and cyclists in particular.
 
-69 EC (2011). *A Roadmap for moving to a competitive low carbon economy in 2050.*
+<sup>69</sup> EC (2011). *A Roadmap for moving to a competitive low carbon economy in 2050.*
 
-70 Taxed
+<sup>70</sup> Taxed
 
-71 DT (2019). *Tourism and Sport, Bulletin of Vehicle and Driver Statistics.*
+<sup>71</sup> DT (2019). *Tourism and Sport, Bulletin of Vehicle and Driver Statistics.*
 
-#### **4.9** **Cultural Heritage**
+##### 4.9 Cultural Heritage
 
-##### **4.9.1** **Introduction**
+###### 4.9.1 Introduction
 
 The physical traces left in the landscape by previous generations in archaeological monuments and sites and in historic buildings, townscapes and vernacular structures forms part of the tangible cultural heritage linking the past and present.
 
-##### **4.9.2** **Archaeological Heritage**
+###### 4.9.2 Archaeological Heritage
 
 In Ireland, archaeological sites are legally protected under the following legislation:
 
@@ -5492,7 +5456,7 @@ In Ireland, archaeological sites are legally protected under the following legis
 - The National Cultural Institutions Act 1997.
 - The Planning and Development Act 2000 (as amended).
 
-##### **4.9.2.1** **Record of Monuments and Places (RMPs)**
+###### 4.9.2.1 Record of Monuments and Places (RMPs)
 
 The Record of Monuments and Places (RMPs) is one of the primary sources of information for known archaeological features. The RMP is the statutory list of all known archaeological monuments in Ireland as compiled by the Archaeological Survey of Ireland, part of the Department of Housing, Local Government and Heritage. The RMPs was established under the National Monuments Acts 1930 to 2004.
 
@@ -5500,23 +5464,23 @@ In addition to the location of known upstanding monuments, it also documents the
 
 As of 2016 there were 80,000 no. sites recorded in the RMPs. Of these RMPs, c. 1,000 no. are under State care.
 
-##### **4.9.2.2** **Sites and Monuments Record (SMR)**
+###### 4.9.2.2 Sites and Monuments Record (SMR)
 
 An additional key source of information for cultural heritage comes in the form of the Sites and Monuments Record (SMR). With 160,528 no. records to archaeological monuments, not all sites within the SMR are included in the RMP. The figure below highlights the concentrations of sites listed on the SMR in Ireland.
 
-##### **4.9.3** **Architectural Heritage**
+###### 4.9.3 Architectural Heritage
 
 Architectural heritage is defined in the Architectural Heritage (National Inventory) and Historic Monuments Act 1999 as meaning all: "structures and buildings together with their settings and attendant grounds, fixtures and fittings; groups of structures and buildings; and, sites which
 
-are of technical, historical, archaeological, artistic, cultural, scientific, social, or technical interest"72 .
+are of technical, historical, archaeological, artistic, cultural, scientific, social, or technical interest"<sup>72</sup> .
 
-##### **4.9.3.1** **National Inventory of Architectural Heritage (NIAH)**
+###### 4.9.3.1 National Inventory of Architectural Heritage (NIAH)
 
 Established under the Architectural Heritage and Historic Monuments Act 1999, the National Inventory of Architectural Heritage (NIAH) identifies, records and evaluates the post-1700 architectural heritage of Ireland, as an aid in the protection and conservation of the built heritage.
 
 NIAH surveys provide the basis for the recommendations of the Minister for the Environment, Heritage and Local Government to the planning authorities for the inclusion of particular structures in their Record of Protected Structures (RPS). There is c. 43,300 no. NIAH records on the national inventory.
 
-72 DHLGH (2021). *National Inventory of Architectural Heritage.*
+<sup>72</sup> DHLGH (2021). *National Inventory of Architectural Heritage.*
 
 ![](assets/p255-f01.webp)
 
@@ -5564,17 +5528,17 @@ Cultural Heritage
 
 Figure 5.8
 
-##### **4.9.3.2** **Record of Protected Structures (RPS)**
+###### 4.9.3.2 Record of Protected Structures (RPS)
 
 The Record of Protected Structures is a primary source of information for known architectural heritage. The NIAH surveys provide the basis for the recommendations of the Minister (Housing, Local Government and Heritage) to planning authorities for the inclusion of particular structures in their RPS. Under Section 51 of the Planning and Development Act (as amended) local authorities are required to compile and maintain an RPS in their development plans. Sites included in the RPS are awarded automatic protection and may not be demolished or materially altered without grant of permission under the Planning Acts.
 
 Established under the Architectural Heritage and Historic Monuments Act 1999, the purpose of the NIAH is to identify, record, and evaluate the post-1700 heritage of Ireland.
 
-##### **4.9.3.3** **Architectural Conservation Areas (ACAs)**
+###### 4.9.3.3 Architectural Conservation Areas (ACAs)
 
 Architectural Conservation Areas (ACAs) are areas protected for their special characteristics and distinctive features. They are designated under Section 81 of the Planning and Development Act (as amended). Details on ACAs can be found in County Development Plans.
 
-##### **4.9.4** **UNESCO World Heritage Sites**
+###### 4.9.4 UNESCO World Heritage Sites
 
 In Ireland there are two registered UNESCO World Heritage Sites located in Ireland:
 
@@ -5593,15 +5557,15 @@ The seven sites are as follows:
 - Early Medieval Monastic Sites.
 - The Royal Sites of Ireland: Cashel, Dún Ailinne, Hill of Uisneach, Rathcroghan Complex, and Tara Complex.
 
-##### **4.9.5** **Summary of Future Baseline**
+###### 4.9.5 Summary of Future Baseline
 
 - Future growth in Ireland, including housing, employment and infrastructure provision, has the potential to impact on the fabric and setting of heritage assets. This includes through inappropriate location, design and layout.
 - Increasing traffic levels associated with an increase in population has the potential to negatively impact heritage assets.
 - However, new development and infrastructure provision need not be harmful to the significance of a heritage asset; it also provides opportunities to better reveal assets' cultural heritage significance and enhance their settings.
 
-#### **4.10** **Landscape and Visual**
+##### 4.10 Landscape and Visual
 
-##### **4.10.1** **Introduction**
+###### 4.10.1 Introduction
 
 Landscape is the context in which all change takes place and helps to create a unique sense of place or identity within an area. Landscape supports a wide range of ecological habitats despite growth in population.
 
@@ -5613,49 +5577,49 @@ Landscapes, in general terms, are areas that are perceived by people which are m
 
 The landscape of Ireland is varied with a mix of lowland and upland, rivers, lakes and shores. The majority of uplands in Ireland are close to the coast, with 45 peaks which exceed 750m and of which are within 56km from the coast. However, most of the landmass of Ireland, particularly the centre, is low-lying land. Less than 5% of the total landmass lies above 500m and over 80% is below 200m.
 
-##### **4.10.2** **Landscape Assessment**
+###### 4.10.2 Landscape Assessment
 
-The *European Landscape Convention*, also known as the Florence Convention, promotes the protection, management and planning of European landscapes and organises European cooperation on landscape issues. The convention was adopted on 20 October 2000 in Florence (Italy) and came into force on 1 March 200473 .
+The *European Landscape Convention*, also known as the Florence Convention, promotes the protection, management and planning of European landscapes and organises European cooperation on landscape issues. The convention was adopted on 20 October 2000 in Florence (Italy) and came into force on 1 March 2004<sup>73</sup> .
 
-73 Council of Europe.
+<sup>73</sup> Council of Europe.
 
 Ireland has signed the *European Landscape Convention* and by law, Ireland is required to undertake general measures to recognise landscapes, establish landscape policies with public participation and to integrate landscape into its existing policies.
 
-In 2015, a *National Landscape Strategy for Ireland 2015-2025*74 was published, in line with the European Landscape Convention. The key objectives of this Strategy are the recognition of landscape in law and the provision of a policy framework to put measures in place for the management and protection of landscape and the production of a national Landscape Character Assessment (LCA). Goals of producing LCAs at local and intra-local level have made little progress. These LCAs act as guides to inform landscape policy, action plans and local authority development plans.
+In 2015, a *National Landscape Strategy for Ireland 2015-2025*<sup>74</sup> was published, in line with the European Landscape Convention. The key objectives of this Strategy are the recognition of landscape in law and the provision of a policy framework to put measures in place for the management and protection of landscape and the production of a national Landscape Character Assessment (LCA). Goals of producing LCAs at local and intra-local level have made little progress. These LCAs act as guides to inform landscape policy, action plans and local authority development plans.
 
 Without national or regional guidance, local authorities currently conserve and protect scenic value as areas of high amenity, high sensitivity and areas of outstanding natural beauty. However, this approach is uncoordinated and can lead to different prioritisations in neighbouring counties.
 
-##### **4.10.3** **Habitat and Landscape Features of Importance for Biodiversity**
+###### 4.10.3 Habitat and Landscape Features of Importance for Biodiversity
 
 There are many habitats and important landscape features that are of particular importance for landscape character throughout Ireland. Such areas include, hedgerows, woodlands and other field boundary types such as stone walls and ditches, rivers, streams and riparian zones, canals and wetlands.
 
 It is important that these areas are protected and enhanced where possible, as these landscape features and habitats cannot be sustained in isolation from one another as they provide ecological 'corridors' that support the movements of species necessary to maintain biodiversity.
 
-##### **4.10.4** **Summary of Future Baseline**
+###### 4.10.4 Summary of Future Baseline
 
 New infrastructure provision across Ireland has the potential to lead to incremental but small changes in landscape character and quality. This includes from the loss of landscape features and areas with an important visual amenity value. Increasing traffic levels associated with an increase in population also has the potential to negatively impact landscape character and tranquillity.
 
-74 DAHG (2015). *National Landscape Strategy 2015-2025.*
+<sup>74</sup> DAHG (2015). *National Landscape Strategy 2015-2025.*
 
-#### **4.11 Transboundary Effects**
+##### 4.11 Transboundary Effects
 
-##### 4.11.1 Introduction
+###### 4.11.1 Introduction
 
 The SEA has considered, where relevant and / or appropriate, potential transboundary effects relating to the NCN Plan in Northern Ireland.
 
 The second State of the Environment Report for Northern Ireland (2013) - *From Evidence to Opportunity* provides a five-year update and commentary on various indicators across a number of themes to provide an evidence-based assessment of the state of the environment.
 
-The *Northern Ireland Environmental Statistics Report* (May 2022)75 provides an annual update to the figures and provides further information around the trends outlined in the State of the Environment Report for Northern Ireland.
+The *Northern Ireland Environmental Statistics Report* (May 2022)<sup>75</sup> provides an annual update to the figures and provides further information around the trends outlined in the State of the Environment Report for Northern Ireland.
 
-The geographical area of Northern Ireland totals 14,150 km2, which is approximately 12% of the land area of the island of Ireland and less than 6% of the UK76. Northern Ireland has a territorial sea area of 7,189 km2. Both the land and marine environments contain a wide variety and diversity of natural and historic features which influence human activities and opportunities77.
+The geographical area of Northern Ireland totals 14,150 km<sup>2</sup>, which is approximately 12% of the land area of the island of Ireland and less than 6% of the UK<sup>76</sup>. Northern Ireland has a territorial sea area of 7,189 km<sup>2</sup>. Both the land and marine environments contain a wide variety and diversity of natural and historic features which influence human activities and opportunities<sup>77</sup>.
 
-Air quality continues to improve, water quality has benefitted substantially from improved effluent controls, however in other areas, such as reversing the decline in biodiversity and meeting key objectives for landscapes, habitats for example, significant challenges remain78.
+Air quality continues to improve, water quality has benefitted substantially from improved effluent controls, however in other areas, such as reversing the decline in biodiversity and meeting key objectives for landscapes, habitats for example, significant challenges remain<sup>78</sup>.
 
 The key issues relating to the NCN Plan are similar to those outlined under each theme in the previous sections but are primarily related to the environment in Northern Ireland in close proximity to the border. **Table 4.3** presents a summary of the baseline environment in Northern Ireland
 
 **Table 4.3: Northern Ireland Baseline Environment**
 
-##### SEA Theme Baseline Summarv79 80
+##### SEA Theme Baseline Summarv<sup>79 80</sup>
 
 - There are 58 SACs. 16 SPAs and 20 Ramsar sites in Northern Ireland.
 - Some designations in the Republic of Ireland, such as Carlingford Lough SPA and Carlingford Shore SAC and Lough Melvin SAC, extend into Northern Ireland and as such present potential for transboundary effects.
@@ -5664,21 +5628,21 @@ The key issues relating to the NCN Plan are similar to those outlined under each
 - The total terrestrial protected sites 34,835 hectares in 2021/22.
 - Figure 5.3 shows the locations of SACs and SPAs located within Ireland and Northern Ireland.
 
-##### **Biodiversity**
+##### Biodiversity
 
-75 DAERA (2022). Northern Ireland Environmental Statistics Report.
+<sup>75</sup> DAERA (2022). Northern Ireland Environmental Statistics Report.
 
-76 NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
+<sup>76</sup> NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
 
-77 NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
+<sup>77</sup> NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
 
-78 NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
+<sup>78</sup> NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
 
-79 DAERA (2022). Northern Ireland Environmental Statistics Report.
+<sup>79</sup> DAERA (2022). Northern Ireland Environmental Statistics Report.
 
-80 NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
+<sup>80</sup> NIEA (2013). A Second Assessment of the State of Northern Ireland's Environment.
 
-##### **SEA Theme** **Baseline Summary****79** **80**
+##### SEA Theme Baseline Summary<sup>79</sup> <sup>80</sup>
 
 - The latest figures from the Northern Ireland Statistics and Research Agency (NISRA) show that in June 2020, the Northern Ireland population was estimated to be 1,895,500.
 - The population increased by 1,800 people or 0.1% between mid-2019 and mid-2020.
@@ -5687,19 +5651,19 @@ The key issues relating to the NCN Plan are similar to those outlined under each
 - According to the *Northern Ireland Environmental Statistics Report (*DAERA, 2022), illegal dumping of waste and litter was the biggest environmental concern for households in Northern Ireland in 2021/22.
 - According to the Northern Ireland Environmental Statistics Report (DAERA, 2022), car travel continues to dominate the way we do most of our day-to-day travelling.
 
-##### **Population and** **Human Health****81**
+##### Population and Human Health<sup>81</sup>
 
 - The UK Land Cover Map 2007 shows the dominance of improved grassland and freshwater in Northern Ireland.
 - Approximately, 70% of land in Northern Ireland devoted to agricultural activities.
 - In Northern Ireland, diverse parent geology combined with the effects of glaciation and climatic history has created a wide diversity of soils.
-- Northern Ireland has around 111,000 hectares (ha) of forest and woodland (8% of land cover), 52%, is managed by the Forest Service, an executive agency of DARD83 .
+- Northern Ireland has around 111,000 hectares (ha) of forest and woodland (8% of land cover), 52%, is managed by the Forest Service, an executive agency of DARD<sup>83</sup> .
 - Peat accounts for c. 14% of the soil cover and plays an important role in local land and resource use.
 - Agriculture is one of the cornerstones of the Northern Ireland economy.
 - Northern Ireland is one of the most geologically diverse areas in the world from ancient sediments more than 600 million years old to glaciated valleys formed when ice retreated 14,000 years ago.
 
-##### **Land, Soils and** **Geology** **82**
+##### Land, Soils and Geology 82
 
-- **Water****84** In Northern Ireland, the Water (Amendment) (Northern Ireland) (EU Exit) Regulations 2019 ensures that the WFD (as transposed) and the various supporting pieces of water legislation continue to operate after 1 January 2021.
+- **Water<sup>84</sup>** In Northern Ireland, the Water (Amendment) (Northern Ireland) (EU Exit) Regulations 2019 ensures that the WFD (as transposed) and the various supporting pieces of water legislation continue to operate after 1 January 2021.
   - As with Ireland's RBMP, Northern Ireland has moved into its third cycle of plan making for 2021-2027. The final RBMP due to be published in 2022.
   - There are 571 waterbodies in Northern Ireland of these 496 are surface waterbodies: including 450 rivers, 21 lakes, and 25 transitional & coastal waterbodies (Marine); the remaining 75 are groundwater bodies.
   - In 2015, 147 (33%) of 450 river waterbodies were classified as good or high overall status.
@@ -5710,21 +5674,21 @@ The key issues relating to the NCN Plan are similar to those outlined under each
   - In 2015, 1 (4%) waterbody achieved high ecological status and 8 (32%) achieved good ecological status.
   - In 2018, 10 (40%) achieved good ecological status.
   - In 2021, 10 (40%) achieved good ecological status.
-  - Lough Neagh at 412 km2 is the largest freshwater lake in the British Isles.
+  - Lough Neagh at 412 km<sup>2</sup> is the largest freshwater lake in the British Isles.
   - The majority of Northern Ireland's 650km of coastline is protected for its special interest and a number of our coastal species and habitats are recognised as internationally important.
   - Water pollution incidents are investigated by Northern Ireland Environment Agency (NIEA).
 
-81 NISRA (2021). *2020 Mid-year Population Estimates for Northern Ireland.*
+<sup>81</sup> NISRA (2021). *2020 Mid-year Population Estimates for Northern Ireland.*
 
-82 NIEA (2013). *A Second Assessment of the State of Northern Ireland's Environment.*
+<sup>82</sup> NIEA (2013). *A Second Assessment of the State of Northern Ireland's Environment.*
 
-83 Department of Agriculture, Environment and Rural Affairs.
+<sup>83</sup> Department of Agriculture, Environment and Rural Affairs.
 
-84 NIEA (2021). *Water Framework Directive Statistics Report*
+<sup>84</sup> NIEA (2021). *Water Framework Directive Statistics Report*
 
-##### **SEA Theme** **Baseline Summary****79** **80**
+##### SEA Theme Baseline Summary<sup>79</sup> <sup>80</sup>
 
-- **Air Quality****85** Air quality in Northern Ireland has improved substantially in recent decades.
+- **Air Quality<sup>85</sup>** Air quality in Northern Ireland has improved substantially in recent decades.
   - In particular, concentrations of sulphur dioxide, a pollutant associated with coal and oil combustion, have declined significantly over the past twenty years.
   - However, some pollutants in some parts of Northern Ireland continue to exceed air quality objectives.
   - Ambient air quality in Northern Ireland is regulated by the Air Quality Standards Regulations (Northern Ireland) 2010 and their subsequent 2016 amendment.
@@ -5739,7 +5703,7 @@ The key issues relating to the NCN Plan are similar to those outlined under each
 - Since the base year (1990), Northern Ireland's total greenhouse gas emissions have decreased by 20% from 24.3 to 19.4 million tonnes of carbon dioxide equivalent (MtCO2e).
 - In 2019, Northern Ireland's total greenhouse gas emissions accounted for 5% of the UK total, higher than its population share of 3%.
 
-##### **Climate** **Change****86** **87**
+##### Climate Change<sup>86</sup> <sup>87</sup>
 
 - Northern Ireland has a rich heritage of archaeological sites, monuments and buildings representing the aspirations and achievements of past societies, providing evidence of settlement, agricultural, industrial and ritual activity from 9,000 years ago to the present day.
 - Northern Ireland's archaeological resource remains at risk from agricultural land use practices such as ploughing and tree planting and from development in urban areas.
@@ -5751,34 +5715,34 @@ The key issues relating to the NCN Plan are similar to those outlined under each
 - In 2020/21, there were 762 listed buildings and structures on this database. An increase of 142 compared to 2019/20.
 - The Climate Change and Cultural Heritage project identified four main projected changes in our future climate which have the potential to impact on the historic environment: rising temperatures, reduced summer rainfall and higher summer temperatures, increased winter rainfall and more intense summer storms and sea level rises.
 
-##### **Cultural** **Heritage****88**
+##### Cultural Heritage<sup>88</sup>
 
-85 DAERA (2020). *Air Pollution in Northern Ireland 2020.*
+<sup>85</sup> DAERA (2020). *Air Pollution in Northern Ireland 2020.*
 
-86 NIEA (2013). *A Second Assessment of the State of Northern Ireland's Environment.*
+<sup>86</sup> NIEA (2013). *A Second Assessment of the State of Northern Ireland's Environment.*
 
-87 DAERA (2022). *Northern Ireland Environmental Statistics Report*.
+<sup>87</sup> DAERA (2022). *Northern Ireland Environmental Statistics Report*.
 
-88 DAERA (2022). *Northern Ireland Environmental Statistics Report*.
+<sup>88</sup> DAERA (2022). *Northern Ireland Environmental Statistics Report*.
 
-##### **SEA Theme** **Baseline Summary****79** **80**
+##### SEA Theme Baseline Summary<sup>79</sup> <sup>80</sup>
 
 - The Northern Ireland landscape is the result of human interventions and land use change dating back to the first recorded human settlement some 9,000 years ago.
 - The main pressures on the land in Northern Ireland are development (including housing, industrial and recreational), infrastructure, extraction industries, agriculture and forestry, and tourism.
 - The landscapes of Northern Ireland are renowned for their distinctiveness and are safeguarded with national and local planning policy and designations.
-- Northern Ireland land area of 14,150km2 is only 6% of the UK and 12% of the island of Ireland but Northern Ireland has 130 distinct types of landscape.
+- Northern Ireland land area of 14,150km<sup>2</sup> is only 6% of the UK and 12% of the island of Ireland but Northern Ireland has 130 distinct types of landscape.
 - Northern Ireland has eight Areas of Outstanding Natural Beauty (AONB) designated for their distinctive landscape character and high scenic value.
 - Seascapes are increasingly being recognised as being a key element of the coastal and marine environment.
 
-##### **Landscape and** **Visual****89** **90**
+##### Landscape and Visual<sup>89</sup> <sup>90</sup>
 
-#### **4.12** **Key Sustainability Issues**
+##### 4.12 Key Sustainability Issues
 
 Scoping identified the following key sustainability issues in relation to the eight environmental themes.
 
-##### **4.12.1** **Key issues: Biodiversity**
+###### 4.12.1 Key issues: Biodiversity
 
-The EPA's 2020 report, *Ireland's Environment -* *An Integrated Assessment 2020,* notes that the main drivers and pressures on nature in Ireland include the rapid loss of biodiversity and changes to habitats in general at international level, with many habitats and species having less than favourable conservation status at EU level.
+The EPA's 2020 report, *Ireland's Environment - An Integrated Assessment 2020,* notes that the main drivers and pressures on nature in Ireland include the rapid loss of biodiversity and changes to habitats in general at international level, with many habitats and species having less than favourable conservation status at EU level.
 
 The following key biodiversity issues have been identified through the baseline review:
 
@@ -5787,13 +5751,13 @@ The following key biodiversity issues have been identified through the baseline 
 - The nature, scale, timing, and duration of some activities could result in the disturbance of species at a level that may substantially affect their behaviour, and consequently affect the long-term viability of their populations. Any new strategic cycle infrastructure will need to consider the scale, timing and duration of its activities, to avoid disturbance to species along the routes.
 - The development of a NCN also offers opportunities for enhancing linkages between habitats and delivering net gains for biodiversity.
 
-##### **4.12.2** **Key issues:** **Population and Human Health**
+###### 4.12.2 Key issues: Population and Human Health
 
 The following key population and human health issues have been identified through the baseline review:
 
-89 NIEA (2013). *A Second Assessment of the State of Northern Ireland's Environment.*
+<sup>89</sup> NIEA (2013). *A Second Assessment of the State of Northern Ireland's Environment.*
 
-90 DAERA *(2022). Landscape Character of Northern Ireland*
+<sup>90</sup> DAERA *(2022). Landscape Character of Northern Ireland*
 
 - Ireland is experiencing an increase in population, with an associated need for supporting infrastructure and services.
 - An increase in population has led to a need for enhanced sustainable travel infrastructure provision, including that associated with active travel modes. In this respect new strategic cycle infrastructure will be a key contributor to improving such provision.
@@ -5802,7 +5766,7 @@ The following key population and human health issues have been identified throug
 - Health and wellbeing are closely linked to activity levels. In this respect enhanced active travel provision provides significant opportunities for supporting healthier lifestyles.
 - Road safety for cyclists is an issue in many locations. There is a need to enhance provision which is accessible for all ages and demographics.
 
-##### **4.12.3** **Key issues:** **Land and Soils**
+###### 4.12.3 Key issues: Land and Soils
 
 On average, Ireland's quality of soil is of excellent quality and the proportion of land estimated to be contaminated is quite low. There is no European legislation which focuses on soil and as a result there has been a continuous degradation of land and soils across Europe.
 
@@ -5814,11 +5778,11 @@ The following key land, soils and geology issues identified through the baseline
 - Pressure on soil from land-use changes, including new cycle infrastructure.
 - Disturbance of contaminated soils during the construction of new cycle infrastructure, could result in potential for water pollution and potential further land contamination.
 - Possibility of soil sealing, covering of ground by an impermeable material. Soil sealing can potentially put biodiversity at risk, increase the risk of flooding and prevents natural drainage.
-- Conversion of land / sites can release CO2 into the atmosphere and further reduce areas of 'carbon sinks'.
+- Conversion of land / sites can release CO<sup>2</sup> into the atmosphere and further reduce areas of 'carbon sinks'.
 
 • The need for the protection of sites of geological importance.
 
-##### **4.12.4** **Key issues:** **Water**
+###### 4.12.4 Key issues: Water
 
 Agriculture is the biggest contributor of pollutants to waterbodies, primarily from sources such as nutrient run-off and sediment and point pressures such as farmyards. After agriculture, pressures come from hydromorphological issues, urban wastewater discharges and forestry.
 
@@ -5829,7 +5793,7 @@ The following key water quality issues have been identified through the baseline
 - There is a need to effectively manage pluvial, fluvial, or groundwater flood risk.
 - Hydromorphological modification (the second most common significant pressure on surface waterbodies) can cause increased siltation of riverbeds which impacts on ecological status.
 
-##### **4.12.5** **Key issues:** **Air Quality**
+###### 4.12.5 Key issues: Air Quality
 
 Ireland generally has good air quality and generally meets its EU emissions limit values. Despite this, monitoring reveals that exceedances are occurring of the stricter WHO guideline values, an indication that air quality problems may be more widespread than previously thought.
 
@@ -5839,7 +5803,7 @@ The following key air quality issues have been identified through the baseline r
 - Particulate matter from the burning of solid fuel is estimated to cause 1,300 premature deaths per year in Ireland.
 - The provision of sustainable transport infrastructure, including new cycle infrastructure will support enhancements to air quality.
 
-##### **4.12.6** **Key issues:** **Climate Change**
+###### 4.12.6 Key issues: Climate Change
 
 In regard to GHG emissions, Ireland has one of the highest per capita emissions in the EU. A report from the EPA in June 2021 estimates that Ireland has exceeded its compliance obligations over the 2013-2020 period. To achieve compliance, Ireland will need to either use credits and/ or purchase surplus annual emission allocations from other member states.
 
@@ -5852,7 +5816,7 @@ The following key issues related to climate change have been identified through 
 - Climate change has the potential to increase the severity of heavy rainfall events and lead to more frequent and damaging storms. Wetter winters and an increase in extreme weather events have the potential to increase the number of flood events and their severity.
 - There is a need to increase the resilience of the transport network in response to the likely effects of climate change.
 
-##### **4.12.7** **Key issues:** **Cultural Heritage**
+###### 4.12.7 Key issues: Cultural Heritage
 
 The following key cultural heritage issues have been identified through the baseline review:
 
@@ -5863,7 +5827,7 @@ The following key cultural heritage issues have been identified through the base
 - The transport network should avoid loss of or damage to heritage features and where possible recognise and better reveal the significance of heritage assets into transport infrastructure, providing opportunities for enhancing their fabric and setting.
 - There is a need to increase public awareness of the cultural value and social significance of Ireland's built heritage. New strategic cycle infrastructure has the potential to connect people to the historic environment.
 
-##### **4.12.8** **Key issues:** **Landscape and Visual**
+###### 4.12.8 Key issues: Landscape and Visual
 
 The following key landscape and visual issues have been identified through the baseline review:
 
@@ -5874,19 +5838,18 @@ The following key landscape and visual issues have been identified through the b
 - Landscape and seascape character in coastal areas are experiencing additional pressures from tourism and development.
 - Enhanced active travel networks have the potential to support the enjoyment and understanding of Ireland's diverse landscapes.
 
-#### **5.** **Strategic Environmental Objectives**
+#### 5. Strategic Environmental Objectives
 
-#### **5.1** **SEA Framework** **of Objectives and Assessment** **Questions**
+##### 5.1 SEA Framework of Objectives and Assessment Questions
 
 Presented below under each of the SEA themes is the SEA framework of objectives (Strategic Environmental Objectives (SEOs)) and assessment questions which forms the methodological structure for assessing the NCN Plan and reasonable alternatives.
 
 The framework's objectives and assessment questions are reflective of the extent of the assessment criteria listed in the SEA Directive, wider environmental protection objectives at a national, European and international level and the baseline information presented in Section 4 and 5. The information was refined following consultation on the Scoping Report.
 
-**Table 5.1:** **SEA Framework for the NCN Plan**
+**Table 5.1: SEA Framework for the NCN Plan**
 
-|  |  |  |
-| --- | --- | --- |
 | SEA Theme | SEOs | Assessment Questions – will the option / proposal help to: |
+| --- | --- | --- |
 | Biodiversity | Preserve, protect, maintain and where appropriate restore the integrity of any European site, regarding its qualifying interests, associated conservation status, structure and function. Enhance biodiversity in line with the National Biodiversity Strategy and its targets. | • Protect the integrity of designated biodiversity sites? • Avoid negative impacts, and where possible improve biodiversity? • Protect and enhance semi-natural habitats? • Increase the resilience of biodiversity to the potential effects of climate change? |
 | Population and Human Health | Protect human health and well-being from environment related pressures. | • Encourage modal shift to more sustainable forms of travel? • Support accessibility to key services and facilities? • Reduce the impacts of air pollution on health? • Promote the use and benefits of healthier modes of travel? • Enhance the provision of, and access to, tourist destinations in the country? |
 | Land, Soils and Geology | Safeguard soil quality and sensitive soils and geological heritage sites against pollution and degradation. | • Protect soil degradation and loss? • Enhance awareness and understanding of geological heritage sites? |
@@ -5894,22 +5857,22 @@ The framework's objectives and assessment questions are reflective of the extent
 
 | SEA Theme | SEOs | Assessment Questions – will the option / proposal help to: |
 | --- | --- | --- |
-| Air Quality | Prevent, avoid or reduce harmful effects on human health and the environment resulting from emissions to air. | • Reduce emissions from transport? • Contribute to improvements in air quality? • Encourage a shift to more sustainable modes of transport? • Improve access to active travel networks? | | | | | | | |
+| Air Quality | Prevent, avoid or reduce harmful effects on human health and the environment resulting from emissions to air. | • Reduce emissions from transport? • Contribute to improvements in air quality? • Encourage a shift to more sustainable modes of transport? • Improve access to active travel networks? |
 | Climate Change | Contribute towards the reduction of greenhouse gas emissions in line with national targets. | • Limit the increase in the carbon footprint resulting from new transport infrastructure provision? • Seek to significantly reduce the emissions from existing transport infrastructure? • Promote the use of sustainable modes of transport, including walking and cycling? • Increase the resilience of the transport network to the potential effects of climate change? • Improve and extend green infrastructure networks as part of transport infrastructure provision to support adaptation to the potential effects of climate change? • Sustainably manage water run-off, reducing surface water runoff? • Ensure the potential risks associated with climate change are considered through new transport network programmes? • Reduce the impact of extreme weather events on the condition of the transport network? |
 | Cultural Heritage | Protect places, features, buildings and landscapes of cultural, historical archaeological or architectural heritage. | • Conserve and enhance the significance of buildings and structures of architectural or historic interest, both designated and non-designated, and their setting? • Conserve and enhance conservation areas and their settings? • Conserve and enhance archaeological remains and support the undertaking of archaeological investigations and, where appropriate, recommend mitigation strategies? |
 | Landscape and Visual | Protect landscape character and visual amenity. | • Support the landscape management objectives of county development plans? • Conserve and enhance locally important landscape and townscape features? |
 
-#### **6.** **Assessment of Reasonable** **Alternatives for the NCN Plan**
+#### 6. Assessment of Reasonable Alternatives for the NCN Plan
 
-#### **6.1** **Reasonable Alternatives**
+##### 6.1 Reasonable Alternatives
 
 Article 5 of the SEA Directive requires the consideration of reasonable alternatives, taking into account the objectives and the geographical scope of the plan or programme and the significant environmental effects of the alternatives proposed. Consideration and evaluation of the likely environmental consequences of alternative plan approaches is an important aspect of the SEA process.
 
-The SEA Regulations are not prescriptive about what constitutes a reasonable alternative, stating only that the Environmental Report should "*…identify, describe and evaluate the likely*  *significant effects on the environment of implementing the plan or programme…and*  *reasonable alternatives taking account of the objectives and the geographical scope of the*  *plan or programme.*"
+The SEA Regulations are not prescriptive about what constitutes a reasonable alternative, stating only that the Environmental Report should "*…identify, describe and evaluate the likely significant effects on the environment of implementing the plan or programme…and reasonable alternatives taking account of the objectives and the geographical scope of the plan or programme.*"
 
 To meet these requirements, the SEA process has considered alternative options for the potential route corridors to be taken forward through the NCN.
 
-#### **6.2** **Overview of Corridor Options Considered as** **Reasonable Alternatives**
+##### 6.2 Overview of Corridor Options Considered as Reasonable Alternatives
 
 The NCN will guide the development of cycle infrastructure in Ireland over the coming years. In setting out a proposed national cycle network, the current phase of the development of the NCN focusses on the establishment of broad corridors approximately 4km wide through which interventions should subsequently be targeted.
 
@@ -5919,11 +5882,11 @@ In identifying these corridors, a range of options were considered as potential 
 
 To support the consideration of these corridor options, the options have been assessed through the SEA process as reasonable alternatives. The purpose of this exercise is to identify, at a high level, the likely environmental constraints and considerations that would need to be taken into account if a potential corridor was subsequently taken forward as part of the NCN.
 
-The locations of the corridor options considered91 are presented in the maps included in **Appendix B**.
+The locations of the corridor options considered<sup>91</sup> are presented in the maps included in **Appendix B**.
 
-#### **6.3** **Approach to the Appraisal of Corridor Options**
+##### 6.3 Approach to the Appraisal of Corridor Options
 
-The assessment identifies and evaluates the likely significant effects of each potential corridor on the baseline, using the SEA Framework developed through scoping as a methodological framework (**Section** **5.1**). Findings have been presented through the eight environmental themes developed during scoping:
+The assessment identifies and evaluates the likely significant effects of each potential corridor on the baseline, using the SEA Framework developed through scoping as a methodological framework (**Section 5.1**). Findings have been presented through the eight environmental themes developed during scoping:
 
 - 1. Biodiversity (including Flora & Fauna).
 - 2. Population and Human Health.
@@ -5936,7 +5899,7 @@ The assessment identifies and evaluates the likely significant effects of each p
 
 Under each of the above environmental themes, assessment findings have been discussed for each corridor option.
 
-##### **6.3.1** **Limitations of Assessment**
+###### 6.3.1 Limitations of Assessment
 
 It is important to acknowledge the limitations of the approach undertaken for the assessment. These limitations relate to both the scope and coverage of the corridor options and the nature of the SEA process.
 
@@ -5945,13 +5908,13 @@ The following considerations apply to the assessment:
 - **High level nature of corridor options:** The corridor options are not designed to set out detailed routes for cycle infrastructure. They are instead intended to identify broad corridors through which interventions should subsequently be targeted. In this respect the assessment focusses on the key environmental constraints which may affect each corridor option, without going into significant detail of likely impacts. This approach reflects the high-level nature of the corridors being proposed.
 - **Subsequent scheme definition and design:** Likely scheme definition and the subsequent scheme design activities can lead to uncertainties as to the resultant impact. In such situations it is recognised that potential impacts identified in the SEA may be avoided or mitigated during subsequent scheme design activities.
 
-91 It should be noted that for some locations there were no reasonable corridor options to consider, whilst for a number of corridors there were two or three potential options to consider. In this respect all options have been considered.
+<sup>91</sup> It should be noted that for some locations there were no reasonable corridor options to consider, whilst for a number of corridors there were two or three potential options to consider. In this respect all options have been considered.
 
 • **Embedded mitigation:** Linked to the above, potential impacts on environmental receptors may be reduced with the application of embedded mitigation required by national legislative and regulatory provisions during the design phase. With the incorporation of embedded mitigation measures there would likely be opportunities to reduce any potential significant negative impacts that may arise. In this respect the assessments of the corridor options do not seek to apply embedded mitigation which is likely to be required.
 
 Where appropriate, the SEA will acknowledge these limitations throughout the process.
 
-#### **6.4** **Appraisal Findings**
+##### 6.4 Appraisal Findings
 
 Appraisal findings relating to the corridor options are presented in **Appendix B**. This presents the full assessment tables for the appraisal of the corridor options, presenting the key environmental constraints and considerations that should be considered for each option.
 
@@ -6074,7 +6037,7 @@ The scoring used is represented in the key below. Where two or more options have
 | Corridor 89 Dundalk to Carrickmacross |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Corridor 90 Newry to Dundalk (Options 90A & 90B) | 1 |  | 2 | 2 |  | 1 | 2 |  | 1 | = |  | = | = |  | = | 2 |  | 1 | 2 |  | 1 | = |  | = |
 
-#### **6.5** **Preferred Approach for the NCN Plan**
+##### 6.5 Preferred Approach for the NCN Plan
 
 Following the consideration of corridor options, and following public consultation of the Plan, the corridors highlighted in **Figure 6.1** have been selected as the key components of the preferred NCN.
 
@@ -6107,9 +6070,6 @@ These corridors are as follows:
 | Ennis to Limerick (23) | 24 |  | Leixlip to Celbridge (66) | 71 |  |
 | Shannon to Ennis/Limerick (24) | 25 |  | Dublin to Leixlip (67) | 72 |  |
 | Tralee to Limerick (25) | 26 | B | Naas to Dublin (68) | 73 | A |
-
-| Corridor Name (Corridor No. following updates to Plan) | Corridor Number (as assessed in Table 6.1) | Corridor Option | Corridor Name (Corridor No. following updates to Plan) | Corridor Number (as assessed in Table 6.1) | Corridor Option |
-| --- | --- | --- | --- | --- | --- |
 | Newcastle W. to Tralee/Limerick (26) | 27 |  | Swords to Dublin airport (69) |  |  |
 | Cork to Tralee (27) | 28 | В | Celbridge to Dublin (70) | 74 | Α |
 | Cork to Bandon (28) | 29 |  | Grand Canal Greenway (71) | ) 75 |  |
@@ -6131,9 +6091,9 @@ These corridors are as follows:
 
 ![Figure 6.1: Preferred Corridors for the NCN Plan, after Consultation](assets/p279-f01.webp)
 
-#### **7.** **Assessment** **of the NCN Plan**
+#### 7. Assessment of the NCN Plan
 
-#### **7.1** **Assessment of Preferred Corridor Options**
+##### 7.1 Assessment of Preferred Corridor Options
 
 Drawing on the assessments presented in **Chapter 6**, and **Appendix B**, a summary of the appraisal findings relating to the preferred corridor options (and following public consultation) is presented in **Table 7.1**.
 
@@ -6152,9 +6112,9 @@ SEA of the National Cycle Network Plan
 
 Table 7.1: Summary of Appraisal Findings: Preferred NCN Corridor Options
 
-##### **SEA Theme**
+##### SEA Theme
 
-| Corridor No. (as assessed in Section 6) and Name | Updated Corridor No.92 | Biodiversity | Population & Health | Land & Soils | Water | Air Quality | Climate Change | Cultural Heritage | Landscape |
+| Corridor No. (as assessed in Section 6) and Name | Updated Corridor No.<sup>92</sup> | Biodiversity | Population & Health | Land & Soils | Water | Air Quality | Climate Change | Cultural Heritage | Landscape |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Corridor 1 Buncrana to Letterkenny / Derry | 1 |  |  |  |  |  |  |  |  |
 | Corridor 2 Derry to Letterkenny | 2 |  |  |  |  |  |  |  |  |
@@ -6176,11 +6136,11 @@ Table 7.1: Summary of Appraisal Findings: Preferred NCN Corridor Options
 | Corridor 19 Athlone to Tullamore (Option 19A) | 18 |  |  |  |  |  |  |  |  |
 | Corridor 20 Limerick to Portlaoise (Option 20A) | 19 |  |  |  |  |  |  |  |  |
 
-92 Following updates to the Plan.
+<sup>92</sup> Following updates to the Plan.
 
 SEA of the National Cycle Network Plan
 
-| Corridor No. (as assessed in Section 6) and Name | Updated Corridor No.92 | Biodiversity | Population & Health | Land & Soils | Water | Air Quality | Climate Change | Cultural Heritage | Landscape |
+| Corridor No. (as assessed in Section 6) and Name | Updated Corridor No.<sup>92</sup> | Biodiversity | Population & Health | Land & Soils | Water | Air Quality | Climate Change | Cultural Heritage | Landscape |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Corridor 21 Limerick to Athlone | 20 |  |  |  |  |  |  |  |  |
 | Corridor 22 Galway to Athlone | 21 |  |  |  |  |  |  |  |  |
@@ -6207,7 +6167,7 @@ SEA of the National Cycle Network Plan
 
 SEA of the National Cycle Network Plan
 
-| Corridor No. (as assessed in Section 6) and Name | Updated Corridor No.92 | Biodiversity | Population & Health | Land & Soils | Water | Air Quality | Climate Change | Cultural Heritage | Landscape |
+| Corridor No. (as assessed in Section 6) and Name | Updated Corridor No.<sup>92</sup> | Biodiversity | Population & Health | Land & Soils | Water | Air Quality | Climate Change | Cultural Heritage | Landscape |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Corridor 43 Kilkenny to Carlow | 42 |  |  |  |  |  |  |  |  |
 | Corridor 44 Kilkenny to Enniscorthy | 43 |  |  |  |  |  |  |  |  |
@@ -6232,7 +6192,7 @@ SEA of the National Cycle Network Plan
 | Corridor 65 Mullingar to Maynooth | 62 |  |  |  |  |  |  |  |  |
 | Corridor 66 Navan to Mullingar (Option 66B) | 63 |  |  |  |  |  |  |  |  |
 
-| Corridor No. (as assessed in Section 6) and Name | Updated Corridor No.92 | Biodiversity | Population & Health | Land & Soils | Water | Air Quality | Climate Change | Cultural Heritage | Landscape |
+| Corridor No. (as assessed in Section 6) and Name | Updated Corridor No.<sup>92</sup> | Biodiversity | Population & Health | Land & Soils | Water | Air Quality | Climate Change | Cultural Heritage | Landscape |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Corridor 68 Dunboyne to Leixlip | 64 |  |  |  |  |  |  |  |  |
 | Corridor 69 Maynooth to Leixlip | 65 |  |  |  |  |  |  |  |  |
@@ -6256,11 +6216,11 @@ SEA of the National Cycle Network Plan
 | Corridor 88 Dundalk to Armagh | 83 |  |  |  |  |  |  |  |  |
 | Corridor 89 Dundalk to Carrickmacross | 84 |  |  |  |  |  |  |  |  |
 
-| Corridor No. (as assessed in Section 6) and Name | Updated Corridor No.92 | Biodiversity | Population & Health | Land & Soils | Water | Air Quality | Climate Change | Cultural Heritage | Landscape |
+| Corridor No. (as assessed in Section 6) and Name | Updated Corridor No.<sup>92</sup> | Biodiversity | Population & Health | Land & Soils | Water | Air Quality | Climate Change | Cultural Heritage | Landscape |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Corridor 90 Newry to Dundalk (Option 90B) | 85 |  |  |  |  |  |  |  |  |
 
-#### **7.2** **Cumulative Impacts**
+##### 7.2 Cumulative Impacts
 
 Cumulative effects occur from the combined impacts of policies and proposals on specific areas or sensitive receptors.
 
@@ -6288,13 +6248,13 @@ Potential effects (both positive and negative) which may occur as a result of th
 
 For many potential cumulative effects, the policy approaches proposed by the various plans and programmes will help reduce the significance of in-combination impacts. In this respect the NCN Plan will support numerous environmental benefits, and in many respects will help limit the impacts of proposals taken forward through other plans and programmes. However, monitoring for the plans and programmes will be a key means of ensuring that unforeseen adverse environmental and socio-economic effects are highlighted, and remedial action can be taken where adverse effects arise.
 
-#### **7.3** **Mitigation Measures**
+##### 7.3 Mitigation Measures
 
 Mitigation measures are measures envisaged to prevent, reduce and, as fully as possible, offset significant adverse impacts of implementing the NCN Plan on the environment.
 
 Article 5 of the SEA Directive requires that mitigation measures are proposed for significant adverse effects identified on the environment as a result of the implementation of the plan or programme.
 
-As discussed above under the 'limitations' discussion (**Section** **6.3.1**), given the high-level nature of the corridors proposed for the NCN, it is not possible to propose specific mitigation measures for each corridor. It is also not possible to propose specific enhancement measures. Detailed mitigation and enhancement opportunities would instead be developed as part of the design and consenting process at the scheme level, and embedded mitigation measures will be required alongside scheme development. In addition, where appropriate, project level Environmental Impact Assessment and Appropriate Assessment would be undertaken for individual schemes where likely significant effects arise; these will also identify appropriate scheme-level mitigation measures.
+As discussed above under the 'limitations' discussion (**Section 6.3.1**), given the high-level nature of the corridors proposed for the NCN, it is not possible to propose specific mitigation measures for each corridor. It is also not possible to propose specific enhancement measures. Detailed mitigation and enhancement opportunities would instead be developed as part of the design and consenting process at the scheme level, and embedded mitigation measures will be required alongside scheme development. In addition, where appropriate, project level Environmental Impact Assessment and Appropriate Assessment would be undertaken for individual schemes where likely significant effects arise; these will also identify appropriate scheme-level mitigation measures.
 
 However, the following examples of mitigation and enhancement measures can be considered during the development of schemes which implement the NCN Plan:
 
@@ -6312,13 +6272,13 @@ However, the following examples of mitigation and enhancement measures can be co
 - Provision of information for NCN users on local areas of interest, such as associated with the historic environment, cultural heritage, biodiversity assets and others.
 - Facilitation of the use of recycled/reused materials to reduce the use of primary aggregates in construction and limit resource use.
 
-#### **8.** **Next Steps**
+#### 8. Next Steps
 
-#### **8.1** **Updates to the NCN Plan and Assessment of** **Changes**
+##### 8.1 Updates to the NCN Plan and Assessment of Changes
 
 This Environmental Report has been published to accompany the draft NCN Plan for consultation. Following the consultation period, comments will be reviewed and analysed. The final NCN Plan will then be developed, with a view to adoption later in 2022. Any changes arising to the NCN Plan will need to be assessed as part of the SEA process.
 
-#### **8.2** **SEA Adoption Statement**
+##### 8.2 SEA Adoption Statement
 
 SEA Regulations 16.(2)(*b*) require that a 'statement' be made available to accompany the plan, as soon as possible after the adoption of the plan or programme. The purpose of the SEA Statement is to outline how the SEA process has influenced and informed the NCN Plan's development process and demonstrate how consultation on the SEA has been taken into account.
 
@@ -6331,9 +6291,9 @@ As the regulations outline, the SEA Statement should contain the following infor
 
 To meet these requirements, an SEA Statement will be published with the adopted version of the NCN Plan.
 
-#### **Appendix A: Summary of Scoping Submissions**
+#### Appendix A: Summary of Scoping Submissions
 
-#### **Table** **1: Summary of Scoping Submissions**
+#### Table 1: Summary of Scoping Submissions
 
 | Environmental Authority | Summary of Submission | Response / Comment |
 | --- | --- | --- |
@@ -6354,25 +6314,25 @@ To meet these requirements, an SEA Statement will be published with the adopted 
 
 **Environmental Authority Summary of Submission Response / Comment**
 
-##### **Geological Mapping**
+##### Geological Mapping
 
 - GSI maintains online datasets of bedrock and subsoils geological mapping that are reliable and accessible.
 - GSI would encourage the use this data.
 - Information on the bedrock and Quaternary 3D models of Dublin is available.
 - Information and download instructions for the Quaternary 3D model of Cork is available.
 
-##### **Geotechnical Database Resources**
+##### Geotechnical Database Resources
 
 - GSI encourage the use of the national geotechnical database and viewer as part of any baseline geological assessment of the proposed development as it can provide invaluable baseline data for the region or vicinity of proposed development areas.
 - This information may be beneficial and cost saving for any site-specific investigations that may be designed as part of any cycle infrastructure development projects.
 
-##### **Geohazards**
+##### Geohazards
 
 - GSI recommend that geohazards be taken into consideration, especially when developing areas where these risks are prevalent, and we encourage the use of our data when doing so.
 - GSI has information available on landslides in Ireland via the National Landslide Database and Landslide Susceptibility Map.
 - GSI has engaged in a national project on Groundwater Flooding. The data from this project may be useful in relation to Flood Risk Assessment (FRA) and management plans.
 
-##### **Natural Resources (Minerals/Aggregates)**
+##### Natural Resources (Minerals/Aggregates)
 
 - GSI highlights the consideration of mineral resources and potential resources as a material asset which should be explicitly recognised within the environmental assessment process.
 - GSI provides data, maps, interpretations and advice on matters related to minerals, their use and their development.
@@ -6380,7 +6340,7 @@ To meet these requirements, an SEA Statement will be published with the adopted 
 - GSI would recommend use of the Aggregate Potential Mapping viewer to identify areas of High to Very High source aggregate potential within the area.
 - GSI would recommend use of our data and mapping viewers to identify and ensure that natural resources used in the proposed cycle infrastructure development projects are sustainably sourced from properly recognised and licensed facilities, and that consideration of future resource sterilization is considered.
 
-##### **Geochemistry of Soils, Surface Waters and Sediments**
+##### Geochemistry of Soils, Surface Waters and Sediments
 
 - GSI note reference to potential issues to land, soil and geology in Section 5.6.6, and recommend use of the following datasets that may be of benefit.
 - GSI provides baseline geochemistry data for Ireland as part of the Tellus programme. Baseline geochemistry data can be used to assess the chemical status of soil and water at a regional scale and to support the assessment of existing or potential impacts of human activity on environmental chemical quality.
@@ -6389,40 +6349,40 @@ To meet these requirements, an SEA Statement will be published with the adopted 
 
 • At present, mapping consists of the border, western and midland regions. Data is available at https://www.gsi.ie/enie/data-and-maps/Pages/Geochemistry.aspx . This page also hosts urban geochemistry mapping (Dublin SURGE project), Geochemical Mapping of Agricultural and Grazing Land Soil of Europe (GEMAS) and lithogeochemistry (rock geochemistry) from southeast Ireland datasets. Geological Survey Ireland and partners are undertaking applied geochemistry projects to provide data for agriculture (Terra Soil), waste soil characterisation (Geochemically Appropriate Levels for Soil Recovery Facilities) and mineral exploration (Mineral Prospectivity Mapping).
 
-##### **Historic Mines**
+##### Historic Mines
 
 - The EPA, GSI and the former Exploration & Mining Division undertook a joint project entitled "Historic Mine Site Inventory and Risk Characterisation (HMS - IRC)". This project carried out detailed site investigations and characterisation on priority historic mine sites in the country.
 - A final report and a GIS geodatabase was produced on completion of the project. The project provides an understanding of the impacts of historic mining sites in Ireland and their status at the time of the study. Reports and maps are available.
 
-##### **Marine and Coastal Unit**
+##### Marine and Coastal Unit
 
 - GSI Marine and Coastal Unit in partnership with the Marine Institute, jointly manages INFOMAR, Ireland's national marine mapping programme; providing key baseline data for Ireland's marine sector.
 - Of particular interest to tourism is the extensive database of shipwrecks mapped by the INFOMAR programme.
 - GSI recommend use of our Marine and Coastal Unit datasets available on our website and Map Viewer.
 - The Marine and Coastal Unit also participate in coastal change projects such as CHERISH (Climate, Heritage and Environments of Reefs, Islands, and Headlands) and are undertaking mapping in areas such as coastal vulnerability and coastal erosion. Further information is available.
 
-##### **Coastal Vulnerability Index**
+##### Coastal Vulnerability Index
 
 - GSI is undertaking a new coastal vulnerability mapping initiative.
 - Maps produced provide an insight into the relative susceptibility of the Irish coast to adverse impacts of sea-level rise through the use of a Coastal Vulnerability Index (CVI). Currently the project is being carried out on the east coast and will be rolled out nationally.
 
-##### **Physiographic Units**
+##### Physiographic Units
 
 - Physiographic Units are cartographic representations of the broad-scale physical landscape of a region.
 - They are valuable for regional land-use planning, and in studies of the influence of physical landscape on the ecological environment.
 - This map is produced in support of the actions to be implemented in National Landscape Strategy for Ireland 2015- 2025.
 - Physiographic Units map data can be viewed online under the Physiographic Units tab on the online Map Viewer.
 
-##### **Guidelines**
+##### Guidelines
 
 The following guidelines may also be of assistance:
 
-##### **Environmental Authority Summary of Submission Response / Comment**
+##### Environmental Authority Summary of Submission Response / Comment
 
-- Institute of Geologists of Ireland, 2013. *Guidelines for the Preparation of the Soils, Geology and Hydrogeology*  *Chapters of Geology in Environmental Impact Statements*.
-- National Roads Authority, 2009. *Guidelines on Procedures for Assessment and Treatment of Geology, Hydrology and*  *Hydrogeology for National Road Schemes*.
+- Institute of Geologists of Ireland, 2013. *Guidelines for the Preparation of the Soils, Geology and Hydrogeology Chapters of Geology in Environmental Impact Statements*.
+- National Roads Authority, 2009. *Guidelines on Procedures for Assessment and Treatment of Geology, Hydrology and Hydrogeology for National Road Schemes*.
 
-##### **Other Comments**
+##### Other Comments
 
 - Should development go ahead, GSI would much appreciate a copy of reports detailing any site investigations carried out.
 - The data would be added to GSI's national database of site investigation boreholes, implemented to provide a better service to the civil engineering sector.
@@ -6437,7 +6397,7 @@ State of the Environment Report has been reviewed and information included in th
 
 The monitoring programme for the SEA process will be developed following consultation on the NCN Plan and set out in the SEA Adoption Statement.
 
-##### **State of the Environment Report –** **Ireland's Environment 2020**
+##### State of the Environment Report – Ireland's Environment 2020
 
 - In preparing the Plan and SEA, the recommendations, key issues and challenges described within our State of the Environment Report Ireland's Environment – An Integrated Assessment 2020 (EPA, 2020) should be considered, in preparing the Plan and SEA as relevant and appropriate.
 - Chapter 11 Environment and Transport. A sustainable mobility transformation is required, with the next decade crucial, whereby necessary journeys are made by sustainable modes such as walking, cycling and public transport, followed by using electric vehicles where unavoidable. Shifting to these modes is an essential part of a sustainable and climate-neutral transition for the transport sector.
@@ -6448,13 +6408,13 @@ The monitoring programme for the SEA process will be developed following consult
 
 Limitations of the assessment process have been acknowledged in the Environmental Report.
 
-#### **Protection Agency (EPA)**
+#### Protection Agency (EPA)
 
 Policy and plan review and baseline information has been updated to reflect comments.
 
 Other comments have been considered in preparation of the Environmental Report and undertaking of the assessments.
 
-**Transition to a low carbon climate resilient economy and society.** **Monitoring, Review & Reporting:**
+**Transition to a low carbon climate resilient economy and society. Monitoring, Review & Reporting:**
 
 **Environmental Authority Summary of Submission Response / Comment**
 
@@ -6462,15 +6422,15 @@ Other comments have been considered in preparation of the Environmental Report a
 
 - In between review periods for the Plan, we recommend that Plan-related implementation reports are published annually, or biennially, as appropriate. We recommend aligning this Plan related monitoring / reporting with the environmental monitoring required under the SEA legislation.
 - The SEA-related monitoring should address positive, negative and cumulative effects where they are likely to occur and should include provision for on-going review to facilitate an early response to any environmental issues that may arise.
-- The Environmental Report should specify the monitoring frequency and responsibilities and include provisions for reporting on the monitoring. To avoid duplication in data collection, the same indicators should be used for the planrelated and SEA-related monitoring where possible.
+- The Environmental Report should specify the monitoring frequency and responsibilities and include provisions for reporting on the monitoring. To avoid duplication in data collection, the same indicators should be used for the plan-related and SEA-related monitoring where possible.
 
-##### **Data & Knowledge Gaps**
+##### Data & Knowledge Gaps
 
 • The Plan should identify any significant data and knowledge gaps, include commitments to help address these on a priority basis during the implementation phase of the Plan.
 
-##### **Alignment with** **other key plans and programmes**
+##### Alignment with other key plans and programmes
 
-- We recommend including schematics in the Plan and SEA Environmental Report, showing the links and key interrelationships with other key relevant national, regional, sectoral and environmental plans.
+- We recommend including schematics in the Plan and SEA Environmental Report, showing the links and key inter-relationships with other key relevant national, regional, sectoral and environmental plans.
 - The relevant objectives and policy commitments of the NPF, RSES should be aligned with and considered, as appropriate. In particular, the Plan should take account of the National Strategic objective in the NPF on Sustainable Mobility where investment will be made to progressively put in place sustainable alternatives to those currently available. Furthermore, the Plan should show clear connectivity between the objectives and goals of other national, regional and local transport strategies, e.g. metropolitan area transport strategies.
 - List of plans / programmes included in scoping report should be reviewed to ensure that it does not include legislation that has been revoked or previous versions of plans, e.g. All Ireland Pollinator Plan, River Basin Management Plan.
 - In addition to the plans and programmes listed, it may also be useful to consider the following in the SEA:
@@ -6487,7 +6447,7 @@ Other comments have been considered in preparation of the Environmental Report a
 
 ─ Urban Transport Related Air Pollution (UTRAP) Working Group.
 
-##### **Research**
+##### Research
 
 - Department of Transport Demand Management Study, 2021.
   - ─ This study helps to better understand what drives transport demand and how a greater shift to more sustainable and healthier forms of travel can be encouraged in Ireland's five largest urban centres.
@@ -6498,15 +6458,15 @@ Other comments have been considered in preparation of the Environmental Report a
 - Eco-Health: Ecosystem Benefits of Greenspace for Health.
   - ─ The Eco-Health project seeks to inform public health and spatial planning policy and the important interlinkages between environmental quality and health and well-being.
 
-##### **Commitment** **Biodiversity**
+##### Commitment Biodiversity
 
 • The Plan should integrate available habitat mapping and take account of important green infrastructure/ecological corridors in the Plan area. A commitment should be included to protect designated national and European sites in implementing the Plan. Aspects such as recognising the need to control and manage the potential spread of invasive species should also be considered. Additionally, the National Biodiversity Action Plan and All-Island Pollinator Plan should be integrated into the Plan.
 
-##### **Scope of the SEA**
+##### Scope of the SEA
 
 • The Plan should clearly set out the scope, remit and implementation related elements of the Plan. These will have implications for the SEA, in terms of guiding the level of assessment applicable at the appropriate level for the Plan. Where it is envisaged that measures proposed in the Plan will be implemented via other plans, which themselves have been or will be subject to SEA, this should be explained in the Environmental Report and taken into account in the assessment.
 
-##### **Available Guidance & Resources**
+##### Available Guidance & Resources
 
 - SEA process guidance and checklists.
 - Inventory of spatial datasets relevant to SEA.
@@ -6520,7 +6480,7 @@ Other comments have been considered in preparation of the Environmental Report a
 - EPA AA Geo Tool. Available at: https://gis.epa.ie/EPAMaps/AAGeoTool
 - DAERA would like the SEA Environmental Report to contain a clear statement indicating the opinion about whether or not the implementation of the of the strategy is likely to have a significant effect on Northern Ireland, in combination with any identified measures envisaged to prevent, reduce and as fully as possible offset any significant adverse effects on the environment.
 
-##### **Natural Environment Division** **(NED)** **Comments**
+##### Natural Environment Division (NED) Comments
 
 - NIEA NED works to ensure that Northern Ireland's special natural environment, including its flora and fauna and landscapes, is conserved, enhanced and managed for the benefit of this and future generations, thereby contributing to sustainable development.
 - We note that it is proposed to integrate the network with NI as appropriate and that some of the broadly identified corridors will reach the border with NI and may have potential to have an effect on NI. Transboundary issues don't appear to have been highlighted specifically within the scoping report.
@@ -6534,11 +6494,11 @@ Other comments have been considered in preparation of the Environmental Report a
 
 Additional information relating to Northern Ireland's environment has been included, including baseline information. Transboundary effects have been assessed and presented in the Environmental Report. Data sources have been considered through updates to the baseline information relating to Northern Ireland.
 
-**4. Department of**  **Agriculture,**  **Environment and Rural**  **Affairs (DAERA):**  **Northern Ireland**  **Environment Agency**  **(NIEA)**
+**4. Department of Agriculture, Environment and Rural Affairs (DAERA): Northern Ireland Environment Agency (NIEA)**
 
 Comments related to AA have been noted and fed back to AA team.
 
-##### **Data Worth Considering**
+##### Data Worth Considering
 
 - The Wildlife (NI) Order 1985 (as amended).
 - Wildlife and Natural Environment Act (NI) 2011.
@@ -6556,32 +6516,32 @@ Comments related to AA have been noted and fed back to AA team.
 - The Draft Green Growth Strategy.
 - Northern Ireland Energy Strategy 2050.
 
-##### **Other useful information sources**
+##### Other useful information sources
 
 - NI State of the Environment Reports: https://www.daera-ni.gov.uk/publications/state-environment-report-2013
 - NI Environmental Statistics Reports: https://www.daera-ni.gov.uk/articles/northern-ireland-environmental-statisticsreport
 
-##### **Other Relevant Web-Links**
+##### Other Relevant Web-Links
 
 - Designated Scientific Sites: www.daera-ni.gov.uk/landing-pages/protected-areas
 - Regional Landscape Character Map viewer: https://www.daera-ni.gov.uk/services/regional-landscape-characterareas-map-viewer
 - DAERA map browser for NI protected sites and known priority habitat: www.daera-ni.gov.uk/services/naturalenvironment-map-viewer
 
-##### **Natural Environment Datasets**
+##### Natural Environment Datasets
 
 - www.daera-ni.gov.uk/articles/download-digital-datasets
 - AA should refer to the status of habitats and species in the relevant reports available on the JNCC website as follows: UK Article 17 report for the Habitats Directive https://jncc.gov.uk/our-work/article-17-habitats-directive-report-2019/ and the UK Article 12 report for the Birds Directive https://jncc.gov.uk/our-work/european-reporting/#birds-directivereporting
 - Please note following the decision of the United Kingdom to leave the European Union, the collective term of "Natura 2000" sites the network of European protected sites are known as "National Site Network" sites within NI.
 
-##### **Climate Change Unit comments**
+##### Climate Change Unit comments
 
 • Climate Change Mitigation Branch refers the Transport Infrastructure Ireland to the requirements laid out within the UK Climate Change Committee's (CCC) Sixth Carbon Budget publication. Link: https://www.theccc.org.uk/publication/sixth-carbon-budget/
 
-##### **Environmental Authority Summary of Submission Response / Comment**
+##### Environmental Authority Summary of Submission Response / Comment
 
 • The CCC recently published its UK Climate Risk Independent Assessment 2021 which identifies the risk and opportunities posed by CC over the next five years. A summary for NI: https://www.ukclimaterisk.org/independentassessment-ccra3/national-summaries/
 
-##### **Drinking Water Inspectorate Comments**
+##### Drinking Water Inspectorate Comments
 
 - We are appreciative of the consideration given to Article 7 of the WFD: areas designated for the abstraction of water intended for human consumption. Consultation with the NI primary water undertaker (Northern Ireland Water Ltd (NI Water)) is routinely encouraged as the nationwide basins are utilised by NI Water to provide the public supply of water. Consideration should be given to the location of any infrastructure and protection of Drinking Water Protected Areas.
 - If public drinking sources could be impacted, mitigation actions must be provided to ensure quality / sufficiency of supply.
@@ -6589,11 +6549,11 @@ Comments related to AA have been noted and fed back to AA team.
 - Furthermore, a development must not impact on either the quality or sufficiency of a private water supply, and mitigation measures must be put in place, where required, in the protection of such drinking water supplies. Quality standards for private supplies in Ireland are detailed in European Communities (Drinking Water) Regulations 2014 (S.I. 122 of 2014) which is already included in the scoping document. For works which extend to NI, The Private Water Supplies Regulations (Northern Ireland) 2017 regulate the water quality.
 - Dependent on the scale, type, location and the potential impacts the proposal may have on such supplies the developer should, if appropriate, undertake a scoping exercise to determine the location of any private water supplies. Details on undertaking a search for potential private water supplies in NI available at: Drinking Water Inspectorate Viewer (daera-ni.gov.uk)
 
-##### **Water Management Unit Comments**
+##### Water Management Unit Comments
 
 - The SEA should consider all transboundary issues, including the potential disturbance to/impact on NI / ROI migratory / mobile species such as salmon, for example within the Lough Melvin Special Area of Conservation which lies within both NI and the ROI. Such species rely and can be impacted upon water quality and water resource issues.
 - Cross border river basins require special attention as ecological functionality cross jurisdictional boundaries. The SEA should consider all potential impacts including those which may impact NI both directly and indirectly.
-- **5. Department for**  **Communities: Historic**  **Environment Division**  **(HED****)**
+- **5. Department for Communities: Historic Environment Division (HED)**
 - HED operate via a Service Level Agreement with colleagues in DAERA in relation to SEA. HED welcomes that cultural heritage has been scoped in for assessment, and that the plan proposals seek to integrate with existing and proposed cycling infrastructure in NI. Consideration and assessment of likely impacts on transboundary heritage assets will therefore be required in relation to this topic in the Environmental Report.
 - A large number of heritage assets predate the border itself and some, which have the potential to be utilized as cycle routes, such as canals, disused railways etc. The transboundary qualities such as the inter-relationships of sites, buildings and places and the potential effects with regard to impacts on their settings and the understanding and the experience of them should also be considered.
 - HED welcomes the intent of the plan to make the historic environment more accessible to the public through sustainable transport means. Given the proposals will involve development of routes within predominantly rural areas,
@@ -6602,7 +6562,7 @@ Comments on transboundary elements noted.
 
 Comments on reuse and rejuvenation of heritage assets noted and opportunities to enhance understanding of the historic environment considered throughout the assessment.
 
-##### **Environmental Authority Summary of Submission Response / Comment**
+##### Environmental Authority Summary of Submission Response / Comment
 
 Additional policies and plans included in context review.
 
@@ -6610,19 +6570,19 @@ opportunities to conserve or reuse heritage assets, e.g., industrial or vernacul
 
 • Acknowledging the NCN plan will identify, at a strategic-level, key corridors for interventions and set the framework for subsequent plans and projects which have the potential for significant effects on transboundary cultural heritage, the relevant international conventions.
 
-##### **International Conventions**
+##### International Conventions
 
 - Convention for the Protection of the Architectural Heritage of Europe (Granada, 1985).
 - Convention for the Protection of the Archaeological Heritage of Europe (Valletta, 1992).
 
-##### **Legislation**
+##### Legislation
 
 - Fisheries Act 2020.
 - Planning Act (Northern Ireland) 2011.
 - Historic Monuments and Archaeological Objects (Northern Ireland) Order 1995.
 - Protection of Wrecks Act 1973.
 
-##### **Regional Strategies and policies**
+##### Regional Strategies and policies
 
 - Regional Development Strategy 2035 (infrastructure-ni.gov.uk) Spatial strategy for NI.
 - Archaeology 2030 A Strategic Approach for Northern Ireland (niheritagedelivers.org).
@@ -6630,7 +6590,7 @@ opportunities to conserve or reuse heritage assets, e.g., industrial or vernacul
 - HED on behalf of DfC maintains and augments the Historic Environment Record of Northern Ireland (HERoNI), which includes records of designated and non-designated heritage assets. This information may aid understanding of the historic landscape context and heritage assets. This should be used to understand where there is a likelihood or potential for impact on cultural heritage, the associated constraints, and potential mitigation measures.
 - Datasets are available at Historic Environment Digital Datasets and can also be viewed through our historic environment map viewer Historic Environment Map Viewer.
 
-#### **Appendix B: Corridor Options Assessment Tables**
+#### Appendix B: Corridor Options Assessment Tables
 
 This appendix includes a series of tables presenting the assessment of the corridor options considered for the NCN as 'reasonable alternatives' through the SEA.
 
@@ -6638,12 +6598,12 @@ These options, which have been mapped below, explore different potential corrido
 
 The tables presented in this appendix examine the likely effects of the corridor options in relation to each of the SEA Themes. These utilise the scorings represented in the key below. Where two or more options have been proposed between nodes, a ranking of the relative sustainability merits has also been provided, with '1' as the option deemed to be most favourable in relation to the SEA Theme.
 
-##### **Key:**
+##### Key:
 
 ![](assets/p302-f01.webp)
 ![Figure B1: Map of corridor options 1, 2, 3, 4 and 5](assets/p302-f02.webp)
 
-**Table 1.** **Appraisal Relating to** **Corridor** **1 Buncrana to Letterkenny / Derry**
+**Table 1. Appraisal Relating to Corridor 1 Buncrana to Letterkenny / Derry**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 1 Buncrana to Letterkenny / Derry | Impact |
 | --- | --- | --- |
@@ -6656,7 +6616,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a Megalithic tomb (DG038-011) and a bridge (Reg. No. 40815015). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage (archaeological) assets which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 2.** **Appraisal Relating to** **Corridor** **2 Derry to Letterkenny**
+**Table 2. Appraisal Relating to Corridor 2 Derry to Letterkenny**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 2 Derry to Letterkenny | Impact |
 | --- | --- | --- |
@@ -6669,7 +6629,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a ringfort (DG047-007), mill (Reg. No. 40904724) and railway station (Reg. No. 40502131). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-##### **Table 3.** **Appraisal Relating to** **Corridor** **3 Derry to Strabane**
+##### Table 3. Appraisal Relating to Corridor 3 Derry to Strabane
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -6686,7 +6646,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Cultural Heritage | Options A & B: A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 40830010), ringfort (DG063-006) and the Historic town (DG071-008). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-##### **Table 4.** **Appraisal Relating to** **Corridor** **4 Letterkenny to Strabane**
+##### Table 4. Appraisal Relating to Corridor 4 Letterkenny to Strabane
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 4 Letterkenny to Strabane | | Option | |
 | --- | --- | --- | --- | --- |
@@ -6697,14 +6657,10 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including Dooballagh Burn and Swilly Burn watercourses and the Swilly Estuary. The WFD status of these watercourses ranged between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranged from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including Dooballagh Burn and the River Finn and the Swilly Estuary. The WFD status of these watercourses ranged between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranged from 'at risk' to 'under review'. | = | = |
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Letterkenny and Strabane. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | = | = |
-
-| SEA Theme | Summary of the Potential Effects Associated with Corridor 4 Letterkenny to Strabane | | Option | |
-| --- | --- | --- | --- | --- |
-|  |  | A | B |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 40905380), and bridge (Reg. No. 40905394). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a Church (Reg. No. 40905301), holy well (DG069-009) and a house (Kia Meua - Reg. No. 40907839). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-**Table 5.** **Appraisal Relating to** **Corridor** **5 Letterkenny to Sligo**
+**Table 5. Appraisal Relating to Corridor 5 Letterkenny to Sligo**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 5 Letterkenny to Sligo | Impact |
 | --- | --- | --- |
@@ -6719,7 +6675,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 
 ![Figure B2: Map of corridor options 6, 7 and 8](assets/p309-f01.webp)
 
-**Table 6.** **Appraisal Relating to** **Corridor** **6 Sligo to Enniskillen**
+**Table 6. Appraisal Relating to Corridor 6 Sligo to Enniskillen**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 6 Sligo to Enniskillen | Impact |
 | --- | --- | --- |
@@ -6735,7 +6691,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a cathedral (Reg. No. 32012002), outbuilding (Reg. No. 32011012), ringfort (SL020-069), ringfort (SL020-211), ringfort (LE014-017) and a railway station (Reg. No. 30805033). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 7.** **Appraisal Relating to** **Corridor** **7 Enniskillen to Cavan**
+**Table 7. Appraisal Relating to Corridor 7 Enniskillen to Cavan**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 7 Enniskillen to Cavan | Impact |
 | --- | --- | --- |
@@ -6748,7 +6704,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 41401616), bridge (Reg. No. 41401625) and outbuilding (Reg. No. 40000450). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-##### **Table 8.** **Appraisal Relating to** **Corridor** **8 Longford to Sligo**
+##### Table 8. Appraisal Relating to Corridor 8 Longford to Sligo
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -6759,16 +6715,12 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including the Ballysodare River, Unshin River, Drumfin River, Boyle River and the River Shannon. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the Unshin River, Owengar River, River Shannon, Drumshanbo stream, Lough Allen Canel, River Eslin and River Camlin. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = |
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Sligo town and Longford town. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. Option A, through linking additional settlements, will however bring additional benefits in relation to this element of climate change mitigation. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | 1 | 2 |
-
-|  |  | Option |  |
-| --- | --- | --- | --- |
-| SEA Theme | Summary of the Potential Effects Associated with Corridor 8 Longford to Sligo | A | B |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a manse (Reg. No. 32011011), house (Reg. No. 32309007), ringfort (SL034-187), field system (RO006-195), ringfort (RO006-097) and house (Reg. No. 13008007). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a ringfort (SL020-211), Ringfort (LE014-017), house (Reg. No. 3080700), ringfort (LE020- 006), ringfort (LE031-051) and a bridge (LF013-026004-). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
 ![Figure B3: Map of corridor options 9, 10 and 11](assets/p314-f01.webp)
 
-**Table 9.** **Appraisal Relating to** **Corridor** **9 Sligo to Ballina**
+**Table 9. Appraisal Relating to Corridor 9 Sligo to Ballina**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -6796,7 +6748,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 |  | Option B is the preferred option for cultural heritage, as it aligns along existing infrastructure (greenway) and would rejuvenation and connect these cultural heritage assets. |  |  |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-##### **Table 10.** **Appraisal Relating to** **Corridor** **10 Ballina to Castlebar**
+##### Table 10. Appraisal Relating to Corridor 10 Ballina to Castlebar
 
 |  |  |  | Option |  |
 | --- | --- | --- | --- | --- |
@@ -6819,7 +6771,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as an enclosure (MA039-080), barracks (MA060-035002-), bridge (Reg. No. 31206002), mill (Reg. No. 31307004), ritual site / holy well (MA078-006002-), and gates / railings / walls (Reg. No. 31209074). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as an enclosure (MA030-050), church (MA038-061001-), gates / railings / walls (Reg. No. 31304704), building (Reg. No. 31306003) and a bridge (Reg. No. 31306905). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option C: A range of cultural heritage assets are present within the proposed corridor, such as a water pump (Reg. No. 31204097, enclosure (MA039-080), settlement deserted – medieval (MA060-036001-), enclosure (MA060-048), bridge (Reg. No. 31307030) and a castle (MA070-183). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | = | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = | = |
 
-**Table 11.** **Appraisal Relating to** **Corridor** **11 Westport to Castlebar**
+**Table 11. Appraisal Relating to Corridor 11 Westport to Castlebar**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 11 Westport to Castlebar | Impact |
 | --- | --- | --- |
@@ -6834,7 +6786,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 
 ![Figure B4: Map of corridor options 12, 13, 14 and 15](assets/p319-f01.webp)
 
-**Table 12.** **Appraisal Relating to** **Corridor** **12 Galway to Castlebar**
+**Table 12. Appraisal Relating to Corridor 12 Galway to Castlebar**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -6842,9 +6794,8 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Biodiversity | Option A: In the vicinity of the corridor are approximately six SACs, two SPAs, and eight pNHA/NHA, including for example Lough Corrib SAC, SPA and pNHA, Shrule Turlough SAC and pNHA, Mocorha Lough SAC and pNHA, Lough Carra/Mask Complex SAC and pNHA, and Lough Mask SPA. These designated sites and key sensitivities associated with the designations would need to be considered further when determining the final route during scheme development. Land take requirements are not known at this stage; however it is anticipated the route would utilise existing infrastructure where practicable. Option B: The corridor traverses Lough Corrib SAC and pNHA, River Moy SAC, Carrowmore Lough Shore pNHA, Altore Lake pNHA, and Kiltullagh Turlough pNHA. These designated sites and key sensitivities associated with the designations would need to be considered further when determining the final route during scheme development. Land take requirements are not known at this stage; however it is anticipated the route would utilise existing infrastructure where practicable. | 1 | 2 |
 | Population and Human Health | The corridor options would link Castlebar (population c.12,070) with the city of Galway (population c.80,000). Due to the broad routes of the options, Option A would enhance accessibility from Ballinrobe (population c.2,790), and Option B would enhance accessibility from the larger settlement of Tuam (population c. 8,770). In this respect both options would support an enhancement of accessibility by active travel modes, promoting social inclusion and the quality of life of residents and supporting health and wellbeing. The options also have the potential to bring benefits for the visitor economy along the routes and support community vitality. Option B however has the potential to bring additional benefits through linking the larger settlement of Tuam. | 1 | 2 |
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 12 Galway to Castlebar | A | B |
+| --- | --- | --- | --- |
 | Land and Soils | Option A: Land use along the proposed corridor / within the area varies and includes urban fabric (artificial surfaces) in Castlebar, Headford and Galway City and areas of pastures (agricultural areas), non-irrigated arable land (agricultural areas), peat bogs (wetland), forests (forest and semi natural areas), mineral extraction sites and wetlands (inland marshes) as per CORINE 2018. Should the route primarily involve the reallocation of road space, loss of land and loss of productive agricultural land is unlikely to be significant. Option B: Land use along the proposed corridor / within the area is variable and includes urban fabric (artificial surfaces) in Castlebar, Claremorris, Tuam, Claregalway and Galway City and areas of pastures (agricultural areas), non-irrigated arable land (agricultural areas), peat bogs (wetland), forests (forest and semi-natural areas) and wetlands (inland marshes) as per CORINE 2018. Should the route primarily involve the reallocation of road space / railway, loss of land and loss of productive agricultural land is unlikely to be significant. Option B is the preferred option for land and soils, as it aligns more along existing infrastructure (greenway) and would require less land-take (from agriculture). | 2 | 1 |
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including the Castlebar River, Claureen River, Robe River, Gregg River and the River Clare. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the Robe River and River Clare (Galway). The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = |
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Castlebar and Galway City. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
@@ -6852,7 +6803,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a ringfort (MA078-040), handball ally (Reg. No. 31308915), ringfort (MA089-053), thatch house (Reg. No. 30404214) and castle tower (GA082-002). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Options B: A range of cultural heritage assets are present within the proposed corridor, such as a ringfort (MA078-031001-), Fulacht fia (MA079-109), footbridge (Reg. No. 31214018), church (GA016-097) and a ringfort (GA082-074). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B is the preferred option for cultural heritage, as it aligns along existing infrastructure (greenway) and would rejuvenation and connect these cultural heritage assets. | 2 | 1 |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-##### **Table 13.** **Appraisal Relating to** **Corridor** **13 Castlebar to Longford (via N60)**
+##### Table 13. Appraisal Relating to Corridor 13 Castlebar to Longford (via N60)
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -6864,17 +6815,13 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including the Castlebar River, Trimoge River, Swinford River, Lung River and the Feorish River. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the Robe River, Suck River, Hind River and the River Shannon. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = |
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Castlebar and Longford town. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. Option B, through linking a larger population, will however bring additional benefits in relation to this element of climate change mitigation. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | 2 | 1 |
-
-|  |  | Option |  |
-| --- | --- | --- | --- |
-| SEA Theme | Summary of the Potential Effects Associated with Corridor 13 Castlebar to Longford | A | B |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a house (Reg. No. 31307007), ringfort (MA070-157), enclosure (MA071-075) and a burnt mound MA063-064) and a bridge (Reg. No. 13401301). |  |  |
 |  | The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. |  |  |
 |  | Options B: A range of cultural heritage assets are present within the proposed corridor, such as a souterrain (MA078-031002-), enclosure (MA079-087), ringfort (MA102-033), record (MA093- 055), ritual site (MA103-010002-), burnt mound (RO025-033), ringfort (RO034-0260), Designed landscape – avenue (RO039-044) and a bridge (RO037-005). | = | = |
 |  | The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. |  |  |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-##### **Table 14.** **Appraisal Relating to** **Corridor** **14 Roscommon to Longford**
+##### Table 14. Appraisal Relating to Corridor 14 Roscommon to Longford
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -6888,14 +6835,10 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including the Hind River, Clooneigh River, River Shannon and the Royal Canal. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the Hind River and the River Shannon. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = |
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Roscommon town and Longford town. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | = | = |
-
-|  |  | Option |  |
-| --- | --- | --- | --- |
-| SEA Theme | Summary of the Potential Effects Associated with Corridor 14 Roscommon to Longford | A | B |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a ringfort (RO040-024) and bridge (RO040-024). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a Catholic Church (Reg. No. 31940001), ritual site / holy well (RO036-048002-) and a bridge (RO040-024). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-**Table 15.** **Appraisal Relating to Corridor** **15 Roscommon to Athlone**
+**Table 15. Appraisal Relating to Corridor 15 Roscommon to Athlone**
 
 |  |  | Option | |
 | --- | --- | --- | --- |
@@ -6923,7 +6866,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 
 ![Figure B5: Map of corridor options 16, 17 and 18](assets/p327-f01.webp)
 
-**Table 16.** **Appraisal Relating to Corridor** **16 Athlone to Longford (west of Lough Ree)**
+**Table 16. Appraisal Relating to Corridor 16 Athlone to Longford (west of Lough Ree)**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -6957,7 +6900,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. |  |  |
 |  | More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-**Table 17.** **Appraisal Relating to Corridor** **17 Longford to Mullingar**
+**Table 17. Appraisal Relating to Corridor 17 Longford to Mullingar**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 17 Longford to Mullingar | Impact |
 | --- | --- | --- |
@@ -6971,7 +6914,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a gate lodge (Reg. No. 13002328), bridge (Reg. No. 13401816), ringfort (LF023-109001-), aqueduct (Reg. No. 13402337) and a bridge (Reg. No. 15401819). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of the Royal Canal and other cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 18.** **Appraisal Relating to Corridor** **18 Athlone to Mullingar**
+**Table 18. Appraisal Relating to Corridor 18 Athlone to Mullingar**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 18 Athlone to Mullingar | Impact |
 | --- | --- | --- |
@@ -6986,7 +6929,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 
 ![Figure B6: Map of corridor options 19, 20, 21, 22, 23, 24 and 25](assets/p331-f01.webp)
 
-**Table 19.** **Appraisal Relating to** **Corridor** **19 Athlone to Tullamore (via Royal Canal)**
+**Table 19. Appraisal Relating to Corridor 19 Athlone to Tullamore (via Royal Canal)**
 
 |  | Summary of the Potential Effects Associated with Corridor 19 Athlone to Tullamore | Option | |
 | --- | --- | --- | --- |
@@ -7007,7 +6950,7 @@ The tables presented in this appendix examine the likely effects of the corridor
 
 qualities and intrinsic character of the landscape.
 
-##### **Table 20.** **Appraisal Relating to Corridor** **20 Limerick to Portlaoise**
+##### Table 20. Appraisal Relating to Corridor 20 Limerick to Portlaoise
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7027,7 +6970,7 @@ qualities and intrinsic character of the landscape.
 | The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. |  |  |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-**Table 21.** **Appraisal Relating to Corridor** **21 Limerick to Athlone**
+**Table 21. Appraisal Relating to Corridor 21 Limerick to Athlone**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 21 Limerick to Athlone | Impact |
 | --- | --- | --- |
@@ -7040,7 +6983,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a house / store (Reg. No. 21513048), church (TN014-004003-), Ecclesiastical site (TN006-003001-), bridge (Reg. No. 30412706) and castle (GA109-021). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 22.** **Appraisal Relating to Corridor** **22 Galway to Athlone**
+**Table 22. Appraisal Relating to Corridor 22 Galway to Athlone**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 22 Galway to Athlone | Impact |
 | --- | --- | --- |
@@ -7053,7 +6996,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a castle (GA082-080001-), boundary stone (GA094-030001-), house (Reg. No. 30336006) and an Architectural fragment (GA105-234). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 23.** **Appraisal Relating to Corridor** **23 Galway to Ennis**
+**Table 23. Appraisal Relating to Corridor 23 Galway to Ennis**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 23 Galway to Ennis | Impact |
 | --- | --- | --- |
@@ -7066,7 +7009,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a castle (GA082-080001-), church (GA095-114), church (GA095-051) and a bridge (Reg. No. 30410330) and a Promontory fort – coastal (GA113-123). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 24.** **Appraisal Relating to Corridor** **24 Ennis to Limerick**
+**Table 24. Appraisal Relating to Corridor 24 Ennis to Limerick**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 24 Ennis to Limerick | Impact |
 | --- | --- | --- |
@@ -7079,7 +7022,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a church (Reg. No. 20000019), Castle - Anglo-Norman masonry castle (CL041-089), bridge (Reg. No. 20404204), ringfort (CL051-088) and a jetty (CL062-048). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 25.** **Appraisal Relating to Corridor** **25 Shannon to Ennis / Limerick**
+**Table 25. Appraisal Relating to Corridor 25 Shannon to Ennis / Limerick**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 25 Shannon to Ennis / Limerick | Impact |
 | --- | --- | --- |
@@ -7094,7 +7037,7 @@ qualities and intrinsic character of the landscape.
 
 ![Figure B7: Map of corridor options 26, 27 and 28](assets/p340-f01.webp)
 
-**Table 26.** **Appraisal Relating to Corridor** **26 Tralee to Limerick**
+**Table 26. Appraisal Relating to Corridor 26 Tralee to Limerick**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7104,15 +7047,14 @@ qualities and intrinsic character of the landscape.
 | Land and Soils | Options A & B: Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) in Tralee, Listowel and Limerick City and areas of pastures (agricultural areas) and peat bogs (wetland) as per CORINE 2018. Should the route primarily involve the reallocation of road space / historic rail line, loss of land and loss of productive agricultural land is unlikely to be significant. | = | = |
 | Water | Options A & B: Several watercourses occur along the route of the proposed corridor, including the Barnakyle River, River Maigue, River Deel, River Allaghaun, River Feale and the River Lee (Tralee). The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = |
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 26 Tralee to Limerick | A | B |
+| --- | --- | --- | --- |
 | Air Quality | Options A & B: The corridor options occur in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Tralee and Limerick City. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | = | = |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a ringfort (KE021-114), church (Reg. No. 21302101), ringfort (KE015-088), enclosure (KE011-016), ringfort (LI042-006), railway station (Reg. No. 21831013) and Fulacht fia (LI020-174) and a gate lodge (No. 21902113). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a ringfort (KE021-114), church (Reg. No. 21302101), ringfort (KE015-088), enclosure (KE011-016), ringfort (LI042-006), railway station (Reg. No. 21831013) and (Reg. No. 21902016), bridge (Reg. No. 21902032) and a bridge (LI013-012). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B is the preferred option for cultural heritage, as it aligns along existing infrastructure (a railway line) and would rejuvenation and connect cultural heritage assets along the route. | 2 | 1 |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-**Table 27.** **Appraisal Relating to Corridor** **27 Newcastle West to Tralee** **/** **Limerick**
+**Table 27. Appraisal Relating to Corridor 27 Newcastle West to Tralee / Limerick**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 27 Newcastle West to Tralee / Limerick | Impact |
 | --- | --- | --- |
@@ -7125,7 +7067,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A number of cultural heritage assets are present within the proposed corridor, such as a ringfort (LI036-075) and railings / gate (Reg. No. 21837050). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 28. Appraisal Relating to Corridor** **28 Cork to Tralee (south of N22)**
+**Table 28. Appraisal Relating to Corridor 28 Cork to Tralee (south of N22)**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7146,7 +7088,7 @@ qualities and intrinsic character of the landscape.
 
 ![Figure B8: Map of corridor options 29, 30, 31, 32, 33, 34 and 36 (see Figure B9 for option 35)](assets/p345-f01.webp)
 
-**Table 29.** **Appraisal Relating to Corridor** **29 Cork to Bandon**
+**Table 29. Appraisal Relating to Corridor 29 Cork to Bandon**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 29 Cork to Bandon | Impact |
 | --- | --- | --- |
@@ -7163,7 +7105,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a gasworks (CO110-025002-), tunnels (Reg. No. 20911041) and (Reg. No. 20909645), ringfort (CO096-059), bridge (Reg. No. 20909709) and a viaduct (Reg. No. 20909728. Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 30.** **Appraisal Relating to Corridor** **30 Cork to Kinsale**
+**Table 30. Appraisal Relating to Corridor 30 Cork to Kinsale**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 30 Cork to Kinsale | Impact |
 | --- | --- | --- |
@@ -7176,7 +7118,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 20911208), bridge (Reg. No. 20909725), country house (CO097-014001- ), bridge (Reg. No. 20909709) and a viaduct (Reg. No. 20909728. Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 31.** **Appraisal Relating to Corridor** **31 Cork to Cork Airport**
+**Table 31. Appraisal Relating to Corridor 31 Cork to Cork Airport**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 31 Cork to Cork Airport | Impact |
 | --- | --- | --- |
@@ -7189,7 +7131,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a railway station (CO074-119001-) and a mass rock (CO086-069). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 32.** **Appraisal Relating to Corridor** **32 Cork Airport to Carrigaline**
+**Table 32. Appraisal Relating to Corridor 32 Cork Airport to Carrigaline**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 32 Cork Airport to Carrigaline | Impact |
 | --- | --- | --- |
@@ -7202,7 +7144,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as an outbuilding (Reg. No. 20908614), house (Reg. No. 20908638) and a bridge (Reg. No. 20908641). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 33.** **Appraisal Relating to Corridor** **33 Port of Cork to Carrigaline**
+**Table 33. Appraisal Relating to Corridor 33 Port of Cork to Carrigaline**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7223,7 +7165,7 @@ qualities and intrinsic character of the landscape.
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. |  |  |
 |  | More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-**Table 34.** **Appraisal Relating to Corridor** **34 Cork to Port of Cork**
+**Table 34. Appraisal Relating to Corridor 34 Cork to Port of Cork**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 34 Cork to Port of Cork | Impact |
 | --- | --- | --- |
@@ -7238,7 +7180,7 @@ qualities and intrinsic character of the landscape.
 
 ![Figure B9: Map of corridor options 35, 36, 37 and 38](assets/p353-f01.webp)
 
-**Table 35.** **Appraisal Relating to Corridor** **35 Cobh to Midleton**
+**Table 35. Appraisal Relating to Corridor 35 Cobh to Midleton**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 35 Cobh to Midleton | Impact |
 | --- | --- | --- |
@@ -7254,7 +7196,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a church (CO087-010002-), castle (CO075-030) and a bridge (Reg. No. 20907578). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 36.** **Appraisal Relating to Corridor** **36 Cork to Cobh**
+**Table 36. Appraisal Relating to Corridor 36 Cork to Cobh**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 36 Cork to Cobh | Impact |
 | --- | --- | --- |
@@ -7267,7 +7209,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as the quay (Reg. No. 20506358), church (Reg. No. 20907537) and a bridge (Reg. No. 20907561) and the lodge gate (Reg. No. 20907564). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 37.** **Appraisal Relating to Corridor** **37 Cork to Waterford**
+**Table 37. Appraisal Relating to Corridor 37 Cork to Waterford**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7289,7 +7231,7 @@ qualities and intrinsic character of the landscape.
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. |  |  |
 | More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-##### **Table 38.** **Appraisal Relating to Corridor** **38** **Cork to Fermoy**
+##### Table 38. Appraisal Relating to Corridor 38 Cork to Fermoy
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7314,7 +7256,7 @@ qualities and intrinsic character of the landscape.
 
 ![Figure B10: Map of corridor options 39 and 40](assets/p360-f01.webp)
 
-**Table 39.** **Appraisal Relating to Corridor** **39 Cork to Limerick (west of M7)**
+**Table 39. Appraisal Relating to Corridor 39 Cork to Limerick (west of M7)**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7333,7 +7275,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a burnt mound (LI013-170), bridge (Reg. No. 21901241), burial ground (LI021-020), bridges (Reg. No. 21902134) and (Reg. No. 21903107) and (Reg. No. 21903111) and (Reg. No. 21904705) and (Reg. No. 20904206) and (Reg. No. 20858007) and railway station (CO074- 117). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 21901241) bridge (Reg. No. 21901241), burial ground (LI021-020), bridges (Reg. No. 21902134) and (Reg. No. 21903107) and (Reg. No. 21903111) and (Reg. No. 21904705) and (Reg. No. 20904206) and (Reg. No. 20858007) and railway station (CO074- 117). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | 1 | 2 |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-##### **Table 40.** **Appraisal Relating to Corridor** **40 Limerick to Waterford**
+##### Table 40. Appraisal Relating to Corridor 40 Limerick to Waterford
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7345,15 +7287,14 @@ qualities and intrinsic character of the landscape.
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Limerick City and Waterford City. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | = | = |
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 40 Limerick to Waterford | A | B |
+| --- | --- | --- | --- |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a barracks (Reg. No. 21518033), burial ground (LI014-026), fulacht fia (LI014-144), enclosure (LI024-021), historic town (TS067-004), ringfort 9 (TS067-079), bridge (Reg. No. 22126003), enclosure (TS088-012), bridges (Reg. No. 22120002) and (Reg. No. 22123027) and (Reg. No. 22900802). Given part of the proposed corridor is located along a river / blue way / historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a barracks (Reg. No. 21518033), burial ground (LI014-026), fulacht fia (LI014-144), enclosure (LI024-021), historic town (TS067-004), enclosure (TS076-070003-), gate lodge (Reg. No. 22900204) and a church (WA003-057). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option A is likely to perform more favourably in relation to this SEA theme, as it aligns along existing infrastructure (greenway / blueway corridor) and would rejuvenation and connect cultural heritage assets along this route. | 1 | 2 |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
 ![Figure B11: Map of corridor options 41 and 42](assets/p364-f01.webp)
 
-**Table 41.** **Appraisal Relating to Corridor** **41 Limerick to Kilkenny**
+**Table 41. Appraisal Relating to Corridor 41 Limerick to Kilkenny**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 41 Limerick to Kilkenny | Impact |
 | --- | --- | --- |
@@ -7369,7 +7310,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a house (Reg. No. 21821005), bridge (TN037-001), fulacht fia (TN037-033), bridges (Reg. No. 22403905) and (Reg. No. 22312052), ringfort (TS042-026), gardens (KK019-026208-) and a bridge (Reg. No. 12004007). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 42.** **Appraisal Relating to Corridor** **42 Kilkenny to Portlaoise**
+**Table 42. Appraisal Relating to Corridor 42 Kilkenny to Portlaoise**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 42 Kilkenny to Portlaoise | Impact |
 | --- | --- | --- |
@@ -7384,7 +7325,7 @@ qualities and intrinsic character of the landscape.
 
 ![Figure B12: Map of corridor options 43, 44, 45, 46, 47, 48 and 49](assets/p367-f01.webp)
 
-**Table 43.** **Appraisal Relating to Corridor** **43 Kilkenny to Carlow**
+**Table 43. Appraisal Relating to Corridor 43 Kilkenny to Carlow**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 43 Kilkenny to Carlow | Impact |
 | --- | --- | --- |
@@ -7400,7 +7341,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 12309004), house (Reg. No. 12402001), castle (KK021-027) and a lock (Reg. No. 103007030). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 44.** **Appraisal Relating to Corridor** **44 Kilkenny to Enniscorthy**
+**Table 44. Appraisal Relating to Corridor 44 Kilkenny to Enniscorthy**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 44 Kilkenny to Enniscorthy | Impact |
 | --- | --- | --- |
@@ -7413,7 +7354,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 12309004), house (Reg. No. 12402001), bridge (Reg. No. 10301904) and (Reg. No. 10302235), ringfort (WX030-012) and a bridge (Reg. No. 15701943). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-##### **Table 45.** **Appraisal Relating to Corridor** **45 Kilkenny to Waterford**
+##### Table 45. Appraisal Relating to Corridor 45 Kilkenny to Waterford
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7431,7 +7372,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a concentric enclosure (KK023-016), ring ditch (KK023-140), bridge (Reg. No. 12321008) and a ritual site (KK036-030). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as an enclosure (KK019-114), bridge (Reg. No. 12317011), holy (WX029-006) and fulacht fia (KK046-012). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B is likely to perform more favourably in relation to this SEA theme, as it aligns along existing infrastructure (greenway / historic rail corridor) and would rejuvenation and connect cultural heritage assets along this route. | 2 | 1 |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-**Table 46.** **Appraisal Relating to Corridor** **46 Waterford to Tramore**
+**Table 46. Appraisal Relating to Corridor 46 Waterford to Tramore**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 46 Waterford to Tramore | Impact |
 | --- | --- | --- |
@@ -7444,7 +7385,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a windmill (WA009-036), bridge (WA017-015), bridge (Reg. No. 22901701) and a house (Reg. No. 22816129). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-##### **Table 47.** **Appraisal Relating to Corridor** **47 Enniscorthy to Waterford**
+##### Table 47. Appraisal Relating to Corridor 47 Enniscorthy to Waterford
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7461,7 +7402,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a fulacht fia (KK046-012), rock art (KK044-025) and religious house (WX029-013007-) and a bridge (Reg. No. 15701943). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a fulacht fia (KK046-012), rock art (KK044-025), fulacht fia (WX030-094), ringfort (WX030-016) and a railway station (Reg. No. 15703101). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B is likely to perform more favourably in relation to this SEA theme, as it aligns along existing infrastructure (railway) and would rejuvenation and connect cultural heritage assets along this route. | 2 | 1 |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-**Table 48.** **Appraisal Relating to Corridor** **48 Waterford to Wexford**
+**Table 48. Appraisal Relating to Corridor 48 Waterford to Wexford**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 48 Waterford to Wexford | Impact |
 | --- | --- | --- |
@@ -7474,7 +7415,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a fulacht fia (KK046-012), rock art (KK044-025), ringfort (WX030-016). railway station (Reg. No. 15703101) and church (WX032-009001-). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 49.** **Appraisal Relating to Corridor** **49 Wexford to Rosslare Europort**
+**Table 49. Appraisal Relating to Corridor 49 Wexford to Rosslare Europort**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 49 Wexford to Rosslare Europort | Impact |
 | --- | --- | --- |
@@ -7489,7 +7430,7 @@ qualities and intrinsic character of the landscape.
 
 ![Figure B13: Map of corridor options 50, 51, 52 and 54 (see Figure B14 for option 53)](assets/p377-f01.webp)
 
-**Table 50.** **Appraisal Relating to Corridor** **50 Enniscorthy to Wexford**
+**Table 50. Appraisal Relating to Corridor 50 Enniscorthy to Wexford**
 
 |  |  |  | Option |  |
 | --- | --- | --- | --- | --- |
@@ -7498,9 +7439,8 @@ qualities and intrinsic character of the landscape.
 | Population and Human Health | The corridor options would link Enniscorthy (population c.11,380) with Wexford (population c.20,188). Option C would also link Castlebridge (population c.1,840). The options will support accessibility to the services, facilities and amenities and job opportunities available in these settlements. In this respect an enhancement of accessibility by active travel modes will promote social inclusion and the quality of life of residents and support health and wellbeing. The corridor options also have the potential to bring benefits for the visitor economy along the routes and support community vitality. Given Option C would also link Castlebridge, Option C is slightly better performing in relation to this SEA theme than Options A and B. | 2 | 2 | 1 |
 | Land and Soils | Option A: Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) in Enniscorthy, Ollagate and Wexford town and areas of pastures (agricultural areas), inland marshes (wetland), construction site and non-irrigated arable land (agricultural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road space, loss of land and loss of productive agricultural land is unlikely to be significant. Option B: Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) in Enniscorthy and Wexford town and areas of pastures (agricultural areas), inland marshes (wetland) and non-irrigated arable land (agricultural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road space, loss of land and loss of productive agricultural land is unlikely to be significant. Option C: Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) in Enniscorthy, Castlebridge and Wexford town and areas of | = | = | 2 |
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 50 Enniscorthy to Wexford | A | B | C |
+| --- | --- | --- | --- | --- |
 |  | pastures (agricultural areas), inland marshes (wetland) and non-irrigated arable land (agricultural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road space, loss of land and loss of productive agricultural land is unlikely to be significant. Option C would potentially require more land-take for this route option. Option A & B are more |  |  |  |
 |  | likely to perform more favourably in relation to this SEA theme as they align more along existing infrastructure (roads) and would require less land-take (from agriculture). |  |  |  |
 | Water | Option A: The watercourse along the route of the proposed corridor is the River Slaney and the Slaney Estuary. The WFD status of this watercourse ranges between 'moderate' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the River Slaney, Slaney Estuary, Clonmore River and the Tinnokilla Stream. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option C: Several watercourses occur along the route of the proposed corridor, including the River Slaney, Slaney Estuary and the River Sow. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the | = | = | = |
@@ -7509,7 +7449,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a castle tower (WX037-027), ringfort (WX032-029), and a house (Reg. No. 15603200). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a castle tower (WX037-027), bridges (Reg. No. 15703218), and (Reg. No. 15702613). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option C: A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 15501001), malt house (Reg. No. 15614019) and a gate lodge (Reg. No. 15702640). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | = | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = | = |
 
-##### **Table 51.** **Appraisal Relating to Corridor** **51 Enniscorthy to Wicklow**
+##### Table 51. Appraisal Relating to Corridor 51 Enniscorthy to Wicklow
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7521,14 +7461,10 @@ qualities and intrinsic character of the landscape.
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including the River Slaney, Avoca Estuary, River Bann, River Banoge, River Inch, Ballyduff Stream, River Redcross and Rathnew Stream. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the River Slaney, Avoca Estuary, River Inch, Templerainy Stream and the Three-mile Water stream. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = |
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Enniscorthy and Wicklow town. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | = | = |
-
-|  |  | Option |  |
-| --- | --- | --- | --- |
-| SEA Theme | Summary of the Potential Effects Associated with Corridor 51 Enniscorthy to Wicklow | A | B |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a fulacht fia (WX020-095), burial (WX020-001005-) and burnt mound (WI045-015). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a fulacht fia (WX020-095), burial (WX020-001005-) and a prehistoric site (WI036-027- ). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-##### **Table 52.** **Appraisal Relating to Corridor** **52 Wicklow to Bray**
+##### Table 52. Appraisal Relating to Corridor 52 Wicklow to Bray
 
 |  |  |  | Option |  |
 | --- | --- | --- | --- | --- |
@@ -7539,9 +7475,8 @@ qualities and intrinsic character of the landscape.
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including Rathnew Stream, Kilcoole Stream and Dargle River and Broad Lough. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the River Vartry, Kilcoole Stream. Kilcool Marsh, Dargle River and Broad Lough. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option C: Several watercourses occur along the route of the proposed corridor, including Rathnew Stream, River Vartry and Dargle River and Broad Lough. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = | = |
 | Air Quality | Options A & B & C: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Wicklow Town and Bray. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = | = |
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 52 Wicklow to Bray | A | B | C |
+| --- | --- | --- | --- | --- |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. |  |  |  |
 |  | The corridor options may cross (and potentially negatively / positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | = | = | = |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as an architectural feature (WI025-012005-), hotel (Reg. No. 16402506) and a house (Reg. No. 16400819). |  |  |  |
@@ -7556,7 +7491,7 @@ qualities and intrinsic character of the landscape.
 
 ![Figure B14: Map of corridor options 53 and 55 and 56 (see Figure B13 for option 54)](assets/p383-f01.webp)
 
-**Table 53.** **Appraisal Relating to Corridor** **53 Bray to Dublin**
+**Table 53. Appraisal Relating to Corridor 53 Bray to Dublin**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7565,16 +7500,15 @@ qualities and intrinsic character of the landscape.
 | Population and Human Health | The two options would both link Dublin with Bray, supporting accessibility via active modes of travels for the Dublin communities located along the routes. As such, the options will support accessibility to the services, facilities and amenities and job opportunities available in Dublin. In this respect an enhancement of accessibility by active travel modes will promote social inclusion and the quality of life of residents and support health and wellbeing. Option B, through running along the coastline of the southern part of Dublin Bay, may offer additional opportunities relating to tourism offer and the visitor economy. | 2 | 1 |
 | Land and Soils | Option A: Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) in Bray, Shankill and Dublin City and Suburbs and areas of pastures (agricultural areas) and non-irrigated arable land (agricultural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road space, loss of land and loss of productive agricultural land is unlikely to be significant. Option B: Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) in Bray and Dublin City and Suburbs and areas of pastures (agricultural areas) and non-irrigated arable land (agricultural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road space, loss of land and loss of productive agricultural land is unlikely to be significant. | = | = |
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 53 Bray to Dublin | A | B |
+| --- | --- | --- | --- |
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including the Dargle River, Shangahagh Stream, Carrickmines Stream, Brewery Stream, and the Grand Canal. The WFD status of these watercourses ranges between 'moderate' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the Dargle River, Kill of the Grange Stream, Brewery Stream, Dodder River and Grand Canal and the Liffey Estuary. The WFD status of these watercourses ranges between 'moderate' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = |
 | Air Quality | Option A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Bray and Dublin City and Suburbs. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | = | = |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a gate lodge (Reg. No. 60260162), bridge (Reg. No. 60260118) and an Ecclesiastical site (DU023-007). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets, particularly in Dublin City and Suburbs. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a gate lodge (Reg. No. 60260162), Martello tower (DU026-089), quay (DU023-020004-) and a fort (DU023-052001-). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets, particularly along the coast. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-**Table 54.** **Appraisal Relating to Corridor** **54 Carlow to Arklow**
+**Table 54. Appraisal Relating to Corridor 54 Carlow to Arklow**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 54 Carlow to Arklow | Impact |
 | --- | --- | --- |
@@ -7587,7 +7521,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as an enclosure (CW007-161), fulacht fia (CW007-099) and a castle (CW008-045002-) and a gate lodge (Reg. No. 16404312). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-##### **Table 55.** **Appraisal Relating to Corridor** **55 Carlow to Portlaoise**
+##### Table 55. Appraisal Relating to Corridor 55 Carlow to Portlaoise
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7610,7 +7544,7 @@ qualities and intrinsic character of the landscape.
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. |  |  |
 | More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-##### **Table 56.** **Appraisal Relating to Corridor** **56 Tullamore to Portlaoise**
+##### Table 56. Appraisal Relating to Corridor 56 Tullamore to Portlaoise
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7637,7 +7571,7 @@ qualities and intrinsic character of the landscape.
 
 ![Figure B15: Map of corridor option 57](assets/p390-f01.webp)
 
-**Table 57.** **Appraisal Relating to Corridor** **57 Mullingar to Tullamore**
+**Table 57. Appraisal Relating to Corridor 57 Mullingar to Tullamore**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7656,7 +7590,7 @@ qualities and intrinsic character of the landscape.
 
 ![Figure B16: Map of corridor options 58, 59 and 60](assets/p392-f01.webp)
 
-**Table 58.** **Appraisal Relating to Corridor** **58 Edenderry to Portlaoise**
+**Table 58. Appraisal Relating to Corridor 58 Edenderry to Portlaoise**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 58 Edenderry to Portlaoise | Impact |
 | --- | --- | --- |
@@ -7672,7 +7606,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 14911021), church (OF019-001003-) and an enclosure (LA013-024). Given a small part of the proposed corridor is located along a canal / greenway, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-##### **Table 59.** **Appraisal Relating to Corridor** **59 Portlaoise to Naas**
+##### Table 59. Appraisal Relating to Corridor 59 Portlaoise to Naas
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7689,7 +7623,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as an enclosure (KD023-010), bridge (Reg. No. 1190190) and a gatehouse (KD019-032- ). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a ringfort (L A005-009), house (Reg. No. 11902112) and a school (Reg. No. 11901809). Given a part of the proposed corridor is located along a canal / greenway, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B is likely to perform more favourably in relation to this SEA theme, as it aligns along existing infrastructure (greenway / Grand Canal) and would rejuvenation and connect cultural heritage assets along this route. | 2 | 1 |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-##### **Table 60.** **Appraisal Relating to Corridor** **60 Portlaoise to Newbridge**
+##### Table 60. Appraisal Relating to Corridor 60 Portlaoise to Newbridge
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7701,15 +7635,14 @@ qualities and intrinsic character of the landscape.
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Portlaoise and Newbridge. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. Option A, given it links larger population centres, will however bring additional benefits in relation to this element of climate change mitigation. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | 1 | 2 |
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 60 Portlaoise to Newbridge | A | B |
+| --- | --- | --- | --- |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a fulacht fia (KD022-111) and a mound (KD023-059). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 11901602) and a standing stone (KD017-049). Given a part of the proposed corridor is located along a canal (Grand Canal), sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B is likely to perform more favourably in relation to this SEA theme, as it aligns along existing infrastructure (greenway / Grand Canal) and would rejuvenation and connect cultural heritage assets along this route. | 2 | 1 |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
 ![Figure B17: Map of corridor options 61, 62, 63 and 64](assets/p398-f01.webp)
 
-**Table 61.** **Appraisal Relating to Corridor** **61 Nass to Blessington**
+**Table 61. Appraisal Relating to Corridor 61 Nass to Blessington**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 61 Nass to Blessington | Impact |
 | --- | --- | --- |
@@ -7727,7 +7660,7 @@ qualities and intrinsic character of the landscape.
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are | Positive |
 |  | modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. |  |
 
-**Table 62.** **Appraisal Relating to Corridor** **62 Naas to Sallins**
+**Table 62. Appraisal Relating to Corridor 62 Naas to Sallins**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 62 Naas to Sallins | Impact |
 | --- | --- | --- |
@@ -7740,7 +7673,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a lock (Reg. No. 11814133) and a house (Reg. No. 11811026). Given a part of the proposed corridor is located along a canal (Grand Canal), sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 63.** **Appraisal Relating to Corridor** **63 Edenderry to Newbridge**
+**Table 63. Appraisal Relating to Corridor 63 Edenderry to Newbridge**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 63 Edenderry to Naas | Impact |
 | --- | --- | --- |
@@ -7753,7 +7686,7 @@ qualities and intrinsic character of the landscape.
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a milestone post (Reg. No. 14912010) and a ring ditch (KD019-081). Given a part of the proposed corridor is located along a canal (Grand Canal), sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-##### **Table 64.** **Appraisal Relating to Corridor** **64 Mullingar to Edenderry**
+##### Table 64. Appraisal Relating to Corridor 64 Mullingar to Edenderry
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7784,13 +7717,13 @@ Option B is likely to perform more favourably in relation to this SEA theme, as 
 
 **Landscape** The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes.
 
-**=** **=**
+**= =**
 
 More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape.
 
 ![Figure B18: Map of corridor options 65 and 66](assets/p404-f01.webp)
 
-**Table 65.** **Appraisal Relating to Corridor** **65 Mullingar to Maynooth**
+**Table 65. Appraisal Relating to Corridor 65 Mullingar to Maynooth**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 65 Mullingar to Maynooth Impact |  |
 | --- | --- | --- |
@@ -7806,7 +7739,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a castle (WM019-076), bridge (Reg. No. 11900303) and a ring ditch (KD005-003) and a barrow (KD005-033). Given a part of the proposed corridor is located along a canal (Royal Canal), sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-##### **Table 66.** **Appraisal Relating to Corridor** **66 Navan to Mullingar**
+##### Table 66. Appraisal Relating to Corridor 66 Navan to Mullingar
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7833,7 +7766,7 @@ More broadly, the corridor options will support active travel modes, which are m
 
 ![Figure B19: Map of corridor options 67, 68 and 69](assets/p408-f01.webp)
 
-**Table 67.** **Appraisal Relating to Corridor** **67 Dunboyne to Maynooth**
+**Table 67. Appraisal Relating to Corridor 67 Dunboyne to Maynooth**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 67 Dunboyne to Maynooth | Impact |
 | --- | --- | --- |
@@ -7850,7 +7783,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a church (KD006-007001-) and an enclosure (ME050-048005-). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 68.** **Appraisal Relating to Corridor** **68 Dunboyne to Leixlip**
+**Table 68. Appraisal Relating to Corridor 68 Dunboyne to Leixlip**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 68 Dunboyne to Leixlip | Impact |
 | --- | --- | --- |
@@ -7863,7 +7796,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a house (Reg. No. 11804074), demesne / walls (Reg. No. 14341017) and a castle (ME050- 021007-). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 69.** **Appraisal Relating to Corridor** **69 Maynooth to Leixlip**
+**Table 69. Appraisal Relating to Corridor 69 Maynooth to Leixlip**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 69 Maynooth to Leixlip | Impact |
 | --- | --- | --- |
@@ -7878,7 +7811,7 @@ More broadly, the corridor options will support active travel modes, which are m
 
 ![Figure B20: Map of corridor options 70, 71 and 72](assets/p412-f01.webp)
 
-**Table 70.** **Appraisal Relating to Corridor** **70 Maynooth to Celbridge**
+**Table 70. Appraisal Relating to Corridor 70 Maynooth to Celbridge**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 70 Maynooth to Celbridge | Impact |
 | --- | --- | --- |
@@ -7894,7 +7827,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as an architectural feature (KD005-014) and a gate lodge (Reg. No. 11805002). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 71.** **Appraisal Relating to Corridor** **71 Leixlip to Celbridge**
+**Table 71. Appraisal Relating to Corridor 71 Leixlip to Celbridge**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 71 Leixlip to Celbridge | Impact |
 | --- | --- | --- |
@@ -7907,7 +7840,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a fulacht fia (KD011-062) and a burial mound (KD011-060). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 72.** **Appraisal Relating to Corridor** **72 Dublin to Leixlip**
+**Table 72. Appraisal Relating to Corridor 72 Dublin to Leixlip**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 72 Dublin to Leixlip | Impact |
 | --- | --- | --- |
@@ -7922,7 +7855,7 @@ More broadly, the corridor options will support active travel modes, which are m
 
 ![Figure B21: Map of corridor options 73, 74 and 75](assets/p416-f01.webp)
 
-**Table 73.** **Appraisal Relating to Corridor** **73 Naas to Dublin**
+**Table 73. Appraisal Relating to Corridor 73 Naas to Dublin**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -7931,9 +7864,8 @@ More broadly, the corridor options will support active travel modes, which are m
 |  | utilise existing infrastructure such as cycleways where practicable (for example the Grand Canal Greenway which is located along the route of the corridor). Option B: The corridor includes the Grand Canal pNHA, Kilteel Wood pNHA, Lugmore Glen pNHA, and Dodder Valley pNHA. The corridor crosses the Grand Canal pNHA near Harold's Cross. The designated sites and the key sensitivities associated with the designations would need to be considered further when determining the final route during scheme development. Land take requirements are not known at this stage; however, it is anticipated the route would utilise existing infrastructure such as roads and cycleways where practicable. | = | = |
 | Population and Human Health | The two options would link Naas (population c.21,400) with Dublin, supporting accessibility via active modes of travels for the communities located along the routes (including those in the Dublin suburbs). As such, the options will support accessibility to the services, facilities and amenities and job opportunities available in Dublin and to and from the communities along the route. In this respect an enhancement of accessibility by active travel modes will promote social inclusion and the quality of life of residents and support health and wellbeing. Option B will also link Kill (population c.3,348) and a number of smaller settlements, whilst Option A will also provide links for Sallins (population c.5,850). The tourism potential of the corridor has the potential to be better realised through the use of the Grand Canal through Option A. | = | = |
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 73 Naas to Dublin | A | B |
+| --- | --- | --- | --- |
 | Land and Soils | Option A: Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) and industrial or commercial units (artificial surfaces) in Naas and Dublin City and Suburbs and areas of pastures (agricultural areas) outside of Dublin as per CORINE 2018. Should the route primarily involve the reallocation of road / recreational amenity infrastructure, loss of land and loss of productive agricultural land is unlikely to be significant. Option B: Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) and industrial or commercial units (artificial surfaces) in Naas and Dublin City and Suburbs and areas of pastures (agricultural areas) outside of Dublin as per CORINE 2018. Should the route primarily involve the reallocation of road in an urban area, loss of land and loss of productive agricultural land is unlikely to be significant. | = | = |
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including the River Liffey, River Morell, River Camac, River Poddle and the Grand Canal. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the River Liffey, River Morell, Kill River, River Camac, River Dodder and the Grand Canal. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = |
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Naas and Dublin City and Suburbs. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
@@ -7941,7 +7873,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a house (Reg. No. 11811026), bridge (Reg. No. 119014060 and an outbuilding (Reg. No. 11204058). Given a part of the proposed corridor is located along a canal (Grand Canal), sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a standing stone (KD019-059), habitation site (KD020-027) and a house (Reg. No. 11217003). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option A is likely to perform more favourably in relation to this SEA theme, as it aligns along existing infrastructure (Royal Canal) and would rejuvenation and connect cultural heritage assets along this route. | 1 | 2 |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-##### **Table 74.** **Appraisal Relating to Corridor** **74 Celbridge to Dublin**
+##### Table 74. Appraisal Relating to Corridor 74 Celbridge to Dublin
 
 |  |  | Option | |
 | --- | --- | --- | --- |
@@ -7958,7 +7890,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 11207002) and (Reg. No. 11204052). Given a part of the proposed corridor is located along a canal (Grand Canal), sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a bridge (Reg. No. 11207002), ringfort (DU020-002) and a habitation site (DU021-023- ). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option A is likely to perform more favourably in relation to this SEA theme, as it aligns along existing infrastructure (Royal Canal) and would rejuvenation and connect cultural heritage assets along this route. | 1 | 2 |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-**Table 75.** **Appraisal Relating to Corridor** **75 Grand Canal Greenway**
+**Table 75. Appraisal Relating to Corridor 75 Grand Canal Greenway**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 75 Grand Canal Greenway | Impact |
 | --- | --- | --- |
@@ -7973,7 +7905,7 @@ More broadly, the corridor options will support active travel modes, which are m
 
 ![Figure B22: Map of corridor options 76, 77 and 78](assets/p421-f01.webp)
 
-**Table 76.** **Appraisal Relating to Corridor** **76 Dublin Port to Heuston Station via Connolly Station**
+**Table 76. Appraisal Relating to Corridor 76 Dublin Port to Heuston Station via Connolly Station**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 76 Dublin Port to Heuston Station via Connolly Station | Impact |
 | --- | --- | --- |
@@ -7991,7 +7923,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. |  |
 |  | More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-##### **Table 77.** **Appraisal Relating to Corridor** **77 Swords to Dublin**
+##### Table 77. Appraisal Relating to Corridor 77 Swords to Dublin
 
 |  |  |  | Option |  |
 | --- | --- | --- | --- | --- |
@@ -8002,14 +7934,12 @@ More broadly, the corridor options will support active travel modes, which are m
 | Water | Option A: Several watercourses occur along the route of the proposed corridor, including the River Liffey, Tolka River, Sluice River and the Mayne River. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option B: Several watercourses occur along the route of the proposed corridor, including the River Liffey, Royal Canal, Tolka Estuary, Santry River, Mayne River and the Gaybrooks Stream. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. Option C: Several watercourses occur along the route of the proposed corridor, including the River Liffey, Tolka River and the River Ward. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. | = | = | = |
 | Air Quality | Options A & B & C: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Swords and Dublin City and Suburbs. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. The corridor options may cross (and potentially negatively / positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | = | = | = |
-
 |  |  | | | Option |
-| --- | --- | --- | --- | --- |
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 77 Swords to Dublin | A | B | C |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a house (Reg. No. 11349004) and a structure (DU011-154). Option B: A range of cultural heritage assets are present within the proposed corridor, such as a statue (Reg. No. 50120134) and a bridge (DU018-006). Option C: A range of cultural heritage assets are present within the proposed corridor, such as a habitation site (DU018-020833-) and a bridge (DU018-002). The development of these cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along theses proposed corridors. | = | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = | = |
 
-**Table 78.** **Appraisal Relating to Corridor** **78 Swords to Malahide**
+**Table 78. Appraisal Relating to Corridor 78 Swords to Malahide**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 78 Swords to Malahide | Impact |
 | --- | --- | --- |
@@ -8024,7 +7954,7 @@ More broadly, the corridor options will support active travel modes, which are m
 
 ![Figure B23: Map of corridor options 79, 80, 81 and 82](assets/p426-f01.webp)
 
-**Table 79.** **Appraisal Relating to Corridor** **79 Navan to Swords**
+**Table 79. Appraisal Relating to Corridor 79 Navan to Swords**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -8046,7 +7976,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a church (ME025-036) and a field system (ME044-052). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a font (ME025-041001-0) and an enclosure (ME032-090). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-##### **Table 80.** **Appraisal Relating to Corridor** **80 Balbriggan to Swords**
+##### Table 80. Appraisal Relating to Corridor 80 Balbriggan to Swords
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -8067,7 +7997,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. |  |  |
 |  | More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-**Table 81.** **Appraisal Relating to Corridor** **81 Drogheda to Balbriggan**
+**Table 81. Appraisal Relating to Corridor 81 Drogheda to Balbriggan**
 
 |  |  | Option |  |
 | --- | --- | --- | --- |
@@ -8084,9 +8014,8 @@ More broadly, the corridor options will support active travel modes, which are m
 | n | Α | В |
 | --- | --- | --- |
 | h |  |  |
-|  |  |  |
 
-##### **SEA Theme** **Summary of the Potential Effects Associated with Corridor 81 Drogheda to Balbriggan** **A** **B** **Cultural** **Option A:** A range of cultural heritage assets are present within the proposed corridor, such
+##### **SEA Theme Summary of the Potential Effects Associated with Corridor 81 Drogheda to Balbriggan A B Cultural Option A:** A range of cultural heritage assets are present within the proposed corridor, such
 
 as an enclosure (ME028-059----) and a ring ditch (DU001-032----). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor.
 
@@ -8094,17 +8023,17 @@ as an enclosure (ME028-059----) and a ring ditch (DU001-032----). The developmen
 
 **Option B:** A range of cultural heritage assets are present within the proposed corridor, such as a fulacht fia (DU002-001006-) and a mound (DU002-003----).
 
-**=** **=**
+**= =**
 
 The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor.
 
 **Landscape** The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm if high quality design and layouts are integrated within subsequent schemes.
 
-**=** **=**
+**= =**
 
 More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape.
 
-**Table 82.** **Appraisal Relating to Corridor** **82 Navan to Drogheda**
+**Table 82. Appraisal Relating to Corridor 82 Navan to Drogheda**
 
 |  |  |  | Option |  |
 | --- | --- | --- | --- | --- |
@@ -8129,14 +8058,14 @@ More broadly, the corridor options will support active travel modes, which are m
 
 ![Figure B24: Map of corridor options 83, 84 and 85](assets/p434-f01.webp)
 
-**Table 83.** **Appraisal Relating to Corridor** **83 Dundalk to Drogheda**
+**Table 83. Appraisal Relating to Corridor 83 Dundalk to Drogheda**
 
-|  |  | | |  |
+|  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 83 Dundalk to Drogheda | A | B | C |
 | Biodiversity | Option A: A number of designated sites occur within the corridor, including four SACs, two SPA and five pNHA/NHAs. These include the Boyne Estuary SPA, Boyne Coast and Estuary SAC and pNHA, River Boyne and River Blackwater SAC, Clogher Head SAC and pNHA, and Dundalk Bay SAC, SPA and pNHA. The designated sites and the key sensitivities associated with the designations would need to be considered further when determining the final route during scheme development. Land take requirements are not known at this stage; however, Option A would potentially traverse along existing road infrastructure. Option B: A number of designated sites occur within the corridor, including one SAC, one SPA and four pNHA/NHAs. These include the River Boyne and River Blackwater SAC and SPA, Boyne River Islands pNHA, Ardee Cutaway Bog pNHA. The designated sites and the key sensitivities associated with the designations would need to be considered further when determining the final route during scheme development. Land take requirements are not known at this stage; however, Option B would potentially traverses along existing road infrastructure. Option C: A number of designated sites occur within the corridor, including four SACs, two SPAs and five pNHA/NHAs. These include the Boyne Estuary SPA, Boyne Coast and Estuary SAC and pNHA, River Boyne and River Blackwater SAC, and Dundalk Bay SAC, SPA and pNHA. The designated sites and the key sensitivities associated with the designation would need to be considered further when determining the final route during scheme development. Land take requirements are not known at this stage; however, Option C would potentially traverses along existing road infrastructure and through areas of greenfield. | 2 | 1 | 3 |
 
-**SEA Theme** **Summary of the Potential Effects Associated with Corridor 83 Dundalk to**  **Drogheda** **A** **B** **C** **Population**  **and Human**  **Health** The corridor options would link Dundalk (population c.39,000) with Drogheda (population c.40,950). Option A and C would link Castlebellingham-Kilsaran (population c.1,126), Clogherhead (population c.2,145) and Termonfeckin (population c.1,580), whilst Option B would link the two towns with Ardee (population c.4,928), Dunleer (population c.1,820) and Tullyallen (1,550). The corridor options would support an enhancement of accessibility to services and facilities in the settlements by active travel modes, promoting social inclusion and the quality of life of residents and supporting health and wellbeing. The corridor options also have the potential to bring benefits for the visitor economy along the corridor and support community vitality. Option C, given the corridor option follows the coastline, may do more to support the visitor economy and sustainable tourism. **2** **3** **1** **Land and**  **Soils** **Option A:** Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) and industrial or commercial units (artificial surfaces) in Dundalk, Clogherhead and Drogheda and areas of pastures (agricultural areas), non-irrigated arable land (agricultural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road, loss of land and loss of productive agricultural land is unlikely to be significant. **Option B:** Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) and industrial or commercial units (artificial surfaces) in Dundalk, Louth, Ardee, Dunleer and Drogheda and areas of pastures (agricultural areas) and non-irrigated arable land (agricultural areas) and mixed forest (forest and semi-natural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road, loss of land and loss of productive agricultural land is unlikely to be significant. **Option C:** Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) and industrial or commercial units (artificial surfaces) in Dundalk, Clogherhead and Drogheda and areas of pastures (agricultural areas), sport and leisure facilities (artificial surfaces), mixed forest (forest and semi-natural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road, loss of land and loss of productive agricultural land is unlikely to be significant. = = = **Water** **Option A:** Several watercourses occur along the route of the proposed corridor, including the Ramparts River, River Fane, River Glyde, River Slieveboy, Termonfeckin Stream and the Boyne Estuary. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. **Option B:** Several watercourses occur along the route of the proposed corridor, including the Ramparts River, River Fane, River Glyde, River Dee, River White, River Boyne and the Boyne Estuary. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. **Option C:** Several watercourses occur along the route of the proposed corridor, including the Ramparts River, River Fane, River Glyde, River Slieveboy, Termonfeckin Stream, River Tullyskar and the Boyne Estuary. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. **=** **=** **=** **Air Quality Options A & B & C:** The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Dundalk and Drogheda. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. **=** **=** **=** **Climate**  **Change** The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. **=** **=** **=**
+**SEA Theme Summary of the Potential Effects Associated with Corridor 83 Dundalk to Drogheda <sup>A</sup> <sup>B</sup> <sup>C</sup> Population and Human Health** The corridor options would link Dundalk (population c.39,000) with Drogheda (population c.40,950). Option A and C would link Castlebellingham-Kilsaran (population c.1,126), Clogherhead (population c.2,145) and Termonfeckin (population c.1,580), whilst Option B would link the two towns with Ardee (population c.4,928), Dunleer (population c.1,820) and Tullyallen (1,550). The corridor options would support an enhancement of accessibility to services and facilities in the settlements by active travel modes, promoting social inclusion and the quality of life of residents and supporting health and wellbeing. The corridor options also have the potential to bring benefits for the visitor economy along the corridor and support community vitality. Option C, given the corridor option follows the coastline, may do more to support the visitor economy and sustainable tourism. **2 3 1 Land and Soils Option A:** Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) and industrial or commercial units (artificial surfaces) in Dundalk, Clogherhead and Drogheda and areas of pastures (agricultural areas), non-irrigated arable land (agricultural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road, loss of land and loss of productive agricultural land is unlikely to be significant. **Option B:** Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) and industrial or commercial units (artificial surfaces) in Dundalk, Louth, Ardee, Dunleer and Drogheda and areas of pastures (agricultural areas) and non-irrigated arable land (agricultural areas) and mixed forest (forest and semi-natural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road, loss of land and loss of productive agricultural land is unlikely to be significant. **Option C:** Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) and industrial or commercial units (artificial surfaces) in Dundalk, Clogherhead and Drogheda and areas of pastures (agricultural areas), sport and leisure facilities (artificial surfaces), mixed forest (forest and semi-natural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road, loss of land and loss of productive agricultural land is unlikely to be significant. = = = **Water Option A:** Several watercourses occur along the route of the proposed corridor, including the Ramparts River, River Fane, River Glyde, River Slieveboy, Termonfeckin Stream and the Boyne Estuary. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. **Option B:** Several watercourses occur along the route of the proposed corridor, including the Ramparts River, River Fane, River Glyde, River Dee, River White, River Boyne and the Boyne Estuary. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. **Option C:** Several watercourses occur along the route of the proposed corridor, including the Ramparts River, River Fane, River Glyde, River Slieveboy, Termonfeckin Stream, River Tullyskar and the Boyne Estuary. The WFD status of these watercourses ranges between 'good' and 'poor' during the 2013-2018 monitoring period. The watercourses within the proposed corridor ranges from 'at risk' to 'under review'. **= = = Air Quality Options A & B & C:** The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Dundalk and Drogheda. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. **= = = Climate Change** The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. **= = =**
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8144,7 +8073,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a house (Reg. No. 13826016) and a mound (LH019-011). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a road / track (LH017-013) and ritual site (LH021-003002-). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option C: A range of cultural heritage assets are present within the proposed corridor, such as a church (LH019-006001-) and a field system LH019-038). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. | = | = | = |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = | = |
 
-##### **Table 84.** **Appraisal Relating to Corridor** **84 Cavan to Navan**
+##### Table 84. Appraisal Relating to Corridor 84 Cavan to Navan
 
 |  |  | Option | |
 | --- | --- | --- | --- |
@@ -8163,7 +8092,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. |  |  |
 | More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
-##### **Table 85.** **Appraisal Relating to Corridor** **85 Longford to Cavan**
+##### Table 85. Appraisal Relating to Corridor 85 Longford to Cavan
 
 |  |  |  | Option |  |
 | --- | --- | --- | --- | --- |
@@ -8191,7 +8120,7 @@ More broadly, the corridor options will support active travel modes, which are m
 
 ![Figure B25: Map of corridor option 86](assets/p441-f01.webp)
 
-**Table 86.** **Appraisal Relating to Corridor** **86 Armagh to Cavan**
+**Table 86. Appraisal Relating to Corridor 86 Armagh to Cavan**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 86 Armagh to Cavan | Impact |
 | --- | --- | --- |
@@ -8209,7 +8138,7 @@ More broadly, the corridor options will support active travel modes, which are m
 
 ![Figure B26: Map of corridor options 87, 88, 89 and 90](assets/p443-f01.webp)
 
-**Table 87.** **Appraisal Relating to Corridor** **87 Dundalk to Monaghan**
+**Table 87. Appraisal Relating to Corridor 87 Dundalk to Monaghan**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 87 Dundalk to Monaghan | Impact |
 | --- | --- | --- |
@@ -8226,7 +8155,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a sweathouse (LH006-112) and a bridge (Reg. No. 41402903). Given part of the proposed corridor is located along a railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 88.** **Appraisal Relating to Corridor** **88 Dundalk to Armagh**
+**Table 88. Appraisal Relating to Corridor 88 Dundalk to Armagh**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 88 Dundalk to Armagh | Impact |
 | --- | --- | --- |
@@ -8239,7 +8168,7 @@ More broadly, the corridor options will support active travel modes, which are m
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as a ringfort (MO028-022) and an enclosure (MO028-023). Given part of the proposed corridor is located along a railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-**Table 89.** **Appraisal Relating to Corridor** **89 Dundalk to Carrickmacross**
+**Table 89. Appraisal Relating to Corridor 89 Dundalk to Carrickmacross**
 
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 89 Dundalk to Carrickmacross | Impact |
 | --- | --- | --- |
@@ -8252,11 +8181,10 @@ More broadly, the corridor options will support active travel modes, which are m
 | Cultural Heritage | A range of cultural heritage assets are present within the proposed corridor, such as an enclosure (MO029-027) and a bridge (Reg. No. 41403117). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. | Uncertain |
 | Landscape | The proposed corridor, given it is likely to follow existing transport infrastructure, is unlikely to lead to significant impacts on landscape character. It also offers opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the implementation of the corridor will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor also offers opportunities to support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape in the vicinity of the corridor. | Positive |
 
-##### **Table 90.** **Appraisal Relating to Corridor** **90 Newry to Dundalk**
+##### Table 90. Appraisal Relating to Corridor 90 Newry to Dundalk
 
-|  | | | |
-| --- | --- | --- | --- |
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 90 Newry to Dundalk | A | B |
+| --- | --- | --- | --- |
 | Biodiversity | Option A: A number of designated sites occur within the corridor, including two SACs, one SPA, three pNHA/NHAs and four ASSIs (Area of Special Scientific Interest). These include the Dundalk Bay SAC, SPA and pNHA, Carlingford Mountain SAC and pNHA, Carlingford Lough ASSI, Ring of Gullion ASSI and Ravensdale Plantation pNHA. The designated sites and the key sensitivities associated with the designations would need to be considered further when determining the final route during scheme development. Land take requirements are not known at this stage; however it is anticipated the route would utilise existing infrastructure where practicable such as road infrastructure. Option B: A number of designated sites occur within the corridor, including three SACs, two SPAs, six pNHA/NHAs and five ASSI. These include Dundalk Bay SAC, SPA and pNHA, Carlingford Mountain SAC and pNHA, Liscarragh Marsh pNHA, Carlingford Lough SAC, SPA and pNHA, Carlingford Lough ASSI and Ring of Gullion ASSI. The designated sites and the key sensitivities associated with the designations would need to be considered further when determining the final route during scheme development. Land take requirements are not known at this stage; however, it is anticipated the route would utilise existing infrastructure where practicable such as road infrastructure. A section of the corridor follows a historic railway line route and could potentially traverse areas of greenfield. | 1 | 2 |
 | Population and Human Health | The corridor options would link Newry in Northern Ireland (population c.13,210) with Dundalk (population c.39,000). Option B would also link Carlingford (population c.1,445). The corridor options would support an enhancement of accessibility to services and facilities in the settlements by active travel modes, promoting social inclusion and the quality of life of residents and supporting health and wellbeing. The corridor options also have the potential to bring benefits for the visitor economy along the corridor and support community vitality. Given Option B links more communities, the option is likely to perform better than Option A in relation to this SEA theme. Option B also offers additional potential to make more of the visitor offer of the Cooley Peninsula and support sustainable tourism. | 2 | 1 |
 | Land and Soils | Option A: Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) in Dundalk, Dromad and Newry and areas of pastures (agricultural areas), non-irrigated arable land (agricultural areas) and coniferous forests (forest and semi-natural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road, loss of land and loss of productive agricultural land is unlikely to be significant. Should the route require land-take (from agriculture), the impact to likely to be significant / uncertain. Option B: Land use along the proposed corridor / within the area is variable and includes areas of urban fabric (artificial surfaces) in Dundalk and Carlingford and Newry and areas of pastures (agricultural areas), non-irrigated arable land (agricultural areas) and coniferous forests (forest and semi-natural areas) as per CORINE 2018. Should the route primarily involve the reallocation of road / historic railway line, loss of land and loss of productive agricultural land is unlikely to be significant. Option B is likely to perform more favourably in relation to this SEA theme as it aligns more along existing rail infrastructure and would require less land-take. | 2 | 1 |
@@ -8264,9 +8192,8 @@ More broadly, the corridor options will support active travel modes, which are m
 | Air Quality | Options A & B: The route occurs in an area considered to be of 'Good' air quality. The route will provide a safe cycle route between Dundalk and Newry. This will promote a modal shift to active modes of travel which will in turn support ongoing improvements to air quality in the area. | = | = |
 | Climate Change | The development of the corridor options as part of the NCN would promote a shift to active modes of travel from higher emission modes, including the private car. This will support a limitation of greenhouse gas emissions from transport. Option B, given it links an additional settlement (Carlingford), will however bring additional benefits in relation to this element of climate change mitigation. The corridor options may cross (and potentially negatively/positively impact on) areas of flood risk. Whilst impacts on flood risk, and, more broadly, climate change adaptation, depends on the detailed route of the corridor and scheme design, there would be a need to ensure that the delivery of the corridor options supports the resilience of the local area to the potential effects of climate change. | 2 | 1 |
 
-|  | |  | |
-| --- | --- | --- | --- |
 | SEA Theme | Summary of the Potential Effects Associated with Corridor 90 Newry to Dundalk | A | B |
+| --- | --- | --- | --- |
 | Cultural Heritage | Option A: A range of cultural heritage assets are present within the proposed corridor, such as a metalworking site (LH007-127002-) and fulacht fia (LH007-128). The development of the cycle corridor offers the potential for the rejuvenation and enhanced enjoyment of cultural heritage assets. However, the proposed corridor also has the potential to impact on the setting of archaeological assets which occur along the proposed corridor. Option B: A range of cultural heritage assets are present within the proposed corridor, such as a midden (LH008-034) and a bridge (Reg. No. 13900806). Given part of the proposed corridor is located along a historic railway line, sensitive development of the corridor as a cycle route offers the potential for the rejuvenation and enhanced enjoyment of this heritage asset. However, the proposed corridor also has the potential to impact on the setting of other cultural heritage assets (e.g., archaeological remains) which may occur along the proposed corridor. Option B is the preferred option for cultural heritage, as it aligns along existing infrastructure (railway) and would rejuvenation and connect cultural heritage assets along this route. | 2 | 1 |
 | Landscape | The corridor options, given they largely follow existing transport corridors, are unlikely to lead to significant impacts on landscape character. They also offer opportunities to enhance the quality of the public realm, if high quality design and layouts are integrated within subsequent schemes. More broadly, the corridor options will support active travel modes, which are modes of transport with limited impacts on landscape character. Through promoting active travel modes, the corridor options will also support an enhanced understanding and enjoyment of the special qualities and intrinsic character of the landscape. | = | = |
 
@@ -8278,7 +8205,7 @@ T: +353 1 238 3100 aecom.com
 
 #### Appendix H
 
-#### **SEA Adoption Statement**
+#### SEA Adoption Statement
 
 ![](assets/p451-f01.webp)
 
@@ -8294,8 +8221,6 @@ T: +353 1 238 3100 aecom.com
 | Revision | Revision date | Details | Authorized | Name | Position |
 | --- | --- | --- | --- | --- | --- |
 | V1.0 | 28th July 2022 | (Draft) Final | 28th July 2022 | Nick Chisholm-Batten | Associate Director |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
 
 Prepared for:
 
@@ -8311,7 +8236,7 @@ T: +353 1 238 3100 aecom.com
 
 This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use of our client (the "Client") in accordance with generally accepted consultancy principles, the budget for fees and the terms of reference agreed between AECOM and the Client. Any information provided by third parties and referred to herein has not been checked or verified by AECOM, unless otherwise expressly stated in the document. No third party may rely upon this document without the prior and express written agreement of AECOM.
 
-#### **Table of Contents**
+#### Table of Contents
 
 | 1. |  | Introduction | 1 |
 | --- | --- | --- | --- |
@@ -8341,23 +8266,21 @@ This document has been prepared by AECOM Ireland Limited ("AECOM") for sole use 
 |  | 5.3 | Targets | 23 |
 |  | 5.4 | Sources, Reporting and Frequency | 23 |
 |  |  | Appendix A Summary of Scoping Submissions | 27 |
-|  |  |  |  |
-|  |  |  |  |
 |  | Tables |  |  |
 |  |  | Table 3.1: Summary of SEA Environmental Report Submissions | 10 |
 |  |  | Table 5.1: Targets, Indicators and Sources | 24 |
 
 *This page is intentionally blank.*
 
-#### **1.** **Introduction**
+#### 1. Introduction
 
-#### **1.1** **Introduction and Legislative Context**
+##### 1.1 Introduction and Legislative Context
 
 This is the Strategic Environmental Assessment (SEA) Adoption Statement for the National Cycle Network (NCN) Plan (referred to hereafter as the 'NCN Plan').
 
 Strategic environmental assessment (SEA) is a process for evaluating, at the earliest appropriate stage, the likely environmental effects of implementing a Plan or other strategic action in order to ensure that environmental considerations are appropriately addressed in the decision-making process both during the preparation and prior to adoption of a plan.
 
-The *European Directive (2001/42/EC) on the Assessment of the Effects of Certain Plans and*  *Programmes on the Environment* (the 'SEA Directive') was transposed into national legislation by:
+The *European Directive (2001/42/EC) on the Assessment of the Effects of Certain Plans and Programmes on the Environment* (the 'SEA Directive') was transposed into national legislation by:
 
 - European Communities (EC) (Environmental Assessment of Certain Plans and Programmes) Regulations 2004 (S.I. No. 435 of 2004); and
 - Planning and Development (Strategic Environmental Assessment) Regulations 2004 (S.I. No. 436 of 2004).
@@ -8367,15 +8290,15 @@ These regulations were subsequently amended by the:
 - EC (Environmental Assessment of Certain Plans and Programmes) (Amendment) Regulations, 2011 (S.I. No. 200 of 2011); and
 - Planning and Development (Strategic Environmental Assessment) (Amendment) Regulations, 2011 (S.I. No. 201 of 2011).
 
-Schedule 2 (9) of S.I. No. 435 of 2004 highlights that an SEA "*shall be carried out for all plans*  *and programmes…which are prepared for agriculture, forestry, fisheries, energy,* industry*,*  *transport, waste management, water management, telecommunications and tourism, and*  *which set the framework for future development consent of projects listed in Annexes I and II*  *to the Environmental Impact Assessment Directiv*e"1 . The SEA for the NCN Plan has therefore been undertaken to meet the requirements of S.I. No. 435 of 2004 (as amended).
+Schedule 2 (9) of S.I. No. 435 of 2004 highlights that an SEA "*shall be carried out for all plans and programmes…which are prepared for agriculture, forestry, fisheries, energy,* industry*, transport, waste management, water management, telecommunications and tourism, and which set the framework for future development consent of projects listed in Annexes I and II to the Environmental Impact Assessment Directiv*e"<sup>1</sup> . The SEA for the NCN Plan has therefore been undertaken to meet the requirements of S.I. No. 435 of 2004 (as amended).
 
 The legislation requires that the plan-making authority must make available an SEA Adoption Statement summarising how the SEA and SEA consultations have been taken into account in the making of the Plan. In addition, the plan-making authority has to detail the reasons for choosing the plan or programme as adopted, in the light of the other reasonable alternatives dealt with, and the measures decided concerning monitoring.
 
-1 Section 9(1) of S.I. No. 435 of 2004 as amended by S.I. No. 200 of 2011
+<sup>1</sup> Section 9(1) of S.I. No. 435 of 2004 as amended by S.I. No. 200 of 2011
 
 This SEA Adoption Statement is a reflective document that looks back on the SEA process, what has been achieved and it also sets out what monitoring will be done in the future.
 
-#### **1.2** **Content of the SEA Adoption** **Statement**
+##### 1.2 Content of the SEA Adoption Statement
 
 The main purpose of an SEA Adoption Statement is to document how environmental considerations and the views of statutory consultees and other submissions, and observations received during the consultation phases have been taken into account during the preparation of the final Plan and the arrangements put in place for monitoring.
 
@@ -8383,18 +8306,18 @@ The SEA Adoption Statement is described in Article 9 of the SEA Directive as a s
 
 The SEA Adoption Statement is required to include the following information:
 
-- a) How environmental considerations have been integrated into the Plan (**Section** **2**);
-- b) How the Environmental Report, submissions and observations made to the planning authority and any transboundary consultations (where relevant) have been taken into account during the preparation of the Plan (**Section** **3**);
-- c) The reasons for choosing the Plan, as adopted, in the light of the other reasonable alternatives dealt with (**Section** **4**); and
-- d) The measures decided upon to monitor the significant environmental effects of implementation of the Plan (**Section** **5**).
+- a) How environmental considerations have been integrated into the Plan (**Section 2**);
+- b) How the Environmental Report, submissions and observations made to the planning authority and any transboundary consultations (where relevant) have been taken into account during the preparation of the Plan (**Section 3**);
+- c) The reasons for choosing the Plan, as adopted, in the light of the other reasonable alternatives dealt with (**Section 4**); and
+- d) The measures decided upon to monitor the significant environmental effects of implementation of the Plan (**Section 5**).
 
 On adoption of the National Cycle Network Plan the authority (Transport Infrastructure Ireland (TII)) is required under Section 13I of the Planning and Development (Strategic Environmental Assessment) Regulations 2004 (S.I. No. 436 of 2004) as amended, to make this SEA Statement available to the '*environmental authorities'* and the public.
 
-#### **1.3** **Implications of SEA for the Plan**
+##### 1.3 Implications of SEA for the Plan
 
 An SEA Screening Report was prepared by AECOM for the NCN Plan in November 2021. The screening sought to determine whether the full SEA process was required for the NCN Plan. The report concluded the following:
 
-"... *the plan is likely to set the framework for subsequent plans and projects which have the*  *potential for significant effects on the environment. This includes, potentially, plans*  *requiring an SEA process or projects requiring an EIA process. For this reason, it is*  *concluded that a full SEA process is required to accompany the NCN Plan"*
+"... *the plan is likely to set the framework for subsequent plans and projects which have the potential for significant effects on the environment. This includes, potentially, plans requiring an SEA process or projects requiring an EIA process. For this reason, it is concluded that a full SEA process is required to accompany the NCN Plan"*
 
 The SEA was subsequently undertaken, with the findings of the SEA process being presented in the SEA Environmental Report, which accompanied the draft NCN Plan for public consultation (May 2022).
 
@@ -8415,7 +8338,7 @@ Environmental considerations were integrated into the NCN Plan through:
 
 - Responses to consultation.
 - Communication of environmental sensitivities throughout the SEA process.
-- Appropriate Assessment2.
+- Appropriate Assessment<sup>2</sup>.
 - Consideration of alternatives.
 - Integration of individual measures into the NCN Plan (i.e., SEA and AA).
 
@@ -8432,71 +8355,71 @@ The 'environmental authorities' identified by the SEA Regulations, were issued t
 
 As the NCN Plan has the potential to affect the environment in Northern Ireland, transboundary consultation was also undertaken with the main environmental authority in Northern Ireland:
 
-• Department of Agriculture, Environment and Rural Affairs (DAERA): Northern Ireland Environment Agency (NIEA)3.
+• Department of Agriculture, Environment and Rural Affairs (DAERA): Northern Ireland Environment Agency (NIEA)<sup>3</sup>.
 
-The Draft NCN Plan and SEA Environmental Report were made available for consultation, alongside consultation on the draft NCN Plan4. The SEA environmental authorities, as well as
+The Draft NCN Plan and SEA Environmental Report were made available for consultation, alongside consultation on the draft NCN Plan<sup>4</sup>. The SEA environmental authorities, as well as
 
-2 A Stage 2 Appropriate Assessment (AA) has been undertaken alongside the preparation of the Plan.
+<sup>2</sup> A Stage 2 Appropriate Assessment (AA) has been undertaken alongside the preparation of the Plan.
 
-3 A submission was also received from Department for Communities (DfC): Historic Environment Division (HED).
+<sup>3</sup> A submission was also received from Department for Communities (DfC): Historic Environment Division (HED).
 
-4 Website for the NCN Plan Consultation available at: <a href="https://ncn.consultation.ai/">https://ncn.consultation.ai/</a>
+<sup>4</sup> Website for the NCN Plan Consultation available at: <a href="https://ncn.consultation.ai/">https://ncn.consultation.ai/</a>
 
 the relevant transboundary authority, were notified so that they may make a submission or observation in relation to the SEA Environmental Report and / or the draft NCN Plan.
 
 Details of the submissions made during the SEA Scoping Report and draft NCN Plan and / or the SEA Environmental Report while on public display is provided in Section 3.2 and Section 3.3 respectively.
 
-#### **2.3** **Communication** **of Environmental Sensitivities** **Throughout the SEA process**
+##### 2.3 Communication of Environmental Sensitivities Throughout the SEA process
 
 Environmental considerations were integrated into the draft NCN Plan before it was placed on public display. Individual environmental sensitivities that were considered by the SEA and considered by the Transport team, included the following:
 
 - Biodiversity European sites (Special Areas of Conservation and Special Protection Areas).
 - Biodiversity other ecological designations.
 - Land Corine Land Cover.
-- Soils SIS5 National Soils.
+- Soils SIS<sup>5</sup> National Soils.
 - Surface water WFD river waterbody status 2013-2018.
 - Air quality Air Quality Index for Health (AQIH).
 - Cultural heritage.
 
-#### **2.3.1** **Appropriate Assessment** **(AA)**
+###### 2.3.1 Appropriate Assessment (AA)
 
 Under the EU Habitats Directive Member States are required to ensure the protection, conservation, and management of the habitats and species of conservation in all European sites.
 
-The draft NCN Plan has undergone AA screening during its preparation and an AA Screening was prepared. The conclusion of the AA Screening6 was:
+The draft NCN Plan has undergone AA screening during its preparation and an AA Screening was prepared. The conclusion of the AA Screening<sup>6</sup> was:
 
-*"At this strategic stage these corridors are intentionally wide to enable detailed design work*  *to be undertaken to capture the most appropriate route.*
+*"At this strategic stage these corridors are intentionally wide to enable detailed design work to be undertaken to capture the most appropriate route.*
 
-*Given this is and the multiple potential impacts associated with constructing new or*  *updating existing cycle routes, it is impossible to draw a conclusion of 'no likely significant*  *effect' in relation to the NCN Plan. Therefore, it is necessary to proceed to the next stage*
+*Given this is and the multiple potential impacts associated with constructing new or updating existing cycle routes, it is impossible to draw a conclusion of 'no likely significant effect' in relation to the NCN Plan. Therefore, it is necessary to proceed to the next stage*
 
-5 Soil Information System
+<sup>5</sup> Soil Information System
 
-6 AECOM (2022).
+<sup>6</sup> AECOM (2022).
 
-*of Appropriate Assessment. All potential NCN route corridors are screened in for the*  *Appropriate Assessment."*
+*of Appropriate Assessment. All potential NCN route corridors are screened in for the Appropriate Assessment."*
 
 The draft NCN Plan was then subject to a "Stage 2 AA" as required by Article 6(3) of the Habitats Directive (92/43/EEC) and a Natura Impact Report (NIR) was prepared and placed on public display.
 
 The preparation of the draft NCN Plan, SEA and AA has taken place concurrently and the findings of the AA have informed both the Plan and the SEA. The NIR concluded:
 
-*"Given the flexibility of design of the proposed cycle routes and with the addition of*  *recommendations made, it can be concluded that the NCN would not have an adverse*  *effect on European sites alone."*
+*"Given the flexibility of design of the proposed cycle routes and with the addition of recommendations made, it can be concluded that the NCN would not have an adverse effect on European sites alone."*
 
-*"Additionally, an in-combination assessment was also undertaken of relevant plans and*  *projects… …it can be concluded that the NCN Plan and the proposed cycle routes would*  *not have an adverse effect on the integrity of European sites, either alone or in-combination*  *with other plans and projects*." [**Hold Point -** **TBC**]
+*"Additionally, an in-combination assessment was also undertaken of relevant plans and projects… …it can be concluded that the NCN Plan and the proposed cycle routes would not have an adverse effect on the integrity of European sites, either alone or in-combination with other plans and projects*." [**Hold Point - TBC**]
 
-#### **2.4** **Consideration of Alternatives**
+##### 2.4 Consideration of Alternatives
 
 Consideration of the environmental effects arising from a variety of different alternatives for the NCN Plan (Section 4.3) has contributed towards the protection and management of the environment within the NCN Plan.
 
-#### **2.5** **Integration of Individual Measures into the NCN Plan**
+##### 2.5 Integration of Individual Measures into the NCN Plan
 
 The SEA and AA processes that have been undertaken alongside the preparation of the NCN Plan. These processes have brought about changes to the emerging NCN Plan, which will support the avoidance and mitigation of potential negative effects during the Plan's implementation. **Table 5.1** sets out the proposed monitoring programme for the SEA.
 
-#### **3.** **Environmental Report and** **Submissions** **/** **Observations**
+#### 3. Environmental Report and Submissions / Observations
 
-#### **3.1** **Introduction**
+##### 3.1 Introduction
 
 This section details how both the SEA Environmental Report and submissions made to TII on the Environmental Report and SEA process have been taken into account during the preparation of the NCN Plan.
 
-#### **3.2** **Submissions on the SEA Scoping Report**
+##### 3.2 Submissions on the SEA Scoping Report
 
 SEA Scoping submissions were made by the following environmental authorities and transboundary consultees (Northern Ireland):
 
@@ -8506,7 +8429,7 @@ SEA Scoping submissions were made by the following environmental authorities and
 - Department of Agriculture, Environment and Rural Affairs (DAERA): Northern Ireland Environment Agency (NIEA).
 - Department for Communities (DfC): Historic Environment Division (HED).
 
-A submission from DECC7 was for the inclusion of the *Whole of Government Circular Economy*  *Strategy 2021**8* amongst the plans and policies referenced in the SEA.
+A submission from DECC<sup>7</sup> was for the inclusion of the *Whole of Government Circular Economy Strategy 2021<sup>8</sup>* amongst the plans and policies referenced in the SEA.
 
 A submission from **Geological Survey Ireland**, provided information and suggestions including the following topics that informed the preparation of the Draft NCN Plan and SEA:
 
@@ -8517,11 +8440,11 @@ A submission from **Geological Survey Ireland**, provided information and sugges
 
 A submission from the **Environmental Protection Agency** provided information and recommendations on the following:
 
-7 Environmental Protection and Circular Economy - Materials Management Divisions
+<sup>7</sup> Environmental Protection and Circular Economy - Materials Management Divisions
 
-8 Department of Environment, Climate and Communities (2021).
+<sup>8</sup> Department of Environment, Climate and Communities (2021).
 
-• *State of the Environment Report* *-* *Ireland's Environment 2020*, noting recommendations, key issues and challenges described in the report;
+• *State of the Environment Report - Ireland's Environment 2020*, noting recommendations, key issues and challenges described in the report;
 
 - the transition to a low carbon climate resilient economy and society;
 - the NCN Plan's commitment to monitoring, reviewing and reporting;
@@ -8531,7 +8454,7 @@ A submission from the **Environmental Protection Agency** provided information a
 - the scope of the SEA and the NCN Plan; and
 - available / useful guidance and resources for the SEA process.
 
-A submission from the **Northern Ireland Environment Agency****9** provided information and recommendations on the following:
+A submission from the **Northern Ireland Environment Agency<sup>9</sup>** provided information and recommendations on the following:
 
 - advise that transboundary issues are taken into account in the SEA Environmental Report;
 - the SEA should consider all potential impacts including those which may impact Northern Ireland (NI) both directly and indirectly;
@@ -8540,20 +8463,20 @@ A submission from the **Northern Ireland Environment Agency****9** provided info
 - data sets, information sources, web-links to use during the SEA process; and
 - comments from the Climate Change Unit, Drinking Water Inspectorate and the Water Management Unit.
 
-A submission from the **Historic Environment Division****10** provided information and suggestions on the following:
+A submission from the **Historic Environment Division<sup>10</sup>** provided information and suggestions on the following:
 
 - consideration and assessment of likely impacts on transboundary heritage assets will therefore be required in relation to this topic in the SEA Environmental Report;
 - cultural heritage assets on the border, which have the potential to be benefit from cycle routes;
 - opportunities to enhance understanding of local heritage along cycle routes; and
 - international conventions, legislation, regional strategies and policies.
 
-9 Department of Agriculture, Environment and Rural Affairs
+<sup>9</sup> Department of Agriculture, Environment and Rural Affairs
 
-10 Department for Communities
+<sup>10</sup> Department for Communities
 
 **Appendix A** presents a full summary of the submissions received from the environmental authorities and transboundary consultees at scoping stage.
 
-#### **3.3** **Submissions on the Draft NCN Plan and SEA** **Environmental Report**
+##### 3.3 Submissions on the Draft NCN Plan and SEA Environmental Report
 
 Submissions were made on the draft NCN Plan and accompanying draft SEA Environmental Report while on public display (May / June 2022). The Natura Impact Report (NIR) was also made available for public consultation. The submissions resulted in updates being made to the above reports. Submissions were received from the following environmental authorities:
 
@@ -8565,7 +8488,7 @@ Submissions were made on the draft NCN Plan and accompanying draft SEA Environme
 
 A number of submissions were also made by the public during this consultation period. Updates to the SEA Environmental Report were made to reflect comments received through these submissions and are detailed in **Table 3.1**.
 
-#### **3.4** **SEA Environmental Report**
+##### 3.4 SEA Environmental Report
 
 As previously noted, the draft NCN Plan, SEA Environmental Report and Natura Impact Report (NIR) were placed on public display. Recommendations / suggestions made during public consultation were considered by the Plan makers.
 
@@ -8573,15 +8496,15 @@ The SEA Environmental Report was updated to reflect comments made in consultatio
 
 TII have taken into account the findings of all relevant SEA outputs during the development of the NCN Plan and before the Plan was adopted. In this respect the SEA has formed an integral part of the evidence base for the NCN Plan.
 
-##### **Table 3.1: Summary of SEA Environmental** **Report** **Submissions**
+##### Table 3.1: Summary of SEA Environmental Report Submissions
 
 | Environmental |  |
 | --- | --- |
 | Authority |  |
 
-##### **Summary of Submission** **Response / Comment**
+##### Summary of Submission Response / Comment
 
-##### **Overview**
+##### Overview
 
 - The EPA recognises the importance of promoting and implementing a shift to more sustainable modes of transport, including cycling.
 - A key element of effective SEA is to ensure that the key environmental issues, mitigation measures and any recommendations from the SEA Environmental Report are integrated into the plan.
@@ -8589,7 +8512,7 @@ TII have taken into account the findings of all relevant SEA outputs during the 
 Comments are noted.
 
 - The SEA Environmental Report states that due to the high-level nature of the cycle corridors proposed for the NCN, it is not possible to propose specific mitigation measures for each corridor.
-- The SEA Environmental Report could refer to tiering in environmental assessments. EPA project "*Tiering in Environmental*  *Assessments"* and the associated guidance document with the research. Available at: https://www.epa.ie/publications/research/eparesearch-2030-reports/Research\_Report\_391.pdf
+- The SEA Environmental Report could refer to tiering in environmental assessments. EPA project "*Tiering in Environmental Assessments"* and the associated guidance document with the research. Available at: https://www.epa.ie/publications/research/eparesearch-2030-reports/Research\_Report\_391.pdf
 - Research identifies that SEAs and their associated plans should provide guidance, mitigation and monitoring recommendations for lower
 
 Suggestion for guidance has been considered for tiering in environmental assessments.
@@ -8598,7 +8521,7 @@ tier environmental assessments, *i.e*., environmental impact assessments (EIAs).
 
 ##### SEA ER updated.
 
-##### **General Comments**
+##### General Comments
 
 Review of Relevant Plans is now Chapter 3 of SEA ER.
 
@@ -8607,20 +8530,20 @@ Review of Relevant Plans is now Chapter 3 of SEA ER.
 
 Environmental Baseline is now Chapter 4 of SEA ER.
 
-##### **1.** **Environment** **Protection Agency** **(EPA)**
+#### 1. Environment Protection Agency (EPA)
 
-##### **Non-Technical Summary (NTS)**
+##### Non-Technical Summary (NTS)
 
 • In accordance with Schedule 2 of the S.I. No. 435 of 2001, as amended, the SEA ER should include a NTS. An NTS has been completed.
 
-##### **Scope / Geographical Coverage of the NCN Plan**
+##### Scope / Geographical Coverage of the NCN Plan
 
 ##### Key settlements and destinations for inclusion on the NCN were identified based on a range of criteria as part of the network development stage.
 
 - The NCN should take into account future projections of population growth, and in particular specific areas where it is expected that settlements will exceed 5,000 inhabitants within the lifetime of the plan.
 - Refer to the NPF and the RSES.
 
-##### **Alignment with Plans and Programmes**
+##### Alignment with Plans and Programmes
 
 - Ensure the NCN aligns with key relevant higher-level plans and programmes and is consistent with the relevant objectives and policy commitments including the Climate Action Plan 2021, the draft River Basin Management Plan 2022-2027.
 - The NCN must be consistent with the NPF (in particular NPO 22, 27 and 462) and the three RSES.
@@ -8634,27 +8557,27 @@ programmes.
 
 Suggestion for schematic is noted. This has been added to Section 2.2 of
 
-##### **Alignment with Plans and Programmes**
+##### Alignment with Plans and Programmes
 
 • The NCN and SEA should include a schematic showing the relevant plan hierarchy for EU and national transport related plans.
 
 the SEA ER.
 
-##### **Summary of Submission** **Response / Comment**
+##### Summary of Submission Response / Comment
 
-##### **Alignment with Plans and Programmes**
+##### Alignment with Plans and Programmes
 
 Suggestion for the UN Sustainable Development is noted. This has been added to Section 3.1.1 of the SEA ER.
 
 • EPA welcomes reference to the UN Sustainable Development Goals and recommends discussing the relevance of particular goals and their links with the NCN SEA.
 
-##### **Alignment with Plans and Programmes**
+##### Alignment with Plans and Programmes
 
 A policy review for the NCN Plan has been undertaken to assess alignment of the Plan with this plan.
 
 • The NCN Plan should take account of the National Biodiversity Action Plan which is currently under review
 
-##### **Relevant Aspects of Current State of the Environment**
+##### Relevant Aspects of Current State of the Environment
 
 Comment on potential hydromorphological is noted.
 
@@ -8665,14 +8588,14 @@ Comment on potential hydromorphological is noted.
 
 Section 4.6.3 of the SEA ER has been updated.
 
-##### **Relevant Aspects of Current State of the Environment**
+##### Relevant Aspects of Current State of the Environment
 
 Any development as a result of the Plan, will consider the long-term future impact on WQ, including hydromorphology and the WFD objectives.
 
 - Any developments associated with the NCN Plan, within the riparian zone of rivers and lakes should therefore carefully consider their long-term future impact on water quality and in particular hydromorphology, within this context.
 - The NCN should also ensure the wider WFD objectives are adhered to and not compromised during implementation.
 
-##### **SEA Objectives**
+##### SEA Objectives
 
 Suggestion for update of SEO is welcomed. Table 5.1 of the SEA ER has been updated.
 
@@ -8680,18 +8603,18 @@ Population and Human Health
 
 • The assessment question "*Promote the use of healthier modes of travel*?" could be amended to refer to the "...*use and benefits...".*
 
-##### **SEA Objectives**
+##### SEA Objectives
 
 ##### Suggestion for update of SEO is welcomed.
 
 Water
 
-- Amend objective to "*Protect, restore and where necessary improve and maintain water quality (surface waters and ground waters) to*  *meet the objectives of the Water Framework Directive*".
+- Amend objective to "*Protect, restore and where necessary improve and maintain water quality (surface waters and ground waters) to meet the objectives of the Water Framework Directive*".
 - Amend assessment question to "*minimising any hydromorphological impacts*".
 
 Table 5.1 of the SEA ER has been updated.
 
-##### **Alternatives**
+##### Alternatives
 
 The analysis has been considered by plan makers, including in light of consultation responses received on the NCN Plan.
 
@@ -8704,21 +8627,21 @@ The alternatives considered and preferred corridors were set out in the Environm
 
 The SEO and associated assessment questions have been used as a basis of the assessment but presented through the SEA themes to enhance the accessibility of reporting.
 
-##### **Summary of Submission** **Response / Comment**
+##### Summary of Submission Response / Comment
 
-##### **Mitigation**
+##### Mitigation
 
 The Plan will incorporate the environmental mitigation from the SEA ER into the final NCN Plan.
 
 • The examples of mitigation and enhancement measures proposed in Section 5.3 of the report could be incorporated into the NCN as a set of high-level environmental criteria to which projects developed under the NCN could adhere.
 
-##### **Mitigation**
+##### Mitigation
 
 The Plan will incorporate the environmental mitigation from the SEA ER into the final NCN Plan.
 
 • There is also merit in including a measure relating to promoting the co-benefits that could be gained for air quality, noise and greenhouse gas emissions as part of the shift to sustainable and active modes of travel.
 
-##### **Integration of SEA into the NCN**
+##### Integration of SEA into the NCN
 
 - The mitigation measures from the SEA Environmental Report should be incorporated into the NCN.
 - The SEA Environmental Report states that due to the high-level nature of the nature of the corridors proposed for the NCN, it is not possible to propose specific mitigation measures for each corridor. The SEA Environmental Report could refer to tiering in environmental assessments - "Tiering in Environmental Assessments" and the associated guidance document with the research.
@@ -8726,7 +8649,7 @@ The Plan will incorporate the environmental mitigation from the SEA ER into the 
 
 The Plan will incorporate the environmental mitigation from the SEA ER into the final NCN Plan.
 
-##### **Monitoring**
+##### Monitoring
 
 - Monitoring programme should be flexible to take account of specific environmental issues and unforeseen adverse impacts and deal with the possibility of cumulative effects.
 - Monitoring of positive and negative effects should be considered.
@@ -8735,7 +8658,7 @@ The Plan will incorporate the environmental mitigation from the SEA ER into the 
 
 ##### A monitoring programme has been set out in Section 5 of this SEA Adoption Statement.
 
-##### **Monitoring**
+##### Monitoring
 
 The Plan will include an implementation monitoring framework. Comment on the SEA-related monitoring is noted.
 
@@ -8743,13 +8666,13 @@ The Plan will include an implementation monitoring framework. Comment on the SEA
 - Align the NCN implementation, reporting and monitoring with environmental monitoring and reporting requirements under the SEA legislation.
 - Guidance on SEA-related monitoring is available on the EPA website.
 
-##### **Future amendments to the NCN Plan**
+##### Future amendments to the NCN Plan
 
 Future amendments to the Plan will be screened for likely significant environmental effects.
 
 • Future amendments to the NCN should be screened for likely significant environmental effects, using the same method of assessment applied.
 
-##### **SEA Statement** **–** **"Information on the Decision"**
+##### SEA Statement – "Information on the Decision"
 
 - Prepare an SEA Statement once NCN Plan is finalised including:
   - ─ How environmental considerations have been integrated;
@@ -8760,35 +8683,35 @@ Future amendments to the Plan will be screened for likely significant environmen
 
 ##### The SEA Statement has been prepared and is issued to the EA's with the Final NCN Plan.
 
-##### **The NCN Plan Comments**
+##### The NCN Plan Comments
 
 Comments are noted and have been incorporated into the Final NCN Plan.
 
 • Include a schematic outlining the hierarchy of relevant EU and national plans to which the NCN relates.
 
-**Summary of Submission** **Response / Comment**
+**Summary of Submission Response / Comment**
 
 - Include clarity on the lifespan of the plan will there be a review.
 - Consider aligning any proposed reviews of the plan with reviews of other relevant plans, e.g., Climate Action Plan.
 
-##### **Vision**
+##### Vision
 
 • The Plan should make reference to the targets in the Climate Action Plan 2021.
 
-##### **Peatlands and People LIFE project**
+##### Peatlands and People LIFE project
 
 • Consult with the project coordinators in relation to the development of the peatland's cycleways. https://peatlandsandpeople.ie/
 
-##### **Environmental Pressures**
+##### Environmental Pressures
 
 • The NCN would benefit from a more explicit explanation in terms of environmental pressures that it will address.
 
-##### **Integration of Environmental Assessments**
+##### Integration of Environmental Assessments
 
 - The NCN Plan would benefit from the inclusion of a section or chapter related to "Environmental Assessment" showing how the assessment process and the SEA recommendations have been integrated into the NCN.
 - Include clear commitments in the NCN to implement the recommendations and mitigation and monitoring measures identified in the SEA.
 
-##### **Monitoring and Implementation**
+##### Monitoring and Implementation
 
 - The NCN would benefit from the inclusion of a chapter relating to monitoring and implementation.
 - Set out how the NCN will be implemented and reviewed over its lifetime.
@@ -8797,7 +8720,7 @@ Comments are noted and have been incorporated into the Final NCN Plan.
 - Recommend aligning the implementation monitoring/reporting of the NCN with the environmental monitoring required under the SEA legislation.
 - The requirements for SEA and AA should also be considered in future reviews of the NCN.
 
-##### **Key Chapters**
+##### Key Chapters
 
 • Consult relevant chapters of Ireland's Environment - An Integrated Assessment 2020.
 
@@ -8815,7 +8738,7 @@ Comments are noted and have been incorporated into the Final NCN Plan.
 
 Comments on the SEA ER are noted.
 
-**2.** **Department for**  **Communities:**  **Historic**  **Environment**  **Division (HED)**
+**2. Department for Communities: Historic Environment Division (HED)**
 
 Comments are noted. Objectives of the NCN Plan include incorporating existing greenways, disused railways, canals, bypassed national roads, regional and local roads, long distance trails, as appropriate.
 
@@ -8842,44 +8765,44 @@ Comments are noted. Objectives of the NCN Plan include incorporating existing gr
 
 14
 
-##### **Summary of Submission** **Response / Comment**
+##### Summary of Submission Response / Comment
 
 • WMU consider it essential that associated trigger actions and interventions (including plan revisions where required) are undertaken if any unforeseen or adverse environmental effects to the aquatic environment are identified as a result of the Plan.
 
-##### **Drinking Water Inspectorate (DWI)**
+##### Drinking Water Inspectorate (DWI)
 
 The high-level strategic nature of the NCN Plan does not lend itself to assessment at this level of detail.
 
 • Although there is a mention of Protected Areas under the WFD, there is no discussion with respect to how these may be impacted and any relevant protection.
 
-##### **Drinking Water Inspectorate (DWI)**
+##### Drinking Water Inspectorate (DWI)
 
 - We would encourage consultation with Northern Ireland Water Limited to discuss the location of the Cycle Network to ensure there is negligible impact to drinking water protected areas.
 - This will be important with respect to the annual report on sustainable water a long term water strategy for Northern Ireland (2015 2040).
 
 The high-level strategic nature of the NCN Plan would not enable detailed discussions to take place on this basis.
 
-##### **Climate Change Mitigation Branch**
+##### Climate Change Mitigation Branch
 
 Suggestion to update reference is noted and this has been added to the SEA ER.
 
 • Revise recently passed Climate Change Bill (Northern Ireland) 2022.
 
-##### **Marine Plan Team (MPT)**
+##### Marine Plan Team (MPT)
 
 Comment has been noted.
 
 • It is noted that while the NCN Plan does not include specific or detailed routes, it does identify broad corridors through which interventions should be targeted.
 
-##### **Marine Plan Team (MPT)**
+##### Marine Plan Team (MPT)
 
-- **SEA ER** **–** the MPT were concerned not to see any corresponding information on relevant documents applicable to the immediately adjoining NI waters.
+- **SEA ER –** the MPT were concerned not to see any corresponding information on relevant documents applicable to the immediately adjoining NI waters.
 - The MPT would consider that by not including the relevant marine aspects within this iterative ER, then it appears that the opportunities for the marine area and potential associated transboundary issues have not been considered.
 - The MPT have reviewed the brief transboundary section on pg 98 and suggest it would have been beneficial to have had a more comprehensive section that specifically listed and analysed potential transboundary effects, whilst recognising the strategic level of the NCN Plan.
 
 Marine designations have been considered for the potential NCN corridors which may affect them.
 
-##### **Marine Plan Team (MPT)**
+##### Marine Plan Team (MPT)
 
 - Suggest that the following NI relevant legislation and plans are included:
   - ─ the Marine and Coastal Access Act 2009;
@@ -8889,7 +8812,7 @@ Marine designations have been considered for the potential NCN corridors which m
 
 ##### Suggestion to include list of NI legislation is noted and has been included in Table 3.4 of the SEA ER.
 
-##### **Marine Plan Team (MPT)**
+##### Marine Plan Team (MPT)
 
 Comments are on UK policy / plan is noted and these have been added to Section 3.4 of the SEA ER.
 
@@ -8921,7 +8844,7 @@ Suggestion for dataset is welcomed.
 
 16
 
-##### **Summary of Submission** **Response / Comment**
+##### Summary of Submission Response / Comment
 
 - ─ All cycleway developments arising or funded under the NCN plan will undergo a robust route selection process to ensure environmental constraints are avoided.
 - ─ All plans and projects arising or funded under the NCN plan will be informed by appropriate ecological expertise early in the process; from strategic planning, route selection to final project design and implementation.
@@ -8929,7 +8852,7 @@ Suggestion for dataset is welcomed.
 - ─ Where developments, arising from this NCN plan, do not require statutory Environmental Impact Assessment, impacts to biodiversity will be assessed by the preparation of a Ecological Impact Assessment (EcIA) Report which will inform the detailed design, construction and operation of the development.
 - All plans and projects arising or funded under the NCN plan will include measures to protect existing biodiversity features and to promote biodiversity enhancement.
 
-##### **Comments on the SEA Environmental Report**
+##### Comments on the SEA Environmental Report
 
 Due to the high-level nature of plan proposals are such that a scientific evaluation is not appropriate.
 
@@ -8939,13 +8862,13 @@ Due to the high-level nature of plan proposals are such that a scientific evalua
 
 A strategic level assessment which meets the requirements of the SEA Regulations has been undertaken, in recognition of the high-level nature of the NCN Plan.
 
-##### **Comments on the SEA Environmental Report**
+##### Comments on the SEA Environmental Report
 
 • It is noted within Section 5.3 Mitigation Measures of the ER that "given the high-level nature of the corridors proposed for the NCN, it is not possible to propose specific mitigation measures for each corridor. It is also not possible to propose specific enhancement measures." However, examples of mitigation and enhancement measures have been outlined in the ER and the Department recommends that these are integrated into the text of the final plan and wherever possible, are tailored for each of the proposed corridors so that if they are progressed at subsequent stages, they will be obliged to adopt the recommended mitigation stated in the adopted version of the NCN.
 
 Comment has been noted and mitigation measures have been incorporated into the Final NCN Plan.
 
-##### **Comments on the SEA Environmental Report**
+##### Comments on the SEA Environmental Report
 
 - An appraisal has been carried out for each of the identified 90 route corridors within **Appendix D:** Corridor options assessment tables. Impacts on European sites is described as being "uncertain". It is not clear why there is uncertainty as it would have been possible to list the types of impacts that could arise –based on an assumption that development could take place anywhere within the corridor.
 - It is recommended that the adopted Plan presents the preferred corridors and describes them fully in terms of the types of impacts that may arise and the appropriate strategic mitigation measures that will be employed at subsequent stages to avoid impacts on European sites.
@@ -8953,7 +8876,7 @@ Comment has been noted and mitigation measures have been incorporated into the F
 
 The high-level nature of plan proposals mean that effects are uncertain, especially with the precautionary principle applied.
 
-##### **Comments on the SEA Environmental Report**
+##### Comments on the SEA Environmental Report
 
 The SEA Statements outlines a recommended monitoring programme. A strategic level assessment which meets the requirements of the SEA Regulations has been undertaken, in
 
@@ -8963,13 +8886,13 @@ The SEA Statements outlines a recommended monitoring programme. A strategic leve
 | --- | --- |
 | Authority |  |
 
-##### **Summary of Submission** **Response / Comment**
+##### Summary of Submission Response / Comment
 
 recognition of the high-level nature of
 
 the NCN Plan.
 
-##### **Comments on the SEA Environmental Report**
+##### Comments on the SEA Environmental Report
 
 The assessment has taken a policy off approach given detailed measures will be worked up as detailed schemes progress and are developed.
 
@@ -8978,33 +8901,33 @@ The assessment has taken a policy off approach given detailed measures will be w
 
 The NCN Plan provides an appropriate framework for avoidance and mitigation measures related to biodiversity to be implemented at a lower level of the plan/project hierarchy.
 
-##### **Comments on the SEA Environmental Report**
+##### Comments on the SEA Environmental Report
 
 - Cycleways, if designed with appropriate biodiversity protection and enhancement measures, have the potential to benefit biodiversity and this is acknowledged in the ER.
 - The Department recommends that the adopted plan includes data relating to the preferred route corridor to identify how biodiversity will be protected and enhanced during plan implementation.
 
 ##### Comment has been noted.
 
-##### **Comments on the SEA Environmental Report**
+##### Comments on the SEA Environmental Report
 
 - Monitoring is an important step in the SEA process and a requirement under Article 10 of the Strategic Environmental Assessment (SEA) Directive 2001/42/EC.
 - The Department notes that the measures required to monitor the environmental effects of the NCN plan will be included within the SEA statement and are not currently available for observations.
 
 The SEA Adoption Statement includes monitoring measures in Section 5.
 
-##### **Comments on the SEA Environmental Report**
+##### Comments on the SEA Environmental Report
 
 The SEA Adoption Statement includes monitoring measures in Section 5
 
 • The Department recommends, when considering monitoring measures, that impacts to biodiversity, both in terms of biodiversity loss and biodiversity enhancement, are adequately measured.
 
-##### **Comments on the SEA Environmental Report**
+##### Comments on the SEA Environmental Report
 
 Comments on monitoring is noted. The SEA Adoption Statement includes Monitoring measures in Section 5.
 
 • A robust monitoring plan will ensure TII can meet its International, European and National obligations in relation to biodiversity and ensure there is no net contribution to biodiversity losses or deterioration due to plan implementation. The proposed monitoring programme must also include proposals for corrective actions that will be implemented if impacts to European sites are recorded arising from developments supported by the Plan.
 
-##### **Comments on likely significant effects on European sites**
+##### Comments on likely significant effects on European sites
 
 • The NPWS has provided comments on individual proposals for cycleway developments, many of which pass through or close to European sites. Some European sites are particularly vulnerable to the impacts of the construction and operation of cycleway developments due to their location, (e.g., European sites that cover river and coastal habitats) makes them attractive places to select as cycle routes.
 
@@ -9012,17 +8935,17 @@ An NIR has been prepared for the Plan.
 
 • The most recent NPWS, 2019, on European protected habitats and species in Ireland, identified recreational infrastructure and leisure activities as a substantial threat and pressure to a large number of European sites. Many of these European sites overlap with, or ecologically linked to, a number of proposed cycle corridors mapped within the Draft NCN plan and the SEA ER.
 
-##### **Summary of Submission** **Response / Comment**
+##### Summary of Submission Response / Comment
 
 • It is noted that, at the time of writing, the process of determining if the Draft NCN requires an appropriate assessment (AA) under the EU Habitats Directive has not been concluded.
 
-##### **Comments on likely significant effects on European sites**
+##### Comments on likely significant effects on European sites
 
 • The Department advises that where there are clearly identified locations for potential developments identified in a strategic plan (such as the proposed corridors) and where likely significant effects of those developments on European sites cannot be ruled out, then it is necessary to explore the proposed developments at a strategic stage in the form of an AA.
 
 An NIR has been prepared for the Plan.
 
-##### **Comments on likely significant effects on European sites**
+##### Comments on likely significant effects on European sites
 
 • The SEA ER has identified and mapped 90 route corridors which run across or adjacent to a large number of European sites. In the context of undertaking screening for AA the Department would like to reiterate the importance of TII applying the precautionary principal, i.e., if likely significant effects on any European site, either individually or in combination with other plans or projects, cannot be ruled out at the screening stage then the plan should subject to appropriate assessment.
 
@@ -9030,7 +8953,7 @@ An NIR has been prepared for the Plan.
 
 • This is particularly relevant to the outcome of the corridor options assessments presented in Appendix D of the ER where impacts on biodiversity are described as being "uncertain".
 
-##### **Comments on likely significant effects on European sites**
+##### Comments on likely significant effects on European sites
 
 • Some of these corridors may not be capable of passing the "AA test" at the project stage due to the sensitivities of the European sites through which they pass and therefore such considerations should be made at the strategic stage where other corridors are available to assess.
 
@@ -9038,35 +8961,35 @@ An NIR has been prepared for the Plan.
 
 • In cases where a preferred corridor may have adverse effects on the integrity of the European site but the proponent still wishes to progress it, it may only be given consent if none of the other alternative corridors are less damaging in terms of the European sites, as well as fulfilling the other strict tests listed under Article 6(4) of the EU Habitats Directive.
 
-##### **Comments on likely significant effects on European sites**
+##### Comments on likely significant effects on European sites
 
 • In Appendix D in the SEA ER, the corridor options assessment repeatedly states that "Any works within or adjacent to the designated sites could result in potential significant impacts" and "These designated sites and key sensitivities associated with the designations would need to be considered when determining the final route during scheme development", it is therefore, apparent that a risk of likely significant effects on European sites has already been identified (albeit as part of the SEA process) and therefore that the draft Plan will require an AA.
 
 An NIR has been prepared for the Plan.
 
-##### **Comments on likely significant effects on European sites**
+##### Comments on likely significant effects on European sites
 
 An NIR has been prepared for the Plan.
 
 • "NED are in agreement and welcome the completion of a Habitats Regulations Assessment (AA) in parallel to the SEA."
 
-##### **Comments on likely significant effects on European sites**
+##### Comments on likely significant effects on European sites
 
 • As stated above, we would welcome the opportunity to meet with you to discuss some of the point raised above and to discuss some of the ecological issues that have been encountered during the scrutiny of proposal cycle network developments across Ireland in the last few years.
 
 Comment has been noted.
 
-#### **4.** **Summary of Alternatives** **Considered**
+#### 4. Summary of Alternatives Considered
 
-#### **4.1** **Introduction**
+##### 4.1 Introduction
 
 Article 5 of the SEA Directive requires the consideration of reasonable alternatives, taking into account the objectives and the geographical scope of the plan or programme and the significant environmental effects of the alternatives proposed. Consideration and evaluation of the likely environmental consequences of alternative plan approaches is an important aspect of the SEA process.
 
-The SEA Regulations are not prescriptive about what constitutes a reasonable alternative, stating only that the Environmental Report should "*…identify, describe and evaluate the likely*  *significant effects on the environment of implementing the plan or programme…and*  *reasonable alternatives taking account of the objectives and the geographical scope of the*  *plan or programme.*"
+The SEA Regulations are not prescriptive about what constitutes a reasonable alternative, stating only that the Environmental Report should "*…identify, describe and evaluate the likely significant effects on the environment of implementing the plan or programme…and reasonable alternatives taking account of the objectives and the geographical scope of the plan or programme.*"
 
 The NCN Plan alternatives were subject to environmental assessment and the results of this can be found in Chapter 6 of the SEA ER.
 
-#### **4.2** **Limitations in Available Alternatives**
+##### 4.2 Limitations in Available Alternatives
 
 It is important to acknowledge the limitations of the approach undertaken for the assessment. These limitations relate to both the scope and coverage of the corridor options and the nature of the SEA process.
 
@@ -9078,9 +9001,9 @@ The following considerations apply to the assessment:
 
 incorporation of embedded mitigation measures there would likely be opportunities to reduce any potential significant negative impacts that may arise. In this respect the assessments of the corridor options do not seek to apply embedded mitigation which is likely to be required.
 
-#### **4.3** **Assessment of Reasonable Alternatives for the NCN** **Plan**
+##### 4.3 Assessment of Reasonable Alternatives for the NCN Plan
 
-This stage centred on fulfilling the key requirement of the SEA Directive: "*Where an*  *environmental assessment is required... an environmental report shall be prepared in which*  *the likely significant effects on the environment of implementing the plan or programme, and*  *reasonable alternatives taking into account the objectives and the geographical scope of the*  *plan or programme, are identified, described and evaluated*".
+This stage centred on fulfilling the key requirement of the SEA Directive: "*Where an environmental assessment is required... an environmental report shall be prepared in which the likely significant effects on the environment of implementing the plan or programme, and reasonable alternatives taking into account the objectives and the geographical scope of the plan or programme, are identified, described and evaluated*".
 
 A key focus during the development of the NCN Plan was on the establishment of broad corridors approximately 4km wide through which interventions should subsequently be targeted.
 
@@ -9090,17 +9013,17 @@ To support the consideration of these corridor options, the options were assesse
 
 The findings of the assessment of reasonable alternatives were then presented in the SEA Environmental Report, which accompanied consultation on the draft NCN Plan in May 2022.
 
-#### **4.4** **Summary** **of Evaluation of Alternatives**
+##### 4.4 Summary of Evaluation of Alternatives
 
 Section 6.5 of the SEA Environmental Report provides a summary of the evaluation of alternatives.
 
-#### **5.** **Monitoring** **Measures**
+#### 5. Monitoring Measures
 
-#### **5.1** **Introduction**
+##### 5.1 Introduction
 
 Article 10 of the SEA Directive 2001/42/EC requires that monitoring be carried out in order to identify early on any unforeseen adverse effects due to the implementation of the plan and to be able to undertake appropriate remedial action.
 
-This section details the measures that will be used in order to monitor the likely and potential significant effects of implementing the NCN Plan. It has been guided by EPA guidance, *Guidance on SEA Statements and Monitoring**11* .
+This section details the measures that will be used in order to monitor the likely and potential significant effects of implementing the NCN Plan. It has been guided by EPA guidance, *Guidance on SEA Statements and Monitoring<sup>11</sup>* .
 
 Monitoring is a key element of the effective implementation of a plan. Monitoring allows for cross checking of significant effects which may arise during the implementation stage of the plan against those predicted during the plan preparation stage. Monitoring shall be based on environmental objectives, target and indicators.
 
@@ -9110,17 +9033,17 @@ In this respect monitoring of the NCN Plan will be linked to its implementation 
 
 Both the positive and negative effects of the Plan on the environment are to be considered in the monitoring programme. If monitoring identifies a regular frequency of a negative significant environmental effect, then more frequent monitoring and reporting may be required to determine if remedial action is effective in addressing the negative effect.
 
-#### **5.2** **Indicators**
+##### 5.2 Indicators
 
 Monitoring is based around indicators which allow quantitative measures of trends and progress over time relating to the Strategic Environmental Objectives (SEOs) identified in the SEA Environmental Report and used in the evaluation. Indicators which measure changes in
 
-11 EPA (2020). *Guidance on SEA Statements and Monitoring.*
+<sup>11</sup> EPA (2020). *Guidance on SEA Statements and Monitoring.*
 
 the environment, especially changes which are critical in terms of environmental quality, for example water or air pollution levels.
 
 Environmental indicator assessment during monitoring can show positive / neutral impacts or negative impacts on the environment. Where an indicator value highlights a positive / neutral impact on the environment, it is likely that this element of the Plan is well defined with regard to the environment. Equally, where the Plan has a negative impact on the environment, it may be necessary to review the Plan or to take some other form of intervention. A list of recommended environmental indicators is provided in **Table 5.1**.
 
-#### **5.3** **Targets**
+##### 5.3 Targets
 
 Each indicator to be monitored is accompanied by target(s) which were identified with regard to the relevant strategic actions. Environmental indicators are used to track the process in achieving the targets. **Table 5.1** sets out the targets that have been recommended for monitoring the likely significant environmental effects of implementing the Plan, if unmitigated.
 
@@ -9128,7 +9051,7 @@ Monitoring is an ongoing process, and the programme allows for flexibility and t
 
 TII is responsible for the ongoing review of targets and indicators, collating existing relevant monitored data, the preparation of monitoring evaluation report(s), the publication of these reports and, if necessary, the carrying out of corrective action.
 
-#### **5.4** **Sources, Reporting** **and Frequency**
+##### 5.4 Sources, Reporting and Frequency
 
 Measurements for indicators generally come from existing monitoring sources. Existing monitoring sources include those maintained by the relevant authorities including the:
 
@@ -9138,7 +9061,7 @@ Measurements for indicators generally come from existing monitoring sources. Exi
 
 **Table 5.1** sets out the targets, indicators and sources that are recommended for monitoring the likely significant environmental effects of implementing the Plan. TII will be responsible for the ongoing review of indicators and targets.
 
-**Table 5.1: Targets, Indicators** **and** **Sources**
+**Table 5.1: Targets, Indicators and Sources**
 
 | SEA Theme | Targets | Indicators | Sources and Frequency (if available) |
 | --- | --- | --- | --- |
@@ -9171,37 +9094,34 @@ Measurements for indicators generally come from existing monitoring sources. Exi
 |  | Sustainable transport | Cycle infrastructure | • Climate Change Committee |
 | Cultural | No unauthorised adverse effects on archaeological heritage resulting from implementation of the Strategy | Percentage of entries to the Record of Monuments and Places protected from significant adverse effects arising from the Strategy | National Monument Services (NMS) / Record of Monuments and Places NIAH Heritage Ireland Local Authorities |
 | Heritage | Ensure that the cultural heritage of the Plan is maintained and protected from damage or deterioration | Number of archaeological sites investigated/ number of planning applications screened |
-
-| SEA Theme | Targets | Indicators | Sources and Frequency (if available) |
-| --- | --- | --- | --- |
 |  | Protecting Built Heritage | Number of additions / deletions / amendments to RPS Number of ACA's adopted Number of Buildings at Risk files opened / closed | • County and City Development Plan Reporting (relevant to cultural heritage) • EPA • NIEA • NI Heritage • Built Heritage at Risk in Northern Ireland • Historic Environment Division (HED |
 | Landscape and Visual | Minimise impacts on landscape and townscape | Minimise impacts on landscape and townscape | • EPA • CORINE mapping resurvey (every c. 5 years) • County and City Development Plan Reporting (relevant to landscape) • National Landscape Strategy • NIEA • DAERA - Landscape Character of Northern Ireland |
 
-#### **Appendix A** **Summary of Scoping Submissions**
+#### Appendix A Summary of Scoping Submissions
 
 **Table 1: Summary of Scoping Submissions**
 
-##### **Environmental Authority Summary of Submission** **Response / Comment** **1. Department of** **Environment, Climate** **and Communications** **(DECC).** **(Environmental** **Protection and Circular** **Economy –** **Materials** **Management Divisions)** • To include the Whole of Government Circular Economy Strategy 2022-2023 amongst the plans, policies referenced. Strategy considered within the assessment. Specific comments are noted and addressed. Strategy has been considered and incorporated into the SEA Environmental Report as appropriate. **2. Geological Survey** **Ireland under DECC** • GSI recommend using these various data sets, when conducting the EIAR, SEA, planning and scoping processes. Use of our data or maps should be attributed correctly to 'Geological Survey Ireland' (GSI). • GSI would encourage use of and reference to our datasets. • A list of our publicly available datasets that may be useful to the environmental assessment and planning process. • GSI recommend that you review this list and refer to any datasets you consider relevant to your assessment. **Geoheritage** • GSI welcome reference to our audited and unaudited geological heritage sites in Section 5.6.4.1 'Geological Heritage', of the draft SEA Report. • Important geological and geomorphological sites throughout the country for designation as geological NHAs (Natural Heritage Areas). Addressed by the Geoheritage Programme in GSI. • Currently 27 local authority areas have completed geological heritage audits, and a further three are currently under way, (Limerick, Cork County and Cork City), creating an almost national level of audited sites. Completed audits for other counties and local authority areas can be viewed on the Map viewer. **Culture and Tourism** • Geoparks have bolstered tourism in various parts of Ireland and helped to increase its levels in areas that were previously not as popular with tourists. We would encourage TII to develop the promotion of the geological value of sites close to cycle infrastructure. **Groundwater** • GSI has completed Groundwater Protection Schemes (GWPSs) in partnership with Local Authorities, and there is now national coverage of GWPS mapping. GSI recommend using the groundwater maps on the Map viewer. • GWClimate is a groundwater monitoring and modelling project. This data may be useful in relation to Flood Risk Assessment (FRA) and management plans. Maps and data are available on the Map viewer. • GSI has completed Groundwater Protection Schemes (GWPSs). **Geological Mapping** Suggestions for datasources and guidelines and comments have been taken into account and considered through the assessment stages.
+##### **Environmental Authority Summary of Submission Response / Comment 1. Department of Environment, Climate and Communications (DECC). (Environmental Protection and Circular Economy – Materials Management Divisions)** • To include the Whole of Government Circular Economy Strategy 2022-2023 amongst the plans, policies referenced. Strategy considered within the assessment. Specific comments are noted and addressed. Strategy has been considered and incorporated into the SEA Environmental Report as appropriate. **2. Geological Survey Ireland under DECC** • GSI recommend using these various data sets, when conducting the EIAR, SEA, planning and scoping processes. Use of our data or maps should be attributed correctly to 'Geological Survey Ireland' (GSI). • GSI would encourage use of and reference to our datasets. • A list of our publicly available datasets that may be useful to the environmental assessment and planning process. • GSI recommend that you review this list and refer to any datasets you consider relevant to your assessment. **Geoheritage** • GSI welcome reference to our audited and unaudited geological heritage sites in Section 5.6.4.1 'Geological Heritage', of the draft SEA Report. • Important geological and geomorphological sites throughout the country for designation as geological NHAs (Natural Heritage Areas). Addressed by the Geoheritage Programme in GSI. • Currently 27 local authority areas have completed geological heritage audits, and a further three are currently under way, (Limerick, Cork County and Cork City), creating an almost national level of audited sites. Completed audits for other counties and local authority areas can be viewed on the Map viewer. **Culture and Tourism** • Geoparks have bolstered tourism in various parts of Ireland and helped to increase its levels in areas that were previously not as popular with tourists. We would encourage TII to develop the promotion of the geological value of sites close to cycle infrastructure. **Groundwater** • GSI has completed Groundwater Protection Schemes (GWPSs) in partnership with Local Authorities, and there is now national coverage of GWPS mapping. GSI recommend using the groundwater maps on the Map viewer. • GWClimate is a groundwater monitoring and modelling project. This data may be useful in relation to Flood Risk Assessment (FRA) and management plans. Maps and data are available on the Map viewer. • GSI has completed Groundwater Protection Schemes (GWPSs). **Geological Mapping** Suggestions for datasources and guidelines and comments have been taken into account and considered through the assessment stages.
 
-##### **Environmental Authority Summary of Submission** **Response / Comment**
+##### Environmental Authority Summary of Submission Response / Comment
 
 - GSI maintains online datasets of bedrock and subsoils geological mapping that are reliable and accessible.
 - GSI would encourage the use this data.
 - Information on the bedrock and Quaternary 3D models of Dublin is available.
 - Information and download instructions for the Quaternary 3D model of Cork is available.
 
-##### **Geotechnical Database Resources**
+##### Geotechnical Database Resources
 
 - GSI encourage the use of the national geotechnical database and viewer as part of any baseline geological assessment of the proposed development as it can provide invaluable baseline data for the region or vicinity of proposed development areas.
 - This information may be beneficial and cost saving for any site-specific investigations that may be designed as part of any cycle infrastructure development projects.
 
-##### **Geohazards**
+##### Geohazards
 
 - GSI recommend that geohazards be taken into consideration, especially when developing areas where these risks are prevalent, and we encourage the use of our data when doing so.
 - GSI has information available on landslides in Ireland via the National Landslide Database and Landslide Susceptibility Map.
 - GSI has engaged in a national project on Groundwater Flooding. The data from this project may be useful in relation to Flood Risk Assessment (FRA) and management plans.
 
-##### **Natural Resources (Minerals/Aggregates)**
+##### Natural Resources (Minerals/Aggregates)
 
 - GSI highlights the consideration of mineral resources and potential resources as a material asset which should be explicitly recognised within the environmental assessment process.
 - GSI provides data, maps, interpretations and advice on matters related to minerals, their use and their development.
@@ -9209,51 +9129,51 @@ Measurements for indicators generally come from existing monitoring sources. Exi
 - GSI would recommend use of the Aggregate Potential Mapping viewer to identify areas of High to Very High source aggregate potential within the area.
 - GSI would recommend use of our data and mapping viewers to identify and ensure that natural resources used in the proposed cycle infrastructure development projects are sustainably sourced from properly recognised and licensed facilities, and that consideration of future resource sterilization is considered.
 
-##### **Geochemistry of Soils, Surface Waters and Sediments**
+##### Geochemistry of Soils, Surface Waters and Sediments
 
 - GSI note reference to potential issues to land, soil and geology in Section 5.6.6, and recommend use of the following datasets that may be of benefit.
 - GSI provides baseline geochemistry data for Ireland as part of the Tellus programme. Baseline geochemistry data can be used to assess the chemical status of soil and water at a regional scale and to support the assessment of existing or potential impacts of human activity on environmental chemical quality.
 - At present, mapping consists of the border, western and midland regions. Data is available at https://www.gsi.ie/enie/data-and-maps/Pages/Geochemistry.aspx . This page also hosts urban geochemistry mapping (Dublin SURGE
 
-##### **Environmental Authority Summary of Submission** **Response / Comment**
+##### Environmental Authority Summary of Submission Response / Comment
 
 project), Geochemical Mapping of Agricultural and Grazing Land Soil of Europe (GEMAS) and lithogeochemistry (rock geochemistry) from southeast Ireland datasets. Geological Survey Ireland and partners are undertaking applied geochemistry projects to provide data for agriculture (Terra Soil), waste soil characterisation (Geochemically Appropriate Levels for Soil Recovery Facilities) and mineral exploration (Mineral Prospectivity Mapping).
 
-##### **Historic Mines**
+##### Historic Mines
 
 - The EPA, GSI and the former Exploration & Mining Division undertook a joint project entitled "Historic Mine Site Inventory and Risk Characterisation (HMS - IRC)". This project carried out detailed site investigations and characterisation on priority historic mine sites in the country.
 - A final report and a GIS geodatabase was produced on completion of the project. The project provides an understanding of the impacts of historic mining sites in Ireland and their status at the time of the study. Reports and maps are available.
 
-##### **Marine and Coastal Unit**
+##### Marine and Coastal Unit
 
 - GSI Marine and Coastal Unit in partnership with the Marine Institute, jointly manages INFOMAR, Ireland's national marine mapping programme; providing key baseline data for Ireland's marine sector.
 - Of particular interest to tourism is the extensive database of shipwrecks mapped by the INFOMAR programme.
 - GSI recommend use of our Marine and Coastal Unit datasets available on our website and Map Viewer.
 - The Marine and Coastal Unit also participate in coastal change projects such as CHERISH (Climate, Heritage and Environments of Reefs, Islands, and Headlands) and are undertaking mapping in areas such as coastal vulnerability and coastal erosion. Further information is available.
 
-##### **Coastal Vulnerability Index**
+##### Coastal Vulnerability Index
 
 - GSI is undertaking a new coastal vulnerability mapping initiative.
 - Maps produced provide an insight into the relative susceptibility of the Irish coast to adverse impacts of sea-level rise through the use of a Coastal Vulnerability Index (CVI). Currently the project is being carried out on the east coast and will be rolled out nationally.
 
-##### **Physiographic Units**
+##### Physiographic Units
 
 - Physiographic Units are cartographic representations of the broad-scale physical landscape of a region.
 - They are valuable for regional land-use planning, and in studies of the influence of physical landscape on the ecological environment.
 - This map is produced in support of the actions to be implemented in National Landscape Strategy for Ireland 2015- 2025.
 - Physiographic Units map data can be viewed online under the Physiographic Units tab on the online Map Viewer.
 
-##### **Guidelines**
+##### Guidelines
 
 The following guidelines may also be of assistance:
 
-• Institute of Geologists of Ireland, 2013. *Guidelines for the Preparation of the Soils, Geology and Hydrogeology*  *Chapters of Geology in Environmental Impact Statements*.
+• Institute of Geologists of Ireland, 2013. *Guidelines for the Preparation of the Soils, Geology and Hydrogeology Chapters of Geology in Environmental Impact Statements*.
 
-##### **Environmental Authority Summary of Submission** **Response / Comment**
+##### Environmental Authority Summary of Submission Response / Comment
 
-• National Roads Authority, 2009. *Guidelines on Procedures for Assessment and Treatment of Geology, Hydrology and*  *Hydrogeology for National Road Schemes*.
+• National Roads Authority, 2009. *Guidelines on Procedures for Assessment and Treatment of Geology, Hydrology and Hydrogeology for National Road Schemes*.
 
-##### **Other Comments**
+##### Other Comments
 
 - Should development go ahead, GSI would much appreciate a copy of reports detailing any site investigations carried out.
 - The data would be added to GSI's national database of site investigation boreholes, implemented to provide a better service to the civil engineering sector.
@@ -9268,14 +9188,14 @@ State of the Environment Report has been reviewed and information included in th
 
 The monitoring programme for the SEA process will be developed following consultation on the NCN Plan and set out in the SEA Adoption Statement.
 
-##### **State of the Environment Report –** **Ireland's Environment 2020**
+##### State of the Environment Report – Ireland's Environment 2020
 
 - In preparing the Plan and SEA, the recommendations, key issues and challenges described within our State of the Environment Report Ireland's Environment – An Integrated Assessment 2020 (EPA, 2020) should be considered, in preparing the Plan and SEA as relevant and appropriate.
 - Chapter 11 Environment and Transport. A sustainable mobility transformation is required, with the next decade crucial, whereby necessary journeys are made by sustainable modes such as walking, cycling and public transport, followed by using electric vehicles where unavoidable. Shifting to these modes is an essential part of a sustainable and climate-neutral transition for the transport sector.
 - Chapter 14 Environment, Health and Wellbeing. Providing health-promoting environments is an essential requirement for healthy, thriving and inclusive communities. Providing integrated health-promoting environments in urban planning can promote more active travel, reduce air pollution through the use of fewer private vehicles, act as quiet areas buffered from environmental noise and improve the physical and mental health of those cycling.
 - Other chapters in the report relating to Air Quality (Chapter 3) and Noise (Chapter 4) may also be useful to consider in the preparation of the SEA.
 
-##### **3. Environmental** **Protection Agency (EPA)**
+#### 3. Environmental Protection Agency (EPA)
 
 Limitations of the assessment process have been acknowledged in the Environmental Report.
 
@@ -9283,25 +9203,25 @@ Policy and plan review and baseline information has been updated to reflect comm
 
 Other comments have been considered in preparation of the Environmental Report and undertaking of the assessments.
 
-##### **Transition to a low carbon climate resilient economy and society.** **Monitoring, Review & Reporting:**
+##### Transition to a low carbon climate resilient economy and society. Monitoring, Review & Reporting:
 
 • The Plan should include a commitment to implement the environmental monitoring programme and associated reporting. It would be useful to include a separate section on 'Monitoring, Review and Reporting' within the Plan, setting out the provisions for monitoring and reporting on the implementation of the Plan and any periodic reviews of
 
-##### **Environmental Authority Summary of Submission** **Response / Comment**
+##### Environmental Authority Summary of Submission Response / Comment
 
 the Plan. There may be merits in aligning the periodic reviews of the Plan with existing cyclical reporting e.g., Ireland's Environment, National Planning Framework, etc.
 
 - In between review periods for the Plan, we recommend that Plan-related implementation reports are published annually, or biennially, as appropriate. We recommend aligning this Plan related monitoring / reporting with the environmental monitoring required under the SEA legislation.
 - The SEA-related monitoring should address positive, negative and cumulative effects where they are likely to occur and should include provision for on-going review to facilitate an early response to any environmental issues that may arise.
-- The Environmental Report should specify the monitoring frequency and responsibilities and include provisions for reporting on the monitoring. To avoid duplication in data collection, the same indicators should be used for the planrelated and SEA-related monitoring where possible.
+- The Environmental Report should specify the monitoring frequency and responsibilities and include provisions for reporting on the monitoring. To avoid duplication in data collection, the same indicators should be used for the plan-related and SEA-related monitoring where possible.
 
-##### **Data & Knowledge Gaps**
+##### Data & Knowledge Gaps
 
 • The Plan should identify any significant data and knowledge gaps, include commitments to help address these on a priority basis during the implementation phase of the Plan.
 
-##### **Alignment with** **other key plans and programmes**
+##### Alignment with other key plans and programmes
 
-- We recommend including schematics in the Plan and SEA Environmental Report, showing the links and key interrelationships with other key relevant national, regional, sectoral and environmental plans.
+- We recommend including schematics in the Plan and SEA Environmental Report, showing the links and key inter-relationships with other key relevant national, regional, sectoral and environmental plans.
 - The relevant objectives and policy commitments of the NPF, RSES should be aligned with and considered, as appropriate. In particular, the Plan should take account of the National Strategic objective in the NPF on Sustainable Mobility where investment will be made to progressively put in place sustainable alternatives to those currently available. Furthermore, the Plan should show clear connectivity between the objectives and goals of other national, regional and local transport strategies, e.g. metropolitan area transport strategies.
 - List of plans / programmes included in scoping report should be reviewed to ensure that it does not include legislation that has been revoked or previous versions of plans, e.g. All Ireland Pollinator Plan, River Basin Management Plan.
 - In addition to the plans and programmes listed, it may also be useful to consider the following in the SEA:
@@ -9315,9 +9235,9 @@ the Plan. There may be merits in aligning the periodic reviews of the Plan with 
   - ─ WHO Global Air Quality Guidelines 2021.
   - ─ Urban Transport Related Air Pollution (UTRAP) Working Group.
 
-##### **Research**
+##### Research
 
-**Environmental Authority Summary of Submission** **Response / Comment**
+**Environmental Authority Summary of Submission Response / Comment**
 
 • Department of Transport - Demand Management Study, 2021.
 
@@ -9329,29 +9249,29 @@ the Plan. There may be merits in aligning the periodic reviews of the Plan with 
 - Eco-Health: Ecosystem Benefits of Greenspace for Health.
   - ─ The Eco-Health project seeks to inform public health and spatial planning policy and the important interlinkages between environmental quality and health and well-being.
 
-##### **Commitment** **Biodiversity**
+##### Commitment Biodiversity
 
 • The Plan should integrate available habitat mapping and take account of important green infrastructure/ecological corridors in the Plan area. A commitment should be included to protect designated national and European sites in implementing the Plan. Aspects such as recognising the need to control and manage the potential spread of invasive species should also be considered. Additionally, the National Biodiversity Action Plan and All-Island Pollinator Plan should be integrated into the Plan.
 
-##### **Scope of the SEA**
+##### Scope of the SEA
 
 • The Plan should clearly set out the scope, remit and implementation related elements of the Plan. These will have implications for the SEA, in terms of guiding the level of assessment applicable at the appropriate level for the Plan. Where it is envisaged that measures proposed in the Plan will be implemented via other plans, which themselves have been or will be subject to SEA, this should be explained in the Environmental Report and taken into account in the assessment.
 
-##### **Available Guidance** **& Resources**
+##### Available Guidance & Resources
 
 - SEA process guidance and checklists.
 - Inventory of spatial datasets relevant to SEA.
 - Topic specific SEA guidance (including *Good practice guidance on Cumulative Effects Assessment* (EPA, 2020), *Guidance on SEA Statements and Monitoring* (EPA, 2020), *Integrating climatic factors into SEA* (EPA, 2019), *Developing and Assessing Alternatives in SEA* (EPA, 2015), and *Integrated Biodiversity Impact Assessment* (EPA, 2012)).
 - Environmental Sensitivity Mapping (ESM) Webtool. Available at: www.enviromap.ie
 
-##### **Environmental Authority Summary of Submission** **Response / Comment**
+##### Environmental Authority Summary of Submission Response / Comment
 
 - EPA SEA Search and Reporting Tool. Available at: https://gis.epa.ie/EPAMaps/SEA
 - EPA WFD Application. Available at: www.Catchments.ie.
 - EPA AA Geo Tool. Available at: https://gis.epa.ie/EPAMaps/AAGeoTool
 - DAERA would like the SEA Environmental Report to contain a clear statement indicating the opinion about whether or not the implementation of the of the strategy is likely to have a significant effect on Northern Ireland, in combination with any identified measures envisaged to prevent, reduce and as fully as possible offset any significant adverse effects on the environment.
 
-##### **Natural Environment Division** **(NED)** **Comments**
+##### Natural Environment Division (NED) Comments
 
 - NIEA NED works to ensure that Northern Ireland's special natural environment, including its flora and fauna and landscapes, is conserved, enhanced and managed for the benefit of this and future generations, thereby contributing to sustainable development.
 - We note that it is proposed to integrate the network with NI as appropriate and that some of the broadly identified corridors will reach the border with NI and may have potential to have an effect on NI. Transboundary issues don't appear to have been highlighted specifically within the scoping report.
@@ -9365,15 +9285,15 @@ the Plan. There may be merits in aligning the periodic reviews of the Plan with 
 
 Additional information relating to Northern Ireland's environment has been included, including baseline information. Transboundary effects have been assessed and presented in the Environmental Report. Data sources have been considered through updates to the baseline information relating to Northern Ireland.
 
-**4. Department of**  **Agriculture,**
+**4. Department of Agriculture,**
 
-**Environment and Rural**  **Affairs (DAERA):**
+**Environment and Rural Affairs (DAERA):**
 
-**Northern Ireland**  **Environment Agency**  **(NIEA)**
+**Northern Ireland Environment Agency (NIEA)**
 
 Comments related to AA have been noted and fed back to AA team.
 
-##### **Data Worth Considering**
+##### Data Worth Considering
 
 - The Wildlife (NI) Order 1985 (as amended).
 - Wildlife and Natural Environment Act (NI) 2011.
@@ -9382,7 +9302,7 @@ Comments related to AA have been noted and fed back to AA team.
 
 34
 
-**Environmental Authority Summary of Submission** **Response / Comment**
+**Environmental Authority Summary of Submission Response / Comment**
 
 - The Planning (Environmental Impact Assessment) Regulations (Northern Ireland) 2017.
 - The Strategic Planning Policy Statement (SPPS) for Northern Ireland.
@@ -9393,32 +9313,32 @@ Comments related to AA have been noted and fed back to AA team.
 - The Draft Green Growth Strategy.
 - Northern Ireland Energy Strategy 2050.
 
-##### **Other useful information sources**
+##### Other useful information sources
 
 - NI State of the Environment Reports: https://www.daera-ni.gov.uk/publications/state-environment-report-2013
 - NI Environmental Statistics Reports: https://www.daera-ni.gov.uk/articles/northern-ireland-environmental-statisticsreport
 
-##### **Other Relevant Web-Links**
+##### Other Relevant Web-Links
 
 - Designated Scientific Sites: www.daera-ni.gov.uk/landing-pages/protected-areas
 - Regional Landscape Character Map viewer: https://www.daera-ni.gov.uk/services/regional-landscape-characterareas-map-viewer
 - DAERA map browser for NI protected sites and known priority habitat: www.daera-ni.gov.uk/services/naturalenvironment-map-viewer
 
-##### **Natural Environment Datasets**
+##### Natural Environment Datasets
 
 - www.daera-ni.gov.uk/articles/download-digital-datasets
 - AA should refer to the status of habitats and species in the relevant reports available on the JNCC website as follows: UK Article 17 report for the Habitats Directive https://jncc.gov.uk/our-work/article-17-habitats-directive-report-2019/ and the UK Article 12 report for the Birds Directive https://jncc.gov.uk/our-work/european-reporting/#birds-directivereporting
 - Please note following the decision of the United Kingdom to leave the European Union, the collective term of "Natura 2000" sites the network of European protected sites are known as "National Site Network" sites within NI.
 
-##### **Climate Change Unit comments**
+##### Climate Change Unit comments
 
 • Climate Change Mitigation Branch refers the Transport Infrastructure Ireland to the requirements laid out within the UK Climate Change Committee's (CCC) Sixth Carbon Budget publication. Link: https://www.theccc.org.uk/publication/sixth-carbon-budget/
 
-##### **Environmental Authority Summary of Submission** **Response / Comment**
+##### Environmental Authority Summary of Submission Response / Comment
 
 • The CCC recently published its UK Climate Risk Independent Assessment 2021 which identifies the risk and opportunities posed by CC over the next five years. A summary for NI: https://www.ukclimaterisk.org/independentassessment-ccra3/national-summaries/
 
-##### **Drinking Water Inspectorate Comments**
+##### Drinking Water Inspectorate Comments
 
 - We are appreciative of the consideration given to Article 7 of the WFD: areas designated for the abstraction of water intended for human consumption. Consultation with the NI primary water undertaker (Northern Ireland Water Ltd (NI Water)) is routinely encouraged as the nationwide basins are utilised by NI Water to provide the public supply of water. Consideration should be given to the location of any infrastructure and protection of Drinking Water Protected Areas.
 - If public drinking sources could be impacted, mitigation actions must be provided to ensure quality / sufficiency of supply.
@@ -9426,11 +9346,11 @@ Comments related to AA have been noted and fed back to AA team.
 - Furthermore, a development must not impact on either the quality or sufficiency of a private water supply, and mitigation measures must be put in place, where required, in the protection of such drinking water supplies. Quality standards for private supplies in Ireland are detailed in European Communities (Drinking Water) Regulations 2014 (S.I. 122 of 2014) which is already included in the scoping document. For works which extend to NI, The Private Water Supplies Regulations (Northern Ireland) 2017 regulate the water quality.
 - Dependent on the scale, type, location and the potential impacts the proposal may have on such supplies the developer should, if appropriate, undertake a scoping exercise to determine the location of any private water supplies. Details on undertaking a search for potential private water supplies in NI available at: Drinking Water Inspectorate Viewer (daera-ni.gov.uk)
 
-##### **Water Management Unit Comments**
+##### Water Management Unit Comments
 
 - The SEA should consider all transboundary issues, including the potential disturbance to/impact on NI / ROI migratory / mobile species such as salmon, for example within the Lough Melvin Special Area of Conservation which lies within both NI and the ROI. Such species rely and can be impacted upon water quality and water resource issues.
 - Cross border river basins require special attention as ecological functionality cross jurisdictional boundaries. The SEA should consider all potential impacts including those which may impact NI both directly and indirectly.
-- **5. Department for**  **Communities (DfC):** **Historic Environment**  **Division (HED)**
+- **5. Department for Communities (DfC): Historic Environment Division (HED)**
 - HED operate via a Service Level Agreement with colleagues in DAERA in relation to SEA. HED welcomes that cultural heritage has been scoped in for assessment, and that the plan proposals seek to integrate with existing and proposed cycling infrastructure in NI. Consideration and assessment of likely impacts on transboundary heritage assets will therefore be required in relation to this topic in the Environmental Report.
 - A large number of heritage assets predate the border itself and some, which have the potential to be utilized as cycle routes, such as canals, disused railways etc. The transboundary qualities such as the inter-relationships of sites, buildings and places and the potential effects with regard to impacts on their settings and the understanding and the experience of them should also be considered.
 - HED welcomes the intent of the plan to make the historic environment more accessible to the public through sustainable transport means. Given the proposals will involve development of routes within predominantly rural areas,
@@ -9439,7 +9359,7 @@ Comments on transboundary elements noted.
 
 Comments on reuse and rejuvenation of heritage assets noted and opportunities to enhance understanding of the historic environment considered throughout the assessment.
 
-##### **Environmental Authority Summary of Submission** **Response / Comment**
+##### Environmental Authority Summary of Submission Response / Comment
 
 opportunities to conserve or reuse heritage assets, e.g., industrial or vernacular buildings/ structures as ancillary facilities for cyclists would serve to meet Cultural Heritage Objectives outlined in 5.10.7. Opportunities to enhance understanding of local heritage along cycle routes e.g., through information points, signage etc.
 
@@ -9447,19 +9367,19 @@ Additional policies and plans included in context review.
 
 • Acknowledging the NCN plan will identify, at a strategic-level, key corridors for interventions and set the framework for subsequent plans and projects which have the potential for significant effects on transboundary cultural heritage, the relevant international conventions.
 
-##### **International Conventions**
+##### International Conventions
 
 - Convention for the Protection of the Architectural Heritage of Europe (Granada, 1985).
 - Convention for the Protection of the Archaeological Heritage of Europe (Valletta, 1992).
 
-##### **Legislation**
+##### Legislation
 
 - Fisheries Act 2020.
 - Planning Act (Northern Ireland) 2011.
 - Historic Monuments and Archaeological Objects (Northern Ireland) Order 1995.
 - Protection of Wrecks Act 1973.
 
-##### **Regional Strategies and policies**
+##### Regional Strategies and policies
 
 - Regional Development Strategy 2035 (infrastructure-ni.gov.uk) Spatial strategy for NI.
 - Archaeology 2030 A Strategic Approach for Northern Ireland (niheritagedelivers.org).
@@ -9473,7 +9393,7 @@ aecom.com
 
 #### Appendix I
 
-#### **Natura Impact Statement**
+#### Natura Impact Statement
 
 ![](assets/p494-f01.webp)
 
@@ -9503,7 +9423,7 @@ aecom.com
 
 This document has been prepared by AECOM Limited ("AECOM") for sole use of our client (the "Client") in accordance with generally accepted consultancy principles, the budget for fees and the terms of reference agreed between AECOM and the Client. Any information provided by third parties and referred to herein has not been checked or verified by AECOM, unless otherwise expressly stated in the document. No third party may rely upon this document without the prior and express written agreement of AECOM.
 
-#### **Table of Contents**
+#### Table of Contents
 
 | 1. | Introduction | 5 |
 | --- | --- | --- |
@@ -9544,12 +9464,11 @@ This document has been prepared by AECOM Limited ("AECOM") for sole use of our c
 |  | lopment |  |
 |  | endix C Detailed Appropriate Assessment of each NCN Corridor |  |
 | Appe | endix D European Sites and NCN Corridors | 607 |
-|  |  |  |
 | Plat |  |  |
 
 Plate 1. Generalised model of traffic contribution to concentrations of pollutants at different distances from a road ....................................
 
-##### **Tables**
+##### Tables
 
 | Table 1. Staff member details and experience 7 |  |
 | --- | --- |
@@ -9560,20 +9479,20 @@ Plate 1. Generalised model of traffic contribution to concentrations of pollutan
 | Table 6. Republic of Ireland European sites relevant to the NCN Plan and proposed 4km wide corridors 75 |  |
 | Table 7. Northern Ireland European sites relevant to the NCN Plan and proposed 4km wide corridors 400 |  |
 
-#### **1.** **Introduction**
+#### 1. Introduction
 
-#### **Background** **to the National Cycle Network Plan**
+#### Background to the National Cycle Network Plan
 
 - 1.1 Transport Infrastructure Ireland (TII) worked with key stakeholders to prepare the National Cycle Network Plan ('NCN Plan'). The NCN Plan focuses on linking cities and towns of over 5,000 people with a safe, connected and inviting cycle network. It includes plans to create cycle routes to destinations such as transport hubs, centres of education, centres of employment, leisure and tourist destinations. It aims to optimise the potential for people to cycle as part of their daily activities, such as work or educational commuting. It also integrates with existing and proposed cycle infrastructure.
 - 1.2 The NCN builds on previous work completed by TII and aligns with the work being undertaken by the National Transport Authority (NTA) in developing urban and county level cycle networks. It integrates with other cycle routes and networks in various stages of development, including the EuroVelo routes, greenways and the Strategic Plan for Greenways in Northern Ireland. The NCN plan complements these other cycling development projects and will provide a core spine that other networks and routes can connect to.
-- 1.3 The NCN Plan sets out to: *"Develop a safe, connected, and inviting cycle network between urban areas and*  *key destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce the*  *carbon impact of transport and promote a healthy and inclusive society."*
+- 1.3 The NCN Plan sets out to: *"Develop a safe, connected, and inviting cycle network between urban areas and key destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce the carbon impact of transport and promote a healthy and inclusive society."*
 - 1.4 The NCN will guide the development of cycle infrastructure in Ireland over the coming years. In setting out a proposed national cycle network, the current phase in the development of the NCN Plan focusses on the establishment of broad corridors approximately 4km wide within which interventions should subsequently be targeted. As such, the NCN Plan identifies a series of corridors which it is intended will form the NCN. In identifying these corridors, a range of options were considered as potential corridors. The corridor options have regard to the NCN objectives and feasible connections between two nodes (defined destinations). Specifically, the options were assessed based on estimated demand, safety, integration with existing and planned cycle infrastructure, environment and biodiversity, social inclusion, and connectivity to smaller settlements, transport modes and tourist attractions.
 - 1.5 The NCN Plan also defines a high standard of infrastructure provision to provide safe, comfortable and inviting cycle routes for users. The standards are informed by a number of different guidelines and include various infrastructure types (e.g., greenways, segregated cycle tracks, shared road). It does not prescribe a specific infrastructure type for each corridor or section of the NCN, this will be determined at the project level as each section is brought forward.
 - 1.6 The NCN will be delivered via a series of rolling, five-year phases. An initial assessment will identify corridors to be delivered in each implementation phase, the first implementation phase will run from 2023-2025 with subsequent phases running every five years – starting in 2026-2030.
 - 1.7 To support the consideration of the network, the proposed corridors have been assessed through both the Appropriate Assessment (AA) and Strategic Environmental Assessment (SEA) processes. The purpose of these exercises is to identify, at a high level, any potential impacts that may arise and document, at a general level, appropriate strategic mitigation measures that could be used in future stages (e.g., route selection, planning, design and implementation) to avoid adverse effects on the integrity of European sites if a potential corridor was subsequently taken forward as part of the NCN. The NCN Plan is not necessary for the management of any European sites and is therefore not exempt from AA Screening or Appropriate Assessment.
 - 1.8 The NCN Plan has been updated and amended based on input from both the AA and SEA processes and includes a framework to identify and mitigate for any potential significant effects on European sites, as well as an SEA adoption statement. The Natura Impact Statement and its conclusions have informed not only the plan but also the SEA report accompanying the plan, specifically informing the biodiversity assessment of the final SEA report.
 
-#### **Purpose of this Appropriate Assessment** **Screening** **and Appropriate Assessment**
+#### Purpose of this Appropriate Assessment Screening and Appropriate Assessment
 
 - 1.9 This Natura Impact Statement (NIS) has been prepared to provide evidence for the Appropriate Assessment Screening and Appropriate Assessment (AA) of the proposed NCN Plan and to inform the development of the proposed corridors making up the NCN. It will also provide a point of reference for future stages of the NCN (e.g., route selection, planning, design and implementation) which will be carried out by Transport Infrastructure Ireland (TII) and/ or other relevant entities when identified potential corridors are taken forward.
 - 1.10 This strategic assessment does not provide consent for any future projects arising from the NCN Plan but demonstrates that the protection for the European site network has been considered and is achievable.
@@ -9589,14 +9508,14 @@ Plate 1. Generalised model of traffic contribution to concentrations of pollutan
   - Appendix C Detailed Appropriate Assessment of each NCN Corridor
   - Appendix D European Sites and NCN Corridors
 
-#### **Legislative Context**
+#### Legislative Context
 
 - 1.12 Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora, which is more commonly known as 'the Habitats Directive', requires Member States of the European Union (EU) to take measures to maintain or restore, at favourable conservation status, natural habitats and wild species of fauna and flora of Community interest. The provisions of the Habitats Directive require that Member States designate SACs for habitats listed in Annex I and for species listed in Annex II. Similarly, Directive 2009/147/EC on the conservation of wild birds (more commonly known as 'the Birds Directive') provides a framework for the conservation and management of wild birds. It also requires Member States to identify and classify SPAs for rare or vulnerable species listed in Annex I of the Birds Directive, as well as for all regularly occurring migratory species. Collectively, SACs and SPAs are known as 'European sites'.
 - 1.13 Under article 6(3) of the Habitats Directive, any plan or project which is not directly connected with or necessary to the management of a European site but would be likely to have a significant effect on such a site, either individually or in combination with other plans or projects, must be subject to an Appropriate Assessment (AA) of its implications for the SAC / SPA in view of the site's conservation objectives. The process of determining whether likely significant effects exist is called AA Screening.
 - 1.14 In the Republic of Ireland, the requirements of Article 6(3) are transposed into national law through Part XAB of the Planning and Development Act 2000 (as amended) for planning matters, and by the European Communities (Birds and Natural Habitats) Regulations 2011 (as amended) in relation to other relevant approvals/consents.
 - 1.15 The competent authority responsible for carrying out the AA is the relevant consenting body for a particular plan or project, which in this case is Transport Infrastructure Ireland (TII).
 
-#### **Quality Assurance**
+#### Quality Assurance
 
 - 1.16 This NIS has been prepared in accordance with the AECOM Integrated Management System (IMS). Our IMS places emphasis on professionalism, technical excellence, quality, as well as covering health, safety, environment and sustainability management. All AECOM staff members are committed to maintaining our accreditation to those parts of BS EN ISO 9001:2015 and 14001:2015, as well as BS OHSAS 18001:2007 that are relevant to a consultancy service.
 - 1.17 All ecologists and other specialists involved in the production of the NIS for the Proposed National Cycle Network Plan are members, at the appropriate level, of the Chartered Institute of Ecology and Environmental Management (CIEEM) and adhere to their strict Code of Professional Conduct. Further details are provided in Table 1.
@@ -9608,23 +9527,23 @@ Plate 1. Generalised model of traffic contribution to concentrations of pollutan
 | Amelia Kent Senior Ecologist | BSc (Hon); ACIEEM | Amelia has 8 years' experience in ecological consultancy. For the last 4 years her work has focused on undertaking complex AAs of development documents in the UK. She has been involved in a wide range of projects, ranging from individual planning applications, Local Plans (in England) and strategic planning documents (e.g., Strategic Transport Projects Review 2 for Transport Scotland). Amelia has gained expertise in many emerging and important impact pathways, including nutrient neutrality, and disturbance impacts on birds along the coast. |
 | Dr James Riley, Technical Director | PhD; CEnv; MCIEEM | James has seventeen years' experience in ecological consultancy following his doctorate in habitat restoration and has led AECOM's Appropriate Assessment business since 2010. He has worked on Appropriate Assessments throughout the UK, at both a local and national level and including both major developments and infrastructure projects and land use plans, including the Scottish National Planning Framework 4, national and regional transport plans and Local Plans for dozens of local planning authorities. He has also worked on numerous Irish Appropriate Assessments and Natura Impact Statements and Reports in an advisory and technical review capacity. |
 
-#### **2.** **Methodology**
+#### 2. Methodology
 
-#### **Sources of Guidance**
+#### Sources of Guidance
 
-- 2.1 This Report has been prepared in accordance with the European Commission (EC) guidance document *Assessment of Plans and Projects in Relation to Natura 2000 Sites –* *Methodological Guidance on Article*  *6(3) and 6(4) of the Habitats Directive 92/43/EEC* (European Commission, 2021).
+- 2.1 This Report has been prepared in accordance with the European Commission (EC) guidance document *Assessment of Plans and Projects in Relation to Natura 2000 Sites – Methodological Guidance on Article 6(3) and 6(4) of the Habitats Directive 92/43/EEC* (European Commission, 2021).
 - 2.2 In addition, the following sources of guidance were also used when carrying out the appropriate assessment:
   - Appropriate Assessment of Plans and Projects in Ireland (DoEHLG, 2010);
   - Managing Natura 2000 Sites: the provisions of Article 6 of the 'Habitats' Directive 92/43/EEC (European Commission, 2019); and,
   - Appropriate Assessment under Article 6 of the Habitats Directive: Guidance for Planning Authorities. Circular Letter NPWS 1/10 & PSSP 2/10 (NPWS, 2010).
 
-#### **Relevant Case Law**
+#### Relevant Case Law
 
 2.3 A series of rulings of the Court of Justice of the European Union (CJEU) are relevant and are considered throughout this document. These rulings and their implications for this Appropriate Assessment are summarised in Table 2.
 
 **Table 2. Case law relevant to the Appropriate Assessment of the Proposed National Cycle Network Plan**
 
-**Case** **Ruling** **Relevance to the AA of the Proposed National**  **Cycle Network Plan**
+**Case Ruling Relevance to the AA of the Proposed National Cycle Network Plan**
 
 The ruling of the CJEU in this case requires that any conclusion of 'no likely significant effect' on a European site must be made prior to any consideration of measures to avoid or reduce harm to the European site. The determination of LSE should not, in the opinion of the CJEU, constitute an attempt at detailed technical analyses. This should be conducted as part of the AA.
 
@@ -9642,7 +9561,7 @@ The test of significance of effects has been conducted with reference to the con
 
 The Waddenzee ruling also provided clarity on the definition of 'significant effect', which would be any effect from a plan or project which is likely to undermine the conservation objectives of any European site.
 
-The opinion of Advocate-General Kokott of 9th June 2005 in this case clarified that, while there must be no reasonable scientific doubt in the conclusions of Appropriate Assessment, "*it*  *would… hardly be proper to require a greater level*  *of detail in preceding plans [rather than planning*  *applications] or the abolition of multi-stage planning*  *and approval procedures so that the assessment of*  *implications can be concentrated at one point in the*  *procedure. Rather, adverse effects on areas of*  *conservation must be assessed at every relevant*  *stage of the procedure to the extent possible on the*  *basis of the precision of the plan. This assessment*  *is to be updated with increasing specificity in*  *subsequent stages of the procedure*".
+The opinion of Advocate-General Kokott of 9th June 2005 in this case clarified that, while there must be no reasonable scientific doubt in the conclusions of Appropriate Assessment, "*it would… hardly be proper to require a greater level of detail in preceding plans [rather than planning applications] or the abolition of multi-stage planning and approval procedures so that the assessment of implications can be concentrated at one point in the procedure. Rather, adverse effects on areas of conservation must be assessed at every relevant stage of the procedure to the extent possible on the basis of the precision of the plan. This assessment is to be updated with increasing specificity in subsequent stages of the procedure*".
 
 Commission of the European Communities v UK (C-6/04) (CJEU, 2005)
 
@@ -9654,7 +9573,7 @@ The conclusions of the Court in this case were that consideration must be given 
 
 This relates to the concept of 'functionally-linked habitat', also known as 'supporting habitat' i.e., areas outside of the boundary of a European site
 
-which supports its qualifying feature(s). In addition, consideration must be given to nonqualifying features upon which qualifying habitats and/or species rely.
+which supports its qualifying feature(s). In addition, consideration must be given to non-qualifying features upon which qualifying habitats and/or species rely.
 
 • effects on qualifying habitats and/or species of a SAC or SPA, even when occurring outside of the boundary of a European site, if these are relevant to the site meeting its conservation objectives; and,
 
@@ -9670,11 +9589,11 @@ T.C Briels and Others v Minister van Infrastructuur en Milieu (C-521/12) (CJEU, 
 
 integrity.
 
-#### **Overview of the Process** **from Screening to** **Appropriate Assessment**
+#### Overview of the Process from Screening to Appropriate Assessment
 
 2.4 The process required by Articles 6(3) and 6(4) of the Habitats Directive is stepwise and must be followed in sequence. The term 'Appropriate Assessment' is regularly used to describe both the overall process and a particular stage of that process. However, for clarity the term Appropriate Assessment (AA) Screening is used for the stage of determining whether likely significant effects will arise. When referring to the specific stage of Appropriate Assessment, it is referred to as the 'stage of Appropriate Assessment'.
 
-#### **Evidence Gathering**
+#### Evidence Gathering
 
 - 2.5 The first task is to gather all of the information needed to inform the subsequent stages of the AA process. This includes collecting data on relevant European sites, as well their conservation objectives and any identified existing pressures upon them.
 - 2.6 It is a legal requirement that the impacts of any land use plan being assessed are not considered in isolation but in combination with other plans and/or projects that may affect the European site(s) in question. One of the key activities in the evidence gathering stage is therefore to identify plans and/or projects which could act in combination with the NCN Plan to result in adverse effects on a European site.
@@ -9683,18 +9602,18 @@ integrity.
   - Information on individual European sites provided on the National Parks and Wildlife Service (NPWS) website (https://www.npws.ie/protected-sites); and,
   - Information on individual European sites in Northern Ireland provided on the Department of Agriculture, Environment and Rural Affairs (DAERA) website (https://www.daera-ni.gov.uk/landingpages/protected-areas).
 
-#### **Stage 1** **–** **Appropriate Assessment Screening**
+#### Stage 1 – Appropriate Assessment Screening
 
 - 2.8 Following evidence gathering, the first stage of an AA is a Likely Significant Effects (LSEs) test. This is essentially a risk assessment to decide whether the full stage of 'Appropriate Assessment', documented in a Natura Impact Statement (called a Natura Impact Report when applied to plans) is required. This first stage is commonly referred to as 'Appropriate Assessment Screening'.
 - 2.9 The objective is to 'screen out' those plans and projects that can, without any detailed appraisal, be concluded to be unlikely to result in significant adverse effects upon European sites, usually because there is no mechanism for an adverse interaction. This stage is undertaken in Chapter 3 of this report. European sites are provided in Appendix A.
 
-#### **Stage 2** **–** **Appropriate Assessment**
+#### Stage 2 – Appropriate Assessment
 
 - 2.10 Where it is determined that a conclusion of 'no LSEs' cannot be drawn, the analysis must proceed to the stage of Appropriate Assessment. Case law has established that Appropriate Assessment is not a technical term. It refers to whatever level of assessment is appropriate to form a conclusion regarding effects on the integrity (coherence of structure and function) of European sites. As such, it has no pre-ordained methodology. The work involved is essentially identical to that of the Appropriate Assessment Screening stage but involves more detail and the methodology is tailored specifically to the impact pathways and the European sites being assessed.
 - 2.11 The purpose of the stage of Appropriate Assessment is to further explore the potential impacts and effects and to determine whether a conclusion of no adverse effects on integrity can be drawn for any of the 'screened in' European sites. One of the key considerations during this stage is whether there is available mitigation that would entirely address potential effects.
 - 2.12 The stage of Appropriate Assessment must also consider the potential effect(s) on European site integrity from the target plan or project alone and in-combination with other extant or forthcoming plans or projects. The Appropriate Assessment is undertaken in Chapter 4 of the document based on the information available at this early stage of developing the NCN (i.e., 4km wide corridors) to identify, at a high level, any potential effects and document, at a general level, appropriate strategic mitigation measures that could be used in future stages (e.g., route selection, planning, design and implementation).
 
-#### **Stages 3 and 4 –** **No Alternatives and Imperative Reasons of** **Overriding Public Importance** **(IROPI)**
+#### Stages 3 and 4 – No Alternatives and Imperative Reasons of Overriding Public Importance (IROPI)
 
 - 2.13 In the circumstances that the impacts of a plan or project on a European site cannot be mitigated, Article 6(4) of the Habitats Directive provides a derogation that enables their approval, provided that three tests are met. These tests must be interpreted strictly, and competent authorities are recommended to undertake early engagement with statutory nature conservation bodies to ensure that the tests are adequately addressed and documented. The following three tests must be met in full:
   - No feasible alternative solutions to deliver the objectives of the plan or project exist that would be less damaging;
@@ -9705,7 +9624,7 @@ integrity.
 - 2.16 If the No Alternatives and IROPI tests are met, a plan or project must provide for adequate compensation (in agreement with statutory nature conservation bodies) to ensure the coherent ecological network of protected sites is safeguarded. In most cases compensatory measures would involve the re-creation of comparable habitat, either as an extension to an existing European site or with the potential to be designated in the future. A range of factors should be considered in identifying compensation, including distance to the affected site, time to full ecological functioning, technical feasibility and the time lag associated with the compensation delivery (i.e. compensation measures should be delivered before the adverse effect occurs).
 - 2.17 Note that, although Stages 3 and 4 are included within this method section, TII confirms that no project contained within, or which falls results from, the NCN Plan will be progressed if an adverse effect on the integrity of any European site would arise.
 
-#### **In Combination Scope of the Assessment**
+#### In Combination Scope of the Assessment
 
 - 2.18 It is a requirement of the Habitats Regulations that the impact of any land use plan being assessed is not considered in isolation but in-combination with other plans and projects that may also affect the European site(s) in question.
 - 2.19 For example, in the context of the NCN Plan, a reasonable question might be whether the Local Area Plans of local authorities that fall within the spatial coverage of the NCN Plan, might have an in combination effect with the NCN Plan. This synergistic effect may potentially lead to higher recreational pressure in European sites.
@@ -9754,9 +9673,9 @@ not simply dismissed on that basis but are evaluated for any cumulative contribu
 - Greater Dublin Area Draft Cycle Network Plan (2021)
 - 2.22 As the NCN Plan is focused on providing a national level strategy (as per the National Development Plan) to develop an inter-urban cycle infrastructure, no specific projects have yet been identified for assessment 'in combination'. The AA of the NCN Plan will similarly provide guidance for future specific projects as they are progressed and are subject to the relevant environmental processes.
 
-#### **3.** **Appropriate Assessment Screening**
+#### 3. Appropriate Assessment Screening
 
-#### **Potential Impacts from the National Cycle Network**
+#### Potential Impacts from the National Cycle Network
 
 3.1 Development of a particular type could give rise to various categories of impact. The broad categories of impact are set out in Table 3. Some of these impact pathways may only arise during a particular phase of NCN roll out. For example, airborne pollution impacts are only likely to occur during construction and may not arise even then depending on what is involved in creating a given stretch of the NCN.
 
@@ -9773,7 +9692,7 @@ not simply dismissed on that basis but are evaluated for any cumulative contribu
 
 3.2 Each of the impact pathways are described fully within the Chapter 4 (Appropriate Assessment Screening)
 
-#### **European Sites Relevant** **to the Plan** **and Zone of** **Influence**
+#### European Sites Relevant to the Plan and Zone of Influence
 
 3.3 There are no standard criteria applicable in all circumstances for determining the ultimate physical scope of an Appropriate Assessment Screening Report. Rather, the source-pathway-receptor model should be used to determine whether there is any potential pathway connecting development to European sites. The source-
 
@@ -9783,7 +9702,7 @@ pathway-receptor approach is a standard tool in environmental assessment (OPR, 2
   - a. The potential for the final route alignment to run through a European site, thus potentially involving direct landtake or recreational pressure impacts, is accounted for;
   - b. The potential for the final route alignment to lie sufficiently close to a sensitive European site to result in potential visual or noise disturbance (judged in this report to be 200m) is accounted for; and
   - c. Where the European site in question is designated for mobile species such as birds and bats that use land beyond the European site boundary, the potential for the final route alignment to run through functionally-linked land of particular importance in maintaining site integrity is accounted for.
-- 3.5 There are 173 European sites overlapping with the eighty-five 4km wide NCN corridors. At this early stage of the NCN development, the identification of European sites overlapping with NCN corridors provides a high-level overview of restrictions or requirements on any future develop within each of the 4km wide corridors and indicates those parts of the NCN with the greatest risk of affecting European sites (depending on subsequent detailed design). This is entirely appropriate when a plan constitutes the highest possible tier in a multi-stage planning process. Due to the 4km width of the proposed corridors there is only one European site (Mouds Bog SAC) which lies close to a corridor (within 200m) but does not overlap with it. It should be noted that while a 2km zone of influence is considered highly precautionary in this case, the use of a 2km distance in this AA should not be taken to categorically rule out any impacts beyond 2km once detailed design and planning is undertaken, but merely that impact zones over 2km are unable to be defined at a strategic level. **All future** **NCN routes will be** **assessed on a case-by-case basis at the project**  **level where detailed design and location allows greater specificity over** **zones of impact.**
+- 3.5 There are 173 European sites overlapping with the eighty-five 4km wide NCN corridors. At this early stage of the NCN development, the identification of European sites overlapping with NCN corridors provides a high-level overview of restrictions or requirements on any future develop within each of the 4km wide corridors and indicates those parts of the NCN with the greatest risk of affecting European sites (depending on subsequent detailed design). This is entirely appropriate when a plan constitutes the highest possible tier in a multi-stage planning process. Due to the 4km width of the proposed corridors there is only one European site (Mouds Bog SAC) which lies close to a corridor (within 200m) but does not overlap with it. It should be noted that while a 2km zone of influence is considered highly precautionary in this case, the use of a 2km distance in this AA should not be taken to categorically rule out any impacts beyond 2km once detailed design and planning is undertaken, but merely that impact zones over 2km are unable to be defined at a strategic level. **All future NCN routes will be assessed on a case-by-case basis at the project level where detailed design and location allows greater specificity over zones of impact.**
 - 3.6 The European sites included within the Scope of this NIS are presented in Table 6 in Appendix A and are discussed with regards to the impact pathways within the Appropriate Assessment (Chapter 4). They are discussed in relation to each relevant corridor in Appendix C.
 - 3.7 The special conservation interests or qualifying interests listed are taken from the NPWS website for each individual European site. In Ireland, the designation features of SPAs are referred to as Special Conservation Interests (SCI), and these comprise bird species, as well as wetland bird habitats. The designation features of SACs are referred to as Qualifying Interests (QI), and these comprise both species (excluding birds), and habitats.
 - 3.8 Reviewing the proposed NCN corridors and the reasons for designation of European sites, and taking into account what might be involved in creating a cycle path the following impact pathways were identified as having potential to create a significant effect upon European sites:
@@ -9795,9 +9714,9 @@ pathway-receptor approach is a standard tool in environmental assessment (OPR, 2
   - Direct loss of habitat
   - Loss of functionally-linked habitat
 
-#### **Appropriate Assessment Screening** **Conclusion**
+#### Appropriate Assessment Screening Conclusion
 
-- 3.9 The previous sections of this report have identified and described the European sites and the potential impact pathways to the National Cycle Network (NCN) Plan. Next the NCN Plan was 'screened' for likely significant effects on European sites. The NCN Plan has a series of objectives presented in Appendix B, which include '*Support connectivity and economic growth of regional urban areas of 5,000+ population as*  *well as priority tourist destinations'*. This involves connecting identified urban areas of 5,000+ population and those urban areas listed in the NTA's urban cycle network strategy, connecting to strategic destinations outside of urban areas (including transport hubs and tourist destinations), as appropriate, integrating with existing and proposed cycling infrastructure (including greenways, safe routes to schools, the EuroVelo network, Interreg projects), as appropriate and integrating with existing and proposed cycling infrastructure in Northern Ireland, as appropriate.
+- 3.9 The previous sections of this report have identified and described the European sites and the potential impact pathways to the National Cycle Network (NCN) Plan. Next the NCN Plan was 'screened' for likely significant effects on European sites. The NCN Plan has a series of objectives presented in Appendix B, which include '*Support connectivity and economic growth of regional urban areas of 5,000+ population as well as priority tourist destinations'*. This involves connecting identified urban areas of 5,000+ population and those urban areas listed in the NTA's urban cycle network strategy, connecting to strategic destinations outside of urban areas (including transport hubs and tourist destinations), as appropriate, integrating with existing and proposed cycling infrastructure (including greenways, safe routes to schools, the EuroVelo network, Interreg projects), as appropriate and integrating with existing and proposed cycling infrastructure in Northern Ireland, as appropriate.
 - 3.10 The NCN has a spatial element in it that sets out 4km wide corridors within which interventions should subsequently be targeted. At this strategic stage these corridors are intentionally wide to enable detailed design work to be undertaken to capture the most appropriate route. However, as the corridors are 4km wide and covering the entirety of the Republic of Ireland, there are a substantial number of sensitive sites within them. Given this and the typical works associated with updating existing cycle routes or constructing new , it is impossible to draw a conclusion of 'no likely significant effect' in relation to the NCN Plan. Therefore, it is necessary to proceed to the next stage of Appropriate Assessment.
 - 3.11 All potential NCN corridors are screened in for the Appropriate Assessment because likely significant effects cannot be dismissed alone, except for corridors 11 (Westport to Castlebar), 26 (Newcastle West to Tralee/Limerick), 57 (Newbridge to Naas) and 68 (Naas to Dublin). These four corridors could be screened out of AA at the Plan level because there are no European sites within the 4km corridors and taking into account the very limited zone of influence cycleways will have beyond their immediate vicinity. The closest European sites for these four corridors are:
   - Corridor 11 (Westport to Castlebar) A very small part of the western-most part of the corridor at Westport lies within 2km of Clew Bay Complex SAC but constitutes an area of open water that is a very small part of the overall corridor and this SAC is not designated for mobile species that would use the land around the cycle route. The nearest SPA is Lough Conn & Lough Cullin SPA but this is located over 12km from the corridor at its closest point.
@@ -9806,16 +9725,16 @@ pathway-receptor approach is a standard tool in environmental assessment (OPR, 2
   - Corridor 68 (Naas to Dublin) Wicklow Mountains SAC is 14km away. It is designated for sedentary habitats and species. There is no overlap between the corridor and the SAC. The nearest SPA is Poulaphouca Reservoir SPA, located 20km away. This SPA is designated for greylag goose and lesser black backed gull. According to published guidance (see the Appropriate Assessment) core functionally linked habitat for greylag goose is within 2km of its roosts and breeding sites. Lesser black-backed gull may range further but its core habitat is likely to be close to the SPA.
 - 3.12 In all four cases, the absence of any impact pathway linking to a European site means that there will be no likely significant effect on any European site, either alone or 'in combination' with other plans or projects.
 
-#### **4.** **Natura Impact Statement:** **Appropriate Assessment**
+#### 4. Natura Impact Statement: Appropriate Assessment
 
 - 4.1 The NCN Plan is a strategic guide for future investment in cycle infrastructure, which proposes 4km wide corridors rather than specific routes or particular activities or interventions for each segment. As such, it is not possible at this stage to be definitive regarding the pathways of impact or zones of influence that will apply to the final routes but they can both be assessed at a high level now and further reviewed at the project level when such details are available. Each of the following impact pathways (see Table 3 for reference) have been identified as having a potential likely significant effect upon one or more European sites in relation to the proposed NCN corridors: airborne pollution, disturbance of qualifying interests, recreational pressure, waterborne pollution, direct loss of habitat, and loss of functionally-linked habitat. The likely Zone of Influence of construction and operation of new and/ or existing public cycle routes have been identified using information from published documents and the peer-reviewed literature applicable to Ireland, where available, and the UK. In other words, consideration has been given to the potential pathway via which impact could act upon the special conservation or qualifying interests of European sites.
 - 4.2 This assessment does not provide consent for any future projects arising from the NCN Plan. Each future NCN project will adhere to all required environmental assessments at the design and implementation stages and will also consider the specific measures included in this Appropriate Assessment for each of the NCN corridors. The NCN Plan includes a commitment that no project that has an adverse effect on the integrity of a European site will be progressed.
-- 4.3 As a general principle, the NCN Plan has included a criterion that ensures all routes should be located outside the boundary of any European site (SAC or SPA) unless it can be demonstrated through projectlevel AA Screening (or Appropriate Assessment where necessary) that the ability of that site to achieve its conservation objectives, and that of its qualifying interests to achieve favourable conservation status, would not be impaired. With such a requirement included in the plan it can be concluded that future cycle routes will be designed in a way that avoids direct loss of habitat and would not result in an adverse effect on the integrity of on any European sites.
+- 4.3 As a general principle, the NCN Plan has included a criterion that ensures all routes should be located outside the boundary of any European site (SAC or SPA) unless it can be demonstrated through project-level AA Screening (or Appropriate Assessment where necessary) that the ability of that site to achieve its conservation objectives, and that of its qualifying interests to achieve favourable conservation status, would not be impaired. With such a requirement included in the plan it can be concluded that future cycle routes will be designed in a way that avoids direct loss of habitat and would not result in an adverse effect on the integrity of on any European sites.
 - 4.4 Based on this approach, and because the corridors as defined are sufficiently flexible that any conflicts with European sites can be designed out, it is possible to conclude no adverse effects on the integrity of European sites from the NCN Plan
 - 4.5 It is important to consider the NCN Plan as a whole regarding the identified impact pathways which is done in this section of the report. Here each of the impact pathways are reviewed, as well as potential impacts based on the NCN Plan and possible mitigation measures are included.
 - 4.6 A corridor-by-corridor assessment of the proposed NCN is contained within Appendix C. This identifies all European sites overlapping each 4km wide corridor. It also identifies any corridors where the entire 4km width overlaps with a European site which is important for consideration of impact pathways such as direct land take or recreational pressure. The implications for each corridor are discussed, as well as measures to take into account during the design stage to mitigate or avoid any adverse effects on the integrity of European sites.
 
-#### **Mitigation Principles**
+#### Mitigation Principles
 
 - 4.7 In broad terms the following approach should be followed to avoid or identify the need for mitigation at European sites when providing the final design for each NCN route:
   - i. Route identification
@@ -9831,7 +9750,7 @@ pathway-receptor approach is a standard tool in environmental assessment (OPR, 2
 
 ##### iii. Project implementation
 
-- 1. Where engineering works are required on existing infrastructure, identify and utilise standard well-established mitigation to reduce any potential impact due to engineering or construction works, such as documented noise or dust control techniques 1
+- 1. Where engineering works are required on existing infrastructure, identify and utilise standard well-established mitigation to reduce any potential impact due to engineering or construction works, such as documented noise or dust control techniques <sup>1</sup>
 - 2. Aim to avoid new construction within 200m of a European site in order to avoid impacts from construction noise or construction related air quality impacts, or operational lighting or visual disturbance impacts on site integrity. If such construction is required, identify whether any negative effects would actually arise (such as through modelling) and, if so, utilise standard well-established mitigation to reduce any potential impact due to engineering or construction works, such as seasonal restrictions where needed, or physical controls;
 - 3. Produce a Construction Environment Management Plan (CEMP) to ensure compliance with all relevant legislation, utilise an ecological clerk of works where necessary.
 - 4.8 For the seventeen corridors whose entire width overlaps with at least one European site, Appendix C sets out the detailed approach to final route design and mitigation. The overlap is generally due to the need to traverse a riverine European site in order to complete the route. The approach is slightly different depending on the interest features of the European sites involved but in broad terms the approach should be:
@@ -9840,21 +9759,21 @@ pathway-receptor approach is a standard tool in environmental assessment (OPR, 2
   - iii. If a new bridge crossing is required, the following general requirements must be followed in designing and assessing the structure:
     - 1. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat, or supporting habitat for SPA birds;
     - 2. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented;
-    - 3. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above2 ;
+    - 3. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above<sup>2</sup> ;
     - 4. A noise impact assessment of bridge construction sensitive receptors will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of relevant species;
 
-1 Such as ensuring works are timed to take place outside the sensitive season, or implementing noise mitigation (such as cowling or shielding or use of a temporary noise fence) to reduce noise emissions to non-disturbing levels, or implementing air quality mitigation measures such as hose listed in Institute of Air Quality Management Guidance: http://iaqm.co.uk/text/guidance/construction-dust-2014.pdf
+<sup>1</sup> Such as ensuring works are timed to take place outside the sensitive season, or implementing noise mitigation (such as cowling or shielding or use of a temporary noise fence) to reduce noise emissions to non-disturbing levels, or implementing air quality mitigation measures such as hose listed in Institute of Air Quality Management Guidance: http://iaqm.co.uk/text/guidance/construction-dust-2014.pdf
 
-2 Broome, S.W., Craft, C.B., Struck, S.D. and M. San Clements. 2005. Effects of Shading from Bridges on Estuarine Wetlands. [pdf] Available at: https://connect.ncdot.gov/projects/planning/RNAProjDocs/2001-12FinalReport.pdf. A study undertaken by AECOM for a new bypass in the UK also investigated this issue, considering various different bridge types and dimensions across the country and the effect it had on riverine vegetation. This supported a preferred height:width ratio of 0.7 or above.
+<sup>2</sup> Broome, S.W., Craft, C.B., Struck, S.D. and M. San Clements. 2005. Effects of Shading from Bridges on Estuarine Wetlands. [pdf] Available at: https://connect.ncdot.gov/projects/planning/RNAProjDocs/2001-12FinalReport.pdf. A study undertaken by AECOM for a new bypass in the UK also investigated this issue, considering various different bridge types and dimensions across the country and the effect it had on riverine vegetation. This supported a preferred height:width ratio of 0.7 or above.
 
 - 5. Water quality protection measures will be required;
 - 6. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity.
 - iv. If detailed design work indicates that a new crossing is required but it is not possible to deliver such a crossing without an adverse effect on site integrity, the identified potential alternative solutions should be taken forward, or the corridor otherwise revised so that adverse effects on the integrity of European sites are avoided.
 
-#### **Airborne Pollution**
+#### Airborne Pollution
 
-- 4.9 The principal pollutant of concern to habitats is oxides of nitrogen (NOx) emitted from combustion and particularly vehicle exhausts. According to the World Health Organisation, the critical NOx concentration (critical threshold) for the protection of vegetation is 30 µgm 3 . More recent evidence indicates that some vehicles (notably petrol cars) also emit ammonia, which makes a disproportionately large contribution to nitrogen deposition where it is emitted. Reflecting its greater toxicity ammonia has a much lower critical load than NOx of 1 µgm 3 for sites in which lichens and bryophytes are a significant part of the interest, to 3 µgm 3 for all other vegetation. In addition, ecological studies have determined 'critical loads' of atmospheric nitrogen deposition (that is, NOx combined with ammonia NH3) for key habitats within the European sites in the study area. The critical load is the rate of deposition beyond which research indicates that adverse effects can reasonably be expected to occur.
-- 4.10 Clearly in this case the emission of vehicle exhaust pollutants would only be (potentially) appropriate during construction of the NCN where actual new construction was required. With regard to pollution from road traffic, Institute of Air Quality Management Guidance states that, "*Beyond 200 m, the contribution of vehicle*  *emissions from the roadside to local pollution levels is not significant"* (Holman, et al., 2020) See Plate 2 below.
+- 4.9 The principal pollutant of concern to habitats is oxides of nitrogen (NOx) emitted from combustion and particularly vehicle exhausts. According to the World Health Organisation, the critical NOx concentration (critical threshold) for the protection of vegetation is 30 µgm <sup>3</sup> . More recent evidence indicates that some vehicles (notably petrol cars) also emit ammonia, which makes a disproportionately large contribution to nitrogen deposition where it is emitted. Reflecting its greater toxicity ammonia has a much lower critical load than NOx of 1 µgm <sup>3</sup> for sites in which lichens and bryophytes are a significant part of the interest, to 3 µgm <sup>3</sup> for all other vegetation. In addition, ecological studies have determined 'critical loads' of atmospheric nitrogen deposition (that is, NOx combined with ammonia NH3) for key habitats within the European sites in the study area. The critical load is the rate of deposition beyond which research indicates that adverse effects can reasonably be expected to occur.
+- 4.10 Clearly in this case the emission of vehicle exhaust pollutants would only be (potentially) appropriate during construction of the NCN where actual new construction was required. With regard to pollution from road traffic, Institute of Air Quality Management Guidance states that, "*Beyond 200 m, the contribution of vehicle emissions from the roadside to local pollution levels is not significant"* (Holman, et al., 2020) See Plate 2 below.
 
 ![Plate 1. Generalised model of traffic contribution to concentrations of pollutants at different distances from a road](assets/p512-f01.webp)
 
@@ -9862,44 +9781,44 @@ pathway-receptor approach is a standard tool in environmental assessment (OPR, 2
 - 4.12 All terrestrial European sites shown within Table 6 Appendix A lie within one or more of the proposed NCN corridors and therefore could (pending detailed route planning and design) lie within 200m of at least one NCN cycle route, all of which are sensitive to atmospheric nitrogen deposition to varying degrees. Although there are no details regarding specific measures planned or required for each cycle route, work could include improvements to the standard of existing roads, widening existing roads to include a cycle lane and/ or construction of a new cycleway. There is thus the potential for impacts during the construction stage from construction vehicles within the proposed cycle network sites, or along roads leading up to the sites, as well
 
 - as any generators that may be needed for the works. Operationally cycle networks would not impact European sites with regards to air quality once any construction has been completed.
-- 4.13 Depending on the nature of the construction works and the substrates and materials involved there is also some potential for limited localised dust generation that may require inclusion of standard dust dispersion control methods, although this is likely to affect a much smaller zone even than exhaust pollutants. For the purposes of assessment, according to guidance from the Institute of Air Quality Management3 , with respect to possible effects due to dust, *"an assessment will normally be required where there is…an 'ecological*  *receptor' within: 50m of the boundary* *of the site; or 50m of the route(s) used by construction vehicles on*  *the public highway, up to 500m from the site entrance(s)".*
-- 4.14 As identified in Appendix C, 65 of the 85 proposed NCN corridors overlap with at least one European site. Since the actual potential for any effects depends on the final route alignment within the proposed corridor and details of the individual works and interventions required for each cycle route as it progresses through planning and design stages, no traffic or air quality modelling can be undertaken at this stage to quantify the impact of the construction of potential cycle routes on European sites. However, it also means that within the proposed NCN corridors there is considerable flexibility for individual routes to be selected and designed to minimise any impact to an insignificant level, either through ensuring any construction work involving emissions is located at least 200m (50 m for dust emissions), from the nearest SAC or SPA, and/or by ensuring that standard well-established mitigation (such as that used to control dust generation and dispersal4 ) is utilised to remove emissions or reduce them to an insignificant level.
-- 4.15 Even for the seventeen corridors that lie entirely within a European site it may be possible to avoid new construction (such as by using existing bridge crossings of rivers) and even if new construction cannot be avoided, only some areas of the SACs involved are sensitive to atmospheric nitrogen deposition. For example, most of the SACs involved are riverine sites and 'in river' features are more typically phosphatelimited rather than nitrogen-limited. In other words, phosphorus is the principal nutrient controlling eutrophication and this does not stem from atmosphere. While most of these riverine habitats also include wetland terrestrial habitats as interest features (such as wet heathland or alluvial woodland) these are not distributed the entire length of the river, and some (such as alluvial woodland) are not identified on the Air Pollution Information System as being vulnerable to atmospheric nitrogen deposition. Moreover, research has indicated that long-term exposure to nitrogen sources (which will not arise from the NCN Plan or any of its cycleways) is more important to short-term exposure from activities such as construction. For example, '*critical loads relate to the potential effects over periods of decades… critical loads provide the long-term*  *deposition* [emphasis added] *below which we are sure that adverse ecosystem effects will not occur'**5* .
-- 4.16 In Appendix C it is identified for all corridors that overlap with a European site that '*The final route alignment*  *should aim to avoid any new construction within 200m of any European sites and if any* *new construction*  *within 200m is needed to create the cycle route an air quality assessment (and potentially air quality*  *mitigation) will be required to ensure there is no air pollution impacts on sensitive habitats'.* A paragraph is included within the NCN Plan to reflect the above quoted text from Appendix C. It states that initiatives brought forward under each of the proposed routes will need scrutiny to determine whether potential for significant effects on European sites exist, and if so should undertake a project level Appropriate Assessment to determine whether the initiative/route would have a significant effect, or adverse effect on the integrity of European sites either alone or in combination with other plans and projects.
+- 4.13 Depending on the nature of the construction works and the substrates and materials involved there is also some potential for limited localised dust generation that may require inclusion of standard dust dispersion control methods, although this is likely to affect a much smaller zone even than exhaust pollutants. For the purposes of assessment, according to guidance from the Institute of Air Quality Management<sup>3</sup> , with respect to possible effects due to dust, *"an assessment will normally be required where there is…an 'ecological receptor' within: 50m of the boundary of the site; or 50m of the route(s) used by construction vehicles on the public highway, up to 500m from the site entrance(s)".*
+- 4.14 As identified in Appendix C, 65 of the 85 proposed NCN corridors overlap with at least one European site. Since the actual potential for any effects depends on the final route alignment within the proposed corridor and details of the individual works and interventions required for each cycle route as it progresses through planning and design stages, no traffic or air quality modelling can be undertaken at this stage to quantify the impact of the construction of potential cycle routes on European sites. However, it also means that within the proposed NCN corridors there is considerable flexibility for individual routes to be selected and designed to minimise any impact to an insignificant level, either through ensuring any construction work involving emissions is located at least 200m (50 m for dust emissions), from the nearest SAC or SPA, and/or by ensuring that standard well-established mitigation (such as that used to control dust generation and dispersal<sup>4</sup> ) is utilised to remove emissions or reduce them to an insignificant level.
+- 4.15 Even for the seventeen corridors that lie entirely within a European site it may be possible to avoid new construction (such as by using existing bridge crossings of rivers) and even if new construction cannot be avoided, only some areas of the SACs involved are sensitive to atmospheric nitrogen deposition. For example, most of the SACs involved are riverine sites and 'in river' features are more typically phosphatelimited rather than nitrogen-limited. In other words, phosphorus is the principal nutrient controlling eutrophication and this does not stem from atmosphere. While most of these riverine habitats also include wetland terrestrial habitats as interest features (such as wet heathland or alluvial woodland) these are not distributed the entire length of the river, and some (such as alluvial woodland) are not identified on the Air Pollution Information System as being vulnerable to atmospheric nitrogen deposition. Moreover, research has indicated that long-term exposure to nitrogen sources (which will not arise from the NCN Plan or any of its cycleways) is more important to short-term exposure from activities such as construction. For example, '*critical loads relate to the potential effects over periods of decades… critical loads provide the long-term deposition* [emphasis added] *below which we are sure that adverse ecosystem effects will not occur'<sup>5</sup>* .
+- 4.16 In Appendix C it is identified for all corridors that overlap with a European site that '*The final route alignment should aim to avoid any new construction within 200m of any European sites and if any new construction within 200m is needed to create the cycle route an air quality assessment (and potentially air quality mitigation) will be required to ensure there is no air pollution impacts on sensitive habitats'.* A paragraph is included within the NCN Plan to reflect the above quoted text from Appendix C. It states that initiatives brought forward under each of the proposed routes will need scrutiny to determine whether potential for significant effects on European sites exist, and if so should undertake a project level Appropriate Assessment to determine whether the initiative/route would have a significant effect, or adverse effect on the integrity of European sites either alone or in combination with other plans and projects.
 - 4.17 Based on the inclusion of this paragraph within the final NCN Plan, it is considered that a sufficient framework exists to ensure that the proposed routes within the NCN Plan could be designed and delivered in such a way as to avoid an adverse effect on European sites with regards to air pollution.
 
-#### **Disturbance of Qualifying Interests**
+#### Disturbance of Qualifying Interests
 
 4.18 With regards to the NCN, noise and visual disturbance would only be considered an issue if they are affecting sites designated for vulnerable animal interest (particularly birds and bats) rather than their habitats and would represent a net change in the current exposure. This potentially applies to any European site
 
-3 IAQM. (2016) *Guidance on the assessment of dust from demolition and construction*. The Institute of Air Quality Management. Version 1.1.
+<sup>3</sup> IAQM. (2016) *Guidance on the assessment of dust from demolition and construction*. The Institute of Air Quality Management. Version 1.1.
 
-4 Such as those listed in Institute of Air Quality Management Guidance: http://iaqm.co.uk/text/guidance/construction-dust-2014.pdf
+<sup>4</sup> Such as those listed in Institute of Air Quality Management Guidance: http://iaqm.co.uk/text/guidance/construction-dust-2014.pdf
 
-5 source: page 220, World Health Organization. 2000. Air Quality Guidelines for Europe. WHO Regional Publications, European Series, No. 91. Second Edition
+<sup>5</sup> source: page 220, World Health Organization. 2000. Air Quality Guidelines for Europe. WHO Regional Publications, European Series, No. 91. Second Edition
 
 within 200m of a cycle route on the basis that unlikely significant noise or lighting disturbance would arise at greater distances. The rationale for the use of a 200m distance is cited below. All European sites within the proposed 4km corridors are therefore included within the analysis of this pathway on the basis that subsequent to final routing decisions (to be determined during the planning and design stages) they could ultimately lie within 200m of part of an NCN corridor.
 
-#### **Noise Disturbance during Construction and Operation**
+#### Noise Disturbance during Construction and Operation
 
 - 4.19 The factors that influence a species response to a noise disturbance are numerous, but key factors are species sensitivity, the scale of the impact (e.g., the noise loudness), proximity of disturbance sources and timing/duration of the potentially disturbing activity. Regarding construction noise impacts on waterfowl and waders, AECOM's professional experience is that in broad terms (to be confirmed by noise modelling for individual schemes) noise impacts from conventional construction techniques are unlikely to arise from noise-generating activities located more than c. 200m from the qualifying bird species. Studies indicate that noise levels in excess of 84dB(A) typically elicit a flight response in birds (Cutts & Allan, 1999) while those below 55dB elicit no response. The same research recommends that construction noise levels should generally be kept below 70dB at the boundary of the European sites/functionally linked land to avoid excessive disturbance of birds (Cutts, et al., 2009).
 - 4.20 The noisiest construction activity is generally impact piling, where a hammer is dropped on the pile. This has a typical maximum noise level of 100-110dB at 1m from source. Noise attenuates by 6dB for every doubling of distance, such that impact piling typically results in noise levels below 70dB at distances of more than 100m from source. Therefore, a 200m separation between construction activity and a European site should generally ensure no disturbance arises through this pathway. This does not obviate the need for project-level Appropriate Assessment for individual applications (not least because the difference between the baseline and future noise levels may also be relevant) but aids in determining whether the proposed corridors pose a risk of conflict with SPAs through the pathway of construction-related noise. If, during detailed routing decisions, it is not possible or desirable to route an area of cycleway requiring construction work 200m or more away from a sensitive European site, then it will be necessary to undertake noise modelling for any significant construction works and, if the modelling indicates it is required, either implement seasonal avoidance where appropriate (for example, ensuring works are timed to take place outside the sensitive season, such as the September to March period for sites designated for wintering birds) or implement noise mitigation (such as cowling or shielding or use of a temporary noise fence) to reduce noise emissions to non-disturbing levels.
 - 4.21 Underwater noise can also be a concern where in river works may be needed (such as for construction of a new cycle bridge over a river) and the site in question is designated for noise-sensitive receptors such as salmon. In Table 6 and Appendix C there are sixteen European sites designated for this species that lie within a 4km corridor of the NCN. At this stage of the NCN development where 4km corridors are included, routing and constructions methods have not yet been determined. However, there are several methods of minimising or avoiding underwater noise disturbance or harm to fish species such as through use of 'silent' piling techniques or seasonal separation between the works and the sensitive qualifying interests.
 - 4.22 With regards to operational traffic, as the proposed corridors are cycle networks the noise created by the network is likely to be de minimis.
 
-#### **Visual Disturbance during Construction and Operation**
+#### Visual Disturbance during Construction and Operation
 
 - 4.23 Some species of birds and other wildlife (such as bats) are also sensitive to lighting or other visual disturbances such as human presence. The concern regarding the effects of visual disturbance on birds stems from the birds expending more energy than is necessary and spending an increased amount of time responding to the disturbance rather than feeding (Riddington, et al., 1996). Disturbance therefore risks increasing energetic output while reducing energetic input, which can adversely affect the 'condition' and ultimately survival of the birds. In addition, displacement of birds from one feeding site to others can increase the pressure on the resources available within the remaining sites, as they have to sustain a greater number of birds (Gill, et al., 1998). Moreover, the more time a breeding bird spends disturbed from its nest, the more its eggs are likely to cool and the more vulnerable they, or any nestlings, are to predators.
 - 4.24 The distance at which a species takes flight when approached by a disturbing stimulus is known as the 'tolerance distance' (also called the 'escape flight distance') and differs between species to the same stimulus and within a species to different stimuli. For instance, a DTI study of birds of the northwest coast
 
-- of England noted that: "*Divers and scoters were absent from the mouths of some busier estuaries, notably*  *the Mersey... Both species are known to be susceptible to disturbance from boats, and their relative scarcity*  *in these areas... may in part reflect the volume of boat traffic in these areas*" (Department for Trade and Industry, 2006).
+- of England noted that: "*Divers and scoters were absent from the mouths of some busier estuaries, notably the Mersey... Both species are known to be susceptible to disturbance from boats, and their relative scarcity in these areas... may in part reflect the volume of boat traffic in these areas*" (Department for Trade and Industry, 2006).
 - 4.25 Disturbance from visual intrusion such as lighting is likely to be most relevant if the cycle infrastructure is immediately adjacent to an SPA or certain SACs (e.g., those designated for bat species) as cycle networks can result in an increase in path-side lighting. Lighting is only likely to be an issue if the NCN Plan results in the introduction of street lighting to pathways/roads within close proximity of these European sites which are currently unlit.
 - 4.26 Many of the Europeans sites that overlap with the proposed corridors are very large and the length of the proposed corridor may be within a small section; this may mean that even if noise or light is generated to a level that could cause an impact, the impact would not affect a significant area of the European site (SAC & SPA), or a significant proportion (>1%) of an SPA population. Moreover, construction works could potentially be timed to avoid sensitive periods (such as night, when many waterfowl and waders forage undisturbed, or, for sites designated for non-breeding birds, the winter season).
-- 4.27 Taking into account the potential for noise, lighting and other visual disturbance during construction and operation, Appendix C identifies for all corridors that overlap with a European site that '*The final route*  *alignment should* *avoid any new construction within 200m of any European sites and within 200m of any*  *European sites there should be no new lighting introduced in currently unlit areas* *unless it can be*  *demonstrated that there would be no adverse effect on site integrity. If any new construction within 200m is*  *needed to create the cycle route a noise assessment (and potentially visual mitigation* *or seasonal*  *restrictions on works) will be required to ensure there is no construction-related disturbance that could*  *significantly affect SPA birds'.*
+- 4.27 Taking into account the potential for noise, lighting and other visual disturbance during construction and operation, Appendix C identifies for all corridors that overlap with a European site that '*The final route alignment should avoid any new construction within 200m of any European sites and within 200m of any European sites there should be no new lighting introduced in currently unlit areas unless it can be demonstrated that there would be no adverse effect on site integrity. If any new construction within 200m is needed to create the cycle route a noise assessment (and potentially visual mitigation or seasonal restrictions on works) will be required to ensure there is no construction-related disturbance that could significantly affect SPA birds'.*
 - 4.28 Even for the seventeen corridors that lie entirely within a European site it may be possible to avoid new construction (such as by using existing bridge crossings of rivers). If new construction cannot be avoided, Appendix C identifies that a noise impact assessment of bridge construction will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of qualifying species. Appendix C also identifies that lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity.
 - 4.29 Based on the inclusion of this approach to route finalisation and associated pre-consent impact assessment within the final NCN Plan, it is considered that a sufficient framework exists to ensure that future routes within the NCN Plan could be designed and delivered in such a way as to avoid an adverse effect on European sites with regards to disturbance.
 
-#### **Recreational Pressure**
+#### Recreational Pressure
 
 - 4.30 Recreational use of a European site has the potential to:
   - Cause disturbance to sensitive species, particularly ground-nesting birds and (where relevant) wintering wildfowl;
@@ -9923,7 +9842,7 @@ the seasons in relation to a number of very specific factors, for example the wi
 
 understorey and one with a low shrub understorey). Horse traffic was found to cause the largest reduction in vegetation cover. The forb-dominated vegetation suffered greatest disturbance but recovered rapidly. Higher trampling intensities caused more disturbance.
 
-- 4.36 The most recent National Parks and Wildlife Report on European protected habitats and species in Ireland6 identified recreational infrastructure and leisure activities as a substantial threat and pressure to a large number of European sites. The report identifies the following habitats as having inadequate or bad overall status due to recreation, among other activities: drift lines, vegetated shingle, marram dunes (white dunes), embryonic shifting dunes, decalcified *Empetrum* dunes, fixed dunes (grey dunes), decalcified dune heath and calaminariam grassland. 'Development, construction and use of residential, commercial, industrial and recreational infrastructure and areas' is identified as a pressure in 41% of habitats. The report identifies that the main pressures on habitats are ecologically unsuitable grazing levels – which can be undergrazing (or even abandonment) as well as overgrazing; pollution of freshwaters and coastal marine waters; drainage and/or cutting of peatlands; invasive species; and recreational pressures.
+- 4.36 The most recent National Parks and Wildlife Report on European protected habitats and species in Ireland<sup>6</sup> identified recreational infrastructure and leisure activities as a substantial threat and pressure to a large number of European sites. The report identifies the following habitats as having inadequate or bad overall status due to recreation, among other activities: drift lines, vegetated shingle, marram dunes (white dunes), embryonic shifting dunes, decalcified *Empetrum* dunes, fixed dunes (grey dunes), decalcified dune heath and calaminariam grassland. 'Development, construction and use of residential, commercial, industrial and recreational infrastructure and areas' is identified as a pressure in 41% of habitats. The report identifies that the main pressures on habitats are ecologically unsuitable grazing levels – which can be undergrazing (or even abandonment) as well as overgrazing; pollution of freshwaters and coastal marine waters; drainage and/or cutting of peatlands; invasive species; and recreational pressures.
 - 4.37 Forty-nine European sites listed in Table 6 overlap with at least one proposed 4km wide NCN corridor and are designated for at least one of the habitats listed above. Those corridors where the entire 4km width traverses a European site and where it has the potential to introduce new access into an SAC or SPA pose the greatest potential for recreational impacts and are the subject of detailed discussion below.
 - 4.38 Using existing infrastructure through European sites (e.g. existing routes or greenways) for sections of the NCN may not materially alter the exposure of those European sites to disturbance above the existing baseline level. Even new infrastructure may not increase recreational disturbance risk if, for example, public access to the site is already well managed, the features are not particularly disturbance sensitive, and/or the new infrastructure is located such that it would not materially increase exposure of the qualifying interests of the site to disturbance. However, improving and creating new cycle routes past European sites could create easier access to the site and its sensitive features, and therefore cause greater pressure, with regards to both trampling by foot, erosion by bike and disturbance to sensitive species, on European sites in close proximity to the proposed cycle routes.
 - 4.39 Appendix C identifies the 4km wide NCN corridors that overlap with a European site and the European sites involved. In the vast majority of cases the nature of the 4km wide corridor is such that the final design of the cycle way could enable sensitive European sites to be avoided if required; site sensitivity would need to be considered during detailed design. As a general principle any new construction for a cycleway should remain at least 200m from European sites and this will generally work to restrict any potential increase in recreational access. If existing infrastructure through a European site (such as an existing road) is to be used to carry the cycle way then there should be an assessment of the implications for recreational pressure of providing the cycle way. If the implications are deemed unacceptable then the corridor is sufficiently wide the cycleway can be rerouted for that section. In developing the NCN three corridors were identified which entirely overlapped with European sites meaning that the final cycle route would have to traverse the European site(s) in some form:
@@ -9933,7 +9852,7 @@ understorey and one with a low shrub understorey). Horse traffic was found to ca
 - 4.40 For these three corridors it was identified that relatively limited amendments to the corridors would mean that the corridor would avoid entirely occupying European sites thus allowing for the possibility for the final cycle way to be located entirely outside European sites if required to avoid adverse effects on integrity. The version of all three corridors in the final NCN Plan thus incorporates this change.
 - 4.41 Notwithstanding these amendments, there remain seventeen instances of the entire width of the 4km wide corridor overlapping with a European site meaning that in these locations it would not be possible to determine a final routing within the corridor that entirely avoided the European site. In all instances this is due to the need for bridge crossings of rivers, either using existing infrastructure or new infrastructure, and
 
-6 The Status of EU Protected Habitats and Species in Ireland, 2019. https://www.npws.ie/publications/article-17-reports
+<sup>6</sup> The Status of EU Protected Habitats and Species in Ireland, 2019. https://www.npws.ie/publications/article-17-reports
 
 avoidance of the European site would entail significant rerouting of the corridor; in some cases even rerouting would be difficult because some of the destination settlements cannot be reached from the origin settlement without traversing an SAC or SPA:
 
@@ -9963,16 +9882,16 @@ avoidance of the European site would entail significant rerouting of the corrido
 - 4.44 In all three cases there is an existing road through the SPA so access already exists. If any works to the existing route, or any new route construction, were required, a study would need to be undertaken in detailed route design to confirm that there would be no material change in accessibility to affect nesting hen harrier.
 - 4.45 With this approach to design of the final routes it is considered that a framework exists at this NCN Plan level to avoid or adequately mitigate adverse effects on the integrity of European sites through recreational pressure.
 
-#### **Waterborne Pollution**
+#### Waterborne Pollution
 
 - 4.46 The quality of the water that feeds European sites is an important determinant of the nature of their habitats and the species they support. Poor water quality can have a range of environmental impacts: At high levels, toxic chemicals and metals can result in immediate death of aquatic life, and can have detrimental effects even at lower levels, including increased vulnerability to disease and changes in wildlife behaviour.
 - 4.47 Cycle routes in general operation would not increase pollution risk due to their nature e.g., non-motorised travel. However, any maintenance of these cycle routes once in operation would require further assessment when details on operational maintenance activities are developed. During construction, there is a risk of accidental pollution (such as runoff of sediment, chemicals, hydrocarbons and salt spray from de-icing) of aquatic, marine and riverine European sites during construction or the creation of new hard surfaces increasing surface water runoff, if they occur within close proximity of a sensitive European site.
 - 4.48 Depending on the nature and location of the works, impacts could occur at varying distances from the proposed cycle routes. As the NCN Plan includes 4km wide corridors within which a final route could be developed, all European sites within the proposed corridors are included within the analysis of this pathway.
-- 4.49 The proposed cycle corridors are likely to involve some construction such as improving the standards of the roads or widening to include a cycle lane which could cause a waterborne pollution event to occur. However, it is an offence to pollute the water environment in Ireland. This is legislated through the Local Government (Water Pollution) Act, 1977 (Office of the Attorney General, 1977) and the 1990 Amendment Act (Office of the Attorney General, 1990) where it states: "*a person shall not cause or permit any polluting matter to enter*  *waters* (3(1))". Waters within this definition includes: "*(a) any (or any part of any) river, stream, lake, canal,*  *reservoir, aquifer, pond, watercourse or other inland waters whether natural or artificial;* *(b) any tidal waters*  *and, (c)* *where the context permits, any* *beach, riverbank, salt marsh or other area which is contiguous to*  [anything previously mentioned]*"*.
+- 4.49 The proposed cycle corridors are likely to involve some construction such as improving the standards of the roads or widening to include a cycle lane which could cause a waterborne pollution event to occur. However, it is an offence to pollute the water environment in Ireland. This is legislated through the Local Government (Water Pollution) Act, 1977 (Office of the Attorney General, 1977) and the 1990 Amendment Act (Office of the Attorney General, 1990) where it states: "*a person shall not cause or permit any polluting matter to enter waters* (3(1))". Waters within this definition includes: "*(a) any (or any part of any) river, stream, lake, canal, reservoir, aquifer, pond, watercourse or other inland waters whether natural or artificial; (b) any tidal waters and, (c) where the context permits, any beach, riverbank, salt marsh or other area which is contiguous to*  [anything previously mentioned]*"*.
 - 4.50 Therefore, every project must have a duty of care to the water environment and produce and implement plans and procedures to prevent discharge from works entering surface, groundwater, wetlands or coastal waters. This is usually undertaken in the form of a Construction Environment Management Plan (CEMP) which includes measures for the protection of ground and surface waters, pollution prevention measures and emergency response plan for pollution events.
 - 4.51 As such it is regarded that the proposed cycle routes can be designed in a way to prevent pollution to the water environment to ensure no adverse effects from water pollution on any European site. The NCN Plan states that each project bought forward through the Plan is required to produce a CEMP to ensure compliance with the Water Pollution Act.
 
-#### **Direct Loss of Habitat**
+#### Direct Loss of Habitat
 
 4.52 Direct loss of habitat may occur where existing infrastructure is widened or where new cycle routes are constructed away from previous infrastructure through a European site. Removing land from European sites may affect the structure and function of a European site in several ways including reducing qualifying habitats or habitats upon which qualifying species rely, removal of food sources and nesting/roosting
 
@@ -10010,7 +9929,7 @@ opportunities or shelter. A reduction in the land available within the European 
 
 #### Corridor 5 (Letterkenny to Sligo)
 
-##### **Route** **Assessment** **Mitigation or avoidance measure** **to be included in NCN Plan**
+##### Route Assessment Mitigation or avoidance measure to be included in NCN Plan
 
 At Sligo, the entire 4km corridor traverses either the Cummeen Strand SPA and Cummeen Strand/Drumcliff Bay (Sligo Bay) SAC, or Lough Gill SAC. Cummeen Strand SAC is designated for its estuaries, mudflats and sandflats not covered by seawater at low tide, embryonic shifting dunes, shifting dunes along the shoreline with Ammophila arenaria (white dunes), fixed coastal dunes with herbaceous vegetation (grey dunes), *Juniperus communis* formations on heaths or calcareous grasslands and calcareous grassland. Lough Gill SAC is designated for its natural eutrophic lakes with Magnopotamion or Hydrocharition - type vegetation, calcareous grassland, oak woodland, alluvial forest, and populations of white-clawed crayfish, sea lamprey, brook lamprey, river lamprey, salmon and otter. The SPA is designated for its light-bellied brent goose, oystercatcher, redshank and wetland and waterbirds.
 
@@ -10036,38 +9955,20 @@ If detailed design work indicates that a new crossing of either Cummeen Strand S
 | --- | --- | --- |
 | Corridor 6 (Sligo to Enniskillin) Corridor 8 (Longford to Sligo) Corridor 9 (Sligo to Ballina) | At Ballisodare and again at Collooney the entire 4km corridor for all three routes traverses the Unshin River SAC. The SAC is designated for its water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation, its semi-natural dry grasslands and scrubland facies on calcareous substrates (\* important orchid sites), its Molinia meadows on calcareous, peaty or clayey-silt-laden soils, its alluvial forests with Alnus glutinosa and Fraxinus excelsior and its populations of salmon and otter. In all three cases it would not be possible to make the connection to Sligo from the south without crossing the Unshin River SAC due to the length of the river. | The approach to delivering this corridor should be as follows: 1. Where feasible the crossing will be made using existing road bridges; 2. Where engineering works to a road bridge would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or salmon population; 3. If a new bridge crossing the Unshin River SAC is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding salmon and otter will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of either species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. If detailed design work indicates that a new crossing of the Unshin River is required but it is not possible to deliver such a crossing over the SAC without an adverse effect on site integrity, the |
 |  |  | Corridor should be revised (such as to not to connect to Sligo) to demonstrate no adverse effect on site integrity. |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 | Corridor 10 (Ballina to Castlebar) | West of Foxford the entire 4km corridor traverses the River Moy SAC/ Lough Conn and Lough Cullin SPA. The SAC is designated for its lowland hay meadows, active raised bogs, degraded raised bogs still capable of natural regeneration, depressions on peat substrates of the Rhynchosporion, alkaline fens, old sessile oak woods with Ilex and Blechnum in the British Isles, alluvial forests with Alnus glutinosa and Fraxinus excelsior and its populations of white clawed crayfish, sea lamprey, brook lamprey, salmon and otter. It would be possible to divert around the SPA but due to the length and large area covered by the River Moy it would not be possible to deliver this corridor without a crossing of the River Moy SAC without a c. 20km detour and back. | The approach to delivering this corridor should be as follows: 1. Where feasible the crossing will be made using one of existing road bridges across the River Moy; 2. Where engineering works to a road bridge would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or white-clawed crayfish, salmon or lamprey populations; 3. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC/SPA boundaries and/or must involve no loss of qualifying SAC habitat or supporting habitat for SPA birds; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding SPA birds, salmon, lamprey and otter will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of either species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. If detailed design work indicates that a new crossing of the River Moy SAC or Lough Conn and Lough Cullin SPA would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to make the 20km eastwards detour to avoid the River Moy to demonstrate no adverse effect on site integrity. |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 | Corridor 12 (Galway to Castlebar) Corridor 13 (Castlebar to Longford) | In the vicinity of Lakeland Lower the entire 4km corridor for both routes traverses the River Moy SAC. Due to the length and large area covered by the River Moy it would not be possible to deliver this corridor without a crossing of the River Moy SAC without a c. 20km detour and back. | The approach to delivering this corridor should be as follows: 1. Where feasible the crossing will be made using one of existing road bridges across the River Moy; 2. Where engineering works to a road bridge would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or white-clawed crayfish, salmon or lamprey populations; 3. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding salmon, lamprey and otter will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of either species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. If detailed design work indicates that a new crossing of the River Moy SAC would not be possible |
 |  |  | without an adverse effect on site integrity, the Corridor should be revised, such as to make the 20km |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 | Corridor 19 (Limerick to Portlaoise) | Between Ballyduff and Carrowreagh the entire 4km corridor lies within Slieve Bloom Mountains SPA for at least 5km and it also passes through the SAC at Lacka. At Lacka the 4km buffer also crosses the River Barrow And River Nore SAC. The Slieve Bloom Mountains SAC is designated for its wet heaths with Erica tetralix, blanket bogs and alluvial forests with Alnus glutinosa and Fraxinus excelsior. The SPA is designated for its hen harrier population. The River Barrow and Nore SAC is designated for its estuaries, mudflats and sandflats not covered by seawater at low tide, reefs, Salicornia and other annuals colonising mud and sand, Atlantic salt meadows, Mediterranean salt meadows, Water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation, European dry heaths, Hydrophilous tall herb fringe communities of plains and of the montane to alpine levels, Petrifying springs with tufa formation, Old sessile oak woods with Ilex and Blechnum in the British Isles, Alluvial forests with Alnus glutinosa and Fraxinus excelsior, Desmoulin's Whorl Snail, Freshwater Pearl Mussel, White-clawed Crayfish, Sea Lamprey, Brook Lamprey, River Lamprey, Twaite Shad, Salmon, Otter, Killarney Fern and Nore Pearl Mussel. There is no way to make the connection to Portlaoise without traversing the River Barrow & River Nore SAC and/or the River Nore SPA. | The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow the existing road through the SAC/SPA; 2. Where engineering works to the road would be required to render it suitable, there must be no loss of SAC habitat and an assessment would be required to ensure there was no loss of functionally-linked habitat that might affect the ability of the SPA to support its hen harrier population. Construction must be timed to avoid the sensitive season for hen harrier. 3. Where engineering works to a road bridge across the River Barrow & River Nore SAC would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. They must be situated so that no loss of SAC plant species would arise. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or Desmoulin's Whorl Snail, Freshwater Pearl Mussel, White-clawed Crayfish, Sea Lamprey, Brook Lamprey, River Lamprey, Twaite Shad, Salmon, Otter, Killarney Fern and Nore Pearl Mussel populations; 4. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC/SPA boundaries and/or must involve no loss of qualifying SAC habitat or supporting habitat for SPA birds; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding hen harrier, otter and qualifying fish species will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of any species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 |  |  | f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. |
 |  |  | If detailed design work indicates that any improvements to the existing road through the Slieve Bloom Mountains SAC/SPA or a new crossing of the River Nore would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to end before Portlaoise to demonstrate no adverse effect on site integrity. |
 | Corridor 20 (Limerick to Athlone) | At Templedew the entire 4km corridor crosses the River Shannon Callows SAC and Middle Shannon Callows SPA. The SAC is designated for Molinia meadows on calcareous, peaty or clayey-silt-laden soils, lowland hay meadows, alkaline fens, limestone pavements, alluvial forests with Alnus glutinosa and Fraxinus excelsior and its population of otter. The SPA is designated for whooper swan, wigeon, corncrake, golden plover, lapwing, back-tailed godwit, black-headed gull and its wetland and waterbird assemblage. There is no way to make the connection to Athlone without crossing the River Shannon and thus traversing the SAC and/or SPA or crossing the River Suck Callows SPA. | The approach to delivering this corridor should be as follows: 1. Where feasible the crossing will be made one of the existing road bridges across the River Shannon; 2. Where engineering works to a road bridge would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks; 3. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC/SPA boundaries and/or must involve no loss of qualifying SAC habitat or supporting habitat for SPA birds; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding SPA birds and otter will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of either species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 |  |  | If detailed design work indicates that a new crossing of the River Shannon would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to end south of the River Shannon to demonstrate no adverse effect on site integrity. |
 | Corridor 21 (Galway to Athlone) | At Ballinasloe the entire 4km corridor traverses the River Suck Callows SPA. The SPA is designated for its population of whooper swan, wigeon, golden plover, lapwing, Greenland white fronted goose and its wetland and waterbird assemblage. There is no way to make the connection to Athlone without crossing the River Suck Callows SPA or crossing the River Shannon (and its European sites). | The approach to delivering this corridor should be as follows: 1. Where feasible the crossing will be made one of the existing road bridges across the River Suck; 2. Where engineering works to a road bridge would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity; 3. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SPA boundaries and/or must involve no loss of supporting habitat for SPA birds; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure that no damage to banks occurs; c. A noise impact assessment of bridge construction regarding SPA birds will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population. d. Water quality protection measures will be required. e. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. If detailed design work indicates that a new crossing of the River Suck would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to end south of the River Suck to demonstrate no adverse effect on site integrity. |
 | Corridor 25 (Tralee to Limerick) | At Ballynageragh, Ballyhorgan East and Shanbally the entire 4km corridor traverses the Lower River Shannon SAC. The SAC is designated for sandbanks which are slightly covered by sea water all the time, estuaries, mudflats and sandflats not covered by seawater at low tide, coastal lagoons, large shallow inlets and bays, reefs, perennial vegetation of stony banks, vegetated sea cliffs of the Atlantic and Baltic coasts, Salicornia and other annuals colonising mud and sand, Atlantic salt meadows, Mediterranean salt meadows, water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation, Molinia meadows on calcareous, peaty or clayey-silt-laden soils, alluvial forests with Alnus glutinosa and | The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow existing roads through the SPA and across the SAC river; 2. Where engineering works to the road would be required to render it suitable, an assessment would be required to ensure there was no loss of functionally-linked habitat that might affect the ability of the SPA to support its hen harrier population. Construction must be timed to avoid the sensitive season for hen harrier. 3. Where engineering works to a road bridge across the Lower River Shannon SAC would be required to render it suitable, any permanent works must remain out of the water column, |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 |  | Fraxinus excelsior and its populations of freshwater pearl mussel, sea lamprey, brook lamprey, river lamprey, salmon, otter and bottlenose dolphin. Between Doonakenna and Glendarragh much of the 4km corridor lies across Stack's to Mullaghareirk Mountains, West Limerick Hills and Mount Eagle SPA. The SPA is designated for its population of hen harrier. It would be possible to make the connection to Limerick without traversing the SPA by moving the corridor south of the SPA but it is not possible to make the connection to Limerick without traversing either the Lower River Shannon SAC or the Blackwater River SAC. | unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. They must be situated so that no loss of SAC plant species would arise. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or qualifying fish and dolphin populations; 4. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC/SPA boundaries and/or must involve no loss of qualifying SAC habitat or supporting habitat for SPA birds; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding hen harrier, otter and qualifying fish and dolphin species will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of any species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. If detailed design work indicates that any improvements to existing roads through the Stack's to Mullaghareirk Mountains, West Limerick Hills and Mount Eagle SPA, or a new crossing of the River Shannon, would not be possible without an adverse effect on site integrity, the Corridor should be |
 | Corridor 36 (Cork to Waterford) | Between Muckridge and Tinnabinna the entire 4km corridor traverses the Blackwater Estuary SPA and Blackwater River (Cork/Waterford) SAC and at Killongford it traverses Dungarvan Harbour SPA. | revised, such as to end before Limerick to demonstrate no adverse effect on site integrity. The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow existing roads through the SPA and across the SAC; 2. Where engineering works to the bridge and roads through the SAC/SPAs would be required to render it suitable, an assessment would be required to ensure there was no |
 
-#### **Route** **Assessment** **Mitigation or avoidance measure** **to be included in NCN Plan** Blackwater River SAC is designated for its estuaries, mudflats and sandflats not covered by seawater at low tide, perennial vegetation of stony banks, Salicornia and other annuals colonising mud and sand, Atlantic salt meadows, Mediterranean salt meadows, water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation, old sessile oak woods with Ilex and Blechnum in the British Isles, alluvial forests with Alnus glutinosa and Fraxinus excelsior, freshwater pearl mussel, white-clawed crayfish, sea lamprey, brook lamprey, river lamprey, twaite shad, salmon, otter and Killarney fern. Dungarvan Harbour SPA is designated for its great crested grebe, light-bellied brent goose, shelduck, red-breasted merganser, oystercatcher, golden plover, grey plover, lapwing, knot, dunlin, black-tailed godwit, bar-tailed godwit, curlew, redshank, turnstone and its population of wetland and waterbirds. It would not be possible to make the connection to Waterford without traversing the River Blackwater SAC.
+#### **Route Assessment Mitigation or avoidance measure to be included in NCN Plan** Blackwater River SAC is designated for its estuaries, mudflats and sandflats not covered by seawater at low tide, perennial vegetation of stony banks, Salicornia and other annuals colonising mud and sand, Atlantic salt meadows, Mediterranean salt meadows, water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation, old sessile oak woods with Ilex and Blechnum in the British Isles, alluvial forests with Alnus glutinosa and Fraxinus excelsior, freshwater pearl mussel, white-clawed crayfish, sea lamprey, brook lamprey, river lamprey, twaite shad, salmon, otter and Killarney fern. Dungarvan Harbour SPA is designated for its great crested grebe, light-bellied brent goose, shelduck, red-breasted merganser, oystercatcher, golden plover, grey plover, lapwing, knot, dunlin, black-tailed godwit, bar-tailed godwit, curlew, redshank, turnstone and its population of wetland and waterbirds. It would not be possible to make the connection to Waterford without traversing the River Blackwater SAC.
 
 - loss of SAC habitat or of functionally-linked habitat that might affect the ability of the SPA to support its bird population. Construction must be timed to avoid the winter period.
 - 3. Where engineering works to a road bridge across the Blackwater River SAC would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. They must be situated so that no loss of SAC plant species would arise. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or qualifying fish populations;
@@ -10085,28 +9986,16 @@ If detailed design work indicates that any improvements to existing roads throug
 | --- | --- | --- |
 | Corridor 37 (Cork to Fermoy) | At Ballinterry the entire 4km route corridor traverses the Blackwater River (Cork/Waterford) SAC. It would be possible to route around the SAC with a c. 12km diversion to the west. | The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow existing road bridges across the SAC; 2. Where engineering works to any bridge across the SAC would be required to render it suitable, an assessment would be required to ensure there was no loss of SAC habitat. 3. Where engineering works to a road bridge across the Blackwater River SAC would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. They must be situated so that no loss of SAC plant species would arise. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or qualifying fish populations; 4. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding hen harrier, otter and qualifying fish species will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of any species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. |
 |  |  | If detailed design work indicates that a new crossing of the Blackwater River, would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to divert to west around the SAC to demonstrate no adverse effect on site integrity. |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 | Corridor 38 (Cork to Limerick) | The entire 4km corridor traverses the Blackwater River (Cork/Waterford) SAC at Mallow. It would be possible to route around the SAC with a c. 12km diversion to the west. | The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow existing road bridges across the SAC; 2. Where engineering works to any bridge across the SAC would be required to render it suitable, an assessment would be required to ensure there was no loss of SAC habitat. 3. Where engineering works to a road bridge across the Blackwater River SAC would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. They must be situated so that no loss of SAC plant species would arise. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or qualifying fish populations; 4. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding otter and qualifying fish species will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of any species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. |
 |  |  | If detailed design work indicates that a new crossing of the Blackwater River, would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to divert to west around the SAC to demonstrate no adverse effect on site integrity. |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 | Corridor 40 (Limerick to Kilkenny) | Between Newport and Kilcommon the entire 4km corridor encompasses the Slievefelim to Silvermines Mountains SPA and Lower River Shannon SAC. The SPA is designated for its hen harrier population. The reasons for SAC designation have already been given. At Birchhill the entire 4km corridor traverses the Lower River Suir SAC. The SAC is designated for Atlantic salt meadows, Mediterranean salt meadows, water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation, Hydrophilous tall herb fringe communities of plains and of the montane to alpine levels, old sessile oak woods with Ilex and Blechnum in the British Isles, alluvial forests with Alnus glutinosa and Fraxinus excelsior, Taxus baccata woods of the British Isles and its populations of freshwater pearl mussel, white clawed crayfish, sea lamprey, brook lamprey, river lamprey, twaite shad, salmon and otter. It would be possible to route the corridor south of the SPA and north of the Lower River Suir SAC. However, it would not be possible to make the connection with Kilkenny without traversing the Lower River Shannon. | The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow existing roads through the SPA and across the SAC river; 2. Where engineering works to the road would be required to render it suitable, an assessment would be required to ensure there was no loss of functionally-linked habitat that might affect the ability of the SPA to support its hen harrier population. Construction must be timed to avoid the sensitive season for hen harrier. 3. Where engineering works to a road bridge across the Lower River Shannon SAC or Lower River Suir SAC would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. They must be situated so that no loss of SAC plant species would arise. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or qualifying fish and dolphin populations; 4. If a new bridge is required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC/SPA boundaries and/or must involve no loss of qualifying SAC habitat or supporting habitat for SPA birds; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding hen harrier, otter and qualifying fish and dolphin species will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of any species. e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 |  |  | If detailed design work indicates that any improvements to existing roads through the Slievefelim to Silvermines Mountains SPA, or a new crossing of the River Shannon or Suir, would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to divert south of the SPA and north of the River Suir to demonstrate no adverse effect on site integrity. |
 | Corridor 49 (Enniscorthy to Wicklow) | At Enniscorthy, Clovass and Clonhenret the entire 4km corridor traverses the Slaney River Valley SAC. The SAC is designated for estuaries, mudflats and sandflats not covered by seawater at low tide, Atlantic salt meadows, Mediterranean salt meadows, water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho Batrachion vegetation, old sessile oak woods with Ilex and Blechnum in the British Isles, alluvial forests with Alnus glutinosa and Fraxinus excelsior and its populations of freshwater pearl mussel, sea lamprey, brook lamprey, river lamprey, twaite shad, salmon, otter and harbour seal. It would be possible to avoid any crossings of the SAC by moving the corridor approximately 4km to the east. | The approach to delivering this corridor should be as follows: 1. Where feasible the corridor will follow existing road bridges across the SAC; 2. Where engineering works to any bridge across the SAC would be required to render it suitable, an assessment would be required to ensure there was no loss of SAC habitat. 3. Where engineering works to a road bridge across the Slaney River would be required to render it suitable, any permanent works must remain out of the water column, unless it can be demonstrated this would not affect site integrity, and must not hinder potential for otter passage along the riverbanks. If any temporary 'in river' works were to be necessary, studies (including but not limited to underwater noise and hydrodynamic studies), and potentially mitigation, would be required to ensure the works could be delivered without an adverse effect on the SAC habitats or qualifying fish or seal populations; 4. If any new bridges are required, the following general requirements should be followed in designing and assessing the structure: a. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat; b. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented; c. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above. d. A noise impact assessment of bridge construction regarding otter and qualifying fish and seal species will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of any species. |
 |  |  | e. Water quality protection measures will be required as well as a hydrological study to confirm any new construction would not affect special interest features that are hydrologically sensitive (e.g. alluvial woodland). |
-
-| Route | Assessment | Mitigation or avoidance measure to be included in NCN Plan |
-| --- | --- | --- |
 |  |  | f. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. |
 |  |  | If detailed design work indicates that a new crossing of the Blackwater River, would not be possible without an adverse effect on site integrity, the Corridor should be revised, such as to divert east around the SAC to demonstrate no adverse effect on site integrity. |
 
-#### **Loss of Functionally Linked Habitat**
+#### Loss of Functionally Linked Habitat
 
 4.56 This is defined as the loss of habitat which is outside of the boundary of a European site, but which is critical to its functioning. For example, the loss of habitat outside of an SPA which is used for foraging purposes by qualifying bird species for which the SPA is designated, is regarded as loss of functionally-linked habitat. The distance related to loss of functionally-linked habitat is dependent on the species in question and can vary greatly. A variety of species specific buffers are listed within Table 5 below to give an overview of distances that may need to be considered. This is not intended to be a comprehensive list of all mobile species for which European sites in Ireland are designated.
 
@@ -10115,7 +10004,7 @@ If detailed design work indicates that any improvements to existing roads throug
 | SPECIES | BUFFER DISTANCE | | | | |
 | --- | --- | --- | --- | --- | --- |
 | Invertebrates |  |
-| Freshwater pearl mussel Margaritifera margaritifera | Use of a screening buffer not appropriate for this species. The possibility of an impact pathway for freshwater pearl mussel relies on there being hydrological connectivity to a development, rather than being located within a certain distance. | | | | | |
+| Freshwater pearl mussel Margaritifera margaritifera | Use of a screening buffer not appropriate for this species. The possibility of an impact pathway for freshwater pearl mussel relies on there being hydrological connectivity to a development, rather than being located within a certain distance. | | | | |
 | Fish |  |
 | Sea lamprey Petromyzon marinus Brook lamprey Lampetra planeri River lamprey Lampetra fluviatilis Atlantic salmon Salmo salar | Use of a screening buffer not appropriate for fish species. Pathway for impacts depends largely on there being a hydrological connection between the development and the qualifying fish species of a given SAC. The source-pathway-receptor approach must therefore be adopted, and distances over which effects could occur will vary accordingly. | | | | |
 | Mammals |  |
@@ -10128,11 +10017,11 @@ If detailed design work indicates that any improvements to existing roads throug
 | Whooper swan Cygnus cygnus | 5km (Scottish Natural Heritage, 2016) |
 | Greylag goose Anser anser | 2km (Scottish Natural Heritage, 2016) |
 | Golden plover Pluvialis apricaria and lapwing Vanellus vanellus | 20km (Natural England, 2019) | | | | |
-| Merlin Falco columbarius | 5km (Scottish Natural Heritage, 2016) | | | | | |
+| Merlin Falco columbarius | 5km (Scottish Natural Heritage, 2016) | | | | |
 | Hen harrier Circus cyaneaus | 2km (Scottish Natural Heritage, 2016) |
-| Peregrine falcon Falco peregrinus | 2km (Scottish Natural Heritage, 2016) | | | | | |
+| Peregrine falcon Falco peregrinus | 2km (Scottish Natural Heritage, 2016) | | | | |
 
-7 https://www.bats.org.uk/our-work/landscapes-for-bats/core-sustenance-zones
+<sup>7</sup> https://www.bats.org.uk/our-work/landscapes-for-bats/core-sustenance-zones
 
 | Pink-footed goose Anser brachyrhncus | 20km (Scottish Natural Heritage, 2016) | | | |
 | --- | --- | --- | --- | --- |
@@ -10145,14 +10034,14 @@ If detailed design work indicates that any improvements to existing roads throug
 
 - simply of adopting and designating existing cycleways), it would be speculative to discuss specific European sites any further afield.
 - 4.61 The considerable width of the 4km wide NCN corridors compared to the narrow nature of the final cycle route that will be identified within each corridor, and that parts of any route could utilise existing infrastructure and will do so where feasible, mean that it will be possible to design final routes in a way that the individual initiatives could avoid functionally-linked habitat or avoid having a likely significant effect on such habitat. As such a paragraph in the NCN Plan states that each proposed cycle route should undertake a project level Appropriate Assessment, to determine whether any interventions would have an adverse effect with regards to loss of functionally linked habitat for mobile SAC or SPA features. More detailed advice is provided for each of the NCN Corridors in Appendix C where possible.
-- 4.62 For example, in Appendix C a version of the following recommendation is made for each relevant corridor: *'Since a large part of the* *corridor* *either overlaps with, or lies within 2km of, Lough Swilly SPA, there will*  *need to be consideration of any potential for loss of functionally-linked habitat for SPA birds once the actual*  *cycle route is determined. This will only be required if new construction is required within natural habitats.*  *In such a situation wintering bird surveys to determine use of the habitats by SPA birds may be required*  *and, if necessary, appropriate mitigation provided to ensure no adverse effect on the integrity of the*  *European site before the works are consented'.*
+- 4.62 For example, in Appendix C a version of the following recommendation is made for each relevant corridor: *'Since a large part of the corridor either overlaps with, or lies within 2km of, Lough Swilly SPA, there will need to be consideration of any potential for loss of functionally-linked habitat for SPA birds once the actual cycle route is determined. This will only be required if new construction is required within natural habitats. In such a situation wintering bird surveys to determine use of the habitats by SPA birds may be required and, if necessary, appropriate mitigation provided to ensure no adverse effect on the integrity of the European site before the works are consented'.*
 - 4.63 With the inclusion of this text in the NCN Plan, it is considered that a sufficient framework exists to ensure that the recommendations could be designed and delivered in such a way as to avoid an adverse effect on the integrity of European sites and the NCN Plan could be concluded not to have an adverse effects on the integrity of any European sites.
 
-#### **5.** **In Combination Assessment**
+#### 5. In Combination Assessment
 
 5.1 The Plans which have been considered within the in-combination assessment are listed within Chapter 2 (Methodology).
 
-#### **National and Regional Plans**
+#### National and Regional Plans
 
 - 5.2 The Climate Action Plan follows the Climate Act 2021, which commits Ireland to a legally binding target of net-zero greenhouse gas emissions no later than 2050, and a reduction of 51% by 2030. These targets are a key pillar of the Programme for Government. The plan sets out indicative ranges of emissions reductions for each sector of the economy. It also sets out the actions needed to deliver on these climate targets. The plan calls for a significant reduction in transport emissions by 2030. (Following on from this, a target of a 50% reduction has been set). Measures will be aimed at enabling 500,000 extra walking, cycling and public transport journeys per day by 2030. An Annex to the plan outlines 493 actions to be taken to meet the targets outlined in the plan. Several actions are related to delivering cycling and walking infrastructure and encouraging an increased level of modal shift towards active travel and away from private car use, while Action 232 specifically calls for the development of a coherent and connected National Cycle Network Plan. The NCN Plan will therefore be key to delivering objectives of the Climate Action Plan but the Action Plan is an intentionally high level document and does not set out or commit to detailed specific schemes. As such it will not have in combination effects with the NCN Plan.
 - 5.3 Cycling and walking has been given a high level of prominence and ongoing importance in the October 2020 Programme for Government (PfG) Statement. Significant funding is earmarked to improve the facilities and functions to enable people to travel by bicycle (and foot), ultimately improving people's quality of life, air quality, as well as Ireland's commitments to sustainability and decarbonisation. The PfG mandates that every local authority, with assistance from the National Transport Authority (NTA), adopts a high-quality cycling policy, carries out an assessment of their roads network and develops cycle network plans, which will be implemented with the help of a suitably qualified Cycling Officer with clear powers and roles. Development of the NCN will take cognisance of the county-level cycle network plans and the need for appropriate interface between networks. As well as the mandated development of cycle network planning, delivery and positioning of qualified personnel, the PfG seeks more cycling to schools, widening of cycling incentives for employment (Bike to Work) and ongoing enhancement of safety through policy and legislation review. Development of the NCN is consistent with the ambitions outlined in the Programme for Government. The Programme for Government does not itself set out any specific schemes but rather provides direction to lower-tier authorities when they are developing their plans and schemes. As such the Programme for Government will not have in combination effects with the NCN Plan.
@@ -10170,25 +10059,25 @@ national, regional and local planning and investment decisions in Ireland over t
 - 5.8 The Outdoor Recreational Plan (ORP) sets out a strategy to revolutionise the provision of outdoor recreational facilities and services on public owned land. The plan sets out to deliver world-class outdoor infrastructure and services in Ireland by taking advantage of the potential of resources the state already owns. Chapter 2.5 of the Plan, "Healthy Ireland", outlines a framework for improved health and well-being and notes that goals outlined in this framework could be met by increasing the amount of public recreational space available. These goals include: increasing the proportion of people who are healthy at all stages of life, reducing health inequalities and providing opportunities for healthy outdoor recreation, close to people and in all parts of the country. Development of the NCN will contribute to achieving these goals by providing increased facilities for active modes. As with the other strategies and national plans discussed up to this point, the ORP is a very high-level declaration of policy and does not detail specific schemes or imply consent for particular plans or schemes. Therefore, it will not have in combination effects with the NCN Plan.
 - 5.9 The 2021 GDA Cycle Network Plan aims to strengthen access and local permeability within Dublin and GDA towns and cycling connectivity between them. The 2021 GDA Cycle Network Plan covers the entire Greater Dublin Area and therefore includes proposals for improvements within district centres and county towns throughout Dublin, Meath, Kildare and Wicklow. The updated plan also outlines a new classification system for cycle routes, which represents a step change towards more tailored cycling environments. The revised classification differentiates between 'utility' movements and 'leisure' movements, acknowledging that different types of cycling facilities are appropriate for different intended uses, although it may sometimes be the case that a single route corridor would be appropriate for both uses. These proposals and the potential for overlap / interface with the NCN were considered during the NCN Plan development. There is clearly potential for specific cycle routes in the Cycle Network Plan to be developed at approximately the same time as those in the Dublin area for the NCN Plan (51 Bray to Dublin, 67 Dublin to Leixlip, 68 Naas to Dublin, 69 Swords to Dublin Airport, 70 Celbridge to Dublin, 71 Grand Canal Greenway, 72 Dublin Port to Heuston Station via Connolly Station and 73 Swords to Dublin) and for in combination effects to result either during construction (e.g. noise and air quality impacts) or operation (increased recreational accessibility to sensitive European sites). However, the mitigation hierarchy and strategy set out within the NCN Plan and this NIS will ensure that any contribution of the NCN Plan to in combination effects will be avoided or adequately mitigated. As with the NCN Plan the GDA Cycle Network Plan will require its own AA Screening and NIS (where necessary) and to detail required mitigation.
 
-#### **County Development Plans**
+#### County Development Plans
 
 - 5.10 Development Plans are the most likely plans to affect the NCN in combination as the main source of additional recreational pressure is associated with increased housing and an increased residential population. Recreation is likely to be the main impact that could arise in-combination with the proposed NCN Corridors if the final routes do not take account of potential to increase recreational access to European sites where that does not already exist. The County Development Plans reviewed set out the housing needed for the plan period. In total the County Development Plans allocate over 247,131 net new dwellings over the plan periods. This may work in combination with the NCN if the proposed cycle corridors created access to recreationally sensitive areas of European sites to more visitors.
-- 5.11 However, many County Development Plans have policies within them to ensure that the plan itself does not cause adverse impacts alone or in-combination, such as the adopted Wicklow County Development Plan 2016-2022 (Wicklow County Council, 2016) which states "*NH2 –* *No projects giving rise to significant*
+- 5.11 However, many County Development Plans have policies within them to ensure that the plan itself does not cause adverse impacts alone or in-combination, such as the adopted Wicklow County Development Plan 2016-2022 (Wicklow County Council, 2016) which states "*NH2 – No projects giving rise to significant*
 
-*cumulative, direct, indirect, or secondary impacts on Natura 2000 sites arising from their size or scale, land*  *take, proximity, resource requirements, emissions (disposal to land, water or air), transportation*  *requirements, duration of construction, operation, decommissioning or from any other effects shall be*  *permitted on the basis of this plan (either* *individually or in combination with other plans or projects**8* *)"*.
+*cumulative, direct, indirect, or secondary impacts on Natura 2000 sites arising from their size or scale, land take, proximity, resource requirements, emissions (disposal to land, water or air), transportation requirements, duration of construction, operation, decommissioning or from any other effects shall be permitted on the basis of this plan (either individually or in combination with other plans or projects<sup>8</sup> )"*.
 
-5.12 Additionally, each of the Development Plans are required to have an Appropriate Assessment to assess their own contribution to impacts such as recreational pressure, as well as recreational pressure in combination, and would only be adopted where there was no adverse impact on European sites. For example: the conclusion of the adopted (2016-2022) Wicklow County Development Plan Appropriate Assessment (Wicklow County Council & CAAS Ltd, 2016) states: *"Stage 1 screening and Stage 2*  *appropriate assessment of the Wicklow County Development Plan 2016 -* *2022 have been carried out.*  *Implementation of the Plan has the potential to result in impacts to the integrity of the Natura 2000 network,*  *if unmitigated.*
+5.12 Additionally, each of the Development Plans are required to have an Appropriate Assessment to assess their own contribution to impacts such as recreational pressure, as well as recreational pressure in combination, and would only be adopted where there was no adverse impact on European sites. For example: the conclusion of the adopted (2016-2022) Wicklow County Development Plan Appropriate Assessment (Wicklow County Council & CAAS Ltd, 2016) states: *"Stage 1 screening and Stage 2 appropriate assessment of the Wicklow County Development Plan 2016 - 2022 have been carried out. Implementation of the Plan has the potential to result in impacts to the integrity of the Natura 2000 network, if unmitigated.*
 
-*The risks to the safeguarding and integrity of the qualifying interests and conservation objectives of the*  *Natura 2000 network have been addressed by the inclusion of mitigation measures that will prioritise the*  *avoidance of impacts in the first place and mitigate impacts where these cannot be avoided. In addition, all*  *lower level plans and projects arising through the implementation of the Plan will themselves be subject to*  *AA when further details of design and location* *are known.*
+*The risks to the safeguarding and integrity of the qualifying interests and conservation objectives of the Natura 2000 network have been addressed by the inclusion of mitigation measures that will prioritise the avoidance of impacts in the first place and mitigate impacts where these cannot be avoided. In addition, all lower level plans and projects arising through the implementation of the Plan will themselves be subject to AA when further details of design and location are known.*
 
-*Having incorporated mitigation measures, it* *is considered that the Plan will not have a significant adverse*  *effect on the integrity of the Natura 2000 network."*
+*Having incorporated mitigation measures, it is considered that the Plan will not have a significant adverse effect on the integrity of the Natura 2000 network."*
 
-- 5.13 At this strategic stage of the NCN the assessment has focussed on the 4km wide NCN corridors which are discussed collectively in sections 4 and 5 of this report and are detailed corridor by corridor in Appendix C. The work required to create future routes of the NCN in each corridor is also undetermined at this stage which means it is unknown where specific activities will be carried out and what they may be. However, this allows the cycle routes to be designed in a way to avoid adverse impact upon European sites. To ensure no adverse effect on European sites a paragraph similar to the above NH2 Policy from the Wicklow County Development Plan 2016-2022 will be incorporated into the NCN Plan with the addition of a sentence which provides for down the line assessment of each project for example: *"each project bought forward under the*  *NCN Plan should be subject to a project level appropriate assessment screening**2* *"*. Moreover, a series of specific recommendations have been provided in this report which will guide delivery of the final NCN Corridors. This includes a specific recommendation regarding careful routing to avoid recreational pressure effects: *'Where the cycle route will traverse a European site there will also need to be consideration at the*  *project level of any detailed design requirements (such as prevention of access) that will assess the potential*  *impact of any possible* *net increase in recreational access to, or pressure within, the European site* *and*  *determine if it is considered acceptable'.* This will be a general requirement within the NCN Plan. It also provides other specific restrictions including ensuring any new construction is kept at least 200m from any European sites where possible, using existing infrastructure where possible and appropriate, particularly regarding any roads and bridges to carry the cycle route over riverine European sites, and ensuring no new lighting is introduced in currently unlit areas unless it can be demonstrated that there would be no adverse effect on site integrity.
+- 5.13 At this strategic stage of the NCN the assessment has focussed on the 4km wide NCN corridors which are discussed collectively in sections 4 and 5 of this report and are detailed corridor by corridor in Appendix C. The work required to create future routes of the NCN in each corridor is also undetermined at this stage which means it is unknown where specific activities will be carried out and what they may be. However, this allows the cycle routes to be designed in a way to avoid adverse impact upon European sites. To ensure no adverse effect on European sites a paragraph similar to the above NH2 Policy from the Wicklow County Development Plan 2016-2022 will be incorporated into the NCN Plan with the addition of a sentence which provides for down the line assessment of each project for example: *"each project bought forward under the NCN Plan should be subject to a project level appropriate assessment screening<sup>2</sup> "*. Moreover, a series of specific recommendations have been provided in this report which will guide delivery of the final NCN Corridors. This includes a specific recommendation regarding careful routing to avoid recreational pressure effects: *'Where the cycle route will traverse a European site there will also need to be consideration at the project level of any detailed design requirements (such as prevention of access) that will assess the potential impact of any possible net increase in recreational access to, or pressure within, the European site and determine if it is considered acceptable'.* This will be a general requirement within the NCN Plan. It also provides other specific restrictions including ensuring any new construction is kept at least 200m from any European sites where possible, using existing infrastructure where possible and appropriate, particularly regarding any roads and bridges to carry the cycle route over riverine European sites, and ensuring no new lighting is introduced in currently unlit areas unless it can be demonstrated that there would be no adverse effect on site integrity.
 - 5.14 These measures will give a robust framework to the NCN Plan for projects brought forward under the plan in order to ensure they can be delivered in such a way as to have no adverse effect on European sites during construction or operation. If the delivery of each corridor can avoid adverse effects on European sites entirely then it will also address its contribution to any 'in combination' effect. With the approach and measures included in the NCN Plan, it can be concluded that the NCN Plan will not adversely affect any European site either alone or in combination with other plans and projects.
 
-*8* *Except as provided for in Section 6(4) of the Habitats Directive, viz. There must be:* *a) no alternative solution available, b)*  *imperative reasons of overriding public interest for the project to proceed; and c) adequate compensatory measures in place*.
+*<sup>8</sup> Except as provided for in Section 6(4) of the Habitats Directive, viz. There must be: a) no alternative solution available, b) imperative reasons of overriding public interest for the project to proceed; and c) adequate compensatory measures in place*.
 
-#### **6.** **Conclusions**
+#### 6. Conclusions
 
 - 6.1 An Appropriate Assessment Screening, and an Appropriate Assessment have been undertaken for the 4km wide cycle corridors identified in the NCN Plan. A total of 173 European sites were located within the network. These are shown in Table 6 of Appendix A.
 - 6.2 Taking into consideration each European site's qualifying features and their vulnerabilities as well as potential impacts the following impact pathways were identified as having potential to create a significant effect upon European sites:
@@ -10200,14 +10089,14 @@ national, regional and local planning and investment decisions in Ireland over t
   - Direct loss of habitat
   - Loss of functionally-linked habitat
 - 6.3 Each of these pathways has been discussed within the Appropriate Assessment (Chapter 4). At this stage the 4km wide corridors provide the ability for all final cycle routes to be designed in such a way as to minimise and potentially avoid impacts rendering them non-significant. However, to ensure a robust framework to capture any significant effects the following measures are included in the NCN Plan:
-  - i. The following text is included in the NCN Plan to provide a framework of protection for European sites: "*No projects giving rise to significant cumulative, direct, indirect, or secondary impacts on*  *Natura 2000 sites arising from their size or scale, land take, proximity, resource requirements,*  *emissions (disposal to land, water or air), transportation requirements, duration* *of construction,*  *operation, decommissioning or from any other effects shall be permitted on the basis of this plan*  *(either individually or in combination with other plans or projects**9* *)* *and each project brought forward*  *under the NCN Plan should be subject* *to a project level appropriate assessment screening*".;
+  - i. The following text is included in the NCN Plan to provide a framework of protection for European sites: "*No projects giving rise to significant cumulative, direct, indirect, or secondary impacts on Natura 2000 sites arising from their size or scale, land take, proximity, resource requirements, emissions (disposal to land, water or air), transportation requirements, duration of construction, operation, decommissioning or from any other effects shall be permitted on the basis of this plan (either individually or in combination with other plans or projects<sup>9</sup> ) and each project brought forward under the NCN Plan should be subject to a project level appropriate assessment screening*".;
   - ii. The NCN Plan includes a commitment that no project that has an adverse effect on the integrity of a European site will be progressed;
   - iii. The NCN Plan states that each project bought forward through the Plan will be required to produce a CEMP to ensure compliance with all relevant legislation;
-  - iv. The following text is included in the NCN Plan which will apply to all routes except the seventeen corridors where the entire corridor overlaps with at least one European site: '*In determining the*  *final route alignment, there will be a general principle of avoiding* *any new construction within 200m*  *of any European sites* *as a first preference. Where European sites are to be traversed existing*  *roads and bridges should be used to carry the cycle route,* *where feasible,* *and there should be no*  *new lighting introduced in currently unlit areas* *unless it can be demonstrated that there would be*  *no adverse effect on site integrity. Where the cycle route will traverse a European site there will*  *also be* *a need for* *consideration at the project level of any detailed design requirements (such as*  *prevention of access) that will assess the potential impact of any possible* *net increase in*  *recreational access to, or pressure within,* *the European site* *and determine if it is considered*  *acceptable. If any new construction within 200m is required* *to develop* *the cycle route a noise and* *air quality assessment (and potentially noise and air quality mitigation) will be required to ensure*  *there is no construction-related disturbance that could significantly affect SPA birds* *or significant*  *air pollution impacts on sensitive habitats. There will need to be consideration of any potential for*  *loss of functionally-linked habitat for SPA birds once the actual cycle route is determined. This will*  *only be required if new construction is required within natural habitats and loss of habitat is greater*  *than trivial; this is relevant because very little land is required for a cycle route. In such a situation*  *wintering bird surveys to determine use of the habitats by SPA birds may be required,* *followed by*
+  - iv. The following text is included in the NCN Plan which will apply to all routes except the seventeen corridors where the entire corridor overlaps with at least one European site: '*In determining the final route alignment, there will be a general principle of avoiding any new construction within 200m of any European sites as a first preference. Where European sites are to be traversed existing roads and bridges should be used to carry the cycle route, where feasible, and there should be no new lighting introduced in currently unlit areas unless it can be demonstrated that there would be no adverse effect on site integrity. Where the cycle route will traverse a European site there will also be a need for consideration at the project level of any detailed design requirements (such as prevention of access) that will assess the potential impact of any possible net increase in recreational access to, or pressure within, the European site and determine if it is considered acceptable. If any new construction within 200m is required to develop the cycle route a noise and air quality assessment (and potentially noise and air quality mitigation) will be required to ensure there is no construction-related disturbance that could significantly affect SPA birds or significant air pollution impacts on sensitive habitats. There will need to be consideration of any potential for loss of functionally-linked habitat for SPA birds once the actual cycle route is determined. This will only be required if new construction is required within natural habitats and loss of habitat is greater than trivial; this is relevant because very little land is required for a cycle route. In such a situation wintering bird surveys to determine use of the habitats by SPA birds may be required, followed by*
 
-*9* *Except as provided for in Section 6(4) of the Habitats Directive, viz. There must be: a) no alternative solution available, b)*  *imperative reasons of overriding public interest for the project to proceed; and c) adequate compensatory measures in place*.
+*<sup>9</sup> Except as provided for in Section 6(4) of the Habitats Directive, viz. There must be: a) no alternative solution available, b) imperative reasons of overriding public interest for the project to proceed; and c) adequate compensatory measures in place*.
 
-*micro-design adjustments to ensure the route results in no material loss,* *or, if necessary,*  *appropriate mitigation provided to ensure no adverse effect on the integrity of the European site*  *before the works are consented'*.
+*micro-design adjustments to ensure the route results in no material loss, or, if necessary, appropriate mitigation provided to ensure no adverse effect on the integrity of the European site before the works are consented'*.
 
 - 6.4 For each of the seventeen corridors whose entire width overlaps with at least one European site, Appendix C sets out the detailed approach to final route design and mitigation. The overlap is generally due to the need to traverse a riverine European site in order to complete the route. The approach is slightly different depending on the interest features of the European sites involved but in broad terms the approach is:
   - i. Where feasible the crossing will be made using the existing road bridges;
@@ -10215,7 +10104,7 @@ national, regional and local planning and investment decisions in Ireland over t
   - iii. If a new bridge crossing is required, the following general requirements should be followed in designing and assessing the structure:
     - 1. Any abutments must be located outside the SAC boundary and/or must involve no loss of qualifying SAC habitat;
     - 2. Any abutments must be located outside the river channel and must be set sufficiently far back from the bank top to ensure passage of otter along the banks is not prevented;
-    - 3. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above10 .
+    - 3. The soffit of the bridge should be sufficiently high that significant shading impacts on the water column and in river vegetation will not arise. Research suggests this would require a soffit height: deck width ratio of 0.7 or above<sup>10</sup> .
     - 4. A noise impact assessment of bridge construction regarding salmon and otter will be required, and potentially mitigation (such as seasonal restrictions on working, alternative construction methods or noise control techniques) to ensure no significant effect on the population of relevant species.
     - 5. Water quality protection measures will be required.
     - 6. Lighting should be avoided in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity.
@@ -10224,49 +10113,49 @@ national, regional and local planning and investment decisions in Ireland over t
 - 6.6 Given the flexibility of design of the proposed cycle corridors and the measures outlined above to guide and influence final route selection and outlining the detailed work that would be needed to inform the AA for each final route it can be concluded that the NCN would not have an adverse effect European sites alone.
 - 6.7 An in combination assessment was also undertaken of relevant plans and projects, which are listed in the Methodology (Chapter 2), which includes the County Development Plans of the Republic of Ireland. Given that each of the land use plans provide a policy for European site protection and each will have undergone their own appropriate assessment alone and in combination and would have concluded no adverse effects before the plans could become adopted, as well as the flexibility in design of the proposed NCN corridors and finally the measures outlined above, it can be concluded that the NCN Plan and the proposed cycle
 
-10 Broome, S.W., Craft, C.B., Struck, S.D. and M. San Clements. 2005. Effects of Shading from Bridges on Estuarine Wetlands. [pdf] Available at: https://connect.ncdot.gov/projects/planning/RNAProjDocs/2001-12FinalReport.pdf. A study undertaken by AECOM for a new bypass in the UK also investigated this issue, considering various different bridge types and dimensions across the country and the effect it had on riverine vegetation. This supported a preferred height:width ratio of 0.7 or above.
+<sup>10</sup> Broome, S.W., Craft, C.B., Struck, S.D. and M. San Clements. 2005. Effects of Shading from Bridges on Estuarine Wetlands. [pdf] Available at: https://connect.ncdot.gov/projects/planning/RNAProjDocs/2001-12FinalReport.pdf. A study undertaken by AECOM for a new bypass in the UK also investigated this issue, considering various different bridge types and dimensions across the country and the effect it had on riverine vegetation. This supported a preferred height:width ratio of 0.7 or above.
 
 corridors would not have an adverse effect on the integrity of European sites, either alone or in combination with other plans and projects.
 
-#### **7.** **References**
+#### 7. References
 
 Bright, J. et al., 2008. Map of bird sensitivities to wind farms in Scotland: A tool to aid planning and conservation. *Biological Conservation,* 141( ), pp. 2342-2356..
 
-Carlow County Council, 2015. *Carlow County Development Plan 2015 -* *2021.* [Online] Available at: https://www.carlow.ie/wp-content/uploads/2015/08/carlow-county-dev-plan-2015-2021.pdf [Accessed 26 May 2022].
+Carlow County Council, 2015. *Carlow County Development Plan 2015 - 2021.* [Online] Available at: https://www.carlow.ie/wp-content/uploads/2015/08/carlow-county-dev-plan-2015-2021.pdf [Accessed 26 May 2022].
 
-Carlow County Council, 2022. *Carlow Country Development Plan 2022 -* *2028.* [Online] Available at: https://consult.carlow.ie/system/files/materials/5/Carlow%20County%20Development%20Plan%202022%20%E2 %80%93%202028%20Issues%20Paper.pdf [Accessed 26 May 2022].
+Carlow County Council, 2022. *Carlow Country Development Plan 2022 - 2028.* [Online] Available at: https://consult.carlow.ie/system/files/materials/5/Carlow%20County%20Development%20Plan%202022%20%E2 %80%93%202028%20Issues%20Paper.pdf [Accessed 26 May 2022].
 
-Cavan County Council, 2021. *Cavan County Development Plan 2022 -* *2028.* [Online] Available at: https://www.cavancoco.ie/file-library/planning/draft\_writtenstatement\_web.pdf [Accessed 26 May 2022].
+Cavan County Council, 2021. *Cavan County Development Plan 2022 - 2028.* [Online] Available at: https://www.cavancoco.ie/file-library/planning/draft\_writtenstatement\_web.pdf [Accessed 26 May 2022].
 
-CJEU, 2004. *Judgment of the Court (Grand Chamber) of 7 September 2004. Landelijke Vereniging tot Behoud van*  *de Waddenzee and Nederlandse Vereniging tot Bescherming van Vogels v Staatssecretaris van Landbouw,*  *Natuurbeheer en Visserij..* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62002CJ0127 [Accessed 14 December 2021].
+CJEU, 2004. *Judgment of the Court (Grand Chamber) of 7 September 2004. Landelijke Vereniging tot Behoud van de Waddenzee and Nederlandse Vereniging tot Bescherming van Vogels v Staatssecretaris van Landbouw, Natuurbeheer en Visserij..* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62002CJ0127 [Accessed 14 December 2021].
 
-CJEU, 2005. *Judgment of the Court (Second Chamber) of 20 October 2005. Commission of the European*  *Communities v United Kingdom of Great Britain and Northern Ireland..* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62004CJ0006 [Accessed 14 December 2021].
+CJEU, 2005. *Judgment of the Court (Second Chamber) of 20 October 2005. Commission of the European Communities v United Kingdom of Great Britain and Northern Ireland..* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62004CJ0006 [Accessed 14 December 2021].
 
-CJEU, 2014. *Judgment of the Court (Second Chamber) of 15 May 2014. T.C. Briels and Others v Minister van*  *Infrastructuur en Milieu.* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CA0521 [Accessed 14 December 2021].
+CJEU, 2014. *Judgment of the Court (Second Chamber) of 15 May 2014. T.C. Briels and Others v Minister van Infrastructuur en Milieu.* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CA0521 [Accessed 14 December 2021].
 
-CJEU, 2018. *Judgment of the Court (Second Chamber) of 7 November 2018. Brian Holohan and Others v An Bord*  *Pleanála..* [Online] Available at: https://eur-lex.europa.eu/legal-content/GA/TXT/?uri=CELEX:62017CJ0461 [Accessed 14 December 2021].
+CJEU, 2018. *Judgment of the Court (Second Chamber) of 7 November 2018. Brian Holohan and Others v An Bord Pleanála..* [Online] Available at: https://eur-lex.europa.eu/legal-content/GA/TXT/?uri=CELEX:62017CJ0461 [Accessed 14 December 2021].
 
-CJEU, 2018. *Judgment of the Court (Seventh Chamber) of 12 April 2018. People Over Wind and Peter Sweetman*  *v Coillte Teoranta.* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62017CJ0323 [Accessed 14 December 2021].
+CJEU, 2018. *Judgment of the Court (Seventh Chamber) of 12 April 2018. People Over Wind and Peter Sweetman v Coillte Teoranta.* [Online] Available at: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62017CJ0323 [Accessed 14 December 2021].
 
-Clare County Council, 2021. *Clare County Development Plan 2023 -* *2029.* [Online] Available at: https://clarecdp2023-2029.clarecoco.ie/stage2-draft/display/volume-1-written-statement-45158.pdf [Accessed 26 May 2022].
+Clare County Council, 2021. *Clare County Development Plan 2023 - 2029.* [Online] Available at: https://clarecdp2023-2029.clarecoco.ie/stage2-draft/display/volume-1-written-statement-45158.pdf [Accessed 26 May 2022].
 
 Cole, D. N., 1995. Experimental trampling of vegetation. I. Relationship between trampling intensity and vegetation response. *Journal of Applied Ecology,* 32(1), pp. 203-214.
 
-Cole, D. N., 1995. Experimental Trampling of Vegetation. II. Predictors of Resistance and Resilience. *Journal of*  *Applied Ecology,* 32(1), pp. 215-224.
+Cole, D. N., 1995. Experimental Trampling of Vegetation. II. Predictors of Resistance and Resilience. *Journal of Applied Ecology,* 32(1), pp. 215-224.
 
 Cole, D. N. & Spildie, D. R., 1998. Hiker, horse and llama trampling effects on native vegetation in Montana, USA. *Journal of Environmental Management,* 53(1), pp. 61-71.
 
-Cork County Council, 2022. *Cork County Development Plan 2022 -* *2028.* [Online] Available at: https://www.corkcoco.ie/sites/default/files/2022- 01/Part%201a%20Combined%20Amendments%20Vol%201%20Ch%201- 10%20for%2018th%20Jan\_V2%20margins%20with%20covers.%20amended.pdf [Accessed 26 May 2022].
+Cork County Council, 2022. *Cork County Development Plan 2022 - 2028.* [Online] Available at: https://www.corkcoco.ie/sites/default/files/2022- 01/Part%201a%20Combined%20Amendments%20Vol%201%20Ch%201- 10%20for%2018th%20Jan\_V2%20margins%20with%20covers.%20amended.pdf [Accessed 26 May 2022].
 
 Cutts, N. & Allan, J., 1999. *Avifaunal Disturbance Assessment. Flood Defence Works: Salt End.,* s.l.: Environment Agency.
 
-Cutts, N., Phelps, A. & Burdon D, 2009. *Construction and waterfowl: defining sensitivity, response, impacts and*  *guidance,* s.l.: Humber INCA, Institute of Estuarine and Coastal Studies, University of Hull.
+Cutts, N., Phelps, A. & Burdon D, 2009. *Construction and waterfowl: defining sensitivity, response, impacts and guidance,* s.l.: Humber INCA, Institute of Estuarine and Coastal Studies, University of Hull.
 
 Department for Trade and Industry, 2006. *Aerial surveys of waterbirds in strategic wind farm areas: 2004/05,*  London: HMSO.
 
 DoEHLG, 2010. *Appropriate Assessment of Plans and Projects in Ireland; Guidance for Planning Authorities,* s.l.: Department of Environment, Heritage and Local Government.
 
-Donegal County Council, 2018. *Donegal County Development Plan 2018 -* *2024.* [Online] Available at:
+Donegal County Council, 2018. *Donegal County Development Plan 2018 - 2024.* [Online] Available at:
 
 https://www.donegalcoco.ie/media/donegalcountyc/planning/pdfs/viewdevelopmentplans/countydonegaldevelopm entplan2018-
 
@@ -10274,55 +10163,55 @@ https://www.donegalcoco.ie/media/donegalcountyc/planning/pdfs/viewdevelopmentpla
 
 [Accessed 26 May 2022].
 
-Dublin City Council, 2022. *Dublin City Development Plan 2022 -* *2028.* [Online] Available at: https://www.dublincity.ie/sites/default/files/2021-12/volume-1-draft-dublin-city-development-plan-2022-2028-low-res.pdf [Accessed 26 May 2022].
+Dublin City Council, 2022. *Dublin City Development Plan 2022 - 2028.* [Online] Available at: https://www.dublincity.ie/sites/default/files/2021-12/volume-1-draft-dublin-city-development-plan-2022-2028-low-res.pdf [Accessed 26 May 2022].
 
-Dún Laoghaire–Rathdown County Council, 2022. *Dún Laoghaire–Rathdown County Development Plan 2022 -* *2028.* [Online] Available at: https://www.dlrcoco.ie/sites/default/files/atoms/files/chapter\_02\_-\_core\_strategy.pdf [Accessed 26 May 2022].
+Dún Laoghaire–Rathdown County Council, 2022. *Dún Laoghaire–Rathdown County Development Plan 2022 - 2028.* [Online] Available at: https://www.dlrcoco.ie/sites/default/files/atoms/files/chapter\_02\_-\_core\_strategy.pdf [Accessed 26 May 2022].
 
-European Commission, 2019. *Managing Natura 2000 site: The provisions of Article 6 of the Habitats Directive*  *92/43/EEC (2019/C 33/01),* s.l.: European Comission.
+European Commission, 2019. *Managing Natura 2000 site: The provisions of Article 6 of the Habitats Directive 92/43/EEC (2019/C 33/01),* s.l.: European Comission.
 
-European Commission, 2021. *Commission notice Assessment of plans and projects in relation to Natura 2000 sites*  *–* *Methodological guidance on the provisions of Article 6(3) and (4) of the Habitats Directive 92/43/EEC 2021/C*  *437/01.* Luxembourg: Office of Official Publications of the European Communities.
+European Commission, 2021. *Commission notice Assessment of plans and projects in relation to Natura 2000 sites – Methodological guidance on the provisions of Article 6(3) and (4) of the Habitats Directive 92/43/EEC 2021/C 437/01.* Luxembourg: Office of Official Publications of the European Communities.
 
-Fingal County Council , 2022. *Draft Fingal County Development Plan 2023 -* *2029.* [Online] Available at: https://www.fingal.ie/sites/default/files/2022-03/fingal-development-plan-14.03.22-web.pdf [Accessed 26 May 2022].
+Fingal County Council , 2022. *Draft Fingal County Development Plan 2023 - 2029.* [Online] Available at: https://www.fingal.ie/sites/default/files/2022-03/fingal-development-plan-14.03.22-web.pdf [Accessed 26 May 2022].
 
-Galway County Council, 2022. *Galway County Development Plan 2022 -* *2028.* [Online] Available at: https://consult.galway.ie/en/consultation/draft-galway-county-development-plan-2022- 2028/chapter/chapter-2-core-strategy-settlement-strategy-and-housing-strategy [Accessed 26 May 2022].
+Galway County Council, 2022. *Galway County Development Plan 2022 - 2028.* [Online] Available at: https://consult.galway.ie/en/consultation/draft-galway-county-development-plan-2022- 2028/chapter/chapter-2-core-strategy-settlement-strategy-and-housing-strategy [Accessed 26 May 2022].
 
-Gill, J. A., Sutherland , W. J. & Norris, K., 1998. The consequences of human disturbance for estuarine birds. *RSPB*  *Conservation Review,* Volume 12, pp. 67-72.
+Gill, J. A., Sutherland , W. J. & Norris, K., 1998. The consequences of human disturbance for estuarine birds. *RSPB Conservation Review,* Volume 12, pp. 67-72.
 
-High Court, Ireland, 2019. *High Court Judicial Review; Eoin Kelly V An Bord Pleanala & Aldi Stores (Ireland) Limited*  *(2017 No. 883 J.R.).* s.l.:s.n.
+High Court, Ireland, 2019. *High Court Judicial Review; Eoin Kelly V An Bord Pleanala & Aldi Stores (Ireland) Limited (2017 No. 883 J.R.).* s.l.:s.n.
 
 Holman, C. et al., 2020. *A guide to the assessment of air quality impacts on designated nature conservation sites,*  London: Institute of Air Quality Management.
 
-Kerry County Council, 2022. *Kerry County Development Plan 2022 -* *2028.* [Online] Available at: https://consult.kerrycoco.ie/en/consultation/draft-kerry-county-development-plan-2022- 2028/chapter/chapter-3-core-settlement-strategy#3.10 [Accessed 27 May 2022].
+Kerry County Council, 2022. *Kerry County Development Plan 2022 - 2028.* [Online] Available at: https://consult.kerrycoco.ie/en/consultation/draft-kerry-county-development-plan-2022- 2028/chapter/chapter-3-core-settlement-strategy#3.10 [Accessed 27 May 2022].
 
-Kildare County Council, 2022. *Kildare County Development Plan 2023 -* *2029.* [Online] Available at: https://draftkildarecdp2023-2029.ie/ [Accessed 27 May 2022].
+Kildare County Council, 2022. *Kildare County Development Plan 2023 - 2029.* [Online] Available at: https://draftkildarecdp2023-2029.ie/ [Accessed 27 May 2022].
 
-Kilkenny County Council, 2021. *Kilkenny City and County Development Plan 2021 -* *2027.* [Online] Available at: https://www.kilkennycoco.ie/eng/services/planning/development-plans/city-and-county-developmentplan/vol1-master-ccdp-2-11-2021.pdf [Accessed 27 May 2022].
+Kilkenny County Council, 2021. *Kilkenny City and County Development Plan 2021 - 2027.* [Online] Available at: https://www.kilkennycoco.ie/eng/services/planning/development-plans/city-and-county-developmentplan/vol1-master-ccdp-2-11-2021.pdf [Accessed 27 May 2022].
 
-Laois County Council, 2022. *Laois County Development Plan 2021 -* *2027.* [Online] Available at: https://laois.ie/wp-content/uploads/Volume-1-Written-Statement-of-Adopted-LCDP-2021-2027.pdf [Accessed 27 May 2022].
+Laois County Council, 2022. *Laois County Development Plan 2021 - 2027.* [Online] Available at: https://laois.ie/wp-content/uploads/Volume-1-Written-Statement-of-Adopted-LCDP-2021-2027.pdf [Accessed 27 May 2022].
 
-Leitrim County Council, 2022. *Leitrim County Development Plan 2023 -* *2027.* [Online] Available at: https://leitrimcoco.ie/eng/Services\_A-Z/Planning-and-Development/Development-Plans/Leitrim-County-Development-Plan-2023-%E2%80%93-2029/Volume-I-Written-Statement.pdf [Accessed 27 May 2022].
+Leitrim County Council, 2022. *Leitrim County Development Plan 2023 - 2027.* [Online] Available at: https://leitrimcoco.ie/eng/Services\_A-Z/Planning-and-Development/Development-Plans/Leitrim-County-Development-Plan-2023-%E2%80%93-2029/Volume-I-Written-Statement.pdf [Accessed 27 May 2022].
 
-Limerick City and County Council, 2022. *Draft Limerick County Development Plan 2022 -* *2028.* [Online] Available at: https://www.limerick.ie/council/services/planning-and-property/limerick-development-plan/draft-plan [Accessed 27 May 2022].
+Limerick City and County Council, 2022. *Draft Limerick County Development Plan 2022 - 2028.* [Online] Available at: https://www.limerick.ie/council/services/planning-and-property/limerick-development-plan/draft-plan [Accessed 27 May 2022].
 
-Longford County Council, 2021. *Longford County Development Plan 2021 -* *2027.* [Online] Available at: https://www.longfordcoco.ie/services/planning/longford-county-development-plan-2021- 2027/volume-1-written-statement-compressed.pdf [Accessed 27 May 2022].
+Longford County Council, 2021. *Longford County Development Plan 2021 - 2027.* [Online] Available at: https://www.longfordcoco.ie/services/planning/longford-county-development-plan-2021- 2027/volume-1-written-statement-compressed.pdf [Accessed 27 May 2022].
 
-Louth County Council, 2021. *Louth County Development Plan 2021 -* *2027.* [Online] Available at: https://www.louthcoco.ie/en/publications/development-plans/louth-county-development-plan-2021- 2027/chapter-3-web-.pdf [Accessed 27 May 2022].
+Louth County Council, 2021. *Louth County Development Plan 2021 - 2027.* [Online] Available at: https://www.louthcoco.ie/en/publications/development-plans/louth-county-development-plan-2021- 2027/chapter-3-web-.pdf [Accessed 27 May 2022].
 
-Mayo County Council, 2022. *Mayo County Development Plan 2021 -* *2027.* [Online] Available at: https://www.mayo.ie/getmedia/aae4ebe0-808a-40ac-a306-01d849cd1fa0/Vol-1-Draft-Mayo-County-Development-Plan-2021-2027-FINAL.pdf [Accessed 27 May 2022].
+Mayo County Council, 2022. *Mayo County Development Plan 2021 - 2027.* [Online] Available at: https://www.mayo.ie/getmedia/aae4ebe0-808a-40ac-a306-01d849cd1fa0/Vol-1-Draft-Mayo-County-Development-Plan-2021-2027-FINAL.pdf [Accessed 27 May 2022].
 
-Meath County Council, 2019. *Meath County Development Plan 2019 -* *2025.* [Online] Available at: https://monaghan.ie/planning/wp-content/uploads/sites/4/2019/04/Monaghan-County-Development-Plan-2019-2025-%E2%80%93-Written-Statement.pdf [Accessed 27 May 2022].
+Meath County Council, 2019. *Meath County Development Plan 2019 - 2025.* [Online] Available at: https://monaghan.ie/planning/wp-content/uploads/sites/4/2019/04/Monaghan-County-Development-Plan-2019-2025-%E2%80%93-Written-Statement.pdf [Accessed 27 May 2022].
 
-Meath County Council, 2021. *Meath County Development Plan 2021 -* *2027.* [Online] Available at: https://consult.meath.ie/en/consultation/meath-adopted-county-development-plan/chapter/02-corestrategy
+Meath County Council, 2021. *Meath County Development Plan 2021 - 2027.* [Online] Available at: https://consult.meath.ie/en/consultation/meath-adopted-county-development-plan/chapter/02-corestrategy
 
 [Accessed 27 May 2022].
 
-National Roads Authority, 2008. *Guidelines for the treatment of otters prior to the construction of national road*  *schemes.* [Online]
+National Roads Authority, 2008. *Guidelines for the treatment of otters prior to the construction of national road schemes.* [Online]
 
 Available at: https://www.tii.ie/tii-library/environment/construction-guidelines/guidelines-for-the-treatmentof=otters-prior-to-the-construction-of-national-road-schemes.pdf [Accessed 19 January 2022].
 
-Natural England, 2019. *Impact Risk Zones Guidance Summary -* *Sites of Special Scientific Interest Notified for*  *Birds. Natural England Guidance Note.,* s.l.: Natural England.
+Natural England, 2019. *Impact Risk Zones Guidance Summary - Sites of Special Scientific Interest Notified for Birds. Natural England Guidance Note.,* s.l.: Natural England.
 
-NPWS, 2010. *Appropriate Assessment under Article 6 of the Habitats Directive; guidance for Planning Authorities.*  *Circular NPW 1/10 & PSSP 2/10,* s.l.: National Parks and Wildlife Services; Department of Environment, Heritage and Local Government.
+NPWS, 2010. *Appropriate Assessment under Article 6 of the Habitats Directive; guidance for Planning Authorities. Circular NPW 1/10 & PSSP 2/10,* s.l.: National Parks and Wildlife Services; Department of Environment, Heritage and Local Government.
 
 | NPWS, 2022. Askeaton Fen Available at: https://www.npws.ie/protected-sites/sac/002279 | Complex | SAC. | [Online] |
 | --- | --- | --- | --- |
@@ -10374,7 +10263,7 @@ NPWS, 2010. *Appropriate Assessment under Article 6 of the Habitats Directive; g
 | NPWS, 2022. Cregganna Available at: https://www.npws.ie/protected-sites/spa/004142 |  | Marsh |  | SPA. |  | [Online] |
 | NPWS, 2022. Croaghonagh Available at: https://www.npws.ie/protected-sites/sac/000129 |  | Bog |  | SAC. |  | [Online] |
 | NPWS, 2022. Crosswood Available at: https://www.npws.ie/protected-sites/sac/002337 |  | Bog |  | SAC. |  | [Online] |
-| NPWS, 2022. Cummeen Available at: https://www.npws.ie/protected-sites/spa/004035 |  | Strand |  | SPA. |  | |
+| NPWS, 2022. Cummeen Available at: https://www.npws.ie/protected-sites/spa/004035 |  | Strand |  | SPA. |  |
 | NPWS, 2022. Cummeen Strand/Drumcliff Available at: https://www.npws.ie/protected-sites/sac/000627 |  | Bay | (Sligo | Bay) | SAC. | [Online] |
 | NPWS, 2022. Dalkey Available at: https://www.npws.ie/protected-sites/spa/004172 |  | Islands |  | SPA. |  | [Online] |
 | NPWS, 2022. Donegal Available at: https://www.npws.ie/protected-sites/sac/000133 | Bay |  | (Murvagh) | SAC. |  | [Online] |
@@ -10383,9 +10272,9 @@ NPWS, 2010. *Appropriate Assessment under Article 6 of the Habitats Directive; g
 | NPWS, 2022. Drumcliff Available at: https://www.npws.ie/protected-sites/spa/004013 |  | Bay |  | SPA. |  | [Online] |
 | NPWS, 2022. Dundalk Available at: https://www.npws.ie/protected-sites/sac/000455 |  | Bay |  | SAC. |  | [Online] |
 | NPWS, 2022. Dundalk Available at: https://www.npws.ie/protected-sites/spa/004026 |  | Bay SPA. | |  | [Online] |
-| NPWS, 2022. Dungarvan Available at: https://www.npws.ie/protected-sites/spa/004032 |  | Harbour | | SPA. |  | [Online] |
-| NPWS, 2022. Dunmuckrum Available at: https://www.npws.ie/protected-sites/sac/002303 |  | Turloughs | | SAC. | | [Online] |
-| NPWS, 2022. Durnesh Available at: https://www.npws.ie/protected-sites/sac/000138 |  | Lough | | SAC. |  | [Online] |
+| NPWS, 2022. Dungarvan Available at: https://www.npws.ie/protected-sites/spa/004032 |  | Harbour | SPA. |  | [Online] |
+| NPWS, 2022. Dunmuckrum Available at: https://www.npws.ie/protected-sites/sac/002303 |  | Turloughs | | SAC. | [Online] |
+| NPWS, 2022. Durnesh Available at: https://www.npws.ie/protected-sites/sac/000138 |  | Lough | SAC. |  | [Online] |
 | NPWS, 2022. East Available at: https://www.npws.ie/protected-sites/sac/001926 | Burren |  | Complex | SAC. |  | [Online] |
 | NPWS, 2022. Fin Available at: https://www.npws.ie/protected-sites/sac/000576 | Lough |  | (Offaly) | SAC. |  | [Online] |
 
@@ -10474,7 +10363,6 @@ NPWS, 2010. *Appropriate Assessment under Article 6 of the Habitats Directive; g
 | NPWS, 2022. Available at: https://www.npws.ie/protected-sites/sac/001398 | Rye |  | Water | Valley/Carton |  | SAC. | [Online] |
 | NPWS, 2022. Available at: https://www.npws.ie/protected-sites/sac/000382 |  | Sheheree | (Ardagh) |  | Bog | SAC. | [Online] |
 | NPWS, Available at: https://www.npws.ie/protected-sites/spa/004122 | 2022. | Skerries |  | Islands |  | SPA. | [Online] |
-|  |  |  |  |  |  |  |  |
 | NPWS, 2022. Available at: https://www.npws.ie/protected-sites/sac/000781 |  | Slaney | River |  | Valley | SAC. | [Online] |
 
 | NPWS, 2022. Available at: https://www.npws.ie/protected-sites/sac/000412 | Slieve Bloom | Mountains | SAC. | [Online] |
@@ -10505,305 +10393,305 @@ NPWS, 2022. *Wooddown Bog SAC.* [Online]
 
 Available at: https://www.npws.ie/protected-sites/sac/002205
 
-Offaly County Council, 2021. *Offaly County Development Plan 2021 -* *2027.* [Online] Available at: https://www.offaly.ie/eng/Services/Planning/County-Development-Plan-2021-2027/Stage-4-Final-Plan/Final-Plan.html [Accessed 27 May 2022].
+Offaly County Council, 2021. *Offaly County Development Plan 2021 - 2027.* [Online] Available at: https://www.offaly.ie/eng/Services/Planning/County-Development-Plan-2021-2027/Stage-4-Final-Plan/Final-Plan.html [Accessed 27 May 2022].
 
 Office of the Attorney General, 1977. *Local Government (Water Pollution) Act.* [Online] Available at: https://www.irishstatutebook.ie/eli/1977/act/1/enacted/en/print.html [Accessed 26 May 2022].
 
 Office of the Attorney General, 1990. *Local Government (Water Pollution) (Ammendment) Act.* [Online] Available at: https://www.irishstatutebook.ie/eli/1990/act/21/enacted/en/print [Accessed 26 May 2022].
 
-Office of the Attorney General, 2010. *S.I. No. 212/2010 -* *European Communities (Conservation of Wild Birds (South*  *Dublin Bay and River Tolka Estuary Special Protection Area 004024)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/212/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 212/2010 - European Communities (Conservation of Wild Birds (South Dublin Bay and River Tolka Estuary Special Protection Area 004024)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/212/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 236/2010 -* *European Communities (Conservation of Wild Birds*  *(Coole-Garryland Special Protection Area 004107)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/236/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 236/2010 - European Communities (Conservation of Wild Birds (Coole-Garryland Special Protection Area 004107)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/236/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 238/2010 -* *European Communities (Conservation of Wild Birds*  *(Dalkey Islands Special Protection Area 004172)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/238/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 238/2010 - European Communities (Conservation of Wild Birds (Dalkey Islands Special Protection Area 004172)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/238/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 245/2010 -* *European Communities (Conservation of Wild Birds*  *(Skerries Islands Special Protection Area 004122)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/245/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 245/2010 - European Communities (Conservation of Wild Birds (Skerries Islands Special Protection Area 004122)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/245/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 271/2010 -* *European Communities (Conservation of Wild Birds*  *(Rogerstown Estuary Special Protection Area 004015)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/271/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 271/2010 - European Communities (Conservation of Wild Birds (Rogerstown Estuary Special Protection Area 004015)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/271/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 72/2010 -* *European Communities (Conservation of Wild Birds (Lough*  *Rea Special Protection Area 004134)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/72/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 72/2010 - European Communities (Conservation of Wild Birds (Lough Rea Special Protection Area 004134)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/72/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 73/2010 -* *European Communities (Conservation of Wild Birds*  *(Poulaphouca Reservoir Special Protection Area 004063)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/73/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 73/2010 - European Communities (Conservation of Wild Birds (Poulaphouca Reservoir Special Protection Area 004063)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/73/made/en/print
 
-Office of the Attorney General, 2010. *S.I. No. 75/2010 -* *European Communities (Conservation of Wild Birds*  *(Sligo/Leitrim Uplands Special Protection Area 004187)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/75/made/en/print
+Office of the Attorney General, 2010. *S.I. No. 75/2010 - European Communities (Conservation of Wild Birds (Sligo/Leitrim Uplands Special Protection Area 004187)) Regulations 2010..* [Online] Available at: https://www.irishstatutebook.ie/eli/2010/si/75/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 285/2011 -* *European Communities (Conservation of Wild Birds*  *(Malahide Estuary Special Protection Area 004025)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/285/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 285/2011 - European Communities (Conservation of Wild Birds (Malahide Estuary Special Protection Area 004025)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/285/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 286/2011 -* *European Communities (Conservation of Wild Birds*  *(Tramore Back Strand Special Protection Area 004027))* *Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/286/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 286/2011 - European Communities (Conservation of Wild Birds (Tramore Back Strand Special Protection Area 004027)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/286/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 289/2011 -* *European Communities (Conservation of Wild Birds (Lough*  *Arrow Special Protection Area 004050)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/289/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 289/2011 - European Communities (Conservation of Wild Birds (Lough Arrow Special Protection Area 004050)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/289/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 295/2011 -* *European Communities (Conservation of Wild Birds*  *(Donegal Bay Special Protection Area 004151)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/295/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 295/2011 - European Communities (Conservation of Wild Birds (Donegal Bay Special Protection Area 004151)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/295/made/en/print
 
-Office of the Attorney general, 2011. *S.I. No. 298/2011 -* *European Communities (Conservation of Wild Birds (The*  *Murrough Special Protection Area 004186)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/298/made/en/print
+Office of the Attorney general, 2011. *S.I. No. 298/2011 - European Communities (Conservation of Wild Birds (The Murrough Special Protection Area 004186)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/298/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 376/2011 -* *European Communities (Conservation of Wild Birds*  *(Cummeen Strand Special Protection Area 004035)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/376/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 376/2011 - European Communities (Conservation of Wild Birds (Cummeen Strand Special Protection Area 004035)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/376/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 558/2011 -* *European Communities (Conservation of Wild Birds (Mid-**Waterford Coast Special Protection Area 004193)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/558/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 558/2011 - European Communities (Conservation of Wild Birds (Mid-Waterford Coast Special Protection Area 004193)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/558/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 587/2011 -* *European Communities (Conservation of Wild Birds*  *(Slievefelim to Silvermines Mountains Special Protection Area 004165)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/587/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 587/2011 - European Communities (Conservation of Wild Birds (Slievefelim to Silvermines Mountains Special Protection Area 004165)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/587/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 590/2011 -* *European Communities (Conservation of Wild Birds Lough*  *Conn and Lough Cullin Special Protection Area 004228)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/590/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 590/2011 - European Communities (Conservation of Wild Birds Lough Conn and Lough Cullin Special Protection Area 004228)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/590/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 618/2011 -* *European Communities (Conservation of Wild Birds (Lough*  *Ennell Special Protection Area 004044)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/618/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 618/2011 - European Communities (Conservation of Wild Birds (Lough Ennell Special Protection Area 004044)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/618/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 626/2011 -* *European Communities (Conservation of Wild Birds*  *(Boyne Estuary Special Protection Area 004080)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/626/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 626/2011 - European Communities (Conservation of Wild Birds (Boyne Estuary Special Protection Area 004080)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/626/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 627/2011 -* *European Communities (Conservation of Wild Birds*  *(Mullaghanish to Musheramore Mountains Special Protection Area 004162)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/627/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 627/2011 - European Communities (Conservation of Wild Birds (Mullaghanish to Musheramore Mountains Special Protection Area 004162)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/627/made/en/print
 
-Office of the Attorney General, 2011. *S.I. No. 652/2011 -* *European Communities (Conservation of Wild Birds (River*  *Little Brosna Callows Special Protection Area 004086)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/652/made/en/print
+Office of the Attorney General, 2011. *S.I. No. 652/2011 - European Communities (Conservation of Wild Birds (River Little Brosna Callows Special Protection Area 004086)) Regulations 2011..* [Online] Available at: https://www.irishstatutebook.ie/eli/2011/si/652/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 140/2012 -* *European Communities (Conservation of Wild Birds (River*  *Nanny Estuary and Shore SPA 004158)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/140/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 140/2012 - European Communities (Conservation of Wild Birds (River Nanny Estuary and Shore SPA 004158)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/140/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 184/2012 -* *European Communities (Conservation of Wild Birds*  *(Slieve Bloom Mountains Special Protection Area 004160)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/184/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 184/2012 - European Communities (Conservation of Wild Birds (Slieve Bloom Mountains Special Protection Area 004160)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/184/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 191/2012 -* *European Communities (Conservation of Wild Birds*  *(Blackwater Callows Special Protection Area 004094)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/191/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 191/2012 - European Communities (Conservation of Wild Birds (Blackwater Callows Special Protection Area 004094)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/191/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 193/2012 -* *European Communities (Conservation of Wild Birds (River*  *Nore Special Protection Area 004233)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/193/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 193/2012 - European Communities (Conservation of Wild Birds (River Nore Special Protection Area 004233)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/193/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 194/2012 -* *European Communities (Conservation of Wild Birds*  *(Wexford Harbour and Slobs Special Protection Area 004076)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/194/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 194/2012 - European Communities (Conservation of Wild Birds (Wexford Harbour and Slobs Special Protection Area 004076)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/194/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 310/2012 -* *European Communities (Conservation of Wild Birds*  *(Dundalk Bay Special Protection Area 004026)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/310/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 310/2012 - European Communities (Conservation of Wild Birds (Dundalk Bay Special Protection Area 004026)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/310/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 311/2012 -* *European Communities (Conservation of Wild Birds*  *(Rahasane Turlough Special Protection Area 004089)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/311/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 311/2012 - European Communities (Conservation of Wild Birds (Rahasane Turlough Special Protection Area 004089)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/311/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 397/2012 -* *European Communities (Conservation of Wild Birds (River*  *Suck Callows Special Protection Area 004097)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/397/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 397/2012 - European Communities (Conservation of Wild Birds (River Suck Callows Special Protection Area 004097)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/397/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 40/2012 -* *European Communities (Conservation of Wild Birds*  *(Drumcliff Bay Special Protection Area 004013)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/40/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 40/2012 - European Communities (Conservation of Wild Birds (Drumcliff Bay Special Protection Area 004013)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/40/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 41/2012 -* *European Communities (Conservation of Wild Birds (Middle*  *Shannon Callows Special Protection Area 004096)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/41/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 41/2012 - European Communities (Conservation of Wild Birds (Middle Shannon Callows Special Protection Area 004096)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/41/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 456/2012 -* *European Communities (Conservation of Wild Birds*  *(Lough Ree Special Protection Area 004064)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/456/made/en
+Office of the Attorney General, 2012. *S.I. No. 456/2012 - European Communities (Conservation of Wild Birds (Lough Ree Special Protection Area 004064)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/456/made/en
 
-Office of the Attorney General, 2012. *S.I. No. 462/2012 -* *European Communities (Conservation of Wild Birds (River*  *Boyne and River Blackwater Special Protection Area 004232)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/462/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 462/2012 - European Communities (Conservation of Wild Birds (River Boyne and River Blackwater Special Protection Area 004232)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/462/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 464/2012 -* *European Communities (Conservation of Wild Birds*  *(Carlingford Lough Special Protection Area 004078)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/464/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 464/2012 - European Communities (Conservation of Wild Birds (Carlingford Lough Special Protection Area 004078)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/464/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 585/2012 -* *European Communities (Conservation of Wild Birds*  *(Lough Oughter Complex Special Protection Area 004049)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/585/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 585/2012 - European Communities (Conservation of Wild Birds (Lough Oughter Complex Special Protection Area 004049)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/585/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 590/2012 -* *European Communities (Conservation of Wild Birds*  *(Blackwater Estuary Special Protection Area 004028)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/590/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 590/2012 - European Communities (Conservation of Wild Birds (Blackwater Estuary Special Protection Area 004028)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/590/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 591/2012 -* *European Communities (Conservation of Wild Birds*  *(Stack's to Mullaghareirk Mountains, West Limerick Hills and Mount Eagle Special Protection Area 004161))*  *Regulations 2012..* [Online]
+Office of the Attorney General, 2012. *S.I. No. 591/2012 - European Communities (Conservation of Wild Birds (Stack's to Mullaghareirk Mountains, West Limerick Hills and Mount Eagle Special Protection Area 004161)) Regulations 2012..* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2012/si/591/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 592/2012 -* *European Communities (Conservation of Wild Birds*  *(Lough Swilly Special Protection Area 004075)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/592/made/en/print
+Office of the Attorney General, 2012. *S.I. No. 592/2012 - European Communities (Conservation of Wild Birds (Lough Swilly Special Protection Area 004075)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/592/made/en/print
 
-Office of the Attorney General, 2012. *S.I. No. 94/2012 -* *European Communities (Conservation of Wild Birds*  *(Rockabill Special Protection Area 004014)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/94/made/en
+Office of the Attorney General, 2012. *S.I. No. 94/2012 - European Communities (Conservation of Wild Birds (Rockabill Special Protection Area 004014)) Regulations 2012..* [Online] Available at: https://www.irishstatutebook.ie/eli/2012/si/94/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 178/2016 -* *European Union Habitats (Lisbigney Bog Special Area of*  *Conservation 000869) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/178/made/en
+Office of the Attorney General, 2016. *S.I. No. 178/2016 - European Union Habitats (Lisbigney Bog Special Area of Conservation 000869) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/178/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 191/2016 -* *European Union Habitats (The Loughans Special Area of*  *Conservation 000407) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/191/made/en
+Office of the Attorney General, 2016. *S.I. No. 191/2016 - European Union Habitats (The Loughans Special Area of Conservation 000407) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/191/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 197/2016 -* *European Union Habitats (Ballyseedy Wood Special Area*  *of Conservation 002112) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/197/made/en
+Office of the Attorney General, 2016. *S.I. No. 197/2016 - European Union Habitats (Ballyseedy Wood Special Area of Conservation 002112) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/197/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 200/2016 -* *European Union Habitats (Glendine Wood Special Area*  *of Conservation 002324) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/200/made/en
+Office of the Attorney General, 2016. *S.I. No. 200/2016 - European Union Habitats (Glendine Wood Special Area of Conservation 002324) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/200/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 249/2016 -* *European Union Habitats (Glenloughaun Esker Special*  *Area of Conservation 002213) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/249/made/en
+Office of the Attorney General, 2016. *S.I. No. 249/2016 - European Union Habitats (Glenloughaun Esker Special Area of Conservation 002213) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/249/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 256/2016 -* *European Union Habitats (Ballintra Special Area of*  *Conservation 000115) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/256/made/en
+Office of the Attorney General, 2016. *S.I. No. 256/2016 - European Union Habitats (Ballintra Special Area of Conservation 000115) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/256/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 265/2016 -* *European Union Habitats (Kilroosky Lough Cluster Special*  *Area of Conservation 001786) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/265/made/en
+Office of the Attorney General, 2016. *S.I. No. 265/2016 - European Union Habitats (Kilroosky Lough Cluster Special Area of Conservation 001786) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/265/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 294/2016 -* *European Union Habitats (St. Gobnets Wood Special*  *Area of Conservation 000106) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/294/made/en
+Office of the Attorney General, 2016. *S.I. No. 294/2016 - European Union Habitats (St. Gobnets Wood Special Area of Conservation 000106) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/294/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 297/2016 -* *European Union Habitats (Tory Hill Special Area of*  *Conservation 000439) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/297/made/en
+Office of the Attorney General, 2016. *S.I. No. 297/2016 - European Union Habitats (Tory Hill Special Area of Conservation 000439) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/297/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 298/2016 -* *European Union Habitats (Clare Glen Special Area of*  *Conservation 000930) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/298/made/en
+Office of the Attorney General, 2016. *S.I. No. 298/2016 - European Union Habitats (Clare Glen Special Area of Conservation 000930) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/298/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 528/2016 -* *European Union Habitats (The Long Derries, Edenderry*  *Special Area of Conservation 000925) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/528/made/en
+Office of the Attorney General, 2016. *S.I. No. 528/2016 - European Union Habitats (The Long Derries, Edenderry Special Area of Conservation 000925) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/528/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 530/2016 -* *European Union Habitats (Carnsore Point Special Area*  *of Conservation 002269) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/530/made/en
+Office of the Attorney General, 2016. *S.I. No. 530/2016 - European Union Habitats (Carnsore Point Special Area of Conservation 002269) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/530/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 648/2016 -* *European Union Habitats (Carn Park Bog Special Area of*  *Conservation 002336) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/648/made/en
+Office of the Attorney General, 2016. *S.I. No. 648/2016 - European Union Habitats (Carn Park Bog Special Area of Conservation 002336) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/648/made/en
 
-Office of the Attorney General, 2016. *S.I. No. 92/2016 -* *European Union Habitats (Old Farm Buildings,*  *Ballymacrogan Special Area of Conservation 002245) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/92/made/en
+Office of the Attorney General, 2016. *S.I. No. 92/2016 - European Union Habitats (Old Farm Buildings, Ballymacrogan Special Area of Conservation 002245) Regulations 2016..* [Online] Available at: https://www.irishstatutebook.ie/eli/2016/si/92/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 141/2017 -* *European* *Union Habitats (Ballynafagh Bog Special Area*  *of Conservation 000391) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/141/made/en
+Office of the Attorney General, 2017. *S.I. No. 141/2017 - European Union Habitats (Ballynafagh Bog Special Area of Conservation 000391) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/141/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 223/2017 -* *European Union Habitats (Fin Lough (Offaly) Special Area*  *of Conservation 000576) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/223/made/en
+Office of the Attorney General, 2017. *S.I. No. 223/2017 - European Union Habitats (Fin Lough (Offaly) Special Area of Conservation 000576) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/223/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 224/2017 -* *European Union Habitats (Moyclare Bog Special Area of*  *Conservation 000581) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/224/made/en
+Office of the Attorney General, 2017. *S.I. No. 224/2017 - European Union Habitats (Moyclare Bog Special Area of Conservation 000581) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/224/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 227/2017 -* *European Union Habitats (Union Wood Special Area of*  *Conservation 000638) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/227/made/en
+Office of the Attorney General, 2017. *S.I. No. 227/2017 - European Union Habitats (Union Wood Special Area of Conservation 000638) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/227/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 284/2017 -* *European Union Habitats (Newhall and Edenvale Complex*  *Special Area of Conservation 002091) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/284/made/en
+Office of the Attorney General, 2017. *S.I. No. 284/2017 - European Union Habitats (Newhall and Edenvale Complex Special Area of Conservation 002091) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/284/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 447/2017 -* *European Union Habitats (Lough Rea Special Area of*  *Conservation 000304) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/447/made/en
+Office of the Attorney General, 2017. *S.I. No. 447/2017 - European Union Habitats (Lough Rea Special Area of Conservation 000304) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/447/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 448/2017 -* *European Union Habitats (Mongan Bog Special Area of*  *Conservation 000580) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/448/made/en
+Office of the Attorney General, 2017. *S.I. No. 448/2017 - European Union Habitats (Mongan Bog Special Area of Conservation 000580) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/448/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 452/2017 -* *European Union Habitats (Lough Forbes Complex Special*  *Area of Conservation 001818) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/452/made/en
+Office of the Attorney General, 2017. *S.I. No. 452/2017 - European Union Habitats (Lough Forbes Complex Special Area of Conservation 001818) Regulations 2017..* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/452/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 503/2017 -* *European Union Habitats (Rahasane Turlough Special*  *Area of Conservation 000322) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/503/made/en
+Office of the Attorney General, 2017. *S.I. No. 503/2017 - European Union Habitats (Rahasane Turlough Special Area of Conservation 000322) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/503/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 612/2017 -* *European Union Habitats (Ballymacoda (Clonpriest and*  *Pillmore) Special Area of Conservation 000077) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/612/made/en
+Office of the Attorney General, 2017. *S.I. No. 612/2017 - European Union Habitats (Ballymacoda (Clonpriest and Pillmore) Special Area of Conservation 000077) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/612/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 617/2017 -* *European Union Habitats (Askeaton Fen Complex Special*  *Area of Conservation 002279) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/617/made/en
+Office of the Attorney General, 2017. *S.I. No. 617/2017 - European Union Habitats (Askeaton Fen Complex Special Area of Conservation 002279) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/617/made/en
 
-Office of the Attorney General, 2017. *S.I. No. 620/2017 -* *European Union Habitats (Bray Head Special Area of*  *Conservation 000714) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/620/made/en
+Office of the Attorney General, 2017. *S.I. No. 620/2017 - European Union Habitats (Bray Head Special Area of Conservation 000714) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/620/made/en
 
-Appropriate Assessment Screening and Natura Impact Statement Transport Infrastructure Ireland Office of the Attorney General, 2017. *S.I. No. 621/2017 -* *European Union Habitats (Mount Hevey Bog Special Area*  *of Conservation 002342) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/621/made/en Office of the Attorney General, 2017. *S.I. No. 622/2017 -* *European Union Habitats (The Murrough Wetlands Special*  *Area of Conservation 002249) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/622/made/en Office of the Attorney General, 2018. *S.I. No. 284/2018 -* *European Union Habitats (Killyconny Bog (Cloghbally)*  *Special Area of Conservation 000006) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/284/made/en Office of the Attorney General, 2018. *S.I. No. 286/2018 -* *European Union Habitats (Rogerstown Estuary Special*  *Area of Conservation 000208) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/286/made/en Office of the Attorney General, 2018. *S.I. No. 288/2018 -* *European Union Habitats (Brown Bog Special Area of*  *Conservation 002346) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/288/made/en Office of the Attorney General, 2018. *S.I. No. 289/2018 -* *European Union Habitats (Carlingford Shore Special Area*  *of Conservation 002306) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/289/made/en Office of the Attorney General, 2018. *S.I. No. 415/2018 -* *European Union Habitats (Durnesh Lough Special Area*  *of Conservation 000138) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/415/made/en Office of the Attorney General, 2018. *S.I. No. 418/2018 -* *European Union Habitats (Lough Swilly Special Area of*  *Conservation 002287) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/418/made/en Office of the Attorney General, 2018. *S.I. No. 493/2018 -* *European Union Habitats (Ballynafagh Lake Special Area*  *of Conservation 001387) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/493/made/en Office of the Attorney General, 2018. *S.I. No. 494/2018 -* *European Union Habitats (Rye Water Valley/Carton*  *Special Area of Conservation 001398) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/494/made/en Available at: https://www.irishstatutebook.ie/eli/2018/si/496/made/en
+Appropriate Assessment Screening and Natura Impact Statement Transport Infrastructure Ireland Office of the Attorney General, 2017. *S.I. No. 621/2017 - European Union Habitats (Mount Hevey Bog Special Area of Conservation 002342) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/621/made/en Office of the Attorney General, 2017. *S.I. No. 622/2017 - European Union Habitats (The Murrough Wetlands Special Area of Conservation 002249) Regulations 2017.* [Online] Available at: https://www.irishstatutebook.ie/eli/2017/si/622/made/en Office of the Attorney General, 2018. *S.I. No. 284/2018 - European Union Habitats (Killyconny Bog (Cloghbally) Special Area of Conservation 000006) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/284/made/en Office of the Attorney General, 2018. *S.I. No. 286/2018 - European Union Habitats (Rogerstown Estuary Special Area of Conservation 000208) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/286/made/en Office of the Attorney General, 2018. *S.I. No. 288/2018 - European Union Habitats (Brown Bog Special Area of Conservation 002346) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/288/made/en Office of the Attorney General, 2018. *S.I. No. 289/2018 - European Union Habitats (Carlingford Shore Special Area of Conservation 002306) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/289/made/en Office of the Attorney General, 2018. *S.I. No. 415/2018 - European Union Habitats (Durnesh Lough Special Area of Conservation 000138) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/415/made/en Office of the Attorney General, 2018. *S.I. No. 418/2018 - European Union Habitats (Lough Swilly Special Area of Conservation 002287) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/418/made/en Office of the Attorney General, 2018. *S.I. No. 493/2018 - European Union Habitats (Ballynafagh Lake Special Area of Conservation 001387) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/493/made/en Office of the Attorney General, 2018. *S.I. No. 494/2018 - European Union Habitats (Rye Water Valley/Carton Special Area of Conservation 001398) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/494/made/en Available at: https://www.irishstatutebook.ie/eli/2018/si/496/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 496/2018 -* *European Union Habitats (Balla Turlough Special Area of*  *Conservation 000463) Regulations 2018.* [Online]
+Office of the Attorney General, 2018. *S.I. No. 496/2018 - European Union Habitats (Balla Turlough Special Area of Conservation 000463) Regulations 2018.* [Online]
 
-Office of the Attorney General, 2018. *S.I. No. 541/2018 -* *European Union Habitats (Lough Eske and Ardnamona*  *Wood Special Area of Conservation 000163) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/541/made/en
+Office of the Attorney General, 2018. *S.I. No. 541/2018 - European Union Habitats (Lough Eske and Ardnamona Wood Special Area of Conservation 000163) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/541/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 542/2018 -* *European Union Habitats (Pollardstown Fen Special Area*  *of Conservation 000396) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/542/made/en
+Office of the Attorney General, 2018. *S.I. No. 542/2018 - European Union Habitats (Pollardstown Fen Special Area of Conservation 000396) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/542/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 545/2018 -* *European Union Habitats (Lough Arrow Special Area of*  *Conservation 001673) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/545/made/en
+Office of the Attorney General, 2018. *S.I. No. 545/2018 - European Union Habitats (Lough Arrow Special Area of Conservation 001673) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/545/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 546/2018 -* *European Union Habitats (Tramore Dunes and Backstrand*  *Special Area of Conservation 000671) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/546/made/en
+Office of the Attorney General, 2018. *S.I. No. 546/2018 - European Union Habitats (Tramore Dunes and Backstrand Special Area of Conservation 000671) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/546/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 71/2018 -* *European Union Habitats (Ballyallia Lake Special Area of*  *Conservation 000014) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/71/made/en
+Office of the Attorney General, 2018. *S.I. No. 71/2018 - European Union Habitats (Ballyallia Lake Special Area of Conservation 000014) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/71/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 72/2018 -* *European Union* *Habitats (Lough Gash Turlough Special*  *Area of Conservation 000051) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/72/made/en
+Office of the Attorney General, 2018. *S.I. No. 72/2018 - European Union Habitats (Lough Gash Turlough Special Area of Conservation 000051) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/72/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 74/2018 -* *European Union Habitats (Lough Derg, Northeast Shore*  *Special Area of Conservation 002241) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/74/made/en
+Office of the Attorney General, 2018. *S.I. No. 74/2018 - European Union Habitats (Lough Derg, Northeast Shore Special Area of Conservation 002241) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/74/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 76/2018 -* *European Union Habitats (Red Bog, Kildare Special Area*  *of Conservation 000397) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/76/made/en
+Office of the Attorney General, 2018. *S.I. No. 76/2018 - European Union Habitats (Red Bog, Kildare Special Area of Conservation 000397) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/76/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 78/2018 -* *European Union Habitats (Bricklieve Mountains and*  *Keishcorran Special Area of Conservation 001656) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/78/made/en
+Office of the Attorney General, 2018. *S.I. No. 78/2018 - European Union Habitats (Bricklieve Mountains and Keishcorran Special Area of Conservation 001656) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/78/made/en
 
-Office of the Attorney General, 2018. *S.I. No. 79/2018 -* *European Union Habitats (Streedagh Point Dunes Special*  *Area of Conservation 001680) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/79/made/en
+Office of the Attorney General, 2018. *S.I. No. 79/2018 - European Union Habitats (Streedagh Point Dunes Special Area of Conservation 001680) Regulations 2018.* [Online] Available at: https://www.irishstatutebook.ie/eli/2018/si/79/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 175/2019 -* *European Union Conservation of Wild Birds (Tralee Bay*  *Complex Special Protection Area 004188) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/175/made/en
+Office of the Attorney General, 2019. *S.I. No. 175/2019 - European Union Conservation of Wild Birds (Tralee Bay Complex Special Protection Area 004188) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/175/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 206/2019 -* *European Union Habitats (Great Island Channel Special*  *Area of Conservation 001058) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/206/made/en
+Office of the Attorney General, 2019. *S.I. No. 206/2019 - European Union Habitats (Great Island Channel Special Area of Conservation 001058) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/206/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 293/2019 -* *European Union Habitats (Donegal Bay (Murvagh) Special*  *Area Of Conservation 000133) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/293/made/en
+Office of the Attorney General, 2019. *S.I. No. 293/2019 - European Union Habitats (Donegal Bay (Murvagh) Special Area Of Conservation 000133) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/293/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 329/2019 -* *European Union Conservation Of Wild Birds (River*  *Shannon And River Fergus Estuaries Special Protection Area 004077) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/329/made/en
+Office of the Attorney General, 2019. *S.I. No. 329/2019 - European Union Conservation Of Wild Birds (River Shannon And River Fergus Estuaries Special Protection Area 004077) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/329/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 330/2019 -* *European Union Conservation Of Wild Birds (Dungarvan*  *Harbour Special Protection Area 004032) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/330/made/en
+Office of the Attorney General, 2019. *S.I. No. 330/2019 - European Union Conservation Of Wild Birds (Dungarvan Harbour Special Protection Area 004032) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/330/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 331/2019 -* *European Union Conservation Of Wild Birds (Lough Derg*  *(Shannon) Special Protection Area 004058) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/331/made/en
+Office of the Attorney General, 2019. *S.I. No. 331/2019 - European Union Conservation Of Wild Birds (Lough Derg (Shannon) Special Protection Area 004058) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/331/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 514/2019 -* *European Union Conservation of Wild* *Birds (Cregganna*  *Marsh Special Protection Area 004142) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/514/made/en
+Office of the Attorney General, 2019. *S.I. No. 514/2019 - European Union Conservation of Wild Birds (Cregganna Marsh Special Protection Area 004142) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/514/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 515/2019 -* *European Union Conservation of Wild Birds (Inner Galway*  *Bay Special Protection Area 004031) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/515/made/en
+Office of the Attorney General, 2019. *S.I. No. 515/2019 - European Union Conservation of Wild Birds (Inner Galway Bay Special Protection Area 004031) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/515/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 523/2019 -* *European Union Habitats (The GearaghSpecial Area of*  *Conservation 000108) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/523/made/en
+Office of the Attorney General, 2019. *S.I. No. 523/2019 - European Union Habitats (The GearaghSpecial Area of Conservation 000108) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/523/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 525/2019 -* *European Union Habitats (South Dublin Bay Special Area*  *of Conservation 000210) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/525/made/en Office of the Attorney General, 2019. *S.I. No. 609/2019 -* *European Union Habitats (Dundalk Bay Special Area of*  *Conservation 000455) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/609/made/en
+Office of the Attorney General, 2019. *S.I. No. 525/2019 - European Union Habitats (South Dublin Bay Special Area of Conservation 000210) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/525/made/en Office of the Attorney General, 2019. *S.I. No. 609/2019 - European Union Habitats (Dundalk Bay Special Area of Conservation 000455) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/609/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 610/2019 -* *European Union Habitats (Clogher Head Special Area of*  *Conservation 001459) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/610/made/en
+Office of the Attorney General, 2019. *S.I. No. 610/2019 - European Union Habitats (Clogher Head Special Area of Conservation 001459) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/610/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 651/2019 -* *European Union Habitats (Moyree River System Special*  *Area of Conservation 000057) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/651/made/en
+Office of the Attorney General, 2019. *S.I. No. 651/2019 - European Union Habitats (Moyree River System Special Area of Conservation 000057) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/651/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 654/2019 -* *European Union Habitats (Croaghonagh Bog Special*  *Area of Conservation 000129) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/654/made/en
+Office of the Attorney General, 2019. *S.I. No. 654/2019 - European Union Habitats (Croaghonagh Bog Special Area of Conservation 000129) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/654/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 658/2019 -* *European Union Habitats (Charleville Wood Special Area*  *of Conservation 000571) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/658/made/en
+Office of the Attorney General, 2019. *S.I. No. 658/2019 - European Union Habitats (Charleville Wood Special Area of Conservation 000571) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/658/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 659/2019 -* *European Union Habitats (Lough Nabrickkeagh Bog*  *Special Area of Conservation 000634) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/659/made/en
+Office of the Attorney General, 2019. *S.I. No. 659/2019 - European Union Habitats (Lough Nabrickkeagh Bog Special Area of Conservation 000634) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/659/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 660/2019 -* *European Union Habitats (Split Hills and Long Hill Esker*  *Special Area of Conservation 001831) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/660/made/en
+Office of the Attorney General, 2019. *S.I. No. 660/2019 - European Union Habitats (Split Hills and Long Hill Esker Special Area of Conservation 001831) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/660/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 90/2019 -* *European Union Habitats (Blackstairs Mountains Special*  *Area Of Conservation 000770) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/90/made/en
+Office of the Attorney General, 2019. *S.I. No. 90/2019 - European Union Habitats (Blackstairs Mountains Special Area Of Conservation 000770) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/90/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 91/2019 -* *European Union Habitats (Malahide Estuary Special Area*  *Of Conservation 000205) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/91/made/en
+Office of the Attorney General, 2019. *S.I. No. 91/2019 - European Union Habitats (Malahide Estuary Special Area Of Conservation 000205) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/91/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 92/2019 -* *European Union Habitats (Ballyman Glen Special Area Of*  *Conservation 000713) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/92/made/en
+Office of the Attorney General, 2019. *S.I. No. 92/2019 - European Union Habitats (Ballyman Glen Special Area Of Conservation 000713) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/92/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 94/2019 -* *European Union Habitats (Rockabill To Dalkey Island*  *Special Area Of Conservation 003000) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/94/made/en
+Office of the Attorney General, 2019. *S.I. No. 94/2019 - European Union Habitats (Rockabill To Dalkey Island Special Area Of Conservation 003000) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/94/made/en
 
-Office of the Attorney General, 2019. *S.I. No. 99/2019 -* *European Union Habitats (Unshin River Special Area Of*  *Conservation 001898) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/99/made/en
+Office of the Attorney General, 2019. *S.I. No. 99/2019 - European Union Habitats (Unshin River Special Area Of Conservation 001898) Regulations 2019.* [Online] Available at: https://www.irishstatutebook.ie/eli/2019/si/99/made/en
 
-Office of the Attorney General, 2020. *S.I. No. 114/2020 -* *European Union Habitats (Dromore Woods and Loughs*  *Special Area of Conservation 000032) Regulations 2020.* [Online] Available at: https://www.irishstatutebook.ie/eli/2020/si/114/made/en
+Office of the Attorney General, 2020. *S.I. No. 114/2020 - European Union Habitats (Dromore Woods and Loughs Special Area of Conservation 000032) Regulations 2020.* [Online] Available at: https://www.irishstatutebook.ie/eli/2020/si/114/made/en
 
-Office of the Attorney General, 2020. *S.I. No. 117/2020 -* *European Union Habitats (Killala Bay/Moy Estuary Special*  *Area of Conservation 000458) Regulations 2020.* [Online] Available at: https://www.irishstatutebook.ie/eli/2020/si/117/made/en
+Office of the Attorney General, 2020. *S.I. No. 117/2020 - European Union Habitats (Killala Bay/Moy Estuary Special Area of Conservation 000458) Regulations 2020.* [Online] Available at: https://www.irishstatutebook.ie/eli/2020/si/117/made/en
 
 OPR, 2021. *Approprite Assessment Screening for Development; OPR Practice Note PN01,* s.l.: Office of the Planning Regulator.
 
 Reijnen, R., Foppen, R., Braak, C. T. & Thissen, J., 1995. The effects of car traffic on breeding bird populations in woodland. III. Reduction of density in relation to the proximity of main roads.. *Applied Ecology,* Volume 23, pp. 187- 202.
 
-Riddington, R. et al., 1996. The impact of disturbance on the behaviour and energy budgets of brent geese.. *Bird*  *Study,* Volume 43, pp. 269-279.
+Riddington, R. et al., 1996. The impact of disturbance on the behaviour and energy budgets of brent geese.. *Bird Study,* Volume 43, pp. 269-279.
 
 Riley, J., 2003. *Review of Recreational Disturance Research on Selected Wildlife in Scotland,* s.l.: Scotish Natural Heritage.
 
-Roscommon County Council, 2022. *Roscommon County Development Plan 2022 -* *2028.* [Online] Available at: https://www.rosdevplan.ie/stage-3-amendments/stage-3-adoption-of-plan/ [Accessed 27 May 2022].
+Roscommon County Council, 2022. *Roscommon County Development Plan 2022 - 2028.* [Online] Available at: https://www.rosdevplan.ie/stage-3-amendments/stage-3-adoption-of-plan/ [Accessed 27 May 2022].
 
-Scottish Natural Heritage, 2016. *Assessing connectivity with Special Protection Areas (SPA). Guidance Note*  *Version 3.* [Online] Available at: https://www.nature.scot/doc/assessing-connectivity-special-protection-areas [Accessed 07 July 2022].
+Scottish Natural Heritage, 2016. *Assessing connectivity with Special Protection Areas (SPA). Guidance Note Version 3.* [Online] Available at: https://www.nature.scot/doc/assessing-connectivity-special-protection-areas [Accessed 07 July 2022].
 
-Sligo County Council, 2017. *Sligo County Development Plan 2017 -* *2023.* [Online] Available at: https://www.sligococo.ie/cdp/Volume1\_MainWrittenStatement.pdf [Accessed 27 May 2022].
+Sligo County Council, 2017. *Sligo County Development Plan 2017 - 2023.* [Online] Available at: https://www.sligococo.ie/cdp/Volume1\_MainWrittenStatement.pdf [Accessed 27 May 2022].
 
-South Dublin County Council, 2022. *South Dublin County Development Plan 2022 -* *2028.* [Online] Available at: https://www.sdcc.ie/en/devplan2022/stage-2-draft-plan/chapter-2-core-strategy-and-settlementstrategy/ [Accessed 26 May 2022].
+South Dublin County Council, 2022. *South Dublin County Development Plan 2022 - 2028.* [Online] Available at: https://www.sdcc.ie/en/devplan2022/stage-2-draft-plan/chapter-2-core-strategy-and-settlementstrategy/ [Accessed 26 May 2022].
 
-The Stationery Office, 2021. *European Union Conservation Of Wild Birds (Cork Harbour Special Protection Area*  *004030) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/391/made/en/pdf
+The Stationery Office, 2021. *European Union Conservation Of Wild Birds (Cork Harbour Special Protection Area 004030) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/391/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Ballyogan Lough Special Area of Conservation 000019)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Ballyogan Lough Special Area of Conservation 000019) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/547/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Corliskea/Trien/Cloonfelliv Bog Special Area of*  *Conservation 002110) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/654/made/en/pdf
+The Stationery Office, 2021. *European Union Habitats (Corliskea/Trien/Cloonfelliv Bog Special Area of Conservation 002110) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/654/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Corratirrim Special Area of Conservation 000979)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Corratirrim Special Area of Conservation 000979) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/469/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Crosswood Bog Special Area of Conservation 002337)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Crosswood Bog Special Area of Conservation 002337) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/767/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Galway Bay Complex Special Area of Conservation*  *000268) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/548/made/en/pdf
+The Stationery Office, 2021. *European Union Habitats (Galway Bay Complex Special Area of Conservation 000268) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/548/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Kilcarren-Firville Bog Special Area of Conservation 000647)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Kilcarren-Firville Bog Special Area of Conservation 000647) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/556/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Lough Hoe Bog Special Area of Conservation 000633)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Lough Hoe Bog Special Area of Conservation 000633) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/761/made/en/pdf
 
-The Stationery Office, 2021. *European* *Union Habitats (Lough Melvin Special Area of Conservation 000428)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Lough Melvin Special Area of Conservation 000428) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/520/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Ox Mountains Bogs Special Area of* *Conservation 002006)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Ox Mountains Bogs Special Area of Conservation 002006) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/552/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Redwood Bogs Special Area of Conservation 002353)*  *Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Redwood Bogs Special Area of Conservation 002353) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/657/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (River Shannon Callows Special Area of Conservation*  *000216) Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (River Shannon Callows Special Area of Conservation 000216) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/473/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Slieve Mish Mountains Special Area of Conservation*  *002185) Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Slieve Mish Mountains Special Area of Conservation 002185) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/352/made/en/pdf
 
-The Stationery Office, 2021. *European Union Habitats (Spahill and Clomantagh Hill Special Area of Conservation*  *000849) Regulations 2021.* [Online]
+The Stationery Office, 2021. *European Union Habitats (Spahill and Clomantagh Hill Special Area of Conservation 000849) Regulations 2021.* [Online]
 
 Available at: https://www.irishstatutebook.ie/eli/2021/si/346/made/en/pdf
 
-The Stationery Office, 2021. *European Union* *Habitats (Tralee Bay and Magharees Peninsula, West to Cloghane*  *Special Area of Conservation 002070) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/550/made/en/pdf
+The Stationery Office, 2021. *European Union Habitats (Tralee Bay and Magharees Peninsula, West to Cloghane Special Area of Conservation 002070) Regulations 2021.* [Online] Available at: https://www.irishstatutebook.ie/eli/2021/si/550/made/en/pdf
 
-Tipperary County Council , 2022. *Tipperary Council Development Plan 2022 -* *2028.* [Online] Available at: https://consultations.tipperarycoco.ie/sites/default/files/2021-07/Volume%201- Written%20Statement\_0.pdf [Accessed 27 May 2022].
+Tipperary County Council , 2022. *Tipperary Council Development Plan 2022 - 2028.* [Online] Available at: https://consultations.tipperarycoco.ie/sites/default/files/2021-07/Volume%201- Written%20Statement\_0.pdf [Accessed 27 May 2022].
 
 Tuite, C. H., Owen, M. & Paynter, D., 1983. Interaction between wildfowl and recreation at Llangorse Lake and Talybont Reservoir, South Wales. *Wildfowl,* Volume 34, pp. 48-63.
 
-Underhill et al., 1993. *Use of waterbodies in South West London by Waterfowl. An Investigation of the Factors*  *Affecting Distribution, Abundance and Community Structure.,* Wetland Advisory Service, Slimbridge: Report to Thames Water Utilities Ltd. and Natural England.
+Underhill et al., 1993. *Use of waterbodies in South West London by Waterfowl. An Investigation of the Factors Affecting Distribution, Abundance and Community Structure.,* Wetland Advisory Service, Slimbridge: Report to Thames Water Utilities Ltd. and Natural England.
 
-Waterford City and County Council, 2022. *Draft Waterford City and County Development Plan 2022 -* *2028.* [Online] Available at: https://consult.waterfordcouncil.ie/en/system/files/materials/805/Chapter%207.pdf [Accessed 27 May 2022].
+Waterford City and County Council, 2022. *Draft Waterford City and County Development Plan 2022 - 2028.* [Online] Available at: https://consult.waterfordcouncil.ie/en/system/files/materials/805/Chapter%207.pdf [Accessed 27 May 2022].
 
-Westmeath County Council, 2021. *Westmeath County Development Plan 2021 -* *2028.* [Online] Available at: https://consult.westmeathcoco.ie/en/consultation/draft-westmeath-county-development-plan-2021- 2027/chapter/03-housing [Accessed 27 May 2022].
+Westmeath County Council, 2021. *Westmeath County Development Plan 2021 - 2028.* [Online] Available at: https://consult.westmeathcoco.ie/en/consultation/draft-westmeath-county-development-plan-2021- 2027/chapter/03-housing [Accessed 27 May 2022].
 
-Wexford County Council, 2021. *Wexford County Development Plan 2021 -* *2027.* [Online] Available at: https://consult.wexfordcoco.ie/en/consultation/draft-wexford-county-development-plan-2021- 2027/chapter/chapter-4-sustainable-housing [Accessed 27 May 2022].
+Wexford County Council, 2021. *Wexford County Development Plan 2021 - 2027.* [Online] Available at: https://consult.wexfordcoco.ie/en/consultation/draft-wexford-county-development-plan-2021- 2027/chapter/chapter-4-sustainable-housing [Accessed 27 May 2022].
 
-Wicklow County Council & CAAS Ltd, 2016. *Natura Impact Report In Support of the Appropriate Assessment of*  *the Wicklow County Development Plan 2016-2022.* [Online]
+Wicklow County Council & CAAS Ltd, 2016. *Natura Impact Report In Support of the Appropriate Assessment of the Wicklow County Development Plan 2016-2022.* [Online]
 
 Available at: https://www.wicklow.ie/Portals/0/Documents/Planning/Development-Plans-Strategies/Nat%20Reg%20County%20Plans/Wicklow%20County%20Dev%20Plan/CDP%202016%202022/v3/V olume\_3\_-\_Appendix\_10\_-\_Appropriate\_Assessment\_Natura\_Impact\_Report\_and\_Determination.pdf [Accessed 31 May 2022].
 
-Wicklow County Council, 2016. *Wicklow County Development Plan* *2016 -* *2022.* [Online] Available at: https://www.wicklow.ie/Portals/0/Documents/Planning/Development-Plans-Strategies/Nat%20Reg%20County%20Plans/Wicklow%20County%20Dev%20Plan/Wicklow%20County%20Dev %20Plan%202016%202022/v1/Chapter\_10\_-\_\_Heritage.pdf [Accessed 31 May 2022].
+Wicklow County Council, 2016. *Wicklow County Development Plan 2016 - 2022.* [Online] Available at: https://www.wicklow.ie/Portals/0/Documents/Planning/Development-Plans-Strategies/Nat%20Reg%20County%20Plans/Wicklow%20County%20Dev%20Plan/Wicklow%20County%20Dev %20Plan%202016%202022/v1/Chapter\_10\_-\_\_Heritage.pdf [Accessed 31 May 2022].
 
-Wicklow County Council, 2021. *Wicklow County Development Plan 2021 -* *2027.* [Online] Available at: https://consult.wicklow.ie/en/system/files/materials/6/Chapter%203%20Core%20Strategy.pdf [Accessed 27 May 2022].
+Wicklow County Council, 2021. *Wicklow County Development Plan 2021 - 2027.* [Online] Available at: https://consult.wicklow.ie/en/system/files/materials/6/Chapter%203%20Core%20Strategy.pdf [Accessed 27 May 2022].
 
 Wilson, J. P. & Seney, J. P., 1994. Erosional impact of hikers, horses, motorcycles and off-road bicycles on mountain trails in Montana. *Mountain Research and Development,* Volume 14, pp. 77-88.
 
-#### **Appendix A** **Background to European** **sites**
+#### Appendix A Background to European sites
 
 **Table 6. Republic of Ireland European sites relevant to the NCN Plan and proposed 4km wide corridors**
 
@@ -10898,7 +10786,7 @@ Ballintra SAC (000115) Ballintra SAC Conservation Objectives
 
 • Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 
-• Planting of trees or multiannual bioenergy crops.
+• Planting of trees or multi-annual bioenergy crops.
 
 • Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
@@ -10956,7 +10844,7 @@ Conservation Objectives
 - Extracting water for irrigation or other purposes.
 - Planting of trees.
 - Reclamation or infilling.
-- Introduction (or reintroduction) into the wild of plants or animals not currently found in the area.
+- Introduction (or re-introduction) into the wild of plants or animals not currently found in the area.
 - Any activity which destroys habitat, except normal maintenance activities as defined in approved farm plans.
 - Reclaiming land for agriculture purposes, including spraying or burning vegetation, clearing
 
@@ -10984,7 +10872,7 @@ walls, hedgerows, banks or any field boundary other than
 - unless notice has been given that a lower percentage is applicable to a particular site.]
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Harvesting marine invertebrate species in intertidal areas.
 - Driving mechanically propelled vehicles in intertidal areas, except over prescribed access routes.
@@ -11011,7 +10899,7 @@ Conservation Objectives
 
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing rock, minerals, mud, sand, gravel or other sediment.
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 
 2022) (Office of the Attorney General, 2013)
 
@@ -11046,7 +10934,7 @@ Ballyman Glen SAC (000713) Ballyman Glen SAC Conservation Objectives • Petrify
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Ballynafagh Bog SAC (000391) Ballynafagh Bog SAC Conservation Objectives
@@ -11083,7 +10971,7 @@ floodplain; or greater than 50m from a wetland, lake, turlough or pond.]
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Reclamation, including infilling. • Stocking or re-stocking with fish.
@@ -11186,7 +11074,7 @@ other sediment. • Cutting, uprooting or otherwise removing plants. [Consent is
 reseeding. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 20m from a river, stream or floodplain; or greater than 50m from a wetland, lake, turlough or pond.]
 
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Any activity intended to disturb birds, including by mechanical, air, gas, wind powered or audible means.
 - Developing or allowing the development or operation of recreational/ visitor facilities or activities, at a commercial scale.
 - Harvesting marine invertebrate species in intertidal areas.
@@ -11431,7 +11319,7 @@ Balbriggan
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone
 
@@ -11457,7 +11345,7 @@ established reseeded grassland. [Consent is not required for changes of less tha
 
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 and Bricklieve Mountains and Keishcorran SAC Conservation Objectives
@@ -11557,7 +11445,7 @@ Brown Bog SAC (002346) Brown Bog SAC Conservation Objectives
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Buckroney-Brittas Dunes and Fen SAC (000729) Buckroney-Brittas Dunes and Fen SAC Conservation Objectives
@@ -11711,7 +11599,7 @@ Water abstraction, sinking of boreholes and wells.
 
 Felling of trees or removing timber, including dead wood.
 
-Planting of trees or multiannual bioenergy crops.
+Planting of trees or multi-annual bioenergy crops.
 
 Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
@@ -12074,7 +11962,7 @@ than 20% in livestock density unless notice has been given that a lower percenta
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Sligo to Enniskillen County
@@ -12108,7 +11996,7 @@ changes in livestock type or grazing season, other than on established reseeded 
 - Changing of agricultural use from hay meadow to any other use.
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Cregganna Marsh SPA (004142) • • Greenland white-
@@ -12137,7 +12025,7 @@ fronted goose
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or
+- Introduction, or re-introduction, of plants or
 
 Croaghonagh Bog SAC (000129)
 
@@ -12180,7 +12068,7 @@ Croaghonagh Bog SAC (000129)
   - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
   - All activities relating to turf cutting and/or peat extraction.
   - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-  - Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+  - Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
   - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
   - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 50m from a river, stream, floodplain, wetland, lake, turlough or pond.]
   - Applying inorganic or organic fertiliser, including slurry and farmyard manure. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 20m
@@ -12367,7 +12255,7 @@ Dromore Woods And Loughs SAC (000032)
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 
 2022) (Office of the Attorney General,
 
@@ -12586,7 +12474,7 @@ No supplementary conservation advice available • Galway to Ennis County Clare 
 
 East Burren Complex SAC (001926)
 
-- • Hard oligomesotrophic waters with benthic vegetation of Chara spp.
+- • Hard oligo-mesotrophic waters with benthic vegetation of Chara spp.
   - Turloughs
   - Water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation
   - Alpine and Boreal heaths
@@ -12611,7 +12499,7 @@ Fin Lough (Offaly) SAC (000576) • • Alkaline fens
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or
@@ -12689,7 +12577,7 @@ County Offaly (NPWS, 2022)
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Undertaking active acoustic surveys in the marine environment.
 - Harvesting marine invertebrate species in intertidal areas.
@@ -12735,7 +12623,7 @@ Glenloughaun Esker SAC (002213)
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it
@@ -12757,7 +12645,7 @@ Glenloughaun Esker SAC (002213)
 - Changing of agricultural use from hay meadow to any other use.
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Great Island Channel SAC (001058)
@@ -12795,7 +12683,7 @@ Cork
 - Significant changes in livestock density (including introduction of grazing), changes in livestock type or grazing season, other than on established reseeded grassland. [Consent is not required for changes of less than 20% in livestock density unless notice has been given that a lower percentage is applicable to a particular site.]
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Harvesting marine invertebrate species in intertidal areas.
 - Driving mechanically propelled vehicles in intertidal areas, except over prescribed access routes.
@@ -12867,7 +12755,7 @@ not required for these activities
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
 
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Sligo to Ballina • Ballina to County Mayo (NPWS,
@@ -12876,7 +12764,7 @@ not required for these activities
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Undertaking scientific research involving the collection and removal of biological material.
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than
@@ -12931,7 +12819,7 @@ Castlebar
 | --- | --- | --- |
 | Killarney National Park, • Macgillycuddy's Reeks and Caragh River Catchment SAC (000365) | No supplementary conservation County Kerry • • Oligotrophic Cork to Tralee advice available waters containing very few minerals of sandy plains • Oligotrophic to mesotrophic standing waters with vegetation of the Littorelletea uniflorae and/or Isoeto Nanojuncetea • Water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho Batrachion vegetation • Northern Atlantic wet heaths with Erica tetralix • European dry heaths • Alpine and Boreal heaths • Juniperus communis formations on heaths or calcareous grasslands • Calaminarian grasslands of the Violetalia calaminariae | (NPWS, 2022) |
 
-- Molinia meadows on calcareous, peaty or clayeysilt-laden soils
+- Molinia meadows on calcareous, peaty or clayey-silt-laden soils
 - Blanket bogs (\* if active bog)
 - Depressions on peat substrates of the Rhynchosporion
 - Old sessile oak woods with Ilex and Blechnum in the British Isles
@@ -13021,7 +12909,7 @@ species of the Caricion davallianae Alkaline fens White-clawed Crayfish
 disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 50m from a river, stream, floodplain, wetland, lake, turlough or pond.]
@@ -13038,7 +12926,7 @@ disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Kilkenny to Portlaoise
@@ -13049,7 +12937,7 @@ disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing.
 
@@ -13072,19 +12960,19 @@ County Laois (NPWS,
 
 - or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 - Reclamation, including infilling.
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 
 • Longford to Sligo County Roscommon, County Sligo
 
-Lough Arrow SAC (001673) • • Hard oligomesotrophic waters with benthic vegetation of Chara spp.
+Lough Arrow SAC (001673) • • Hard oligo-mesotrophic waters with benthic vegetation of Chara spp.
 
 (NPWS, 2022) (Office of the Attorney General, 2018)
 
@@ -13102,7 +12990,7 @@ Lough Arrow SAC (001673) • • Hard oligomesotrophic waters with benthic veget
 
 - or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Longford to Sligo County Sligo (NPWS, 2022) (Office of the Attorney General,
@@ -13136,7 +13024,7 @@ Lough Conn and Lough Cullin SPA (004228)
 - • Tufted duck
   - Common scoter
   - Common gull
-  - Greenland whitefronted goose
+  - Greenland white-fronted goose
   - Wetland and waterbirds
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing rock, minerals, mud, sand, gravel or other sediment.
@@ -13155,7 +13043,7 @@ Lough Conn and Lough Cullin SPA (004228)
 
 - Lough Corrib SAC (000297) • Oligotrophic waters containing very few minerals of sandy plains
   - Oligotrophic to mesotrophic standing waters with vegetation of the Littorelletea uniflorae and/or Isoeto-Nanojuncetea
-  - Hard oligomesotrophic waters with benthic vegetation of Chara spp.
+  - Hard oligo-mesotrophic waters with benthic vegetation of Chara spp.
   - Water courses of plain to montane levels with the Ranunculion fluitantis and Callitricho-Batrachion vegetation
   - Semi-natural dry grasslands and scrubland facies on calcareous substrates
 
@@ -13225,7 +13113,7 @@ Lough Derg (Shannon) SPA (004058)
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on
@@ -13251,7 +13139,7 @@ County Galway. County Tipperary
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 | Lough Ennell SAC (000685) | • | • Hard oligo mesotrophic waters with benthic vegetation of Chara spp. • Alkaline fens | No supplementary conservation • advice available • • | Athlone Mullingar Mullingar Tullamore Longford Mullingar | County to Westmeath to to | (NPWS, 2022) |
@@ -13515,7 +13403,7 @@ disturbing fossils, rock, minerals, mud, sand, gravel or other sediment. • Cut
 2019)
 
 - [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - All activities relating to turf cutting and/or peat extraction. [Consent is not required to continue domestic turf cutting from existing turf banks.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone
@@ -13537,7 +13425,7 @@ established reseeded grassland. [Consent is not required for changes of less tha
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 No supplementary conservation advice available
@@ -13690,7 +13578,7 @@ Lough Swilly SAC (002287) • • Estuaries
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on
 
 (NPWS, 2022) (Office of the Attorney General, 2018)
 
@@ -13859,7 +13747,7 @@ County Tipperary (NPWS, 2022)
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Undertaking scientific research involving the collection and removal of biological material.
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 
@@ -13885,7 +13773,7 @@ grassland. [Consent is not required for changes of less than 20% in livestock de
 
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Using or permitting the use of land for car parking where it may damage the vegetation, soil or substrate.
 - Harvesting marine invertebrate species in intertidal areas.
@@ -14025,7 +13913,7 @@ Mount Hevey Bog SAC (002342) • • Active raised bogs
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 | Mount Jessop Bog SAC • (002202) | • • | Degraded raised bogs still capable of natural regeneration Bog woodland |  | No supplementary conservation advice available |  | • | Longford Mullingar | County to Longford | (NPWS, 2022) |
@@ -14039,7 +13927,7 @@ Mount Hevey Bog SAC (002342) • • Active raised bogs
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - All activities relating to turf cutting and/or peat extraction.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 50m from a river, stream, floodplain, wetland, lake, turlough or pond.]
 - Applying inorganic or organic fertiliser, including slurry and farmyard manure. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 20m from a river, stream or floodplain; or
@@ -14123,7 +14011,7 @@ Mullaghanish to Musheramore Mountains SPA (004162)
   - Lesser Horseshoe Bat
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Storage, burial, disposal or recovery of any materials. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 20m from a river, stream or floodplain; or greater than 50m from a wetland, lake, turlough or pond.]
@@ -14148,7 +14036,7 @@ required for these activities on established reseeded grassland or cultivated la
 
 Old Farm Buildings, Ballymacrogan SAC (002245)
 
-- • Lesser Horseshoe Bat Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- • Lesser Horseshoe Bat Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
   - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
   - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
   - Burning, topping, clearing scrub or rough vegetation or reseeding. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 20m from a river, stream or floodplain; or greater than 50m from a wetland, lake, turlough or pond.]
@@ -14157,7 +14045,7 @@ Old Farm Buildings, Ballymacrogan SAC (002245)
 
 2016)
 
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Alteration, renovation or removal of buildings, ruins or other structures.
 - Lighting up caves, buildings or other places used by bats for roosts.
@@ -14292,7 +14180,7 @@ Rahasane Turlough SAC (000322) • • Turloughs • Reclamation, including
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Rahasane Turlough SPA (004089)
@@ -14365,7 +14253,7 @@ Redwood Bog SAC (002353) • • Active raised bogs
 - sediment.
 - All activities relating to turf cutting and/or peat extraction.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 50m from a river, stream, floodplain, wetland, lake, turlough or pond.]
 - Applying inorganic or organic fertiliser, including slurry and farmyard manure. [Consent is not required for these activities on established reseeded grassland or
@@ -14395,7 +14283,7 @@ Redwood Bog SAC (002353) • • Active raised bogs
 | --- | --- | --- |
 |  | the development or operation |  |
 |  | of | commercial |
-|  | recreational/visitor facilities or | | | | | | | |
+|  | recreational/visitor facilities or | |
 |  | organised | recreational |
 |  | activities. |  |
 
@@ -14462,7 +14350,7 @@ annuals colonising mud and sand
 
 • Black-headed gull
 
-- Greenland whitefronted goose
+- Greenland white-fronted goose
 - crops on established reseeded grassland or cultivated land.]
 - Wetland and waterbirds
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
@@ -14598,7 +14486,7 @@ Limerick
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 
 River Shannon Callows SAC (000216)
@@ -14638,7 +14526,7 @@ changes in livestock type or grazing season, other than on established reseeded 
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 River Suck Callows SPA (004097)
@@ -14659,9 +14547,8 @@ County Roscommon
 
 • Athlone to Tulamore
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 |  | • Greenland fronted goose • Wetland waterbirds | crops on established reseeded white grassland or cultivated land.] • Construction or alteration of and tracks, paths, roads, bridges, culverts or access routes. • Burning, topping, clearing scrub or rough vegetation or reseeding. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 20m from a river, stream or floodplain; or greater than 50m from a wetland, lake, turlough or pond] • Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody. • Water abstraction, sinking of boreholes and wells. • Planting of trees or multi-annual bioenergy crops. • Any activity intended to disturb birds, including by mechanical, air, gas, wind powered or audible means. • Developing or consenting to the development or operation of commercial recreational/visitor facilities or activities. |  | General, 2012) |
+| --- | --- | --- | --- | --- |
 | Rockabill SPA (004014) • | • Purple Sandpiper • Roseate tern • Common tern • Arctic tern | • • Blasting, drilling, dredging or otherwise removing or disturbing rock, minerals, mud, sand, gravel or other sediment. • Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not | County Balbrigan to Dublin Swords | (NPWS, 2022) (Office of the Attorney General, 2012) |
 
 required for the planting of
@@ -14681,7 +14568,7 @@ County
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Undertaking scientific research involving the collection and removal of biological material.
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded
@@ -14706,7 +14593,7 @@ the Attorney General, 2019)
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Undertaking scientific research involving the collection and removal of biological material.
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
@@ -14734,7 +14621,7 @@ Estuaries Mudflats and sandflats not covered by seawater at low tide Salicornia 
 - that a lower percentage is applicable to a particular site.]
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Using or permitting the use of land for car parking where it may damage the vegetation, soil or substrate.
 - Harvesting marine invertebrate species in intertidal areas.
@@ -14824,7 +14711,7 @@ other sediment. • Cutting, uprooting or otherwise removing plants.
 • Maynooth to Leixlip
 
 - harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 50m from a river, stream, floodplain, wetland, lake, turlough or pond.]
@@ -14840,7 +14727,7 @@ other sediment. • Cutting, uprooting or otherwise removing plants.
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Sheheree (Ardagh) Bog SAC (000382)
@@ -14965,7 +14852,7 @@ Slieve Mish Mountains SAC (002185)
 
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - All activities relating to turf cutting and/or peat extraction. [Consent is not required to continue domestic turf cutting from existing turf banks.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
@@ -14988,7 +14875,7 @@ Office, 2021)
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 - • Hen harrier Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
@@ -15070,7 +14957,7 @@ South Dublin Bay SAC (000210) • • Mudflats and sandflats
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Undertaking scientific research involving the collection and removal of biological material.
 
 (NPWS, 2022) (Office of the Attorney General, 2019)
@@ -15141,7 +15028,7 @@ County Westmeath
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it
@@ -15165,7 +15052,7 @@ County Westmeath
 - Changing of agricultural use from hay meadow to any other use.
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Cork to Tralee County Cork (NPWS,
@@ -15299,7 +15186,7 @@ from a wetland, lake, turlough or pond.]
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 The Gearagh SPA (004109) • • Wigeon
@@ -15343,7 +15230,7 @@ The Long Derries, Edenderry SAC (000925)
 - Drainage works including digging, deepening, widening
 
 - or blocking a drain, watercourse or waterbody.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 - infilling.
@@ -15359,7 +15246,7 @@ The Loughans SAC (000407) • • Turloughs • Reclamation, including
 
 other sediment.
 
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 
@@ -15377,7 +15264,7 @@ other sediment.
 
 - or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 - Reclamation, including infilling.
@@ -15471,7 +15358,7 @@ infilling.
 
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone walls, hedgerows, banks or any field boundary other than temporary electric fencing. [Consent is not required for normal maintenance.]
 - Digging, ploughing, harrowing or otherwise disturbing soil or substrate. [Consent is not required for these activities on established reseeded grassland or cultivated land provided it is greater than 50m from a river, stream,
@@ -15494,14 +15381,14 @@ Calcareous fens with Cladium mariscus and species of the Caricion davallianae Al
 - drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 - Reclamation, including infilling.
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 
 Tralee Bay and Magharees Peninsula, West to Cloghane SAC (002070)
 
@@ -15553,7 +15440,7 @@ Tralee Bay and Magharees Peninsula, West to Cloghane SAC (002070)
 
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 - Using or permitting the use of land for car parking where it may damage the vegetation, soil or substrate.
 - Harvesting marine invertebrate species in intertidal areas.
@@ -15701,7 +15588,7 @@ Tramore Dunes and Backstrand SAC (000671)
 - Reclamation, including infilling.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
+- Introduction, or re-introduction, of plants or animals not found in the area. [Consent is not required for the planting of crops on established reseeded grassland or cultivated land.]
 - Construction or alteration of tracks, paths, roads, bridges, culverts or access routes.
 - Construction, removal or alteration of fences, stone
 
@@ -15726,7 +15613,7 @@ established reseeded grassland. [Consent is not required for changes of less tha
 - Works on, or alterations to, the banks, bed or flow of a drain, watercourse or waterbody.
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 • Sligo to Enniskillen County Sligo (NPWS,
@@ -15740,7 +15627,7 @@ Unshin River SAC (001898) • • Water courses of plain to montane levels with 
 - Stocking or re-stocking with fish.
 - Blasting, drilling, dredging or otherwise removing or disturbing fossils, rock, minerals, mud, sand, gravel or other sediment.
 - Cutting, uprooting or otherwise removing plants. [Consent is not required for harvesting of cultivated crops, or for grazing or mowing.]
-- Introduction, or reintroduction, of plants or
+- Introduction, or re-introduction, of plants or
 
 • Sligo to Ballina • Longford to Sligo
 
@@ -15772,7 +15659,7 @@ from a river, stream or floodplain; or greater than 50m from a wetland, lake, tu
 - Drainage works including digging, deepening, widening or blocking a drain, watercourse or waterbody.
 - Water abstraction, sinking of boreholes and wells.
 - Felling of trees or removing timber, including dead wood.
-- Planting of trees or multiannual bioenergy crops.
+- Planting of trees or multi-annual bioenergy crops.
 - Developing or consenting to the development or operation of commercial recreational/visitor facilities or organised recreational activities.
 
 Wexford Harbour and Slobs SPA (004076)
@@ -15833,7 +15720,7 @@ Wicklow
 - Black-headed gull
 - Lesser black-backed gull
 - Little tern
-- Greenland whitefronted goose
+- Greenland white-fronted goose
 
 • Waterford to
 
@@ -15845,33 +15732,24 @@ Wicklow
 | Wicklow Head SPA (004127) • | • | Kittiwake | No supplementary conservation advice available | • • | Enniscorthy Wicklow Wicklow to Bray | County to Wicklow | (NPWS, 2022) |
 | Wooddown Bog SAC (002205) • | • | Degraded raised bogs still capable of natural regeneration | No supplementary conservation advice available | • • • | Navan to Mullingar Mullingar Edenderry Mullingar Maynooth | County Westmeath to to | (NPWS, 2022) |
 
-**Table 7.** **Northern Ireland European sites relevant to the NCN Plan and proposed 4km wide corridors**
+**Table 7. Northern Ireland European sites relevant to the NCN Plan and proposed 4km wide corridors**
 
 | European site | Link to Conservation Objectives | Qualifying Interests | Vulnerabilities to Structure and Function of Site | NCN Corridor Name | County | Reference |
 | --- | --- | --- | --- | --- | --- | --- |
 | Upper Lough erne Ramsar Site (UK12024) | https://jncc.gov.uk/jncc assets/RIS/UK12024.pdf | • Ramsar criterion 1 The site is a particularly good representative example of a eutrophic lake and associated swamp, fen and wet grassland. • Ramsar criterion 2 The site supports an appreciable assemblage of rare, vulnerable, or endangered species or subspecies of plant and animal. • Ramsar criterion 3 The site is of special value for maintaining the genetic and ecological diversity of | No further conservation advice | • Enniskillen to Cavan • Armagh to Cavan | Northern Ireland | (JNCC, 2008) |
-
-| European site | Link to Conservation Objectives | Qualifying Interests | Vulnerabilities to Structure and Function of Site | NCN Corridor Name | County | Reference |
-| --- | --- | --- | --- | --- | --- | --- |
 |  |  | Northern Ireland because of the quality and peculiarities of its flora and fauna. • Ramsar criterion 6 The site regular supports internationally important numbers of wintering Whopper Swan (Cygnus cygnus). |  |  |  |  |
 | Carlingford Lough Ramsar Site (UK12004) | https://rsis.ramsar.org/RISa pp/files/RISrep/GB936RIS.p df | • Ramsar criterion 2 Supports an important assemblage of vulnerable and endangered Irish Red Data Book bird species. The site supports nationally important breeding populations of common tern Sterna hirundo. Roseate terns Sterna dougallii returned to the site after an absence of six years with 2 breeding pairs recorded in 1997. In the recent past the site has also supported nationally important numbers of Arctic tern Sterna paradisaea. | No further conservation advice | • Newry to Dundalk | Northern Ireland | (JNCC, 2005) |
 | Magheraveeley Marl Loughs Ramsar Site (UK12017) | https://jncc.gov.uk/jncc assets/RIS/UK12017.pdf | • Magheraveely Marl Loughs qualify under Criterion 1 because they represent a rare wetland type in Northern Ireland. • Magheraveely Marl Loughs qualify under Criterion 2 because they support vulnerable vegetation communities and species | No further conservation advice | • Armagh to Cavan • Enniskillen to Cavan • Dundalk to Monaghan | Northern Ireland | (JNCC, 2007) |
 | Upper Lough Erne SAC (UK0016614) | https://www.daera ni.gov.uk/sites/default/files/ publications/doe/land information-upper-lough erne-conservation objectives-2015.pdf | • Alluvial forests with Alnus glutinosa and Fraxinus excelsior (Alno-Padion, Alnion incanae, Salicion albae) • Lutra lutra • Natural eutrophic lakes with Magnopotamion or Hydrocharition - type vegetation • Old sessile oak woods with Ilex and Blechnum in the British Isles | No additional information | • Enniskillen to Cavan | Northern Ireland | (DAERA, 2022) |
-
-| European site | Link to Conservation Objectives | Qualifying Interests | Vulnerabilities to Structure and Function of Site | NCN Corridor Name | County | Reference |
-| --- | --- | --- | --- | --- | --- | --- |
 | Magheraveely Marl Loughs SAC (UK0016621) | https://www.daera ni.gov.uk/sites/default/files/ publications/doe/land information-magheraveely marl-loughs-conservation objectives-2015.pdf | • Calcareous fens with Cladium mariscus and species of the Caricion davallianae • Austropotamobius pallipes • Hard oligo-mesotrophic waters with benthic vegetation of Chara spp. • Alkaline fens | No additional information | • Armagh to Cavan • Enniskillen to Cavan • Dundalk to Monaghan | Northern Ireland | (DAERA, 2022) |
 | River Foyle and Tributaries SAC (UK0030320) | https://www.daera ni.gov.uk/sites/default/files/ publications/doe/Conservati on%20Objectives%20%282 017%29.%20%20River%20 Foyle%20%26%20Tributari es%20SAC.%20%20Versio npdf | • Lutra lutra • Salmo salar • Water courses of plain to montane levels with the Ranunculion fluitantis and • Callitricho-Batrachion vegetation | No additional information | • Derry to Strabane • Letterkenny to Strabane | Northern Ireland | (DAERA, 2022) |
 | Upper Lough Erne SPA (UK9020071) | https://www.daera ni.gov.uk/sites/default/files/ publications/doe/upper lough-erne-spa conservation-objectives 2015.pdf | • The site qualifies under Article 4.1 of EC Directive 79/409 on the Conservation of Wild Birds by regularly supporting internationally important numbers of wintering Whooper Swan Cygnus cygnus • Upper Lough Erne contributes to the maintenance of the geographic range of the Annex 1 Greenland White-fronted Goose Anser albifrons flavirostris population of Northern Ireland through supporting regionally important numbers. • Upper Lough Erne also supports an important assemblage of breeding birds which includes Common Tern Sterna hirundo and has in the past supported breeding Corncrake Crex crex • Nationally important wintering wildfowl species, many of which are migratory, include Great Crested Grebe Podiceps cristatus, Cormorant Phalacrocorax carbo, Mute Swan Cygnus olor, Tufted | No additional information | • Armagh to Cavan • Enniskillen to Cavan | Northern Ireland | (DAERA, 2022) |
-
-| European site | Link to Conservation Objectives | Qualifying Interests | Vulnerabilities to Structure and Function of Site | NCN Corridor Name | County | Reference |
-| --- | --- | --- | --- | --- | --- | --- |
 |  |  | Duck Aythya fuligula, Wigeon Anas penelope, Teal Anas crecca, Goldeneye Bucephala clangula, Coot Fulica atra, Mallard Anas platyrhynchos, Snipe Gallinago gallinago, Curlew Numenius arquata and Redshank Tringa totanus. |  |  |  |  |
 | Carlingford Lough SPA (UK9020161) | https://www.daera ni.gov.uk/sites/default/files/ publications/doe/carlingford -lough-SPA-conservation objectives-2015.pdf | • The site qualifies under Article 4.1 of EC Directive 79/409 on the Conservation of Wild Birds by supporting internationally important breeding populations of Sandwich Tern Stema sandvicensis • The site also qualifies under Article 4.2 of the Directive for supporting nationally important breeding populations of Common Tern Stema hirundo • The site forms part of an extended cross-border site which supports internationally important numbers of overwintering Light-bellied Brent Geese Branta bemicla hrota. • The extended site also supports nationally important numbers of the following wader species: Oystercatcher Haematopus ostralegus, Ringed Plover Charadrius hiaticula, Grey Plover Pluvialis squatarola, Dunlin Calidris alpina and Redshank Tringa totanus | No additional information | • Newry to Dundalk | Northern Ireland | (DAERA, 2022) |
 
-#### **Appendix B** **National Cycle** **Network (NCN) Plan -** **Objectives for** **NCN Plan** **development**
+#### Appendix B National Cycle Network (NCN) Plan - Objectives for NCN Plan development
 
-*Vision Statement:* *Develop a safe, connected, and inviting* *cycle* *network between urban areas* *and* *key*  *destinations to achieve accessible, sustainable,* *and high-quality routes that will help to reduce the carbon*  *impact of transport* *and promote* *a healthy and inclusive society.*
+*Vision Statement: Develop a safe, connected, and inviting cycle network between urban areas and key destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce the carbon impact of transport and promote a healthy and inclusive society.*
 
 The plan will focus on the inter-urban network with a priority on connectivity between urban areas of 5,000+ population, as well as to strategic destinations outside of urban areas (including transport hubs, centres of education, centres of employment, leisure destinations, and tourist destinations). It will aim to maximise the number of users and encourage modal shift. Where possible, the network will also optimise the potential for daily activities via active travel (e.g., school and work commutes) and integrate with existing and proposed cycling infrastructure. Both road safety and the safety and security of users will be considered when planning network routes.
 
@@ -15881,14 +15759,11 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 | --- | --- | --- |
 | Combat climate change & improve air quality (NPF, CAP, NIFTI, & RSES). | Reduce emissions from transportation by supporting a modal shift from private vehicles to cycling and walking. | 1. Increase the number of cycle trips by improving the provision of safe and attractive cycling infrastructure. 2. Enhance local environments and biodiversity where possible (e.g., pollinator plans, green corridors). |
 | Healthy living (NPF & SRTS). | Encourage active travel for daily activities and recreation. | 1. Connect to strategic destinations outside of urban areas as appropriate (including centres of education, centres of employment, and leisure destinations). 2. Support the development of cycling and walking culture in Ireland. |
-
-| National policies | Policy objective | NCN plan objective |
-| --- | --- | --- |
 | Regional accessibility and economic development (NPF & RSES). | Support connectivity and economic growth of regional urban areas of 5,000+ population as well as priority tourist destinations. | 1. Connect identified urban areas of 5,000+ population and those urban areas listed in the NTA's urban cycle network strategy. 2. Connect to strategic destinations outside of urban areas as appropriate (including transport hubs and tourist destinations), as appropriate. 3. Integrate with existing and proposed cycling infrastructure (including greenways, safe routes to schools, the EuroVelo network, Interreg projects), as appropriate. 4. Integrate with existing and proposed cycling infrastructure in Northern Ireland, as appropriate. |
 | Safety & accessibility (RSS & NPF & SRTS). | Propose safe and accessible infrastructure that encourages modal shift and limits interactions with other vehicles. | 1. Encourage use of off-road infrastructure, where appropriate. 2. Where efficient and effective, encourage routes that use 'quiet', low traffic volume roads. 3. Promote the design of cycling infrastructure that is fully accessible to all users, regardless of age or ability. 4. Promote the design of cycling infrastructure that meets safety requirements. 5. Promote the design of cycling infrastructure that provides a safe and secure environment for all users. |
 | Prudent use of public funds (PSC). | Ensure appropriate balance between value for money and quality of outcome, in terms of potential impact on mode shift. | 1. Propose corridors to maximise the number of users. 2. Incorporate existing greenways, disused railways, canals, bypassed national roads, regional and local roads, long distance trails, as appropriate. 3. Maximise the use of publicly owned land, where possible. 4. Provide a framework to support the targeted investment in associated active travel projects. 5. Take lessons from best practice internationally in development of national cycle networks, particularly the UK and EU high-cycling countries. 6. Future-proof cycle route capacity, taking account of population growth and additional demand from modal shift. |
 
-#### **Appendix C** **Detailed Appropriate Assessment of each NCN** **Corridor**
+#### Appendix C Detailed Appropriate Assessment of each NCN Corridor
 
 |  | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
 | --- | --- | --- | --- | --- |
@@ -16249,7 +16124,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | the River Finn |  |
 |  |  |  | SAC for c. |  |
 |  |  |  | 100m. |  |
-|  |  |  |  |  |
 |  |  |  | The River Finn |  |
 |  |  |  | SAC is |  |
 |  |  |  | designated for |  |
@@ -16264,12 +16138,9 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | populations of |  |
 |  |  |  | salmon and |  |
 |  |  |  | otter. |  |
-
 |  | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and | Name | partially within the 4km NCN | of potential |  |
 |  |  | Proposed Corridor | impacts |  |
-|  |  |  |  |  |
 |  |  |  | Unless it stops |  |
 |  |  |  | at Lifford, there |  |
 |  |  |  | is no way the |  |
@@ -16334,11 +16205,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | creating new | the water column and in river vegetation will not arise. Research suggests this would |
 |  |  | infrastructure in | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | the most | d. A noise impact assessment of bridge construction regarding SPA birds, salmon, |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  | |
 |  |  | constrained | lamprey and otter will be required, and potentially mitigation (such as seasonal |
 |  |  | sections, or | restrictions on working, alternative construction methods or noise control techniques) |
 |  |  | using standard | to ensure no significant effect on the population of either species. |
@@ -16369,11 +16235,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | is potential for |  |
 |  |  | any new cycle |  |
 |  |  | route |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | construction to |  |
 |  |  | affect |  |
 |  |  | functionally |  |
@@ -16404,11 +16265,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | shifting dunes |  |
 |  |  | along the |  |
 |  |  | shoreline with |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | Ammophila |  |
 |  |  | arenaria (white |  |
 |  |  | dunes), fixed |  |
@@ -16643,12 +16499,7 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | populations of |  |
 |  |  |  | salmon and |  |
 |  |  |  | otter. |  |
-|  |  |  |  |  |
 |  |  |  | In all three |  |
-
-| Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
-| and Name | | partially within the 4km NCN | of potential |  |
 |  | | Proposed Corridor | impacts |  |
 |  |  |  | cases it would |  |
 |  |  |  | not be possible |  |
@@ -16784,11 +16635,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | sections, or | e. Water quality protection measures will be required as well as a hydrological study to |
 |  |  | using standard | confirm any new construction would not affect special interest features that are |
 |  |  | mitigation | hydrologically sensitive (e.g. alluvial woodland). |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | methods). Parts | f. Lighting should be avoided in areas that are currently unlit unless it can be |
 |  |  | of the 4km | demonstrated that there would be no adverse effect on site integrity. |
 |  |  | corridor within |  |
@@ -16870,7 +16716,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | populations of |  |
 |  |  |  | salmon and |  |
 |  |  |  | otter. |  |
-|  |  |  |  |  |
 |  |  |  | It would not be |  |
 |  |  |  | possible to |  |
 |  |  |  | make the |  |
@@ -16922,11 +16767,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Collooney the | far back from the bank top to ensure passage of otter along the banks is not prevented; |
 |  |  | entire 4km | c. The soffit of the bridge should be sufficiently high that significant shading impacts on |
 |  |  | corridor | the water column and in river vegetation will not arise. Research suggests this would |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | traverses the | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | Unshin River | d. A noise impact assessment of bridge construction regarding salmon and otter will be |
 |  |  | SAC. The SAC is | required, and potentially mitigation (such as seasonal restrictions on working, |
@@ -16964,7 +16804,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Proposed Corridor | impacts |  |
 |  |  |  | salmon and |  |
 |  |  |  | otter. |  |
-|  |  |  |  |  |
 |  |  |  | It would not be |  |
 |  |  |  | possible to |  |
 |  |  |  | make the |  |
@@ -17027,11 +16866,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | of the 4km | confirm any new construction would not affect special interest features that are |
 |  |  | corridor lie | hydrologically sensitive (e.g. alluvial woodland). |
 |  |  | within 2km of | f. Lighting should be avoided in areas that are currently unlit unless it can be |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | Lough Conn and | demonstrated that there would be no adverse effect on site integrity. |
 |  |  | Lough Cullin |  |
 |  |  | SPA. Since | If detailed design work indicates that a new crossing of the River Moy SAC or Lough |
@@ -17062,11 +16896,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Lough Cullin |  |
 |  |  | SPA. The SAC is |  |
 |  |  | designated for |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | its lowland hay |  |
 |  |  | meadows, |  |
 |  |  | active raised |  |
@@ -17237,11 +17066,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | the most | the water column and in river vegetation will not arise. Research suggests this would |
 |  |  | constrained | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | sections, or | d. A noise impact assessment of bridge construction regarding salmon, lamprey and |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | using standard | otter will be required, and potentially mitigation (such as seasonal restrictions on |
 |  |  | mitigation | working, alternative construction methods or noise control techniques) to ensure no |
 |  |  | methods). The | significant effect on the population of either species. |
@@ -17422,11 +17246,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | rather than |  |
 |  |  | creating new |  |
 |  |  | infrastructure in |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | the most |  |
 |  |  | constrained |  |
 |  |  | sections, or |  |
@@ -17633,11 +17452,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | infrastructure in |  |
 |  |  | the most |  |
 |  |  | constrained |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | sections, or |  |
 |  |  | using standard |  |
 |  |  | mitigation |  |
@@ -17738,11 +17552,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | for its wet | demonstrated that there would be no adverse effect on site integrity. |
 |  |  | heaths with |  |
 |  |  | Erica tetralix, | If detailed design work indicates that any improvements to the existing road through |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | blanket bogs | the Slieve Bloom Mountains SAC/SPA or a new crossing of the River Nore would not be |
 |  |  | and alluvial | possible without an adverse effect on site integrity, the Corridor should be revised, such |
 |  |  | forests with | as to end before Portlaoise to demonstrate no adverse effect on site integrity. |
@@ -17821,7 +17630,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | Killarney Fern |  |
 |  |  |  | and Nore Pearl |  |
 |  |  |  | Mussel. |  |
-|  |  |  |  |  |
 |  |  |  | There is no way |  |
 |  |  |  | to make the |  |
 |  |  |  | connection to |  |
@@ -17876,11 +17684,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | boundary. At | alternative construction methods or noise control techniques) to ensure no significant |
 |  |  | Templedew the | effect on the population of either species. |
 |  |  | entire 4km | e. Water quality protection measures will be required as well as a hydrological study to |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | corridor crosses | confirm any new construction would not affect special interest features that are |
 |  |  | the River | hydrologically sensitive (e.g. alluvial woodland). |
 |  |  | Shannon | f. Lighting should be avoided in areas that are currently unlit unless it can be |
@@ -17924,7 +17727,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | wetland and |  |
 |  |  |  | waterbird |  |
 |  |  |  | assemblage. |  |
-|  |  |  |  |  |
 |  |  |  | There is no way |  |
 |  |  |  | to make the connection to |  |
 |  |  |  | Athlone |  |
@@ -18116,11 +17918,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | designated for |  |
 |  |  |  | mobile species |  |
 |  |  |  | that may make |  |
-
-| Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
-| and Name | | partially within the 4km NCN | of potential |  |
-|  |  | Proposed Corridor | impacts |  |
 |  |  |  | use of habitat |  |
 |  |  |  | outside the SPA |  |
 |  |  |  | boundary there |  |
@@ -18256,11 +18053,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | Shanbally the | b. Any abutments must be located outside the river channel and must be set sufficiently |
 |  |  | entire 4km | far back from the bank top to ensure passage of otter along the banks is not prevented; |
 |  |  | corridor | c. The soffit of the bridge should be sufficiently high that significant shading impacts on |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | traverses the | the water column and in river vegetation will not arise. Research suggests this would |
 |  |  | Lower River | require a soffit height: deck width ratio of 0.7 or above. |
 |  |  | Shannon SAC. | d. A noise impact assessment of bridge construction regarding hen harrier, otter and |
@@ -18747,11 +18539,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | infrastructure |  |
 |  |  | rather than |  |
 |  |  | creating new |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | infrastructure in |  |
 |  |  | the most |  |
 |  |  | constrained |  |
@@ -19061,7 +18848,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | shad, salmon, |  |
 |  |  | otter and |  |
 |  |  | Killarney fern. |  |
-|  |  |  |  |
 |  |  | Dungarvan |  |
 |  |  | Harbour SPA is |  |
 |  |  | designated for |  |
@@ -19155,7 +18941,7 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 | Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
 | --- | --- | --- | --- | --- |
 | and Name | | partially within the 4km NCN | of potential |  |
-|  |  | Proposed Corridor | impacts |  | |
+|  |  | Proposed Corridor | impacts |  |
 |  |  |  |  | significant effect on the population of any species. |
 |  |  |  |  | e. Water quality protection measures will be required as well as a hydrological study to |
 |  |  |  |  | confirm any new construction would not affect special interest features that are |
@@ -19185,11 +18971,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | could arise if | habitats and loss of habitat is greater than trivial; this is relevant because very little land |
 |  |  |  | the final route | is required for a cycle route. In such a situation wintering bird surveys to determine use |
 |  |  |  | ran within | of the habitats by SPA birds may be required and, if necessary, appropriate mitigation |
-
-| Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
-| and Name | | partially within the 4km NCN | of potential |  |
-|  |  | Proposed Corridor | impacts |  |
 |  |  |  | 200m of a | provided to ensure no adverse effect on the integrity of the European site before the |
 |  |  |  | European site, | works are consented. |
 |  |  |  | these impacts |  |
@@ -19220,10 +19001,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | River Shannon |  |
 |  |  |  | SAC and Lower |  |
 |  |  |  | River Suir SAC. |  |
-
-| Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
-| and Name | | partially within the 4km NCN | of potential |  |
 |  | | Proposed Corridor | impacts |  |
 |  |  |  | However, any |  |
 |  |  |  | impact on |  |
@@ -19344,7 +19121,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | lamprey, twaite |  |
 |  |  | shad, salmon |  |
 |  |  | and otter. |  |
-|  |  |  |  |
 |  |  | It would be |  |
 |  |  | possible to |  |
 |  |  | route the |  |
@@ -19506,9 +19282,7 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 | Corridor Number and Name | European Sites wholly or partially within the 4km NCN Proposed Corridor | Consideration of potential impacts | Mitigation approach for Corridor | |
 | --- | --- | --- | --- | --- |
 |  |  | could arise if the final route ran within 200m of a European site, these impacts are avoidable through either routing decisions or decisions regarding how the relevant sections of cycle route will be created (e.g. utilising existing infrastructure rather than creating new infrastructure in the most constrained sections, or using standard mitigation methods). Part of the 4km corridor lies within 2km of | habitats and loss of habitat is greater than trivial; this is relevant because very little land is required for a cycle route. In such a situation wintering bird surveys to determine use of the habitats by SPA birds may be required and, if necessary, appropriate mitigation provided to ensure no adverse effect on the integrity of the European site before the works are consented. |
-
 |  | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and Name | | partially within the 4km NCN | of potential |  |
 |  |  | Proposed Corridor | impacts |  |
 |  |  |  | River Nore SPA |  |
@@ -19611,11 +19385,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | of the 4km |  |
 |  |  |  | corridor lies |  |
 |  |  |  | within 2km of |  |
-
-| Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
-| and Name | | partially within the 4km NCN | of potential |  |
-|  |  | Proposed Corridor | impacts |  |
 |  |  |  | Tramore Back |  |
 |  |  |  | Strand SPA. |  |
 |  |  |  | Since this site is |  |
@@ -19751,11 +19520,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | cycle route will |  |
 |  |  | be created (e.g. |  |
 |  |  | utilising existing |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | infrastructure |  |
 |  |  | rather than |  |
 |  |  | creating new |  |
@@ -20108,7 +19872,7 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
 | --- | --- | --- | --- |
 | and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  | |
+|  | Proposed Corridor | impacts |  |
 |  |  | Therefore, | construction within 200m is needed to create the cycle route a noise and air quality |
 |  |  | while noise and | assessment (and potentially noise and air quality mitigation) will be required to ensure |
 |  |  | visual | there is no construction-related disturbance that could significantly affect SPA birds or |
@@ -20634,11 +20398,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  | cycle route will |  |
 |  |  | be created (e.g. |  |
 |  |  | utilising existing |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | infrastructure |  |
 |  |  | rather than |  |
 |  |  | creating new |  |
@@ -20809,10 +20568,6 @@ The plan takes cognisance of the previous work in TII's National Cycle Network S
 |  |  |  | Since this site is |  |
 |  |  |  | designated for |  |
 |  |  |  | mobile species |  |
-
-| Corridor Number | | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
-| and Name | | partially within the 4km NCN | of potential |  |
 | Proposed Corridor | impacts |  |
 |  |  |  | that may make |  |
 |  |  |  | use of habitat |  |
@@ -21192,9 +20947,7 @@ Graphic from page 1055
 | --- | --- | --- | --- | --- |
 |  | Proposed Corridor | impacts (if construction was required) could arise if the final route ran within 200m of a European site, these impacts are avoidable through either routing decisions or decisions regarding how the relevant sections of cycle route will be created (e.g. utilising existing infrastructure | wintering bird surveys to determine use of the habitats by SPA birds may be required and, if necessary, appropriate mitigation provided to ensure no adverse effect on the integrity of the European site before the works are consented. |
 |  |  | rather than creating new infrastructure in the most constrained sections, or using standard mitigation methods). |  |
-
 |  | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and | Name | partially within the 4km NCN | of potential |  |
 |  |  | Proposed Corridor | impacts |  |
 | 7 | Grand Canal | N/A | The 4km | There are no European sites within the corridor. However, South Dublin Bay SAC and |
@@ -21332,9 +21085,7 @@ Graphic from page 1055
 |  |  |  | can be avoided | project level of any detailed design requirements (such as prevention of access) that |
 |  |  |  | if necessary. | will ensure no net increase in recreational pressure within the European site. If any new |
 |  |  |  | Therefore, | construction within 200m is needed to create the cycle route a noise and air quality |
-
 |  | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and | Name | partially within the 4km NCN | of potential |  |
 |  |  | Proposed Corridor | impacts |  |
 |  |  |  | while noise and | assessment (and potentially noise and air quality mitigation) will be required to ensure |
@@ -21577,11 +21328,6 @@ Graphic from page 1055
 |  |  | rather than |  |
 |  |  | creating new |  |
 |  |  | infrastructure in |  |
-
-| Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- |
-| and Name | partially within the 4km NCN | of potential |  |
-|  | Proposed Corridor | impacts |  |
 |  |  | the most |  |
 |  |  | constrained |  |
 |  |  | sections, or |  |
@@ -21897,9 +21643,7 @@ Graphic from page 1055
 |  |  |  | construction in |  |
 |  |  |  | this location to |  |
 |  |  |  | affect |  |
-
 |  | Corridor Number | European Sites wholly or | Consideration | Mitigation approach for Corridor |
-| --- | --- | --- | --- | --- |
 | and | Name | partially within the 4km NCN Proposed Corridor | of potential impacts |  |
 |  |  |  | functionally linked land for SPA birds outside the SPA boundary. |  |
 | 8 1 | Armagh to Cavan | Lough Oughter And Associated Loughs SAC, Kilroosky Lough Cluster SAC, Lough Oughter SPA | The 4km corridor is sufficiently wide that direct impacts on any European sites can be avoided if necessary. Therefore, while noise and visual disturbance impacts, and air quality impacts (if construction was required) could arise if the final route ran within 200m of a European site, these impacts are avoidable through either routing | The final route alignment should avoid any new construction within 200m of any European sites as a first preference. Where European sites are to be traversed existing roads and bridges should be used to carry the cycle route where feasible and there should be no new lighting introduced in areas that are currently unlit unless it can be demonstrated that there would be no adverse effect on site integrity. Where the cycle route will traverse a European site there will also be a need for consideration at the project level of any detailed design requirements (such as prevention of access) that will assess the potential impact of any possible net increase in recreational access to, or pressure within, the European site and determine if it is considered acceptable. If any new construction within 200m is needed to create the cycle route a noise and air quality assessment (and potentially noise and air quality mitigation) will be required to ensure there is no construction-related disturbance that could significantly affect SPA birds or significant air pollution impacts on sensitive habitats. Parts of the 4km corridor lie within 2km of an SPA. There will therefore need to be consideration of any potential for loss of functionally-linked habitat for SPA birds once the actual cycle route is determined. This will only be required if new construction is required within natural habitats and loss of habitat is greater than trivial; this is relevant because very little land is required for a cycle route. In such a situation wintering bird surveys to determine use of the habitats by SPA birds may be required and, if necessary, appropriate mitigation provided to ensure no adverse effect on the integrity of the European site before the works are consented. |
@@ -22236,7 +21980,7 @@ Graphic from page 1055
 |  |  |  | outside the SPA |  |
 |  |  |  | boundary. |  |
 
-#### **Appendix D** **European Sites and NCN Corridors**
+#### Appendix D European Sites and NCN Corridors
 
 ![](assets/p1101-f01.webp)
 ![](assets/p1102-f01.webp)

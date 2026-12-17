@@ -15,14 +15,14 @@ Investing in cycling infrastructure offers a high return on investment. For exam
 
 ![](assets/p051-f01.webp)
 
-delivers benefits of 13 to 35 times the cost8 . In New Zealand, transport planners estimate that money spent of cycling infrastructure delivers benefits of between 10 to 25 times the costs9 .
+delivers benefits of 13 to 35 times the cost<sup>8</sup> . In New Zealand, transport planners estimate that money spent of cycling infrastructure delivers benefits of between 10 to 25 times the costs<sup>9</sup> .
 
-- Cycle tourism will add to the economic benefits of cycling. As an Irish precedent, a survey of users of the Waterford Greenway showed that 68% of the respondents that lived outside of Waterford said that the Greenway was the main reason for their visit, while a further 20% said it was "somewhat important". Of the respondents who had accommodation costs, it averaged €106 per night, while the average spend on food drink and bike hire of users sampled was €16.90 per day11. This expenditure will support local businesses that are likely to develop around the NCN providing services for users such as coffee shops, restaurants, bicycle rental and bicycle repair, all of which will contribute to the local economy.
-- The European Cycling Federation estimates that cycling tourism is worth approximately €44 million to the European economy, higher than that of the cruise ship tourism12. International cycle tourism represents only a small proportion of tourism in Ireland at present, however, this sector may grow particularly with growth of the cycle network facilitating movement between key nodes and tourism destinations.
-- Encouraging more active modes of travel using safe infrastructure has benefits including reducing the risk of disease and enhancing mental health. The health benefits from cycling have also been associated with increased productivity. In Copenhagen, residents who cycle have requested 1.1 million fewer sick days which is approximately 2 fewer sick days per resident. Similarly, children travelling to school by bicycle are likely to have greater concentration13 .
-- Environmental benefits can be achieved even for small changes in behaviour. A study of 2,000 urban dwellers across Europe has shown that switching from car to bike for one trip, just one day per week, resulted in a reduced carbon footprint of about 0.5 tonnes over the year14. Therefore, investing in the NCN to provide safer connections between amenities and urban settings, has the potential to result in small, but cumulatively significant, changes in behaviour of the 2.8 million people that will be living close by.
+- Cycle tourism will add to the economic benefits of cycling. As an Irish precedent, a survey of users of the Waterford Greenway showed that 68% of the respondents that lived outside of Waterford said that the Greenway was the main reason for their visit, while a further 20% said it was "somewhat important". Of the respondents who had accommodation costs, it averaged €106 per night, while the average spend on food drink and bike hire of users sampled was €16.90 per day<sup>11</sup>. This expenditure will support local businesses that are likely to develop around the NCN providing services for users such as coffee shops, restaurants, bicycle rental and bicycle repair, all of which will contribute to the local economy.
+- The European Cycling Federation estimates that cycling tourism is worth approximately €44 million to the European economy, higher than that of the cruise ship tourism<sup>12</sup>. International cycle tourism represents only a small proportion of tourism in Ireland at present, however, this sector may grow particularly with growth of the cycle network facilitating movement between key nodes and tourism destinations.
+- Encouraging more active modes of travel using safe infrastructure has benefits including reducing the risk of disease and enhancing mental health. The health benefits from cycling have also been associated with increased productivity. In Copenhagen, residents who cycle have requested 1.1 million fewer sick days which is approximately 2 fewer sick days per resident. Similarly, children travelling to school by bicycle are likely to have greater concentration<sup>13</sup> .
+- Environmental benefits can be achieved even for small changes in behaviour. A study of 2,000 urban dwellers across Europe has shown that switching from car to bike for one trip, just one day per week, resulted in a reduced carbon footprint of about 0.5 tonnes over the year<sup>14</sup>. Therefore, investing in the NCN to provide safer connections between amenities and urban settings, has the potential to result in small, but cumulatively significant, changes in behaviour of the 2.8 million people that will be living close by.
 
-## **6.3** **NCN Infrastructure Requirements**
+## 6.3 NCN Infrastructure Requirements
 
 Safety was highlighted as a key concern during public and stakeholder consultation. While the NCN Plan does not include design for specific routes, the provision of a safe and attractive network that is fully accessible is included in the plan's vision statement. Design principles for the NCN to meet its objectives in relation to safety and accessibility were developed based on an assessment of both international and national standards and approaches.
 
@@ -32,17 +32,17 @@ In the development of the NCN Plan, cycle network design guidelines / requiremen
 
 Each of the policies and design guidelines examined include overarching goals, objectives and / or principles to assist planners / designers in their work. While the segregation of modes is prioritised in each country as a key element of providing safe cycle infrastructure, it is acknowledged that this is not
 
-*8*  *Transport for London, Economic Benefits of walking and Cycling.*
+*<sup>8</sup> Transport for London, Economic Benefits of walking and Cycling.*
 
-*9*  *Macmillian, A, Connors, J., Witten,. K, Kearns,. Rees, D., & Woodward, Alistair. (2014). The societal costs and benefits of* *commuter bicycling: Simulating the effects of specific policies under system dynamic modelling. Environmental Health* *Perspectives. 122(4).*
+*<sup>9</sup> Macmillian, A, Connors, J., Witten,. K, Kearns,. Rees, D., & Woodward, Alistair. (2014). The societal costs and benefits of commuter bicycling: Simulating the effects of specific policies under system dynamic modelling. Environmental Health Perspectives. 122(4).*
 
-*11* *AECOM,(2017). Waterford Greenway Intercept Survey 201. Baseline Survey Report.*
+*<sup>11</sup> AECOM,(2017). Waterford Greenway Intercept Survey 201. Baseline Survey Report.*
 
-*12* *Cycling worth €150 billion a year to the EU economy, says new report | road.cc*
+*<sup>12</sup> Cycling worth €150 billion a year to the EU economy, says new report | road.cc*
 
-*13* *The Danish cycling culture | Read why Danes bike everywhere (denmark.dk)*
+*<sup>13</sup> The Danish cycling culture | Read why Danes bike everywhere (denmark.dk)*
 
-*14* *Brand, C., Götschi, T., Dons, E., Gerike, R., Anaya-Boig, E., Avila-Palencia, I., ... & Nieuwenhuijsen, M. J. (2021). The climate change* *mitigation impacts of active travel: Evidence from a longitudinal panel study in seven European cities. Global environmental* *change, 67, 102224.*
+*<sup>14</sup> Brand, C., Götschi, T., Dons, E., Gerike, R., Anaya-Boig, E., Avila-Palencia, I., ... & Nieuwenhuijsen, M. J. (2021). The climate change mitigation impacts of active travel: Evidence from a longitudinal panel study in seven European cities. Global environmental change, 67, 102224.*
 
 ![](assets/p052-f01.webp)
 
@@ -61,8 +61,8 @@ The findings from the design case studies helped to inform the design principles
 A review to determine suitable cycle infrastructure types for the NCN also looked at approved cycle infrastructure in Ireland based on the following national guidance documents:
 
 - The NTA National Cycle Manual (cyclemanual.ie).
-- TII Design Standard "Rural Cycle way Design (Offline & Greenway).15
-- TII Advice Note "Provisions for Cyclists and Pedestrians on Type 2 and Type 3 single carriageway National Roads in rural areas".16
+- TII Design Standard "Rural Cycle way Design (Offline & Greenway).<sup>15</sup>
+- TII Advice Note "Provisions for Cyclists and Pedestrians on Type 2 and Type 3 single carriageway National Roads in rural areas".<sup>16</sup>
 
 The infrastructure types were considered in the context of the objectives of the NCN Plan and the findings of the design case studies to determine their suitability for use in the NCN. At this stage, a number of infrastructure types were deemed unsuitable and removed from consideration.
 
@@ -73,9 +73,9 @@ The infrastructure types, summarised in Table 6.2, are classified as:
 
 As well as traditional cycle infrastructure types, consideration has also been given to the potential use of "quiet" roads as part of the proposed network – existing roads where traffic volume and speed could be managed to provide a cycle friendly environment for cyclists. A separate study is being undertaken to produce a recommendation in regard to incorporating existing shared road space (i.e., "quiet" roads) into the proposed NCN and detailing the standard of potential interventions required for this type of facility, particularly in rural settings.
 
-15 https://www.tiipublications.ie/library/DN-GEO-03047-03.pdf
+<sup>15</sup> https://www.tiipublications.ie/library/DN-GEO-03047-03.pdf
 
-*16* *Although this advice note has been withdrawn, it is considered applicable for identifying the types of cycle infrastructure* *typically found on national roads in rural areas.*
+*<sup>16</sup> Although this advice note has been withdrawn, it is considered applicable for identifying the types of cycle infrastructure typically found on national roads in rural areas.*
 
 ![](assets/p053-f01.webp)
 

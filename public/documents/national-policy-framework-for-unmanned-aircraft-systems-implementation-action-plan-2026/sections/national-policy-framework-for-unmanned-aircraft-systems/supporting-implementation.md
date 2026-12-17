@@ -6,7 +6,7 @@ To support the delivery of actions under the Use of the Airspace and Planning fo
 
 Implementation of the Policy Framework relies on strong cross-government structures and ongoing engagement and support from various government departments, agencies, the UAS sector and the public. As a priority, a National UAS Policy Framework Monitoring Group will be established to support and monitor progress of the implementation of the Policy Framework and the delivery of actions.
 
-## **National UAS Policy Framework Monitoring Group**
+## National UAS Policy Framework Monitoring Group
 
 ### The purpose of the Monitoring Group is:
 
@@ -41,4 +41,4 @@ The Department of Transport will report on progress made in implementing the Use
 
 The tasks and timelines for 2026 associated with the implementation of actions are set out in the next section.
 
-**1** DoT – The Department of Transport, IAA – The Irish Aviation Authority.
+**<sup>1</sup>** DoT – The Department of Transport, IAA – The Irish Aviation Authority.

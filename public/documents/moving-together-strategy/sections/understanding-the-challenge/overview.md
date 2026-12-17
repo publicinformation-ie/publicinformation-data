@@ -2,7 +2,7 @@
 
 Our transport system must operate efficiently to secure the full benefits of Government investment. This can only be achieved by reducing congestion and overall demand for unsustainable journeys. By tackling these issues, other societal benefits can be unlocked through reductions in emissions and harmful localised pollutants.
 
-Given the above, it is not surprising that the car is the dominant form of inland transport in all Member States compared with journeys by train, coach or bus. In 2018, travel by car accounted for 82.9% of passenger-kilometres7 across the EU, compared with 9.3% for coaches, buses and trolley buses, and 7.9% for trains. As of 2023, private cars made up 74.3% of total kilometres travelled8 .
+Given the above, it is not surprising that the car is the dominant form of inland transport in all Member States compared with journeys by train, coach or bus. In 2018, travel by car accounted for 82.9% of passenger-kilometres<sup>7</sup> across the EU, compared with 9.3% for coaches, buses and trolley buses, and 7.9% for trains. As of 2023, private cars made up 74.3% of total kilometres travelled<sup>8</sup> .
 
 It is widely acknowledged, at a global level, that transport will be one of the most difficult sectors to decarbonise despite the scale of associated benefits, including to the economy and national competitiveness. Transport emissions are stubbornly difficult to reduce, compounded by an embedded reliance on private car use – nationally and internationally. Reflecting levels of car dependency across the EU, the average number of passenger cars per 1,000 inhabitants increased by 13.8% (from 501 to 570 passenger cars per 1,000 inhabitants) during the decade 2013-2023. (See Figure 3)
 
@@ -32,11 +32,11 @@ The following table from the SEAI's Energy in Ireland Report 2025 is indicative 
 | International aviation | 2.24 (16.6%) | 2.54 (17.8%) | 2.60 (17.5%) | 3.06 (20.2%) | **3.31** (21.3%) | 3.34 (21.4%) | 1.19 (10.3%) | 1.32 (10.7%) | 3.04 (20.6%) | 3.41 (22.5%) | 3.35 |
 | Total (incl. int. aviation) | 13.46 (100%) | **14.24** (100%) | **14.84** (100%) | **15.14** (100%) | **15.55** (100%) | **15.59** (100%) | **11.51** (100%) | **12.35** (100%) | **14.76** (100%) | **15.19** (100%) | 14.99 (100%) |
 
-*Figure 4: Quantities and shares of transport CO2eq emissions by subsector, including GHG emissions from direct combustion*  *and indirect GHG emissions from electricity use (share)*
+*Figure 4: Quantities and shares of transport CO2eq emissions by subsector, including GHG emissions from direct combustion and indirect GHG emissions from electricity use (share)*
 
 In the year preceding Covid (2019), total kilometres travelled in Ireland was 47.1bn kilometres. In 2023 (the latest available data), total vehicle kilometres travelled were 47.3bn meaning that each vehicle travelled on average 15,854 kilometres. The following table indicates the breakdown of kilometres travelled between private cars, goods vehicles and others.
 
-## **Total Vehicle KM, 2005-2023**
+## Total Vehicle KM, 2005-2023
 
 ![Figure 5: CSO Data on Total Vehicle Kilometres](assets/p030-f01.webp)
 

@@ -14,7 +14,7 @@ The report shows that emissions of greenhouse gases (GHGs) from human activities
 
 2°C will be exceeded this century unless deep reductions in carbon dioxide and other GHG emissions occur in the coming decades.
 
-The Working Group I Report144 makes several high-level projections for Europe as a whole, and of more specific relevance in the Irish context. Further projections are made for the Northern Europe region. The report projects that there will be:
+The Working Group I Report<sup>144</sup> makes several high-level projections for Europe as a whole, and of more specific relevance in the Irish context. Further projections are made for the Northern Europe region. The report projects that there will be:
 
 - ` An observed increase in pluvial flooding attributed to human influence and a projected further increase at global warming of 1.5°C (medium confidence) and 2°C and above (high confidence);
 - ` A projected increase in severe windstorms at global warming of 2°C and above (medium confidence).
@@ -25,20 +25,20 @@ The report finds that climate change, and the related increase in the frequency 
 
 The report states that economic damage from climate change has been detected in climate-exposed sectors, with regional effects on agriculture, forestry, fishing, energy, and tourism. It further states that key infrastructures, including sanitation, water, health, transport, communications, and energy, will be increasingly vulnerable if design standards do not account for changing climate conditions. In addition, it states that biodiversity loss and degradation, and damage to and transformation of ecosystems, are already key risks for every region due to past global warming and will continue to escalate with every increment of temperature increase.
 
-144*Climate Change 2021: The Physical Science Basis. Working Group I Contribution to the IPCC Sixth Assessment*  *Report*
+<sup>144</sup>*Climate Change 2021: The Physical Science Basis. Working Group I Contribution to the IPCC Sixth Assessment Report*
 
-145*Climate Change 2022: Impacts, Adaptation and Vulnerability. Working Group II Contribution to the IPCC Sixth*  *Assessment Report*
+<sup>145</sup>*Climate Change 2022: Impacts, Adaptation and Vulnerability. Working Group II Contribution to the IPCC Sixth Assessment Report*
 
 It does, however, also conclude that the scale and scope of actions to reduce climate risks have increased worldwide, while individuals and households, along with communities, businesses, religious groups, and social movements, have begun to adapt already. The report finds that climate change risks and impacts can be reduced, within limits, if humans and nature adapt to the changing conditions.
 
 The IPCC finalised the *Synthesis Report* for AR6 during the Panel's 58th Session held in Interlaken, Switzerland from 13 to 19 March 2023. The *Synthesis Report* integrates the main findings of AR6 based on contributions from the three working groups, and the three special reports.
 
-The EU has noted that the world concluded the hottest decade on record during the 2010s, during which the record for the hottest year was exceeded eight times146. The European Green Deal, the EU's growth strategy for a sustainable future, is grounded in the green transformation as an opportunity, with failure to act on climate change regarded as a huge cost. The EU long-term vision is that by 2050 the EU will be a climate-resilient society, fully adapted to the unavoidable impacts of climate change. This means that by 2050, when the EU aims to have reached climate neutrality, it will also have reinforced its adaptive capacity and minimised its vulnerability to climate impacts.
+The EU has noted that the world concluded the hottest decade on record during the 2010s, during which the record for the hottest year was exceeded eight times<sup>146</sup>. The European Green Deal, the EU's growth strategy for a sustainable future, is grounded in the green transformation as an opportunity, with failure to act on climate change regarded as a huge cost. The EU long-term vision is that by 2050 the EU will be a climate-resilient society, fully adapted to the unavoidable impacts of climate change. This means that by 2050, when the EU aims to have reached climate neutrality, it will also have reinforced its adaptive capacity and minimised its vulnerability to climate impacts.
 
-In February 2021, the EU published a new EU Climate Change Adaptation Strategy147,. *Forging a Climate-resilient Europe*. The new strategy was developed in recognition of adaptation as a crucial component of the long-term global response to climate change. The strategy aims to increase and accelerate the EU's efforts to protect nature, people, and livelihoods against the unavoidable impacts of climate change. It outlines a long-term vision of creating a climate resilient EU by 2050 by making adaptation smarter, more systemic and swifter, and by stepping up international action. Implementation of the strategy is ongoing.
+In February 2021, the EU published a new EU Climate Change Adaptation Strategy<sup>147</sup>,. *Forging a Climate-resilient Europe*. The new strategy was developed in recognition of adaptation as a crucial component of the long-term global response to climate change. The strategy aims to increase and accelerate the EU's efforts to protect nature, people, and livelihoods against the unavoidable impacts of climate change. It outlines a long-term vision of creating a climate resilient EU by 2050 by making adaptation smarter, more systemic and swifter, and by stepping up international action. Implementation of the strategy is ongoing.
 
 The EU's first Climate Change Risk Assessment is currently underway and will be concluded by 2024. A Risk Data Hub is in place, and the EU Mission on Adaptation under the Horizon Europe Programme, which aims to support at least 150 European regions and communities to move towards climate resilience by 2030 has, to date, welcomed the signatures of 308 regions and Local Authorities who have signed up to the mission charter under the EU Mission for Adaptation to Climate Change. This includes seven Local Authorities in Ireland. Louth, Mayo, Offaly, and Sligo County Councils, as well as Cork, Dublin, and Galway City Councils, have signed the mission charter and pledged to develop adaptation and mitigation strategies. This entitles them to expert advice and guidance through the Mission Implementation Platform, and to access funding for innovation and pilot projects. Areas of climate change vulnerability are being proactively identified and appropriate resilience solutions implemented.
 
-146 EU https://ec.europa.eu/commission/presscorner/detail/en/IP\_21\_663
+<sup>146</sup> EU https://ec.europa.eu/commission/presscorner/detail/en/IP\_21\_663
 
-147 EU Adaptation Strategy (europa.eu)
+<sup>147</sup> EU Adaptation Strategy (europa.eu)

@@ -8,13 +8,13 @@ The thematic approach taken in preparation of this Strategy is underpinned by cr
 
 Climate policy at global, national, regional and local level will continue to be driven by the need to reduce GHG emissions, replacement of fossil fuels or high embedded carbon products with sustainable alternatives such as biobased products, and also enhancing carbon sinks. Emissions in the Region largely come from energy supply, transport, residential and commercial buildings and industry. However, no matter how successful efforts to reduce GHG emissions turn out to be, climate change will continue to impact the Region over the coming decades. The need for appropriate adaptation or climate proofing measures will therefore also be necessary to ensure a comprehensive response to the challenge of climate change in the Region. Adaptation involves taking steps to adjust human and natural systems in response to existing and anticipated climatic change, in order to avoid unwanted impacts and to take advantage of new opportunities that may arise. The priority policy areas identified are energy generation, the built environment and transport.
 
-### **CASE STUDY:**
+### CASE STUDY:
 
-### **URB-ADAPT**
+### URB-ADAPT
 
 Urb-ADAPT is a partnership between EMRA and University College Cork, funded by the EPA, to aid climate change adaptation for urban areas in the Eastern and Midlands region.
 
-With Dublin city as a case study, the project aims to develop a regional approach to the assessment and management of current and future vulnerability to climate risks. The project will identify options and requirements and produce implementation guidelines for local authorities across our region in adapting to a changing climate53.
+With Dublin city as a case study, the project aims to develop a regional approach to the assessment and management of current and future vulnerability to climate risks. The project will identify options and requirements and produce implementation guidelines for local authorities across our region in adapting to a changing climate<sup>53</sup>.
 
 The National Adaptation Framework outlines the following summary of observed and projected climate changes and impacts for Ireland. For an overview of legislation and policy relating to climate change refer to Appendx D.
 
@@ -29,9 +29,9 @@ The National Adaptation Framework outlines the following summary of observed and
 
 Figure 7.5 Observed and projected climate changes and impacts for Ireland Source: National Adaptation Framework
 
-### **Current Situation**
+### Current Situation
 
-The EPA's Greenhouse Gas Emissions Projections Report 2017-203554 provides an assessment of Ireland's total projected greenhouse gas emissions out to 2030, progress towards achieving its emission reduction targets set under the EU Effort Sharing Decision up to 2020 and a longer-term assessment based on current projections.
+The EPA's Greenhouse Gas Emissions Projections Report 2017-2035<sup>54</sup> provides an assessment of Ireland's total projected greenhouse gas emissions out to 2030, progress towards achieving its emission reduction targets set under the EU Effort Sharing Decision up to 2020 and a longer-term assessment based on current projections.
 
 The report indicates an overall increase in greenhouse gas emissions from most sectors. The projected growth in emissions is largely underpinned by projected strong economic growth and relatively low fuel prices leading to increasing energy demand over the period. The report finds that Ireland is not projected to meet 2020 emissions reduction targets with our non-Emissions Trading Scheme emissions projected to be between 0% and 1% below 2005 levels in 2020. This compares to the target of 20% below 2005 levels by 2020. Furthermore, Ireland is not on the right long-term trajectory to meet longer term EU and national emissions reduction commitments in the electricity generation, built environment and transport sectors.
 
@@ -47,7 +47,7 @@ In terms of addressing the future challenges of climate change, the EMRA will wo
 
 ![](assets/p175-f01.webp)
 
-### **Support Transition to a Low Carbon, Circular & Climate Resilient Region**
+### Support Transition to a Low Carbon, Circular & Climate Resilient Region
 
 The Eastern and Midland Regional Assembly is committed to the Region becoming a low-carbon and circular region. This will require reduction of all greenhouse gases, of which carbon dioxide is the most prominent. The priority is to minimise energy demand and waste, and then address how energy will be supplied and renewable technologies incorporated. In order to address this, it is necessary to reduce the effects of climate change through settlement and travel patterns, energy use, waste and protection of green infrastructure.
 
@@ -57,7 +57,7 @@ In terms of addressing the future challenges of climate change, the EMRA will wo
 
 An increase in electricity demand is likely resulting not only from increased population and economic development but also resulting from a move away from the use of fossil fuels in the transport sector towards clean mobility.
 
-### **CASE STUDY:**
+### CASE STUDY:
 
 In order to ensure security of electricity supply the Strategy must address this increased demand for electricity in such a way as to strike a balance between addressing the need for a significant shift towards renewable energy and enabling resources to be harnessed in a manner consistent with the principles of proper planning and sustainable development.
 
@@ -69,15 +69,15 @@ A key element of the Strategy is the need to monitor progress towards achieving 
 
 The bioeconomy in Ireland has enormous potential which is yet to be unlocked. Development of the bioeconomy is also consistent with Ireland's low carbon transition objective. Favouring renewable biological resources over fossil fuelbased ones through the expansion of the bioeconomy, whilst keeping sustainability concerns to the fore, has the potential to contribute towards meeting Ireland's climate change targets. As the bioeconomy has the potential to grow rural and regional businesses and jobs, it is a useful instrument to embed pro-environmental actions. The bioeconomy extends from farming and the agri-food businesses, marinebased industries, forestry, waste management, energy suppliers, and pharma and bio-technology products. Ireland has flourishing firms in all of these sectors but much more can be done to unlock the bioeconomy's commercial potential and its environmental benefits.
 
-MapEIre provide emissions with a high spatial resolution of 1 km x 1 km. Emissions mainly occur from road transport, with elevated emissions in urban areas. Spatial emissions for 2016 are consistent with 2018 emission inventory reporting. Output from the national emission mapping model "MapEljoint re" is presented in maps and shapefiles can be downloaded directly from the website55.
+MapEIre provide emissions with a high spatial resolution of 1 km x 1 km. Emissions mainly occur from road transport, with elevated emissions in urban areas. Spatial emissions for 2016 are consistent with 2018 emission inventory reporting. Output from the national emission mapping model "MapEljoint re" is presented in maps and shapefiles can be downloaded directly from the website<sup>55</sup>.
 
-### **CASE STUDY:**
+### CASE STUDY:
 
-### **REGIONAL POLICY OBJECTIVES:**
+### REGIONAL POLICY OBJECTIVES:
 
-### **Climate Change**
+### Climate Change
 
-### **Bioeconomy**
+### Bioeconomy
 
 RPO 7.30: Within 1 year of the adoption of the RSES, the EMRA shall seek with other stakeholders to carry out an assessment of transport emissions in the Region to identify GHG forecasting and to analyse the emissions impacts of development in the Region.
 
@@ -85,7 +85,7 @@ A sustainable bioeconomy is the renewable segment of the circular economy. It ca
 
 RPO 7.31: Within 1 year of carrying out a regional emissions assessment, EMRA shall compile and publish an emissions inventory and, in collaboration with the relevant departments and agencies, agree emissions reductions targets in accordance with agreed national sectoral plans and to support an aggregate 40% reduction in greenhouse gas emissions by 2030 in line with the EU 2030 Framework.
 
-EU and National Funds will support Research and Innovation outputs that address cross-cutting challenges and opportunities in the bioeconomy, including the teaming up of regions in bioeconomy-related Smart Specialisation partnerships. The Department of Agriculture, Food and the Marine and SEAI are also supporting a number of bioeconomy related projects including Agri Bio Circular Economy, led by UCD - ABC Economy, develops new sustainable value chains for the circular bioeconomy in Ireland by maximising value and minimising environmental impacts through cascading of biomass for production of biobased products and energy56.
+EU and National Funds will support Research and Innovation outputs that address cross-cutting challenges and opportunities in the bioeconomy, including the teaming up of regions in bioeconomy-related Smart Specialisation partnerships. The Department of Agriculture, Food and the Marine and SEAI are also supporting a number of bioeconomy related projects including Agri Bio Circular Economy, led by UCD - ABC Economy, develops new sustainable value chains for the circular bioeconomy in Ireland by maximising value and minimising environmental impacts through cascading of biomass for production of biobased products and energy<sup>56</sup>.
 
 RPO 7.32: With the assistance and support of the Climate Action Regional Offices, local authorities shall develop, adopt and implement local climate adaptation and mitigation strategies which shall address issues including local vulnerability to climate risks and identify and prioritise actions, in accordance with the Guiding Principles of the National Adaptation Framework, National Mitigation Plan.
 
@@ -93,7 +93,7 @@ RPO 7.33: Climate Action Regional Offices shall provide support to the local aut
 
 RPO 7.34: EMRA supports the National Policy Statement on Bioeconomy (2018) and supports the exploration of opportunities in the circular resource-efficient economy including undertaking a bioeconomy feasibility study for the Region to identify the area of potential growth in the Region to inform investment in line with the national transition objective to a low carbon climate resilient economy.
 
-### **Decarbonising the Energy Sector**
+### Decarbonising the Energy Sector
 
 The need for early stakeholder engagement in relation to renewable energy generation projects is critical. Effective community engagement is essential for building public confidence and to help Ireland achieve a transition to renewable energy. An increase in community participation in renewable energy projects such as community ownership models should be supported in this regard. Optimisation of community benefit from renewable energy projects also needs to be ensured.
 
@@ -111,9 +111,9 @@ Generating electricity supply from indigenous renewable sources requires:
 - Increasing the use of electricity and bioenergy to heat our homes and fuel our transport
 - The need to ensure sufficient electricity to meet increased demand
 
-### **CASE STUDY:**
+### CASE STUDY:
 
-### **Dunleer Sustainable Energy Community**
+### Dunleer Sustainable Energy Community
 
 ![](assets/p178-f01.webp)
 
@@ -133,17 +133,17 @@ District heating offers an efficient and cost-effective heating option using net
 
 Waste heat presents a huge indigenous resource. Waste heat is the single largest available low-carbon source of energy available in the Region that is not being used. In Dublin City alone, there is enough waste heat to meet the heating demands of nearly half of the city's buildings. These sources of heat are typically used in District Heating systems. Sources of waste heat include data centres. Waste heat is a resource which is too often overlooked and can meet a large proportion of the Region's heat demands indigenously and without fossil fuels. In response, the Strategy seeks to support the micro-generation, geothermal energy, district heating, storage of heat and energy and the role of the electricity transmission and distribution network.
 
-### **REGIONAL POLICY OBJECTIVES:**
+### REGIONAL POLICY OBJECTIVES:
 
-### **Decarbonising the Energy Sector**
+### Decarbonising the Energy Sector
 
 RPO 7.35: EMRA shall, in conjunction with local authorities in the Region, identify Strategic Energy Zones as areas suitable for larger energy generating projects, the role of community and micro energy production in urban and rural settings and the potential for renewable energy within industrial areas. The Strategic Energy Zones for the Region will ensure all environmental constraints are addressed in the analysis. A regional landscape strategy could be developed to support delivery of projects within the Strategic Energy Zones.
 
 RPO 7.36: Planning policy at local authority level shall reflect and adhere to the principles and planning guidance set out in Department of Housing, Planning and Local Government publications relating to 'Wind Energy Development' and the DCCAE Code of Practice for Wind Energy Development in Ireland on Guidelines for Community Engagement and any other relevant guidance which may be issued in relation to sustainable energy provisions.
 
-### **CASE STUDY:**
+### CASE STUDY:
 
-### **HeatNet**
+### HeatNet
 
 South Dublin County Council has an established track record in participating in European projects, with a focus on Spatial Planning and Energy for Communities in partnership with other local authorities across Europe and the Covenant of Mayors initiative. In partnership with City of Dublin Energy Management Agency (CODEMA), the Council is now leading a project to develop Dublin city's first public district-heating network.
 
@@ -157,11 +157,11 @@ Local authorities should harness the potential of renewable energy in the Region
 
 The provision of infrastructure should be supported in order to facilitate a more distributed, renewables-focused energy generation system, harnessing both on-shore and off-shore potential from energy sources such as wind, wave and solar and connecting sites of optimal energy production to the major sources of demand.
 
-### **Low Energy Buildings**
+### Low Energy Buildings
 
 ## Decarbonising Transport, Sustainable Settlement Patterns and Compact Growth
 
-The design, construction and operation of new buildings has a significant role to play in reducing energy demand and increasing energy efficiency into the future. Careful consideration should also be given to the adaptability of buildings over time, to enable the building stock to be retrofitted or refurbished to meet higher energy efficiency standards into the future. The importance of wood as a low embodied energy material in the construction industry is recognised. The Strategy recognises the importance of the concrete industry in the sustainable long-term development of the construction industry. The 'whole-life performance' of concrete products is acknowledged as is the aggregates and concrete industry's continued strive to provide a net positive environmental impact throughout the lifetime of its products57.
+The design, construction and operation of new buildings has a significant role to play in reducing energy demand and increasing energy efficiency into the future. Careful consideration should also be given to the adaptability of buildings over time, to enable the building stock to be retrofitted or refurbished to meet higher energy efficiency standards into the future. The importance of wood as a low embodied energy material in the construction industry is recognised. The Strategy recognises the importance of the concrete industry in the sustainable long-term development of the construction industry. The 'whole-life performance' of concrete products is acknowledged as is the aggregates and concrete industry's continued strive to provide a net positive environmental impact throughout the lifetime of its products<sup>57</sup>.
 
 There is an increasing awareness and understanding of the ability of coherent transport planning to contribute towards lowering our national carbon emissions profile, as well as supporting the local economy, facilitating economic development and providing other social and economic benefits to local communities.
 
@@ -173,11 +173,11 @@ The recast of the Energy Performance of Buildings Directive (EPBD) requires that
 
 Clean and energy-efficient vehicles play an important role in reducing energy consumption, \mathrm{CO}\_2 levels and pollutant emissions. Green public procurement policies therefore represent a valuable tool in demonstrating strong leadership, as well as normalising and supporting the uptake of low-emission vehicles. This is recognised on a national and international level through the Clean Vehicles Directive.
 
-### **REGIONAL POLICY OBJECTIVES:**
+### REGIONAL POLICY OBJECTIVES:
 
 Full electrification of the national car fleet represents a feasible option for Ireland, where supporting recharging infrastructure is developed. Though it is expected that most electric vehicle (EV) recharging will happen in homes with driveways, it is important that charging is available where this is not an option. The roll out of EV infrastructure, in particular EV charging infrastructure must, therefore, be integrated and mainstreamed into spatial and planning policies and supported across all levels of governance to ensure that the charging network will allow us to meet current and future needs in the Region.
 
-### **Low Energy Buildings**
+### Low Energy Buildings
 
 RPO 7.39: Local authorities shall report annually on energy usage in all public buildings and will achieve a target of 33% improvement in energy efficiency in all buildings in line with the requirements of the National Energy Efficiency Action Plan (NEEAP).
 
@@ -187,13 +187,13 @@ Modal shift to public transport or non-motorised transport should be supported t
 
 RPO 7.41: Support and promote structural materials in the construction industry that have low to zero embodied energy & CO\_2 emissions.
 
-### **Resilience of Critical Infrastructure**
+### Resilience of Critical Infrastructure
 
-### **REGIONAL POLICY OBJECTIVES:**
+### REGIONAL POLICY OBJECTIVES:
 
 Critical infrastructure (CI) provides the essential functions and services that support European societal, economic and environmental systems.
 
-### **Decarbonising Transport**
+### Decarbonising Transport
 
 RPO 7.42: Local authorities shall include proposals in statutory land use plans to facilitate and encourage an increase in electric vehicle use, including measures for more recharging facilities and prioritisation of parking for EVs in central locations.
 
@@ -203,9 +203,9 @@ Incorporating renewable energy within Ireland's energy supply may improve the re
 
 The Region should promote best practice in resilience in critical infrastructure, including implementation of emerging European best practice in this regard.
 
-### **REGIONAL POLICY OBJECTIVES:**
+### REGIONAL POLICY OBJECTIVES:
 
-### **Resilience of Critical Infrastructure**
+### Resilience of Critical Infrastructure
 
 RPO 7.43: Climate Action Regional Offices and local authorities should consider the identification of critical infrastructure within their functional areas, and particularly of the interdependencies between different types of sectoral infrastructure, as a first step in 'future-proofing' services and to help to inform longer-term adaptation planning and investment priorities.
 

@@ -1,8 +1,8 @@
 # Climate Governance and Delivery
 
-### **Chapter** **4** **–** **Climate** **Governance** **and** **Delivery**
+### Chapter 4 – Climate Governance and Delivery
 
-#### **4.1** **Context**
+## 4.1 Context
 
 Ireland is moving from a period of developing climate policy and planning towards a sustained focus on accelerating implementation at greater pace and scale. Building on the funding and capacity that has been built up and the programmes and measures already identified and under way, the focus is increasingly on addressing barriers to delivery and concentrating effort on the areas that can make the greatest contribution. Meeting Ireland's 2030 climate targets and putting the country on a pathway to climate neutrality by 2050 will require action across National, Regional (including the Regional Assemblies and the Climate Action Regional Offices) and Local Government, in partnership with businesses, communities and citizens, all of which play a critical role in delivery. In this context, affordability, security of energy supply and ensuring a fair and just transition for all are key considerations to ensure that collective action is achieved.
 
@@ -12,7 +12,7 @@ Local Authorities also have a key role in delivering climate action and are uniq
 
 The focus of climate governance, therefore, is on accelerating implementation at all levels, identifying and resolving barriers to delivery, monitoring progress, and ensuring that climate priorities are delivered across Government and society as a whole.
 
-#### **4.2** **Strengthening** **delivery** **across** **Government**
+## 4.2 Strengthening delivery across Government
 
 The Programme for Government committed to strengthening the delivery structures necessary for implementing the Climate Action Plans through enhanced climate governance structures. These changes were made to ensure strategic direction and leadership in climate
 
@@ -20,7 +20,7 @@ action, appropriate oversight of climate action implementation, and that resolut
 
 The identification of a set of Climate Priorities presents a clear set of objectives against which progress will be tracked. While the Department of the Taoiseach will continue to have a role in overseeing the implementation of the actions set out in the Climate Action Plans, and the associated reporting obligations, the focus of the delivery structures will be to ensure that progress is being made in the priority areas. Where further actions are required to achieve progress in these areas, they will be identified and included in future Climate Action Plans as necessary. Ensuring coherence across Government will also be a focus, recognising the work in other areas, such as through the provisions of the recently enacted Critical Infrastructure Act, 2026, will also play a key role in accelerating the implementation of significant climate-related programmes.
 
-#### **4.2.1** **Overall** **Structure**
+### 4.2.1 Overall Structure
 
 At the top of the governance structure is Government, which approves the annual Climate Action Plan updates and sets policy to achieve their objectives and targets. The enhanced climate governance delivery framework includes the Climate Action Delivery Board, the Climate Action Plan Programme Board, as well as the Senior Officials Group and the Cabinet Committee on Climate Action, Environment and Energy. These bodies work in coordination to assess climate policy, the CAP and delivery.
 
@@ -40,32 +40,32 @@ Provides cross-government leadership and oversight
 ![](assets/p035-f04.webp)
 ![](assets/p035-f05.webp)
 
-### **Climate Action Delivery Board**
+### Climate Action Delivery Board
 
 Monitors progress and drives delivery across Government
 
 ![](assets/p035-f06.webp)
 ![](assets/p035-f07.webp)
 
-### **Climate Action Plan Programme Board**
+### Climate Action Plan Programme Board
 
 Chaired by the Department of Climate, Energy and the Environment. Includes Task Force Chairs and the Department of the Taoiseach
 
 ![](assets/p035-f08.webp)
 ![](assets/p035-f09.webp)
 
-#### **Taskforces**
+#### Taskforces
 
 Develops and delivers sectoral actions and reports on progress
 
 ![](assets/p035-f10.webp)
 ![](assets/p035-f11.webp)
 
-#### **Delivery Agents**
+#### Delivery Agents
 
 State Agencies and permitting authorities, the wider Public Sector, Local Authorities and Communities, Private Sector/Industry
 
-#### **4.2.2** **Climate** **Action** **Delivery** **Board**
+### 4.2.2 Climate Action Delivery Board
 
 The re-constituted Climate Action Delivery Board (CADB) provides a high-level forum for overseeing implementation across Government. As part of enhanced governance arrangements, the CADB is now chaired by the Minister for Climate, Energy and the Environment, and is made up of all the relevant Secretaries General across Government. CADB has a significant role in reviewing strategic progress across sectors, key programmes and projects, seeking assurance of delivery and resolving barriers, and ensuring that cross-Government issues are addressed.
 
@@ -75,13 +75,13 @@ A focused approach is being taken to areas where delivery requires particularly 
 
 Government will continue to use these mechanisms to ensure that climate action is treated as a delivery priority across Departments, with best practice programme management and governance principles in place.
 
-#### **4.2.3** **Climate** **Action** **Plan** **Programme** **Board**
+### 4.2.3 Climate Action Plan Programme Board
 
 The Climate Action Plan Programme Board (CAPPB) was established in 2025. Chaired by DCEE and made up of Assistant Secretary taskforce chairs and Departmental and sectoral leads, the CAPPB provides senior level cross-Government support and drives implementation of the Climate Action Plan. It brings together the work of the major climate delivery Taskforces, monitors progress against climate targets, identifies systemic risks and cross-sectoral dependencies, and identifies areas where additional intervention is required. Where delivery is at risk, the Programme Board will identify corrective actions, including escalation to the CADB and through the wider governance structures.
 
 A key output of the work of the CAPPB will be to ensure Taskforces are alive to the climate priorities set out in this Plan, and these are appropriately incorporated into the future actions and work programmes of the groups and progress against their achievement is tracked.
 
-#### **4.2.4** **Climate** **Action** **Taskforces**
+### 4.2.4 Climate Action Taskforces
 
 A range of key Climate Action delivery Taskforces were formed through actions set out in Climate Action Plan 2023. These Taskforces are responsible for delivering the critical high impact programmes under CAP – renewable electricity, offshore wind, heat and built environment, agriculture, land use and transport. These are the groups responsible for the implementation of CAP actions to meet emissions reduction targets and they will continue to provide the principal drive for delivery within the relevant sectors. The taskforces work with the relevant delivery agents, industry and other key stakeholders in each sector to maintain momentum and ensure that views from across the sectors are taken into account.
 
@@ -89,7 +89,7 @@ Taskforce work programmes are submitted annually to the CAPPB, and Taskforces wi
 
 The Taskforce model will continue to evolve in order to strengthen delivery across government. In particular, the Land Use, Land Use Change and Forestry (LULUCF) Taskforce will be realigned as a "Living Land Strategic Implementation Group", reflecting the broader and longer-term nature of land-use challenges and opportunities that must be addressed to meet Ireland's climate objectives and implementing the recommendation arising from the Land Use Review.
 
-### **4.2.5** **Supporting** **Accelerated** **Local** **Authority** **and** **Community** **Climate** **Action**
+### 4.2.5 Supporting Accelerated Local Authority and Community Climate Action
 
 Local Authorities provide a significant range of services that impact directly and indirectly on our work to reduce greenhouse gas emissions. They are developing active travel infrastructure, retrofitting social housing and their own facilities and are increasingly involved
 
@@ -111,7 +111,7 @@ Government is committed to accelerating local climate action and recognises that
 
 flexible investment at the local level to fund more innovative climate projects that directly benefit local communities and would provide a clear basis for the continued use of the NORA levy to support the Climate Action Fund and wider climate action. Over the next 12 months, further statutory guidance will be provided to Local Authorities with respect to their roles and responsibilities, in particular how they relate to the development of Local Authority Climate Action Plans.
 
-### **4.4** **The** **Public** **Sector**
+## 4.4 The Public Sector
 
 The role of the overall public sector in delivering on climate action has been expressed in previous Climate Action Plans. The first Public Sector Climate Action Mandate was included in Climate Action Plan 2021 and was approved by Government in July 2022. The subsequent Climate Action Plans have included updates to the Public Sector Climate Action Mandate to ensure that delivery is embedded across the sector as a whole and that it continues to lead by example. The Public Sector Climate Action Mandate applies to all public bodies covered by the Climate Action Plan decarbonisation targets, with the exception of local authorities, commercial semi state bodies, and schools.
 
@@ -119,7 +119,7 @@ The Mandate sets out the main climate action objectives for public bodies. These
 
 The current Public Sector Climate Action Mandate was reviewed and updated as part of the preparation of Climate Action Plan 2026/2027 and the updated Mandate is included as an Annex to this Plan. All public bodies that are covered by the Mandate should, therefore, ensure that they update their roadmaps to ensure consistency with the revised Mandate and this update to the Climate Action Plan.
 
-### **4.5** **Accelerated** **Implementation**
+## 4.5 Accelerated Implementation
 
 The enhanced governance arrangements described in this chapter are intended to further embed a culture of delivery and accountability across Government. Building on the policies, programmes and measures already in place, the focus is increasingly on implementation, addressing barriers to delivery, and ensuring that decisions, projects, policies and
 
@@ -129,7 +129,7 @@ Effective delivery requires coordinated action across Government, with Departmen
 
 The focus of these strengthened arrangements is to accelerate implementation and maintain sustained attention on delivery, while supporting the continued development of the policies, programmes and infrastructure needed over the longer term. This ensures that funding and other enabling conditions needed to support delivery are kept under review. The CAPPB and CADB, in particular, will continue to evolve and adapt on the basis of outcomes they generate, taking in self-reflective feedback in addition to feedback from the taskforces and delivery agents alike.
 
-#### **4.5.1** **Funding** **Climate** **Action** **to** **Support** **the** **Priorities**
+### 4.5.1 Funding Climate Action to Support the Priorities
 
 To support further progress in the identified priority areas, a dynamic approach to funding of climate action measures will help ensure that programmes that are delivering, and capable of delivering by 2030, are adequately funded. The National Development Plan (NDP) review in 2025 prioritised investment in projects and programmes that assist in reaching the State's climate targets. The capital envelopes set out in the NDP and the relevant Sectoral Investment Plans already provide significant investment in key measures across transport, the built and natural environment, energy and industry. Building on this investment, further consideration will be given to how other measures that can be funded to accelerate progress towards 2030.
 
@@ -139,7 +139,7 @@ Outside of the regular budgetary processes, therefore, through which significant
 
 such innovative projects, initiatives and research that contribute to the achievement of Ireland's climate and energy targets. The CAF also supports initiatives that may not otherwise be possible to deliver without initial capital or seed funding. The CAPPB will provide guidance to this approach, supporting cross-Government collaboration on the identification of priority areas for intervention in line with the priorities identified in this Plan and in accordance with the principles of good governance in public spending.
 
-### **4.6** **European** **Climate** **and** **Energy** **Framework**
+## 4.6 European Climate and Energy Framework
 
 Ireland's national climate governance and delivery arrangements also operate within the wider European climate and energy framework. National climate action supports the delivery of Ireland's domestic climate objectives and Ireland's obligations as a Member State of the European Union. The European Green Deal and the legislation developed under the Fit for 55 package provide much of the framework for the EU's climate and energy objectives to 2030. The European Climate Law also provides for a 90% reduction in net greenhouse gas emissions by 2040, compared with 1990 levels, and for the EU to achieve climate neutrality by 2050.
 

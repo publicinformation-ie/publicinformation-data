@@ -5,7 +5,7 @@
 - Due to the risk of static build-up from a hovering helicopter, follow the pilot's instructions exactly with regard to the earthing of a static discharge wire prior to placing the winchman on board. The wire is usually dropped into the sea to discharge static prior to commencing the operation.
 - Under no circumstances should the winch line be made fast at any time to the boat.
 - On arrival of the winchman on board, that person will assume command of all subsequent operations. Follow the instruction given at all times.
-- **Do not fire parachute flares when**  **a helicopter is operating in the**  **vicinity.**
+- **Do not fire parachute flares when a helicopter is operating in the vicinity.**
 
 In the event of a helicopter rescue situation, the following points should be noted and followed:
 

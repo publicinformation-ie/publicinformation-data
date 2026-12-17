@@ -12,7 +12,7 @@ It must be acknowledged that competition between ports can be limited due to the
 
 For inclusion in the core network, ports must enjoy significant volumes of freight and/or passenger traffic, have a high level of international connectivity and, by 2030, be connected to the core European rail and road network.
 
-A number of studies completed since port corporatisation in the late 1990s, such as the *Assessment of Shipping Costs to and from Irish ports*  *2000*, the *Performance Audit of State Ports in 2001* and the Forfás *Assessment of Port Services – Issues*  *for Enterprise 2009*, have all referred positively to the competitive conditions in the sector. However, no specific independent study of competition in the sector has been undertaken to date.
+A number of studies completed since port corporatisation in the late 1990s, such as the *Assessment of Shipping Costs to and from Irish ports 2000*, the *Performance Audit of State Ports in 2001* and the Forfás *Assessment of Port Services – Issues for Enterprise 2009*, have all referred positively to the competitive conditions in the sector. However, no specific independent study of competition in the sector has been undertaken to date.
 
 The Minister for Jobs, Enterprise and Innovation announced in June 2012 that he had requested the Competition Authority to carry out a study of the ports sector in Ireland. In line with commitments given in the Action Plan for Jobs, the Competition Authority will publish the results of this market study in 2013. Its outcome will inform future Government policy on competition in the ports sector, and the Department of Transport, Tourism and Sport will deliver a reasoned response to any recommendations made to the Department within six months of publication.
 

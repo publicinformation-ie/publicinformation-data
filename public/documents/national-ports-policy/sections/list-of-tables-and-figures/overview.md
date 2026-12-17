@@ -18,7 +18,6 @@
 | Table 2.12: | New Ross Port Company overview | 32 |
 | Table 2.13: | Wicklow Port Company overview | 33 |
 | Table 4.1: | Capacity reports | 44 |
-|  |  |  |
 
 ### List of Figures
 

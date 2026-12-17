@@ -1,6 +1,6 @@
 # Validity and cancellation of Declaration of Compliance
 
-.1 A **Declaration** **of Compliance** will normally be valid for not more than four years from the date of completion of a satisfactory survey, subject to an **Intermediate Declaration** from the owner, after two years, that the vessel arrangements, fittings and equipment have been maintained in accordance with the Code. It is recommended that the owner engages an Authorised Person to
+.1 A **Declaration of Compliance** will normally be valid for not more than four years from the date of completion of a satisfactory survey, subject to an **Intermediate Declaration** from the owner, after two years, that the vessel arrangements, fittings and equipment have been maintained in accordance with the Code. It is recommended that the owner engages an Authorised Person to
 
 carry out a survey and sign the Intermediate Declaration, in addition to the owner's selfdeclaration.
 

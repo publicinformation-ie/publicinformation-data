@@ -1,6 +1,6 @@
 # The Climate
 
-## 1.6 | **The Climate** **Action and Low Carbon** **Development (Amendment)** **Act 2021**
+## 1.6 | **The Climate Action and Low Carbon Development (Amendment) Act 2021**
 
 To achieve the national emission reduction targets, the Act also requires the development of annual Climate Action Plans that set out detailed mitigation actions for each sector.
 

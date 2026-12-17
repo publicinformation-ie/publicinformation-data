@@ -1,6 +1,6 @@
 # Agriculture
 
-## **2** **Agriculture**
+## 2 Agriculture
 
 Share of GHGs in Ireland in 2022
 
@@ -20,19 +20,19 @@ CAP24 commits to implement specific and targeted actions to drive the delivery o
 
 ![](assets/p013-f01.webp)
 
-### *High Impact Action Completed* *in Q4* *2023:* *Agriculture*
+### *High Impact Action Completed in Q4 2023: Agriculture*
 
 **Did You Know?** Climate action advisory services to farmers are essential to transfer knowledge and skills from national research and policy to action on the ground. Supporting farmers with the right information, demonstration farms, data and online tools can help to build capacity for the implementation of climate action in the sector.
 
 **What's new?** Under Action RE/23/1/A in CAP23, Teagasc has established a Signpost Advisory Programme, with 21 Climate Advisors now actively engaging with farmers throughout the country. By the end of October, over 7,000 farmers had signed up to participate in this new advisory programme through 420 workshops. A new sustainability digital platform (AgNav) has also launched and is operating as a closed pilot for Bord Bia Quality Assured beef and dairy farmers. This tool will help individual farmers engage with the emissions profile for their farm and plan necessary actions to reduce them.
 
-### *High Impact Action Delayed* *in Q4* *2023: Agriculture*
+### *High Impact Action Delayed in Q4 2023: Agriculture*
 
 **Did You Know?** Under Action AG/23/13, DAFM were due to deliver Ireland's first National Biomethane Strategy in Q3 2023. This action remained delayed in Q4 2023. It was published for public consultation at the end of January, ahead of consideration of the Plan by Government to allow for its finalisation.
 
 **Why is it needed?** Biomethane provides an income and land use diversification opportunity for farmers by using grass and other farm wastes (e.g. slurry) to produce renewable gas. A national strategy will help to identify actionable recommendations to stimulate a biomethane industry in Ireland and mobilise the 5.7 TWh target established in CAP23. With the aim of leading to voluntary reductions in livestock numbers on farm, biomethane, in turn, will also provide for emissions reductions in the transport and industry sectors as fossil fuels are displaced.
 
-### *High Impact Action Delayed* *in Q4* *2023: Agriculture*
+### *High Impact Action Delayed in Q4 2023: Agriculture*
 
 **Did You Know?** Under Action AG/23/10, DAFM were due to publish a proposal for a cow reduction or an exit scheme. It did not complete in Q4 2023 and will carry forward for delivery and reporting under CAP24 as a high impact action for the sector.
 

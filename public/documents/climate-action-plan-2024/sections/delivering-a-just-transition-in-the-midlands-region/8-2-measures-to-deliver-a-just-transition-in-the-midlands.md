@@ -6,11 +6,11 @@ In line with the ethos of just transition, the Midlands Regional Transition Team
 
 ## 8.2.2 Tailored Funding Interventions
 
-## *8.2.2.1 National Just Transition Fund*
+### *8.2.2.1 National Just Transition Fund*
 
 The National Just Transition Fund (NJTF) is continuing to support a diverse range of innovative projects that contribute to the economic, social, and environmental sustainability of the region. A selection of successful NJTF projects in the Midlands are described below to highlight the range and innovation shown by Midlands communities in delivering new enterprises, tourism and heritage projects, development of greenways, and opportunities for education, training, and reskilling.
 
-46 In this chapter, the wider Midlands region refers to the counties of Galway, Kildare, Laois, Longford, Offaly, Roscommon, Tipperary, and Westmeath
+<sup>46 </sup>In this chapter, the wider Midlands region refers to the counties of Galway, Kildare, Laois, Longford, Offaly, Roscommon, Tipperary, and Westmeath
 
 ![Figure 8.1 – Incubation units and extension funded by the NJTF at Ferbane Business and Technology Park47](assets/p101-f01.webp)
 
@@ -19,9 +19,9 @@ Ferbane Business and Technology Park is a community-owned, not-for-profit compan
 ![Figure 8.2 – EcoTourism Service: Disability Friendly Passenger Boat and Centre48](assets/p101-f02.webp)
 ![](assets/p101-f03.webp)
 
-47 Photo courtesy of Kevin Gavin
+<sup>47</sup> Photo courtesy of Kevin Gavin
 
-48 Photos courtesy of Lough Ree Access For All
+<sup>48 </sup>Photos courtesy of Lough Ree Access For All
 
 This project received €471,693 from the NJTF. The photos show one of the boats used to provide the service.
 
@@ -30,7 +30,7 @@ This project received €471,693 from the NJTF. The photos show one of the boats
 
 This project received €55,250 from the NJTF. The photos show remote working and training facilities.
 
-## *8.2.2.2 EU Just Transition Fund*
+### *8.2.2.2 EU Just Transition Fund*
 
 The EU Just Transition Fund (JTF) is supporting the most affected regions in EU Member States to meet the challenges associated with achieving the EU's climate targets for 2030 and climate neutrality by no later than 2050. It will invest in areas that will contribute to alleviating the impact of the transition, by financing the diversification and modernisation of the local economy, and by mitigating the negative repercussions on employment in the territories most impacted by the transition away from fossil fuel use. The Eastern and Midland Regional Assembly has been appointed as Managing Authority for Ireland's EU JTF Programme, which will invest up to €169 million in the wider Midlands region in the period to 2027.
 
@@ -40,7 +40,7 @@ The Programme includes three complementary investment priorities which are desig
 
 ` €38m will be invested, through Fáilte Ireland, in the economic diversification of the territory by supporting tourism investments in Midlands micro-enterprises, small and medium-sized enterprises (SMEs) and economic stakeholders in key sectors, allowing them to set-up, modernise, diversify, and expand; and develop the digital capabilities of tourism SMEs to make the most of opportunities offered by digitalisation;
 
-49 Photos courtesy of Valerie Duff
+<sup>49 </sup>Photos courtesy of Valerie Duff
 
 - ` €29 million will be provided, through Pobal, to support the implementation of bottom-up local and regional initiatives, which align with the priorities of the eight Local Economic and Community Plans and four Regional Enterprise Plans in the territory. This funding will support:
   - Investments in infrastructure that contribute at a local level to improving the business and consumer environment, in particular projects in the green economy, circular economy and low carbon economy;
@@ -61,33 +61,33 @@ The Department of Transport (DoT) and National Transport Authority will provide 
 
 €15million will be provided, through the DoT and Zero Emission Vehicles Ireland, for the installation of publicly available fast charge point infrastructure at community facility sites.
 
-## *8.2.2.3 Enhanced Decommissioning, Rehabilitation and Restoration Scheme*
+### *8.2.2.3 Enhanced Decommissioning, Rehabilitation and Restoration Scheme*
 
 The EU's Recovery and Resilience Facility, through the National Recovery and Resilience Plan, is investing up to €108 million in the Enhanced Decommissioning, Rehabilitation and Restoration Scheme (EDRRS). The scheme aims to rehabilitate approximately 33,000 hectares of peatlands, across 82 Bord na Móna bogs, previously used for peat extraction for electricity generation. These rehabilitation works will take place over a period of 5 years. It is the largest programme of bog rehabilitation in the State's history, involving a wide array of engineering and hydrology works designed to reinstate, encourage, and accelerate natural processes. In 2023, over 200 people worked on EDRRS, and the scheme will support up to 350 jobs over its lifetime. As of October 2023, over 15,000 hectares have been rehabilitated. Once rehabilitated, the peatlands will support peat forming habitats and a mosaic of wetlands, heathlands, grasslands, and native woodlands, protecting the storage of millions of tonnes of carbon, enhancing biodiversity, and contributing to Ireland's target of carbon neutrality by no later than 2050, while developing the capacity of peatland communities to respond to challenges faced by transitioning to a net-zero economy.
 
-## *8.2.2.4 EU LIFE Peatlands and People Integrated Project*
+### *8.2.2.4 EU LIFE Peatlands and People Integrated Project*
 
 The seven-year, €10 million EU LIFE Peatlands and People Project, with a consortium led by Bord na Móna, is continuing implementation in the Midlands under its three pillars:
 
 Best-practice restoration and rehabilitation of peatlands for the reduction of GHGs and enhancing carbon storage potential, both in the integrated project and also of additional peatlands through complementary actions and dissemination activities;
 
-A just transition accelerator programme, Accelerate Green, for innovation focusing on lowcarbon and circular economies to support the region economically;
+A just transition accelerator programme, Accelerate Green, for innovation focusing on low-carbon and circular economies to support the region economically;
 
 Development of a Peoples Discovery Attraction to promote the importance of climate action, focusing on the role of peatlands and behavioural change, with a long-term objective to establish an educational space that cultivates curiosity and climate literacy, providing a forum for dialogue and discovery. A number of locations in the Midlands are being considered at present for the location of this attraction.
 
 ## 8.2.3 Training, Education and Enterprise Supports
 
-## *8.2.3.1 Midlands Regional Enterprise Plan 2022 – 2024*
+### *8.2.3.1 Midlands Regional Enterprise Plan 2022 – 2024*
 
 Led by the regional enterprise steering committees, the MREP has been prepared using a bottom-up, collaborative approach involving Local Authorities, IDA Ireland; Enterprise Ireland; Local Enterprise Offices (LEOs); Local Authorities; Higher and Further Education Bodies, and businesses. The MREP has a dedicated objective to transition to a net-zero economy with associated actions.
 
-## *8.2.3.2 Green Skills*
+### *8.2.3.2 Green Skills*
 
 Laois Offaly Education and Training Board (LOETB), in partnership with Teagasc, and Gurteen and Mountbellew Agricultural Colleges, is providing courses to part-time farmers in sustainable agricultural and horticultural practices and peatland rehabilitation. Programmes available include the Sustainable Agriculture Traineeship and a series of bespoke modular programmes, including Lean Agriculture. LOETB, in collaboration with the Office of Public Works, SOLAS and the NPWS, is also developing two new training programmes on Nature Skills Training, one aimed at contractors who undertake works in sensitive natural environments and the other focussed on managers in local government and State Agencies who are involved in tendering and procurement for works in and around sensitive environments, including protected habitats. This course sets out relevant legislation, ecological awareness, biosecurity, pollution prevention, and awareness of invasive species.
 
 Taking a tertiary approach to green skills and the digital economy, Education and Training Boards are partnering technological universities (Shannon, Atlantic and South-East) offering pathways from Quality and Qualifications Ireland (QQI) Levels 3 to 8, to addressing specific skills gaps related to the green (digital) economy. This will equip people with the knowledge and skills to play an active role in climate change and live more sustainable lifestyles and enhance the development of sustainable rural communities, providing people with the capacity to transition to green and digital societies and economies. These courses are providing accessible opportunities to gain competencies that are valued and sought after in the labour markets of today and tomorrow.
 
-## *8.2.3.3 Modern Methods of Construction*
+### *8.2.3.3 Modern Methods of Construction*
 
 The establishment of a National Construction Training Centre and demonstration park in Mount Lucas, County Offaly, committed to in Housing for All, will bring new opportunities to the Midlands, as an accessible and interactive location for applied research, training and demonstration, reflecting the current and future needs of the housing sector. Those working in the built environment will be targeted for training and reskilling which will:
 

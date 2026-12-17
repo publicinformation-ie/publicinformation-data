@@ -1,6 +1,6 @@
 # Adaptation
 
-*Image: Provided by Offaly County Council - The newly constructed Tullamore Wetland*  *provides vital urban based natural flood water attenuation along the Tullamore River*  *while also sequestering carbon within the designated Decarbonising Zone. Tullamore*  *Wetland is an Offaly County Council climate adaptation project delivered in conjunction*  *with national and local stakeholders.*
+*Image: Provided by Offaly County Council - The newly constructed Tullamore Wetland provides vital urban based natural flood water attenuation along the Tullamore River while also sequestering carbon within the designated Decarbonising Zone. Tullamore Wetland is an Offaly County Council climate adaptation project delivered in conjunction with national and local stakeholders.*
 
 ## Key Messages
 

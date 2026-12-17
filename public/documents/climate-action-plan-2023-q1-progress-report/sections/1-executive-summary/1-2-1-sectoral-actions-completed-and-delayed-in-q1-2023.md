@@ -6,7 +6,7 @@ With significant potential for direct emissions reduction, examples of high impa
 
 Any delays in implementation must be urgently overcome to meet legally binding emissions reduction targets at EU and national levels.
 
-**Table 2** **Examples of high impact sectoral actions and sub-actions completed in Q1 2023**
+**Table 2 Examples of high impact sectoral actions and sub-actions completed in Q1 2023**
 
 | Sector | Action / sub-action completed in Q1 2023 |
 | --- | --- |
@@ -18,7 +18,7 @@ Any delays in implementation must be urgently overcome to meet legally binding e
 |  | LU/23/10: Launch the CAP Strategic Plan and include a Low Input Peat Grassland Measure under ACRES |
 | Buildings | BE/23/13: Introduce a new tax incentive to encourage small-scale landlords to undertake retrofitting works while tenant in situ |
 
-**Table 3** **Examples of high impact sectoral actions and sub-actions delayed in Q1 2023**
+**Table 3 Examples of high impact sectoral actions and sub-actions delayed in Q1 2023**
 
 | Sector | Action / sub-action delayed in Q1 2023 | |
 | --- | --- | --- |

@@ -6,15 +6,15 @@ A desirable minimum clearance / headroom shall be provided for cycleway faciliti
 
 **Note:** When determining minimum facility clearances, the Designer shall take cognisance of operation and maintenance considerations including access and emergency service access (which are to be agreed with the appropriate representatives of the emergency services). That is, facility clearance in excess of those outlined within **Table 4.10** or **Table 4.11** may be required where the facility must provide access for emergency service providers, operation and maintenance equipment, local or farming access, or other. The Designer shall prepare an emergency access plan for the facility to ensure that emergency service access is available to all areas of the cycleway.
 
-**Table 4.10** **Minimum Height Dimensions for subways**
+**Table 4.10 Minimum Height Dimensions for subways**
 
 | Type of Subway | Length of Subway (m) | Height (m) |
 | --- | --- | --- |
 | All | Site and context dependent | 2.7 \* |
 
-*\** *Height dependent upon emergency access and maintenance requirements* *and site context –* *lighting, approach gradients, designing for*  *cyclist attractiveness, etc.*
+*<sup>\* </sup>Height dependent upon emergency access and maintenance requirements and site context – lighting, approach gradients, designing for cyclist attractiveness, etc.*
 
-**Table 4.11** **Minimum Height Dimensions for subways** **–** **pedestrian only / mixed**
+**Table 4.11 Minimum Height Dimensions for subways – pedestrian only / mixed**
 
 | Types of Subway | Minimum Headroom (m) inside enclosure |
 | --- | --- |

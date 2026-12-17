@@ -4,35 +4,35 @@ In circumstances that are considered to be grave but do not require immediate as
 
 **"MAYDAY, MAYDAY, MAYDAY,**
 
-## **This is 'NAME OF VESSEL', 'NAME** **OF VESSEL', 'NAME OF VESSEL'**
+## This is 'NAME OF VESSEL', 'NAME OF VESSEL', 'NAME OF VESSEL'
 
 (State the name of the vessel **three** times)
 
 **"PAN-PAN, PAN-PAN, PAN-PAN,**
 
-**ALL STATIONS, ALL STATIONS, ALL**  **STATIONS,**
+**ALL STATIONS, ALL STATIONS, ALL STATIONS,**
 
-**THIS IS 'NAME OF VESSEL', 'NAME**  **OF VESSEL', 'NAME OF VESSEL'.**
+**THIS IS 'NAME OF VESSEL', 'NAME OF VESSEL', 'NAME OF VESSEL'.**
 
 (State the vessels name **three** times)
 
-## **STATE THE POSITION OF THE** **VESSEL.**
+## STATE THE POSITION OF THE VESSEL.
 
 (If possible give the position from a GPS receiver or bearings from and distance to any known fixed points e.g. "Position one mile South of Fastnet Lighthouse")
 
-## **STATE THE NATURE OF THE** **URGENCY.**
+## STATE THE NATURE OF THE URGENCY.
 
 (e.g. Vessel adrift, mechanical failure)
 
-**STATE THE NUMBER OF PERSONS**  **ABOARD.**
+**STATE THE NUMBER OF PERSONS ABOARD.**
 
-**ASSISTANCE REQUIRED AND**  **ANY FURTHER RELEVANT**  **INFORMATION.**
+**ASSISTANCE REQUIRED AND ANY FURTHER RELEVANT INFORMATION.**
 
 **OVER".**
 
 ![](assets/p172-f01.webp)
 
-## **Guidance on VHF Distress Alert Procedures**
+## Guidance on VHF Distress Alert Procedures
 
 ![](assets/p172-f02.webp)
 

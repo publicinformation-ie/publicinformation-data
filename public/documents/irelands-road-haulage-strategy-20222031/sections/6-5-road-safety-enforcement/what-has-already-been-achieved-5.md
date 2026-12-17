@@ -1,12 +1,12 @@
 # What has already been achieved?
 
-## **Campaign of Educational Measures for Professional Drivers**
+## Campaign of Educational Measures for Professional Drivers
 
 awareness campaigns in respect of blind spots on HGVs and buses and of regarding vulnerable road users such as pedestrians and cyclists. The importance and promotion of good mental health and well-being for drivers was highlighted in many responses to the Public Consultation on this Strategy.
 
 On an ongoing basis, the RSA provides information to professional drivers on safe driving for work, in particular via the dedicated website drivingforwork. ie. This website provides information resources for both employers and professional drivers across a range of matters, including driver and vehicle management. In addition, specific education measures are also implemented annually such as
 
-### **Commercial Vehicle Operator Advisory Panel**
+### Commercial Vehicle Operator Advisory Panel
 
 From time to time, other support stakeholders, such as the NTA, the Health and Safety Authority (HSA) and the Chartered Institute of Logistics and Transport (CILT) are invited to attend for relevant topic discussions.
 
@@ -16,7 +16,7 @@ Future panel meetings will consider topics including commercial vehicle roadwort
 
 Members of the Panel include the RSA, An Garda Síochána and the Department of Transport, as well as industry representatives from the IRHA, FTAI and the Coach Tourism & Transport Council of Ireland.
 
-### **Effective Enforcement by the Road Safety Authority – Additional RSA Resources**
+### Effective Enforcement by the Road Safety Authority – Additional RSA Resources
 
 The RSA and An Garda Síochána (AGS) enforce compliance with EU and national road transport legislation. A large proportion of road transport legislation now flows from EU level. The RSA, in conjunction with AGS (and Customs where relevant), conduct a comprehensive programme of inspections at both the roadside and business premises on an annual basis. Compliance checks examine issues related to vehicle roadworthiness standards, drivers' hours and rest times, CPC requirements and tachograph infringements.
 

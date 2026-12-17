@@ -12,7 +12,7 @@ The actions in Table 22.2 below will be undertaken in support of Government poli
 | AD/24/4 | Publish sectoral technical guidance |
 | AD/24/5 | Improve the resilience of Ireland's water infrastructure through implementation of a Nature Based Solutions (NBS) Programme |
 
-151 https://www.floodinfo.ie
+<sup>151</sup> https://www.floodinfo.ie
 
 | Action Number | Action |
 | --- | --- |
@@ -28,9 +28,6 @@ The actions in Table 22.2 below will be undertaken in support of Government poli
 | AD/24/15 | Operationalise the National Framework for Climate Services |
 | AD/24/16 | Increase awareness of water conservation and the importance of protecting Ireland's water resources among students through the Green-Schools Partnership programme |
 | AD/24/17 | Establish collaborative mechanisms and build relationships with key stakeholders to guide the implementation of adaptation actions |
-
-| Action Number | Action |
-| --- | --- |
 | AD/24/18 | Develop business continuity measures to ensure continuity of service provision during severe weather events |
 | AD/24/19 | Implement the Body of European Regulators for Electronic Communications Sustainability's workstream, including the project on empowering end users with information on the environmental impact of electronic communications networks, and services to improve sector's environmental transparency |
 | AD/24/20 | Increase and improve disaster-risk management for heritage |

@@ -22,9 +22,9 @@ Carbon Pricing and 10 Cross-Cutting Policies
 
 ### 10.1.1 Carbon tax and the transition to a low carbon economy
 
-Budget 2025 allocated €951 million in carbon tax revenues22 to a range of programmes supporting Ireland's transition to a low carbon economy and protecting those most vulnerable as part of this transition, an increase of €163 million on 2024. In line with the approach taken in previous years, and as committed to in the Programme for Government, allocations were prioritised to targeted social welfare interventions; to residential and community energy efficiency upgrades; and to programmes to incentivise the agriculture sector to farm in a greener and more sustainable way.
+Budget 2025 allocated €951 million in carbon tax revenues<sup>22</sup> to a range of programmes supporting Ireland's transition to a low carbon economy and protecting those most vulnerable as part of this transition, an increase of €163 million on 2024. In line with the approach taken in previous years, and as committed to in the Programme for Government, allocations were prioritised to targeted social welfare interventions; to residential and community energy efficiency upgrades; and to programmes to incentivise the agriculture sector to farm in a greener and more sustainable way.
 
-Budget analysis sets out that the impact of the planned 2025 increase in carbon tax and accompanying social protection package continues to be progressive, with households in the bottom five income deciles better off due to the measures funded by additional carbon tax funds.23.
+Budget analysis sets out that the impact of the planned 2025 increase in carbon tax and accompanying social protection package continues to be progressive, with households in the bottom five income deciles better off due to the measures funded by additional carbon tax funds.<sup>23</sup>.
 
 ### 10.1.2 EU Emissions Trading System
 
@@ -34,9 +34,9 @@ EU Member States have the option of applying for a derogation from the requireme
 
 A new EU Social Climate Fund, introduced as part of the Fit for 55 framework, will operate over the period 2026–2032 with up to €663 million available to Ireland from EU resources to invest under its Social Climate Plan. The Plan will target supports to mitigate the impacts of the increases in the costs of fossil fuels over time on the most vulnerable.
 
-22 See Department of Finance (2024) paper: Carbon Tax Exchequer Revenue Projections 2024-2030
+<sup>22</sup> See Department of Finance (2024) paper: Carbon Tax Exchequer Revenue Projections 2024-2030
 
-23 *Budget 2025 The Use of Carbon Tax Funds*, available from www.budget.gov.ie
+<sup>23</sup> *Budget 2025 The Use of Carbon Tax Funds*, available from www.budget.gov.ie
 
 ### 10.1.3 Mobilising Investment for Climate Action
 
@@ -56,7 +56,7 @@ Up to €3.15 billion in the ICNF is being set aside for the multi-annual fundin
 
 Ireland is committed to the implementation of a series of progressive green budgeting reforms to better embed climate and environmental goals within the budgetary process, with a view to improving outcomes. To support these reforms, Ireland continues to actively participate in the European Commission's Green Budget Expert Group, the OECD Paris Collaborative on Green Budgeting, and participates in the Coalition of Finance Ministers for Climate Action.
 
-A number of process changes were introduced from Revised Estimate Volume 2024 in the interests of improved data collection and more detailed assessment, as well as improved communication and transparency. These processes are in iterative development, with work in 2025 focussing on integration with performance reporting, linking allocation decisions to outcomes and impacts. As part of this process, the annual outline of the climate and environmental expenditure allocated as part of the Revised Estimates Volume 2025 will be available at https://www.gov.ie/en/collection/a92af-green-budgeting/ once published. As part of Budget 2025, the Department of Finance has undertaken a review of its Green Budgeting analysis and published updates as part of the Budget in its updated *Beyond*  *GDP – Quality of Life Assessment* publication24.
+A number of process changes were introduced from Revised Estimate Volume 2024 in the interests of improved data collection and more detailed assessment, as well as improved communication and transparency. These processes are in iterative development, with work in 2025 focussing on integration with performance reporting, linking allocation decisions to outcomes and impacts. As part of this process, the annual outline of the climate and environmental expenditure allocated as part of the Revised Estimates Volume 2025 will be available at https://www.gov.ie/en/collection/a92af-green-budgeting/ once published. As part of Budget 2025, the Department of Finance has undertaken a review of its Green Budgeting analysis and published updates as part of the Budget in its updated *Beyond GDP – Quality of Life Assessment* publication<sup>24</sup>.
 
 ### 10.1.5 Mobilising Private Sector Investment
 
@@ -64,7 +64,7 @@ The €500 million Home Energy Upgrade Loan Scheme, launched in April 2024, enab
 
 Ireland's Irish Sovereign Green Bond programme continues to raise significant resources on the capital markets for allocation into climate-related investments, with the most recent allocation report listing €521 million of allocations to eligible green projects during 2023, representing 15.3% of climate and environmental related expenditure during the year.
 
-24 See Budget 2025: Beyond GDP - Quality of Life Assessment, Green Budgeting (Chapter 6): Budget 2025: Beyond GDP – Quality of Life Assessment
+<sup>24</sup> See Budget 2025: Beyond GDP - Quality of Life Assessment, Green Budgeting (Chapter 6): Budget 2025: Beyond GDP – Quality of Life Assessment
 
 ### 10.1.6 Promoting a Sustainable Financial System
 
@@ -86,11 +86,11 @@ A revised and strengthened NPF and the Planning and Development Act are high lev
 
 *Harnessing Digital – The Digital Ireland Framework*, published in 2022, reflects Ireland's ambition to continue to be a digital leader at the heart of European and global digital developments. It sets out a roadmap to drive the digital transition across our economy and society, and it complements work towards achieving Ireland's climate targets, with our green and digital ambitions re-enforcing each other. It includes targets, high-level workstreams and deliverables across four dimensions, in line with the EU's Digital Decade 2030 - Digital Transformation of Business; Skills; Digital Infrastructure; and the Digitalisation of Public Services.
 
-The Government also continues to support remote working through its *Making Remote*  *Work: National Remote Work Strategy* as part of its wider commitment to increased participation in the labour market; more balanced regional development; improved work/ life balance; reduced commuting times; and reduced transport-related carbon emissions.
+The Government also continues to support remote working through its *Making Remote Work: National Remote Work Strategy* as part of its wider commitment to increased participation in the labour market; more balanced regional development; improved work/ life balance; reduced commuting times; and reduced transport-related carbon emissions.
 
 ### 10.1.9 Bioeconomy
 
-The bioeconomy has been fully embraced in Ireland through the *National Policy Statement*  *on the Bioeconomy* 2018 and the national *Bioeconomy Action Plan 2023–2025*. In 2024, the development of our bioeconomy was supported through programmes such as the EU Just Transition Fund and the Shared Island Fund. The potential for uptake of technologies such as biotechnology and biomanufacturing, and the uptake of biobased products such as biochar, to contribute to climate action was recognised in CAP24 and will be considered for a new Bioeconomy Strategy for Ireland in 2025.
+The bioeconomy has been fully embraced in Ireland through the *National Policy Statement on the Bioeconomy* 2018 and the national *Bioeconomy Action Plan 2023–2025*. In 2024, the development of our bioeconomy was supported through programmes such as the EU Just Transition Fund and the Shared Island Fund. The potential for uptake of technologies such as biotechnology and biomanufacturing, and the uptake of biobased products such as biochar, to contribute to climate action was recognised in CAP24 and will be considered for a new Bioeconomy Strategy for Ireland in 2025.
 
 ## 10.2 Actions for 2025
 

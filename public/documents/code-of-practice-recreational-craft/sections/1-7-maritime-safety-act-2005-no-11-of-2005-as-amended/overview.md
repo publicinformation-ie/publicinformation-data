@@ -4,7 +4,7 @@ One of the primary purposes of this Act is to strengthen the law against imprope
 
 Buoys, Beacons and Perches are
 
-**A member of the Garda Síochána who**  **reasonably suspects that a person**  **is committing or has committed an**  **offence under Part 2 of the Maritime**  **Safety Act 2005 or section 23 or**  **24 of that Act involving careless or**  **dangerous navigation or operation of**  **a craft may arrest without warrant the**  **person.**
+**A member of the Garda Síochána who reasonably suspects that a person is committing or has committed an offence under Part 2 of the Maritime Safety Act 2005 or section 23 or 24 of that Act involving careless or dangerous navigation or operation of a craft may arrest without warrant the person.**
 
 craft, to outlaw reckless behaviour in operating or on board vessels and to promote good practice in operating vessels generally. The Act also updates safety regulation-making provisions for passenger boats, fishing vessels and pleasure craft, and updates penalty and other provisions of certain related Acts.
 
@@ -12,16 +12,16 @@ The main provisions of the Act which affect recreational craft are as follows:
 
 The Local Government Management Agency website provides links to the individual websites for each local authority area – https://www.lgma. ie/en/irish-local-government/. It is recommended that checks are made with the relevant local authority for information on the beach bye-laws that may apply in that county.
 
-## **Part 2 Personal Watercraft and** **Recreational Craft**
+## Part 2 Personal Watercraft and Recreational Craft
 
 The main provisions of this Part are:
 
-- Clear powers for local authorities, Waterways Ireland, harbour companies, Iarnród Éireann and, in respect of the six fishery harbour centres, the Minister for Agriculture, Food and the Marine, to make byelaws to regulate and control the use of jet skis and other fast powered recreational craft.
+- Clear powers for local authorities, Waterways Ireland, harbour companies, Iarnród Éireann and, in respect of the six fishery harbour centres, the Minister for Agriculture, Food and the Marine, to make bye-laws to regulate and control the use of jet skis and other fast powered recreational craft.
 - The appointment by local authorities, Waterways Ireland, harbour companies, Iarnród Éireann and, in respect of the six fishery harbour centres, the Minister for Agriculture, Food and the Marine, of authorised persons to enforce the provisions of the Act. The Garda Síochána also play a key role in enforcement.
 - The seizure, detention and forfeiture of craft involved in serious offences and the disqualification of serious offenders from operating the craft in question in the interest of public safety and heritage protection.
 - Fines of up to €2,000 on summary conviction for bye-law contraventions.
 
-## **Part 3 Prohibitions relating to Vessels** **– Codes of Practice for the Safe** **Operation of Vessels**
+## Part 3 Prohibitions relating to Vessels – Codes of Practice for the Safe Operation of Vessels
 
 The main provisions of this Part address:
 
@@ -40,14 +40,14 @@ or to imprisonment for a term not exceeding 6 months, or both, or on conviction 
 
 ▪ the preparation and publication of Codes of Practice to promote the proper and safe operation of vessels.
 
-## **Part 4 Safety Regulations – Passenger** **Boats, Fishing Vessels and Pleasure** **Craft**
+## Part 4 Safety Regulations – Passenger Boats, Fishing Vessels and Pleasure Craft
 
 ▪ The main provisions of this Part, as amended, update and restate Ministerial regulation-making provisions dating from 1992 in relation to passenger boats, fishing vessels and pleasure craft.
 
-## **Part 5 Amendment of Certain** **Enactments**
+## Part 5 Amendment of Certain Enactments
 
 This Part updates the offences, enforcement and penalty provisions in a number of related Acts, including those relating to fixed payment notices ("on-the-spot-fines").
 
-## **Part 6 Provisions relating to the** **foreshore and to foreshore and** **aquaculture licences**
+## Part 6 Provisions relating to the foreshore and to foreshore and aquaculture licences
 
 Part 6 amends certain provisions in the Foreshore Acts.

@@ -2,7 +2,7 @@
 
 To support tactical urbanism, and to allow for the real-world experimentation of proposed measures, it is intended to establish a fund to support exemplar pilot projects that can demonstrate opportunities related to demand management, trial innovative interventions, and share best practice to allow for the scaling up of successful projects at a national level. This fund will support the trialing of demand management measures by agencies and LAs so that a best practice approach can be developed, and impactful measures can be accelerated and successfully delivered.
 
-## **Introduction**
+## Introduction
 
 Fiscal measures have a long-standing and continuing influence on travel behaviours across Ireland. In the context of this Strategy, fiscal measures can broadly be considered across three primary axes:
 
@@ -20,11 +20,11 @@ Recommendation 4: Prepare guidance and develop modelling and other supports for 
 
 Strategy Group Paper 23/07, and the fact that 'There have been many calls for equalisation of diesel and petrol excise rates in Ireland on environmental and public health grounds.
 
-The implementation of a fiscal measure has the capacity to impact the relative cost of travel between modes, vehicle types, and local areas depending on the approach taken to its design and implementation. Fiscal measures create the opportunity to better capture the external costs (economic, environmental and social costs) of transport so that the 'user pays' for the full extent of the impacts they are creating e.g., carbon and air pollutant emissions. Recent research34 indicates the estimated average external costs of driving to be €0.11 per kilometre. Likewise, it is also possible to incentivise behaviours that have positive external impacts. For example, the same research estimates that a kilometre of walking or cycling can lead to an external benefit to society of between €0.18 and €0.37 from improvements in physical and mental health.
+The implementation of a fiscal measure has the capacity to impact the relative cost of travel between modes, vehicle types, and local areas depending on the approach taken to its design and implementation. Fiscal measures create the opportunity to better capture the external costs (economic, environmental and social costs) of transport so that the 'user pays' for the full extent of the impacts they are creating e.g., carbon and air pollutant emissions. Recent research<sup>34</sup> indicates the estimated average external costs of driving to be €0.11 per kilometre. Likewise, it is also possible to incentivise behaviours that have positive external impacts. For example, the same research estimates that a kilometre of walking or cycling can lead to an external benefit to society of between €0.18 and €0.37 from improvements in physical and mental health.
 
 The Climate Change Advisory Council, the Joint Oireachtas Committee on Climate Action, the European Commission, and the Commission on Taxation and Welfare have made recommendations regarding phasing out this excise gap'35. The Review also considered the potential phasing out of the current Diesel Rebate Scheme (DRS) and the potential to equalise the treatment of businesses ability to reclaim VAT on petrol and diesel. Consideration of these issues are summarised in the associated sub-group report.
 
-## **Vehicle Taxation (including** **measures to reduce the weight** **and size of vehicles)**
+## Vehicle Taxation (including measures to reduce the weight and size of vehicles)
 
 The measures discussed by this sub-group included interventions which affect the cost of vehicle purchase, ownership and use as well as measures that reduce the cost and barriers associated with more sustainable alternatives, including reducing the need to travel. Measures identified may be most appropriately implemented at either a national or local level depending on their specific characteristics.
 
@@ -34,21 +34,21 @@ As with all measures, fiscal measures can both directly and indirectly impact fi
 
 However, it was agreed that other forms of taxation should be explored moving forward. Stakeholders felt that there is merit in estimating the additional 'cost to society' externalities of larger/heavier vehicles, including their increased emissions of particulates from tyres and brakes, traffic noise, their need for additional roadspace (parking and lane width), the severity of injuries caused to pedestrians and cyclists and incorporating these additional externality costs into the VRT system. Additionally, annual vehicle tax based on annual mileage was considered. This was seen as having the potential to incentivise high mileage drivers to drive less or purchase lower emissions vehicles.
 
-## **Measures Discussed**
+## Measures Discussed
 
 This subgroup also discussed and put forward recommendations in respect of the following.
 
-## **Fossil Fuel Subsidies**
+## Fossil Fuel Subsidies
 
 At the outset, the sub-group noted the Tax
 
-34 The Social Cost of Automobility, Cycling and Walking in the European Union
+<sup>34 </sup> The Social Cost of Automobility, Cycling and Walking in the European Union
 
-35 Climate Action and Tax, Tax Strategy Group – 23/07, July 2023
+<sup>35</sup> Climate Action and Tax, Tax Strategy Group – 23/07, July 2023
 
-## **Fuel Pricing Measures**
+## Fuel Pricing Measures
 
-## **Congestion Charging**
+## Congestion Charging
 
 The easiest-to-implement distance-based road user charging system which targets fossil fuel use and incentivises the uptake of Zero Emisions Vehicles (ZEVs) is to increase the pump price of fossil fuel. This also broadly follows the 'polluter pays' principle. In Ireland, excise duty on petrol and diesel as well as the carbon tax represent fuel pricing measures.
 
@@ -58,17 +58,17 @@ These measures also have the potential to generate a significant revenue stream 
 
 Stakeholders discussed how charges could be applied to all vehicle types (ICE, PHEV and BEV), as they would be designed primarily to tackle congestion, not emissions, and that such charges could be varied over time, to incentivise the early purchase of low and/or zero tail-pipe emission vehicles.
 
-## **Road Tolling and Road Usage** **Charging**
+## Road Tolling and Road Usage Charging
 
 The sub-group recommended consideration of the work and findings of Transport Infrastructure Ireland's BRUCE project on the future potential options for road user charging across the Irish national road network.
 
-## **Other Measures to Incentivise** **LEV and ZEV Uptake (including** **EV charging infrastructure)**
+## Other Measures to Incentivise LEV and ZEV Uptake (including EV charging infrastructure)
 
 To date, much of the funding emphasis around electric vehicles, including Low Emissions Vehicles (LEVs) and ZEVs, has been on supporting early adopters to overcome prohibitive upfront investments needed to purchase EVs. To support the widespread, equitable adoption of electric vehicles, Zero Emissions Vehicles Ireland (ZEVI) are shifting, in the coming years, from fiscal incentives for private vehicle purchases to funding programmes to support the implementation of a country-wide publicly accessible EV charging network.
 
 Recognising that any plan to introduce a new approach to road taxation would be implemented in a phased manner over time, it is suggested that work continues on examining the range of available options and on creating alignment across the Department of Transport and the Department of Finance on the future direction of road taxation across Ireland over the medium to long term, taking account of the recommendations from the Commission on Taxation and Welfare (COTW) in this regard.
 
-## **Low, Ultra-Low and Zero** **Emission Zones**
+## Low, Ultra-Low and Zero Emission Zones
 
 As noted in the Department of Finance's Tax Strategy Group paper (TSG-06 2023), any VRT and Motor tax discounts for EVs should be time-limited, to balance the need to incentivise the early uptake of these vehicles with the corresponding need for financial sustainability of the Irish fiscal system.
 
@@ -76,7 +76,7 @@ In areas which are identified to have particularly poor local air quality (based
 
 ![](assets/p095-f01.webp)
 
-## **Sustainable Transport Incentives**
+## Sustainable Transport Incentives
 
 Examples of these include:
 
@@ -84,9 +84,9 @@ Examples of these include:
 - ᴏ Removing any impediment to the expansion of car-pooling from an insurance perspective;
 - ᴏ Working with insurance companies to find ways to incentivise drivers to reduce their mileage and receive more affordable insurance;
 
-The group did not agree to the widespread introduction of 'free public transport', given that this encourages a shift from active travel modes to public transport use for short journeys, but rather proposed that the current concessionary travel for specific segments (e.g., seniors) be retained, given the other benefits which this free travel delivers to these often-low-income groups. However, the sub-group suggested that the overall public transport fares strategy should be designed to maximise the benefits of the multimodal transport system, not simply to rely on over- charging an inelastic 'captive' cohort of noncar owning bus users, while remaining financially sustainable.
+The group did not agree to the widespread introduction of 'free public transport', given that this encourages a shift from active travel modes to public transport use for short journeys, but rather proposed that the current concessionary travel for specific segments (e.g., seniors) be retained, given the other benefits which this free travel delivers to these often-low-income groups. However, the sub-group suggested that the overall public transport fares strategy should be designed to maximise the benefits of the multimodal transport system, not simply to rely on over- charging an inelastic 'captive' cohort of non-car owning bus users, while remaining financially sustainable.
 
-## **Fiscal Measures to Encourage** **Sustainable Land Use**
+## Fiscal Measures to Encourage Sustainable Land Use
 
 Local authorities responsible for planning and controlling local development, delivering and maintaining active travel infrastructure, local parking policy and provision, residential parking etc., need to be incentivised to reduce the need for unnecessary car ownership and use.
 
@@ -100,9 +100,9 @@ The requirement to provide/support alternatives to car travel should be accompan
 
 These could include tax incentives (or conversely tax penalties) for employers who achieve (or fail to achieve) required targets. In line with recommendations from the Climate Change Advisory Council (CCAC), the sub-group suggested that the current Tax Saver Scheme should be reviewed/revised, to ensure that it offers appropriate sustainable transport incentives to those who now work on a hybrid basis and therefore commute fewer than five days per week.
 
-## **Challenges**
+## Challenges
 
-## **Measures associated with** **Vehicle Insurance**
+## Measures associated with Vehicle Insurance
 
 All measures identified and recommended as part of the Fiscal Measures sub-group require further study and development prior to their implementation. Many measures are highly complex and careful consideration is necessary, including in relation to the potential for impact on existing taxation and related measures, in their design and delivery to ensure they are most effective. A detailed holistic examination of their potential secondary and tertiary impacts on individuals and communities will be critical to
 
@@ -123,13 +123,13 @@ Such work would be informed by:
 - ᴏ Department of Finance Tax Strategy Group (2025) paper: TSG 25-10 Energy Environmental and Vehicle Tax.
 - ᴏ Budget 2026: Beyond GDP Quality of Life Assessment, Green Budgeting (Chapter 6): Budget 2026: Beyond GDP - Quality of Life Assessment.
 
-## **Conclusion and** **Recommendations**
+## Conclusion and Recommendations
 
 In light of the above, a suite of recommendations related to Fiscal Measures are included in this Strategy. These recommendations are set out below and form part of the full suite of recommendations in Chapter 10. Any proposals of a fiscal nature that may emerge from these recommendations in the future will be informed by social, economic and distributional analysis and will ultimately be the subject of Government decision.
 
 On the flip side of taxation is the issue of subsidies. ESRI research in 2019 examined how removing fossil fuel subsidies would impact both the economy and carbon emissions. It found that the removal of such subsidies, such as the lower excise rate on diesel, would directly improve our emissions performance plus provide substantial fiscal headspace for the government to use for other climate and social policies.
 
-## **Vehicle Taxation, Fuel Pricing** **and Road User Charging**
+## Vehicle Taxation, Fuel Pricing and Road User Charging
 
 In line with the observations of the sub-group, close collaboration will be required between a number of departments and agencies to help develop a coherent taxation approach to transport in order to support costs arising from infrastructural maintenance as well as costs of externalities (congestion, climate, air quality/ health, accidents and noise) while also ensuring the financial sustainability of the State as the transport system transitions to EVs. Accordingly, it is recommended to review the current broad
 
@@ -145,7 +145,7 @@ Also aligned to taxation and subsidies will be the need to explore broader finan
 
 It would be important to also develop a methodology/process to determine the need/ impact of any proposed LEZ. In line with the recommendation in the Clean Air Strategy, it is suggested that more modelling or a theoretical pilot on the impact versus the cost of such zones be considered to determine if they will be effective for pollution and cost effective particularly taking into consideration the other measures.
 
-## **Low Emission Zones and** **Congestion Charging**
+## Low Emission Zones and Congestion Charging
 
 Ireland does not operate low-emissions zones or congestion charging. LEZs and congestion charging have the potential to dramatically reduce air pollutants in cities. Congestion charging, if implemented correctly, can both reduce congestion and be a valuable source of finance for transport infrastructure projects and services. It is worth noting the differences between congestion charging and LEZs. LEZs and clean air zones, for instance, can have limited impact on congestion (as people simply procure replacement low emission vehicles). The main objective of such zones is to remove high polluting vehicles from city centres.
 
@@ -155,7 +155,7 @@ Finally, to ensure parity, it will be important that out-of-town retail parks an
 
 The penalties/fines for nonconforming vehicles are generally used to operate the scheme. Congestion charging, however, is a form of urban tolling, and therefore reduces congestion (as it affects all cars, not just high polluting vehicles). It also raises revenue.
 
-## **Incentivising LEV and ZEV** **Uptake (including EV charging** **infrastructure)**
+## Incentivising LEV and ZEV Uptake (including EV charging infrastructure)
 
 In London, since the introduction of the congestion charging and LEZs, congestion has reduced by 30%, bus travel has increased by 33% and it has enabled 10% of journeys to switch to walking, cycling or public transport. In terms of air pollutants, since the Ultra LEZ or ULEZ was introduced in 2019, London has seen a 46% and 21% reduction in NOx emissions in central and inner London respectively. Additionally, over the last two years in London, the combined congestion charge and low-emission zone has generated approximately £884m in net revenue which is reinvested in transport services in the city.
 
@@ -169,13 +169,13 @@ The Strategy recommends working with the industry, to explore options for suppor
 
 Accordingly, it is intended to review existing incentives for encouraging uptake of EVs, with a focus on targeted supports for captive car users.
 
-## **Encouraging Sustainable Land** **Use**
+## Encouraging Sustainable Land Use
 
 Consideration will also be given to increased grant support for HDVs through ZEVI's zero emission purchase grant scheme (ZEHDV) which succeeds the AFHDV scheme in 2024. This recommendation will also consider the need for expanding the ZEHDV scheme to provide financial incentives for EV depot charging infrastructure to also encourage uptake.
 
 As outlined by the sub-group on Integrated Land Use and Transport Planning, compact settlements are critical to the delivery of sustainable transport options. As such, full implementation of the NPF, and the revised NPF, will be essential to achieving a 50% reduction in carbon emissions in the transport sector by 2030. It is acknowledged that fiscal measures can play an important role in influencing sustainable land use but these need to be carefully designed and managed in order to avoid unintended consequences.
 
-## **Vehicle Insurance**
+## Vehicle Insurance
 
 It is proposed to explore, working with the insurance industry, opportunities for incentivising safer and more sustainable travel behaviours, including less car use and better incentives for car-sharing and carpooling. Identifying and addressing any practices that inadvertently incentivise unnecessary car ownership would also be considered. While some of the supports could lead to reduced car ownership, with associated impacts on the numbers of premiums sold, it is anticipated that lower traffic volumes would help to reduce overall risk of accident including a consequent reduction in the costs of pay-outs to the industry.
 
@@ -213,7 +213,7 @@ Within the context of incentives, the Strategy recognises the existing Living Ci
 
 areas. The scheme offers relief from income or corporation tax for qualifying expenditure incurred on the refurbishment and/or conversion of qualifying buildings located within the special regeneration areas in the centres of Dublin, Cork, Limerick, Galway, Waterford and Kilkenny.
 
-## **Workplace Parking Levy**
+## Workplace Parking Levy
 
 In relation to the Workplace Parking Levy, it is intended to review existing legislative provisions in this area. The Finance (No. 2) Act 2008 facilitated the introduction of a workplace parking levy - that is a charge on employees for the use of car parking facilities which have been provided by their employer in designated urban areas. It did so by inserting Part 18B into the Taxes Consolidation Act 1997.
 

@@ -12,4 +12,4 @@ An NPF National Policy Objective is that the statutory arrangements between spat
 
 ## Implementation Action
 
-**Strategic Assessment Reports will**  **be developed at a sufficiently early**  **stage to inform project prioritisation**  **in long-term capital planning.**
+**Strategic Assessment Reports will be developed at a sufficiently early stage to inform project prioritisation in long-term capital planning.**

@@ -8,7 +8,7 @@ Table 6.1 NR2040 Commitments
 
 ### Addressing Issues NR2040 Commitments TII will continue to analyse possible growth in travel demand, reflecting Project Ireland 2040 population targets. TII will continue to develop and plan for multiple future demand scenarios that factor in possible behavioural and technological change. TII will ensure that the potential for induced travel demand will be estimated for all major projects. TII will implement government policy on demand management. NIFTI sets out the importance of the provision of alternative transport options, such **Future** as cycle infrastructure and public transport services before demand-side Demographic measures are implemented. TII will ensure that any future implementation **Growth Trends** of demand management proposals on the National Roads network aligns with the National Sustainability Mobility Policy as well as NIFTI Modal and Intervention Hierarchies. TII will explore the potential of road-user charging measures through the Better Road User Charging Evaluation (BRUCE) study
 
-## **AddressingIssues** **NR2040** **Commitments**
+## AddressingIssues NR2040 Commitments
 
 To reduce emissions, TII will prioritise traffic management investment in freight corridors and where congestion results in high levels of GHG emissions.
 

@@ -39,9 +39,6 @@
 | CAS | Clean Air Strategy |
 | CCAC | Climate Change Advisory Council |
 | CCMA | City and County Management Association |
-
-| Acronym | Meaning |
-| --- | --- |
 | DCEDIY | Department of Children, Equality, Disability, Integration and Youth |
 | DRS | Diesel Rebate Scheme |
 | DSGBV | Domestic, Sexual and Gender-Based Violence |
@@ -86,9 +83,6 @@
 | LVS | Land Value Sharing |
 | MaaS | Mobility as a Service |
 | MATS | Metropolitan Area Transport Strategies |
-
-| Acronym | Meaning |
-| --- | --- |
 | MT | Megatons |
 | NCDs | Non-Communicable Diseases |
 | NCSE | National Council for Special Education |
@@ -131,9 +125,6 @@
 | PPPs | Public Private Partnerships |
 | PSO | Public Service Obligation |
 | PTAL | Public Transport Accessibility Levels |
-
-| Acronym | Meaning |
-| --- | --- |
 | RAs | Regional Assemblies |
 | RED | Renewable Energy Directive |
 | REPs | Regional Enterprise Plans |
@@ -176,9 +167,6 @@
 | UPS | United Postal Service |
 | UN | United Nations |
 | UNCRPD | United Nations Convention on The Rights of Persons with Disabilities |
-
-| Acronym | Meaning |
-| --- | --- |
 | UNFCCC | UN Framework Convention on Climate Change |
 | URDF | Urban Regeneration Development Fund |
 | VAT | Value Added Tax |

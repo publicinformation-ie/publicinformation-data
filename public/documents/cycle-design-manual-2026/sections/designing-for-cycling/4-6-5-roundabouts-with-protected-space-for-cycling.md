@@ -43,4 +43,4 @@ This type of layout is suitable in urban areas only i.e. on roads/streets with s
 
 The design includes shared areas (with pedestrian priority throughout) around the roundabout for pedestrians and cyclists and combined zebra crossings of the carriageway (see Figure 4.131). As shared facilities are disliked by both pedestrians and cyclists, other protected roundabout layouts (TL701, TL702) that maintain segregation between pedestrians and cyclists are preferred. This layout is also not appropriate for new development schemes with segregated cycle infrastructure. In such schemes, space should be
 
-### **Crossing to central island**
+### Crossing to central island

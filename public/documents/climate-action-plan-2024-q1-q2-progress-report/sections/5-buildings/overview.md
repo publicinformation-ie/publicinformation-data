@@ -1,6 +1,6 @@
 # Buildings
 
-## **5** **Buildings**
+## 5 Buildings
 
 Emissions from all buildings made up 11% of Ireland's emissions in 2023. Most of this (c.9%) was from residential buildings. Energy prices, yearly temperatures, energy efficiency measures, fuel switching, and remote working all influence emissions from buildings. Emissions from the residential sector have decreased by c.7% since 2022.
 
@@ -73,13 +73,13 @@ Provide the legislative basis for the regulation of geothermal energy
 ![](assets/p022-f02.webp)
 ![](assets/p022-f03.webp)
 
-### **Buildings -** **Complete** **CAP23 Legacy Action**
+### Buildings - Complete CAP23 Legacy Action
 
 **Did You Know?** Under Action BE/23/12, DECC sought to establish a loan guarantee scheme to support the delivery of low-cost finance for home retrofit to consumers. The Home Energy Upgrade Loan Scheme was launched on 24 April 2024 in response. This Government-backed €500 million scheme will support homeowners to invest in energy efficiency in a more affordable and accessible way.
 
 **What's new?** Homeowners can now borrow from €5,000 to €75,000 at significantly lower interest rates to make their homes warmer and cheaper to run. Bank of Ireland, AIB and PTSB are now offering loans to homeowners under the Scheme, with rates from 3%. The loan guarantee scheme is the first of its kind for both Ireland and the European Investment Bank Group. With more lenders and increased competition in the market, it is expected that rates will be increasingly competitive, offering consumers more choice and value.
 
-### **Buildings -** **Delayed** **CAP23 Legacy Action**
+### Buildings - Delayed CAP23 Legacy Action
 
 **Did You Know?** The Government has committed to decarbonise heating sources including through developing a roadmap to phase out fossil fuel heating systems in all buildings. Last year, the Government established a Heat and Built Environment Delivery Taskforce to drive delivery of retrofitting, renewable heat, district heating, and decarbonising the overall energy needs of buildings. The development of the promised roadmap falls under the remit of the Taskforce and a draft roadmap has been made available by the SEAI. The Energy Performance in Buildings Directive however at EU level requires a similar roadmap to be drafted by all Member States, with uncertainty on the scope of that roadmap which may impact publication timelines.
 

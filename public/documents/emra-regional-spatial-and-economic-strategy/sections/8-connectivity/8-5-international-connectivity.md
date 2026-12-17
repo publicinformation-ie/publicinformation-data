@@ -2,11 +2,11 @@
 
 High quality accessibility to international gateways, located both within and outside of the Region, for people and internationally traded goods / services is of fundamental importance to economic competitiveness at regional and national levels.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
 The achievement of this objective will be contingent on the development and improvement of critically enabling road and rail infrastructure, and public transport services, for the movement of people and goods.
 
-## **International Connectivity**
+## International Connectivity
 
 RPO 8.15: The critical role of the EMRA's international gateways will be protected by ensuring that local land use policies facilitate their functions and their landside access capacity for all transport modes.
 
@@ -16,13 +16,13 @@ RPO 8.16: Support the improvement and protection of the TEN-T network to strengt
 
 ![](assets/p194-f01.webp)
 
-## **Dublin Airport**
+## Dublin Airport
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-Dublin Airport accounted for 85% of all air passengers in the Country in 2016. The number of passengers has increased year on year to reach 29.5 million in 2017 and is forecast to increase again in 201859. Dublin Airport is a key national asset to Ireland's economic success which is linked with its global connectivity to trade and tourism markets and requires support to ensure it continues as an economic driver. The National Aviation Strategy for the first time supports the growth of the Airport to a secondary hub airport; Dublin Airport has a number of features which make it an attractive option for airlines, including the availability of full US Preclearance.
+Dublin Airport accounted for 85% of all air passengers in the Country in 2016. The number of passengers has increased year on year to reach 29.5 million in 2017 and is forecast to increase again in 2018<sup>59</sup>. Dublin Airport is a key national asset to Ireland's economic success which is linked with its global connectivity to trade and tourism markets and requires support to ensure it continues as an economic driver. The National Aviation Strategy for the first time supports the growth of the Airport to a secondary hub airport; Dublin Airport has a number of features which make it an attractive option for airlines, including the availability of full US Preclearance.
 
-## **Dublin Airport**
+## Dublin Airport
 
 RPO 8.17: Support the National Aviation Policy for Ireland and the growth of movements and passengers at Dublin Airport to include its status as a secondary hub airport. In particular, support the provision of a second runway, improved terminal facilities and other infrastructure.
 
@@ -36,27 +36,27 @@ Landside access to Dublin Airport will be significantly enhanced by the provisio
 
 RPO 8.20: Spatial planning policies for areas located within the Public Safety Zones shall reflect the guidance set out in the ERM Report "Public Safety Zones, 2005" (or any update thereof) commissioned by the then Department of Transport and the Department of Environment, Heritage and Local Government, in assessing proposals for development falling within Airport Public Safety Zones.
 
-## **Regional Airports**
+## Regional Airports
 
 Ireland West-Knock and Shannon Airports proximity to the Midlands is recognised and have important tourism and enterprise development functions for the catchments they support.
 
-## **Sea Ports**
+## Sea Ports
 
-## **Dublin Port**
+## Dublin Port
 
 Dublin Port is the largest port in the Country handling almost 50% of all trade in Ireland and growth of 35.7% over the last five years. In 2018 there was a record throughput of 38 million gross tonnes, a 4.3% increase on 2016. Dublin Port is one of five major ports classified as Tier 1 / Tier 2 ports in National Port Policy and categorised as core / comprehensive ports in the EU's TEN-T network. Dublin Port is recognised in this RSES as a critical national facility; a key economic driver for the Region and the nation and an integral part of Dublin City, in line with the Dublin Port Masterplan 2040 (reviewed 2018).
 
 Ireland's port and shipping services play an important role as enablers of economic growth. Irish ports are critical infrastructure for international trade, with over 90% of our international trade moving by sea. Ports also serve as logistics and distribution hubs. The Region is home to the largest sea port in the country, Dublin Port, and also contains a number of regional ports of significance and smaller harbours. These include Arklow, Drogheda, Dundalk, Dún Laoghaire, Greenore, Howth, Wicklow and Warrenpoint in Northern Ireland.
 
-## **Regional Ports**
+## Regional Ports
 
 Given the nature and function of ports, combined with the location interfacing with the marine environment, there is potential for environmental conflict with the existing ecosystem. This sensitivity is further increased by the proximity of most of our Region's ports to designated sites. In order to minimise potential impacts on EU protected habitats, brownfield port developments which maximise the capacity of existing port sites should be prioritised over greenfield developments. The approach to port development in the Region shall adhere to the European Commission guidelines on the Implementation of the Birds and Habitats Directives in Estuaries and Coastal Zones.
 
 The regional ports are recognised in this RSES as important centres of economic activity, and the RSES seeks to protect and support the role of regional ports as economic drivers for the Region. This includes ports of regional significance located at Drogheda, Dundalk, Dún Laoghaire, Greenore and Wicklow as well as other regional ports at Arklow, Howth, and Warrenpoint in Northern Ireland.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Ports**
+## Ports
 
 As required by National Ports Policy (2013), a National Ports Capacity study has been commissioned which will assess the capacity of the national ports network. The maritime economy and its role as an enabler in effective regional development is discussed further in Chapter 6 Economy and Employment.
 

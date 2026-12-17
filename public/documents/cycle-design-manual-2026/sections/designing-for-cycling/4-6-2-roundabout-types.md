@@ -6,4 +6,4 @@ Mini-roundabouts have a flush or slightly raised central disc between 1 m and 4 
 
 ![Figure 4.127: Compact Roundabout, Railway Street, Navan, Co. Meath.](assets/p157-f01.webp)
 
-crossings can be at-grade priority, signal-controlled, or fully gradeseparated.
+crossings can be at-grade priority, signal-controlled, or fully grade-separated.

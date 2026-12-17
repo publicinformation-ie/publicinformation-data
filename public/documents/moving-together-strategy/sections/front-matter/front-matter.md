@@ -11,7 +11,7 @@ A Collaborative Approach to Systems Change in Transport
 ![](assets/p001-f04.webp)
 ![](assets/p002-f01.webp)
 
-### **Contents**
+### Contents
 
 | Minister's Foreword | 6 |
 | --- | --- |

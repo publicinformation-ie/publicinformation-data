@@ -2,7 +2,7 @@
 
 ![](assets/p231-f01.webp)
 
-## **CORE FEATURES**
+## CORE FEATURES
 
 - 1. Island width 2m minimum.
 - 2. Narrow roof bus shelter may be necessary on reduced width islands.

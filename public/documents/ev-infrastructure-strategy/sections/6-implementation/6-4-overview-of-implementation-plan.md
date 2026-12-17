@@ -10,9 +10,9 @@ As explained in Chapter 1, the strategy and Implementation Plan are part of a co
 
 The Implementation Plan includes actions and deliverables across the following categories:
 
-- M **National EV Charging Network Plan:** The focus of this framework is on producing a national EV-charging-infrastructure demand plan and a related demand-supply assessment based on the electricity grid's readiness to meet projected demand between 2023 and 2025. The framework will provide for the necessary standards, processes, metrics, and governance needed to create a structured process for planning, tracking, and communicating Ireland's progress under the AFIR regulations.
-- M **Schemes:** This section contains the planned deliverables for enabling the charging infrastructure schemes to be installed and go live.
-- M **Policy & Strategy:** This section of the plan includes deliverables and related milestones for delivering the necessary policies in support of the expansion of the EV charging infrastructure. These policies cover topics such as interoperability, accessibility, measures to improve ease of use for the customer, and governance of the implementation of the AFIR regulations in Ireland.
+- <sup>M</sup> **National EV Charging Network Plan:** The focus of this framework is on producing a national EV-charging-infrastructure demand plan and a related demand-supply assessment based on the electricity grid's readiness to meet projected demand between 2023 and 2025. The framework will provide for the necessary standards, processes, metrics, and governance needed to create a structured process for planning, tracking, and communicating Ireland's progress under the AFIR regulations.
+- <sup>M</sup> **Schemes:** This section contains the planned deliverables for enabling the charging infrastructure schemes to be installed and go live.
+- <sup>M</sup> **Policy & Strategy:** This section of the plan includes deliverables and related milestones for delivering the necessary policies in support of the expansion of the EV charging infrastructure. These policies cover topics such as interoperability, accessibility, measures to improve ease of use for the customer, and governance of the implementation of the AFIR regulations in Ireland.
 
 The outcomes of the Implementation Plan will be supported by complementary actions from other relevant national policies and strategies, and will support delivery of the Climate Action Plan goals.
 
@@ -24,27 +24,27 @@ The Implementation Plan will be reviewed on an annual basis up to 2025 to measur
 
 ![The Car Sharer](assets/p070-f01.webp)
 
-## **Key Moments - Caroline, the Car** **Sharer**
+## Key Moments - Caroline, the Car Sharer
 
 ![](assets/p070-f02.webp)
 
-#### **Motivation**
+#### Motivation
 
 Caroline is money savvy. She doesn't want the burden or expense of owning her own car. She prefers to cycle or take public transport where possible, but there are some journeys for which a car is essential. Car sharing is the perfect alternative.
 
-## **Background**
+## Background
 
 ![](assets/p070-f03.webp)
 
 Age Location Family Income Status
 
-#### **Usage**
+#### Usage
 
 28 Dublin Single Low
 
 Caroline typically relies on cycling or public transport. She uses the car a few times a year - mostly for going out to retail parks, for a weekend away, or for specific circumstances such as moving apartments.
 
-### **Travel Habits**
+### Travel Habits
 
 #### How Often Does She Travel?
 
@@ -52,7 +52,7 @@ Caroline typically relies on cycling or public transport. She uses the car a few
 
 She commutes to work 2-3 times a week and makes shorter local trips on days she works from home.
 
-#### **Support**
+#### Support
 
 Caroline needs to be able to get to and from the e-mobility hub easily via public transport. She is not familiar with the charging network, so needs easy-to-find information about where and how to charge.
 
@@ -66,7 +66,7 @@ Travelling to work, to meet friends in town, to the shops.
 
 Peak commuting times in the morning and the evening. Lunchtime trips when she works from home.
 
-#### **Activity**
+#### Activity
 
 As she doesn't have an at-home charger, she usually charges when out and about. Having destination charging at retail parks is ideal because she can do her shopping while her car charges.
 
@@ -80,7 +80,7 @@ I learned to drive when I lived at home and used my parents' car. But now I try 
 
 She is worried that she won't be able to find chargers or use them properly. She also needs to return the car with a full charge, and she will get fined if she doesn't.
 
-## **Customer Journey - The Car Sharer**
+## Customer Journey - The Car Sharer
 
 |  |  | Planning | | The Journey |  | The Way Home |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -90,7 +90,7 @@ She is worried that she won't be able to find chargers or use them properly. She
 
 ![The Taxi Driver](assets/p072-f01.webp)
 
-## **Key Moments - Tara, the Taxi** **Driver**
+## Key Moments - Tara, the Taxi Driver
 
 ![](assets/p072-f02.webp)
 
@@ -98,25 +98,25 @@ She is worried that she won't be able to find chargers or use them properly. She
 
 Tara has an at-home charger installed so that she always has a reliable place to charge. Having a full charge at the start of the night is essential.
 
-## **Background**
+## Background
 
 ![](assets/p072-f03.webp)
 
 Age Location Family Income Status
 
-#### **Usage**
+#### Usage
 
 55 Skibbereen, Married, Medium Cork 3 kids
 
 On a busy night out, Tara might need to quickly top up her charge and wants to be able to do so between bookings.
 
-### **Travel Habits**
+### Travel Habits
 
 How Often Does She Travel? Daily for work.
 
 ![](assets/p072-f04.webp)
 
-### **Support**
+### Support
 
 Journey Purpose
 Providing taxi journeys.
@@ -129,7 +129,7 @@ Tries to work during the day, but at busy periods she picks up a few night shift
 
 ![](assets/p072-f05.webp)
 
-#### **Activity**
+#### Activity
 
 Tara drives for work, and needs to take a break to rest, if possible, between bookings. She needs to have safe facilities to grab some food or take some calls.
 
@@ -142,7 +142,7 @@ I don't want to let anyone down because I don't have enough charge in my car to 
 
 She is worried about being stranded in a remote area with unhappy passengers. On any given night, she never knows what delays might come up or how long she'll be out for.
 
-## **Customer Experience – The Taxi Driver**
+## Customer Experience – The Taxi Driver
 
 |  | Planning | The First Journey - Going Out | |  | The Second Journey - Coming Home |
 | --- | --- | --- | --- | --- | --- |
@@ -160,7 +160,7 @@ She is worried about being stranded in a remote area with unhappy passengers. On
 
 Ruairí typically commutes by bus to Dublin for work. Occasionally, he needs to get home early to be able to bring his daughter to camogie training. On those days, he drives to make sure he will get home on time.
 
-## **Background**
+## Background
 
 ![](assets/p074-f03.webp)
 
@@ -170,11 +170,11 @@ Ruairí typically commutes by bus to Dublin for work. Occasionally, he needs to 
 |  | Cavan | Dad, 1 |  |
 |  |  | daughter |  |
 
-#### **Usage**
+#### Usage
 
 He usually drives to work twice a week and either works from home or takes the bus on days where he doesn't need to be home early.
 
-### **Travel Habits**
+### Travel Habits
 
 How Often Does He Travel?
 
@@ -182,7 +182,7 @@ How Often Does He Travel?
 
 Daily, usually at peak travel times.
 
-### **Support**
+### Support
 
 Journey Purpose
 
@@ -196,7 +196,7 @@ Usually at peak travel times in the morning and the evening.
 
 ![](assets/p074-f05.webp)
 
-## **Activity**
+## Activity
 
 Destination charging is really important to Ruairí. He spends enough time on the road and doesn't want to spend extra time away from home while waiting for his car to charge.
 
@@ -206,11 +206,11 @@ My commute is quite long but I want to be there for my daughter after work and n
 
 ![](assets/p074-f07.webp)
 
-#### **Concerns**
+#### Concerns
 
 He is worried about not being around in the evenings for his daughter and running out of charge on his commute.
 
-## **Customer Journey - The Rural Commuter**
+## Customer Journey - The Rural Commuter
 
 |  | Leaving in the Morning | | Arriving to Work | | On the Way Home | |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -224,15 +224,15 @@ He is worried about not being around in the evenings for his daughter and runnin
 
 ![](assets/p076-f02.webp)
 
-#### **Motivation**
+#### Motivation
 
 Growing up in a rural area, Anna has always wanted to be independent in her travel. She recently purchased her first EV so that she can visit her family home in the countryside or go for spontaneous trips with friends.
 
 ![](assets/p076-f03.webp)
 
-## **Background**
+## Background
 
-### **Usage**
+### Usage
 
 | Age | Location | Family Status | Income |
 | --- | --- | --- | --- |
@@ -242,9 +242,9 @@ Anna lives in a residential development with shared parking facilities. Anna usu
 
 ![](assets/p076-f04.webp)
 
-#### **Travel Habits**
+#### Travel Habits
 
-#### **Support**
+#### Support
 
 How Often Does She Travel?
 
@@ -262,9 +262,9 @@ Work, shops, visiting friends, weekend activities
 
 Usually peak travel times in the morning and the evening. Weekends out to the countryside.
 
-#### **Activity**
+#### Activity
 
-As most of Anna's trips are at the weekend or are spontaneous, Anna likes to avail of athome charging so that she isn't wasting her limited travel time at a forecourt, waiting for the car to charge.
+As most of Anna's trips are at the weekend or are spontaneous, Anna likes to avail of at-home charging so that she isn't wasting her limited travel time at a forecourt, waiting for the car to charge.
 
 ![](assets/p076-f06.webp)
 ![](assets/p076-f07.webp)
@@ -275,7 +275,7 @@ I don't use my car every day, but when I do need to, I want to have a good charg
 
 Anna is worried about having to queue excessively, as there are limited chargers in her apartment complex. There are some residents who hog the chargers, which seem to always be in use.
 
-## **Customer Journey - The Apartment Dweller**
+## Customer Journey - The Apartment Dweller
 
 |  |  | Saturday Afternoon | Saturday Evening |
 | --- | --- | --- | --- |
@@ -299,9 +299,9 @@ Mike drives a HGV for work. At night, it's parked up in a depot, so he doesn't h
 
 ![](assets/p078-f03.webp)
 
-## **Background**
+## Background
 
-### **Usage**
+### Usage
 
 Age Location Family Income Status
 
@@ -315,7 +315,7 @@ children
 
 ![](assets/p078-f04.webp)
 
-#### **Support**
+#### Support
 
 How Often Does He Travel?
 
@@ -333,7 +333,7 @@ Peak travel times.
 
 ![](assets/p078-f05.webp)
 
-#### **Activity**
+#### Activity
 
 At charging stations, Mike would like to be able to take a break, rest, and eat while he tops up the charge on his lorry.
 
@@ -419,7 +419,7 @@ Customer Journey – The HGV Driver
 
 Rachel has an EV that she uses for small trips around town. She mainly goes to the shops, to visit family, and to medical appointments. She doesn't have a driveway, so she relies on neighbourhood or destination charging.
 
-## **Background**
+## Background
 
 ![](assets/p080-f03.webp)
 
@@ -430,7 +430,7 @@ Age Location Family Income Status
 
 Rachel needs to use chargers which meet her accessibility requirements. For example, there needs to be space around the car so that she can move comfortably with her wheelchair.
 
-#### **Travel Habits**
+#### Travel Habits
 
 How Often Does She Travel?
 
@@ -438,7 +438,7 @@ How Often Does She Travel?
 
 Once or twice a week.
 
-#### **Support**
+#### Support
 
 #### Journey Purpose
 
@@ -452,20 +452,20 @@ Early afternoons.
 
 ![](assets/p080-f05.webp)
 
-#### **Activity**
+#### Activity
 
 If the neighbourhood charger isn't available, Rachel usually charges at her destination - whether it's at the doctor's office or the supermarket.
 
 ![](assets/p080-f06.webp)
 ![](assets/p080-f07.webp)
 
-#### **Concerns**
+#### Concerns
 
 It's so frustrating when I can't tell if the charge point will be accessible when I get there – it makes me anxious about my journey.
 
 She is worried about not knowing how much charge is left in her car. As well as this, she gets anxious about not knowing what to expect when she gets to a charger: will there be an accessible spot and will there be enough signage to help her find it?
 
-## **Customer Journey – The Retired Urban Dweller**
+## Customer Journey – The Retired Urban Dweller
 
 |  | Planning | | | | Charging | The Way Home |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -475,15 +475,15 @@ She is worried about not knowing how much charge is left in her car. As well as 
 
 ![The Tourist Family](assets/p082-f01.webp)
 
-## **Key Moments - The Jacksons,** **Tourist Family**
+## Key Moments - The Jacksons, Tourist Family
 
 ![](assets/p082-f02.webp)
 
-#### **Motivation**
+#### Motivation
 
 John and his wife Janet are very conscious of the environment and the impact they have. However, having two small kids can sometimes make it difficult to choose the most sustainable option. Convenience now has to come first.
 
-## **Background**
+## Background
 
 ![](assets/p082-f03.webp)
 
@@ -495,13 +495,13 @@ Age Location Family Income Status
 
 Driving around the Wild Atlantic Way for 10 days. They are going to see different scenic routes and spots along the way.
 
-#### **Travel Habits**
+#### Travel Habits
 
 ![](assets/p082-f04.webp)
 
 ### How Often Do They Travel?
 
-#### **Support**
+#### Support
 
 They are driving every day during their trip.
 
@@ -515,7 +515,7 @@ Travelling to scenic sites, to local towns, and to their accommodation.
 
 #### When Do They Travel?
 
-#### **Activity**
+#### Activity
 
 Throughout the day, but mostly in the morning.
 
@@ -530,7 +530,7 @@ We have always wanted to camp along the west coast of Ireland as a family. With 
 
 They aren't too familiar with the system here, so they are worried about not being able to find a charger if their first choice isn't available.
 
-## **Customer Journey - The Tourist Family**
+## Customer Journey - The Tourist Family
 
 |  |  | Planning |  | The Journey |  | Charging |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -540,15 +540,15 @@ They aren't too familiar with the system here, so they are worried about not bei
 
 ![](assets/p084-f01.webp)
 
-## **What is an EV Charge Point?**
+## What is an EV Charge Point?
 
-**At its simplest, an electric vehicle charging point is a piece of interface equipment that**  **connects a single electric vehicle to an electricity supply, allowing the vehicle's battery to be**  **charged****89. This battery provides the power to propel the vehicle, which can be fully electric**  **or a plug-in hybrid90****. The term 'charge point' is often used interchangeably with 'charging**  **point'.**
+**At its simplest, an electric vehicle charging point is a piece of interface equipment that connects a single electric vehicle to an electricity supply, allowing the vehicle's battery to be charged89. This battery provides the power to propel the vehicle, which can be fully electric or a plug-in hybrid<sup>90</sup>. The term 'charge point' is often used interchangeably with 'charging point'.**
 
 Charging points can be stand-alone interfaces (as is the case with most home charge points) or can be arranged in various combinations or clusters at particular locations. These combined charging points form hubs where more than one electric vehicle can charge at a time.
 
 the electricity supplied to the charge point can be drawn from conventional domestic supply arrangements, or whether a higher connective capacity is required.
 
-## **How Does EV Charging Work?**
+## How Does EV Charging Work?
 
 To charge an EV, the vehicle is parked and attached to the charging point connection or socket by a charge point cable.
 
@@ -558,13 +558,13 @@ EV charge points generally fall into two categories: standard charging and fast 
 
 ![Figure B1: AC vs DC charging89 https://www.seai.ie/technologies/electric-vehicles/what-is-an-electric-vehicle/, accessed 09/02/2022.](assets/p085-f01.webp)
 
-When EV technologies were at an early stage, different manufacturers developed different types of connection points and sockets. This meant that vehicle owners had limited options when it came to where and how they could charge their EVs. As the EV market has developed, standard, interoperable connection points have become more common, particularly in the EU91.
+When EV technologies were at an early stage, different manufacturers developed different types of connection points and sockets. This meant that vehicle owners had limited options when it came to where and how they could charge their EVs. As the EV market has developed, standard, interoperable connection points have become more common, particularly in the EU<sup>91</sup>.
 
 With more standardised connection points and charge point sockets, EV charging is now mainly differentiated by power and vehicle battery capacity. Another key factor is whether
 
-90 The EU's Alternative Fuels Infrastructure Directive (2014/94/EU; currently in force and undergoing revision) expands this definition to also include an interface that is capable of 'exchanging a battery of one electric vehicle at a time', i.e. battery-swap technology. This battery-swap charging point is not currently included in this strategy. This may change in future iterations of the strategy as battery swap technology becomes more widely available and more commercially feasible. Electric vehicles are also defined as set out in the Alternative Fuels Infrastructure Directive.
+<sup>90</sup> The EU's Alternative Fuels Infrastructure Directive (2014/94/EU; currently in force and undergoing revision) expands this definition to also include an interface that is capable of 'exchanging a battery of one electric vehicle at a time', i.e. battery-swap technology. This battery-swap charging point is not currently included in this strategy. This may change in future iterations of the strategy as battery swap technology becomes more widely available and more commercially feasible. Electric vehicles are also defined as set out in the Alternative Fuels Infrastructure Directive.
 
-91 Annex II of the Alternative Fuels Infrastructure Directive requires that normal-power and high-power AC recharging points be supplied with socket outlets or vehicle connectors of Type 2 as described in standard EN 62196-2:2017. Direct current high-power charging points are to be equipped with connectors of the combined charging system 'Combo 2' as described in standard EN 62196-3:2014; see also ECA (2021) Infrastructure for charging electric vehicles, special report, p. 24.
+<sup>91</sup> Annex II of the Alternative Fuels Infrastructure Directive requires that normal-power and high-power AC recharging points be supplied with socket outlets or vehicle connectors of Type 2 as described in standard EN 62196-2:2017. Direct current high-power charging points are to be equipped with connectors of the combined charging system 'Combo 2' as described in standard EN 62196-3:2014; see also ECA (2021) Infrastructure for charging electric vehicles, special report, p. 24.
 
 #### Alternating Current (AC)
 
@@ -591,21 +591,21 @@ The power level (in kW) of a charge point indicates the maximum amount of energy
 
 ![](assets/p086-f01.webp)
 
-given charge level on commencement of charge, the battery cooling system, etc. Also, with top-up charging (particularly when using higher-powered fast charge points), EV users often do not need to fully charge their EVs. Instead, they can plug in and charge the battery just enough to get them to their destinations92.
+given charge level on commencement of charge, the battery cooling system, etc. Also, with top-up charging (particularly when using higher-powered fast charge points), EV users often do not need to fully charge their EVs. Instead, they can plug in and charge the battery just enough to get them to their destinations<sup>92</sup>.
 
 the most effective types of charge points are the lower wattage 7 kW-11 kW charge points that work best over longer charging timeframes, such as overnight. AC charge points also tend to be more compact in size, meaning that they fit better in domestic contexts where space for charging infrastructure may be limited.
 
-AC electricity can be used by all speeds of charge points, while DC electricity can only be used by fast or high-powered charge points. In most residential areas, single-phase AC electrical power supplies are most common, as this type of supply system is suited to relatively low electrical loads (such as lighting and heating), with a few large electric motors. For larger industrial or commercial buildings, a higher-power three-phase AC system is often used. The type of available AC supply determines the type of charge point that can be installed, as charge points that supply electricity significantly above 7 kW (such as 11 kW to 22 kW) generally require a three-phase AC supply93.
+AC electricity can be used by all speeds of charge points, while DC electricity can only be used by fast or high-powered charge points. In most residential areas, single-phase AC electrical power supplies are most common, as this type of supply system is suited to relatively low electrical loads (such as lighting and heating), with a few large electric motors. For larger industrial or commercial buildings, a higher-power three-phase AC system is often used. The type of available AC supply determines the type of charge point that can be installed, as charge points that supply electricity significantly above 7 kW (such as 11 kW to 22 kW) generally require a three-phase AC supply<sup>93</sup>.
 
-## **Types of Connectors**
+## Types of Connectors
 
-EVs also have different types of connectors for different speeds of charge94, and can only be plugged in to charge points with the same type of connector unless an adaptor is used.
+EVs also have different types of connectors for different speeds of charge<sup>94</sup>, and can only be plugged in to charge points with the same type of connector unless an adaptor is used.
 
 **Type 2 connectors:** For AC charging (standard/ fast), European EVs typically use a Type 2 connector. Type 2 connector technologies are more common in newer EVs, and the use of this charge point type has been supported as a way to achieve standardised, interoperable charging across the EU.
 
 Additionally, most electric cars currently on the market are either unable to accommodate more than c. 7 kW on a single-phase AC supply, or (if they can take higher AC charges of up to 11 kW) have been designed so that if a single-phase AC electricity supply is involved, they will not charge above 7 kW. This means that in residential areas,
 
-**Combined Charging Standard (CCS) or**  **CHAdeMO connector types:** Some charging stations contain more than one connector type (e.g. both CCS and CHAdeMO), allowing the charging of a range of different EV models. In practice, this means that most EVs will be able to use most publicly-accessible charge points.
+**Combined Charging Standard (CCS) or CHAdeMO connector types:** Some charging stations contain more than one connector type (e.g. both CCS and CHAdeMO), allowing the charging of a range of different EV models. In practice, this means that most EVs will be able to use most publicly-accessible charge points.
 
 ![Figure B2: Typical European connectors](assets/p087-f01.webp)
 ![](assets/p087-f02.webp)
@@ -623,104 +623,20 @@ This connector is used to charge Nissan Leaf and Mitsubishi vehicles.
 
 Type 2 is the connector found at all standard chargers. The AC43 connector is used to charge EVs such as the Renault Zoe.
 
-92 For example, instead of using a fast charge point to fully charge the battery in c. 50 minutes, it might be enough to charge up to 80% in maybe 30-40 minutes. The speed and level of charge varies from EV model to EV model, but an average new EV would generally take c. an hour to charge on a 50 kW fast charge point. Electric Ireland suggest that 'For a 40 kW battery, a typical 7 kW home charging station will charge an electric car from 0-100% over the course of around 3-5 hours'.
+<sup>92</sup> For example, instead of using a fast charge point to fully charge the battery in c. 50 minutes, it might be enough to charge up to 80% in maybe 30-40 minutes. The speed and level of charge varies from EV model to EV model, but an average new EV would generally take c. an hour to charge on a 50 kW fast charge point. Electric Ireland suggest that 'For a 40 kW battery, a typical 7 kW home charging station will charge an electric car from 0-100% over the course of around 3-5 hours'.
 
-93 https://www.ukfrs.com/promos/17145, accessed 09/03/2022. https://www.smarthomecharge.co.uk/guides/22kw-three-phase-charging-is-itworth-it/, accessed 09/03/2022. https://www.which.co.uk/news/2021/03/5-problems-with-electric-car-charging-and-how-to-fix-them/, accessed 09/03/2022.
+<sup>93</sup> https://www.ukfrs.com/promos/17145, accessed 09/03/2022. https://www.smarthomecharge.co.uk/guides/22kw-three-phase-charging-is-itworth-it/, accessed 09/03/2022. https://www.which.co.uk/news/2021/03/5-problems-with-electric-car-charging-and-how-to-fix-them/, accessed 09/03/2022.
 
-94 Gov. UK (2021) Electric vehicle charging market study: final report, p. 20
+<sup>94</sup> Gov. UK (2021) Electric vehicle charging market study: final report, p. 20
 
 | Notes |  |
 | --- | --- |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 
 | Notes |  |  |
 | --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 
 | Notes |  |
 | --- | --- |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 
 ![](assets/p092-f01.webp)
 ![](assets/p092-f02.webp)

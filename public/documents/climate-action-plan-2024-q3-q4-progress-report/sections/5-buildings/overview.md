@@ -1,6 +1,6 @@
 # Buildings
 
-## **5** **Buildings**
+## 5 Buildings
 
 In total, 11% of Ireland's emissions in 2023 came from Buildings (mostly residential buildings). The sector has seen GHG reductions of approximately 7% since 2022. Several factors can influence annual emissions from buildings including energy prices, yearly temperatures, energy efficiency measures, fuel switching, and remote working.
 
@@ -37,7 +37,7 @@ The EPA's 2024 State of the Environment report commends significant progress in 
 
 Q1
 
-### **Legacy CAP23 Actions**
+### Legacy CAP23 Actions
 
 - 6,000 free energy upgrades provided by SEAI for lower income households
 - Delivery of low-cost finance for home retrofit
@@ -78,13 +78,13 @@ Completed on Time
 
 Delayed
 
-### **Buildings** **–** **Completed** **CAP24 Q3 Action**
+### Buildings – Completed CAP24 Q3 Action
 
 **Did you know?** Under BE/24/22, the Department of Education was charged with rolling out a pilot programme of solar panel provision in schools, with the goal of installing solar panels in c.1,000 schools by the end of Q3. This was achieved, marking an important milestone in the generation of renewable electricity across the Irish school network. This helps to reduce emissions nationwide, lessen energy running costs in schools buildings and provides security of energy supply.
 
 **What's new?** The Schools PV Programme launched in November 2023. As part of the programme's first phase, over 1,120 schools have received funding approval for PV panel installations, with almost 1,030 installations completed to date. In November 2024, the second phase launched, extending the scheme to all remaining eligible schools, with 2,189 schools now approved to proceed to tender and 755 of those so far approved for funding and 17 confirmed installations to date. The programme is an important part of the public sector leading by example in climate action and providing opportunities to inspire other local business, households and community centres to take part in the energy transition.
 
-#### **Buildings** **–** **Delayed CAP24 Q4 Action**
+### Buildings – Delayed CAP24 Q4 Action
 
 **Did you know?** Under BE/24/1, DHLGH were due to develop regulations and procedures to effectively ban fossil fuel boilers in new dwellings and those undergoing major renovation. While fossil fuel boilers have been effectively phased out for new dwellings because of Nearly Zero Energy Building (NZEB) performance requirements already in place, delays were encountered in finalising regulations pertinent to renovations. A public consultation on this aspect commenced in December and will lead to an amendment to relevant Technical Guidance Documents in Q1 2025.
 

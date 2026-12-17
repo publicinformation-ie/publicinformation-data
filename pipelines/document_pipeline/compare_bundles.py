@@ -174,14 +174,33 @@ def _entry_slug(entry, slugs):
 
 
 _CLEANUP_KEYS = ("empty_paragraphs", "empty_tables", "empty_list_items", "empty_lists",
-                 "empty_figures", "escaped_markup_repairs", "captions_bound")
+                 "empty_figures", "escaped_markup_repairs", "captions_bound",
+                 "inline_merges", "empty_table_rows", "cell_spans_trimmed",
+                 "footnote_markers_restored", "footnote_markers_skipped", "hyphens_restored",
+                 "tables_joined", "footnotes_moved", "headings_renumbered",
+                 "continuation_rows_merged", "key_ids_normalised", "prose_ids_normalised",
+                 "status_glyphs_replaced", "unmapped_status_glyphs", "kpi_cells_ambiguous")
 _EMPTY_ARTEFACT_COUNTERS = {"paragraph": "empty_paragraphs", "table": "empty_tables",
+                            "table_row": "empty_table_rows",
                             "list_item": "empty_list_items", "list": "empty_lists",
                             "figure": "empty_figures"}
 _CLEANUP_ERROR_KEYS = {
     "EmptyArtefactRemoved": None,  # split by context.artefact below
     "EscapedMarkupRepaired": "escaped_markup_repairs",
     "CaptionBound": "captions_bound",
+    "InlineMarkupMerged": "inline_merges",
+    "CellSpanTrimmed": "cell_spans_trimmed",
+    "FootnoteMarkerRestored": "footnote_markers_restored",
+    "FootnoteMarkerSkipped": "footnote_markers_skipped",
+    "HyphenRestored": "hyphens_restored",
+    "TableJoined": "tables_joined",
+    "FootnoteMoved": "footnotes_moved",
+    "HeadingRenumbered": "headings_renumbered",
+    "ContinuationRowMerged": "continuation_rows_merged",
+    "StatusGlyphReplaced": "status_glyphs_replaced",
+    "UnmappedStatusGlyph": "unmapped_status_glyphs",
+    "KpiCellAmbiguous": "kpi_cells_ambiguous",
+    "ActionIdNormalised": "key_ids_normalised",  # prose variant split by context.where
 }
 
 
@@ -192,7 +211,7 @@ def _errors_for(entries, slug, slugs, threshold=None, recall=None, cleanup=None)
     otherwise counts are summed from the cleanup error entries."""
     threshold = recall_threshold() if threshold is None else threshold
     out: dict[str, Any] = {"by_type": {}, "recall_min": None, "recall_pages": 0, "recall_below": 0,
-                           "gaps": [], "image_loss_pages": [], "accepted_image_loss_pages": [],
+                           "gaps": [], "recall_lowered": [], "image_loss_pages": [], "accepted_image_loss_pages": [],
                            "html_cleanup": {k: 0 for k in _CLEANUP_KEYS}}
     if entries is None:
         return None
@@ -215,6 +234,11 @@ def _errors_for(entries, slug, slugs, threshold=None, recall=None, cleanup=None)
             out["recall_min"] = r if out["recall_min"] is None else min(out["recall_min"], r)
             if r < threshold:
                 out["recall_below"] += 1
+        if t == "RepairLowersRecall" and "page" in ctx:
+            out["recall_lowered"].append({"page": ctx["page"],
+                                          "before": ctx.get("recall_before"),
+                                          "after": ctx.get("recall_after"),
+                                          "repairs": ctx.get("repairs") or []})
         if t == "CoverageGap" and "page" in ctx:
             out["gaps"].append(ctx["page"])
         if t == "ImageLoss" and "page" in ctx:
@@ -225,6 +249,8 @@ def _errors_for(entries, slug, slugs, threshold=None, recall=None, cleanup=None)
             ckey = _CLEANUP_ERROR_KEYS[t]
             if ckey is None:
                 ckey = _EMPTY_ARTEFACT_COUNTERS.get(ctx.get("artefact"), "empty_paragraphs")
+            elif t == "ActionIdNormalised" and ctx.get("where") == "prose":
+                ckey = "prose_ids_normalised"
             out["html_cleanup"][ckey] += count
     out["image_loss_pages"] = sorted(set(out["image_loss_pages"]))
     out["accepted_image_loss_pages"] = sorted(set(out["accepted_image_loss_pages"]))
@@ -322,6 +348,14 @@ def render_markdown(report):
                      f"{hc.get('empty_list_items', 0)}, empty lists {hc.get('empty_lists', 0)}, "
                      f"empty figures {hc.get('empty_figures', 0)}, escaped-markup repairs "
                      f"{hc['escaped_markup_repairs']}, captions bound {hc['captions_bound']}")
+            L.append("- Text repairs (candidate): "
+                     + ", ".join(f"{k.replace('_', ' ')} {hc.get(k, 0)}" for k in _CLEANUP_KEYS[7:]))
+            if e["recall_lowered"]:
+                L.append("- Pages whose recall went down with repairs on (blocking): "
+                         + "; ".join(f"p.{x['page']} {_cell(x['before'])} -> {_cell(x['after'])}"
+                                     for x in e["recall_lowered"]))
+            else:
+                L.append("- Pages whose recall went down with repairs on: none")
         keys = sorted(set(p["word_counts"]) | set(c["word_counts"]))
         if keys:
             L += ["", "| Section | Words old | Words new |", "|---|---|---|"]

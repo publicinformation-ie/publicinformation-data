@@ -1,12 +1,12 @@
 # Front Matter
 
-## **Eastern & Midland Regional Assembly**
+## Eastern & Midland Regional Assembly
 
 ![](assets/p001-f01.webp)
 ![](assets/p001-f02.webp)
 ![](assets/p001-f03.webp)
 
-## **Contents**
+## Contents
 
 **CHAPTER 4:**
 
@@ -54,15 +54,13 @@
 |  |  | 6.7 Capacity Building: Bidding capacity, Shared | - |
 |  |  | evidence base, future proof, and anticipating |  |
 |  |  | economic structural changes | .148 |
-|  |  |  |  |
 
 **CHAPTER 10:**
 
 **CHAPTER 7:**
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
 | Env | vironment and Climate | 150 | Infrastructu | ire | 218 |
+| --- | --- | --- | --- | --- | --- |
 | 7.1 | Introduction | 150 | 10.1 Introduct | ion | 218 |
 | 7.2 | Integrated Land and Marine Planning | 152 | 10.2 Sustainal | ole Management of Water | 219 |
 | 7.3 | A Clean and Healthy Environment | 155 | 10.3 Energy |  | 224 |
@@ -100,7 +98,7 @@
 |  |  |  | Appendix H | List of Flood Relief Schemes to be advanced in initial phase to design and construction |  |
 |  |  |  | Appendix I | List of Regional Policy Objecti | ves |
 
-### **Director's Foreword**
+### Director's Foreword
 
 A Regional Spatial and Economic Strategy (RSES) is a strategic plan and investment framework to shape future growth and to better manage regional planning and economic development throughout the Region. It identifies regional assets, opportunities and pressures and provides appropriate policy responses in the form of Regional Policy Objectives.
 

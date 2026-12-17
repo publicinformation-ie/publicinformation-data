@@ -13,11 +13,11 @@ available in Western Europe.
 - **Journey times** are often uncompetitive with car journey times on most intercity routes.
 - **Service frequencies** are less than one train per hour between all seven key cities, except for Dublin – Cork.
 - **Connectivity** limitations between the South/West and North/East sections of the rail network (focused on Heuston and Connolly stations) means it can be difficult to travel directly between Belfast and Derry ~ Londonderry on one side and Cork, Galway, Waterford, and Limerick on the other by rail.
-- Feedback from the initial public consultation that there is an aspiration from the public to improve the **quality**  **of service** provided by current intercity services. Some aspects of the railway that drive service quality are addressed in this section (e.g., speed and service frequency), while others are considered in the "**Customer**  **Experience**" section below (e.g., on board experience).
+- Feedback from the initial public consultation that there is an aspiration from the public to improve the **quality of service** provided by current intercity services. Some aspects of the railway that drive service quality are addressed in this section (e.g., speed and service frequency), while others are considered in the "**Customer Experience**" section below (e.g., on board experience).
 
-Evidence from Great Britain and Europe suggests that to achieve an average speed of 120 km/h, **intercity** **rail services**  **need to operate at speeds of up to**  **200km/h** **(125mph)**. This ensures that, even when allowing for stops, waiting times, and interchange times, the railway delivers a faster journey than the car.
+Evidence from Great Britain and Europe suggests that to achieve an average speed of 120 km/h, **intercity rail services need to operate at speeds of up to 200km/h (125mph)**. This ensures that, even when allowing for stops, waiting times, and interchange times, the railway delivers a faster journey than the car.
 
-Significant upgrades to **signalling**, **track**  **condition**, **level crossings**, and **rolling**  **stock** will be needed across the island's rail network to achieve a 200km/h railway. It may be possible to deliver some of these enhancements through Iarnród Éireann and Translink's existing asset renewals programmes.
+Significant upgrades to **signalling**, **track condition**, **level crossings**, and **rolling stock** will be needed across the island's rail network to achieve a 200km/h railway. It may be possible to deliver some of these enhancements through Iarnród Éireann and Translink's existing asset renewals programmes.
 
 ### High Speed Rail
 
@@ -29,13 +29,13 @@ While this scenario could deliver transformational improvements in journey times
 
 Furthermore, developing a large new rail network would likely have a significant adverse impact on the natural environment and would risk generating more carbon through construction than would be offset through attracting more demand to the railways.
 
-To better connect northern and eastern parts of the island to the South and West, the Review recommends a long-term intervention that **transforms east–west**  **connectivity** between Heuston and the Dublin – Belfast corridor, with interchange stations in Dublin City Centre, should also be considered. The concept for an eastwest tunnel in Dublin has been studied extensively in the past, largely in the context of an expanding DART or Dublin mass transit system. It has been cited in several strategic documents in the past by both the National Transport Authority and Iarnród Éireann.
+To better connect northern and eastern parts of the island to the South and West, the Review recommends a long-term intervention that **transforms east–west connectivity** between Heuston and the Dublin – Belfast corridor, with interchange stations in Dublin City Centre, should also be considered. The concept for an east-west tunnel in Dublin has been studied extensively in the past, largely in the context of an expanding DART or Dublin mass transit system. It has been cited in several strategic documents in the past by both the National Transport Authority and Iarnród Éireann.
 
 This is not to say new intercity railways should be ruled out – indeed, the evidence suggests a mix of online and offline improvements will be needed to deliver the Goals and Objectives of this Review.
 
 ### Service frequencies
 
-In the short term, some frequency enhancements can be delivered with existing infrastructure thanks to the planned procurement of additional rolling stock. However, to achieve a step change in frequencies and operating performance, it will be necessary to **add capacity** on sections of the rail network where there is a high level of conflict between intercity, freight and local commuter rail services. This is particularly relevant on busy sections of the railway on the approaches to Dublin and Belfast, and on singletracked sections of the railway such as Portarlington – Athlone.
+In the short term, some frequency enhancements can be delivered with existing infrastructure thanks to the planned procurement of additional rolling stock. However, to achieve a step change in frequencies and operating performance, it will be necessary to **add capacity** on sections of the rail network where there is a high level of conflict between intercity, freight and local commuter rail services. This is particularly relevant on busy sections of the railway on the approaches to Dublin and Belfast, and on single-tracked sections of the railway such as Portarlington – Athlone.
 
 The development of such a solution will obviously need to be aligned with the development of the rail network within the Greater Dublin Area generally. The Transport Strategy for the Greater Dublin Area 2022 to 2042 proposes to protect and preserve an alignment for a cross-Dublin tunnel for delivery post 2042, and it is recommended that any such proposal considers fully the implications of this Review for the tunnel's alignment, functionality, and delivery.
 
@@ -45,11 +45,11 @@ Most capacity can be delivered by building **additional track**, upgrading **jun
 
 ### Cross-island connectivity
 
-In the longer term, and in line with the Review's goals of improving all-island connectivity between the major cities, consideration will be required as to the optimal solution for **cross-Dublin**  **services**.
+In the longer term, and in line with the Review's goals of improving all-island connectivity between the major cities, consideration will be required as to the optimal solution for **cross-Dublin services**.
 
-## **Recommendations**
+## Recommendations
 
-- **Upgrade** **the core intercity railway**  **network to line** **speeds of up to**  **200km/h** **(125mph)** **by:** **5**
+- **Upgrade the core intercity railway network to line speeds of up to 200km/h (125mph) by: 5**
   - o Upgrading the condition and strength of straight sections of track.
   - o Realigning some sections of the railway where steep curves and level crossings currently force trains to reduce speeds.
   - o Providing capacity to segregate intercity and regional services from other services on busier sections of the railway, which could include loops on busy sections to accommodate growth while longer term solutions are developed.
@@ -57,9 +57,9 @@ In the longer term, and in line with the Review's goals of improving all-island 
 
 The Review has considered the costs and benefits of potential solutions to the alignment and capacity constraints outlined above, as well as their impact on the environment. This work has informed the recommendations set out below.
 
-In summary, to deliver a world-class allisland intercity railway that meets the Goals and Objectives of this Review, governments in both jurisdictions should develop plans to:
+In summary, to deliver a world-class all-island intercity railway that meets the Goals and Objectives of this Review, governments in both jurisdictions should develop plans to:
 
-• **Upgrade the cross-country rail**  **network to a dual-track railway** **(and**  **four-tracks in places)** **and increase**  **intercity service frequencies**. **4**
+• **Upgrade the cross-country rail network to a dual-track railway (and four-tracks in places) and increase intercity service frequencies**. **4**
 
 ● This would involve dual-tracking the railway between Portarlington – Athlone, Kildare – Kilkenny, and Maynooth – Mullingar and four-tracking Connolly/Spencer Dock – Clongriffin.
 
@@ -67,15 +67,15 @@ In summary, to deliver a world-class allisland intercity railway that meets the 
 
 ![](assets/p055-f01.webp)
 
-## **Recommendations (Continued)**
+## Recommendations (Continued)
 
 - This railway would be shorter than a four-tracked solution, deliver faster journey times, require fewer significant crossings, require less land and property acquisition, generate less disruption to existing services during construction, and would have a more limited impact on the environment.
-- o **Portarlington/Kildare –** **Hazelhatch:** This railway is also expected to become busy as the commuter market to the South West of Dublin grows. It should be feasible to four-track the corridor as far as Portarlington but doing so would have some impact on towns on the route and would involve building tracks through the Curragh. An alternative option could be to build a new alignment from Hazelhatch to Portarlington (with a spur to the Waterford line) that avoids the Curragh. This route would be shorter and could deliver faster journeys.
+- o **Portarlington/Kildare – Hazelhatch:** This railway is also expected to become busy as the commuter market to the South West of Dublin grows. It should be feasible to four-track the corridor as far as Portarlington but doing so would have some impact on towns on the route and would involve building tracks through the Curragh. An alternative option could be to build a new alignment from Hazelhatch to Portarlington (with a spur to the Waterford line) that avoids the Curragh. This route would be shorter and could deliver faster journeys.
 - **Develop a cross-Dublin solution**. An east-west railway from Heuston to Spencer Dock could deliver transformational improvements in cross-island connectivity if combined with improvements north of Connolly. **7**
 
-- **Develop short sections of new**  **railways on congested corridors.** There are three sections of the network that are likely to require a four-tracking or new rail alignment solution to accommodate conflicting demands for capacity and deliver a 200 km/h railway. These three sections are: **6**
-  - o **Belfast –** **Lisburn –** **Newry:** The existing railway between Newry and Belfast has significant constraints due to its alignment, level crossings, and limited space to add capacity between Lisburn and Belfast. A new railway could deliver significant journey time and capacity benefits for this corridor.
-  - o **Dublin –** **Drogheda:** This railway is expected to become busier when the DART network is extended to Drogheda MacBride. While it is probably technically feasible to four-track this railway – notably between Connolly and Malahide – four-tracking some sections may result in a significant adverse effect on the integrity of several Special Protection Areas and potentially the waterfronts of Malahide and Balbriggan. An alternative approach could be to build a new railway from Drogheda to Clongriffin following the M1 corridor.
+- **Develop short sections of new railways on congested corridors.** There are three sections of the network that are likely to require a four-tracking or new rail alignment solution to accommodate conflicting demands for capacity and deliver a 200 km/h railway. These three sections are: **6**
+  - o **Belfast – Lisburn – Newry:** The existing railway between Newry and Belfast has significant constraints due to its alignment, level crossings, and limited space to add capacity between Lisburn and Belfast. A new railway could deliver significant journey time and capacity benefits for this corridor.
+  - o **Dublin – Drogheda:** This railway is expected to become busier when the DART network is extended to Drogheda MacBride. While it is probably technically feasible to four-track this railway – notably between Connolly and Malahide – four-tracking some sections may result in a significant adverse effect on the integrity of several Special Protection Areas and potentially the waterfronts of Malahide and Balbriggan. An alternative approach could be to build a new railway from Drogheda to Clongriffin following the M1 corridor.
 
 A map illustrating the interventions that are likely needed to deliver a fast, frequent, and high-quality intercity railway service is shown in Figure 10.
 
@@ -88,7 +88,7 @@ A map illustrating the interventions that are likely needed to deliver a fast, f
 
 This aims to reduce travel time to under one hour between each major city pair, increase the accessibility of regional cities, and enable them to play a stronger role in the economy.
 
-This programme of investment has included delivering Denmark's first highspeed railway line, which runs between Copenhagen and Ringsted on the route to Odense and was completed in 2018. This line relieves congestion on busy commuter routes on the key corridor from the west of the country to Copenhagen. Further investments in high speed railways from Odense to Aarhus to Aalborg are planned.
+This programme of investment has included delivering Denmark's first high-speed railway line, which runs between Copenhagen and Ringsted on the route to Odense and was completed in 2018. This line relieves congestion on busy commuter routes on the key corridor from the west of the country to Copenhagen. Further investments in high speed railways from Odense to Aarhus to Aalborg are planned.
 
 Denmark shares many similarities with Ireland. It has a similar population size, and its economic geography is highly centred on a large metropolitan area on the eastern side of a large island. Denmark held a strategic review of its railway in 2006 and identified similar challenges that the island's railways face today, including:
 

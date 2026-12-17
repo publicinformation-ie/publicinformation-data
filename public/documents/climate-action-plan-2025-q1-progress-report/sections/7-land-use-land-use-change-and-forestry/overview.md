@@ -16,7 +16,7 @@ However, the projected increase in emissions may be moderated through planned in
 ![](assets/p021-f03.webp)
 ![](assets/p022-f01.webp)
 
-## **Changing Our Land Use**
+## Changing Our Land Use
 
 ![](assets/p022-f02.webp)
 ![](assets/p022-f03.webp)
@@ -33,7 +33,7 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-### **Legacy Actions**
+### Legacy Actions
 
 Review proposed Teagasc MACC measures to determine which actions are possible to deliver sustainably across all land use types and provide a detailed mapping exercise to achieve the EU LULUCF regulation target
 

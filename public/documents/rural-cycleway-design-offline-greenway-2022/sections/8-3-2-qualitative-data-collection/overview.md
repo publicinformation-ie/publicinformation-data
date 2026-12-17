@@ -18,7 +18,7 @@ Survey time should be divided to cover both the high and quieter seasons, based 
 
 Unless a site has been observed to have a significant winter ridership, the surveys should only take place over the spring, summer, and autumn seasons. UK (Department for Transport) experience highlights spring to be the best season for surveys administration.
 
-In terms of the time of day, the survey duration should cover the period of time with the highest user traffic. A common time period for intercept surveys and counts is from 7:00 am to 22:00 pm but the exact time should be determined on a case-by-case basis using data from any nearby counters or onsite observations.
+In terms of the time of day, the survey duration should cover the period of time with the highest user traffic. A common time period for intercept surveys and counts is from 7:00 am to 22:00 pm but the exact time should be determined on a case-by-case basis using data from any nearby counters or on-site observations.
 
 On all occasions, the time and duration of the survey, such as the day of the week, weekend, on or off any holidays, during or outside of school-terms and working hours, should all be taken into account when designing and analysing the survey responses. For a more representative result, the experience from UK recommends that the surveys be carried out during school terms.
 

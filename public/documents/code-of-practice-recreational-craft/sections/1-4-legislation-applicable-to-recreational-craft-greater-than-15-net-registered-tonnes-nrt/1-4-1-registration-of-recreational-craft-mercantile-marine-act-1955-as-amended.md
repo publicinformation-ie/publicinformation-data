@@ -4,13 +4,13 @@ Applicable legislation:
 
 Mercantile Marine Act 1955, as amended.
 
-*"An Act to provide for the national*  *character, ownership and registry of*  *Irish ships, for the mortgage, sale,*  *transfer and measurement of tonnage*  *of such ships."*
+*"An Act to provide for the national character, ownership and registry of Irish ships, for the mortgage, sale, transfer and measurement of tonnage of such ships."*
 
 Registration imparts nationality on a vessel and brings it within the legal jurisdiction of the flag it flies. Therefore, Irish law applies to an Irish Flagged vessel even though it may be travelling worldwide. A vessel's registration papers establish its bona fides in a very similar manner as a national passport does for an individual. Registration may establish criminal jurisdiction in the event of an incident or accident in international waters.
 
 A major advantage of registration is the establishment of Title to the vessel, i.e. who actually owns it. This is essential if planning to take the boat overseas. There are also financial aspects to registration – lending institutions will only offer marine mortgages on registered craft, and mortgages on all such craft are recorded.
 
-**NOTE: A recreational craft that**  **is less than 12 metres in length**  **that goes out to sea or attempts to**  **go out to sea is required to carry**  **an Illustrated Table of Life Saving**  **Signals.**
+**NOTE: A recreational craft that is less than 12 metres in length that goes out to sea or attempts to go out to sea is required to carry an Illustrated Table of Life Saving Signals.**
 
 It is also possible to carry digital publications.
 

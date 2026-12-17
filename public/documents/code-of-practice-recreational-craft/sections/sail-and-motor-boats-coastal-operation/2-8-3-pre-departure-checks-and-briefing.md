@@ -1,6 +1,6 @@
 # Pre-departure Checks and Briefing
 
-## **Dive boat users should observe the** **following additional precautions:**
+## Dive boat users should observe the following additional precautions:
 
 - Be aware of weather forecast, tidal conditions and the bottom conditions for the dive site.
 - Ensure that there are at least two appropriate means of raising the alarm such as a VHF radio, a Personal Locator Beacon or flares.

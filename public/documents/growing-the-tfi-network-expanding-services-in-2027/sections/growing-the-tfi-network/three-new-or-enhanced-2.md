@@ -5,23 +5,23 @@
 
 What's planned for 2027?
 
-## **New Route 468**
+## New Route 468
 
-## **New Route 866**
+## New Route 866
 
 Roscommon — Carrick-on-Shannon
 
 Cavan — Carrigallen — Longford
 
-## **Rail Enhancement**
+## Rail Enhancement
 
-## **Longford - Sligo**
+## Longford - Sligo
 
 Early morning Longford to Sligo rail service for commuters into Sligo Town
 
 ## What has recently been delivered?
 
-## **Enhanced TFI Local Links**
+## Enhanced TFI Local Links
 
 Route 983: Ballyshannon - Manorhamilton (2025)
 
@@ -37,7 +37,7 @@ Route 567: Carrick-on-Shannon - Manorhamilton (2024)
 
 Route 572: Ballinamore - Sligo (2023)
 
-## **Enhanced TFI Bus Éireann Routes**
+## Enhanced TFI Bus Éireann Routes
 
 Route 458: Ballina - Enniskillen (2023)
 

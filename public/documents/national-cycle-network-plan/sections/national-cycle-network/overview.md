@@ -2,13 +2,13 @@
 
 ![](assets/p047-f01.webp)
 
-## **6** **National Cycle Network**
+## 6 National Cycle Network
 
-### **6.1** **Overview**
+### 6.1 Overview
 
-The final network after the consideration of the public consultation feedback is presented in Figure 6.1. The network is composed of 85 corridors across a network of approximately 3,500km in length and connects to over 200 settlements with a combined population of over 2.8million people5 . With 80% of houses and 89% of jobs located within 5km of the network6 the network provides an excellent level of connectivity nationally.
+The final network after the consideration of the public consultation feedback is presented in Figure 6.1. The network is composed of 85 corridors across a network of approximately 3,500km in length and connects to over 200 settlements with a combined population of over 2.8million people<sup>5</sup> . With 80% of houses and 89% of jobs located within 5km of the network<sup>6</sup> the network provides an excellent level of connectivity nationally.
 
-Figure 6.2 shows the final NCN integrated with both existing and planned cycle networks and infrastructure including: planned national and regional greenways7 , Eurovelo 1, Eurovelo 2 and Planned Northern Ireland greenways.
+Figure 6.2 shows the final NCN integrated with both existing and planned cycle networks and infrastructure including: planned national and regional greenways<sup>7</sup> , Eurovelo 1, Eurovelo 2 and Planned Northern Ireland greenways.
 
 The current status of the network is as follows:
 
@@ -25,11 +25,11 @@ Table 6.1: Length of NCN by Current Status
 | Remaining (i.e., neither existing cycle infrastructure nor proposed / planned greenway) | 2,150 |
 | Total length | 3,500 |
 
-5 Based 2016 Census
+<sup>5</sup> Based 2016 Census
 
 6 Based on GeoDirectory Q4 2021 and 2016 POWSCAR respectively
 
-7 Note: Illustrated routes are indicative. Final Greenway routes have not yet been determined.
+<sup>7</sup> Note: Illustrated routes are indicative. Final Greenway routes have not yet been determined.
 
 ![](assets/p048-f01.webp)
 ![Figure 6.1 Preferred Corridors for NCN Post Public Consultation](assets/p048-f02.webp)

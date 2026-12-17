@@ -97,7 +97,6 @@
 | LA CAP | Local Authority Climate Action Plan |
 | LDCs | Least Developed Countries |
 | LDVs | Light-Duty Vehicle |
-|  |  |
 
 |  |  |
 | --- | --- |
@@ -132,7 +131,6 @@
 | NPF | National Planning Framework |
 | NPWS | National Parks and Wildlife Service |
 | NRF | National Reserve Fund |
-|  |  |
 
 | NTA | National Transport Authority |
 | --- | --- |
@@ -166,7 +164,6 @@
 | SPA | Special Protection Area |
 | STEM | Science, Technology, Engineering and Mathematics |
 | tCO2eq. | Tonnes of Carbon Dioxide |
-|  |  |
 
 | TEN-T | Trans-European Transport Network |
 | --- | --- |

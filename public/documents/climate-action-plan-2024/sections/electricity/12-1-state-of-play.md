@@ -14,11 +14,11 @@ The EPA projects that the electricity sector emissions are currently not aligned
 
 As referenced in chapter 2, some measures included within this chapter were not included in the EPA projections. The deployment of all the measures within this chapter are required for Ireland to meet its carbon budget requirements for the electricity sector.
 
-69 A more detailed graphic regarding the Electricity sector's emissions relative to Sectoral Emission Ceilings and EPA projections is available in Appendix 1
+<sup>69 </sup>A more detailed graphic regarding the Electricity sector's emissions relative to Sectoral Emission Ceilings and EPA projections is available in Appendix 1
 
 The Climate Change Advisory Council has made a number of recommendations for actions in the electricity sector in particular around the need for laws to ensure access to information from smart meters, private wire connections, phase-out of coal use, storage, demand management, and the need to streamline the planning process for wind farms. Work on these areas has been progressing since the publication of CAP 23 and these recommendations have been taken into consideration in this chapter.
 
-## *12.1.1.1 Progress on Key Performance Indicators from CAP 23*
+### *12.1.1.1 Progress on Key Performance Indicators from CAP 23*
 
 Work on achieving the Key Performance Indicators (KPIs) identified in CAP 23 has been ongoing over 2023, including:
 
@@ -73,7 +73,7 @@ The electricity sector has a ceiling of 40 MtCO2eq. for the first carbon budgeta
 
 At a time when the energy system is under severe pressure to ensure security of supply, amid projections of rapid electricity demand growth over the coming decade, the electricity sector has been set one of the smallest carbon budget allocations and the steepest trajectory (-75%) across all sectors. The scale of the challenge to meet the sectoral emissions ceiling is immense and requires policies to be moved from an 'end of decade' target trajectory towards a 'remaining carbon budget' target.
 
-Ireland is at the forefront of global efforts to harness the enormous potential of renewable energy. The IPCC in their most recent assessment report has singled out wind and solar power as, by far, being the most cost-effective technologies to keep the planet on track to staying within 1.5 degrees temperature increase. A renewables led system is the core of Ireland's plan to radically reduce emissions in the electricity sector and protect our energy security through the use of indigenous energy as enshrined in the Government's recently launched Energy Security Package70.
+Ireland is at the forefront of global efforts to harness the enormous potential of renewable energy. The IPCC in their most recent assessment report has singled out wind and solar power as, by far, being the most cost-effective technologies to keep the planet on track to staying within 1.5 degrees temperature increase. A renewables led system is the core of Ireland's plan to radically reduce emissions in the electricity sector and protect our energy security through the use of indigenous energy as enshrined in the Government's recently launched Energy Security Package<sup>70</sup>.
 
 Transformational policies, measures, and actions, along with societal change, are required to meet the electricity sector's sectoral emissions ceiling. During the second carbon budget period, as the necessary infrastructure and projects come online, we will start to realise Ireland's enormous potential for offshore wind. In the meantime, to facilitate the major acceleration and increase in onshore wind turbines and solar PV required nationwide to achieve our national and regional targets, a previously unseen level of electricity network upgrades and construction will be required.
 
@@ -81,7 +81,7 @@ For onshore renewables, greater alignment between national, regional and local p
 
 Rapid delivery of flexible gas generation is needed at scale and in a timeframe to replace emissions from coal and oil generation as soon as possible to reduce impacts on the carbon budgets. The introduction of renewable gas generation into the grid is an important factor of ensuring a security of supply for Ireland's electricity system.
 
-70 https://www.gov.ie/en/publication/5c499-energy-security-in-ireland-to-2030/
+<sup>70</sup> https://www.gov.ie/en/publication/5c499-energy-security-in-ireland-to-2030/
 
 A continued drive for solar energy, with an ambitious target of up to 5 GW by 2025, will support land-use diversification and enable farmers and communities to participate in the energy transition. Maximising the self-consumption of renewable electricity will reduce costs and selling surplus electricity to the grid will allow for the diversification of income.
 

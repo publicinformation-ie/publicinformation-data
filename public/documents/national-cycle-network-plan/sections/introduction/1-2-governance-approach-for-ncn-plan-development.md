@@ -11,7 +11,7 @@ The Project Management Team was led by TII and supported by AECOM in day-to-day 
 ![](assets/p017-f01.webp)
 ![Figure 1.2: Project Governance Structure](assets/p017-f02.webp)
 
-## **1.3** **Methodology**
+## 1.3 Methodology
 
 The methodology for developing the NCN Plan consisted of a five-stage process, summarised in Figure 1.3 and outlined in further detail in Table 1.2. The approach incorporated multiple elements to provide key inputs, reference points and evidence to inform the development of the final plan, including:
 

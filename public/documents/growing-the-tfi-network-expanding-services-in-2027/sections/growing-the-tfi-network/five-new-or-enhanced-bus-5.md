@@ -3,9 +3,9 @@
 ![](assets/p030-f01.webp)
 ![](assets/p030-f02.webp)
 
-### **Enhanced Route 387**
+### Enhanced Route 387
 
-### **New Route 353**
+### New Route 353
 
 Wexford — Rosslare Harbour Increased frequency
 
@@ -13,9 +13,9 @@ Clonroche — Wexford
 
 ### Enhanced Route 887
 
-## **Enhanced** **Route 132**
+## Enhanced Route 132
 
-### **Enhanced Route 370**
+### Enhanced Route 370
 
 Wexford — Waterford Increased frequency.
 
@@ -25,9 +25,9 @@ Carlow — New Ross Increased frequency
 
 ### What has recently been delivered?
 
-### **New TFI Local Link Routes**
+### New TFI Local Link Routes
 
-### **Enhanced Rail Service**
+### Enhanced Rail Service
 
 Gorey - Dublin, later evening service (2023) Kilcoole - Rosslare (2022)
 
@@ -43,7 +43,7 @@ Route 392: Wellington Bridge - New Ross (2023)
 
 Route 887: Carlow - New Ross (2023)
 
-### **Enhanced TFI Local Link Routes**
+### Enhanced TFI Local Link Routes
 
 Route 384: Enniscorthy - Wexford (2025)
 

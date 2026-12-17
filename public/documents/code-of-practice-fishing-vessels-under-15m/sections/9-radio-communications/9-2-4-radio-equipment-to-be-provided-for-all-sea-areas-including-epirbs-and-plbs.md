@@ -1,6 +1,6 @@
 # Radio Equipment to be Provided for all Sea Areas (including EPIRBs and PLBs)
 
-- .1 Every fishing vessel of **less than 12 m L****oa** shall be provided with:
+- .1 Every fishing vessel of **less than 12 m Loa** shall be provided with:
   - a. a VHF radio installation capable of transmitting and receiving radiotelephony on the frequencies 156.300 MHz (channel 6), 156.650 MHz (channel 13), and 156.800 MHz (channel 16); and
   - b. a satellite emergency position-indicating radio beacon (satellite EPIRB), which shall be:
     - i. capable of transmitting a distress alert either through the polar orbiting satellite service operating on the 406 MHz and 121.5 MHz bands, or the 1.6 GHz band;
@@ -9,7 +9,7 @@
     - iv. capable of floating free if the vessel sinks and of being automatically activated when afloat; and
     - v. capable of being activated manually.
 - .2 The EPIRB must be correctly programmed, registered and licensed as per Marine Notice No. 8 of 2006 - "Registration and Care of COSPAS-SARSAT 406 MHz EPIRB's Installed on Irish Vessels", and Marine Notice No. 13 of 2012 - "Irish Ship Radio Licence and EPIRB Databases".
-- .3 Every fishing vessel of **12 m L****oa** **and greater** shall be provided with:
+- .3 Every fishing vessel of **12 m Loa and greater** shall be provided with:
   - a. a VHF radio installation capable of transmitting and receiving:
     - i. DSC on the frequency 156.525 MHz (channel 70). It shall be possible to initiate the transmission of distress alerts on channel 70 from the position from which the vessel is normally navigated; and
     - ii. radiotelephony on the frequencies 156.300 MHz (channel 6), 156.650 MHz (channel 13), and 156.800 MHz (channel 16);

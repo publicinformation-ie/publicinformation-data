@@ -6,7 +6,7 @@ What's planned for 2027?
 
 TFI PB □ M
 
-## **New Route 574**
+## New Route 574
 
 ## Enhanced Route 410, 411 and 412
 
@@ -14,21 +14,21 @@ Roscommon — Athlone
 
 Enhancements to Galway City Bus Services
 
-## **New Route 416**
+## New Route 416
 
 Tuam — Athenry
 
 ## Flexible Rural Public Transport Pilot
 
-## **New Route 414**
+## New Route 414
 
 New demand responsive transport service providing flexible public transport on Aran Mór
 
 Athenry — Nenagh
 
-## **Enhanced Route 344**
+## Enhanced Route 344
 
-## **Enhanced Route 546**
+## Enhanced Route 546
 
 Whitegate — Portumna
 Extended service linking Whitegate
@@ -36,9 +36,9 @@ and Portumna via Woodford
 
 Castlerea — Ballinasloe Rerouted to serve Castleblakenev
 
-## **Enhanced Route 419**
+## Enhanced Route 419
 
-## **New Route 415**
+## New Route 415
 
 Oughterard — Galway Increased peak period capacity and evening services
 
@@ -50,7 +50,7 @@ Athenry and Galway City
 
 **Enhanced TFI Bus Éireann Routes**
 
-## **New TFI Local Link Routes**
+## New TFI Local Link Routes
 
 Route 351: Galway City - Cliffs of Moher (2025)
 
@@ -76,9 +76,9 @@ Route 425A: Galway - Mountbellew (2023)
 
 Route 546: Ballinasloe - Castlerea (2022)
 
-## **Enhanced Rail Service**
+## Enhanced Rail Service
 
-## **Enhanced TFI Local Link Routes**
+## Enhanced TFI Local Link Routes
 
 Athenry - Galway (2025) Galway - Dublin (2024)
 
@@ -88,7 +88,7 @@ Route 548: Loughrea - Athlone (2025)
 
 Route 547: Portumna - Ballinasloe (2023)
 
-## **Enhanced City Direct Bus Routes**
+## Enhanced City Direct Bus Routes
 
 **Route 410/411/412:** Mount Prospect - Eyre Square (2024)
 

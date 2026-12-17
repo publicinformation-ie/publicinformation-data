@@ -1,6 +1,6 @@
 # Short-term Priorities
 
-#### **Work-Related Road Safety**
+#### Work-Related Road Safety
 
 Action 182 of the RSS sets out that the RSA will work on an ongoing basis with the HSA and AGS to promote the use of road traffic safety management systems and standards (for example ISO 39001) to assist employers in the integration of work-related road safety as a core business objective. To this end, the RSA had its first meeting with the National Standards Authority of Ireland in August 2022, which was aimed at advancing the working partnership between the organisations and exploring options on how best to promote use of the ISO standard among employers.
 
@@ -14,11 +14,11 @@ Draft and formulate a National Safe Work-Related Road Safety Code of Practice
 
 RSA, HSA
 
-#### **Reform of the Driver Certificate of Professional Competence (CPC)**
+#### Reform of the Driver Certificate of Professional Competence (CPC)
 
 Driver CPC is mandatory and a legal requirement for all professional truck drivers. The process of obtaining a CPC involves preparing for, and taking, a series of four tests (theory, case study, practical driving, vehicle walkaround) in order to obtain a CPC card. This card, together with the appropriate driver licence, is required before a person can work as a professional truck driver. Ireland has a robust CPC process in place, which is administered by the RSA. It is an essential tool in helping to ensure that those who seek to enter the truck driving profession have a sufficiently high level of understanding of road safety matters.
 
-that it covers the most recent road safety regulations and exposes drivers to up-to-date technologies and safety practices. For example, concepts such as ecodriving (which helps to reduce emissions and fuel costs, as well as improve road safety) could eventually be embedded within the Driver CPC curriculum in the future.
+that it covers the most recent road safety regulations and exposes drivers to up-to-date technologies and safety practices. For example, concepts such as eco-driving (which helps to reduce emissions and fuel costs, as well as improve road safety) could eventually be embedded within the Driver CPC curriculum in the future.
 
 Action 183 of the RSS provides that the RSA will, by Q2 2023, improve the accessibility of driver CPC training through the option of e-learning to provide for a blended learning approach for certain parts of the current Driver CPC Curriculum. The RSA is currently in the process of considering how to approach this action and what will be included in its scope.
 
@@ -32,9 +32,9 @@ Review the content of the driver CPC with a view to reforming the programme to e
 
 To ensure that Driver CPC remains effective and fit for purpose, it should be regularly reviewed and revised so
 
-### **Consideration of Fixed Charge Penalties for Road Safety Infringements by** **Commercial Drivers**
+### Consideration of Fixed Charge Penalties for Road Safety Infringements by Commercial Drivers
 
-One of the core objectives of RSA and AGS enforcement is to maximise voluntary compliance with road safety standards and to deter noncompliance.
+One of the core objectives of RSA and AGS enforcement is to maximise voluntary compliance with road safety standards and to deter non-compliance.
 
 The development of an enhanced and expanded enforcement toolkit (including fixed penalties) will strengthen the effectiveness of road transport enforcement and in particular will help to address limitations in the current system. It will better equip authorities to enforce standards and to deal with non-compliant operators and drivers in a more efficient and effective manner.
 
@@ -50,7 +50,7 @@ D/Transport, RSA
 
 Develop increased enforcement powers for both the RSA and AGS including the development of a proposal and public consultation regarding the introduction of fixed charge penalties for certain road transport offences.
 
-#### **Common Risk Rating Formula**
+#### Common Risk Rating Formula
 
 The RSA is the responsible authority in the State for the enforcement of EU rules relating to road transport activities, including drivers' hours rules, tachographs and working time of persons performing mobile road transport activities. To support enforcement of these EU rules, each Member State is required under Article 9 of Directive 2006/22/EC, as amended, to introduce a risk rating system for transport undertakings established in its territory. In Ireland, the RSA operates this system. The risk rating of each undertaking is based on the relative number and gravity of infringements of relevant EU rules detected in respect of that undertaking.
 
@@ -72,7 +72,7 @@ D/Transport, RSA
 
 Implement the common risk rating formula
 
-#### **Electronic Data Capture Solution for Recording Inspection Activity**
+#### Electronic Data Capture Solution for Recording Inspection Activity
 
 In 2023 the RSA will modernise the current arrangements for data capture at roadside and premises checks by replacing the current paperbased inspection process with an electronic interface that feeds data, such as inspection forms, photographs and scanned documentation, directly into the Enforcement database. In addition to the efficiency benefits to the RSA by removing the need to re-enter handwritten inspection data and the associated GDPR and data quality issues that can arise from time to time, the main benefit of the project for vehicle operators is that they will have real time access to inspection data as opposed to the current situation whereby they may have to
 

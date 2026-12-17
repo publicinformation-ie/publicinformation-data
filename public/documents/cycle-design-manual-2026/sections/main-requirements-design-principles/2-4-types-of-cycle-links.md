@@ -10,7 +10,7 @@ This section provides a high-level overview of various types of cycle links that
 ![](assets/p019-f01.webp)
 ![](assets/p019-f02.webp)
 
-### **Standard Cycle Track**
+### Standard Cycle Track
 
 Segregated cycle facilities that are separated from vehicular traffic by a full height kerb. A buffer may be located between the carriageway and cycle track.
 
@@ -21,7 +21,7 @@ Can be either one-way or two-way cycle facilities.
 ![](assets/p019-f03.webp)
 ![](assets/p019-f04.webp)
 
-### **Stepped Cycle Track**
+### Stepped Cycle Track
 
 Segregated cycle facilities that are raised by 60-75 mm above the carriageway surface. Generally no buffer between cycle track and carriageway
 
@@ -32,7 +32,7 @@ Only suitable as one-way cycle facilities. Two-way stepped cycle tracks should n
 ![](assets/p020-f01.webp)
 ![](assets/p020-f02.webp)
 
-### **Protected Cycle Lane**
+### Protected Cycle Lane
 
 At-grade (carriageway level) cycle facilities that are physically separated from vehicular traffic. Separation is typically achieved via light segregation devices e.g. bollards, planters or modular units, or achieved by locating cycle lanes behind parking bays.
 
@@ -43,7 +43,7 @@ Suitable on urban roads with speed limits up to 50 km/h (depending on traffic vo
 ![](assets/p020-f03.webp)
 ![](assets/p020-f04.webp)
 
-### **Mandatory Cycle Lane**
+### Mandatory Cycle Lane
 
 Mandatory Cycle lanes are marked on carriageways by a continuous white line and not physically separated from motor traffic. Motor traffic is legally prohibited from entering mandatory cycle lanes, except for access purposes.
 
@@ -54,7 +54,7 @@ Only suitable as one-way cycle facilities. Also suitable to provide contra-flow 
 ![](assets/p021-f01.webp)
 ![](assets/p021-f02.webp)
 
-### **Mixed Traffic**
+### Mixed Traffic
 
 Cyclists share the carriageway with vehicular traffic. Only suitable for roads with low traffic speeds and volumes such as quiet residential or access streets. Traffic management or calming measures are likely required to ensure low traffic speeds and/or volumes.
 
@@ -63,7 +63,7 @@ Cycle streets can be considered on residential access streets where the volume o
 ![](assets/p021-f03.webp)
 ![](assets/p021-f04.webp)
 
-### **Shared Active Travel Facility** **/ Greenway**
+### Shared Active Travel Facility / Greenway
 
 Two way cycle route, typically shared with pedestrians, but segregation is also possible. Typically located off-line (away from vehicular carriageway) or sometimes adjacent to a rural roads.
 

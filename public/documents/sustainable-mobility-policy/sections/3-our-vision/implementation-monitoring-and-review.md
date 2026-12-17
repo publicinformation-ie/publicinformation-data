@@ -12,12 +12,12 @@ Over the period 2021 to 2030, approximately €35 billion in capital funding has
 
 In relation to current expenditure, the Department of Transport, in consultation with the Department of Public Expenditure and Reform, has engaged NewERA to carry out a review of the public transport Public Service Obligation programme. This will establish an agreed estimate of the core funding required to deliver the current range of services and, as a second phase of analysis, forecast the costs arising over and above that core funding to deliver the public transport services deemed necessary to fulfil this Policy's targets.
 
-- M Kilometres of active travel infrastructure developed annually.
-- M Kilometres of bus lanes/bus priority developed annually.
-- M Number of zero/low emission vehicles/ carriages in public transport fleet.
-- M Number of train stations with full platform accessibility.
-- M Overall satisfaction level with public transport.
-- M Annual number of public transport journeys.
+- <sup>M</sup> Kilometres of active travel infrastructure developed annually.
+- <sup>M</sup> Kilometres of bus lanes/bus priority developed annually.
+- <sup>M</sup> Number of zero/low emission vehicles/ carriages in public transport fleet.
+- <sup>M</sup> Number of train stations with full platform accessibility.
+- <sup>M</sup> Overall satisfaction level with public transport.
+- <sup>M</sup> Annual number of public transport journeys.
 
 A number of non-Exchequer related policy levers will also be applied including regulatory and demand management measures.
 

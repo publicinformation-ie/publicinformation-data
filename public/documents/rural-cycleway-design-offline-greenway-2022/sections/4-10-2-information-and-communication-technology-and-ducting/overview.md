@@ -4,7 +4,7 @@ The Designer shall identify and agree any necessary Information and Communicatio
 
 During the development of rural offline cycleways, the Designer shall identify necessary ducting to accommodate the distribution of information and communication technology.
 
-## **4.11** **Environmental Considerations, Landscaping, & Environmental** **Integration**
+### 4.11 Environmental Considerations, Landscaping, & Environmental Integration
 
 ![](assets/p049-f01.webp)
 ![](assets/p049-f02.webp)
@@ -12,7 +12,7 @@ During the development of rural offline cycleways, the Designer shall identify n
 
 The preferred option for a rural cycleway, including national and regional greenways, will be determined following comprehensive option selection and evaluation taking account of environmental, engineering, and economic factors, amongst others.
 
-As noted, rural offline cycleways - including national and regional greenways, shall undergo project appraisal in line with TII PAG *Unit 13.0 -* *Appraisal of Active Modes* and the broader suite of TII Project Appraisal Guidelines including, but not limited to, *PAG Unit 4.0 –* *Consideration of Alternatives and*  *Options* and *PAG Unit 7.0 –* *Multi Criteria Analyses.* Appropriate consideration of environmental impacts and their elimination and mitigation is paramount to safeguard the receiving environment and ecosystems.
+As noted, rural offline cycleways - including national and regional greenways, shall undergo project appraisal in line with TII PAG *Unit 13.0 - Appraisal of Active Modes* and the broader suite of TII Project Appraisal Guidelines including, but not limited to, *PAG Unit 4.0 – Consideration of Alternatives and Options* and *PAG Unit 7.0 – Multi Criteria Analyses.* Appropriate consideration of environmental impacts and their elimination and mitigation is paramount to safeguard the receiving environment and ecosystems.
 
 Consequently, rural cycleway development shall advance in compliance with statutory and supranational planning and development requirements including environmental assessments.
 
@@ -25,15 +25,15 @@ Additionally, regard and reference shall be had to PE-ENV-01101 - Landscape Char
 
 The development of rural offline cycleways shall include the preparation of a Construction Environmental Operating Plan. This will consider measures required to construct the project (including construction compounds, drainage measures required during construction, e.g. silt control, dust or noise control, etc) and outline design and mitigation measures identified during project development.
 
-A range of environmental integration policy documents, planning guidelines, and construction guidelines are available for download from the Environment section of TII's website4 . This information shall be considered during the development of rural cycleways.
+A range of environmental integration policy documents, planning guidelines, and construction guidelines are available for download from the Environment section of TII's website<sup>4</sup> . This information shall be considered during the development of rural cycleways.
 
-Rural offline cycleways, including national and regional greenways, are subject to the *Code of Practice*  *for Archaeology* agreed between the Minister for Arts, Heritage, Regional, Rural and Gaeltacht Affairs and Transport Infrastructure Ireland. Should routes be designed in proximity to historic buildings or archaeological sites and monuments, then these will need to be addressed in the development approval process (whether 'Part 8', 'Section 177AE' or Environmental Impact Assessment), and care will be required to ensure that all necessary notifications are made to both the planning authority and the Department of Housing, Local Government and Heritage. Should the rural offline cycleway be in proximity to a national monument, then Ministerial Consents (Section 14) will be required, while Section 12 notifications will be required is in proximity to any sites published on the RMP/SMR.
+Rural offline cycleways, including national and regional greenways, are subject to the *Code of Practice for Archaeology* agreed between the Minister for Arts, Heritage, Regional, Rural and Gaeltacht Affairs and Transport Infrastructure Ireland. Should routes be designed in proximity to historic buildings or archaeological sites and monuments, then these will need to be addressed in the development approval process (whether 'Part 8', 'Section 177AE' or Environmental Impact Assessment), and care will be required to ensure that all necessary notifications are made to both the planning authority and the Department of Housing, Local Government and Heritage. Should the rural offline cycleway be in proximity to a national monument, then Ministerial Consents (Section 14) will be required, while Section 12 notifications will be required is in proximity to any sites published on the RMP/SMR.
 
-4 Available at: https://www.tii.ie/technical-services/environment/.
+<sup>4</sup> Available at: https://www.tii.ie/technical-services/environment/.
 
-## **5.** **Road / Cycleway Junctions & Crossings**
+## 5. Road / Cycleway Junctions & Crossings
 
-## **5.1** **General**
+### 5.1 General
 
 The interaction between rural offline cycleways and the public road is an important component of the overall design of such facilities. Drivers need to understand where to expect interactions with cyclists on the public road and cyclists need to understand the control measures in place when interacting with the public road.
 
@@ -47,27 +47,27 @@ At crossings it is important that there is adequate visibility between cyclists 
 
 The surface of the cycle facility shall have a colour contrast (red) treatment on the approach to crossings as a warning to cyclists of upcoming conflicts with vehicular traffic. In addition, the introduction of a chicane or an approach stagger may be considered to regulate the speed of cyclists on approach to intersections with the public road.
 
-## **5.2** **Junction Stopping Sight Distances**
+### 5.2 Junction Stopping Sight Distances
 
 As noted, downward deviations from the required stopping sight distances (based on design speed of cycleway and design speed / posted speed of the public road approaching the cycleway) are departures from standard. That is, desirable minimum stopping sight distances for the cycleway and the public road shall be maintained on the immediate approach to road / cycleway junctions and crossings.
 
-## **5.3** **Junction Visibility**
+### 5.3 Junction Visibility
 
 Refer to **Section 4.5.7** above.
 
-## **5.4** **Cycleway Visibility**
+### 5.4 Cycleway Visibility
 
 Refer to **Section 4.5.7** above.
 
-## **5.5** **Road / Cycleway Junction and Crossing Types**
+### 5.5 Road / Cycleway Junction and Crossing Types
 
-Rural offline cycleways, including national and regional greenways, which are to be designed in accordance with this design standard shall accommodate all users as an amenity for physical activity and daily activities and contribute to health and wellbeing in accordance with the *Strategy for the*  *Future Development of National and Regional Greenways*.
+Rural offline cycleways, including national and regional greenways, which are to be designed in accordance with this design standard shall accommodate all users as an amenity for physical activity and daily activities and contribute to health and wellbeing in accordance with the *Strategy for the Future Development of National and Regional Greenways*.
 
 Necessarily, the design of national and regional greenways shall seek to minimise direct user conflicts between cycleway users and high volume and high-speed vehicular trafficked roads. This is of particular consideration at interface points such as road / cycleway junctions and road / cycleway crossings.
 
 Consequently, where a rural offline cycleway, including a national and regional greenway, interfaces with a vehicular trafficked road the arrangements outlined within **Table 5.1** are permissible.
 
-**Table 5.1** **Possible Interventions for Road / Cycleway Junctions and Crossings**
+**Table 5.1 Possible Interventions for Road / Cycleway Junctions and Crossings**
 
 | Rural Conditions – outside urban areas (outside 60km/hr zone). | | | | | |
 | --- | --- | --- | --- | --- | --- |
@@ -78,10 +78,10 @@ Consequently, where a rural offline cycleway, including a national and regional 
 
 *Notes:*
 
-*1.* *Where it is not possible to implement the arrangements outlined within* *Table 5.1* *owing to site constraints or other, a departure*  *from standard will be required* *which* *shall detail the proposed design and any associated operating measures.*
+*<sup>1.</sup> Where it is not possible to implement the arrangements outlined within Table 5.1 owing to site constraints or other, a departure from standard will be required which shall detail the proposed design and any associated operating measures.*
 
-*2.* *Measures which may* *serve to make a junction / crossing more suitable for an inexperienced cyclist include, but are not limited*  *to, the items outlined at* *Section 3.4* *herein. The Designer shall take cognisance and due care in designing junction / crossing*  *layouts.*
+*<sup>2.</sup> Measures which may serve to make a junction / crossing more suitable for an inexperienced cyclist include, but are not limited to, the items outlined at Section 3.4 herein. The Designer shall take cognisance and due care in designing junction / crossing layouts.*
 
-5 Subject to implementation of special speed limit.
+<sup>5</sup> Subject to implementation of special speed limit.
 
-*3.* *Risks associated with road / cycleway and junction crossings are to be mitigated as much as possible. Given the higher risk for*  *collisions involving cyclists at junctions, particular attention should be paid to measures to reduce this risk.*
+*3. Risks associated with road / cycleway and junction crossings are to be mitigated as much as possible. Given the higher risk for collisions involving cyclists at junctions, particular attention should be paid to measures to reduce this risk.*

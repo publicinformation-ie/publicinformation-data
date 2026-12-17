@@ -1,6 +1,6 @@
 # Freight, Delivery and Servicing
 
-## **15. Freight, Delivery and Servicing**
+## 15. Freight, Delivery and Servicing
 
 policies, set out clear pathways to the decarbonisation of private cars and public transport, to date an approach has not been formally adopted for similar measures in the freight sector, largely due to the technological challenges associated with larger vehicles operating over long distances.
 
@@ -12,7 +12,7 @@ It is clear, however, that the Climate Action Plan targets for 2030 cannot be ac
 
 While presenting challenges in terms of safety, congestion, air and noise pollution, the clustering of activities, allied to an improvement in the strategic transport infrastructure offers the possibility of innovative approaches to mitigate the impact of freight activity and reconcile with demand / demand patterns and operational requirements associated with other modes and journey purposes.
 
-#### **Measure FREIGHT1 – Environmental Measures** **for Freight**
+### Measure FREIGHT1 – Environmental Measures for Freight
 
 It is the intention of the NTA, in collaboration with other authorities, to:
 
@@ -28,7 +28,7 @@ The freight sector is a significant contributor to carbon emissions. While the T
 
 ### 15.3 Freight Strategy
 
-#### **Measure FREIGHT2 - Strategy for Sustainable** **Freight Distribution**
+#### Measure FREIGHT2 - Strategy for Sustainable Freight Distribution
 
 Regional Policy Objective 8.5 of the EMRA RSES supports the preparation of a strategy for freight transport in collaboration with the relevant transport agencies and the other Assemblies. From a climate change perspective, this should contribute to the acceleration of the decarbonisation of the freight sector, integrate smart technologies in logistics management and reinforce the important role that the strategic rail and road (including TEN-T) network play in efficiently moving freight. However, given the types of vehicles, their large size and the long distance nature of many of their operations, it is important to acknowledge the challenges faced by the decarbonisation of road freight transport.
 
@@ -55,7 +55,7 @@ HGV management proposals may include the following:
 - y Ensure that the Dublin Tunnel continues to perform its primary function of providing access to Dublin Port for freight traffic;
 - y Assessment of the potential for, and, if appropriate, introduction of similar HGV management measures in other major town centres in the GDA;
 
-#### **Measure FREIGHT3 – Planning Policy and Freight**
+#### Measure FREIGHT3 – Planning Policy and Freight
 
 It is recommended that local authorities in the GDA, with the input of the NTA and TII, identify appropriate locations for freight-intensive developments in their Development Plans.
 
@@ -72,9 +72,9 @@ HGVs play an integral role in the movement of goods throughout the Greater Dubli
 - y Network developments; and
 - y Policy initiative
 
-### **Measure FREIGHT5 – Rail Freight**
+### Measure FREIGHT5 – Rail Freight
 
-#### **Measure FREIGHT 4 – HGV Management**
+#### Measure FREIGHT 4 – HGV Management
 
 The NTA will support Irish Rail in the implementation of the outcomes of the Rail Freight 2040 Strategy.
 
@@ -103,7 +103,7 @@ and trips to construction sites are controlled using a booking system. The level
 - y Minimising empty return trips by taking inspiration from innovative practices such as the Utrecht Cargohopper and Gothenburg's Stadleveransen city delivery system; and
 - y Supporting the placement of local 'Click and Collect' facilities at rail stations, new residential developments and Park and Ride facilities, to reduce the amount of individual personal deliveries to workplaces and homes where the recipient is often absent.
 
-#### **Measure FREIGHT6 – Construction Logistics** **Centres**
+#### Measure FREIGHT6 – Construction Logistics Centres
 
 It is the intention of the NTA, as part of the Regional Freight Strategy, to investigate the potential for Construction and Logistics Centres in the GDA.
 
@@ -115,7 +115,7 @@ Personal delivery and waste management services also expected to increase substa
 
 Objectives to manage this increase in delivery and servicing include:
 
-### **Measure FREIGHT7 – Consolidation Centres**
+### Measure FREIGHT7 – Consolidation Centres
 
 It is the intention of the NTA, in collaboration with local authorities, to support and secure the delivery of consolidation centres and break bulk facilities, which will facilitate smaller vehicles delivering to Dublin City Centre and other major town centres.
 

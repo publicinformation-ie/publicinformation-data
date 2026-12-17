@@ -1,19 +1,19 @@
 # Programme D – Civil Aviation
 
-**High Level Goal: To deliver an accessible, efficient safe and sustainable Aviation** **system that supports**  **communities, households and businesses.**
+**High Level Goal: To deliver an accessible, efficient safe and sustainable Aviation system that supports communities, households and businesses.**
 
 ![](assets/p030-f01.webp)
 
-## **Civil Aviation Indicative Annual Allocations**
+## Civil Aviation Indicative Annual Allocations
 
 | Programme D: Civil Aviation\* | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026 | 2027 | 2028 | 2029 | 2030 |
 | €8.9m | €9.5m | €10m | €8.2m | €8m |
 
-\*All funding is indicative and subject to annual Estimates process; rounding may affect totals.
+<sup>\*</sup>All funding is indicative and subject to annual Estimates process; rounding may affect totals.
 
-## **Programme Summary**
+## Programme Summary
 
 The Programme for Government acknowledges the value of aviation in supporting international connectivity, economic development, and tourism via our airports. Furthermore, Government policy on regional airports seeks to optimise conditions for connectivity and regional development, both for the social and economic benefits that can be derived from facilitating access to and from the associated regions. It is recognised that as employers, airports contribute to the local economy; employment is also supported through the various ancillary services that are provided to airports.
 
@@ -23,7 +23,7 @@ Capital investment under the programme supports safety and security related acti
 
 The Programme for Government has committed to continue to invest in the Regional Airports Programme and to develop a new Regional Airports Programme 2026-2030.
 
-## **Delivery Structures**
+## Delivery Structures
 
 Projects supported under the Regional Airports Programme 2026-2030 will be dependent on detailed project proposals being submitted by airports and then evaluated and assessed for eligibility and suitability for funding by the Department in Q1 in each funding year.
 

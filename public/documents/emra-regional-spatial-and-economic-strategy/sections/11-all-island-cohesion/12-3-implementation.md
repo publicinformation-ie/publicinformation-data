@@ -2,9 +2,9 @@
 
 Implementation of the Strategy will be focused on policies, actions and investment to deliver the Regional Strategic Outcomes (RSOs) set out in the Strategy.
 
-## **Review of City and County Development Plans**
+## Review of City and County Development Plans
 
-## **RSES Implementation Group**
+## RSES Implementation Group
 
 Within the Eastern and Midland Region there are a total of twelve city and county development plans with varying review periods. Mechanisms intended to ensure that there is an efficient and effective process of alignment between all the levels of spatial planning in our planning process, from national to regional and to local have been provided for in the Planning and Development (Amendment) Act 2018. This either suspended or deferred county development plan processes, or requires plans to commence variation or review within six months of the making of the RSES in order to ensure alignment with national and regional policy.
 
@@ -22,9 +22,9 @@ An implementation group will be formed consisting of the organisations who assis
 
 Local economic and community plans will also need to be reviewed further to approval of the RSES, although review of city and county development plans should take precedence in the work programmes of local authorities.
 
-## **Rural, Urban, Technology and Climate Action Funds**
+## Rural, Urban, Technology and Climate Action Funds
 
-## **Funding Implementation**
+## Funding Implementation
 
 ## Project Ireland 2040 (PI 2040) Resources and Funding
 
@@ -32,7 +32,7 @@ A major innovation in the reformed funding model for the National Development Pl
 
 The launch of Project Ireland 2040 links planning and investment for the first time in Irish history through simultaneous publication of the National Planning Framework and the National Development Plan, to provide for Government policy and investment to facilitate social and economic progress in the coming years.
 
-The total investment of almost €116 billion under the National Development Plan (NDP) is designed to meet Ireland's infrastructure and investment needs over the ten years from 2018 to 2027, with strategic investment priorities aligned to each of the ten National Strategic Outcomes (NSOs) in the NPF. The National Development Plan provides for five-year multi-annual capital allocations, which will facilitate departments78 in planning their investment programmes over the medium term. There is also a shift towards integrated regional investment plans, stronger co-ordination of sectoral strategies and more rigorous selection and appraisal of projects.
+The total investment of almost €116 billion under the National Development Plan (NDP) is designed to meet Ireland's infrastructure and investment needs over the ten years from 2018 to 2027, with strategic investment priorities aligned to each of the ten National Strategic Outcomes (NSOs) in the NPF. The National Development Plan provides for five-year multi-annual capital allocations, which will facilitate departments<sup>78</sup> in planning their investment programmes over the medium term. There is also a shift towards integrated regional investment plans, stronger co-ordination of sectoral strategies and more rigorous selection and appraisal of projects.
 
 The funds are designed to stimulate renewal and investment in rural and urban areas, the environment and innovation and will complement other investment and funding opportunities outlined as part of the National Development Plan from Exchequer Funding Accounts and non-Exchequer State backed enterprises and bodies. There is also a significant focus on the environment with €22 billion allocated to tackling and dealing with climate change across transport, energy and commercial State agencies.
 
@@ -49,21 +49,21 @@ A number of key structures have been put in place to ensure implementation of th
 - The four NDP funds; focussed on Rural, Urban,
   Technology and Climate Action; with the first round of successful applications announced in 2018.
 
-## **Urban Regeneration and Development Fund**
+## Urban Regeneration and Development Fund
 
 As part of Project Ireland 2040, the Government announced the establishment of a new Urban Regeneration and Development Fund (URDF), primarily to support the compact growth and sustainable development of Ireland's five cities and other large urban centres. In the first instance, the Department of Housing, Planning and Local Government (DHPLG) has responsibility for implementing the URDF, which has an allocation of €2 billion in the National Development Plan (NDP) to 2027. In line with the objectives of the National Planning Framework (NPF), the Fund is designed to leverage a greater proportion of residential and commercial development, supported by infrastructure, services and amenities, within the existing built 'footprint' of our larger settlements.
 
-Within the EMRA Region the Urban fund applies to Dublin City and the Metropolitan Area, the Key Regional Growth Centres of Athlone, Dundalk and Drogheda, towns with a population of more than 10,000 and Trim (as a town of fewer than 10,000 people but with more than 2,500 jobs). Further details on the types of proposals eligible for funding are outlined in Circular FPS05/2016 issued by the DHPLG79.
+Within the EMRA Region the Urban fund applies to Dublin City and the Metropolitan Area, the Key Regional Growth Centres of Athlone, Dundalk and Drogheda, towns with a population of more than 10,000 and Trim (as a town of fewer than 10,000 people but with more than 2,500 jobs). Further details on the types of proposals eligible for funding are outlined in Circular FPS05/2016 issued by the DHPLG<sup>79</sup>.
 
-78 Lead departments include DHPLG, DBEI, DTTAS, DRCD, DAFM, DCCAE, OPW, commercial SOEs, DCYA, DES, DH
+<sup>78 </sup>Lead departments include DHPLG, DBEI, DTTAS, DRCD, DAFM, DCCAE, OPW, commercial SOEs, DCYA, DES, DH
 
-79 http://gov.ie/en/urban-regeneration-and-development-fund/
+<sup>79 </sup>http://gov.ie/en/urban-regeneration-and-development-fund/
 
-## **Rural Regeneration and Development Fund**
+## Rural Regeneration and Development Fund
 
-## **Disruptive Technologies Fund**
+## Disruptive Technologies Fund
 
-As part of Project Ireland 2040, the Government has committed to providing an additional €1 billion for a new Rural Regeneration and Development Fund80 over the period 2019 to 2027. The Fund provides investment to support rural renewal for suitable projects in towns and villages with a population of less than 10,000, and outlying areas. It is administered by the Department of Rural and Community Development. This Fund aims to support sustainable community and economic development in rural Ireland, including through regenerating smaller towns and villages and encouraging entrepreneurship and innovation to support job creation in rural areas. It will be a key instrument to support the objectives of the National Planning Framework, and in particular to achieve Strengthened Rural Economies and Communities – one of the NSOs of the NPF.
+As part of Project Ireland 2040, the Government has committed to providing an additional €1 billion for a new Rural Regeneration and Development Fund<sup>80</sup> over the period 2019 to 2027. The Fund provides investment to support rural renewal for suitable projects in towns and villages with a population of less than 10,000, and outlying areas. It is administered by the Department of Rural and Community Development. This Fund aims to support sustainable community and economic development in rural Ireland, including through regenerating smaller towns and villages and encouraging entrepreneurship and innovation to support job creation in rural areas. It will be a key instrument to support the objectives of the National Planning Framework, and in particular to achieve Strengthened Rural Economies and Communities – one of the NSOs of the NPF.
 
 The Disruptive Technology Innovation Fund (DTIF) is a significant new initiative which aims to support Ireland's innovation ecosystem and to drive collaboration between public bodies, research, SMEs and industry. The DTIF is a competitive challenge-based fund for the development, deployment and commercialisation of innovative technology solutions to a broad range of challenge areas including health, services, energy and food and to achieve the NSOs of the NPF.
 
@@ -73,23 +73,23 @@ The Fund will support ambitious and strategic projects which contribute to susta
 
 ## Climate Action Fund
 
-The Climate Action Fund81, under the Department of Communications, Climate Action and Environment, aims to support initiatives that contribute to the achievement of Ireland's climate and energy targets which will leverage investment by public and private bodies. The Fund has an allocation of at least €500m over the period to 2027 and offers the potential for innovative interventions which, in the absence of support from the Fund, would not otherwise be developed.
+The Climate Action Fund<sup>81</sup>, under the Department of Communications, Climate Action and Environment, aims to support initiatives that contribute to the achievement of Ireland's climate and energy targets which will leverage investment by public and private bodies. The Fund has an allocation of at least €500m over the period to 2027 and offers the potential for innovative interventions which, in the absence of support from the Fund, would not otherwise be developed.
 
 The Climate Action Fund is planned to have a wide-ranging scope supporting projects that can contribute to Ireland's climate and energy targets and wider Government policy priorities, including the development of innovative and scalable solutions, projects that generate wider socio-economic benefits and leverage non-exchequer sourced investment.
 
-80 https://drcd.gov.ie/about/rural/rural-regeneration-development-fund/
+<sup>80 </sup>https://drcd.gov.ie/about/rural/rural-regeneration-development-fund/
 
-81 \quad https://www.dccae.gov.ie/documents/CAF\%20Call\%20 for \%20 Applications.pdf
+<sup>81 \</sup>quad https://www.dccae.gov.ie/documents/CAF\%20Call\%20 for \%20 Applications.pdf
 
 ## Other Investment Mechanisms
 
-## **Enterprise Funding Schemes**
+## Enterprise Funding Schemes
 
 Enterprise Ireland is the state agency responsible for supporting the development of manufacturing and internationally traded services companies, providing a range of enterprise funding and supports from high potential startsups through to large companies and to assist college-based researchers to commercialise researched technologies.
 
 Outside of the funding mechanisms provided for under Project Ireland 2040, the following organisations provide potential funding opportunities for delivery of the RSES:
 
-## **European Funding Programmes**
+## European Funding Programmes
 
 Europe 2020 Strategy is the European Union's (EU) agenda for growth and jobs, emphasising smart, sustainable and inclusive growth as a way to overcome the structural weaknesses in Europe's economy, improve its competitiveness and productivity and underpin a sustainable social market economy. By ensuring good policy alignment, the RSES can drive investment that is targeted towards identified priorities at European, national, regional and local scale, assisting local authorities and others in identifying partnership opportunities and leveraging funding from EU Regional Operational Programmes. EU funding and investment priorities will be revisited post 2020 and EMRA will seek to ensure continued policy alignment with EU policy.
 
@@ -97,13 +97,13 @@ The €60 million Regional Enterprise Development Fund 2017-2020 aims to drive e
 
 Enterprise funding and business supports are also available from other development agencies such as the local enterprise offices.
 
-## **Ireland Strategic Investment Fund**
+## Ireland Strategic Investment Fund
 
 The Ireland Strategic Investment Fund (ISIF), managed and controlled by the National Treasury Management Agency (NTMA), is an €8.9 billion sovereign development fund with a statutory mandate to invest on a commercial basis in a manner designed to support economic activity and employment in Ireland. The fund has a long investment time horizon and therefore can act as a permanent or patient source of long-term capital and drive innovation across multiple industry players to develop and deliver innovative opportunities that might otherwise go unrealised.
 
-## **REGIONAL POLICY OBJECTIVES:**
+## REGIONAL POLICY OBJECTIVES:
 
-## **Implementation of the RSES**
+## Implementation of the RSES
 
 RPO 12.1: Following adoption of the RSES EMRA will establish a RSES implementation group to oversee progress on the implementation of the RSES and to identify opportunities to drive regional development and leverage new funding, partnership
 

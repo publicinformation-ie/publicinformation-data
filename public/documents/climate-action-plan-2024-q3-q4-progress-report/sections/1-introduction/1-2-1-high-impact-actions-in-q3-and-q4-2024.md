@@ -2,7 +2,7 @@
 
 Examples of high impact actions completed and delayed in Q3 and Q4 2024 are in Tables 5 and 6. These include both new Q3 and Q4 actions and rollover delayed and legacy actions. With significant potential for direct emissions reduction, example case study actions are further expanded upon in chapters throughout this progress report. Information on every reportable action is at Appendix 1.
 
-**Table 5** **Examples of high impact actions completed in Q3** **and Q4 2024**
+**Table 5 Examples of high impact actions completed in Q3 and Q4 2024**
 
 | Sector | Actions completed in Q3 and Q4 2024 |
 | --- | --- |
@@ -27,9 +27,9 @@ Examples of high impact actions completed and delayed in Q3 and Q4 2024 are in T
 
 ![](assets/p010-f01.webp)
 
-**Over 100 new and enhanced bus routes launched under the Connecting Ireland** **programme**
+**Over 100 new and enhanced bus routes launched under the Connecting Ireland programme**
 
-**Table 6** **Examples of high impact actions delayed in** **Q3** **and Q4** **2024**
+**Table 6 Examples of high impact actions delayed in Q3 and Q4 2024**
 
 | Sector | Actions delayed in Q3 and Q4 2024 |
 | --- | --- |

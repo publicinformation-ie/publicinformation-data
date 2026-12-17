@@ -1,6 +1,6 @@
 # Training
 
-## **7.1 Training**
+## 7.1 Training
 
 Before taking to the water, undertake a recognised training course in the correct use of the specific type of canoe you wish to use. Be completely familiar with relevant rescue/recovery drills, self-righting techniques, e.g. Eskimo roll, etc. Practice such drills with fellow members of your group. Canoeing Ireland have a comprehensive training and accreditation scheme, which covers river, sea kayaking, open canoes and stand-up paddle boarding on inland waterways. Information regarding training courses and registered training
 

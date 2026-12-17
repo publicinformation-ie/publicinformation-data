@@ -7,9 +7,9 @@ Agriculture was responsible for 36.2% of national emissions in 2024, making it t
 
 At the end of Q4, one CAP25 Agriculture Action remains outstanding in relation to the challenge of securing access to, and cost of, feed in the organic livestock sector' (see case study).
 
-One Agricultural Action from CAP24 has yet to be completed: *Development of ecosystem*  *services through the creation of a carbon*  *farming framework*. While delayed, significant work has been done in this area, and its publication is expected in Q2 2026.
+One Agricultural Action from CAP24 has yet to be completed: *Development of ecosystem services through the creation of a carbon farming framework*. While delayed, significant work has been done in this area, and its publication is expected in Q2 2026.
 
-CAP25 Q2 Action AG/25/4, *Publish Action*  *Plan on Reducing Age of Slaughter*, has been completed. Minister Heydon launched the 'Improved Liveweight Performance Action Plan,' to enhance economic and environmental sustainability across Ireland's beef sector.
+CAP25 Q2 Action AG/25/4, *Publish Action Plan on Reducing Age of Slaughter*, has been completed. Minister Heydon launched the 'Improved Liveweight Performance Action Plan,' to enhance economic and environmental sustainability across Ireland's beef sector.
 
 As in Q3, the total tillage crop area remains at 335,266 hectares, 24,734 hectares short of the 2025 target of 360,000 hectares. Organic farming also remained at 248,000 hectares, with a 2025 target of 250,000.
 
@@ -19,7 +19,7 @@ As in Q3, the total tillage crop area remains at 335,266 hectares, 24,734 hectar
 
 Q1
 
-### **Legacy Actions**
+### Legacy Actions
 
 Launch a 60% grant-aided Nutrient Storage
 Scheme to support reduced reliance on chemical fertiliser

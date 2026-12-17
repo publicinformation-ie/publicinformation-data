@@ -2,7 +2,7 @@
 
 Further detail on all of the recommendations, summarised below, is provided in the Implementation Plan. Recommendations around sustainable transport incentives are captured later in this chapter under the work of the Captive Car Users Sub-Group.
 
-## **Introduction**
+## Introduction
 
 For most trips, transport is a derived demand in that people don't travel for travel's sake, but because they wish to access places to satisfy a need (work, education, leisure, etc). In this way transport is personal, it is a means to an end, e.g. for pupils to get to school. An important component of an effective demand management strategy is to explore generators of large quantities of travel demand and to identify physical and motivational interventions that will influence travel choices. In Ireland, many trips every day are associated with public sector employment, education, tourism and sports. The focus of this subgroup was to discuss and identify transport demand measures that aim to change mobility habits associated with these generators of demand, to support a reduction in personal car use whilst addressing the need to travel and access services.
 
@@ -22,15 +22,15 @@ Recommendation 26: Work with the insurance industry to examine how it can contri
 
 There are many wider benefits to encouraging sustainable travel linked to generators of demand, such as direct improvements to people's health and wellbeing. For example, encouraging children to walk, cycle or scoot to school helps them build physical activity into their day. In turn, physical activity on the way to school is linked to measurable increases in concentration, positivity and academic performance leading to further advantages. Reducing car traffic around schools helps address air quality and noise pollution, bringing about more benefit to children's health and wellbeing.
 
-## **Measures Discussed**
+## Measures Discussed
 
 In collaboration with various stakeholders, this sub-group gathered a comprehensive set of measures aimed at delivering the objectives of the Strategy. These measures have been grouped as follows:
 
-**Encourage sustainable**  **transport through information**  **and promotion**
+**Encourage sustainable transport through information and promotion**
 
-**Improve the availability**  **of sustainable transport**  **though measures targeted at**  **generators of demand**
+**Improve the availability of sustainable transport though measures targeted at generators of demand**
 
-**Support behaviour change**  **with targeted interventions**  **to lower barriers to**  **sustainable transport use**
+**Support behaviour change with targeted interventions to lower barriers to sustainable transport use**
 
 - • Public information campaigns
 - • Sustainable transport auditing / awards
@@ -43,7 +43,7 @@ In collaboration with various stakeholders, this sub-group gathered a comprehens
 - • Destination amenities
 - • Workplace shuttle buses
 
-### **Sustainable transport for schools**
+### Sustainable transport for schools
 
 - • Bicycle training in schools
 - • Safe Routes to School programme expansion
@@ -51,11 +51,11 @@ In collaboration with various stakeholders, this sub-group gathered a comprehens
 
 Organisations may take a number of steps to support sustainable travel practices among staff, such as implementing travel plans and providing amenities that support active travel. These efforts can be assessed against a set of criteria, with organisations audited and accreditation provided based on these criteria. Awards can be granted for outstanding achievements in growing sustainable transport. Communicating the success of such change also plays an important role.
 
-## **Encourage Sustainable Transport** **Through Information and** **Promotion**
+## Encourage Sustainable Transport Through Information and Promotion
 
 This measure is about using wide-reaching public information campaigns to increase awareness of and promote sustainable transport. In areas where car preference is strongly embedded, public information campaigns and sustainable transport promotion brings about better overall results when delivered alongside other interventions to address shortcomings in the availability of alternatives.
 
-## **Support Behaviour Change with** **Targeted Interventions to Lower** **Barriers to Sustainable Transport** **Use**
+## Support Behaviour Change with Targeted Interventions to Lower Barriers to Sustainable Transport Use
 
 Another role of public information campaigns is to communicate the outcomes of sustainable transport investment and so support wider change. Promoting the benefits of sustainable infrastructure projects in a pre-emptive way can minimise opposition to change. There is potential to integrate sustainable transport campaigns with other relevant public information activities, such as promoting healthier lifestyles.
 
@@ -77,15 +77,15 @@ The provision of additional amenities within a workplace such as shower faciliti
 
 To further facilitate travel behaviour change among staff and other visitors, travel plans can be designed and implemented at workplaces, educational campuses, and at other organisations. A Smarter Travel Plan is a package of measures aimed at supporting sustainable travel for work related journeys. A smart travel plan comprises actions to promote walking, cycling, public transport, and carsharing instead of private car use, and the use of technology and flexible working practices instead of travel. Survey results from the Smarter Travel Programme show a shift from single car usage to more sustainable modes of transport, with single-car usage declining on average by 7%. Campuses and Partners located outside Dublin registered the largest declines in single car usage; -8% and -14% respectively. Noticeable movements towards greater walking and cycling modes are also reported.
 
-For workplaces that are located some distance away from public transport or active travel options, carpooling programmes and workplace shuttle buses can help bridge the gap. This can be a useful solution for businesses located at outof-town business park sites. Shuttle buses may be offered for an entire site or may be specific to individual employers. Workplace shuttle buses can form a useful part of a Workplace Travel Plan.
+For workplaces that are located some distance away from public transport or active travel options, carpooling programmes and workplace shuttle buses can help bridge the gap. This can be a useful solution for businesses located at out-of-town business park sites. Shuttle buses may be offered for an entire site or may be specific to individual employers. Workplace shuttle buses can form a useful part of a Workplace Travel Plan.
 
-At present the sports capital and equipment programme provides funding for EV charging facilities, as well as security measures such as CCTV and bicycle parking. There are potentially, however, more opportunities for reducing the impact that travelling to sports events has on carbon emissions. At present, the purposes for which sports grants can be received do not include funding for minibuses or footpaths, both of which could reduce private car trips. It could also be made a requirement to meet certain sustainable transport criteria to qualify for nontransport related sports grants so that investment in sustainable transport is delivered alongside other improved facilities.
+At present the sports capital and equipment programme provides funding for EV charging facilities, as well as security measures such as CCTV and bicycle parking. There are potentially, however, more opportunities for reducing the impact that travelling to sports events has on carbon emissions. At present, the purposes for which sports grants can be received do not include funding for minibuses or footpaths, both of which could reduce private car trips. It could also be made a requirement to meet certain sustainable transport criteria to qualify for non-transport related sports grants so that investment in sustainable transport is delivered alongside other improved facilities.
 
-## **Improve the Availability of** **Sustainable Transport Through** **Measures Targeted at Generators** **of Demand**
+## Improve the Availability of Sustainable Transport Through Measures Targeted at Generators of Demand
 
 By improving the sustainable alternatives on offer, people are encouraged to make a more sustainable choice. The sub-group discussed a variety of measures which could achieve this.
 
-## **Sustainable Transport for Schools**
+## Sustainable Transport for Schools
 
 Funding will also be an issue. In many instances, ongoing funding is required to deliver initiatives.
 
@@ -99,7 +99,7 @@ School bus services provide a convenient alternative to taking the car. A review
 
 Some of these measures will require the collection of data before and after the measure is put in place. This would include data on the modes of transport used, to find out how many people switched to sustainable travel as a result of a measure. It can be valuable to get specific data, such as for bike library users to find out the proportion who switch from car to cycling, separate from those who may have switched from walking to cycling.
 
-## **Challenges**
+## Challenges
 
 Further considerations would include location, accessibility, and social impacts and risks. While it was considered that most measures could broadly be applied to all geographies, some environments presented unique challenges. Initiatives in rural areas may have to differ in implementation to urban areas for example. Different mobility requirements might necessitate a difference in approach for some measures. This would be to ensure that there is equity of opportunity to participate.
 
@@ -113,15 +113,15 @@ Measures that were discussed have the potential to be transformative for transpo
 
 ![](assets/p106-f01.webp)
 
-## **Conclusion and** **Recommendations**
+## Conclusion and Recommendations
 
 to walk, cycle, use public transport or carpool in their commute will contribute to staff wellbeing as well as reducing transport-related emissions. The installation of bike racks for staff and customers would be essential.
 
-### **Encourage Sustainable Transport Through** **Information and Promotion**
+### Encourage Sustainable Transport Through Information and Promotion
 
 As part of the strategic development of Ireland's hub sector, the Department of Rural and Community Development and the Gaeltacht (DRCDG) in conjunction with the Department of Enterprise, Tourism and Employment (DETE) are leading on the formulation of a National Hub Strategy. As part of this Strategy, DETE will lead on the enterprise pillar while DRCDG will be the lead department for coworking in hubs and digital services at Broadband Connection Points.
 
-Given the important role that companies can have in shaping travel behaviour, recommendations have been developed to support and strengthen focus on transport and mobility related dimensions of corporate sustainability requirements. For example, working in a collaborative way, it is expected that larger businesses, or groups of businesses (for example, in business parks) would be encouraged to prepare a Smarter Travel Workplace Plan and to apply to the NTA's Smarter Travel Mark. Supported by the NTA Smarter Travel Programme, plans would include targets for supporting a reduction in carbased business travel, and the removal of free workplace car-parking, coupled with supports for sustainable mobility options and incentives for the delivery of online services and the promotion of remote work.
+Given the important role that companies can have in shaping travel behaviour, recommendations have been developed to support and strengthen focus on transport and mobility related dimensions of corporate sustainability requirements. For example, working in a collaborative way, it is expected that larger businesses, or groups of businesses (for example, in business parks) would be encouraged to prepare a Smarter Travel Workplace Plan and to apply to the NTA's Smarter Travel Mark. Supported by the NTA Smarter Travel Programme, plans would include targets for supporting a reduction in car-based business travel, and the removal of free workplace car-parking, coupled with supports for sustainable mobility options and incentives for the delivery of online services and the promotion of remote work.
 
 The initial focus of the Connected Hubs initiative was on establishing a network of remote working hubs and achieving the initial critical mass. As part of the strategy and in this instance the strategic development of the Connected Hubs network, businesses that can work remotely will be encouraged to support remote working from hubs to (amongst other things) reduce commuting distances for workers. The remote working pillar of the National Hub Strategy will be developed to incorporate specific named commitments in this area.
 
@@ -141,7 +141,7 @@ In addition, under this recommendation, companies would ensure that everybody wh
 
 As part of this recommendation, and in line with DETE's Climate Toolkit 4 Business, companies could support all staff to adopt more sustainable commutes and work options. Supporting staff
 
-carbon footprint. The SEAI Energy Academy is a free online training resource and offers a module on eco-driving to help you learn the basics of ecodriving techniques.
+carbon footprint. The SEAI Energy Academy is a free online training resource and offers a module on eco-driving to help you learn the basics of eco-driving techniques.
 
 - ᴏ Incentives for sustainable business travel such as employer-led shared mobility allowances, exploring how shared mobility uptake could be promoted through tax efficient incentivisation. One example might be a 'gift' to employees of pre-paid credit for the use of shared micromobility (bike, ebike and/or Personal Powered Transporters/PPTs) over the course of a tax year on a tax-free basis.
 - ᴏ An early, short review of existing park and ride facilities (e.g., New Park and Share Facility (M1), and if proven to be successful, the preparation and publications of a plan for extending these facilities nationwide by 2030.
@@ -160,7 +160,7 @@ Recommendation 16: Encourage greater utilisation of remote working from hubs.
 
 Recommendation 24: Strengthening focus on transport/mobility related dimensions of corporate sustainability requirements.
 
-## **Improve the Availability of** **Sustainable Transport Through** **Measures Targeted at Generators** **of Demand**
+## Improve the Availability of Sustainable Transport Through Measures Targeted at Generators of Demand
 
 Further to rich discussion by the sub-group and building on the 91 actions that were progressed under the 2022 SMP, the following are recommended for advancement as actions in the next iteration of the SMP Action Plan 2026-2030. Among the measures suggested for consideration that would support the objectives of this Strategy include:
 
@@ -199,7 +199,7 @@ Recommendation 20: Leverage potential of Civil Service Motor Travel Rates to eff
 - ᴏ Circular 05/23 initiatives to assist SMEs in Public Procurement
 - ᴏ National GPP guidance and criteria sets produced by the EPA.
 
-## **Support Behaviour Change with** **Targeted Interventions to Lower** **Barriers to Sustainable Transport** **Use**
+## Support Behaviour Change with Targeted Interventions to Lower Barriers to Sustainable Transport Use
 
 In order to effect behavioural change and reduce induced demand for car travel across sectors, attractions with annual visitor numbers over 300,000 would be encouraged to target a higher % of arrivals by sustainable travel options via Vehicle Proportion Reduction Plans. Where public transport alternatives are in place, all airports and events attracting over 20k will also be encouraged to identify measures, including the promotion of available public transport, to support captive car users/event attendees.
 
@@ -221,7 +221,7 @@ Recommendation 23: Sporting organisations will encourage less car travel to spor
 
 continue to be a challenge in meeting extra demand. Therefore, a phased implementation of the review's recommendations commenced in September 2024. Planned pilot projects in the 2024/2025 school years will provide valuable insight on the impact on the scheme of increased demand, the possibilities to integrate public transport services with school transport services and the possibilities to facilitate more sustainable modes of transport. The findings from the evaluation will guide the planning and implementation needed for a national rollout of a revised School Transport Scheme. Implementation of the recommendations will continue to be planned, subject to resources being available to meet the increased demand. Recommendations with a focus on the education sector are defined as follows:
 
-## **Sustainable Transport for Schools**
+## Sustainable Transport for Schools
 
 It is clear from discussions above that support measures are needed to expand the School Transport Scheme (STS) and to continue to progress the Safe Routes to School Programme.
 

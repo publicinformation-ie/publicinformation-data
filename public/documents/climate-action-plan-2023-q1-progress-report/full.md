@@ -10,7 +10,7 @@ Source: https://assets.gov.ie/static/documents/climate-action-plan-2023-first-pr
 
 ![](assets/p001-f01.webp)
 
-#### **Climate Action Plan 2023**
+#### Climate Action Plan 2023
 
 ##### Progress Report
 
@@ -18,7 +18,7 @@ Source: https://assets.gov.ie/static/documents/climate-action-plan-2023-first-pr
 
 ![](assets/p001-f02.webp)
 
-###### **Table of Contents**
+###### Table of Contents
 
 | Ιa | ible of | f Contents | i |
 | --- | --- | --- | --- |
@@ -32,9 +32,9 @@ Source: https://assets.gov.ie/static/documents/climate-action-plan-2023-first-pr
 | 2 | Agr | riculture | 8 |
 | 3 | Tra | ansport | 11 |
 | 4 | Electricity | | |
-| 5 | Land Use, Land Use Change and Forestry | | | |
+| 5 | Land Use, Land Use Change and Forestry | | |
 | 6 | Buildings | | |
-| 7 | Industry 23 | | | |
+| 7 | Industry 23 | | |
 
 ## Executive Summary
 
@@ -42,11 +42,11 @@ Source: https://assets.gov.ie/static/documents/climate-action-plan-2023-first-pr
 
 *Pages 3–3*
 
-#### **1** **Executive** **Summary**
+#### 1 Executive Summary
 
 This is the first Progress Report on Climate Action Plan (CAP) 2023, detailing progress on 36 actions due for delivery and reporting in Q1 2023. A **delivery rate of 75%** was achieved.
 
-Reflecting the six high impact areas identified in CAP23, the report is organised into sectoral chapters, in order of emissions impact (Agriculture, Transport, Electricity, LULUCF, Buildings and Industry). As a result of efforts to streamline the CAP23 Annex to focus on high impact actions, and given the smaller number of actions under consideration this quarter compared to previous progress reports, more attention is paid to the qualitative descriptions of actions and sectoral progress. This includes attention to Key Performance Indicators (KPIs) established under CAP23, state of play on emissions targets1 , recent emissions trends, action case studies and foresight on key actions due later in 2023.
+Reflecting the six high impact areas identified in CAP23, the report is organised into sectoral chapters, in order of emissions impact (Agriculture, Transport, Electricity, LULUCF, Buildings and Industry). As a result of efforts to streamline the CAP23 Annex to focus on high impact actions, and given the smaller number of actions under consideration this quarter compared to previous progress reports, more attention is paid to the qualitative descriptions of actions and sectoral progress. This includes attention to Key Performance Indicators (KPIs) established under CAP23, state of play on emissions targets<sup>1</sup> , recent emissions trends, action case studies and foresight on key actions due later in 2023.
 
 It is worth noting that the CAP23 Annex also identified a number of 'non-reportable' actions and sub-actions (marked with an asterisk \*) that provide important detail of ongoing work, and previously established activity being undertaken in support of climate action. The continued implementation of these activities is assumed and they do not fall to be reported anew to Government. Some further actions often better align with internal Departmental or Taskforce reporting (e.g., related to project management) and similarly do not warrant centralised quarterly reporting by the Department of the Taoiseach.
 
@@ -58,7 +58,7 @@ Progress reporting on CAP23 is therefore largely confined to actions relating to
 
 Extreme weather events continue to ravage various parts of the world, causing significant damage and loss of life. In January, severe flooding occurred in Indonesia, while in February, the United States experienced a polar vortex that caused freezing temperatures
 
-1 This includes attention to published Sectoral Emission Ceilings as well as EPA emissions projections under WEM (with existing measures) and WAM (with additional measures) scenarios. The WEM scenario includes policies and measures already in place when projections were compiled (in this case, to the end of 2020, including from CAP19). The WAM scenario assumes implementation of planned government policies and measures and models their predicted impact on GHGs (in this case, planned measures from CAP21).
+<sup>1</sup> This includes attention to published Sectoral Emission Ceilings as well as EPA emissions projections under WEM (with existing measures) and WAM (with additional measures) scenarios. The WEM scenario includes policies and measures already in place when projections were compiled (in this case, to the end of 2020, including from CAP19). The WAM scenario assumes implementation of planned government policies and measures and models their predicted impact on GHGs (in this case, planned measures from CAP21).
 
 and power outages in several states. March saw wildfires breaking out in Australia and California. A European heatwave, likely "supercharged" from climate change, meant much of mainland Europe experienced jarringly mild summer temperatures in the depths of winter.
 
@@ -78,11 +78,10 @@ Overall, the news and events of Q1 2023 demonstrate the ongoing urgency of the c
 
 In total, 36 actions were scheduled for delivery and reporting in Q1 2023. An implementation rate of 75% was achieved, with 27 measures completed on time this quarter. Delivery rates by responsible Department are detailed in Table 1.
 
-**Table 1** **Delivery rate by Department on Q1 2023 measures**
+**Table 1 Delivery rate by Department on Q1 2023 measures**
 
-|  | | | | | | |
-| --- | --- | --- | --- | --- | --- | --- |
 | Department | No. of Q1 actions due | Complete | Delayed | Delivery Rate |
+| --- | --- | --- | --- | --- |
 | DECC | 14 | 10 | 4 | 71% |
 | DAFM | 11 | 10 | 1 | 91% |
 | DPER | 4 | 1 | 3 | 25% |
@@ -102,7 +101,7 @@ With significant potential for direct emissions reduction, examples of high impa
 
 Any delays in implementation must be urgently overcome to meet legally binding emissions reduction targets at EU and national levels.
 
-**Table 2** **Examples of high impact sectoral actions and sub-actions completed in Q1 2023**
+**Table 2 Examples of high impact sectoral actions and sub-actions completed in Q1 2023**
 
 | Sector | Action / sub-action completed in Q1 2023 |
 | --- | --- |
@@ -114,7 +113,7 @@ Any delays in implementation must be urgently overcome to meet legally binding e
 |  | LU/23/10: Launch the CAP Strategic Plan and include a Low Input Peat Grassland Measure under ACRES |
 | Buildings | BE/23/13: Introduce a new tax incentive to encourage small-scale landlords to undertake retrofitting works while tenant in situ |
 
-**Table 3** **Examples of high impact sectoral actions and sub-actions delayed in Q1 2023**
+**Table 3 Examples of high impact sectoral actions and sub-actions delayed in Q1 2023**
 
 | Sector | Action / sub-action delayed in Q1 2023 | |
 | --- | --- | --- |
@@ -126,11 +125,11 @@ Any delays in implementation must be urgently overcome to meet legally binding e
 
 *Pages 6–7*
 
-In addition to headline sectoral actions, it is important to acknowledge a number of crosscutting actions completed and delayed in Q1 2023 that support the delivery of climate action from finance, planning, research, engagement, resilience, and leadership standpoints. This includes a range of actions across CAP23 chapters dedicated to Just Transition, Citizen Engagement, Research & Innovation, Governance, Carbon Pricing, Adaptation, International and Public Sector Leading by Example.
+In addition to headline sectoral actions, it is important to acknowledge a number of cross-cutting actions completed and delayed in Q1 2023 that support the delivery of climate action from finance, planning, research, engagement, resilience, and leadership standpoints. This includes a range of actions across CAP23 chapters dedicated to Just Transition, Citizen Engagement, Research & Innovation, Governance, Carbon Pricing, Adaptation, International and Public Sector Leading by Example.
 
 While more difficult to quantify and attribute direct emissions reductions, these actions provide an important enabling framework for individual, household, community, public sector, and business-level climate action. Examples of high impact cross-cutting actions completed and delayed in Q1 2023 are detailed in Table 4 and Table 5. Detail on all cross-cutting actions due for reporting are contained in Appendix 1.
 
-**Table 4** **Examples of high impact cross-cutting** **actions and sub-actions completed in Q1 2023**
+**Table 4 Examples of high impact cross-cutting actions and sub-actions completed in Q1 2023**
 
 | Cross-Cutting Policy Area | Action / sub-action completed in Q1 2023 | | |
 | --- | --- | --- | --- |
@@ -141,7 +140,7 @@ While more difficult to quantify and attribute direct emissions reductions, thes
 | Adaptation | AD/23/6: Finalise scoping report on coastal change management |
 | International | IC/23/3: Conclusion of an ambitious legally binding instrument on marine conservation in the high seas |
 
-**Table 5** **Examples of high impact cross-cutting actions and sub-actions delayed** **in Q1 2023**
+**Table 5 Examples of high impact cross-cutting actions and sub-actions delayed in Q1 2023**
 
 | Cross-Cutting Policy Area | Action / sub-action completed in Q1 2023 | | |
 | --- | --- | --- | --- |
@@ -174,9 +173,9 @@ Further detail on the sectoral measures due for delivery in Q1 2023 is provided 
 
 *Pages 9–11*
 
-#### **2** **Agriculture**
+#### 2 Agriculture
 
-##### **Agriculture Emissions Context**
+##### Agriculture Emissions Context
 
 Share of GHGs in Ireland in 2021 33.33%
 
@@ -246,11 +245,11 @@ Encourage extensive livestock farming practices through eco-schemes
 
 Proposal for a cow reduction or an exit scheme
 
-##### *In Focus in Q1 2023:* *Agriculture*
+##### *In Focus in Q1 2023: Agriculture*
 
 **Did You Know?** A number of payment and support schemes opened to farmers in Q1 2023 under Ireland's new Common Agricultural Policy Strategic Plan. This will continue supporting farm incomes in producing world class, safe and sustainable food, and help us achieve climate and environment ambitions. By structuring farm payments with climate action in mind, farmers can now apply to schemes that help to reduce emissions, limit pollution, restore biodiversity and sequester carbon.
 
-**What's** **new?** The €1.5billion Agri-Climate Rural Environment Scheme (ACRES) in particular (AG/23/11) will help to improve biodiversity, climate, air and water quality through both national and area-based actions. In Q1, 46,000 applications were received and approved by DAFM. This enabled the achievement of a number of related LULUCF actions in CAP23, allowing farmers to receive funding for, among other things, the planting of cover crops to help stop soil erosion (LU/23/4), improving carbon sequestration on mineral grasslands (LU/23/7), low input peat soils management (LU/23/10) and tree and hedgerow planting (LU/23/21).
+**What's new?** The €1.5billion Agri-Climate Rural Environment Scheme (ACRES) in particular (AG/23/11) will help to improve biodiversity, climate, air and water quality through both national and area-based actions. In Q1, 46,000 applications were received and approved by DAFM. This enabled the achievement of a number of related LULUCF actions in CAP23, allowing farmers to receive funding for, among other things, the planting of cover crops to help stop soil erosion (LU/23/4), improving carbon sequestration on mineral grasslands (LU/23/7), low input peat soils management (LU/23/10) and tree and hedgerow planting (LU/23/21).
 
 ## Transport
 
@@ -258,11 +257,11 @@ Proposal for a cow reduction or an exit scheme
 
 *Pages 12–14*
 
-#### **3** **Transport**
+#### 3 Transport
 
-##### **Transport Emissions Context**
+##### Transport Emissions Context
 
-**Share of GHGs**  **in Ireland in**  **2021** **15.7%**
+**Share of GHGs in Ireland in 2021 15.7%**
 
 Overall, transport accounted for 15.7% of Ireland's total GHGs in 2021, increasing by 6.7% in 2021 on the previous year (Figure 3). Transport emissions overall have increased by 112.2% between 1990 and 2021, the greatest increase of all sectors (Figure 4).
 
@@ -346,9 +345,9 @@ Earlier in Q1, Ireland's first EV charging infrastructure strategy was published
 
 *Pages 15–17*
 
-#### **4** **Electricity**
+#### 4 Electricity
 
-##### **Electricity Emissions Context**
+##### Electricity Emissions Context
 
 14.4%
 
@@ -362,7 +361,7 @@ CAP23 continues ambition to increase renewable electricity generation to 80% by 
 
 The Plan further aims to produce green hydrogen from surplus renewable electricity and introduces targets and actions to create new flexible gas-fired generation of at least 2GW to assist with energy security during the transition. Increased
 
-**Figure 5** **Electricity** **emissions growth in 2021**
+**Figure 5 Electricity emissions growth in 2021**
 
 attention is also given to accelerating other flexibilities (including storage) and demand side management.
 
@@ -426,7 +425,7 @@ Enhanced reporting framework for large energy users
 
 Companies who sell large amounts of energy have targets under the scheme. They must offer supports to make your home or business more energy efficient (e.g. insulation, window glazing, changed heating systems or information provision). For every unit of energy saved, they achieve energy credits towards their targets. This will help Ireland to reach national and European energy saving targets.
 
-From 2014 - 2020 obligated parties supported energy efficiency in more than 290,000 dwellings and over 3,000 businesses. This offset c.1.2Mt of CO2 emissions and resulted in recurring financial savings of approximately €240 million per year.
+From 2014 - 2020 obligated parties supported energy efficiency in more than 290,000 dwellings and over 3,000 businesses. This offset c.1.2Mt of CO<sup>2</sup> emissions and resulted in recurring financial savings of approximately €240 million per year.
 
 **What's new?** The newly redesigned scheme is now being implemented as of January this year. The scheme has been redesigned in response to amendments to the EU Energy Efficiency Directive (EED) and the Government's climate priorities. This will build on the obligation scheme that has been in place since 2014 and will contribute significantly to the delivery of Ireland's energy-saving target under the revised EED.
 
@@ -436,11 +435,11 @@ From 2014 - 2020 obligated parties supported energy efficiency in more than 290,
 
 *Pages 18–20*
 
-#### **5** **Land** **Use,** **Land** **Use** **Change** **and** **Forestry**
+#### 5 Land Use, Land Use Change and Forestry
 
 ![](assets/p018-f01.webp)
 
-##### **LULUCF Emissions Context**
+##### LULUCF Emissions Context
 
 Land Use, Land Use Change and Forestry (LULUCF) has been an emissions source in Ireland since 1990. Land uses emitted 7.8Mt CO2 eq in 2021, roughly equivalent to emissions from the entire residential sector. Emissions from LULUCF are 25% higher than in 1990 (Figure 7).
 
@@ -517,9 +516,9 @@ Phase II will build on the evidence gathered and also commenced in Q1 2023 (LU/2
 
 *Pages 21–23*
 
-##### **6** **Buildings**
+#### 6 Buildings
 
-###### **Buildings Emissions Context**
+##### Buildings Emissions Context
 
 Share of GHGs in Ireland in 2021 12.3%
 
@@ -535,14 +534,14 @@ CAP23 focuses on enhancing home heating efficiencies and investing in renewable 
 
 CAP23 brings an increased focus on district heating compared to previous CAPs, targeting up to 2.5 TWh of district heating installed capacity by 2030. Improved building regulations will also require that all new dwellings are built to Nearly Zero
 
-**Figure 8** **Residential**  **emissions reduction in 2021**
+**Figure 8 Residential emissions reduction in 2021**
 
 Energy Building (NZEB) standard by 2025, and Zero Emission Building (ZEB) standard by 2030. Finally, roadmaps to decarbonise commercial and public building stocks are also a priority in CAP23 along with the exploration of other novel heating sources such as renewable gas and geothermal energy.
 
 ![Figure 9 Residential emissions trends 1990-2021 (EPA, 2022)](assets/p021-f02.webp)
 ![Figure 10 Commercial and public building emissions trends 1990-2021 (EPA 2022)](assets/p022-f01.webp)
 
-###### *In Focus in Q1 2023: Buildings*
+##### *In Focus in Q1 2023: Buildings*
 
 **Did You Know?** In the residential rental sector, the incentives to invest in energy efficiency upgrades are misaligned between landlords and tenants, i.e. the benefits of retrofitting a house or apartment for warmer, more comfortable and cheaper-to-run homes do not primarily accrue to the person who pays for the transaction. This can impact negatively on the energy performance of the sector and in ensuring a Just Transition for those who rent.
 
@@ -550,7 +549,7 @@ Energy Building (NZEB) standard by 2025, and Zero Emission Building (ZEB) standa
 
 ![](assets/p023-f01.webp)
 
-###### Gap to Target
+##### Gap to Target
 
 ![](assets/p023-f02.webp)
 
@@ -634,9 +633,9 @@ Rollout of Pathfinder Programme for cost effective public sector retrofitting
 
 *Pages 24–26*
 
-#### **7** **Industry**
+#### 7 Industry
 
-##### **Industry Emissions Context**
+##### Industry Emissions Context
 
 Share of GHGs in Ireland in 2021
 
@@ -667,7 +666,7 @@ If you are interested in joining or have any queries about LIEN, please email bu
 
 ![](assets/p026-f01.webp)
 
-##### **Gap to Target**
+##### Gap to Target
 
 ![](assets/p026-f02.webp)
 

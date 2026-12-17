@@ -2,7 +2,7 @@
 
 ![](assets/p242-f01.webp)
 
-## **NOTES:**
+## NOTES:
 
 - 1. For situations where a stepped cycle track (60-75mm above road level) crosses a side road with priority.
 - 2. Cycle track typically 60mm below footpath level on approach and level remains constant through the junction (no dipping).
@@ -14,9 +14,9 @@
 - 8. Stop line on side road located at rear of footpath. Motorists exit in two stages.
 - 9. Ensure good visibility for all road users.
 
-#### **ROAD MARKINGS (Refer to TSM Chapter 7)**
+#### ROAD MARKINGS (Refer to TSM Chapter 7)
 
-#### **KEY DIMENSIONS** **KEY FEATURES**
+#### KEY DIMENSIONS KEY FEATURES
 
 - **a** 2m typically (refer to DMURS)
 - **b** 2m typically (refer to width calculator)
@@ -27,7 +27,7 @@ Pole with Stop sign RUS 027 on side f1 **f1**
 
 - Varies (RRM 002B shown) **A**
 - RRM 023 **B**
-- RRM 117 M 116 **C** **D**
+- RRM 117 M 116 **C D**
 - RRM 001 **E**
 
 RRM 036
@@ -42,7 +42,7 @@ Buff blister tactile
 
 ![](assets/p242-f03.webp)
 
-## **TL405 Stepped Cycle Track Crossing Side Road with Priority**
+## TL405 Stepped Cycle Track Crossing Side Road with Priority
 
 Perspective view of set back side road crossing
 

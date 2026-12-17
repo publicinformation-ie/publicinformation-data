@@ -4,7 +4,7 @@
 
 ### 2025 Abatement Potential:
 
-### **Theme:**
+### Theme:
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
@@ -12,7 +12,7 @@ Included in Basket of Sustainable Transport/Demand Management Measures: 0.7 MtCO
 
 **Horizontal/Cross-cutting**
 
-### **Measure: Enhanced Governance & Accelerating Implementation**
+### Measure: Enhanced Governance & Accelerating Implementation
 
 | Action Number | Actions | Steps necessary for delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -26,15 +26,15 @@ Included in Basket of Sustainable Transport/Demand Management Measures: 0.7 MtCO
 
 ### 2025 Abatement Potential:
 
-### **Theme:**
+### Theme:
 
 ### Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
 Included in Basket of Sustainable Transport/Demand Management Measures: 0.7 MtCO2eq.
 
-### **Horizontal/Cross-cutting**
+### Horizontal/Cross-cutting
 
-### **Measure: Communications Strategy**
+### Measure: Communications Strategy
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -44,15 +44,15 @@ Included in Basket of Sustainable Transport/Demand Management Measures: 0.7 MtCO
 
 ### 2025 Abatement Potential:
 
-### **Theme:**
+### Theme:
 
 ### Reduction in Total Vehicle Kilometres and Fuel Usage, Commercial Vehicle Targets
 
 Abatement is distributed across all key decarbonisation channels: HGV + LGV combined: 0.14 MtCO2eq.
 
-### **Horizontal/Cross-Cutting**
+### Horizontal/Cross-Cutting
 
-### **Measure: Haulage and Logistics**
+### Measure: Haulage and Logistics
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Abatement is distributed across all key decarbonisation channels: HGV + LGV comb
 | cert syst cou med for d and | establish a national ertification/accreditation ystem for eco-driving ourses and consider echanisms and incentives or operators to adopt and maintain eco-driving cractises | Completion of procurement for qualified supplier to prepare standard. Acceptance of that standard by the Department | National Certification/ Accreditation system established | Q3 2024 | D/Transport | RSA, FTAI, IRHA |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
-| Theme: Avoid | | | 2025 KPI: Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips | | 2025 Abatement Potential: Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 MtCO2eq. | |
+| Theme: Avoid | | | 2025 KPI: Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips | | 2025 Abatement Potential: Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 MtCO<sub>2</sub>eq. | |
 | --- | --- | --- | --- | --- | --- | --- |
 | Measure: S | Measure: Strategic Transport Planning | | | | | |
 | Actions | | |  |  |  |  |
@@ -83,7 +83,7 @@ Included in Basket of Sustainable Transport /
 
 Shift
 
-Demand Management Measures: 0.7 MtCO2eq.
+Demand Management Measures: 0.7 MtCO<sub>2</sub>eq.
 
 ## Measure: Active Travel Infrastructure Programme
 
@@ -95,7 +95,7 @@ Demand Management Measures: 0.7 MtCO2eq.
 
 ### 2025 KPI:
 
-### **Theme:**
+### Theme:
 
 Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips
 
@@ -105,7 +105,7 @@ Included in Basket of Sustainable Transport
 
 Demand Management Measures: 0.7 MtCO2eq.
 
-### **Measure: Major Public Transport Infrastructure Programme**
+### Measure: Major Public Transport Infrastructure Programme
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -116,9 +116,9 @@ Demand Management Measures: 0.7 MtCO2eq.
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Rail Review (SRR) |  |  |  |  |  |
 
-### **Theme:** **Shift** 2025 KPI: Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips 2025 Abatement Potential: Included in Basket of Sustainable Transport / Demand Management Measures: 0.7 MtCO2eq.
+### **Theme: Shift** 2025 KPI: Reduction in Total Vehicle Kilometres and Fuel Usage, and Increase in Sustainable Transport Trips 2025 Abatement Potential: Included in Basket of Sustainable Transport / Demand Management Measures: 0.7 MtCO2eq.
 
-### **Measure: Public Transport Services and Escort to Education Journeys**
+### Measure: Public Transport Services and Escort to Education Journeys
 
 | Actions |  | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -150,7 +150,7 @@ Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 MtC
 
 **Shift**
 
-### **Measure: Smart, Shared and Integrated Mobility**
+### Measure: Smart, Shared and Integrated Mobility
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -163,7 +163,6 @@ Included in Basket of Sustainable Transport/ Demand Management Measures: 0.7 MtC
 
 | Theme: |
 | --- |
-|  |
 
 Increasing Biofuels Blend Rates to E10/B12
 
@@ -171,7 +170,7 @@ Increasing Biofuels Blend Rates to E10/B12
 
 **Improve**
 
-### **Measure: Decarbonising Public Transport & School Transport Services**
+### Measure: Decarbonising Public Transport & School Transport Services
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -186,7 +185,7 @@ Increasing Biofuels Blend Rates to E10/B12
 |  | 300 PSO bus EVs, |  |
 |  | expansion of electrified rail services |  |
 
-### **Measure: EV Charging Infrastructure Strategy & ZEVI work programme**
+### Measure: EV Charging Infrastructure Strategy & ZEVI work programme
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -199,7 +198,7 @@ Increasing Biofuels Blend Rates to E10/B12
 | --- | --- | --- |
 | Improve | Increasing Biofuels Blend Rates to E10/ B12 | 0.53 MtCO eq. 2 |
 
-### **Measure: Renewable Fuels for Transport**
+### Measure: Renewable Fuels for Transport
 
 | Action Number | Actions | Steps Necessary for Delivery | Output | Timeline | Lead | Stakeholders |
 | --- | --- | --- | --- | --- | --- | --- |

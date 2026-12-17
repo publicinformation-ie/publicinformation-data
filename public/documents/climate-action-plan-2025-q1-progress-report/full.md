@@ -11,7 +11,7 @@ Source: https://assets.gov.ie/static/documents/CAP25\_Q1\_Progress\_Report\_-\_F
 ![](assets/p001-f01.webp)
 ![](assets/p001-f02.webp)
 
-#### **Climate Action Plan**
+#### Climate Action Plan
 
 2025
 
@@ -19,7 +19,7 @@ Q1 Progress Report
 
 ![](assets/p001-f03.webp)
 
-#### **Table of Contents**
+#### Table of Contents
 
 | 1 | Executive Summary | |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ To provide more detail on these risks and delivery profiles, this report is orga
 
 Information on each reportable action from the CAP25 Annex of Actions is contained at Appendix 1.
 
-**Table 1** **Delivery by Department on new Q1 2025** **actions**
+**Table 1 Delivery by Department on new Q1 2025 actions**
 
 | Department | Completed Q1 actions | Total new actions due |
 | --- | --- | --- |
@@ -59,7 +59,7 @@ Information on each reportable action from the CAP25 Annex of Actions is contain
 | D/Transport | 1 | 1 |
 | TOTAL | 4 | 6 |
 
-**Table 2** **Delivery by Department on legacy actions due for reporting in Q1** **2025**
+**Table 2 Delivery by Department on legacy actions due for reporting in Q1 2025**
 
 | Department | Legacy actions completed | Total legacy actions due |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ In Ireland, several important climate publications were released this quarter:
 - **CCAC Annual Review 2025:** The first of the CCAC Annual Review 2025 publications noted that extreme weather events such as Storm Eowyn have demonstrated vulnerabilities in critical infrastructure and essential services.
 - **Programme for Government:** The Programme for Government restated its determination that Ireland, together with our EU partners, will play its full part in tackling climate change.
 
-#### **New Developments in the Agriculture Sector**
+#### New Developments in the Agriculture Sector
 
 Agriculture was a big focus this quarter. In January, Ireland and New Zealand announced €5.2 million in funding for three agri-climate research projects under the Ireland-New Zealand Joint Research Initiative (JRI). Irish partners, including Teagasc and the University of Galway, will receive €2.3 million for research on mitigation measures, methane emissions, and inventory refinement. The JRI has invested nearly €20 million since 2022 to advance sustainable agriculture.
 
@@ -103,11 +103,11 @@ The Forestry Knowledge Transfer Group (KTG) Scheme has been reopened for 2025, m
 
 The Irish government has launched the NeighbourWood Scheme under the Forestry Programme 2023-2027 to support the development of community-accessible woodlands. The scheme has a key role in promoting recreation, well-being, and environmental benefits emphasising the social and health benefits of local forests. Funding will be available for woodland enhancements and recreational facilities, benefiting both urban and rural communities.
 
-#### **Retrofitting**
+#### Retrofitting
 
 The Government has announced €8 million in funding to improve energy efficiency across Further Education and Training (FET) buildings under the Green Devolved Capital Grant. The funding will support small-scale but high-impact measures such as energy audits, insulation upgrades, and the replacement of fossil fuel heating systems with renewables.
 
-#### **Legal Cases**
+#### Legal Cases
 
 Coolglass Wind Farm was successful in its judicial review of An Bord Pleanála's (ABP) refusal of its planning application. An Coimisiún Pleanála has sought leave to appeal the decision. Internationally, courts have continued to play an increasing role on climate, interpreting relevant legislation. A Dutch court has recently ruled that the government must intensify efforts to cut nitrogen pollution in protected nature areas, and that at least half of the country's vulnerable habitats must meet safe nitrogen levels by 2030, or the government will face a €10 million penalty.
 
@@ -301,9 +301,9 @@ Ireland's Final Greenhouse Gas Emissions in 2023 showed reductions in coal (-44%
 ![](assets/p013-f03.webp)
 ![](assets/p014-f01.webp)
 
-#### **Powering Renewables**
+#### Powering Renewables
 
-#### **Key Performance Indicators / 2030 Targets**
+#### Key Performance Indicators / 2030 Targets
 
 ![](assets/p014-f02.webp)
 ![](assets/p014-f03.webp)
@@ -346,7 +346,7 @@ All onshore and offshore RESS 2025 auctions completed and future RESS auction ca
 
 Develop consumer-led flexible demand processes
 
-##### **Delayed CAP25 Q1 Action -** **EL/25/2**
+##### Delayed CAP25 Q1 Action - EL/25/2
 
 ##### Publish Long Duration Energy Storage (LDES) Procurement recommendations paper
 
@@ -377,7 +377,7 @@ EPA projections indicate that sector will achieve in the range of 6.4 to 7.1 Mt 
 ![](assets/p017-f01.webp)
 ![](assets/p017-f02.webp)
 
-#### **Legacy Actions**
+#### Legacy Actions
 
 - Publish a roadmap to phase out fossil fuel heating systems in all buildings
 - Publish a National Heat Policy Statement
@@ -502,7 +502,7 @@ However, the projected increase in emissions may be moderated through planned in
 ![](assets/p021-f03.webp)
 ![](assets/p022-f01.webp)
 
-#### **Changing Our Land Use**
+#### Changing Our Land Use
 
 ![](assets/p022-f02.webp)
 ![](assets/p022-f03.webp)
@@ -519,7 +519,7 @@ Q1
 
 No new high impact reportable actions for delivery this quarter
 
-##### **Legacy Actions**
+##### Legacy Actions
 
 Review proposed Teagasc MACC measures to determine which actions are possible to deliver sustainably across all land use types and provide a detailed mapping exercise to achieve the EU LULUCF regulation target
 
@@ -555,7 +555,7 @@ Publish Coillte's Land-Use Strategic Implementation Plan
 
 *Pages 23–25*
 
-Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Diverse Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all crosscutting actions due for reporting is at Appendix 1.
+Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Diverse Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all cross-cutting actions due for reporting is at Appendix 1.
 
 scope and reach of the LA CAPs, identifying appropriate actions, facilitating more informed engagement and identifying areas of commonality. These Stakeholder reports can be found on the CARO website here.
 
@@ -571,7 +571,7 @@ As a result of this process, a tailored, high-level stakeholder analysis report 
 
 ![](assets/p024-f01.webp)
 
-#### **Legacy Actions**
+#### Legacy Actions
 
 - Develop Marine Planning Policy Statement and Marine Planning Guidelines
 - Enact Marine Protected Areas legislation

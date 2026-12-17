@@ -3,14 +3,14 @@
 ![](assets/p001-f01.webp)
 ![](assets/p001-f02.webp)
 
-## **National Cycle Network Plan**
+## National Cycle Network Plan
 
 Report 2023
 
 ![](assets/p001-f03.webp)
 ![](assets/p002-f01.webp)
 
-## **Acknowledgements**
+## Acknowledgements
 
 The National Cycle Network (NCN) Plan was prepared by Transport Infrastructure Ireland (TII), supported by AECOM Ltd, on behalf of the Department of Transport.
 
@@ -20,7 +20,7 @@ The project team would also like to acknowledge the inputs from the various stak
 
 ![](assets/p003-f01.webp)
 
-## **Foreword**
+## Foreword
 
 ![](assets/p003-f02.webp)
 
@@ -92,7 +92,7 @@ Eamon Ryan TD, Minister for Transport
 
 ![](assets/p005-f01.webp)
 
-## **Executive Summary**
+## Executive Summary
 
 ### Background
 
@@ -102,7 +102,7 @@ The development of a national-scale cycle network has taken on greater significa
 
 ### NCN Plan
 
-The planned NCN, presented below, links cities and towns of over 5,000 people with a safe, connected and inviting cycle network. One of the most ambitious and wide-reaching infrastructure plans in the history of the State, the proposed cycle network of approximately 3,500km will connect more than 200 settlements and 2.8m1 people. The NCN will link to destinations such as transport hubs, centres of education, centres of employment, leisure, and tourist destinations with the intention of facilitating greater cycling and walking amongst students, leisure users, tourists, and commuters alike.
+The planned NCN, presented below, links cities and towns of over 5,000 people with a safe, connected and inviting cycle network. One of the most ambitious and wide-reaching infrastructure plans in the history of the State, the proposed cycle network of approximately 3,500km will connect more than 200 settlements and 2.8m<sup>1</sup> people. The NCN will link to destinations such as transport hubs, centres of education, centres of employment, leisure, and tourist destinations with the intention of facilitating greater cycling and walking amongst students, leisure users, tourists, and commuters alike.
 
 As well as contributing to Ireland's commitments to sustainability and decarbonisation, successful implementation of the NCN Plan will provide many benefits for cyclists and communities across Ireland, including:
 
@@ -117,7 +117,7 @@ The NCN aligns with the NTA's CycleConnects programme of urban and county-level 
 
 The NCN Plan complements other networks and establishes a core spine of infrastructure to encourage further development of cycling projects in the future, thereby optimising the potential for people to cycle as part of their daily activities, such as travel to work or education.
 
-1 Based on the 2016 Census
+<sup>1</sup> Based on the 2016 Census
 
 ![](assets/p006-f01.webp)
 ![](assets/p006-f02.webp)
@@ -141,7 +141,7 @@ Successful delivery of the NCN will rely on clear governance over its implementa
 
 At the outset of the plan development, a vision and set of key objectives were developed, informed by a comprehensive policy review and stakeholder consultation.
 
-The vision of the NCN Plan is to "*Develop a safe, connected, and inviting cycle network between urban* *areas and key destinations to achieve accessible, sustainable, and high-quality routes that will help to* *reduce the carbon impact of transport and promote a healthy and inclusive society.*"
+The vision of the NCN Plan is to "*Develop a safe, connected, and inviting cycle network between urban areas and key destinations to achieve accessible, sustainable, and high-quality routes that will help to reduce the carbon impact of transport and promote a healthy and inclusive society.*"
 
 The NCN Plan objectives, presented below, were developed to deliver the vision of the NCN, ensure consistency with national and regional policy objectives and provide a framework for assessing network corridor options and the impact of the NCN.
 

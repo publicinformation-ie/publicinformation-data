@@ -2,7 +2,7 @@
 
 In total, 51 actions were scheduled for delivery and reporting in Q2 2023. An implementation rate of 63% was achieved, with 32 measures completed on time. Delivery rates by responsible Department this quarter are detailed in Table 1. Table 2 demonstrates delivery rates by sector to date (combining delivery from Q1 and Q2 of sectoral actions, irrespective of Departmental ownership), reflective of the whole-of-government effort required to reduce emissions across our economy and society.
 
-**Table 1** **Delivery rate by Department on Q2** **2023 measures**
+**Table 1 Delivery rate by Department on Q2 2023 measures**
 
 | Department | No. of Q2 actions due | Complete | Delayed | Delivery Rate |
 | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ In total, 51 actions were scheduled for delivery and reporting in Q2 2023. An im
 
 Overall CAP23 implementation stands at 72% to date (63 of 87 actions completed so far). The breakdown of delivery between Q1 and Q2 is contained in Table 3. The 24 delayed actions will continue to be monitored and reported on in Q3 2023 to maintain commitment to their completion.
 
-**Table 2** **CAP23 Implementation to end of Q2 2023**
+**Table 2 CAP23 Implementation to end of Q2 2023**
 
 |  | Measures Completed in the Quarter | Measures Subsequently Delivered | Total Measures Delivered to Date | Measures still Delayed | Delivery Rate |
 | --- | --- | --- | --- | --- | --- |

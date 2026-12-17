@@ -1,6 +1,6 @@
 # Cross-cutting actions
 
-Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Diverse Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all crosscutting actions due for reporting is at Appendix 1.
+Cross-cutting actions support the delivery of sectoral climate action through improvements in governance, finance, planning, research, citizen engagement, circular economy, adaptation, and public sector leadership. Diverse Departments and Agencies contribute to the completion of such actions, providing a whole-of-Government response and enabling framework for national climate action. Information on all cross-cutting actions due for reporting is at Appendix 1.
 
 scope and reach of the LA CAPs, identifying appropriate actions, facilitating more informed engagement and identifying areas of commonality. These Stakeholder reports can be found on the CARO website here.
 
@@ -16,7 +16,7 @@ As a result of this process, a tailored, high-level stakeholder analysis report 
 
 ![](assets/p024-f01.webp)
 
-## **Legacy Actions**
+## Legacy Actions
 
 - Develop Marine Planning Policy Statement and Marine Planning Guidelines
 - Enact Marine Protected Areas legislation

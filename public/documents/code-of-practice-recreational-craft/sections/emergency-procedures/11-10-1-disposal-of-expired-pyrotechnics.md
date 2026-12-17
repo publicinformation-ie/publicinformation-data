@@ -4,7 +4,7 @@ leisure market in this country are of SOLAS standard.
 
 Expiry dates are generally 3 years from the date of manufacture. Flares should be replaced prior to the expiry date as the chemical components used in flares degrade over time and variations in temperature and humidity can accelerate this process.
 
-## **Pyrotechnic expiry dates**
+## Pyrotechnic expiry dates
 
 Flares have clearly marked instructions for use and expiry dates printed on the packaging. The expiry dates printed on pyrotechnics (flares) are determined by the required performance of the distress signals as set by marine approval bodies.
 
@@ -30,6 +30,6 @@ In date flares should be stored on board in a waterproof, buoyant container.
 
 Any queries concerning TEPs should be addressed to the Marine Survey Office at email MSO@transport.gov.ie.
 
-## **Safe disposal**
+## Safe disposal
 
 Out of date flares must be disposed of carefully. Marine Notices are issued from time to time in relation to the safe disposal of time expired pyrotechnics (TEPs), for example Marine Notice No. 13 of 2000 as amended in September 2022. Individuals or organisations may bring TEPSs to certain chandlers, as listed in the Marine Notice, noting the following points:
