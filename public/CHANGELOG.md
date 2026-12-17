@@ -4,6 +4,38 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [documents 3.5.0] - 2026-12-17
+
+Additive (MINOR) bundle-contract change: `index.json` `version` 3.4.0 -> 3.5.0; 49 published documents and 2 held documents. No slug, section path or section HTML changes.
+
+### Added
+- `actions.json` at the root of the bundle and loose at `documents/<doc-slug>/actions.json` for the eight action-source documents: `climate-action-plan-2024`, its annex, `climate-action-plan-2025`, its annex, `climate-action-plan-2026-2027`, `road-safety-strategy-phase-2-action-plan-2025-2027`, `sustainable-mobility-policy-action-plan-2022-2025` and `sustainable-mobility-policy-action-plan-2026-2030`. Each row carries canonical `id`, `id_printed`, `id_variants`, dataset `action_id`, cleaned text, lead/support/timeline, chapter and section, source page, `in_annex` and `in_annex_source`, `sector`, due fields and `recurring`, the latest status fields and curated lineage `replaces`. Progress reports and held documents have no `actions.json`; a missing file means the document prints no actions.
+- `toc.json` `action_count` and `action_count_by_theme` filled from `actions.json` (for example the CAP 2025 Plan's `chapter-15-agriculture` has 21 actions, all `agriculture`); both stay null when a document has no `actions.json`.
+- `meta.json` companion `expected_action_count` for an `annex-of-actions` companion when the document has `actions.json`: the CAP 2026/2027 pending annex expects the 103 actions the bold reference font marks `in_annex`.
+
+### Changed
+- `climate-action-plan-2026-2027` `policy_role` changes from `action-plan` to `primary` (owner decision); its action extraction stays driven by its explicit `table_format: cap-further-actions` declaration.
+- `document-bundle-contract.md` documents contract 3.5.0: the `actions.json` URL, the optional bundle member, the fixed shape and the consumer migration note (accept the minor version, ignore unknown fields and files, treat a missing `actions.json` as no actions).
+
+## [public-body-actions 3.4.0] - 2026-12-17
+
+Additive (MINOR) dataset change: `owl:versionInfo` 3.3.0 -> 3.4.0; new immutable release `public/v3.4.0/public-body-actions/`, with `latest` mirroring it. The release has 1,169 actions, 1,191 status observations, 164 relationships and 214 milestones.
+
+### Added
+- New `actions.csv` columns `in_annex`, `in_annex_source`, `chapter_slug`, `section_slug`, `sector` and `recurring`, declared in the CSVW metadata, JSON Schema and JSON-LD. `in_annex` is true or false for a plan with an annex and empty for a plan with no annex concept; `in_annex_source` is `annex-document`, `bold-marker` or `not-applicable`. `chapter_slug` and `section_slug` identify the section of the plan's published bundle that prints the action.
+- `public/vocabularies/cap-sectors.csv` and its CSVW descriptor: 21 stable sector codes mapping all 22 Climate Action Plan reference prefixes (including the CAP 2023 `EN`, `CN` and `PD`) and printed section headings (including the CAP 2024 `TR │Transport` box-drawing heading) to sector codes. The schema `sector` enum and the vocabulary registry/list bindings use it, with blank and `not-applicable` bound to missingness states.
+- New action sources: the CAP 2025 Plan's 85 plan-only actions, the CAP 2024 Plan's 109 plan-only actions (118 further rows join annex actions in that Plan's `actions.json` and mint no second action), and the CAP 2026/2027 Plan's 107 actions (`BE/26/12` absent because the plan does not print it). This release also publishes the already-curated Road Safety Strategy 2021-2030 Phase 2 Action Plan 2025-2027's 29 actions for the first time. CAP rows now total 954 (445 + 126 + 82 annex, + 85 + 109 + 107 Plans); the 186 transport rows are unchanged.
+- `shares_reference_with`, a `reference`-family relationship term, published for the 10 colliding references (`AD/25/1`, `AD/25/2`, `AG/24/1`, `AG/24/2`, `LU/25/1`, `MA/24/1`, `RE/24/1`, `RE/24/2`, `RE/24/3`, `RE/25/1`; 14 edges). Same-reference collisions no longer create lineage automatically.
+- Two status observations recovered for `EL/23/10/A` (CAP 2023 Q3 progress report, Complete) and `EL/23/10/B` (CAP 2023 Q2 progress report, Complete), now that the attached and slashed sub-action spellings resolve to one action. The two reports' declared `expected_status_counts` are updated to Complete 36 and 24.
+
+### Changed
+- Corrected the `JM/24/1` deadline: the printed `Q 4 2024` was previously read as whole-year 2024; it is now Q4 2024 (quarter precision, start 2024-10-01; the label keeps the printed `Q 4 2024`).
+- Recurring quarter schedules are parsed and marked: `PS/23/5` and `PS/24/5` (`Q1 and Q3`) and `CP/23/6/A` (`Q2 and Q4 Annually`) gain `annual` precision and `stated` confidence with `recurring: true` and no start or end. Eight actions carry `recurring: true` in all (`CE/23/10`, those three, and the four `Annual` transport rows `sustainable-mobility-policy-action-plan-2026-2030#40`/`#64` and `sustainable-mobility-policy-action-plan-2022-2025#2`/`#62`); every other action is `false`.
+- Removed 6 automatic `carried_forward_to` edges that joined unrelated actions sharing a printed reference: `climate-action-plan-2023-annex-of-actions#AD/25/1` -> `climate-action-plan-2025-annex-of-actions#AD/25/1`, `...#AD/25/2` -> `...#AD/25/2`, `...#RE/24/1` -> `climate-action-plan-2024-annex-of-actions#RE/24/1`, `...#RE/24/2` -> `...#RE/24/2`, `...#RE/24/3` -> `...#RE/24/3`, and `...#RE/25/1` -> `climate-action-plan-2025-annex-of-actions#RE/25/1`. The one kept same-reference lineage edge is curated in `action_relationships.yml` with evidence: `climate-action-plan-2023-annex-of-actions#LU/25/1` -> `climate-action-plan-2025-annex-of-actions#LU/25/1` (`carried_forward_to`, method `curated`).
+
+### Notes
+- The corrected relationships, deadline and recovered observations are listed in `public/v3.4.0/public-body-actions/README.md`; every 3.3.0 action keeps its identity and its existing column values apart from the four deadline corrections above, and gains the six new columns.
+
 ## [documents 3.4.0] - 2026-12-17
 
 Additive (MINOR) bundle-contract change: `index.json` `owl:versionInfo`/`version` 3.3.0 -> 3.4.0; 49 published documents and 2 held documents. No slugs, section keys or paths change.
@@ -21,7 +53,7 @@ Additive (MINOR) bundle-contract change: `index.json` `owl:versionInfo`/`version
 
 ## [semantics, status 2] - 2026-12-17
 
-Additive change. No dataset row, field value or concept URI changed, and no dataset version changed. Definitions are drafts until the steward review recorded in each source file is complete.
+Additive change. No dataset row, field value or concept URI changed, and no dataset version changed. The vocabulary definitions are active; each source file records the maintainer review of 2026-12-17.
 
 ### Added
 - Four SKOS vocabularies under `vocabularies/` and `ns/`, each with Turtle, JSON, CSV, CSVW metadata and Markdown: `missingness`, `foi-decision-status`, `foi-requester-type` and `foi-known-issue`. Each has a DCAT record in `catalog/`.

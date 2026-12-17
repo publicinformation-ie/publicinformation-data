@@ -86,7 +86,10 @@ STEP_DIR = Path(__file__).parent
 # and md_file; loose per-section Markdown; word counts defined.
 # 3.4.0 (repair-document-text-and-tables): text and table repairs in section
 # HTML, `tr` may carry data-page, full.md keeps inline sup/sub.
-CONTRACT_VERSION = "3.4.0"
+# 3.5.0 (publish-climate-action-plan-chapter-actions): a document that prints
+# actions gains `actions.json`, in the bundle and loose, and `toc.json` action
+# counts are filled from it.
+CONTRACT_VERSION = "3.5.0"
 
 # The bundle stylesheet (contract §4): written byte-identically as the
 # bundle's `style.css` and embedded in `full.html`. Sections-only since
@@ -771,8 +774,11 @@ def build_section_markdown(section: dict, body: str) -> str:
 
 def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict[str, bytes],
                    llms_txt: str, full_html: str, full_md: str,
-                   toc: dict | None = None) -> list[tuple[str, bytes]]:
-    """The bundle's file list, sorted by path (contract §7: reproducibility)."""
+                   toc: dict | None = None,
+                   actions_bytes: bytes | None = None) -> list[tuple[str, bytes]]:
+    """The bundle's file list, sorted by path (contract §7: reproducibility).
+    `actions_bytes` is the exact `actions.json` file: the tar member and the
+    loose file carry the same bytes. Without it the member is absent."""
     if toc is None:
         toc = build_toc(meta)
     entries = {
@@ -783,6 +789,8 @@ def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict
         "full.md": full_md.encode("utf-8"),
         "style.css": STYLESHEET.encode("utf-8"),
     }
+    if actions_bytes is not None:
+        entries["actions.json"] = actions_bytes
     for path, body in section_bodies.items():
         entries[path] = body.encode("utf-8")
     for name, data in asset_bytes.items():
@@ -848,6 +856,20 @@ def _load_actions(steps_dir: Path, slugs: list) -> dict:
             found[slug] = read_json(path)
     return found
 
+
+def _load_actions_bytes(steps_dir: Path, slugs: list) -> dict:
+    """doc_slug -> the exact bytes of its actions.json. The bundle and the
+    loose file both carry these bytes, so they cannot differ."""
+    found = {}
+    for slug in slugs:
+        path = Path(steps_dir) / ACTIONS_STEP / slug / "actions.json"
+        if path.is_file():
+            found[slug] = path.read_bytes()
+    return found
+
+
+def _sha256_or_none(data: bytes | None) -> str | None:
+    return hashlib.sha256(data).hexdigest() if data is not None else None
 
 def _error_dict(error_type: str, message: str, context: dict) -> dict:
     # The keys lib.file_utils.append_error keeps; any others are dropped.
@@ -1016,6 +1038,7 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
                     companions: list | None = None, *,
                     section_titles: dict | None = None,
                     actions_doc: dict | None = None,
+                    actions_bytes: bytes | None = None,
                     step_dir: Path | None = None) -> dict:
     """Build and write one document's bundle + loose files. Returns the
     index.json entry. Raises on any problem — the caller isolates failures
@@ -1064,7 +1087,7 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
     full_md = build_full_md(fragment)
     full_html = wrap_full_html(fragment, meta)
     entries = bundle_entries(meta, section_bodies, asset_bytes, llms_txt, full_html, full_md,
-                             toc=toc)
+                             toc=toc, actions_bytes=actions_bytes)
     bundle = build_bundle_bytes(entries)
     bundle_sha256 = hashlib.sha256(bundle).hexdigest()
 
@@ -1079,10 +1102,19 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
     (doc_root / "full.html").write_text(full_html, encoding="utf-8")
     (doc_root / "full.md").write_text(full_md, encoding="utf-8")
     _write_section_markdowns(doc_root, meta, section_bodies)
+    actions_path = doc_root / "actions.json"
+    if actions_bytes is not None:
+        actions_path.write_bytes(actions_bytes)
+    elif actions_path.exists():
+        actions_path.unlink()    # a document that no longer prints actions
 
-    return index_entry(fetch_record, meta,
-                       bundle_rel_path=f"{doc_slug}/bundle.tar.gz",
-                       bundle_sha256=bundle_sha256, bundle_bytes=len(bundle))
+    entry = index_entry(fetch_record, meta,
+                        bundle_rel_path=f"{doc_slug}/bundle.tar.gz",
+                        bundle_sha256=bundle_sha256, bundle_bytes=len(bundle))
+    # Resume state only: process() compares it to spot a changed actions.json.
+    # _write_index_json drops it, so index.json keeps its contract shape.
+    entry["actions_sha256"] = _sha256_or_none(actions_bytes)
+    return entry
 
 
 def _safe_doc_root(public_root: Path, doc_slug: str) -> Path:
@@ -1143,7 +1175,8 @@ def _blocking_message(record: dict) -> str:
 def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
            step_dir, public_root, writer, doc_slug=None, verbose=False,
            allow_slug_changes=False, companions_by_doc=None, checks_by_doc=None,
-           actions_by_doc=None, section_titles_by_doc=None):
+           actions_by_doc=None, section_titles_by_doc=None,
+           actions_bytes_by_doc=None):
     """Pack every publishable document into a bundle and (re)write
     `public/documents/index.json` from the full accumulated result set.
 
@@ -1175,13 +1208,16 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     # not have re-read documents.yml, so compare against the cached entry and
     # rebuild any in-scope document whose companions changed (D3, task 3.1).
     actions_by_doc = actions_by_doc or {}
+    actions_bytes_by_doc = actions_bytes_by_doc or {}
     wanted = {r["doc_slug"]: meta_companions((companions_by_doc or {}).get(r["doc_slug"]),
                                              actions_by_doc.get(r["doc_slug"]))
               for r in records}
     in_scope = {r["doc_slug"] for r in documents}
     stale = {r["doc_slug"] for r in writer.results
              if r.get("status") == "published" and r["doc_slug"] in in_scope
-             and r.get("companions") != wanted[r["doc_slug"]]}
+             and (r.get("companions") != wanted[r["doc_slug"]]
+                  or r.get("actions_sha256")
+                  != _sha256_or_none(actions_bytes_by_doc.get(r["doc_slug"])))}
     if stale:
         writer.results = [r for r in writer.results if r.get("doc_slug") not in stale]
         writer.processed_keys -= stale
@@ -1245,6 +1281,7 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
                 companions=wanted[slug],
                 section_titles=(section_titles_by_doc or {}).get(slug),
                 actions_doc=actions_by_doc.get(slug),
+                actions_bytes=actions_bytes_by_doc.get(slug),
                 step_dir=step_dir)
         except SlugSetChangedError as e:
             # Design D8: the existing published directory stays untouched.
@@ -1297,7 +1334,7 @@ def _write_index_json(results: list, public_root: Path, companions_by_doc: dict 
     checks_by_doc = checks_by_doc or {}
 
     def entry(r):
-        out = {k: v for k, v in r.items() if k != "status"}
+        out = {k: v for k, v in r.items() if k not in ("status", "actions_sha256")}
         slug = r["doc_slug"]
         base = (r["companions"] if r["status"] == "published" and "companions" in r
                 else companions_by_doc.get(slug, []))
@@ -1360,6 +1397,7 @@ def main():
     section_titles_by_doc = {d["doc_slug"]: d.get("section_titles") or {} for d in documents}
     checks_by_doc = _index_by_doc(steps_dir / "check_companions" / "output.json")
     actions_by_doc = _load_actions(steps_dir, [r["doc_slug"] for r in records])
+    actions_bytes_by_doc = _load_actions_bytes(steps_dir, [r["doc_slug"] for r in records])
 
     public_root = args.public_root or (step_dir.parents[3] / "public" / "documents")
 
@@ -1383,6 +1421,7 @@ def main():
                 allow_slug_changes=args.allow_slug_changes,
                 companions_by_doc=companions_by_doc, checks_by_doc=checks_by_doc,
                 actions_by_doc=actions_by_doc,
+                actions_bytes_by_doc=actions_bytes_by_doc,
                 section_titles_by_doc=section_titles_by_doc)
     except PublishGuardError as e:
         # process() has already appended these to errors.json.

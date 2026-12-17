@@ -16,7 +16,21 @@ It is activated only for documents whose documents.yml entry sets
 Contract: `extract_cap_further_actions(pdf_path, doc_slug) -> (actions, errors)`
 where each action dict has the generic extract_actions shape and `columns`
 carries `Action Number` as printed (the `resolve_action_identity` step parses
-that reference into the stable identity and checks its edition year).
+that reference into the stable identity and checks its edition year) and
+`Reference Font`, the PostScript font name of the printed reference. The font
+is the evidence for a curated `annex_marker_font` (bold or heavier references
+mark actions that also appear in the Annex).
+
+Three table layouts print this table:
+  * the CAP26/27 layout: no ruled lines, the reference sits on the first
+    text line of its row;
+  * the CAP25 layout: ruled rows, the reference is centred vertically in a
+    row whose text wraps over several lines, so text lines can print above the
+    line that holds the reference;
+  * the CAP24 layout: ruled rows, and the reference may carry a printed flag
+    (`TR/24/1(TF)`, `TR/24/4 (TF)`).
+When ruled rows exist, every text line is assigned to the row (band between
+two horizontal rules) that holds it. Pages without rules keep the line order.
 """
 import re
 from collections import namedtuple
@@ -32,7 +46,14 @@ Word = namedtuple("Word", "text x0 x1 top bottom")
 
 _LINE_TOLERANCE = 2.0       # words within this vertical gap share a line
 _COLUMN_TOLERANCE = 0.5     # slack around the header's Action-column left edge
-_CODE_RE = re.compile(r"^[A-Z]{2}/\d{2}/\s*\d+(?:/[A-Z]|[A-Z])?$")
+# A printed flag may follow the reference (`TR/24/1(TF)`, `TR/24/4 (TF)`,
+# `TR/24/17 TF`, `(NR)`, `*`, `**`). It stays in the printed reference;
+# `action_references.parse_reference` removes it from the identity.
+_FLAG = r"(?:\(\s*(?:TF|NR)\s*\)|TF|\*{1,2})"
+_CODE_RE = re.compile(
+    r"^[A-Z]{2}/\d{2}/\s*\d+(?:/[A-Z]|[A-Z])?(?:\s*" + _FLAG + r")?$")
+_RULE_TOLERANCE = 1.0       # a stroke this flat is a horizontal rule
+_MIN_ROW_HEIGHT = 8.0       # two rules closer than this are one rule
 _ALLOWED_HEADER = ["action", "number", "action"]
 
 
@@ -63,6 +84,55 @@ def header_action_x0(line):
     names = [normalize_text(w.text, file_type="pdf", for_header=True) for w in line]
     if names == _ALLOWED_HEADER:
         return float(line[2].x0)
+    return None
+
+
+def column_rule_x(page, ref_word, action_x0: float):
+    """The x of the vertical rule between the reference and the Action column,
+    or None. Used when the header text does not mark the column edge."""
+    best = None
+    for drawing in page.get_drawings():
+        for item in drawing["items"]:
+            if item[0] != "l":
+                continue
+            p1, p2 = item[1], item[2]
+            if abs(p1.x - p2.x) > _RULE_TOLERANCE:
+                continue
+            if (ref_word.x1 < p1.x < action_x0
+                    and min(p1.y, p2.y) <= ref_word.bottom + 80
+                    and max(p1.y, p2.y) >= ref_word.top):
+                best = float(p1.x) if best is None else max(best, float(p1.x))
+    return best
+
+
+def find_header(lines, page=None):
+    """`(last_header_line_index, action_x0, ref_x0)` for the first table
+    header on the page, else None.
+
+    The header prints either as one line (`Action Number | Action`) or, when
+    the narrow Number cell wraps, as two (`Action | Action` above `Number`,
+    CAP24 layout). Both name the same two columns; the second layout's
+    `Number` word sits under the first `Action`. There the second `Action` is
+    centred in its cell, so the column edge is the vertical rule left of it
+    when the page draws one."""
+    for index, line in enumerate(lines):
+        x0 = header_action_x0(line)
+        if x0 is not None:
+            return index, x0, float(line[0].x0)
+        names = [normalize_text(w.text, file_type="pdf", for_header=True)
+                 for w in line]
+        if names == ["action", "action"] and index + 1 < len(lines):
+            below = lines[index + 1]
+            below_names = [normalize_text(w.text, file_type="pdf", for_header=True)
+                           for w in below]
+            if (below_names == ["number"]
+                    and abs(below[0].x0 - line[0].x0) <= _COLUMN_TOLERANCE * 4):
+                action_x0 = float(line[1].x0)
+                rule = (column_rule_x(page, line[0], action_x0)
+                        if page is not None else None)
+                if rule is not None:
+                    action_x0 = rule + 1.0
+                return index + 1, action_x0, float(line[0].x0)
     return None
 
 
@@ -123,6 +193,76 @@ def _page_continues_table(lines, action_x0: float, page_height: float) -> bool:
     return content[0][0].x0 >= action_x0 - _COLUMN_TOLERANCE
 
 
+def page_spans(page) -> list:
+    """`(x0, top, x1, bottom, font)` for every text span on the page."""
+    spans = []
+    for block in page.get_text("dict")["blocks"]:
+        for line in block.get("lines", []):
+            for span in line["spans"]:
+                x0, top, x1, bottom = span["bbox"]
+                spans.append((float(x0), float(top), float(x1), float(bottom),
+                              span["font"]))
+    return spans
+
+
+def font_of(spans, word):
+    """The font of the span that holds the middle of `word`, else None."""
+    cx, cy = (word.x0 + word.x1) / 2, (word.top + word.bottom) / 2
+    for x0, top, x1, bottom, font in spans:
+        if x0 <= cx <= x1 and top <= cy <= bottom:
+            return font
+    return None
+
+
+def row_edges(page, ref_x0: float, action_x0: float) -> list:
+    """Sorted y positions of the horizontal rules that cross the reference or
+    the Action column: the borders of the table's rows. Empty when the page
+    draws none (the CAP26/27 layout)."""
+    found = []
+    for drawing in page.get_drawings():
+        for item in drawing["items"]:
+            if item[0] != "l":
+                continue
+            p1, p2 = item[1], item[2]
+            if abs(p1.y - p2.y) > _RULE_TOLERANCE:
+                continue
+            lo, hi = sorted((p1.x, p2.x))
+            if any(lo <= x + _COLUMN_TOLERANCE and hi >= x - _COLUMN_TOLERANCE
+                   for x in (ref_x0, action_x0)):
+                found.append(float(p1.y))
+    edges = []
+    for y in sorted(found):
+        if not edges or y - edges[-1] >= _MIN_ROW_HEIGHT:
+            edges.append(y)
+    return edges
+
+
+def band_of(edges: list, line) -> int | None:
+    """Index of the row (between two rules) that holds the line, else None."""
+    middle = (min(w.top for w in line) + max(w.bottom for w in line)) / 2
+    for index in range(len(edges) - 1):
+        if edges[index] <= middle < edges[index + 1]:
+            return index
+    return None
+
+
+def group_by_band(lines, edges) -> list:
+    """Split a page's lines into groups: the lines of one ruled row together,
+    every line outside the ruled rows alone. Without rules every line is its
+    own group, so the line-by-line reading is unchanged."""
+    if len(edges) < 2:
+        return [[line] for line in lines]
+    groups, last = [], object()
+    for line in lines:
+        band = band_of(edges, line)
+        if band is not None and band == last:
+            groups[-1].append(line)
+        else:
+            groups.append([line])
+        last = band
+    return groups
+
+
 def extract_cap_further_actions(pdf_path, doc_slug):
     """Extract every row of the plan's Further Actions tables from the PDF.
 
@@ -131,6 +271,7 @@ def extract_cap_further_actions(pdf_path, doc_slug):
     errors = []
     found_header = False
     active_x0 = None
+    active_ref_x0 = None
     current = None
     raw_actions = []
 
@@ -142,17 +283,13 @@ def extract_cap_further_actions(pdf_path, doc_slug):
                           in page.get_text("words")]
             lines = group_lines(page_words)
             page_height = float(page.rect.height)
-            header_index = None
-            header_x0 = None
-            for index, line in enumerate(lines):
-                x0 = header_action_x0(line)
-                if x0 is not None:
-                    header_index, header_x0 = index, x0
-                    break
+            header = find_header(lines, page)
 
-            if header_index is not None:
+            if header is not None:
+                header_index, header_x0, header_ref_x0 = header
                 found_header = True
                 active_x0 = header_x0
+                active_ref_x0 = header_ref_x0
                 current = None
                 page_lines = lines[header_index + 1:]
             elif (active_x0 is not None
@@ -163,26 +300,50 @@ def extract_cap_further_actions(pdf_path, doc_slug):
                 current = None
                 continue
 
-            for line in page_lines:
-                if not line or is_page_footer(line, page_height):
-                    continue
-                kind, left, right = classify_line(line, active_x0)
-                if kind == "action":
-                    current = {"number": left, "page": page_number,
-                               "parts": [right] if right else []}
+            page_lines = [line for line in page_lines
+                          if line and not is_page_footer(line, page_height)]
+            edges = row_edges(page, active_ref_x0, active_x0)
+            spans = None  # read lazily: only pages with action rows need fonts
+
+            def start_action(line, left, right, parts):
+                nonlocal spans
+                if spans is None:
+                    spans = page_spans(page)
+                boundary = active_x0 - _COLUMN_TOLERANCE
+                ref_word = min((w for w in line if w.x0 < boundary),
+                               key=lambda w: w.x0)
+                return {"number": left, "page": page_number, "parts": parts,
+                        "font": font_of(spans, ref_word)}
+
+            for group in group_by_band(page_lines, edges):
+                kinds = [classify_line(line, active_x0) for line in group]
+                actions_in_group = [i for i, k in enumerate(kinds) if k[0] == "action"]
+                if (len(group) > 1 and len(actions_in_group) == 1
+                        and all(k[0] in ("action", "continuation") for k in kinds)):
+                    # One ruled row: its reference may sit on any of its
+                    # lines (centred vertically), so its text is every line.
+                    at = actions_in_group[0]
+                    parts = [right for _kind, _left, right in kinds if right]
+                    current = start_action(group[at], kinds[at][1], kinds[at][2], parts)
                     raw_actions.append(current)
-                elif kind == "heading":
-                    current = None
-                elif kind == "continuation":
-                    if current is None:
-                        errors.append(_error(
-                            "CapContinuationWithoutAction",
-                            "Continuation text in the Action column has no "
-                            "preceding action row; skipped.",
-                            {"doc_slug": doc_slug, "page": page_number,
-                             "text": right}))
-                    elif right:
-                        current["parts"].append(right)
+                    continue
+                for line, (kind, left, right) in zip(group, kinds):
+                    if kind == "action":
+                        current = start_action(line, left, right,
+                                               [right] if right else [])
+                        raw_actions.append(current)
+                    elif kind == "heading":
+                        current = None
+                    elif kind == "continuation":
+                        if current is None:
+                            errors.append(_error(
+                                "CapContinuationWithoutAction",
+                                "Continuation text in the Action column has no "
+                                "preceding action row; skipped.",
+                                {"doc_slug": doc_slug, "page": page_number,
+                                 "text": right}))
+                        elif right:
+                            current["parts"].append(right)
 
     if not found_header:
         errors.append(_error(
@@ -210,6 +371,7 @@ def extract_cap_further_actions(pdf_path, doc_slug):
             **structured_fields(None),
             "source_page": page,
             "source_table": 0,
-            "columns": {"Action Number": item["number"]},
+            "columns": {"Action Number": item["number"],
+                        "Reference Font": item["font"]},
         })
     return actions, errors

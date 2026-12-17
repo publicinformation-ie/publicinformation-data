@@ -13,6 +13,7 @@ license: &by "https://creativecommons.org/licenses/by/4.0/"
 steward: &steward "PublicInformation.ie"
 vocabularies:
   action-relationship: {scheme_uri: "https://data.publicinformation.ie/ns/action", title: "Action relationship", license: *by, steward: *steward, status: active, version_from: {dataset: public-body-actions}}
+  cap-sectors: {scheme_uri: "https://data.publicinformation.ie/ns/cap-sector", title: "Climate Action Plan sector", license: *by, steward: *steward, status: active, version_from: {dataset: public-body-actions}}
   action-status: {scheme_uri: "https://data.publicinformation.ie/ns/action", title: "Action status", license: *by, steward: *steward, status: active, version_from: {dataset: public-body-actions}}
   body-type: {scheme_uri: "https://data.publicinformation.ie/ns/body-type", title: "Public body type", license: *by, steward: *steward, status: active, version_from: {dataset: public-bodies}}
   cofog-1999: {scheme_uri: "https://data.publicinformation.ie/ns/cofog", title: "Classification of the Functions of Government (COFOG) 1999", license: *by, steward: *steward, status: active}

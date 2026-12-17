@@ -1,3 +1,5 @@
+import pytest
+
 from steps.extract_relationships.process import (
     build_edges,
     extract_references,
@@ -223,28 +225,41 @@ def test_ordinal_actions_have_no_structure():
     assert structure_edges([action("12"), action("13")]) == []
 
 
-# --- lineage: the same reference printed by two editions --------------------
+# --- reference family: the same reference printed by two editions ----------
 
-def test_the_same_reference_in_two_editions_is_carried_forward():
+def test_the_same_reference_in_two_editions_is_a_shared_reference_not_lineage():
     edges = edition_edges([cap(CAP23, "LU/25/1"), cap(CAP25, "LU/25/1")])
-    assert edges == [{
-        "from_action_id": f"{CAP23}#LU/25/1",
-        "to_action_id": f"{CAP25}#LU/25/1",
-        "to_plan_hint": CAP25,
-        "to_action_number": "LU/25/1",
-        "relationship": "carried_forward_to",
-        "family": "lineage",
-        "method": "extracted",
-        "asserted_in": CAP25,
-        "evidence": f"{CAP23} and {CAP25} both print LU/25/1 as their own action",
-    }]
+    assert len(edges) == 1
+    (edge,) = edges
+    assert (edge["from_action_id"], edge["to_action_id"]) == (
+        f"{CAP23}#LU/25/1", f"{CAP25}#LU/25/1")
+    assert (edge["relationship"], edge["family"], edge["method"]) == (
+        "shares_reference_with", "reference", "extracted")
+    assert edge["to_action_number"] == "LU/25/1"
+    assert "does not say they are the same commitment" in edge["evidence"]
 
 
-def test_three_editions_chain_earlier_to_later():
+@pytest.mark.parametrize("reference", ["AD/25/1", "AD/25/2", "RE/24/1", "RE/24/2",
+                                       "RE/24/3", "RE/25/1"])
+def test_a_colliding_reference_never_produces_a_lineage_edge(reference):
+    edges = edition_edges([cap(CAP23, reference), cap(CAP25, reference)])
+    assert [e["relationship"] for e in edges] == ["shares_reference_with"]
+    assert {e["family"] for e in edges} == {"reference"}
+
+
+def test_no_edition_edge_is_ever_lineage():
+    from relationships import VOCABULARY
+    edges = edition_edges([cap(CAP23, "XX/25/1"), cap(CAP24, "XX/25/1"),
+                           cap(CAP25, "XX/25/1")])
+    assert {VOCABULARY[e["relationship"]] for e in edges} == {"reference"}
+
+
+def test_three_editions_link_every_pair_earlier_to_later():
     edges = edition_edges([cap(CAP25, "XX/25/1"), cap(CAP23, "XX/25/1"),
                            cap(CAP24, "XX/25/1")])
     assert [(e["from_action_id"], e["to_action_id"]) for e in edges] == [
         (f"{CAP23}#XX/25/1", f"{CAP24}#XX/25/1"),
+        (f"{CAP23}#XX/25/1", f"{CAP25}#XX/25/1"),
         (f"{CAP24}#XX/25/1", f"{CAP25}#XX/25/1")]
 
 
@@ -267,7 +282,7 @@ def test_cap_hinted_relationships_keep_a_null_target_when_cap_editions_exist():
     assert [(e["to_plan_hint"], e["to_action_id"]) for e in edges] == [("CAP", None)]
 
 
-def test_lettered_plan_local_numbers_are_never_carried_forward():
+def test_lettered_plan_local_numbers_never_share_a_reference():
     # RSS Phase 2 numbers its sub-actions "1A", "7B": plan-local, like plain
     # ordinals, and its slug names no edition, so it must not be sorted by one.
     rss = "road-safety-strategy-phase-2-action-plan-2025-2027"
